@@ -471,3 +471,29 @@ npm script names (`local:validate`, `local:trust`, …) are the builder's call.
   unconfirmed).
 - **Residual:** the page reader reads only the forms above; a calendar page that prints none of them fails G5 and
   must be re-saved from a list view. Numeric dates are read in US order (month first).
+
+### Fix wave 5 (2026-11-25)
+
+*Author's amendments — owner to confirm.* Each line changes this spec or an amendment above.
+
+- **Every meeting row is read as its date** (replaces "none is a failure" in Fix wave 4). A row's `printed` must be in
+  its page and read as exactly the row's date; a `printed` the reader cannot read as a full date is an error naming
+  the row. "At least one date found" is gone: every meeting row read, and every in-window date accounted for.
+  TRUST.md prints both counts (meetings read of meetings listed; dates read in the window).
+- **`year_from`** (new, on a meeting or `not_meetings` row): the heading on the same page that gives year-less dates
+  their year. It must be in the page and hold exactly one four-digit year; `printed` must come after it. The reader
+  reads year-less "Month D" dates from that heading to the next heading any row cites, with that year.
+- **More forms read:** `MM-DD-YYYY`; `&nbsp;` is decoded and whitespace collapsed before reading. Day-month order
+  ("6 January 2026") stays unread.
+- **More than one saved page:** `calendar.json` takes `pages: [{ id, store_path, label }]` instead of one
+  `store_path`; every meeting and `not_meetings` row cites its page by `page`. Each page is checked (inside the
+  store, not empty, hashed) and read; every in-window date on any page must be a row; a page no row cites fails.
+- **A year after a named date is 19xx or 20xx**, so an address after a year-less date ("January 27 1200 Main St")
+  does not hide it. **Residual:** a year-less date directly followed by a line that starts with a year ("January 13",
+  then "2025 Schedule") is read as that year; it can only add a date (a G5 error naming it), never hide one inside
+  its own section.
+- **The namesake error** says an own-name alias is right only when the record never prints the other member bare.
+- **Accepted limit:** a hidden text that shares its file with nothing is not tied to its item by code; the second
+  reader is the check. The owner has been told.
+- **Accepted limit:** the page check compares dates, not meetings: two bodies meeting on one day read as one date,
+  so a non-meeting listed under `not_meetings` hides a meeting on the same day.

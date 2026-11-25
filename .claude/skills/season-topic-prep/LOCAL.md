@@ -141,15 +141,32 @@ Each shape below is copied from the zod schema named beside it (all under `backe
   the verbatim line(s) of these minutes showing that item's result or roll call; the minutes meet the real-text
   rule for each item and hold the surname of every member the matched item lists (G5).
 - **`calendar.json`** — `CalendarSchema` in `calendar.ts`:
-  `{ "source_url", "store_path", "meetings": [{ "date", "printed", "in_file" (boolean), "gap_reason" (optional
-  string) }], "not_meetings" (optional): [{ "date", "reason" }] }`. `printed` is the date exactly as the saved page
-  prints it (for example `"Monday, January 5, 2026"`); it must be in the page (whitespace aside). G5(a) also reads
-  the saved page itself for dates in the common forms (`January 5, 2026`, `Jan 5, 2026`, `1/5/2026`, `01/05/26`,
-  `2026-01-05`; a weekday before them is ignored): every date it finds inside the file's window must be a
-  `meetings` row, or be listed under `not_meetings` with a reason (a meeting cancelled before notice, a holiday, a
-  filing deadline). A date on the page in neither fails G5, naming it. TRUST.md prints how many dates the reader
-  found; if it finds none in the window, G5 fails ("the page reader found no dates"): save the calendar page in a
-  form that prints its dates in one of those forms, or a list page that does.
+  `{ "source_url", "store_path" or "pages": [{ "id", "store_path", "label", "source_url" (optional) }], "meetings":
+  [{ "date", "printed", "in_file" (boolean), "gap_reason" (optional string), "page" (with `pages`), "year_from"
+  (optional) }], "not_meetings" (optional): [{ "date", "reason", "page" (with `pages`), "year_from" (optional) }] }`. Give **either** one
+  `store_path` (the whole calendar is one saved page) **or** a `pages` list, never both. With `pages`, every
+  `meetings` and `not_meetings` row names its page by `page` (the page's `id`), and a page no row cites fails G5.
+  **Add a page** when a meeting is not on the regular calendar page: a special meeting posted on its own notice
+  (save the notice or its agenda), a window that crosses a year when the city publishes one page per year, or an
+  archive page for earlier years. Every page is saved under the store root, not empty, and hashed.
+  - **Every meeting row is read as its date, or G5 fails.** `printed` is the date exactly as its page prints it
+    (for example `"Monday, January 5, 2026"`); it must be in that page (whitespace and `&nbsp;` aside), and the page
+    reader must read it as exactly the row's date. The reader reads `January 5, 2026`, `Jan 5, 2026`, `1/5/2026`,
+    `01/05/26`, `01-05-2026` and `2026-01-05` (a weekday before them is ignored; numeric dates are month first). A
+    `printed` it cannot read as a full date is an error naming the row: save a list page that prints the year, or
+    use `year_from`.
+  - **`year_from`** is for a page that prints its dates without a year under a year heading ("2026 Meeting
+    Schedule", then "Tuesday, January 13"). Copy the heading text, exactly as printed, into `year_from`: it must be
+    in the same page and hold exactly one four-digit year, and `printed` must come after it. The reader then reads
+    every year-less "Month D" date after that heading with that year, up to the next heading any row cites, so a
+    year-less meeting you left out is still found. A `not_meetings` row may carry `year_from` too, to end the
+    section above an archive year whose dates are outside the window.
+  - **Every date any page prints inside the window** must be a `meetings` row, or be listed under `not_meetings`
+    with a reason: a meeting cancelled before notice, a holiday, a filing deadline, or a date the page stamps on
+    itself — "posted", "amended", "last updated", "schedule revised". A date on a page in neither fails G5, naming
+    it and the page. The check compares dates, not meetings: two bodies meeting on one day read as one date.
+  - TRUST.md prints how many meeting rows were read on their page (of how many) and how many dates the reader
+    found in the window.
 - **`hidden.json`** — `HiddenSchema` in `trust.ts`:
   `{ "results": [{ "item_id", "store_path", "on_topic" (boolean), "topic_key" }] }`. `topic_key` is a served topic
   key when `on_topic` is `true`, and exactly `"none"` when it is `false` (G7 fails otherwise). `store_path` is the
@@ -157,8 +174,8 @@ Each shape below is copied from the zod schema named beside it (all under `backe
   not real text: at least 200 characters beyond the item's title. **One saved text per item:** a file that backs
   more than one item (two hidden rows, or a hidden row and a record of another id) must hold the title of every
   item it backs, or G7 fails naming the ids. Save each hidden item's text under its own name (the id with `:`
-  replaced by `_`), never a path copied from the row above. The store-path check applies to `calendar.json` too
-  (G5; hashed); the real-text rule to the hand-read minutes (G5), each `confirmations.json` row (`--check`) and
+  replaced by `_`), never a path copied from the row above. The store-path check applies to every `calendar.json`
+  page too (G5; hashed); the real-text rule to the hand-read minutes (G5), each `confirmations.json` row (`--check`) and
   each known vote (G3).
 - **`second-reader/pass1.json`, `second-reader/pass2.json`** — `SecondTagsSchema` in `agreement.ts`: an object keyed
   by item id, `{ "<id>": { "subject", "topic_key" (a key or "none"), "item_kind" (optional: "policy", "project",
@@ -186,8 +203,9 @@ Each shape below is copied from the zod schema named beside it (all under `backe
 - **`prereg.json`** — `PreregSchema` in `sample.ts`, written by `local:sample prereg` (step 2).
 - **`hand-read.json`, `minuted_items`** must list every item `full.json` holds for that meeting date that had its
   own vote (every `ACTION_ITEM_NAMED` and `ACTION_ITEM_TALLY` item): G5(b) fails on an uncovered id.
-- **`calendar.json`** must hold every meeting date `full.json` holds, and no date outside the file's window; and
-  every date the saved calendar page prints inside the window is a `meetings` row or a `not_meetings` row.
+- **`calendar.json`** must hold every meeting date `full.json` holds, and no date outside the file's window; every
+  meeting row is read as its date on its page; and every date any saved calendar page prints inside the window is a
+  `meetings` row or a `not_meetings` row.
 - **An item's `date`** must equal the date in its id (`<scope>:<date>:<item_no>`): a mismatch is a G1 error.
 
 ## Steps, in order
@@ -383,7 +401,7 @@ today's local date unless `--date` says otherwise.
 It runs all eight gates again from the files (it does not trust `agreement.md`), and writes `trust.json` and
 `TRUST.md`: each gate, its mark, the count examined, the result, the date; the SHA-256 of every file the result
 rests on, including each record text and hidden-item text under `store-staging/`; the codebook version; the rulings applied. Each count is
-printed on its own (G8: each figure's "agree of"; G5: calendar meetings, minuted items and the dates read from the saved calendar page), never summed. It writes `trusted: true` only when all eight pass, and exits 1
+printed on its own (G8: each figure's "agree of"; G5: calendar meetings, minuted items, the calendar pages saved, the meetings read on their page and the dates read from the saved pages), never summed. It writes `trusted: true` only when all eight pass, and exits 1
 otherwise (still writing the files, with `trusted: false`). Any later change to a hashed file, or a hashed file that
 goes missing, makes the trust stale:
 
@@ -419,7 +437,7 @@ A city is trusted only when all eight pass. The marks are copied from the design
 | **G2 Roster** | Every member in the window has a start and an end date (or "sitting"), with mid-term changes (resignation, appointment, death). Each date rests on an official source: the city's member page, the election certification, or the appointing resolution, saved in the store's `jurisdictions/`, opened by G2 and holding each member's surname. No `person_id` names two people; no alias fits another member seated at the same time. | every date sourced; 0 voters off-roster |
 | **G3 Known votes** | At least **two** votes held from a separate source (On the Record, minutes read by hand, a news report) are written to `<city>/known-votes.json` and compared with the file name for name **by the tool**, not by eye. At least **one is a split vote**: a unanimous vote cannot show that two names were swapped. A G5(b) hand-read meeting may supply them, since minutes are a separate source from the feed. | 2 of 2, 1 split |
 | **G4 Planted faults** | In a copy of the file, plant three faults **one at a time**, each built so only its own check can catch it: (1) change one tally and leave the members alone → the tally-against-members check; (2) add a name not on the roster and adjust the tally to stay consistent → the roster check; (3) swap two members' votes on the split known vote (tally unchanged, both on the roster) → the known-vote comparison. Each fault goes on an item the known file does not name when there is one. Each time: assert the fault is present in the copy, run the checks, see them fail, and record **which gate caught it** (TRUST.md prints it). On a deep file whose only roll call is a known vote, a fault planted there counts when any gate catches it; a deep file with no roll call is "not applicable". Then run the clean file and see it pass. | 3 of 3 caught, each by the check named |
-| **G5 Nothing missing** | (a) Every meeting on the city's own calendar in the window is in the file, or listed as a gap with its reason. (b) **Two meetings read by hand** from the official minutes: one drawn by the pre-registered seed, and the meeting with the most No votes (ties: the earliest). Every action item, amendment vote and veto override in those minutes is in the file with the same vote, each with a quote of the minutes; the minutes meet the real-text rule. (c) Every on-topic `ACTION_ITEM_NAMED` item is confirmed as its own agenda item from the agenda. | (a) all meetings accounted for, every file date on the calendar, no calendar date outside the window, every date the saved calendar page prints in the window a meeting or a `not_meetings` row; (b) 0 misses, every own-vote item of the meeting listed; (c) all confirmed |
+| **G5 Nothing missing** | (a) Every meeting on the city's own calendar in the window is in the file, or listed as a gap with its reason. (b) **Two meetings read by hand** from the official minutes: one drawn by the pre-registered seed, and the meeting with the most No votes (ties: the earliest). Every action item, amendment vote and veto override in those minutes is in the file with the same vote, each with a quote of the minutes; the minutes meet the real-text rule. (c) Every on-topic `ACTION_ITEM_NAMED` item is confirmed as its own agenda item from the agenda. | (a) all meetings accounted for, every file date on the calendar, no calendar date outside the window, every meeting row read as its date on its saved page, every date any saved calendar page prints in the window a meeting or a `not_meetings` row; (b) 0 misses, every own-vote item of the meeting listed; (c) all confirmed |
 | **G6 Full text** | Every on-topic item is a `record`, or stays a lead with the reason its text could not be read (a gap, never a zero). | every on-topic item resolved |
 | **G7 Hidden content** | Draw **30** "no topic" items that had their own vote (seeded; all of them if fewer). Fetch and read the full text of each, saved under the store root (the real-text rule: more than its title). | at most **1** is on a topic |
 | **G8 Second reader** | See "G8 — the second reader" below. | 95% / 90% / 90% |

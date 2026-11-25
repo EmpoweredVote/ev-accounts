@@ -134,11 +134,19 @@ one official source for the whole file: the city's own meeting calendar.
 - `calendar.json`: every meeting of {{BODY}} in the window, from the city's own meeting calendar. `source_url`
   is that calendar page; `store_path` is its saved copy. One row per meeting: `printed` is the date exactly as
   the saved page prints it (copy it, weekday and all); `in_file` is `true` when the meeting's items are in your
-  file; otherwise give `gap_reason` (cancelled, minutes not posted, page blocked: say which). The gate reads the
-  saved page for every date it prints ("January 5, 2026", "Jan 5, 2026", "1/5/2026", "01/05/26", "2026-01-05"):
-  each one inside the window must be a meeting row, or go under `not_meetings` with its reason (a meeting
-  cancelled before notice, a holiday, a filing deadline). Save a calendar page that prints its dates in one of
-  those forms (a list view, not a month grid of bare day numbers).
+  file; otherwise give `gap_reason` (cancelled, minutes not posted, page blocked: say which). The gate reads
+  `printed` as a date ("January 5, 2026", "Jan 5, 2026", "1/5/2026", "01/05/26", "01-05-2026", "2026-01-05"), and
+  it must read as the row's date. Save a page that prints its dates in one of those forms (a list view, not a
+  month grid of bare day numbers), as text. If the page prints dates without a year under a year heading ("2026
+  Meeting Schedule"), copy that heading exactly into the row's `year_from`. The gate also reads every date the page
+  prints: each one inside the window must be a meeting row, or go under `not_meetings` with its reason (a meeting
+  cancelled before notice, a holiday, a filing deadline, or the page's own "posted", "amended" or "last updated"
+  date).
+- **More than one page.** When a meeting is not on the regular calendar page — a special meeting posted on its own
+  notice, a window that crosses a year with one calendar page per year, an archive page for earlier years — save
+  that page too and use `pages` instead of `store_path`: `"pages":[{"id":"regular","store_path":"..","label":".."},
+  {"id":"special-2026-01-27","store_path":"..","label":"special meeting notice"}]`, and give every meeting and
+  `not_meetings` row the `page` it is printed on. Every page must be cited by some row.
   ```json
   {"source_url":"..","store_path":"..","meetings":[{"date":"..","printed":"..","in_file":true},{"date":"..","printed":"..","in_file":false,"gap_reason":".."}],
    "not_meetings":[{"date":"..","reason":".."}]}

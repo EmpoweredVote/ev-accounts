@@ -82,7 +82,9 @@ and positions. A file that lacks a vote you know happened is not trusted.
 - **Saved texts.** Every text a verdict rests on (records, hidden items, hand-read minutes, confirmations, known
   votes) meets one real-text rule (`realTextProblems` in `schema.ts`); roster sources must name their members.
   One saved text backs several records or hidden items only when it holds each one's title. The saved calendar
-  page is read for its dates (`calendar.ts`): each one in the window is a `calendar.json` row or a `not_meetings` row.
+  page(s) are read for their dates (`calendar.ts`): every meeting row is read as its date on the page it cites
+  (`year_from` gives a year-less list its year), and every date in the window is a `calendar.json` row or a
+  `not_meetings` row.
 
 ## Trust flow
 
