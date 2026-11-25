@@ -10,8 +10,11 @@
  * reads it as exactly the row's date. The reader reads "January 5, 2026", "Jan 5, 2026", "1/5/2026", "01/05/26",
  * "1-5-2026" and "2026-01-05" (a weekday before them is ignored), after decoding `&nbsp;` and collapsing whitespace.
  * A year-less list ("Tuesday, January 13" under "2026 Meeting Schedule") is read through `year_from`: the heading on
- * the same page that gives the year. That year applies to every year-less "Month D" date after the heading, up to the
- * next heading any row cites, so a year-less meeting missing from calendar.json is still found.
+ * the same page that gives the year. That year applies to every "Month D" after the heading, whatever follows it (a
+ * "2027 …" line under the list does not move it), up to the next heading any row cites, so a year-less meeting
+ * missing from calendar.json is still found. A heading stands where it appears nearest above the rows that cite it
+ * (a bar of year tabs at the top does not move it). A year-less date above the first section has no year: it must
+ * be settled by a row with that month and day, or it is an error.
  *
  * Every date the reader finds inside the window, on any page, must be a calendar.json meeting or be listed under
  * `not_meetings` with a reason. The check compares dates, not meetings: two bodies meeting on one day read as one date.
@@ -62,10 +65,15 @@ const MONTHS: Record<string, number> = {
 };
 // Longest names first, so "sept" is not read as "sep" and "june" not as "jun".
 const MONTH_ALT = Object.keys(MONTHS).sort((a, b) => b.length - a.length).join('|');
-// A year after a named date is 19xx or 20xx, so "January 27 1200 W. Main Street" is a year-less date and an address.
+// Outside a year section, a year after a named date is 19xx or 20xx, so "January 27 1200 W. Main Street" is not dated 1200.
 const NAMED = new RegExp(`\\b(${MONTH_ALT})\\.?\\s+(\\d{1,2})(?:st|nd|rd|th)?,?\\s+((?:19|20)\\d{2})\\b`, 'gi');
-/** "January 13" with no year after it: read only after a year_from heading. */
+/** "January 13" with no year after it, outside any year section: reported, never read (see aboveErrors). */
 const YEARLESS = new RegExp(`\\b(${MONTH_ALT})\\.?\\s+(\\d{1,2})(?:st|nd|rd|th)?\\b(?!,?\\s*(?:19|20)\\d{2}\\b)`, 'gi');
+/**
+ * Any month and day inside a year section: it takes the section's year whatever follows, so "June 23" then a line
+ * "2027 meeting dates …" is still 2026-06-23. (The dated reader may ALSO read it as 2027-06-23: that only adds a date.)
+ */
+const MONTH_DAY = new RegExp(`\\b(${MONTH_ALT})\\.?\\s+(\\d{1,2})(?:st|nd|rd|th)?\\b`, 'gi');
 const NUMERIC = /\b(\d{1,2})\/(\d{1,2})\/(\d{4}|\d{2})\b/g;
 const DASHED = /\b(\d{1,2})-(\d{1,2})-(\d{4})\b/g;
 const ISO = /\b(\d{4})-(\d{2})-(\d{2})\b/g;
@@ -91,10 +99,10 @@ export function readPageDates(text: string): string[] {
   return [...out].sort();
 }
 
-/** Year-less "Month D" dates in already-normalized text, read with the given year. */
+/** Every "Month D" in already-normalized section text, read with the section's year. */
 function readYearless(t: string, year: number): string[] {
   const out = new Set<string>();
-  for (const m of t.matchAll(YEARLESS)) {
+  for (const m of t.matchAll(MONTH_DAY)) {
     const s = iso(year, MONTHS[m[1].toLowerCase()], Number(m[2]));
     if (s) out.add(s);
   }
@@ -106,17 +114,44 @@ const yearsIn = (s: string): number[] => [...s.matchAll(YEAR)].map((m) => Number
 
 interface Section { heading: string; year: number; start: number; end: number }
 
+/** Every index at which `needle` occurs in `hay`. */
+function indexesOf(hay: string, needle: string): number[] {
+  const out: number[] = [];
+  if (!needle) return out;
+  for (let i = hay.indexOf(needle); i >= 0; i = hay.indexOf(needle, i + 1)) out.push(i);
+  return out;
+}
+
 /**
- * The year sections of one normalized page: from the end of each cited heading (its first occurrence) to the start
- * of the next cited heading. A heading not in the page, or holding other than one year, gives no section (its row
- * fails on that).
+ * Where a cited heading stands for a row: the appearance of the heading nearest above the row's `printed` text (its
+ * first appearance after the heading's first appearance). A bar of year tabs at the top of the page repeats every
+ * heading, so the first appearance is not the one the list sits under. Null when `printed` never follows the heading.
  */
-function sectionsOf(page: string, headings: string[]): Section[] {
-  const found = [...new Set(headings)]
-    .map((h) => ({ h, pos: page.indexOf(h), years: yearsIn(h) }))
-    .filter((x) => x.pos >= 0 && x.years.length === 1)
-    .sort((a, b) => a.pos - b.pos);
-  return found.map((x, i) => ({ heading: x.h, year: x.years[0], start: x.pos + x.h.length, end: found[i + 1]?.pos ?? page.length }));
+function anchorFor(page: string, heading: string, printed: string): number | null {
+  const hs = indexesOf(page, heading);
+  if (hs.length === 0) return null;
+  const p = indexesOf(page, printed).find((i) => i >= hs[0] + heading.length);
+  if (p === undefined) return null;
+  return hs.filter((i) => i + heading.length <= p).pop() ?? null;
+}
+
+/**
+ * The year sections of one normalized page. Each cited heading (in the page, holding exactly one year) is anchored
+ * where each row citing it with a `printed` text finds it nearest above; a heading cited by no such row (one that
+ * only ends a section, from a not_meetings row) at its last appearance. A section runs from the end of its anchor to
+ * the next anchor. A heading that fails either test gives no section (its row fails on that).
+ */
+function sectionsOf(page: string, cites: { heading: string; printed?: string }[]): Section[] {
+  const anchors = new Map<number, { heading: string; year: number }>();
+  for (const h of new Set(cites.map((c) => c.heading))) {
+    const years = yearsIn(h);
+    const all = indexesOf(page, h);
+    if (years.length !== 1 || all.length === 0) continue;
+    const at = cites.filter((c) => c.heading === h && c.printed !== undefined).map((c) => anchorFor(page, h, c.printed!)).filter((x): x is number => x !== null);
+    for (const a of at.length > 0 ? at : [all[all.length - 1]]) anchors.set(a, { heading: h, year: years[0] });
+  }
+  const sorted = [...anchors].sort((a, b) => a[0] - b[0]);
+  return sorted.map(([pos, x], i) => ({ heading: x.heading, year: x.year, start: pos + x.heading.length, end: sorted[i + 1]?.[0] ?? page.length }));
 }
 
 /** Every date one page prints: the dated forms anywhere, and year-less dates inside each year section. */
@@ -170,15 +205,15 @@ export function calendarPageCheck(cal: Calendar, pageText: string | Record<strin
   };
 
   // Each page's year sections come from every year_from that a row citing it gives.
-  type Row = { what: string; page: string | null; year_from?: string };
+  type Row = { what: string; date: string; page: string | null; year_from?: string; printed?: string };
   const rows: Row[] = [
-    ...cal.meetings.map((m) => ({ what: m.date, page: pageOf(m.date, m.page), year_from: m.year_from })),
-    ...(cal.not_meetings ?? []).map((n) => ({ what: `not_meetings ${n.date}`, page: pageOf(`not_meetings ${n.date}`, n.page), year_from: n.year_from })),
+    ...cal.meetings.map((m) => ({ what: m.date, date: m.date, page: pageOf(m.date, m.page), year_from: m.year_from, printed: m.printed })),
+    ...(cal.not_meetings ?? []).map((n) => ({ what: `not_meetings ${n.date}`, date: n.date, page: pageOf(`not_meetings ${n.date}`, n.page), year_from: n.year_from })),
   ];
   const sections = new Map<string, Section[]>();
   for (const p of pages) {
-    const hs = rows.filter((r) => r.page === p.id && r.year_from).map((r) => normalizePage(r.year_from!));
-    sections.set(p.id, sectionsOf(texts.get(p.id)!, hs));
+    const cites = rows.filter((r) => r.page === p.id && r.year_from).map((r) => ({ heading: normalizePage(r.year_from!), printed: r.printed === undefined ? undefined : normalizePage(r.printed) }));
+    sections.set(p.id, sectionsOf(texts.get(p.id)!, cites));
   }
   const read = new Map(pages.map((p) => [p.id, readPage(texts.get(p.id)!, sections.get(p.id)!)]));
 
@@ -201,8 +236,9 @@ export function calendarPageCheck(cal: Calendar, pageText: string | Record<strin
     let dates: string[];
     if (m.year_from) {
       const h = normalizePage(m.year_from);
-      const s = sections.get(r.page)!.find((x) => x.heading === h)!;
-      if (!page.slice(s.start, s.end).includes(printed)) {
+      const a = anchorFor(page, h, printed);
+      const s = a === null ? undefined : sections.get(r.page)!.find((x) => x.start === a + h.length && x.heading === h);
+      if (!s || !page.slice(s.start, s.end).includes(printed)) {
         errors.push(`(a) calendar.json ${m.date}: printed "${m.printed}" is not after its year_from heading "${m.year_from}" (before the next heading a row cites) in ${name(r.page)}`);
         return;
       }
@@ -223,6 +259,21 @@ export function calendarPageCheck(cal: Calendar, pageText: string | Record<strin
     meetingsRead++;
   });
   (cal.not_meetings ?? []).forEach((_, i) => { yearOk(rows[cal.meetings.length + i]); });
+
+  // On a page with year sections, a year-less date printed above the first one has no year: it is never read, so it
+  // must be settled by a row with that month and day (a meeting, or a not_meeting), or brought into a section.
+  for (const p of pages) {
+    const first = sections.get(p.id)![0];
+    if (!first) continue;
+    const settled = new Set(rows.filter((r) => r.page === p.id).map((r) => r.date.slice(5)));
+    const said = new Set<string>();
+    for (const m of texts.get(p.id)!.slice(0, first.start - first.heading.length).matchAll(YEARLESS)) {
+      const md = iso(2000, MONTHS[m[1].toLowerCase()], Number(m[2]));
+      if (!md || settled.has(md.slice(5)) || said.has(m[0])) continue;
+      said.add(m[0]);
+      errors.push(`(a) ${name(p.id)} prints "${m[0]}" above its first year_from heading, where no year applies to it: list it as a meeting or under not_meetings with its date, or cite a heading above it in year_from`);
+    }
+  }
 
   const meetingDates = new Set(cal.meetings.map((m) => m.date));
   const notMeetings = new Set<string>();
