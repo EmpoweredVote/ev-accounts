@@ -330,6 +330,26 @@ describe('rollup', () => {
     expect(p.map((x) => [x.member, x.yes, x.no, x.cast])).toEqual([['Ann Smith', 6, 0, 6], ['Bob Smith', 0, 6, 6]]);
   });
 
+  it('Sr. then Jr. in one seat are two people: their votes and patterns are kept apart (fix wave 2)', () => {
+    const f = fixture();
+    const dates = ['2025-12-10', '2025-12-11', '2025-12-12', '2025-12-13', '2025-12-14', '2026-01-10', '2026-01-11', '2026-01-12', '2026-01-13', '2026-01-14'];
+    f.items = dates.map((d, i) => projectItem(i, 'yes', { date: d, members: [{ name: 'Pat Smith', vote: d < '2026' ? 'yes' : 'no' }, { name: 'Bob Beta', vote: 'yes' }], split: d >= '2026' }));
+    const roster: RosterFile = { city: f.city, members: [
+      { name: 'Pat Smith Sr.', seat: 'D5', from: '2020-01-01', to: '2025-12-31', person_id: 'pat-smith-sr', ...src },
+      { name: 'Pat Smith Jr.', seat: 'D5', from: '2026-01-01', to: null, person_id: 'pat-smith-jr', ...src },
+      { name: 'Bob Beta', seat: 'D2', from: '2020-01-01', to: null, ...src },
+    ] };
+    const p = patterns([f], null, [roster]);
+    expect(p.filter((x) => x.member.startsWith('Pat')).map((x) => [x.member, x.yes, x.no, x.cast])).toEqual([['Pat Smith Jr.', 0, 5, 5], ['Pat Smith Sr.', 5, 0, 5]]);
+  });
+
+  it('without a roster, "A. Smith" and "B. Smith" are grouped as two printed names, never one surname', () => {
+    const f = fixture();
+    f.items = Array.from({ length: 6 }, (_, i) => projectItem(i, 'yes', { members: [{ name: 'A. Smith', vote: 'yes' }, { name: 'B. Smith', vote: 'no' }], split: true }));
+    const p = patterns([f], null);
+    expect(p.map((x) => [x.member, x.cast])).toEqual([['A. Smith', 6], ['B. Smith', 6]]);
+  });
+
   it('a printed name the roster cannot resolve makes its pattern provisional, naming the reason', () => {
     const f = patternFile(['yes', 'yes', 'yes', 'yes', 'yes']);
     for (const it of f.items) it.members[0].name = 'Nobody Atall';

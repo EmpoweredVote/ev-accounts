@@ -147,3 +147,91 @@ describe('resolveMember: the one way a printed name becomes a person', () => {
     expect(validateRoster(bad).ok).toBe(false);
   });
 });
+
+/** Fix wave 2, fault 2: a person is the FULL roster name (suffixes and initials kept), or the row's person_id. */
+describe('personKey keeps every token, and person_id overrides it', () => {
+  const src = { source_url: 'u', store_path: 'p' };
+  const srJr: RosterFile = {
+    city: R.city,
+    members: [
+      { name: 'Pat Smith Sr.', seat: 'D5', from: '2020-01-01', to: '2025-12-31', ...src },
+      { name: 'Pat Smith Jr.', seat: 'D5', from: '2026-01-01', to: null, ...src },
+    ],
+  };
+  it('Sr. then Jr. in one seat are two people', () => {
+    const before = resolveMember(srJr, 'Pat Smith', '2025-06-01');
+    const after = resolveMember(srJr, 'Pat Smith', '2026-06-01');
+    expect('member' in before && 'member' in after).toBe(true);
+    if ('member' in before && 'member' in after) expect(personKey(before.member)).not.toBe(personKey(after.member));
+  });
+  it('middle initials and suffixes are part of the key', () => {
+    expect(personKey({ ...srJr.members[0], name: 'Ann B. Smith' })).toBe('ann b smith');
+    expect(personKey(srJr.members[1])).toBe('pat smith jr');
+  });
+  it('identical names with two person_ids are two people', () => {
+    const a = { ...srJr.members[0], name: 'John Lee', person_id: 'john-lee-1' };
+    const b = { ...srJr.members[1], name: 'John Lee', person_id: 'john-lee-2' };
+    expect(personKey(a)).not.toBe(personKey(b));
+    const r: RosterFile = { city: R.city, members: [{ ...a, seat: 'D1', from: '2025-01-01', to: null }, { ...b, seat: 'D2', from: '2025-01-01', to: null }] };
+    expect(validateRoster(r)).toEqual({ ok: true, errors: [] });
+  });
+  it('two rows with one person_id are one person, and may not overlap', () => {
+    const r: RosterFile = { city: R.city, members: [{ ...srJr.members[0], person_id: 'p1' }, { ...srJr.members[1], person_id: 'p1', from: '2025-06-01' }] };
+    expect(personKey(r.members[0])).toBe(personKey(r.members[1]));
+    expect(validateRoster(r).errors.join('\n')).toMatch(/overlapping/);
+  });
+  it('validateRoster: back-to-back terms in one seat differing only by a suffix need a person_id on each', () => {
+    const v = validateRoster(srJr);
+    expect(v.ok).toBe(false);
+    expect(v.errors.join('\n')).toMatch(/Pat Smith Sr\..*Pat Smith Jr\..*person_id/);
+    const noSuffix = structuredClone(srJr);
+    noSuffix.members[0].name = 'Pat Smith';
+    expect(validateRoster(noSuffix).errors.join('\n')).toMatch(/Pat Smith.*Pat Smith Jr\..*person_id/);
+    const withIds = structuredClone(srJr);
+    withIds.members[0].person_id = 'pat-smith-sr';
+    withIds.members[1].person_id = 'pat-smith-jr';
+    expect(validateRoster(withIds)).toEqual({ ok: true, errors: [] });
+  });
+  it('the same full name re-seated back to back is one person and needs no person_id', () => {
+    const r = structuredClone(srJr);
+    r.members[1].name = 'Pat Smith Sr.';
+    expect(validateRoster(r)).toEqual({ ok: true, errors: [] });
+  });
+});
+
+/** Fix wave 2, fault 3: an alias matches only by equality of the whole printed string, every token kept. */
+describe('aliases match the whole printed string only', () => {
+  const src = { source_url: 'u', store_path: 'p' };
+  const r: RosterFile = {
+    city: R.city,
+    members: [
+      { name: 'Bob Smith', seat: 'D1', from: '2025-01-01', to: null, aliases: ['B. Smith'], ...src },
+      { name: 'Ann Smith', seat: 'D2', from: '2025-01-01', to: null, ...src },
+    ],
+  };
+  it('"A. Smith" is Ann, never Bob by his alias', () => {
+    const x = resolveMember(r, 'A. Smith', '2026-01-01');
+    expect('member' in x && x.member.name).toBe('Ann Smith');
+  });
+  it('"Smith" fits both and is an error naming both', () => {
+    const x = resolveMember(r, 'Smith', '2026-01-01');
+    expect('error' in x && x.error).toMatch(/Bob Smith.*Ann Smith/);
+  });
+  it('"B. Smith" and "B Smith" are Bob by the alias', () => {
+    for (const p of ['B. Smith', 'b  smith']) {
+      const x = resolveMember(r, p, '2026-01-01');
+      expect('member' in x && x.member.name).toBe('Bob Smith');
+    }
+  });
+  it('validateRoster: an alias that is a bare surname shared by another seated member is an error', () => {
+    const bad = structuredClone(r);
+    bad.members[0].aliases = ['Smith'];
+    const v = validateRoster(bad);
+    expect(v.ok).toBe(false);
+    expect(v.errors.join('\n')).toMatch(/alias "Smith".*Ann Smith/);
+    // Not seated at an overlapping time: allowed.
+    bad.members[1].from = '2020-01-01';
+    bad.members[1].to = '2024-12-31';
+    expect(validateRoster(bad)).toEqual({ ok: true, errors: [] });
+  });
+});

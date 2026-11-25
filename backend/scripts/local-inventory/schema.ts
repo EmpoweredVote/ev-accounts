@@ -8,7 +8,7 @@
  * Pure: no db.js import, no network, no filesystem.
  */
 import { z } from 'zod';
-import { normName, resolveMember, seatedOn, type RosterFile } from './roster.js';
+import { personKey, resolveMember, seatedOn, type RosterFile } from './roster.js';
 
 const DateSchema = z.string().regex(/^\d{4}-\d{2}-\d{2}$/, 'date must be YYYY-MM-DD');
 
@@ -175,13 +175,13 @@ function strictItemErrors(it: InventoryItem, roster: RosterFile | undefined, rea
     for (const m of it.members) {
       const r = resolveMember(roster, m.name, it.date);
       if ('error' in r) errors.push(`${it.id}: ${r.error}`);
-      else if (matched.has(r.member.name + '|' + r.member.seat)) errors.push(`${it.id}: "${m.name}" is ${r.member.name}, who is already listed on this item`);
-      else matched.add(r.member.name + '|' + r.member.seat);
+      else if (matched.has(personKey(r.member))) errors.push(`${it.id}: "${m.name}" is ${r.member.name}, who is already listed on this item`);
+      else matched.add(personKey(r.member));
     }
     if (it.record_type === 'ACTION_ITEM_NAMED') {
       if (!/partial roll call:/.test(it.notes)) {
         for (const s of seatedOn(roster, it.date)) {
-          if (!matched.has(s.name + '|' + s.seat)) {
+          if (!matched.has(personKey(s))) {
             errors.push(`${it.id}: seated member ${s.name} is missing from the roll call (add "partial roll call:" to notes if the record is partial)`);
           }
         }
@@ -261,16 +261,38 @@ export function validateInventory(file: unknown, topicKeys: string[], opts: Vali
  * G1 across files: the same id in a full and a deep pass file is one item, so its members and votes must be
  * the same in both copies. Readers prefer different copies (G3 the first, the census the text-read one), so a
  * difference would let two gates judge two different votes.
+ *
+ * With a roster, every printed name in both copies is turned into a roster person by resolveMember on the
+ * item's date and the copies are compared person -> vote; a name that does not resolve is an error naming it.
+ * Without one, names are compared exactly as printed (trimmed, case-folded, whitespace collapsed). Never by a
+ * key that collapses to the surname: "A. Smith" and "B. Smith" swapping votes must show.
  */
-export function compareCopies(files: InventoryFile[]): string[] {
+export function compareCopies(files: InventoryFile[], roster?: RosterFile): string[] {
   const errors: string[] = [];
   const seen = new Map<string, { pass: string; key: string }>();
-  const keyOf = (it: InventoryItem) => it.members.map((m) => `${normName(m.name)}=${m.vote}`).sort().join(', ');
+  const keyOf = (it: InventoryItem, pass: string): string | null => {
+    const pairs: string[] = [];
+    let ok = true;
+    for (const m of it.members) {
+      if (!roster) {
+        pairs.push(`${m.name.trim().toLowerCase().replace(/\s+/g, ' ')}=${m.vote}`);
+        continue;
+      }
+      const r = resolveMember(roster, m.name, it.date);
+      if ('error' in r) {
+        errors.push(`${it.id}: in the ${pass} copy, ${r.error}`);
+        ok = false;
+      } else pairs.push(`${r.member.name} [${personKey(r.member)}]=${m.vote}`);
+    }
+    return ok ? pairs.sort().join(', ') : null;
+  };
   for (const f of files) {
     for (const it of f.items) {
-      const held = seen.get(`${f.city.scope}\u0000${it.id}`);
-      const key = keyOf(it);
-      if (!held) seen.set(`${f.city.scope}\u0000${it.id}`, { pass: f.pass, key });
+      const k = `${f.city.scope}\u0000${it.id}`;
+      const key = keyOf(it, f.pass);
+      if (key === null) continue;
+      const held = seen.get(k);
+      if (!held) seen.set(k, { pass: f.pass, key });
       else if (held.key !== key) errors.push(`${it.id}: the ${held.pass} and ${f.pass} copies' members or votes differ ([${held.key}] vs [${key}])`);
     }
   }

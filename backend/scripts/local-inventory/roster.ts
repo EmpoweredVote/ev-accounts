@@ -17,8 +17,17 @@ export const RosterMemberSchema = z.object({
   to: DateSchema.nullable(),
   source_url: z.string().min(1),
   store_path: z.string().min(1),
-  /** Other printed spellings of this person, matched by normName equality only. */
+  /**
+   * Other printed spellings of this person. An alias matches only the whole printed string (`printedForm`
+   * equality, every token kept); it never takes part in the bare-surname or initial-and-surname steps.
+   */
   aliases: z.array(z.string().min(1)).optional(),
+  /**
+   * Who this row is, when the name alone cannot say: two different people with truly identical printed names,
+   * or a father and son in one seat. Rows with the same person_id are one person; without one, the person is the
+   * full roster name.
+   */
+  person_id: z.string().min(1).optional(),
 });
 
 export const RosterFileSchema = z.object({
@@ -68,10 +77,40 @@ function firstInitial(name: string): string {
   return w.length === 0 ? '' : normName(w[0].replace(/\./g, '') + 'x').charAt(0);
 }
 
-/** A person is the normalised roster name: two rows with the same name are one person at different times. */
-export function personKey(m: RosterMember): string {
-  return normName(m.name);
+/**
+ * A printed name with every token kept: accents and case folded, apostrophes deleted, other punctuation to a
+ * space, whitespace collapsed. "B. Smith" and "b smith" are one form; "A. Smith" and "Pat Smith Jr." keep their
+ * initial and suffix. The form an alias is matched in, and the form a person key is built from.
+ */
+export function printedForm(s: string): string {
+  return s
+    .normalize('NFD')
+    .replace(/\p{M}/gu, '')
+    .toLowerCase()
+    .replace(/['\u2018\u2019]/g, '')
+    .replace(/[^a-z0-9\s]/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
 }
+
+/**
+ * A person: the row's `person_id` when it has one, otherwise the FULL roster name (every token, generational
+ * suffix and middle initials kept). Two rows with the same key are one person at different times, so "Pat Smith
+ * Sr." and "Pat Smith Jr." are two people, and two "John Lee"s with different person_ids are two people.
+ */
+export function personKey(m: RosterMember): string {
+  return m.person_id?.trim() ? `id:${m.person_id.trim()}` : printedForm(m.name);
+}
+
+/** The full name with any generational suffix (Jr, Sr, II, III, IV) removed: the part a father and son share. */
+function withoutSuffix(name: string): string {
+  return printedForm(name)
+    .split(' ')
+    .filter((t) => !SUFFIXES.has(t))
+    .join(' ');
+}
+
+const overlaps = (a: RosterMember, b: RosterMember): boolean => (a.to === null || b.from <= a.to) && (b.to === null || a.from <= b.to);
 
 /** Members seated on `date` (YYYY-MM-DD); both bounds inclusive; roster order kept. */
 export function seatedOn(roster: RosterFile, date: string): RosterMember[] {
@@ -82,7 +121,8 @@ export type Resolved = { member: RosterMember } | { error: string };
 
 /**
  * The only way any module turns a printed name into a person. Among the members seated on `date`, in order:
- *   1. the normalised printed name equals the normalised roster name or one of its `aliases`;
+ *   1. the normalised printed name equals the normalised roster name, or the printed string equals one of its
+ *      `aliases` with every token kept (`printedForm`: "B. Smith" never equals "A. Smith");
  *   2. the printed name is ONLY a surname (one word, hyphens allowed — decided from the raw string), equal to
  *      a member's whole surname;
  *   3. the printed name is an initial and a surname, the initial equal to the member's first initial.
@@ -98,7 +138,8 @@ export function resolveMember(roster: RosterFile, printedName: string, date: str
     if (found.length > 1) return { error: `"${printedName}" on ${date} fits ${found.length} seated members${how}: ${found.map((m) => m.name).join(', ')}` };
     return null;
   };
-  const exact = one(seated.filter((m) => normName(m.name) === want || (m.aliases ?? []).some((a) => normName(a) === want)), '');
+  const asPrinted = printedForm(printedName);
+  const exact = one(seated.filter((m) => normName(m.name) === want || (m.aliases ?? []).some((a) => printedForm(a) === asPrinted)), '');
   if (exact) return exact;
   const words = rawWords(printedName);
   if (words.length === 1) {
@@ -128,13 +169,33 @@ export function validateRoster(r: unknown): { ok: boolean; errors: string[] } {
     for (let j = i + 1; j < ms.length; j++) {
       const a = ms[i];
       const b = ms[j];
-      if (normName(a.name) !== normName(b.name)) continue;
-      const aEndsAfterBStarts = a.to === null || b.from <= a.to;
-      const bEndsAfterAStarts = b.to === null || a.from <= b.to;
-      if (aEndsAfterBStarts && bEndsAfterAStarts) {
-        errors.push(`members[${i}] and members[${j}]: "${a.name}" has overlapping dates`);
-      }
+      if (personKey(a) !== personKey(b)) continue;
+      if (overlaps(a, b)) errors.push(`members[${i}] and members[${j}]: "${a.name}" has overlapping dates`);
     }
   }
+  // Back-to-back terms in one seat whose names differ only by a generational suffix (or one has none): by name
+  // alone this could be one person who began or stopped printing "Jr.", or a father and son. Ask, never guess.
+  const bySeat = new Map<string, number[]>();
+  ms.forEach((m, i) => bySeat.set(m.seat, [...(bySeat.get(m.seat) ?? []), i]));
+  for (const [seat, idx] of bySeat) {
+    const order = [...idx].sort((x, y) => ms[x].from.localeCompare(ms[y].from));
+    for (let k = 0; k + 1 < order.length; k++) {
+      const a = ms[order[k]];
+      const b = ms[order[k + 1]];
+      if (a.person_id || b.person_id) continue;
+      if (printedForm(a.name) === printedForm(b.name) || withoutSuffix(a.name) !== withoutSuffix(b.name)) continue;
+      errors.push(`members[${order[k]}] "${a.name}" and members[${order[k + 1]}] "${b.name}" hold seat ${seat} back to back and differ only by a generational suffix: ambiguous by name alone — give each row a person_id`);
+    }
+  }
+  // An alias that is a bare surname another member seated at the same time also carries would name two people.
+  ms.forEach((m, i) => {
+    for (const a of m.aliases ?? []) {
+      if (rawWords(a).length !== 1) continue;
+      for (const o of ms) {
+        if (personKey(o) === personKey(m) || !overlaps(m, o) || surnameOf(o.name) !== normName(a)) continue;
+        errors.push(`members[${i}] ${m.name}: alias "${a}" is a bare surname that ${o.name}, seated at an overlapping time, also has`);
+      }
+    }
+  });
   return { ok: errors.length === 0, errors };
 }

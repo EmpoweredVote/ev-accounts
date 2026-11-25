@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { fixture, memStore, strictFixture } from './fixture.js';
 import { compareCopies, isRecord, validateInventory } from './schema.js';
+import type { RosterFile } from './roster.js';
 
 const TOPICS = ['residential-zoning', 'housing'];
 
@@ -306,5 +307,37 @@ describe('compareCopies (G1: a full and a deep copy of one id must agree)', () =
     const { full, deep } = pair();
     deep.items[0].members[1].name = 'Cy Gamma';
     expect(compareCopies([full, deep])).toHaveLength(1);
+  });
+  // Fix wave 2, fault 1: a key that collapses to the surname hid a swap between two same-surname members.
+  const smiths = () => {
+    const { full, deep } = pair();
+    full.items[0].members = [{ name: 'A. Smith', vote: 'yes' }, { name: 'B. Smith', vote: 'no' }];
+    deep.items[0].members = [{ name: 'A. Smith', vote: 'no' }, { name: 'B. Smith', vote: 'yes' }];
+    const roster: RosterFile = { city: full.city, members: [
+      { name: 'Ann Smith', seat: 'D1', from: '2020-01-01', to: null, source_url: 'u', store_path: 'p' },
+      { name: 'Bob Smith', seat: 'D2', from: '2020-01-01', to: null, source_url: 'u', store_path: 'p' },
+    ] };
+    return { full, deep, roster };
+  };
+  it('with a roster: two same-surname members whose votes are swapped in the deep copy are an error', () => {
+    const { full, deep, roster } = smiths();
+    const e = compareCopies([full, deep], roster);
+    expect(e).toHaveLength(1);
+    expect(e[0]).toMatch(/Ann Smith/);
+  });
+  it('without a roster: the swap is an error too (exact printed names, never a surname key)', () => {
+    const { full, deep } = smiths();
+    expect(compareCopies([full, deep])).toHaveLength(1);
+  });
+  it('with a roster: two spellings of one person in the two copies agree', () => {
+    const { full, deep, roster } = smiths();
+    deep.items[0].members = [{ name: 'Ann Smith', vote: 'yes' }, { name: 'Bob Smith', vote: 'no' }];
+    expect(compareCopies([full, deep], roster)).toEqual([]);
+  });
+  it('with a roster: a printed name that does not resolve is an error naming it', () => {
+    const { full, deep, roster } = smiths();
+    deep.items[0].members = [{ name: 'A. Smith', vote: 'yes' }, { name: 'Smith', vote: 'no' }];
+    const e = compareCopies([full, deep], roster);
+    expect(e.join('\n')).toMatch(/"Smith"/);
   });
 });

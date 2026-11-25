@@ -6,7 +6,7 @@
  * never in the inventory file (spec: "Worked-out Yes votes"). Pure: no network, no filesystem.
  */
 import { z } from 'zod';
-import { normName, personKey, resolveMember, type RosterFile } from './roster.js';
+import { personKey, printedForm, resolveMember, type RosterFile } from './roster.js';
 import type { InventoryItem } from './schema.js';
 
 const DateSchema = z.string().regex(/^\d{4}-\d{2}-\d{2}$/, 'date must be YYYY-MM-DD');
@@ -40,7 +40,8 @@ export type Confirmations = z.infer<typeof ConfirmationsSchema>;
  *
  * With a roster, both sides are turned into roster persons by resolveMember on the item's date (so "Pat
  * Smith" in the minutes confirms "Smith" in the feed), and a name that resolves to nobody is a mismatch.
- * Without one (the inventory table only), printed names are compared by normName, which can only fail closed.
+ * Without one (the inventory table only), printed names are compared with every token kept (`printedForm`),
+ * which can only fail closed.
  */
 export function confirmedVotes(item: InventoryItem, conf: Confirmations | null, roster: RosterFile | null = null): { confirmed: boolean; mismatch: string[] } {
   const rows = conf?.confirmations.filter((c) => c.item_id === item.id) ?? [];
@@ -49,42 +50,41 @@ export function confirmedVotes(item: InventoryItem, conf: Confirmations | null, 
   const mismatch: string[] = [];
   if (rows.length > 1) mismatch.push(`${rows.length} confirmation rows for ${item.id}`);
   const row = rows[0];
-  // A repeated normalised name is reported, never collapsed: the later vote would hide the earlier.
+  // A repeated person is reported, never collapsed: the later vote would hide the earlier.
   const read = (ms: { name: string; vote: string }[], where: string) => {
-    const m = new Map<string, string>();
+    const m = new Map<string, { label: string; vote: string }>();
     for (const x of ms) {
-      let n: string;
+      let key: string;
+      let label: string;
       if (roster) {
         const r = resolveMember(roster, x.name, item.date);
         if ('error' in r) {
           mismatch.push(`${item.id}: in ${where}, ${r.error}`);
           continue;
         }
-        n = r.member.name;
-        if ([...m.keys()].some((k) => normName(k) === personKey(r.member))) {
-          mismatch.push(`${item.id}: duplicate name "${n}" in ${where}`);
-          continue;
-        }
+        key = personKey(r.member);
+        label = r.member.name;
       } else {
-        n = normName(x.name);
-        if (m.has(n)) {
-          mismatch.push(`${item.id}: duplicate name "${n}" in ${where}`);
-          continue;
-        }
+        key = printedForm(x.name);
+        label = `"${key}"`;
       }
-      m.set(n, x.vote);
+      if (m.has(key)) {
+        mismatch.push(`${item.id}: duplicate name ${roster ? `"${label}"` : label} in ${where}`);
+        continue;
+      }
+      m.set(key, { label, vote: x.vote });
     }
     return m;
   };
   const mine = read(item.members, 'the inventory');
   const theirs = read(row.members, 'the confirmed minutes');
-  for (const [n, v] of mine) {
-    const label = roster ? n : `"${n}"`;
-    if (!theirs.has(n)) mismatch.push(`${item.id}: ${label} is in the inventory (${v}) but not in the confirmed minutes`);
-    else if (theirs.get(n) !== v) mismatch.push(`${item.id}: ${label} is ${v} in the inventory but ${theirs.get(n)} in the confirmed minutes`);
+  for (const [k, { label, vote: v }] of mine) {
+    const t = theirs.get(k);
+    if (!t) mismatch.push(`${item.id}: ${label} is in the inventory (${v}) but not in the confirmed minutes`);
+    else if (t.vote !== v) mismatch.push(`${item.id}: ${label} is ${v} in the inventory but ${t.vote} in the confirmed minutes`);
   }
-  for (const [n, v] of theirs) {
-    if (!mine.has(n)) mismatch.push(`${item.id}: ${roster ? n : `"${n}"`} is in the confirmed minutes (${v}) but not in the inventory`);
+  for (const [k, { label, vote: v }] of theirs) {
+    if (!mine.has(k)) mismatch.push(`${item.id}: ${label} is in the confirmed minutes (${v}) but not in the inventory`);
   }
   return { confirmed: mismatch.length === 0, mismatch };
 }

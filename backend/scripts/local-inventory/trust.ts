@@ -201,7 +201,7 @@ export function gather(cityDir: string, topicKeys: string[], date: string, codeb
         errors.push(...validateInventory(raw, topicKeys, { roster, strict: true, readStore }).errors.map((e) => `${s.rel}: ${e}`));
         examined += Array.isArray(raw?.items) ? raw.items.length : 0;
       }
-      errors.push(...compareCopies(files()));
+      errors.push(...compareCopies(files(), roster));
       const texts = [...merged().values()].filter((it) => it.status === 'record').length;
       return { examined, errors, ok: `${examined} items pass the strict rules; ${texts} saved record texts hold their deciding quote` };
     }),

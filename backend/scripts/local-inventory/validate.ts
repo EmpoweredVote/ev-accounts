@@ -86,7 +86,7 @@ function main(argv: string[]): number {
     }
   }
   if (strict && parsed.length > 1) {
-    const diff = compareCopies(parsed);
+    const diff = compareCopies(parsed, roster);
     const ids = new Set(parsed.flatMap((f) => f.items.map((it) => it.id)));
     console.log(`${diff.length === 0 ? 'OK   ' : 'FAIL '} full and deep copies compared (${parsed.length} files, ${ids.size} distinct ids)`);
     for (const e of diff) console.log(`      ${e}`);

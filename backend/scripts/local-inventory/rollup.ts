@@ -24,7 +24,7 @@ import { readFileSync, realpathSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { validateInventory, type InventoryFile, type InventoryItem } from './schema.js';
 import { ConfirmationsSchema, confirmedVotes, countsUnderLocalRule, type Confirmations } from './confirm.js';
-import { normName, personKey, resolveMember, RosterFileSchema, type RosterFile } from './roster.js';
+import { personKey, printedForm, resolveMember, RosterFileSchema, type RosterFile } from './roster.js';
 
 /** The fewest votes a member must have cast for a pattern to exist (LR3). Never tuned. */
 export const PATTERN_MINIMUM = 5;
@@ -88,13 +88,14 @@ export interface Pattern {
 export const NO_ROSTER = 'no roster: grouped by printed name';
 
 /**
- * Who a printed vote name is, for counting: the roster person when the city has a roster, else the normalised
- * printed name (which the caller must mark provisional). `unresolved` carries the resolver's error.
+ * Who a printed vote name is, for counting: the roster person when the city has a roster, else the printed name
+ * with every token kept (`printedForm`, so "A. Smith" and "B. Smith" stay two), which the caller must mark
+ * provisional. `unresolved` carries the resolver's error.
  */
 function who(roster: RosterFile | undefined, name: string, date: string): { key: string; member: string; seat: string; unresolved?: string } {
-  if (!roster) return { key: `printed:${normName(name)}`, member: name, seat: '' };
+  if (!roster) return { key: `printed:${printedForm(name)}`, member: name, seat: '' };
   const r = resolveMember(roster, name, date);
-  if ('error' in r) return { key: `unresolved:${normName(name)}`, member: name, seat: '', unresolved: r.error };
+  if ('error' in r) return { key: `unresolved:${printedForm(name)}`, member: name, seat: '', unresolved: r.error };
   return { key: `person:${personKey(r.member)}`, member: r.member.name, seat: r.member.seat };
 }
 
