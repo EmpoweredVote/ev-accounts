@@ -1,0 +1,272 @@
+import { describe, it, expect } from 'vitest';
+import { mkdtempSync, writeFileSync, readFileSync, existsSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { fixture } from './fixture.js';
+import type { InventoryFile, InventoryItem } from './schema.js';
+import {
+  PreregSchema,
+  preregHash,
+  rng,
+  drawSecondReader,
+  drawHidden,
+  pickHandReadMeetings,
+  pass1Worklist,
+  pass2Worklist,
+  runDraw,
+  type Prereg,
+} from './sample.js';
+
+function prereg(over: Record<string, unknown> = {}): Prereg {
+  return PreregSchema.parse({
+    city_scope: 'place:1800001',
+    codebook_version: 'v1',
+    seed: 'seed-one',
+    quotas: { on_topic: 40, none_own_vote: 40, consent: 20 },
+    hidden_sample: 30,
+    marks: { none_kept: 0.95, same_topic: 0.9, same_kind: 0.9, hidden_max_on_topic: 1, small_stratum: 20, pattern_min: 5 },
+    hand_read: 'one seeded, plus the meeting with the most No votes (ties: earliest)',
+    excluded_ids: [],
+    ...over,
+  });
+}
+
+function item(n: number, over: Partial<InventoryItem>): InventoryItem {
+  const base = fixture().items[0];
+  const day = String((n % 20) + 1).padStart(2, '0');
+  return {
+    ...base,
+    id: `place:1800001:2026-06-${day}:I${n}`,
+    date: `2026-06-${day}`,
+    item_no: `I${n}`,
+    title: `Item ${n}`,
+    ...over,
+  };
+}
+
+/** 200 items: 60 on-topic named, 60 none named, 40 none tally, 40 consent (half on-topic keyed). */
+function synth(): InventoryFile {
+  const f = fixture();
+  const items: InventoryItem[] = [];
+  let n = 0;
+  for (let i = 0; i < 60; i++) items.push(item(n++, { topic_key: 'residential-zoning', record_type: 'ACTION_ITEM_NAMED', status: 'record' }));
+  for (let i = 0; i < 60; i++) items.push(item(n++, { topic_key: 'none', record_type: 'ACTION_ITEM_NAMED' }));
+  for (let i = 0; i < 40; i++) items.push(item(n++, { topic_key: 'none', record_type: 'ACTION_ITEM_TALLY' }));
+  for (let i = 0; i < 40; i++) items.push(item(n++, { topic_key: i % 2 ? 'none' : 'taxes', record_type: 'CONSENT' }));
+  f.items = items;
+  return f;
+}
+
+const byId = (f: InventoryFile) => new Map(f.items.map((i) => [i.id, i]));
+
+describe('PreregSchema', () => {
+  it('parses the registered marks', () => {
+    expect(prereg().marks.none_kept).toBe(0.95);
+  });
+  it('rejects a prereg with none_kept 0.9', () => {
+    expect(() => prereg({ marks: { none_kept: 0.9, same_topic: 0.9, same_kind: 0.9, hidden_max_on_topic: 1, small_stratum: 20, pattern_min: 5 } })).toThrow();
+  });
+  it('rejects other quotas and a changed hand_read sentence', () => {
+    expect(() => prereg({ quotas: { on_topic: 41, none_own_vote: 40, consent: 20 } })).toThrow();
+    expect(() => prereg({ hand_read: 'two seeded' })).toThrow();
+  });
+});
+
+describe('preregHash and rng', () => {
+  it('hashes exact bytes as SHA-256 hex', () => {
+    expect(preregHash('abc')).toBe('ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad');
+    expect(preregHash('abc ')).not.toBe(preregHash('abc'));
+  });
+  it('rng is deterministic, in [0,1), and seed-sensitive', () => {
+    const a = rng('x');
+    const b = rng('x');
+    const seqA = Array.from({ length: 5 }, () => a());
+    expect(seqA).toEqual(Array.from({ length: 5 }, () => b()));
+    expect(seqA.every((v) => v >= 0 && v < 1)).toBe(true);
+    const c = rng('y');
+    expect(Array.from({ length: 5 }, () => c())).not.toEqual(seqA);
+  });
+});
+
+describe('drawSecondReader', () => {
+  it('same seed gives the same draw; a different seed differs', () => {
+    const f = synth();
+    const d1 = drawSecondReader(f, null, prereg());
+    expect(drawSecondReader(f, null, prereg())).toEqual(d1);
+    expect(drawSecondReader(f, null, prereg({ seed: 'seed-two' }))).not.toEqual(d1);
+  });
+  it('respects quotas and keeps the strata disjoint and correctly typed', () => {
+    const f = synth();
+    const d = drawSecondReader(f, null, prereg());
+    console.log(`strata drawn: on_topic ${d.on_topic.length}, none_own_vote ${d.none_own_vote.length}, consent ${d.consent.length}`);
+    expect(d.on_topic).toHaveLength(40);
+    expect(d.none_own_vote).toHaveLength(40);
+    expect(d.consent).toHaveLength(20);
+    const m = byId(f);
+    for (const id of d.on_topic) {
+      expect(m.get(id)!.topic_key).not.toBe('none');
+      expect(m.get(id)!.record_type).not.toBe('CONSENT');
+    }
+    for (const id of d.none_own_vote) {
+      expect(m.get(id)!.topic_key).toBe('none');
+      expect(['ACTION_ITEM_NAMED', 'ACTION_ITEM_TALLY']).toContain(m.get(id)!.record_type);
+    }
+    for (const id of d.consent) expect(m.get(id)!.record_type).toBe('CONSENT');
+    const all = [...d.on_topic, ...d.none_own_vote, ...d.consent];
+    expect(new Set(all).size).toBe(all.length);
+  });
+  it('returns a small on-topic stratum whole (12 items)', () => {
+    const f = synth();
+    f.items = [...f.items.filter((i) => i.topic_key === 'none' || i.record_type === 'CONSENT'), ...f.items.filter((i) => i.topic_key !== 'none' && i.record_type !== 'CONSENT').slice(0, 12)];
+    const d = drawSecondReader(f, null, prereg());
+    expect(d.on_topic).toHaveLength(12);
+  });
+  it('returns [] for an empty consent stratum', () => {
+    const f = synth();
+    f.items = f.items.filter((i) => i.record_type !== 'CONSENT');
+    expect(drawSecondReader(f, null, prereg()).consent).toEqual([]);
+  });
+  it('never draws an excluded id', () => {
+    const f = synth();
+    const base = drawSecondReader(f, null, prereg());
+    const excluded = [...base.on_topic, ...base.none_own_vote, ...base.consent];
+    const d = drawSecondReader(f, null, prereg({ excluded_ids: excluded }));
+    for (const id of [...d.on_topic, ...d.none_own_vote, ...d.consent]) expect(excluded).not.toContain(id);
+    expect(d.on_topic).toHaveLength(20); // 60 in the stratum, 40 excluded
+  });
+  it('takes on-topic items from full and deep, deduplicated by id; other strata from full only', () => {
+    const full = synth();
+    const deep = { ...synth(), pass: 'deep' as const };
+    const extra = item(900, { topic_key: 'taxes', record_type: 'ACTION_ITEM_NAMED' });
+    const noneExtra = item(901, { topic_key: 'none', record_type: 'ACTION_ITEM_NAMED' });
+    deep.items = [...deep.items.slice(0, 5), extra, noneExtra];
+    full.items = full.items.filter((i) => i.topic_key === 'none' || i.record_type === 'CONSENT');
+    const d = drawSecondReader(full, deep, prereg());
+    expect(d.on_topic).toContain(extra.id);
+    expect(new Set(d.on_topic).size).toBe(d.on_topic.length);
+    expect([...d.none_own_vote, ...d.consent]).not.toContain(noneExtra.id);
+  });
+});
+
+describe('drawHidden', () => {
+  it('draws 30 none own-vote ids, reproducibly, with its own seed', () => {
+    const f = synth();
+    const h = drawHidden(f, prereg());
+    expect(h).toHaveLength(30);
+    expect(drawHidden(f, prereg())).toEqual(h);
+    const m = byId(f);
+    for (const id of h) expect(m.get(id)!.topic_key).toBe('none');
+    expect(drawHidden(f, prereg({ seed: 'seed-two' }))).not.toEqual(h);
+  });
+  it('never draws an excluded id', () => {
+    const f = synth();
+    const h = drawHidden(f, prereg());
+    const h2 = drawHidden(f, prereg({ excluded_ids: h }));
+    for (const id of h2) expect(h).not.toContain(id);
+  });
+});
+
+describe('pickHandReadMeetings', () => {
+  function meetings(): InventoryFile {
+    const f = fixture();
+    const mk = (date: string, no: number, k: number) =>
+      item(k, {
+        date,
+        id: `place:1800001:${date}:M${k}`,
+        members: Array.from({ length: no }, (_, i) => ({ name: `M${i}`, vote: 'no' as const })),
+      });
+    f.items = [mk('2026-03-01', 2, 1), mk('2026-02-01', 2, 2), mk('2026-04-01', 1, 3), mk('2026-05-01', 0, 4), mk('2026-02-01', 0, 5)];
+    return f;
+  }
+  it('most_no tie goes to the earliest date, and seeded is a different date', () => {
+    const r = pickHandReadMeetings(meetings(), prereg());
+    expect(r.most_no).toBe('2026-02-01');
+    expect(r.seeded).not.toBe('2026-02-01');
+    expect(['2026-03-01', '2026-04-01', '2026-05-01']).toContain(r.seeded);
+    expect(pickHandReadMeetings(meetings(), prereg())).toEqual(r);
+  });
+  it('sums No votes across a date, not per item', () => {
+    const f = meetings();
+    f.items = f.items.filter((i) => i.id.endsWith(':M1') || i.id.endsWith(':M2') || i.id.endsWith(':M3') || i.id.endsWith(':M5'));
+    f.items.push(item(7, { date: '2026-04-01', id: 'place:1800001:2026-04-01:M7', members: [{ name: 'A', vote: 'no' }, { name: 'B', vote: 'no' }] }));
+    expect(pickHandReadMeetings(f, prereg()).most_no).toBe('2026-04-01');
+  });
+  it('with one date returns it as most_no and throws for the seeded pick', () => {
+    const f = fixture();
+    expect(() => pickHandReadMeetings(f, prereg())).toThrow(/need at least two meeting dates/);
+  });
+});
+
+describe('worklists', () => {
+  const noLeak = ['topic_key', 'subject', 'item_kind', 'status', 'notes', 'record_type'];
+  it('pass 1 rows carry exactly id, date, title, summary', () => {
+    const items = [item(1, { summary: 'S one' }), item(2, {}), item(3, { topic_key: 'none' })];
+    const rows = pass1Worklist(items, rng('w'));
+    expect(rows).toHaveLength(3);
+    for (const r of rows) {
+      expect(Object.keys(r)).toEqual(['id', 'date', 'title', 'summary']);
+      for (const k of noLeak) expect(Object.keys(r)).not.toContain(k);
+    }
+    expect(rows.find((r) => r.id === items[1].id)!.summary).toBe('');
+    expect(rows.find((r) => r.id === items[0].id)!.summary).toBe('S one');
+  });
+  it('pass 2 rows carry exactly id, date, title, text_store_path; missing text is reported', () => {
+    const items = [item(1, { text_store_path: 'a/1.txt' }), item(2, { text_store_path: 'a/2.txt' }), item(3, { text_store_path: undefined })];
+    const { rows, missing_text } = pass2Worklist(items, rng('w'));
+    expect(rows).toHaveLength(2);
+    for (const r of rows) expect(Object.keys(r)).toEqual(['id', 'date', 'title', 'text_store_path']);
+    expect(missing_text).toEqual([items[2].id]);
+  });
+  it('shuffles reproducibly with the same order function seed, and does not mutate the input', () => {
+    const items = Array.from({ length: 30 }, (_, i) => item(i, { summary: 'x' }));
+    const copy = items.map((i) => i.id);
+    const a = pass1Worklist(items, rng('w')).map((r) => r.id);
+    expect(pass1Worklist(items, rng('w')).map((r) => r.id)).toEqual(a);
+    expect(a).not.toEqual(copy);
+    expect(items.map((i) => i.id)).toEqual(copy);
+  });
+});
+
+describe('runDraw', () => {
+  function setup(opts: { shaFile?: string | null } = {}) {
+    const dir = mkdtempSync(join(tmpdir(), 'sample-'));
+    const p = prereg();
+    const preregText = JSON.stringify(p, null, 2) + '\n';
+    const preregPath = join(dir, 'prereg.json');
+    writeFileSync(preregPath, preregText);
+    const shaPath = join(dir, 'prereg.sha256');
+    if (opts.shaFile !== null) writeFileSync(shaPath, (opts.shaFile ?? preregHash(preregText)) + '\n');
+    const fullPath = join(dir, 'full.json');
+    writeFileSync(fullPath, JSON.stringify(synth()));
+    const out = join(dir, 'out');
+    return { dir, preregPath, shaPath, fullPath, out };
+  }
+  it('writes draw.json and both worklists when the hash matches', () => {
+    const s = setup();
+    const code = runDraw({ prereg: s.preregPath, preregSha: s.shaPath, full: s.fullPath, out: s.out });
+    expect(code).toBe(0);
+    const draw = JSON.parse(readFileSync(join(s.out, 'draw.json'), 'utf8'));
+    expect(draw.prereg_sha256).toBe(readFileSync(s.shaPath, 'utf8').trim());
+    expect(draw.second_reader.on_topic).toHaveLength(40);
+    expect(draw.hidden).toHaveLength(30);
+    expect(Object.keys(draw.hand_read)).toEqual(['seeded', 'most_no']);
+    const p1 = JSON.parse(readFileSync(join(s.out, 'pass1-worklist.json'), 'utf8'));
+    expect(p1).toHaveLength(100);
+    const p2 = JSON.parse(readFileSync(join(s.out, 'pass2-worklist.json'), 'utf8'));
+    expect(p2.rows.length + p2.missing_text.length).toBeGreaterThan(0);
+    // re-running gives byte-identical output
+    const first = readFileSync(join(s.out, 'draw.json'), 'utf8');
+    runDraw({ prereg: s.preregPath, preregSha: s.shaPath, full: s.fullPath, out: s.out });
+    expect(readFileSync(join(s.out, 'draw.json'), 'utf8')).toBe(first);
+  });
+  it('refuses with exit 1 on a hash mismatch and writes nothing', () => {
+    const s = setup({ shaFile: 'deadbeef' });
+    expect(runDraw({ prereg: s.preregPath, preregSha: s.shaPath, full: s.fullPath, out: s.out })).toBe(1);
+    expect(existsSync(join(s.out, 'draw.json'))).toBe(false);
+  });
+  it('refuses with exit 1 when the hash file is missing', () => {
+    const s = setup({ shaFile: null });
+    expect(runDraw({ prereg: s.preregPath, preregSha: s.shaPath, full: s.fullPath, out: s.out })).toBe(1);
+    expect(existsSync(join(s.out, 'draw.json'))).toBe(false);
+  });
+});
