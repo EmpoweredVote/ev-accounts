@@ -2,14 +2,20 @@
  * trust.ts — the per-city trust file: gather G1-G8 from the files in a city folder, hash the inputs,
  * write trust.json and TRUST.md, and later say whether that trust has gone stale.
  *
- *   npx tsx scripts/local-inventory/trust.ts write --city <abs dir> --topics <abs topics.json> --codebook <abs local-inventory-tagging.md> [--rulings a,b] [--date YYYY-MM-DD]
+ *   npx tsx scripts/local-inventory/trust.ts write --city <abs dir> --topics <abs topics.json> --codebook <abs local-inventory-tagging.md> \
+ *     --transcript-pass1 <abs jsonl> --transcript-pass2 <abs jsonl> [--rulings a,b] [--date YYYY-MM-DD]
  *   npx tsx scripts/local-inventory/trust.ts --check --city <abs dir> --topics <abs topics.json> --codebook <abs local-inventory-tagging.md>
  *
  * The codebook pins the pre-registration: its version must equal prereg.codebook_version and every worked-case
  * id it lists must be in prereg.excluded_ids. `--check` reports a codebook of another major version, a changed
  * topic list, and a confirmations.json that disagrees with the inventory as problems (each makes the city
- * untrusted). A record's saved text, a hidden item's saved text and both blindness-check outputs are read and
- * hashed, under `<city>/store-staging` and `<city>/second-reader`.
+ * untrusted). A record's saved text, a hidden item's saved text, the hand-read minutes and the calendar page are
+ * read and hashed, under `<city>/store-staging`.
+ *
+ * Blindness: `write` runs the blindness check itself (blindness.ts, over the library behind
+ * topic-blindness-check) on the two second readers' transcripts, with forbid lists built in code, and records per
+ * pass the transcript's SHA-256, the tool calls scanned, the forbid list and the verdict. `--check` does not
+ * re-read the transcripts (they live outside the city folder and may be gone); it trusts what `write` recorded.
  *
  * Every gate calls the module that owns its logic (schema, roster, known, plant, sample, agreement); this
  * file only reads the files, hands them over and records the count each gate examined. A missing or
@@ -23,7 +29,8 @@ import { existsSync, readFileSync, realpathSync, writeFileSync } from 'node:fs';
 import { isAbsolute, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { z } from 'zod';
-import { agreement, DrawSchema, ResolvedSchema, SecondTagsSchema } from './agreement.js';
+import { agreement, DrawSchema, HiddenRulingsSchema, ResolvedSchema, SecondTagsSchema } from './agreement.js';
+import { checkBlindness, type PassBlindness } from './blindness.js';
 import { majorOf, parseCodebook, type Codebook } from './codebook.js';
 import { ConfirmationsSchema, confirmedVotes } from './confirm.js';
 import { compareKnownVotes, KnownVotesSchema } from './known.js';
@@ -55,6 +62,8 @@ export interface TrustFile {
   limits: string[];
   /** SHA-256 of the topic list file G1 and G6 were judged against. */
   topics_sha256?: string;
+  /** The blindness check `write` ran on each second reader's transcript. `--check` trusts this record. */
+  blindness?: PassBlindness[];
 }
 
 export const LIMITS = ['Two names swapped on a vote that is not a known vote are caught only by the hand-read meetings.'];
@@ -63,19 +72,17 @@ const GATES: GateId[] = ['G1', 'G2', 'G3', 'G4', 'G5', 'G6', 'G7', 'G8'];
 export const HASHED_FILES = [
   'full.json', 'deep.json', 'roster.json', 'known-votes.json', 'prereg.json', 'prereg.sha256', 'draw/draw.json',
   'second-reader/pass1.json', 'second-reader/pass2.json', 'second-reader/agreement.md', 'second-reader/resolved.json',
-  'second-reader/disagreements.md', 'second-reader/blindness-pass1.txt', 'second-reader/blindness-pass2.txt',
-  'hand-read.json', 'hidden.json', 'calendar.json',
+  'second-reader/disagreements.md', 'second-reader/hidden-rulings.json', 'hand-read.json', 'hidden.json', 'calendar.json',
 ];
 
 /** Files a trusted city must have hashed, whatever else it holds. */
 export const REQUIRED_HASHES = [
   'full.json', 'roster.json', 'prereg.json', 'prereg.sha256', 'draw/draw.json', 'second-reader/pass1.json',
   'second-reader/pass2.json', 'known-votes.json', 'hand-read.json', 'calendar.json', 'hidden.json',
-  'second-reader/blindness-pass1.txt', 'second-reader/blindness-pass2.txt',
 ];
 
-/** The first line `topic-blindness-check --out` writes on a pass (backend/scripts/lib/blindnessCheck.ts `summarise`). */
-const BLINDNESS_PASS = /^PASS \((\d+) tool calls scanned, (\d+) lines skipped\)$/;
+/** One line in TRUST.md: what `--check` can and cannot know about blindness. */
+export const BLINDNESS_NOTE = 'Blindness was checked by `local:trust write` from the transcripts; `--check` does not re-read them (they live outside the city folder and may be gone) and trusts this record.';
 
 export const sha256File = (path: string): string => createHash('sha256').update(readFileSync(path)).digest('hex');
 
@@ -159,7 +166,12 @@ function looseRoster(s: Slot<unknown>): RosterFile {
   return raw as RosterFile;
 }
 
-export function gather(cityDir: string, topicKeys: string[], date: string, codebook: Codebook): GateResult[] {
+export interface GatherOptions {
+  /** The blindness check on each pass's transcript (checkBlindness). Without both PASSing, G8 fails. */
+  blindness?: PassBlindness[];
+}
+
+export function gather(cityDir: string, topicKeys: string[], date: string, codebook: Codebook, opts: GatherOptions = {}): GateResult[] {
   const fullRaw = slot(cityDir, 'full.json');
   const deepRaw = slot(cityDir, 'deep.json');
   const full = parsed(fullRaw, InventoryFileSchema);
@@ -174,7 +186,7 @@ export function gather(cityDir: string, topicKeys: string[], date: string, codeb
   const pass2 = parsed(slot(cityDir, 'second-reader/pass2.json'), SecondTagsSchema);
   const resolved = parsed(slot(cityDir, 'second-reader/resolved.json'), ResolvedSchema);
   const disagreementsMd = slot(cityDir, 'second-reader/disagreements.md', 'text');
-  const blind = (['1', '2'] as const).map((n) => slot(cityDir, `second-reader/blindness-pass${n}.txt`, 'text'));
+  const hiddenRulings = parsed(slot(cityDir, 'second-reader/hidden-rulings.json'), HiddenRulingsSchema);
   const readStore = storeReader(join(cityDir, STORE_DIR));
   const hand = parsed(slot(cityDir, 'hand-read.json'), HandReadSchema);
   const calendar = parsed(slot(cityDir, 'calendar.json'), CalendarSchema);
@@ -348,19 +360,19 @@ export function gather(cityDir: string, topicKeys: string[], date: string, codeb
       const mismatches = (['second_reader', 'hidden', 'hand_read'] as const).map(drawMismatch).filter((x): x is string => x !== null);
       if (mismatches.length > 0) return { examined: 0, errors: mismatches, ok: '' };
       const errors: string[] = [];
-      // A forbidden read voids a pass: each blindness check must have run and passed, on a real transcript.
-      for (const b of blind) {
-        const first = b.err !== undefined ? null : String(b.v).split('\n')[0].trim();
-        const m = first === null ? null : BLINDNESS_PASS.exec(first);
-        if (b.err !== undefined) errors.push(`${b.rel}: ${b.err} — run topic:blindness-check on that pass's transcript`);
-        else if (!m) errors.push(`${b.rel}: the blindness check did not pass (first line ${JSON.stringify(first)})`);
-        else if (Number(m[1]) === 0) errors.push(`${b.rel}: 0 tool calls scanned — the transcript proves nothing`);
+      // A forbidden read voids a pass: each blindness check must have run here, on this pass's own transcript.
+      for (const n of [1, 2] as const) {
+        const b = opts.blindness?.find((x) => x.pass === n);
+        if (!b) errors.push(`blindness pass ${n}: no transcript was checked — give local:trust write --transcript-pass${n} <abs jsonl>`);
+        else if (b.verdict !== 'PASS') errors.push(`blindness pass ${n}: ${b.verdict} — ${b.detail.split('\n').slice(0, 2).join(' / ')}`);
+        else if (b.tool_calls === 0) errors.push(`blindness pass ${n}: 0 tool calls scanned — the transcript proves nothing`);
       }
       const ruledList = getOptional(resolved) ?? [];
       const r = agreement([...merged().values()], get(draw), get(pass1), get(pass2), {
         resolved: ruledList,
         disagreementsMd: disagreementsMd.absent ? null : String(get(disagreementsMd)),
         hidden: getOptional(hidden)?.results ?? [],
+        hiddenRulings: getOptional(hiddenRulings) ?? [],
       });
       const ruled = new Set(ruledList.map((x) => x.id));
       if (!r.ok) {
@@ -371,6 +383,7 @@ export function gather(cityDir: string, topicKeys: string[], date: string, codeb
       const drawn = new Set([...get(draw).second_reader.on_topic, ...get(draw).second_reader.none_own_vote, ...get(draw).second_reader.consent, ...get(draw).hidden]);
       const counts: Record<string, string> = Object.fromEntries(r.figures.map((x) => [x.name, `${x.agree} of ${x.of}`]));
       counts['hidden items read in pass 2'] = `${get(draw).hidden.length - r.reported.hidden_missing.length} of ${get(draw).hidden.length}`;
+      for (const b of opts.blindness ?? []) counts[`blindness pass ${b.pass}`] = `${b.tool_calls} tool calls scanned`;
       return { examined: drawn.size, counts, errors, ok: `${r.figures.map((x) => `${x.name} ${x.agree} of ${x.of} (${x.verdict})`).join('; ')}; both blindness checks passed` };
     }),
   ];
@@ -403,12 +416,12 @@ export function storeTextFiles(cityDir: string): string[] {
   return [...out].filter((rel) => insideStore(rel)).map(storeFile).filter((rel) => existsSync(join(cityDir, rel))).sort();
 }
 
-export function writeTrust(cityDir: string, results: GateResult[], meta: { codebook_version: string; rulings: string[]; date: string; topics_sha256?: string }): TrustFile {
+export function writeTrust(cityDir: string, results: GateResult[], meta: { codebook_version: string; rulings: string[]; date: string; topics_sha256?: string; blindness?: PassBlindness[] }): TrustFile {
   const trusted = GATES.every((g) => results.some((r) => r.gate === g && r.pass));
   const hashes: Record<string, string> = {};
   for (const rel of HASHED_FILES) if (existsSync(join(cityDir, rel))) hashes[rel] = sha256File(join(cityDir, rel));
   for (const rel of storeTextFiles(cityDir)) hashes[rel] = sha256File(join(cityDir, rel));
-  const t: TrustFile = { trusted, gates: results, hashes, codebook_version: meta.codebook_version, rulings: meta.rulings, written_at: meta.date, limits: LIMITS, ...(meta.topics_sha256 ? { topics_sha256: meta.topics_sha256 } : {}) };
+  const t: TrustFile = { trusted, gates: results, hashes, codebook_version: meta.codebook_version, rulings: meta.rulings, written_at: meta.date, limits: LIMITS, ...(meta.topics_sha256 ? { topics_sha256: meta.topics_sha256 } : {}), ...(meta.blindness ? { blindness: meta.blindness } : {}) };
   writeFileSync(join(cityDir, 'trust.json'), JSON.stringify(t, null, 2) + '\n');
   const cell = (s: string) => s.replace(/\|/g, '/').replace(/\n/g, ' ');
   const md = [
@@ -417,6 +430,10 @@ export function writeTrust(cityDir: string, results: GateResult[], meta: { codeb
     '| gate | mark | examined | result | detail |', '|---|---|---|---|---|',
     // Each count on its own: a gate with several counts prints them one by one, never a sum.
     ...results.map((r) => `| ${r.gate} | ${cell(r.mark)} | ${r.counts ? cell(Object.entries(r.counts).map(([k, v]) => `${k} ${v}`).join('; ')) : r.examined} | ${r.pass ? 'pass' : 'FAIL'} | ${cell(r.detail)} |`),
+    '', '## Blindness (G8)', '',
+    ...(meta.blindness ?? []).map((b) => `- pass ${b.pass}: ${b.verdict}, ${b.tool_calls} tool calls scanned, ${b.forbid.length} forbidden paths; transcript sha256 ${b.transcript_sha256 || '(none)'}`),
+    ...((meta.blindness ?? []).length === 0 ? ['- none checked'] : []),
+    BLINDNESS_NOTE,
     '', '## Hashes (SHA-256)', '', ...Object.entries(hashes).map(([k, v]) => `- ${k}: ${v}`),
     '', '## Limits', '', ...LIMITS.map((l) => `- ${l}`), '',
   ];
@@ -478,6 +495,13 @@ export function checkTrust(cityDir: string, topicsPath: string, codebook: Codebo
   if (typeof t.codebook_version !== 'string') problems.push('trust.json does not record the codebook version');
   else if (majorOf(t.codebook_version) !== majorOf(codebook.version)) {
     problems.push(`trust.json was written under codebook ${t.codebook_version}; the codebook is now ${codebook.version} (a new major version: re-tag and re-run G8)`);
+  }
+  // Blindness is not re-checked (the transcripts may be gone): the record write made must show two PASSes.
+  const blind = Array.isArray(t.blindness) ? t.blindness : [];
+  for (const n of [1, 2]) {
+    const b = blind.find((x) => x?.pass === n);
+    if (!b) problems.push(`trust.json does not record the blindness check for pass ${n}`);
+    else if (b.verdict !== 'PASS' || !(b.tool_calls > 0)) problems.push(`trust.json records the pass-${n} blindness check as ${b.verdict} over ${b.tool_calls} tool calls`);
   }
   problems.push(...confirmationProblems(read, storeReader(join(cityDir, STORE_DIR))));
   const missingHash = REQUIRED_HASHES.some((rel) => !(rel in hashes));
@@ -564,8 +588,9 @@ export function main(argv: string[], log: (s: string) => void = console.log, tod
     else log(`STALE: trusted once, but ${r.stale.length} file(s) changed since`);
     return fresh ? 0 : 1;
   }
-  if (argv[0] !== 'write' || !city || !topicsPath || !codebookPath) {
-    log('usage: trust.ts write --city <abs dir> --topics <abs topics.json> --codebook <abs local-inventory-tagging.md> [--rulings a,b] [--date YYYY-MM-DD]');
+  const transcripts = [flag(argv, '--transcript-pass1'), flag(argv, '--transcript-pass2')];
+  if (argv[0] !== 'write' || !city || !topicsPath || !codebookPath || transcripts.some((x) => !x)) {
+    log('usage: trust.ts write --city <abs dir> --topics <abs topics.json> --codebook <abs local-inventory-tagging.md> --transcript-pass1 <abs jsonl> --transcript-pass2 <abs jsonl> [--rulings a,b] [--date YYYY-MM-DD]');
     return 2;
   }
   let topics: string[];
@@ -578,9 +603,11 @@ export function main(argv: string[], log: (s: string) => void = console.log, tod
     return 2;
   }
   const date = flag(argv, '--date') ?? today();
-  const results = gather(city, topics, date, codebook);
+  const blindness = ([1, 2] as const).map((n) => checkBlindness(city, n, transcripts[n - 1]!));
+  for (const b of blindness) log(`blindness pass ${b.pass}: ${b.verdict} — ${b.tool_calls} tool calls scanned, ${b.forbid.length} forbidden paths — ${b.detail.split('\n')[0]}`);
+  const results = gather(city, topics, date, codebook, { blindness });
   for (const r of results) log(`${r.gate} ${r.pass ? 'PASS' : 'FAIL'} — examined ${r.counts ? Object.entries(r.counts).map(([k, v]) => `${k} ${v}`).join('; ') : r.examined} — ${r.detail}`);
-  const t = writeTrust(city, results, { codebook_version: codebook.version, rulings: (flag(argv, '--rulings') ?? '').split(',').filter(Boolean), date, topics_sha256: sha256File(topicsPath) });
+  const t = writeTrust(city, results, { codebook_version: codebook.version, rulings: (flag(argv, '--rulings') ?? '').split(',').filter(Boolean), date, topics_sha256: sha256File(topicsPath), blindness });
   log(t.trusted ? 'TRUSTED' : 'NOT TRUSTED');
   return t.trusted ? 0 : 1;
 }

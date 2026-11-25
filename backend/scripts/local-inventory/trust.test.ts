@@ -6,7 +6,8 @@ import { createHash } from 'node:crypto';
 import { BODY_TEXT, strictFixture } from './fixture.js';
 import type { InventoryFile, InventoryItem } from './schema.js';
 import { drawHidden, drawSecondReader, pickHandReadMeetings, preregHash, type Draw, type Prereg } from './sample.js';
-import { checkTrust, gather, localDate, main, writeTrust, type GateResult } from './trust.js';
+import { BLINDNESS_NOTE, checkTrust, gather, localDate, main, writeTrust, type GateResult } from './trust.js';
+import { checkBlindness } from './blindness.js';
 import { parseCodebook } from './codebook.js';
 import { execFileSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
@@ -18,10 +19,38 @@ const DATE = '2026-11-24';
 const LIMIT = 'Two names swapped on a vote that is not a known vote are caught only by the hand-read meetings.';
 
 let dir: string;
+/** Transcripts live outside the city folder, as a real session's do. */
+let tdir: string;
 beforeEach(() => {
   dir = mkdtempSync(join(tmpdir(), 'local-trust-'));
+  tdir = mkdtempSync(join(tmpdir(), 'local-trust-transcripts-'));
 });
-afterEach(() => rmSync(dir, { recursive: true, force: true }));
+afterEach(() => {
+  rmSync(dir, { recursive: true, force: true });
+  rmSync(tdir, { recursive: true, force: true });
+});
+
+type Call = { name: string; input: Record<string, unknown> };
+/** Write a reader's transcript as JSONL tool calls; returns its absolute path. */
+const transcriptOf = (name: string, calls: Call[]): string => {
+  const p = join(tdir, name);
+  writeFileSync(p, calls.map((c, i) => JSON.stringify({ cwd: tdir, message: { role: 'assistant', content: [{ type: 'tool_use', id: `t${i}`, name: c.name, input: c.input }] } })).join('\n') + '\n');
+  return p;
+};
+/** An honest reader's transcript: reads its worklist (and, in pass 2, the texts it names), writes its output. */
+const honest = (n: 1 | 2, extra: Call[] = []): string => {
+  const rows = JSON.parse(readFileSync(join(dir, `draw/pass${n}-worklist.json`), 'utf8')) as { text_store_path?: string }[];
+  return transcriptOf(`pass${n}.jsonl`, [
+    { name: 'Read', input: { file_path: join(dir, `draw/pass${n}-worklist.json`) } },
+    ...rows.filter((r) => r.text_store_path).map((r) => ({ name: 'Read', input: { file_path: join(dir, 'store-staging', r.text_store_path!) } })),
+    ...extra,
+    { name: 'Write', input: { file_path: join(dir, `second-reader/pass${n}.json`), content: '{}' } },
+  ]);
+};
+/** Override one pass's transcript for the next run (null: the honest one). */
+let transcriptFor: { 1?: string; 2?: string } = {};
+const blind = () => ([1, 2] as const).map((n) => checkBlindness(dir, n, transcriptFor[n] ?? honest(n)));
+const tr = () => ['--transcript-pass1', honest(1), '--transcript-pass2', honest(2)];
 
 const put = (rel: string, v: unknown) => {
   mkdirSync(dirname(join(dir, rel)), { recursive: true });
@@ -103,8 +132,10 @@ function buildCity(): { full: InventoryFile } {
   put('second-reader/pass1.json', tags((it) => it.topic_key));
   put('second-reader/pass2.json', tags((it) => it.topic_key));
   put('second-reader/agreement.md', '# agreement\n');
-  put('second-reader/blindness-pass1.txt', 'PASS (14 tool calls scanned, 0 lines skipped)\n');
-  put('second-reader/blindness-pass2.txt', 'PASS (21 tool calls scanned, 1 lines skipped)\n');
+  // The worklists the two readers were handed (sample.ts writes these in a real run).
+  put('draw/pass1-worklist.json', file.items.map((it) => ({ id: it.id, date: it.date, title: it.title, summary: '' })));
+  put('draw/pass2-worklist.json', file.items.filter((it) => it.text_store_path).map((it) => ({ id: it.id, date: it.date, title: it.title, text_store_path: it.text_store_path })));
+  transcriptFor = {};
 
   // Each hand-read meeting lists every own-vote item the file holds for that date.
   const ownVotes = (date: string) => file.items.filter((it) => it.date === date && it.record_type !== 'CONSENT' && it.record_type !== 'OTHER');
@@ -127,7 +158,7 @@ function buildCity(): { full: InventoryFile } {
   return { full: file };
 }
 
-const run = () => gather(dir, TOPICS, DATE, CODEBOOK);
+const run = () => gather(dir, TOPICS, DATE, CODEBOOK, { blindness: blind() });
 const failed = (rs: GateResult[]) => rs.filter((r) => !r.pass).map((r) => r.gate);
 
 describe('gather: a complete passing city', () => {
@@ -179,7 +210,7 @@ describe('gather: one mutation per gate fails that gate alone', () => {
     put('second-reader/resolved.json', [{ id, ruling: 'first-reader-stands', ruled_by: 'the owner', date: DATE }]);
     expect(failed(run())).toEqual(['G8']);
     expect(run()[7].detail).toMatch(/disagreements\.md is required/);
-    put('second-reader/disagreements.md', `# Disagreements\n\n- ${id}: first reader none, second reader residential-zoning. Ruled: first reader stands.\n`);
+    put('second-reader/disagreements.md', `# Disagreements\n\n### ${id}\n\nFirst reader none, second reader residential-zoning. Ruled: first reader stands.\n`);
     expect(failed(run())).toEqual([]);
   });
 });
@@ -310,7 +341,7 @@ const tp = () => {
 const topicsSha = () => createHash('sha256').update(JSON.stringify(TOPICS, null, 2)).digest('hex');
 
 describe('writeTrust and checkTrust', () => {
-  const meta = { codebook_version: CODEBOOK.version, rulings: ['L1'], date: DATE, get topics_sha256() { return topicsSha(); } };
+  const meta = { codebook_version: CODEBOOK.version, rulings: ['L1'], date: DATE, get topics_sha256() { return topicsSha(); }, get blindness() { return blind(); } };
 
   it('writes trusted:true, the hashes census reads, the limit sentence, and TRUST.md', () => {
     buildCity();
@@ -336,7 +367,16 @@ describe('writeTrust and checkTrust', () => {
     // Every saved text a verdict rests on is hashed.
     expect(json.hashes['store-staging/local-inventory/store/testville/2026-06-10-ord-26-01.txt']).toMatch(/^[0-9a-f]{64}$/);
     expect(json.hashes['store-staging/local-inventory/store/testville/hidden.txt']).toMatch(/^[0-9a-f]{64}$/);
-    expect(json.hashes['second-reader/blindness-pass1.txt']).toMatch(/^[0-9a-f]{64}$/);
+    // Blindness is recorded per pass, not read from a typed file; TRUST.md says --check trusts the record.
+    const bl = read<{ blindness: { pass: number; verdict: string; tool_calls: number; transcript_sha256: string; forbid: string[] }[] }>('trust.json').blindness;
+    expect(bl.map((b) => [b.pass, b.verdict])).toEqual([[1, 'PASS'], [2, 'PASS']]);
+    for (const b of bl) {
+      expect(b.tool_calls).toBeGreaterThan(0);
+      expect(b.transcript_sha256).toMatch(/^[0-9a-f]{64}$/);
+      expect(b.forbid).toContain(join(dir, 'full.json'));
+    }
+    expect(md).toContain(BLINDNESS_NOTE);
+    expect(Object.keys(json.hashes).some((k) => k.includes('blindness'))).toBe(false);
     expect(checkTrust(dir, tp(), CODEBOOK)).toEqual({ trusted: true, stale: [], problems: [] });
   });
 
@@ -473,19 +513,19 @@ describe('main', () => {
   const cb = ['--codebook', CODEBOOK_PATH];
   it('write exits 0 when trusted, then --check exits 0', () => {
     buildCity();
-    expect(main(['write', '--city', dir, '--topics', topicsPath(), ...cb, '--date', DATE], quiet)).toBe(0);
+    expect(main(['write', '--city', dir, '--topics', topicsPath(), ...cb, ...tr(), '--date', DATE], quiet)).toBe(0);
     expect(main(['--check', '--city', dir, '--topics', topicsPath(), ...cb], quiet)).toBe(0);
   });
   it('write exits 1 when not trusted but still writes trust.json; --check then exits 1', () => {
     buildCity();
     edit<InventoryFile>('full.json', (f) => { f.items[2].notes = ''; });
-    expect(main(['write', '--city', dir, '--topics', topicsPath(), ...cb, '--date', DATE], quiet)).toBe(1);
+    expect(main(['write', '--city', dir, '--topics', topicsPath(), ...cb, ...tr(), '--date', DATE], quiet)).toBe(1);
     expect(read<{ trusted: boolean }>('trust.json').trusted).toBe(false);
     expect(main(['--check', '--city', dir, '--topics', topicsPath(), ...cb], quiet)).toBe(1);
   });
   it('--check prints each stale file and exits 1', () => {
     buildCity();
-    main(['write', '--city', dir, '--topics', topicsPath(), ...cb, '--date', DATE], quiet);
+    main(['write', '--city', dir, '--topics', topicsPath(), ...cb, ...tr(), '--date', DATE], quiet);
     edit<InventoryFile>('full.json', (f) => { f.collector = 'x'; });
     const lines: string[] = [];
     expect(main(['--check', '--city', dir, '--topics', topicsPath(), ...cb], (s) => lines.push(s))).toBe(1);
@@ -495,7 +535,7 @@ describe('main', () => {
     buildCity();
     const tp = topicsPath();
     void tp;
-    main(['write', '--city', dir, '--topics', tp, ...cb, '--date', DATE], quiet);
+    main(['write', '--city', dir, '--topics', tp, ...cb, ...tr(), '--date', DATE], quiet);
     expect(main(['--check', '--city', dir, '--topics', tp, ...cb], quiet)).toBe(0);
     put('topics.json', ['other']);
     const lines: string[] = [];
@@ -512,7 +552,9 @@ describe('main', () => {
     expect(main(['--check', '--city', dir, ...cb], (x) => lines.push(x))).toBe(2);
     expect(main(['--check', '--city', dir, '--topics', join(dir, 'topics.json')], (x) => lines.push(x))).toBe(2);
     expect(main(['write', '--city', dir, '--topics', join(dir, 'topics.json'), '--codebook-version', '1.0'], (x) => lines.push(x))).toBe(2);
-    expect(lines).toHaveLength(6);
+    // write needs both transcripts: the blindness check is run here, never read from a typed file.
+    expect(main(['write', '--city', dir, '--topics', join(dir, 'topics.json'), ...cb, '--transcript-pass1', '/x.jsonl'], (x) => lines.push(x))).toBe(2);
+    expect(lines).toHaveLength(7);
     expect(lines.every((l) => l.startsWith('usage:'))).toBe(true);
   });
 });
@@ -627,16 +669,38 @@ describe('fix wave: each defect the whole-branch review found is caught', () => 
     expect(failed(rs)).toEqual(['G7', 'G8']);
     expect(rs[7].detail).toMatch(/codebook_version 9\.9.*codebook is 1\.0/);
   });
-  for (const [name, body] of [['missing', null], ['NO EVIDENCE', 'NO EVIDENCE: 0 tool calls scanned, 0 lines skipped (wrong file or wrong format?)'], ['zero calls', 'PASS (0 tool calls scanned, 0 lines skipped)'], ['a hit', 'line 4: Read touched /x/full.json']] as const) {
-    it(`G8: a blindness file that is ${name} fails G8`, () => {
+  // Fix wave 2, fault 5: blindness is run from the transcripts; a typed PASS line is no longer an input.
+  const blindCases: [string, () => string | 'none', RegExp][] = [
+    ['missing (no transcript given)', () => 'none', /no transcript was checked/],
+    ['NO EVIDENCE (no tool calls)', () => { const p = join(tdir, 'empty.jsonl'); writeFileSync(p, '{"message":{"content":"hi"}}\n'); return p; }, /NO_EVIDENCE/],
+    ['a forbidden read (full.json)', () => honest(2, [{ name: 'Read', input: { file_path: join(dir, 'full.json') } }]), /FAIL.*full\.json/],
+    ['some other session (no worklist read, no output write)', () => transcriptOf('other.jsonl', [{ name: 'Read', input: { file_path: '/elsewhere/notes.md' } }]), /some other session/],
+  ];
+  for (const [name, make, detail] of blindCases) {
+    it(`G8: a pass-2 transcript that is ${name} fails G8`, () => {
       buildCity();
-      if (body === null) rmSync(join(dir, 'second-reader/blindness-pass2.txt'));
-      else put('second-reader/blindness-pass2.txt', body + '\n');
-      const rs = run();
+      const t = make();
+      const rs = t === 'none' ? gather(dir, TOPICS, DATE, CODEBOOK, { blindness: blind().filter((b) => b.pass !== 2) }) : (transcriptFor = { 2: t }, run());
       expect(failed(rs)).toEqual(['G8']);
-      expect(rs[7].detail).toMatch(/blindness-pass2\.txt/);
+      expect(rs[7].detail).toMatch(/blindness pass 2/);
+      expect(rs[7].detail).toMatch(detail);
     });
   }
+  it('G8: a typed blindness-pass file is not an input: writing a PASS line changes nothing', () => {
+    buildCity();
+    put('second-reader/blindness-pass2.txt', 'PASS (21 tool calls scanned, 0 lines skipped)\n');
+    transcriptFor = { 2: transcriptOf('other.jsonl', [{ name: 'Read', input: { file_path: '/elsewhere/notes.md' } }]) };
+    expect(failed(run())).toEqual(['G8']);
+  });
+  it('--check: a trust.json with no blindness record, or a failed one, is a problem', () => {
+    buildCity();
+    put('topics.json', TOPICS);
+    const m = { codebook_version: CODEBOOK.version, rulings: [], date: DATE, topics_sha256: createHash('sha256').update(readFileSync(join(dir, 'topics.json'))).digest('hex') };
+    writeTrust(dir, run(), m);
+    expect(checkTrust(dir, join(dir, 'topics.json'), CODEBOOK).problems).toEqual(['trust.json does not record the blindness check for pass 1', 'trust.json does not record the blindness check for pass 2']);
+    writeTrust(dir, run(), { ...m, blindness: blind() });
+    expect(checkTrust(dir, join(dir, 'topics.json'), CODEBOOK)).toEqual({ trusted: true, stale: [], problems: [] });
+  });
   it('G8: resolved.json alone (no disagreements.md, no ruler) never passes', () => {
     const { full } = buildCity();
     const id = full.items[3].id;
@@ -668,7 +732,7 @@ describe('fix wave: each defect the whole-branch review found is caught', () => 
 });
 
 describe('fix wave 2: every saved text a verdict rests on is checked by its real path', () => {
-  const meta2 = { codebook_version: CODEBOOK.version, rulings: [], date: DATE, topics_sha256: '' };
+  const meta2 = { codebook_version: CODEBOOK.version, rulings: [], date: DATE, topics_sha256: '', get blindness() { return blind(); } };
   it('G5: a hand-read store_path whose file is missing fails G5, naming it', () => {
     buildCity();
     rmSync(join(dir, 'store-staging/local-inventory/store/testville/minutes.pdf'));
@@ -719,5 +783,24 @@ describe('fix wave 2: every saved text a verdict rests on is checked by its real
     deep.items = [{ ...structuredClone(full.items[0]), id: 'place:1800001:2026-06-10:Ord 26-99', item_no: 'Ord 26-99' }];
     put('deep.json', deep);
     expect(run()[0].detail).toMatch(/backs 2 records/);
+  });
+});
+
+describe('fix wave 2: a hidden on-topic call is settled by a recorded owner ruling', () => {
+  it('G8 blocks until hidden-rulings.json rules it, and the rulings file is hashed', () => {
+    buildCity();
+    const id = read<{ results: { item_id: string }[] }>('hidden.json').results[0].item_id;
+    edit<Record<string, { topic_key: string }>>('second-reader/pass2.json', (p) => { p[id].topic_key = 'residential-zoning'; });
+    put('second-reader/disagreements.md', `# Disagreements\n\n### ${id}\n\nPass 2 put it on residential-zoning; the owner ruled it off topic.\n`);
+    // The runner alone cannot settle it, neither in resolved.json nor by flipping hidden.json.
+    put('second-reader/resolved.json', [{ id, ruling: 'first-reader-stands', ruled_by: 'the owner', date: DATE }]);
+    expect(run()[7].detail).toMatch(/hidden-rulings\.json/);
+    rmSync(join(dir, 'second-reader/resolved.json'));
+    put('second-reader/hidden-rulings.json', [{ id, ruling: 'not-on-topic', ruled_by: '', date: DATE }]);
+    expect(run()[7].detail).toMatch(/ruled_by is empty/);
+    put('second-reader/hidden-rulings.json', [{ id, ruling: 'not-on-topic', ruled_by: 'the owner', date: DATE }]);
+    expect(failed(run())).toEqual([]);
+    const t = writeTrust(dir, run(), { codebook_version: CODEBOOK.version, rulings: [], date: DATE, blindness: blind() });
+    expect(t.hashes['second-reader/hidden-rulings.json']).toMatch(/^[0-9a-f]{64}$/);
   });
 });

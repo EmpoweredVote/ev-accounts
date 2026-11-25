@@ -2,7 +2,8 @@
  * agreement.ts — second-reader agreement (gate G8), as three separate figures with fixed marks.
  *
  *   npx tsx scripts/local-inventory/agreement.ts --first <abs full> [--first <abs deep>] --draw <abs draw.json> \
- *     --pass1 <abs> --pass2 <abs> --hidden <abs hidden.json> [--resolved <abs>] [--disagreements <abs md>] --out <abs md>
+ *     --pass1 <abs> --pass2 <abs> --hidden <abs hidden.json> [--resolved <abs>] [--hidden-rulings <abs>] \
+ *     [--disagreements <abs md>] --out <abs md>
  *
  * Exit 0 = every figure passes (or is a small stratum whose every disagreement the owner has ruled), pass 2
  * read every hidden item, no row is TEXT NOT READ, every disagreement is recorded in disagreements.md, and
@@ -13,8 +14,10 @@
  *                   for the second reader is applied by correcting the first reader's tag and re-running; it
  *                   is then no disagreement and needs no entry.
  *   hidden items  — pass 2 reads the G7 items too. One pass 2 calls on a topic is a disagreement that blocks
- *                   until it is ruled: upheld (the runner sets its `on_topic: true` in hidden.json, so G7
- *                   counts it) or not (a resolved.json entry).
+ *                   until the owner rules it in hidden-rulings.json (`[{ id, ruling: "on-topic" |
+ *                   "not-on-topic", ruled_by, date }]`). `on-topic` also needs hidden.json `on_topic: true`
+ *                   for that id (so G7 counts it). resolved.json never settles a hidden call.
+ *   disagreements.md — every disagreement under its own `### <id>` heading, with at least one line under it.
  *   TEXT NOT READ — a row whose subject starts so is missing, never agreement.
  *
  *   none_kept  — drawn none own-vote + consent items the first reader tagged "none"; pass 1 also said "none".
@@ -54,21 +57,46 @@ export const ResolutionSchema = z.object({
 export const ResolvedSchema = z.array(ResolutionSchema);
 export type Resolution = z.infer<typeof ResolutionSchema>;
 
+/**
+ * second-reader/hidden-rulings.json: the owner's ruling on each hidden item a second reader called on a topic.
+ * `on-topic` (upheld) also needs hidden.json to carry `on_topic: true` for that id, so G7 counts it;
+ * `not-on-topic` is the first reader standing. A hidden call is settled by nothing else.
+ */
+export const HiddenRulingSchema = z.object({
+  id: z.string().min(1),
+  ruling: z.enum(['on-topic', 'not-on-topic']),
+  ruled_by: z.string(),
+  date: z.string(),
+});
+export const HiddenRulingsSchema = z.array(HiddenRulingSchema);
+export type HiddenRuling = z.infer<typeof HiddenRulingSchema>;
+
 export interface AgreementOptions {
   /** second-reader/resolved.json. */
   resolved?: Resolution[];
   /** The text of second-reader/disagreements.md, or null/undefined when it does not exist. */
   disagreementsMd?: string | null;
-  /** hidden.json's readings: an item marked on_topic there has had a pass-2 on-topic call upheld. */
+  /** hidden.json's readings: an `on-topic` hidden ruling needs `on_topic: true` here for its id. */
   hidden?: { item_id: string; on_topic: boolean }[];
+  /** second-reader/hidden-rulings.json. */
+  hiddenRulings?: HiddenRuling[];
 }
 
 /** A second-reader row the reader could not read: missing, never agreement. */
 export const textNotRead = (t: { subject: string }): boolean => /^\s*TEXT NOT READ/i.test(t.subject);
 
-const escapeRe = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-/** Is `id` written in the markdown as a whole id (not as part of a longer id)? */
-export const mentions = (md: string, id: string): boolean => new RegExp(`(?<![\\w:.-])${escapeRe(id)}(?![\\w-])`).test(md);
+/**
+ * Is `id` recorded in the markdown: a heading line `### <id>` of its own, followed by at least one non-empty line
+ * before the next heading? An id only mentioned in passing is not recorded.
+ */
+export function recordedUnderHeading(md: string, id: string): boolean {
+  const lines = md.split(/\r?\n/);
+  for (let i = 0; i < lines.length; i++) {
+    if (lines[i].trim() !== `### ${id}`) continue;
+    for (let j = i + 1; j < lines.length && !/^\s*#/.test(lines[j]); j++) if (lines[j].trim() !== '') return true;
+  }
+  return false;
+}
 
 export const DrawSchema = z.object({
   prereg_sha256: z.string(),
@@ -199,26 +227,38 @@ export function agreement(
   // The owner's rulings: each a dated, signed entry on a current disagreement. Anything else is a problem.
   const problems: string[] = [];
   const current = new Set(disagreements.map((d) => d.id));
+  const hiddenCalls = new Set(hidden_called_on_topic);
+  const signed = (r: { ruled_by: string; date: string }): string[] => [
+    ...(r.ruled_by.trim() ? [] : ['ruled_by is empty']),
+    ...(/^\d{4}-\d{2}-\d{2}$/.test(r.date) ? [] : ['date is empty or not YYYY-MM-DD']),
+  ];
   const ruled = new Set<string>();
   for (const r of opts.resolved ?? []) {
-    const bad: string[] = [];
-    if (!r.ruled_by.trim()) bad.push('ruled_by is empty');
-    if (!/^\d{4}-\d{2}-\d{2}$/.test(r.date)) bad.push('date is empty or not YYYY-MM-DD');
+    const bad = signed(r);
     if (!current.has(r.id)) bad.push('not a current disagreement');
+    else if (hiddenCalls.has(r.id)) bad.push('a hidden item called on a topic is ruled in hidden-rulings.json, not here');
     if (bad.length > 0) problems.push(`resolved.json ${r.id}: ${bad.join('; ')}`);
     else ruled.add(r.id);
   }
-  // Every disagreement is recorded, pass or fail, in disagreements.md.
+  // A hidden on-topic call is settled only by the owner's ruling in hidden-rulings.json.
+  const onTopicInHidden = new Set((opts.hidden ?? []).filter((h) => h.on_topic).map((h) => h.item_id));
+  const hiddenSettled = new Set<string>();
+  for (const r of opts.hiddenRulings ?? []) {
+    const bad = signed(r);
+    if (!hiddenCalls.has(r.id)) bad.push('not a hidden item pass 2 called on a topic');
+    else if (r.ruling === 'on-topic' && !onTopicInHidden.has(r.id)) bad.push('ruled on-topic, but hidden.json does not carry on_topic: true for it');
+    if (bad.length > 0) problems.push(`hidden-rulings.json ${r.id}: ${bad.join('; ')}`);
+    else hiddenSettled.add(r.id);
+  }
+  // Every disagreement is recorded, pass or fail, in disagreements.md, under its own heading.
   if (disagreements.length > 0) {
     if (opts.disagreementsMd == null) problems.push(`second-reader/disagreements.md is required: ${disagreements.length} disagreement(s) to record`);
-    else for (const id of [...current]) if (!mentions(opts.disagreementsMd, id)) problems.push(`${id}: not recorded in disagreements.md`);
+    else for (const id of [...current]) if (!recordedUnderHeading(opts.disagreementsMd, id)) problems.push(`${id}: not recorded in disagreements.md under its own "### ${id}" heading with at least one line under it`);
   }
   if (hidden_missing.length > 0) problems.push(`pass 2 did not read ${hidden_missing.length} hidden item(s): ${hidden_missing.join(', ')}`);
   if (not_read.length > 0) problems.push(`${not_read.length} row(s) marked TEXT NOT READ count as missing, not agreement: ${not_read.join(', ')}`);
-  // A hidden on-topic call is settled when upheld in hidden.json (G7 then counts it) or ruled for the first reader.
-  const upheld = new Set((opts.hidden ?? []).filter((h) => h.on_topic).map((h) => h.item_id));
-  const unsettled = hidden_called_on_topic.filter((id) => !upheld.has(id) && !ruled.has(id));
-  if (unsettled.length > 0) problems.push(`hidden item(s) pass 2 called on a topic, not yet ruled: ${unsettled.join(', ')}`);
+  const unsettled = hidden_called_on_topic.filter((id) => !hiddenSettled.has(id));
+  if (unsettled.length > 0) problems.push(`hidden item(s) pass 2 called on a topic, not yet ruled in hidden-rulings.json: ${unsettled.join(', ')}`);
 
   const figuresOk = figures.every((f) => {
     if (f.verdict === 'pass') return true;
@@ -263,6 +303,7 @@ export interface RunAgreementOptions {
   pass1: string;
   pass2: string;
   resolved?: string;
+  hiddenRulings?: string;
   disagreements?: string;
   hidden?: string;
   out: string;
@@ -292,9 +333,10 @@ export function runAgreement(opts: RunAgreementOptions): number {
     const pass1 = load(opts.pass1, SecondTagsSchema);
     const pass2 = load(opts.pass2, SecondTagsSchema);
     const resolved = opts.resolved ? load(opts.resolved, ResolvedSchema) : [];
+    const hiddenRulings = opts.hiddenRulings ? load(opts.hiddenRulings, HiddenRulingsSchema) : [];
     const hidden = opts.hidden ? load(opts.hidden, z.object({ results: z.array(z.object({ item_id: z.string(), on_topic: z.boolean() })) })).results : undefined;
     const disagreementsMd = opts.disagreements && existsSync(opts.disagreements) ? readFileSync(opts.disagreements, 'utf8') : null;
-    r = agreement([...byId.values()], draw, pass1, pass2, { resolved, hidden, disagreementsMd });
+    r = agreement([...byId.values()], draw, pass1, pass2, { resolved, hiddenRulings, hidden, disagreementsMd });
   } catch (e) {
     if (!(e instanceof FileError)) throw e;
     console.error(`ERROR: ${e.message}`);
@@ -319,7 +361,7 @@ function main(argv: string[]): number {
     return 2;
   }
   try {
-    return runAgreement({ first, draw, pass1, pass2, resolved: one('resolved'), disagreements: one('disagreements'), hidden: one('hidden'), out });
+    return runAgreement({ first, draw, pass1, pass2, resolved: one('resolved'), hiddenRulings: one('hidden-rulings'), disagreements: one('disagreements'), hidden: one('hidden'), out });
   } catch (e) {
     console.error(`ERROR: ${(e as Error).message}`);
     return 1;

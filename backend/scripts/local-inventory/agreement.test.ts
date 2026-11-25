@@ -5,11 +5,12 @@ import { join } from 'node:path';
 import { fixture } from './fixture.js';
 import type { InventoryItem } from './schema.js';
 import type { Draw } from './sample.js';
-import { agreement, renderAgreement, runAgreement, type Resolution, type SecondTags } from './agreement.js';
+import { agreement, renderAgreement, runAgreement, type HiddenRuling, type Resolution, type SecondTags } from './agreement.js';
 
 const ruling = (id: string): Resolution => ({ id, ruling: 'first-reader-stands', ruled_by: 'the owner', date: '2026-11-24' });
+const hruling = (id: string, r: 'on-topic' | 'not-on-topic'): HiddenRuling => ({ id, ruling: r, ruled_by: 'the owner', date: '2026-11-24' });
 /** A disagreements.md that records every id given. */
-const md = (ids: string[]) => `# Disagreements\n\n${ids.map((id) => `- ${id}: first reader / second reader — first reader stands`).join('\n')}\n`;
+const md = (ids: string[]) => `# Disagreements\n\n${ids.map((id) => `### ${id}\n\nFirst reader / second reader — first reader stands.\n`).join('\n')}`;
 
 function item(id: string, over: Partial<InventoryItem>): InventoryItem {
   return { ...fixture().items[0], id, ...over };
@@ -329,17 +330,46 @@ describe('pass 2 must really read the hidden items, and TEXT NOT READ is never a
     expect(r.ok).toBe(false);
     expect(r.reported.not_read).toEqual(['h0']);
   });
-  it('a hidden item pass 2 calls on a topic blocks until ruled: upheld in hidden.json, or first reader stands in resolved.json', () => {
+  it('a hidden item pass 2 calls on a topic blocks until the owner rules it in hidden-rulings.json', () => {
     const b = withHidden();
     b.pass2['h1'] = { subject: 's', topic_key: 'taxes', item_kind: 'policy' };
     const r = agreement(b.items, b.draw, b.pass1, b.pass2, { disagreementsMd: md(['h1']) });
     expect(r.ok).toBe(false);
     expect(r.disagreements.find((d) => d.id === 'h1')?.figure).toBe('hidden');
-    // Upheld: the runner sets on_topic true in hidden.json, so G7 counts it.
-    const upheld = agreement(b.items, b.draw, b.pass1, b.pass2, { disagreementsMd: md(['h1']), hidden: [{ item_id: 'h0', on_topic: false }, { item_id: 'h1', on_topic: true }] });
+    const hiddenOn = [{ item_id: 'h0', on_topic: false }, { item_id: 'h1', on_topic: true }];
+    // Fix wave 2, minor 4: the runner setting on_topic in hidden.json is no longer a ruling.
+    const runnerOnly = agreement(b.items, b.draw, b.pass1, b.pass2, { disagreementsMd: md(['h1']), hidden: hiddenOn });
+    expect(runnerOnly.ok).toBe(false);
+    expect(runnerOnly.problems.join(' ')).toMatch(/not yet ruled.*h1/);
+    // Upheld by the owner: needs hidden.json on_topic true as well.
+    const upheld = agreement(b.items, b.draw, b.pass1, b.pass2, { disagreementsMd: md(['h1']), hidden: hiddenOn, hiddenRulings: [hruling('h1', 'on-topic')] });
     expect(upheld.ok).toBe(true);
-    // Not upheld: the owner's ruling is recorded.
-    const stands = agreement(b.items, b.draw, b.pass1, b.pass2, { disagreementsMd: md(['h1']), resolved: [ruling('h1')] });
+    const upheldNotSet = agreement(b.items, b.draw, b.pass1, b.pass2, { disagreementsMd: md(['h1']), hiddenRulings: [hruling('h1', 'on-topic')] });
+    expect(upheldNotSet.ok).toBe(false);
+    expect(upheldNotSet.problems.join(' ')).toMatch(/hidden-rulings\.json h1.*on_topic: true/);
+    // Not upheld: the owner's ruling, in hidden-rulings.json, never resolved.json.
+    const stands = agreement(b.items, b.draw, b.pass1, b.pass2, { disagreementsMd: md(['h1']), hiddenRulings: [hruling('h1', 'not-on-topic')] });
     expect(stands.ok).toBe(true);
+    const viaResolved = agreement(b.items, b.draw, b.pass1, b.pass2, { disagreementsMd: md(['h1']), resolved: [ruling('h1')] });
+    expect(viaResolved.ok).toBe(false);
+    expect(viaResolved.problems.join(' ')).toMatch(/resolved\.json h1.*hidden-rulings\.json/);
+    // A ruling with no ruler or no date settles nothing.
+    for (const bad of [{ ...hruling('h1', 'not-on-topic'), ruled_by: ' ' }, { ...hruling('h1', 'not-on-topic'), date: '' }]) {
+      const x = agreement(b.items, b.draw, b.pass1, b.pass2, { disagreementsMd: md(['h1']), hiddenRulings: [bad] });
+      expect(x.ok).toBe(false);
+      expect(x.problems.join(' ')).toMatch(/hidden-rulings\.json h1: (ruled_by|date)/);
+    }
+  });
+  // Fix wave 2, minor 3: each disagreement has its own "### <id>" heading with a line under it.
+  it('disagreements.md: an id only mentioned in passing, or a heading with nothing under it, fails', () => {
+    const b = withHidden();
+    b.pass2['h1'] = { subject: 's', topic_key: 'taxes', item_kind: 'policy' };
+    const opts = { hidden: [{ item_id: 'h0', on_topic: false }, { item_id: 'h1', on_topic: false }], hiddenRulings: [hruling('h1', 'not-on-topic')] };
+    const passing = agreement(b.items, b.draw, b.pass1, b.pass2, { ...opts, disagreementsMd: '# D\n\nThe owner looked at h1 and the first reader stands.\n' });
+    expect(passing.ok).toBe(false);
+    expect(passing.problems.join(' ')).toMatch(/h1: not recorded in disagreements\.md under its own "### h1" heading/);
+    const empty = agreement(b.items, b.draw, b.pass1, b.pass2, { ...opts, disagreementsMd: '# D\n\n### h1\n\n### other\nx\n' });
+    expect(empty.ok).toBe(false);
+    expect(agreement(b.items, b.draw, b.pass1, b.pass2, { ...opts, disagreementsMd: md(['h1']) }).ok).toBe(true);
   });
 });

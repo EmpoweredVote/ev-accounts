@@ -45,7 +45,7 @@ function completeTrust(d: string, full: string, opts: { trusted?: boolean; failG
     hashes[rel] = sha256(body);
   }
   const gates = ['G1', 'G2', 'G3', 'G4', 'G5', 'G6', 'G7', 'G8'].map((g) => ({ gate: g, pass: g !== opts.failGate, examined: 1, mark: '', detail: '', date: '2026-11-24' }));
-  writeFileSync(join(d, 'trust.json'), JSON.stringify({ trusted: opts.trusted ?? true, gates, hashes: { ...hashes, ...opts.extraHashes }, codebook_version: opts.codebookVersion ?? CODEBOOK.version, ...(opts.topicsSha === null ? {} : { topics_sha256: opts.topicsSha ?? sha256('["residential-zoning"]') }) }));
+  writeFileSync(join(d, 'trust.json'), JSON.stringify({ trusted: opts.trusted ?? true, gates, hashes: { ...hashes, ...opts.extraHashes }, codebook_version: opts.codebookVersion ?? CODEBOOK.version, blindness: [1, 2].map((pass) => ({ pass, transcript: '/t.jsonl', transcript_sha256: 'x', tool_calls: 3, forbid: [], verdict: 'PASS', detail: '' })), ...(opts.topicsSha === null ? {} : { topics_sha256: opts.topicsSha ?? sha256('["residential-zoning"]') }) }));
 }
 
 const TRUSTED = { trusted: true, stale: [] as string[] };
