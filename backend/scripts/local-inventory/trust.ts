@@ -38,7 +38,7 @@ import { ConfirmationsSchema, confirmedVotes } from './confirm.js';
 import { compareKnownVotes, KnownVotesSchema } from './known.js';
 import { hasRollCall, NOT_APPLICABLE_DEEP, runFaults } from './plant.js';
 import { holdsWord, RosterFileSchema, surnameAsPrinted, validateRoster, type RosterFile } from './roster.js';
-import { drawHidden, drawSecondReader, PreregSchema, pickHandReadMeetings, preregHash, recordedHash } from './sample.js';
+import { drawHidden, drawPass2Records, drawSecondReader, drawShapeProblem, PreregSchema, pickHandReadMeetings, preregHash, preregShapeProblem, recordedHash } from './sample.js';
 import { collapseWs, compareCopies, InventoryFileSchema, isRealDate, realTextProblems, sharedTextErrors, validateInventory, type InventoryFile, type InventoryItem, type RealTextRule, type StoreReader } from './schema.js';
 import { insideStore, STORE_DIR, storeFile, storeReader } from './store.js';
 
@@ -123,6 +123,11 @@ function parsed<T>(s: Slot<unknown>, schema: z.ZodType<T>): Slot<T> {
   const r = schema.safeParse(s.v);
   if (r.success) return { rel: s.rel, v: r.data };
   return { rel: s.rel, err: r.error.issues.slice(0, 3).map((i) => `${i.path.join('.') || '(root)'}: ${i.message}`).join('; ') };
+}
+/** A file of an older shape, named in words (`problem`) before the schema's bare message can be. */
+function shaped<T>(s: Slot<unknown>, problem: (raw: unknown) => string | null, schema: z.ZodType<T>): Slot<T> {
+  const old = s.err === undefined ? problem(s.v) : null;
+  return old ? { rel: s.rel, err: old } : parsed(s, schema);
 }
 function get<T>(s: Slot<T>): T {
   if (s.err !== undefined) throw new InputError(`${s.rel}: ${s.err}`);
@@ -212,9 +217,9 @@ export function gather(cityDir: string, topicKeys: string[], date: string, codeb
   const rosterRaw = slot(cityDir, 'roster.json');
   const known = parsed(slot(cityDir, 'known-votes.json'), KnownVotesSchema);
   const preregText = slot(cityDir, 'prereg.json', 'text');
-  const prereg = parsed(slot(cityDir, 'prereg.json'), PreregSchema);
+  const prereg = shaped(slot(cityDir, 'prereg.json'), preregShapeProblem, PreregSchema);
   const shaText = slot(cityDir, 'prereg.sha256', 'text');
-  const draw = parsed(slot(cityDir, 'draw/draw.json'), DrawSchema);
+  const draw = shaped(slot(cityDir, 'draw/draw.json'), drawShapeProblem, DrawSchema);
   const pass1 = parsed(slot(cityDir, 'second-reader/pass1.json'), SecondTagsSchema);
   const pass2 = parsed(slot(cityDir, 'second-reader/pass2.json'), SecondTagsSchema);
   const resolved = parsed(slot(cityDir, 'second-reader/resolved.json'), ResolvedSchema);
@@ -244,9 +249,10 @@ export function gather(cityDir: string, topicKeys: string[], date: string, codeb
     return null;
   };
   /** One part of draw.json must equal the draw recomputed from the pre-registration and the files. */
-  const drawMismatch = (part: 'second_reader' | 'hidden' | 'hand_read'): string | null => {
+  const drawMismatch = (part: 'second_reader' | 'pass2_records' | 'hidden' | 'hand_read'): string | null => {
     const want = {
       second_reader: () => drawSecondReader(get(full), getOptional(deep), get(prereg)),
+      pass2_records: () => drawPass2Records(get(full), getOptional(deep), get(prereg)),
       hidden: () => drawHidden(get(full), get(prereg)),
       hand_read: () => pickHandReadMeetings(get(full), get(prereg)),
     }[part]();
@@ -445,7 +451,7 @@ export function gather(cityDir: string, topicKeys: string[], date: string, codeb
     gate('G8', '95% / 90% / 90%', date, () => {
       const bad = preregProblem();
       if (bad) return { examined: 0, errors: [bad], ok: '' };
-      const mismatches = (['second_reader', 'hidden', 'hand_read'] as const).map(drawMismatch).filter((x): x is string => x !== null);
+      const mismatches = (['second_reader', 'pass2_records', 'hidden', 'hand_read'] as const).map(drawMismatch).filter((x): x is string => x !== null);
       if (mismatches.length > 0) return { examined: 0, errors: mismatches, ok: '' };
       const errors: string[] = [];
       // A forbidden read voids a pass: each blindness check must have run here, on this pass's own transcript.
@@ -468,8 +474,9 @@ export function gather(cityDir: string, topicKeys: string[], date: string, codeb
         errors.push(...r.problems);
         if (errors.length === 0) errors.push('agreement did not pass');
       }
-      const drawn = new Set([...get(draw).second_reader.on_topic, ...get(draw).second_reader.none_own_vote, ...get(draw).second_reader.consent, ...get(draw).hidden]);
+      const drawn = new Set([...get(draw).second_reader.on_topic, ...get(draw).second_reader.none_own_vote, ...get(draw).second_reader.consent, ...get(draw).pass2_records, ...get(draw).hidden]);
       const counts: Record<string, string> = Object.fromEntries(r.figures.map((x) => [x.name, `${x.agree} of ${x.of}`]));
+      counts['pass 2 on-topic records drawn'] = `${get(draw).pass2_records.length} (quota ${get(prereg).quotas.pass2_records}; all of them when fewer)`;
       counts['hidden items read in pass 2'] = `${get(draw).hidden.length - r.reported.hidden_missing.length} of ${get(draw).hidden.length}`;
       for (const b of opts.blindness ?? []) counts[`blindness pass ${b.pass}`] = `${b.tool_calls} tool calls scanned`;
       return { examined: drawn.size, counts, errors, ok: `${r.figures.map((x) => `${x.name} ${x.agree} of ${x.of} (${x.verdict})`).join('; ')}; both blindness checks passed` };

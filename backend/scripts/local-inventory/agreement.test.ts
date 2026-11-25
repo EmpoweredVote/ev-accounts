@@ -59,6 +59,7 @@ function build(s: Scenario = {}) {
   const draw: Draw = {
     prereg_sha256: 'x',
     second_reader: { on_topic, none_own_vote, consent },
+    pass2_records: [...on_topic],
     hidden: [],
     hand_read: { seeded: 'a', most_no: 'b' },
   };
@@ -99,12 +100,29 @@ describe('agreement', () => {
     expect(r.ok).toBe(false);
   });
 
-  it('same_topic ignores drawn on-topic items that are leads', () => {
+  it('same_topic and same_kind count over the pass2_records draw, not the pass-1 on-topic draw (owner decision 2026-11-25)', () => {
     const b = build();
-    b.items.find((i) => i.id === 't0')!.status = 'lead';
-    delete b.pass2['t0'];
+    // pass 2 read 60 other records; the 40 pass-1 on-topic items are not in pass 2 at all.
+    for (const id of b.draw.second_reader.on_topic) delete b.pass2[id];
+    b.draw.pass2_records = [];
+    for (let i = 0; i < 60; i++) {
+      const id = `u${i}`;
+      b.items.push(item(id, { topic_key: 'residential-zoning', status: 'record', item_kind: 'policy' }));
+      b.draw.pass2_records.push(id);
+      b.pass2[id] = { subject: 's', topic_key: i < 54 ? 'residential-zoning' : 'taxes', item_kind: i === 0 ? 'project' : 'policy' };
+    }
     const r = agreement(b.items, b.draw, b.pass1, b.pass2);
-    expect(fig(r, 'same_topic').of).toBe(39);
+    expect(fig(r, 'same_topic')).toMatchObject({ agree: 54, of: 60, verdict: 'pass' });
+    expect(fig(r, 'same_kind')).toMatchObject({ agree: 53, of: 54, verdict: 'pass' });
+    expect(r.reported.pass1_on_topic.of).toBe(40);
+    // 53 of 60 fails the same mark.
+    b.pass2['u53'].topic_key = 'taxes';
+    expect(fig(agreement(b.items, b.draw, b.pass1, b.pass2), 'same_topic')).toMatchObject({ agree: 53, of: 60, verdict: 'fail' });
+  });
+  it('a pass2_records id missing from the pass-2 file throws, naming it', () => {
+    const b = build();
+    delete b.pass2['t3'];
+    expect(() => agreement(b.items, b.draw, b.pass1, b.pass2)).toThrow(/t3.*pass 2/);
   });
 
   it('same_kind: 17 items with 1 disagreement is small and not ok until ruled', () => {
@@ -235,6 +253,27 @@ describe('agreement input checks', () => {
       console.error = orig;
     }
     expect(errs.join('\n')).toContain('badfull.json');
+  });
+
+  it('runAgreement exits 1 naming the missing pass2_records of an old-shape draw', () => {
+    const dir = mkdtempSync(join(tmpdir(), 'agr-old-'));
+    const b = build();
+    const w = (n: string, v: unknown) => {
+      const p = join(dir, n);
+      writeFileSync(p, JSON.stringify(v));
+      return p;
+    };
+    const f = { ...fixture(), items: b.items };
+    const { pass2_records: _gone, ...oldDraw } = b.draw;
+    const errs: string[] = [];
+    const orig = console.error;
+    console.error = (m: string) => errs.push(String(m));
+    try {
+      expect(runAgreement({ first: [w('full.json', f)], draw: w('d.json', oldDraw), pass1: w('p1.json', b.pass1), pass2: w('p2.json', b.pass2), out: join(dir, 'o.md') })).toBe(1);
+    } finally {
+      console.error = orig;
+    }
+    expect(errs.join('\n')).toMatch(/pass2_records is missing/);
   });
 });
 

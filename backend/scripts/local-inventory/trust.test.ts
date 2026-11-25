@@ -5,7 +5,7 @@ import { dirname, join } from 'node:path';
 import { createHash } from 'node:crypto';
 import { BODY_TEXT, strictFixture } from './fixture.js';
 import type { InventoryFile, InventoryItem } from './schema.js';
-import { drawHidden, drawSecondReader, pickHandReadMeetings, preregHash, type Draw, type Prereg } from './sample.js';
+import { drawHidden, drawPass2Records, drawSecondReader, pickHandReadMeetings, preregHash, type Draw, type Prereg } from './sample.js';
 import { BLINDNESS_NOTE, checkTrust, gather, localDate, main, writeTrust, type GateResult } from './trust.js';
 import { checkBlindness } from './blindness.js';
 import { parseCodebook } from './codebook.js';
@@ -116,7 +116,7 @@ function buildCity(): { full: InventoryFile } {
     city_scope: 'place:1800001',
     codebook_version: CODEBOOK.version,
     seed: 'test-seed',
-    quotas: { on_topic: 40, none_own_vote: 40, consent: 20 },
+    quotas: { on_topic: 40, none_own_vote: 40, consent: 20, pass2_records: 60 },
     hidden_sample: 30,
     marks: { none_kept: 0.95, same_topic: 0.9, same_kind: 0.9, hidden_max_on_topic: 1, small_stratum: 20, pattern_min: 5 },
     hand_read: 'one seeded, plus the meeting with the most No votes (ties: earliest)',
@@ -126,7 +126,7 @@ function buildCity(): { full: InventoryFile } {
   put('prereg.json', text);
   const sha = preregHash(text);
   put('prereg.sha256', sha + '\n');
-  const draw: Draw = { prereg_sha256: sha, second_reader: drawSecondReader(file, null, prereg), hidden: drawHidden(file, prereg), hand_read: pickHandReadMeetings(file, prereg) };
+  const draw: Draw = { prereg_sha256: sha, second_reader: drawSecondReader(file, null, prereg), pass2_records: drawPass2Records(file, null, prereg), hidden: drawHidden(file, prereg), hand_read: pickHandReadMeetings(file, prereg) };
   put('draw/draw.json', draw);
   put('store-staging/local-inventory/store/testville/hidden.txt', `To amend the zoning code\n${BODY_TEXT}`);
   put(`store-staging/${MINUTES}`, `MINUTES of the regular meeting\nPresent: Ann Alpha, Bob Beta.\n${file.items.filter((it) => it.members.length > 0).map(rollCall).join('\n')}\n${BODY_TEXT}`);
@@ -1037,6 +1037,45 @@ describe('fix wave 3: the pre-registration is tied to this city and to the codeb
     const rs = run();
     expect(rs[6].pass).toBe(false);
     expect(rs[6].detail).toMatch(/excluded_ids holds 1 id\(s\) that are not worked cases.*Res 26-10/);
+  });
+});
+
+describe('fix wave 7: pass 2 reads its own draw of 60 on-topic records (owner decision 2026-11-25)', () => {
+  it('G8 prints the pass-2 draw and counts same_topic over it', () => {
+    buildCity();
+    const g8 = run()[7];
+    expect(g8.pass).toBe(true);
+    // The test city holds 2 on-topic records, under the quota of 60, so pass 2 reads both.
+    expect(g8.counts?.['pass 2 on-topic records drawn']).toBe('2 (quota 60; all of them when fewer)');
+    expect(g8.counts?.same_topic).toBe('2 of 2');
+  });
+  it('a draw.json whose pass2_records differ from the re-derived draw fails G8, naming the part', () => {
+    buildCity();
+    edit<Draw>('draw/draw.json', (d) => { d.pass2_records = d.pass2_records.slice(1); });
+    const g8 = run()[7];
+    expect(g8.pass).toBe(false);
+    expect(g8.detail).toContain('draw.json does not match the pre-registered draw (pass2_records)');
+  });
+  it('an old-shape prereg (no quotas.pass2_records) fails with a message naming the quota, not a crash', () => {
+    buildCity();
+    const p = read<Prereg>('prereg.json') as unknown as { quotas: Record<string, number> };
+    delete p.quotas.pass2_records;
+    const text = JSON.stringify(p, null, 2);
+    put('prereg.json', text);
+    put('prereg.sha256', preregHash(text) + '\n');
+    edit<Draw>('draw/draw.json', (d) => { d.prereg_sha256 = preregHash(text); });
+    const rs = run();
+    expect(rs[7].pass).toBe(false);
+    expect(rs[7].detail).toMatch(/prereg\.json: quotas\.pass2_records is missing.*pre-register again/);
+    expect(rs.filter((r) => r.detail.startsWith('unexpected'))).toEqual([]);
+  });
+  it('an old-shape draw.json (no pass2_records) fails with a message naming it, not a crash', () => {
+    buildCity();
+    edit<Record<string, unknown>>('draw/draw.json', (d) => { delete d.pass2_records; });
+    const rs = run();
+    expect(rs[7].pass).toBe(false);
+    expect(rs[7].detail).toMatch(/draw\.json: pass2_records is missing.*draw again/);
+    expect(rs.filter((r) => r.detail.startsWith('unexpected'))).toEqual([]);
   });
 });
 

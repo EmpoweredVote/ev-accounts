@@ -526,3 +526,9 @@ npm script names (`local:validate`, `local:trust`, …) are the builder's call.
 - **G6 accepts a second reason:** an on-topic lead with `own item not confirmed: <reason>` (text read, agenda not
   found) is resolved, stays a lead and feeds nothing. An on-topic `OTHER` item was already able to be a record (no
   `own_item`, no members); LOCAL.md and the brief now say so.
+
+### Fix wave 7 (2026-11-25)
+
+*Owner decision (Chris Andrews, 2026-11-25).*
+
+- **Pass 2 reads 60 on-topic records**, drawn by seed on their own from every on-topic record of the full and deep files (worked cases excluded; all when fewer; prereg quota `pass2_records: 60`, draw.json `pass2_records`), because at about 28 rows each disagreement moved the figure 3.6 points and Bloomington failed at 25 of 28 while agreeing on 86 of 90 over three runs; the 90% marks stay, and an old-shape prereg or draw is refused by name.

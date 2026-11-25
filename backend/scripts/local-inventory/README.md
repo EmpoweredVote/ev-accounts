@@ -93,7 +93,9 @@ The full run, step by step, is `.claude/skills/season-topic-prep/LOCAL.md` (Stag
 1. Collect `full.json` / `deep.json` and `roster.json`; run `validate.ts --strict --roster … --store …`.
 2. Run `known.ts --store …`, `plant.ts` (on each file, with `--with` naming the other), `sample.ts prereg`, `sample.ts
    draw`, then write `hidden.json` and run `sample.ts worklist2`; then the two second readers (keep their
-   transcripts) and `agreement.ts`.
+   transcripts) and `agreement.ts`. Pass 1 reads the 40 / 40 / 20 strata; pass 2 reads its own seeded draw of
+   60 on-topic records (`pass2_records`; all of them when fewer) plus the hidden items. A prereg or draw written
+   before `pass2_records` existed is refused by name: pre-register and draw again.
 3. `trust.ts write --codebook … --transcript-pass1 … --transcript-pass2 …` re-runs all eight gates from the
    files, runs the blindness check on each transcript (forbid lists built in `blindness.ts`), and writes
    `trust.json` and `TRUST.md`; `trust.ts --check --topics … --codebook …` says whether the city is still usable.

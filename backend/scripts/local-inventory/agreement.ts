@@ -21,7 +21,8 @@
  *   TEXT NOT READ — a row whose subject starts so is missing, never agreement.
  *
  *   none_kept  — drawn none own-vote + consent items the first reader tagged "none"; pass 1 also said "none".
- *   same_topic — drawn on-topic records; pass 2 gave the first reader's topic.
+ *   same_topic — the `pass2_records` draw (60 on-topic records, drawn on their own: owner decision 2026-11-25);
+ *                pass 2 gave the first reader's topic.
  *   same_kind  — those where the topics agreed; pass 2 gave the same item_kind.
  *
  * The marks equal the prereg literals (sample.ts) and are constants here on purpose: they are never tuned.
@@ -36,7 +37,7 @@ import { fileURLToPath } from 'node:url';
 import { z } from 'zod';
 import { checkArgs } from './cliFlags.js';
 import { InventoryFileSchema, isRealDate, type InventoryItem } from './schema.js';
-import type { Draw } from './sample.js';
+import { drawShapeProblem, type Draw } from './sample.js';
 
 export const MARKS = { none_kept: 0.95, same_topic: 0.9, same_kind: 0.9 } as const;
 /** A stratum smaller than this is ruled item by item, not by rate. Equals the prereg's small_stratum. */
@@ -102,6 +103,7 @@ export function recordedUnderHeading(md: string, id: string): boolean {
 export const DrawSchema = z.object({
   prereg_sha256: z.string(),
   second_reader: z.object({ on_topic: z.array(z.string()), none_own_vote: z.array(z.string()), consent: z.array(z.string()) }),
+  pass2_records: z.array(z.string()),
   hidden: z.array(z.string()),
   hand_read: z.object({ seeded: z.string(), most_no: z.string() }),
 });
@@ -161,7 +163,7 @@ export function agreement(
   const not_read: string[] = [];
 
   // Every drawn id must be in the first reader's set, or the denominators would shrink without a signal.
-  const drawn = [...draw.second_reader.on_topic, ...draw.second_reader.none_own_vote, ...draw.second_reader.consent, ...draw.hidden];
+  const drawn = [...draw.second_reader.on_topic, ...draw.second_reader.none_own_vote, ...draw.second_reader.consent, ...draw.pass2_records, ...draw.hidden];
   const absent = [...new Set(drawn.filter((id) => !byId.has(id)))];
   if (absent.length > 0) {
     throw new Error(`agreement: ${absent.length} drawn id(s) are absent from the first-reader files: ${absent.join(', ')}`);
@@ -177,8 +179,8 @@ export function agreement(
     else disagreements.push({ id, figure: 'none_kept', first: 'none', second: t.topic_key });
   }
 
-  // same_topic (pass 2) and same_kind
-  const topicIds = draw.second_reader.on_topic.filter((id) => byId.get(id)?.status === 'record');
+  // same_topic (pass 2) and same_kind, over the pass2_records draw (every id an on-topic record by construction)
+  const topicIds = [...new Set(draw.pass2_records)];
   let topicAgree = 0;
   const topicAgreed: string[] = [];
   for (const id of topicIds) {
@@ -330,6 +332,14 @@ export function runAgreement(opts: RunAgreementOptions): number {
   try {
     const byId = new Map<string, InventoryItem>();
     for (const p of opts.first) for (const it of load(p, InventoryFileSchema).items) byId.set(it.id, it);
+    let rawDraw: unknown;
+    try {
+      rawDraw = read(opts.draw);
+    } catch (e) {
+      throw new FileError(`${opts.draw}: cannot read as JSON (${(e as Error).message})`);
+    }
+    const old = drawShapeProblem(rawDraw);
+    if (old) throw new FileError(`${opts.draw}: ${old}`);
     const draw = load(opts.draw, DrawSchema);
     const pass1 = load(opts.pass1, SecondTagsSchema);
     const pass2 = load(opts.pass2, SecondTagsSchema);

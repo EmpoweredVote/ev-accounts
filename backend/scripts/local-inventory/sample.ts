@@ -14,8 +14,8 @@
  * Writing prereg.json by hand stays valid; the draw checks the hash either way.
  *
  * `draw` writes draw.json and the pass-1 worklist. The pass-2 worklist needs the hidden items' saved texts,
- * which G7 reads AFTER the draw, so `worklist2` builds it once hidden.json exists: the drawn on-topic records
- * (their `text_store_path`) mixed with the hidden items (their hidden.json `store_path`). Both worklists are
+ * which G7 reads AFTER the draw, so `worklist2` builds it once hidden.json exists: the `pass2_records` draw (60
+ * on-topic records, drawn on their own from every on-topic record; their `text_store_path`) mixed with the hidden items (their hidden.json `store_path`). Both worklists are
  * plain JSON arrays of rows. Ids with no saved text go to `pass2-missing-text.json`, a file the reader is never
  * handed; any such id makes worklist2 exit 1, naming it, and write no worklist.
  *
@@ -44,7 +44,12 @@ export const PreregSchema = z.object({
   city_scope: z.string().min(1),
   codebook_version: z.string().min(1),
   seed: z.string().min(1),
-  quotas: z.object({ on_topic: z.literal(40), none_own_vote: z.literal(40), consent: z.literal(20) }),
+  /**
+   * on_topic, none_own_vote, consent: the pass-1 strata. pass2_records: the on-topic records pass 2 reads, drawn on
+   * their own from every on-topic record (owner decision 2026-11-25; before it, pass 2 read only the pass-1 on-topic
+   * draw's records, about 28 rows, where one disagreement moved the figure 3.6 points).
+   */
+  quotas: z.object({ on_topic: z.literal(40), none_own_vote: z.literal(40), consent: z.literal(20), pass2_records: z.literal(60) }),
   hidden_sample: z.literal(30),
   marks: z.object({
     none_kept: z.literal(0.95),
@@ -63,7 +68,7 @@ export type Prereg = z.infer<typeof PreregSchema>;
 
 /** The fixed part of every pre-registration: the design's marks, never tuned (PreregSchema accepts only these). */
 export const PREREG_FIXED = {
-  quotas: { on_topic: 40, none_own_vote: 40, consent: 20 },
+  quotas: { on_topic: 40, none_own_vote: 40, consent: 20, pass2_records: 60 },
   hidden_sample: 30,
   marks: { none_kept: 0.95, same_topic: 0.9, same_kind: 0.9, hidden_max_on_topic: 1, small_stratum: 20, pattern_min: 5 },
   hand_read: 'one seeded, plus the meeting with the most No votes (ties: earliest)',
@@ -116,6 +121,8 @@ export function runPrereg(opts: RunPreregOptions): number {
 export interface Draw {
   prereg_sha256: string;
   second_reader: { on_topic: string[]; none_own_vote: string[]; consent: string[] };
+  /** The on-topic records pass 2 reads (same_topic, same_kind): drawPass2Records. */
+  pass2_records: string[];
   hidden: string[];
   hand_read: { seeded: string; most_no: string };
 }
@@ -192,6 +199,41 @@ export function drawSecondReader(
     none_own_vote: pick(full.items.filter((it) => ok(it) && isOwnVote(it)).map((it) => it.id), prereg.quotas.none_own_vote, `${prereg.seed}:none_own_vote`),
     consent: pick(full.items.filter((it) => ok(it) && it.record_type === 'CONSENT').map((it) => it.id), prereg.quotas.consent, `${prereg.seed}:consent`),
   };
+}
+
+/**
+ * Pass 2's on-topic rows: `quotas.pass2_records` ids drawn by seed from every on-topic record of the full and the deep
+ * file (deduplicated by id; worked cases excluded), or all of them if fewer. Its own sub-seed, so it is independent of
+ * the pass-1 on-topic stratum: an item may be in both.
+ */
+export function drawPass2Records(full: InventoryFile, deep: InventoryFile | null, prereg: Prereg): string[] {
+  const excluded = new Set(prereg.excluded_ids);
+  const pool = [...full.items, ...(deep ? deep.items : [])]
+    .filter((it) => !excluded.has(it.id) && it.topic_key !== 'none' && it.status === 'record')
+    .map((it) => it.id);
+  return pick(pool, prereg.quotas.pass2_records, `${prereg.seed}:pass2_records`);
+}
+
+const REDO = 'owner decision 2026-11-25: pass 2 reads 60 on-topic records drawn on their own';
+
+/**
+ * A pre-registration written before `quotas.pass2_records` existed, named in words, or null. PreregSchema would
+ * refuse it too, but with a bare "invalid input"; this names the quota and the remedy.
+ */
+export function preregShapeProblem(raw: unknown): string | null {
+  const q = (raw as { quotas?: Record<string, unknown> } | null)?.quotas;
+  if (q && typeof q === 'object' && !('pass2_records' in q)) {
+    return `quotas.pass2_records is missing — this pre-registration predates the pass-2 record quota (${REDO}); move it to prereg-runs/, pre-register again with local:sample prereg, and draw again`;
+  }
+  return null;
+}
+
+/** A draw.json written before `pass2_records` existed, named in words, or null. */
+export function drawShapeProblem(raw: unknown): string | null {
+  if (raw && typeof raw === 'object' && !('pass2_records' in raw)) {
+    return `pass2_records is missing — this draw predates the pass-2 record quota (${REDO}); pre-register again and draw again`;
+  }
+  return null;
 }
 
 /** The hidden sample: 30 none own-vote items. It may overlap the G8 none stratum. */
@@ -279,15 +321,22 @@ export function runDraw(opts: RunDrawOptions): number {
     console.error(`REFUSED: prereg hash mismatch (recorded ${recorded || '(empty)'}, file is ${actual}) — the prereg changed after it was hashed`);
     return 1;
   }
-  const prereg = PreregSchema.parse(JSON.parse(text));
+  const rawPrereg = JSON.parse(text) as unknown;
+  const old = preregShapeProblem(rawPrereg);
+  if (old) {
+    console.error(`REFUSED: ${opts.prereg}: ${old}`);
+    return 1;
+  }
+  const prereg = PreregSchema.parse(rawPrereg);
   const full = JSON.parse(readFileSync(opts.full, 'utf8')) as InventoryFile;
   const deep = opts.deep ? (JSON.parse(readFileSync(opts.deep, 'utf8')) as InventoryFile) : null;
 
   const second_reader = drawSecondReader(full, deep, prereg);
+  const pass2_records = drawPass2Records(full, deep, prereg);
   const hidden = drawHidden(full, prereg);
   const hr = handReadDraw(full, prereg);
   const hand_read = hr.pick;
-  const draw: Draw = { prereg_sha256: actual, second_reader, hidden, hand_read };
+  const draw: Draw = { prereg_sha256: actual, second_reader, pass2_records, hidden, hand_read };
 
   const all = new Map<string, InventoryItem>();
   for (const it of [...(deep ? deep.items : []), ...full.items]) all.set(it.id, it);
@@ -302,6 +351,7 @@ export function runDraw(opts: RunDrawOptions): number {
     `drew on_topic ${second_reader.on_topic.length}, none_own_vote ${second_reader.none_own_vote.length}, consent ${second_reader.consent.length}, hidden ${hidden.length}; ` +
       `pass 1 ${pass1.length} rows -> ${opts.out} (pass 2: read the hidden texts into hidden.json, then run worklist2)`,
   );
+  console.log(`pass 2: ${pass2_records.length} on-topic records drawn (quota ${prereg.quotas.pass2_records}), read with the ${hidden.length} hidden items`);
   console.log(
     hr.fallback
       ? `hand-read: most No ${hand_read.most_no}; seeded ${hand_read.seeded} — FALLBACK: no meeting other than the most-No one holds an item with its own vote, so the seeded meeting was drawn from every other date and may hold no vote to read`
@@ -321,7 +371,13 @@ export interface RunWorklist2Options {
 /** The worklist2 CLI body. 0 written; 1 refused (an id with no saved text, or hidden.json not matching the draw). */
 export function runWorklist2(opts: RunWorklist2Options): number {
   const read = (p: string) => JSON.parse(readFileSync(p, 'utf8')) as unknown;
-  const draw = read(opts.draw) as Draw;
+  const rawDraw = read(opts.draw);
+  const old = drawShapeProblem(rawDraw);
+  if (old) {
+    console.error(`REFUSED: ${opts.draw}: ${old}`);
+    return 1;
+  }
+  const draw = rawDraw as Draw;
   const full = read(opts.full) as InventoryFile;
   const deep = opts.deep ? (read(opts.deep) as InventoryFile) : null;
   const hidden = read(opts.hidden) as { results?: { item_id: string; store_path: string }[] };
@@ -333,16 +389,16 @@ export function runWorklist2(opts: RunWorklist2Options): number {
   }
   const all = new Map<string, InventoryItem>();
   for (const it of [...(deep ? deep.items : []), ...full.items]) all.set(it.id, it);
-  const missingIds = [...draw.second_reader.on_topic, ...draw.hidden].filter((id) => !all.has(id));
+  const missingIds = [...draw.pass2_records, ...draw.hidden].filter((id) => !all.has(id));
   if (missingIds.length > 0) {
     console.error(`REFUSED: drawn id(s) not in the inventory files: ${missingIds.join(', ')}`);
     return 1;
   }
   const storeOf = new Map(results.map((r) => [r.item_id, r.store_path]));
   const entries = new Map<string, { id: string; date: string; title: string; text_store_path?: string }>();
-  for (const id of draw.second_reader.on_topic) {
+  for (const id of draw.pass2_records) {
     const it = all.get(id)!;
-    if (it.status === 'record') entries.set(id, { id, date: it.date, title: it.title, text_store_path: it.text_store_path?.trim() || undefined });
+    entries.set(id, { id, date: it.date, title: it.title, text_store_path: it.text_store_path?.trim() || undefined });
   }
   for (const id of draw.hidden) {
     const it = all.get(id)!;

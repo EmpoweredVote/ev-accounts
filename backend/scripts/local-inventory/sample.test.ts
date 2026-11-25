@@ -13,6 +13,9 @@ import {
   rng,
   drawSecondReader,
   drawHidden,
+  drawPass2Records,
+  preregShapeProblem,
+  drawShapeProblem,
   pickHandReadMeetings,
   handReadDraw,
   pass1Worklist,
@@ -29,7 +32,7 @@ function prereg(over: Record<string, unknown> = {}): Prereg {
     city_scope: 'place:1800001',
     codebook_version: 'v1',
     seed: 'seed-one',
-    quotas: { on_topic: 40, none_own_vote: 40, consent: 20 },
+    quotas: { on_topic: 40, none_own_vote: 40, consent: 20, pass2_records: 60 },
     hidden_sample: 30,
     marks: { none_kept: 0.95, same_topic: 0.9, same_kind: 0.9, hidden_max_on_topic: 1, small_stratum: 20, pattern_min: 5 },
     hand_read: 'one seeded, plus the meeting with the most No votes (ties: earliest)',
@@ -74,7 +77,8 @@ describe('PreregSchema', () => {
     expect(() => prereg({ marks: { none_kept: 0.9, same_topic: 0.9, same_kind: 0.9, hidden_max_on_topic: 1, small_stratum: 20, pattern_min: 5 } })).toThrow();
   });
   it('rejects other quotas and a changed hand_read sentence', () => {
-    expect(() => prereg({ quotas: { on_topic: 41, none_own_vote: 40, consent: 20 } })).toThrow();
+    expect(() => prereg({ quotas: { on_topic: 41, none_own_vote: 40, consent: 20, pass2_records: 60 } })).toThrow();
+    expect(() => prereg({ quotas: { on_topic: 40, none_own_vote: 40, consent: 20, pass2_records: 28 } })).toThrow();
     expect(() => prereg({ hand_read: 'two seeded' })).toThrow();
   });
 });
@@ -152,6 +156,88 @@ describe('drawSecondReader', () => {
     expect(d.on_topic).toContain(extra.id);
     expect(new Set(d.on_topic).size).toBe(d.on_topic.length);
     expect([...d.none_own_vote, ...d.consent]).not.toContain(noneExtra.id);
+  });
+});
+
+describe('drawPass2Records (owner decision 2026-11-25: pass 2 reads 60 on-topic records)', () => {
+  /** synth()'s 60 on-topic records, plus a deep file holding 15 more on-topic records, 5 on-topic leads and 3 copies of full's records. */
+  function bigCity(): { full: InventoryFile; deep: InventoryFile } {
+    const full = synth();
+    const deep = { ...synth(), pass: 'deep' as const };
+    deep.items = [
+      ...full.items.slice(0, 3),
+      ...Array.from({ length: 15 }, (_, i) => item(500 + i, { topic_key: 'taxes', record_type: 'ACTION_ITEM_TALLY', status: 'record' })),
+      ...Array.from({ length: 5 }, (_, i) => item(600 + i, { topic_key: 'taxes', record_type: 'ACTION_ITEM_NAMED', status: 'lead' })),
+    ];
+    return { full, deep };
+  }
+  it('draws exactly 60 on-topic records from full and deep, deterministic for the seed', () => {
+    const { full, deep } = bigCity();
+    const d = drawPass2Records(full, deep, prereg());
+    expect(d).toHaveLength(60);
+    expect(new Set(d).size).toBe(60);
+    const all = new Map([...deep.items, ...full.items].map((i) => [i.id, i]));
+    for (const id of d) {
+      expect(all.get(id)!.status).toBe('record');
+      expect(all.get(id)!.topic_key).not.toBe('none');
+    }
+    expect(d.some((id) => /:I5\d\d$/.test(id))).toBe(true); // a deep-only record can be drawn
+    expect(drawPass2Records(full, deep, prereg())).toEqual(d);
+    expect(drawPass2Records(full, deep, prereg({ seed: 'seed-two' }))).not.toEqual(d);
+  });
+  it('is drawn independently of the pass-1 on-topic stratum (its own sub-seed)', () => {
+    const { full, deep } = bigCity();
+    const d = drawPass2Records(full, deep, prereg());
+    const p1 = drawSecondReader(full, deep, prereg()).on_topic;
+    expect(d.slice(0, 40)).not.toEqual(p1);
+  });
+  it('takes all of them when there are fewer than 60', () => {
+    const f = synth();
+    f.items = f.items.filter((i) => i.topic_key === 'none' || i.status !== 'record' || Number(i.item_no.slice(1)) < 25);
+    const want = f.items.filter((i) => i.topic_key !== 'none' && i.status === 'record').map((i) => i.id).sort();
+    expect(want).toHaveLength(25);
+    expect([...drawPass2Records(f, null, prereg())].sort()).toEqual(want);
+  });
+  it('never draws a worked-case id', () => {
+    const { full, deep } = bigCity();
+    const base = drawPass2Records(full, deep, prereg());
+    const excluded = base.slice(0, 10);
+    const d = drawPass2Records(full, deep, prereg({ excluded_ids: excluded }));
+    expect(d).toHaveLength(60); // 75 records, 10 excluded, 65 left
+    for (const id of d) expect(excluded).not.toContain(id);
+  });
+});
+
+describe('old-shape files (no pass2_records) are named, not crashed on', () => {
+  const old = () => ({ ...prereg(), quotas: { on_topic: 40, none_own_vote: 40, consent: 20 } });
+  it('preregShapeProblem names the missing quota; a current prereg has none', () => {
+    expect(preregShapeProblem(old())).toMatch(/quotas\.pass2_records is missing.*pre-register again/);
+    expect(preregShapeProblem(prereg())).toBeNull();
+  });
+  it('drawShapeProblem names the missing draw; a current draw has none', () => {
+    expect(drawShapeProblem({ prereg_sha256: 'x', second_reader: {}, hidden: [], hand_read: {} })).toMatch(/pass2_records is missing.*draw again/);
+    expect(drawShapeProblem({ prereg_sha256: 'x', pass2_records: [] })).toBeNull();
+  });
+  it('runDraw refuses an old-shape prereg with that message (exit 1), and worklist2 an old-shape draw', () => {
+    const dir = mkdtempSync(join(tmpdir(), 'sample-old-'));
+    const text = JSON.stringify(old(), null, 2) + '\n';
+    writeFileSync(join(dir, 'prereg.json'), text);
+    writeFileSync(join(dir, 'prereg.sha256'), preregHash(text) + '\n');
+    writeFileSync(join(dir, 'full.json'), JSON.stringify(synth()));
+    const errs: string[] = [];
+    const spy = vi.spyOn(console, 'error').mockImplementation((x: unknown) => { errs.push(String(x)); });
+    try {
+      expect(runDraw({ prereg: join(dir, 'prereg.json'), preregSha: join(dir, 'prereg.sha256'), full: join(dir, 'full.json'), out: join(dir, 'out') })).toBe(1);
+      const f = synth();
+      const p = prereg();
+      writeFileSync(join(dir, 'draw.json'), JSON.stringify({ prereg_sha256: 'f'.repeat(64), second_reader: drawSecondReader(f, null, p), hidden: drawHidden(f, p), hand_read: pickHandReadMeetings(f, p) }));
+      writeFileSync(join(dir, 'hidden.json'), JSON.stringify({ results: [] }));
+      expect(runWorklist2({ draw: join(dir, 'draw.json'), full: join(dir, 'full.json'), hidden: join(dir, 'hidden.json'), out: join(dir, 'out') })).toBe(1);
+    } finally {
+      spy.mockRestore();
+    }
+    expect(errs[0]).toMatch(/quotas\.pass2_records is missing/);
+    expect(errs[1]).toMatch(/pass2_records is missing/);
   });
 });
 
@@ -268,6 +354,7 @@ describe('pickHandReadMeetings', () => {
       }
     };
     expect(run(mostlyNoVotes())).toMatch(/hand-read: most No 2026-01-05; seeded 2026-01-12 \(drawn from the meetings that hold an item with its own vote\)/);
+    expect(run(mostlyNoVotes())).toMatch(/pass 2: \d+ on-topic records drawn \(quota 60\)/);
     const none = mostlyNoVotes();
     none.items = none.items.filter((it) => !it.id.endsWith(':V2'));
     expect(run(none)).toMatch(/FALLBACK: no meeting other than the most-No one holds an item with its own vote/);
@@ -327,6 +414,7 @@ describe('runDraw', () => {
     expect(draw.second_reader.on_topic).toHaveLength(40);
     expect(draw.hidden).toHaveLength(30);
     expect(Object.keys(draw.hand_read)).toEqual(['seeded', 'most_no']);
+    expect(draw.pass2_records).toHaveLength(60);
     const p1 = JSON.parse(readFileSync(join(s.out, 'pass1-worklist.json'), 'utf8'));
     expect(p1).toHaveLength(100);
     // The draw writes no pass-2 worklist: the hidden texts are read after the draw (worklist2 builds it).
@@ -369,7 +457,7 @@ describe('runWorklist2 (pass 2, built after hidden.json exists)', () => {
     const f = synth();
     for (const it of f.items) if (it.status === 'record') it.text_store_path = `items/${it.item_no}.txt`;
     const p = prereg();
-    const draw = { prereg_sha256: 'f'.repeat(64), second_reader: drawSecondReader(f, null, p), hidden: drawHidden(f, p), hand_read: pickHandReadMeetings(f, p) };
+    const draw = { prereg_sha256: 'f'.repeat(64), second_reader: drawSecondReader(f, null, p), pass2_records: drawPass2Records(f, null, p), hidden: drawHidden(f, p), hand_read: pickHandReadMeetings(f, p) };
     const w = (n: string, v: unknown) => {
       writeFileSync(join(dir, n), JSON.stringify(v));
       return join(dir, n);
@@ -383,7 +471,8 @@ describe('runWorklist2 (pass 2, built after hidden.json exists)', () => {
     expect(code).toBe(0);
     const rows = JSON.parse(readFileSync(join(s.out, 'pass2-worklist.json'), 'utf8'));
     expect(Array.isArray(rows)).toBe(true);
-    expect(rows).toHaveLength(40 + 30);
+    expect(rows).toHaveLength(60 + 30);
+    for (const id of s.draw.pass2_records) expect(rows.some((r: { id: string }) => r.id === id)).toBe(true);
     for (const r of rows) expect(Object.keys(r)).toEqual(['id', 'date', 'title', 'text_store_path']);
     for (const id of s.draw.hidden) expect(rows.find((r: { id: string }) => r.id === id).text_store_path).toBe(`hidden/${id.split(':').pop()}.txt`);
     expect(JSON.parse(readFileSync(join(s.out, 'pass2-missing-text.json'), 'utf8'))).toEqual([]);

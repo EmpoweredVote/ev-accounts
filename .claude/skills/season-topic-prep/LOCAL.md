@@ -84,7 +84,7 @@ inventory table it is provisional until every vote in it is confirmed (not worke
 | `known-votes.json` | step 8 | at least two votes held from a separate source, one split |
 | `draw/draw.json`, `draw/pass1-worklist.json` | step 8 (`draw`) | the seeded draws (the seeded hand-read meeting holds an own vote unless the draw printed `FALLBACK`) and the pass-1 worklist |
 | `hidden.json` | step 8 | G7: the full-text reading of each hidden-sample item |
-| `draw/pass2-worklist.json`, `draw/pass2-missing-text.json` | step 8 (`worklist2`, after `hidden.json`) | the pass-2 worklist; ids with no saved text (must be empty) |
+| `draw/pass2-worklist.json`, `draw/pass2-missing-text.json` | step 8 (`worklist2`, after `hidden.json`) | the pass-2 worklist (the `pass2_records` draw and the hidden items); ids with no saved text (must be empty) |
 | `store-staging/` | steps 3–8 | every saved text; each one a verdict rests on is hashed in the trust file |
 | `hand-read.json` | step 8 | G5(b): the two meetings read by hand from the minutes, every minuted item with its match |
 | `second-reader/pass1.json`, `pass2.json` | step 8 | the second readers' tags |
@@ -259,7 +259,7 @@ shape (`PreregSchema`; it accepts only these marks):
   "city_scope": "place:1800001",
   "codebook_version": "1.0",
   "seed": "a fresh random string",
-  "quotas": { "on_topic": 40, "none_own_vote": 40, "consent": 20 },
+  "quotas": { "on_topic": 40, "none_own_vote": 40, "consent": 20, "pass2_records": 60 },
   "hidden_sample": 30,
   "marks": { "none_kept": 0.95, "same_topic": 0.9, "same_kind": 0.9, "hidden_max_on_topic": 1, "small_stratum": 20, "pattern_min": 5 },
   "hand_read": "one seeded, plus the meeting with the most No votes (ties: earliest)",
@@ -281,6 +281,11 @@ shasum -a 256 <abs city>/prereg.json > <abs city>/prereg.sha256
 exactly the codebook's worked-case ids (none missing, none extra), or whose `city_scope` is not the city's scope
 (`full.json`). The draw and the trust file both read the first word of the hash file, so `shasum`'s
 `<hash>  <path>` line is accepted as written.
+
+`pass2_records` is the number of on-topic records pass 2 reads (G8; owner decision 2026-11-25). A prereg written
+before it existed, and a `draw.json` without `pass2_records`, are refused by `draw`, `worklist2`, `local:agreement`
+and `local:trust`, each naming the missing field: move the old pair to `prereg-runs/`, pre-register again and draw
+again. An earlier run's files stay readable as a record; they cannot be re-trusted.
 
 The marks are fixed in the design. The file exists so a run cannot quietly use others.
 
@@ -361,7 +366,8 @@ npm run local:plant --prefix backend -- --file <abs city>/full.json [--with <abs
 # A deep file with a roll call needs a split known vote of its own (for the swap). A deep file with no roll call at
 # all prints "G4 not applicable on deep: no roll call" and exits 0: the full file carries the gate.
 npm run local:plant --prefix backend -- --file <abs city>/deep.json --with <abs city>/full.json --roster <abs city>/roster.json --known <abs city>/known-votes.json --topics <abs topics.json> --store <abs city>/store-staging
-# G5b, G7, G8 pass 1: the seeded draws and the pass-1 worklist (refuses without a matching prereg hash)
+# G5b, G7, G8: the seeded draws and the pass-1 worklist (refuses without a matching prereg hash). It prints each
+# stratum's count, the pass-2 record count ("pass 2: N on-topic records drawn (quota 60)") and the hand-read dates.
 npm run local:sample --prefix backend -- draw --prereg <abs city>/prereg.json --prereg-sha <abs city>/prereg.sha256 --full <abs city>/full.json [--deep <abs city>/deep.json] --out <abs city>/draw
 ```
 
@@ -369,7 +375,7 @@ Then the reading work, by people and fresh subagents:
 
 - **G7.** Read the full text of each id in `draw.json` `hidden`, saving each to the store root. Write `hidden.json`
   (`{ "results": [{ "item_id", "store_path", "on_topic", "topic_key" }] }`). Then build the pass-2 worklist,
-  which mixes the on-topic records with these hidden items:
+  which mixes the `pass2_records` draw (60 on-topic records) with these hidden items:
 
   ```bash
   npm run local:sample --prefix backend -- worklist2 --draw <abs city>/draw/draw.json --full <abs city>/full.json [--deep <abs city>/deep.json] --hidden <abs city>/hidden.json --out <abs city>/draw
@@ -501,14 +507,18 @@ G5(b)'s hand-read meetings. Nothing else catches them. The trust file states thi
   - **Pass 1, titles.** One worklist of up to **100 items per city**, titles and summaries only, shuffled: **40** the
     first reader put on a topic, **40** "no topic" items that had their own vote, **20** consent items. A stratum
     smaller than its quota is taken whole. The reader gives subject and topic (or `none`).
-  - **Pass 2, full text.** A different fresh reader gets the 40 on-topic items of pass 1 that are records, mixed
-    with the 30 "no topic" items of G7 (built by `worklist2` once `hidden.json` exists). It gives topic (or `none`) and, when on a topic, `item_kind`.
+  - **Pass 2, full text.** A different fresh reader gets **60** on-topic records, drawn by the seed from every
+    on-topic `record` in `full.json` and `deep.json` (worked cases excluded; all of them when fewer than 60), mixed
+    with the 30 "no topic" items of G7 (built by `worklist2` once `hidden.json` exists). The 60 are drawn on their
+    own (`draw.json` `pass2_records`), not taken from pass 1's on-topic stratum, so an item may be in both. It gives
+    topic (or `none`) and, when on a topic, `item_kind`. (Owner decision 2026-11-25: at about 28 rows, each
+    disagreement moved the figure 3.6 points; 60 rows make the 90% mark mean what it says.)
 - **Three figures, per city, never blended:**
 
   | Figure | Over | Mark |
   |---|---|---|
   | "No topic" kept | pass 1: sampled items the first reader tagged `none` (own-vote and consent strata together) that the second reader also tags `none` | **≥ 95%** |
-  | Same topic | pass 2: the on-topic records, given the same `topic_key` from the full text | **≥ 90%** |
+  | Same topic | pass 2: the `pass2_records` draw (60 on-topic records, or all when fewer), given the same `topic_key` from the full text | **≥ 90%** |
   | Same item kind | pass 2: items both readers put on the same topic, given the same `item_kind` | **≥ 90%** |
 
   Also reported, with no mark of its own: pass 1 agreement on the on-topic stratum, and pass 2's reading of the G7
