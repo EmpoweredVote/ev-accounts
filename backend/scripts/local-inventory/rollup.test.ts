@@ -134,4 +134,17 @@ describe('rollup', () => {
     expect(c.named_policy).toBe(1);
     expect(c.named_split).toBe(5);
   });
+  it('reports each member\'s yes and no counts across single-project items on a topic', () => {
+    const f = fixture();
+    f.items[0].item_kind = 'project'; // Alpha yes, Beta no
+    f.items.push({ ...f.items[0], id: 'q2', members: [{ name: 'Ann Alpha', vote: 'yes' }, { name: 'Bob Beta', vote: 'yes' }] });
+    f.items.push({ ...f.items[0], id: 'q3', members: [{ name: 'Ann Alpha', vote: 'yes' }, { name: 'Bob Beta', vote: 'absent' }] });
+    f.items.push({ ...f.items[0], id: 'q4', item_kind: 'policy' }); // not a project: left out
+    const r = rollup([f]);
+    expect(r.patterns).toEqual([
+      { city: 'Testville', topic_key: 'residential-zoning', member: 'Ann Alpha', yes: 3, no: 0, project_items: 3 },
+      { city: 'Testville', topic_key: 'residential-zoning', member: 'Bob Beta', yes: 1, no: 1, project_items: 3 },
+    ]);
+    expect(renderMarkdown(r)).toContain('| Testville | residential-zoning | Bob Beta | 1 of 2 | 3 |');
+  });
 });

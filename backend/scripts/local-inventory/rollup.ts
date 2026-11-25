@@ -40,6 +40,11 @@ export interface Rollup {
   cells: Cell[];
   none_subjects: { city: string; subject: string; items: number }[];
   city_notes: { city: string; council: 'read' | 'blocked'; warnings: string[] }[];
+  /**
+   * A member's votes across single-project items on one topic. One project vote says little; the count
+   * across many is the record. Always carries the denominator: yes and no, out of the project items held.
+   */
+  patterns: { city: string; topic_key: string; member: string; yes: number; no: number; project_items: number }[];
 }
 
 const cityLabel = (f: InventoryFile) => `${f.city.name}`;
@@ -54,6 +59,7 @@ export function rollup(files: InventoryFile[]): Rollup {
   const cells: Cell[] = [];
   const none_subjects: Rollup['none_subjects'] = [];
   const city_notes: Rollup['city_notes'] = [];
+  const patterns: Rollup['patterns'] = [];
 
   for (const [city, cityFiles] of byCity) {
     // De-duplicate items by id (full and deep passes may overlap) and coverage by url.
@@ -79,6 +85,8 @@ export function rollup(files: InventoryFile[]): Rollup {
       return c;
     };
 
+    const pat = new Map<string, { yes: number; no: number }>();
+    const projN = new Map<string, number>();
     const noneCount = new Map<string, number>();
     let namedTotal = 0;
     let namedSplit = 0;
@@ -98,6 +106,16 @@ export function rollup(files: InventoryFile[]): Rollup {
       const no = it.members.filter((m) => m.vote === 'no').length;
       if (yes + no > 0 && no / (yes + no) >= 0.1) c.named_ten_pct_against += 1;
       if (it.item_kind === 'policy') c.named_policy += 1;
+      if (it.item_kind === 'project' && it.topic_key !== 'none') {
+        projN.set(it.topic_key, (projN.get(it.topic_key) ?? 0) + 1);
+        for (const m of it.members) {
+          if (m.vote !== 'yes' && m.vote !== 'no') continue;
+          const k = `${it.topic_key}\u0000${m.name}`;
+          const p = pat.get(k) ?? { yes: 0, no: 0 };
+          p[m.vote] += 1;
+          pat.set(k, p);
+        }
+      }
       for (const m of it.members) {
         if (m.vote === 'yes' || m.vote === 'no' || m.vote === 'abstain') c._members.add(m.name);
       }
@@ -113,6 +131,10 @@ export function rollup(files: InventoryFile[]): Rollup {
       cells.push({ ...rest, members_with_named_record: _members.size });
     }
     for (const [subject, n] of noneCount) none_subjects.push({ city, subject, items: n });
+    for (const [k, p] of pat) {
+      const [topic_key, member] = k.split('\u0000');
+      patterns.push({ city, topic_key, member, yes: p.yes, no: p.no, project_items: projN.get(topic_key) ?? 0 });
+    }
 
     const warnings: string[] = [];
     if (council === 'read' && items.size === 0) warnings.push('council record read but zero items');
@@ -124,7 +146,8 @@ export function rollup(files: InventoryFile[]): Rollup {
 
   cells.sort((a, b) => a.city.localeCompare(b.city) || a.topic_key.localeCompare(b.topic_key));
   none_subjects.sort((a, b) => a.city.localeCompare(b.city) || b.items - a.items || a.subject.localeCompare(b.subject));
-  return { cells, none_subjects, city_notes };
+  patterns.sort((a, b) => a.city.localeCompare(b.city) || a.topic_key.localeCompare(b.topic_key) || a.member.localeCompare(b.member));
+  return { cells, none_subjects, city_notes, patterns };
 }
 
 export function renderMarkdown(r: Rollup): string {
@@ -148,6 +171,9 @@ export function renderMarkdown(r: Rollup): string {
   out.push('', '## Subjects that fit no topic', '');
   out.push('| City | Subject | Items |', '|---|---|---|');
   for (const n of r.none_subjects) out.push(`| ${n.city} | ${n.subject} | ${n.items} |`);
+  out.push('', '## Patterns: votes on single-project items', '');
+  out.push('| City | Topic | Member | Voted yes | Project items in the file |', '|---|---|---|---|---|');
+  for (const p of r.patterns) out.push(`| ${p.city} | ${p.topic_key} | ${p.member} | ${p.yes} of ${p.yes + p.no} | ${p.project_items} |`);
   out.push('', '## City notes', '');
   out.push('| City | Council record | Warnings |', '|---|---|---|');
   for (const n of r.city_notes) out.push(`| ${n.city} | ${n.council} | ${n.warnings.join('; ') || 'none'} |`);
