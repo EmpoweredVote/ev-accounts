@@ -25,6 +25,17 @@ describe('confirmedVotes', () => {
     expect(confirmedVotes(item(), { confirmations: [] })).toEqual({ confirmed: true, mismatch: [] });
   });
 
+  it('an item with no derived member but a confirmation row that disagrees is a mismatch, not silently confirmed', () => {
+    const it = item();
+    const r = confirmedVotes(it, conf(it.id, it.members.map((m, i) => ({ name: m.name, vote: i === 0 ? (m.vote === 'yes' ? 'no' : 'yes') : m.vote }))));
+    expect(r.confirmed).toBe(false);
+    expect(r.mismatch.length).toBe(1);
+  });
+  it('an item with no derived member and a row that agrees is confirmed', () => {
+    const it = item();
+    expect(confirmedVotes(it, conf(it.id, it.members.map((m) => ({ name: m.name, vote: m.vote }))))).toEqual({ confirmed: true, mismatch: [] });
+  });
+
   it('a derived item with no row is not confirmed, and that is not a mismatch', () => {
     expect(confirmedVotes(derivedItem(), { confirmations: [] })).toEqual({ confirmed: false, mismatch: [] });
   });

@@ -32,18 +32,20 @@ export const ConfirmationsSchema = z.object({
 export type Confirmations = z.infer<typeof ConfirmationsSchema>;
 
 /**
- * An item with no derived member is confirmed. One with a derived member is confirmed only when a row
- * exists and its people and votes equal the item's. No row: not confirmed, nothing to report.
- * A row that differs: not confirmed, and `mismatch` says how (a G1-class fault for the caller to raise).
+ * An item with no derived member and no row is confirmed. One with a derived member is confirmed only when a
+ * row exists and its people and votes equal the item's. No row: not confirmed, nothing to report.
+ * Any row that exists is compared, derived member or not: minutes that contradict the feed are a fault
+ * whether or not the vote was worked out. A row that differs: not confirmed, and `mismatch` says how (a
+ * G1-class fault for the caller to raise).
  *
  * With a roster, both sides are turned into roster persons by resolveMember on the item's date (so "Pat
  * Smith" in the minutes confirms "Smith" in the feed), and a name that resolves to nobody is a mismatch.
  * Without one (the inventory table only), printed names are compared by normName, which can only fail closed.
  */
 export function confirmedVotes(item: InventoryItem, conf: Confirmations | null, roster: RosterFile | null = null): { confirmed: boolean; mismatch: string[] } {
-  if (!item.members.some((m) => m.derived === true)) return { confirmed: true, mismatch: [] };
   const rows = conf?.confirmations.filter((c) => c.item_id === item.id) ?? [];
-  if (rows.length === 0) return { confirmed: false, mismatch: [] };
+  const derived = item.members.some((m) => m.derived === true);
+  if (rows.length === 0) return { confirmed: !derived, mismatch: [] };
   const mismatch: string[] = [];
   if (rows.length > 1) mismatch.push(`${rows.length} confirmation rows for ${item.id}`);
   const row = rows[0];
