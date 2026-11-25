@@ -249,6 +249,12 @@ describe('runFaults on a deep file whose only roll call is its split known vote'
     const off = r.results.find((x) => x.fault === 'off-roster')!;
     expect(off.caught_by).toBe('G1 roster check + G3 known comparison');
     expect(r.results.find((x) => x.fault === 'tally')!.caught_by).toBe('G1 tally check');
+    // The swap is always on the known vote, and is never relaxed: only the tally and off-roster faults are.
+    expect(r.results.map((x) => [x.fault, x.any_gate])).toEqual([
+      ['tally', true],
+      ['off-roster', true],
+      ['swap-known', false],
+    ]);
   });
   it('a fault on a known vote that no gate catches is still not caught', () => {
     const { deep, file, ctx } = onlyKnown();
@@ -260,6 +266,7 @@ describe('runFaults on a deep file whose only roll call is its split known vote'
     const r = runFaults(file, ctx, TOPICS);
     for (const x of r.results.filter((y) => y.fault !== 'swap-known')) {
       expect(x.on_known).toBe(false);
+      expect(x.any_gate).toBe(false);
       expect(x.caught_by).toBe(x.fault === 'tally' ? 'G1 tally check' : 'G1 roster check');
     }
   });

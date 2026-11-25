@@ -294,7 +294,7 @@ export function gather(cityDir: string, topicKeys: string[], date: string, codeb
         }
         examined += r.results.length;
         // Which gate caught each fault, printed in TRUST.md.
-        for (const x of r.results) counts[`${rel} ${x.fault}`] = `${x.caught ? 'caught' : 'NOT caught'} by ${x.caught_by}${x.on_known ? ' (planted on a known vote: any gate counts)' : ''}`;
+        for (const x of r.results) counts[`${rel} ${x.fault}`] = `${x.caught ? 'caught' : 'NOT caught'} by ${x.caught_by}${x.any_gate ? ' (planted on a known vote: any gate counts)' : ''}`;
         errors.push(...r.results.filter((x) => !x.caught).map((x) => `${rel}: ${x.fault} fired ${x.fired}, intended ${x.intended}`));
         if (!r.clean) errors.push(`${rel}: the clean file does not pass the checks`);
       }

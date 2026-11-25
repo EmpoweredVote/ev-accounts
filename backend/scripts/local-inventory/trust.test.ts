@@ -958,6 +958,9 @@ describe('fix wave 3: G4 on a small deep file', () => {
     expect(rs[3].pass, rs[3].detail).toBe(true);
     expect(rs[3].counts?.['deep.json off-roster']).toBe('caught by G1 roster check + G3 known comparison (planted on a known vote: any gate counts)');
     expect(rs[3].counts?.['full.json tally']).toBe('caught by G1 tally check');
+    // The swap is never relaxed, so it carries no "any gate counts" note.
+    expect(rs[3].counts?.['deep.json swap-known']).toBe('caught by G3 known comparison');
+    expect(rs[3].counts?.['full.json swap-known']).toBe('caught by G3 known comparison');
     writeTrust(dir, rs, { codebook_version: CODEBOOK.version, rulings: [], date: DATE, blindness: blind() });
     expect(readFileSync(join(dir, 'TRUST.md'), 'utf8')).toMatch(/deep\.json off-roster caught by G1 roster check \+ G3 known comparison/);
   });

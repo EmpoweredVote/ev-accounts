@@ -123,6 +123,8 @@ export interface FaultResult {
   errors: number;
   /** Planted on a known vote (no other item had a roll call): caught when any gate catches it. */
   on_known: boolean;
+  /** The relaxed rule applied: planted on a known vote and not the swap, so any gate catching it counts. */
+  any_gate: boolean;
   /** The gate(s) whose checks fired, e.g. "G1 roster check + G3 known comparison"; "none" when nothing fired. */
   caught_by: string;
 }
@@ -157,6 +159,7 @@ export function runFaults(
       intended,
       errors: classes.length,
       on_known: onKnown,
+      any_gate: anyGate,
       caught_by: seen.length ? seen.map((c) => GATE_OF[c]).join(' + ') : 'none',
     };
   });
@@ -207,7 +210,7 @@ export function main(argv: string[], log: (s: string) => void = console.log): nu
     return 2;
   }
   for (const r of out.results) {
-    log(`${r.fault}: ${r.caught ? 'caught' : 'NOT caught'} by ${r.caught_by} — fired ${r.fired}, intended ${r.intended}${r.on_known ? ' (planted on a known vote: any gate counts)' : ''} (${r.errors} error(s) examined)`);
+    log(`${r.fault}: ${r.caught ? 'caught' : 'NOT caught'} by ${r.caught_by} — fired ${r.fired}, intended ${r.intended}${r.any_gate ? ' (planted on a known vote: any gate counts)' : ''} (${r.errors} error(s) examined)`);
   }
   const n = out.results.filter((r) => r.caught).length;
   const pass = n === 3 && out.clean;
