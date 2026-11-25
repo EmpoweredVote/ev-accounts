@@ -277,6 +277,42 @@ describe('strict validation (G1)', () => {
     f.file.items[0].deciding_quote = '  The Council approves   Ordinance 26-01 by a vote of 1-1\nwith the Mayor breaking the tie. ';
     expect(strict(f).errors).toEqual([]);
   });
+  // Fix wave 2, fault 4: finding the quote in the file is not enough.
+  it('rule 9: a deciding quote that is the title is refused (the quote is the operative sentence)', () =>
+    oneError((f) => {
+      const it = f.file.items[0];
+      it.deciding_quote = it.title.toUpperCase();
+      f.store[it.text_store_path!] += `\n${it.title}\n`;
+    }, /deciding_quote is the item's title/));
+  it('rule 9: a deciding quote that is part of the title is refused', () =>
+    oneError((f) => {
+      const it = f.file.items[0];
+      it.title = 'Ordinance 26-01: The Council approves Ordinance 26-01 by a vote of 1-1 with the Mayor breaking the tie.';
+      f.store[it.text_store_path!] += `\n${it.title}\n`;
+    }, /deciding_quote is the item's title/));
+  it('rule 9: a title-only file (the title and the quote, nothing else) is refused', () =>
+    oneError((f) => {
+      const it = f.file.items[0];
+      f.store[it.text_store_path!] = `${it.title}\n${it.deciding_quote}\n`;
+    }, /holds only \d+ characters beyond/));
+  it('rule 9: one file reused by three records with one quote is refused, naming the ids', () => {
+    const f = strictFixture();
+    const a = f.file.items[0];
+    const copies = [1, 2].map((n) => ({ ...structuredClone(a), id: `${a.id}-copy${n}`, item_no: `${a.item_no}-${n}`, title: `Another ordinance ${n}` }));
+    f.file.items.push(...copies);
+    const r = strict(f);
+    const hits = r.errors.filter((e) => /backs 3 records/.test(e));
+    expect(hits, r.errors.join('\n')).toHaveLength(1);
+    for (const id of [a.id, ...copies.map((c) => c.id)]) expect(hits[0]).toContain(id);
+  });
+  it('rule 9: one file may back several records when it holds each title and each has its own quote', () => {
+    const f = strictFixture();
+    const a = f.file.items[0];
+    const b = { ...structuredClone(a), id: `${a.id}-b`, item_no: 'Ord 26-01b', title: 'Second ordinance of the packet', deciding_quote: 'Section 2. Effective date.' };
+    f.file.items.push(b);
+    f.store[a.text_store_path!] += `\n${a.title}\n${b.title}\n`;
+    expect(strict(f).errors).toEqual([]);
+  });
   it('rule 9: a store error is reported with the path', () => {
     const f = strictFixture();
     const r = validateInventory(f.file, ['residential-zoning'], { roster: f.roster, strict: true, readStore: () => ({ error: 'escapes the store root' }) });

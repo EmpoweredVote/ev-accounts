@@ -2,7 +2,7 @@ import { mkdirSync, mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { describe, expect, it } from 'vitest';
-import { strictFixture } from './fixture.js';
+import { BODY_TEXT, strictFixture } from './fixture.js';
 import { assertPlanted, main, plant, runFaults, type Fault } from './plant.js';
 import type { KnownVotes } from './known.js';
 import type { InventoryFile } from './schema.js';
@@ -17,18 +17,26 @@ const src = { source: 'held copy', source_url: 'https://example.org/held' };
 function setup() {
   const { file, roster, readStore, store } = strictFixture();
   const base = file.items[0];
-  const unanimous = (id: string, date: string, no: string) => ({
-    ...base,
-    id,
-    date,
-    item_no: no,
-    split: false,
-    tally: '2-0',
-    members: [
-      { name: 'Ann Alpha', vote: 'yes' as const },
-      { name: 'Bob Beta', vote: 'yes' as const },
-    ],
-  });
+  // Each record has its own saved text and quote: one file backing several records with one quote is a G1 error.
+  const unanimous = (id: string, date: string, no: string) => {
+    const text_store_path = `items/${no}.txt`;
+    const deciding_quote = `The Council adopts ${no}.`;
+    store[text_store_path] = `${no}\n${deciding_quote}\n${BODY_TEXT}`;
+    return {
+      ...base,
+      id,
+      date,
+      item_no: no,
+      split: false,
+      tally: '2-0',
+      text_store_path,
+      deciding_quote,
+      members: [
+        { name: 'Ann Alpha', vote: 'yes' as const },
+        { name: 'Bob Beta', vote: 'yes' as const },
+      ],
+    };
+  };
   file.items.push(unanimous(UNANIMOUS_ID, '2026-06-17', 'Ord 26-02'), unanimous(OTHER_ID, '2026-06-24', 'Ord 26-03'));
   const known: KnownVotes = {
     votes: [

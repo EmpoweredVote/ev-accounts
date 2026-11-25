@@ -118,7 +118,14 @@ export interface ValidationResult {
  * it could not (missing, empty path, a path that escapes the root). The caller owns the filesystem; this
  * module stays pure.
  */
-export type StoreReader = (relPath: string) => { text: string } | { error: string };
+export type StoreReader = (relPath: string) => { text: string; real?: string } | { error: string };
+
+/**
+ * The least real text a record's saved file must hold once its deciding quote and its title are taken out.
+ * It guards against a "saved text" that is only the caption and the quote copied from the agenda line (a file
+ * made from the title, never a fetched document): the quote is then found in it, and nothing was read.
+ */
+export const MIN_TEXT_BEYOND_QUOTE = 200;
 
 export interface ValidateOptions {
   roster?: RosterFile;
@@ -130,6 +137,53 @@ export interface ValidateOptions {
 
 /** Whitespace collapsed to single spaces and trimmed: how a quote is looked for in its saved text. */
 export const collapseWs = (s: string): string => s.replace(/\s+/g, ' ').trim();
+/** Whitespace collapsed and case folded: how a quote, a title and a saved text are compared. */
+const folded = (s: string): string => collapseWs(s).toLowerCase();
+const removeAll = (hay: string, needle: string): string => (needle === '' ? hay : hay.split(needle).join(' '));
+
+/** The quote must be the operative sentence, never the caption: not the title, not part of it, not only it. */
+function quoteIsTitle(quote: string, title: string): boolean {
+  const q = folded(quote);
+  const t = folded(title);
+  if (q === '' || t === '') return false;
+  return t.includes(q) || !/[\p{L}\p{N}]/u.test(removeAll(q, t));
+}
+
+/** Characters of the saved text left once the quote and the title are taken out (whitespace collapsed). */
+function textBeyond(text: string, quote: string, title: string): number {
+  return collapseWs(removeAll(removeAll(folded(text), folded(quote)), folded(title))).length;
+}
+
+/**
+ * One saved file may back several records only when it holds each one's title and each has its own
+ * deciding_quote; otherwise one fetched page is passing for several reads. Items are de-duplicated by id
+ * (a full and a deep copy of one record share their file by design). Files are grouped by their real path
+ * when the reader gives it.
+ */
+export function sharedTextErrors(items: InventoryItem[], readStore: StoreReader): string[] {
+  const byId = new Map<string, InventoryItem>();
+  for (const it of items) if (isRecord(it) && it.text_store_path?.trim() && !byId.has(it.id)) byId.set(it.id, it);
+  const groups = new Map<string, { path: string; text: string; items: InventoryItem[] }>();
+  for (const it of byId.values()) {
+    const got = readStore(it.text_store_path!);
+    if ('error' in got) continue;
+    const key = got.real ?? it.text_store_path!.replace(/\\/g, '/').replace(/\/+/g, '/').replace(/^\.\//, '');
+    const g = groups.get(key) ?? { path: it.text_store_path!, text: folded(got.text), items: [] };
+    g.items.push(it);
+    groups.set(key, g);
+  }
+  const errors: string[] = [];
+  for (const g of groups.values()) {
+    if (g.items.length < 2) continue;
+    const quotes = g.items.map((it) => folded(it.deciding_quote ?? ''));
+    const missingTitle = g.items.filter((it) => !g.text.includes(folded(it.title))).map((it) => it.id);
+    const sameQuote = new Set(quotes).size !== quotes.length;
+    if (missingTitle.length === 0 && !sameQuote) continue;
+    const why = [missingTitle.length > 0 ? `it does not hold the title of ${missingTitle.join(', ')}` : '', sameQuote ? 'two of them give the same deciding_quote' : ''].filter(Boolean).join('; ');
+    errors.push(`text_store_path ${g.path} backs ${g.items.length} records (${g.items.map((it) => it.id).join(', ')}): one file may back several records only when it holds each one's title and each has its own deciding_quote — ${why}`);
+  }
+  return errors;
+}
 
 export function isRecord(it: InventoryItem): boolean {
   return it.status === 'record';
@@ -154,7 +208,15 @@ function strictItemErrors(it: InventoryItem, roster: RosterFile | undefined, rea
       else if (got.text.trim() === '') errors.push(`${it.id}: text_store_path ${it.text_store_path}: the saved text is empty`);
       else if (it.deciding_quote?.trim() && !collapseWs(got.text).includes(collapseWs(it.deciding_quote))) {
         errors.push(`${it.id}: deciding_quote is not in the saved text at ${it.text_store_path}`);
+      } else if (it.deciding_quote?.trim()) {
+        const beyond = textBeyond(got.text, it.deciding_quote, it.title);
+        if (beyond < MIN_TEXT_BEYOND_QUOTE) {
+          errors.push(`${it.id}: the saved text at ${it.text_store_path} holds only ${beyond} characters beyond the deciding quote and the title (at least ${MIN_TEXT_BEYOND_QUOTE}): save the full text, not the caption`);
+        }
       }
+    }
+    if (it.deciding_quote?.trim() && quoteIsTitle(it.deciding_quote, it.title)) {
+      errors.push(`${it.id}: deciding_quote is the item's title (or part of it): quote the operative sentence of the text, never the caption`);
     }
     if (onTopic && it.item_kind === undefined) errors.push(`${it.id}: an on-topic record needs an item_kind`);
     if (onTopic && it.record_type === 'ACTION_ITEM_NAMED' && !(it.own_item?.confirmed === true && it.own_item.source.trim() !== '')) {
@@ -250,6 +312,7 @@ export function validateInventory(file: unknown, topicKeys: string[], opts: Vali
       }
     }
   }
+  if (opts.strict && opts.readStore) errors.push(...sharedTextErrors(f.items, opts.readStore));
   f.coverage.forEach((c, i) => {
     if (!allowed.has(c.topic_key)) errors.push(`coverage[${i}] ${c.url}: topic_key "${c.topic_key}" is not a served topic key or "none"`);
   });

@@ -30,7 +30,7 @@ import { compareKnownVotes, KnownVotesSchema } from './known.js';
 import { runFaults } from './plant.js';
 import { RosterFileSchema, validateRoster, type RosterFile } from './roster.js';
 import { drawHidden, drawSecondReader, PreregSchema, pickHandReadMeetings, preregHash, recordedHash } from './sample.js';
-import { compareCopies, InventoryFileSchema, validateInventory, type InventoryFile, type InventoryItem } from './schema.js';
+import { compareCopies, InventoryFileSchema, sharedTextErrors, validateInventory, type InventoryFile, type InventoryItem, type StoreReader } from './schema.js';
 import { insideStore, STORE_DIR, storeFile, storeReader } from './store.js';
 
 export type GateId = 'G1' | 'G2' | 'G3' | 'G4' | 'G5' | 'G6' | 'G7' | 'G8';
@@ -139,6 +139,19 @@ function gate(id: GateId, mark: string, date: string, fn: () => { examined: numb
   }
 }
 
+/**
+ * The one check for a saved text that is not a record's (a hidden item's text, the hand-read minutes, the
+ * calendar page, a confirmation's minutes): the path is set, its real file sits under the store root, and it is
+ * not empty. Returns the problem, or null.
+ */
+function storeProblem(readStore: StoreReader, rel: string): string | null {
+  if (!rel.trim()) return 'store_path is empty';
+  const t = readStore(rel);
+  if ('error' in t) return t.error;
+  if (t.text.trim() === '') return 'the saved text is empty';
+  return null;
+}
+
 /** The roster as the checks use it: shape only, so a roster row missing a source fails G2 alone, not G1. */
 function looseRoster(s: Slot<unknown>): RosterFile {
   const raw = get(s) as { members?: unknown } | null;
@@ -202,6 +215,8 @@ export function gather(cityDir: string, topicKeys: string[], date: string, codeb
         examined += Array.isArray(raw?.items) ? raw.items.length : 0;
       }
       errors.push(...compareCopies(files(), roster));
+      // One file backing records of two files (full and deep) is judged across both, once per group.
+      if (!deepRaw.absent) for (const e of sharedTextErrors(files().flatMap((f) => f.items), readStore)) if (!errors.some((x) => x.endsWith(e))) errors.push(e);
       const texts = [...merged().values()].filter((it) => it.status === 'record').length;
       return { examined, errors, ok: `${examined} items pass the strict rules; ${texts} saved record texts hold their deciding quote` };
     }),
@@ -255,6 +270,8 @@ export function gather(cityDir: string, topicKeys: string[], date: string, codeb
         if (m.in_file !== dates.has(m.date)) errors.push(`(a) calendar.json ${m.date}: says in_file ${m.in_file}, but full.json ${dates.has(m.date) ? 'has' : 'has no'} items that day`);
         else if (!m.in_file && !m.gap_reason?.trim()) errors.push(`(a) calendar.json ${m.date}: not in the file and no gap_reason`);
       }
+      const calStore = storeProblem(readStore, get(calendar).store_path);
+      if (calStore) errors.push(`(a) calendar.json store_path ${get(calendar).store_path}: ${calStore}`);
       const calDates = new Set(cal.map((m) => m.date));
       for (const d of [...dates].sort()) if (!calDates.has(d)) errors.push(`(a) full.json holds items dated ${d}, a meeting not on calendar.json`);
       const want = pickHandReadMeetings(f, get(prereg));
@@ -268,6 +285,8 @@ export function gather(cityDir: string, topicKeys: string[], date: string, codeb
         else if (found[0].date !== want[pick]) errors.push(`(b) hand-read.json: the ${pick} meeting is ${found[0].date}, but the pre-registered pick is ${want[pick]}`);
       }
       for (const mt of meetings) {
+        const minutesStore = storeProblem(readStore, mt.store_path);
+        if (minutesStore) errors.push(`(b) hand-read.json ${mt.date} store_path ${mt.store_path}: ${minutesStore}`);
         if (mt.minuted_items.length === 0) errors.push(`(b) hand-read.json ${mt.date} (${mt.pick}): no minuted items, so nothing was read`);
         // Every item with its own vote (not consent) that the file holds for the meeting must be minuted.
         const listed = new Set(mt.minuted_items.map((mi) => mi.item_id));
@@ -315,9 +334,8 @@ export function gather(cityDir: string, topicKeys: string[], date: string, codeb
         if (r.on_topic !== (r.topic_key !== 'none')) errors.push(`hidden.json ${r.item_id}: on_topic ${r.on_topic} disagrees with topic_key "${r.topic_key}"`);
         if (!r.store_path.trim()) errors.push(`hidden.json ${r.item_id}: store_path is empty`);
         else {
-          const t = readStore(r.store_path);
-          if ('error' in t) errors.push(`hidden.json ${r.item_id}: store_path ${r.store_path}: ${t.error}`);
-          else if (t.text.trim() === '') errors.push(`hidden.json ${r.item_id}: store_path ${r.store_path}: the saved text is empty`);
+          const bad = storeProblem(readStore, r.store_path);
+          if (bad) errors.push(`hidden.json ${r.item_id}: store_path ${r.store_path}: ${bad}`);
         }
       }
       const on = get(hidden).results.filter((r) => r.on_topic).length;
@@ -359,8 +377,8 @@ export function gather(cityDir: string, topicKeys: string[], date: string, codeb
 }
 
 /**
- * The saved texts a verdict rests on, as city-relative paths: every record's `text_store_path` (full and deep)
- * and every hidden.json `store_path`, under the store root. Paths that escape the root are left out here; G1
+ * The saved texts a verdict rests on, as city-relative paths: every record's `text_store_path` (full and deep),
+ * every hidden.json `store_path`, each hand-read meeting's minutes and the calendar page, under the store root. Paths that escape the root are left out here; G1
  * and G7 have already failed them.
  */
 export function storeTextFiles(cityDir: string): string[] {
@@ -378,6 +396,10 @@ export function storeTextFiles(cityDir: string): string[] {
   }
   const h = json('hidden.json') as { results?: { store_path?: string }[] } | null;
   for (const r of Array.isArray(h?.results) ? h!.results : []) if (typeof r?.store_path === 'string') out.add(r.store_path);
+  const hr = json('hand-read.json') as { meetings?: { store_path?: string }[] } | null;
+  for (const m of Array.isArray(hr?.meetings) ? hr!.meetings : []) if (typeof m?.store_path === 'string') out.add(m.store_path);
+  const cal = json('calendar.json') as { store_path?: string } | null;
+  if (typeof cal?.store_path === 'string') out.add(cal.store_path);
   return [...out].filter((rel) => insideStore(rel)).map(storeFile).filter((rel) => existsSync(join(cityDir, rel))).sort();
 }
 
@@ -457,7 +479,7 @@ export function checkTrust(cityDir: string, topicsPath: string, codebook: Codebo
   else if (majorOf(t.codebook_version) !== majorOf(codebook.version)) {
     problems.push(`trust.json was written under codebook ${t.codebook_version}; the codebook is now ${codebook.version} (a new major version: re-tag and re-run G8)`);
   }
-  problems.push(...confirmationProblems(read));
+  problems.push(...confirmationProblems(read, storeReader(join(cityDir, STORE_DIR))));
   const missingHash = REQUIRED_HASHES.some((rel) => !(rel in hashes));
   return { trusted: t.trusted === true && !missingHash && problems.length === 0, stale: stale.sort(), problems };
 }
@@ -467,7 +489,7 @@ export function checkTrust(cityDir: string, topicsPath: string, codebook: Codebo
  * is explained. confirmations.json is never hashed (a confirmation added later never stales the city), but it
  * is read here, against the inventory and the roster, every time trust is checked.
  */
-function confirmationProblems(read: (rel: string) => Buffer | null): string[] {
+function confirmationProblems(read: (rel: string) => Buffer | null, readStore: StoreReader): string[] {
   const raw = read('confirmations.json');
   if (raw === null) return [];
   const parse = (bytes: Buffer | null) => (bytes === null ? null : (JSON.parse(bytes.toString('utf8')) as unknown));
@@ -481,6 +503,8 @@ function confirmationProblems(read: (rel: string) => Buffer | null): string[] {
     }
     const out: string[] = [];
     for (const c of conf.confirmations) {
+      const bad = storeProblem(readStore, c.store_path);
+      if (bad) out.push(`confirmations.json ${c.item_id}: store_path ${c.store_path}: ${bad}`);
       const it = items.get(c.item_id);
       if (!it) out.push(`confirmation mismatch: ${c.item_id} is in confirmations.json but not in the inventory`);
       else for (const m of confirmedVotes(it, conf, roster).mismatch) out.push(`confirmation mismatch: ${m}`);

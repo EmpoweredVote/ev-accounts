@@ -1,9 +1,9 @@
 import { afterEach, beforeEach, describe, expect, it } from 'vitest';
-import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, symlinkSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { createHash } from 'node:crypto';
-import { strictFixture } from './fixture.js';
+import { BODY_TEXT, strictFixture } from './fixture.js';
 import type { InventoryFile, InventoryItem } from './schema.js';
 import { drawHidden, drawSecondReader, pickHandReadMeetings, preregHash, type Draw, type Prereg } from './sample.js';
 import { checkTrust, gather, localDate, main, writeTrust, type GateResult } from './trust.js';
@@ -65,11 +65,11 @@ function buildCity(): { full: InventoryFile } {
   }
   b.text_store_path = 'local-inventory/store/testville/2026-07-08-ord-26-02.txt';
   b.deciding_quote = 'The Council adopts Ordinance 26-02.';
-  put(`store-staging/${b.text_store_path}`, 'ORDINANCE 26-02\nThe Council adopts Ordinance 26-02.\n');
+  put(`store-staging/${b.text_store_path}`, 'ORDINANCE 26-02\nThe Council adopts Ordinance 26-02.\n' + BODY_TEXT);
   for (const n of [n1, n2]) {
     n.text_store_path = `local-inventory/store/testville/${n.item_no}.txt`;
     n.deciding_quote = `Resolution ${n.item_no} approves a routine matter.`;
-    put(`store-staging/${n.text_store_path}`, `RESOLUTION\nResolution ${n.item_no} approves a routine matter.\n`);
+    put(`store-staging/${n.text_store_path}`, `RESOLUTION\nResolution ${n.item_no} approves a routine matter.\n${BODY_TEXT}`);
   }
   file.items = [a, b, lead, n1, n2];
   put('full.json', file);
@@ -94,6 +94,8 @@ function buildCity(): { full: InventoryFile } {
   const draw: Draw = { prereg_sha256: sha, second_reader: drawSecondReader(file, null, prereg), hidden: drawHidden(file, prereg), hand_read: pickHandReadMeetings(file, prereg) };
   put('draw/draw.json', draw);
   put('store-staging/local-inventory/store/testville/hidden.txt', 'the hidden items\' full text\n');
+  put('store-staging/local-inventory/store/testville/minutes.pdf', 'MINUTES of the regular meeting\n');
+  put('store-staging/local-inventory/store/testville/calendar.html', '<table><tr><td>2026-06-10</td></tr></table>\n');
   put('hidden.json', { results: draw.hidden.map((id) => ({ item_id: id, store_path: 'local-inventory/store/testville/hidden.txt', on_topic: false, topic_key: 'none' })) });
 
   const tags = (topic: (it: InventoryItem) => string) =>
@@ -662,5 +664,60 @@ describe('fix wave: each defect the whole-branch review found is caught', () => 
   it('localDate gives the local calendar date, not the UTC one', () => {
     const late = new Date(2026, 10, 24, 23, 30);
     expect(localDate(late)).toBe('2026-11-24');
+  });
+});
+
+describe('fix wave 2: every saved text a verdict rests on is checked by its real path', () => {
+  const meta2 = { codebook_version: CODEBOOK.version, rulings: [], date: DATE, topics_sha256: '' };
+  it('G5: a hand-read store_path whose file is missing fails G5, naming it', () => {
+    buildCity();
+    rmSync(join(dir, 'store-staging/local-inventory/store/testville/minutes.pdf'));
+    const rs = run();
+    expect(failed(rs)).toEqual(['G5']);
+    expect(rs[4].detail).toMatch(/hand-read\.json.*minutes\.pdf.*missing/);
+  });
+  it('G5: a calendar store_path that is a symlink leaving the store fails G5', () => {
+    buildCity();
+    put('outside.html', '<table>a calendar kept outside the store</table>');
+    const p = join(dir, 'store-staging/local-inventory/store/testville/calendar.html');
+    rmSync(p);
+    symlinkSync(join(dir, 'outside.html'), p);
+    const rs = run();
+    expect(failed(rs)).toEqual(['G5']);
+    expect(rs[4].detail).toMatch(/calendar\.json.*leaves the store/);
+  });
+  it('G7: a hidden store_path that is a symlink leaving the store fails G7', () => {
+    buildCity();
+    put('outside.txt', 'hidden text kept outside the store');
+    const p = join(dir, 'store-staging/local-inventory/store/testville/hidden.txt');
+    rmSync(p);
+    symlinkSync(join(dir, 'outside.txt'), p);
+    expect(failed(run())).toEqual(['G7']);
+  });
+  it('the hand-read minutes and the calendar page are hashed in trust.json', () => {
+    buildCity();
+    const t = writeTrust(dir, run(), meta2);
+    expect(t.hashes['store-staging/local-inventory/store/testville/minutes.pdf']).toMatch(/^[0-9a-f]{64}$/);
+    expect(t.hashes['store-staging/local-inventory/store/testville/calendar.html']).toMatch(/^[0-9a-f]{64}$/);
+  });
+  it('--check: a confirmation whose store_path is missing is a problem', () => {
+    const { full } = buildCity();
+    put('topics.json', TOPICS);
+    writeTrust(dir, run(), { ...meta2, topics_sha256: createHash('sha256').update(readFileSync(join(dir, 'topics.json'))).digest('hex') });
+    const row = { item_id: full.items[0].id, minutes_url: 'u', date: full.items[0].date, members: full.items[0].members.map((m) => ({ name: m.name, vote: m.vote })) };
+    put('confirmations.json', { confirmations: [{ ...row, store_path: 'local-inventory/store/testville/minutes.pdf' }] });
+    expect(checkTrust(dir, join(dir, 'topics.json'), CODEBOOK).problems).toEqual([]);
+    put('confirmations.json', { confirmations: [{ ...row, store_path: 'no-such-minutes.pdf' }] });
+    const r = checkTrust(dir, join(dir, 'topics.json'), CODEBOOK);
+    expect(r.trusted).toBe(false);
+    expect(r.problems.join(' ')).toMatch(/confirmations\.json .*no-such-minutes\.pdf.*missing/);
+  });
+  it('G1: a deep record with another id reusing a full record\'s file and quote fails', () => {
+    const { full } = buildCity();
+    const deep = structuredClone(full);
+    deep.pass = 'deep';
+    deep.items = [{ ...structuredClone(full.items[0]), id: 'place:1800001:2026-06-10:Ord 26-99', item_no: 'Ord 26-99' }];
+    put('deep.json', deep);
+    expect(run()[0].detail).toMatch(/backs 2 records/);
   });
 });

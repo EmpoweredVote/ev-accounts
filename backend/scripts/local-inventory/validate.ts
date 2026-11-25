@@ -6,11 +6,14 @@
  * --strict adds the trust gates, including a check of every printed voter against the council seated on the
  * meeting date, so it needs --roster; and a check that each record's saved text exists under the store root
  * and holds its deciding quote, so it needs --store. --roster and --store are only meaningful with --strict.
- * Given a full and a deep file, --strict also fails an id whose two copies list different members or votes.
+ * Given a full and a deep file, --strict also fails an id whose two copies list different members or votes, and
+ * a saved text that backs records of both files without holding each title and a distinct quote for each.
+ * A record's saved text must sit (by its real path) under the store root, hold the deciding quote, hold at
+ * least 200 characters beyond the quote and the title, and the quote must not be the title.
  * Exit 0 when every file passes; exit 1 naming each error; exit 2 on bad usage.
  */
 import { readFileSync } from 'node:fs';
-import { compareCopies, isRecord, validateInventory, type InventoryFile, type InventoryItem } from './schema.js';
+import { compareCopies, isRecord, sharedTextErrors, validateInventory, type InventoryFile, type InventoryItem } from './schema.js';
 import { storeReader } from './store.js';
 import { RosterFileSchema, validateRoster, type RosterFile } from './roster.js';
 
@@ -87,6 +90,9 @@ function main(argv: string[]): number {
   }
   if (strict && parsed.length > 1) {
     const diff = compareCopies(parsed, roster);
+    // A file backing records of both files is judged across them (each file alone was judged above).
+    const perFile = new Set(parsed.flatMap((f) => (readStore ? sharedTextErrors(f.items, readStore) : [])));
+    if (readStore) for (const e of sharedTextErrors(parsed.flatMap((f) => f.items), readStore)) if (!perFile.has(e)) diff.push(e);
     const ids = new Set(parsed.flatMap((f) => f.items.map((it) => it.id)));
     console.log(`${diff.length === 0 ? 'OK   ' : 'FAIL '} full and deep copies compared (${parsed.length} files, ${ids.size} distinct ids)`);
     for (const e of diff) console.log(`      ${e}`);

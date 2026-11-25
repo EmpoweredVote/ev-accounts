@@ -1,6 +1,14 @@
 import type { InventoryFile, StoreReader } from './schema.js';
 import type { RosterFile } from './roster.js';
 
+/**
+ * Body text a saved record needs beyond its quote and title (schema.ts MIN_TEXT_BEYOND_QUOTE, 200 characters):
+ * what a fetched ordinance holds and a caption does not.
+ */
+export const BODY_TEXT =
+  'Section 1. Findings. The Council finds that the matters set out in this measure serve the public health, safety and welfare of the residents of the city. ' +
+  'Section 3. Severability. If any part of this measure is held invalid, the remaining parts stay in full force and effect. Passed and adopted on the date shown.\n';
+
 /** A store reader over an in-memory map of store-relative path -> text. */
 export function memStore(files: Record<string, string>): StoreReader {
   return (rel) => (rel in files ? { text: files[rel] } : { error: 'file is missing from the store' });
@@ -102,7 +110,7 @@ export function strictFixture(): { file: InventoryFile; roster: RosterFile; stor
   };
   // The saved text of the record: the deciding quote sits inside it, wrapped across lines as a PDF would.
   const store = {
-    [record.text_store_path]: 'ORDINANCE 26-01\nThe Council approves Ordinance 26-01 by a vote\n of 1-1 with the Mayor breaking the tie.\nSection 2. Effective date.\n',
+    [record.text_store_path]: 'ORDINANCE 26-01\nThe Council approves Ordinance 26-01 by a vote\n of 1-1 with the Mayor breaking the tie.\nSection 2. Effective date.\n' + BODY_TEXT,
   };
   return { file, roster, store, readStore: memStore(store) };
 }
