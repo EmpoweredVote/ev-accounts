@@ -278,7 +278,7 @@ today's local date unless `--date` says otherwise.
 
 It runs all eight gates again from the files (it does not trust `agreement.md`), and writes `trust.json` and
 `TRUST.md`: each gate, its mark, the count examined, the result, the date; the SHA-256 of every file the result
-rests on, including every saved text under `store-staging/`; the codebook version; the rulings applied. Each count is
+rests on, including each record text and hidden-item text under `store-staging/`; the codebook version; the rulings applied. Each count is
 printed on its own (G8: each figure's "agree of"; G5: calendar meetings and minuted items), never summed. It writes `trusted: true` only when all eight pass, and exits 1
 otherwise (still writing the files, with `trusted: false`). Any later change to a hashed file, or a hashed file that
 goes missing, makes the trust stale:

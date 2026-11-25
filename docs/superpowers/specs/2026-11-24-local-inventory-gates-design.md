@@ -343,7 +343,7 @@ npm script names (`local:validate`, `local:trust`, …) are the builder's call.
   with no saved text go to `pass2-missing-text.json`, never to a reader, and block.
 - **Text files checked and hashed.** The store root is `<city>/store-staging`. Strict validation (`--store`)
   requires each record's text to exist, be non-empty and contain its deciding quote; G7 requires each hidden
-  item's text. Every saved text is hashed in the trust file. A path that leaves the store root is an error.
+  item's text. Each of those texts is hashed in the trust file. A path that leaves the store root is an error.
 - **Blindness files required.** `second-reader/blindness-pass1.txt` and `blindness-pass2.txt` are required and
   hashed; G8 fails unless each starts `PASS (N tool calls scanned, …)` with N above 0.
 - **G8 reads only what was read.** A `TEXT NOT READ:` row is never agreement and blocks G8; a hidden item pass 2
