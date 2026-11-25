@@ -260,18 +260,27 @@ export function calendarPageCheck(cal: Calendar, pageText: string | Record<strin
   });
   (cal.not_meetings ?? []).forEach((_, i) => { yearOk(rows[cal.meetings.length + i]); });
 
-  // On a page with year sections, a year-less date printed above the first one has no year: it is never read, so it
-  // must be settled by a row with that month and day (a meeting, or a not_meeting), or brought into a section.
+  // A year-less date the reader can see but cannot read (above the first year section, or anywhere on a page with no
+  // section) is never silently unread. It is settled by a MEETING row, on any page, with that month and day, in a
+  // year one of this page's headings gives or inside the window; or by a not_meetings row inside the window that
+  // does not end a section (one carrying year_from is only a section marker, and its date need not be a real day).
+  const inWindow = (d: string) => d >= window.from && d <= window.to;
   for (const p of pages) {
-    const first = sections.get(p.id)![0];
-    if (!first) continue;
-    const settled = new Set(rows.filter((r) => r.page === p.id).map((r) => r.date.slice(5)));
+    const secs = sections.get(p.id)!;
+    const years = new Set(secs.map((x) => String(x.year)));
+    const settled = new Set([
+      ...cal.meetings.filter((m) => years.has(m.date.slice(0, 4)) || inWindow(m.date)).map((m) => m.date.slice(5)),
+      ...(cal.not_meetings ?? []).filter((n) => !n.year_from && inWindow(n.date)).map((n) => n.date.slice(5)),
+    ]);
+    const unread = secs.length > 0 ? texts.get(p.id)!.slice(0, secs[0].start - secs[0].heading.length) : texts.get(p.id)!;
     const said = new Set<string>();
-    for (const m of texts.get(p.id)!.slice(0, first.start - first.heading.length).matchAll(YEARLESS)) {
+    for (const m of unread.matchAll(YEARLESS)) {
       const md = iso(2000, MONTHS[m[1].toLowerCase()], Number(m[2]));
       if (!md || settled.has(md.slice(5)) || said.has(m[0])) continue;
       said.add(m[0]);
-      errors.push(`(a) ${name(p.id)} prints "${m[0]}" above its first year_from heading, where no year applies to it: list it as a meeting or under not_meetings with its date, or cite a heading above it in year_from`);
+      errors.push(secs.length > 0
+        ? `(a) ${name(p.id)} prints "${m[0]}" above its first year_from heading, where no year applies to it: list it as a meeting (on any page) or under not_meetings at its date in the window, or cite a heading above it in year_from`
+        : `(a) ${name(p.id)} prints "${m[0]}" with no year, and no year_from heading gives it one: list it as a meeting (on any page) or under not_meetings at its date in the window, or give year_from a heading above it`);
     }
   }
 

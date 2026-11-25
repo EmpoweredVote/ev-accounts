@@ -293,7 +293,7 @@ describe('fix wave 5, round 1: year sections', () => {
     const ROWS = [yf('2026-01-13', 'Tuesday, January 13', '2026 Council Meeting Dates'), yf('2026-01-27', 'Tuesday, January 27', '2026 Council Meeting Dates')];
     it('is an error naming the text and how to settle it', () => {
       expect(calendarPageCheck(mk(ROWS), PAGE, W).errors).toEqual([
-        '(a) the saved calendar page prints "January 22" above its first year_from heading, where no year applies to it: list it as a meeting or under not_meetings with its date, or cite a heading above it in year_from',
+        '(a) the saved calendar page prints "January 22" above its first year_from heading, where no year applies to it: list it as a meeting (on any page) or under not_meetings at its date in the window, or cite a heading above it in year_from',
       ]);
     });
     it('a meeting or not_meetings row with that month and day settles it', () => {
@@ -303,9 +303,9 @@ describe('fix wave 5, round 1: year sections', () => {
       expect(r.errors).toEqual([]);
       expect(r.meetingsRead).toBe(3);
     });
-    it('a page where no row uses year_from is not affected', () => {
+    it('round 2 (minor 3) replaces "a page where no row uses year_from is not affected": it is, the same way', () => {
       const c = mk([{ date: '2026-01-13', printed: 'January 13, 2026', in_file: true }]);
-      expect(calendarPageCheck(c, 'Next: Thursday, January 22\nJanuary 13, 2026', W).errors).toEqual([]);
+      expect(calendarPageCheck(c, 'Next: Thursday, January 22\nJanuary 13, 2026', W).errors.join('\n')).toMatch(/prints "January 22" with no year/);
     });
   });
 
@@ -320,6 +320,99 @@ describe('fix wave 5, round 1: year sections', () => {
         expect(r.meetingsRead).toBe(2);
         expect(calendarPageCheck(mk(rows.slice(0, 1), archive), tabs + content, W).errors.join('\n')).toMatch(/prints 2026-01-27/);
       }
+    });
+  });
+});
+
+describe('fix wave 5, round 2: banners and anchoring', () => {
+  const W = { from: '2026-01-01', to: '2026-06-30' };
+  const H = '2026 Meeting Schedule';
+  const MN = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+  const WD = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+  const yl = (d: string) => `${WD[new Date(`${d}T12:00:00Z`).getUTCDay()]}, ${MN[Number(d.slice(5, 7)) - 1]} ${Number(d.slice(8))}`;
+  const list = (ds: string[]) => ds.map((d) => `${yl(d)} - 7:00 p.m.`).join('\n');
+  const rows = (ds: string[], year_from: string, page?: string) => ds.map((d) => ({ date: d, printed: yl(d), in_file: true, year_from, ...(page ? { page } : {}) }));
+  const D26 = ['2026-01-13', '2026-01-27', '2026-02-10'];
+  const BANNER = 'ALERT: Special Council Meeting Thursday, January 22 at 5:30 p.m. - budget amendment';
+
+  describe('Important: a banner is settled by a meeting row on any page', () => {
+    const regular = `${BANNER}\nCity Council\n${H}\n${list(D26)}`;
+    const notice = 'NOTICE OF SPECIAL MEETING. The council will meet on Thursday, January 22, 2026 at 5:30 p.m.';
+    const two = (meetings: Calendar['meetings']): Calendar => ({
+      source_url: 'u',
+      pages: [{ id: 'regular', store_path: 'a', label: 'schedule' }, { id: 'notice', store_path: 'b', label: 'special meeting notice' }],
+      meetings,
+    });
+    const special = { date: '2026-01-22', printed: 'Thursday, January 22, 2026', in_file: true, page: 'notice' };
+    it('the review\'s C1: the special meeting listed from its own notice page passes', () => {
+      const r = calendarPageCheck(two([...rows(D26, H, 'regular'), special]), { regular, notice }, W);
+      expect(r.errors).toEqual([]);
+      expect(r.meetingsRead).toBe(4);
+    });
+    it('C1 with the special meeting listed nowhere fails naming the banner (the notice page is not saved either)', () => {
+      const one: Calendar = { source_url: 'u', store_path: 's', meetings: rows(D26, H) };
+      expect(calendarPageCheck(one, regular, W).errors.join('\n')).toMatch(/prints "January 22" above its first year_from heading/);
+    });
+    it('a meeting row with that month and day in a year no heading gives, and outside the window, does not settle it', () => {
+      const c = two([...rows(D26, H, 'regular'), { date: '2024-01-22', printed: 'Monday, January 22, 2024', in_file: true, page: 'notice' }]);
+      expect(calendarPageCheck(c, { regular, notice: 'Archive: Monday, January 22, 2024' }, W).errors.join('\n')).toMatch(/saved page regular prints "January 22" above/);
+    });
+  });
+
+  describe('minor 2: a section-ending not_meetings row never settles a banner', () => {
+    it('the review\'s K1: a missed special on January 14, and the 2025 section ended by a row dated 2025-01-14 — fails', () => {
+      const page = `ALERT: Special Council Meeting ${yl('2026-01-14')} at 5:30 p.m.\n${H}\n${list(D26)}\n2025 Meeting Schedule\n${list(['2025-01-14', '2025-01-28'])}`;
+      const c: Calendar = { source_url: 'u', store_path: 's', meetings: rows(D26, H), not_meetings: [{ date: '2025-01-14', reason: 'ends the 2026 section', year_from: '2025 Meeting Schedule' }] };
+      expect(calendarPageCheck(c, page, W).errors.join('\n')).toMatch(/prints "January 14" above its first year_from heading/);
+    });
+    it('a not_meetings row inside the window, without year_from, does settle it', () => {
+      const page = `${BANNER}\n${H}\n${list(D26)}`;
+      const c: Calendar = { source_url: 'u', store_path: 's', meetings: rows(D26, H), not_meetings: [{ date: '2026-01-22', reason: 'Park Board special meeting, not the council' }] };
+      expect(calendarPageCheck(c, page, W).errors).toEqual([]);
+    });
+  });
+
+  describe('minor 3: a year-less date on a page with no year_from is never silently unread', () => {
+    const PC4 = `${BANNER}\nMeetings\nCity Council\t1/13/2026\t7:00 PM\nCity Council\t1/27/2026\t7:00 PM\nCity Council\t2/10/2026\t7:00 PM`;
+    const dated = D26.map((d) => ({ date: d, printed: `${Number(d.slice(5, 7))}/${Number(d.slice(8))}/2026`, in_file: true }));
+    it('the review\'s C4: the special meeting missed fails, naming the text', () => {
+      expect(calendarPageCheck({ source_url: 'u', store_path: 's', meetings: dated }, PC4, W).errors).toEqual([
+        '(a) the saved calendar page prints "January 22" with no year, and no year_from heading gives it one: list it as a meeting (on any page) or under not_meetings at its date in the window, or give year_from a heading above it',
+      ]);
+    });
+    it('C4 with the special meeting listed passes (here from its notice page)', () => {
+      const c: Calendar = {
+        source_url: 'u', pages: [{ id: 'list', store_path: 'a', label: 'list' }, { id: 'notice', store_path: 'b', label: 'notice' }],
+        meetings: [...dated.map((m) => ({ ...m, page: 'list' })), { date: '2026-01-22', printed: 'January 22, 2026', in_file: true, page: 'notice' }],
+      };
+      expect(calendarPageCheck(c, { list: PC4, notice: 'Special meeting January 22, 2026' }, W).errors).toEqual([]);
+    });
+    it('a sidebar of listed meetings by weekday, month and day beside full dates passes; full dates are never reported', () => {
+      const page = `Upcoming: Tue, Jan 13 | Tue, Jan 27\nJanuary 13, 2026 Council\nJanuary 27, 2026 Council\nAdopted December 9, 2025`;
+      const c: Calendar = { source_url: 'u', store_path: 's', meetings: [{ date: '2026-01-13', printed: 'January 13, 2026', in_file: true }, { date: '2026-01-27', printed: 'January 27, 2026', in_file: true }] };
+      expect(calendarPageCheck(c, page, W).errors).toEqual([]);
+    });
+  });
+
+  describe('minor 4: each anchoring rule pinned on its own', () => {
+    it('a heading cited by meeting rows counts nearest above them (the review\'s A2: tabs repeat both headings, window crosses the year)', () => {
+      const page = `${H} | 2025 Meeting Schedule\n${H}\n${list(['2026-01-13', '2026-01-27'])}\n2025 Meeting Schedule\n${list(['2025-12-09', '2025-12-23'])}`;
+      const c: Calendar = { source_url: 'u', store_path: 's', meetings: [...rows(['2026-01-13', '2026-01-27'], H), ...rows(['2025-12-09', '2025-12-23'], '2025 Meeting Schedule')] };
+      const wide = { from: '2025-11-01', to: '2026-02-28' };
+      const r = calendarPageCheck(c, page, wide);
+      expect(r.errors).toEqual([]);
+      expect(r.meetingsRead).toBe(4);
+    });
+    it('a heading cited only by not_meetings rows counts at its LAST appearance: tabs above do not move it', () => {
+      const page = `${H} | 2025 Meeting Schedule\n${H}\n${list(D26)}\n2025 Meeting Schedule\n${list(['2025-02-11', '2025-03-11'])}`;
+      const c: Calendar = { source_url: 'u', store_path: 's', meetings: rows(D26, H), not_meetings: [{ date: '2025-02-11', reason: 'ends the 2026 section', year_from: '2025 Meeting Schedule' }] };
+      expect(calendarPageCheck(c, page, W).errors).toEqual([]);
+    });
+    it('... so when the archive heading repeats in a footer, the archive is read as the current year; citing the heading with its first date fixes it', () => {
+      const page = `${H}\n${list(D26)}\n2025 Meeting Schedule\n${list(['2025-02-11', '2025-03-11'])}\nArchived schedules: 2025 Meeting Schedule (PDF)`;
+      const ending = (year_from: string): Calendar => ({ source_url: 'u', store_path: 's', meetings: rows(D26, H), not_meetings: [{ date: '2025-02-11', reason: 'ends the 2026 section', year_from }] });
+      expect(calendarPageCheck(ending('2025 Meeting Schedule'), page, W).errors.join('\n')).toMatch(/prints 2026-02-11/);
+      expect(calendarPageCheck(ending(`2025 Meeting Schedule ${yl('2025-02-11')}`), page, W).errors).toEqual([]);
     });
   });
 });
