@@ -13,14 +13,14 @@
  */
 import { createHash } from 'node:crypto';
 import { existsSync, readFileSync, realpathSync, writeFileSync } from 'node:fs';
-import { join } from 'node:path';
+import { isAbsolute, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { z } from 'zod';
 import { agreement, DrawSchema, SecondTagsSchema } from './agreement.js';
 import { compareKnownVotes, KnownVotesSchema } from './known.js';
 import { runFaults } from './plant.js';
 import { validateRoster, type RosterFile } from './roster.js';
-import { drawHidden, PreregSchema, pickHandReadMeetings, preregHash, type Prereg } from './sample.js';
+import { drawHidden, drawSecondReader, PreregSchema, pickHandReadMeetings, preregHash, type Prereg } from './sample.js';
 import { InventoryFileSchema, validateInventory, type InventoryFile, type InventoryItem } from './schema.js';
 
 export type GateId = 'G1' | 'G2' | 'G3' | 'G4' | 'G5' | 'G6' | 'G7' | 'G8';
@@ -41,6 +41,8 @@ export interface TrustFile {
   rulings: string[];
   written_at: string;
   limits: string[];
+  /** SHA-256 of the topic list file G1 and G6 were judged against. */
+  topics_sha256?: string;
 }
 
 export const LIMITS = ['Two names swapped on a vote that is not a known vote are caught only by the hand-read meetings.'];
@@ -50,6 +52,12 @@ export const HASHED_FILES = [
   'full.json', 'deep.json', 'roster.json', 'known-votes.json', 'prereg.json', 'prereg.sha256', 'draw/draw.json',
   'second-reader/pass1.json', 'second-reader/pass2.json', 'second-reader/agreement.md', 'second-reader/resolved.json',
   'hand-read.json', 'hidden.json', 'calendar.json',
+];
+
+/** Files a trusted city must have hashed, whatever else it holds. */
+export const REQUIRED_HASHES = [
+  'full.json', 'roster.json', 'prereg.json', 'prereg.sha256', 'draw/draw.json', 'second-reader/pass1.json',
+  'second-reader/pass2.json', 'known-votes.json', 'hand-read.json', 'calendar.json', 'hidden.json',
 ];
 
 export const sha256File = (path: string): string => createHash('sha256').update(readFileSync(path)).digest('hex');
@@ -148,6 +156,15 @@ export function gather(cityDir: string, topicKeys: string[], date: string): Gate
     if (get(draw).prereg_sha256 !== hash) return 'draw/draw.json does not belong to this pre-registration (its prereg_sha256 differs)';
     return null;
   };
+  /** One part of draw.json must equal the draw recomputed from the pre-registration and the files. */
+  const drawMismatch = (part: 'second_reader' | 'hidden' | 'hand_read'): string | null => {
+    const want = {
+      second_reader: () => drawSecondReader(get(full), getOptional(deep), get(prereg)),
+      hidden: () => drawHidden(get(full), get(prereg)),
+      hand_read: () => pickHandReadMeetings(get(full), get(prereg)),
+    }[part]();
+    return JSON.stringify(get(draw)[part]) === JSON.stringify(want) ? null : `draw.json does not match the pre-registered draw (${part})`;
+  };
 
   return [
     gate('G1', '0 errors', date, () => {
@@ -177,7 +194,13 @@ export function gather(cityDir: string, topicKeys: string[], date: string): Gate
       return { examined: r.examined, errors: r.errors, ok: `${r.examined} known votes match name for name (${r.split} split)` };
     }),
     gate('G4', '3 of 3 caught, each by the check named', date, () => {
-      const r = runFaults(get(full), { roster: looseRoster(rosterRaw), known: get(known) }, topicKeys);
+      const inputs = { roster: looseRoster(rosterRaw), known: get(known) };
+      let r: ReturnType<typeof runFaults>;
+      try {
+        r = runFaults(get(full), inputs, topicKeys);
+      } catch (e) {
+        return { examined: 0, errors: [`a fault could not be planted: ${(e as Error).message}`], ok: '' };
+      }
       const errors = r.results.filter((x) => !x.caught).map((x) => `${x.fault} fired ${x.fired}, intended ${x.intended}`);
       if (!r.clean) errors.push('the clean file does not pass the checks');
       return { examined: r.results.length, errors, ok: `${r.results.length} of ${r.results.length} planted faults caught by the check named; clean file passes` };
@@ -187,25 +210,34 @@ export function gather(cityDir: string, topicKeys: string[], date: string): Gate
       const errors: string[] = [];
       const dates = new Set(f.items.map((it) => it.date));
       const cal = get(calendar).meetings;
+      if (cal.length === 0) errors.push('(a) calendar.json: no meetings listed, so nothing was accounted for');
       for (const m of cal) {
         if (m.in_file !== dates.has(m.date)) errors.push(`(a) calendar.json ${m.date}: says in_file ${m.in_file}, but full.json ${dates.has(m.date) ? 'has' : 'has no'} items that day`);
         else if (!m.in_file && !m.gap_reason?.trim()) errors.push(`(a) calendar.json ${m.date}: not in the file and no gap_reason`);
       }
       const want = pickHandReadMeetings(f, get(prereg));
       const meetings = get(hand).meetings;
-      const ids = new Set(f.items.map((it) => it.id));
+      const byId = new Map(f.items.map((it) => [it.id, it]));
       let minuted = 0;
       for (const pick of ['seeded', 'most_no'] as const) {
-        const mt = meetings.find((x) => x.pick === pick);
-        if (!mt) errors.push(`(b) hand-read.json: no "${pick}" meeting`);
-        else if (mt.date !== want[pick]) errors.push(`(b) hand-read.json: the ${pick} meeting is ${mt.date}, but the pre-registered pick is ${want[pick]}`);
+        const found = meetings.filter((x) => x.pick === pick);
+        if (found.length === 0) errors.push(`(b) hand-read.json: no "${pick}" meeting`);
+        else if (found.length > 1) errors.push(`(b) hand-read.json: ${found.length} meetings claim the "${pick}" pick; need exactly one`);
+        else if (found[0].date !== want[pick]) errors.push(`(b) hand-read.json: the ${pick} meeting is ${found[0].date}, but the pre-registered pick is ${want[pick]}`);
       }
       for (const mt of meetings) {
+        if (mt.minuted_items.length === 0) errors.push(`(b) hand-read.json ${mt.date} (${mt.pick}): no minuted items, so nothing was read`);
         for (const mi of mt.minuted_items) {
           minuted++;
-          if (!mi.item_id || !ids.has(mi.item_id)) errors.push(`(b) hand-read.json ${mt.date} "${mi.label}": item_id ${mi.item_id ?? '(none)'} is not in full.json`);
+          const it = mi.item_id ? byId.get(mi.item_id) : undefined;
+          if (!it) errors.push(`(b) hand-read.json ${mt.date} "${mi.label}": item_id ${mi.item_id ?? '(none)'} is not in full.json`);
+          else if (it.date !== mt.date) errors.push(`(b) hand-read.json ${mt.date} "${mi.label}": item ${it.id} is dated ${it.date}, not the meeting date`);
           else if (!mi.vote_matches) errors.push(`(b) hand-read.json ${mt.date} "${mi.label}": the vote does not match`);
         }
+      }
+      for (const m of ['hand_read'] as const) {
+        const bad = drawMismatch(m);
+        if (bad) errors.push(bad);
       }
       return { examined: cal.length + minuted, errors, ok: `(a) ${cal.length} calendar meetings accounted for; (b) ${minuted} minuted items match, picks as pre-registered; (c) own-item confirmation checked in G1` };
     }),
@@ -222,7 +254,13 @@ export function gather(cityDir: string, topicKeys: string[], date: string): Gate
       const want = drawHidden(get(full), get(prereg));
       const have = get(hidden).results.map((r) => r.item_id);
       const errors: string[] = [];
-      if ([...want].sort().join('\n') !== [...have].sort().join('\n')) errors.push(`hidden.json covers ${have.length} ids; the draw is ${want.length} and the ids must be exactly those`);
+      if ([...want].sort().join('\n') !== [...have].sort().join('\n')) errors.push(`hidden.json ids differ from the drawn hidden sample (${have.length} listed, ${want.length} drawn)`);
+      const dm = drawMismatch('hidden');
+      if (dm) errors.push(dm);
+      for (const r of get(hidden).results) {
+        if (r.on_topic !== (r.topic_key !== 'none')) errors.push(`hidden.json ${r.item_id}: on_topic ${r.on_topic} disagrees with topic_key "${r.topic_key}"`);
+        if (!r.store_path.trim()) errors.push(`hidden.json ${r.item_id}: store_path is empty`);
+      }
       const on = get(hidden).results.filter((r) => r.on_topic).length;
       if (on > 1) errors.push(`${on} of ${have.length} hidden items are on a topic (at most 1 allowed)`);
       return { examined: have.length, errors, ok: `${have.length} hidden items read, ${on} on a topic` };
@@ -230,6 +268,8 @@ export function gather(cityDir: string, topicKeys: string[], date: string): Gate
     gate('G8', '95% / 90% / 90%', date, () => {
       const bad = preregProblem();
       if (bad) return { examined: 0, errors: [bad], ok: '' };
+      const mismatches = (['second_reader', 'hidden', 'hand_read'] as const).map(drawMismatch).filter((x): x is string => x !== null);
+      if (mismatches.length > 0) return { examined: 0, errors: mismatches, ok: '' };
       const r = agreement([...merged().values()], get(draw), get(pass1), get(pass2), getOptional(resolved) ?? []);
       const examined = r.figures.reduce((n, x) => n + x.of, 0);
       const ruled = new Set(getOptional(resolved) ?? []);
@@ -239,11 +279,11 @@ export function gather(cityDir: string, topicKeys: string[], date: string): Gate
   ];
 }
 
-export function writeTrust(cityDir: string, results: GateResult[], meta: { codebook_version: string; rulings: string[]; date: string }): TrustFile {
+export function writeTrust(cityDir: string, results: GateResult[], meta: { codebook_version: string; rulings: string[]; date: string; topics_sha256?: string }): TrustFile {
   const trusted = GATES.every((g) => results.some((r) => r.gate === g && r.pass));
   const hashes: Record<string, string> = {};
   for (const rel of HASHED_FILES) if (existsSync(join(cityDir, rel))) hashes[rel] = sha256File(join(cityDir, rel));
-  const t: TrustFile = { trusted, gates: results, hashes, codebook_version: meta.codebook_version, rulings: meta.rulings, written_at: meta.date, limits: LIMITS };
+  const t: TrustFile = { trusted, gates: results, hashes, codebook_version: meta.codebook_version, rulings: meta.rulings, written_at: meta.date, limits: LIMITS, ...(meta.topics_sha256 ? { topics_sha256: meta.topics_sha256 } : {}) };
   writeFileSync(join(cityDir, 'trust.json'), JSON.stringify(t, null, 2) + '\n');
   const cell = (s: string) => s.replace(/\|/g, '/').replace(/\n/g, ' ');
   const md = [
@@ -258,25 +298,52 @@ export function writeTrust(cityDir: string, results: GateResult[], meta: { codeb
   return t;
 }
 
-/** Re-hash every file trust.json names. A changed or missing file is stale. No readable trust.json: untrusted. */
-export function checkTrust(cityDir: string): { trusted: boolean; stale: string[] } {
-  const p = join(cityDir, 'trust.json');
+export interface TrustCheck {
+  trusted: boolean;
+  /** Hashed files that changed, are missing, or exist but were never hashed. */
+  stale: string[];
+  /** Other reasons the trust cannot be relied on: gates missing or failed, a changed topic list. */
+  problems: string[];
+}
+
+const readIn = (dir: string) => (rel: string): Buffer | null => {
+  const p = join(dir, rel);
+  return existsSync(p) ? readFileSync(p) : null;
+};
+
+/**
+ * The one staleness check. Trusted only when trust.json says so, hashes every required file, and holds
+ * all eight gates passing. Re-hashes every file it names; a file in HASHED_FILES that exists but was not
+ * hashed is stale. `read` lets a caller judge the bytes it already read.
+ */
+export function checkTrust(cityDir: string, topicsPath?: string, read: (rel: string) => Buffer | null = readIn(cityDir)): TrustCheck {
+  const problems: string[] = [];
   let t: Partial<TrustFile>;
   try {
-    t = JSON.parse(readFileSync(p, 'utf8')) as Partial<TrustFile>;
+    t = JSON.parse(readFileSync(join(cityDir, 'trust.json'), 'utf8')) as Partial<TrustFile>;
   } catch {
-    return { trusted: false, stale: ['trust.json'] };
+    return { trusted: false, stale: ['trust.json'], problems: [] };
   }
-  const stale = Object.entries(t.hashes ?? {})
-    .filter(([rel, h]) => {
-      try {
-        return sha256File(join(cityDir, rel)) !== h;
-      } catch {
-        return true;
-      }
-    })
-    .map(([rel]) => rel);
-  return { trusted: t.trusted === true, stale: stale.sort() };
+  const hashes = t.hashes && typeof t.hashes === 'object' ? t.hashes : {};
+  const stale: string[] = [];
+  for (const [rel, h] of Object.entries(hashes)) {
+    if (isAbsolute(rel) || rel.split(/[\\/]/).includes('..')) { stale.push(`${rel} (outside the city folder)`); continue; }
+    const bytes = read(rel);
+    if (bytes === null || createHash('sha256').update(bytes).digest('hex') !== h) stale.push(rel);
+  }
+  for (const rel of HASHED_FILES) if (!(rel in hashes) && (REQUIRED_HASHES.includes(rel) || read(rel) !== null)) stale.push(`${rel} (not hashed)`);
+  const gates = Array.isArray(t.gates) ? t.gates : [];
+  for (const g of GATES) {
+    const r = gates.find((x) => x?.gate === g);
+    if (!r) problems.push(`gate ${g} is missing from trust.json`);
+    else if (r.pass !== true) problems.push(`gate ${g} did not pass`);
+  }
+  if (topicsPath !== undefined) {
+    if (!t.topics_sha256) problems.push('trust.json does not record the topic list it was judged against');
+    else if (!existsSync(topicsPath) || sha256File(topicsPath) !== t.topics_sha256) problems.push('the topic list changed since it was trusted');
+  }
+  const missingHash = REQUIRED_HASHES.some((rel) => !(rel in hashes));
+  return { trusted: t.trusted === true && !missingHash && !problems.some((p) => p.startsWith('gate ')), stale: stale.sort(), problems };
 }
 
 function flag(argv: string[], name: string): string | undefined {
@@ -284,33 +351,35 @@ function flag(argv: string[], name: string): string | undefined {
   return i === -1 || !argv[i + 1] || argv[i + 1].startsWith('--') ? undefined : argv[i + 1];
 }
 
-/** The CLI body. 0 trusted/fresh, 1 not, 2 bad usage. */
+/** The CLI body. 0 trusted/fresh, 1 not, 2 bad usage. Everything is printed through `log`. */
 export function main(argv: string[], log: (s: string) => void = console.log, today: () => string = () => new Date().toISOString().slice(0, 10)): number {
   const city = flag(argv, '--city');
   if (argv.includes('--check')) {
-    if (!city) { console.error('usage: trust.ts --check --city <abs dir>'); return 2; }
-    const r = checkTrust(city);
+    if (!city) { log('usage: trust.ts --check --city <abs dir> [--topics <abs topics.json>]'); return 2; }
+    const r = checkTrust(city, flag(argv, '--topics'));
     for (const s of r.stale) log(`STALE ${s}`);
-    log(r.trusted && r.stale.length === 0 ? 'TRUSTED and fresh' : r.trusted ? 'trusted, but stale' : 'NOT TRUSTED');
-    return r.trusted && r.stale.length === 0 ? 0 : 1;
+    for (const p of r.problems) log(`PROBLEM ${p}`);
+    const fresh = r.trusted && r.stale.length === 0 && r.problems.length === 0;
+    log(fresh ? 'TRUSTED and fresh' : r.trusted ? 'trusted, but stale' : 'NOT TRUSTED');
+    return fresh ? 0 : 1;
   }
   const topicsPath = flag(argv, '--topics');
   const version = flag(argv, '--codebook-version');
   if (argv[0] !== 'write' || !city || !topicsPath || !version) {
-    console.error('usage: trust.ts write --city <abs dir> --topics <abs topics.json> --codebook-version <v> [--rulings a,b] [--date YYYY-MM-DD]');
+    log('usage: trust.ts write --city <abs dir> --topics <abs topics.json> --codebook-version <v> [--rulings a,b] [--date YYYY-MM-DD]');
     return 2;
   }
   let topics: string[];
   try {
     topics = (JSON.parse(readFileSync(topicsPath, 'utf8')) as unknown[]).map((x) => (typeof x === 'string' ? x : String((x as { key: string }).key)));
   } catch (e) {
-    console.error(`cannot read topics: ${(e as Error).message}`);
+    log(`cannot read topics: ${(e as Error).message}`);
     return 2;
   }
   const date = flag(argv, '--date') ?? today();
   const results = gather(city, topics, date);
   for (const r of results) log(`${r.gate} ${r.pass ? 'PASS' : 'FAIL'} — examined ${r.examined} — ${r.detail}`);
-  const t = writeTrust(city, results, { codebook_version: version, rulings: (flag(argv, '--rulings') ?? '').split(',').filter(Boolean), date });
+  const t = writeTrust(city, results, { codebook_version: version, rulings: (flag(argv, '--rulings') ?? '').split(',').filter(Boolean), date, topics_sha256: sha256File(topicsPath) });
   log(t.trusted ? 'TRUSTED' : 'NOT TRUSTED');
   return t.trusted ? 0 : 1;
 }
