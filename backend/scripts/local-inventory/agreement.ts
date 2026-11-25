@@ -35,7 +35,7 @@ import { dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { z } from 'zod';
 import { checkArgs } from './cliFlags.js';
-import { InventoryFileSchema, type InventoryItem } from './schema.js';
+import { InventoryFileSchema, isRealDate, type InventoryItem } from './schema.js';
 import type { Draw } from './sample.js';
 
 export const MARKS = { none_kept: 0.95, same_topic: 0.9, same_kind: 0.9 } as const;
@@ -231,7 +231,7 @@ export function agreement(
   const hiddenCalls = new Set(hidden_called_on_topic);
   const signed = (r: { ruled_by: string; date: string }): string[] => [
     ...(r.ruled_by.trim() ? [] : ['ruled_by is empty']),
-    ...(/^\d{4}-\d{2}-\d{2}$/.test(r.date) ? [] : ['date is empty or not YYYY-MM-DD']),
+    ...(isRealDate(r.date) ? [] : [`date ${JSON.stringify(r.date)} is empty or not a real YYYY-MM-DD`]),
   ];
   const ruled = new Set<string>();
   for (const r of opts.resolved ?? []) {

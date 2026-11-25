@@ -38,7 +38,7 @@ import { compareKnownVotes, KnownVotesSchema } from './known.js';
 import { hasRollCall, NOT_APPLICABLE_DEEP, runFaults } from './plant.js';
 import { holdsWord, RosterFileSchema, surnameAsPrinted, validateRoster, type RosterFile } from './roster.js';
 import { drawHidden, drawSecondReader, PreregSchema, pickHandReadMeetings, preregHash, recordedHash } from './sample.js';
-import { compareCopies, InventoryFileSchema, realTextProblems, sharedTextErrors, validateInventory, type InventoryFile, type InventoryItem, type RealTextRule, type StoreReader } from './schema.js';
+import { compareCopies, InventoryFileSchema, isRealDate, realTextProblems, sharedTextErrors, validateInventory, type InventoryFile, type InventoryItem, type RealTextRule, type StoreReader } from './schema.js';
 import { insideStore, STORE_DIR, storeFile, storeReader } from './store.js';
 
 export type GateId = 'G1' | 'G2' | 'G3' | 'G4' | 'G5' | 'G6' | 'G7' | 'G8';
@@ -66,6 +66,9 @@ export interface TrustFile {
   /** The blindness check `write` ran on each second reader's transcript. `--check` trusts this record. */
   blindness?: PassBlindness[];
 }
+
+/** The local rulings a trust file may name (RULINGS.md "Local rulings"). */
+export const LOCAL_RULINGS = ['LR1', 'LR2', 'LR3', 'LR4', 'LR5', 'LR6', 'LR7', 'LR8', 'LR9'];
 
 export const LIMITS = ['Two names swapped on a vote that is not a known vote are caught only by the hand-read meetings.'];
 const GATES: GateId[] = ['G1', 'G2', 'G3', 'G4', 'G5', 'G6', 'G7', 'G8'];
@@ -207,6 +210,11 @@ export function gather(cityDir: string, topicKeys: string[], date: string, codeb
     if (p.codebook_version !== codebook.version) return `prereg.json codebook_version ${p.codebook_version} differs: the tagging codebook is ${codebook.version}`;
     const missing = codebook.workedIds.filter((id) => !p.excluded_ids.includes(id));
     if (missing.length > 0) return `prereg.json excluded_ids is missing ${missing.length} worked-case id(s) from the codebook's section 8 (${missing.slice(0, 2).join(', ')}${missing.length > 2 ? ', …' : ''})`;
+    // Exactly the worked cases: an extra id would quietly drop a city item from every draw.
+    const extra = [...new Set(p.excluded_ids)].filter((id) => !codebook.workedIds.includes(id));
+    if (extra.length > 0) return `prereg.json excluded_ids holds ${extra.length} id(s) that are not worked cases in the codebook's section 8 (${extra.slice(0, 2).join(', ')}${extra.length > 2 ? ', …' : ''}): it must list exactly the worked-case ids`;
+    const scope = get(full).city.scope;
+    if (p.city_scope !== scope) return `prereg.json city_scope ${p.city_scope} is not this city's scope ${scope} (full.json)`;
     return null;
   };
   /** One part of draw.json must equal the draw recomputed from the pre-registration and the files. */
@@ -640,12 +648,19 @@ export function main(argv: string[], log: (s: string) => void = console.log, tod
     log(`cannot read input: ${(e as Error).message}`);
     return 2;
   }
-  const date = flag(argv, '--date') ?? today();
+  // The rulings applied are the local rulings LR1-LR9; the date is a real calendar date. Anything else is refused
+  // before anything is written, naming the flag, never recorded as typed.
+  const rulings = (flag(argv, '--rulings') ?? '').split(',').map((x) => x.trim()).filter(Boolean);
+  const badRulings = rulings.filter((x) => !LOCAL_RULINGS.includes(x));
+  if (badRulings.length > 0) { log(`--rulings: ${badRulings.join(', ')} ${badRulings.length === 1 ? 'is not a local ruling' : 'are not local rulings'} (expected a comma list of ${LOCAL_RULINGS[0]}-${LOCAL_RULINGS[LOCAL_RULINGS.length - 1]})`); return 2; }
+  const dateFlag = flag(argv, '--date');
+  if (dateFlag !== undefined && !isRealDate(dateFlag)) { log(`--date ${dateFlag}: not a real date (expected YYYY-MM-DD)`); return 2; }
+  const date = dateFlag ?? today();
   const blindness = ([1, 2] as const).map((n) => checkBlindness(city, n, transcripts[n - 1]!));
   for (const b of blindness) log(`blindness pass ${b.pass}: ${b.verdict} — ${b.tool_calls} tool calls scanned, ${b.forbid.length} forbidden paths — ${b.detail.split('\n')[0]}`);
   const results = gather(city, topics, date, codebook, { blindness });
   for (const r of results) log(`${r.gate} ${r.pass ? 'PASS' : 'FAIL'} — examined ${r.counts ? Object.entries(r.counts).map(([k, v]) => `${k} ${v}`).join('; ') : r.examined} — ${r.detail}`);
-  const t = writeTrust(city, results, { codebook_version: codebook.version, rulings: (flag(argv, '--rulings') ?? '').split(',').filter(Boolean), date, topics_sha256: sha256File(topicsPath), blindness });
+  const t = writeTrust(city, results, { codebook_version: codebook.version, rulings, date, topics_sha256: sha256File(topicsPath), blindness });
   log(t.trusted ? 'TRUSTED' : 'NOT TRUSTED');
   return t.trusted ? 0 : 1;
 }

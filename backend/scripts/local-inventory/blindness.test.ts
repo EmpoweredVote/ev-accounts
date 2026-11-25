@@ -2,7 +2,7 @@ import { afterEach, beforeEach, describe, expect, it } from 'vitest';
 import { mkdirSync, mkdtempSync, realpathSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
-import { checkBlindness, forbidList } from './blindness.js';
+import { checkBlindness, forbidList, sawWork } from './blindness.js';
 
 let city: string;
 let elsewhere: string;
@@ -120,3 +120,31 @@ describe('checkBlindness: the transcript is scanned by the blindness library', (
     expect(checkBlindness(city, 2, transcript(work(2))).verdict).toBe('ERROR');
   });
 });
+
+/** Fix wave 3, minor 3: the Bash form of "read the worklist" and "wrote the output". No new detection. */
+describe('sawWork: Bash commands', () => {
+  const bash = (command: string, cwd = '/somewhere'): string => JSON.stringify({ cwd, message: { content: [{ type: 'tool_use', name: 'Bash', input: { command } }] } });
+  const WL = '/city/draw/pass1-worklist.json';
+  const OUT = '/city/second-reader/pass1.json';
+  it('a cat of the worklist is a read; a redirect into the output is a write', () => {
+    expect(sawWork(bash(`cat ${WL}`), [WL], [OUT])).toEqual({ read: true, wrote: false });
+    expect(sawWork(bash(`echo '{}' > ${OUT}`), [WL], [OUT])).toEqual({ read: false, wrote: true });
+    expect(sawWork(bash(`echo '{}' >"${OUT}"`), [WL], [OUT])).toEqual({ read: false, wrote: true });
+  });
+  it('tee and tee -a into the output are writes', () => {
+    expect(sawWork(bash(`jq . x | tee ${OUT}`), [WL], [OUT]).wrote).toBe(true);
+    expect(sawWork(bash(`jq . x | tee -a ${OUT}`), [WL], [OUT]).wrote).toBe(true);
+  });
+  it('reading the output, or naming it without a redirect, is not a write', () => {
+    expect(sawWork(bash(`cat ${OUT}`), [WL], [OUT]).wrote).toBe(false);
+    expect(sawWork(bash(`ls -l ${OUT}`), [WL], [OUT]).wrote).toBe(false);
+  });
+  it('case is folded and another city\'s worklist does not count', () => {
+    expect(sawWork(bash(`CAT ${WL.toUpperCase()}`), [WL], [OUT]).read).toBe(true);
+    expect(sawWork(bash('cat /other-city/draw/pass1-worklist.json'), [WL], [OUT]).read).toBe(false);
+  });
+  it('residual, pinned: any mention of the worklist path counts as a read (an echo of it too)', () => {
+    expect(sawWork(bash(`echo ${WL}`), [WL], [OUT]).read).toBe(true);
+  });
+});
+

@@ -108,6 +108,14 @@ export const InventoryFileSchema = z.object({
 export type InventoryFile = z.infer<typeof InventoryFileSchema>;
 export type InventoryItem = z.infer<typeof ItemSchema>;
 
+/** A real calendar date written YYYY-MM-DD: "2026-02-30" and "2026-13-01" are not. */
+export function isRealDate(s: string): boolean {
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(s);
+  if (!m) return false;
+  const d = new Date(Date.UTC(Number(m[1]), Number(m[2]) - 1, Number(m[3])));
+  return d.getUTCFullYear() === Number(m[1]) && d.getUTCMonth() === Number(m[2]) - 1 && d.getUTCDate() === Number(m[3]);
+}
+
 export interface ValidationResult {
   ok: boolean;
   errors: string[];

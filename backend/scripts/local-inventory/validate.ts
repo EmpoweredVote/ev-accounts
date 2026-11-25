@@ -109,4 +109,14 @@ function main(argv: string[]): number {
   return bad === 0 ? 0 : 1;
 }
 
-process.exit(main(process.argv.slice(2)));
+/** A file that cannot be read or parsed is bad input: one plain line, exit 2, never a Node stack. */
+function guarded(argv: string[]): number {
+  try {
+    return main(argv);
+  } catch (e) {
+    console.error(`cannot read input: ${(e as Error).message.split('\n')[0]}`);
+    return 2;
+  }
+}
+
+process.exit(guarded(process.argv.slice(2)));

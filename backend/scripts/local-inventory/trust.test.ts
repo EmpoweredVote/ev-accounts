@@ -548,6 +548,23 @@ describe('main', () => {
     expect(lines).toContain('PROBLEM the topic list changed since it was trusted');
     expect(lines[lines.length - 1]).toMatch(/^NOT TRUSTED/);
   });
+  // Fix wave 3, minor 5: --rulings and --date are checked, never recorded as typed.
+  it('write exits 2 on a ruling that is not LR1-LR9, naming --rulings, and writes nothing', () => {
+    buildCity();
+    const lines: string[] = [];
+    expect(main(['write', '--city', dir, '--topics', topicsPath(), ...cb, ...tr(), '--rulings', 'LR1,LR99,banana'], (x) => lines.push(x))).toBe(2);
+    expect(lines.join('\n')).toMatch(/--rulings: LR99, banana/);
+    expect(existsSync(join(dir, 'trust.json'))).toBe(false);
+  });
+  it('write exits 2 on a --date that is not a real YYYY-MM-DD, naming --date', () => {
+    buildCity();
+    for (const bad of ['not-a-date', '2026-02-30', '2026-13-01']) {
+      const lines: string[] = [];
+      expect(main(['write', '--city', dir, '--topics', topicsPath(), ...cb, ...tr(), '--date', bad], (x) => lines.push(x)), bad).toBe(2);
+      expect(lines.join('\n')).toMatch(new RegExp(`--date ${bad}: not a real date`));
+    }
+    expect(main(['write', '--city', dir, '--topics', topicsPath(), ...cb, ...tr(), '--rulings', 'LR1,LR9', '--date', '2026-02-28'], quiet)).toBe(0);
+  });
   it('exits 2 on bad usage', () => {
     const lines: string[] = [];
     expect(main([], (x) => lines.push(x))).toBe(2);
@@ -955,3 +972,44 @@ describe('fix wave 3: G4 on a small deep file', () => {
     expect(rs[3].counts?.['deep.json']).toBe('G4 not applicable on deep: no roll call');
   });
 });
+
+describe('fix wave 3: the pre-registration is tied to this city and to the codebook exactly', () => {
+  /** Rewrite prereg.json with one change, re-hash it and re-point the draw at it (the draws themselves kept). */
+  const repreg = (change: (p: Prereg) => void) => {
+    const p = read<Prereg>('prereg.json');
+    change(p);
+    const text = JSON.stringify(p, null, 2);
+    put('prereg.json', text);
+    put('prereg.sha256', preregHash(text) + '\n');
+    edit<Draw>('draw/draw.json', (d) => { d.prereg_sha256 = preregHash(text); });
+  };
+  it('a prereg for another city\'s scope fails G7 and G8, naming both scopes', () => {
+    buildCity();
+    repreg((p) => { p.city_scope = 'place:1234567'; });
+    const rs = run();
+    expect(rs[6].pass).toBe(false);
+    expect(rs[7].pass).toBe(false);
+    expect(rs[6].detail).toMatch(/city_scope place:1234567.*place:1800001/);
+  });
+  it('excluded_ids padded with an id that is not a worked case fails, naming it', () => {
+    const { full } = buildCity();
+    repreg((p) => { p.excluded_ids = [...p.excluded_ids, full.items[3].id]; });
+    const rs = run();
+    expect(rs[6].pass).toBe(false);
+    expect(rs[6].detail).toMatch(/excluded_ids holds 1 id\(s\) that are not worked cases.*Res 26-10/);
+  });
+});
+
+describe('fix wave 3, minor 5: an owner ruling carries a name and a real date', () => {
+  it('a resolved.json or hidden-rulings.json entry dated 2026-02-30, or signed with blanks, fails G8 naming the field', () => {
+    buildCity();
+    const id = read<{ results: { item_id: string }[] }>('hidden.json').results[0].item_id;
+    edit<Record<string, { topic_key: string }>>('second-reader/pass2.json', (p) => { p[id].topic_key = 'residential-zoning'; });
+    put('second-reader/disagreements.md', `# Disagreements\n\n### ${id}\n\nRuled off topic.\n`);
+    put('second-reader/hidden-rulings.json', [{ id, ruling: 'not-on-topic', ruled_by: 'the owner', date: '2026-02-30' }]);
+    expect(run()[7].detail).toMatch(/date .*not a real YYYY-MM-DD/);
+    put('second-reader/hidden-rulings.json', [{ id, ruling: 'not-on-topic', ruled_by: '   ', date: DATE }]);
+    expect(run()[7].detail).toMatch(/ruled_by is empty/);
+  });
+});
+

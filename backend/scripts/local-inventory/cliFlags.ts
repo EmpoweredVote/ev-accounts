@@ -17,8 +17,10 @@ export interface FlagSpec {
   repeatable?: string[];
   /** Flags that take no value. */
   boolean?: string[];
-  /** 'files': one or more bare arguments (file paths) are required. Otherwise none is allowed. */
+  /** 'files': one or more bare arguments (file paths) are required. Otherwise none is allowed. Files are absolute paths. */
   positional?: 'files';
+  /** Flags whose value is a path the documents give as absolute. A relative one is an error: "give an absolute path". */
+  paths?: string[];
 }
 
 /**
@@ -26,24 +28,32 @@ export interface FlagSpec {
  * `worklist2`, `prereg`, `write`), or a mode flag (`--check`).
  */
 export const CLI_FLAGS: Record<string, Record<string, FlagSpec>> = {
-  'local:validate': { '': { required: ['--topics'], optional: ['--roster', '--store'], boolean: ['--strict'], positional: 'files' } },
-  'local:known': { '': { required: ['--known', '--roster', '--store'], optional: [], positional: 'files' } },
-  'local:plant': { '': { required: ['--file', '--roster', '--known', '--topics', '--store'], optional: ['--with'] } },
+  'local:validate': { '': { required: ['--topics'], optional: ['--roster', '--store'], boolean: ['--strict'], positional: 'files', paths: ['--topics', '--roster', '--store'] } },
+  'local:known': { '': { required: ['--known', '--roster', '--store'], optional: [], positional: 'files', paths: ['--known', '--roster', '--store'] } },
+  'local:plant': { '': { required: ['--file', '--roster', '--known', '--topics', '--store'], optional: ['--with'], paths: ['--file', '--roster', '--known', '--topics', '--store', '--with'] } },
   'local:sample': {
-    prereg: { required: ['--city', '--seed', '--codebook', '--out'], optional: [] },
-    draw: { required: ['--prereg', '--prereg-sha', '--full', '--out'], optional: ['--deep'] },
-    worklist2: { required: ['--draw', '--full', '--hidden', '--out'], optional: ['--deep'] },
+    prereg: { required: ['--city', '--seed', '--codebook', '--out'], optional: [], paths: ['--codebook', '--out'] },
+    draw: { required: ['--prereg', '--prereg-sha', '--full', '--out'], optional: ['--deep'], paths: ['--prereg', '--prereg-sha', '--full', '--out', '--deep'] },
+    worklist2: { required: ['--draw', '--full', '--hidden', '--out'], optional: ['--deep'], paths: ['--draw', '--full', '--hidden', '--out', '--deep'] },
   },
   'local:agreement': {
-    '': { required: ['--first', '--draw', '--pass1', '--pass2', '--hidden', '--out'], optional: ['--resolved', '--hidden-rulings', '--disagreements'], repeatable: ['--first'] },
+    '': {
+      required: ['--first', '--draw', '--pass1', '--pass2', '--hidden', '--out'],
+      optional: ['--resolved', '--hidden-rulings', '--disagreements'],
+      repeatable: ['--first'],
+      paths: ['--first', '--draw', '--pass1', '--pass2', '--hidden', '--out', '--resolved', '--hidden-rulings', '--disagreements'],
+    },
   },
   'local:trust': {
-    write: { required: ['--city', '--topics', '--codebook', '--transcript-pass1', '--transcript-pass2'], optional: ['--rulings', '--date'] },
-    '--check': { required: ['--city', '--topics', '--codebook'], optional: [] },
+    write: { required: ['--city', '--topics', '--codebook', '--transcript-pass1', '--transcript-pass2'], optional: ['--rulings', '--date'], paths: ['--city', '--topics', '--codebook', '--transcript-pass1', '--transcript-pass2'] },
+    '--check': { required: ['--city', '--topics', '--codebook'], optional: [], paths: ['--city', '--topics', '--codebook'] },
   },
-  'local:census': { '': { required: ['--topic', '--city', '--duties', '--topics', '--codebook', '--out'], optional: [], repeatable: ['--city'] } },
-  'local:rollup': { '': { required: ['--topics', '--out'], optional: ['--roster', '--confirmations'], repeatable: ['--roster', '--confirmations'], positional: 'files' } },
+  'local:census': { '': { required: ['--topic', '--city', '--duties', '--topics', '--codebook', '--out'], optional: [], repeatable: ['--city'], paths: ['--city', '--duties', '--topics', '--codebook', '--out'] } },
+  'local:rollup': { '': { required: ['--topics', '--out'], optional: ['--roster', '--confirmations'], repeatable: ['--roster', '--confirmations'], positional: 'files', paths: ['--topics', '--out', '--roster', '--confirmations'] } },
 };
+
+/** An absolute path on any platform the team uses: `/…`, or a Windows drive or UNC path. */
+const isAbsolutePath = (p: string): boolean => p.startsWith('/') || /^[A-Za-z]:[\\/]/.test(p) || p.startsWith('\\\\');
 
 /** Which subcommand an argv names, by the CLI's own entries: a first bare word, or a mode flag. */
 export function subcommandOf(cli: string, argv: readonly string[]): string | null {
@@ -66,6 +76,7 @@ export function checkArgs(cli: string, argv: readonly string[]): { sub: string |
   const errors: string[] = [];
   const valued = new Set([...spec.required, ...spec.optional]);
   const bool = new Set(spec.boolean ?? []);
+  const paths = new Set(spec.paths ?? []);
   const seen = new Map<string, number>();
   let positional = 0;
   const start = sub !== '' && !sub.startsWith('--') ? 1 : 0;
@@ -74,7 +85,14 @@ export function checkArgs(cli: string, argv: readonly string[]): { sub: string |
     if (a === sub) continue;
     if (a.startsWith('--')) {
       seen.set(a, (seen.get(a) ?? 0) + 1);
-      if (bool.has(a)) continue;
+      if (bool.has(a)) {
+        // A boolean flag takes no value: "--strict true" would read "true" as a file.
+        if (argv[i + 1] === 'true' || argv[i + 1] === 'false') {
+          errors.push(`${a} takes no value (drop "${argv[i + 1]}")`);
+          i++;
+        }
+        continue;
+      }
       if (!valued.has(a)) {
         errors.push(`unknown flag ${a}`);
         // Its value, if it has one, is not a file argument: skip it so one mistake is reported once.
@@ -82,8 +100,14 @@ export function checkArgs(cli: string, argv: readonly string[]): { sub: string |
         continue;
       }
       if (argv[i + 1] === undefined || argv[i + 1].startsWith('--')) errors.push(`${a} needs a value`);
-      else i++;
-    } else positional++;
+      else {
+        i++;
+        if (paths.has(a) && !isAbsolutePath(argv[i])) errors.push(`${a} ${argv[i]}: give an absolute path`);
+      }
+    } else {
+      positional++;
+      if (spec.positional === 'files' && !isAbsolutePath(a)) errors.push(`${a}: give an absolute path`);
+    }
   }
   for (const f of spec.required) if (!seen.has(f)) errors.push(`missing ${f}`);
   for (const [f, n] of seen) if (n > 1 && !(spec.repeatable ?? []).includes(f)) errors.push(`${f} given ${n} times`);

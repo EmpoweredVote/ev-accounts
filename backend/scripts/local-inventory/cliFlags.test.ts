@@ -66,3 +66,19 @@ describe('the parsers use the list: an unknown flag exits 2 before anything is r
     }
   });
 });
+
+/** Fix wave 3, minors 6 and 10. */
+describe('checkArgs: paths documented as absolute, and value-less flags', () => {
+  it('a relative path given to a path flag is an error saying "give an absolute path"', () => {
+    const e = checkArgs('local:census', ['--topic', 'housing', '--city', 'testville', '--duties', '/d.json', '--topics', '/t.json', '--codebook', '/c.md', '--out', 'out']).errors;
+    expect(e).toEqual(['--city testville: give an absolute path', '--out out: give an absolute path']);
+    expect(checkArgs('local:validate', ['--topics', '/t.json', 'full.json']).errors).toEqual(['full.json: give an absolute path']);
+  });
+  it('a scope is not a path: local:sample prereg --city takes place:<7 digits>', () => {
+    expect(checkArgs('local:sample', ['prereg', '--city', 'place:1800001', '--seed', 's', '--codebook', '/c.md', '--out', '/o']).errors).toEqual([]);
+  });
+  it('--strict true is an error saying --strict takes no value', () => {
+    expect(checkArgs('local:validate', ['--topics', '/t.json', '--strict', 'true', '--roster', '/r', '--store', '/s', '/f.json']).errors).toEqual(['--strict takes no value (drop "true")']);
+  });
+});
+
