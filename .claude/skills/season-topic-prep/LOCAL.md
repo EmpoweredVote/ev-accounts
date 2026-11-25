@@ -442,7 +442,7 @@ The other steps of Stages 0–5 run as written. The census for a local topic:
 npm run local:census --prefix backend -- --topic <key> --city <abs city> [--city <abs city>]... --duties <abs duties.json> --topics <abs topics.json> --codebook <abs repo>/docs/codebook/local-inventory-tagging.md --out <abs dir>
 ```
 
-`--topics` is the topic list the cities were trusted against; a `--topic` not in it exits 2 and writes nothing.
+`--out` must be a folder that already exists (`mkdir -p` it first). `--topics` is the topic list the cities were trusted against; a `--topic` not in it exits 2 and writes nothing.
 The census refuses any city with no passing, non-stale trust file; any city whose trust was written under a
 different topic list or codebook major version; any city with no `roster.json`, or with a voter the roster cannot
 resolve; and any city with a confirmation that disagrees. It writes `gates.tsv`, `records.tsv` (item, city scope,
