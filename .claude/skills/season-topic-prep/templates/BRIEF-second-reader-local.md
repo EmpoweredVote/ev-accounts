@@ -104,6 +104,10 @@ Follow the codebook's order of work: subject first, then topic, then kind.
   motion that names the item (to suspend the rules for it, for example), the text is the
   item's own text: take the topic from it, and the kind is `step` (codebook sections 3 and 4).
 
+Some items have no document of their own (a motion made from the floor, a committee report adopted by motion, an
+amendment printed in no packet). For such an item the saved file holds the minutes passage that states the motion
+in full: that passage is the item's text. Read it and tag from it; it is not `TEXT NOT READ`.
+
 If a text file is missing, empty or cannot be read, still write the row. Start its `subject` with
 `TEXT NOT READ:` and the reason, tag it from the title, and leave out `item_kind`. Name every such id in your
 reply.
