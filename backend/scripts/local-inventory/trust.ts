@@ -318,13 +318,22 @@ const readIn = (dir: string) => (rel: string): Buffer | null => {
  */
 export function checkTrust(cityDir: string, topicsPath?: string, read: (rel: string) => Buffer | null = readIn(cityDir)): TrustCheck {
   const problems: string[] = [];
-  let t: Partial<TrustFile>;
+  const raw = read('trust.json');
+  if (raw === null) return { trusted: false, stale: ['trust.json'], problems: [] };
+  let parsedJson: unknown;
   try {
-    t = JSON.parse(readFileSync(join(cityDir, 'trust.json'), 'utf8')) as Partial<TrustFile>;
+    parsedJson = JSON.parse(raw.toString('utf8'));
   } catch {
-    return { trusted: false, stale: ['trust.json'], problems: [] };
+    return { trusted: false, stale: ['trust.json'], problems: ['trust.json cannot be read as JSON'] };
   }
-  const hashes = t.hashes && typeof t.hashes === 'object' ? t.hashes : {};
+  if (typeof parsedJson !== 'object' || parsedJson === null || Array.isArray(parsedJson)) {
+    return { trusted: false, stale: ['trust.json'], problems: ['trust.json is not an object'] };
+  }
+  const t = parsedJson as Partial<TrustFile>;
+  const hasHashes = typeof t.hashes === 'object' && t.hashes !== null && !Array.isArray(t.hashes);
+  if (!hasHashes) problems.push('trust.json has no hashes object');
+  if (!Array.isArray(t.gates)) problems.push('trust.json has no gates list');
+  const hashes: Record<string, string> = hasHashes ? (t.hashes as Record<string, string>) : {};
   const stale: string[] = [];
   for (const [rel, h] of Object.entries(hashes)) {
     if (isAbsolute(rel) || rel.split(/[\\/]/).includes('..')) { stale.push(`${rel} (outside the city folder)`); continue; }
@@ -333,7 +342,7 @@ export function checkTrust(cityDir: string, topicsPath?: string, read: (rel: str
   }
   for (const rel of HASHED_FILES) if (!(rel in hashes) && (REQUIRED_HASHES.includes(rel) || read(rel) !== null)) stale.push(`${rel} (not hashed)`);
   const gates = Array.isArray(t.gates) ? t.gates : [];
-  for (const g of GATES) {
+  if (Array.isArray(t.gates)) for (const g of GATES) {
     const r = gates.find((x) => x?.gate === g);
     if (!r) problems.push(`gate ${g} is missing from trust.json`);
     else if (r.pass !== true) problems.push(`gate ${g} did not pass`);
@@ -343,7 +352,7 @@ export function checkTrust(cityDir: string, topicsPath?: string, read: (rel: str
     else if (!existsSync(topicsPath) || sha256File(topicsPath) !== t.topics_sha256) problems.push('the topic list changed since it was trusted');
   }
   const missingHash = REQUIRED_HASHES.some((rel) => !(rel in hashes));
-  return { trusted: t.trusted === true && !missingHash && !problems.some((p) => p.startsWith('gate ')), stale: stale.sort(), problems };
+  return { trusted: t.trusted === true && !missingHash && !problems.some((p) => p.startsWith('gate ') || p.startsWith('trust.json has no')), stale: stale.sort(), problems };
 }
 
 function flag(argv: string[], name: string): string | undefined {

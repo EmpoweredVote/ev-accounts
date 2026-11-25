@@ -383,6 +383,20 @@ describe('writeTrust and checkTrust', () => {
     expect(checkTrust(dir).problems).toEqual([]);
   });
 
+  it.each([['null', 'trust.json is not an object'], ['[]', 'trust.json is not an object'], ['7', 'trust.json is not an object'], ['{}', 'trust.json has no hashes object'], ['{"trusted":true}', 'trust.json has no hashes object']])(
+    'trust.json %s is untrusted with a named problem and never throws',
+    (body, problem) => {
+      put('trust.json', body);
+      const r = checkTrust(dir);
+      expect(r.trusted).toBe(false);
+      expect(r.problems).toContain(problem);
+    },
+  );
+  it('a trust.json with no gates list is a problem, not a throw', () => {
+    put('trust.json', { trusted: true, hashes: {} });
+    expect(checkTrust(dir).problems).toContain('trust.json has no gates list');
+  });
+
   it('reports a city with no trust.json as untrusted', () => {
     expect(checkTrust(dir)).toEqual({ trusted: false, stale: ['trust.json'], problems: [] });
   });

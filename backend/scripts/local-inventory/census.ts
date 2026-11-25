@@ -1,7 +1,7 @@
 /**
  * census.ts — the census a later research stage (Stage 0) uses, built only from trusted cities.
  *
- *   npx tsx scripts/local-inventory/census.ts --topic <key> --city <abs dir>... --duties <abs json> --out <abs dir>
+ *   npx tsx scripts/local-inventory/census.ts --topic <key> --city <abs dir>... --duties <abs json> --topics <abs topics.json> --out <abs dir>
  *
  * A city directory holds full.json, optionally deep.json and confirmations.json, and trust.json.
  * Reads the trusted cities' `record` items on one topic and writes:
@@ -12,6 +12,8 @@
  * Spec: docs/superpowers/specs/2026-11-24-local-inventory-gates-design.md ("How Stage L feeds Stages 0-5").
  *
  * Trust is judged by trust.ts's checkTrust (one staleness implementation); readTrust only delegates.
+ * --topics is the topic list the cities were trusted against: a city whose trust.json records a different
+ * list (or none) is refused, because G1 and G6 were judged against the old one.
  */
 import { existsSync, readFileSync, realpathSync, statSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -82,7 +84,7 @@ const readOrNull = (dir: string) => (rel: string): Buffer | null => {
  * Judge trust with trust.ts's checkTrust, the one staleness check, on the bytes `read` returns.
  * A trust.json that exists but cannot be parsed is an input error.
  */
-function trustFrom(cityDir: string, read: (rel: string) => Buffer | null): CityTrust {
+function trustFrom(cityDir: string, topicsPath: string, read: (rel: string) => Buffer | null): CityTrust {
   const raw = read('trust.json');
   if (raw !== null) {
     try {
@@ -91,13 +93,13 @@ function trustFrom(cityDir: string, read: (rel: string) => Buffer | null): CityT
       throw new InputError(`${join(cityDir, 'trust.json')}: ${(e as Error).message.split('\n')[0]}`);
     }
   }
-  const r = checkTrust(cityDir, undefined, read);
+  const r = checkTrust(cityDir, topicsPath, read);
   return { trusted: r.trusted, stale: r.stale, problems: r.problems };
 }
 
 /** A city is usable only when this says trusted with nothing stale and no problems. */
-export function readTrust(cityDir: string): CityTrust {
-  return trustFrom(cityDir, readOrNull(cityDir));
+export function readTrust(cityDir: string, topicsPath: string): CityTrust {
+  return trustFrom(cityDir, topicsPath, readOrNull(cityDir));
 }
 
 /** Full and deep passes may overlap: one copy per id, preferring the copy whose text was read. */
@@ -216,9 +218,10 @@ function run(args: string[]): number {
   for (let d = take('--city'); d !== undefined; d = take('--city')) dirs.push(d);
   const topic = take('--topic');
   const dutiesPath = take('--duties');
+  const topicsPath = take('--topics');
   const out = take('--out');
-  if (!topic || !dutiesPath || !out || dirs.length === 0 || argv.length > 0) {
-    console.error('usage: census.ts --topic <key> --city <abs dir>... --duties <abs json> --out <abs dir>');
+  if (!topic || !dutiesPath || !topicsPath || !out || dirs.length === 0 || argv.length > 0) {
+    console.error('usage: census.ts --topic <key> --city <abs dir>... --duties <abs json> --topics <abs topics.json> --out <abs dir>');
     return 2;
   }
   if (!existsSync(out) || !statSync(out).isDirectory()) throw new InputError(`${out}: output directory does not exist`);
@@ -253,7 +256,7 @@ function run(args: string[]): number {
       refused.push({ city: dir, reason: `files could not be read: ${(e as Error).message.split('\n')[0]}` });
       continue;
     }
-    cities.push({ dir, full, deep, conf, trust: trustFrom(dir, read) });
+    cities.push({ dir, full, deep, conf, trust: trustFrom(dir, topicsPath, read) });
   }
   const r = buildCensus({ topic, cities, duties });
   refused.push(...r.refused);
