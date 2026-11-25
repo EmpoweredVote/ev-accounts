@@ -32,6 +32,16 @@ describe('roster by date', () => {
   it('matches a unique surname', () => {
     expect('member' in matchMember(R, 'Smith', '2024-03-01')).toBe(true);
   });
+  it('deletes apostrophes instead of splitting on them', () => {
+    expect(normName("O'Brien")).toBe('obrien');
+    expect(normName('O\u2019Brien')).toBe('obrien');
+    expect(normName('Smith-Jones')).toBe('smith jones');
+  });
+  it('uses the surname fallback only for a single-token printed name', () => {
+    const one: RosterFile = { ...R, members: [R.members[1]] };
+    expect('error' in matchMember(one, 'Bob Smith', '2024-03-01')).toBe(true);
+    expect('member' in matchMember(one, 'Smith', '2024-03-01')).toBe(true);
+  });
   it('accepts a valid roster', () => {
     expect(validateRoster(R)).toEqual({ ok: true, errors: [] });
   });

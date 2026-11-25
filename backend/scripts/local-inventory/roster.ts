@@ -33,12 +33,13 @@ export type RosterMember = z.infer<typeof RosterMemberSchema>;
 
 const SUFFIXES = new Set(['jr', 'sr', 'ii', 'iii', 'iv']);
 
-/** NFD, no accents, lower case, no punctuation, no suffixes, no single-letter tokens, single spaces. */
+/** NFD, no accents, lower case, apostrophes deleted, other punctuation to a space, no suffixes, no single-letter tokens, single spaces. */
 export function normName(s: string): string {
   return s
     .normalize('NFD')
     .replace(/\p{M}/gu, '')
     .toLowerCase()
+    .replace(/['\u2018\u2019]/g, '')
     .replace(/[^a-z0-9\s]/g, ' ')
     .split(/\s+/)
     .filter((t) => t.length > 1 && !SUFFIXES.has(t))
@@ -65,7 +66,11 @@ export function matchMember(
     return { error: `"${printedName}" on ${date} fits ${exact.length} seated members: ${exact.map((m) => m.name).join(', ')}` };
   }
 
-  const surname = want.split(' ').pop() as string;
+  // The surname fallback is for a bare surname only; a full name that matched nobody must not match a relative.
+  if (want.includes(' ')) {
+    return { error: `"${printedName}" on ${date} matches no seated member (${seated.length} seated)` };
+  }
+  const surname = want;
   const bySurname = seated.filter((m) => normName(m.name).split(' ').pop() === surname);
   if (bySurname.length === 1) return { member: bySurname[0] };
   if (bySurname.length > 1) {
