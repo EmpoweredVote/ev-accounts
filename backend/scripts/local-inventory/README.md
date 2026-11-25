@@ -24,6 +24,7 @@ local-inventory/
     deep.json            earlier years, limited to subjects the full pass found
     roster.json          every member in the window, dated and sourced, with optional aliases
     store-staging/       the store root: every store_path and text_store_path is relative to it
+                         (items/<item_id>.txt, minutes/<YYYY-MM-DD>.txt; checked by real path)
     run-log.json         { "hours": n, "websearches": n, "webfetches": n, "agent_tokens": n }
     dl/                  downloaded pages and PDFs
   REPORT-table.md        written by rollup.ts
@@ -73,17 +74,22 @@ and positions. A file that lacks a vote you know happened is not trusted.
   printed name), or while a name in it does not resolve on the roster. The table gives the reason. A
   confirmation that disagrees with the inventory prints a `WARNING` and leaves the item unconfirmed.
 - **One person, one key.** Every tool turns a printed name into a roster person with `resolveMember`
-  (`roster.ts`): full name or alias, then a bare whole surname, then initial and surname, among the members
-  seated on the vote date. Ambiguity is an error, never a guess.
+  (`roster.ts`): full name or an alias spelled exactly as printed, then a bare whole surname, then initial and
+  surname, among the members seated on the vote date. Ambiguity is an error, never a guess. The person is the
+  row's `person_id`, else its full name with initials and Jr./Sr. kept (`personKey`); a full and a deep copy of
+  one item are compared person by person.
 
 ## Trust flow
 
 The full run, step by step, is `.claude/skills/season-topic-prep/LOCAL.md` (Stage L). In short:
 
 1. Collect `full.json` / `deep.json` and `roster.json`; run `validate.ts --strict --roster … --store …`.
-2. Run `known.ts`, `plant.ts` (on the deep file too, with `--with`), `sample.ts draw`, then write `hidden.json`
-   and run `sample.ts worklist2`; then the two second readers, the blindness checks and `agreement.ts`.
-3. `trust.ts write --codebook …` re-runs all eight gates from the files and writes `trust.json` and `TRUST.md`;
-   `trust.ts --check --topics … --codebook …` says whether the city is still usable.
+2. Run `known.ts`, `plant.ts` (on each file, with `--with` naming the other), `sample.ts prereg`, `sample.ts
+   draw`, then write `hidden.json` and run `sample.ts worklist2`; then the two second readers (keep their
+   transcripts) and `agreement.ts`.
+3. `trust.ts write --codebook … --transcript-pass1 … --transcript-pass2 …` re-runs all eight gates from the
+   files, runs the blindness check on each transcript (forbid lists built in `blindness.ts`), and writes
+   `trust.json` and `TRUST.md`; `trust.ts --check --topics … --codebook …` says whether the city is still usable.
+   Every CLI checks its flags against `cliFlags.ts` and exits 2 on an unknown or missing one.
 4. `census.ts` reads trusted, fresh cities only. Confirm worked-out votes into `confirmations.json` before a
    census; a confirmation that disagrees withdraws the city.

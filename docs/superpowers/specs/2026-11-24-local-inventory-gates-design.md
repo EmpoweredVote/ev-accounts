@@ -366,3 +366,42 @@ npm script names (`local:validate`, `local:trust`, …) are the builder's call.
   hold; TRUST.md prints each count on its own; dates are local.
 - **Left for Stage 5 and the first local topic:** LR8 (`mayor_act` is collected and read nowhere) and LR9 in code
   (no check on `body`).
+
+### Fix wave 2 (2026-11-25)
+
+*Author's amendments — owner to confirm.* Each line changes this spec or an amendment above.
+
+- **Copies compared person by person.** A full and a deep copy of one id are compared by roster person (`personKey`)
+  and vote; a name that does not resolve is an error. With no roster, by the exact printed name (trimmed,
+  case-folded, spaces collapsed), never by surname.
+- **A person is a `person_id` or a full name.** `personKey` is the roster row's optional `person_id`, else the full
+  name with every word kept, initials and Jr./Sr./II/III/IV included. Back-to-back rows in one seat whose names
+  differ only by a generational suffix are refused until each carries a `person_id`.
+- **Aliases match the whole printed string.** An alias matches only the printed name with case, punctuation and
+  spacing aside, and never takes part in the surname or initial steps. An alias that is a bare surname another
+  member seated at an overlapping time also has is refused.
+- **Saved texts must be real.** Each `store_path` and `text_store_path` is checked by its real path under the real
+  store root (a link that leaves it is refused). A `deciding_quote` may not be the title or part of it. A record's
+  text must hold at least 200 characters beyond the quote and the title (`MIN_TEXT_BEYOND_QUOTE`). One file may
+  back several records only when it holds each one's title and each has its own quote. The store-path checks now
+  cover `hand-read.json`, `calendar.json` and `confirmations.json` too; hand-read and calendar texts are hashed.
+- **Blindness checked by the trust file itself** (replaces "Blindness files required"). `local:trust write` takes
+  `--transcript-pass1` and `--transcript-pass2` and runs the blindness library on each, with forbid lists built in
+  code from the city folder (pass 1 forbids the whole store). The transcript must also show the reader reading its
+  worklist and writing its output under this city folder. `trust.json` records each transcript's SHA-256, the tool
+  calls scanned (above 0), the forbid list and the verdict; `--check` trusts that record and does not re-read the
+  transcripts. `blindness-pass*.txt` are no longer inputs.
+- **What the blindness check cannot stop.** It stops a mistaken or lazy PASS: the wrong transcript, a typed PASS
+  line, a forbid list that left something out. It does not stop a runner who fabricates a transcript.
+- **Flags in one list.** Each `local:*` CLI checks its arguments against `cliFlags.ts` and exits 2 on an unknown,
+  missing, value-less or repeated flag. A test reads every `npm run local:*` line in LOCAL.md, SKILL.md and the
+  local briefs against the same list. The G4 command on a city with a deep file now passes `--with`.
+- **`local:sample prereg`.** Writes `prereg.json` (fixed marks from the constants; version and worked-case ids from
+  the codebook) and `prereg.sha256`, and refuses to overwrite. Writing the file by hand stays valid.
+- **`disagreements.md` headings.** Each disagreement needs its own `### <id>` heading with a non-empty line under
+  it; a passing mention does not count.
+- **Hidden calls ruled by the owner.** A hidden item a second reader puts on a topic is settled only by
+  `second-reader/hidden-rulings.json` (`[{ id, ruling: "on-topic" | "not-on-topic", ruled_by, date }]`, hashed);
+  `on-topic` also needs `on_topic: true` in `hidden.json`. A `resolved.json` entry for a hidden call is refused.
+- **Store file names.** `store-staging/items/<item_id>.txt` and `store-staging/minutes/<YYYY-MM-DD>.txt`, in the
+  documents only; the saved-text checks are the enforcement.

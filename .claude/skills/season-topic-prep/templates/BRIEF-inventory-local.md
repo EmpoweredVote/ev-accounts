@@ -21,7 +21,9 @@ anyone on any scale, and do NOT skip an item because it looks unimportant or off
 - Already held, do not collect again: {{ALREADY_HELD}}
 - Known portals: {{PORTALS}}
 - Store root: **`{{STORE_ROOT}}`**. Every `store_path` and `text_store_path` you write is a path relative to this
-  folder (for example `minutes/2026-06-10.txt`), never absolute and never climbing out of it with `..`.
+  folder (for example `minutes/2026-06-10.txt`), never absolute and never climbing out of it with `..` (or
+  through a link that leads out of it). Name the files this way: an item's own text is
+  `items/<item_id>.txt`; a meeting's minutes are `minutes/<YYYY-MM-DD>.txt`.
 
 ## Fetching rules
 
@@ -79,10 +81,15 @@ business, second reading, or removed from consent and voted separately), on **an
   resolution or motion text was fetched, saved to the source store and read). Fetch and read the full text of
   every on-topic item that had its own vote, so it can become a record.
 - `deciding_quote` (records only): the sentence of the text that puts the item on its topic, copied verbatim.
+  It is the operative sentence of the text, never the title or caption: a quote that is the title, part of it,
+  or nothing but it is refused.
 - `text_store_path` (records only): the path, relative to `{{STORE_ROOT}}`, of the saved copy of the item's own
   text. Save the text alone in that file (the ordinance, resolution or motion as adopted), with no tags, topic
-  keys or notes of ours in it. 🔴 The checker opens that file: it must exist, must not be empty, and must contain
-  your `deciding_quote` word for word (line breaks and runs of spaces are ignored).
+  keys or notes of ours in it. 🔴 The checker opens that file: it must exist, must not be empty, must contain
+  your `deciding_quote` word for word (line breaks and runs of spaces are ignored), and must hold at least 200
+  characters of text beyond the quote and the title. A caption with the quote pasted under it is not a saved
+  text. One file may back several records (a packet holding several ordinances) only when it holds each one's
+  title and each record quotes its own sentence.
 - `own_item` (every on-topic `ACTION_ITEM_NAMED` **record**): `{"confirmed": true, "source": "<agenda URL>"}` once
   the meeting's agenda shows the item as its own agenda item, not part of consent or an en bloc group.
 - `members[].derived`: `true` on a vote you worked out rather than read beside the name (for example, a Yes
@@ -104,7 +111,12 @@ one official source for the whole file: the city's own meeting calendar.
 
 - `roster.json`: every council member who sat at any time in the window, one row per member per seat:
   `{"name","seat","from","to","source_url","store_path"}`, plus `"aliases": [..]` when the record prints the same
-  person another way (a nickname, a maiden name, "Bob" for "Robert"). Write the full name as `name`. `from` and `to` are YYYY-MM-DD; `to` is `null` for a
+  person another way (a nickname, a maiden name, "Bob" for "Robert"). Write the full name as `name`, with any
+  middle initial and any Jr./Sr./II/III/IV: they tell people apart. An alias matches only that exact printed
+  spelling, so write it as the record prints it ("B. Smith"), and never write a bare surname as an alias when
+  another member with that surname sat at the same time. Add `"person_id": ".."` (any short unique string) to
+  each row of two different people whose printed names are identical, and to both rows when one seat passes
+  between two names that differ only by Jr./Sr. or by one having none ("Pat Smith" then "Pat Smith Jr."). `from` and `to` are YYYY-MM-DD; `to` is `null` for a
   member still sitting. Record mid-term changes (resignation, appointment, death) as their own dates. Each date
   rests on an official source: the city's member page, the election certification, or the appointing
   resolution. `source_url` is that page; `store_path` is its saved copy under `{{STORE_ROOT}}/jurisdictions/`.

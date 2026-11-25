@@ -12,6 +12,7 @@ import { existsSync, readFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { BLANK_CLASSES } from './seatRate.js';
+import { CLI_FLAGS, documentedFlags, subcommandOf } from '../local-inventory/cliFlags.js';
 
 const backendDir = resolve(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const skillDir = resolve(backendDir, '..', '.claude', 'skills', 'season-topic-prep');
@@ -155,5 +156,39 @@ describe('season-topic-prep RULINGS.md', () => {
     expect(sec, 'a "Topic-scoped readings" section').toBeDefined();
     expect(sec!).toMatch(/education-equity-programs/);
     expect(sec!).toMatch(/\bR1\b/);
+  });
+});
+
+describe('season-topic-prep local commands match the CLIs they call', () => {
+  // Every `npm run local:<name>` line in the Stage L documents is checked against the flag list the CLI's own
+  // parser uses (local-inventory/cliFlags.ts): no flag the CLI does not accept, none it requires left out
+  // (a required flag shown only inside [optional] brackets counts as left out).
+  const docs = ['LOCAL.md', 'SKILL.md', 'templates/BRIEF-inventory-local.md', 'templates/BRIEF-second-reader-local.md', 'templates/BRIEF-census-local.md'];
+  const commands = docs.flatMap((f) => {
+    const md = read(f).replace(/\\\n\s*/g, ' ');
+    return [...md.matchAll(/npm run (local:[a-z0-9-]+) --prefix backend -- ([^`\n]*)/g)].map((m) => ({ f, cli: m[1], tail: m[2].replace(/\s*\|.*$/, '') }));
+  });
+
+  it('finds the commands it checks (a control: the extraction is not blind)', () => {
+    const found = new Set(commands.map((c) => `${c.cli} ${subcommandOf(c.cli, c.tail.trim().split(/\s+/))}`));
+    for (const [cli, subs] of Object.entries(CLI_FLAGS)) for (const sub of Object.keys(subs)) expect(found.has(`${cli} ${sub}`), `no documented "${cli} ${sub}" command was found`).toBe(true);
+    expect(commands.length).toBeGreaterThan(15);
+  });
+
+  it('every documented flag is accepted and every required flag is shown', () => {
+    const problems: string[] = [];
+    for (const c of commands) {
+      const subs = CLI_FLAGS[c.cli];
+      if (!subs) { problems.push(`${c.f}: ${c.cli} has no entry in cliFlags.ts`); continue; }
+      const words = c.tail.trim().split(/\s+/);
+      const sub = subcommandOf(c.cli, words);
+      if (sub === null) { problems.push(`${c.f}: ${c.cli} ${c.tail} names no subcommand`); continue; }
+      const spec = subs[sub];
+      const accepted = new Set([...spec.required, ...spec.optional, ...(spec.boolean ?? []), ...(sub.startsWith('--') ? [sub] : [])]);
+      const { used, unbracketed } = documentedFlags(c.tail);
+      for (const flag of used) if (!accepted.has(flag)) problems.push(`${c.f}: ${c.cli} ${sub} does not accept ${flag}`);
+      for (const flag of spec.required) if (!unbracketed.includes(flag)) problems.push(`${c.f}: ${c.cli} ${sub} requires ${flag}, not shown`);
+    }
+    expect(problems).toEqual([]);
   });
 });

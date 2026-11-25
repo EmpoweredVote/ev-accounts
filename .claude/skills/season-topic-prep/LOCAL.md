@@ -11,7 +11,12 @@ absolute paths (SKILL.md "Running the CLIs").
 
 **Store root.** Every saved text for a city lives under one folder, `<abs city>/store-staging` (the staging
 store). Every `store_path` and `text_store_path` in every file is relative to it, never absolute and never
-climbing out with `..`. Fill `{{STORE_ROOT}}` in every brief with it, and pass it as `--store`.
+climbing out with `..`. Each file is checked by its real path, so a link inside the store that leads out of it
+is refused too. Fill `{{STORE_ROOT}}` in every brief with it, and pass it as `--store`.
+
+**Store file names.** An item's own text is `store-staging/items/<item_id>.txt`; a meeting's minutes are
+`store-staging/minutes/<YYYY-MM-DD>.txt`. The code does not enforce the names; the saved-text checks (step 6) do
+the enforcing.
 
 **The shared files**, beside the city folders in `<research root>/local-inventory/`:
 
@@ -63,7 +68,7 @@ inventory table it is provisional until every vote in it is confirmed (not worke
 
 | File | Written at | What it holds |
 |---|---|---|
-| `prereg.json`, `prereg.sha256` | step 2 | seed, quotas, marks, hand-read rule, codebook version, excluded ids; its hash |
+| `prereg.json`, `prereg.sha256` | step 2 (`local:sample prereg`) | seed, quotas, marks, hand-read rule, codebook version, excluded ids; its hash |
 | `roster.json` | step 4 (the collector); checked in step 3 | every member in the window, with dates and an official source per date |
 | `full.json`, `deep.json` (optional) | steps 4–7 | the inventory: the full pass, and earlier years limited to subjects the full pass found |
 | `calendar.json` | step 4 (the collector) | every meeting on the city's own calendar in the window, `in_file` or a `gap_reason` |
@@ -74,11 +79,11 @@ inventory table it is provisional until every vote in it is confirmed (not worke
 | `store-staging/` | steps 3–8 | every saved text; each one a verdict rests on is hashed in the trust file |
 | `hand-read.json` | step 8 | G5(b): the two meetings read by hand from the minutes, every minuted item with its match |
 | `second-reader/pass1.json`, `pass2.json` | step 8 | the second readers' tags |
-| `second-reader/blindness-pass1.txt`, `blindness-pass2.txt` | step 8 | the blindness check on each reader's transcript. **Required**: trust fails without a `PASS` on each |
 | `second-reader/agreement.md` | step 8 | the three G8 figures |
 | `second-reader/resolved.json` (optional) | step 8 | the owner's rulings on disagreements where the first reader stands |
+| `second-reader/hidden-rulings.json` (optional) | step 8 | the owner's ruling on each hidden item a second reader put on a topic |
 | `second-reader/disagreements.md` | step 8 | every disagreement, both readings and the resolution. **Required** whenever there is one |
-| `trust.json`, `TRUST.md` | step 9 | each gate, its mark, the count, the result; the hashes; the codebook version; the rulings |
+| `trust.json`, `TRUST.md` | step 9 | each gate, its mark, the count, the result; the hashes; the codebook version; the rulings; the blindness check on each second reader's transcript |
 | `confirmations.json` | any time | worked-out votes confirmed from the minutes. **Never hashed.** |
 
 ## File shapes
@@ -89,11 +94,20 @@ Each shape below is copied from the zod schema named beside it (all under `backe
 - **`roster.json`** — `RosterFileSchema` in `roster.ts`:
   `{ "city": { "name", "state" (two-letter USPS code), "scope" ("place:<7 digits>") }, "members": [{ "name", "seat",
   "from" (YYYY-MM-DD), "to" (YYYY-MM-DD, or null while sitting), "source_url", "store_path", "aliases" (optional:
-  other printed spellings of this person) }] }`. Every tool turns a printed name into a roster person the same way
-  (`resolveMember` in `roster.ts`), among the members seated on the vote date: the full name or an alias; then a
-  bare surname equal to the member's whole surname; then an initial and surname ("A. Smith"). Two candidates, or
-  none, is an error naming them. "Ann Smith" never matches "Mary Ann Smith" unless an alias says so. Two rows with
-  the same `name` are one person.
+  other printed spellings of this person), "person_id" (optional) }] }`. Every tool turns a printed name into a
+  roster person the same way (`resolveMember` in `roster.ts`), among the members seated on the vote date: the full
+  name, or an alias spelled exactly as printed; then a bare surname equal to the member's whole surname; then an
+  initial and surname ("A. Smith"). Two candidates, or none, is an error naming them. "Ann Smith" never matches
+  "Mary Ann Smith" unless an alias says so.
+  - **An alias matches only the whole printed string** (case, punctuation and spacing aside, every word kept):
+    alias "B. Smith" matches "B Smith" and nothing else, and an alias never takes part in the surname or
+    initial steps. An alias that is a bare surname another member seated at the same time also has is an error.
+  - **A person is the row's `person_id`, or else its full `name`** with every word kept, middle initials and
+    Jr./Sr./II/III/IV included. Two rows with the same key are one person at different times (they may not
+    overlap). `person_id` is the escape hatch for two different people with truly identical printed names: give
+    each a different one. Two back-to-back rows in one seat whose names differ only by a generational suffix, or
+    by one having none ("Pat Smith" then "Pat Smith Jr."), are refused until each carries a `person_id`: by name
+    alone it is ambiguous whether they are one person or two.
 - **`known-votes.json`** — `KnownVotesSchema` in `known.ts`:
   `{ "votes": [{ "item_id", "source", "source_url", "members": [{ "name", "vote" }] }] }`, where `vote` is `yes`,
   `no`, `abstain`, `absent` or `recused`.
@@ -104,7 +118,9 @@ Each shape below is copied from the zod schema named beside it (all under `backe
   `{ "source_url", "store_path", "meetings": [{ "date", "in_file" (boolean), "gap_reason" (optional string) }] }`.
 - **`hidden.json`** — `HiddenSchema` in `trust.ts`:
   `{ "results": [{ "item_id", "store_path", "on_topic" (boolean), "topic_key" }] }`. `store_path` is the saved
-  full text under the store root; G7 fails if it is missing or empty.
+  full text under the store root; G7 fails if it is missing, empty or (by its real path) outside the store.
+  The same check applies to `hand-read.json` and `calendar.json` `store_path` (G5; those texts are hashed too)
+  and to each `confirmations.json` `store_path` (`--check`).
 - **`second-reader/pass1.json`, `second-reader/pass2.json`** — `SecondTagsSchema` in `agreement.ts`: an object keyed
   by item id, `{ "<id>": { "subject", "topic_key" (a key or "none"), "item_kind" (optional: "policy", "project",
   "step" or "statement") } }`.
@@ -113,11 +129,19 @@ Each shape below is copied from the zod schema named beside it (all under `backe
   a record, not a switch: every id must be a current disagreement and must appear in `disagreements.md`, and an
   entry with an empty `ruled_by` or a bad `date` fails G8, naming it. A disagreement the owner rules for the
   second reader is settled by correcting the first reader's tag, re-validating and re-running; it then is no
-  longer a disagreement and gets no entry.
+  longer a disagreement and gets no entry. A hidden item a second reader put on a topic is never ruled here; it
+  goes in `hidden-rulings.json`.
+- **`second-reader/hidden-rulings.json`** (optional) — `HiddenRulingsSchema` in `agreement.ts`: a JSON array,
+  `[{ "id", "ruling": "on-topic" or "not-on-topic", "ruled_by" (the owner's name), "date" (YYYY-MM-DD) }]`, one per
+  hidden item pass 2 put on a topic. `on-topic` (upheld) also needs `hidden.json` to carry `on_topic: true` for that
+  id, so G7 counts it; `not-on-topic` is the first reader standing. Empty `ruled_by` or a bad `date` fails G8. Hashed.
+- **`second-reader/disagreements.md`** — every disagreement under its own heading line `### <id>`, followed by at
+  least one non-empty line (both readings and the resolution) before the next heading. An id only mentioned in
+  passing does not count: G8 fails, naming it.
 - **`confirmations.json`** — `ConfirmationsSchema` in `confirm.ts`:
   `{ "confirmations": [{ "item_id", "minutes_url", "store_path", "date" (YYYY-MM-DD), "members": [{ "name", "vote" }]
   }] }`, with the names and votes as the minutes print them. Read by `local:census` and `local:rollup`; never hashed.
-- **`prereg.json`** — `PreregSchema` in `sample.ts` (step 2).
+- **`prereg.json`** — `PreregSchema` in `sample.ts`, written by `local:sample prereg` (step 2).
 - **`hand-read.json`, `minuted_items`** must list every item `full.json` holds for that meeting date that had its
   own vote (every `ACTION_ITEM_NAMED` and `ACTION_ITEM_TALLY` item): G5(b) fails on an uncovered id.
 - **`calendar.json`** must hold every meeting date `full.json` holds, and no date outside the file's window.
@@ -134,20 +158,42 @@ npm run steward --prefix backend -- claim place:<geoid> --label "local inventory
 
 ### 2. Pre-register
 
-Write `<city>/prereg.json`: `city_scope`, the sample seed (a fresh random string), the stratum quotas, the pass marks in the
-gate table below, the hand-read rule, `codebook_version` (the tagging codebook's version, from its title line),
-and `excluded_ids` holding **every** id in the codebook's "8. Worked-case ids" list (worked cases are never
-drawn: agreement on them is copied, not independent). `local:trust` reads both from the codebook and fails a
-prereg whose version differs or whose `excluded_ids` misses a worked-case id. The shape is
-`PreregSchema` in `backend/scripts/local-inventory/sample.ts`; it accepts only the marks below. Then hash it,
-**before** any draw or second reading:
+Write `<city>/prereg.json` and its hash with one command, **before** any draw or second reading. The seed is a
+fresh random string; everything else is filled in for you: the stratum quotas, the pass marks in the gate table
+below and the hand-read rule from the constants in `sample.ts`, and `codebook_version` and `excluded_ids` (every
+id in the codebook's "8. Worked-case ids" list: worked cases are never drawn, because agreement on them is copied,
+not independent) read from the tagging codebook:
+
+```bash
+npm run local:sample --prefix backend -- prereg --city place:<geoid> --seed <fresh random string> --codebook <abs repo>/docs/codebook/local-inventory-tagging.md --out <abs city>
+```
+
+It writes `prereg.json` and `prereg.sha256` (`<hash>  <path>`, as `shasum -a 256` writes it), and refuses to
+overwrite a `prereg.json` that is already there (move the old pair to `<city>/prereg-runs/` first). The file's
+shape (`PreregSchema`; it accepts only these marks):
+
+```json
+{
+  "city_scope": "place:1800001",
+  "codebook_version": "1.0",
+  "seed": "a fresh random string",
+  "quotas": { "on_topic": 40, "none_own_vote": 40, "consent": 20 },
+  "hidden_sample": 30,
+  "marks": { "none_kept": 0.95, "same_topic": 0.9, "same_kind": 0.9, "hidden_max_on_topic": 1, "small_stratum": 20, "pattern_min": 5 },
+  "hand_read": "one seeded, plus the meeting with the most No votes (ties: earliest)",
+  "excluded_ids": ["<every id in the codebook's section 8>"]
+}
+```
+
+Writing it by hand stays valid; then hash it yourself, before any draw:
 
 ```bash
 shasum -a 256 <abs city>/prereg.json > <abs city>/prereg.sha256
 ```
 
-The draw and the trust file both read the first word of that file, so `shasum`'s `<hash>  <path>` line is
-accepted as written.
+`local:trust` reads the codebook again and fails a prereg whose version differs or whose `excluded_ids` misses a
+worked-case id. The draw and the trust file both read the first word of the hash file, so `shasum`'s
+`<hash>  <path>` line is accepted as written.
 
 The marks are fixed in the design. The file exists so a run cannot quietly use others.
 
@@ -184,7 +230,12 @@ point.
 
 For every on-topic item, fetch the full text, save it to the staging store and read it. Set `status: "record"`,
 `item_kind` and `deciding_quote`, with `text_store_path` (relative to the store root). The strict check opens that
-file: it must exist, must not be empty, and must contain the `deciding_quote` (whitespace collapsed). An item whose text could not be read stays a lead, with
+file: it must exist under the store root by its real path, must not be empty, and must contain the
+`deciding_quote` (whitespace collapsed). The quote is the operative sentence, never the caption: a quote that is
+the item's title, part of it, or nothing but it is refused. The file must hold at least **200** characters beyond
+the quote and the title (`MIN_TEXT_BEYOND_QUOTE` in `schema.ts`), so a caption with the quote pasted under it does
+not pass. One file may back several records only when it holds each one's title and each has its own
+`deciding_quote`; otherwise G1 names the ids sharing it. An item whose text could not be read stays a lead, with
 `text not read: <reason>` in its `notes` (a gap, never a zero). G6 fails a bare `text not read:` with no reason.
 
 ### 7. Confirm own-item (G5c)
@@ -201,8 +252,9 @@ lead needs none, since a lead feeds nothing).
 npm run local:validate --prefix backend -- --topics <abs topics.json> --strict --roster <abs city>/roster.json --store <abs city>/store-staging <abs city>/full.json [<abs city>/deep.json]
 # G3: known votes, person for person (names resolved through the roster)
 npm run local:known --prefix backend -- --known <abs city>/known-votes.json --roster <abs city>/roster.json <abs city>/full.json [<abs city>/deep.json]
-# G4: the three planted faults, on the full file ...
-npm run local:plant --prefix backend -- --file <abs city>/full.json --roster <abs city>/roster.json --known <abs city>/known-votes.json --topics <abs topics.json> --store <abs city>/store-staging
+# G4: the three planted faults, on the full file (with --with <deep.json> when there is one: a known vote may
+# sit only in the deep file, and without it the clean full file fails the known comparison) ...
+npm run local:plant --prefix backend -- --file <abs city>/full.json [--with <abs city>/deep.json] --roster <abs city>/roster.json --known <abs city>/known-votes.json --topics <abs topics.json> --store <abs city>/store-staging
 # ... and, when there is one, on the deep file (it needs a split known vote of its own)
 npm run local:plant --prefix backend -- --file <abs city>/deep.json --with <abs city>/full.json --roster <abs city>/roster.json --known <abs city>/known-votes.json --topics <abs topics.json> --store <abs city>/store-staging
 # G5b, G7, G8 pass 1: the seeded draws and the pass-1 worklist (refuses without a matching prereg hash)
@@ -231,36 +283,29 @@ Then the reading work, by people and fresh subagents:
   with **Part A of the tagging codebook**: paste from its `## 1. Purpose` heading to the `END OF PART A` marker. Part B is
   never pasted into any brief. Fill pass 2's `{{STORE_ROOT}}` with `<abs city>/store-staging` (the
   staging store) until a PR is opened. They write
-  `second-reader/pass1.json` and `second-reader/pass2.json`. Then run the blindness check **on each transcript**.
-  Both passes forbid the same list, except that each forbids the **other** pass's worklist and output:
+  `second-reader/pass1.json` and `second-reader/pass2.json`. **Keep each reader's session transcript** (its JSONL
+  file, outside the city folder): `local:trust write` (step 9) runs the blindness check on both itself. You type no
+  forbid list: it is built in code from the city folder, as everything except that pass's own worklist, the texts
+  its worklist rows name, and its own output file. So pass 1, whose rows name no texts, may not open anything in
+  `store-staging/`. The transcript must also show the reader reading its worklist and writing its output under
+  this city folder; one with neither is some other session's, and fails.
 
-  ```bash
-  # pass 1 (<N>=1); for pass 2 replace pass2-worklist.json with pass1-worklist.json, and pass2.json with pass1.json
-  npm run topic:blindness-check --prefix backend -- --transcript <abs jsonl> \
-    --forbid <abs city>/full.json [--forbid <abs city>/deep.json] --forbid <abs city>/draw/draw.json \
-    --forbid <abs city>/draw/pass2-worklist.json --forbid <abs city>/draw/pass2-missing-text.json \
-    --forbid <abs city>/second-reader/pass2.json --forbid <abs city>/hidden.json --forbid <abs city>/hand-read.json \
-    --forbid <abs city>/prereg-runs/ --forbid <abs city>/TRUST.md --forbid <abs city>/trust.json \
-    --forbid <abs city>/second-reader/agreement.md --forbid <abs city>/second-reader/disagreements.md \
-    --out <abs city>/second-reader/blindness-pass<N>.txt
-  ```
-
-  A forbidden read voids that pass: delete its output and run a fresh reader. 🔴 Both blindness files are
-  required: `local:trust` fails G8 unless each one's first line is `PASS (N tool calls scanned, …)` with N above 0.
+  A forbidden read voids that pass: delete its output and run a fresh reader.
   Then the figures:
 
   ```bash
-  npm run local:agreement --prefix backend -- --first <abs city>/full.json [--first <abs city>/deep.json] --draw <abs city>/draw/draw.json --pass1 <abs city>/second-reader/pass1.json --pass2 <abs city>/second-reader/pass2.json --hidden <abs city>/hidden.json [--disagreements <abs city>/second-reader/disagreements.md] [--resolved <abs city>/second-reader/resolved.json] --out <abs city>/second-reader/agreement.md
+  npm run local:agreement --prefix backend -- --first <abs city>/full.json [--first <abs city>/deep.json] --draw <abs city>/draw/draw.json --pass1 <abs city>/second-reader/pass1.json --pass2 <abs city>/second-reader/pass2.json --hidden <abs city>/hidden.json [--disagreements <abs city>/second-reader/disagreements.md] [--resolved <abs city>/second-reader/resolved.json] [--hidden-rulings <abs city>/second-reader/hidden-rulings.json] --out <abs city>/second-reader/agreement.md
   ```
 
   G8 also fails, naming the ids, when pass 2 did not read a hidden item, or when any row says `TEXT NOT READ:`
   (it is never counted as agreement: save the text and re-run that reader).
 
-  Settle and record every disagreement, pass or fail, in `second-reader/disagreements.md`: both readings and the
-  resolution, with each id written out. It is required (and hashed) whenever there is a disagreement, and every
-  disagreement's id must appear in it. **Hidden items a second reader puts on a topic** are disagreements that
-  block G8 until ruled. If the owner upholds the call, set that item's `on_topic: true` in `hidden.json` (so G7
-  counts it toward its limit of 1) and re-run; if not, record the ruling in `resolved.json`. A hard one becomes a worked case in the codebook and, if it needs a judgment, a ruling asked in
+  Settle and record every disagreement, pass or fail, in `second-reader/disagreements.md`: each under its own
+  `### <id>` heading, with both readings and the resolution under it. It is required (and hashed) whenever there
+  is a disagreement; an id only mentioned in passing does not count. **Hidden items a second reader puts on a
+  topic** are disagreements that block G8 until **the owner** rules them, in `second-reader/hidden-rulings.json`
+  (shape above), never the runner: `on-topic` (upheld; also set that item's `on_topic: true` in `hidden.json`, so
+  G7 counts it toward its limit of 1) or `not-on-topic`. Then re-run. A hard one becomes a worked case in the codebook and, if it needs a judgment, a ruling asked in
   SKILL.md's "How to ask for a ruling" form.
 
 Any failure: fix the cause, redo the affected step for the **whole** city, and draw a **new** sample with a new
@@ -269,11 +314,13 @@ seed, recorded as a new pre-registration (the old one kept in `<city>/prereg-run
 ### 9. Write the trust file
 
 ```bash
-npm run local:trust --prefix backend -- write --city <abs city> --topics <abs topics.json> --codebook <abs repo>/docs/codebook/local-inventory-tagging.md --rulings LR1,LR2,LR3,LR4,LR5,LR6,LR7,LR8,LR9
+npm run local:trust --prefix backend -- write --city <abs city> --topics <abs topics.json> --codebook <abs repo>/docs/codebook/local-inventory-tagging.md --transcript-pass1 <abs pass-1 reader's jsonl> --transcript-pass2 <abs pass-2 reader's jsonl> --rulings LR1,LR2,LR3,LR4,LR5,LR6,LR7,LR8,LR9
 ```
 
 `--codebook` is the tagging codebook file; the trust file reads its version and worked-case ids from it and
-records the version. Without `--rulings` the trust file records "Rulings: none", so always pass it. The date is
+records the version. `--transcript-pass1` and `--transcript-pass2` are the two second readers' session
+transcripts: the blindness check runs on them here (step 8), and `trust.json` records, per pass, the transcript's
+SHA-256, the tool calls scanned (more than 0 is required), the forbid list used and the verdict. Without `--rulings` the trust file records "Rulings: none", so always pass it. The date is
 today's local date unless `--date` says otherwise.
 
 It runs all eight gates again from the files (it does not trust `agreement.md`), and writes `trust.json` and
@@ -291,7 +338,9 @@ npm run local:trust --prefix backend -- --check --city <abs city> --topics <abs 
 there is no problem, and its last line says `TRUSTED and fresh`. It prints each stale file (`STALE`) and each
 problem (`PROBLEM`): a gate missing from `trust.json` or not passed; a topic list that changed since the city was
 trusted; a codebook of a different major version; and any row of `confirmations.json` (read, never hashed) that
-disagrees with the inventory. Then save the sources to the
+disagrees with the inventory. `--check` does not re-read the transcripts (they live outside the city folder and
+may be gone): it trusts the blindness record `write` made, and reports a missing or failed one as a problem.
+Then save the sources to the
 staging store (`npm run source-store --prefix backend -- validate --root <abs city>/store-staging`) and do the
 📋 Monday step.
 
@@ -310,7 +359,7 @@ A city is trusted only when all eight pass. The marks are copied from the design
 
 | Gate | What must be true | Pass mark |
 |---|---|---|
-| **G1 Shape** | `validate.ts` passes, with the new rules: every voter on any item that lists members is one roster person seated on the vote date, listed once; a `record` has a deciding quote and a saved text that holds it; a full and a deep copy of one id agree; an `item_kind` only on a `record`; a `statement` record lists its sponsors or says why they could not be found; a worked-out vote is marked. | 0 errors |
+| **G1 Shape** | `validate.ts` passes, with the new rules: every voter on any item that lists members is one roster person seated on the vote date, listed once; a `record` has a deciding quote that is not its title and a saved text (inside the store by its real path, at least 200 characters beyond the quote and title) that holds it; a full and a deep copy of one id agree person for person; an `item_kind` only on a `record`; a `statement` record lists its sponsors or says why they could not be found; a worked-out vote is marked. | 0 errors |
 | **G2 Roster** | Every member in the window has a start and an end date (or "sitting"), with mid-term changes (resignation, appointment, death). Each date rests on an official source: the city's member page, the election certification, or the appointing resolution, saved in the store's `jurisdictions/`. | every date sourced; 0 voters off-roster |
 | **G3 Known votes** | At least **two** votes held from a separate source (On the Record, minutes read by hand, a news report) are written to `<city>/known-votes.json` and compared with the file name for name **by the tool**, not by eye. At least **one is a split vote**: a unanimous vote cannot show that two names were swapped. A G5(b) hand-read meeting may supply them, since minutes are a separate source from the feed. | 2 of 2, 1 split |
 | **G4 Planted faults** | In a copy of the file, plant three faults **one at a time**, each built so only its own check can catch it: (1) change one tally and leave the members alone → the tally-against-members check; (2) add a name not on the roster and adjust the tally to stay consistent → the roster check; (3) swap two members' votes on the split known vote (tally unchanged, both on the roster) → the known-vote comparison. Each time: assert the fault is present in the copy, run the checks, see them fail, and record **which check fired**. Then run the clean file and see it pass. | 3 of 3 caught, each by the check named |
@@ -349,11 +398,13 @@ G5(b)'s hand-read meetings. Nothing else catches them. The trust file states thi
 
   Also reported, with no mark of its own: pass 1 agreement on the on-topic stratum, and pass 2's reading of the G7
   items. A pass 2 "on a topic" where the first reader said `none` is a disagreement that blocks G8 until
-  ruled, and counts toward G7's limit of 1 if upheld (set `on_topic: true` in `hidden.json`).
+  ruled by the owner in `second-reader/hidden-rulings.json`, and counts toward G7's limit of 1 if upheld (also
+  set `on_topic: true` in `hidden.json`).
 - **Small groups.** A figure over **fewer than 20** items cannot pass on a rate. Report the count. A small group
   with **no** disagreements passes. A small group **with** disagreements passes only when the owner has ruled each
   one and the tags are corrected; record each ruling where the first reader stands in `second-reader/resolved.json`
-  (shape above) and every disagreement in `second-reader/disagreements.md`.
+  (shape above; a hidden call goes in `hidden-rulings.json` instead) and every disagreement under its own
+  `### <id>` heading in `second-reader/disagreements.md`.
 
 ### On a fail
 

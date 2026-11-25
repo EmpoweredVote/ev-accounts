@@ -14,11 +14,13 @@
      - {{OUT_PATH}}: where the agent writes its tags; read by backend/scripts/local-inventory/agreement.ts.
      - {{STORE_ROOT}} (pass 2 only): <abs city>/store-staging, the city's staging store, which the worklist's
        text_store_path values are relative to.
-     Do not add anything that says how the worklist was made. Run `topic:blindness-check` on each agent's
-     transcript with the --forbid list in LOCAL.md step 8 (the tagged files, the draw, hidden.json, the other
-     pass's worklist and output, and the runner's files). A forbidden read voids the run; local:trust requires
-     both blindness files to say PASS. A pass-2 row marked TEXT NOT READ blocks G8 until the text is saved and
-     the row re-read. Design: docs/superpowers/specs/2026-11-24-local-inventory-gates-design.md, "G8". -->
+     Do not add anything that says how the worklist was made. Keep each agent's session transcript (its JSONL
+     file): `local:trust write` takes them as --transcript-pass1 / --transcript-pass2 and runs the blindness
+     check itself, forbidding everything in the city folder except that pass's worklist, the texts its rows
+     name and its own output. The transcript must show the agent reading {{WORKLIST_PATH}} and writing
+     {{OUT_PATH}}, so leave the "Read the worklist" and "Write the file" lines below as they are. A forbidden
+     read voids the run. A pass-2 row marked TEXT NOT READ blocks G8 until the text is saved and the row
+     re-read. Design: docs/superpowers/specs/2026-11-24-local-inventory-gates-design.md, "G8". -->
 
 ## Pass 1 — titles
 
@@ -34,7 +36,7 @@ each item from its own row alone.
 
 ### Your worklist
 
-`{{WORKLIST_PATH}}`. It is a JSON array. Each row has `id`, `date`, `title` and `summary` (the summary may be
+`{{WORKLIST_PATH}}`. Open it with the Read tool, at that exact path. It is a JSON array. Each row has `id`, `date`, `title` and `summary` (the summary may be
 empty). Tag from the title and the summary only.
 
 ### What to write for each row
@@ -55,7 +57,7 @@ One object. Each key is a worklist `id`, copied exactly. Every worklist id appea
 {"<id>": {"subject": "..", "topic_key": ".."}}
 ```
 
-Write the file early and in chunks if the list is long. Then check it:
+Write the file with the Write tool, at that exact path, early and in chunks if the list is long. Then check it:
 
 ```bash
 python3 -I -c "import json;w=json.load(open('{{WORKLIST_PATH}}'));o=json.load(open('{{OUT_PATH}}'));ids={r['id'] for r in w};bad=[k for k,v in o.items() if 'item_kind' in v];print(len(w),'rows',len(o),'tags','match' if ids==set(o) and len(w)==len(ids) else 'MISMATCH',len(bad),'kind errors')"
@@ -86,7 +88,7 @@ each item from its own text alone.
 
 ### Your worklist
 
-`{{WORKLIST_PATH}}`. It is a JSON array. Each row has `id`, `date`, `title` and `text_store_path`. The text is
+`{{WORKLIST_PATH}}`. Open it with the Read tool, at that exact path. It is a JSON array. Each row has `id`, `date`, `title` and `text_store_path`. The text is
 at `{{STORE_ROOT}}/<text_store_path>`. Read the whole text of each item: the ordinance, resolution or motion
 itself. Tag from what the text does, not from its title.
 
@@ -112,7 +114,7 @@ One object. Each key is a worklist `id`, copied exactly. Every worklist id appea
  "<id>": {"subject": "..", "topic_key": "none"}}
 ```
 
-Write the file early and in chunks if the list is long. Then check it:
+Write the file with the Write tool, at that exact path, early and in chunks if the list is long. Then check it:
 
 ```bash
 python3 -I -c "import json;w=json.load(open('{{WORKLIST_PATH}}'));o=json.load(open('{{OUT_PATH}}'));ids={r['id'] for r in w};bad=[k for k,v in o.items() if not v['subject'].startswith('TEXT NOT READ') and (v['topic_key']=='none')==('item_kind' in v)];print(len(w),'rows',len(o),'tags','match' if ids==set(o) and len(w)==len(ids) else 'MISMATCH',len(bad),'kind errors')"
