@@ -14,8 +14,8 @@
  * The trust file shape below is defined here for now; a later task moves it.
  */
 import { createHash } from 'node:crypto';
-import { existsSync, readFileSync, realpathSync, writeFileSync } from 'node:fs';
-import { join } from 'node:path';
+import { existsSync, readFileSync, realpathSync, statSync, writeFileSync } from 'node:fs';
+import { isAbsolute, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { gateForVote } from '../lib/gatePrescreen.js';
 import type { Vote } from '../lib/sourceStore.js';
@@ -73,19 +73,49 @@ export interface Census {
   patterns: Pattern[];
 }
 
-const sha256 = (path: string) => createHash('sha256').update(readFileSync(path)).digest('hex');
+/** A problem with an input file: reported as one ERROR line, exit 2. */
+export class InputError extends Error {}
 
-/** Re-hash every file trust.json names. Changed or missing files are stale. No trust.json: untrusted. */
-export function readTrust(cityDir: string): CityTrust {
+const sha256 = (bytes: Buffer) => createHash('sha256').update(bytes).digest('hex');
+
+/**
+ * Judge trust from the bytes the caller actually read: `read(rel)` returns a file's bytes or null.
+ * full.json must be hashed, and deep.json too when it exists. confirmations.json is never hashed.
+ * A hashes key that is absolute or climbs out of the folder is stale and is never read.
+ */
+function trustFrom(cityDir: string, read: (rel: string) => Buffer | null): CityTrust {
   const path = join(cityDir, 'trust.json');
   if (!existsSync(path)) return { trusted: false, stale: ['trust.json'] };
-  const t = JSON.parse(readFileSync(path, 'utf8')) as TrustFile;
+  let t: TrustFile;
+  try {
+    t = JSON.parse(readFileSync(path, 'utf8')) as TrustFile;
+  } catch (e) {
+    throw new InputError(`${path}: ${(e as Error).message.split('\n')[0]}`);
+  }
+  if (typeof t !== 'object' || t === null || typeof t.hashes !== 'object' || t.hashes === null) {
+    throw new InputError(`${path}: expected { trusted, hashes }`);
+  }
   const stale: string[] = [];
-  for (const [rel, hash] of Object.entries(t.hashes ?? {})) {
-    const p = join(cityDir, rel);
-    if (!existsSync(p) || sha256(p) !== hash) stale.push(rel);
+  const hashes = t.hashes;
+  for (const [rel, hash] of Object.entries(hashes)) {
+    if (isAbsolute(rel) || rel.split(/[\\/]/).includes('..')) { stale.push(`${rel} (outside the city folder)`); continue; }
+    const bytes = read(rel);
+    if (bytes === null || sha256(bytes) !== hash) stale.push(rel);
+  }
+  for (const rel of ['full.json', 'deep.json']) {
+    if (!(rel in hashes) && (rel === 'full.json' || read(rel) !== null)) stale.push(`${rel} (not hashed)`);
   }
   return { trusted: t.trusted === true, stale: stale.sort() };
+}
+
+const readOrNull = (dir: string) => (rel: string): Buffer | null => {
+  const p = join(dir, rel);
+  return existsSync(p) ? readFileSync(p) : null;
+};
+
+/** Re-hash every file trust.json names, and require full.json (and deep.json, if present) to be named. */
+export function readTrust(cityDir: string): CityTrust {
+  return trustFrom(cityDir, readOrNull(cityDir));
 }
 
 /** Full and deep passes may overlap: one copy per id, preferring the copy whose text was read. */
@@ -134,9 +164,13 @@ export function buildCensus(input: CensusInput): Census {
       const cv = confirmedVotes(it, c.conf);
       let gate = cv.confirmed ? '' : 'unconfirmed-roll-call';
       if (gate === '') gate = gateForVote(asVote(it, kind), { ownMotion, higherLawDuty: duty, multiSubject: false, cityCouncil: true }) ?? '';
-      let note = 'single-subject not yet judged';
-      if (it.item_kind === 'step') note = 'step — never a record';
-      else if (it.item_kind === 'statement') note = 'statement — sponsors only (LR5)';
+      const notes: string[] = [];
+      if (it.item_kind === 'step') notes.push('step — never a record');
+      else if (it.item_kind === 'statement') notes.push('statement — sponsors only (LR5)');
+      if (it.record_type !== 'ACTION_ITEM_NAMED') notes.push('no named roll call — not a record');
+      if (notes.length === 0) notes.push('single-subject not yet judged');
+      if (gate === 'consent' && kind === 'action-item' && !ownMotion) notes.push("not confirmed as the council's own item");
+      let note = notes.join('; ');
       if (cv.mismatch.length > 0) note += `; ${cv.mismatch.join('; ')}`;
       gates.push({
         instrument_id: it.id, vote_date: it.date, body: it.body, motion: it.title, kind,
@@ -170,8 +204,20 @@ function readJson(path: string): unknown {
   return JSON.parse(readFileSync(path, 'utf8'));
 }
 
-/** Returns the exit code: 0 ok, 1 every city refused, 2 bad usage. */
+/** Returns the exit code: 0 ok, 1 every city refused, 2 bad usage or bad input (one ERROR line, no stack). */
 export function runCensus(args: string[]): number {
+  try {
+    return run(args);
+  } catch (e) {
+    if (e instanceof InputError) {
+      console.error(`ERROR: ${e.message}`);
+      return 2;
+    }
+    throw e;
+  }
+}
+
+function run(args: string[]): number {
   const argv = [...args];
   const take = (flag: string): string | undefined => {
     const i = argv.indexOf(flag);
@@ -188,21 +234,39 @@ export function runCensus(args: string[]): number {
     console.error('usage: census.ts --topic <key> --city <abs dir>... --duties <abs json> --out <abs dir>');
     return 2;
   }
-  const duties = readJson(dutiesPath) as Record<string, boolean>;
+  if (!existsSync(out) || !statSync(out).isDirectory()) throw new InputError(`${out}: output directory does not exist`);
+  let duties: Record<string, boolean>;
+  try {
+    const d = readJson(dutiesPath);
+    if (typeof d !== 'object' || d === null || Array.isArray(d)) throw new Error('expected an object of item id -> true/false');
+    duties = d as Record<string, boolean>;
+  } catch (e) {
+    throw new InputError(`${dutiesPath}: ${(e as Error).message.split('\n')[0]}`);
+  }
 
   const cities: CensusInput['cities'] = [];
   const refused: Census['refused'] = [];
   for (const dir of dirs) {
+    // Each city file is read once; the bytes parsed are the bytes hashed.
+    const cache = new Map<string, Buffer | null>();
+    const read = (rel: string) => {
+      if (!cache.has(rel)) cache.set(rel, readOrNull(dir)(rel));
+      return cache.get(rel)!;
+    };
+    let full: InventoryFile, deep: InventoryFile | null, conf: Confirmations | null;
     try {
-      const full = InventoryFileSchema.parse(readJson(join(dir, 'full.json')));
-      const deepPath = join(dir, 'deep.json');
-      const deep = existsSync(deepPath) ? InventoryFileSchema.parse(readJson(deepPath)) : null;
-      const confPath = join(dir, 'confirmations.json');
-      const conf = existsSync(confPath) ? ConfirmationsSchema.parse(readJson(confPath)) : null;
-      cities.push({ dir, full, deep, conf, trust: readTrust(dir) });
+      const fullBytes = read('full.json');
+      if (fullBytes === null) throw new Error('full.json is missing');
+      full = InventoryFileSchema.parse(JSON.parse(fullBytes.toString('utf8')));
+      const deepBytes = read('deep.json');
+      deep = deepBytes ? InventoryFileSchema.parse(JSON.parse(deepBytes.toString('utf8'))) : null;
+      const confBytes = read('confirmations.json');
+      conf = confBytes ? ConfirmationsSchema.parse(JSON.parse(confBytes.toString('utf8'))) : null;
     } catch (e) {
       refused.push({ city: dir, reason: `files could not be read: ${(e as Error).message.split('\n')[0]}` });
+      continue;
     }
+    cities.push({ dir, full, deep, conf, trust: trustFrom(dir, read) });
   }
   const r = buildCensus({ topic, cities, duties });
   refused.push(...r.refused);

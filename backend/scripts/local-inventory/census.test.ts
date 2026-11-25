@@ -1,4 +1,4 @@
-import { describe, it, expect } from 'vitest';
+import { describe, it, expect, vi } from 'vitest';
 import { mkdtempSync, writeFileSync, mkdirSync, readFileSync, existsSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { tmpdir } from 'node:os';
@@ -37,9 +37,12 @@ const entry = (full: InventoryFile, extra: Partial<{ conf: Confirmations | null;
 });
 const T = 'residential-zoning';
 
+/** Five confirmed project items, all voted by the same two members: a pattern if the city is read. */
+const fiveProjects = (prefix: string) => Array.from({ length: 5 }, (_, i) => rec(`${prefix}${i}`, { item_kind: 'project' }));
+
 describe('buildCensus refusals', () => {
   it('refuses an untrusted city, with the reason, and adds no rows', () => {
-    const r = buildCensus({ topic: T, cities: [entry(city([rec('a')]), { trust: { trusted: false, stale: [] } })], duties: {} });
+    const r = buildCensus({ topic: T, cities: [entry(city(fiveProjects('u')), { trust: { trusted: false, stale: [] } })], duties: {} });
     expect(r.refused).toHaveLength(1);
     expect(r.refused[0].city).toBe('Testville');
     expect(r.refused[0].reason).toMatch(/not trusted/);
@@ -48,18 +51,20 @@ describe('buildCensus refusals', () => {
     expect(r.patterns).toEqual([]);
   });
   it('refuses a stale city and names the stale files', () => {
-    const r = buildCensus({ topic: T, cities: [entry(city([rec('a')]), { trust: { trusted: true, stale: ['full.json'] } })], duties: {} });
+    const r = buildCensus({ topic: T, cities: [entry(city(fiveProjects('s')), { trust: { trusted: true, stale: ['full.json'] } })], duties: {} });
     expect(r.refused[0].reason).toMatch(/stale.*full\.json/);
     expect(r.gates).toEqual([]);
+    expect(r.patterns).toEqual([]);
   });
   it('a trusted city beside a refused one still contributes', () => {
     const r = buildCensus({
       topic: T,
-      cities: [entry(city([rec('a')])), entry(city([rec('b')], 'Otherburg', 'place:1800002'), { trust: { trusted: false, stale: [] } })],
+      cities: [entry(city(fiveProjects('t'))), entry(city(fiveProjects('u'), 'Otherburg', 'place:1800002'), { trust: { trusted: false, stale: [] } })],
       duties: {},
     });
     expect(r.refused.map((x) => x.city)).toEqual(['Otherburg']);
-    expect(r.gates.map((g) => g.instrument_id)).toEqual(['a']);
+    expect(r.gates.map((g) => g.instrument_id)).toEqual(['t0', 't1', 't2', 't3', 't4']);
+    expect(r.patterns.map((p) => p.city)).toEqual(['Testville', 'Testville']);
   });
 });
 
@@ -82,6 +87,33 @@ describe('buildCensus gates and records', () => {
     const it = rec('d', { members: [{ name: 'Ann Alpha', vote: 'yes', derived: true }, { name: 'Bob Beta', vote: 'no' }], tally: '1-1' });
     const r = buildCensus({ topic: T, cities: [entry(city([it]))], duties: {} });
     expect(r.gates[0].gate).toBe('unconfirmed-roll-call');
+    expect(r.records).toEqual([]);
+  });
+  it('a confirmation that differs gates the item, adds no record, and puts the mismatch in the note', () => {
+    const it = rec('m', { members: [{ name: 'Ann Alpha', vote: 'yes', derived: true }, { name: 'Bob Beta', vote: 'no' }], tally: '1-1' });
+    const conf: Confirmations = {
+      confirmations: [{ item_id: 'm', minutes_url: 'u', store_path: 's', date: '2026-06-10', members: [{ name: 'Ann Alpha', vote: 'no' }, { name: 'Bob Beta', vote: 'no' }] }],
+    };
+    const r = buildCensus({ topic: T, cities: [entry(city([it]), { conf })], duties: {} });
+    expect(r.gates[0].gate).toBe('unconfirmed-roll-call');
+    expect(r.gates[0].note).toMatch(/Ann Alpha|ann alpha/i);
+    expect(r.gates[0].note).toMatch(/yes in the inventory but no in the confirmed minutes/);
+    expect(r.records).toEqual([]);
+  });
+  it('abstain, recused and absent members yield no record', () => {
+    const it = rec('v', { members: [
+      { name: 'Ann Alpha', vote: 'yes' }, { name: 'Bob Beta', vote: 'no' }, { name: 'Cy Gamma', vote: 'absent' },
+      { name: 'Di Delta', vote: 'abstain' }, { name: 'Ed Epsilon', vote: 'recused' },
+    ] });
+    const r = buildCensus({ topic: T, cities: [entry(city([it]))], duties: {} });
+    expect(r.records.map((x) => x.member)).toEqual(['Ann Alpha', 'Bob Beta']);
+    expect(r.gates[0]).toMatchObject({ yes: 1, no: 1, absent: 1, body_size: 5 });
+  });
+  it("an item gated only because it is not the council's own says so; a non-named record says it is no record", () => {
+    const r = buildCensus({ topic: T, cities: [entry(city([rec('x', { own_item: undefined }), rec('y', { record_type: 'ACTION_ITEM_TALLY' })]))], duties: {} });
+    expect(r.gates[0].note).toContain("not confirmed as the council's own item");
+    const y = r.gates.find((g) => g.instrument_id === 'y')!;
+    expect(y.note).toContain('no named roll call — not a record');
     expect(r.records).toEqual([]);
   });
   it('the same item, once the minutes confirm it, is a record', () => {
@@ -181,8 +213,43 @@ describe('readTrust', () => {
   });
   it('reads a trusted:false file as untrusted', () => {
     const d = dir();
-    writeFileSync(join(d, 'trust.json'), JSON.stringify({ trusted: false, hashes: {} }));
+    writeFileSync(join(d, 'full.json'), 'one');
+    writeFileSync(join(d, 'trust.json'), JSON.stringify({ trusted: false, hashes: { 'full.json': sha('one') } }));
     expect(readTrust(d)).toEqual({ trusted: false, stale: [] });
+  });
+  it('trusted with empty hashes is stale: full.json is not hashed', () => {
+    const d = dir();
+    writeFileSync(join(d, 'full.json'), 'one');
+    writeFileSync(join(d, 'trust.json'), JSON.stringify({ trusted: true, hashes: {} }));
+    expect(readTrust(d).stale).toEqual(['full.json (not hashed)']);
+  });
+  it('an existing deep.json that is not hashed is stale; an absent one is not required', () => {
+    const d = dir();
+    writeFileSync(join(d, 'full.json'), 'one');
+    writeFileSync(join(d, 'trust.json'), JSON.stringify({ trusted: true, hashes: { 'full.json': sha('one') } }));
+    expect(readTrust(d).stale).toEqual([]);
+    writeFileSync(join(d, 'deep.json'), 'deep');
+    expect(readTrust(d).stale).toEqual(['deep.json (not hashed)']);
+  });
+  it('confirmations.json is never hashed: adding or changing it keeps the city fresh', () => {
+    const d = dir();
+    writeFileSync(join(d, 'full.json'), 'one');
+    writeFileSync(join(d, 'trust.json'), JSON.stringify({ trusted: true, hashes: { 'full.json': sha('one') } }));
+    writeFileSync(join(d, 'confirmations.json'), '{"confirmations":[]}');
+    expect(readTrust(d)).toEqual({ trusted: true, stale: [] });
+    writeFileSync(join(d, 'confirmations.json'), '{"confirmations":[],"x":1}');
+    expect(readTrust(d)).toEqual({ trusted: true, stale: [] });
+  });
+  it('a hashes key that is absolute or climbs out of the folder is stale and never read', () => {
+    const d = dir();
+    writeFileSync(join(d, 'full.json'), 'one');
+    writeFileSync(join(d, 'trust.json'), JSON.stringify({ trusted: true, hashes: { 'full.json': sha('one'), '../x.json': 'a', '/etc/hosts': 'b' } }));
+    expect(readTrust(d).stale).toEqual(['../x.json (outside the city folder)', '/etc/hosts (outside the city folder)']);
+  });
+  it('a malformed trust.json is an input error', () => {
+    const d = dir();
+    writeFileSync(join(d, 'trust.json'), '{nope');
+    expect(() => readTrust(d)).toThrow(/trust\.json/);
   });
 });
 
@@ -210,6 +277,34 @@ describe('runCensus (CLI)', () => {
     expect(gates).toHaveLength(2);
     expect(readFileSync(join(out, 'records.tsv'), 'utf8').trim().split('\n')).toHaveLength(3);
     expect(existsSync(join(out, 'patterns.tsv'))).toBe(true);
+  });
+  it('a missing or malformed duties file, a missing out dir and a malformed trust.json each print one ERROR line and exit 2', () => {
+    const root = mkdtempSync(join(tmpdir(), 'census-cli-'));
+    const a = cityDir(root, 'a', true, [rec('a')]);
+    const out = join(root, 'out');
+    mkdirSync(out);
+    writeFileSync(join(root, 'duties.json'), '{}');
+    writeFileSync(join(root, 'bad.json'), '{nope');
+    const lines: string[] = [];
+    const spy = vi.spyOn(console, 'error').mockImplementation((m: unknown) => { lines.push(String(m)); });
+    try {
+      expect(runCensus(['--topic', T, '--city', a, '--duties', join(root, 'none.json'), '--out', out])).toBe(2);
+      expect(runCensus(['--topic', T, '--city', a, '--duties', join(root, 'bad.json'), '--out', out])).toBe(2);
+      expect(runCensus(['--topic', T, '--city', a, '--duties', join(root, 'duties.json'), '--out', join(root, 'nodir')])).toBe(2);
+      writeFileSync(join(a, 'trust.json'), '{nope');
+      expect(runCensus(['--topic', T, '--city', a, '--duties', join(root, 'duties.json'), '--out', out])).toBe(2);
+    } finally {
+      spy.mockRestore();
+    }
+    expect(lines).toHaveLength(4);
+    for (const l of lines) expect(l).toMatch(/^ERROR: .+/);
+  });
+  it('an unhashed city is refused through the CLI too', () => {
+    const root = mkdtempSync(join(tmpdir(), 'census-cli-'));
+    const a = cityDir(root, 'a', true, [rec('a')]);
+    writeFileSync(join(a, 'trust.json'), JSON.stringify({ trusted: true, hashes: {} }));
+    writeFileSync(join(root, 'duties.json'), '{}');
+    expect(runCensus(['--topic', T, '--city', a, '--duties', join(root, 'duties.json'), '--out', root])).toBe(1);
   });
   it('exits 1 when every city is refused, and 2 on bad usage', () => {
     const root = mkdtempSync(join(tmpdir(), 'census-cli-'));
