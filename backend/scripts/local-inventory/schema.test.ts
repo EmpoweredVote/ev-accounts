@@ -215,4 +215,36 @@ describe('strict validation (G1)', () => {
     delete f.file.items[0].deciding_quote;
     expect(validateInventory(f.file, ['residential-zoning'], { roster: f.roster }).ok).toBe(true);
   });
+  it('strict without a roster is an error, not a silent skip of rule 7', () => {
+    const { file } = strictFixture();
+    const r = validateInventory(file, ['residential-zoning'], { strict: true });
+    expect(r.ok).toBe(false);
+    expect(r.errors.filter((e) => /needs a roster/.test(e))).toHaveLength(1);
+  });
+  it('rule 8 also covers an item that is not ACTION_ITEM_NAMED', () =>
+    oneError((f) => {
+      f.file.items[1].record_type = 'ACTION_ITEM_TALLY';
+      f.file.items[1].members = [{ name: 'Ann Alpha', vote: 'yes', derived: true }];
+      f.file.items[1].tally = 'voice vote';
+    }, /derived/));
+  it('rule 4: a CONSENT item with no status reports one fault, not two', () => {
+    const f = strictFixture();
+    delete f.file.items[1].status;
+    const r = strict(f);
+    expect(r.errors.filter((e) => /Res 26-05/.test(e))).toHaveLength(1);
+    expect(r.errors.some((e) => /CONSENT/.test(e))).toBe(false);
+  });
+  it('rule 7 applies to a named lead too', () => {
+    const f = strictFixture();
+    f.file.items[1].record_type = 'ACTION_ITEM_NAMED';
+    f.file.items[1].members = [{ name: 'Nobody Here', vote: 'yes' }];
+    const r = strict(f);
+    expect(r.errors.filter((e) => /Res 26-05.*Nobody Here/.test(e))).toHaveLength(1);
+  });
+  it('a non-named record needs no own_item', () => {
+    const f = strictFixture();
+    f.file.items[0].record_type = 'ACTION_ITEM_TALLY';
+    delete f.file.items[0].own_item;
+    expect(strict(f).ok).toBe(true);
+  });
 });

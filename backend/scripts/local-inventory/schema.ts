@@ -142,7 +142,7 @@ function strictItemErrors(it: InventoryItem, roster: RosterFile | undefined): st
   }
   if (it.status === 'lead' && it.item_kind !== undefined) errors.push(`${it.id}: a lead must not carry an item_kind`);
   if (!onTopic && it.item_kind !== undefined) errors.push(`${it.id}: a "none" item must not carry an item_kind`);
-  if (it.record_type === 'CONSENT' && it.status !== 'lead') {
+  if (it.record_type === 'CONSENT' && it.status !== undefined && it.status !== 'lead') {
     errors.push(`${it.id}: a CONSENT item is a lead, never a record`);
   }
   if (it.item_kind === 'statement' && it.sponsors.length === 0 && !/sponsors not found:\s*\S/.test(it.notes)) {
@@ -164,13 +164,13 @@ function strictItemErrors(it: InventoryItem, roster: RosterFile | undefined): st
         }
       }
     }
-    if (it.members.some((m) => m.derived === true)) {
-      const plain = PLAIN_TALLY.exec(it.tally ?? '');
-      const yes = it.members.filter((m) => m.vote === 'yes').length;
-      const no = it.members.filter((m) => m.vote === 'no').length;
-      if (!plain || Number(plain[1]) !== yes || Number(plain[2]) !== no) {
-        errors.push(`${it.id}: derived votes need a plain tally that closes with the members listed (tally ${JSON.stringify(it.tally)}, ${yes} yes, ${no} no)`);
-      }
+  }
+  if (it.members.some((m) => m.derived === true)) {
+    const plain = PLAIN_TALLY.exec(it.tally ?? '');
+    const yes = it.members.filter((m) => m.vote === 'yes').length;
+    const no = it.members.filter((m) => m.vote === 'no').length;
+    if (!plain || Number(plain[1]) !== yes || Number(plain[2]) !== no) {
+      errors.push(`${it.id}: derived votes need a plain tally that closes with the members listed (tally ${JSON.stringify(it.tally)}, ${yes} yes, ${no} no)`);
     }
   }
   return errors;
@@ -189,6 +189,7 @@ export function validateInventory(file: unknown, topicKeys: string[], opts: Vali
   const errors: string[] = [];
   const allowed = new Set([...topicKeys, 'none']);
 
+  if (opts.strict && !opts.roster) errors.push('strict validation needs a roster — none was given');
   if (f.window.from > f.window.to) errors.push(`window: from ${f.window.from} is after to ${f.window.to}`);
   if (f.council_source === 'blocked' && f.items.length > 0) {
     errors.push(`council_source: "blocked" but ${f.items.length} item(s) present — set it to "read"`);

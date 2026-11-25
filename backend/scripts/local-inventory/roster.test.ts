@@ -42,6 +42,24 @@ describe('roster by date', () => {
     expect('error' in matchMember(one, 'Bob Smith', '2024-03-01')).toBe(true);
     expect('member' in matchMember(one, 'Smith', '2024-03-01')).toBe(true);
   });
+  it('matches a hyphenated bare surname by whole trailing tokens', () => {
+    expect('member' in matchMember(R, 'Pena-Ruiz', '2024-03-01')).toBe(true);
+    expect('error' in matchMember(R, 'Ruiz', '2024-03-01')).toBe(false); // trailing token "ruiz" is whole
+    expect('error' in matchMember(R, 'Pena', '2024-03-01')).toBe(true); // "pena" is not the trailing token
+  });
+  it('initial plus surname needs the initial to fit the first name', () => {
+    const one: RosterFile = { ...R, members: [R.members[1]] };
+    expect('error' in matchMember(one, 'J. Smith', '2024-03-01')).toBe(true);
+    expect('member' in matchMember(one, 'A. Smith', '2024-03-01')).toBe(true);
+    expect('member' in matchMember(R, 'J. Pena-Ruiz', '2024-03-01')).toBe(true);
+  });
+  it('an initial that fits two seated members is an error naming both', () => {
+    const r = matchMember(R, 'A. Smith', '2025-08-01');
+    expect('error' in r && r.error).toMatch(/Ann B\. Smith.*Al Smith Jr\./);
+  });
+  it('normName output is unchanged for initials', () => {
+    expect(normName('J. Smith')).toBe('smith');
+  });
   it('accepts a valid roster', () => {
     expect(validateRoster(R)).toEqual({ ok: true, errors: [] });
   });

@@ -46,6 +46,18 @@ export function normName(s: string): string {
     .join(' ');
 }
 
+/** The tokens normName works from, but with single-letter tokens kept (needed to read "J. Smith"). */
+function printedTokens(s: string): string[] {
+  return s
+    .normalize('NFD')
+    .replace(/\p{M}/gu, '')
+    .toLowerCase()
+    .replace(/['\u2018\u2019]/g, '')
+    .replace(/[^a-z0-9\s]/g, ' ')
+    .split(/\s+/)
+    .filter((t) => t.length > 0 && !SUFFIXES.has(t));
+}
+
 /** Members seated on `date` (YYYY-MM-DD); both bounds inclusive; roster order kept. */
 export function seatedOn(roster: RosterFile, date: string): RosterMember[] {
   return roster.members.filter((m) => m.from <= date && (m.to === null || date <= m.to));
@@ -66,12 +78,16 @@ export function matchMember(
     return { error: `"${printedName}" on ${date} fits ${exact.length} seated members: ${exact.map((m) => m.name).join(', ')}` };
   }
 
-  // The surname fallback is for a bare surname only; a full name that matched nobody must not match a relative.
-  if (want.includes(' ')) {
-    return { error: `"${printedName}" on ${date} matches no seated member (${seated.length} seated)` };
-  }
-  const surname = want;
-  const bySurname = seated.filter((m) => normName(m.name).split(' ').pop() === surname);
+  // Fallback: the printed name is a surname, or an initial and a surname, never a different first name.
+  // The surname must match as whole trailing tokens of the member's name; an initial must fit that
+  // member's first name.
+  const wantTokens = want.split(' ');
+  const initial = printedTokens(printedName)[0]?.length === 1 ? printedTokens(printedName)[0] : null;
+  const bySurname = seated.filter((m) => {
+    const t = normName(m.name).split(' ');
+    const tail = t.slice(t.length - wantTokens.length);
+    return t.length >= wantTokens.length && tail.join(' ') === want && (initial === null || t[0][0] === initial);
+  });
   if (bySurname.length === 1) return { member: bySurname[0] };
   if (bySurname.length > 1) {
     return {
