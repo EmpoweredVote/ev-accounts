@@ -31,9 +31,12 @@ Stages 0–5 for a local topic.
 
 ## Non-goals
 
-- Re-running the pilot harvest, inventorying more cities, opening a PR, any database write. (The three
-  pilot cities are put **through the gates** as the first use of the built tools; that is re-tagging and
-  checking their existing files, not a new harvest.)
+- Re-running the pilot harvest, inventorying more cities, opening a PR, any database write. The three
+  pilot cities are put **through the gates** as the first use of the built tools. Their existing items are
+  kept and re-checked. A **top-up collection** is allowed for what the gates need and the pilot lacks
+  (owner, 2026-11-24): amendment and veto-override votes, sponsors of statement resolutions, the meeting
+  calendar, official rosters by date, full texts, and minutes for the hand-read meetings. Nothing already
+  held is collected again.
 - Vetting a topic. Which topic goes first is still the owner's decision.
 - Voter-facing display, including whether a pattern is shown under a blank spoke.
 - Gating news coverage. Coverage rows stay **leads** in Stage L. A quote becomes evidence only at Stage 5,
@@ -296,7 +299,7 @@ npm script names (`local:validate`, `local:trust`, …) are the builder's call.
 ## Order of work
 
 1. Tools and documents above, on `feat/local-inventory`. No PR until the owner says so.
-2. Put the three pilot cities through G1–G8 using their existing harvest. Expect the first G8 run to fail
+2. Put the three pilot cities through G1–G8: their existing harvest plus the top-up collection. Expect the first G8 run to fail
    on item kind; that is the codebook improving.
 3. One topic end to end on the trusted cities (Stages 0–3 on a frozen local test set). The owner picks it.
 4. Only then the other 23 cities.
