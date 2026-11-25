@@ -1,0 +1,101 @@
+import { describe, expect, it } from 'vitest';
+import { renderMarkdown, rollup } from './rollup.js';
+import { fixture } from './fixture.js';
+
+const cell = (r: ReturnType<typeof rollup>, city: string, topic: string) =>
+  r.cells.find((c) => c.city === city && c.topic_key === topic);
+
+describe('rollup', () => {
+  it('counts a split named record', () => {
+    const c = cell(rollup([fixture()]), 'Testville', 'residential-zoning')!;
+    expect(c.named_split).toBe(1);
+    expect(c.named_unanimous).toBe(0);
+    expect(c.members_with_named_record).toBe(2);
+    expect(c.coverage_items).toBe(1);
+    expect(c.direct_quote_items).toBe(1);
+  });
+
+  it('counts an item present in full and deep once (same id)', () => {
+    const full = fixture();
+    const deep = fixture();
+    deep.pass = 'deep';
+    deep.coverage = [];
+    const c = cell(rollup([full, deep]), 'Testville', 'residential-zoning')!;
+    expect(c.named_split).toBe(1);
+  });
+
+  it('does not count text_read:false as a named record', () => {
+    const f = fixture();
+    f.items[0].text_read = false;
+    const c = cell(rollup([f]), 'Testville', 'residential-zoning')!;
+    expect(c.named_split + c.named_unanimous).toBe(0);
+    expect(c.text_not_read).toBe(1);
+    expect(c.members_with_named_record).toBe(0);
+  });
+
+  it('prints "blocked" for a city whose council_source is blocked', () => {
+    const f = fixture();
+    f.council_source = 'blocked';
+    f.items = [];
+    const md = renderMarkdown(rollup([f]));
+    expect(md).toContain('| blocked |');
+    expect(md).not.toMatch(/Testville \| residential-zoning \| 0 \| 0 \|/);
+  });
+
+  it('warns when every named vote in a city is unanimous', () => {
+    const f = fixture();
+    f.items[0].split = false;
+    const r = rollup([f]);
+    expect(r.city_notes[0].warnings).toContain('all named votes unanimous');
+    expect(cell(r, 'Testville', 'residential-zoning')!.named_unanimous).toBe(1);
+  });
+
+  it('warns when a city has zero items and council_source is read', () => {
+    const f = fixture();
+    f.items = [];
+    expect(rollup([f]).city_notes[0].warnings).toContain('council record read but zero items');
+  });
+
+  it('does not warn for a city with split votes', () => {
+    expect(rollup([fixture()]).city_notes[0].warnings).toEqual([]);
+  });
+
+  it('groups topic_key "none" items under none_subjects by subject', () => {
+    const f = fixture();
+    f.items[0].topic_key = 'none';
+    f.items.push({ ...f.items[0], id: 'second', item_no: 'Ord 26-02' });
+    const r = rollup([f]);
+    expect(r.none_subjects).toEqual([
+      { city: 'Testville', subject: 'allowing duplexes in single-family zones', items: 2 },
+    ]);
+  });
+
+  it('counts distinct members across items for members_with_named_record', () => {
+    const f = fixture();
+    f.items.push({
+      ...f.items[0],
+      id: 'second',
+      members: [
+        { name: 'Ann Alpha', vote: 'yes' },
+        { name: 'Cy Gamma', vote: 'yes' },
+      ],
+    });
+    expect(cell(rollup([f]), 'Testville', 'residential-zoning')!.members_with_named_record).toBe(3);
+  });
+
+  it('does not count absent or recused members as holding a named record', () => {
+    const f = fixture();
+    f.items[0].members[1].vote = 'absent';
+    expect(cell(rollup([f]), 'Testville', 'residential-zoning')!.members_with_named_record).toBe(1);
+  });
+
+  it('counts tally-only and consent items in their own columns', () => {
+    const f = fixture();
+    f.items.push({ ...f.items[0], id: 't', record_type: 'ACTION_ITEM_TALLY', members: [] });
+    f.items.push({ ...f.items[0], id: 'c', record_type: 'CONSENT', members: [] });
+    const c = cell(rollup([f]), 'Testville', 'residential-zoning')!;
+    expect(c.tally_only).toBe(1);
+    expect(c.consent).toBe(1);
+    expect(c.named_split).toBe(1);
+  });
+});
