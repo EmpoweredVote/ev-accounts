@@ -1,4 +1,4 @@
-# Local inventory tagging codebook — version 1.0
+# Local inventory tagging codebook — version 1.1
 
 🔴 **Forbidden to Stage 2 drafters.** The worked cases below name real instruments, votes and members. Put this
 file on every Stage 2 drafter's `--forbid` list, with the `local-inventory/` research folder.
@@ -44,6 +44,17 @@ No party names in any output.
    - when unsure, `"none"` and say which key is adjacent in the note.
 3. **note** — "" or one short sentence (the adjacent key, or why it is a weak fit).
 
+**A procedural vote takes its item's topic.** A motion to introduce, read by title, refer, send to second reading,
+postpone, continue or table an ordinance or resolution is tagged with the topic of that ordinance or resolution.
+Subject first: say what the motion was and what the item does, for example "motion to postpone: rezones 12 acres
+to planned unit development". This holds whether the motion passed or failed. If the item is on no topic, the
+procedural vote is `none`. Its `item_kind` is `step` (section 4).
+
+**An amendment whose text was not read takes its parent's topic, as a lead.** An amendment or condition whose own
+text was not read is tagged with the topic of the item it amends, with `text not read: <reason>` in `notes`. It is
+never tagged `none` for lack of its text. Once its own text is read, it is tagged from that text, which may make it
+`none` (a name correction, for example) or put it on another topic.
+
 ## 4. `item_kind`
 
 Judge from what the item's full text does, never from its title or its tally. Each kind has a consequence for
@@ -54,15 +65,24 @@ inventory.
 |---|---|---|
 | `policy` | Sets or changes a general rule, a programme or a funding commitment on the subject. | One vote is a record. |
 | `project` | Acts on one site, one deal or one applicant (one rezoning, one company's subsidy, one building's financing). | Counts only inside a pattern (LR3): one member's votes across `project` items on one topic, at least 5 votes cast. A pattern shows a side only. |
-| `step` | A procedural step (sets a hearing, a preliminary approval, a direction to draft). | Never counts. A study directive is not a chair. |
+| `step` | A procedural step (sets a hearing, a preliminary approval, a direction to draft), or a procedural vote on an item: a motion to introduce, read by title, refer, send to second reading, postpone, continue or table it, passed or failed. | Never counts. A study directive is not a chair. |
 | `statement` | Expresses a view or asks another body to act; this council holds no lever. | Own words for its sponsors and co-sponsors only (LR5). For a member who only voted, the Yes or No shows a side. |
 
 - An item that does two of these takes the kind of its operative part: the part that changes what the city does.
   Quote that part as the `deciding_quote`.
+- A procedural vote is `step` whatever kind the item it moves would be: a motion to postpone a `policy` ordinance
+  is `step`. Its topic comes from the item's text, and its kind is set once that text is read. The vote on the
+  item itself takes the item's own kind.
 - A `statement` record lists its sponsors and co-sponsors as printed. If none can be found, the note says
   `sponsors not found: <reason>`.
 
-## 5. Consent items and the budget
+## 5. Entries, consent items and the budget
+
+**Every motion with a tally is its own entry.** Every motion with a recorded roll call or a printed tally gets its
+own entry, procedural motions included, and is tagged by section 3. A voice vote with no tally and no named votes
+is not an entry: say it in the notes of the item it belongs to. A motion's entry takes the id of its item with a
+suffix naming the motion, for example `…:Ord 2026-34 (motion to introduce)` or `…:Ord 2026-34 (motion to
+continue)`. Its `title` says what the motion was and what the item is.
 
 **Consent items are leads (LR4).** An item adopted on a consent agenda or en bloc is tagged like any other item:
 subject, topic, note. Its `status` is always `lead`. It never becomes a record and never carries an `item_kind`,
@@ -181,6 +201,34 @@ case names the item by its inventory id.
   Being on consent, it is a lead in any case (LR4).
 - **Rule:** rule 2, "when unsure, `none` and say which key is adjacent"; LR4.
 
+### 6.9 A failed motion to introduce a rezoning
+
+- **Item:** Bloomington, `place:1805860:2026-02-18:Ord 2026-06`, the motion to introduce and read by title
+  Ordinance 2026-06, "to Amend the City of Bloomington Zoning Maps by Rezoning a 6.3 Acre Property from Residential
+  Urban Lot (R4) and Residential Multifamily (RM) within the Transform Redevelopment Overlay (TRO) to Planned Unit
+  Development (PUD) and to Approve a District Ordinance and Preliminary Plan". The motion failed 2-7.
+- **Tag:** subject "motion to introduce: rezones a 6.3-acre site to planned unit development"; topic
+  `residential-zoning`; `item_kind` `step`, once the ordinance text is read. Until then it is a lead with no kind.
+- **Reason:** a procedural vote takes the topic of the item it moves. The ordinance rezones residential land, so
+  the motion to introduce it is on `residential-zoning`. It is not `none`: `none` would say the item is on no
+  topic, and this one is. The kind `step` is what keeps the vote from counting, and it counts the same whether the
+  motion passed or failed.
+- **Rule:** section 3, "a procedural vote takes its item's topic"; section 4, `step`; LR2.
+
+### 6.10 An amendment whose text was not read
+
+- **Item:** Bloomington, `place:1805860:2026-09-16:Ord 2026-20 (amendment 3)`, "Amendment 03 to Ordinance
+  2026-20: motion to adopt the amendment". The parent ordinance, "Amendments to Title 20 of the Bloomington
+  Municipal Code to Improve Sustainability and Housing Affordability", changes the zoning code, including its
+  parking minimums. The amendment failed 4-4. Its own text was not fetched.
+- **Tag:** subject "amendment to the zoning code's sustainability and housing ordinance"; topic
+  `residential-zoning`, the parent's topic; note `text not read: <reason>`; status `lead`, no `item_kind`.
+- **Reason:** without its text, nothing shows the amendment leaves its parent's subject, so it takes the parent's
+  topic as a lead. A `none` here would claim the amendment is on no topic, which nobody has read. Once its text is
+  read, it is tagged from that text: `none` if it only corrects a name or a cross-reference, another topic if it
+  acts on one.
+- **Rule:** section 3, "an amendment whose text was not read takes its parent's topic, as a lead".
+
 <!-- END OF PART A — paste nothing below this line into any brief. -->
 
 # Part B — For the orchestrator (never pasted into a reader brief)
@@ -215,6 +263,7 @@ like 6.8 is never in G7's draw (G7 draws own-vote items), so only that whole-kin
 | Version | Date | Change | Effect on trusted cities |
 |---|---|---|---|
 | 1.0 | 2026-11-24 | First version. Rules 1–3 from the pilot's `TAGGING-RULES.md`; `item_kind` from full text only; LR2, LR4, LR6, LR9 as tagging rules; eight worked cases; split into Part A (pasted) and Part B (orchestrator). | None trusted yet. |
+| 1.1 | 2026-11-25 | Owner ruling (Chris Andrews), three rules for procedural votes: a procedural vote takes its item's topic, with kind `step` (section 3, section 4); every motion with a recorded roll call or a printed tally is its own entry (section 5); an amendment or condition whose text was not read takes its parent's topic as a lead, with `text not read: <reason>` (section 3). Worked cases 6.9 and 6.10. Bloomington's run 1 under 1.0 failed G5(b) and G7 on this gap. A minor version on the owner's instruction, although it adds rules: no city was trusted under 1.0. | None trusted yet. |
 
 - **Minor version** (1.0 → 1.1): a worked case is added. Trusted cities stay trusted.
 - **Major version** (1.x → 2.0): a rule is changed. Every trusted city is stale until the item types the change
@@ -239,4 +288,6 @@ place:1805860:2026-06-10:Res 2026-10
 place:3712000:2026-09-28:15-26624
 place:3712000:2025-11-24:15-25090
 place:3712000:2026-03-23:15-25879
+place:1805860:2026-02-18:Ord 2026-06
+place:1805860:2026-09-16:Ord 2026-20 (amendment 3)
 ```

@@ -56,6 +56,16 @@ business, second reading, or removed from consent and voted separately), on **an
   tally. Give it the id of the item it amends with a suffix, for example `…:Ord 2026-12 (amendment 1)` or
   `…:Ord 2026-12 (veto override)`, and say in `title` what the motion was. A feed that lists final passage only
   misses these: read the minutes for them.
+- 🔴 **Every motion with a recorded roll call or a printed tally is an item of its own, procedural motions
+  included**: a motion to introduce, read by title, refer, send to second reading, postpone, continue or table.
+  Give it the id of its item with a suffix naming the motion, for example `…:Ord 2026-34 (motion to introduce)` or
+  `…:Ord 2026-34 (motion to continue)`, and say in `title` what the motion was and what the item is. It takes the
+  topic of the item it moves, passed or failed, and its `item_kind` is `step` once the item's text is read (codebook
+  sections 3 and 4). A voice vote with no tally and no named votes is not an item: say it in the `notes` of the
+  item it belongs to.
+- 🔴 **An amendment or condition whose own text you did not read takes its parent item's topic, as a lead**, with
+  `text not read: <reason>` in `notes`. Never tag it `none` for lack of its text. Once you read its text, tag it
+  from that text.
 
 - `id`: `{{SCOPE}}:<date>:<item_no>`. `date` (YYYY-MM-DD), `body`, `item_no` and `title` exactly as printed. The
   `date` field must equal the date in the id.
@@ -203,5 +213,5 @@ Write it early and update it after each meeting, so partial work survives.
 Set `council_source` to `blocked` only when no council record could be read at all; `items` is then empty.
 
 Return a summary of 150 words or fewer: meetings covered of meetings held (from `calendar.json`), counts per
-record type, records and leads, how many named records were split, amendment and override votes found, portals
+record type, records and leads, how many named records were split, amendment, override and procedural votes found, portals
 and pages blocked, and where you stopped. No other commentary.

@@ -490,7 +490,8 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
 Rulings for city councils and mayors, used by Stage L ([LOCAL.md](LOCAL.md)) and by Stages 0–5 on a local topic.
 LR1–LR6 were each asked and answered singly; LR7–LR9 were proposed in one message and accepted with the design
 ("Yes, write it"). The design records all nine:
-`docs/superpowers/specs/2026-11-24-local-inventory-gates-design.md`, "Local rulings".
+`docs/superpowers/specs/2026-11-24-local-inventory-gates-design.md`, "Local rulings". LR10 came later
+(2026-11-25) and is recorded in the tagging codebook 1.1.
 
 ### LR1 — one vote rule for every city council
 - **Ruling:** one vote rule for every city council, whatever its size. The codebook's "Small bodies" test applies
@@ -565,6 +566,17 @@ LR1–LR6 were each asked and answered singly; LR7–LR9 were proposed in one me
 - **Date and source:** 2026-11-24, Chris Andrews, `docs/superpowers/specs/2026-11-24-local-inventory-gates-design.md`;
   proposed with LR7 and LR8 in one message and accepted with the design ("Yes, write it").
 - **Scope:** city councils and mayors, on topics where the city holds a lever.
+
+### LR10 — procedural votes, motion entries and unread amendments
+- **Ruling:** three tagging rules. (1) A procedural vote (a motion to introduce, read by title, refer, send to second
+  reading, postpone, continue or table) takes its item's topic, passed or failed, with `item_kind` `step`, so it
+  never counts (LR2); an item on no topic gives `none`. (2) Every motion with a recorded roll call or a printed tally
+  is its own inventory entry, procedural ones included; a voice vote with no tally and no named votes stays in the
+  notes of its item. (3) An amendment or condition whose own text was not read takes its parent's topic as a lead,
+  with `text not read: <reason>`, never `none`; once read, it is tagged from its own text.
+- **Date and source:** 2026-11-25, Chris Andrews, after Bloomington's run 1 failed G5(b) and G7 on this gap. Recorded
+  in the tagging codebook 1.1 (`docs/codebook/local-inventory-tagging.md`, sections 3–5, cases 6.9 and 6.10).
+- **Scope:** city councils and mayors; the Stage L inventory and its second readers.
 
 ## Topic-scoped readings
 
