@@ -59,7 +59,7 @@ and positions. A file that lacks a vote you know happened is not trusted.
 ## Records, leads and patterns
 
 - **`status`** is `lead` (something to chase) or `record` (read, quotable, the council's own act). Consent items
-  are always leads (LR4).
+  are always leads (LR4); a consent item shows in the consent column and also counts as a lead.
 - **`item_kind`** decides how a record counts (LR2): `policy` counts once; `project` counts only inside a
   pattern; `step` counts nowhere; `statement` is listed apart.
 - **A pattern** (LR3) is one member's Yes/No votes across `project` records on one topic. It needs at least 5

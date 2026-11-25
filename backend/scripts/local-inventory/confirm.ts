@@ -38,12 +38,23 @@ export type Confirmations = z.infer<typeof ConfirmationsSchema>;
  */
 export function confirmedVotes(item: InventoryItem, conf: Confirmations | null): { confirmed: boolean; mismatch: string[] } {
   if (!item.members.some((m) => m.derived === true)) return { confirmed: true, mismatch: [] };
-  const row = conf?.confirmations.find((c) => c.item_id === item.id);
-  if (!row) return { confirmed: false, mismatch: [] };
-  const read = (ms: { name: string; vote: string }[]) => new Map(ms.map((m) => [normName(m.name), m.vote]));
-  const mine = read(item.members);
-  const theirs = read(row.members);
+  const rows = conf?.confirmations.filter((c) => c.item_id === item.id) ?? [];
+  if (rows.length === 0) return { confirmed: false, mismatch: [] };
   const mismatch: string[] = [];
+  if (rows.length > 1) mismatch.push(`${rows.length} confirmation rows for ${item.id}`);
+  const row = rows[0];
+  // A repeated normalised name is reported, never collapsed: the later vote would hide the earlier.
+  const read = (ms: { name: string; vote: string }[], where: string) => {
+    const m = new Map<string, string>();
+    for (const x of ms) {
+      const n = normName(x.name);
+      if (m.has(n)) mismatch.push(`${item.id}: duplicate name "${n}" in ${where}`);
+      else m.set(n, x.vote);
+    }
+    return m;
+  };
+  const mine = read(item.members, 'the inventory');
+  const theirs = read(row.members, 'the confirmed minutes');
   for (const [n, v] of mine) {
     if (!theirs.has(n)) mismatch.push(`${item.id}: "${n}" is in the inventory (${v}) but not in the confirmed minutes`);
     else if (theirs.get(n) !== v) mismatch.push(`${item.id}: "${n}" is ${v} in the inventory but ${theirs.get(n)} in the confirmed minutes`);
@@ -55,10 +66,10 @@ export function confirmedVotes(item: InventoryItem, conf: Confirmations | null):
 }
 
 /**
- * LR1 and LR4 as far as the inventory can tell: a read record of the council's own, a named roll call,
+ * LR1 and LR4 as far as the inventory can tell: a record whose text was read, of the council's own, a named roll call,
  * on a topic, never a consent item (a consent item is a lead, and is not ACTION_ITEM_NAMED).
  * Whether the city holds a lever is judged at Stage 0, not here.
  */
 export function countsUnderLocalRule(it: InventoryItem): boolean {
-  return it.status === 'record' && it.record_type === 'ACTION_ITEM_NAMED' && it.own_item?.confirmed === true && it.topic_key !== 'none';
+  return it.status === 'record' && it.text_read === true && it.record_type === 'ACTION_ITEM_NAMED' && it.own_item?.confirmed === true && it.topic_key !== 'none';
 }

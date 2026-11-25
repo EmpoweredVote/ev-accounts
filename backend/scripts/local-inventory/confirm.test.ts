@@ -43,6 +43,27 @@ describe('confirmedVotes', () => {
     expect(r.mismatch.join(' ')).toMatch(/cy gamma/);
   });
 
+  it('a duplicate normalised name in the item or in the row is a mismatch, not a silent collapse', () => {
+    const it = derivedItem();
+    it.members.push({ name: 'ann  ALPHA', vote: 'no' });
+    const r = confirmedVotes(it, conf(it.id, [{ name: 'Ann Alpha', vote: 'yes' }, { name: 'Bob Beta', vote: 'no' }]));
+    expect(r.confirmed).toBe(false);
+    expect(r.mismatch.join(' ')).toMatch(/duplicate.*ann alpha/);
+    const it2 = derivedItem();
+    const r2 = confirmedVotes(it2, conf(it2.id, [{ name: 'Ann Alpha', vote: 'yes' }, { name: 'ann alpha', vote: 'yes' }, { name: 'Bob Beta', vote: 'no' }]));
+    expect(r2.confirmed).toBe(false);
+    expect(r2.mismatch.join(' ')).toMatch(/duplicate.*ann alpha/);
+  });
+
+  it('more than one row for the same item id is a mismatch', () => {
+    const it = derivedItem();
+    const one = conf(it.id, [{ name: 'Ann Alpha', vote: 'yes' }, { name: 'Bob Beta', vote: 'no' }]);
+    const two = { confirmations: [...one.confirmations, ...one.confirmations] };
+    const r = confirmedVotes(it, two);
+    expect(r.confirmed).toBe(false);
+    expect(r.mismatch).toContain(`2 confirmation rows for ${it.id}`);
+  });
+
   it('a row whose vote differs yields a mismatch', () => {
     const it = derivedItem();
     const r = confirmedVotes(it, conf(it.id, [{ name: 'Ann Alpha', vote: 'no' }, { name: 'Bob Beta', vote: 'no' }]));
@@ -54,6 +75,11 @@ describe('confirmedVotes', () => {
 describe('countsUnderLocalRule', () => {
   it('passes a confirmed, named, on-topic record', () => {
     expect(countsUnderLocalRule(item())).toBe(true);
+  });
+  it('refuses an item whose text was not read', () => {
+    const it = item();
+    it.text_read = false;
+    expect(countsUnderLocalRule(it)).toBe(false);
   });
   it.each([
     ['a lead', (i: InventoryItem) => { i.status = 'lead'; }],

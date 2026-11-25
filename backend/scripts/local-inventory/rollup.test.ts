@@ -155,6 +155,43 @@ describe('rollup', () => {
     expect(cell(rollup([f]), 'Testville', 'residential-zoning')!.leads).toBe(1);
   });
 
+  it('a pattern at exactly 5 qualifying votes disappears when one item has text_read false', () => {
+    const f = patternFile(['yes', 'yes', 'yes', 'yes', 'yes']);
+    expect(patterns([f], null).find((x) => x.member === 'Ann Alpha')?.cast).toBe(5);
+    f.items[2].text_read = false;
+    expect(patterns([f], null).find((x) => x.member === 'Ann Alpha')).toBeUndefined();
+  });
+
+  it('a policy record whose text was not read is not counted in records_policy', () => {
+    const f = recordFixture();
+    f.items[0].item_kind = 'policy';
+    f.items[0].text_read = false;
+    const c = cell(rollup([f]), 'Testville', 'residential-zoning')!;
+    expect(c.records_policy).toBe(0);
+    expect(c.text_not_read).toBe(1);
+  });
+
+  it('an untagged record counts as a named record but not in records_policy', () => {
+    const c = cell(rollup([recordFixture()]), 'Testville', 'residential-zoning')!;
+    expect(c.named_split).toBe(1);
+    expect(c.records_policy).toBe(0);
+  });
+
+  it('the same item in a full and a deep file counts once in a pattern', () => {
+    const full = patternFile(['yes', 'yes', 'yes', 'yes']);
+    const deep = patternFile(['yes', 'yes', 'yes', 'yes', 'yes']);
+    deep.pass = 'deep';
+    // ids p0..p3 are shared; only p4 is new: 5 distinct items, not 9.
+    const ann = patterns([full, deep], null).find((x) => x.member === 'Ann Alpha')!;
+    expect(ann.cast).toBe(5);
+  });
+
+  it('conf given while no item has a derived member: confirmed, not provisional', () => {
+    const f = patternFile(['yes', 'yes', 'yes', 'yes', 'yes']);
+    const ann = patterns([f], { confirmations: [] }).find((x) => x.member === 'Ann Alpha')!;
+    expect(ann).toMatchObject({ unconfirmed: 0, provisional: false });
+  });
+
   it('a member with 4 project votes has no pattern, with 5 has one', () => {
     expect(patterns([patternFile(['yes', 'yes', 'yes', 'yes'])], null)).toEqual([]);
     const p = patterns([patternFile(['yes', 'yes', 'yes', 'yes', 'no'])], null);
