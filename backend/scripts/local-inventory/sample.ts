@@ -201,11 +201,22 @@ export function drawHidden(full: InventoryFile, prereg: Prereg): string[] {
   return pick(pool, prereg.hidden_sample, `${prereg.seed}:hidden`);
 }
 
-export function pickHandReadMeetings(full: InventoryFile, prereg: Prereg): { seeded: string; most_no: string } {
+/**
+ * The two hand-read meetings (G5b), and whether the seeded one had to fall back.
+ *
+ * The seeded meeting is the first date, in the seeded shuffle of every date other than the most-No one, that holds an
+ * item with its own vote (ACTION_ITEM_NAMED or ACTION_ITEM_TALLY): a meeting with no vote cannot test whether votes are
+ * recorded correctly. Taking the first such date in the same shuffle keeps every earlier draw whose pick already held a
+ * vote. When no other date holds one, the pick is the first date of the shuffle, as before, and `fallback` is true.
+ * The one function behind the draw (sample.ts) and its re-derivation (trust.ts).
+ */
+export function handReadDraw(full: InventoryFile, prereg: Prereg): { pick: { seeded: string; most_no: string }; fallback: boolean } {
   const noByDate = new Map<string, number>();
+  const voteDates = new Set<string>();
   for (const it of full.items) {
     const no = it.members.filter((m) => m.vote === 'no').length;
     noByDate.set(it.date, (noByDate.get(it.date) ?? 0) + no);
+    if (it.record_type === 'ACTION_ITEM_NAMED' || it.record_type === 'ACTION_ITEM_TALLY') voteDates.add(it.date);
   }
   const dates = [...noByDate.keys()].sort();
   if (dates.length === 0) throw new Error('pickHandReadMeetings: the file holds no items');
@@ -213,8 +224,14 @@ export function pickHandReadMeetings(full: InventoryFile, prereg: Prereg): { see
   for (const d of dates) if ((noByDate.get(d) ?? 0) > (noByDate.get(most_no) ?? 0)) most_no = d;
   const others = dates.filter((d) => d !== most_no);
   if (others.length === 0) throw new Error('pickHandReadMeetings: need at least two meeting dates (found one)');
-  const seeded = shuffled(others, rng(`${prereg.seed}:hand_read`))[0];
-  return { seeded, most_no };
+  const order = shuffled(others, rng(`${prereg.seed}:hand_read`));
+  const withVote = order.find((d) => voteDates.has(d));
+  return { pick: { seeded: withVote ?? order[0], most_no }, fallback: withVote === undefined };
+}
+
+/** The pre-registered hand-read picks, as draw.json holds them. */
+export function pickHandReadMeetings(full: InventoryFile, prereg: Prereg): { seeded: string; most_no: string } {
+  return handReadDraw(full, prereg).pick;
 }
 
 /** Rows for pass 1: id, date, title, summary only. */
@@ -268,7 +285,8 @@ export function runDraw(opts: RunDrawOptions): number {
 
   const second_reader = drawSecondReader(full, deep, prereg);
   const hidden = drawHidden(full, prereg);
-  const hand_read = pickHandReadMeetings(full, prereg);
+  const hr = handReadDraw(full, prereg);
+  const hand_read = hr.pick;
   const draw: Draw = { prereg_sha256: actual, second_reader, hidden, hand_read };
 
   const all = new Map<string, InventoryItem>();
@@ -283,6 +301,11 @@ export function runDraw(opts: RunDrawOptions): number {
   console.log(
     `drew on_topic ${second_reader.on_topic.length}, none_own_vote ${second_reader.none_own_vote.length}, consent ${second_reader.consent.length}, hidden ${hidden.length}; ` +
       `pass 1 ${pass1.length} rows -> ${opts.out} (pass 2: read the hidden texts into hidden.json, then run worklist2)`,
+  );
+  console.log(
+    hr.fallback
+      ? `hand-read: most No ${hand_read.most_no}; seeded ${hand_read.seeded} — FALLBACK: no meeting other than the most-No one holds an item with its own vote, so the seeded meeting was drawn from every other date and may hold no vote to read`
+      : `hand-read: most No ${hand_read.most_no}; seeded ${hand_read.seeded} (drawn from the meetings that hold an item with its own vote)`,
   );
   return 0;
 }

@@ -105,7 +105,12 @@ business, second reading, or removed from consent and voted separately), on **an
   text. One file may back several records (a packet holding several ordinances) only when it holds each one's
   title and each record quotes its own sentence.
 - `own_item` (every on-topic `ACTION_ITEM_NAMED` **record**): `{"confirmed": true, "source": "<agenda URL>"}` once
-  the meeting's agenda shows the item as its own agenda item, not part of consent or an en bloc group.
+  the meeting's agenda shows the item as its own agenda item, not part of consent or an en bloc group. If you read
+  its text but cannot find the agenda, it cannot be a record: leave it a `lead` with
+  `own item not confirmed: <reason>` in `notes` (not `text not read:`, since you read the text).
+- An on-topic `OTHER` item (a first reading with no vote, an item not introduced) becomes a `record` once its text
+  is read, like any other: `deciding_quote`, `text_store_path`, `item_kind` (usually `step`). It needs no
+  `own_item` and no members.
 - `members[].derived`: `true` on a vote you worked out rather than read beside the name (for example, a Yes
   worked out as "everyone else on the roster" when the feed names only No and absent members). You may mark a
   vote derived **only when the printed tally closes** with the members listed. Never set it on a name the record

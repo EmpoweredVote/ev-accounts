@@ -514,3 +514,15 @@ npm script names (`local:validate`, `local:trust`, …) are the builder's call.
   reader is the check. The owner has been told.
 - **Accepted limit:** the page check compares dates, not meetings: two bodies meeting on one day read as one date,
   so a non-meeting listed under `not_meetings` hides a meeting on the same day.
+
+### Fix wave 6 (2026-11-25)
+
+*Author's amendments — owner to confirm.* Each line changes this spec or an amendment above.
+
+- **The seeded hand-read meeting holds a vote** (G5b): it is the first date, in the seeded shuffle of every date other
+  than the most-No one, that holds an `ACTION_ITEM_NAMED` or `ACTION_ITEM_TALLY` item; with none, the first date of the
+  shuffle, and the draw prints `FALLBACK`. A draw whose pick already held a vote does not move. The prereg literal is
+  unchanged; "nothing was read" stays as the backstop.
+- **G6 accepts a second reason:** an on-topic lead with `own item not confirmed: <reason>` (text read, agenda not
+  found) is resolved, stays a lead and feeds nothing. An on-topic `OTHER` item was already able to be a record (no
+  `own_item`, no members); LOCAL.md and the brief now say so.

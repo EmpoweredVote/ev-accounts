@@ -666,6 +666,41 @@ describe('fix wave: each defect the whole-branch review found is caught', () => 
     edit<InventoryFile>('full.json', (f) => { f.items[2].notes = 'text not read:  '; });
     expect(failed(run())).toEqual(['G6']);
   });
+  it('G6 (Gap 2b): an on-topic lead with "own item not confirmed: <reason>" is resolved', () => {
+    buildCity();
+    edit<InventoryFile>('full.json', (f) => { f.items[2].notes = 'own item not confirmed: the agenda for 2026-07-08 is not posted'; f.items[2].text_read = true; });
+    const rs = run();
+    expect(failed(rs)).toEqual([]);
+  });
+  it('G6 (Gap 2b): "own item not confirmed:" with no reason does not count', () => {
+    buildCity();
+    edit<InventoryFile>('full.json', (f) => { f.items[2].notes = 'own item not confirmed:  '; });
+    const rs = run();
+    expect(failed(rs)).toEqual(['G6']);
+    expect(rs[5].detail).toMatch(/own item not confirmed: <reason>/);
+  });
+  it('G1 and G6 (Gap 2a): an on-topic OTHER item can be a record with a saved text, a quote and item_kind step, and no own_item', () => {
+    buildCity();
+    const path = 'local-inventory/store/testville/2026-07-08-first-reading.txt';
+    put(`store-staging/${path}`, `ORDINANCE 26-09 (first reading)\nSection 1. The zoning code is amended to allow accessory dwelling units.\n${BODY_TEXT}`);
+    edit<InventoryFile>('full.json', (f) => {
+      const it = f.items[2];
+      Object.assign(it, {
+        id: 'place:1800001:2026-07-08:Ord 26-09', item_no: 'Ord 26-09', title: 'First reading of Ordinance 26-09', instrument: 'ordinance',
+        record_type: 'OTHER', members: [], tally: null, split: null, status: 'record', text_read: true, item_kind: 'step',
+        deciding_quote: 'The zoning code is amended to allow accessory dwelling units.', text_store_path: path, notes: 'first reading, no vote',
+      });
+      delete it.own_item;
+    });
+    const rs = run();
+    expect(rs.find((r) => r.gate === 'G1')!.pass).toBe(true);
+    expect(rs.find((r) => r.gate === 'G6')!.pass).toBe(true);
+    // Control: the strict rules do read this record (an on-topic record with no item_kind fails G1).
+    edit<InventoryFile>('full.json', (f) => { delete f.items[2].item_kind; });
+    const g1 = run().find((r) => r.gate === 'G1')!;
+    expect(g1.pass).toBe(false);
+    expect(g1.detail).toMatch(/Ord 26-09: an on-topic record needs an item_kind/);
+  });
   it('G7: a hidden store_path whose file does not exist fails', () => {
     buildCity();
     edit<{ results: { store_path: string }[] }>('hidden.json', (h) => { h.results[0].store_path = 'nope.txt'; });

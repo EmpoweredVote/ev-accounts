@@ -82,7 +82,7 @@ inventory table it is provisional until every vote in it is confirmed (not worke
 | `full.json`, `deep.json` (optional) | steps 4–7 | the inventory: the full pass, and earlier years limited to subjects the full pass found |
 | `calendar.json` | step 4 (the collector) | every meeting on the city's own calendar in the window, `in_file` or a `gap_reason` |
 | `known-votes.json` | step 8 | at least two votes held from a separate source, one split |
-| `draw/draw.json`, `draw/pass1-worklist.json` | step 8 (`draw`) | the seeded draws and the pass-1 worklist |
+| `draw/draw.json`, `draw/pass1-worklist.json` | step 8 (`draw`) | the seeded draws (the seeded hand-read meeting holds an own vote unless the draw printed `FALLBACK`) and the pass-1 worklist |
 | `hidden.json` | step 8 | G7: the full-text reading of each hidden-sample item |
 | `draw/pass2-worklist.json`, `draw/pass2-missing-text.json` | step 8 (`worklist2`, after `hidden.json`) | the pass-2 worklist; ids with no saved text (must be empty) |
 | `store-staging/` | steps 3–8 | every saved text; each one a verdict rests on is hashed in the trust file |
@@ -267,6 +267,10 @@ shape (`PreregSchema`; it accepts only these marks):
 }
 ```
 
+The `hand_read` sentence is a fixed literal and is not reworded, so earlier pre-registrations stay valid. Its
+"one seeded" means one meeting drawn by the seed from the meetings that hold an item with its own vote, other
+than the most-No meeting (step 8, G5(b)).
+
 Writing it by hand stays valid; then hash it yourself, before any draw:
 
 ```bash
@@ -324,11 +328,22 @@ not pass. One file may back several records only when it holds each one's title 
 `deciding_quote`; otherwise G1 names the ids sharing it. An item whose text could not be read stays a lead, with
 `text not read: <reason>` in its `notes` (a gap, never a zero). G6 fails a bare `text not read:` with no reason.
 
+An on-topic item with no vote of its own (`record_type` `OTHER`: a first reading with no vote, an item not
+introduced) is read like any other: once its text is saved and read it is a `record` with its `deciding_quote`,
+`text_store_path` and `item_kind` (usually `step`). It needs no `own_item` and no members. It feeds no vote count,
+census row or pattern, because it has no vote.
+
 ### 7. Confirm own-item (G5c)
 
 For every on-topic `ACTION_ITEM_NAMED` **record**, confirm from the agenda that it was its own agenda item: set
 `own_item: { "confirmed": true, "source": "<agenda URL>" }`. This is the same set G1's strict check requires (a
 lead needs none, since a lead feeds nothing).
+
+When the item's text was read but its agenda cannot be found, `own_item` cannot be confirmed, so the item cannot be
+a record. It stays a **lead**, with `own item not confirmed: <reason>` in its `notes` (for example, "own item not
+confirmed: the agenda for 2026-03-04 is not posted"). G6 accepts that reason; it fails a bare
+`own item not confirmed:` with no reason. Do not write `text not read:` for it: the text was read. Such a lead feeds
+nothing.
 
 ### 8. Run the gates
 
@@ -363,7 +378,11 @@ Then the reading work, by people and fresh subagents:
   It exits 1, naming the ids and writing no worklist, when any row has no saved text (listed in
   `draw/pass2-missing-text.json`, a file no reader is handed). Save the texts and run it again.
 - **G5(b).** Read the two meetings in `draw.json` `hand_read` (the seeded one and the one with the most No votes)
-  from the official minutes. Write `hand-read.json`: each meeting with its minutes URL, store path and every minuted
+  from the official minutes. The seeded meeting is drawn only from the meeting dates, other than the most-No one,
+  that hold at least one item with its own vote (`ACTION_ITEM_NAMED` or `ACTION_ITEM_TALLY`): a meeting with no
+  vote cannot show whether votes are recorded correctly. The draw prints the two dates. When no other date holds such
+  an item, it draws from every other date and prints `FALLBACK`; a seeded meeting with nothing to minute then fails
+  G5(b) ("no minuted items, so nothing was read"). Write `hand-read.json`: each meeting with its minutes URL, store path and every minuted
   action item, amendment vote, veto override and other motion with a recorded roll call or a printed tally
   (procedural ones included), each with the `item_id` it matches in the file and whether the
   vote matches.
@@ -459,8 +478,8 @@ A city is trusted only when all eight pass. The marks are copied from the design
 | **G2 Roster** | Every member in the window has a start and an end date (or "sitting"), with mid-term changes (resignation, appointment, death). Each date rests on an official source: the city's member page, the election certification, or the appointing resolution, saved in the store's `jurisdictions/`, opened by G2 and holding each member's surname. No `person_id` names two people; no alias fits another member seated at the same time. | every date sourced; 0 voters off-roster |
 | **G3 Known votes** | At least **two** votes held from a separate source (On the Record, minutes read by hand, a news report) are written to `<city>/known-votes.json` and compared with the file name for name **by the tool**, not by eye. At least **one is a split vote**: a unanimous vote cannot show that two names were swapped. A G5(b) hand-read meeting may supply them, since minutes are a separate source from the feed. | 2 of 2, 1 split |
 | **G4 Planted faults** | In a copy of the file, plant three faults **one at a time**, each built so only its own check can catch it: (1) change one tally and leave the members alone → the tally-against-members check; (2) add a name not on the roster and adjust the tally to stay consistent → the roster check; (3) swap two members' votes on the split known vote (tally unchanged, both on the roster) → the known-vote comparison. Each fault goes on an item the known file does not name when there is one. Each time: assert the fault is present in the copy, run the checks, see them fail, and record **which gate caught it** (TRUST.md prints it). On a deep file whose only roll call is a known vote, a fault planted there counts when any gate catches it; a deep file with no roll call is "not applicable". Then run the clean file and see it pass. | 3 of 3 caught, each by the check named |
-| **G5 Nothing missing** | (a) Every meeting on the city's own calendar in the window is in the file, or listed as a gap with its reason. (b) **Two meetings read by hand** from the official minutes: one drawn by the pre-registered seed, and the meeting with the most No votes (ties: the earliest). Every action item, amendment vote, veto override and other motion with a roll call or printed tally (procedural ones included) in those minutes is in the file with the same vote, each with a quote of the minutes; the minutes meet the real-text rule. (c) Every on-topic `ACTION_ITEM_NAMED` item is confirmed as its own agenda item from the agenda. | (a) all meetings accounted for, every file date on the calendar, no calendar date outside the window, every meeting row read as its date on its saved page, every date any saved calendar page prints in the window a meeting or a `not_meetings` row; (b) 0 misses, every own-vote item of the meeting listed; (c) all confirmed |
-| **G6 Full text** | Every on-topic item is a `record`, or stays a lead with the reason its text could not be read (a gap, never a zero). | every on-topic item resolved |
+| **G5 Nothing missing** | (a) Every meeting on the city's own calendar in the window is in the file, or listed as a gap with its reason. (b) **Two meetings read by hand** from the official minutes: one drawn by the pre-registered seed from the meetings that hold an item with its own vote, and the meeting with the most No votes (ties: the earliest). Every action item, amendment vote, veto override and other motion with a roll call or printed tally (procedural ones included) in those minutes is in the file with the same vote, each with a quote of the minutes; the minutes meet the real-text rule. (c) Every on-topic `ACTION_ITEM_NAMED` item is confirmed as its own agenda item from the agenda. | (a) all meetings accounted for, every file date on the calendar, no calendar date outside the window, every meeting row read as its date on its saved page, every date any saved calendar page prints in the window a meeting or a `not_meetings` row; (b) 0 misses, every own-vote item of the meeting listed; (c) all confirmed |
+| **G6 Full text** | Every on-topic item is a `record`, or stays a lead with one of two reasons in its `notes`: `text not read: <reason>` (its text could not be read; a gap, never a zero), or `own item not confirmed: <reason>` (its text was read, but its agenda could not be found, so an `ACTION_ITEM_NAMED` item cannot be confirmed as its own item). Either lead feeds nothing. | every on-topic item resolved |
 | **G7 Hidden content** | Draw **30** "no topic" items that had their own vote (seeded; all of them if fewer). Fetch and read the full text of each, saved under the store root (the real-text rule: more than its title). | at most **1** is on a topic |
 | **G8 Second reader** | See "G8 — the second reader" below. | 95% / 90% / 90% |
 

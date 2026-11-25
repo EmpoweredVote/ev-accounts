@@ -1,4 +1,4 @@
-import { describe, it, expect } from 'vitest';
+import { describe, it, expect, vi } from 'vitest';
 import { mkdtempSync, writeFileSync, readFileSync, existsSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { tmpdir } from 'node:os';
@@ -14,6 +14,7 @@ import {
   drawSecondReader,
   drawHidden,
   pickHandReadMeetings,
+  handReadDraw,
   pass1Worklist,
   pass2Worklist,
   recordedHash,
@@ -200,6 +201,76 @@ describe('pickHandReadMeetings', () => {
   it('with one date returns it as most_no and throws for the seeded pick', () => {
     const f = fixture();
     expect(() => pickHandReadMeetings(f, prereg())).toThrow(/need at least two meeting dates/);
+  });
+
+  /** One date with the No votes, one date holding an own-vote item, and eight dates holding only OTHER items. */
+  function mostlyNoVotes(): InventoryFile {
+    const f = fixture();
+    const other = (date: string, k: number) =>
+      item(k, { date, id: `place:1800001:${date}:O${k}`, record_type: 'OTHER', members: [], tally: null, split: null });
+    f.items = [
+      item(1, { date: '2026-01-05', id: 'place:1800001:2026-01-05:V1', members: [{ name: 'A', vote: 'no' }, { name: 'B', vote: 'yes' }] }),
+      item(2, { date: '2026-01-12', id: 'place:1800001:2026-01-12:V2', record_type: 'ACTION_ITEM_TALLY', members: [], tally: '5-0', split: false }),
+      ...Array.from({ length: 8 }, (_, i) => other(`2026-02-${String(i + 1).padStart(2, '0')}`, 10 + i)),
+    ];
+    return f;
+  }
+  it('draws the seeded meeting only from dates holding an item with its own vote (Gap 1)', () => {
+    const f = mostlyNoVotes();
+    for (let s = 0; s < 40; s++) {
+      const r = pickHandReadMeetings(f, prereg({ seed: `seed-${s}` }));
+      expect(r.most_no).toBe('2026-01-05');
+      expect(r.seeded).toBe('2026-01-12');
+    }
+  });
+  it('keeps the earlier pick whenever that pick already held an own vote, so a valid draw does not move', () => {
+    // Every date holds an own-vote item: the pick equals the earlier rule (first of the seeded shuffle of all other dates).
+    const earlier = (others: string[], seed: string) => {
+      const a = [...others];
+      const order = rng(`${seed}:hand_read`);
+      for (let i = a.length - 1; i > 0; i--) {
+        const j = Math.floor(order() * (i + 1));
+        [a[i], a[j]] = [a[j], a[i]];
+      }
+      return a[0];
+    };
+    for (let s = 0; s < 20; s++) {
+      const p = prereg({ seed: `seed-${s}` });
+      const d = handReadDraw(meetings(), p);
+      expect(d.fallback).toBe(false);
+      expect(d.pick.seeded).toBe(earlier(['2026-03-01', '2026-04-01', '2026-05-01'], p.seed));
+      expect(pickHandReadMeetings(meetings(), p)).toEqual(d.pick);
+    }
+  });
+  it('falls back to any other date, and says so, when no other date holds an own vote', () => {
+    const f = mostlyNoVotes();
+    f.items = f.items.filter((it) => !it.id.endsWith(':V2'));
+    const d = handReadDraw(f, prereg());
+    expect(d.fallback).toBe(true);
+    expect(d.pick.most_no).toBe('2026-01-05');
+    expect(d.pick.seeded.startsWith('2026-02-')).toBe(true);
+    expect(pickHandReadMeetings(f, prereg())).toEqual(d.pick);
+    expect(pickHandReadMeetings(f, prereg())).toEqual(d.pick);
+  });
+  it('the draw output says whether the seeded meeting fell back', () => {
+    const run = (f: InventoryFile): string => {
+      const dir = mkdtempSync(join(tmpdir(), 'sample-hr-'));
+      const text = JSON.stringify(prereg(), null, 2) + '\n';
+      writeFileSync(join(dir, 'prereg.json'), text);
+      writeFileSync(join(dir, 'prereg.sha256'), preregHash(text) + '\n');
+      writeFileSync(join(dir, 'full.json'), JSON.stringify(f));
+      const log = vi.spyOn(console, 'log').mockImplementation(() => {});
+      try {
+        expect(runDraw({ prereg: join(dir, 'prereg.json'), preregSha: join(dir, 'prereg.sha256'), full: join(dir, 'full.json'), out: join(dir, 'out') })).toBe(0);
+        return log.mock.calls.map((c) => String(c[0])).join('\n');
+      } finally {
+        log.mockRestore();
+      }
+    };
+    expect(run(mostlyNoVotes())).toMatch(/hand-read: most No 2026-01-05; seeded 2026-01-12 \(drawn from the meetings that hold an item with its own vote\)/);
+    const none = mostlyNoVotes();
+    none.items = none.items.filter((it) => !it.id.endsWith(':V2'));
+    expect(run(none)).toMatch(/FALLBACK: no meeting other than the most-No one holds an item with its own vote/);
   });
 });
 
