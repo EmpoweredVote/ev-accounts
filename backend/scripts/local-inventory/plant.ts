@@ -12,8 +12,12 @@
  *   off-roster  — a member who never sat is added, tally kept in step    (meant for the roster check)
  *   swap-known  — two members' votes on the split known vote are swapped (meant for the known comparison)
  *
- * A fault counts as caught only when the errors it produces are ALL of the intended class, and there is
- * at least one. Each fault's marker is the planted change itself (the new tally string, the planted name,
+ * Each fault is planted on an item the known file does not name when there is one, so only its own check can
+ * fire. When the only item with a plain-tally roll call is a known vote (a small deep file), it is planted there,
+ * and the known comparison fires too: such a fault counts as caught when ANY gate catches it. Otherwise a fault
+ * counts as caught only when the errors it produces are ALL of the intended class, and there is at least one.
+ * Each result names the gate(s) that caught it (`caught_by`), and TRUST.md prints them. A deep file with no roll
+ * call at all is not planted: "G4 not applicable on deep: no roll call", and the full file carries the gate. Each fault's marker is the planted change itself (the new tally string, the planted name,
  * the swapped member-and-vote), never the item id, and it must occur more often in the copy than in the
  * original. Planting is in memory only; no planted file is ever written. `runFaults(..., { skip })`
  * drops one class of error first: the matching fault must then go uncaught (the watched-failing control).
@@ -47,7 +51,17 @@ function plainNamed(file: InventoryFile): InventoryItem[] {
   return file.items.filter((it) => it.record_type === 'ACTION_ITEM_NAMED' && it.members.length > 0 && PLAIN_TALLY.test(it.tally ?? ''));
 }
 
-export function plant(file: InventoryFile, fault: Fault, ctx: PlantContext): { file: InventoryFile; marker: string } {
+/** Does the file hold a roll call (an item that lists members)? A deep file without one is not planted. */
+export function hasRollCall(file: InventoryFile): boolean {
+  return file.items.some((it) => it.members.length > 0);
+}
+
+export const NOT_APPLICABLE_DEEP = 'G4 not applicable on deep: no roll call';
+
+/** The gate behind each check class, as TRUST.md prints it. */
+const GATE_OF: Record<CheckClass | 'other', string> = { tally: 'G1 tally check', roster: 'G1 roster check', known: 'G3 known comparison', other: 'G1 (another rule)' };
+
+export function plant(file: InventoryFile, fault: Fault, ctx: PlantContext): { file: InventoryFile; marker: string; onKnown: boolean } {
   const copy = structuredClone(file);
   if (fault === 'swap-known') {
     const splits = ctx.known.votes.filter((v) => v.members.some((m) => m.vote === 'no') && v.members.some((m) => m.vote === 'yes'));
@@ -61,24 +75,22 @@ export function plant(file: InventoryFile, fault: Fault, ctx: PlantContext): { f
     if (!yes || !no) throw new Error('no split known vote in the file to swap');
     yes.vote = 'no';
     no.vote = 'yes';
-    return { file: copy, marker: JSON.stringify(yes) };
+    return { file: copy, marker: JSON.stringify(yes), onKnown: true };
   }
   const candidates = plainNamed(copy);
   if (candidates.length === 0) throw new Error('no item with a plain tally to tamper');
-  let target = candidates[0];
-  if (fault === 'off-roster') {
-    // Prefer an item the known file does not name, so the known comparison is not also tripped.
-    const knownIds = new Set(ctx.known.votes.map((v) => v.item_id));
-    target = candidates.find((c) => !knownIds.has(c.id)) ?? candidates[0];
-  }
+  // Prefer an item the known file does not name, so the known comparison is not also tripped.
+  const knownIds = new Set(ctx.known.votes.map((v) => v.item_id));
+  const target = candidates.find((c) => !knownIds.has(c.id)) ?? candidates[0];
+  const onKnown = knownIds.has(target.id);
   const m = PLAIN_TALLY.exec(target.tally ?? '')!;
   target.tally = `${Number(m[1]) + 1}-${m[2]}`;
   if (fault === 'off-roster') {
     const added = { name: PLANTED_NAME, vote: 'yes' as const };
     target.members.push(added);
-    return { file: copy, marker: JSON.stringify(added) };
+    return { file: copy, marker: JSON.stringify(added), onKnown };
   }
-  return { file: copy, marker: JSON.stringify({ tally: target.tally }).slice(1, -1) };
+  return { file: copy, marker: JSON.stringify({ tally: target.tally }).slice(1, -1), onKnown };
 }
 
 const occurrences = (hay: string, needle: string): number => (needle === '' ? 0 : hay.split(needle).length - 1);
@@ -109,6 +121,10 @@ export interface FaultResult {
   intended: CheckClass;
   /** How many errors the checks produced (after any skip). */
   errors: number;
+  /** Planted on a known vote (no other item had a roll call): caught when any gate catches it. */
+  on_known: boolean;
+  /** The gate(s) whose checks fired, e.g. "G1 roster check + G3 known comparison"; "none" when nothing fired. */
+  caught_by: string;
 }
 
 export function runFaults(
@@ -127,17 +143,21 @@ export function runFaults(
     ...compareKnownVotes([file, ...(ctx.companions ?? [])], ctx.known, ctx.roster, ctx.readStore).errors,
   ];
   const results = FAULTS.map((fault): FaultResult => {
-    const { file: planted, marker } = plant(file, fault, ctx);
+    const { file: planted, marker, onKnown } = plant(file, fault, ctx);
     assertPlanted(file, planted, marker);
     const classes = check(planted);
     const intended = INTENDED[fault];
     const seen = [...new Set(classes)];
+    // On a known vote the known comparison fires as well as the check meant for the fault: any gate counts.
+    const anyGate = onKnown && fault !== 'swap-known';
     return {
       fault,
-      caught: classes.length > 0 && classes.every((c) => c === intended),
+      caught: classes.length > 0 && (anyGate || classes.every((c) => c === intended)),
       fired: seen.length ? seen.join('+') : 'none',
       intended,
       errors: classes.length,
+      on_known: onKnown,
+      caught_by: seen.length ? seen.map((c) => GATE_OF[c]).join(' + ') : 'none',
     };
   });
   return { results, clean: cleanClasses.length === 0 };
@@ -175,6 +195,10 @@ export function main(argv: string[], log: (s: string) => void = console.log): nu
     console.error(`cannot read input: ${(e as Error).message}`);
     return 2;
   }
+  if (file.pass === 'deep' && !hasRollCall(file)) {
+    log(NOT_APPLICABLE_DEEP);
+    return 0;
+  }
   let out: ReturnType<typeof runFaults>;
   try {
     out = runFaults(file, { roster, known, readStore: storeReader(paths[4]!), companions }, topics);
@@ -183,7 +207,7 @@ export function main(argv: string[], log: (s: string) => void = console.log): nu
     return 2;
   }
   for (const r of out.results) {
-    log(`${r.fault}: ${r.caught ? 'caught' : 'NOT caught'} — fired ${r.fired}, intended ${r.intended} (${r.errors} error(s) examined)`);
+    log(`${r.fault}: ${r.caught ? 'caught' : 'NOT caught'} by ${r.caught_by} — fired ${r.fired}, intended ${r.intended}${r.on_known ? ' (planted on a known vote: any gate counts)' : ''} (${r.errors} error(s) examined)`);
   }
   const n = out.results.filter((r) => r.caught).length;
   const pass = n === 3 && out.clean;

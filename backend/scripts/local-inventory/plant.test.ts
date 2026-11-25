@@ -3,7 +3,7 @@ import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { BODY_TEXT, strictFixture } from './fixture.js';
-import { assertPlanted, main, plant, runFaults, type Fault } from './plant.js';
+import { assertPlanted, hasRollCall, main, plant, runFaults, type Fault } from './plant.js';
 import type { KnownVotes } from './known.js';
 import type { InventoryFile } from './schema.js';
 
@@ -51,12 +51,14 @@ function setup() {
 }
 
 describe('plant', () => {
-  it('tally: adds 1 to Y on the first plain-tally named item, members untouched', () => {
+  it('tally: adds 1 to Y on the first plain-tally named item the known file does not name, members untouched', () => {
     const { file, ctx } = setup();
-    const { file: p, marker } = plant(file, 'tally', ctx);
-    expect(p.items[0].tally).toBe('2-1');
-    expect(p.items[0].members).toEqual(file.items[0].members);
-    expect(file.items[0].tally).toBe('1-1');
+    const { file: p, marker, onKnown } = plant(file, 'tally', ctx);
+    const planted = p.items.find((i) => i.id === OTHER_ID)!;
+    expect(planted.tally).toBe('3-0');
+    expect(planted.members).toEqual(file.items.find((i) => i.id === OTHER_ID)!.members);
+    expect(onKnown).toBe(false);
+    expect(p.items[0].tally).toBe('1-1');
     expect(() => assertPlanted(file, p, marker)).not.toThrow();
   });
 
@@ -114,7 +116,7 @@ describe('assertPlanted', () => {
   });
   it('each fault\'s marker is the planted change itself, never the item id', () => {
     const { file, ctx } = setup();
-    expect(plant(file, 'tally', ctx).marker).toBe('"tally":"2-1"');
+    expect(plant(file, 'tally', ctx).marker).toBe('"tally":"3-0"');
     expect(plant(file, 'off-roster', ctx).marker).toBe('{"name":"Zz Planted Fault","vote":"yes"}');
     expect(plant(file, 'swap-known', ctx).marker).toBe('{"name":"Ann Alpha","vote":"no"}');
     for (const f of ['tally', 'off-roster', 'swap-known'] as Fault[]) expect(plant(file, f, ctx).marker).not.toContain(file.items[0].id);
@@ -225,3 +227,66 @@ describe('main', () => {
     expect(main([], () => {})).toBe(2);
   });
 });
+
+/** Fix wave 3, Important 7: G4 on a small deep file. */
+describe('runFaults on a deep file whose only roll call is its split known vote', () => {
+  const onlyKnown = () => {
+    const { file, ctx } = setup();
+    const deep = structuredClone(file);
+    deep.pass = 'deep';
+    deep.items = deep.items.filter((i) => i.id === SPLIT_ID);
+    return { deep, file, ctx };
+  };
+  it('plants there, counts a fault on a known vote as caught by any gate, and names the gates that caught it', () => {
+    const { deep, file, ctx } = onlyKnown();
+    const r = runFaults(deep, { ...ctx, companions: [file] }, TOPICS);
+    expect(r.clean).toBe(true);
+    expect(r.results.map((x) => [x.fault, x.caught, x.on_known])).toEqual([
+      ['tally', true, true],
+      ['off-roster', true, true],
+      ['swap-known', true, true],
+    ]);
+    const off = r.results.find((x) => x.fault === 'off-roster')!;
+    expect(off.caught_by).toBe('G1 roster check + G3 known comparison');
+    expect(r.results.find((x) => x.fault === 'tally')!.caught_by).toBe('G1 tally check');
+  });
+  it('a fault on a known vote that no gate catches is still not caught', () => {
+    const { deep, file, ctx } = onlyKnown();
+    const r = runFaults(deep, { ...ctx, companions: [file] }, TOPICS, { skip: 'tally' });
+    expect(r.results.find((x) => x.fault === 'tally')!.caught).toBe(false);
+  });
+  it('a fault on an item the known file does not name still needs its own check alone', () => {
+    const { file, ctx } = setup();
+    const r = runFaults(file, ctx, TOPICS);
+    for (const x of r.results.filter((y) => y.fault !== 'swap-known')) {
+      expect(x.on_known).toBe(false);
+      expect(x.caught_by).toBe(x.fault === 'tally' ? 'G1 tally check' : 'G1 roster check');
+    }
+  });
+});
+
+describe('a deep file with no roll call', () => {
+  it('hasRollCall is false, and the CLI says G4 is not applicable on it and exits 0', () => {
+    const { file, ctx, store } = setup();
+    const deep = structuredClone(file);
+    deep.pass = 'deep';
+    deep.items = deep.items.map((i) => ({ ...i, members: [], record_type: 'ACTION_ITEM_TALLY' as const, tally: 'carried' }));
+    expect(hasRollCall(deep)).toBe(false);
+    expect(hasRollCall(file)).toBe(true);
+    const dir = mkdtempSync(join(tmpdir(), 'plant-'));
+    for (const [rel, text] of Object.entries(store)) {
+      mkdirSync(dirname(join(dir, 'store', rel)), { recursive: true });
+      writeFileSync(join(dir, 'store', rel), text);
+    }
+    const w = (n: string, v: unknown) => {
+      const p = join(dir, n);
+      writeFileSync(p, JSON.stringify(v));
+      return p;
+    };
+    const lines: string[] = [];
+    const code = main(['--file', w('d.json', deep), '--with', w('f.json', file), '--roster', w('r.json', ctx.roster), '--known', w('k.json', ctx.known), '--topics', w('t.json', TOPICS), '--store', join(dir, 'store')], (x) => lines.push(x));
+    expect(lines).toEqual(['G4 not applicable on deep: no roll call']);
+    expect(code).toBe(0);
+  });
+});
+

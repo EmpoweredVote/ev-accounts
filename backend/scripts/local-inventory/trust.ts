@@ -35,7 +35,7 @@ import { checkArgs } from './cliFlags.js';
 import { majorOf, parseCodebook, type Codebook } from './codebook.js';
 import { ConfirmationsSchema, confirmedVotes } from './confirm.js';
 import { compareKnownVotes, KnownVotesSchema } from './known.js';
-import { runFaults } from './plant.js';
+import { hasRollCall, NOT_APPLICABLE_DEEP, runFaults } from './plant.js';
 import { holdsWord, RosterFileSchema, surnameAsPrinted, validateRoster, type RosterFile } from './roster.js';
 import { drawHidden, drawSecondReader, PreregSchema, pickHandReadMeetings, preregHash, recordedHash } from './sample.js';
 import { compareCopies, InventoryFileSchema, realTextProblems, sharedTextErrors, validateInventory, type InventoryFile, type InventoryItem, type RealTextRule, type StoreReader } from './schema.js';
@@ -264,12 +264,14 @@ export function gather(cityDir: string, topicKeys: string[], date: string, codeb
       return { examined: r.examined, errors: r.errors, ok: `${r.examined} known votes match name for name (${r.split} split)` };
     }),
     gate('G4', '3 of 3 caught, each by the check named, in each file', date, () => {
-      // G1-G4 apply to both files: plant in full.json, and in deep.json when it exists.
+      // G1-G4 apply to both files: plant in full.json, and in deep.json when it exists and holds a roll call.
       const fs: [string, InventoryFile, InventoryFile[]][] = [['full.json', get(full), []]];
       const d = getOptional(deep);
+      const counts: Record<string, string> = {};
       if (d) {
         fs[0][2] = [d];
-        fs.push(['deep.json', d, [get(full)]]);
+        if (hasRollCall(d)) fs.push(['deep.json', d, [get(full)]]);
+        else counts['deep.json'] = NOT_APPLICABLE_DEEP;
       }
       const errors: string[] = [];
       let examined = 0;
@@ -283,10 +285,12 @@ export function gather(cityDir: string, topicKeys: string[], date: string, codeb
           continue;
         }
         examined += r.results.length;
+        // Which gate caught each fault, printed in TRUST.md.
+        for (const x of r.results) counts[`${rel} ${x.fault}`] = `${x.caught ? 'caught' : 'NOT caught'} by ${x.caught_by}${x.on_known ? ' (planted on a known vote: any gate counts)' : ''}`;
         errors.push(...r.results.filter((x) => !x.caught).map((x) => `${rel}: ${x.fault} fired ${x.fired}, intended ${x.intended}`));
         if (!r.clean) errors.push(`${rel}: the clean file does not pass the checks`);
       }
-      return { examined, errors, ok: `${examined} of ${examined} planted faults caught by the check named (${fs.map((x) => x[0]).join(', ')}); clean file passes` };
+      return { examined, counts, errors, ok: `${examined} of ${examined} planted faults caught (${fs.map((x) => x[0]).join(', ')}${counts['deep.json'] ? '; ' + NOT_APPLICABLE_DEEP : ''}); clean file passes` };
     }),
     gate('G5', '(a) all meetings accounted for; (b) 0 misses; (c) own items confirmed', date, () => {
       const f = get(full);

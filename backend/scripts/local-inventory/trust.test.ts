@@ -929,3 +929,29 @@ describe('fix wave 3: a saved text that confirms something must say it', () => {
     expect(checkTrust(dir, tp(), CODEBOOK).stale).toContain(rel);
   });
 });
+
+describe('fix wave 3: G4 on a small deep file', () => {
+  it('a deep file whose only roll call is its split known vote passes G4, and TRUST.md says which gate caught each fault', () => {
+    const { full } = buildCity();
+    const deep = structuredClone(full);
+    deep.pass = 'deep';
+    deep.items = [deep.items[0]];
+    put('deep.json', deep);
+    const rs = run();
+    expect(rs[3].pass, rs[3].detail).toBe(true);
+    expect(rs[3].counts?.['deep.json off-roster']).toBe('caught by G1 roster check + G3 known comparison (planted on a known vote: any gate counts)');
+    expect(rs[3].counts?.['full.json tally']).toBe('caught by G1 tally check');
+    writeTrust(dir, rs, { codebook_version: CODEBOOK.version, rulings: [], date: DATE, blindness: blind() });
+    expect(readFileSync(join(dir, 'TRUST.md'), 'utf8')).toMatch(/deep\.json off-roster caught by G1 roster check \+ G3 known comparison/);
+  });
+  it('a deep file with no roll call: G4 is not applicable on it, and the full file carries the gate', () => {
+    const { full } = buildCity();
+    const deep = structuredClone(full);
+    deep.pass = 'deep';
+    deep.items = [structuredClone(full.items[2])];
+    put('deep.json', deep);
+    const rs = run();
+    expect(rs[3].pass, rs[3].detail).toBe(true);
+    expect(rs[3].counts?.['deep.json']).toBe('G4 not applicable on deep: no roll call');
+  });
+});
