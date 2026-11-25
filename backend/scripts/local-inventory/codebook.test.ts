@@ -9,8 +9,8 @@ const REAL = join(dirname(fileURLToPath(import.meta.url)), '../../../docs/codebo
 describe('parseCodebook (the tagging codebook pins the pre-registration)', () => {
   it('reads the version and the worked-case ids from the real file', () => {
     const c = parseCodebook(readFileSync(REAL, 'utf8'));
-    expect(c.version).toBe('1.3');
-    expect(c.workedIds).toHaveLength(29);
+    expect(c.version).toBe('1.4');
+    expect(c.workedIds).toHaveLength(33);
     expect(c.workedIds).toContain('place:1805860:2026-07-22:Ord 2026-12 (veto override)');
     expect(c.workedIds).toContain('place:1805860:2026-09-16:Ord 2026-20 (amendment 3)');
     expect(c.workedIds.every((id) => /^place:\d{7}:\d{4}-\d{2}-\d{2}:\S/.test(id))).toBe(true);

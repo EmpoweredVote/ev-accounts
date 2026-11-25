@@ -1,4 +1,4 @@
-# Local inventory tagging codebook — version 1.3
+# Local inventory tagging codebook — version 1.4
 
 🔴 **Forbidden to Stage 2 drafters.** The worked cases below name real instruments, votes and members. Put this
 file on every Stage 2 drafter's `--forbid` list, with the `local-inventory/` research folder.
@@ -48,7 +48,10 @@ No party names in any output.
      about (for example, it adds a protected class);
    - tag by what the text changes, not by what its title calls it. A zoning-code ordinance titled "corrections" or
      "technical" that changes what housing may be built, where or at what size is `residential-zoning`; only a
-     text with no operative change (renumbering, typos, cross-references) is `none`;
+     text with no operative change (renumbering, typos, cross-references) is `none`. Its other edge: a change
+     that only alters how relief or an approval is granted (what staff may approve by minor modification, who
+     hears a variance, notice or filing steps) changes procedure, not what may be built: `none`, adjacent
+     `residential-zoning`;
    - a rule on who may receive a business permit or incentive that the city controls is `economic-development`;
    - creating, enlarging or removing a conservation district or a historic district over a residential area
      decides neighbourhood character: `residential-zoning`;
@@ -60,7 +63,10 @@ No party names in any output.
    - a zoning-code change whose stated purpose or operative mechanism is affordability (affordable-housing
      incentives, bonuses in exchange for affordable units, payment in lieu) is `housing`. `residential-zoning` is
      for what may be built where, and at what density or form, with no affordability mechanism. When both keys
-     fit one text, an affordability mechanism decides: `housing`;
+     fit one text, an affordability mechanism decides: `housing`. A mechanism is something that makes or keeps
+     units affordable: an incentive or bonus tied to affordable units, a subsidy, a payment in lieu, an
+     affordability requirement. A text that only permits a kind of building or use, even one that is usually
+     cheaper to live in, is `residential-zoning`;
    - a statement for or against a project because of its effect on the environment is `local-environment`;
    - when unsure, `"none"` and say which key is adjacent in the note.
 3. **note** — "" or one short sentence (the adjacent key, or why it is a weak fit).
@@ -395,6 +401,44 @@ case names the item by its inventory id.
 - **Rule:** section 3, rule 2, statements on a project's environmental effect; section 4, `statement` and `step`;
   LR5.
 
+### 6.22 "Corrections" that change only a relief procedure
+
+- **Item:** Bloomington, `place:1805860:2026-05-20:Ord 2026-10`, "Chapter 6: Administration & Procedures corrections
+  to the Unified Development Ordinance". Its first reading is `place:1805860:2026-05-06:Ord 2026-10`.
+- **Tag:** subject "changes zoning relief procedures, including minor modifications to lot width"; topic `none`;
+  note "adjacent residential-zoning". Its first reading takes the same tag.
+- **Reason:** the operative change lets minimum lot width be reduced by up to 10% by minor modification. That
+  changes how relief is granted, not what may be built.
+  Contrast case 6.15, whose "corrections" change a rule on what housing may be built.
+- **Rule:** section 3, rule 2, "tag by what the text changes", its relief-procedure edge.
+
+### 6.23 A condition that acts on another topic
+
+- **Item:** Bloomington, `place:1805860:2026-05-06:Ord 2026-06 (written commitment 1)`, "Written Commitment 01 to
+  Ordinance 2026-06 (energy efficiency housing standards)". It requires all-electric, energy-efficient homes in the
+  Hopewell South development, which Ordinance 2026-06 rezones.
+- **Tag:** subject "requires all-electric, energy-efficient homes in the Hopewell South development"; topic
+  `climate-change`; `item_kind` `project`.
+- **Reason:** a condition keeps its parent's topic only when its own text is about the parent's subject. This
+  one's text is about energy, not about what housing may be built where, so it takes `climate-change` rather than
+  the parent's `residential-zoning`. It acts on one site, so it is `project`. Contrast case 6.13, a phasing
+  condition that keeps the parent's topic.
+- **Rule:** section 3, "an amendment or condition takes its parent's topic", the exception for a text that acts on
+  another topic; section 4, `project`.
+
+### 6.24 Allowing a housing type
+
+- **Item:** Bloomington, `place:1805860:2024-11-20:Res 2024-25`, "To Initiate a Proposal to Amend Title 20 (Unified
+  Development Ordinance) of the Bloomington Municipal Code Re: Single-Room Occupancy Residential Buildings as a
+  Permitted Use".
+- **Tag:** subject "directs drafting of rules allowing single-room occupancy buildings"; topic
+  `residential-zoning`; `item_kind` `step`.
+- **Reason:** the proposal would define single-room-occupancy buildings and allow them as a permitted use. It has
+  no mechanism that makes or keeps units affordable, so it is `residential-zoning`, not `housing`, though such
+  buildings are usually cheaper to live in. The resolution directs a draft and changes no rule itself, so it is a
+  `step`.
+- **Rule:** section 3, rule 2, the affordability tie-break; section 4, `step` (a direction to draft).
+
 <!-- END OF PART A — paste nothing below this line into any brief. -->
 
 # Part B — For the orchestrator (never pasted into a reader brief)
@@ -432,6 +476,7 @@ like 6.8 is never in G7's draw (G7 draws own-vote items), so only that whole-kin
 | 1.1 | 2026-11-25 | Owner ruling (Chris Andrews), three rules for procedural votes: a procedural vote takes its item's topic, with kind `step` (section 3, section 4); every motion with a recorded roll call or a printed tally is its own entry (section 5); an amendment or condition whose text was not read takes its parent's topic as a lead, with `text not read: <reason>` (section 3). Worked cases 6.9 and 6.10. Bloomington's run 1 under 1.0 failed G5(b) and G7 on this gap. A minor version on the owner's instruction, although it adds rules: no city was trusted under 1.0. | None trusted yet. |
 | 1.2 | 2026-11-25 | Owner ruling (Chris Andrews), five topic-edge rules (section 3): annexation is `growth-and-development` (its fiscal plan a `step`); reorganising a body is `none`; an amendment or condition keeps its parent's topic unless its text is only clerical; a meeting motion that names one item takes that item's topic as a `step`; tag by what the text changes, not its title, and business-permit rules are `economic-development`. Worked cases 6.11–6.16. Section 5: an entry that already had an id keeps it. Bloomington's run 2 under 1.1 failed G7 (4 of 30) and G8 (92.5% / 69%). | None trusted yet. |
 | 1.3 | 2026-11-25 | Owner ruling (Chris Andrews), five topic-edge rules: an agency's whole annual budget is `none`, like the city's, while a separate vote on one funding choice counts (section 5, LR6); a conservation or historic district over a residential area is `residential-zoning`; a boundary clean-up of a development or tax-increment area is `none`, with no size test; a zoning-code change with an affordability mechanism is `housing`; a statement on a project's environmental effect is `local-environment` (section 3). Worked cases 6.17–6.21. Bloomington's run 3 under 1.2 passed every gate but G8 same-topic (23 of 27). | None trusted yet. |
+| 1.4 | 2026-11-25 | Owner ruling (Chris Andrews), three rules (section 3): a change that only alters a relief or approval procedure is `none`, adjacent `residential-zoning`; a condition whose own text acts on another topic takes that topic (worked case added to the existing rule); `housing` needs a mechanism that makes or keeps units affordable, so permitting a building type alone is `residential-zoning`. Worked cases 6.22–6.24. Bloomington's run 6 under 1.3 passed G1–G7 and failed G8 same-topic (25 of 28). | None trusted yet. |
 
 - **Minor version** (1.0 → 1.1): a worked case is added. Trusted cities stay trusted.
 - **Major version** (1.x → 2.0): a rule is changed. Every trusted city is stale until the item types the change
@@ -474,4 +519,8 @@ place:1805860:2026-09-16:Res 2026-18 (motion to introduce)
 place:1805860:2026-02-04:Ord 2026-01
 place:1805860:2024-03-27:Res 2024-04
 place:1805860:2024-03-27:Res 2024-04 (motion to introduce)
+place:1805860:2026-05-20:Ord 2026-10
+place:1805860:2026-05-06:Ord 2026-10
+place:1805860:2026-05-06:Ord 2026-06 (written commitment 1)
+place:1805860:2024-11-20:Res 2024-25
 ```

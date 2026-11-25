@@ -490,8 +490,8 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
 Rulings for city councils and mayors, used by Stage L ([LOCAL.md](LOCAL.md)) and by Stages 0–5 on a local topic.
 LR1–LR6 were each asked and answered singly; LR7–LR9 were proposed in one message and accepted with the design
 ("Yes, write it"). The design records all nine:
-`docs/superpowers/specs/2026-11-24-local-inventory-gates-design.md`, "Local rulings". LR10–LR12 came later
-(2026-11-25) and are recorded in the tagging codebook 1.1, 1.2 and 1.3.
+`docs/superpowers/specs/2026-11-24-local-inventory-gates-design.md`, "Local rulings". LR10–LR13 came later
+(2026-11-25) and are recorded in the tagging codebook 1.1 to 1.4.
 
 ### LR1 — one vote rule for every city council
 - **Ruling:** one vote rule for every city council, whatever its size. The codebook's "Small bodies" test applies
@@ -608,6 +608,19 @@ LR1–LR6 were each asked and answered singly; LR7–LR9 were proposed in one me
 - **Date and source:** 2026-11-25, Chris Andrews, after Bloomington's run 3 under codebook 1.2 failed G8 same-topic
   (23 of 27). Recorded in the tagging codebook 1.3 (`docs/codebook/local-inventory-tagging.md`, sections 3 and 5,
   cases 6.17–6.21).
+- **Scope:** city councils and mayors; the Stage L inventory and its second readers.
+
+### LR13 — relief procedures, conditions on another topic, and the affordability tie-break
+- **Ruling:** three tagging rules. (1) A zoning-code change that only alters how relief or an approval is granted
+  (what staff may approve by minor modification, who hears a variance, notice or filing steps) is `none`, adjacent
+  `residential-zoning`: it changes procedure, not what may be built. (2) A condition whose own text acts on another
+  topic takes that topic, not the parent's (the existing rule, now with a worked case). (3) `housing` needs a
+  mechanism that makes or keeps units affordable (an incentive or bonus tied to affordable units, a subsidy, a
+  payment in lieu, an affordability requirement); a text that only permits a kind of building or use is
+  `residential-zoning`.
+- **Date and source:** 2026-11-25, Chris Andrews, after Bloomington's run 6 under codebook 1.3 failed G8 same-topic
+  (25 of 28). Recorded in the tagging codebook 1.4 (`docs/codebook/local-inventory-tagging.md`, section 3, cases
+  6.22–6.24).
 - **Scope:** city councils and mayors; the Stage L inventory and its second readers.
 
 ## Topic-scoped readings
