@@ -490,8 +490,8 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
 Rulings for city councils and mayors, used by Stage L ([LOCAL.md](LOCAL.md)) and by Stages 0–5 on a local topic.
 LR1–LR6 were each asked and answered singly; LR7–LR9 were proposed in one message and accepted with the design
 ("Yes, write it"). The design records all nine:
-`docs/superpowers/specs/2026-11-24-local-inventory-gates-design.md`, "Local rulings". LR10 came later
-(2026-11-25) and is recorded in the tagging codebook 1.1.
+`docs/superpowers/specs/2026-11-24-local-inventory-gates-design.md`, "Local rulings". LR10 and LR11 came later
+(2026-11-25) and are recorded in the tagging codebook 1.1 and 1.2.
 
 ### LR1 — one vote rule for every city council
 - **Ruling:** one vote rule for every city council, whatever its size. The codebook's "Small bodies" test applies
@@ -576,6 +576,20 @@ LR1–LR6 were each asked and answered singly; LR7–LR9 were proposed in one me
   with `text not read: <reason>`, never `none`; once read, it is tagged from its own text.
 - **Date and source:** 2026-11-25, Chris Andrews, after Bloomington's run 1 failed G5(b) and G7 on this gap. Recorded
   in the tagging codebook 1.1 (`docs/codebook/local-inventory-tagging.md`, sections 3–5, cases 6.9 and 6.10).
+- **Scope:** city councils and mayors; the Stage L inventory and its second readers.
+
+### LR11 — five topic-edge rulings
+- **Ruling:** five tagging rules. (1) An annexation ordinance, or an annexation's fiscal-plan resolution, is on
+  `growth-and-development`; the fiscal plan is a `step`. (2) Creating, merging, restructuring or renaming a board or
+  commission is `none`, unless the instrument itself changes a rule the topic asks about. (3) An amendment or
+  condition to an on-topic item keeps the parent's topic, read or unread, unless its own text only corrects a name,
+  a title or a number; a condition on one rezoning is part of that decision. (4) A meeting motion that names one item
+  (suspend the rules, allow a presentation, limit or extend debate, call the question, discuss, move it on the
+  agenda) takes that item's topic as a `step`; a motion about the meeting as a whole is `none`. (5) Tag by what the
+  text changes, not its title ("corrections" that change a housing rule are `residential-zoning`), and rules on who
+  may receive a city-controlled business permit or incentive are `economic-development`.
+- **Date and source:** 2026-11-25, Chris Andrews, after Bloomington's run 2 under codebook 1.1 failed G7 and G8.
+  Recorded in the tagging codebook 1.2 (`docs/codebook/local-inventory-tagging.md`, section 3, cases 6.11–6.16).
 - **Scope:** city councils and mayors; the Stage L inventory and its second readers.
 
 ## Topic-scoped readings

@@ -1,4 +1,4 @@
-# Local inventory tagging codebook — version 1.1
+# Local inventory tagging codebook — version 1.2
 
 🔴 **Forbidden to Stage 2 drafters.** The worked cases below name real instruments, votes and members. Put this
 file on every Stage 2 drafter's `--forbid` list, with the `local-inventory/` research folder.
@@ -41,6 +41,15 @@ No party names in any output.
      pedestrian, road expansion as a policy choice);
    - a rule about how a street may be USED (closing it to cars, parking rules) is `none`;
    - a grant acceptance is `none` unless the instrument's own text sets up a programme or a rule on a topic;
+   - an ordinance annexing territory to the city, or a resolution adopting or updating an annexation's fiscal
+     plan, is `growth-and-development`: annexing land is a direct answer to how the city manages growth;
+   - creating, merging, restructuring or renaming a board or commission changes how a body is run: `none`, with
+     the adjacent key in the note. It is on a topic only when the instrument itself changes a rule the topic asks
+     about (for example, it adds a protected class);
+   - tag by what the text changes, not by what its title calls it. A zoning-code ordinance titled "corrections" or
+     "technical" that changes what housing may be built, where or at what size is `residential-zoning`; only a
+     text with no operative change (renumbering, typos, cross-references) is `none`;
+   - a rule on who may receive a business permit or incentive that the city controls is `economic-development`;
    - when unsure, `"none"` and say which key is adjacent in the note.
 3. **note** — "" or one short sentence (the adjacent key, or why it is a weak fit).
 
@@ -50,10 +59,19 @@ Subject first: say what the motion was and what the item does, for example "moti
 to planned unit development". This holds whether the motion passed or failed. If the item is on no topic, the
 procedural vote is `none`. Its `item_kind` is `step` (section 4).
 
-**An amendment whose text was not read takes its parent's topic, as a lead.** An amendment or condition whose own
-text was not read is tagged with the topic of the item it amends, with `text not read: <reason>` in `notes`. It is
-never tagged `none` for lack of its text. Once its own text is read, it is tagged from that text, which may make it
-`none` (a name correction, for example) or put it on another topic.
+**A meeting motion that names one item takes that item's topic.** A motion to suspend the rules, allow a
+presentation, limit or extend debate, call the question, discuss, or move one named item on the agenda takes that
+item's topic, as a `step`, like a procedural vote. A motion about the meeting as a whole (agenda order for several
+items, general public comment, recess, adjourn) is `none`.
+
+**An amendment or condition takes its parent's topic.** An amendment or condition to an item on a topic keeps
+that item's topic, read or unread. This holds for a condition on one rezoning (phasing, street design, setbacks):
+it is part of what the council decided about that development. Two exceptions, both judged from its own text once
+read: a text that only corrects a name, a title or a number is `none`; a text that acts on another topic takes
+that topic. Its kind is the kind its own text earns (usually `project` for a condition on one site).
+
+**An amendment whose text was not read is a lead.** It takes its parent's topic, with `text not read: <reason>` in
+`notes`, and no kind. It is never tagged `none` for lack of its text.
 
 ## 4. `item_kind`
 
@@ -65,7 +83,7 @@ inventory.
 |---|---|---|
 | `policy` | Sets or changes a general rule, a programme or a funding commitment on the subject. | One vote is a record. |
 | `project` | Acts on one site, one deal or one applicant (one rezoning, one company's subsidy, one building's financing). | Counts only inside a pattern (LR3): one member's votes across `project` items on one topic, at least 5 votes cast. A pattern shows a side only. |
-| `step` | A procedural step (sets a hearing, a preliminary approval, a direction to draft), or a procedural vote on an item: a motion to introduce, read by title, refer, send to second reading, postpone, continue or table it, passed or failed. | Never counts. A study directive is not a chair. |
+| `step` | A procedural step (sets a hearing, a preliminary approval, an annexation's fiscal plan, a direction to draft), or a procedural vote on an item: a motion to introduce, read by title, refer, send to second reading, postpone, continue or table it, or a meeting motion that names it (section 3), passed or failed. | Never counts. A study directive is not a chair. |
 | `statement` | Expresses a view or asks another body to act; this council holds no lever. | Own words for its sponsors and co-sponsors only (LR5). For a member who only voted, the Yes or No shows a side. |
 
 - An item that does two of these takes the kind of its operative part: the part that changes what the city does.
@@ -82,7 +100,8 @@ inventory.
 own entry, procedural motions included, and is tagged by section 3. A voice vote with no tally and no named votes
 is not an entry: say it in the notes of the item it belongs to. A motion's entry takes the id of its item with a
 suffix naming the motion, for example `…:Ord 2026-34 (motion to introduce)` or `…:Ord 2026-34 (motion to
-continue)`. Its `title` says what the motion was and what the item is.
+continue)`. Its `title` says what the motion was and what the item is. An entry that already had an id keeps it;
+only a newly added motion entry takes a suffix.
 
 **Consent items are leads (LR4).** An item adopted on a consent agenda or en bloc is tagged like any other item:
 subject, topic, note. Its `status` is always `lead`. It never becomes a record and never carries an `item_kind`,
@@ -227,7 +246,81 @@ case names the item by its inventory id.
   topic as a lead. A `none` here would claim the amendment is on no topic, which nobody has read. Once its text is
   read, it is tagged from that text: `none` if it only corrects a name or a cross-reference, another topic if it
   acts on one.
-- **Rule:** section 3, "an amendment whose text was not read takes its parent's topic, as a lead".
+- **Rule:** section 3, "an amendment whose text was not read is a lead" and "an amendment or condition takes its
+  parent's topic".
+
+### 6.11 An annexation
+
+- **Item:** Bloomington, `place:1805860:2021-09-22:Ord 17-10`, "An Ordinance of the City of Bloomington, Monroe
+  County, Indiana, Annexing Territory to the City of Bloomington, Placing the Same within the Corporate Boundaries
+  Thereof, and Making the Same a Part of the City of Bloomington" (South-West B annexation area).
+- **Tag:** subject "annexes the South-West B area to the city"; topic `growth-and-development`; `item_kind`
+  `project`, once the ordinance text is read.
+- **Reason:** the topic asks how government should manage growth and new development, and annexing land is a
+  direct answer. The ordinance acts on one area, so it is `project`. The fiscal plan for an annexation,
+  `place:1805860:2021-09-15:Res 21-33` ("An Updated Fiscal Plan and Policy Resolution for Annexing Contiguous
+  Territory"), is on the same topic and is `step`: it prepares the annexation and does not make it.
+- **Rule:** section 3, rule 2, annexation; section 4, `project` and `step`.
+
+### 6.12 Creating a joint commission
+
+- **Item:** Bloomington, `place:1805860:2023-05-03:Ord 23-09 (motion to introduce)`, the motion to introduce
+  Ordinance 23-09, "To Amend Title 2 of the Bloomington Municipal Code Entitled "Administration and Personnel" Re:
+  the Creation of a Joint City-County Human Rights Commission".
+- **Tag:** subject "motion to introduce: creates a joint city-county human rights commission"; topic `none`; note
+  "adjacent civil-rights".
+- **Reason:** the ordinance changes how a body is run: it joins the city's commission with the county's. It does
+  not change a rule the civil-rights question asks about, such as who is protected. The item is on no topic, so
+  the motion to introduce it is `none` too.
+- **Rule:** section 3, rule 2, reorganising a body; section 3, "a procedural vote takes its item's topic".
+
+### 6.13 A condition on one rezoning
+
+- **Item:** Bloomington, `place:1805860:2026-03-25:Ord 2026-06 (reasonable condition 2)`, "Reasonable Condition 02
+  to Ordinance 2026-06: motion to adopt". It requires a phasing plan for the Hopewell South development, which
+  Ordinance 2026-06 rezones (case 6.9).
+- **Tag:** subject "requires a phasing plan for the Hopewell South development"; topic `residential-zoning`;
+  `item_kind` `project`, once the condition's text is read.
+- **Reason:** a condition on one rezoning is part of what the council decided about that development, so it keeps
+  the parent's topic. It acts on one site, so its own text earns `project`.
+- **Contrast:** Bloomington, `place:1805860:2026-10-14:Ord 2026-22 (amendment 1)`, "Amendment 01 to Ordinance
+  2026-22", only corrects the ordinance's title. It is `none`, though its parent is on a topic.
+- **Rule:** section 3, "an amendment or condition takes its parent's topic"; section 4, `project`.
+
+### 6.14 A motion to suspend the rules for one item
+
+- **Item:** Bloomington, `place:1805860:2026-04-01:Ord 2026-06 (motion to suspend the rules for the petitioner's
+  presentation)`, a motion to suspend the rules to let the petitioner present on Ordinance 2026-06. It passed 5-4.
+- **Tag:** subject "motion to suspend the rules: lets the petitioner present on the Hopewell South rezoning";
+  topic `residential-zoning`; `item_kind` `step`, once the ordinance text is read.
+- **Reason:** the motion names one item, so it takes that item's topic, like a procedural vote. A motion about the
+  meeting as a whole, such as a recess, would be `none`.
+- **Rule:** section 3, "a meeting motion that names one item takes that item's topic"; section 4, `step`.
+
+### 6.15 "Corrections" that change a housing rule
+
+- **Item:** Bloomington, `place:1805860:2026-05-20:Ord 2026-11`, "Chapter 2: Zoning Districts; Chapter 3: Use
+  Regulations: Chapter 5: Subdivision Standards; Chapter 7 Definitions corrections to the Unified Development
+  Ordinance".
+- **Tag:** subject "widens the zoning code's definition of student housing, among other corrections"; topic
+  `residential-zoning`; `item_kind` `policy`.
+- **Reason:** the title calls it corrections, but the text changes a rule on what housing may be built: it widens
+  the definition of student housing, citywide. Only a text with no operative change (renumbering, typos,
+  cross-references) is `none`.
+- **Rule:** section 3, rule 2, "tag by what the text changes, not by what its title calls it"; section 4, `policy`.
+
+### 6.16 Conditions on a business permit
+
+- **Item:** Bloomington, `place:1805860:2026-09-02:Ord 2026-18`, "Adopting Guidelines and Requiring Formal Written
+  Commitments as a Condition of Eligibility for On-Premises Alcoholic Beverage Permits within Eligible Statutory
+  Districts". The commitments include local ownership.
+- **Tag:** subject "sets written commitments for alcohol permits in eligible districts"; topic
+  `economic-development`; `item_kind` `policy`. Its motion to introduce,
+  `place:1805860:2026-09-02:Ord 2026-18 (motion to introduce)`, takes the same topic and is `step`.
+- **Reason:** the ordinance sets who may receive a permit the city controls, and on what terms. That is a rule on
+  how the city supports and selects businesses, for every applicant in those districts.
+- **Rule:** section 3, rule 2, business permits and incentives; section 3, "a procedural vote takes its item's
+  topic"; section 4, `policy` and `step`.
 
 <!-- END OF PART A — paste nothing below this line into any brief. -->
 
@@ -264,6 +357,7 @@ like 6.8 is never in G7's draw (G7 draws own-vote items), so only that whole-kin
 |---|---|---|---|
 | 1.0 | 2026-11-24 | First version. Rules 1–3 from the pilot's `TAGGING-RULES.md`; `item_kind` from full text only; LR2, LR4, LR6, LR9 as tagging rules; eight worked cases; split into Part A (pasted) and Part B (orchestrator). | None trusted yet. |
 | 1.1 | 2026-11-25 | Owner ruling (Chris Andrews), three rules for procedural votes: a procedural vote takes its item's topic, with kind `step` (section 3, section 4); every motion with a recorded roll call or a printed tally is its own entry (section 5); an amendment or condition whose text was not read takes its parent's topic as a lead, with `text not read: <reason>` (section 3). Worked cases 6.9 and 6.10. Bloomington's run 1 under 1.0 failed G5(b) and G7 on this gap. A minor version on the owner's instruction, although it adds rules: no city was trusted under 1.0. | None trusted yet. |
+| 1.2 | 2026-11-25 | Owner ruling (Chris Andrews), five topic-edge rules (section 3): annexation is `growth-and-development` (its fiscal plan a `step`); reorganising a body is `none`; an amendment or condition keeps its parent's topic unless its text is only clerical; a meeting motion that names one item takes that item's topic as a `step`; tag by what the text changes, not its title, and business-permit rules are `economic-development`. Worked cases 6.11–6.16. Section 5: an entry that already had an id keeps it. Bloomington's run 2 under 1.1 failed G7 (4 of 30) and G8 (92.5% / 69%). | None trusted yet. |
 
 - **Minor version** (1.0 → 1.1): a worked case is added. Trusted cities stay trusted.
 - **Major version** (1.x → 2.0): a rule is changed. Every trusted city is stale until the item types the change
@@ -290,4 +384,13 @@ place:3712000:2025-11-24:15-25090
 place:3712000:2026-03-23:15-25879
 place:1805860:2026-02-18:Ord 2026-06
 place:1805860:2026-09-16:Ord 2026-20 (amendment 3)
+place:1805860:2021-09-22:Ord 17-10
+place:1805860:2021-09-15:Res 21-33
+place:1805860:2023-05-03:Ord 23-09 (motion to introduce)
+place:1805860:2026-03-25:Ord 2026-06 (reasonable condition 2)
+place:1805860:2026-10-14:Ord 2026-22 (amendment 1)
+place:1805860:2026-04-01:Ord 2026-06 (motion to suspend the rules for the petitioner's presentation)
+place:1805860:2026-05-20:Ord 2026-11
+place:1805860:2026-09-02:Ord 2026-18
+place:1805860:2026-09-02:Ord 2026-18 (motion to introduce)
 ```

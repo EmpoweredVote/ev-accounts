@@ -57,15 +57,17 @@ business, second reading, or removed from consent and voted separately), on **an
   `…:Ord 2026-12 (veto override)`, and say in `title` what the motion was. A feed that lists final passage only
   misses these: read the minutes for them.
 - 🔴 **Every motion with a recorded roll call or a printed tally is an item of its own, procedural motions
-  included**: a motion to introduce, read by title, refer, send to second reading, postpone, continue or table.
+  included**: a motion to introduce, read by title, refer, send to second reading, postpone, continue or table,
+  and a meeting motion that names one item (to suspend the rules for it, call the question on it, move it on the
+  agenda). An entry that already had an id keeps it; only a newly added motion entry takes a suffix.
   Give it the id of its item with a suffix naming the motion, for example `…:Ord 2026-34 (motion to introduce)` or
   `…:Ord 2026-34 (motion to continue)`, and say in `title` what the motion was and what the item is. It takes the
   topic of the item it moves, passed or failed, and its `item_kind` is `step` once the item's text is read (codebook
   sections 3 and 4). A voice vote with no tally and no named votes is not an item: say it in the `notes` of the
   item it belongs to.
-- 🔴 **An amendment or condition whose own text you did not read takes its parent item's topic, as a lead**, with
-  `text not read: <reason>` in `notes`. Never tag it `none` for lack of its text. Once you read its text, tag it
-  from that text.
+- 🔴 **An amendment or condition takes its parent item's topic**, read or unread, unless its own text only
+  corrects a name, a title or a number (`none`) or acts on another topic. If you did not read its text, it is a
+  lead with `text not read: <reason>` in `notes`. Never tag it `none` for lack of its text.
 
 - `id`: `{{SCOPE}}:<date>:<item_no>`. `date` (YYYY-MM-DD), `body`, `item_no` and `title` exactly as printed. The
   `date` field must equal the date in the id.

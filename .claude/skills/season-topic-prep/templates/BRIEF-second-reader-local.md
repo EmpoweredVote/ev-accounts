@@ -100,7 +100,8 @@ Follow the codebook's order of work: subject first, then topic, then kind.
 - `topic_key`: one key from the topic list below, or `none`, by the codebook's rule 2. Do not stretch.
 - `item_kind`: only when `topic_key` is not `none`. One of `policy`, `project`, `step`, `statement`, by the
   codebook's section 4. Leave it out when `topic_key` is `none`. When the row's `id` or `title` names a procedural
-  motion (to introduce, read by title, refer, send to second reading, postpone, continue or table), the text is the
+  motion (to introduce, read by title, refer, send to second reading, postpone, continue or table) or a meeting
+  motion that names the item (to suspend the rules for it, for example), the text is the
   item's own text: take the topic from it, and the kind is `step` (codebook sections 3 and 4).
 
 If a text file is missing, empty or cannot be read, still write the row. Start its `subject` with
