@@ -13,6 +13,7 @@
 import { readFileSync, realpathSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { z } from 'zod';
+import { checkArgs } from './cliFlags.js';
 import { personKey, resolveMember, RosterFileSchema, type RosterFile } from './roster.js';
 import type { InventoryFile, InventoryItem } from './schema.js';
 
@@ -97,6 +98,11 @@ export function compareKnownVotes(
 }
 
 function main(argv: string[]): number {
+  const checked = checkArgs('local:known', argv);
+  if (checked.errors.length > 0) {
+    console.error(`${checked.errors.join('; ')}\nusage: known.ts --known <abs known.json> --roster <abs roster.json> <abs inventory file>...`);
+    return 2;
+  }
   const take = (flag: string): string | undefined => {
     const i = argv.indexOf(flag);
     if (i === -1) return undefined;

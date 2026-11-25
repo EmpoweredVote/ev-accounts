@@ -26,6 +26,7 @@ import type { Vote } from '../lib/sourceStore.js';
 import { InventoryFileSchema, type InventoryFile, type InventoryItem } from './schema.js';
 import { ConfirmationsSchema, confirmedVotes, type Confirmations } from './confirm.js';
 import { checkTrust, readCodebook, readTopics } from './trust.js';
+import { checkArgs } from './cliFlags.js';
 import { patterns as rollupPatterns, type Pattern } from './rollup.js';
 import { RosterFileSchema, resolveMember, type RosterFile } from './roster.js';
 import type { Codebook } from './codebook.js';
@@ -239,6 +240,12 @@ export function runCensus(args: string[]): number {
 }
 
 function run(args: string[]): number {
+  const usage = 'usage: census.ts --topic <key> --city <abs dir>... --duties <abs json> --topics <abs topics.json> --codebook <abs tagging codebook> --out <abs dir>';
+  const checked = checkArgs('local:census', args);
+  if (checked.errors.length > 0) {
+    console.error(`${checked.errors.join('; ')}\n${usage}`);
+    return 2;
+  }
   const argv = [...args];
   const take = (flag: string): string | undefined => {
     const i = argv.indexOf(flag);
@@ -254,7 +261,7 @@ function run(args: string[]): number {
   const codebookPath = take('--codebook');
   const out = take('--out');
   if (!topic || !dutiesPath || !topicsPath || !codebookPath || !out || dirs.length === 0 || argv.length > 0) {
-    console.error('usage: census.ts --topic <key> --city <abs dir>... --duties <abs json> --topics <abs topics.json> --codebook <abs tagging codebook> --out <abs dir>');
+    console.error(usage);
     return 2;
   }
   let topicKeys: string[];

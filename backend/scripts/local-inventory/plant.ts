@@ -21,6 +21,7 @@
  */
 import { readFileSync, realpathSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
+import { checkArgs } from './cliFlags.js';
 import { compareKnownVotes, KnownVotesSchema, type KnownVotes } from './known.js';
 import { RosterFileSchema, type RosterFile } from './roster.js';
 import { InventoryFileSchema, validateInventory, type InventoryFile, type InventoryItem, type StoreReader } from './schema.js';
@@ -148,8 +149,10 @@ function arg(argv: string[], name: string): string | undefined {
 }
 
 export function main(argv: string[], log: (s: string) => void = console.log): number {
+  const checked = checkArgs('local:plant', argv);
   const paths = ['--file', '--roster', '--known', '--topics', '--store'].map((n) => arg(argv, n));
-  if (paths.some((p) => !p)) {
+  if (checked.errors.length > 0 || paths.some((p) => !p)) {
+    console.error(`${checked.errors.join('; ')}`);
     console.error('usage: plant.ts --file <abs> --roster <abs> --known <abs> --topics <abs> --store <abs store dir> [--with <abs full.json>]');
     return 2;
   }

@@ -34,6 +34,7 @@ import { existsSync, mkdirSync, readFileSync, realpathSync, writeFileSync } from
 import { dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { z } from 'zod';
+import { checkArgs } from './cliFlags.js';
 import { InventoryFileSchema, type InventoryItem } from './schema.js';
 import type { Draw } from './sample.js';
 
@@ -352,12 +353,17 @@ export function runAgreement(opts: RunAgreementOptions): number {
 }
 
 function main(argv: string[]): number {
+  const checked = checkArgs('local:agreement', argv);
+  if (checked.errors.length > 0) {
+    console.error(`${checked.errors.join('; ')}\nusage: agreement.ts --first <abs> [--first <abs>] --draw <abs> --pass1 <abs> --pass2 <abs> --hidden <abs hidden.json> [--resolved <abs>] [--hidden-rulings <abs>] [--disagreements <abs md>] --out <abs md>`);
+    return 2;
+  }
   const all = (name: string) => argv.flatMap((a, i) => (a === `--${name}` && argv[i + 1] ? [argv[i + 1]] : []));
   const one = (name: string) => all(name)[0];
   const first = all('first');
   const [draw, pass1, pass2, out] = [one('draw'), one('pass1'), one('pass2'), one('out')];
   if (first.length === 0 || !draw || !pass1 || !pass2 || !out) {
-    console.error('usage: agreement.ts --first <abs> [--first <abs>] --draw <abs> --pass1 <abs> --pass2 <abs> --hidden <abs hidden.json> [--resolved <abs>] [--disagreements <abs md>] --out <abs md>');
+    console.error('usage: agreement.ts --first <abs> [--first <abs>] --draw <abs> --pass1 <abs> --pass2 <abs> --hidden <abs hidden.json> [--resolved <abs>] [--hidden-rulings <abs>] [--disagreements <abs md>] --out <abs md>');
     return 2;
   }
   try {

@@ -24,6 +24,7 @@ import { readFileSync, realpathSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { validateInventory, type InventoryFile, type InventoryItem } from './schema.js';
 import { ConfirmationsSchema, confirmedVotes, countsUnderLocalRule, type Confirmations } from './confirm.js';
+import { checkArgs } from './cliFlags.js';
 import { personKey, printedForm, resolveMember, RosterFileSchema, type RosterFile } from './roster.js';
 
 /** The fewest votes a member must have cast for a pattern to exist (LR3). Never tuned. */
@@ -289,6 +290,11 @@ export function renderMarkdown(r: Rollup): string {
 }
 
 function main(argv: string[]): number {
+  const checked = checkArgs('local:rollup', argv);
+  if (checked.errors.length > 0) {
+    console.error(`${checked.errors.join('; ')}\nusage: rollup.ts --topics <topics.json> --out <REPORT-table.md> [--roster <roster.json>]... [--confirmations <confirmations.json>]... <file>...`);
+    return 2;
+  }
   const take = (flag: string): string | undefined => {
     const i = argv.indexOf(flag);
     if (i === -1) return undefined;

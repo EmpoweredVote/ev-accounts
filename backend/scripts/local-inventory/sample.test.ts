@@ -2,8 +2,10 @@ import { describe, it, expect } from 'vitest';
 import { mkdtempSync, writeFileSync, readFileSync, existsSync } from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { tmpdir } from 'node:os';
-import { join } from 'node:path';
+import { dirname, join } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { fixture } from './fixture.js';
+import { parseCodebook } from './codebook.js';
 import type { InventoryFile, InventoryItem } from './schema.js';
 import {
   PreregSchema,
@@ -17,6 +19,7 @@ import {
   recordedHash,
   runDraw,
   runWorklist2,
+  runPrereg,
   type Prereg,
 } from './sample.js';
 
@@ -342,5 +345,33 @@ describe('runWorklist2 (pass 2, built after hidden.json exists)', () => {
     } finally {
       console.error = orig;
     }
+  });
+});
+
+describe('prereg: write prereg.json and prereg.sha256 from the constants and the codebook (fix wave 2)', () => {
+  const CODEBOOK = join(dirname(fileURLToPath(import.meta.url)), '../../../docs/codebook/local-inventory-tagging.md');
+  it('fills every fixed mark, reads the version and worked-case ids from the codebook, and hashes it', () => {
+    const out = mkdtempSync(join(tmpdir(), 'prereg-'));
+    expect(runPrereg({ city: 'place:1800001', seed: 'fresh-seed-1', codebook: CODEBOOK, out })).toBe(0);
+    const text = readFileSync(join(out, 'prereg.json'), 'utf8');
+    const p = PreregSchema.parse(JSON.parse(text));
+    const cb = parseCodebook(readFileSync(CODEBOOK, 'utf8'));
+    expect(p).toMatchObject({ city_scope: 'place:1800001', seed: 'fresh-seed-1', codebook_version: cb.version, hidden_sample: 30 });
+    expect(p.excluded_ids).toEqual(cb.workedIds);
+    const sha = readFileSync(join(out, 'prereg.sha256'), 'utf8');
+    expect(recordedHash(sha)).toBe(preregHash(text));
+    expect(sha).toMatch(/^[0-9a-f]{64} {2}\/.*prereg\.json\n$/);
+  });
+  it('refuses to overwrite a prereg.json (an old one goes to prereg-runs/), and refuses a bad scope or seed', () => {
+    const out = mkdtempSync(join(tmpdir(), 'prereg-'));
+    expect(runPrereg({ city: 'place:1800001', seed: 's', codebook: CODEBOOK, out })).toBe(0);
+    expect(runPrereg({ city: 'place:1800001', seed: 's2', codebook: CODEBOOK, out })).toBe(1);
+    expect(runPrereg({ city: 'Testville', seed: 's', codebook: CODEBOOK, out: mkdtempSync(join(tmpdir(), 'prereg-')) })).toBe(2);
+    expect(runPrereg({ city: 'place:1800001', seed: ' ', codebook: CODEBOOK, out: mkdtempSync(join(tmpdir(), 'prereg-')) })).toBe(2);
+  });
+  it('a codebook without a version line is refused, naming it', () => {
+    const dir = mkdtempSync(join(tmpdir(), 'prereg-'));
+    writeFileSync(join(dir, 'cb.md'), '# not a codebook\n');
+    expect(runPrereg({ city: 'place:1800001', seed: 's', codebook: join(dir, 'cb.md'), out: dir })).toBe(2);
   });
 });

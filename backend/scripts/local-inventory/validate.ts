@@ -13,6 +13,7 @@
  * Exit 0 when every file passes; exit 1 naming each error; exit 2 on bad usage.
  */
 import { readFileSync } from 'node:fs';
+import { checkArgs } from './cliFlags.js';
 import { compareCopies, isRecord, sharedTextErrors, validateInventory, type InventoryFile, type InventoryItem } from './schema.js';
 import { storeReader } from './store.js';
 import { RosterFileSchema, validateRoster, type RosterFile } from './roster.js';
@@ -25,6 +26,11 @@ function flagValue(argv: string[], flag: string): { value?: string; used: number
 }
 
 function main(argv: string[]): number {
+  const checked = checkArgs('local:validate', argv);
+  if (checked.errors.length > 0) {
+    console.error(`${checked.errors.join('; ')}\nusage: validate.ts --topics <topics.json> [--strict --roster <roster.json> --store <abs store dir>] <file>...`);
+    return 2;
+  }
   const t = flagValue(argv, '--topics');
   const r = flagValue(argv, '--roster');
   const st = flagValue(argv, '--store');

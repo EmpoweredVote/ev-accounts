@@ -1,10 +1,17 @@
 /**
  * sample.ts — a hashed pre-registration and seeded draws for the second-reader check.
  *
+ *   npx tsx scripts/local-inventory/sample.ts prereg --city <place:NNNNNNN> --seed <fresh string> \
+ *     --codebook <abs docs/codebook/local-inventory-tagging.md> --out <abs city dir>
  *   npx tsx scripts/local-inventory/sample.ts draw --prereg <abs prereg.json> --prereg-sha <abs sha file> \
  *     --full <abs full.json> [--deep <abs deep.json>] --out <abs dir>
  *   npx tsx scripts/local-inventory/sample.ts worklist2 --draw <abs draw.json> --full <abs full.json> \
  *     [--deep <abs deep.json>] --hidden <abs hidden.json> --out <abs dir>
+ *
+ * `prereg` writes prereg.json (every fixed mark from the constants below; codebook_version and excluded_ids read
+ * from the tagging codebook by codebook.ts) and prereg.sha256 (`<hash>  <path>`, as `shasum -a 256` writes it).
+ * It refuses to overwrite a prereg.json: an old pre-registration is moved to prereg-runs/ by hand first.
+ * Writing prereg.json by hand stays valid; the draw checks the hash either way.
  *
  * `draw` writes draw.json and the pass-1 worklist. The pass-2 worklist needs the hidden items' saved texts,
  * which G7 reads AFTER the draw, so `worklist2` builds it once hidden.json exists: the drawn on-topic records
@@ -25,9 +32,12 @@
  * Pure apart from runDraw/main, which read and write files. No db.js import, no network.
  */
 import { createHash } from 'node:crypto';
-import { mkdirSync, readFileSync, realpathSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, realpathSync, writeFileSync } from 'node:fs';
+import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { z } from 'zod';
+import { checkArgs } from './cliFlags.js';
+import { parseCodebook } from './codebook.js';
 import type { InventoryFile, InventoryItem } from './schema.js';
 
 export const PreregSchema = z.object({
@@ -50,6 +60,58 @@ export const PreregSchema = z.object({
 });
 
 export type Prereg = z.infer<typeof PreregSchema>;
+
+/** The fixed part of every pre-registration: the design's marks, never tuned (PreregSchema accepts only these). */
+export const PREREG_FIXED = {
+  quotas: { on_topic: 40, none_own_vote: 40, consent: 20 },
+  hidden_sample: 30,
+  marks: { none_kept: 0.95, same_topic: 0.9, same_kind: 0.9, hidden_max_on_topic: 1, small_stratum: 20, pattern_min: 5 },
+  hand_read: 'one seeded, plus the meeting with the most No votes (ties: earliest)',
+} as const;
+
+export interface RunPreregOptions {
+  city: string;
+  seed: string;
+  codebook: string;
+  out: string;
+}
+
+/** The prereg CLI body. 0 written; 1 refused (a prereg.json is already there); 2 bad input. */
+export function runPrereg(opts: RunPreregOptions): number {
+  if (!/^place:\d{7}$/.test(opts.city)) {
+    console.error(`--city must be the city's scope, place:<7 digits> (got ${opts.city})`);
+    return 2;
+  }
+  if (!opts.seed.trim()) {
+    console.error('--seed must be a fresh, non-empty string');
+    return 2;
+  }
+  let cb: ReturnType<typeof parseCodebook>;
+  try {
+    cb = parseCodebook(readFileSync(opts.codebook, 'utf8'));
+  } catch (e) {
+    console.error(`${opts.codebook}: ${(e as Error).message}`);
+    return 2;
+  }
+  const path = join(opts.out, 'prereg.json');
+  if (existsSync(path)) {
+    console.error(`REFUSED: ${path} exists — move it (and prereg.sha256) to prereg-runs/ before pre-registering again`);
+    return 1;
+  }
+  const prereg: Prereg = PreregSchema.parse({
+    city_scope: opts.city,
+    codebook_version: cb.version,
+    seed: opts.seed,
+    ...structuredClone(PREREG_FIXED),
+    excluded_ids: cb.workedIds,
+  });
+  const text = JSON.stringify(prereg, null, 2) + '\n';
+  mkdirSync(opts.out, { recursive: true });
+  writeFileSync(path, text);
+  writeFileSync(join(opts.out, 'prereg.sha256'), `${preregHash(text)}  ${path}\n`);
+  console.log(`wrote ${path} (codebook ${cb.version}, ${cb.workedIds.length} worked-case ids excluded) and prereg.sha256 ${preregHash(text)}`);
+  return 0;
+}
 
 export interface Draw {
   prereg_sha256: string;
@@ -275,32 +337,25 @@ export function runWorklist2(opts: RunWorklist2Options): number {
   return 0;
 }
 
+const USAGE = [
+  'usage: sample.ts prereg --city <place:NNNNNNN> --seed <string> --codebook <abs tagging codebook> --out <abs city dir>',
+  '       sample.ts draw --prereg <abs> --prereg-sha <abs> --full <abs> [--deep <abs>] --out <abs dir>',
+  '       sample.ts worklist2 --draw <abs> --full <abs> [--deep <abs>] --hidden <abs hidden.json> --out <abs dir>',
+].join('\n');
+
 function main(argv: string[]): number {
+  const checked = checkArgs('local:sample', argv);
+  if (checked.errors.length > 0) {
+    console.error(`${checked.errors.join('; ')}\n${USAGE}`);
+    return 2;
+  }
   const flag = (name: string): string | undefined => {
     const i = argv.indexOf(`--${name}`);
     return i >= 0 ? argv[i + 1] : undefined;
   };
-  if (argv[0] === 'worklist2') {
-    const [draw, full, hidden, out] = [flag('draw'), flag('full'), flag('hidden'), flag('out')];
-    if (!draw || !full || !hidden || !out) {
-      console.error('worklist2 needs --draw, --full, --hidden and --out (and --deep when one exists)');
-      return 2;
-    }
-    return runWorklist2({ draw, full, deep: flag('deep'), hidden, out });
-  }
-  if (argv[0] !== 'draw') {
-    console.error('usage: sample.ts draw --prereg <abs> --prereg-sha <abs> --full <abs> [--deep <abs>] --out <abs dir>\n       sample.ts worklist2 --draw <abs> --full <abs> [--deep <abs>] --hidden <abs hidden.json> --out <abs dir>');
-    return 2;
-  }
-  const prereg = flag('prereg');
-  const preregSha = flag('prereg-sha');
-  const full = flag('full');
-  const out = flag('out');
-  if (!prereg || !preregSha || !full || !out) {
-    console.error('draw needs --prereg, --prereg-sha, --full and --out');
-    return 2;
-  }
-  return runDraw({ prereg, preregSha, full, deep: flag('deep'), out });
+  if (checked.sub === 'prereg') return runPrereg({ city: flag('city')!, seed: flag('seed')!, codebook: flag('codebook')!, out: flag('out')! });
+  if (checked.sub === 'worklist2') return runWorklist2({ draw: flag('draw')!, full: flag('full')!, deep: flag('deep'), hidden: flag('hidden')!, out: flag('out')! });
+  return runDraw({ prereg: flag('prereg')!, preregSha: flag('prereg-sha')!, full: flag('full')!, deep: flag('deep'), out: flag('out')! });
 }
 
 // Compare real paths, so that running through a symlink still runs the CLI.

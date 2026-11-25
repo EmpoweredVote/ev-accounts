@@ -31,6 +31,7 @@ import { fileURLToPath } from 'node:url';
 import { z } from 'zod';
 import { agreement, DrawSchema, HiddenRulingsSchema, ResolvedSchema, SecondTagsSchema } from './agreement.js';
 import { checkBlindness, type PassBlindness } from './blindness.js';
+import { checkArgs } from './cliFlags.js';
 import { majorOf, parseCodebook, type Codebook } from './codebook.js';
 import { ConfirmationsSchema, confirmedVotes } from './confirm.js';
 import { compareKnownVotes, KnownVotesSchema } from './known.js';
@@ -565,13 +566,16 @@ export function readCodebook(path: string): Codebook {
   }
 }
 
+const why = (errors: string[]): string => (errors.length > 0 ? ` (${errors.join('; ')})` : '');
+
 /** The CLI body. 0 trusted/fresh, 1 not, 2 bad usage. Everything is printed through `log`. */
 export function main(argv: string[], log: (s: string) => void = console.log, today: () => string = () => localDate()): number {
   const city = flag(argv, '--city');
   const topicsPath = flag(argv, '--topics');
   const codebookPath = flag(argv, '--codebook');
+  const checked = checkArgs('local:trust', argv);
   if (argv.includes('--check')) {
-    if (!city || !topicsPath || !codebookPath) { log('usage: trust.ts --check --city <abs dir> --topics <abs topics.json> --codebook <abs local-inventory-tagging.md>'); return 2; }
+    if (!city || !topicsPath || !codebookPath || checked.errors.length > 0) { log(`usage: trust.ts --check --city <abs dir> --topics <abs topics.json> --codebook <abs local-inventory-tagging.md>${why(checked.errors)}`); return 2; }
     let codebook: Codebook;
     try {
       codebook = readCodebook(codebookPath);
@@ -589,8 +593,8 @@ export function main(argv: string[], log: (s: string) => void = console.log, tod
     return fresh ? 0 : 1;
   }
   const transcripts = [flag(argv, '--transcript-pass1'), flag(argv, '--transcript-pass2')];
-  if (argv[0] !== 'write' || !city || !topicsPath || !codebookPath || transcripts.some((x) => !x)) {
-    log('usage: trust.ts write --city <abs dir> --topics <abs topics.json> --codebook <abs local-inventory-tagging.md> --transcript-pass1 <abs jsonl> --transcript-pass2 <abs jsonl> [--rulings a,b] [--date YYYY-MM-DD]');
+  if (argv[0] !== 'write' || !city || !topicsPath || !codebookPath || transcripts.some((x) => !x) || checked.errors.length > 0) {
+    log(`usage: trust.ts write --city <abs dir> --topics <abs topics.json> --codebook <abs local-inventory-tagging.md> --transcript-pass1 <abs jsonl> --transcript-pass2 <abs jsonl> [--rulings a,b] [--date YYYY-MM-DD]${why(checked.errors)}`);
     return 2;
   }
   let topics: string[];
