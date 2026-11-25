@@ -141,7 +141,10 @@ one official source for the whole file: the city's own meeting calendar.
   Meeting Schedule"), copy that heading exactly into the row's `year_from`. If the page then lists an earlier year
   under its own heading ("2025 Meeting Schedule"), end the section: add a `not_meetings` row with `year_from` set to
   that heading, dated with a date from that archive section (outside the window), reason "ends the 2026 section". A
-  year-less date printed above the first heading (a banner) needs a row of its own, with its full date. The gate also reads every date the page
+  year-less date the gate cannot place (a banner above the first heading, or any month and day with no year on a page
+  without `year_from`) needs a row with that month and day: the meeting (from any saved page, such as its notice),
+  or a `not_meetings` row at its date in the window. A section-ending row never settles it. If the archive heading
+  appears again lower on the page (a footer link), put the heading and its first date in `year_from`. The gate also reads every date the page
   prints: each one inside the window must be a meeting row, or go under `not_meetings` with its reason (a meeting
   cancelled before notice, a holiday, a filing deadline, or the page's own "posted", "amended" or "last updated"
   date).

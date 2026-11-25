@@ -165,11 +165,19 @@ Each shape below is copied from the zod schema named beside it (all under `backe
   - **Ending a section.** When the page lists an earlier year below the current one ("2025 Meeting Schedule" with
     its own year-less dates), add a `not_meetings` row with `year_from` set to that heading, so its dates are read
     with their own year. Its `date` is a date from that archive section, outside the window (for example the first
-    date listed under it), and its reason says it ends the section.
-  - **A year-less date above the first heading** (a banner "Special Council Meeting Thursday, January 22" above
-    "2026 Meeting Schedule") has no year, so the reader cannot read it, and G5 names it. Settle it: list it as a
-    meeting or under `not_meetings` with its full date, or set `year_from` to a heading above it that gives the year
-    (the page title, if it holds the year).
+    date listed under it), and its reason says it ends the section. Such a row only marks the section: it never
+    settles a year-less date elsewhere on the page. A heading cited only by `not_meetings` rows is taken at its
+    **last** appearance on the page. **If the archive heading's text appears again lower down** (an "Archived
+    schedules: 2025 Meeting Schedule (PDF)" link, a "© 2025" footer under a bare "2025" heading), G5 reads the archive
+    as the current year and names its dates: cite the heading together with its first date instead, exactly as the
+    page prints them in a row (`"year_from": "2025 Meeting Schedule Tuesday, January 14"`).
+  - **A year-less date the reader cannot place** — above the first heading on a page that uses `year_from` (a banner
+    "Special Council Meeting Thursday, January 22" above "2026 Meeting Schedule"), or anywhere on a page where no row
+    uses `year_from` — is never left unread: G5 names it. It is settled by a **meeting** row, on any page, with the
+    same month and day, dated in a year this page's headings give or inside the window (a special meeting listed
+    from its own notice page settles its banner). If it is not a meeting of this body, list it under `not_meetings`
+    at the date in the window with that month and day, with the reason. Or set `year_from` to a heading above it
+    that gives the year (the page title, if it holds the year).
   - **"the page reader does not find it"**: the row's `printed` text was found and reads as its date alone, but not
     where the page prints that date: usually `printed` sits inside a longer date or number (`1/6/2026` inside
     `11/6/2026`). Copy the whole date as the page prints it, weekday included, or a longer piece of the line.

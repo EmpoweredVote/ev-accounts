@@ -498,7 +498,14 @@ npm script names (`local:validate`, `local:trust`, …) are the builder's call.
   **Residual:** the runner settles such an added date under `not_meetings`, which could hide a real meeting on that
   date (the date-not-meeting limit below).
 - **Fix round 1: a year-less date above the first section** of a page that uses `year_from` is an error naming the
-  text, unless a meeting or `not_meetings` row on that page has the same month and day.
+  text, unless a meeting or `not_meetings` row on that page has the same month and day. *(Replaced in round 2.)*
+- **Fix round 2: a year-less date the reader cannot place** (above the first section, or anywhere on a page with no
+  section) is an error naming the text, unless a **meeting row on any page** has that month and day in a year the
+  page's headings give or inside the window, or a `not_meetings` row **without `year_from`** has it inside the
+  window. A section-ending `not_meetings` row never settles it. **Residual:** a not_meetings row that the runner
+  writes for a page's non-meeting text can hide a real meeting on that date (the date-not-meeting limit).
+- **Fix round 2: a heading cited only by `not_meetings` rows counts at its last appearance.** When that text repeats
+  lower on the page, the runner cites the heading together with its first date (LOCAL.md).
 - **Fix round 1: a heading is anchored where it appears nearest above the `printed` text of the rows citing it**
   (a heading cited only by `not_meetings` rows, at its last appearance), so a bar of year tabs does not misplace the
   sections. A row's `printed` must still sit under its own heading.
