@@ -235,3 +235,104 @@ describe('aliases match the whole printed string only', () => {
     expect(validateRoster(bad)).toEqual({ ok: true, errors: [] });
   });
 });
+
+/** Fix wave 3, Important 2: a person_id names one person. */
+describe('a person_id shared by two rows must name one person', () => {
+  const src = { source_url: 'u', store_path: 'p' };
+  it('two different names under one person_id are an error naming both rows', () => {
+    const r: RosterFile = {
+      city: R.city,
+      members: [
+        { name: 'Eve Park', seat: 'D5', from: '2024-01-01', to: '2025-12-31', person_id: 'd5', ...src },
+        { name: 'Zoe Quinn', seat: 'D5', from: '2026-01-01', to: null, person_id: 'd5', ...src },
+      ],
+    };
+    const v = validateRoster(r);
+    expect(v.ok).toBe(false);
+    expect(v.errors.join('\n')).toMatch(/members\[0\] "Eve Park" and members\[1\] "Zoe Quinn" share person_id "d5"/);
+  });
+  it('one name, or a name the other row lists as an alias, is fine', () => {
+    const r: RosterFile = {
+      city: R.city,
+      members: [
+        { name: 'Eve Park', seat: 'D5', from: '2024-01-01', to: '2025-12-31', person_id: 'p1', ...src },
+        { name: 'Eve Park', seat: 'AL', from: '2026-01-01', to: null, person_id: 'p1', ...src },
+        { name: 'Ann Lee', seat: 'D6', from: '2024-01-01', to: '2025-06-30', person_id: 'p2', ...src },
+        { name: 'Ann Lee-Moss', seat: 'D6', from: '2025-07-01', to: null, person_id: 'p2', aliases: ['Ann Lee'], ...src },
+      ],
+    };
+    expect(validateRoster(r)).toEqual({ ok: true, errors: [] });
+  });
+});
+
+/** Fix wave 3, Important 3: an alias may not capture another seated member's printed name. */
+describe('an alias never captures another member', () => {
+  const src = { source_url: 'u', store_path: 'p' };
+  const r: RosterFile = {
+    city: R.city,
+    members: [
+      { name: 'Bob Smith', seat: 'D1', from: '2025-01-01', to: null, aliases: ['A. Smith'], ...src },
+      { name: 'Ann Smith', seat: 'D2', from: '2025-01-01', to: null, ...src },
+    ],
+  };
+  it('validateRoster: an initial alias that another overlapping member fits by initial and surname is an error naming both', () => {
+    const v = validateRoster(r);
+    expect(v.ok).toBe(false);
+    expect(v.errors.join('\n')).toMatch(/Bob Smith: alias "A\. Smith" also fits Ann Smith.*initial and surname/);
+  });
+  it('validateRoster: an alias equal to another overlapping member\'s full name is an error', () => {
+    const bad = structuredClone(r);
+    bad.members[0].aliases = ['Ann Smith'];
+    expect(validateRoster(bad).errors.join('\n')).toMatch(/alias "Ann Smith" also fits Ann Smith/);
+  });
+  it('validateRoster: the same alias is fine when the other member is not seated at an overlapping time', () => {
+    const ok = structuredClone(r);
+    ok.members[1].from = '2020-01-01';
+    ok.members[1].to = '2024-12-31';
+    expect(validateRoster(ok)).toEqual({ ok: true, errors: [] });
+  });
+  it('resolveMember: a printed name that is one member\'s alias and fits another seated member is an error naming both', () => {
+    const x = resolveMember(r, 'A. Smith', '2026-02-10');
+    expect('error' in x && x.error).toMatch(/Bob Smith.*Ann Smith|Ann Smith.*Bob Smith/);
+    expect('error' in x && x.error).toMatch(/alias/);
+  });
+});
+
+/** Fix wave 3, Important 8 and Minor 1: father and son seated together. */
+describe('a generational suffix is part of the exact name', () => {
+  const src = { source_url: 'u', store_path: 'p' };
+  const both: RosterFile = {
+    city: R.city,
+    members: [
+      { name: 'Pat Park Sr.', seat: 'D5', from: '2020-01-01', to: null, person_id: 'pp-sr', ...src },
+      { name: 'Pat Park Jr.', seat: 'D6', from: '2024-01-01', to: null, person_id: 'pp-jr', ...src },
+    ],
+  };
+  const name = (x: ReturnType<typeof resolveMember>) => ('member' in x ? x.member.name : x.error);
+  it('"Pat Park Jr." is only Jr., "Pat Park Sr." only Sr.', () => {
+    expect(name(resolveMember(both, 'Pat Park Jr.', '2026-01-01'))).toBe('Pat Park Jr.');
+    expect(name(resolveMember(both, 'PAT PARK, SR', '2026-01-01'))).toBe('Pat Park Sr.');
+  });
+  it('the same holds with each carrying his full name as an alias (the review\'s case)', () => {
+    const r = structuredClone(both);
+    r.members[0].aliases = ['Pat Park Sr.'];
+    r.members[1].aliases = ['Pat Park Jr.'];
+    expect(validateRoster(r)).toEqual({ ok: true, errors: [] });
+    expect(name(resolveMember(r, 'Pat Park Jr.', '2026-01-01'))).toBe('Pat Park Jr.');
+    expect(name(resolveMember(r, 'Pat Park Sr.', '2026-01-01'))).toBe('Pat Park Sr.');
+  });
+  it('a bare "Pat Park" with both seated is an error naming both', () => {
+    expect(name(resolveMember(both, 'Pat Park', '2026-01-01'))).toMatch(/Pat Park Sr\..*Pat Park Jr\./);
+  });
+  it('an alias settles a bare "Pat Park"', () => {
+    const r = structuredClone(both);
+    r.members[0].aliases = ['Pat Park'];
+    expect(validateRoster(r)).toEqual({ ok: true, errors: [] });
+    expect(name(resolveMember(r, 'Pat Park', '2026-01-01'))).toBe('Pat Park Sr.');
+  });
+  it('a printed suffix no seated member carries is an error, never the other one', () => {
+    const jrOnly: RosterFile = { city: R.city, members: [{ ...both.members[1] }] };
+    expect(name(resolveMember(jrOnly, 'Pat Park Sr.', '2026-01-01'))).toMatch(/Sr.*no member seated on 2026-01-01 carries/);
+    expect(name(resolveMember(jrOnly, 'Pat Park', '2026-01-01'))).toBe('Pat Park Jr.');
+  });
+});

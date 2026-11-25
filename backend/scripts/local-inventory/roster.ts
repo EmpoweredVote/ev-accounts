@@ -119,38 +119,112 @@ export function seatedOn(roster: RosterFile, date: string): RosterMember[] {
 
 export type Resolved = { member: RosterMember } | { error: string };
 
+/** The generational suffix tokens of a name ("jr", "sr", "ii"…), in order, joined; '' when it carries none. */
+function suffixOf(s: string): string {
+  return printedForm(s)
+    .split(' ')
+    .filter((t) => SUFFIXES.has(t))
+    .join(' ');
+}
+
 /**
- * The only way any module turns a printed name into a person. Among the members seated on `date`, in order:
- *   1. the normalised printed name equals the normalised roster name, or the printed string equals one of its
- *      `aliases` with every token kept (`printedForm`: "B. Smith" never equals "A. Smith");
+ * A printed name's surname as printed: its last word once suffix words are dropped. "A. Smith" -> "Smith",
+ * "Pat Park Jr." -> "Park". The word a saved text must hold for that person.
+ */
+export function surnameAsPrinted(s: string): string {
+  const w = rawWords(s);
+  return w.length === 0 ? '' : w[w.length - 1].replace(/[.,;:]+$/, '');
+}
+
+/** Does `text` hold `word` as a whole word (accents, case and punctuation folded, as `printedForm` does)? */
+export function holdsWord(text: string, word: string): boolean {
+  const w = printedForm(word);
+  return w !== '' && ` ${printedForm(text)} `.includes(` ${w} `);
+}
+
+type Step = 'full name' | 'name' | 'surname' | 'initial and surname';
+interface StepHit { member: RosterMember; step: Step; loose: boolean }
+
+/**
+ * Every candidate the name steps give for `printedName` (aliases take no part), each with the step that found it:
+ *   full name — the full-token key (every word, middle initials and generational suffix kept) is equal;
+ *   name      — the normalised name is equal (middle initials aside) and the suffix agrees: a printed suffix must
+ *               be the member's own; a printed name with no suffix fits a member who has one (`loose`);
+ *   surname   — the printed name is ONLY a surname (one word, hyphens allowed), equal to the member's whole surname;
+ *   initial and surname — an initial and a surname, the initial equal to the member's first initial.
+ * A printed suffix must be the member's in every step. `suffixMiss` lists members the printed name would fit
+ * but for a suffix none of them carries.
+ */
+function nameStepHits(printedName: string, members: RosterMember[]): { hits: StepHit[]; suffixMiss: RosterMember[] } {
+  const want = normName(printedName);
+  const asPrinted = printedForm(printedName);
+  const ps = suffixOf(printedName);
+  const hits: StepHit[] = [];
+  const suffixMiss: RosterMember[] = [];
+  const consider = (m: RosterMember, step: Step) => {
+    const ms = suffixOf(m.name);
+    if (ps !== '' && ms !== ps) {
+      suffixMiss.push(m);
+      return;
+    }
+    hits.push({ member: m, step, loose: ps === '' && ms !== '' });
+  };
+  const words = rawWords(printedName);
+  for (const m of members) {
+    if (want === '') break;
+    if (printedForm(m.name) === asPrinted) hits.push({ member: m, step: 'full name', loose: false });
+    else if (normName(m.name) === want) consider(m, 'name');
+    else if (words.length === 1 && surnameOf(m.name) === want) consider(m, 'surname');
+    else if (words.length === 2 && /^\p{L}\.?$/u.test(words[0]) && surnameOf(m.name) === normName(words[1]) && firstInitial(m.name) === normName(words[0].replace(/\./g, '') + 'x').charAt(0)) consider(m, 'initial and surname');
+  }
+  return { hits, suffixMiss };
+}
+
+const STEP_ORDER: Step[] = ['full name', 'name', 'surname', 'initial and surname'];
+
+/**
+ * Other members (not `holder`) an alias of `holder` would also fit by a name step. A loose fit (the printed name
+ * drops a suffix the other member carries) does not count when the alias is the holder's own name: that alias is
+ * how a runner settles a bare "Pat Park" with Pat Park Sr. and Pat Park Jr. seated together.
+ */
+function aliasCollisions(alias: string, holder: RosterMember, others: RosterMember[]): StepHit[] {
+  const own = normName(holder.name) === normName(alias);
+  return nameStepHits(alias, others.filter((o) => personKey(o) !== personKey(holder))).hits.filter((h) => !(h.loose && own));
+}
+
+/**
+ * The only way any module turns a printed name into a person. Among the members seated on `date`:
+ *   0. an alias equal to the whole printed string (`printedForm`: "B. Smith" never equals "A. Smith"). It wins only
+ *      when no OTHER seated member fits the printed name by a name step; otherwise it is an error naming both.
+ *   1. the full-token name (every word, generational suffix kept); then the normalised name with the suffix
+ *      agreeing ("Pat Park Jr." is only Jr.; a bare "Pat Park" with Sr. and Jr. seated fits both);
  *   2. the printed name is ONLY a surname (one word, hyphens allowed — decided from the raw string), equal to
  *      a member's whole surname;
  *   3. the printed name is an initial and a surname, the initial equal to the member's first initial.
+ * A printed suffix that no seated member it would otherwise fit carries is an error, never a match to the other.
  * Nothing else matches: "Ann Smith" never matches "Mary Ann Smith" unless an alias says so. Two candidates at
  * any step is an error naming both.
  */
 export function resolveMember(roster: RosterFile, printedName: string, date: string): Resolved {
   const seated = seatedOn(roster, date);
-  const want = normName(printedName);
-  if (want === '') return { error: `"${printedName}" has no usable name` };
-  const one = (found: RosterMember[], how: string): Resolved | null => {
-    if (found.length === 1) return { member: found[0] };
-    if (found.length > 1) return { error: `"${printedName}" on ${date} fits ${found.length} seated members${how}: ${found.map((m) => m.name).join(', ')}` };
-    return null;
-  };
+  if (normName(printedName) === '') return { error: `"${printedName}" has no usable name` };
   const asPrinted = printedForm(printedName);
-  const exact = one(seated.filter((m) => normName(m.name) === want || (m.aliases ?? []).some((a) => printedForm(a) === asPrinted)), '');
-  if (exact) return exact;
-  const words = rawWords(printedName);
-  if (words.length === 1) {
-    const r = one(seated.filter((m) => surnameOf(m.name) === want), ' by surname');
-    if (r) return r;
+  const aliasHits = seated.filter((m) => (m.aliases ?? []).some((a) => printedForm(a) === asPrinted));
+  if (aliasHits.length > 1) return { error: `"${printedName}" on ${date} is an alias of ${aliasHits.length} seated members: ${aliasHits.map((m) => m.name).join(', ')}` };
+  if (aliasHits.length === 1) {
+    const holder = aliasHits[0];
+    const clash = aliasCollisions(printedName, holder, seated);
+    if (clash.length === 0) return { member: holder };
+    return { error: `"${printedName}" on ${date} is an alias of ${holder.name} but also fits ${clash.map((h) => `${h.member.name} (by ${h.step})`).join(', ')}: fix the alias or the roster` };
   }
-  if (words.length === 2 && /^\p{L}\.?$/u.test(words[0])) {
-    const initial = normName(words[0].replace(/\./g, '') + 'x').charAt(0);
-    const surname = normName(words[1]);
-    const r = one(seated.filter((m) => surnameOf(m.name) === surname && firstInitial(m.name) === initial), ' by initial and surname');
-    if (r) return r;
+  const { hits, suffixMiss } = nameStepHits(printedName, seated);
+  for (const step of STEP_ORDER) {
+    const found = hits.filter((h) => h.step === step).map((h) => h.member);
+    if (found.length === 1) return { member: found[0] };
+    if (found.length > 1) return { error: `"${printedName}" on ${date} fits ${found.length} seated members${step === 'full name' || step === 'name' ? '' : ` by ${step}`}: ${found.map((m) => m.name).join(', ')}` };
+  }
+  if (suffixMiss.length > 0) {
+    return { error: `"${printedName}" on ${date} carries the suffix "${suffixOf(printedName)}", which no member seated on ${date} carries (it would otherwise fit ${suffixMiss.map((m) => m.name).join(', ')}): add an alias if the record prints it so` };
   }
   return { error: `"${printedName}" on ${date} matches no seated member (${seated.length} seated)` };
 }
@@ -187,13 +261,27 @@ export function validateRoster(r: unknown): { ok: boolean; errors: string[] } {
       errors.push(`members[${order[k]}] "${a.name}" and members[${order[k + 1]}] "${b.name}" hold seat ${seat} back to back and differ only by a generational suffix: ambiguous by name alone — give each row a person_id`);
     }
   }
-  // An alias that is a bare surname another member seated at the same time also carries would name two people.
+  // A person_id names one person: rows sharing it carry one full name, or one row's name is an alias of the other.
+  for (let i = 0; i < ms.length; i++) {
+    for (let j = i + 1; j < ms.length; j++) {
+      const a = ms[i];
+      const b = ms[j];
+      if (!a.person_id?.trim() || a.person_id.trim() !== b.person_id?.trim()) continue;
+      const named = (x: RosterMember, y: RosterMember) => (x.aliases ?? []).some((al) => printedForm(al) === printedForm(y.name));
+      if (printedForm(a.name) === printedForm(b.name) || named(a, b) || named(b, a)) continue;
+      errors.push(`members[${i}] "${a.name}" and members[${j}] "${b.name}" share person_id "${a.person_id.trim()}" but name two people: give each its own person_id, or list one name as the other's alias`);
+    }
+  }
+  // An alias may not capture another member seated at an overlapping time: run the name steps on the alias
+  // against every other such member, and refuse it if any would resolve to them.
   ms.forEach((m, i) => {
     for (const a of m.aliases ?? []) {
-      if (rawWords(a).length !== 1) continue;
-      for (const o of ms) {
-        if (personKey(o) === personKey(m) || !overlaps(m, o) || surnameOf(o.name) !== normName(a)) continue;
-        errors.push(`members[${i}] ${m.name}: alias "${a}" is a bare surname that ${o.name}, seated at an overlapping time, also has`);
+      for (const h of aliasCollisions(a, m, ms.filter((o) => overlaps(m, o)))) {
+        errors.push(
+          h.step === 'surname'
+            ? `members[${i}] ${m.name}: alias "${a}" is a bare surname that ${h.member.name}, seated at an overlapping time, also has`
+            : `members[${i}] ${m.name}: alias "${a}" also fits ${h.member.name}, seated at an overlapping time, by ${h.step}`,
+        );
       }
     }
   });
