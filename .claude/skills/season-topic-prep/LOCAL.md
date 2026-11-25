@@ -7,16 +7,24 @@ file. Only a trusted city feeds Stages 0–5 for a local topic. The design and i
 "Local rulings" (LR1–LR9). The tagging rules: `docs/codebook/local-inventory-tagging.md` (the tagging codebook).
 
 City folder: `<research root>/local-inventory/<city-slug>/`. It is local and never pushed. Every command takes
-absolute paths (SKILL.md "Running the CLIs").
+absolute paths (SKILL.md "Running the CLIs"); a relative path exits 2 with "give an absolute path".
 
 **Store root.** Every saved text for a city lives under one folder, `<abs city>/store-staging` (the staging
 store). Every `store_path` and `text_store_path` in every file is relative to it, never absolute and never
 climbing out with `..`. Each file is checked by its real path, so a link inside the store that leads out of it
 is refused too. Fill `{{STORE_ROOT}}` in every brief with it, and pass it as `--store`.
 
-**Store file names.** An item's own text is `store-staging/items/<item_id>.txt`; a meeting's minutes are
-`store-staging/minutes/<YYYY-MM-DD>.txt`. The code does not enforce the names; the saved-text checks (step 6) do
-the enforcing.
+**Store file names.** An item's own text is `store-staging/items/<item id with every ":" replaced by "_">.txt`
+(item `place:1800001:2026-06-10:7` is `items/place_1800001_2026-06-10_7.txt`: `:` is not allowed in a Windows file
+name); a meeting's minutes are `store-staging/minutes/<YYYY-MM-DD>.txt`. The code does not enforce the names; the
+saved-text checks (step 6 and the gates) do the enforcing.
+
+**The real-text rule.** Every saved text a verdict rests on — a record's text, a hidden item's text, the minutes
+behind a hand-read meeting, a confirmation or a known vote — must: sit in the store by its real path; not be empty;
+hold its quote (whitespace collapsed) when it has one; hold at least **200** characters once the quote and the
+item's title are taken out (`MIN_TEXT_BEYOND_QUOTE` in `schema.ts`), so a caption, or a caption with the quote
+pasted under it, is refused; and, for minutes, hold the surname of every member it is cited for, as printed. One
+helper applies it everywhere (`realTextProblems` in `schema.ts`).
 
 **The shared files**, beside the city folders in `<research root>/local-inventory/`:
 
@@ -34,8 +42,9 @@ the enforcing.
 ## Hard rules
 
 - 🔴 **No database write, revision row, migration or `--season draft` batch without the runner's explicit yes.**
-  Stage L writes nothing to the database at all. Its output is files in the city folder and a staging copy of the
-  source store (`<city>/store-staging`), merged into the repo store only when a PR is opened.
+  Stage L writes nothing to the database at all. Its output is files in the city folder, including its saved texts
+  in `<city>/store-staging`. `source-store merge` copies only JSON records into the repo store, never these texts,
+  so the Stage L texts stay in the city folder (local, never pushed).
 - 🔴 **Drafters never read the `local-inventory/` folder or the tagging codebook.** Both name instruments, votes
   and members. Put both on every Stage 2 drafter's forbidden list (`{{FORBIDDEN_PATHS}}` and `--forbid`).
 - 🔴 **The marks are never changed after the hash.** `prereg.json` is hashed into `prereg.sha256` before any sample
@@ -95,32 +104,45 @@ Each shape below is copied from the zod schema named beside it (all under `backe
   `{ "city": { "name", "state" (two-letter USPS code), "scope" ("place:<7 digits>") }, "members": [{ "name", "seat",
   "from" (YYYY-MM-DD), "to" (YYYY-MM-DD, or null while sitting), "source_url", "store_path", "aliases" (optional:
   other printed spellings of this person), "person_id" (optional) }] }`. Every tool turns a printed name into a
-  roster person the same way (`resolveMember` in `roster.ts`), among the members seated on the vote date: the full
-  name, or an alias spelled exactly as printed; then a bare surname equal to the member's whole surname; then an
-  initial and surname ("A. Smith"). Two candidates, or none, is an error naming them. "Ann Smith" never matches
-  "Mary Ann Smith" unless an alias says so.
+  roster person the same way (`resolveMember` in `roster.ts`), among the members seated on the vote date: an alias
+  spelled exactly as printed; the full name (every word, Jr./Sr. kept), then the name with middle initials aside;
+  then a bare surname equal to the member's whole surname; then an initial and surname ("A. Smith"). Two
+  candidates, or none, is an error naming them. "Ann Smith" never matches "Mary Ann Smith" unless an alias says so.
+  - **A printed suffix must be the member's own.** "Pat Park Jr." is only Jr.; "Pat Park Sr." printed when only Jr.
+    sits is an error, never Jr. A bare "Pat Park" with both seated is an error naming both, unless one of them
+    carries "Pat Park" as an alias.
   - **An alias matches only the whole printed string** (case, punctuation and spacing aside, every word kept):
     alias "B. Smith" matches "B Smith" and nothing else, and an alias never takes part in the surname or
-    initial steps. An alias that is a bare surname another member seated at the same time also has is an error.
+    initial steps. **An alias may not fit another member seated at an overlapping time** by any name step (their
+    full name, their bare surname, their initial and surname): `local:trust` G2 refuses it, naming both, and a
+    printed name that is one member's alias and fits another seated member is an error naming both.
   - **A person is the row's `person_id`, or else its full `name`** with every word kept, middle initials and
     Jr./Sr./II/III/IV included. Two rows with the same key are one person at different times (they may not
     overlap). `person_id` is the escape hatch for two different people with truly identical printed names: give
-    each a different one. Two back-to-back rows in one seat whose names differ only by a generational suffix, or
+    each a different one. **A `person_id` names one person:** rows that share one must carry the same full name,
+    or one row's name must be an alias of the other (a name change); a seat id is not a person id.
+  - **G2 opens every source.** Each `store_path` must be a saved text under the store root (by its real path), not
+    empty, and must hold the surname of every member it is cited for. Those texts are hashed in the trust file. Two back-to-back rows in one seat whose names differ only by a generational suffix, or
     by one having none ("Pat Smith" then "Pat Smith Jr."), are refused until each carries a `person_id`: by name
     alone it is ambiguous whether they are one person or two.
 - **`known-votes.json`** — `KnownVotesSchema` in `known.ts`:
-  `{ "votes": [{ "item_id", "source", "source_url", "members": [{ "name", "vote" }] }] }`, where `vote` is `yes`,
-  `no`, `abstain`, `absent` or `recused`.
+  `{ "votes": [{ "item_id", "source", "source_url", "store_path", "quote", "members": [{ "name", "vote" }] }] }`,
+  where `vote` is `yes`, `no`, `abstain`, `absent` or `recused`. `store_path` is the saved text the vote was copied
+  from (under the store root) and `quote` the verbatim line(s) of it showing the roll call; the text meets the
+  real-text rule and holds every listed member's surname (G3, and `local:known --store`). Hashed.
 - **`hand-read.json`** — `HandReadSchema` in `trust.ts`:
   `{ "meetings": [{ "date", "pick" ("seeded" or "most_no"), "minutes_url", "store_path", "minuted_items": [{ "label",
-  "item_id" (string, or null when the file has no match), "vote_matches" (boolean) }] }] }`.
+  "item_id" (string, or null when the file has no match), "vote_matches" (boolean), "quote" }] }] }`. Each `quote` is
+  the verbatim line(s) of these minutes showing that item's result or roll call; the minutes meet the real-text
+  rule for each item and hold the surname of every member the matched item lists (G5).
 - **`calendar.json`** — `CalendarSchema` in `trust.ts`:
   `{ "source_url", "store_path", "meetings": [{ "date", "in_file" (boolean), "gap_reason" (optional string) }] }`.
 - **`hidden.json`** — `HiddenSchema` in `trust.ts`:
   `{ "results": [{ "item_id", "store_path", "on_topic" (boolean), "topic_key" }] }`. `store_path` is the saved
-  full text under the store root; G7 fails if it is missing, empty or (by its real path) outside the store.
-  The same check applies to `hand-read.json` and `calendar.json` `store_path` (G5; those texts are hashed too)
-  and to each `confirmations.json` `store_path` (`--check`).
+  full text under the store root; G7 fails if it is missing, empty, (by its real path) outside the store, or not
+  real text: at least 200 characters beyond the item's title. The store-path check applies to `calendar.json` too
+  (G5; hashed); the real-text rule to the hand-read minutes (G5), each `confirmations.json` row (`--check`) and
+  each known vote (G3).
 - **`second-reader/pass1.json`, `second-reader/pass2.json`** — `SecondTagsSchema` in `agreement.ts`: an object keyed
   by item id, `{ "<id>": { "subject", "topic_key" (a key or "none"), "item_kind" (optional: "policy", "project",
   "step" or "statement") } }`.
@@ -139,8 +161,11 @@ Each shape below is copied from the zod schema named beside it (all under `backe
   least one non-empty line (both readings and the resolution) before the next heading. An id only mentioned in
   passing does not count: G8 fails, naming it.
 - **`confirmations.json`** — `ConfirmationsSchema` in `confirm.ts`:
-  `{ "confirmations": [{ "item_id", "minutes_url", "store_path", "date" (YYYY-MM-DD), "members": [{ "name", "vote" }]
-  }] }`, with the names and votes as the minutes print them. Read by `local:census` and `local:rollup`; never hashed.
+  `{ "confirmations": [{ "item_id", "minutes_url", "store_path", "date" (YYYY-MM-DD), "quote", "members": [{ "name",
+  "vote" }] }] }`, with the names and votes as the minutes print them, and `quote` the verbatim line(s) of the saved
+  minutes showing the result or roll call. The minutes meet the real-text rule and hold every confirmed member's
+  surname, or `--check` reports a problem and the census refuses the city. Read by `local:census` and
+  `local:rollup`; never hashed.
 - **`prereg.json`** — `PreregSchema` in `sample.ts`, written by `local:sample prereg` (step 2).
 - **`hand-read.json`, `minuted_items`** must list every item `full.json` holds for that meeting date that had its
   own vote (every `ACTION_ITEM_NAMED` and `ACTION_ITEM_TALLY` item): G5(b) fails on an uncovered id.
@@ -191,8 +216,9 @@ Writing it by hand stays valid; then hash it yourself, before any draw:
 shasum -a 256 <abs city>/prereg.json > <abs city>/prereg.sha256
 ```
 
-`local:trust` reads the codebook again and fails a prereg whose version differs or whose `excluded_ids` misses a
-worked-case id. The draw and the trust file both read the first word of the hash file, so `shasum`'s
+`local:trust` reads the codebook again and fails a prereg whose version differs, whose `excluded_ids` is not
+exactly the codebook's worked-case ids (none missing, none extra), or whose `city_scope` is not the city's scope
+(`full.json`). The draw and the trust file both read the first word of the hash file, so `shasum`'s
 `<hash>  <path>` line is accepted as written.
 
 The marks are fixed in the design. The file exists so a run cannot quietly use others.
@@ -203,7 +229,9 @@ The collector writes `<city>/roster.json` on the full pass (step 4). This step c
 sources **before the harvest is tagged** (step 5): every member in the window, with a start and an end date (or
 "sitting"), and every mid-term change (resignation, appointment, death). Each date rests on an official source (the
 city's member page, the election certification, or the appointing resolution), saved in the store's
-`jurisdictions/` (under the store root). Add an `aliases` entry for any person the record prints another way.
+`jurisdictions/` (under the store root); G2 opens each one and fails a source that does not name a member it is
+cited for. Add an `aliases` entry for any person the record prints another way, never one that fits another member
+seated at the same time.
 Fix a wrong or unsourced date here; a roster that is wrong makes every later voter check wrong.
 The run order is: step 4 harvest, then this check, then step 5. The numbering follows the design.
 
@@ -255,7 +283,10 @@ npm run local:known --prefix backend -- --known <abs city>/known-votes.json --ro
 # G4: the three planted faults, on the full file (with --with <deep.json> when there is one: a known vote may
 # sit only in the deep file, and without it the clean full file fails the known comparison) ...
 npm run local:plant --prefix backend -- --file <abs city>/full.json [--with <abs city>/deep.json] --roster <abs city>/roster.json --known <abs city>/known-votes.json --topics <abs topics.json> --store <abs city>/store-staging
-# ... and, when there is one, on the deep file (it needs a split known vote of its own)
+# ... and, when there is one, on the deep file. Each fault goes on an item the known file does not name when there
+# is one; when the deep file's only roll call is a known vote, the fault goes there and any gate catching it counts.
+# A deep file with a roll call needs a split known vote of its own (for the swap). A deep file with no roll call at
+# all prints "G4 not applicable on deep: no roll call" and exits 0: the full file carries the gate.
 npm run local:plant --prefix backend -- --file <abs city>/deep.json --with <abs city>/full.json --roster <abs city>/roster.json --known <abs city>/known-votes.json --topics <abs topics.json> --store <abs city>/store-staging
 # G5b, G7, G8 pass 1: the seeded draws and the pass-1 worklist (refuses without a matching prereg hash)
 npm run local:sample --prefix backend -- draw --prereg <abs city>/prereg.json --prereg-sha <abs city>/prereg.sha256 --full <abs city>/full.json [--deep <abs city>/deep.json] --out <abs city>/draw
@@ -284,7 +315,11 @@ Then the reading work, by people and fresh subagents:
   never pasted into any brief. Fill pass 2's `{{STORE_ROOT}}` with `<abs city>/store-staging` (the
   staging store) until a PR is opened. They write
   `second-reader/pass1.json` and `second-reader/pass2.json`. **Keep each reader's session transcript** (its JSONL
-  file, outside the city folder): `local:trust write` (step 9) runs the blindness check on both itself. You type no
+  file, outside the city folder): `local:trust write` (step 9) runs the blindness check on both itself. A subagent's
+  transcript is `~/.claude/projects/<project-key>/<session-id>/subagents/agent-<agentId>.jsonl`: `<project-key>` is
+  the working folder of your session with every `/` and `.` replaced by `-`, `<session-id>` is your own session's id (the
+  name of the newest `.jsonl` in `~/.claude/projects/<project-key>/`), and `<agentId>` is the id the Agent tool
+  returns when the reader finishes. Write the two paths down when each reader finishes. You type no
   forbid list: it is built in code from the city folder, as everything except that pass's own worklist, the texts
   its worklist rows name, and its own output file. So pass 1, whose rows name no texts, may not open anything in
   `store-staging/`. The transcript must also show the reader reading its worklist and writing its output under
@@ -318,7 +353,8 @@ npm run local:trust --prefix backend -- write --city <abs city> --topics <abs to
 ```
 
 `--codebook` is the tagging codebook file; the trust file reads its version and worked-case ids from it and
-records the version. `--transcript-pass1` and `--transcript-pass2` are the two second readers' session
+records the version. `--rulings` takes only LR1–LR9 and `--date` only a real YYYY-MM-DD: anything else exits 2,
+naming the flag, and writes nothing. `--transcript-pass1` and `--transcript-pass2` are the two second readers' session
 transcripts: the blindness check runs on them here (step 8), and `trust.json` records, per pass, the transcript's
 SHA-256, the tool calls scanned (more than 0 is required), the forbid list used and the verdict. Without `--rulings` the trust file records "Rulings: none", so always pass it. The date is
 today's local date unless `--date` says otherwise.
@@ -340,9 +376,8 @@ problem (`PROBLEM`): a gate missing from `trust.json` or not passed; a topic lis
 trusted; a codebook of a different major version; and any row of `confirmations.json` (read, never hashed) that
 disagrees with the inventory. `--check` does not re-read the transcripts (they live outside the city folder and
 may be gone): it trusts the blindness record `write` made, and reports a missing or failed one as a problem.
-Then save the sources to the
-staging store (`npm run source-store --prefix backend -- validate --root <abs city>/store-staging`) and do the
-📋 Monday step.
+The Stage L texts are checked by the gates above and by `--check` (the real-text rule and the hashes), not by
+`source-store validate`, which reads only the store's JSON records. Then do the 📋 Monday step.
 
 To see the city as a city × topic table at any point (it seats nobody):
 
@@ -359,18 +394,18 @@ A city is trusted only when all eight pass. The marks are copied from the design
 
 | Gate | What must be true | Pass mark |
 |---|---|---|
-| **G1 Shape** | `validate.ts` passes, with the new rules: every voter on any item that lists members is one roster person seated on the vote date, listed once; a `record` has a deciding quote that is not its title and a saved text (inside the store by its real path, at least 200 characters beyond the quote and title) that holds it; a full and a deep copy of one id agree person for person; an `item_kind` only on a `record`; a `statement` record lists its sponsors or says why they could not be found; a worked-out vote is marked. | 0 errors |
-| **G2 Roster** | Every member in the window has a start and an end date (or "sitting"), with mid-term changes (resignation, appointment, death). Each date rests on an official source: the city's member page, the election certification, or the appointing resolution, saved in the store's `jurisdictions/`. | every date sourced; 0 voters off-roster |
+| **G1 Shape** | `validate.ts` passes, with the new rules: every voter on any item that lists members is one roster person seated on the vote date, listed once; a `record` has a deciding quote that is not its title and a saved text that meets the real-text rule; a full and a deep copy of one id are the same item: every field but where it was collected from (`COPY_PROVENANCE_FIELDS` in `schema.ts`), and each member's vote and `derived` mark, person for person; an `item_kind` only on a `record`; a `statement` record lists its sponsors or says why they could not be found; a worked-out vote is marked. | 0 errors |
+| **G2 Roster** | Every member in the window has a start and an end date (or "sitting"), with mid-term changes (resignation, appointment, death). Each date rests on an official source: the city's member page, the election certification, or the appointing resolution, saved in the store's `jurisdictions/`, opened by G2 and holding each member's surname. No `person_id` names two people; no alias fits another member seated at the same time. | every date sourced; 0 voters off-roster |
 | **G3 Known votes** | At least **two** votes held from a separate source (On the Record, minutes read by hand, a news report) are written to `<city>/known-votes.json` and compared with the file name for name **by the tool**, not by eye. At least **one is a split vote**: a unanimous vote cannot show that two names were swapped. A G5(b) hand-read meeting may supply them, since minutes are a separate source from the feed. | 2 of 2, 1 split |
-| **G4 Planted faults** | In a copy of the file, plant three faults **one at a time**, each built so only its own check can catch it: (1) change one tally and leave the members alone → the tally-against-members check; (2) add a name not on the roster and adjust the tally to stay consistent → the roster check; (3) swap two members' votes on the split known vote (tally unchanged, both on the roster) → the known-vote comparison. Each time: assert the fault is present in the copy, run the checks, see them fail, and record **which check fired**. Then run the clean file and see it pass. | 3 of 3 caught, each by the check named |
-| **G5 Nothing missing** | (a) Every meeting on the city's own calendar in the window is in the file, or listed as a gap with its reason. (b) **Two meetings read by hand** from the official minutes: one drawn by the pre-registered seed, and the meeting with the most No votes (ties: the earliest). Every action item, amendment vote and veto override in those minutes is in the file with the same vote. (c) Every on-topic `ACTION_ITEM_NAMED` item is confirmed as its own agenda item from the agenda. | (a) all meetings accounted for, every file date on the calendar, no calendar date outside the window; (b) 0 misses, every own-vote item of the meeting listed; (c) all confirmed |
+| **G4 Planted faults** | In a copy of the file, plant three faults **one at a time**, each built so only its own check can catch it: (1) change one tally and leave the members alone → the tally-against-members check; (2) add a name not on the roster and adjust the tally to stay consistent → the roster check; (3) swap two members' votes on the split known vote (tally unchanged, both on the roster) → the known-vote comparison. Each fault goes on an item the known file does not name when there is one. Each time: assert the fault is present in the copy, run the checks, see them fail, and record **which gate caught it** (TRUST.md prints it). On a deep file whose only roll call is a known vote, a fault planted there counts when any gate catches it; a deep file with no roll call is "not applicable". Then run the clean file and see it pass. | 3 of 3 caught, each by the check named |
+| **G5 Nothing missing** | (a) Every meeting on the city's own calendar in the window is in the file, or listed as a gap with its reason. (b) **Two meetings read by hand** from the official minutes: one drawn by the pre-registered seed, and the meeting with the most No votes (ties: the earliest). Every action item, amendment vote and veto override in those minutes is in the file with the same vote, each with a quote of the minutes; the minutes meet the real-text rule. (c) Every on-topic `ACTION_ITEM_NAMED` item is confirmed as its own agenda item from the agenda. | (a) all meetings accounted for, every file date on the calendar, no calendar date outside the window; (b) 0 misses, every own-vote item of the meeting listed; (c) all confirmed |
 | **G6 Full text** | Every on-topic item is a `record`, or stays a lead with the reason its text could not be read (a gap, never a zero). | every on-topic item resolved |
-| **G7 Hidden content** | Draw **30** "no topic" items that had their own vote (seeded; all of them if fewer). Fetch and read the full text of each, saved under the store root. | at most **1** is on a topic |
+| **G7 Hidden content** | Draw **30** "no topic" items that had their own vote (seeded; all of them if fewer). Fetch and read the full text of each, saved under the store root (the real-text rule: more than its title). | at most **1** is on a topic |
 | **G8 Second reader** | See "G8 — the second reader" below. | 95% / 90% / 90% |
 
 **Which pass the gates cover.** G5 and G7 apply to the **full pass** only: a deep pass file holds only subjects the
 full pass found, so it has no complete meetings and almost no "no topic" items. G1–G4 and G6 apply to both files;
-G4 on the deep file needs a split known vote that the deep file holds.
+G4 on a deep file with a roll call needs a split known vote that the deep file holds; a deep file with no roll call is not planted.
 G8 draws its on-topic stratum from both and its other strata from the full pass.
 
 **Why G3 and G4 are both needed.** G3 shows the file can be right. G4 shows the checks can say it is wrong.
@@ -426,8 +461,9 @@ vote (`derived: true`). It counts in the inventory table, which only orders topi
 🔴 Before such a vote is used as evidence about a person (a census record, a test-set row, a pattern, a seat), the
 named roll call is confirmed from the official minutes of that meeting.
 
-The confirmation goes in `<city>/confirmations.json` (item id, minutes URL, store path, the names and votes as
-printed, date), **not** in the inventory file. The inventory file is frozen once trusted, and a confirmation never
+The confirmation goes in `<city>/confirmations.json` (item id, minutes URL, store path, a quote of the minutes'
+roll call, the names and votes as printed, date), **not** in the inventory file. The saved minutes meet the
+real-text rule and hold every confirmed member's surname. The inventory file is frozen once trusted, and a confirmation never
 makes the trust stale: `confirmations.json` is never hashed. Readers (the census builder, the pattern count) treat a
 worked-out vote as confirmed only when a confirmation row exists and its people agree with the worked-out people
 (names resolved through the roster, so "Pat Smith" in the minutes confirms "Smith" in the feed). A disagreement is

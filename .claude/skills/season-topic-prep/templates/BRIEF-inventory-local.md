@@ -23,7 +23,8 @@ anyone on any scale, and do NOT skip an item because it looks unimportant or off
 - Store root: **`{{STORE_ROOT}}`**. Every `store_path` and `text_store_path` you write is a path relative to this
   folder (for example `minutes/2026-06-10.txt`), never absolute and never climbing out of it with `..` (or
   through a link that leads out of it). Name the files this way: an item's own text is
-  `items/<item_id>.txt`; a meeting's minutes are `minutes/<YYYY-MM-DD>.txt`.
+  `items/<item id with every ":" replaced by "_">.txt` (for example `items/place_1800001_2026-06-10_7.txt`); a
+  meeting's minutes are `minutes/<YYYY-MM-DD>.txt`.
 
 ## Fetching rules
 
@@ -113,13 +114,15 @@ one official source for the whole file: the city's own meeting calendar.
   `{"name","seat","from","to","source_url","store_path"}`, plus `"aliases": [..]` when the record prints the same
   person another way (a nickname, a maiden name, "Bob" for "Robert"). Write the full name as `name`, with any
   middle initial and any Jr./Sr./II/III/IV: they tell people apart. An alias matches only that exact printed
-  spelling, so write it as the record prints it ("B. Smith"), and never write a bare surname as an alias when
-  another member with that surname sat at the same time. Add `"person_id": ".."` (any short unique string) to
+  spelling, so write it as the record prints it ("B. Smith"), and never write an alias that also fits another
+  member who sat at the same time (their full name, their bare surname, or their initial and surname). Add `"person_id": ".."` (any short unique string) to
   each row of two different people whose printed names are identical, and to both rows when one seat passes
-  between two names that differ only by Jr./Sr. or by one having none ("Pat Smith" then "Pat Smith Jr."). `from` and `to` are YYYY-MM-DD; `to` is `null` for a
+  between two names that differ only by Jr./Sr. or by one having none ("Pat Smith" then "Pat Smith Jr."). A
+  `person_id` names one person: never reuse one for two people (it is not a seat id). `from` and `to` are YYYY-MM-DD; `to` is `null` for a
   member still sitting. Record mid-term changes (resignation, appointment, death) as their own dates. Each date
   rests on an official source: the city's member page, the election certification, or the appointing
-  resolution. `source_url` is that page; `store_path` is its saved copy under `{{STORE_ROOT}}/jurisdictions/`.
+  resolution. `source_url` is that page; `store_path` is its saved copy under `{{STORE_ROOT}}/jurisdictions/`. The
+  saved copy must print the surname of every member whose row cites it.
   ```json
   {"city":{"name":"{{CITY}}","state":"{{STATE}}","scope":"{{SCOPE}}"},
    "members":[{"name":"..","seat":"..","from":"..","to":null,"source_url":"..","store_path":".."}]}

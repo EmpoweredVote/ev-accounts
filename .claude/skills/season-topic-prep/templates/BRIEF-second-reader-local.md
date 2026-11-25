@@ -15,7 +15,7 @@
      - {{STORE_ROOT}} (pass 2 only): <abs city>/store-staging, the city's staging store, which the worklist's
        text_store_path values are relative to.
      Do not add anything that says how the worklist was made. Keep each agent's session transcript (its JSONL
-     file): `local:trust write` takes them as --transcript-pass1 / --transcript-pass2 and runs the blindness
+     file; LOCAL.md step 8 says where it is and how to get its path): `local:trust write` takes them as --transcript-pass1 / --transcript-pass2 and runs the blindness
      check itself, forbidding everything in the city folder except that pass's worklist, the texts its rows
      name and its own output. The transcript must show the agent reading {{WORKLIST_PATH}} and writing
      {{OUT_PATH}}, so leave the "Read the worklist" and "Write the file" lines below as they are. A forbidden

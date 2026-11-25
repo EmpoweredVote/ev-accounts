@@ -405,3 +405,46 @@ npm script names (`local:validate`, `local:trust`, …) are the builder's call.
   `on-topic` also needs `on_topic: true` in `hidden.json`. A `resolved.json` entry for a hidden call is refused.
 - **Store file names.** `store-staging/items/<item_id>.txt` and `store-staging/minutes/<YYYY-MM-DD>.txt`, in the
   documents only; the saved-text checks are the enforcement.
+
+### Fix wave 3 (2026-11-25)
+
+*Author's amendments — owner to confirm.* Each line changes this spec or an amendment above.
+
+- **The two copies of an item are one item** (extends "Copies compared person by person"). A full and a deep copy
+  of one id must agree in every field a gate, the second reader, the census or a pattern reads, and in each
+  member's vote and `derived` mark; each difference is a G1 error naming the id and the field. Only the fields in
+  `COPY_PROVENANCE_FIELDS` (`url_item`, `url_minutes`, `names_from`, `notes`, `text_store_path`) may differ. G6
+  reads every copy, since `notes` may differ.
+- **A `person_id` names one person.** Rows sharing a `person_id` carry one full name, or one row's name is an
+  alias of the other; otherwise the roster is refused, naming both rows.
+- **An alias never captures another member.** An alias that another member seated at an overlapping time fits by
+  any name step (full name, name, bare surname, initial and surname) is refused, naming both. A printed name that
+  is one member's alias and fits another seated member by a name step is an error naming both, never the alias.
+- **A generational suffix is part of the exact name.** The full-token name is compared first; a printed suffix
+  must be the member's own ("Pat Park Jr." is only Jr.); a bare "Pat Park" with Sr. and Jr. seated is an error
+  unless the holder's own-name alias settles it; a printed suffix no seated member carries is an error.
+- **One real-text rule for every saved text** (extends "Saved texts must be real"). `realTextProblems` in
+  `schema.ts`: not empty, holds its quote, at least `MIN_TEXT_BEYOND_QUOTE` characters beyond the quote and the
+  title, and the surname of every member the text is cited for. It covers records, hidden-item texts (G7: beyond
+  the title), hand-read minutes (each minuted item carries a `quote`), `confirmations.json` rows (a required
+  `quote`) and known votes (required `store_path` and `quote`; `local:known` takes `--store`).
+- **G2 opens the roster's sources.** Each roster `store_path` must sit in the store by its real path, be non-empty
+  and hold the surname of every member it is cited for; roster sources and known-vote texts are hashed, so a later
+  edit or deletion reads STALE.
+- **G4 on a small deep file** (replaces "which therefore needs a split known vote of its own"). Each fault prefers
+  an item the known file does not name; when the only roll call is a known vote it is planted there and counts as
+  caught when any gate catches it. Each fault records the gate(s) that caught it and TRUST.md prints them. A deep
+  file with no roll call is "G4 not applicable on deep: no roll call"; the full file carries the gate.
+- **The pre-registration belongs to this city.** `prereg.city_scope` must equal the city's scope and
+  `excluded_ids` must equal the codebook's worked-case ids exactly (no extras).
+- **Checked flags.** `--rulings` takes only LR1-LR9 and `--date` only a real YYYY-MM-DD (else exit 2 naming the
+  flag); an owner ruling needs a non-blank `ruled_by` and a real date. Every path flag and file argument
+  documented as absolute must be absolute (else exit 2, "give an absolute path"); `--strict true` exits 2.
+- **Store file names** (replaces the fix-wave-2 line). `items/<item id with ":" replaced by "_">.txt`, so the names
+  are legal on Windows; `minutes/<YYYY-MM-DD>.txt`. Still documents only.
+- **The blindness check's Bash matching is pinned by tests.** Residual, unchanged: Bash globs and shell variables
+  that reach a forbidden file are not detected, and any mention of the worklist path in a Bash command counts as
+  reading it.
+- **Residual: what the texts cannot show.** The minutes checks show that a text holds the quote and the names; they
+  do not check that the quoted result agrees with the inventory's tally (a runner who quotes minutes of the wrong
+  meeting with matching names is not caught). The standard is honest mistakes, not fabricated files.
