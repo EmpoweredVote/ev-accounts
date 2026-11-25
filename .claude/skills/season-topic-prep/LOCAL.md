@@ -158,9 +158,21 @@ Each shape below is copied from the zod schema named beside it (all under `backe
   - **`year_from`** is for a page that prints its dates without a year under a year heading ("2026 Meeting
     Schedule", then "Tuesday, January 13"). Copy the heading text, exactly as printed, into `year_from`: it must be
     in the same page and hold exactly one four-digit year, and `printed` must come after it. The reader then reads
-    every year-less "Month D" date after that heading with that year, up to the next heading any row cites, so a
-    year-less meeting you left out is still found. A `not_meetings` row may carry `year_from` too, to end the
-    section above an archive year whose dates are outside the window.
+    every month and day after that heading with that year, whatever follows it (a "2027 meeting dates …" line or
+    "2000 Main Street" after the last date does not change it), up to the next heading any row cites, so a
+    year-less meeting you left out is still found. A heading that appears more than once (a bar of year tabs at the
+    top) is taken where it appears nearest above the rows that cite it.
+  - **Ending a section.** When the page lists an earlier year below the current one ("2025 Meeting Schedule" with
+    its own year-less dates), add a `not_meetings` row with `year_from` set to that heading, so its dates are read
+    with their own year. Its `date` is a date from that archive section, outside the window (for example the first
+    date listed under it), and its reason says it ends the section.
+  - **A year-less date above the first heading** (a banner "Special Council Meeting Thursday, January 22" above
+    "2026 Meeting Schedule") has no year, so the reader cannot read it, and G5 names it. Settle it: list it as a
+    meeting or under `not_meetings` with its full date, or set `year_from` to a heading above it that gives the year
+    (the page title, if it holds the year).
+  - **"the page reader does not find it"**: the row's `printed` text was found and reads as its date alone, but not
+    where the page prints that date: usually `printed` sits inside a longer date or number (`1/6/2026` inside
+    `11/6/2026`). Copy the whole date as the page prints it, weekday included, or a longer piece of the line.
   - **Every date any page prints inside the window** must be a `meetings` row, or be listed under `not_meetings`
     with a reason: a meeting cancelled before notice, a holiday, a filing deadline, or a date the page stamps on
     itself — "posted", "amended", "last updated", "schedule revised". A date on a page in neither fails G5, naming

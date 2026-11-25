@@ -488,10 +488,20 @@ npm script names (`local:validate`, `local:trust`, …) are the builder's call.
 - **More than one saved page:** `calendar.json` takes `pages: [{ id, store_path, label }]` instead of one
   `store_path`; every meeting and `not_meetings` row cites its page by `page`. Each page is checked (inside the
   store, not empty, hashed) and read; every in-window date on any page must be a row; a page no row cites fails.
-- **A year after a named date is 19xx or 20xx**, so an address after a year-less date ("January 27 1200 Main St")
-  does not hide it. **Residual:** a year-less date directly followed by a line that starts with a year ("January 13",
-  then "2025 Schedule") is read as that year; it can only add a date (a G5 error naming it), never hide one inside
-  its own section.
+- **A year after a named date is 19xx or 20xx** outside a year section, so "January 27 1200 Main St" is not dated 1200.
+  *(Fix round 1 corrects the residual first stated here: "a year-less date followed by a line starting with a year
+  can only add a date, never hide one" was false. "June 23" then "2027 meeting dates …" was read only as 2027-06-23,
+  so a missed 2026-06-23 meeting was TRUSTED.)*
+- **Fix round 1: inside a year section every month and day takes the section's year, whatever follows it.** A
+  four-digit year after it never overrides the section. The dated reader may also read the same text with the
+  following year; that only adds a date, which fails G5 naming it. Outside any section the 19xx/20xx rule stands.
+  **Residual:** the runner settles such an added date under `not_meetings`, which could hide a real meeting on that
+  date (the date-not-meeting limit below).
+- **Fix round 1: a year-less date above the first section** of a page that uses `year_from` is an error naming the
+  text, unless a meeting or `not_meetings` row on that page has the same month and day.
+- **Fix round 1: a heading is anchored where it appears nearest above the `printed` text of the rows citing it**
+  (a heading cited only by `not_meetings` rows, at its last appearance), so a bar of year tabs does not misplace the
+  sections. A row's `printed` must still sit under its own heading.
 - **The namesake error** says an own-name alias is right only when the record never prints the other member bare.
 - **Accepted limit:** a hidden text that shares its file with nothing is not tied to its item by code; the second
   reader is the check. The owner has been told.

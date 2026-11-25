@@ -138,7 +138,10 @@ one official source for the whole file: the city's own meeting calendar.
   `printed` as a date ("January 5, 2026", "Jan 5, 2026", "1/5/2026", "01/05/26", "01-05-2026", "2026-01-05"), and
   it must read as the row's date. Save a page that prints its dates in one of those forms (a list view, not a
   month grid of bare day numbers), as text. If the page prints dates without a year under a year heading ("2026
-  Meeting Schedule"), copy that heading exactly into the row's `year_from`. The gate also reads every date the page
+  Meeting Schedule"), copy that heading exactly into the row's `year_from`. If the page then lists an earlier year
+  under its own heading ("2025 Meeting Schedule"), end the section: add a `not_meetings` row with `year_from` set to
+  that heading, dated with a date from that archive section (outside the window), reason "ends the 2026 section". A
+  year-less date printed above the first heading (a banner) needs a row of its own, with its full date. The gate also reads every date the page
   prints: each one inside the window must be a meeting row, or go under `not_meetings` with its reason (a meeting
   cancelled before notice, a holiday, a filing deadline, or the page's own "posted", "amended" or "last updated"
   date).
