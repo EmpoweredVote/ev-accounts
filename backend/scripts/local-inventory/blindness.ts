@@ -10,7 +10,7 @@
  * The scan is the library behind `topic-blindness-check` (backend/scripts/lib/blindnessCheck.ts:
  * scanTranscript + summarise), so the rules for what counts as a read are the same everywhere. On top of a
  * PASS, the transcript must show THIS reader's work: a read of this pass's worklist and a write of this pass's
- * output, both under this city folder. A transcript with neither is some other session's.
+ * output, both under this city folder (sawWork says what counts). A transcript with neither is some other session's.
  *
  * What it cannot stop: a runner who fabricates a transcript. It stops a mistaken or lazy PASS — the wrong
  * transcript, a typed PASS line, a forbid list that left something out. Filesystem reads only.
@@ -98,7 +98,18 @@ const norm = (p: string, cwd: string | undefined): string => {
   return posix.normalize(s).replace(/\/+$/, '').toLowerCase();
 };
 
-/** Did the transcript read `worklist` and write `output` (any of their spellings)? */
+const esc = (p: string): string => p.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+/** Does the (case-folded) command name exactly `p`: not as the start of a longer path (`pass1.json.bak`)? */
+const namesPath = (cmd: string, p: string): boolean => new RegExp(`${esc(p)}(?![\\w.\\-/])`).test(cmd);
+
+/**
+ * Did the transcript read `worklist` and write `output` (any of their spellings)?
+ *
+ * A write is the Write/Edit/MultiEdit tool at the output path; a Bash redirect or `tee` into it; or (fix wave 7) one
+ * Bash command that names BOTH the exact worklist path and the exact output path, such as
+ * `python3 -I <script> <worklist> <output>`. That proves what the redirect form proves: this session handled this
+ * pass's worklist and this pass's output. Naming only one of them is not a write.
+ */
 export function sawWork(transcriptJsonl: string, worklist: string[], output: string[]): { read: boolean; wrote: boolean } {
   const wl = new Set(worklist.map((p) => norm(p, undefined)));
   const out = new Set(output.map((p) => norm(p, undefined)));
@@ -124,7 +135,8 @@ export function sawWork(transcriptJsonl: string, worklist: string[], output: str
       if (['Write', 'Edit', 'MultiEdit'].includes(name) && fp && out.has(fp)) wrote = true;
       if (name === 'Bash' && cmd) {
         if ([...wl].some((p) => cmd.includes(p))) read = true;
-        if ([...out].some((p) => new RegExp(`(>|\\btee\\s+(-a\\s+)?)\\s*["']?${p.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}`).test(cmd))) wrote = true;
+        if ([...out].some((p) => new RegExp(`(>|\\btee\\s+(-a\\s+)?)\\s*["']?${esc(p)}`).test(cmd))) wrote = true;
+        if ([...wl].some((p) => namesPath(cmd, p)) && [...out].some((p) => namesPath(cmd, p))) wrote = true;
       }
     }
   }

@@ -409,7 +409,11 @@ Then the reading work, by people and fresh subagents:
   forbid list: it is built in code from the city folder, as everything except that pass's own worklist, the texts
   its worklist rows name, and its own output file. So pass 1, whose rows name no texts, may not open anything in
   `store-staging/`. The transcript must also show the reader reading its worklist and writing its output under
-  this city folder; one with neither is some other session's, and fails.
+  this city folder, at the exact absolute paths. A read is the Read tool on the worklist, or a shell command naming
+  it. A write is the Write or Edit tool on the output, a shell redirect or `tee` into it, or one shell command that
+  names both the exact worklist path and the exact output path (for example `python3 -I <script> <worklist>
+  <output>`). A command naming only one of the two is not a write. A transcript without both is some other
+  session's, and fails. The forbidden-file scan reads every tool call, shell commands included.
 
   A forbidden read voids that pass: delete its output and run a fresh reader.
   Then the figures:

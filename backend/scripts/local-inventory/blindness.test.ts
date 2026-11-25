@@ -148,3 +148,42 @@ describe('sawWork: Bash commands', () => {
   });
 });
 
+
+/** Fix wave 7: one Bash command naming this pass's worklist AND its output (a script run on both) is a write. */
+describe('the write proof: a command that names both the worklist and the output', () => {
+  const bashCall = (command: string): Call => ({ name: 'Bash', input: { command } });
+  const script = (wl: string, out: string) =>
+    `mkdir -p /scratch/sr && cat > /scratch/sr/write.py <<'PY'\nimport json, sys\nrows = json.load(open(sys.argv[1]))\njson.dump({r['id']: {'subject': 's', 'topic_key': 'none'} for r in rows}, open(sys.argv[2], 'w'))\nPY\npython3 -I /scratch/sr/write.py ${wl} ${out} && python3 -I -c "import json; print(len(json.load(open('${wl}'))), len(json.load(open('${out}'))))"`;
+  const WL1 = () => join(city, 'draw/pass1-worklist.json');
+  const OUT1 = () => join(city, 'second-reader/pass1.json');
+  it('a Read of the worklist and one `python3 script <worklist> <output>` command passes', () => {
+    const r = checkBlindness(city, 1, transcript([read(WL1()), bashCall(script(WL1(), OUT1()))]));
+    expect(r.detail).not.toMatch(/no write of/);
+    expect(r).toMatchObject({ verdict: 'PASS', tool_calls: 2 });
+  });
+  it('a command naming the output path alone is not a write', () => {
+    const r = checkBlindness(city, 1, transcript([read(WL1()), bashCall(`python3 -I /scratch/sr/write.py ${OUT1()}`)]));
+    expect(r.verdict).toBe('FAIL');
+    expect(r.detail).toMatch(/no write of .*pass1\.json/);
+  });
+  it('a command naming the worklist alone is not a write', () => {
+    const r = checkBlindness(city, 1, transcript([read(WL1()), bashCall(`python3 -I /scratch/sr/write.py ${WL1()} /scratch/sr/out.json`)]));
+    expect(r.verdict).toBe('FAIL');
+    expect(r.detail).toMatch(/no write of/);
+  });
+  it('the worklist and output of ANOTHER city folder are not a write here', () => {
+    const other = join(elsewhere, 'other-city');
+    const r = checkBlindness(city, 1, transcript([read(WL1()), bashCall(script(join(other, 'draw/pass1-worklist.json'), join(other, 'second-reader/pass1.json')))]));
+    expect(r.verdict).toBe('FAIL');
+    expect(r.detail).toMatch(/no write of/);
+  });
+  it('a longer path that only starts with the output path is not the output path', () => {
+    const r = checkBlindness(city, 1, transcript([read(WL1()), bashCall(`python3 -I /scratch/sr/write.py ${WL1()} ${OUT1()}.bak`)]));
+    expect(r.verdict).toBe('FAIL');
+  });
+  it('the forbidden-read scan still fails such a command when it also names a forbidden file', () => {
+    const r = checkBlindness(city, 1, transcript([read(WL1()), bashCall(`${script(WL1(), OUT1())} && cat ${join(city, 'full.json')}`)]));
+    expect(r.verdict).toBe('FAIL');
+    expect(r.detail).toMatch(/full\.json/);
+  });
+});
