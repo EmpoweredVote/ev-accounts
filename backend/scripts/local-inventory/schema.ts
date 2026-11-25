@@ -8,6 +8,7 @@
  * Pure: no db.js import, no network, no filesystem.
  */
 import { z } from 'zod';
+import { matchMember, seatedOn, type RosterFile } from './roster.js';
 
 const DateSchema = z.string().regex(/^\d{4}-\d{2}-\d{2}$/, 'date must be YYYY-MM-DD');
 
@@ -26,7 +27,12 @@ export const ItemSchema = z.object({
   split: z.boolean().nullable(),
   tally: z.string().nullable(),
   members: z.array(
-    z.object({ name: z.string().min(1), vote: z.enum(['yes', 'no', 'abstain', 'absent', 'recused']) }),
+    z.object({
+      name: z.string().min(1),
+      vote: z.enum(['yes', 'no', 'abstain', 'absent', 'recused']),
+      /** true = the vote was worked out from a closing tally, not printed beside the name. */
+      derived: z.boolean().optional(),
+    }),
   ),
   sponsors: z.array(z.string()),
   mayor_act: z.enum(['signed', 'vetoed', 'proposed', 'none', 'unknown']),
@@ -49,6 +55,16 @@ export const ItemSchema = z.object({
   url_minutes: z.string().nullable(),
   names_from: z.enum(['page text', 'pdf text', 'open data', 'reader summary', 'news']),
   notes: z.string(),
+  /** The official summary or synopsis text of the item, when the source gives one. */
+  summary: z.string().optional(),
+  /** lead = something to chase; record = a read, quotable act of the council. Strict files carry it on every item. */
+  status: z.enum(['lead', 'record']).optional(),
+  /** The sentence of the record that decides the item, copied verbatim. */
+  deciding_quote: z.string().optional(),
+  /** Where the saved text of the record lives. */
+  text_store_path: z.string().optional(),
+  /** Whether the item is the council's own act, and the page that shows it. */
+  own_item: z.object({ confirmed: z.boolean(), source: z.string() }).optional(),
 });
 
 export const CoverageSchema = z.object({
@@ -97,8 +113,71 @@ export interface ValidationResult {
   errors: string[];
 }
 
+export interface ValidateOptions {
+  roster?: RosterFile;
+  /** Apply the trust gates (G1): status, deciding quote, item kind, own item, roster match. */
+  strict?: boolean;
+}
+
+export function isRecord(it: InventoryItem): boolean {
+  return it.status === 'record';
+}
+
+const PLAIN_TALLY = /^\s*(\d+)\s*-\s*(\d+)\s*$/;
+
+/** The strict (G1) rules for one item. Every error names the item id. */
+function strictItemErrors(it: InventoryItem, roster: RosterFile | undefined): string[] {
+  const errors: string[] = [];
+  const onTopic = it.topic_key !== 'none';
+  const record = isRecord(it);
+  if (it.status === undefined) errors.push(`${it.id}: status is missing — mark it "lead" or "record"`);
+  if (record) {
+    if (!it.deciding_quote?.trim()) errors.push(`${it.id}: a record needs a deciding_quote`);
+    if (!it.text_store_path?.trim()) errors.push(`${it.id}: a record needs a text_store_path`);
+    if (!it.text_read) errors.push(`${it.id}: a record needs text_read true`);
+    if (onTopic && it.item_kind === undefined) errors.push(`${it.id}: an on-topic record needs an item_kind`);
+    if (onTopic && it.record_type === 'ACTION_ITEM_NAMED' && !(it.own_item?.confirmed === true && it.own_item.source.trim() !== '')) {
+      errors.push(`${it.id}: an on-topic named record needs own_item confirmed with a source`);
+    }
+  }
+  if (it.status === 'lead' && it.item_kind !== undefined) errors.push(`${it.id}: a lead must not carry an item_kind`);
+  if (!onTopic && it.item_kind !== undefined) errors.push(`${it.id}: a "none" item must not carry an item_kind`);
+  if (it.record_type === 'CONSENT' && it.status !== 'lead') {
+    errors.push(`${it.id}: a CONSENT item is a lead, never a record`);
+  }
+  if (it.item_kind === 'statement' && it.sponsors.length === 0 && !/sponsors not found:\s*\S/.test(it.notes)) {
+    errors.push(`${it.id}: a statement needs sponsors, or notes saying "sponsors not found: <reason>"`);
+  }
+  if (it.record_type === 'ACTION_ITEM_NAMED') {
+    if (roster) {
+      const matched = new Set<string>();
+      for (const m of it.members) {
+        const r = matchMember(roster, m.name, it.date);
+        if ('error' in r) errors.push(`${it.id}: ${r.error}`);
+        else matched.add(r.member.name + '|' + r.member.seat);
+      }
+      if (!/partial roll call:/.test(it.notes)) {
+        for (const s of seatedOn(roster, it.date)) {
+          if (!matched.has(s.name + '|' + s.seat)) {
+            errors.push(`${it.id}: seated member ${s.name} is missing from the roll call (add "partial roll call:" to notes if the record is partial)`);
+          }
+        }
+      }
+    }
+    if (it.members.some((m) => m.derived === true)) {
+      const plain = PLAIN_TALLY.exec(it.tally ?? '');
+      const yes = it.members.filter((m) => m.vote === 'yes').length;
+      const no = it.members.filter((m) => m.vote === 'no').length;
+      if (!plain || Number(plain[1]) !== yes || Number(plain[2]) !== no) {
+        errors.push(`${it.id}: derived votes need a plain tally that closes with the members listed (tally ${JSON.stringify(it.tally)}, ${yes} yes, ${no} no)`);
+      }
+    }
+  }
+  return errors;
+}
+
 /** Shape check, then the cross-field rules. Every item error names the item id. */
-export function validateInventory(file: unknown, topicKeys: string[]): ValidationResult {
+export function validateInventory(file: unknown, topicKeys: string[], opts: ValidateOptions = {}): ValidationResult {
   const parsed = InventoryFileSchema.safeParse(file);
   if (!parsed.success) {
     return {
@@ -128,6 +207,7 @@ export function validateInventory(file: unknown, topicKeys: string[]): Validatio
     if (it.date < f.window.from || it.date > f.window.to) {
       errors.push(`${it.id}: date ${it.date} is outside the window ${f.window.from}..${f.window.to}`);
     }
+    if (opts.strict) errors.push(...strictItemErrors(it, opts.roster));
     if (it.record_type === 'ACTION_ITEM_NAMED') {
       if (it.members.length === 0) errors.push(`${it.id}: ACTION_ITEM_NAMED needs members`);
       const yes = it.members.filter((m) => m.vote === 'yes').length;
@@ -136,7 +216,7 @@ export function validateInventory(file: unknown, topicKeys: string[]): Validatio
         errors.push(`${it.id}: split is ${it.split} but the members show ${no} No vote(s)`);
       }
       // A plain "Y-N" tally must agree with the members listed, or the list is partial.
-      const plain = /^\s*(\d+)\s*-\s*(\d+)\s*$/.exec(it.tally ?? '');
+      const plain = PLAIN_TALLY.exec(it.tally ?? '');
       if (plain && it.members.length > 0 && (Number(plain[1]) !== yes || Number(plain[2]) !== no)) {
         errors.push(`${it.id}: tally "${it.tally}" does not match the members listed (${yes} yes, ${no} no)`);
       }

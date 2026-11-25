@@ -1,4 +1,5 @@
 import type { InventoryFile } from './schema.js';
+import type { RosterFile } from './roster.js';
 
 /** A minimal valid file. Each test changes exactly one thing. */
 export function fixture(): InventoryFile {
@@ -51,4 +52,48 @@ export function fixture(): InventoryFile {
     searched: ['example.gov'],
     blocked: [],
   };
+}
+
+/**
+ * A file that passes strict validation: a two-member roster, one split named record carrying every
+ * new field, and one lead. Each strict test changes exactly one thing.
+ */
+export function strictFixture(): { file: InventoryFile; roster: RosterFile } {
+  const file = fixture();
+  const record = file.items[0];
+  record.status = 'record';
+  record.item_kind = 'policy';
+  record.deciding_quote = 'The Council approves Ordinance 26-01 by a vote of 1-1 with the Mayor breaking the tie.';
+  record.text_store_path = 'local-inventory/store/testville/2026-06-10-ord-26-01.txt';
+  record.own_item = { confirmed: true, source: 'minutes 2026-06-10, item 6' };
+  const lead = {
+    ...record,
+    id: 'place:1800001:2026-07-08:Res 26-05',
+    date: '2026-07-08',
+    item_no: 'Res 26-05',
+    title: 'Routine claims',
+    instrument: 'resolution' as const,
+    record_type: 'CONSENT' as const,
+    split: false,
+    tally: null,
+    members: [],
+    sponsors: [],
+    subject: 'routine claims',
+    status: 'lead' as const,
+    text_read: false,
+    notes: '',
+  };
+  delete lead.item_kind;
+  delete lead.deciding_quote;
+  delete lead.text_store_path;
+  delete lead.own_item;
+  file.items.push(lead);
+  const roster: RosterFile = {
+    city: file.city,
+    members: [
+      { name: 'Ann Alpha', seat: 'D1', from: '2020-01-01', to: null, source_url: 'https://example.gov/council', store_path: 'local-inventory/store/testville/roster.html' },
+      { name: 'Bob Beta', seat: 'D2', from: '2020-01-01', to: null, source_url: 'https://example.gov/council', store_path: 'local-inventory/store/testville/roster.html' },
+    ],
+  };
+  return { file, roster };
 }

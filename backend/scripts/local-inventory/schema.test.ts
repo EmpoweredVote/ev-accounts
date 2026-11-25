@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { fixture } from './fixture.js';
-import { validateInventory } from './schema.js';
+import { fixture, strictFixture } from './fixture.js';
+import { isRecord, validateInventory } from './schema.js';
 
 const TOPICS = ['residential-zoning', 'housing'];
 
@@ -107,5 +107,112 @@ describe('validateInventory', () => {
     const r = validateInventory(f, TOPICS);
     expect(r.ok).toBe(false);
     expect(r.errors[0]).toContain('no items');
+  });
+});
+
+describe('strict validation (G1)', () => {
+  const strict = (f: ReturnType<typeof strictFixture>) =>
+    validateInventory(f.file, ['residential-zoning'], { roster: f.roster, strict: true });
+  /** Run one mutation; the result must fail with exactly one error that names the item and the subject. */
+  function oneError(mutate: (f: ReturnType<typeof strictFixture>) => void, subject: RegExp) {
+    const f = strictFixture();
+    mutate(f);
+    const r = strict(f);
+    expect(r.ok).toBe(false);
+    const hits = r.errors.filter((e) => subject.test(e));
+    expect(hits, r.errors.join('\n')).toHaveLength(1);
+    expect(f.file.items.some((it) => hits[0].startsWith(`${it.id}:`))).toBe(true);
+    return r;
+  }
+
+  it('the strict fixture passes', () => {
+    const { file, roster } = strictFixture();
+    expect(validateInventory(file, ['residential-zoning'], { roster, strict: true })).toEqual({ ok: true, errors: [] });
+  });
+  it('pilot-shaped files still pass without opts', () => {
+    expect(validateInventory(fixture(), ['residential-zoning']).ok).toBe(true);
+  });
+  it('isRecord reads status', () => {
+    const { file } = strictFixture();
+    expect(file.items.map(isRecord)).toEqual([true, false]);
+  });
+  it('rule 1: an item with no status', () => oneError((f) => delete f.file.items[1].status, /status/));
+  it('rule 2: a record with no deciding_quote', () => oneError((f) => (f.file.items[0].deciding_quote = ''), /deciding_quote/));
+  it('rule 2: a record with no text_store_path', () => oneError((f) => delete f.file.items[0].text_store_path, /text_store_path/));
+  it('rule 2: a record whose text was not read', () => oneError((f) => (f.file.items[0].text_read = false), /text_read/));
+  it('rule 3: an on-topic record with no item_kind', () => oneError((f) => delete f.file.items[0].item_kind, /item_kind/));
+  it('rule 3: a lead that carries an item_kind', () => oneError((f) => (f.file.items[1].item_kind = 'policy'), /item_kind/));
+  it('rule 3: a "none" item that carries an item_kind', () =>
+    oneError((f) => {
+      f.file.items[0].topic_key = 'none';
+    }, /item_kind/));
+  it('rule 4: a CONSENT record', () =>
+    oneError((f) => {
+      f.file.items[0].record_type = 'CONSENT';
+    }, /CONSENT/));
+  it('rule 5: a named on-topic record with no own_item', () => oneError((f) => delete f.file.items[0].own_item, /own_item/));
+  it('rule 5: an own_item that is not confirmed', () =>
+    oneError((f) => (f.file.items[0].own_item = { confirmed: false, source: 'minutes p.2' }), /own_item/));
+  it('rule 5: an own_item with an empty source', () =>
+    oneError((f) => (f.file.items[0].own_item = { confirmed: true, source: ' ' }), /own_item/));
+  it('rule 6: a statement with no sponsors and no reason', () =>
+    oneError((f) => {
+      f.file.items[0].item_kind = 'statement';
+      f.file.items[0].sponsors = [];
+    }, /sponsors/));
+  it('rule 6: a statement with "sponsors not found:" and a reason passes that rule', () => {
+    const f = strictFixture();
+    f.file.items[0].item_kind = 'statement';
+    f.file.items[0].sponsors = [];
+    f.file.items[0].notes = 'sponsors not found: minutes do not list a sponsor';
+    expect(strict(f).ok).toBe(true);
+  });
+  it('rule 6: "sponsors not found:" with no reason does not count', () =>
+    oneError((f) => {
+      f.file.items[0].item_kind = 'statement';
+      f.file.items[0].sponsors = [];
+      f.file.items[0].notes = 'sponsors not found:  ';
+    }, /sponsors/));
+  it('rule 7: an off-roster voter is rejected with the roster error', () => {
+    const { file, roster } = strictFixture();
+    file.items[0].members.push({ name: 'Nobody Here', vote: 'yes' });
+    file.items[0].tally = null;
+    const r = validateInventory(file, ['residential-zoning'], { roster, strict: true });
+    expect(r.errors.some((e) => /Nobody Here/.test(e))).toBe(true);
+  });
+  it('rule 7: a voter who had left the council by the meeting date', () =>
+    oneError((f) => (f.roster.members[1].to = '2026-01-01'), /Bob Beta/));
+  it('rule 7: a seated member missing from the roll call', () =>
+    oneError(
+      (f) => {
+        f.roster.members.push({ name: 'Cy Gamma', seat: 'D3', from: '2020-01-01', to: null, source_url: 'u', store_path: 'p' });
+      },
+      /Cy Gamma/,
+    ));
+  it('rule 7: a missing member is allowed with "partial roll call:" in notes', () => {
+    const f = strictFixture();
+    f.roster.members.push({ name: 'Cy Gamma', seat: 'D3', from: '2020-01-01', to: null, source_url: 'u', store_path: 'p' });
+    f.file.items[0].notes = 'partial roll call: minutes list two of three';
+    expect(strict(f).ok).toBe(true);
+  });
+  it('rule 8: derived votes with a tally that does not close', () =>
+    oneError((f) => {
+      f.file.items[0].members[0].derived = true;
+      f.file.items[0].tally = '5-1';
+    }, /derived/));
+  it('rule 8: derived votes with a non-plain tally', () =>
+    oneError((f) => {
+      f.file.items[0].members[0].derived = true;
+      f.file.items[0].tally = 'passed on voice vote';
+    }, /derived/));
+  it('rule 8: derived votes with a closing tally pass', () => {
+    const f = strictFixture();
+    f.file.items[0].members[0].derived = true;
+    expect(strict(f).ok).toBe(true);
+  });
+  it('strict rules do not fire without strict', () => {
+    const f = strictFixture();
+    delete f.file.items[0].deciding_quote;
+    expect(validateInventory(f.file, ['residential-zoning'], { roster: f.roster }).ok).toBe(true);
   });
 });
