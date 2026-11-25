@@ -189,7 +189,11 @@ case names the item by its inventory id.
 
 - `{{CODEBOOK}}` in the collector brief (`.claude/skills/season-topic-prep/templates/BRIEF-inventory-local.md`)
   and in both sections of the second-reader brief (`templates/BRIEF-second-reader-local.md`) is filled with
-  **Part A only**, from its heading to the END OF PART A marker.
+  **Part A only**, from its `## 1. Purpose` heading to the END OF PART A marker.
+- `local:trust` and `local:census` read this file (`--codebook`): the version from the title line, and the ids from
+  the fenced list in section 8. Keep both in their present shape; the parser (`backend/scripts/local-inventory/
+  codebook.ts`) fails loudly if it cannot find either. A pre-registration must carry the same version and every
+  section 8 id in `excluded_ids`; a trust file written under another major version reads as not usable.
 - It replaces the pilot's `TAGGING-RULES.md`. Rules 1–3 are the pilot's rules, with two wordings changed in 1.0:
   rule 1 reads "from the title and summary (and the full text when present)", and the grant test reads "unless the
   instrument's own text sets up a programme or a rule on a topic". Pilot rule 4 (`item_kind`) became section 4,

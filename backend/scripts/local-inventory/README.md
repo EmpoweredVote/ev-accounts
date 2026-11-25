@@ -15,12 +15,15 @@ Output is local and never pushed: `<research root>/local-inventory/` (the resear
 
 ```
 local-inventory/
-  topics.json            served topic keys of the target season (a JSON array)
-  topic-questions.md     key + question text, pasted into the brief (never the rungs)
+  topics.json            served topic keys of the target season: exactly a JSON array of strings
+  topic-questions.md     key + question text, pasted into every brief (never the rungs)
+  duties.json            census only: item id -> true where a higher law set the duty ({} is valid)
   <city-slug>/
     confirmations.json   worked-out votes confirmed from the official minutes (not in the inventory file)
     full.json            last full council year
     deep.json            earlier years, limited to subjects the full pass found
+    roster.json          every member in the window, dated and sourced, with optional aliases
+    store-staging/       the store root: every store_path and text_store_path is relative to it
     run-log.json         { "hours": n, "websearches": n, "webfetches": n, "agent_tokens": n }
     dl/                  downloaded pages and PDFs
   REPORT-table.md        written by rollup.ts
@@ -34,8 +37,8 @@ local-inventory/
 From `backend/`, with absolute paths:
 
 ```bash
-npx tsx scripts/local-inventory/validate.ts --topics <abs topics.json> <abs full.json> [<abs deep.json>]
-npx tsx scripts/local-inventory/rollup.ts --topics <abs topics.json> --out <abs REPORT-table.md> [--confirmations <abs confirmations.json>]... <abs file>...
+npx tsx scripts/local-inventory/validate.ts --topics <abs topics.json> [--strict --roster <abs roster.json> --store <abs city>/store-staging] <abs full.json> [<abs deep.json>]
+npx tsx scripts/local-inventory/rollup.ts --topics <abs topics.json> --out <abs REPORT-table.md> [--roster <abs roster.json>]... [--confirmations <abs confirmations.json>]... <abs file>...
 ```
 
 `validate.ts` exits 1 and names each problem. `rollup.ts` prints a `WARNING` line for any city whose answer is
@@ -66,13 +69,21 @@ and positions. A file that lacks a vote you know happened is not trusted.
   votes cast (absent, abstain and recused do not count), and its count is always printed ("14 of 15 Yes"). It
   shows a side only and never picks a position alone.
 - **Provisional.** A pattern is provisional while any of its votes sits on an item with worked-out (`derived`)
-  members that `confirmations.json` does not confirm. The table says how many are not yet confirmed. A
+  members that `confirmations.json` does not confirm, while its city has no roster (it is then grouped by
+  printed name), or while a name in it does not resolve on the roster. The table gives the reason. A
   confirmation that disagrees with the inventory prints a `WARNING` and leaves the item unconfirmed.
+- **One person, one key.** Every tool turns a printed name into a roster person with `resolveMember`
+  (`roster.ts`): full name or alias, then a bare whole surname, then initial and surname, among the members
+  seated on the vote date. Ambiguity is an error, never a guess.
 
 ## Trust flow
 
-1. Collect `full.json` / `deep.json`; run `validate.ts` (add the roster and strict mode for a trusted city).
-2. Check the roster, then confirm worked-out votes from the official minutes into `confirmations.json`.
-3. Run `known.ts`, `sample.ts`, `agreement.ts` and `plant.ts` to test the file against votes you already hold.
-4. Run `rollup.ts` with `--confirmations`; read every `WARNING` and every provisional pattern.
-5. The census builder and the trust file come next; until they exist, nothing here makes a city trusted.
+The full run, step by step, is `.claude/skills/season-topic-prep/LOCAL.md` (Stage L). In short:
+
+1. Collect `full.json` / `deep.json` and `roster.json`; run `validate.ts --strict --roster … --store …`.
+2. Run `known.ts`, `plant.ts` (on the deep file too, with `--with`), `sample.ts draw`, then write `hidden.json`
+   and run `sample.ts worklist2`; then the two second readers, the blindness checks and `agreement.ts`.
+3. `trust.ts write --codebook …` re-runs all eight gates from the files and writes `trust.json` and `TRUST.md`;
+   `trust.ts --check --topics … --codebook …` says whether the city is still usable.
+4. `census.ts` reads trusted, fresh cities only. Confirm worked-out votes into `confirmations.json` before a
+   census; a confirmation that disagrees withdraws the city.

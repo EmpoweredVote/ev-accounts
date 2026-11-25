@@ -328,3 +328,41 @@ npm script names (`local:validate`, `local:trust`, …) are the builder's call.
 - The Monday Story for Stage L (suggested: one Story per city, `S3 local inventory — <city>`, same board
   and group as topic prep, posted with the existing update helper where its fields fit).
 - How the hand-read meeting notes are recorded, as long as each minuted item is listed with its match.
+
+## Amendments after the whole-branch review (2026-11-24)
+
+*Author's amendments — owner to confirm.* Each line is a change this fix wave made from the spec as approved.
+
+- **One identity resolver.** `roster.ts` `resolveMember` is the only way a printed name becomes a person: full name
+  or alias, then a bare whole surname, then initial and surname, among members seated on the date; two candidates
+  or none is an error. Roster rows gain optional `aliases`. A person is the normalised roster `name`
+  (`personKey`). Strict validation, known votes (G3), confirmations, the roll-up and the census all use it, so
+  `known`, `rollup` and `census` take a roster; records and patterns carry the roster name, the seat and the scope.
+- **`worklist2`.** The draw no longer writes the pass-2 worklist. `local:sample worklist2` builds it after
+  `hidden.json` exists, mixing the on-topic records with the hidden items. Both worklists are plain arrays; ids
+  with no saved text go to `pass2-missing-text.json`, never to a reader, and block.
+- **Text files checked and hashed.** The store root is `<city>/store-staging`. Strict validation (`--store`)
+  requires each record's text to exist, be non-empty and contain its deciding quote; G7 requires each hidden
+  item's text. Every saved text is hashed in the trust file. A path that leaves the store root is an error.
+- **Blindness files required.** `second-reader/blindness-pass1.txt` and `blindness-pass2.txt` are required and
+  hashed; G8 fails unless each starts `PASS (N tool calls scanned, …)` with N above 0.
+- **G8 reads only what was read.** A `TEXT NOT READ:` row is never agreement and blocks G8; a hidden item pass 2
+  did not read blocks G8; a hidden item a second reader puts on a topic is a disagreement until ruled (upheld:
+  `on_topic: true` in `hidden.json`, counted by G7).
+- **`resolved.json` and `disagreements.md`.** `resolved.json` is `[{ id, ruling: "first-reader-stands",
+  ruled_by, date }]`, a record of the owner's rulings. `disagreements.md` is required and hashed whenever there is
+  a disagreement, and must name every disagreement's id. A stray, unsigned or undated ruling fails G8.
+- **A confirmation that disagrees withdraws the city.** `--check` reads `confirmations.json` (still never hashed)
+  and reports a mismatch as a problem; the census refuses the whole city on any mismatch.
+- **Codebook and topics pinned.** `local:trust write` and `--check` take `--codebook` (the tagging codebook file):
+  the prereg must carry its version and every worked-case id in `excluded_ids`, and a trust file of another major
+  version is a problem. `--check` and the census require `--topics`; a topic problem makes trust false; a census
+  `--topic` not in the list exits 2.
+- **Should-fix tightenings.** G1 checks every item that lists members (not only NAMED) and fails a full and deep
+  copy of one id that disagree; G3 counts distinct item ids; G4 also runs on the deep file, which therefore needs
+  a split known vote of its own, and its fault marker is the planted value, never the item id; G5(a) fails a file
+  date missing from the calendar and a calendar date outside the window; G5(b) requires every own-vote item of a
+  hand-read meeting; G6 requires a reason after `text not read:`; `records.tsv` gains `under_10pct_no` for the LR1
+  hold; TRUST.md prints each count on its own; dates are local.
+- **Left for Stage 5 and the first local topic:** LR8 (`mayor_act` is collected and read nowhere) and LR9 in code
+  (no check on `body`).

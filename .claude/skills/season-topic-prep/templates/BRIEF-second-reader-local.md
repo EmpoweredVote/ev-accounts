@@ -4,22 +4,27 @@
      ONLY its own section below (from its "## Pass N" heading to the end of that section) and ONLY its own
      worklist file. Never give one agent both passes. Fill every {{…}} in the section you hand over and delete
      these comments.
-     - {{CODEBOOK}}: paste PART A ONLY of docs/codebook/local-inventory-tagging.md, from its "Part A" heading
-       to the END OF PART A marker. Never paste Part B: it describes the checks.
+     - {{CODEBOOK}}: paste PART A ONLY of docs/codebook/local-inventory-tagging.md, from its `## 1. Purpose`
+       heading to the END OF PART A marker. Never paste Part B: it describes the checks.
      - {{TOPIC_QUESTIONS}}: paste <research root>/local-inventory/topic-questions.md (key and question only,
        never the rungs).
-     - {{WORKLIST_PATH}}: the pass's worklist, written by backend/scripts/local-inventory/sample.ts.
+     - {{WORKLIST_PATH}}: the pass's worklist, written by backend/scripts/local-inventory/sample.ts
+       (pass 1: `draw/pass1-worklist.json` from `draw`; pass 2: `draw/pass2-worklist.json` from `worklist2`,
+       run after hidden.json exists). Both are plain JSON arrays. Never hand over `pass2-missing-text.json`.
      - {{OUT_PATH}}: where the agent writes its tags; read by backend/scripts/local-inventory/agreement.ts.
-     - {{STORE_ROOT}} (pass 2 only): the source store root the worklist's text_store_path values are under.
+     - {{STORE_ROOT}} (pass 2 only): <abs city>/store-staging, the city's staging store, which the worklist's
+       text_store_path values are relative to.
      Do not add anything that says how the worklist was made. Run `topic:blindness-check` on each agent's
-     transcript with every tagged file, the draw and the other pass's worklist as --forbid. A forbidden read
-     voids the run. Design: docs/superpowers/specs/2026-11-24-local-inventory-gates-design.md, "G8". -->
+     transcript with the --forbid list in LOCAL.md step 8 (the tagged files, the draw, hidden.json, the other
+     pass's worklist and output, and the runner's files). A forbidden read voids the run; local:trust requires
+     both blindness files to say PASS. A pass-2 row marked TEXT NOT READ blocks G8 until the text is saved and
+     the row re-read. Design: docs/superpowers/specs/2026-11-24-local-inventory-gates-design.md, "G8". -->
 
 ## Pass 1 — titles
 
 🔴 **Read only two things: the worklist file named below, and the codebook pasted below.** Do not open
-`draw.json`, any other worklist, any inventory file (`full.json`, `deep.json`, any `tags-*.json`), or any other
-file in the research folder. Do not search the web. Do not fetch any page.
+`draw.json`, `hidden.json`, any other worklist, any inventory file (`full.json`, `deep.json`, any `tags-*.json`),
+any other reader's output, or any other file in the research folder. Do not search the web. Do not fetch any page.
 
 You tag council items by subject. You only COUNT and TAG. Do NOT judge anyone's stance, rate, rank or place
 anyone on any scale. No party names anywhere in your output.
@@ -70,8 +75,8 @@ It must print `match` and `0 kind errors`. Reply with one line: the row count, t
 
 🔴 **Read only three things: the worklist file named below, the codebook pasted below, and the text files the
 worklist names.** Open a text file only at the exact path a worklist row gives, under `{{STORE_ROOT}}`. Do not
-open `draw.json`, any other worklist, any inventory file (`full.json`, `deep.json`, any `tags-*.json`), or any
-other file in the research folder or the store. Do not search the web. Do not fetch any page.
+open `draw.json`, `hidden.json`, any other worklist, any inventory file (`full.json`, `deep.json`, any
+`tags-*.json`), any other reader's output, or any other file in the research folder or the store. Do not search the web. Do not fetch any page.
 
 You tag council items by subject. You only COUNT and TAG. Do NOT judge anyone's stance, rate, rank or place
 anyone on any scale. No party names anywhere in your output.

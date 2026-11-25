@@ -2,7 +2,8 @@
 
 <!-- Orchestrator: fill every {{…}}, delete these comments, give the collector ONE pass (council action OR
      coverage) and ONE output path. Fill {{CODEBOOK}} with PART A ONLY of docs/codebook/local-inventory-tagging.md
-     (from its "Part A" heading to the END OF PART A marker) and {{CODEBOOK_VERSION}} from its title.
+     (from its `## 1. Purpose` heading to the END OF PART A marker) and {{CODEBOOK_VERSION}} from its title.
+     Fill {{STORE_ROOT}} with <abs city>/store-staging (the city's staging store) until a PR is opened.
      Design: docs/superpowers/specs/2026-11-24-local-inventory-gates-design.md.
      Checker and roll-up: backend/scripts/local-inventory/README.md. -->
 
@@ -19,6 +20,8 @@ anyone on any scale, and do NOT skip an item because it looks unimportant or off
 - {{DEEP_PASS_LIMIT}} <!-- deep pass only: "Record only items on these subjects: …". Delete for a full pass. -->
 - Already held, do not collect again: {{ALREADY_HELD}}
 - Known portals: {{PORTALS}}
+- Store root: **`{{STORE_ROOT}}`**. Every `store_path` and `text_store_path` you write is a path relative to this
+  folder (for example `minutes/2026-06-10.txt`), never absolute and never climbing out of it with `..`.
 
 ## Fetching rules
 
@@ -76,15 +79,17 @@ business, second reading, or removed from consent and voted separately), on **an
   resolution or motion text was fetched, saved to the source store and read). Fetch and read the full text of
   every on-topic item that had its own vote, so it can become a record.
 - `deciding_quote` (records only): the sentence of the text that puts the item on its topic, copied verbatim.
-- `text_store_path` (records only): the path, under the source store root, of the saved copy of the item's own
+- `text_store_path` (records only): the path, relative to `{{STORE_ROOT}}`, of the saved copy of the item's own
   text. Save the text alone in that file (the ordinance, resolution or motion as adopted), with no tags, topic
-  keys or notes of ours in it.
-- `own_item` (on-topic `ACTION_ITEM_NAMED` items): `{"confirmed": true, "source": "<agenda URL>"}` once the
-  meeting's agenda shows the item as its own agenda item, not part of consent or an en bloc group.
+  keys or notes of ours in it. 🔴 The checker opens that file: it must exist, must not be empty, and must contain
+  your `deciding_quote` word for word (line breaks and runs of spaces are ignored).
+- `own_item` (every on-topic `ACTION_ITEM_NAMED` **record**): `{"confirmed": true, "source": "<agenda URL>"}` once
+  the meeting's agenda shows the item as its own agenda item, not part of consent or an en bloc group.
 - `members[].derived`: `true` on a vote you worked out rather than read beside the name (for example, a Yes
-  worked out as "everyone else on the roster" when the feed names only No and absent members). Allowed only
-  when the roster has passed its check (every member dated, every date sourced) **and** the printed tally closes
-  with the members listed. Never set it on a name the record prints.
+  worked out as "everyone else on the roster" when the feed names only No and absent members). You may mark a
+  vote derived **only when the printed tally closes** with the members listed. Never set it on a name the record
+  prints. A derived vote is trusted only after the roster you write passes its check (G2, run after this pass):
+  the checker enforces the tally, and G2 the roster.
 - `summary`: the official summary or synopsis of the item, word for word, when the source gives one.
 - `url_item`, `url_minutes`, `names_from` (`page text`, `pdf text`, `open data`, `reader summary`, `news`), `notes`.
 
@@ -98,10 +103,11 @@ Write both beside `{{OUT_PATH}}`. Each **roster row** carries its own official s
 one official source for the whole file: the city's own meeting calendar.
 
 - `roster.json`: every council member who sat at any time in the window, one row per member per seat:
-  `{"name","seat","from","to","source_url","store_path"}`. `from` and `to` are YYYY-MM-DD; `to` is `null` for a
+  `{"name","seat","from","to","source_url","store_path"}`, plus `"aliases": [..]` when the record prints the same
+  person another way (a nickname, a maiden name, "Bob" for "Robert"). Write the full name as `name`. `from` and `to` are YYYY-MM-DD; `to` is `null` for a
   member still sitting. Record mid-term changes (resignation, appointment, death) as their own dates. Each date
   rests on an official source: the city's member page, the election certification, or the appointing
-  resolution. `source_url` is that page; `store_path` is its saved copy in the store's `jurisdictions/`.
+  resolution. `source_url` is that page; `store_path` is its saved copy under `{{STORE_ROOT}}/jurisdictions/`.
   ```json
   {"city":{"name":"{{CITY}}","state":"{{STATE}}","scope":"{{SCOPE}}"},
    "members":[{"name":"..","seat":"..","from":"..","to":null,"source_url":"..","store_path":".."}]}
@@ -134,7 +140,7 @@ What local outlets reported the council and mayor arguing about in the window.
 
 ## Topic keys (Season 3 draft)
 
-{{TOPIC_LIST}} <!-- paste <research>/topic-questions.md: key and question only, never the rungs -->
+{{TOPIC_LIST}} <!-- paste <research root>/local-inventory/topic-questions.md: key and question only, never the rungs -->
 
 ## Output: ONE JSON file at {{OUT_PATH}}
 

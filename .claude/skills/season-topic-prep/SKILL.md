@@ -89,14 +89,15 @@ The design and its reasons: `docs/superpowers/specs/2026-10-20-season-topic-prep
 | Topic list hash for a single-subject verdict | `npm run source-store --prefix backend -- topic-list-hash --season open\|draft\|<uuid>` |
 | Read-only query (one SQL file, inside `BEGIN READ ONLY … ROLLBACK`) | `npm run db:ro --prefix backend -- --file <abs .sql> [--json]` |
 | Identity check (roll-call names to roster people) | `npm run census:identity --prefix backend -- --rollcalls <abs json> --sessions <abs json> --roster <abs tsv> --out <abs json>` |
-| Local inventory: shape check (G1 with `--strict`) | `npm run local:validate --prefix backend -- --topics <abs json> [--strict --roster <abs roster.json>] <abs file>...` |
-| Local inventory: known votes (G3) | `npm run local:known --prefix backend -- --known <abs known-votes.json> <abs file>...` |
-| Local inventory: planted faults (G4) | `npm run local:plant --prefix backend -- --file <abs> --roster <abs> --known <abs> --topics <abs>` |
-| Local inventory: seeded draws (G5b, G7, G8) | `npm run local:sample --prefix backend -- draw --prereg <abs> --prereg-sha <abs> --full <abs> [--deep <abs>] --out <abs dir>` |
-| Local inventory: second-reader figures (G8) | `npm run local:agreement --prefix backend -- --first <abs> [--first <abs>] --draw <abs> --pass1 <abs> --pass2 <abs> [--resolved <abs>] --out <abs md>` |
-| Local inventory: trust file, write / check | `npm run local:trust --prefix backend -- write --city <abs dir> --topics <abs> --codebook-version <v> --rulings LR1,…,LR9` / `… -- --check --city <abs dir> --topics <abs>` |
-| Local inventory: city × topic table | `npm run local:rollup --prefix backend -- --topics <abs json> --out <abs md> [--confirmations <abs>]... <abs file>...` |
-| Local census (trusted cities only) | `npm run local:census --prefix backend -- --topic <key> --city <abs dir>... --duties <abs json> --topics <abs topics.json> --out <abs dir>` |
+| Local inventory: shape check (G1 with `--strict`) | `npm run local:validate --prefix backend -- --topics <abs json> [--strict --roster <abs roster.json> --store <abs city>/store-staging] <abs file>...` |
+| Local inventory: known votes (G3) | `npm run local:known --prefix backend -- --known <abs known-votes.json> --roster <abs roster.json> <abs file>...` |
+| Local inventory: planted faults (G4) | `npm run local:plant --prefix backend -- --file <abs> --roster <abs> --known <abs> --topics <abs> --store <abs city>/store-staging [--with <abs full.json>]` |
+| Local inventory: seeded draws (G5b, G7, pass 1 of G8) | `npm run local:sample --prefix backend -- draw --prereg <abs> --prereg-sha <abs> --full <abs> [--deep <abs>] --out <abs dir>` |
+| Local inventory: pass-2 worklist (after `hidden.json`) | `npm run local:sample --prefix backend -- worklist2 --draw <abs> --full <abs> [--deep <abs>] --hidden <abs hidden.json> --out <abs dir>` |
+| Local inventory: second-reader figures (G8) | `npm run local:agreement --prefix backend -- --first <abs> [--first <abs>] --draw <abs> --pass1 <abs> --pass2 <abs> --hidden <abs hidden.json> [--disagreements <abs md>] [--resolved <abs>] --out <abs md>` |
+| Local inventory: trust file, write / check | `npm run local:trust --prefix backend -- write --city <abs dir> --topics <abs> --codebook <abs docs/codebook/local-inventory-tagging.md> --rulings LR1,…,LR9` / `… -- --check --city <abs dir> --topics <abs> --codebook <abs>` |
+| Local inventory: city × topic table | `npm run local:rollup --prefix backend -- --topics <abs json> --out <abs md> [--roster <abs roster.json>]... [--confirmations <abs>]... <abs file>...` |
+| Local census (trusted cities only) | `npm run local:census --prefix backend -- --topic <key> --city <abs dir>... --duties <abs json> --topics <abs topics.json> --codebook <abs tagging codebook> --out <abs dir>` |
 
 `--research <dir>` joins `<dir>/rows.tsv` onto the database rows. `--research-only <dir>` uses `rows.tsv` alone
 (for a frozen test set). Every file path passed to `db:ro` and `census:identity` must be absolute too.
@@ -139,7 +140,8 @@ otherwise unclear, 🛑 **ask the runner to rule the path** (one question, with 
 - Each city first passes Stage L, the local inventory, once: follow [LOCAL.md](LOCAL.md). The local rulings
   LR1–LR9 are in [RULINGS.md](RULINGS.md) "Local rulings".
 - 🔴 Stage 0 refuses a city without a passing, non-stale trust file:
-  `npm run local:trust --prefix backend -- --check --city <abs dir> --topics <abs topics.json>` must exit 0.
+  `npm run local:trust --prefix backend -- --check --city <abs dir> --topics <abs topics.json> --codebook <abs docs/codebook/local-inventory-tagging.md>`
+  must exit 0.
 - The census for a local topic comes from `npm run local:census`, over the trusted cities only (LOCAL.md "How
   Stage L feeds Stages 0–5").
 - 🔴 The tagging codebook (`docs/codebook/local-inventory-tagging.md`) and the `local-inventory/` research folder
