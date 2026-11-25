@@ -490,8 +490,8 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
 Rulings for city councils and mayors, used by Stage L ([LOCAL.md](LOCAL.md)) and by Stages 0–5 on a local topic.
 LR1–LR6 were each asked and answered singly; LR7–LR9 were proposed in one message and accepted with the design
 ("Yes, write it"). The design records all nine:
-`docs/superpowers/specs/2026-11-24-local-inventory-gates-design.md`, "Local rulings". LR10 and LR11 came later
-(2026-11-25) and are recorded in the tagging codebook 1.1 and 1.2.
+`docs/superpowers/specs/2026-11-24-local-inventory-gates-design.md`, "Local rulings". LR10–LR12 came later
+(2026-11-25) and are recorded in the tagging codebook 1.1, 1.2 and 1.3.
 
 ### LR1 — one vote rule for every city council
 - **Ruling:** one vote rule for every city council, whatever its size. The codebook's "Small bodies" test applies
@@ -544,6 +544,9 @@ LR1–LR6 were each asked and answered singly; LR7–LR9 were proposed in one me
   city. Counted under their own topic when voted separately: a budget amendment with its own vote, a standalone
   spending ordinance, and the tax-rate or levy ordinance (`taxes`). A member's own words explaining a budget vote
   stay usable as own words on that topic.
+- **Clarified 2026-11-25 (Chris Andrews, LR12):** LR6 covers every annual budget the council adopts or reviews as a
+  whole, an agency's (a utility's, a transit corporation's) as well as the city's. A separate vote on one funding
+  choice counts, tagged by what it funds.
 - **Date and source:** 2026-11-24, Chris Andrews, `docs/superpowers/specs/2026-11-24-local-inventory-gates-design.md`.
 - **Scope:** city councils and mayors, on topics where the city holds a lever.
 
@@ -590,6 +593,21 @@ LR1–LR6 were each asked and answered singly; LR7–LR9 were proposed in one me
   may receive a city-controlled business permit or incentive are `economic-development`.
 - **Date and source:** 2026-11-25, Chris Andrews, after Bloomington's run 2 under codebook 1.1 failed G7 and G8.
   Recorded in the tagging codebook 1.2 (`docs/codebook/local-inventory-tagging.md`, section 3, cases 6.11–6.16).
+- **Scope:** city councils and mayors; the Stage L inventory and its second readers.
+
+### LR12 — five more topic-edge rulings
+- **Ruling:** five tagging rules. (1) An agency's whole annual budget (a utility's, a transit corporation's) is
+  `none`, like the city's (LR6): what a council chooses to fund is a lever, but a whole budget is too broad to say
+  which choice a member backed; a separate vote on one funding choice counts, tagged by what it funds. (2) Creating,
+  enlarging or removing a conservation or historic district over a residential area is `residential-zoning`.
+  (3) Removing or correcting parcels in an economic development or tax-increment area, with no change to what it
+  funds or supports, is `none`, with no size test; creating or enlarging one, approving its plan or pledging its
+  revenue is `economic-development`. (4) A zoning-code change with an affordability mechanism (incentives, bonuses
+  for affordable units, payment in lieu) is `housing`, not `residential-zoning`. (5) A statement for or against a
+  project because of its environmental effect is `local-environment`.
+- **Date and source:** 2026-11-25, Chris Andrews, after Bloomington's run 3 under codebook 1.2 failed G8 same-topic
+  (23 of 27). Recorded in the tagging codebook 1.3 (`docs/codebook/local-inventory-tagging.md`, sections 3 and 5,
+  cases 6.17–6.21).
 - **Scope:** city councils and mayors; the Stage L inventory and its second readers.
 
 ## Topic-scoped readings

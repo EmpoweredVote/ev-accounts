@@ -1,4 +1,4 @@
-# Local inventory tagging codebook — version 1.2
+# Local inventory tagging codebook — version 1.3
 
 🔴 **Forbidden to Stage 2 drafters.** The worked cases below name real instruments, votes and members. Put this
 file on every Stage 2 drafter's `--forbid` list, with the `local-inventory/` research folder.
@@ -50,6 +50,18 @@ No party names in any output.
      "technical" that changes what housing may be built, where or at what size is `residential-zoning`; only a
      text with no operative change (renumbering, typos, cross-references) is `none`;
    - a rule on who may receive a business permit or incentive that the city controls is `economic-development`;
+   - creating, enlarging or removing a conservation district or a historic district over a residential area
+     decides neighbourhood character: `residential-zoning`;
+   - removing or correcting parcels in an economic development or tax-increment area, with no change to what the
+     area funds or which projects it supports, is administrative: `none`, adjacent `economic-development`. There
+     is no size test: the test is what the instrument does. Creating or enlarging such an area, approving its
+     plan, or pledging its revenue to a project is `economic-development`. If a removal's own text says it is done
+     to end or redirect an incentive, tag it by that;
+   - a zoning-code change whose stated purpose or operative mechanism is affordability (affordable-housing
+     incentives, bonuses in exchange for affordable units, payment in lieu) is `housing`. `residential-zoning` is
+     for what may be built where, and at what density or form, with no affordability mechanism. When both keys
+     fit one text, an affordability mechanism decides: `housing`;
+   - a statement for or against a project because of its effect on the environment is `local-environment`;
    - when unsure, `"none"` and say which key is adjacent in the note.
 3. **note** — "" or one short sentence (the adjacent key, or why it is a weak fit).
 
@@ -110,11 +122,15 @@ and voted on separately is its own action item, and is tagged as one.
 
 **The annual budget (LR6).** The vote to adopt the city's annual budget is tagged `none`, with the subject worded
 exactly `annual budget adoption`, in every city. No `item_kind`. The budget spans every topic, so one vote on it
-shows nothing about any one of them. These are tagged under their own topic, by rule 2, when they have their own
-vote:
+shows nothing about any one of them. The same holds for every annual budget the council adopts or reviews as a
+whole: a utility's, a transit corporation's or another agency's. Its subject is `annual budget adoption: <body>`
+(for example `annual budget adoption: transit corporation`), its topic `none`, with the adjacent key in the note.
+What a council chooses to fund is a lever, but a whole budget is too broad to say which choice a member backed. A
+separate vote on one funding choice does count. These are tagged under their own topic, by rule 2, when they have
+their own vote:
 
-- a budget amendment with its own vote, by what the amendment funds or cuts (a routine transfer stays
-  `routine: budget amendment`, `none`);
+- a budget amendment with its own vote, by what the amendment funds or cuts (a motion to add money to expand bus
+  routes is `transportation-priorities`; a routine transfer stays `routine: budget amendment`, `none`);
 - a standalone spending ordinance, by what it funds;
 - the tax-rate or levy ordinance: `taxes`.
 
@@ -322,6 +338,63 @@ case names the item by its inventory id.
 - **Rule:** section 3, rule 2, business permits and incentives; section 3, "a procedural vote takes its item's
   topic"; section 4, `policy` and `step`.
 
+### 6.17 An agency's annual budget
+
+- **Item:** Bloomington, `place:1805860:2026-10-07:App Ord 2026-03`, the appropriation ordinance for the expenses
+  of Bloomington Transportation (the transit corporation) for the year ending December 31, 2027.
+- **Tag:** subject `annual budget adoption: transit corporation`; topic `none`; note "adjacent
+  transportation-priorities"; no `item_kind`.
+- **Reason:** a whole agency budget funds everything the agency does. A vote on it cannot say which funding choice
+  a member backed. A separate vote on one choice, such as adding money to expand bus routes, is tagged by what it
+  funds.
+- **Rule:** section 5, LR6.
+
+### 6.18 A conservation district
+
+- **Item:** Bloomington, `place:1805860:2026-05-06:Ord 2026-07`, a motion to postpone Ordinance 2026-07, "To Amend
+  Title 8 of the Bloomington Municipal Code, Entitled "Historic Preservation and Protection" To Establish A
+  Conservation District - Re: Cottage Grove Conservation District".
+- **Tag:** subject "motion to postpone: creates the Cottage Grove conservation district"; topic
+  `residential-zoning`; `item_kind` `step`, once the ordinance text is read.
+- **Reason:** a conservation district over a residential area decides the neighbourhood's character, which the
+  topic asks about. The entry is a motion to postpone, so it takes the ordinance's topic as a `step`.
+- **Rule:** section 3, rule 2, conservation and historic districts; section 3, "a procedural vote takes its item's
+  topic".
+
+### 6.19 Removing parcels from an economic development area
+
+- **Item:** Bloomington, `place:1805860:2026-09-16:Res 2026-18`, "A Resolution … Approving Certain Matters in
+  Connection with Removing Parcels from a Certain Economic Development Area". It removes residential parcels from
+  the consolidated economic development area. Its motion to introduce is
+  `place:1805860:2026-09-16:Res 2026-18 (motion to introduce)`.
+- **Tag:** subject "removes residential parcels from the consolidated economic development area"; topic `none`;
+  note "adjacent economic-development". The motion to introduce is `none` too.
+- **Reason:** the resolution corrects the area's boundary. It does not change what the area funds or which projects
+  it supports. How many parcels it removes does not matter; what it does does.
+- **Rule:** section 3, rule 2, boundary clean-up of a development or tax-increment area.
+
+### 6.20 Affordable housing incentives in the zoning code
+
+- **Item:** Bloomington, `place:1805860:2026-02-04:Ord 2026-01`, "To Amend Title 20 (Unified Development
+  Ordinance) of the Bloomington Municipal Code - Re: Response to Resolution 2025-12 Related to Amending the
+  Affordable Housing Incentives and Payment-in-Lieu Provisions".
+- **Tag:** subject "changes the zoning code's affordable housing incentives and payment in lieu"; topic `housing`;
+  `item_kind` `policy`.
+- **Reason:** the text changes the zoning code, so `residential-zoning` also fits. Its mechanism is affordability:
+  incentives and a payment in lieu of affordable units. An affordability mechanism decides between the two keys.
+- **Rule:** section 3, rule 2, affordability in the zoning code; section 4, `policy`.
+
+### 6.21 A statement against a project for its environmental effect
+
+- **Item:** Bloomington, `place:1805860:2024-03-27:Res 2024-04`, "A Resolution Opposing the LEAP Pipeline Water
+  Diversion Project". Its motion to introduce is `place:1805860:2024-03-27:Res 2024-04 (motion to introduce)`.
+- **Tag:** the resolution: subject "opposes a state water pipeline diversion project"; topic `local-environment`;
+  `item_kind` `statement`; sponsors as printed. The motion to introduce: the same topic, `step`.
+- **Reason:** the resolution states the council's view on a project another body controls, because of its effect
+  on the environment.
+- **Rule:** section 3, rule 2, statements on a project's environmental effect; section 4, `statement` and `step`;
+  LR5.
+
 <!-- END OF PART A — paste nothing below this line into any brief. -->
 
 # Part B — For the orchestrator (never pasted into a reader brief)
@@ -358,6 +431,7 @@ like 6.8 is never in G7's draw (G7 draws own-vote items), so only that whole-kin
 | 1.0 | 2026-11-24 | First version. Rules 1–3 from the pilot's `TAGGING-RULES.md`; `item_kind` from full text only; LR2, LR4, LR6, LR9 as tagging rules; eight worked cases; split into Part A (pasted) and Part B (orchestrator). | None trusted yet. |
 | 1.1 | 2026-11-25 | Owner ruling (Chris Andrews), three rules for procedural votes: a procedural vote takes its item's topic, with kind `step` (section 3, section 4); every motion with a recorded roll call or a printed tally is its own entry (section 5); an amendment or condition whose text was not read takes its parent's topic as a lead, with `text not read: <reason>` (section 3). Worked cases 6.9 and 6.10. Bloomington's run 1 under 1.0 failed G5(b) and G7 on this gap. A minor version on the owner's instruction, although it adds rules: no city was trusted under 1.0. | None trusted yet. |
 | 1.2 | 2026-11-25 | Owner ruling (Chris Andrews), five topic-edge rules (section 3): annexation is `growth-and-development` (its fiscal plan a `step`); reorganising a body is `none`; an amendment or condition keeps its parent's topic unless its text is only clerical; a meeting motion that names one item takes that item's topic as a `step`; tag by what the text changes, not its title, and business-permit rules are `economic-development`. Worked cases 6.11–6.16. Section 5: an entry that already had an id keeps it. Bloomington's run 2 under 1.1 failed G7 (4 of 30) and G8 (92.5% / 69%). | None trusted yet. |
+| 1.3 | 2026-11-25 | Owner ruling (Chris Andrews), five topic-edge rules: an agency's whole annual budget is `none`, like the city's, while a separate vote on one funding choice counts (section 5, LR6); a conservation or historic district over a residential area is `residential-zoning`; a boundary clean-up of a development or tax-increment area is `none`, with no size test; a zoning-code change with an affordability mechanism is `housing`; a statement on a project's environmental effect is `local-environment` (section 3). Worked cases 6.17–6.21. Bloomington's run 3 under 1.2 passed every gate but G8 same-topic (23 of 27). | None trusted yet. |
 
 - **Minor version** (1.0 → 1.1): a worked case is added. Trusted cities stay trusted.
 - **Major version** (1.x → 2.0): a rule is changed. Every trusted city is stale until the item types the change
@@ -393,4 +467,11 @@ place:1805860:2026-04-01:Ord 2026-06 (motion to suspend the rules for the petiti
 place:1805860:2026-05-20:Ord 2026-11
 place:1805860:2026-09-02:Ord 2026-18
 place:1805860:2026-09-02:Ord 2026-18 (motion to introduce)
+place:1805860:2026-10-07:App Ord 2026-03
+place:1805860:2026-05-06:Ord 2026-07
+place:1805860:2026-09-16:Res 2026-18
+place:1805860:2026-09-16:Res 2026-18 (motion to introduce)
+place:1805860:2026-02-04:Ord 2026-01
+place:1805860:2024-03-27:Res 2024-04
+place:1805860:2024-03-27:Res 2024-04 (motion to introduce)
 ```
