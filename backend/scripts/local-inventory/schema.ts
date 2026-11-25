@@ -1,0 +1,130 @@
+/**
+ * schema.ts — the shape of one local-inventory file, and its cross-field checks.
+ *
+ * A local inventory is a topic-blind list of what one city's council acted on and what local outlets
+ * reported, for one window of time. It counts and tags; it never judges a stance. Design:
+ * docs/superpowers/specs/2026-11-24-local-stance-research-design.md (Phase 1).
+ *
+ * Pure: no db.js import, no network, no filesystem.
+ */
+import { z } from 'zod';
+
+const DateSchema = z.string().regex(/^\d{4}-\d{2}-\d{2}$/, 'date must be YYYY-MM-DD');
+
+export const RECORD_TYPES = ['ACTION_ITEM_NAMED', 'ACTION_ITEM_TALLY', 'CONSENT', 'OTHER'] as const;
+
+export const ItemSchema = z.object({
+  /** "<scope>:<date>:<item_no>". The same item in a full and a deep pass file carries the same id. */
+  id: z.string().min(1),
+  date: DateSchema,
+  body: z.string().min(1),
+  item_no: z.string(),
+  title: z.string().min(1),
+  instrument: z.enum(['ordinance', 'resolution', 'motion', 'budget', 'appointment', 'contract', 'other']),
+  record_type: z.enum(RECORD_TYPES),
+  /** true = at least one No; false = unanimous among those voting; null = not known. */
+  split: z.boolean().nullable(),
+  tally: z.string().nullable(),
+  members: z.array(
+    z.object({ name: z.string().min(1), vote: z.enum(['yes', 'no', 'abstain', 'absent', 'recused']) }),
+  ),
+  sponsors: z.array(z.string()),
+  mayor_act: z.enum(['signed', 'vetoed', 'proposed', 'none', 'unknown']),
+  /** Plain words, written BEFORE topic_key, so the topic list cannot hide an issue it lacks. */
+  subject: z.string(),
+  /** A served topic key of the target season, or "none". */
+  topic_key: z.string().min(1),
+  /** A record counts only once its operative text has been read. */
+  text_read: z.boolean(),
+  url_item: z.string().nullable(),
+  url_minutes: z.string().nullable(),
+  names_from: z.enum(['page text', 'pdf text', 'open data', 'reader summary', 'news']),
+  notes: z.string(),
+});
+
+export const CoverageSchema = z.object({
+  outlet: z.string().min(1),
+  url: z.string().min(1),
+  date: DateSchema,
+  headline: z.string().min(1),
+  subject: z.string(),
+  topic_key: z.string().min(1),
+  members_quoted: z.array(z.string()),
+  /** true only when a quote is attributed to a named member next to a speech verb. */
+  direct_quote: z.boolean(),
+});
+
+export const InventoryFileSchema = z.object({
+  city: z.object({
+    name: z.string().min(1),
+    state: z.string().regex(/^[A-Z]{2}$/, 'state must be a two-letter USPS code'),
+    scope: z.string().regex(/^place:\d{7}$/, 'scope must be place:<7 digits>'),
+  }),
+  pass: z.enum(['full', 'deep']),
+  window: z.object({ from: DateSchema, to: DateSchema }),
+  collected_at: DateSchema,
+  collector: z.string().min(1),
+  portals: z.array(
+    z.object({
+      name: z.string().min(1),
+      url: z.string().min(1),
+      status: z.enum(['works', 'blocked', 'needs-browser']),
+      note: z.string(),
+    }),
+  ),
+  /** Could the council's own record be read at all? "blocked" is a gap, never a zero. */
+  council_source: z.enum(['read', 'blocked']),
+  items: z.array(ItemSchema),
+  coverage: z.array(CoverageSchema),
+  searched: z.array(z.string()),
+  blocked: z.array(z.string()),
+});
+
+export type InventoryFile = z.infer<typeof InventoryFileSchema>;
+export type InventoryItem = z.infer<typeof ItemSchema>;
+
+export interface ValidationResult {
+  ok: boolean;
+  errors: string[];
+}
+
+/** Shape check, then the cross-field rules. Every item error names the item id. */
+export function validateInventory(file: unknown, topicKeys: string[]): ValidationResult {
+  const parsed = InventoryFileSchema.safeParse(file);
+  if (!parsed.success) {
+    return {
+      ok: false,
+      errors: parsed.error.issues.map((i) => `${i.path.join('.') || '(root)'}: ${i.message}`),
+    };
+  }
+  const f = parsed.data;
+  const errors: string[] = [];
+  const allowed = new Set([...topicKeys, 'none']);
+
+  if (f.window.from > f.window.to) errors.push(`window: from ${f.window.from} is after to ${f.window.to}`);
+  if (f.council_source === 'blocked' && f.items.length > 0) {
+    errors.push(`council_source: "blocked" but ${f.items.length} item(s) present — set it to "read"`);
+  }
+
+  const seen = new Set<string>();
+  for (const it of f.items) {
+    if (seen.has(it.id)) errors.push(`${it.id}: duplicate id in this file`);
+    seen.add(it.id);
+    if (!allowed.has(it.topic_key)) errors.push(`${it.id}: topic_key "${it.topic_key}" is not a served topic key or "none"`);
+    if (it.subject.trim() === '') errors.push(`${it.id}: subject is empty`);
+    if (it.date < f.window.from || it.date > f.window.to) {
+      errors.push(`${it.id}: date ${it.date} is outside the window ${f.window.from}..${f.window.to}`);
+    }
+    if (it.record_type === 'ACTION_ITEM_NAMED') {
+      if (it.members.length === 0) errors.push(`${it.id}: ACTION_ITEM_NAMED needs members`);
+      if (it.names_from === 'reader summary' || it.names_from === 'news') {
+        errors.push(`${it.id}: names_from "${it.names_from}" cannot support ACTION_ITEM_NAMED — re-read the record`);
+      }
+    }
+  }
+  f.coverage.forEach((c, i) => {
+    if (!allowed.has(c.topic_key)) errors.push(`coverage[${i}] ${c.url}: topic_key "${c.topic_key}" is not a served topic key or "none"`);
+  });
+
+  return { ok: errors.length === 0, errors };
+}
