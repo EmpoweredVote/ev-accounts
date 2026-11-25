@@ -94,7 +94,7 @@ The design and its reasons: `docs/superpowers/specs/2026-10-20-season-topic-prep
 | Local inventory: planted faults (G4) | `npm run local:plant --prefix backend -- --file <abs> --roster <abs> --known <abs> --topics <abs>` |
 | Local inventory: seeded draws (G5b, G7, G8) | `npm run local:sample --prefix backend -- draw --prereg <abs> --prereg-sha <abs> --full <abs> [--deep <abs>] --out <abs dir>` |
 | Local inventory: second-reader figures (G8) | `npm run local:agreement --prefix backend -- --first <abs> [--first <abs>] --draw <abs> --pass1 <abs> --pass2 <abs> [--resolved <abs>] --out <abs md>` |
-| Local inventory: trust file, write / check | `npm run local:trust --prefix backend -- write --city <abs dir> --topics <abs> --codebook-version <v>` / `… -- --check --city <abs dir>` |
+| Local inventory: trust file, write / check | `npm run local:trust --prefix backend -- write --city <abs dir> --topics <abs> --codebook-version <v> --rulings LR1,…,LR9` / `… -- --check --city <abs dir> --topics <abs>` |
 | Local inventory: city × topic table | `npm run local:rollup --prefix backend -- --topics <abs json> --out <abs md> [--confirmations <abs>]... <abs file>...` |
 | Local census (trusted cities only) | `npm run local:census --prefix backend -- --topic <key> --city <abs dir>... --duties <abs json> --out <abs dir>` |
 
@@ -139,7 +139,7 @@ otherwise unclear, 🛑 **ask the runner to rule the path** (one question, with 
 - Each city first passes Stage L, the local inventory, once: follow [LOCAL.md](LOCAL.md). The local rulings
   LR1–LR9 are in [RULINGS.md](RULINGS.md) "Local rulings".
 - 🔴 Stage 0 refuses a city without a passing, non-stale trust file:
-  `npm run local:trust --prefix backend -- --check --city <abs dir>` must exit 0.
+  `npm run local:trust --prefix backend -- --check --city <abs dir> --topics <abs topics.json>` must exit 0.
 - The census for a local topic comes from `npm run local:census`, over the trusted cities only (LOCAL.md "How
   Stage L feeds Stages 0–5").
 - 🔴 The tagging codebook (`docs/codebook/local-inventory-tagging.md`) and the `local-inventory/` research folder

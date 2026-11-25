@@ -70,6 +70,8 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
   homelessness Stage 0a call 1, 2026-10-20 (`.planning/todos/2026-10-20-s3-pilot-homelessness-plan.md`).
   All Chris Andrews.
 - **Scope:** every topic. Each topic's annex lists, per state, the standing duties boards carry out.
+- **City councils (LR1, 2026-11-24):** this gate applies to a city council of any size, not only to bodies of 10 or
+  fewer. See "Local rulings", LR1 (Chris Cantrell's confirmation owed).
 
 ### Gating
 - **Ruling:** on a body of **10 or fewer voting members**, a vote taken on a consent agenda or en bloc, or not on
@@ -83,8 +85,9 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
   "Rulings, 2026-10-19"); T1 over affirmative records, 2026-10-08
   (`docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md`).
 - **Scope:** every Season 3 topic.
-- **City councils (LR1, 2026-11-24):** a city council of any size is gated as a body of 10 or fewer: consent, en
-  bloc and higher-law duty gate it, and the 10%-No rule does not. See "Local rulings", LR1 (Chris Cantrell's
+- **City councils (LR1, 2026-11-24):** a city council of any size is gated as a body of 10 or fewer: a vote taken
+  on a consent agenda or en bloc, or not on the body's own motion, never seats (gate `consent`), nor does a
+  provision that carries out a higher-law duty (gate `higher-law-duty`); the 10%-No rule does not apply. See "Local rulings", LR1 (Chris Cantrell's
   confirmation owed).
 
 ### A blank spoke is correct; pause and keep votes
@@ -495,11 +498,12 @@ LR1–LR6 were each asked and answered singly; LR7–LR9 were proposed in one me
   provision is the council's own choice (not a duty a higher law imposes). The tally does not gate it; a unanimous
   vote counts. It replaces the 10%-No rule for city councils of 11 or more.
 - **Date and source:** 2026-11-24, Chris Andrews, `docs/superpowers/specs/2026-11-24-local-inventory-gates-design.md`
-  ("Local rulings"). Codebook 0.7, V4.1 "Small bodies". Chris Cantrell's confirmation owed (stance programme
+  ("Local rulings"). Codebook V4.1 "Small bodies", in the codebook version that carries LR1 (owner's decision
+  pending: 0.7, or a clarification of 0.6). Chris Cantrell's confirmation owed (stance programme
   standard §4.12): the 10% rule is §4.12 of his programme standard (`2026-09-23-stance-program-design.md`). Until he
   confirms, no local seat that rests on a vote with under 10% No is written.
 - **Scope:** city councils and mayors, on topics where the city holds a lever. School boards and other bodies keep
-  "Small-body rule" and "Gating" above.
+  "Small-body rule" and "Gating" above (reading, not ruled).
 - **Narrows:** "Local records support own words, never seat alone" (Stage 5 rulings) now applies only where the city
   holds **no lever** on the topic (`compass_topic_roles.evidence_basis = own-words`). Where the city holds a lever, a
   `policy` record that passes LR1 and LR4 can seat, subject to every existing gate (single-subject, higher-law duty,
