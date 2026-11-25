@@ -1,7 +1,9 @@
 # Local inventory brief — {{CITY}}, {{STATE}} — {{DATE}}
 
 <!-- Orchestrator: fill every {{…}}, delete these comments, give the collector ONE pass (council action OR
-     coverage) and ONE output path. Design: docs/superpowers/specs/2026-11-24-local-stance-research-design.md.
+     coverage) and ONE output path. Paste docs/codebook/local-inventory-tagging.md whole into {{CODEBOOK}} and
+     fill {{CODEBOOK_VERSION}} from its title. Design: docs/superpowers/specs/2026-11-24-local-stance-research-design.md
+     and docs/superpowers/specs/2026-11-24-local-inventory-gates-design.md (Stage L).
      Checker and roll-up: backend/scripts/local-inventory/README.md. -->
 
 🔴 **Topic-prep drafters must not read this folder.** It names instruments, votes and members.
@@ -32,6 +34,9 @@ anyone on any scale, and do NOT skip an item because it looks unimportant or off
 - 🔴 **Never take a name, a date or a vote from a page reader's summary.** Readers have invented member names
   and dates in this project. Confirm each in the page or PDF text you downloaded. Set `names_from` honestly;
   a record whose names came from a summary or from news cannot be `ACTION_ITEM_NAMED`.
+- 🔴 **A blocked page is a gap, with its reason.** When one meeting's agenda, minutes or item text cannot be
+  read (403, challenge page, dead link, scanned PDF with no text), list it under `blocked` as
+  `<url> — <reason>`, and mark the meeting or item as a gap. Never record it as "no items" or "no vote".
 - Do not invent. "None found" is a useful result. Record what you searched and what blocked you.
 - Caps: {{WEBSEARCH_CAP}} searches, {{WEBFETCH_CAP}} fetches. Stop at the cap and report where you stopped.
 - No party names anywhere in your output.
@@ -41,32 +46,77 @@ anyone on any scale, and do NOT skip an item because it looks unimportant or off
 Go meeting by meeting through the window. For every item that had its own motion (regular agenda, new or old
 business, second reading, or removed from consent and voted separately), on **any** subject:
 
+- 🔴 **Every amendment vote and every veto override is an item of its own**, with its own entry, members and
+  tally. Give it the id of the item it amends with a suffix, for example `…:Ord 2026-12 (amendment 1)` or
+  `…:Ord 2026-12 (veto override)`, and say in `title` what the motion was. A feed that lists final passage only
+  misses these: read the minutes for them.
+
 - `id`: `{{SCOPE}}:<date>:<item_no>`. `date` (YYYY-MM-DD), `body`, `item_no` and `title` exactly as printed.
 - `instrument`: ordinance, resolution, motion, budget, appointment, contract or other.
 - `record_type`:
   - `ACTION_ITEM_NAMED` — own item, own motion, and each member's vote can be named: a roll call, or minutes
     that name the members present and say the motion carried unanimously, or that name the No votes.
   - `ACTION_ITEM_TALLY` — own item, but only a tally ("carried 5-2"); members not named.
-  - `CONSENT` — adopted on a consent agenda or en bloc. Record consent items in one entry each only when the
-    title shows a policy subject; otherwise skip them and give the count in `notes` of the meeting's first item.
+  - `CONSENT` — adopted on a consent agenda or en bloc. Record **every** consent item, one entry each. A consent
+    item is always a lead (`status` `lead`), whatever its subject.
   - `OTHER` — discussion only, first reading with no vote, a report, a staff or executive decision.
 - `members`: `[{name, vote}]` with vote `yes|no|abstain|absent|recused`, names exactly as the record prints them.
   Empty for TALLY, CONSENT and OTHER.
 - `split`: `true` if anyone voted No, `false` if unanimous among those voting, `null` if not known. `tally` as printed.
-- `sponsors`: as printed; empty if none named.
+- `sponsors`: as printed; empty if none named. 🔴 **Required for every statement resolution** (a resolution that
+  states a view or asks another body to act): the sponsors and co-sponsors as printed on the item or in the
+  minutes. If you cannot find them, write `sponsors not found: <reason>` in `notes`.
 - `mayor_act`: `signed`, `vetoed`, `proposed` (the item says the mayor or administration brought it), `none`, or
   `unknown`.
-- `subject`: **write this first**, in plain words, 12 words or fewer, from the item's own text. What does it set
-  up, fund, require, limit, end or ban? Example: "allows duplexes in single-family zones".
-- `topic_key`: **choose this second.** The one key from the list below whose question the subject answers, or
-  `none`. When unsure, use `none` and say why in `notes`. Do not stretch a subject to reach a key.
+- `subject`, `topic_key`, `item_kind`: by the tagging codebook below. Subject first, then topic, then the note.
+  `item_kind` only on a `record` that is on a topic.
 - `text_read`: `true` only if you read the item's operative text (the ordinance or resolution itself, or the
   minutes' full statement of the motion). A title or an agenda line is a lead: `false`.
+- `status`: `lead` (tagged from its title or summary; every consent item) or `record` (its full ordinance,
+  resolution or motion text was fetched, saved to the source store and read). Fetch and read the full text of
+  every on-topic item that had its own vote, so it can become a record.
+- `deciding_quote` (records only): the sentence of the text that puts the item on its topic, copied verbatim.
+- `text_store_path` (records only): the path, under the source store root, of the saved copy of the item's own
+  text. Save the text alone in that file (the ordinance, resolution or motion as adopted), with no tags, topic
+  keys or notes of ours in it.
+- `own_item` (on-topic `ACTION_ITEM_NAMED` items): `{"confirmed": true, "source": "<agenda URL>"}` once the
+  meeting's agenda shows the item as its own agenda item, not part of consent or an en bloc group.
+- `members[].derived`: `true` on a vote you worked out rather than read beside the name (for example, a Yes
+  worked out as "everyone else on the roster" when the feed names only No and absent members). Allowed only
+  when the printed tally closes with the members listed. Never set it on a name the record prints.
+- `summary`: the official summary or synopsis of the item, word for word, when the source gives one.
 - `url_item`, `url_minutes`, `names_from` (`page text`, `pdf text`, `open data`, `reader summary`, `news`), `notes`.
 
-Routine items (approval of minutes, claims and payroll, proclamations, appointments to boards) get **one** entry
-per kind per meeting at most, `subject` "routine: <kind>", `topic_key` `none`. We need to know how much of the
-agenda they are, not each one.
+Routine items (approval of minutes, claims and payroll, proclamations, appointments to boards) get one entry
+each, like any other item, with the codebook's `routine: <kind>` wording, so they group. A meeting is checked
+against its minutes item by item, so a missing routine item is a miss.
+
+## Roster and meeting calendar (full pass) — two more files
+
+Write both beside `{{OUT_PATH}}`. Every row rests on an official source; a row with no source is a gap.
+
+- `roster.json`: every council member who sat at any time in the window, one row per member per seat:
+  `{"name","seat","from","to","source_url","store_path"}`. `from` and `to` are YYYY-MM-DD; `to` is `null` for a
+  member still sitting. Record mid-term changes (resignation, appointment, death) as their own dates. Each date
+  rests on an official source: the city's member page, the election certification, or the appointing
+  resolution. `source_url` is that page; `store_path` is its saved copy in the store's `jurisdictions/`.
+  ```json
+  {"city":{"name":"{{CITY}}","state":"{{STATE}}","scope":"{{SCOPE}}"},
+   "members":[{"name":"..","seat":"..","from":"..","to":null,"source_url":"..","store_path":".."}]}
+  ```
+- `calendar.json`: every meeting of {{BODY}} in the window, from the city's own meeting calendar. `source_url`
+  is that calendar page; `store_path` is its saved copy. One row per meeting: `in_file` is `true` when the
+  meeting's items are in your file; otherwise give `gap_reason` (cancelled, minutes not posted, page blocked:
+  say which).
+  ```json
+  {"source_url":"..","store_path":"..","meetings":[{"date":"..","in_file":true},{"date":"..","in_file":false,"gap_reason":".."}]}
+  ```
+
+## The tagging codebook (version {{CODEBOOK_VERSION}})
+
+The tagging codebook is pasted here whole; it governs every `subject`, `topic_key`, note and `item_kind`.
+
+{{CODEBOOK}}
 
 ## Coverage — one `coverage[]` entry per article
 
@@ -74,7 +124,7 @@ What local outlets reported the council and mayor arguing about in the window.
 
 - Tools: `backend/scripts/stance-news/` — run `sweep.py` **and** `small_outlet.py`, then `funnel.py`
   (see its README; query breadth must match outlet size in both directions).
-- `outlet`, `url`, `date`, `headline`, `subject` (plain words first), `topic_key` (second, same rule).
+- `outlet`, `url`, `date`, `headline`, `subject` (plain words first), `topic_key` (second, same codebook).
 - `members_quoted`: members the article quotes. `direct_quote: true` only when a quote is **attributed to the
   member next to a speech verb**. An opponent quoted about the member does not count.
 - 🔴 Confirm identity from the article's own introduction of the person. A shared surname is not a match.
@@ -96,7 +146,9 @@ Write it early and update it after each meeting, so partial work survives.
  "council_source":"read|blocked",
  "items":[{"id":"..","date":"..","body":"..","item_no":"..","title":"..","instrument":"..","record_type":"..",
    "split":true,"tally":"..","members":[{"name":"..","vote":".."}],"sponsors":[],"mayor_act":"..",
-   "subject":"..","topic_key":"..","text_read":true,"url_item":"..","url_minutes":"..","names_from":"..","notes":".."}],
+   "subject":"..","topic_key":"..","item_kind":"..","text_read":true,"url_item":"..","url_minutes":"..",
+   "names_from":"..","notes":"..","summary":"..","status":"lead|record","deciding_quote":"..","text_store_path":"..",
+   "own_item":{"confirmed":true,"source":".."}}],
  "coverage":[{"outlet":"..","url":"..","date":"..","headline":"..","subject":"..","topic_key":"..",
    "members_quoted":[],"direct_quote":false}],
  "searched":[".."],"blocked":[".."]}
@@ -104,5 +156,6 @@ Write it early and update it after each meeting, so partial work survives.
 
 Set `council_source` to `blocked` only when no council record could be read at all; `items` is then empty.
 
-Return a summary of 150 words or fewer: meetings covered of meetings held, counts per record type, how many
-named records were split, portals blocked, and where you stopped. No other commentary.
+Return a summary of 150 words or fewer: meetings covered of meetings held (from `calendar.json`), counts per
+record type, records and leads, how many named records were split, amendment and override votes found, portals
+and pages blocked, and where you stopped. No other commentary.

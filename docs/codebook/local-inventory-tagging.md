@@ -1,0 +1,218 @@
+# Local inventory tagging codebook — version 1.0
+
+🔴 **Forbidden to Stage 2 drafters.** The worked cases below name real instruments, votes and members. Put this
+file on every Stage 2 drafter's `--forbid` list, with the `local-inventory/` research folder.
+
+This codebook is pasted into the collector brief (`.claude/skills/season-topic-prep/templates/BRIEF-inventory-local.md`)
+and the second-reader brief (`templates/BRIEF-second-reader-local.md`). It replaces the pilot's `TAGGING-RULES.md`.
+Design: `docs/superpowers/specs/2026-11-24-local-inventory-gates-design.md` (sections "Local rulings", "Stage L",
+"G8 — the second reader", "The tagging codebook"). The rulings it applies (LR1–LR9) are in
+`.claude/skills/season-topic-prep/RULINGS.md` under "Local rulings".
+
+## 1. Purpose
+
+You tag council items by subject. You only COUNT and TAG. Do NOT judge anyone's stance, rate, rank or place
+anyone on any scale. A tag says what an item is about. It never says what a member thinks.
+
+No party names in any output.
+
+## 2. The order of work
+
+1. **Subject first.** Write it from the item before you look at the topic list, so the list cannot hide an
+   issue it lacks.
+2. **Topic second.** Choose the one key whose question the subject answers, or `none`.
+3. **Note third.** `""`, or one short sentence.
+4. **`item_kind` last, and only from the full text.** Set it only when the topic is not `none` **and** the item
+   is a `record`: its full ordinance, resolution or motion text was fetched, saved and read. A title or a summary
+   never sets an `item_kind`. A lead carries none.
+
+## 3. The tagging rules
+
+Rules 1–3 are the pilot's rules, word for word. Rule 4 of the pilot (`item_kind`) moved to section 4, because it
+now needs the full text. The pilot's output line moved to each brief, because the two briefs write different
+shapes.
+
+1. **subject** — write this FIRST, in plain words, 12 or fewer, from the title (and text column when present):
+   what the item sets up, funds, requires, limits, ends or bans. Routine items get `"routine: <kind>"`, with
+   the SAME wording for the same kind every time, so they group (e.g. "routine: street assessment",
+   "routine: grant acceptance", "routine: board appointment", "routine: contract award", "routine: budget
+   amendment", "routine: sound level variance", "routine: license matter", "routine: property transaction").
+2. **topic_key** — choose SECOND. The one key in `topic-questions.md` whose QUESTION the subject answers, else
+   `"none"`. Do not stretch. Tag by what the instrument does, not by the department that brought it:
+   - a police equipment purchase is not `public-safety-approach` unless it changes how the city polices;
+   - a street repair, a sewer project or a road assessment is `none`, not `transportation-priorities`;
+     use that key only when the item sets where transportation money or priority goes (transit, bike,
+     pedestrian, road expansion as a policy choice);
+   - a rule about how a street may be USED (closing it to cars, parking rules) is `none`;
+   - a grant acceptance is `none` unless the grant's purpose is itself a policy choice on a topic;
+   - when unsure, `"none"` and say which key is adjacent in the note.
+3. **note** — "" or one short sentence (the adjacent key, or why it is a weak fit).
+
+## 4. `item_kind`
+
+Judge from what the item's full text does, never from its title or its tally. Each kind has a consequence for
+how a vote on it counts later (LR2). The kind decides **how** a vote counts, not **whether** the item is in the
+inventory.
+
+| Kind | What the item does | How a vote on it counts (LR2) |
+|---|---|---|
+| `policy` | Sets or changes a general rule, a programme or a funding commitment on the subject. | One vote is a record. |
+| `project` | Acts on one site, one deal or one applicant (one rezoning, one company's subsidy, one building's financing). | Counts only inside a pattern (LR3): one member's votes across `project` items on one topic, at least 5 votes cast. A pattern shows a side only. |
+| `step` | A procedural step (sets a hearing, a preliminary approval, a direction to draft). | Never counts. A study directive is not a chair. |
+| `statement` | Expresses a view or asks another body to act; this council holds no lever. | Own words for its sponsors and co-sponsors only (LR5). For a member who only voted, the Yes or No shows a side. |
+
+- An item that does two of these takes the kind of its operative part: the part that changes what the city does.
+  Quote that part as the `deciding_quote`.
+- A `statement` record lists its sponsors and co-sponsors as printed. If none can be found, the note says
+  `sponsors not found: <reason>`.
+
+## 5. Consent items and the budget
+
+**Consent items are leads (LR4).** An item adopted on a consent agenda or en bloc is tagged like any other item:
+subject, topic, note. Its `status` is always `lead`. It never becomes a record and never carries an `item_kind`,
+even with a recorded roll call, because a consent vote never counts. An item **pulled off** the consent agenda
+and voted on separately is its own action item, and is tagged as one.
+
+**The annual budget (LR6).** The vote to adopt the city's annual budget is tagged `none`, with the subject worded
+exactly `annual budget adoption`, in every city. No `item_kind`. The budget spans every topic, so one vote on it
+shows nothing about any one of them. These are tagged under their own topic, by rule 2, when they have their own
+vote:
+
+- a budget amendment with its own vote, by what the amendment funds or cuts (a routine transfer stays
+  `routine: budget amendment`, `none`);
+- a standalone spending ordinance, by what it funds;
+- the tax-rate or levy ordinance: `taxes`.
+
+A member's own words explaining a budget vote stay usable as own words on the topic they speak to. That is a
+matter for the census, not for this tag.
+
+## 6. Worked cases
+
+Each case is ruled once. The tag shown is the tag on a `record` unless the case says the item is a lead. The
+pilot ids are the inventory ids in the three pilot cities' `full.json`.
+
+### 6.1 The annual budget
+
+- **Item:** Saint Paul, `place:2758000:2025-12-03:RES 25-1814`, "Adopting the 2026 Budget." The same ruling
+  covers Bloomington, `place:1805860:2026-10-14:App Ord 2026-02`, "ANNUAL APPROPRIATIONS FOR FISCAL YEAR 2027".
+- **Tag:** subject `annual budget adoption`; topic `none`; no `item_kind`.
+- **Reason:** the annual budget funds every department at once. A vote on it says nothing about one topic. The
+  pilot tagged the Saint Paul item `taxes` and `policy`; that tag is wrong under this codebook.
+- **Rule:** LR6 (section 5).
+
+### 6.2 The car-free street
+
+- **Item:** Bloomington, `place:1805860:2026-06-10:Ord 2026-12`, "To Amend Title 15 of the Bloomington Municipal
+  Code Entitled "Vehicles and Traffic" to Create a Chapter for Streets and Alleys that are Closed to Vehicular
+  Traffic". Its veto override, `place:1805860:2026-07-22:Ord 2026-12 (veto override)`, is a separate item and
+  takes the same tag.
+- **Tag:** subject "makes the seasonal car-free blocks of Kirkwood Avenue permanent"; topic `none`; note
+  "adjacent transportation-priorities, which asks about investment".
+- **Reason:** the ordinance is a rule about how a street is used. It does not set where transportation money or
+  priority goes. A split vote, a veto and an override do not change what the instrument does.
+- **Rule:** rule 2, "a rule about how a street may be USED … is `none`".
+
+### 6.3 A police labor contract
+
+- **Item:** Bloomington, `place:1805860:2026-09-02:Res 2026-15`, "TO APPROVE AND AUTHORIZE THE EXECUTION OF A
+  COLLECTIVE BARGAINING AGREEMENT BETWEEN THE CITY OF BLOOMINGTON AND DON OWENS MEMORIAL LODGE 88, FRATERNAL
+  ORDER OF POLICE."
+- **Tag:** subject "approves a four-year labor contract with the police union"; topic `none`; note "adjacent
+  public-safety-approach".
+- **Reason:** a labor contract sets pay and terms of work for one group of employees. That the employees are
+  police is the department, not what the instrument does. It would move off `none` only if a term in its own text
+  changed policy on a topic; then that term is the `deciding_quote`.
+- **Rule:** rule 2, "tag by what the instrument does, not by the department that brought it".
+
+### 6.4 A grant acceptance
+
+- **Item:** Saint Paul, `place:2758000:2026-01-28:RES PH 26-19`, "Authorizing the Police Department to accept the
+  2025 Community Policing Development Microgrant from the U.S. Department of Justice, Office of Community Oriented
+  Policing Services; authorizing the execution of the grant agreement and amending the 2026 grant budget and add
+  activity budget."
+- **Tag:** subject `routine: grant acceptance`; topic `none`; note "adjacent public-safety-approach".
+- **Reason:** the resolution accepts money and amends a budget to hold it. The grant's name is not a policy
+  choice by the council. It would move off `none` only if its text set up a programme or a rule on a topic.
+- **Rule:** rule 2, "a grant acceptance is `none` unless the grant's purpose is itself a policy choice on a
+  topic".
+
+### 6.5 A single rezoning
+
+- **Item:** Saint Paul, `place:2758000:2026-06-17:Ord 26-28`, "Granting the application of AuMer Development Group
+  to rezone property at 213 Bates Avenue from H2 Residential to T1 Traditional Neighborhood and amending Chapter 60
+  of the Legislative Code pertaining to the zoning map."
+- **Tag:** subject "rezones one parcel from H2 residential to T1 traditional neighborhood"; topic
+  `residential-zoning`; `item_kind` `project`, once the ordinance text is read and shows it acts on that one
+  parcel. Until then it is a lead with no kind.
+- **Reason:** it changes the zoning of one site for one applicant. A change to the zoning code's text that applies
+  across the city is `policy`; a map change for one parcel is `project`.
+- **Rule:** section 4, `project`; LR2 and LR3 (it counts only inside a pattern).
+
+### 6.6 A statement resolution
+
+- **Item:** Bloomington, `place:1805860:2026-06-10:Res 2026-10`, "ON THE EXISTENTIAL RISK OF ARTIFICIAL
+  INTELLIGENCE". Sponsor as printed: Rollo.
+- **Tag:** subject "calls for a moratorium on advanced artificial intelligence development"; topic
+  `ai-regulation`; `item_kind` `statement`; sponsors `["Rollo"]`.
+- **Reason:** the resolution states the council's view and asks others to act. The city holds no lever on the
+  development of the technology. It is own words for its sponsor only; for the other members, their Yes shows a
+  side.
+- **Rule:** section 4, `statement`; LR5. Sponsors are required on every statement record.
+
+### 6.7 A police equipment purchase
+
+- **Item:** Charlotte, `place:3712000:2026-09-28:15-26624`, "Police Interceptor Vehicles". It was adopted on the
+  consent agenda.
+- **Tag:** subject `routine: contract award`; topic `none`; status `lead`.
+- **Reason:** buying patrol vehicles replaces equipment. It does not change how the city polices. It is also a
+  consent item, so it is a lead whatever its topic.
+- **Contrast:** Charlotte, `place:3712000:2025-11-24:15-25090`, "Drones as First Responders Program", is a
+  purchase that starts a programme: it changes what the police watch and how they respond. It is tagged
+  `surveillance-technology`, `policy`, note "adjacent public-safety-approach".
+- **Rule:** rule 2, "a police equipment purchase is not `public-safety-approach` unless it changes how the city
+  polices"; LR4 for the consent item.
+
+### 6.8 A consent rezoning with no use in its title
+
+- **Item:** Charlotte, `place:3712000:2026-03-23:15-25879`, "Rezoning Petition: 2025-122 by Union Church". It was
+  adopted on the consent agenda.
+- **Tag:** subject "rezoning petition (use not stated)"; topic `none`; note "adjacent residential-zoning; the title
+  does not give the zoning or the use"; status `lead`.
+- **Reason:** the title does not say what the land becomes, so no topic can be read from it. Do not guess one.
+  Being on consent, it is a lead in any case (LR4).
+- **The G7 reason:** this is the shape of item that hides its content: a title that names an applicant and not a
+  use. Gate G7 checks, from full texts, whether a city's `none` tags hide items that are on a topic. When they
+  do, titles are not good enough in that city: the kind of item that hid its content (here, rezonings whose use
+  is not in the title) is read in full, **every** item of that kind, and re-tagged.
+- **Rule:** rule 2, "when unsure, `none` and say which key is adjacent"; LR4; gate G7.
+
+## 7. Versions
+
+| Version | Date | Change | Effect on trusted cities |
+|---|---|---|---|
+| 1.0 | 2026-11-24 | First version. Rules 1–3 from the pilot's `TAGGING-RULES.md`; `item_kind` from full text only; LR2, LR4, LR6 as tagging rules; eight worked cases. | None trusted yet. |
+
+- **Minor version** (1.0 → 1.1): a worked case is added. Trusted cities stay trusted.
+- **Major version** (1.x → 2.0): a rule is changed. Every trusted city is stale until the item types the change
+  names are re-tagged there and a new G8 sample passes.
+- The trust file records the version a city passed under. A pre-registration records the version it was drawn
+  under.
+
+## 8. Worked-case ids
+
+Every id below is named in a worked case. Copy this list into each pre-registration's `excluded_ids`, so that no
+worked case is ever drawn into a check sample: agreement on them is copied, not independent.
+
+```
+place:2758000:2025-12-03:RES 25-1814
+place:1805860:2026-10-14:App Ord 2026-02
+place:1805860:2026-06-10:Ord 2026-12
+place:1805860:2026-07-22:Ord 2026-12 (veto override)
+place:1805860:2026-09-02:Res 2026-15
+place:2758000:2026-01-28:RES PH 26-19
+place:2758000:2026-06-17:Ord 26-28
+place:1805860:2026-06-10:Res 2026-10
+place:3712000:2026-09-28:15-26624
+place:3712000:2025-11-24:15-25090
+place:3712000:2026-03-23:15-25879
+```
