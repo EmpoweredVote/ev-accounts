@@ -310,12 +310,12 @@ disagreement is a G1-class fault: the city's trust is withdrawn until it is expl
 The other steps of Stages 0–5 run as written. The census for a local topic:
 
 ```bash
-npm run local:census --prefix backend -- --topic <key> --city <abs city> [--city <abs city>]... --duties <abs duties.json> --out <abs dir>
+npm run local:census --prefix backend -- --topic <key> --city <abs city> [--city <abs city>]... --duties <abs duties.json> --topics <abs topics.json> --out <abs dir>
 ```
 
-Before it, run `local:trust --check --city <abs city> --topics <abs topics.json>` for each city and drop any that
-does not exit 0: the census checks staleness without the topic list, so only `--check --topics` catches a changed
-topic list. The census refuses any city with no passing, non-stale trust file, and writes `gates.tsv`, `records.tsv` and `patterns.tsv`.
+`--topics` is the topic list the cities were trusted against. The census refuses any city with no passing,
+non-stale trust file, and any city whose trust was written under a different topic list. It writes `gates.tsv`,
+`records.tsv` and `patterns.tsv`.
 `--duties` maps an item id to `true` where the council was carrying out a duty a higher law sets.
 
 | Stage | Difference for a local topic |

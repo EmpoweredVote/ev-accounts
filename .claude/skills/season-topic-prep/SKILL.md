@@ -96,7 +96,7 @@ The design and its reasons: `docs/superpowers/specs/2026-10-20-season-topic-prep
 | Local inventory: second-reader figures (G8) | `npm run local:agreement --prefix backend -- --first <abs> [--first <abs>] --draw <abs> --pass1 <abs> --pass2 <abs> [--resolved <abs>] --out <abs md>` |
 | Local inventory: trust file, write / check | `npm run local:trust --prefix backend -- write --city <abs dir> --topics <abs> --codebook-version <v> --rulings LR1,…,LR9` / `… -- --check --city <abs dir> --topics <abs>` |
 | Local inventory: city × topic table | `npm run local:rollup --prefix backend -- --topics <abs json> --out <abs md> [--confirmations <abs>]... <abs file>...` |
-| Local census (trusted cities only) | `npm run local:census --prefix backend -- --topic <key> --city <abs dir>... --duties <abs json> --out <abs dir>` |
+| Local census (trusted cities only) | `npm run local:census --prefix backend -- --topic <key> --city <abs dir>... --duties <abs json> --topics <abs topics.json> --out <abs dir>` |
 
 `--research <dir>` joins `<dir>/rows.tsv` onto the database rows. `--research-only <dir>` uses `rows.tsv` alone
 (for a frozen test set). Every file path passed to `db:ro` and `census:identity` must be absolute too.
