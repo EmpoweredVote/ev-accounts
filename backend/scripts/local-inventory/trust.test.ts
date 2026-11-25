@@ -1095,9 +1095,10 @@ describe('fix wave 4, Important 2: G5(a) reads the saved calendar page', () => {
     expect(failed(rs)).toEqual(['G5']);
     expect(rs[4].detail).toMatch(/printed "Wednesday, June 10, 2026" is not in the saved calendar page/);
     expect(rs[4].counts?.['calendar page dates read']).toBe('0');
+    expect(rs[4].counts?.['calendar meetings read on their page']).toBe('0 of 3');
     put(CAL, 'calendar');
     edit<Cal>('calendar.json', (c) => { c.meetings = []; });
-    expect(run()[4].detail).toMatch(/no meetings listed.*the page reader found no dates/);
+    expect(run()[4].detail).toMatch(/no meetings listed/);
   });
   it('a cancelled meeting the page prints, listed under not_meetings with its reason, passes', () => {
     buildCity();
@@ -1118,6 +1119,65 @@ describe('fix wave 4, Important 2: G5(a) reads the saved calendar page', () => {
     expect(rs[4].counts?.['calendar page dates read']).toBe('3');
     writeTrust(dir, rs, { codebook_version: CODEBOOK.version, rulings: [], date: DATE, blindness: blind() });
     expect(readFileSync(join(dir, 'TRUST.md'), 'utf8')).toMatch(/\| G5 \|[^\n]*calendar page dates read 3/);
+  });
+});
+
+describe('fix wave 5: every meeting read on its page, and more than one page', () => {
+  const CAL = 'store-staging/local-inventory/store/testville/calendar.html';
+  const NOTICE = 'store-staging/local-inventory/store/testville/special-2026-08-12.html';
+  type Cal = { store_path?: string; pages?: { id: string; store_path: string; label: string }[]; meetings: { date: string; printed: string; page?: string; year_from?: string }[] };
+  /** The August 12 meeting moved off the regular calendar onto its own saved notice. */
+  const twoPages = () => {
+    buildCity();
+    put(CAL, CALENDAR_PAGE.replace('<tr><td>Aug 12, 2026</td><td>Regular meeting (cancelled)</td></tr>\n', ''));
+    put(NOTICE, '<p>NOTICE: the regular meeting of Aug 12, 2026 is cancelled for lack of a quorum.</p>');
+    edit<Cal>('calendar.json', (c) => {
+      delete c.store_path;
+      c.pages = [
+        { id: 'regular', store_path: 'local-inventory/store/testville/calendar.html', label: 'regular meeting calendar' },
+        { id: 'notice-0812', store_path: 'local-inventory/store/testville/special-2026-08-12.html', label: 'cancellation notice' },
+      ];
+      c.meetings.forEach((m) => { m.page = m.date === '2026-08-12' ? 'notice-0812' : 'regular'; });
+    });
+  };
+  it('a meeting off the regular calendar fails with one page, and passes once its notice is saved as a second page', () => {
+    buildCity();
+    put(CAL, CALENDAR_PAGE.replace('<tr><td>Aug 12, 2026</td><td>Regular meeting (cancelled)</td></tr>\n', ''));
+    expect(run()[4].detail).toMatch(/2026-08-12: printed "Aug 12, 2026" is not in the saved calendar page/);
+    twoPages();
+    const rs = run();
+    expect(failed(rs)).toEqual([]);
+    expect(rs[4].counts?.['calendar pages saved']).toBe('2');
+    const t = writeTrust(dir, rs, { codebook_version: CODEBOOK.version, rulings: [], date: DATE, blindness: blind() });
+    expect(t.hashes[CAL]).toMatch(/^[0-9a-f]{64}$/);
+    expect(t.hashes[NOTICE]).toMatch(/^[0-9a-f]{64}$/);
+  });
+  it('a second page with an extra in-window date not in calendar.json fails G5, naming the date and the page', () => {
+    twoPages();
+    put(NOTICE, '<p>NOTICE: the regular meeting of Aug 12, 2026 is cancelled. A special meeting is set for August 19, 2026.</p>');
+    const rs = run();
+    expect(failed(rs)).toEqual(['G5']);
+    expect(rs[4].detail).toMatch(/saved page notice-0812 prints 2026-08-19, which is neither/);
+  });
+  it('a page whose saved file is missing fails G5, naming the page', () => {
+    twoPages();
+    rmSync(join(dir, NOTICE));
+    const rs = run();
+    expect(failed(rs)).toEqual(['G5']);
+    expect(rs[4].detail).toMatch(/calendar\.json page notice-0812 store_path local-inventory\/store\/testville\/special-2026-08-12\.html: /);
+  });
+  it('an unreadable printed date fails G5 naming the row, and TRUST.md prints meetings read and dates read', () => {
+    buildCity();
+    put(CAL, CALENDAR_PAGE.replace('Wednesday, June 10, 2026', 'Wednesday, June 10'));
+    edit<Cal>('calendar.json', (c) => { c.meetings[0].printed = 'Wednesday, June 10'; });
+    const rs = run();
+    expect(failed(rs)).toEqual(['G5']);
+    expect(rs[4].detail).toMatch(/2026-06-10: printed "Wednesday, June 10" is not in a form the page reader reads/);
+    expect(rs[4].counts?.['calendar meetings read on their page']).toBe('2 of 3');
+    buildCity();
+    const ok = run();
+    writeTrust(dir, ok, { codebook_version: CODEBOOK.version, rulings: [], date: DATE, blindness: blind() });
+    expect(readFileSync(join(dir, 'TRUST.md'), 'utf8')).toMatch(/\| G5 \|[^\n]*calendar meetings read on their page 3 of 3[^\n]*calendar page dates read 3/);
   });
 });
 

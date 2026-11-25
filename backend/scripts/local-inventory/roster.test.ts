@@ -351,6 +351,9 @@ describe('an unsuffixed father (or son) seated with a suffixed namesake', () => 
   it('"Pat Lee" with "Pat Lee" and "Pat Lee Jr." seated is an error naming both', () => {
     expect(name(resolveMember(roster('Pat Lee', 'Pat Lee Jr.'), 'Pat Lee', '2026-01-01'))).toMatch(/fits 2 seated members.*Pat Lee, Pat Lee Jr\./);
   });
+  it('fix wave 5, minor 1: the namesake error says an own-name alias is right only when the record never prints the other one bare', () => {
+    expect(name(resolveMember(roster('Pat Lee', 'Pat Lee Jr.'), 'Pat Lee', '2026-01-01'))).toMatch(/add an own-name alias to one of them only if the record never prints the other one bare; if it prints both bare, those votes cannot be used/);
+  });
   it('"Pat Lee" with "Pat Lee Sr." and "Pat Lee" seated is an error naming both', () => {
     expect(name(resolveMember(roster('Pat Lee Sr.', 'Pat Lee'), 'Pat Lee', '2026-01-01'))).toMatch(/fits 2 seated members.*Pat Lee Sr\..*Pat Lee/);
   });

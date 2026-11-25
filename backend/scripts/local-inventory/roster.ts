@@ -228,7 +228,7 @@ export function resolveMember(roster: RosterFile, printedName: string, date: str
     const namesakes = step === 'full name' && found.length === 1 ? hits.filter((h) => h.step === 'name' && h.loose).map((h) => h.member) : [];
     if (namesakes.length > 0) {
       const both = seated.filter((m) => m === found[0] || namesakes.includes(m));
-      return { error: `"${printedName}" on ${date} fits ${both.length} seated members: ${both.map((m) => m.name).join(', ')} (${namesakes.map((m) => `${m.name} with its suffix dropped`).join(', ')}): add an own-name alias if the record prints one of them so` };
+      return { error: `"${printedName}" on ${date} fits ${both.length} seated members: ${both.map((m) => m.name).join(', ')} (${namesakes.map((m) => `${m.name} with its suffix dropped`).join(', ')}): add an own-name alias to one of them only if the record never prints the other one bare; if it prints both bare, those votes cannot be used` };
     }
     if (found.length === 1) return { member: found[0] };
     if (found.length > 1) return { error: `"${printedName}" on ${date} fits ${found.length} seated members${step === 'full name' || step === 'name' ? '' : ` by ${step}`}: ${found.map((m) => m.name).join(', ')}` };

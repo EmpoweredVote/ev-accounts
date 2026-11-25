@@ -9,7 +9,7 @@
  * The codebook pins the pre-registration: its version must equal prereg.codebook_version and every worked-case
  * id it lists must be in prereg.excluded_ids. `--check` reports a codebook of another major version, a changed
  * topic list, and a confirmations.json that disagrees with the inventory as problems (each makes the city
- * untrusted). A record's saved text, a hidden item's saved text, the hand-read minutes and the calendar page are
+ * untrusted). A record's saved text, a hidden item's saved text, the hand-read minutes and the calendar pages are
  * read and hashed, under `<city>/store-staging`.
  *
  * Blindness: `write` runs the blindness check itself (blindness.ts, over the library behind
@@ -31,7 +31,7 @@ import { fileURLToPath } from 'node:url';
 import { z } from 'zod';
 import { agreement, DrawSchema, HiddenRulingsSchema, ResolvedSchema, SecondTagsSchema } from './agreement.js';
 import { checkBlindness, type PassBlindness } from './blindness.js';
-import { CalendarSchema, calendarPageCheck } from './calendar.js';
+import { CalendarSchema, calendarPageCheck, calendarPages } from './calendar.js';
 import { checkArgs } from './cliFlags.js';
 import { majorOf, parseCodebook, type Codebook } from './codebook.js';
 import { ConfirmationsSchema, confirmedVotes } from './confirm.js';
@@ -337,15 +337,23 @@ export function gather(cityDir: string, topicKeys: string[], date: string, codeb
         if (m.in_file !== dates.has(m.date)) errors.push(`(a) calendar.json ${m.date}: says in_file ${m.in_file}, but full.json ${dates.has(m.date) ? 'has' : 'has no'} items that day`);
         else if (!m.in_file && !m.gap_reason?.trim()) errors.push(`(a) calendar.json ${m.date}: not in the file and no gap_reason`);
       }
-      const calStore = storeProblem(readStore, get(calendar).store_path);
+      // The saved pages are the files the collector did not write: every meeting row is read as its date on the page
+      // it cites, and every date any page prints in the window is a calendar.json row or a not_meeting.
+      const pages = calendarPages(get(calendar));
+      const texts: Record<string, string> = {};
+      const pageErrors: string[] = [];
+      for (const p of pages) {
+        const problem = storeProblem(readStore, p.store_path);
+        if (problem) pageErrors.push(`(a) calendar.json ${p.single ? '' : `page ${p.id} `}store_path ${p.store_path}: ${problem}`);
+        else { const t = readStore(p.store_path); texts[p.id] = 'text' in t ? t.text : ''; }
+      }
       let pageDates = 0;
-      if (calStore) errors.push(`(a) calendar.json store_path ${get(calendar).store_path}: ${calStore}`);
+      let meetingsRead = 0;
+      if (pageErrors.length > 0) errors.push(...pageErrors);
       else {
-        // The saved page is the one file the collector did not write: every date it prints in the window must be a
-        // calendar.json row or a not_meeting, and every row's printed date must be in it.
-        const page = readStore(get(calendar).store_path);
-        const pc = calendarPageCheck(get(calendar), 'text' in page ? page.text : '', f.window);
+        const pc = calendarPageCheck(get(calendar), texts, f.window);
         pageDates = pc.inWindow;
+        meetingsRead = pc.meetingsRead;
         errors.push(...pc.errors);
       }
       const calDates = new Set(cal.map((m) => m.date));
@@ -393,9 +401,12 @@ export function gather(cityDir: string, topicKeys: string[], date: string, codeb
       }
       return {
         examined: cal.length,
-        counts: { 'calendar meetings': String(cal.length), 'minuted items': String(minuted), 'calendar page dates read': String(pageDates) },
+        counts: {
+          'calendar meetings': String(cal.length), 'minuted items': String(minuted), 'calendar pages saved': String(pages.length),
+          'calendar meetings read on their page': `${meetingsRead} of ${cal.length}`, 'calendar page dates read': String(pageDates),
+        },
         errors,
-        ok: `(a) ${cal.length} calendar meetings accounted for, ${pageDates} dates read from the saved page; (b) ${minuted} minuted items match, picks as pre-registered; (c) own-item confirmation checked in G1`,
+        ok: `(a) ${cal.length} calendar meetings accounted for, ${meetingsRead} of ${cal.length} read as their date on their saved page, ${pageDates} dates in the window read from ${pages.length} saved page(s); (b) ${minuted} minuted items match, picks as pre-registered; (c) own-item confirmation checked in G1`,
       };
     }),
     gate('G6', 'every on-topic item resolved', date, () => {
@@ -465,7 +476,7 @@ export function gather(cityDir: string, topicKeys: string[], date: string, codeb
 
 /**
  * The saved texts a verdict rests on, as city-relative paths: every record's `text_store_path` (full and deep),
- * every hidden.json `store_path`, each hand-read meeting's minutes, the calendar page, each roster source and each
+ * every hidden.json `store_path`, each hand-read meeting's minutes, each calendar page, each roster source and each
  * known vote's saved text, under the store root. Paths that escape the root are left out here; G1
  * and G7 have already failed them.
  */
@@ -486,8 +497,9 @@ export function storeTextFiles(cityDir: string): string[] {
   for (const r of Array.isArray(h?.results) ? h!.results : []) if (typeof r?.store_path === 'string') out.add(r.store_path);
   const hr = json('hand-read.json') as { meetings?: { store_path?: string }[] } | null;
   for (const m of Array.isArray(hr?.meetings) ? hr!.meetings : []) if (typeof m?.store_path === 'string') out.add(m.store_path);
-  const cal = json('calendar.json') as { store_path?: string } | null;
+  const cal = json('calendar.json') as { store_path?: string; pages?: { store_path?: string }[] } | null;
   if (typeof cal?.store_path === 'string') out.add(cal.store_path);
+  for (const p of Array.isArray(cal?.pages) ? cal!.pages : []) if (typeof p?.store_path === 'string') out.add(p.store_path);
   for (const [rel, list] of [['roster.json', 'members'], ['known-votes.json', 'votes']] as const) {
     const f = json(rel) as Record<string, { store_path?: string }[] | undefined> | null;
     const rows = f?.[list];

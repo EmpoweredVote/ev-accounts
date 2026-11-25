@@ -85,14 +85,178 @@ describe('calendarPageCheck: the saved page against calendar.json', () => {
     expect(calendarPageCheck(cal({ not_meetings: [{ date: '2026-09-09', reason: ' ' }] }), PAGE, WINDOW).errors.join('\n')).toMatch(/not_meetings 2026-09-09: no reason/);
     expect(calendarPageCheck(cal({ not_meetings: [{ date: '2026-06-10', reason: 'x' }] }), PAGE, WINDOW).errors.join('\n')).toMatch(/2026-06-10 is both a meeting and under not_meetings/);
   });
-  it('a one-word page fails: no row is found and the page reader found no dates', () => {
+  it('a one-word page fails: no row is found in it, and no row is read', () => {
     const r = calendarPageCheck(cal(), 'calendar', WINDOW);
     expect(r.found).toBe(0);
-    expect(r.errors).toContain("(a) the page reader found no dates in the window 2025-11-24..2026-11-23 (0 outside it): check the page's date format");
+    expect(r.meetingsRead).toBe(0);
     expect(r.errors.filter((e) => /is not in the saved calendar page/.test(e))).toHaveLength(3);
   });
-  it('a page whose only dates fall outside the window fails the same way', () => {
+  it('fix wave 5: "at least one date found" is gone — an empty meeting list is G5\'s own error, not the page check\'s', () => {
     const r = calendarPageCheck(cal({ meetings: [] }), 'Archive: Jan. 5, 2024', WINDOW);
-    expect(r.errors).toContain("(a) the page reader found no dates in the window 2025-11-24..2026-11-23 (1 outside it): check the page's date format");
+    expect(r.errors).toEqual([]);
+    expect(r.found).toBe(1);
+    expect(r.inWindow).toBe(0);
+  });
+});
+
+describe('fix wave 5, minor 3: more honest forms', () => {
+  it('reads the US dash form MM-DD-YYYY, and still reads ISO once', () => {
+    expect(readPageDates('01-06-2026')).toEqual(['2026-01-06']);
+    expect(readPageDates('1-6-2026 and 2026-01-06')).toEqual(['2026-01-06']);
+    expect(readPageDates('02-30-2026')).toEqual([]);
+  });
+  it('decodes &nbsp; before reading, in the page and in `printed`', () => {
+    expect(readPageDates('January&nbsp;6, 2026')).toEqual(['2026-01-06']);
+    const c: Calendar = { source_url: 'u', store_path: 's', meetings: [{ date: '2026-01-06', printed: 'January 6, 2026', in_file: true }] };
+    expect(calendarPageCheck(c, 'January&nbsp;6,&#160;2026 Council', WINDOW).errors).toEqual([]);
+  });
+});
+
+describe('fix wave 5, Important 1: every meeting row is read as its date', () => {
+  const W = { from: '2026-01-01', to: '2026-06-30' };
+  const DATES = ['2026-01-13', '2026-01-27', '2026-02-10', '2026-02-24', '2026-03-10', '2026-03-24', '2026-04-14', '2026-04-28'];
+  const DAY = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
+  const MON = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+  const yearless = (d: string) => { const t = new Date(`${d}T12:00:00Z`); return `${DAY[t.getUTCDay()]}, ${MON[t.getUTCMonth()]} ${t.getUTCDate()}`; };
+  const SCHEDULE = `TESTVILLE COMMON COUNCIL 2026 MEETING SCHEDULE\nAll meetings at 7:00 p.m.\n${DATES.map(yearless).join('\n')}\nSchedule revised March 2, 2026\n`;
+  const HEADING = 'COUNCIL 2026 MEETING SCHEDULE';
+  const rows = (ds: string[], withYear = true) => ds.map((d) => ({ date: d, printed: yearless(d), in_file: true, ...(withYear ? { year_from: HEADING } : {}) }));
+  const stray = [{ date: '2026-03-02', reason: 'date the schedule was revised' }];
+
+  it('the review\'s c_year_less_stray_missed: a year-less page, a stray dated line, one meeting left out — fails naming it', () => {
+    // Without year_from the rows cannot be read at all: each is an error, never "only searched for".
+    const bare = calendarPageCheck({ source_url: 'u', store_path: 's', meetings: rows(DATES.filter((d) => d !== '2026-04-28'), false), not_meetings: stray }, SCHEDULE, W);
+    expect(bare.errors.join('\n')).toMatch(/2026-01-13: printed "Tuesday, January 13" is not in a form the page reader reads/);
+    expect(bare.meetingsRead).toBe(0);
+    // With year_from the page reader reads the year-less list, and finds the meeting missing from calendar.json.
+    const r = calendarPageCheck({ source_url: 'u', store_path: 's', meetings: rows(DATES.filter((d) => d !== '2026-04-28')), not_meetings: stray }, SCHEDULE, W);
+    expect(r.errors).toEqual(['(a) the saved calendar page prints 2026-04-28, which is neither a calendar.json meeting nor listed under not_meetings']);
+  });
+  it('a year-less page with year_from and every meeting listed passes, and prints both counts', () => {
+    const r = calendarPageCheck({ source_url: 'u', store_path: 's', meetings: rows(DATES), not_meetings: stray }, SCHEDULE, W);
+    expect(r.errors).toEqual([]);
+    expect(r.meetingsRead).toBe(8);
+    expect(r.inWindow).toBe(9);
+  });
+  it('an unreadable `printed` fails naming the row, even when another date on the page is readable', () => {
+    const c: Calendar = { source_url: 'u', store_path: 's', meetings: [{ date: '2026-01-06', printed: 'the first Tuesday', in_file: true }] };
+    const r = calendarPageCheck(c, 'Meetings: the first Tuesday of each month. Posted January 2, 2026', W);
+    expect(r.errors).toContain('(a) calendar.json 2026-01-06: printed "the first Tuesday" is not in a form the page reader reads: save a list page that prints the year, or give year_from');
+    expect(r.meetingsRead).toBe(0);
+  });
+  it('year_from must be in the page and hold exactly one four-digit year', () => {
+    const one = (year_from: string) => calendarPageCheck({ source_url: 'u', store_path: 's', meetings: [{ date: '2026-01-13', printed: 'Tuesday, January 13', in_file: true, year_from }] }, SCHEDULE, W).errors.join('\n');
+    expect(one('2027 MEETING SCHEDULE')).toMatch(/2026-01-13: year_from "2027 MEETING SCHEDULE" is not in the saved calendar page/);
+    expect(one('All meetings at 7:00')).toMatch(/year_from "All meetings at 7:00" holds 0 four-digit years; it needs exactly one/);
+    expect(one('2026 MEETING SCHEDULE\nAll meetings at 7:00 p.m.\nTuesday, January 13')).not.toMatch(/four-digit/);
+  });
+  it('the year applies from its heading to the next heading any row cites, and a row is read only after its own heading', () => {
+    const page = 'Archive\n2025 Schedule\nTuesday, December 9\n2026 Schedule\nTuesday, January 13\nTuesday, January 27\n';
+    const c: Calendar = {
+      source_url: 'u', store_path: 's',
+      meetings: [
+        { date: '2025-12-09', printed: 'Tuesday, December 9', in_file: true, year_from: '2025 Schedule' },
+        { date: '2026-01-13', printed: 'Tuesday, January 13', in_file: true, year_from: '2026 Schedule' },
+        { date: '2026-01-27', printed: 'Tuesday, January 27', in_file: true, year_from: '2026 Schedule' },
+      ],
+    };
+    const wide = { from: '2025-07-01', to: '2026-06-30' };
+    const r = calendarPageCheck(c, page, wide);
+    expect(r.errors).toEqual([]);
+    expect(r.meetingsRead).toBe(3);
+    // December 9 printed under the 2025 heading cannot be claimed for 2026.
+    const wrong = structuredClone(c);
+    wrong.meetings[0] = { date: '2026-12-09', printed: 'Tuesday, December 9', in_file: true, year_from: '2026 Schedule' };
+    expect(calendarPageCheck(wrong, page, { from: '2025-07-01', to: '2026-12-31' }).errors.join('\n')).toMatch(/2026-12-09: printed "Tuesday, December 9" is not after its year_from heading "2026 Schedule"/);
+  });
+  it('a dated form is never also read as a year-less one', () => {
+    const page = '2026 Schedule\nJanuary 13, 2026\nJanuary 6th, 2026\n';
+    const c: Calendar = { source_url: 'u', store_path: 's', meetings: [
+      { date: '2026-01-13', printed: 'January 13, 2026', in_file: true },
+      { date: '2026-01-06', printed: 'January 6th, 2026', in_file: true, year_from: '2026 Schedule' },
+    ] };
+    const r = calendarPageCheck(c, page, W);
+    expect(r.errors).toEqual([]);
+    expect(r.inWindow).toBe(2);
+  });
+  it('a number that is not a year after a year-less date does not hide it (an address, a room)', () => {
+    const page = '2026 Schedule\nTuesday, January 13\n1200 W. Main Street\nTuesday, January 27\n';
+    const c: Calendar = { source_url: 'u', store_path: 's', meetings: [{ date: '2026-01-13', printed: 'Tuesday, January 13', in_file: true, year_from: '2026 Schedule' }] };
+    const r = calendarPageCheck(c, page, W);
+    expect(r.meetingsRead).toBe(1);
+    expect(r.errors).toEqual(['(a) the saved calendar page prints 2026-01-27, which is neither a calendar.json meeting nor listed under not_meetings']);
+  });
+  it('a printed text that reads as two dates is not one row\'s date', () => {
+    const c: Calendar = { source_url: 'u', store_path: 's', meetings: [{ date: '2026-01-06', printed: 'January 6, 2026 (moved from January 5, 2026)', in_file: true }] };
+    expect(calendarPageCheck(c, 'January 6, 2026 (moved from January 5, 2026)', W).errors.join('\n')).toMatch(/2026-01-06: printed .* reads as 2026-01-05, 2026-01-06, not the row's date alone/);
+  });
+});
+
+describe('fix wave 5, Important 2: more than one saved page', () => {
+  const W = { from: '2026-01-01', to: '2026-06-30' };
+  const REGULAR = 'Council calendar 2026\nJanuary 13, 2026 Regular\nFebruary 10, 2026 Regular\n';
+  const NOTICE = 'NOTICE OF SPECIAL MEETING. The council will meet in special session on January 27, 2026 at 6 p.m.';
+  const two = (): Calendar => ({
+    source_url: 'https://example.gov/calendar',
+    pages: [
+      { id: 'regular', store_path: 'calendar/2026.txt', label: 'regular meeting calendar' },
+      { id: 'special-0127', store_path: 'calendar/special-2026-01-27.txt', label: 'special meeting notice' },
+    ],
+    meetings: [
+      { date: '2026-01-13', printed: 'January 13, 2026', in_file: true, page: 'regular' },
+      { date: '2026-01-27', printed: 'January 27, 2026', in_file: true, page: 'special-0127' },
+      { date: '2026-02-10', printed: 'February 10, 2026', in_file: true, page: 'regular' },
+    ],
+  });
+  const texts = { regular: REGULAR, 'special-0127': NOTICE };
+
+  it('the schema takes either one store_path or a pages list, never both or neither', () => {
+    expect(CalendarSchema.safeParse(two()).success).toBe(true);
+    expect(CalendarSchema.safeParse({ ...two(), store_path: 'x' }).success).toBe(false);
+    const neither = two();
+    delete neither.pages;
+    expect(CalendarSchema.safeParse(neither).success).toBe(false);
+  });
+  it('the review\'s c_special_not_on_page: a special meeting saved as its own notice passes', () => {
+    const r = calendarPageCheck(two(), texts, W);
+    expect(r.errors).toEqual([]);
+    expect(r.meetingsRead).toBe(3);
+    expect(r.inWindow).toBe(3);
+  });
+  it('a row is read on the page it cites, not another', () => {
+    const c = two();
+    c.meetings[1].page = 'regular';
+    expect(calendarPageCheck(c, texts, W).errors.join('\n')).toMatch(/2026-01-27: printed "January 27, 2026" is not in saved page regular/);
+  });
+  it('a second page with an extra in-window date not in calendar.json fails, naming the date and the page', () => {
+    const r = calendarPageCheck(two(), { ...texts, 'special-0127': `${NOTICE}\nThe regular meeting of March 10, 2026 is unchanged.` }, W);
+    expect(r.errors).toEqual(['(a) saved page special-0127 prints 2026-03-10, which is neither a calendar.json meeting nor listed under not_meetings']);
+  });
+  it('a page no row cites, a row citing no page or an unknown one, and a repeated page id each fail', () => {
+    const c = two();
+    c.pages!.push({ id: 'archive', store_path: 'calendar/2025.txt', label: 'archive' });
+    expect(calendarPageCheck(c, { ...texts, archive: 'December 9, 2025' }, W).errors).toContain('(a) calendar.json page archive (archive) is cited by no meeting or not_meetings row');
+    const d = two();
+    delete d.meetings[0].page;
+    expect(calendarPageCheck(d, texts, W).errors.join('\n')).toMatch(/calendar\.json 2026-01-13: cites no page; with a pages list every row names its page/);
+    const e = two();
+    e.meetings[0].page = 'nope';
+    expect(calendarPageCheck(e, texts, W).errors.join('\n')).toMatch(/calendar\.json 2026-01-13: cites page nope, which is not in pages/);
+    const f = two();
+    f.pages![1].id = 'regular';
+    expect(calendarPageCheck(f, texts, W).errors.join('\n')).toMatch(/calendar\.json pages: the id regular is used twice/);
+  });
+  it('a not_meetings row cites its page too, and accounts for its date on any page', () => {
+    const c = two();
+    c.not_meetings = [{ date: '2026-03-10', reason: 'mentioned in the notice; not a meeting change', page: 'special-0127' }];
+    expect(calendarPageCheck(c, { ...texts, 'special-0127': `${NOTICE}\nMarch 10, 2026 unchanged.` }, W).errors).toEqual([]);
+    c.not_meetings[0].page = 'nope';
+    expect(calendarPageCheck(c, { ...texts, 'special-0127': `${NOTICE}\nMarch 10, 2026 unchanged.` }, W).errors.join('\n')).toMatch(/not_meetings 2026-03-10: cites page nope, which is not in pages/);
+  });
+  it('one top-level store_path still means one page, and a row may not then cite a page', () => {
+    const c: Calendar = { source_url: 'u', store_path: 's', meetings: [{ date: '2026-01-13', printed: 'January 13, 2026', in_file: true }] };
+    expect(calendarPageCheck(c, 'January 13, 2026', W).errors).toEqual([]);
+    c.meetings[0].page = 'regular';
+    expect(calendarPageCheck(c, 'January 13, 2026', W).errors.join('\n')).toMatch(/2026-01-13: cites page regular, but calendar\.json has one store_path and no pages list/);
   });
 });
