@@ -4,7 +4,8 @@
      ONLY its own section below (from its "## Pass N" heading to the end of that section) and ONLY its own
      worklist file. Never give one agent both passes. Fill every {{…}} in the section you hand over and delete
      these comments.
-     - {{CODEBOOK}}: paste docs/codebook/local-inventory-tagging.md whole.
+     - {{CODEBOOK}}: paste PART A ONLY of docs/codebook/local-inventory-tagging.md, from its "Part A" heading
+       to the END OF PART A marker. Never paste Part B: it describes the checks.
      - {{TOPIC_QUESTIONS}}: paste <research root>/local-inventory/topic-questions.md (key and question only,
        never the rungs).
      - {{WORKLIST_PATH}}: the pass's worklist, written by backend/scripts/local-inventory/sample.ts.
@@ -52,10 +53,10 @@ One object. Each key is a worklist `id`, copied exactly. Every worklist id appea
 Write the file early and in chunks if the list is long. Then check it:
 
 ```bash
-python3 -I -c "import json;w=json.load(open('{{WORKLIST_PATH}}'));o=json.load(open('{{OUT_PATH}}'));ids={r['id'] for r in w};print(len(w),'rows',len(o),'tags','match' if ids==set(o) and len(w)==len(ids) else 'MISMATCH')"
+python3 -I -c "import json;w=json.load(open('{{WORKLIST_PATH}}'));o=json.load(open('{{OUT_PATH}}'));ids={r['id'] for r in w};bad=[k for k,v in o.items() if 'item_kind' in v];print(len(w),'rows',len(o),'tags','match' if ids==set(o) and len(w)==len(ids) else 'MISMATCH',len(bad),'kind errors')"
 ```
 
-It must print `match`. Reply with one line: the row count, the tag count, and how many you tagged `none`.
+It must print `match` and `0 kind errors`. Reply with one line: the row count, the tag count, and how many you tagged `none`.
 
 ### The tagging codebook
 

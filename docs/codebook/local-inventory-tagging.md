@@ -3,11 +3,10 @@
 🔴 **Forbidden to Stage 2 drafters.** The worked cases below name real instruments, votes and members. Put this
 file on every Stage 2 drafter's `--forbid` list, with the `local-inventory/` research folder.
 
-This codebook is pasted into the collector brief (`.claude/skills/season-topic-prep/templates/BRIEF-inventory-local.md`)
-and the second-reader brief (`templates/BRIEF-second-reader-local.md`). It replaces the pilot's `TAGGING-RULES.md`.
-Design: `docs/superpowers/specs/2026-11-24-local-inventory-gates-design.md` (sections "Local rulings", "Stage L",
-"G8 — the second reader", "The tagging codebook"). The rulings it applies (LR1–LR9) are in
-`.claude/skills/season-topic-prep/RULINGS.md` under "Local rulings".
+This file has two parts. **Part A** is pasted into briefs. **Part B** is for the orchestrator and is never pasted
+into a reader brief.
+
+# Part A — Rules and worked cases (pasted into reader and collector briefs)
 
 ## 1. Purpose
 
@@ -28,11 +27,8 @@ No party names in any output.
 
 ## 3. The tagging rules
 
-Rules 1–3 are the pilot's rules, word for word. Rule 4 of the pilot (`item_kind`) moved to section 4, because it
-now needs the full text. The pilot's output line moved to each brief, because the two briefs write different
-shapes.
 
-1. **subject** — write this FIRST, in plain words, 12 or fewer, from the title (and text column when present):
+1. **subject** — write this FIRST, in plain words, 12 or fewer, from the title and summary (and the full text when present):
    what the item sets up, funds, requires, limits, ends or bans. Routine items get `"routine: <kind>"`, with
    the SAME wording for the same kind every time, so they group (e.g. "routine: street assessment",
    "routine: grant acceptance", "routine: board appointment", "routine: contract award", "routine: budget
@@ -44,7 +40,7 @@ shapes.
      use that key only when the item sets where transportation money or priority goes (transit, bike,
      pedestrian, road expansion as a policy choice);
    - a rule about how a street may be USED (closing it to cars, parking rules) is `none`;
-   - a grant acceptance is `none` unless the grant's purpose is itself a policy choice on a topic;
+   - a grant acceptance is `none` unless the instrument's own text sets up a programme or a rule on a topic;
    - when unsure, `"none"` and say which key is adjacent in the note.
 3. **note** — "" or one short sentence (the adjacent key, or why it is a weak fit).
 
@@ -84,20 +80,23 @@ vote:
 - the tax-rate or levy ordinance: `taxes`.
 
 A member's own words explaining a budget vote stay usable as own words on the topic they speak to. That is a
-matter for the census, not for this tag.
+matter for later stages, not for this tag.
+
+**Plan commission votes (LR9).** A council member's vote on the plan commission is not a council item and is not
+collected as one. If the feed lists it, record it as a lead with subject `plan commission vote`.
 
 ## 6. Worked cases
 
-Each case is ruled once. The tag shown is the tag on a `record` unless the case says the item is a lead. The
-pilot ids are the inventory ids in the three pilot cities' `full.json`.
+Each case is ruled once. The tag shown is the tag on a `record` unless the case says the item is a lead. Each
+case names the item by its inventory id.
 
 ### 6.1 The annual budget
 
 - **Item:** Saint Paul, `place:2758000:2025-12-03:RES 25-1814`, "Adopting the 2026 Budget." The same ruling
   covers Bloomington, `place:1805860:2026-10-14:App Ord 2026-02`, "ANNUAL APPROPRIATIONS FOR FISCAL YEAR 2027".
 - **Tag:** subject `annual budget adoption`; topic `none`; no `item_kind`.
-- **Reason:** the annual budget funds every department at once. A vote on it says nothing about one topic. The
-  pilot tagged the Saint Paul item `taxes` and `policy`; that tag is wrong under this codebook.
+- **Reason:** the annual budget funds every department at once. A vote on it says nothing about one topic. A
+  tag of `taxes` and `policy` on the Saint Paul item is wrong under this codebook.
 - **Rule:** LR6 (section 5).
 
 ### 6.2 The car-free street
@@ -132,9 +131,9 @@ pilot ids are the inventory ids in the three pilot cities' `full.json`.
   activity budget."
 - **Tag:** subject `routine: grant acceptance`; topic `none`; note "adjacent public-safety-approach".
 - **Reason:** the resolution accepts money and amends a budget to hold it. The grant's name is not a policy
-  choice by the council. It would move off `none` only if its text set up a programme or a rule on a topic.
-- **Rule:** rule 2, "a grant acceptance is `none` unless the grant's purpose is itself a policy choice on a
-  topic".
+  choice by the council.
+- **Rule:** rule 2, "a grant acceptance is `none` unless the instrument's own text sets up a programme or a rule
+  on a topic".
 
 ### 6.5 A single rezoning
 
@@ -180,17 +179,38 @@ pilot ids are the inventory ids in the three pilot cities' `full.json`.
   does not give the zoning or the use"; status `lead`.
 - **Reason:** the title does not say what the land becomes, so no topic can be read from it. Do not guess one.
   Being on consent, it is a lead in any case (LR4).
-- **The G7 reason:** this is the shape of item that hides its content: a title that names an applicant and not a
-  use. Gate G7 checks, from full texts, whether a city's `none` tags hide items that are on a topic. When they
-  do, titles are not good enough in that city: the kind of item that hid its content (here, rezonings whose use
-  is not in the title) is read in full, **every** item of that kind, and re-tagged.
-- **Rule:** rule 2, "when unsure, `none` and say which key is adjacent"; LR4; gate G7.
+- **Rule:** rule 2, "when unsure, `none` and say which key is adjacent"; LR4.
+
+<!-- END OF PART A — paste nothing below this line into any brief. -->
+
+# Part B — For the orchestrator (never pasted into a reader brief)
+
+## Where this file is used
+
+- `{{CODEBOOK}}` in the collector brief (`.claude/skills/season-topic-prep/templates/BRIEF-inventory-local.md`)
+  and in both sections of the second-reader brief (`templates/BRIEF-second-reader-local.md`) is filled with
+  **Part A only**, from its heading to the END OF PART A marker.
+- It replaces the pilot's `TAGGING-RULES.md`. Rules 1–3 are the pilot's rules, with two wordings changed in 1.0:
+  rule 1 reads "from the title and summary (and the full text when present)", and the grant test reads "unless the
+  instrument's own text sets up a programme or a rule on a topic". Pilot rule 4 (`item_kind`) became section 4,
+  because it now needs the full text. The pilot's output line moved to each brief.
+- Design: `docs/superpowers/specs/2026-11-24-local-inventory-gates-design.md` (sections "Local rulings", "Stage L",
+  "G8 — the second reader", "The tagging codebook"). The rulings applied (LR1–LR9) are in
+  `.claude/skills/season-topic-prep/RULINGS.md` under "Local rulings".
+
+## The G7 reason for case 6.8
+
+Case 6.8 is the shape of item that hides its content: a title that names an applicant and not a use. Gate G7
+reads the full text of 30 "no topic" items that had their own vote. If more than 1 of them is on a topic, titles
+are not good enough in that city: find the kind of item that hid its content (for example rezonings whose use is
+not in the title), read the full text of **every** item of that kind, re-tag, and draw a new 30. A consent item
+like 6.8 is never in G7's draw (G7 draws own-vote items), so only that whole-kind re-read reaches it.
 
 ## 7. Versions
 
 | Version | Date | Change | Effect on trusted cities |
 |---|---|---|---|
-| 1.0 | 2026-11-24 | First version. Rules 1–3 from the pilot's `TAGGING-RULES.md`; `item_kind` from full text only; LR2, LR4, LR6 as tagging rules; eight worked cases. | None trusted yet. |
+| 1.0 | 2026-11-24 | First version. Rules 1–3 from the pilot's `TAGGING-RULES.md`; `item_kind` from full text only; LR2, LR4, LR6, LR9 as tagging rules; eight worked cases; split into Part A (pasted) and Part B (orchestrator). | None trusted yet. |
 
 - **Minor version** (1.0 → 1.1): a worked case is added. Trusted cities stay trusted.
 - **Major version** (1.x → 2.0): a rule is changed. Every trusted city is stale until the item types the change
@@ -201,7 +221,7 @@ pilot ids are the inventory ids in the three pilot cities' `full.json`.
 ## 8. Worked-case ids
 
 Every id below is named in a worked case. Copy this list into each pre-registration's `excluded_ids`, so that no
-worked case is ever drawn into a check sample: agreement on them is copied, not independent.
+worked case is ever drawn for the second reader or for G7: agreement on them is copied, not independent.
 
 ```
 place:2758000:2025-12-03:RES 25-1814

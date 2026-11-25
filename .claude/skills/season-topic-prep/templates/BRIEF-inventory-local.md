@@ -1,9 +1,9 @@
 # Local inventory brief — {{CITY}}, {{STATE}} — {{DATE}}
 
 <!-- Orchestrator: fill every {{…}}, delete these comments, give the collector ONE pass (council action OR
-     coverage) and ONE output path. Paste docs/codebook/local-inventory-tagging.md whole into {{CODEBOOK}} and
-     fill {{CODEBOOK_VERSION}} from its title. Design: docs/superpowers/specs/2026-11-24-local-stance-research-design.md
-     and docs/superpowers/specs/2026-11-24-local-inventory-gates-design.md (Stage L).
+     coverage) and ONE output path. Fill {{CODEBOOK}} with PART A ONLY of docs/codebook/local-inventory-tagging.md
+     (from its "Part A" heading to the END OF PART A marker) and {{CODEBOOK_VERSION}} from its title.
+     Design: docs/superpowers/specs/2026-11-24-local-inventory-gates-design.md.
      Checker and roll-up: backend/scripts/local-inventory/README.md. -->
 
 🔴 **Topic-prep drafters must not read this folder.** It names instruments, votes and members.
@@ -83,7 +83,8 @@ business, second reading, or removed from consent and voted separately), on **an
   meeting's agenda shows the item as its own agenda item, not part of consent or an en bloc group.
 - `members[].derived`: `true` on a vote you worked out rather than read beside the name (for example, a Yes
   worked out as "everyone else on the roster" when the feed names only No and absent members). Allowed only
-  when the printed tally closes with the members listed. Never set it on a name the record prints.
+  when the roster has passed its check (every member dated, every date sourced) **and** the printed tally closes
+  with the members listed. Never set it on a name the record prints.
 - `summary`: the official summary or synopsis of the item, word for word, when the source gives one.
 - `url_item`, `url_minutes`, `names_from` (`page text`, `pdf text`, `open data`, `reader summary`, `news`), `notes`.
 
@@ -93,7 +94,8 @@ against its minutes item by item, so a missing routine item is a miss.
 
 ## Roster and meeting calendar (full pass) — two more files
 
-Write both beside `{{OUT_PATH}}`. Every row rests on an official source; a row with no source is a gap.
+Write both beside `{{OUT_PATH}}`. Each **roster row** carries its own official source. The **calendar** carries
+one official source for the whole file: the city's own meeting calendar.
 
 - `roster.json`: every council member who sat at any time in the window, one row per member per seat:
   `{"name","seat","from","to","source_url","store_path"}`. `from` and `to` are YYYY-MM-DD; `to` is `null` for a
@@ -114,7 +116,7 @@ Write both beside `{{OUT_PATH}}`. Every row rests on an official source; a row w
 
 ## The tagging codebook (version {{CODEBOOK_VERSION}})
 
-The tagging codebook is pasted here whole; it governs every `subject`, `topic_key`, note and `item_kind`.
+Part A of the tagging codebook is pasted here; it governs every `subject`, `topic_key`, note and `item_kind`.
 
 {{CODEBOOK}}
 
