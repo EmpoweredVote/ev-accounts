@@ -448,3 +448,26 @@ npm script names (`local:validate`, `local:trust`, …) are the builder's call.
 - **Residual: what the texts cannot show.** The minutes checks show that a text holds the quote and the names; they
   do not check that the quoted result agrees with the inventory's tally (a runner who quotes minutes of the wrong
   meeting with matching names is not caught). The standard is honest mistakes, not fabricated files.
+
+### Fix wave 4 (2026-11-25)
+
+*Author's amendments — owner to confirm.* Each line changes this spec or an amendment above.
+
+- **A hidden item's saved text is that item's text** (extends "One real-text rule"). The shared-file rule applies to
+  `hidden.json`: a `store_path` that backs more than one item (two hidden rows, or a hidden row and a record of
+  another id) must hold the title of every item it backs, or G7 fails naming the ids.
+- **G5(a) reads the saved calendar page** (extends G5(a)). Each `calendar.json` row carries `printed`, the date as
+  the page prints it, which must be in the page (whitespace collapsed). The page is read for dates in the common
+  printed forms (`January 5, 2026`, `Jan 5, 2026`, `1/5/2026`, `01/05/26`, `2026-01-05`; weekdays ignored); each
+  one inside the window must be a `calendar.json` row or listed under `not_meetings: [{ date, reason }]`. TRUST.md
+  prints how many dates the reader found in the window; none is a failure. `CalendarSchema` moved to `calendar.ts`.
+- **A bare name with an unsuffixed namesake** (extends "A generational suffix is part of the exact name"). With
+  "Pat Park" and "Pat Park Jr." (or Sr.) seated together, a bare "Pat Park" is an error naming both unless an
+  own-name alias settles it, on either of them.
+- **An item's `date` equals the date in its id**, where the id carries one; a mismatch is a G1 error.
+- **`local:validate` compares the parsed copies**, field by field as `trust write` does, so key order never reads
+  as a difference.
+- **A confirmation's `date` is the item's date**; a mismatch is a confirmation mismatch (`--check` problem, census
+  unconfirmed).
+- **Residual:** the page reader reads only the forms above; a calendar page that prints none of them fails G5 and
+  must be re-saved from a list view. Numeric dates are read in US order (month first).

@@ -81,6 +81,8 @@ and positions. A file that lacks a vote you know happened is not trusted.
   every field but `COPY_PROVENANCE_FIELDS` (`schema.ts`), votes compared person by person.
 - **Saved texts.** Every text a verdict rests on (records, hidden items, hand-read minutes, confirmations, known
   votes) meets one real-text rule (`realTextProblems` in `schema.ts`); roster sources must name their members.
+  One saved text backs several records or hidden items only when it holds each one's title. The saved calendar
+  page is read for its dates (`calendar.ts`): each one in the window is a `calendar.json` row or a `not_meetings` row.
 
 ## Trust flow
 

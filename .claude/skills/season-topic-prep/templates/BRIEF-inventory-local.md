@@ -57,7 +57,8 @@ business, second reading, or removed from consent and voted separately), on **an
   `…:Ord 2026-12 (veto override)`, and say in `title` what the motion was. A feed that lists final passage only
   misses these: read the minutes for them.
 
-- `id`: `{{SCOPE}}:<date>:<item_no>`. `date` (YYYY-MM-DD), `body`, `item_no` and `title` exactly as printed.
+- `id`: `{{SCOPE}}:<date>:<item_no>`. `date` (YYYY-MM-DD), `body`, `item_no` and `title` exactly as printed. The
+  `date` field must equal the date in the id.
 - `instrument`: ordinance, resolution, motion, budget, appointment, contract or other.
 - `record_type`:
   - `ACTION_ITEM_NAMED` — own item, own motion, and each member's vote can be named: a roll call, or minutes
@@ -115,7 +116,10 @@ one official source for the whole file: the city's own meeting calendar.
   person another way (a nickname, a maiden name, "Bob" for "Robert"). Write the full name as `name`, with any
   middle initial and any Jr./Sr./II/III/IV: they tell people apart. An alias matches only that exact printed
   spelling, so write it as the record prints it ("B. Smith"), and never write an alias that also fits another
-  member who sat at the same time (their full name, their bare surname, or their initial and surname). Add `"person_id": ".."` (any short unique string) to
+  member who sat at the same time (their full name, their bare surname, or their initial and surname). With a
+  father and son seated together, a bare printed name fits both and is refused; an alias of one's own name without
+  the suffix ("Pat Smith" on Pat Smith Jr.) sends every bare "Pat Smith" to that one, so add it only when the
+  record never prints the other one bare. Add `"person_id": ".."` (any short unique string) to
   each row of two different people whose printed names are identical, and to both rows when one seat passes
   between two names that differ only by Jr./Sr. or by one having none ("Pat Smith" then "Pat Smith Jr."). A
   `person_id` names one person: never reuse one for two people (it is not a seat id). `from` and `to` are YYYY-MM-DD; `to` is `null` for a
@@ -128,11 +132,16 @@ one official source for the whole file: the city's own meeting calendar.
    "members":[{"name":"..","seat":"..","from":"..","to":null,"source_url":"..","store_path":".."}]}
   ```
 - `calendar.json`: every meeting of {{BODY}} in the window, from the city's own meeting calendar. `source_url`
-  is that calendar page; `store_path` is its saved copy. One row per meeting: `in_file` is `true` when the
-  meeting's items are in your file; otherwise give `gap_reason` (cancelled, minutes not posted, page blocked:
-  say which).
+  is that calendar page; `store_path` is its saved copy. One row per meeting: `printed` is the date exactly as
+  the saved page prints it (copy it, weekday and all); `in_file` is `true` when the meeting's items are in your
+  file; otherwise give `gap_reason` (cancelled, minutes not posted, page blocked: say which). The gate reads the
+  saved page for every date it prints ("January 5, 2026", "Jan 5, 2026", "1/5/2026", "01/05/26", "2026-01-05"):
+  each one inside the window must be a meeting row, or go under `not_meetings` with its reason (a meeting
+  cancelled before notice, a holiday, a filing deadline). Save a calendar page that prints its dates in one of
+  those forms (a list view, not a month grid of bare day numbers).
   ```json
-  {"source_url":"..","store_path":"..","meetings":[{"date":"..","in_file":true},{"date":"..","in_file":false,"gap_reason":".."}]}
+  {"source_url":"..","store_path":"..","meetings":[{"date":"..","printed":"..","in_file":true},{"date":"..","printed":"..","in_file":false,"gap_reason":".."}],
+   "not_meetings":[{"date":"..","reason":".."}]}
   ```
 
 ## The tagging codebook (version {{CODEBOOK_VERSION}})
