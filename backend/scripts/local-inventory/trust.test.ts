@@ -63,6 +63,10 @@ const edit = <T>(rel: string, fn: (v: T) => void) => {
   put(rel, v);
 };
 
+/** The minutes file of the test city, and the roll-call line it prints for an item (a quote of it). */
+const MINUTES = 'local-inventory/store/testville/minutes.pdf';
+const rollCall = (it: InventoryItem): string => `Roll call on ${it.item_no}: ${it.members.map((m) => `${m.name.split(' ').pop()} ${m.vote}`).join(', ')}.`;
+
 function named(base: InventoryItem, id: string, date: string, over: Partial<InventoryItem>): InventoryItem {
   return { ...base, id, date, item_no: id.split(':').pop()!, ...over };
 }
@@ -103,7 +107,7 @@ function buildCity(): { full: InventoryFile } {
   file.items = [a, b, lead, n1, n2];
   put('full.json', file);
   put('roster.json', roster);
-  const known = (it: InventoryItem) => ({ item_id: it.id, source: 'minutes read by hand', source_url: 'https://example.gov/minutes', members: it.members.map((m) => ({ name: m.name, vote: m.vote })) });
+  const known = (it: InventoryItem) => ({ item_id: it.id, source: 'minutes read by hand', source_url: 'https://example.gov/minutes', store_path: MINUTES, quote: rollCall(it), members: it.members.map((m) => ({ name: m.name, vote: m.vote })) });
   put('known-votes.json', { votes: [known(a), known(b)] });
 
   const prereg: Prereg = {
@@ -122,8 +126,9 @@ function buildCity(): { full: InventoryFile } {
   put('prereg.sha256', sha + '\n');
   const draw: Draw = { prereg_sha256: sha, second_reader: drawSecondReader(file, null, prereg), hidden: drawHidden(file, prereg), hand_read: pickHandReadMeetings(file, prereg) };
   put('draw/draw.json', draw);
-  put('store-staging/local-inventory/store/testville/hidden.txt', 'the hidden items\' full text\n');
-  put('store-staging/local-inventory/store/testville/minutes.pdf', 'MINUTES of the regular meeting\n');
+  put('store-staging/local-inventory/store/testville/hidden.txt', `To amend the zoning code\n${BODY_TEXT}`);
+  put(`store-staging/${MINUTES}`, `MINUTES of the regular meeting\nPresent: Ann Alpha, Bob Beta.\n${file.items.filter((it) => it.members.length > 0).map(rollCall).join('\n')}\n${BODY_TEXT}`);
+  put('store-staging/local-inventory/store/testville/roster.html', 'City Council members\nAnn Alpha, District 1, sworn in 2020\nBob Beta, District 2, sworn in 2020\n');
   put('store-staging/local-inventory/store/testville/calendar.html', '<table><tr><td>2026-06-10</td></tr></table>\n');
   put('hidden.json', { results: draw.hidden.map((id) => ({ item_id: id, store_path: 'local-inventory/store/testville/hidden.txt', on_topic: false, topic_key: 'none' })) });
 
@@ -144,7 +149,7 @@ function buildCity(): { full: InventoryFile } {
     { date: draw.hand_read.seeded, pick: 'seeded' },
   ];
   put('hand-read.json', {
-    meetings: meetings.map((m) => ({ date: m.date, pick: m.pick, minutes_url: 'https://example.gov/minutes', store_path: 'local-inventory/store/testville/minutes.pdf', minuted_items: ownVotes(m.date).map((it) => ({ label: it.item_no, item_id: it.id, vote_matches: true })) })),
+    meetings: meetings.map((m) => ({ date: m.date, pick: m.pick, minutes_url: 'https://example.gov/minutes', store_path: 'local-inventory/store/testville/minutes.pdf', minuted_items: ownVotes(m.date).map((it) => ({ label: it.item_no, item_id: it.id, vote_matches: true, quote: rollCall(it) })) })),
   });
   put('calendar.json', {
     source_url: 'https://example.gov/calendar',
@@ -474,7 +479,7 @@ describe('writeTrust and checkTrust', () => {
     edit<InventoryFile>('full.json', (f) => { f.items[0].members[0].derived = true; });
     writeTrust(dir, run(), meta);
     expect(checkTrust(dir, tp(), CODEBOOK).problems).toEqual([]);
-    put('confirmations.json', { confirmations: [{ item_id: full.items[0].id, minutes_url: 'u', store_path: 's', date: full.items[0].date, members: [{ name: 'Ann Alpha', vote: 'no' }, { name: 'Bob Beta', vote: 'no' }] }] });
+    put('confirmations.json', { confirmations: [{ item_id: full.items[0].id, minutes_url: 'u', store_path: MINUTES, quote: rollCall(full.items[0]), date: full.items[0].date, members: [{ name: 'Ann Alpha', vote: 'no' }, { name: 'Bob Beta', vote: 'no' }] }] });
     const r = checkTrust(dir, tp(), CODEBOOK);
     expect(r.stale).toEqual([]);
     expect(r.trusted).toBe(false);
@@ -737,7 +742,8 @@ describe('fix wave 2: every saved text a verdict rests on is checked by its real
     buildCity();
     rmSync(join(dir, 'store-staging/local-inventory/store/testville/minutes.pdf'));
     const rs = run();
-    expect(failed(rs)).toEqual(['G5']);
+    // The known votes rest on the same minutes (fix wave 3), so G3 fails too, and G4, whose clean file includes G3.
+    expect(failed(rs)).toEqual(['G3', 'G4', 'G5']);
     expect(rs[4].detail).toMatch(/hand-read\.json.*minutes\.pdf.*missing/);
   });
   it('G5: a calendar store_path that is a symlink leaving the store fails G5', () => {
@@ -769,9 +775,9 @@ describe('fix wave 2: every saved text a verdict rests on is checked by its real
     put('topics.json', TOPICS);
     writeTrust(dir, run(), { ...meta2, topics_sha256: createHash('sha256').update(readFileSync(join(dir, 'topics.json'))).digest('hex') });
     const row = { item_id: full.items[0].id, minutes_url: 'u', date: full.items[0].date, members: full.items[0].members.map((m) => ({ name: m.name, vote: m.vote })) };
-    put('confirmations.json', { confirmations: [{ ...row, store_path: 'local-inventory/store/testville/minutes.pdf' }] });
+    put('confirmations.json', { confirmations: [{ ...row, quote: rollCall(full.items[0]), store_path: 'local-inventory/store/testville/minutes.pdf' }] });
     expect(checkTrust(dir, join(dir, 'topics.json'), CODEBOOK).problems).toEqual([]);
-    put('confirmations.json', { confirmations: [{ ...row, store_path: 'no-such-minutes.pdf' }] });
+    put('confirmations.json', { confirmations: [{ ...row, quote: rollCall(full.items[0]), store_path: 'no-such-minutes.pdf' }] });
     const r = checkTrust(dir, join(dir, 'topics.json'), CODEBOOK);
     expect(r.trusted).toBe(false);
     expect(r.problems.join(' ')).toMatch(/confirmations\.json .*no-such-minutes\.pdf.*missing/);
@@ -833,5 +839,93 @@ describe('fix wave 3: the two copies of an item are one item', () => {
     const g6 = run()[5];
     expect(g6.pass).toBe(false);
     expect(g6.detail).toMatch(/text not read/);
+  });
+});
+
+describe('fix wave 3: a saved text that confirms something must say it', () => {
+  const tp = () => {
+    put('topics.json', TOPICS);
+    return join(dir, 'topics.json');
+  };
+  const trustNow = () => writeTrust(dir, run(), { codebook_version: CODEBOOK.version, rulings: [], date: DATE, topics_sha256: createHash('sha256').update(readFileSync(tp())).digest('hex'), blindness: blind() });
+  it('G7: hidden texts that are only their titles fail', () => {
+    buildCity();
+    put('store-staging/local-inventory/store/testville/hidden.txt', 'To amend the zoning code\n');
+    const rs = run();
+    expect(failed(rs)).toEqual(['G7']);
+    expect(rs[6].detail).toMatch(/hidden\.json .*characters beyond the title/);
+  });
+  it('G5: hand-read minutes that hold one word fail', () => {
+    buildCity();
+    put(`store-staging/${MINUTES}`, 'minutes');
+    expect(run()[4].detail).toMatch(/hand-read\.json .*quote is not in the saved text/);
+  });
+  it('G5: a minuted item whose quote is not in the minutes fails', () => {
+    buildCity();
+    edit<{ meetings: { minuted_items: { quote: string }[] }[] }>('hand-read.json', (h) => { h.meetings[0].minuted_items[0].quote = 'The motion failed 1-4.'; });
+    expect(run()[4].detail).toMatch(/hand-read\.json .*quote is not in the saved text/);
+  });
+  it('G5: minutes padded past the minimum that miss a voter\'s surname fail, naming it', () => {
+    buildCity();
+    const text = readFileSync(join(dir, 'store-staging', MINUTES), 'utf8').replace(/Beta/g, 'Gamma');
+    put(`store-staging/${MINUTES}`, text);
+    edit<{ meetings: { minuted_items: { quote: string }[] }[] }>('hand-read.json', (h) => h.meetings.forEach((m) => m.minuted_items.forEach((mi) => { mi.quote = mi.quote.replace(/Beta/g, 'Gamma'); })));
+    expect(run()[4].detail).toMatch(/surname.*"Beta"/);
+  });
+  it('G5: a minuted item with no quote fails', () => {
+    buildCity();
+    edit<{ meetings: { minuted_items: { quote?: string }[] }[] }>('hand-read.json', (h) => { delete h.meetings[0].minuted_items[0].quote; });
+    expect(run()[4].detail).toMatch(/quote/);
+  });
+  it('--check: a confirmation over a one-word minutes file, or one whose quote is not in it, is a problem', () => {
+    const { full } = buildCity();
+    trustNow();
+    put('store-staging/local-inventory/store/testville/one-word.txt', 'minutes');
+    const row = { item_id: full.items[0].id, minutes_url: 'u', date: full.items[0].date, members: full.items[0].members.map((m) => ({ name: m.name, vote: m.vote })) };
+    put('confirmations.json', { confirmations: [{ ...row, quote: 'minutes', store_path: 'local-inventory/store/testville/one-word.txt' }] });
+    expect(checkTrust(dir, tp(), CODEBOOK).problems.join(' ')).toMatch(/confirmations\.json .*characters beyond/);
+    put('confirmations.json', { confirmations: [{ ...row, quote: 'Roll call on Ord 26-01: the motion failed 1-4.', store_path: MINUTES }] });
+    expect(checkTrust(dir, tp(), CODEBOOK).problems.join(' ')).toMatch(/confirmations\.json .*quote is not in the saved text/);
+    put('confirmations.json', { confirmations: [{ ...row, quote: rollCall(full.items[0]), store_path: MINUTES }] });
+    expect(checkTrust(dir, tp(), CODEBOOK).problems).toEqual([]);
+  });
+  it('G3: a known vote over a one-word file fails; its saved text is hashed', () => {
+    buildCity();
+    put('store-staging/local-inventory/store/testville/one-word.txt', 'minutes');
+    edit<{ votes: { store_path: string; quote: string }[] }>('known-votes.json', (k) => { k.votes[0].store_path = 'local-inventory/store/testville/one-word.txt'; k.votes[0].quote = 'minutes'; });
+    const rs = run();
+    expect(rs[2].pass).toBe(false);
+    expect(rs[2].detail).toMatch(/known vote .*characters beyond/);
+  });
+  it('G3: a known vote with no store_path or quote fails', () => {
+    buildCity();
+    edit<{ votes: { store_path?: string; quote?: string }[] }>('known-votes.json', (k) => { delete k.votes[0].quote; });
+    expect(run()[2].pass).toBe(false);
+  });
+  it('G2: a roster source that was never saved, climbs out, or is absolute fails', () => {
+    for (const bad of ['jurisdictions/never-saved.txt', '../../../../etc/hosts', '/etc/hosts']) {
+      buildCity();
+      edit<{ members: { store_path: string }[] }>('roster.json', (r) => r.members.forEach((m) => { m.store_path = bad; }));
+      const rs = run();
+      expect(rs[1].pass, bad).toBe(false);
+      expect(rs[1].detail).toMatch(/store_path/);
+    }
+  });
+  it('G2: a roster source that does not hold the surname of a member it is cited for fails, naming both', () => {
+    buildCity();
+    put('store-staging/local-inventory/store/testville/roster.html', 'City Council members\nAnn Alpha, District 1\n');
+    const rs = run();
+    expect(failed(rs)).toEqual(['G2']);
+    expect(rs[1].detail).toMatch(/Bob Beta.*"Beta"/);
+  });
+  it('a roster source is hashed: edited or deleted after trust it is STALE', () => {
+    buildCity();
+    const t = trustNow();
+    const rel = 'store-staging/local-inventory/store/testville/roster.html';
+    expect(t.hashes[rel]).toMatch(/^[0-9a-f]{64}$/);
+    put(rel, readFileSync(join(dir, rel), 'utf8') + 'Bob Beta resigned 2026-01-31\n');
+    expect(checkTrust(dir, tp(), CODEBOOK).stale).toContain(rel);
+    rmSync(join(dir, rel));
+    expect(checkTrust(dir, tp(), CODEBOOK).stale).toContain(rel);
   });
 });

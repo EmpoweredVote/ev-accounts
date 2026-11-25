@@ -251,7 +251,7 @@ lead needs none, since a lead feeds nothing).
 # with a deep file, the two copies of an id must list the same members and votes
 npm run local:validate --prefix backend -- --topics <abs topics.json> --strict --roster <abs city>/roster.json --store <abs city>/store-staging <abs city>/full.json [<abs city>/deep.json]
 # G3: known votes, person for person (names resolved through the roster)
-npm run local:known --prefix backend -- --known <abs city>/known-votes.json --roster <abs city>/roster.json <abs city>/full.json [<abs city>/deep.json]
+npm run local:known --prefix backend -- --known <abs city>/known-votes.json --roster <abs city>/roster.json --store <abs city>/store-staging <abs city>/full.json [<abs city>/deep.json]
 # G4: the three planted faults, on the full file (with --with <deep.json> when there is one: a known vote may
 # sit only in the deep file, and without it the clean full file fails the known comparison) ...
 npm run local:plant --prefix backend -- --file <abs city>/full.json [--with <abs city>/deep.json] --roster <abs city>/roster.json --known <abs city>/known-votes.json --topics <abs topics.json> --store <abs city>/store-staging

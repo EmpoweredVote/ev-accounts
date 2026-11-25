@@ -8,7 +8,7 @@
  * Pure: no db.js import, no network, no filesystem.
  */
 import { z } from 'zod';
-import { personKey, resolveMember, seatedOn, type RosterFile } from './roster.js';
+import { holdsWord, personKey, resolveMember, seatedOn, surnameAsPrinted, type RosterFile } from './roster.js';
 
 const DateSchema = z.string().regex(/^\d{4}-\d{2}-\d{2}$/, 'date must be YYYY-MM-DD');
 
@@ -154,6 +154,38 @@ function textBeyond(text: string, quote: string, title: string): number {
   return collapseWs(removeAll(removeAll(folded(text), folded(quote)), folded(title))).length;
 }
 
+export interface RealTextRule {
+  /** The verbatim line(s) the text must hold (whitespace collapsed): a record's deciding_quote, a minutes quote. */
+  quote?: string;
+  /** What the quote is called in an error ("deciding_quote", "quote"). */
+  quoteName?: string;
+  /** The item's title: removed with the quote before the remaining text is counted. */
+  title: string;
+  /** Printed names whose surname (as printed) the text must hold: the members a minutes text is cited for. */
+  names?: string[];
+}
+
+/**
+ * The one real-text rule, for every saved text a verdict rests on: a record's text, a hidden item's text, the
+ * minutes a hand-read meeting, a confirmation or a known vote rests on. The text is not empty; it holds the quote
+ * (whitespace collapsed) when there is one; it holds at least MIN_TEXT_BEYOND_QUOTE characters once the quote and
+ * the title are taken out (so a caption, or a caption with the quote pasted under it, is refused); and it holds the
+ * surname of every name it is cited for. Returns each problem, without a path (the caller names the file).
+ */
+export function realTextProblems(text: string, rule: RealTextRule): string[] {
+  if (text.trim() === '') return ['the saved text is empty'];
+  const quote = rule.quote?.trim() ? rule.quote : '';
+  if (quote && !collapseWs(text).includes(collapseWs(quote))) return [`${rule.quoteName ?? 'quote'} is not in the saved text`];
+  const out: string[] = [];
+  const beyond = textBeyond(text, quote, rule.title);
+  if (beyond < MIN_TEXT_BEYOND_QUOTE) {
+    out.push(`the saved text holds only ${beyond} characters beyond ${quote ? 'the quote and the title' : 'the title'} (at least ${MIN_TEXT_BEYOND_QUOTE}): save the full text, not the caption`);
+  }
+  const missing = [...new Set((rule.names ?? []).map(surnameAsPrinted).filter((w) => w !== '' && !holdsWord(text, w)))];
+  if (missing.length > 0) out.push(`the saved text does not hold the surname(s) ${missing.map((w) => `"${w}"`).join(', ')} of the member(s) it is cited for`);
+  return out;
+}
+
 /**
  * One saved file may back several records only when it holds each one's title and each has its own
  * deciding_quote; otherwise one fetched page is passing for several reads. Items are de-duplicated by id
@@ -206,13 +238,8 @@ function strictItemErrors(it: InventoryItem, roster: RosterFile | undefined, rea
       const got = readStore(it.text_store_path);
       if ('error' in got) errors.push(`${it.id}: text_store_path ${it.text_store_path}: ${got.error}`);
       else if (got.text.trim() === '') errors.push(`${it.id}: text_store_path ${it.text_store_path}: the saved text is empty`);
-      else if (it.deciding_quote?.trim() && !collapseWs(got.text).includes(collapseWs(it.deciding_quote))) {
-        errors.push(`${it.id}: deciding_quote is not in the saved text at ${it.text_store_path}`);
-      } else if (it.deciding_quote?.trim()) {
-        const beyond = textBeyond(got.text, it.deciding_quote, it.title);
-        if (beyond < MIN_TEXT_BEYOND_QUOTE) {
-          errors.push(`${it.id}: the saved text at ${it.text_store_path} holds only ${beyond} characters beyond the deciding quote and the title (at least ${MIN_TEXT_BEYOND_QUOTE}): save the full text, not the caption`);
-        }
+      else if (it.deciding_quote?.trim()) {
+        for (const p of realTextProblems(got.text, { quote: it.deciding_quote, quoteName: 'deciding_quote', title: it.title })) errors.push(`${it.id}: text_store_path ${it.text_store_path}: ${p}`);
       }
     }
     if (it.deciding_quote?.trim() && quoteIsTitle(it.deciding_quote, it.title)) {

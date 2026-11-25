@@ -13,7 +13,7 @@ describe('checkArgs: every local CLI checks its argv against one list', () => {
     expect(checkArgs('local:plant', ['--file', '--roster', '/r', '--known', '/k', '--topics', '/t', '--store', '/s']).errors).toEqual(['--file needs a value']);
   });
   it('a one-off flag given twice is an error; a repeatable one is not', () => {
-    expect(checkArgs('local:known', ['--known', '/a', '--known', '/b', '--roster', '/r', '/f']).errors).toEqual(['--known given 2 times']);
+    expect(checkArgs('local:known', ['--store', '/s', '--known', '/a', '--known', '/b', '--roster', '/r', '/f']).errors).toEqual(['--known given 2 times']);
     expect(checkArgs('local:agreement', ['--first', '/a', '--first', '/b', '--draw', '/d', '--pass1', '/1', '--pass2', '/2', '--hidden', '/h', '--out', '/o']).errors).toEqual([]);
   });
   it('picks the subcommand from the first word or the mode flag', () => {

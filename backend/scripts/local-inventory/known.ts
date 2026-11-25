@@ -1,13 +1,18 @@
 /**
  * known.ts — G3: compare a few votes held from a separate source against the inventory, name for name.
  *
- *   npx tsx scripts/local-inventory/known.ts --known <abs known.json> --roster <abs roster.json> <abs inventory file>...
+ *   npx tsx scripts/local-inventory/known.ts --known <abs known.json> --roster <abs roster.json> --store <abs store dir> <abs inventory file>...
  *
  * Each known vote must be found by item id, list the same PEOPLE and give each the same vote. Both sides'
  * printed names are turned into roster persons by resolveMember on the item's date, so "Pat Smith" in the
  * minutes and "Smith" in the feed are one person, and "A. Smith" and "B. Smith" are two. The gate passes only
  * with at least 2 distinct known item ids, at least 1 of them split (its own member list holds a No), and no
  * errors. It prints the count it examined, not only its verdict.
+ *
+ * Each known vote names the saved text it was copied from (`store_path`, under the city's store root) and the
+ * verbatim line(s) showing the result or roll call (`quote`). With a store (`--store`, and always inside
+ * `local:trust`), that text must meet the real-text rule (schema.ts realTextProblems): it holds the quote, it is more
+ * than a caption, and it holds the surname of every member the known vote lists.
  * Pure compare function: no db.js import, no network.
  */
 import { readFileSync, realpathSync } from 'node:fs';
@@ -15,7 +20,8 @@ import { fileURLToPath } from 'node:url';
 import { z } from 'zod';
 import { checkArgs } from './cliFlags.js';
 import { personKey, resolveMember, RosterFileSchema, type RosterFile } from './roster.js';
-import type { InventoryFile, InventoryItem } from './schema.js';
+import { realTextProblems, type InventoryFile, type InventoryItem, type StoreReader } from './schema.js';
+import { storeReader } from './store.js';
 
 const VoteSchema = z.enum(['yes', 'no', 'abstain', 'absent', 'recused']);
 
@@ -25,6 +31,10 @@ export const KnownVotesSchema = z.object({
       item_id: z.string().min(1),
       source: z.string().min(1),
       source_url: z.string().min(1),
+      /** The saved text the vote was copied from, relative to the store root. */
+      store_path: z.string().min(1),
+      /** The verbatim line(s) of that text showing the result or roll call. */
+      quote: z.string().min(1),
       members: z.array(z.object({ name: z.string().min(1), vote: VoteSchema })),
     }),
   ),
@@ -62,6 +72,7 @@ export function compareKnownVotes(
   files: InventoryFile[],
   known: KnownVotes,
   roster: RosterFile,
+  readStore?: StoreReader,
 ): { ok: boolean; examined: number; split: number; errors: string[] } {
   const errors: string[] = [];
   const items = new Map<string, InventoryItem>();
@@ -77,6 +88,11 @@ export function compareKnownVotes(
     if (!it) {
       errors.push(`${k.item_id}: item not found in the inventory file(s)`);
       continue;
+    }
+    if (readStore) {
+      const got = readStore(k.store_path);
+      if ('error' in got) errors.push(`${k.item_id}: known vote store_path ${k.store_path}: ${got.error}`);
+      else for (const p of realTextProblems(got.text, { quote: k.quote, title: it.title, names: k.members.map((m) => m.name) })) errors.push(`${k.item_id}: known vote store_path ${k.store_path}: ${p}`);
     }
     const want = byPerson(roster, it.date, k.members, 'the known vote', errors, k.item_id);
     const have = byPerson(roster, it.date, it.members, 'the inventory', errors, k.item_id);
@@ -100,7 +116,7 @@ export function compareKnownVotes(
 function main(argv: string[]): number {
   const checked = checkArgs('local:known', argv);
   if (checked.errors.length > 0) {
-    console.error(`${checked.errors.join('; ')}\nusage: known.ts --known <abs known.json> --roster <abs roster.json> <abs inventory file>...`);
+    console.error(`${checked.errors.join('; ')}\nusage: known.ts --known <abs known.json> --roster <abs roster.json> --store <abs store dir> <abs inventory file>...`);
     return 2;
   }
   const take = (flag: string): string | undefined => {
@@ -110,8 +126,9 @@ function main(argv: string[]): number {
   };
   const knownPath = take('--known');
   const rosterPath = take('--roster');
-  if (!knownPath || !rosterPath || argv.length === 0) {
-    console.error('usage: known.ts --known <abs known.json> --roster <abs roster.json> <abs inventory file>...');
+  const storePath = take('--store');
+  if (!knownPath || !rosterPath || !storePath || argv.length === 0) {
+    console.error('usage: known.ts --known <abs known.json> --roster <abs roster.json> --store <abs store dir> <abs inventory file>...');
     return 2;
   }
   let known: KnownVotes;
@@ -130,7 +147,7 @@ function main(argv: string[]): number {
     console.error(`cannot read input: ${(e as Error).message}`);
     return 2;
   }
-  const r = compareKnownVotes(files, known, roster);
+  const r = compareKnownVotes(files, known, roster, storeReader(storePath));
   console.log(`G3 ${r.ok ? 'PASS' : 'FAIL'} — examined ${r.examined}, split ${r.split}`);
   for (const e of r.errors) console.log(`      ${e}`);
   return r.ok ? 0 : 1;

@@ -119,12 +119,12 @@ export function runFaults(
 ): { results: FaultResult[]; clean: boolean } {
   const check = (f: InventoryFile): (CheckClass | 'other')[] => {
     const classes: (CheckClass | 'other')[] = validateInventory(f, topicKeys, { roster: ctx.roster, strict: true, readStore: ctx.readStore }).errors.map(classifyError);
-    for (const _ of compareKnownVotes([f, ...(ctx.companions ?? [])], ctx.known, ctx.roster).errors) classes.push('known');
+    for (const _ of compareKnownVotes([f, ...(ctx.companions ?? [])], ctx.known, ctx.roster, ctx.readStore).errors) classes.push('known');
     return classes.filter((c) => c !== opts.skip);
   };
   const cleanClasses = [
     ...validateInventory(file, topicKeys, { roster: ctx.roster, strict: true, readStore: ctx.readStore }).errors,
-    ...compareKnownVotes([file, ...(ctx.companions ?? [])], ctx.known, ctx.roster).errors,
+    ...compareKnownVotes([file, ...(ctx.companions ?? [])], ctx.known, ctx.roster, ctx.readStore).errors,
   ];
   const results = FAULTS.map((fault): FaultResult => {
     const { file: planted, marker } = plant(file, fault, ctx);

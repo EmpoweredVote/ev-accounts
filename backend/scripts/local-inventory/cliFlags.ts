@@ -27,7 +27,7 @@ export interface FlagSpec {
  */
 export const CLI_FLAGS: Record<string, Record<string, FlagSpec>> = {
   'local:validate': { '': { required: ['--topics'], optional: ['--roster', '--store'], boolean: ['--strict'], positional: 'files' } },
-  'local:known': { '': { required: ['--known', '--roster'], optional: [], positional: 'files' } },
+  'local:known': { '': { required: ['--known', '--roster', '--store'], optional: [], positional: 'files' } },
   'local:plant': { '': { required: ['--file', '--roster', '--known', '--topics', '--store'], optional: ['--with'] } },
   'local:sample': {
     prereg: { required: ['--city', '--seed', '--codebook', '--out'], optional: [] },

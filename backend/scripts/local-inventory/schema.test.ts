@@ -295,6 +295,17 @@ describe('strict validation (G1)', () => {
       const it = f.file.items[0];
       f.store[it.text_store_path!] = `${it.title}\n${it.deciding_quote}\n`;
     }, /holds only \d+ characters beyond/));
+  // Fix wave 3, minor 2: the boundary of MIN_TEXT_BEYOND_QUOTE (200).
+  it('rule 9: one character under the minimum fails, exactly at it passes', () => {
+    const at = (n: number) => {
+      const f = strictFixture();
+      const it = f.file.items[0];
+      f.store[it.text_store_path!] = `${it.title}\n${it.deciding_quote}\n${'x'.repeat(n)}\n`;
+      return validateInventory(f.file, ['residential-zoning'], { roster: f.roster, strict: true, readStore: memStore(f.store) }).errors;
+    };
+    expect(at(199).join('\n')).toMatch(/holds only 199 characters beyond .*at least 200/);
+    expect(at(200)).toEqual([]);
+  });
   it('rule 9: one file reused by three records with one quote is refused, naming the ids', () => {
     const f = strictFixture();
     const a = f.file.items[0];

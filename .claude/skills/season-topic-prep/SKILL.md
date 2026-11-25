@@ -90,7 +90,7 @@ The design and its reasons: `docs/superpowers/specs/2026-10-20-season-topic-prep
 | Read-only query (one SQL file, inside `BEGIN READ ONLY … ROLLBACK`) | `npm run db:ro --prefix backend -- --file <abs .sql> [--json]` |
 | Identity check (roll-call names to roster people) | `npm run census:identity --prefix backend -- --rollcalls <abs json> --sessions <abs json> --roster <abs tsv> --out <abs json>` |
 | Local inventory: shape check (G1 with `--strict`) | `npm run local:validate --prefix backend -- --topics <abs json> [--strict --roster <abs roster.json> --store <abs city>/store-staging] <abs file>...` |
-| Local inventory: known votes (G3) | `npm run local:known --prefix backend -- --known <abs known-votes.json> --roster <abs roster.json> <abs file>...` |
+| Local inventory: known votes (G3) | `npm run local:known --prefix backend -- --known <abs known-votes.json> --roster <abs roster.json> --store <abs city>/store-staging <abs file>...` |
 | Local inventory: planted faults (G4) | `npm run local:plant --prefix backend -- --file <abs> --roster <abs> --known <abs> --topics <abs> --store <abs city>/store-staging [--with <abs deep.json>]` |
 | Local inventory: preregistration (before any draw) | `npm run local:sample --prefix backend -- prereg --city place:<geoid> --seed <fresh random string> --codebook <abs docs/codebook/local-inventory-tagging.md> --out <abs city dir>` |
 | Local inventory: seeded draws (G5b, G7, pass 1 of G8) | `npm run local:sample --prefix backend -- draw --prereg <abs> --prereg-sha <abs> --full <abs> [--deep <abs>] --out <abs dir>` |

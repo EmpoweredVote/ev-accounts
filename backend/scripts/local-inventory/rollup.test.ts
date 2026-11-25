@@ -231,7 +231,7 @@ describe('rollup', () => {
     const f = patternFile(['yes', 'yes', 'yes', 'yes', 'yes']);
     f.items[0].members = [{ name: 'Ann Alpha', vote: 'yes', derived: true }, { name: 'Bob Beta', vote: 'yes' }];
     const row = (members: { name: string; vote: 'yes' | 'no' }[]): Confirmations => ({
-      confirmations: [{ item_id: f.items[0].id, minutes_url: 'u', store_path: 's', date: '2026-06-10', members }],
+      confirmations: [{ item_id: f.items[0].id, minutes_url: 'u', store_path: 's', quote: 'q', date: '2026-06-10', members }],
     });
     const good = row([{ name: 'ann alpha', vote: 'yes' }, { name: 'Bob Beta', vote: 'yes' }]);
     expect(patterns([f], good, ROSTERS).find((x) => x.member === 'Ann Alpha')).toMatchObject({ unconfirmed: 0, provisional: false });

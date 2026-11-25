@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { compareKnownVotes, type KnownVotes } from './known.js';
-import { fixture, strictFixture } from './fixture.js';
+import { BODY_TEXT, fixture, memStore, strictFixture } from './fixture.js';
 import type { RosterFile } from './roster.js';
 import type { InventoryFile } from './schema.js';
 
@@ -28,7 +28,7 @@ function twoItemFile(): InventoryFile {
   return f;
 }
 
-const src = { source: 'held copy', source_url: 'https://example.org/held' };
+const src = { source: 'held copy', source_url: 'https://example.org/held', store_path: 'minutes/held.txt', quote: 'Roll call: Alpha and Beta voted.' };
 const splitKnown = {
   item_id: SPLIT_ID,
   ...src,
@@ -162,3 +162,23 @@ describe('compareKnownVotes (G3)', () => {
     expect(r.errors.join(' ')).toMatch(/Nobody Atall/);
   });
 });
+
+describe('compareKnownVotes: the known vote\'s saved text (fix wave 3)', () => {
+  const good = `MINUTES\nRoll call: Alpha and Beta voted.\n${BODY_TEXT}`;
+  it('passes when the saved text holds the quote, real text and every surname', () => {
+    const r = compareKnownVotes([twoItemFile()], { votes: [splitKnown, unanimousKnown] }, ROSTER, memStore({ 'minutes/held.txt': good }));
+    expect(r.errors).toEqual([]);
+  });
+  it('fails a one-word file, a caption with the quote under it, and a missing file', () => {
+    const run = (text: string | null) => compareKnownVotes([twoItemFile()], { votes: [splitKnown, unanimousKnown] }, ROSTER, memStore(text === null ? {} : { 'minutes/held.txt': text })).errors.join('\n');
+    expect(run('minutes')).toMatch(/known vote store_path minutes\/held\.txt: quote is not in the saved text/);
+    expect(run(`Roll call: Alpha and Beta voted.\nminutes`)).toMatch(/characters beyond/);
+    expect(run(null)).toMatch(/missing/);
+  });
+  it('a text that holds the quote but not a listed member\'s surname fails, naming it', () => {
+    const k = { ...splitKnown, quote: 'Roll call: Alpha voted.' };
+    const r = compareKnownVotes([twoItemFile()], { votes: [k, { ...unanimousKnown, quote: 'Roll call: Alpha voted.' }] }, ROSTER, memStore({ 'minutes/held.txt': `Roll call: Alpha voted.\n${BODY_TEXT}` }));
+    expect(r.errors.join('\n')).toMatch(/surname.*"Beta"/);
+  });
+});
+

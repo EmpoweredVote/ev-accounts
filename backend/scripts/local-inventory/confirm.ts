@@ -18,6 +18,11 @@ export const ConfirmationsSchema = z.object({
       minutes_url: z.string().min(1),
       store_path: z.string().min(1),
       date: DateSchema,
+      /**
+       * The verbatim line(s) of the saved minutes showing the result or roll call. The minutes must hold it, be more
+       * than a caption, and hold every confirmed member's surname (checked by `local:trust --check`).
+       */
+      quote: z.string().min(1),
       /** The names and votes as the official minutes print them. */
       members: z.array(
         z.object({

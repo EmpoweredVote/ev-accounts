@@ -136,7 +136,7 @@ describe('buildCensus gates and records', () => {
   it('a confirmation that differs withdraws the whole city: refused, naming the item and the mismatch, no rows', () => {
     const it = rec('m', { members: [{ name: 'Ann Alpha', vote: 'yes', derived: true }, { name: 'Bob Beta', vote: 'no' }], tally: '1-1' });
     const conf: Confirmations = {
-      confirmations: [{ item_id: 'm', minutes_url: 'u', store_path: 's', date: '2026-06-10', members: [{ name: 'Ann Alpha', vote: 'no' }, { name: 'Bob Beta', vote: 'no' }] }],
+      confirmations: [{ item_id: 'm', minutes_url: 'u', store_path: 's', quote: 'q', date: '2026-06-10', members: [{ name: 'Ann Alpha', vote: 'no' }, { name: 'Bob Beta', vote: 'no' }] }],
     };
     const r = buildCensus({ topic: T, cities: [entry(city([it, rec('other')]), { conf })], duties: {} });
     expect(r.refused).toHaveLength(1);
@@ -163,7 +163,7 @@ describe('buildCensus gates and records', () => {
   it('the same item, once the minutes confirm it, is a record', () => {
     const it = rec('d', { members: [{ name: 'Ann Alpha', vote: 'yes', derived: true }, { name: 'Bob Beta', vote: 'no' }], tally: '1-1' });
     const conf: Confirmations = {
-      confirmations: [{ item_id: 'd', minutes_url: 'u', store_path: 's', date: '2026-06-10', members: [{ name: 'Ann Alpha', vote: 'yes' }, { name: 'Bob Beta', vote: 'no' }] }],
+      confirmations: [{ item_id: 'd', minutes_url: 'u', store_path: 's', quote: 'q', date: '2026-06-10', members: [{ name: 'Ann Alpha', vote: 'yes' }, { name: 'Bob Beta', vote: 'no' }] }],
     };
     const r = buildCensus({ topic: T, cities: [entry(city([it]), { conf })], duties: {} });
     expect(r.gates[0].gate).toBe('');
@@ -231,7 +231,7 @@ describe('buildCensus patterns', () => {
     // The item is unconfirmed as a whole, so every member's vote on it is provisional.
     expect(prov.patterns).toEqual([]);
     // Control: the same five items with a confirmation for the worked-out one are a pattern again.
-    const conf: Confirmations = { confirmations: [{ item_id: 'pr0', minutes_url: 'u', store_path: 's', date: '2026-06-10', members: [{ name: 'Ann Alpha', vote: 'yes' }, { name: 'Bob Beta', vote: 'no' }] }] };
+    const conf: Confirmations = { confirmations: [{ item_id: 'pr0', minutes_url: 'u', store_path: 's', quote: 'q', date: '2026-06-10', members: [{ name: 'Ann Alpha', vote: 'yes' }, { name: 'Bob Beta', vote: 'no' }] }] };
     expect(buildCensus({ topic: T, cities: [entry(city(projects(5, worked)), { conf })], duties: {} }).patterns).toHaveLength(2);
   });
   it('drops a gated (higher-law duty) item from a pattern, taking it under the minimum', () => {

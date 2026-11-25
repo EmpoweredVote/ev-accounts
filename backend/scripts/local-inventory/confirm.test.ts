@@ -17,7 +17,7 @@ const derivedItem = (): InventoryItem => {
   return it;
 };
 const conf = (id: string, members: { name: string; vote: 'yes' | 'no' | 'abstain' | 'absent' | 'recused' }[]): Confirmations => ({
-  confirmations: [{ item_id: id, minutes_url: 'https://example.gov/m', store_path: 'store/m.txt', date: '2026-06-10', members }],
+  confirmations: [{ item_id: id, minutes_url: 'https://example.gov/m', store_path: 'store/m.txt', quote: 'q', date: '2026-06-10', members }],
 });
 
 describe('confirmedVotes', () => {

@@ -11,7 +11,9 @@ const TOPICS = ['residential-zoning'];
 const SPLIT_ID = 'place:1800001:2026-06-10:Ord 26-01';
 const UNANIMOUS_ID = 'place:1800001:2026-06-17:Ord 26-02';
 const OTHER_ID = 'place:1800001:2026-06-24:Ord 26-03';
-const src = { source: 'held copy', source_url: 'https://example.org/held' };
+/** Every known vote rests on one saved minutes text that holds its quote, both surnames and real text. */
+const MINUTES = 'minutes/held.txt';
+const src = { source: 'held copy', source_url: 'https://example.org/held', store_path: MINUTES, quote: 'Roll call: Alpha and Beta voted.' };
 
 /** strictFixture plus two unanimous named records (one known, one not), and a 2-vote known file. */
 function setup() {
@@ -37,6 +39,7 @@ function setup() {
       ],
     };
   };
+  store[MINUTES] = `MINUTES\nRoll call: Alpha and Beta voted.\n${BODY_TEXT}`;
   file.items.push(unanimous(UNANIMOUS_ID, '2026-06-17', 'Ord 26-02'), unanimous(OTHER_ID, '2026-06-24', 'Ord 26-03'));
   const known: KnownVotes = {
     votes: [

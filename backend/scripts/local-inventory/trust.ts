@@ -36,9 +36,9 @@ import { majorOf, parseCodebook, type Codebook } from './codebook.js';
 import { ConfirmationsSchema, confirmedVotes } from './confirm.js';
 import { compareKnownVotes, KnownVotesSchema } from './known.js';
 import { runFaults } from './plant.js';
-import { RosterFileSchema, validateRoster, type RosterFile } from './roster.js';
+import { holdsWord, RosterFileSchema, surnameAsPrinted, validateRoster, type RosterFile } from './roster.js';
 import { drawHidden, drawSecondReader, PreregSchema, pickHandReadMeetings, preregHash, recordedHash } from './sample.js';
-import { compareCopies, InventoryFileSchema, sharedTextErrors, validateInventory, type InventoryFile, type InventoryItem, type StoreReader } from './schema.js';
+import { compareCopies, InventoryFileSchema, realTextProblems, sharedTextErrors, validateInventory, type InventoryFile, type InventoryItem, type RealTextRule, type StoreReader } from './schema.js';
 import { insideStore, STORE_DIR, storeFile, storeReader } from './store.js';
 
 export type GateId = 'G1' | 'G2' | 'G3' | 'G4' | 'G5' | 'G6' | 'G7' | 'G8';
@@ -93,7 +93,8 @@ const HandReadSchema = z.object({
     pick: z.enum(['seeded', 'most_no']),
     minutes_url: z.string(),
     store_path: z.string(),
-    minuted_items: z.array(z.object({ label: z.string(), item_id: z.string().nullable(), vote_matches: z.boolean() })),
+    /** `quote`: the verbatim line(s) of these minutes showing the item's result or roll call. */
+    minuted_items: z.array(z.object({ label: z.string(), item_id: z.string().nullable(), vote_matches: z.boolean(), quote: z.string().min(1) })),
   })),
 });
 const CalendarSchema = z.object({
@@ -149,16 +150,18 @@ function gate(id: GateId, mark: string, date: string, fn: () => { examined: numb
 
 /**
  * The one check for a saved text that is not a record's (a hidden item's text, the hand-read minutes, the
- * calendar page, a confirmation's minutes): the path is set, its real file sits under the store root, and it is
- * not empty. Returns the problem, or null.
+ * calendar page, a confirmation's minutes, a roster source): the path is set, its real file sits under the store
+ * root, and it is not empty. With a rule, the text must also meet the real-text rule (schema.ts
+ * realTextProblems: the quote, more than a caption, the surnames). Returns the problems, empty when none.
  */
-function storeProblem(readStore: StoreReader, rel: string): string | null {
-  if (!rel.trim()) return 'store_path is empty';
+function storeProblems(readStore: StoreReader, rel: string, rule?: RealTextRule): string[] {
+  if (!rel.trim()) return ['store_path is empty'];
   const t = readStore(rel);
-  if ('error' in t) return t.error;
-  if (t.text.trim() === '') return 'the saved text is empty';
-  return null;
+  if ('error' in t) return [t.error];
+  if (t.text.trim() === '') return ['the saved text is empty'];
+  return rule ? realTextProblems(t.text, rule) : [];
 }
+const storeProblem = (readStore: StoreReader, rel: string): string | null => storeProblems(readStore, rel)[0] ?? null;
 
 /** The roster as the checks use it: shape only, so a roster row missing a source fails G2 alone, not G1. */
 function looseRoster(s: Slot<unknown>): RosterFile {
@@ -237,14 +240,27 @@ export function gather(cityDir: string, topicKeys: string[], date: string, codeb
       const raw = get(rosterRaw);
       const errors = [...validateRoster(raw).errors];
       const members = looseRoster(rosterRaw).members;
+      // Each source is opened: inside the store by its real path, not empty, and holding the surname of every
+      // member it is cited for (it is hashed in the trust file, so a later edit or deletion reads STALE).
+      const sources = new Map<string, number[]>();
       members.forEach((m, i) => {
         if (!m?.source_url?.trim()) errors.push(`roster member ${i} (${m?.name}): source_url is empty`);
         if (!m?.store_path?.trim()) errors.push(`roster member ${i} (${m?.name}): store_path is empty`);
+        else sources.set(m.store_path, [...(sources.get(m.store_path) ?? []), i]);
       });
-      return { examined: members.length, errors, ok: `${members.length} roster rows, each dated and sourced` };
+      for (const [rel, idx] of sources) {
+        const got = readStore(rel);
+        if ('error' in got) { errors.push(`roster store_path ${rel}: ${got.error}`); continue; }
+        if (got.text.trim() === '') { errors.push(`roster store_path ${rel}: the saved text is empty`); continue; }
+        for (const i of idx) {
+          const w = surnameAsPrinted(members[i].name);
+          if (!holdsWord(got.text, w)) errors.push(`roster member ${i} (${members[i].name}): its source ${rel} does not hold the surname "${w}"`);
+        }
+      }
+      return { examined: members.length, counts: { 'roster rows': String(members.length), 'sources opened': String(sources.size) }, errors, ok: `${members.length} roster rows, each dated and sourced; ${sources.size} source text(s) opened, each holding its members' surnames` };
     }),
     gate('G3', '2 of 2, 1 split', date, () => {
-      const r = compareKnownVotes(files(), get(known), looseRoster(rosterRaw));
+      const r = compareKnownVotes(files(), get(known), looseRoster(rosterRaw), readStore);
       return { examined: r.examined, errors: r.errors, ok: `${r.examined} known votes match name for name (${r.split} split)` };
     }),
     gate('G4', '3 of 3 caught, each by the check named, in each file', date, () => {
@@ -300,6 +316,14 @@ export function gather(cityDir: string, topicKeys: string[], date: string, codeb
       for (const mt of meetings) {
         const minutesStore = storeProblem(readStore, mt.store_path);
         if (minutesStore) errors.push(`(b) hand-read.json ${mt.date} store_path ${mt.store_path}: ${minutesStore}`);
+        // Each minuted item's quote is in the minutes, the minutes are more than a caption, and they hold the
+        // surname of every member the matched item lists.
+        else for (const mi of mt.minuted_items) {
+          const it = mi.item_id ? byId.get(mi.item_id) : undefined;
+          for (const p of storeProblems(readStore, mt.store_path, { quote: mi.quote, title: it?.title ?? mi.label, names: (it?.members ?? []).map((m) => m.name) })) {
+            errors.push(`(b) hand-read.json ${mt.date} "${mi.label}" store_path ${mt.store_path}: ${p}`);
+          }
+        }
         if (mt.minuted_items.length === 0) errors.push(`(b) hand-read.json ${mt.date} (${mt.pick}): no minuted items, so nothing was read`);
         // Every item with its own vote (not consent) that the file holds for the meeting must be minuted.
         const listed = new Set(mt.minuted_items.map((mi) => mi.item_id));
@@ -345,13 +369,12 @@ export function gather(cityDir: string, topicKeys: string[], date: string, codeb
       if ([...want].sort().join('\n') !== [...have].sort().join('\n')) errors.push(`hidden.json ids differ from the drawn hidden sample (${have.length} listed, ${want.length} drawn)`);
       const dm = drawMismatch('hidden');
       if (dm) errors.push(dm);
+      const fullById = new Map(get(full).items.map((it) => [it.id, it]));
       for (const r of get(hidden).results) {
         if (r.on_topic !== (r.topic_key !== 'none')) errors.push(`hidden.json ${r.item_id}: on_topic ${r.on_topic} disagrees with topic_key "${r.topic_key}"`);
         if (!r.store_path.trim()) errors.push(`hidden.json ${r.item_id}: store_path is empty`);
-        else {
-          const bad = storeProblem(readStore, r.store_path);
-          if (bad) errors.push(`hidden.json ${r.item_id}: store_path ${r.store_path}: ${bad}`);
-        }
+        // The full text, not the title: the real-text rule with the item's title taken out.
+        else for (const p of storeProblems(readStore, r.store_path, { title: fullById.get(r.item_id)?.title ?? '' })) errors.push(`hidden.json ${r.item_id}: store_path ${r.store_path}: ${p}`);
       }
       const on = get(hidden).results.filter((r) => r.on_topic).length;
       if (on > 1) errors.push(`${on} of ${have.length} hidden items are on a topic (at most 1 allowed)`);
@@ -394,7 +417,8 @@ export function gather(cityDir: string, topicKeys: string[], date: string, codeb
 
 /**
  * The saved texts a verdict rests on, as city-relative paths: every record's `text_store_path` (full and deep),
- * every hidden.json `store_path`, each hand-read meeting's minutes and the calendar page, under the store root. Paths that escape the root are left out here; G1
+ * every hidden.json `store_path`, each hand-read meeting's minutes, the calendar page, each roster source and each
+ * known vote's saved text, under the store root. Paths that escape the root are left out here; G1
  * and G7 have already failed them.
  */
 export function storeTextFiles(cityDir: string): string[] {
@@ -416,6 +440,11 @@ export function storeTextFiles(cityDir: string): string[] {
   for (const m of Array.isArray(hr?.meetings) ? hr!.meetings : []) if (typeof m?.store_path === 'string') out.add(m.store_path);
   const cal = json('calendar.json') as { store_path?: string } | null;
   if (typeof cal?.store_path === 'string') out.add(cal.store_path);
+  for (const [rel, list] of [['roster.json', 'members'], ['known-votes.json', 'votes']] as const) {
+    const f = json(rel) as Record<string, { store_path?: string }[] | undefined> | null;
+    const rows = f?.[list];
+    for (const r of Array.isArray(rows) ? rows : []) if (typeof r?.store_path === 'string') out.add(r.store_path);
+  }
   return [...out].filter((rel) => insideStore(rel)).map(storeFile).filter((rel) => existsSync(join(cityDir, rel))).sort();
 }
 
@@ -530,9 +559,8 @@ function confirmationProblems(read: (rel: string) => Buffer | null, readStore: S
     }
     const out: string[] = [];
     for (const c of conf.confirmations) {
-      const bad = storeProblem(readStore, c.store_path);
-      if (bad) out.push(`confirmations.json ${c.item_id}: store_path ${c.store_path}: ${bad}`);
       const it = items.get(c.item_id);
+      for (const p of storeProblems(readStore, c.store_path, { quote: c.quote, title: it?.title ?? '', names: c.members.map((m) => m.name) })) out.push(`confirmations.json ${c.item_id}: store_path ${c.store_path}: ${p}`);
       if (!it) out.push(`confirmation mismatch: ${c.item_id} is in confirmations.json but not in the inventory`);
       else for (const m of confirmedVotes(it, conf, roster).mismatch) out.push(`confirmation mismatch: ${m}`);
     }
