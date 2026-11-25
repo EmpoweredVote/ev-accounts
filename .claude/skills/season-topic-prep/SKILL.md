@@ -1,6 +1,6 @@
 ---
 name: season-topic-prep
-description: "Prepare one compass topic for the next season, from audit to an applied Season revision: measure the seat rate, classify every blank, pick the Source or Wording path, run Stages 0–4 (census with gate pre-screen, frozen test set, blind drafts, seatability test with the adversarial check, revision package), save every source to the shared store, and post each stage's status to the topic's Monday Story; then Stage 5, code everyone the topic applies to with an early check on the rungs. Triggers on: 'prep a topic', 'season prep', 'topic prep', 'topic audit', 'seat rate', 'Stage 0a', 'Stage 0', 'Stage 1', 'Stage 2', 'Stage 3', 'Stage 4', 'Stage 0–4', 'Stage 5', 'code everyone'."
+description: "Prepare one compass topic for the next season, from audit to an applied Season revision: measure the seat rate, classify every blank, pick the Source or Wording path, run Stages 0–4 (census with gate pre-screen, frozen test set, blind drafts, seatability test with the adversarial check, revision package), save every source to the shared store, and post each stage's status to the topic's Monday Story; then Stage 5, code everyone the topic applies to with an early check on the rungs. For local topics, Stage L first checks each city council's inventory through eight gates. Triggers on: 'prep a topic', 'season prep', 'topic prep', 'topic audit', 'seat rate', 'Stage 0a', 'Stage 0', 'Stage 1', 'Stage 2', 'Stage 3', 'Stage 4', 'Stage 0–4', 'Stage 5', 'code everyone', 'Stage L', 'local inventory'."
 argument-hint: "<topic_key> [stage]"
 ---
 
@@ -89,6 +89,14 @@ The design and its reasons: `docs/superpowers/specs/2026-10-20-season-topic-prep
 | Topic list hash for a single-subject verdict | `npm run source-store --prefix backend -- topic-list-hash --season open\|draft\|<uuid>` |
 | Read-only query (one SQL file, inside `BEGIN READ ONLY … ROLLBACK`) | `npm run db:ro --prefix backend -- --file <abs .sql> [--json]` |
 | Identity check (roll-call names to roster people) | `npm run census:identity --prefix backend -- --rollcalls <abs json> --sessions <abs json> --roster <abs tsv> --out <abs json>` |
+| Local inventory: shape check (G1 with `--strict`) | `npm run local:validate --prefix backend -- --topics <abs json> [--strict --roster <abs roster.json>] <abs file>...` |
+| Local inventory: known votes (G3) | `npm run local:known --prefix backend -- --known <abs known-votes.json> <abs file>...` |
+| Local inventory: planted faults (G4) | `npm run local:plant --prefix backend -- --file <abs> --roster <abs> --known <abs> --topics <abs>` |
+| Local inventory: seeded draws (G5b, G7, G8) | `npm run local:sample --prefix backend -- draw --prereg <abs> --prereg-sha <abs> --full <abs> [--deep <abs>] --out <abs dir>` |
+| Local inventory: second-reader figures (G8) | `npm run local:agreement --prefix backend -- --first <abs> [--first <abs>] --draw <abs> --pass1 <abs> --pass2 <abs> [--resolved <abs>] --out <abs md>` |
+| Local inventory: trust file, write / check | `npm run local:trust --prefix backend -- write --city <abs dir> --topics <abs> --codebook-version <v>` / `… -- --check --city <abs dir>` |
+| Local inventory: city × topic table | `npm run local:rollup --prefix backend -- --topics <abs json> --out <abs md> [--confirmations <abs>]... <abs file>...` |
+| Local census (trusted cities only) | `npm run local:census --prefix backend -- --topic <key> --city <abs dir>... --duties <abs json> --out <abs dir>` |
 
 `--research <dir>` joins `<dir>/rows.tsv` onto the database rows. `--research-only <dir>` uses `rows.tsv` alone
 (for a frozen test set). Every file path passed to `db:ro` and `census:identity` must be absolute too.
@@ -125,6 +133,17 @@ Read the rows **in this order**; the first that applies decides.
 the total but are never the majority a path is chosen for (no collection and no rung change on this question seats
 them). "Lint fails" always means a real hit after reading, never a raw hit. When no row decides, or the result is
 otherwise unclear, 🛑 **ask the runner to rule the path** (one question, with your recommendation).
+
+## Local topics (city councils and mayors)
+
+- Each city first passes Stage L, the local inventory, once: follow [LOCAL.md](LOCAL.md). The local rulings
+  LR1–LR9 are in [RULINGS.md](RULINGS.md) "Local rulings".
+- 🔴 Stage 0 refuses a city without a passing, non-stale trust file:
+  `npm run local:trust --prefix backend -- --check --city <abs dir>` must exit 0.
+- The census for a local topic comes from `npm run local:census`, over the trusted cities only (LOCAL.md "How
+  Stage L feeds Stages 0–5").
+- 🔴 The tagging codebook (`docs/codebook/local-inventory-tagging.md`) and the `local-inventory/` research folder
+  go on every drafter's forbidden list.
 
 ## Stage 0a — audit and diagnose
 

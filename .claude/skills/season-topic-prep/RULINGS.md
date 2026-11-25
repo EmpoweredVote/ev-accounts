@@ -46,6 +46,8 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
 - **Date and source:** 2026-10-15, codebook 0.6, V4.1 "Small bodies" (direction agreed by Chris Andrews; wording
   not yet ruled).
 - **Scope:** every topic. 0.6 rows go to review until a small gold round on board votes covers them.
+- **City councils (LR1, 2026-11-24):** the same test now applies to every city council, whatever its size; the tally
+  does not gate it and a unanimous vote counts. See "Local rulings", LR1 (Chris Cantrell's confirmation owed).
 
 ### Single-subject test
 - **Ruling:** a bill is `multi-subject` when any operative part would be evidence for a different compass topic of
@@ -81,6 +83,9 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
   "Rulings, 2026-10-19"); T1 over affirmative records, 2026-10-08
   (`docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md`).
 - **Scope:** every Season 3 topic.
+- **City councils (LR1, 2026-11-24):** a city council of any size is gated as a body of 10 or fewer: consent, en
+  bloc and higher-law duty gate it, and the 10%-No rule does not. See "Local rulings", LR1 (Chris Cantrell's
+  confirmation owed).
 
 ### A blank spoke is correct; pause and keep votes
 - **Ruling:** a blank spoke is a correct result, not a failure to fix. A vote to pause, keep or restore something,
@@ -242,6 +247,10 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
 - **Date and source:** 2026-10-22, Chris Andrews, Stage 5 ruling 1
   (`docs/superpowers/specs/2026-10-22-season-topic-prep-stage5-code-everyone-design.md` §5).
 - **Scope:** every topic with local officials in scope.
+- **Narrowed by LR1 (2026-11-24):** this ruling now applies only where the city holds **no lever** on the topic
+  (`compass_topic_roles.evidence_basis = own-words`). Where the city holds a lever, a `policy` record that passes LR1
+  and LR4 can seat, subject to every existing gate (single-subject, higher-law duty, operative text read, adversarial
+  check). See "Local rulings", LR1.
 
 ### Shown quotes need no human hold
 - **Ruling:** a person's own words shown to voters as "own words, not on the scale" go live without human review,
@@ -472,6 +481,86 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
     ("large").
 - **Date and source:** 2026-11-22, Chris Andrews, in conversation, on the answer keys in
   `.planning/research/s3-prep-gun-policy/stage5/summaries/consistency-test/key/` and `…/trial-nv/key.html`.
+
+## Local rulings
+
+Rulings for city councils and mayors, used by Stage L ([LOCAL.md](LOCAL.md)) and by Stages 0–5 on a local topic.
+LR1–LR6 were each asked and answered singly; LR7–LR9 were proposed in one message and accepted with the design
+("Yes, write it"). The design records all nine:
+`docs/superpowers/specs/2026-11-24-local-inventory-gates-design.md`, "Local rulings".
+
+### LR1 — one vote rule for every city council
+- **Ruling:** one vote rule for every city council, whatever its size. The codebook's "Small bodies" test applies
+  to all of them: a named vote counts if it was the council's own action item (not consent, not en bloc) and the
+  provision is the council's own choice (not a duty a higher law imposes). The tally does not gate it; a unanimous
+  vote counts. It replaces the 10%-No rule for city councils of 11 or more.
+- **Date and source:** 2026-11-24, Chris Andrews, `docs/superpowers/specs/2026-11-24-local-inventory-gates-design.md`
+  ("Local rulings"). Codebook 0.7, V4.1 "Small bodies". Chris Cantrell's confirmation owed (stance programme
+  standard §4.12): the 10% rule is §4.12 of his programme standard (`2026-09-23-stance-program-design.md`). Until he
+  confirms, no local seat that rests on a vote with under 10% No is written.
+- **Scope:** city councils and mayors, on topics where the city holds a lever. School boards and other bodies keep
+  "Small-body rule" and "Gating" above.
+- **Narrows:** "Local records support own words, never seat alone" (Stage 5 rulings) now applies only where the city
+  holds **no lever** on the topic (`compass_topic_roles.evidence_basis = own-words`). Where the city holds a lever, a
+  `policy` record that passes LR1 and LR4 can seat, subject to every existing gate (single-subject, higher-law duty,
+  operative text read, adversarial check).
+
+### LR2 — `item_kind` decides how a vote counts, not whether
+- **Ruling:** `item_kind` decides how a vote counts, not whether. `policy`: one vote is a record. `project`: counts
+  only inside a pattern (LR3). `step`: never counts (as §4.13, a study directive is not a chair). `statement`: see
+  LR5. `item_kind` is set from the full text, never from a title.
+- **Date and source:** 2026-11-24, Chris Andrews, `docs/superpowers/specs/2026-11-24-local-inventory-gates-design.md`.
+- **Scope:** city councils and mayors, on topics where the city holds a lever.
+
+### LR3 — a pattern shows a side only
+- **Ruling:** a pattern is a record type that shows a side only. It is one member's Yes/No votes across `project`
+  items on one topic. It needs **at least 5** votes the member cast (absences do not count toward the 5), and it
+  always prints its count ("14 of 15 Yes"). It never picks a rung alone. It can seat only together with evidence
+  that names the rung: the member's own words or a `policy` record. Every vote in a pattern must itself pass LR1 and
+  LR4 and be a confirmed (not worked-out) vote. The 5 was set before looking at how many members it leaves in.
+- **Date and source:** 2026-11-24, Chris Andrews, `docs/superpowers/specs/2026-11-24-local-inventory-gates-design.md`.
+- **Scope:** city councils and mayors, on topics where the city holds a lever.
+
+### LR4 — consent and en bloc votes never count
+- **Ruling:** a consent-agenda or en bloc vote never counts, even with a recorded roll call. An item pulled off the
+  consent agenda and voted on separately counts. A consent item stays in the inventory as a lead.
+- **Date and source:** 2026-11-24, Chris Andrews, `docs/superpowers/specs/2026-11-24-local-inventory-gates-design.md`.
+- **Scope:** city councils and mayors, on topics where the city holds a lever.
+
+### LR5 — a statement resolution is own words for its sponsors only
+- **Ruling:** a statement resolution is own words for its sponsors and co-sponsors only. For a member who only
+  voted, the Yes or No shows a side and may support other evidence. A sponsor's seat on it is an own-words seat and
+  keeps the `statement-evidence` hold until the topic's blind check passes.
+- **Date and source:** 2026-11-24, Chris Andrews, `docs/superpowers/specs/2026-11-24-local-inventory-gates-design.md`.
+- **Scope:** city councils and mayors, on topics where the city holds a lever.
+
+### LR6 — the annual budget adoption is tagged `none`
+- **Ruling:** the vote to adopt the annual budget is tagged `none`, subject worded "annual budget adoption" in every
+  city. Counted under their own topic when voted separately: a budget amendment with its own vote, a standalone
+  spending ordinance, and the tax-rate or levy ordinance (`taxes`). A member's own words explaining a budget vote
+  stay usable as own words on that topic.
+- **Date and source:** 2026-11-24, Chris Andrews, `docs/superpowers/specs/2026-11-24-local-inventory-gates-design.md`.
+- **Scope:** city councils and mayors, on topics where the city holds a lever.
+
+### LR7 — a No vote shows a side only
+- **Ruling:** a No vote shows a side only. This is the standing rule (`nay-only`), restated for local.
+- **Date and source:** 2026-11-24, Chris Andrews, `docs/superpowers/specs/2026-11-24-local-inventory-gates-design.md`;
+  proposed with LR8 and LR9 in one message and accepted with the design ("Yes, write it").
+- **Scope:** city councils and mayors, on topics where the city holds a lever.
+
+### LR8 — a mayor's record
+- **Ruling:** a mayor's record is a signature, a veto, a proposed ordinance or budget, or an executive order. A
+  signature on an ordinance the council passed unanimously shows a side only.
+- **Date and source:** 2026-11-24, Chris Andrews, `docs/superpowers/specs/2026-11-24-local-inventory-gates-design.md`;
+  proposed with LR7 and LR9 in one message and accepted with the design ("Yes, write it").
+- **Scope:** city councils and mayors, on topics where the city holds a lever.
+
+### LR9 — a plan commission vote is a lead
+- **Ruling:** a council member's vote on the plan commission is a lead, not a record. Their council vote on the same
+  item is the record.
+- **Date and source:** 2026-11-24, Chris Andrews, `docs/superpowers/specs/2026-11-24-local-inventory-gates-design.md`;
+  proposed with LR7 and LR8 in one message and accepted with the design ("Yes, write it").
+- **Scope:** city councils and mayors, on topics where the city holds a lever.
 
 ## Topic-scoped readings
 
