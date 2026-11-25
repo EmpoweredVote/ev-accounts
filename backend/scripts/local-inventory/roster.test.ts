@@ -336,3 +336,43 @@ describe('a generational suffix is part of the exact name', () => {
     expect(name(resolveMember(jrOnly, 'Pat Park', '2026-01-01'))).toBe('Pat Park Jr.');
   });
 });
+
+/** Fix wave 4, minor 1: one of the two carries no suffix. The same rule as Sr. and Jr. */
+describe('an unsuffixed father (or son) seated with a suffixed namesake', () => {
+  const src = { source_url: 'u', store_path: 'p' };
+  const roster = (a: string, b: string): RosterFile => ({
+    city: R.city,
+    members: [
+      { name: a, seat: 'D5', from: '2020-01-01', to: null, ...src },
+      { name: b, seat: 'D6', from: '2024-01-01', to: null, ...src },
+    ],
+  });
+  const name = (x: ReturnType<typeof resolveMember>) => ('member' in x ? x.member.name : x.error);
+  it('"Pat Lee" with "Pat Lee" and "Pat Lee Jr." seated is an error naming both', () => {
+    expect(name(resolveMember(roster('Pat Lee', 'Pat Lee Jr.'), 'Pat Lee', '2026-01-01'))).toMatch(/fits 2 seated members.*Pat Lee, Pat Lee Jr\./);
+  });
+  it('"Pat Lee" with "Pat Lee Sr." and "Pat Lee" seated is an error naming both', () => {
+    expect(name(resolveMember(roster('Pat Lee Sr.', 'Pat Lee'), 'Pat Lee', '2026-01-01'))).toMatch(/fits 2 seated members.*Pat Lee Sr\..*Pat Lee/);
+  });
+  it('a printed suffix still picks its holder', () => {
+    expect(name(resolveMember(roster('Pat Lee', 'Pat Lee Jr.'), 'Pat Lee Jr.', '2026-01-01'))).toBe('Pat Lee Jr.');
+  });
+  it('before the son is seated, "Pat Lee" is the father', () => {
+    expect(name(resolveMember(roster('Pat Lee', 'Pat Lee Jr.'), 'Pat Lee', '2023-06-01'))).toBe('Pat Lee');
+  });
+  it('an own-name alias settles it, on either one', () => {
+    const f = roster('Pat Lee', 'Pat Lee Jr.');
+    f.members[0].aliases = ['Pat Lee'];
+    expect(validateRoster(f)).toEqual({ ok: true, errors: [] });
+    expect(name(resolveMember(f, 'Pat Lee', '2026-01-01'))).toBe('Pat Lee');
+    const s = roster('Pat Lee', 'Pat Lee Jr.');
+    s.members[1].aliases = ['Pat Lee'];
+    expect(validateRoster(s)).toEqual({ ok: true, errors: [] });
+    expect(name(resolveMember(s, 'Pat Lee', '2026-01-01'))).toBe('Pat Lee Jr.');
+  });
+  it('an alias that is not an own name still may not capture the namesake', () => {
+    const r = roster('Pat Lee', 'Pat Lee Jr.');
+    r.members[1].aliases = ['P. Lee'];
+    expect(validateRoster(r).ok).toBe(false);
+  });
+});

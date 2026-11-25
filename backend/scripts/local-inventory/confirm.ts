@@ -39,7 +39,7 @@ export type Confirmations = z.infer<typeof ConfirmationsSchema>;
 /**
  * An item with no derived member and no row is confirmed. One with a derived member is confirmed only when a
  * row exists and its people and votes equal the item's. No row: not confirmed, nothing to report.
- * Any row that exists is compared, derived member or not: minutes that contradict the feed are a fault
+ * A row's `date` must be the item's date. Any row that exists is compared, derived member or not: minutes that contradict the feed are a fault
  * whether or not the vote was worked out. A row that differs: not confirmed, and `mismatch` says how (a
  * G1-class fault for the caller to raise).
  *
@@ -55,6 +55,8 @@ export function confirmedVotes(item: InventoryItem, conf: Confirmations | null, 
   const mismatch: string[] = [];
   if (rows.length > 1) mismatch.push(`${rows.length} confirmation rows for ${item.id}`);
   const row = rows[0];
+  // The minutes confirm the meeting the item was voted at: a row dated another day is the wrong minutes, or a slip.
+  if (row.date !== item.date) mismatch.push(`${item.id}: the confirmation's date ${row.date} is not the item's date ${item.date}`);
   // A repeated person is reported, never collapsed: the later vote would hide the earlier.
   const read = (ms: { name: string; vote: string }[], where: string) => {
     const m = new Map<string, { label: string; vote: string }>();

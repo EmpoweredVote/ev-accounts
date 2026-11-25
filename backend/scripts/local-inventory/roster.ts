@@ -183,13 +183,15 @@ function nameStepHits(printedName: string, members: RosterMember[]): { hits: Ste
 const STEP_ORDER: Step[] = ['full name', 'name', 'surname', 'initial and surname'];
 
 /**
- * Other members (not `holder`) an alias of `holder` would also fit by a name step. A loose fit (the printed name
- * drops a suffix the other member carries) does not count when the alias is the holder's own name: that alias is
- * how a runner settles a bare "Pat Park" with Pat Park Sr. and Pat Park Jr. seated together.
+ * Other members (not `holder`) an alias of `holder` would also fit by a name step. When the alias is the holder's
+ * own name (suffix dropped), two fits do not count: a loose fit (the printed name drops a suffix the other member
+ * carries), and, when the holder carries a suffix, the other member's own unsuffixed full name. That alias is how a
+ * runner settles a bare "Pat Park" with a father and son seated together, whichever of them carries a suffix.
  */
 function aliasCollisions(alias: string, holder: RosterMember, others: RosterMember[]): StepHit[] {
   const own = normName(holder.name) === normName(alias);
-  return nameStepHits(alias, others.filter((o) => personKey(o) !== personKey(holder))).hits.filter((h) => !(h.loose && own));
+  const holderSuffixed = suffixOf(holder.name) !== '';
+  return nameStepHits(alias, others.filter((o) => personKey(o) !== personKey(holder))).hits.filter((h) => !(own && (h.loose || (holderSuffixed && h.step === 'full name'))));
 }
 
 /**
@@ -197,7 +199,8 @@ function aliasCollisions(alias: string, holder: RosterMember, others: RosterMemb
  *   0. an alias equal to the whole printed string (`printedForm`: "B. Smith" never equals "A. Smith"). It wins only
  *      when no OTHER seated member fits the printed name by a name step; otherwise it is an error naming both.
  *   1. the full-token name (every word, generational suffix kept); then the normalised name with the suffix
- *      agreeing ("Pat Park Jr." is only Jr.; a bare "Pat Park" with Sr. and Jr. seated fits both);
+ *      agreeing ("Pat Park Jr." is only Jr.; a bare "Pat Park" with Sr. and Jr. seated fits both, and so does a bare
+ *      "Pat Park" with "Pat Park" and "Pat Park Jr." seated: the full-name hit does not win over the namesake);
  *   2. the printed name is ONLY a surname (one word, hyphens allowed — decided from the raw string), equal to
  *      a member's whole surname;
  *   3. the printed name is an initial and a surname, the initial equal to the member's first initial.
@@ -220,6 +223,13 @@ export function resolveMember(roster: RosterFile, printedName: string, date: str
   const { hits, suffixMiss } = nameStepHits(printedName, seated);
   for (const step of STEP_ORDER) {
     const found = hits.filter((h) => h.step === step).map((h) => h.member);
+    // A bare "Pat Lee" is the unsuffixed member's full name, but it also fits a seated "Pat Lee Jr." (or Sr.) with
+    // the suffix dropped: as ambiguous as with both suffixed, unless an alias settled it above.
+    const namesakes = step === 'full name' && found.length === 1 ? hits.filter((h) => h.step === 'name' && h.loose).map((h) => h.member) : [];
+    if (namesakes.length > 0) {
+      const both = seated.filter((m) => m === found[0] || namesakes.includes(m));
+      return { error: `"${printedName}" on ${date} fits ${both.length} seated members: ${both.map((m) => m.name).join(', ')} (one by full name, the other with a generational suffix dropped): add an own-name alias if the record prints one of them so` };
+    }
     if (found.length === 1) return { member: found[0] };
     if (found.length > 1) return { error: `"${printedName}" on ${date} fits ${found.length} seated members${step === 'full name' || step === 'name' ? '' : ` by ${step}`}: ${found.map((m) => m.name).join(', ')}` };
   }

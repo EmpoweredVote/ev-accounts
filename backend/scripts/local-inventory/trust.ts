@@ -31,6 +31,7 @@ import { fileURLToPath } from 'node:url';
 import { z } from 'zod';
 import { agreement, DrawSchema, HiddenRulingsSchema, ResolvedSchema, SecondTagsSchema } from './agreement.js';
 import { checkBlindness, type PassBlindness } from './blindness.js';
+import { CalendarSchema, calendarPageCheck } from './calendar.js';
 import { checkArgs } from './cliFlags.js';
 import { majorOf, parseCodebook, type Codebook } from './codebook.js';
 import { ConfirmationsSchema, confirmedVotes } from './confirm.js';
@@ -38,7 +39,7 @@ import { compareKnownVotes, KnownVotesSchema } from './known.js';
 import { hasRollCall, NOT_APPLICABLE_DEEP, runFaults } from './plant.js';
 import { holdsWord, RosterFileSchema, surnameAsPrinted, validateRoster, type RosterFile } from './roster.js';
 import { drawHidden, drawSecondReader, PreregSchema, pickHandReadMeetings, preregHash, recordedHash } from './sample.js';
-import { compareCopies, InventoryFileSchema, isRealDate, realTextProblems, sharedTextErrors, validateInventory, type InventoryFile, type InventoryItem, type RealTextRule, type StoreReader } from './schema.js';
+import { collapseWs, compareCopies, InventoryFileSchema, isRealDate, realTextProblems, sharedTextErrors, validateInventory, type InventoryFile, type InventoryItem, type RealTextRule, type StoreReader } from './schema.js';
 import { insideStore, STORE_DIR, storeFile, storeReader } from './store.js';
 
 export type GateId = 'G1' | 'G2' | 'G3' | 'G4' | 'G5' | 'G6' | 'G7' | 'G8';
@@ -100,11 +101,6 @@ const HandReadSchema = z.object({
     minuted_items: z.array(z.object({ label: z.string(), item_id: z.string().nullable(), vote_matches: z.boolean(), quote: z.string().min(1) })),
   })),
 });
-const CalendarSchema = z.object({
-  source_url: z.string(),
-  store_path: z.string(),
-  meetings: z.array(z.object({ date: z.string(), in_file: z.boolean(), gap_reason: z.string().optional() })),
-});
 const HiddenSchema = z.object({
   results: z.array(z.object({ item_id: z.string(), store_path: z.string(), on_topic: z.boolean(), topic_key: z.string() })),
 });
@@ -165,6 +161,36 @@ function storeProblems(readStore: StoreReader, rel: string, rule?: RealTextRule)
   return rule ? realTextProblems(t.text, rule) : [];
 }
 const storeProblem = (readStore: StoreReader, rel: string): string | null => storeProblems(readStore, rel)[0] ?? null;
+
+/**
+ * The shared-file rule (schema.ts sharedTextErrors) applied to hidden.json: one saved file may back a hidden item
+ * and any other item (another hidden item, or a record of another id) only when it holds the title of every item
+ * it backs. A path copied from the row above, or one path for every hidden item, would otherwise let G7 and the
+ * pass-2 reader read the wrong item's text. Files are grouped by their real path when the reader gives it.
+ */
+function hiddenSharedErrors(results: { item_id: string; store_path: string }[], titles: Map<string, InventoryItem>, files: InventoryFile[], readStore: StoreReader): string[] {
+  const fold = (s: string) => collapseWs(s).toLowerCase();
+  const groups = new Map<string, { path: string; text: string; ids: Map<string, string>; hidden: boolean }>();
+  const add = (rel: string, id: string, title: string, hidden: boolean) => {
+    if (!rel.trim()) return;
+    const got = readStore(rel);
+    if ('error' in got) return;
+    const key = got.real ?? rel.replace(/\\/g, '/').replace(/\/+/g, '/').replace(/^\.\//, '');
+    const g = groups.get(key) ?? { path: rel, text: fold(got.text), ids: new Map<string, string>(), hidden: false };
+    if (!g.ids.has(id)) g.ids.set(id, title);
+    g.hidden ||= hidden;
+    groups.set(key, g);
+  };
+  for (const r of results) add(r.store_path, r.item_id, titles.get(r.item_id)?.title ?? '', true);
+  for (const f of files) for (const it of f.items) if (it.status === 'record' && it.text_store_path) add(it.text_store_path, it.id, it.title, false);
+  const errors: string[] = [];
+  for (const g of groups.values()) {
+    if (!g.hidden || g.ids.size < 2) continue;
+    const missing = [...g.ids].filter(([, t]) => !t.trim() || !g.text.includes(fold(t))).map(([id]) => id);
+    if (missing.length > 0) errors.push(`hidden.json: store_path ${g.path} backs ${g.ids.size} items (${[...g.ids.keys()].join(', ')}): one file may back several items only when it holds each one's title — it does not hold the title of ${missing.join(', ')}`);
+  }
+  return errors;
+}
 
 /** The roster as the checks use it: shape only, so a roster row missing a source fails G2 alone, not G1. */
 function looseRoster(s: Slot<unknown>): RosterFile {
@@ -312,7 +338,16 @@ export function gather(cityDir: string, topicKeys: string[], date: string, codeb
         else if (!m.in_file && !m.gap_reason?.trim()) errors.push(`(a) calendar.json ${m.date}: not in the file and no gap_reason`);
       }
       const calStore = storeProblem(readStore, get(calendar).store_path);
+      let pageDates = 0;
       if (calStore) errors.push(`(a) calendar.json store_path ${get(calendar).store_path}: ${calStore}`);
+      else {
+        // The saved page is the one file the collector did not write: every date it prints in the window must be a
+        // calendar.json row or a not_meeting, and every row's printed date must be in it.
+        const page = readStore(get(calendar).store_path);
+        const pc = calendarPageCheck(get(calendar), 'text' in page ? page.text : '', f.window);
+        pageDates = pc.inWindow;
+        errors.push(...pc.errors);
+      }
       const calDates = new Set(cal.map((m) => m.date));
       for (const d of [...dates].sort()) if (!calDates.has(d)) errors.push(`(a) full.json holds items dated ${d}, a meeting not on calendar.json`);
       const want = pickHandReadMeetings(f, get(prereg));
@@ -358,9 +393,9 @@ export function gather(cityDir: string, topicKeys: string[], date: string, codeb
       }
       return {
         examined: cal.length,
-        counts: { 'calendar meetings': String(cal.length), 'minuted items': String(minuted) },
+        counts: { 'calendar meetings': String(cal.length), 'minuted items': String(minuted), 'calendar page dates read': String(pageDates) },
         errors,
-        ok: `(a) ${cal.length} calendar meetings accounted for; (b) ${minuted} minuted items match, picks as pre-registered; (c) own-item confirmation checked in G1`,
+        ok: `(a) ${cal.length} calendar meetings accounted for, ${pageDates} dates read from the saved page; (b) ${minuted} minuted items match, picks as pre-registered; (c) own-item confirmation checked in G1`,
       };
     }),
     gate('G6', 'every on-topic item resolved', date, () => {
@@ -388,6 +423,7 @@ export function gather(cityDir: string, topicKeys: string[], date: string, codeb
         // The full text, not the title: the real-text rule with the item's title taken out.
         else for (const p of storeProblems(readStore, r.store_path, { title: fullById.get(r.item_id)?.title ?? '' })) errors.push(`hidden.json ${r.item_id}: store_path ${r.store_path}: ${p}`);
       }
+      errors.push(...hiddenSharedErrors(get(hidden).results, fullById, [get(full), ...(deep.err === undefined && !deep.absent ? [deep.v as InventoryFile] : [])], readStore));
       const on = get(hidden).results.filter((r) => r.on_topic).length;
       if (on > 1) errors.push(`${on} of ${have.length} hidden items are on a topic (at most 1 allowed)`);
       return { examined: have.length, errors, ok: `${have.length} hidden items read, ${on} on a topic` };

@@ -230,6 +230,8 @@ export function isRecord(it: InventoryItem): boolean {
 }
 
 const PLAIN_TALLY = /^\s*(\d+)\s*-\s*(\d+)\s*$/;
+/** The meeting date inside an id "<scope>:<date>:<item_no>": the first colon-delimited YYYY-MM-DD part. */
+const ID_DATE = /:(\d{4}-\d{2}-\d{2})(?::|$)/;
 
 /** The strict (G1) rules for one item. Every error names the item id. */
 function strictItemErrors(it: InventoryItem, roster: RosterFile | undefined, readStore: StoreReader | undefined): string[] {
@@ -237,6 +239,9 @@ function strictItemErrors(it: InventoryItem, roster: RosterFile | undefined, rea
   const onTopic = it.topic_key !== 'none';
   const record = isRecord(it);
   if (it.status === undefined) errors.push(`${it.id}: status is missing — mark it "lead" or "record"`);
+  // The id "<scope>:<date>:<item_no>" carries the meeting date: a date typed or pasted from another row must not disagree.
+  const idDate = ID_DATE.exec(it.id)?.[1];
+  if (idDate !== undefined && idDate !== it.date) errors.push(`${it.id}: date ${it.date} is not the date in its id (${idDate})`);
   if (record) {
     if (!it.deciding_quote?.trim()) errors.push(`${it.id}: a record needs a deciding_quote`);
     if (!it.text_store_path?.trim()) errors.push(`${it.id}: a record needs a text_store_path`);

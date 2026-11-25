@@ -65,6 +65,8 @@ const edit = <T>(rel: string, fn: (v: T) => void) => {
 
 /** The minutes file of the test city, and the roll-call line it prints for an item (a quote of it). */
 const MINUTES = 'local-inventory/store/testville/minutes.pdf';
+/** The saved calendar page of the test city: three meetings, each printed in another common form. */
+const CALENDAR_PAGE = '<table>\n<tr><td>Wednesday, June 10, 2026</td><td>Regular meeting</td></tr>\n<tr><td>7/8/2026</td><td>Regular meeting</td></tr>\n<tr><td>Aug 12, 2026</td><td>Regular meeting (cancelled)</td></tr>\n</table>\n';
 const rollCall = (it: InventoryItem): string => `Roll call on ${it.item_no}: ${it.members.map((m) => `${m.name.split(' ').pop()} ${m.vote}`).join(', ')}.`;
 
 function named(base: InventoryItem, id: string, date: string, over: Partial<InventoryItem>): InventoryItem {
@@ -129,7 +131,7 @@ function buildCity(): { full: InventoryFile } {
   put('store-staging/local-inventory/store/testville/hidden.txt', `To amend the zoning code\n${BODY_TEXT}`);
   put(`store-staging/${MINUTES}`, `MINUTES of the regular meeting\nPresent: Ann Alpha, Bob Beta.\n${file.items.filter((it) => it.members.length > 0).map(rollCall).join('\n')}\n${BODY_TEXT}`);
   put('store-staging/local-inventory/store/testville/roster.html', 'City Council members\nAnn Alpha, District 1, sworn in 2020\nBob Beta, District 2, sworn in 2020\n');
-  put('store-staging/local-inventory/store/testville/calendar.html', '<table><tr><td>2026-06-10</td></tr></table>\n');
+  put('store-staging/local-inventory/store/testville/calendar.html', CALENDAR_PAGE);
   put('hidden.json', { results: draw.hidden.map((id) => ({ item_id: id, store_path: 'local-inventory/store/testville/hidden.txt', on_topic: false, topic_key: 'none' })) });
 
   const tags = (topic: (it: InventoryItem) => string) =>
@@ -155,9 +157,9 @@ function buildCity(): { full: InventoryFile } {
     source_url: 'https://example.gov/calendar',
     store_path: 'local-inventory/store/testville/calendar.html',
     meetings: [
-      { date: '2026-06-10', in_file: true },
-      { date: '2026-07-08', in_file: true },
-      { date: '2026-08-12', in_file: false, gap_reason: 'meeting cancelled for lack of a quorum' },
+      { date: '2026-06-10', printed: 'Wednesday, June 10, 2026', in_file: true },
+      { date: '2026-07-08', printed: '7/8/2026', in_file: true },
+      { date: '2026-08-12', printed: 'Aug 12, 2026', in_file: false, gap_reason: 'meeting cancelled for lack of a quorum' },
     ],
   });
   return { full: file };
@@ -649,7 +651,7 @@ describe('fix wave: each defect the whole-branch review found is caught', () => 
   });
   it('G5(a): a calendar date outside the window fails', () => {
     buildCity();
-    edit<{ meetings: { date: string; in_file: boolean; gap_reason?: string }[] }>('calendar.json', (c) => { c.meetings.push({ date: '2024-01-10', in_file: false, gap_reason: 'old' }); });
+    edit<{ meetings: { date: string; printed: string; in_file: boolean; gap_reason?: string }[] }>('calendar.json', (c) => { c.meetings.push({ date: '2024-01-10', printed: 'January 10, 2024', in_file: false, gap_reason: 'old' }); });
     expect(run()[4].detail).toMatch(/2024-01-10.*outside the window/);
   });
   it('G5(b): a hand-read meeting must list every own-vote item the file holds that day', () => {
@@ -1016,3 +1018,126 @@ describe('fix wave 3, minor 5: an owner ruling carries a name and a real date', 
   });
 });
 
+describe('fix wave 4, Important 1: a hidden item\'s saved text is that item\'s text', () => {
+  type Hidden = { results: { item_id: string; store_path: string }[] };
+  /** Give each hidden item its own title and its own saved text holding that title (the honest city). */
+  const ownTexts = (): Hidden['results'] => {
+    const ids = read<Hidden>('hidden.json').results.map((r) => r.item_id);
+    edit<InventoryFile>('full.json', (f) => f.items.forEach((it) => { const i = ids.indexOf(it.id); if (i >= 0) it.title = `Hidden matter number ${i + 1}`; }));
+    edit<Hidden>('hidden.json', (h) => h.results.forEach((r, i) => {
+      r.store_path = `local-inventory/store/testville/hidden-${i + 1}.txt`;
+      put(`store-staging/${r.store_path}`, `Hidden matter number ${i + 1}\n${BODY_TEXT}`);
+    }));
+    return read<Hidden>('hidden.json').results;
+  };
+  it('control: each hidden item on its own text passes', () => {
+    buildCity();
+    ownTexts();
+    expect(failed(run())).toEqual([]);
+  });
+  it('a store_path copied from the row above fails G7, naming both ids', () => {
+    buildCity();
+    const rows = ownTexts();
+    edit<Hidden>('hidden.json', (h) => { h.results[1].store_path = h.results[0].store_path; });
+    const rs = run();
+    expect(failed(rs)).toEqual(['G7']);
+    expect(rs[6].detail).toContain(`backs 2 items (${rows[0].item_id}, ${rows[1].item_id})`);
+    expect(rs[6].detail).toContain(`does not hold the title of ${rows[1].item_id}`);
+  });
+  it('one path for every hidden item fails G7', () => {
+    buildCity();
+    const rows = ownTexts();
+    edit<Hidden>('hidden.json', (h) => h.results.forEach((r) => { r.store_path = rows[0].store_path; }));
+    const rs = run();
+    expect(failed(rs)).toEqual(['G7']);
+    expect(rs[6].detail).toMatch(/one file may back several items only when it holds each one's title/);
+  });
+  it('a hidden item pointed at another record\'s saved text fails G7, naming both ids', () => {
+    const { full } = buildCity();
+    const rows = ownTexts();
+    const other = full.items.find((it) => it.status === 'record' && !rows.some((r) => r.item_id === it.id))!;
+    edit<Hidden>('hidden.json', (h) => { h.results[0].store_path = other.text_store_path!; });
+    const rs = run();
+    expect(failed(rs)).toEqual(['G7']);
+    expect(rs[6].detail).toContain(other.id);
+    expect(rs[6].detail).toContain(rows[0].item_id);
+  });
+  it('a file that holds every sharing item\'s title may back them all', () => {
+    buildCity();
+    const rows = ownTexts();
+    put(`store-staging/${rows[0].store_path}`, `Hidden matter number 1\nHidden matter number 2\n${BODY_TEXT}`);
+    edit<Hidden>('hidden.json', (h) => { h.results[1].store_path = h.results[0].store_path; });
+    expect(failed(run())).toEqual([]);
+  });
+});
+
+describe('fix wave 4, Important 2: G5(a) reads the saved calendar page', () => {
+  const CAL = 'store-staging/local-inventory/store/testville/calendar.html';
+  type Cal = { meetings: { date: string; printed: string }[]; not_meetings?: { date: string; reason: string }[] };
+  it('a row left out of calendar.json fails G5, naming the date the page prints', () => {
+    buildCity();
+    edit<Cal>('calendar.json', (c) => { c.meetings = c.meetings.filter((m) => m.date !== '2026-08-12'); });
+    const rs = run();
+    expect(failed(rs)).toEqual(['G5']);
+    expect(rs[4].detail).toMatch(/page prints 2026-08-12, which is neither a calendar\.json meeting nor listed under not_meetings/);
+  });
+  it('a meeting missing from both full.json and calendar.json, but printed on the page, fails G5', () => {
+    buildCity();
+    put(CAL, CALENDAR_PAGE.replace('</table>', '<tr><td>September 9, 2026</td><td>Special meeting</td></tr>\n</table>'));
+    const rs = run();
+    expect(failed(rs)).toEqual(['G5']);
+    expect(rs[4].detail).toMatch(/page prints 2026-09-09/);
+  });
+  it('a one-word page fails G5: no row is found, and the page reader found no dates', () => {
+    buildCity();
+    put(CAL, 'calendar');
+    const rs = run();
+    expect(failed(rs)).toEqual(['G5']);
+    expect(rs[4].detail).toMatch(/printed "Wednesday, June 10, 2026" is not in the saved calendar page/);
+    expect(rs[4].counts?.['calendar page dates read']).toBe('0');
+    put(CAL, 'calendar');
+    edit<Cal>('calendar.json', (c) => { c.meetings = []; });
+    expect(run()[4].detail).toMatch(/no meetings listed.*the page reader found no dates/);
+  });
+  it('a cancelled meeting the page prints, listed under not_meetings with its reason, passes', () => {
+    buildCity();
+    put(CAL, CALENDAR_PAGE.replace('</table>', '<tr><td>September 9, 2026</td><td>Special meeting CANCELLED</td></tr>\n</table>'));
+    edit<Cal>('calendar.json', (c) => { c.not_meetings = [{ date: '2026-09-09', reason: 'special meeting cancelled before notice' }]; });
+    expect(failed(run())).toEqual([]);
+  });
+  it('a row without `printed` fails G5 naming the field', () => {
+    buildCity();
+    edit<Cal>('calendar.json', (c) => { delete (c.meetings[0] as { printed?: string }).printed; });
+    const rs = run();
+    expect(failed(rs)).toEqual(['G5']);
+    expect(rs[4].detail).toMatch(/calendar\.json: meetings\.0\.printed/);
+  });
+  it('TRUST.md prints how many dates the page reader found', () => {
+    buildCity();
+    const rs = run();
+    expect(rs[4].counts?.['calendar page dates read']).toBe('3');
+    writeTrust(dir, rs, { codebook_version: CODEBOOK.version, rulings: [], date: DATE, blindness: blind() });
+    expect(readFileSync(join(dir, 'TRUST.md'), 'utf8')).toMatch(/\| G5 \|[^\n]*calendar page dates read 3/);
+  });
+});
+
+describe('fix wave 4, minors 2 and 4: dates that must agree', () => {
+  it('G1: an item whose date differs from the date in its id fails, naming both', () => {
+    buildCity();
+    edit<InventoryFile>('full.json', (f) => { f.items[3].date = '2026-07-08'; });
+    const rs = run();
+    expect(rs[0].pass).toBe(false);
+    expect(rs[0].detail).toMatch(/Res 26-10: date 2026-07-08 is not the date in its id \(2026-06-10\)/);
+  });
+  it('--check: a confirmation whose date is not the item\'s date is a problem', () => {
+    const { full } = buildCity();
+    const t = writeTrust(dir, run(), { codebook_version: CODEBOOK.version, rulings: [], date: DATE, topics_sha256: createHash('sha256').update(readFileSync(tp())).digest('hex'), blindness: blind() });
+    expect(t.trusted).toBe(true);
+    const it0 = full.items[0];
+    const row = { item_id: it0.id, minutes_url: 'u', store_path: MINUTES, quote: rollCall(it0), members: it0.members.map((m) => ({ name: m.name, vote: m.vote })) };
+    put('confirmations.json', { confirmations: [{ ...row, date: it0.date }] });
+    expect(checkTrust(dir, tp(), CODEBOOK).problems).toEqual([]);
+    put('confirmations.json', { confirmations: [{ ...row, date: '2026-07-08' }] });
+    expect(checkTrust(dir, tp(), CODEBOOK).problems.join(' ')).toMatch(/date 2026-07-08 is not the item's date 2026-06-10/);
+  });
+});

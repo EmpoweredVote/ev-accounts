@@ -14,9 +14,10 @@
  * least 200 characters beyond the quote and the title, and the quote must not be the title.
  * Exit 0 when every file passes; exit 1 naming each error; exit 2 on bad usage.
  */
-import { readFileSync } from 'node:fs';
+import { readFileSync, realpathSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
 import { checkArgs } from './cliFlags.js';
-import { compareCopies, isRecord, sharedTextErrors, validateInventory, type InventoryFile, type InventoryItem } from './schema.js';
+import { compareCopies, InventoryFileSchema, isRecord, sharedTextErrors, validateInventory, type InventoryFile, type InventoryItem } from './schema.js';
 import { storeReader } from './store.js';
 import { RosterFileSchema, validateRoster, type RosterFile } from './roster.js';
 
@@ -27,10 +28,11 @@ function flagValue(argv: string[], flag: string): { value?: string; used: number
   return { value: argv[i + 1], used: [i, i + 1], bad: false };
 }
 
-function main(argv: string[]): number {
+/** The CLI body: 0 every file passes, 1 an error, 2 bad usage. `log` and `err` stand for stdout and stderr. */
+export function main(argv: string[], log: (s: string) => void = console.log, err: (s: string) => void = console.error): number {
   const checked = checkArgs('local:validate', argv);
   if (checked.errors.length > 0) {
-    console.error(`${checked.errors.join('; ')}\nusage: validate.ts --topics <topics.json> [--strict --roster <roster.json> --store <abs store dir>] <file>...`);
+    err(`${checked.errors.join('; ')}\nusage: validate.ts --topics <topics.json> [--strict --roster <roster.json> --store <abs store dir>] <file>...`);
     return 2;
   }
   const t = flagValue(argv, '--topics');
@@ -38,31 +40,31 @@ function main(argv: string[]): number {
   const st = flagValue(argv, '--store');
   const strict = argv.includes('--strict');
   if (t.value === undefined || t.bad || r.bad || st.bad) {
-    console.error('usage: validate.ts --topics <topics.json> [--strict --roster <roster.json> --store <abs store dir>] <file>...');
+    err('usage: validate.ts --topics <topics.json> [--strict --roster <roster.json> --store <abs store dir>] <file>...');
     return 2;
   }
   if (strict && r.value === undefined) {
-    console.error('--strict needs --roster <roster.json>');
+    err('--strict needs --roster <roster.json>');
     return 2;
   }
   if (strict && st.value === undefined) {
-    console.error('--strict needs --store <abs dir> (the city\'s store-staging folder of saved texts)');
+    err('--strict needs --store <abs dir> (the city\'s store-staging folder of saved texts)');
     return 2;
   }
   if ((r.value !== undefined || st.value !== undefined) && !strict) {
-    console.error('--roster and --store are only used with --strict; add --strict, or drop them');
+    err('--roster and --store are only used with --strict; add --strict, or drop them');
     return 2;
   }
   const readStore = st.value !== undefined ? storeReader(st.value) : undefined;
   const skip = new Set([...t.used, ...r.used, ...st.used, ...(strict ? [argv.indexOf('--strict')] : [])]);
   const files = argv.filter((_, n) => !skip.has(n));
   if (files.length === 0) {
-    console.error('no inventory files given');
+    err('no inventory files given');
     return 2;
   }
   const topics: unknown = JSON.parse(readFileSync(t.value, 'utf8'));
   if (!Array.isArray(topics) || topics.length === 0 || !topics.every((x) => typeof x === 'string')) {
-    console.error(`${t.value}: expected a non-empty JSON array of topic keys`);
+    err(`${t.value}: expected a non-empty JSON array of topic keys`);
     return 2;
   }
   let roster: RosterFile | undefined;
@@ -70,8 +72,8 @@ function main(argv: string[]): number {
     const raw: unknown = JSON.parse(readFileSync(r.value, 'utf8'));
     const rv = validateRoster(raw);
     if (!rv.ok) {
-      console.error(`${r.value}: not a valid roster`);
-      for (const e of rv.errors) console.error(`      ${e}`);
+      err(`${r.value}: not a valid roster`);
+      for (const e of rv.errors) err(`      ${e}`);
       return 2;
     }
     roster = RosterFileSchema.parse(raw);
@@ -81,7 +83,8 @@ function main(argv: string[]): number {
   for (const path of files) {
     const data: unknown = JSON.parse(readFileSync(path, 'utf8'));
     const res = validateInventory(data, topics as string[], { roster, strict, readStore });
-    if (res.ok) parsed.push(data as InventoryFile);
+    // The parsed file, as `trust write` compares it: key order and unknown keys never read as a difference.
+    if (res.ok) parsed.push(InventoryFileSchema.parse(data));
     const items = ((data as { items?: InventoryItem[] }).items ?? []) as InventoryItem[];
     if (res.ok) {
       const records = items.filter(isRecord).length;
@@ -89,11 +92,11 @@ function main(argv: string[]): number {
         .filter((it) => it.record_type === 'ACTION_ITEM_NAMED')
         .reduce((sum, it) => sum + it.members.length, 0);
       const tail = roster && strict ? `, ${records} records, ${voters} voters checked against the roster` : '';
-      console.log(`OK    ${path} (${items.length} items${tail}, ${topics.length} topic keys checked)`);
+      log(`OK    ${path} (${items.length} items${tail}, ${topics.length} topic keys checked)`);
     } else {
       bad += 1;
-      console.log(`FAIL  ${path}`);
-      for (const e of res.errors) console.log(`      ${e}`);
+      log(`FAIL  ${path}`);
+      for (const e of res.errors) log(`      ${e}`);
     }
   }
   if (strict && parsed.length > 1) {
@@ -102,21 +105,22 @@ function main(argv: string[]): number {
     const perFile = new Set(parsed.flatMap((f) => (readStore ? sharedTextErrors(f.items, readStore) : [])));
     if (readStore) for (const e of sharedTextErrors(parsed.flatMap((f) => f.items), readStore)) if (!perFile.has(e)) diff.push(e);
     const ids = new Set(parsed.flatMap((f) => f.items.map((it) => it.id)));
-    console.log(`${diff.length === 0 ? 'OK   ' : 'FAIL '} full and deep copies compared (${parsed.length} files, ${ids.size} distinct ids)`);
-    for (const e of diff) console.log(`      ${e}`);
+    log(`${diff.length === 0 ? 'OK   ' : 'FAIL '} full and deep copies compared (${parsed.length} files, ${ids.size} distinct ids)`);
+    for (const e of diff) log(`      ${e}`);
     if (diff.length > 0) bad += 1;
   }
   return bad === 0 ? 0 : 1;
 }
 
 /** A file that cannot be read or parsed is bad input: one plain line, exit 2, never a Node stack. */
-function guarded(argv: string[]): number {
+export function guarded(argv: string[], log: (s: string) => void = console.log, err: (s: string) => void = console.error): number {
   try {
-    return main(argv);
+    return main(argv, log, err);
   } catch (e) {
-    console.error(`cannot read input: ${(e as Error).message.split('\n')[0]}`);
+    err(`cannot read input: ${(e as Error).message.split('\n')[0]}`);
     return 2;
   }
 }
 
-process.exit(guarded(process.argv.slice(2)));
+const invoked = process.argv[1] ? realpathSync(process.argv[1]) : '';
+if (invoked === realpathSync(fileURLToPath(import.meta.url))) process.exit(guarded(process.argv.slice(2)));
