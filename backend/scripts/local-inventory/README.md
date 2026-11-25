@@ -18,6 +18,7 @@ local-inventory/
   topics.json            served topic keys of the target season (a JSON array)
   topic-questions.md     key + question text, pasted into the brief (never the rungs)
   <city-slug>/
+    confirmations.json   worked-out votes confirmed from the official minutes (not in the inventory file)
     full.json            last full council year
     deep.json            earlier years, limited to subjects the full pass found
     run-log.json         { "hours": n, "websearches": n, "webfetches": n, "agent_tokens": n }
@@ -34,7 +35,7 @@ From `backend/`, with absolute paths:
 
 ```bash
 npx tsx scripts/local-inventory/validate.ts --topics <abs topics.json> <abs full.json> [<abs deep.json>]
-npx tsx scripts/local-inventory/rollup.ts --topics <abs topics.json> --out <abs REPORT-table.md> <abs file>...
+npx tsx scripts/local-inventory/rollup.ts --topics <abs topics.json> --out <abs REPORT-table.md> [--confirmations <abs confirmations.json>]... <abs file>...
 ```
 
 `validate.ts` exits 1 and names each problem. `rollup.ts` prints a `WARNING` line for any city whose answer is
@@ -52,3 +53,26 @@ and positions. A file that lacks a vote you know happened is not trusted.
 - A council record that could not be read prints `blocked`, never `0`.
 - An item whose operative text was not read is a lead, in its own column, not a named record.
 - The same item in a full and a deep pass file is counted once (by `id`).
+- Only `status: "record"` items fill the record columns. Every other item is a lead, in its own column. Older
+  files with no `status` therefore show as leads only.
+
+## Records, leads and patterns
+
+- **`status`** is `lead` (something to chase) or `record` (read, quotable, the council's own act). Consent items
+  are always leads (LR4).
+- **`item_kind`** decides how a record counts (LR2): `policy` counts once; `project` counts only inside a
+  pattern; `step` counts nowhere; `statement` is listed apart.
+- **A pattern** (LR3) is one member's Yes/No votes across `project` records on one topic. It needs at least 5
+  votes cast (absent, abstain and recused do not count), and its count is always printed ("14 of 15 Yes"). It
+  shows a side only and never picks a position alone.
+- **Provisional.** A pattern is provisional while any of its votes sits on an item with worked-out (`derived`)
+  members that `confirmations.json` does not confirm. The table says how many are not yet confirmed. A
+  confirmation that disagrees with the inventory prints a `WARNING` and leaves the item unconfirmed.
+
+## Trust flow
+
+1. Collect `full.json` / `deep.json`; run `validate.ts` (add the roster and strict mode for a trusted city).
+2. Check the roster, then confirm worked-out votes from the official minutes into `confirmations.json`.
+3. Run `known.ts`, `sample.ts`, `agreement.ts` and `plant.ts` to test the file against votes you already hold.
+4. Run `rollup.ts` with `--confirmations`; read every `WARNING` and every provisional pattern.
+5. The census builder and the trust file come next; until they exist, nothing here makes a city trusted.

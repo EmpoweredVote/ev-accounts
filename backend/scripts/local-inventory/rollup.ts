@@ -1,31 +1,47 @@
 /**
  * rollup.ts — turn local-inventory files into one city x topic table.
  *
- *   npx tsx scripts/local-inventory/rollup.ts --out <abs REPORT-table.md> <abs file>...
+ *   npx tsx scripts/local-inventory/rollup.ts --topics <abs topics.json> --out <abs REPORT-table.md>
+ *     [--confirmations <abs confirmations.json>]... <abs file>...
  *
  * The table shows where evidence exists and from which kind of record. It seats nobody.
+ * Record columns count `status: "record"` items only; everything else is a lead (its own column).
+ * An item's kind decides how it counts (LR2): a policy record counts once, a project record feeds
+ * patterns only, a step counts nowhere, a statement is listed apart.
  *
- * Three things it refuses to hide:
+ * Things it refuses to hide:
  *  - a council record that could not be read prints "blocked", never 0;
  *  - an item whose operative text was not read is not a named record (its own column);
+ *  - a pattern (LR3) needs 5 votes cast, always prints its count, and is provisional until every
+ *    worked-out vote under it is confirmed from the minutes;
  *  - a uniform answer (every vote unanimous, or nothing found where the record was read) prints a
  *    warning, because a uniform answer may be a broken collector.
  */
 import { readFileSync, realpathSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { validateInventory, type InventoryFile, type InventoryItem } from './schema.js';
+import { ConfirmationsSchema, confirmedVotes, countsUnderLocalRule, type Confirmations } from './confirm.js';
+import { normName } from './roster.js';
+
+/** The fewest votes a member must have cast for a pattern to exist (LR3). Never tuned. */
+export const PATTERN_MINIMUM = 5;
 
 export interface Cell {
   city: string;
   topic_key: string;
+  /** Named, text-read records of kind policy (or untagged) with at least one No. Project, step and statement records are not here. */
   named_split: number;
   named_unanimous: number;
-  /** Named records where at least 10% of the votes cast (yes + no) were No: the stance programme's rule C46. */
-  named_ten_pct_against: number;
-  /** Named records whose item_kind is "policy": the item itself sets a policy on the subject, whatever the tally. */
-  named_policy: number;
   /** Named record whose split is unknown (null). */
   named_unknown: number;
+  /** Policy records: one vote is a record (LR2). */
+  records_policy: number;
+  /** Records whose item_kind is "statement": listed apart (LR5). */
+  statements: number;
+  /** Members with a pattern on this topic (project votes, LR3). */
+  patterns_members: number;
+  /** Items that are not records: leads to chase, consent items among them (LR4). */
+  leads: number;
   tally_only: number;
   consent: number;
   /** ACTION_ITEM_NAMED or _TALLY whose operative text was not read: a lead, not a record. */
@@ -40,41 +56,85 @@ export interface Rollup {
   cells: Cell[];
   none_subjects: { city: string; subject: string; items: number }[];
   city_notes: { city: string; council: 'read' | 'blocked'; warnings: string[] }[];
-  /**
-   * A member's votes across single-project items on one topic. One project vote says little; the count
-   * across many is the record. Always carries the denominator: yes and no, out of the project items held.
-   */
-  patterns: { city: string; topic_key: string; member: string; yes: number; no: number; project_items: number }[];
+  /** Patterns (LR3), from project records. Each carries its count. */
+  patterns: Pattern[];
+  /** Confirmation rows that disagree with the inventory: a G1-class fault, to be explained before trust. */
+  confirmation_mismatches: string[];
 }
 
-export function rollup(files: InventoryFile[]): Rollup {
-  // Group by scope, never by name: two cities can share a name, and merging them would let one
-  // city's read record hide the other's blocked one.
+export interface Pattern {
+  city: string;
+  topic_key: string;
+  member: string;
+  yes: number;
+  no: number;
+  /** yes + no. Absent, abstain and recused votes are not cast. */
+  cast: number;
+  /** Cast votes that sit on an item whose worked-out votes are not confirmed. */
+  unconfirmed: number;
+  provisional: boolean;
+}
+
+/** Group by scope, never by name: two cities can share a name. Returns city label -> de-duplicated items. */
+function itemsByCity(files: InventoryFile[]): Map<string, { files: InventoryFile[]; items: Map<string, InventoryItem> }> {
   const byScope = new Map<string, InventoryFile[]>();
   for (const f of files) byScope.set(f.city.scope, [...(byScope.get(f.city.scope) ?? []), f]);
   const nameCount = new Map<string, number>();
   for (const fs of byScope.values()) nameCount.set(fs[0].city.name, (nameCount.get(fs[0].city.name) ?? 0) + 1);
-  const byCity = new Map<string, InventoryFile[]>();
+  const out = new Map<string, { files: InventoryFile[]; items: Map<string, InventoryItem> }>();
   for (const fs of byScope.values()) {
     const c = fs[0].city;
-    byCity.set((nameCount.get(c.name) ?? 0) > 1 ? `${c.name}, ${c.state}` : c.name, fs);
-  }
-
-  const cells: Cell[] = [];
-  const none_subjects: Rollup['none_subjects'] = [];
-  const city_notes: Rollup['city_notes'] = [];
-  const patterns: Rollup['patterns'] = [];
-
-  for (const [city, cityFiles] of byCity) {
-    // De-duplicate items by id (full and deep passes may overlap) and coverage by url.
+    // De-duplicate items by id (full and deep passes may overlap); keep the copy whose text was read.
     const items = new Map<string, InventoryItem>();
-    // The same item can sit in two passes. Keep the copy whose text was read, whatever the file order.
-    for (const f of cityFiles) {
+    for (const f of fs) {
       for (const it of f.items) {
         const held = items.get(it.id);
         if (!held || (!held.text_read && it.text_read)) items.set(it.id, it);
       }
     }
+    out.set((nameCount.get(c.name) ?? 0) > 1 ? `${c.name}, ${c.state}` : c.name, { files: fs, items });
+  }
+  return out;
+}
+
+/**
+ * Per-member patterns (LR3): one member's Yes/No votes across project items on one topic, each of which
+ * passes the local rule (LR1, LR4). Emitted only at PATTERN_MINIMUM votes cast. Provisional while any of
+ * its votes sits on an item whose worked-out votes are not confirmed (a mismatch counts as unconfirmed).
+ */
+export function patterns(files: InventoryFile[], conf: Confirmations | null): Pattern[] {
+  const acc = new Map<string, Pattern>();
+  for (const [city, { items }] of itemsByCity(files)) {
+    for (const it of items.values()) {
+      if (it.item_kind !== 'project' || !countsUnderLocalRule(it)) continue;
+      const confirmed = confirmedVotes(it, conf).confirmed;
+      for (const m of it.members) {
+        if (m.vote !== 'yes' && m.vote !== 'no') continue;
+        const k = `${city}\u0000${it.topic_key}\u0000${normName(m.name)}`;
+        const p = acc.get(k) ?? { city, topic_key: it.topic_key, member: m.name, yes: 0, no: 0, cast: 0, unconfirmed: 0, provisional: false };
+        p[m.vote] += 1;
+        p.cast += 1;
+        if (!confirmed) p.unconfirmed += 1;
+        p.provisional = p.unconfirmed > 0;
+        acc.set(k, p);
+      }
+    }
+  }
+  return [...acc.values()]
+    .filter((p) => p.cast >= PATTERN_MINIMUM)
+    .sort((a, b) => a.city.localeCompare(b.city) || a.topic_key.localeCompare(b.topic_key) || a.member.localeCompare(b.member));
+}
+
+export function rollup(files: InventoryFile[], conf: Confirmations | null = null): Rollup {
+  const byCity = itemsByCity(files);
+  const allPatterns = patterns(files, conf);
+
+  const cells: Cell[] = [];
+  const none_subjects: Rollup['none_subjects'] = [];
+  const city_notes: Rollup['city_notes'] = [];
+  const confirmation_mismatches: string[] = [];
+
+  for (const [city, { files: cityFiles, items }] of byCity) {
     const coverage = new Map<string, InventoryFile['coverage'][number]>();
     for (const f of cityFiles) for (const c of f.coverage) if (!coverage.has(c.url)) coverage.set(c.url, c);
 
@@ -86,18 +146,17 @@ export function rollup(files: InventoryFile[]): Rollup {
       let c = perTopic.get(topic);
       if (!c) {
         c = {
-          city, topic_key: topic, named_split: 0, named_unanimous: 0, named_ten_pct_against: 0, named_policy: 0, named_unknown: 0, tally_only: 0,
-          consent: 0, text_not_read: 0, members_with_named_record: 0, coverage_items: 0,
-          direct_quote_items: 0, _members: new Set(),
+          city, topic_key: topic, named_split: 0, named_unanimous: 0, named_unknown: 0, records_policy: 0, statements: 0,
+          patterns_members: 0, leads: 0, tally_only: 0, consent: 0, text_not_read: 0, members_with_named_record: 0,
+          coverage_items: 0, direct_quote_items: 0, _members: new Set(),
         };
         perTopic.set(topic, c);
       }
       return c;
     };
 
-    const pat = new Map<string, { yes: number; no: number }>();
-    const projN = new Map<string, number>();
     const noneCount = new Map<string, number>();
+    // For the uniform-answer warnings: every named, text-read record, whatever its kind.
     let namedTotal = 0;
     let namedSplit = 0;
     let namedUnknown = 0;
@@ -105,30 +164,26 @@ export function rollup(files: InventoryFile[]): Rollup {
     for (const it of items.values()) {
       const c = get(it.topic_key);
       if (it.topic_key === 'none') noneCount.set(it.subject, (noneCount.get(it.subject) ?? 0) + 1);
-      if (it.record_type === 'CONSENT') { c.consent += 1; continue; }
+      if (it.record_type === 'CONSENT') c.consent += 1;
+      if (it.members.some((m) => m.derived === true)) confirmation_mismatches.push(...confirmedVotes(it, conf).mismatch);
+      // Only a record counts. Anything else (older files carry no status) is a lead.
+      if (it.status !== 'record') { c.leads += 1; continue; }
+      if (it.record_type === 'CONSENT') { c.leads += 1; continue; }
       if (it.record_type === 'OTHER') continue;
       if (!it.text_read) { c.text_not_read += 1; continue; }
       if (it.record_type === 'ACTION_ITEM_TALLY') { c.tally_only += 1; continue; }
       namedTotal += 1;
-      if (it.split === true) { c.named_split += 1; namedSplit += 1; }
+      if (it.split === true) namedSplit += 1;
+      else if (it.split === null) namedUnknown += 1;
+      // LR2: a step counts nowhere; a project feeds patterns only; a statement is listed apart.
+      if (it.item_kind === 'step' || it.item_kind === 'project') continue;
+      if (it.item_kind === 'statement') { c.statements += 1; continue; }
+      if (it.split === true) c.named_split += 1;
       else if (it.split === false) c.named_unanimous += 1;
-      else { c.named_unknown += 1; namedUnknown += 1; }
-      const yes = it.members.filter((m) => m.vote === 'yes').length;
-      const no = it.members.filter((m) => m.vote === 'no').length;
-      if (yes + no > 0 && no / (yes + no) >= 0.1) c.named_ten_pct_against += 1;
-      if (it.item_kind === 'policy') c.named_policy += 1;
-      if (it.item_kind === 'project' && it.topic_key !== 'none') {
-        projN.set(it.topic_key, (projN.get(it.topic_key) ?? 0) + 1);
-        for (const m of it.members) {
-          if (m.vote !== 'yes' && m.vote !== 'no') continue;
-          const k = `${it.topic_key}\u0000${m.name}`;
-          const p = pat.get(k) ?? { yes: 0, no: 0 };
-          p[m.vote] += 1;
-          pat.set(k, p);
-        }
-      }
+      else c.named_unknown += 1;
+      if (it.item_kind === 'policy') c.records_policy += 1;
       for (const m of it.members) {
-        if (m.vote === 'yes' || m.vote === 'no' || m.vote === 'abstain') c._members.add(m.name);
+        if (m.vote === 'yes' || m.vote === 'no' || m.vote === 'abstain') c._members.add(normName(m.name));
       }
     }
     for (const cv of coverage.values()) {
@@ -136,16 +191,13 @@ export function rollup(files: InventoryFile[]): Rollup {
       c.coverage_items += 1;
       if (cv.direct_quote) c.direct_quote_items += 1;
     }
+    for (const p of allPatterns) if (p.city === city) get(p.topic_key).patterns_members += 1;
 
     for (const c of perTopic.values()) {
       const { _members, ...rest } = c;
       cells.push({ ...rest, members_with_named_record: _members.size });
     }
     for (const [subject, n] of noneCount) none_subjects.push({ city, subject, items: n });
-    for (const [k, p] of pat) {
-      const [topic_key, member] = k.split('\u0000');
-      patterns.push({ city, topic_key, member, yes: p.yes, no: p.no, project_items: projN.get(topic_key) ?? 0 });
-    }
 
     const warnings: string[] = [];
     if (council === 'read' && items.size === 0) warnings.push('council record read but zero items');
@@ -157,36 +209,45 @@ export function rollup(files: InventoryFile[]): Rollup {
 
   cells.sort((a, b) => a.city.localeCompare(b.city) || a.topic_key.localeCompare(b.topic_key));
   none_subjects.sort((a, b) => a.city.localeCompare(b.city) || b.items - a.items || a.subject.localeCompare(b.subject));
-  patterns.sort((a, b) => a.city.localeCompare(b.city) || a.topic_key.localeCompare(b.topic_key) || a.member.localeCompare(b.member));
-  return { cells, none_subjects, city_notes, patterns };
+  return { cells, none_subjects, city_notes, patterns: allPatterns, confirmation_mismatches };
 }
 
 const esc = (s: string) => s.replace(/\|/g, '\\|');
+
+const COUNT_COLUMNS = ['Members with a named record', 'Named records', 'of those: unanimous', 'split', 'Policy records', 'Statements', 'Members with a pattern', 'Tally only', 'Consent', 'Text not read', 'Leads'];
 
 export function renderMarkdown(r: Rollup): string {
   const blocked = new Set(r.city_notes.filter((n) => n.council === 'blocked').map((n) => n.city));
   const out: string[] = [];
   out.push('## City x topic', '');
-  out.push('| City | Topic | Members with a named record | Named records | of those: unanimous | split | 10%+ against | sets a policy | Tally only | Consent | Text not read | Coverage items | With a direct quote |');
-  out.push('|---|---|---|---|---|---|---|---|---|---|---|---|---|');
+  out.push(`| City | Topic | ${COUNT_COLUMNS.join(' | ')} | Coverage items | With a direct quote |`);
+  out.push(`|${'---|'.repeat(COUNT_COLUMNS.length + 4)}`);
   for (const c of r.cells) {
     // A blocked council record is a gap, never a zero.
     const council = blocked.has(c.city)
-      ? ['blocked', 'blocked', 'blocked', 'blocked', 'blocked', 'blocked', 'blocked', 'blocked', 'blocked']
-      : [c.members_with_named_record, c.named_split + c.named_unanimous + c.named_unknown, c.named_unanimous, c.named_split, c.named_ten_pct_against, c.named_policy, c.tally_only, c.consent, c.text_not_read];
+      ? COUNT_COLUMNS.map(() => 'blocked')
+      : [c.members_with_named_record, c.named_split + c.named_unanimous + c.named_unknown, c.named_unanimous, c.named_split, c.records_policy, c.statements, c.patterns_members, c.tally_only, c.consent, c.text_not_read, c.leads];
     out.push(`| ${c.city} | ${c.topic_key} | ${council.join(' | ')} | ${c.coverage_items} | ${c.direct_quote_items} |`);
   }
   for (const city of blocked) {
     if (!r.cells.some((c) => c.city === city)) {
-      out.push(`| ${city} | (all) | blocked | blocked | blocked | blocked | blocked | blocked | blocked | blocked | blocked | 0 | 0 |`);
+      out.push(`| ${city} | (all) | ${COUNT_COLUMNS.map(() => 'blocked').join(' | ')} | 0 | 0 |`);
     }
   }
   out.push('', '## Subjects that fit no topic', '');
   out.push('| City | Subject | Items |', '|---|---|---|');
   for (const n of r.none_subjects) out.push(`| ${esc(n.city)} | ${esc(n.subject)} | ${n.items} |`);
-  out.push('', '## Patterns: votes on single-project items', '');
-  out.push('| City | Topic | Member | Voted yes | Project items in the file |', '|---|---|---|---|---|');
-  for (const p of r.patterns) out.push(`| ${esc(p.city)} | ${p.topic_key} | ${esc(p.member)} | ${p.yes} of ${p.yes + p.no} | ${p.project_items} |`);
+  out.push('', `## Patterns: a member's votes on project items (${PATTERN_MINIMUM} or more votes cast)`, '');
+  out.push('A pattern shows a side only. It never picks a position alone. Provisional means worked-out votes are not yet confirmed from the minutes.', '');
+  out.push('| City | Topic | Member | Pattern |', '|---|---|---|---|');
+  for (const p of r.patterns) {
+    const note = p.provisional ? `, ${p.unconfirmed} not yet confirmed — provisional` : '';
+    out.push(`| ${esc(p.city)} | ${p.topic_key} | ${esc(p.member)} | ${p.yes} of ${p.cast} Yes${note} |`);
+  }
+  if (r.confirmation_mismatches.length > 0) {
+    out.push('', `WARNING: ${r.confirmation_mismatches.length} confirmation mismatch(es). The city's trust is withdrawn until each is explained.`, '');
+    for (const m of r.confirmation_mismatches) out.push(`- ${m}`);
+  }
   out.push('', '## City notes', '');
   out.push('| City | Council record | Warnings |', '|---|---|---|');
   for (const n of r.city_notes) out.push(`| ${n.city} | ${n.council} | ${n.warnings.join('; ') || 'none'} |`);
@@ -200,10 +261,12 @@ function main(argv: string[]): number {
     const [, v] = argv.splice(i, 2);
     return v;
   };
+  const confPaths: string[] = [];
+  for (let p = take('--confirmations'); p !== undefined; p = take('--confirmations')) confPaths.push(p);
   const out = take('--out');
   const topicsPath = take('--topics');
   if (!out || !topicsPath || argv.length === 0) {
-    console.error('usage: rollup.ts --topics <topics.json> --out <REPORT-table.md> <file>...');
+    console.error('usage: rollup.ts --topics <topics.json> --out <REPORT-table.md> [--confirmations <confirmations.json>]... <file>...');
     return 2;
   }
   const topics = JSON.parse(readFileSync(topicsPath, 'utf8')) as string[];
@@ -219,10 +282,23 @@ function main(argv: string[]): number {
     }
     files.push(data as InventoryFile);
   }
-  const r = rollup(files);
+  // Several confirmation files (one per city) are merged into one list.
+  let conf: Confirmations | null = null;
+  for (const p of confPaths) {
+    const parsed = ConfirmationsSchema.safeParse(JSON.parse(readFileSync(p, 'utf8')));
+    if (!parsed.success) {
+      console.error(`FAIL  ${p}`);
+      for (const i of parsed.error.issues.slice(0, 20)) console.error(`      ${i.path.join('.') || '(root)'}: ${i.message}`);
+      return 1;
+    }
+    conf = { confirmations: [...(conf?.confirmations ?? []), ...parsed.data.confirmations] };
+  }
+  const r = rollup(files, conf);
   writeFileSync(out, renderMarkdown(r));
   console.log(`${files.length} file(s), ${r.city_notes.length} city(ies), ${r.cells.length} city x topic row(s) -> ${out}`);
   for (const n of r.city_notes) for (const w of n.warnings) console.log(`WARNING ${n.city}: ${w}`);
+  for (const m of r.confirmation_mismatches) console.log(`WARNING confirmation mismatch: ${m}`);
+  console.log(`${r.patterns.length} pattern(s), ${r.patterns.filter((p) => p.provisional).length} provisional`);
   return 0;
 }
 

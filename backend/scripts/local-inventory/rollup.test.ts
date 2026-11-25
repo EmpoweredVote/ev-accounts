@@ -1,13 +1,40 @@
 import { describe, expect, it } from 'vitest';
-import { renderMarkdown, rollup } from './rollup.js';
+import { patterns, renderMarkdown, rollup } from './rollup.js';
 import { fixture } from './fixture.js';
+import type { Confirmations } from './confirm.js';
+import type { InventoryFile, InventoryItem } from './schema.js';
+
+/** A fixture whose single item is a record, as the ruled vote rule reads it. */
+const recordFixture = (): InventoryFile => {
+  const f = fixture();
+  f.items[0].status = 'record';
+  return f;
+};
+const TOPIC = 'residential-zoning';
+/** One project record per vote: the named member votes `vote`, the rest vote yes. */
+const projectItem = (n: number, vote: 'yes' | 'no' | 'absent' | 'abstain' | 'recused', over: Partial<InventoryItem> = {}): InventoryItem => ({
+  ...fixture().items[0],
+  id: `p${n}`,
+  status: 'record',
+  item_kind: 'project',
+  own_item: { confirmed: true, source: 's' },
+  split: vote === 'no',
+  tally: null,
+  members: [{ name: 'Ann Alpha', vote }, { name: 'Bob Beta', vote: 'yes' }],
+  ...over,
+});
+const patternFile = (votes: ('yes' | 'no' | 'absent')[]): InventoryFile => {
+  const f = fixture();
+  f.items = votes.map((v, i) => projectItem(i, v));
+  return f;
+};
 
 const cell = (r: ReturnType<typeof rollup>, city: string, topic: string) =>
   r.cells.find((c) => c.city === city && c.topic_key === topic);
 
 describe('rollup', () => {
   it('counts a split named record', () => {
-    const c = cell(rollup([fixture()]), 'Testville', 'residential-zoning')!;
+    const c = cell(rollup([recordFixture()]), 'Testville', 'residential-zoning')!;
     expect(c.named_split).toBe(1);
     expect(c.named_unanimous).toBe(0);
     expect(c.members_with_named_record).toBe(2);
@@ -16,8 +43,8 @@ describe('rollup', () => {
   });
 
   it('counts an item present in full and deep once (same id)', () => {
-    const full = fixture();
-    const deep = fixture();
+    const full = recordFixture();
+    const deep = recordFixture();
     deep.pass = 'deep';
     deep.coverage = [];
     const c = cell(rollup([full, deep]), 'Testville', 'residential-zoning')!;
@@ -25,7 +52,7 @@ describe('rollup', () => {
   });
 
   it('does not count text_read:false as a named record', () => {
-    const f = fixture();
+    const f = recordFixture();
     f.items[0].text_read = false;
     const c = cell(rollup([f]), 'Testville', 'residential-zoning')!;
     expect(c.named_split + c.named_unanimous).toBe(0);
@@ -34,7 +61,7 @@ describe('rollup', () => {
   });
 
   it('prints "blocked" for a city whose council_source is blocked', () => {
-    const f = fixture();
+    const f = recordFixture();
     f.council_source = 'blocked';
     f.items = [];
     const md = renderMarkdown(rollup([f]));
@@ -43,7 +70,7 @@ describe('rollup', () => {
   });
 
   it('warns when every named vote in a city is unanimous', () => {
-    const f = fixture();
+    const f = recordFixture();
     f.items[0].split = false;
     const r = rollup([f]);
     expect(r.city_notes[0].warnings).toContain('all named votes unanimous');
@@ -51,17 +78,17 @@ describe('rollup', () => {
   });
 
   it('warns when a city has zero items and council_source is read', () => {
-    const f = fixture();
+    const f = recordFixture();
     f.items = [];
     expect(rollup([f]).city_notes[0].warnings).toContain('council record read but zero items');
   });
 
   it('does not warn for a city with split votes', () => {
-    expect(rollup([fixture()]).city_notes[0].warnings).toEqual([]);
+    expect(rollup([recordFixture()]).city_notes[0].warnings).toEqual([]);
   });
 
   it('groups topic_key "none" items under none_subjects by subject', () => {
-    const f = fixture();
+    const f = recordFixture();
     f.items[0].topic_key = 'none';
     f.items.push({ ...f.items[0], id: 'second', item_no: 'Ord 26-02' });
     const r = rollup([f]);
@@ -71,7 +98,7 @@ describe('rollup', () => {
   });
 
   it('counts distinct members across items for members_with_named_record', () => {
-    const f = fixture();
+    const f = recordFixture();
     f.items.push({
       ...f.items[0],
       id: 'second',
@@ -84,13 +111,13 @@ describe('rollup', () => {
   });
 
   it('does not count absent or recused members as holding a named record', () => {
-    const f = fixture();
+    const f = recordFixture();
     f.items[0].members[1].vote = 'absent';
     expect(cell(rollup([f]), 'Testville', 'residential-zoning')!.members_with_named_record).toBe(1);
   });
 
   it('counts tally-only and consent items in their own columns', () => {
-    const f = fixture();
+    const f = recordFixture();
     f.items.push({ ...f.items[0], id: 't', record_type: 'ACTION_ITEM_TALLY', members: [] });
     f.items.push({ ...f.items[0], id: 'c', record_type: 'CONSENT', members: [] });
     const c = cell(rollup([f]), 'Testville', 'residential-zoning')!;
@@ -98,58 +125,110 @@ describe('rollup', () => {
     expect(c.consent).toBe(1);
     expect(c.named_split).toBe(1);
   });
-  it('counts named records with at least 10% of votes cast against (the stance programme rule C46)', () => {
-    const f = fixture(); // 1 yes, 1 no -> 50% against
-    f.items.push({
-      ...f.items[0],
-      id: 'eleven',
-      members: [
-        ...Array.from({ length: 10 }, (_, n) => ({ name: `Y${n}`, vote: 'yes' as const })),
-        { name: 'N0', vote: 'no' as const },
-      ], // 1 of 11 = 9.1% against: split, but under the 10% line
-    });
-    const c = cell(rollup([f]), 'Testville', 'residential-zoning')!;
-    expect(c.named_split).toBe(2);
-    expect(c.named_ten_pct_against).toBe(1);
-  });
-
-  it('ignores absent, abstaining and recused members when measuring 10% against', () => {
-    const f = fixture();
-    f.items[0].members = [
-      ...Array.from({ length: 8 }, (_, n) => ({ name: `Y${n}`, vote: 'yes' as const })),
-      { name: 'N0', vote: 'no' as const },
-      { name: 'A0', vote: 'absent' as const },
-      { name: 'A1', vote: 'abstain' as const },
-    ]; // 1 of 9 cast = 11.1%
-    expect(cell(rollup([f]), 'Testville', 'residential-zoning')!.named_ten_pct_against).toBe(1);
-  });
-  it('counts named records whose item sets a policy on the topic (the item test)', () => {
-    const f = fixture();
+  it('counts a policy record in records_policy, and a project or step record in no named column', () => {
+    const f = recordFixture();
     f.items[0].item_kind = 'policy';
     f.items.push({ ...f.items[0], id: 'p2', item_kind: 'project' });
     f.items.push({ ...f.items[0], id: 'p3', item_kind: 'step' });
     f.items.push({ ...f.items[0], id: 'p4', item_kind: 'statement' });
-    f.items.push({ ...f.items[0], id: 'p5', item_kind: undefined });
     const c = cell(rollup([f]), 'Testville', 'residential-zoning')!;
-    expect(c.named_policy).toBe(1);
-    expect(c.named_split).toBe(5);
+    expect(c.records_policy).toBe(1);
+    expect(c.named_split).toBe(1);
+    expect(c.statements).toBe(1);
+    expect(c.members_with_named_record).toBe(2);
   });
-  it('reports each member\'s yes and no counts across single-project items on a topic', () => {
-    const f = fixture();
-    f.items[0].item_kind = 'project'; // Alpha yes, Beta no
-    f.items.push({ ...f.items[0], id: 'q2', members: [{ name: 'Ann Alpha', vote: 'yes' }, { name: 'Bob Beta', vote: 'yes' }] });
-    f.items.push({ ...f.items[0], id: 'q3', members: [{ name: 'Ann Alpha', vote: 'yes' }, { name: 'Bob Beta', vote: 'absent' }] });
-    f.items.push({ ...f.items[0], id: 'q4', item_kind: 'policy' }); // not a project: left out
-    const r = rollup([f]);
-    expect(r.patterns).toEqual([
-      { city: 'Testville', topic_key: 'residential-zoning', member: 'Ann Alpha', yes: 3, no: 0, project_items: 3 },
-      { city: 'Testville', topic_key: 'residential-zoning', member: 'Bob Beta', yes: 1, no: 1, project_items: 3 },
-    ]);
-    expect(renderMarkdown(r)).toContain('| Testville | residential-zoning | Bob Beta | 1 of 2 | 3 |');
+
+  it('a step record counts nowhere', () => {
+    const f = recordFixture();
+    f.items[0].item_kind = 'step';
+    const c = cell(rollup([f]), 'Testville', 'residential-zoning')!;
+    expect([c.named_split, c.named_unanimous, c.named_unknown, c.records_policy, c.statements, c.leads, c.members_with_named_record]).toEqual([0, 0, 0, 0, 0, 0, 0]);
   });
+
+  it('a lead never enters a record column', () => {
+    const f = fixture(); // no status: a lead
+    f.items[0].item_kind = 'policy';
+    const c = cell(rollup([f]), 'Testville', 'residential-zoning')!;
+    expect(c.leads).toBe(1);
+    expect([c.named_split, c.named_unanimous, c.records_policy, c.members_with_named_record]).toEqual([0, 0, 0, 0]);
+    f.items[0].status = 'lead';
+    expect(cell(rollup([f]), 'Testville', 'residential-zoning')!.leads).toBe(1);
+  });
+
+  it('a member with 4 project votes has no pattern, with 5 has one', () => {
+    expect(patterns([patternFile(['yes', 'yes', 'yes', 'yes'])], null)).toEqual([]);
+    const p = patterns([patternFile(['yes', 'yes', 'yes', 'yes', 'no'])], null);
+    const ann = p.find((x) => x.member === 'Ann Alpha')!;
+    expect(ann).toMatchObject({ city: 'Testville', topic_key: TOPIC, yes: 4, no: 1, cast: 5, unconfirmed: 0, provisional: false });
+  });
+
+  it('an absence does not count toward the 5', () => {
+    expect(patterns([patternFile(['yes', 'yes', 'yes', 'yes', 'absent'])], null).find((x) => x.member === 'Ann Alpha')).toBeUndefined();
+    const p = patterns([patternFile(['yes', 'yes', 'yes', 'yes', 'absent', 'yes'])], null).find((x) => x.member === 'Ann Alpha')!;
+    expect(p.cast).toBe(5);
+  });
+
+  it('a consent item, a lead, an unconfirmed-ownership item or a policy item never enters a pattern', () => {
+    const f = patternFile(['yes', 'yes', 'yes', 'yes']);
+    f.items.push(projectItem(10, 'yes', { record_type: 'CONSENT' }));
+    f.items.push(projectItem(11, 'yes', { status: 'lead' }));
+    f.items.push(projectItem(12, 'yes', { own_item: { confirmed: false, source: 's' } }));
+    f.items.push(projectItem(13, 'yes', { item_kind: 'policy' }));
+    expect(patterns([f], null)).toEqual([]);
+  });
+
+  it('a pattern with derived votes and no confirmations is provisional, with the right unconfirmed count', () => {
+    const f = patternFile(['yes', 'yes', 'yes', 'yes', 'yes']);
+    f.items[0].members = [{ name: 'Ann Alpha', vote: 'yes', derived: true }, { name: 'Bob Beta', vote: 'yes' }];
+    f.items[1].members = [{ name: 'Ann Alpha', vote: 'yes', derived: true }, { name: 'Bob Beta', vote: 'yes' }];
+    const ann = patterns([f], null).find((x) => x.member === 'Ann Alpha')!;
+    expect(ann).toMatchObject({ cast: 5, unconfirmed: 2, provisional: true });
+    const bob = patterns([f], null).find((x) => x.member === 'Bob Beta')!;
+    expect(bob.unconfirmed).toBe(2); // Bob's own votes sit on the same unconfirmed items
+  });
+
+  it('with matching confirmations the pattern is not provisional; a mismatch leaves it provisional and is reported', () => {
+    const f = patternFile(['yes', 'yes', 'yes', 'yes', 'yes']);
+    f.items[0].members = [{ name: 'Ann Alpha', vote: 'yes', derived: true }, { name: 'Bob Beta', vote: 'yes' }];
+    const row = (members: { name: string; vote: 'yes' | 'no' }[]): Confirmations => ({
+      confirmations: [{ item_id: f.items[0].id, minutes_url: 'u', store_path: 's', date: '2026-06-10', members }],
+    });
+    const good = row([{ name: 'ann alpha', vote: 'yes' }, { name: 'Bob Beta', vote: 'yes' }]);
+    expect(patterns([f], good).find((x) => x.member === 'Ann Alpha')).toMatchObject({ unconfirmed: 0, provisional: false });
+    expect(rollup([f], good).confirmation_mismatches).toEqual([]);
+    const bad = row([{ name: 'Ann Alpha', vote: 'yes' }, { name: 'Cy Gamma', vote: 'yes' }]);
+    expect(patterns([f], bad).find((x) => x.member === 'Ann Alpha')).toMatchObject({ unconfirmed: 1, provisional: true });
+    const r = rollup([f], bad);
+    expect(r.confirmation_mismatches).toHaveLength(2); // Bob only in the inventory, Cy only in the minutes
+    expect(renderMarkdown(r)).toMatch(/WARNING.*confirmation/i);
+  });
+
+  it('keys a pattern by normalised name and prints the first spelling seen', () => {
+    const f = patternFile(['yes', 'yes', 'yes', 'yes', 'yes']);
+    f.items[1].members[0].name = 'ANN alpha';
+    const p = patterns([f], null).filter((x) => x.member.toLowerCase() === 'ann alpha');
+    expect(p).toHaveLength(1);
+    expect(p[0].member).toBe('Ann Alpha');
+  });
+
+  it('renders a pattern with its count, and says provisional when votes are unconfirmed', () => {
+    const f = patternFile(['yes', 'yes', 'yes', 'yes', 'no']);
+    const md = renderMarkdown(rollup([f]));
+    expect(md).toMatch(/\d+ of \d+ Yes/);
+    expect(md).toContain('4 of 5 Yes');
+    expect(md).not.toContain('provisional');
+    f.items[0].members[0] = { name: 'Ann Alpha', vote: 'yes', derived: true };
+    expect(renderMarkdown(rollup([f]))).toContain('4 of 5 Yes, 1 not yet confirmed — provisional');
+  });
+
+  it('counts the members with a pattern in the cell', () => {
+    const c = cell(rollup([patternFile(['yes', 'yes', 'yes', 'yes', 'no'])]), 'Testville', TOPIC)!;
+    expect(c.patterns_members).toBe(2);
+  });
+
   it('keeps two cities with the same name apart, and a blocked one stays blocked', () => {
-    const a = fixture();
-    const b = fixture();
+    const a = recordFixture();
+    const b = recordFixture();
     b.city = { name: 'Testville', state: 'MO', scope: 'place:2900001' };
     b.council_source = 'blocked';
     b.items = [];
@@ -160,9 +239,9 @@ describe('rollup', () => {
   });
 
   it('prefers the copy whose text was read when the same id is in two files, in either order', () => {
-    const unread = fixture();
+    const unread = recordFixture();
     unread.items[0].text_read = false;
-    const read = fixture();
+    const read = recordFixture();
     read.pass = 'deep';
     for (const files of [[unread, read], [read, unread]]) {
       const c = cell(rollup(files), 'Testville', 'residential-zoning')!;
@@ -172,7 +251,7 @@ describe('rollup', () => {
   });
 
   it('does not call votes unanimous when a split is unknown', () => {
-    const f = fixture();
+    const f = recordFixture();
     f.items[0].split = null;
     expect(rollup([f]).city_notes[0].warnings).not.toContain('all named votes unanimous');
   });
