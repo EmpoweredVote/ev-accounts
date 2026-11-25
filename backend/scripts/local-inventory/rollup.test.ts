@@ -123,4 +123,15 @@ describe('rollup', () => {
     ]; // 1 of 9 cast = 11.1%
     expect(cell(rollup([f]), 'Testville', 'residential-zoning')!.named_ten_pct_against).toBe(1);
   });
+  it('counts named records whose item sets a policy on the topic (the item test)', () => {
+    const f = fixture();
+    f.items[0].item_kind = 'policy';
+    f.items.push({ ...f.items[0], id: 'p2', item_kind: 'project' });
+    f.items.push({ ...f.items[0], id: 'p3', item_kind: 'step' });
+    f.items.push({ ...f.items[0], id: 'p4', item_kind: 'statement' });
+    f.items.push({ ...f.items[0], id: 'p5', item_kind: undefined });
+    const c = cell(rollup([f]), 'Testville', 'residential-zoning')!;
+    expect(c.named_policy).toBe(1);
+    expect(c.named_split).toBe(5);
+  });
 });

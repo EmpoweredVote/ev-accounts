@@ -34,6 +34,15 @@ export const ItemSchema = z.object({
   subject: z.string(),
   /** A served topic key of the target season, or "none". */
   topic_key: z.string().min(1),
+  /**
+   * What the item itself does, judged from its text, not from its tally:
+   *  policy    — sets or changes a general rule, a programme or a funding commitment on the subject;
+   *  project   — acts on one site, one deal or one applicant (a rezoning, one company's abatement);
+   *  step      — a procedural step (a fiscal plan, a preliminary approval, a direction to draft);
+   *  statement — expresses a view; the body holds no lever.
+   * Optional: older files and untagged items leave it out.
+   */
+  item_kind: z.enum(['policy', 'project', 'step', 'statement']).optional(),
   /** A record counts only once its operative text has been read. */
   text_read: z.boolean(),
   url_item: z.string().nullable(),
