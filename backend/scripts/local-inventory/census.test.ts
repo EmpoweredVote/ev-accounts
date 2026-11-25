@@ -5,8 +5,28 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { buildCensus, readTrust, runCensus } from './census.js';
 import { fixture } from './fixture.js';
+import { REQUIRED_HASHES } from './trust.js';
 import type { InventoryFile, InventoryItem } from './schema.js';
 import type { Confirmations } from './confirm.js';
+
+
+const sha256 = (s: string) => createHash('sha256').update(s).digest('hex');
+
+/**
+ * Writes a city folder whose trust.json satisfies the full check: every required file exists and is
+ * hashed, and all eight gates pass. `full` is the content of full.json.
+ */
+function completeTrust(d: string, full: string, opts: { trusted?: boolean; failGate?: string; extraHashes?: Record<string, string> } = {}): void {
+  const hashes: Record<string, string> = {};
+  for (const rel of REQUIRED_HASHES) {
+    const body = rel === 'full.json' ? full : `content of ${rel}`;
+    mkdirSync(join(d, rel, '..'), { recursive: true });
+    writeFileSync(join(d, rel), body);
+    hashes[rel] = sha256(body);
+  }
+  const gates = ['G1', 'G2', 'G3', 'G4', 'G5', 'G6', 'G7', 'G8'].map((g) => ({ gate: g, pass: g !== opts.failGate, examined: 1, mark: '', detail: '', date: '2026-11-24' }));
+  writeFileSync(join(d, 'trust.json'), JSON.stringify({ trusted: opts.trusted ?? true, gates, hashes: { ...hashes, ...opts.extraHashes } }));
+}
 
 const TRUSTED = { trusted: true, stale: [] as string[] };
 
@@ -32,7 +52,7 @@ function rec(id: string, o: Partial<InventoryItem> = {}): InventoryItem {
 function city(items: InventoryItem[], name = 'Testville', scope = 'place:1800001'): InventoryFile {
   return { ...fixture(), city: { name, state: 'IN', scope }, items };
 }
-const entry = (full: InventoryFile, extra: Partial<{ conf: Confirmations | null; trust: { trusted: boolean; stale: string[] }; deep: InventoryFile | null }> = {}) => ({
+const entry = (full: InventoryFile, extra: Partial<{ conf: Confirmations | null; trust: { trusted: boolean; stale: string[]; problems?: string[] }; deep: InventoryFile | null }> = {}) => ({
   dir: '/x/' + full.city.name, full, deep: null, conf: null, trust: TRUSTED, ...extra,
 });
 const T = 'residential-zoning';
@@ -49,6 +69,10 @@ describe('buildCensus refusals', () => {
     expect(r.gates).toEqual([]);
     expect(r.records).toEqual([]);
     expect(r.patterns).toEqual([]);
+  });
+  it('refuses a city whose gates failed, naming the problem', () => {
+    const r = buildCensus({ topic: T, cities: [entry(city(fiveProjects('g')), { trust: { trusted: false, stale: [], problems: ['gate G4 did not pass'] } })], duties: {} });
+    expect(r.refused[0].reason).toMatch(/not trusted.*gate G4 did not pass/);
   });
   it('refuses a stale city and names the stale files', () => {
     const r = buildCensus({ topic: T, cities: [entry(city(fiveProjects('s')), { trust: { trusted: true, stale: ['full.json'] } })], duties: {} });
@@ -197,53 +221,56 @@ describe('buildCensus patterns', () => {
   });
 });
 
-describe('readTrust', () => {
-  const sha = (s: string) => createHash('sha256').update(s).digest('hex');
+describe('readTrust (delegates to checkTrust)', () => {
   const dir = () => mkdtempSync(join(tmpdir(), 'census-trust-'));
   it('a missing trust.json is untrusted and stale', () => {
-    expect(readTrust(dir())).toEqual({ trusted: false, stale: ['trust.json'] });
+    expect(readTrust(dir())).toEqual({ trusted: false, stale: ['trust.json'], problems: [] });
   });
-  it('matching hashes pass; a changed or missing file is stale', () => {
+  it('a complete passing trust file is trusted and fresh; a changed or missing file is stale', () => {
     const d = dir();
-    writeFileSync(join(d, 'full.json'), 'one');
-    writeFileSync(join(d, 'trust.json'), JSON.stringify({ trusted: true, hashes: { 'full.json': sha('one'), 'gone.json': sha('x') } }));
-    expect(readTrust(d)).toEqual({ trusted: true, stale: ['gone.json'] });
+    completeTrust(d, 'one', { extraHashes: { 'gone.json': sha256('x') } });
+    expect(readTrust(d)).toEqual({ trusted: true, stale: ['gone.json'], problems: [] });
     writeFileSync(join(d, 'full.json'), 'two');
     expect(readTrust(d).stale).toEqual(['full.json', 'gone.json']);
   });
   it('reads a trusted:false file as untrusted', () => {
     const d = dir();
-    writeFileSync(join(d, 'full.json'), 'one');
-    writeFileSync(join(d, 'trust.json'), JSON.stringify({ trusted: false, hashes: { 'full.json': sha('one') } }));
-    expect(readTrust(d)).toEqual({ trusted: false, stale: [] });
+    completeTrust(d, 'one', { trusted: false });
+    expect(readTrust(d)).toEqual({ trusted: false, stale: [], problems: [] });
   });
-  it('trusted with empty hashes is stale: full.json is not hashed', () => {
+  it('trusted with empty hashes is untrusted: the required files are not hashed', () => {
     const d = dir();
     writeFileSync(join(d, 'full.json'), 'one');
     writeFileSync(join(d, 'trust.json'), JSON.stringify({ trusted: true, hashes: {} }));
-    expect(readTrust(d).stale).toEqual(['full.json (not hashed)']);
+    const r = readTrust(d);
+    expect(r.trusted).toBe(false);
+    expect(r.stale).toContain('full.json (not hashed)');
+  });
+  it('a failed or missing gate makes it untrusted and is named in problems', () => {
+    const d = dir();
+    completeTrust(d, 'one', { failGate: 'G4' });
+    const r = readTrust(d);
+    expect(r.trusted).toBe(false);
+    expect(r.problems).toEqual(['gate G4 did not pass']);
   });
   it('an existing deep.json that is not hashed is stale; an absent one is not required', () => {
     const d = dir();
-    writeFileSync(join(d, 'full.json'), 'one');
-    writeFileSync(join(d, 'trust.json'), JSON.stringify({ trusted: true, hashes: { 'full.json': sha('one') } }));
+    completeTrust(d, 'one');
     expect(readTrust(d).stale).toEqual([]);
     writeFileSync(join(d, 'deep.json'), 'deep');
     expect(readTrust(d).stale).toEqual(['deep.json (not hashed)']);
   });
   it('confirmations.json is never hashed: adding or changing it keeps the city fresh', () => {
     const d = dir();
-    writeFileSync(join(d, 'full.json'), 'one');
-    writeFileSync(join(d, 'trust.json'), JSON.stringify({ trusted: true, hashes: { 'full.json': sha('one') } }));
+    completeTrust(d, 'one');
     writeFileSync(join(d, 'confirmations.json'), '{"confirmations":[]}');
-    expect(readTrust(d)).toEqual({ trusted: true, stale: [] });
+    expect(readTrust(d)).toEqual({ trusted: true, stale: [], problems: [] });
     writeFileSync(join(d, 'confirmations.json'), '{"confirmations":[],"x":1}');
-    expect(readTrust(d)).toEqual({ trusted: true, stale: [] });
+    expect(readTrust(d)).toEqual({ trusted: true, stale: [], problems: [] });
   });
   it('a hashes key that is absolute or climbs out of the folder is stale and never read', () => {
     const d = dir();
-    writeFileSync(join(d, 'full.json'), 'one');
-    writeFileSync(join(d, 'trust.json'), JSON.stringify({ trusted: true, hashes: { 'full.json': sha('one'), '../x.json': 'a', '/etc/hosts': 'b' } }));
+    completeTrust(d, 'one', { extraHashes: { '../x.json': 'a', '/etc/hosts': 'b' } });
     expect(readTrust(d).stale).toEqual(['../x.json (outside the city folder)', '/etc/hosts (outside the city folder)']);
   });
   it('a malformed trust.json is an input error', () => {
@@ -254,13 +281,12 @@ describe('readTrust', () => {
 });
 
 describe('runCensus (CLI)', () => {
-  const sha = (s: string) => createHash('sha256').update(s).digest('hex');
   function cityDir(root: string, name: string, trusted: boolean, items: InventoryItem[]): string {
     const d = join(root, name);
     mkdirSync(d);
     const body = JSON.stringify(city(items, name, name === 'a' ? 'place:1800001' : 'place:1800002'));
     writeFileSync(join(d, 'full.json'), body);
-    writeFileSync(join(d, 'trust.json'), JSON.stringify({ trusted, hashes: { 'full.json': sha(body) } }));
+    completeTrust(d, body, { trusted });
     return d;
   }
   it('writes the three tsv files with headers and exits 0 when a city is trusted', () => {

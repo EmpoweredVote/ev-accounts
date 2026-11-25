@@ -11,27 +11,24 @@
  * A city that is not trusted, or whose files changed since they were trusted, is refused and adds nothing.
  * Spec: docs/superpowers/specs/2026-11-24-local-inventory-gates-design.md ("How Stage L feeds Stages 0-5").
  *
- * The trust file shape below is defined here for now; a later task moves it.
+ * Trust is judged by trust.ts's checkTrust (one staleness implementation); readTrust only delegates.
  */
-import { createHash } from 'node:crypto';
 import { existsSync, readFileSync, realpathSync, statSync, writeFileSync } from 'node:fs';
-import { isAbsolute, join } from 'node:path';
+import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { gateForVote } from '../lib/gatePrescreen.js';
 import type { Vote } from '../lib/sourceStore.js';
 import { InventoryFileSchema, type InventoryFile, type InventoryItem } from './schema.js';
 import { ConfirmationsSchema, confirmedVotes, type Confirmations } from './confirm.js';
+import { checkTrust } from './trust.js';
 import { patterns as rollupPatterns, type Pattern } from './rollup.js';
 
-export interface TrustFile {
-  trusted: boolean;
-  /** Path relative to the city directory -> SHA-256 hex of the file when it was trusted. */
-  hashes: Record<string, string>;
-}
+export type { TrustFile } from './trust.js';
 
 export interface CityTrust {
   trusted: boolean;
   stale: string[];
+  problems?: string[];
 }
 
 export interface GateRow {
@@ -76,44 +73,29 @@ export interface Census {
 /** A problem with an input file: reported as one ERROR line, exit 2. */
 export class InputError extends Error {}
 
-const sha256 = (bytes: Buffer) => createHash('sha256').update(bytes).digest('hex');
-
-/**
- * Judge trust from the bytes the caller actually read: `read(rel)` returns a file's bytes or null.
- * full.json must be hashed, and deep.json too when it exists. confirmations.json is never hashed.
- * A hashes key that is absolute or climbs out of the folder is stale and is never read.
- */
-function trustFrom(cityDir: string, read: (rel: string) => Buffer | null): CityTrust {
-  const path = join(cityDir, 'trust.json');
-  if (!existsSync(path)) return { trusted: false, stale: ['trust.json'] };
-  let t: TrustFile;
-  try {
-    t = JSON.parse(readFileSync(path, 'utf8')) as TrustFile;
-  } catch (e) {
-    throw new InputError(`${path}: ${(e as Error).message.split('\n')[0]}`);
-  }
-  if (typeof t !== 'object' || t === null || typeof t.hashes !== 'object' || t.hashes === null) {
-    throw new InputError(`${path}: expected { trusted, hashes }`);
-  }
-  const stale: string[] = [];
-  const hashes = t.hashes;
-  for (const [rel, hash] of Object.entries(hashes)) {
-    if (isAbsolute(rel) || rel.split(/[\\/]/).includes('..')) { stale.push(`${rel} (outside the city folder)`); continue; }
-    const bytes = read(rel);
-    if (bytes === null || sha256(bytes) !== hash) stale.push(rel);
-  }
-  for (const rel of ['full.json', 'deep.json']) {
-    if (!(rel in hashes) && (rel === 'full.json' || read(rel) !== null)) stale.push(`${rel} (not hashed)`);
-  }
-  return { trusted: t.trusted === true, stale: stale.sort() };
-}
-
 const readOrNull = (dir: string) => (rel: string): Buffer | null => {
   const p = join(dir, rel);
   return existsSync(p) ? readFileSync(p) : null;
 };
 
-/** Re-hash every file trust.json names, and require full.json (and deep.json, if present) to be named. */
+/**
+ * Judge trust with trust.ts's checkTrust, the one staleness check, on the bytes `read` returns.
+ * A trust.json that exists but cannot be parsed is an input error.
+ */
+function trustFrom(cityDir: string, read: (rel: string) => Buffer | null): CityTrust {
+  const raw = read('trust.json');
+  if (raw !== null) {
+    try {
+      JSON.parse(raw.toString('utf8'));
+    } catch (e) {
+      throw new InputError(`${join(cityDir, 'trust.json')}: ${(e as Error).message.split('\n')[0]}`);
+    }
+  }
+  const r = checkTrust(cityDir, undefined, read);
+  return { trusted: r.trusted, stale: r.stale, problems: r.problems };
+}
+
+/** A city is usable only when this says trusted with nothing stale and no problems. */
 export function readTrust(cityDir: string): CityTrust {
   return trustFrom(cityDir, readOrNull(cityDir));
 }
@@ -146,7 +128,12 @@ export function buildCensus(input: CensusInput): Census {
 
   for (const c of input.cities) {
     const name = c.full.city.name;
-    if (c.trust.trusted !== true) { refused.push({ city: name, reason: 'not trusted: no passing trust file' }); continue; }
+    if (c.trust.trusted !== true) {
+      const why = [...(c.trust.problems ?? []), ...(c.trust.stale.length > 0 ? [`stale: ${c.trust.stale.join(', ')}`] : [])];
+      refused.push({ city: name, reason: `not trusted: ${why.length > 0 ? why.join('; ') : 'no passing trust file'}` });
+      continue;
+    }
+    if ((c.trust.problems ?? []).length > 0) { refused.push({ city: name, reason: `not trusted: ${c.trust.problems!.join('; ')}` }); continue; }
     if (c.trust.stale.length > 0) { refused.push({ city: name, reason: `stale: ${c.trust.stale.join(', ')} changed since it was trusted` }); continue; }
 
     const items = mergedItems(c.full, c.deep);
