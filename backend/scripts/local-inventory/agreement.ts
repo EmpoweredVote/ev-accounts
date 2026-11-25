@@ -21,7 +21,7 @@ import { mkdirSync, readFileSync, realpathSync, writeFileSync } from 'node:fs';
 import { dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { z } from 'zod';
-import type { InventoryFile, InventoryItem } from './schema.js';
+import { InventoryFileSchema, type InventoryItem } from './schema.js';
 import type { Draw } from './sample.js';
 
 export const MARKS = { none_kept: 0.95, same_topic: 0.9, same_kind: 0.9 } as const;
@@ -34,6 +34,13 @@ export const SecondTagsSchema = z.record(
   z.object({ subject: z.string(), topic_key: z.string().min(1), item_kind: z.enum(KINDS).optional() }),
 );
 export type SecondTags = z.infer<typeof SecondTagsSchema>;
+
+export const DrawSchema = z.object({
+  prereg_sha256: z.string(),
+  second_reader: z.object({ on_topic: z.array(z.string()), none_own_vote: z.array(z.string()), consent: z.array(z.string()) }),
+  hidden: z.array(z.string()),
+  hand_read: z.object({ seeded: z.string(), most_no: z.string() }),
+});
 
 export type Verdict = 'pass' | 'fail' | 'small — rule each disagreement' | 'not measured' | 'reported only';
 
@@ -85,6 +92,13 @@ export function agreement(
   const byId = new Map<string, InventoryItem>();
   for (const it of first) byId.set(it.id, it);
   const disagreements: Disagreement[] = [];
+
+  // Every drawn id must be in the first reader's set, or the denominators would shrink without a signal.
+  const drawn = [...draw.second_reader.on_topic, ...draw.second_reader.none_own_vote, ...draw.second_reader.consent, ...draw.hidden];
+  const absent = [...new Set(drawn.filter((id) => !byId.has(id)))];
+  if (absent.length > 0) {
+    throw new Error(`agreement: ${absent.length} drawn id(s) are absent from the first-reader files: ${absent.join(', ')}`);
+  }
 
   // none_kept (pass 1)
   const noneIds = [...draw.second_reader.none_own_vote, ...draw.second_reader.consent].filter((id) => byId.get(id)?.topic_key === 'none');
@@ -166,6 +180,8 @@ export function renderAgreement(r: AgreementResult): string {
   return lines.join('\n');
 }
 
+class FileError extends Error {}
+
 export interface RunAgreementOptions {
   first: string[];
   draw: string;
@@ -178,13 +194,33 @@ export interface RunAgreementOptions {
 /** The CLI body. Returns an exit code: 0 pass, 1 not passed. Throws on a missing drawn id. */
 export function runAgreement(opts: RunAgreementOptions): number {
   const read = (p: string) => JSON.parse(readFileSync(p, 'utf8')) as unknown;
-  const byId = new Map<string, InventoryItem>();
-  for (const p of opts.first) for (const it of (read(p) as InventoryFile).items) byId.set(it.id, it);
-  const draw = read(opts.draw) as Draw;
-  const pass1 = SecondTagsSchema.parse(read(opts.pass1));
-  const pass2 = SecondTagsSchema.parse(read(opts.pass2));
-  const resolved = opts.resolved ? z.array(z.string()).parse(read(opts.resolved)) : [];
-  const r = agreement([...byId.values()], draw, pass1, pass2, resolved);
+  const load = <T>(p: string, schema: z.ZodType<T>): T => {
+    let raw: unknown;
+    try {
+      raw = read(p);
+    } catch (e) {
+      throw new FileError(`${p}: cannot read as JSON (${(e as Error).message})`);
+    }
+    const parsed = schema.safeParse(raw);
+    if (!parsed.success) {
+      throw new FileError(`${p}: ${parsed.error.issues.slice(0, 3).map((i) => `${i.path.join('.') || '(root)'}: ${i.message}`).join('; ')}`);
+    }
+    return parsed.data;
+  };
+  let r: AgreementResult;
+  try {
+    const byId = new Map<string, InventoryItem>();
+    for (const p of opts.first) for (const it of load(p, InventoryFileSchema).items) byId.set(it.id, it);
+    const draw = load(opts.draw, DrawSchema);
+    const pass1 = load(opts.pass1, SecondTagsSchema);
+    const pass2 = load(opts.pass2, SecondTagsSchema);
+    const resolved = opts.resolved ? load(opts.resolved, z.array(z.string())) : [];
+    r = agreement([...byId.values()], draw, pass1, pass2, resolved);
+  } catch (e) {
+    if (!(e instanceof FileError)) throw e;
+    console.error(`ERROR: ${e.message}`);
+    return 1;
+  }
   mkdirSync(dirname(opts.out), { recursive: true });
   writeFileSync(opts.out, renderAgreement(r));
   for (const f of r.figures) console.log(`${f.name}: ${f.agree} of ${f.of} — ${f.verdict}`);

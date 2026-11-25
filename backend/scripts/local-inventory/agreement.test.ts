@@ -150,6 +150,7 @@ describe('agreement', () => {
     const b = build();
     b.pass1['t0'].topic_key = 'taxes';
     b.draw.hidden = ['h0', 'h1', 'h2'];
+    for (const id of b.draw.hidden) b.items.push(item(id, { topic_key: 'none' }));
     b.pass2['h0'] = { subject: 's', topic_key: 'none' };
     b.pass2['h1'] = { subject: 's', topic_key: 'taxes' };
     const r = agreement(b.items, b.draw, b.pass1, b.pass2);
@@ -173,6 +174,60 @@ describe('agreement', () => {
     expect(md).toMatch(/same_kind.*40 of 40/);
     expect(md.split('\n').some((l) => /overall|blended|total agreement/i.test(l))).toBe(false);
     expect(md).toMatch(/n\d+/); // the disagreement list names ids
+  });
+});
+
+describe('agreement input checks', () => {
+  it('throws naming every drawn id that is absent from the first reader set', () => {
+    const b = build();
+    b.draw.hidden = ['hx'];
+    const missing = ['n1', 't2', 'hx'];
+    const items = b.items.filter((i) => i.id !== 'n1' && i.id !== 't2');
+    b.draw.second_reader.consent.push('cx');
+    let msg = '';
+    try {
+      agreement(items, b.draw, b.pass1, b.pass2);
+    } catch (e) {
+      msg = (e as Error).message;
+    }
+    for (const id of [...missing, 'cx']) expect(msg).toContain(id);
+  });
+
+  it('resolved cannot rescue a fail on a stratum of 20 or more', () => {
+    const b = build({ topicAgree: 30 });
+    const dis = agreement(b.items, b.draw, b.pass1, b.pass2).disagreements.map((d) => d.id);
+    const r = agreement(b.items, b.draw, b.pass1, b.pass2, dis);
+    expect(fig(r, 'same_topic').verdict).toBe('fail');
+    expect(r.ok).toBe(false);
+  });
+
+  it('a stray id in resolved changes nothing', () => {
+    const b = build({ topicTotal: 17, kindDisagree: 1 });
+    const r = agreement(b.items, b.draw, b.pass1, b.pass2, ['t5', 'nope']);
+    expect(r.ok).toBe(false);
+    expect(agreement(b.items, b.draw, b.pass1, b.pass2)).toEqual(r);
+  });
+
+  it('runAgreement exits 1 naming a malformed first-reader file', () => {
+    const dir = mkdtempSync(join(tmpdir(), 'agr-bad-'));
+    const bad = join(dir, 'badfull.json');
+    writeFileSync(bad, JSON.stringify({ items: [] }));
+    const b = build();
+    const w = (n: string, v: unknown) => {
+      const p = join(dir, n);
+      writeFileSync(p, JSON.stringify(v));
+      return p;
+    };
+    const errs: string[] = [];
+    const orig = console.error;
+    console.error = (m: string) => errs.push(String(m));
+    try {
+      const rc = runAgreement({ first: [bad], draw: w('d.json', b.draw), pass1: w('p1.json', b.pass1), pass2: w('p2.json', b.pass2), out: join(dir, 'o.md') });
+      expect(rc).toBe(1);
+    } finally {
+      console.error = orig;
+    }
+    expect(errs.join('\n')).toContain('badfull.json');
   });
 });
 
