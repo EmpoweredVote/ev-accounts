@@ -16,6 +16,11 @@ export interface GateOpts {
   higherLawDuty: boolean;
   /** The instrument covers more than one subject. */
   multiSubject: boolean;
+  /**
+   * The body is a city council (LR1): take the small-body branch whatever the size, so consent gates at
+   * any size, a unanimous vote is not "near-unanimous", and a higher-law duty gates. Default: off.
+   */
+  cityCouncil?: boolean;
 }
 
 /** Bodies this size or smaller are "small": every member's vote is a personal choice, so process gates apply. */
@@ -27,7 +32,7 @@ const NEAR_UNANIMOUS_NO_SHARE = 0.1;
 export function gateForVote(v: Vote, opts: GateOpts): string | null {
   if (opts.multiSubject) return 'multi-subject';
   const size = v.body_size ?? v.yes + v.no + (v.absent ?? 0);
-  if (size <= SMALL_BODY) {
+  if (opts.cityCouncil === true || size <= SMALL_BODY) {
     if (v.kind === 'consent' || v.kind === 'en-bloc' || !opts.ownMotion) return 'consent';
     if (opts.higherLawDuty) return 'higher-law-duty';
     return null;

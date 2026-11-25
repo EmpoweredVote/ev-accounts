@@ -1,0 +1,224 @@
+/**
+ * census.ts — the census a later research stage (Stage 0) uses, built only from trusted cities.
+ *
+ *   npx tsx scripts/local-inventory/census.ts --topic <key> --city <abs dir>... --duties <abs json> --out <abs dir>
+ *
+ * A city directory holds full.json, optionally deep.json and confirmations.json, and trust.json.
+ * Reads the trusted cities' `record` items on one topic and writes:
+ *   gates.tsv    one row per on-topic record, with the gate (LR1, LR4) that applies to it;
+ *   records.tsv  one row per member who voted yes or no on an ungated `policy` record (LR2);
+ *   patterns.tsv per-member patterns from `project` records (LR3), confirmed ones only.
+ * A city that is not trusted, or whose files changed since they were trusted, is refused and adds nothing.
+ * Spec: docs/superpowers/specs/2026-11-24-local-inventory-gates-design.md ("How Stage L feeds Stages 0-5").
+ *
+ * The trust file shape below is defined here for now; a later task moves it.
+ */
+import { createHash } from 'node:crypto';
+import { existsSync, readFileSync, realpathSync, writeFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { gateForVote } from '../lib/gatePrescreen.js';
+import type { Vote } from '../lib/sourceStore.js';
+import { InventoryFileSchema, type InventoryFile, type InventoryItem } from './schema.js';
+import { ConfirmationsSchema, confirmedVotes, type Confirmations } from './confirm.js';
+import { patterns as rollupPatterns, type Pattern } from './rollup.js';
+
+export interface TrustFile {
+  trusted: boolean;
+  /** Path relative to the city directory -> SHA-256 hex of the file when it was trusted. */
+  hashes: Record<string, string>;
+}
+
+export interface CityTrust {
+  trusted: boolean;
+  stale: string[];
+}
+
+export interface GateRow {
+  instrument_id: string;
+  vote_date: string;
+  body: string;
+  motion: string;
+  kind: 'consent' | 'action-item';
+  yes: number;
+  no: number;
+  absent: number;
+  body_size: number;
+  own_motion: boolean;
+  higher_law_duty: boolean;
+  multi_subject: boolean;
+  gate: string;
+  note: string;
+}
+
+export interface CensusRecord {
+  item_id: string;
+  city: string;
+  date: string;
+  member: string;
+  vote: 'yes' | 'no';
+}
+
+export interface CensusInput {
+  topic: string;
+  cities: { dir: string; full: InventoryFile; deep: InventoryFile | null; conf: Confirmations | null; trust: CityTrust }[];
+  /** Item id -> the body was carrying out a duty a higher law set. */
+  duties: Record<string, boolean>;
+}
+
+export interface Census {
+  refused: { city: string; reason: string }[];
+  gates: GateRow[];
+  records: CensusRecord[];
+  patterns: Pattern[];
+}
+
+const sha256 = (path: string) => createHash('sha256').update(readFileSync(path)).digest('hex');
+
+/** Re-hash every file trust.json names. Changed or missing files are stale. No trust.json: untrusted. */
+export function readTrust(cityDir: string): CityTrust {
+  const path = join(cityDir, 'trust.json');
+  if (!existsSync(path)) return { trusted: false, stale: ['trust.json'] };
+  const t = JSON.parse(readFileSync(path, 'utf8')) as TrustFile;
+  const stale: string[] = [];
+  for (const [rel, hash] of Object.entries(t.hashes ?? {})) {
+    const p = join(cityDir, rel);
+    if (!existsSync(p) || sha256(p) !== hash) stale.push(rel);
+  }
+  return { trusted: t.trusted === true, stale: stale.sort() };
+}
+
+/** Full and deep passes may overlap: one copy per id, preferring the copy whose text was read. */
+function mergedItems(full: InventoryFile, deep: InventoryFile | null): InventoryItem[] {
+  const out = new Map<string, InventoryItem>();
+  for (const f of deep ? [full, deep] : [full]) {
+    for (const it of f.items) {
+      const held = out.get(it.id);
+      if (!held || (!held.text_read && it.text_read)) out.set(it.id, it);
+    }
+  }
+  return [...out.values()];
+}
+
+const count = (it: InventoryItem, v: string) => it.members.filter((m) => m.vote === v).length;
+
+/** The gateForVote shape for one item, using only the fields it reads. */
+function asVote(it: InventoryItem, kind: 'consent' | 'action-item'): Vote {
+  return { date: it.date, body: it.body, motion: it.title, kind, yes: count(it, 'yes'), no: count(it, 'no'), absent: count(it, 'absent'), body_size: it.members.length, members: [] };
+}
+
+export function buildCensus(input: CensusInput): Census {
+  const refused: Census['refused'] = [];
+  const gates: GateRow[] = [];
+  const records: CensusRecord[] = [];
+  const trustedFiles: InventoryFile[] = [];
+  let conf: Confirmations | null = null;
+
+  for (const c of input.cities) {
+    const name = c.full.city.name;
+    if (c.trust.trusted !== true) { refused.push({ city: name, reason: 'not trusted: no passing trust file' }); continue; }
+    if (c.trust.stale.length > 0) { refused.push({ city: name, reason: `stale: ${c.trust.stale.join(', ')} changed since it was trusted` }); continue; }
+
+    const items = mergedItems(c.full, c.deep);
+    // Patterns read the files, so give them only items that are not gated here (consent, higher-law duty).
+    const kept = (it: InventoryItem) => it.record_type !== 'CONSENT' && input.duties[it.id] !== true;
+    trustedFiles.push({ ...c.full, items: c.full.items.filter(kept) });
+    if (c.deep) trustedFiles.push({ ...c.deep, items: c.deep.items.filter(kept) });
+    if (c.conf) conf = { confirmations: [...(conf?.confirmations ?? []), ...c.conf.confirmations] };
+
+    for (const it of items) {
+      if (it.status !== 'record' || it.topic_key !== input.topic) continue;
+      const kind = it.record_type === 'CONSENT' ? 'consent' : 'action-item';
+      const ownMotion = it.own_item?.confirmed === true;
+      const duty = input.duties[it.id] === true;
+      const cv = confirmedVotes(it, c.conf);
+      let gate = cv.confirmed ? '' : 'unconfirmed-roll-call';
+      if (gate === '') gate = gateForVote(asVote(it, kind), { ownMotion, higherLawDuty: duty, multiSubject: false, cityCouncil: true }) ?? '';
+      let note = 'single-subject not yet judged';
+      if (it.item_kind === 'step') note = 'step — never a record';
+      else if (it.item_kind === 'statement') note = 'statement — sponsors only (LR5)';
+      if (cv.mismatch.length > 0) note += `; ${cv.mismatch.join('; ')}`;
+      gates.push({
+        instrument_id: it.id, vote_date: it.date, body: it.body, motion: it.title, kind,
+        yes: count(it, 'yes'), no: count(it, 'no'), absent: count(it, 'absent'), body_size: it.members.length,
+        own_motion: ownMotion, higher_law_duty: duty, multi_subject: false, gate, note,
+      });
+      if (gate === '' && it.item_kind === 'policy' && it.record_type === 'ACTION_ITEM_NAMED') {
+        for (const m of it.members) {
+          if (m.vote === 'yes' || m.vote === 'no') records.push({ item_id: it.id, city: name, date: it.date, member: m.name, vote: m.vote });
+        }
+      }
+    }
+  }
+
+  const patterns = rollupPatterns(trustedFiles, conf).filter((p) => p.topic_key === input.topic && !p.provisional);
+  return { refused, gates, records, patterns };
+}
+
+// ---------- CLI ----------
+
+const GATE_COLUMNS: (keyof GateRow)[] = ['instrument_id', 'vote_date', 'body', 'motion', 'kind', 'yes', 'no', 'absent', 'body_size', 'own_motion', 'higher_law_duty', 'multi_subject', 'gate', 'note'];
+const RECORD_COLUMNS: (keyof CensusRecord)[] = ['item_id', 'city', 'date', 'member', 'vote'];
+const PATTERN_COLUMNS: (keyof Pattern)[] = ['city', 'topic_key', 'member', 'yes', 'no', 'cast'];
+
+function tsv<T>(columns: (keyof T)[], rows: T[]): string {
+  const cell = (v: unknown) => String(v ?? '').replace(/[\t\r\n]+/g, ' ');
+  return [columns.join('\t'), ...rows.map((r) => columns.map((c) => cell(r[c])).join('\t'))].join('\n') + '\n';
+}
+
+function readJson(path: string): unknown {
+  return JSON.parse(readFileSync(path, 'utf8'));
+}
+
+/** Returns the exit code: 0 ok, 1 every city refused, 2 bad usage. */
+export function runCensus(args: string[]): number {
+  const argv = [...args];
+  const take = (flag: string): string | undefined => {
+    const i = argv.indexOf(flag);
+    if (i === -1) return undefined;
+    const [, v] = argv.splice(i, 2);
+    return v;
+  };
+  const dirs: string[] = [];
+  for (let d = take('--city'); d !== undefined; d = take('--city')) dirs.push(d);
+  const topic = take('--topic');
+  const dutiesPath = take('--duties');
+  const out = take('--out');
+  if (!topic || !dutiesPath || !out || dirs.length === 0 || argv.length > 0) {
+    console.error('usage: census.ts --topic <key> --city <abs dir>... --duties <abs json> --out <abs dir>');
+    return 2;
+  }
+  const duties = readJson(dutiesPath) as Record<string, boolean>;
+
+  const cities: CensusInput['cities'] = [];
+  const refused: Census['refused'] = [];
+  for (const dir of dirs) {
+    try {
+      const full = InventoryFileSchema.parse(readJson(join(dir, 'full.json')));
+      const deepPath = join(dir, 'deep.json');
+      const deep = existsSync(deepPath) ? InventoryFileSchema.parse(readJson(deepPath)) : null;
+      const confPath = join(dir, 'confirmations.json');
+      const conf = existsSync(confPath) ? ConfirmationsSchema.parse(readJson(confPath)) : null;
+      cities.push({ dir, full, deep, conf, trust: readTrust(dir) });
+    } catch (e) {
+      refused.push({ city: dir, reason: `files could not be read: ${(e as Error).message.split('\n')[0]}` });
+    }
+  }
+  const r = buildCensus({ topic, cities, duties });
+  refused.push(...r.refused);
+  for (const x of refused) console.log(`REFUSED ${x.city}: ${x.reason}`);
+  if (refused.length === dirs.length) {
+    console.error('every city was refused; nothing written');
+    return 1;
+  }
+  writeFileSync(join(out, 'gates.tsv'), tsv(GATE_COLUMNS, r.gates));
+  writeFileSync(join(out, 'records.tsv'), tsv(RECORD_COLUMNS, r.records));
+  writeFileSync(join(out, 'patterns.tsv'), tsv(PATTERN_COLUMNS, r.patterns));
+  const gated = r.gates.filter((g) => g.gate !== '').length;
+  console.log(`${dirs.length - refused.length} of ${dirs.length} city(ies) read; ${r.gates.length} gate row(s) (${gated} gated); ${r.records.length} record row(s); ${r.patterns.length} pattern(s) -> ${out}`);
+  return 0;
+}
+
+// Compare real paths, so that running through a symlink still runs the CLI.
+const invoked = process.argv[1] ? realpathSync(process.argv[1]) : '';
+if (invoked === realpathSync(fileURLToPath(import.meta.url))) process.exit(runCensus(process.argv.slice(2)));
