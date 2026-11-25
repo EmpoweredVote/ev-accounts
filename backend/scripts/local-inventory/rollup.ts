@@ -11,9 +11,9 @@
  *  - a uniform answer (every vote unanimous, or nothing found where the record was read) prints a
  *    warning, because a uniform answer may be a broken collector.
  */
-import { readFileSync, writeFileSync } from 'node:fs';
-import { pathToFileURL } from 'node:url';
-import { InventoryFileSchema, type InventoryFile, type InventoryItem } from './schema.js';
+import { readFileSync, realpathSync, writeFileSync } from 'node:fs';
+import { fileURLToPath } from 'node:url';
+import { validateInventory, type InventoryFile, type InventoryItem } from './schema.js';
 
 export interface Cell {
   city: string;
@@ -47,13 +47,17 @@ export interface Rollup {
   patterns: { city: string; topic_key: string; member: string; yes: number; no: number; project_items: number }[];
 }
 
-const cityLabel = (f: InventoryFile) => `${f.city.name}`;
-
 export function rollup(files: InventoryFile[]): Rollup {
+  // Group by scope, never by name: two cities can share a name, and merging them would let one
+  // city's read record hide the other's blocked one.
+  const byScope = new Map<string, InventoryFile[]>();
+  for (const f of files) byScope.set(f.city.scope, [...(byScope.get(f.city.scope) ?? []), f]);
+  const nameCount = new Map<string, number>();
+  for (const fs of byScope.values()) nameCount.set(fs[0].city.name, (nameCount.get(fs[0].city.name) ?? 0) + 1);
   const byCity = new Map<string, InventoryFile[]>();
-  for (const f of files) {
-    const k = cityLabel(f);
-    byCity.set(k, [...(byCity.get(k) ?? []), f]);
+  for (const fs of byScope.values()) {
+    const c = fs[0].city;
+    byCity.set((nameCount.get(c.name) ?? 0) > 1 ? `${c.name}, ${c.state}` : c.name, fs);
   }
 
   const cells: Cell[] = [];
@@ -64,7 +68,13 @@ export function rollup(files: InventoryFile[]): Rollup {
   for (const [city, cityFiles] of byCity) {
     // De-duplicate items by id (full and deep passes may overlap) and coverage by url.
     const items = new Map<string, InventoryItem>();
-    for (const f of cityFiles) for (const it of f.items) if (!items.has(it.id)) items.set(it.id, it);
+    // The same item can sit in two passes. Keep the copy whose text was read, whatever the file order.
+    for (const f of cityFiles) {
+      for (const it of f.items) {
+        const held = items.get(it.id);
+        if (!held || (!held.text_read && it.text_read)) items.set(it.id, it);
+      }
+    }
     const coverage = new Map<string, InventoryFile['coverage'][number]>();
     for (const f of cityFiles) for (const c of f.coverage) if (!coverage.has(c.url)) coverage.set(c.url, c);
 
@@ -90,6 +100,7 @@ export function rollup(files: InventoryFile[]): Rollup {
     const noneCount = new Map<string, number>();
     let namedTotal = 0;
     let namedSplit = 0;
+    let namedUnknown = 0;
 
     for (const it of items.values()) {
       const c = get(it.topic_key);
@@ -101,7 +112,7 @@ export function rollup(files: InventoryFile[]): Rollup {
       namedTotal += 1;
       if (it.split === true) { c.named_split += 1; namedSplit += 1; }
       else if (it.split === false) c.named_unanimous += 1;
-      else c.named_unknown += 1;
+      else { c.named_unknown += 1; namedUnknown += 1; }
       const yes = it.members.filter((m) => m.vote === 'yes').length;
       const no = it.members.filter((m) => m.vote === 'no').length;
       if (yes + no > 0 && no / (yes + no) >= 0.1) c.named_ten_pct_against += 1;
@@ -138,7 +149,7 @@ export function rollup(files: InventoryFile[]): Rollup {
 
     const warnings: string[] = [];
     if (council === 'read' && items.size === 0) warnings.push('council record read but zero items');
-    if (namedTotal > 0 && namedSplit === 0) warnings.push('all named votes unanimous');
+    if (namedTotal > 0 && namedSplit === 0 && namedUnknown === 0) warnings.push('all named votes unanimous');
     if (council === 'read' && items.size > 0 && namedTotal === 0) warnings.push('items found but no named, text-read record');
     if (coverage.size === 0) warnings.push('no coverage collected');
     city_notes.push({ city, council, warnings: warnings.filter((w) => w !== 'no coverage collected' || council === 'read') });
@@ -149,6 +160,8 @@ export function rollup(files: InventoryFile[]): Rollup {
   patterns.sort((a, b) => a.city.localeCompare(b.city) || a.topic_key.localeCompare(b.topic_key) || a.member.localeCompare(b.member));
   return { cells, none_subjects, city_notes, patterns };
 }
+
+const esc = (s: string) => s.replace(/\|/g, '\\|');
 
 export function renderMarkdown(r: Rollup): string {
   const blocked = new Set(r.city_notes.filter((n) => n.council === 'blocked').map((n) => n.city));
@@ -170,10 +183,10 @@ export function renderMarkdown(r: Rollup): string {
   }
   out.push('', '## Subjects that fit no topic', '');
   out.push('| City | Subject | Items |', '|---|---|---|');
-  for (const n of r.none_subjects) out.push(`| ${n.city} | ${n.subject} | ${n.items} |`);
+  for (const n of r.none_subjects) out.push(`| ${esc(n.city)} | ${esc(n.subject)} | ${n.items} |`);
   out.push('', '## Patterns: votes on single-project items', '');
   out.push('| City | Topic | Member | Voted yes | Project items in the file |', '|---|---|---|---|---|');
-  for (const p of r.patterns) out.push(`| ${p.city} | ${p.topic_key} | ${p.member} | ${p.yes} of ${p.yes + p.no} | ${p.project_items} |`);
+  for (const p of r.patterns) out.push(`| ${esc(p.city)} | ${p.topic_key} | ${esc(p.member)} | ${p.yes} of ${p.yes + p.no} | ${p.project_items} |`);
   out.push('', '## City notes', '');
   out.push('| City | Council record | Warnings |', '|---|---|---|');
   for (const n of r.city_notes) out.push(`| ${n.city} | ${n.council} | ${n.warnings.join('; ') || 'none'} |`);
@@ -181,22 +194,38 @@ export function renderMarkdown(r: Rollup): string {
 }
 
 function main(argv: string[]): number {
-  const i = argv.indexOf('--out');
-  if (i === -1 || !argv[i + 1]) {
-    console.error('usage: rollup.ts --out <REPORT-table.md> <file>...');
+  const take = (flag: string): string | undefined => {
+    const i = argv.indexOf(flag);
+    if (i === -1) return undefined;
+    const [, v] = argv.splice(i, 2);
+    return v;
+  };
+  const out = take('--out');
+  const topicsPath = take('--topics');
+  if (!out || !topicsPath || argv.length === 0) {
+    console.error('usage: rollup.ts --topics <topics.json> --out <REPORT-table.md> <file>...');
     return 2;
   }
-  const paths = argv.filter((_, n) => n !== i && n !== i + 1);
-  if (paths.length === 0) {
-    console.error('no inventory files given');
-    return 2;
+  const topics = JSON.parse(readFileSync(topicsPath, 'utf8')) as string[];
+  // Never roll up a file the validator would refuse: the table would carry its faults silently.
+  const files: InventoryFile[] = [];
+  for (const p of argv) {
+    const data: unknown = JSON.parse(readFileSync(p, 'utf8'));
+    const v = validateInventory(data, topics);
+    if (!v.ok) {
+      console.error(`FAIL  ${p}`);
+      for (const e of v.errors.slice(0, 20)) console.error(`      ${e}`);
+      return 1;
+    }
+    files.push(data as InventoryFile);
   }
-  const files = paths.map((p) => InventoryFileSchema.parse(JSON.parse(readFileSync(p, 'utf8'))));
   const r = rollup(files);
-  writeFileSync(argv[i + 1], renderMarkdown(r));
-  console.log(`${files.length} file(s), ${r.city_notes.length} city(ies), ${r.cells.length} city x topic row(s) -> ${argv[i + 1]}`);
+  writeFileSync(out, renderMarkdown(r));
+  console.log(`${files.length} file(s), ${r.city_notes.length} city(ies), ${r.cells.length} city x topic row(s) -> ${out}`);
   for (const n of r.city_notes) for (const w of n.warnings) console.log(`WARNING ${n.city}: ${w}`);
   return 0;
 }
 
-if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) process.exit(main(process.argv.slice(2)));
+// Compare real paths, so that running through a symlink still runs the CLI.
+const invoked = process.argv[1] ? realpathSync(process.argv[1]) : '';
+if (invoked === realpathSync(fileURLToPath(import.meta.url))) process.exit(main(process.argv.slice(2)));

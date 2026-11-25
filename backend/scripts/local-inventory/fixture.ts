@@ -20,7 +20,7 @@ export function fixture(): InventoryFile {
         instrument: 'ordinance',
         record_type: 'ACTION_ITEM_NAMED',
         split: true,
-        tally: '5-4',
+        tally: '1-1',
         members: [
           { name: 'Ann Alpha', vote: 'yes' },
           { name: 'Bob Beta', vote: 'no' },

@@ -147,4 +147,33 @@ describe('rollup', () => {
     ]);
     expect(renderMarkdown(r)).toContain('| Testville | residential-zoning | Bob Beta | 1 of 2 | 3 |');
   });
+  it('keeps two cities with the same name apart, and a blocked one stays blocked', () => {
+    const a = fixture();
+    const b = fixture();
+    b.city = { name: 'Testville', state: 'MO', scope: 'place:2900001' };
+    b.council_source = 'blocked';
+    b.items = [];
+    b.coverage = [];
+    const r = rollup([a, b]);
+    expect(r.city_notes.map((n) => [n.city, n.council])).toEqual([['Testville, IN', 'read'], ['Testville, MO', 'blocked']]);
+    expect(renderMarkdown(r)).toContain('| Testville, MO | (all) | blocked |');
+  });
+
+  it('prefers the copy whose text was read when the same id is in two files, in either order', () => {
+    const unread = fixture();
+    unread.items[0].text_read = false;
+    const read = fixture();
+    read.pass = 'deep';
+    for (const files of [[unread, read], [read, unread]]) {
+      const c = cell(rollup(files), 'Testville', 'residential-zoning')!;
+      expect(c.named_split).toBe(1);
+      expect(c.text_not_read).toBe(0);
+    }
+  });
+
+  it('does not call votes unanimous when a split is unknown', () => {
+    const f = fixture();
+    f.items[0].split = null;
+    expect(rollup([f]).city_notes[0].warnings).not.toContain('all named votes unanimous');
+  });
 });

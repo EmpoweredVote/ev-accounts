@@ -34,7 +34,7 @@ From `backend/`, with absolute paths:
 
 ```bash
 npx tsx scripts/local-inventory/validate.ts --topics <abs topics.json> <abs full.json> [<abs deep.json>]
-npx tsx scripts/local-inventory/rollup.ts --out <abs REPORT-table.md> <abs file>...
+npx tsx scripts/local-inventory/rollup.ts --topics <abs topics.json> --out <abs REPORT-table.md> <abs file>...
 ```
 
 `validate.ts` exits 1 and names each problem. `rollup.ts` prints a `WARNING` line for any city whose answer is

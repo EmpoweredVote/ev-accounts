@@ -85,4 +85,27 @@ describe('validateInventory', () => {
     expect(r.ok).toBe(false);
     expect(r.errors[0]).toContain('duplicate');
   });
+  it('rejects a named record whose split flag contradicts its members', () => {
+    const f = fixture(); // one yes, one no
+    f.items[0].split = false;
+    const r = validateInventory(f, TOPICS);
+    expect(r.ok).toBe(false);
+    expect(r.errors[0]).toContain('split');
+  });
+
+  it('rejects a named record whose plain "Y-N" tally does not match its members', () => {
+    const f = fixture();
+    f.items[0].tally = '8-1'; // only two members listed
+    const r = validateInventory(f, TOPICS);
+    expect(r.ok).toBe(false);
+    expect(r.errors[0]).toContain('tally');
+  });
+
+  it('rejects a file that claims the council record was read but holds no items', () => {
+    const f = fixture();
+    f.items = [];
+    const r = validateInventory(f, TOPICS);
+    expect(r.ok).toBe(false);
+    expect(r.errors[0]).toContain('no items');
+  });
 });

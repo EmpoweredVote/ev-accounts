@@ -115,6 +115,10 @@ export function validateInventory(file: unknown, topicKeys: string[]): Validatio
     errors.push(`council_source: "blocked" but ${f.items.length} item(s) present — set it to "read"`);
   }
 
+  if (f.council_source === 'read' && f.items.length === 0) {
+    errors.push('council_source: "read" but the file holds no items — collect them, or set it to "blocked"');
+  }
+
   const seen = new Set<string>();
   for (const it of f.items) {
     if (seen.has(it.id)) errors.push(`${it.id}: duplicate id in this file`);
@@ -126,6 +130,16 @@ export function validateInventory(file: unknown, topicKeys: string[]): Validatio
     }
     if (it.record_type === 'ACTION_ITEM_NAMED') {
       if (it.members.length === 0) errors.push(`${it.id}: ACTION_ITEM_NAMED needs members`);
+      const yes = it.members.filter((m) => m.vote === 'yes').length;
+      const no = it.members.filter((m) => m.vote === 'no').length;
+      if (it.members.length > 0 && it.split !== null && it.split !== no > 0) {
+        errors.push(`${it.id}: split is ${it.split} but the members show ${no} No vote(s)`);
+      }
+      // A plain "Y-N" tally must agree with the members listed, or the list is partial.
+      const plain = /^\s*(\d+)\s*-\s*(\d+)\s*$/.exec(it.tally ?? '');
+      if (plain && it.members.length > 0 && (Number(plain[1]) !== yes || Number(plain[2]) !== no)) {
+        errors.push(`${it.id}: tally "${it.tally}" does not match the members listed (${yes} yes, ${no} no)`);
+      }
       if (it.names_from === 'reader summary' || it.names_from === 'news') {
         errors.push(`${it.id}: names_from "${it.names_from}" cannot support ACTION_ITEM_NAMED — re-read the record`);
       }
