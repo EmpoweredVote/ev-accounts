@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { fixture, memStore, strictFixture } from './fixture.js';
-import { compareCopies, isRecord, validateInventory } from './schema.js';
+import { compareCopies, COPY_PROVENANCE_FIELDS, isRecord, validateInventory } from './schema.js';
 import type { RosterFile } from './roster.js';
 
 const TOPICS = ['residential-zoning', 'housing'];
@@ -376,4 +376,52 @@ describe('compareCopies (G1: a full and a deep copy of one id must agree)', () =
     const e = compareCopies([full, deep], roster);
     expect(e.join('\n')).toMatch(/"Smith"/);
   });
+  // Fix wave 3, Important 1: every field a gate, the second reader, the census or a pattern reads must agree.
+  const fields: [string, (it: ReturnType<typeof pair>['deep']['items'][number]) => void][] = [
+    ['topic_key', (it) => { it.topic_key = 'housing'; }],
+    ['item_kind', (it) => { it.item_kind = 'project'; }],
+    ['status', (it) => { it.status = 'lead'; }],
+    ['date', (it) => { it.date = '2026-06-11'; }],
+    ['title', (it) => { it.title = 'Another title'; }],
+    ['deciding_quote', (it) => { it.deciding_quote = 'Another quote.'; }],
+    ['own_item', (it) => { it.own_item = { confirmed: false, source: '' }; }],
+    ['body', (it) => { it.body = 'Board of Works'; }],
+    ['tally', (it) => { it.tally = '2-0'; }],
+    ['split', (it) => { it.split = false; }],
+    ['record_type', (it) => { it.record_type = 'ACTION_ITEM_TALLY'; }],
+  ];
+  for (const [field, change] of fields) {
+    it(`copies that differ only in ${field} are an error naming the id and the field`, () => {
+      const { full, deep } = pair();
+      change(deep.items[0]);
+      const e = compareCopies([full, deep]);
+      expect(e).toHaveLength(1);
+      expect(e[0]).toContain(full.items[0].id);
+      expect(e[0]).toContain(`differ in ${field}`);
+    });
+  }
+  it('copies that differ only in a derived mark are an error naming derived', () => {
+    const { full, deep } = pair();
+    deep.items[0].members[0].derived = true;
+    const e = compareCopies([full, deep]);
+    expect(e).toHaveLength(1);
+    expect(e[0]).toMatch(/differ in derived/);
+  });
+  it('the item_kind project-vs-policy break of the review is caught with a roster too', () => {
+    const { full, deep, roster } = smiths();
+    deep.items[0].members = structuredClone(full.items[0].members);
+    deep.items[0].item_kind = 'project';
+    expect(compareCopies([full, deep], roster).join('\n')).toMatch(/differ in item_kind \("policy" vs "project"\)/);
+  });
+  it('fields that only say where a copy was collected from may differ, and are named in one constant', () => {
+    expect([...COPY_PROVENANCE_FIELDS].sort()).toEqual(['names_from', 'notes', 'text_store_path', 'url_item', 'url_minutes']);
+    const { full, deep } = pair();
+    deep.items[0].url_item = 'https://example.gov/elsewhere';
+    deep.items[0].url_minutes = null;
+    deep.items[0].names_from = 'page text';
+    deep.items[0].notes = 'found again on the deep pass';
+    deep.items[0].text_store_path = 'items/other.txt';
+    expect(compareCopies([full, deep])).toEqual([]);
+  });
 });
+

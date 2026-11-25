@@ -6,7 +6,9 @@
  * --strict adds the trust gates, including a check of every printed voter against the council seated on the
  * meeting date, so it needs --roster; and a check that each record's saved text exists under the store root
  * and holds its deciding quote, so it needs --store. --roster and --store are only meaningful with --strict.
- * Given a full and a deep file, --strict also fails an id whose two copies list different members or votes, and
+ * Given a full and a deep file, --strict also fails an id whose two copies differ in any field a gate, the second
+ * reader, the census or a pattern reads (every field but schema.ts COPY_PROVENANCE_FIELDS; members and votes
+ * person for person), and
  * a saved text that backs records of both files without holding each title and a distinct quote for each.
  * A record's saved text must sit (by its real path) under the store root, hold the deciding quote, hold at
  * least 200 characters beyond the quote and the title, and the quote must not be the title.

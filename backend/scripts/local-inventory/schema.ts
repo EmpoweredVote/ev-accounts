@@ -321,42 +321,69 @@ export function validateInventory(file: unknown, topicKeys: string[], opts: Vali
 }
 
 /**
- * G1 across files: the same id in a full and a deep pass file is one item, so its members and votes must be
- * the same in both copies. Readers prefer different copies (G3 the first, the census the text-read one), so a
- * difference would let two gates judge two different votes.
+ * The item fields that only say where a copy was collected from, so a full and a deep copy of one id may differ
+ * in them: the pages it was read from, how the names were read, the collector's notes and where its text was
+ * saved. Every other field (and every member's vote and `derived` mark) is read by a gate, the second reader,
+ * the census or a pattern, and must be the same in both copies. (G6 reads `notes` on every copy, not a merge.)
+ */
+export const COPY_PROVENANCE_FIELDS = ['url_item', 'url_minutes', 'names_from', 'notes', 'text_store_path'] as const;
+
+/**
+ * G1 across files: the same id in a full and a deep pass file is one item, so both copies must be the same item.
+ * Readers prefer different copies (G6 and G8 the later one, the census the text-read one), so any difference
+ * would let two gates judge two different items. Every field outside COPY_PROVENANCE_FIELDS is compared, and
+ * each difference is an error naming the id and the field.
  *
- * With a roster, every printed name in both copies is turned into a roster person by resolveMember on the
- * item's date and the copies are compared person -> vote; a name that does not resolve is an error naming it.
- * Without one, names are compared exactly as printed (trimmed, case-folded, whitespace collapsed). Never by a
- * key that collapses to the surname: "A. Smith" and "B. Smith" swapping votes must show.
+ * Members: with a roster, every printed name in both copies is turned into a roster person by resolveMember on
+ * that copy's date and the copies are compared person -> vote (field `members`) and person -> derived mark (field
+ * `derived`); a name that does not resolve is an error naming it. Without one, names are compared exactly as
+ * printed (trimmed, case-folded, whitespace collapsed). Never by a key that collapses to the surname: "A. Smith"
+ * and "B. Smith" swapping votes must show.
  */
 export function compareCopies(files: InventoryFile[], roster?: RosterFile): string[] {
   const errors: string[] = [];
-  const seen = new Map<string, { pass: string; key: string }>();
-  const keyOf = (it: InventoryItem, pass: string): string | null => {
-    const pairs: string[] = [];
+  const skip = new Set<string>([...COPY_PROVENANCE_FIELDS, 'members']);
+  const seen = new Map<string, { pass: string; item: InventoryItem; votes: string | null; derived: string | null }>();
+  const keysOf = (it: InventoryItem, pass: string): { votes: string | null; derived: string | null } => {
+    const votes: string[] = [];
+    const derived: string[] = [];
     let ok = true;
     for (const m of it.members) {
-      if (!roster) {
-        pairs.push(`${m.name.trim().toLowerCase().replace(/\s+/g, ' ')}=${m.vote}`);
-        continue;
+      let who: string;
+      if (!roster) who = m.name.trim().toLowerCase().replace(/\s+/g, ' ');
+      else {
+        const r = resolveMember(roster, m.name, it.date);
+        if ('error' in r) {
+          errors.push(`${it.id}: in the ${pass} copy, ${r.error}`);
+          ok = false;
+          continue;
+        }
+        who = `${r.member.name} [${personKey(r.member)}]`;
       }
-      const r = resolveMember(roster, m.name, it.date);
-      if ('error' in r) {
-        errors.push(`${it.id}: in the ${pass} copy, ${r.error}`);
-        ok = false;
-      } else pairs.push(`${r.member.name} [${personKey(r.member)}]=${m.vote}`);
+      votes.push(`${who}=${m.vote}`);
+      derived.push(`${who}=${m.derived === true ? 'derived' : 'printed'}`);
     }
-    return ok ? pairs.sort().join(', ') : null;
+    return ok ? { votes: votes.sort().join(', '), derived: derived.sort().join(', ') } : { votes: null, derived: null };
   };
+  const show = (v: unknown): string => (v === undefined ? '(absent)' : JSON.stringify(v));
   for (const f of files) {
     for (const it of f.items) {
       const k = `${f.city.scope}\u0000${it.id}`;
-      const key = keyOf(it, f.pass);
-      if (key === null) continue;
+      const keys = keysOf(it, f.pass);
       const held = seen.get(k);
-      if (!held) seen.set(k, { pass: f.pass, key });
-      else if (held.key !== key) errors.push(`${it.id}: the ${held.pass} and ${f.pass} copies' members or votes differ ([${held.key}] vs [${key}])`);
+      if (!held) {
+        seen.set(k, { pass: f.pass, item: it, ...keys });
+        continue;
+      }
+      const a = held.item as Record<string, unknown>;
+      const b = it as Record<string, unknown>;
+      const fields = [...new Set([...Object.keys(a), ...Object.keys(b)])].filter((x) => !skip.has(x)).sort();
+      for (const field of fields) {
+        if (JSON.stringify(a[field]) !== JSON.stringify(b[field])) errors.push(`${it.id}: the ${held.pass} and ${f.pass} copies differ in ${field} (${show(a[field])} vs ${show(b[field])})`);
+      }
+      if (held.votes === null || keys.votes === null) continue;
+      if (held.votes !== keys.votes) errors.push(`${it.id}: the ${held.pass} and ${f.pass} copies' members or votes differ ([${held.votes}] vs [${keys.votes}])`);
+      else if (held.derived !== keys.derived) errors.push(`${it.id}: the ${held.pass} and ${f.pass} copies differ in derived ([${held.derived}] vs [${keys.derived}])`);
     }
   }
   return errors;

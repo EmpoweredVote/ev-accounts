@@ -328,11 +328,13 @@ export function gather(cityDir: string, topicKeys: string[], date: string, codeb
       };
     }),
     gate('G6', 'every on-topic item resolved', date, () => {
-      const onTopic = [...merged().values()].filter((it) => it.topic_key !== 'none');
-      const errors = onTopic
-        .filter((it) => !(it.status === 'record' || (it.status === 'lead' && /text not read:\s*\S/.test(it.notes))))
-        .map((it) => `${it.id}: on a topic but neither a record nor a lead with "text not read: <reason>" in its notes`);
-      return { examined: onTopic.length, errors, ok: `${onTopic.length} on-topic items are records or leads with a reason` };
+      // Every copy, not a merge: `notes` may differ between a full and a deep copy, and each must give the reason.
+      const copies = files().flatMap((f) => f.items.filter((it) => it.topic_key !== 'none').map((it) => ({ it, pass: f.pass })));
+      const onTopic = new Set(copies.map((c) => c.it.id));
+      const errors = copies
+        .filter(({ it }) => !(it.status === 'record' || (it.status === 'lead' && /text not read:\s*\S/.test(it.notes))))
+        .map(({ it, pass }) => `${it.id} (${pass} copy): on a topic but neither a record nor a lead with "text not read: <reason>" in its notes`);
+      return { examined: onTopic.size, errors, ok: `${onTopic.size} on-topic items (${copies.length} copies) are records or leads with a reason` };
     }),
     gate('G7', 'at most 1 of 30 on a topic', date, () => {
       const bad = preregProblem();

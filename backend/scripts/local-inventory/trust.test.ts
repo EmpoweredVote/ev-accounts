@@ -804,3 +804,34 @@ describe('fix wave 2: a hidden on-topic call is settled by a recorded owner ruli
     expect(t.hashes['second-reader/hidden-rulings.json']).toMatch(/^[0-9a-f]{64}$/);
   });
 });
+
+describe('fix wave 3: the two copies of an item are one item', () => {
+  const deepOf = (full: InventoryFile, change: (it: InventoryItem) => void) => {
+    const deep = structuredClone(full);
+    deep.pass = 'deep';
+    deep.items = [deep.items[0]];
+    change(deep.items[0]);
+    put('deep.json', deep);
+  };
+  it('G1: a deep copy whose item_kind differs fails, naming the field', () => {
+    const { full } = buildCity();
+    deepOf(full, (it) => { it.item_kind = 'project'; });
+    expect(run()[0].detail).toMatch(/differ in item_kind/);
+  });
+  it('G1: a deep copy whose date differs fails, naming the field', () => {
+    const { full } = buildCity();
+    deepOf(full, (it) => { it.date = '2026-06-11'; it.id = it.id; });
+    expect(run()[0].detail).toMatch(/differ in date/);
+  });
+  it('G6 reads every copy: an on-topic lead whose full copy has no "text not read:" reason fails, though the deep copy has one', () => {
+    const { full } = buildCity();
+    const deep = structuredClone(full);
+    deep.pass = 'deep';
+    deep.items = [structuredClone(full.items[2])];
+    put('deep.json', deep);
+    edit<InventoryFile>('full.json', (f) => { f.items[2].notes = ''; });
+    const g6 = run()[5];
+    expect(g6.pass).toBe(false);
+    expect(g6.detail).toMatch(/text not read/);
+  });
+});
