@@ -20,6 +20,8 @@ export interface Cell {
   topic_key: string;
   named_split: number;
   named_unanimous: number;
+  /** Named records where at least 10% of the votes cast (yes + no) were No: the stance programme's rule C46. */
+  named_ten_pct_against: number;
   /** Named record whose split is unknown (null). */
   named_unknown: number;
   tally_only: number;
@@ -66,7 +68,7 @@ export function rollup(files: InventoryFile[]): Rollup {
       let c = perTopic.get(topic);
       if (!c) {
         c = {
-          city, topic_key: topic, named_split: 0, named_unanimous: 0, named_unknown: 0, tally_only: 0,
+          city, topic_key: topic, named_split: 0, named_unanimous: 0, named_ten_pct_against: 0, named_unknown: 0, tally_only: 0,
           consent: 0, text_not_read: 0, members_with_named_record: 0, coverage_items: 0,
           direct_quote_items: 0, _members: new Set(),
         };
@@ -90,6 +92,9 @@ export function rollup(files: InventoryFile[]): Rollup {
       if (it.split === true) { c.named_split += 1; namedSplit += 1; }
       else if (it.split === false) c.named_unanimous += 1;
       else c.named_unknown += 1;
+      const yes = it.members.filter((m) => m.vote === 'yes').length;
+      const no = it.members.filter((m) => m.vote === 'no').length;
+      if (yes + no > 0 && no / (yes + no) >= 0.1) c.named_ten_pct_against += 1;
       for (const m of it.members) {
         if (m.vote === 'yes' || m.vote === 'no' || m.vote === 'abstain') c._members.add(m.name);
       }
@@ -123,18 +128,18 @@ export function renderMarkdown(r: Rollup): string {
   const blocked = new Set(r.city_notes.filter((n) => n.council === 'blocked').map((n) => n.city));
   const out: string[] = [];
   out.push('## City x topic', '');
-  out.push('| City | Topic | Named, split | Named, unanimous | Named, split unknown | Tally only | Consent | Text not read | Members with a named record | Coverage items | With a direct quote |');
-  out.push('|---|---|---|---|---|---|---|---|---|---|---|');
+  out.push('| City | Topic | Members with a named record | Named records | of those: unanimous | split | 10%+ against | Tally only | Consent | Text not read | Coverage items | With a direct quote |');
+  out.push('|---|---|---|---|---|---|---|---|---|---|---|---|');
   for (const c of r.cells) {
     // A blocked council record is a gap, never a zero.
     const council = blocked.has(c.city)
-      ? ['blocked', 'blocked', 'blocked', 'blocked', 'blocked', 'blocked', 'blocked']
-      : [c.named_split, c.named_unanimous, c.named_unknown, c.tally_only, c.consent, c.text_not_read, c.members_with_named_record];
+      ? ['blocked', 'blocked', 'blocked', 'blocked', 'blocked', 'blocked', 'blocked', 'blocked']
+      : [c.members_with_named_record, c.named_split + c.named_unanimous + c.named_unknown, c.named_unanimous, c.named_split, c.named_ten_pct_against, c.tally_only, c.consent, c.text_not_read];
     out.push(`| ${c.city} | ${c.topic_key} | ${council.join(' | ')} | ${c.coverage_items} | ${c.direct_quote_items} |`);
   }
   for (const city of blocked) {
     if (!r.cells.some((c) => c.city === city)) {
-      out.push(`| ${city} | (all) | blocked | blocked | blocked | blocked | blocked | blocked | blocked | 0 | 0 |`);
+      out.push(`| ${city} | (all) | blocked | blocked | blocked | blocked | blocked | blocked | blocked | blocked | 0 | 0 |`);
     }
   }
   out.push('', '## Subjects that fit no topic', '');

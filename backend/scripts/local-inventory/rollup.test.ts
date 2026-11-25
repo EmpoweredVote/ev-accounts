@@ -98,4 +98,29 @@ describe('rollup', () => {
     expect(c.consent).toBe(1);
     expect(c.named_split).toBe(1);
   });
+  it('counts named records with at least 10% of votes cast against (the stance programme rule C46)', () => {
+    const f = fixture(); // 1 yes, 1 no -> 50% against
+    f.items.push({
+      ...f.items[0],
+      id: 'eleven',
+      members: [
+        ...Array.from({ length: 10 }, (_, n) => ({ name: `Y${n}`, vote: 'yes' as const })),
+        { name: 'N0', vote: 'no' as const },
+      ], // 1 of 11 = 9.1% against: split, but under the 10% line
+    });
+    const c = cell(rollup([f]), 'Testville', 'residential-zoning')!;
+    expect(c.named_split).toBe(2);
+    expect(c.named_ten_pct_against).toBe(1);
+  });
+
+  it('ignores absent, abstaining and recused members when measuring 10% against', () => {
+    const f = fixture();
+    f.items[0].members = [
+      ...Array.from({ length: 8 }, (_, n) => ({ name: `Y${n}`, vote: 'yes' as const })),
+      { name: 'N0', vote: 'no' as const },
+      { name: 'A0', vote: 'absent' as const },
+      { name: 'A1', vote: 'abstain' as const },
+    ]; // 1 of 9 cast = 11.1%
+    expect(cell(rollup([f]), 'Testville', 'residential-zoning')!.named_ten_pct_against).toBe(1);
+  });
 });
