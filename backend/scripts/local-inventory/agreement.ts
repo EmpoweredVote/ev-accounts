@@ -2,10 +2,20 @@
  * agreement.ts — second-reader agreement (gate G8), as three separate figures with fixed marks.
  *
  *   npx tsx scripts/local-inventory/agreement.ts --first <abs full> [--first <abs deep>] --draw <abs draw.json> \
- *     --pass1 <abs> --pass2 <abs> [--resolved <abs>] --out <abs md>
+ *     --pass1 <abs> --pass2 <abs> --hidden <abs hidden.json> [--resolved <abs>] [--disagreements <abs md>] --out <abs md>
  *
- * Exit 0 = every figure passes (or is a small stratum whose every disagreement the owner has ruled);
- * exit 1 = anything else. The three figures are never blended: a strong one cannot cover a weak one.
+ * Exit 0 = every figure passes (or is a small stratum whose every disagreement the owner has ruled), pass 2
+ * read every hidden item, no row is TEXT NOT READ, every disagreement is recorded in disagreements.md, and
+ * every resolved.json entry is a dated, signed ruling on a current disagreement; exit 1 = anything else.
+ * The three figures are never blended: a strong one cannot cover a weak one.
+ *
+ *   resolved.json — `[{ id, ruling: "first-reader-stands", ruled_by, date }]`: the owner's rulings. A ruling
+ *                   for the second reader is applied by correcting the first reader's tag and re-running; it
+ *                   is then no disagreement and needs no entry.
+ *   hidden items  — pass 2 reads the G7 items too. One pass 2 calls on a topic is a disagreement that blocks
+ *                   until it is ruled: upheld (the runner sets its `on_topic: true` in hidden.json, so G7
+ *                   counts it) or not (a resolved.json entry).
+ *   TEXT NOT READ — a row whose subject starts so is missing, never agreement.
  *
  *   none_kept  — drawn none own-vote + consent items the first reader tagged "none"; pass 1 also said "none".
  *   same_topic — drawn on-topic records; pass 2 gave the first reader's topic.
@@ -17,7 +27,7 @@
  *
  * Pure apart from runAgreement/main. No db.js import, no network.
  */
-import { mkdirSync, readFileSync, realpathSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, realpathSync, writeFileSync } from 'node:fs';
 import { dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { z } from 'zod';
@@ -34,6 +44,31 @@ export const SecondTagsSchema = z.record(
   z.object({ subject: z.string(), topic_key: z.string().min(1), item_kind: z.enum(KINDS).optional() }),
 );
 export type SecondTags = z.infer<typeof SecondTagsSchema>;
+
+export const ResolutionSchema = z.object({
+  id: z.string().min(1),
+  ruling: z.literal('first-reader-stands'),
+  ruled_by: z.string(),
+  date: z.string(),
+});
+export const ResolvedSchema = z.array(ResolutionSchema);
+export type Resolution = z.infer<typeof ResolutionSchema>;
+
+export interface AgreementOptions {
+  /** second-reader/resolved.json. */
+  resolved?: Resolution[];
+  /** The text of second-reader/disagreements.md, or null/undefined when it does not exist. */
+  disagreementsMd?: string | null;
+  /** hidden.json's readings: an item marked on_topic there has had a pass-2 on-topic call upheld. */
+  hidden?: { item_id: string; on_topic: boolean }[];
+}
+
+/** A second-reader row the reader could not read: missing, never agreement. */
+export const textNotRead = (t: { subject: string }): boolean => /^\s*TEXT NOT READ/i.test(t.subject);
+
+const escapeRe = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+/** Is `id` written in the markdown as a whole id (not as part of a longer id)? */
+export const mentions = (md: string, id: string): boolean => new RegExp(`(?<![\\w:.-])${escapeRe(id)}(?![\\w-])`).test(md);
 
 export const DrawSchema = z.object({
   prereg_sha256: z.string(),
@@ -62,8 +97,10 @@ export interface Disagreement {
 
 export interface AgreementResult {
   figures: Figure[];
-  reported: { pass1_on_topic: Figure; hidden_called_on_topic: string[]; hidden_missing: string[] };
+  reported: { pass1_on_topic: Figure; hidden_called_on_topic: string[]; hidden_missing: string[]; not_read: string[] };
   disagreements: Disagreement[];
+  /** Every reason ok is false beyond a figure's verdict, each naming its ids. */
+  problems: string[];
   ok: boolean;
 }
 
@@ -87,11 +124,12 @@ export function agreement(
   draw: Draw,
   pass1: SecondTags,
   pass2: SecondTags,
-  resolved: string[] = [],
+  opts: AgreementOptions = {},
 ): AgreementResult {
   const byId = new Map<string, InventoryItem>();
   for (const it of first) byId.set(it.id, it);
   const disagreements: Disagreement[] = [];
+  const not_read: string[] = [];
 
   // Every drawn id must be in the first reader's set, or the denominators would shrink without a signal.
   const drawn = [...draw.second_reader.on_topic, ...draw.second_reader.none_own_vote, ...draw.second_reader.consent, ...draw.hidden];
@@ -105,7 +143,8 @@ export function agreement(
   let noneAgree = 0;
   for (const id of noneIds) {
     const t = need(pass1, id, 'pass 1');
-    if (t.topic_key === 'none') noneAgree++;
+    if (textNotRead(t)) not_read.push(id);
+    else if (t.topic_key === 'none') noneAgree++;
     else disagreements.push({ id, figure: 'none_kept', first: 'none', second: t.topic_key });
   }
 
@@ -116,7 +155,8 @@ export function agreement(
   for (const id of topicIds) {
     const t = need(pass2, id, 'pass 2');
     const f = byId.get(id)!;
-    if (t.topic_key === f.topic_key) {
+    if (textNotRead(t)) not_read.push(id);
+    else if (t.topic_key === f.topic_key) {
       topicAgree++;
       topicAgreed.push(id);
     } else disagreements.push({ id, figure: 'same_topic', first: f.topic_key, second: t.topic_key });
@@ -133,7 +173,8 @@ export function agreement(
   let p1Agree = 0;
   for (const id of draw.second_reader.on_topic) {
     const f = byId.get(id);
-    if (f && need(pass1, id, 'pass 1').topic_key === f.topic_key) p1Agree++;
+    const t = f ? need(pass1, id, 'pass 1') : undefined;
+    if (f && t && !textNotRead(t) && t.topic_key === f.topic_key) p1Agree++;
   }
   const p1Of = draw.second_reader.on_topic.filter((id) => byId.has(id)).length;
   const p1 = figure('pass1_on_topic', p1Agree, p1Of, 0);
@@ -143,7 +184,11 @@ export function agreement(
   for (const id of draw.hidden) {
     const t = pass2[id];
     if (!t) hidden_missing.push(id);
-    else if (t.topic_key !== 'none') hidden_called_on_topic.push(id);
+    else if (textNotRead(t)) not_read.push(id);
+    else if (t.topic_key !== 'none') {
+      hidden_called_on_topic.push(id);
+      disagreements.push({ id, figure: 'hidden', first: byId.get(id)?.topic_key ?? 'none', second: t.topic_key });
+    }
   }
 
   const figures = [
@@ -151,15 +196,38 @@ export function agreement(
     figure('same_topic', topicAgree, topicIds.length, MARKS.same_topic),
     figure('same_kind', kindAgree, topicAgreed.length, MARKS.same_kind),
   ];
-  const ruled = new Set(resolved);
-  const ok = figures.every((f) => {
+  // The owner's rulings: each a dated, signed entry on a current disagreement. Anything else is a problem.
+  const problems: string[] = [];
+  const current = new Set(disagreements.map((d) => d.id));
+  const ruled = new Set<string>();
+  for (const r of opts.resolved ?? []) {
+    const bad: string[] = [];
+    if (!r.ruled_by.trim()) bad.push('ruled_by is empty');
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(r.date)) bad.push('date is empty or not YYYY-MM-DD');
+    if (!current.has(r.id)) bad.push('not a current disagreement');
+    if (bad.length > 0) problems.push(`resolved.json ${r.id}: ${bad.join('; ')}`);
+    else ruled.add(r.id);
+  }
+  // Every disagreement is recorded, pass or fail, in disagreements.md.
+  if (disagreements.length > 0) {
+    if (opts.disagreementsMd == null) problems.push(`second-reader/disagreements.md is required: ${disagreements.length} disagreement(s) to record`);
+    else for (const id of [...current]) if (!mentions(opts.disagreementsMd, id)) problems.push(`${id}: not recorded in disagreements.md`);
+  }
+  if (hidden_missing.length > 0) problems.push(`pass 2 did not read ${hidden_missing.length} hidden item(s): ${hidden_missing.join(', ')}`);
+  if (not_read.length > 0) problems.push(`${not_read.length} row(s) marked TEXT NOT READ count as missing, not agreement: ${not_read.join(', ')}`);
+  // A hidden on-topic call is settled when upheld in hidden.json (G7 then counts it) or ruled for the first reader.
+  const upheld = new Set((opts.hidden ?? []).filter((h) => h.on_topic).map((h) => h.item_id));
+  const unsettled = hidden_called_on_topic.filter((id) => !upheld.has(id) && !ruled.has(id));
+  if (unsettled.length > 0) problems.push(`hidden item(s) pass 2 called on a topic, not yet ruled: ${unsettled.join(', ')}`);
+
+  const figuresOk = figures.every((f) => {
     if (f.verdict === 'pass') return true;
     if (f.verdict === 'small — rule each disagreement') {
       return disagreements.filter((d) => d.figure === f.name).every((d) => ruled.has(d.id));
     }
     return false; // fail, or not measured
   });
-  return { figures, reported: { pass1_on_topic: p1, hidden_called_on_topic, hidden_missing }, disagreements, ok };
+  return { figures, reported: { pass1_on_topic: p1, hidden_called_on_topic, hidden_missing, not_read }, disagreements, problems, ok: figuresOk && problems.length === 0 };
 }
 
 const pct = (r: number | null) => (r === null ? 'n/a' : `${(r * 100).toFixed(1)}%`);
@@ -173,6 +241,11 @@ export function renderAgreement(r: AgreementResult): string {
   lines.push(`- pass 1 on-topic, same topic as the first reader: ${p.agree} of ${p.of} (${pct(p.rate)}) — ${p.verdict}`);
   lines.push(`- hidden items the second reader called on-topic: ${r.reported.hidden_called_on_topic.length}${r.reported.hidden_called_on_topic.length ? ` (${r.reported.hidden_called_on_topic.join(', ')})` : ''}`);
   lines.push(`- hidden items with no pass 2 entry: ${r.reported.hidden_missing.length}${r.reported.hidden_missing.length ? ` (${r.reported.hidden_missing.join(', ')})` : ''}`);
+  lines.push(`- rows marked TEXT NOT READ (missing, never agreement): ${r.reported.not_read.length}${r.reported.not_read.length ? ` (${r.reported.not_read.join(', ')})` : ''}`);
+  if (r.problems.length > 0) {
+    lines.push('', `## Problems (${r.problems.length})`, '');
+    for (const p of r.problems) lines.push(`- ${p}`);
+  }
   lines.push('', `## Disagreements (${r.disagreements.length})`, '');
   if (r.disagreements.length === 0) lines.push('None.');
   for (const d of r.disagreements) lines.push(`- ${d.figure}: ${d.id} — first reader "${d.first}", second reader "${d.second}"`);
@@ -182,12 +255,16 @@ export function renderAgreement(r: AgreementResult): string {
 
 class FileError extends Error {}
 
+const draw_hidden_read = (r: AgreementResult) => `${r.reported.hidden_missing.length} missing, ${r.reported.hidden_called_on_topic.length} called on a topic`;
+
 export interface RunAgreementOptions {
   first: string[];
   draw: string;
   pass1: string;
   pass2: string;
   resolved?: string;
+  disagreements?: string;
+  hidden?: string;
   out: string;
 }
 
@@ -214,8 +291,10 @@ export function runAgreement(opts: RunAgreementOptions): number {
     const draw = load(opts.draw, DrawSchema);
     const pass1 = load(opts.pass1, SecondTagsSchema);
     const pass2 = load(opts.pass2, SecondTagsSchema);
-    const resolved = opts.resolved ? load(opts.resolved, z.array(z.string())) : [];
-    r = agreement([...byId.values()], draw, pass1, pass2, resolved);
+    const resolved = opts.resolved ? load(opts.resolved, ResolvedSchema) : [];
+    const hidden = opts.hidden ? load(opts.hidden, z.object({ results: z.array(z.object({ item_id: z.string(), on_topic: z.boolean() })) })).results : undefined;
+    const disagreementsMd = opts.disagreements && existsSync(opts.disagreements) ? readFileSync(opts.disagreements, 'utf8') : null;
+    r = agreement([...byId.values()], draw, pass1, pass2, { resolved, hidden, disagreementsMd });
   } catch (e) {
     if (!(e instanceof FileError)) throw e;
     console.error(`ERROR: ${e.message}`);
@@ -224,6 +303,8 @@ export function runAgreement(opts: RunAgreementOptions): number {
   mkdirSync(dirname(opts.out), { recursive: true });
   writeFileSync(opts.out, renderAgreement(r));
   for (const f of r.figures) console.log(`${f.name}: ${f.agree} of ${f.of} — ${f.verdict}`);
+  console.log(`hidden items read in pass 2: ${draw_hidden_read(r)}; disagreements: ${r.disagreements.length}`);
+  for (const p of r.problems) console.log(`PROBLEM ${p}`);
   console.log(r.ok ? 'PASS' : 'NOT PASSED');
   return r.ok ? 0 : 1;
 }
@@ -234,11 +315,11 @@ function main(argv: string[]): number {
   const first = all('first');
   const [draw, pass1, pass2, out] = [one('draw'), one('pass1'), one('pass2'), one('out')];
   if (first.length === 0 || !draw || !pass1 || !pass2 || !out) {
-    console.error('usage: agreement.ts --first <abs> [--first <abs>] --draw <abs> --pass1 <abs> --pass2 <abs> [--resolved <abs>] --out <abs md>');
+    console.error('usage: agreement.ts --first <abs> [--first <abs>] --draw <abs> --pass1 <abs> --pass2 <abs> --hidden <abs hidden.json> [--resolved <abs>] [--disagreements <abs md>] --out <abs md>');
     return 2;
   }
   try {
-    return runAgreement({ first, draw, pass1, pass2, resolved: one('resolved'), out });
+    return runAgreement({ first, draw, pass1, pass2, resolved: one('resolved'), disagreements: one('disagreements'), hidden: one('hidden'), out });
   } catch (e) {
     console.error(`ERROR: ${(e as Error).message}`);
     return 1;

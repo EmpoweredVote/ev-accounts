@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { fixture, strictFixture } from './fixture.js';
-import { isRecord, validateInventory } from './schema.js';
+import { fixture, memStore, strictFixture } from './fixture.js';
+import { compareCopies, isRecord, validateInventory } from './schema.js';
 
 const TOPICS = ['residential-zoning', 'housing'];
 
@@ -112,7 +112,7 @@ describe('validateInventory', () => {
 
 describe('strict validation (G1)', () => {
   const strict = (f: ReturnType<typeof strictFixture>) =>
-    validateInventory(f.file, ['residential-zoning'], { roster: f.roster, strict: true });
+    validateInventory(f.file, ['residential-zoning'], { roster: f.roster, strict: true, readStore: memStore(f.store) });
   /** Run one mutation; the result must fail with exactly one error that names the item and the subject. */
   function oneError(mutate: (f: ReturnType<typeof strictFixture>) => void, subject: RegExp) {
     const f = strictFixture();
@@ -126,8 +126,8 @@ describe('strict validation (G1)', () => {
   }
 
   it('the strict fixture passes', () => {
-    const { file, roster } = strictFixture();
-    expect(validateInventory(file, ['residential-zoning'], { roster, strict: true })).toEqual({ ok: true, errors: [] });
+    const { file, roster, readStore } = strictFixture();
+    expect(validateInventory(file, ['residential-zoning'], { roster, strict: true, readStore })).toEqual({ ok: true, errors: [] });
   });
   it('pilot-shaped files still pass without opts', () => {
     expect(validateInventory(fixture(), ['residential-zoning']).ok).toBe(true);
@@ -174,10 +174,10 @@ describe('strict validation (G1)', () => {
       f.file.items[0].notes = 'sponsors not found:  ';
     }, /sponsors/));
   it('rule 7: an off-roster voter is rejected with the roster error', () => {
-    const { file, roster } = strictFixture();
+    const { file, roster, readStore } = strictFixture();
     file.items[0].members.push({ name: 'Nobody Here', vote: 'yes' });
     file.items[0].tally = null;
-    const r = validateInventory(file, ['residential-zoning'], { roster, strict: true });
+    const r = validateInventory(file, ['residential-zoning'], { roster, strict: true, readStore });
     expect(r.errors.some((e) => /Nobody Here/.test(e))).toBe(true);
   });
   it('rule 7: a voter who had left the council by the meeting date', () =>
@@ -216,10 +216,16 @@ describe('strict validation (G1)', () => {
     expect(validateInventory(f.file, ['residential-zoning'], { roster: f.roster }).ok).toBe(true);
   });
   it('strict without a roster is an error, not a silent skip of rule 7', () => {
-    const { file } = strictFixture();
-    const r = validateInventory(file, ['residential-zoning'], { strict: true });
+    const { file, readStore } = strictFixture();
+    const r = validateInventory(file, ['residential-zoning'], { strict: true, readStore });
     expect(r.ok).toBe(false);
     expect(r.errors.filter((e) => /needs a roster/.test(e))).toHaveLength(1);
+  });
+  it('strict without a store is an error, not a silent skip of the text check', () => {
+    const { file, roster } = strictFixture();
+    const r = validateInventory(file, ['residential-zoning'], { strict: true, roster });
+    expect(r.ok).toBe(false);
+    expect(r.errors.filter((e) => /needs a store/.test(e))).toHaveLength(1);
   });
   it('rule 8 also covers an item that is not ACTION_ITEM_NAMED', () =>
     oneError((f) => {
@@ -246,5 +252,59 @@ describe('strict validation (G1)', () => {
     f.file.items[0].record_type = 'ACTION_ITEM_TALLY';
     delete f.file.items[0].own_item;
     expect(strict(f).ok).toBe(true);
+  });
+  it('the roster check runs on a TALLY item that lists members', () =>
+    oneError((f) => {
+      f.file.items[0].record_type = 'ACTION_ITEM_TALLY';
+      f.file.items[0].members.push({ name: 'Nobody Atall', vote: 'yes' });
+      f.file.items[0].tally = null;
+    }, /Nobody Atall/));
+  it('rule 9: a record whose saved text is missing from the store', () =>
+    oneError((f) => {
+      f.file.items[0].text_store_path = 'items/does-not-exist.txt';
+    }, /text_store_path.*missing/));
+  it('rule 9: a record whose saved text is empty', () =>
+    oneError((f) => {
+      f.store[f.file.items[0].text_store_path!] = '  \n ';
+    }, /text_store_path.*empty/));
+  it('rule 9: a deciding quote that is not in the saved text', () =>
+    oneError((f) => {
+      f.file.items[0].deciding_quote = 'made up';
+    }, /deciding_quote is not in the saved text/));
+  it('rule 9: the quote is found after whitespace is collapsed on both sides', () => {
+    const f = strictFixture();
+    f.file.items[0].deciding_quote = '  The Council approves   Ordinance 26-01 by a vote of 1-1\nwith the Mayor breaking the tie. ';
+    expect(strict(f).errors).toEqual([]);
+  });
+  it('rule 9: a store error is reported with the path', () => {
+    const f = strictFixture();
+    const r = validateInventory(f.file, ['residential-zoning'], { roster: f.roster, strict: true, readStore: () => ({ error: 'escapes the store root' }) });
+    expect(r.errors.filter((e) => /escapes the store root/.test(e))).toHaveLength(1);
+  });
+});
+
+describe('compareCopies (G1: a full and a deep copy of one id must agree)', () => {
+  const pair = () => {
+    const full = strictFixture().file;
+    const deep = structuredClone(full);
+    deep.pass = 'deep';
+    return { full, deep };
+  };
+  it('two identical copies agree', () => {
+    const { full, deep } = pair();
+    expect(compareCopies([full, deep])).toEqual([]);
+  });
+  it('copies whose votes differ are an error naming the id', () => {
+    const { full, deep } = pair();
+    deep.items[0].members[1].vote = 'yes';
+    const e = compareCopies([full, deep]);
+    expect(e).toHaveLength(1);
+    expect(e[0]).toContain(full.items[0].id);
+    expect(e[0]).toMatch(/members or votes differ/);
+  });
+  it('copies whose members differ are an error', () => {
+    const { full, deep } = pair();
+    deep.items[0].members[1].name = 'Cy Gamma';
+    expect(compareCopies([full, deep])).toHaveLength(1);
   });
 });

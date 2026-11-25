@@ -72,6 +72,41 @@ describe('confirmedVotes', () => {
   });
 });
 
+describe('confirmedVotes with a roster (persons, not printed names)', () => {
+  const src = { source_url: 'u', store_path: 'p' };
+  const roster = {
+    city: strictFixture().roster.city,
+    members: [
+      { name: 'Pat Smith', seat: 'D5', from: '2020-01-01', to: null, ...src },
+      { name: 'Bob Beta', seat: 'D2', from: '2020-01-01', to: null, ...src },
+    ],
+  };
+  const smithItem = (): InventoryItem => {
+    const it = item();
+    it.members = [{ name: 'Smith', vote: 'yes', derived: true }, { name: 'Bob Beta', vote: 'no' }];
+    return it;
+  };
+  it('a minutes copy printing "Pat Smith" where the feed prints "Smith" confirms', () => {
+    const it = smithItem();
+    expect(confirmedVotes(it, conf(it.id, [{ name: 'Pat Smith', vote: 'yes' }, { name: 'Bob Beta', vote: 'no' }]), roster)).toEqual({ confirmed: true, mismatch: [] });
+  });
+  it('without the roster the same pair is a mismatch (printed names differ)', () => {
+    const it = smithItem();
+    expect(confirmedVotes(it, conf(it.id, [{ name: 'Pat Smith', vote: 'yes' }, { name: 'Bob Beta', vote: 'no' }]), null).confirmed).toBe(false);
+  });
+  it('a minutes name that resolves to nobody seated is a mismatch', () => {
+    const it = smithItem();
+    const r = confirmedVotes(it, conf(it.id, [{ name: 'Pat Smith', vote: 'yes' }, { name: 'Bob Beta', vote: 'no' }, { name: 'Nobody Atall', vote: 'no' }]), roster);
+    expect(r.confirmed).toBe(false);
+    expect(r.mismatch.join(' ')).toMatch(/Nobody Atall/);
+  });
+  it('a vote that differs is reported with the roster name', () => {
+    const it = smithItem();
+    const r = confirmedVotes(it, conf(it.id, [{ name: 'Pat Smith', vote: 'no' }, { name: 'Bob Beta', vote: 'no' }]), roster);
+    expect(r.mismatch).toEqual([`${it.id}: Pat Smith is yes in the inventory but no in the confirmed minutes`]);
+  });
+});
+
 describe('countsUnderLocalRule', () => {
   it('passes a confirmed, named, on-topic record', () => {
     expect(countsUnderLocalRule(item())).toBe(true);

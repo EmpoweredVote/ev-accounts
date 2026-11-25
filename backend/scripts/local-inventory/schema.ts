@@ -8,7 +8,7 @@
  * Pure: no db.js import, no network, no filesystem.
  */
 import { z } from 'zod';
-import { matchMember, seatedOn, type RosterFile } from './roster.js';
+import { normName, resolveMember, seatedOn, type RosterFile } from './roster.js';
 
 const DateSchema = z.string().regex(/^\d{4}-\d{2}-\d{2}$/, 'date must be YYYY-MM-DD');
 
@@ -113,11 +113,23 @@ export interface ValidationResult {
   errors: string[];
 }
 
+/**
+ * Reads one file from the city's source store, by a path relative to the store root. Returns its text, or why
+ * it could not (missing, empty path, a path that escapes the root). The caller owns the filesystem; this
+ * module stays pure.
+ */
+export type StoreReader = (relPath: string) => { text: string } | { error: string };
+
 export interface ValidateOptions {
   roster?: RosterFile;
-  /** Apply the trust gates (G1): status, deciding quote, item kind, own item, roster match. */
+  /** Apply the trust gates (G1): status, deciding quote, item kind, own item, roster match, saved text. */
   strict?: boolean;
+  /** The city's source store (`<city>/store-staging`). Required with strict: every record's text is read. */
+  readStore?: StoreReader;
 }
+
+/** Whitespace collapsed to single spaces and trimmed: how a quote is looked for in its saved text. */
+export const collapseWs = (s: string): string => s.replace(/\s+/g, ' ').trim();
 
 export function isRecord(it: InventoryItem): boolean {
   return it.status === 'record';
@@ -126,7 +138,7 @@ export function isRecord(it: InventoryItem): boolean {
 const PLAIN_TALLY = /^\s*(\d+)\s*-\s*(\d+)\s*$/;
 
 /** The strict (G1) rules for one item. Every error names the item id. */
-function strictItemErrors(it: InventoryItem, roster: RosterFile | undefined): string[] {
+function strictItemErrors(it: InventoryItem, roster: RosterFile | undefined, readStore: StoreReader | undefined): string[] {
   const errors: string[] = [];
   const onTopic = it.topic_key !== 'none';
   const record = isRecord(it);
@@ -135,6 +147,15 @@ function strictItemErrors(it: InventoryItem, roster: RosterFile | undefined): st
     if (!it.deciding_quote?.trim()) errors.push(`${it.id}: a record needs a deciding_quote`);
     if (!it.text_store_path?.trim()) errors.push(`${it.id}: a record needs a text_store_path`);
     if (!it.text_read) errors.push(`${it.id}: a record needs text_read true`);
+    // Rule 9: the saved text exists, is not empty, and holds the deciding quote (whitespace collapsed).
+    if (readStore && it.text_store_path?.trim()) {
+      const got = readStore(it.text_store_path);
+      if ('error' in got) errors.push(`${it.id}: text_store_path ${it.text_store_path}: ${got.error}`);
+      else if (got.text.trim() === '') errors.push(`${it.id}: text_store_path ${it.text_store_path}: the saved text is empty`);
+      else if (it.deciding_quote?.trim() && !collapseWs(got.text).includes(collapseWs(it.deciding_quote))) {
+        errors.push(`${it.id}: deciding_quote is not in the saved text at ${it.text_store_path}`);
+      }
+    }
     if (onTopic && it.item_kind === undefined) errors.push(`${it.id}: an on-topic record needs an item_kind`);
     if (onTopic && it.record_type === 'ACTION_ITEM_NAMED' && !(it.own_item?.confirmed === true && it.own_item.source.trim() !== '')) {
       errors.push(`${it.id}: an on-topic named record needs own_item confirmed with a source`);
@@ -148,14 +169,16 @@ function strictItemErrors(it: InventoryItem, roster: RosterFile | undefined): st
   if (it.item_kind === 'statement' && it.sponsors.length === 0 && !/sponsors not found:\s*\S/.test(it.notes)) {
     errors.push(`${it.id}: a statement needs sponsors, or notes saying "sponsors not found: <reason>"`);
   }
-  if (it.record_type === 'ACTION_ITEM_NAMED') {
-    if (roster) {
-      const matched = new Set<string>();
-      for (const m of it.members) {
-        const r = matchMember(roster, m.name, it.date);
-        if ('error' in r) errors.push(`${it.id}: ${r.error}`);
-        else matched.add(r.member.name + '|' + r.member.seat);
-      }
+  // Rule 7: every listed voter, on any item that lists members, is a roster person seated on the date.
+  if (roster && it.members.length > 0) {
+    const matched = new Set<string>();
+    for (const m of it.members) {
+      const r = resolveMember(roster, m.name, it.date);
+      if ('error' in r) errors.push(`${it.id}: ${r.error}`);
+      else if (matched.has(r.member.name + '|' + r.member.seat)) errors.push(`${it.id}: "${m.name}" is ${r.member.name}, who is already listed on this item`);
+      else matched.add(r.member.name + '|' + r.member.seat);
+    }
+    if (it.record_type === 'ACTION_ITEM_NAMED') {
       if (!/partial roll call:/.test(it.notes)) {
         for (const s of seatedOn(roster, it.date)) {
           if (!matched.has(s.name + '|' + s.seat)) {
@@ -190,6 +213,7 @@ export function validateInventory(file: unknown, topicKeys: string[], opts: Vali
   const allowed = new Set([...topicKeys, 'none']);
 
   if (opts.strict && !opts.roster) errors.push('strict validation needs a roster — none was given');
+  if (opts.strict && !opts.readStore) errors.push('strict validation needs a store root (the saved texts) — none was given');
   if (f.window.from > f.window.to) errors.push(`window: from ${f.window.from} is after to ${f.window.to}`);
   if (f.council_source === 'blocked' && f.items.length > 0) {
     errors.push(`council_source: "blocked" but ${f.items.length} item(s) present — set it to "read"`);
@@ -208,7 +232,7 @@ export function validateInventory(file: unknown, topicKeys: string[], opts: Vali
     if (it.date < f.window.from || it.date > f.window.to) {
       errors.push(`${it.id}: date ${it.date} is outside the window ${f.window.from}..${f.window.to}`);
     }
-    if (opts.strict) errors.push(...strictItemErrors(it, opts.roster));
+    if (opts.strict) errors.push(...strictItemErrors(it, opts.roster, opts.readStore));
     if (it.record_type === 'ACTION_ITEM_NAMED') {
       if (it.members.length === 0) errors.push(`${it.id}: ACTION_ITEM_NAMED needs members`);
       const yes = it.members.filter((m) => m.vote === 'yes').length;
@@ -231,4 +255,24 @@ export function validateInventory(file: unknown, topicKeys: string[], opts: Vali
   });
 
   return { ok: errors.length === 0, errors };
+}
+
+/**
+ * G1 across files: the same id in a full and a deep pass file is one item, so its members and votes must be
+ * the same in both copies. Readers prefer different copies (G3 the first, the census the text-read one), so a
+ * difference would let two gates judge two different votes.
+ */
+export function compareCopies(files: InventoryFile[]): string[] {
+  const errors: string[] = [];
+  const seen = new Map<string, { pass: string; key: string }>();
+  const keyOf = (it: InventoryItem) => it.members.map((m) => `${normName(m.name)}=${m.vote}`).sort().join(', ');
+  for (const f of files) {
+    for (const it of f.items) {
+      const held = seen.get(`${f.city.scope}\u0000${it.id}`);
+      const key = keyOf(it);
+      if (!held) seen.set(`${f.city.scope}\u0000${it.id}`, { pass: f.pass, key });
+      else if (held.key !== key) errors.push(`${it.id}: the ${held.pass} and ${f.pass} copies' members or votes differ ([${held.key}] vs [${key}])`);
+    }
+  }
+  return errors;
 }

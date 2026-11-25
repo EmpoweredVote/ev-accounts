@@ -1,5 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import { mkdtempSync, writeFileSync, readFileSync, existsSync } from 'node:fs';
+import { execFileSync } from 'node:child_process';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { fixture } from './fixture.js';
@@ -13,7 +14,9 @@ import {
   pickHandReadMeetings,
   pass1Worklist,
   pass2Worklist,
+  recordedHash,
   runDraw,
+  runWorklist2,
   type Prereg,
 } from './sample.js';
 
@@ -252,12 +255,18 @@ describe('runDraw', () => {
     expect(Object.keys(draw.hand_read)).toEqual(['seeded', 'most_no']);
     const p1 = JSON.parse(readFileSync(join(s.out, 'pass1-worklist.json'), 'utf8'));
     expect(p1).toHaveLength(100);
-    const p2 = JSON.parse(readFileSync(join(s.out, 'pass2-worklist.json'), 'utf8'));
-    expect(p2.rows.length + p2.missing_text.length).toBeGreaterThan(0);
+    // The draw writes no pass-2 worklist: the hidden texts are read after the draw (worklist2 builds it).
+    expect(existsSync(join(s.out, 'pass2-worklist.json'))).toBe(false);
     // re-running gives byte-identical output
     const first = readFileSync(join(s.out, 'draw.json'), 'utf8');
     runDraw({ prereg: s.preregPath, preregSha: s.shaPath, full: s.fullPath, out: s.out });
     expect(readFileSync(join(s.out, 'draw.json'), 'utf8')).toBe(first);
+  });
+  it('accepts the hash file exactly as `shasum -a 256` writes it (<hash>  <path>)', () => {
+    const s = setup();
+    writeFileSync(s.shaPath, execFileSync('shasum', ['-a', '256', s.preregPath], { encoding: 'utf8' }));
+    expect(readFileSync(s.shaPath, 'utf8')).toMatch(/^[0-9a-f]{64}  \//);
+    expect(runDraw({ prereg: s.preregPath, preregSha: s.shaPath, full: s.fullPath, out: s.out })).toBe(0);
   });
   it('refuses with exit 1 on a hash mismatch and writes nothing', () => {
     const s = setup({ shaFile: 'deadbeef' });
@@ -268,5 +277,70 @@ describe('runDraw', () => {
     const s = setup({ shaFile: null });
     expect(runDraw({ prereg: s.preregPath, preregSha: s.shaPath, full: s.fullPath, out: s.out })).toBe(1);
     expect(existsSync(join(s.out, 'draw.json'))).toBe(false);
+  });
+});
+
+describe('recordedHash (shared with trust.ts)', () => {
+  it('reads the first word of a hash file, bare or as shasum writes it', () => {
+    const h = 'a'.repeat(64);
+    expect(recordedHash(`${h}\n`)).toBe(h);
+    expect(recordedHash(`${h}  /abs/city/prereg.json\n`)).toBe(h);
+    expect(recordedHash('')).toBe('');
+  });
+});
+
+describe('runWorklist2 (pass 2, built after hidden.json exists)', () => {
+  function setup() {
+    const dir = mkdtempSync(join(tmpdir(), 'wl2-'));
+    const f = synth();
+    for (const it of f.items) if (it.status === 'record') it.text_store_path = `items/${it.item_no}.txt`;
+    const p = prereg();
+    const draw = { prereg_sha256: 'f'.repeat(64), second_reader: drawSecondReader(f, null, p), hidden: drawHidden(f, p), hand_read: pickHandReadMeetings(f, p) };
+    const w = (n: string, v: unknown) => {
+      writeFileSync(join(dir, n), JSON.stringify(v));
+      return join(dir, n);
+    };
+    const hidden = { results: draw.hidden.map((id) => ({ item_id: id, store_path: `hidden/${id.split(':').pop()}.txt`, on_topic: false, topic_key: 'none' })) };
+    return { dir, f, draw, hidden, w, out: join(dir, 'draw') };
+  }
+  it('writes a plain array of on-topic records and the hidden items, with the hidden items\' store paths', () => {
+    const s = setup();
+    const code = runWorklist2({ draw: s.w('draw.json', s.draw), full: s.w('full.json', s.f), hidden: s.w('hidden.json', s.hidden), out: s.out });
+    expect(code).toBe(0);
+    const rows = JSON.parse(readFileSync(join(s.out, 'pass2-worklist.json'), 'utf8'));
+    expect(Array.isArray(rows)).toBe(true);
+    expect(rows).toHaveLength(40 + 30);
+    for (const r of rows) expect(Object.keys(r)).toEqual(['id', 'date', 'title', 'text_store_path']);
+    for (const id of s.draw.hidden) expect(rows.find((r: { id: string }) => r.id === id).text_store_path).toBe(`hidden/${id.split(':').pop()}.txt`);
+    expect(JSON.parse(readFileSync(join(s.out, 'pass2-missing-text.json'), 'utf8'))).toEqual([]);
+  });
+  it('exits 1 naming the ids when any item has no saved text, and writes no worklist', () => {
+    const s = setup();
+    s.hidden.results[0].store_path = '';
+    const missing = s.hidden.results[0].item_id;
+    const errs: string[] = [];
+    const orig = console.error;
+    console.error = (x: string) => errs.push(x);
+    let code: number;
+    try {
+      code = runWorklist2({ draw: s.w('draw.json', s.draw), full: s.w('full.json', s.f), hidden: s.w('hidden.json', s.hidden), out: s.out });
+    } finally {
+      console.error = orig;
+    }
+    expect(code).toBe(1);
+    expect(errs.join('\n')).toContain(missing);
+    expect(existsSync(join(s.out, 'pass2-worklist.json'))).toBe(false);
+    expect(JSON.parse(readFileSync(join(s.out, 'pass2-missing-text.json'), 'utf8'))).toEqual([missing]);
+  });
+  it('exits 1 when hidden.json does not list the drawn hidden ids', () => {
+    const s = setup();
+    s.hidden.results.pop();
+    const orig = console.error;
+    console.error = () => {};
+    try {
+      expect(runWorklist2({ draw: s.w('draw.json', s.draw), full: s.w('full.json', s.f), hidden: s.w('hidden.json', s.hidden), out: s.out })).toBe(1);
+    } finally {
+      console.error = orig;
+    }
   });
 });

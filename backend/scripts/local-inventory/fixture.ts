@@ -1,5 +1,10 @@
-import type { InventoryFile } from './schema.js';
+import type { InventoryFile, StoreReader } from './schema.js';
 import type { RosterFile } from './roster.js';
+
+/** A store reader over an in-memory map of store-relative path -> text. */
+export function memStore(files: Record<string, string>): StoreReader {
+  return (rel) => (rel in files ? { text: files[rel] } : { error: 'file is missing from the store' });
+}
 
 /** A minimal valid file. Each test changes exactly one thing. */
 export function fixture(): InventoryFile {
@@ -58,7 +63,7 @@ export function fixture(): InventoryFile {
  * A file that passes strict validation: a two-member roster, one split named record carrying every
  * new field, and one lead. Each strict test changes exactly one thing.
  */
-export function strictFixture(): { file: InventoryFile; roster: RosterFile } {
+export function strictFixture(): { file: InventoryFile; roster: RosterFile; store: Record<string, string>; readStore: StoreReader } {
   const file = fixture();
   const record = file.items[0];
   record.status = 'record';
@@ -95,5 +100,9 @@ export function strictFixture(): { file: InventoryFile; roster: RosterFile } {
       { name: 'Bob Beta', seat: 'D2', from: '2020-01-01', to: null, source_url: 'https://example.gov/council', store_path: 'local-inventory/store/testville/roster.html' },
     ],
   };
-  return { file, roster };
+  // The saved text of the record: the deciding quote sits inside it, wrapped across lines as a PDF would.
+  const store = {
+    [record.text_store_path]: 'ORDINANCE 26-01\nThe Council approves Ordinance 26-01 by a vote\n of 1-1 with the Mayor breaking the tie.\nSection 2. Effective date.\n',
+  };
+  return { file, roster, store, readStore: memStore(store) };
 }

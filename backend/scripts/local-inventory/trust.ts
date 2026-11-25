@@ -2,26 +2,36 @@
  * trust.ts — the per-city trust file: gather G1-G8 from the files in a city folder, hash the inputs,
  * write trust.json and TRUST.md, and later say whether that trust has gone stale.
  *
- *   npx tsx scripts/local-inventory/trust.ts write --city <abs dir> --topics <abs topics.json> --codebook-version <v> [--rulings a,b] [--date YYYY-MM-DD]
- *   npx tsx scripts/local-inventory/trust.ts --check --city <abs dir>
+ *   npx tsx scripts/local-inventory/trust.ts write --city <abs dir> --topics <abs topics.json> --codebook <abs local-inventory-tagging.md> [--rulings a,b] [--date YYYY-MM-DD]
+ *   npx tsx scripts/local-inventory/trust.ts --check --city <abs dir> --topics <abs topics.json> --codebook <abs local-inventory-tagging.md>
+ *
+ * The codebook pins the pre-registration: its version must equal prereg.codebook_version and every worked-case
+ * id it lists must be in prereg.excluded_ids. `--check` reports a codebook of another major version, a changed
+ * topic list, and a confirmations.json that disagrees with the inventory as problems (each makes the city
+ * untrusted). A record's saved text, a hidden item's saved text and both blindness-check outputs are read and
+ * hashed, under `<city>/store-staging` and `<city>/second-reader`.
  *
  * Every gate calls the module that owns its logic (schema, roster, known, plant, sample, agreement); this
  * file only reads the files, hands them over and records the count each gate examined. A missing or
  * malformed input fails the gates that need it, naming the file; gather never throws. trust.json keeps
  * the shape census.ts reads: `trusted` and `hashes` (path relative to the city folder -> SHA-256 hex).
- * confirmations.json is never hashed. Dates come from the caller, never from the clock here.
+ * confirmations.json is never hashed (but --check reads it). Dates come from the caller; the CLI's default is the
+ * local calendar date.
  */
 import { createHash } from 'node:crypto';
 import { existsSync, readFileSync, realpathSync, writeFileSync } from 'node:fs';
 import { isAbsolute, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { z } from 'zod';
-import { agreement, DrawSchema, SecondTagsSchema } from './agreement.js';
+import { agreement, DrawSchema, ResolvedSchema, SecondTagsSchema } from './agreement.js';
+import { majorOf, parseCodebook, type Codebook } from './codebook.js';
+import { ConfirmationsSchema, confirmedVotes } from './confirm.js';
 import { compareKnownVotes, KnownVotesSchema } from './known.js';
 import { runFaults } from './plant.js';
-import { validateRoster, type RosterFile } from './roster.js';
-import { drawHidden, drawSecondReader, PreregSchema, pickHandReadMeetings, preregHash, type Prereg } from './sample.js';
-import { InventoryFileSchema, validateInventory, type InventoryFile, type InventoryItem } from './schema.js';
+import { RosterFileSchema, validateRoster, type RosterFile } from './roster.js';
+import { drawHidden, drawSecondReader, PreregSchema, pickHandReadMeetings, preregHash, recordedHash } from './sample.js';
+import { compareCopies, InventoryFileSchema, validateInventory, type InventoryFile, type InventoryItem } from './schema.js';
+import { insideStore, STORE_DIR, storeFile, storeReader } from './store.js';
 
 export type GateId = 'G1' | 'G2' | 'G3' | 'G4' | 'G5' | 'G6' | 'G7' | 'G8';
 export interface GateResult {
@@ -31,6 +41,8 @@ export interface GateResult {
   mark: string;
   detail: string;
   date: string;
+  /** Separate counts, printed one by one in TRUST.md (never summed into `examined`). */
+  counts?: Record<string, string>;
 }
 export interface TrustFile {
   trusted: boolean;
@@ -51,6 +63,7 @@ const GATES: GateId[] = ['G1', 'G2', 'G3', 'G4', 'G5', 'G6', 'G7', 'G8'];
 export const HASHED_FILES = [
   'full.json', 'deep.json', 'roster.json', 'known-votes.json', 'prereg.json', 'prereg.sha256', 'draw/draw.json',
   'second-reader/pass1.json', 'second-reader/pass2.json', 'second-reader/agreement.md', 'second-reader/resolved.json',
+  'second-reader/disagreements.md', 'second-reader/blindness-pass1.txt', 'second-reader/blindness-pass2.txt',
   'hand-read.json', 'hidden.json', 'calendar.json',
 ];
 
@@ -58,7 +71,11 @@ export const HASHED_FILES = [
 export const REQUIRED_HASHES = [
   'full.json', 'roster.json', 'prereg.json', 'prereg.sha256', 'draw/draw.json', 'second-reader/pass1.json',
   'second-reader/pass2.json', 'known-votes.json', 'hand-read.json', 'calendar.json', 'hidden.json',
+  'second-reader/blindness-pass1.txt', 'second-reader/blindness-pass2.txt',
 ];
+
+/** The first line `topic-blindness-check --out` writes on a pass (backend/scripts/lib/blindnessCheck.ts `summarise`). */
+const BLINDNESS_PASS = /^PASS \((\d+) tool calls scanned, (\d+) lines skipped\)$/;
 
 export const sha256File = (path: string): string => createHash('sha256').update(readFileSync(path)).digest('hex');
 
@@ -110,12 +127,13 @@ function summarise(errors: string[]): string {
 }
 
 /** Run one gate. fn returns the count examined and any errors; an InputError becomes a failure naming the file. */
-function gate(id: GateId, mark: string, date: string, fn: () => { examined: number; errors: string[]; ok: string }): GateResult {
+function gate(id: GateId, mark: string, date: string, fn: () => { examined: number; errors: string[]; ok: string; counts?: Record<string, string> }): GateResult {
   try {
-    const { examined, errors, ok } = fn();
-    if (errors.length > 0) return { gate: id, pass: false, examined, mark, detail: summarise(errors), date };
-    if (examined === 0) return { gate: id, pass: false, examined, mark, detail: 'examined nothing', date };
-    return { gate: id, pass: true, examined, mark, detail: ok, date };
+    const { examined, errors, ok, counts } = fn();
+    const c = counts ? { counts } : {};
+    if (errors.length > 0) return { gate: id, pass: false, examined, mark, detail: summarise(errors), date, ...c };
+    if (examined === 0) return { gate: id, pass: false, examined, mark, detail: 'examined nothing', date, ...c };
+    return { gate: id, pass: true, examined, mark, detail: ok, date, ...c };
   } catch (e) {
     return { gate: id, pass: false, examined: 0, mark, detail: e instanceof InputError ? e.message : `unexpected: ${(e as Error).message}`, date };
   }
@@ -128,7 +146,7 @@ function looseRoster(s: Slot<unknown>): RosterFile {
   return raw as RosterFile;
 }
 
-export function gather(cityDir: string, topicKeys: string[], date: string): GateResult[] {
+export function gather(cityDir: string, topicKeys: string[], date: string, codebook: Codebook): GateResult[] {
   const fullRaw = slot(cityDir, 'full.json');
   const deepRaw = slot(cityDir, 'deep.json');
   const full = parsed(fullRaw, InventoryFileSchema);
@@ -141,7 +159,10 @@ export function gather(cityDir: string, topicKeys: string[], date: string): Gate
   const draw = parsed(slot(cityDir, 'draw/draw.json'), DrawSchema);
   const pass1 = parsed(slot(cityDir, 'second-reader/pass1.json'), SecondTagsSchema);
   const pass2 = parsed(slot(cityDir, 'second-reader/pass2.json'), SecondTagsSchema);
-  const resolved = parsed(slot(cityDir, 'second-reader/resolved.json'), z.array(z.string()));
+  const resolved = parsed(slot(cityDir, 'second-reader/resolved.json'), ResolvedSchema);
+  const disagreementsMd = slot(cityDir, 'second-reader/disagreements.md', 'text');
+  const blind = (['1', '2'] as const).map((n) => slot(cityDir, `second-reader/blindness-pass${n}.txt`, 'text'));
+  const readStore = storeReader(join(cityDir, STORE_DIR));
   const hand = parsed(slot(cityDir, 'hand-read.json'), HandReadSchema);
   const calendar = parsed(slot(cityDir, 'calendar.json'), CalendarSchema);
   const hidden = parsed(slot(cityDir, 'hidden.json'), HiddenSchema);
@@ -150,10 +171,13 @@ export function gather(cityDir: string, topicKeys: string[], date: string): Gate
 
   /** The prereg must belong to its hash file, and the draw to the prereg. Returns the problem, or null. */
   const preregProblem = (): string | null => {
-    get(prereg);
+    const p = get(prereg);
     const hash = preregHash(get(preregText) as string);
-    if (get(shaText).toString().trim() !== hash) return 'prereg.sha256 does not match the bytes of prereg.json';
+    if (recordedHash(String(get(shaText))) !== hash) return 'prereg.sha256 does not match the bytes of prereg.json';
     if (get(draw).prereg_sha256 !== hash) return 'draw/draw.json does not belong to this pre-registration (its prereg_sha256 differs)';
+    if (p.codebook_version !== codebook.version) return `prereg.json codebook_version ${p.codebook_version} differs: the tagging codebook is ${codebook.version}`;
+    const missing = codebook.workedIds.filter((id) => !p.excluded_ids.includes(id));
+    if (missing.length > 0) return `prereg.json excluded_ids is missing ${missing.length} worked-case id(s) from the codebook's section 8 (${missing.slice(0, 2).join(', ')}${missing.length > 2 ? ', …' : ''})`;
     return null;
   };
   /** One part of draw.json must equal the draw recomputed from the pre-registration and the files. */
@@ -174,10 +198,12 @@ export function gather(cityDir: string, topicKeys: string[], date: string): Gate
       for (const s of [fullRaw, deepRaw]) {
         if (s.absent && s === deepRaw) continue;
         const raw = get(s) as { items?: unknown[] } | null;
-        errors.push(...validateInventory(raw, topicKeys, { roster, strict: true }).errors.map((e) => `${s.rel}: ${e}`));
+        errors.push(...validateInventory(raw, topicKeys, { roster, strict: true, readStore }).errors.map((e) => `${s.rel}: ${e}`));
         examined += Array.isArray(raw?.items) ? raw.items.length : 0;
       }
-      return { examined, errors, ok: `${examined} items pass the strict rules` };
+      errors.push(...compareCopies(files()));
+      const texts = [...merged().values()].filter((it) => it.status === 'record').length;
+      return { examined, errors, ok: `${examined} items pass the strict rules; ${texts} saved record texts hold their deciding quote` };
     }),
     gate('G2', 'every date sourced; 0 voters off-roster', date, () => {
       const raw = get(rosterRaw);
@@ -190,20 +216,33 @@ export function gather(cityDir: string, topicKeys: string[], date: string): Gate
       return { examined: members.length, errors, ok: `${members.length} roster rows, each dated and sourced` };
     }),
     gate('G3', '2 of 2, 1 split', date, () => {
-      const r = compareKnownVotes(files(), get(known));
+      const r = compareKnownVotes(files(), get(known), looseRoster(rosterRaw));
       return { examined: r.examined, errors: r.errors, ok: `${r.examined} known votes match name for name (${r.split} split)` };
     }),
-    gate('G4', '3 of 3 caught, each by the check named', date, () => {
-      const inputs = { roster: looseRoster(rosterRaw), known: get(known) };
-      let r: ReturnType<typeof runFaults>;
-      try {
-        r = runFaults(get(full), inputs, topicKeys);
-      } catch (e) {
-        return { examined: 0, errors: [`a fault could not be planted: ${(e as Error).message}`], ok: '' };
+    gate('G4', '3 of 3 caught, each by the check named, in each file', date, () => {
+      // G1-G4 apply to both files: plant in full.json, and in deep.json when it exists.
+      const fs: [string, InventoryFile, InventoryFile[]][] = [['full.json', get(full), []]];
+      const d = getOptional(deep);
+      if (d) {
+        fs[0][2] = [d];
+        fs.push(['deep.json', d, [get(full)]]);
       }
-      const errors = r.results.filter((x) => !x.caught).map((x) => `${x.fault} fired ${x.fired}, intended ${x.intended}`);
-      if (!r.clean) errors.push('the clean file does not pass the checks');
-      return { examined: r.results.length, errors, ok: `${r.results.length} of ${r.results.length} planted faults caught by the check named; clean file passes` };
+      const errors: string[] = [];
+      let examined = 0;
+      for (const [rel, f, companions] of fs) {
+        let r: ReturnType<typeof runFaults>;
+        try {
+          r = runFaults(f, { roster: looseRoster(rosterRaw), known: get(known), readStore, companions }, topicKeys);
+        } catch (e) {
+          if (e instanceof InputError) throw e;
+          errors.push(`${rel}: a fault could not be planted: ${(e as Error).message}`);
+          continue;
+        }
+        examined += r.results.length;
+        errors.push(...r.results.filter((x) => !x.caught).map((x) => `${rel}: ${x.fault} fired ${x.fired}, intended ${x.intended}`));
+        if (!r.clean) errors.push(`${rel}: the clean file does not pass the checks`);
+      }
+      return { examined, errors, ok: `${examined} of ${examined} planted faults caught by the check named (${fs.map((x) => x[0]).join(', ')}); clean file passes` };
     }),
     gate('G5', '(a) all meetings accounted for; (b) 0 misses; (c) own items confirmed', date, () => {
       const f = get(full);
@@ -212,9 +251,12 @@ export function gather(cityDir: string, topicKeys: string[], date: string): Gate
       const cal = get(calendar).meetings;
       if (cal.length === 0) errors.push('(a) calendar.json: no meetings listed, so nothing was accounted for');
       for (const m of cal) {
+        if (m.date < f.window.from || m.date > f.window.to) errors.push(`(a) calendar.json ${m.date}: outside the window ${f.window.from}..${f.window.to}`);
         if (m.in_file !== dates.has(m.date)) errors.push(`(a) calendar.json ${m.date}: says in_file ${m.in_file}, but full.json ${dates.has(m.date) ? 'has' : 'has no'} items that day`);
         else if (!m.in_file && !m.gap_reason?.trim()) errors.push(`(a) calendar.json ${m.date}: not in the file and no gap_reason`);
       }
+      const calDates = new Set(cal.map((m) => m.date));
+      for (const d of [...dates].sort()) if (!calDates.has(d)) errors.push(`(a) full.json holds items dated ${d}, a meeting not on calendar.json`);
       const want = pickHandReadMeetings(f, get(prereg));
       const meetings = get(hand).meetings;
       const byId = new Map(f.items.map((it) => [it.id, it]));
@@ -227,6 +269,13 @@ export function gather(cityDir: string, topicKeys: string[], date: string): Gate
       }
       for (const mt of meetings) {
         if (mt.minuted_items.length === 0) errors.push(`(b) hand-read.json ${mt.date} (${mt.pick}): no minuted items, so nothing was read`);
+        // Every item with its own vote (not consent) that the file holds for the meeting must be minuted.
+        const listed = new Set(mt.minuted_items.map((mi) => mi.item_id));
+        for (const it of f.items) {
+          if (it.date === mt.date && (it.record_type === 'ACTION_ITEM_NAMED' || it.record_type === 'ACTION_ITEM_TALLY') && !listed.has(it.id)) {
+            errors.push(`(b) hand-read.json ${mt.date}: ${it.id} is in full.json for that meeting but not in the minuted items`);
+          }
+        }
         for (const mi of mt.minuted_items) {
           minuted++;
           const it = mi.item_id ? byId.get(mi.item_id) : undefined;
@@ -239,13 +288,18 @@ export function gather(cityDir: string, topicKeys: string[], date: string): Gate
         const bad = drawMismatch(m);
         if (bad) errors.push(bad);
       }
-      return { examined: cal.length + minuted, errors, ok: `(a) ${cal.length} calendar meetings accounted for; (b) ${minuted} minuted items match, picks as pre-registered; (c) own-item confirmation checked in G1` };
+      return {
+        examined: cal.length,
+        counts: { 'calendar meetings': String(cal.length), 'minuted items': String(minuted) },
+        errors,
+        ok: `(a) ${cal.length} calendar meetings accounted for; (b) ${minuted} minuted items match, picks as pre-registered; (c) own-item confirmation checked in G1`,
+      };
     }),
     gate('G6', 'every on-topic item resolved', date, () => {
       const onTopic = [...merged().values()].filter((it) => it.topic_key !== 'none');
       const errors = onTopic
-        .filter((it) => !(it.status === 'record' || (it.status === 'lead' && /text not read:/.test(it.notes))))
-        .map((it) => `${it.id}: on a topic but neither a record nor a lead with "text not read:" in its notes`);
+        .filter((it) => !(it.status === 'record' || (it.status === 'lead' && /text not read:\s*\S/.test(it.notes))))
+        .map((it) => `${it.id}: on a topic but neither a record nor a lead with "text not read: <reason>" in its notes`);
       return { examined: onTopic.length, errors, ok: `${onTopic.length} on-topic items are records or leads with a reason` };
     }),
     gate('G7', 'at most 1 of 30 on a topic', date, () => {
@@ -260,6 +314,11 @@ export function gather(cityDir: string, topicKeys: string[], date: string): Gate
       for (const r of get(hidden).results) {
         if (r.on_topic !== (r.topic_key !== 'none')) errors.push(`hidden.json ${r.item_id}: on_topic ${r.on_topic} disagrees with topic_key "${r.topic_key}"`);
         if (!r.store_path.trim()) errors.push(`hidden.json ${r.item_id}: store_path is empty`);
+        else {
+          const t = readStore(r.store_path);
+          if ('error' in t) errors.push(`hidden.json ${r.item_id}: store_path ${r.store_path}: ${t.error}`);
+          else if (t.text.trim() === '') errors.push(`hidden.json ${r.item_id}: store_path ${r.store_path}: the saved text is empty`);
+        }
       }
       const on = get(hidden).results.filter((r) => r.on_topic).length;
       if (on > 1) errors.push(`${on} of ${have.length} hidden items are on a topic (at most 1 allowed)`);
@@ -270,19 +329,63 @@ export function gather(cityDir: string, topicKeys: string[], date: string): Gate
       if (bad) return { examined: 0, errors: [bad], ok: '' };
       const mismatches = (['second_reader', 'hidden', 'hand_read'] as const).map(drawMismatch).filter((x): x is string => x !== null);
       if (mismatches.length > 0) return { examined: 0, errors: mismatches, ok: '' };
-      const r = agreement([...merged().values()], get(draw), get(pass1), get(pass2), getOptional(resolved) ?? []);
-      const examined = r.figures.reduce((n, x) => n + x.of, 0);
-      const ruled = new Set(getOptional(resolved) ?? []);
-      const errors = r.ok ? [] : r.figures.filter((x) => x.verdict !== 'pass').map((x) => `${x.name}: ${x.agree} of ${x.of} (${x.verdict}); unruled disagreements ${r.disagreements.filter((d) => d.figure === x.name && !ruled.has(d.id)).length}`);
-      return { examined, errors, ok: r.figures.map((x) => `${x.name} ${x.agree} of ${x.of} (${x.verdict})`).join('; ') };
+      const errors: string[] = [];
+      // A forbidden read voids a pass: each blindness check must have run and passed, on a real transcript.
+      for (const b of blind) {
+        const first = b.err !== undefined ? null : String(b.v).split('\n')[0].trim();
+        const m = first === null ? null : BLINDNESS_PASS.exec(first);
+        if (b.err !== undefined) errors.push(`${b.rel}: ${b.err} — run topic:blindness-check on that pass's transcript`);
+        else if (!m) errors.push(`${b.rel}: the blindness check did not pass (first line ${JSON.stringify(first)})`);
+        else if (Number(m[1]) === 0) errors.push(`${b.rel}: 0 tool calls scanned — the transcript proves nothing`);
+      }
+      const ruledList = getOptional(resolved) ?? [];
+      const r = agreement([...merged().values()], get(draw), get(pass1), get(pass2), {
+        resolved: ruledList,
+        disagreementsMd: disagreementsMd.absent ? null : String(get(disagreementsMd)),
+        hidden: getOptional(hidden)?.results ?? [],
+      });
+      const ruled = new Set(ruledList.map((x) => x.id));
+      if (!r.ok) {
+        errors.push(...r.figures.filter((x) => x.verdict !== 'pass' && !(x.verdict === 'small — rule each disagreement' && r.disagreements.filter((d) => d.figure === x.name).every((d) => ruled.has(d.id)))).map((x) => `${x.name}: ${x.agree} of ${x.of} (${x.verdict}); unruled disagreements ${r.disagreements.filter((d) => d.figure === x.name && !ruled.has(d.id)).length}`));
+        errors.push(...r.problems);
+        if (errors.length === 0) errors.push('agreement did not pass');
+      }
+      const drawn = new Set([...get(draw).second_reader.on_topic, ...get(draw).second_reader.none_own_vote, ...get(draw).second_reader.consent, ...get(draw).hidden]);
+      const counts: Record<string, string> = Object.fromEntries(r.figures.map((x) => [x.name, `${x.agree} of ${x.of}`]));
+      counts['hidden items read in pass 2'] = `${get(draw).hidden.length - r.reported.hidden_missing.length} of ${get(draw).hidden.length}`;
+      return { examined: drawn.size, counts, errors, ok: `${r.figures.map((x) => `${x.name} ${x.agree} of ${x.of} (${x.verdict})`).join('; ')}; both blindness checks passed` };
     }),
   ];
+}
+
+/**
+ * The saved texts a verdict rests on, as city-relative paths: every record's `text_store_path` (full and deep)
+ * and every hidden.json `store_path`, under the store root. Paths that escape the root are left out here; G1
+ * and G7 have already failed them.
+ */
+export function storeTextFiles(cityDir: string): string[] {
+  const out = new Set<string>();
+  const json = (rel: string): unknown => {
+    try {
+      return JSON.parse(readFileSync(join(cityDir, rel), 'utf8'));
+    } catch {
+      return null;
+    }
+  };
+  for (const rel of ['full.json', 'deep.json']) {
+    const f = json(rel) as { items?: { status?: string; text_store_path?: string }[] } | null;
+    for (const it of Array.isArray(f?.items) ? f!.items : []) if (it?.status === 'record' && typeof it.text_store_path === 'string') out.add(it.text_store_path);
+  }
+  const h = json('hidden.json') as { results?: { store_path?: string }[] } | null;
+  for (const r of Array.isArray(h?.results) ? h!.results : []) if (typeof r?.store_path === 'string') out.add(r.store_path);
+  return [...out].filter((rel) => insideStore(rel)).map(storeFile).filter((rel) => existsSync(join(cityDir, rel))).sort();
 }
 
 export function writeTrust(cityDir: string, results: GateResult[], meta: { codebook_version: string; rulings: string[]; date: string; topics_sha256?: string }): TrustFile {
   const trusted = GATES.every((g) => results.some((r) => r.gate === g && r.pass));
   const hashes: Record<string, string> = {};
   for (const rel of HASHED_FILES) if (existsSync(join(cityDir, rel))) hashes[rel] = sha256File(join(cityDir, rel));
+  for (const rel of storeTextFiles(cityDir)) hashes[rel] = sha256File(join(cityDir, rel));
   const t: TrustFile = { trusted, gates: results, hashes, codebook_version: meta.codebook_version, rulings: meta.rulings, written_at: meta.date, limits: LIMITS, ...(meta.topics_sha256 ? { topics_sha256: meta.topics_sha256 } : {}) };
   writeFileSync(join(cityDir, 'trust.json'), JSON.stringify(t, null, 2) + '\n');
   const cell = (s: string) => s.replace(/\|/g, '/').replace(/\n/g, ' ');
@@ -290,7 +393,8 @@ export function writeTrust(cityDir: string, results: GateResult[], meta: { codeb
     `# Trust: ${trusted ? 'TRUSTED' : 'NOT TRUSTED'}`, '',
     `Codebook ${meta.codebook_version}. Rulings: ${meta.rulings.join(', ') || 'none'}. Written ${meta.date}.`, '',
     '| gate | mark | examined | result | detail |', '|---|---|---|---|---|',
-    ...results.map((r) => `| ${r.gate} | ${cell(r.mark)} | ${r.examined} | ${r.pass ? 'pass' : 'FAIL'} | ${cell(r.detail)} |`),
+    // Each count on its own: a gate with several counts prints them one by one, never a sum.
+    ...results.map((r) => `| ${r.gate} | ${cell(r.mark)} | ${r.counts ? cell(Object.entries(r.counts).map(([k, v]) => `${k} ${v}`).join('; ')) : r.examined} | ${r.pass ? 'pass' : 'FAIL'} | ${cell(r.detail)} |`),
     '', '## Hashes (SHA-256)', '', ...Object.entries(hashes).map(([k, v]) => `- ${k}: ${v}`),
     '', '## Limits', '', ...LIMITS.map((l) => `- ${l}`), '',
   ];
@@ -316,7 +420,7 @@ const readIn = (dir: string) => (rel: string): Buffer | null => {
  * all eight gates passing. Re-hashes every file it names; a file in HASHED_FILES that exists but was not
  * hashed is stale. `read` lets a caller judge the bytes it already read.
  */
-export function checkTrust(cityDir: string, topicsPath?: string, read: (rel: string) => Buffer | null = readIn(cityDir)): TrustCheck {
+export function checkTrust(cityDir: string, topicsPath: string, codebook: Codebook, read: (rel: string) => Buffer | null = readIn(cityDir)): TrustCheck {
   const problems: string[] = [];
   const raw = read('trust.json');
   if (raw === null) return { trusted: false, stale: ['trust.json'], problems: [] };
@@ -347,12 +451,44 @@ export function checkTrust(cityDir: string, topicsPath?: string, read: (rel: str
     if (!r) problems.push(`gate ${g} is missing from trust.json`);
     else if (r.pass !== true) problems.push(`gate ${g} did not pass`);
   }
-  if (topicsPath !== undefined) {
-    if (!t.topics_sha256) problems.push('trust.json does not record the topic list it was judged against');
-    else if (!existsSync(topicsPath) || sha256File(topicsPath) !== t.topics_sha256) problems.push('the topic list changed since it was trusted');
+  if (!t.topics_sha256) problems.push('trust.json does not record the topic list it was judged against');
+  else if (!existsSync(topicsPath) || sha256File(topicsPath) !== t.topics_sha256) problems.push('the topic list changed since it was trusted');
+  if (typeof t.codebook_version !== 'string') problems.push('trust.json does not record the codebook version');
+  else if (majorOf(t.codebook_version) !== majorOf(codebook.version)) {
+    problems.push(`trust.json was written under codebook ${t.codebook_version}; the codebook is now ${codebook.version} (a new major version: re-tag and re-run G8)`);
   }
+  problems.push(...confirmationProblems(read));
   const missingHash = REQUIRED_HASHES.some((rel) => !(rel in hashes));
-  return { trusted: t.trusted === true && !missingHash && !problems.some((p) => p.startsWith('gate ') || p.startsWith('trust.json has no')), stale: stale.sort(), problems };
+  return { trusted: t.trusted === true && !missingHash && problems.length === 0, stale: stale.sort(), problems };
+}
+
+/**
+ * A confirmation that disagrees with the inventory is a G1-class fault: the city's trust is withdrawn until it
+ * is explained. confirmations.json is never hashed (a confirmation added later never stales the city), but it
+ * is read here, against the inventory and the roster, every time trust is checked.
+ */
+function confirmationProblems(read: (rel: string) => Buffer | null): string[] {
+  const raw = read('confirmations.json');
+  if (raw === null) return [];
+  const parse = (bytes: Buffer | null) => (bytes === null ? null : (JSON.parse(bytes.toString('utf8')) as unknown));
+  try {
+    const conf = ConfirmationsSchema.parse(parse(raw));
+    const roster = RosterFileSchema.parse(parse(read('roster.json')));
+    const items = new Map<string, InventoryItem>();
+    for (const rel of ['full.json', 'deep.json']) {
+      const f = parse(read(rel));
+      if (f !== null) for (const it of InventoryFileSchema.parse(f).items) if (!items.has(it.id)) items.set(it.id, it);
+    }
+    const out: string[] = [];
+    for (const c of conf.confirmations) {
+      const it = items.get(c.item_id);
+      if (!it) out.push(`confirmation mismatch: ${c.item_id} is in confirmations.json but not in the inventory`);
+      else for (const m of confirmedVotes(it, conf, roster).mismatch) out.push(`confirmation mismatch: ${m}`);
+    }
+    return out;
+  } catch (e) {
+    return [`confirmations.json cannot be checked against the inventory: ${(e as Error).message.split('\n')[0]}`];
+  }
 }
 
 function flag(argv: string[], name: string): string | undefined {
@@ -360,35 +496,67 @@ function flag(argv: string[], name: string): string | undefined {
   return i === -1 || !argv[i + 1] || argv[i + 1].startsWith('--') ? undefined : argv[i + 1];
 }
 
+/** The local calendar date, YYYY-MM-DD (a run late in the evening is not dated tomorrow). */
+export function localDate(d: Date = new Date()): string {
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+}
+
+/** A topics file is exactly a non-empty JSON array of strings. */
+export function readTopics(path: string): string[] {
+  const t: unknown = JSON.parse(readFileSync(path, 'utf8'));
+  if (!Array.isArray(t) || t.length === 0 || !t.every((x) => typeof x === 'string')) throw new Error(`${path}: expected a non-empty JSON array of topic keys (strings)`);
+  return t as string[];
+}
+
+/** The tagging codebook, read and parsed; throws naming the file. */
+export function readCodebook(path: string): Codebook {
+  try {
+    return parseCodebook(readFileSync(path, 'utf8'));
+  } catch (e) {
+    throw new Error(`${path}: ${(e as Error).message}`);
+  }
+}
+
 /** The CLI body. 0 trusted/fresh, 1 not, 2 bad usage. Everything is printed through `log`. */
-export function main(argv: string[], log: (s: string) => void = console.log, today: () => string = () => new Date().toISOString().slice(0, 10)): number {
+export function main(argv: string[], log: (s: string) => void = console.log, today: () => string = () => localDate()): number {
   const city = flag(argv, '--city');
+  const topicsPath = flag(argv, '--topics');
+  const codebookPath = flag(argv, '--codebook');
   if (argv.includes('--check')) {
-    if (!city) { log('usage: trust.ts --check --city <abs dir> [--topics <abs topics.json>]'); return 2; }
-    const r = checkTrust(city, flag(argv, '--topics'));
+    if (!city || !topicsPath || !codebookPath) { log('usage: trust.ts --check --city <abs dir> --topics <abs topics.json> --codebook <abs local-inventory-tagging.md>'); return 2; }
+    let codebook: Codebook;
+    try {
+      codebook = readCodebook(codebookPath);
+    } catch (e) {
+      log(`cannot read the codebook: ${(e as Error).message}`);
+      return 2;
+    }
+    const r = checkTrust(city, topicsPath, codebook);
     for (const s of r.stale) log(`STALE ${s}`);
     for (const p of r.problems) log(`PROBLEM ${p}`);
     const fresh = r.trusted && r.stale.length === 0 && r.problems.length === 0;
-    log(fresh ? 'TRUSTED and fresh' : r.trusted ? 'trusted, but stale' : 'NOT TRUSTED');
+    if (fresh) log('TRUSTED and fresh');
+    else if (r.problems.length > 0 || !r.trusted) log(`NOT TRUSTED: ${r.problems.length} problem(s), ${r.stale.length} stale file(s)`);
+    else log(`STALE: trusted once, but ${r.stale.length} file(s) changed since`);
     return fresh ? 0 : 1;
   }
-  const topicsPath = flag(argv, '--topics');
-  const version = flag(argv, '--codebook-version');
-  if (argv[0] !== 'write' || !city || !topicsPath || !version) {
-    log('usage: trust.ts write --city <abs dir> --topics <abs topics.json> --codebook-version <v> [--rulings a,b] [--date YYYY-MM-DD]');
+  if (argv[0] !== 'write' || !city || !topicsPath || !codebookPath) {
+    log('usage: trust.ts write --city <abs dir> --topics <abs topics.json> --codebook <abs local-inventory-tagging.md> [--rulings a,b] [--date YYYY-MM-DD]');
     return 2;
   }
   let topics: string[];
+  let codebook: Codebook;
   try {
-    topics = (JSON.parse(readFileSync(topicsPath, 'utf8')) as unknown[]).map((x) => (typeof x === 'string' ? x : String((x as { key: string }).key)));
+    topics = readTopics(topicsPath);
+    codebook = readCodebook(codebookPath);
   } catch (e) {
-    log(`cannot read topics: ${(e as Error).message}`);
+    log(`cannot read input: ${(e as Error).message}`);
     return 2;
   }
   const date = flag(argv, '--date') ?? today();
-  const results = gather(city, topics, date);
-  for (const r of results) log(`${r.gate} ${r.pass ? 'PASS' : 'FAIL'} — examined ${r.examined} — ${r.detail}`);
-  const t = writeTrust(city, results, { codebook_version: version, rulings: (flag(argv, '--rulings') ?? '').split(',').filter(Boolean), date, topics_sha256: sha256File(topicsPath) });
+  const results = gather(city, topics, date, codebook);
+  for (const r of results) log(`${r.gate} ${r.pass ? 'PASS' : 'FAIL'} — examined ${r.counts ? Object.entries(r.counts).map(([k, v]) => `${k} ${v}`).join('; ') : r.examined} — ${r.detail}`);
+  const t = writeTrust(city, results, { codebook_version: codebook.version, rulings: (flag(argv, '--rulings') ?? '').split(',').filter(Boolean), date, topics_sha256: sha256File(topicsPath) });
   log(t.trusted ? 'TRUSTED' : 'NOT TRUSTED');
   return t.trusted ? 0 : 1;
 }

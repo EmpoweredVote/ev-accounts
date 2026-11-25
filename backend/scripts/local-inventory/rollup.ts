@@ -2,7 +2,7 @@
  * rollup.ts — turn local-inventory files into one city x topic table.
  *
  *   npx tsx scripts/local-inventory/rollup.ts --topics <abs topics.json> --out <abs REPORT-table.md>
- *     [--confirmations <abs confirmations.json>]... <abs file>...
+ *     [--roster <abs roster.json>]... [--confirmations <abs confirmations.json>]... <abs file>...
  *
  * The table shows where evidence exists and from which kind of record. It seats nobody.
  * Record columns count `status: "record"` items only; everything else is a lead (its own column).
@@ -14,6 +14,9 @@
  *  - an item whose operative text was not read is not a named record (its own column);
  *  - a pattern (LR3) needs 5 votes cast, always prints its count, and is provisional until every
  *    worked-out vote under it is confirmed from the minutes;
+ *  - a pattern belongs to a roster PERSON (resolveMember on each vote's date), never to a printed name: a
+ *    city given no --roster still gets its patterns, each provisional with "no roster: grouped by printed
+ *    name", and a vote whose name the roster cannot resolve makes its pattern provisional too;
  *  - a uniform answer (every vote unanimous, or nothing found where the record was read) prints a
  *    warning, because a uniform answer may be a broken collector.
  */
@@ -21,7 +24,7 @@ import { readFileSync, realpathSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { validateInventory, type InventoryFile, type InventoryItem } from './schema.js';
 import { ConfirmationsSchema, confirmedVotes, countsUnderLocalRule, type Confirmations } from './confirm.js';
-import { normName } from './roster.js';
+import { normName, personKey, resolveMember, RosterFileSchema, type RosterFile } from './roster.js';
 
 /** The fewest votes a member must have cast for a pattern to exist (LR3). Never tuned. */
 export const PATTERN_MINIMUM = 5;
@@ -64,8 +67,13 @@ export interface Rollup {
 
 export interface Pattern {
   city: string;
+  /** The city's scope ("place:<7 digits>"): two cities can share a name. */
+  scope: string;
   topic_key: string;
+  /** The roster name of the person (or, with no roster, the first printed spelling). */
   member: string;
+  /** The roster seat(s) the votes were cast from, in the order first seen, joined by "/". "" without a roster. */
+  seat: string;
   yes: number;
   no: number;
   /** yes + no. Absent, abstain and recused votes are not cast. */
@@ -73,7 +81,24 @@ export interface Pattern {
   /** Cast votes that sit on an item whose worked-out votes are not confirmed. */
   unconfirmed: number;
   provisional: boolean;
+  /** Why it is provisional, beyond unconfirmed votes: no roster, or a name the roster could not resolve. */
+  reasons: string[];
 }
+
+export const NO_ROSTER = 'no roster: grouped by printed name';
+
+/**
+ * Who a printed vote name is, for counting: the roster person when the city has a roster, else the normalised
+ * printed name (which the caller must mark provisional). `unresolved` carries the resolver's error.
+ */
+function who(roster: RosterFile | undefined, name: string, date: string): { key: string; member: string; seat: string; unresolved?: string } {
+  if (!roster) return { key: `printed:${normName(name)}`, member: name, seat: '' };
+  const r = resolveMember(roster, name, date);
+  if ('error' in r) return { key: `unresolved:${normName(name)}`, member: name, seat: '', unresolved: r.error };
+  return { key: `person:${personKey(r.member)}`, member: r.member.name, seat: r.member.seat };
+}
+
+const rosterFor = (rosters: RosterFile[], scope: string): RosterFile | undefined => rosters.find((r) => r.city.scope === scope);
 
 /** Group by scope, never by name: two cities can share a name. Returns city label -> de-duplicated items. */
 function itemsByCity(files: InventoryFile[]): Map<string, { files: InventoryFile[]; items: Map<string, InventoryItem> }> {
@@ -102,20 +127,26 @@ function itemsByCity(files: InventoryFile[]): Map<string, { files: InventoryFile
  * passes the local rule (LR1, LR4). Emitted only at PATTERN_MINIMUM votes cast. Provisional while any of
  * its votes sits on an item whose worked-out votes are not confirmed (a mismatch counts as unconfirmed).
  */
-export function patterns(files: InventoryFile[], conf: Confirmations | null): Pattern[] {
+export function patterns(files: InventoryFile[], conf: Confirmations | null, rosters: RosterFile[] = []): Pattern[] {
   const acc = new Map<string, Pattern>();
-  for (const [city, { items }] of itemsByCity(files)) {
+  for (const [city, { files: cityFiles, items }] of itemsByCity(files)) {
+    const scope = cityFiles[0].city.scope;
+    const roster = rosterFor(rosters, scope);
     for (const it of items.values()) {
       if (it.item_kind !== 'project' || !countsUnderLocalRule(it)) continue;
-      const confirmed = confirmedVotes(it, conf).confirmed;
+      const confirmed = confirmedVotes(it, conf, roster ?? null).confirmed;
       for (const m of it.members) {
         if (m.vote !== 'yes' && m.vote !== 'no') continue;
-        const k = `${city}\u0000${it.topic_key}\u0000${normName(m.name)}`;
-        const p = acc.get(k) ?? { city, topic_key: it.topic_key, member: m.name, yes: 0, no: 0, cast: 0, unconfirmed: 0, provisional: false };
+        const w = who(roster, m.name, it.date);
+        const k = `${scope}\u0000${it.topic_key}\u0000${w.key}`;
+        const p = acc.get(k) ?? { city, scope, topic_key: it.topic_key, member: w.member, seat: '', yes: 0, no: 0, cast: 0, unconfirmed: 0, provisional: false, reasons: [] };
+        if (w.seat && !p.seat.split('/').includes(w.seat)) p.seat = p.seat ? `${p.seat}/${w.seat}` : w.seat;
+        if (!roster && !p.reasons.includes(NO_ROSTER)) p.reasons.push(NO_ROSTER);
+        if (w.unresolved && !p.reasons.some((x) => x.startsWith('name not resolved'))) p.reasons.push(`name not resolved on the roster: ${w.unresolved}`);
         p[m.vote] += 1;
         p.cast += 1;
         if (!confirmed) p.unconfirmed += 1;
-        p.provisional = p.unconfirmed > 0;
+        p.provisional = p.unconfirmed > 0 || p.reasons.length > 0;
         acc.set(k, p);
       }
     }
@@ -125,9 +156,9 @@ export function patterns(files: InventoryFile[], conf: Confirmations | null): Pa
     .sort((a, b) => a.city.localeCompare(b.city) || a.topic_key.localeCompare(b.topic_key) || a.member.localeCompare(b.member));
 }
 
-export function rollup(files: InventoryFile[], conf: Confirmations | null = null): Rollup {
+export function rollup(files: InventoryFile[], conf: Confirmations | null = null, rosters: RosterFile[] = []): Rollup {
   const byCity = itemsByCity(files);
-  const allPatterns = patterns(files, conf);
+  const allPatterns = patterns(files, conf, rosters);
 
   const cells: Cell[] = [];
   const none_subjects: Rollup['none_subjects'] = [];
@@ -135,6 +166,7 @@ export function rollup(files: InventoryFile[], conf: Confirmations | null = null
   const confirmation_mismatches: string[] = [];
 
   for (const [city, { files: cityFiles, items }] of byCity) {
+    const roster = rosterFor(rosters, cityFiles[0].city.scope);
     const coverage = new Map<string, InventoryFile['coverage'][number]>();
     for (const f of cityFiles) for (const c of f.coverage) if (!coverage.has(c.url)) coverage.set(c.url, c);
 
@@ -165,7 +197,7 @@ export function rollup(files: InventoryFile[], conf: Confirmations | null = null
       const c = get(it.topic_key);
       if (it.topic_key === 'none') noneCount.set(it.subject, (noneCount.get(it.subject) ?? 0) + 1);
       if (it.record_type === 'CONSENT') c.consent += 1;
-      if (it.members.some((m) => m.derived === true)) confirmation_mismatches.push(...confirmedVotes(it, conf).mismatch);
+      if (it.members.some((m) => m.derived === true)) confirmation_mismatches.push(...confirmedVotes(it, conf, roster ?? null).mismatch);
       // Only a record counts. Anything else (older files carry no status) is a lead.
       if (it.status !== 'record') { c.leads += 1; continue; }
       if (it.record_type === 'CONSENT') { c.leads += 1; continue; }
@@ -183,7 +215,7 @@ export function rollup(files: InventoryFile[], conf: Confirmations | null = null
       else c.named_unknown += 1;
       if (it.item_kind === 'policy') c.records_policy += 1;
       for (const m of it.members) {
-        if (m.vote === 'yes' || m.vote === 'no' || m.vote === 'abstain') c._members.add(normName(m.name));
+        if (m.vote === 'yes' || m.vote === 'no' || m.vote === 'abstain') c._members.add(who(roster, m.name, it.date).key);
       }
     }
     for (const cv of coverage.values()) {
@@ -241,7 +273,8 @@ export function renderMarkdown(r: Rollup): string {
   out.push('A pattern shows a side only. It never picks a position alone. Provisional means worked-out votes are not yet confirmed from the minutes.', '');
   out.push('| City | Topic | Member | Pattern |', '|---|---|---|---|');
   for (const p of r.patterns) {
-    const note = p.provisional ? `, ${p.unconfirmed} not yet confirmed — provisional` : '';
+    const why = [...(p.unconfirmed > 0 ? [`${p.unconfirmed} not yet confirmed`] : []), ...p.reasons];
+    const note = p.provisional ? `, ${why.join('; ')} — provisional` : '';
     out.push(`| ${esc(p.city)} | ${p.topic_key} | ${esc(p.member)} | ${p.yes} of ${p.cast} Yes${note} |`);
   }
   if (r.confirmation_mismatches.length > 0) {
@@ -263,18 +296,33 @@ function main(argv: string[]): number {
   };
   const confPaths: string[] = [];
   for (let p = take('--confirmations'); p !== undefined; p = take('--confirmations')) confPaths.push(p);
+  const rosterPaths: string[] = [];
+  for (let p = take('--roster'); p !== undefined; p = take('--roster')) rosterPaths.push(p);
   const out = take('--out');
   const topicsPath = take('--topics');
   if (!out || !topicsPath || argv.length === 0) {
-    console.error('usage: rollup.ts --topics <topics.json> --out <REPORT-table.md> [--confirmations <confirmations.json>]... <file>...');
+    console.error('usage: rollup.ts --topics <topics.json> --out <REPORT-table.md> [--roster <roster.json>]... [--confirmations <confirmations.json>]... <file>...');
     return 2;
   }
-  const topics = JSON.parse(readFileSync(topicsPath, 'utf8')) as string[];
+  const topics: unknown = JSON.parse(readFileSync(topicsPath, 'utf8'));
+  if (!Array.isArray(topics) || topics.length === 0 || !topics.every((x) => typeof x === 'string')) {
+    console.error(`${topicsPath}: expected a non-empty JSON array of topic keys (strings)`);
+    return 2;
+  }
+  const rosters: RosterFile[] = [];
+  for (const p of rosterPaths) {
+    const parsed = RosterFileSchema.safeParse(JSON.parse(readFileSync(p, 'utf8')));
+    if (!parsed.success) {
+      console.error(`FAIL  ${p}: not a valid roster`);
+      return 1;
+    }
+    rosters.push(parsed.data);
+  }
   // Never roll up a file the validator would refuse: the table would carry its faults silently.
   const files: InventoryFile[] = [];
   for (const p of argv) {
     const data: unknown = JSON.parse(readFileSync(p, 'utf8'));
-    const v = validateInventory(data, topics);
+    const v = validateInventory(data, topics as string[]);
     if (!v.ok) {
       console.error(`FAIL  ${p}`);
       for (const e of v.errors.slice(0, 20)) console.error(`      ${e}`);
@@ -283,7 +331,7 @@ function main(argv: string[]): number {
     files.push(data as InventoryFile);
   }
   // Several confirmation files (one per city) are merged into one list.
-  let conf: Confirmations | null = null;
+  let conf = null as Confirmations | null;
   for (const p of confPaths) {
     const parsed = ConfirmationsSchema.safeParse(JSON.parse(readFileSync(p, 'utf8')));
     if (!parsed.success) {
@@ -293,11 +341,13 @@ function main(argv: string[]): number {
     }
     conf = { confirmations: [...(conf?.confirmations ?? []), ...parsed.data.confirmations] };
   }
-  const r = rollup(files, conf);
+  const r = rollup(files, conf, rosters);
   writeFileSync(out, renderMarkdown(r));
   console.log(`${files.length} file(s), ${r.city_notes.length} city(ies), ${r.cells.length} city x topic row(s) -> ${out}`);
   for (const n of r.city_notes) for (const w of n.warnings) console.log(`WARNING ${n.city}: ${w}`);
   for (const m of r.confirmation_mismatches) console.log(`WARNING confirmation mismatch: ${m}`);
+  const noRoster = [...new Set(files.map((f) => f.city.scope))].filter((sc) => !rosters.some((x) => x.city.scope === sc));
+  for (const sc of noRoster) console.log(`WARNING ${sc}: no --roster given; its patterns are grouped by printed name and provisional`);
   console.log(`${r.patterns.length} pattern(s), ${r.patterns.filter((p) => p.provisional).length} provisional`);
   return 0;
 }

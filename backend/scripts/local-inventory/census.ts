@@ -1,12 +1,15 @@
 /**
  * census.ts — the census a later research stage (Stage 0) uses, built only from trusted cities.
  *
- *   npx tsx scripts/local-inventory/census.ts --topic <key> --city <abs dir>... --duties <abs json> --topics <abs topics.json> --out <abs dir>
+ *   npx tsx scripts/local-inventory/census.ts --topic <key> --city <abs dir>... --duties <abs json> --topics <abs topics.json> --codebook <abs tagging codebook> --out <abs dir>
  *
- * A city directory holds full.json, optionally deep.json and confirmations.json, and trust.json.
+ * A city directory holds full.json, roster.json, optionally deep.json and confirmations.json, and trust.json.
+ * Every printed name is turned into a roster person by roster.ts resolveMember; a name it cannot resolve, a
+ * missing roster, or any confirmation that disagrees with the inventory withdraws the whole city.
  * Reads the trusted cities' `record` items on one topic and writes:
  *   gates.tsv    one row per on-topic record, with the gate (LR1, LR4) that applies to it;
- *   records.tsv  one row per member who voted yes or no on an ungated `policy` record (LR2);
+ *   records.tsv  one row per member who voted yes or no on an ungated `policy` record (LR2), with the city
+ *                scope, the roster name and seat, and under_10pct_no (under 10% No among Yes+No: the LR1 hold);
  *   patterns.tsv per-member patterns from `project` records (LR3), confirmed ones only.
  * A city that is not trusted, or whose files changed since they were trusted, is refused and adds nothing.
  * Spec: docs/superpowers/specs/2026-11-24-local-inventory-gates-design.md ("How Stage L feeds Stages 0-5").
@@ -22,8 +25,10 @@ import { gateForVote } from '../lib/gatePrescreen.js';
 import type { Vote } from '../lib/sourceStore.js';
 import { InventoryFileSchema, type InventoryFile, type InventoryItem } from './schema.js';
 import { ConfirmationsSchema, confirmedVotes, type Confirmations } from './confirm.js';
-import { checkTrust } from './trust.js';
+import { checkTrust, readCodebook, readTopics } from './trust.js';
 import { patterns as rollupPatterns, type Pattern } from './rollup.js';
+import { RosterFileSchema, resolveMember, type RosterFile } from './roster.js';
+import type { Codebook } from './codebook.js';
 
 export type { TrustFile } from './trust.js';
 
@@ -52,15 +57,20 @@ export interface GateRow {
 
 export interface CensusRecord {
   item_id: string;
-  city: string;
+  /** The city's scope ("place:<7 digits>"): two cities can share a name. */
+  scope: string;
   date: string;
+  /** The roster name, never the printed spelling. */
   member: string;
+  seat: string;
   vote: 'yes' | 'no';
+  /** True when the vote had under 10% No among Yes+No (the LR1 hold pending confirmation). */
+  under_10pct_no: boolean;
 }
 
 export interface CensusInput {
   topic: string;
-  cities: { dir: string; full: InventoryFile; deep: InventoryFile | null; conf: Confirmations | null; trust: CityTrust }[];
+  cities: { dir: string; full: InventoryFile; deep: InventoryFile | null; conf: Confirmations | null; trust: CityTrust; roster: RosterFile | null }[];
   /** Item id -> the body was carrying out a duty a higher law set. */
   duties: Record<string, boolean>;
 }
@@ -84,7 +94,7 @@ const readOrNull = (dir: string) => (rel: string): Buffer | null => {
  * Judge trust with trust.ts's checkTrust, the one staleness check, on the bytes `read` returns.
  * A trust.json that exists but cannot be parsed is an input error.
  */
-function trustFrom(cityDir: string, topicsPath: string, read: (rel: string) => Buffer | null): CityTrust {
+function trustFrom(cityDir: string, topicsPath: string, codebook: Codebook, read: (rel: string) => Buffer | null): CityTrust {
   const raw = read('trust.json');
   if (raw !== null) {
     try {
@@ -93,13 +103,13 @@ function trustFrom(cityDir: string, topicsPath: string, read: (rel: string) => B
       throw new InputError(`${join(cityDir, 'trust.json')}: ${(e as Error).message.split('\n')[0]}`);
     }
   }
-  const r = checkTrust(cityDir, topicsPath, read);
+  const r = checkTrust(cityDir, topicsPath, codebook, read);
   return { trusted: r.trusted, stale: r.stale, problems: r.problems };
 }
 
 /** A city is usable only when this says trusted with nothing stale and no problems. */
-export function readTrust(cityDir: string, topicsPath: string): CityTrust {
-  return trustFrom(cityDir, topicsPath, readOrNull(cityDir));
+export function readTrust(cityDir: string, topicsPath: string, codebook: Codebook): CityTrust {
+  return trustFrom(cityDir, topicsPath, codebook, readOrNull(cityDir));
 }
 
 /** Full and deep passes may overlap: one copy per id, preferring the copy whose text was read. */
@@ -126,7 +136,8 @@ export function buildCensus(input: CensusInput): Census {
   const gates: GateRow[] = [];
   const records: CensusRecord[] = [];
   const trustedFiles: InventoryFile[] = [];
-  let conf: Confirmations | null = null;
+  const cityRosters: RosterFile[] = [];
+  let conf = null as Confirmations | null;
 
   for (const c of input.cities) {
     const name = c.full.city.name;
@@ -138,7 +149,23 @@ export function buildCensus(input: CensusInput): Census {
     if ((c.trust.problems ?? []).length > 0) { refused.push({ city: name, reason: `not trusted: ${c.trust.problems!.join('; ')}` }); continue; }
     if (c.trust.stale.length > 0) { refused.push({ city: name, reason: `stale: ${c.trust.stale.join(', ')} changed since it was trusted` }); continue; }
 
+    if (!c.roster) { refused.push({ city: name, reason: 'no roster: roster.json is missing or invalid, so no name can be resolved to a person' }); continue; }
+    const roster = c.roster;
     const items = mergedItems(c.full, c.deep);
+    // A confirmation that disagrees with the inventory withdraws the whole city (ruling 6).
+    const mismatches = items.flatMap((it) => confirmedVotes(it, c.conf, roster).mismatch);
+    if (mismatches.length > 0) { refused.push({ city: name, reason: `confirmation mismatch: ${mismatches.join('; ')}` }); continue; }
+    // Every voter on an item the census reads must be a roster person (ruling 2).
+    const unresolved: string[] = [];
+    for (const it of items) {
+      if (it.status !== 'record' || it.topic_key !== input.topic) continue;
+      for (const m of it.members) {
+        const r = resolveMember(roster, m.name, it.date);
+        if ('error' in r) unresolved.push(`${it.id}: ${r.error}`);
+      }
+    }
+    if (unresolved.length > 0) { refused.push({ city: name, reason: `name not resolved on the roster: ${unresolved.join('; ')}` }); continue; }
+    cityRosters.push(roster);
     // Patterns read the files, so give them only items that are not gated here (consent, higher-law duty).
     const kept = (it: InventoryItem) => it.record_type !== 'CONSENT' && input.duties[it.id] !== true;
     trustedFiles.push({ ...c.full, items: c.full.items.filter(kept) });
@@ -150,7 +177,7 @@ export function buildCensus(input: CensusInput): Census {
       const kind = it.record_type === 'CONSENT' ? 'consent' : 'action-item';
       const ownMotion = it.own_item?.confirmed === true;
       const duty = input.duties[it.id] === true;
-      const cv = confirmedVotes(it, c.conf);
+      const cv = confirmedVotes(it, c.conf, roster);
       let gate = cv.confirmed ? '' : 'unconfirmed-roll-call';
       if (gate === '') gate = gateForVote(asVote(it, kind), { ownMotion, higherLawDuty: duty, multiSubject: false, cityCouncil: true }) ?? '';
       const notes: string[] = [];
@@ -159,30 +186,35 @@ export function buildCensus(input: CensusInput): Census {
       if (it.record_type !== 'ACTION_ITEM_NAMED') notes.push('no named roll call — not a record');
       if (notes.length === 0) notes.push('single-subject not yet judged');
       if (gate === 'consent' && kind === 'action-item' && !ownMotion) notes.push("not confirmed as the council's own item");
-      let note = notes.join('; ');
-      if (cv.mismatch.length > 0) note += `; ${cv.mismatch.join('; ')}`;
+      const note = notes.join('; ');
       gates.push({
         instrument_id: it.id, vote_date: it.date, body: it.body, motion: it.title, kind,
         yes: count(it, 'yes'), no: count(it, 'no'), absent: count(it, 'absent'), body_size: it.members.length,
         own_motion: ownMotion, higher_law_duty: duty, multi_subject: false, gate, note,
       });
       if (gate === '' && it.item_kind === 'policy' && it.record_type === 'ACTION_ITEM_NAMED') {
+        const yes = count(it, 'yes');
+        const no = count(it, 'no');
+        const under = yes + no > 0 && no / (yes + no) < 0.1;
         for (const m of it.members) {
-          if (m.vote === 'yes' || m.vote === 'no') records.push({ item_id: it.id, city: name, date: it.date, member: m.name, vote: m.vote });
+          if (m.vote !== 'yes' && m.vote !== 'no') continue;
+          const r = resolveMember(roster, m.name, it.date);
+          if ('error' in r) continue; // unreachable: unresolved names refused the city above
+          records.push({ item_id: it.id, scope: c.full.city.scope, date: it.date, member: r.member.name, seat: r.member.seat, vote: m.vote, under_10pct_no: under });
         }
       }
     }
   }
 
-  const patterns = rollupPatterns(trustedFiles, conf).filter((p) => p.topic_key === input.topic && !p.provisional);
+  const patterns = rollupPatterns(trustedFiles, conf, cityRosters).filter((p) => p.topic_key === input.topic && !p.provisional);
   return { refused, gates, records, patterns };
 }
 
 // ---------- CLI ----------
 
 const GATE_COLUMNS: (keyof GateRow)[] = ['instrument_id', 'vote_date', 'body', 'motion', 'kind', 'yes', 'no', 'absent', 'body_size', 'own_motion', 'higher_law_duty', 'multi_subject', 'gate', 'note'];
-const RECORD_COLUMNS: (keyof CensusRecord)[] = ['item_id', 'city', 'date', 'member', 'vote'];
-const PATTERN_COLUMNS: (keyof Pattern)[] = ['city', 'topic_key', 'member', 'yes', 'no', 'cast'];
+const RECORD_COLUMNS: (keyof CensusRecord)[] = ['item_id', 'scope', 'date', 'member', 'seat', 'vote', 'under_10pct_no'];
+const PATTERN_COLUMNS: (keyof Pattern)[] = ['scope', 'topic_key', 'member', 'seat', 'yes', 'no', 'cast'];
 
 function tsv<T>(columns: (keyof T)[], rows: T[]): string {
   const cell = (v: unknown) => String(v ?? '').replace(/[\t\r\n]+/g, ' ');
@@ -219,11 +251,21 @@ function run(args: string[]): number {
   const topic = take('--topic');
   const dutiesPath = take('--duties');
   const topicsPath = take('--topics');
+  const codebookPath = take('--codebook');
   const out = take('--out');
-  if (!topic || !dutiesPath || !topicsPath || !out || dirs.length === 0 || argv.length > 0) {
-    console.error('usage: census.ts --topic <key> --city <abs dir>... --duties <abs json> --topics <abs topics.json> --out <abs dir>');
+  if (!topic || !dutiesPath || !topicsPath || !codebookPath || !out || dirs.length === 0 || argv.length > 0) {
+    console.error('usage: census.ts --topic <key> --city <abs dir>... --duties <abs json> --topics <abs topics.json> --codebook <abs tagging codebook> --out <abs dir>');
     return 2;
   }
+  let topicKeys: string[];
+  let codebook: Codebook;
+  try {
+    topicKeys = readTopics(topicsPath);
+    codebook = readCodebook(codebookPath);
+  } catch (e) {
+    throw new InputError((e as Error).message.split('\n')[0]);
+  }
+  if (!topicKeys.includes(topic)) throw new InputError(`--topic ${topic} is not in ${topicsPath} (${topicKeys.length} topic(s) listed)`);
   if (!existsSync(out) || !statSync(out).isDirectory()) throw new InputError(`${out}: output directory does not exist`);
   let duties: Record<string, boolean>;
   try {
@@ -243,7 +285,7 @@ function run(args: string[]): number {
       if (!cache.has(rel)) cache.set(rel, readOrNull(dir)(rel));
       return cache.get(rel)!;
     };
-    let full: InventoryFile, deep: InventoryFile | null, conf: Confirmations | null;
+    let full: InventoryFile, deep: InventoryFile | null, conf: Confirmations | null, roster: RosterFile | null;
     try {
       const fullBytes = read('full.json');
       if (fullBytes === null) throw new Error('full.json is missing');
@@ -252,11 +294,14 @@ function run(args: string[]): number {
       deep = deepBytes ? InventoryFileSchema.parse(JSON.parse(deepBytes.toString('utf8'))) : null;
       const confBytes = read('confirmations.json');
       conf = confBytes ? ConfirmationsSchema.parse(JSON.parse(confBytes.toString('utf8'))) : null;
+      const rosterBytes = read('roster.json');
+      if (rosterBytes === null) throw new Error('roster.json is missing');
+      roster = RosterFileSchema.parse(JSON.parse(rosterBytes.toString('utf8')));
     } catch (e) {
       refused.push({ city: dir, reason: `files could not be read: ${(e as Error).message.split('\n')[0]}` });
       continue;
     }
-    cities.push({ dir, full, deep, conf, trust: trustFrom(dir, topicsPath, read) });
+    cities.push({ dir, full, deep, conf, roster, trust: trustFrom(dir, topicsPath, codebook, read) });
   }
   const r = buildCensus({ topic, cities, duties });
   refused.push(...r.refused);

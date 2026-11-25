@@ -5,7 +5,11 @@ import { join } from 'node:path';
 import { fixture } from './fixture.js';
 import type { InventoryItem } from './schema.js';
 import type { Draw } from './sample.js';
-import { agreement, renderAgreement, runAgreement, type SecondTags } from './agreement.js';
+import { agreement, renderAgreement, runAgreement, type Resolution, type SecondTags } from './agreement.js';
+
+const ruling = (id: string): Resolution => ({ id, ruling: 'first-reader-stands', ruled_by: 'the owner', date: '2026-11-24' });
+/** A disagreements.md that records every id given. */
+const md = (ids: string[]) => `# Disagreements\n\n${ids.map((id) => `- ${id}: first reader / second reader — first reader stands`).join('\n')}\n`;
 
 function item(id: string, over: Partial<InventoryItem>): InventoryItem {
   return { ...fixture().items[0], id, ...over };
@@ -107,7 +111,7 @@ describe('agreement', () => {
     const r = agreement(b.items, b.draw, b.pass1, b.pass2);
     expect(fig(r, 'same_kind')).toMatchObject({ agree: 16, of: 17, verdict: 'small — rule each disagreement' });
     expect(r.ok).toBe(false);
-    const ruled = agreement(b.items, b.draw, b.pass1, b.pass2, ['t0']);
+    const ruled = agreement(b.items, b.draw, b.pass1, b.pass2, { resolved: [ruling('t0')], disagreementsMd: md(['t0']) });
     expect(ruled.ok).toBe(true);
   });
 
@@ -157,7 +161,8 @@ describe('agreement', () => {
     expect(r.reported.pass1_on_topic).toMatchObject({ agree: 39, of: 40, verdict: 'reported only' });
     expect(r.reported.hidden_called_on_topic).toEqual(['h1']);
     expect(r.reported.hidden_missing).toEqual(['h2']);
-    expect(r.ok).toBe(true);
+    // A hidden item pass 2 never read, and an unruled on-topic call on one, each block G8.
+    expect(r.ok).toBe(false);
   });
 
   it('exact integer comparison at the mark', () => {
@@ -196,16 +201,17 @@ describe('agreement input checks', () => {
   it('resolved cannot rescue a fail on a stratum of 20 or more', () => {
     const b = build({ topicAgree: 30 });
     const dis = agreement(b.items, b.draw, b.pass1, b.pass2).disagreements.map((d) => d.id);
-    const r = agreement(b.items, b.draw, b.pass1, b.pass2, dis);
+    const r = agreement(b.items, b.draw, b.pass1, b.pass2, { resolved: dis.map(ruling), disagreementsMd: md(dis) });
     expect(fig(r, 'same_topic').verdict).toBe('fail');
     expect(r.ok).toBe(false);
   });
 
-  it('a stray id in resolved changes nothing', () => {
+  it('a stray id in resolved fails G8 with a named reason and rescues nothing', () => {
     const b = build({ topicTotal: 17, kindDisagree: 1 });
-    const r = agreement(b.items, b.draw, b.pass1, b.pass2, ['t5', 'nope']);
+    const r = agreement(b.items, b.draw, b.pass1, b.pass2, { resolved: [ruling('t5'), ruling('nope')], disagreementsMd: md(['t0', 't5', 'nope']) });
     expect(r.ok).toBe(false);
-    expect(agreement(b.items, b.draw, b.pass1, b.pass2)).toEqual(r);
+    expect(r.problems.join(' ')).toMatch(/nope.*not a current disagreement/);
+    expect(r.problems.join(' ')).toMatch(/t5.*not a current disagreement/);
   });
 
   it('runAgreement exits 1 naming a malformed first-reader file', () => {
@@ -253,5 +259,87 @@ describe('runAgreement', () => {
       expect(rc).toBe(code);
       expect(readFileSync(out, 'utf8')).toMatch(/none_kept/);
     }
+  });
+});
+
+describe('resolved.json is a record of the owner\'s rulings, not a switch', () => {
+  const small = () => build({ topicTotal: 17, kindDisagree: 1 });
+  it('a ruled small-group disagreement passes only when disagreements.md records it', () => {
+    const b = small();
+    expect(agreement(b.items, b.draw, b.pass1, b.pass2, { resolved: [ruling('t0')] }).ok).toBe(false);
+    const noMd = agreement(b.items, b.draw, b.pass1, b.pass2, { resolved: [ruling('t0')] });
+    expect(noMd.problems.join(' ')).toMatch(/disagreements\.md is required/);
+    const notListed = agreement(b.items, b.draw, b.pass1, b.pass2, { resolved: [ruling('t0')], disagreementsMd: md(['t9']) });
+    expect(notListed.ok).toBe(false);
+    expect(notListed.problems.join(' ')).toMatch(/t0.*not recorded in disagreements\.md/);
+    expect(agreement(b.items, b.draw, b.pass1, b.pass2, { resolved: [ruling('t0')], disagreementsMd: md(['t0']) }).ok).toBe(true);
+  });
+  it('an entry with an empty ruled_by or date fails with a named reason', () => {
+    const b = small();
+    for (const bad of [{ ...ruling('t0'), ruled_by: ' ' }, { ...ruling('t0'), date: '' }]) {
+      const r = agreement(b.items, b.draw, b.pass1, b.pass2, { resolved: [bad], disagreementsMd: md(['t0']) });
+      expect(r.ok).toBe(false);
+      expect(r.problems.join(' ')).toMatch(/t0.*(ruled_by|date)/);
+    }
+  });
+  it('disagreements.md is required whenever there is any disagreement, even on a passing figure', () => {
+    const b = build({ noneAgree: 57 });
+    const r = agreement(b.items, b.draw, b.pass1, b.pass2);
+    expect(fig(r, 'none_kept').verdict).toBe('pass');
+    expect(r.ok).toBe(false);
+    const ids = r.disagreements.map((d) => d.id);
+    expect(agreement(b.items, b.draw, b.pass1, b.pass2, { disagreementsMd: md(ids) }).ok).toBe(true);
+  });
+  it('no disagreements needs no disagreements.md', () => {
+    const b = build();
+    expect(agreement(b.items, b.draw, b.pass1, b.pass2).ok).toBe(true);
+  });
+});
+
+describe('pass 2 must really read the hidden items, and TEXT NOT READ is never agreement', () => {
+  const withHidden = () => {
+    const b = build();
+    b.draw.hidden = ['h0', 'h1'];
+    for (const id of b.draw.hidden) b.items.push(item(id, { topic_key: 'none' }));
+    b.pass2['h0'] = { subject: 's', topic_key: 'none' };
+    b.pass2['h1'] = { subject: 's', topic_key: 'none' };
+    return b;
+  };
+  it('all hidden items read and kept none: ok', () => {
+    const b = withHidden();
+    expect(agreement(b.items, b.draw, b.pass1, b.pass2).ok).toBe(true);
+  });
+  it('a hidden item missing from pass 2 blocks G8, naming it', () => {
+    const b = withHidden();
+    delete b.pass2['h1'];
+    const r = agreement(b.items, b.draw, b.pass1, b.pass2);
+    expect(r.ok).toBe(false);
+    expect(r.problems.join(' ')).toMatch(/h1/);
+  });
+  it('a pass-2 row marked TEXT NOT READ is missing, not agreement (on-topic record and hidden item)', () => {
+    let b = withHidden();
+    b.pass2['t3'] = { subject: 'TEXT NOT READ: file empty', topic_key: 'residential-zoning', item_kind: 'policy' };
+    let r = agreement(b.items, b.draw, b.pass1, b.pass2);
+    expect(r.ok).toBe(false);
+    expect(fig(r, 'same_topic').agree).toBe(39);
+    expect(r.reported.not_read).toEqual(['t3']);
+    b = withHidden();
+    b.pass2['h0'] = { subject: 'TEXT NOT READ: missing', topic_key: 'none' };
+    r = agreement(b.items, b.draw, b.pass1, b.pass2);
+    expect(r.ok).toBe(false);
+    expect(r.reported.not_read).toEqual(['h0']);
+  });
+  it('a hidden item pass 2 calls on a topic blocks until ruled: upheld in hidden.json, or first reader stands in resolved.json', () => {
+    const b = withHidden();
+    b.pass2['h1'] = { subject: 's', topic_key: 'taxes', item_kind: 'policy' };
+    const r = agreement(b.items, b.draw, b.pass1, b.pass2, { disagreementsMd: md(['h1']) });
+    expect(r.ok).toBe(false);
+    expect(r.disagreements.find((d) => d.id === 'h1')?.figure).toBe('hidden');
+    // Upheld: the runner sets on_topic true in hidden.json, so G7 counts it.
+    const upheld = agreement(b.items, b.draw, b.pass1, b.pass2, { disagreementsMd: md(['h1']), hidden: [{ item_id: 'h0', on_topic: false }, { item_id: 'h1', on_topic: true }] });
+    expect(upheld.ok).toBe(true);
+    // Not upheld: the owner's ruling is recorded.
+    const stands = agreement(b.items, b.draw, b.pass1, b.pass2, { disagreementsMd: md(['h1']), resolved: [ruling('h1')] });
+    expect(stands.ok).toBe(true);
   });
 });

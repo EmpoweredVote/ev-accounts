@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { patterns, renderMarkdown, rollup } from './rollup.js';
-import { fixture } from './fixture.js';
+import { fixture, strictFixture } from './fixture.js';
+import type { RosterFile } from './roster.js';
 import type { Confirmations } from './confirm.js';
 import type { InventoryFile, InventoryItem } from './schema.js';
 
@@ -11,6 +12,8 @@ const recordFixture = (): InventoryFile => {
   return f;
 };
 const TOPIC = 'residential-zoning';
+/** The city's roster (Ann Alpha, Bob Beta, seated from 2020): patterns are keyed on these persons. */
+const ROSTERS: RosterFile[] = [strictFixture().roster];
 /** One project record per vote: the named member votes `vote`, the rest vote yes. */
 const projectItem = (n: number, vote: 'yes' | 'no' | 'absent' | 'abstain' | 'recused', over: Partial<InventoryItem> = {}): InventoryItem => ({
   ...fixture().items[0],
@@ -157,9 +160,9 @@ describe('rollup', () => {
 
   it('a pattern at exactly 5 qualifying votes disappears when one item has text_read false', () => {
     const f = patternFile(['yes', 'yes', 'yes', 'yes', 'yes']);
-    expect(patterns([f], null).find((x) => x.member === 'Ann Alpha')?.cast).toBe(5);
+    expect(patterns([f], null, ROSTERS).find((x) => x.member === 'Ann Alpha')?.cast).toBe(5);
     f.items[2].text_read = false;
-    expect(patterns([f], null).find((x) => x.member === 'Ann Alpha')).toBeUndefined();
+    expect(patterns([f], null, ROSTERS).find((x) => x.member === 'Ann Alpha')).toBeUndefined();
   });
 
   it('a policy record whose text was not read is not counted in records_policy', () => {
@@ -182,26 +185,26 @@ describe('rollup', () => {
     const deep = patternFile(['yes', 'yes', 'yes', 'yes', 'yes']);
     deep.pass = 'deep';
     // ids p0..p3 are shared; only p4 is new: 5 distinct items, not 9.
-    const ann = patterns([full, deep], null).find((x) => x.member === 'Ann Alpha')!;
+    const ann = patterns([full, deep], null, ROSTERS).find((x) => x.member === 'Ann Alpha')!;
     expect(ann.cast).toBe(5);
   });
 
   it('conf given while no item has a derived member: confirmed, not provisional', () => {
     const f = patternFile(['yes', 'yes', 'yes', 'yes', 'yes']);
-    const ann = patterns([f], { confirmations: [] }).find((x) => x.member === 'Ann Alpha')!;
+    const ann = patterns([f], { confirmations: [] }, ROSTERS).find((x) => x.member === 'Ann Alpha')!;
     expect(ann).toMatchObject({ unconfirmed: 0, provisional: false });
   });
 
   it('a member with 4 project votes has no pattern, with 5 has one', () => {
-    expect(patterns([patternFile(['yes', 'yes', 'yes', 'yes'])], null)).toEqual([]);
-    const p = patterns([patternFile(['yes', 'yes', 'yes', 'yes', 'no'])], null);
+    expect(patterns([patternFile(['yes', 'yes', 'yes', 'yes'])], null, ROSTERS)).toEqual([]);
+    const p = patterns([patternFile(['yes', 'yes', 'yes', 'yes', 'no'])], null, ROSTERS);
     const ann = p.find((x) => x.member === 'Ann Alpha')!;
     expect(ann).toMatchObject({ city: 'Testville', topic_key: TOPIC, yes: 4, no: 1, cast: 5, unconfirmed: 0, provisional: false });
   });
 
   it('an absence does not count toward the 5', () => {
-    expect(patterns([patternFile(['yes', 'yes', 'yes', 'yes', 'absent'])], null).find((x) => x.member === 'Ann Alpha')).toBeUndefined();
-    const p = patterns([patternFile(['yes', 'yes', 'yes', 'yes', 'absent', 'yes'])], null).find((x) => x.member === 'Ann Alpha')!;
+    expect(patterns([patternFile(['yes', 'yes', 'yes', 'yes', 'absent'])], null, ROSTERS).find((x) => x.member === 'Ann Alpha')).toBeUndefined();
+    const p = patterns([patternFile(['yes', 'yes', 'yes', 'yes', 'absent', 'yes'])], null, ROSTERS).find((x) => x.member === 'Ann Alpha')!;
     expect(p.cast).toBe(5);
   });
 
@@ -211,16 +214,16 @@ describe('rollup', () => {
     f.items.push(projectItem(11, 'yes', { status: 'lead' }));
     f.items.push(projectItem(12, 'yes', { own_item: { confirmed: false, source: 's' } }));
     f.items.push(projectItem(13, 'yes', { item_kind: 'policy' }));
-    expect(patterns([f], null)).toEqual([]);
+    expect(patterns([f], null, ROSTERS)).toEqual([]);
   });
 
   it('a pattern with derived votes and no confirmations is provisional, with the right unconfirmed count', () => {
     const f = patternFile(['yes', 'yes', 'yes', 'yes', 'yes']);
     f.items[0].members = [{ name: 'Ann Alpha', vote: 'yes', derived: true }, { name: 'Bob Beta', vote: 'yes' }];
     f.items[1].members = [{ name: 'Ann Alpha', vote: 'yes', derived: true }, { name: 'Bob Beta', vote: 'yes' }];
-    const ann = patterns([f], null).find((x) => x.member === 'Ann Alpha')!;
+    const ann = patterns([f], null, ROSTERS).find((x) => x.member === 'Ann Alpha')!;
     expect(ann).toMatchObject({ cast: 5, unconfirmed: 2, provisional: true });
-    const bob = patterns([f], null).find((x) => x.member === 'Bob Beta')!;
+    const bob = patterns([f], null, ROSTERS).find((x) => x.member === 'Bob Beta')!;
     expect(bob.unconfirmed).toBe(2); // Bob's own votes sit on the same unconfirmed items
   });
 
@@ -231,11 +234,11 @@ describe('rollup', () => {
       confirmations: [{ item_id: f.items[0].id, minutes_url: 'u', store_path: 's', date: '2026-06-10', members }],
     });
     const good = row([{ name: 'ann alpha', vote: 'yes' }, { name: 'Bob Beta', vote: 'yes' }]);
-    expect(patterns([f], good).find((x) => x.member === 'Ann Alpha')).toMatchObject({ unconfirmed: 0, provisional: false });
-    expect(rollup([f], good).confirmation_mismatches).toEqual([]);
+    expect(patterns([f], good, ROSTERS).find((x) => x.member === 'Ann Alpha')).toMatchObject({ unconfirmed: 0, provisional: false });
+    expect(rollup([f], good, ROSTERS).confirmation_mismatches).toEqual([]);
     const bad = row([{ name: 'Ann Alpha', vote: 'yes' }, { name: 'Cy Gamma', vote: 'yes' }]);
-    expect(patterns([f], bad).find((x) => x.member === 'Ann Alpha')).toMatchObject({ unconfirmed: 1, provisional: true });
-    const r = rollup([f], bad);
+    expect(patterns([f], bad, ROSTERS).find((x) => x.member === 'Ann Alpha')).toMatchObject({ unconfirmed: 1, provisional: true });
+    const r = rollup([f], bad, ROSTERS);
     expect(r.confirmation_mismatches).toHaveLength(2); // Bob only in the inventory, Cy only in the minutes
     expect(renderMarkdown(r)).toMatch(/WARNING.*confirmation/i);
   });
@@ -243,19 +246,19 @@ describe('rollup', () => {
   it('keys a pattern by normalised name and prints the first spelling seen', () => {
     const f = patternFile(['yes', 'yes', 'yes', 'yes', 'yes']);
     f.items[1].members[0].name = 'ANN alpha';
-    const p = patterns([f], null).filter((x) => x.member.toLowerCase() === 'ann alpha');
+    const p = patterns([f], null, ROSTERS).filter((x) => x.member.toLowerCase() === 'ann alpha');
     expect(p).toHaveLength(1);
     expect(p[0].member).toBe('Ann Alpha');
   });
 
   it('renders a pattern with its count, and says provisional when votes are unconfirmed', () => {
     const f = patternFile(['yes', 'yes', 'yes', 'yes', 'no']);
-    const md = renderMarkdown(rollup([f]));
+    const md = renderMarkdown(rollup([f], null, ROSTERS));
     expect(md).toMatch(/\d+ of \d+ Yes/);
     expect(md).toContain('4 of 5 Yes');
     expect(md).not.toContain('provisional');
     f.items[0].members[0] = { name: 'Ann Alpha', vote: 'yes', derived: true };
-    expect(renderMarkdown(rollup([f]))).toContain('4 of 5 Yes, 1 not yet confirmed — provisional');
+    expect(renderMarkdown(rollup([f], null, ROSTERS))).toContain('4 of 5 Yes, 1 not yet confirmed — provisional');
   });
 
   it('counts the members with a pattern in the cell', () => {
@@ -291,5 +294,54 @@ describe('rollup', () => {
     const f = recordFixture();
     f.items[0].split = null;
     expect(rollup([f]).city_notes[0].warnings).not.toContain('all named votes unanimous');
+  });
+
+  it('without a roster for the city a pattern is still printed, but provisional, with the reason', () => {
+    const f = patternFile(['yes', 'yes', 'yes', 'yes', 'yes']);
+    const ann = patterns([f], null).find((x) => x.member === 'Ann Alpha')!;
+    expect(ann).toMatchObject({ cast: 5, unconfirmed: 0, provisional: true });
+    expect(ann.reasons).toContain('no roster: grouped by printed name');
+    expect(renderMarkdown(rollup([f]))).toContain('no roster: grouped by printed name');
+  });
+
+  const src = { source_url: 'u', store_path: 'p' };
+  it('a same-surname succession printed "Smith" is two people, neither reaching 5 (review scenario 1)', () => {
+    const f = fixture();
+    const dates = ['2026-01-10', '2026-02-10', '2026-03-10', '2026-04-10', '2026-05-10', '2026-06-10'];
+    f.items = dates.map((d, i) => projectItem(i, 'yes', { date: d, members: [{ name: 'Smith', vote: 'yes' }, { name: 'Bob Beta', vote: 'yes' }] }));
+    const roster: RosterFile = { city: f.city, members: [
+      { name: 'Pat Smith', seat: 'D5', from: '2025-01-01', to: '2026-03-31', ...src },
+      { name: 'Lee Smith', seat: 'D5', from: '2026-04-01', to: null, ...src },
+      { name: 'Bob Beta', seat: 'D2', from: '2020-01-01', to: null, ...src },
+    ] };
+    const p = patterns([f], null, [roster]);
+    expect(p.map((x) => x.member)).toEqual(['Bob Beta']);
+    expect(p[0]).toMatchObject({ cast: 6, provisional: false, seat: 'D2', scope: 'place:1800001' });
+  });
+
+  it('"A. Smith" and "B. Smith" seated together are two patterns, not one of 12 (review scenario 2)', () => {
+    const f = fixture();
+    f.items = Array.from({ length: 6 }, (_, i) => projectItem(i, 'yes', { members: [{ name: 'A. Smith', vote: 'yes' }, { name: 'B. Smith', vote: 'no' }], split: true }));
+    const roster: RosterFile = { city: f.city, members: [
+      { name: 'Ann Smith', seat: 'D1', from: '2020-01-01', to: null, ...src },
+      { name: 'Bob Smith', seat: 'D2', from: '2020-01-01', to: null, ...src },
+    ] };
+    const p = patterns([f], null, [roster]);
+    expect(p.map((x) => [x.member, x.yes, x.no, x.cast])).toEqual([['Ann Smith', 6, 0, 6], ['Bob Smith', 0, 6, 6]]);
+  });
+
+  it('a printed name the roster cannot resolve makes its pattern provisional, naming the reason', () => {
+    const f = patternFile(['yes', 'yes', 'yes', 'yes', 'yes']);
+    for (const it of f.items) it.members[0].name = 'Nobody Atall';
+    const p = patterns([f], null, ROSTERS).find((x) => x.member === 'Nobody Atall')!;
+    expect(p.provisional).toBe(true);
+    expect(p.reasons.join(' ')).toMatch(/not resolved/);
+  });
+
+  it('members_with_named_record counts roster persons: two spellings of one person count once', () => {
+    const f = recordFixture();
+    const second = { ...f.items[0], id: 'x2', members: [{ name: 'A. Alpha', vote: 'yes' as const }, { name: 'Bob Beta', vote: 'no' as const }] };
+    f.items.push(second);
+    expect(cell(rollup([f], null, ROSTERS), 'Testville', TOPIC)!.members_with_named_record).toBe(2);
   });
 });

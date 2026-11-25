@@ -1,14 +1,17 @@
 /**
  * validate.ts — check local-inventory files against the schema, the topic list and their window.
  *
- *   npx tsx scripts/local-inventory/validate.ts --topics <abs topics.json> [--strict --roster <abs roster.json>] <abs file>...
+ *   npx tsx scripts/local-inventory/validate.ts --topics <abs topics.json> [--strict --roster <abs roster.json> --store <abs <city>/store-staging>] <abs file>...
  *
  * --strict adds the trust gates, including a check of every printed voter against the council seated on the
- * meeting date, so it needs --roster; --roster is only meaningful with --strict.
+ * meeting date, so it needs --roster; and a check that each record's saved text exists under the store root
+ * and holds its deciding quote, so it needs --store. --roster and --store are only meaningful with --strict.
+ * Given a full and a deep file, --strict also fails an id whose two copies list different members or votes.
  * Exit 0 when every file passes; exit 1 naming each error; exit 2 on bad usage.
  */
 import { readFileSync } from 'node:fs';
-import { isRecord, validateInventory, type InventoryItem } from './schema.js';
+import { compareCopies, isRecord, validateInventory, type InventoryFile, type InventoryItem } from './schema.js';
+import { storeReader } from './store.js';
 import { RosterFileSchema, validateRoster, type RosterFile } from './roster.js';
 
 function flagValue(argv: string[], flag: string): { value?: string; used: number[]; bad: boolean } {
@@ -21,20 +24,26 @@ function flagValue(argv: string[], flag: string): { value?: string; used: number
 function main(argv: string[]): number {
   const t = flagValue(argv, '--topics');
   const r = flagValue(argv, '--roster');
+  const st = flagValue(argv, '--store');
   const strict = argv.includes('--strict');
-  if (t.value === undefined || t.bad || r.bad) {
-    console.error('usage: validate.ts --topics <topics.json> [--strict --roster <roster.json>] <file>...');
+  if (t.value === undefined || t.bad || r.bad || st.bad) {
+    console.error('usage: validate.ts --topics <topics.json> [--strict --roster <roster.json> --store <abs store dir>] <file>...');
     return 2;
   }
   if (strict && r.value === undefined) {
     console.error('--strict needs --roster <roster.json>');
     return 2;
   }
-  if (r.value !== undefined && !strict) {
-    console.error('--roster is only used with --strict; add --strict, or drop --roster');
+  if (strict && st.value === undefined) {
+    console.error('--strict needs --store <abs dir> (the city\'s store-staging folder of saved texts)');
     return 2;
   }
-  const skip = new Set([...t.used, ...r.used, ...(strict ? [argv.indexOf('--strict')] : [])]);
+  if ((r.value !== undefined || st.value !== undefined) && !strict) {
+    console.error('--roster and --store are only used with --strict; add --strict, or drop them');
+    return 2;
+  }
+  const readStore = st.value !== undefined ? storeReader(st.value) : undefined;
+  const skip = new Set([...t.used, ...r.used, ...st.used, ...(strict ? [argv.indexOf('--strict')] : [])]);
   const files = argv.filter((_, n) => !skip.has(n));
   if (files.length === 0) {
     console.error('no inventory files given');
@@ -57,9 +66,11 @@ function main(argv: string[]): number {
     roster = RosterFileSchema.parse(raw);
   }
   let bad = 0;
+  const parsed: InventoryFile[] = [];
   for (const path of files) {
     const data: unknown = JSON.parse(readFileSync(path, 'utf8'));
-    const res = validateInventory(data, topics as string[], { roster, strict });
+    const res = validateInventory(data, topics as string[], { roster, strict, readStore });
+    if (res.ok) parsed.push(data as InventoryFile);
     const items = ((data as { items?: InventoryItem[] }).items ?? []) as InventoryItem[];
     if (res.ok) {
       const records = items.filter(isRecord).length;
@@ -73,6 +84,13 @@ function main(argv: string[]): number {
       console.log(`FAIL  ${path}`);
       for (const e of res.errors) console.log(`      ${e}`);
     }
+  }
+  if (strict && parsed.length > 1) {
+    const diff = compareCopies(parsed);
+    const ids = new Set(parsed.flatMap((f) => f.items.map((it) => it.id)));
+    console.log(`${diff.length === 0 ? 'OK   ' : 'FAIL '} full and deep copies compared (${parsed.length} files, ${ids.size} distinct ids)`);
+    for (const e of diff) console.log(`      ${e}`);
+    if (diff.length > 0) bad += 1;
   }
   return bad === 0 ? 0 : 1;
 }

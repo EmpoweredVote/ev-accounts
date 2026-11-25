@@ -1,5 +1,7 @@
 import { describe, expect, it } from 'vitest';
-import { matchMember, normName, seatedOn, validateRoster, type RosterFile } from './roster.js';
+import { personKey, resolveMember, normName, seatedOn, validateRoster, type RosterFile } from './roster.js';
+
+const matchMember = resolveMember;
 
 const R: RosterFile = {
   city: { name: 'Testville', state: 'IN', scope: 'place:1800000' },
@@ -42,10 +44,11 @@ describe('roster by date', () => {
     expect('error' in matchMember(one, 'Bob Smith', '2024-03-01')).toBe(true);
     expect('member' in matchMember(one, 'Smith', '2024-03-01')).toBe(true);
   });
-  it('matches a hyphenated bare surname by whole trailing tokens', () => {
+  it('matches a hyphenated bare surname only as the whole surname', () => {
     expect('member' in matchMember(R, 'Pena-Ruiz', '2024-03-01')).toBe(true);
-    expect('error' in matchMember(R, 'Ruiz', '2024-03-01')).toBe(false); // trailing token "ruiz" is whole
-    expect('error' in matchMember(R, 'Pena', '2024-03-01')).toBe(true); // "pena" is not the trailing token
+    // The surname is the whole last word, "Peña-Ruiz": part of it is not a match (an alias can say so).
+    expect('error' in matchMember(R, 'Ruiz', '2024-03-01')).toBe(true);
+    expect('error' in matchMember(R, 'Pena', '2024-03-01')).toBe(true);
   });
   it('initial plus surname needs the initial to fit the first name', () => {
     const one: RosterFile = { ...R, members: [R.members[1]] };
@@ -76,6 +79,71 @@ describe('roster by date', () => {
   it('rejects a member with no source', () => {
     const bad = structuredClone(R);
     bad.members[0].source_url = '';
+    expect(validateRoster(bad).ok).toBe(false);
+  });
+});
+
+/** The review's identity scenarios: a printed name is turned into a roster person, never grouped as text. */
+describe('resolveMember: the one way a printed name becomes a person', () => {
+  const src = { source_url: 'u', store_path: 'p' };
+  const succession: RosterFile = {
+    city: R.city,
+    members: [
+      { name: 'Pat Smith', seat: 'D5', from: '2025-01-01', to: '2026-03-31', ...src },
+      { name: 'Lee Smith', seat: 'D5', from: '2026-04-01', to: null, ...src },
+    ],
+  };
+  it('a same-surname succession resolves "Smith" to a different person on each side of the change', () => {
+    const before = resolveMember(succession, 'Smith', '2026-03-31');
+    const after = resolveMember(succession, 'Smith', '2026-04-01');
+    expect('member' in before && before.member.name).toBe('Pat Smith');
+    expect('member' in after && after.member.name).toBe('Lee Smith');
+    expect('member' in before && 'member' in after && personKey(before.member) !== personKey(after.member)).toBe(true);
+  });
+  const together: RosterFile = {
+    city: R.city,
+    members: [
+      { name: 'Ann Smith', seat: 'D1', from: '2025-01-01', to: null, ...src },
+      { name: 'Bob Smith', seat: 'D2', from: '2025-01-01', to: null, ...src },
+    ],
+  };
+  it('"A. Smith" and "B. Smith" seated together are two people', () => {
+    const a = resolveMember(together, 'A. Smith', '2026-01-01');
+    const b = resolveMember(together, 'B. Smith', '2026-01-01');
+    expect('member' in a && a.member.name).toBe('Ann Smith');
+    expect('member' in b && b.member.name).toBe('Bob Smith');
+  });
+  it('a bare surname that fits two seated members is an error naming both', () => {
+    const r = resolveMember(together, 'Smith', '2026-01-01');
+    expect('error' in r && r.error).toMatch(/Ann Smith.*Bob Smith/);
+  });
+  it('a full printed name matches the roster person a bare surname also names', () => {
+    const r = resolveMember(succession, 'Pat Smith', '2026-01-01');
+    expect('member' in r && r.member.name).toBe('Pat Smith');
+  });
+  it('"Ann Smith" does not match "Mary Ann Smith" unless an alias says so', () => {
+    const one: RosterFile = { city: R.city, members: [{ name: 'Mary Ann Smith', seat: 'D1', from: '2025-01-01', to: null, ...src }] };
+    expect('error' in resolveMember(one, 'Ann Smith', '2026-01-01')).toBe(true);
+    one.members[0].aliases = ['Ann Smith'];
+    const r = resolveMember(one, 'Ann Smith', '2026-01-01');
+    expect('member' in r && r.member.name).toBe('Mary Ann Smith');
+  });
+  it('an alias matches by normalised equality only', () => {
+    const one: RosterFile = { city: R.city, members: [{ name: 'Robert Jones', seat: 'D1', from: '2025-01-01', to: null, aliases: ['Bobby Jones'], ...src }] };
+    expect('member' in resolveMember(one, 'BOBBY  JONES', '2026-01-01')).toBe(true);
+    expect('error' in resolveMember(one, 'Bobby J. Jonesy', '2026-01-01')).toBe(true);
+  });
+  it('a three-word printed name never falls back to a surname match', () => {
+    const one: RosterFile = { city: R.city, members: [{ name: 'Ann Smith', seat: 'D1', from: '2025-01-01', to: null, ...src }] };
+    expect('error' in resolveMember(one, 'Mary Ann Smith', '2026-01-01')).toBe(true);
+  });
+  it('personKey is the normalised roster name, shared by two rows of one person', () => {
+    expect(personKey(R.members[0])).toBe(personKey(R.members[3]));
+    expect(personKey(R.members[0])).toBe('jose pena ruiz');
+  });
+  it('validateRoster rejects an empty alias', () => {
+    const bad = structuredClone(together) as RosterFile;
+    bad.members[0].aliases = [''];
     expect(validateRoster(bad).ok).toBe(false);
   });
 });

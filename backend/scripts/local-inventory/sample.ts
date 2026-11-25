@@ -3,6 +3,14 @@
  *
  *   npx tsx scripts/local-inventory/sample.ts draw --prereg <abs prereg.json> --prereg-sha <abs sha file> \
  *     --full <abs full.json> [--deep <abs deep.json>] --out <abs dir>
+ *   npx tsx scripts/local-inventory/sample.ts worklist2 --draw <abs draw.json> --full <abs full.json> \
+ *     [--deep <abs deep.json>] --hidden <abs hidden.json> --out <abs dir>
+ *
+ * `draw` writes draw.json and the pass-1 worklist. The pass-2 worklist needs the hidden items' saved texts,
+ * which G7 reads AFTER the draw, so `worklist2` builds it once hidden.json exists: the drawn on-topic records
+ * (their `text_store_path`) mixed with the hidden items (their hidden.json `store_path`). Both worklists are
+ * plain JSON arrays of rows. Ids with no saved text go to `pass2-missing-text.json`, a file the reader is never
+ * handed; any such id makes worklist2 exit 1, naming it, and write no worklist.
  *
  * The marks, quotas and seed are written down and hashed BEFORE any draw. The draw refuses to run when
  * the hash file is missing or does not match the prereg's exact bytes, so a mark cannot be tuned after
@@ -61,6 +69,14 @@ export interface Pass2Row {
   date: string;
   title: string;
   text_store_path: string;
+}
+
+/**
+ * The hash a hash file records: its first whitespace-separated word. Accepts a bare hash and the
+ * `<hash>  <path>` line `shasum -a 256` writes. The one reader of a hash file (sample.ts and trust.ts).
+ */
+export function recordedHash(fileText: string): string {
+  return fileText.trim().split(/\s+/)[0] ?? '';
 }
 
 /** SHA-256 hex of the text's exact bytes (UTF-8). */
@@ -145,7 +161,7 @@ export function pass1Worklist(items: InventoryItem[], order: () => number): Pass
 }
 
 /** Rows for pass 2: id, date, title, text_store_path only. An item with no saved text is reported, not listed. */
-export function pass2Worklist(items: InventoryItem[], order: () => number): { rows: Pass2Row[]; missing_text: string[] } {
+export function pass2Worklist(items: { id: string; date: string; title: string; text_store_path?: string }[], order: () => number): { rows: Pass2Row[]; missing_text: string[] } {
   const rows: Pass2Row[] = [];
   const missing_text: string[] = [];
   for (const it of shuffled(items, order)) {
@@ -174,7 +190,7 @@ export function runDraw(opts: RunDrawOptions): number {
   }
   let recorded: string;
   try {
-    recorded = readFileSync(opts.preregSha, 'utf8').trim().split(/\s+/)[0] ?? '';
+    recorded = recordedHash(readFileSync(opts.preregSha, 'utf8'));
   } catch {
     console.error(`REFUSED: hash file ${opts.preregSha} is missing — hash the prereg before drawing`);
     return 1;
@@ -197,18 +213,65 @@ export function runDraw(opts: RunDrawOptions): number {
   for (const it of [...(deep ? deep.items : []), ...full.items]) all.set(it.id, it);
   const get = (id: string) => all.get(id)!;
   const pass1Ids = [...new Set([...second_reader.on_topic, ...second_reader.none_own_vote, ...second_reader.consent])];
-  const pass2Ids = [...new Set([...second_reader.on_topic.filter((id) => get(id).status === 'record'), ...hidden])];
   const pass1 = pass1Worklist(pass1Ids.map(get), rng(`${prereg.seed}:pass1`));
-  const pass2 = pass2Worklist(pass2Ids.map(get), rng(`${prereg.seed}:pass2`));
 
   mkdirSync(opts.out, { recursive: true });
   writeFileSync(`${opts.out}/draw.json`, JSON.stringify(draw, null, 2) + '\n');
   writeFileSync(`${opts.out}/pass1-worklist.json`, JSON.stringify(pass1, null, 2) + '\n');
-  writeFileSync(`${opts.out}/pass2-worklist.json`, JSON.stringify(pass2, null, 2) + '\n');
   console.log(
     `drew on_topic ${second_reader.on_topic.length}, none_own_vote ${second_reader.none_own_vote.length}, consent ${second_reader.consent.length}, hidden ${hidden.length}; ` +
-      `pass 1 ${pass1.length} rows, pass 2 ${pass2.rows.length} rows (${pass2.missing_text.length} without saved text) -> ${opts.out}`,
+      `pass 1 ${pass1.length} rows -> ${opts.out} (pass 2: read the hidden texts into hidden.json, then run worklist2)`,
   );
+  return 0;
+}
+
+export interface RunWorklist2Options {
+  draw: string;
+  full: string;
+  deep?: string;
+  hidden: string;
+  out: string;
+}
+
+/** The worklist2 CLI body. 0 written; 1 refused (an id with no saved text, or hidden.json not matching the draw). */
+export function runWorklist2(opts: RunWorklist2Options): number {
+  const read = (p: string) => JSON.parse(readFileSync(p, 'utf8')) as unknown;
+  const draw = read(opts.draw) as Draw;
+  const full = read(opts.full) as InventoryFile;
+  const deep = opts.deep ? (read(opts.deep) as InventoryFile) : null;
+  const hidden = read(opts.hidden) as { results?: { item_id: string; store_path: string }[] };
+  const results = Array.isArray(hidden?.results) ? hidden.results : [];
+  const listed = results.map((r) => r.item_id).sort();
+  if (listed.join('\n') !== [...draw.hidden].sort().join('\n')) {
+    console.error(`REFUSED: ${opts.hidden} lists ${listed.length} item(s), but the draw holds ${draw.hidden.length} hidden id(s); they must be the same ids`);
+    return 1;
+  }
+  const all = new Map<string, InventoryItem>();
+  for (const it of [...(deep ? deep.items : []), ...full.items]) all.set(it.id, it);
+  const missingIds = [...draw.second_reader.on_topic, ...draw.hidden].filter((id) => !all.has(id));
+  if (missingIds.length > 0) {
+    console.error(`REFUSED: drawn id(s) not in the inventory files: ${missingIds.join(', ')}`);
+    return 1;
+  }
+  const storeOf = new Map(results.map((r) => [r.item_id, r.store_path]));
+  const entries = new Map<string, { id: string; date: string; title: string; text_store_path?: string }>();
+  for (const id of draw.second_reader.on_topic) {
+    const it = all.get(id)!;
+    if (it.status === 'record') entries.set(id, { id, date: it.date, title: it.title, text_store_path: it.text_store_path?.trim() || undefined });
+  }
+  for (const id of draw.hidden) {
+    const it = all.get(id)!;
+    entries.set(id, { id, date: it.date, title: it.title, text_store_path: storeOf.get(id)?.trim() || undefined });
+  }
+  const pass2 = pass2Worklist([...entries.values()].sort((a, b) => a.id.localeCompare(b.id)), rng(`${draw.prereg_sha256}:pass2`));
+  mkdirSync(opts.out, { recursive: true });
+  writeFileSync(`${opts.out}/pass2-missing-text.json`, JSON.stringify(pass2.missing_text, null, 2) + '\n');
+  if (pass2.missing_text.length > 0) {
+    console.error(`REFUSED: ${pass2.missing_text.length} pass-2 item(s) have no saved text: ${pass2.missing_text.join(', ')} — save each text and set its path, then re-run`);
+    return 1;
+  }
+  writeFileSync(`${opts.out}/pass2-worklist.json`, JSON.stringify(pass2.rows, null, 2) + '\n');
+  console.log(`pass 2 ${pass2.rows.length} rows (${entries.size - draw.hidden.length} on-topic records, ${draw.hidden.length} hidden items), 0 without saved text -> ${opts.out}/pass2-worklist.json`);
   return 0;
 }
 
@@ -217,8 +280,16 @@ function main(argv: string[]): number {
     const i = argv.indexOf(`--${name}`);
     return i >= 0 ? argv[i + 1] : undefined;
   };
+  if (argv[0] === 'worklist2') {
+    const [draw, full, hidden, out] = [flag('draw'), flag('full'), flag('hidden'), flag('out')];
+    if (!draw || !full || !hidden || !out) {
+      console.error('worklist2 needs --draw, --full, --hidden and --out (and --deep when one exists)');
+      return 2;
+    }
+    return runWorklist2({ draw, full, deep: flag('deep'), hidden, out });
+  }
   if (argv[0] !== 'draw') {
-    console.error('usage: sample.ts draw --prereg <abs> --prereg-sha <abs> --full <abs> [--deep <abs>] --out <abs dir>');
+    console.error('usage: sample.ts draw --prereg <abs> --prereg-sha <abs> --full <abs> [--deep <abs>] --out <abs dir>\n       sample.ts worklist2 --draw <abs> --full <abs> [--deep <abs>] --hidden <abs hidden.json> --out <abs dir>');
     return 2;
   }
   const prereg = flag('prereg');

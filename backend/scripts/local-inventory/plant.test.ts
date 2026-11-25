@@ -1,6 +1,6 @@
-import { mkdtempSync, writeFileSync } from 'node:fs';
+import { mkdirSync, mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
-import { join } from 'node:path';
+import { dirname, join } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { strictFixture } from './fixture.js';
 import { assertPlanted, main, plant, runFaults, type Fault } from './plant.js';
@@ -15,7 +15,7 @@ const src = { source: 'held copy', source_url: 'https://example.org/held' };
 
 /** strictFixture plus two unanimous named records (one known, one not), and a 2-vote known file. */
 function setup() {
-  const { file, roster } = strictFixture();
+  const { file, roster, readStore, store } = strictFixture();
   const base = file.items[0];
   const unanimous = (id: string, date: string, no: string) => ({
     ...base,
@@ -36,7 +36,7 @@ function setup() {
       { item_id: UNANIMOUS_ID, ...src, members: [{ name: 'Ann Alpha', vote: 'yes' }, { name: 'Bob Beta', vote: 'yes' }] },
     ],
   };
-  return { file, ctx: { roster, known } };
+  return { file, store, ctx: { roster, known, readStore } };
 }
 
 describe('plant', () => {
@@ -95,6 +95,19 @@ describe('assertPlanted', () => {
     const { file } = setup();
     expect(() => assertPlanted(file, file, 'x')).toThrow();
   });
+  it('throws when the marker is only something the original already holds (the item id)', () => {
+    const { file } = setup();
+    const other: InventoryFile = structuredClone(file);
+    other.collector = 'changed';
+    expect(() => assertPlanted(file, other, file.items[0].id)).toThrow(/marker/);
+  });
+  it('each fault\'s marker is the planted change itself, never the item id', () => {
+    const { file, ctx } = setup();
+    expect(plant(file, 'tally', ctx).marker).toBe('"tally":"2-1"');
+    expect(plant(file, 'off-roster', ctx).marker).toBe('{"name":"Zz Planted Fault","vote":"yes"}');
+    expect(plant(file, 'swap-known', ctx).marker).toBe('{"name":"Ann Alpha","vote":"no"}');
+    for (const f of ['tally', 'off-roster', 'swap-known'] as Fault[]) expect(plant(file, f, ctx).marker).not.toContain(file.items[0].id);
+  });
   it('throws when the marker is not in the planted file', () => {
     const { file } = setup();
     const other: InventoryFile = structuredClone(file);
@@ -134,17 +147,46 @@ describe('runFaults', () => {
   }
 });
 
+describe('runFaults on a deep file (the known comparison also reads the full file)', () => {
+  it('passes when the deep file holds the split known vote and a plain tally', () => {
+    const { file, ctx } = setup();
+    const deep = structuredClone(file);
+    deep.pass = 'deep';
+    deep.items = deep.items.filter((i) => i.id !== UNANIMOUS_ID);
+    const r = runFaults(deep, { ...ctx, companions: [file] }, TOPICS);
+    expect(r.clean).toBe(true);
+    expect(r.results.every((x) => x.caught)).toBe(true);
+  });
+  it('swaps the first split known vote that the planted file holds', () => {
+    const { file, ctx } = setup();
+    const known = { votes: [{ ...ctx.known.votes[0], item_id: 'place:1800001:2025-01-01:Elsewhere' }, ...ctx.known.votes] };
+    const { file: p } = plant(file, 'swap-known', { ...ctx, known });
+    expect(p.items[0].members.map((m) => m.vote)).toEqual(['no', 'yes']);
+  });
+  it('cannot plant the swap when the deep file lacks the split known vote', () => {
+    const { file, ctx } = setup();
+    const deep = structuredClone(file);
+    deep.pass = 'deep';
+    deep.items = deep.items.filter((i) => i.id !== SPLIT_ID);
+    expect(() => runFaults(deep, { ...ctx, companions: [file] }, TOPICS)).toThrow(/split known vote/);
+  });
+});
+
 describe('main', () => {
   function files() {
-    const { file, ctx } = setup();
+    const { file, ctx, store } = setup();
     const dir = mkdtempSync(join(tmpdir(), 'plant-'));
+    for (const [rel, text] of Object.entries(store)) {
+      mkdirSync(dirname(join(dir, 'store', rel)), { recursive: true });
+      writeFileSync(join(dir, 'store', rel), text);
+    }
     const w = (n: string, v: unknown) => {
       const p = join(dir, n);
       writeFileSync(p, JSON.stringify(v));
       return p;
     };
     return {
-      args: ['--file', w('f.json', file), '--roster', w('r.json', ctx.roster), '--known', w('k.json', ctx.known), '--topics', w('t.json', TOPICS)],
+      args: ['--file', w('f.json', file), '--roster', w('r.json', ctx.roster), '--known', w('k.json', ctx.known), '--topics', w('t.json', TOPICS), '--store', join(dir, 'store')],
       w,
       dir,
     };

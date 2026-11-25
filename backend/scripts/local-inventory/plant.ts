@@ -1,7 +1,11 @@
 /**
  * plant.ts — G4: prove the checks can fail, by planting three known faults in an in-memory copy.
  *
- *   npx tsx scripts/local-inventory/plant.ts --file <abs> --roster <abs> --known <abs> --topics <abs>
+ *   npx tsx scripts/local-inventory/plant.ts --file <abs> --roster <abs> --known <abs> --topics <abs> --store <abs store dir> [--with <abs full.json>]
+ *
+ * Run it on full.json, and again on deep.json when one exists (G1-G4 apply to both files), passing
+ * `--with <full.json>` so the known comparison can find known votes the deep file does not hold. The split
+ * known vote must be in the file being planted, or the swap cannot be planted and G4 fails.
  *
  * Faults, one at a time:
  *   tally       — the tally gains a Yes the members do not hold          (meant for the tally check)
@@ -9,7 +13,9 @@
  *   swap-known  — two members' votes on the split known vote are swapped (meant for the known comparison)
  *
  * A fault counts as caught only when the errors it produces are ALL of the intended class, and there is
- * at least one. Planting is in memory only; no planted file is ever written. `runFaults(..., { skip })`
+ * at least one. Each fault's marker is the planted change itself (the new tally string, the planted name,
+ * the swapped member-and-vote), never the item id, and it must occur more often in the copy than in the
+ * original. Planting is in memory only; no planted file is ever written. `runFaults(..., { skip })`
  * drops one class of error first: the matching fault must then go uncaught (the watched-failing control).
  * Pure apart from the CLI: no db.js import, no network.
  */
@@ -17,7 +23,8 @@ import { readFileSync, realpathSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { compareKnownVotes, KnownVotesSchema, type KnownVotes } from './known.js';
 import { RosterFileSchema, type RosterFile } from './roster.js';
-import { InventoryFileSchema, validateInventory, type InventoryFile, type InventoryItem } from './schema.js';
+import { InventoryFileSchema, validateInventory, type InventoryFile, type InventoryItem, type StoreReader } from './schema.js';
+import { storeReader } from './store.js';
 
 export type Fault = 'tally' | 'off-roster' | 'swap-known';
 export type CheckClass = 'tally' | 'roster' | 'known';
@@ -29,6 +36,10 @@ const PLANTED_NAME = 'Zz Planted Fault';
 export interface PlantContext {
   roster: RosterFile;
   known: KnownVotes;
+  /** The city's source store: strict validation reads every record's saved text. */
+  readStore: StoreReader;
+  /** Other files of the city (full.json, when planting deep.json): read by the known comparison only, after the planted file. */
+  companions?: InventoryFile[];
 }
 
 function plainNamed(file: InventoryFile): InventoryItem[] {
@@ -38,14 +49,18 @@ function plainNamed(file: InventoryFile): InventoryItem[] {
 export function plant(file: InventoryFile, fault: Fault, ctx: PlantContext): { file: InventoryFile; marker: string } {
   const copy = structuredClone(file);
   if (fault === 'swap-known') {
-    const k = ctx.known.votes.find((v) => v.members.some((m) => m.vote === 'no') && v.members.some((m) => m.vote === 'yes'));
+    const splits = ctx.known.votes.filter((v) => v.members.some((m) => m.vote === 'no') && v.members.some((m) => m.vote === 'yes'));
+    // The first split known vote this file holds: with a deep file, each file needs one of its own.
+    const k = splits.find((v) => copy.items.some((i) => i.id === v.item_id)) ?? splits[0];
     const it = k && copy.items.find((i) => i.id === k.item_id);
     const yes = it?.members.find((m) => m.vote === 'yes');
     const no = it?.members.find((m) => m.vote === 'no');
-    if (!it || !yes || !no) throw new Error('no split known vote in the file to swap');
+    if (!k) throw new Error('no split known vote to swap');
+    if (!it) throw new Error(`the split known vote ${k.item_id} is not in this ${file.pass} file, so it cannot be swapped there`);
+    if (!yes || !no) throw new Error('no split known vote in the file to swap');
     yes.vote = 'no';
     no.vote = 'yes';
-    return { file: copy, marker: it.id };
+    return { file: copy, marker: JSON.stringify(yes) };
   }
   const candidates = plainNamed(copy);
   if (candidates.length === 0) throw new Error('no item with a plain tally to tamper');
@@ -58,17 +73,23 @@ export function plant(file: InventoryFile, fault: Fault, ctx: PlantContext): { f
   const m = PLAIN_TALLY.exec(target.tally ?? '')!;
   target.tally = `${Number(m[1]) + 1}-${m[2]}`;
   if (fault === 'off-roster') {
-    target.members.push({ name: PLANTED_NAME, vote: 'yes' });
-    return { file: copy, marker: PLANTED_NAME };
+    const added = { name: PLANTED_NAME, vote: 'yes' as const };
+    target.members.push(added);
+    return { file: copy, marker: JSON.stringify(added) };
   }
-  return { file: copy, marker: target.id };
+  return { file: copy, marker: JSON.stringify({ tally: target.tally }).slice(1, -1) };
 }
 
+const occurrences = (hay: string, needle: string): number => (needle === '' ? 0 : hay.split(needle).length - 1);
+
+/** The fault applied: the copy differs, and holds the marker more often than the original does. */
 export function assertPlanted(original: InventoryFile, planted: InventoryFile, marker: string): void {
   const a = JSON.stringify(original);
   const b = JSON.stringify(planted);
   if (a === b) throw new Error('the planted file is identical to the original — the fault did not apply');
-  if (!marker || !b.includes(marker)) throw new Error(`marker ${JSON.stringify(marker)} not found in the planted file`);
+  if (!marker || occurrences(b, marker) <= occurrences(a, marker)) {
+    throw new Error(`marker ${JSON.stringify(marker)} is not added by the planted file (${occurrences(a, marker)} in the original, ${occurrences(b, marker)} in the copy)`);
+  }
 }
 
 const TALLY_ERR = /does not match the members listed|derived votes need a plain tally/;
@@ -96,13 +117,13 @@ export function runFaults(
   opts: { skip?: CheckClass } = {},
 ): { results: FaultResult[]; clean: boolean } {
   const check = (f: InventoryFile): (CheckClass | 'other')[] => {
-    const classes: (CheckClass | 'other')[] = validateInventory(f, topicKeys, { roster: ctx.roster, strict: true }).errors.map(classifyError);
-    for (const _ of compareKnownVotes([f], ctx.known).errors) classes.push('known');
+    const classes: (CheckClass | 'other')[] = validateInventory(f, topicKeys, { roster: ctx.roster, strict: true, readStore: ctx.readStore }).errors.map(classifyError);
+    for (const _ of compareKnownVotes([f, ...(ctx.companions ?? [])], ctx.known, ctx.roster).errors) classes.push('known');
     return classes.filter((c) => c !== opts.skip);
   };
   const cleanClasses = [
-    ...validateInventory(file, topicKeys, { roster: ctx.roster, strict: true }).errors,
-    ...compareKnownVotes([file], ctx.known).errors,
+    ...validateInventory(file, topicKeys, { roster: ctx.roster, strict: true, readStore: ctx.readStore }).errors,
+    ...compareKnownVotes([file, ...(ctx.companions ?? [])], ctx.known, ctx.roster).errors,
   ];
   const results = FAULTS.map((fault): FaultResult => {
     const { file: planted, marker } = plant(file, fault, ctx);
@@ -127,11 +148,13 @@ function arg(argv: string[], name: string): string | undefined {
 }
 
 export function main(argv: string[], log: (s: string) => void = console.log): number {
-  const paths = ['--file', '--roster', '--known', '--topics'].map((n) => arg(argv, n));
+  const paths = ['--file', '--roster', '--known', '--topics', '--store'].map((n) => arg(argv, n));
   if (paths.some((p) => !p)) {
-    console.error('usage: plant.ts --file <abs> --roster <abs> --known <abs> --topics <abs>');
+    console.error('usage: plant.ts --file <abs> --roster <abs> --known <abs> --topics <abs> --store <abs store dir> [--with <abs full.json>]');
     return 2;
   }
+  const withPath = arg(argv, '--with');
+  let companions: InventoryFile[] = [];
   let file: InventoryFile;
   let roster: RosterFile;
   let known: KnownVotes;
@@ -141,15 +164,17 @@ export function main(argv: string[], log: (s: string) => void = console.log): nu
     file = InventoryFileSchema.parse(read(paths[0]));
     roster = RosterFileSchema.parse(read(paths[1]));
     known = KnownVotesSchema.parse(read(paths[2]));
-    const t = read(paths[3]) as unknown[];
-    topics = t.map((x) => (typeof x === 'string' ? x : String((x as { key: string }).key)));
+    const t = read(paths[3]);
+    if (!Array.isArray(t) || t.length === 0 || !t.every((x) => typeof x === 'string')) throw new Error(`${paths[3]}: expected a non-empty JSON array of topic keys (strings)`);
+    topics = t as string[];
+    if (withPath) companions = [InventoryFileSchema.parse(read(withPath))];
   } catch (e) {
     console.error(`cannot read input: ${(e as Error).message}`);
     return 2;
   }
   let out: ReturnType<typeof runFaults>;
   try {
-    out = runFaults(file, { roster, known }, topics);
+    out = runFaults(file, { roster, known, readStore: storeReader(paths[4]!), companions }, topics);
   } catch (e) {
     console.error(`cannot plant: ${(e as Error).message}`);
     return 2;

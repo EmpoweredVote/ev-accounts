@@ -6,8 +6,13 @@ import { createHash } from 'node:crypto';
 import { strictFixture } from './fixture.js';
 import type { InventoryFile, InventoryItem } from './schema.js';
 import { drawHidden, drawSecondReader, pickHandReadMeetings, preregHash, type Draw, type Prereg } from './sample.js';
-import { checkTrust, gather, main, writeTrust, type GateResult } from './trust.js';
+import { checkTrust, gather, localDate, main, writeTrust, type GateResult } from './trust.js';
+import { parseCodebook } from './codebook.js';
+import { execFileSync } from 'node:child_process';
+import { fileURLToPath } from 'node:url';
 
+const CODEBOOK_PATH = join(dirname(fileURLToPath(import.meta.url)), '../../../docs/codebook/local-inventory-tagging.md');
+const CODEBOOK = parseCodebook(readFileSync(CODEBOOK_PATH, 'utf8'));
 const TOPICS = ['residential-zoning'];
 const DATE = '2026-11-24';
 const LIMIT = 'Two names swapped on a vote that is not a known vote are caught only by the hand-read meetings.';
@@ -42,7 +47,8 @@ function named(base: InventoryItem, id: string, date: string, over: Partial<Inve
  * agreement.test.ts.
  */
 function buildCity(): { full: InventoryFile } {
-  const { file, roster } = strictFixture();
+  const { file, roster, store } = strictFixture();
+  for (const [rel, text] of Object.entries(store)) put(`store-staging/${rel}`, text);
   const [a, lead] = file.items;
   lead.notes = 'text not read: the attachment is a scanned image';
   const both = [
@@ -57,6 +63,14 @@ function buildCity(): { full: InventoryFile } {
     delete n.item_kind;
     delete n.own_item;
   }
+  b.text_store_path = 'local-inventory/store/testville/2026-07-08-ord-26-02.txt';
+  b.deciding_quote = 'The Council adopts Ordinance 26-02.';
+  put(`store-staging/${b.text_store_path}`, 'ORDINANCE 26-02\nThe Council adopts Ordinance 26-02.\n');
+  for (const n of [n1, n2]) {
+    n.text_store_path = `local-inventory/store/testville/${n.item_no}.txt`;
+    n.deciding_quote = `Resolution ${n.item_no} approves a routine matter.`;
+    put(`store-staging/${n.text_store_path}`, `RESOLUTION\nResolution ${n.item_no} approves a routine matter.\n`);
+  }
   file.items = [a, b, lead, n1, n2];
   put('full.json', file);
   put('roster.json', roster);
@@ -65,13 +79,13 @@ function buildCity(): { full: InventoryFile } {
 
   const prereg: Prereg = {
     city_scope: 'place:1800001',
-    codebook_version: 'v1',
+    codebook_version: CODEBOOK.version,
     seed: 'test-seed',
     quotas: { on_topic: 40, none_own_vote: 40, consent: 20 },
     hidden_sample: 30,
     marks: { none_kept: 0.95, same_topic: 0.9, same_kind: 0.9, hidden_max_on_topic: 1, small_stratum: 20, pattern_min: 5 },
     hand_read: 'one seeded, plus the meeting with the most No votes (ties: earliest)',
-    excluded_ids: [],
+    excluded_ids: [...CODEBOOK.workedIds],
   };
   const text = JSON.stringify(prereg, null, 2);
   put('prereg.json', text);
@@ -79,6 +93,7 @@ function buildCity(): { full: InventoryFile } {
   put('prereg.sha256', sha + '\n');
   const draw: Draw = { prereg_sha256: sha, second_reader: drawSecondReader(file, null, prereg), hidden: drawHidden(file, prereg), hand_read: pickHandReadMeetings(file, prereg) };
   put('draw/draw.json', draw);
+  put('store-staging/local-inventory/store/testville/hidden.txt', 'the hidden items\' full text\n');
   put('hidden.json', { results: draw.hidden.map((id) => ({ item_id: id, store_path: 'local-inventory/store/testville/hidden.txt', on_topic: false, topic_key: 'none' })) });
 
   const tags = (topic: (it: InventoryItem) => string) =>
@@ -86,13 +101,17 @@ function buildCity(): { full: InventoryFile } {
   put('second-reader/pass1.json', tags((it) => it.topic_key));
   put('second-reader/pass2.json', tags((it) => it.topic_key));
   put('second-reader/agreement.md', '# agreement\n');
+  put('second-reader/blindness-pass1.txt', 'PASS (14 tool calls scanned, 0 lines skipped)\n');
+  put('second-reader/blindness-pass2.txt', 'PASS (21 tool calls scanned, 1 lines skipped)\n');
 
+  // Each hand-read meeting lists every own-vote item the file holds for that date.
+  const ownVotes = (date: string) => file.items.filter((it) => it.date === date && it.record_type !== 'CONSENT' && it.record_type !== 'OTHER');
   const meetings = [
-    { date: draw.hand_read.most_no, pick: 'most_no', id: a.id },
-    { date: draw.hand_read.seeded, pick: 'seeded', id: b.id },
+    { date: draw.hand_read.most_no, pick: 'most_no' },
+    { date: draw.hand_read.seeded, pick: 'seeded' },
   ];
   put('hand-read.json', {
-    meetings: meetings.map((m) => ({ date: m.date, pick: m.pick, minutes_url: 'https://example.gov/minutes', store_path: 'local-inventory/store/testville/minutes.pdf', minuted_items: [{ label: 'an item', item_id: m.id, vote_matches: true }] })),
+    meetings: meetings.map((m) => ({ date: m.date, pick: m.pick, minutes_url: 'https://example.gov/minutes', store_path: 'local-inventory/store/testville/minutes.pdf', minuted_items: ownVotes(m.date).map((it) => ({ label: it.item_no, item_id: it.id, vote_matches: true })) })),
   });
   put('calendar.json', {
     source_url: 'https://example.gov/calendar',
@@ -106,7 +125,7 @@ function buildCity(): { full: InventoryFile } {
   return { full: file };
 }
 
-const run = () => gather(dir, TOPICS, DATE);
+const run = () => gather(dir, TOPICS, DATE, CODEBOOK);
 const failed = (rs: GateResult[]) => rs.filter((r) => !r.pass).map((r) => r.gate);
 
 describe('gather: a complete passing city', () => {
@@ -154,8 +173,11 @@ describe('gather: one mutation per gate fails that gate alone', () => {
     const rs = run();
     expect(failed(rs)).toEqual(['G8']);
     expect(rs[7].detail).toContain('none_kept');
-    // A real disagreement in a small stratum passes once the owner has ruled it.
-    put('second-reader/resolved.json', [id]);
+    // A real disagreement in a small stratum passes once the owner has ruled it AND it is recorded.
+    put('second-reader/resolved.json', [{ id, ruling: 'first-reader-stands', ruled_by: 'the owner', date: DATE }]);
+    expect(failed(run())).toEqual(['G8']);
+    expect(run()[7].detail).toMatch(/disagreements\.md is required/);
+    put('second-reader/disagreements.md', `# Disagreements\n\n- ${id}: first reader none, second reader residential-zoning. Ruled: first reader stands.\n`);
     expect(failed(run())).toEqual([]);
   });
 });
@@ -279,8 +301,14 @@ describe('G5 requires something actually read', () => {
   });
 });
 
+const tp = () => {
+  put('topics.json', TOPICS);
+  return join(dir, 'topics.json');
+};
+const topicsSha = () => createHash('sha256').update(JSON.stringify(TOPICS, null, 2)).digest('hex');
+
 describe('writeTrust and checkTrust', () => {
-  const meta = { codebook_version: 'v1', rulings: ['L1'], date: DATE };
+  const meta = { codebook_version: CODEBOOK.version, rulings: ['L1'], date: DATE, get topics_sha256() { return topicsSha(); } };
 
   it('writes trusted:true, the hashes census reads, the limit sentence, and TRUST.md', () => {
     buildCity();
@@ -290,7 +318,7 @@ describe('writeTrust and checkTrust', () => {
     expect(json.trusted).toBe(true);
     expect(json.limits).toContain(LIMIT);
     expect(json.gates).toHaveLength(8);
-    expect(json.codebook_version).toBe('v1');
+    expect(json.codebook_version).toBe(CODEBOOK.version);
     expect(json.written_at).toBe(DATE);
     for (const k of ['full.json', 'roster.json', 'prereg.json', 'prereg.sha256', 'draw/draw.json', 'hand-read.json', 'hidden.json', 'calendar.json', 'known-votes.json', 'second-reader/pass1.json']) {
       expect(json.hashes[k]).toMatch(/^[0-9a-f]{64}$/);
@@ -300,7 +328,14 @@ describe('writeTrust and checkTrust', () => {
     const md = readFileSync(join(dir, 'TRUST.md'), 'utf8');
     expect(md).toContain('G8');
     expect(md).toContain(LIMIT);
-    expect(checkTrust(dir)).toEqual({ trusted: true, stale: [], problems: [] });
+    // Each count on its own, never a sum.
+    expect(md).toMatch(/\| G8 \|[^\n]*none_kept \d+ of \d+; same_topic \d+ of \d+; same_kind \d+ of \d+/);
+    expect(md).toMatch(/\| G5 \|[^\n]*calendar meetings 3; minuted items 4/);
+    // Every saved text a verdict rests on is hashed.
+    expect(json.hashes['store-staging/local-inventory/store/testville/2026-06-10-ord-26-01.txt']).toMatch(/^[0-9a-f]{64}$/);
+    expect(json.hashes['store-staging/local-inventory/store/testville/hidden.txt']).toMatch(/^[0-9a-f]{64}$/);
+    expect(json.hashes['second-reader/blindness-pass1.txt']).toMatch(/^[0-9a-f]{64}$/);
+    expect(checkTrust(dir, tp(), CODEBOOK)).toEqual({ trusted: true, stale: [], problems: [] });
   });
 
   it('writes trusted:false when a gate fails, and still writes both files', () => {
@@ -320,21 +355,21 @@ describe('writeTrust and checkTrust', () => {
     buildCity();
     writeTrust(dir, run(), meta);
     edit<InventoryFile>('full.json', (f) => { f.collector = 'someone else'; });
-    expect(checkTrust(dir).stale).toEqual(['full.json']);
+    expect(checkTrust(dir, tp(), CODEBOOK).stale).toEqual(['full.json']);
   });
 
   it('lists a deleted file as stale and does not throw', () => {
     buildCity();
     writeTrust(dir, run(), meta);
     rmSync(join(dir, 'roster.json'));
-    expect(checkTrust(dir).stale).toEqual(['roster.json']);
+    expect(checkTrust(dir, tp(), CODEBOOK).stale).toEqual(['roster.json']);
   });
 
   it('is not made stale by a later confirmations.json', () => {
     buildCity();
     writeTrust(dir, run(), meta);
     put('confirmations.json', { votes: [] });
-    expect(checkTrust(dir).stale).toEqual([]);
+    expect(checkTrust(dir, tp(), CODEBOOK).stale).toEqual([]);
   });
 
   it('lists files that exist but were never hashed (deep.json, resolved.json); confirmations.json stays fresh', () => {
@@ -342,16 +377,16 @@ describe('writeTrust and checkTrust', () => {
     writeTrust(dir, run(), meta);
     put('confirmations.json', { votes: [] });
     put('confirmations.json', { votes: [{ x: 1 }] });
-    expect(checkTrust(dir).stale).toEqual([]);
+    expect(checkTrust(dir, tp(), CODEBOOK).stale).toEqual([]);
     put('deep.json', { anything: true });
-    expect(checkTrust(dir).stale).toEqual(['deep.json (not hashed)']);
+    expect(checkTrust(dir, tp(), CODEBOOK).stale).toEqual(['deep.json (not hashed)']);
     put('second-reader/resolved.json', []);
-    expect(checkTrust(dir).stale).toEqual(['deep.json (not hashed)', 'second-reader/resolved.json (not hashed)']);
+    expect(checkTrust(dir, tp(), CODEBOOK).stale).toEqual(['deep.json (not hashed)', 'second-reader/resolved.json (not hashed)']);
   });
 
   it('is not trusted when required hashes are missing, even if trusted:true', () => {
     put('trust.json', { trusted: true, hashes: {} });
-    const r = checkTrust(dir);
+    const r = checkTrust(dir, tp(), CODEBOOK);
     expect(r.trusted).toBe(false);
     expect(r.stale).toContain('roster.json (not hashed)');
   });
@@ -360,88 +395,272 @@ describe('writeTrust and checkTrust', () => {
     buildCity();
     writeTrust(dir, run(), meta);
     edit<{ gates: GateResult[] }>('trust.json', (t) => { t.gates = t.gates.filter((g) => g.gate !== 'G3'); });
-    let r = checkTrust(dir);
+    let r = checkTrust(dir, tp(), CODEBOOK);
     expect(r.trusted).toBe(false);
     expect(r.problems).toEqual(['gate G3 is missing from trust.json']);
     writeTrust(dir, run(), meta);
     edit<{ gates: GateResult[] }>('trust.json', (t) => { t.gates[5].pass = false; });
-    r = checkTrust(dir);
+    r = checkTrust(dir, tp(), CODEBOOK);
     expect(r.trusted).toBe(false);
     expect(r.problems).toEqual(['gate G6 did not pass']);
   });
 
-  it('records topics_sha256 and flags a changed topic list, and only when a topic list is given', () => {
+  it('records topics_sha256; a changed topic list is a problem and makes the city untrusted', () => {
     buildCity();
-    put('topics.json', TOPICS);
-    const tp = join(dir, 'topics.json');
-    const sha = createHash('sha256').update(readFileSync(tp)).digest('hex');
-    writeTrust(dir, run(), { ...meta, topics_sha256: sha });
-    expect(read<{ topics_sha256: string }>('trust.json').topics_sha256).toBe(sha);
-    expect(checkTrust(dir, tp).problems).toEqual([]);
+    const t = tp();
+    writeTrust(dir, run(), meta);
+    expect(read<{ topics_sha256: string }>('trust.json').topics_sha256).toBe(topicsSha());
+    expect(checkTrust(dir, t, CODEBOOK)).toEqual({ trusted: true, stale: [], problems: [] });
     put('topics.json', [...TOPICS, 'taxes']);
-    expect(checkTrust(dir, tp).problems).toEqual(['the topic list changed since it was trusted']);
-    expect(checkTrust(dir).problems).toEqual([]);
+    const r = checkTrust(dir, t, CODEBOOK);
+    expect(r.problems).toEqual(['the topic list changed since it was trusted']);
+    expect(r.trusted).toBe(false);
+  });
+
+  it('a codebook of another major version is a problem; a minor bump is not', () => {
+    buildCity();
+    writeTrust(dir, run(), meta);
+    expect(checkTrust(dir, tp(), { ...CODEBOOK, version: '1.1' }).problems).toEqual([]);
+    const r = checkTrust(dir, tp(), { ...CODEBOOK, version: '2.0' });
+    expect(r.problems).toEqual([`trust.json was written under codebook ${CODEBOOK.version}; the codebook is now 2.0 (a new major version: re-tag and re-run G8)`]);
+    expect(r.trusted).toBe(false);
+  });
+
+  it('a confirmation that disagrees with the inventory is a problem: the trust is withdrawn', () => {
+    const { full } = buildCity();
+    // Make one vote worked out (the tally closes), then trust, then add a disagreeing confirmation.
+    edit<InventoryFile>('full.json', (f) => { f.items[0].members[0].derived = true; });
+    writeTrust(dir, run(), meta);
+    expect(checkTrust(dir, tp(), CODEBOOK).problems).toEqual([]);
+    put('confirmations.json', { confirmations: [{ item_id: full.items[0].id, minutes_url: 'u', store_path: 's', date: full.items[0].date, members: [{ name: 'Ann Alpha', vote: 'no' }, { name: 'Bob Beta', vote: 'no' }] }] });
+    const r = checkTrust(dir, tp(), CODEBOOK);
+    expect(r.stale).toEqual([]);
+    expect(r.trusted).toBe(false);
+    expect(r.problems.join(' ')).toMatch(/confirmation mismatch.*Ann Alpha is yes in the inventory but no in the confirmed minutes/);
+  });
+
+  it('an edited saved text is stale', () => {
+    buildCity();
+    writeTrust(dir, run(), meta);
+    put('store-staging/local-inventory/store/testville/hidden.txt', 'changed');
+    expect(checkTrust(dir, tp(), CODEBOOK).stale).toEqual(['store-staging/local-inventory/store/testville/hidden.txt']);
   });
 
   it.each([['null', 'trust.json is not an object'], ['[]', 'trust.json is not an object'], ['7', 'trust.json is not an object'], ['{}', 'trust.json has no hashes object'], ['{"trusted":true}', 'trust.json has no hashes object']])(
     'trust.json %s is untrusted with a named problem and never throws',
     (body, problem) => {
       put('trust.json', body);
-      const r = checkTrust(dir);
+      const r = checkTrust(dir, tp(), CODEBOOK);
       expect(r.trusted).toBe(false);
       expect(r.problems).toContain(problem);
     },
   );
   it('a trust.json with no gates list is a problem, not a throw', () => {
     put('trust.json', { trusted: true, hashes: {} });
-    expect(checkTrust(dir).problems).toContain('trust.json has no gates list');
+    expect(checkTrust(dir, tp(), CODEBOOK).problems).toContain('trust.json has no gates list');
   });
 
   it('reports a city with no trust.json as untrusted', () => {
-    expect(checkTrust(dir)).toEqual({ trusted: false, stale: ['trust.json'], problems: [] });
+    expect(checkTrust(dir, tp(), CODEBOOK)).toEqual({ trusted: false, stale: ['trust.json'], problems: [] });
   });
 });
 
 describe('main', () => {
   const quiet = () => {};
-  const topicsPath = () => {
-    put('topics.json', TOPICS);
-    return join(dir, 'topics.json');
-  };
+  const topicsPath = tp;
+  const cb = ['--codebook', CODEBOOK_PATH];
   it('write exits 0 when trusted, then --check exits 0', () => {
     buildCity();
-    expect(main(['write', '--city', dir, '--topics', topicsPath(), '--codebook-version', 'v1', '--date', DATE], quiet)).toBe(0);
-    expect(main(['--check', '--city', dir], quiet)).toBe(0);
+    expect(main(['write', '--city', dir, '--topics', topicsPath(), ...cb, '--date', DATE], quiet)).toBe(0);
+    expect(main(['--check', '--city', dir, '--topics', topicsPath(), ...cb], quiet)).toBe(0);
   });
   it('write exits 1 when not trusted but still writes trust.json; --check then exits 1', () => {
     buildCity();
     edit<InventoryFile>('full.json', (f) => { f.items[2].notes = ''; });
-    expect(main(['write', '--city', dir, '--topics', topicsPath(), '--codebook-version', 'v1', '--date', DATE], quiet)).toBe(1);
+    expect(main(['write', '--city', dir, '--topics', topicsPath(), ...cb, '--date', DATE], quiet)).toBe(1);
     expect(read<{ trusted: boolean }>('trust.json').trusted).toBe(false);
-    expect(main(['--check', '--city', dir], quiet)).toBe(1);
+    expect(main(['--check', '--city', dir, '--topics', topicsPath(), ...cb], quiet)).toBe(1);
   });
   it('--check prints each stale file and exits 1', () => {
     buildCity();
-    main(['write', '--city', dir, '--topics', topicsPath(), '--codebook-version', 'v1', '--date', DATE], quiet);
+    main(['write', '--city', dir, '--topics', topicsPath(), ...cb, '--date', DATE], quiet);
     edit<InventoryFile>('full.json', (f) => { f.collector = 'x'; });
     const lines: string[] = [];
-    expect(main(['--check', '--city', dir], (s) => lines.push(s))).toBe(1);
+    expect(main(['--check', '--city', dir, '--topics', topicsPath(), ...cb], (s) => lines.push(s))).toBe(1);
     expect(lines.join('\n')).toContain('full.json');
   });
   it('--check --topics exits 1 when the topic list changed', () => {
     buildCity();
     const tp = topicsPath();
-    main(['write', '--city', dir, '--topics', tp, '--codebook-version', 'v1', '--date', DATE], quiet);
-    expect(main(['--check', '--city', dir, '--topics', tp], quiet)).toBe(0);
+    void tp;
+    main(['write', '--city', dir, '--topics', tp, ...cb, '--date', DATE], quiet);
+    expect(main(['--check', '--city', dir, '--topics', tp, ...cb], quiet)).toBe(0);
     put('topics.json', ['other']);
-    expect(main(['--check', '--city', dir, '--topics', tp], quiet)).toBe(1);
+    const lines: string[] = [];
+    expect(main(['--check', '--city', dir, '--topics', tp, ...cb], (x) => lines.push(x))).toBe(1);
+    expect(lines).toContain('PROBLEM the topic list changed since it was trusted');
+    expect(lines[lines.length - 1]).toMatch(/^NOT TRUSTED/);
   });
   it('exits 2 on bad usage', () => {
     const lines: string[] = [];
     expect(main([], (x) => lines.push(x))).toBe(2);
     expect(main(['write', '--city', dir], (x) => lines.push(x))).toBe(2);
     expect(main(['--check'], (x) => lines.push(x))).toBe(2);
-    expect(lines).toHaveLength(3);
+    // --check needs --topics and --codebook; write needs --codebook (not --codebook-version).
+    expect(main(['--check', '--city', dir, ...cb], (x) => lines.push(x))).toBe(2);
+    expect(main(['--check', '--city', dir, '--topics', join(dir, 'topics.json')], (x) => lines.push(x))).toBe(2);
+    expect(main(['write', '--city', dir, '--topics', join(dir, 'topics.json'), '--codebook-version', '1.0'], (x) => lines.push(x))).toBe(2);
+    expect(lines).toHaveLength(6);
     expect(lines.every((l) => l.startsWith('usage:'))).toBe(true);
+  });
+});
+
+describe('fix wave: each defect the whole-branch review found is caught', () => {
+  it('prereg.sha256 exactly as `shasum -a 256` writes it passes G7 and G8', () => {
+    buildCity();
+    put('prereg.sha256', execFileSync('shasum', ['-a', '256', join(dir, 'prereg.json')], { encoding: 'utf8' }));
+    expect(readFileSync(join(dir, 'prereg.sha256'), 'utf8')).toMatch(/^[0-9a-f]{64}  \//);
+    expect(failed(run())).toEqual([]);
+  });
+  it('G1: a record whose saved text does not exist, with a made-up quote, fails (and G4, whose clean file fails)', () => {
+    buildCity();
+    edit<InventoryFile>('full.json', (f) => { f.items[0].text_store_path = 'items/does-not-exist.txt'; f.items[0].deciding_quote = 'made up'; });
+    const rs = run();
+    expect(failed(rs)).toEqual(['G1', 'G4']);
+    expect(rs[0].detail).toMatch(/does-not-exist.*missing/);
+  });
+  it('G1: a deciding quote not in the saved text fails', () => {
+    buildCity();
+    edit<InventoryFile>('full.json', (f) => { f.items[0].deciding_quote = 'made up'; });
+    expect(run()[0].detail).toMatch(/deciding_quote is not in the saved text/);
+  });
+  it('G1: a text path that escapes the store root fails', () => {
+    buildCity();
+    put('outside.txt', 'The Council approves Ordinance 26-01 by a vote of 1-1 with the Mayor breaking the tie.');
+    edit<InventoryFile>('full.json', (f) => { f.items[0].text_store_path = '../outside.txt'; });
+    expect(run()[0].detail).toMatch(/escapes the store root/);
+  });
+  it('G1: an off-roster name on a TALLY item fails', () => {
+    buildCity();
+    edit<InventoryFile>('full.json', (f) => { f.items[3].record_type = 'ACTION_ITEM_TALLY'; f.items[3].members.push({ name: 'Nobody Atall', vote: 'yes' }); f.items[3].tally = null; });
+    expect(run()[0].detail).toMatch(/Nobody Atall/);
+  });
+  it('G1: a deep copy whose votes differ from the full copy fails', () => {
+    const { full } = buildCity();
+    const deep = structuredClone(full);
+    deep.pass = 'deep';
+    deep.items = [deep.items[0]];
+    deep.items[0].members[1].vote = 'yes';
+    deep.items[0].tally = '2-0';
+    deep.items[0].split = false;
+    put('deep.json', deep);
+    expect(run()[0].detail).toMatch(/members or votes differ/);
+  });
+  it('G3: the same known vote listed twice is one known vote', () => {
+    buildCity();
+    edit<{ votes: unknown[] }>('known-votes.json', (k) => { k.votes = [k.votes[0], k.votes[0]]; });
+    const rs = run();
+    expect(failed(rs)).toContain('G3');
+    expect(rs[2].examined).toBe(1);
+  });
+  it('G4 runs on the deep file too: a deep file with no plain tally fails G4', () => {
+    const { full } = buildCity();
+    const deep = structuredClone(full);
+    deep.pass = 'deep';
+    deep.items = [deep.items[0]];
+    deep.items[0].tally = 'carried on a roll call';
+    put('deep.json', deep);
+    const rs = run();
+    expect(rs[3].pass).toBe(false);
+    expect(rs[3].detail).toMatch(/deep\.json.*no item with a plain tally/);
+  });
+  it('G5(a): a meeting date full.json holds that the calendar does not list fails', () => {
+    buildCity();
+    edit<{ meetings: { date: string }[] }>('calendar.json', (c) => { c.meetings = c.meetings.filter((m) => m.date !== '2026-07-08'); });
+    const g5 = run()[4];
+    expect(g5.pass).toBe(false);
+    expect(g5.detail).toMatch(/2026-07-08.*not on calendar\.json/);
+  });
+  it('G5(a): a calendar date outside the window fails', () => {
+    buildCity();
+    edit<{ meetings: { date: string; in_file: boolean; gap_reason?: string }[] }>('calendar.json', (c) => { c.meetings.push({ date: '2024-01-10', in_file: false, gap_reason: 'old' }); });
+    expect(run()[4].detail).toMatch(/2024-01-10.*outside the window/);
+  });
+  it('G5(b): a hand-read meeting must list every own-vote item the file holds that day', () => {
+    buildCity();
+    edit<{ meetings: { minuted_items: unknown[] }[] }>('hand-read.json', (h) => { h.meetings[0].minuted_items = h.meetings[0].minuted_items.slice(0, 1); });
+    const g5 = run()[4];
+    expect(g5.pass).toBe(false);
+    expect(g5.detail).toMatch(/is in full\.json for that meeting but not in the minuted items/);
+  });
+  it('G6: "text not read:" with no reason does not count', () => {
+    buildCity();
+    edit<InventoryFile>('full.json', (f) => { f.items[2].notes = 'text not read:  '; });
+    expect(failed(run())).toEqual(['G6']);
+  });
+  it('G7: a hidden store_path whose file does not exist fails', () => {
+    buildCity();
+    edit<{ results: { store_path: string }[] }>('hidden.json', (h) => { h.results[0].store_path = 'nope.txt'; });
+    const rs = run();
+    expect(failed(rs)).toEqual(['G7']);
+    expect(rs[6].detail).toMatch(/nope\.txt.*missing/);
+  });
+  it('G7 and G8: an empty excluded_ids (worked cases could be drawn) fails', () => {
+    buildCity();
+    const text = JSON.stringify({ ...read<Prereg>('prereg.json'), excluded_ids: [] }, null, 2);
+    put('prereg.json', text);
+    put('prereg.sha256', preregHash(text));
+    edit<Draw>('draw/draw.json', (d) => { d.prereg_sha256 = preregHash(text); });
+    const rs = run();
+    expect(failed(rs)).toEqual(['G7', 'G8']);
+    expect(rs[6].detail).toMatch(/excluded_ids is missing 11 worked-case id/);
+  });
+  it('G7 and G8: a prereg codebook version that differs from the codebook fails', () => {
+    buildCity();
+    const text = JSON.stringify({ ...read<Prereg>('prereg.json'), codebook_version: '9.9' }, null, 2);
+    put('prereg.json', text);
+    put('prereg.sha256', preregHash(text));
+    edit<Draw>('draw/draw.json', (d) => { d.prereg_sha256 = preregHash(text); });
+    const rs = run();
+    expect(failed(rs)).toEqual(['G7', 'G8']);
+    expect(rs[7].detail).toMatch(/codebook_version 9\.9.*codebook is 1\.0/);
+  });
+  for (const [name, body] of [['missing', null], ['NO EVIDENCE', 'NO EVIDENCE: 0 tool calls scanned, 0 lines skipped (wrong file or wrong format?)'], ['zero calls', 'PASS (0 tool calls scanned, 0 lines skipped)'], ['a hit', 'line 4: Read touched /x/full.json']] as const) {
+    it(`G8: a blindness file that is ${name} fails G8`, () => {
+      buildCity();
+      if (body === null) rmSync(join(dir, 'second-reader/blindness-pass2.txt'));
+      else put('second-reader/blindness-pass2.txt', body + '\n');
+      const rs = run();
+      expect(failed(rs)).toEqual(['G8']);
+      expect(rs[7].detail).toMatch(/blindness-pass2\.txt/);
+    });
+  }
+  it('G8: resolved.json alone (no disagreements.md, no ruler) never passes', () => {
+    const { full } = buildCity();
+    const id = full.items[3].id;
+    edit<Record<string, { topic_key: string }>>('second-reader/pass1.json', (p) => { p[id].topic_key = 'residential-zoning'; });
+    put('second-reader/resolved.json', [{ id, ruling: 'first-reader-stands', ruled_by: '', date: DATE }]);
+    put('second-reader/disagreements.md', `- ${id}\n`);
+    const rs = run();
+    expect(failed(rs)).toEqual(['G8']);
+    expect(rs[7].detail).toMatch(/ruled_by is empty/);
+  });
+  it('G8: pass-2 rows marked TEXT NOT READ are missing, never agreement', () => {
+    const { full } = buildCity();
+    edit<Record<string, { subject: string }>>('second-reader/pass2.json', (p) => { for (const it of full.items) if (p[it.id]) p[it.id].subject = 'TEXT NOT READ: file empty'; });
+    const rs = run();
+    expect(failed(rs)).toEqual(['G8']);
+    expect(rs[7].detail).toMatch(/TEXT NOT READ/);
+  });
+  it('G8: a hidden item missing from pass 2 fails', () => {
+    const { full } = buildCity();
+    edit<Record<string, unknown>>('second-reader/pass2.json', (p) => { delete p[full.items[3].id]; });
+    const rs = run();
+    expect(failed(rs)).toEqual(['G8']);
+    expect(rs[7].detail).toMatch(/did not read .*hidden/);
+  });
+  it('localDate gives the local calendar date, not the UTC one', () => {
+    const late = new Date(2026, 10, 24, 23, 30);
+    expect(localDate(late)).toBe('2026-11-24');
   });
 });
