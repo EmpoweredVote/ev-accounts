@@ -1,4 +1,4 @@
-# Local inventory tagging codebook — version 1.4
+# Local inventory tagging codebook — version 1.5
 
 🔴 **Forbidden to Stage 2 drafters.** The worked cases below name real instruments, votes and members. Put this
 file on every Stage 2 drafter's `--forbid` list, with the `local-inventory/` research folder.
@@ -52,7 +52,8 @@ No party names in any output.
      that only alters how relief or an approval is granted (what staff may approve by minor modification, who
      hears a variance, notice or filing steps) changes procedure, not what may be built: `none`, adjacent
      `residential-zoning`;
-   - a rule on who may receive a business permit or incentive that the city controls is `economic-development`;
+   - a rule on who may receive a business permit, licence or incentive that the city controls is
+     `economic-development`, including a licence the city requires of one trade (worked case 6.25);
    - creating, enlarging or removing a conservation district or a historic district over a residential area
      decides neighbourhood character: `residential-zoning`;
    - removing or correcting parcels in an economic development or tax-increment area, with no change to what the
@@ -439,6 +440,19 @@ case names the item by its inventory id.
   `step`.
 - **Rule:** section 3, rule 2, the affordability tie-break; section 4, `step` (a direction to draft).
 
+### 6.25 A licence the city requires of one trade
+
+- **Item:** Bloomington, `place:1805860:2025-12-17:Ord 2025-20`, an ordinance that caps fees and adds licensing
+  rules for companies that tow vehicles without the owner's consent (first taken up as
+  `place:1805860:2025-12-03:Ord 2025-20`).
+- **Tag:** subject "caps fees and adds licensing rules for non-consensual towing companies"; topic
+  `economic-development`; `item_kind` `policy`.
+- **Reason:** the text says who may hold a towing licence ("In order to be eligible for a license, a towing company
+  will be subject to a background check"). That is a rule on who may receive a business licence the city controls.
+  Its amendments keep the parent's topic unless clerical; its procedural votes are `step`. Owner ruling "for now":
+  the rule is broad, and may be narrowed when `economic-development` is vetted.
+- **Rule:** section 3, rule 2, business permits, licences and incentives; section 3, amendments and procedural votes.
+
 <!-- END OF PART A — paste nothing below this line into any brief. -->
 
 # Part B — For the orchestrator (never pasted into a reader brief)
@@ -477,6 +491,7 @@ like 6.8 is never in G7's draw (G7 draws own-vote items), so only that whole-kin
 | 1.2 | 2026-11-25 | Owner ruling (Chris Andrews), five topic-edge rules (section 3): annexation is `growth-and-development` (its fiscal plan a `step`); reorganising a body is `none`; an amendment or condition keeps its parent's topic unless its text is only clerical; a meeting motion that names one item takes that item's topic as a `step`; tag by what the text changes, not its title, and business-permit rules are `economic-development`. Worked cases 6.11–6.16. Section 5: an entry that already had an id keeps it. Bloomington's run 2 under 1.1 failed G7 (4 of 30) and G8 (92.5% / 69%). | None trusted yet. |
 | 1.3 | 2026-11-25 | Owner ruling (Chris Andrews), five topic-edge rules: an agency's whole annual budget is `none`, like the city's, while a separate vote on one funding choice counts (section 5, LR6); a conservation or historic district over a residential area is `residential-zoning`; a boundary clean-up of a development or tax-increment area is `none`, with no size test; a zoning-code change with an affordability mechanism is `housing`; a statement on a project's environmental effect is `local-environment` (section 3). Worked cases 6.17–6.21. Bloomington's run 3 under 1.2 passed every gate but G8 same-topic (23 of 27). | None trusted yet. |
 | 1.4 | 2026-11-25 | Owner ruling (Chris Andrews), three rules (section 3): a change that only alters a relief or approval procedure is `none`, adjacent `residential-zoning`; a condition whose own text acts on another topic takes that topic (worked case added to the existing rule); `housing` needs a mechanism that makes or keeps units affordable, so permitting a building type alone is `residential-zoning`. Worked cases 6.22–6.24. Bloomington's run 6 under 1.3 passed G1–G7 and failed G8 same-topic (25 of 28). | None trusted yet. |
+| 1.5 | 2026-11-26 | Owner ruling (Chris Andrews), "for now": a licence the city requires of one trade is a business-permit rule, `economic-development` (section 3; worked case 6.25, the towing-licence ordinance). Bloomington is trusted under 1.4 with the towing family tagged `none`: apply this to its file, with a new sample, before `economic-development` is vetted there. | Bloomington (under 1.4). |
 
 - **Minor version** (1.0 → 1.1): a worked case is added. Trusted cities stay trusted.
 - **Major version** (1.x → 2.0): a rule is changed. Every trusted city is stale until the item types the change
@@ -523,4 +538,6 @@ place:1805860:2026-05-20:Ord 2026-10
 place:1805860:2026-05-06:Ord 2026-10
 place:1805860:2026-05-06:Ord 2026-06 (written commitment 1)
 place:1805860:2024-11-20:Res 2024-25
+place:1805860:2025-12-17:Ord 2025-20
+place:1805860:2025-12-03:Ord 2025-20
 ```

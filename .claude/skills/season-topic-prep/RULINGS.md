@@ -490,7 +490,7 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
 Rulings for city councils and mayors, used by Stage L ([LOCAL.md](LOCAL.md)) and by Stages 0–5 on a local topic.
 LR1–LR6 were each asked and answered singly; LR7–LR9 were proposed in one message and accepted with the design
 ("Yes, write it"). The design records all nine:
-`docs/superpowers/specs/2026-11-24-local-inventory-gates-design.md`, "Local rulings". LR10–LR13 came later
+`docs/superpowers/specs/2026-11-24-local-inventory-gates-design.md`, "Local rulings". LR10–LR14 came later
 (2026-11-25) and are recorded in the tagging codebook 1.1 to 1.4.
 
 ### LR1 — one vote rule for every city council
@@ -622,6 +622,16 @@ LR1–LR6 were each asked and answered singly; LR7–LR9 were proposed in one me
   (25 of 28). Recorded in the tagging codebook 1.4 (`docs/codebook/local-inventory-tagging.md`, section 3, cases
   6.22–6.24).
 - **Scope:** city councils and mayors; the Stage L inventory and its second readers.
+
+### LR14 — a trade licence is a business-permit rule (for now)
+- **Ruling:** a licence the city requires of one trade (the Bloomington towing-licence ordinance) is tagged
+  `economic-development`, under the business-permit rule. Ruled "for now": the rule is broad and may be narrowed when
+  `economic-development` is vetted.
+- **Date and source:** 2026-11-26, Chris Andrews. Two hidden-sample readers had put the ordinance on
+  `economic-development`; the first reader and one second reader had said `none`. Recorded in the tagging codebook
+  1.5 (`docs/codebook/local-inventory-tagging.md`, section 3, case 6.25).
+- **Scope:** city councils; the Stage L inventory. Bloomington was trusted under 1.4 with the towing family tagged
+  `none`; its file takes this ruling at its next run, before `economic-development` is vetted there.
 
 ## Topic-scoped readings
 
