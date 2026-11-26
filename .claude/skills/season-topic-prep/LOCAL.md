@@ -336,6 +336,15 @@ agents resumed for fixes. From Charlotte on:
 - **Models:** pass 1 (titles) and the checker that reads the hidden texts and the two hand-read meetings run on
   `sonnet`; the taggers and pass 2 on the stronger model.
 - **Never resume an agent for a fix.** Start a fresh small agent with only the ids, the rule and the files it needs.
+- **Keep every reader's brief file outside the city folder** (for example `<research root>/local-inventory/_briefs/<city>/`),
+  or paste the brief into the agent's prompt. The blindness check forbids every file in the city folder except the
+  pass's worklist, the texts it names and its output, so a brief saved in `<city>/briefs/` fails both passes
+  (Charlotte run 1).
+- **A motion's saved text must hold the motion's own wording.** For an amendment or a motion from the floor, save the
+  minutes passage that states it, not only the parent item's text, or pass 2 marks the row `TEXT NOT READ`.
+- **When the hand-read checker is an agent,** give it the meeting's own-vote entries and the consent-agenda motion,
+  and tell it that one minuted motion can cover several entries (a motion that closes a hearing and adopts the item;
+  one motion deferring several items): one row per entry covered, each with the same quote.
 - **Report a gate only from `local:trust write`'s own output.** If a counted run fails, stop and ask before another.
 
 ### 5. Tag as leads
