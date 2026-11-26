@@ -1,4 +1,4 @@
-# Local inventory tagging codebook — version 1.6
+# Local inventory tagging codebook — version 1.7
 
 🔴 **Forbidden to Stage 2 drafters.** The worked cases below name real instruments, votes and members. Put this
 file on every Stage 2 drafter's `--forbid` list, with the `local-inventory/` research folder.
@@ -471,6 +471,20 @@ case names the item by its inventory id.
   institutional) is `none`.
 - **Rule:** section 3, rule 2, rezonings into or out of residential zoning; section 4, `project` and `step`; LR15.
 
+### 6.27 Adding a parcel to an existing lease of city land
+
+- **Item:** Charlotte, `place:3712000:2026-06-22:15-26387`, "Amendment to the Amended and Restated Lease" for the
+  stadium: it adds a 0.244-acre parcel to land the city already leases to the venue's operator. Two motions to defer
+  it are `place:3712000:2026-06-08:15-26279 (motion to defer)` and
+  `place:3712000:2026-06-22:15-26387 (motion to defer)`.
+- **Tag:** subject `routine: property transaction`; topic `none`; note "adjacent economic-development". The motions
+  to defer are `none` too.
+- **Reason:** the amendment changes the land under one existing lease. It sets no rule on how the city attracts or
+  supports businesses and commits no new incentive. A new lease, subsidy or incentive deal for a business would be
+  `economic-development`, `project`.
+- **Rule:** section 3, rule 2, "tag by what the instrument does"; rule 1, routine kinds; "a procedural vote takes its
+  item's topic".
+
 <!-- END OF PART A — paste nothing below this line into any brief. -->
 
 # Part B — For the orchestrator (never pasted into a reader brief)
@@ -511,6 +525,7 @@ like 6.8 is never in G7's draw (G7 draws own-vote items), so only that whole-kin
 | 1.4 | 2026-11-25 | Owner ruling (Chris Andrews), three rules (section 3): a change that only alters a relief or approval procedure is `none`, adjacent `residential-zoning`; a condition whose own text acts on another topic takes that topic (worked case added to the existing rule); `housing` needs a mechanism that makes or keeps units affordable, so permitting a building type alone is `residential-zoning`. Worked cases 6.22–6.24. Bloomington's run 6 under 1.3 passed G1–G7 and failed G8 same-topic (25 of 28). | None trusted yet. |
 | 1.5 | 2026-11-26 | Owner ruling (Chris Andrews), "for now": a licence the city requires of one trade is a business-permit rule, `economic-development` (section 3; worked case 6.25, the towing-licence ordinance). Bloomington is trusted under 1.4 with the towing family tagged `none`: apply this to its file, with a new sample, before `economic-development` is vetted there. | Bloomington (under 1.4). |
 | 1.6 | 2026-11-26 | Owner ruling (Chris Andrews), from Charlotte's practice reading: a rezoning of one site is `residential-zoning` when either its current or its proposed zoning is residential; a rezoning between two non-residential districts is `none` (section 3; worked case 6.26). | Bloomington stays trusted under 1.4; its file holds no rezoning out of residential zoning tagged `none` that this is known to change. Check at its next run. |
+| 1.7 | 2026-11-26 | Owner ruling (Chris Andrews), from Charlotte's first counted run: an amendment that adds a parcel to an existing lease of city land is a routine property transaction, `none`, adjacent `economic-development` (worked case 6.27). | None: a worked case only. |
 
 - **Minor version** (1.0 → 1.1): a worked case is added. Trusted cities stay trusted.
 - **Major version** (1.x → 2.0): a rule is changed. Every trusted city is stale until the item types the change
@@ -561,4 +576,7 @@ place:1805860:2025-12-17:Ord 2025-20
 place:1805860:2025-12-03:Ord 2025-20
 place:3712000:2026-01-20:15-25464 (motion to close the public hearing)
 place:3712000:2026-02-16:15-25652
+place:3712000:2026-06-22:15-26387
+place:3712000:2026-06-08:15-26279 (motion to defer)
+place:3712000:2026-06-22:15-26387 (motion to defer)
 ```

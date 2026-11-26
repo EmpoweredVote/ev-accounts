@@ -716,7 +716,7 @@ describe('fix wave: each defect the whole-branch review found is caught', () => 
     edit<Draw>('draw/draw.json', (d) => { d.prereg_sha256 = preregHash(text); });
     const rs = run();
     expect(failed(rs)).toEqual(['G7', 'G8']);
-    expect(rs[6].detail).toMatch(/excluded_ids is missing 37 worked-case id/);
+    expect(rs[6].detail).toMatch(/excluded_ids is missing 40 worked-case id/);
   });
   it('G7 and G8: a prereg codebook version that differs from the codebook fails', () => {
     buildCity();
@@ -726,7 +726,7 @@ describe('fix wave: each defect the whole-branch review found is caught', () => 
     edit<Draw>('draw/draw.json', (d) => { d.prereg_sha256 = preregHash(text); });
     const rs = run();
     expect(failed(rs)).toEqual(['G7', 'G8']);
-    expect(rs[7].detail).toMatch(/codebook_version 9\.9.*codebook is 1\.6/);
+    expect(rs[7].detail).toMatch(/codebook_version 9\.9.*codebook is 1\.7/);
   });
   // Fix wave 2, fault 5: blindness is run from the transcripts; a typed PASS line is no longer an input.
   const blindCases: [string, () => string | 'none', RegExp][] = [

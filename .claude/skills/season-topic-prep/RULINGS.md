@@ -490,8 +490,8 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
 Rulings for city councils and mayors, used by Stage L ([LOCAL.md](LOCAL.md)) and by Stages 0–5 on a local topic.
 LR1–LR6 were each asked and answered singly; LR7–LR9 were proposed in one message and accepted with the design
 ("Yes, write it"). The design records all nine:
-`docs/superpowers/specs/2026-11-24-local-inventory-gates-design.md`, "Local rulings". LR10–LR15 came later
-(2026-11-25 and 2026-11-26) and are recorded in the tagging codebook 1.1 to 1.6.
+`docs/superpowers/specs/2026-11-24-local-inventory-gates-design.md`, "Local rulings". LR10–LR16 came later
+(2026-11-25 and 2026-11-26) and are recorded in the tagging codebook 1.1 to 1.7.
 
 ### LR1 — one vote rule for every city council
 - **Ruling:** one vote rule for every city council, whatever its size. The codebook's "Small bodies" test applies
@@ -643,6 +643,15 @@ LR1–LR6 were each asked and answered singly; LR7–LR9 were proposed in one me
 - **Scope:** city councils; the Stage L inventory. The same message ruled two Charlotte run choices: the window ends
   2026-09-21, where the clerk's posted minutes end (eight later meetings are a top-up owed); and an agenda item with
   no motion and no vote (a briefing, a report) is tagged `none`.
+
+### LR16 — adding a parcel to an existing lease is a routine property transaction
+- **Ruling:** an amendment that adds a parcel to an existing lease of city land (Charlotte's stadium lease) is tagged
+  `none`, as a routine property transaction, adjacent `economic-development`. A new lease, subsidy or incentive deal
+  for a business stays `economic-development`.
+- **Date and source:** 2026-11-26, Chris Andrews ("Yes, fix and run"). In Charlotte's first counted run the pass-2
+  reader put two motions to defer the amendment on `economic-development`; the first reader and the hidden-text
+  checker had said `none`. Recorded in the tagging codebook 1.7 (case 6.27).
+- **Scope:** city councils; the Stage L inventory.
 
 ## Topic-scoped readings
 
