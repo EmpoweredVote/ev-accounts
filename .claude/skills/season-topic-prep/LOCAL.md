@@ -316,6 +316,28 @@ npm run local:validate --prefix backend -- --topics <abs topics.json> <abs city>
 
 Fill the brief's `{{STORE_ROOT}}` with `<abs city>/store-staging`.
 
+### 4a. Keep the cost down (owner's cost plan, 2026-11-26)
+
+Bloomington cost about 9–10 million agent tokens, mostly re-runs after topic-edge disagreements and long collector
+agents resumed for fixes. From Charlotte on:
+
+- **Script the collection where the city publishes a bulk API** (Legistar Web API, Socrata). A script writes the
+  entries, the saved texts, the roster and the calendar; agents only tag. Keep the scripts in `<city>/tools/`.
+- **Compare the feed with the clerk's minutes by script before tagging.** Parse every motion and vote in the minutes,
+  match them to the feed's entries, and give only the unclear cases to one fresh reader. A motion only the minutes
+  hold becomes its own entry; where the two disagree the minutes govern, and the item's `notes` say so.
+- **Set the window to end where the official minutes end.** A hand-read meeting (G5b) must be read from minutes that
+  are a separate source from the feed. Meetings whose minutes are not posted are a top-up owed, said in the report.
+- **A practice reading before pre-registering.** After the first tags, draw an unofficial sample yourself (about 40
+  on-topic records and 30 "no topic" own-vote items, any seed, written to `<city>/practice/`, never `draw/`), have
+  ONE fresh reader tag it from the full texts with the pass-2 brief, and list every disagreement. Bring the
+  topic-edge questions to the owner in ONE message, each with a recommendation. Apply the rulings (worked cases,
+  version bump, `LR` entry, whole-city re-tag), then pre-register. Practice items are not excluded from the draw.
+- **Models:** pass 1 (titles) and the checker that reads the hidden texts and the two hand-read meetings run on
+  `sonnet`; the taggers and pass 2 on the stronger model.
+- **Never resume an agent for a fix.** Start a fresh small agent with only the ids, the rule and the files it needs.
+- **Report a gate only from `local:trust write`'s own output.** If a counted run fails, stop and ask before another.
+
 ### 5. Tag as leads
 
 From title and summary, by the tagging codebook: subject first, then topic, then note. Every item is a lead at this
@@ -332,6 +354,14 @@ the quote and the title (`MIN_TEXT_BEYOND_QUOTE` in `schema.ts`), so a caption w
 not pass. One file may back several records only when it holds each one's title and each has its own
 `deciding_quote`; otherwise G1 names the ids sharing it. An item whose text could not be read stays a lead, with
 `text not read: <reason>` in its `notes` (a gap, never a zero). G6 fails a bare `text not read:` with no reason.
+
+**An on-topic consent item needs the reason too.** A consent item is always a lead (LR4), and G6 asks every on-topic
+lead for a reason: write `text not read: a consent item is always a lead and its text is not fetched (LR4)` in its
+`notes`.
+
+**A roll call that does not list every seated member** (a mayor who votes only on some motions, a member the feed
+marks "No Vote", minutes that print only the Yeas and Nays) needs `partial roll call: <why>` in the item's `notes`, or
+G1 fails naming each seated member missing from it.
 
 An on-topic item with no vote of its own (`record_type` `OTHER`: a first reading with no vote, an item not
 introduced) is read like any other: once its text is saved and read it is a `record` with its `deciding_quote`,
