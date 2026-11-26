@@ -490,8 +490,8 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
 Rulings for city councils and mayors, used by Stage L ([LOCAL.md](LOCAL.md)) and by Stages 0–5 on a local topic.
 LR1–LR6 were each asked and answered singly; LR7–LR9 were proposed in one message and accepted with the design
 ("Yes, write it"). The design records all nine:
-`docs/superpowers/specs/2026-11-24-local-inventory-gates-design.md`, "Local rulings". LR10–LR14 came later
-(2026-11-25) and are recorded in the tagging codebook 1.1 to 1.4.
+`docs/superpowers/specs/2026-11-24-local-inventory-gates-design.md`, "Local rulings". LR10–LR15 came later
+(2026-11-25 and 2026-11-26) and are recorded in the tagging codebook 1.1 to 1.6.
 
 ### LR1 — one vote rule for every city council
 - **Ruling:** one vote rule for every city council, whatever its size. The codebook's "Small bodies" test applies
@@ -632,6 +632,17 @@ LR1–LR6 were each asked and answered singly; LR7–LR9 were proposed in one me
   1.5 (`docs/codebook/local-inventory-tagging.md`, section 3, case 6.25).
 - **Scope:** city councils; the Stage L inventory. Bloomington was trusted under 1.4 with the towing family tagged
   `none`; its file takes this ruling at its next run, before `economic-development` is vetted there.
+
+### LR15 — a rezoning out of residential zoning is on `residential-zoning`
+- **Ruling:** a rezoning of one site is tagged `residential-zoning` when either its current or its proposed zoning
+  is residential. Taking land out of residential zoning counts, like adding housing. A rezoning between two
+  non-residential districts is `none`.
+- **Date and source:** 2026-11-26, Chris Andrews ("yes, as recommended"). Charlotte's practice reading, run before
+  pre-registering: the first reader had tagged six such petitions `residential-zoning` and the practice reader `none`.
+  Recorded in the tagging codebook 1.6 (`docs/codebook/local-inventory-tagging.md`, section 3, case 6.26).
+- **Scope:** city councils; the Stage L inventory. The same message ruled two Charlotte run choices: the window ends
+  2026-09-21, where the clerk's posted minutes end (eight later meetings are a top-up owed); and an agenda item with
+  no motion and no vote (a briefing, a report) is tagged `none`.
 
 ## Topic-scoped readings
 

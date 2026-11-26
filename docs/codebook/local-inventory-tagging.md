@@ -1,4 +1,4 @@
-# Local inventory tagging codebook — version 1.5
+# Local inventory tagging codebook — version 1.6
 
 🔴 **Forbidden to Stage 2 drafters.** The worked cases below name real instruments, votes and members. Put this
 file on every Stage 2 drafter's `--forbid` list, with the `local-inventory/` research folder.
@@ -68,6 +68,10 @@ No party names in any output.
      units affordable: an incentive or bonus tied to affordable units, a subsidy, a payment in lieu, an
      affordability requirement. A text that only permits a kind of building or use, even one that is usually
      cheaper to live in, is `residential-zoning`;
+   - a rezoning of one site is `residential-zoning` when either its current or its proposed zoning is residential:
+     taking land out of residential zoning (a neighbourhood district or a manufactured-home park rezoned to
+     industry or offices) decides neighbourhood character as much as adding housing does. A rezoning between two
+     non-residential districts is `none`, adjacent `growth-and-development` (worked case 6.26);
    - a statement for or against a project because of its effect on the environment is `local-environment`;
    - when unsure, `"none"` and say which key is adjacent in the note.
 3. **note** — "" or one short sentence (the adjacent key, or why it is a weak fit).
@@ -453,6 +457,20 @@ case names the item by its inventory id.
   the rule is broad, and may be narrowed when `economic-development` is vetted.
 - **Rule:** section 3, rule 2, business permits, licences and incentives; section 3, amendments and procedural votes.
 
+### 6.26 A rezoning that takes land out of residential zoning
+
+- **Item:** Charlotte, `place:3712000:2026-01-20:15-25464 (motion to close the public hearing)`, the motion to close
+  the hearing on Rezoning Petition 2025-111 by Quiktrip Corporation: 1.49 acres, "Current Zoning: MHP (manufactured
+  home park) Proposed Zoning: ML-1 (manufacturing and logistics-1)". The decision,
+  `place:3712000:2026-02-16:15-25652`, was adopted on the consent agenda and is a lead.
+- **Tag:** subject "rezones 1.49 acres from manufactured home park to manufacturing and logistics"; topic
+  `residential-zoning`; the decision's kind is `project`; the motion to close the hearing is `step`.
+- **Reason:** the land is zoned for homes today and would not be after the vote. A decision to take land out of
+  residential zoning is a decision about housing and neighbourhood character, whichever way it goes. A rezoning
+  where neither the current nor the proposed district is residential (industrial to commercial, office to
+  institutional) is `none`.
+- **Rule:** section 3, rule 2, rezonings into or out of residential zoning; section 4, `project` and `step`; LR15.
+
 <!-- END OF PART A — paste nothing below this line into any brief. -->
 
 # Part B — For the orchestrator (never pasted into a reader brief)
@@ -492,6 +510,7 @@ like 6.8 is never in G7's draw (G7 draws own-vote items), so only that whole-kin
 | 1.3 | 2026-11-25 | Owner ruling (Chris Andrews), five topic-edge rules: an agency's whole annual budget is `none`, like the city's, while a separate vote on one funding choice counts (section 5, LR6); a conservation or historic district over a residential area is `residential-zoning`; a boundary clean-up of a development or tax-increment area is `none`, with no size test; a zoning-code change with an affordability mechanism is `housing`; a statement on a project's environmental effect is `local-environment` (section 3). Worked cases 6.17–6.21. Bloomington's run 3 under 1.2 passed every gate but G8 same-topic (23 of 27). | None trusted yet. |
 | 1.4 | 2026-11-25 | Owner ruling (Chris Andrews), three rules (section 3): a change that only alters a relief or approval procedure is `none`, adjacent `residential-zoning`; a condition whose own text acts on another topic takes that topic (worked case added to the existing rule); `housing` needs a mechanism that makes or keeps units affordable, so permitting a building type alone is `residential-zoning`. Worked cases 6.22–6.24. Bloomington's run 6 under 1.3 passed G1–G7 and failed G8 same-topic (25 of 28). | None trusted yet. |
 | 1.5 | 2026-11-26 | Owner ruling (Chris Andrews), "for now": a licence the city requires of one trade is a business-permit rule, `economic-development` (section 3; worked case 6.25, the towing-licence ordinance). Bloomington is trusted under 1.4 with the towing family tagged `none`: apply this to its file, with a new sample, before `economic-development` is vetted there. | Bloomington (under 1.4). |
+| 1.6 | 2026-11-26 | Owner ruling (Chris Andrews), from Charlotte's practice reading: a rezoning of one site is `residential-zoning` when either its current or its proposed zoning is residential; a rezoning between two non-residential districts is `none` (section 3; worked case 6.26). | Bloomington stays trusted under 1.4; its file holds no rezoning out of residential zoning tagged `none` that this is known to change. Check at its next run. |
 
 - **Minor version** (1.0 → 1.1): a worked case is added. Trusted cities stay trusted.
 - **Major version** (1.x → 2.0): a rule is changed. Every trusted city is stale until the item types the change
@@ -540,4 +559,6 @@ place:1805860:2026-05-06:Ord 2026-06 (written commitment 1)
 place:1805860:2024-11-20:Res 2024-25
 place:1805860:2025-12-17:Ord 2025-20
 place:1805860:2025-12-03:Ord 2025-20
+place:3712000:2026-01-20:15-25464 (motion to close the public hearing)
+place:3712000:2026-02-16:15-25652
 ```
