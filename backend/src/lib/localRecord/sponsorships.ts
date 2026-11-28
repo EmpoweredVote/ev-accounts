@@ -42,6 +42,13 @@ export function sponsorSubject(itemNumber: string, label: string | null): string
   return label ? `${itemNumber} / ${label}` : itemNumber;
 }
 
+/**
+ * Older documents and some feed years print "Ord 21-03"; newer ones print "Ord 2021-03". The four-digit form, so that
+ * two sources naming one bill are compared as one subject.
+ */
+export const normaliseItemNumber = (s: string): string =>
+  s.replace(/^(Ord|Res|App Ord) (\d{2})-(\d+)$/, (_m, t: string, y: string, n: string) => `${t} 20${y}-${n}`);
+
 /** Governing source first: minutes over memorandum over legislation feed. */
 const RANK: Record<SponsorFinding['sourceKind'], number> = { minutes: 0, memorandum: 1, legislation_feed: 2, packet: 3 };
 
@@ -73,18 +80,23 @@ export function resolveSponsorships(
   const sponsorships: Sponsorship[] = [];
   const problems: SponsorProblem[] = [];
 
+  // Grouped by the four-digit item number: "Ord 21-06" and "Ord 2021-06" are one bill, so their sources are compared.
   const bySubject = new Map<string, SponsorFinding[]>();
   for (const f of findings) {
-    const subject = sponsorSubject(f.itemNumber, f.label);
-    const list = bySubject.get(subject);
+    const key = sponsorSubject(normaliseItemNumber(f.itemNumber), f.label);
+    const list = bySubject.get(key);
     if (list) list.push(f);
-    else bySubject.set(subject, [f]);
+    else bySubject.set(key, [f]);
   }
 
-  for (const [subject, group] of bySubject) {
+  for (const [, group] of bySubject) {
+    // A subject is named as its governing source prints it (as each finding's own problems are).
+    const first = [...group].sort((a, b) => RANK[a.sourceKind] - RANK[b.sourceKind])[0];
+    const groupSubject = sponsorSubject(first.itemNumber, first.label);
     const resolved: Resolved[] = [];
     for (const finding of group) {
       const { found } = finding;
+      const subject = sponsorSubject(finding.itemNumber, finding.label);
       if (found.placeholder) {
         problems.push({
           cause: 'sponsor_unresolved',
@@ -117,7 +129,7 @@ export function resolveSponsorships(
     if (new Set(resolved.map(keyOf)).size > 1) {
       problems.push({
         cause: 'sponsor_disagrees',
-        subject,
+        subject: groupSubject,
         detail: resolved.map((r) => ({
           sourceKind: r.finding.sourceKind,
           date: r.finding.date,

@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { NameFile, TermSpan } from './names.js';
-import { resolveSponsorships, sponsorSubject, type SponsorFinding } from './sponsorships.js';
+import { normaliseItemNumber, resolveSponsorships, sponsorSubject, type SponsorFinding } from './sponsorships.js';
 
 // Synthetic ids stand in for politician ids. No variant "PiedmontSmith" is listed, so the hyphen retry is tested.
 const names: NameFile = {
@@ -197,5 +197,38 @@ describe('resolveSponsorships', () => {
     expect(sponsorships).toEqual([]);
     expect(problems).toHaveLength(1);
     expect(problems[0].cause).toBe('sponsor_unresolved');
+  });
+});
+
+describe('resolveSponsorships: two-digit and four-digit item numbers are one bill (F7)', () => {
+  it('"Ord 21-06" in the minutes and "Ord 2021-06" in a packet that name different members disagree', () => {
+    const { sponsorships, problems } = resolveSponsorships(
+      [
+        finding({ itemNumber: 'Ord 21-06', label: 'Amendment 01', date: '2021-03-03', sourceKind: 'minutes', names: [['Rollo', 'sponsor']] }),
+        finding({ itemNumber: 'Ord 2021-06', label: 'Amendment 01', date: '2021-03-03', sourceKind: 'packet', names: [['Flaherty', 'sponsor']] }),
+      ],
+      names,
+      terms,
+    );
+    expect(sponsorships).toEqual([]);
+    expect(problems).toEqual([expect.objectContaining({ cause: 'sponsor_disagrees', subject: 'Ord 21-06 / Amendment 01' })]);
+  });
+
+  it('when they agree, one row is written in the governing source\'s own form', () => {
+    const { sponsorships, problems } = resolveSponsorships(
+      [
+        finding({ itemNumber: 'Ord 2021-06', label: 'Amendment 01', date: '2021-03-03', sourceKind: 'packet' }),
+        finding({ itemNumber: 'Ord 21-06', label: 'Amendment 01', date: '2021-03-03', sourceKind: 'minutes' }),
+      ],
+      names,
+      terms,
+    );
+    expect(problems).toEqual([]);
+    expect(sponsorships).toEqual([expect.objectContaining({ itemNumber: 'Ord 21-06', label: 'Amendment 01', sourceKind: 'minutes' })]);
+  });
+
+  it('normaliseItemNumber gives the four-digit form', () => {
+    expect(normaliseItemNumber('App Ord 22-01')).toBe('App Ord 2022-01');
+    expect(normaliseItemNumber('Res 2024-04')).toBe('Res 2024-04');
   });
 });

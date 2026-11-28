@@ -24,7 +24,7 @@ import {
   buildContext, documentProblem, documentSponsorFindings, fallbackDocument, feedSponsorFindings, fetchBytes, fetchPacketBytes, governingDocuments, makeStorage, parseCityConfigs,
   readFeeds, type CityConfig, type Connection, type RefreshDeps,
 } from '../../src/lib/localRecord/refresh.js';
-import { resolveSponsorships, sponsorSubject, type SponsorFinding, type Sponsorship } from '../../src/lib/localRecord/sponsorships.js';
+import { normaliseItemNumber, resolveSponsorships, sponsorSubject, type SponsorFinding, type Sponsorship } from '../../src/lib/localRecord/sponsorships.js';
 import { externalVoteId, saveDocument, sha256Hex, type StorageLike } from '../../src/lib/localRecord/store.js';
 import { recordException, writeConfirmed, writeFeed, writeSponsorships } from '../../src/lib/localRecord/write.js';
 import type { ExceptionCause, FeedItem, MinutesParse, MinutesRollCall, PrintedTally, ResolvedVote } from '../../src/lib/localRecord/types.js';
@@ -690,8 +690,7 @@ export async function readCity(city: CityConfig, names: NameFile, roster: Invent
 // ---- sponsorships --------------------------------------------------------------------------------------------------
 
 /** Older documents and some feed years print "Ord 21-03" (the cached 2021 feed has "21-09"); newer ones print "Ord 2021-03". Both sides are brought to the four-digit form to compare. */
-export const normaliseItemNumber = (s: string): string =>
-  s.replace(/^(Ord|Res|App Ord) (\d{2})-(\d+)$/, (_m, t: string, y: string, n: string) => `${t} 20${y}-${n}`);
+export { normaliseItemNumber };
 const normaliseSubject = (subject: string): string => {
   const [item, ...rest] = subject.split(' / ');
   return [normaliseItemNumber(item), ...rest].join(' / ');

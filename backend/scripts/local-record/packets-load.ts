@@ -247,15 +247,17 @@ export async function runPackets(ctx: PacketRunContext, deps: FirstLoadDeps): Pr
     ...after.problems.map((p) => ({ cause: p.cause as ExceptionCause, subject: p.subject, detail: p.detail })),
   ];
   const afterCmp = compareSponsors(after.sponsorships, afterProblems, ctx.sponsorRows, roster, names);
-  const packetSubjects = new Set(packetFindings.map((f) => sponsorSubject(f.itemNumber, f.label)));
+  // Compared in one form: a disagreement is named as its governing source prints the item ("Ord 21-06"), the packet
+  // may print "Ord 2021-06".
+  const packetSubjects = new Set(packetFindings.map((f) => subjectKey(sponsorSubject(f.itemNumber, f.label))));
   // Exceptions on subjects a packet names, counted in the packet's meeting year.
-  const packetDate = new Map(packetFindings.map((f) => [sponsorSubject(f.itemNumber, f.label), f.date]));
-  const resolveExceptions = after.problems.filter((p) => packetSubjects.has(p.subject));
+  const packetDate = new Map(packetFindings.map((f) => [subjectKey(sponsorSubject(f.itemNumber, f.label)), f.date]));
+  const resolveExceptions = after.problems.filter((p) => packetSubjects.has(subjectKey(p.subject)));
   /** The packet run's exceptions: the report lists them, and --apply records them as the weekly job does. */
   const runExceptions: FoundException[] = [
     ...packetProblems, ...resolveExceptions.map((p) => ({ cause: p.cause as ExceptionCause, subject: p.subject, detail: p.detail })),
   ];
-  for (const p of resolveExceptions) yearStats(packetDate.get(p.subject) as string).exceptions++;
+  for (const p of resolveExceptions) yearStats(packetDate.get(subjectKey(p.subject)) as string).exceptions++;
 
   // What is stored: the public API, so the dry run never opens the database.
   const stored = new Set([...await storedSubjects(
