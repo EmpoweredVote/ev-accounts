@@ -205,6 +205,69 @@ describe('packetSponsorSentences: a sentence with no item line of its own', () =
   });
 });
 
+describe('packetSponsorSentences: bounded item ties', () => {
+  it('a sponsor line under a non-legislation agenda item never reaches the legislation item above', () => {
+    const { found } = packetSponsorSentences(
+      [
+        '   A. Ordinance 2026-27 - To Fix the Salaries of All Elected City Officials',
+        '      for the Year 2027',
+        '   B. Report on X',
+        '      Council Sponsor: CM Rollo',
+      ].join('\n'),
+    );
+    expect(found.map((s) => s.itemNumber)).toEqual([]);
+  });
+
+  it('lower-case lettered and numbered lines end the walk too', () => {
+    const { found } = packetSponsorSentences(
+      ['   A. Ordinance 2026-27 - Title', '      a. Public Works Accreditation', '      Council Sponsor: CM Rollo', '6. Legislation', 'Council Sponsor: CM Daily'].join('\n'),
+    );
+    expect(found).toEqual([]);
+  });
+
+  it('a lettered item with a two-digit year is read ("A. Ordinance 21-05")', () => {
+    const { found } = packetSponsorSentences('   A. Ordinance 21-05 - To Amend Title 2\n      Council Sponsor: CM Volan');
+    expect(found.map((s) => [s.itemNumber, s.label, printed(s).join('+')])).toEqual([['Ord 21-05', null, 'Volan']]);
+  });
+
+  it("a form's fallback heading does not reach past another form", () => {
+    const { found } = packetSponsorSentences(
+      [
+        'Ordinance 2026-10',
+        '',
+        'Ordinance #: 2026-11',
+        'Amendment #: 01',
+        'Submitted by: Cm. Asare',
+        '',
+        'Amendment #: 02',
+        'Submitted by: Cm. Rollo',
+      ].join('\n'),
+    );
+    expect(found.map((s) => [s.itemNumber, s.label])).toEqual([
+      ['Ord 2026-11', 'Amendment 01'],
+      [null, 'Amendment 02'],
+    ]);
+  });
+
+  it('one label and names tied to two different items in one file: neither is tied', () => {
+    const { found } = packetSponsorSentences(
+      [
+        'Ordinance #: 2026-22',
+        'Amendment #: 01',
+        'Submitted by: Cm. Rollo',
+        '',
+        '   B. Ordinance 2026-21 - Title',
+        '      i. Proposed Amendment 01 to Ordinance 2026-21',
+        '         Council Sponsor: CM Rollo',
+      ].join('\n'),
+    );
+    expect(found.map((s) => [s.itemNumber, s.label, printed(s).join('+')])).toEqual([
+      [null, 'Amendment 01', 'Rollo'],
+      [null, 'Amendment 01', 'Rollo'],
+    ]);
+  });
+});
+
 describe('packetSponsorSentences: inline cases', () => {
   it('a submitter without a council title gives nothing', () => {
     const { found, ignored } = packetSponsorSentences(

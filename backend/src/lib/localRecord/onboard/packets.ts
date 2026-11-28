@@ -84,6 +84,29 @@ function headingAbove(lines: string[], i: number): string | null {
   return null;
 }
 
+/**
+ * A line that starts an agenda or list block: "A. ...", "a. ...", "iv. ...", "6. ..." or "7.2. ...". A block start
+ * that is not a readable item or amendment ends a search for the item above.
+ */
+const BLOCK_START = /^\s*(?:[A-Za-z]|[ivx]+|\d+(?:\.\d+)*)\.\s/;
+/** How many lines above a form its fallback item heading may be. */
+const FORM_HEADING_REACH = 40;
+
+/**
+ * The fallback item of a form with no item line of its own: the nearest stand-alone item heading above it. The walk
+ * stops with null at another form (its "Amendment #:" or item line), a condition table header, any other block
+ * start, or after FORM_HEADING_REACH lines: past those, the heading belongs to something else.
+ */
+function formHeadingAbove(lines: string[], i: number): string | null {
+  for (let j = i - 1; j >= Math.max(0, i - FORM_HEADING_REACH); j--) {
+    const h = ITEM_HEADING.exec(lines[j]);
+    if (h) return itemNumberFor(h[1], h[2]);
+    if (!lines[j]) continue;
+    if (FORM_HEADER.test(lines[j]) || ITEM_LINE.test(lines[j]) || BLOCK_START.test(lines[j]) || isTableHeader(lines, j)) return null;
+  }
+  return null;
+}
+
 /** Indexes of the next `reach` non-blank lines from `i` (not counting `i`), walking in `step` direction. */
 function near(lines: string[], i: number, step: 1 | -1, reach: number): number[] {
   const out: number[] = [];
@@ -132,7 +155,7 @@ function readForms(lines: string[], found: DocumentSponsorSentence[], ignored: I
 
     // The item: the form's own item line; else the nearest item heading above the form; nothing else.
     const own = [...before, ...after.filter((j) => j < namesAt)].find((j) => ITEM_LINE.test(lines[j]));
-    const itemNumber = own !== undefined ? itemFromLine(lines[own]) : headingAbove(lines, i);
+    const itemNumber = own !== undefined ? itemFromLine(lines[own]) : formHeadingAbove(lines, i);
 
     let sentence = lines[namesAt];
     let rest = NAMES_LINE.exec(sentence)![1].trim();
@@ -274,9 +297,9 @@ function selfLabelledSentences(lines: string[], found: DocumentSponsorSentence[]
 
 const SPONSOR_LINE = /Council\s+(Co-?\s*)?Sponsors?(?:\s*[:\-\u2013\u2014]\s*|\s+(?=N\/A\b))/i;
 /** "A. Ordinance 2026-38 - Amending ...": an item block. */
-const AGENDA_ITEM = /^\s*[A-Z]\.\s+(Appropriation Ordinance|Ordinance|Resolution)\s+(\d{4}-\d{1,3})\b/;
-/** Any roman sub-item ("i.", "iv."): a block of its own, so its sponsor never falls through to the parent item. */
-const AGENDA_SUB_ITEM = /^\s*[ivx]+\.\s+/;
+const AGENDA_ITEM = /^\s*[A-Z]\.\s+(Appropriation Ordinance|Ordinance|Resolution)\s+(?:No\.?\s*)?(\d{2,4}-\d{1,3})\b/;
+/** How many non-blank lines above a sponsor line its block start may be (title lines, a page break's footer). */
+const AGENDA_REACH = 12;
 /** "i. Proposed Amendment 01 to Ordinance 2026-27": an amendment block with its own label and item. */
 const AGENDA_AMENDMENT =
   /^\s*[ivx]+\.\s+Proposed Amendment\s+#?(\d+)\s+to\s+(Appropriation Ordinance|Ordinance|Resolution)\s+(\d{4}-\d{1,3})/;
@@ -298,24 +321,23 @@ function agendaLines(source: string[], found: DocumentSponsorSentence[]): void {
     if (!rest || /^(?:N\/A|none)\b/i.test(rest)) return;
     let label: string | null = null;
     let itemNumber: string | null = null;
-    let readable = true;
-    for (let j = i - 1; j >= 0; j--) {
+    let readable = false;
+    // The nearest block start above. Only a lettered item line, a "Proposed Amendment" sub-item or a stand-alone item
+    // heading is readable; any other block start ("B. The Mayor ...", "a. Public Works ...", "6. Legislation ...")
+    // gives nothing, and so does reaching another sponsor line or the reach limit.
+    for (const j of near(lines, i, -1, AGENDA_REACH)) {
       if (SPONSOR_LINE.test(lines[j])) break;
-      const item = AGENDA_ITEM.exec(lines[j]);
-      if (item) {
+      const am = AGENDA_AMENDMENT.exec(lines[j]);
+      const item = AGENDA_ITEM.exec(lines[j]) ?? ITEM_HEADING.exec(lines[j]);
+      if (am) {
+        label = `Amendment ${twoDigits(am[1])}`;
+        itemNumber = itemNumberFor(am[2], am[3]);
+        readable = itemNumber !== null;
+      } else if (item) {
         itemNumber = itemNumberFor(item[1], item[2]);
-        break;
+        readable = itemNumber !== null;
       }
-      if (AGENDA_SUB_ITEM.test(lines[j])) {
-        const am = AGENDA_AMENDMENT.exec(lines[j]);
-        // A sub-item that is not a readable amendment gives nothing: its sponsor is not the parent item's.
-        if (!am) readable = false;
-        else {
-          label = `Amendment ${twoDigits(am[1])}`;
-          itemNumber = itemNumberFor(am[2], am[3]);
-        }
-        break;
-      }
+      if (am || item || BLOCK_START.test(lines[j])) break;
     }
     if (!readable) return;
     let sentence = line.slice(m.index);
@@ -378,5 +400,18 @@ export function packetSponsorSentences(text: string): PacketSponsors {
     seen.add(key);
     return true;
   });
-  return { found: unique, ignored };
+  // One label with the same names tied to two different items in one file: the file does not say which is right, so
+  // none is tied (each becomes a no_item exception rather than a row on the wrong bill).
+  const items = new Map<string, Set<string>>();
+  const groupKey = (s: DocumentSponsorSentence) => `${s.label}|${s.names.map((n) => `${n.printed}/${n.role}`).sort().join('+')}`;
+  for (const s of unique) {
+    if (s.label === null || s.itemNumber === null) continue;
+    const set = items.get(groupKey(s)) ?? new Set<string>();
+    set.add(s.itemNumber);
+    items.set(groupKey(s), set);
+  }
+  const resolved = unique.map((s) =>
+    s.label !== null && (items.get(groupKey(s))?.size ?? 0) > 1 ? { ...s, itemNumber: null } : s,
+  );
+  return { found: resolved, ignored };
 }
