@@ -75,30 +75,22 @@ function itemFromLine(line: string): string | null {
   return type ? itemNumberFor(type, v[2]) : null;
 }
 
-/** The nearest stand-alone item heading ("Ordinance 2026-22") above line `i`, or null. */
-function headingAbove(lines: string[], i: number): string | null {
-  for (let j = i - 1; j >= 0; j--) {
-    const h = ITEM_HEADING.exec(lines[j]);
-    if (h) return itemNumberFor(h[1], h[2]);
-  }
-  return null;
-}
-
 /**
  * A line that starts an agenda or list block: "A. ...", "a. ...", "iv. ...", "6. ..." or "7.2. ...". A block start
  * that is not a readable item or amendment ends a search for the item above.
  */
 const BLOCK_START = /^\s*(?:[A-Za-z]|[ivx]+|\d+(?:\.\d+)*)\.\s/;
-/** How many lines above a form its fallback item heading may be. */
-const FORM_HEADING_REACH = 40;
+/** How many lines above a form or condition table its fallback item heading may be. */
+const HEADING_REACH = 40;
 
 /**
- * The fallback item of a form with no item line of its own: the nearest stand-alone item heading above it. The walk
- * stops with null at another form (its "Amendment #:" or item line), a condition table header, any other block
- * start, or after FORM_HEADING_REACH lines: past those, the heading belongs to something else.
+ * The fallback item of a form with no item line of its own, or of a condition table with no title: the nearest
+ * stand-alone item heading above it. The walk stops with null at a form (its "Amendment #:" or item line), another
+ * condition table header, any other block start, or after HEADING_REACH lines: past those, the heading belongs to
+ * something else.
  */
-function formHeadingAbove(lines: string[], i: number): string | null {
-  for (let j = i - 1; j >= Math.max(0, i - FORM_HEADING_REACH); j--) {
+function boundedHeadingAbove(lines: string[], i: number): string | null {
+  for (let j = i - 1; j >= Math.max(0, i - HEADING_REACH); j--) {
     const h = ITEM_HEADING.exec(lines[j]);
     if (h) return itemNumberFor(h[1], h[2]);
     if (!lines[j]) continue;
@@ -155,7 +147,7 @@ function readForms(lines: string[], found: DocumentSponsorSentence[], ignored: I
 
     // The item: the form's own item line; else the nearest item heading above the form; nothing else.
     const own = [...before, ...after.filter((j) => j < namesAt)].find((j) => ITEM_LINE.test(lines[j]));
-    const itemNumber = own !== undefined ? itemFromLine(lines[own]) : formHeadingAbove(lines, i);
+    const itemNumber = own !== undefined ? itemFromLine(lines[own]) : boundedHeadingAbove(lines, i);
 
     let sentence = lines[namesAt];
     let rest = NAMES_LINE.exec(sentence)![1].trim();
@@ -203,10 +195,10 @@ function readTables(raw: string[], lines: string[], found: DocumentSponsorSenten
   for (let h = 0; h < lines.length; h++) {
     if (!lines[h] || !isTableHeader(lines, h)) continue;
     // The table's item: its own title just above the header ("Reasonable Conditions Ordinance 2026-06:"); else the
-    // nearest item heading above it in the same file.
+    // nearest item heading above it, within the same bounds as a form's.
     const titleAt = near(lines, h, -1, FORM_REACH_BEFORE).find((j) => TABLE_TITLE.test(lines[j]));
     const title = titleAt !== undefined ? TABLE_TITLE.exec(lines[titleAt]) : null;
-    const itemNumber = title ? itemNumberFor(title[1], title[2]) : headingAbove(lines, h);
+    const itemNumber = title ? itemNumberFor(title[1], title[2]) : boundedHeadingAbove(lines, h);
 
     // Rows run from the first row to the first later line that starts at the left edge and is not a row.
     const firstRow = near(lines, h, 1, FIRST_ROW_REACH).find((j) => ROW.test(raw[j]));

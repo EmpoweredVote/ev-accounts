@@ -249,6 +249,25 @@ describe('packetSponsorSentences: bounded item ties', () => {
     ]);
   });
 
+  it('a condition table with no title does not take a heading beyond a block start', () => {
+    const { found } = packetSponsorSentences(
+      [
+        'Ordinance 2026-06',
+        '',
+        '3. Staff memo on parking',
+        '',
+        'RC #   Council Sponsor   Topic',
+        '1      CM Stosberg       Use Table',
+      ].join('\n'),
+    );
+    expect(found.map((s) => [s.itemNumber, s.label, printed(s).join('+')])).toEqual([[null, 'Reasonable Condition 1', 'Stosberg']]);
+  });
+
+  it('a condition table with no title takes the nearest heading above when nothing is between', () => {
+    const { found } = packetSponsorSentences(['Ordinance 2026-06', '', 'RC #   Council Sponsor   Topic', '1      CM Stosberg       Use Table'].join('\n'));
+    expect(found.map((s) => s.itemNumber)).toEqual(['Ord 2026-06']);
+  });
+
   it('one label and names tied to two different items in one file: neither is tied', () => {
     const { found } = packetSponsorSentences(
       [
