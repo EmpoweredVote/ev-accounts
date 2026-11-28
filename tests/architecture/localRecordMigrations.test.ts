@@ -29,6 +29,7 @@ const VALIDATE = 'CA_0430_local_record_votes_validate_fks.sql';
 const BUCKET = 'CA_0432_local_record_storage_bucket.sql';
 /** The newest migration that sets the cause CHECK (it replaces the one in CA_0428). */
 const EXC_CAUSES = 'CA_0436_local_record_sponsor_causes.sql';
+const PACKET = 'CA_0438_local_record_packet_source.sql';
 const ALL = [DOCS, ROLLS, EXC, VOTES, IDX, VALIDATE, BUCKET];
 
 describe('council-record migrations', () => {
@@ -199,5 +200,18 @@ describe('Bloomington District 5 office merge', () => {
   });
   it('creates no table or view, so it owes no RLS or grants', () => {
     expect(c()).not.toMatch(/create\s+(table|view)/i);
+  });
+});
+
+describe('packet source kind migration', () => {
+  it('packet migration adds packet to both CHECKs and keeps every old value', () => {
+    const c = code(PACKET);
+    expect(c).toMatch(/kind in \('memorandum', ?'minutes', ?'item_text', ?'legislation_feed', ?'packet'\)/i);
+    expect(c).toMatch(/source_kind in \('legislation_feed', ?'memorandum', ?'minutes', ?'packet'\)/i);
+    const post = c.slice(c.lastIndexOf('DO $$'));
+    expect(post).toMatch(/raise exception/i);
+    expect(post).toMatch(/local_record_source_documents_kind_check/);
+    expect(post).toMatch(/legislative_sponsorships_source_kind_check/);
+    expect(post).toMatch(/not like '%packet%'/i);
   });
 });

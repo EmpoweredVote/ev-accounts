@@ -12,7 +12,7 @@ export interface SponsorFinding {
   label: string | null;
   /** Seating date: the document's meeting date, or the feed's firstActionDate. */
   date: string;
-  sourceKind: 'legislation_feed' | 'memorandum' | 'minutes';
+  sourceKind: 'legislation_feed' | 'memorandum' | 'minutes' | 'packet';
   /** Set by the caller once the document is saved. */
   sourceDocumentId: string | null;
   /** Where the source can be opened (the document, or the feed URL). For checks that run before documents are saved. */
@@ -43,7 +43,7 @@ export function sponsorSubject(itemNumber: string, label: string | null): string
 }
 
 /** Governing source first: minutes over memorandum over legislation feed. */
-const RANK: Record<SponsorFinding['sourceKind'], number> = { minutes: 0, memorandum: 1, legislation_feed: 2 };
+const RANK: Record<SponsorFinding['sourceKind'], number> = { minutes: 0, memorandum: 1, legislation_feed: 2, packet: 3 };
 
 /** "PiedmontSmith" is "Piedmont-Smith" with the hyphen lost. Returns the hyphenated form, or null. */
 function hyphenated(printed: string): string | null {

@@ -146,6 +146,20 @@ describe('resolveSponsorships', () => {
     expect(problems.map((p) => p.cause)).toEqual(['sponsor_disagrees']);
   });
 
+  it('a packet finding never governs over another source', () => {
+    const base = { itemNumber: 'Ord 2026-06', label: 'Amendment 01' };
+    const { sponsorships } = resolveSponsorships(
+      [
+        finding({ ...base, sourceKind: 'packet', sourceDocumentId: 'doc-packet' }),
+        finding({ ...base, sourceKind: 'minutes', sourceDocumentId: 'doc-min' }),
+      ],
+      names,
+      terms,
+    );
+    expect(sponsorships).toHaveLength(1);
+    expect(sponsorships[0]).toMatchObject({ sourceKind: 'minutes', sourceDocumentId: 'doc-min' });
+  });
+
   it('raises sponsor_unresolved for a placeholder', () => {
     const f = finding({});
     f.found = { label: null, sentence: 'Sponsored by [CM sponsor needed].', names: [], placeholder: true };
