@@ -185,10 +185,14 @@ function readForms(lines: string[], found: DocumentSponsorSentence[], ignored: I
 
     let sentence = lines[namesAt];
     let rest = NAMES_LINE.exec(sentence)![1].trim();
-    const next = lines[namesAt + 1];
-    if (DANGLING.test(rest) && next && isNameOnly(next)) {
+    // A list that stops on "and", "&", a comma or a bare title went on: join the next non-blank line when it is only
+    // a name. A list still dangling after that is incomplete, and an incomplete list is never read (as agendaLines).
+    if (DANGLING.test(rest)) {
+      const next = lines[near(lines, namesAt, 1, 1)[0] ?? -1];
+      if (!next || !isNameOnly(next)) return;
       rest = `${rest} ${next}`;
       sentence = `${sentence} ${next}`;
+      if (DANGLING.test(rest)) return;
     }
     if (!COUNCIL_TITLE.test(`${rest} `)) {
       ignored.push({ reason: 'no_title', line: sentence });
@@ -256,6 +260,8 @@ function readTables(raw: string[], lines: string[], found: DocumentSponsorSenten
       const pieces = [cellAt(raw[r], col), ...block.slice(1).map((l) => cellAt(l, col)).filter(Boolean)];
       if (pieces.slice(1).some((p) => /^[a-z]/.test(p))) return;
       const cell = collapse(pieces.join(' '));
+      // A sponsor cell that ends on "and", "&", a comma or a bare title lost its last name: not read.
+      if (DANGLING.test(cell)) return;
       const read = readNames(cell, { commaList: true });
       if (!read.names.length) return;
       const n = Number(m[2]);
@@ -372,6 +378,7 @@ function agendaLines(source: string[], found: DocumentSponsorSentence[]): void {
       if (!next || !isNameOnly(next)) return;
       rest = `${rest} ${next}`;
       sentence = `${sentence} ${next}`;
+      if (DANGLING.test(rest)) return;
     }
     const read = readNames(rest, { commaList: true });
     if (!read.names.length) return;

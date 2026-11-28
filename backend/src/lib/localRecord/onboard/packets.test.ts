@@ -405,3 +405,35 @@ describe('packetSponsorSentences: inline cases', () => {
     expect(found.map(printed)).toEqual([['Flaherty']]);
   });
 });
+
+describe('packetSponsorSentences: dangling sponsor lists (F1)', () => {
+  it('a name list that wraps past a blank line is joined: "Cms. Ruff &" / "" / "Rollo"', () => {
+    const { found } = packetSponsorSentences('Ordinance #: 2026-30\nAmendment #: 03\nSubmitted by: Cms. Ruff &\n\nRollo\n');
+    expect(found.map(printed)).toEqual([['Ruff', 'Rollo']]);
+    expect(found[0].sentence).toBe('Submitted by: Cms. Ruff & Rollo');
+  });
+
+  it('a list that ends on a comma, followed by a non-name line, gives no row', () => {
+    const { found } = packetSponsorSentences(
+      'Ordinance #: 2026-30\nAmendment #: 03\nSubmitted by: Cms. Stosberg, Piedmont-Smith,\nDate: October 12, 2022\n',
+    );
+    expect(found).toEqual([]);
+  });
+
+  it('a list that ends on a bare title gives no row: "Cm. Asare and CM"', () => {
+    const { found } = packetSponsorSentences('Ordinance #: 2026-30\nAmendment #: 03\nSubmitted by: Cm. Asare and CM\n');
+    expect(found).toEqual([]);
+  });
+
+  it('a condition-table sponsor cell that still ends dangling gives no row', () => {
+    const { found } = packetSponsorSentences(
+      [
+        'Reasonable Conditions Ordinance 2026-06:',
+        'RC #   Council Sponsor   Topic',
+        '3      CM Ruff &         ADUs',
+        '4      CM Zulich         Housing',
+      ].join('\n'),
+    );
+    expect(found.map((s) => [s.label, printed(s).join('+')])).toEqual([['Reasonable Condition 4', 'Zulich']]);
+  });
+});
