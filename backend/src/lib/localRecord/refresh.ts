@@ -418,7 +418,7 @@ export function packetSponsorFindings(
     if (!s.itemNumber) {
       const subject = `${date} packet ${doc.fileId} / ${s.label ?? 'Council Sponsor'} ${sha256Hex(new TextEncoder().encode(s.sentence)).slice(0, 8)}`;
       if (!problems.has(subject)) {
-        problems.set(subject, { cause: 'sponsor_unresolved', subject, detail: { reason: 'no_item', sentence: s.sentence, url: doc.url } });
+        problems.set(subject, { cause: 'sponsor_unresolved', subject, detail: { reason: 'no_item', sentence: s.sentence, url: doc.url, ...(s.held ? { held: s.held } : {}) } });
       }
       continue;
     }

@@ -294,7 +294,7 @@ describe('packetSponsorSentences: bounded item ties', () => {
     expect(found.map((s) => s.itemNumber)).toEqual(['Ord 2026-06']);
   });
 
-  it('one label and names tied to two different items in one file: neither is tied', () => {
+  it('one label and names tied to two different items in one file: only the entry proven by its own line is tied', () => {
     const { found } = packetSponsorSentences(
       [
         'Ordinance #: 2026-22',
@@ -307,7 +307,7 @@ describe('packetSponsorSentences: bounded item ties', () => {
       ].join('\n'),
     );
     expect(found.map((s) => [s.itemNumber, s.label, printed(s).join('+')])).toEqual([
-      [null, 'Amendment 01', 'Rollo'],
+      ['Ord 2026-22', 'Amendment 01', 'Rollo'],
       [null, 'Amendment 01', 'Rollo'],
     ]);
   });
@@ -452,5 +452,57 @@ describe('packetSponsorSentences: item lines that do not name one bill (F5, F6)'
   it('a single number followed by its title still ties ("Ordinance #: 2026-22 To Amend Title 20")', () => {
     const { found } = packetSponsorSentences('Ordinance #: 2026-22 To Amend Title 20\nAmendment #: 01\nSubmitted by: Cm. Rollo\n');
     expect(found).toEqual([expect.objectContaining({ itemNumber: 'Ord 2026-22', label: 'Amendment 01' })]);
+  });
+});
+
+describe('packetSponsorSentences: same-label ties proven by the entry\'s own line (F4)', () => {
+  it('13311: three Amendment 01 forms by one member, each with its own Ordinance # line, keep their bills', () => {
+    const { found } = packetSponsorSentences(packet('13311'));
+    expect(found.filter((s) => s.label === 'Amendment 01').map((s) => [s.itemNumber, printed(s).join('+'), s.proof])).toEqual([
+      ['Ord 2024-04', 'Piedmont-Smith', 'own'],
+      ['Ord 2024-05', 'Piedmont-Smith', 'own'],
+      ['Ord 2024-06', 'Piedmont-Smith', 'own'],
+    ]);
+  });
+
+  it('a form proven by its own line keeps its bill; the heading-tied entry with the same label and names is held', () => {
+    const { found } = packetSponsorSentences(
+      [
+        'Ordinance #: 2026-22',
+        'Amendment #: 01',
+        'Submitted by: Cm. Rollo',
+        '',
+        '   B. Ordinance 2026-21 - Title',
+        '      i. Proposed Amendment 01 to Ordinance 2026-21',
+        '         Council Sponsor: CM Rollo',
+        '',
+        'Ordinance 2026-25',
+        '',
+        'Amendment #: 01',
+        'Submitted by: Cm. Rollo',
+      ].join('\n'),
+    );
+    expect(found.map((s) => [s.itemNumber, s.label, s.proof, s.held ?? null])).toEqual([
+      ['Ord 2026-22', 'Amendment 01', 'own', null],
+      [null, 'Amendment 01', null, 'same_label'],
+      [null, 'Amendment 01', null, 'same_label'],
+    ]);
+  });
+
+  it('two forms proven by their own lines for one bill and label with different names both keep it (the resolver holds them)', () => {
+    const { found } = packetSponsorSentences(
+      'Ordinance #: 2026-22\nAmendment #: 01\nSubmitted by: Cm. Rollo\n\nOrdinance #: 2026-22\nAmendment #: 01\nSubmitted by: Cm. Daily\n',
+    );
+    expect(found.map((s) => [s.itemNumber, printed(s).join('+'), s.held ?? null])).toEqual([
+      ['Ord 2026-22', 'Rollo', null],
+      ['Ord 2026-22', 'Daily', null],
+    ]);
+  });
+
+  it('a condition table with its own title is proven by it; one without takes the heading as a fallback', () => {
+    const titled = packetSponsorSentences(['Reasonable Conditions Ordinance 2026-06:', 'RC #   Council Sponsor   Topic', '1      CM Stosberg       Use'].join('\n'));
+    expect(titled.found.map((s) => s.proof)).toEqual(['own']);
+    const untitled = packetSponsorSentences(['Ordinance 2026-06', '', 'RC #   Council Sponsor   Topic', '1      CM Stosberg       Use'].join('\n'));
+    expect(untitled.found.map((s) => s.proof)).toEqual(['fallback']);
   });
 });

@@ -23,8 +23,24 @@ export interface IgnoredSponsorLine {
   line: string;
 }
 
+/** One sponsor entry of a packet, with where it was read and how its bill was proven. */
+export interface PacketSponsorSentence extends DocumentSponsorSentence {
+  /**
+   * form: an amendment form's names line; table: a condition-table row; agenda: a "Council Sponsor:" line; sentence: a
+   * sponsor sentence (a synopsis, "This Amendment 01 is sponsored by ...": text a packet reprints from minutes).
+   */
+  origin: 'form' | 'table' | 'agenda' | 'sentence';
+  /**
+   * own: the bill is the form's own "Ordinance #:" / "Resolution #:" line or the condition table's own title;
+   * fallback: anything else (the nearest heading, the agenda block, a sentence's form). null when there is no bill.
+   */
+  proof: 'own' | 'fallback' | null;
+  /** same_label: the file ties this label and these names to two bills, and this entry's bill is not its own line. */
+  held?: 'same_label';
+}
+
 export interface PacketSponsors {
-  found: DocumentSponsorSentence[];
+  found: PacketSponsorSentence[];
   ignored: IgnoredSponsorLine[];
 }
 
@@ -148,7 +164,7 @@ const sponsors = (names: string[]) => names.map((printed) => ({ printed, role: '
 
 // ---- 1. amendment forms ------------------------------------------------------------------------------------------
 
-function readForms(lines: string[], found: DocumentSponsorSentence[], ignored: IgnoredSponsorLine[]): void {
+function readForms(lines: string[], found: PacketSponsorSentence[], ignored: IgnoredSponsorLine[]): void {
   lines.forEach((line, i) => {
     const header = FORM_HEADER.exec(line);
     if (!header) return;
@@ -185,6 +201,7 @@ function readForms(lines: string[], found: DocumentSponsorSentence[], ignored: I
     // The form's own text must not name the same number as another kind of item: "Ordinance #: 22-01" over
     // "1. App Ord 22-01 shall be amended" does not prove which bill it is (Ord 22-01 is another bill).
     const itemNumber = found1 !== null && bodyNamesOtherType(lines, namesAt, found1) ? null : found1;
+    const proof = itemNumber === null ? null : own !== undefined ? ('own' as const) : ('fallback' as const);
 
     let sentence = lines[namesAt];
     let rest = NAMES_LINE.exec(sentence)![1].trim();
@@ -203,7 +220,7 @@ function readForms(lines: string[], found: DocumentSponsorSentence[], ignored: I
     }
     const read = readNames(rest, { commaList: true });
     if (!read.names.length) return;
-    found.push({ label, sentence, names: sponsors(read.names), placeholder: false, itemNumber });
+    found.push({ label, sentence, names: sponsors(read.names), placeholder: false, itemNumber, origin: 'form', proof });
   });
 }
 
@@ -232,7 +249,7 @@ function cellAt(raw: string, col: number): string {
   return '';
 }
 
-function readTables(raw: string[], lines: string[], found: DocumentSponsorSentence[], ignored: IgnoredSponsorLine[]): void {
+function readTables(raw: string[], lines: string[], found: PacketSponsorSentence[], ignored: IgnoredSponsorLine[]): void {
   for (let h = 0; h < lines.length; h++) {
     if (!lines[h] || !isTableHeader(lines, h)) continue;
     // The table's item: its own title just above the header ("Reasonable Conditions Ordinance 2026-06:"); else the
@@ -240,6 +257,7 @@ function readTables(raw: string[], lines: string[], found: DocumentSponsorSenten
     const titleAt = near(lines, h, -1, FORM_REACH_BEFORE).find((j) => TABLE_TITLE.test(lines[j]));
     const title = titleAt !== undefined ? TABLE_TITLE.exec(lines[titleAt]) : null;
     const itemNumber = title ? itemNumberFor(title[1], title[2]) : boundedHeadingAbove(lines, h);
+    const proof = itemNumber === null ? null : title ? ('own' as const) : ('fallback' as const);
 
     // Rows run from the first row to the first later line that starts at the left edge and is not a row.
     const firstRow = near(lines, h, 1, FIRST_ROW_REACH).find((j) => ROW.test(raw[j]));
@@ -268,7 +286,10 @@ function readTables(raw: string[], lines: string[], found: DocumentSponsorSenten
       const read = readNames(cell, { commaList: true });
       if (!read.names.length) return;
       const n = Number(m[2]);
-      found.push({ label: `Reasonable Condition ${n}`, sentence: `${n} ${cell}`, names: sponsors(read.names), placeholder: false, itemNumber });
+      found.push({
+        label: `Reasonable Condition ${n}`, sentence: `${n} ${cell}`, names: sponsors(read.names), placeholder: false, itemNumber,
+        origin: 'table', proof,
+      });
     });
     h = end - 1;
   }
@@ -285,7 +306,7 @@ const SENTENCE_END = /(?<!(?:^|\s)(?:Cms?|CMs?|Mr|Ms|Mrs|Dr|St|[A-Z]))\.(?=\s|$)
 /** How far above a sentence (non-blank lines) its form's item line may be. */
 const SENTENCE_REACH = 25;
 
-function selfLabelledSentences(lines: string[], found: DocumentSponsorSentence[]): void {
+function selfLabelledSentences(lines: string[], found: PacketSponsorSentence[]): void {
   lines.forEach((line, i) => {
     const m = SELF.exec(line);
     if (!m) return;
@@ -319,7 +340,10 @@ function selfLabelledSentences(lines: string[], found: DocumentSponsorSentence[]
     // and the nearest stand-alone heading above was another item in meeting files 16568 (App Ord 2025-11) and 16726
     // (Res 2026-07). With no item line of its own, the sentence's item is not proved.
     const role = m[3] ? ('cosponsor' as const) : ('sponsor' as const);
-    found.push({ label, sentence, names: read.names.map((printed) => ({ printed, role })), placeholder: false, itemNumber });
+    found.push({
+      label, sentence, names: read.names.map((printed) => ({ printed, role })), placeholder: false, itemNumber,
+      origin: 'sentence', proof: itemNumber === null ? null : 'fallback',
+    });
   });
 }
 
@@ -340,7 +364,7 @@ const AGENDA_AMENDMENT =
   /^\s*[ivx]+\.\s+Proposed Amendment\s+#?(\d+)\s+to\s+(Appropriation Ordinance|Ordinance|Resolution)\s+(\d{4}-\d{1,3})/;
 
 /** Sponsor lines of a packet agenda: tied to the nearest block start above, with no other sponsor line between. */
-function agendaLines(source: string[], found: DocumentSponsorSentence[]): void {
+function agendaLines(source: string[], found: PacketSponsorSentence[]): void {
   const lines: string[] = [];
   for (const l of source.filter(Boolean)) {
     // The marker itself can wrap: "... Council" / "Sponsor: CM Stosberg".
@@ -386,7 +410,10 @@ function agendaLines(source: string[], found: DocumentSponsorSentence[]): void {
     const read = readNames(rest, { commaList: true });
     if (!read.names.length) return;
     const role = m[1] ? ('cosponsor' as const) : ('sponsor' as const);
-    found.push({ label, sentence, names: read.names.map((printed) => ({ printed, role })), placeholder: false, itemNumber });
+    found.push({
+      label, sentence, names: read.names.map((printed) => ({ printed, role })), placeholder: false, itemNumber,
+      origin: 'agenda', proof: 'fallback',
+    });
   });
 }
 
@@ -408,7 +435,7 @@ function notApplicable(lines: string[], ignored: IgnoredSponsorLine[]): void {
  * Two entries are one when they name the same proved item, label and names. Item-less entries are never merged:
  * nothing proves they are the same subject (one agenda prints "Council Sponsor: CM Stosberg" for three subjects).
  */
-const dedupeKey = (s: DocumentSponsorSentence): string | null =>
+const dedupeKey = (s: PacketSponsorSentence): string | null =>
   s.itemNumber === null
     ? null
     : [s.itemNumber, s.label ?? '', s.names.map((n) => `${n.printed}/${n.role}`).sort().join('+')].join('|');
@@ -417,7 +444,7 @@ const dedupeKey = (s: DocumentSponsorSentence): string | null =>
 export function packetSponsorSentences(text: string): PacketSponsors {
   const raw = text.replace(/[\u200b\u00ad]/g, '').split('\n');
   const lines = raw.map(collapse);
-  const found: DocumentSponsorSentence[] = [];
+  const found: PacketSponsorSentence[] = [];
   const ignored: IgnoredSponsorLine[] = [];
   readForms(lines, found, ignored);
   readTables(raw, lines, found, ignored);
@@ -425,29 +452,40 @@ export function packetSponsorSentences(text: string): PacketSponsors {
   agendaLines(lines, found);
   // "<Label> Synopsis:" sentences. `sponsorSentencesWithItems` also returns the memo reader's Council Sponsor lines;
   // those are the only entries it gives with no label, and the packet agenda reader above replaces them.
-  found.push(...sponsorSentencesWithItems(text).filter((s) => s.label !== null && !s.placeholder && s.names.length > 0));
+  found.push(
+    ...sponsorSentencesWithItems(text)
+      .filter((s) => s.label !== null && !s.placeholder && s.names.length > 0)
+      .map((s) => ({ ...s, origin: 'sentence' as const, proof: s.itemNumber === null ? null : ('fallback' as const) })),
+  );
   notApplicable(lines, ignored);
 
-  const seen = new Set<string>();
-  const unique = found.filter((s) => {
+  // One entry per item, label and names; it is proven by its own line when any copy is.
+  const seen = new Map<string, PacketSponsorSentence>();
+  const unique: PacketSponsorSentence[] = [];
+  for (const s of found) {
     const key = dedupeKey(s);
-    if (key === null) return true;
-    if (seen.has(key)) return false;
-    seen.add(key);
-    return true;
-  });
-  // One label with the same names tied to two different items in one file: the file does not say which is right, so
-  // none is tied (each becomes a no_item exception rather than a row on the wrong bill).
-  const items = new Map<string, Set<string>>();
-  const groupKey = (s: DocumentSponsorSentence) => `${s.label}|${s.names.map((n) => `${n.printed}/${n.role}`).sort().join('+')}`;
-  for (const s of unique) {
-    if (s.label === null || s.itemNumber === null) continue;
-    const set = items.get(groupKey(s)) ?? new Set<string>();
-    set.add(s.itemNumber);
-    items.set(groupKey(s), set);
+    const first = key === null ? undefined : seen.get(key);
+    if (first) {
+      if (s.proof === 'own') first.proof = 'own';
+      continue;
+    }
+    const copy = { ...s };
+    if (key !== null) seen.set(key, copy);
+    unique.push(copy);
   }
-  const resolved = unique.map((s) =>
-    s.label !== null && (items.get(groupKey(s))?.size ?? 0) > 1 ? { ...s, itemNumber: null } : s,
-  );
+  const names = (s: PacketSponsorSentence) => s.names.map((n) => `${n.printed}/${n.role}`).sort().join('+');
+  const tied = (s: PacketSponsorSentence) => s.label !== null && s.itemNumber !== null;
+  const hold = new Set<PacketSponsorSentence>();
+  // One label with the same names tied to two different items in one file. An entry whose bill is its own line (a
+  // form's "Ordinance #:", a table's title) keeps it: three "Amendment 01" forms by one member on three bills are
+  // three amendments. Any other entry in the group does not say which bill is right, so it is not tied.
+  const items = new Map<string, Set<string>>();
+  const groupKey = (s: PacketSponsorSentence) => `${s.label}|${names(s)}`;
+  for (const s of unique.filter(tied)) items.set(groupKey(s), (items.get(groupKey(s)) ?? new Set<string>()).add(s.itemNumber as string));
+  for (const s of unique.filter(tied)) if ((items.get(groupKey(s))?.size ?? 0) > 1 && s.proof !== 'own') hold.add(s);
+  // Two own-line entries for one bill and label that name different members both keep their bill: they reach
+  // resolveSponsorships as one subject, which holds it as sponsor_disagrees.
+  // A held entry becomes a no_item exception rather than a row on the wrong bill.
+  const resolved = unique.map((s) => (hold.has(s) ? { ...s, itemNumber: null, proof: null, held: 'same_label' as const } : s));
   return { found: resolved, ignored };
 }

@@ -47,3 +47,5 @@ Fetched 2026-11-26.
     "Ordinance #: 22-01" ("Submitted By: Cm. Sgambelluri").
   - `15924.txt`: 2025-12-03 Packet, page 31: Ord 2025-44 Amendment 01 form whose lines start with the Symbol-font
     bullet U+F0B7 ("Submitted by: Councilmember Asare").
+  - `13311.txt`: 2024-04-10 packet addendum (whole file): three Amendment 01 forms by Cm. Piedmont-Smith, each with
+    its own "Ordinance #:" line (2024-04, 2024-05, 2024-06), plus Ord 2024-04 Amendments 02 and 03.

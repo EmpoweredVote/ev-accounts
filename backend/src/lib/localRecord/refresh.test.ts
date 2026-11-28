@@ -913,14 +913,15 @@ describe('packetSponsorFindings', () => {
     expect(r.problems[0].subject).toMatch(/^2026-11-18 packet 17788 \/ Amendment 01 [0-9a-f]{8}$/);
     expect(r.problems[0].detail).toEqual({ reason: 'no_item', sentence: 'Submitted by: Cm. Piedmont-Smith', url: 'https://x/17788' });
   });
-  it('one label and name tied to two items gives one exception, not two', () => {
+  it('one label and name tied by headings to two items gives one exception, not two', () => {
     const text = [
-      'Ordinance #: 2026-28', 'Amendment #: 01', 'Submitted by: Cm. Piedmont-Smith', '', '', '', '', '', '', '', '',
-      'Ordinance #: 2026-29', 'Amendment #: 01', 'Submitted by: Cm. Piedmont-Smith',
+      'Ordinance 2026-28', '', 'Amendment #: 01', 'Submitted by: Cm. Piedmont-Smith', '', '', '', '', '', '', '', '',
+      'Ordinance 2026-29', '', 'Amendment #: 01', 'Submitted by: Cm. Piedmont-Smith',
     ].join('\n');
     const r = packetSponsorFindings(text, doc, '2026-11-18', null);
     expect(r.findings).toEqual([]);
     expect(r.problems).toHaveLength(1);
+    expect(r.problems[0].detail).toMatchObject({ reason: 'no_item', held: 'same_label' });
   });
 });
 
