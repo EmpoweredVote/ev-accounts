@@ -15,7 +15,7 @@ import path from 'node:path';
 import type { NameFile } from '../../src/lib/localRecord/names.js';
 import type { PacketDocument } from '../../src/lib/localRecord/onboard/feed.js';
 import type { IgnoredSponsorLine } from '../../src/lib/localRecord/onboard/packets.js';
-import { packetSponsorFindings, type CityConfig, type PacketSkip } from '../../src/lib/localRecord/refresh.js';
+import { itemDatesFrom, packetSponsorFindings, type CityConfig, type PacketSkip } from '../../src/lib/localRecord/refresh.js';
 import { resolveSponsorships, sponsorSubject, type SponsorFinding, type Sponsorship } from '../../src/lib/localRecord/sponsorships.js';
 import { saveDocument, sha256Hex } from '../../src/lib/localRecord/store.js';
 import { recordException, writeSponsorships } from '../../src/lib/localRecord/write.js';
@@ -205,6 +205,8 @@ export async function runPackets(ctx: PacketRunContext, deps: FirstLoadDeps): Pr
   const ignored: Record<IgnoredSponsorLine['reason'], number> = { nested: 0, no_title: 0, withdrawn: 0, not_applicable: 0 };
   const packetFindings: SponsorFinding[] = [];
   const packetProblems: FoundException[] = [];
+  // A packet sentence (reprinted minutes) is seated on its item's own date: a roll call of the record, else the feed.
+  const itemDates = itemDatesFrom(read.reader, read.items);
   /** The text of every packet read, kept for --apply (saved as text, never as PDF bytes). */
   const texts = new Map<string, { doc: PacketDocument; text: string }>();
   for (const p of inWindow) {
@@ -231,7 +233,7 @@ export async function runPackets(ctx: PacketRunContext, deps: FirstLoadDeps): Pr
     if (!text.trim()) { skip('no_text', 'the packet has no text (a scanned image)'); continue; }
     ys.read++;
     texts.set(p.url, { doc: p, text });
-    const got2 = packetSponsorFindings(text, p, p.meetingDate, null);
+    const got2 = packetSponsorFindings(text, p, p.meetingDate, null, itemDates);
     for (const x of got2.ignored) ignored[x.reason]++;
     ys.lines += got2.findings.length;
     ys.exceptions += got2.problems.length;
@@ -251,7 +253,7 @@ export async function runPackets(ctx: PacketRunContext, deps: FirstLoadDeps): Pr
   // may print "Ord 2021-06".
   const packetSubjects = new Set(packetFindings.map((f) => subjectKey(sponsorSubject(f.itemNumber, f.label))));
   // Exceptions on subjects a packet names, counted in the packet's meeting year.
-  const packetDate = new Map(packetFindings.map((f) => [subjectKey(sponsorSubject(f.itemNumber, f.label)), f.date]));
+  const packetDate = new Map(packetFindings.map((f) => [subjectKey(sponsorSubject(f.itemNumber, f.label)), f.documentDate ?? f.date]));
   const resolveExceptions = after.problems.filter((p) => packetSubjects.has(subjectKey(p.subject)));
   /** The packet run's exceptions: the report lists them, and --apply records them as the weekly job does. */
   const runExceptions: FoundException[] = [

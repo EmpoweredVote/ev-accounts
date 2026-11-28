@@ -232,3 +232,28 @@ describe('resolveSponsorships: two-digit and four-digit item numbers are one bil
     expect(normaliseItemNumber('Res 2024-04')).toBe('Res 2024-04');
   });
 });
+
+describe('resolveSponsorships: a finding seated on more than one date (F3)', () => {
+  it('accepts a name only when every date gives the same member', () => {
+    const { sponsorships, problems } = resolveSponsorships(
+      [finding({ label: 'Amendment 01', date: '2024-03-06', alsoSeatedOn: ['2024-04-10'], names: [['Nti Asare', 'sponsor']] })],
+      names,
+      terms,
+    );
+    expect(problems).toEqual([]);
+    expect(sponsorships).toEqual([expect.objectContaining({ politicianId: 'p-new' })]);
+  });
+
+  it('a member not seated on one of the dates is sponsor_unresolved, and the reason names the dates', () => {
+    const { sponsorships, problems } = resolveSponsorships(
+      [finding({ label: 'Amendment 01', date: '2023-11-01', alsoSeatedOn: ['2024-04-10'], names: [['Nti Asare', 'sponsor']] })],
+      names,
+      terms,
+    );
+    expect(sponsorships).toEqual([]);
+    expect(problems).toEqual([expect.objectContaining({
+      cause: 'sponsor_unresolved',
+      detail: expect.objectContaining({ reason: 'seating_dates', dates: ['2023-11-01', '2024-04-10'] }),
+    })]);
+  });
+});

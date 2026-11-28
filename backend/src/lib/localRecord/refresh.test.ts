@@ -4,7 +4,7 @@ import { checkRollCall } from './checks.js';
 import type { NameFile, TermSpan } from './names.js';
 import { parseLegislationFeed } from './onboard/feed.js';
 import { parseMinutes } from './onboard/minutes.js';
-import { documentSponsorFindings, fallbackDocument, fetchPacketBytes, governingDocuments, meetingsWantingPackets, packetSponsorFindings, parseCityConfigs, loadCouncilTerms, makeStorage, readFeeds, runLocalRecordJob, runLocalRecordRefresh, type CityConfig, type Connection, type RefreshDeps } from './refresh.js';
+import { documentSponsorFindings, fallbackDocument, itemDatesFrom, fetchPacketBytes, governingDocuments, meetingsWantingPackets, packetSponsorFindings, parseCityConfigs, loadCouncilTerms, makeStorage, readFeeds, runLocalRecordJob, runLocalRecordRefresh, type CityConfig, type Connection, type RefreshDeps } from './refresh.js';
 import { externalVoteId, sha256Hex } from './store.js';
 
 const fx = (f: string) => new URL(`./onboard/__fixtures__/${f}`, import.meta.url);
@@ -961,5 +961,59 @@ describe('fetchPacketBytes', () => {
     expect(await fetchPacketBytes('https://x/1')).toMatchObject({ skipped: 'http', detail: expect.stringContaining('404') });
     vi.stubGlobal('fetch', async () => { throw new TypeError('fetch failed'); });
     expect(await fetchPacketBytes('https://x/1')).toMatchObject({ skipped: 'http', detail: expect.stringContaining('fetch failed') });
+  });
+});
+
+describe('packet sentences are seated on the item\'s own date (F3)', () => {
+  const doc = { url: 'https://x/16568', fileId: 16568 };
+  const RC05 = readFileSync(new URL('./onboard/__fixtures__/packets/16568-rc05.txt', import.meta.url), 'utf8');
+
+  it('a sponsor sentence resolves on the item date, checked against the packet date', () => {
+    const r = packetSponsorFindings(RC05, doc, '2026-04-22', null, () => ['2026-03-25']);
+    expect(r.problems).toEqual([]);
+    expect(r.findings).toEqual([expect.objectContaining({
+      itemNumber: 'Ord 2026-06', label: 'Reasonable Condition 5', date: '2026-03-25', alsoSeatedOn: ['2026-04-22'], documentDate: '2026-04-22',
+    })]);
+  });
+
+  it('a sponsor sentence whose item date is unknown is sponsor_unresolved, not a row', () => {
+    const r = packetSponsorFindings(RC05, doc, '2026-04-22', null, () => []);
+    expect(r.findings).toEqual([]);
+    expect(r.problems).toEqual([{
+      cause: 'sponsor_unresolved', subject: 'Ord 2026-06 / Reasonable Condition 5',
+      detail: expect.objectContaining({ reason: 'seating_date_unknown', packetDate: '2026-04-22', url: 'https://x/16568' }),
+    }]);
+  });
+
+  it('a form keeps the packet date', () => {
+    const r = packetSponsorFindings('Ordinance #: 2026-28\nAmendment #: 01\nSubmitted by: Cm. Piedmont-Smith\n', doc, '2026-11-18', null, () => ['2020-01-01']);
+    expect(r.findings[0]).toMatchObject({ date: '2026-11-18', documentDate: '2026-11-18' });
+    expect(r.findings[0].alsoSeatedOn).toBeUndefined();
+  });
+
+  it('itemDatesFrom: roll-call dates of the item and label (labels without padding); else the feed\'s first action date', () => {
+    const dates = itemDatesFrom(
+      [
+        { itemNumber: 'Ord 2026-06', question: 'Reasonable Condition 05', date: '2026-03-25' },
+        { itemNumber: 'Ord 2026-06', question: 'Reasonable Condition 5', date: '2026-04-22' },
+        { itemNumber: 'Ord 21-06', question: 'Amendment 01', date: '2021-03-03' },
+        { itemNumber: 'Ord 2026-06', question: 'Final passage', date: '2026-05-06' },
+      ],
+      [{ itemNumber: 'Ord 2026-07', firstActionDate: '2026-02-04' }],
+    );
+    expect(dates('Ord 2026-06', 'Reasonable Condition 5')).toEqual(['2026-03-25', '2026-04-22']);
+    expect(dates('Ord 2021-06', 'Amendment 01')).toEqual(['2021-03-03']);
+    expect(dates('Ord 2026-06', null)).toEqual(['2026-05-06']);
+    expect(dates('Ord 2026-07', 'Amendment 01')).toEqual(['2026-02-04']);
+    expect(dates('Ord 2026-08', 'Amendment 01')).toEqual([]);
+  });
+});
+
+describe('a names file in which one variant names two members (F3a)', () => {
+  it('the weekly run refuses the city before any write', async () => {
+    const db = stubDb();
+    const shared: NameFile = { ...namesFor(), members: [...namesFor().members, { politicianId: 'p-other', onboardId: null, variants: ['Rollo'] }] };
+    await expect(runLocalRecordRefresh({ dryRun: false, now: NOW }, deps(db, { loadNames: () => shared }))).rejects.toThrow(/"rollo".*two members|names two members/i);
+    expect(db.calls.filter((c) => /INSERT|UPDATE|DELETE/i.test(c.text))).toEqual([]);
   });
 });

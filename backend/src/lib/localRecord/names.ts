@@ -29,6 +29,29 @@ export function normaliseName(s: string): string {
     .trim();
 }
 
+/**
+ * Normalised variants that name more than one member (a member is its politicianId, else its place in the file).
+ * Such a file cannot seat a name by date alone, so the runs refuse it.
+ */
+export function sharedVariants(names: NameFile): { variant: string; members: string[] }[] {
+  const by = new Map<string, Set<string>>();
+  names.members.forEach((m, i) => {
+    for (const v of m.variants) {
+      const key = normaliseName(v);
+      if (key) by.set(key, (by.get(key) ?? new Set<string>()).add(m.politicianId ?? `#${i}`));
+    }
+  });
+  return [...by].filter(([, ids]) => ids.size > 1).map(([variant, ids]) => ({ variant, members: [...ids] }));
+}
+
+/** The refusal for a names file with a shared variant, or null. */
+export function sharedVariantsError(names: NameFile): string | null {
+  const shared = sharedVariants(names);
+  return shared.length
+    ? `names.json lists a variant that names two members: ${shared.map((s) => `"${s.variant}" (${s.members.join(', ')})`).join('; ')}. Give each variant to one member first.`
+    : null;
+}
+
 export function resolveName(
   printed: string,
   date: string,

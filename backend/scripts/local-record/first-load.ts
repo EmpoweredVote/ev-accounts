@@ -17,7 +17,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseArgs } from 'node:util';
 import { checkRollCall } from '../../src/lib/localRecord/checks.js';
-import { normaliseName, type NameFile, type TermSpan } from '../../src/lib/localRecord/names.js';
+import { normaliseName, sharedVariantsError, type NameFile, type TermSpan } from '../../src/lib/localRecord/names.js';
 import { parseMinutes, minutesTextFromPdf, twoDigits } from '../../src/lib/localRecord/onboard/minutes.js';
 import { fetchJson, type PacketDocument, type VoteDocument } from '../../src/lib/localRecord/onboard/feed.js';
 import {
@@ -1041,6 +1041,9 @@ export async function runFirstLoad(opts: FirstLoadOptions, deps: FirstLoadDeps):
   const city = deps.loadCities().find((c) => c.scope === opts.city);
   if (!city) throw new Error(`City ${opts.city} is not in cities.json`);
   const names = deps.loadNames(city);
+  // A variant naming two members cannot be seated by date: refuse before anything is read or written.
+  const sharedNames = sharedVariantsError(names);
+  if (sharedNames) return { refused: [sharedNames] };
   if (opts.apply) {
     const nulls = names.members.filter((m) => m.politicianId === null).length;
     if (nulls) return { refused: [`names.json still has ${nulls} member(s) with a null politicianId: apply the migrations and fill the ids first.`] };

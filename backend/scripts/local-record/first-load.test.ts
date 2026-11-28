@@ -242,6 +242,18 @@ const base = (s: { inventory: string; out: string }, extra: object = {}) =>
   ({ city: SCOPE, inventory: s.inventory, out: s.out, apply: false, now: NOW, ...extra });
 
 describe('runFirstLoad: dry run', () => {
+  it('refuses, before reading or writing anything, when a names variant names two members (F3a)', async () => {
+    const s = setup({ inventory: invFull });
+    const nf = names();
+    const shared: NameFile = { ...nf, members: [...nf.members, { politicianId: 'p-twin', onboardId: null, variants: [nf.members[0].variants[0]] }] };
+    let fetched = 0;
+    const d = deps({ fetchJson: async () => { fetched++; return []; }, connect: async () => { throw new Error('db touched'); } }, shared);
+    const r = await runFirstLoad(base(s, { seed: 7 }), d);
+    expect(r.refused).toEqual([expect.stringMatching(/names two members/)]);
+    expect(fetched).toBe(0);
+    expect(existsSync(path.join(s.out, 'summary.md'))).toBe(false);
+  });
+
   it('writes the four files and makes no database or storage call', async () => {
     const s = setup({ inventory: invFull });
     const d = deps({

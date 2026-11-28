@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { normaliseName, resolveName, type NameFile, type TermSpan } from './names.js';
+import { normaliseName, resolveName, sharedVariants, type NameFile, type TermSpan } from './names.js';
 
 // Fixture ids stand in for politician ids. Names and term dates come from the
 // Bloomington council roster.
@@ -76,5 +76,17 @@ describe('resolveName', () => {
   it('treats term end as inclusive', () => {
     expect(resolveName('Ron Smith', '2023-12-31', names, terms)).toEqual({ politicianId: 'p-1' });
     expect(resolveName('Ron Smith', '2024-01-01', names, terms)).toMatchObject({ error: 'not_seated' });
+  });
+});
+
+describe('sharedVariants (F3a)', () => {
+  it('lists a normalised variant that two members share', () => {
+    expect(sharedVariants(names)).toEqual([{ variant: 'smith', members: ['p-1', 'p-2'] }]);
+  });
+  it('is empty when every variant names one member', () => {
+    expect(sharedVariants({ ...names, members: names.members.slice(0, 1).concat(names.members.slice(2)) })).toEqual([]);
+  });
+  it('one member listing a variant twice is not shared', () => {
+    expect(sharedVariants({ city: 'place:1', members: [{ politicianId: 'p-1', onboardId: null, variants: ['Rollo', 'Councilmember Rollo'] }] })).toEqual([]);
   });
 });

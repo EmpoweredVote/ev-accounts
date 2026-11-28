@@ -2,12 +2,12 @@
 // and log what does not. One database transaction per city; a dry run rolls it back.
 import { readFileSync } from 'node:fs';
 import { checkRollCall, type CheckContext } from './checks.js';
-import type { NameFile, TermSpan } from './names.js';
+import { sharedVariantsError, type NameFile, type TermSpan } from './names.js';
 import { fetchJson, fetchJsonWithBytes, listPacketDocuments, listVoteDocuments, parseLegislationFeed, type PacketDocument, type VoteDocument } from './onboard/feed.js';
 import { minutesTextFromPdf, parseMinutes, printedMeetingDate, stripMargin } from './onboard/minutes.js';
 import { packetSponsorSentences, type IgnoredSponsorLine } from './onboard/packets.js';
 import { itemSponsorSentencesFromSynopsis, sponsorSentencesWithItems } from './onboard/sponsors.js';
-import { resolveSponsorships, sponsorSubject, type SponsorFinding } from './sponsorships.js';
+import { normaliseItemNumber, resolveSponsorships, sponsorSubject, type SponsorFinding } from './sponsorships.js';
 import { externalVoteId, saveDocument, sha256Hex, type Queryable, type StorageLike } from './store.js';
 import { recordException, writeConfirmed, writeFeed, writeSponsorships } from './write.js';
 import { EXCEPTION_CAUSES } from './types.js';
@@ -408,13 +408,59 @@ export function documentSponsorFindings(
  * entries with the same subject (one label and name the packet ties to two items) give one problem.
  * `ignored` is what the packet reader deliberately did not read; it is counted, never raised.
  */
+/** The dates an item (and label) was acted on in the record, oldest first; empty when none is known. */
+export type ItemDates = (itemNumber: string, label: string | null) => string[];
+
+/**
+ * Item dates from the record: the roll calls on that item and label (labels compared without leading zeros; the item
+ * itself is its Final passage), else the feed's first action date for the item. Item numbers in the four-digit form.
+ */
+export function itemDatesFrom(
+  rollCalls: { itemNumber: string; question: string; date: string }[], items: { itemNumber: string; firstActionDate: string | null }[],
+): ItemDates {
+  const label = (q: string | null) => (q === null ? 'Final passage' : q.replace(/ 0*(\d+)$/, ' $1'));
+  const byKey = new Map<string, Set<string>>();
+  for (const r of rollCalls) {
+    const k = `${normaliseItemNumber(r.itemNumber)}|${label(r.question)}`;
+    byKey.set(k, (byKey.get(k) ?? new Set<string>()).add(r.date));
+  }
+  const firstAction = new Map<string, string>();
+  for (const it of items) if (it.firstActionDate) firstAction.set(normaliseItemNumber(it.itemNumber), it.firstActionDate);
+  return (itemNumber, lbl) => {
+    const got = byKey.get(`${normaliseItemNumber(itemNumber)}|${label(lbl)}`);
+    if (got?.size) return [...got].sort();
+    const fa = firstAction.get(normaliseItemNumber(itemNumber));
+    return fa ? [fa] : [];
+  };
+}
+
+/**
+ * A packet's sponsor entries as findings. A form, agenda line or table row is seated on the packet's meeting date. A
+ * sponsor sentence may be reprinted from older minutes, so it is seated on its item's own date (`itemDates`) and must
+ * seat the same member on the packet's date too; with no item date known it is sponsor_unresolved, never a row.
+ */
 export function packetSponsorFindings(
-  text: string, doc: Pick<PacketDocument, 'url' | 'fileId'>, date: string, savedId: string | null,
+  text: string, doc: Pick<PacketDocument, 'url' | 'fileId'>, date: string, savedId: string | null, itemDates: ItemDates = () => [],
 ): { findings: SponsorFinding[]; problems: SponsorReadProblem[]; ignored: IgnoredSponsorLine[] } {
   const findings: SponsorFinding[] = [];
   const problems = new Map<string, SponsorReadProblem>();
   const read = packetSponsorSentences(text);
   for (const s of read.found) {
+    if (s.itemNumber && s.origin === 'sentence') {
+      const dates = itemDates(s.itemNumber, s.label);
+      if (!dates.length) {
+        const subject = sponsorSubject(s.itemNumber, s.label);
+        if (!problems.has(subject)) {
+          problems.set(subject, { cause: 'sponsor_unresolved', subject, detail: { reason: 'seating_date_unknown', sentence: s.sentence, url: doc.url, packetDate: date } });
+        }
+        continue;
+      }
+      findings.push({
+        itemNumber: s.itemNumber, label: s.label, date: dates[0], alsoSeatedOn: [...dates.slice(1), date].filter((d, i, a) => d !== dates[0] && a.indexOf(d) === i),
+        documentDate: date, sourceKind: 'packet', sourceDocumentId: savedId, sourceUrl: doc.url, found: s,
+      });
+      continue;
+    }
     if (!s.itemNumber) {
       const subject = `${date} packet ${doc.fileId} / ${s.label ?? 'Council Sponsor'} ${sha256Hex(new TextEncoder().encode(s.sentence)).slice(0, 8)}`;
       if (!problems.has(subject)) {
@@ -422,7 +468,7 @@ export function packetSponsorFindings(
       }
       continue;
     }
-    findings.push({ itemNumber: s.itemNumber, label: s.label, date, sourceKind: 'packet', sourceDocumentId: savedId, sourceUrl: doc.url, found: s });
+    findings.push({ itemNumber: s.itemNumber, label: s.label, date, documentDate: date, sourceKind: 'packet', sourceDocumentId: savedId, sourceUrl: doc.url, found: s });
   }
   return { findings, problems: [...problems.values()], ignored: read.ignored };
 }
@@ -568,6 +614,9 @@ async function runCity(
 
   const { items, docs, packets, feeds, itemYear } = await readFeeds(city, now, deps);
   const names = deps.loadNames(city);
+  // A variant naming two members cannot be seated by date: refuse the city before anything is written.
+  const sharedNames = sharedVariantsError(names);
+  if (sharedNames) throw new Error(sharedNames);
   const terms = await deps.loadTerms(db, city);
 
   // Control first: a bad control means the reader or the names changed under us, so write nothing.
@@ -779,6 +828,20 @@ async function runCity(
         [city.scope],
       )).rows as { source_url: string; fetched_at: Date | string }[]).map((r) => [r.source_url, new Date(r.fetched_at)]),
     );
+    // The record's dates for each item and label, read once when the first packet is: packet sentences seat on them.
+    let itemDates: ItemDates | null = null;
+    const loadItemDates = async (): Promise<ItemDates> => {
+      const r = await db.query(
+        `SELECT b.number AS item_number, r.question, to_char(r.meeting_date, 'YYYY-MM-DD') AS d
+         FROM essentials.legislative_roll_calls r JOIN essentials.legislative_bills b ON b.id = r.bill_id
+         WHERE r.city_scope = $1`,
+        [city.scope],
+      );
+      const rows = (r.rows as { item_number?: unknown; question?: unknown; d?: unknown }[])
+        .filter((x) => typeof x.item_number === 'string' && typeof x.question === 'string' && typeof x.d === 'string')
+        .map((x) => ({ itemNumber: x.item_number as string, question: x.question as string, date: x.d as string }));
+      return itemDatesFrom(rows, items);
+    };
     const skip = (p: PacketDocument, reason: PacketSkip['reason'], detail: string) => {
       run.packetsSkipped++;
       run.packetSkips.push({ url: p.url, reason, detail });
@@ -823,7 +886,8 @@ async function runCity(
       // downloaded again every week.
       await db.query(`UPDATE essentials.local_record_source_documents SET fetched_at = now() WHERE id = $1::uuid`, [doc.id]);
       run.packetsRead++;
-      const read = packetSponsorFindings(text, p, d, doc.id);
+      itemDates ??= await loadItemDates();
+      const read = packetSponsorFindings(text, p, d, doc.id, itemDates);
       for (const x of read.ignored) run.packetIgnored[x.reason]++;
       for (const pr of read.problems) await raise(pr.cause, pr.subject, pr.detail);
       findings.push(...read.findings);

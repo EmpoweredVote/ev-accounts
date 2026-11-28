@@ -10,8 +10,12 @@ import type { SponsorSentence } from './onboard/sponsors.js';
 export interface SponsorFinding {
   itemNumber: string; // "Ord 2025-41"
   label: string | null;
-  /** Seating date: the document's meeting date, or the feed's firstActionDate. */
+  /** Seating date: the document's meeting date, or the feed's firstActionDate (a packet sentence: the item's date). */
   date: string;
+  /** More dates every name must seat the same member on (a packet sentence: the packet's meeting date). */
+  alsoSeatedOn?: string[];
+  /** A packet finding: the packet's meeting date, when `date` is the item's own date. */
+  documentDate?: string;
   sourceKind: 'legislation_feed' | 'memorandum' | 'minutes' | 'packet';
   /** Set by the caller once the document is saved. */
   sourceDocumentId: string | null;
@@ -107,16 +111,34 @@ export function resolveSponsorships(
       }
       const members: Resolved['members'] = [];
       const failures: { printed: string; error: string; detail: string }[] = [];
+      const also = finding.alsoSeatedOn ?? [];
       for (const n of found.names) {
         const r = resolvePrinted(n.printed, finding.date, names, terms);
-        if ('politicianId' in r) members.push({ politicianId: r.politicianId, role: n.role, printed: n.printed });
-        else failures.push({ printed: n.printed, error: r.error, detail: r.detail });
+        if (!('politicianId' in r)) {
+          failures.push({ printed: n.printed, error: r.error, detail: r.detail });
+          continue;
+        }
+        // Every other date must seat the same member, or the name is not proved.
+        const other = also.map((d) => ({ d, r: resolvePrinted(n.printed, d, names, terms) }))
+          .filter((x) => !('politicianId' in x.r) || x.r.politicianId !== r.politicianId);
+        if (other.length) {
+          failures.push({
+            printed: n.printed, error: 'seating_dates',
+            detail: `"${n.printed}" is ${r.politicianId} on ${finding.date} but ${other.map((x) => `${'politicianId' in x.r ? x.r.politicianId : x.r.error} on ${x.d}`).join(', ')}`,
+          });
+          continue;
+        }
+        members.push({ politicianId: r.politicianId, role: n.role, printed: n.printed });
       }
       if (failures.length > 0 || members.length === 0) {
+        // Seated on more than one date: a member not seated on one of them is a seating problem, named with the dates.
+        const seating = also.length > 0 && failures.some((f) => f.error === 'seating_dates' || f.error === 'not_seated');
         problems.push({
           cause: 'sponsor_unresolved',
           subject,
-          detail: { reason: 'name', sentence: found.sentence, date: finding.date, failures },
+          detail: seating
+            ? { reason: 'seating_dates', sentence: found.sentence, dates: [finding.date, ...also], failures }
+            : { reason: 'name', sentence: found.sentence, date: finding.date, failures },
         });
         continue;
       }
