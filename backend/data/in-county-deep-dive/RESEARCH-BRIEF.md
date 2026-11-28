@@ -74,3 +74,18 @@ and `counties/18163-vanderburgh.json` for real examples — copy their style):
 
 For each county: WRITTEN (file name; and any seat that is `how: appointed` or `src: elections`, one line each) or
 BLOCKED (the exact reason and what you tried). Keep the report short. Do not summarise the files' contents.
+
+## Addendum (2026-11-28, after the first pass) — partial files for blocked counties
+
+Two new rules let a county that was blocked on one or a few offices be written now:
+
+8. **Two-source rule.** A holder no county page names MAY be seated if BOTH (a) they won the seat at its last election
+   (show.mjs) AND (b) an independent statewide list names them now: the Indiana Sheriffs' Association list, the State
+   Coroners Training Board list, the Indiana courts directory, or IPAC. Use a source key like `"coroners_board"` whose text
+   starts "NOT NAMED on any county page read 2026-11-28; seated because the seat's <year> winner is named by <list>: ...".
+   A list that names someone who did NOT win the seat is not enough (the coroners' list is known to lag).
+9. **Omit.** A seat whose holder you cannot establish by any rule is left out, not guessed:
+   `"omit": [ { "kind": "coroner", "why": "<what you tried; who the page/list names if anyone>" } ]` at the top level
+   (add `"district"` for a commissioner or council seat). Do NOT write a row for it in "seats". Everything else in the
+   county must still be confirmed. If the commissioners or council cannot be confirmed at all, the county stays BLOCKED.
+   If you know who took a seat but not WHICH district (two new council members, unknown seats), omit those seats.

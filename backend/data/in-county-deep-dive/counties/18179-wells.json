@@ -1,0 +1,158 @@
+{
+  "fips": "18179",
+  "county": "Wells",
+  "read": "2026-11-28",
+  "website": "https://wellscounty.org",
+  "sources": {
+    "commissioners": "wellscounty.org/county-commissioners/: \"Michael K. Vanover / Vice-President / Republican / Commissioner District 1\", \"Blake Gerber / Member / Republican / Commissioner District 2\", \"Jeff Stringer / President / Republican / Commissioner District 3\"",
+    "council": "wellscounty.org/county-council/: \"Seth Whicker / President – Republican / County Council At-Large\", \"Todd Mahnensmith / Republican / County Council District 3\", \"Steve Huggins / Republican / County Council District 2\", \"Brian Lambert / Republican / County Council District 1\", \"Brandon Harnish / Republican / County Council District 4\", \"Vicki Andrews / Vice-President - Republican / County Council At-Large\", \"Scott Elzey / Republican / County Council At-Large\"",
+    "office": "the office's own page on wellscounty.org, which names the officeholder over the office title",
+    "coroner": "wellscounty.org/coroner/: the name text above \"County Coroner\" is EMPTY on the page (also in Chrome); the office's contact link under \"WELLS COUNTY CORONER\" is \"mailto:cliff.thomas@wellscounty.org\", and the site's search for \"Cliff Thomas\" returns the Coroner page",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"28th Judicial Circuit ( Wells County) / Prosecutor: Colin Z. Andrews\""
+  },
+  "seats": [
+    {
+      "kind": "commissioner",
+      "district": "1",
+      "holder": "Michael K. Vanover",
+      "alt": [
+        "Mike Vanover"
+      ],
+      "src": "commissioners"
+    },
+    {
+      "kind": "commissioner",
+      "district": "2",
+      "holder": "Blake Gerber",
+      "src": "commissioners"
+    },
+    {
+      "kind": "commissioner",
+      "district": "3",
+      "holder": "Jeff Stringer",
+      "src": "commissioners"
+    },
+    {
+      "kind": "council",
+      "district": "1",
+      "holder": "Brian Lambert",
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "2",
+      "holder": "Steve Huggins",
+      "alt": [
+        "Steven R Huggins"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "3",
+      "holder": "Todd Mahnensmith",
+      "alt": [
+        "Todd J Mahnensmith"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "4",
+      "holder": "Brandon Harnish",
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Seth Whicker",
+      "alt": [
+        "R. Seth Whicker"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Vicki Andrews",
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Scott Elzey",
+      "src": "council"
+    },
+    {
+      "kind": "auditor",
+      "holder": "Lisa McCormick",
+      "alt": [
+        "Lisa Mccormick"
+      ],
+      "src": "office",
+      "quote": "wellscounty.org/auditor/: \"Lisa McCormick County Auditor\""
+    },
+    {
+      "kind": "clerk",
+      "holder": "Beth Davis",
+      "src": "office",
+      "quote": "wellscounty.org/clerk/: \"Beth Davis County Clerk\""
+    },
+    {
+      "kind": "recorder",
+      "holder": "Rina Stuck",
+      "alt": [
+        "Rina E Stuck"
+      ],
+      "src": "office",
+      "quote": "wellscounty.org/recorder/: \"Rina Stuck County Recorder\""
+    },
+    {
+      "kind": "treasurer",
+      "holder": "Pam Gregory",
+      "src": "office",
+      "quote": "wellscounty.org/treasurer/: \"Pam Gregory County Treasurer\""
+    },
+    {
+      "kind": "sheriff",
+      "holder": "Scott Holliday",
+      "alt": [
+        "Scott A Holliday"
+      ],
+      "src": "office",
+      "quote": "wellscounty.org/sheriffs-office/: \"Scott Holliday Wells County Sheriff\""
+    },
+    {
+      "kind": "coroner",
+      "holder": "Cliff Thomas",
+      "src": "coroner"
+    },
+    {
+      "kind": "surveyor",
+      "holder": "Jarrod M. Hahn",
+      "alt": [
+        "Jarrod M Hahn"
+      ],
+      "src": "office",
+      "quote": "wellscounty.org/surveyor/: \"Jarrod M. Hahn, PS, CFM County Surveyor (6th Term)\""
+    },
+    {
+      "kind": "assessor",
+      "holder": "Laura Roberts",
+      "src": "office",
+      "quote": "wellscounty.org/assessor/: \"COUNTY ASSESSOR / Laura Roberts / County Assessor\""
+    },
+    {
+      "kind": "prosecutor",
+      "holder": "Colin Z. Andrews",
+      "src": "prosecutor"
+    }
+  ],
+  "namesakes": [
+    {
+      "name": "Brian Lambert",
+      "id": "063dfde2-2b82-414f-a0e6-9f67db23cb25",
+      "why": "2026 U.S. House District 14 candidate (another state; Indiana has nine), not the Wells County IN official"
+    }
+  ]
+}

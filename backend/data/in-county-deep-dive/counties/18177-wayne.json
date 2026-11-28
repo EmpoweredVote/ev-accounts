@@ -1,0 +1,156 @@
+{
+  "fips": "18177",
+  "county": "Wayne",
+  "read": "2026-11-28",
+  "website": "https://waynecounty.in.gov",
+  "sources": {
+    "commissioners": "waynecounty.in.gov/commissioners/: \"Commissioner / District / E-mail / Brad Dwenger / Eastern Wayne ... Aaron Roberts / Central Wayne ... Jeff Plasterer / Western Wayne\" (the page names the districts Eastern/Central/Western; mapped to 1/2/3 by the 2022/2024 winners)",
+    "council": "waynecounty.in.gov/council/: \"The current Council members are: / District 1 / Jeff Cappa / District 2 / Barry Ritter / District 3 / Beth Leisure / District 4 / Misty Hollis / At-Large / Max Smith / At-Large / Cathy Williams / At-Large / Gary Saunders\"",
+    "office": "the office's own page under waynecounty.in.gov/, which names the officeholder",
+    "directory": "waynecounty.in.gov/officedir.php (Office Directory, columns Department / Official/Director): \"Clerk / Tara Pegg\", \"Sheriff's Department / Randy Retter\", \"Coroner / Brent Meadows\". NOTE: the same directory still lists \"Prosecutor / Michael Shipman\", whom IPAC no longer lists, so it is not fully current",
+    "coroner": "in.gov/counties/waynecountycoroner/about: \"Meet Coroner R. Brent Meadows\", \"R. Brent Meadows serves as the Wayne County Coroner\"",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"17th Judicial Circuit ( Wayne County) / Prosecutor: Ashley Green\""
+  },
+  "seats": [
+    {
+      "kind": "commissioner",
+      "district": "1",
+      "holder": "Brad Dwenger",
+      "src": "commissioners"
+    },
+    {
+      "kind": "commissioner",
+      "district": "2",
+      "holder": "Aaron Roberts",
+      "src": "commissioners"
+    },
+    {
+      "kind": "commissioner",
+      "district": "3",
+      "holder": "Jeff Plasterer",
+      "src": "commissioners"
+    },
+    {
+      "kind": "council",
+      "district": "1",
+      "holder": "Jeff Cappa",
+      "how": "appointed",
+      "src": "council",
+      "quote": "the council page lists \"District 1 / Jeff Cappa\"; Robert V (Bob) Chamness won the seat in 2022, so Cappa came in by party caucus (reason and date not stated); he won the seat 2026-11-03"
+    },
+    {
+      "kind": "council",
+      "district": "2",
+      "holder": "Barry Ritter",
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "3",
+      "holder": "Beth Leisure",
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "4",
+      "holder": "Misty Hollis",
+      "how": "appointed",
+      "src": "council",
+      "quote": "the council page lists \"District 4 / Misty Hollis\"; Tony Gillam won the seat in 2022, so Hollis came in by party caucus (reason and date not stated); Richard K Tincher won the seat 2026-11-03"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Max Smith",
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Cathy Williams",
+      "alt": [
+        "Cathy C Williams"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Gary Saunders",
+      "alt": [
+        "Gerald (Gary) Saunders"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "auditor",
+      "holder": "Mark Hoelscher",
+      "alt": [
+        "Mark A Hoelscher"
+      ],
+      "src": "office",
+      "quote": "waynecounty.in.gov/auditor/: \"Auditor: Mark Hoelscher\""
+    },
+    {
+      "kind": "clerk",
+      "holder": "Tara Pegg",
+      "src": "directory",
+      "quote": "officedir.php: \"Clerk / Tara Pegg / 765-973-9220\" (the clerk's own pages name no one)"
+    },
+    {
+      "kind": "recorder",
+      "holder": "Debbie Tiemann",
+      "src": "office",
+      "quote": "waynecounty.in.gov/recorder/: \"Recorder: Debbie Tiemann\""
+    },
+    {
+      "kind": "treasurer",
+      "holder": "Beth Fields",
+      "src": "office",
+      "quote": "waynecounty.in.gov/treasurer/: \"Treasurer: Beth Fields\""
+    },
+    {
+      "kind": "coroner",
+      "holder": "R. Brent Meadows",
+      "alt": [
+        "R Brent Meadows",
+        "Brent Meadows"
+      ],
+      "src": "coroner"
+    },
+    {
+      "kind": "surveyor",
+      "holder": "Gordon Moore",
+      "alt": [
+        "Gordon E Moore"
+      ],
+      "src": "office",
+      "quote": "waynecounty.in.gov/surveyor/: \"Surveyor: Gordon Moore\""
+    },
+    {
+      "kind": "assessor",
+      "holder": "Timothy G Smith",
+      "alt": [
+        "Tim Smith"
+      ],
+      "src": "office",
+      "quote": "waynecounty.in.gov/assessor/: \"County Assessor: Timothy G Smith\""
+    },
+    {
+      "kind": "prosecutor",
+      "holder": "Ashley Green",
+      "alt": [
+        "Ashley J. Green"
+      ],
+      "how": "appointed",
+      "src": "prosecutor",
+      "quote": "IPAC lists \"17th Judicial Circuit ( Wayne County) / Prosecutor: Ashley Green\"; Michael (Mike) Shipman won the seat in 2022 (the county's office directory still lists him), so Green came in by party caucus (reason and date not stated); she won the seat 2026-11-03"
+    }
+  ],
+  "omit": [
+    {
+      "kind": "sheriff",
+      "why": "the county directory names Randy Retter, but he is the same person as the existing row a4fe4191, a member of the Indiana House (District 56) from 2026-11-04 (CA_0396, the legislature's own API); Indiana bars holding both, so who is sheriff now is unsettled. Alan C Moore won the seat 2026-11-03: create the office and seat him from 2027-01-01"
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "fips": "18159",
+  "county": "Tipton",
+  "read": "2026-11-28",
+  "website": "https://www.tiptongov.com/county",
+  "sources": {
+    "commissioners": "tiptongov.com/county/department/division.php?structureid=115 (Meet The Commissioners): \"Tracey Powell / Commissioner District 2\", \"Dennis Henderson / Commissioner District 1\", \"Nancy Cline / Commissioner District 3\"",
+    "council": "tiptongov.com/county/department/division.php?structureid=116 (Meet the Council): \"Kirk Retherford / Council At-Large\", \"Mike Terry / Council District 4\", \"Korey Henderson / Council At-Large\", \"Doug Heron / Council At-Large\", \"Phil Morgan / Council District 1\", \"Jan Smith / Council District 3\", \"Jim Purvis / Council District 2\"",
+    "office": "the office's own page, tiptongov.com/county/department/index.php?structureid=<n>, which names the officeholder (tiptoncounty.in.gov returned Cloudflare 522 to page-text and Chrome; tiptongov.com is the county's joint city-county site)",
+    "directory": "tiptongov.com/egov/apps/staff/directory.egov?structureid=<n> (Name / Title / Department): \"DeBaun, Jon / Auditor / Auditor's Office\", \"Nichols, Bob / County Coroner / Coroner's Office\", \"Biddle, Debra / Recorder / Recorder's Office\", \"Henderson, Jason / Tipton County Surveyor\"",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"36th Judicial Circuit ( Tipton County) / Prosecutor: Jay D. Rich\""
+  },
+  "seats": [
+    {
+      "kind": "commissioner",
+      "district": "1",
+      "holder": "Dennis Henderson",
+      "src": "commissioners"
+    },
+    {
+      "kind": "commissioner",
+      "district": "3",
+      "holder": "Nancy Cline",
+      "alt": [
+        "Nancy E. Cline"
+      ],
+      "src": "commissioners"
+    },
+    {
+      "kind": "council",
+      "district": "1",
+      "holder": "Phil Morgan",
+      "alt": [
+        "Phillip M. Morgan"
+      ],
+      "how": "appointed",
+      "src": "council",
+      "quote": "the council page lists \"Phil Morgan / Council District 1\"; Joe VanBibber won the seat in 2022, so Morgan came in by party caucus (reason and date not stated); he won the seat 2026-11-03"
+    },
+    {
+      "kind": "council",
+      "district": "2",
+      "holder": "Jim Purvis",
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "3",
+      "holder": "Jan Smith",
+      "alt": [
+        "Janice L. Smith"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "4",
+      "holder": "Mike Terry",
+      "alt": [
+        "Michael Terry"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Kirk Retherford",
+      "alt": [
+        "Kirk D. Retherford"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Korey Henderson",
+      "alt": [
+        "Korey D. Henderson"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Doug Heron",
+      "src": "council"
+    },
+    {
+      "kind": "auditor",
+      "holder": "Jon DeBaun",
+      "how": "appointed",
+      "src": "directory",
+      "quote": "directory.egov?structureid=27: \"DeBaun, Jon / Auditor / Auditor's Office\"; Melissa D. Pickering won the seat in 2022, so DeBaun came in by party caucus (reason and date not stated; the auditor's page names no one); he won the seat 2026-11-03"
+    },
+    {
+      "kind": "clerk",
+      "holder": "Christy Crawford",
+      "src": "office",
+      "quote": "structureid=30: \"Christy Crawford, Tipton County Clerk of the Circuit Court, oversees a staff of five.\""
+    },
+    {
+      "kind": "recorder",
+      "holder": "Debra Biddle",
+      "alt": [
+        "Debra (Debbie) Strong Biddle"
+      ],
+      "src": "directory",
+      "quote": "directory.egov?structureid=40: \"Biddle, Debra / Recorder / Recorder's Office\""
+    },
+    {
+      "kind": "treasurer",
+      "holder": "Gregg Townsend",
+      "alt": [
+        "Gregg Allen Townsend"
+      ],
+      "src": "office",
+      "quote": "structureid=44: \"The current Tipton County Treasurer is Gregg Townsend\""
+    },
+    {
+      "kind": "sheriff",
+      "holder": "Matthew D. Tebbe",
+      "alt": [
+        "Matthew D Tebbe",
+        "Matt Tebbe"
+      ],
+      "src": "office",
+      "quote": "structureid=41: \"From the Desk of Sheriff Matthew D. Tebbe:\""
+    },
+    {
+      "kind": "coroner",
+      "holder": "Bob Nichols",
+      "alt": [
+        "Robert L. Nichols"
+      ],
+      "src": "directory",
+      "quote": "directory.egov?structureid=143: \"Nichols, Bob / County Coroner / Coroner's Office\""
+    },
+    {
+      "kind": "surveyor",
+      "holder": "Jason Henderson",
+      "alt": [
+        "Jason R. Henderson"
+      ],
+      "src": "directory",
+      "quote": "directory.egov?structureid=43: \"Henderson, Jason / Tipton County Surveyor\""
+    },
+    {
+      "kind": "assessor",
+      "holder": "Shannon Cassons",
+      "src": "office",
+      "quote": "structureid=26: \"Shannon Cassons, Tipton County Assessor, oversees a staff of three\""
+    },
+    {
+      "kind": "prosecutor",
+      "holder": "Jay D. Rich",
+      "src": "prosecutor"
+    }
+  ],
+  "omit": [
+    {
+      "kind": "commissioner",
+      "district": "2",
+      "why": "the county page names Tracey Powell, but she is the same person as the existing row cfa043c0, Indiana State Senator (District 21) from 2026-11-04 (CA_0396); Indiana bars holding both. The seat runs to 2028, so a party caucus fills it: find and seat the caucus choice"
+    }
+  ]
+}
