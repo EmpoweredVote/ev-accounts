@@ -192,6 +192,7 @@ describe('listPacketDocuments', () => {
 
   it('reads the real meetings fixture', () => {
     const real = listPacketDocuments(load('meetings-2026.json'));
+    expect(real.length).toBeGreaterThan(0);
     for (const f of real) expect(f.url.startsWith('https://')).toBe(true);
   });
 });

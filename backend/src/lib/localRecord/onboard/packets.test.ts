@@ -527,3 +527,43 @@ describe('packetSponsorSentences: the condition-table quote is the printed row (
     ]);
   });
 });
+
+describe('packetSponsorSentences: reach limits (F11)', () => {
+  const filler = (n: number) => Array.from({ length: n }, (_, i) => `memo text line ${i + 1}`);
+
+  it("a form's fallback heading is found 40 lines up, but not 41", () => {
+    const at = (gap: number) => packetSponsorSentences(['Ordinance 2026-22', ...filler(gap - 1), 'Amendment #: 01', 'Submitted by: Cm. Rollo'].join('\n')).found[0].itemNumber;
+    expect(at(40)).toBe('Ord 2026-22');
+    expect(at(41)).toBeNull();
+  });
+
+  it("a condition table's fallback heading is found 40 lines up, but not 41", () => {
+    const at = (gap: number) => packetSponsorSentences(
+      ['Ordinance 2026-06', ...filler(gap - 1), 'RC #   Council Sponsor   Topic', '1      CM Stosberg       Use'].join('\n'),
+    ).found[0].itemNumber;
+    expect(at(40)).toBe('Ord 2026-06');
+    expect(at(41)).toBeNull();
+  });
+
+  it("a fallback heading walk stops at another condition table's header", () => {
+    const { found } = packetSponsorSentences(
+      ['Ordinance 2026-06', '', 'RC #   Council Sponsor   Topic', 'notes', '', 'Amendment #: 01', 'Submitted by: Cm. Rollo'].join('\n'),
+    );
+    expect(found).toEqual([expect.objectContaining({ label: 'Amendment 01', itemNumber: null })]);
+  });
+
+  it("a fallback heading walk stops at another form's item line", () => {
+    const { found } = packetSponsorSentences(
+      ['Ordinance 2026-06', '', 'Resolution #: 2026-09', 'memo text', '', 'Reasonable Conditions', 'RC #   Council Sponsor   Topic', '1      CM Stosberg       Use'].join('\n'),
+    );
+    expect(found).toEqual([expect.objectContaining({ label: 'Reasonable Condition 1', itemNumber: null })]);
+  });
+
+  it('an agenda sponsor line reaches its item 12 non-blank lines up, but not 13', () => {
+    const at = (gap: number) => packetSponsorSentences(
+      ['   A. Ordinance 2026-38 - Amending Title 16', ...filler(gap - 1), '      Council Sponsor: CM Rollo'].join('\n'),
+    ).found.length;
+    expect(at(12)).toBe(1);
+    expect(at(13)).toBe(0);
+  });
+});

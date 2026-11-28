@@ -53,7 +53,7 @@ export function sponsorSubject(itemNumber: string, label: string | null): string
 export const normaliseItemNumber = (s: string): string =>
   s.replace(/^(Ord|Res|App Ord) (\d{2})-(\d+)$/, (_m, t: string, y: string, n: string) => `${t} 20${y}-${n}`);
 
-/** Governing source first: minutes over memorandum over legislation feed. */
+/** Governing source first: minutes over memorandum over legislation feed over packet (a packet never governs). */
 const RANK: Record<SponsorFinding['sourceKind'], number> = { minutes: 0, memorandum: 1, legislation_feed: 2, packet: 3 };
 
 /** "PiedmontSmith" is "Piedmont-Smith" with the hyphen lost. Returns the hyphenated form, or null. */
