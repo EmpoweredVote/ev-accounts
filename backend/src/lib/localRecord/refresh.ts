@@ -3,8 +3,9 @@
 import { readFileSync } from 'node:fs';
 import { checkRollCall, type CheckContext } from './checks.js';
 import type { NameFile, TermSpan } from './names.js';
-import { fetchJson, fetchJsonWithBytes, listVoteDocuments, parseLegislationFeed, type VoteDocument } from './onboard/feed.js';
+import { fetchJson, fetchJsonWithBytes, listPacketDocuments, listVoteDocuments, parseLegislationFeed, type PacketDocument, type VoteDocument } from './onboard/feed.js';
 import { minutesTextFromPdf, parseMinutes, printedMeetingDate, stripMargin } from './onboard/minutes.js';
+import { packetSponsorSentences, type IgnoredSponsorLine } from './onboard/packets.js';
 import { itemSponsorSentencesFromSynopsis, sponsorSentencesWithItems } from './onboard/sponsors.js';
 import { resolveSponsorships, sponsorSubject, type SponsorFinding } from './sponsorships.js';
 import { externalVoteId, saveDocument, sha256Hex, type Queryable, type StorageLike } from './store.js';
@@ -46,10 +47,24 @@ export interface RunSummary {
     rollCallsConfirmed: number;
     votesWritten: number;
     sponsorshipsWritten: number;
+    /** Packet-only subjects whose stored sponsors already match: left as stored, not rewritten. */
+    sponsorshipsKept: number;
+    /** Packets downloaded, read and saved as text this run. */
+    packetsRead: number;
+    /** Packets not read (too large, too slow, a failed download, or no text). Never an exception. */
+    packetsSkipped: number;
+    /** Which packets were skipped, and why. */
+    packetSkips: PacketSkip[];
+    /** Sponsor lines the packet reader deliberately did not read, by reason. Never an exception. */
+    packetIgnored: Record<IgnoredSponsorLine['reason'], number>;
     /** New exceptions recorded this run (one already logged with the same detail is not new). */
     exceptions: Record<ExceptionCause, number>;
   }[];
 }
+
+export interface PacketSkip { url: string; reason: 'too_large' | 'timeout' | 'http' | 'no_text'; detail: string }
+
+export type PacketFetchResult = Uint8Array | { skipped: 'too_large' | 'timeout' | 'http'; detail: string };
 
 export interface Connection extends Queryable {
   release(): void;
@@ -63,6 +78,11 @@ export interface RefreshDeps {
   /** The legislation feed as served: parsed, and the exact bytes (saved as the source document). Optional; without it the parsed JSON is saved. */
   fetchFeed?(url: string): Promise<{ json: unknown; bytes: Uint8Array }>;
   fetchBytes(url: string): Promise<Uint8Array>;
+  /**
+   * A meeting packet's bytes, or why it was not downloaded. Never throws for a size, time or HTTP problem.
+   * Optional; without it no packet is read.
+   */
+  fetchPacket?(url: string): Promise<PacketFetchResult>;
   /** Layout text of a vote document's PDF. */
   pdfText(bytes: Uint8Array): Promise<string>;
   loadCities(): CityConfig[];
@@ -110,6 +130,75 @@ export async function fetchBytes(url: string): Promise<Uint8Array> {
   return new Uint8Array(await res.arrayBuffer());
 }
 
+const PACKET_MAX_BYTES = 80 * 1024 * 1024;
+const PACKET_TIMEOUT_MS = 120_000;
+
+/**
+ * Download a meeting packet. Packets can be very large, so the size cap is enforced without holding an over-cap body:
+ * the declared length is checked first, then the body is read in pieces and dropped once it passes the cap.
+ * Returns why it was skipped instead of throwing, so one packet never stops the run.
+ */
+export async function fetchPacketBytes(
+  url: string, opts: { maxBytes?: number; timeoutMs?: number } = {},
+): Promise<PacketFetchResult> {
+  const maxBytes = opts.maxBytes ?? PACKET_MAX_BYTES;
+  const timeoutMs = opts.timeoutMs ?? PACKET_TIMEOUT_MS;
+  const ac = new AbortController();
+  let timedOut = false;
+  const timer = setTimeout(() => { timedOut = true; ac.abort(); }, timeoutMs);
+  const tooLarge = (what: string) => ({ skipped: 'too_large' as const, detail: `${what} is over the ${maxBytes}-byte cap` });
+  try {
+    const res = await fetch(url, { headers: { 'User-Agent': UA, 'Accept-Encoding': 'gzip' }, signal: ac.signal });
+    if (!res.ok) {
+      ac.abort();
+      return { skipped: 'http', detail: `GET ${url} failed: ${res.status}` };
+    }
+    const declared = Number(res.headers.get('content-length'));
+    if (Number.isFinite(declared) && declared > maxBytes) {
+      ac.abort();
+      return tooLarge(`content-length ${declared}`);
+    }
+    if (!res.body) {
+      const all = new Uint8Array(await res.arrayBuffer());
+      return all.byteLength > maxBytes ? tooLarge(`body of ${all.byteLength} bytes`) : all;
+    }
+    const reader = res.body.getReader();
+    const chunks: Uint8Array[] = [];
+    let total = 0;
+    for (;;) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      total += value.byteLength;
+      if (total > maxBytes) {
+        await reader.cancel().catch(() => undefined);
+        ac.abort();
+        return tooLarge(`body past ${total} bytes`);
+      }
+      chunks.push(value);
+    }
+    const out = new Uint8Array(total);
+    let at = 0;
+    for (const c of chunks) { out.set(c, at); at += c.byteLength; }
+    return out;
+  } catch (e) {
+    if (timedOut) return { skipped: 'timeout', detail: `GET ${url} took longer than ${timeoutMs} ms` };
+    return { skipped: 'http', detail: `GET ${url} failed: ${(e as Error).message}` };
+  } finally {
+    clearTimeout(timer);
+  }
+}
+
+/**
+ * The city's `updated` time for a file ("2026-11-17 16:17:02", Bloomington clock time) as an instant, or null when it
+ * cannot be read. A bare clock time is read at UTC-5, the later of Bloomington's two offsets, so a file is never
+ * judged older than it is (at worst it is downloaded once more and found unchanged).
+ */
+export function cityUpdatedAt(updated: string): Date | null {
+  const bare = /^(\d{4}-\d{2}-\d{2})[ T](\d{2}:\d{2}(?::\d{2})?)$/.exec(updated.trim());
+  const ms = bare ? Date.parse(`${bare[1]}T${bare[2]}-05:00`) : /^\d{4}-\d{2}-\d{2}T.*(?:Z|[+-]\d{2}:?\d{2})$/.test(updated.trim()) ? Date.parse(updated.trim()) : NaN;
+  return Number.isNaN(ms) ? null : new Date(ms);
+}
+
 /**
  * Council terms from office_terms, found by the council's chamber and its position name (the chamber also holds the City Clerk; the six district seats do not sit on the
  * place's own geo_id). Isolated here: the one query that reads who held a seat.
@@ -142,6 +231,7 @@ export async function productionDeps(): Promise<RefreshDeps> {
     fetchJson,
     fetchFeed: fetchJsonWithBytes,
     fetchBytes,
+    fetchPacket: fetchPacketBytes,
     pdfText: minutesTextFromPdf,
     loadCities: () =>
       parseCityConfigs(JSON.parse(readFileSync(new URL('../../../data/local-record/cities.json', import.meta.url), 'utf8'))),
@@ -280,6 +370,11 @@ interface CityRun {
   rollCallsConfirmed: number;
   votesWritten: number;
   sponsorshipsWritten: number;
+  sponsorshipsKept: number;
+  packetsRead: number;
+  packetsSkipped: number;
+  packetSkips: PacketSkip[];
+  packetIgnored: Record<IgnoredSponsorLine['reason'], number>;
   exceptions: Record<ExceptionCause, number>;
   /** Set when the control re-parse disagreed: the city is rolled back and nothing else ran. */
   controlFailed: { subject: string; detail: unknown } | null;
@@ -305,6 +400,58 @@ export function documentSponsorFindings(
     findings.push({ itemNumber: s.itemNumber, label: s.label, date, sourceKind: doc.kind, sourceDocumentId: savedId, sourceUrl: doc.url, found: s });
   }
   return { findings, problems };
+}
+
+/**
+ * Sponsors a meeting packet names (forms, agenda lines, the condition table, sponsor sentences), each tied to its
+ * item. The packet twin of documentSponsorFindings: a sponsor with no provable item is a no_item problem. Two such
+ * entries with the same subject (one label and name the packet ties to two items) give one problem.
+ * `ignored` is what the packet reader deliberately did not read; it is counted, never raised.
+ */
+export function packetSponsorFindings(
+  text: string, doc: Pick<PacketDocument, 'url' | 'fileId'>, date: string, savedId: string | null,
+): { findings: SponsorFinding[]; problems: SponsorReadProblem[]; ignored: IgnoredSponsorLine[] } {
+  const findings: SponsorFinding[] = [];
+  const problems = new Map<string, SponsorReadProblem>();
+  const read = packetSponsorSentences(text);
+  for (const s of read.found) {
+    if (!s.itemNumber) {
+      const subject = `${date} packet ${doc.fileId} / ${s.label ?? 'Council Sponsor'} ${sha256Hex(new TextEncoder().encode(s.sentence)).slice(0, 8)}`;
+      if (!problems.has(subject)) {
+        problems.set(subject, { cause: 'sponsor_unresolved', subject, detail: { reason: 'no_item', sentence: s.sentence, url: doc.url } });
+      }
+      continue;
+    }
+    findings.push({ itemNumber: s.itemNumber, label: s.label, date, sourceKind: 'packet', sourceDocumentId: savedId, sourceUrl: doc.url, found: s });
+  }
+  return { findings, problems: [...problems.values()], ignored: read.ignored };
+}
+
+/**
+ * Of the given meeting dates, those a packet could still add a sponsor to: a roll call on an amendment or reasonable
+ * condition whose bill has no sponsor row for that label (labels compared without leading zeros, "Amendment 03" =
+ * "Amendment 3"), or a roll call whose bill has no item-level sponsor row. Sub-amendments never get a row, so they
+ * are left out.
+ */
+export async function meetingsWantingPackets(db: Queryable, city: CityScope, dates: string[]): Promise<Set<string>> {
+  if (!dates.length) return new Set();
+  const r = await db.query(
+    `SELECT DISTINCT to_char(r.meeting_date, 'YYYY-MM-DD') AS d
+     FROM essentials.legislative_roll_calls r
+     WHERE r.city_scope = $1 AND r.meeting_date = ANY($2::date[])
+       AND (
+         (r.question ~ '^(Amendment|Reasonable Condition) [0-9]+$'
+          AND NOT EXISTS (
+            SELECT 1 FROM essentials.legislative_sponsorships s
+            WHERE s.bill_id = r.bill_id
+              AND regexp_replace(s.amendment_label, ' 0*([0-9]+)$', ' \\1')
+                = regexp_replace(r.question, ' 0*([0-9]+)$', ' \\1')))
+         OR NOT EXISTS (
+           SELECT 1 FROM essentials.legislative_sponsorships s
+           WHERE s.bill_id = r.bill_id AND s.amendment_label IS NULL))`,
+    [city, dates],
+  );
+  return new Set((r.rows as { d: string }[]).map((x) => x.d));
 }
 
 /** Sponsors named in the feed's item synopses, seated on the item's first action date. A synopsis with no date is a no_date problem. */
@@ -337,6 +484,7 @@ export async function readFeeds(
   const year = now.getUTCFullYear();
   const items = new Map<number, FeedItem>();
   const docs = new Map<number, VoteDocument>();
+  const packets = new Map<number, PacketDocument>();
   const feeds: { year: number; url: string; bytes: Uint8Array }[] = [];
   /** The feed year each item was read from. The year read last wins when an item is in two (by default that is last year). */
   const itemYear = new Map<number, number>();
@@ -350,9 +498,11 @@ export async function readFeeds(
       items.set(it.feedId, it);
       itemYear.set(it.feedId, y);
     }
-    for (const d of listVoteDocuments(await deps.fetchJson(`${root}/meetings?year=${y};format=json`))) docs.set(d.fileId, d);
+    const meetings = await deps.fetchJson(`${root}/meetings?year=${y};format=json`);
+    for (const d of listVoteDocuments(meetings)) docs.set(d.fileId, d);
+    for (const p of listPacketDocuments(meetings)) packets.set(p.fileId, p);
   }
-  return { items: [...items.values()], docs: [...docs.values()], feeds, itemYear };
+  return { items: [...items.values()], docs: [...docs.values()], packets: [...packets.values()], feeds, itemYear };
 }
 
 /** Re-parse one confirmed meeting from its saved copy and compare with the stored votes. */
@@ -401,7 +551,9 @@ async function runCity(
   db: Queryable, city: CityConfig, runId: string, now: Date, deps: RefreshDeps,
 ): Promise<CityRun> {
   const run: CityRun = {
-    pendingAdded: 0, rollCallsConfirmed: 0, votesWritten: 0, sponsorshipsWritten: 0, exceptions: zeroCounts(), controlFailed: null,
+    pendingAdded: 0, rollCallsConfirmed: 0, votesWritten: 0, sponsorshipsWritten: 0, sponsorshipsKept: 0,
+    packetsRead: 0, packetsSkipped: 0, packetSkips: [], packetIgnored: { nested: 0, no_title: 0, withdrawn: 0, not_applicable: 0 },
+    exceptions: zeroCounts(), controlFailed: null,
   };
   /** Record an exception; count it only when it is new (not logged before with the same detail). */
   const raise = async (cause: ExceptionCause, subject: string, detail: unknown) => {
@@ -414,7 +566,7 @@ async function runCity(
     if (!known) run.exceptions[cause]++;
   };
 
-  const { items, docs, feeds, itemYear } = await readFeeds(city, now, deps);
+  const { items, docs, packets, feeds, itemYear } = await readFeeds(city, now, deps);
   const names = deps.loadNames(city);
   const terms = await deps.loadTerms(db, city);
 
@@ -616,6 +768,68 @@ async function runCity(
     });
   }
 
+  // Meeting packets: read only for meetings that still have an amendment, condition or bill with no sponsor, and only
+  // when the packet is new or the city updated it since it was saved. They add sponsor findings and nothing else.
+  if (deps.fetchPacket && packets.length) {
+    const wanted = await meetingsWantingPackets(db, city.scope, [...new Set(packets.map((p) => p.meetingDate))].sort());
+    const fetchedAt = new Map<string, Date>(
+      ((await db.query(
+        `SELECT source_url, max(fetched_at) AS fetched_at FROM essentials.local_record_source_documents
+         WHERE city_scope = $1 AND kind = 'packet' GROUP BY source_url`,
+        [city.scope],
+      )).rows as { source_url: string; fetched_at: Date | string }[]).map((r) => [r.source_url, new Date(r.fetched_at)]),
+    );
+    const skip = (p: PacketDocument, reason: PacketSkip['reason'], detail: string) => {
+      run.packetsSkipped++;
+      run.packetSkips.push({ url: p.url, reason, detail });
+    };
+    for (const p of [...packets].sort((a, b) => a.meetingDate.localeCompare(b.meetingDate) || a.fileId - b.fileId)) {
+      const d = p.meetingDate;
+      if (!wanted.has(d)) continue;
+      if (blocked.some((subj) => subj.startsWith(`${d} `))) continue;
+      const saved = fetchedAt.get(p.url);
+      if (saved) {
+        const updated = cityUpdatedAt(p.updated);
+        // An unreadable `updated`, or a saved time that is not a time, never re-downloads a known file.
+        if (!updated || Number.isNaN(saved.getTime()) || updated.getTime() <= saved.getTime()) continue;
+      }
+      let got: PacketFetchResult;
+      try {
+        got = await deps.fetchPacket(p.url);
+      } catch (e) {
+        skip(p, 'http', `GET ${p.url} failed: ${(e as Error).message}`);
+        continue;
+      }
+      if (!(got instanceof Uint8Array)) {
+        skip(p, got.skipped, got.detail);
+        continue;
+      }
+      let text: string;
+      try {
+        text = await deps.pdfText(got);
+      } catch (e) {
+        skip(p, 'no_text', `text extraction failed: ${(e as Error).message}`);
+        continue;
+      }
+      if (!text.trim()) {
+        skip(p, 'no_text', 'the packet has no text (a scanned image)');
+        continue;
+      }
+      const doc = await saveDocument(db, deps.storage, {
+        city: city.scope, kind: 'packet', url: p.url, cityFileId: String(p.fileId),
+        bytes: new TextEncoder().encode(text), contentType: 'text/plain',
+      });
+      // An unchanged text keeps its saved row; mark it fetched now, or the city's later `updated` would have it
+      // downloaded again every week.
+      await db.query(`UPDATE essentials.local_record_source_documents SET fetched_at = now() WHERE id = $1::uuid`, [doc.id]);
+      run.packetsRead++;
+      const read = packetSponsorFindings(text, p, d, doc.id);
+      for (const x of read.ignored) run.packetIgnored[x.reason]++;
+      for (const pr of read.problems) await raise(pr.cause, pr.subject, pr.detail);
+      findings.push(...read.findings);
+    }
+  }
+
   // Sponsors named in the feed's item synopses, seated on the item's first action date.
   const feedSponsors = feedSponsorFindings(items, itemYear, feedDocumentId);
   for (const p of feedSponsors.problems) await raise(p.cause, p.subject, p.detail);
@@ -638,7 +852,9 @@ async function runCity(
     );
   };
   const beforeWrite = await openNow();
-  run.sponsorshipsWritten = (await writeSponsorships(db, city.scope, runId, sponsorships, { subjectsRead })).written;
+  const wrote = await writeSponsorships(db, city.scope, runId, sponsorships, { subjectsRead });
+  run.sponsorshipsWritten = wrote.written;
+  run.sponsorshipsKept = wrote.keptStored;
   for (const [key, detail] of await openNow()) {
     if (beforeWrite.get(key) !== detail) run.exceptions[key.split('\u0000')[0] as ExceptionCause]++;
   }
@@ -680,7 +896,9 @@ export async function runLocalRecordRefresh(
       }
       summary.cities.push({
         scope: city.scope, pendingAdded: run.pendingAdded, rollCallsConfirmed: run.rollCallsConfirmed,
-        votesWritten: run.votesWritten, sponsorshipsWritten: run.sponsorshipsWritten, exceptions: run.exceptions,
+        votesWritten: run.votesWritten, sponsorshipsWritten: run.sponsorshipsWritten, sponsorshipsKept: run.sponsorshipsKept,
+        packetsRead: run.packetsRead, packetsSkipped: run.packetsSkipped, packetSkips: run.packetSkips,
+        packetIgnored: run.packetIgnored, exceptions: run.exceptions,
       });
     } catch (e) {
       await conn?.query('ROLLBACK').catch(() => undefined);

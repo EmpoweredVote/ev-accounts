@@ -1,10 +1,10 @@
 import { readFileSync } from 'node:fs';
-import { describe, expect, it } from 'vitest';
+import { afterEach, describe, expect, it, vi } from 'vitest';
 import { checkRollCall } from './checks.js';
 import type { NameFile, TermSpan } from './names.js';
 import { parseLegislationFeed } from './onboard/feed.js';
 import { parseMinutes } from './onboard/minutes.js';
-import { documentSponsorFindings, fallbackDocument, governingDocuments, parseCityConfigs, loadCouncilTerms, makeStorage, runLocalRecordJob, runLocalRecordRefresh, type CityConfig, type Connection, type RefreshDeps } from './refresh.js';
+import { documentSponsorFindings, fallbackDocument, fetchPacketBytes, governingDocuments, meetingsWantingPackets, packetSponsorFindings, parseCityConfigs, loadCouncilTerms, makeStorage, readFeeds, runLocalRecordJob, runLocalRecordRefresh, type CityConfig, type Connection, type RefreshDeps } from './refresh.js';
 import { externalVoteId, sha256Hex } from './store.js';
 
 const fx = (f: string) => new URL(`./onboard/__fixtures__/${f}`, import.meta.url);
@@ -74,6 +74,10 @@ function stubDb(handlers: Handler[] = []) {
     [/d\.kind = 'memorandum'/, () => []],
     // Bills with a pending Final passage and a confirmed Final passage on another date.
     [/p\.state = 'pending_minutes'/, () => []],
+    // Meetings that still have an amendment, condition or bill with no sponsor (packets are read only for these).
+    [/r\.meeting_date = ANY\(\$2::date\[\]\)/, () => []],
+    // Packets already saved, with when each was fetched.
+    [/max\(fetched_at\)/, () => []],
   ];
   const all = [...handlers, ...base];
   const db = {
@@ -696,5 +700,265 @@ describe('documentSponsorFindings: unreadable headings', () => {
     expect(r.problems).toHaveLength(2);
     expect(new Set(r.problems.map((p) => p.subject)).size).toBe(2);
     expect(r.problems.every((p) => /^2026-10-07 document 1 \/ Council Sponsor [0-9a-f]{8}$/.test(p.subject))).toBe(true);
+  });
+});
+
+describe('council packets in the weekly run', () => {
+  const PACKET_URL = (id: number) => `https://bloomington.in.gov/onboard/meetingFiles/${id}/download`;
+  const D1 = '2026-11-18';
+  const D2 = '2026-11-04';
+  /** A meetings feed of Common Council meetings that post only packets: date -> [file id, updated]. */
+  const packetMeetings = (byDate: Record<string, [number, string][]>) =>
+    Object.fromEntries(Object.entries(byDate).map(([date, files], i) => [date, {
+      '18:30:00': [{
+        id: 500 + i, title: 'Common Council Regular Session',
+        files: { Packet: files.map(([id, updated]) => ({ id, meeting_id: 500 + i, type: 'Packet', url: PACKET_URL(id), updated, filename: `Packet_${id}.pdf` })) },
+      }],
+    }]));
+  const FORM = ['AMENDMENT FORM', 'Ordinance #: 2026-28', 'Amendment #: 01', 'Submitted by: Cm. Piedmont-Smith', 'Date: November 10, 2026'].join('\n');
+  /** fetchPacket and pdfText stubs: each packet file id gets its own bytes and text. */
+  const packetDeps = (texts: Record<number, string>, skipped: Record<number, { skipped: 'too_large' | 'timeout' | 'http'; detail: string }> = {}) => {
+    const fetched: string[] = [];
+    const bytesOf = new Map<Uint8Array, string>();
+    return {
+      fetched,
+      fetchPacket: async (url: string) => {
+        fetched.push(url);
+        const id = Number(/meetingFiles\/(\d+)/.exec(url)![1]);
+        if (skipped[id]) return skipped[id];
+        const b = new Uint8Array([id % 256, 1, 2]);
+        bytesOf.set(b, texts[id] ?? '');
+        return b;
+      },
+      pdfText: async (b: Uint8Array) => bytesOf.get(b) ?? memoText,
+    };
+  };
+  /** The wanted-meetings query, worked out from a tiny table of roll calls and sponsorships (as the SQL would). */
+  const wantedFrom = (rollCalls: { d: string; bill: string; question: string }[], sponsorships: { bill: string; label: string | null }[]): Handler => {
+    const norm = (s: string) => s.replace(/ 0*(\d+)$/, ' $1');
+    const LABEL = /^(Amendment|Reasonable Condition) \d+$/;
+    return [/r\.meeting_date = ANY\(\$2::date\[\]\)/, (p) => {
+      const dates = p[1] as string[];
+      const out = new Set<string>();
+      for (const r of rollCalls) {
+        if (!dates.includes(r.d)) continue;
+        const amendmentOpen = LABEL.test(r.question)
+          && !sponsorships.some((s) => s.bill === r.bill && s.label !== null && norm(s.label) === norm(r.question));
+        const billOpen = !sponsorships.some((s) => s.bill === r.bill && s.label === null);
+        if (amendmentOpen || billOpen) out.add(r.d);
+      }
+      return [...out].map((d) => ({ d }));
+    }];
+  };
+  const run = (db: ReturnType<typeof stubDb>, over: Partial<RefreshDeps> & { meetings?: unknown }) =>
+    runLocalRecordRefresh({ dryRun: false, now: NOW }, deps(db, over));
+  const exceptions = (db: ReturnType<typeof stubDb>) => sql(db, /INSERT INTO essentials\.local_record_exceptions/).map((c) => c.params);
+
+  it('readFeeds lists the packets of the feed years', async () => {
+    const out = await readFeeds(city(), NOW, { fetchJson: async (url) => (/legislation/.test(url) ? [] : packetMeetings({ [D1]: [[17788, '2026-11-17 16:17:02']] })) });
+    expect(out.packets.map((p) => p.fileId)).toEqual([17788]);
+  });
+
+  it('reads a new packet only for a meeting with an unsponsored amendment', async () => {
+    const wanted = wantedFrom(
+      [{ d: D1, bill: 'b1', question: 'Amendment 01' }, { d: D1, bill: 'b1', question: 'Final passage' },
+        { d: D2, bill: 'b2', question: 'Amendment 03' }, { d: D2, bill: 'b2', question: 'Final passage' }],
+      [{ bill: 'b1', label: null }, { bill: 'b2', label: null }, { bill: 'b2', label: 'Amendment 3' }],
+    );
+    const db = stubDb([wanted]);
+    const p = packetDeps({ 17788: FORM, 17709: FORM });
+    const summary = await run(db, { meetings: packetMeetings({ [D1]: [[17788, '2026-11-17 16:17:02']], [D2]: [[17709, '2026-10-30 23:17:02']] }), ...p });
+    expect(p.fetched).toEqual([PACKET_URL(17788)]);
+    expect(summary.cities[0].packetsRead).toBe(1);
+    const q = sql(db, /r\.meeting_date = ANY\(\$2::date\[\]\)/);
+    expect(q).toHaveLength(1);
+    expect(q[0].params[0]).toBe('place:1805860');
+    expect([...(q[0].params[1] as string[])].sort()).toEqual([D2, D1]);
+  });
+
+  it('meetingsWantingPackets compares labels without leading zeros and asks for item-level sponsors', async () => {
+    const db = stubDb([[/r\.meeting_date = ANY\(\$2::date\[\]\)/, () => [{ d: D1 }]]]);
+    const got = await meetingsWantingPackets(db, 'place:1805860', [D1, D2]);
+    expect(got).toEqual(new Set([D1]));
+    const text = db.calls[0].text;
+    expect(text).toMatch(/legislative_sponsorships/);
+    expect(text).toMatch(/amendment_label IS NULL/);
+    expect(text).toMatch(/Amendment\|Reasonable Condition/);
+    expect(text).toMatch(/0\*/); // leading zeros dropped before comparing
+    expect(await meetingsWantingPackets(stubDb(), 'place:1805860', [])).toEqual(new Set());
+  });
+
+  it('does not download a saved packet again unless the city updated it', async () => {
+    const attempt = async (updated: string) => {
+      const db = stubDb([
+        [/r\.meeting_date = ANY\(\$2::date\[\]\)/, () => [{ d: D1 }]],
+        [/max\(fetched_at\)/, () => [{ source_url: PACKET_URL(17788), fetched_at: new Date('2026-11-20T12:00:00Z') }]],
+      ]);
+      const p = packetDeps({ 17788: FORM });
+      await run(db, { meetings: packetMeetings({ [D1]: [[17788, updated]] }), ...p });
+      return p.fetched.length;
+    };
+    expect(await attempt('2026-11-17 16:17:02')).toBe(0);
+    expect(await attempt('2026-11-23 11:17:01')).toBe(1);
+    expect(await attempt('not a date')).toBe(0); // an unreadable date never re-downloads a known file
+  });
+
+  it('a re-downloaded packet marks its saved copy fetched now, so an unchanged file is not downloaded every week', async () => {
+    const db = stubDb([
+      [/r\.meeting_date = ANY\(\$2::date\[\]\)/, () => [{ d: D1 }]],
+      [/max\(fetched_at\)/, () => [{ source_url: PACKET_URL(17788), fetched_at: '2026-11-01T00:00:00Z' }]],
+      [/SELECT id, superseded_by FROM essentials\.local_record_source_documents/, () => [{ id: 'doc-packet', superseded_by: null }]],
+    ]);
+    await run(db, { meetings: packetMeetings({ [D1]: [[17788, '2026-11-17 16:17:02']] }), ...packetDeps({ 17788: FORM }) });
+    const touch = sql(db, /SET fetched_at = now\(\)/);
+    expect(touch).toHaveLength(1);
+    expect(touch[0].params).toEqual(['doc-packet']);
+  });
+
+  it('saves the packet as text, not PDF', async () => {
+    const db = stubDb([[/r\.meeting_date = ANY\(\$2::date\[\]\)/, () => [{ d: D1 }]]]);
+    const uploads: { path: string; type: string; bytes: Uint8Array }[] = [];
+    const storage = { async upload(path: string, bytes: Uint8Array, type: string) { uploads.push({ path, type, bytes }); }, async download() { return memoPdf; } };
+    await run(db, { meetings: packetMeetings({ [D1]: [[17788, '2026-11-17 16:17:02']] }), storage, ...packetDeps({ 17788: FORM }) });
+    const up = uploads.filter((u) => u.path.includes('/packet/'));
+    expect(up).toHaveLength(1);
+    expect(up[0].type).toBe('text/plain');
+    expect(up[0].path.endsWith('.txt')).toBe(true);
+    expect(new TextDecoder().decode(up[0].bytes)).toBe(FORM);
+    const row = sql(db, /INSERT INTO essentials\.local_record_source_documents/).find((c) => c.params[1] === 'packet')!;
+    expect(row.params[2]).toBe(PACKET_URL(17788));
+    expect(row.params[3]).toBe('17788');
+  });
+
+  it('a packet that is too large is skipped and counted, and the run goes on', async () => {
+    const db = stubDb([[/r\.meeting_date = ANY\(\$2::date\[\]\)/, () => [{ d: D1 }]]]);
+    const p = packetDeps({ 17788: FORM }, { 17808: { skipped: 'too_large', detail: 'content-length 90000000' } });
+    const summary = await run(db, { meetings: packetMeetings({ [D1]: [[17808, '2026-11-23 11:17:01'], [17788, '2026-11-17 16:17:02']] }), ...p });
+    expect(p.fetched).toHaveLength(2);
+    expect(summary.cities[0].packetsSkipped).toBe(1);
+    expect(summary.cities[0].packetsRead).toBe(1);
+    expect(summary.cities[0].packetSkips).toEqual([{ url: PACKET_URL(17808), reason: 'too_large', detail: 'content-length 90000000' }]);
+    expect(exceptions(db).filter((e) => String(e[4]).includes('17808'))).toHaveLength(0);
+  });
+
+  it('a packet whose text cannot be extracted, or a fetch that throws, is skipped, not a failed run', async () => {
+    const db = stubDb([[/r\.meeting_date = ANY\(\$2::date\[\]\)/, () => [{ d: D1 }]]]);
+    const summary = await run(db, {
+      meetings: packetMeetings({ [D1]: [[17808, '2026-11-23 11:17:01'], [17788, '2026-11-17 16:17:02']] }),
+      fetchPacket: async (url) => { if (url.includes('17808')) throw new Error('socket hang up'); return new Uint8Array([7]); },
+      pdfText: async (b) => { if (b[0] === 7) throw new Error('bad xref'); return memoText; },
+    });
+    expect(summary.cities[0].packetsSkipped).toBe(2);
+    expect(summary.cities[0].packetSkips.map((s) => s.detail)).toEqual(expect.arrayContaining([expect.stringContaining('socket hang up'), expect.stringContaining('bad xref')]));
+    expect(verbs(db)).toEqual(['BEGIN', 'COMMIT']);
+  });
+
+  it('a packet of a meeting blocked by an open file_changed is not read', async () => {
+    const db = stubDb([
+      [/r\.meeting_date = ANY\(\$2::date\[\]\)/, () => [{ d: D1 }]],
+      [/SELECT subject FROM essentials\.local_record_exceptions/, () => [{ subject: `${D1} ${PACKET_URL(1)}` }]],
+    ]);
+    const p = packetDeps({ 17788: FORM });
+    await run(db, { meetings: packetMeetings({ [D1]: [[17788, '2026-11-17 16:17:02']] }), ...p });
+    expect(p.fetched).toHaveLength(0);
+  });
+
+  it('a packet sponsor is written for a subject with nothing stored', async () => {
+    const db = stubDb([[/r\.meeting_date = ANY\(\$2::date\[\]\)/, () => [{ d: D1 }]]]);
+    const summary = await run(db, { meetings: packetMeetings({ [D1]: [[17788, '2026-11-17 16:17:02']] }), ...packetDeps({ 17788: FORM }) });
+    const rows = sql(db, /INTO essentials\.legislative_sponsorships/).filter((c) => c.params.includes('packet'));
+    expect(rows).toHaveLength(1);
+    expect(rows[0].params).toEqual(['place:1805860', 'bill1', 'Amendment 01', 'p-piedmont-smith', 'sponsor', 'Piedmont-Smith', 'Submitted by: Cm. Piedmont-Smith', 'packet', 'doc-new']);
+    expect(summary.cities[0].exceptions.sponsor_unresolved).toBe(0);
+  });
+
+  it('a packet sponsor that matches the stored row is kept as stored and counted', async () => {
+    const db = stubDb([
+      [/r\.meeting_date = ANY\(\$2::date\[\]\)/, () => [{ d: D1 }]],
+      [/SELECT politician_id, role FROM essentials\.legislative_sponsorships/, (p) => (p[1] === 'Amendment 01' ? [{ politician_id: 'p-piedmont-smith', role: 'sponsor' }] : [])],
+    ]);
+    const summary = await run(db, { meetings: packetMeetings({ [D1]: [[17788, '2026-11-17 16:17:02']] }), ...packetDeps({ 17788: FORM }) });
+    expect(sql(db, /INTO essentials\.legislative_sponsorships/).filter((c) => c.params.includes('packet'))).toHaveLength(0);
+    expect(summary.cities[0].sponsorshipsKept).toBe(1);
+  });
+
+  it('lines the packet reader deliberately ignores are counted by reason, not raised', async () => {
+    const db = stubDb([[/r\.meeting_date = ANY\(\$2::date\[\]\)/, () => [{ d: D1 }]]]);
+    const text = `${FORM}\n\nAMENDMENT FORM\nAmendment #: 02\nSubmitted by: Mr. Nobody\nCouncil Sponsor: N/A - staff\n`;
+    const summary = await run(db, { meetings: packetMeetings({ [D1]: [[17788, '2026-11-17 16:17:02']] }), ...packetDeps({ 17788: text }) });
+    expect(summary.cities[0].packetIgnored).toEqual({ nested: 0, no_title: 1, withdrawn: 0, not_applicable: 1 });
+    expect(exceptions(db).filter((e) => String(e[4]).includes('Nobody'))).toHaveLength(0);
+  });
+
+  it('without a fetchPacket dependency no packet is read', async () => {
+    const db = stubDb([[/r\.meeting_date = ANY\(\$2::date\[\]\)/, () => [{ d: D1 }]]]);
+    const summary = await run(db, { meetings: packetMeetings({ [D1]: [[17788, '2026-11-17 16:17:02']] }) });
+    expect(summary.cities[0].packetsRead).toBe(0);
+    expect(sql(db, /r\.meeting_date = ANY/)).toHaveLength(0);
+  });
+});
+
+describe('packetSponsorFindings', () => {
+  const doc = { url: 'https://x/17788', fileId: 17788 };
+  it('ties a form to its item, as a packet finding', () => {
+    const r = packetSponsorFindings('Ordinance #: 2026-28\nAmendment #: 01\nSubmitted by: Cm. Piedmont-Smith\n', doc, '2026-11-18', 'doc-1');
+    expect(r.problems).toEqual([]);
+    expect(r.findings).toHaveLength(1);
+    expect(r.findings[0]).toMatchObject({ itemNumber: 'Ord 2026-28', label: 'Amendment 01', date: '2026-11-18', sourceKind: 'packet', sourceDocumentId: 'doc-1', sourceUrl: 'https://x/17788' });
+  });
+  it('a form with no provable item is one no_item problem, named for the packet', () => {
+    const r = packetSponsorFindings('Amendment #: 01\nSubmitted by: Cm. Piedmont-Smith\n', doc, '2026-11-18', null);
+    expect(r.findings).toEqual([]);
+    expect(r.problems).toHaveLength(1);
+    expect(r.problems[0].subject).toMatch(/^2026-11-18 packet 17788 \/ Amendment 01 [0-9a-f]{8}$/);
+    expect(r.problems[0].detail).toEqual({ reason: 'no_item', sentence: 'Submitted by: Cm. Piedmont-Smith', url: 'https://x/17788' });
+  });
+  it('one label and name tied to two items gives one exception, not two', () => {
+    const text = [
+      'Ordinance #: 2026-28', 'Amendment #: 01', 'Submitted by: Cm. Piedmont-Smith', '', '', '', '', '', '', '', '',
+      'Ordinance #: 2026-29', 'Amendment #: 01', 'Submitted by: Cm. Piedmont-Smith',
+    ].join('\n');
+    const r = packetSponsorFindings(text, doc, '2026-11-18', null);
+    expect(r.findings).toEqual([]);
+    expect(r.problems).toHaveLength(1);
+  });
+});
+
+describe('fetchPacketBytes', () => {
+  afterEach(() => { vi.unstubAllGlobals(); });
+  const streamOf = (chunks: number[], size: number) => new ReadableStream<Uint8Array>({
+    start(c) { for (const _ of chunks) c.enqueue(new Uint8Array(size)); c.close(); },
+  });
+
+  it('returns the bytes with the browser User-Agent and gzip', async () => {
+    const seen: any[] = [];
+    vi.stubGlobal('fetch', async (url: string, init: any) => { seen.push(init); return new Response(new Uint8Array([1, 2, 3])); });
+    expect(await fetchPacketBytes('https://x/1')).toEqual(new Uint8Array([1, 2, 3]));
+    expect(seen[0].headers['User-Agent']).toMatch(/Mozilla/);
+    expect(seen[0].headers['Accept-Encoding']).toBe('gzip');
+  });
+  it('a declared length over the cap is skipped without reading the body', async () => {
+    let pulled = 0;
+    const body = new ReadableStream<Uint8Array>({ pull(c) { pulled++; c.enqueue(new Uint8Array(10)); } });
+    vi.stubGlobal('fetch', async () => new Response(body, { headers: { 'content-length': '1000' } }));
+    const r = await fetchPacketBytes('https://x/1', { maxBytes: 100 });
+    expect(r).toMatchObject({ skipped: 'too_large' });
+    expect(pulled).toBeLessThanOrEqual(1);
+  });
+  it('a body that grows past the cap is cut off and skipped', async () => {
+    vi.stubGlobal('fetch', async () => new Response(streamOf([1, 1, 1, 1], 40)));
+    expect(await fetchPacketBytes('https://x/1', { maxBytes: 100 })).toMatchObject({ skipped: 'too_large' });
+  });
+  it('a slow server is a timeout', async () => {
+    vi.stubGlobal('fetch', (_u: string, init: any) => new Promise((_res, rej) => {
+      init.signal.addEventListener('abort', () => rej(new DOMException('aborted', 'AbortError')));
+    }));
+    expect(await fetchPacketBytes('https://x/1', { timeoutMs: 20 })).toMatchObject({ skipped: 'timeout' });
+  });
+  it('an HTTP error or a network error is http', async () => {
+    vi.stubGlobal('fetch', async () => new Response('no', { status: 404 }));
+    expect(await fetchPacketBytes('https://x/1')).toMatchObject({ skipped: 'http', detail: expect.stringContaining('404') });
+    vi.stubGlobal('fetch', async () => { throw new TypeError('fetch failed'); });
+    expect(await fetchPacketBytes('https://x/1')).toMatchObject({ skipped: 'http', detail: expect.stringContaining('fetch failed') });
   });
 });
