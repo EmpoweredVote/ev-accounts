@@ -299,7 +299,10 @@ export async function runPackets(ctx: PacketRunContext, deps: FirstLoadDeps): Pr
   const refused = packetGateBlockers(prior as PacketSpotCheckFile, fresh, (readJson(rowsPath) as { hash?: string }).hash ?? null, hash);
   if (refused.length) return { refused };
   if (!deps.connect || !deps.storage) throw new Error('--apply --packets needs a database connection and storage');
-  return { packetsApplied: await applyPackets(city, read, texts, toWrite, runExceptions, deps, now) };
+  // An exception on a subject that is stored by now is not recorded: the owner may have settled it, and recording it
+  // again would reopen it. The report above still lists it. A packet-file subject (a no_item line) is never stored.
+  const toRecord = runExceptions.filter((e) => !stored.has(subjectKey(e.subject)));
+  return { packetsApplied: await applyPackets(city, read, texts, toWrite, toRecord, deps, now) };
 }
 
 /** Everything that stops --apply --packets. Same wording style as the sponsor gate in first-load.ts. */

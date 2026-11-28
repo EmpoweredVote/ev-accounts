@@ -1441,6 +1441,36 @@ describe('runFirstLoad --packets', () => {
     expect(inserts).toHaveLength(1);
   });
 
+  it('--apply --packets does not record an exception on a subject that is already stored; the report still lists it (F2)', async () => {
+    // Ord 2026-28 / Amendment 03 is stored (an owner may have settled its exception): the two forms that disagree on
+    // it are listed in the report, and apply records only the packet-file no_item line.
+    const stored = [...await storedNow(), { number: 'Ord 2026-28', amendment_label: 'Amendment 3' }];
+    const NO_ITEM = ['AMENDMENT FORM', 'Amendment #: 04', 'Submitted by: Cm. Daily', 'Date: October 1, 2026'].join('\n');
+    const text = [NO_ITEM, FORM('02', 'Zulich'), FORM('03', 'Rollo'), FORM('03', 'Ruff')].join('\n\n\n');
+    const pkt = new Uint8Array([8, 8, 8]);
+    const over = (connect: FirstLoadDeps['connect']): Partial<FirstLoadDeps> => ({
+      fetchPacket: async () => pkt, pdfText: async (b: Uint8Array) => (b === pkt ? text : memoText), connect,
+    });
+    const s = setup();
+    await runFirstLoad(base(s, { packets: true, packetSeed: 5 }), pdeps(stored, over(async () => { throw new Error('db touched'); })));
+    const report = readFileSync(path.join(s.out, 'packet-report.md'), 'utf8');
+    expect(report).toContain('sponsor_disagrees: Ord 2026-28 / Amendment 03');
+    fillPackets(s.out, 'match');
+    const recorded: unknown[][] = [];
+    const db = packetDb(null, []);
+    const capture = {
+      ...db,
+      async query(q: string, params: unknown[] = []) {
+        if (/INSERT INTO essentials\.local_record_exceptions/.test(q)) recorded.push(params);
+        return db.query(q, params);
+      },
+    };
+    const r = await runFirstLoad(base(s, { apply: true, packets: true }), pdeps(stored, over(async () => capture)));
+    expect(r.refused).toBeUndefined();
+    expect(recorded.map((p) => p[2])).toEqual(['sponsor_unresolved']);
+    expect(r.packetsApplied).toMatchObject({ exceptions: 1 });
+  });
+
   it('--apply --packets writes the new row with its packet saved as text, and never touches votes', async () => {
     const stored = await storedNow();
     const s = setup();
