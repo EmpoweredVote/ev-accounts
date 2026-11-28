@@ -211,10 +211,12 @@ export async function writeSponsorships(
   runId: string,
   rows: Sponsorship[],
   opts: { subjectsRead: Set<string> },
-): Promise<{ written: number; unknownItems: number; dropped: number }> {
+): Promise<{ written: number; unknownItems: number; dropped: number; keptStored: number }> {
   let written = 0;
   let unknownItems = 0;
   let dropped = 0;
+  // Packet-only subjects already stored with the same members: left exactly as stored (a packet never rewrites a row).
+  let keptStored = 0;
 
   const bySubject = new Map<string, { itemNumber: string; label: string | null; rows: Sponsorship[] }>();
   for (const r of rows) {
@@ -285,6 +287,12 @@ export async function writeSponsorships(
         });
         continue;
       }
+      // Only packets read this subject and a row is already stored with the same members: keep the stored row as it
+      // is (its sentence, source and document stay those of the governing source). Never an INSERT or UPDATE.
+      if (storedSet.length > 0 && group.rows.length > 0 && group.rows.every((r) => r.sourceKind === 'packet')) {
+        keptStored++;
+        continue;
+      }
     }
 
     const count = new Map<string, number>();
@@ -331,5 +339,5 @@ export async function writeSponsorships(
       });
     }
   }
-  return { written, unknownItems, dropped };
+  return { written, unknownItems, dropped, keptStored };
 }

@@ -15,6 +15,11 @@ Fetched 2026-11-26.
 - `minutes/2023-04-19-page3.runs.json`: the positioned text runs (`extractPdfItems`) of page 3 of the 2023-04-19 Regular
   Session minutes (OnBoard meeting file 12969, https://bloomington.in.gov/onboard/meetingFiles/12969/download),
   verbatim. The margin heading "Vote to adopt" starts 2.8 character widths after the body text ends.
+- `minutes/2026-03-25.txt`: the 2026-03-25 Regular Session Minutes ("2026.03.25.RS.mins.revised.signed.pdf", OnBoard
+  meeting file 17469, https://bloomington.in.gov/onboard/meetingFiles/17469/download, fetched 2026-11-28), as layout text
+  made with the project's `minutesTextFromPdf`, kept to PDF pages 3-5 only: the motion that opens Ord 2026-06 (page 3)
+  and "Reasonable Condition #5: This Reasonable Condition 05 is sponsored by Councilmember Zulich." (pages 4-5), a
+  condition heading printed with no "Synopsis". The pages hold no Zoom details; nothing is changed.
 - `packets/*.txt`: City of Bloomington Common Council meeting packets (public city records, OnBoard meeting files
   `https://bloomington.in.gov/onboard/meetingFiles/<id>/download`, fetched 2026-11-28), as layout text made with the
   project's own `extractPdfItems` + `layoutLines` (what `minutesTextFromPdf` gives), kept to the listed PDF pages only. The

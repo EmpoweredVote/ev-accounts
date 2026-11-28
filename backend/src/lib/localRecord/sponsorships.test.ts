@@ -146,6 +146,20 @@ describe('resolveSponsorships', () => {
     expect(problems.map((p) => p.cause)).toEqual(['sponsor_disagrees']);
   });
 
+  it('two packet files naming different members for one label disagree', () => {
+    const base = { itemNumber: 'Ord 2026-06', label: 'Amendment 01', sourceKind: 'packet' as const };
+    const { sponsorships, problems } = resolveSponsorships(
+      [
+        finding({ ...base, sourceDocumentId: 'doc-packet-1', names: [['Rollo', 'sponsor']] }),
+        finding({ ...base, sourceDocumentId: 'doc-packet-2', names: [['Flaherty', 'sponsor']] }),
+      ],
+      names,
+      terms,
+    );
+    expect(sponsorships).toEqual([]);
+    expect(problems).toEqual([expect.objectContaining({ cause: 'sponsor_disagrees', subject: 'Ord 2026-06 / Amendment 01' })]);
+  });
+
   it('a packet finding never governs over another source', () => {
     const base = { itemNumber: 'Ord 2026-06', label: 'Amendment 01' };
     const { sponsorships } = resolveSponsorships(

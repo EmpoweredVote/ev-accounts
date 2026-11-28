@@ -263,6 +263,16 @@ export function itemSponsorSentencesFromSynopsis(synopsis: string): SponsorSente
 // Group 1 is set for a sub-amendment heading ("Amendment A to Amendment 01 Synopsis:"). Its sponsors are not
 // Amendment 01's, and the record has no label for a sub-amendment, so it never ties to an item (see `nested`).
 const HEADING = /\b((?:Sub-?amendment|Amendment|Reasonable Condition|RC)\s+#?[0-9A-Za-z]+\s+to\s+)?(Amendment|Reasonable Condition|RC)\s+#?([0-9Oo]+)(?:\s+\(?revised\)?)?\s+Synopsis\s*:/gi;
+// The same heading printed with no "Synopsis" ("Reasonable Condition #5: This Reasonable Condition 05 is sponsored by
+// Councilmember Zulich.", 2026-03-25 minutes). Only at the start of the text or of a sentence (after ". " "? " "! "),
+// never mid-sentence ("adopted as Amendment 01: the ..."), and only with text after the colon. "RC" alone is not read
+// here. The groups are HEADING's, so a sub-amendment ("Amendment A to Amendment 01:") is still nested.
+const BARE_HEADING =
+  /(?<=^|[.!?]["”’)]?\s)((?:Sub-?amendment|Amendment|Reasonable Condition|RC)\s+#?[0-9A-Za-z]+\s+to\s+)?(Amendment|Reasonable Condition)\s+#?([0-9Oo]+)(?:\s+\(?revised\)?)?\s*:(?=\s*\S)/gi;
+
+/** Every synopsis heading, with or without "Synopsis", in text order (the two forms never overlap). */
+const headingsOf = (flat: string): RegExpMatchArray[] =>
+  [...flat.matchAll(HEADING), ...flat.matchAll(BARE_HEADING)].sort((a, b) => a.index! - b.index!);
 
 interface LocatedSentence extends SponsorSentence {
   /** Where the label's heading starts in the collapsed text. */
@@ -272,7 +282,7 @@ interface LocatedSentence extends SponsorSentence {
 }
 
 function documentSentences(flat: string): LocatedSentence[] {
-  const headings = [...flat.matchAll(HEADING)];
+  const headings = headingsOf(flat);
   const out: LocatedSentence[] = [];
   headings.forEach((h, k) => {
     const nested = h[1] !== undefined;
