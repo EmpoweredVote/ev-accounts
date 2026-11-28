@@ -1,0 +1,32 @@
+{
+  "fips": "18075", "county": "Jay", "read": "2026-11-28", "website": "https://jaycounty.net",
+  "sources": {
+    "commissioners": "jaycounty.net/plugins/content/content.php?content.25 (Commissioners): \"Chad Aker / Vice President\", \"Duane Monroe / President\", \"Doug Horn / Drainage Board, President\" (the page gives no districts; districts are the ones each won)",
+    "council": "jaycounty.net/plugins/content/content.php?content.28 (County Council): \"Faron Parr / District 3\", \"Harold Towell / District 2\", \"Michael Brewster / At-Large\", \"Matt Minnich / At-Large\", \"Cindy Bracy / District 4\", \"Randy May / District 1\", \"Bryan Alexander / At-Large\"",
+    "office": "the office's own page, jaycounty.net/plugins/content/content.php?content.N, which names the officeholder first",
+    "sheriff": "jaycountysheriff.com: \"Sheriff: Larry \\\"Ray\\\" Newton Jr\"",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"58th Judicial Circuit ( Jay County) / Prosecutor: Wesley A. Schemenaur\""
+  },
+  "seats": [
+    { "kind": "commissioner", "district": "Middle", "holder": "Chad Aker", "src": "commissioners" },
+    { "kind": "commissioner", "district": "North", "holder": "Doug Horn", "src": "commissioners" },
+    { "kind": "commissioner", "district": "South", "holder": "Duane Monroe", "src": "commissioners" },
+    { "kind": "council", "district": "1", "holder": "Randy May", "src": "council" },
+    { "kind": "council", "district": "2", "holder": "Harold Towell", "alt": ["Harold A Towell"], "src": "council" },
+    { "kind": "council", "district": "3", "holder": "Faron Parr", "alt": ["Faron D Parr"], "src": "council" },
+    { "kind": "council", "district": "4", "holder": "Cindy Bracy", "alt": ["Cindy Gagle Bracy"], "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Michael Brewster", "alt": ["Michael E Brewster"], "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Bryan Alexander", "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Matt Minnich", "src": "council" },
+    { "kind": "assessor", "holder": "Robin Alberson", "src": "office", "quote": "content.20 (Assessor's Office): \"Robin Alberson\"" },
+    { "kind": "auditor", "holder": "Emily Franks", "alt": ["Emily J Franks"], "src": "office", "quote": "content.21: \"Emily Franks / Auditor\"" },
+    { "kind": "clerk", "holder": "Missy Elliott", "alt": ["Missy Eads Elliott"], "src": "office", "quote": "content.24: \"Missy Elliott / Clerk, Jay Circuit & Superior Court\"" },
+    { "kind": "coroner", "holder": "Brayden Fields", "src": "office", "quote": "content.27: \"Brayden Fields / Coroner\"" },
+    { "kind": "recorder", "holder": "Angie Byrum", "how": "appointed", "src": "office",
+      "quote": "content.34 (Recorder's Office): \"Angie Byrum / Jay County Recorder / ... / Expiration of Term: 12-31-2026\"; the 2022 winner was Melanie J Upp (the page does not say why she left). Byrum also won the seat on 2026-11-03 for the 2027 term" },
+    { "kind": "sheriff", "holder": "Larry Ray Newton", "alt": ["Larry \"Ray\" Newton Jr.", "Ray Newton"], "src": "office", "quote": "content.35: \"Larry Ray Newton / Sheriff\"; jaycountysheriff.com: \"Sheriff: Larry \\\"Ray\\\" Newton Jr\"" },
+    { "kind": "surveyor", "holder": "Bradley A. Daniels", "alt": ["Bradley A Daniels"], "src": "office", "quote": "content.37 (Surveyor): \"Bradley A. Daniels\"" },
+    { "kind": "treasurer", "holder": "Jonelle Foreman", "src": "office", "quote": "content.39 (Treasurer's Office): \"Jonelle Foreman\"" },
+    { "kind": "prosecutor", "holder": "Wesley A. Schemenaur", "src": "prosecutor" }
+  ]
+}

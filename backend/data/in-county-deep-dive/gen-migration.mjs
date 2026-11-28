@@ -103,7 +103,7 @@ const splitName = (full) => {
   return { first: w[0], last: w[w.length - 1] };
 };
 
-const out = { header: [], pre: [], gov: [], chambers: [], districts: [], offices: [], people: [], terms: [], seat: [], post: [], plan: new Set(), namesakes: [], existing: [] };
+const out = { header: [], pre: [], gov: [], chambers: [], districts: [], offices: [], people: [], terms: [], seat: [], post: [], plan: new Set(), namesakes: [], existing: [], names: [] };
 const names = [];
 for (const file of files) {
   const c = JSON.parse(readFileSync(file, 'utf8'));
@@ -126,7 +126,8 @@ for (const file of files) {
   for (const s of c.seats) {
     if (!want.some((r) => r.kind === s.kind && r.district === (s.district ?? ''))) die(`${C}: ${s.kind} ${s.district ?? ''} is not a seat in roster.json`);
   }
-  if (atLarge.length !== 3) die(`${C}: ${atLarge.length} at-large seats`);
+  const wantAtLarge = want.some((r) => r.kind === 'council' && r.district === 'At Large') ? 3 : 0;   // St. Joseph: none
+  if (atLarge.length !== wantAtLarge) die(`${C}: ${atLarge.length} at-large seats, expected ${wantAtLarge}`);
 
   out.pre.push(`  -- ${C}
   SELECT count(*) INTO n FROM essentials.governments WHERE (state = 'IN' AND geo_id = '${fips}') AND id <> '${govId}';
@@ -160,9 +161,12 @@ for (const file of files) {
       title = chamber = 'Council - At Large'; nf = `${C} County Council`;
       dLabel = 'At-Large'; dId = 'At Large'; mtfcc = 'G4020'; geo = fips; dKey = 'council|at-large';
     } else if (s.kind === 'council') {
-      if (!/^\d$/.test(s.district)) die(`${C}: council district ${s.district} is not a digit — map it to the X0062 number first`);
+      // A county that names its districts by letter (St. Joseph A-I) maps each to the X0062 number in "council_map",
+      // taken from the state layer's own CountyCouncil field; the title keeps the county's letter.
+      const num = /^\d$/.test(s.district) ? s.district : c.council_map?.[s.district];
+      if (!num || !/^\d$/.test(num)) die(`${C}: council district ${s.district} is not a digit and "council_map" does not map it to an X0062 number`);
       title = chamber = `Council - District ${s.district}`; nf = `${C} County Council`;
-      dLabel = `District ${s.district}`; dId = s.district; mtfcc = 'X0062'; geo = `${fips}0000${s.district}`; dKey = `council|${s.district}`;
+      dLabel = `District ${s.district}`; dId = s.district; mtfcc = 'X0062'; geo = `${fips}0000${num}`; dKey = `council|${s.district}`;
     } else {
       title = chamber = k.title; nf = `${C} County Countywide Elected Officials`;
       dLabel = `${C} County ${k.title}`; dId = ''; mtfcc = 'G4020'; geo = fips; dKey = `officer|${s.kind}`;
@@ -186,7 +190,10 @@ for (const file of files) {
     out.plan.add(hp.id);
     decisions.push(`${(s.kind + ' ' + (s.district ?? '')).trim()}: ${s.holder} — ${wasElected ? `the ${r.elected_year} winner` : `NOT the ${r.elected_year} winner (${elected.map((w) => w.name).join(' / ')}); ${how}: ${s.quote}`}`);
     const src = `${c.website.replace(/^https?:\/\//, '')} (read ${c.read}): ${c.sources[s.src]}${s.quote ? `; ${s.quote}` : ''}.${wasElected ? ` Elected ${r.elected_year} (Indiana Election Division, certified).` : ''} Start of tenure not dated. (${slot})`;
-    out.terms.push(`  ('${officeId}'::uuid, '${hp.id}'::uuid, ${q(how)}, ${q(src)})`);
+    // A start date only when the county's own page states one ("start" + "start_quote"); otherwise open-ended, 'unknown'.
+    if (s.start && (!/^\d{4}-\d{2}-\d{2}$/.test(s.start) || !s.start_quote)) die(`${C} ${s.kind}: "start" must be YYYY-MM-DD with a "start_quote"`);
+    const termSrc = s.start ? src.replace('Start of tenure not dated.', `Term start from the county page: ${s.start_quote}.`) : src;
+    out.terms.push(`  ('${officeId}'::uuid, '${hp.id}'::uuid, ${s.start ? `DATE '${s.start}'` : 'NULL::date'}, '${s.start ? 'day' : 'unknown'}', ${q(how)}, ${q(termSrc)})`);
 
     // January 2027: the 2026 winner, if someone else.
     let next = null;
@@ -215,6 +222,7 @@ for (const file of files) {
 
   for (const p of people.values()) {
     const { first, last } = splitName(p.full);
+    out.names.push({ first, last });
     out.people.push(`  ('${p.id}'::uuid, ${q(p.full)}, ${q(first)}, ${q(last)}, ${arr(p.alts.filter((a, i, all) => !sameText(a, p.full) && all.findIndex((b) => sameText(a, b)) === i))}, ${q(`${p.src} (${slot}, ${C} County IN)`)})`);
   }
 
@@ -283,7 +291,9 @@ ${out.pre.join('\n')}
   -- 🔴 NAMESAKES: no ACTIVE politician outside this file carries one of these names. A match is not an identity
   --    (backend/migrations/CLAUDE.md "Namesakes reach production"); resolve it in the county file first.
   SELECT count(*) INTO n FROM essentials.politicians p
-   WHERE p.is_active AND lower(p.full_name) IN (SELECT lower(x) FROM (VALUES ${[...out.people].map((r) => `(${r.match(/'[0-9a-f-]{36}'::uuid, ('(?:[^']|'')*')/)[1]})`).join(', ')}) AS v(x))
+   WHERE p.is_active AND (lower(p.full_name) IN (SELECT lower(x) FROM (VALUES ${[...out.people].map((r) => `(${r.match(/'[0-9a-f-]{36}'::uuid, ('(?:[^']|'')*')/)[1]})`).join(', ')}) AS v(x))
+          -- the duplicate-name trigger ignores middle initials; so does this (first + last name)
+          OR (lower(p.first_name), lower(p.last_name)) IN (SELECT lower(f), lower(l) FROM (VALUES ${out.names.map((x) => `(${q(x.first)}, ${q(x.last)})`).join(', ')}) AS w(f, l)))
      AND p.id NOT IN (${[...out.plan, ...out.namesakes.map((x) => x.id)].map((id) => `'${id}'::uuid`).join(', ')});
   IF n <> 0 THEN RAISE EXCEPTION '${slot} pre: % active politician(s) elsewhere share a name with this file — check them before seating', n; END IF;
 ${out.namesakes.map((x) => `  -- known namesake, a different person: ${x.why}
@@ -333,9 +343,9 @@ ${blockA(`opens ${out.terms.length} undated terms on brand-new offices and queue
 
 -- ─── 3. Terms ───
 INSERT INTO essentials.office_terms (office_id, politician_id, term_start, start_precision, how_started, source)
-SELECT v.oid, v.pid, NULL, 'unknown', v.how, v.src FROM (VALUES
+SELECT v.oid, v.pid, v.ts, v.prec, v.how, v.src FROM (VALUES
 ${out.terms.join(',\n')}
-) AS v(oid, pid, how, src) WHERE NOT EXISTS (SELECT 1 FROM essentials.office_terms t WHERE t.office_id = v.oid AND t.politician_id = v.pid);
+) AS v(oid, pid, ts, prec, how, src) WHERE NOT EXISTS (SELECT 1 FROM essentials.office_terms t WHERE t.office_id = v.oid AND t.politician_id = v.pid);
 
 ${out.seat.join('\n\n')}
 

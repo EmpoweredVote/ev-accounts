@@ -69,9 +69,16 @@ for (const year of ['2022', '2024', '2026']) {
         seat.title[year] = race.OFFICE_TITLE;
         seat.seats[year] = Number(race.NumofSeats);
         const cands = [].concat(race.Candidates?.Candidate ?? []);
-        const winners = cands.filter((x) => x.isWinner === 'T');
-        if (winners.length !== Number(race.NumofSeats)) {
-          anomalies.push(`${year} ${c.county} ${key}: ${winners.length} winner(s) for ${race.NumofSeats} seat(s) in ${JSON.stringify(race.OFFICE_TITLE)}`);
+        let winners = cands.filter((x) => x.isWinner === 'T');
+        // A district seat elects ONE (at-large: three). Several 2022 county files carry NumofSeats 7 or 9 on a district
+        // race and flag two "winners" (St. Joseph A/B/E/H, Pulaski, Spencer, Washington) — measured 2026-11-28. Keep the
+        // top vote-getter(s) among the flagged winners and record the correction; never silently.
+        const seatsHere = kind === 'council' && district === 'At Large' ? 3 : (kind === 'commissioner' || kind === 'council') && district !== '?' && !key.includes('|?') ? 1 : Number(race.NumofSeats);
+        if (winners.length !== seatsHere) {
+          const pool = winners.length > seatsHere ? winners : cands;
+          const kept = [...pool].sort((a, b) => Number(b.TOTAL) - Number(a.TOTAL)).slice(0, seatsHere);
+          anomalies.push(`${year} ${c.county} ${key}: ${winners.length} flagged winner(s) for ${race.NumofSeats} stated seat(s) in ${JSON.stringify(race.OFFICE_TITLE)} — kept top ${seatsHere} by votes: ${kept.map((x) => `${x.NAME_ON_BALLOT} ${x.TOTAL}`).join(', ')}`);
+          winners = kept;
         }
         const person = (x) => ({ name: x.NAME_ON_BALLOT, party: x.PARTY, votes: x.TOTAL });
         seat.won[year] = [...(seat.won[year] ?? []), ...winners.map(person)];
