@@ -63,7 +63,7 @@ function stubDb(handlers: Handler[] = []) {
     [/SELECT subject FROM essentials\.local_record_exceptions/, () => []],
     [/SELECT id FROM essentials\.legislative_bills/, () => [{ id: 'bill1' }]],
     // Sponsors already stored for an item or amendment.
-    [/SELECT politician_id, role FROM essentials\.legislative_sponsorships/, () => []],
+    [/SELECT politician_id, role, amendment_label FROM essentials\.legislative_sponsorships/, () => []],
     // Open sponsor exceptions (read before and after the sponsorship write).
     [/SELECT cause, subject, detail FROM essentials\.local_record_exceptions/, () => []],
     [/SELECT id, superseded_by FROM essentials\.local_record_source_documents/, () => []],
@@ -632,7 +632,7 @@ describe('council sponsorships', () => {
     // The open sponsor exceptions: none before the write, the one it recorded after.
     let reads = 0;
     const db = stubDb([
-      [/SELECT politician_id, role FROM essentials\.legislative_sponsorships/, () => [{ politician_id: 'p-ruff', role: 'sponsor' }]],
+      [/SELECT politician_id, role, amendment_label FROM essentials\.legislative_sponsorships/, () => [{ politician_id: 'p-ruff', role: 'sponsor' }]],
       [/SELECT cause, subject, detail FROM essentials\.local_record_exceptions/, () =>
         ++reads === 1 ? [] : [{ cause: 'sponsor_disagrees', subject: 'Ord 2026-28 / Amendment 77', detail: { stored: ['p-ruff'] } }]],
     ]);
@@ -875,7 +875,7 @@ describe('council packets in the weekly run', () => {
   it('a packet sponsor that matches the stored row is kept as stored and counted', async () => {
     const db = stubDb([
       [/r\.meeting_date = ANY\(\$2::date\[\]\)/, () => [{ d: D1 }]],
-      [/SELECT politician_id, role FROM essentials\.legislative_sponsorships/, (p) => (p[1] === 'Amendment 01' ? [{ politician_id: 'p-piedmont-smith', role: 'sponsor' }] : [])],
+      [/SELECT politician_id, role, amendment_label FROM essentials\.legislative_sponsorships/, (p) => (p[1] === 'Amendment 01' ? [{ politician_id: 'p-piedmont-smith', role: 'sponsor' }] : [])],
     ]);
     const summary = await run(db, { meetings: packetMeetings({ [D1]: [[17788, '2026-11-17 16:17:02']] }), ...packetDeps({ 17788: FORM }) });
     expect(sql(db, /INTO essentials\.legislative_sponsorships/).filter((c) => c.params.includes('packet'))).toHaveLength(0);

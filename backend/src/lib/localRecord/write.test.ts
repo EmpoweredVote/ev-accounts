@@ -460,4 +460,58 @@ describe('writeSponsorships', () => {
     await writeSponsorships(db, 'place:1', 'run1', [sp({ label: 'Amendment 01', sourceDocumentId: null })], { subjectsRead: new Set() });
     expect(exceptions(db)[0].subject).toBe('Ord 2025-41 / Amendment 01');
   });
+
+  /** Stored rows with their labels; the stored-sponsor read is answered as its SQL would: exact unless it normalises. */
+  function labelledDb(stored: { bill: string; label: string | null; politician_id: string; role: string }[]) {
+    const calls: { text: string; params: unknown[] }[] = [];
+    const norm = (l: unknown) => String(l ?? '').replace(/ 0*([0-9]+)$/, ' $1');
+    return {
+      calls,
+      async query(text: string, params: unknown[] = []) {
+        calls.push({ text, params });
+        if (/FROM essentials.legislative_bills/.test(text)) return { rows: [{ id: 'bill6' }], rowCount: 1 };
+        if (/FROM essentials.legislative_sponsorships/.test(text)) {
+          const same = /regexp_replace/.test(text) ? (l: unknown) => norm(l) === norm(params[1]) : (l: unknown) => String(l ?? '') === String(params[1] ?? '');
+          const rows = stored.filter((r) => r.bill === params[0] && same(r.label))
+            .map((r) => ({ politician_id: r.politician_id, role: r.role, amendment_label: r.label }));
+          return { rows, rowCount: rows.length };
+        }
+        if (/SELECT subject FROM essentials.local_record_exceptions/.test(text)) return { rows: [], rowCount: 0 };
+        return { rows: [{ id: 'row1' }], rowCount: 1 };
+      },
+    } as any;
+  }
+
+  it('compares labels without padding: a stored "Amendment 1" is the same subject as a read "Amendment 01" (F8)', async () => {
+    const db = labelledDb([{ bill: 'bill6', label: 'Amendment 1', politician_id: 'pA', role: 'sponsor' }]);
+    const r = await writeSponsorships(
+      db, 'place:1', 'run1',
+      [sp({ itemNumber: 'Ord 2026-06', label: 'Amendment 01', politicianId: 'pA', sourceKind: 'packet', sourceDocumentId: 'doc-packet' })],
+      { subjectsRead: new Set() },
+    );
+    expect(r).toEqual({ written: 0, unknownItems: 0, dropped: 0, keptStored: 1 });
+    expect(upserts(db)).toHaveLength(0);
+  });
+
+  it('a different member under the padded label is a disagreement, not a second row (F8)', async () => {
+    const db = labelledDb([{ bill: 'bill6', label: 'Reasonable Condition 05', politician_id: 'pA', role: 'sponsor' }]);
+    const r = await writeSponsorships(
+      db, 'place:1', 'run1',
+      [sp({ itemNumber: 'Ord 2026-06', label: 'Reasonable Condition 5', politicianId: 'pB', sourceKind: 'minutes' })],
+      { subjectsRead: new Set() },
+    );
+    expect(r.written).toBe(0);
+    expect(upserts(db)).toHaveLength(0);
+    expect(exceptions(db)).toEqual([expect.objectContaining({ cause: 'sponsor_disagrees', subject: 'Ord 2026-06 / Reasonable Condition 5' })]);
+  });
+
+  it('the same members under the padded label are written onto the stored label, never as a twin row (F8)', async () => {
+    const db = labelledDb([{ bill: 'bill6', label: 'Amendment 1', politician_id: 'pA', role: 'sponsor' }]);
+    await writeSponsorships(
+      db, 'place:1', 'run1',
+      [sp({ itemNumber: 'Ord 2026-06', label: 'Amendment 01', politicianId: 'pA', sourceKind: 'minutes' })],
+      { subjectsRead: new Set() },
+    );
+    expect(upserts(db).map((c: any) => c.params[2])).toEqual(['Amendment 1']);
+  });
 });

@@ -270,13 +270,19 @@ export async function writeSponsorships(
     // What is stored for this subject, compared with what was read, as "member:role" pairs.
     const pair = (id: string, role: string) => `${id}:${role}`;
     const readSet = [...new Set(group.rows.map((r) => pair(r.politicianId, r.role)))].sort();
+    /** The label a stored row of this subject carries ("Amendment 1" for a read "Amendment 01"): rows are written onto it. */
+    let storedLabel: string | null | undefined;
     if (group.rows.length > 0 || opts.subjectsRead.has(subject)) {
+      // Labels compared without leading zeros, as the first load's apply does: "Amendment 01" = "Amendment 1".
       const stored = await db.query(
-        `SELECT politician_id, role FROM essentials.legislative_sponsorships
-         WHERE bill_id = $1 AND coalesce(amendment_label, '') = coalesce($2, '')`,
+        `SELECT politician_id, role, amendment_label FROM essentials.legislative_sponsorships
+         WHERE bill_id = $1
+           AND regexp_replace(coalesce(amendment_label, ''), ' 0*([0-9]+)$', ' \\1') = regexp_replace(coalesce($2, ''), ' 0*([0-9]+)$', ' \\1')`,
         [billId, group.label],
       );
-      const storedSet = [...new Set((stored.rows as { politician_id: string; role: string }[]).map((x) => pair(x.politician_id, x.role)))].sort();
+      const storedRows = stored.rows as { politician_id: string; role: string; amendment_label?: string | null }[];
+      storedLabel = !storedRows.length ? undefined : storedRows[0].amendment_label === undefined ? group.label : storedRows[0].amendment_label;
+      const storedSet = [...new Set(storedRows.map((x) => pair(x.politician_id, x.role)))].sort();
       if (storedSet.length > 0 && storedSet.join('|') !== readSet.join('|')) {
         dropped += group.rows.length;
         await recordException(db, city, runId, 'sponsor_disagrees', subject, {
@@ -322,7 +328,7 @@ export async function writeSponsorships(
            source_kind = EXCLUDED.source_kind,
            source_document_id = EXCLUDED.source_document_id,
            updated_at = now()`,
-        [city, billId, r.label, r.politicianId, r.role, r.nameAsPrinted, r.sentence, r.sourceKind, r.sourceDocumentId],
+        [city, billId, storedLabel !== undefined ? storedLabel : r.label, r.politicianId, r.role, r.nameAsPrinted, r.sentence, r.sourceKind, r.sourceDocumentId],
       );
       written++;
     }
