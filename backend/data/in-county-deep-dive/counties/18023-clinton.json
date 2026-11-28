@@ -1,0 +1,157 @@
+{
+  "fips": "18023",
+  "county": "Clinton",
+  "read": "2026-11-28",
+  "website": "https://www.clintonco.com",
+  "sources": {
+    "commissioners": "clintonco.com/commissioners: \"VP Bert Weaver District 1\", \"Kevin Myers District 2\", \"President Jordan Brewer District 3\" (the older clintoncountyin.gov/Commissioners/ reads the same: \"Bert Weaver ... District 1 VP\", \"Kevin Myers ... District 2\", \"Jordan Brewer ... District 3 President\")",
+    "council": "clintonco.com/council: \"Carol Price District 1\", \"VP Todd Corrie District 2\", \"Joe Mink District 3\", \"Alan Dunn District 4 President\", \"Mary King District LG\", \"Mike Hensley District LG\", \"Jeff Chynoweth District LG\" (clintoncountyin.gov/Council/members.cfm reads the same)",
+    "office": "the office's own page, clintonco.com/<office>, which names the officeholder under the office title",
+    "sheriffsite": "clintoncountysheriff.com (the Sheriff's Office's own site; its page content is served from cdn.myocv.com/ocvapps/a112146041/public/int_webManifest.json, fetched 2026-11-28): \"imageCaption\":\"Sheriff Richard Kelly\"",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"45th Judicial Circuit ( Clinton County) / Prosecutor: Anthony J. Sommer\""
+  },
+  "seats": [
+    {
+      "kind": "commissioner",
+      "district": "1",
+      "holder": "Bert Weaver",
+      "src": "commissioners"
+    },
+    {
+      "kind": "commissioner",
+      "district": "2",
+      "holder": "Kevin Myers",
+      "src": "commissioners"
+    },
+    {
+      "kind": "commissioner",
+      "district": "3",
+      "holder": "Jordan Brewer",
+      "src": "commissioners",
+      "quote": "the real seat is District 3: \"President Jordan Brewer District 3\". The 2022 and 2026 race titles read only \"County Commissioner\", so show.mjs prints this seat as \"?\" (twice: the 2022 row and the 2026 row are the same seat)"
+    },
+    {
+      "kind": "council",
+      "district": "1",
+      "holder": "Carol Price",
+      "alt": [
+        "Carol J Price",
+        "Carol J. Price"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "2",
+      "holder": "Todd Corrie",
+      "how": "appointed",
+      "src": "council",
+      "quote": "the council page reads \"VP Todd Corrie District 2\"; the 2022 winner was Jake Myers, who is named on no county page read. Corrie also won the seat on 2026-11-03. No page states why Myers left or when Corrie took the seat"
+    },
+    {
+      "kind": "council",
+      "district": "3",
+      "holder": "Joe Mink",
+      "alt": [
+        "Joseph Mink",
+        "Joseph L Mink"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "4",
+      "holder": "Alan Dunn",
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Mary King",
+      "alt": [
+        "Mary E King"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Mike Hensley",
+      "alt": [
+        "James M (Mike) Hensley"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Jeff Chynoweth",
+      "src": "council"
+    },
+    {
+      "kind": "assessor",
+      "holder": "Jada Ray",
+      "alt": [
+        "Jada M Ray"
+      ],
+      "src": "office",
+      "quote": "clintonco.com/assessor: \"Assessor Jada Ray\""
+    },
+    {
+      "kind": "auditor",
+      "holder": "Britt Ostler",
+      "src": "office",
+      "quote": "clintonco.com/auditor: \"Auditor Britt Ostler\""
+    },
+    {
+      "kind": "clerk",
+      "holder": "Stephanie Harshbarger",
+      "src": "office",
+      "quote": "clintonco.com/clerk: \"Clerk of the Courts Stephanie Harshbarger\""
+    },
+    {
+      "kind": "coroner",
+      "holder": "Ed Cripe",
+      "alt": [
+        "Edward (Ed) Cripe"
+      ],
+      "src": "office",
+      "quote": "clintonco.com/coroner: \"Coroner Ed Cripe\""
+    },
+    {
+      "kind": "recorder",
+      "holder": "Kialee Mitchell",
+      "src": "office",
+      "quote": "clintonco.com/recorder: \"Recorder Kialee Mitchell\""
+    },
+    {
+      "kind": "sheriff",
+      "holder": "Richard Kelly",
+      "alt": [
+        "Richard L \"Rich\" Kelly",
+        "Rich Kelly"
+      ],
+      "src": "sheriffsite"
+    },
+    {
+      "kind": "surveyor",
+      "holder": "Dan Sheets",
+      "alt": [
+        "Daniel D. Sheets"
+      ],
+      "src": "office",
+      "quote": "clintonco.com/surveyor: \"Surveyor Dan Sheets ... dsheets@clintonco.com\"; its drainage board listing reads \"Daniel D. Sheets , County Surveyor (ex-officio)\""
+    },
+    {
+      "kind": "treasurer",
+      "holder": "Gina Brettnacher",
+      "src": "office",
+      "quote": "clintonco.com/treasurer: \"Treasurer Gina Brettnacher\""
+    },
+    {
+      "kind": "prosecutor",
+      "holder": "Anthony J. Sommer",
+      "src": "prosecutor"
+    }
+  ]
+}

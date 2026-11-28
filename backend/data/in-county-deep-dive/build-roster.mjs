@@ -56,11 +56,28 @@ for (const year of ['2022', '2024', '2026']) {
       if (!/^18\d{3}$/.test(fips)) { anomalies.push(`${year} ${kind}: region FIPS ${fips} (${reg.MAP_JURISDICTION_NAME})`); continue; }
       const c = (roster[fips] ??= { county: reg.MAP_JURISDICTION_NAME, seats: {} });
       for (const race of [].concat(reg.RegionSummary?.Race ?? [])) {
-        const district = districtOf(kind, race.OFFICE_TITLE);
+        let district = districtOf(kind, race.OFFICE_TITLE);
         if (district === '?') anomalies.push(`${year} ${c.county} ${kind}: no district in title ${JSON.stringify(race.OFFICE_TITLE)}`);
         // A prosecutor's circuit can span counties; the race is listed under each — keep it per county.
         // A title with no district ('County Council Member') must not merge with its siblings: key it by the state's
         // OFFICEID, which is stable across a county's elections only by accident — such seats are matched by hand.
+        // Hand corrections of the state's race titles, each a typo measured 2026-11-28 against the county's own district count.
+        const FIX = {
+          '18011|council|36': '3',   // Boone 2022 "Dist 36": Boone has four council districts; Kevin VanHorn holds District 3
+          // Titles with NO district, keyed by the state's OFFICEID. Within a county the ids keep their order from 2022 to 2026
+          // and the winners line up (Clinton D1 1689->1636 ... D4 1028->1023; Daviess Holder 1990->1914, Meredith 4770->4491).
+          '18023|commissioner|?3244': '3', '18023|commissioner|?3098': '3',   // Clinton: the only district missing (1, 2 are titled)
+          '18115|council|?3381': '2', '18115|council|?3242': '2',             // Ohio: the only council district missing (1, 3, 4 titled)
+          '18115|council|?1723': 'At Large',                                  // Ohio 2024 'Ohio County Council', 3 seats
+          '18115|commissioner|?2616': '2',                                    // Ohio 2024: the only commissioner district missing
+          '18027|council|?5313': '3', '18027|council|?5009': '3',             // Daviess: Mike Myers's county profile: District 3
+          // Daviess: no source states the other three districts; paired across years by id order, seated nowhere (omitted)
+          '18027|council|?1990': 'unknown-a', '18027|council|?1914': 'unknown-a',
+          '18027|council|?2870': 'unknown-b', '18027|council|?2748': 'unknown-b',
+          '18027|council|?4770': 'unknown-c', '18027|council|?4491': 'unknown-c',
+        };
+        const fixed = FIX[`${fips}|${kind}|${district}`] ?? (district === '?' ? FIX[`${fips}|${kind}|?${race.OFFICEID}`] : undefined);
+        if (fixed) { anomalies.push(`${year} ${c.county} ${kind}: district ${district === '?' ? '?' + race.OFFICEID : district} set to ${fixed}`); district = fixed; }
         const key = district === '?' ? `${kind}|?${race.OFFICEID}` : `${kind}|${district}`;
         const seat = (c.seats[key] ??= { kind, district, title: {}, seats: {}, won: {}, lost: {} });
         if (seat.title[year] && seat.title[year] !== race.OFFICE_TITLE) {

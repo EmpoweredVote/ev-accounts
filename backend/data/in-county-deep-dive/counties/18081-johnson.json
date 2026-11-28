@@ -1,0 +1,174 @@
+{
+  "fips": "18081",
+  "county": "Johnson",
+  "read": "2026-11-28",
+  "website": "https://johnsoncounty.in.gov",
+  "sources": {
+    "commissioners": "johnsoncounty.in.gov/commissioners: \"Brian Baird District 1 (2026 Chairman)\", \"Kevin Walls District 2\", \"Ron West District 3\"",
+    "council": "johnsoncounty.in.gov/council: \"Pam Burton, District 1\", \"John Ditmars, District 2\", \"Jonathan T. Myers, District 3\", \"John Mallers, District 4\", \"Ron Bates, At-Large\", \"Melinda Griesemer, At-Large\", \"Michele Graves, At-Large\"",
+    "office": "the office's own page, johnsoncounty.in.gov/department/index.php?structureid=N, which names the officeholder and title",
+    "directory": "johnsoncounty.in.gov/egov/apps/staff/directory.egov (searched by name or department; name / title / department): \"Burgess, Duane / Sheriff / Sheriff\", \"Cantwell, Gregg / Surveyor / Surveyor\", \"Carter, Kerria / County Coroner / County Coroner\", \"Ditmars, John / Council Member District 2 / County Council\"",
+    "courtdir": "NOT NAMED on any county page read 2026-11-28 (the Clerk of the Courts page structureid=21 and the Elections pages name no one; the staff directory lists no one under Clerk of the Courts, and a name search for McLaughlin returns nothing). Indiana courts' \"Directory of Courts & Clerks in Indiana\", in.gov/courts/files/court-directory.pdf (undated; current enough to list Jefferson County's caucus clerk Melanie Geyman): \"Clerk's Office / Trena McLaughlin, Clerk\" under Johnson County — a state directory, not a county page",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"8th Judicial Circuit ( Johnson County) / Prosecutor: Lance Hamner\""
+  },
+  "seats": [
+    {
+      "kind": "commissioner",
+      "district": "1",
+      "holder": "Brian Baird",
+      "alt": [
+        "Brian P. Baird"
+      ],
+      "src": "commissioners"
+    },
+    {
+      "kind": "commissioner",
+      "district": "2",
+      "holder": "Kevin Walls",
+      "alt": [
+        "Kevin M Walls"
+      ],
+      "src": "commissioners"
+    },
+    {
+      "kind": "commissioner",
+      "district": "3",
+      "holder": "Ron West",
+      "alt": [
+        "Ronald H. (Ron) West"
+      ],
+      "src": "commissioners"
+    },
+    {
+      "kind": "council",
+      "district": "1",
+      "holder": "Pam Burton",
+      "alt": [
+        "Pamela J Burton"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "2",
+      "holder": "John Ditmars",
+      "how": "appointed",
+      "src": "council",
+      "quote": "council page: \"John Ditmars, District 2\"; staff directory: \"Ditmars, John / Council Member District 2\"; the 2022 winner, Charlotte Sullivan, is not listed on either. The pages do not say why she left"
+    },
+    {
+      "kind": "council",
+      "district": "3",
+      "holder": "Jonathan T. Myers",
+      "alt": [
+        "Jon Myers"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "4",
+      "holder": "John Mallers",
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Ron Bates",
+      "alt": [
+        "Ronald (Ron) Bates"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Michele Graves",
+      "alt": [
+        "Michele Ann Graves"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Melinda Griesemer",
+      "src": "council"
+    },
+    {
+      "kind": "assessor",
+      "holder": "Mike Watkins",
+      "src": "office",
+      "quote": "structureid=14: \"Mike Watkins, County Assessor\""
+    },
+    {
+      "kind": "auditor",
+      "holder": "Elizabeth Alvey",
+      "alt": [
+        "Elizabeth Ann Alvey"
+      ],
+      "src": "office",
+      "quote": "structureid=11: \"Elizabeth Alvey, Auditor\""
+    },
+    {
+      "kind": "clerk",
+      "holder": "Trena McLaughlin",
+      "src": "courtdir"
+    },
+    {
+      "kind": "coroner",
+      "holder": "Kerria Carter",
+      "how": "appointed",
+      "src": "directory",
+      "quote": "staff directory, County Coroner department: \"Carter, Kerria / County Coroner\" (the others there are titled Chief Deputy, Administrative Deputy and Deputy Coroner); the 2024 winner, Michael D. Pruitt, is not in the directory. The county page does not say why he left. ⚠ The state Coroners Training Board directory (in.gov/ctb/coroners-directory/) still lists \"Johnson / Michael / Pruitt\""
+    },
+    {
+      "kind": "recorder",
+      "holder": "Teresa Petro",
+      "alt": [
+        "Teresa K Petro"
+      ],
+      "src": "office",
+      "quote": "structureid=45: \"Teresa Petro, Recorder\""
+    },
+    {
+      "kind": "sheriff",
+      "holder": "Duane Burgess",
+      "alt": [
+        "Duane E Burgess"
+      ],
+      "src": "directory",
+      "quote": "\"Burgess, Duane / Sheriff / Sheriff\""
+    },
+    {
+      "kind": "surveyor",
+      "holder": "Gregg Cantwell",
+      "alt": [
+        "J. Gregory Cantwell"
+      ],
+      "src": "directory",
+      "quote": "\"Cantwell, Gregg / Surveyor / Surveyor\""
+    },
+    {
+      "kind": "treasurer",
+      "holder": "Kim Hamilton",
+      "alt": [
+        "Kimberly (Kim) Hamilton"
+      ],
+      "src": "office",
+      "quote": "structureid=42: \"Kim Hamilton, Treasurer\""
+    },
+    {
+      "kind": "prosecutor",
+      "holder": "Lance Hamner",
+      "src": "prosecutor"
+    }
+  ],
+  "namesakes": [
+    {
+      "name": "Mike Watkins",
+      "id": "d401fa15-bb26-518c-a319-183098dba658",
+      "why": "Gibson County IN auditor (CC_0542), not the Johnson County assessor"
+    }
+  ]
+}

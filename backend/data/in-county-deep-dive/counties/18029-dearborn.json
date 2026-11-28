@@ -1,0 +1,37 @@
+{
+  "fips": "18029",
+  "county": "Dearborn",
+  "read": "2026-11-28",
+  "website": "https://www.dearborncounty.org",
+  "sources": {
+    "commissioners": "dearborncounty.org/department/division.php?structureid=73 (\"Meet Your Commissioners\"): \"Your current elected County Commissioners are as follows ... Commissioner Jim Thatcher, Board President, District 1 / Commissioner Duane Bischoff, District 2 / Commissioner Kevin Turner, District 3\"",
+    "council": "dearborncounty.org/department/division.php?structureid=81 (\"Meet Your Council Members\") lists Dennis Kraus Sr., Doug Baker, Dan Lansing, Liz Morris against \"District 4 / District 3 / District 2 / District 1\" and \"At Large Mark Dole / Tim Doll / Glenn Wright\"; the staff directory (egov/apps/staff/directory.egov?view=browse) pins each district: \"Morris, Liz County Council Member, District 1\", \"Lansing, Dan County Council Member, District 2\", \"Baker, Doug County Council Member, 3rd District\", \"Kraus, Dennis County Council Member, District 4\", \"Dole, Mark / Doll, Tim / Wright, Glenn D County Council Member, At Large\"",
+    "staffdir": "dearborncounty.org/egov/apps/staff/directory.egov?view=browse&page=1..3: \"Acra, Megan Dearborn County Assessor\", \"Fromhold, Connie Auditor\", \"Beatty, Wendy Clerk of Courts\", \"McCreary, Cameron Coroner\", \"Kraus Jr., Dennis A. Dearborn County Surveyor\", \"Hatfield, Hayley M Treasurer\", \"Thatcher, Jim Commissioner, District 1\", \"Bischoff, Duane Commissioner, District 2\", \"Turner, Kevin Commissioner, District 3\"",
+    "recorder": "dearborncounty.org/department/index.php?structureid=28: \"From the Desk of Joyce Oles – Dearborn County Recorder\"",
+    "sheriffsite": "dearborncountysheriff.org (linked from the county's Sheriff's Office page, structureid=31; rendered in Chrome): \"SHERIFF SHANE J. MCHENRY\"",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"7th Judicial Circuit ( Dearborn and Ohio Counties) / Prosecutor: Lynn M. Deddens\""
+  },
+  "seats": [
+    { "kind": "commissioner", "district": "1", "holder": "Jim Thatcher", "src": "commissioners" },
+    { "kind": "commissioner", "district": "2", "holder": "Duane Bischoff", "src": "commissioners" },
+    { "kind": "commissioner", "district": "3", "holder": "Kevin Turner", "how": "appointed", "src": "commissioners",
+      "quote": "\"Commissioner Kevin Turner, District 3\" (staff directory: \"Turner, Kevin Commissioner, District 3\"); the 2022 winner was Rick Probst, who is named on no county page read. Turner was the 2022 council District 3 winner. No page states why Probst left or when Turner took the seat" },
+    { "kind": "council", "district": "1", "holder": "Liz Morris", "src": "council" },
+    { "kind": "council", "district": "2", "holder": "Dan Lansing", "alt": ["Daniel R Lansing"], "src": "council" },
+    { "kind": "council", "district": "3", "holder": "Doug Baker", "how": "appointed", "src": "council",
+      "quote": "staff directory: \"Baker, Doug County Council Member, 3rd District\"; the 2022 winner, Kevin Turner, is now Commissioner, District 3. Baker also won this seat on 2026-11-03" },
+    { "kind": "council", "district": "4", "holder": "Dennis Kraus Sr.", "alt": ["Dennis A Kraus", "Dennis Kraus"], "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Mark Dole", "alt": ["Mark G Dole"], "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Tim Doll", "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Glenn Wright", "alt": ["Glenn D. Wright", "Glenn D Wright"], "src": "council" },
+    { "kind": "assessor", "holder": "Megan Acra", "alt": ["Megan A Acra", "Megan A. Acra"], "src": "staffdir", "quote": "also structureid=14: \"Thank you, Megan Acra Dearborn County Assessor\"" },
+    { "kind": "auditor", "holder": "Connie Fromhold", "alt": ["Connie A Fromhold"], "src": "staffdir" },
+    { "kind": "clerk", "holder": "Wendy Beatty", "src": "staffdir" },
+    { "kind": "coroner", "holder": "Cameron McCreary", "src": "staffdir" },
+    { "kind": "recorder", "holder": "Joyce Oles", "src": "recorder" },
+    { "kind": "sheriff", "holder": "Shane J. McHenry", "alt": ["Shane J McHenry", "Shane McHenry"], "src": "sheriffsite" },
+    { "kind": "surveyor", "holder": "Dennis A. Kraus Jr.", "alt": ["Dennis Kraus, Jr", "Dennis Kraus Jr."], "src": "staffdir" },
+    { "kind": "treasurer", "holder": "Hayley M. Hatfield", "alt": ["Hayley M Hatfield"], "src": "staffdir", "quote": "also structureid=35: \"Hayley M. Hatfield\"" },
+    { "kind": "prosecutor", "holder": "Lynn M. Deddens", "src": "prosecutor" }
+  ]
+}

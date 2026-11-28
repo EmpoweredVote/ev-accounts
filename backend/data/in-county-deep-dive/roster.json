@@ -2165,7 +2165,7 @@
   "fips": "18011",
   "county": "Boone",
   "kind": "council",
-  "district": "36",
+  "district": "3",
   "elected_year": "2022",
   "elected_holder": [
    {
@@ -2174,9 +2174,21 @@
     "votes": 3606
    }
   ],
-  "incoming_2027": null,
-  "lost_2026": [],
-  "title_2026": null,
+  "incoming_2027": [
+   {
+    "name": "Kevin Van Horn",
+    "party": "R",
+    "votes": 2768
+   }
+  ],
+  "lost_2026": [
+   {
+    "name": "Geoffrey (Geoff) Lee",
+    "party": "D",
+    "votes": 1982
+   }
+  ],
+  "title_2026": "Boone County Council District 3",
   "title_elected": "Boone County Council Dist 36"
  },
  {
@@ -2428,30 +2440,6 @@
   "lost_2026": [],
   "title_2026": null,
   "title_elected": "Boone County Council, At Large"
- },
- {
-  "fips": "18011",
-  "county": "Boone",
-  "kind": "council",
-  "district": "3",
-  "elected_year": null,
-  "elected_holder": [],
-  "incoming_2027": [
-   {
-    "name": "Kevin Van Horn",
-    "party": "R",
-    "votes": 2768
-   }
-  ],
-  "lost_2026": [
-   {
-    "name": "Geoffrey (Geoff) Lee",
-    "party": "D",
-    "votes": 1982
-   }
-  ],
-  "title_2026": "Boone County Council District 3",
-  "title_elected": null
  },
  {
   "fips": "18013",
@@ -4473,7 +4461,7 @@
   "fips": "18023",
   "county": "Clinton",
   "kind": "commissioner",
-  "district": "?",
+  "district": "3",
   "elected_year": "2022",
   "elected_holder": [
    {
@@ -4482,9 +4470,26 @@
     "votes": 5767
    }
   ],
-  "incoming_2027": null,
-  "lost_2026": [],
-  "title_2026": null,
+  "incoming_2027": [
+   {
+    "name": "Jordan Brewer",
+    "party": "R",
+    "votes": 4331
+   }
+  ],
+  "lost_2026": [
+   {
+    "name": "Kimberly Duff",
+    "party": "I",
+    "votes": 1670
+   },
+   {
+    "name": "Richelle M Lutz",
+    "party": "I",
+    "votes": 536
+   }
+  ],
+  "title_2026": "County Commissioner",
   "title_elected": "County Commissioner"
  },
  {
@@ -4802,35 +4807,6 @@
   "lost_2026": [],
   "title_2026": null,
   "title_elected": "Clinton County Council, At Large"
- },
- {
-  "fips": "18023",
-  "county": "Clinton",
-  "kind": "commissioner",
-  "district": "?",
-  "elected_year": null,
-  "elected_holder": [],
-  "incoming_2027": [
-   {
-    "name": "Jordan Brewer",
-    "party": "R",
-    "votes": 4331
-   }
-  ],
-  "lost_2026": [
-   {
-    "name": "Kimberly Duff",
-    "party": "I",
-    "votes": 1670
-   },
-   {
-    "name": "Richelle M Lutz",
-    "party": "I",
-    "votes": 536
-   }
-  ],
-  "title_2026": "County Commissioner",
-  "title_elected": null
  },
  {
   "fips": "18025",
@@ -5338,7 +5314,7 @@
   "fips": "18027",
   "county": "Daviess",
   "kind": "council",
-  "district": "?",
+  "district": "unknown-a",
   "elected_year": "2022",
   "elected_holder": [
    {
@@ -5347,16 +5323,22 @@
     "votes": 1195
    }
   ],
-  "incoming_2027": null,
+  "incoming_2027": [
+   {
+    "name": "Darin S. Holder",
+    "party": "R",
+    "votes": 1018
+   }
+  ],
   "lost_2026": [],
-  "title_2026": null,
+  "title_2026": "County Council Member",
   "title_elected": "County Council Member"
  },
  {
   "fips": "18027",
   "county": "Daviess",
   "kind": "council",
-  "district": "?",
+  "district": "unknown-c",
   "elected_year": "2022",
   "elected_holder": [
    {
@@ -5365,16 +5347,22 @@
     "votes": 1642
    }
   ],
-  "incoming_2027": null,
+  "incoming_2027": [
+   {
+    "name": "Matt Meredith",
+    "party": "R",
+    "votes": 1475
+   }
+  ],
   "lost_2026": [],
-  "title_2026": null,
+  "title_2026": "County Council Member",
   "title_elected": "County Council Member"
  },
  {
   "fips": "18027",
   "county": "Daviess",
   "kind": "council",
-  "district": "?",
+  "district": "3",
   "elected_year": "2022",
   "elected_holder": [
    {
@@ -5383,16 +5371,22 @@
     "votes": 1818
    }
   ],
-  "incoming_2027": null,
+  "incoming_2027": [
+   {
+    "name": "Kip D. Kelley",
+    "party": "R",
+    "votes": 1610
+   }
+  ],
   "lost_2026": [],
-  "title_2026": null,
+  "title_2026": "County Council Member",
   "title_elected": "County Council Member"
  },
  {
   "fips": "18027",
   "county": "Daviess",
   "kind": "council",
-  "district": "?",
+  "district": "unknown-b",
   "elected_year": "2022",
   "elected_holder": [
    {
@@ -5401,9 +5395,15 @@
     "votes": 1516
    }
   ],
-  "incoming_2027": null,
+  "incoming_2027": [
+   {
+    "name": "Phil Cornelius",
+    "party": "R",
+    "votes": 1415
+   }
+  ],
   "lost_2026": [],
-  "title_2026": null,
+  "title_2026": "County County Member",
   "title_elected": "County County Member"
  },
  {
@@ -5589,78 +5589,6 @@
   "lost_2026": [],
   "title_2026": null,
   "title_elected": "Daviess County Council, At Large"
- },
- {
-  "fips": "18027",
-  "county": "Daviess",
-  "kind": "council",
-  "district": "?",
-  "elected_year": null,
-  "elected_holder": [],
-  "incoming_2027": [
-   {
-    "name": "Darin S. Holder",
-    "party": "R",
-    "votes": 1018
-   }
-  ],
-  "lost_2026": [],
-  "title_2026": "County Council Member",
-  "title_elected": null
- },
- {
-  "fips": "18027",
-  "county": "Daviess",
-  "kind": "council",
-  "district": "?",
-  "elected_year": null,
-  "elected_holder": [],
-  "incoming_2027": [
-   {
-    "name": "Matt Meredith",
-    "party": "R",
-    "votes": 1475
-   }
-  ],
-  "lost_2026": [],
-  "title_2026": "County Council Member",
-  "title_elected": null
- },
- {
-  "fips": "18027",
-  "county": "Daviess",
-  "kind": "council",
-  "district": "?",
-  "elected_year": null,
-  "elected_holder": [],
-  "incoming_2027": [
-   {
-    "name": "Kip D. Kelley",
-    "party": "R",
-    "votes": 1610
-   }
-  ],
-  "lost_2026": [],
-  "title_2026": "County Council Member",
-  "title_elected": null
- },
- {
-  "fips": "18027",
-  "county": "Daviess",
-  "kind": "council",
-  "district": "?",
-  "elected_year": null,
-  "elected_holder": [],
-  "incoming_2027": [
-   {
-    "name": "Phil Cornelius",
-    "party": "R",
-    "votes": 1415
-   }
-  ],
-  "lost_2026": [],
-  "title_2026": "County County Member",
-  "title_elected": null
  },
  {
   "fips": "18029",
@@ -22862,7 +22790,7 @@
   "fips": "18115",
   "county": "Ohio",
   "kind": "council",
-  "district": "?",
+  "district": "2",
   "elected_year": "2022",
   "elected_holder": [
    {
@@ -22871,9 +22799,15 @@
     "votes": 285
    }
   ],
-  "incoming_2027": null,
+  "incoming_2027": [
+   {
+    "name": "Chris Flood",
+    "party": "R",
+    "votes": 236
+   }
+  ],
   "lost_2026": [],
-  "title_2026": null,
+  "title_2026": "Ohio County Council",
   "title_elected": "Ohio County Council"
  },
  {
@@ -22976,7 +22910,7 @@
   "fips": "18115",
   "county": "Ohio",
   "kind": "commissioner",
-  "district": "?",
+  "district": "2",
   "elected_year": "2024",
   "elected_holder": [
    {
@@ -23030,7 +22964,7 @@
   "fips": "18115",
   "county": "Ohio",
   "kind": "council",
-  "district": "?",
+  "district": "At Large",
   "elected_year": "2024",
   "elected_holder": [
    {
@@ -23071,24 +23005,6 @@
   "lost_2026": [],
   "title_2026": null,
   "title_elected": "Ohio County Clerk"
- },
- {
-  "fips": "18115",
-  "county": "Ohio",
-  "kind": "council",
-  "district": "?",
-  "elected_year": null,
-  "elected_holder": [],
-  "incoming_2027": [
-   {
-    "name": "Chris Flood",
-    "party": "R",
-    "votes": 236
-   }
-  ],
-  "lost_2026": [],
-  "title_2026": "Ohio County Council",
-  "title_elected": null
  },
  {
   "fips": "18117",

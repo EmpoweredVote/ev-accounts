@@ -1,0 +1,31 @@
+{
+  "fips": "18111", "county": "Newton", "read": "2026-11-28", "website": "https://www.newtoncounty.in.gov",
+  "sources": {
+    "directory": "newtoncounty.in.gov/egov/apps/staff/directory.egov (name / title / department; read in full and by name and department search): \"Eilers, Steven / Commissioner - District 1 / Commissioner's Office\", \"Rossiter, Abbey / District 2 / Commissioner's Office\", \"Churchill, Robert / Commissioner - District 3 / Commissioner's Office\", \"Hoskins, Kristen / Assessor\", \"James, Tami / Auditor\", \"Firkins, Jessica / Clerk / Clerk's Office\", \"McCord, Scott / Coroner / Coroner's Office\", \"Wilson, Janice / Recorder / Recorder's Office\", \"Cothran, Shannon / Sheriff / Sheriff's Department\", \"Watkins, Beau / Surveyor / Surveyor's Office\", \"Swartz, Jenni / Treasurer / Treasurer's Office\"",
+    "council": "the same directory filtered to County Council (\"Staff 1-7 of 7\"): \"Atkinson, David / District 4\", \"Carlson, Scott / District 2 - President\", \"Gonczy, Bob\", \"McCord, Heidi\", \"Vanderwall, Mick / At Large\", \"Vanvleet, Tom / District 1\", \"Walsh, Matt\" (Gonczy, Heidi McCord and Walsh carry no district; Gonczy and McCord are 2024 at-large winners, and Walsh is in the District 3 seat by elimination)",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"79th Judicial Circuit ( Newton County) / Prosecutor: Rebecca Goddard\"; the county's Prosecutor's Office page (structureid=13): \"Rebecca G. Goddard was elected Prosecuting Attorney in July 2023\""
+  },
+  "seats": [
+    { "kind": "commissioner", "district": "1", "holder": "Steven Eilers", "src": "directory" },
+    { "kind": "commissioner", "district": "2", "holder": "Abbey Rossiter", "alt": ["Abbey H Rossiter"], "src": "directory" },
+    { "kind": "commissioner", "district": "3", "holder": "Robert Churchill", "alt": ["Rob Churchill"], "src": "directory" },
+    { "kind": "council", "district": "1", "holder": "Tom Vanvleet", "alt": ["Thomas B Vanvleet", "Thomas B VanVleet"], "src": "council" },
+    { "kind": "council", "district": "2", "holder": "Scott Carlson", "src": "council" },
+    { "kind": "council", "district": "3", "holder": "Matt Walsh", "how": "appointed", "src": "council",
+      "quote": "the County Council directory lists \"Walsh, Matt\" (no title) among its 7 members; the 2022 District 3 winner, Michael S Mark, is not listed, and the other six are the other six winners, so Walsh holds District 3 by elimination. The page does not say why Mark left. Walsh also won District 3 on 2026-11-03" },
+    { "kind": "council", "district": "4", "holder": "David Atkinson", "alt": ["David A Atkinson"], "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Bob Gonczy", "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Heidi McCord", "alt": ["Heidi L Mccord"], "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Mick Vanderwall", "src": "council" },
+    { "kind": "assessor", "holder": "Kristen Hoskins", "alt": ["Kristen L Hoskins"], "src": "directory", "quote": "\"Hoskins, Kristen / Assessor / Assessor's Office\"" },
+    { "kind": "auditor", "holder": "Tami James", "alt": ["Tami (Jackson) James"], "src": "directory", "quote": "\"James, Tami / Auditor / Auditor's Office\"" },
+    { "kind": "clerk", "holder": "Jessica Firkins", "alt": ["Jessica D Firkins"], "src": "directory", "quote": "\"Firkins, Jessica / Clerk / Clerk's Office\"" },
+    { "kind": "coroner", "holder": "Scott McCord", "alt": ["Scott A Mccord"], "src": "directory", "quote": "\"McCord, Scott / Coroner / Coroner's Office\"" },
+    { "kind": "recorder", "holder": "Janice Wilson", "alt": ["Janice M Wilson"], "src": "directory", "quote": "\"Wilson, Janice / Recorder / Recorder's Office\"" },
+    { "kind": "sheriff", "holder": "Shannon Cothran", "alt": ["Shannon L Cothran"], "src": "directory", "quote": "\"Cothran, Shannon / Sheriff / Sheriff's Department\"" },
+    { "kind": "surveyor", "holder": "Beau Watkins", "alt": ["Beau J Watkins"], "src": "directory", "quote": "\"Watkins, Beau / Surveyor / Surveyor's Office\"" },
+    { "kind": "treasurer", "holder": "Jenni Swartz", "src": "directory", "quote": "\"Swartz, Jenni / Treasurer / Treasurer's Office\"" },
+    { "kind": "prosecutor", "holder": "Rebecca G. Goddard", "alt": ["Rebecca Goddard"], "how": "appointed", "src": "prosecutor",
+      "quote": "IPAC: \"Prosecutor: Rebecca Goddard\"; county Prosecutor's Office page: \"Rebecca G. Goddard was elected Prosecuting Attorney in July 2023\" (a mid-term selection; the 2022 winner was Jeffrey D. Drinski). She also won the seat on 2026-11-03" }
+  ]
+}

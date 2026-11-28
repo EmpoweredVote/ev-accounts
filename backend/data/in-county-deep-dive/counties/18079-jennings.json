@@ -1,0 +1,33 @@
+{
+  "fips": "18079", "county": "Jennings", "read": "2026-11-28", "website": "https://jenningscounty-in.gov",
+  "sources": {
+    "commissioners": "jenningscounty-in.gov/commissioners-home: \"Matt Sporleder | President\", \"Shane Boswell | Vice-President\", \"Charlie St. John\" (no districts given; districts are the ones each won)",
+    "council": "jenningscounty-in.gov/council-home, \"Jennings County Council\": \"Dave Woodall\", \"Eugene Rudicel\", \"Jerry Lamb\", \"Mike Gerth\", \"Mandy Creech\", \"Tina Ellis\", \"David Cheatham\" (no districts given; districts are the ones each won)",
+    "office": "the office's own page on jenningscounty-in.gov, which names the officeholder",
+    "isa": "NOT NAMED on any county page read 2026-11-28 (the county site has no sheriff page; the sheriff's old site jenningssheriff.org now serves another party's certificate and an empty page; the Internet Archive was offline). Indiana Sheriffs' Association, indianasheriffs.org/resources/find-your-sheriff-office/ (rendered in Chrome): \"Jennings County / Sheriff Wm. Kenny Freeman / 925 S. State St.\" — a statewide directory, not a county page; he is also the 2022 winner",
+    "ctb": "NOT NAMED on any county page read 2026-11-28 (the county site has no coroner page). Indiana State Coroners Training Board, in.gov/ctb/coroners-directory/: \"Jennings / Alden / Rudicel / 170 S. CR 150 S.\" — a state directory, not a county page; he is also the 2024 winner",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"86th Judicial Circuit ( Jennings County) / Prosecutor: Brian J. Belding\""
+  },
+  "seats": [
+    { "kind": "commissioner", "district": "1", "holder": "Charlie St. John", "alt": ["Charlie St John"], "src": "commissioners" },
+    { "kind": "commissioner", "district": "2", "holder": "Shane Boswell", "src": "commissioners" },
+    { "kind": "commissioner", "district": "3", "holder": "Matt Sporleder", "alt": ["Matthew S (Matt) Sporleder"], "src": "commissioners" },
+    { "kind": "council", "district": "1", "holder": "Mike Gerth", "alt": ["Michael V Gerth"], "src": "council" },
+    { "kind": "council", "district": "2", "holder": "Mandy Creech", "alt": ["Mandy Gauger Creech"], "src": "council" },
+    { "kind": "council", "district": "3", "holder": "Tina Ellis", "alt": ["Tina M Ellis"], "src": "council" },
+    { "kind": "council", "district": "4", "holder": "Jerry Lamb", "how": "appointed", "src": "council",
+      "quote": "council-home lists \"Jerry Lamb\" among the seven members and does not list Charles Weber, the 2022 District 4 winner; the six others are the other six election winners, so Lamb holds District 4 by elimination (the page gives no districts and does not say why Weber left)" },
+    { "kind": "council", "district": "At Large", "holder": "Eugene Rudicel", "alt": ["Eugene (Gene) Rudicel"], "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "David Cheatham", "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Dave Woodall", "alt": ["David Woodall"], "src": "council" },
+    { "kind": "assessor", "holder": "Randy Shepherd", "src": "office", "quote": "assessor-home: \"Randy Shepherd, County Assessor\"" },
+    { "kind": "auditor", "holder": "Sarah Abel", "alt": ["Sarah (Janie) Abel"], "src": "office", "quote": "auditor-home: \"Jennings County Auditor / Sarah Abel\"" },
+    { "kind": "clerk", "holder": "Amy Thompson", "src": "office", "quote": "clerk-home: \"Jennings County Clerk / Amy Thompson\"" },
+    { "kind": "coroner", "holder": "Alden Rudicel", "alt": ["Alden Wade Rudicel"], "src": "ctb" },
+    { "kind": "recorder", "holder": "Mary Kilgore", "alt": ["Mary Dorsett Kilgore"], "src": "office", "quote": "recorder-1: \"Jennings County Recorder / Mary Kilgore Director\"" },
+    { "kind": "sheriff", "holder": "Kenny Freeman", "alt": ["Wm. Kenny Freeman"], "src": "isa" },
+    { "kind": "surveyor", "holder": "Chad Ebinger", "alt": ["Charles (Chad) Ebinger"], "src": "office", "quote": "surveyor-1: \"SURVEYOR: Chad Ebinger\"" },
+    { "kind": "treasurer", "holder": "Tina Brison", "alt": ["Tina Belding Brison"], "src": "office", "quote": "treasurer-1: \"Tina Brison Treasurer\"" },
+    { "kind": "prosecutor", "holder": "Brian J. Belding", "alt": ["Brian J Belding"], "src": "prosecutor" }
+  ]
+}

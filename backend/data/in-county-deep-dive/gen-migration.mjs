@@ -162,9 +162,10 @@ for (const file of files) {
     const r = want.find((x) => x.kind === s.kind && x.district === (s.district ?? ''));
     const k = KIND[s.kind];
     let chamber, nf, title, dLabel, dId, mtfcc, geo, dKey;
+    const dn = s.district;
     if (s.kind === 'commissioner') {
-      title = chamber = `Commission - District ${s.district}`; nf = `${C} County Board of Commissioners`;
-      dLabel = `District ${s.district}`; dId = s.district; mtfcc = 'G4020'; geo = fips; dKey = `commission|${s.district}`;
+      title = chamber = `Commission - District ${dn}`; nf = `${C} County Board of Commissioners`;
+      dLabel = `District ${dn}`; dId = dn; mtfcc = 'G4020'; geo = fips; dKey = `commission|${dn}`;
     } else if (s.kind === 'council' && s.district === 'At Large') {
       title = chamber = 'Council - At Large'; nf = `${C} County Council`;
       dLabel = 'At-Large'; dId = 'At Large'; mtfcc = 'G4020'; geo = fips; dKey = 'council|at-large';
