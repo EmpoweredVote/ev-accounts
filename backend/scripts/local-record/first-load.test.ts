@@ -1386,6 +1386,49 @@ describe('runFirstLoad --packets', () => {
     expect(uploads).toEqual([]);
   });
 
+  it('--apply --packets records its sponsor exceptions (a no_item line, a disagreement); a dry run records nothing', async () => {
+    const stored = await storedNow();
+    // A form with no item first (no Ordinance # and no heading above it), then Y, then two forms for one amendment
+    // that name different members.
+    const NO_ITEM = ['AMENDMENT FORM', 'Amendment #: 04', 'Submitted by: Cm. Daily', 'Date: October 1, 2026'].join('\n');
+    const text = [NO_ITEM, FORM('02', 'Zulich'), FORM('03', 'Rollo'), FORM('03', 'Ruff')].join('\n\n\n');
+    const pkt = new Uint8Array([8, 8, 8]);
+    const over = (connect: FirstLoadDeps['connect']): Partial<FirstLoadDeps> => ({
+      fetchPacket: async () => pkt, pdfText: async (b: Uint8Array) => (b === pkt ? text : memoText), connect,
+    });
+    const s = setup();
+    let opened = 0;
+    await runFirstLoad(base(s, { packets: true, packetSeed: 5 }), pdeps(stored, over(async () => { opened++; throw new Error('db touched'); })));
+    expect(opened).toBe(0);
+    expect(calls).toEqual([]);
+    const report = readFileSync(path.join(s.out, 'packet-report.md'), 'utf8');
+    expect(report).toMatch(/sponsor_unresolved: 2026-10-07 packet 17999 \/ Amendment 04 [0-9a-f]{8}/);
+    expect(report).toContain('sponsor_disagrees: Ord 2026-28 / Amendment 03');
+    fillPackets(s.out, 'match');
+    const inserts: unknown[][] = [];
+    const recorded: unknown[][] = [];
+    const db = packetDb(null, inserts);
+    const capture = {
+      ...db,
+      async query(text: string, params: unknown[] = []) {
+        if (/INSERT INTO essentials\.local_record_exceptions/.test(text)) recorded.push(params);
+        return db.query(text, params);
+      },
+    };
+    const r = await runFirstLoad(base(s, { apply: true, packets: true }), pdeps(stored, over(async () => capture)));
+    expect(r.refused).toBeUndefined();
+    expect(r.packetsApplied).toMatchObject({ sponsorshipsWritten: 1, exceptions: 2 });
+    const byCause = recorded.map((p) => [p[2], p[3]]);
+    expect(byCause).toEqual(expect.arrayContaining([
+      ['sponsor_unresolved', expect.stringMatching(/^2026-10-07 packet 17999 \/ Amendment 04 [0-9a-f]{8}$/)],
+      ['sponsor_disagrees', 'Ord 2026-28 / Amendment 03'],
+    ]));
+    expect(recorded).toHaveLength(2);
+    const noItem = recorded.find((p) => p[2] === 'sponsor_unresolved')!;
+    expect(JSON.parse(noItem[4] as string)).toMatchObject({ reason: 'no_item', url: PKT_URL });
+    expect(inserts).toHaveLength(1);
+  });
+
   it('--apply --packets writes the new row with its packet saved as text, and never touches votes', async () => {
     const stored = await storedNow();
     const s = setup();

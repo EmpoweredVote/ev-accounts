@@ -934,7 +934,7 @@ export interface FirstLoadResult {
   summaryPath?: string;
   applied?: { rollCallsConfirmed: number; votesWritten: number; sponsorshipsWritten: number; exceptions: number; stagedItems: number; stagedMinutes: number };
   /** --apply --packets: sponsorships only. */
-  packetsApplied?: { sponsorshipsWritten: number; skippedStored: number; documentsSaved: number; unknownItems: number; dropped: number; keptStored: number };
+  packetsApplied?: { sponsorshipsWritten: number; skippedStored: number; documentsSaved: number; unknownItems: number; dropped: number; keptStored: number; exceptions: number };
 }
 
 export const readJson = (p: string) => JSON.parse(readFileSync(p, 'utf8'));

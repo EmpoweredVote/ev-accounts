@@ -7,7 +7,8 @@
  * hash), packet-spotcheck.json and .html (a small fixed-seed draw, at least one pick per year), and packet-report.md.
  *
  * `--apply --packets` writes only those sponsorships, behind the same hash and a fully "match" spot check. A subject
- * the database holds by then is skipped and counted. It never writes roll calls or votes, and never changes a stored row.
+ * the database holds by then is skipped and counted. Besides those rows it records only the run's sponsor exceptions.
+ * It never writes roll calls or votes, and never changes a stored row.
  */
 import { existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
@@ -17,7 +18,7 @@ import type { IgnoredSponsorLine } from '../../src/lib/localRecord/onboard/packe
 import { packetSponsorFindings, type CityConfig, type PacketSkip } from '../../src/lib/localRecord/refresh.js';
 import { resolveSponsorships, sponsorSubject, type SponsorFinding, type Sponsorship } from '../../src/lib/localRecord/sponsorships.js';
 import { saveDocument, sha256Hex } from '../../src/lib/localRecord/store.js';
-import { writeSponsorships } from '../../src/lib/localRecord/write.js';
+import { recordException, writeSponsorships } from '../../src/lib/localRecord/write.js';
 import type { ExceptionCause } from '../../src/lib/localRecord/types.js';
 import {
   WINDOW_START, compareSponsors, normaliseItemNumber, prng, readCity, readJson, sponsorKey, sponsorRowOut, termsFromRoster,
@@ -250,6 +251,10 @@ export async function runPackets(ctx: PacketRunContext, deps: FirstLoadDeps): Pr
   // Exceptions on subjects a packet names, counted in the packet's meeting year.
   const packetDate = new Map(packetFindings.map((f) => [sponsorSubject(f.itemNumber, f.label), f.date]));
   const resolveExceptions = after.problems.filter((p) => packetSubjects.has(p.subject));
+  /** The packet run's exceptions: the report lists them, and --apply records them as the weekly job does. */
+  const runExceptions: FoundException[] = [
+    ...packetProblems, ...resolveExceptions.map((p) => ({ cause: p.cause as ExceptionCause, subject: p.subject, detail: p.detail })),
+  ];
   for (const p of resolveExceptions) yearStats(packetDate.get(p.subject) as string).exceptions++;
 
   // What is stored: the public API, so the dry run never opens the database.
@@ -282,7 +287,7 @@ export async function runPackets(ctx: PacketRunContext, deps: FirstLoadDeps): Pr
     const reportPath = path.join(out, 'packet-report.md');
     writeFileSync(reportPath, reportMd({
       stats, skips, ignored, resolution, rows, stored: stored.size,
-      exceptions: [...packetProblems, ...resolveExceptions.map((p) => ({ cause: p.cause as ExceptionCause, subject: p.subject, detail: p.detail }))],
+      exceptions: runExceptions,
     }));
     return { summaryPath: reportPath };
   }
@@ -290,7 +295,7 @@ export async function runPackets(ctx: PacketRunContext, deps: FirstLoadDeps): Pr
   const refused = packetGateBlockers(prior as PacketSpotCheckFile, fresh, (readJson(rowsPath) as { hash?: string }).hash ?? null, hash);
   if (refused.length) return { refused };
   if (!deps.connect || !deps.storage) throw new Error('--apply --packets needs a database connection and storage');
-  return { packetsApplied: await applyPackets(city, read, texts, toWrite, deps, now) };
+  return { packetsApplied: await applyPackets(city, read, texts, toWrite, runExceptions, deps, now) };
 }
 
 /** Everything that stops --apply --packets. Same wording style as the sponsor gate in first-load.ts. */
@@ -309,12 +314,13 @@ function packetGateBlockers(prior: PacketSpotCheckFile, fresh: PacketSpotCheckFi
 // ---- --apply --packets -------------------------------------------------------------------------------------------------
 
 async function applyPackets(
-  city: CityConfig, read: Read, texts: Map<string, { doc: PacketDocument; text: string }>, rows: Sponsorship[], deps: FirstLoadDeps, now: Date,
+  city: CityConfig, read: Read, texts: Map<string, { doc: PacketDocument; text: string }>, rows: Sponsorship[],
+  exceptions: FoundException[], deps: FirstLoadDeps, now: Date,
 ): Promise<NonNullable<FirstLoadResult['packetsApplied']>> {
   const runId = `local-record-first-load-packets-${now.toISOString()}`;
   const storage = deps.storage as NonNullable<FirstLoadDeps['storage']>;
   const db = await (deps.connect as NonNullable<FirstLoadDeps['connect']>)();
-  const done = { sponsorshipsWritten: 0, skippedStored: 0, documentsSaved: 0, unknownItems: 0, dropped: 0, keptStored: 0 };
+  const done = { sponsorshipsWritten: 0, skippedStored: 0, documentsSaved: 0, unknownItems: 0, dropped: 0, keptStored: 0, exceptions: 0 };
   try {
     await db.query('BEGIN');
     const docId = new Map<string, string>();
@@ -369,6 +375,12 @@ async function applyPackets(
       done.unknownItems = w.unknownItems;
       done.dropped = w.dropped;
       done.keptStored = w.keptStored;
+    }
+    // The sponsor exceptions of this run (no_item lines, disagreements, names that do not resolve), with the same
+    // subjects and details packet-report.md lists. unknown_item is recorded by writeSponsorships itself.
+    for (const e of exceptions) {
+      await recordException(db, city.scope, runId, e.cause, e.subject, e.detail);
+      done.exceptions++;
     }
     await db.query('COMMIT');
   } catch (e) {
