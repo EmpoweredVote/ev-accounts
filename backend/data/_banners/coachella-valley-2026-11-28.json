@@ -1,0 +1,85 @@
+{
+ "_note": "Five Coachella Valley city banners, 1700x540, cropped by the operator in the banner-picker artifact (https://claude.ai/artifact/KRHJ4QHd4VtD8T9NpZD44G) on 2026-11-28. Crops are fractions of the source image. 'focus' is the CSS object-position for the desktop 6:1 strip and must be carried with the image. Composed from the 3840px Commons renditions (indio from the 2894px original); every crop was downscaled, none enlarged. Uploaded 2026-11-28 to politician_photos/cities/ (new objects, never overwritten), each re-downloaded byte-identical on the plain and a cache-busted URL. Registered in essentials #267 (src + focus + credit) and served by civic-spaces since #185; the four new cities became covered places in essentials #268. Indio is stored as indio-v2.jpg because the old cities/indio.jpg (a different cut) is still in the bucket and an in-place overwrite leaves the CDN serving old bytes.",
+ "banners": [
+  {
+   "slug": "indio",
+   "storage": "cities/indio-v2.jpg",
+   "focus": "50% 0%",
+   "crop": {
+    "x": 0,
+    "y": 0.1705,
+    "w": 1,
+    "h": 0.5087
+   },
+   "source": "https://commons.wikimedia.org/wiki/File:Welcome_to_Indio,_California.jpg",
+   "author": "Northwalker",
+   "license": "CC0",
+   "file": "indio-v2.jpg",
+   "sha256_prefix": "fbff4c799374fd3a"
+  },
+  {
+   "slug": "coachella",
+   "storage": "cities/coachella.jpg",
+   "focus": "50% 17%",
+   "crop": {
+    "x": 0,
+    "y": 0.3243,
+    "w": 1,
+    "h": 0.4764
+   },
+   "source": "https://commons.wikimedia.org/wiki/File:Coachella_City_Hall.jpg",
+   "author": "Visitor7",
+   "license": "CC BY-SA 3.0",
+   "file": "coachella.jpg",
+   "sha256_prefix": "3249c23433f36e2c"
+  },
+  {
+   "slug": "la-quinta",
+   "storage": "cities/la-quinta.jpg",
+   "focus": "50% 58%",
+   "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 1,
+    "h": 0.7069
+   },
+   "source": "https://commons.wikimedia.org/wiki/File:Andalusia_Country_Club_2023.jpg",
+   "author": "John D. from Pasadena, USA",
+   "license": "CC BY 2.0",
+   "file": "la-quinta.jpg",
+   "sha256_prefix": "ba0f5b698928f48b"
+  },
+  {
+   "slug": "palm-desert",
+   "storage": "cities/palm-desert.jpg",
+   "focus": "50% 74%",
+   "crop": {
+    "x": 0,
+    "y": 0.398,
+    "w": 1,
+    "h": 0.4765
+   },
+   "source": "https://commons.wikimedia.org/wiki/File:El_Paseo_(Palm_Desert)_01.jpg",
+   "author": "Visitor7",
+   "license": "CC BY-SA 3.0",
+   "file": "palm-desert.jpg",
+   "sha256_prefix": "a130fd67ca9d167e"
+  },
+  {
+   "slug": "indian-wells",
+   "storage": "cities/indian-wells.jpg",
+   "focus": "50% 49%",
+   "crop": {
+    "x": 0.2434,
+    "y": 0,
+    "w": 0.4898,
+    "h": 0.6474
+   },
+   "source": "https://commons.wikimedia.org/wiki/File:Indian_Wells_Tennis_Garden_grounds_in_the_evening.jpg",
+   "author": "IvanAndreevich",
+   "license": "CC BY 3.0",
+   "file": "indian-wells.jpg",
+   "sha256_prefix": "d3299d6413b93b76"
+  }
+ ]
+}
