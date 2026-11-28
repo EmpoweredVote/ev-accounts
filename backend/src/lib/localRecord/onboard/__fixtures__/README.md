@@ -45,3 +45,5 @@ Fetched 2026-11-26.
   - `9702.txt`: 2022-01-19 packet, page 64: Res 22-02 Amendment 01 form ("Resolution #: 22-02" / "Submitted By: Cm. Flaherty").
   - `10926.txt`: 2022-10-12 packet, page 2: App Ord 22-01 Amendment 01 form, its label wrapped as "Appropriation" over
     "Ordinance #: 22-01" ("Submitted By: Cm. Sgambelluri").
+  - `15924.txt`: 2025-12-03 Packet, page 31: Ord 2025-44 Amendment 01 form whose lines start with the Symbol-font
+    bullet U+F0B7 ("Submitted by: Councilmember Asare").

@@ -29,7 +29,8 @@ export interface PacketSponsors {
 }
 
 const collapse = (s: string): string => s.replace(/\s+/g, ' ').trim();
-const BULLET = String.raw`(?:[●•▪◦]\s*)?`;
+/** A list bullet before a form line. U+F0B7 is the Symbol-font bullet some 2025 forms print (meeting file 15924). */
+const BULLET = String.raw`(?:[●•▪◦\uf0b7]\s*)?`;
 
 /** "Amendment #: 01", "Amendment: 01", "Amendment No.: 3", "● Amendment #: Amendment 05". The value is group 1. */
 const FORM_HEADER = new RegExp(String.raw`^${BULLET}Amendment\s*(?:#|No\.?)?\s*:\s*(.*)$`, 'i');

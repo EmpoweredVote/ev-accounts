@@ -84,6 +84,12 @@ describe('packetSponsorSentences: amendment forms', () => {
     expect(packetSponsorSentences(packet('10926')).found.filter((x) => x.itemNumber === 'Ord 22-01')).toEqual([]);
   });
 
+  it('15924 (2025): form lines behind the Symbol-font bullet U+F0B7', () => {
+    const s = only('15924', 'Ord 2025-44', 'Amendment 01');
+    expect(printed(s)).toEqual(['Asare']);
+    expectOneLine(s.sentence, 'Submitted by:');
+  });
+
   it('16451: a cover page gives nothing', () => {
     expect(packetSponsorSentences(packet('16451'))).toEqual({ found: [], ignored: [] });
   });
