@@ -1,0 +1,174 @@
+{
+  "fips": "18139",
+  "county": "Rush",
+  "read": "2026-11-28",
+  "website": "https://rushcounty.in.gov",
+  "sources": {
+    "commissioners": "rushcounty.in.gov/county-commissioners/: \"Center District Ron Jarman\", \"Southern District Jeff Wilson\", \"Northern District Kenny Aulbach\" (the election record calls the Center district \"Middle\")",
+    "council": "rushcounty.in.gov/county-council/: \"Charles A. Smith, At Large\", \"Dennis Corn, At Large\", \"Carl Harcourt, District 2\", \"Kyle Gardner, At Large\", \"Scott Barnes, District 3\", \"Janet Kile, District 4\", \"Amy Grocox, District 1\"",
+    "office": "the office's own page, rushcounty.in.gov/<office>/, which names the officeholder",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"65th Judicial Circuit ( Rush County) / Prosecutor: Philip J. Caviness\""
+  },
+  "seats": [
+    {
+      "kind": "commissioner",
+      "district": "Middle",
+      "holder": "Ron Jarman",
+      "alt": [
+        "Ronald (Ron) Jarman"
+      ],
+      "src": "commissioners"
+    },
+    {
+      "kind": "commissioner",
+      "district": "Northern",
+      "holder": "Kenny Aulbach",
+      "src": "commissioners"
+    },
+    {
+      "kind": "commissioner",
+      "district": "Southern",
+      "holder": "Jeff Wilson",
+      "alt": [
+        "Jeffery (Jeff) Wilson"
+      ],
+      "src": "commissioners"
+    },
+    {
+      "kind": "council",
+      "district": "1",
+      "holder": "Amy Grocox",
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "2",
+      "holder": "Carl Harcourt",
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "3",
+      "holder": "Scott Barnes",
+      "alt": [
+        "Scott D Barnes"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "4",
+      "holder": "Janet Kile",
+      "alt": [
+        "Janet D Kile"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Kyle Gardner",
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Dennis Corn",
+      "alt": [
+        "Dennis O Corn",
+        "Denny Corn"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Charles A. Smith",
+      "alt": [
+        "CHARLES (CHARLIE) SMITH",
+        "Charlie Smith"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "assessor",
+      "holder": "Mary Ann Bridges",
+      "src": "office",
+      "quote": "/assessor/: \"Mary Ann Bridges\""
+    },
+    {
+      "kind": "auditor",
+      "holder": "Tammy Justice",
+      "src": "office",
+      "quote": "/auditor/: \"Tammy Justice\""
+    },
+    {
+      "kind": "clerk",
+      "holder": "Jenny Sammons",
+      "alt": [
+        "Jennifer (Jenny) Sammons"
+      ],
+      "src": "office",
+      "quote": "/clerk/: \"JENNY SAMMONS\""
+    },
+    {
+      "kind": "coroner",
+      "holder": "Scott Medd",
+      "src": "office",
+      "quote": "/coroner/: \"Scott Medd, Coroner\""
+    },
+    {
+      "kind": "recorder",
+      "holder": "Debbie Richardson",
+      "src": "office",
+      "quote": "/recorder/: \"Debbie Richardson\""
+    },
+    {
+      "kind": "sheriff",
+      "holder": "Allan Rice",
+      "alt": [
+        "Allan C Rice"
+      ],
+      "src": "office",
+      "quote": "/sheriff/: \"Sheriff Allan Rice 70-45\""
+    },
+    {
+      "kind": "surveyor",
+      "holder": "Ryan Miller",
+      "how": "appointed",
+      "src": "office",
+      "quote": "/surveyor/: \"RYAN MILLER\" / \"In charge of all county maps and maintenance of all regulated drains in the county.\"; the 2024 winner, Marvin L Rees, is not on the page. The page does not say when or why Rees left."
+    },
+    {
+      "kind": "treasurer",
+      "holder": "Susan Spaeth",
+      "alt": [
+        "Susan N Spaeth"
+      ],
+      "src": "office",
+      "quote": "/treasurer/: \"Susan Spaeth\""
+    },
+    {
+      "kind": "prosecutor",
+      "holder": "Philip J. Caviness",
+      "src": "prosecutor"
+    }
+  ],
+  "namesakes": [
+    {
+      "name": "Jeff Wilson",
+      "id": "30b9e404-4c84-4cb0-baab-5193ba0ffa74",
+      "why": "2026 candidate for U.S. Representative District 13 (Indiana has nine districts), not the Rush County IN official"
+    },
+    {
+      "name": "Jeff Wilson",
+      "id": "aadf55f0-a4b4-4a4a-acf0-bfce06815149",
+      "why": "Washington State Senator, not the Rush County IN official"
+    },
+    {
+      "name": "Charles Smith",
+      "id": "60b7bab9-9e46-4cf4-9d9e-8e6592331e64",
+      "why": "North Carolina State Representative, not the Rush County IN official Charles A. Smith"
+    }
+  ]
+}

@@ -1,29 +1,162 @@
 {
-  "fips": "18035", "county": "Delaware", "read": "2026-11-28", "website": "https://delawarecounty.in.gov",
+  "fips": "18035",
+  "county": "Delaware",
+  "read": "2026-11-28",
+  "website": "https://delawarecounty.in.gov",
   "sources": {
     "elected": "delawarecounty.in.gov/People?filter_categories[]=57 (Elected officials; the live site answers 403 to page-text and Chrome, read through an Internet Archive capture taken 2026-11-28: https://web.archive.org/web/20261128201315/https://delawarecounty.in.gov/People?filter_categories%5B%5D=57): \"Ed Carroll Auditor\", \"James Carmichael County Assessor\", \"Bradley Polk County Treasurer\", \"Stephen D. Brand Commissioner - District 1\", \"Sherry Riggin Commissioner - District 2\", \"Shannon Henry Commissioner - District 3\", \"Tony Skinner Sheriff\", \"Rick Spangler County Clerk\", \"Gavin Greene County Coroner\", \"Jan Smoot County Recorder\", \"Tom Borchers County Surveyor\", \"Jessica Piper Council At-Large\", \"Eugene Whitehead Council At-Large\", \"Brad Bookout Council At-Large\", \"Dan Flanagan Council District 1\", \"William Hughes Council District 2\", \"Matt Kantz Council District 3\", \"Jim Mochal Council District 4\"",
     "prosecutor": "in.gov/ipac/find-your-prosecutor: \"46th Judicial Circuit ( Delaware County) / Prosecutor: Eric M. Hoffman\""
   },
   "seats": [
-    { "kind": "commissioner", "district": "1", "holder": "Stephen D. Brand", "alt": ["Stephen Brand"], "src": "elected" },
-    { "kind": "commissioner", "district": "2", "holder": "Sherry Riggin", "alt": ["Sherry K Riggin"], "src": "elected" },
-    { "kind": "commissioner", "district": "3", "holder": "Shannon Henry", "src": "elected" },
-    { "kind": "council", "district": "1", "holder": "Dan Flanagan", "alt": ["Daniel Flanagan"], "src": "elected" },
-    { "kind": "council", "district": "2", "holder": "William Hughes", "alt": ["William V. Hughes"], "src": "elected" },
-    { "kind": "council", "district": "3", "holder": "Matt Kantz", "src": "elected" },
-    { "kind": "council", "district": "4", "holder": "Jim Mochal", "alt": ["James (Jim) Mochal", "James Mochal"], "how": "appointed", "src": "elected",
-      "quote": "the elected-officials page reads \"Jim Mochal Council District 4\"; the 2022 winner was Jane Lasater (the page does not say why she left). Mochal also won the seat 2026-11-03" },
-    { "kind": "council", "district": "At Large", "holder": "Jessica Piper", "src": "elected" },
-    { "kind": "council", "district": "At Large", "holder": "Eugene Whitehead", "src": "elected" },
-    { "kind": "council", "district": "At Large", "holder": "Brad Bookout", "alt": ["Bradley T. Bookout"], "src": "elected" },
-    { "kind": "assessor", "holder": "James Carmichael", "alt": ["James D Carmichael"], "src": "elected" },
-    { "kind": "auditor", "holder": "Ed Carroll", "src": "elected" },
-    { "kind": "clerk", "holder": "Rick Spangler", "src": "elected" },
-    { "kind": "coroner", "holder": "Gavin Greene", "alt": ["Gavin S Greene"], "src": "elected" },
-    { "kind": "recorder", "holder": "Jan Smoot", "alt": ["Jan E Smoot"], "src": "elected" },
-    { "kind": "sheriff", "holder": "Tony Skinner", "src": "elected" },
-    { "kind": "surveyor", "holder": "Tom Borchers", "src": "elected" },
-    { "kind": "treasurer", "holder": "Bradley Polk", "alt": ["Bradley (Brad) Polk"], "src": "elected" },
-    { "kind": "prosecutor", "holder": "Eric M. Hoffman", "src": "prosecutor" }
+    {
+      "kind": "commissioner",
+      "district": "1",
+      "holder": "Stephen D. Brand",
+      "alt": [
+        "Stephen Brand"
+      ],
+      "src": "elected"
+    },
+    {
+      "kind": "commissioner",
+      "district": "2",
+      "holder": "Sherry Riggin",
+      "alt": [
+        "Sherry K Riggin"
+      ],
+      "src": "elected"
+    },
+    {
+      "kind": "commissioner",
+      "district": "3",
+      "holder": "Shannon Henry",
+      "src": "elected"
+    },
+    {
+      "kind": "council",
+      "district": "1",
+      "holder": "Dan Flanagan",
+      "alt": [
+        "Daniel Flanagan"
+      ],
+      "src": "elected"
+    },
+    {
+      "kind": "council",
+      "district": "2",
+      "holder": "William Hughes",
+      "alt": [
+        "William V. Hughes"
+      ],
+      "src": "elected"
+    },
+    {
+      "kind": "council",
+      "district": "3",
+      "holder": "Matt Kantz",
+      "src": "elected"
+    },
+    {
+      "kind": "council",
+      "district": "4",
+      "holder": "Jim Mochal",
+      "alt": [
+        "James (Jim) Mochal",
+        "James Mochal"
+      ],
+      "how": "appointed",
+      "src": "elected",
+      "quote": "the elected-officials page reads \"Jim Mochal Council District 4\"; the 2022 winner was Jane Lasater (the page does not say why she left). Mochal also won the seat 2026-11-03"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Jessica Piper",
+      "src": "elected"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Eugene Whitehead",
+      "src": "elected"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Brad Bookout",
+      "alt": [
+        "Bradley T. Bookout"
+      ],
+      "src": "elected"
+    },
+    {
+      "kind": "assessor",
+      "holder": "James Carmichael",
+      "alt": [
+        "James D Carmichael"
+      ],
+      "src": "elected"
+    },
+    {
+      "kind": "auditor",
+      "holder": "Ed Carroll",
+      "src": "elected"
+    },
+    {
+      "kind": "clerk",
+      "holder": "Rick Spangler",
+      "src": "elected"
+    },
+    {
+      "kind": "coroner",
+      "holder": "Gavin Greene",
+      "alt": [
+        "Gavin S Greene"
+      ],
+      "src": "elected"
+    },
+    {
+      "kind": "recorder",
+      "holder": "Jan Smoot",
+      "alt": [
+        "Jan E Smoot"
+      ],
+      "src": "elected"
+    },
+    {
+      "kind": "sheriff",
+      "holder": "Tony Skinner",
+      "src": "elected"
+    },
+    {
+      "kind": "surveyor",
+      "holder": "Tom Borchers",
+      "src": "elected"
+    },
+    {
+      "kind": "treasurer",
+      "holder": "Bradley Polk",
+      "alt": [
+        "Bradley (Brad) Polk"
+      ],
+      "src": "elected"
+    },
+    {
+      "kind": "prosecutor",
+      "holder": "Eric M. Hoffman",
+      "src": "prosecutor"
+    }
+  ],
+  "namesakes": [
+    {
+      "name": "David Williams",
+      "id": "02ff3b3f-11e6-5b11-a0a0-f142a381522d",
+      "why": "Escambia County FL school board member, not the Delaware County IN official"
+    },
+    {
+      "name": "David Williams",
+      "id": "7c6be1d8-f01a-49b3-bf42-b161fdcebbfe",
+      "why": "2026 Virginia U.S. Senate candidate, not the Delaware County IN official"
+    }
   ]
 }

@@ -1,0 +1,35 @@
+{
+  "fips": "18147",
+  "county": "Spencer",
+  "read": "2026-11-28",
+  "website": "https://www.in.gov/counties/spencer",
+  "sources": {
+    "commissioners": "in.gov/counties/spencer/government/county-commissioners2: \"James Seiler-President District 1 : Ohio & Luce Townships\", \"Heather Gries-Vice President District 2 : Carter, Clay, Grass & Jackson Townships\", \"Malcom (Mac) Webb District 3 : Hammond, Huff & Harrison Townships\"",
+    "council": "in.gov/counties/spencer/government/common-council (the county council, titled \"Common Council\" on the site): \"Steve Haaff - District 1\", \"Susan Harris - District 2\", \"David Fromme - District 3\", \"Justin Grose - District 4\", \"At Large\" \"Aaron P. Benton - President\", \"David J. Gogel\", \"Brian Greulich-Vice President\"",
+    "positions": "in.gov/counties/spencer/departments/elections-voter-registration/elected-appointed-officials/county-and-rockport-positions (\"County Positions\"): \"County Assessor Melissa Woolard\", \"County Auditor Melissa Bunner\", \"County Clerk Darrell Stephens\", \"County Coroner Layla Thayer\", \"County Recorder Kensie Smith Coultas\", \"County Sheriff Sherri Heichelbech\", \"County Surveyor Tyler Daming\", \"County Treasurer Elaine Jones\"",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"84th Judicial Circuit ( Spencer County) / Prosecutor: Megan Bennet\"; the county's Elected & Appointed Officials page also reads \"Megan Bennet-Prosecutor\""
+  },
+  "seats": [
+    { "kind": "commissioner", "district": "1", "holder": "James Seiler", "alt": ["JIM SEILER", "Jim Seiler"], "src": "commissioners" },
+    { "kind": "commissioner", "district": "2", "holder": "Heather Gries", "alt": ["HEATHER J GRIES"], "src": "commissioners" },
+    { "kind": "commissioner", "district": "3", "holder": "Malcom (Mac) Webb", "alt": ["MALCOLM (MAC) WEBB", "Mac Webb"], "src": "commissioners" },
+    { "kind": "council", "district": "1", "holder": "Steve Haaff", "src": "council" },
+    { "kind": "council", "district": "2", "holder": "Susan Harris", "alt": ["SUSAN KIRKPATRICK HARRIS"], "src": "council" },
+    { "kind": "council", "district": "3", "holder": "David Fromme", "src": "council",
+      "quote": "the council page reads \"David Fromme - District 3\". The 2022 election data list two District 3 winners (DAVID FROMME; TODD GRUNDHOEFER); the county page seats only Fromme in District 3 and does not list Grundhoefer at all." },
+    { "kind": "council", "district": "4", "holder": "Justin Grose", "src": "council",
+      "quote": "the council page reads \"Justin Grose - District 4\". The 2022 election data list two District 4 winners (JUSTIN GROSE; TODD B RUXER); the county page seats only Grose in District 4 and does not list Ruxer at all." },
+    { "kind": "council", "district": "At Large", "holder": "Aaron P. Benton", "alt": ["AARON PATRICK BENTON"], "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "David J. Gogel", "alt": ["DAVID GOGEL"], "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Brian Greulich", "alt": ["BRIAN E GREULICH"], "src": "council" },
+    { "kind": "assessor", "holder": "Melissa Woolard", "alt": ["MELISSA N WOOLARD"], "src": "positions" },
+    { "kind": "auditor", "holder": "Melissa Bunner", "src": "positions" },
+    { "kind": "clerk", "holder": "Darrell Stephens", "alt": ["DARRELL (HEAVY) STEPHENS"], "src": "positions" },
+    { "kind": "coroner", "holder": "Layla Thayer", "alt": ["LAYLA C THAYER"], "src": "positions" },
+    { "kind": "recorder", "holder": "Kensie Smith Coultas", "alt": ["KENSIE COULTAS"], "src": "positions" },
+    { "kind": "sheriff", "holder": "Sherri Heichelbech", "src": "positions" },
+    { "kind": "surveyor", "holder": "Tyler Daming", "src": "positions" },
+    { "kind": "treasurer", "holder": "Elaine Jones", "src": "positions" },
+    { "kind": "prosecutor", "holder": "Megan Bennet", "alt": ["Megan L. Bennet"], "src": "prosecutor" }
+  ]
+}

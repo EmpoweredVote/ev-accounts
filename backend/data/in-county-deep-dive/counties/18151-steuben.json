@@ -1,0 +1,36 @@
+{
+  "fips": "18151",
+  "county": "Steuben",
+  "read": "2026-11-28",
+  "website": "https://www.co.steuben.in.us",
+  "sources": {
+    "officials": "co.steuben.in.us/government/elected_officials.php: \"Commissioners\" \"Andy Laughlin, North District\", \"Rick Shipe, Middle District\", \"Wil Howard, South District\"; \"County Council\" \"Dan Caruso, President\", \"Christina Cress, Vice President\", \"Ruth Beer\", \"Bill McClanahan\", \"Lisa Aldrich\", \"Eric Prall\", \"Renee Carper\"; \"Assessor: Kim Anderson\", \"Auditor: Kelli Johnson\", \"Circuit Court Judge: Jeremy Musser\", \"Clerk of Court: Tangi Manahan\", \"Coroner: Rodney Snyder\", \"Prosecuting Attorney: Travis Musser\", \"Recorder: Dani Parrish\", \"Sheriff: Rodney Robinson\", \"Surveyor: Jim Slabaugh\", \"Treasurer: LeAnn Boots\"",
+    "council": "co.steuben.in.us/government/county_council/members.php: \"Lisa Aldrich\", \"Ruth Beer\", \"Dan Caruso\", \"Christina Cress\", \"Renee Carper\", \"Eric Prall\", \"Bill McClanahan\" — NO DISTRICTS on any county page. Continuing members take the district they won; for the three new members see each row's quote",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"85th Judicial Circuit ( Steuben County) / Prosecutor: Travis B. Musser\""
+  },
+  "seats": [
+    { "kind": "commissioner", "district": "Middle", "holder": "Rick Shipe", "alt": ["RICHARD RICK SHIPE"], "src": "officials" },
+    { "kind": "commissioner", "district": "North", "holder": "Andy Laughlin", "src": "officials" },
+    { "kind": "commissioner", "district": "South", "holder": "Wil Howard", "src": "officials" },
+    { "kind": "council", "district": "1", "holder": "Christina Cress", "src": "officials" },
+    { "kind": "council", "district": "2", "holder": "Eric Prall", "alt": ["ERIC M PRALL"], "how": "appointed", "src": "officials",
+      "quote": "the council list names \"Eric Prall\" with no district. The 2022 District 2 winner, Richard (Rick) Shipe, is now the Middle District commissioner (\"Rick Shipe, Middle District\"), so District 2 was vacated. District 2 is INFERRED: Prall is the 2026-11-03 winner of District 2 in the election record; no county page states his district." },
+    { "kind": "council", "district": "3", "holder": "Ruth Beer", "alt": ["RUTH (HUGHES) BEER"], "src": "officials" },
+    { "kind": "council", "district": "4", "holder": "Renee Carper", "how": "appointed", "src": "officials",
+      "quote": "the council list names \"Renee Carper\" with no district; the 2022 District 4 winner, Tony Isa, is on no county page. District 4 is INFERRED: Carper is the 2026-11-03 winner of District 4 in the election record; no county page states her district or why Isa left." },
+    { "kind": "council", "district": "At Large", "holder": "Dan Caruso", "src": "officials" },
+    { "kind": "council", "district": "At Large", "holder": "Lisa Aldrich", "src": "officials" },
+    { "kind": "council", "district": "At Large", "holder": "Bill McClanahan", "how": "appointed", "src": "officials",
+      "quote": "the council list names \"Bill McClanahan\" with no district; the 2024 at-large winner William (Bill) Harter is on no county page. At Large is INFERRED by elimination: the other six members fill Districts 1-4 and two at-large seats; no county page states his seat or why Harter left." },
+    { "kind": "assessor", "holder": "Kim Anderson", "alt": ["KIMBERLY K ANDERSON"], "src": "officials" },
+    { "kind": "auditor", "holder": "Kelli Johnson", "alt": ["KELLI WILDER-JOHNSON", "KELLI WILDER JOHNSON"], "src": "officials" },
+    { "kind": "clerk", "holder": "Tangi Manahan", "src": "officials" },
+    { "kind": "coroner", "holder": "Rodney Snyder", "alt": ["RODNEY W SNYDER"], "src": "officials" },
+    { "kind": "recorder", "holder": "Dani Parrish", "alt": ["DANI LOU PARRISH"], "src": "officials" },
+    { "kind": "sheriff", "holder": "Rodney Robinson", "alt": ["RODNEY \"RJ\" ROBINSON"], "src": "officials" },
+    { "kind": "surveyor", "holder": "Jim Slabaugh", "src": "officials" },
+    { "kind": "treasurer", "holder": "LeAnn Boots", "alt": ["LEANN DUNHAM BOOTS"], "src": "officials" },
+    { "kind": "prosecutor", "holder": "Travis B. Musser", "alt": ["Travis Musser"], "how": "appointed", "src": "prosecutor",
+      "quote": "IPAC: \"Prosecutor: Travis B. Musser\"; the county's elected-officials page reads \"Prosecuting Attorney: Travis Musser\" and \"Circuit Court Judge: Jeremy Musser\" — the 2022 prosecutor winner, Jeremy T. Musser, is now the circuit judge" }
+  ]
+}

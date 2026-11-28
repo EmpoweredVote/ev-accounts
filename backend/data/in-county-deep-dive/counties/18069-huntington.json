@@ -1,0 +1,30 @@
+{
+  "fips": "18069", "county": "Huntington", "read": "2026-11-28", "website": "https://www.huntington.in.us/county",
+  "sources": {
+    "commissioners": "huntington.in.us/county/commissioners/: \"District 1: Rob Miller\", \"District 2: Terry Stoffel\", \"District 3: Tom Wall\"",
+    "council": "huntington.in.us/county/council/: \"John Stoeckley District 1\", \"Kendall Mickley District 2\", \"Keith Eller District 3\", \"Brian Warpup District 4\", \"Shane Bickel At Large\", \"Jamie Hotchkiss At Large\", \"Terry Miller At Large\"",
+    "office": "the office's own page, huntington.in.us/county/department/index.php?structureid=N, whose \"Contact Us\" block names the officeholder with title",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"56th Judicial Circuit ( Huntington County) / Prosecutor: Jeremy Nix\""
+  },
+  "seats": [
+    { "kind": "commissioner", "district": "1", "holder": "Rob Miller", "src": "commissioners" },
+    { "kind": "commissioner", "district": "2", "holder": "Terry Stoffel", "alt": ["TERRY STOFFEL"], "src": "commissioners" },
+    { "kind": "commissioner", "district": "3", "holder": "Tom Wall", "alt": ["TOM WALL"], "src": "commissioners" },
+    { "kind": "council", "district": "1", "holder": "John Stoeckley", "alt": ["John R. Stoeckley"], "src": "council" },
+    { "kind": "council", "district": "2", "holder": "Kendall Mickley", "src": "council" },
+    { "kind": "council", "district": "3", "holder": "Keith Eller", "alt": ["Raymond (Keith) Eller"], "src": "council" },
+    { "kind": "council", "district": "4", "holder": "Brian Warpup", "alt": ["Brian L. Warpup"], "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Shane Bickel", "alt": ["SHANE R. BICKEL"], "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Jamie Hotchkiss", "alt": ["JAMES (JAMIE) W. HOTCHKISS"], "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Terry Miller", "alt": ["TERRY L. MILLER"], "src": "council" },
+    { "kind": "assessor", "holder": "Jill Zorger", "alt": ["Jill E. Amick-Zorger"], "src": "office", "quote": "structureid=11: \"Jill Zorger, County Assessor\"" },
+    { "kind": "auditor", "holder": "Jill Landrum", "alt": ["Jill M. Landrum"], "src": "office", "quote": "structureid=12: \"Jill Landrum, Auditor\"" },
+    { "kind": "clerk", "holder": "Shelley Septer", "alt": ["Shelley Malone Septer"], "src": "office", "quote": "structureid=13: \"Shelley Septer, Clerk\"" },
+    { "kind": "coroner", "holder": "Philip Zahm", "alt": ["PHILIP S. ZAHM"], "src": "office", "quote": "structureid=16: \"Philip Zahm, MDI, Coroner\"" },
+    { "kind": "recorder", "holder": "Vicki G. Pearson", "src": "office", "quote": "structureid=36: \"Vicki G. Pearson, County Recorder\"" },
+    { "kind": "sheriff", "holder": "Chris Newton", "alt": ["Chris E. Newton", "Christian E. Newton"], "src": "office", "quote": "structureid=37: \"Sheriff Christian E. Newton\", \"Sheriff Chris Newton\"" },
+    { "kind": "surveyor", "holder": "Jerry Meehan, Jr.", "alt": ["Jerry B. Meehan Jr."], "src": "office", "quote": "structureid=40: \"Jerry Meehan, Jr., County Surveyor\"" },
+    { "kind": "treasurer", "holder": "Brenda Hamilton", "alt": ["BRENDA S. HAMILTON"], "src": "office", "quote": "structureid=41: \"Brenda Hamilton, Treasurer\"" },
+    { "kind": "prosecutor", "holder": "Jeremy Nix", "alt": ["Jeremy K. Nix"], "src": "prosecutor" }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "fips": "18043", "county": "Floyd", "read": "2026-11-28", "website": "https://www.in.gov/counties/floyd/",
+  "sources": {
+    "commissioners": "in.gov/counties/floyd/department/commissioners: \"Al Knable District 1 New Albany\", \"Frank Loop District 2 Greenville & Lafayette\", \"Jason Sharp District 3 Georgetown & Franklin\"",
+    "council": "in.gov/counties/floyd/department/county-council: \"Tony Toran 1st District ... Term Ends 2026\", \"Jim Freiberger 2nd District\", \"Danny Short 3rd District (President)\", \"Denise Konkle 4th District\", \"Dale Bagshaw At Large ... Term Ends 2028\", \"Sam Sarkisian At Large\", \"Matt Millies At Large\"",
+    "office": "the office's own page under in.gov/counties/floyd/department/, which names the officeholder",
+    "sheriff": "fcsdin.com (the Floyd County Sheriff's Office site, linked from the county's sheriff page): \"Sheriff Steve Bush welcomes you to our online headquarters.\"",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"52nd Judicial Circuit ( Floyd County) / Prosecutor: Chris Lane\""
+  },
+  "seats": [
+    { "kind": "commissioner", "district": "1", "holder": "Al Knable", "src": "commissioners" },
+    { "kind": "commissioner", "district": "2", "holder": "Frank Loop", "alt": ["FRANK A LOOP"], "src": "commissioners" },
+    { "kind": "commissioner", "district": "3", "holder": "Jason Sharp", "alt": ["JASON SHARP"], "src": "commissioners" },
+    { "kind": "council", "district": "1", "holder": "Tony Toran", "src": "council" },
+    { "kind": "council", "district": "2", "holder": "Jim Freiberger", "src": "council" },
+    { "kind": "council", "district": "3", "holder": "Danny Short", "src": "council" },
+    { "kind": "council", "district": "4", "holder": "Denise Konkle", "alt": ["Denise Ann Konkle"], "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Dale Bagshaw", "alt": ["D M BAGSHAW"], "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Sam Sarkisian", "alt": ["SAM SARKISIAN"], "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Matt Millies", "alt": ["MATT MILLIES"], "src": "council" },
+    { "kind": "assessor", "holder": "Terry Watson", "alt": ["Terry L Watson", "TERRY LEE WATSON"], "src": "office", "quote": "assessors-office: \"Terry Watson County Assessor\"" },
+    { "kind": "auditor", "holder": "Diana Topping", "alt": ["Diana M Topping"], "src": "office", "quote": "auditors-office: \"Floyd County Auditor Diana Topping\"" },
+    { "kind": "clerk", "holder": "Danita Burks", "src": "office", "quote": "clerks-office: \"Danita Burks - Floyd County Clerk\"" },
+    { "kind": "coroner", "holder": "Matthew Tomlin", "alt": ["MATTHEW TOMLIN"], "src": "office", "quote": "coroner: \"Matthew Tomlin, Coroner\"" },
+    { "kind": "recorder", "holder": "Lois Endris", "alt": ["LOIS NAVILLE ENDRIS"], "src": "office", "quote": "recorder: \"Lois Endris Floyd County Recorder\"" },
+    { "kind": "sheriff", "holder": "Steve Bush", "src": "sheriff" },
+    { "kind": "surveyor", "holder": "John G. Brinkworth, III", "alt": ["JOHN G BRINKWORTH III"], "src": "office", "quote": "surveyor: \"John G. Brinkworth, III.\"" },
+    { "kind": "treasurer", "holder": "Steve Burks", "alt": ["STEVE BURKS"], "src": "office", "quote": "treasurer: \"Steve Burks - Treasurer\"" },
+    { "kind": "prosecutor", "holder": "Chris Lane", "src": "prosecutor" }
+  ]
+}

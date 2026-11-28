@@ -118,15 +118,23 @@ for (const file of files) {
 
   // Every roster seat is seated, and every seated seat is in the roster.
   const atLarge = c.seats.filter((s) => s.kind === 'council' && s.district === 'At Large');
+  // "omit": a seat no county page names a holder for. It is NOT created — an office with no holder is neither a
+  // guess nor a vacancy, and creating it would assert one or the other. The reason goes in the header.
+  for (const o of c.omit ?? []) {
+    if (!o.kind || !o.why) die(`${C}: an omit entry needs kind and why`);
+    decisions.push(`OMITTED ${o.kind} ${o.district ?? ''}: not created — ${o.why}`);
+  }
+  const omitted = (r) => (c.omit ?? []).filter((o) => o.kind === r.kind && (o.district ?? '') === r.district).length;
   for (const r of want) {
     const n = c.seats.filter((s) => s.kind === r.kind && (s.district ?? '') === r.district).length;
-    const need = r.kind === 'council' && r.district === 'At Large' ? 3 : 1;
+    const need = (r.kind === 'council' && r.district === 'At Large' ? 3 : 1) - omitted(r);
     if (n !== need) die(`${C}: roster seat ${r.kind} ${r.district || ''} is seated ${n} time(s) in ${basename(file)}, expected ${need}`);
   }
   for (const s of c.seats) {
     if (!want.some((r) => r.kind === s.kind && r.district === (s.district ?? ''))) die(`${C}: ${s.kind} ${s.district ?? ''} is not a seat in roster.json`);
   }
-  const wantAtLarge = want.some((r) => r.kind === 'council' && r.district === 'At Large') ? 3 : 0;   // St. Joseph: none
+  const wantAtLarge = (want.some((r) => r.kind === 'council' && r.district === 'At Large') ? 3 : 0)   // St. Joseph: none
+    - (c.omit ?? []).filter((o) => o.kind === 'council' && o.district === 'At Large').length;
   if (atLarge.length !== wantAtLarge) die(`${C}: ${atLarge.length} at-large seats, expected ${wantAtLarge}`);
 
   out.pre.push(`  -- ${C}
@@ -135,7 +143,7 @@ for (const file of files) {
   SELECT count(*) INTO n FROM essentials.geofence_boundaries WHERE mtfcc = 'G4020' AND geo_id = '${fips}';
   IF n <> 1 THEN RAISE EXCEPTION '${slot} pre: ${C} County outline ${fips}/G4020: % row(s)', n; END IF;
   SELECT count(*) INTO n FROM essentials.geofence_boundaries WHERE mtfcc = 'X0062' AND geo_id LIKE '${fips}0000_';
-  IF n <> ${c.seats.filter((s) => s.kind === 'council' && s.district !== 'At Large').length} THEN RAISE EXCEPTION '${slot} pre: ${C} council boundaries (X0062): % — run load-indiana-wayeo-council-boundaries.ts', n; END IF;`);
+  IF n <> ${want.filter((r) => r.kind === 'council' && r.district !== 'At Large').length} THEN RAISE EXCEPTION '${slot} pre: ${C} council boundaries (X0062): % — run load-indiana-wayeo-council-boundaries.ts', n; END IF;`);
   out.gov.push(`  ('${govId}'::uuid, ${q(`${C} County, Indiana, US`)}, '${fips}')`);
 
   const officeRows = [];   // for post-verify
@@ -201,8 +209,10 @@ for (const file of files) {
       if (r.incoming_2027.length !== 1) die(`${C} ${s.kind} ${s.district}: ${r.incoming_2027.length} 2026 winners`);
       const w = r.incoming_2027[0];
       const surnameOnly = parts(w.name).last === parts(s.holder).last && !isPerson(s.holder, s.alt, w.name);
-      if (surnameOnly) die(`${C} ${s.kind} ${s.district ?? ''}: 2026 winner ${w.name} shares a surname with holder ${s.holder} — decide by hand`);
-      if (isPerson(s.holder, s.alt, w.name)) {
+      // "incoming_same_person": true|false settles a surname-only match by hand, with "incoming_note" saying why.
+      if (surnameOnly && typeof s.incoming_same_person !== 'boolean') die(`${C} ${s.kind} ${s.district ?? ''}: 2026 winner ${w.name} shares a surname with holder ${s.holder} — decide by hand (incoming_same_person)`);
+      if (surnameOnly) decisions.push(`  2026 winner ${w.name} vs holder ${s.holder}: decided by hand, ${s.incoming_same_person ? 'SAME' : 'DIFFERENT'} person — ${s.incoming_note ?? '(no note)'}`);
+      if (s.incoming_same_person === true || (s.incoming_same_person !== false && isPerson(s.holder, s.alt, w.name))) {
         decisions.push(`  2026: ${w.name} re-elected — same holder, nothing written`);
         if (!hp.alts.some((a) => sameText(a, w.name)) && !sameText(w.name, hp.full)) hp.alts.push(w.name);
       } else {
@@ -230,6 +240,7 @@ for (const file of files) {
     Object.entries(c.sources).map(([k, v]) => `--   ${k}: ${v}`).join('\n') + '\n' + decisions.map((d) => `--   ${d}`).join('\n'));
 
   const nDistrictSeats = officeRows.filter((o) => o.mtfcc === 'X0062').length;
+  if (!nDistrictSeats) die(`${C}: no council district seat is seated, so the reach test has no district to stand in`);
   out.post.push(`  -- ${C}: every office holds today the person the county lists; the queued successor is the 2026 winner
   SELECT string_agg(v.title || ' -> ' || coalesce(p.full_name, 'NULL') || ' / next ' || coalesce(np.full_name, '-'), '; ') INTO bad
     FROM (VALUES
@@ -253,7 +264,7 @@ ${officeRows.map((o) => `      ('${o.officeId}'::uuid, ${q(o.title)}, ${q(o.hold
     JOIN essentials.offices o ON o.district_id = d.id
     JOIN essentials.chambers ch ON ch.id = o.chamber_id AND ch.government_id = '${govId}'
    WHERE public.ST_Covers(gb.geometry, (SELECT public.ST_PointOnSurface(geometry) FROM essentials.geofence_boundaries
-                                          WHERE mtfcc = 'X0062' AND geo_id = '${fips}00001'));
+                                          WHERE mtfcc = 'X0062' AND geo_id = '${officeRows.find((o) => o.mtfcc === 'X0062')?.geo ?? fips + '00001'}'));
   IF n <> ${officeRows.length - nDistrictSeats + 1} OR m <> 1 THEN RAISE EXCEPTION '${slot} post: ${C} District 1 point reaches % offices (% district seats), expected ${officeRows.length - nDistrictSeats + 1} (1)', n, m; END IF;`);
 }
 
