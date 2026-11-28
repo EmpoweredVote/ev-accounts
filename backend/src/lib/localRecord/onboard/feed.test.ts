@@ -1,7 +1,7 @@
 import { fileURLToPath } from 'node:url';
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
-import { listVoteDocuments, parseFeedTally, parseLegislationFeed } from './feed.js';
+import { listPacketDocuments, listVoteDocuments, parseFeedTally, parseLegislationFeed } from './feed.js';
 import { EXCEPTION_CAUSES } from '../types.js';
 
 const load = (name: string): unknown =>
@@ -137,6 +137,62 @@ describe('listVoteDocuments', () => {
       },
     });
     expect(out).toEqual([]);
+  });
+});
+
+describe('listPacketDocuments', () => {
+  const file = (id: number, type: string, filename: string, updated = '2026-05-01 10:00:00') => ({
+    id,
+    type,
+    filename,
+    updated,
+    url: `https://x/${id}`,
+  });
+
+  it('lists Packet files of Common Council meetings, not cancelled ones', () => {
+    const out = listPacketDocuments({
+      '2026-05-06': {
+        '19:30:00': [
+          {
+            id: 10,
+            title: 'Common Council Regular Session',
+            files: {
+              Packet: [file(1, 'Packet', 'Packet.pdf'), file(2, 'Packet', 'Packet_Addendum_1_x.pdf', '2026-05-07 09:00:00')],
+              Agenda: [file(3, 'Agenda', 'Agenda.pdf')],
+              Minutes: [file(4, 'Minutes', 'Minutes.pdf')],
+            },
+          },
+          { id: 11, title: 'CANCELED - Common Council Work Session', files: { Packet: [file(5, 'Packet', 'p.pdf')] } },
+          { id: 13, title: 'Cancelled Common Council Special Session', files: { Packet: [file(7, 'Packet', 'p.pdf')] } },
+          { id: 12, title: null, files: { Packet: [file(6, 'Packet', 'p.pdf')] } },
+        ],
+      },
+    });
+    expect(out).toEqual([
+      {
+        meetingId: 10,
+        meetingDate: '2026-05-06',
+        fileId: 1,
+        url: 'https://x/1',
+        updated: '2026-05-01 10:00:00',
+        fileName: 'Packet.pdf',
+        meetingTitle: 'Common Council Regular Session',
+      },
+      {
+        meetingId: 10,
+        meetingDate: '2026-05-06',
+        fileId: 2,
+        url: 'https://x/2',
+        updated: '2026-05-07 09:00:00',
+        fileName: 'Packet_Addendum_1_x.pdf',
+        meetingTitle: 'Common Council Regular Session',
+      },
+    ]);
+  });
+
+  it('reads the real meetings fixture', () => {
+    const real = listPacketDocuments(load('meetings-2026.json'));
+    for (const f of real) expect(f.url.startsWith('https://')).toBe(true);
   });
 });
 

@@ -126,6 +126,51 @@ export function listVoteDocuments(json: unknown): VoteDocument[] {
   return out;
 }
 
+export interface PacketDocument {
+  meetingId: number;
+  meetingDate: string;
+  fileId: number;
+  url: string;
+  updated: string;
+  /** The file's name as posted ("Packet_Addendum_1_....pdf"). */
+  fileName: string;
+  meetingTitle: string;
+}
+
+/**
+ * Packet files of Common Council meetings. Addenda and post-meeting packets are posted under the same `Packet` type.
+ * `Agenda` is left out because the packet holds the agenda. Cancelled meetings and meetings with no title are skipped.
+ */
+export function listPacketDocuments(json: unknown): PacketDocument[] {
+  const out: PacketDocument[] = [];
+  if (!isObj(json)) return out;
+  for (const [meetingDate, times] of Object.entries(json)) {
+    if (!isObj(times)) continue;
+    for (const meetings of Object.values(times)) {
+      if (!Array.isArray(meetings)) continue;
+      for (const meeting of meetings) {
+        if (!isObj(meeting) || typeof meeting.title !== 'string') continue;
+        const title = meeting.title;
+        if (!title.includes('Common Council') || /^\s*cancel/i.test(title)) continue;
+        if (!isObj(meeting.files) || !Array.isArray(meeting.files.Packet)) continue;
+        for (const f of meeting.files.Packet) {
+          if (!isObj(f) || f.type !== 'Packet') continue;
+          out.push({
+            meetingId: Number(meeting.id),
+            meetingDate,
+            fileId: Number(f.id),
+            url: String(f.url),
+            updated: String(f.updated),
+            fileName: String(f.filename ?? ''),
+            meetingTitle: title,
+          });
+        }
+      }
+    }
+  }
+  return out;
+}
+
 /** Fetch JSON with a generic browser-like User-Agent. No personal data in headers. */
 export async function fetchJson(url: string): Promise<unknown> {
   const res = await fetch(url, {
