@@ -505,13 +505,26 @@ describe('writeSponsorships', () => {
     expect(exceptions(db)).toEqual([expect.objectContaining({ cause: 'sponsor_disagrees', subject: 'Ord 2026-06 / Reasonable Condition 5' })]);
   });
 
-  it('the same members under the padded label are written onto the stored label, never as a twin row (F8)', async () => {
+  it('the same members under the padded label are kept as stored, from any source: no write, never a twin row (F8, G1)', async () => {
     const db = labelledDb([{ bill: 'bill6', label: 'Amendment 1', politician_id: 'pA', role: 'sponsor' }]);
-    await writeSponsorships(
+    const r = await writeSponsorships(
       db, 'place:1', 'run1',
       [sp({ itemNumber: 'Ord 2026-06', label: 'Amendment 01', politicianId: 'pA', sourceKind: 'minutes' })],
       { subjectsRead: new Set() },
     );
-    expect(upserts(db).map((c: any) => c.params[2])).toEqual(['Amendment 1']);
+    expect(r).toEqual({ written: 0, unknownItems: 0, dropped: 0, keptStored: 1 });
+    expect(upserts(db)).toHaveLength(0);
+    expect(db.calls.filter((c: any) => /UPDATE essentials\.legislative_sponsorships/.test(c.text))).toHaveLength(0);
+  });
+
+  it('an exact label match from the minutes is upserted as before this branch (G1)', async () => {
+    const db = labelledDb([{ bill: 'bill6', label: 'Amendment 01', politician_id: 'pA', role: 'sponsor' }]);
+    const r = await writeSponsorships(
+      db, 'place:1', 'run1',
+      [sp({ itemNumber: 'Ord 2026-06', label: 'Amendment 01', politicianId: 'pA', sourceKind: 'minutes' })],
+      { subjectsRead: new Set() },
+    );
+    expect(r.written).toBe(1);
+    expect(upserts(db).map((c: any) => c.params[2])).toEqual(['Amendment 01']);
   });
 });

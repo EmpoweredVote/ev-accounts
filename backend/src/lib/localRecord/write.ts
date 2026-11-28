@@ -270,8 +270,6 @@ export async function writeSponsorships(
     // What is stored for this subject, compared with what was read, as "member:role" pairs.
     const pair = (id: string, role: string) => `${id}:${role}`;
     const readSet = [...new Set(group.rows.map((r) => pair(r.politicianId, r.role)))].sort();
-    /** The label a stored row of this subject carries ("Amendment 1" for a read "Amendment 01"): rows are written onto it. */
-    let storedLabel: string | null | undefined;
     if (group.rows.length > 0 || opts.subjectsRead.has(subject)) {
       // Labels compared without leading zeros, as the first load's apply does: "Amendment 01" = "Amendment 1".
       const stored = await db.query(
@@ -281,7 +279,9 @@ export async function writeSponsorships(
         [billId, group.label],
       );
       const storedRows = stored.rows as { politician_id: string; role: string; amendment_label?: string | null }[];
-      storedLabel = !storedRows.length ? undefined : storedRows[0].amendment_label === undefined ? group.label : storedRows[0].amendment_label;
+      // Stored only under another padding of the label ("Amendment 1" for a read "Amendment 01").
+      const paddedOnly = storedRows.length > 0
+        && storedRows.every((x) => x.amendment_label !== undefined && (x.amendment_label ?? null) !== group.label);
       const storedSet = [...new Set(storedRows.map((x) => pair(x.politician_id, x.role)))].sort();
       if (storedSet.length > 0 && storedSet.join('|') !== readSet.join('|')) {
         dropped += group.rows.length;
@@ -295,7 +295,9 @@ export async function writeSponsorships(
       }
       // Only packets read this subject and a row is already stored with the same members: keep the stored row as it
       // is (its sentence, source and document stay those of the governing source). Never an INSERT or UPDATE.
-      if (storedSet.length > 0 && group.rows.length > 0 && group.rows.every((r) => r.sourceKind === 'packet')) {
+      // The same when the stored label differs only in padding, from any source: an existing row is never changed,
+      // and writing under the read label would add a twin.
+      if (storedSet.length > 0 && group.rows.length > 0 && (paddedOnly || group.rows.every((r) => r.sourceKind === 'packet'))) {
         keptStored++;
         continue;
       }
@@ -328,7 +330,7 @@ export async function writeSponsorships(
            source_kind = EXCLUDED.source_kind,
            source_document_id = EXCLUDED.source_document_id,
            updated_at = now()`,
-        [city, billId, storedLabel !== undefined ? storedLabel : r.label, r.politicianId, r.role, r.nameAsPrinted, r.sentence, r.sourceKind, r.sourceDocumentId],
+        [city, billId, r.label, r.politicianId, r.role, r.nameAsPrinted, r.sentence, r.sourceKind, r.sourceDocumentId],
       );
       written++;
     }
