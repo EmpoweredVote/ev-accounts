@@ -291,7 +291,13 @@ export async function runPackets(ctx: PacketRunContext, deps: FirstLoadDeps): Pr
     && (f.sourceUrl ?? null) === (sp.sourceUrl ?? null));
   /** The governing document's meeting date: for a packet, the packet's (a packet sentence is seated on its item's). */
   const dateOf = (f: SponsorFinding | undefined): string => f?.documentDate ?? f?.date ?? '';
-  const toWrite = after.sponsorships.filter((sp) => !stored.has(subjectKey(sponsorSubject(sp.itemNumber, sp.label))));
+  // A subject a packet disputes (two own-proven forms naming different members) gets no row from any source in this
+  // run, in the dry run's rows and so in apply, which writes before it records exceptions.
+  const disputed = new Set(packetProblems.filter((p) => p.cause === 'sponsor_disagrees').map((p) => subjectKey(p.subject)));
+  const toWrite = after.sponsorships.filter((sp) => {
+    const key = subjectKey(sponsorSubject(sp.itemNumber, sp.label));
+    return !stored.has(key) && !disputed.has(key);
+  });
   const rows: PacketRowOut[] = toWrite.map((sp) => {
     const f = findingOf(sp);
     const origin = sp.sourceKind === 'packet' ? ((f?.found as PacketSponsorSentence | undefined)?.origin ?? null) : null;

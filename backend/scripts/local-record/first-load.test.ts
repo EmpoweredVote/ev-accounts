@@ -1482,6 +1482,27 @@ describe('runFirstLoad --packets', () => {
     expect(r.packetsApplied).toMatchObject({ exceptions: 1 });
   });
 
+  it('a subject two own-proven packet forms dispute gets no row, even when a third entry names one of them (Fix 3)', async () => {
+    const stored = await storedNow();
+    // The third entry is not merged into the Rollo form (it names Rollo as co-sponsor), so it reaches the resolver alone.
+    const AGENDA = ['   B. Ordinance 2026-28 - Title', '      i. Proposed Amendment 03 to Ordinance 2026-28', '         Council Co-Sponsor: CM Rollo'].join('\n');
+    const text = [FORM('03', 'Rollo'), FORM('03', 'Daily'), AGENDA].join('\n\n\n');
+    const pkt = new Uint8Array([9, 9, 9]);
+    const over = (connect: FirstLoadDeps['connect']): Partial<FirstLoadDeps> => ({
+      fetchPacket: async () => pkt, pdfText: async (b: Uint8Array) => (b === pkt ? text : memoText), connect,
+    });
+    const s = setup();
+    await runFirstLoad(base(s, { packets: true, packetSeed: 5 }), pdeps(stored, over(async () => { throw new Error('db touched'); })));
+    const rows = sp(s.out, 'packet-sponsorships.json').sponsorships as SponsorRowOut[];
+    expect(rows.filter((r) => r.subject === 'Ord 2026-28 / Amendment 03')).toEqual([]);
+    expect(readFileSync(path.join(s.out, 'packet-report.md'), 'utf8')).toContain('sponsor_disagrees: Ord 2026-28 / Amendment 03');
+    fillPackets(s.out, 'match');
+    const inserts: unknown[][] = [];
+    const r = await runFirstLoad(base(s, { apply: true, packets: true }), pdeps(stored, over(async () => packetDb(null, inserts))));
+    expect(r.refused).toBeUndefined();
+    expect(inserts.filter((p) => JSON.stringify(p).includes('Rollo'))).toEqual([]);
+  });
+
   it('--apply --packets writes the new row with its packet saved as text, and never touches votes', async () => {
     const stored = await storedNow();
     const s = setup();
