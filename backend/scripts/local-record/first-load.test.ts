@@ -8,7 +8,7 @@ import {
   applyCorrections, applyOwnerChecks, applySponsorOwnerChecks, compareSponsors, compareWithInventory, drawSponsorSpotCheck, inventorySponsorSubjects, normaliseItemNumber, sponsorBlockers, type SponsorRowOut, drawSpotCheck, flagDuplicates, flagRepeatedFinals, idForSurname, parseInventoryId, runFirstLoad, withDownloadCache, type FirstLoadDeps,
   type InventoryItem, type OwnerCheck, type ReaderRollCall, validateOwnerChecks,
 } from './first-load.js';
-import { drawPacketSpotCheck, ownerCheckResolution, packetMeetings, storedSubjects } from './packets-load.js';
+import { drawPacketSpotCheck, handCheckList, ownerCheckResolution, packetMeetings, storedSubjects, type PacketRowOut } from './packets-load.js';
 import type { FeedItem } from '../../src/lib/localRecord/types.js';
 
 const fx = (f: string) => new URL(`./__fixtures__/${f}`, import.meta.url);
@@ -1311,10 +1311,10 @@ describe('runFirstLoad --packets', () => {
     await runFirstLoad(base(s0, { seed: 3 }), deps());
     return [...(sp(s0.out, 'sponsorships.json').sponsorships as SponsorRowOut[]).map((r) => ({ number: r.itemNumber, amendment_label: r.label })), X];
   };
-  const fillPackets = (out: string, verdict: string) => {
+  const fillPackets = (out: string, verdict: string, billVerdict = verdict) => {
     const p = path.join(out, 'packet-spotcheck.json');
     const spot = JSON.parse(readFileSync(p, 'utf8'));
-    spot.picks.forEach((x: { verdict: string }) => (x.verdict = verdict));
+    spot.picks.forEach((x: { verdict: string; billVerdict: string }) => { x.verdict = verdict; x.billVerdict = billVerdict; });
     writeFileSync(p, JSON.stringify(spot));
   };
 
@@ -1336,13 +1336,18 @@ describe('runFirstLoad --packets', () => {
     expect(spot.seed).toBe(5);
     expect(spot.picks).toHaveLength(1);
     expect(spot.picks[0].verdict).toBe('');
+    // F10: a bill check beside the name check, and the item's vote date beside the packet date.
+    expect(spot.picks[0]).toMatchObject({ billVerdict: '', date: DATE, voteDate: expect.any(String) });
     const html = readFileSync(path.join(s.out, 'packet-spotcheck.html'), 'utf8');
+    expect(html).toContain('Bill correct?');
+    expect(html).toContain('Vote date');
     expect(html).toContain('Does the linked file say this member sponsored this item?');
     expect(html).toContain(`href="${PKT_URL}"`);
     expect(html).toContain('Submitted by: Cm. Zulich');
     expect(html).not.toMatch(/<script/i);
     const report = readFileSync(path.join(s.out, 'packet-report.md'), 'utf8');
     expect(report).toMatch(/\| 2026 \| 1 \| 1 \| 1 \| 0 \|/);
+    expect(report).toContain('## Hand-check list');
     expect(r.summaryPath).toBe(path.join(s.out, 'packet-report.md'));
     // The main dry run's files are not written by --packets.
     expect(existsSync(path.join(s.out, 'sponsorships.json'))).toBe(false);
@@ -1359,6 +1364,12 @@ describe('runFirstLoad --packets', () => {
     fillPackets(s.out, 'differs');
     const bad = await runFirstLoad(base(s, { apply: true, packets: true }), pdeps(stored));
     expect(bad.refused?.join(' ')).toMatch(/packet spot check: 1 verdict\(s\) are not "match"/);
+    fillPackets(s.out, 'match', '');
+    const noBill = await runFirstLoad(base(s, { apply: true, packets: true }), pdeps(stored));
+    expect(noBill.refused?.join(' ')).toMatch(/1 packet spot-check bill verdict\(s\) are blank/);
+    fillPackets(s.out, 'match', 'wrong bill');
+    const badBill = await runFirstLoad(base(s, { apply: true, packets: true }), pdeps(stored));
+    expect(badBill.refused?.join(' ')).toMatch(/packet spot check: 1 bill verdict\(s\) are not "match"/);
     fillPackets(s.out, 'match');
     const f = path.join(s.out, 'packet-sponsorships.json');
     const j = JSON.parse(readFileSync(f, 'utf8'));
@@ -1488,5 +1499,23 @@ describe('runFirstLoad --packets', () => {
     expect(sql[0]).toBe('BEGIN');
     expect(sql.at(-1)).toBe('COMMIT');
     expect(sql.some((t) => /legislative_votes|legislative_roll_calls/.test(t))).toBe(false);
+  });
+});
+
+describe('handCheckList (F10)', () => {
+  const row = (over: Partial<PacketRowOut>): PacketRowOut => ({
+    subject: 'Ord 2024-05 / Amendment 01', itemNumber: 'Ord 2024-05', label: 'Amendment 01', politicianId: 'p1', role: 'sponsor',
+    nameAsPrinted: 'Rollo', sentence: 's', sourceKind: 'packet', documentUrl: 'u', date: '2024-04-10', voteDate: '', origin: 'form', ...over,
+  } as PacketRowOut);
+  it('lists rows read from a sponsor sentence, and rows on Ord N when App Ord N is in the record', () => {
+    const rows = [
+      row({}),
+      row({ subject: 'Ord 2024-07 / Reasonable Condition 3', itemNumber: 'Ord 2024-07', label: 'Reasonable Condition 3', origin: 'sentence' }),
+      row({ subject: 'Ord 21-06 / Amendment 01', itemNumber: 'Ord 21-06', origin: 'agenda' }),
+      row({ subject: 'Res 2024-05', itemNumber: 'Res 2024-05', label: null }),
+    ];
+    const out = handCheckList(rows, ['App Ord 2024-05', 'App Ord 2021-06', 'Ord 2024-07']);
+    expect(out.sentences.map((r) => r.subject)).toEqual(['Ord 2024-07 / Reasonable Condition 3']);
+    expect(out.appOrdTwins.map((r) => r.subject)).toEqual(['Ord 2024-05 / Amendment 01', 'Ord 21-06 / Amendment 01']);
   });
 });

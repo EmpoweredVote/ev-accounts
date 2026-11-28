@@ -14,7 +14,7 @@ import { existsSync, mkdirSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import type { NameFile } from '../../src/lib/localRecord/names.js';
 import type { PacketDocument } from '../../src/lib/localRecord/onboard/feed.js';
-import type { IgnoredSponsorLine } from '../../src/lib/localRecord/onboard/packets.js';
+import type { IgnoredSponsorLine, PacketSponsorSentence } from '../../src/lib/localRecord/onboard/packets.js';
 import { itemDatesFrom, packetSponsorFindings, type CityConfig, type PacketSkip } from '../../src/lib/localRecord/refresh.js';
 import { resolveSponsorships, sponsorSubject, type SponsorFinding, type Sponsorship } from '../../src/lib/localRecord/sponsorships.js';
 import { saveDocument, sha256Hex } from '../../src/lib/localRecord/store.js';
@@ -88,8 +88,24 @@ export function packetMeetings(reader: ReaderRollCall[], sponsorships: Sponsorsh
 
 // ---- spot check ------------------------------------------------------------------------------------------------------
 
-/** A row to write, with the meeting date of its governing source document (packet, vote document or feed). */
-export type PacketRowOut = SponsorRowOut & { date: string };
+/**
+ * A row to write, with the meeting date of its governing source document (packet, vote document or feed), the
+ * item's vote dates in the record ("" when none is known), and, for a packet row, where in the packet it was read.
+ */
+export type PacketRowOut = SponsorRowOut & { date: string; voteDate: string; origin: PacketSponsorSentence['origin'] | null };
+
+/**
+ * Rows the owner checks by hand besides the spot check: (i) every row read from a sponsor sentence (text a packet may
+ * reprint from older minutes); (ii) every row on "Ord N" when "App Ord N" is also in the record (`recordItems`), where
+ * the two are easy to confuse.
+ */
+export function handCheckList(rows: PacketRowOut[], recordItems: Iterable<string>): { sentences: PacketRowOut[]; appOrdTwins: PacketRowOut[] } {
+  const items = new Set([...recordItems].map(normaliseItemNumber));
+  return {
+    sentences: rows.filter((r) => r.sourceKind === 'packet' && r.origin === 'sentence'),
+    appOrdTwins: rows.filter((r) => /^Ord /.test(r.itemNumber) && items.has(normaliseItemNumber(`App ${r.itemNumber}`))),
+  };
+}
 
 /**
  * Up to `n` rows chosen by the seed, with at least one from every year that has rows (so a year can exceed `n` only
@@ -116,10 +132,15 @@ export function drawPacketSpotCheck(pool: SponsorRowOut[], years: Map<string, st
 
 export interface PacketSpotCheckFile {
   seed: number;
-  picks: { subject: string; member: string; role: string; sentence: string; documentUrl: string; date: string; verdict: string }[];
+  /** verdict: is this member the sponsor the file names? billVerdict: is it the bill (and label) the file names? */
+  picks: {
+    subject: string; member: string; role: string; sentence: string; documentUrl: string; date: string; voteDate: string;
+    verdict: string; billVerdict: string;
+  }[];
 }
-const packetPick = (r: PacketRowOut, verdict = ''): PacketSpotCheckFile['picks'][number] => ({
-  subject: r.subject, member: r.nameAsPrinted, role: r.role, sentence: r.sentence, documentUrl: r.documentUrl, date: r.date, verdict,
+const packetPick = (r: PacketRowOut, verdict = '', billVerdict = ''): PacketSpotCheckFile['picks'][number] => ({
+  subject: r.subject, member: r.nameAsPrinted, role: r.role, sentence: r.sentence, documentUrl: r.documentUrl, date: r.date,
+  voteDate: r.voteDate, verdict, billVerdict,
 });
 const packetPickKey = (p: PacketSpotCheckFile['picks'][number]) => `${p.subject}|${p.member}|${p.role}|${p.sentence}|${p.documentUrl}|${p.date}`;
 
@@ -265,11 +286,17 @@ export async function runPackets(ctx: PacketRunContext, deps: FirstLoadDeps): Pr
   const stored = new Set([...await storedSubjects(
     ctx.api, names.members.map((m) => m.politicianId).filter((x): x is string => !!x), deps.fetchApi ?? deps.fetchJson,
   )].map(subjectKey));
-  const dateOf = (sp: Sponsorship): string => allFindings.find((f) =>
+  const findingOf = (sp: Sponsorship): SponsorFinding | undefined => allFindings.find((f) =>
     f.itemNumber === sp.itemNumber && f.label === sp.label && f.sourceKind === sp.sourceKind && f.found.sentence === sp.sentence
-    && (f.sourceUrl ?? null) === (sp.sourceUrl ?? null))?.date ?? '';
+    && (f.sourceUrl ?? null) === (sp.sourceUrl ?? null));
+  /** The governing document's meeting date: for a packet, the packet's (a packet sentence is seated on its item's). */
+  const dateOf = (f: SponsorFinding | undefined): string => f?.documentDate ?? f?.date ?? '';
   const toWrite = after.sponsorships.filter((sp) => !stored.has(subjectKey(sponsorSubject(sp.itemNumber, sp.label))));
-  const rows: PacketRowOut[] = toWrite.map((sp) => ({ ...sponsorRowOut(sp), date: dateOf(sp) }))
+  const rows: PacketRowOut[] = toWrite.map((sp) => {
+    const f = findingOf(sp);
+    const origin = sp.sourceKind === 'packet' ? ((f?.found as PacketSponsorSentence | undefined)?.origin ?? null) : null;
+    return { ...sponsorRowOut(sp), date: dateOf(f), voteDate: itemDates(sp.itemNumber, sp.label).join(', '), origin };
+  })
     .sort((a, b) => (sponsorKey(a) < sponsorKey(b) ? -1 : sponsorKey(a) > sponsorKey(b) ? 1 : 0));
   for (const r of rows) yearStats(r.date).rows++;
   const hash = packetHash(rows);
@@ -281,17 +308,20 @@ export async function runPackets(ctx: PacketRunContext, deps: FirstLoadDeps): Pr
   };
 
   if (!ctx.apply) {
-    const keep = new Map((prior?.seed === seed ? prior.picks : []).map((p) => [packetPickKey(p), p.verdict]));
-    const spot: PacketSpotCheckFile = { seed, picks: fresh.picks.map((p) => ({ ...p, verdict: keep.get(packetPickKey(p)) ?? '' })) };
+    const keep = new Map((prior?.seed === seed ? prior.picks : []).map((p) => [packetPickKey(p), p]));
+    const spot: PacketSpotCheckFile = {
+      seed, picks: fresh.picks.map((p) => ({ ...p, verdict: keep.get(packetPickKey(p))?.verdict ?? '', billVerdict: keep.get(packetPickKey(p))?.billVerdict ?? '' })),
+    };
     mkdirSync(out, { recursive: true });
     writeFileSync(rowsPath, JSON.stringify({ city: city.scope, from: WINDOW_START, hash, sponsorships: rows }, null, 1));
     writeFileSync(spotPath, JSON.stringify(spot, null, 1));
     writeFileSync(path.join(out, 'packet-spotcheck.html'), spotCheckHtml(spot, rows, names));
     const resolution = ownerCheckResolution(sponsorChecks, beforeCmp, afterCmp);
     const reportPath = path.join(out, 'packet-report.md');
+    const recordItems = [...read.items.map((i) => i.itemNumber), ...read.reader.map((r) => r.itemNumber)];
     writeFileSync(reportPath, reportMd({
       stats, skips, ignored, resolution, rows, stored: stored.size,
-      exceptions: runExceptions,
+      exceptions: runExceptions, handCheck: handCheckList(rows, recordItems),
     }));
     return { summaryPath: reportPath };
   }
@@ -315,6 +345,10 @@ function packetGateBlockers(prior: PacketSpotCheckFile, fresh: PacketSpotCheckFi
   if (blank) out.push(`${blank} packet spot-check verdict(s) are blank.`);
   const bad = prior.picks.filter((p) => (p.verdict ?? '').trim() && (p.verdict ?? '').trim() !== 'match').length;
   if (bad) out.push(`packet spot check: ${bad} verdict(s) are not "match".`);
+  const blankBill = prior.picks.filter((p) => !(p.billVerdict ?? '').trim()).length;
+  if (blankBill) out.push(`${blankBill} packet spot-check bill verdict(s) are blank.`);
+  const badBill = prior.picks.filter((p) => (p.billVerdict ?? '').trim() && (p.billVerdict ?? '').trim() !== 'match').length;
+  if (badBill) out.push(`packet spot check: ${badBill} bill verdict(s) are not "match".`);
   return out;
 }
 
@@ -413,7 +447,8 @@ function spotCheckHtml(spot: PacketSpotCheckFile, rows: PacketRowOut[], names: N
   const body = spot.picks.map((p, i) => {
     const [item, label] = p.subject.split(' / ');
     return `<tr><td>${i + 1}</td><td>${esc(nameOf(idOf.get(`${p.subject}|${p.member}|${p.role}`) ?? p.member))}</td><td>${esc(item)}</td><td>${esc(label ?? '(the item itself)')}</td>`
-      + `<td>${esc(p.date)}</td><td><q>${esc(p.sentence)}</q></td><td><a href="${esc(p.documentUrl)}">Open the city's file</a></td><td></td></tr>`;
+      + `<td>${esc(p.date)}</td><td>${esc(p.voteDate || 'not known')}</td><td><q>${esc(p.sentence)}</q></td>`
+      + `<td><a href="${esc(p.documentUrl)}">Open the city's file</a></td><td></td><td></td></tr>`;
   }).join('\n');
   return `<!doctype html>
 <html lang="en">
@@ -430,11 +465,16 @@ th { background: #f2f2f2; }
 </head>
 <body>
 <h1>Does the linked file say this member sponsored this item?</h1>
-<p>Open each file and find the quoted line. Write <strong>match</strong> in the verdict of that pick in
-<code>packet-spotcheck.json</code> when the file says this member sponsored this item; write what you found otherwise.
+<p>Open each file and find the quoted line. Check two things for each pick, in <code>packet-spotcheck.json</code>:</p>
+<ul>
+<li><strong>Name correct?</strong> Write <strong>match</strong> in <code>verdict</code> when the file says this member sponsored it.</li>
+<li><strong>Bill correct?</strong> Write <strong>match</strong> in <code>billVerdict</code> when the line belongs to this item and label
+(not another bill printed nearby, and not "App Ord" for "Ord").</li>
+</ul>
+<p>Write what you found otherwise. "Meeting" is the packet's meeting; "Vote date" is when the record shows the item voted on.
 Seed ${spot.seed}, ${spot.picks.length} picks.</p>
 <table>
-<thead><tr><th>#</th><th>Member</th><th>Item</th><th>Label</th><th>Meeting</th><th>Quoted line</th><th>File</th><th>Verdict</th></tr></thead>
+<thead><tr><th>#</th><th>Member</th><th>Item</th><th>Label</th><th>Meeting</th><th>Vote date</th><th>Quoted line</th><th>File</th><th>Name correct?</th><th>Bill correct?</th></tr></thead>
 <tbody>
 ${body}
 </tbody>
@@ -447,11 +487,14 @@ ${body}
 function reportMd(r: {
   stats: Map<string, YearStats>; skips: (PacketSkip & { date: string })[]; ignored: Record<IgnoredSponsorLine['reason'], number>;
   resolution: OwnerCheckOutcome[]; rows: PacketRowOut[]; stored: number; exceptions: FoundException[];
+  handCheck: ReturnType<typeof handCheckList>;
 }): string {
   const years = [...r.stats.keys()].sort();
   const sum = (k: keyof YearStats) => years.reduce((n, y) => n + (r.stats.get(y) as YearStats)[k], 0);
   const notPacket = r.rows.filter((x) => x.sourceKind !== 'packet');
   const count = (res: OwnerCheckOutcome['result']) => r.resolution.filter((x) => x.result === res).length;
+  const line = (x: PacketRowOut) =>
+    `- ${x.subject}: ${x.nameAsPrinted} (${x.sourceKind}${x.origin ? ` ${x.origin}` : ''}, packet ${x.date}, vote ${x.voteDate || 'not known'}) "${x.sentence}" ${x.documentUrl}`;
   return [
     '# Council packets: sponsors', '',
     `Packets from ${WINDOW_START} to today. A packet is read only when its meeting can still gain a sponsor. `
@@ -473,6 +516,12 @@ function reportMd(r: {
     ...r.resolution.map((x) => `| ${x.inventoryId} | ${x.result} | ${x.reason.replace(/\|/g, '/')} |`), '',
     '## Sponsor lines the packet reader did not read, by reason', '',
     ...Object.entries(r.ignored).map(([k, n]) => `- ${k}: ${n}`), '',
+    '## Hand-check list', '',
+    'Check these rows by hand as well as the spot check.', '',
+    `### Rows read from a sponsor sentence (text a packet may reprint from older minutes) (${r.handCheck.sentences.length})`, '',
+    ...(r.handCheck.sentences.length ? r.handCheck.sentences.map(line) : ['- none']), '',
+    `### Rows on "Ord N" where "App Ord N" is also in the record (${r.handCheck.appOrdTwins.length})`, '',
+    ...(r.handCheck.appOrdTwins.length ? r.handCheck.appOrdTwins.map(line) : ['- none']), '',
     `## Rows to write whose governing source is not a packet (${notPacket.length})`, '',
     ...(notPacket.length ? notPacket.map((x) => `- ${x.subject}: ${x.nameAsPrinted} (${x.sourceKind}, ${x.date}) "${x.sentence}" ${x.documentUrl}`) : ['- none']), '',
   ].join('\n');
