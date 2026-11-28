@@ -1,16 +1,69 @@
-# Indiana county deep dive — status
+# Indiana county deep dive — status (2026-11-28)
 
-Per-county state of the officials seeding (step 2). Step 1, council district boundaries for every county (X0062),
-is done; see `scripts/load-indiana-wayeo-council-boundaries.ts`.
+**89 of 92 counties have county officials.** 11 were seeded before this work; 78 were seeded on 2026-11-28 by
+CC_0537–CC_0545 and CC_0547 (CC_0546 merged one duplicate person). Every migration's own STATUS block lists what review
+changed. Step 1, council district boundaries for every county (X0062), is in `scripts/load-indiana-wayeo-council-boundaries.ts`.
 
-| County | FIPS | State | Migration | Notes |
-|---|---|---|---|---|
-| Hamilton | 18057 | applied 2026-11-28 | CC_0537 | Tim Griffin has an Arkansas AG namesake |
-| Tippecanoe | 18157 | applied 2026-11-28 | CC_0538 | |
-| Vanderburgh | 18163 | applied 2026-11-28 | CC_0538 | auditor and council D3 filled by caucus; assessor Bill Fluty named on no county page (seated on the election record, said so in his term's source); sheriff has an Oregon senator namesake |
-| Porter | 18127 | applied 2026-11-28 | CC_0538 | council D4 filled by caucus; Barb Regnitz reuses her existing row (she ran for IN-1 in 2026) |
-| Elkhart | 18039 | **blocked** | — | elkhartcounty.com answers every request (curl, Node, headless Chrome) with a Cloudflare "Attention Required" block page. Internet Archive holds only the commissioners page (2026-10-11), treasurer (2026-08-31) and prosecutor (2026-09-27) pages from 2026; the council page's latest copy is 2020. Needs another source for the council and officers. |
+Each county: today's holders checked against the county's own pages (prosecutors against IPAC's statewide list), and
+each seat's Nov 2026 winner queued from 2027-01-01 where it changes hands. After the run: `check:reachability` at
+baseline; `offices_missing_terms` 282 / 44 / **238** (unchanged baseline) — no office was created without a holder.
 
-Statewide sources that cover one office in every county:
-- Prosecutors: in.gov/ipac/find-your-prosecutor.
-- Sheriffs: indianasheriffs.org/resources/find-your-sheriff-office/ exists but its search runs in the browser; not scripted.
+## Blocked — not seeded (3)
+
+| County | Why |
+|---|---|
+| Elkhart (18039) | elkhartcounty.com returns a Cloudflare block page to curl, Node and headless Chrome; the Internet Archive cannot capture it (HTTP 520) and holds 2026 copies only of the commissioners, treasurer and prosecutor pages |
+| Starke (18149) | starkecounty.in.gov and co.starke.in.us time out for every client |
+| Switzerland (18155) | switzerland-county.com returns a Cloudflare block page; the archive holds one 2026 image |
+
+## Seats left out ("omit": the office is not created) — 22
+
+Holder in limbo after a move to the legislature on 2026-11-04 (Indiana bars holding both). Seat the 2026 winner on 2027-01-01:
+- Dubois clerk — Amy Kippenbrock (Indiana House 63); Stephanie (Stallwood) Fair from 2027
+- Knox commissioner D3 — Kellie Streeter (Indiana House 45); Matt Hoffman from 2027
+- Wayne sheriff — Randy Retter (Indiana House 56); Alan C Moore from 2027
+- Tipton commissioner D2 — Tracey Powell (Indiana Senate 21); seat runs to 2028, so a party caucus fills it — find the choice
+
+Holder not named by any county page or statewide list:
+- Benton coroner (the pages name Matt Rosenbarger; David Pitstick won in 2024)
+- Blackford treasurer (Amanda Leas won 2024) · Howard treasurer (Christie Branch won 2024) · Parke treasurer (Kim Shorter won 2024)
+- Parke coroner (the coroners' list names Dr. Donna Smith; Donna G McVay won 2022)
+- Sullivan treasurer (an old directory lists the 2024 winner Stephanie Goodman as "1St Deputy") and surveyor (Cheryl Waterman won)
+- Vigo clerk (the courts directory names Elizabeth Stiverson, Clerk Pro Tem) and sheriff (the sheriffs' list names Derek Fell, the 2026 winner)
+- Harrison coroner — the county page: "Position Not Filled At Moment"
+- Fountain surveyor — the seat is "Open"; Nikki Allen (now recorder) won it for 2027
+
+District unknown (a new member whose district no page states):
+- Daviess council: three of four districts (Darin Holder, Tony Duncheon, Matt Meredith); the state's race titles carry no district
+- Orange council D4 and one at-large seat (John Robert McDonald and Robin Stackhouse replaced Rick England and George Key)
+- Randolph council D1 and D4 (David Lenkensdofer and Larry Preston replaced Tom Kerns and Missy Williams)
+
+## Identity not settled (seated, flagged in the source text)
+
+- Grant council D1: Mike Scott (holder) vs Payton Michael Scott (2026 winner) — treated as different people
+- Clark commissioner-elect D3 Scott Hawkins vs the Jeffersonville councillor of that name — separate rows; merge if confirmed
+- Shelby clerk Jill Lacy vs 2022 winner Jill Taylor; Dubois prosecutor Beth E. Schroeder vs Beth E. Sermersheim;
+  Fulton assessor Kasey Lee vs Kasey Hensley; Crawford surveyor Whitney vs Reginald W Timberlake — `how_started` 'unknown'
+
+## Weaker sourcing (seated, labelled in the term's source)
+
+- Election record alone (2022/2024 winner re-elected 2026, no county page names them): Vanderburgh assessor Bill Fluty,
+  Warrick assessor, Blackford assessor, Howard assessor, Putnam surveyor, Sullivan auditor
+- Last winner + a statewide list (sheriffs' association, coroners' board, courts directory): Jennings sheriff and coroner,
+  Kosciusko, Noble, Clay, Crawford, Pike, Putnam, Randolph, Vermillion, Jasper, White and Sullivan coroners, Marshall,
+  Harrison, White and Sullivan sheriffs, Johnson, Howard and Blackford clerks
+- Inferred district (the page lists the member without one; placed by elimination or by the 2026 result): Posey
+  commissioner D1, Steuben council D2/D4/at-large, Fountain council D2, Grant council D4, Jennings council D4, Newton
+  council D3, Blackford council D2, Putnam council D4, DeKalb commissioner West
+
+## January 2027
+
+The "today" holders go stale on 2027-01-01 only where the queued successor takes over, which the data already does.
+Still to do then: create the omitted offices above with their 2027 winners; Vigo '09-A (PRAIRIETON)' (0.47 sq mi) lies in
+no council district; eight counties have a 2026 precinct crossing a council line (Brown, Blackford, DeKalb, Jennings,
+Knox, LaPorte, Tippecanoe, Whitley) — check for new council maps.
+
+## How to work a county
+
+See `RESEARCH-BRIEF.md` (rules and file format) and the loop: `show.mjs` → `check-pages.mjs` → `counties/<fips>.json`
+→ `steward slot CC` → `gen-migration.mjs` → `namesakes.mjs` → dry run → apply → `mark-applied.mjs`.

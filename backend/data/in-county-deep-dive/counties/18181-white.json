@@ -1,0 +1,192 @@
+{
+  "fips": "18181",
+  "county": "White",
+  "read": "2026-11-28",
+  "website": "https://www.in.gov/counties/white/",
+  "sources": {
+    "commissioners": "in.gov/counties/white/departments/county-commissioners: \"David Davis - District 1\", \"Mike Smolek - District 3\", \"Kaleb Pass - District 2\"",
+    "council": "in.gov/counties/white/departments/county-council: \"RAYMOND L KRAMER JR - President (Union 3, Union 4, Union 5, Union 6, Union 7)\", \"STEVE CHRISTOPHER (Big Creek, Prairie 1, Prairie 2, Princeton, Round Grove, West Point)\", \"JAMES G ANNIS (Honey Creek, Monon, Union 2)\", \"ARTHUR A ANDERSON (AT-LARGE)\", \"MATTHEW A McKEAN (AT-LARGE)\", \"JOANNE MOSHER (AT-LARGE)\", \"JANET J FAKER (Cass, Jackson, Liberty, Lincoln, Union 1)\" (district members are labelled by precincts, not numbers; numbers from the 2022 winners)",
+    "office": "the office's own page under in.gov/counties/white/departments/, which names the officeholder",
+    "sheriffs_association": "NOT NAMED on any county page read 2026-11-28 (the county links its sheriff to wcsheriff-in.us, which fails DNS/TLS to page-text and returns nothing to Chrome; a 2026-02-07 archived copy, web.archive.org/web/20260207113750/http://www.wcsheriff-in.us/, reads \"2019 Sheriff: Bill Brooks\"); seated because the seat's 2022 winner is named by the Indiana Sheriffs' Association list (indianasheriffs.org/resources/find-your-sheriff-office/, read in Chrome): \"White County / Sheriff Bill Brooks / 915 Hanawalt St. / Monticello, IN 47960\"",
+    "coroners_board": "NOT NAMED on any county page read 2026-11-28 (the Coroner page gives only an address and phone; none of the 43 county pages linked from the home page mention the coroner by name); seated because the seat's 2022 winner is named by the State Coroners Training Board directory (in.gov/ctb/coroners-directory): \"White / Anthony / Deibel / 315 N. Illinois Street / Monticello / 47960 / 574-870-2184 / coroner@whitecounty.in.gov\"",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"39th Judicial Circuit ( White County) / Prosecutor: Mark A. Delgado\""
+  },
+  "seats": [
+    {
+      "kind": "commissioner",
+      "district": "1",
+      "holder": "David Davis",
+      "alt": [
+        "David L. Davis"
+      ],
+      "src": "commissioners"
+    },
+    {
+      "kind": "commissioner",
+      "district": "2",
+      "holder": "Kaleb Pass",
+      "alt": [
+        "Kaleb D. Pass"
+      ],
+      "src": "commissioners"
+    },
+    {
+      "kind": "commissioner",
+      "district": "3",
+      "holder": "Mike Smolek",
+      "alt": [
+        "Michael R Smolek"
+      ],
+      "src": "commissioners"
+    },
+    {
+      "kind": "council",
+      "district": "1",
+      "holder": "Steve Christopher",
+      "alt": [
+        "Steven Christopher",
+        "STEVE CHRISTOPHER"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "2",
+      "holder": "James G Annis",
+      "alt": [
+        "James Annis",
+        "JAMES G ANNIS"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "3",
+      "holder": "Raymond L Kramer Jr",
+      "alt": [
+        "Raymond L. (Butch) Kramer Jr.",
+        "RAYMOND L KRAMER JR"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "4",
+      "holder": "Janet J Faker",
+      "alt": [
+        "Janet Johnson Faker",
+        "JANET J FAKER"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Arthur A Anderson",
+      "alt": [
+        "Art Anderson JR",
+        "ARTHUR A ANDERSON"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Matthew A McKean",
+      "alt": [
+        "Matthew A. Mckean",
+        "MATTHEW A McKEAN"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Joanne Mosher",
+      "alt": [
+        "JOANNE MOSHER"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "auditor",
+      "holder": "Elizabeth Billue",
+      "alt": [
+        "Elizabeth J (Libby) Billue"
+      ],
+      "src": "office",
+      "quote": "departments/auditors-office: \"Auditor Elizabeth Billue\""
+    },
+    {
+      "kind": "clerk",
+      "holder": "Lori Austin",
+      "how": "appointed",
+      "src": "office",
+      "quote": "departments/clerks-office: \"White County Clerk Lori Austin\" (also on the 2026 voter-information postcard: \"Postcard from White County Clerk Lori Austin\"); Laura A Cosgray won the seat in 2022 and Austin was then the recorder, so she came in by party caucus (reason and date not stated); she won the seat 2026-11-03"
+    },
+    {
+      "kind": "recorder",
+      "holder": "Greta Long",
+      "how": "appointed",
+      "src": "office",
+      "quote": "departments/recorders-office: \"Greta Long - White County Recorder\"; Lori Austin won the seat in 2022 and is now the clerk, so Long came in by party caucus (date not stated); she won the seat 2026-11-03"
+    },
+    {
+      "kind": "treasurer",
+      "holder": "Barbara Nydegger",
+      "alt": [
+        "Barbara Ann Nydegger"
+      ],
+      "src": "office",
+      "quote": "departments/treasurers-office: \"Contact: Barbara Nydegger\""
+    },
+    {
+      "kind": "sheriff",
+      "holder": "Bill Brooks",
+      "src": "sheriffs_association"
+    },
+    {
+      "kind": "coroner",
+      "holder": "Anthony Deibel",
+      "alt": [
+        "Anthony G (Tony) Deibel"
+      ],
+      "src": "coroners_board",
+      "incoming_same_person": false,
+      "incoming_note": "different first names (Anthony Deibel, Lindsay Deibel): different people"
+    },
+    {
+      "kind": "surveyor",
+      "holder": "Brad Ward",
+      "alt": [
+        "Bradley E Ward"
+      ],
+      "src": "office",
+      "quote": "departments/surveyor: \"Brad Ward (Surveyor)\""
+    },
+    {
+      "kind": "assessor",
+      "holder": "Lisa Downey",
+      "alt": [
+        "Lisa M Downey"
+      ],
+      "src": "office",
+      "quote": "departments/assessor: \"Lisa Downey, Assessor\""
+    },
+    {
+      "kind": "prosecutor",
+      "holder": "Mark A. Delgado",
+      "alt": [
+        "Mark A Delgado"
+      ],
+      "src": "prosecutor"
+    }
+  ],
+  "namesakes": [
+    {
+      "name": "David Davis",
+      "id": "9dcc0da4-0264-4229-a91d-b4c28e75a29b",
+      "why": "Macon-Bibb County GA sheriff"
+    }
+  ]
+}

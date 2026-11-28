@@ -1,0 +1,179 @@
+{
+  "fips": "18025",
+  "county": "Crawford",
+  "read": "2026-11-28",
+  "website": "https://www.in.gov/counties/crawford/",
+  "sources": {
+    "offices": "in.gov/counties/crawford/offices: \"Crawford County Council Mark Stevens-District 2 / Troy Mason-District 3 / Lucas Stroud-District 1 / Chad Riddle-District 4 / Bill Breeding-At Large / Shawn Scott-At Large / Linda Smith-At Large\"; \"Crawford County Commissioners Dan Crecelius, District 1 / Larry Ingle, District 2 / Morton Dale, District 3, President\"; \"Assessor Michael Carlisle\", \"Auditor Wendy Marples\", \"Clerk Lisa Holzbog\", \"Recorder Christian Howell\", \"Sheriff/Jail/911 Jeff Howell\", \"Surveyor Whitney Timberlake\", \"Treasurer Jennifer Davis\"",
+    "coroners_board": "NOT NAMED on any county page read 2026-11-28 (in.gov/counties/crawford/offices/coroner has no name, the offices page lists no coroner, and no other linked county page names one); seated because the seat's 2024 winner is named by the State Coroners Training Board directory, in.gov/ctb/coroners-directory: \"Crawford Allison Howell 587 South Whiskey Run Ranch Road Milltown 47145 ... ahowell@crawfordcounty.in.gov\"",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"77th Judicial Circuit ( Crawford County) / Prosecutor: Chase Smith\""
+  },
+  "seats": [
+    {
+      "kind": "commissioner",
+      "district": "1",
+      "holder": "Dan Crecelius",
+      "alt": [
+        "DANIEL G CRECELIUS",
+        "Daniel G Crecelius"
+      ],
+      "src": "offices"
+    },
+    {
+      "kind": "commissioner",
+      "district": "2",
+      "holder": "Larry Ingle",
+      "alt": [
+        "LARRY INGLE"
+      ],
+      "src": "offices"
+    },
+    {
+      "kind": "commissioner",
+      "district": "3",
+      "holder": "Morton Dale",
+      "alt": [
+        "Morton M Dale"
+      ],
+      "src": "offices"
+    },
+    {
+      "kind": "council",
+      "district": "1",
+      "holder": "Lucas Stroud",
+      "alt": [
+        "LUCAS STROUD"
+      ],
+      "src": "offices",
+      "incoming_same_person": false,
+      "incoming_note": "different first names (Lucas Stroud, Lance E. Stroud): different people"
+    },
+    {
+      "kind": "council",
+      "district": "2",
+      "holder": "Mark Stevens",
+      "alt": [
+        "MARK R STEVENS"
+      ],
+      "src": "offices"
+    },
+    {
+      "kind": "council",
+      "district": "3",
+      "holder": "Troy Mason",
+      "src": "offices"
+    },
+    {
+      "kind": "council",
+      "district": "4",
+      "holder": "Chad Riddle",
+      "alt": [
+        "CHAD L RIDDLE"
+      ],
+      "src": "offices"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Bill Breeding",
+      "alt": [
+        "William E Breeding"
+      ],
+      "src": "offices"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Shawn Scott",
+      "alt": [
+        "Shawn E Scott"
+      ],
+      "src": "offices"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Linda Smith",
+      "alt": [
+        "Linda S Smith"
+      ],
+      "src": "offices"
+    },
+    {
+      "kind": "assessor",
+      "holder": "Michael Carlisle",
+      "alt": [
+        "MICHAEL CARLISLE"
+      ],
+      "src": "offices",
+      "quote": "offices/assessor also reads \"Crawford County Assessor: Michael Carlisle\""
+    },
+    {
+      "kind": "auditor",
+      "holder": "Wendy Marples",
+      "src": "offices"
+    },
+    {
+      "kind": "clerk",
+      "holder": "Lisa Holzbog",
+      "alt": [
+        "Lisa Stephenson - Holzbog",
+        "Lisa Stephenson-Holzbog"
+      ],
+      "src": "offices",
+      "quote": "offices/clerk-of-the-circuit-court also reads \"Lisa Stephenson-Holzbog\""
+    },
+    {
+      "kind": "coroner",
+      "holder": "Allison Howell",
+      "alt": [
+        "Allison M Howell"
+      ],
+      "src": "coroners_board"
+    },
+    {
+      "kind": "recorder",
+      "holder": "Christian Howell",
+      "src": "offices"
+    },
+    {
+      "kind": "sheriff",
+      "holder": "Jeff Howell",
+      "src": "offices"
+    },
+    {
+      "kind": "surveyor",
+      "holder": "Whitney Timberlake",
+      "how": "unknown",
+      "src": "offices",
+      "quote": "the offices page reads \"Surveyor Whitney Timberlake (812) 338-2576\"; the 2024 winner is \"Reginald W Timberlake\". The shared surname and middle initial suggest one person who goes by his middle name, but no page read says so: the surveyor page (offices/surveyor) names no one, and nothing states a caucus or a vacancy"
+    },
+    {
+      "kind": "treasurer",
+      "holder": "Jennifer Davis",
+      "alt": [
+        "JENNIFER J DAVIS",
+        "Jennifer Jones Davis"
+      ],
+      "src": "offices",
+      "quote": "offices/treasurer also reads \"Jennifer Jones Davis Learn More About Your County Treasurer\""
+    },
+    {
+      "kind": "prosecutor",
+      "holder": "Chase Smith",
+      "src": "prosecutor"
+    }
+  ],
+  "namesakes": [
+    {
+      "name": "Jennifer Davis",
+      "id": "a2792a55-75ed-414b-bdb8-f0f25dbbda7f",
+      "why": "2026 Illinois U.S. House District 8 candidate"
+    },
+    {
+      "name": "Linda S Smith",
+      "id": "ff40b68a-79b4-520f-ac2a-12a5b10f2c88",
+      "why": "Madison County IN Circuit Court Clerk (CC_0544); one person cannot hold office in two counties"
+    }
+  ]
+}

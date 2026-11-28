@@ -1,0 +1,188 @@
+{
+  "fips": "18067",
+  "county": "Howard",
+  "read": "2026-11-28",
+  "website": "https://www.in.gov/counties/howard/",
+  "sources": {
+    "commissioners": "in.gov/counties/howard/departments/commissioners/: \"Office Holders Jack Dodd ... Brad Bray ... Jeff Lipinski\" (no districts on the page; districts are the ones each won)",
+    "council": "in.gov/counties/howard/departments/county-council: \"Daryl Maple At Large President\", \"Bryan Alexander District 4 Vice President\", \"Martha Lake At Large\", \"John Roberts District 1\", \"Frank Faulkner District 2\", \"Tim Cuthbert District 3\", \"Brett Sanders At Large\"",
+    "office": "the office's own page under in.gov/counties/howard/departments/, which names the officeholder",
+    "auditor_docket": "in.gov/dA/91cd88e501/11.02.2026-Docket.pdf (the 2026-11-02 operating claims docket linked from the Auditor's page), signed: \"Jessica Secrease Howard County Auditor\"",
+    "sheriff": "sheriff.howardcountyin.gov (the county sheriff's site, linked from the county home page; rendered in Chrome): \"... We look forward to your continued support and faith in our office ... Sheriff Jerry Asher\"",
+    "courts_directory": "NOT NAMED on any county page read 2026-11-28; seated because the seat's 2022 winner is named by the Indiana courts' Directory of Courts & Clerks in Indiana (in.gov/courts/files/court-directory.pdf, p. 18): \"Howard County Clerk's Office Debra C. Stewart, Clerk 104 N. Buckeye Street, Room 202\"",
+    "elections": "NOT NAMED on any county page read 2026-11-28; seated on the election record alone: the 2022 winner, re-elected 2026-11-03 (assessor Melinda R Heady; 2026 ballot \"Melinda (Mindy) R Heady\"). The in.gov assessor page names no officeholder, in page-text, in Chrome, or in the Internet Archive copy of 2026-01-19",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"62nd Judicial Circuit ( Howard County) / Prosecutor: Mark A. McCann\""
+  },
+  "seats": [
+    {
+      "kind": "commissioner",
+      "district": "1",
+      "holder": "Jeff Lipinski",
+      "alt": [
+        "Jeffrey (Jeff) LipinskI",
+        "Jeffrey Lipinski"
+      ],
+      "src": "commissioners"
+    },
+    {
+      "kind": "commissioner",
+      "district": "2",
+      "holder": "Jack Dodd",
+      "alt": [
+        "Jackie W Dodd"
+      ],
+      "src": "commissioners"
+    },
+    {
+      "kind": "commissioner",
+      "district": "3",
+      "holder": "Brad Bray",
+      "alt": [
+        "Robert B Bray"
+      ],
+      "src": "commissioners"
+    },
+    {
+      "kind": "council",
+      "district": "1",
+      "holder": "John Roberts",
+      "alt": [
+        "John J Roberts"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "2",
+      "holder": "Frank Faulkner",
+      "alt": [
+        "Frank R Faulkner"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "3",
+      "holder": "Tim Cuthbert",
+      "alt": [
+        "Timothy J Cuthbert"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "4",
+      "holder": "Bryan Alexander",
+      "how": "appointed",
+      "src": "council",
+      "quote": "the council page reads \"Bryan Alexander District 4 Vice President\"; the 2022 winner was George B Alexander (the page does not say why he left). Bryan Alexander also won the seat 2026-11-03"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Martha Lake",
+      "alt": [
+        "Martha J Lake"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Brett Sanders",
+      "alt": [
+        "Brett A Sanders"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Daryl Maple",
+      "alt": [
+        "Daryl L Maple"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "assessor",
+      "holder": "Melinda R Heady",
+      "alt": [
+        "Melinda (Mindy) R Heady",
+        "Mindy Heady"
+      ],
+      "src": "elections"
+    },
+    {
+      "kind": "auditor",
+      "holder": "Jessica Secrease",
+      "src": "auditor_docket"
+    },
+    {
+      "kind": "clerk",
+      "holder": "Debra C. Stewart",
+      "alt": [
+        "Debra C Stewart"
+      ],
+      "src": "courts_directory"
+    },
+    {
+      "kind": "coroner",
+      "holder": "David Granger",
+      "alt": [
+        "David E Granger"
+      ],
+      "src": "office",
+      "quote": "departments/coroner: \"David Granger, MDI\""
+    },
+    {
+      "kind": "recorder",
+      "holder": "Torie Kelley",
+      "alt": [
+        "Torie M Kelley"
+      ],
+      "src": "office",
+      "quote": "departments/recorder: \"Torie Kelley - Recorder\""
+    },
+    {
+      "kind": "sheriff",
+      "holder": "Jerry Asher",
+      "alt": [
+        "Jerry L Asher"
+      ],
+      "src": "sheriff"
+    },
+    {
+      "kind": "surveyor",
+      "holder": "Greg Lake",
+      "alt": [
+        "Gregory T Lake"
+      ],
+      "src": "office",
+      "quote": "departments/surveyor: \"Greg Lake, Surveyor: surveyor@howardcountyin.gov\""
+    },
+    {
+      "kind": "prosecutor",
+      "holder": "Mark A. McCann",
+      "src": "prosecutor"
+    }
+  ],
+  "omit": [
+    {
+      "kind": "treasurer",
+      "why": "in.gov/counties/howard/departments/treasurer names no officeholder (page-text, Chrome, Internet Archive copy 2026-04-23); no statewide list covers treasurers. The 2024 winner is Christie Branch"
+    }
+  ],
+  "namesakes": [
+    {
+      "name": "Bryan Alexander",
+      "id": "3eeeb55c-122e-5cee-ac1a-2aece375c081",
+      "why": "Jay County IN council at large (CC_0544); one person cannot hold office in two counties"
+    },
+    {
+      "name": "John G. Roberts Jr.",
+      "id": "5451de63-168f-4d86-b4b9-4e334fc39c9d",
+      "why": "Chief Justice of the United States"
+    }
+  ]
+}

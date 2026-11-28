@@ -1,0 +1,162 @@
+{
+  "fips": "18153",
+  "county": "Sullivan",
+  "read": "2026-11-28",
+  "website": "https://www.sullivancounty.in.gov",
+  "sources": {
+    "commissioners": "sullivancounty.in.gov/council-administration/county-commissioners/: \"Robert A. Davis - District 1, term ends December 31st, 2026\", \"Brant Ford - District 2, term ends December 31st, 2028\", \"John Waterman - District 3, term ends December 31st, 2028\"",
+    "council": "sullivancounty.in.gov/council-administration/council/: \"Council Members / Matt Chickaduance - At-Large / Jackie Monk - At-Large / Wes Scarbrough - At-Large / Logan Pearison - District 1 / Jeff Scales - District 2 / Mitch Ferree - District 3 / Mark Hiatt - District 4\"",
+    "office": "the office's own page under sullivancounty.in.gov/council-administration/departments-and-elected-officials/, which names the officeholder",
+    "sheriffs_association": "NOT NAMED on any county page read 2026-11-28 (the county's Sheriff page gives address and phone only; no page in sitemap.xml (95 pages) names the sheriff); seated because the seat's 2022 winner is named by the Indiana Sheriffs' Association list (indianasheriffs.org/resources/find-your-sheriff-office/, read in Chrome): \"Sullivan County / Sheriff Jason Bobbitt / 24 S. State St.\"",
+    "coroners_board": "NOT NAMED on any county page read 2026-11-28 (the county's Coroner page names no one; no page in sitemap.xml names the coroner); seated because the seat's 2024 winner is named by the State Coroners Training Board directory (in.gov/ctb/coroners-directory): \"Sullivan / Christy / McCammon / 341 W. Old 54 / Sullivan / 47882 / 812-699-2425 / cmccammon@sullivancounty.in.gov\"",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"14th Judicial Circuit ( Sullivan County) / Prosecutor: Ann Smith Mischler\"",
+    "elections": "NOT NAMED on any county page read 2026-11-28; seated on the election record alone: the 2022 winner, re-elected 2026-11-03"
+  },
+  "seats": [
+    {
+      "kind": "commissioner",
+      "district": "1",
+      "holder": "Robert A. Davis",
+      "alt": [
+        "Robert A. (Bob) Davis"
+      ],
+      "src": "commissioners"
+    },
+    {
+      "kind": "commissioner",
+      "district": "2",
+      "holder": "Brant Ford",
+      "alt": [
+        "BRANT FORD"
+      ],
+      "src": "commissioners"
+    },
+    {
+      "kind": "commissioner",
+      "district": "3",
+      "holder": "John Waterman",
+      "alt": [
+        "JOHN M. WATERMAN SR."
+      ],
+      "src": "commissioners"
+    },
+    {
+      "kind": "council",
+      "district": "1",
+      "holder": "Logan Pearison",
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "2",
+      "holder": "Jeff Scales",
+      "alt": [
+        "Jeffrey (Jeff) Scales"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "3",
+      "holder": "Mitch Ferree",
+      "alt": [
+        "Mitchell K. Ferree"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "4",
+      "holder": "Mark Hiatt",
+      "alt": [
+        "Mark A. Hiatt Jr."
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Matt Chickaduance",
+      "alt": [
+        "MATT CHICKADAUNCE"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Jackie Monk",
+      "alt": [
+        "JACKIE ANN MONK"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Wes Scarbrough",
+      "alt": [
+        "WES SCARBROUGH"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "clerk",
+      "holder": "Tonya Bedwell",
+      "src": "office",
+      "quote": "departments-and-elected-officials/clerks-office/: \"Sullivan County Clerk: Tonya Bedwell\""
+    },
+    {
+      "kind": "recorder",
+      "holder": "Christy Knotts",
+      "src": "office",
+      "quote": "departments-and-elected-officials/recorder-s-office/: \"Christy Knotts, County Recorder\""
+    },
+    {
+      "kind": "sheriff",
+      "holder": "Jason Bobbitt",
+      "src": "sheriffs_association"
+    },
+    {
+      "kind": "coroner",
+      "holder": "Christy McCammon",
+      "alt": [
+        "CHRISTY MCCAMMON"
+      ],
+      "src": "coroners_board"
+    },
+    {
+      "kind": "assessor",
+      "holder": "Michele Bedwell",
+      "src": "office",
+      "quote": "departments-and-elected-officials/assessor-s-office/: \"Sullivan County Assessor: Michele Bedwell\""
+    },
+    {
+      "kind": "prosecutor",
+      "holder": "Ann Smith Mischler",
+      "src": "prosecutor"
+    },
+    {
+      "kind": "auditor",
+      "holder": "Amy Scarbrough",
+      "src": "elections"
+    }
+  ],
+  "omit": [
+    {
+      "kind": "treasurer",
+      "why": "The county site has no treasurer page (treasurer-s-office/ is 404) and no page in sitemap.xml names a treasurer; no statewide list covers treasurers. A 2026-01-10 archived copy of the county's OLD staff directory (web.archive.org/web/20260110122921/https://www.sullivancounty.in.gov/egov/apps/staff/directory.egov?view=detail;id=132) lists \"Stephanie Goodman / 1St Deputy / treasurerdeputy@sullivancounty.in.gov\" — a deputy title for the 2024 winner, so who holds the office is unclear."
+    },
+    {
+      "kind": "surveyor",
+      "why": "The county's Surveyor page names no one; the Drainage Board page lists John Waterman (commissioner), Reed Usrey and Jack Mize with no surveyor; no page in sitemap.xml names Cheryl Waterman, the 2024 winner; no statewide list covers surveyors."
+    }
+  ],
+  "namesakes": [
+    {
+      "name": "David Willis",
+      "id": "3b82d9c2-7d70-45c1-a4c2-bcb4bfe0e565",
+      "why": "North Carolina State Representative"
+    }
+  ]
+}

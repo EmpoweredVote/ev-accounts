@@ -1,0 +1,38 @@
+{
+  "fips": "18133",
+  "county": "Putnam",
+  "read": "2026-11-28",
+  "website": "https://co.putnam.in.us",
+  "sources": {
+    "commissioners": "co.putnam.in.us/board-of-commissioners: \"Andy Beck\" (andy.beck@co.putnam.in.us), \"Thomas Helmer Vice President\" (tom.helmer@co.putnam.in.us), \"Rick Woodall\" (rick.woodall@co.putnam.in.us) (no districts printed; each takes the district they won)",
+    "council": "co.putnam.in.us/county-council: \"Stephanie Campbell\", \"Danny Wallace\", \"Jay Alcorn\", \"Brian Berry\" (brian.berry@co.putnam.in.us), \"Amanda Brown\", \"Wayne Huffman\", \"Kerry Williams\" (no districts printed; continuing members take the district they won)",
+    "office": "the office's own page on co.putnam.in.us, which names the officeholder",
+    "sheriff": "putnam-sheriff.org/index.php/history/past-sheriffs (the sheriff's office site, linked from co.putnam.in.us): \"2022 to Present Jerrod Baugh\"",
+    "coroners_board": "NOT NAMED on any county page read 2026-11-28 (co.putnam.in.us has no coroner page; 77 commissioner/council agendas and minutes of 2026 searched); seated because the seat's 2024 winner is named by the State Coroners Training Board directory (in.gov/ctb/coroners-directory): \"Putnam | Todd | Zeiner | 1600 W. Co. Rd. 225 S.\"",
+    "elections": "NOT NAMED on any county page read 2026-11-28 (co.putnam.in.us/surveyor is a 404; the plat/GIS page names no surveyor); seated on the election record alone: the 2022 winner, Greg Williams, re-elected 2026-11-03 (as Gregory Williams)",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"64th Judicial Circuit ( Putnam County) / Prosecutor: Austin T. B. Malayer\""
+  },
+  "seats": [
+    { "kind": "commissioner", "district": "1", "holder": "Andy Beck", "alt": ["Andy T Beck"], "src": "commissioners" },
+    { "kind": "commissioner", "district": "2", "holder": "Rick Woodall", "src": "commissioners" },
+    { "kind": "commissioner", "district": "3", "holder": "Thomas Helmer", "alt": ["Tom Helmer"], "src": "commissioners" },
+    { "kind": "council", "district": "1", "holder": "Wayne Huffman", "src": "council" },
+    { "kind": "council", "district": "2", "holder": "Jay Alcorn", "src": "council" },
+    { "kind": "council", "district": "3", "holder": "Danny Wallace", "src": "council" },
+    { "kind": "council", "district": "4", "holder": "Brian Berry", "how": "appointed", "src": "council",
+      "quote": "the council page lists \"Brian Berry\" / \"brian.berry@co.putnam.in.us\"; the 2022 District 4 winner, H Keith Berry, is not listed. Berry is placed in District 4 because it is the only seat whose winner is missing (the other six members are the winners of D1-D3 and the three at-large seats). The page does not say when or why H Keith Berry left. (Andy Fidler won D4 on 2026-11-03.)" },
+    { "kind": "council", "district": "At Large", "holder": "Amanda Brown", "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Stephanie Campbell", "alt": ["Stephanie (Summitt) Campbell"], "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Kerry Williams", "alt": ["Kerry L Williams"], "src": "council" },
+    { "kind": "assessor", "holder": "Don Badolato", "src": "office", "quote": "/assessor: \"Don Badolato, Assessor, Level III\"" },
+    { "kind": "auditor", "holder": "Kristina Berish", "alt": ["Kristina (Alexander) Berish"], "src": "office", "quote": "/auditor: \"Kristina Berish\"" },
+    { "kind": "clerk", "holder": "Tracy L. Bridges", "alt": ["Tracy L Bridges", "Tracy Bridges"], "src": "office", "quote": "/clerk: \"Welcome from Your Putnam County Circuit Court Clerk Tracy L. Bridges\"" },
+    { "kind": "coroner", "holder": "Todd Zeiner", "src": "coroners_board" },
+    { "kind": "recorder", "holder": "Heather L. Gilbert", "alt": ["Heather L Gilbert"], "src": "office", "quote": "/recorders-office/staff: \"HEATHER L. GILBERT, RECORDER\"" },
+    { "kind": "sheriff", "holder": "Jerrod Baugh", "alt": ["Jerrod E Baugh"], "src": "sheriff" },
+    { "kind": "surveyor", "holder": "Greg Williams", "alt": ["Gregory Williams"], "src": "elections" },
+    { "kind": "treasurer", "holder": "Karrie Minor", "src": "office", "quote": "/treasurer/staff: \"Treasurer\" / \"Karrie Minor\"" },
+    { "kind": "prosecutor", "holder": "Austin T. B. Malayer", "alt": ["Austin Tyler Bradley Malayer"], "how": "appointed", "src": "prosecutor",
+      "quote": "IPAC: \"Prosecutor: Austin T. B. Malayer\"; the 2022 winner was Tim Bookwalter. Malayer is also the 2026-11-03 winner. IPAC does not say why Bookwalter left." }
+  ]
+}
