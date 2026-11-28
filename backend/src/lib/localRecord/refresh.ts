@@ -381,7 +381,7 @@ interface CityRun {
 }
 
 /** A sponsor sentence that cannot be tied to an item or a date: raised as sponsor_unresolved, never written. */
-export interface SponsorReadProblem { cause: 'sponsor_unresolved'; subject: string; detail: unknown }
+export interface SponsorReadProblem { cause: 'sponsor_unresolved' | 'sponsor_disagrees'; subject: string; detail: unknown }
 
 /**
  * Sponsors named in one document's amendment and condition synopses, each tied to the item it was moved on.
@@ -446,6 +446,14 @@ export function packetSponsorFindings(
   const problems = new Map<string, SponsorReadProblem>();
   const read = packetSponsorSentences(text);
   for (const s of read.found) {
+    // Own-proven entries of one bill and label that name different members: one disagreement, no finding.
+    if (s.itemNumber && s.held === 'names_differ') {
+      const subject = sponsorSubject(s.itemNumber, s.label);
+      const prior = problems.get(`disagrees|${subject}`);
+      if (prior) (prior.detail as { sentences: string[] }).sentences.push(s.sentence);
+      else problems.set(`disagrees|${subject}`, { cause: 'sponsor_disagrees', subject, detail: { reason: 'packet_names_differ', sentences: [s.sentence], url: doc.url } });
+      continue;
+    }
     if (s.itemNumber && s.origin === 'sentence') {
       const dates = itemDates(s.itemNumber, s.label);
       if (!dates.length) {

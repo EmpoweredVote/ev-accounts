@@ -1,6 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { checkRollCall } from './checks.js';
+import { resolveSponsorships } from './sponsorships.js';
 import type { NameFile, TermSpan } from './names.js';
 import { parseLegislationFeed } from './onboard/feed.js';
 import { parseMinutes } from './onboard/minutes.js';
@@ -1015,5 +1016,20 @@ describe('a names file in which one variant names two members (F3a)', () => {
     const shared: NameFile = { ...namesFor(), members: [...namesFor().members, { politicianId: 'p-other', onboardId: null, variants: ['Rollo'] }] };
     await expect(runLocalRecordRefresh({ dryRun: false, now: NOW }, deps(db, { loadNames: () => shared }))).rejects.toThrow(/"rollo".*two members|names two members/i);
     expect(db.calls.filter((c) => /INSERT|UPDATE|DELETE/i.test(c.text))).toEqual([]);
+  });
+});
+
+describe('two own-proven packet forms that name different members for one bill and label (G2)', () => {
+  const doc = { url: 'https://x/17999', fileId: 17999 };
+  const text = 'Ordinance #: 2026-22\nAmendment #: 01\nSubmitted by: Cm. Rollo\n\nOrdinance #: 2026-22\nAmendment #: 01\nSubmitted by: Cm. Nobody\n';
+  it('give no finding and one sponsor_disagrees, even when only one name resolves', () => {
+    const r = packetSponsorFindings(text, doc, '2026-11-18', null);
+    expect(r.findings).toEqual([]);
+    expect(r.problems).toEqual([{
+      cause: 'sponsor_disagrees', subject: 'Ord 2026-22 / Amendment 01',
+      detail: expect.objectContaining({ reason: 'packet_names_differ', sentences: ['Submitted by: Cm. Rollo', 'Submitted by: Cm. Nobody'], url: 'https://x/17999' }),
+    }]);
+    // Nothing reaches the resolver, so no row is written for either name.
+    expect(resolveSponsorships(r.findings, namesFor(), terms).sponsorships).toEqual([]);
   });
 });

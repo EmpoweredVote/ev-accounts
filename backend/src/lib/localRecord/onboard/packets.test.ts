@@ -491,13 +491,13 @@ describe('packetSponsorSentences: same-label ties proven by the entry\'s own lin
     ]);
   });
 
-  it('two forms proven by their own lines for one bill and label with different names both keep it (the resolver holds them)', () => {
+  it('two forms proven by their own lines for one bill and label with different names are both held in the reader (G2)', () => {
     const { found } = packetSponsorSentences(
       'Ordinance #: 2026-22\nAmendment #: 01\nSubmitted by: Cm. Rollo\n\nOrdinance #: 2026-22\nAmendment #: 01\nSubmitted by: Cm. Daily\n',
     );
     expect(found.map((s) => [s.itemNumber, printed(s).join('+'), s.held ?? null])).toEqual([
-      ['Ord 2026-22', 'Rollo', null],
-      ['Ord 2026-22', 'Daily', null],
+      ['Ord 2026-22', 'Rollo', 'names_differ'],
+      ['Ord 2026-22', 'Daily', 'names_differ'],
     ]);
   });
 

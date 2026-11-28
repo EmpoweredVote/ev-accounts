@@ -35,8 +35,12 @@ export interface PacketSponsorSentence extends DocumentSponsorSentence {
    * fallback: anything else (the nearest heading, the agenda block, a sentence's form). null when there is no bill.
    */
   proof: 'own' | 'fallback' | null;
-  /** same_label: the file ties this label and these names to two bills, and this entry's bill is not its own line. */
-  held?: 'same_label';
+  /**
+   * same_label: the file ties this label and these names to two bills, and this entry's bill is not its own line (its
+   * itemNumber is then null). names_differ: two entries proven by their own lines name different members for this
+   * bill and label (the itemNumber is kept so the disagreement can be named; it is never a row).
+   */
+  held?: 'same_label' | 'names_differ';
 }
 
 export interface PacketSponsors {
@@ -484,9 +488,15 @@ export function packetSponsorSentences(text: string): PacketSponsors {
   const groupKey = (s: PacketSponsorSentence) => `${s.label}|${names(s)}`;
   for (const s of unique.filter(tied)) items.set(groupKey(s), (items.get(groupKey(s)) ?? new Set<string>()).add(s.itemNumber as string));
   for (const s of unique.filter(tied)) if ((items.get(groupKey(s))?.size ?? 0) > 1 && s.proof !== 'own') hold.add(s);
-  // Two own-line entries for one bill and label that name different members both keep their bill: they reach
-  // resolveSponsorships as one subject, which holds it as sponsor_disagrees.
+  // Two own-line entries for one bill and label that name different members: the file contradicts itself, so neither
+  // is a row, whether or not each name resolves.
+  const ownNames = new Map<string, Set<string>>();
+  const billKey = (s: PacketSponsorSentence) => `${s.itemNumber}|${s.label}`;
+  const own = unique.filter((x) => tied(x) && x.proof === 'own' && !hold.has(x));
+  for (const s of own) ownNames.set(billKey(s), (ownNames.get(billKey(s)) ?? new Set<string>()).add(names(s)));
+  const differ = new Set(own.filter((s) => (ownNames.get(billKey(s))?.size ?? 0) > 1));
   // A held entry becomes a no_item exception rather than a row on the wrong bill.
-  const resolved = unique.map((s) => (hold.has(s) ? { ...s, itemNumber: null, proof: null, held: 'same_label' as const } : s));
+  const resolved = unique.map((s) => (hold.has(s) ? { ...s, itemNumber: null, proof: null, held: 'same_label' as const }
+    : differ.has(s) ? { ...s, held: 'names_differ' as const } : s));
   return { found: resolved, ignored };
 }
