@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { sponsorSentencesFromDocument, itemSponsorSentencesFromSynopsis, sponsorSentencesFromSynopsis, sponsorSentencesWithItems } from './sponsors.js';
 
@@ -528,5 +529,54 @@ describe('a sponsor sentence stops before the next motion or heading', () => {
   it('leaves a feed synopsis that is one clean sentence alone', () => {
     const text = 'This ordinance, sponsored by Councilmember Piedmont-Smith, moves Title 2 provisions into a single chapter.';
     expect(sponsorSentencesFromSynopsis(text)[0].sentence).toBe(text);
+  });
+});
+
+describe('a condition or amendment heading with no "Synopsis"', () => {
+  const minutes = (date: string) => readFileSync(new URL(`./__fixtures__/minutes/${date}.txt`, import.meta.url), 'utf8');
+
+  it('reads a condition heading that has no Synopsis', () => {
+    // 2026-03-25 Regular Session minutes, pages 3-5: "Reasonable Condition #5: This Reasonable Condition 05 is sponsored
+    // by Councilmember Zulich." The item is opened by "Daily moved and Zulich seconded that Ordinance 2026-06 be adopted."
+    const out = sponsorSentencesWithItems(minutes('2026-03-25'));
+    expect(out).toContainEqual(
+      expect.objectContaining({ itemNumber: 'Ord 2026-06', label: 'Reasonable Condition 5', names: [{ printed: 'Zulich', role: 'sponsor' }] }),
+    );
+    // The headings with "Synopsis" in the same pages still read as before, and nothing else is read.
+    expect(out.map((s) => [s.itemNumber, s.label, s.names.map((n) => n.printed)])).toEqual([
+      ['Ord 2026-06', 'Reasonable Condition 1', ['Stosberg']],
+      ['Ord 2026-06', 'Reasonable Condition 2', ['Stosberg']],
+      ['Ord 2026-06', 'Reasonable Condition 5', ['Zulich']],
+    ]);
+  });
+
+  it('reads "Amendment NN:" at the start of a sentence', () => {
+    const text = 'Rollo moved and it was seconded to adopt Amendment 01 to Ordinance 2026-02. Amendment 01: This amendment is sponsored by Cm. Rollo. It changes a date.';
+    expect(sponsorSentencesWithItems(text)).toEqual([
+      expect.objectContaining({ itemNumber: 'Ord 2026-02', label: 'Amendment 01', names: [{ printed: 'Rollo', role: 'sponsor' }] }),
+    ]);
+  });
+
+  it('does not read prose that mentions "Reasonable Condition 5:" mid-sentence as a heading', () => {
+    const text =
+      'Daily moved and Zulich seconded that Ordinance 2026-06 be adopted. ' +
+      'Councilmembers then discussed Reasonable Condition 5: This Reasonable Condition 05 is sponsored by Councilmember Zulich. ' +
+      'The vote was adopted as Amendment 01: the amendment is sponsored by Cm. Rollo.';
+    expect(sponsorSentencesWithItems(text)).toEqual([]);
+    expect(sponsorSentencesFromDocument(text)).toEqual([]);
+  });
+
+  it('a sub-amendment heading with no Synopsis is still nested: its names never tie to an item', () => {
+    const text =
+      'Piedmont-Smith moved and it was seconded to adopt Amendment 01 to Ordinance 2026-02. ' +
+      'Amendment A to Amendment 01: This amendment is sponsored by Cm. Rollo. It changes a date.';
+    expect(sponsorSentencesWithItems(text)).toEqual([
+      expect.objectContaining({ label: 'Amendment A to Amendment 01', itemNumber: null, names: [{ printed: 'Rollo', role: 'sponsor' }] }),
+    ]);
+    expect(sponsorSentencesFromDocument(text)).toEqual([]);
+  });
+
+  it('a heading with nothing after the colon is not read', () => {
+    expect(sponsorSentencesFromDocument('The agenda listed it. Reasonable Condition 5:')).toEqual([]);
   });
 });

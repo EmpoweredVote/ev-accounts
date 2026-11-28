@@ -7,6 +7,9 @@
  * A dry run reads the city's public site and writes its files to --out (exceptions.json lists every exception with
  * its detail; sponsorships.json, sponsor-compare.md and sponsor-spotcheck.json cover council sponsors). It never opens a database or storage call. Exceptions found in a dry run live in the --out files only;
  * --apply is the one path that writes anything. --cache keeps each download on disk, keyed by URL, and reuses it.
+ *
+ * --packets [--api <base>] [--packet-seed N] reads the council's meeting packets for sponsors only, and writes only
+ * sponsorships for subjects with nothing stored (packets-load.ts has the details and its own spot check).
  */
 import 'dotenv/config';
 import { appendFileSync, existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
@@ -14,17 +17,18 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseArgs } from 'node:util';
 import { checkRollCall } from '../../src/lib/localRecord/checks.js';
-import { normaliseName, type NameFile, type TermSpan } from '../../src/lib/localRecord/names.js';
+import { normaliseName, sharedVariantsError, type NameFile, type TermSpan } from '../../src/lib/localRecord/names.js';
 import { parseMinutes, minutesTextFromPdf, twoDigits } from '../../src/lib/localRecord/onboard/minutes.js';
-import { fetchJson, type VoteDocument } from '../../src/lib/localRecord/onboard/feed.js';
+import { fetchJson, type PacketDocument, type VoteDocument } from '../../src/lib/localRecord/onboard/feed.js';
 import {
-  buildContext, documentProblem, documentSponsorFindings, fallbackDocument, feedSponsorFindings, fetchBytes, governingDocuments, makeStorage, parseCityConfigs,
+  buildContext, documentProblem, documentSponsorFindings, fallbackDocument, feedSponsorFindings, fetchBytes, fetchPacketBytes, governingDocuments, makeStorage, parseCityConfigs,
   readFeeds, type CityConfig, type Connection, type RefreshDeps,
 } from '../../src/lib/localRecord/refresh.js';
-import { resolveSponsorships, sponsorSubject, type SponsorFinding, type Sponsorship } from '../../src/lib/localRecord/sponsorships.js';
+import { normaliseItemNumber, resolveSponsorships, sponsorSubject, type SponsorFinding, type Sponsorship } from '../../src/lib/localRecord/sponsorships.js';
 import { externalVoteId, saveDocument, sha256Hex, type StorageLike } from '../../src/lib/localRecord/store.js';
 import { recordException, writeConfirmed, writeFeed, writeSponsorships } from '../../src/lib/localRecord/write.js';
 import type { ExceptionCause, FeedItem, MinutesParse, MinutesRollCall, PrintedTally, ResolvedVote } from '../../src/lib/localRecord/types.js';
+import { DEFAULT_API, runPackets } from './packets-load.js';
 
 export const WINDOW_START = '2020-12-01';
 const SPOT_COUNT = 30;
@@ -480,7 +484,7 @@ export function compareWithInventory(
 // ---- spot check --------------------------------------------------------------------------------------------------
 
 /** mulberry32: a small seeded generator. The same seed always gives the same stream. */
-function prng(seed: number): () => number {
+export function prng(seed: number): () => number {
   let a = seed >>> 0;
   return () => {
     a = (a + 0x6d2b79f5) >>> 0;
@@ -526,7 +530,7 @@ const pickOf = (city: string, r: ReaderRollCall, verdict = ''): SpotCheckFile['p
  * Wrap the two download functions with a folder cache keyed by the URL's hash: a URL already saved is read from disk,
  * so a re-run downloads nothing it has. A failed download is not saved.
  */
-export function withDownloadCache<D extends Pick<FirstLoadDeps, 'fetchJson' | 'fetchBytes'>>(deps: D, dir: string): D {
+export function withDownloadCache<D extends Pick<FirstLoadDeps, 'fetchJson' | 'fetchBytes' | 'fetchPacket'>>(deps: D, dir: string): D {
   mkdirSync(dir, { recursive: true });
   const file = (url: string, ext: string) => path.join(dir, `${sha256Hex(new TextEncoder().encode(url))}.${ext}`);
   const index = path.join(dir, 'index.tsv');
@@ -541,6 +545,19 @@ export function withDownloadCache<D extends Pick<FirstLoadDeps, 'fetchJson' | 'f
       note(url, f);
       return bytes;
     },
+    // A packet is saved only when it was downloaded whole; a skipped one (too large, too slow) is asked again next run.
+    ...(deps.fetchPacket ? {
+      fetchPacket: async (url: string) => {
+        const f = file(url, 'bin');
+        if (existsSync(f)) return new Uint8Array(readFileSync(f));
+        const got = await (deps.fetchPacket as NonNullable<FirstLoadDeps['fetchPacket']>)(url);
+        if (got instanceof Uint8Array) {
+          writeFileSync(f, got);
+          note(url, f);
+        }
+        return got;
+      },
+    } : {}),
     fetchJson: async (url: string) => {
       const f = file(url, 'json');
       if (existsSync(f)) return JSON.parse(readFileSync(f, 'utf8'));
@@ -560,12 +577,16 @@ export interface FirstLoadDeps {
   pdfText: RefreshDeps['pdfText'];
   loadCities: RefreshDeps['loadCities'];
   loadNames: RefreshDeps['loadNames'];
+  /** --packets: a meeting packet's bytes, or why it was skipped (size cap, timeout, HTTP). Never throws for those. */
+  fetchPacket?: NonNullable<RefreshDeps['fetchPacket']>;
+  /** --packets: the public API, read to learn which sponsor subjects are stored. Never cached. */
+  fetchApi?: RefreshDeps['fetchJson'];
   /** Used by --apply only. */
   connect?: () => Promise<Connection>;
   storage?: StorageLike;
 }
 
-interface Read {
+export interface Read {
   items: FeedItem[];
   /** Every vote document the feed lists (not only the ones read). */
   feedDocs: VoteDocument[];
@@ -579,6 +600,8 @@ interface Read {
   sponsorProblems: FoundException[];
   /** The raw legislation feed of each year, saved by --apply as the source of feed-read sponsors. */
   feeds: { year: number; url: string; bytes: Uint8Array }[];
+  /** Every meeting packet the meetings feeds list (read only by --packets). */
+  packets: PacketDocument[];
 }
 
 /** Council terms from the inventory roster, keyed to the names file's politician ids (no database in a dry run). */
@@ -594,7 +617,7 @@ export function termsFromRoster(roster: InventoryRoster, names: NameFile): { ter
   return { terms, unmatched };
 }
 
-async function readCity(city: CityConfig, names: NameFile, roster: InventoryRoster, now: Date, deps: FirstLoadDeps): Promise<Read> {
+export async function readCity(city: CityConfig, names: NameFile, roster: InventoryRoster, now: Date, deps: FirstLoadDeps): Promise<Read> {
   const years = Array.from({ length: now.getUTCFullYear() - 2020 + 1 }, (_, i) => 2020 + i);
   const feed = await readFeeds(city, now, deps, years);
   // A Final before the window would sit pending forever: its minutes are not read.
@@ -603,7 +626,7 @@ async function readCity(city: CityConfig, names: NameFile, roster: InventoryRost
   const docs = governingDocuments(feed.docs.filter((d) => d.meetingDate >= WINDOW_START && d.meetingDate <= today))
     .sort((a, b) => (a.meetingDate < b.meetingDate ? -1 : 1));
   const { terms, unmatched } = termsFromRoster(roster, names);
-  const read: Read = { items, feedDocs: feed.docs, reader: [], documents: [], exceptions: [], warnings: [], sponsorFindings: [], sponsorProblems: [], feeds: feed.feeds };
+  const read: Read = { items, feedDocs: feed.docs, reader: [], documents: [], exceptions: [], warnings: [], sponsorFindings: [], sponsorProblems: [], feeds: feed.feeds, packets: feed.packets };
   if (unmatched.length) read.warnings.push(`No politician id for roster members: ${[...new Set(unmatched)].join(', ')}.`);
 
   for (let di = 0; di < docs.length; di++) {
@@ -667,8 +690,7 @@ async function readCity(city: CityConfig, names: NameFile, roster: InventoryRost
 // ---- sponsorships --------------------------------------------------------------------------------------------------
 
 /** Older documents and some feed years print "Ord 21-03" (the cached 2021 feed has "21-09"); newer ones print "Ord 2021-03". Both sides are brought to the four-digit form to compare. */
-export const normaliseItemNumber = (s: string): string =>
-  s.replace(/^(Ord|Res|App Ord) (\d{2})-(\d+)$/, (_m, t: string, y: string, n: string) => `${t} 20${y}-${n}`);
+export { normaliseItemNumber };
 const normaliseSubject = (subject: string): string => {
   const [item, ...rest] = subject.split(' / ');
   return [normaliseItemNumber(item), ...rest].join(' / ');
@@ -825,11 +847,11 @@ export interface SponsorRowOut {
   subject: string; itemNumber: string; label: string | null; politicianId: string; role: string; nameAsPrinted: string;
   sentence: string; sourceKind: string; documentUrl: string;
 }
-const sponsorRowOut = (sp: Sponsorship): SponsorRowOut => ({
+export const sponsorRowOut = (sp: Sponsorship): SponsorRowOut => ({
   subject: sponsorSubject(sp.itemNumber, sp.label), itemNumber: sp.itemNumber, label: sp.label, politicianId: sp.politicianId, role: sp.role,
   nameAsPrinted: sp.nameAsPrinted, sentence: sp.sentence, sourceKind: sp.sourceKind, documentUrl: sp.sourceUrl ?? '',
 });
-const sponsorKey = (r: { subject: string; politicianId: string; role: string }) => `${r.subject}|${r.politicianId}|${r.role}`;
+export const sponsorKey = (r: { subject: string; politicianId: string; role: string }) => `${r.subject}|${r.politicianId}|${r.role}`;
 export const sortedSponsorRows = (sps: Sponsorship[]): SponsorRowOut[] =>
   sps.map(sponsorRowOut).sort((a, b) => (sponsorKey(a) < sponsorKey(b) ? -1 : sponsorKey(a) > sponsorKey(b) ? 1 : 0));
 /** A fingerprint of every resolved row, so --apply writes the rows that were reviewed in the dry run. */
@@ -900,14 +922,21 @@ function sponsorCompareMd(cmp: SponsorComparison, passed: number): string {
 
 export interface FirstLoadOptions {
   city: string; inventory: string; out: string; apply: boolean; seed?: number; sponsorSeed?: number; now?: Date;
+  /** Read meeting packets for sponsors only (see packets-load.ts). */
+  packets?: boolean;
+  /** --packets: the public API base that tells which sponsor subjects are stored. */
+  api?: string;
+  packetSeed?: number;
 }
 export interface FirstLoadResult {
   refused?: string[];
   summaryPath?: string;
   applied?: { rollCallsConfirmed: number; votesWritten: number; sponsorshipsWritten: number; exceptions: number; stagedItems: number; stagedMinutes: number };
+  /** --apply --packets: sponsorships only. */
+  packetsApplied?: { sponsorshipsWritten: number; skippedStored: number; documentsSaved: number; unknownItems: number; dropped: number; keptStored: number; exceptions: number };
 }
 
-const readJson = (p: string) => JSON.parse(readFileSync(p, 'utf8'));
+export const readJson = (p: string) => JSON.parse(readFileSync(p, 'utf8'));
 const countBy = (xs: FoundException[]) => {
   const c: Record<string, number> = {};
   for (const x of xs) c[x.cause] = (c[x.cause] ?? 0) + 1;
@@ -1012,6 +1041,9 @@ export async function runFirstLoad(opts: FirstLoadOptions, deps: FirstLoadDeps):
   const city = deps.loadCities().find((c) => c.scope === opts.city);
   if (!city) throw new Error(`City ${opts.city} is not in cities.json`);
   const names = deps.loadNames(city);
+  // A variant naming two members cannot be seated by date: refuse before anything is read or written.
+  const sharedNames = sharedVariantsError(names);
+  if (sharedNames) return { refused: [sharedNames] };
   if (opts.apply) {
     const nulls = names.members.filter((m) => m.politicianId === null).length;
     if (nulls) return { refused: [`names.json still has ${nulls} member(s) with a null politicianId: apply the migrations and fill the ids first.`] };
@@ -1026,6 +1058,16 @@ export async function runFirstLoad(opts: FirstLoadOptions, deps: FirstLoadDeps):
   const roster: InventoryRoster = readJson(path.join(opts.inventory, 'roster.json'));
   const ownerPath = path.join(opts.inventory, 'owner-checks.json');
   const ownerChecks = existsSync(ownerPath) ? validateOwnerChecks(inventory, readJson(ownerPath) as OwnerChecksFile) : null;
+  // The inventory's sponsors are the control: full.json items with a non-empty sponsors list.
+  const sponsorRows: InventorySponsorRow[] = (readJson(path.join(opts.inventory, 'full.json')).items as (InventoryItem & { sponsors?: string[] })[])
+    .filter((i) => Array.isArray(i.sponsors) && i.sponsors.length > 0)
+    .map((i) => ({ id: i.id, date: i.date, sponsors: i.sponsors as string[] }));
+  if (opts.packets) {
+    return runPackets({
+      out: opts.out, apply: opts.apply, api: opts.api ?? DEFAULT_API, seed: opts.packetSeed, now,
+      city, names, roster, ownerChecks: ownerChecks ?? [], sponsorRows,
+    }, deps);
+  }
   const spotPath = path.join(opts.out, 'spotcheck.json');
   const prior: SpotCheckFile | null = existsSync(spotPath) ? readJson(spotPath) : null;
   if (opts.apply && !prior) return { refused: ['spotcheck.json is missing: run a dry run and have the 30 picks checked first.'] };
@@ -1033,10 +1075,6 @@ export async function runFirstLoad(opts: FirstLoadOptions, deps: FirstLoadDeps):
   const sponsorsPath = path.join(opts.out, 'sponsorships.json');
   const priorSponsorSpot: SponsorSpotCheckFile | null = existsSync(sponsorSpotPath) ? readJson(sponsorSpotPath) : null;
   if (opts.apply && !priorSponsorSpot) return { refused: ['sponsor-spotcheck.json is missing: run a dry run and have the sponsor picks checked first.'] };
-  // The inventory's sponsors are the control: full.json items with a non-empty sponsors list.
-  const sponsorRows: InventorySponsorRow[] = (readJson(path.join(opts.inventory, 'full.json')).items as (InventoryItem & { sponsors?: string[] })[])
-    .filter((i) => Array.isArray(i.sponsors) && i.sponsors.length > 0)
-    .map((i) => ({ id: i.id, date: i.date, sponsors: i.sponsors as string[] }));
 
   const read = await readCity(city, names, roster, now, deps);
   const cmp = compareWithInventory(read.reader, inventory, roster, names);
@@ -1235,10 +1273,10 @@ async function applyAll(
 
 // ---- command line ------------------------------------------------------------------------------------------------
 
-async function productionDeps(apply: boolean): Promise<FirstLoadDeps> {
+export async function productionDeps(apply: boolean): Promise<FirstLoadDeps> {
   const data = (p: string) => new URL(`../../data/local-record/${p}`, import.meta.url);
   const deps: FirstLoadDeps = {
-    fetchJson, fetchBytes, pdfText: minutesTextFromPdf,
+    fetchJson, fetchBytes, pdfText: minutesTextFromPdf, fetchPacket: (url) => fetchPacketBytes(url), fetchApi: fetchJson,
     loadCities: () => parseCityConfigs(JSON.parse(readFileSync(data('cities.json'), 'utf8'))),
     loadNames: (c) => JSON.parse(readFileSync(data(`${c.slug}/names.json`), 'utf8')),
   };
@@ -1260,6 +1298,7 @@ async function main(): Promise<void> {
     options: {
       city: { type: 'string' }, inventory: { type: 'string' }, out: { type: 'string' },
       seed: { type: 'string' }, 'sponsor-seed': { type: 'string' }, cache: { type: 'string' }, apply: { type: 'boolean', default: false },
+      packets: { type: 'boolean', default: false }, api: { type: 'string' }, 'packet-seed': { type: 'string' },
     },
   });
   if (!values.city || !values.inventory || !values.out) throw new Error('Needs --city, --inventory <abs dir> and --out <abs dir>');
@@ -1269,14 +1308,15 @@ async function main(): Promise<void> {
   const deps = await productionDeps(!!values.apply);
   const result = await runFirstLoad(
     { city: values.city, inventory: values.inventory, out: values.out, apply: !!values.apply, seed: values.seed ? Number(values.seed) : undefined,
-      sponsorSeed: values['sponsor-seed'] ? Number(values['sponsor-seed']) : undefined },
+      sponsorSeed: values['sponsor-seed'] ? Number(values['sponsor-seed']) : undefined,
+      packets: !!values.packets, api: values.api, packetSeed: values['packet-seed'] ? Number(values['packet-seed']) : undefined },
     values.cache ? withDownloadCache(deps, values.cache) : deps,
   );
   if (result.refused) {
     console.error(`Refused:\n${result.refused.map((r) => `- ${r}`).join('\n')}`);
     process.exitCode = 1;
-  } else if (result.applied) {
-    console.info(`Applied: ${JSON.stringify(result.applied)}`);
+  } else if (result.applied || result.packetsApplied) {
+    console.info(`Applied: ${JSON.stringify(result.applied ?? result.packetsApplied)}`);
   } else {
     console.info(`Dry run done. Nothing was written to the database or storage. See ${result.summaryPath}`);
   }

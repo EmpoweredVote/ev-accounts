@@ -211,10 +211,12 @@ export async function writeSponsorships(
   runId: string,
   rows: Sponsorship[],
   opts: { subjectsRead: Set<string> },
-): Promise<{ written: number; unknownItems: number; dropped: number }> {
+): Promise<{ written: number; unknownItems: number; dropped: number; keptStored: number }> {
   let written = 0;
   let unknownItems = 0;
   let dropped = 0;
+  // Packet-only subjects already stored with the same members: left exactly as stored (a packet never rewrites a row).
+  let keptStored = 0;
 
   const bySubject = new Map<string, { itemNumber: string; label: string | null; rows: Sponsorship[] }>();
   for (const r of rows) {
@@ -269,12 +271,18 @@ export async function writeSponsorships(
     const pair = (id: string, role: string) => `${id}:${role}`;
     const readSet = [...new Set(group.rows.map((r) => pair(r.politicianId, r.role)))].sort();
     if (group.rows.length > 0 || opts.subjectsRead.has(subject)) {
+      // Labels compared without leading zeros, as the first load's apply does: "Amendment 01" = "Amendment 1".
       const stored = await db.query(
-        `SELECT politician_id, role FROM essentials.legislative_sponsorships
-         WHERE bill_id = $1 AND coalesce(amendment_label, '') = coalesce($2, '')`,
+        `SELECT politician_id, role, amendment_label FROM essentials.legislative_sponsorships
+         WHERE bill_id = $1
+           AND regexp_replace(coalesce(amendment_label, ''), ' 0*([0-9]+)$', ' \\1') = regexp_replace(coalesce($2, ''), ' 0*([0-9]+)$', ' \\1')`,
         [billId, group.label],
       );
-      const storedSet = [...new Set((stored.rows as { politician_id: string; role: string }[]).map((x) => pair(x.politician_id, x.role)))].sort();
+      const storedRows = stored.rows as { politician_id: string; role: string; amendment_label?: string | null }[];
+      // Stored only under another padding of the label ("Amendment 1" for a read "Amendment 01").
+      const paddedOnly = storedRows.length > 0
+        && storedRows.every((x) => x.amendment_label !== undefined && (x.amendment_label ?? null) !== group.label);
+      const storedSet = [...new Set(storedRows.map((x) => pair(x.politician_id, x.role)))].sort();
       if (storedSet.length > 0 && storedSet.join('|') !== readSet.join('|')) {
         dropped += group.rows.length;
         await recordException(db, city, runId, 'sponsor_disagrees', subject, {
@@ -283,6 +291,14 @@ export async function writeSponsorships(
           read: readSet,
           sentences: [...new Set(group.rows.map((r) => r.sentence))],
         });
+        continue;
+      }
+      // Only packets read this subject and a row is already stored with the same members: keep the stored row as it
+      // is (its sentence, source and document stay those of the governing source). Never an INSERT or UPDATE.
+      // The same when the stored label differs only in padding, from any source: an existing row is never changed,
+      // and writing under the read label would add a twin.
+      if (storedSet.length > 0 && group.rows.length > 0 && (paddedOnly || group.rows.every((r) => r.sourceKind === 'packet'))) {
+        keptStored++;
         continue;
       }
     }
@@ -331,5 +347,5 @@ export async function writeSponsorships(
       });
     }
   }
-  return { written, unknownItems, dropped };
+  return { written, unknownItems, dropped, keptStored };
 }

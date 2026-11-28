@@ -55,7 +55,7 @@ function splitSentences(text: string): string[] {
 
 const MARKER = /\b(co-?sponsored|sponsored|co-?authored|authored)\s+by\b/gi;
 /** "authored by Public Works" is not a council sponsor: an authored marker counts only with a council title in its names. */
-const COUNCIL_TITLE = /\b(?:Councilmembers?|Council\s+members?|Cms?\.?|CMs?\.?)\s/;
+export const COUNCIL_TITLE = /\b(?:Councilmembers?|Council\s+members?|Cms?\.?|CMs?\.?)\s/;
 const TITLE = /^(?:Councilmembers?|Councilwoman|Councilman|Councilor|CMs?\.?|Cms?\.?)$/;
 const NOT_A_NAME = new Set([
   'The', 'This', 'That', 'It', 'Its', 'These', 'Council', 'Mayor', 'Common', 'City', 'Ordinance', 'Resolution',
@@ -75,7 +75,7 @@ function headingLength(tokens: string[], i: number): number {
 const isNameWord = (w: string): boolean => /^[A-Z][A-Za-z'’-]*$/.test(w) && !NOT_A_NAME.has(w) && !TITLE.test(w);
 
 /** Read the names at the start of `segment` (the text right after "sponsored by"). */
-function readNames(segment: string, opts: { commaList?: boolean } = {}): { names: string[]; placeholder: boolean } {
+export function readNames(segment: string, opts: { commaList?: boolean } = {}): { names: string[]; placeholder: boolean } {
   const tokens = segment
     .replace(/Council\s+members?/gi, 'Councilmember')
     .replace(/([A-Za-z])- (?=[A-Z])/g, '$1-') // a name wrapped at its hyphen: "Piedmont- Smith"
@@ -263,6 +263,16 @@ export function itemSponsorSentencesFromSynopsis(synopsis: string): SponsorSente
 // Group 1 is set for a sub-amendment heading ("Amendment A to Amendment 01 Synopsis:"). Its sponsors are not
 // Amendment 01's, and the record has no label for a sub-amendment, so it never ties to an item (see `nested`).
 const HEADING = /\b((?:Sub-?amendment|Amendment|Reasonable Condition|RC)\s+#?[0-9A-Za-z]+\s+to\s+)?(Amendment|Reasonable Condition|RC)\s+#?([0-9Oo]+)(?:\s+\(?revised\)?)?\s+Synopsis\s*:/gi;
+// The same heading printed with no "Synopsis" ("Reasonable Condition #5: This Reasonable Condition 05 is sponsored by
+// Councilmember Zulich.", 2026-03-25 minutes). Only at the start of the text or of a sentence (after ". " "? " "! "),
+// never mid-sentence ("adopted as Amendment 01: the ..."), and only with text after the colon. "RC" alone is not read
+// here. The groups are HEADING's, so a sub-amendment ("Amendment A to Amendment 01:") is still nested.
+const BARE_HEADING =
+  /(?<=^|[.!?]["”’)]?\s)((?:Sub-?amendment|Amendment|Reasonable Condition|RC)\s+#?[0-9A-Za-z]+\s+to\s+)?(Amendment|Reasonable Condition)\s+#?([0-9Oo]+)(?:\s+\(?revised\)?)?\s*:(?=\s*\S)/gi;
+
+/** Every synopsis heading, with or without "Synopsis", in text order (the two forms never overlap). */
+const headingsOf = (flat: string): RegExpMatchArray[] =>
+  [...flat.matchAll(HEADING), ...flat.matchAll(BARE_HEADING)].sort((a, b) => a.index! - b.index!);
 
 interface LocatedSentence extends SponsorSentence {
   /** Where the label's heading starts in the collapsed text. */
@@ -272,7 +282,7 @@ interface LocatedSentence extends SponsorSentence {
 }
 
 function documentSentences(flat: string): LocatedSentence[] {
-  const headings = [...flat.matchAll(HEADING)];
+  const headings = headingsOf(flat);
   const out: LocatedSentence[] = [];
   headings.forEach((h, k) => {
     const nested = h[1] !== undefined;
@@ -410,7 +420,7 @@ export function sponsorSentencesWithItems(
 // lines) and, at the end of the title, "Council Sponsor: CM Rollo". The item is the one named on that same heading
 // block, never the nearest motion (a motion may name another item). A name may wrap onto the next line.
 
-const ITEM_HEADING = /^(?:\d+(?:\.\d+)*\.?\s*)?(Appropriation Ordinance|Ordinance|Resolution)\s+(\d{4}-\d{1,3})(?:\s*\([^)]*\))?$/;
+export const ITEM_HEADING = /^(?:\d+(?:\.\d+)*\.?\s*)?(Appropriation Ordinance|Ordinance|Resolution)\s+(\d{4}-\d{1,3})(?:\s*\([^)]*\))?$/;
 const SPONSOR_LINE = /Council\s+(Co-?\s*)?Sponsors?(?:\s*[:\-\u2013\u2014]\s*|\s+(?=N\/A\b))/i;
 /** How far above a Council Sponsor line its item heading may be (title lines in between). */
 const HEADING_REACH = 6;

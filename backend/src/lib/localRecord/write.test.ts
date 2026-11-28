@@ -265,7 +265,7 @@ describe('writeSponsorships', () => {
       sp({ label: 'Amendment 01', politicianId: 'p2', role: 'sponsor' }),
     ];
     const r = await writeSponsorships(db, 'place:1', 'run1', rows, { subjectsRead: new Set() });
-    expect(r).toEqual({ written: 3, unknownItems: 0, dropped: 0 });
+    expect(r).toEqual({ written: 3, unknownItems: 0, dropped: 0, keptStored: 0 });
     expect(upserts(db)).toHaveLength(3);
     expect(upserts(db).map((c: any) => c.params)).toContainEqual(
       expect.arrayContaining(['place:1', 'bill1', 'Amendment 01', 'p2', 'sponsor', 'doc1']),
@@ -287,7 +287,7 @@ describe('writeSponsorships', () => {
   it('raises unknown_item when the bill is not stored', async () => {
     const db = sponsorDb({ bills: {} });
     const r = await writeSponsorships(db, 'place:1', 'run1', [sp(), sp({ politicianId: 'p2' })], { subjectsRead: new Set() });
-    expect(r).toEqual({ written: 0, unknownItems: 1, dropped: 2 });
+    expect(r).toEqual({ written: 0, unknownItems: 1, dropped: 2, keptStored: 0 });
     expect(upserts(db)).toHaveLength(0);
     expect(exceptions(db)).toEqual([expect.objectContaining({ cause: 'unknown_item', subject: 'Ord 2025-41' })]);
   });
@@ -299,7 +299,7 @@ describe('writeSponsorships', () => {
   it('a member missing from what was read: raises sponsor_disagrees with both sets and writes nothing', async () => {
     const db = sponsorDb({ stored: { bill1: ['p1', 'p9'] } });
     const r = await writeSponsorships(db, 'place:1', 'run1', [sp()], { subjectsRead: new Set(['Ord 2025-41']) });
-    expect(r).toEqual({ written: 0, unknownItems: 0, dropped: 1 });
+    expect(r).toEqual({ written: 0, unknownItems: 0, dropped: 1, keptStored: 0 });
     expect(upserts(db)).toHaveLength(0);
     expect(exceptions(db)).toEqual([disagrees(['p1:sponsor', 'p9:sponsor'], ['p1:sponsor'])]);
   });
@@ -326,7 +326,7 @@ describe('writeSponsorships', () => {
       db, 'place:1', 'run1', [sp(), sp({ politicianId: 'p2', role: 'cosponsor', nameAsPrinted: 'Jones' })],
       { subjectsRead: new Set(['Ord 2025-41']) },
     );
-    expect(r).toEqual({ written: 2, unknownItems: 0, dropped: 0 });
+    expect(r).toEqual({ written: 2, unknownItems: 0, dropped: 0, keptStored: 0 });
     expect(exceptions(db)).toEqual([]);
   });
 
@@ -350,7 +350,7 @@ describe('writeSponsorships', () => {
       db, 'place:1', 'run1', [sp(), sp({ label: 'Amendment 01', politicianId: 'p2' })],
       { subjectsRead: new Set(['Ord 2025-41', 'Ord 2025-41 / Amendment 01']) },
     );
-    expect(r).toEqual({ written: 1, unknownItems: 0, dropped: 1 });
+    expect(r).toEqual({ written: 1, unknownItems: 0, dropped: 1, keptStored: 0 });
     expect(upserts(db).map((c: any) => c.params[2])).toEqual(['Amendment 01']);
     expect(exceptions(db)).toEqual([]);
     const q = db.calls.find((c: any) => /SELECT subject FROM essentials.local_record_exceptions/.test(c.text));
@@ -366,7 +366,7 @@ describe('writeSponsorships', () => {
   it('writes no row without a saved document and raises sponsor_unresolved', async () => {
     const db = sponsorDb();
     const r = await writeSponsorships(db, 'place:1', 'run1', [sp({ sourceDocumentId: null })], { subjectsRead: new Set() });
-    expect(r).toEqual({ written: 0, unknownItems: 0, dropped: 1 });
+    expect(r).toEqual({ written: 0, unknownItems: 0, dropped: 1, keptStored: 0 });
     expect(upserts(db)).toHaveLength(0);
     expect(exceptions(db)).toEqual([
       expect.objectContaining({ cause: 'sponsor_unresolved', subject: 'Ord 2025-41', detail: expect.objectContaining({ reason: 'no_document' }) }),
@@ -380,7 +380,7 @@ describe('writeSponsorships', () => {
       [sp(), sp({ role: 'cosponsor' }), sp({ politicianId: 'p2', nameAsPrinted: 'Jones' })],
       { subjectsRead: new Set() },
     );
-    expect(r).toEqual({ written: 1, unknownItems: 0, dropped: 2 });
+    expect(r).toEqual({ written: 1, unknownItems: 0, dropped: 2, keptStored: 0 });
     expect(upserts(db)).toHaveLength(1);
     expect(upserts(db)[0].params).toContain('p2');
     expect(exceptions(db)).toEqual([expect.objectContaining({ cause: 'sponsor_disagrees', subject: 'Ord 2025-41' })]);
@@ -392,7 +392,7 @@ describe('writeSponsorships', () => {
   it('looks the bill up by source and refuses when two bills share a number', async () => {
     const db = sponsorDb({ dupes: ['Ord 2025-41'] });
     const r = await writeSponsorships(db, 'place:1', 'run1', [sp(), sp({ politicianId: 'p2' })], { subjectsRead: new Set() });
-    expect(r).toEqual({ written: 0, unknownItems: 1, dropped: 2 });
+    expect(r).toEqual({ written: 0, unknownItems: 1, dropped: 2, keptStored: 0 });
     expect(upserts(db)).toHaveLength(0);
     const lookup = db.calls.find((c: any) => /FROM essentials.legislative_bills/.test(c.text));
     expect(lookup.text).toMatch(/source = 'onboard'/);
@@ -402,9 +402,129 @@ describe('writeSponsorships', () => {
     ]);
   });
 
+  it('a packet never rewrites a stored subject', async () => {
+    // Stored from the minutes; a packet names the same member for the same subject.
+    const db = sponsorDb({ bills: { 'Ord 2026-06': 'bill6' }, stored: { bill6: ['pA'] } });
+    const r = await writeSponsorships(
+      db, 'place:1', 'run1',
+      [sp({ itemNumber: 'Ord 2026-06', label: 'Amendment 01', politicianId: 'pA', sourceKind: 'packet', sourceDocumentId: 'doc-packet' })],
+      { subjectsRead: new Set() },
+    );
+    expect(r).toEqual({ written: 0, unknownItems: 0, dropped: 0, keptStored: 1 });
+    expect(upserts(db)).toHaveLength(0);
+    expect(db.calls.filter((c: any) => /ON CONFLICT|UPDATE essentials\.legislative_sponsorships/.test(c.text))).toHaveLength(0);
+    expect(exceptions(db)).toEqual([]);
+  });
+
+  it('a packet that names someone else is held', async () => {
+    const db = sponsorDb({ bills: { 'Ord 2026-06': 'bill6' }, stored: { bill6: ['pA'] } });
+    const r = await writeSponsorships(
+      db, 'place:1', 'run1',
+      [sp({ itemNumber: 'Ord 2026-06', label: 'Amendment 01', politicianId: 'pB', sourceKind: 'packet', sourceDocumentId: 'doc-packet' })],
+      { subjectsRead: new Set() },
+    );
+    expect(r).toEqual({ written: 0, unknownItems: 0, dropped: 1, keptStored: 0 });
+    expect(upserts(db)).toHaveLength(0);
+    expect(exceptions(db)).toEqual([
+      {
+        cause: 'sponsor_disagrees',
+        subject: 'Ord 2026-06 / Amendment 01',
+        detail: expect.objectContaining({ reason: 'stored_differs', stored: ['pA:sponsor'], read: ['pB:sponsor'] }),
+      },
+    ]);
+  });
+
+  it('a packet still adds a subject that has no stored row', async () => {
+    const db = sponsorDb({ bills: { 'Ord 2026-06': 'bill6' } });
+    const r = await writeSponsorships(
+      db, 'place:1', 'run1',
+      [sp({ itemNumber: 'Ord 2026-06', label: 'Amendment 01', politicianId: 'pA', sourceKind: 'packet', sourceDocumentId: 'doc-packet' })],
+      { subjectsRead: new Set() },
+    );
+    expect(r).toEqual({ written: 1, unknownItems: 0, dropped: 0, keptStored: 0 });
+    expect(upserts(db)).toHaveLength(1);
+  });
+
+  it('a group with a non-packet row is not kept back: it refreshes the stored row as before', async () => {
+    const db = sponsorDb({ bills: { 'Ord 2026-06': 'bill6' }, stored: { bill6: ['pA'] } });
+    const r = await writeSponsorships(
+      db, 'place:1', 'run1',
+      [sp({ itemNumber: 'Ord 2026-06', label: 'Amendment 01', politicianId: 'pA', sourceKind: 'minutes', sourceDocumentId: 'doc-min' })],
+      { subjectsRead: new Set() },
+    );
+    expect(r).toEqual({ written: 1, unknownItems: 0, dropped: 0, keptStored: 0 });
+  });
+
   it('uses the amendment subject form', async () => {
     const db = sponsorDb({ bills: { 'Ord 2025-41': 'bill1' } });
     await writeSponsorships(db, 'place:1', 'run1', [sp({ label: 'Amendment 01', sourceDocumentId: null })], { subjectsRead: new Set() });
     expect(exceptions(db)[0].subject).toBe('Ord 2025-41 / Amendment 01');
+  });
+
+  /** Stored rows with their labels; the stored-sponsor read is answered as its SQL would: exact unless it normalises. */
+  function labelledDb(stored: { bill: string; label: string | null; politician_id: string; role: string }[]) {
+    const calls: { text: string; params: unknown[] }[] = [];
+    const norm = (l: unknown) => String(l ?? '').replace(/ 0*([0-9]+)$/, ' $1');
+    return {
+      calls,
+      async query(text: string, params: unknown[] = []) {
+        calls.push({ text, params });
+        if (/FROM essentials.legislative_bills/.test(text)) return { rows: [{ id: 'bill6' }], rowCount: 1 };
+        if (/FROM essentials.legislative_sponsorships/.test(text)) {
+          const same = /regexp_replace/.test(text) ? (l: unknown) => norm(l) === norm(params[1]) : (l: unknown) => String(l ?? '') === String(params[1] ?? '');
+          const rows = stored.filter((r) => r.bill === params[0] && same(r.label))
+            .map((r) => ({ politician_id: r.politician_id, role: r.role, amendment_label: r.label }));
+          return { rows, rowCount: rows.length };
+        }
+        if (/SELECT subject FROM essentials.local_record_exceptions/.test(text)) return { rows: [], rowCount: 0 };
+        return { rows: [{ id: 'row1' }], rowCount: 1 };
+      },
+    } as any;
+  }
+
+  it('compares labels without padding: a stored "Amendment 1" is the same subject as a read "Amendment 01" (F8)', async () => {
+    const db = labelledDb([{ bill: 'bill6', label: 'Amendment 1', politician_id: 'pA', role: 'sponsor' }]);
+    const r = await writeSponsorships(
+      db, 'place:1', 'run1',
+      [sp({ itemNumber: 'Ord 2026-06', label: 'Amendment 01', politicianId: 'pA', sourceKind: 'packet', sourceDocumentId: 'doc-packet' })],
+      { subjectsRead: new Set() },
+    );
+    expect(r).toEqual({ written: 0, unknownItems: 0, dropped: 0, keptStored: 1 });
+    expect(upserts(db)).toHaveLength(0);
+  });
+
+  it('a different member under the padded label is a disagreement, not a second row (F8)', async () => {
+    const db = labelledDb([{ bill: 'bill6', label: 'Reasonable Condition 05', politician_id: 'pA', role: 'sponsor' }]);
+    const r = await writeSponsorships(
+      db, 'place:1', 'run1',
+      [sp({ itemNumber: 'Ord 2026-06', label: 'Reasonable Condition 5', politicianId: 'pB', sourceKind: 'minutes' })],
+      { subjectsRead: new Set() },
+    );
+    expect(r.written).toBe(0);
+    expect(upserts(db)).toHaveLength(0);
+    expect(exceptions(db)).toEqual([expect.objectContaining({ cause: 'sponsor_disagrees', subject: 'Ord 2026-06 / Reasonable Condition 5' })]);
+  });
+
+  it('the same members under the padded label are kept as stored, from any source: no write, never a twin row (F8, G1)', async () => {
+    const db = labelledDb([{ bill: 'bill6', label: 'Amendment 1', politician_id: 'pA', role: 'sponsor' }]);
+    const r = await writeSponsorships(
+      db, 'place:1', 'run1',
+      [sp({ itemNumber: 'Ord 2026-06', label: 'Amendment 01', politicianId: 'pA', sourceKind: 'minutes' })],
+      { subjectsRead: new Set() },
+    );
+    expect(r).toEqual({ written: 0, unknownItems: 0, dropped: 0, keptStored: 1 });
+    expect(upserts(db)).toHaveLength(0);
+    expect(db.calls.filter((c: any) => /UPDATE essentials\.legislative_sponsorships/.test(c.text))).toHaveLength(0);
+  });
+
+  it('an exact label match from the minutes is upserted as before this branch (G1)', async () => {
+    const db = labelledDb([{ bill: 'bill6', label: 'Amendment 01', politician_id: 'pA', role: 'sponsor' }]);
+    const r = await writeSponsorships(
+      db, 'place:1', 'run1',
+      [sp({ itemNumber: 'Ord 2026-06', label: 'Amendment 01', politicianId: 'pA', sourceKind: 'minutes' })],
+      { subjectsRead: new Set() },
+    );
+    expect(r.written).toBe(1);
+    expect(upserts(db).map((c: any) => c.params[2])).toEqual(['Amendment 01']);
   });
 });

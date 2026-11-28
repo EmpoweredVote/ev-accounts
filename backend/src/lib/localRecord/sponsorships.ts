@@ -10,9 +10,13 @@ import type { SponsorSentence } from './onboard/sponsors.js';
 export interface SponsorFinding {
   itemNumber: string; // "Ord 2025-41"
   label: string | null;
-  /** Seating date: the document's meeting date, or the feed's firstActionDate. */
+  /** Seating date: the document's meeting date, or the feed's firstActionDate (a packet sentence: the item's date). */
   date: string;
-  sourceKind: 'legislation_feed' | 'memorandum' | 'minutes';
+  /** More dates every name must seat the same member on (a packet sentence: the packet's meeting date). */
+  alsoSeatedOn?: string[];
+  /** A packet finding: the packet's meeting date, when `date` is the item's own date. */
+  documentDate?: string;
+  sourceKind: 'legislation_feed' | 'memorandum' | 'minutes' | 'packet';
   /** Set by the caller once the document is saved. */
   sourceDocumentId: string | null;
   /** Where the source can be opened (the document, or the feed URL). For checks that run before documents are saved. */
@@ -42,8 +46,15 @@ export function sponsorSubject(itemNumber: string, label: string | null): string
   return label ? `${itemNumber} / ${label}` : itemNumber;
 }
 
-/** Governing source first: minutes over memorandum over legislation feed. */
-const RANK: Record<SponsorFinding['sourceKind'], number> = { minutes: 0, memorandum: 1, legislation_feed: 2 };
+/**
+ * Older documents and some feed years print "Ord 21-03"; newer ones print "Ord 2021-03". The four-digit form, so that
+ * two sources naming one bill are compared as one subject.
+ */
+export const normaliseItemNumber = (s: string): string =>
+  s.replace(/^(Ord|Res|App Ord) (\d{2})-(\d+)$/, (_m, t: string, y: string, n: string) => `${t} 20${y}-${n}`);
+
+/** Governing source first: minutes over memorandum over legislation feed over packet (a packet never governs). */
+const RANK: Record<SponsorFinding['sourceKind'], number> = { minutes: 0, memorandum: 1, legislation_feed: 2, packet: 3 };
 
 /** "PiedmontSmith" is "Piedmont-Smith" with the hyphen lost. Returns the hyphenated form, or null. */
 function hyphenated(printed: string): string | null {
@@ -73,18 +84,23 @@ export function resolveSponsorships(
   const sponsorships: Sponsorship[] = [];
   const problems: SponsorProblem[] = [];
 
+  // Grouped by the four-digit item number: "Ord 21-06" and "Ord 2021-06" are one bill, so their sources are compared.
   const bySubject = new Map<string, SponsorFinding[]>();
   for (const f of findings) {
-    const subject = sponsorSubject(f.itemNumber, f.label);
-    const list = bySubject.get(subject);
+    const key = sponsorSubject(normaliseItemNumber(f.itemNumber), f.label);
+    const list = bySubject.get(key);
     if (list) list.push(f);
-    else bySubject.set(subject, [f]);
+    else bySubject.set(key, [f]);
   }
 
-  for (const [subject, group] of bySubject) {
+  for (const [, group] of bySubject) {
+    // A subject is named as its governing source prints it (as each finding's own problems are).
+    const first = [...group].sort((a, b) => RANK[a.sourceKind] - RANK[b.sourceKind])[0];
+    const groupSubject = sponsorSubject(first.itemNumber, first.label);
     const resolved: Resolved[] = [];
     for (const finding of group) {
       const { found } = finding;
+      const subject = sponsorSubject(finding.itemNumber, finding.label);
       if (found.placeholder) {
         problems.push({
           cause: 'sponsor_unresolved',
@@ -95,16 +111,34 @@ export function resolveSponsorships(
       }
       const members: Resolved['members'] = [];
       const failures: { printed: string; error: string; detail: string }[] = [];
+      const also = finding.alsoSeatedOn ?? [];
       for (const n of found.names) {
         const r = resolvePrinted(n.printed, finding.date, names, terms);
-        if ('politicianId' in r) members.push({ politicianId: r.politicianId, role: n.role, printed: n.printed });
-        else failures.push({ printed: n.printed, error: r.error, detail: r.detail });
+        if (!('politicianId' in r)) {
+          failures.push({ printed: n.printed, error: r.error, detail: r.detail });
+          continue;
+        }
+        // Every other date must seat the same member, or the name is not proved.
+        const other = also.map((d) => ({ d, r: resolvePrinted(n.printed, d, names, terms) }))
+          .filter((x) => !('politicianId' in x.r) || x.r.politicianId !== r.politicianId);
+        if (other.length) {
+          failures.push({
+            printed: n.printed, error: 'seating_dates',
+            detail: `"${n.printed}" is ${r.politicianId} on ${finding.date} but ${other.map((x) => `${'politicianId' in x.r ? x.r.politicianId : x.r.error} on ${x.d}`).join(', ')}`,
+          });
+          continue;
+        }
+        members.push({ politicianId: r.politicianId, role: n.role, printed: n.printed });
       }
       if (failures.length > 0 || members.length === 0) {
+        // Seated on more than one date: a member not seated on one of them is a seating problem, named with the dates.
+        const seating = also.length > 0 && failures.some((f) => f.error === 'seating_dates' || f.error === 'not_seated');
         problems.push({
           cause: 'sponsor_unresolved',
           subject,
-          detail: { reason: 'name', sentence: found.sentence, date: finding.date, failures },
+          detail: seating
+            ? { reason: 'seating_dates', sentence: found.sentence, dates: [finding.date, ...also], failures }
+            : { reason: 'name', sentence: found.sentence, date: finding.date, failures },
         });
         continue;
       }
@@ -117,7 +151,7 @@ export function resolveSponsorships(
     if (new Set(resolved.map(keyOf)).size > 1) {
       problems.push({
         cause: 'sponsor_disagrees',
-        subject,
+        subject: groupSubject,
         detail: resolved.map((r) => ({
           sourceKind: r.finding.sourceKind,
           date: r.finding.date,
