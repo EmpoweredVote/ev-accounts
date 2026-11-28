@@ -64,6 +64,20 @@ describe('packetSponsorSentences: amendment forms', () => {
     expect(ignored).toEqual([{ reason: 'nested', line: expect.stringContaining('Am. 01 to Am. 03') }]);
   });
 
+  it('8156 (2021): "Resolution #: 21-01", a two-digit year, ties each form to Res 21-01', () => {
+    const am1 = only('8156', 'Res 21-01', 'Amendment 01');
+    expect(printed(am1)).toEqual(['Smith', 'Rollo']);
+    expectOneLine(am1.sentence, 'Submitted By:');
+    expect(printed(only('8156', 'Res 21-01', 'Amendment 02'))).toEqual(['Sgambelluri']);
+    expect(packetSponsorSentences(packet('8156')).found.filter((s) => s.itemNumber === null)).toEqual([]);
+  });
+
+  it('9702 (2022): "Resolution #: 22-02" / "Amendment #: Am 01"', () => {
+    const s = only('9702', 'Res 22-02', 'Amendment 01');
+    expect(printed(s)).toEqual(['Flaherty']);
+    expectOneLine(s.sentence, 'Submitted By:');
+  });
+
   it('16451: a cover page gives nothing', () => {
     expect(packetSponsorSentences(packet('16451'))).toEqual({ found: [], ignored: [] });
   });

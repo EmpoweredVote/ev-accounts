@@ -40,3 +40,6 @@ Fetched 2026-11-26.
   - `16029.txt`: 2025-12-17 post-meeting packet (2025 meetings feed), pages 3-4: the nested form "Am. 01 to Am. 03".
   - `16451.txt`: 2026-03-04 Packet Addendum Cover, page 1 (its only page): a cover with no sponsor.
   - `17445.txt`: 2026-09-16 Packet, pages 1-2: agenda with "Council Sponsor: N/A - Budget-related per B.M.C. 2.04.270".
+  - `8156.txt`: 2021-01-13 packet, pages 4-5: Res 21-01 Amendments 01 and 02 forms, the older wording with a two-digit
+    year ("Resolution #: 21-01" / "Amendment #: Am 01" / "Submitted By: Cm. Smith & Cm. Rollo").
+  - `9702.txt`: 2022-01-19 packet, page 64: Res 22-02 Amendment 01 form ("Resolution #: 22-02" / "Submitted By: Cm. Flaherty").

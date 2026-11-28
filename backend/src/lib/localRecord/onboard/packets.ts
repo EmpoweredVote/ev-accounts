@@ -58,14 +58,17 @@ function itemType(word: string): string | null {
   return null;
 }
 
-/** The item an item line names, or null when it names none, or two types that disagree. */
+/**
+ * The item an item line names, or null when it names none, or two types that disagree. Forms before 2024 print a
+ * two-digit year ("Ordinance #: 21-06"); the number is kept as printed, the form the minutes give ("Ord 21-06").
+ */
 function itemFromLine(line: string): string | null {
   const m = ITEM_LINE.exec(line);
   if (!m) return null;
   const labelType = /^legislation$/i.test(m[1]) ? null : itemType(m[1]);
   // "Appropriation Ord. #: Appropriation Ord. #: 2026-02": the label printed twice.
   const value = m[2].replace(/^(?:(?:Appropriation\s+)?(?:Ordinance|Ord\.?|Resolution|Res\.?)\s*(?:#|No\.?)?\s*:\s*)+/i, '');
-  const v = /^(?:(Appropriation\s+Ordinance|Appropriation\s+Ord\.?|Ordinance|Ord\.?|Resolution|Res\.?)\s*(?:No\.?\s*|#\s*)?)?(\d{4}-\d{1,3})\b/i.exec(
+  const v = /^(?:(Appropriation\s+Ordinance|Appropriation\s+Ord\.?|Ordinance|Ord\.?|Resolution|Res\.?)\s*(?:No\.?\s*|#\s*)?)?(\d{2}(?:\d{2})?-\d{1,3})\b/i.exec(
     value,
   );
   if (!v) return null;
