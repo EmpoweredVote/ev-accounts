@@ -1,0 +1,274 @@
+import { readFileSync } from 'node:fs';
+import { describe, expect, it } from 'vitest';
+import { packetSponsorSentences } from './packets.js';
+
+const packet = (name: string): string =>
+  readFileSync(new URL(`./__fixtures__/packets/${name}.txt`, import.meta.url), 'utf8');
+
+const printed = (s: { names: { printed: string }[] }): string[] => s.names.map((n) => n.printed);
+
+/** The one `found` entry for an item and label; fails when there is none or more than one. */
+function only(name: string, itemNumber: string | null, label: string | null) {
+  const { found } = packetSponsorSentences(packet(name));
+  const hits = found.filter((s) => s.itemNumber === itemNumber && s.label === label);
+  expect(hits).toHaveLength(1);
+  return hits[0];
+}
+
+function expectOneLine(sentence: string, marker: string) {
+  expect(sentence).not.toMatch(/\n/);
+  expect(sentence).toContain(marker);
+}
+
+describe('packetSponsorSentences: amendment forms', () => {
+  it('17393: "Ordinance #: Ordinance 2026-18" / "Submitted By: CM Asare"', () => {
+    const s = only('17393', 'Ord 2026-18', 'Amendment 01');
+    expect(printed(s)).toEqual(['Asare']);
+    expect(s.placeholder).toBe(false);
+    expectOneLine(s.sentence, 'Submitted By:');
+  });
+
+  it('17550: an appropriation ordinance form with three sponsors ("Cms. A, B, & C")', () => {
+    const s = only('17550', 'App Ord 2026-02', 'Amendment 01');
+    expect(printed(s)).toEqual(['Stosberg', 'Piedmont-Smith', 'Asare']);
+    expectOneLine(s.sentence, 'Submitted by:');
+  });
+
+  it("17585: the form's own Ordinance #: 2026-22", () => {
+    const s = only('17585', 'Ord 2026-22', 'Amendment 01');
+    expect(printed(s)).toEqual(['Piedmont-Smith']);
+    expectOneLine(s.sentence, 'Submitted by:');
+  });
+
+  it('17595: "CM. Stosberg"', () => {
+    const s = only('17595', 'Ord 2026-21', 'Amendment 01');
+    expect(printed(s)).toEqual(['Stosberg']);
+    expectOneLine(s.sentence, 'Submitted by:');
+  });
+
+  it('17675: "Legislation:" / "Amendment: 01" / "Sponsor: CM Piedmont-Smith"', () => {
+    const s = only('17675', 'Res 2026-23', 'Amendment 01');
+    expect(printed(s)).toEqual(['Piedmont-Smith']);
+    expectOneLine(s.sentence, 'Sponsor:');
+  });
+
+  it('17461: "Amendment #: Am. 05"', () => {
+    const s = only('17461', 'Ord 2026-20', 'Amendment 05');
+    expect(printed(s)).toEqual(['Piedmont-Smith']);
+    expectOneLine(s.sentence, 'Submitted by:');
+  });
+
+  it('16029: "Am. 01 to Am. 03" is nested: nothing found, one ignored', () => {
+    const { found, ignored } = packetSponsorSentences(packet('16029'));
+    expect(found).toEqual([]);
+    expect(ignored).toEqual([{ reason: 'nested', line: expect.stringContaining('Am. 01 to Am. 03') }]);
+  });
+
+  it('16451: a cover page gives nothing', () => {
+    expect(packetSponsorSentences(packet('16451'))).toEqual({ found: [], ignored: [] });
+  });
+});
+
+describe('packetSponsorSentences: reasonable-condition table', () => {
+  it('16568: row 6 "CM Flaherty" is Reasonable Condition 6 of Ord 2026-06', () => {
+    const s = only('16568', 'Ord 2026-06', 'Reasonable Condition 6');
+    expect(printed(s)).toEqual(['Flaherty']);
+    expectOneLine(s.sentence, 'CM Flaherty');
+  });
+
+  it('16568: every row of the table is read, each to its own RC number', () => {
+    const { found } = packetSponsorSentences(packet('16568'));
+    expect(found.map((s) => [s.label, printed(s).join('+')])).toEqual([
+      ['Reasonable Condition 1', 'Stosberg'],
+      ['Reasonable Condition 2', 'Stosberg'],
+      ['Reasonable Condition 3', 'Ruff'],
+      ['Reasonable Condition 4', 'Rosenbarger'],
+      ['Reasonable Condition 5', 'Zulich'],
+      ['Reasonable Condition 6', 'Flaherty'],
+      ['Reasonable Condition 7', 'Flaherty'],
+      ['Reasonable Condition 8', 'Flaherty'],
+      ['Reasonable Condition 9', 'Flaherty'],
+      ['Reasonable Condition 10', 'Flaherty'],
+      ['Reasonable Condition 11', 'Flaherty'],
+      ['Reasonable Condition 12', 'Flaherty'],
+      ['Reasonable Condition 13', 'Rosenbarger'],
+    ]);
+    expect(found.every((s) => s.itemNumber === 'Ord 2026-06')).toBe(true);
+  });
+
+  it('16726: row 8, whose name wraps under "CM", is Reasonable Condition 8 of Ord 2026-06', () => {
+    const s = only('16726', 'Ord 2026-06', 'Reasonable Condition 8');
+    expect(printed(s)).toEqual(['Flaherty']);
+    expectOneLine(s.sentence, 'CM Flaherty');
+  });
+
+  it('16726: withdrawn rows are ignored, and a name broken mid-word ("Rosenbarg" / "er") is not read', () => {
+    const { found, ignored } = packetSponsorSentences(packet('16726'));
+    expect(found.map((s) => s.label)).toEqual([
+      'Reasonable Condition 1',
+      'Reasonable Condition 2',
+      'Reasonable Condition 5',
+      'Reasonable Condition 7',
+      'Reasonable Condition 8',
+      'Reasonable Condition 9',
+      'Reasonable Condition 10',
+      'Reasonable Condition 12',
+      'Reasonable Condition 14',
+    ]);
+    expect(found.flatMap(printed)).not.toContain('Rosenbarg');
+    expect(ignored.map((i) => i.reason)).toEqual(['withdrawn', 'withdrawn', 'withdrawn']);
+    expect(ignored.map((i) => i.line.split(/\s+/)[0])).toEqual(['3', '6', '11']);
+  });
+});
+
+describe('packetSponsorSentences: agenda lines', () => {
+  // The brief expects Ord 2026-38 here. The packet agenda prints the item as "A. Ordinance 2026-38 - Amending Title
+  // 16 ...", which the existing `councilSponsorHeadings` (reused unchanged) does not take as an item heading, so the
+  // item is not proved. See the task report's concerns.
+  it('17788: "Council Sponsor: CM Rollo" is read; its item is not proved by the agenda wording', () => {
+    const { found } = packetSponsorSentences(packet('17788'));
+    const s = found.find((f) => f.sentence === 'Council Sponsor: CM Rollo');
+    expect(s).toBeDefined();
+    expect(s!.label).toBeNull();
+    expect(s!.itemNumber).toBeNull();
+    expect(printed(s!)).toEqual(['Rollo']);
+  });
+
+  it('17788: each agenda line is one entry, none duplicated', () => {
+    const { found } = packetSponsorSentences(packet('17788'));
+    // Nine Council Sponsor lines. Three print "CM Stosberg" for different subjects (Am 01 and Am 02 to Ord 2026-27, and
+    // Ord 2026-31); with no item proved they are not known to be one subject, so none is merged.
+    expect(found.map((s) => s.sentence)).toEqual([
+      'Council Sponsor: CM Rollo',
+      'Council Sponsor: CM Flaherty',
+      'Council Sponsor: CM Flaherty',
+      'Council Sponsors: CM Daily and CM Zulich',
+      'Council Sponsor: CM Stosberg',
+      'Council Sponsor: CM Stosberg',
+      'Council Sponsor: CM Stosberg',
+      'Council Sponsors: CMs Piedmont-Smith, Rollo and Ruff',
+      'Council Sponsor: CM Asare',
+    ]);
+  });
+
+  it('17445: "Council Sponsor: N/A - Budget-related" gives no entry, and is listed as not_applicable', () => {
+    const { found, ignored } = packetSponsorSentences(packet('17445'));
+    expect(ignored).toEqual([
+      { reason: 'not_applicable', line: 'Council Sponsor: N/A - Budget-related per B.M.C. 2.04.270' },
+      { reason: 'not_applicable', line: 'Council Sponsor: N/A - Budget-related per B.M.C. 2.04.270' },
+    ]);
+    expect(found.some((s) => /N\/A/.test(s.sentence))).toBe(false);
+  });
+});
+
+describe('packetSponsorSentences: sponsor sentences', () => {
+  it('16568 (RC 05 form): "This Reasonable Condition 05 is sponsored by Councilmember Zulich."', () => {
+    const { found } = packetSponsorSentences(packet('16568-rc05'));
+    expect(found).toHaveLength(1);
+    const s = found[0];
+    expect(s.itemNumber).toBe('Ord 2026-06');
+    expect(s.label).toBe('Reasonable Condition 5');
+    expect(printed(s)).toEqual(['Zulich']);
+    expect(s.sentence).toBe('This Reasonable Condition 05 is sponsored by Councilmember Zulich.');
+  });
+});
+
+describe('packetSponsorSentences: a sentence with no item line of its own', () => {
+  // Meeting file 16726: a condition form prints its item as "● Ordinance 2026-06 to Amend ...", and the nearest
+  // stand-alone heading above it belongs to another item.
+  it('is not tied to an unrelated heading above', () => {
+    const { found } = packetSponsorSentences(
+      [
+        'Resolution 2026-07',
+        '',
+        'Bloomington Common Council Reasonable Conditions Form',
+        '   ●  Ordinance 2026-06 to Amend the City of Bloomington Zoning Maps',
+        '   ●  RC 01',
+        '   ●  Submitted by Councilmember   Hopi Stosberg',
+        'Synopsis',
+        'This Reasonable Condition 01 is sponsored by Councilmember  Stosberg. It requires an',
+        'updated Allowed Use Table.',
+      ].join('\n'),
+    );
+    expect(found).toEqual([expect.objectContaining({ label: 'Reasonable Condition 1', itemNumber: null })]);
+    expect(printed(found[0])).toEqual(['Stosberg']);
+  });
+});
+
+describe('packetSponsorSentences: inline cases', () => {
+  it('a submitter without a council title gives nothing', () => {
+    const { found, ignored } = packetSponsorSentences(
+      'Ordinance #: 2026-30\nAmendment #: 02\nSubmitted by: Stephen Lucas, Council Attorney',
+    );
+    expect(found).toEqual([]);
+    expect(ignored).toEqual([{ reason: 'no_title', line: 'Submitted by: Stephen Lucas, Council Attorney' }]);
+  });
+
+  it('a form ties to its own Ordinance line, not the heading above', () => {
+    const { found } = packetSponsorSentences(
+      'Ordinance 2026-22\n\nSome memo text.\n\nOrdinance #: 2026-31\nAmendment #: 01\nSubmitted by: Cm. Piedmont-Smith\n',
+    );
+    expect(found).toEqual([
+      expect.objectContaining({ itemNumber: 'Ord 2026-31', label: 'Amendment 01', placeholder: false }),
+    ]);
+    expect(printed(found[0])).toEqual(['Piedmont-Smith']);
+  });
+
+  it('a form with no item line falls back to the nearest item heading above', () => {
+    const { found } = packetSponsorSentences('Ordinance 2026-22\n\nAmendment #: 01\nSubmitted by: Cm. Rollo');
+    expect(found).toEqual([expect.objectContaining({ itemNumber: 'Ord 2026-22', label: 'Amendment 01' })]);
+  });
+
+  it('a form with no item line and no heading above has no item', () => {
+    const { found } = packetSponsorSentences('Amendment #: 01\nSubmitted by: Cm. Rollo');
+    expect(found).toEqual([expect.objectContaining({ itemNumber: null, label: 'Amendment 01' })]);
+    expect(printed(found[0])).toEqual(['Rollo']);
+  });
+
+  it('a name wrapped onto the next line is joined', () => {
+    const { found } = packetSponsorSentences('Ordinance #: 2026-30\nAmendment #: 03\nSubmitted by: Cms. Asare and\nRollo\n');
+    expect(printed(found[0])).toEqual(['Asare', 'Rollo']);
+    expect(found[0].sentence).toBe('Submitted by: Cms. Asare and Rollo');
+  });
+
+  it('two forms each keep their own names', () => {
+    const { found } = packetSponsorSentences(
+      'Ordinance #: 2026-30\nAmendment #: 01\nSubmitted by: Cm. Asare\n\nOrdinance #: 2026-30\nAmendment #: 02\nSubmitted by: Cm. Daily\n',
+    );
+    expect(found.map((s) => [s.label, printed(s).join('+')])).toEqual([
+      ['Amendment 01', 'Asare'],
+      ['Amendment 02', 'Daily'],
+    ]);
+  });
+
+  it('a form printed twice (a reprint in an addendum) gives one entry', () => {
+    const form = 'Ordinance #: 2026-30\nAmendment #: 01\nSubmitted by: Cm. Asare\n\n';
+    expect(packetSponsorSentences(form + form).found).toHaveLength(1);
+  });
+
+  it('a withdrawn table row gives nothing', () => {
+    const { found, ignored } = packetSponsorSentences(
+      [
+        'Reasonable Conditions Ordinance 2026-06:',
+        '',
+        'RC #   Council Sponsor   Topic      Synopsis                Notes',
+        '',
+        '3      CM Ruff           ADUs       ADUs in the PUD shall   Withdrawn by RC Sponsor',
+        '                                    be subject to the BMC',
+        '',
+        '4      CM Zulich         Housing    Units will follow the   Adopted',
+      ].join('\n'),
+    );
+    expect(found.map((s) => [s.itemNumber, s.label, printed(s).join('+')])).toEqual([
+      ['Ord 2026-06', 'Reasonable Condition 4', 'Zulich'],
+    ]);
+    expect(ignored).toEqual([{ reason: 'withdrawn', line: expect.stringMatching(/^3 CM Ruff .*Withdrawn/) }]);
+  });
+
+  it('the "Council Sponsor" column word after "CM" is never read as a name when the name wraps', () => {
+    const { found } = packetSponsorSentences(
+      ['Reasonable Conditions Ordinance 2026-06:', 'RC #   Council Sponsor   Topic', '8      CM                Land Use', '       Flaherty'].join('\n'),
+    );
+    expect(found.map(printed)).toEqual([['Flaherty']]);
+  });
+});

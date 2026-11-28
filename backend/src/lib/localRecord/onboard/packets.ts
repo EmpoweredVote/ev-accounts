@@ -1,0 +1,315 @@
+// Sponsor reader for Bloomington Common Council meeting packets.
+//
+// Pure text parsing of a packet's layout text (`minutesTextFromPdf`). A packet names who sponsored an item in four
+// places, and only these count (never a mover, seconder or presenter):
+//   1. an amendment form: "Ordinance #: 2026-22" / "Amendment #: 01" / "Submitted by: Cm. Piedmont-Smith"
+//      (also "Legislation: Resolution 2026-23" / "Amendment: 01" / "Sponsor: CM Piedmont-Smith");
+//   2. an agenda line: "Council Sponsor: CM Rollo" (read by `councilSponsorHeadings`, unchanged);
+//   3. the reasonable-condition table: "RC #  Council Sponsor  Topic ..." with rows "6  CM Flaherty  Sustainability";
+//   4. a sponsor sentence: "This Reasonable Condition 05 is sponsored by Councilmember Zulich.", or a synopsis heading
+//      read by `sponsorSentencesWithItems`.
+// Later steps resolve names to people, so a wrong name here reaches voters: an unread item is always better than a
+// guessed one. A form or row that cannot be tied to its item gets itemNumber null (the caller raises an exception).
+import { itemNumberFor, twoDigits } from './minutes.js';
+import { COUNCIL_TITLE, ITEM_HEADING, readNames, sponsorSentencesWithItems, type DocumentSponsorSentence } from './sponsors.js';
+
+export interface IgnoredSponsorLine {
+  /**
+   * nested: a sub-amendment ("Am. 01 to Am. 03"); no_title: a submitter with no council title; withdrawn: a withdrawn
+   * condition; not_applicable: "Council Sponsor: N/A ...". None of these gives a row.
+   */
+  reason: 'nested' | 'no_title' | 'withdrawn' | 'not_applicable';
+  line: string;
+}
+
+export interface PacketSponsors {
+  found: DocumentSponsorSentence[];
+  ignored: IgnoredSponsorLine[];
+}
+
+const collapse = (s: string): string => s.replace(/\s+/g, ' ').trim();
+const BULLET = String.raw`(?:[●•▪◦]\s*)?`;
+
+/** "Amendment #: 01", "Amendment: 01", "Amendment No.: 3", "● Amendment #: Amendment 05". The value is group 1. */
+const FORM_HEADER = new RegExp(String.raw`^${BULLET}Amendment\s*(?:#|No\.?)?\s*:\s*(.*)$`, 'i');
+/** "Submitted by: Cm. X", "Submitted By: CM X", "Sponsor: CM X". The value is group 1. */
+const NAMES_LINE = new RegExp(String.raw`^${BULLET}(?:Submitted\s+by|Sponsors?)\s*:\s*(.*)$`, 'i');
+/** A form's own item line: "Ordinance #:", "Ord. #:", "Appropriation Ord. #:", "Resolution #:", "Legislation:". */
+const ITEM_LINE = new RegExp(
+  String.raw`^${BULLET}(Appropriation\s+Ord(?:inance|\.)?|Ord(?:inance|\.)?|Resolution|Res\.?|Legislation)\s*(?:#|No\.?)?\s*:\s*(.*)$`,
+  'i',
+);
+/** A condition form's own number line ("Reasonable Condition Number: 5", "RC # 03"): bounds a sentence's form. */
+const RC_NUMBER_LINE = new RegExp(
+  String.raw`^${BULLET}(?:Reasonable\s+Condition\s*(?:#|No\.?|Number)?\s*:?|RC\s*#?)\s*0*(\d{1,3})$`,
+  'i',
+);
+/** How many non-blank lines a form's header block spans before and after its "Amendment #:" line. */
+const FORM_REACH_BEFORE = 3;
+const FORM_REACH_AFTER = 6;
+
+/** "Appropriation Ord.", "Ord.", "Res." and the like as the type names `itemNumberFor` knows. */
+function itemType(word: string): string | null {
+  const w = word.toLowerCase();
+  if (w.startsWith('appropriation')) return 'Appropriation Ordinance';
+  if (w.startsWith('ord')) return 'Ordinance';
+  if (w.startsWith('res')) return 'Resolution';
+  return null;
+}
+
+/** The item an item line names, or null when it names none, or two types that disagree. */
+function itemFromLine(line: string): string | null {
+  const m = ITEM_LINE.exec(line);
+  if (!m) return null;
+  const labelType = /^legislation$/i.test(m[1]) ? null : itemType(m[1]);
+  // "Appropriation Ord. #: Appropriation Ord. #: 2026-02": the label printed twice.
+  const value = m[2].replace(/^(?:(?:Appropriation\s+)?(?:Ordinance|Ord\.?|Resolution|Res\.?)\s*(?:#|No\.?)?\s*:\s*)+/i, '');
+  const v = /^(?:(Appropriation\s+Ordinance|Appropriation\s+Ord\.?|Ordinance|Ord\.?|Resolution|Res\.?)\s*(?:No\.?\s*|#\s*)?)?(\d{4}-\d{1,3})\b/i.exec(
+    value,
+  );
+  if (!v) return null;
+  const valueType = v[1] ? itemType(v[1]) : null;
+  if (labelType && valueType && labelType !== valueType) return null;
+  const type = valueType ?? labelType;
+  return type ? itemNumberFor(type, v[2]) : null;
+}
+
+/** The nearest stand-alone item heading ("Ordinance 2026-22") above line `i`, or null. */
+function headingAbove(lines: string[], i: number): string | null {
+  for (let j = i - 1; j >= 0; j--) {
+    const h = ITEM_HEADING.exec(lines[j]);
+    if (h) return itemNumberFor(h[1], h[2]);
+  }
+  return null;
+}
+
+/** Indexes of the next `reach` non-blank lines from `i` (not counting `i`), walking in `step` direction. */
+function near(lines: string[], i: number, step: 1 | -1, reach: number): number[] {
+  const out: number[] = [];
+  for (let j = i + step; j >= 0 && j < lines.length && out.length < reach; j += step) if (lines[j]) out.push(j);
+  return out;
+}
+
+/** A short line that is only a name ("Rollo", "and Piedmont-Smith"): the rest of a name list that wrapped. */
+const isNameOnly = (line: string): boolean =>
+  /^(?:(?:and|&)\s+)?[A-Z][A-Za-z'’-]*(?:\s+[A-Z][A-Za-z'’-]*){0,2}$/.test(line) && readNames(`CM ${line}`).names.length > 0;
+/** A names line that stops on a bare title, "and" or a comma: the name went on to the next line. */
+const DANGLING = /(?:^|\s)(?:CMs?\.?|Cms?\.?|Councilmembers?|and|&)$|,$/;
+
+const sponsors = (names: string[]) => names.map((printed) => ({ printed, role: 'sponsor' as const }));
+
+// ---- 1. amendment forms ------------------------------------------------------------------------------------------
+
+function readForms(lines: string[], found: DocumentSponsorSentence[], ignored: IgnoredSponsorLine[]): void {
+  lines.forEach((line, i) => {
+    const header = FORM_HEADER.exec(line);
+    if (!header) return;
+    const value = header[1].trim();
+    // A sub-amendment ("Am. 01 to Am. 03", "Sub-amendment A") has no label in the record: never a row.
+    if (/\bto\b/i.test(value) || /sub-?\s*amendment/i.test(value)) {
+      ignored.push({ reason: 'nested', line });
+      return;
+    }
+    const num = /^(?:Am(?:endment)?\.?\s*)?(?:#|No\.?)?\s*(\d{1,3})\b/i.exec(value);
+    if (!num) return;
+    const label = `Amendment ${twoDigits(num[1])}`;
+
+    // The header block: a few lines after "Amendment #:", up to the next form ...
+    const after: number[] = [];
+    for (const j of near(lines, i, 1, FORM_REACH_AFTER)) {
+      if (FORM_HEADER.test(lines[j])) break;
+      after.push(j);
+    }
+    // ... and a few before it ("Ordinance #: 2026-22" is printed above), not reaching back into the previous form.
+    const before: number[] = [];
+    for (const j of near(lines, i, -1, FORM_REACH_BEFORE)) {
+      if (FORM_HEADER.test(lines[j]) || NAMES_LINE.test(lines[j])) break;
+      before.push(j);
+    }
+    const namesAt = after.find((j) => NAMES_LINE.test(lines[j]));
+    if (namesAt === undefined) return;
+
+    // The item: the form's own item line; else the nearest item heading above the form; nothing else.
+    const own = [...before, ...after.filter((j) => j < namesAt)].find((j) => ITEM_LINE.test(lines[j]));
+    const itemNumber = own !== undefined ? itemFromLine(lines[own]) : headingAbove(lines, i);
+
+    let sentence = lines[namesAt];
+    let rest = NAMES_LINE.exec(sentence)![1].trim();
+    const next = lines[namesAt + 1];
+    if (DANGLING.test(rest) && next && isNameOnly(next)) {
+      rest = `${rest} ${next}`;
+      sentence = `${sentence} ${next}`;
+    }
+    if (!COUNCIL_TITLE.test(`${rest} `)) {
+      ignored.push({ reason: 'no_title', line: sentence });
+      return;
+    }
+    const read = readNames(rest, { commaList: true });
+    if (!read.names.length) return;
+    found.push({ label, sentence, names: sponsors(read.names), placeholder: false, itemNumber });
+  });
+}
+
+// ---- 3. the reasonable-condition table ---------------------------------------------------------------------------
+
+/** "RC #  Council Sponsor  ..." on one line, or "R  Council ..." over "C  Sponsor ..." (a narrow first column). */
+function isTableHeader(lines: string[], i: number): boolean {
+  if (/\bRC\b.*\bCouncil\s+Sponsor/i.test(lines[i])) return true;
+  const next = near(lines, i, 1, 1)[0];
+  return /^R\s+Council\b/.test(lines[i]) && next !== undefined && /^C\s+Sponsor\b/.test(lines[next]);
+}
+
+const TABLE_TITLE =
+  /^Reasonable\s+Conditions?\s+(?:(?:for|to|on)\s+)?(Appropriation Ordinance|Ordinance|Resolution)\s+(?:No\.?\s*)?(\d{4}-\d{1,3})\b/i;
+/** A table row: its RC number, then the sponsor cell starting with a council title. */
+const ROW = /^(\s*)(\d{1,2})\s+(CMs?\.?|Cms?\.?|Councilmembers?)(?=\s|$)/;
+/** How many non-blank lines below the header the first row may start. */
+const FIRST_ROW_REACH = 4;
+
+/** The column cell that starts at `col` (one either side allowed) in a layout line, up to the next 3-space gap. */
+function cellAt(raw: string, col: number): string {
+  for (const c of [col, col - 1, col + 1]) {
+    if (c < 0 || c >= raw.length || raw[c] === ' ' || (c > 0 && raw[c - 1] !== ' ')) continue;
+    return raw.slice(c).split(/\s{3,}/)[0].trim();
+  }
+  return '';
+}
+
+function readTables(raw: string[], lines: string[], found: DocumentSponsorSentence[], ignored: IgnoredSponsorLine[]): void {
+  for (let h = 0; h < lines.length; h++) {
+    if (!lines[h] || !isTableHeader(lines, h)) continue;
+    // The table's item: its own title just above the header ("Reasonable Conditions Ordinance 2026-06:"); else the
+    // nearest item heading above it in the same file.
+    const titleAt = near(lines, h, -1, FORM_REACH_BEFORE).find((j) => TABLE_TITLE.test(lines[j]));
+    const title = titleAt !== undefined ? TABLE_TITLE.exec(lines[titleAt]) : null;
+    const itemNumber = title ? itemNumberFor(title[1], title[2]) : headingAbove(lines, h);
+
+    // Rows run from the first row to the first later line that starts at the left edge and is not a row.
+    const firstRow = near(lines, h, 1, FIRST_ROW_REACH).find((j) => ROW.test(raw[j]));
+    if (firstRow === undefined) continue;
+    let end = firstRow + 1;
+    while (end < raw.length && !(lines[end] && !ROW.test(raw[end]) && /^\s{0,3}\S/.test(raw[end]))) end++;
+    const rows: number[] = [];
+    for (let j = firstRow; j < end; j++) if (ROW.test(raw[j])) rows.push(j);
+
+    rows.forEach((r, k) => {
+      const m = ROW.exec(raw[r])!;
+      const block = raw.slice(r, k + 1 < rows.length ? rows[k + 1] : end);
+      // A withdrawn condition was never voted as itself: no row (P3). Any "withdrawn" in the row's cells counts.
+      if (/\bwithdrawn\b/i.test(block.join(' '))) {
+        ignored.push({ reason: 'withdrawn', line: lines[r] });
+        return;
+      }
+      // The sponsor cell, with the lines it wraps onto ("CM" over "Flaherty"). A piece that starts in lower case is a
+      // word broken without a hyphen ("Rosenbarg" over "er"): the name cannot be read as printed, so nothing is.
+      const col = m[0].length - m[3].length;
+      const pieces = [cellAt(raw[r], col), ...block.slice(1).map((l) => cellAt(l, col)).filter(Boolean)];
+      if (pieces.slice(1).some((p) => /^[a-z]/.test(p))) return;
+      const cell = collapse(pieces.join(' '));
+      const read = readNames(cell, { commaList: true });
+      if (!read.names.length) return;
+      const n = Number(m[2]);
+      found.push({ label: `Reasonable Condition ${n}`, sentence: `${n} ${cell}`, names: sponsors(read.names), placeholder: false, itemNumber });
+    });
+    h = end - 1;
+  }
+}
+
+// ---- 4. sponsor sentences that carry their own label -------------------------------------------------------------
+//
+// "This Reasonable Condition 05 is sponsored by Councilmember Zulich." is a form's synopsis under a bare "Synopsis"
+// heading, which `sponsorSentencesWithItems` (it needs "<Label> Synopsis:") does not read.
+
+const SELF = /\bThis\s+(Amendment|Reasonable\s+Condition|RC)\s+#?\s*0*(\d{1,3})\s+(?:is|was)\s+(co-?)?sponsored\s+by\s/i;
+/** A period that ends the sentence: not one after a title abbreviation or a single initial. */
+const SENTENCE_END = /(?<!(?:^|\s)(?:Cms?|CMs?|Mr|Ms|Mrs|Dr|St|[A-Z]))\.(?=\s|$)/;
+/** How far above a sentence (non-blank lines) its form's item line may be. */
+const SENTENCE_REACH = 25;
+
+function selfLabelledSentences(lines: string[], found: DocumentSponsorSentence[]): void {
+  lines.forEach((line, i) => {
+    const m = SELF.exec(line);
+    if (!m) return;
+    const amendment = /^amendment$/i.test(m[1]);
+    const label = amendment ? `Amendment ${twoDigits(m[2])}` : `Reasonable Condition ${Number(m[2])}`;
+    const text = collapse([line.slice(m.index), ...near(lines, i, 1, 3).map((j) => lines[j])].join(' '));
+    const stop = SENTENCE_END.exec(text);
+    if (!stop) return;
+    const sentence = text.slice(0, stop.index + 1);
+    const read = readNames(sentence.slice(SELF.exec(sentence)!.index + SELF.exec(sentence)![0].length));
+    if (!read.names.length) return;
+    // The item: the item line of the sentence's own form, above it; else null. The search stops at another form: an
+    // amendment or condition number line for another number, or a second submitter line.
+    let itemNumber: string | null = null;
+    let submitters = 0;
+    for (const j of near(lines, i + 1, -1, SENTENCE_REACH)) {
+      const l = lines[j];
+      const header = FORM_HEADER.exec(l);
+      const rc = RC_NUMBER_LINE.exec(l);
+      if (header || rc) {
+        const num = header ? /\d{1,3}/.exec(header[1])?.[0] : rc![1];
+        if (!num || Number(num) !== Number(m[2]) || Boolean(header) !== amendment) break;
+      }
+      if (NAMES_LINE.test(l) && ++submitters > 1) break;
+      if (ITEM_LINE.test(l)) {
+        itemNumber = itemFromLine(l);
+        break;
+      }
+    }
+    // No fallback to the nearest item heading: a condition form prints its item as "● Ordinance 2026-06 to Amend ...",
+    // and the nearest stand-alone heading above was another item in meeting files 16568 (App Ord 2025-11) and 16726
+    // (Res 2026-07). With no item line of its own, the sentence's item is not proved.
+    const role = m[3] ? ('cosponsor' as const) : ('sponsor' as const);
+    found.push({ label, sentence, names: read.names.map((printed) => ({ printed, role })), placeholder: false, itemNumber });
+  });
+}
+
+// ---- 2. "Council Sponsor: N/A" -----------------------------------------------------------------------------------
+
+/** `councilSponsorHeadings` drops "N/A" and "None" silently; they are listed here. */
+const NOT_APPLICABLE = /Council\s+(?:Co-?\s*)?Sponsors?(?:\s*[:\-\u2013\u2014]\s*|\s+)(?:N\/A|none)\b/i;
+
+function notApplicable(lines: string[], ignored: IgnoredSponsorLine[]): void {
+  lines.forEach((line, i) => {
+    // The marker can wrap: "... Council" / "Sponsor: N/A ...".
+    const joined = /\bCouncil$/.test(line) && lines[i + 1] ? `${line} ${lines[i + 1]}` : line;
+    const m = NOT_APPLICABLE.exec(joined);
+    if (m && m.index < line.length) ignored.push({ reason: 'not_applicable', line: joined.slice(m.index) });
+  });
+}
+
+// ---- all together ------------------------------------------------------------------------------------------------
+
+/**
+ * Two entries are one when they name the same proved item, label and names. Item-less entries are never merged:
+ * nothing proves they are the same subject (one agenda prints "Council Sponsor: CM Stosberg" for three subjects).
+ */
+const dedupeKey = (s: DocumentSponsorSentence): string | null =>
+  s.itemNumber === null
+    ? null
+    : [s.itemNumber, s.label ?? '', s.names.map((n) => `${n.printed}/${n.role}`).sort().join('+')].join('|');
+
+/** Every sponsor a packet's text names, and the sponsor lines it deliberately did not read. */
+export function packetSponsorSentences(text: string): PacketSponsors {
+  const raw = text.replace(/[\u200b\u00ad]/g, '').split('\n');
+  const lines = raw.map(collapse);
+  const found: DocumentSponsorSentence[] = [];
+  const ignored: IgnoredSponsorLine[] = [];
+  readForms(lines, found, ignored);
+  readTables(raw, lines, found, ignored);
+  selfLabelledSentences(lines, found);
+  // Synopsis headings and agenda "Council Sponsor:" lines (this already includes `councilSponsorHeadings`, so that
+  // is not called again).
+  found.push(...sponsorSentencesWithItems(text).filter((s) => !s.placeholder && s.names.length > 0));
+  notApplicable(lines, ignored);
+
+  const seen = new Set<string>();
+  const unique = found.filter((s) => {
+    const key = dedupeKey(s);
+    if (key === null) return true;
+    if (seen.has(key)) return false;
+    seen.add(key);
+    return true;
+  });
+  return { found: unique, ignored };
+}

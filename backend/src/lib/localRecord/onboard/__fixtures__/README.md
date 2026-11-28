@@ -15,3 +15,23 @@ Fetched 2026-11-26.
 - `minutes/2023-04-19-page3.runs.json`: the positioned text runs (`extractPdfItems`) of page 3 of the 2023-04-19 Regular
   Session minutes (OnBoard meeting file 12969, https://bloomington.in.gov/onboard/meetingFiles/12969/download),
   verbatim. The margin heading "Vote to adopt" starts 2.8 character widths after the body text ends.
+- `packets/*.txt`: City of Bloomington Common Council meeting packets (public city records, OnBoard meeting files
+  `https://bloomington.in.gov/onboard/meetingFiles/<id>/download`, fetched 2026-11-28), as layout text made with the
+  project's own `extractPdfItems` + `layoutLines` (what `minutesTextFromPdf` gives), kept to the listed PDF pages only. The
+  Zoom link password and passcode on agenda pages are replaced with `[redacted]`; nothing else is changed.
+  - `17393.txt`: 2026-09-02 Packet Addendum 1, pages 9-10: Ord 2026-18 Amendment 01 form ("Submitted By: CM Asare").
+  - `17550.txt`: 2026-10-07 Budget Packet, pages 10-11: amendment summary table, App Ord 2026-02 Amendment 01 form
+    ("Submitted by: Cms. Stosberg, Piedmont-Smith, & Asare").
+  - `17585.txt`: 2026-10-14 Addendum 1, pages 31-32: Ord 2026-22 Amendment 01 form ("Ordinance #: 2026-22").
+  - `17595.txt`: 2026-10-14 Packet Addendum 2, pages 7-8: Ord 2026-21 Amendment 01 form ("Submitted by: CM. Stosberg").
+  - `17675.txt`: 2026-10-26 Packet Addendum 1, pages 1-2: Res 2026-23 Amendment 01 form ("Legislation:" / "Sponsor:").
+  - `17461.txt`: 2026-09-16 Packet Addendum 2, pages 1-2: Ord 2026-20 form "Amendment #: Am. 05".
+  - `16568.txt`: 2026-03-25 Agenda Packet, pages 159-161: the Ord 2026-06 reasonable-condition table (one-line header).
+  - `16568-rc05.txt`: the same packet, pages 170-171: the RC 05 form, "This Reasonable Condition 05 is sponsored by
+    Councilmember Zulich."
+  - `16726.txt`: 2026-04-22 Packet Addendum, pages 53-56: the Ord 2026-06 table with a split header, names wrapped under
+    "CM", "Rosenbarg"/"er", and withdrawn rows.
+  - `17788.txt`: 2026-11-18 Packet, pages 1-2: the agenda's "Council Sponsor:" lines.
+  - `16029.txt`: 2025-12-17 post-meeting packet (2025 meetings feed), pages 3-4: the nested form "Am. 01 to Am. 03".
+  - `16451.txt`: 2026-03-04 Packet Addendum Cover, page 1 (its only page): a cover with no sponsor.
+  - `17445.txt`: 2026-09-16 Packet, pages 1-2: agenda with "Council Sponsor: N/A - Budget-related per B.M.C. 2.04.270".

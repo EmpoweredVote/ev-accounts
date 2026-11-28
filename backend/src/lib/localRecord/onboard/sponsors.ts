@@ -55,7 +55,7 @@ function splitSentences(text: string): string[] {
 
 const MARKER = /\b(co-?sponsored|sponsored|co-?authored|authored)\s+by\b/gi;
 /** "authored by Public Works" is not a council sponsor: an authored marker counts only with a council title in its names. */
-const COUNCIL_TITLE = /\b(?:Councilmembers?|Council\s+members?|Cms?\.?|CMs?\.?)\s/;
+export const COUNCIL_TITLE = /\b(?:Councilmembers?|Council\s+members?|Cms?\.?|CMs?\.?)\s/;
 const TITLE = /^(?:Councilmembers?|Councilwoman|Councilman|Councilor|CMs?\.?|Cms?\.?)$/;
 const NOT_A_NAME = new Set([
   'The', 'This', 'That', 'It', 'Its', 'These', 'Council', 'Mayor', 'Common', 'City', 'Ordinance', 'Resolution',
@@ -75,7 +75,7 @@ function headingLength(tokens: string[], i: number): number {
 const isNameWord = (w: string): boolean => /^[A-Z][A-Za-z'’-]*$/.test(w) && !NOT_A_NAME.has(w) && !TITLE.test(w);
 
 /** Read the names at the start of `segment` (the text right after "sponsored by"). */
-function readNames(segment: string, opts: { commaList?: boolean } = {}): { names: string[]; placeholder: boolean } {
+export function readNames(segment: string, opts: { commaList?: boolean } = {}): { names: string[]; placeholder: boolean } {
   const tokens = segment
     .replace(/Council\s+members?/gi, 'Councilmember')
     .replace(/([A-Za-z])- (?=[A-Z])/g, '$1-') // a name wrapped at its hyphen: "Piedmont- Smith"
@@ -410,7 +410,7 @@ export function sponsorSentencesWithItems(
 // lines) and, at the end of the title, "Council Sponsor: CM Rollo". The item is the one named on that same heading
 // block, never the nearest motion (a motion may name another item). A name may wrap onto the next line.
 
-const ITEM_HEADING = /^(?:\d+(?:\.\d+)*\.?\s*)?(Appropriation Ordinance|Ordinance|Resolution)\s+(\d{4}-\d{1,3})(?:\s*\([^)]*\))?$/;
+export const ITEM_HEADING = /^(?:\d+(?:\.\d+)*\.?\s*)?(Appropriation Ordinance|Ordinance|Resolution)\s+(\d{4}-\d{1,3})(?:\s*\([^)]*\))?$/;
 const SPONSOR_LINE = /Council\s+(Co-?\s*)?Sponsors?(?:\s*[:\-\u2013\u2014]\s*|\s+(?=N\/A\b))/i;
 /** How far above a Council Sponsor line its item heading may be (title lines in between). */
 const HEADING_REACH = 6;
