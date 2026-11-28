@@ -125,7 +125,9 @@ describe('packetSponsorSentences: reasonable-condition table', () => {
   it('16726: row 8, whose name wraps under "CM", is Reasonable Condition 8 of Ord 2026-06', () => {
     const s = only('16726', 'Ord 2026-06', 'Reasonable Condition 8');
     expect(printed(s)).toEqual(['Flaherty']);
-    expectOneLine(s.sentence, 'CM Flaherty');
+    // The quote is the whole printed row (its lines trimmed and joined), so the wrapped name is in it.
+    expect(s.sentence).toMatch(/^8 CM .*\bFlaherty\b/);
+    expect(s.sentence).not.toMatch(/\n/);
   });
 
   it('16726: withdrawn rows are ignored, and a name broken mid-word ("Rosenbarg" / "er") is not read', () => {
@@ -504,5 +506,24 @@ describe('packetSponsorSentences: same-label ties proven by the entry\'s own lin
     expect(titled.found.map((s) => s.proof)).toEqual(['own']);
     const untitled = packetSponsorSentences(['Ordinance 2026-06', '', 'RC #   Council Sponsor   Topic', '1      CM Stosberg       Use'].join('\n'));
     expect(untitled.found.map((s) => s.proof)).toEqual(['fallback']);
+  });
+});
+
+describe('packetSponsorSentences: the condition-table quote is the printed row (F9)', () => {
+  it('quotes the whole row as printed, trimmed, not a rebuilt "6 CM Flaherty"', () => {
+    const { found } = packetSponsorSentences(
+      [
+        'Reasonable Conditions Ordinance 2026-06:',
+        'RC #   Council Sponsor   Topic            Synopsis',
+        '6      CM Flaherty       Sustainability   All buildings shall be',
+        '                                          all-electric.',
+        '7      CM                Parking          No surface lots.',
+        '       Rollo',
+      ].join('\n'),
+    );
+    expect(found.map((s) => [s.label, s.sentence])).toEqual([
+      ['Reasonable Condition 6', '6 CM Flaherty Sustainability All buildings shall be all-electric.'],
+      ['Reasonable Condition 7', '7 CM Parking No surface lots. Rollo'],
+    ]);
   });
 });

@@ -287,7 +287,8 @@ function readTables(raw: string[], lines: string[], found: PacketSponsorSentence
       if (!read.names.length) return;
       const n = Number(m[2]);
       found.push({
-        label: `Reasonable Condition ${n}`, sentence: `${n} ${cell}`, names: sponsors(read.names), placeholder: false, itemNumber,
+        // The quote is the row as printed: every line of it, trimmed, in the order the text holds them.
+        label: `Reasonable Condition ${n}`, sentence: collapse(block.join(' ')), names: sponsors(read.names), placeholder: false, itemNumber,
         origin: 'table', proof,
       });
     });
