@@ -437,3 +437,20 @@ describe('packetSponsorSentences: dangling sponsor lists (F1)', () => {
     expect(found.map((s) => [s.label, printed(s).join('+')])).toEqual([['Reasonable Condition 4', 'Zulich']]);
   });
 });
+
+describe('packetSponsorSentences: item lines that do not name one bill (F5, F6)', () => {
+  it('an item line naming two numbers ("Ordinance #: 2024-04 / 2024-05") ties to no bill', () => {
+    const { found } = packetSponsorSentences('Ordinance #: 2024-04 / 2024-05\nAmendment #: 01\nSubmitted by: Cm. Rollo\n');
+    expect(found).toEqual([expect.objectContaining({ itemNumber: null, label: 'Amendment 01' })]);
+  });
+
+  it('a date as the item value ("Resolution #: 10-12-2022") is not read as Res 10-12', () => {
+    const { found } = packetSponsorSentences('Resolution #: 10-12-2022\nAmendment #: 01\nSubmitted by: Cm. Rollo\n');
+    expect(found).toEqual([expect.objectContaining({ itemNumber: null, label: 'Amendment 01' })]);
+  });
+
+  it('a single number followed by its title still ties ("Ordinance #: 2026-22 To Amend Title 20")', () => {
+    const { found } = packetSponsorSentences('Ordinance #: 2026-22 To Amend Title 20\nAmendment #: 01\nSubmitted by: Cm. Rollo\n');
+    expect(found).toEqual([expect.objectContaining({ itemNumber: 'Ord 2026-22', label: 'Amendment 01' })]);
+  });
+});

@@ -60,7 +60,8 @@ function itemType(word: string): string | null {
 }
 
 /**
- * The item an item line names, or null when it names none, or two types that disagree. Forms before 2024 print a
+ * The item an item line names, or null when it names none, two numbers, or two types that disagree. The number must
+ * end at a space or the line's end: "Resolution #: 10-12-2022" is a date, not Res 10-12. Forms before 2024 print a
  * two-digit year ("Ordinance #: 21-06"); the number is kept as printed, the form the minutes give ("Ord 21-06").
  */
 function itemFromLine(line: string): string | null {
@@ -69,10 +70,12 @@ function itemFromLine(line: string): string | null {
   const labelType = /^legislation$/i.test(m[1]) ? null : itemType(m[1]);
   // "Appropriation Ord. #: Appropriation Ord. #: 2026-02": the label printed twice.
   const value = m[2].replace(/^(?:(?:Appropriation\s+)?(?:Ordinance|Ord\.?|Resolution|Res\.?)\s*(?:#|No\.?)?\s*:\s*)+/i, '');
-  const v = /^(?:(Appropriation\s+Ordinance|Appropriation\s+Ord\.?|Ordinance|Ord\.?|Resolution|Res\.?)\s*(?:No\.?\s*|#\s*)?)?(\d{2}(?:\d{2})?-\d{1,3})\b/i.exec(
+  const v = /^(?:(Appropriation\s+Ordinance|Appropriation\s+Ord\.?|Ordinance|Ord\.?|Resolution|Res\.?)\s*(?:No\.?\s*|#\s*)?)?(\d{2}(?:\d{2})?-\d{1,3})(?=\s|$)/i.exec(
     value,
   );
   if (!v) return null;
+  // A value naming a second number ("2024-04 / 2024-05", "19-03; 19-04") does not say which bill the form is.
+  if (/(?:^|[^\d-])\d{2}(?:\d{2})?-\d{1,3}(?!\d)/.test(value.slice(v.index + v[0].length))) return null;
   const valueType = v[1] ? itemType(v[1]) : null;
   if (labelType && valueType && labelType !== valueType) return null;
   const type = valueType ?? labelType;
