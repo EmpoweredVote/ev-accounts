@@ -8,6 +8,7 @@ import {
   applyCorrections, applyOwnerChecks, applySponsorOwnerChecks, compareSponsors, compareWithInventory, drawSponsorSpotCheck, inventorySponsorSubjects, normaliseItemNumber, sponsorBlockers, type SponsorRowOut, drawSpotCheck, flagDuplicates, flagRepeatedFinals, idForSurname, parseInventoryId, runFirstLoad, withDownloadCache, type FirstLoadDeps,
   type InventoryItem, type OwnerCheck, type ReaderRollCall, validateOwnerChecks,
 } from './first-load.js';
+import { drawPacketSpotCheck, ownerCheckResolution, packetMeetings, storedSubjects } from './packets-load.js';
 import type { FeedItem } from '../../src/lib/localRecord/types.js';
 
 const fx = (f: string) => new URL(`./__fixtures__/${f}`, import.meta.url);
@@ -318,6 +319,23 @@ describe('withDownloadCache', () => {
     await expect(c.fetchBytes('https://x/a.pdf')).rejects.toThrow(/503/);
     expect(await c.fetchBytes('https://x/a.pdf')).toEqual(new Uint8Array([1]));
     expect(n).toBe(2);
+  });
+
+  it('keeps a whole packet, never a skipped one (too large or too slow is asked again)', async () => {
+    const dir = mkdtempSync(path.join(tmpdir(), 'first-load-cache-'));
+    let n = 0;
+    const raw = deps({
+      fetchPacket: async (u: string) => {
+        n++;
+        return u.endsWith('big') && n < 3 ? { skipped: 'too_large' as const, detail: 'over the cap' } : new Uint8Array([n]);
+      },
+    });
+    const c = withDownloadCache(raw, dir);
+    expect(await c.fetchPacket!('https://x/ok')).toEqual(new Uint8Array([1]));
+    expect(await c.fetchPacket!('https://x/ok')).toEqual(new Uint8Array([1]));
+    expect(await c.fetchPacket!('https://x/big')).toEqual({ skipped: 'too_large', detail: 'over the cap' });
+    expect(await c.fetchPacket!('https://x/big')).toEqual(new Uint8Array([3]));
+    expect(n).toBe(3);
   });
 });
 
@@ -1156,5 +1174,234 @@ describe('sponsors: reader exception hint for a hashed no_item subject', () => {
     const cmp = compareSponsors([], [{ cause: 'sponsor_unresolved', subject: '2026-10-14 document 17809 / Amendment 01 a0b1b240', detail: {} }],
       [{ id: `${SCOPE}:2026-10-14:Ord 2026-21 (amendment 1)`, date: '2026-10-14', sponsors: ['Stosberg'] }], roster, names());
     expect(cmp.diffs[0].cause).toMatch(/sponsor_unresolved/);
+  });
+});
+
+// ---- --packets (Task 6) ----------------------------------------------------------------------------------------------
+
+describe('--packets: pure pieces', () => {
+  const row = (subject: string, date: string, who = 'p-zulich'): SponsorRowOut & { date: string } => ({
+    subject, itemNumber: subject.split(' / ')[0], label: subject.split(' / ')[1] ?? null, politicianId: who, role: 'sponsor',
+    nameAsPrinted: who, sentence: `Submitted by: Cm. ${who}`, sourceKind: 'packet', documentUrl: 'https://x/f', date,
+  });
+
+  it('draws at least one spot-check pick per year', () => {
+    const pool = [
+      ...Array.from({ length: 10 }, (_, i) => row(`Ord 2021-0${i % 9 + 1} / Amendment ${String(i + 1).padStart(2, '0')}`, '2021-05-05')),
+      ...Array.from({ length: 8 }, (_, i) => row(`Ord 2023-1${i} / Amendment 01`, '2023-04-19')),
+      row('Ord 2026-28 / Amendment 01', '2026-10-07'), row('Ord 2026-28 / Amendment 02', '2026-10-07'),
+    ];
+    expect(pool).toHaveLength(20);
+    const years = new Map(pool.map((r) => [r.subject, r.date.slice(0, 4)]));
+    const a = drawPacketSpotCheck(pool, years, 42, 5);
+    expect(a).toHaveLength(5);
+    expect(new Set(a.map((r) => years.get(r.subject)))).toEqual(new Set(['2021', '2023', '2026']));
+    expect(drawPacketSpotCheck([...pool].reverse(), years, 42, 5)).toEqual(a);
+    // Every seed still covers every year.
+    for (const seed of [1, 2, 3, 99]) {
+      expect(new Set(drawPacketSpotCheck(pool, years, seed, 5).map((r) => years.get(r.subject))).size).toBe(3);
+    }
+    expect(drawPacketSpotCheck(pool, years, 42, 50)).toHaveLength(20);
+  });
+
+  it('owner-check resolution says closed, kept out or open', () => {
+    const check = (id: string, note: string): OwnerCheck & { verdict: 'held' } => ({
+      about: 'sponsors', inventoryId: id, date: DATE, item: '', tally: '', cause: 'inventory_disagrees', ownerAnswer: 'unsure',
+      ownerNote: note, answeredAt: '2026-11-28T00:00:00Z', documents: [], verdict: 'held',
+    });
+    const P3 = 'Owner decision 2026-11-28 (load now, packet reader later). This kind of item (nested amendment, paragraph, withdrawal or written commitment) has no place in the sponsorships table. Let through; nothing is written.';
+    const PKT = 'Owner decision 2026-11-28 (load now, packet reader later). Sponsor named only in the meeting packet (amendment form), which the reader does not read yet.';
+    const idA = `${SCOPE}:${DATE}:Ord 2026-18 (amendment 1 to amendment 1)`;
+    const idB = `${SCOPE}:${DATE}:Ord 2026-25 (amendment 1)`;
+    const idC = `${SCOPE}:${DATE}:Ord 2026-26 (amendment 1)`;
+    const missed = (id: string, subject: string) => ({ group: 'missed' as const, subject, inventoryId: id, inventory: ['Zulich'], reader: null });
+    const before = { rows: 3, agree: 0, agreeAfterNormalising: 0, skippedBeforeWindow: 0, diffs: [
+      { ...missed(idA, idA), note: 'no matching subject form' }, missed(idB, 'Ord 2026-25 / Amendment 01'), missed(idC, 'Ord 2026-26 / Amendment 01'),
+    ] };
+    const after = { ...before, agree: 1, diffs: [before.diffs[0], { ...missed(idC, 'Ord 2026-26 / Amendment 01'), cause: 'sponsor_disagrees' }] };
+    const res = ownerCheckResolution([check(idA, P3), check(idB, PKT), check(idC, PKT)], before, after);
+    expect(res.map((r) => [r.inventoryId, r.result])).toEqual([[idA, 'kept out (P3)'], [idB, 'closed'], [idC, 'open']]);
+    for (const r of res) expect(r.reason.length).toBeGreaterThan(10);
+    expect(res[2].reason).toMatch(/sponsor_disagrees/);
+  });
+
+  it('storedSubjects pages the public route and returns every stored subject', async () => {
+    const urls: string[] = [];
+    const items = Array.from({ length: 250 }, (_, i) => ({ number: `Ord 2026-${i}`, amendment_label: i === 0 ? 'Amendment 01' : null }));
+    const got = await storedSubjects('https://api.test/', ['p-a', 'p-b'], async (url: string) => {
+      urls.push(url);
+      if (url.includes('/p-b/')) return { total: 0, items: [] };
+      const offset = Number(/offset=(\d+)/.exec(url)![1]);
+      return { total: 250, items: items.slice(offset, offset + 200) };
+    });
+    expect(urls).toEqual([
+      'https://api.test/api/essentials/politicians/p-a/council-sponsorships?limit=200&offset=0',
+      'https://api.test/api/essentials/politicians/p-a/council-sponsorships?limit=200&offset=200',
+      'https://api.test/api/essentials/politicians/p-b/council-sponsorships?limit=200&offset=0',
+    ]);
+    expect(got.size).toBe(250);
+    expect(got.has('Ord 2026-0 / Amendment 01')).toBe(true);
+    expect(got.has('Ord 2026-249')).toBe(true);
+  });
+
+  it('wants a meeting with an unsponsored amendment or bill, or an owner sponsor check; labels compared without leading zeros', () => {
+    const rc = (date: string, itemNumber: string, question: string) => rr({ date, itemNumber, question });
+    const sp = (itemNumber: string, label: string | null) => ({ itemNumber, label, politicianId: 'p', role: 'sponsor' as const, nameAsPrinted: 'p', sentence: 's', sourceKind: 'minutes' as const, sourceDocumentId: null });
+    const got = packetMeetings(
+      [rc('2026-01-01', 'Ord 2026-01', 'Amendment 03'), rc('2026-01-01', 'Ord 2026-01', 'Final passage'),
+        rc('2026-02-02', 'Ord 2026-02', 'Amendment 01'), rc('2026-02-02', 'Ord 2026-02', 'Final passage'),
+        rc('2026-03-03', 'Ord 2026-03', 'Final passage')],
+      [sp('Ord 2026-01', null), sp('Ord 2026-02', null), sp('Ord 2026-02', 'Amendment 1')],
+      ['2026-04-04'],
+    );
+    expect([...got].sort()).toEqual(['2026-01-01', '2026-03-03', '2026-04-04']);
+  });
+});
+
+describe('runFirstLoad --packets', () => {
+  const PKT_ID = 17999;
+  const PKT_URL = `https://bloomington.in.gov/onboard/meetingFiles/${PKT_ID}/download`;
+  const FORM = (am: string, who: string) =>
+    ['AMENDMENT FORM', 'Ordinance #: 2026-28', `Amendment #: ${am}`, `Submitted by: Cm. ${who}`, 'Date: October 1, 2026'].join('\n');
+  const PACKET_TEXT = `${FORM('01', 'Piedmont-Smith')}\n\n\n${FORM('02', 'Zulich')}\n`;
+  const X = { number: 'Ord 2026-28', amendment_label: 'Amendment 01' };
+  const Y = 'Ord 2026-28 / Amendment 02';
+  const sp = (out: string, f: string) => JSON.parse(readFileSync(path.join(out, f), 'utf8'));
+  const memoWithPacket = () => {
+    const m = onlyMemo();
+    m.files.Packet = [{ id: PKT_ID, meeting_id: m.id, type: 'Packet', url: PKT_URL, updated: '2026-10-07 16:17:02', filename: 'Packet.pdf' }];
+    return m;
+  };
+  const fetchedPackets: string[] = [];
+  const apiCalls: string[] = [];
+  const pdeps = (stored: { number: string; amendment_label: string | null }[], over: Partial<FirstLoadDeps> = {}): FirstLoadDeps => {
+    fetchedPackets.length = 0;
+    apiCalls.length = 0;
+    const pkt = new Uint8Array([7, 7, 7]);
+    return deps({
+      fetchJson: async (url) => {
+        if (!/year=2026/.test(url)) return /legislation/.test(url) ? [] : {};
+        return /legislation/.test(url) ? legislation : { [DATE]: { '18:30:00': [memoWithPacket()] } };
+      },
+      fetchPacket: async (url: string) => { fetchedPackets.push(url); return pkt; },
+      pdfText: async (b: Uint8Array) => (b === pkt ? PACKET_TEXT : memoText),
+      fetchApi: async (url: string) => {
+        apiCalls.push(url);
+        const all = url.includes('/p-asare/') && url.includes('offset=0') ? stored : [];
+        return { total: all.length, items: all };
+      },
+      ...over,
+    });
+  };
+  /** Everything the main dry run resolves is already stored, plus X. */
+  const storedNow = async () => {
+    const s0 = setup();
+    await runFirstLoad(base(s0, { seed: 3 }), deps());
+    return [...(sp(s0.out, 'sponsorships.json').sponsorships as SponsorRowOut[]).map((r) => ({ number: r.itemNumber, amendment_label: r.label })), X];
+  };
+  const fillPackets = (out: string, verdict: string) => {
+    const p = path.join(out, 'packet-spotcheck.json');
+    const spot = JSON.parse(readFileSync(p, 'utf8'));
+    spot.picks.forEach((x: { verdict: string }) => (x.verdict = verdict));
+    writeFileSync(p, JSON.stringify(spot));
+  };
+
+  it('--packets dry run writes only subjects with nothing stored', async () => {
+    const stored = await storedNow();
+    const s = setup();
+    const r = await runFirstLoad(base(s, { packets: true, packetSeed: 5 }), pdeps(stored, {
+      connect: async () => { throw new Error('db touched'); },
+      storage: { upload: async () => { throw new Error('storage touched'); } },
+    }));
+    expect(r.refused).toBeUndefined();
+    expect(fetchedPackets).toEqual([PKT_URL]);
+    expect(apiCalls.every((u) => /^https:\/\/accounts-api\.empowered\.vote\/api\/essentials\/politicians\/[^/]+\/council-sponsorships\?limit=200&offset=0$/.test(u))).toBe(true);
+    const rows = sp(s.out, 'packet-sponsorships.json');
+    expect(rows.hash).toMatch(/^[0-9a-f]{64}$/);
+    expect((rows.sponsorships as SponsorRowOut[]).map((x) => x.subject)).toEqual([Y]);
+    expect(rows.sponsorships[0]).toMatchObject({ sourceKind: 'packet', date: DATE, politicianId: 'p-zulich', documentUrl: PKT_URL });
+    const spot = sp(s.out, 'packet-spotcheck.json');
+    expect(spot.seed).toBe(5);
+    expect(spot.picks).toHaveLength(1);
+    expect(spot.picks[0].verdict).toBe('');
+    const html = readFileSync(path.join(s.out, 'packet-spotcheck.html'), 'utf8');
+    expect(html).toContain('Does the linked file say this member sponsored this item?');
+    expect(html).toContain(`href="${PKT_URL}"`);
+    expect(html).toContain('Submitted by: Cm. Zulich');
+    expect(html).not.toMatch(/<script/i);
+    const report = readFileSync(path.join(s.out, 'packet-report.md'), 'utf8');
+    expect(report).toMatch(/\| 2026 \| 1 \| 1 \| 1 \| 0 \|/);
+    expect(r.summaryPath).toBe(path.join(s.out, 'packet-report.md'));
+    // The main dry run's files are not written by --packets.
+    expect(existsSync(path.join(s.out, 'sponsorships.json'))).toBe(false);
+  });
+
+  it('--apply --packets refuses when picks are blank or not "match", or the hash changed', async () => {
+    const stored = await storedNow();
+    const s = setup();
+    const missing = await runFirstLoad(base(s, { apply: true, packets: true }), pdeps(stored));
+    expect(missing.refused?.join(' ')).toMatch(/packet-sponsorships\.json is missing/);
+    await runFirstLoad(base(s, { packets: true, packetSeed: 5 }), pdeps(stored));
+    const blank = await runFirstLoad(base(s, { apply: true, packets: true }), pdeps(stored));
+    expect(blank.refused?.join(' ')).toMatch(/1 packet spot-check verdict\(s\) are blank/);
+    fillPackets(s.out, 'differs');
+    const bad = await runFirstLoad(base(s, { apply: true, packets: true }), pdeps(stored));
+    expect(bad.refused?.join(' ')).toMatch(/packet spot check: 1 verdict\(s\) are not "match"/);
+    fillPackets(s.out, 'match');
+    const f = path.join(s.out, 'packet-sponsorships.json');
+    const j = JSON.parse(readFileSync(f, 'utf8'));
+    j.hash = '0'.repeat(64);
+    writeFileSync(f, JSON.stringify(j));
+    const changed = await runFirstLoad(base(s, { apply: true, packets: true }), pdeps(stored));
+    expect(changed.refused?.join(' ')).toMatch(/packet-sponsorships\.json changed since the dry run/);
+    expect(calls).toEqual([]);
+    expect(uploads).toEqual([]);
+  });
+
+  /** A db stub: the stored-row check answers `storedLabel`; everything the sponsor write reads is empty. */
+  const packetDb = (storedLabel: string | null, inserts: unknown[][]) => ({
+    async query(text: string, params: unknown[] = []) {
+      calls.push({ text });
+      if (/INTO essentials\.legislative_sponsorships/.test(text)) inserts.push(params);
+      const rows = /JOIN essentials\.legislative_bills/.test(text) ? (params[2] === storedLabel ? [{ one: 1 }] : [])
+        : /SELECT id FROM essentials\.legislative_bills/.test(text) ? [{ id: 'bill1' }]
+          : /SELECT id, superseded_by/.test(text) ? []
+            : /legislative_sponsorships|local_record_exceptions/.test(text) && /SELECT/.test(text) ? []
+              : [{ id: 'row1' }];
+      return { rows, rowCount: rows.length };
+    },
+    release() {},
+  });
+
+  it('--apply --packets skips a subject stored since the dry run', async () => {
+    const stored = await storedNow();
+    const s = setup();
+    await runFirstLoad(base(s, { packets: true, packetSeed: 5 }), pdeps(stored));
+    fillPackets(s.out, 'match');
+    const inserts: unknown[][] = [];
+    const r = await runFirstLoad(base(s, { apply: true, packets: true }), pdeps(stored, { connect: async () => packetDb('Amendment 02', inserts) }));
+    expect(r.refused).toBeUndefined();
+    expect(r.packetsApplied).toMatchObject({ sponsorshipsWritten: 0, skippedStored: 1 });
+    expect(inserts).toEqual([]);
+    expect(uploads).toEqual([]);
+  });
+
+  it('--apply --packets writes the new row with its packet saved as text, and never touches votes', async () => {
+    const stored = await storedNow();
+    const s = setup();
+    await runFirstLoad(base(s, { packets: true, packetSeed: 5 }), pdeps(stored));
+    fillPackets(s.out, 'match');
+    const inserts: unknown[][] = [];
+    const r = await runFirstLoad(base(s, { apply: true, packets: true }), pdeps(stored, { connect: async () => packetDb(null, inserts) }));
+    expect(r.refused).toBeUndefined();
+    expect(r.packetsApplied).toMatchObject({ sponsorshipsWritten: 1, skippedStored: 0 });
+    expect(inserts).toHaveLength(1);
+    expect(inserts[0]).toEqual(expect.arrayContaining(['Amendment 02', 'p-zulich', 'packet']));
+    expect(uploads).toHaveLength(1);
+    expect(uploads[0]).toMatch(/\/packet\/[0-9a-f]{64}\.txt$/);
+    const sql = calls.map((c) => c.text.trim());
+    expect(sql[0]).toBe('BEGIN');
+    expect(sql.at(-1)).toBe('COMMIT');
+    expect(sql.some((t) => /legislative_votes|legislative_roll_calls/.test(t))).toBe(false);
   });
 });
