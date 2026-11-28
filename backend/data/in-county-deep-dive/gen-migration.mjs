@@ -82,13 +82,28 @@ function sameName(a, b) {
   return firsts(a, x).some((f) => firsts(b, y).some((g) => f === g || f.startsWith(g) || g.startsWith(f)));
 }
 const isPerson = (holder, alts, name) => [holder, ...(alts ?? [])].some((h) => sameName(h, name));
+
+/** Several counties report names to the state in capitals ('KYLE S NELSON'). Title-case a name with no lower-case
+ *  letter: each word and each hyphen/apostrophe part capitalised, 'Mc' + capital, Roman numerals kept, JR/SR -> Jr./Sr. */
+function nameCase(n) {
+  const s = n.trim().replace(/\s+/g, ' ');
+  if (/[a-z]/.test(s)) return s;
+  return s.toLowerCase().replace(/[a-z]+/g, (w) => {
+    if (/^(ii|iii|iv)$/.test(w)) return w.toUpperCase();
+    if (/^(jr|sr)$/.test(w)) return w[0].toUpperCase() + w[1];
+    if (/^mc[a-z]/.test(w)) return 'Mc' + w[2].toUpperCase() + w.slice(3);
+    return w[0].toUpperCase() + w.slice(1);
+  }).replace(/\b(Jr|Sr)\b(?!\.)/g, '$1.');
+}
+for (const r of roster) for (const k of ['elected_holder', 'incoming_2027', 'lost_2026']) for (const p of r[k] ?? []) p.name = nameCase(p.name);
+const sameText = (a, b) => a.toLowerCase().replace(/[^a-z]/g, '') === b.toLowerCase().replace(/[^a-z]/g, '');
 const splitName = (full) => {
   const clean = full.replace(SUFFIX, '').replace(/,\s*$/, '').replace(/\s+,/g, ',').replace(/,$/, '').trim().replace(/,$/, '');
   const w = clean.replace(/,/g, '').split(/\s+/);
   return { first: w[0], last: w[w.length - 1] };
 };
 
-const out = { header: [], pre: [], gov: [], chambers: [], districts: [], offices: [], people: [], terms: [], seat: [], post: [], plan: new Set(), namesakes: [] };
+const out = { header: [], pre: [], gov: [], chambers: [], districts: [], offices: [], people: [], terms: [], seat: [], post: [], plan: new Set(), namesakes: [], existing: [] };
 const names = [];
 for (const file of files) {
   const c = JSON.parse(readFileSync(file, 'utf8'));
@@ -124,9 +139,12 @@ for (const file of files) {
 
   const officeRows = [];   // for post-verify
   const people = new Map(); // normalized key -> {id, full, alts}
-  const person = (full, alts, src) => {
+  const person = (full, alts, src, existingId) => {
     for (const p of people.values()) if (isPerson(p.full, p.alts, full)) { p.alts = [...new Set([...p.alts, ...(alts ?? [])])]; return p; }
-    const p = { id: uid(`${fips}|person|${full.toLowerCase()}`), full, alts: [...(alts ?? [])], src };
+    // existing_id: this person is ALREADY a politician row (e.g. a sitting officeholder who ran for another seat). Reuse it;
+    // the INSERT below skips an existing id, and a precondition asserts the row still carries this name.
+    const p = { id: existingId ?? uid(`${fips}|person|${full.toLowerCase()}`), full, alts: [...(alts ?? [])], src, existing: !!existingId };
+    if (existingId) out.existing.push({ id: existingId, name: full });
     people.set(full.toLowerCase(), p); return p;
   };
 
@@ -164,7 +182,7 @@ for (const file of files) {
     if (!wasElected && !s.how) die(`${C} ${s.kind} ${s.district ?? ''}: holder ${s.holder} is not the ${r.elected_year} winner (${elected.map((w) => w.name).join(' / ')}); add "how" and "quote"`);
     if (!wasElected && !s.quote) die(`${C} ${s.kind} ${s.district ?? ''}: "how": ${s.how} needs a "quote"`);
     const how = s.how ?? 'elected';
-    const hp = person(s.holder, [...(s.alt ?? []), ...elected.filter((w) => isPerson(s.holder, s.alt, w.name) && w.name !== s.holder).map((w) => w.name.trim())], c.sources[s.src]);
+    const hp = person(s.holder, [...(s.alt ?? []), ...elected.filter((w) => isPerson(s.holder, s.alt, w.name) && w.name !== s.holder).map((w) => w.name.trim())], c.sources[s.src], s.existing_id);
     out.plan.add(hp.id);
     decisions.push(`${(s.kind + ' ' + (s.district ?? '')).trim()}: ${s.holder} — ${wasElected ? `the ${r.elected_year} winner` : `NOT the ${r.elected_year} winner (${elected.map((w) => w.name).join(' / ')}); ${how}: ${s.quote}`}`);
     const src = `${c.website.replace(/^https?:\/\//, '')} (read ${c.read}): ${c.sources[s.src]}${s.quote ? `; ${s.quote}` : ''}.${wasElected ? ` Elected ${r.elected_year} (Indiana Election Division, certified).` : ''} Start of tenure not dated. (${slot})`;
@@ -179,7 +197,7 @@ for (const file of files) {
       if (surnameOnly) die(`${C} ${s.kind} ${s.district ?? ''}: 2026 winner ${w.name} shares a surname with holder ${s.holder} — decide by hand`);
       if (isPerson(s.holder, s.alt, w.name)) {
         decisions.push(`  2026: ${w.name} re-elected — same holder, nothing written`);
-        if (!hp.alts.includes(w.name.trim()) && w.name.trim() !== hp.full) hp.alts.push(w.name.trim());
+        if (!hp.alts.some((a) => sameText(a, w.name)) && !sameText(w.name, hp.full)) hp.alts.push(w.name);
       } else {
         const np = person(w.name.trim().replace(/\s+/g, ' '), [], 'Indiana Election Division, 2026 general');
         out.plan.add(np.id);
@@ -197,7 +215,7 @@ for (const file of files) {
 
   for (const p of people.values()) {
     const { first, last } = splitName(p.full);
-    out.people.push(`  ('${p.id}'::uuid, ${q(p.full)}, ${q(first)}, ${q(last)}, ${arr(p.alts.filter((a) => a !== p.full))}, ${q(`${p.src} (${slot}, ${C} County IN)`)})`);
+    out.people.push(`  ('${p.id}'::uuid, ${q(p.full)}, ${q(first)}, ${q(last)}, ${arr(p.alts.filter((a, i, all) => !sameText(a, p.full) && all.findIndex((b) => sameText(a, b)) === i))}, ${q(`${p.src} (${slot}, ${C} County IN)`)})`);
   }
 
   out.header.push(`-- ${C} County (${fips}) — ${c.website}, read ${c.read}. ${officeRows.length} offices.\n` +
@@ -271,6 +289,9 @@ ${out.pre.join('\n')}
 ${out.namesakes.map((x) => `  -- known namesake, a different person: ${x.why}
   SELECT count(*) INTO n FROM essentials.politicians WHERE id = '${x.id}'::uuid AND full_name = ${q(x.name)};
   IF n <> 1 THEN RAISE EXCEPTION '${slot} pre: the recorded namesake ${x.id} no longer reads ${x.name.replace(/'/g, "''")} — re-check it'; END IF;`).join('\n')}
+${out.existing.map((x) => `  -- reused person (existing_id): the SAME person as an existing row
+  SELECT count(*) INTO n FROM essentials.politicians WHERE id = '${x.id}'::uuid AND is_active AND full_name = ${q(x.name)};
+  IF n <> 1 THEN RAISE EXCEPTION '${slot} pre: existing person ${x.id} is not an active row named ${x.name.replace(/'/g, "''")}'; END IF;`).join('\n')}
 END $$;
 
 -- ─── 1. Governments, chambers, districts, offices ───

@@ -1,0 +1,34 @@
+{
+  "fips": "18157",
+  "county": "Tippecanoe",
+  "read": "2026-11-28",
+  "website": "https://www.tippecanoe.in.gov",
+  "sources": {
+    "commissioners": "tippecanoe.in.gov/521/Commissioners: \"David Byers / District 2\", \"Tracy Brown / District 1 / President\", \"Thomas Murtaugh / District 3 / Vice President\"",
+    "council": "tippecanoe.in.gov/525/County-Council: each member with seat (\"Ben Murray : District 1\", \"Jody Hamilton : District 2\", \"Kathy Vernon : District 3\", \"Lisa Dullum : District 4\", \"Barry Richard : At-Large\", \"Ben Carson : At-Large\", \"John Basham : At-Large\")",
+    "office": "the office's own page under tippecanoe.in.gov/149/Elected-Officials, which names the officeholder",
+    "directory": "tippecanoe.in.gov/Directory.aspx: \"Sheriff Robert Goldsmith / Sheriff\"",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"23rd Judicial Circuit (Tippecanoe County) / Prosecutor: Patrick K. Harrington\""
+  },
+  "seats": [
+    { "kind": "commissioner", "district": "1", "holder": "Tracy Brown", "src": "commissioners" },
+    { "kind": "commissioner", "district": "2", "holder": "David Byers", "alt": ["David S. Byers", "Dave Byers"], "src": "commissioners" },
+    { "kind": "commissioner", "district": "3", "holder": "Tom Murtaugh", "alt": ["Thomas Murtaugh"], "src": "commissioners" },
+    { "kind": "council", "district": "1", "holder": "Ben Murray", "alt": ["Benjamin R. Murray"], "src": "council" },
+    { "kind": "council", "district": "2", "holder": "Jody Hamilton", "src": "council" },
+    { "kind": "council", "district": "3", "holder": "Kathy Vernon", "src": "council" },
+    { "kind": "council", "district": "4", "holder": "Lisa Dullum", "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Barry Richard", "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Ben Carson", "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "John Basham", "src": "council" },
+    { "kind": "assessor", "holder": "Eric Grossman", "src": "office", "quote": "/150/Assessor: \"Eric Grossman\"" },
+    { "kind": "auditor", "holder": "Jennifer Weston", "src": "office", "quote": "/174/Auditor: \"Jennifer Weston\"" },
+    { "kind": "clerk", "holder": "Julie Roush", "alt": ["Julie A. Roush"], "src": "office", "quote": "/202/Clerk: \"Julie Roush\"" },
+    { "kind": "coroner", "holder": "Carrie Costello", "src": "office", "quote": "/239/Coroner: \"Carrie Costello, M.S., MDI\"" },
+    { "kind": "recorder", "holder": "Kristy Martin", "src": "office", "quote": "/343/Recorder: \"Kristy Martin\"" },
+    { "kind": "surveyor", "holder": "Zach Beasley", "src": "office", "quote": "/492/Surveyor: \"Zach Beasley\"" },
+    { "kind": "treasurer", "holder": "Yadira Salazar", "src": "office", "quote": "/503/Treasurer: \"Yadira Salazar\"" },
+    { "kind": "sheriff", "holder": "Robert Goldsmith", "alt": ["Bob Goldsmith"], "src": "directory" },
+    { "kind": "prosecutor", "holder": "Patrick K. Harrington", "alt": ["Pat Harrington", "Patrick Harrington"], "src": "prosecutor" }
+  ]
+}
