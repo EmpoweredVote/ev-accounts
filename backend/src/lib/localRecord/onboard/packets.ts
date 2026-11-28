@@ -52,7 +52,7 @@ const FORM_REACH_AFTER = 6;
 /** "Appropriation Ord.", "Ord.", "Res." and the like as the type names `itemNumberFor` knows. */
 function itemType(word: string): string | null {
   const w = word.toLowerCase();
-  if (w.startsWith('appropriation')) return 'Appropriation Ordinance';
+  if (w.startsWith('app')) return 'Appropriation Ordinance';
   if (w.startsWith('ord')) return 'Ordinance';
   if (w.startsWith('res')) return 'Resolution';
   return null;
@@ -100,6 +100,31 @@ function boundedHeadingAbove(lines: string[], i: number): string | null {
     if (FORM_HEADER.test(lines[j]) || ITEM_LINE.test(lines[j]) || BLOCK_START.test(lines[j]) || isTableHeader(lines, j)) return null;
   }
   return null;
+}
+
+/** "App Ord 22-01", "Ordinance 2026-18", "Res. 21-01" anywhere in a line (the longest type is tried first). */
+const ITEM_REF = /\b(App(?:ropriation)?\.?\s+Ord(?:inance|\.)?|Ord(?:inance|\.)?|Res(?:olution|\.)?)\s+(?:No\.?\s*|#\s*)?(\d{2}(?:\d{2})?-\d{1,3})\b/gi;
+/** How many non-blank lines after a form's names line its own text is checked for the item it names. */
+const BODY_REACH = 12;
+const fullYear = (n: string): string => n.replace(/^(\d{2})-/, '20$1-');
+
+/**
+ * True when the lines after a form's names line (up to the next form) name the item's number as another kind of
+ * item: an "Ordinance #:" form whose text amends "App Ord 22-01".
+ */
+function bodyNamesOtherType(lines: string[], namesAt: number, itemNumber: string): boolean {
+  const at = itemNumber.lastIndexOf(' ');
+  const prefix = itemNumber.slice(0, at);
+  const number = fullYear(itemNumber.slice(at + 1));
+  for (const j of near(lines, namesAt, 1, BODY_REACH)) {
+    if (FORM_HEADER.test(lines[j])) break;
+    for (const m of lines[j].matchAll(ITEM_REF)) {
+      const type = itemType(m[1]);
+      const other = type ? itemNumberFor(type, m[2]) : null;
+      if (other && fullYear(m[2]) === number && other.slice(0, other.lastIndexOf(' ')) !== prefix) return true;
+    }
+  }
+  return false;
 }
 
 /** Indexes of the next `reach` non-blank lines from `i` (not counting `i`), walking in `step` direction. */
@@ -150,7 +175,12 @@ function readForms(lines: string[], found: DocumentSponsorSentence[], ignored: I
 
     // The item: the form's own item line; else the nearest item heading above the form; nothing else.
     const own = [...before, ...after.filter((j) => j < namesAt)].find((j) => ITEM_LINE.test(lines[j]));
-    const itemNumber = own !== undefined ? itemFromLine(lines[own]) : boundedHeadingAbove(lines, i);
+    // "Appropriation" alone on the line above "Ordinance #: 22-01" is the same label, wrapped (meeting file 10926).
+    const wrapped = own !== undefined && /^Appropriation$/i.test(lines[near(lines, own, -1, 1)[0] ?? -1] ?? '');
+    const found1 = own !== undefined ? itemFromLine(`${wrapped ? 'Appropriation ' : ''}${lines[own]}`) : boundedHeadingAbove(lines, i);
+    // The form's own text must not name the same number as another kind of item: "Ordinance #: 22-01" over
+    // "1. App Ord 22-01 shall be amended" does not prove which bill it is (Ord 22-01 is another bill).
+    const itemNumber = found1 !== null && bodyNamesOtherType(lines, namesAt, found1) ? null : found1;
 
     let sentence = lines[namesAt];
     let rest = NAMES_LINE.exec(sentence)![1].trim();

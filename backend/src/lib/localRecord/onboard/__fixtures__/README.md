@@ -43,3 +43,5 @@ Fetched 2026-11-26.
   - `8156.txt`: 2021-01-13 packet, pages 4-5: Res 21-01 Amendments 01 and 02 forms, the older wording with a two-digit
     year ("Resolution #: 21-01" / "Amendment #: Am 01" / "Submitted By: Cm. Smith & Cm. Rollo").
   - `9702.txt`: 2022-01-19 packet, page 64: Res 22-02 Amendment 01 form ("Resolution #: 22-02" / "Submitted By: Cm. Flaherty").
+  - `10926.txt`: 2022-10-12 packet, page 2: App Ord 22-01 Amendment 01 form, its label wrapped as "Appropriation" over
+    "Ordinance #: 22-01" ("Submitted By: Cm. Sgambelluri").

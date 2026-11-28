@@ -78,6 +78,12 @@ describe('packetSponsorSentences: amendment forms', () => {
     expectOneLine(s.sentence, 'Submitted By:');
   });
 
+  it('10926 (2022): "Appropriation" wrapped above "Ordinance #: 22-01" is App Ord 22-01, not Ord 22-01', () => {
+    const s = only('10926', 'App Ord 22-01', 'Amendment 01');
+    expect(printed(s)).toEqual(['Sgambelluri']);
+    expect(packetSponsorSentences(packet('10926')).found.filter((x) => x.itemNumber === 'Ord 22-01')).toEqual([]);
+  });
+
   it('16451: a cover page gives nothing', () => {
     expect(packetSponsorSentences(packet('16451'))).toEqual({ found: [], ignored: [] });
   });
@@ -318,6 +324,21 @@ describe('packetSponsorSentences: inline cases', () => {
       expect.objectContaining({ itemNumber: 'Ord 2026-31', label: 'Amendment 01', placeholder: false }),
     ]);
     expect(printed(found[0])).toEqual(['Piedmont-Smith']);
+  });
+
+  it("a form whose own text amends another kind of item with the same number has no item", () => {
+    const { found } = packetSponsorSentences(
+      'Ordinance #: 22-01\nAmendment #: Am 01\nSubmitted By: Cm. Rollo\nDate: October 12, 2022\nProposed Amendment:\n'
+        + '1. App Ord 22-01 shall be amended by reducing $100,000.\n',
+    );
+    expect(found).toEqual([expect.objectContaining({ itemNumber: null, label: 'Amendment 01' })]);
+  });
+
+  it('a form whose own text names its own item keeps it', () => {
+    const { found } = packetSponsorSentences(
+      'Resolution #: 21-01\nAmendment #: Am 01\nSubmitted By: Cm. Rollo\nProposed Amendment:\n1. Res 21-01, Section 4 shall be amended.\n',
+    );
+    expect(found).toEqual([expect.objectContaining({ itemNumber: 'Res 21-01', label: 'Amendment 01' })]);
   });
 
   it('a form with no item line falls back to the nearest item heading above', () => {
