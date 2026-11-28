@@ -4,7 +4,8 @@
 // places, and only these count (never a mover, seconder or presenter):
 //   1. an amendment form: "Ordinance #: 2026-22" / "Amendment #: 01" / "Submitted by: Cm. Piedmont-Smith"
 //      (also "Legislation: Resolution 2026-23" / "Amendment: 01" / "Sponsor: CM Piedmont-Smith");
-//   2. an agenda line: "Council Sponsor: CM Rollo" (read by `councilSponsorHeadings`, unchanged);
+//   2. an agenda line: "Council Sponsor: CM Rollo" under "A. Ordinance 2026-38 - ..." or under a sub-item
+//      "i. Proposed Amendment 01 to Ordinance 2026-27" (a packet-only reader; the memo reader is not used here);
 //   3. the reasonable-condition table: "RC #  Council Sponsor  Topic ..." with rows "6  CM Flaherty  Sustainability";
 //   4. a sponsor sentence: "This Reasonable Condition 05 is sponsored by Councilmember Zulich.", or a synopsis heading
 //      read by `sponsorSentencesWithItems`.
@@ -264,9 +265,74 @@ function selfLabelledSentences(lines: string[], found: DocumentSponsorSentence[]
   });
 }
 
-// ---- 2. "Council Sponsor: N/A" -----------------------------------------------------------------------------------
+// ---- 2. agenda "Council Sponsor:" lines ---------------------------------------------------------------------------
+//
+// A packet agenda prints each item as a lettered line, "A. Ordinance 2026-38 - Amending Title 16 ..." (the title may
+// wrap), and an amendment to it as a roman sub-item, "i. Proposed Amendment 01 to Ordinance 2026-27". The
+// "Council Sponsor:" line below either belongs to that block. The memo reader `councilSponsorHeadings` needs a
+// stand-alone "Ordinance 2026-38" line, so on a packet agenda it proved no item; it stays unchanged for memoranda.
 
-/** `councilSponsorHeadings` drops "N/A" and "None" silently; they are listed here. */
+const SPONSOR_LINE = /Council\s+(Co-?\s*)?Sponsors?(?:\s*[:\-\u2013\u2014]\s*|\s+(?=N\/A\b))/i;
+/** "A. Ordinance 2026-38 - Amending ...": an item block. */
+const AGENDA_ITEM = /^\s*[A-Z]\.\s+(Appropriation Ordinance|Ordinance|Resolution)\s+(\d{4}-\d{1,3})\b/;
+/** Any roman sub-item ("i.", "iv."): a block of its own, so its sponsor never falls through to the parent item. */
+const AGENDA_SUB_ITEM = /^\s*[ivx]+\.\s+/;
+/** "i. Proposed Amendment 01 to Ordinance 2026-27": an amendment block with its own label and item. */
+const AGENDA_AMENDMENT =
+  /^\s*[ivx]+\.\s+Proposed Amendment\s+#?(\d+)\s+to\s+(Appropriation Ordinance|Ordinance|Resolution)\s+(\d{4}-\d{1,3})/;
+
+/** Sponsor lines of a packet agenda: tied to the nearest block start above, with no other sponsor line between. */
+function agendaLines(source: string[], found: DocumentSponsorSentence[]): void {
+  const lines: string[] = [];
+  for (const l of source.filter(Boolean)) {
+    // The marker itself can wrap: "... Council" / "Sponsor: CM Stosberg".
+    if (lines.length && /\bCouncil$/.test(lines[lines.length - 1]) && /^(?:Co-?\s*)?Sponsors?\s*[:\-\u2013\u2014]/i.test(l)) {
+      lines[lines.length - 1] += ` ${l}`;
+    } else lines.push(l);
+  }
+  lines.forEach((line, i) => {
+    const m = SPONSOR_LINE.exec(line);
+    if (!m) return;
+    let rest = line.slice(m.index + m[0].length).trim();
+    // "N/A", "None" or nothing: no council sponsor (N/A and None are listed by `notApplicable`).
+    if (!rest || /^(?:N\/A|none)\b/i.test(rest)) return;
+    let label: string | null = null;
+    let itemNumber: string | null = null;
+    let readable = true;
+    for (let j = i - 1; j >= 0; j--) {
+      if (SPONSOR_LINE.test(lines[j])) break;
+      const item = AGENDA_ITEM.exec(lines[j]);
+      if (item) {
+        itemNumber = itemNumberFor(item[1], item[2]);
+        break;
+      }
+      if (AGENDA_SUB_ITEM.test(lines[j])) {
+        const am = AGENDA_AMENDMENT.exec(lines[j]);
+        // A sub-item that is not a readable amendment gives nothing: its sponsor is not the parent item's.
+        if (!am) readable = false;
+        else {
+          label = `Amendment ${twoDigits(am[1])}`;
+          itemNumber = itemNumberFor(am[2], am[3]);
+        }
+        break;
+      }
+    }
+    if (!readable) return;
+    let sentence = line.slice(m.index);
+    const next = lines[i + 1];
+    if (DANGLING.test(rest)) {
+      if (!next || !isNameOnly(next)) return;
+      rest = `${rest} ${next}`;
+      sentence = `${sentence} ${next}`;
+    }
+    const read = readNames(rest, { commaList: true });
+    if (!read.names.length) return;
+    const role = m[1] ? ('cosponsor' as const) : ('sponsor' as const);
+    found.push({ label, sentence, names: read.names.map((printed) => ({ printed, role })), placeholder: false, itemNumber });
+  });
+}
+
+/** "Council Sponsor: N/A" and "None" give no row; they are listed here. */
 const NOT_APPLICABLE = /Council\s+(?:Co-?\s*)?Sponsors?(?:\s*[:\-\u2013\u2014]\s*|\s+)(?:N\/A|none)\b/i;
 
 function notApplicable(lines: string[], ignored: IgnoredSponsorLine[]): void {
@@ -298,9 +364,10 @@ export function packetSponsorSentences(text: string): PacketSponsors {
   readForms(lines, found, ignored);
   readTables(raw, lines, found, ignored);
   selfLabelledSentences(lines, found);
-  // Synopsis headings and agenda "Council Sponsor:" lines (this already includes `councilSponsorHeadings`, so that
-  // is not called again).
-  found.push(...sponsorSentencesWithItems(text).filter((s) => !s.placeholder && s.names.length > 0));
+  agendaLines(lines, found);
+  // "<Label> Synopsis:" sentences. `sponsorSentencesWithItems` also returns the memo reader's Council Sponsor lines;
+  // those are the only entries it gives with no label, and the packet agenda reader above replaces them.
+  found.push(...sponsorSentencesWithItems(text).filter((s) => s.label !== null && !s.placeholder && s.names.length > 0));
   notApplicable(lines, ignored);
 
   const seen = new Set<string>();

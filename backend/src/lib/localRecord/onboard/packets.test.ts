@@ -122,32 +122,42 @@ describe('packetSponsorSentences: reasonable-condition table', () => {
 });
 
 describe('packetSponsorSentences: agenda lines', () => {
-  // The brief expects Ord 2026-38 here. The packet agenda prints the item as "A. Ordinance 2026-38 - Amending Title
-  // 16 ...", which the existing `councilSponsorHeadings` (reused unchanged) does not take as an item heading, so the
-  // item is not proved. See the task report's concerns.
-  it('17788: "Council Sponsor: CM Rollo" is read; its item is not proved by the agenda wording', () => {
+  it('17788: each Council Sponsor line ties to its own lettered item or amendment sub-item', () => {
     const { found } = packetSponsorSentences(packet('17788'));
-    const s = found.find((f) => f.sentence === 'Council Sponsor: CM Rollo');
-    expect(s).toBeDefined();
-    expect(s!.label).toBeNull();
-    expect(s!.itemNumber).toBeNull();
-    expect(printed(s!)).toEqual(['Rollo']);
+    expect(found.map((s) => [s.itemNumber, s.label, printed(s).join('+')])).toEqual([
+      ['Ord 2026-38', null, 'Rollo'],
+      ['Ord 2026-39', null, 'Flaherty'],
+      // Across the page break, past the Zoom and footnote lines.
+      ['Ord 2026-41', null, 'Flaherty'],
+      ['Res 2026-24', null, 'Daily+Zulich'],
+      ['Ord 2026-27', 'Amendment 01', 'Stosberg'],
+      ['Ord 2026-27', 'Amendment 02', 'Stosberg'],
+      ['Ord 2026-31', null, 'Stosberg'],
+      ['Ord 2026-31', 'Amendment 01', 'Piedmont-Smith+Rollo+Ruff'],
+      ['Ord 2026-34', null, 'Asare'],
+    ]);
+    // Ord 2026-27 itself has no Council Sponsor line of its own: its amendments' lines give it no row.
+    expect(found.some((s) => s.itemNumber === 'Ord 2026-27' && s.label === null)).toBe(false);
+    const rollo = found[0];
+    expect(rollo.placeholder).toBe(false);
+    expectOneLine(rollo.sentence, 'Council Sponsor: CM Rollo');
   });
 
-  it('17788: each agenda line is one entry, none duplicated', () => {
-    const { found } = packetSponsorSentences(packet('17788'));
-    // Nine Council Sponsor lines. Three print "CM Stosberg" for different subjects (Am 01 and Am 02 to Ord 2026-27, and
-    // Ord 2026-31); with no item proved they are not known to be one subject, so none is merged.
-    expect(found.map((s) => s.sentence)).toEqual([
-      'Council Sponsor: CM Rollo',
-      'Council Sponsor: CM Flaherty',
-      'Council Sponsor: CM Flaherty',
-      'Council Sponsors: CM Daily and CM Zulich',
-      'Council Sponsor: CM Stosberg',
-      'Council Sponsor: CM Stosberg',
-      'Council Sponsor: CM Stosberg',
-      'Council Sponsors: CMs Piedmont-Smith, Rollo and Ruff',
-      'Council Sponsor: CM Asare',
+  it('a sponsor line under an amendment sub-item never ties to the parent item without a label', () => {
+    const { found } = packetSponsorSentences(
+      [
+        '   B. Ordinance 2026-27 - To Fix the Salaries of All Elected City Officials',
+        '      for the Year 2027',
+        '',
+        '               i.   Proposed Amendment 01 to Ordinance 2026-27',
+        '                   Council Sponsor: CM Stosberg',
+        '',
+        '               ii.   Proposed Changes to Exhibit A',
+        '                   Council Sponsor: CM Rollo',
+      ].join('\n'),
+    );
+    expect(found.map((s) => [s.itemNumber, s.label, printed(s).join('+')])).toEqual([
+      ['Ord 2026-27', 'Amendment 01', 'Stosberg'],
     ]);
   });
 
