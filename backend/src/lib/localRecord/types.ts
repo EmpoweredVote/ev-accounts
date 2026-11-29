@@ -72,6 +72,8 @@ export interface FeedItem {
   feedId: number;
   type: 'Ordinance' | 'Resolution' | 'Appropriation Ordinance';
   number: string;
+  /** Set only when the city's number carried a status, e.g. '23-23 (Vetoed)'. */
+  printedNumber?: string;
   itemNumber: string;
   title: string;
   synopsis: string | null;

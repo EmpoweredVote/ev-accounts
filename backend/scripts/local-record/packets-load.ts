@@ -17,6 +17,7 @@ import type { PacketDocument } from '../../src/lib/localRecord/onboard/feed.js';
 import type { IgnoredSponsorLine, PacketSponsorSentence } from '../../src/lib/localRecord/onboard/packets.js';
 import { itemDatesFrom, packetSponsorFindings, type CityConfig, type PacketSkip } from '../../src/lib/localRecord/refresh.js';
 import { resolveSponsorships, sponsorSubject, type SponsorFinding, type Sponsorship } from '../../src/lib/localRecord/sponsorships.js';
+import { itemNumberForms } from '../../src/lib/localRecord/itemNumber.js';
 import { saveDocument, sha256Hex } from '../../src/lib/localRecord/store.js';
 import { recordException, writeSponsorships } from '../../src/lib/localRecord/write.js';
 import type { ExceptionCause } from '../../src/lib/localRecord/types.js';
@@ -62,10 +63,6 @@ const subjectKey = (subject: string): string => {
   const item = normaliseItemNumber(at < 0 ? subject : subject.slice(0, at));
   return at < 0 ? item : `${item} / ${subject.slice(at + 3).replace(/ 0*(\d+)$/, ' $1')}`;
 };
-
-/** The item-number forms a bill may be stored under: as read, four-digit year, two-digit year. */
-const itemNumberForms = (n: string): string[] =>
-  [...new Set([n, normaliseItemNumber(n), n.replace(/^(Ord|Res|App Ord) 20(\d{2})-(\d+)$/, '$1 $2-$3')])];
 
 // ---- which meetings ------------------------------------------------------------------------------------------------
 

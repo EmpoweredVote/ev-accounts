@@ -234,3 +234,16 @@ describe('R8: Organizational Meetings are council sessions', () => {
     expect(out).toEqual([]);
   });
 });
+
+describe('parseLegislationFeed number', () => {
+  it('reads the number without a printed status', () => {
+    const [it0] = parseLegislationFeed(
+      [{ id: 1, type: 'Ordinance', number: '23-23 (Vetoed)', year: 2023, status: 'Vetoed', actions: [] }],
+      'https://b',
+    );
+    expect(it0.number).toBe('23-23');
+    expect(it0.itemNumber).toBe('Ord 23-23');
+    expect(it0.printedNumber).toBe('23-23 (Vetoed)');
+    expect(it0.pageUrl).toBe('https://b/council/legislation/Ordinance/2023/23-23%20(Vetoed)');
+  });
+});
