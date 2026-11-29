@@ -315,3 +315,52 @@ describe('agendaHeadings', () => {
     expect(agendaHeadings('   A. Ordinance 2026-38 - Amending Title 16 Council Sponsor: CM Rollo\n')[0].title).toBe('Amending Title 16');
   });
 });
+
+describe('fix round 1: cut or continued titles give no title', () => {
+  it('a wrapped numbered title line that starts with a number is not a heading', () => {
+    const text = ['6.1. Ordinance 2025-41', 'To Amend Title', '2 Entitled "Administration and Personnel"', 'Daily moved and Asare seconded.'].join('\n');
+    expect(minutesHeadings(text)[0].title).toBe('To Amend Title 2 Entitled "Administration and Personnel"');
+    const acres = ['6.1. Ordinance 2025-41', 'To Rezone', '12 Acres of Property', 'Daily moved and Asare seconded.'].join('\n');
+    expect(minutesHeadings(acres)[0].title).toBe('To Rezone 12 Acres of Property');
+    // A numbered line that is not a real heading (no item type, not upper case) right under a title: no title.
+    const unclear = ['6.1. Ordinance 2025-41', 'To Amend Title', '2. Entitled things', 'Daily moved.'].join('\n');
+    expect(minutesHeadings(unclear)[0].title).toBeNull();
+    // A real heading still ends the title.
+    const real = ['6.1. Ordinance 2025-41', 'To Amend Title 20', '7. LEGISLATION FOR SECOND READINGS [7:15pm]'].join('\n');
+    expect(minutesHeadings(real)[0].title).toBe('To Amend Title 20');
+  });
+
+  it('a wrapped agenda title line that starts like a lettered item gives no cut title', () => {
+    const walnut = ['   A. Ordinance 2026-38 - To Approve Improvements Along', '      S. Walnut Street (City, Petitioner)', '      Council Sponsor: CM Rollo'].join('\n');
+    expect(agendaHeadings(walnut)[0].title).toBeNull();
+    const cory = ['   A. Ordinance 2025-46 - To Zone Property Re: 2005', '      W. Cory Drive (William Wamathai, Petitioner)', ''].join('\n');
+    expect(agendaHeadings(cory)[0].title).toBeNull();
+    // A real next item still ends the title.
+    const next = ['   A. Ordinance 2026-38 - To Approve Improvements', '   B. A Memo from Clerk Bolden', ''].join('\n');
+    expect(agendaHeadings(next)[0].title).toBe('To Approve Improvements');
+  });
+
+  it("a title ending in (cont'd) gives no title", () => {
+    expect(agendaHeadings("   A. Ordinance 2026-40 - To Amend Title 16 (cont'd)\n")).toEqual([
+      expect.objectContaining({ itemNumber: 'Ord 2026-40', title: null }),
+    ]);
+    expect(minutesHeadings("6.1. Ordinance 2025-41\nTo Amend Title 20 (cont'd)\n")[0].title).toBeNull();
+  });
+
+  it('a title that runs over a page break gives no title', () => {
+    const numbered = ['6.1. Ordinance 2025-41', 'To Amend Title 20 of the Bloomington Municipal Code', '   Meeting Date: November 05, 2025', 'Re: Use Table'].join('\n');
+    expect(minutesHeadings(numbered)[0].title).toBeNull();
+    const numberedBlank = ['6.1. Ordinance 2025-41', 'To Amend Title 20 of the Bloomington Municipal Code', '', '2', 'Re: Use Table'].join('\n');
+    expect(minutesHeadings(numberedBlank)[0].title).toBeNull();
+    const agenda = ['   A. Ordinance 2026-38 - Amending Title 16 of the Bloomington Municipal Code', '', '1', '   on Short Term Rentals'].join('\n');
+    expect(agendaHeadings(agenda)[0].title).toBeNull();
+    const agendaFooter = ['   A. Ordinance 2026-38 - Amending Title 16 of the Bloomington Municipal Code', 'Meeting Date: November 18, 2026', '   on Short Term Rentals'].join('\n');
+    expect(agendaHeadings(agendaFooter)[0].title).toBeNull();
+  });
+
+  it('a title with ~ ^ _ = # or @ gives no title', () => {
+    for (const ch of ['~', '^', '_', '=', '#', '@']) {
+      expect(minutesHeadings(`6.1. Resolution 21-35\nTo Modify ${ch} Local Income Tax\nDaily moved.\n`)[0].title).toBeNull();
+    }
+  });
+});

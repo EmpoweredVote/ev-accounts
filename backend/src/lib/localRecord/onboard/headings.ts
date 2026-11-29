@@ -62,7 +62,7 @@ const count = (s: string, ch: string) => s.split(ch).length - 1;
  * runs of stray marks (".'.'."), or a digit glued between a letter and a quote ("PersonneI1'").
  */
 function looksGarbled(t: string): boolean {
-  if (/[[\]{}|<>\\]/.test(t)) return true;
+  if (/[[\]{}|<>\\~^_=#@]/.test(t)) return true;
   if (count(t, '(') !== count(t, ')') || count(t, '“') !== count(t, '”') || count(t, '"') % 2 !== 0) return true;
   if (/[.,;:'’`]{2,}/.test(t.replace(/\.\.\./g, '')) || /[A-Za-z]\d['’"]/.test(t)) return true;
   // Punctuation standing alone ("To Amend T: , 8 of the"), a stray lower-case letter ("Entitled "Boundaries" t
@@ -81,18 +81,27 @@ function cleanTitle(lines: string[]): string | null {
   if (/[-–—,;:(&/]$/.test(t) || DANGLING_WORD.test(t)) return null;
   if (/\.$/.test(t) || SENTENCE_BREAK.test(t)) return null;
   if (looksGarbled(t)) return null;
+  // "(cont'd)" repeats a heading; it is never proof of a title.
+  if (/\(cont['’]?d\)/i.test(t)) return null;
   // A title line that starts with an item number ("Ordinance 2026-07 To Amend …") repeats or names another heading.
   if (/^(?:Appropriation )?(?:Ordinance|Resolution)\s+(?:No\.?\s*)?\d/i.test(t)) return null;
   return t;
 }
 
-/** Text with each page header or footer line replaced by a blank line, so a heading never runs across a page break. */
+/** Stands in for a page header or footer line in `rowsWithPageBreaks`; it never occurs in real text. */
+const PAGE_BREAK = '\u0000page-break';
+const isPageBreak = (r: Row | undefined) => !!r && !r.blank && r.body.trim() === PAGE_BREAK;
+
+/**
+ * Layout rows with each page header or footer line replaced by a page-break row (body text `PAGE_BREAK`, no margin),
+ * so a heading never runs across a page break and a title cut by one can be told from a title that ended.
+ */
 function rowsWithPageBreaks(text: string): Row[] {
   return layoutRows(
     text
       .replace(/\r\n?/g, '\n')
       .split('\n')
-      .map((l) => (FOOTER.test(l.replace(/\u200b/g, '')) ? '' : l))
+      .map((l) => (FOOTER.test(l.replace(/\u200b/g, '')) ? PAGE_BREAK : l))
       .join('\n'),
   );
 }
@@ -158,8 +167,13 @@ function marginHeadings(rows: Row[]): ItemHeading[] {
 const ONE_ITEM = String.raw`(?:Appropriation )?(?:Ordinance|Resolution) (?:No\.? ?)?\d{2,4}-\d{1,3}`;
 /** "6.1. Ordinance 2025-41", "7.4 Resolution 2026-18", "6.4. Ordinance 2026-08, Ordinance 2026-09". */
 const NUMBERED = new RegExp(String.raw`^\s*\d+\.(?:\d+\.?)*\s+(${ONE_ITEM}(?:(?:,\s*|,? and )${ONE_ITEM})*)(.*)$`);
-/** Any numbered agenda heading ("7. LEGISLATION …", "6.2. Ordinance …", a lone "8."). */
+/** A line that starts like a numbered agenda heading ("7. LEGISLATION …", "6.2. Ordinance …", "2 Entitled …", "8."). */
 const ANY_NUMBERED = /^\s*[1-9]\d?(?:\.\d+)*(?:\.?\s+[A-Z]|\.\s*$)/;
+/**
+ * A real numbered heading: a dotted number, then an item type, an upper-case word ("7. LEGISLATION FOR …"), or
+ * nothing ("8."). "2 Entitled …" or "12 Acres …" is a wrapped title line, not a heading.
+ */
+const REAL_NUMBERED = /^\s*\d+\.(?:\d+\.?)*(?:\s+(?:Appropriation|Ordinance|Resolution)\b|\s+[A-Z]{2,}\b|\s*$)/;
 /** A line of the motion paragraph that follows a title. */
 const MOTION_WORDS = /\b(?:moved|seconded|roll call)\b/i;
 /** More title lines than this is not a title. */
@@ -167,7 +181,8 @@ const MAX_TITLE_LINES = 6;
 
 function numberedTitle(rows: Row[], from: number): string | null {
   let j = from;
-  // The title may follow the heading directly or after blank lines (memoranda print a blank line between).
+  // The title may follow the heading directly or after blank lines (memoranda print a blank line between). A page
+  // break or page number before it: no title.
   while (j < rows.length) {
     const r = rows[j];
     if (r.blank || !r.body.trim()) j += 1;
@@ -176,12 +191,26 @@ function numberedTitle(rows: Row[], from: number): string | null {
   const lines: string[] = [];
   for (; j < rows.length; j++) {
     const r = rows[j];
-    if (r.blank) break;
+    if (r.blank) {
+      // A blank line ends the title, unless the page ends right after it (a page number or footer): the title may go
+      // on over the page break.
+      let k = j + 1;
+      while (k < rows.length && (rows[k].blank || !(rows[k] as { body: string }).body.trim())) k += 1;
+      const after = rows[k];
+      if (after && !after.blank && (isPageBreak(after) || PAGE_NUMBER.test(after.body))) return null;
+      break;
+    }
     const body = r.body.trim();
     if (!body) continue;
-    // A page number inside or right after the heading: the title may run onto the next page. No title.
-    if (PAGE_NUMBER.test(body)) return null;
-    if (ANY_NUMBERED.test(body) || MOTION_WORDS.test(body)) break;
+    // A page break or page number inside or right after the heading: the title may run onto the next page. No title.
+    if (isPageBreak(r) || PAGE_NUMBER.test(body)) return null;
+    if (MOTION_WORDS.test(body)) break;
+    if (ANY_NUMBERED.test(body)) {
+      // A real heading ends the title. A line that only starts like one ("2 Entitled …") is a wrapped title line; one
+      // that is unclear ("2. Entitled things") gives no title rather than a cut one.
+      if (REAL_NUMBERED.test(body)) break;
+      if (/^\s*\d+\./.test(body)) return null;
+    }
     // Memoranda print the sponsor right after the title on its last line: "… for the Year 2026 Council Sponsor - N/A".
     const sponsor = SPONSOR.exec(body);
     if (sponsor) {
@@ -236,8 +265,14 @@ export function minutesHeadings(text: string): ItemHeading[] {
 
 /** "A. Ordinance 2026-38 - Amending …" (the `AGENDA_ITEM` shape of packets.ts, with the title after the dash). */
 const AGENDA_LINE = new RegExp(String.raw`^\s*[A-Z]\.\s+${ITEM_TYPE}\s+(?:No\.?\s*)?${ITEM_NUM}\b(?:\s*[-–—]\s*(.*))?(.*)$`);
-/** Another lettered, roman-numbered or numbered agenda line. */
+/** A line that starts like a lettered, roman-numbered or numbered agenda line ("S. Walnut Street" does too). */
 const AGENDA_BLOCK = /^\s*(?:[A-Z]|[ivx]+|\d+)\.\s/;
+/**
+ * A real agenda block start: a lettered item naming legislation or a memo ("B. Ordinance …", "B. A Memo from …"), a
+ * roman-numbered sub-item ("i. Proposed Amendment 01 …"), or a numbered section ("7. Legislation for …").
+ */
+const REAL_AGENDA_BLOCK =
+  /^\s*(?:[A-Z]\.\s+(?:Appropriation|Ordinance|Resolution|A Memo|Memo|Proposed|Reports?|Councilmembers|The Mayor|Council Committees|Public)\b|[ivx]+\.\s+\S|\d+\.\s+[A-Z])/;
 
 /** Item headings of a packet agenda (layout text): the lettered item lines, in order. */
 export function agendaHeadings(text: string): ItemHeading[] {
@@ -258,13 +293,29 @@ export function agendaHeadings(text: string): ItemHeading[] {
     let pageNote = false;
     const sameLineSponsor = hasDash ? SPONSOR.exec(m[3]) : null;
     if (hasDash) title.push(sameLineSponsor ? m[3].slice(0, sameLineSponsor.index) : m[3]);
+    // True when the title stops somewhere that does not prove it ended: a page break, or a wrapped line that only
+    // starts like an agenda item ("S. Walnut Street …", "W. Cory Drive …").
+    let cut = false;
     for (let j = i + 1; j < lines.length && !sameLineSponsor; j++) {
       const next = lines[j];
       if (/^\s*\*/.test(next)) {
         pageNote = true;
         break;
       }
-      if (!next.trim() || AGENDA_BLOCK.test(next) || FOOTER.test(next) || PAGE_NUMBER.test(next)) break;
+      if (FOOTER.test(next) || PAGE_NUMBER.test(next)) {
+        cut = true;
+        break;
+      }
+      if (!next.trim()) {
+        // The page ends right after the blank line (a page number or footer): the title may go on over the break.
+        const after = lines.slice(j + 1).find((x) => x.trim());
+        if (after !== undefined && (PAGE_NUMBER.test(after) || FOOTER.test(after))) cut = true;
+        break;
+      }
+      if (AGENDA_BLOCK.test(next)) {
+        if (!REAL_AGENDA_BLOCK.test(next)) cut = true;
+        break;
+      }
       const sponsor = SPONSOR.exec(next);
       if (sponsor) {
         // "Council Sponsor: …" on its own line ends the title; printed after title text on the same line, it is cut off.
@@ -276,7 +327,7 @@ export function agendaHeadings(text: string): ItemHeading[] {
       title.push(next);
     }
     // No dash after the number, or other text right after it: no clean title.
-    const clean = hasDash && m[4].trim() === '' && !pageNote;
+    const clean = hasDash && m[4].trim() === '' && !pageNote && !cut;
     out.push({ itemNumber, title: clean ? cleanTitle(title) : null, form: 'agenda', line: joinLines(printed) });
   });
   return TRACKED_CHANGE.test(text) ? withoutTitles(out) : out;
