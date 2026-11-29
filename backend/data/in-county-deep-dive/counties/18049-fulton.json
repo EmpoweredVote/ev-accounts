@@ -1,0 +1,178 @@
+{
+  "fips": "18049",
+  "county": "Fulton",
+  "read": "2026-11-28",
+  "website": "https://www.co.fulton.in.us",
+  "sources": {
+    "commissioners": "co.fulton.in.us/249/County-Commissioners: \"Bryan Lewis Commissioner\", \"Rick Ranstead Commissioner\", \"Dave Sommers Commissioner\" (no districts on the page; districts are the ones each won)",
+    "council": "co.fulton.in.us/250/County-Council: \"Ron Dittman President — District 2\", \"Pete Karas Vice President — District 1\", \"Patty Geier Member — At Large\", \"Randy Gundrum Member — District 4\", \"Chayse Thompson Member — District 3\", \"Steve Fishburn Member — At Large\", \"Barry Baldwin Member — At Large\"",
+    "office": "the office's own page on co.fulton.in.us (/191 Assessor, /204 Auditor, /210 Clerk, /218 Coroner, /221 Recorder, /230 Sheriff, /229 Surveyor, /231 Treasurer), which names the officeholder with title",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"41st Judicial Circuit ( Fulton County) / Prosecutor: Michael T. Marrs\""
+  },
+  "seats": [
+    {
+      "kind": "commissioner",
+      "district": "1",
+      "holder": "Dave Sommers",
+      "alt": [
+        "David Sommers"
+      ],
+      "src": "commissioners"
+    },
+    {
+      "kind": "commissioner",
+      "district": "2",
+      "holder": "Bryan Lewis",
+      "alt": [
+        "Bryan W Lewis"
+      ],
+      "src": "commissioners"
+    },
+    {
+      "kind": "commissioner",
+      "district": "3",
+      "holder": "Rick Ranstead",
+      "alt": [
+        "Richard A Ranstead"
+      ],
+      "src": "commissioners"
+    },
+    {
+      "kind": "council",
+      "district": "1",
+      "holder": "Pete Karas",
+      "alt": [
+        "Peter Karas"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "2",
+      "holder": "Ron Dittman",
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "3",
+      "holder": "Chayse Thompson",
+      "alt": [
+        "Chayse A Thompson"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "4",
+      "holder": "Randy Gundrum",
+      "alt": [
+        "Randy J Gundrum"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Barry Baldwin",
+      "alt": [
+        "Barry S Baldwin"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Steve Fishburn",
+      "alt": [
+        "Steven L (Fish) Fishburn"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Patty Geier",
+      "src": "council"
+    },
+    {
+      "kind": "assessor",
+      "holder": "Kasey Lee",
+      "alt": [
+        "Kasey A Lee"
+      ],
+      "src": "office",
+      "quote": "/191/Assessors-Office: \"Kasey Lee Assessor\"; the 2022 winner was Kasey Hensley. Possibly one person under a changed surname, but the page does not say so, so no identity is asserted and how she took office is recorded as unknown",
+      "how": "unknown"
+    },
+    {
+      "kind": "auditor",
+      "holder": "Kathy Adamson",
+      "alt": [
+        "Katherine (Easterday) Adamson"
+      ],
+      "src": "office",
+      "quote": "/204/Auditors-Office: \"Kathy Adamson Auditor\""
+    },
+    {
+      "kind": "clerk",
+      "holder": "Dawn Ziemek",
+      "src": "office",
+      "quote": "/210/Clerk-of-Courts: \"Dawn Ziemek Clerk of Courts\""
+    },
+    {
+      "kind": "coroner",
+      "holder": "Jeri D. Good",
+      "how": "appointed",
+      "src": "office",
+      "quote": "/218/Coroner: \"Jeri D. Good Coroner\" and directory did=29: \"Jeri D. Good Coroner\"; the 2024 winner was Jon D Good (no page says why he left)"
+    },
+    {
+      "kind": "recorder",
+      "holder": "Deb Bock",
+      "alt": [
+        "Debra Bock"
+      ],
+      "src": "office",
+      "quote": "/221/Recorders-Office: \"Deb Bock Recorder\""
+    },
+    {
+      "kind": "sheriff",
+      "holder": "Travis Heishman",
+      "alt": [
+        "Travis W Heishman"
+      ],
+      "src": "office",
+      "quote": "/230/Sheriffs-Office: \"Travis Heishman Sheriff\""
+    },
+    {
+      "kind": "surveyor",
+      "holder": "Seth White",
+      "src": "office",
+      "quote": "/229/Surveyors-Office: \"Seth White Elected County Surveyor\""
+    },
+    {
+      "kind": "treasurer",
+      "holder": "Jennifer Utter",
+      "alt": [
+        "Jennifer L Utter"
+      ],
+      "src": "office",
+      "quote": "/231/Treasurers-Office: \"Jennifer Utter Treasurer\""
+    },
+    {
+      "kind": "prosecutor",
+      "holder": "Michael T. Marrs",
+      "alt": [
+        "Michael Thomas Marrs"
+      ],
+      "src": "prosecutor"
+    }
+  ],
+  "namesakes": [
+    {
+      "name": "Pete Karas",
+      "id": "d1e1ccd9-4e98-48a7-b9ac-da2cf7d53f02",
+      "why": "2026 Wisconsin Secretary of State candidate, not the Fulton County IN official"
+    }
+  ]
+}

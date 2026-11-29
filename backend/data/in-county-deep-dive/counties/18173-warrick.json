@@ -1,0 +1,167 @@
+{
+  "fips": "18173",
+  "county": "Warrick",
+  "read": "2026-11-28",
+  "website": "https://www.warrickcounty.gov",
+  "sources": {
+    "commissioners": "warrickcounty.gov/commissioners: \"BOARD OF COMMISSIONERS / DISTRICT 1 / DISTRICT 2 / DISTRICT 3 / Sarah Seaton / President ... Terry Phillippe / Commissioner ... Stacey Franz / Vice President\"",
+    "council": "warrickcounty.gov/county-council: \"Chris Whetstine\" (District 1), \"DISTRICT 2 / Richard Reid\", \"DISTRICT 3 / Greg Richmond\", \"DISTRICT 4 / Robert Dimmett\", \"AT-LARGE 1 / Pat A. Brooks\", \"AT-LARGE 2 / Brad Overton\", \"AT-LARGE 3 / Ron Bacon\"",
+    "office": "the office's own page on warrickcounty.gov (\"STAFF AND MEMBERS\" or \"OFFICE ADMINISTRATION\"), which names the officeholder",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"2nd Judicial Circuit ( Warrick County) / Prosecutor: Michael J. Perry\"",
+    "elections": "NOT NAMED on any county page read 2026-11-28 (the county's ASSESSOR link goes to the XSoft property-data vendor site, which names no one; the county directory lists the office with no name; no page in warrickcounty.gov/sitemap.xml contains \"Redman\"); seated on the election record alone: the 2022 winner, re-elected 2026-11-03"
+  },
+  "seats": [
+    {
+      "kind": "commissioner",
+      "district": "1",
+      "holder": "Sarah Seaton",
+      "alt": [
+        "Sarah Millis-Seaton"
+      ],
+      "src": "commissioners"
+    },
+    {
+      "kind": "commissioner",
+      "district": "2",
+      "holder": "Terry Phillippe",
+      "src": "commissioners"
+    },
+    {
+      "kind": "commissioner",
+      "district": "3",
+      "holder": "Stacey Franz",
+      "src": "commissioners"
+    },
+    {
+      "kind": "council",
+      "district": "1",
+      "holder": "Chris Whetstine",
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "2",
+      "holder": "Richard Reid",
+      "alt": [
+        "Richard A Reid"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "3",
+      "holder": "Greg Richmond",
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "4",
+      "holder": "Robert Dimmett",
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Pat A. Brooks",
+      "alt": [
+        "Patricia Pat (McIntyre) Brooks"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Brad Overton",
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Ron Bacon",
+      "src": "council"
+    },
+    {
+      "kind": "auditor",
+      "holder": "Michael Dietsch",
+      "alt": [
+        "Michael J Dietsch"
+      ],
+      "src": "office",
+      "quote": "warrickcounty.gov/auditor: \"OFFICE ADMINISTRATION / COUNTY AUDITOR / CHIEF DEPUTY / Michael Dietsch ... Barbi Shelton\" (two columns; Dietsch is first)"
+    },
+    {
+      "kind": "clerk",
+      "holder": "Michael Wilson",
+      "alt": [
+        "Mike Wilson"
+      ],
+      "src": "office",
+      "quote": "warrickcounty.gov/clerks-main: \"STAFF AND MEMBERS / CLERK / Michael Wilson\""
+    },
+    {
+      "kind": "recorder",
+      "holder": "Patricia E. Perry",
+      "alt": [
+        "Patricia (Patty) Perry"
+      ],
+      "src": "office",
+      "quote": "warrickcounty.gov/recorder: \"STAFF AND MEMBERS / Recorder / Patricia E. Perry\""
+    },
+    {
+      "kind": "treasurer",
+      "holder": "Tabitha Heilman",
+      "src": "office",
+      "quote": "warrickcounty.gov/treasurer: \"Treasurer / Tabitha Heilman\""
+    },
+    {
+      "kind": "sheriff",
+      "holder": "Michael Wilder",
+      "alt": [
+        "MICHAEL WILDER"
+      ],
+      "src": "office",
+      "quote": "warrickcounty.gov/sheriffs-office: \"STAFF AND MEMBERS / SHERIFF / Michael Wilder / CHIEF DEPUTY / Paul Kruse\""
+    },
+    {
+      "kind": "coroner",
+      "holder": "Alissa Enright",
+      "alt": [
+        "Alissa (Salee) Enright"
+      ],
+      "src": "office",
+      "quote": "warrickcounty.gov/coroner: \"OFFICE ADMINISTRATION / WARRICK COUNTY CORONER / DEPUTY CORONERS / Alissa Enright ... Rick Wallis\" (two columns; Enright is first)"
+    },
+    {
+      "kind": "surveyor",
+      "holder": "Steve Spinks",
+      "how": "appointed",
+      "src": "office",
+      "quote": "warrickcounty.gov/surveyor: \"STAFF AND MEMBERS / WARRICK COUNTY SURVEYOR / Steve Spinks\" and \"WARRICK COUNTY DRAINAGE BOARD ... Steve Spinks, Surveyor\"; Dennis Wilzbacher won the seat in 2024, so Spinks came in by party caucus (reason and date not stated)"
+    },
+    {
+      "kind": "assessor",
+      "holder": "Sarah E Redman",
+      "src": "elections"
+    },
+    {
+      "kind": "prosecutor",
+      "holder": "Michael J. Perry",
+      "alt": [
+        "Michael J. (Mike) Perry"
+      ],
+      "src": "prosecutor"
+    }
+  ],
+  "namesakes": [
+    {
+      "name": "Michael Perry",
+      "id": "57724bfb-cee5-44c8-aa36-9ef6692e078a",
+      "why": "2026 Commissioner of Public Lands candidate (another state), not the Warrick County IN official"
+    },
+    {
+      "name": "Michael Wilson",
+      "id": "ba924ff4-6f07-4a20-8b35-b023e87eb87c",
+      "why": "Los Angeles County Superior Court judge, not the Warrick County IN official"
+    }
+  ]
+}

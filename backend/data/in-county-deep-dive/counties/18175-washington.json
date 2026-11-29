@@ -1,0 +1,36 @@
+{
+  "fips": "18175",
+  "county": "Washington",
+  "read": "2026-11-28",
+  "website": "https://www.washingtoncounty.in.gov",
+  "sources": {
+    "commissioners": "washingtoncounty.in.gov/government/washington_county_leadership/washington_county_commissioners.php: \"District #1 (Franklin, Gibson, Jackson & Polk Townships) / Phillip Marshall (President)\", \"District #2 (Jefferson, Monroe, Pierce & Washington Townships) / Todd Ewen\", \"District #3 (Brown, Howard, Madison, Vernon & Posey) / Tony Cardwell\"",
+    "council": "washingtoncounty.in.gov/government/washington_county_leadership/washington_county_council.php: \"District 1 Council (Washington 1, Pierce, Salem 1,4) / Gerald Fleming\", \"District 2 (Jackson, Posey, Salem 2, Howard, Madison) / Andrew Davisson\", \"District 3 (Brown, Jefferson, Monroe, Vernon, Washington 3, Salem 3) / Preston Shell\", \"District 4 (Franklin, Gibson, Polk, Washington 4) / Karen Wischmeier\", \"Council-At-Large / Brad Gilbert (President) ... Todd Armstrong ... Mark \\\"Bubba\\\" Abbott\"",
+    "office": "the office's own page under washingtoncounty.in.gov/government/, which names the officeholder",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"42nd Judicial Circuit ( Washington County) / Prosecutor: Tara Coats Hunt\""
+  },
+  "seats": [
+    { "kind": "commissioner", "district": "1", "holder": "Phillip Marshall", "alt": ["Phil Marshall"], "src": "commissioners" },
+    { "kind": "commissioner", "district": "2", "holder": "Todd Ewen", "alt": ["Todd M Ewen"], "src": "commissioners" },
+    { "kind": "commissioner", "district": "3", "holder": "Tony Cardwell", "alt": ["Tony Cardwell Jr."], "src": "commissioners" },
+    { "kind": "council", "district": "1", "holder": "Gerald Fleming", "alt": ["Gerald Fleming Sr."], "src": "council" },
+    { "kind": "council", "district": "2", "holder": "Andrew Davisson", "how": "appointed", "src": "council",
+      "quote": "the council page lists \"District 2 (Jackson, Posey, Salem 2, Howard, Madison) / Andrew Davisson\" and links \"2026 Appointments\"; Forrest (Joe) Walker Jr. won the seat in 2022, so Davisson came in by party caucus (reason and date not stated); he won the seat 2026-11-03" },
+    { "kind": "council", "district": "3", "holder": "Preston Shell", "alt": ["Preston L Shell"], "src": "council",
+      "quote": "the council page lists \"District 3 (Brown, Jefferson, Monroe, Vernon, Washington 3, Salem 3) / Preston Shell\"; show.mjs lists two 2022 winners for District 3 (Preston L Shell; RHONDA ANN GREENE) — the county page has Shell alone in District 3 and does not list Greene anywhere" },
+    { "kind": "council", "district": "4", "holder": "Karen Wischmeier", "src": "council",
+      "quote": "the council page lists \"District 4 (Franklin, Gibson, Polk, Washington 4) / Karen Wischmeier\"; show.mjs lists two 2022 winners for District 4 (Karen Wischmeier; David Norton) — the county page has Wischmeier alone in District 4 and does not list Norton anywhere" },
+    { "kind": "council", "district": "At Large", "holder": "Brad Gilbert", "alt": ["Bradley Gilbert"], "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Todd Armstrong", "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Mark \"Bubba\" Abbott", "alt": ["Mark E. (Bubba) Abbott", "Mark Abbott"], "src": "council" },
+    { "kind": "auditor", "holder": "Kyra Stephenson", "src": "office", "quote": "washington_county_auditor.php: \"Office Contact: / Kyra Stephenson / Auditor\"" },
+    { "kind": "clerk", "holder": "Stephanie K. Rockey", "src": "office", "quote": "court_clerk.php: \"Stephanie K. Rockey, Clerk of Courts\"" },
+    { "kind": "recorder", "holder": "Terri Graves", "alt": ["Terri L Graves"], "src": "office", "quote": "washington_county_recorder.php: \"Office Contacts: / Terri Graves / Recorder\"" },
+    { "kind": "treasurer", "holder": "Nancy Coats", "alt": ["Nancy J. Coats"], "src": "office", "quote": "washington_county_treasurer.php: \"Nancy Coats - Treasurer\"" },
+    { "kind": "sheriff", "holder": "Brent Miller", "src": "office", "quote": "washington_county_sheriff.php: \"Contact: / Brent Miller / Sheriff\"" },
+    { "kind": "coroner", "holder": "Shawnda Keltner", "src": "office", "quote": "washington_county_coroner.php: \"Washington County Coroner / Shawnda Keltner\"" },
+    { "kind": "surveyor", "holder": "Emily Rodman", "src": "office", "quote": "washington_county_surveyor.php: \"Office Contacts: / Emily Rodman / erodman@washingtoncounty.in.gov\"" },
+    { "kind": "assessor", "holder": "Sherry Wingler", "alt": ["Sherry L Wingler", "SHERRY WINGLER"], "src": "office", "quote": "washington_county_assessor.php: \"County Assessor: / SHERRY WINGLER\"" },
+    { "kind": "prosecutor", "holder": "Tara Coats Hunt", "src": "prosecutor" }
+  ]
+}

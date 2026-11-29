@@ -1,0 +1,160 @@
+{
+  "fips": "18031",
+  "county": "Decatur",
+  "read": "2026-11-28",
+  "website": "https://decaturcounty.in.gov",
+  "sources": {
+    "commissioners": "decaturcounty.in.gov/commissioners/: \"Brian Wenning District 1 Term Began: January 1, 2025\", \"Jeremy Pasel District 2 Term Began: January 1, 2023\", \"Gabriel Nobbe District 3 Term Began: January 1, 2025\"",
+    "council": "decaturcounty.in.gov/county-council/: \"Danny Peters President\", \"Ashley Emsweller Hungate\", \"Bill Metz\", \"Deanna Burkart\", \"Ernie Gauck\", \"Kenny Hooten\", \"Rick Nobbe\" (the page gives no districts; each district is the one the member won in 2022 or 2024)",
+    "office": "the office's own page, decaturcounty.in.gov/<office>/, which names the officeholder with the office title",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"69th Judicial Circuit ( Decatur County) / Prosecutor: Nathan W. Harter IV\""
+  },
+  "seats": [
+    {
+      "kind": "commissioner",
+      "district": "1",
+      "holder": "Brian Wenning",
+      "src": "commissioners"
+    },
+    {
+      "kind": "commissioner",
+      "district": "2",
+      "holder": "Jeremy Pasel",
+      "alt": [
+        "Jeremy R Pasel"
+      ],
+      "src": "commissioners"
+    },
+    {
+      "kind": "commissioner",
+      "district": "3",
+      "holder": "Gabriel Nobbe",
+      "src": "commissioners"
+    },
+    {
+      "kind": "council",
+      "district": "1",
+      "holder": "Kenny Hooten",
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "2",
+      "holder": "Danny Peters",
+      "alt": [
+        "Danny D Peters"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "3",
+      "holder": "Deanna Burkart",
+      "alt": [
+        "Deanna L Burkart"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "4",
+      "holder": "Ashley Emsweller Hungate",
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Rick Nobbe",
+      "alt": [
+        "Rick J Nobbe"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Bill Metz",
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Ernie Gauck",
+      "alt": [
+        "Ernest J Gauck"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "assessor",
+      "holder": "Dorene Greiwe",
+      "src": "office",
+      "quote": "/assessor/: \"Dorene Greiwe Assessor\""
+    },
+    {
+      "kind": "auditor",
+      "holder": "Christy Smiley",
+      "src": "office",
+      "quote": "/auditor/: \"Christy Smiley Auditor\""
+    },
+    {
+      "kind": "clerk",
+      "holder": "Janet Howell",
+      "alt": [
+        "Janet (Templeton) Howell",
+        "Janet Templeton Howell"
+      ],
+      "src": "office",
+      "quote": "/clerk/: \"Janet Howell Clerk\""
+    },
+    {
+      "kind": "coroner",
+      "holder": "Charity Banks",
+      "alt": [
+        "Charity Ann Banks"
+      ],
+      "src": "office",
+      "quote": "/coroner/: \"Charity Banks Coroner\"",
+      "incoming_same_person": false,
+      "incoming_note": "different first names (Charity Banks, Doug Banks): different people"
+    },
+    {
+      "kind": "recorder",
+      "holder": "Dottie Robbins",
+      "alt": [
+        "Dottie Moore Robbins"
+      ],
+      "src": "office",
+      "quote": "/recorder/: \"Dottie Robbins Recorder\""
+    },
+    {
+      "kind": "sheriff",
+      "holder": "William B. Meyerrose",
+      "alt": [
+        "William B Meyerrose"
+      ],
+      "src": "office",
+      "quote": "/sheriff/: \"William B. Meyerrose Sheriff\""
+    },
+    {
+      "kind": "surveyor",
+      "holder": "Andrew Scholle",
+      "alt": [
+        "Andrew P Scholle"
+      ],
+      "src": "office",
+      "quote": "/surveyor/: \"Andrew Scholle Surveyor\""
+    },
+    {
+      "kind": "treasurer",
+      "holder": "Diane Hoeing Wenning",
+      "src": "office",
+      "quote": "/treasurer/: \"Diane Hoeing Wenning Treasurer\""
+    },
+    {
+      "kind": "prosecutor",
+      "holder": "Nathan W. Harter IV",
+      "src": "prosecutor"
+    }
+  ]
+}

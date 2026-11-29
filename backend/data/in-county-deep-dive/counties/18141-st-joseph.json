@@ -1,0 +1,198 @@
+{
+  "fips": "18141",
+  "county": "St. Joseph",
+  "read": "2026-11-28",
+  "website": "https://www.sjcindiana.gov",
+  "council_map": {
+    "A": "1",
+    "B": "2",
+    "C": "3",
+    "D": "4",
+    "E": "5",
+    "F": "6",
+    "G": "7",
+    "H": "8",
+    "I": "9"
+  },
+  "council_map_source": "the Indiana GIO WAYEO County Council Districts layer (FeatureServer/8) carries CountyCouncil 'A'..'I' on councildistrictid '141-District 1'..'141-District 9', read 2026-11-28; the county elects nine district members and no at-large seats",
+  "sources": {
+    "directory": "sjcindiana.gov/m/directory (staff directory, fetched with curl; Node's fetch draws a 403): each officeholder under the office, e.g. \"Michael Castellon / County Assessor\", \"John Murphy / County Auditor\", \"Amy Rolfes- County Clerk\", \"Patricia Jordan, M.D. / County Coroner\", \"Candace Brown / County Recorder\", \"William Redman / Sheriff\", \"Derek D. Dieter / County Surveyor\", \"Mary Beth Wisniewski / County Treasurer\"",
+    "commissioners": "sjcindiana.gov/m/directory, Board of Commissioners: \"Carl H. Baxmeyer / District 1: President\", \"Rafael Morton / District 2\", \"Anthony \"Tony\" Hazen / District 3: Member\"",
+    "council": "sjcindiana.gov/m/directory, County Council: \"Joseph G. Thomas / District A\", \"Amy Drake / Councilmember\", \"Daniel J. Schaetzle / Councilmember\", \"Jennifer Shabazz / Councilwoman\", \"Diana L. Hess / District E - President Pro-Tempore\", \"Randall L. Figg / District F\", \"Mark A. Catanzarite / District G\", \"Bryan Tanner / District H\", \"Andy Rutten / Councilmen\" (districts not printed for Drake, Schaetzle, Shabazz and Rutten are the ones each won: B, C, D, I)",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"60th Judicial Circuit (St. Joseph County) / Prosecutor: Kenneth P. Cotter\""
+  },
+  "seats": [
+    {
+      "kind": "commissioner",
+      "district": "1",
+      "holder": "Carl H. Baxmeyer",
+      "alt": [
+        "Carl H Baxmeyer",
+        "Carl Baxmeyer"
+      ],
+      "src": "commissioners"
+    },
+    {
+      "kind": "commissioner",
+      "district": "2",
+      "holder": "Rafael Morton",
+      "alt": [
+        "Rafael A Morton"
+      ],
+      "src": "commissioners"
+    },
+    {
+      "kind": "commissioner",
+      "district": "3",
+      "holder": "Anthony \"Tony\" Hazen",
+      "alt": [
+        "Tony Hazen",
+        "Anthony (Tony) Hazen"
+      ],
+      "src": "commissioners"
+    },
+    {
+      "kind": "council",
+      "district": "A",
+      "holder": "Joseph G. Thomas",
+      "alt": [
+        "Joe Thomas"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "B",
+      "holder": "Amy Drake",
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "C",
+      "holder": "Daniel J. Schaetzle",
+      "alt": [
+        "Dan Schaetzle"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "D",
+      "holder": "Jennifer Shabazz",
+      "alt": [
+        "Jenn Shabazz"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "E",
+      "holder": "Diana L. Hess",
+      "alt": [
+        "Diana Hess"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "F",
+      "holder": "Randall L. Figg",
+      "alt": [
+        "Randy Figg"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "G",
+      "holder": "Mark A. Catanzarite",
+      "alt": [
+        "Mark Catanzarite"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "H",
+      "holder": "Bryan Tanner",
+      "alt": [
+        "Bryan J Tanner",
+        "Bryan J. Tanner"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "I",
+      "holder": "Andy Rutten",
+      "src": "council"
+    },
+    {
+      "kind": "assessor",
+      "holder": "Michael Castellon",
+      "alt": [
+        "Mike Castellon"
+      ],
+      "src": "directory"
+    },
+    {
+      "kind": "auditor",
+      "holder": "John Murphy",
+      "src": "directory"
+    },
+    {
+      "kind": "clerk",
+      "holder": "Amy Rolfes",
+      "src": "directory"
+    },
+    {
+      "kind": "coroner",
+      "holder": "Patricia Jordan",
+      "alt": [
+        "Patricia Jordan, M.D."
+      ],
+      "src": "directory"
+    },
+    {
+      "kind": "recorder",
+      "holder": "Candace Brown",
+      "src": "directory"
+    },
+    {
+      "kind": "sheriff",
+      "holder": "William Redman",
+      "alt": [
+        "Bill Redman"
+      ],
+      "src": "directory"
+    },
+    {
+      "kind": "surveyor",
+      "holder": "Derek D. Dieter",
+      "alt": [
+        "Derek Dieter"
+      ],
+      "src": "directory"
+    },
+    {
+      "kind": "treasurer",
+      "holder": "Mary Beth Wisniewski",
+      "src": "directory"
+    },
+    {
+      "kind": "prosecutor",
+      "holder": "Kenneth P. Cotter",
+      "alt": [
+        "Ken Cotter"
+      ],
+      "src": "prosecutor"
+    }
+  ],
+  "namesakes": [
+    {
+      "name": "Joseph Thomas",
+      "id": "ed421efd-7aa5-464a-829a-235271b4121c",
+      "why": "Mississippi State Senator, District 22 (his only seat), not the St. Joseph County IN council member Joseph G. Thomas"
+    }
+  ]
+}

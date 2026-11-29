@@ -1,0 +1,183 @@
+{
+  "fips": "18135",
+  "county": "Randolph",
+  "read": "2026-11-28",
+  "website": "https://www.in.gov/counties/randolph",
+  "sources": {
+    "commissioners": "in.gov/counties/randolph/departments/county-commissioners: \"The Current County Commissioners are Gary Friend, Tom Kerns and Missy Williams.\" (no districts printed; each takes the district they won)",
+    "council": "in.gov/counties/randolph/departments/county-council: \"Current County Council members include , David Lenkensdofer, Beverly Fields, Mike Stine, Todd Holaday, Greg Cheesman, Scott Fisher and Larry Preston.\" (no districts printed; continuing members take the district they won)",
+    "directory": "in.gov/counties/randolph/about/directory (county staff directory): \"Caster, George / Assessor\", \"Martin, Laura / Auditor\", \"Peed, Melinda / Randolph Circuit Court Clerk\", \"Grove, Jane / Recorder\", \"Thornburg, Ed / Randolph County Surveyor\", \"Daly, David / Randolph County Prosecutor\"",
+    "office": "the office's own page on in.gov/counties/randolph/departments, which names the officeholder",
+    "coroners_board": "NOT NAMED on any county page read 2026-11-28 (no coroner department page; the directory lists no coroner); seated because the seat's 2024 winner is named by the State Coroners Training Board directory (in.gov/ctb/coroners-directory): \"Randolph | Darin | James | 155 E. South Street\"",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"25th Judicial Circuit ( Randolph County) / Prosecutor: David M. Daly\""
+  },
+  "seats": [
+    {
+      "kind": "commissioner",
+      "district": "Eastern",
+      "holder": "Tom Kerns",
+      "alt": [
+        "Thomas (Tom) Kerns"
+      ],
+      "src": "commissioners"
+    },
+    {
+      "kind": "commissioner",
+      "district": "Middle",
+      "holder": "Missy Williams",
+      "alt": [
+        "Melissa (Missy) Williams"
+      ],
+      "src": "commissioners"
+    },
+    {
+      "kind": "commissioner",
+      "district": "Western",
+      "holder": "Gary Friend",
+      "alt": [
+        "Gary D Friend Sr."
+      ],
+      "src": "commissioners"
+    },
+    {
+      "kind": "council",
+      "district": "2",
+      "holder": "Mike Stine",
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "3",
+      "holder": "Todd Holaday",
+      "alt": [
+        "Todd A Holaday"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Greg Cheesman",
+      "alt": [
+        "Gregory (Greg) Cheesman"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Beverly Fields",
+      "alt": [
+        "Beverly J. Fields",
+        "Bev Fields"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Scott Fisher",
+      "alt": [
+        "K. Scott Fisher"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "assessor",
+      "holder": "George Caster",
+      "alt": [
+        "GEORGE CASTER"
+      ],
+      "src": "directory"
+    },
+    {
+      "kind": "auditor",
+      "holder": "Laura Martin",
+      "alt": [
+        "LAURA J MARTIN"
+      ],
+      "src": "office",
+      "quote": "/departments/auditors-office: \"The Randolph County Auditor is Laura Martin, a Randolph County official elected for a four-year term.\""
+    },
+    {
+      "kind": "clerk",
+      "holder": "Melinda Peed",
+      "alt": [
+        "Melinda (Mindy) Peed"
+      ],
+      "src": "directory"
+    },
+    {
+      "kind": "coroner",
+      "holder": "Darin James",
+      "alt": [
+        "Darin Edward James"
+      ],
+      "src": "coroners_board"
+    },
+    {
+      "kind": "recorder",
+      "holder": "Jane A Grove",
+      "alt": [
+        "JANE A GROVE",
+        "Jane Grove"
+      ],
+      "src": "office",
+      "quote": "/departments/recorder: \"Jane A Grove , Randolph County Recorder\""
+    },
+    {
+      "kind": "sheriff",
+      "holder": "Art L. Moystner",
+      "alt": [
+        "ART L MOYSTNER Jr.",
+        "Art Moystner"
+      ],
+      "src": "office",
+      "quote": "/departments/sheriff: \"Randolph County Sheriff Art L. Moystner leads a staff of 17 full-time and 2 Reserve Deputies ...\""
+    },
+    {
+      "kind": "surveyor",
+      "holder": "Ed Thornburg",
+      "alt": [
+        "EDWIN L THORNBURG"
+      ],
+      "src": "directory"
+    },
+    {
+      "kind": "treasurer",
+      "holder": "Brenda Tharp",
+      "alt": [
+        "Brenda L Tharp"
+      ],
+      "src": "office",
+      "quote": "/departments/treasurer: \"Brenda Tharp is the Randolph County Treasurer.\" NOTE: the staff directory still lists \"Tharp, Brenda / Chief Deputy Treasurer\" and \"Preston, Debbie / Randolph County Treasurer\" — read as a stale directory entry; the treasurer's own page and the 2022 (and 2026) election both name Tharp."
+    },
+    {
+      "kind": "prosecutor",
+      "holder": "David M. Daly",
+      "alt": [
+        "David M Daly"
+      ],
+      "src": "prosecutor"
+    }
+  ],
+  "omit": [
+    {
+      "kind": "council",
+      "district": "1",
+      "why": "The 2022 District 1 winner, Thomas W Kerns, is now a commissioner. The council page names two members who won no seat, David Lenkensdofer and Larry Preston, with no districts; no county page says which holds District 1 and which District 4. (Preston won District 4 on 2026-11-03, which suggests but does not state his seat.) Tried: council page, commissioners page, staff directory."
+    },
+    {
+      "kind": "council",
+      "district": "4",
+      "why": "The 2022 District 4 winner, Missy Williams, is now a commissioner; the seat is held by David Lenkensdofer or Larry Preston (see District 1). No county page states the district."
+    }
+  ],
+  "namesakes": [
+    {
+      "name": "Laura Martin",
+      "id": "3c16bd59-54fa-4ab8-a1b8-e60536dde56c",
+      "why": "2026 Colorado State House District 17 candidate"
+    }
+  ]
+}

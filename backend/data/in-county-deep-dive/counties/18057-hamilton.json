@@ -1,0 +1,37 @@
+{
+  "fips": "18057",
+  "county": "Hamilton",
+  "read": "2026-11-28",
+  "website": "https://www.hamiltoncounty.in.gov",
+  "sources": {
+    "commissioners": "hamiltoncounty.in.gov/629/County-Commissioners: \"Pictured left to right: Mark Heirbrandt, Steve Dillinger, Christine Altman\"",
+    "council": "hamiltoncounty.in.gov/649/County-Council links one biography per member (/2103-/2109); each names the seat",
+    "directory": "hamiltoncounty.in.gov/Directory.aspx (staff directory, department heads)",
+    "assessor": "hamiltoncounty.in.gov/404/Assessors-Office: \"Kevin Poore / County Assessor\"",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"24th Judicial Circuit (Hamilton County) / Prosecutor: Greg Garrison\""
+  },
+  "namesakes": [
+    { "name": "Tim Griffin", "id": "9298415e-b8e5-4ccf-9f2a-b9366dd8ca1a", "why": "Arkansas Attorney General (his only seat and race), not the Hamilton County IN council member" }
+  ],
+  "seats": [
+    { "kind": "commissioner", "district": "1", "holder": "Christine Altman", "src": "commissioners" },
+    { "kind": "commissioner", "district": "2", "holder": "Steve Dillinger", "alt": ["Steven C. Dillinger"], "src": "commissioners" },
+    { "kind": "commissioner", "district": "3", "holder": "Mark Heirbrandt", "alt": ["Mark E. Heirbrandt"], "src": "commissioners" },
+    { "kind": "council", "district": "1", "holder": "Tim Griffin", "src": "council", "quote": "/2106: \"He represents District 1\"" },
+    { "kind": "council", "district": "2", "holder": "Amy Massillamany", "alt": ["Amy Elizabeth Massillamany"], "src": "council", "quote": "/2107: \"She represents District 2\"" },
+    { "kind": "council", "district": "3", "holder": "Mark Hall", "alt": ["Mark F. Hall"], "src": "council", "quote": "/2108: \"He represents District 3\"" },
+    { "kind": "council", "district": "4", "holder": "Ken Alexander", "src": "council", "quote": "/2109: \"He represents District 4\"" },
+    { "kind": "council", "district": "At Large", "holder": "Brad Beaver", "alt": ["Brandon (Brad) Beaver", "Brandon Beaver"], "src": "council", "quote": "/2103: \"He is currently an At-Large member\"" },
+    { "kind": "council", "district": "At Large", "holder": "Sue Maki", "src": "council", "quote": "/2104: \"She is an At-Large member\"" },
+    { "kind": "council", "district": "At Large", "holder": "Steven Nation", "alt": ["Steven R. Nation", "Steve Nation"], "src": "council", "quote": "/2105: \"He is an At-Large member\"" },
+    { "kind": "auditor", "holder": "Todd Clevenger", "src": "directory" },
+    { "kind": "clerk", "holder": "Kathy Kreag Williams", "alt": ["Kathy Williams"], "src": "directory" },
+    { "kind": "recorder", "holder": "Trini Beaver", "alt": ["Trini K. Beaver"], "src": "directory" },
+    { "kind": "treasurer", "holder": "Susan Byer", "src": "directory" },
+    { "kind": "sheriff", "holder": "Dennis Quakenbush", "src": "directory" },
+    { "kind": "coroner", "holder": "Jeff Jellison", "alt": ["Jeff D. Jellison"], "src": "directory" },
+    { "kind": "surveyor", "holder": "Gary R. Duncan, Jr.", "alt": ["Gary Duncan"], "src": "directory" },
+    { "kind": "assessor", "holder": "Kevin Poore", "alt": ["Kevin W. Poore"], "src": "assessor" },
+    { "kind": "prosecutor", "holder": "Greg Garrison", "src": "prosecutor" }
+  ]
+}

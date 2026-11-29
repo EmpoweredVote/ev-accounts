@@ -1,0 +1,161 @@
+{
+  "fips": "18095",
+  "county": "Madison",
+  "read": "2026-11-28",
+  "website": "https://www.madisoncounty.in.gov",
+  "sources": {
+    "commissioners": "madisoncounty.in.gov/departments/commissioner's-office, Team tab (rendered in Chrome, tab clicked): \"Olivia Pratt / South District Commissioner\", \"Rick Gardner / Central District Commissioner\", \"John Richwine / North District Commissioner\" (the page names the districts South/Central/North; the election records them as 1/2/3, and each person sits in the number they won: Pratt 1, Gardner 2, Richwine 3)",
+    "council": "madisoncounty.in.gov/departments/county-council, Team tab (rendered in Chrome, tab clicked): \"Bethany Keller / District 1\", \"Robert Steele / District 4\", \"Dr. Scott Green / At Large\", \"Diana Likens / District 2\", \"Jonathan Culp / Councilman At Large\", \"Jodi Norrick / District 3\", \"Kristi Grabowski / Councilman At Large\"",
+    "office": "the office's own page on madisoncounty.in.gov (the Team tab, rendered in Chrome and clicked, where the page uses tabs), which names the officeholder and title",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"50th Judicial Circuit ( Madison County) / Prosecutor: Rodney J. Cummings\""
+  },
+  "seats": [
+    {
+      "kind": "commissioner",
+      "district": "1",
+      "holder": "Olivia Pratt",
+      "src": "commissioners"
+    },
+    {
+      "kind": "commissioner",
+      "district": "2",
+      "holder": "Rick Gardner",
+      "src": "commissioners"
+    },
+    {
+      "kind": "commissioner",
+      "district": "3",
+      "holder": "John Richwine",
+      "alt": [
+        "John M Richwine"
+      ],
+      "src": "commissioners"
+    },
+    {
+      "kind": "council",
+      "district": "1",
+      "holder": "Bethany Keller",
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "2",
+      "holder": "Diana Likens",
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "3",
+      "holder": "Jodi Norrick",
+      "alt": [
+        "Jodi L Norrick"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "4",
+      "holder": "Robert Steele",
+      "alt": [
+        "Rob Steele"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Scott Green",
+      "alt": [
+        "Dr. Scott Green"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Jonathan Culp",
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Kristi Grabowski",
+      "alt": [
+        "Kristi A Grabowski"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "assessor",
+      "holder": "Larry D. Davis",
+      "alt": [
+        "Larry D Davis"
+      ],
+      "src": "office",
+      "quote": "departments/assessor’s-office, Team: \"Larry D. Davis / Assessor\""
+    },
+    {
+      "kind": "auditor",
+      "holder": "Todd Culp",
+      "src": "office",
+      "quote": "auditors-office: \"Todd Culp / Madison County Auditor\""
+    },
+    {
+      "kind": "clerk",
+      "holder": "Linda S Smith",
+      "src": "office",
+      "quote": "departments/clerk-of-the-circuit-court: \"Linda S Smith, Madison County Clerk\""
+    },
+    {
+      "kind": "coroner",
+      "holder": "Adam Matson",
+      "src": "office",
+      "quote": "departments/coroner's-office, Team: \"Adam Matson / Coroner of Health & Environment\"; Contact: \"Coroner & Chair of Health & Environment ... amatson@madisoncounty.in.gov\""
+    },
+    {
+      "kind": "recorder",
+      "holder": "Angie Abel",
+      "alt": [
+        "Angela (Angie) Abel"
+      ],
+      "src": "office",
+      "quote": "recorders-office: \"Angie Abel / Madison County Recorder\""
+    },
+    {
+      "kind": "sheriff",
+      "holder": "John Beeman",
+      "alt": [
+        "John L Beeman"
+      ],
+      "src": "office",
+      "quote": "departments/sheriff's-office, Team: \"John Beeman / Sheriff\""
+    },
+    {
+      "kind": "surveyor",
+      "holder": "Ken Kocinski",
+      "src": "office",
+      "quote": "surveyors-office, Team: \"Ken Kocinski / County Surveyor\""
+    },
+    {
+      "kind": "treasurer",
+      "holder": "Dan Girt",
+      "src": "office",
+      "quote": "departments/treasurer's-office, Team: \"Dan Girt / Treasurer\""
+    },
+    {
+      "kind": "prosecutor",
+      "holder": "Rodney J. Cummings",
+      "alt": [
+        "Rodney Cummings"
+      ],
+      "src": "prosecutor"
+    }
+  ],
+  "namesakes": [
+    {
+      "name": "Larry Davis",
+      "id": "7cf4ed53-3201-48f0-97ab-096e6f579b22",
+      "why": "2026 Louisiana U.S. House District 6 candidate, not the Madison County IN assessor"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "fips": "18131",
+  "county": "Pulaski",
+  "read": "2026-11-28",
+  "website": "https://pulaskionline.org",
+  "sources": {
+    "note": "pulaskicounty.in.gov answered HTTP 522 (connection timed out) on 2026-11-28; the county's own site is pulaskionline.org (staff addresses @pulaskicounty.in.gov)",
+    "commissioners": "pulaskionline.org/department/county-commissioners/: \"John M. “Mike” McClure Vice-President, District 3\", \"Jennifer “Jenny” Knebel Member, District 1\", \"Donald “Don” Street, Jr. President, District 2\"",
+    "council": "pulaskionline.org/department/county-council/: \"Michael T. Tiede Vice-President, District 4\", \"Brad Bonnell District 1\", \"Jeffery K. “Jeff” Richwine District 2\", \"Albert J. “A.J.” Gutwein at-large\", \"Tim A. Overmyer at-large\", \"Ken Boswell District 3\", \"Sheila Hazemi President, at-large\"",
+    "office": "the office's own page, pulaskionline.org/department/<office>/, whose People block names the officeholder with the title",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"59th Judicial Circuit ( Pulaski County) / Prosecutor: Kelly M. Gaumer\""
+  },
+  "seats": [
+    { "kind": "commissioner", "district": "1", "holder": "Jennifer “Jenny” Knebel", "alt": ["Jenny Halleck Knebel", "Jenny Knebel"], "src": "commissioners" },
+    { "kind": "commissioner", "district": "2", "holder": "Donald “Don” Street, Jr.", "alt": ["Donald (Don) Street, Jr.", "Don Street"], "src": "commissioners" },
+    { "kind": "commissioner", "district": "3", "holder": "John M. “Mike” McClure", "alt": ["John Mike McClure", "Mike McClure"], "src": "commissioners" },
+    { "kind": "council", "district": "1", "holder": "Brad Bonnell", "alt": ["Bradley J Bonnell"], "src": "council" },
+    { "kind": "council", "district": "2", "holder": "Jeffery K. “Jeff” Richwine", "alt": ["Jeffery K Richwine"], "src": "council" },
+    { "kind": "council", "district": "3", "holder": "Ken Boswell", "how": "appointed", "src": "council",
+      "quote": "the council page reads \"Ken Boswell District 3\". The 2022 election data list three winners in District 3 (Jerome C Locke; Robert M \"Bob\" Keller Jr.; Josh Stacy) and none is on the page. The page does not say when Boswell took the seat or why." },
+    { "kind": "council", "district": "4", "holder": "Michael T. Tiede", "alt": ["Michael Troy \"Big Mike\" Tiede"], "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Albert J. “A.J.” Gutwein", "alt": ["Albert AJ Gutwein"], "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Tim A. Overmyer", "alt": ["Tim Overmyer"], "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Sheila Hazemi", "alt": ["Sheila Hazemi Jimenez"], "src": "council" },
+    { "kind": "assessor", "holder": "Theresa Calloway", "how": "appointed", "src": "office",
+      "quote": "/assessors-office/: \"Theresa Calloway\" / \"Assessor\"; the 2022 winner was Lorena (Holly) VanDerAa, who is not on the page. Calloway is also the 2026-11-03 winner. The page does not say why VanDerAa left." },
+    { "kind": "auditor", "holder": "Teresa Bryant", "alt": ["Teresa Lynn Bryant"], "src": "office", "quote": "/auditors-office/: \"Teresa Bryant\" / \"Auditor\"" },
+    { "kind": "clerk", "holder": "JoLynn Behny", "src": "office", "quote": "/clerk-of-courts/: \"JoLynn Behny\" / \"Clerk\"" },
+    { "kind": "coroner", "holder": "Jennifer Johns", "how": "appointed", "src": "office",
+      "quote": "/coroner/: \"Jennifer Johns\" / \"Coroner\"; the 2022 winner was Jon Maxwell Frain, who is not on the page. Johns is also the 2026-11-03 winner. The page does not say why Frain left." },
+    { "kind": "recorder", "holder": "Marsha Tetzloff", "alt": ["Marsha A Tetzloff"], "src": "office", "quote": "/recorders-office/: \"Marsha Tetzloff\" / \"Recorder\"" },
+    { "kind": "sheriff", "holder": "Chris Schramm", "alt": ["Chris R Schramm", "Chris R. Schramm"], "src": "office", "quote": "/sheriffs-office/: \"Chris Schramm\" / \"Sheriff\"" },
+    { "kind": "surveyor", "holder": "Jennifer Keller", "alt": ["Jenny Weaver-Keller"], "src": "office", "quote": "/surveyors-office-drainage-board/: \"Jennifer Keller\" / \"Surveyor\" (the 2022 and 2026 ballot name is Jenny Weaver-Keller)" },
+    { "kind": "treasurer", "holder": "Laura Wheeler", "src": "office", "quote": "/treasurers-office/: \"Laura Wheeler\" / \"Treasurer\"" },
+    { "kind": "prosecutor", "holder": "Kelly M. Gaumer", "src": "prosecutor" }
+  ]
+}

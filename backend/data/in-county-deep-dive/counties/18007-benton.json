@@ -1,0 +1,167 @@
+{
+  "fips": "18007",
+  "county": "Benton",
+  "read": "2026-11-28",
+  "website": "https://www.bentoncounty.in.gov",
+  "sources": {
+    "commissioners": "bentoncounty.in.gov/county-commisioners: \"DIST. I Shawn Leuck Commissioner ... sleuck@bentoncounty.in.gov\", \"DIST. II John Gick Commissioner\", \"DIST. III Phil McGinnis President\"",
+    "council": "bentoncounty.in.gov/county-council: \"DIST. I: Center North, Center West, Richland, Union & York Angela Glotzbach (R)\", \"DIST II: Center East, Center South, Gilboa & Pine Katrina M. Schutter (R)\", \"DIST III: Grant, Hickory Grove & Oak Grove South, Parish Grove Jacqueline Steinmetz (R)\", \"DIST IV: Bolivar, Oak Grove North James K. Schoen (R)\", \"COUNCIL MEMBER AT LARGE Ron Shoup (R)\", \"COUNCIL MEMBER AT LARGE Brent Cox (R)\", \"COUNCIL MEMBER AT LARGE Lori Cyr (R)\"",
+    "office": "the office's own page, bentoncounty.in.gov/department/<office>, which names the officeholder with the office title",
+    "sheriffstaff": "bentoncounty.in.gov/staff-sherrifs-department-and-jail (\"OUR STAFF\"): \"Sheriff John Cox\"",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"76th Judicial Circuit ( Benton County) / Prosecutor: Rex Kepner\""
+  },
+  "omit": [
+    {
+      "kind": "coroner",
+      "why": "The 2024 winner, David Pitstick, is named on no county page read 2026-11-28. The sheriff's staff page (bentoncounty.in.gov/staff-sherrifs-department-and-jail) lists \"Coroner Matt Rosenbarger\", but that line was already on the page in the archive.org copy of 2024-01-01 (beside a sheriff, Don Munson, who has since left), so it looks stale. The State Coroners Training Board directory (in.gov/ctb/coroners-directory) also names \"Benton Matt Rosenbarger\", who did not win the seat, so rule 8 does not apply. Tried: every department page, the government/about/health/voter pages, the sheriff staff page and its archive.org history; the coroner URLs 404."
+    }
+  ],
+  "seats": [
+    {
+      "kind": "commissioner",
+      "district": "1",
+      "holder": "Shawn Leuck",
+      "alt": [
+        "Shawn P Leuck"
+      ],
+      "how": "appointed",
+      "src": "commissioners",
+      "quote": "the commissioners page reads \"DIST. I Shawn Leuck Commissioner\"; the 2022 winner was John E. Fields, who is named on no county page read. Leuck also won the seat on 2026-11-03. No page states why Fields left or when Leuck took the seat"
+    },
+    {
+      "kind": "commissioner",
+      "district": "2",
+      "holder": "John Gick",
+      "alt": [
+        "John Phillip Gick"
+      ],
+      "src": "commissioners"
+    },
+    {
+      "kind": "commissioner",
+      "district": "3",
+      "holder": "Phil McGinnis",
+      "alt": [
+        "Phil Mcginnis"
+      ],
+      "src": "commissioners"
+    },
+    {
+      "kind": "council",
+      "district": "1",
+      "holder": "Angela Glotzbach",
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "2",
+      "holder": "Katrina M. Schutter",
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "3",
+      "holder": "Jacqueline Steinmetz",
+      "alt": [
+        "Jackie Steinmetz"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "4",
+      "holder": "James K. Schoen",
+      "alt": [
+        "James K Schoen"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Ron Shoup",
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Brent Cox",
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Lori Cyr",
+      "src": "council"
+    },
+    {
+      "kind": "assessor",
+      "holder": "Kelly Balensiefer",
+      "alt": [
+        "KELLY J BALENSIEFER"
+      ],
+      "src": "office",
+      "quote": "department/assessor: \"Kelly Balensiefer, Assessor\""
+    },
+    {
+      "kind": "auditor",
+      "holder": "Beth Budreau",
+      "src": "office",
+      "quote": "department/auditor: \"Beth Budreau, Auditor\""
+    },
+    {
+      "kind": "clerk",
+      "holder": "Jennifer Greenberg",
+      "src": "office",
+      "quote": "department/county-clerk: \"Jennifer Greenberg, Clerk of the Circuit Court\""
+    },
+    {
+      "kind": "recorder",
+      "holder": "Glenda Wallpe",
+      "alt": [
+        "Glenda L. Wallpe"
+      ],
+      "src": "office",
+      "quote": "department/recorder: \"Glenda Wallpe, Recorder\""
+    },
+    {
+      "kind": "sheriff",
+      "holder": "John Cox",
+      "alt": [
+        "John K. Cox"
+      ],
+      "src": "sheriffstaff"
+    },
+    {
+      "kind": "surveyor",
+      "holder": "Dave Fisher",
+      "alt": [
+        "DAVID FISHER (DAVE)",
+        "David Fisher"
+      ],
+      "src": "office",
+      "quote": "department/surveyor: \"Dave Fisher, Surveyor\""
+    },
+    {
+      "kind": "treasurer",
+      "holder": "Niccole McGinnis",
+      "alt": [
+        "Niccole Mcginnis"
+      ],
+      "src": "office",
+      "quote": "department/treasurer: \"Niccole McGinnis, Treasurer\""
+    },
+    {
+      "kind": "prosecutor",
+      "holder": "Rex Kepner",
+      "src": "prosecutor"
+    }
+  ],
+  "namesakes": [
+    {
+      "name": "Brent Cox",
+      "id": "1c609723-670d-4001-924e-10d1d86eb33f",
+      "why": "Georgia State Representative"
+    }
+  ]
+}

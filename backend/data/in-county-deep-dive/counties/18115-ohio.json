@@ -1,0 +1,179 @@
+{
+  "fips": "18115",
+  "county": "Ohio",
+  "read": "2026-11-28",
+  "website": "https://ohiocountyin.gov",
+  "sources": {
+    "commissioners": "ohiocountyin.gov/wp-content/uploads/2026/06/Auditor-Office_20260526_152003.pdf (scanned commissioners' minutes; read as a rendered image; the commissioners page itself names no one): \"BE IT REMEMBERED THAT THE OHIO COUNTY COMMISSIONERS met on Monday, May 18, 2026 at 9:00 AM. Those in attendance were Commissioner President Connie Brown, Commissioner Shane Koons: ... Auditor Kelli S. Vest; ABSENT: Michael Hoffman\"; the 2025-12-15 minutes (uploads/2026/02/dec15.pdf): \"Those in attendance were Commissioner's President Connie Brown, Commissioners Michael Hoffman & Shane Koons\"",
+    "council": "ohiocountyin.gov/county-council/: \"Charles R. Cleary Jr\", \"Myron Dennis\", \"Chris Flood\", \"Stephen Foote\", \"Don Grace\", \"Deborah Thomason\", \"Yvonne Walton\" (no districts given; districts are the ones each won)",
+    "office": "the office's own page on ohiocountyin.gov, which names the officeholder",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"7th Judicial Circuit ( Dearborn and Ohio Counties) / Prosecutor: Lynn M. Deddens\""
+  },
+  "seats": [
+    {
+      "kind": "commissioner",
+      "district": "1",
+      "holder": "Michael Hoffman",
+      "alt": [
+        "Michael \"Bill\" Hoffman",
+        "Michael William Billy Hoffman"
+      ],
+      "src": "commissioners"
+    },
+    {
+      "kind": "commissioner",
+      "district": "2",
+      "holder": "Shane Koons",
+      "src": "commissioners",
+      "quote": "the 2024 election title is \"County Commissioner\" with no district; Ohio County has three commissioner districts and the other two are District 1 (Hoffman) and District 3 (Brown), so this is the District 2 seat"
+    },
+    {
+      "kind": "commissioner",
+      "district": "3",
+      "holder": "Connie Brown",
+      "alt": [
+        "Connie J Brown"
+      ],
+      "src": "commissioners"
+    },
+    {
+      "kind": "council",
+      "district": "1",
+      "holder": "Deborah Thomason",
+      "alt": [
+        "Deborah K Thomason",
+        "Deborah Kay Thomason"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "2",
+      "holder": "Chris Flood",
+      "alt": [
+        "Christopher D Flood"
+      ],
+      "src": "council",
+      "quote": "the 2022 election title is \"Ohio County Council\" with no district; with Districts 1, 3 and 4 held by Thomason, Grace and Dennis, this is the District 2 seat. show.mjs also lists a second \"council ?\" row with no 2022/2024 holder and 2027 winner \"Chris Flood\" — that is this same District 2 seat's 2026 race, not an eighth seat, so it has no row here"
+    },
+    {
+      "kind": "council",
+      "district": "3",
+      "holder": "Don Grace",
+      "alt": [
+        "Donald L Grace",
+        "Don Lynn Grace"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "4",
+      "holder": "Myron Dennis",
+      "alt": [
+        "MYRON G DENNIS"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Yvonne Walton",
+      "src": "council",
+      "quote": "2024 \"Ohio County Council\" race with three winners: the three at-large seats"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Charles R. Cleary Jr",
+      "alt": [
+        "Charles Ray Cleary Jr.",
+        "Chaz Cleary"
+      ],
+      "src": "council",
+      "quote": "2024 \"Ohio County Council\" race with three winners: the three at-large seats; the 2026-05-18 commissioners' minutes name him \"Council President Chaz Cleary\""
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Stephen Foote",
+      "alt": [
+        "stephen l foote"
+      ],
+      "src": "council",
+      "quote": "2024 \"Ohio County Council\" race with three winners: the three at-large seats"
+    },
+    {
+      "kind": "assessor",
+      "holder": "Deedee Brown",
+      "src": "office",
+      "quote": "assessor/: \"Deedee Brown , Assessor\""
+    },
+    {
+      "kind": "auditor",
+      "holder": "Kelli S. Vest",
+      "alt": [
+        "Kelli S Vest",
+        "Kelli Vest"
+      ],
+      "how": "appointed",
+      "src": "office",
+      "quote": "auditor/: \"Contact: Kelli S. Vest\" and \"Media Contact: Kelli Vest, Ohio County Auditor\"; the commissioners' minutes of 2025-12-15 and 2026-05-18 are attested \"Kelli S. Vest, Auditor\". The 2022 winner, Amy R Hochstrasser, is not named; no page read says why she left. Vest also won the seat on 2026-11-03"
+    },
+    {
+      "kind": "clerk",
+      "holder": "Kristie Cate",
+      "src": "office",
+      "quote": "clerk/: \"Clerk: Kristie Cate\""
+    },
+    {
+      "kind": "coroner",
+      "holder": "Cody Miller",
+      "alt": [
+        "Cody A Miller"
+      ],
+      "src": "office",
+      "quote": "coroner/: \"Contact: Cody Miller\""
+    },
+    {
+      "kind": "recorder",
+      "holder": "Vickie Monroe",
+      "alt": [
+        "Victoria L Monroe"
+      ],
+      "src": "office",
+      "quote": "recorder/: \"Contact: Vickie Monroe\""
+    },
+    {
+      "kind": "sheriff",
+      "holder": "Tom Baxter",
+      "alt": [
+        "Thomas H Baxter"
+      ],
+      "src": "office",
+      "quote": "sheriffs-office/: \"Sheriff: Tom Baxter\""
+    },
+    {
+      "kind": "surveyor",
+      "holder": "Wayne Stahl",
+      "src": "office",
+      "quote": "surveyor/: \"Surveyor: Wayne Stahl\""
+    },
+    {
+      "kind": "treasurer",
+      "holder": "Melinda Smith",
+      "alt": [
+        "Melinda S Smith"
+      ],
+      "src": "office",
+      "quote": "treasurer/: \"Contact: Melinda Smith\""
+    },
+    {
+      "kind": "prosecutor",
+      "holder": "Lynn M. Deddens",
+      "src": "prosecutor",
+      "existing_id": "318270fc-1940-5d20-ba85-0baac30ed882",
+      "note": "Dearborn and Ohio counties share the 7th Judicial Circuit prosecutor: the same person as the Dearborn row CC_0543 created"
+    }
+  ]
+}

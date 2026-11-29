@@ -1,0 +1,183 @@
+{
+  "fips": "18087",
+  "county": "Lagrange",
+  "read": "2026-11-28",
+  "website": "https://www.lagrangecounty.org",
+  "sources": {
+    "commissioners": "lagrangecounty.org/commissioners: \"Terry Martin / R - North District\", \"Peter Cook / R - South District\", \"Kevin Myers / R - Middle District\" (the page names the districts North/Middle/South; the election records them as 1/2/3, and each person sits in the district number they won: Martin 1, Myers 2, Cook 3)",
+    "council": "lagrangecounty.org/council: \"Jeff Campos / R - District 1\", \"Ryan Riegsecker / R - District 2\", \"Harold Gingerich / R - District 3\", \"Jim Young / R - District 4\", \"Jeff Brill / R - At Large\", \"Karen Eagleson / R - At Large\", \"Mike Strawser / R - At Large\"",
+    "office": "the office's own page, lagrangecounty.org/department/index.php?structureid=N, whose Contact Us block names the officeholder and title",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"35th Judicial Circuit ( LaGrange County) / Prosecutor: Travis Glick\""
+  },
+  "seats": [
+    {
+      "kind": "commissioner",
+      "district": "1",
+      "holder": "Terry Martin",
+      "alt": [
+        "Terry A. Martin Jr."
+      ],
+      "src": "commissioners"
+    },
+    {
+      "kind": "commissioner",
+      "district": "2",
+      "holder": "Kevin Myers",
+      "alt": [
+        "Kevin R Myers"
+      ],
+      "src": "commissioners"
+    },
+    {
+      "kind": "commissioner",
+      "district": "3",
+      "holder": "Peter Cook",
+      "alt": [
+        "Peter A Cook"
+      ],
+      "src": "commissioners"
+    },
+    {
+      "kind": "council",
+      "district": "1",
+      "holder": "Jeff Campos",
+      "alt": [
+        "Jeffrey A. Campos"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "2",
+      "holder": "Ryan Riegsecker",
+      "alt": [
+        "Ryan J. Riegsecker"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "3",
+      "holder": "Harold Gingerich",
+      "alt": [
+        "Harold D. Gingerich"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "4",
+      "holder": "Jim Young",
+      "alt": [
+        "James R. Young"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Jeff Brill",
+      "alt": [
+        "Jeffrey L Brill"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Karen Eagleson",
+      "alt": [
+        "Karen S Eagleson"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Mike Strawser",
+      "alt": [
+        "Michael G Strawser"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "assessor",
+      "holder": "Kim Fairchild",
+      "how": "appointed",
+      "src": "office",
+      "quote": "structureid=34 (Assessor), Contact Us: \"Kim Fairchild, Assessor\"; the 2022 winner, Patricia (Pat) Monroe, is not named. The page does not say why she left. Fairchild also won the seat on 2026-11-03"
+    },
+    {
+      "kind": "auditor",
+      "holder": "Kathryn Hopper",
+      "alt": [
+        "Kathy Hopper"
+      ],
+      "src": "office",
+      "quote": "structureid=21: \"Kathryn Hopper, Auditor\""
+    },
+    {
+      "kind": "clerk",
+      "holder": "Kimberley Johnson",
+      "alt": [
+        "Kimberley (Kim) Johnson"
+      ],
+      "src": "office",
+      "quote": "structureid=60: \"Kimberley Johnson, County Clerk\""
+    },
+    {
+      "kind": "coroner",
+      "holder": "Jeremy Hoover",
+      "alt": [
+        "Jeremy R Hoover"
+      ],
+      "src": "office",
+      "quote": "structureid=17: \"Jeremy Hoover, Coroner\""
+    },
+    {
+      "kind": "recorder",
+      "holder": "Sheila Getz",
+      "alt": [
+        "Sheila J Getz"
+      ],
+      "src": "office",
+      "quote": "structureid=38: \"Sheila Getz, Recorder\""
+    },
+    {
+      "kind": "sheriff",
+      "holder": "Tracy Harker",
+      "src": "office",
+      "quote": "structureid=27: \"Tracy Harker, Sheriff\""
+    },
+    {
+      "kind": "surveyor",
+      "holder": "Zachary Holsinger",
+      "src": "office",
+      "quote": "structureid=14: \"Zachary Holsinger, Surveyor\""
+    },
+    {
+      "kind": "treasurer",
+      "holder": "Connie J. Brower",
+      "alt": [
+        "Connie Brower"
+      ],
+      "src": "office",
+      "quote": "structureid=47: \"Connie J. Brower, Treasurer\""
+    },
+    {
+      "kind": "prosecutor",
+      "holder": "Travis Glick",
+      "alt": [
+        "Travis J. Glick"
+      ],
+      "src": "prosecutor"
+    }
+  ],
+  "namesakes": [
+    {
+      "name": "Kevin Myers",
+      "id": "985ae648-b4d2-52f1-bf96-13eb3247be86",
+      "why": "Clinton County IN Commissioner District 2 (CC_0543); one person cannot be commissioner in two counties"
+    }
+  ]
+}

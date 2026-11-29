@@ -1,0 +1,146 @@
+{
+  "fips": "18051",
+  "county": "Gibson",
+  "read": "2026-11-28",
+  "website": "https://gibsoncounty-in.gov",
+  "sources": {
+    "commissioners": "gibsoncounty-in.gov/commissioners/: \"Nick Burns, President 2026\", \"District 1 Nick Burns\", \"District 2 Ken Montgomery\", \"District 3 Chuck Lewis\"",
+    "council": "gibsoncounty-in.gov/council/: \"The three at large members are Mike Stilwell, Derek McGraw and Craig Schafer. The four members from the four districts are Bob Schleter from the east, Jeremy Overton form the South, Hannah Whitehead from the Princeton area, and Jay Riley from the North.\" (districts named by area, not number; numbers are the ones each won)",
+    "office": "the office's own page on gibsoncounty-in.gov (/assessor/, /auditor/, /clerk/, /coroner/, /recorder/, /sheriff/, /surveyor/, /treasurer/), which names the officeholder",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"66th Judicial Circuit ( Gibson County) / Prosecutor: Michael R. Cochren\""
+  },
+  "seats": [
+    {
+      "kind": "commissioner",
+      "district": "1",
+      "holder": "Nick Burns",
+      "src": "commissioners"
+    },
+    {
+      "kind": "commissioner",
+      "district": "2",
+      "holder": "Ken Montgomery",
+      "src": "commissioners"
+    },
+    {
+      "kind": "commissioner",
+      "district": "3",
+      "holder": "Chuck Lewis",
+      "src": "commissioners"
+    },
+    {
+      "kind": "council",
+      "district": "1",
+      "holder": "Jay Riley",
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "2",
+      "holder": "Hannah Whitehead",
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "3",
+      "holder": "Bob Schleter",
+      "alt": [
+        "Robert Schleter"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "4",
+      "holder": "Jeremy Overton",
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Derek McGraw",
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Mike Stilwell",
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Craig Schafer",
+      "src": "council"
+    },
+    {
+      "kind": "assessor",
+      "holder": "Kim Beadle",
+      "src": "office",
+      "quote": "/assessor/: \"Gibson County Assessor Kim Beadle:\""
+    },
+    {
+      "kind": "auditor",
+      "holder": "Mike Watkins",
+      "src": "office",
+      "quote": "/auditor/: \"Mike Watkins is the Auditor.\""
+    },
+    {
+      "kind": "clerk",
+      "holder": "Sherri Smith",
+      "src": "office",
+      "quote": "/clerk/: \"Sherri Smith, Clerk\""
+    },
+    {
+      "kind": "coroner",
+      "holder": "Barrett Doyle",
+      "alt": [
+        "Barrett W. Doyle"
+      ],
+      "src": "office",
+      "quote": "/coroner/: \"Coroner - Barrett Doyle\""
+    },
+    {
+      "kind": "recorder",
+      "holder": "Tim Schurmeier",
+      "alt": [
+        "Tim R. Schurmeier"
+      ],
+      "src": "office",
+      "quote": "/recorder/: \"Gibson County Recorder TIM SCHURMEIER\""
+    },
+    {
+      "kind": "sheriff",
+      "holder": "Bruce Vanoven",
+      "src": "office",
+      "quote": "/sheriff/: \"Sherrif Bruce Vanoven\""
+    },
+    {
+      "kind": "surveyor",
+      "holder": "Scott Martin",
+      "alt": [
+        "Scott A Martin"
+      ],
+      "src": "office",
+      "quote": "/surveyor/: \"2017 - Present Scott Martin\""
+    },
+    {
+      "kind": "treasurer",
+      "holder": "Mary Ann O'Neal",
+      "src": "office",
+      "quote": "/treasurer/: \"Contact Mary Ann O'Neal Email Gibson County Treasurer's Office\""
+    },
+    {
+      "kind": "prosecutor",
+      "holder": "Michael R. Cochren",
+      "src": "prosecutor"
+    }
+  ],
+  "namesakes": [
+    {
+      "name": "Scott Martin",
+      "id": "eaa3ec00-e35a-408b-af70-eff73ee5fc27",
+      "why": "Pennsylvania State Senator, not the Gibson County IN official"
+    }
+  ]
+}

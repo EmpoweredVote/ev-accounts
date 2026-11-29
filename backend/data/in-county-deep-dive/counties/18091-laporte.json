@@ -1,0 +1,33 @@
+{
+  "fips": "18091", "county": "Laporte", "read": "2026-11-28", "website": "https://laporteco.in.gov",
+  "sources": {
+    "commissioners": "laporteco.in.gov/boards-commissions/board-of-commissioners/: \"Steve Holifield (R), President, Commissioner / District 2\", \"Connie Gramarossa (R), Vice-President, Commissioner / District 1\", \"Joe Haney (R), Member, Commissioner – 2021 / District 3\"",
+    "council": "laporteco.in.gov/boards-commissions/county-council/: \"Adam Koronka, President / At Large\", \"Brett Kessler, Vice President / At Large\", \"Justin Kiel, Member / District 1\", \"Jennifer Heath, Member / District 2\", \"Mark Yagelski, Member / District 3\", \"Jimmy Pressell III, Member / District 4\", \"Mike Mollenhauer, Member / At Large\"",
+    "minutes": "laporteco.in.gov/wp-content/uploads/2026/11/Council-Minutes-10-26-2026.pdf (scanned; read as a rendered image): \"LAPORTE COUNTY COUNCIL REGULAR MEETING October 26th, 2026 ... ROLL CALL\" table: \"Heath | Kessler | Kiel | Koronka | Mollenhauer | Pressel | Yagelski / Present X X X X X X X / Total 7\"",
+    "officials": "laporteco.in.gov/boards-commissions/elected-positions/elected-officials/: \"Assessor / Michael Schultz\", \"Auditor / Michael Rosenbaum\", \"Clerk of Circuit Court / Heather Stevens\", \"Coroner / Lynn Swanson\", \"Recorder / Elzbieta Bilderback\", \"Sheriff / Ron Heeg\", \"Surveyor / John Matwyshyn\", \"Treasurer / Dan Barenie\" (⚠ this page still lists \"Council / Randall Novak\"; the council page and the 2026-10-26 roll call show Jennifer Heath instead, so its council list is stale)",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"32nd Judicial Circuit ( LaPorte County) / Prosecutor: Sean Fagan\""
+  },
+  "seats": [
+    { "kind": "commissioner", "district": "1", "holder": "Connie Gramarossa", "src": "commissioners" },
+    { "kind": "commissioner", "district": "2", "holder": "Steve Holifield", "src": "commissioners" },
+    { "kind": "commissioner", "district": "3", "holder": "Joe Haney", "src": "commissioners" },
+    { "kind": "council", "district": "1", "holder": "Justin Kiel", "src": "council" },
+    { "kind": "council", "district": "2", "holder": "Jennifer Heath", "alt": ["Jennifer \"Jenny\" Heath"], "how": "appointed", "src": "council",
+      "quote": "council page: \"Jennifer Heath, Member / District 2\"; she answers the roll at the 2026-10-26 council meeting (before the 2026 election), so she held the seat before winning it on 2026-11-03. The 2022 winner, Randy Novak, is not on the council page or the roll; no page read says why he left" },
+    { "kind": "council", "district": "3", "holder": "Mark Yagelski", "alt": ["Mark S. Yagelski"], "src": "council" },
+    { "kind": "council", "district": "4", "holder": "Jimmy Pressell III", "alt": ["Jim Pressell III"], "how": "appointed", "src": "council",
+      "quote": "council page: \"Jimmy Pressell III, Member / District 4\"; the elected-officials page lists \"Council / Jim Pressell III\". The 2022 winner, Mike Rosenbaum, was elected county auditor in 2024 (the elected-officials page: \"Auditor / Michael Rosenbaum\")" },
+    { "kind": "council", "district": "At Large", "holder": "Brett Kessler", "alt": ["Brett H. Kessler"], "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Mike Mollenhauer", "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Adam Koronka", "src": "council" },
+    { "kind": "assessor", "holder": "Michael Schultz", "alt": ["Mike Schultz"], "src": "officials" },
+    { "kind": "auditor", "holder": "Michael Rosenbaum", "alt": ["Mike Rosenbaum"], "src": "officials" },
+    { "kind": "clerk", "holder": "Heather Stevens", "src": "officials" },
+    { "kind": "coroner", "holder": "Lynn Swanson", "src": "officials" },
+    { "kind": "recorder", "holder": "Elzbieta Bilderback", "alt": ["Elzbieta (Ela) Bilderback"], "src": "officials" },
+    { "kind": "sheriff", "holder": "Ron Heeg", "src": "officials" },
+    { "kind": "surveyor", "holder": "John Matwyshyn", "src": "officials" },
+    { "kind": "treasurer", "holder": "Dan Barenie", "src": "officials" },
+    { "kind": "prosecutor", "holder": "Sean Fagan", "src": "prosecutor" }
+  ]
+}

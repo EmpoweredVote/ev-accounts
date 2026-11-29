@@ -1,0 +1,43 @@
+{
+  "fips": "18009",
+  "county": "Blackford",
+  "read": "2026-11-28",
+  "website": "https://www.blackfordcounty.com",
+  "sources": {
+    "commissioners": "blackfordcounty.com/211/County-Commissioners: \"Members John Lancaster , President / Dan Borgenheimer , Vice President / Laura Coons , Member\" (the page gives no districts; each district is the one the member won in 2022 or 2024)",
+    "council": "blackfordcounty.com/212/County-Council: \"Members Jack Beckley , County Council President / Ryan Goodspeed , County Council Vice President / Fred Tobey , County Council Member / Casey Dick , County Council Member / Kyle Lechien , County Council Member / Jim Weiseman , County Council Member / Patrick Cale , County Council Member\"; \"Staff Lisa Simmons , Auditor/Secretary to Council\" (the page gives no districts)",
+    "auditor": "blackfordcounty.com/212/County-Council: \"Lisa Simmons , Auditor/Secretary to Council\"; /211/County-Commissioners: \"Lisa Simmons , Auditor/Secretary to Commissioners\"",
+    "recorder": "blackfordcounty.com/213/Recorder: \"Chris Landis Blackford County Recorder\"",
+    "sheriff": "blackfordcounty.com/207/Sheriffs-Office: \"Sheriff Jim Heflin\"",
+    "coroner": "blackfordcounty.com/m/directory/department?did=37 (Coroner): \"Zach Crouch Coroner\"",
+    "surveyor": "blackfordcounty.com/198/Planning-Zoning (Area Plan Commission members): \"Paul Schriver, by virtue of his office, Surveyor is automatically an APC member\"",
+    "courts_directory": "NOT NAMED on any county page read 2026-11-28 (the county site search finds only a March 2025 directory entry, directory.aspx?eid=28 \"Kimberly Pitts\", which now returns 404); seated because the seat's 2024 winner is named by the Indiana courts directory, in.gov/courts/files/court-directory.pdf (\"Directory of Courts & Clerks in Indiana\", linked from in.gov/courts/local/blackford-county \"Find contacts\"): \"Blackford County Clerk's Office Kimberly Pitts, Clerk 110 W. Washington\"",
+    "elections": "NOT NAMED on any county page read 2026-11-28 (the assessor page and directory name no one; the site search finds only a March 2025 directory entry, directory.aspx?eid=36 \"Sheila Hyer\", which now returns 404); seated on the election record alone: the 2022 winner, re-elected 2026-11-03",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"71st Judicial Circuit ( Blackford County) / Prosecutor: Joelle Freiburger\""
+  },
+  "omit": [
+    { "kind": "treasurer", "why": "The 2024 winner, Amanda (Light) Leas, is named on no county page read 2026-11-28: the treasurer page (/214/Treasurer) names no one, the staff directory lists only the coroner, courthouse security and EMA, and the site search for \"Leas\", \"Amanda\" and \"Treasurer\" finds no person. archive.org has no 2026 copy of the treasurer page. No statewide list in rule 8 covers treasurers, and she was not on the 2026 ballot, so rule 5 does not apply." }
+  ],
+  "seats": [
+    { "kind": "commissioner", "district": "1", "holder": "Dan Borgenheimer", "src": "commissioners" },
+    { "kind": "commissioner", "district": "2", "holder": "Laura Coons", "alt": ["Laura Pierce Coons"], "src": "commissioners" },
+    { "kind": "commissioner", "district": "3", "holder": "John Lancaster", "alt": ["John A Lancaster"], "src": "commissioners" },
+    { "kind": "council", "district": "1", "holder": "Fred Tobey", "src": "council" },
+    { "kind": "council", "district": "2", "holder": "Jim Weiseman", "how": "appointed", "src": "council",
+      "quote": "the council page lists \"Jim Weiseman , County Council Member\"; the 2022 District 2 winner, Dan Borgenheimer, won commissioner District 1 in 2024 and is listed on the commissioners page. Weiseman is the only member who did not win a council seat, and the other six all sit in the seats they won, so he holds District 2 (the page itself gives no districts). No page states when he took the seat" },
+    { "kind": "council", "district": "3", "holder": "Patrick Cale", "src": "council" },
+    { "kind": "council", "district": "4", "holder": "Kyle Lechien", "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Jack Beckley", "alt": ["Jack D Beckley"], "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Casey Dick", "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Ryan Goodspeed", "alt": ["Ryan C Goodspeed"], "src": "council" },
+    { "kind": "assessor", "holder": "Sheila Hyer", "src": "elections" },
+    { "kind": "auditor", "holder": "Lisa Simmons", "alt": ["Lisa Flint Simmons"], "how": "appointed", "src": "auditor",
+      "quote": "the council and commissioners pages both list \"Lisa Simmons , Auditor/Secretary to ...\"; the 2022 winner was Sharon L Hartley, who is named on no county page read. Lisa Flint Simmons also won the office on 2026-11-03. No page states why Hartley left or when Simmons took the office" },
+    { "kind": "clerk", "holder": "Kimberly Pitts", "src": "courts_directory" },
+    { "kind": "coroner", "holder": "Zach Crouch", "src": "coroner" },
+    { "kind": "recorder", "holder": "Chris Landis", "src": "recorder" },
+    { "kind": "sheriff", "holder": "Jim Heflin", "src": "sheriff" },
+    { "kind": "surveyor", "holder": "Paul Schriver", "src": "surveyor" },
+    { "kind": "prosecutor", "holder": "Joelle Freiburger", "src": "prosecutor" }
+  ]
+}

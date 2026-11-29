@@ -1,0 +1,32 @@
+{
+  "fips": "18065", "county": "Henry", "read": "2026-11-28", "website": "https://www.henrycounty.in.gov",
+  "sources": {
+    "commissioners": "henrycounty.in.gov/277/Commissioners-Office: \"Steve Dellinger, Middle District\", \"Susan Huhn, Southern District\", \"Joe Wiley, Northern District\"",
+    "council": "henrycounty.in.gov/257/County-Council (table Member/District/Party/Phone/term): \"1st Kenon Gray R\", \"2nd Mike Regner R\", \"3rd Shannon Thom R\", \"4th Bobbi Plummer R 765-465-0571 January 1, 2025 to December 31, 2026\", \"At-Large Jay Davis R ... January 1, 2025 to December 31, 2028\", \"At-Large Scott Koontz R ...\", \"At-Large Chad Malicoat R\"",
+    "directory": "henrycounty.in.gov/m/directory/department?did=N (staff directory, name then title): did=6 \"Jodie Brown County Assessor\", did=7 \"Debbie Walker Henry County Auditor\", did=10 \"Jenny Grubbs Clerk of Courts\", did=11 \"Brian Clark Coroner\", did=19 \"Lisa Loveless Recorder\", did=24 \"John Sproles Sheriff\", did=20 \"Steve Rust Surveyor\", did=21 \"Bill Upchurch County Treasurer\"",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"53rd Judicial Circuit ( Henry County) / Prosecutor: Michael J. Mahoney\""
+  },
+  "seats": [
+    { "kind": "commissioner", "district": "Middle", "holder": "Steve Dellinger", "src": "commissioners" },
+    { "kind": "commissioner", "district": "Northern", "holder": "Joe Wiley", "alt": ["Joe A Wiley"], "src": "commissioners" },
+    { "kind": "commissioner", "district": "Southern", "holder": "Susan Huhn", "src": "commissioners" },
+    { "kind": "council", "district": "1", "holder": "Kenon Gray", "src": "council" },
+    { "kind": "council", "district": "2", "holder": "Mike Regner", "src": "council" },
+    { "kind": "council", "district": "3", "holder": "Shannon Thom", "src": "council" },
+    { "kind": "council", "district": "4", "holder": "Bobbi Plummer", "how": "appointed", "src": "council",
+      "quote": "the council table reads \"4th Bobbi Plummer R 765-465-0571 January 1, 2025 to December 31, 2026\"; the 2022 winner, Susan Huhn, was elected commissioner (Southern) in 2024 (commissioners page: \"Susan Huhn, Southern District\")",
+      "start": "2025-01-01", "start_quote": "\"January 1, 2025 to December 31, 2026\"" },
+    { "kind": "council", "district": "At Large", "holder": "Jay Davis", "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Scott Koontz", "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Chad Malicoat", "src": "council" },
+    { "kind": "assessor", "holder": "Jodie Brown", "src": "directory" },
+    { "kind": "auditor", "holder": "Debbie Walker", "alt": ["Debra G Walker"], "src": "directory" },
+    { "kind": "clerk", "holder": "Jenny Grubbs", "alt": ["Jennifer (Jenny) Grubbs"], "src": "directory" },
+    { "kind": "coroner", "holder": "Brian Clark", "src": "directory" },
+    { "kind": "recorder", "holder": "Lisa Loveless", "alt": ["Lisa Renee Loveless", "Lisa R. Loveless"], "src": "directory" },
+    { "kind": "sheriff", "holder": "John Sproles", "src": "directory" },
+    { "kind": "surveyor", "holder": "Steve Rust", "alt": ["Stephen L Rust"], "src": "directory" },
+    { "kind": "treasurer", "holder": "Bill Upchurch", "alt": ["Billy (Bill) Upchurch"], "src": "directory" },
+    { "kind": "prosecutor", "holder": "Michael J. Mahoney", "src": "prosecutor" }
+  ]
+}

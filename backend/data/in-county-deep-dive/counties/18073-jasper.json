@@ -1,0 +1,32 @@
+{
+  "fips": "18073", "county": "Jasper", "read": "2026-11-28", "website": "https://www.jaspercountyin.gov",
+  "sources": {
+    "commissioners": "jaspercountyin.gov/government/county-commissioners: \"Rein Bontreger, Commissioner, President\", \"Ryan Hilton, Commissioner, Vice President\", \"Craig Standish, Commissioner, Member\" (no districts on the page; districts are the ones each won)",
+    "council": "jaspercountyin.gov/government/county-council: \"Paul Norwine, 1st District\", \"Gary Fritts, 2nd District\", \"Stephen Jordan, 3rd District\", \"Jason Armold, 4th District\", \"Jacob Misch, At Large\", \"Scott Walstra, At Large\", \"Brian Moore, At Large\"",
+    "office": "the office's own page under jaspercountyin.gov/departments/, which names the officeholder",
+    "sheriff": "in.gov/sheriffs/jasper/ (linked from the county site as the Sheriff's Department): \"PATRICK M. WILLIAMSON, SR - SHERIFF\"",
+    "coroners_board": "NOT NAMED on any county page read 2026-11-28; seated because the seat's 2024 winner is named by the State Coroners Training Board list (in.gov/ctb/coroners-directory/): \"Jasper Andrew Boersma 2748 W. 1400 N. Wheatfield 46392\". The county's coroner page reads only \"CORONER Please contact the Sheriff's Department at 219-866-7344.\"",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"30th Judicial Circuit ( Jasper County) / Prosecutor: Jacob Taulman\""
+  },
+  "seats": [
+    { "kind": "commissioner", "district": "1", "holder": "Ryan Hilton", "alt": ["Ryan T Hilton"], "src": "commissioners" },
+    { "kind": "commissioner", "district": "2", "holder": "Craig Standish", "alt": ["Craig A Standish"], "src": "commissioners" },
+    { "kind": "commissioner", "district": "3", "holder": "Rein Bontreger", "alt": ["Rein O. Bontreger"], "src": "commissioners" },
+    { "kind": "council", "district": "1", "holder": "Paul Norwine", "alt": ["Paul C. Norwine"], "src": "council" },
+    { "kind": "council", "district": "2", "holder": "Gary Fritts", "src": "council" },
+    { "kind": "council", "district": "3", "holder": "Stephen Jordan", "alt": ["Steve Jordan"], "src": "council" },
+    { "kind": "council", "district": "4", "holder": "Jason Armold", "alt": ["Jason S. Armold"], "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Jacob Misch", "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Scott Walstra", "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Brian Moore", "alt": ["Brian R. Moore"], "src": "council" },
+    { "kind": "assessor", "holder": "Dawn Hoffman", "alt": ["Dawn R Hoffman"], "src": "office", "quote": "departments/assessor: \"The Office of the Jasper County Assessor (Dawn Hoffman) is responsible for ...\"" },
+    { "kind": "auditor", "holder": "Diana Boersma", "alt": ["Diana J. Boersma"], "src": "office", "quote": "departments/auditor: \"Contacts Diana Boersma Auditor\"" },
+    { "kind": "clerk", "holder": "Kara Fishburn", "src": "office", "quote": "departments/county-clerk: \"Currently holding office is Kara Fishburn, pictured to the left.\"" },
+    { "kind": "coroner", "holder": "Andrew Boersma", "alt": ["Andrew R Boersma"], "src": "coroners_board" },
+    { "kind": "recorder", "holder": "Kimberly K. Grow", "src": "office", "quote": "departments/recorder: \"The Recorder (currently Kimberly K. Grow) is elected to a four-year term\"" },
+    { "kind": "sheriff", "holder": "Patrick M. Williamson, Sr", "alt": ["Patrick M. Williamson Sr."], "src": "sheriff" },
+    { "kind": "surveyor", "holder": "Vince Urbano", "alt": ["Vince A. Urbano"], "src": "office", "quote": "departments/surveyor: \"Contacts Vince Urbano Surveyor\"" },
+    { "kind": "treasurer", "holder": "Tammy McEwan", "src": "office", "quote": "departments/treasurer: \"Contacts Tammy McEwan Treasurer\"" },
+    { "kind": "prosecutor", "holder": "Jacob Taulman", "src": "prosecutor" }
+  ]
+}

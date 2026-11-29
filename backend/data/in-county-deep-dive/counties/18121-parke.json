@@ -1,0 +1,36 @@
+{
+  "fips": "18121",
+  "county": "Parke",
+  "read": "2026-11-28",
+  "website": "https://www.in.gov/counties/parke",
+  "sources": {
+    "commissioners": "in.gov/counties/parke/county-commissioners: \"The Parke County Commissioners are:\" \"Jim Meece (765) 498-1811\", \"Dan R. Collom (765) 548-2898\", \"Bruce Hartman (765) 592-0090\" (no districts printed; each takes the district they won)",
+    "council": "in.gov/counties/parke/county-council: \"The Parke County Council members are:\" \"Roy Wrightsman, President\", \"Tom Rohr, Vice President\", \"Jack B. Butler\", \"James E. Howard\", \"Rick Patton\", \"Matt Helderman\", \"Mary Alice Gregg\" (no districts printed; each takes the district they won)",
+    "office": "the office's own page on in.gov/counties/parke, which states the officeholder",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"68th Judicial Circuit ( Parke County) / Prosecutor: Steve A. Cvengros\"; the county's /prosecutor-office page reads \"The Parke County Prosecuting Attorney is Steve Cevengos.\""
+  },
+  "seats": [
+    { "kind": "commissioner", "district": "1", "holder": "Dan R. Collom", "alt": ["Dan R Collom"], "src": "commissioners" },
+    { "kind": "commissioner", "district": "2", "holder": "Bruce Hartman", "src": "commissioners" },
+    { "kind": "commissioner", "district": "3", "holder": "Jim Meece", "src": "commissioners" },
+    { "kind": "council", "district": "1", "holder": "Tom Rohr", "alt": ["Thomas Rohr"], "src": "council" },
+    { "kind": "council", "district": "2", "holder": "Rick Patton", "src": "council" },
+    { "kind": "council", "district": "3", "holder": "James E. Howard", "alt": ["Jim Howard"], "src": "council" },
+    { "kind": "council", "district": "4", "holder": "Roy Wrightsman", "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Jack B. Butler", "alt": ["J. B. BUTLER"], "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Mary Alice Gregg", "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Matt Helderman", "alt": ["Matthew C Helderman"], "src": "council" },
+    { "kind": "assessor", "holder": "Katie Potter", "src": "office", "quote": "/assessor: \"The Parke County Assessor for 2026 is Katie Potter.\"" },
+    { "kind": "auditor", "holder": "Susan Kramer", "alt": ["Susan P Kramer"], "how": "appointed", "src": "office",
+      "quote": "/auditors-office: \"The Parke County Auditor is Susan Kramer.\"; the 2022 winner, Mary Anne Wood, is not named. Kramer is also the 2026-11-03 winner. The page does not say why Wood left." },
+    { "kind": "clerk", "holder": "Nicole Collings", "src": "office", "quote": "/clerk: \"the Clerk is Nicole Collings\"" },
+    { "kind": "recorder", "holder": "Jamie York", "alt": ["Jamie L York"], "src": "office", "quote": "/recorder: \"Recorder -Jamie York (765) 569 - 3419\"" },
+    { "kind": "sheriff", "holder": "Jason Frazier", "alt": ["Jason W Frazier"], "src": "office", "quote": "/sheriff-department: \"The Parke County Sheriff is Jason Frazier.\"" },
+    { "kind": "surveyor", "holder": "Greg Lohrmann", "src": "office", "quote": "/surveyor-office: \"The Parke County Surveyor is Greg Lohrmann.\"" },
+    { "kind": "prosecutor", "holder": "Steve A. Cvengros", "alt": ["Steve Cvengros", "Steve Cevengos"], "src": "prosecutor" }
+  ],
+  "omit": [
+    { "kind": "treasurer", "why": "No county page names the treasurer: /treasurer describes the office with no name; /about-us, /election-board and guessed pages name no one; council and commissioner minutes are scanned PDFs with no text layer. No allowed statewide list covers treasurers. 2024 winner: KIM SHORTER (unconfirmed)." },
+    { "kind": "coroner", "why": "The county site has no coroner page (/coroner, /coroners-office, /county-coroner all 404) and no other page names the coroner. The State Coroners Training Board directory (in.gov/ctb/coroners-directory) lists \"Parke | Dr. Donna | Smith | 458 Strawberry Road\", who is NOT the 2022 winner (Donna G McVay), so rule 8 does not apply." }
+  ]
+}

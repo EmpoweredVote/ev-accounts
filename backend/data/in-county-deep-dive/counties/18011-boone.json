@@ -1,0 +1,32 @@
+{
+  "fips": "18011",
+  "county": "Boone",
+  "read": "2026-11-28",
+  "website": "https://boonecounty.in.gov",
+  "sources": {
+    "officials": "boonecounty.in.gov/officials/: \"Elected Officials Jennifer Lasley Assessor / Debbie Crum Auditor / Lisa Bruder Clerk / Justin Sparks Coroner / Kent T. Eastwood Prosecutor / Debbie Ottinger Recorder / Anthony Harris Sheriff / Carol Cunningham Surveyor / Nikki Baldwin Treasurer\"; \"County Commissioners Board Members Tim Beyer District 1 President / Donnie Lawson District 2 / Scott Pell District 3 Vice President\"; \"County Council Members Jennifer Hostetter County Council District 1 President / Shari Richey County Council At Large Vice President / John Riner County Council District 2 / Kevin VanHorn County Council District 3 / Aaron Williams County Council District 4 / Dan Lamar County Council At Large / Dustin Plunkett County Council At Large\"",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"20th Judicial Circuit ( Boone County) / Prosecutor: Kent T. Eastwood\""
+  },
+  "seats": [
+    { "kind": "commissioner", "district": "1", "holder": "Tim Beyer", "src": "officials" },
+    { "kind": "commissioner", "district": "2", "holder": "Donnie Lawson", "alt": ["Donald (Donnie) Lawson", "Don Lawson"], "src": "officials" },
+    { "kind": "commissioner", "district": "3", "holder": "Scott Pell", "src": "officials" },
+    { "kind": "council", "district": "1", "holder": "Jennifer Hostetter", "alt": ["Jennifer J Hostetter"], "src": "officials" },
+    { "kind": "council", "district": "2", "holder": "John Riner", "src": "officials" },
+    { "kind": "council", "district": "3", "holder": "Kevin VanHorn", "alt": ["Kevin Van Horn"], "src": "officials",
+      "quote": "the county page reads \"Kevin VanHorn County Council District 3\". show.mjs files his 2022 win under district \"36\" because the 2022 race title reads \"Boone County Council Dist 36\"; the 2026 race for the same seat is titled \"Boone County Council District 3\" and he won it, so this row is that one seat" },
+    { "kind": "council", "district": "4", "holder": "Aaron Williams", "src": "officials" },
+    { "kind": "council", "district": "At Large", "holder": "Shari Richey", "alt": ["Shari A Richey"], "src": "officials" },
+    { "kind": "council", "district": "At Large", "holder": "Dan Lamar", "src": "officials" },
+    { "kind": "council", "district": "At Large", "holder": "Dustin Plunkett", "alt": ["Dustin C Plunkett"], "src": "officials" },
+    { "kind": "assessor", "holder": "Jennifer Lasley", "src": "officials" },
+    { "kind": "auditor", "holder": "Debbie Crum", "alt": ["Debbie M. Morton-Crum"], "src": "officials", "quote": "\"Debbie Crum Auditor dcrum@co.boone.in.us\"; the ballot form is Debbie M. Morton-Crum" },
+    { "kind": "clerk", "holder": "Lisa Bruder", "alt": ["Lisa L Bruder"], "src": "officials" },
+    { "kind": "coroner", "holder": "Justin Sparks", "alt": ["Justin R Sparks"], "src": "officials" },
+    { "kind": "recorder", "holder": "Debbie Ottinger", "alt": ["Deborah S. (Debbie) Ottinger"], "src": "officials" },
+    { "kind": "sheriff", "holder": "Anthony Harris", "alt": ["Anthony (Tony) Harris", "Tony Harris"], "src": "officials" },
+    { "kind": "surveyor", "holder": "Carol Cunningham", "src": "officials" },
+    { "kind": "treasurer", "holder": "Nikki Baldwin", "alt": ["Nicole K. (Nikki) Baldwin"], "src": "officials" },
+    { "kind": "prosecutor", "holder": "Kent T. Eastwood", "src": "prosecutor" }
+  ]
+}

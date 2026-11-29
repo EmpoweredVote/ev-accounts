@@ -1,0 +1,169 @@
+{
+  "fips": "18117",
+  "county": "Orange",
+  "read": "2026-11-28",
+  "website": "https://orangecounty.in.gov",
+  "sources": {
+    "commissioners": "orangecounty.in.gov/orange-county-indiana-commissioners: \"County Commissioners\" \"Richard Dixon (District 2)\", \"Steve Hopper (District 3)\", \"Marshall Noble (District 1)\"",
+    "council": "orangecounty.in.gov/orange-county-indiana-county-council: \"County Council\" \"Alan Waynick\", \"Catherine Henderson\", \"Chad Hager\", \"Jack Hinkle\", \"John Robert McDonald\", \"Robin Stackhouse\", \"Zach Brown\" (no districts printed; continuing members take the district they won)",
+    "office": "the office's own page, orangecounty.in.gov/orange-county-indiana-<office>, whose box names the officeholder under the office title",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"87th Judicial Circuit ( Orange County) / Prosecutor: Holly N. Hudelson\""
+  },
+  "seats": [
+    {
+      "kind": "commissioner",
+      "district": "1",
+      "holder": "Marshall Noble",
+      "src": "commissioners"
+    },
+    {
+      "kind": "commissioner",
+      "district": "3",
+      "holder": "Richard Dixon",
+      "alt": [
+        "Richard W. Dixon"
+      ],
+      "src": "commissioners",
+      "quote": "seated in District 3, the seat he won on the certified 2024 ballot (\"Orange County Commissioner, District 3\"); the county page labels him \"Richard Dixon (District 2)\" — the two disagree"
+    },
+    {
+      "kind": "commissioner",
+      "district": "2",
+      "holder": "Steve Hopper",
+      "src": "commissioners",
+      "quote": "seated in District 2, the seat he won on the certified 2024 ballot; the county page labels him \"Steve Hopper (District 3)\" — the two disagree"
+    },
+    {
+      "kind": "council",
+      "district": "1",
+      "holder": "Chad Hager",
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "2",
+      "holder": "Catherine Henderson",
+      "alt": [
+        "Catherine McBride Henderson"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "3",
+      "holder": "Jack Hinkle",
+      "alt": [
+        "Jack Hinkle Jr.",
+        "Jack Hinkle, Jr."
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Zach Brown",
+      "alt": [
+        "Zachary D. Brown"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Alan Waynick",
+      "alt": [
+        "Alan D. Waynick"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "assessor",
+      "holder": "Linda Reynolds",
+      "alt": [
+        "Linda J. Reynolds"
+      ],
+      "src": "office",
+      "quote": "-assessor: \"County Assessor\" / \"Linda Reynolds\""
+    },
+    {
+      "kind": "auditor",
+      "holder": "Sandy Hill",
+      "src": "office",
+      "quote": "-auditor: \"County Auditor\" / \"Sandy Hill\""
+    },
+    {
+      "kind": "clerk",
+      "holder": "Elizabeth Jones",
+      "alt": [
+        "Elizabeth (Liz) Jones"
+      ],
+      "src": "office",
+      "quote": "-clerk-of-the-courts: \"Clerk of the Courts\" / \"Elizabeth Jones\""
+    },
+    {
+      "kind": "coroner",
+      "holder": "Benjamin Farris",
+      "alt": [
+        "Benjiman C. Farris"
+      ],
+      "src": "office",
+      "quote": "-coroner: \"County Coroner\" / \"Benjamin Farris\""
+    },
+    {
+      "kind": "recorder",
+      "holder": "Heather Henderson",
+      "src": "office",
+      "quote": "-recorder: \"County Recorder\" / \"Heather Henderson\""
+    },
+    {
+      "kind": "sheriff",
+      "holder": "David Henderson",
+      "alt": [
+        "David D. Henderson",
+        "Davy Henderson"
+      ],
+      "src": "office",
+      "quote": "-county-sheriff: \"County Sheriff\" / \"David Henderson\""
+    },
+    {
+      "kind": "surveyor",
+      "holder": "Matt Cooper",
+      "alt": [
+        "Matthew Cooper",
+        "Matthew L. Cooper"
+      ],
+      "src": "office",
+      "quote": "-surveyor: \"County Surveyor\" / \"Matt Cooper\""
+    },
+    {
+      "kind": "treasurer",
+      "holder": "Shelley Hammack",
+      "src": "office",
+      "quote": "-treasurer: \"County Treasurer\" / \"Shelley Hammack\""
+    },
+    {
+      "kind": "prosecutor",
+      "holder": "Holly N. Hudelson",
+      "src": "prosecutor"
+    }
+  ],
+  "omit": [
+    {
+      "kind": "council",
+      "district": "4",
+      "why": "The council page lists seven names with no districts. The 2022 District 4 winner, Richard (Rick) England, is not listed (although he won District 4 again on 2026-11-03), and the 2024 at-large winner George Edward Key is not listed. The two names not matching any winner are John Robert McDonald and Robin Stackhouse; nothing on the county site says which holds District 4 and which the at-large seat. Tried: council page (fetch and headless Chrome DOM), government and resources pages (no minutes posted), web search; Internet Archive was offline."
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "why": "The third at-large seat (George Edward Key, 2024 winner, not on the council page) is held by either John Robert McDonald or Robin Stackhouse; see the District 4 entry."
+    }
+  ],
+  "namesakes": [
+    {
+      "name": "Elizabeth L Jones",
+      "id": "db6db0c9-2eb5-474f-bb91-ca6ac9750dbf",
+      "why": "Monroe County IN Commissioner District 1; one person cannot hold office in two counties"
+    }
+  ]
+}

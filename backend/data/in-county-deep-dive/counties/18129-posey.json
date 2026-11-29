@@ -1,0 +1,34 @@
+{
+  "fips": "18129",
+  "county": "Posey",
+  "read": "2026-11-28",
+  "website": "https://www.poseycountyin.gov",
+  "sources": {
+    "boards": "poseycountyin.gov/our-county/boards-commissions/: \"Posey County Commissioners\" — \"Bill Collins President\", \"Greg Newman Vice President\", \"Eric Koester\"; \"Posey County Council\" — \"Heather Allyn President\", \"Jerry Chastain III Vice President\", \"Dave Pearce\", \"Tom Schneider\", \"David Dausman\", \"Rusty Jourdan\", \"Zack George\" (no districts printed; districts are the ones each won in the election record)",
+    "officials": "poseycountyin.gov/our-county/elected-officials/ (\"Officials and Department Heads\" table, Title / Official): \"Assessor Nancy Hoehn\", \"Auditor Maegen Greenwell\", \"Circuit/Superior Clerk Kay Kilgore\", \"Coroner Bill Denning\", \"Prosecutor Thomas Clowers\", \"Recorder Chris A. Hoehn\", \"Sheriff Dept. Tom Latham\", \"Surveyor Adam Bigge\", \"Treasurer Vicki Peerman\"",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"11th Judicial Circuit ( Posey County) / Prosecutor: Thomas Clowers\""
+  },
+  "seats": [
+    { "kind": "commissioner", "district": "1", "holder": "Eric Koester", "how": "appointed", "src": "boards",
+      "quote": "the commissioners list reads \"Bill Collins President\", \"Greg Newman Vice President\", \"Eric Koester\"; the 2024 District 1 winner, Bryan Schorr, is not listed. Koester is placed in District 1 because it is the only seat whose winner is missing; the page prints no districts and does not say why Schorr left." },
+    { "kind": "commissioner", "district": "2", "holder": "Greg Newman", "src": "boards" },
+    { "kind": "commissioner", "district": "3", "holder": "Bill Collins", "src": "boards" },
+    { "kind": "council", "district": "1", "holder": "Tom Schneider", "alt": ["Tom R. Schneider"], "src": "boards",
+      "quote": "\"Tom Schneider\" / \"Tom.Schneider@poseycountyin.gov\" on the council list read 2026-11-28; the state data shows no 2026 winner for this seat, but the 2022 winner still sits" },
+    { "kind": "council", "district": "2", "holder": "Jerry Chastain III", "alt": ["Jerry Chastain, III"], "src": "boards" },
+    { "kind": "council", "district": "3", "holder": "David Dausman", "alt": ["B. David Dausman"], "src": "boards" },
+    { "kind": "council", "district": "4", "holder": "Zack George", "src": "boards" },
+    { "kind": "council", "district": "At Large", "holder": "Dave Pearce", "src": "boards" },
+    { "kind": "council", "district": "At Large", "holder": "Heather Allyn", "src": "boards" },
+    { "kind": "council", "district": "At Large", "holder": "Rusty Jourdan", "src": "boards" },
+    { "kind": "assessor", "holder": "Nancy Hoehn", "alt": ["Nancy A. Hoehn"], "src": "officials" },
+    { "kind": "auditor", "holder": "Maegen Greenwell", "alt": ["Maegen L Greenwell"], "src": "officials" },
+    { "kind": "clerk", "holder": "Kay Kilgore", "src": "officials" },
+    { "kind": "coroner", "holder": "Bill Denning", "src": "officials" },
+    { "kind": "recorder", "holder": "Chris A. Hoehn", "alt": ["Chris Hoehn"], "src": "officials" },
+    { "kind": "sheriff", "holder": "Tom Latham", "src": "officials" },
+    { "kind": "surveyor", "holder": "Adam Bigge", "alt": ["Adam M. Bigge"], "src": "officials" },
+    { "kind": "treasurer", "holder": "Vicki Peerman", "src": "officials" },
+    { "kind": "prosecutor", "holder": "Thomas Clowers", "alt": ["Thomas E. Clowers"], "src": "prosecutor" }
+  ]
+}

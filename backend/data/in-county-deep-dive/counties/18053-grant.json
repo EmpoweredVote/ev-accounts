@@ -1,0 +1,168 @@
+{
+  "fips": "18053",
+  "county": "Grant",
+  "read": "2026-11-28",
+  "website": "https://www.in.gov/counties/grant/",
+  "sources": {
+    "commissioners": "in.gov/counties/grant/county-offices/commissioners/staff-directory: \"Chris Oliver ... District 1\", \"Chuck Poling ... District 2\", \"Ron Stewart ... District 3\"",
+    "council": "in.gov/counties/grant/county-offices/council/staff-directory: \"Mike Scott ... District 1\", \"Frank Hix ... District 2\", \"Mark Leming ... District 3\", \"Jim McWhirt ... At Large\", \"Greg Kitts ... At Large\", \"Aaron Caudell ... At Large\", \"Greg Brankle ... At Large\"",
+    "office": "the office's own page under in.gov/counties/grant/county-offices/ (or /courts/clerk/), whose contact block names the officeholder",
+    "sheriff": "in.gov/counties/grant/sheriff: \"... I am proud to work alongside them as they dedicate their lives to the citizens of Grant County.\" -Sheriff Delmiro \"Del\" Garcia",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"48th Judicial Circuit ( Grant County) / Prosecutor: Scott J. Hunt\""
+  },
+  "seats": [
+    {
+      "kind": "commissioner",
+      "district": "1",
+      "holder": "Chris Oliver",
+      "how": "appointed",
+      "src": "commissioners",
+      "quote": "commissioners staff directory: \"Chris Oliver coliver@grantcounty.in.gov District 1\"; the 2024 winner was Shane E. Middlesworth (the page does not say why he left)"
+    },
+    {
+      "kind": "commissioner",
+      "district": "2",
+      "holder": "Chuck Poling",
+      "alt": [
+        "Charles (Chuck) Poling Jr"
+      ],
+      "src": "commissioners"
+    },
+    {
+      "kind": "commissioner",
+      "district": "3",
+      "holder": "Ron Stewart",
+      "alt": [
+        "Ronald D. Stewart Jr."
+      ],
+      "src": "commissioners"
+    },
+    {
+      "kind": "council",
+      "district": "1",
+      "holder": "Mike Scott",
+      "src": "council",
+      "incoming_same_person": false,
+      "incoming_note": "UNRESOLVED: Mike Scott won District 1 unopposed in 2022 and Payton Michael Scott won it unopposed in 2026; no source read says whether they are one person. Treated as different people (the safer error: the 2026 winner is seated either way). Re-check."
+    },
+    {
+      "kind": "council",
+      "district": "2",
+      "holder": "Frank Hix",
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "3",
+      "holder": "Mark Leming",
+      "alt": [
+        "Mark A Leming"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "4",
+      "holder": "Aaron Caudell",
+      "how": "appointed",
+      "src": "council",
+      "quote": "the council directory lists \"Aaron Caudell acaudell@grantcounty.in.gov At Large\" — a FOURTH at-large entry beside McWhirt, Kitts and Brankle (the three 2024 at-large winners) — and lists no District 4 member; the 2022 District 4 winner, Michael D. Conner, is not listed (no reason given). Seated in District 4 because that is the only seat without its elected holder; the page's own label says At Large. Reviewer: confirm"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Greg Brankle",
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Jim McWhirt",
+      "alt": [
+        "James E. (Jim) McWhirt"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Greg Kitts",
+      "alt": [
+        "Gregory S. Kitts",
+        "Gregg Kitts"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "assessor",
+      "holder": "Rhonda Wylie",
+      "src": "office",
+      "quote": "county-offices/assessor/: \"County Assessor Contact Rhonda Wylie\""
+    },
+    {
+      "kind": "auditor",
+      "holder": "Angie Jarvis",
+      "alt": [
+        "Angela (Angie) Jarvis"
+      ],
+      "src": "office",
+      "quote": "county-offices/auditors-office/: \"Auditor Contact Angie Jarvis\""
+    },
+    {
+      "kind": "clerk",
+      "holder": "Pam Harris",
+      "alt": [
+        "Pamela (Pam) K. Harris"
+      ],
+      "src": "office",
+      "quote": "courts/clerk/: \"Clerk of the Courts Pam Harris\""
+    },
+    {
+      "kind": "coroner",
+      "holder": "Stephen D. Dorsey",
+      "src": "office",
+      "quote": "county-offices/coroner/: \"County Coroner Contact Stephen D. Dorsey, ABMDI #980\""
+    },
+    {
+      "kind": "recorder",
+      "holder": "Kathy Foy",
+      "alt": [
+        "Kathy D Foy"
+      ],
+      "src": "office",
+      "quote": "county-offices/recorder/: \"County Recorder Contact Kathy Foy\""
+    },
+    {
+      "kind": "sheriff",
+      "holder": "Delmiro \"Del\" Garcia",
+      "alt": [
+        "Delmiro (Del) Garcia",
+        "Del Garcia"
+      ],
+      "src": "sheriff"
+    },
+    {
+      "kind": "surveyor",
+      "holder": "Raymond Bair",
+      "alt": [
+        "Raymond A Bair"
+      ],
+      "src": "office",
+      "quote": "county-offices/surveyor/: \"County Surveyor Contact Raymond Bair\""
+    },
+    {
+      "kind": "treasurer",
+      "holder": "April Legare",
+      "alt": [
+        "April R Legare"
+      ],
+      "src": "office",
+      "quote": "county-offices/treasurers/: \"April Legare, Treasurer\""
+    },
+    {
+      "kind": "prosecutor",
+      "holder": "Scott J. Hunt",
+      "src": "prosecutor"
+    }
+  ]
+}

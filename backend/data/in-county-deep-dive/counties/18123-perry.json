@@ -1,0 +1,161 @@
+{
+  "fips": "18123",
+  "county": "Perry",
+  "read": "2026-11-28",
+  "website": "https://perrycounty.in.gov",
+  "sources": {
+    "commissioners": "perrycounty.in.gov/commissioners/: \"District 1 - Randy Cole\", \"District 2 - Rebecca Thorn\", \"District 3 - Pam Jamniczky\"",
+    "council": "perrycounty.in.gov/council/: \"District 1 – Kelli Harding\", \"District 2 – Stan Goffinet\", \"District 3 – Brad Harth\", \"District 4 – Paul Brockman\", \"At-Large – David Etienne\", \"At-Large – Gale Garner\", \"At-Large – Cory Filley\"",
+    "office": "the office's own page on perrycounty.in.gov (/assessor/, /auditors-office/, /coroner/, /recorders-office/, /surveyor/, /treasurers-office/), which names the officeholder",
+    "council_agenda": "perrycounty.in.gov/wp-content/uploads/2026/11/11.19.2026-Council-Meeting-agenda.pdf (Perry County Council meeting notice, Thursday, November 19, 2026): \"5) JOAN HESS, CLERK\", \"6) SARA HARTH, ASSESSOR ELECT\", \"7) KRISTINIA HAMMACK, AUDITOR\"",
+    "sheriff": "perrycountysheriffindiana.com (the sheriff's office site, linked from perrycounty.in.gov): \"Sheriff Dave Faulkenberg\"; /past-sheriffs: \"Alan Malone, 2015 – 2025\"; the county commissioners' 11.17.2026 agenda: \"DAVID FAULKENBERG, SHERIFF\"",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"70th Judicial Circuit ( Perry County) / Prosecutor: Samantha Hurst\""
+  },
+  "seats": [
+    {
+      "kind": "commissioner",
+      "district": "1",
+      "holder": "Randy Cole",
+      "src": "commissioners"
+    },
+    {
+      "kind": "commissioner",
+      "district": "2",
+      "holder": "Rebecca Thorn",
+      "src": "commissioners"
+    },
+    {
+      "kind": "commissioner",
+      "district": "3",
+      "holder": "Pam Jamniczky",
+      "src": "commissioners"
+    },
+    {
+      "kind": "council",
+      "district": "1",
+      "holder": "Kelli Harding",
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "2",
+      "holder": "Stan Goffinet",
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "3",
+      "holder": "Brad Harth",
+      "how": "appointed",
+      "src": "council",
+      "quote": "the council page reads \"District 3 – Brad Harth\"; the 2022 winner was Keith D. Huck, who is on no county page. Harth is also the 2026-11-03 winner of this seat. The page does not say when or why Huck left."
+    },
+    {
+      "kind": "council",
+      "district": "4",
+      "holder": "Paul Brockman",
+      "how": "appointed",
+      "src": "council",
+      "quote": "the council page reads \"District 4 – Paul Brockman\"; the 2022 winner was Earla Williams, who is on no county page. Brockman is also the 2026-11-03 winner of this seat. The page does not say when or why Williams left."
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "David Etienne",
+      "alt": [
+        "David A. Etienne"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Gale Garner",
+      "alt": [
+        "Gale S. Garner"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Cory Filley",
+      "src": "council"
+    },
+    {
+      "kind": "assessor",
+      "holder": "Mendy Lassaline",
+      "src": "office",
+      "quote": "/assessor/: \"Mendy Lassaline\" / \"Perry County Assessor\""
+    },
+    {
+      "kind": "auditor",
+      "holder": "Kristinia Hammack",
+      "alt": [
+        "Kristinia (Kris) L. Hammack",
+        "Kristinia L. Hammack"
+      ],
+      "src": "office",
+      "quote": "/auditors-office/: \"Kristinia Hammack\"; council agenda 2026-11-19: \"KRISTINIA HAMMACK, AUDITOR\""
+    },
+    {
+      "kind": "clerk",
+      "holder": "Joan Hess",
+      "how": "appointed",
+      "src": "council_agenda",
+      "quote": "council agenda 2026-11-19: \"5) JOAN HESS, CLERK\" / \"a) Compensation for Clerk's Office Staff\". The 2022 winner was Rachel Roark, who is on no county page (the site search for \"Roark\" returns no result); the clerk's own page names no one. Why Roark left is not stated."
+    },
+    {
+      "kind": "coroner",
+      "holder": "Warren Taylor",
+      "alt": [
+        "Warren J. Taylor"
+      ],
+      "src": "office",
+      "quote": "/coroner/: \"Warren Taylor\""
+    },
+    {
+      "kind": "recorder",
+      "holder": "Tracy Schroeder",
+      "alt": [
+        "Theresa E. (Tracy) Schroeder"
+      ],
+      "src": "office",
+      "quote": "/recorders-office/: \"Tracy Schroeder\""
+    },
+    {
+      "kind": "sheriff",
+      "holder": "Dave Faulkenberg",
+      "alt": [
+        "David Faulkenberg"
+      ],
+      "how": "appointed",
+      "src": "sheriff",
+      "quote": "sheriff's site: \"Sheriff Dave Faulkenberg\"; /past-sheriffs lists the 2022 winner as \"Alan Malone, 2015 – 2025\"; commissioners' agenda 11.17.2026: \"DAVID FAULKENBERG, SHERIFF\""
+    },
+    {
+      "kind": "surveyor",
+      "holder": "David Lynch",
+      "src": "office",
+      "quote": "/surveyor/: \"David Lynch\""
+    },
+    {
+      "kind": "treasurer",
+      "holder": "Amanda F. Lasher",
+      "src": "office",
+      "quote": "/treasurers-office/: \"Amanda F. Lasher\""
+    },
+    {
+      "kind": "prosecutor",
+      "holder": "Samantha Hurst",
+      "src": "prosecutor"
+    }
+  ],
+  "namesakes": [
+    {
+      "name": "Ron Gibson",
+      "id": "cc9b70ed-582e-459e-a505-f05b5dc1089f",
+      "why": "Indianapolis City-County Councilor, District 8 (Marion County), not the Perry County IN official"
+    }
+  ]
+}

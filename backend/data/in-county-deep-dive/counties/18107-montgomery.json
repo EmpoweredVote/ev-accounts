@@ -1,0 +1,28 @@
+{
+  "fips": "18107", "county": "Montgomery", "read": "2026-11-28", "website": "https://www.montgomerycounty.in.gov",
+  "sources": {
+    "directory": "montgomerycounty.in.gov/directory.aspx (staff directory, name / title / department): \"Jake Bohlander / Commissioner\", \"Jim Fulwider / Commissioner\", \"Dan Guard / Commissioner\" (Board of Commissioners); \"Gary Booth / County Council\", \"Brett Cating / Council\", \"Joyce Grimble / Council\", \"David Hunt / County Council\", \"Steve Loy / Councilman\", \"Matt Nelson / Council\", \"Mike Warren / County Council Member\" (County Council; no districts given, so districts are the ones each won); \"Sherri Bentley / Assessor, AAS\", \"Mindy Byers / Auditor\", \"Sondra Sixberry / Clerk of the Circuit Court\", \"Steve Gressmire / Coroner\", \"Nancy Cox / Recorder\", \"Ryan Needham / Sheriff\", \"Tom Cummins / Surveyor\", \"Heather Laffoon / Treasurer\"",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"22nd Judicial Circuit ( Montgomery County) / Prosecutor: Joseph R. Buser\""
+  },
+  "seats": [
+    { "kind": "commissioner", "district": "1", "holder": "Jake Bohlander", "alt": ["JAKE BOHLANDER"], "src": "directory" },
+    { "kind": "commissioner", "district": "2", "holder": "Jim Fulwider", "src": "directory" },
+    { "kind": "commissioner", "district": "3", "holder": "Dan Guard", "alt": ["DAN GUARD"], "src": "directory" },
+    { "kind": "council", "district": "1", "holder": "Joyce Grimble", "alt": ["Joyce A. Grimble"], "src": "directory" },
+    { "kind": "council", "district": "2", "holder": "Matt Nelson", "src": "directory" },
+    { "kind": "council", "district": "3", "holder": "Steve Loy", "src": "directory" },
+    { "kind": "council", "district": "4", "holder": "Brett Cating", "alt": ["Brett A Cating"], "src": "directory" },
+    { "kind": "council", "district": "At Large", "holder": "Gary Booth", "alt": ["GARY D BOOTH"], "src": "directory" },
+    { "kind": "council", "district": "At Large", "holder": "Mike Warren", "alt": ["MIKE WARREN"], "src": "directory" },
+    { "kind": "council", "district": "At Large", "holder": "David Hunt", "alt": ["DAVID HUNT"], "src": "directory" },
+    { "kind": "assessor", "holder": "Sherri Bentley", "alt": ["Sherri L Bentley"], "src": "directory", "quote": "\"Sherri Bentley / Assessor, AAS / Assessor\"" },
+    { "kind": "auditor", "holder": "Mindy Byers", "src": "directory", "quote": "\"Mindy Byers / Auditor / Auditor\"" },
+    { "kind": "clerk", "holder": "Sondra Sixberry", "alt": ["SONDRA DITTMER SIXBERRY"], "src": "directory", "quote": "\"Sondra Sixberry / Clerk of the Circuit Court / Clerk's Office\"" },
+    { "kind": "coroner", "holder": "Steve Gressmire", "alt": ["STEVE GRESSMIRE"], "src": "directory", "quote": "\"Steve Gressmire / Coroner / Coroner\"" },
+    { "kind": "recorder", "holder": "Nancy Cox", "alt": ["NANCY COX"], "src": "directory", "quote": "\"Nancy Cox / Recorder / Recorder\"" },
+    { "kind": "sheriff", "holder": "Ryan Needham", "src": "directory", "quote": "\"Ryan Needham / Sheriff / Sheriff\"" },
+    { "kind": "surveyor", "holder": "Tom Cummins", "alt": ["TOM CUMMINS"], "src": "directory", "quote": "\"Tom Cummins / Surveyor / Surveyor\"" },
+    { "kind": "treasurer", "holder": "Heather Laffoon", "src": "directory", "quote": "\"Heather Laffoon / Treasurer\"" },
+    { "kind": "prosecutor", "holder": "Joseph R. Buser", "src": "prosecutor" }
+  ]
+}
