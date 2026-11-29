@@ -213,7 +213,7 @@ function deps(over: Partial<FirstLoadDeps> = {}, nameFile: NameFile = names()): 
   const db = {
     async query(text: string) {
       calls.push({ text });
-      const rows = /SELECT id FROM essentials\.legislative_bills/.test(text) ? [{ id: 'bill1' }]
+      const rows = /SELECT id(, external_id)? FROM essentials\.legislative_bills/.test(text) ? [{ id: 'bill1' }]
         : /SELECT id, superseded_by/.test(text) ? [] : [{ id: 'row1' }];
       return { rows, rowCount: rows.length };
     },
@@ -928,7 +928,7 @@ describe('runFirstLoad: owner-checks.json', () => {
     const q = none.connect!;
     none.connect = async () => {
       const c: any = await q();
-      return { ...c, query: async (text: string, p?: unknown[]) => (/SELECT id FROM essentials\.legislative_bills/.test(text) ? { rows: [], rowCount: 0 } : c.query(text, p)) };
+      return { ...c, query: async (text: string, p?: unknown[]) => (/SELECT id(, external_id)? FROM essentials\.legislative_bills/.test(text) ? { rows: [], rowCount: 0 } : c.query(text, p)) };
     };
     const s2 = setup({ inventory: { items: [row] } });
     put(s2, [check()]);
@@ -1095,7 +1095,7 @@ describe('runFirstLoad: sponsors', () => {
         calls.push({ text });
         if (/INTO essentials\.legislative_sponsorships/.test(text)) inserts.push(params as any[]);
         if (/local_record_exceptions/.test(text) && /INSERT/.test(text)) exceptions.push(params as any[]);
-        const rows = /SELECT id FROM essentials\.legislative_bills/.test(text) ? [{ id: 'bill1' }]
+        const rows = /SELECT id(, external_id)? FROM essentials\.legislative_bills/.test(text) ? [{ id: 'bill1' }]
           : /SELECT id, superseded_by/.test(text) ? [] : /legislative_sponsorships/.test(text) ? [] : [{ id: 'row1' }];
         return { rows, rowCount: rows.length };
       },
@@ -1175,7 +1175,7 @@ describe('runFirstLoad: sponsors', () => {
     expect(r.refused).toBeUndefined();
     const sql = calls.map((c) => c.text);
     const lastVote = sql.map((t, i) => (/INTO essentials\.legislative_votes/.test(t) ? i : -1)).filter((i) => i >= 0).pop() ?? -1;
-    const firstSponsor = sql.findIndex((t) => /legislative_bills WHERE jurisdiction = \$1 AND number = \$2/.test(t));
+    const firstSponsor = sql.findIndex((t) => /legislative_bills\s+WHERE jurisdiction = \$1 AND source = 'onboard' AND number = ANY\(\$2\)/.test(t));
     expect(lastVote).toBeGreaterThan(-1);
     expect(firstSponsor).toBeGreaterThan(lastVote);
   });
@@ -1387,7 +1387,7 @@ describe('runFirstLoad --packets', () => {
       calls.push({ text });
       if (/INTO essentials\.legislative_sponsorships/.test(text)) inserts.push(params);
       const rows = /JOIN essentials\.legislative_bills/.test(text) ? (params[2] === storedLabel ? [{ one: 1 }] : [])
-        : /SELECT id FROM essentials\.legislative_bills/.test(text) ? [{ id: 'bill1' }]
+        : /SELECT id(, external_id)? FROM essentials\.legislative_bills/.test(text) ? [{ id: 'bill1' }]
           : /SELECT id, superseded_by/.test(text) ? []
             : /legislative_sponsorships|local_record_exceptions/.test(text) && /SELECT/.test(text) ? []
               : [{ id: 'row1' }];

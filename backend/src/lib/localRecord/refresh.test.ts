@@ -62,7 +62,7 @@ function stubDb(handlers: Handler[] = []) {
     [/FROM essentials\.legislative_roll_calls r\s+LEFT JOIN/, () => []],
     [/SELECT detail FROM essentials\.local_record_exceptions/, () => []],
     [/SELECT subject FROM essentials\.local_record_exceptions/, () => []],
-    [/SELECT id FROM essentials\.legislative_bills/, () => [{ id: 'bill1' }]],
+    [/SELECT id(, external_id)? FROM essentials\.legislative_bills/, () => [{ id: 'bill1' }]],
     // Sponsors already stored for an item or amendment.
     [/SELECT politician_id, role, amendment_label FROM essentials\.legislative_sponsorships/, () => []],
     // Open sponsor exceptions (read before and after the sponsorship write).
@@ -648,7 +648,7 @@ describe('council sponsorships', () => {
     const run = async (held: string[]) => {
       const db = stubDb([
         [/SELECT subject FROM essentials\.local_record_exceptions.*sponsor_disagrees/s, () => held.map((subject) => ({ subject }))],
-        [/SELECT id FROM essentials\.legislative_bills/, (p) => [{ id: `bill-${p[1]}` }]],
+        [/SELECT id(, external_id)? FROM essentials\.legislative_bills/, (p) => [{ id: `bill-${([] as unknown[]).concat(p[1])[0]}` }]],
       ]);
       await runLocalRecordRefresh({ dryRun: false, now: NOW }, deps(db, { meetings: {} }));
       return sponsorInserts(db).filter((c) => c.params[1] === 'bill-Ord 2026-37');
