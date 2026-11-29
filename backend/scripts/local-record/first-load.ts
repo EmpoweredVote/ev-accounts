@@ -1273,6 +1273,8 @@ async function applyAll(
     const needed = [...read.reader.filter((x) => x.status === 'confirmed'), ...ownerChecked]
       .map((x) => x.itemNumber)
       .filter((n) => !feedNumbers.some((f) => sameItem(f, n)));
+    // Note: a full re-run writes these record-made rows without a reviewed dry-run file listing them. The reviewed
+    // path for them is `--record-bills`.
     const picked = pickRecordBills(read.headings, needed, feedNumbers);
     await writeRecordBills(db, city.scope, picked.bills);
     const noTitle = picked.noTitle.map((x) => x.itemNumber);

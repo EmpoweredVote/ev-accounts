@@ -381,4 +381,8 @@ describe('title edges: separator dashes and footnote marks', () => {
     expect(agendaHeadings('   A. Ordinance 2026-38 - Amending *Title* 16\n')[0].title).toBe('Amending *Title* 16');
     expect(agendaHeadings('   A. Ordinance 2026-38 - **\n')[0].title).toBeNull();
   });
+
+  it('ignores a heading whose year has three digits', () => {
+    expect(minutesHeadings('Ordinance 202-41 - To Amend Title 8 of the Code')).toEqual([]);
+  });
 });

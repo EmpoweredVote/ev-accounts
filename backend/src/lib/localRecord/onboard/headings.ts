@@ -17,7 +17,8 @@ export interface ItemHeading {
 }
 
 const ITEM_TYPE = String.raw`(Appropriation Ordinance|Ordinance|Resolution)`;
-const ITEM_NUM = String.raw`(\d{2,4}-\d{1,3})`;
+// A two- or four-digit year only: a three-digit year is a misread, and would file under the wrong session.
+const ITEM_NUM = String.raw`((?:\d{2}|\d{4})-\d{1,3})`;
 /** A printed time stamp: "[8:33pm]", "[7:38 pm]". */
 const TIME_STAMP = /\s*\[\d{1,2}:\d{2}\s*[ap]\.?m\.?\]/i;
 /** A printed page number on a line of its own. */

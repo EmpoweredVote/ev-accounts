@@ -97,4 +97,10 @@ describe('pickRecordBills', () => {
     );
     expect(r.bills.map((b) => b.itemNumber)).toEqual(['Ord 2025-41', 'Ord 21-05', 'Res 2025-09']);
   });
+
+  it('makes no row for a number with a three-digit year, and reports it', () => {
+    const r = pickRecordBills([seen('Ord 202-41', 'To Amend Title 8', '2025-03-03')], ['Ord 202-41'], []);
+    expect(r.bills).toEqual([]);
+    expect(r.noTitle.map((x) => x.itemNumber)).toEqual(['Ord 202-41']);
+  });
 });

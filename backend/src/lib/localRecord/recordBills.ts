@@ -42,6 +42,11 @@ export function pickRecordBills(
       if (s.heading.title && (!titled || later(s, titled))) titled = s;
     }
     const itemNumber = storedForm(n);
+    // A number without a two- or four-digit year is a misread: never a row, and reported for a person.
+    if (!/^(?:Ord|Res|App Ord) (?:\d{2}|\d{4})-\d+$/.test(n)) {
+      if (any) noTitle.push({ itemNumber, meetingDate: any.meetingDate, documentUrl: any.documentUrl });
+      continue;
+    }
     if (titled) {
       bills.push({
         itemNumber,
