@@ -26,7 +26,7 @@ import { itemNumberForms, sameItem, storedForm } from '../../src/lib/localRecord
 import { pickRecordBills, type HeadingSeen, type RecordBill } from '../../src/lib/localRecord/recordBills.js';
 import { normaliseItemNumber, resolveSponsorships, sponsorSubject, type SponsorFinding, type Sponsorship } from '../../src/lib/localRecord/sponsorships.js';
 import { externalVoteId, saveDocument, sha256Hex } from '../../src/lib/localRecord/store.js';
-import { findBill, recordException, writeConfirmed, writeRecordBills, writeSponsorships } from '../../src/lib/localRecord/write.js';
+import { findBill, groupFeedByNumber, recordException, writeConfirmed, writeRecordBills, writeSponsorships } from '../../src/lib/localRecord/write.js';
 import type { PrintedTally, ResolvedVote } from '../../src/lib/localRecord/types.js';
 import {
   WINDOW_START, applyOwnerChecks, compareWithInventory, readCity, readJson, sponsorKey, sponsorRowOut, termsFromRoster,
@@ -164,7 +164,9 @@ async function plan(ctx: RecordBillsRunContext, deps: FirstLoadDeps): Promise<Pl
   const picked = pickRecordBills([...read.headings, ...packetHeadings], needed, feedNumbers);
 
   // Feed items whose printed number carried a status: the stored number is the one writeFeed built from it.
-  const numberFixes: NumberFix[] = read.items.filter((i) => i.printedNumber !== undefined).map((i) => {
+  // Only entries writeFeed keeps: one listed twice under a number (Ord 22-05) writes no row of its own.
+  const keptIds = new Set(groupFeedByNumber(read.items).map((g) => g.kept.feedId));
+  const numberFixes: NumberFix[] = read.items.filter((i) => i.printedNumber !== undefined && keptIds.has(i.feedId)).map((i) => {
     const from = `${i.itemNumber.slice(0, i.itemNumber.length - i.number.length)}${i.printedNumber as string}`;
     return {
       externalId: `onboard-${i.feedId}`, from, to: i.itemNumber,

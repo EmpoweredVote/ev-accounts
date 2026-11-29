@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { findBill, recordException, writeConfirmed, writeFeed, writeRecordBills, writeSponsorships } from './write.js';
+import { findBill, groupFeedByNumber, recordException, writeConfirmed, writeFeed, writeRecordBills, writeSponsorships } from './write.js';
 import type { RecordBill } from './recordBills.js';
 import type { Sponsorship } from './sponsorships.js';
 import { EXCEPTION_CAUSES } from './types.js';
@@ -164,7 +164,7 @@ describe('writeFeed', () => {
       item({ feedId: 7, final: { date: '2026-01-02', outcome: 'passed', tally: { yes: 1, no: 0, abstain: 0 } } }),
       item({ feedId: 8, number: '2026-10', itemNumber: 'Res 2026-10' }),
     ]);
-    expect(res).toEqual({ bills: 2, pending: 1 });
+    expect(res).toEqual({ bills: 2, pending: 1, folded: 0 });
     expect(JSON.stringify(db.calls.map((c: any) => c.params))).toContain('onboard-2026');
     expect(JSON.stringify(db.calls.map((c: any) => c.params))).toContain('onboard-7');
     for (const c of db.calls) if (/INSERT/i.test(c.text)) expect(c.text).toMatch(/ON CONFLICT|WHERE NOT EXISTS/i);
@@ -173,6 +173,47 @@ describe('writeFeed', () => {
     expect(pending[0].text).toMatch(/pending_minutes/);
     expect(pending[0].text).toMatch(/state = 'pending_minutes'/);
     expect(pending[0].text).toMatch(/IS DISTINCT FROM/);
+  });
+
+  // The 2022 feed lists Ord 22-05 twice: '22-05 (Failed)' (feed 6135, no Final, failed 2022-04-06) and '22-05'
+  // (feed 6170, adopted 2022-06-01). One item, one row.
+  const failed = item({
+    feedId: 6135, type: 'Ordinance', number: '22-05', printedNumber: '22-05 (Failed)', itemNumber: 'Ord 22-05',
+    status: 'Failed', firstActionDate: '2022-04-06', pageUrl: 'https://x/22-05 (Failed)',
+  });
+  const adopted = item({
+    feedId: 6170, type: 'Ordinance', number: '22-05', itemNumber: 'Ord 22-05', status: 'Adopted',
+    firstActionDate: '2022-06-01', final: { date: '2022-06-01', outcome: 'passed', tally: { yes: 9, no: 0, abstain: 0 } },
+  });
+
+  it('writes one bill row for an item number listed twice, from the entry acted on last', async () => {
+    for (const order of [[failed, adopted], [adopted, failed]]) {
+      const db = recordingDb();
+      const res = await writeFeed(db, 'place:1', order);
+      expect(res).toEqual({ bills: 1, pending: 1, folded: 1 });
+      const inserts = db.calls.filter((c: any) => /INSERT INTO essentials\.legislative_bills/.test(c.text));
+      expect(inserts).toHaveLength(1);
+      expect(inserts[0].params[1]).toBe('onboard-6170');
+      expect(JSON.stringify(db.calls.map((c: any) => c.params))).not.toContain('onboard-6135');
+    }
+  });
+
+  it('puts the Final of an entry that is not kept on the kept row', async () => {
+    const db = recordingDb();
+    const failedFinal = { ...failed, final: { date: '2022-04-06', outcome: 'failed' as const, tally: { yes: 4, no: 5, abstain: 0 } } };
+    const res = await writeFeed(db, 'place:1', [failedFinal, adopted]);
+    expect(res).toEqual({ bills: 1, pending: 2, folded: 1 });
+    const pending = db.calls.filter((c: any) => /legislative_roll_calls/.test(c.text));
+    expect(pending.map((c: any) => c.params[3]).sort()).toEqual(['2022-04-06', '2022-06-01']);
+  });
+
+  it('groups the two year forms of a number, and keeps the later entry on a full tie', () => {
+    const a = item({ feedId: 9, number: '2024-01', itemNumber: 'Res 2024-01', title: 'first read' });
+    const b = item({ feedId: 9, number: '24-01', itemNumber: 'Res 24-01', title: 'read last' });
+    const groups = groupFeedByNumber([a, b, item({ feedId: 10, number: '2024-02', itemNumber: 'Res 2024-02' })]);
+    expect(groups).toHaveLength(2);
+    expect(groups[0].kept.title).toBe('read last');
+    expect(groups[0].entries).toHaveLength(2);
   });
 });
 

@@ -2,7 +2,7 @@
 import { itemNumberForms } from './itemNumber.js';
 import type { RecordBill } from './recordBills.js';
 import { externalVoteId, type Queryable } from './store.js';
-import { sponsorSubject, type Sponsorship } from './sponsorships.js';
+import { normaliseItemNumber, sponsorSubject, type Sponsorship } from './sponsorships.js';
 import { EXCEPTION_CAUSES } from './types.js';
 import type { CheckResult, CityScope, ExceptionCause, FeedItem, MinutesRollCall } from './types.js';
 
@@ -109,17 +109,50 @@ export async function writeRecordBills(
   return { made, retitled, skipped };
 }
 
-/** Sessions (one per number year), bills, and a pending roll call for each feed Final not yet confirmed. */
+/**
+ * Feed entries grouped by item number (either year form), one group per number in first-seen order. The city lists
+ * one item twice when it failed and was brought back under the same number: 2022 lists 'Ord 22-05 (Failed)' (failed
+ * 4-5 on 2022-04-06) and 'Ord 22-05' (adopted 9-0 on 2022-06-01), same title and petitioner. The council's minutes
+ * call both votes 'Ord 22-05', so it is one item with two votes, and it gets one bill row. `kept` is the entry the row
+ * is written from: the one acted on last (latest first action, then the higher feed id; the later entry in the list
+ * on a full tie, so the year read last still wins for an item listed in two feed years).
+ */
+export function groupFeedByNumber(items: FeedItem[]): { kept: FeedItem; entries: FeedItem[] }[] {
+  const groups = new Map<string, FeedItem[]>();
+  for (const item of items) {
+    const key = normaliseItemNumber(item.itemNumber);
+    const g = groups.get(key);
+    if (g) g.push(item);
+    else groups.set(key, [item]);
+  }
+  const later = (a: FeedItem, b: FeedItem): boolean => {
+    const da = a.firstActionDate ?? '';
+    const dbb = b.firstActionDate ?? '';
+    return da !== dbb ? da > dbb : a.feedId >= b.feedId;
+  };
+  return [...groups.values()].map((entries) => ({
+    kept: entries.reduce((best, e) => (later(e, best) ? e : best)),
+    entries,
+  }));
+}
+
+/**
+ * Sessions (one per number year), bills, and a pending roll call for each feed Final not yet confirmed. One bill row
+ * per item number (see groupFeedByNumber): an entry that is not `kept` writes no row, and its Final, if any, goes on
+ * the kept entry's row. `folded` counts the entries that wrote no row of their own.
+ */
 export async function writeFeed(
   db: Queryable,
   city: CityScope,
   items: FeedItem[],
-): Promise<{ bills: number; pending: number }> {
+): Promise<{ bills: number; pending: number; folded: number }> {
   const sessionIds = new Map<string, string>();
   let bills = 0;
   let pending = 0;
+  let folded = 0;
 
-  for (const item of items) {
+  for (const { kept: item, entries } of groupFeedByNumber(items)) {
+    folded += entries.filter((e) => e.feedId !== item.feedId).length;
     const sessionId = await sessionForYear(db, city, numberYear(item), sessionIds);
     const feedExt = `onboard-${item.feedId}`;
 
@@ -149,9 +182,12 @@ export async function writeFeed(
     );
     bills++;
 
-    if (item.final) {
+    // Every entry's Final, on the one row (each has its own date, so its own roll call).
+    const finals = new Map<string, NonNullable<FeedItem['final']>>();
+    for (const e of [...entries, item]) if (e.final) finals.set(e.final.date, e.final);
+    for (const final of finals.values()) {
       const question = 'Final passage';
-      const t = item.final.tally;
+      const t = final.tally;
       await db.query(
         `INSERT INTO essentials.legislative_roll_calls AS r
            (id, city_scope, bill_id, external_vote_id, meeting_date, question, question_order, outcome,
@@ -165,14 +201,14 @@ export async function writeFeed(
                IS DISTINCT FROM (EXCLUDED.outcome, EXCLUDED.yes_count, EXCLUDED.no_count, EXCLUDED.abstain_count,
                                  EXCLUDED.meeting_date)`,
         [
-          city, bill.rows[0].id, externalVoteId(city, item.final.date, item.itemNumber, question),
-          item.final.date, question, item.final.outcome, t?.yes ?? null, t?.no ?? null, t?.abstain ?? null,
+          city, bill.rows[0].id, externalVoteId(city, final.date, item.itemNumber, question),
+          final.date, question, final.outcome, t?.yes ?? null, t?.no ?? null, t?.abstain ?? null,
         ],
       );
       pending++;
     }
   }
-  return { bills, pending };
+  return { bills, pending, folded };
 }
 
 /**
