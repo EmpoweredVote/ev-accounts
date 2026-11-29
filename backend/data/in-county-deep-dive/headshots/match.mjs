@@ -15,7 +15,11 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
-const targets = JSON.parse(readFileSync(join(HERE, 'targets.json'), 'utf8')).filter((t) => t.no_photo);
+// 🔴 EVERYONE in a county takes part in the "names someone else" tests; only people with no photo get candidates.
+// Pass 2 (2026-11-29) filtered to no-photo people BEFORE those tests, so once Jordan Brewer had a portrait his name no
+// longer counted as "someone else": Clinton's brewer.jpg, in a block naming three commissioners, was offered for Kevin
+// Myers, and Decatur's "Brian Wenning" / "Gabriel Nobbe" alts were offered to Diane Hoeing Wenning and Rick Nobbe.
+const targets = JSON.parse(readFileSync(join(HERE, 'targets.json'), 'utf8'));
 const countyFiles = readdirSync(join(HERE, '..', 'counties')).map((f) => JSON.parse(readFileSync(join(HERE, '..', 'counties', f), 'utf8')));
 
 const norm = (s) => (s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[’']/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
@@ -66,6 +70,7 @@ for (const cf of countyFiles) {
   }
   let matched = 0;
   for (const { p, k } of keyed) {
+    if (!p.no_photo) continue;
     const cands = [];
     for (const im of imgs) {
       const file = norm(decodeURIComponent((im.src.split('?')[0].split('/').pop() || '')).replace(/\.[a-z]+$/i, ''));
@@ -89,6 +94,9 @@ for (const cf of countyFiles) {
           // "Michael.webp" for Michael R. Bell is HIS first name, though it is Vickie E. Michael's surname
           && !k.firsts.some((f) => own.includes(f) && o.k.lastKey.replace(/ /g, '') === f));
         if (other) best = null;
+        // an alt that names ANOTHER FULL PERSON and not this one: "Brian Wenning" offered to Diane Hoeing Wenning
+        const altN = norm(im.alt);
+        if (best && altN && !supports(altN, k) && keyed.some((o) => o.p.id !== p.id && supports(altN, o.k))) best = null;
       }
       if (best) cands.push({ ...best, src: im.src, srcset: im.srcset, link: im.link, w: im.w, h: im.h, page: im.page, near: im.near.slice(0, 160), alt: im.alt });
     }

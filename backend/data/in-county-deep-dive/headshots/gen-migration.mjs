@@ -14,8 +14,14 @@ const HERE = dirname(fileURLToPath(import.meta.url));
 const slot = process.argv[2];
 if (!/^CC_\d{4}$/.test(slot || '')) { console.error('usage: gen-migration.mjs CC_NNNN'); process.exit(2); }
 const MIG = join(HERE, '..', '..', '..', 'migrations');
-const rows = JSON.parse(readFileSync(join(HERE, 'uploaded.json'), 'utf8')).filter((r) => r.verified)
+// --only-cropped: just this round (the ids in cropped.json), so a later pass does not re-list people an earlier
+// migration already wired. --extra-header <file>: a paragraph describing this pass, inserted into the header.
+const onlyCropped = process.argv.includes('--only-cropped');
+const extraHeaderFile = process.argv.includes('--extra-header') ? process.argv[process.argv.indexOf('--extra-header') + 1] : null;
+const cropIds = new Set(JSON.parse(readFileSync(join(HERE, 'cropped.json'), 'utf8')).map((r) => r.id));
+const rows = JSON.parse(readFileSync(join(HERE, 'uploaded.json'), 'utf8')).filter((r) => r.verified && (!onlyCropped || cropIds.has(r.id)))
   .sort((a, b) => (a.county + a.name).localeCompare(b.county + b.name));
+const extraHeader = extraHeaderFile ? readFileSync(extraHeaderFile, 'utf8').trimEnd().split('\n').map((l) => `-- ${l}`.trimEnd()).join('\n') + '\n--\n' : '';
 const decisions = JSON.parse(readFileSync(join(HERE, 'decisions.json'), 'utf8'));
 const q = (s) => `'${String(s).replace(/'/g, "''")}'`;
 const imgId = (pid) => { const h = createHash('sha1').update(`in-county-headshot:${pid}`).digest('hex');
@@ -26,7 +32,9 @@ const enlarged = rows.filter((r) => r.scale > 1);
 
 const values = rows.map((r) => {
   const lic = `${r.county} County, Indiana official portrait (${host(r.page)}, read 2026-11-28/29; matched by the name printed beside the image); `
-    + `${r.srcW}x${r.srcH} original cropped ${r.crop} to 4:5 and scaled x${r.scale} to 600x750, nothing composited. No rights statement found on the page. (${slot})`;
+    + `${r.srcW}x${r.srcH} original cropped ${r.crop} to 4:5 and scaled x${r.scale} to 600x750, nothing composited. `
+    + (/Portraits by Lori/.test(decisions[r.id]?.note ?? '') ? 'The page credits its photos: "Photos donated by Portraits by Lori". ' : 'No rights statement found on the page. ')
+    + `(${slot})`;
   return `    (${q(imgId(r.id))},${q(r.id)},${q(r.name)},${q(r.page)},${q(lic)})`;
 }).join(',\n');
 
@@ -34,7 +42,7 @@ const sql = `-- ${slot}_in_county_officials_headshots.sql
 -- ${slot}: headshots for ${rows.length} Indiana county officials seeded by CC_0537–CC_0545 and CC_0547 (the county deep dive),
 -- across ${counties.length} counties. Requires those migrations applied (they are, 2026-11-28).
 --
--- SOURCE. Each county's OWN website, crawled 2026-11-28/29 with headless Chrome
+${extraHeader}-- SOURCE. Each county's OWN website, crawled 2026-11-28/29 with headless Chrome
 -- (backend/data/in-county-deep-dive/headshots/harvest.mjs). A portrait was matched to a person only by the NAME PRINTED
 -- BESIDE IT — the image's alt text, title, caption, or the smallest enclosing block of text — carrying the person's last
 -- name and a first name they go by (match.mjs). Position on a page was never evidence (GA-3), a block naming two people

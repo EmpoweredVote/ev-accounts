@@ -37,9 +37,13 @@ const SKIP_RE = /\.(pdf|docx?|xlsx?|jpe?g|png|gif|zip)(\?|$)|mailto:|tel:|javasc
 const counties = readdirSync(COUNTIES).filter((f) => f.endsWith('.json')).map((f) => JSON.parse(readFileSync(join(COUNTIES, f), 'utf8')))
   .filter((c) => !only || only.includes(c.fips));
 
+// Prosecutors' own sites, from IPAC's statewide list (find-office-sites.mjs). Most are off the county's host.
+const OFFICE_SITES = existsSync(join(HERE, 'office-sites.json')) ? JSON.parse(readFileSync(join(HERE, 'office-sites.json'), 'utf8')) : {};
+
 function seeds(c) {
   const s = new Set();
   if (c.website) s.add(c.website.replace(/\/$/, ''));
+  for (const o of OFFICE_SITES[c.county]?.prosecutor ?? []) s.add(o.href.replace(/\/$/, ''));
   for (const v of Object.values(c.sources || {})) {
     const m = String(v).match(/^([a-z0-9.-]+\.[a-z]{2,}(?:\/[^\s:"]*)?)\s*(?:\(|:)/i);
     if (m && !/^(www\.)?in\.gov\/(?!counties\/)|indianasheriffs|ipac|courts\.in\.gov|sos\.in\.gov/i.test(m[1])) s.add('https://' + m[1].replace(/\/$/, ''));
@@ -102,7 +106,8 @@ async function harvestCounty(ctx, c) {
             : u.hostname.replace(/^www\./, '').endsWith(host0) || host0.endsWith(u.hostname.replace(/^www\./, ''));
           const officeLink = OFFICE_RE.test(l.text) || OFFICE_RE.test(u.pathname);
           // off-site only for a sheriff's or prosecutor's own site named in the link text
-          const offSiteOk = !sameSite && /sheriff|prosecut/i.test(l.text + u.hostname) && depth === 0;
+          // (pass 2: one level deeper, because many counties link the sheriff's site from a department page, not the home page)
+          const offSiteOk = !sameSite && /sheriff|prosecut/i.test(l.text + u.hostname) && depth <= 1;
           if ((sameSite && officeLink) || offSiteOk) queue.push({ url: u.href.replace(/#.*$/, ''), depth: depth + 1 });
         }
       }

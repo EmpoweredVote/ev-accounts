@@ -76,8 +76,16 @@ match.mjs → fetch.mjs → decide.mjs → crop.mjs → upload.mjs → gen-migra
 used, enlarged, when it is the only source (165 are enlarged, up to x6.25); a disc crop is cut to a 4:5 rectangle
 inside the circle (8). 24 counties yielded none: Blackford, Carroll, Clay, Fayette, Franklin, Grant, Hendricks,
 Jasper, Jennings, Johnson, LaGrange, Marshall, Newton, Ohio, Orange, Parke, Pulaski, Spencer, St. Joseph, Union, Vigo,
-Warren, Warrick, Whitley (no portraits on the crawled pages, placeholders only, or icons). Next source to try:
-sheriffs' and prosecutors' own sites. To resume: decisions.json is kept, so a re-run shows only undecided people.
+Warren, Warrick, Whitley (no portraits on the crawled pages, placeholders only, or icons). To resume: decisions.json is
+kept, so a re-run shows only undecided people.
+
+**Pass 2 (CC_0552, applied 2026-11-29): +10, so 274 of 1,768 in all.** Prosecutors' own sites (IPAC list, 74 counties,
+`headshots/find-office-sites.mjs`) and outside sheriff sites one link deeper. The yield was small because the pages were
+already reached: sheriff pages were crawled in 49 of the 60 counties still missing a sheriff photo, and their portraits are
+either absent or labelled with no name. A surname-only rule was measured and rejected (most hits were other people).
+The tightened matcher (everyone in the county counts as "someone else") removed six wrong offers and contradicts none of
+the 274 published. What is left (~1,490, mostly council 581 and commissioners 202) is not on the counties' sites; the next
+source would have to be outside them (campaign sites, local newspapers — check licensing first).
 
 ## Duplicate-people fixes (CC_0549, applied 2026-11-29)
 
