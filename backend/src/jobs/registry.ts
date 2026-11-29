@@ -46,6 +46,7 @@ import { pool } from '../lib/db.js';
 import { runFederalBillsRefresh } from '../lib/federal/federalBillsRefresh.js';
 import { runFederalVotesRefresh } from '../lib/federal/federalVotesRefresh.js';
 import { runJobHealthCheck } from '../lib/jobHealth.js';
+import { runRecordTopics } from '../lib/recordTopics/job.js';
 
 export type JobFn = () => Promise<unknown>;
 
@@ -114,6 +115,12 @@ export const JOBS: Record<string, JobFn> = {
   // before anything is confirmed. A city runs only when `enabled` in data/local-record/cities.json. Fails (non-zero
   // exit) when a NEW exception is logged, so job health shows it. LOCAL_RECORD_DRY_RUN=1 rolls every city back.
   'local-record': () => runLocalRecordJob(),
+  // Topic tags for bills, votes and council items (CA_0440, design docs/superpowers/specs/2026-11-29-record-topic-tags-
+  // design.md). Drains essentials.bill_topic_queue, which legiscan, federal-bills and local-record fill. Federal bills
+  // are tagged from the reviewed CRS mapping; other bills by the AI model against the approved codebook (held until the
+  // gold check passes). LAST step of ev-jobs-legiscan, after local-record. Needs ANTHROPIC_API_KEY on the jobs
+  // service. RECORD_TOPICS_DRY_RUN=1 writes nothing.
+  'record-topics': () => runRecordTopics(),
   // Never had an in-process cron: until 2026-09-23 it ran only from the admin endpoint.
   // Heavy (1.58 GB ZIP held in memory while it is parsed), so it runs as its own process.
   'cal-access': () => runAdapterForAll('cal_access'),

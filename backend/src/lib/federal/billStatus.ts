@@ -40,6 +40,9 @@ export interface FederalBill {
   passedAt: string | null;
   signedAt: string | null;
   topicTags: string[];
+  /** CRS policy area (one per bill, or ''), and every CRS legislative subject, uncapped (CA_0440). */
+  policyArea: string;
+  subjects: string[];
   url: string;
   sponsorBioguide: string;
   cosponsorBioguides: string[];
@@ -138,8 +141,14 @@ export function parseBillStatus(
 
   const tags: string[] = [];
   const addTag = (n: string) => { if (n && !tags.includes(n)) tags.push(n); };
-  addTag(text('> policyArea > name'));
-  bill.find('subjects > legislativeSubjects > item > name').each((_, el) => addTag($(el).text().trim()));
+  const policyArea = text('> policyArea > name').replace(/\s+/g, ' ').trim();
+  addTag(policyArea);
+  const subjects: string[] = [];
+  bill.find('subjects > legislativeSubjects > item > name').each((_, el) => {
+    const n = $(el).text().replace(/\s+/g, ' ').trim();
+    addTag(n);
+    if (n && !subjects.includes(n)) subjects.push(n);
+  });
 
   const statusLabel = statusOf(type, latest, laws.length > 0, chambers);
   const sponsor = bill.children('sponsors').children('item').first();
@@ -160,6 +169,8 @@ export function parseBillStatus(
     passedAt: (statusLabel === 'Passed' || statusLabel === 'Signed') && passedAt ? passedAt : null,
     signedAt: laws.length > 0 && lawDate ? lawDate : null,
     topicTags: tags.slice(0, 10),
+    policyArea,
+    subjects,
     url: congressGovUrl(congress, type, num),
     sponsorBioguide: sponsor.length ? text('> bioguideId', sponsor) : '',
     cosponsorBioguides: [...new Set(cosponsors)].sort(),

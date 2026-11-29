@@ -4,6 +4,7 @@ import type { RecordBill } from './recordBills.js';
 import { externalVoteId, type Queryable } from './store.js';
 import { normaliseItemNumber, sponsorSubject, type Sponsorship } from './sponsorships.js';
 import { EXCEPTION_CAUSES } from './types.js';
+import { queueBills } from '../recordTopics/sourceSubjects.js';
 import type { CheckResult, CityScope, ExceptionCause, FeedItem, MinutesRollCall } from './types.js';
 
 /** Year of a feed number: '2026-02' -> 2026, '21-23' -> 2021. Falls back to the Final action's year. */
@@ -91,7 +92,10 @@ export async function writeRecordBills(
         `UPDATE essentials.legislative_bills SET title = $2 WHERE id = $1 AND title IS DISTINCT FROM $2`,
         [have.id, bill.title],
       );
-      if ((up.rowCount ?? 0) > 0) retitled++;
+      if ((up.rowCount ?? 0) > 0) {
+        retitled++;
+        await queueBills(db, [have.id], 'title');
+      }
       continue;
     }
     const sessionId = await sessionFor(db, city, bill.itemNumber, sessions);
@@ -104,7 +108,10 @@ export async function writeRecordBills(
        RETURNING id`,
       [sessionId, `onboard-record:${bill.itemNumber}`, city, bill.itemNumber, bill.title],
     );
-    if ((ins.rowCount ?? 0) > 0) made++;
+    if ((ins.rowCount ?? 0) > 0) {
+      made++;
+      await queueBills(db, [ins.rows[0].id], 'new');
+    }
   }
   return { made, retitled, skipped };
 }
@@ -165,8 +172,13 @@ export async function writeFeed(
       [city, feedExt, itemNumberForms(item.itemNumber)],
     );
 
+    // `prior` reads the row as it stood before this statement (one snapshot), so `topic_inputs_changed` says
+    // whether the title or summary the topic classifier reads is new (CA_0440).
     const bill = await db.query(
-      `INSERT INTO essentials.legislative_bills AS b
+      `WITH prior AS (
+         SELECT title, summary FROM essentials.legislative_bills WHERE external_id = $2 AND jurisdiction = $3
+       ), up AS (
+       INSERT INTO essentials.legislative_bills AS b
          (id, session_id, external_id, jurisdiction, number, title, summary, raw_status, status_label,
           passed_at, url, source)
        VALUES (gen_random_uuid(), $1, $2, $3, $4, $5, $6, $7, $7, $8, $9, 'onboard')
@@ -174,13 +186,18 @@ export async function writeFeed(
          session_id = EXCLUDED.session_id, number = EXCLUDED.number, title = EXCLUDED.title,
          summary = EXCLUDED.summary, raw_status = EXCLUDED.raw_status, status_label = EXCLUDED.status_label,
          passed_at = EXCLUDED.passed_at, url = EXCLUDED.url
-       RETURNING id`,
+       RETURNING id, title, summary)
+       SELECT up.id,
+              NOT EXISTS (SELECT 1 FROM prior p WHERE (p.title, p.summary) IS NOT DISTINCT FROM (up.title, up.summary))
+                AS topic_inputs_changed
+         FROM up`,
       [
         sessionId, feedExt, city, item.itemNumber, item.title, item.synopsis ?? '', item.status,
         item.final?.outcome === 'passed' ? item.final.date : null, item.pageUrl,
       ],
     );
     bills++;
+    if (bill.rows[0]?.topic_inputs_changed) await queueBills(db, [bill.rows[0].id], 'feed');
 
     // Every entry's Final, on the one row (each has its own date, so its own roll call).
     const finals = new Map<string, NonNullable<FeedItem['final']>>();
