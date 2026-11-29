@@ -46,10 +46,17 @@ export interface RecordBillRollCall {
   documentUrl: string; source: 'reader' | 'owner-check';
 }
 
+/**
+ * A feed number that loses its printed status. `pendingFrom` / `pendingTo`: the pending Final passage id writeFeed
+ * built from the old number, and the id built from the new one (computed, not looked up; null when the feed lists no
+ * Final). --apply re-keys that pending roll call, so the item does not show a stale pending Final next to the new one.
+ */
+export interface NumberFix { externalId: string; from: string; to: string; pendingFrom: string | null; pendingTo: string | null }
+
 export interface RecordBillsFile {
   city: string; hash: string;
   /** Feed items whose printed number carried a status: `from` is the number stored today, `to` the number without it. */
-  numberFixes: { externalId: string; from: string; to: string }[];
+  numberFixes: NumberFix[];
   bills: RecordBill[];
   rollCalls: RecordBillRollCall[];
   sponsorships: SponsorRowOut[];
@@ -157,11 +164,14 @@ async function plan(ctx: RecordBillsRunContext, deps: FirstLoadDeps): Promise<Pl
   const picked = pickRecordBills([...read.headings, ...packetHeadings], needed, feedNumbers);
 
   // Feed items whose printed number carried a status: the stored number is the one writeFeed built from it.
-  const numberFixes = read.items.filter((i) => i.printedNumber !== undefined).map((i) => ({
-    externalId: `onboard-${i.feedId}`,
-    from: `${i.itemNumber.slice(0, i.itemNumber.length - i.number.length)}${i.printedNumber as string}`,
-    to: i.itemNumber,
-  })).sort((a, b) => byItem(a.to, b.to) || cmp(a.externalId, b.externalId));
+  const numberFixes: NumberFix[] = read.items.filter((i) => i.printedNumber !== undefined).map((i) => {
+    const from = `${i.itemNumber.slice(0, i.itemNumber.length - i.number.length)}${i.printedNumber as string}`;
+    return {
+      externalId: `onboard-${i.feedId}`, from, to: i.itemNumber,
+      pendingFrom: i.final ? externalVoteId(city.scope, i.final.date, from, 'Final passage') : null,
+      pendingTo: i.final ? externalVoteId(city.scope, i.final.date, i.itemNumber, 'Final passage') : null,
+    };
+  }).sort((a, b) => byItem(a.to, b.to) || cmp(a.externalId, b.externalId));
 
   const onRow = (n: string) => picked.bills.some((b) => sameItem(b.itemNumber, n)) || numberFixes.some((f) => sameItem(f.to, n));
   const rcOrder = (a: { itemNumber: string; date: string; question: string; documentUrl: string }, b: typeof a) =>
@@ -244,7 +254,7 @@ async function applyRecordBills(
   const db = await (deps.connect as NonNullable<FirstLoadDeps['connect']>)();
   const { read, file } = p;
   const done = {
-    numbersFixed: 0, billsMade: 0, billsRetitled: 0, billsSkipped: 0, documentsSaved: 0,
+    numbersFixed: 0, pendingRekeyed: 0, pendingDeleted: 0, billsMade: 0, billsRetitled: 0, billsSkipped: 0, documentsSaved: 0,
     rollCallsConfirmed: 0, votesWritten: 0, rollCallsSkippedStored: 0, rollCallsNoBill: 0,
     sponsorshipsWritten: 0, sponsorSubjectsSkippedStored: 0, sponsorUnknownItems: 0, exceptionsResolved: 0,
   };
@@ -257,6 +267,40 @@ async function applyRecordBills(
         [f.to, f.externalId, city.scope, f.from],
       );
       done.numbersFixed += up.rowCount ?? 0;
+      // The pending Final writeFeed stored under the old number's id: re-keyed to the new id, so writeConfirmed
+      // upserts onto it. Guarded by bill, old id and pending state, so it runs safely for every fix (also one whose
+      // number was already fixed elsewhere) and does nothing on a repeat. When the new id is already taken, the old
+      // pending row is deleted, only if no vote row points at it.
+      if (!f.pendingFrom || !f.pendingTo || f.pendingFrom === f.pendingTo) continue;
+      const bill = await db.query(
+        `SELECT id FROM essentials.legislative_bills WHERE external_id = $1 AND jurisdiction = $2 LIMIT 1`, [f.externalId, city.scope],
+      );
+      const billId = (bill.rows[0] as { id: string } | undefined)?.id;
+      if (!billId) continue;
+      const stale = await db.query(
+        `SELECT id FROM essentials.legislative_roll_calls WHERE city_scope = $1 AND bill_id = $2 AND external_vote_id = $3 AND state = 'pending_minutes'`,
+        [city.scope, billId, f.pendingFrom],
+      );
+      if (!stale.rows.length) continue;
+      const taken = await db.query(
+        `SELECT 1 FROM essentials.legislative_roll_calls WHERE city_scope = $1 AND external_vote_id = $2 LIMIT 1`, [city.scope, f.pendingTo],
+      );
+      if (!taken.rows.length) {
+        const up2 = await db.query(
+          `UPDATE essentials.legislative_roll_calls SET external_vote_id = $4, updated_at = now()
+           WHERE city_scope = $1 AND bill_id = $2 AND external_vote_id = $3 AND state = 'pending_minutes'`,
+          [city.scope, billId, f.pendingFrom, f.pendingTo],
+        );
+        done.pendingRekeyed += up2.rowCount ?? 0;
+      } else {
+        const del = await db.query(
+          `DELETE FROM essentials.legislative_roll_calls r
+           WHERE r.city_scope = $1 AND r.bill_id = $2 AND r.external_vote_id = $3 AND r.state = 'pending_minutes'
+             AND NOT EXISTS (SELECT 1 FROM essentials.legislative_votes v WHERE v.roll_call_id = r.id)`,
+          [city.scope, billId, f.pendingFrom],
+        );
+        done.pendingDeleted += del.rowCount ?? 0;
+      }
     }
     // 2. Record-made bill rows (never a feed row; an existing record row takes the latest title).
     /** Items (four-digit form) whose bill this apply made, or that got a roll call or sponsor row written. */
@@ -426,7 +470,13 @@ function reportMd(p: Plan, names: NameFile): string {
     'At --apply, a roll call already confirmed or a sponsor subject already stored is skipped, never rewritten.', '',
     `## Number fixes (${f.numberFixes.length})`, '',
     'The feed printed a status after the number. The stored number loses it.', '',
-    ...(f.numberFixes.length ? f.numberFixes.map((x) => `- ${x.from} → ${x.to} (${x.externalId})`) : ['- none']), '',
+    'Its pending Final passage, stored under the old number, is re-keyed to the new id (or deleted when the new id is taken and no vote points at it).', '',
+    ...(f.numberFixes.length
+      ? f.numberFixes.flatMap((x) => [
+        `- ${x.from} → ${x.to} (${x.externalId})`,
+        `  - Pending Final: ${x.pendingFrom && x.pendingTo ? `${x.pendingFrom} → ${x.pendingTo}` : 'none (the feed lists no Final)'}`,
+      ])
+      : ['- none']), '',
     `## Bills (${f.bills.length})`, '',
     ...(f.bills.length
       ? f.bills.flatMap((b) => [`- **${b.itemNumber}**: ${b.title}`, `  - Heading (${b.meetingDate}): "${b.line}"`, `  - Document: ${b.documentUrl}`])

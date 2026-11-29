@@ -982,7 +982,7 @@ export interface FirstLoadResult {
   packetsApplied?: { sponsorshipsWritten: number; skippedStored: number; documentsSaved: number; unknownItems: number; dropped: number; keptStored: number; exceptions: number };
   /** --apply --record-bills: number fixes, record-made bill rows, and the roll calls and sponsors on them. */
   recordBillsApplied?: {
-    numbersFixed: number; billsMade: number; billsRetitled: number; billsSkipped: number; documentsSaved: number;
+    numbersFixed: number; pendingRekeyed: number; pendingDeleted: number; billsMade: number; billsRetitled: number; billsSkipped: number; documentsSaved: number;
     rollCallsConfirmed: number; votesWritten: number; rollCallsSkippedStored: number; rollCallsNoBill: number;
     sponsorshipsWritten: number; sponsorSubjectsSkippedStored: number; sponsorUnknownItems: number; exceptionsResolved: number;
   };
