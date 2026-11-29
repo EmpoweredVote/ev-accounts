@@ -8,7 +8,9 @@
  *   - the feed number fixes (a feed item whose printed number carried a status, stored as "App Ord 23-23 (Vetoed)");
  *   - the bill rows made from item headings in the city's documents, for items the feed does not list;
  *   - the confirmed roll calls, owner-checked roll calls and sponsorships on those items (made bill or fixed number).
- * A dry run opens no database: it writes record-bills.json (with a hash) and record-bills-report.md.
+ * Packet agenda headings prove items to the item check, as vote-document headings do: the city is read once to pick
+ * the packets, then again with their headings. A dry run opens no database: it writes record-bills.json (with a
+ * hash) and record-bills-report.md.
  *
  * `--apply --record-bills` refuses unless record-bills.json holds the hash of a fresh read. It then writes, in one
  * transaction, only those rows. A roll call already confirmed or a sponsor subject already stored is never rewritten.
@@ -92,21 +94,19 @@ interface Plan {
 async function plan(ctx: RecordBillsRunContext, deps: FirstLoadDeps): Promise<Plan> {
   const { city, names, roster, now } = ctx;
   if (!deps.fetchPacket) throw new Error('--record-bills needs a packet downloader (fetchPacket)');
-  const read = await readCity(city, names, roster, now, deps);
+  // A first read tells which packets to read: the meetings --packets reads (the same rule, the same cache), plus the
+  // meetings with a roll call that failed only on an unknown item (a packet agenda heading may prove it).
+  const first = await readCity(city, names, roster, now, deps);
   const { terms } = termsFromRoster(roster, names);
-  const before = resolveSponsorships(read.sponsorFindings, names, terms);
-
-  // The packets --packets reads (the same rule, the same cache): their agenda headings and sponsor entries.
+  const before = resolveSponsorships(first.sponsorFindings, names, terms);
   const today = now.toISOString().slice(0, 10);
-  const wanted = packetMeetings(read.reader, before.sponsorships, ctx.ownerChecks.filter((c) => c.about === 'sponsors').map((c) => c.date));
-  const inWindow = read.packets.filter((p) => p.meetingDate >= WINDOW_START && p.meetingDate <= today && wanted.has(p.meetingDate))
+  const wanted = packetMeetings(first.reader, before.sponsorships, ctx.ownerChecks.filter((c) => c.about === 'sponsors').map((c) => c.date));
+  for (const r of first.reader) if (r.status === 'failed' && r.cause === 'unknown_item') wanted.add(r.date);
+  const inWindow = first.packets.filter((p) => p.meetingDate >= WINDOW_START && p.meetingDate <= today && wanted.has(p.meetingDate))
     .sort((a, b) => a.meetingDate.localeCompare(b.meetingDate) || a.fileId - b.fileId);
-  const itemDates = itemDatesFrom(read.reader, read.items);
   const texts = new Map<string, { doc: PacketDocument; text: string }>();
   const packetHeadings: HeadingSeen[] = [];
-  const packetFindings: SponsorFinding[] = [];
   const packetSkips: (PacketSkip & { date: string })[] = [];
-  const disputedSet = new Set<string>();
   for (const p of inWindow) {
     const skip = (reason: PacketSkip['reason'], detail: string) => packetSkips.push({ url: p.url, reason, detail, date: p.meetingDate });
     let got: Awaited<ReturnType<NonNullable<FirstLoadDeps['fetchPacket']>>>;
@@ -127,7 +127,15 @@ async function plan(ctx: RecordBillsRunContext, deps: FirstLoadDeps): Promise<Pl
     if (!text.trim()) { skip('no_text', 'the packet has no text (a scanned image)'); continue; }
     texts.set(p.url, { doc: p, text });
     packetHeadings.push(...agendaHeadings(text).map((heading) => ({ heading, meetingDate: p.meetingDate, documentUrl: p.url })));
-    const got2 = packetSponsorFindings(text, p, p.meetingDate, null, itemDates);
+  }
+  // The read used for every row: packet agenda headings prove items to the item check, as vote-document headings do
+  // (spec section 3). Read again only when a packet heads an item; the cache makes the second read cheap.
+  const read = packetHeadings.length ? await readCity(city, names, roster, now, deps, packetHeadings) : first;
+  const itemDates = itemDatesFrom(read.reader, read.items);
+  const packetFindings: SponsorFinding[] = [];
+  const disputedSet = new Set<string>();
+  for (const { doc, text } of texts.values()) {
+    const got2 = packetSponsorFindings(text, doc, doc.meetingDate, null, itemDates);
     packetFindings.push(...got2.findings);
     for (const pr of got2.problems) if (pr.cause === 'sponsor_disagrees') disputedSet.add(subjectKeyOf(pr.subject));
   }
@@ -251,10 +259,16 @@ async function applyRecordBills(
       done.numbersFixed += up.rowCount ?? 0;
     }
     // 2. Record-made bill rows (never a feed row; an existing record row takes the latest title).
-    const made = await writeRecordBills(db, city.scope, file.bills);
-    done.billsMade = made.made;
-    done.billsRetitled = made.retitled;
-    done.billsSkipped = made.skipped;
+    /** Items (four-digit form) whose bill this apply made, or that got a roll call or sponsor row written. */
+    const touched = new Set<string>();
+    // One bill at a time, so the bills made here are known by name (writeRecordBills only counts).
+    for (const b of file.bills) {
+      const made = await writeRecordBills(db, city.scope, [b]);
+      done.billsMade += made.made;
+      done.billsRetitled += made.retitled;
+      done.billsSkipped += made.skipped;
+      if (made.made > 0) touched.add(normaliseItemNumber(b.itemNumber));
+    }
 
     // 3. Source documents, saved once each when a row written needs them (as --packets saves them).
     const docId = new Map<string, string>();
@@ -315,6 +329,7 @@ async function applyRecordBills(
       done.rollCallsConfirmed++;
       done.votesWritten += r.votes?.length ?? 0;
       fixed.push(subjectOf(r));
+      touched.add(normaliseItemNumber(r.itemNumber));
     }
     for (const o of p.owner) {
       if (await isConfirmed(o.date, o.itemNumber, o.question)) { done.rollCallsSkippedStored++; continue; }
@@ -334,6 +349,7 @@ async function applyRecordBills(
       done.rollCallsConfirmed++;
       done.votesWritten += o.votes.length;
       fixed.push(subjectOf(o));
+      touched.add(normaliseItemNumber(o.itemNumber));
     }
 
     // 5. Sponsorships, one subject at a time, only for subjects with nothing stored (any label padding, either form).
@@ -358,16 +374,16 @@ async function applyRecordBills(
       const w = await writeSponsorships(db, city.scope, runId, rows, { subjectsRead: new Set([subject]) });
       done.sponsorshipsWritten += w.written;
       done.sponsorUnknownItems += w.unknownItems;
-      if (w.written > 0) fixed.push(subject);
+      if (w.written > 0) {
+        fixed.push(subject);
+        touched.add(normaliseItemNumber(itemNumber));
+      }
     }
 
     // 6. The "<item> no title" exception of an item that has a bill row now.
-    const items = new Map<string, string>();
-    for (const n of [...file.bills.map((b) => b.itemNumber), ...p.reader.map((r) => r.itemNumber), ...p.owner.map((o) => o.itemNumber), ...p.sponsorships.map((s) => s.itemNumber)]) {
-      if (!items.has(normaliseItemNumber(n))) items.set(normaliseItemNumber(n), n);
-    }
-    for (const [key, n] of [...items].sort(([a], [b]) => cmp(a, b))) {
-      const bill = await findBill(db, city.scope, n);
+    //    Only when this apply made that bill or wrote a row on it.
+    for (const key of [...touched].sort()) {
+      const bill = await findBill(db, city.scope, key);
       if (bill && bill !== 'ambiguous') fixed.push(`${storedForm(key)} no title`);
     }
 
@@ -402,7 +418,7 @@ function reportMd(p: Plan, names: NameFile): string {
   const nameOf = (id: string): string => names.members.find((m) => m.politicianId === id)?.variants[0] ?? id;
   const tally = (t: PrintedTally) => `${t.yes}-${t.no}-${t.abstain}`;
   const noTitleLine = (x: NoTitleItem) =>
-    `- ${x.itemNumber}${x.billMade ? ' (a packet agenda heading gives a title, so a bill row is made; its roll calls still need a titled heading in a vote document)' : ''}: ${x.urls.length ? x.urls.join(' ') : 'no document listed'}`;
+    `- ${x.itemNumber}${x.billMade ? ' (another heading gives a title, so a bill row is made)' : ''}: ${x.urls.length ? x.urls.join(' ') : 'no document listed'}`;
   return [
     '# Council record: bill rows made from city records', '',
     `Rows to write: ${f.numberFixes.length} number fixes, ${f.bills.length} bill rows, ${f.rollCalls.length} roll calls, `

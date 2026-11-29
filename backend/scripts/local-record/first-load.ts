@@ -627,7 +627,14 @@ export function termsFromRoster(roster: InventoryRoster, names: NameFile): { ter
   return { terms, unmatched };
 }
 
-export async function readCity(city: CityConfig, names: NameFile, roster: InventoryRoster, now: Date, deps: FirstLoadDeps): Promise<Read> {
+/**
+ * `extraHeadings`: item headings read elsewhere in the same run (--record-bills passes packet agenda headings). A
+ * titled one proves its item to the item check, as a vote document's heading does; any one counts for the no_title
+ * probe. They are not added to `read.headings`. Empty by default, so the normal first load is unchanged.
+ */
+export async function readCity(
+  city: CityConfig, names: NameFile, roster: InventoryRoster, now: Date, deps: FirstLoadDeps, extraHeadings: HeadingSeen[] = [],
+): Promise<Read> {
   const years = Array.from({ length: now.getUTCFullYear() - 2020 + 1 }, (_, i) => 2020 + i);
   const feed = await readFeeds(city, now, deps, years);
   // A Final before the window would sit pending forever: its minutes are not read.
@@ -673,8 +680,9 @@ export async function readCity(city: CityConfig, names: NameFile, roster: Invent
     later.push(() => useDocument(doc, bytes, text, parse));
   }
   // An item headed with a title in a document read is known to the item check; an untitled heading proves nothing.
-  const titled = read.headings.filter((s) => s.heading.title !== null).map((s) => s.heading.itemNumber);
-  const headed = read.headings.map((s) => s.heading.itemNumber);
+  const allHeadings = [...read.headings, ...extraHeadings];
+  const titled = allHeadings.filter((s) => s.heading.title !== null).map((s) => s.heading.itemNumber);
+  const headed = allHeadings.map((s) => s.heading.itemNumber);
   /** Items whose roll calls fail only because their headings have no title (they pass with every heading known). */
   const untitledNeeded = new Map<string, string>();
   function useDocument(doc: VoteDocument, bytes: Uint8Array, text: string, parse: MinutesParse) {
@@ -706,7 +714,7 @@ export async function readCity(city: CityConfig, names: NameFile, roster: Invent
   for (const step of later) step();
   // An item a roll call needs whose headings all lack a title: one steady exception per item (as the weekly job).
   for (const [key, n] of [...untitledNeeded].sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))) {
-    const urls = [...new Set(read.headings.filter((s) => sameItem(s.heading.itemNumber, n)).map((s) => s.documentUrl))].sort();
+    const urls = [...new Set(allHeadings.filter((s) => sameItem(s.heading.itemNumber, n)).map((s) => s.documentUrl))].sort();
     const itemNumber = storedForm(key);
     read.exceptions.push({ cause: 'unknown_item', subject: `${itemNumber} no title`, detail: { reason: 'no_title', itemNumber, urls } });
   }

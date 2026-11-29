@@ -344,12 +344,13 @@ describe('--record-bills: an owner-checked roll call waiting on a bill', () => {
     expect(report).toMatch(/## Items headed without a title \(1\)[\s\S]*- App Ord 2026-03: https:/);
   });
 
-  it('a packet agenda heading titles it: the bill is made and the owner-checked roll call is listed and written', async () => {
+  it('a reader roll call whose only titled heading is in a packet agenda: the bill is made and the roll call listed and written', async () => {
     const { s, r, d } = await owner(`${AGENDA}\n\n${PACKET_TEXT}`);
     const f = fileOf(s.out);
     expect(f.bills).toEqual([expect.objectContaining({ itemNumber: 'App Ord 2026-03', title: 'To Make Additional Appropriations', documentUrl: PKT_URL })]);
-    expect(f.rollCalls).toEqual([expect.objectContaining({ itemNumber: 'App Ord 2026-03', question: 'Final passage', source: 'owner-check' })]);
-    expect(readFileSync(r.summaryPath!, 'utf8')).toContain('App Ord 2026-03 (a packet agenda heading gives a title');
+    // The packet heading proves the item to the reader too, so its roll call is the reader's; the owner's check is not needed.
+    expect(f.rollCalls).toEqual([expect.objectContaining({ itemNumber: 'App Ord 2026-03', question: 'Final passage', source: 'reader' })]);
+    expect(readFileSync(r.summaryPath!, 'utf8')).toMatch(/## Items headed without a title \(0\)/);
     const log: Call[] = [];
     const db = fakeDb(log);
     const made = new Set<string>();
@@ -370,8 +371,19 @@ describe('--record-bills: an owner-checked roll call waiting on a bill', () => {
     const rc = log.filter((c) => /INSERT INTO essentials\.legislative_roll_calls/.test(c.text));
     expect(rc.map((c) => [c.params[1], c.params[2]])).toEqual([['rec-app', externalVoteId(SCOPE, DATE, 'App Ord 2026-03', 'Final passage')]]);
     const votes = log.find((c) => /INSERT INTO essentials\.legislative_votes/.test(c.text));
-    expect(votes?.params[10]).toBe('owner-check');
+    expect(votes?.params[10]).toBe('onboard-minutes');
     const resolve = log.find((c) => /UPDATE essentials\.local_record_exceptions/.test(c.text));
     expect(resolve?.params[1]).toEqual(expect.arrayContaining([`${DATE} App Ord 2026-03 Final passage`, 'App Ord 2026-03 no title']));
+  });
+});
+
+describe('--record-bills: the no title exception', () => {
+  it('a repeat apply that writes nothing resolves no "<item> no title"', async () => {
+    const s = setup();
+    await runFirstLoad(base(s), deps());
+    const log: Call[] = [];
+    await runFirstLoad(base(s, { apply: true }), deps({ connect: async () => fakeDb(log, { stored: true }) as any }));
+    const resolve = log.find((c) => /UPDATE essentials\.local_record_exceptions/.test(c.text));
+    expect(resolve).toBeUndefined();
   });
 });
