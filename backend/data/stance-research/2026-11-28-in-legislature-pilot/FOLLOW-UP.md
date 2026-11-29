@@ -12,6 +12,7 @@ what is owed so the work can continue on any machine.
 | `2026-11-29-in-legislature-pilot-5` | Spencer Deery, Chris Campbell, Jeffrey Thompson |
 | `2026-11-29-in-legislature-pilot-6` | Ryan Mishler, Eric A Koch, Greg Taylor |
 | `2026-11-29-in-legislature-pilot-7` | Timothy Wesco, Joanna King, Peggy Mayfield |
+| `2026-11-29-in-legislature-pilot-8` | Carey Hamilton, Cherrish Pryor, Rodney Pol |
 
 ## Why a follow-up is needed
 
@@ -56,6 +57,10 @@ Each spec file's header comment lists the same items.
   questionnaire page: expect `below-threshold` review, like Deery.
 - **Mayfield** — HB 1296 (2022) conference vote. ⚠ Her gun-policy 5 statement is from March 2021, before
   her current term: expect `statement-out-of-cycle` review.
+- **Pryor** — civil-rights 2: HB 1326 author line (confirm the session year; the release's timeline says 2022).
+- **Hamilton** — read her community-solar bills together (HB 1193 of 2024, HB 1581 of 2025, HB 1084 of
+  2026); climate-change is `direction-only` until a bill shows mandates or subsidies.
+- **Pol** — sponsorship list.
 
 ## Then
 
