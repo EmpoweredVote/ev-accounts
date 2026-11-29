@@ -1,6 +1,6 @@
 {
   "_comment": "Reviewed pairs for check-duplicate-people.mjs. The gate fails on any pair NOT listed here. Set verdict to different_people (quiet for ever) or same_person (needs a merge migration) and add a note naming the source you checked. \"unreviewed\" is the backlog and should only shrink. split = the seated row holds nothing while the same-named unseated row holds the compass answers or the candidacies (voter-visible harm).",
-  "_updated": "2026-11-28",
+  "_updated": "2026-11-29",
   "pairs": {
     "00482c08-b86e-4a7c-b5b8-27c9038f8fb5|f4f88028-b420-4279-be23-47de511ef541": {
       "names": "Cynthia Hernandez ~ Cynthia Hernandez",
@@ -29,6 +29,26 @@
       ],
       "split": false,
       "verdict": "unreviewed"
+    },
+    "02ff3b3f-11e6-5b11-a0a0-f142a381522d|0b37fd1e-30be-419e-8633-38ea12cf598b": {
+      "names": "David Williams ~ David Williams",
+      "state": "fl",
+      "why": [
+        "NAME_STATE"
+      ],
+      "split": false,
+      "verdict": "different_people",
+      "note": "Different people, 2026-11-29 (CC_0549 review). 02ff3b3f is an Escambia County FL school board member (CA_0308); the other is a Delaware County IN official (CC_0542/CC_0549)."
+    },
+    "02ff3b3f-11e6-5b11-a0a0-f142a381522d|2a7dc23a-34be-5633-a690-8fde1077f727": {
+      "names": "David Williams ~ David Williams",
+      "state": "fl",
+      "why": [
+        "NAME_STATE"
+      ],
+      "split": false,
+      "verdict": "different_people",
+      "note": "Different people, 2026-11-29 (CC_0549 review). 02ff3b3f is an Escambia County FL school board member (CA_0308); the other is a Delaware County IN official (CC_0542/CC_0549)."
     },
     "04151fc7-25f1-4fe5-8cfe-4713d1125f8d|2d3df431-bf83-4a06-b837-ff350b34d16d": {
       "names": "William Emerson ~ Bill Emerson Jr.",
@@ -96,6 +116,26 @@
       "split": false,
       "verdict": "unreviewed"
     },
+    "0b37fd1e-30be-419e-8633-38ea12cf598b|2a7dc23a-34be-5633-a690-8fde1077f727": {
+      "names": "David Williams ~ David Williams",
+      "state": null,
+      "why": [
+        "NAME_STATE"
+      ],
+      "split": false,
+      "verdict": "different_people",
+      "note": "Different people, 2026-11-29 (CC_0549 review). Delaware County IN, two 2026 winners: council D1 David Williams PARTY R 3,520 votes, sheriff David Williams PARTY D 16,754 votes (Indiana Election Division results). Split onto separate rows by CC_0549."
+    },
+    "0b37fd1e-30be-419e-8633-38ea12cf598b|7c6be1d8-f01a-49b3-bf42-b161fdcebbfe": {
+      "names": "David Williams ~ David Williams",
+      "state": "va",
+      "why": [
+        "NAME_STATE"
+      ],
+      "split": false,
+      "verdict": "different_people",
+      "note": "Different people, 2026-11-29 (CC_0549 review). 7c6be1d8 is the 2026 Virginia U.S. Senate candidate (CA_0222); the other is a Delaware County IN official (CC_0542/CC_0549)."
+    },
     "0cb83889-8336-4c5f-9a23-553965d9ef6f|c9aaf920-9c5c-403e-9122-7c78c986a56a": {
       "names": "Lauren McDonald ~ Lauren McDonald III",
       "state": "ga",
@@ -115,6 +155,16 @@
       "split": false,
       "verdict": "unreviewed"
     },
+    "102b239c-0a3d-44b9-ae32-88d8179197e2|ed4afee7-4b45-52a5-9ffc-e67bcfea87bc": {
+      "names": "Todd Young ~ Todd Young",
+      "state": "in",
+      "why": [
+        "NAME_STATE"
+      ],
+      "split": false,
+      "verdict": "different_people",
+      "note": "Different people, 2026-11-29 (CC_0549 review). 102b239c is U.S. Senator Todd Young (FEC S6IN00191); ed4afee7 is the Vermillion County coroner (CC_0547)."
+    },
     "123c9a42-5715-4ab2-a8bd-76e7adbca27b|2717ff94-f7e8-4b39-b6ec-fc3e30f3d46f": {
       "names": "Alex Padilla ~ Alex Padilla",
       "state": "ca",
@@ -133,6 +183,16 @@
       ],
       "split": false,
       "verdict": "unreviewed"
+    },
+    "12a26953-cf65-5cca-acd3-7c73c20ad4e4|3bff6be0-a190-530e-9f85-af6eec9b47a1": {
+      "names": "Mike Morris ~ Mike Morris",
+      "state": "in",
+      "why": [
+        "NAME_STATE"
+      ],
+      "split": false,
+      "verdict": "different_people",
+      "note": "Different people, 2026-11-29 (CC_0549 review). Knox County council D2 (CC_0544) and Vigo County commissioner D3 (CC_0547): two county offices in two counties, each requiring residence in its county."
     },
     "14166b49-c09e-4792-8300-e622b2e0acb2|6caa511c-7051-4974-b86f-f112ca3ada2b": {
       "names": "Jay Thrasher ~ Jay M Thrasher",
@@ -161,6 +221,26 @@
       "split": false,
       "verdict": "unreviewed"
     },
+    "1b4fb2a8-5a93-58b1-9768-7a9c2067606d|d401fa15-bb26-518c-a319-183098dba658": {
+      "names": "Mike Watkins ~ Mike Watkins",
+      "state": "in",
+      "why": [
+        "NAME_STATE"
+      ],
+      "split": false,
+      "verdict": "different_people",
+      "note": "Different people, 2026-11-29 (CC_0549 review). Johnson County assessor (CC_0544); the other is Gibson County auditor and treasurer-elect (Michael A. Watkins, CC_0542). Different counties."
+    },
+    "22251a48-2012-5d43-ae1c-1a37e23b8935|dfc43c15-65fa-5443-8e65-436ccdefd102": {
+      "names": "Bonnie J. Adams ~ Bonnie Adams",
+      "state": "in",
+      "why": [
+        "NAME_STATE"
+      ],
+      "split": false,
+      "verdict": "different_people",
+      "note": "Different people, 2026-11-29 (CC_0549 review). Warren County prosecuting attorney (CC_0545) and Union County council at-large (CC_0545): different counties."
+    },
     "28411ed8-614d-4da0-b3e5-fde6084e4a21|cad0a17b-1c71-4c4e-9c45-c20c0eaac9d7": {
       "names": "Rob Lucero ~ Robert George Lucero Jr.",
       "state": "ca",
@@ -178,6 +258,16 @@
       ],
       "split": false,
       "verdict": "unreviewed"
+    },
+    "2a7dc23a-34be-5633-a690-8fde1077f727|7c6be1d8-f01a-49b3-bf42-b161fdcebbfe": {
+      "names": "David Williams ~ David Williams",
+      "state": "va",
+      "why": [
+        "NAME_STATE"
+      ],
+      "split": false,
+      "verdict": "different_people",
+      "note": "Different people, 2026-11-29 (CC_0549 review). 7c6be1d8 is the 2026 Virginia U.S. Senate candidate (CA_0222); the other is a Delaware County IN official (CC_0542/CC_0549)."
     },
     "2bba1c13-f1e5-4ae9-9633-71229f75b452|c5f6d8ec-f6c2-4560-ab67-4c4cf3cbba5b": {
       "names": "C. Joseph Chang ~ Joseph Chang",
@@ -242,6 +332,16 @@
       "split": false,
       "verdict": "unreviewed"
     },
+    "39bbfc36-b2b3-457c-9623-623edde00a0f|826c4446-701b-5414-b5a6-8cbe4c1cfb7c": {
+      "names": "Kenneth R. Freeman ~ Kenny Freeman",
+      "state": "in",
+      "why": [
+        "NAME_STATE"
+      ],
+      "split": false,
+      "verdict": "different_people",
+      "note": "Different people, 2026-11-29 (CC_0549 review). 39bbfc36 is a former Los Angeles County Superior Court judicial officer (judge_details row, CA_0183 note); 826c4446 is the Jennings County IN sheriff (Wm. Kenny Freeman, Indiana Sheriffs Association list, CC_0544)."
+    },
     "3ac86254-fdc1-4b92-b9d8-6365f2846f70|92b03e09-8251-4eb8-a50e-966d52a592e1": {
       "names": "Ralph Heap ~ Ralph Heap",
       "state": "az",
@@ -250,6 +350,16 @@
       ],
       "split": false,
       "verdict": "unreviewed"
+    },
+    "3b82d9c2-7d70-45c1-a4c2-bcb4bfe0e565|eec9f16b-b418-562f-a60a-bf5963f5d5dd": {
+      "names": "David Willis ~ David (Buzz) Willis",
+      "state": "nc",
+      "why": [
+        "NAME_STATE"
+      ],
+      "split": false,
+      "verdict": "different_people",
+      "note": "Different people, 2026-11-29 (CC_0549 review). 3b82d9c2 is a North Carolina state representative; eec9f16b is the Sullivan County IN commissioner-elect D1 (CC_0547)."
     },
     "3d8050a4-c3d6-4577-96dd-4faee3e420c3|c7490e09-0985-4e97-9a30-71afd6b8867c": {
       "names": "John Taylor ~ John Taylor",
@@ -260,6 +370,36 @@
       "split": false,
       "verdict": "unreviewed"
     },
+    "3eeeb55c-122e-5cee-ac1a-2aece375c081|a5038d57-2108-5994-8bd6-65a4c22f7edf": {
+      "names": "Bryan Alexander ~ Bryan Alexander",
+      "state": "in",
+      "why": [
+        "NAME_STATE"
+      ],
+      "split": false,
+      "verdict": "different_people",
+      "note": "Different people, 2026-11-29 (CC_0549 review). Jay County council at-large (CC_0544) and Howard County council D4 (CC_0547): different counties."
+    },
+    "429a0faf-52c7-5ba0-95c1-b9a55c7c0fd2|8bfb66a7-ee97-5958-9fdc-fcfd492eb7d3": {
+      "names": "Chris Lane ~ Chris Lane",
+      "state": "in",
+      "why": [
+        "NAME_STATE"
+      ],
+      "split": false,
+      "verdict": "different_people",
+      "note": "Different people, 2026-11-29 (CC_0549 review). Floyd County prosecuting attorney (CC_0542) and Bartholomew County sheriff (CC_0543): different counties and offices."
+    },
+    "42b6619e-9743-5c58-b9bd-be0fa516c12b|cc9b70ed-582e-459e-a505-f05b5dc1089f": {
+      "names": "Ron Gibson ~ Ron Gibson",
+      "state": "in",
+      "why": [
+        "NAME_STATE"
+      ],
+      "split": false,
+      "verdict": "different_people",
+      "note": "Different people, 2026-11-29 (CC_0549 review). Perry County circuit court clerk from 2027 (CC_0541); the other is Indianapolis City-County Councilor D8 (Marion County). Different counties."
+    },
     "4d5a9218-2d9d-4453-9f6b-bc4caafcabb7|dc24ba72-839a-4842-8c20-4f36b5be8338": {
       "names": "Steve Webb ~ Steven E. Webb",
       "state": "in",
@@ -269,6 +409,16 @@
       "split": true,
       "verdict": "different_people",
       "note": "Different people, checked 2026-11-25 (CA_0417). 4d5a9218 Steve Webb is a Jeffersonville City Council member, Clark County (cityofjeff.net/city-council/, read 2026-11-24). dc24ba72 Steven E. Webb is a Clear Creek Township Board candidate in Monroe County (CA_0128). Different counties, about 90 miles apart. The split flag is the empty-seated-row shape, not evidence they are one person."
+    },
+    "4e663791-4b3a-4df3-8cd1-aff5a133d100|d059ade5-0a40-517b-80f3-a1a3cdaf188d": {
+      "names": "Scott E Smith ~ Scott Smith",
+      "state": "in",
+      "why": [
+        "NAME_STATE"
+      ],
+      "split": false,
+      "verdict": "different_people",
+      "note": "Different people, 2026-11-29 (CC_0549 review). Polk Township (Monroe County) trustee candidate; the other is Whitley County coroner (CC_0545). Different counties."
     },
     "4f8e9b8f-87c7-4767-8902-6df646a6525d|954d9212-5c81-450e-8e37-1551f26f8fd7": {
       "names": "Luke S. Rankin ~ Luke A. Rankin",
@@ -306,6 +456,36 @@
       "split": false,
       "verdict": "unreviewed"
     },
+    "546e468b-c0c6-4ece-84a5-0342024aff9a|7fff38d8-5025-549b-9d5b-91300e19afc9": {
+      "names": "Randy May ~ Randy May",
+      "state": "in",
+      "why": [
+        "NAME_STATE"
+      ],
+      "split": false,
+      "verdict": "different_people",
+      "note": "Different people, 2026-11-29 (CC_0549 review). Clear Creek Township (Monroe County) board member; the other is Jay County council D1 (CC_0544, jaycounty.net). Different counties ~150 mi apart; county council members must reside in their county."
+    },
+    "55a0d785-aa9f-4378-9679-c7aa72d07c14|e96d7fe3-3c35-516f-a224-e717c850b1d8": {
+      "names": "Mary Brown ~ Mary Brown",
+      "state": "in",
+      "why": [
+        "NAME_STATE"
+      ],
+      "split": false,
+      "verdict": "different_people",
+      "note": "Different people, 2026-11-29 (CC_0549 review). Gary (Lake County) council D3 (CC_0097); the other is Miami County treasurer (CC_0544). Different counties."
+    },
+    "5780646e-5522-4bd3-8c73-3a753ec49307|5bede2b5-716b-5a3b-8551-472e339cf7b4": {
+      "names": "Greg Sanders ~ Greg Sanders",
+      "state": "ca",
+      "why": [
+        "NAME_STATE"
+      ],
+      "split": false,
+      "verdict": "different_people",
+      "note": "Different people, 2026-11-29 (CC_0549 review). 5780646e is an Indian Wells CA councilmember (CC_0534); 5bede2b5 is the Jefferson County IN council D1 member-elect (CC_0544)."
+    },
     "59b23844-46ec-5224-80aa-a861a55f1f74|6b41a3e1-a79d-4589-a1bf-d616f754b8d2": {
       "names": "Kenneth J. Petersen ~ Ken Petersen",
       "state": "ca",
@@ -323,6 +503,36 @@
       ],
       "split": false,
       "verdict": "unreviewed"
+    },
+    "5b79e946-5a4b-5c9f-a54c-30ba0e230a1d|856009a9-d2f9-4984-bbe9-76c261c72f94": {
+      "names": "Scott Hawkins ~ Scott Hawkins",
+      "state": "in",
+      "why": [
+        "NAME_STATE"
+      ],
+      "split": false,
+      "verdict": "unreviewed",
+      "note": "UNRESOLVED 2026-11-29: Clark County commissioner-elect D3 Scott Hawkins (CC_0543, 2026 result Scott Hawkins 18,565 over Sandy Basham) vs Jeffersonville at-large councilmember Scott Hawkins. Jeffersonville is in Clark County, so it is plausible, but no page read (county site, WVPE/LPM searches, Clark County clerk) says they are one man. Left unreviewed on purpose; merge if a source confirms."
+    },
+    "63f28d32-13b6-5070-b163-ff7d78f2ff16|985ae648-b4d2-52f1-bf96-13eb3247be86": {
+      "names": "Kevin Myers ~ Kevin Myers",
+      "state": "in",
+      "why": [
+        "NAME_STATE"
+      ],
+      "split": false,
+      "verdict": "different_people",
+      "note": "Different people, 2026-11-29 (CC_0549 review). LaGrange County commissioner D2 (CC_0544) and Clinton County commissioner D2 (CC_0543): different counties."
+    },
+    "65b28e8c-5d3c-53ee-9962-47389fcfd883|ff40b68a-79b4-520f-ac2a-12a5b10f2c88": {
+      "names": "Linda Smith ~ Linda S Smith",
+      "state": "in",
+      "why": [
+        "NAME_STATE"
+      ],
+      "split": false,
+      "verdict": "different_people",
+      "note": "Different people, 2026-11-29 (CC_0549 review). Crawford County council at-large (CC_0547) and Madison County circuit court clerk (CC_0544): different counties."
     },
     "7736eecd-7c77-4de7-b2e4-ba0bf1aac7ec|f07bf4ef-4e79-4e25-b7a6-27c8ff49d286": {
       "names": "Matt Boehnke ~ Matt Boehnke",
@@ -424,6 +634,16 @@
       "split": false,
       "verdict": "unreviewed"
     },
+    "949199d0-3c83-5f6f-9f1c-4401f6da5abd|db6db0c9-2eb5-474f-bb91-ca6ac9750dbf": {
+      "names": "Elizabeth Jones ~ Elizabeth L Jones",
+      "state": "in",
+      "why": [
+        "NAME_STATE"
+      ],
+      "split": false,
+      "verdict": "different_people",
+      "note": "Different people, 2026-11-29 (CC_0549 review). Orange County circuit court clerk (CC_0547); the other is Monroe County commissioner D1. Different counties; county officers must reside in their county."
+    },
     "95860909-eb07-4ed4-bea1-54081d92ce8d|b90cc4e4-57f3-41b2-9a19-64c218164466": {
       "names": "David Argudo ~ David E. Argudo",
       "state": "ca",
@@ -480,6 +700,16 @@
       "split": true,
       "verdict": "different_people",
       "note": "Different people, checked 2026-11-25 (CA_0417). bb04f55d Mike Moore is the sitting Mayor of Jeffersonville, Clark County (cityofjeff.net, read 2026-11-24). c554cb1f Mike Moore is the 2026 Republican primary candidate for Indiana House District 60 from Martinsville, Morgan County (see the 0a377424|c554cb1f note). Different county, different office. CA_0417 made the mayor row on purpose with allow_duplicate_name."
+    },
+    "bdcd89ab-4d8a-55e4-8e2f-8b7388059809|c3bb33bc-7ee7-569e-b258-7d3db50b8c66": {
+      "names": "Dan Short ~ Danny Short",
+      "state": "in",
+      "why": [
+        "NAME_STATE"
+      ],
+      "split": false,
+      "verdict": "different_people",
+      "note": "Different people, 2026-11-29 (CC_0549 review). Knox County sheriff-elect (CC_0544) and Floyd County council D3 (CC_0542): different counties."
     },
     "bee3de29-d358-411c-ac5b-499335ddef42|e038ab5a-6f9b-5be9-957e-0635c7c761ed": {
       "names": "James Davidson ~ Jim Davidson",

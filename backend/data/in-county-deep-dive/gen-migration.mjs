@@ -148,11 +148,24 @@ for (const file of files) {
 
   const officeRows = [];   // for post-verify
   const people = new Map(); // normalized key -> {id, full, alts}
-  const person = (full, alts, src, existingId) => {
-    for (const p of people.values()) if (isPerson(p.full, p.alts, full)) { p.alts = [...new Set([...p.alts, ...(alts ?? [])])]; return p; }
+  // 🔴 TWO DEFECTS FIXED AFTER THE RUN (CC_0549 repaired the data they made):
+  //   1. The match was ONE-WAY: a new name was compared with an earlier person's name and alts, never with the new
+  //      person's OWN alts. St. Joseph's commissioner winner "Bill Redman" was met first; the sheriff holder "William
+  //      Redman" (alt "Bill Redman") came second and became a second row. Both directions are compared now.
+  //   2. Any two matching names in a county were one person. That is right for "holds X today, won Y for 2027" and
+  //      WRONG for two different 2026 winners: Delaware County elected a Republican David Williams to council D1 and a
+  //      Democrat David Williams as sheriff, and both seats landed on one row. A second 2026 win now stops the run.
+  const person = (full, alts, src, existingId, win2026) => {
+    for (const p of people.values()) {
+      if (!(isPerson(p.full, p.alts, full) || (alts ?? []).some((a) => isPerson(p.full, p.alts, a)))) continue;
+      if (win2026 && p.win2026) die(`${C}: "${full}" would win two 2026 seats (${p.win2026} and ${win2026}) as one person — two winners of one election are two people unless a source says otherwise`);
+      p.alts = [...new Set([...p.alts, ...(alts ?? [])])];
+      if (win2026) p.win2026 = win2026;
+      return p;
+    }
     // existing_id: this person is ALREADY a politician row (e.g. a sitting officeholder who ran for another seat). Reuse it;
     // the INSERT below skips an existing id, and a precondition asserts the row still carries this name.
-    const p = { id: existingId ?? uid(`${fips}|person|${full.toLowerCase()}`), full, alts: [...(alts ?? [])], src, existing: !!existingId };
+    const p = { id: existingId ?? uid(`${fips}|person|${full.toLowerCase()}`), full, alts: [...(alts ?? [])], src, existing: !!existingId, win2026 };
     if (existingId) out.existing.push({ id: existingId, name: full });
     people.set(full.toLowerCase(), p); return p;
   };
@@ -217,7 +230,7 @@ for (const file of files) {
         decisions.push(`  2026: ${w.name} re-elected — same holder, nothing written`);
         if (!hp.alts.some((a) => sameText(a, w.name)) && !sameText(w.name, hp.full)) hp.alts.push(w.name);
       } else {
-        const np = person(w.name.trim().replace(/\s+/g, ' '), [], 'Indiana Election Division, 2026 general');
+        const np = person(w.name.trim().replace(/\s+/g, ' '), [], 'Indiana Election Division, 2026 general', undefined, `${s.kind} ${s.district ?? ''}`.trim());
         out.plan.add(np.id);
         const lost = (r.lost_2026 ?? []).some((l) => isPerson(s.holder, s.alt, l.name));
         const votes = `${w.name.trim()} ${w.votes.toLocaleString('en-US')}` + ((r.lost_2026 ?? []).length ? `, ${(r.lost_2026).map((l) => `${l.name.trim()} ${l.votes.toLocaleString('en-US')}`).join(', ')}` : ' (unopposed)');
