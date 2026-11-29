@@ -3,6 +3,8 @@ import { describe, expect, it } from 'vitest';
 import { checkRollCall, presentAt } from './checks.js';
 import type { NameFile, TermSpan } from './names.js';
 import { parseMinutes } from './onboard/minutes.js';
+import { buildContext } from './refresh.js';
+import { normaliseItemNumber } from './sponsorships.js';
 import type { FeedItem, MinutesParse, MinutesRollCall } from './types.js';
 
 // Fixture ids stand in for politician ids. Names and term dates come from the
@@ -61,7 +63,7 @@ function ctx(parse: MinutesParse, extra: { feed?: Map<string, FeedItem>; knownIt
     terms,
     seatedCount: seatedOn(parse.meetingDate),
     feed: extra.feed ?? new Map<string, FeedItem>(),
-    knownItems: extra.knownItems ?? new Set(parse.rollCalls.map((r) => r.itemNumber)),
+    knownItems: extra.knownItems ?? new Set(parse.rollCalls.map((r) => normaliseItemNumber(r.itemNumber))),
   };
 }
 
@@ -293,6 +295,24 @@ describe('checkRollCall', () => {
     const rc = rcOf(p, 'App Ord 2026-02', 'Amendment 03');
     const known = new Set(p.rollCalls.map((r) => r.itemNumber).filter((i) => i !== 'App Ord 2026-02'));
     expect(checkRollCall(rc, p, ctx(p, { knownItems: known }))).toMatchObject({ ok: false, cause: 'unknown_item' });
+  });
+
+  it('passes an item known only by a heading', () => {
+    const p = load('2026-10-07');
+    const base = rcOf(p, 'App Ord 2026-02', 'Amendment 03');
+    const rc = { ...base, itemNumber: 'Ord 2021-05' };
+    const c = { ...ctx(p), ...buildContext(names, terms, [], p.meetingDate, ['Ord 21-05']) };
+    expect(checkRollCall(rc, p, c)).toMatchObject({ ok: true });
+    const other = buildContext(names, terms, [], p.meetingDate, []);
+    expect(checkRollCall(rc, p, other)).toMatchObject({ ok: false, cause: 'unknown_item' });
+  });
+
+  it('checks names and tally before the item', () => {
+    const p = load('2026-10-07');
+    const base = rcOf(p, 'App Ord 2026-02', 'Amendment 03');
+    const rc = { ...base, named: [{ side: 'yes' as const, names: ['Volan'] }] };
+    const known = new Set<string>();
+    expect(checkRollCall(rc, p, ctx(p, { knownItems: known }))).toMatchObject({ ok: false, cause: 'not_seated' });
   });
 
   it('an unknown printed name fails', () => {

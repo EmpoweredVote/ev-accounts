@@ -296,12 +296,18 @@ function differences(
   return out;
 }
 
-export function buildContext(names: NameFile, terms: TermSpan[], feedItems: FeedItem[], date: string): CheckContext {
+export function buildContext(
+  names: NameFile,
+  terms: TermSpan[],
+  feedItems: FeedItem[],
+  date: string,
+  extraKnown: Iterable<string> = [],
+): CheckContext {
   const seated = new Set(terms.filter((t) => t.start <= date && (t.end === null || date <= t.end)).map((t) => t.politicianId));
   return {
     names, terms, seatedCount: seated.size,
     feed: new Map(feedItems.map((i) => [i.itemNumber, i])),
-    knownItems: new Set(feedItems.map((i) => i.itemNumber)),
+    knownItems: new Set([...feedItems.map((i) => i.itemNumber), ...extraKnown].map(normaliseItemNumber)),
   };
 }
 
@@ -589,7 +595,7 @@ async function control(
     `SELECT DISTINCT number FROM essentials.legislative_bills WHERE jurisdiction = $1 AND number IS NOT NULL`,
     [city.scope],
   );
-  const ctx = { ...buildContext(names, terms, items, date), knownItems: new Set<string>(bills.rows.map((b: any) => String(b.number))) };
+  const ctx = { ...buildContext(names, terms, items, date), knownItems: new Set<string>(bills.rows.map((b: any) => normaliseItemNumber(String(b.number)))) };
   const problems: string[] = [];
   for (const s of stored.values()) {
     const rc = parse.rollCalls.find((r) => externalVoteId(city.scope, date, r.itemNumber, r.question) === s.xid);

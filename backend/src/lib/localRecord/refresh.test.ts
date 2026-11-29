@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs';
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import { checkRollCall } from './checks.js';
-import { resolveSponsorships } from './sponsorships.js';
+import { normaliseItemNumber, resolveSponsorships } from './sponsorships.js';
 import type { NameFile, TermSpan } from './names.js';
 import { parseLegislationFeed } from './onboard/feed.js';
 import { parseMinutes } from './onboard/minutes.js';
@@ -129,7 +129,7 @@ function resolved(item: string, question = 'Final passage') {
   const rc = parse.rollCalls.find((r) => r.itemNumber === item && r.question === question)!;
   const res = checkRollCall(rc, parse, {
     names: namesFor(), terms, seatedCount: 9, feed: new Map(feed.map((i) => [i.itemNumber, i])),
-    knownItems: new Set(feed.map((i) => i.itemNumber)),
+    knownItems: new Set(feed.map((i) => normaliseItemNumber(i.itemNumber))),
   });
   if (!res.ok) throw new Error(`fixture roll call did not pass: ${res.detail}`);
   return { rc, res, xid: externalVoteId('place:1805860', DATE, item, question) };
