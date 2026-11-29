@@ -36,6 +36,7 @@
  * getLegislativeByPolitician queries sessions reachable from a politician's bills.
  */
 
+import { NOT_FULL_BODY_SQL } from './committeeFilters.js';
 import { readFileSync } from 'node:fs';
 import { pool } from './db.js';
 
@@ -236,7 +237,7 @@ export async function getCommitteesByPolitician(
       m.congress_number,
       m.session_id
     FROM essentials.legislative_committee_memberships m
-    JOIN essentials.legislative_committees c ON c.id = m.committee_id
+    JOIN essentials.legislative_committees c ON c.id = m.committee_id AND ${NOT_FULL_BODY_SQL}
     WHERE m.politician_id = $1
     ORDER BY m.is_current DESC, c.name ASC
   `;

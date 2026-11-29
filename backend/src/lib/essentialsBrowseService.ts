@@ -8,6 +8,7 @@
  * which the Census Geocoder cannot handle.
  */
 
+import { NOT_FULL_BODY_SQL } from './committeeFilters.js';
 import { pool } from './db.js';
 import { cache } from './cache.js';
 import type { PoliticianFlatRecord, FinanceSummary } from './essentialsService.js';
@@ -810,7 +811,7 @@ export async function getPoliticiansByArea(
                 COALESCE(c.name, '') AS name,
                 COALESCE(m.role, 'Member') AS position
          FROM essentials.legislative_committee_memberships m
-         JOIN essentials.legislative_committees c ON c.id = m.committee_id
+         JOIN essentials.legislative_committees c ON c.id = m.committee_id AND ${NOT_FULL_BODY_SQL}
          WHERE m.politician_id = ANY($1)
          ORDER BY m.is_current DESC, c.name ASC`,
         [ids]
