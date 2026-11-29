@@ -67,3 +67,14 @@ Knox, LaPorte, Tippecanoe, Whitley) — check for new council maps.
 
 See `RESEARCH-BRIEF.md` (rules and file format) and the loop: `show.mjs` → `check-pages.mjs` → `counties/<fips>.json`
 → `steward slot CC` → `gen-migration.mjs` → `namesakes.mjs` → dry run → apply → `mark-applied.mjs`.
+
+## Headshots (CC_0548, applied 2026-11-29)
+
+264 of the 1,766 seeded people have a portrait, across 54 counties, all from the counties' own sites, matched by the
+name printed beside the image and reviewed by eye. Pipeline and per-person decisions: `headshots/` (harvest.mjs →
+match.mjs → fetch.mjs → decide.mjs → crop.mjs → upload.mjs → gen-migration.mjs). Operator rulings: a small thumbnail is
+used, enlarged, when it is the only source (165 are enlarged, up to x6.25); a disc crop is cut to a 4:5 rectangle
+inside the circle (8). 24 counties yielded none: Blackford, Carroll, Clay, Fayette, Franklin, Grant, Hendricks,
+Jasper, Jennings, Johnson, LaGrange, Marshall, Newton, Ohio, Orange, Parke, Pulaski, Spencer, St. Joseph, Union, Vigo,
+Warren, Warrick, Whitley (no portraits on the crawled pages, placeholders only, or icons). Next source to try:
+sheriffs' and prosecutors' own sites. To resume: decisions.json is kept, so a re-run shows only undecided people.
