@@ -76,7 +76,8 @@ function looksGarbled(t: string): boolean {
 
 /** The joined title, or null when it is empty or does not look whole (cut off, or a sentence of narrative). */
 function cleanTitle(lines: string[]): string | null {
-  const t = joinLines(lines);
+  // Trailing asterisks are footnote marks, not title text; asterisks inside a title stay.
+  const t = joinLines(lines).replace(/\s*\*+$/, '');
   if (!t) return null;
   if (/[-–—,;:(&/]$/.test(t) || DANGLING_WORD.test(t)) return null;
   if (/\.$/.test(t) || SENTENCE_BREAK.test(t)) return null;
@@ -110,7 +111,7 @@ function rowsWithPageBreaks(text: string): Row[] {
 // Margin form (two-column minutes, 2020-2022): "Ordinance 21-05 - To Amend Title" / "8 of the …" / "… [8:33pm]"
 // ---------------------------------------------------------------------------------------------------------------
 
-const MARGIN_START = new RegExp(String.raw`^(Appropriation )?(Ordinance|Resolution) (?:No\.? ?)?${ITEM_NUM}\s*[-–—]\s*`);
+const MARGIN_START = new RegExp(String.raw`^(Appropriation )?(Ordinance|Resolution) (?:No\.? ?)?${ITEM_NUM}(?:\s*[-–—])+\s*`);
 /**
  * A margin cell that starts another heading: another item heading ("Resolution 21-06 - …"), a bare or continued
  * item heading ("Ordinance 21-05", "Ordinance 21-05  (cont'd)"), or a vote heading. A title line that only starts
@@ -264,7 +265,7 @@ export function minutesHeadings(text: string): ItemHeading[] {
 // ---------------------------------------------------------------------------------------------------------------
 
 /** "A. Ordinance 2026-38 - Amending …" (the `AGENDA_ITEM` shape of packets.ts, with the title after the dash). */
-const AGENDA_LINE = new RegExp(String.raw`^\s*[A-Z]\.\s+${ITEM_TYPE}\s+(?:No\.?\s*)?${ITEM_NUM}\b(?:\s*[-–—]\s*(.*))?(.*)$`);
+const AGENDA_LINE = new RegExp(String.raw`^\s*[A-Z]\.\s+${ITEM_TYPE}\s+(?:No\.?\s*)?${ITEM_NUM}\b(?:(?:\s*[-–—])+\s*(.*))?(.*)$`);
 /** A line that starts like a lettered, roman-numbered or numbered agenda line ("S. Walnut Street" does too). */
 const AGENDA_BLOCK = /^\s*(?:[A-Z]|[ivx]+|\d+)\.\s/;
 /**

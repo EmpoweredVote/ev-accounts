@@ -364,3 +364,21 @@ describe('fix round 1: cut or continued titles give no title', () => {
     }
   });
 });
+
+describe('title edges: separator dashes and footnote marks', () => {
+  it('drops every separator dash between the number and the title', () => {
+    expect(agendaHeadings('   D. Ordinance 22-35 --To Amend the Traffic Calming Standards\n')[0].title).toBe('To Amend the Traffic Calming Standards');
+    expect(agendaHeadings('   D. Ordinance 22-35 – — To Amend the Traffic Calming Standards\n')[0].title).toBe('To Amend the Traffic Calming Standards');
+    expect(agendaHeadings('   A. Ordinance 2026-38 - Amending Title 16\n')[0].title).toBe('Amending Title 16');
+    expect(minutesHeadings(`${two('', 'Ordinance 21-05 -- To Amend Title 8 of the Code [8:33pm]')}\n`)[0].title).toBe('To Amend Title 8 of the Code');
+    expect(minutesHeadings(`${two('', 'Resolution 23-23 -A Resolution Approving a Thing [8:33pm]')}\n`)[0].title).toBe('A Resolution Approving a Thing');
+  });
+
+  it('strips trailing footnote asterisks only', () => {
+    const numbered = '3.1. Resolution 2026-23\nA Resolution Reallocating Funds (Without Changing Other Allocations)**\n\nDaily moved.\n';
+    expect(minutesHeadings(numbered)[0].title).toBe('A Resolution Reallocating Funds (Without Changing Other Allocations)');
+    expect(agendaHeadings('   A. Ordinance 2026-38 - Amending Title 16 *\n')[0].title).toBe('Amending Title 16');
+    expect(agendaHeadings('   A. Ordinance 2026-38 - Amending *Title* 16\n')[0].title).toBe('Amending *Title* 16');
+    expect(agendaHeadings('   A. Ordinance 2026-38 - **\n')[0].title).toBeNull();
+  });
+});
