@@ -27,7 +27,7 @@ import {
 } from '../../src/lib/localRecord/refresh.js';
 import { normaliseItemNumber, resolveSponsorships, sponsorSubject, type SponsorFinding, type Sponsorship } from '../../src/lib/localRecord/sponsorships.js';
 import { externalVoteId, saveDocument, sha256Hex, type StorageLike } from '../../src/lib/localRecord/store.js';
-import { sameItem } from '../../src/lib/localRecord/itemNumber.js';
+import { sameItem, storedForm } from '../../src/lib/localRecord/itemNumber.js';
 import { pickRecordBills, type HeadingSeen } from '../../src/lib/localRecord/recordBills.js';
 import { findBill, recordException, writeConfirmed, writeFeed, writeRecordBills, writeSponsorships } from '../../src/lib/localRecord/write.js';
 import type { ExceptionCause, FeedItem, MinutesParse, MinutesRollCall, PrintedTally, ResolvedVote } from '../../src/lib/localRecord/types.js';
@@ -669,6 +669,9 @@ export async function readCity(city: CityConfig, names: NameFile, roster: Invent
   }
   // An item headed with a title in a document read is known to the item check; an untitled heading proves nothing.
   const titled = read.headings.filter((s) => s.heading.title !== null).map((s) => s.heading.itemNumber);
+  const headed = read.headings.map((s) => s.heading.itemNumber);
+  /** Items whose roll calls fail only because their headings have no title (they pass with every heading known). */
+  const untitledNeeded = new Map<string, string>();
   function useDocument(doc: VoteDocument, bytes: Uint8Array, text: string, parse: MinutesParse) {
     const d = doc.meetingDate;
     read.documents.push({ doc, bytes });
@@ -677,6 +680,7 @@ export async function readCity(city: CityConfig, names: NameFile, roster: Invent
     read.sponsorProblems.push(...docSponsors.problems);
     for (const s of parse.unparsed) read.exceptions.push({ cause: 'unparsed_roll_call', subject: `${d} ${s.slice(0, 60)}`, detail: { sentence: s } });
     const ctx = buildContext(names, terms, items, d, titled);
+    const probe = buildContext(names, terms, items, d, headed);
     for (const rc of parse.rollCalls) {
       const res = checkRollCall(rc, parse, ctx);
       const row = {
@@ -687,10 +691,20 @@ export async function readCity(city: CityConfig, names: NameFile, roster: Invent
       else {
         read.reader.push({ ...row, status: 'failed', cause: res.cause, detail: res.detail });
         read.exceptions.push({ cause: res.cause, subject: subjectOf(row), detail: { detail: res.detail, url: doc.url } });
+        if (res.cause === 'unknown_item' && checkRollCall(rc, parse, probe).ok) {
+          const key = normaliseItemNumber(rc.itemNumber);
+          if (!untitledNeeded.has(key)) untitledNeeded.set(key, rc.itemNumber);
+        }
       }
     }
   }
   for (const step of later) step();
+  // An item a roll call needs whose headings all lack a title: one steady exception per item (as the weekly job).
+  for (const [key, n] of [...untitledNeeded].sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))) {
+    const urls = [...new Set(read.headings.filter((s) => sameItem(s.heading.itemNumber, n)).map((s) => s.documentUrl))].sort();
+    const itemNumber = storedForm(key);
+    read.exceptions.push({ cause: 'unknown_item', subject: `${itemNumber} no title`, detail: { reason: 'no_title', itemNumber, urls } });
+  }
   const fromFeed = feedSponsorFindings(items, feed.itemYear, new Map(), new Map(feed.feeds.map((f) => [f.year, f.url])));
   read.sponsorFindings.push(...fromFeed.findings);
   read.sponsorProblems.push(...fromFeed.problems);

@@ -523,13 +523,23 @@ describe('readCity: item headings prove items the feed does not list', () => {
     expect(read.headings.find((s) => s.heading.itemNumber === 'App Ord 2026-03')?.heading.title).toBeNull();
     expect(finalOf(read.reader, 'App Ord 2026-03')).toMatchObject({ status: 'failed', cause: 'unknown_item' });
     expect(read.exceptions).toContainEqual(expect.objectContaining({ cause: 'unknown_item', subject: `${DATE} App Ord 2026-03 Final passage` }));
+    // One exception for the item, worded as the weekly job words it, naming the documents that head it.
+    const noTitle = read.exceptions.filter((e) => (e.detail as any)?.reason === 'no_title');
+    expect(noTitle).toEqual([{
+      cause: 'unknown_item', subject: 'App Ord 2026-03 no title',
+      detail: { reason: 'no_title', itemNumber: 'App Ord 2026-03', urls: [read.documents[0].doc.url] },
+    }]);
   });
 });
 
 describe('runFirstLoad --apply: bill rows from item headings', () => {
   /** Dry run, every verdict filled, then --apply against a fake database that records what it is asked. */
-  async function applyWithout(type: string, number: string, bills: (forms: string[], made: Set<string>) => any[]) {
-    const s = setup();
+  async function applyWithout(
+    type: string, number: string, bills: (forms: string[], made: Set<string>) => any[],
+    owner?: { inventory: { items: InventoryItem[] }; checks: object[] },
+  ) {
+    const s = setup(owner ? { inventory: owner.inventory } : {});
+    if (owner) writeFileSync(path.join(s.inventory, 'owner-checks.json'), JSON.stringify({ checks: owner.checks }));
     const feedJson = async (url: string) => {
       if (!/year=2026/.test(url)) return /legislation/.test(url) ? [] : {};
       return /legislation/.test(url)
@@ -594,6 +604,29 @@ describe('runFirstLoad --apply: bill rows from item headings', () => {
     const ex = log.filter((c) => /INSERT INTO essentials\.local_record_exceptions/.test(c.text));
     const mine = ex.find((c) => c.params[2] === 'unknown_item' && c.params[3] === `${DATE} Ord 2026-28 Final passage`);
     expect(JSON.parse(mine?.params[4] ?? '{}')).toMatchObject({ reason: 'ambiguous_bill' });
+  });
+
+  it('an owner-checked row on an item headed only without a title: no row, nothing written, a no_title unknown_item', async () => {
+    // The inventory row carries the votes the memorandum prints for App Ord 2026-03 (read with the item in the feed).
+    const full = await readCity(city, names(), roster, NOW, deps());
+    const rc = full.reader.find((r) => r.itemNumber === 'App Ord 2026-03' && r.question === 'Final passage')!;
+    const SIDE: Record<string, string> = { yea: 'yes', nay: 'no', present: 'abstain', absent: 'absent' };
+    const members = rc.votes!.map((v) => ({ name: PEOPLE.find((p) => p[0] === v.politicianId)![2], vote: SIDE[v.position] }));
+    const id = `${SCOPE}:${DATE}:App Ord 2026-03`;
+    const inv = { items: [{ id, date: DATE, item_no: 'App Ord 2026-03', tally: `${rc.tally.yes}-${rc.tally.no}`, members } as InventoryItem] };
+    const checks = [{
+      inventoryId: id, date: DATE, item: 'App Ord 2026-03', tally: `${rc.tally.yes}-${rc.tally.no}`, cause: 'unknown_item',
+      ownerAnswer: 'yes', ownerNote: '', answeredAt: '2026-11-27T00:00:00.000Z', documents: [rc.documentUrl],
+    }];
+    const { r, log } = await applyWithout('Appropriation Ordinance', '2026-03', (forms) =>
+      forms.includes('App Ord 2026-03') ? [] : [{ id: 'bill1', external_id: 'onboard-1' }], { inventory: inv, checks });
+    expect(r.refused).toBeUndefined();
+    expect(log.some((c) => /INSERT INTO essentials\.legislative_bills/.test(c.text) && String(c.params[1]).startsWith('onboard-record:'))).toBe(false);
+    expect(rollCallBill(log, 'App Ord 2026-03')).toEqual([]);
+    const ex = log.filter((c) => /INSERT INTO essentials\.local_record_exceptions/.test(c.text));
+    const mine = ex.find((c) => c.params[2] === 'unknown_item' && c.params[3] === `${DATE} App Ord 2026-03 Final passage`
+      && JSON.parse(c.params[4]).inventoryId === id);
+    expect(JSON.parse(mine?.params[4] ?? '{}')).toMatchObject({ reason: 'no_title', inventoryId: id });
   });
 });
 
