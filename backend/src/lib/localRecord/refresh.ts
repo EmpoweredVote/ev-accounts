@@ -4,12 +4,15 @@ import { readFileSync } from 'node:fs';
 import { checkRollCall, type CheckContext } from './checks.js';
 import { sharedVariantsError, type NameFile, type TermSpan } from './names.js';
 import { fetchJson, fetchJsonWithBytes, listPacketDocuments, listVoteDocuments, parseLegislationFeed, type PacketDocument, type VoteDocument } from './onboard/feed.js';
+import { agendaHeadings, minutesHeadings } from './onboard/headings.js';
 import { minutesTextFromPdf, parseMinutes, printedMeetingDate, stripMargin } from './onboard/minutes.js';
 import { packetSponsorSentences, type IgnoredSponsorLine } from './onboard/packets.js';
 import { itemSponsorSentencesFromSynopsis, sponsorSentencesWithItems } from './onboard/sponsors.js';
 import { normaliseItemNumber, resolveSponsorships, sponsorSubject, type SponsorFinding } from './sponsorships.js';
 import { externalVoteId, saveDocument, sha256Hex, type Queryable, type StorageLike } from './store.js';
-import { recordException, writeConfirmed, writeFeed, writeSponsorships } from './write.js';
+import { sameItem, storedForm } from './itemNumber.js';
+import { pickRecordBills, type HeadingSeen } from './recordBills.js';
+import { findBill, recordException, writeConfirmed, writeFeed, writeRecordBills, writeSponsorships } from './write.js';
 import { EXCEPTION_CAUSES } from './types.js';
 import type { CheckResult, CityScope, ExceptionCause, FeedItem, MinutesParse, ResolvedVote } from './types.js';
 
@@ -296,13 +299,47 @@ function differences(
   return out;
 }
 
-export function buildContext(names: NameFile, terms: TermSpan[], feedItems: FeedItem[], date: string): CheckContext {
+/**
+ * Feed items whose numbers name one item in two forms ("Ord 21-05" and "Ord 2021-05"). The feed check cannot tell
+ * which one a roll call means, so neither is used for it; the run raises each clash for a person.
+ */
+export function feedNumberClashes(feedItems: FeedItem[]): { key: string; itemNumbers: string[]; feedIds: number[] }[] {
+  const byKey = new Map<string, FeedItem[]>();
+  for (const i of feedItems) {
+    const key = normaliseItemNumber(i.itemNumber);
+    byKey.set(key, [...(byKey.get(key) ?? []), i]);
+  }
+  return [...byKey]
+    .filter(([, list]) => list.length > 1)
+    .map(([key, list]) => ({
+      key,
+      itemNumbers: [...new Set(list.map((i) => i.itemNumber))].sort(),
+      feedIds: list.map((i) => i.feedId).sort((a, b) => a - b),
+    }))
+    .sort((a, b) => (a.key < b.key ? -1 : a.key > b.key ? 1 : 0));
+}
+
+export function buildContext(
+  names: NameFile,
+  terms: TermSpan[],
+  feedItems: FeedItem[],
+  date: string,
+  extraKnown: Iterable<string> = [],
+): CheckContext {
   const seated = new Set(terms.filter((t) => t.start <= date && (t.end === null || date <= t.end)).map((t) => t.politicianId));
   return {
     names, terms, seatedCount: seated.size,
-    feed: new Map(feedItems.map((i) => [i.itemNumber, i])),
-    knownItems: new Set(feedItems.map((i) => i.itemNumber)),
+    feed: feedByNumber(feedItems),
+    knownItems: new Set([...feedItems.map((i) => i.itemNumber), ...extraKnown].map(normaliseItemNumber)),
   };
+}
+
+/** Feed items by the four-digit form of their number. A number two feed items share is left out (feedNumberClashes). */
+function feedByNumber(feedItems: FeedItem[]): Map<string, FeedItem> {
+  const clashed = new Set(feedNumberClashes(feedItems).map((c) => c.key));
+  return new Map(
+    feedItems.filter((i) => !clashed.has(normaliseItemNumber(i.itemNumber))).map((i) => [normaliseItemNumber(i.itemNumber), i]),
+  );
 }
 
 /** The session or committee a file covers, from the tag in its file name ("2021.05.05.RS.Web_Memo.pdf" -> RS). */
@@ -589,7 +626,7 @@ async function control(
     `SELECT DISTINCT number FROM essentials.legislative_bills WHERE jurisdiction = $1 AND number IS NOT NULL`,
     [city.scope],
   );
-  const ctx = { ...buildContext(names, terms, items, date), knownItems: new Set<string>(bills.rows.map((b: any) => String(b.number))) };
+  const ctx = { ...buildContext(names, terms, items, date), knownItems: new Set<string>(bills.rows.map((b: any) => normaliseItemNumber(String(b.number)))) };
   const problems: string[] = [];
   for (const s of stored.values()) {
     const rc = parse.rollCalls.find((r) => externalVoteId(city.scope, date, r.itemNumber, r.question) === s.xid);
@@ -651,6 +688,42 @@ async function runCity(
   const before = await count();
   await writeFeed(db, city.scope, items);
   run.pendingAdded = (await count()) - before;
+
+  for (const c of feedNumberClashes(items)) {
+    await raise('unknown_item', `feed ${c.key} two items`, { reason: 'feed_duplicate_number', itemNumbers: c.itemNumbers, feedIds: c.feedIds });
+  }
+
+  // Bill rows made from city headings, for items the feed does not list (read once, after writeFeed). A row is made
+  // only for an item with a vote or sponsor this run stores, and never retitled after the run that made it.
+  // `feedKnown` holds feed rows; `billItems` every onboard row (an item with a row is one check 4 accepts).
+  const billRows = (await db.query(
+    `SELECT number, external_id FROM essentials.legislative_bills
+     WHERE jurisdiction = $1 AND source = 'onboard' AND number IS NOT NULL`,
+    [city.scope],
+  )).rows.filter((r: any) => typeof r.number === 'string') as { number: string; external_id: string | null }[];
+  const feedKnown: string[] = [
+    ...items.map((i) => i.itemNumber),
+    ...billRows.filter((r) => !String(r.external_id ?? '').startsWith('onboard-record:')).map((r) => String(r.number)),
+  ];
+  const billItems: string[] = [...items.map((i) => i.itemNumber), ...billRows.map((r) => String(r.number))];
+  const hasBill = (n: string) => billItems.some((b) => sameItem(b, n));
+  /** Every heading read this run (vote documents and packets). */
+  const seenAll: HeadingSeen[] = [];
+  /** Items a stored vote or sponsor needed a row for, by four-digit form: checked for no_title at the end. */
+  const neededAll = new Map<string, string>();
+  /** Rows this run inserted (stored form): the only record rows the end of the run may retitle. */
+  const madeThisRun = new Set<string>();
+  /** Insert rows for needed items with no row yet; an existing row is never touched here. */
+  const insertRecordBills = async (seen: HeadingSeen[], needed: string[]) => {
+    const missing = needed.filter((n) => !hasBill(n));
+    for (const n of missing) if (!neededAll.has(normaliseItemNumber(n))) neededAll.set(normaliseItemNumber(n), n);
+    if (!missing.length) return;
+    for (const bill of pickRecordBills(seen, missing, billItems).bills) {
+      const wrote = await writeRecordBills(db, city.scope, [bill]);
+      if (wrote.made > 0) madeThisRun.add(bill.itemNumber);
+      billItems.push(bill.itemNumber);
+    }
+  };
 
   const cutoff = new Date(now.getTime() - REFETCH_DAYS * 86_400_000).toISOString().slice(0, 10);
   const states = await db.query(
@@ -729,7 +802,15 @@ async function runCity(
     for (const p of docSponsors.problems) await raise(p.cause, p.subject, p.detail);
     findings.push(...docSponsors.findings);
 
-    const ctx = buildContext(names, terms, items, d);
+    // A roll call on an item the feed does not list: when it passes every check with the item proven by a heading
+    // here (titled or not), its bill row is made from this document's titled heading before the roll calls are
+    // written. A roll call that fails a check makes no row.
+    const seen: HeadingSeen[] = minutesHeadings(text).map((heading) => ({ heading, meetingDate: d, documentUrl: doc.url }));
+    seenAll.push(...seen);
+    const probe = buildContext(names, terms, items, d, [...billItems, ...seen.map((s) => s.heading.itemNumber)]);
+    await insertRecordBills(seen, parse.rollCalls.filter((rc) => checkRollCall(rc, parse, probe).ok).map((rc) => rc.itemNumber));
+
+    const ctx = buildContext(names, terms, items, d, billItems);
     const stored = await storedRollCalls(db, `r.meeting_date = $2::date`, [city.scope, d]);
     for (const rc of parse.rollCalls) {
       const xid = externalVoteId(city.scope, d, rc.itemNumber, rc.question);
@@ -743,18 +824,16 @@ async function runCity(
         await raise(res.cause, subject, { detail: res.detail, url: doc.url });
         continue;
       }
-      const feedItem = items.find((i) => i.itemNumber === rc.itemNumber);
-      const bill = feedItem
-        ? await db.query(
-            `SELECT id FROM essentials.legislative_bills WHERE external_id = $1 AND jurisdiction = $2`,
-            [`onboard-${feedItem.feedId}`, city.scope],
-          )
-        : { rows: [] };
-      if (!bill.rows.length) {
+      const bill = await findBill(db, city.scope, rc.itemNumber);
+      if (bill === 'ambiguous') {
+        await raise('unknown_item', subject, { reason: 'ambiguous_bill', detail: `${rc.itemNumber} matches two bill rows`, url: doc.url });
+        continue;
+      }
+      if (!bill) {
         await raise('unknown_item', subject, { detail: `${rc.itemNumber} has no bill row`, url: doc.url });
         continue;
       }
-      await writeConfirmed(db, city.scope, rc, res, bill.rows[0].id, d, saved.id);
+      await writeConfirmed(db, city.scope, rc, res, bill.id, d, saved.id);
       run.rollCallsConfirmed++;
       run.votesWritten += res.votes.length;
       if (prior?.state === 'confirmed') {
@@ -773,7 +852,7 @@ async function runCity(
     if (parses.length !== governingThatDate) continue;
     for (const it of items) {
       if (it.final?.date !== d) continue;
-      const held = parses.some((p) => p.rollCalls.some((r) => r.itemNumber === it.itemNumber && r.question === 'Final passage'));
+      const held = parses.some((p) => p.rollCalls.some((r) => sameItem(r.itemNumber, it.itemNumber) && r.question === 'Final passage'));
       if (!held) {
         await raise('feed_missing_final', `${d} ${it.itemNumber}`, { detail: `the feed has a Final on ${d}; the vote document has no roll call for it` });
       }
@@ -894,6 +973,7 @@ async function runCity(
       // downloaded again every week.
       await db.query(`UPDATE essentials.local_record_source_documents SET fetched_at = now() WHERE id = $1::uuid`, [doc.id]);
       run.packetsRead++;
+      seenAll.push(...agendaHeadings(text).map((heading) => ({ heading, meetingDate: d, documentUrl: p.url })));
       itemDates ??= await loadItemDates();
       const read = packetSponsorFindings(text, p, d, doc.id, itemDates);
       for (const x of read.ignored) run.packetIgnored[x.reason]++;
@@ -909,6 +989,23 @@ async function runCity(
 
   const { sponsorships, problems } = resolveSponsorships(findings, names, terms);
   for (const p of problems) await raise(p.cause, p.subject, p.detail);
+  // Sponsored items the feed does not list: titled from every heading read this run, before the sponsors are written.
+  await insertRecordBills(seenAll, sponsorships.map((s) => s.itemNumber));
+  // Rows made this run take the title of the latest meeting read this run (documents are not read in date order).
+  if (madeThisRun.size) {
+    const latest = pickRecordBills(seenAll, [...madeThisRun], feedKnown).bills.filter((b) => madeThisRun.has(b.itemNumber));
+    if (latest.length) await writeRecordBills(db, city.scope, latest);
+  }
+  // A needed item still without a row: its headings had no clean title. One steady subject per item.
+  for (const [key, n] of [...neededAll].sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))) {
+    if (hasBill(n)) continue;
+    const headings = seenAll.filter((s) => sameItem(s.heading.itemNumber, n));
+    if (!headings.length || headings.some((s) => s.heading.title)) continue;
+    const itemNumber = storedForm(key);
+    await raise('unknown_item', `${itemNumber} no title`, {
+      reason: 'no_title', itemNumber, urls: [...new Set(headings.map((s) => s.documentUrl))].sort(),
+    });
+  }
   // A stored sponsor is flagged missing only for a subject read now, and not for one already raised above (its read is unknown).
   const raised = new Set(problems.map((p) => p.subject));
   const subjectsRead = new Set(findings.map((f) => sponsorSubject(f.itemNumber, f.label)).filter((x) => !raised.has(x)));

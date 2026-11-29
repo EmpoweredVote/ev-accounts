@@ -25,7 +25,8 @@ export function parseLegislationFeed(json: unknown, base: string): FeedItem[] {
     const type = raw.type as FeedItem['type'];
     const prefix = PREFIX[type];
     if (!prefix) continue;
-    const number = String(raw.number);
+    const printed = String(raw.number);
+    const number = printed.replace(/\s*\([^)]*\)\s*$/, '');
     const status = String(raw.status ?? '');
     const finalAction = Array.isArray(raw.actions)
       ? raw.actions.find((a: any) => isObj(a) && a.name === 'Final')
@@ -56,13 +57,14 @@ export function parseLegislationFeed(json: unknown, base: string): FeedItem[] {
       feedId: Number(raw.id),
       type,
       number,
+      ...(printed !== number ? { printedNumber: printed } : {}),
       itemNumber: `${prefix} ${number}`,
       title: String(raw.title ?? ''),
       synopsis: raw.synopsis == null ? null : String(raw.synopsis),
       status,
       final,
       firstActionDate: actionDates[0] ?? null,
-      pageUrl: `${base}/council/legislation/${encodeURIComponent(type)}/${raw.year}/${number}`,
+      pageUrl: `${base}/council/legislation/${encodeURIComponent(type)}/${raw.year}/${encodeURIComponent(printed)}`,
     });
   }
   return items;

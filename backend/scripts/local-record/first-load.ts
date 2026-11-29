@@ -2,7 +2,7 @@
  * first-load.ts — read every vote document of a city since 2020-12-01, compare with the hand-built inventory, draw
  * spot checks, and (only with --apply) write to the database and storage.
  *
- *   npm run local-record:first-load --prefix backend -- --city place:1805860 --inventory <abs dir> --out <abs dir> [--seed N] [--sponsor-seed N] [--cache <abs dir>] [--apply]
+ *   npm run local-record:first-load --prefix backend -- --city place:1805860 --inventory <abs dir> --out <abs dir> [--seed N] [--sponsor-seed N] [--cache <abs dir>] [--packets | --record-bills] [--apply]
  *
  * A dry run reads the city's public site and writes its files to --out (exceptions.json lists every exception with
  * its detail; sponsorships.json, sponsor-compare.md and sponsor-spotcheck.json cover council sponsors). It never opens a database or storage call. Exceptions found in a dry run live in the --out files only;
@@ -10,6 +10,10 @@
  *
  * --packets [--api <base>] [--packet-seed N] reads the council's meeting packets for sponsors only, and writes only
  * sponsorships for subjects with nothing stored (packets-load.ts has the details and its own spot check).
+ *
+ * --record-bills stores only what was dropped for want of a bill row: the feed number fixes, bill rows made from item
+ * headings in the city's documents, and the roll calls and sponsors on those items (record-bills-load.ts has the
+ * details; --apply needs the hash of the reviewed dry run in record-bills.json).
  */
 import 'dotenv/config';
 import { appendFileSync, existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
@@ -18,6 +22,7 @@ import { fileURLToPath } from 'node:url';
 import { parseArgs } from 'node:util';
 import { checkRollCall } from '../../src/lib/localRecord/checks.js';
 import { normaliseName, sharedVariantsError, type NameFile, type TermSpan } from '../../src/lib/localRecord/names.js';
+import { minutesHeadings } from '../../src/lib/localRecord/onboard/headings.js';
 import { parseMinutes, minutesTextFromPdf, twoDigits } from '../../src/lib/localRecord/onboard/minutes.js';
 import { fetchJson, type PacketDocument, type VoteDocument } from '../../src/lib/localRecord/onboard/feed.js';
 import {
@@ -26,9 +31,12 @@ import {
 } from '../../src/lib/localRecord/refresh.js';
 import { normaliseItemNumber, resolveSponsorships, sponsorSubject, type SponsorFinding, type Sponsorship } from '../../src/lib/localRecord/sponsorships.js';
 import { externalVoteId, saveDocument, sha256Hex, type StorageLike } from '../../src/lib/localRecord/store.js';
-import { recordException, writeConfirmed, writeFeed, writeSponsorships } from '../../src/lib/localRecord/write.js';
+import { sameItem, storedForm } from '../../src/lib/localRecord/itemNumber.js';
+import { pickRecordBills, type HeadingSeen } from '../../src/lib/localRecord/recordBills.js';
+import { findBill, recordException, writeConfirmed, writeFeed, writeRecordBills, writeSponsorships } from '../../src/lib/localRecord/write.js';
 import type { ExceptionCause, FeedItem, MinutesParse, MinutesRollCall, PrintedTally, ResolvedVote } from '../../src/lib/localRecord/types.js';
 import { DEFAULT_API, runPackets } from './packets-load.js';
+import { runRecordBills } from './record-bills-load.js';
 
 export const WINDOW_START = '2020-12-01';
 const SPOT_COUNT = 30;
@@ -602,6 +610,8 @@ export interface Read {
   feeds: { year: number; url: string; bytes: Uint8Array }[];
   /** Every meeting packet the meetings feeds list (read only by --packets). */
   packets: PacketDocument[];
+  /** Item headings of every vote document read and used, with its meeting date and URL (dropped documents give none). */
+  headings: HeadingSeen[];
 }
 
 /** Council terms from the inventory roster, keyed to the names file's politician ids (no database in a dry run). */
@@ -617,7 +627,14 @@ export function termsFromRoster(roster: InventoryRoster, names: NameFile): { ter
   return { terms, unmatched };
 }
 
-export async function readCity(city: CityConfig, names: NameFile, roster: InventoryRoster, now: Date, deps: FirstLoadDeps): Promise<Read> {
+/**
+ * `extraHeadings`: item headings read elsewhere in the same run (--record-bills passes packet agenda headings). A
+ * titled one proves its item to the item check, as a vote document's heading does; any one counts for the no_title
+ * probe. They are not added to `read.headings`. Empty by default, so the normal first load is unchanged.
+ */
+export async function readCity(
+  city: CityConfig, names: NameFile, roster: InventoryRoster, now: Date, deps: FirstLoadDeps, extraHeadings: HeadingSeen[] = [],
+): Promise<Read> {
   const years = Array.from({ length: now.getUTCFullYear() - 2020 + 1 }, (_, i) => 2020 + i);
   const feed = await readFeeds(city, now, deps, years);
   // A Final before the window would sit pending forever: its minutes are not read.
@@ -626,9 +643,13 @@ export async function readCity(city: CityConfig, names: NameFile, roster: Invent
   const docs = governingDocuments(feed.docs.filter((d) => d.meetingDate >= WINDOW_START && d.meetingDate <= today))
     .sort((a, b) => (a.meetingDate < b.meetingDate ? -1 : 1));
   const { terms, unmatched } = termsFromRoster(roster, names);
-  const read: Read = { items, feedDocs: feed.docs, reader: [], documents: [], exceptions: [], warnings: [], sponsorFindings: [], sponsorProblems: [], feeds: feed.feeds, packets: feed.packets };
+  const read: Read = { items, feedDocs: feed.docs, reader: [], documents: [], exceptions: [], warnings: [], sponsorFindings: [], sponsorProblems: [], feeds: feed.feeds, packets: feed.packets, headings: [] };
   if (unmatched.length) read.warnings.push(`No politician id for roster members: ${[...new Set(unmatched)].join(', ')}.`);
 
+  // Two passes. The first reads every document and its item headings; the second checks the roll calls, so an item
+  // the feed does not list is known when ANY document read heads it with a title. Each document's results are
+  // added in the second pass, in reading order, so the output order is the same as reading and checking in one go.
+  const later: (() => void)[] = [];
   for (let di = 0; di < docs.length; di++) {
     const doc = docs[di];
     const d = doc.meetingDate;
@@ -640,14 +661,14 @@ export async function readCity(city: CityConfig, names: NameFile, roster: Invent
       text = await deps.pdfText(bytes);
       parse = parseMinutes(text, d);
     } catch (e) {
-      read.exceptions.push({ cause: 'unparsed_roll_call', subject: `${d} document ${doc.fileId}`, detail: { url: doc.url, error: (e as Error).message } });
+      later.push(() => read.exceptions.push({ cause: 'unparsed_roll_call', subject: `${d} document ${doc.fileId}`, detail: { url: doc.url, error: (e as Error).message } }));
       continue;
     }
     // Minutes with no text, or that print another meeting's date, are not read for this meeting; its Memorandum is
     // read instead.
     const problem = documentProblem(text, d);
     if (problem) {
-      read.exceptions.push({ cause: 'unparsed_roll_call', subject: `${d} document ${doc.fileId}`, detail: { ...problem, url: doc.url } });
+      later.push(() => read.exceptions.push({ cause: 'unparsed_roll_call', subject: `${d} document ${doc.fileId}`, detail: { ...problem, url: doc.url } }));
       const fb = fallbackDocument(doc, feed.docs);
       if (fb) {
         docs.splice(di, 1, fb);
@@ -655,12 +676,24 @@ export async function readCity(city: CityConfig, names: NameFile, roster: Invent
       }
       continue;
     }
+    read.headings.push(...minutesHeadings(text).map((heading) => ({ heading, meetingDate: d, documentUrl: doc.url })));
+    later.push(() => useDocument(doc, bytes, text, parse));
+  }
+  // An item headed with a title in a document read is known to the item check; an untitled heading proves nothing.
+  const allHeadings = [...read.headings, ...extraHeadings];
+  const titled = allHeadings.filter((s) => s.heading.title !== null).map((s) => s.heading.itemNumber);
+  const headed = allHeadings.map((s) => s.heading.itemNumber);
+  /** Items whose roll calls fail only because their headings have no title (they pass with every heading known). */
+  const untitledNeeded = new Map<string, string>();
+  function useDocument(doc: VoteDocument, bytes: Uint8Array, text: string, parse: MinutesParse) {
+    const d = doc.meetingDate;
     read.documents.push({ doc, bytes });
     const docSponsors = documentSponsorFindings(text, parse.rollCalls, doc, d, null);
     read.sponsorFindings.push(...docSponsors.findings);
     read.sponsorProblems.push(...docSponsors.problems);
     for (const s of parse.unparsed) read.exceptions.push({ cause: 'unparsed_roll_call', subject: `${d} ${s.slice(0, 60)}`, detail: { sentence: s } });
-    const ctx = buildContext(names, terms, items, d);
+    const ctx = buildContext(names, terms, items, d, titled);
+    const probe = buildContext(names, terms, items, d, headed);
     for (const rc of parse.rollCalls) {
       const res = checkRollCall(rc, parse, ctx);
       const row = {
@@ -671,8 +704,19 @@ export async function readCity(city: CityConfig, names: NameFile, roster: Invent
       else {
         read.reader.push({ ...row, status: 'failed', cause: res.cause, detail: res.detail });
         read.exceptions.push({ cause: res.cause, subject: subjectOf(row), detail: { detail: res.detail, url: doc.url } });
+        if (res.cause === 'unknown_item' && checkRollCall(rc, parse, probe).ok) {
+          const key = normaliseItemNumber(rc.itemNumber);
+          if (!untitledNeeded.has(key)) untitledNeeded.set(key, rc.itemNumber);
+        }
       }
     }
+  }
+  for (const step of later) step();
+  // An item a roll call needs whose headings all lack a title: one steady exception per item (as the weekly job).
+  for (const [key, n] of [...untitledNeeded].sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))) {
+    const urls = [...new Set(allHeadings.filter((s) => sameItem(s.heading.itemNumber, n)).map((s) => s.documentUrl))].sort();
+    const itemNumber = storedForm(key);
+    read.exceptions.push({ cause: 'unknown_item', subject: `${itemNumber} no title`, detail: { reason: 'no_title', itemNumber, urls } });
   }
   const fromFeed = feedSponsorFindings(items, feed.itemYear, new Map(), new Map(feed.feeds.map((f) => [f.year, f.url])));
   read.sponsorFindings.push(...fromFeed.findings);
@@ -927,6 +971,8 @@ export interface FirstLoadOptions {
   /** --packets: the public API base that tells which sponsor subjects are stored. */
   api?: string;
   packetSeed?: number;
+  /** Store only the rows dropped for want of a bill row (see record-bills-load.ts). */
+  recordBills?: boolean;
 }
 export interface FirstLoadResult {
   refused?: string[];
@@ -934,6 +980,12 @@ export interface FirstLoadResult {
   applied?: { rollCallsConfirmed: number; votesWritten: number; sponsorshipsWritten: number; exceptions: number; stagedItems: number; stagedMinutes: number };
   /** --apply --packets: sponsorships only. */
   packetsApplied?: { sponsorshipsWritten: number; skippedStored: number; documentsSaved: number; unknownItems: number; dropped: number; keptStored: number; exceptions: number };
+  /** --apply --record-bills: number fixes, record-made bill rows, and the roll calls and sponsors on them. */
+  recordBillsApplied?: {
+    numbersFixed: number; pendingRekeyed: number; pendingDeleted: number; billsMade: number; billsRetitled: number; billsSkipped: number; documentsSaved: number;
+    rollCallsConfirmed: number; votesWritten: number; rollCallsSkippedStored: number; rollCallsNoBill: number;
+    sponsorshipsWritten: number; sponsorSubjectsSkippedStored: number; sponsorUnknownItems: number; exceptionsResolved: number;
+  };
 }
 
 export const readJson = (p: string) => JSON.parse(readFileSync(p, 'utf8'));
@@ -1066,6 +1118,11 @@ export async function runFirstLoad(opts: FirstLoadOptions, deps: FirstLoadDeps):
     return runPackets({
       out: opts.out, apply: opts.apply, api: opts.api ?? DEFAULT_API, seed: opts.packetSeed, now,
       city, names, roster, ownerChecks: ownerChecks ?? [], sponsorRows,
+    }, deps);
+  }
+  if (opts.recordBills) {
+    return runRecordBills({
+      out: opts.out, apply: opts.apply, now, city, names, roster, ownerChecks: ownerChecks ?? [], inventory,
     }, deps);
   }
   const spotPath = path.join(opts.out, 'spotcheck.json');
@@ -1209,6 +1266,18 @@ async function applyAll(
       if (s.kind === 'item_text') done.stagedItems++; else done.stagedMinutes++;
     }
     await writeFeed(db, city.scope, read.items);
+    // Bill rows from city headings, after the feed's rows: one for each item the feed does not list (in either year
+    // form) that a confirmed reader roll call or an owner-checked roll call needs. The title is the latest meeting's,
+    // across every heading read. An item headed only without a title gets no row (its roll calls stay unknown_item).
+    const feedNumbers = read.items.map((i) => i.itemNumber);
+    const needed = [...read.reader.filter((x) => x.status === 'confirmed'), ...ownerChecked]
+      .map((x) => x.itemNumber)
+      .filter((n) => !feedNumbers.some((f) => sameItem(f, n)));
+    // Note: a full re-run writes these record-made rows without a reviewed dry-run file listing them. The reviewed
+    // path for them is `--record-bills`.
+    const picked = pickRecordBills(read.headings, needed, feedNumbers);
+    await writeRecordBills(db, city.scope, picked.bills);
+    const noTitle = picked.noTitle.map((x) => x.itemNumber);
     const docId = new Map<string, string>();
     for (const { doc, bytes } of read.documents) {
       const saved = await saveDocument(db, storage, { city: city.scope, kind: doc.kind, url: doc.url, cityFileId: String(doc.fileId), bytes });
@@ -1219,16 +1288,18 @@ async function applyAll(
       const saved = await saveDocument(db, storage, { city: city.scope, kind: 'legislation_feed', url: f.url, cityFileId: null, bytes: f.bytes });
       docId.set(f.url, saved.id);
     }
-    const billFor = async (itemNumber: string) => {
-      const item = read.items.find((i) => i.itemNumber === itemNumber);
-      const bill = item
-        ? await db.query(`SELECT id FROM essentials.legislative_bills WHERE external_id = $1 AND jurisdiction = $2`, [`onboard-${item.feedId}`, city.scope])
-        : { rows: [] as any[] };
-      return bill.rows.length ? (bill.rows[0].id as string) : null;
+    /** The bill row's id, or the unknown_item detail when there is none or two (never a guess between two). */
+    const billFor = async (itemNumber: string): Promise<{ id: string } | { missing: Record<string, unknown> }> => {
+      const bill = await findBill(db, city.scope, itemNumber);
+      if (bill === 'ambiguous') return { missing: { reason: 'ambiguous_bill', detail: `${itemNumber} matches two bill rows` } };
+      if (bill) return { id: bill.id };
+      const untitled = noTitle.some((n) => sameItem(n, itemNumber));
+      return { missing: { ...(untitled ? { reason: 'no_title' } : {}), detail: `${itemNumber} has no bill row` } };
     };
     for (const r of read.reader.filter((x) => x.status === 'confirmed')) {
-      const billId = await billFor(r.itemNumber);
-      if (!billId) { found.push({ cause: 'unknown_item', subject: subjectOf(r), detail: { detail: `${r.itemNumber} has no bill row` } }); continue; }
+      const bill = await billFor(r.itemNumber);
+      if ('missing' in bill) { found.push({ cause: 'unknown_item', subject: subjectOf(r), detail: bill.missing }); continue; }
+      const billId = bill.id;
       await writeConfirmed(
         db, city.scope, rollCallOf(r), { ok: true, votes: r.votes as ResolvedVote[], feedDisagreement: r.feedDisagreement ?? null },
         billId, r.date, docId.get(r.documentUrl) as string,
@@ -1238,8 +1309,9 @@ async function applyAll(
     }
     // Owner-checked roll calls go after the reader's. Their document may be one the reader skipped: save it first.
     for (const o of ownerChecked) {
-      const billId = await billFor(o.itemNumber);
-      if (!billId) { found.push({ cause: 'unknown_item', subject: subjectOf(o), detail: { detail: `${o.itemNumber} has no bill row`, inventoryId: o.inventoryId } }); continue; }
+      const bill = await billFor(o.itemNumber);
+      if ('missing' in bill) { found.push({ cause: 'unknown_item', subject: subjectOf(o), detail: { ...bill.missing, inventoryId: o.inventoryId } }); continue; }
+      const billId = bill.id;
       let voteDoc = docId.get(o.documentUrl);
       if (!voteDoc) {
         const listed = read.feedDocs.find((d) => d.url === o.documentUrl);
@@ -1299,9 +1371,11 @@ async function main(): Promise<void> {
       city: { type: 'string' }, inventory: { type: 'string' }, out: { type: 'string' },
       seed: { type: 'string' }, 'sponsor-seed': { type: 'string' }, cache: { type: 'string' }, apply: { type: 'boolean', default: false },
       packets: { type: 'boolean', default: false }, api: { type: 'string' }, 'packet-seed': { type: 'string' },
+      'record-bills': { type: 'boolean', default: false },
     },
   });
   if (!values.city || !values.inventory || !values.out) throw new Error('Needs --city, --inventory <abs dir> and --out <abs dir>');
+  if (values.packets && values['record-bills']) throw new Error('--packets and --record-bills are separate runs: pass one of them');
   for (const p of [values.inventory, values.out, ...(values.cache ? [values.cache] : [])]) {
     if (!path.isAbsolute(p)) throw new Error(`${p} must be an absolute path`);
   }
@@ -1309,14 +1383,15 @@ async function main(): Promise<void> {
   const result = await runFirstLoad(
     { city: values.city, inventory: values.inventory, out: values.out, apply: !!values.apply, seed: values.seed ? Number(values.seed) : undefined,
       sponsorSeed: values['sponsor-seed'] ? Number(values['sponsor-seed']) : undefined,
-      packets: !!values.packets, api: values.api, packetSeed: values['packet-seed'] ? Number(values['packet-seed']) : undefined },
+      packets: !!values.packets, api: values.api, packetSeed: values['packet-seed'] ? Number(values['packet-seed']) : undefined,
+      recordBills: !!values['record-bills'] },
     values.cache ? withDownloadCache(deps, values.cache) : deps,
   );
   if (result.refused) {
     console.error(`Refused:\n${result.refused.map((r) => `- ${r}`).join('\n')}`);
     process.exitCode = 1;
-  } else if (result.applied || result.packetsApplied) {
-    console.info(`Applied: ${JSON.stringify(result.applied ?? result.packetsApplied)}`);
+  } else if (result.applied || result.packetsApplied || result.recordBillsApplied) {
+    console.info(`Applied: ${JSON.stringify(result.applied ?? result.packetsApplied ?? result.recordBillsApplied)}`);
   } else {
     console.info(`Dry run done. Nothing was written to the database or storage. See ${result.summaryPath}`);
   }

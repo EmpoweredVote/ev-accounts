@@ -1,4 +1,6 @@
 // The writer: every write is an upsert, so a run can be repeated safely.
+import { itemNumberForms } from './itemNumber.js';
+import type { RecordBill } from './recordBills.js';
 import { externalVoteId, type Queryable } from './store.js';
 import { sponsorSubject, type Sponsorship } from './sponsorships.js';
 import { EXCEPTION_CAUSES } from './types.js';
@@ -9,6 +11,102 @@ function numberYear(item: FeedItem): string {
   const m = /^(\d{4}|\d{2})-/.exec(item.number);
   if (m) return m[1].length === 4 ? m[1] : String(2000 + Number(m[1]));
   return item.final ? item.final.date.slice(0, 4) : 'unknown';
+}
+
+/** The `onboard-<year>` session for a year, made when absent. `cache` holds ids already read in this run. */
+async function sessionForYear(db: Queryable, city: CityScope, year: string, cache?: Map<string, string>): Promise<string> {
+  const cached = cache?.get(year);
+  if (cached) return cached;
+  const ext = `onboard-${year}`;
+  // No unique index is known for sessions, so insert only when absent, then read the id back.
+  await db.query(
+    `INSERT INTO essentials.legislative_sessions (id, jurisdiction, name, external_id, is_current, source)
+     SELECT gen_random_uuid(), $1, $2, $3, false, 'onboard'
+     WHERE NOT EXISTS (
+       SELECT 1 FROM essentials.legislative_sessions WHERE jurisdiction = $1 AND external_id = $3)`,
+    [city, `${year} Common Council`, ext],
+  );
+  const found = await db.query(
+    `SELECT id FROM essentials.legislative_sessions WHERE jurisdiction = $1 AND external_id = $2 ORDER BY id LIMIT 1`,
+    [city, ext],
+  );
+  const id = found.rows[0].id as string;
+  cache?.set(year, id);
+  return id;
+}
+
+/** The session `writeFeed` uses for an item number, by the number's year ('Ord 21-05' -> onboard-2021). */
+export async function sessionFor(
+  db: Queryable,
+  city: CityScope,
+  itemNumber: string,
+  cache?: Map<string, string>,
+): Promise<string> {
+  const m = /(\d{4}|\d{2})-\d+$/.exec(itemNumber);
+  if (!m) throw new Error(`No year in item number "${itemNumber}"`);
+  return sessionForYear(db, city, m[1].length === 4 ? m[1] : String(2000 + Number(m[1])), cache);
+}
+
+/**
+ * The one `onboard` bill for an item number, in either year form ('Ord 21-05' = 'Ord 2021-05'). Two rows: 'ambiguous'
+ * ((jurisdiction, number) is not unique, so a caller never guesses). None: null.
+ */
+export async function findBill(
+  db: Queryable,
+  city: CityScope,
+  itemNumber: string,
+): Promise<{ id: string; externalId: string } | 'ambiguous' | null> {
+  const found = await db.query(
+    `SELECT id, external_id FROM essentials.legislative_bills
+     WHERE jurisdiction = $1 AND source = 'onboard' AND number = ANY($2) LIMIT 2`,
+    [city, itemNumberForms(itemNumber)],
+  );
+  if (found.rows.length > 1) return 'ambiguous';
+  const row = found.rows[0] as { id: string; external_id: string } | undefined;
+  return row ? { id: row.id, externalId: row.external_id } : null;
+}
+
+/**
+ * Bill rows for items proven by a heading in a city document (see recordBills.ts). Never changes a feed row. An
+ * existing record-made row takes the given title: callers pass only the winning heading of what they read. No row
+ * is made when the number is ambiguous.
+ */
+export async function writeRecordBills(
+  db: Queryable,
+  city: CityScope,
+  bills: RecordBill[],
+): Promise<{ made: number; retitled: number; skipped: number }> {
+  const sessions = new Map<string, string>();
+  let made = 0;
+  let retitled = 0;
+  let skipped = 0;
+  for (const bill of bills) {
+    const have = await findBill(db, city, bill.itemNumber);
+    if (have === 'ambiguous' || (have && !have.externalId?.startsWith('onboard-record:'))) {
+      skipped++;
+      continue;
+    }
+    if (have) {
+      const up = await db.query(
+        `UPDATE essentials.legislative_bills SET title = $2 WHERE id = $1 AND title IS DISTINCT FROM $2`,
+        [have.id, bill.title],
+      );
+      if ((up.rowCount ?? 0) > 0) retitled++;
+      continue;
+    }
+    const sessionId = await sessionFor(db, city, bill.itemNumber, sessions);
+    const ins = await db.query(
+      `INSERT INTO essentials.legislative_bills
+         (id, session_id, external_id, jurisdiction, number, title, summary, raw_status, status_label,
+          passed_at, url, source)
+       VALUES (gen_random_uuid(), $1, $2, $3, $4, $5, '', '', '', NULL, NULL, 'onboard')
+       ON CONFLICT (external_id, jurisdiction) DO NOTHING
+       RETURNING id`,
+      [sessionId, `onboard-record:${bill.itemNumber}`, city, bill.itemNumber, bill.title],
+    );
+    if ((ins.rowCount ?? 0) > 0) made++;
+  }
+  return { made, retitled, skipped };
 }
 
 /** Sessions (one per number year), bills, and a pending roll call for each feed Final not yet confirmed. */
@@ -22,25 +120,17 @@ export async function writeFeed(
   let pending = 0;
 
   for (const item of items) {
-    const year = numberYear(item);
-    let sessionId = sessionIds.get(year);
-    if (!sessionId) {
-      const ext = `onboard-${year}`;
-      // No unique index is known for sessions, so insert only when absent, then read the id back.
-      await db.query(
-        `INSERT INTO essentials.legislative_sessions (id, jurisdiction, name, external_id, is_current, source)
-         SELECT gen_random_uuid(), $1, $2, $3, false, 'onboard'
-         WHERE NOT EXISTS (
-           SELECT 1 FROM essentials.legislative_sessions WHERE jurisdiction = $1 AND external_id = $3)`,
-        [city, `${year} Common Council`, ext],
-      );
-      const found = await db.query(
-        `SELECT id FROM essentials.legislative_sessions WHERE jurisdiction = $1 AND external_id = $2 ORDER BY id LIMIT 1`,
-        [city, ext],
-      );
-      sessionId = found.rows[0].id as string;
-      sessionIds.set(year, sessionId);
-    }
+    const sessionId = await sessionForYear(db, city, numberYear(item), sessionIds);
+    const feedExt = `onboard-${item.feedId}`;
+
+    // A row made from a city heading becomes the feed's row (same id, so its votes and sponsors stay attached),
+    // unless the feed already has its own row.
+    await db.query(
+      `UPDATE essentials.legislative_bills SET external_id = $2
+       WHERE jurisdiction = $1 AND external_id LIKE 'onboard-record:%' AND number = ANY($3)
+         AND NOT EXISTS (SELECT 1 FROM essentials.legislative_bills WHERE external_id = $2 AND jurisdiction = $1)`,
+      [city, feedExt, itemNumberForms(item.itemNumber)],
+    );
 
     const bill = await db.query(
       `INSERT INTO essentials.legislative_bills AS b
@@ -53,7 +143,7 @@ export async function writeFeed(
          passed_at = EXCLUDED.passed_at, url = EXCLUDED.url
        RETURNING id`,
       [
-        sessionId, `onboard-${item.feedId}`, city, item.itemNumber, item.title, item.synopsis ?? '', item.status,
+        sessionId, feedExt, city, item.itemNumber, item.title, item.synopsis ?? '', item.status,
         item.final?.outcome === 'passed' ? item.final.date : null, item.pageUrl,
       ],
     );
@@ -248,18 +338,15 @@ export async function writeSponsorships(
       dropped += group.rows.length;
       continue;
     }
-    const bill = await db.query(
-      `SELECT id FROM essentials.legislative_bills WHERE jurisdiction = $1 AND number = $2 AND source = 'onboard' LIMIT 2`,
-      [city, group.itemNumber],
-    );
-    if (bill.rows.length > 1) {
+    const bill = await findBill(db, city, group.itemNumber);
+    if (bill === 'ambiguous') {
       // (jurisdiction, number) is not unique: never guess which bill a sponsor belongs to.
       unknownItems++;
       dropped += group.rows.length;
       await recordException(db, city, runId, 'unknown_item', subject, { reason: 'ambiguous_bill', number: group.itemNumber });
       continue;
     }
-    const billId: string | undefined = bill.rows[0]?.id;
+    const billId: string | undefined = bill?.id;
     if (!billId) {
       unknownItems++;
       dropped += group.rows.length;

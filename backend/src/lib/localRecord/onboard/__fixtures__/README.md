@@ -49,3 +49,15 @@ Fetched 2026-11-26.
     bullet U+F0B7 ("Submitted by: Councilmember Asare").
   - `13311.txt`: 2024-04-10 packet addendum (whole file): three Amendment 01 forms by Cm. Piedmont-Smith, each with
     its own "Ordinance #:" line (2024-04, 2024-05, 2024-06), plus Ord 2024-04 Amendments 02 and 03.
+- `headings/*.txt`: short excerpts of City of Bloomington Common Council records (public city records, OnBoard meeting
+  files `https://bloomington.in.gov/onboard/meetingFiles/<id>/download`, fetched 2026-11-28 into the local inventory's
+  `packets-run-1/cache`), as layout text made with the project's own `minutesTextFromPdf` from the whole PDF, then cut to
+  the listed lines of that text. Nothing inside the kept lines is changed.
+  - `minutes-2021-02-03.txt`: 2021-02-03 Regular Session minutes (meeting file 9554), lines 286-306: the two-column
+    margin heading of Ord 21-05, ending in its time stamp "[8:33pm]", a page footer and the "(cont'd)" heading.
+  - `minutes-2025-11-05.txt`: 2025-11-05 Regular Session minutes (meeting file 16476), lines 72-92: numbered headings
+    "6.1. Ordinance 2025-41", "6.2. Ordinance 2025-45" and "7.1. Ordinance 2025-42", each with its title on the next
+    lines and then the motion.
+  - `packet-2026-11-18.txt`: 2026-11-18 Regular Session packet (meeting file 17788), lines 19-28: the agenda's
+    "6. Legislation for First Readings" block, items A (Ord 2026-38) and B (Ord 2026-39) with their sponsor lines. The
+    Zoom link, password and passcode lines below them are not included.

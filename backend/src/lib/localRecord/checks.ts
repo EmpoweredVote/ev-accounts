@@ -1,5 +1,6 @@
 // Who was in the room for each roll call, who voted which way, and the four checks a roll call must pass before
 // its votes are written. A vote that cannot be proven fails with a cause; it is never guessed.
+import { normaliseItemNumber } from './sponsorships.js';
 import { normaliseName, resolveName, type NameFile, type TermSpan } from './names.js';
 import type {
   CheckResult,
@@ -109,9 +110,9 @@ export interface CheckContext {
   terms: TermSpan[];
   /** Members with a council term on the meeting date. */
   seatedCount: number;
-  /** Feed items by normalised item number. */
+  /** Feed items by item number in the four-digit form (`normaliseItemNumber`). */
   feed: Map<string, FeedItem>;
-  /** Item numbers the feed lists. */
+  /** Item numbers the feed lists or a city heading proves, in the four-digit form (`normaliseItemNumber`). */
   knownItems: Set<string>;
 }
 
@@ -126,13 +127,10 @@ const fail = (cause: Extract<CheckResult, { ok: false }>['cause'], detail: strin
 
 const fmt = (t: PrintedTally): string => (t.abstain > 0 ? `${t.yes}-${t.no}-${t.abstain}` : `${t.yes}-${t.no}`);
 
-/** Runs the four checks on one roll call, in order, and returns each member's position or the first failure. */
+/** Runs the four checks on one roll call (the item check last), and returns each member's position or the first failure. */
 export function checkRollCall(rc: MinutesRollCall, parse: MinutesParse, ctx: CheckContext): CheckResult {
   const date = parse.meetingDate;
   const label = `${rc.itemNumber} ${rc.question}`;
-
-  // Check 4: the item is one the feed knows.
-  if (!ctx.knownItems.has(rc.itemNumber)) return fail('unknown_item', `${rc.itemNumber} is not in the feed`);
 
   // Check 2: every printed name is a member seated on the meeting date.
   const ids = new Map<string, string>();
@@ -221,7 +219,7 @@ export function checkRollCall(rc: MinutesRollCall, parse: MinutesParse, ctx: Che
   // Check 3: final passage agrees with the feed's Final action.
   let feedDisagreement: string | null = null;
   if (rc.question === 'Final passage') {
-    const final = ctx.feed.get(rc.itemNumber)?.final ?? null;
+    const final = ctx.feed.get(normaliseItemNumber(rc.itemNumber))?.final ?? null;
     // A bare "The motion received …" paired with the one open motion of its agenda item is an inference: it is
     // read only when the feed's Final action has this meeting's date and the same tally. Otherwise it is held.
     if (rc.subjectFromOpenMotion) {
@@ -252,6 +250,11 @@ export function checkRollCall(rc: MinutesRollCall, parse: MinutesParse, ctx: Che
         feedDisagreement = `feed ${fmt(t)}, minutes ${fmt(rc.tally)}`;
       }
     }
+  }
+
+  // Check 4: the item is one the feed or a city heading proves. It runs last so a bad name or tally is named first.
+  if (!ctx.knownItems.has(normaliseItemNumber(rc.itemNumber))) {
+    return fail('unknown_item', `${rc.itemNumber} is not in the feed or a city heading`);
   }
 
   return { ok: true, votes, feedDisagreement };

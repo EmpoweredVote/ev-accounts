@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
-import { recordException, writeConfirmed, writeFeed, writeSponsorships } from './write.js';
+import { findBill, recordException, writeConfirmed, writeFeed, writeRecordBills, writeSponsorships } from './write.js';
+import type { RecordBill } from './recordBills.js';
 import type { Sponsorship } from './sponsorships.js';
 import { EXCEPTION_CAUSES } from './types.js';
 import type { FeedItem, MinutesRollCall } from './types.js';
@@ -235,8 +236,9 @@ describe('writeSponsorships', () => {
       async query(text: string, params: unknown[] = []) {
         calls.push({ text, params });
         if (/FROM essentials.legislative_bills/.test(text)) {
-          if (dupes.includes(params[1] as string)) return { rows: [{ id: 'a' }, { id: 'b' }], rowCount: 2 };
-          const id = bills[params[1] as string];
+          const forms = ([] as string[]).concat(params[1] as string | string[]);
+          if (forms.some((f) => dupes.includes(f))) return { rows: [{ id: 'a' }, { id: 'b' }], rowCount: 2 };
+          const id = forms.map((f) => bills[f]).find(Boolean);
           return { rows: id ? [{ id }] : [], rowCount: id ? 1 : 0 };
         }
         if (/FROM essentials.legislative_sponsorships/.test(text)) {
@@ -526,5 +528,160 @@ describe('writeSponsorships', () => {
     );
     expect(r.written).toBe(1);
     expect(upserts(db).map((c: any) => c.params[2])).toEqual(['Amendment 01']);
+  });
+});
+
+/** A bills table keyed like the real one (unique external_id + jurisdiction), answering the statements write.ts sends. */
+function billsTable(initial: { id: string; external_id: string; number: string; title: string; source?: string }[] = []) {
+  const rows = initial.map((r) => ({ jurisdiction: 'place:1', source: 'onboard', ...r }));
+  const calls: { text: string; params: unknown[] }[] = [];
+  let next = 1;
+  return {
+    rows,
+    calls,
+    async query(text: string, params: unknown[] = []) {
+      calls.push({ text, params });
+      if (/legislative_sessions/.test(text)) return { rows: [{ id: 'sess1' }], rowCount: 1 };
+      if (/^\s*UPDATE essentials\.legislative_bills SET external_id/.test(text)) {
+        const [city, ext, forms] = params as [string, string, string[]];
+        if (rows.some((r) => r.external_id === ext && r.jurisdiction === city)) return { rows: [], rowCount: 0 };
+        const hit = rows.filter((r) => r.jurisdiction === city && r.external_id.startsWith('onboard-record:') && forms.includes(r.number));
+        for (const r of hit) r.external_id = ext;
+        return { rows: [], rowCount: hit.length };
+      }
+      if (/^\s*UPDATE essentials\.legislative_bills SET title/.test(text)) {
+        const [id, title] = params as [string, string];
+        const r = rows.find((x) => x.id === id && x.title !== title);
+        if (r) r.title = title;
+        return { rows: [], rowCount: r ? 1 : 0 };
+      }
+      if (/^\s*SELECT id, external_id FROM essentials\.legislative_bills/.test(text)) {
+        const [city, forms] = params as [string, string[]];
+        const hit = rows.filter((r) => r.jurisdiction === city && r.source === 'onboard' && forms.includes(r.number)).slice(0, 2);
+        return { rows: hit.map((r) => ({ id: r.id, external_id: r.external_id })), rowCount: hit.length };
+      }
+      if (/INSERT INTO essentials\.legislative_bills/.test(text)) {
+        const [, ext, city, number, title] = params as string[];
+        const have = rows.find((r) => r.external_id === ext && r.jurisdiction === city);
+        if (have) {
+          if (/DO NOTHING/.test(text)) return { rows: [], rowCount: 0 };
+          Object.assign(have, { number, title });
+          return { rows: [{ id: have.id }], rowCount: 1 };
+        }
+        const row = { id: `new${next++}`, external_id: ext, jurisdiction: city, number, title, source: 'onboard' };
+        rows.push(row);
+        return { rows: [{ id: row.id }], rowCount: 1 };
+      }
+      return { rows: [{ id: 'x' }], rowCount: 1 };
+    },
+  } as any;
+}
+
+const recordBill = (over: Partial<RecordBill> = {}): RecordBill => ({
+  itemNumber: 'Ord 2025-44',
+  title: 'To Amend Title 20',
+  meetingDate: '2025-11-05',
+  documentUrl: 'https://x/m.pdf',
+  line: 'Ordinance 2025-44 - To Amend Title 20',
+  ...over,
+});
+
+describe('writeRecordBills', () => {
+  it('writeRecordBills inserts with record values', async () => {
+    const db = billsTable();
+    const r = await writeRecordBills(db, 'place:1', [recordBill()]);
+    expect(r).toEqual({ made: 1, retitled: 0, skipped: 0 });
+    const ins = db.calls.find((c: any) => /INSERT INTO essentials\.legislative_bills/.test(c.text));
+    expect(ins.params).toEqual(['sess1', 'onboard-record:Ord 2025-44', 'place:1', 'Ord 2025-44', 'To Amend Title 20']);
+    // summary, raw_status, status_label '', passed_at and url null, source onboard: fixed in the statement.
+    expect(ins.text).toMatch(/\(gen_random_uuid\(\), \$1, \$2, \$3, \$4, \$5, '', '', '', NULL, NULL, 'onboard'\)/);
+    expect(ins.text).toMatch(/\(id, session_id, external_id, jurisdiction, number, title, summary, raw_status, status_label,\s+passed_at, url, source\)/);
+    const sess = db.calls.filter((c: any) => /legislative_sessions/.test(c.text));
+    expect(JSON.stringify(sess.map((c: any) => c.params))).toContain('onboard-2025');
+  });
+
+  it('never touches a feed row', async () => {
+    const db = billsTable([{ id: 'feed1', external_id: 'onboard-6440', number: 'Ord 21-05', title: 'Feed title' }]);
+    const r = await writeRecordBills(db, 'place:1', [recordBill({ itemNumber: 'Ord 21-05', title: 'Heading title' })]);
+    expect(r).toEqual({ made: 0, retitled: 0, skipped: 1 });
+    expect(db.rows).toHaveLength(1);
+    expect(db.rows[0].title).toBe('Feed title');
+    expect(db.calls.some((c: any) => /^\s*(UPDATE|INSERT)/.test(c.text) && /legislative_bills/.test(c.text))).toBe(false);
+  });
+
+  it('is safe to repeat', async () => {
+    const db = billsTable();
+    await writeRecordBills(db, 'place:1', [recordBill()]);
+    const again = await writeRecordBills(db, 'place:1', [recordBill()]);
+    expect(again).toEqual({ made: 0, retitled: 0, skipped: 0 });
+    expect(db.rows).toHaveLength(1);
+  });
+
+  it('retitles an existing record row when the winning heading changed', async () => {
+    const db = billsTable([{ id: 'rec1', external_id: 'onboard-record:Ord 2025-44', number: 'Ord 2025-44', title: 'Old' }]);
+    const r = await writeRecordBills(db, 'place:1', [recordBill({ title: 'New' })]);
+    expect(r).toEqual({ made: 0, retitled: 1, skipped: 0 });
+    expect(db.rows[0]).toMatchObject({ id: 'rec1', title: 'New' });
+  });
+
+  it('skips an item with two bills: never a twin', async () => {
+    const db = billsTable([
+      { id: 'a', external_id: 'onboard-1', number: 'Ord 21-05', title: 'A' },
+      { id: 'b', external_id: 'onboard-2', number: 'Ord 2021-05', title: 'B' },
+    ]);
+    const r = await writeRecordBills(db, 'place:1', [recordBill({ itemNumber: 'Ord 21-05' })]);
+    expect(r).toEqual({ made: 0, retitled: 0, skipped: 1 });
+    expect(db.rows).toHaveLength(2);
+  });
+});
+
+describe('writeFeed takeover', () => {
+  it('writeFeed takes over a record row', async () => {
+    const db = billsTable([{ id: 'rec1', external_id: 'onboard-record:Ord 2026-31', number: 'Ord 2026-31', title: 'Heading title' }]);
+    const feedItem: FeedItem = {
+      feedId: 6440, type: 'Ordinance', number: '2026-31', itemNumber: 'Ord 2026-31', title: 'Feed title', synopsis: null,
+      status: 'Adopted', final: null, firstActionDate: null, pageUrl: 'https://x/6440',
+    };
+    await writeFeed(db, 'place:1', [feedItem]);
+    expect(db.rows).toHaveLength(1);
+    expect(db.rows[0]).toMatchObject({ id: 'rec1', external_id: 'onboard-6440', title: 'Feed title' });
+    const take = db.calls.find((c: any) => /SET external_id/.test(c.text));
+    expect(take.text).toMatch(/external_id LIKE 'onboard-record:%'/);
+    expect(take.text).toMatch(/NOT EXISTS/);
+    expect(take.params).toEqual(['place:1', 'onboard-6440', ['Ord 2026-31', 'Ord 26-31']]);
+  });
+
+  it('leaves a feed row it already has alone', async () => {
+    const db = billsTable([
+      { id: 'feed1', external_id: 'onboard-6440', number: 'Ord 2026-31', title: 'Old feed title' },
+      { id: 'rec1', external_id: 'onboard-record:Ord 2026-31', number: 'Ord 2026-31', title: 'Heading title' },
+    ]);
+    await writeFeed(db, 'place:1', [{
+      feedId: 6440, type: 'Ordinance', number: '2026-31', itemNumber: 'Ord 2026-31', title: 'Feed title', synopsis: null,
+      status: 'Adopted', final: null, firstActionDate: null, pageUrl: 'https://x/6440',
+    }]);
+    expect(db.rows.find((r: any) => r.id === 'rec1').external_id).toBe('onboard-record:Ord 2026-31');
+    expect(db.rows.find((r: any) => r.id === 'feed1').title).toBe('Feed title');
+  });
+});
+
+describe('findBill', () => {
+  it('findBill matches either year form', async () => {
+    const db = billsTable([{ id: 'b1', external_id: 'onboard-1', number: 'Ord 21-05', title: 'T' }]);
+    expect(await findBill(db, 'place:1', 'Ord 2021-05')).toMatchObject({ id: 'b1' });
+    expect(await findBill(db, 'place:1', 'Ord 21-05')).toMatchObject({ id: 'b1' });
+    expect(await findBill(db, 'place:1', 'Ord 2021-06')).toBeNull();
+    const q = db.calls[0];
+    expect(q.text).toMatch(/source = 'onboard'/);
+    expect(q.text).toMatch(/number = ANY\(\$2\)/);
+    expect(q.text).toMatch(/LIMIT 2/);
+  });
+
+  it('findBill returns ambiguous for two rows', async () => {
+    const db = billsTable([
+      { id: 'a', external_id: 'onboard-1', number: 'Ord 21-05', title: 'A' },
+      { id: 'b', external_id: 'onboard-2', number: 'Ord 2021-05', title: 'B' },
+    ]);
+    expect(await findBill(db, 'place:1', 'Ord 21-05')).toBe('ambiguous');
   });
 });
