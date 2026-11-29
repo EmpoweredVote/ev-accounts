@@ -22,7 +22,7 @@ const MONTH_NAME = '(?:January|February|March|April|May|June|July|August|Septemb
  * Page headers and footers: "Meeting Date: 06-10-26 p. 3", "p. 4 Meeting Date: 02-28-2024", "Meeting Date: June 10,
  * 2026", a bare "February 04, 2026", and "Docusign Envelope ID: …".
  */
-const FOOTER = new RegExp(
+export const FOOTER = new RegExp(
   String.raw`^\s*(?:(?:p\.\s*\d+\s+)?Meeting Date:\s*(?:\d{2}-\d{2}-\d{2}(?:\d{2})?|${MONTH_NAME} \d{1,2}, \d{4})(?:\s+p\.\s*\d+)?|${MONTH_NAME} \d{1,2}, \d{4}|Docusign Envelope ID:.*)\s*$`,
 );
 /** A numbered agenda heading: "8.2. Resolution 2025-02", "7.4 Resolution 2026-18", or a lone "8.". */
@@ -30,13 +30,13 @@ const AGENDA_HEADING = /^\s*[1-9]\d?(?:\.\d+)*(?:\.?\s+[A-Z]|\.\s*$)/;
 
 const ATTENDANCE_LABEL = /^\s*Council ?members (?:present|absent)[^:]*:$/i;
 
-type Row = { blank: true } | { blank: false; body: string; margin: string };
+export type Row = { blank: true } | { blank: false; body: string; margin: string };
 
 /**
  * Split every printed line into body text and margin text. Blank lines are kept (they separate paragraphs);
  * footers are dropped; a line with only margin text (or a page number) has an empty body.
  */
-function layoutRows(text: string): Row[] {
+export function layoutRows(text: string): Row[] {
   const rows: Row[] = [];
   for (const raw of text.replace(/\u200b/g, '').replace(/\r\n?/g, '\n').split('\n')) {
     if (!raw.trim()) {
