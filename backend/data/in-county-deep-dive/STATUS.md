@@ -91,7 +91,12 @@ gate cannot see (one row holding two people). Both came from person matching in 
 Still open:
 - **Scott Hawkins** (Clark commissioner-elect D3 vs the Jeffersonville at-large councillor) is left `unreviewed` in the
   baseline: plausible, unconfirmed. Merge if a source says so.
-- **Ten people hold a current seat with no end date plus a different seat from 2027-01-01** (e.g. Bill Breeding, council
-  at-large → sheriff; Lisa Vestal, treasurer → auditor). From January they will show as holding both. Their current terms
-  should end 2026-12-31 and the vacated seat be filled when the county names a successor. List:
-  `node data/in-county-deep-dive/dupe-pairs.cjs` is the per-pair reader; the overlap query is in CC_0549's review notes.
+- ~~Ten people with a current seat and a different 2027 seat~~ — **done in CC_0550** (applied 2026-11-29). Nine terms now
+  end 2026-12-31; the tenth "case" was Dearborn's surveyor Dennis A. Kraus Jr., wrongly on his father Dennis Kraus Sr.'s
+  row, now split. Read back: on 2027-01-01 nobody seeded holds two offices except Lynn M. Deddens (Dearborn and Ohio share
+  one prosecutor).
+  🔴 **January 2027:** on or after 2027-01-01, flag the nine vacated seats vacant (`vacant_since` 2027-01-01) or seat the
+  caucus appointee: Crawford council at-large (Breeding), Posey treasurer (Peerman), Ripley treasurer (Vestal), Dubois
+  council at-large (Uebelhor), Gibson auditor (Watkins), Clark council at-large (Snelling), Madison commissioner D2
+  (Gardner), Miami council at-large (Sailors), Tipton council at-large (Retherford). CC_0550 deliberately did not use
+  `vacate_office`, which would flag them vacant today.

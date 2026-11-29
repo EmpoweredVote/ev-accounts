@@ -75,13 +75,22 @@ const parts = (n) => {
   return { first: s[0] ?? '', last: s[s.length - 1] ?? '' };
 };
 const nick = (n) => (n.match(/\(([^)]+)\)|"([^"]+)"/)?.slice(1).find(Boolean) ?? '').toLowerCase();
+// 🔴 Two DIFFERENT generational suffixes are two people. Stripping the suffix before comparing put Dearborn County's
+// surveyor "Dennis A. Kraus Jr." on his father "Dennis Kraus Sr."'s council row (repaired by CC_0550). A name with no
+// suffix still matches either, because sources drop it freely.
+const suffixOf = (n) => (n.match(/\b(jr|sr|ii|iii|iv)\b/i)?.[1] ?? '').toLowerCase();
 function sameName(a, b) {
   const x = parts(a), y = parts(b);
   if (x.last !== y.last) return false;
+  if (suffixOf(a) && suffixOf(b) && suffixOf(a) !== suffixOf(b)) return false;
   const firsts = (n, p) => [p.first, nick(n)].filter(Boolean);
   return firsts(a, x).some((f) => firsts(b, y).some((g) => f === g || f.startsWith(g) || g.startsWith(f)));
 }
-const isPerson = (holder, alts, name) => [holder, ...(alts ?? [])].some((h) => sameName(h, name));
+// The main name's suffix rules over its alternates: "Dennis Kraus Sr." also listed a suffix-free "Dennis A Kraus",
+// which on its own would still have matched "Dennis A. Kraus Jr.".
+const isPerson = (holder, alts, name) =>
+  !(suffixOf(holder) && suffixOf(name) && suffixOf(holder) !== suffixOf(name))
+  && [holder, ...(alts ?? [])].some((h) => sameName(h, name));
 
 /** Several counties report names to the state in capitals ('KYLE S NELSON'). Title-case a name with no lower-case
  *  letter: each word and each hyphen/apostrophe part capitalised, 'Mc' + capital, Roman numerals kept, JR/SR -> Jr./Sr. */
