@@ -78,3 +78,20 @@ inside the circle (8). 24 counties yielded none: Blackford, Carroll, Clay, Fayet
 Jasper, Jennings, Johnson, LaGrange, Marshall, Newton, Ohio, Orange, Parke, Pulaski, Spencer, St. Joseph, Union, Vigo,
 Warren, Warrick, Whitley (no portraits on the crawled pages, placeholders only, or icons). Next source to try:
 sheriffs' and prosecutors' own sites. To resume: decisions.json is kept, so a re-run shows only undecided people.
+
+## Duplicate-people fixes (CC_0549, applied 2026-11-29)
+
+`check:duplicate-people` failed on the first master run after #1633: 21 new name pairs, all involving rows this deep dive
+created. 19 are namesakes in different counties or states (verdicts and evidence in `data/duplicate-people-baseline.json`),
+one is a real duplicate (Redman) and one is unresolved (Hawkins). Reading the Delaware pairs exposed a second defect the
+gate cannot see (one row holding two people). Both came from person matching in `gen-migration.mjs` (now fixed, with controls):
+- **St. Joseph**: Sheriff William "Bill" Redman and commissioner-elect D1 "Bill Redman" were two rows for one man — merged.
+- **Delaware**: the Republican council D1 winner and the Democratic sheriff winner, both David Williams, were one row — split.
+
+Still open:
+- **Scott Hawkins** (Clark commissioner-elect D3 vs the Jeffersonville at-large councillor) is left `unreviewed` in the
+  baseline: plausible, unconfirmed. Merge if a source says so.
+- **Ten people hold a current seat with no end date plus a different seat from 2027-01-01** (e.g. Bill Breeding, council
+  at-large → sheriff; Lisa Vestal, treasurer → auditor). From January they will show as holding both. Their current terms
+  should end 2026-12-31 and the vacated seat be filled when the county names a successor. List:
+  `node data/in-county-deep-dive/dupe-pairs.cjs` is the per-pair reader; the overlap query is in CC_0549's review notes.
