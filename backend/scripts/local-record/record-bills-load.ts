@@ -21,7 +21,7 @@ import path from 'node:path';
 import type { NameFile } from '../../src/lib/localRecord/names.js';
 import type { PacketDocument } from '../../src/lib/localRecord/onboard/feed.js';
 import { agendaHeadings } from '../../src/lib/localRecord/onboard/headings.js';
-import { itemDatesFrom, packetSponsorFindings, type CityConfig, type PacketSkip } from '../../src/lib/localRecord/refresh.js';
+import { itemDatesFrom, packetSponsorFindings, withPages, type CityConfig, type PacketSkip } from '../../src/lib/localRecord/refresh.js';
 import { itemNumberForms, sameItem, storedForm } from '../../src/lib/localRecord/itemNumber.js';
 import { pickRecordBills, type HeadingSeen, type RecordBill } from '../../src/lib/localRecord/recordBills.js';
 import { normaliseItemNumber, resolveSponsorships, sponsorSubject, type SponsorFinding, type Sponsorship } from '../../src/lib/localRecord/sponsorships.js';
@@ -112,6 +112,8 @@ async function plan(ctx: RecordBillsRunContext, deps: FirstLoadDeps): Promise<Pl
   const inWindow = first.packets.filter((p) => p.meetingDate >= WINDOW_START && p.meetingDate <= today && wanted.has(p.meetingDate))
     .sort((a, b) => a.meetingDate.localeCompare(b.meetingDate) || a.fileId - b.fileId);
   const texts = new Map<string, { doc: PacketDocument; text: string }>();
+  /** Each packet's bytes, to lay the PDF out per page for its sponsors' pages and synopses. */
+  const packetBytes = new Map<string, Uint8Array>();
   const packetHeadings: HeadingSeen[] = [];
   const packetSkips: (PacketSkip & { date: string })[] = [];
   for (const p of inWindow) {
@@ -133,6 +135,7 @@ async function plan(ctx: RecordBillsRunContext, deps: FirstLoadDeps): Promise<Pl
     }
     if (!text.trim()) { skip('no_text', 'the packet has no text (a scanned image)'); continue; }
     texts.set(p.url, { doc: p, text });
+    packetBytes.set(p.url, got);
     packetHeadings.push(...agendaHeadings(text).map((heading) => ({ heading, meetingDate: p.meetingDate, documentUrl: p.url })));
   }
   // The read used for every row: packet agenda headings prove items to the item check, as vote-document headings do
@@ -143,7 +146,7 @@ async function plan(ctx: RecordBillsRunContext, deps: FirstLoadDeps): Promise<Pl
   const disputedSet = new Set<string>();
   for (const { doc, text } of texts.values()) {
     const got2 = packetSponsorFindings(text, doc, doc.meetingDate, null, itemDates);
-    packetFindings.push(...got2.findings);
+    packetFindings.push(...(await withPages(deps, packetBytes.get(doc.url)!, text, got2.findings)));
     for (const pr of got2.problems) if (pr.cause === 'sponsor_disagrees') disputedSet.add(subjectKeyOf(pr.subject));
   }
   const after = resolveSponsorships([...read.sponsorFindings, ...packetFindings], names, terms);
