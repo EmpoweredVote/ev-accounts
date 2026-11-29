@@ -10,6 +10,7 @@ what is owed so the work can continue on any machine.
 | `2026-11-29-in-legislature-pilot-3` | Jim Lucas, Ben Smaltz, Matt Lehman |
 | `2026-11-29-in-legislature-pilot-4` | Susan Glick, Chris Garten, Edward Delaney |
 | `2026-11-29-in-legislature-pilot-5` | Spencer Deery, Chris Campbell, Jeffrey Thompson |
+| `2026-11-29-in-legislature-pilot-6` | Ryan Mishler, Eric A Koch, Greg Taylor |
 
 ## Why a follow-up is needed
 
@@ -43,6 +44,11 @@ Each spec file's header comment lists the same items.
   send them to review as `below-threshold`.
 - **Campbell** — SB 285 (2024) and SB 197 (2025) House votes; HB 1238 author line.
 - **Thompson** — HB 1001 (2023 and 2025 budgets) author lines.
+- **Mishler** — SB 2 (2025) author line.
+- **Koch** — voting-rights 4: HB 1334 (2023) Senate sponsor line. Gun-policy is blank until his HB 1296
+  (2022) conference-report vote is in: HB 1296 was filed as a health-insurance bill, so carrying it in the
+  Senate is not evidence of the carry provisions.
+- **Taylor** — sponsorship list.
 
 ## Then
 
