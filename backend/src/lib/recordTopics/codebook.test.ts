@@ -27,8 +27,9 @@ describe('codebook file', () => {
     expect((answerSchema(cb).properties as any).topics.items.enum).toEqual(keys);
   });
 
-  it('is a draft, so nothing may be coded against it yet', () => {
-    expect(isApproved(cb)).toBe(false);
+  it('is approved (2026-11-29); a draft status turns model coding off', () => {
+    expect(isApproved(cb)).toBe(true);
+    expect(isApproved({ ...cb, status: 'draft' })).toBe(false);
     expect(isApproved({ ...cb, status: 'approved 2026-12-01 by Chris Andrews' })).toBe(true);
   });
 

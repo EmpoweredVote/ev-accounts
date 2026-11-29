@@ -1,0 +1,249 @@
+<title>Record Topics Gold Check</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Serif:wght@500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a clerk's desk — the bill on the left like a docket sheet, the codebook checklist on the right. */
+:root {
+  --bg: #f6f6f2; --paper: #ffffff; --ink: #1d2128; --muted: #5d6470; --rule: #dcdcd3;
+  --accent: #1f5d8c; --accent-ink: #ffffff; --tick: #e8f0f7; --ok: #2f7a4b; --warn: #a3621b;
+  --display: "IBM Plex Serif", Georgia, serif; --body: "IBM Plex Sans", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #15181d; --paper: #1d2128; --ink: #e8e9ec; --muted: #a2a8b3; --rule: #333944;
+  --accent: #7fb3df; --accent-ink: #0f1720; --tick: #23344a; --ok: #6cc38f; --warn: #e2a35c; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #15181d; --paper: #1d2128; --ink: #e8e9ec; --muted: #a2a8b3; --rule: #333944;
+  --accent: #7fb3df; --accent-ink: #0f1720; --tick: #23344a; --ok: #6cc38f; --warn: #e2a35c; color-scheme: dark }
+* { box-sizing: border-box }
+body { background: var(--bg); color: var(--ink); font: 15px/1.5 var(--body); }
+.wrap { max-width: 1240px; margin: 0 auto; padding-block: 20px 40px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+header { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: baseline; justify-content: space-between; margin-bottom: 16px }
+h1 { font: 600 1.35rem/1.2 var(--display); margin: 0; text-wrap: balance }
+.sub { color: var(--muted); font-size: .9rem; margin: 2px 0 0 }
+.progress { display: flex; gap: 10px; align-items: center; font: 500 .85rem var(--mono); font-variant-numeric: tabular-nums; color: var(--muted) }
+.bar { width: 160px; height: 6px; background: var(--rule); border-radius: 3px; overflow: hidden }
+.bar > i { display: block; height: 100%; background: var(--ok); width: 0 }
+.grid { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 20px; align-items: start }
+@media (max-width: 860px) { .grid { grid-template-columns: minmax(0, 1fr) } }
+.bill { background: var(--paper); border: 1px solid var(--rule); border-radius: 6px; padding: 20px; position: sticky; top: calc(env(safe-area-inset-top, 0px) + 12px) }
+@media (max-width: 860px) { .bill { position: static } }
+.meta { display: flex; flex-wrap: wrap; gap: 8px; font: 500 .78rem var(--mono); color: var(--muted); text-transform: uppercase; letter-spacing: .04em }
+.meta span { border: 1px solid var(--rule); border-radius: 3px; padding: 1px 6px }
+.num { font: 600 1.05rem var(--mono); margin: 12px 0 4px }
+.title { font: 600 1.15rem/1.35 var(--display); margin: 0 0 12px; text-wrap: pretty }
+.summary { color: var(--ink); white-space: pre-wrap; max-height: 46vh; overflow: auto; border-top: 1px solid var(--rule); padding-top: 12px; margin: 0 }
+.summary.empty { color: var(--muted); font-style: italic }
+.nav { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px }
+button, select { font: 500 .9rem var(--body); border-radius: 4px; border: 1px solid var(--rule); background: var(--paper); color: var(--ink); padding: 7px 12px; cursor: pointer }
+button.primary { background: var(--accent); color: var(--accent-ink); border-color: var(--accent) }
+button:disabled { opacity: .5; cursor: default }
+button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px }
+.state { font-size: .85rem; color: var(--muted); min-height: 1.4em; margin-top: 8px }
+.state.saved { color: var(--ok) } .state.err { color: var(--warn) }
+.book { background: var(--paper); border: 1px solid var(--rule); border-radius: 6px; padding: 8px 20px 20px }
+.special { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 8px; padding: 12px 0; border-bottom: 1px solid var(--rule) }
+details { border-bottom: 1px solid var(--rule) }
+summary { cursor: pointer; padding: 10px 0; font: 600 .98rem var(--display); display: flex; justify-content: space-between; gap: 8px }
+summary .count { font: 500 .78rem var(--mono); color: var(--accent) }
+.opt { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 2px 10px; padding: 7px 8px; border-radius: 4px; cursor: pointer }
+.opt:hover { background: var(--tick) }
+.opt.on { background: var(--tick) }
+.opt input { margin-top: 4px; width: 16px; height: 16px; accent-color: var(--accent) }
+.opt b { font-weight: 600 }
+.opt small { grid-column: 2; color: var(--muted); font-size: .83rem; line-height: 1.4 }
+.opt small em { font-style: normal; color: var(--warn) }
+.rules { font-size: .85rem; color: var(--muted); margin: 10px 0 0; padding-left: 18px }
+textarea { width: 100%; font: .9rem var(--body); border: 1px solid var(--rule); border-radius: 4px; padding: 8px; background: var(--paper); color: var(--ink); margin-top: 12px; min-height: 52px }
+.notice { padding: 16px; border: 1px dashed var(--rule); border-radius: 6px; color: var(--muted) }
+kbd { font: .78rem var(--mono); border: 1px solid var(--rule); border-radius: 3px; padding: 0 4px }
+</style>
+
+<div class="wrap">
+  <header>
+    <div>
+      <h1>Record topics: blind gold check</h1>
+      <p class="sub">Tick what each item is about, using the codebook. You will not see what the model chose.</p>
+    </div>
+    <div class="progress"><span id="done">0 / 0 coded</span><div class="bar"><i id="barfill"></i></div></div>
+  </header>
+
+  <div id="app" class="notice">Loading the sample and the codebook…</div>
+</div>
+
+<script>
+(() => {
+  const $ = (s, r = document) => r.querySelector(s);
+  const el = (tag, attrs = {}, kids = []) => {
+    const n = document.createElement(tag);
+    for (const [k, v] of Object.entries(attrs)) {
+      if (k === 'text') n.textContent = v; else if (k.startsWith('on')) n.addEventListener(k.slice(2), v);
+      else if (v !== false && v != null) n.setAttribute(k, v === true ? '' : v);
+    }
+    for (const c of [].concat(kids)) if (c) n.append(c);
+    return n;
+  };
+
+  let bills = [], book = null, codes = new Map(), idx = 0, db = null, me = null, draft = null, dirty = false;
+
+  const PLACE = (j) => j === 'federal' ? 'US Congress' : /^(place|county):/.test(j) ? 'City council'
+    : j.replace(/\b\w/g, (c) => c.toUpperCase()) + ' legislature';
+
+  function emptyCode() { return { ceremonial: false, none: false, topics: [], categories: [], note: '' }; }
+  function codeFor(b) { const c = codes.get(String(b.n)); return c ? { ...emptyCode(), ...c, topics: [...(c.topics || [])], categories: [...(c.categories || [])] } : emptyCode(); }
+
+  function progress() {
+    const n = bills.filter((b) => codes.has(String(b.n))).length;
+    $('#done').textContent = `${n} / ${bills.length} coded`;
+    $('#barfill').style.width = bills.length ? `${(100 * n) / bills.length}%` : '0';
+  }
+
+  function isEmpty(c) { return !c.ceremonial && !c.none && !c.topics.length && !c.categories.length; }
+
+  function render() {
+    const app = $('#app');
+    app.className = '';
+    app.replaceChildren();
+    const b = bills[idx];
+    draft = codeFor(b);
+    dirty = false;
+    const status = el('div', { class: 'state', id: 'state', role: 'status' });
+    if (codes.has(String(b.n))) { status.textContent = 'Saved earlier. Change anything and save again.'; status.className = 'state saved'; }
+
+    const sumText = (b.summary || '').trim();
+    const left = el('section', { class: 'bill', 'aria-label': 'The item' }, [
+      el('div', { class: 'meta' }, [el('span', { text: `#${b.n} of ${bills.length}` }), el('span', { text: PLACE(b.jurisdiction) })]),
+      el('div', { class: 'num', text: b.number || '(no number)' }),
+      el('p', { class: 'title', text: b.title }),
+      el('p', { class: 'summary' + (sumText && sumText !== b.title.trim() ? '' : ' empty'),
+        text: sumText && sumText !== b.title.trim() ? sumText : 'No summary from the source. Code from the title.' }),
+      el('div', { class: 'nav' }, [
+        el('button', { type: 'button', text: '← Previous', disabled: idx === 0, onclick: () => go(idx - 1) }),
+        el('button', { type: 'button', class: 'primary', id: 'save', text: 'Save and next', onclick: save }),
+        el('button', { type: 'button', text: 'Next uncoded', onclick: nextUncoded }),
+        el('button', { type: 'button', text: 'Skip →', disabled: idx === bills.length - 1, onclick: () => go(idx + 1) }),
+      ]),
+      status,
+      el('p', { class: 'sub', text: 'Keys: Enter saves and moves on, ← and → move without saving.' }),
+    ]);
+
+    const opt = (checked, label, hint, onchange, extra) => {
+      const input = el('input', { type: 'checkbox', checked: !!checked });
+      const row = el('label', { class: 'opt' + (checked ? ' on' : '') }, [input, el('b', { text: label }), hint]);
+      input.addEventListener('change', () => { onchange(input.checked); dirty = true; render2(); });
+      if (extra) row.dataset.key = extra;
+      return row;
+    };
+    const hintOf = (inc, not) => {
+      const s = el('small', { text: inc });
+      if (not) { s.append(' '); s.append(el('em', { text: 'Not this: ' })); s.append(not); }
+      return s;
+    };
+
+    const right = el('section', { class: 'book', 'aria-label': 'Codebook checklist' });
+    function render2() {
+      right.replaceChildren();
+      const special = el('div', { class: 'special' }, [
+        opt(draft.ceremonial, book.ceremonial.label, hintOf(book.ceremonial.include, ''), (v) => {
+          draft.ceremonial = v; if (v) { draft.none = false; draft.topics = []; draft.categories = []; } }),
+        opt(draft.none, book.none.label, hintOf(book.none.include, ''), (v) => {
+          draft.none = v; if (v) { draft.ceremonial = false; draft.topics = []; draft.categories = []; } }),
+      ]);
+      right.append(special);
+      const topics = book.topics.filter((t) => t.use_for_bills !== false);
+      for (const c of book.categories) {
+        const inCat = topics.filter((t) => t.categories.includes(c.title));
+        const ticked = inCat.filter((t) => draft.topics.includes(t.topic_key)).length + (draft.categories.includes(c.title) ? 1 : 0);
+        const det = el('details', { open: ticked > 0 || openCats.has(c.title) }, [
+          el('summary', {}, [el('span', { text: c.title }), el('span', { class: 'count', text: ticked ? `${ticked} ticked` : '' })]),
+        ]);
+        det.addEventListener('toggle', () => { det.open ? openCats.add(c.title) : openCats.delete(c.title); });
+        for (const t of inCat) {
+          det.append(opt(draft.topics.includes(t.topic_key), t.name, hintOf(t.include, t.not_this), (v) => {
+            draft.topics = v ? [...new Set([...draft.topics, t.topic_key])] : draft.topics.filter((k) => k !== t.topic_key);
+            if (v) { draft.ceremonial = false; draft.none = false; }
+          }));
+        }
+        det.append(opt(draft.categories.includes(c.title), `Other — ${c.title}`, hintOf(c.other, ''), (v) => {
+          draft.categories = v ? [...new Set([...draft.categories, c.title])] : draft.categories.filter((k) => k !== c.title);
+          if (v) { draft.ceremonial = false; draft.none = false; }
+        }));
+        right.append(det);
+      }
+      const note = el('textarea', { id: 'note', placeholder: 'Note (optional): anything a later reader should know about this call.' });
+      note.value = draft.note || '';
+      note.addEventListener('input', () => { draft.note = note.value; dirty = true; });
+      right.append(note);
+      const rules = el('ol', { class: 'rules' });
+      for (const r of book.rules) rules.append(el('li', { text: r }));
+      right.append(el('details', {}, [el('summary', {}, [el('span', { text: 'Codebook rules' })]), rules]));
+    }
+    render2();
+    app.append(el('div', { class: 'grid' }, [left, right]));
+    progress();
+  }
+  const openCats = new Set();
+
+  async function save() {
+    const st = $('#state');
+    if (isEmpty(draft)) { st.textContent = 'Tick at least one box, or "No Compass topic fits".'; st.className = 'state err'; return; }
+    if (!db) { st.textContent = 'Saving is not available in this view (sign in to claude.ai with edit access).'; st.className = 'state err'; return; }
+    const b = bills[idx];
+    const body = { n: b.n, bill_id: b.bill_id, ceremonial: draft.ceremonial, none: draft.none,
+      topics: [...draft.topics].sort(), categories: [...draft.categories].sort(), note: (draft.note || '').trim(),
+      coder: me, saved_at: new Date().toISOString(), codebook: book.version };
+    const btn = $('#save'); btn.disabled = true; st.textContent = 'Saving…'; st.className = 'state';
+    try {
+      await db.collection('codes').doc(String(b.n)).set(body);
+      codes.set(String(b.n), body);
+      nextUncoded();
+    } catch (e) {
+      st.textContent = `Not saved: ${e && e.message ? e.message : 'the store refused the write'}. Your ticks are still here; try again.`;
+      st.className = 'state err'; btn.disabled = false;
+    }
+  }
+  function go(i) { if (i < 0 || i >= bills.length) return; idx = i; render(); window.scrollTo({ top: 0 }); }
+  function nextUncoded() {
+    for (let k = 1; k <= bills.length; k++) { const j = (idx + k) % bills.length; if (!codes.has(String(bills[j].n))) return go(j); }
+    const st = $('#state'); if (st) { st.textContent = 'Every item is coded. Thank you.'; st.className = 'state saved'; }
+  }
+  document.addEventListener('keydown', (e) => {
+    if (!bills.length || e.target.tagName === 'TEXTAREA') return;
+    if (e.key === 'Enter' && !e.metaKey && !e.ctrlKey) { e.preventDefault(); save(); }
+    if (e.key === 'ArrowRight') go(idx + 1);
+    if (e.key === 'ArrowLeft') go(idx - 1);
+  });
+
+  async function boot() {
+    try {
+      const [s, c] = await Promise.all([fetch('sample.json').then((r) => r.json()), fetch('codebook.json').then((r) => r.json())]);
+      bills = s.bills; book = c;
+    } catch (e) {
+      $('#app').textContent = 'The sample could not be loaded. Reload the page; if it persists, tell Claude.';
+      return;
+    }
+    render();
+    const cap = window.claude && window.claude.use ? window.claude.use : null;
+    if (!cap) return;
+    const [d, u] = await Promise.all([cap('db'), cap('user')]);
+    if (u) { try { me = await u.id(); } catch { me = null; } }
+    if (!d) { const st = $('#state'); if (st) { st.textContent = 'Read-only here: saving needs claude.ai with edit access.'; st.className = 'state err'; } return; }
+    db = d;
+    const timer = setTimeout(() => { const st = $('#state'); if (st && !codes.size) { st.textContent = 'Saved codes cannot be reached yet.'; st.className = 'state err'; } }, 10000);
+    let first = true;
+    db.collection('codes').onSnapshot((snap) => {
+      if (!snap.metadata.fromCache) clearTimeout(timer);
+      codes = new Map(snap.docs.filter((x) => x.exists).map((x) => [x.id, x.data()]));
+      if (first) {
+        first = false;
+        const firstOpen = bills.findIndex((b) => !codes.has(String(b.n)));
+        if (firstOpen > 0 && !dirty) { idx = firstOpen; render(); return; }
+      }
+      if (!dirty) render(); else progress();
+    }, () => { clearTimeout(timer); const st = $('#state'); if (st) { st.textContent = 'Saved codes cannot be reached. Reload later.'; st.className = 'state err'; } });
+  }
+  boot();
+})();
+</script>
