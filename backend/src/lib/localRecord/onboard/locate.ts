@@ -34,7 +34,7 @@ export function pageOfLine(layout: PdfLayout, line: number): number | null {
 }
 
 /** Text with every whitespace character removed: a sentence and its page compare whatever the line wrapping was. */
-const squash = (s: string): string => s.replace(/[\s​­]+/g, '');
+const squash = (s: string): string => s.replace(/[\s\u200b\u00ad]+/g, '');
 
 /**
  * Every page on which `sentence` starts, read two ways (the page as laid out, and with the right margin column and
