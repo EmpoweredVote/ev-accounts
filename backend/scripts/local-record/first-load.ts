@@ -18,6 +18,7 @@ import { fileURLToPath } from 'node:url';
 import { parseArgs } from 'node:util';
 import { checkRollCall } from '../../src/lib/localRecord/checks.js';
 import { normaliseName, sharedVariantsError, type NameFile, type TermSpan } from '../../src/lib/localRecord/names.js';
+import { minutesHeadings } from '../../src/lib/localRecord/onboard/headings.js';
 import { parseMinutes, minutesTextFromPdf, twoDigits } from '../../src/lib/localRecord/onboard/minutes.js';
 import { fetchJson, type PacketDocument, type VoteDocument } from '../../src/lib/localRecord/onboard/feed.js';
 import {
@@ -26,7 +27,9 @@ import {
 } from '../../src/lib/localRecord/refresh.js';
 import { normaliseItemNumber, resolveSponsorships, sponsorSubject, type SponsorFinding, type Sponsorship } from '../../src/lib/localRecord/sponsorships.js';
 import { externalVoteId, saveDocument, sha256Hex, type StorageLike } from '../../src/lib/localRecord/store.js';
-import { recordException, writeConfirmed, writeFeed, writeSponsorships } from '../../src/lib/localRecord/write.js';
+import { sameItem } from '../../src/lib/localRecord/itemNumber.js';
+import { pickRecordBills, type HeadingSeen } from '../../src/lib/localRecord/recordBills.js';
+import { findBill, recordException, writeConfirmed, writeFeed, writeRecordBills, writeSponsorships } from '../../src/lib/localRecord/write.js';
 import type { ExceptionCause, FeedItem, MinutesParse, MinutesRollCall, PrintedTally, ResolvedVote } from '../../src/lib/localRecord/types.js';
 import { DEFAULT_API, runPackets } from './packets-load.js';
 
@@ -602,6 +605,8 @@ export interface Read {
   feeds: { year: number; url: string; bytes: Uint8Array }[];
   /** Every meeting packet the meetings feeds list (read only by --packets). */
   packets: PacketDocument[];
+  /** Item headings of every vote document read and used, with its meeting date and URL (dropped documents give none). */
+  headings: HeadingSeen[];
 }
 
 /** Council terms from the inventory roster, keyed to the names file's politician ids (no database in a dry run). */
@@ -626,9 +631,13 @@ export async function readCity(city: CityConfig, names: NameFile, roster: Invent
   const docs = governingDocuments(feed.docs.filter((d) => d.meetingDate >= WINDOW_START && d.meetingDate <= today))
     .sort((a, b) => (a.meetingDate < b.meetingDate ? -1 : 1));
   const { terms, unmatched } = termsFromRoster(roster, names);
-  const read: Read = { items, feedDocs: feed.docs, reader: [], documents: [], exceptions: [], warnings: [], sponsorFindings: [], sponsorProblems: [], feeds: feed.feeds, packets: feed.packets };
+  const read: Read = { items, feedDocs: feed.docs, reader: [], documents: [], exceptions: [], warnings: [], sponsorFindings: [], sponsorProblems: [], feeds: feed.feeds, packets: feed.packets, headings: [] };
   if (unmatched.length) read.warnings.push(`No politician id for roster members: ${[...new Set(unmatched)].join(', ')}.`);
 
+  // Two passes. The first reads every document and its item headings; the second checks the roll calls, so an item
+  // the feed does not list is known when ANY document read heads it with a title. Each document's results are
+  // added in the second pass, in reading order, so the output order is the same as reading and checking in one go.
+  const later: (() => void)[] = [];
   for (let di = 0; di < docs.length; di++) {
     const doc = docs[di];
     const d = doc.meetingDate;
@@ -640,14 +649,14 @@ export async function readCity(city: CityConfig, names: NameFile, roster: Invent
       text = await deps.pdfText(bytes);
       parse = parseMinutes(text, d);
     } catch (e) {
-      read.exceptions.push({ cause: 'unparsed_roll_call', subject: `${d} document ${doc.fileId}`, detail: { url: doc.url, error: (e as Error).message } });
+      later.push(() => read.exceptions.push({ cause: 'unparsed_roll_call', subject: `${d} document ${doc.fileId}`, detail: { url: doc.url, error: (e as Error).message } }));
       continue;
     }
     // Minutes with no text, or that print another meeting's date, are not read for this meeting; its Memorandum is
     // read instead.
     const problem = documentProblem(text, d);
     if (problem) {
-      read.exceptions.push({ cause: 'unparsed_roll_call', subject: `${d} document ${doc.fileId}`, detail: { ...problem, url: doc.url } });
+      later.push(() => read.exceptions.push({ cause: 'unparsed_roll_call', subject: `${d} document ${doc.fileId}`, detail: { ...problem, url: doc.url } }));
       const fb = fallbackDocument(doc, feed.docs);
       if (fb) {
         docs.splice(di, 1, fb);
@@ -655,12 +664,19 @@ export async function readCity(city: CityConfig, names: NameFile, roster: Invent
       }
       continue;
     }
+    read.headings.push(...minutesHeadings(text).map((heading) => ({ heading, meetingDate: d, documentUrl: doc.url })));
+    later.push(() => useDocument(doc, bytes, text, parse));
+  }
+  // An item headed with a title in a document read is known to the item check; an untitled heading proves nothing.
+  const titled = read.headings.filter((s) => s.heading.title !== null).map((s) => s.heading.itemNumber);
+  function useDocument(doc: VoteDocument, bytes: Uint8Array, text: string, parse: MinutesParse) {
+    const d = doc.meetingDate;
     read.documents.push({ doc, bytes });
     const docSponsors = documentSponsorFindings(text, parse.rollCalls, doc, d, null);
     read.sponsorFindings.push(...docSponsors.findings);
     read.sponsorProblems.push(...docSponsors.problems);
     for (const s of parse.unparsed) read.exceptions.push({ cause: 'unparsed_roll_call', subject: `${d} ${s.slice(0, 60)}`, detail: { sentence: s } });
-    const ctx = buildContext(names, terms, items, d);
+    const ctx = buildContext(names, terms, items, d, titled);
     for (const rc of parse.rollCalls) {
       const res = checkRollCall(rc, parse, ctx);
       const row = {
@@ -674,6 +690,7 @@ export async function readCity(city: CityConfig, names: NameFile, roster: Invent
       }
     }
   }
+  for (const step of later) step();
   const fromFeed = feedSponsorFindings(items, feed.itemYear, new Map(), new Map(feed.feeds.map((f) => [f.year, f.url])));
   read.sponsorFindings.push(...fromFeed.findings);
   read.sponsorProblems.push(...fromFeed.problems);
@@ -1209,6 +1226,16 @@ async function applyAll(
       if (s.kind === 'item_text') done.stagedItems++; else done.stagedMinutes++;
     }
     await writeFeed(db, city.scope, read.items);
+    // Bill rows from city headings, after the feed's rows: one for each item the feed does not list (in either year
+    // form) that a confirmed reader roll call or an owner-checked roll call needs. The title is the latest meeting's,
+    // across every heading read. An item headed only without a title gets no row (its roll calls stay unknown_item).
+    const feedNumbers = read.items.map((i) => i.itemNumber);
+    const needed = [...read.reader.filter((x) => x.status === 'confirmed'), ...ownerChecked]
+      .map((x) => x.itemNumber)
+      .filter((n) => !feedNumbers.some((f) => sameItem(f, n)));
+    const picked = pickRecordBills(read.headings, needed, feedNumbers);
+    await writeRecordBills(db, city.scope, picked.bills);
+    const noTitle = picked.noTitle.map((x) => x.itemNumber);
     const docId = new Map<string, string>();
     for (const { doc, bytes } of read.documents) {
       const saved = await saveDocument(db, storage, { city: city.scope, kind: doc.kind, url: doc.url, cityFileId: String(doc.fileId), bytes });
@@ -1219,16 +1246,18 @@ async function applyAll(
       const saved = await saveDocument(db, storage, { city: city.scope, kind: 'legislation_feed', url: f.url, cityFileId: null, bytes: f.bytes });
       docId.set(f.url, saved.id);
     }
-    const billFor = async (itemNumber: string) => {
-      const item = read.items.find((i) => i.itemNumber === itemNumber);
-      const bill = item
-        ? await db.query(`SELECT id FROM essentials.legislative_bills WHERE external_id = $1 AND jurisdiction = $2`, [`onboard-${item.feedId}`, city.scope])
-        : { rows: [] as any[] };
-      return bill.rows.length ? (bill.rows[0].id as string) : null;
+    /** The bill row's id, or the unknown_item detail when there is none or two (never a guess between two). */
+    const billFor = async (itemNumber: string): Promise<{ id: string } | { missing: Record<string, unknown> }> => {
+      const bill = await findBill(db, city.scope, itemNumber);
+      if (bill === 'ambiguous') return { missing: { reason: 'ambiguous_bill', detail: `${itemNumber} matches two bill rows` } };
+      if (bill) return { id: bill.id };
+      const untitled = noTitle.some((n) => sameItem(n, itemNumber));
+      return { missing: { ...(untitled ? { reason: 'no_title' } : {}), detail: `${itemNumber} has no bill row` } };
     };
     for (const r of read.reader.filter((x) => x.status === 'confirmed')) {
-      const billId = await billFor(r.itemNumber);
-      if (!billId) { found.push({ cause: 'unknown_item', subject: subjectOf(r), detail: { detail: `${r.itemNumber} has no bill row` } }); continue; }
+      const bill = await billFor(r.itemNumber);
+      if ('missing' in bill) { found.push({ cause: 'unknown_item', subject: subjectOf(r), detail: bill.missing }); continue; }
+      const billId = bill.id;
       await writeConfirmed(
         db, city.scope, rollCallOf(r), { ok: true, votes: r.votes as ResolvedVote[], feedDisagreement: r.feedDisagreement ?? null },
         billId, r.date, docId.get(r.documentUrl) as string,
@@ -1238,8 +1267,9 @@ async function applyAll(
     }
     // Owner-checked roll calls go after the reader's. Their document may be one the reader skipped: save it first.
     for (const o of ownerChecked) {
-      const billId = await billFor(o.itemNumber);
-      if (!billId) { found.push({ cause: 'unknown_item', subject: subjectOf(o), detail: { detail: `${o.itemNumber} has no bill row`, inventoryId: o.inventoryId } }); continue; }
+      const bill = await billFor(o.itemNumber);
+      if ('missing' in bill) { found.push({ cause: 'unknown_item', subject: subjectOf(o), detail: { ...bill.missing, inventoryId: o.inventoryId } }); continue; }
+      const billId = bill.id;
       let voteDoc = docId.get(o.documentUrl);
       if (!voteDoc) {
         const listed = read.feedDocs.find((d) => d.url === o.documentUrl);

@@ -5,11 +5,12 @@ import { describe, expect, it } from 'vitest';
 import type { NameFile } from '../../src/lib/localRecord/names.js';
 import type { CityConfig } from '../../src/lib/localRecord/refresh.js';
 import {
-  applyCorrections, applyOwnerChecks, applySponsorOwnerChecks, compareSponsors, compareWithInventory, drawSponsorSpotCheck, inventorySponsorSubjects, normaliseItemNumber, sponsorBlockers, type SponsorRowOut, drawSpotCheck, flagDuplicates, flagRepeatedFinals, idForSurname, parseInventoryId, runFirstLoad, withDownloadCache, type FirstLoadDeps,
+  applyCorrections, applyOwnerChecks, applySponsorOwnerChecks, compareSponsors, compareWithInventory, drawSponsorSpotCheck, inventorySponsorSubjects, normaliseItemNumber, sponsorBlockers, type SponsorRowOut, drawSpotCheck, flagDuplicates, flagRepeatedFinals, idForSurname, parseInventoryId, readCity, runFirstLoad, withDownloadCache, type FirstLoadDeps,
   type InventoryItem, type OwnerCheck, type ReaderRollCall, validateOwnerChecks,
 } from './first-load.js';
 import { drawPacketSpotCheck, handCheckList, ownerCheckResolution, packetMeetings, storedSubjects, type PacketRowOut } from './packets-load.js';
 import type { FeedItem } from '../../src/lib/localRecord/types.js';
+import { externalVoteId } from '../../src/lib/localRecord/store.js';
 
 const fx = (f: string) => new URL(`./__fixtures__/${f}`, import.meta.url);
 const ofx = (f: string) => new URL(`../../src/lib/localRecord/onboard/__fixtures__/${f}`, import.meta.url);
@@ -488,6 +489,111 @@ describe('R8: a document with no text (the scanned 2020-12-16 minutes, file 9806
       cause: 'unparsed_roll_call', subject: `${DATE} document 17565`,
       detail: expect.objectContaining({ kind: 'the document has no text (a scanned image)' }),
     }));
+  });
+});
+
+describe('readCity: item headings prove items the feed does not list', () => {
+  /** The 2026 feed without one item, so only the document's own heading can prove it. */
+  const withoutItem = (type: string, number: string) => deps({
+    fetchJson: async (url) => {
+      if (!/year=2026/.test(url)) return /legislation/.test(url) ? [] : {};
+      return /legislation/.test(url)
+        ? legislation.filter((l: any) => !(l.type === type && l.number === number))
+        : { [DATE]: { '18:30:00': [onlyMemo()] } };
+    },
+  });
+  const finalOf = (rows: ReaderRollCall[], itemNumber: string) =>
+    rows.find((r) => r.itemNumber === itemNumber && r.question === 'Final passage');
+
+  it('readCity confirms a roll call on a heading-proven item', async () => {
+    const read = await readCity(city, names(), roster, NOW, withoutItem('Ordinance', '2026-28'));
+    expect(read.items.some((i) => i.itemNumber === 'Ord 2026-28')).toBe(false);
+    expect(finalOf(read.reader, 'Ord 2026-28')).toMatchObject({ status: 'confirmed' });
+    expect(read.exceptions.filter((e) => e.cause === 'unknown_item')).toEqual([]);
+    // Every heading of the document read is kept, with its meeting date and URL.
+    const h = read.headings.find((s) => s.heading.itemNumber === 'Ord 2026-28');
+    expect(h).toMatchObject({ meetingDate: DATE, documentUrl: read.documents[0].doc.url });
+    expect(h?.heading.title).toMatch(/^An Ordinance to Fix the Salaries of Appointed Deputies/);
+    expect(read.headings.map((s) => s.heading.itemNumber)).toContain('App Ord 2026-03');
+  });
+
+  it('readCity keeps unknown_item when the heading has no title', async () => {
+    // App Ord 2026-03 is headed in the memorandum, but its heading has no clean title.
+    const read = await readCity(city, names(), roster, NOW, withoutItem('Appropriation Ordinance', '2026-03'));
+    expect(read.headings.find((s) => s.heading.itemNumber === 'App Ord 2026-03')?.heading.title).toBeNull();
+    expect(finalOf(read.reader, 'App Ord 2026-03')).toMatchObject({ status: 'failed', cause: 'unknown_item' });
+    expect(read.exceptions).toContainEqual(expect.objectContaining({ cause: 'unknown_item', subject: `${DATE} App Ord 2026-03 Final passage` }));
+  });
+});
+
+describe('runFirstLoad --apply: bill rows from item headings', () => {
+  /** Dry run, every verdict filled, then --apply against a fake database that records what it is asked. */
+  async function applyWithout(type: string, number: string, bills: (forms: string[], made: Set<string>) => any[]) {
+    const s = setup();
+    const feedJson = async (url: string) => {
+      if (!/year=2026/.test(url)) return /legislation/.test(url) ? [] : {};
+      return /legislation/.test(url)
+        ? legislation.filter((l: any) => !(l.type === type && l.number === number))
+        : { [DATE]: { '18:30:00': [onlyMemo()] } };
+    };
+    await runFirstLoad(base(s, { seed: 3 }), deps({ fetchJson: feedJson }));
+    const p = path.join(s.out, 'spotcheck.json');
+    const spot = JSON.parse(readFileSync(p, 'utf8'));
+    spot.picks.forEach((x: any) => (x.verdict = 'match'));
+    writeFileSync(p, JSON.stringify(spot));
+    fillSponsorSpot(s.out);
+    const made = new Set<string>();
+    const log: { text: string; params: any[] }[] = [];
+    const d = deps({ fetchJson: feedJson });
+    d.connect = async () => ({
+      async query(text: string, params: any[] = []) {
+        log.push({ text, params });
+        if (/INSERT INTO essentials\.legislative_bills/.test(text)) { made.add(params[1]); return { rows: [{ id: 'rec1' }], rowCount: 1 }; }
+        if (/SELECT id, external_id FROM essentials\.legislative_bills/.test(text)) { const rows = bills(params[1], made); return { rows, rowCount: rows.length }; }
+        const rows = /SELECT id, superseded_by/.test(text) ? [] : [{ id: 'row1' }];
+        return { rows, rowCount: rows.length };
+      },
+      release() {},
+    }) as any;
+    const r = await runFirstLoad(base(s, { apply: true }), d);
+    return { r, log };
+  }
+  /** The bill id each roll call of an item's Final passage was written to. */
+  const rollCallBill = (log: { text: string; params: any[] }[], itemNumber: string) =>
+    log.filter((c) => /INSERT INTO essentials\.legislative_roll_calls/.test(c.text)
+      && c.params[2] === externalVoteId(SCOPE, DATE, itemNumber, 'Final passage')).map((c) => c.params[1]);
+
+  it('makes the row after writeFeed, and writes the roll call to it', async () => {
+    const { r, log } = await applyWithout('Ordinance', '2026-28', (forms, made) =>
+      forms.includes('Ord 2026-28')
+        ? (made.has('onboard-record:Ord 2026-28') ? [{ id: 'rec1', external_id: 'onboard-record:Ord 2026-28' }] : [])
+        : [{ id: 'bill1', external_id: 'onboard-1' }]);
+    expect(r.refused).toBeUndefined();
+    const ins = log.findIndex((c) => /INSERT INTO essentials\.legislative_bills/.test(c.text) && String(c.params[1]).startsWith('onboard-record:'));
+    expect(ins).toBeGreaterThan(-1);
+    expect(log[ins].params.slice(1, 5)).toEqual([
+      'onboard-record:Ord 2026-28', SCOPE, 'Ord 2026-28',
+      expect.stringMatching(/^An Ordinance to Fix the Salaries of Appointed Deputies/),
+    ]);
+    // The feed's rows are written first (writeFeed's takeover update), then the record row.
+    const feedTakeover = log.findIndex((c) => /SET external_id = \$2/.test(c.text));
+    expect(feedTakeover).toBeGreaterThan(-1);
+    expect(feedTakeover).toBeLessThan(ins);
+    expect(rollCallBill(log, 'Ord 2026-28')).toEqual(['rec1']);
+    expect(r.applied?.exceptions).toBe(0);
+  });
+
+  it('two bill rows for one number: the roll call is not written, an ambiguous_bill unknown_item instead', async () => {
+    const { r, log } = await applyWithout('Ordinance', '2026-28', (forms) =>
+      forms.includes('Ord 2026-28')
+        ? [{ id: 'a', external_id: 'onboard-record:Ord 2026-28' }, { id: 'b', external_id: 'onboard-9' }]
+        : [{ id: 'bill1', external_id: 'onboard-1' }]);
+    expect(r.refused).toBeUndefined();
+    expect(log.some((c) => /INSERT INTO essentials\.legislative_bills/.test(c.text) && String(c.params[1]).startsWith('onboard-record:'))).toBe(false);
+    expect(rollCallBill(log, 'Ord 2026-28')).toEqual([]);
+    const ex = log.filter((c) => /INSERT INTO essentials\.local_record_exceptions/.test(c.text));
+    const mine = ex.find((c) => c.params[2] === 'unknown_item' && c.params[3] === `${DATE} Ord 2026-28 Final passage`);
+    expect(JSON.parse(mine?.params[4] ?? '{}')).toMatchObject({ reason: 'ambiguous_bill' });
   });
 });
 
@@ -1175,7 +1281,8 @@ describe('runFirstLoad: sponsors', () => {
     expect(r.refused).toBeUndefined();
     const sql = calls.map((c) => c.text);
     const lastVote = sql.map((t, i) => (/INTO essentials\.legislative_votes/.test(t) ? i : -1)).filter((i) => i >= 0).pop() ?? -1;
-    const firstSponsor = sql.findIndex((t) => /legislative_bills\s+WHERE jurisdiction = \$1 AND source = 'onboard' AND number = ANY\(\$2\)/.test(t));
+    // writeSponsorships' first query (bill lookups by number are shared with the votes, so they do not mark it).
+    const firstSponsor = sql.findIndex((t) => /local_record_exceptions WHERE city_scope = \$1 AND cause = 'sponsor_disagrees'/.test(t));
     expect(lastVote).toBeGreaterThan(-1);
     expect(firstSponsor).toBeGreaterThan(lastVote);
   });
