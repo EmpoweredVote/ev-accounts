@@ -789,6 +789,14 @@ export interface CouncilSponsorshipItem {
   co_sponsors: CouncilSponsor[];
   sentence: string;
   document_url: string;
+  /**
+   * What the item or amendment does, in the city's own words, verbatim: an item's legislation-feed synopsis (the
+   * bill's summary), or an amendment's Synopsis paragraph from the row's source document. Never AI-written. null when
+   * the city printed none or it could not be read unambiguously.
+   */
+  summary: string | null;
+  /** The 1-based page of document_url the sentence is printed on (link as `${document_url}#page=N`); null if unknown. */
+  document_page: number | null;
   status: string;
 }
 
@@ -821,7 +829,8 @@ export async function getCouncilSponsorshipsByPolitician(
     own = (
       await pool.query(
         `SELECT s.bill_id, s.amendment_label, s.role, s.sentence,
-                split_part(sd.source_url, '#', 1) AS document_url,
+                split_part(sd.source_url, '#', 1) AS document_url, s.document_page,
+                CASE WHEN s.amendment_label IS NULL THEN nullif(btrim(b.summary), '') ELSE s.synopsis END AS summary,
                 COALESCE(b.number, '') AS number, COALESCE(b.title, '') AS title,
                 COALESCE(b.url, '') AS url, COALESCE(b.status_label, '') AS status_label
          FROM essentials.legislative_sponsorships s
@@ -892,6 +901,9 @@ export async function getCouncilSponsorshipsByPolitician(
         .filter((sp) => sp.politician_id !== politicianId),
       sentence: r.sentence,
       document_url: r.document_url,
+      // Line endings as printed, in one form (the feed sends "\r\n").
+      summary: typeof r.summary === 'string' ? r.summary.replace(/\r\n?/g, '\n') : null,
+      document_page: r.document_page ?? null,
       status: own_ ?? final ?? feed ?? 'No recorded vote',
     };
   });

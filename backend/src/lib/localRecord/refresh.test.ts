@@ -5,7 +5,7 @@ import { normaliseItemNumber, resolveSponsorships } from './sponsorships.js';
 import type { NameFile, TermSpan } from './names.js';
 import { parseLegislationFeed } from './onboard/feed.js';
 import { parseMinutes } from './onboard/minutes.js';
-import { buildContext, documentSponsorFindings, feedNumberClashes, fallbackDocument, itemDatesFrom, fetchPacketBytes, governingDocuments, meetingsWantingPackets, packetSponsorFindings, parseCityConfigs, loadCouncilTerms, makeStorage, readFeeds, runLocalRecordJob, runLocalRecordRefresh, type CityConfig, type Connection, type RefreshDeps } from './refresh.js';
+import { buildContext, documentSponsorFindings, feedNumberClashes, fallbackDocument, itemDatesFrom, fetchPacketBytes, governingDocuments, meetingsWantingPackets, packetSponsorFindings, parseCityConfigs, loadCouncilTerms, makeStorage, readFeeds, runLocalRecordJob, runLocalRecordRefresh, type CityConfig, type Connection, type RefreshDeps, withPages } from './refresh.js';
 import { externalVoteId, sha256Hex } from './store.js';
 
 const fx = (f: string) => new URL(`./onboard/__fixtures__/${f}`, import.meta.url);
@@ -871,7 +871,7 @@ describe('council packets in the weekly run', () => {
     const summary = await run(db, { meetings: packetMeetings({ [D1]: [[17788, '2026-11-17 16:17:02']] }), ...packetDeps({ 17788: FORM }) });
     const rows = sql(db, /INTO essentials\.legislative_sponsorships/).filter((c) => c.params.includes('packet'));
     expect(rows).toHaveLength(1);
-    expect(rows[0].params).toEqual(['place:1805860', 'bill1', 'Amendment 01', 'p-piedmont-smith', 'sponsor', 'Piedmont-Smith', 'Submitted by: Cm. Piedmont-Smith', 'packet', 'doc-new']);
+    expect(rows[0].params).toEqual(['place:1805860', 'bill1', 'Amendment 01', 'p-piedmont-smith', 'sponsor', 'Piedmont-Smith', 'Submitted by: Cm. Piedmont-Smith', 'packet', 'doc-new', null, null]); // no pdfLayout dep: no page or synopsis
     expect(summary.cities[0].exceptions.sponsor_unresolved).toBe(0);
   });
 
@@ -1213,5 +1213,21 @@ describe('bill rows made from city headings in the weekly run', () => {
     expect(ex).toHaveLength(1);
     expect(JSON.parse(String(ex[0].params[4]))).toEqual({ reason: 'feed_duplicate_number', itemNumbers: ['Ord 2026-28', 'Ord 26-28'], feedIds: [6424, 99999] });
     expect(summary.cities[0].exceptions.unknown_item).toBeGreaterThan(0);
+  });
+});
+
+describe('withPages', () => {
+  const f = {
+    itemNumber: 'Ord 2026-01', label: 'Amendment 01', date: '2026-01-01', sourceKind: 'minutes' as const, sourceDocumentId: 'd',
+    found: { label: 'Amendment 01', sentence: 'This amendment is sponsored by Cm. Rollo.', names: [], placeholder: false },
+  };
+  const layout = { pages: [{ page: 1, lines: ['x'] }, { page: 2, lines: ['Amendment 01 Synopsis: This amendment is sponsored by Cm. Rollo. It does A.'] }] };
+  it('sets the page and synopsis from the document layout', async () => {
+    const [got] = await withPages({ pdfLayout: async () => layout }, new Uint8Array(), 'x', [f]);
+    expect(got).toMatchObject({ documentPage: 2, synopsis: 'This amendment is sponsored by Cm. Rollo. It does A.' });
+  });
+  it('returns the findings unchanged without a layout dep, or when the layout fails', async () => {
+    expect(await withPages({}, new Uint8Array(), 'x', [f])).toEqual([f]);
+    expect(await withPages({ pdfLayout: async () => { throw new Error('bad pdf'); } }, new Uint8Array(), 'x', [f])).toEqual([f]);
   });
 });

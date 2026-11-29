@@ -315,6 +315,23 @@ describe('writeSponsorships', () => {
     );
   });
 
+  it('writes the page and an amendment\'s synopsis; never a synopsis on an item row', async () => {
+    const db = sponsorDb();
+    await writeSponsorships(db, 'place:1', 'run1', [
+      sp({ documentPage: 3, synopsis: 'Not an item field.' }),
+      sp({ label: 'Amendment 01', politicianId: 'p2', documentPage: 12, synopsis: 'This amendment, sponsored by Cm. Smith, fixes a typo.' }),
+      sp({ label: 'Amendment 02', politicianId: 'p3' }),
+    ], { subjectsRead: new Set() });
+    const byLabel = Object.fromEntries(upserts(db).map((c: any) => [c.params[2] ?? 'item', c.params.slice(9)]));
+    expect(byLabel.item).toEqual([3, null]);
+    expect(byLabel['Amendment 01']).toEqual([12, 'This amendment, sponsored by Cm. Smith, fixes a typo.']);
+    expect(byLabel['Amendment 02']).toEqual([null, null]);
+    const text = upserts(db)[0].text as string;
+    expect(text).toMatch(/source_document_id, document_page, synopsis\)/);
+    // A run without a page for the same document keeps the stored one; a new document brings its own.
+    expect(text).toMatch(/document_page = CASE WHEN EXCLUDED\.source_document_id = s\.source_document_id\s+THEN coalesce\(EXCLUDED\.document_page, s\.document_page\) ELSE EXCLUDED\.document_page END/);
+  });
+
   it('upserts the same row twice without a duplicate', async () => {
     const db = sponsorDb();
     await writeSponsorships(db, 'place:1', 'run1', [sp()], { subjectsRead: new Set() });

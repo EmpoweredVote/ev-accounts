@@ -45,6 +45,22 @@ describe('sponsorSubject', () => {
 });
 
 describe('resolveSponsorships', () => {
+  it('carries the governing finding\'s page and synopsis; an item row never gets a synopsis', () => {
+    const amend = resolveSponsorships(
+      [
+        finding({ label: 'Amendment 01', sourceKind: 'packet', documentPage: 40, synopsis: 'Packet copy.' }),
+        finding({ label: 'Amendment 01', sourceKind: 'minutes', documentPage: 2, synopsis: 'This amendment does A.' }),
+      ],
+      names, terms,
+    ).sponsorships;
+    expect(amend).toHaveLength(1);
+    expect(amend[0]).toMatchObject({ sourceKind: 'minutes', documentPage: 2, synopsis: 'This amendment does A.' });
+    const item = resolveSponsorships([finding({ documentPage: 5, synopsis: 'x' })], names, terms).sponsorships;
+    expect(item[0]).toMatchObject({ documentPage: 5, synopsis: null });
+    const none = resolveSponsorships([finding({})], names, terms).sponsorships;
+    expect(none[0]).toMatchObject({ documentPage: null, synopsis: null });
+  });
+
   it('resolves Smith to Piedmont-Smith when the printed text is "PiedmontSmith"', () => {
     const { sponsorships, problems } = resolveSponsorships(
       [finding({ names: [['PiedmontSmith', 'sponsor']] })],

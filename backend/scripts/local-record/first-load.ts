@@ -24,6 +24,7 @@ import { checkRollCall } from '../../src/lib/localRecord/checks.js';
 import { normaliseName, sharedVariantsError, type NameFile, type TermSpan } from '../../src/lib/localRecord/names.js';
 import { minutesHeadings } from '../../src/lib/localRecord/onboard/headings.js';
 import { parseMinutes, minutesTextFromPdf, twoDigits } from '../../src/lib/localRecord/onboard/minutes.js';
+import { locateFindings, pdfLayout, type PdfLayout } from '../../src/lib/localRecord/onboard/locate.js';
 import { fetchJson, type PacketDocument, type VoteDocument } from '../../src/lib/localRecord/onboard/feed.js';
 import {
   buildContext, documentProblem, documentSponsorFindings, fallbackDocument, feedSponsorFindings, fetchBytes, fetchPacketBytes, governingDocuments, makeStorage, parseCityConfigs,
@@ -583,6 +584,8 @@ export interface FirstLoadDeps {
   fetchJson: RefreshDeps['fetchJson'];
   fetchBytes: RefreshDeps['fetchBytes'];
   pdfText: RefreshDeps['pdfText'];
+  /** Optional: each sponsor sentence's PDF page and an amendment's Synopsis (locate.ts). */
+  pdfLayout?: RefreshDeps['pdfLayout'];
   loadCities: RefreshDeps['loadCities'];
   loadNames: RefreshDeps['loadNames'];
   /** --packets: a meeting packet's bytes, or why it was skipped (size cap, timeout, HTTP). Never throws for those. */
@@ -677,7 +680,9 @@ export async function readCity(
       continue;
     }
     read.headings.push(...minutesHeadings(text).map((heading) => ({ heading, meetingDate: d, documentUrl: doc.url })));
-    later.push(() => useDocument(doc, bytes, text, parse));
+    // Laid out per page only when the document can name a sponsor (the second read of the PDF costs time).
+    const layout = deps.pdfLayout && /sponsor|submitted\s+by/i.test(text) ? await deps.pdfLayout(bytes).catch(() => null) : null;
+    later.push(() => useDocument(doc, bytes, text, parse, layout));
   }
   // An item headed with a title in a document read is known to the item check; an untitled heading proves nothing.
   const allHeadings = [...read.headings, ...extraHeadings];
@@ -685,11 +690,11 @@ export async function readCity(
   const headed = allHeadings.map((s) => s.heading.itemNumber);
   /** Items whose roll calls fail only because their headings have no title (they pass with every heading known). */
   const untitledNeeded = new Map<string, string>();
-  function useDocument(doc: VoteDocument, bytes: Uint8Array, text: string, parse: MinutesParse) {
+  function useDocument(doc: VoteDocument, bytes: Uint8Array, text: string, parse: MinutesParse, layout: PdfLayout | null) {
     const d = doc.meetingDate;
     read.documents.push({ doc, bytes });
     const docSponsors = documentSponsorFindings(text, parse.rollCalls, doc, d, null);
-    read.sponsorFindings.push(...docSponsors.findings);
+    read.sponsorFindings.push(...(layout ? locateFindings(layout, text, docSponsors.findings) : docSponsors.findings));
     read.sponsorProblems.push(...docSponsors.problems);
     for (const s of parse.unparsed) read.exceptions.push({ cause: 'unparsed_roll_call', subject: `${d} ${s.slice(0, 60)}`, detail: { sentence: s } });
     const ctx = buildContext(names, terms, items, d, titled);
@@ -1348,7 +1353,7 @@ async function applyAll(
 export async function productionDeps(apply: boolean): Promise<FirstLoadDeps> {
   const data = (p: string) => new URL(`../../data/local-record/${p}`, import.meta.url);
   const deps: FirstLoadDeps = {
-    fetchJson, fetchBytes, pdfText: minutesTextFromPdf, fetchPacket: (url) => fetchPacketBytes(url), fetchApi: fetchJson,
+    fetchJson, fetchBytes, pdfText: minutesTextFromPdf, pdfLayout, fetchPacket: (url) => fetchPacketBytes(url), fetchApi: fetchJson,
     loadCities: () => parseCityConfigs(JSON.parse(readFileSync(data('cities.json'), 'utf8'))),
     loadNames: (c) => JSON.parse(readFileSync(data(`${c.slug}/names.json`), 'utf8')),
   };

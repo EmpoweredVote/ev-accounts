@@ -41,6 +41,11 @@ export interface PacketSponsorSentence extends DocumentSponsorSentence {
    * bill and label (the itemNumber is kept so the disagreement can be named; it is never a row).
    */
   held?: 'same_label' | 'names_differ';
+  /**
+   * A form's names line: its index in `text.split('\n')` (the text read). Used to find the PDF page the line is on, and
+   * the form's own Synopsis. Not set for the other origins.
+   */
+  line?: number;
 }
 
 export interface PacketSponsors {
@@ -224,7 +229,7 @@ function readForms(lines: string[], found: PacketSponsorSentence[], ignored: Ign
     }
     const read = readNames(rest, { commaList: true });
     if (!read.names.length) return;
-    found.push({ label, sentence, names: sponsors(read.names), placeholder: false, itemNumber, origin: 'form', proof });
+    found.push({ label, sentence, names: sponsors(read.names), placeholder: false, itemNumber, origin: 'form', proof, line: namesAt });
   });
 }
 

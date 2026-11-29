@@ -237,6 +237,37 @@ describe('getCouncilSponsorshipsByPolitician', () => {
     expect(JSON.stringify(out)).not.toMatch(/party/i);
   });
 
+  it('returns summary and document_page as the row carries them, with line endings in one form', async () => {
+    sponsorshipsData({
+      own: [
+        own({ summary: 'This resolution is sponsored by X.\r\nIt recognizes Y.', document_page: null }),
+        own({ bill_id: 'b2', amendment_label: 'Amendment 01', summary: 'This amendment, sponsored by Cm. X, fixes Z.', document_page: 7 }),
+      ],
+    });
+    const out = await getCouncilSponsorshipsByPolitician(PID);
+    const byBill = Object.fromEntries(out.items.map((i) => [i.bill_id, i]));
+    expect(byBill.b1.summary).toBe('This resolution is sponsored by X.\nIt recognizes Y.');
+    expect(byBill.b1.document_page).toBeNull();
+    expect(byBill.b2.summary).toBe('This amendment, sponsored by Cm. X, fixes Z.');
+    expect(byBill.b2.document_page).toBe(7);
+    expect(byBill.b2.document_url).toBe('https://city/doc');
+  });
+
+  it('summary and document_page are null when the row has none', async () => {
+    sponsorshipsData({ own: [own({})] });
+    const out = await getCouncilSponsorshipsByPolitician(PID);
+    expect(out.items[0].summary).toBeNull();
+    expect(out.items[0].document_page).toBeNull();
+  });
+
+  it('reads an item\'s summary from the bill and an amendment\'s from the sponsorship row', async () => {
+    sponsorshipsData({ own: [own({})] });
+    await getCouncilSponsorshipsByPolitician(PID);
+    const sql = mockQuery.mock.calls.map((c) => c[0] as string).find((q) => q.includes('legislative_sponsorships s'))!;
+    expect(sql).toMatch(/CASE WHEN s\.amendment_label IS NULL THEN nullif\(btrim\(b\.summary\), ''\) ELSE s\.synopsis END AS summary/);
+    expect(sql).toMatch(/s\.document_page/);
+  });
+
   it('never returns the storage path', async () => {
     sponsorshipsData({ own: [own({})] });
     const out = await getCouncilSponsorshipsByPolitician(PID);

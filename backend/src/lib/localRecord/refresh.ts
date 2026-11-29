@@ -5,6 +5,7 @@ import { checkRollCall, type CheckContext } from './checks.js';
 import { sharedVariantsError, type NameFile, type TermSpan } from './names.js';
 import { fetchJson, fetchJsonWithBytes, listPacketDocuments, listVoteDocuments, parseLegislationFeed, type PacketDocument, type VoteDocument } from './onboard/feed.js';
 import { agendaHeadings, minutesHeadings } from './onboard/headings.js';
+import { locateFindings, pdfLayout, type PdfLayout } from './onboard/locate.js';
 import { minutesTextFromPdf, parseMinutes, printedMeetingDate, stripMargin } from './onboard/minutes.js';
 import { packetSponsorSentences, type IgnoredSponsorLine } from './onboard/packets.js';
 import { itemSponsorSentencesFromSynopsis, sponsorSentencesWithItems } from './onboard/sponsors.js';
@@ -88,6 +89,11 @@ export interface RefreshDeps {
   fetchPacket?(url: string): Promise<PacketFetchResult>;
   /** Layout text of a vote document's PDF. */
   pdfText(bytes: Uint8Array): Promise<string>;
+  /**
+   * The same layout kept per page, to record each sponsor sentence's page and an amendment's Synopsis (locate.ts).
+   * Optional; without it those two fields are left empty.
+   */
+  pdfLayout?(bytes: Uint8Array): Promise<PdfLayout>;
   loadCities(): CityConfig[];
   /** The names file for a city (Task 9: backend/data/local-record/<slug>/names.json). */
   loadNames(city: CityConfig): NameFile;
@@ -236,6 +242,7 @@ export async function productionDeps(): Promise<RefreshDeps> {
     fetchBytes,
     fetchPacket: fetchPacketBytes,
     pdfText: minutesTextFromPdf,
+    pdfLayout,
     loadCities: () =>
       parseCityConfigs(JSON.parse(readFileSync(new URL('../../../data/local-record/cities.json', import.meta.url), 'utf8'))),
     loadNames: (city) =>
@@ -437,6 +444,22 @@ export function documentSponsorFindings(
     findings.push({ itemNumber: s.itemNumber, label: s.label, date, sourceKind: doc.kind, sourceDocumentId: savedId, sourceUrl: doc.url, found: s });
   }
   return { findings, problems };
+}
+
+/**
+ * Findings with the page of their sentence and an amendment's Synopsis, read from the document's own PDF layout
+ * (locate.ts). Without a pdfLayout dep, or when the layout cannot be read, the findings are returned unchanged: the
+ * two fields are extras, and a failure here never stops a sponsor being written.
+ */
+export async function withPages<F extends SponsorFinding>(
+  deps: { pdfLayout?(bytes: Uint8Array): Promise<PdfLayout> }, bytes: Uint8Array, text: string, findings: F[],
+): Promise<F[]> {
+  if (!deps.pdfLayout || findings.length === 0) return findings;
+  try {
+    return locateFindings(await deps.pdfLayout(bytes), text, findings);
+  } catch {
+    return findings;
+  }
 }
 
 /**
@@ -800,7 +823,7 @@ async function runCity(
     // Sponsors named in this document's amendment and condition synopses, each tied to the item it was moved on.
     const docSponsors = documentSponsorFindings(text, parse.rollCalls, doc, d, saved.id);
     for (const p of docSponsors.problems) await raise(p.cause, p.subject, p.detail);
-    findings.push(...docSponsors.findings);
+    findings.push(...(await withPages(deps, bytes, text, docSponsors.findings)));
 
     // A roll call on an item the feed does not list: when it passes every check with the item proven by a heading
     // here (titled or not), its bill row is made from this document's titled heading before the roll calls are
@@ -978,7 +1001,7 @@ async function runCity(
       const read = packetSponsorFindings(text, p, d, doc.id, itemDates);
       for (const x of read.ignored) run.packetIgnored[x.reason]++;
       for (const pr of read.problems) await raise(pr.cause, pr.subject, pr.detail);
-      findings.push(...read.findings);
+      findings.push(...(await withPages(deps, got, text, read.findings)));
     }
   }
 
