@@ -23,7 +23,8 @@
 --      API read of committees now skips such a row (backend/src/lib/committeeFilters.ts). The membership rows stay:
 --      they still record each member's place on the body, and deleting them would lose the officer roles.
 --   2. Officer roles held on a full body become rows in legislative_leadership_roles (the /leadership endpoint),
---      titled '<body> <role>'. Five rows: Common Council President (Isak Nti Asare), Vice President (Sydney Zulich),
+--      titled '<body> <role>', chamber NULL for a local body
+--      (the record page prints 'title, chamber', and 'local' adds nothing). Five rows: Common Council President (Isak Nti Asare), Vice President (Sydney Zulich),
 --      Parliamentarian (Courtney Daily); Board of Supervisors Chair (Hilda L. Solis), Chair Pro Tem (Holly J. Mitchell).
 --      Checked against the bodies' own rosters 2026-11-29: bloomington.in.gov/onboard/committees/1/members and the
 --      Legistar API (webapi.legistar.com/v1/LACounty/OfficeRecords, BodyId 76).
@@ -80,7 +81,7 @@ INSERT INTO essentials.legislative_leadership_roles
   (politician_id, session_id, chamber, title, start_date, end_date, is_current, source)
 SELECT m.politician_id,
        m.session_id,
-       c.chamber,
+       NULLIF(c.chamber, 'local'),  -- the title names the body; the page prints chamber after it
        c.name || ' ' || initcap(replace(m.role, '_', ' ')),
        NULL, NULL,
        COALESCE(m.is_current, false),
