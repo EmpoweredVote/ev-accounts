@@ -11,6 +11,7 @@ what is owed so the work can continue on any machine.
 | `2026-11-29-in-legislature-pilot-4` | Susan Glick, Chris Garten, Edward Delaney |
 | `2026-11-29-in-legislature-pilot-5` | Spencer Deery, Chris Campbell, Jeffrey Thompson |
 | `2026-11-29-in-legislature-pilot-6` | Ryan Mishler, Eric A Koch, Greg Taylor |
+| `2026-11-29-in-legislature-pilot-7` | Timothy Wesco, Joanna King, Peggy Mayfield |
 
 ## Why a follow-up is needed
 
@@ -49,6 +50,12 @@ Each spec file's header comment lists the same items.
   (2022) conference-report vote is in: HB 1296 was filed as a health-insurance bill, so carrying it in the
   Senate is not evidence of the carry provisions.
 - **Taylor** — sponsorship list.
+- **Wesco** — religious-freedom 4: SB 101 (2015) House sponsor line, and his vote on SB 50 (2015, the RFRA
+  follow-up that barred using it as a defense for discrimination), which could pull the row lower.
+- **King** — HB 1041 (2025) co-author line. ⚠ Her same-sex-marriage 5 answer sits far from her name on the
+  questionnaire page: expect `below-threshold` review, like Deery.
+- **Mayfield** — HB 1296 (2022) conference vote. ⚠ Her gun-policy 5 statement is from March 2021, before
+  her current term: expect `statement-out-of-cycle` review.
 
 ## Then
 
