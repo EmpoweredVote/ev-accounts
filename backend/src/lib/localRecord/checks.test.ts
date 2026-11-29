@@ -62,7 +62,8 @@ function ctx(parse: MinutesParse, extra: { feed?: Map<string, FeedItem>; knownIt
     names,
     terms,
     seatedCount: seatedOn(parse.meetingDate),
-    feed: extra.feed ?? new Map<string, FeedItem>(),
+    // Keyed as buildContext keys it: the four-digit form.
+    feed: new Map([...(extra.feed ?? new Map<string, FeedItem>())].map(([k, v]) => [normaliseItemNumber(k), v])),
     knownItems: extra.knownItems ?? new Set(parse.rollCalls.map((r) => normaliseItemNumber(r.itemNumber))),
   };
 }

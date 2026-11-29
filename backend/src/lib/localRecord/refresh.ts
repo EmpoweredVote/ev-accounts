@@ -4,12 +4,15 @@ import { readFileSync } from 'node:fs';
 import { checkRollCall, type CheckContext } from './checks.js';
 import { sharedVariantsError, type NameFile, type TermSpan } from './names.js';
 import { fetchJson, fetchJsonWithBytes, listPacketDocuments, listVoteDocuments, parseLegislationFeed, type PacketDocument, type VoteDocument } from './onboard/feed.js';
+import { agendaHeadings, minutesHeadings } from './onboard/headings.js';
 import { minutesTextFromPdf, parseMinutes, printedMeetingDate, stripMargin } from './onboard/minutes.js';
 import { packetSponsorSentences, type IgnoredSponsorLine } from './onboard/packets.js';
 import { itemSponsorSentencesFromSynopsis, sponsorSentencesWithItems } from './onboard/sponsors.js';
 import { normaliseItemNumber, resolveSponsorships, sponsorSubject, type SponsorFinding } from './sponsorships.js';
 import { externalVoteId, saveDocument, sha256Hex, type Queryable, type StorageLike } from './store.js';
-import { recordException, writeConfirmed, writeFeed, writeSponsorships } from './write.js';
+import { sameItem } from './itemNumber.js';
+import { pickRecordBills, type HeadingSeen } from './recordBills.js';
+import { findBill, recordException, writeConfirmed, writeFeed, writeRecordBills, writeSponsorships } from './write.js';
 import { EXCEPTION_CAUSES } from './types.js';
 import type { CheckResult, CityScope, ExceptionCause, FeedItem, MinutesParse, ResolvedVote } from './types.js';
 
@@ -306,7 +309,7 @@ export function buildContext(
   const seated = new Set(terms.filter((t) => t.start <= date && (t.end === null || date <= t.end)).map((t) => t.politicianId));
   return {
     names, terms, seatedCount: seated.size,
-    feed: new Map(feedItems.map((i) => [i.itemNumber, i])),
+    feed: new Map(feedItems.map((i) => [normaliseItemNumber(i.itemNumber), i])),
     knownItems: new Set([...feedItems.map((i) => i.itemNumber), ...extraKnown].map(normaliseItemNumber)),
   };
 }
@@ -658,6 +661,37 @@ async function runCity(
   await writeFeed(db, city.scope, items);
   run.pendingAdded = (await count()) - before;
 
+  // Bill rows made from city headings, for items the feed does not list (read once, after writeFeed).
+  // `feedKnown` holds feed rows only, so a record-made row can still take a newer heading's title. `billItems` holds
+  // every onboard row: an item with any row is one check 4 accepts.
+  const billRows = (await db.query(
+    `SELECT number, external_id FROM essentials.legislative_bills
+     WHERE jurisdiction = $1 AND source = 'onboard' AND number IS NOT NULL`,
+    [city.scope],
+  )).rows.filter((r: any) => typeof r.number === 'string') as { number: string; external_id: string | null }[];
+  const feedKnown: string[] = [
+    ...items.map((i) => i.itemNumber),
+    ...billRows.filter((r) => !String(r.external_id ?? '').startsWith('onboard-record:')).map((r) => String(r.number)),
+  ];
+  const billItems: string[] = [...items.map((i) => i.itemNumber), ...billRows.map((r) => String(r.number))];
+  /** Every heading read this run (vote documents and packets): sponsor items are titled from all of them. */
+  const seenAll: HeadingSeen[] = [];
+  /** Items already raised as no_title this run, so one item is raised once. */
+  const noTitleRaised = new Set<string>();
+  const makeRecordBills = async (seen: HeadingSeen[], neededRaw: Iterable<string>) => {
+    const needed = [...neededRaw].filter((n) => !feedKnown.some((k) => sameItem(k, n)));
+    if (!needed.length) return;
+    const picked = pickRecordBills(seen, needed, feedKnown);
+    if (picked.bills.length) await writeRecordBills(db, city.scope, picked.bills);
+    billItems.push(...picked.bills.map((b) => b.itemNumber));
+    for (const nt of picked.noTitle) {
+      const key = normaliseItemNumber(nt.itemNumber);
+      if (noTitleRaised.has(key) || billItems.some((n) => sameItem(n, nt.itemNumber))) continue;
+      noTitleRaised.add(key);
+      await raise('unknown_item', `${nt.meetingDate} ${nt.itemNumber} no title`, { reason: 'no_title', itemNumber: nt.itemNumber, url: nt.documentUrl });
+    }
+  };
+
   const cutoff = new Date(now.getTime() - REFETCH_DAYS * 86_400_000).toISOString().slice(0, 10);
   const states = await db.query(
     `SELECT DISTINCT to_char(meeting_date, 'YYYY-MM-DD') AS d, state FROM essentials.legislative_roll_calls
@@ -735,7 +769,13 @@ async function runCity(
     for (const p of docSponsors.problems) await raise(p.cause, p.subject, p.detail);
     findings.push(...docSponsors.findings);
 
-    const ctx = buildContext(names, terms, items, d);
+    // Items this document votes on or names a sponsor for that the feed does not list: a heading here can make
+    // their bill row, before the roll calls are written.
+    const seen: HeadingSeen[] = minutesHeadings(text).map((heading) => ({ heading, meetingDate: d, documentUrl: doc.url }));
+    seenAll.push(...seen);
+    await makeRecordBills(seen, [...parse.rollCalls.map((r) => r.itemNumber), ...docSponsors.findings.map((f) => f.itemNumber)]);
+
+    const ctx = buildContext(names, terms, items, d, billItems);
     const stored = await storedRollCalls(db, `r.meeting_date = $2::date`, [city.scope, d]);
     for (const rc of parse.rollCalls) {
       const xid = externalVoteId(city.scope, d, rc.itemNumber, rc.question);
@@ -749,18 +789,16 @@ async function runCity(
         await raise(res.cause, subject, { detail: res.detail, url: doc.url });
         continue;
       }
-      const feedItem = items.find((i) => i.itemNumber === rc.itemNumber);
-      const bill = feedItem
-        ? await db.query(
-            `SELECT id FROM essentials.legislative_bills WHERE external_id = $1 AND jurisdiction = $2`,
-            [`onboard-${feedItem.feedId}`, city.scope],
-          )
-        : { rows: [] };
-      if (!bill.rows.length) {
+      const bill = await findBill(db, city.scope, rc.itemNumber);
+      if (bill === 'ambiguous') {
+        await raise('unknown_item', subject, { reason: 'ambiguous_bill', detail: `${rc.itemNumber} matches two bill rows`, url: doc.url });
+        continue;
+      }
+      if (!bill) {
         await raise('unknown_item', subject, { detail: `${rc.itemNumber} has no bill row`, url: doc.url });
         continue;
       }
-      await writeConfirmed(db, city.scope, rc, res, bill.rows[0].id, d, saved.id);
+      await writeConfirmed(db, city.scope, rc, res, bill.id, d, saved.id);
       run.rollCallsConfirmed++;
       run.votesWritten += res.votes.length;
       if (prior?.state === 'confirmed') {
@@ -779,7 +817,7 @@ async function runCity(
     if (parses.length !== governingThatDate) continue;
     for (const it of items) {
       if (it.final?.date !== d) continue;
-      const held = parses.some((p) => p.rollCalls.some((r) => r.itemNumber === it.itemNumber && r.question === 'Final passage'));
+      const held = parses.some((p) => p.rollCalls.some((r) => sameItem(r.itemNumber, it.itemNumber) && r.question === 'Final passage'));
       if (!held) {
         await raise('feed_missing_final', `${d} ${it.itemNumber}`, { detail: `the feed has a Final on ${d}; the vote document has no roll call for it` });
       }
@@ -900,6 +938,7 @@ async function runCity(
       // downloaded again every week.
       await db.query(`UPDATE essentials.local_record_source_documents SET fetched_at = now() WHERE id = $1::uuid`, [doc.id]);
       run.packetsRead++;
+      seenAll.push(...agendaHeadings(text).map((heading) => ({ heading, meetingDate: d, documentUrl: p.url })));
       itemDates ??= await loadItemDates();
       const read = packetSponsorFindings(text, p, d, doc.id, itemDates);
       for (const x of read.ignored) run.packetIgnored[x.reason]++;
@@ -915,6 +954,8 @@ async function runCity(
 
   const { sponsorships, problems } = resolveSponsorships(findings, names, terms);
   for (const p of problems) await raise(p.cause, p.subject, p.detail);
+  // Sponsored items the feed does not list: titled from every heading read this run, before the sponsors are written.
+  await makeRecordBills(seenAll, sponsorships.map((s) => s.itemNumber));
   // A stored sponsor is flagged missing only for a subject read now, and not for one already raised above (its read is unknown).
   const raised = new Set(problems.map((p) => p.subject));
   const subjectsRead = new Set(findings.map((f) => sponsorSubject(f.itemNumber, f.label)).filter((x) => !raised.has(x)));

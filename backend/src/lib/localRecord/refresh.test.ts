@@ -5,7 +5,7 @@ import { normaliseItemNumber, resolveSponsorships } from './sponsorships.js';
 import type { NameFile, TermSpan } from './names.js';
 import { parseLegislationFeed } from './onboard/feed.js';
 import { parseMinutes } from './onboard/minutes.js';
-import { documentSponsorFindings, fallbackDocument, itemDatesFrom, fetchPacketBytes, governingDocuments, meetingsWantingPackets, packetSponsorFindings, parseCityConfigs, loadCouncilTerms, makeStorage, readFeeds, runLocalRecordJob, runLocalRecordRefresh, type CityConfig, type Connection, type RefreshDeps } from './refresh.js';
+import { buildContext, documentSponsorFindings, fallbackDocument, itemDatesFrom, fetchPacketBytes, governingDocuments, meetingsWantingPackets, packetSponsorFindings, parseCityConfigs, loadCouncilTerms, makeStorage, readFeeds, runLocalRecordJob, runLocalRecordRefresh, type CityConfig, type Connection, type RefreshDeps } from './refresh.js';
 import { externalVoteId, sha256Hex } from './store.js';
 
 const fx = (f: string) => new URL(`./onboard/__fixtures__/${f}`, import.meta.url);
@@ -63,6 +63,8 @@ function stubDb(handlers: Handler[] = []) {
     [/SELECT detail FROM essentials\.local_record_exceptions/, () => []],
     [/SELECT subject FROM essentials\.local_record_exceptions/, () => []],
     [/SELECT id(, external_id)? FROM essentials\.legislative_bills/, () => [{ id: 'bill1' }]],
+    // Onboard bill numbers read once after writeFeed (record-bill step); none beyond the feed by default.
+    [/SELECT number, external_id FROM essentials\.legislative_bills/, () => []],
     // Sponsors already stored for an item or amendment.
     [/SELECT politician_id, role, amendment_label FROM essentials\.legislative_sponsorships/, () => []],
     // Open sponsor exceptions (read before and after the sponsorship write).
@@ -128,7 +130,7 @@ function resolved(item: string, question = 'Final passage') {
   const parse = parseMinutes(memoText, DATE);
   const rc = parse.rollCalls.find((r) => r.itemNumber === item && r.question === question)!;
   const res = checkRollCall(rc, parse, {
-    names: namesFor(), terms, seatedCount: 9, feed: new Map(feed.map((i) => [i.itemNumber, i])),
+    names: namesFor(), terms, seatedCount: 9, feed: new Map(feed.map((i) => [normaliseItemNumber(i.itemNumber), i])),
     knownItems: new Set(feed.map((i) => normaliseItemNumber(i.itemNumber))),
   });
   if (!res.ok) throw new Error(`fixture roll call did not pass: ${res.detail}`);
@@ -1031,5 +1033,107 @@ describe('two own-proven packet forms that name different members for one bill a
     }]);
     // Nothing reaches the resolver, so no row is written for either name.
     expect(resolveSponsorships(r.findings, namesFor(), terms).sponsorships).toEqual([]);
+  });
+});
+
+describe('bill rows made from city headings in the weekly run', () => {
+  /** A database whose bill lookups know the feed rows and the record rows made during the run. */
+  const recordDb = (feedNumbers: string[], extra: Handler[] = []) => {
+    const made = new Set<string>();
+    const db = stubDb([
+      ...extra,
+      [/INSERT INTO essentials\.legislative_bills\s+\(id, session_id/, (p) => {
+        made.add(p[3] as string);
+        return [{ id: `rec-${p[3]}` }];
+      }],
+      [/SELECT id, external_id FROM essentials\.legislative_bills/, (p) => {
+        const forms = p[1] as string[];
+        const rec = forms.find((f) => made.has(f));
+        if (rec) return [{ id: `rec-${rec}`, external_id: `onboard-record:${rec}` }];
+        return forms.some((f) => feedNumbers.includes(f)) ? [{ id: 'bill1', external_id: 'onboard-1' }] : [];
+      }],
+    ]);
+    return db;
+  };
+  const recordInserts = (db: ReturnType<typeof stubDb>) =>
+    sql(db, /INSERT INTO essentials\.legislative_bills\s+\(id, session_id/).filter((c) => String(c.params[1]).startsWith('onboard-record:'));
+  const exceptions = (db: ReturnType<typeof stubDb>, cause: string) =>
+    sql(db, /INSERT INTO essentials\.local_record_exceptions/).filter((c) => c.params[2] === cause);
+  /** The fixture feed without one item. */
+  const feedWithout = (itemNumber: string) => {
+    const drop = parseLegislationFeed(legislation, 'x').find((i) => i.itemNumber === itemNumber)!;
+    return legislation.filter((i: any) => i.id !== drop.feedId);
+  };
+
+  it('stores a roll call on an item the feed does not list', async () => {
+    const feed = feedWithout('Ord 2026-28');
+    const db = recordDb(parseLegislationFeed(feed, 'x').map((i) => i.itemNumber));
+    const summary = await runLocalRecordRefresh({ dryRun: false, now: NOW }, deps(db, { feed }));
+    const ins = recordInserts(db);
+    expect(ins).toHaveLength(1);
+    expect(ins[0].params[3]).toBe('Ord 2026-28');
+    expect(ins[0].params[4]).toMatch(/^An Ordinance to Fix the Salaries of Appointed Deputies and Employees of the Bloomington City Clerk/);
+    const xid = externalVoteId('place:1805860', DATE, 'Ord 2026-28', 'Final passage');
+    const rollIdx = db.calls.findIndex((c) => /INTO essentials\.legislative_roll_calls/.test(c.text) && c.params[2] === xid);
+    expect(rollIdx).toBeGreaterThan(db.calls.indexOf(ins[0]));
+    expect(db.calls[rollIdx].params[1]).toBe('rec-Ord 2026-28');
+    expect(exceptions(db, 'unknown_item')).toHaveLength(0);
+    expect(summary.cities[0].exceptions.unknown_item).toBe(0);
+  });
+
+  it('stores a packet sponsor on an unlisted item', async () => {
+    const D1 = '2026-11-18';
+    const URL17 = 'https://bloomington.in.gov/onboard/meetingFiles/17790/download';
+    const agenda = [
+      'COMMON COUNCIL REGULAR SESSION', '',
+      'A. Ordinance 2026-41 - To Amend Title 2 of the Bloomington Municipal Code Entitled "Administration and Personnel"',
+      'Council Sponsor: Cm. Rollo', '',
+    ].join('\n');
+    const meetingsOnlyPacket = { [D1]: { '18:30:00': [{ id: 600, title: 'Common Council Regular Session', files: { Packet: [{ id: 17790, meeting_id: 600, type: 'Packet', url: URL17, updated: '2026-11-17 16:17:02', filename: 'Packet.pdf' }] } }] } };
+    const db = recordDb(billNumbers, [[/r\.meeting_date = ANY\(\$2::date\[\]\)/, () => [{ d: D1 }]]]);
+    const packetBytes = new Uint8Array([9, 9, 9]);
+    await runLocalRecordRefresh({ dryRun: false, now: NOW }, deps(db, {
+      meetings: meetingsOnlyPacket,
+      fetchPacket: async () => packetBytes,
+      pdfText: async (b) => (b === packetBytes ? agenda : memoText),
+    }));
+    const ins = recordInserts(db);
+    expect(ins.map((c) => [c.params[3], c.params[4]])).toEqual([['Ord 2026-41', 'To Amend Title 2 of the Bloomington Municipal Code Entitled "Administration and Personnel"']]);
+    const spons = sql(db, /INTO essentials\.legislative_sponsorships/).filter((c) => c.params.includes('rec-Ord 2026-41'));
+    expect(spons).toHaveLength(1);
+    expect(spons[0].params).toEqual(expect.arrayContaining(['p-rollo', 'sponsor', 'packet']));
+    expect(db.calls.indexOf(spons[0])).toBeGreaterThan(db.calls.indexOf(ins[0]));
+    expect(exceptions(db, 'unknown_item')).toHaveLength(0);
+  });
+
+  it('no title raises no_title and writes nothing for it', async () => {
+    // App Ord 2026-03's numbered heading in the fixture has no clean title.
+    const feed = feedWithout('App Ord 2026-03');
+    const db = recordDb(parseLegislationFeed(feed, 'x').map((i) => i.itemNumber));
+    const summary = await runLocalRecordRefresh({ dryRun: false, now: NOW }, deps(db, { feed }));
+    expect(recordInserts(db)).toHaveLength(0);
+    const noTitle = exceptions(db, 'unknown_item').filter((c) => c.params[3] === `${DATE} App Ord 2026-03 no title`);
+    expect(noTitle).toHaveLength(1);
+    expect(JSON.parse(String(noTitle[0].params[4]))).toEqual({ reason: 'no_title', itemNumber: 'App Ord 2026-03', url: MEMO_URL });
+    const xid = externalVoteId('place:1805860', DATE, 'App Ord 2026-03', 'Final passage');
+    expect(sql(db, /INTO essentials\.legislative_roll_calls/).filter((c) => c.params[2] === xid && c.params.includes('confirmed'))).toHaveLength(0);
+    expect(summary.cities[0].exceptions.unknown_item).toBeGreaterThan(0);
+  });
+
+  it('a listed item makes no record bill', async () => {
+    const db = recordDb(billNumbers);
+    const summary = await runLocalRecordRefresh({ dryRun: false, now: NOW }, deps(db));
+    expect(recordInserts(db)).toHaveLength(0);
+    expect(exceptions(db, 'unknown_item')).toHaveLength(0);
+    expect(summary.cities[0].rollCallsConfirmed).toBeGreaterThan(0);
+  });
+
+  it('a roll call printed in the other year form still gets the feed cross-check', () => {
+    // The feed lists the item as "Ord 26-28" with a Final that failed; the vote document prints "Ord 2026-28", passed.
+    const feed = parseLegislationFeed(legislation, 'x').map((i) =>
+      i.itemNumber === 'Ord 2026-28' ? { ...i, itemNumber: 'Ord 26-28', final: { ...i.final!, outcome: 'failed' as const } } : i);
+    const parse = parseMinutes(memoText, DATE);
+    const rc = parse.rollCalls.find((r) => r.itemNumber === 'Ord 2026-28' && r.question === 'Final passage')!;
+    expect(checkRollCall(rc, parse, buildContext(namesFor(), terms, feed, DATE))).toMatchObject({ ok: false, cause: 'outcome_conflict' });
   });
 });

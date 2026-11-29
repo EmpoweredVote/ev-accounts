@@ -110,7 +110,7 @@ export interface CheckContext {
   terms: TermSpan[];
   /** Members with a council term on the meeting date. */
   seatedCount: number;
-  /** Feed items by normalised item number. */
+  /** Feed items by item number in the four-digit form (`normaliseItemNumber`). */
   feed: Map<string, FeedItem>;
   /** Item numbers the feed lists or a city heading proves, in the four-digit form (`normaliseItemNumber`). */
   knownItems: Set<string>;
@@ -219,7 +219,7 @@ export function checkRollCall(rc: MinutesRollCall, parse: MinutesParse, ctx: Che
   // Check 3: final passage agrees with the feed's Final action.
   let feedDisagreement: string | null = null;
   if (rc.question === 'Final passage') {
-    const final = ctx.feed.get(rc.itemNumber)?.final ?? null;
+    const final = ctx.feed.get(normaliseItemNumber(rc.itemNumber))?.final ?? null;
     // A bare "The motion received …" paired with the one open motion of its agenda item is an inference: it is
     // read only when the feed's Final action has this meeting's date and the same tally. Otherwise it is held.
     if (rc.subjectFromOpenMotion) {
