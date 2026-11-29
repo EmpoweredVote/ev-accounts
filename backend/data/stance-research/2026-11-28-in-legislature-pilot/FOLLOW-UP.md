@@ -9,6 +9,7 @@ what is owed so the work can continue on any machine.
 | `2026-11-29-in-legislature-pilot-2` | Matt Pierce, Fady Qaddoura, Mike Bohacek |
 | `2026-11-29-in-legislature-pilot-3` | Jim Lucas, Ben Smaltz, Matt Lehman |
 | `2026-11-29-in-legislature-pilot-4` | Susan Glick, Chris Garten, Edward Delaney |
+| `2026-11-29-in-legislature-pilot-5` | Spencer Deery, Chris Campbell, Jeffrey Thompson |
 
 ## Why a follow-up is needed
 
@@ -37,6 +38,11 @@ Each spec file's header comment lists the same items.
 - **Lucas, Smaltz, Lehman** — gun-policy 5: HB 1077 (2022) sponsor lines. Lucas cannabis: read HB 1106
   (2018), HB 1028 (2021) and HB 1146 (2024) together.
 - **Glick** — SB 1 (2022 special session) author line. **Garten** — SB 10 (2025) author line.
+- **Deery** — HB 1041 (2025) Senate sponsor line. ⚠ His same-sex-marriage 5 and religious-freedom 4 rest on
+  iVoterGuide answers that sit far from his name on the page; expect the verifier's name-proximity test to
+  send them to review as `below-threshold`.
+- **Campbell** — SB 285 (2024) and SB 197 (2025) House votes; HB 1238 author line.
+- **Thompson** — HB 1001 (2023 and 2025 budgets) author lines.
 
 ## Then
 
