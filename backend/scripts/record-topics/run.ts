@@ -10,5 +10,11 @@
 import 'dotenv/config';
 import { pool } from '../../src/lib/db.js';
 import { runRecordTopics } from '../../src/lib/recordTopics/job.js';
+import { cliUsage } from '../../src/lib/recordTopics/cliCall.js';
 
-try { console.log(JSON.stringify(await runRecordTopics())); } finally { await pool.end(); }
+try { console.log(JSON.stringify(await runRecordTopics())); } finally {
+  // What the run cost (CLI caller only). listPriceUsd is the API list price of the same tokens, a yardstick for the
+  // share of the plan's limit; the subscription is not charged it.
+  if (cliUsage.calls) console.log(`[record-topics] CLI usage: ${JSON.stringify(cliUsage)}`);
+  await pool.end();
+}

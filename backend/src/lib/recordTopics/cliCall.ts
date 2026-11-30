@@ -20,6 +20,9 @@ import path from 'node:path';
 /** Codes several bills in one call. Returns one JSON answer string per input, or an Error for that bill. */
 export type BatchCall = (system: string, schema: Record<string, unknown>, users: string[]) => Promise<Array<string | Error>>;
 
+/** Running totals for this process, printed by scripts/record-topics/run.ts so a run's cost to the plan is visible. */
+export const cliUsage = { calls: 0, inputTokens: 0, cacheReadTokens: 0, cacheWriteTokens: 0, outputTokens: 0, listPriceUsd: 0 };
+
 export function batchSchema(schema: Record<string, unknown>): Record<string, unknown> {
   const one = schema as { properties: Record<string, unknown>; required: string[] };
   return {
@@ -97,7 +100,16 @@ export function claudeCliBatchCall(model: string, timeoutMs = 300_000): BatchCal
       '--setting-sources', '', '--no-session-persistence', '--output-format', 'json',
       '--json-schema', JSON.stringify(batchSchema(schema)),
     ], batchPrompt(users), timeoutMs);
-    const j = JSON.parse(out) as { is_error?: boolean; result?: string; structured_output?: unknown };
+    const j = JSON.parse(out) as {
+      is_error?: boolean; result?: string; structured_output?: unknown; total_cost_usd?: number;
+      usage?: { input_tokens?: number; cache_read_input_tokens?: number; cache_creation_input_tokens?: number; output_tokens?: number };
+    };
+    cliUsage.calls++;
+    cliUsage.inputTokens += j.usage?.input_tokens ?? 0;
+    cliUsage.cacheReadTokens += j.usage?.cache_read_input_tokens ?? 0;
+    cliUsage.cacheWriteTokens += j.usage?.cache_creation_input_tokens ?? 0;
+    cliUsage.outputTokens += j.usage?.output_tokens ?? 0;
+    cliUsage.listPriceUsd += j.total_cost_usd ?? 0;
     if (j.is_error) throw new Error(`claude -p error: ${String(j.result).slice(0, 300)}`);
     return splitBatchAnswer(j.structured_output, users.length);
   };
