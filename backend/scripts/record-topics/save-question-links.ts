@@ -28,10 +28,10 @@ if (bad.length) { console.error(`${bad.length} invalid verdict(s), e.g. ${JSON.s
 
 try {
   const { rows: existing } = await pool.query(
-    `SELECT l.bill_id::text, t.topic_key, l.topic_version, l.verdict, l.reason, l.method, l.model, l.judged_at
+    `SELECT l.bill_id, t.topic_key, l.topic_version, l.verdict, l.reason, l.method, l.model, l.judged_at
        FROM essentials.bill_question_links l
        JOIN inform.compass_topics t ON t.id = l.topic_id
-       JOIN jsonb_to_recordset($1::jsonb) AS r(bill_id uuid, topic_key text, topic_version int)
+       JOIN jsonb_to_recordset($1::jsonb) AS r(bill_id uuid, topic_key varchar, topic_version int)
          ON r.bill_id = l.bill_id AND r.topic_key = t.topic_key AND r.topic_version = l.topic_version`, [JSON.stringify(vs)]);
   console.log(`${vs.length} verdict(s); already judged: ${existing.length}${existing.length ? (replace ? ' (will be replaced)' : ' (kept; pass --replace)') : ''}`);
   if (replace && existing.length) console.log('values being replaced:\n' + JSON.stringify(existing, null, 2));
