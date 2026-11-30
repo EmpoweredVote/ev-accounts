@@ -159,6 +159,55 @@ that the pairing carries no claim about either person — only the set does. Do 
 reader mistake a tidy-looking row for a sourced one. It changes nothing a voter sees: both are
 "Board Member", at large, from 2026-12-11.
 
+## `CC_0557` — written, dry-run green, NOT applied
+
+`backend/migrations/CC_0557_ca_2026_seat_four_cancelled_at_large_boards.sql` seats **12** of the
+13 seats described above: the four at-large boards. Norwalk-La Mirada is deliberately excluded
+(see below). Dry run green against production and rolled back; `check:occupancy`,
+`check:office-terms-guards`, `check:answer-delete-guards`, `check:migrations` and
+`check:reservations` all pass.
+
+### Controls — seven, each at its own gate, each watched failing first
+
+🔴 **"It went red" is not the result. WHICH GATE went red is the result**, because gates run in
+order and an earlier one firing looks exactly like success at the later one you meant to test.
+
+| variant | fault planted | fired |
+|---|---|---|
+| A | P5's expected departing holder changed from Joanna Lam to Joshua Sung — a real San Marino member who is **not** up | ✅ **P5** |
+| B | Eugene Krank dropped from the keeps-own-seat derivation | ✅ **P1** — 11 rows, expected 12 |
+| C | `p_allow_reelection` forced true for every row | ✅ **P6** — 12 re-elections, 0 changes of hands |
+| D | each board's seat count widened by one, simulating too few nominees | ✅ **P4** — the Educ. Code 5328 limb |
+| E | `is_vacant` cleared on Altadena Library TA 3, an office this file never touches | ✅ **V3** — 67 repo-wide against 68 |
+| F | a predecessor closed five days early, leaving a gap | ✅ **V2** |
+| G | one of the twelve written terms deleted after the write | ✅ **V1** — 11 of 12 |
+
+🔴🔴 **CONTROL F IS THE REASON V2 EXISTS IN ITS CURRENT FORM, AND THE FIRST VERSION OF BOTH WAS
+WORTHLESS.** V2 originally asserted that no earlier term **overlaps** the handover. F tested it by
+re-opening Mortara's term — and died on `office_terms_no_overlap`, which is
+`EXCLUDE USING gist (office_id WITH =, daterange(term_start, term_end, '[]') WITH &&)`. The
+database already forbids precisely what V2 was checking, for any two terms on one office. **The
+dry run went red, which reads as a working control, and V2 was never reached.** It could not fire
+at all. ▶ V2 now asserts the predecessor ends **exactly** the day before — a gap violates no
+constraint, so the gate is reachable and F reaches it.
+
+🟢 **AND THE REWRITTEN V2 IMMEDIATELY CAUGHT A REAL FALSE POSITIVE IN ITSELF.** On the clean run it
+reported Manhattan Beach as "previous term ends never". Jen Fenton's term carries
+`term_start = NULL`, and `NULL < date` is NULL, not false — so the predicate dropped the very row
+`seat_officeholder` had just closed correctly, and the gate accused the write of a gap it had not
+made. The same NULL is why the booklet, and not our own cohorts, had to name her seat.
+
+### Gates with no control of their own
+
+Recorded rather than implied, because a file with seven controls can still have untested gates.
+
+- **P2** (the date came from `office_swearing_in`) and **P3** (no recorded result) are reachable
+  but untested here.
+- **P5b**, **P7**, **V4** and **V5** are **backstops that P1's digest shadows by construction**:
+  every tamper that would reach them also changes the selection, so P1 fires first. ⚠ That is the
+  Colorado lesson — *a gate coupled to the selection size cannot be tested by filling a gap*. They
+  are kept because they cost nothing and would catch a future edit to the derivation itself.
+
 ## What is still owed before this can be written
 
 ~~The board's own act.~~ **Settled: there is none.** All five are Educ. Code 5328's *seated*
