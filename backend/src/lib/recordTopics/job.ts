@@ -11,7 +11,12 @@
  *
  * Env: ANTHROPIC_API_KEY · RECORD_TOPICS_MODEL (default claude-sonnet-5-5) · RECORD_TOPICS_MAX_MODEL_CALLS (default
  * 3000 per run) · RECORD_TOPICS_CONCURRENCY (default 4) · RECORD_TOPICS_MODEL_PUBLISH=1 · RECORD_TOPICS_DRY_RUN=1
- * (reads and classifies, writes nothing).
+ * (reads and classifies, writes nothing) · RECORD_TOPICS_CALLER=cli (code through the local Claude Code CLI on the
+ * operator's subscription, in batches of RECORD_TOPICS_BATCH bills, default 20; see cliCall.ts) ·
+ * RECORD_TOPICS_JURISDICTIONS (LIKE patterns, comma-separated).
+ * ⚠ The model is billed to the Claude SUBSCRIPTION, not the API (ruling 2026-11-29): the scheduled run on Render sets
+ * RECORD_TOPICS_MAX_MODEL_CALLS=0 and only does the federal subject map; model work runs on a logged-in machine
+ * with scripts/record-topics/run.ts and RECORD_TOPICS_CALLER=cli.
  */
 import Anthropic from '@anthropic-ai/sdk';
 import { pool } from '../db.js';
@@ -20,6 +25,7 @@ import {
   type BillInput, type Codebook, type DerivedTags,
 } from './codebook.js';
 import { deriveFromSubjects, indexMap, type MapRow } from './subjectMap.js';
+import { claudeCliBatchCall, type BatchCall } from './cliCall.js';
 
 const log = (m: string) => console.log(`[record-topics] ${m}`);
 const PAGE = 500;
@@ -183,6 +189,9 @@ export interface RunOptions {
   concurrency?: number;
   publishModel?: boolean;
   dryRun?: boolean;
+  /** Codes several bills per call (the CLI caller). When set, it is used instead of `call`. */
+  batchCall?: BatchCall;
+  batchSize?: number;
   /** LIKE patterns on jurisdiction; null/undefined = the whole queue. */
   jurisdictions?: string;
 }
@@ -197,7 +206,14 @@ export async function runRecordTopics(opts: RunOptions = {}): Promise<RecordTopi
   const onlyEnv = opts.jurisdictions ?? process.env.RECORD_TOPICS_JURISDICTIONS;
   const only = onlyEnv ? onlyEnv.split(',').map((s) => s.trim()).filter(Boolean) : null;
   const modelAllowed = isApproved(cb);
-  const call = modelAllowed ? (opts.call ?? anthropicCall(model)) : undefined;
+  const useCli = process.env.RECORD_TOPICS_CALLER === 'cli';
+  // No model client at all when no model call may be made: the Render run sets MAX_MODEL_CALLS=0 and holds no
+  // ANTHROPIC_API_KEY, and `new Anthropic()` throws without one.
+  const modelOn = modelAllowed && maxCalls > 0;
+  const batchCall = modelOn ? (opts.batchCall ?? (useCli ? claudeCliBatchCall(model) : undefined)) : undefined;
+  const batchSize = opts.batchSize ?? Number(process.env.RECORD_TOPICS_BATCH ?? 20);
+  const call = modelOn && !batchCall ? (opts.call ?? anthropicCall(model)) : undefined;
+  const canModel = Boolean(call || batchCall);
   if (!modelAllowed) log(`codebook ${cb.version} is not approved: model classification is OFF this run`);
 
   const system = renderInstructions(cb);
@@ -234,7 +250,7 @@ export async function runRecordTopics(opts: RunOptions = {}): Promise<RecordTopi
         res.bySubjectMap++;
         continue;
       }
-      if (!call) { res.left++; continue; }
+      if (!canModel) { res.left++; continue; }
       const hash = inputHash({ codebookHash: cbHash, method: 'model', model, bill });
       if (hash === bill.priorHash) { res.unchanged++; dequeue.push(bill.id); continue; }
       if (calls >= maxCalls) { res.left++; continue; }
@@ -242,16 +258,35 @@ export async function runRecordTopics(opts: RunOptions = {}): Promise<RecordTopi
       forModel.push({ bill, hash });
     }
 
-    const answers = await mapLimit(forModel, concurrency, async ({ bill, hash }) => {
-      try {
-        const answer = parseAnswer(await call!(system, schema, renderBill(bill)));
-        return { bill, hash, tags: deriveFromAnswer(cb, answer) };
-      } catch (err) {
-        res.modelErrors++;
-        if (res.modelErrors <= 5) log(`model error on ${bill.id}: ${(err as Error).message.slice(0, 160)}`);
-        return null;
-      }
-    });
+    const fail = (bill: QueuedBill, err: unknown) => {
+      res.modelErrors++;
+      if (res.modelErrors <= 5) log(`model error on ${bill.id}: ${(err as Error).message.slice(0, 160)}`);
+      return null;
+    };
+    let answers: Array<{ bill: QueuedBill; hash: string; tags: DerivedTags } | null>;
+    if (batchCall) {
+      const batches: Array<typeof forModel> = [];
+      for (let i = 0; i < forModel.length; i += batchSize) batches.push(forModel.slice(i, i + batchSize));
+      const out = await mapLimit(batches, concurrency, async (batch) => {
+        let raw: Array<string | Error>;
+        try { raw = await batchCall(system, schema, batch.map(({ bill }) => renderBill(bill))); }
+        catch (err) { return batch.map(({ bill }) => fail(bill, err)); }
+        return batch.map(({ bill, hash }, i) => {
+          try {
+            if (raw[i] instanceof Error) throw raw[i];
+            return { bill, hash, tags: deriveFromAnswer(cb, parseAnswer(raw[i] as string)) };
+          } catch (err) { return fail(bill, err); }
+        });
+      });
+      answers = out.flat();
+    } else {
+      answers = await mapLimit(forModel, concurrency, async ({ bill, hash }) => {
+        try {
+          const answer = parseAnswer(await call!(system, schema, renderBill(bill)));
+          return { bill, hash, tags: deriveFromAnswer(cb, answer) };
+        } catch (err) { return fail(bill, err); }
+      });
+    }
     for (const a of answers) {
       if (!a) { res.left++; continue; }
       done.push({ billId: a.bill.id, tags: a.tags, method: 'model', model, promptVersion, hash: a.hash,

@@ -5,6 +5,7 @@
  *   cd backend && npx tsx scripts/record-topics/recode-gold-sample.ts <sample.json> <model-id> <out.json>
  *
  * Writes the same shape as draw-gold-sample.ts's model file. Writes nothing to the database.
+ * RECORD_TOPICS_CALLER=cli codes through the local Claude Code CLI in batches of RECORD_TOPICS_BATCH (default 20).
  * To compare two models, turn one model file into a codes file with --as-codes and score the other against it:
  *   npx tsx scripts/record-topics/recode-gold-sample.ts --as-codes <model.json> <codes.json>
  *   npx tsx scripts/record-topics/score-gold.ts <sample.json> <other-model.json> <codes.json>
@@ -15,6 +16,7 @@ import {
   answerSchema, deriveFromAnswer, inputHash, loadCodebook, parseAnswer, renderBill, renderInstructions,
 } from '../../src/lib/recordTopics/codebook.js';
 import { anthropicCall } from '../../src/lib/recordTopics/job.js';
+import { claudeCliBatchCall } from '../../src/lib/recordTopics/cliCall.js';
 import { pool } from '../../src/lib/db.js';
 
 const args = process.argv.slice(2);
@@ -42,6 +44,29 @@ await pool.end();
 const subjectsOf = new Map(rows.map((r) => [r.bill_id as string, r.subjects as string[]]));
 const answers: Record<string, unknown> = {};
 let i = 0, errors = 0;
+const bills = sample.bills.map((b: any) => ({ id: b.bill_id as string,
+  bill: { jurisdiction: b.jurisdiction, number: b.number, title: b.title, summary: b.summary, subjects: subjectsOf.get(b.bill_id) ?? [] } }));
+if (process.env.RECORD_TOPICS_CALLER === 'cli') {
+  const batch = claudeCliBatchCall(model);
+  const size = Number(process.env.RECORD_TOPICS_BATCH ?? 20);
+  const chunks: typeof bills[] = [];
+  for (let k = 0; k < bills.length; k += size) chunks.push(bills.slice(k, k + size));
+  await Promise.all(Array.from({ length: 4 }, async () => {
+    for (let c = chunks.shift(); c; c = chunks.shift()) {
+      let raw: Array<string | Error>;
+      try { raw = await batch(system, schema, c.map((x) => renderBill(x.bill))); }
+      catch (err) { raw = c.map(() => err as Error); }
+      c.forEach((x, k) => {
+        try {
+          if (raw[k] instanceof Error) throw raw[k];
+          const a = parseAnswer(raw[k] as string);
+          answers[x.id] = { answer: a, tags: deriveFromAnswer(cb, a), input_hash: inputHash({ codebookHash: hash, method: 'model', model, bill: x.bill }) };
+        } catch (err) { errors++; answers[x.id] = { error: (err as Error).message }; }
+      });
+      i += c.length; console.log(`coded ${i}/${bills.length}`);
+    }
+  }));
+} else {
 const queue = [...sample.bills];
 await Promise.all(Array.from({ length: 4 }, async () => {
   for (let b = queue.shift(); b; b = queue.shift()) {
@@ -53,5 +78,6 @@ await Promise.all(Array.from({ length: 4 }, async () => {
     if (++i % 50 === 0) console.log(`coded ${i}/${sample.bills.length}`);
   }
 }));
+}
 fs.writeFileSync(out, JSON.stringify({ coded: new Date().toISOString().slice(0, 10), model, codebook: cb.version, codebook_hash: hash, answers }, null, 2) + '\n');
 console.log(`wrote ${Object.keys(answers).length} answers; errors ${errors}`);

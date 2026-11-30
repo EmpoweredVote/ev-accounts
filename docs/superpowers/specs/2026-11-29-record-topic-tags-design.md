@@ -147,6 +147,11 @@ long, and the operator judged the model's tags more accurate than a rushed human
   fewer secondary topics per bill than Opus would give.
 - Files: `backend/data/record-topics/gold/` (sample, both models' answers); tools `draw-gold-sample.ts`,
   `recode-gold-sample.ts`, `score-gold.ts`. A later human check can still be scored with `score-gold.ts`.
+- **Ruling, same day: the model runs on the Claude subscription, never the API.** Model coding runs on a machine
+  logged in to Claude Code (`RECORD_TOPICS_CALLER=cli`, `src/lib/recordTopics/cliCall.ts`), 20 bills per CLI call.
+  The Render run sets `RECORD_TOPICS_MAX_MODEL_CALLS=0` and does the federal subject map only. Batching was measured
+  on the same 300 bills: batched vs one-at-a-time CLI agree exactly on 89% of bills (precision 0.938), while two
+  one-at-a-time runs (API vs CLI) agree on 79%, so batching moves answers less than a re-run does.
 - Federal mappings: review the top ~300 CRS terms by bill count by hand; check a random sample of the rest.
 - Every run prints counts per method, per state and per status, so a run that tagged nothing is visible.
 
