@@ -77,3 +77,22 @@ List: `2026-11-gold-rescore-stable-misses.json`. Read by hand, they fall into fo
 
 So at most about 6 of the 48 are fixable by wording, worth roughly 2 points of exact agreement. The rest is the answer
 key itself: Opus is a second reader, not the truth.
+
+## Rules adopted: v1.2 (coding rules 20-21)
+
+Ruling (Chris Andrews, 2026-11-30): a development-code package that names only chapters or a count of amendments is
+**No subject fits**. Added as coding rule 20; the "goals and ideals" day fix as rule 21. List version 2026-11-30-v1.2,
+rules hash `e47526ff746b4269`; no subject changed. Production's `record_subjects.list_version` still reads v1.1: the
+130 subjects it holds are identical, so no migration is needed.
+
+**Test** (`2026-11-gold-rescore-rule-test/`): Haiku re-tagged, twice, every Bloomington Title 20 item and every
+ceremonial item in the sample (44), compared with its two v1.1 runs.
+
+- S.Res. 597 (World AIDS Day): public-health + foreign aid in both v1.1 runs → **Ceremonial** in both v1.2 runs.
+- The four Title 20 packages that name nothing (Ord 2024-04, 2024-05, 2024-06, 2025-13): split between no subject and
+  the economic Other box under v1.1 → **No subject fits** in all four, both runs.
+- The four Title 20 items whose summary says what changes kept residential-zoning. All 30 other ceremonial items
+  are unchanged. Res 21-07 (Dimension Mill) flips between runs under both versions: draw noise, not the rules.
+
+Opus, the answer key above, was coded under v1.1 and tags those four packages residential-zoning, against the ruling.
+A re-score under v1.2 needs Opus re-run too.
