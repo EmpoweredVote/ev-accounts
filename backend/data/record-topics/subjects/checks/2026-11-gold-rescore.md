@@ -49,3 +49,31 @@ Haiku re-run once on the same 300 items, scored against the same Opus answers.
 
 Files: `../../gold/model-haiku-subjects-v1.1-cli-batch20-2026-11-30-run2.json`; disagreements in
 `2026-11-gold-rescore-score-run2.txt`.
+
+## What the misses say about the rules (operator asked to look before step 4)
+
+48 items are missed by **both** Haiku runs (state 18, federal 16, council 14) — the misses that are not draw noise.
+List: `2026-11-gold-rescore-stable-misses.json`. Read by hand, they fall into four groups:
+
+1. **Opus used knowledge the text does not give (about 8).** Three Bloomington development-code packages whose summary
+   says only "17 amendments in Chapter 6" (Ord 2024-04, 2024-05, 2024-06): Opus says residential-zoning, Haiku says
+   no subject; coding rule 1 favours Haiku. Also the VALOR Act (no summary; Opus knows it is about veterans), Wisconsin
+   SB101 (reckless homicide; Opus infers drug deaths), and an annexation ordinance Opus tagged growth-and-development
+   although that subject's `not_this` sends routine annexations to "No subject fits". **No rule helps here; the key
+   is wrong or unknowable from the text.**
+2. **A second subject, judged differently (about 25).** Water + pollution, solid waste + pollution, a tax credit +
+   climate, a deer-damage fund + agriculture. Coding rule 13 asks for a second tag only when the item does a separate
+   thing there; Opus adds more freely. These split either way between runs and models. **A rule would only move the
+   line, not sharpen it.**
+3. **Other box used where a subject fits (about 5).** Mens rea default (courts-and-procedure), Missouri background
+   checks for licence applicants (business-licensing). Coding rule 4 already says Other only when no subject fits.
+4. **Two real rule gaps:**
+   - **A city development-code package with no named content** (Bloomington Title 20, the UDO; 4 items here, among
+     them the three in group 1). Rule 11 covers a change to what may be built in residential areas, not a package of
+     "amendments to Chapters 2, 3, 5 and 7". Opus and Haiku split on it every time. A decision is needed:
+     residential-zoning, growth-and-development, or no subject.
+   - **"Supports the goals and ideals of" a named day** (S.Res. 597, World AIDS Day): Ceremonial under rule 12, but
+     Haiku tagged public health and foreign aid both times because the text also commends programmes.
+
+So at most about 6 of the 48 are fixable by wording, worth roughly 2 points of exact agreement. The rest is the answer
+key itself: Opus is a second reader, not the truth.
