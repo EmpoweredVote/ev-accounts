@@ -1,0 +1,705 @@
+[
+ {
+  "case": "C1:ai-regulation",
+  "kind": "substantive-rewrite",
+  "topic": "ai-regulation",
+  "description": "Six topics were rewritten to a version 2 through the old topic_rewrites workflow, before revision tracking existed; the old topic ids were later deleted.",
+  "question_before": "not in repo (the v1 rows were deleted in April 2026; ADR 0004 says the content is not recoverable)",
+  "question_after": "How much should government oversee artificial intelligence development and deployment?",
+  "hold_out": []
+ },
+ {
+  "case": "C1:deportation",
+  "kind": "substantive-rewrite",
+  "topic": "deportation",
+  "description": "Six topics were rewritten to a version 2 through the old topic_rewrites workflow, before revision tracking existed; the old topic ids were later deleted.",
+  "question_before": "not in repo (the v1 rows were deleted in April 2026; ADR 0004 says the content is not recoverable)",
+  "question_after": "Who should be deported, and how aggressively?",
+  "hold_out": []
+ },
+ {
+  "case": "C1:healthcare",
+  "kind": "substantive-rewrite",
+  "topic": "healthcare",
+  "description": "Six topics were rewritten to a version 2 through the old topic_rewrites workflow, before revision tracking existed; the old topic ids were later deleted.",
+  "question_before": "not in repo (the v1 rows were deleted in April 2026; ADR 0004 says the content is not recoverable)",
+  "question_after": "What role should government play in healthcare access?",
+  "hold_out": []
+ },
+ {
+  "case": "C1:housing",
+  "kind": "substantive-rewrite",
+  "topic": "housing",
+  "description": "Six topics were rewritten to a version 2 through the old topic_rewrites workflow, before revision tracking existed; the old topic ids were later deleted.",
+  "question_before": "not in repo (the v1 rows were deleted in April 2026; ADR 0004 says the content is not recoverable)",
+  "question_after": "What role should government play in making sure people can afford housing?",
+  "hold_out": []
+ },
+ {
+  "case": "C1:immigration",
+  "kind": "substantive-rewrite",
+  "topic": "immigration",
+  "description": "Six topics were rewritten to a version 2 through the old topic_rewrites workflow, before revision tracking existed; the old topic ids were later deleted.",
+  "question_before": "not in repo (the v1 rows were deleted in April 2026; ADR 0004 says the content is not recoverable)",
+  "question_after": "How welcoming or restrictive should government be toward immigrants?",
+  "hold_out": []
+ },
+ {
+  "case": "C1:taxes",
+  "kind": "substantive-rewrite",
+  "topic": "taxes",
+  "description": "Six topics were rewritten to a version 2 through the old topic_rewrites workflow, before revision tracking existed; the old topic ids were later deleted.",
+  "question_before": "not in repo (the v1 rows were deleted in April 2026; ADR 0004 says the content is not recoverable)",
+  "question_after": "How should government balance what it collects in taxes against what it spends on public services?",
+  "hold_out": []
+ },
+ {
+  "case": "C2:judicial-criminal-justice",
+  "kind": "new",
+  "topic": "judicial-criminal-justice",
+  "description": "Eight judicial Compass topics were added for judges and city attorneys / DAs (Phase 27, Judicial Compass): four universal, four role-specific.",
+  "question_before": "",
+  "question_after": "When someone breaks the law, what matters most?",
+  "hold_out": [
+   "judicial-criminal-justice"
+  ]
+ },
+ {
+  "case": "C2:judicial-access-to-justice",
+  "kind": "new",
+  "topic": "judicial-access-to-justice",
+  "description": "Eight judicial Compass topics were added for judges and city attorneys / DAs (Phase 27, Judicial Compass): four universal, four role-specific.",
+  "question_before": "",
+  "question_after": "Should it be easy or hard to take someone to court?",
+  "hold_out": [
+   "judicial-access-to-justice"
+  ]
+ },
+ {
+  "case": "C2:judicial-transparency",
+  "kind": "new",
+  "topic": "judicial-transparency",
+  "description": "Eight judicial Compass topics were added for judges and city attorneys / DAs (Phase 27, Judicial Compass): four universal, four role-specific.",
+  "question_before": "",
+  "question_after": "How much should the public know about what happens in court?",
+  "hold_out": [
+   "judicial-transparency"
+  ]
+ },
+ {
+  "case": "C2:judicial-police-accountability",
+  "kind": "new",
+  "topic": "judicial-police-accountability",
+  "description": "Eight judicial Compass topics were added for judges and city attorneys / DAs (Phase 27, Judicial Compass): four universal, four role-specific.",
+  "question_before": "",
+  "question_after": "When city employees do wrong, does the office defend them or hold them accountable?",
+  "hold_out": [
+   "judicial-police-accountability"
+  ]
+ },
+ {
+  "case": "C4:border-security",
+  "kind": "new",
+  "topic": "border-security",
+  "description": "New federal topic that splits the border and asylum question out of the immigration area: what happens when someone crosses the border or claims asylum, from a civil hearing for all to sealing the border.",
+  "question_before": "",
+  "question_after": "How should the government handle people who cross the border?",
+  "hold_out": [
+   "border-security"
+  ]
+ },
+ {
+  "case": "C5:2020-election",
+  "kind": "new",
+  "topic": "2020-election",
+  "description": "New belief topic: whether the official says the 2020 presidential election was legitimate or stolen (1 = legitimate, 5 = stolen), asked at federal, state and local levels.",
+  "question_before": "",
+  "question_after": "What is your view of the outcome of the 2020 presidential election?",
+  "hold_out": [
+   "2020-election"
+  ]
+ },
+ {
+  "case": "C7:religious-freedom",
+  "kind": "substantive-rewrite",
+  "topic": "religious-freedom",
+  "description": "Re-axed from the role of religion in government to the balance between religious freedom and anti-discrimination protection; chair 1 drops the church-state-separation clause.",
+  "question_before": "What role should religion play in government, public institutions, and policymaking?",
+  "question_after": "How should the law balance religious freedom with protection from discrimination?",
+  "hold_out": []
+ },
+ {
+  "case": "C13:voting-rights",
+  "kind": "substantive-rewrite",
+  "topic": "voting-rights",
+  "description": "Season 2 redesign rebuilt the topic as a single verification axis (how much ID or eligibility proof is required to vote); early voting, mail access and registration left the ladder.",
+  "question_before": "How should voter access be balanced with election security?",
+  "question_after": "How should the government verify a voter's identity and eligibility?",
+  "hold_out": []
+ },
+ {
+  "case": "C15:childcare",
+  "kind": "substantive-rewrite",
+  "topic": "childcare",
+  "description": "Option 4 split: keeps means-tested subsidies only, drops the childcare deregulation clause.",
+  "question_before": "How should government address the cost and availability of childcare?",
+  "question_after": "unchanged",
+  "hold_out": []
+ },
+ {
+  "case": "C17:campaign-finance",
+  "kind": "substantive-rewrite",
+  "topic": "campaign-finance",
+  "description": "Campaign finance became a single limits axis (how much government limits private money in campaigns); the old disclosure chair 3 was replaced by 'keep contribution limits at current levels' and disclosure was split out to a new topic (C18).",
+  "question_before": "What rules should govern money in political campaigns and elections?",
+  "question_after": "unchanged",
+  "hold_out": []
+ },
+ {
+  "case": "C18:campaign-transparency",
+  "kind": "new",
+  "topic": "campaign-transparency",
+  "description": "New topic on the disclosure axis (how much campaign-donor disclosure government should require), created to rehome 96 disclosure seatings from campaign-finance.",
+  "question_before": "",
+  "question_after": "What should the public be able to know about who funds political campaigns?",
+  "hold_out": [
+   "campaign-transparency"
+  ]
+ },
+ {
+  "case": "C19:housing",
+  "kind": "substantive-rewrite",
+  "topic": "housing",
+  "description": "Five-chair reshuffle by how far government goes on housing; new 'public option' chair 2 inserted, old chairs 4 and 5 merged (rung map 1:1,2:3,3:4,4:5,5:5); answers re-pointed for Season 2.",
+  "question_before": "What role should government play in making sure people can afford housing?",
+  "question_after": "unchanged",
+  "hold_out": []
+ },
+ {
+  "case": "C24:social-security",
+  "kind": "substantive-rewrite",
+  "topic": "social-security",
+  "description": "Chair 4 changed from 'raise the retirement age and reduce benefits for higher earners' to 'gradually reduce future benefits rather than raise taxes'.",
+  "question_before": "How should Social Security be funded and structured for the future?",
+  "question_after": "unchanged",
+  "hold_out": []
+ },
+ {
+  "case": "C26:misinformation",
+  "kind": "substantive-rewrite",
+  "topic": "misinformation",
+  "description": "Ladder moved onto one content axis (remove > label > voluntary > protect speech > no role); new chair 2 'label false content rather than remove it'; title 'Misinformation and the Role of Algorithms in Democracy' -> 'Online Misinformation and Content Moderation'.",
+  "question_before": "What responsibility do platforms and government have in combating online misinformation?",
+  "question_after": "unchanged",
+  "hold_out": []
+ },
+ {
+  "case": "C29:local-environment",
+  "kind": "substantive-rewrite",
+  "topic": "local-environment",
+  "description": "Re-axis: every rung rewritten as one point on a protection-vs-development stringency spine.",
+  "question_before": "How should your community balance new development with environmental preservation?",
+  "question_after": "unchanged",
+  "hold_out": []
+ },
+ {
+  "case": "C30:homelessness",
+  "kind": "substantive-rewrite",
+  "topic": "homelessness",
+  "description": "Chairs 1, 2, 4, 5 drop trailing barrels; chair 4 narrowed to 'graduated warnings and civil penalties', moving criminal bans to chair 5.",
+  "question_before": "How should government address people sleeping or camping in public spaces?",
+  "question_after": "unchanged",
+  "hold_out": []
+ },
+ {
+  "case": "C31:civil-rights",
+  "kind": "substantive-rewrite",
+  "topic": "civil-rights",
+  "description": "Chair 1 drops 'and provide reparations' (now 'mandate racial equity requirements in all institutions').",
+  "question_before": "What role should government play in addressing racial and social inequality?",
+  "question_after": "unchanged",
+  "hold_out": []
+ },
+ {
+  "case": "C32:ai-regulation",
+  "kind": "substantive-rewrite",
+  "topic": "ai-regulation",
+  "description": "Chairs 3-5 each drop a barrel: liability only (3), safety testing before use (4), universal pre-approval (5). Axis stays reversed (chair 1 = least oversight).",
+  "question_before": "How much should government oversee artificial intelligence development and deployment?",
+  "question_after": "unchanged",
+  "hold_out": []
+ },
+ {
+  "case": "C35:judicial-criminal-justice",
+  "kind": "substantive-rewrite",
+  "topic": "judicial-criminal-justice",
+  "description": "Single support-to-punishment axis replacing a mix of goals and mechanisms; rejected a mechanism draft (rev 2).",
+  "question_before": "When someone breaks the law, what matters most?",
+  "question_after": "When someone breaks the law, how should the system respond?",
+  "hold_out": []
+ },
+ {
+  "case": "C36:deportation",
+  "kind": "substantive-rewrite",
+  "topic": "deportation",
+  "description": "Question restated onto breadth of removal; referent normalised to 'undocumented immigrants'; chairs 4/5 re-cut from speed to prioritised enforcement vs a mass-deportation program.",
+  "question_before": "Who should be deported, and how aggressively?",
+  "question_after": "How far should the government go in deporting undocumented immigrants?",
+  "hold_out": []
+ },
+ {
+  "case": "C37:economic-development",
+  "kind": "substantive-rewrite",
+  "topic": "economic-development",
+  "description": "Chairs 1-3 put in plain language; chairs 4/5 re-cut from magnitude to 'large incentives with limits' vs 'largest incentives with no conditions'.",
+  "question_before": "How should government attract businesses and support economic development?",
+  "question_after": "unchanged",
+  "hold_out": []
+ },
+ {
+  "case": "C38:homelessness-response",
+  "kind": "substantive-rewrite",
+  "topic": "homelessness-response",
+  "description": "Re-axed from enforcement-vs-services (which duplicated 'homelessness') to how much the community funds the response; retitled 'Homelessness Response' -> 'Homelessness Funding'.",
+  "question_before": "What should be your community's primary strategy for addressing homelessness?",
+  "question_after": "How much should your community spend on housing and services to reduce homelessness?",
+  "hold_out": []
+ },
+ {
+  "case": "C39:same-sex-marriage",
+  "kind": "substantive-rewrite",
+  "topic": "same-sex-marriage",
+  "description": "Pro-equality chair split in two (full civil equality incl. anti-discrimination vs marriage equality alone); the 'let each state decide' rung removed; rung map 1:2,2:3,3:invalidated,4:4,5:5, with 28 answers blanked in Season 2.",
+  "question_before": "What legal recognition should same-sex marriages receive?",
+  "question_after": "unchanged",
+  "hold_out": []
+ },
+ {
+  "case": "C40:education-school-budget",
+  "kind": "new",
+  "topic": "education-school-budget",
+  "description": "Eight school-board topics for a new Education lens (budget, curriculum, equity programs, gender identity and parental notice, library books, police in schools, charter schools, AI in schools).",
+  "question_before": "",
+  "question_after": "How should schools set spending levels and decide whether to raise more revenue?",
+  "hold_out": [
+   "education-school-budget"
+  ]
+ },
+ {
+  "case": "C40:education-curriculum",
+  "kind": "new",
+  "topic": "education-curriculum",
+  "description": "Eight school-board topics for a new Education lens (budget, curriculum, equity programs, gender identity and parental notice, library books, police in schools, charter schools, AI in schools).",
+  "question_before": "",
+  "question_after": "How should schools handle contested topics like race, gender, and history in what they teach?",
+  "hold_out": [
+   "education-curriculum"
+  ]
+ },
+ {
+  "case": "C40:education-equity-programs",
+  "kind": "new",
+  "topic": "education-equity-programs",
+  "description": "Eight school-board topics for a new Education lens (budget, curriculum, equity programs, gender identity and parental notice, library books, police in schools, charter schools, AI in schools).",
+  "question_before": "",
+  "question_after": "How should schools address gaps in achievement and opportunity between groups of students?",
+  "hold_out": [
+   "education-equity-programs"
+  ]
+ },
+ {
+  "case": "C40:education-gender-identity",
+  "kind": "new",
+  "topic": "education-gender-identity",
+  "description": "Eight school-board topics for a new Education lens (budget, curriculum, equity programs, gender identity and parental notice, library books, police in schools, charter schools, AI in schools).",
+  "question_before": "",
+  "question_after": "What should schools do when a student uses a different name or gender identity at school than at home?",
+  "hold_out": [
+   "education-gender-identity"
+  ]
+ },
+ {
+  "case": "C40:education-library-books",
+  "kind": "new",
+  "topic": "education-library-books",
+  "description": "Eight school-board topics for a new Education lens (budget, curriculum, equity programs, gender identity and parental notice, library books, police in schools, charter schools, AI in schools).",
+  "question_before": "",
+  "question_after": "How should schools handle challenges to books in libraries and classrooms?",
+  "hold_out": [
+   "education-library-books"
+  ]
+ },
+ {
+  "case": "C40:education-school-police",
+  "kind": "new",
+  "topic": "education-school-police",
+  "description": "Eight school-board topics for a new Education lens (budget, curriculum, equity programs, gender identity and parental notice, library books, police in schools, charter schools, AI in schools).",
+  "question_before": "",
+  "question_after": "What role should police officers play in schools?",
+  "hold_out": [
+   "education-school-police"
+  ]
+ },
+ {
+  "case": "C40:education-charter-authorization",
+  "kind": "new",
+  "topic": "education-charter-authorization",
+  "description": "Eight school-board topics for a new Education lens (budget, curriculum, equity programs, gender identity and parental notice, library books, police in schools, charter schools, AI in schools).",
+  "question_before": "",
+  "question_after": "How should the board handle charter schools that want to open in the district?",
+  "hold_out": [
+   "education-charter-authorization"
+  ]
+ },
+ {
+  "case": "C40:education-ai",
+  "kind": "new",
+  "topic": "education-ai",
+  "description": "Eight school-board topics for a new Education lens (budget, curriculum, equity programs, gender identity and parental notice, library books, police in schools, charter schools, AI in schools).",
+  "question_before": "",
+  "question_after": "What role should artificial intelligence play in classrooms and student work?",
+  "hold_out": [
+   "education-ai"
+  ]
+ },
+ {
+  "case": "C41:growth-and-development",
+  "kind": "substantive-rewrite",
+  "topic": "growth-and-development",
+  "description": "Chairs reworded in plain language, chairs 1 and 4 de-barrelled, and chairs 4/5 re-cut to 'promote growth with guardrails' vs 'step back and let the market set the pace'.",
+  "question_before": "How should government manage population growth and new development?",
+  "question_after": "unchanged",
+  "hold_out": []
+ },
+ {
+  "case": "C42:judicial-transparency",
+  "kind": "substantive-rewrite",
+  "topic": "judicial-transparency",
+  "description": "Five chairs re-cut onto the strength of the presumption of openness instead of which reasons justify sealing.",
+  "question_before": "How much should the public know about what happens in court?",
+  "question_after": "unchanged",
+  "hold_out": []
+ },
+ {
+  "case": "C44:judicial-police-accountability",
+  "kind": "substantive-rewrite",
+  "topic": "judicial-police-accountability",
+  "description": "All chairs rewritten onto one protect-vs-hold-accountable orientation that fits both DAs (charge/decline) and city attorneys (settle/defend).",
+  "question_before": "When government employees do wrong, does the office defend them or hold them accountable?",
+  "question_after": "When a government employee is accused of misconduct, should the office defend them or hold them accountable?",
+  "hold_out": []
+ },
+ {
+  "case": "C46:judicial-access-to-justice",
+  "kind": "substantive-rewrite",
+  "topic": "judicial-access-to-justice",
+  "description": "Reframed from a policy opinion about litigation to an access axis that a legal-system actor enacts through their role; middle chairs sharpened.",
+  "question_before": "Should it be easy or hard to take someone to court?",
+  "question_after": "How easy should it be to use the courts?",
+  "hold_out": []
+ },
+ {
+  "case": "C47:cannabis-policy",
+  "kind": "new",
+  "topic": "cannabis-policy",
+  "description": "New topic on government control of cannabis, from criminal prohibition (1) to minimal-restriction legalisation (5).",
+  "question_before": "",
+  "question_after": "How should the government regulate cannabis?",
+  "hold_out": [
+   "cannabis-policy"
+  ]
+ },
+ {
+  "case": "C48:israel-military-aid",
+  "kind": "new",
+  "topic": "israel-military-aid",
+  "description": "New federal-only topic on the level of U.S. military aid to Israel, from full unconditional aid to a complete cutoff.",
+  "question_before": "",
+  "question_after": "What level of military aid should the U.S. provide to Israel?",
+  "hold_out": [
+   "israel-military-aid"
+  ]
+ },
+ {
+  "case": "C49:military-intervention",
+  "kind": "new",
+  "topic": "military-intervention",
+  "description": "New federal-only topic on U.S. force-projection posture, from global primacy to restraint and withdrawal.",
+  "question_before": "",
+  "question_after": "How should the United States use military force abroad?",
+  "hold_out": [
+   "military-intervention"
+  ]
+ },
+ {
+  "case": "C50:defense-spending",
+  "kind": "new",
+  "topic": "defense-spending",
+  "description": "New topic on the size of the military budget only (posture deliberately excluded).",
+  "question_before": "",
+  "question_after": "How much should the government spend on the military?",
+  "hold_out": [
+   "defense-spending"
+  ]
+ },
+ {
+  "case": "C51:minimum-wage",
+  "kind": "new",
+  "topic": "minimum-wage",
+  "description": "New topic on the strength of a government wage floor, from an indexed floor to no floor, at all three levels.",
+  "question_before": "",
+  "question_after": "What approach should government take to the minimum wage?",
+  "hold_out": [
+   "minimum-wage"
+  ]
+ },
+ {
+  "case": "C52:gun-policy",
+  "kind": "new",
+  "topic": "gun-policy",
+  "description": "New topic on how far the law restricts civilian firearms; the founding cumulative ladder was replaced the same day by a mutually-exclusive 'furthest you would go' ladder (CA_0095) before going public.",
+  "question_before": "",
+  "question_after": "How should the government regulate firearms?",
+  "hold_out": [
+   "gun-policy"
+  ]
+ },
+ {
+  "case": "C53:ranked-choice-voting",
+  "kind": "new",
+  "topic": "ranked-choice-voting",
+  "description": "New topic on openness to changing the voting method, from proportional ranked-choice voting to banning RCV.",
+  "question_before": "",
+  "question_after": "How should votes be cast and counted in elections?",
+  "hold_out": [
+   "ranked-choice-voting"
+  ]
+ },
+ {
+  "case": "C54:school-vouchers",
+  "kind": "substantive-rewrite",
+  "topic": "school-vouchers",
+  "description": "Revision 3 re-authored the axis: removed public-school-funding clauses welded to the voucher chairs (rev 2 rejected).",
+  "question_before": "What role should vouchers and school choice play in the public education system?",
+  "question_after": "unchanged",
+  "hold_out": []
+ },
+ {
+  "case": "C55:climate-change",
+  "kind": "substantive-rewrite",
+  "topic": "climate-change",
+  "description": "Climate Change was reframed and renamed 'Clean Energy': it now covers how actively government promotes clean energy, while Fossil Fuels keeps the fossil side, splitting their former overlap.",
+  "question_before": "What priority should climate change receive in energy and economic policy?",
+  "question_after": "How much should government do to expand clean energy?",
+  "hold_out": []
+ },
+ {
+  "case": "C55:fossil-fuels",
+  "kind": "substantive-rewrite",
+  "topic": "fossil-fuels",
+  "description": "Climate Change was reframed and renamed 'Clean Energy': it now covers how actively government promotes clean energy, while Fossil Fuels keeps the fossil side, splitting their former overlap.",
+  "question_before": "What priority should climate change receive in energy and economic policy?",
+  "question_after": "How much should government do to expand clean energy?",
+  "hold_out": []
+ },
+ {
+  "case": "C58:surveillance-technology",
+  "kind": "new",
+  "topic": "surveillance-technology",
+  "description": "New topic on police surveillance technology and who authorises it (1 = prohibition, 5 = maximal buildout); pinned only in draft Season 3.",
+  "question_before": "",
+  "question_after": "How should your community use surveillance technology like license plate readers and facial recognition?",
+  "hold_out": [
+   "surveillance-technology"
+  ]
+ },
+ {
+  "case": "C59:education-library-books",
+  "kind": "substantive-rewrite",
+  "topic": "education-library-books",
+  "description": "Season 3 Draft A: five rungs, one act each ('the most a challenge can do to a book'); local evidence basis set to own-words.",
+  "question_before": "How should schools handle challenges to books in libraries and classrooms?",
+  "question_after": "unchanged",
+  "hold_out": []
+ },
+ {
+  "case": "C61:education-equity-programs",
+  "kind": "substantive-rewrite",
+  "topic": "education-equity-programs",
+  "description": "Season 3 draft B': the question now asks about equity programs (offices, plans, training), from requiring them to banning them; rung map 1:2,2:1,3:invalidated,4:4,5:5.",
+  "question_before": "How should schools address gaps in achievement and opportunity between groups of students?",
+  "question_after": "What should schools do about equity programs, such as equity offices, plans and staff training?",
+  "hold_out": []
+ },
+ {
+  "case": "C62:education-school-police",
+  "kind": "substantive-rewrite",
+  "topic": "education-school-police",
+  "description": "Season 3 draft C: rungs ordered by how much police presence schools have (remove from all schools ... officer in every school); the officer's role is off the ladder.",
+  "question_before": "What role should police officers play in schools?",
+  "question_after": "Should schools have police officers on campus?",
+  "hold_out": []
+ },
+ {
+  "case": "C63:voting-rights",
+  "kind": "substantive-rewrite",
+  "topic": "voting-rights",
+  "description": "Season 3 revisions: rungs run from no ID, to non-photo ID, to photo ID with affidavit, to ID required before a ballot counts, to documentary proof of citizenship. Rev 4 asked '...to show to vote?'; revs 5-6 added 'to cast a ballot or to register to vote'; rev 6 reworded rung 2.",
+  "question_before": "How should the government verify a voter's identity and eligibility?",
+  "question_after": "What proof of identity or citizenship should a person have to show to cast a ballot or to register to vote?",
+  "hold_out": []
+ },
+ {
+  "case": "C64:gun-policy",
+  "kind": "substantive-rewrite",
+  "topic": "gun-policy",
+  "description": "Season 3 rewrite: each rung names one kind of gun law (ban ownership; ban a type; add limits on buying/having/carrying; make buying/having/carrying easier; repeal permit or registration laws); local evidence basis set to own-words.",
+  "question_before": "How should the government regulate firearms?",
+  "question_after": "unchanged",
+  "hold_out": []
+ },
+ {
+  "case": "F1",
+  "kind": "candidate",
+  "topic": "Legal immigration levels / 'legal front door'",
+  "description": "CA_0025: 'Legal-immigration LEVELS were deliberately deferred (a magnitude dial, decision pending Season 2)'. CA_0066: 'A proper \"legal front door\" rebuild (admission + treatment of legal/prospective immigrants) can be authored fresh later if that dimension is wanted back.' The rejected v2 draft was a 'pure legal-admission dial (\"much/modestly easier ... stop most legal immigration\")'.",
+  "question_before": "",
+  "question_after": "",
+  "hold_out": []
+ },
+ {
+  "case": "F2",
+  "kind": "candidate",
+  "topic": "Immigrant benefits / services",
+  "description": "CA_0025: 'benefits/services and family-vs-skills composition are left as possible future topics.'",
+  "question_before": "",
+  "question_after": "",
+  "hold_out": []
+ },
+ {
+  "case": "F3",
+  "kind": "candidate",
+  "topic": "Family-based vs skills-based immigration composition",
+  "description": "Same CA_0025 sentence: 'family-vs-skills composition are left as possible future topics.'",
+  "question_before": "",
+  "question_after": "",
+  "hold_out": []
+ },
+ {
+  "case": "F4",
+  "kind": "candidate",
+  "topic": "Drug policy (harder drugs)",
+  "description": "CA_0083 scoped cannabis narrowly instead of 'the broad prohibition-to-harm-reduction \"Drug Policy\" axis'; 'A future harder-drugs topic can take the broad axis without colliding on topic_key.'",
+  "question_before": "",
+  "question_after": "",
+  "hold_out": []
+ },
+ {
+  "case": "F5",
+  "kind": "candidate",
+  "topic": "Iran strike question",
+  "description": "CA_0089: '\"Should the US have struck Iran?\" is a one-time event, not a standing spectrum, so it fails the axis test.' Rejected; absorbed by military-intervention.",
+  "question_before": "",
+  "question_after": "",
+  "hold_out": []
+ },
+ {
+  "case": "F6",
+  "kind": "candidate",
+  "topic": "Global force posture (separate from budget)",
+  "description": "CA_0091: 'Budget size and global engagement are independent ... If a posture axis is wanted later, build it as a separate topic.'",
+  "question_before": "",
+  "question_after": "",
+  "hold_out": []
+ },
+ {
+  "case": "F7",
+  "kind": "candidate",
+  "topic": "education-discipline",
+  "description": "Dropped from the original 9 education drafts: 'education-discipline (bundles into other votes)'.",
+  "question_before": "",
+  "question_after": "",
+  "hold_out": []
+ },
+ {
+  "case": "F8",
+  "kind": "candidate",
+  "topic": "education-teacher-pay",
+  "description": "Dropped: 'education-teacher-pay (valence — absorbed by School Budget)'.",
+  "question_before": "",
+  "question_after": "",
+  "hold_out": []
+ },
+ {
+  "case": "F9",
+  "kind": "candidate",
+  "topic": "education-school-closures",
+  "description": "Dropped from the original 9 drafts: 'education-school-closures' (no reason given).",
+  "question_before": "",
+  "question_after": "",
+  "hold_out": []
+ },
+ {
+  "case": "F12",
+  "kind": "candidate",
+  "topic": "Ballot access ladder",
+  "description": "P7: 'voting-rights is now voter-ID only ... early voting, mail access and registration are no longer anywhere on it.' Proposed: 'a ruling on whether ballot access deserves its own ladder'.",
+  "question_before": "",
+  "question_after": "",
+  "hold_out": []
+ },
+ {
+  "case": "F13",
+  "kind": "candidate",
+  "topic": "Local elections topic (county clerks)",
+  "description": "'elections / voting-rights | LOCAL ... The state scale has voting-rights; the local one does not — yet county clerks are the officials most likely to hold a public position on exactly this axis'.",
+  "question_before": "",
+  "question_after": "",
+  "hold_out": []
+ },
+ {
+  "case": "F14",
+  "kind": "candidate",
+  "topic": "tenant-protections (local)",
+  "description": "'A tenant-protections ladder at local, whose rungs are enforcement mechanisms — who acts when a repair is not made ... tenant self-help with rent deduction · a city inspection-and-order regime · landlord licensing conditions · state-law remedies only (escrow and the courts) · no local role.' Alternative: widen rent-regulation chair 3.",
+  "question_before": "",
+  "question_after": "",
+  "hold_out": []
+ },
+ {
+  "case": "F15",
+  "kind": "candidate",
+  "topic": "Medicaid-only state ladder",
+  "description": "For medicare/aid: 'Options: a Medicaid-only state ladder, or a per-level note. Suggested state rung 4: \"scale back Medicaid eligibility or benefits, shifting more coverage to private insurance\".'",
+  "question_before": "",
+  "question_after": "",
+  "hold_out": []
+ },
+ {
+  "case": "F16",
+  "kind": "candidate",
+  "topic": "Climate adaptation / resilience",
+  "description": "'bay water quality, septic-to-sewer and sea-level-rise resilience now match no topic at all ... Whoever next reads the climate-change ladder should decide whether they belong there.'",
+  "question_before": "",
+  "question_after": "",
+  "hold_out": []
+ },
+ {
+  "case": "F17",
+  "kind": "candidate",
+  "topic": "Short-Term Rental Regulation",
+  "description": "Skill worked example: title 'Short-Term Rental Regulation', question 'How should government regulate short-term rental properties like Airbnb?'",
+  "question_before": "",
+  "question_after": "",
+  "hold_out": []
+ },
+ {
+  "case": "F18",
+  "kind": "candidate",
+  "topic": "Parental notification draft A1 v2 (education-gender-identity)",
+  "description": "Draft question: 'When a student wants to use a different name or gender identity at school, who decides whether parents are told?' Parked 2026-10-14, not dropped; rung 5 widening ruled (A1 v2.1).",
+  "question_before": "",
+  "question_after": "",
+  "hold_out": []
+ }
+]

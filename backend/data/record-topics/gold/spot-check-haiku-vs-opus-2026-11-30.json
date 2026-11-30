@@ -1,0 +1,343 @@
+{
+  "codedBy": "claude-haiku-5-5",
+  "ref": "claude-opus-5-5",
+  "since": "2026-11-30T06:00Z",
+  "tally": {
+    "all": {
+      "tp": 270,
+      "m": 315,
+      "r": 311,
+      "n": 300,
+      "exact": 255
+    },
+    "state": {
+      "tp": 270,
+      "m": 315,
+      "r": 311,
+      "n": 300,
+      "exact": 255
+    }
+  },
+  "kinds": {
+    "codedCeremonialRefPolicy": 2,
+    "codedPolicyRefCeremonial": 0,
+    "errors": 0
+  },
+  "misses": [
+    {
+      "jurisdiction": "michigan",
+      "number": "SB0428",
+      "title": "Juveniles: other; juvenile fines, fees, and costs; eliminate. Amends secs. 2f, 18, 28 & 29, ch. XIIA of 1939 P",
+      "claude-haiku-5-5": "judicial-access-to-justice",
+      "claude-opus-5-5": "judicial-criminal-justice"
+    },
+    {
+      "jurisdiction": "texas",
+      "number": "SB456",
+      "title": "Relating to the adoption of a healthy and safe school water plan by public schools.",
+      "claude-haiku-5-5": "cat:Environment and Climate Policy",
+      "claude-opus-5-5": "cat:Education and Schools"
+    },
+    {
+      "jurisdiction": "massachusetts",
+      "number": "H2303",
+      "title": "Concerning the Massachusetts probation service",
+      "claude-haiku-5-5": "cat:Judicial & Legal",
+      "claude-opus-5-5": "NONE"
+    },
+    {
+      "jurisdiction": "minnesota",
+      "number": "SF2486",
+      "title": "School library aid allowable uses modifications",
+      "claude-haiku-5-5": "education-library-books",
+      "claude-opus-5-5": "education-school-budget"
+    },
+    {
+      "jurisdiction": "florida",
+      "number": "H1045",
+      "title": "Education",
+      "claude-haiku-5-5": "education-school-budget",
+      "claude-opus-5-5": "education-school-budget, school-vouchers"
+    },
+    {
+      "jurisdiction": "hawaii",
+      "number": "SB1266",
+      "title": "Relating To Burial Sites.",
+      "claude-haiku-5-5": "NONE",
+      "claude-opus-5-5": "cat:Environment and Climate Policy"
+    },
+    {
+      "jurisdiction": "colorado",
+      "number": "HB1246",
+      "title": "Consumer-Regulated Electric Utilities",
+      "claude-haiku-5-5": "climate-change",
+      "claude-opus-5-5": "cat:Economic Policy and Labor"
+    },
+    {
+      "jurisdiction": "pennsylvania",
+      "number": "HR415",
+      "title": "Directing the Joint State Government Commission to conduct a study on trauma-informed care training provided t",
+      "claude-haiku-5-5": "public-safety-approach",
+      "claude-opus-5-5": "cat:Public Safety and Law Enforcement"
+    },
+    {
+      "jurisdiction": "michigan",
+      "number": "HB4769",
+      "title": "Mental health: other; certain references in the mental health code; make gender neutral. Amends sec. 800 of 19",
+      "claude-haiku-5-5": "cat:Civil Rights and Social Policy",
+      "claude-opus-5-5": "same-sex-marriage"
+    },
+    {
+      "jurisdiction": "minnesota",
+      "number": "HF2933",
+      "title": "Property tax provisions modified, and levy authority authorized for soil and water conservation districts.",
+      "claude-haiku-5-5": "taxes",
+      "claude-opus-5-5": "taxes, cat:Environment and Climate Policy"
+    },
+    {
+      "jurisdiction": "wisconsin",
+      "number": "AB506",
+      "title": "Authorizing electors to vote in the primary of more than one political party. (FE)",
+      "claude-haiku-5-5": "voting-rights",
+      "claude-opus-5-5": "ranked-choice-voting"
+    },
+    {
+      "jurisdiction": "north dakota",
+      "number": "HB1150",
+      "title": "An exception to membership in the teachers' fund for retirement for retired military personnel.",
+      "claude-haiku-5-5": "cat:Economic Policy and Labor",
+      "claude-opus-5-5": "cat:Education and Schools"
+    },
+    {
+      "jurisdiction": "minnesota",
+      "number": "HF211",
+      "title": "Indigenous Peoples Day school observance required, and Indigenous Peoples Day established as state holiday and",
+      "claude-haiku-5-5": "civil-rights, cat:Education and Schools",
+      "claude-opus-5-5": "cat:Civil Rights and Social Policy"
+    },
+    {
+      "jurisdiction": "north carolina",
+      "number": "H356",
+      "title": "Full Repeal of HB2",
+      "claude-haiku-5-5": "civil-rights, education-gender-identity",
+      "claude-opus-5-5": "civil-rights"
+    },
+    {
+      "jurisdiction": "florida",
+      "number": "H1511",
+      "title": "Panelized Construction",
+      "claude-haiku-5-5": "residential-zoning",
+      "claude-opus-5-5": "cat:Economic Policy and Labor"
+    },
+    {
+      "jurisdiction": "maine",
+      "number": "LD776",
+      "title": "An Act to Provide Free School Lunches to Special Purpose Private Schools That Receive Students from the Public",
+      "claude-haiku-5-5": "school-vouchers",
+      "claude-opus-5-5": "cat:Education and Schools"
+    },
+    {
+      "jurisdiction": "hawaii",
+      "number": "SB2455",
+      "title": "Relating To Commuting.",
+      "claude-haiku-5-5": "transportation-priorities",
+      "claude-opus-5-5": "NONE"
+    },
+    {
+      "jurisdiction": "michigan",
+      "number": "SB0581",
+      "title": "Individual income tax: revenue distributions; deposit into the good jobs for Michigan fund; revise to reflect ",
+      "claude-haiku-5-5": "economic-development, taxes",
+      "claude-opus-5-5": "NONE"
+    },
+    {
+      "jurisdiction": "california",
+      "number": "AJR2",
+      "title": "Sikh genocide.",
+      "claude-haiku-5-5": "CEREMONIAL",
+      "claude-opus-5-5": "cat:Foreign Policy and National Security"
+    },
+    {
+      "jurisdiction": "north dakota",
+      "number": "HB1057",
+      "title": "Statements of full consideration, notice of township and city equalization meetings, the definition of snuff, ",
+      "claude-haiku-5-5": "taxes",
+      "claude-opus-5-5": "NONE"
+    },
+    {
+      "jurisdiction": "south carolina",
+      "number": "H3158",
+      "title": "Utility terrain vehicles",
+      "claude-haiku-5-5": "NONE",
+      "claude-opus-5-5": "cat:Public Safety and Law Enforcement"
+    },
+    {
+      "jurisdiction": "maryland",
+      "number": "HB694",
+      "title": "Public Schools - Individuals With Disabilities - Accessibility and Emergency Planning",
+      "claude-haiku-5-5": "cat:Education and Schools, cat:Civil Rights and Social Policy",
+      "claude-opus-5-5": "cat:Education and Schools"
+    },
+    {
+      "jurisdiction": "ohio",
+      "number": "HB537",
+      "title": "Regulate midwifery, birth centers; designate Day of the Midwife",
+      "claude-haiku-5-5": "healthcare",
+      "claude-opus-5-5": "cat:Healthcare and Social Safety Nets"
+    },
+    {
+      "jurisdiction": "kansas",
+      "number": "HB2265",
+      "title": "Designating the polka as the state dance.",
+      "claude-haiku-5-5": "CEREMONIAL",
+      "claude-opus-5-5": "NONE"
+    },
+    {
+      "jurisdiction": "colorado",
+      "number": "HB1403",
+      "title": "Information Technology Depreciation Lease Payments",
+      "claude-haiku-5-5": "taxes",
+      "claude-opus-5-5": "NONE"
+    },
+    {
+      "jurisdiction": "washington",
+      "number": "SB6052",
+      "title": "Concerning petroleum products supply and pricing.",
+      "claude-haiku-5-5": "cat:Economic Policy and Labor",
+      "claude-opus-5-5": "fossil-fuels"
+    },
+    {
+      "jurisdiction": "ohio",
+      "number": "HB558",
+      "title": "Require food service operations to denote certain allergens",
+      "claude-haiku-5-5": "cat:Economic Policy and Labor",
+      "claude-opus-5-5": "cat:Healthcare and Social Safety Nets"
+    },
+    {
+      "jurisdiction": "nevada",
+      "number": "AB475",
+      "title": "Makes appropriations to Clark County, the City of Reno and the Nevada Rural Housing Authority for eviction div",
+      "claude-haiku-5-5": "housing, rent-regulation",
+      "claude-opus-5-5": "rent-regulation"
+    },
+    {
+      "jurisdiction": "kentucky",
+      "number": "SB174",
+      "title": "AN ACT relating to the supervision of pharmacy technicians.",
+      "claude-haiku-5-5": "cat:Economic Policy and Labor",
+      "claude-opus-5-5": "cat:Healthcare and Social Safety Nets"
+    },
+    {
+      "jurisdiction": "michigan",
+      "number": "SB0460",
+      "title": "Traffic control: driver license; mobile enhanced driver license or mobile enhanced official state personal ide",
+      "claude-haiku-5-5": "NONE",
+      "claude-opus-5-5": "cat:Technology, Data, and Innovation"
+    },
+    {
+      "jurisdiction": "south dakota",
+      "number": "SB40",
+      "title": "Revise the compliance requirements for limitations on foreign ownership of agricultural land.",
+      "claude-haiku-5-5": "cat:Economic Policy and Labor",
+      "claude-opus-5-5": "cat:Foreign Policy and National Security"
+    },
+    {
+      "jurisdiction": "alaska",
+      "number": "HB150",
+      "title": "Residential Building Code",
+      "claude-haiku-5-5": "NONE",
+      "claude-opus-5-5": "cat:Economic Policy and Labor"
+    },
+    {
+      "jurisdiction": "michigan",
+      "number": "HB4104",
+      "title": "Health occupations: occupational therapists; licensure process for occupational therapists; modify to incorpor",
+      "claude-haiku-5-5": "healthcare",
+      "claude-opus-5-5": "cat:Economic Policy and Labor"
+    },
+    {
+      "jurisdiction": "texas",
+      "number": "SB2353",
+      "title": "Relating to appeals to justice courts of certain appraisal review board orders.",
+      "claude-haiku-5-5": "cat:Judicial & Legal",
+      "claude-opus-5-5": "judicial-access-to-justice, taxes"
+    },
+    {
+      "jurisdiction": "wisconsin",
+      "number": "SB845",
+      "title": "Standard industrial classification codes for linen supply and industrial launderers and modifying the manufact",
+      "claude-haiku-5-5": "economic-development",
+      "claude-opus-5-5": "taxes"
+    },
+    {
+      "jurisdiction": "california",
+      "number": "AB121",
+      "title": "Developmental services.",
+      "claude-haiku-5-5": "medicare/aid, healthcare",
+      "claude-opus-5-5": "cat:Healthcare and Social Safety Nets"
+    },
+    {
+      "jurisdiction": "washington",
+      "number": "SB6180",
+      "title": "Removing qualifiers related to the presumption of occupational disease for heart problems.",
+      "claude-haiku-5-5": "healthcare",
+      "claude-opus-5-5": "cat:Economic Policy and Labor"
+    },
+    {
+      "jurisdiction": "north dakota",
+      "number": "SB2383",
+      "title": "The carbon dioxide pipeline tax exemption; and to provide an effective date.",
+      "claude-haiku-5-5": "climate-change, taxes",
+      "claude-opus-5-5": "fossil-fuels, taxes"
+    },
+    {
+      "jurisdiction": "missouri",
+      "number": "HB112",
+      "title": "Requires public schools to provide free breakfasts and lunches to all students attending classes in such schoo",
+      "claude-haiku-5-5": "cat:Healthcare and Social Safety Nets, cat:Education and Schools",
+      "claude-opus-5-5": "cat:Education and Schools"
+    },
+    {
+      "jurisdiction": "tennessee",
+      "number": "SB1593",
+      "title": "AN ACT to amend Tennessee Code Annotated, Section 67-7-207, relative to mineral severance tax.",
+      "claude-haiku-5-5": "taxes",
+      "claude-opus-5-5": "NONE"
+    },
+    {
+      "jurisdiction": "minnesota",
+      "number": "SF26",
+      "title": "Alternative wetland mitigation options establishment in greater than 80 percent areas",
+      "claude-haiku-5-5": "cat:Environment and Climate Policy",
+      "claude-opus-5-5": "local-environment"
+    },
+    {
+      "jurisdiction": "north carolina",
+      "number": "H1161",
+      "title": "Omnibus Artificial Intelligence Protections",
+      "claude-haiku-5-5": "ai-regulation",
+      "claude-opus-5-5": "ai-regulation, education-ai"
+    },
+    {
+      "jurisdiction": "oregon",
+      "number": "HB2807",
+      "title": "Relating to the liability of the Psychiatric Security Review Board.",
+      "claude-haiku-5-5": "cat:Healthcare and Social Safety Nets",
+      "claude-opus-5-5": "cat:Judicial & Legal"
+    },
+    {
+      "jurisdiction": "maryland",
+      "number": "HB1640",
+      "title": "Energy-Related Programs, Surcharges, and Taxes (Maryland Energy Savings Guarantee Act)",
+      "claude-haiku-5-5": "climate-change, taxes",
+      "claude-opus-5-5": "climate-change"
+    },
+    {
+      "jurisdiction": "maine",
+      "number": "LD413",
+      "title": "An Act Regarding Disclosure by Sellers of Residential Real Property of Notices of Shoreland Zoning Ordinance V",
+      "claude-haiku-5-5": "local-environment",
+      "claude-opus-5-5": "cat:Economic Policy and Labor"
+    }
+  ]
+}

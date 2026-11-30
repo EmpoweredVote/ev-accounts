@@ -134,9 +134,15 @@ describe('amendmentKey', () => {
   });
 });
 
-type Sdata = { own?: any[] | Error; rolls?: any[]; others?: any[]; tags?: any[] };
+// tags: CA_0440 rows ({bill_id, tags}), served while the subject tables do not exist (the subject query gets 42P01).
+// subjectTags: rows of the subject query ({bill_id, ceremonial, items}); when set, the subject tables exist.
+type Sdata = { own?: any[] | Error; rolls?: any[]; others?: any[]; tags?: any[]; subjectTags?: any[] };
 function sponsorshipsData(d: Sdata) {
   mockQuery.mockImplementation(async (sql: string) => {
+    if (sql.includes('bill_subject_tags')) {
+      if (d.subjectTags) return { rows: d.subjectTags };
+      throw Object.assign(new Error('relation "essentials.bill_subject_tags" does not exist'), { code: '42P01' });
+    }
     if (sql.includes('bill_record_class')) return { rows: d.tags ?? [] };
     if (sql.includes('local_record_source_documents')) {
       if (d.own instanceof Error) throw d.own;
@@ -164,10 +170,36 @@ describe('getCouncilSponsorshipsByPolitician', () => {
     const out = await getCouncilSponsorshipsByPolitician(PID);
     const byBill = Object.fromEntries(out.items.map((i) => [i.bill_id, i.topic_tags]));
     expect(byBill).toEqual({ b1: ['topic-uuid', 'Healthcare and Social Safety Nets'], b2: [], b3: null });
-    const tagCall = mockQuery.mock.calls.find(([sql]) => String(sql).includes('bill_record_class'))!;
+    expect(Object.fromEntries(out.items.map((i) => [i.bill_id, i.subjects]))).toEqual({ b1: null, b2: null, b3: null });
+    const tagCall = mockQuery.mock.calls.find(([sql]) => String(sql).includes('bill_topic_tags'))!;
     expect(String(tagCall[0])).toContain("k.status = 'published'");
     expect(String(tagCall[0])).toContain("t.status = 'published'");
     expect([...(tagCall[1] as any[])[0]].sort()).toEqual(['b1', 'b2', 'b3']);
+  });
+
+  it('once the subject tables exist, serves subjects and derives topic_tags from them (design §9b)', async () => {
+    const hc = 'Healthcare and Social Safety Nets';
+    sponsorshipsData({
+      own: [own({ bill_id: 'b1' }), own({ bill_id: 'b2' }), own({ bill_id: 'b3' })],
+      subjectTags: [
+        { bill_id: 'b1', ceremonial: false, items: [
+          { key: 'healthcare', label: 'Healthcare', category: hc, topic_ids: ['topic-uuid'], topic_categories: [hc] },
+          { key: 'public-health', label: 'Public health', category: hc, topic_ids: [], topic_categories: [] },
+        ] },
+        { bill_id: 'b2', ceremonial: true, items: [] },
+      ],
+    });
+    const out = await getCouncilSponsorshipsByPolitician(PID);
+    const byBill = Object.fromEntries(out.items.map((i) => [i.bill_id, [i.topic_tags, i.subjects]]));
+    expect(byBill).toEqual({
+      b1: [['topic-uuid'], [{ key: 'healthcare', label: 'Healthcare', category: hc }, { key: 'public-health', label: 'Public health', category: hc }]],
+      b2: [[], []],
+      b3: [null, null],
+    });
+    expect(mockQuery.mock.calls.some(([sql]) => String(sql).includes('bill_topic_tags'))).toBe(false);
+    const call = mockQuery.mock.calls.find(([sql]) => String(sql).includes('bill_subject_tags'))!;
+    expect(String(call[0])).toContain("k.status = 'published'");
+    expect(String(call[0])).toContain("t.status = 'published'");
   });
 
   it('lists a withdrawn item with status Withdrawn', async () => {

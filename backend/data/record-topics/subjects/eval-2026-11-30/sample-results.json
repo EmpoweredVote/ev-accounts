@@ -1,0 +1,198 @@
+{
+ "buckets": {
+  "v2-haiku": {
+   "federal": {
+    "has-subject": 26,
+    "none": 8,
+    "other-only": 34,
+    "ceremonial": 7
+   },
+   "all": {
+    "has-subject": 95,
+    "other-only": 115,
+    "none": 59,
+    "ceremonial": 31
+   },
+   "state": {
+    "other-only": 61,
+    "has-subject": 42,
+    "none": 24,
+    "ceremonial": 23
+   },
+   "council": {
+    "none": 27,
+    "other-only": 20,
+    "ceremonial": 1,
+    "has-subject": 27
+   }
+  },
+  "v2-opus": {
+   "council": {
+    "none": 30,
+    "ceremonial": 1,
+    "has-subject": 30,
+    "other-only": 14
+   },
+   "all": {
+    "none": 63,
+    "has-subject": 95,
+    "other-only": 110,
+    "ceremonial": 32
+   },
+   "state": {
+    "has-subject": 39,
+    "other-only": 63,
+    "ceremonial": 23,
+    "none": 25
+   },
+   "federal": {
+    "other-only": 33,
+    "has-subject": 26,
+    "none": 8,
+    "ceremonial": 8
+   }
+  },
+  "draft-haiku": {
+   "state": {
+    "ceremonial": 24,
+    "has-subject": 97,
+    "other-only": 11,
+    "none": 18
+   },
+   "all": {
+    "ceremonial": 33,
+    "has-subject": 210,
+    "none": 41,
+    "other-only": 16
+   },
+   "council": {
+    "has-subject": 59,
+    "none": 12,
+    "ceremonial": 2,
+    "other-only": 2
+   },
+   "federal": {
+    "has-subject": 54,
+    "none": 11,
+    "ceremonial": 7,
+    "other-only": 3
+   }
+  },
+  "draft-opus": {
+   "state": {
+    "ceremonial": 23,
+    "has-subject": 94,
+    "other-only": 15,
+    "none": 18
+   },
+   "all": {
+    "ceremonial": 32,
+    "has-subject": 208,
+    "none": 36,
+    "other-only": 24
+   },
+   "council": {
+    "has-subject": 61,
+    "none": 9,
+    "ceremonial": 1,
+    "other-only": 4
+   },
+   "federal": {
+    "has-subject": 53,
+    "other-only": 5,
+    "none": 9,
+    "ceremonial": 8
+   }
+  }
+ },
+ "agreement": {
+  "v2-label": {
+   "state": {
+    "n": 150,
+    "exact": 0.867,
+    "jaccard": 0.796
+   },
+   "all": {
+    "n": 300,
+    "exact": 0.797,
+    "jaccard": 0.71
+   },
+   "council": {
+    "n": 75,
+    "exact": 0.72,
+    "jaccard": 0.635
+   },
+   "federal": {
+    "n": 75,
+    "exact": 0.733,
+    "jaccard": 0.627
+   }
+  },
+  "v2-category": {
+   "state": {
+    "n": 150,
+    "exact": 0.893,
+    "jaccard": 0.834
+   },
+   "all": {
+    "n": 300,
+    "exact": 0.853,
+    "jaccard": 0.784
+   },
+   "council": {
+    "n": 75,
+    "exact": 0.813,
+    "jaccard": 0.73
+   },
+   "federal": {
+    "n": 75,
+    "exact": 0.813,
+    "jaccard": 0.745
+   }
+  },
+  "draft-label": {
+   "state": {
+    "n": 150,
+    "exact": 0.84,
+    "jaccard": 0.772
+   },
+   "all": {
+    "n": 300,
+    "exact": 0.817,
+    "jaccard": 0.744
+   },
+   "council": {
+    "n": 75,
+    "exact": 0.787,
+    "jaccard": 0.705
+   },
+   "federal": {
+    "n": 75,
+    "exact": 0.8,
+    "jaccard": 0.729
+   }
+  },
+  "draft-category": {
+   "state": {
+    "n": 150,
+    "exact": 0.907,
+    "jaccard": 0.869
+   },
+   "all": {
+    "n": 300,
+    "exact": 0.88,
+    "jaccard": 0.819
+   },
+   "council": {
+    "n": 75,
+    "exact": 0.853,
+    "jaccard": 0.764
+   },
+   "federal": {
+    "n": 75,
+    "exact": 0.853,
+    "jaccard": 0.783
+   }
+  }
+ }
+}

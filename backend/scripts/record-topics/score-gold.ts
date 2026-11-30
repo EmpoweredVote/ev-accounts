@@ -12,9 +12,10 @@
 import fs from 'node:fs';
 
 type Labels = Set<string>;
-const labels = (c: { ceremonial?: boolean; none?: boolean; topics?: string[]; categories?: string[] }): Labels => {
+// A model file coded with the subject list (RECORD_TOPICS_VOCAB=subjects) carries `subjects` instead of `topics`.
+const labels = (c: { ceremonial?: boolean; none?: boolean; topics?: string[]; subjects?: string[]; categories?: string[] }): Labels => {
   if (c.ceremonial) return new Set(['CEREMONIAL']);
-  const s = new Set<string>([...(c.topics ?? []), ...(c.categories ?? []).map((t) => `cat:${t}`)]);
+  const s = new Set<string>([...(c.topics ?? []), ...(c.subjects ?? []), ...(c.categories ?? []).map((t) => `cat:${t}`)]);
   return s.size ? s : new Set(['NONE']);
 };
 
