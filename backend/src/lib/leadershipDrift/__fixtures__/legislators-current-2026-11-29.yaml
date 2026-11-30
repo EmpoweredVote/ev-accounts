@@ -1,0 +1,947 @@
+# Trimmed from unitedstates/congress-legislators legislators-current.yaml (main, read 2026-11-29):
+# only people with leadership_roles; only id.bioguide, name, the latest term (type, state, party, caucus) and leadership_roles kept.
+- id:
+    bioguide: K000367
+  name:
+    first: Amy
+    middle: Jean
+    last: Klobuchar
+    official_full: Amy Klobuchar
+  terms:
+    - type: sen
+      state: MN
+      party: Democrat
+  leadership_roles:
+    - title: Senate Democratic Steering Committee Chair
+      chamber: senate
+      start: '2019-01-03'
+      end: '2021-01-03'
+    - title: Senate Democratic Steering Committee Chair
+      chamber: senate
+      start: '2021-01-03'
+      end: '2023-01-03'
+    - title: Senate Democratic Steering Committee Chair
+      chamber: senate
+      start: '2023-01-03'
+      end: '2025-01-03'
+    - title: Senate Democratic Steering Committee Chair
+      chamber: senate
+      start: '2025-01-03'
+- id:
+    bioguide: S000033
+  name:
+    first: Bernard
+    last: Sanders
+    nickname: Bernie
+    official_full: Bernard Sanders
+  terms:
+    - type: sen
+      state: VT
+      party: Independent
+      caucus: Democrat
+  leadership_roles:
+    - title: Senate Democratic Outreach Chair
+      chamber: senate
+      start: '2023-01-03'
+      end: '2025-01-03'
+    - title: Senate Democratic Outreach Chair
+      chamber: senate
+      start: '2025-01-03'
+- id:
+    bioguide: B001261
+  name:
+    first: John
+    middle: A.
+    last: Barrasso
+    official_full: John Barrasso
+  terms:
+    - type: sen
+      state: WY
+      party: Republican
+  leadership_roles:
+    - title: Senate Republican Conference Chair
+      chamber: senate
+      start: '2019-01-03'
+      end: '2021-01-03'
+    - title: Senate Republican Conference Chair
+      chamber: senate
+      start: '2021-01-03'
+      end: '2023-01-03'
+    - title: Senate Republican Conference Chair
+      chamber: senate
+      start: '2023-01-03'
+      end: '2025-01-03'
+    - title: Senate Majority Whip
+      chamber: senate
+      start: '2025-01-03'
+- id:
+    bioguide: C001056
+  name:
+    first: John
+    last: Cornyn
+    official_full: John Cornyn
+  terms:
+    - type: sen
+      state: TX
+      party: Republican
+  leadership_roles:
+    - title: Senate Minority Whip
+      chamber: senate
+      start: '2013-01-03'
+      end: '2015-01-03'
+    - title: Senate Majority Whip
+      chamber: senate
+      start: '2015-01-03'
+      end: '2017-01-03'
+    - title: Senate Majority Whip
+      chamber: senate
+      start: '2017-01-03'
+      end: '2019-01-03'
+- id:
+    bioguide: D000563
+  name:
+    first: Richard
+    middle: J.
+    last: Durbin
+    official_full: Richard J. Durbin
+  terms:
+    - type: sen
+      state: IL
+      party: Democrat
+  leadership_roles:
+    - title: Senate Minority Whip
+      chamber: senate
+      start: '2005-01-04'
+      end: '2007-01-03'
+    - title: Senate Majority Whip
+      chamber: senate
+      start: '2007-01-04'
+      end: '2009-01-06'
+    - title: Senate Majority Whip
+      chamber: senate
+      start: '2009-01-06'
+      end: '2011-01-05'
+    - title: Senate Majority Whip
+      chamber: senate
+      start: '2011-01-05'
+      end: '2013-01-03'
+    - title: Senate Majority Whip
+      chamber: senate
+      start: '2013-01-03'
+      end: '2015-01-03'
+    - title: Senate Minority Whip
+      chamber: senate
+      start: '2015-01-03'
+      end: '2017-01-03'
+    - title: Senate Minority Whip
+      chamber: senate
+      start: '2017-01-03'
+      end: '2019-01-03'
+    - title: Senate Minority Whip
+      chamber: senate
+      start: '2019-01-03'
+      end: '2021-01-03'
+    - title: Senate Minority Whip
+      chamber: senate
+      start: '2021-01-03'
+      end: '2021-01-20'
+    - title: Senate Majority Whip
+      chamber: senate
+      start: '2021-01-20'
+      end: '2023-01-03'
+    - title: Senate Majority Whip
+      chamber: senate
+      start: '2023-01-03'
+      end: '2025-01-03'
+    - title: Senate Minority Whip
+      chamber: senate
+      start: '2025-01-03'
+- id:
+    bioguide: M000355
+  name:
+    first: Mitch
+    last: McConnell
+    official_full: Mitch McConnell
+  terms:
+    - type: sen
+      state: KY
+      party: Republican
+  leadership_roles:
+    - title: Senate Minority Leader
+      chamber: senate
+      start: '2007-01-04'
+      end: '2009-01-06'
+    - title: Senate Minority Leader
+      chamber: senate
+      start: '2009-01-06'
+      end: '2011-01-05'
+    - title: Senate Minority Leader
+      chamber: senate
+      start: '2011-01-05'
+      end: '2013-01-03'
+    - title: Senate Minority Leader
+      chamber: senate
+      start: '2013-01-03'
+      end: '2015-01-03'
+    - title: Senate Majority Leader
+      chamber: senate
+      start: '2015-01-03'
+      end: '2017-01-03'
+    - title: Senate Majority Leader
+      chamber: senate
+      start: '2017-01-03'
+      end: '2019-01-03'
+    - title: Senate Majority Leader
+      chamber: senate
+      start: '2019-01-03'
+      end: '2021-01-03'
+    - title: Senate Majority Leader
+      chamber: senate
+      start: '2021-01-03'
+      end: '2021-01-20'
+    - title: Senate Minority Leader
+      chamber: senate
+      start: '2021-01-20'
+      end: '2023-01-03'
+    - title: Senate Minority Leader
+      chamber: senate
+      start: '2023-01-03'
+      end: '2025-01-03'
+- id:
+    bioguide: W000805
+  name:
+    first: Mark
+    middle: R.
+    last: Warner
+    official_full: Mark R. Warner
+  terms:
+    - type: sen
+      state: VA
+      party: Democrat
+  leadership_roles:
+    - title: Senate Democratic Conference Vice Chair
+      chamber: senate
+      start: '2023-01-03'
+      end: '2025-01-03'
+    - title: Senate Democratic Conference Vice Chair
+      chamber: senate
+      start: '2025-01-03'
+- id:
+    bioguide: B001230
+  name:
+    first: Tammy
+    last: Baldwin
+    official_full: Tammy Baldwin
+  terms:
+    - type: sen
+      state: WI
+      party: Democrat
+  leadership_roles:
+    - title: Senate Democratic Conference Secretary
+      chamber: senate
+      start: '2021-01-03'
+      end: '2023-01-03'
+    - title: Senate Democratic Conference Secretary
+      chamber: senate
+      start: '2023-01-03'
+      end: '2025-01-03'
+    - title: Senate Democratic Conference Secretary
+      chamber: senate
+      start: '2025-01-03'
+- id:
+    bioguide: C001047
+  name:
+    first: Shelley
+    middle: Moore
+    last: Capito
+    official_full: Shelley Moore Capito
+  terms:
+    - type: sen
+      state: WV
+      party: Republican
+  leadership_roles:
+    - title: Senate Republican Conference Vice Chair
+      chamber: senate
+      start: '2023-01-03'
+      end: '2025-01-03'
+    - title: Senate Republican Policy Committee Chair
+      chamber: senate
+      start: '2025-01-03'
+- id:
+    bioguide: C000537
+  name:
+    first: James
+    middle: E.
+    last: Clyburn
+    nickname: Jim
+    official_full: James E. Clyburn
+  terms:
+    - type: rep
+      state: SC
+      party: Democrat
+  leadership_roles:
+    - title: House Majority Whip
+      chamber: house
+      start: '2019-01-03'
+      end: '2021-01-03'
+    - title: House Majority Whip
+      chamber: house
+      start: '2021-01-03'
+      end: '2023-01-03'
+    - title: Assistant House Minority Leader
+      chamber: house
+      start: '2021-01-03'
+      end: '2024-03-20'
+- id:
+    bioguide: G000386
+  name:
+    first: Charles
+    middle: E.
+    last: Grassley
+    nickname: Chuck
+    official_full: Chuck Grassley
+  terms:
+    - type: sen
+      state: IA
+      party: Republican
+  leadership_roles:
+    - title: President Pro Tempore of the Senate
+      chamber: senate
+      start: '2019-01-03'
+      end: '2021-01-03'
+    - title: President Pro Tempore of the Senate
+      chamber: senate
+      start: '2021-01-03'
+      end: '2021-01-20'
+    - title: President Pro Tempore of the Senate
+      chamber: senate
+      start: '2025-01-03'
+- id:
+    bioguide: H000874
+  name:
+    first: Steny
+    middle: H.
+    last: Hoyer
+    official_full: Steny H. Hoyer
+  terms:
+    - type: rep
+      state: MD
+      party: Democrat
+  leadership_roles:
+    - title: House Minority Whip
+      chamber: house
+      start: '2003-01-07'
+      end: '2005-01-03'
+    - title: House Minority Whip
+      chamber: house
+      start: '2005-01-04'
+      end: '2007-01-03'
+    - title: House Minority Whip
+      chamber: house
+      start: '2011-01-05'
+      end: '2013-01-03'
+    - title: House Minority Whip
+      chamber: house
+      start: '2013-01-03'
+      end: '2015-01-03'
+    - title: House Minority Whip
+      chamber: house
+      start: '2015-01-06'
+      end: '2017-01-03'
+    - title: House Minority Whip
+      chamber: house
+      start: '2017-01-03'
+      end: '2019-01-03'
+    - title: House Majority Leader
+      chamber: house
+      start: '2019-01-03'
+      end: '2021-01-03'
+    - title: House Majority Leader
+      chamber: house
+      start: '2021-01-03'
+      end: '2023-01-03'
+- id:
+    bioguide: L000575
+  name:
+    first: James
+    last: Lankford
+    official_full: James Lankford
+  terms:
+    - type: sen
+      state: OK
+      party: Republican
+  leadership_roles:
+    - title: Senate Republican Conference Vice Chair
+      chamber: senate
+      start: '2025-01-03'
+- id:
+    bioguide: L000570
+  name:
+    first: Ben
+    middle: Ray
+    last: Luján
+    official_full: Ben Ray Luján
+  terms:
+    - type: sen
+      state: NM
+      party: Democrat
+  leadership_roles:
+    - title: Assistant Speaker of the House
+      chamber: house
+      start: '2019-01-03'
+      end: '2021-01-03'
+- id:
+    bioguide: M001169
+  name:
+    first: Christopher
+    middle: S.
+    last: Murphy
+    official_full: Christopher Murphy
+  terms:
+    - type: sen
+      state: CT
+      party: Democrat
+  leadership_roles:
+    - title: Senate Democratic Conference Deputy Secretary
+      chamber: senate
+      start: '2025-01-03'
+- id:
+    bioguide: M001111
+  name:
+    first: Patty
+    last: Murray
+    official_full: Patty Murray
+  terms:
+    - type: sen
+      state: WA
+      party: Democrat
+  leadership_roles:
+    - title: Assistant Senate Minority Leader
+      chamber: senate
+      start: '2019-01-03'
+      end: '2021-01-03'
+    - title: Assistant Senate Minority Leader
+      chamber: senate
+      start: '2021-01-03'
+      end: '2021-01-20'
+    - title: Assistant Senate Majority Leader
+      chamber: senate
+      start: '2021-01-20'
+      end: '2023-01-03'
+    - title: President Pro Tempore of the Senate
+      chamber: senate
+      start: '2021-01-03'
+      end: '2025-01-03'
+- id:
+    bioguide: P000197
+  name:
+    first: Nancy
+    last: Pelosi
+    official_full: Nancy Pelosi
+  terms:
+    - type: rep
+      state: CA
+      party: Democrat
+  leadership_roles:
+    - title: House Minority Leader
+      chamber: house
+      start: '2011-01-05'
+      end: '2013-01-03'
+    - title: House Minority Leader
+      chamber: house
+      start: '2013-01-03'
+      end: '2015-01-03'
+    - title: House Minority Leader
+      chamber: house
+      start: '2015-01-06'
+      end: '2017-01-03'
+    - title: House Minority Leader
+      chamber: house
+      start: '2017-01-03'
+      end: '2019-01-03'
+    - title: Speaker of the House
+      chamber: house
+      start: '2019-01-03'
+      end: '2021-01-03'
+    - title: Speaker of the House
+      chamber: house
+      start: '2021-01-03'
+      end: '2023-01-03'
+- id:
+    bioguide: S001176
+  name:
+    first: Steve
+    middle: Joseph
+    last: Scalise
+    official_full: Steve Scalise
+  terms:
+    - type: rep
+      state: LA
+      party: Republican
+  leadership_roles:
+    - title: House Majority Whip
+      chamber: house
+      start: '2014-08-01'
+      end: '2015-01-03'
+    - title: House Majority Whip
+      chamber: house
+      start: '2015-01-06'
+      end: '2017-01-03'
+    - title: House Majority Whip
+      chamber: house
+      start: '2017-01-03'
+      end: '2019-01-03'
+    - title: House Minority Whip
+      chamber: house
+      start: '2019-01-03'
+      end: '2021-01-03'
+    - title: House Minority Whip
+      chamber: house
+      start: '2021-01-03'
+      end: '2023-01-03'
+    - title: House Majority Leader
+      chamber: house
+      start: '2023-01-03'
+      end: '2025-01-03'
+    - title: House Majority Leader
+      chamber: house
+      start: '2025-01-03'
+- id:
+    bioguide: S000148
+  name:
+    first: Charles
+    middle: E.
+    nickname: Chuck
+    last: Schumer
+    official_full: Charles E. Schumer
+  terms:
+    - type: sen
+      state: NY
+      party: Democrat
+  leadership_roles:
+    - title: Senate Minority Leader
+      chamber: senate
+      start: '2017-01-03'
+      end: '2019-01-03'
+    - title: Senate Minority Leader
+      chamber: senate
+      start: '2019-01-03'
+      end: '2021-01-03'
+    - title: Senate Minority Leader
+      chamber: senate
+      start: '2021-01-03'
+      end: '2021-01-20'
+    - title: Senate Majority Leader
+      chamber: senate
+      start: '2021-01-20'
+      end: '2023-01-03'
+    - title: Senate Majority Leader
+      chamber: senate
+      start: '2023-01-03'
+      end: '2025-01-03'
+    - title: Senate Minority Leader
+      chamber: senate
+      start: '2025-01-03'
+- id:
+    bioguide: S001184
+  name:
+    first: Tim
+    last: Scott
+    official_full: Tim Scott
+  terms:
+    - type: sen
+      state: SC
+      party: Republican
+  leadership_roles:
+    - title: Senate Republican Committee Chair
+      chamber: senate
+      start: '2025-01-03'
+- id:
+    bioguide: T000250
+  name:
+    first: John
+    last: Thune
+    official_full: John Thune
+  terms:
+    - type: sen
+      state: SD
+      party: Republican
+  leadership_roles:
+    - title: Assistant Senate Majority Leader
+      chamber: senate
+      start: '2019-01-03'
+      end: '2021-01-03'
+    - title: Senate Majority Whip
+      chamber: senate
+      start: '2021-01-03'
+      end: '2021-01-20'
+    - title: Senate Minority Whip
+      chamber: senate
+      start: '2021-01-20'
+      end: '2023-01-03'
+    - title: Senate Minority Whip
+      chamber: senate
+      start: '2023-01-03'
+      end: '2025-01-03'
+    - title: Senate Majority Leader
+      chamber: senate
+      start: '2025-01-03'
+- id:
+    bioguide: S001194
+  name:
+    first: Brian
+    middle: Emanuel
+    last: Schatz
+    official_full: Brian Schatz
+  terms:
+    - type: sen
+      state: HI
+      party: Democrat
+  leadership_roles:
+    - title: Senate Democratic Conference Deputy Secretary
+      chamber: senate
+      start: '2023-01-03'
+      end: '2025-01-03'
+    - title: Senate Democratic Conference Deputy Secretary
+      chamber: senate
+      start: '2025-01-03'
+- id:
+    bioguide: C001095
+  name:
+    first: Tom
+    last: Cotton
+    official_full: Tom Cotton
+  terms:
+    - type: sen
+      state: AR
+      party: Republican
+  leadership_roles:
+    - title: Senate Republican Conference Chair
+      chamber: senate
+      start: '2025-01-03'
+- id:
+    bioguide: W000817
+  name:
+    first: Elizabeth
+    last: Warren
+    official_full: Elizabeth Warren
+  terms:
+    - type: sen
+      state: MA
+      party: Democrat
+  leadership_roles:
+    - title: Senate Democratic Conference Vice Chair
+      chamber: senate
+      start: '2023-01-03'
+      end: '2025-01-03'
+    - title: Senate Democratic Conference Vice Chair
+      chamber: senate
+      start: '2025-01-03'
+- id:
+    bioguide: D000618
+  name:
+    first: Steve
+    last: Daines
+    official_full: Steve Daines
+  terms:
+    - type: sen
+      state: MT
+      party: Republican
+  leadership_roles:
+    - title: Senate Republican Committee Chair
+      chamber: house
+      start: '2023-01-03'
+      end: '2025-01-03'
+- id:
+    bioguide: H001067
+  name:
+    first: Richard
+    last: Hudson
+    official_full: Richard Hudson
+  terms:
+    - type: rep
+      state: NC
+      party: Republican
+  leadership_roles:
+    - title: House Republican Conference Secretary
+      chamber: house
+      start: '2021-01-03'
+      end: '2023-01-03'
+- id:
+    bioguide: J000294
+  name:
+    first: Hakeem
+    last: Jeffries
+    middle: S.
+    official_full: Hakeem S. Jeffries
+  terms:
+    - type: rep
+      state: NY
+      party: Democrat
+  leadership_roles:
+    - title: House Democratic Caucus Chair
+      chamber: house
+      start: '2019-01-03'
+      end: '2021-01-03'
+    - title: House Democratic Caucus Chair
+      chamber: house
+      start: '2021-01-03'
+      end: '2023-01-03'
+    - title: House Minority Leader
+      chamber: house
+      start: '2023-01-03'
+      end: '2025-01-03'
+    - title: House Minority Leader
+      chamber: house
+      start: '2025-01-03'
+- id:
+    bioguide: B001288
+  name:
+    first: Cory
+    middle: Anthony
+    last: Booker
+    official_full: Cory A. Booker
+  terms:
+    - type: sen
+      state: NJ
+      party: Democrat
+  leadership_roles:
+    - title: Senate Democratic Policy & Communications Committee Vice Chair
+      chamber: senate
+      start: '2023-01-03'
+      end: '2025-01-03'
+    - title: Senate Democratic Strategic Communications Committee Chair
+      chamber: senate
+      start: '2025-01-03'
+- id:
+    bioguide: C001101
+  name:
+    first: Katherine
+    middle: M.
+    last: Clark
+    official_full: Katherine M. Clark
+  terms:
+    - type: rep
+      state: MA
+      party: Democrat
+  leadership_roles:
+    - title: Assistant Speaker of the House
+      chamber: house
+      start: '2021-01-03'
+      end: '2023-01-03'
+    - title: House Minority Whip
+      chamber: house
+      start: '2023-01-03'
+      end: '2025-01-03'
+    - title: House Minority Whip
+      chamber: house
+      start: '2025-01-03'
+- id:
+    bioguide: P000609
+  name:
+    first: Gary
+    middle: J.
+    last: Palmer
+    official_full: Gary J. Palmer
+  terms:
+    - type: rep
+      state: AL
+      party: Republican
+  leadership_roles:
+    - title: House Republican Policy Committee Chair
+      chamber: house
+      start: '2019-01-03'
+      end: '2021-01-03'
+    - title: House Republican Policy Committee Chair
+      chamber: house
+      start: '2021-01-03'
+      end: '2023-01-03'
+    - title: House Republican Policy Committee Chair
+      chamber: house
+      start: '2021-01-03'
+      end: '2025-01-03'
+- id:
+    bioguide: A000371
+  name:
+    first: Pete
+    last: Aguilar
+    official_full: Pete Aguilar
+  terms:
+    - type: rep
+      state: CA
+      party: Democrat
+  leadership_roles:
+    - title: House Democratic Caucus Vice Chair
+      chamber: house
+      start: '2021-01-03'
+      end: '2023-01-03'
+    - title: House Democratic Caucus Chair
+      chamber: house
+      start: '2023-01-03'
+      end: '2025-01-03'
+    - title: House Democratic Caucus Chair
+      chamber: house
+      start: '2025-01-03'
+- id:
+    bioguide: L000582
+  name:
+    first: Ted
+    last: Lieu
+    official_full: Ted Lieu
+  terms:
+    - type: rep
+      state: CA
+      party: Democrat
+  leadership_roles:
+    - title: House Democratic Caucus Vice Chair
+      chamber: house
+      start: '2025-01-03'
+- id:
+    bioguide: E000294
+  name:
+    first: Tom
+    last: Emmer
+    official_full: Tom Emmer
+  terms:
+    - type: rep
+      state: MN
+      party: Republican
+  leadership_roles:
+    - title: House Majority Whip
+      chamber: house
+      start: '2023-01-03'
+      end: '2025-01-03'
+    - title: House Majority Whip
+      chamber: house
+      start: '2025-01-03'
+- id:
+    bioguide: S001196
+  name:
+    first: Elise
+    middle: M.
+    last: Stefanik
+    official_full: Elise M. Stefanik
+  terms:
+    - type: rep
+      state: NY
+      party: Republican
+  leadership_roles:
+    - title: House Republican Conference Chair
+      chamber: house
+      start: '2021-05-14'
+      end: '2023-01-03'
+    - title: House Republican Conference Chair
+      chamber: house
+      start: '2023-01-03'
+      end: '2025-01-03'
+- id:
+    bioguide: E000295
+  name:
+    first: Joni
+    last: Ernst
+    official_full: Joni Ernst
+  terms:
+    - type: sen
+      state: IA
+      party: Republican
+  leadership_roles:
+    - title: Senate Republican Conference Vice Chair
+      chamber: senate
+      start: '2019-01-03'
+      end: '2021-01-03'
+    - title: Senate Republican Conference Vice Chair
+      chamber: senate
+      start: '2021-01-03'
+      end: '2023-01-03'
+    - title: Senate Republican Policy Committee Chair
+      chamber: senate
+      start: '2023-01-03'
+      end: '2025-01-03'
+- id:
+    bioguide: C001113
+  name:
+    first: Catherine
+    last: Cortez Masto
+    official_full: Catherine Cortez Masto
+  terms:
+    - type: sen
+      state: NV
+      party: Democrat
+  leadership_roles:
+    - title: Senate Democratic Outreach Vice Chair
+      chamber: senate
+      start: '2023-01-03'
+      end: '2025-01-03'
+    - title: Senate Democratic Outreach Vice Chair
+      chamber: senate
+      start: '2025-01-03'
+- id:
+    bioguide: J000299
+  name:
+    first: Mike
+    last: Johnson
+    official_full: Mike Johnson
+  terms:
+    - type: rep
+      state: LA
+      party: Republican
+  leadership_roles:
+    - title: House Republican Conference Vice Chair
+      chamber: house
+      start: '2021-01-03'
+      end: '2023-01-03'
+    - title: Speaker of the House
+      chamber: house
+      start: '2023-10-25'
+      end: '2025-01-03'
+    - title: Speaker of the House
+      chamber: house
+      start: '2025-01-03'
+- id:
+    bioguide: H001082
+  name:
+    first: Kevin
+    middle: R.
+    last: Hern
+    official_full: Kevin Hern
+  terms:
+    - type: rep
+      state: OK
+      party: Republican
+  leadership_roles:
+    - title: House Republican Policy Committee Chair
+      chamber: house
+      start: '2025-01-03'
+- id:
+    bioguide: N000191
+  name:
+    first: Joe
+    last: Neguse
+    official_full: Joe Neguse
+  terms:
+    - type: rep
+      state: CO
+      party: Democrat
+  leadership_roles:
+    - title: Assistant House Minority Leader
+      chamber: house
+      start: '2024-03-20'
+      end: '2025-01-03'
+    - title: Assistant House Minority Leader
+      chamber: house
+      start: '2025-01-03'
+- id:
+    bioguide: M001136
+  name:
+    first: Lisa
+    middle: C.
+    last: McClain
+    official_full: Lisa C. McClain
+  terms:
+    - type: rep
+      state: MI
+      party: Republican
+  leadership_roles:
+    - title: House Republican Conference Chair
+      chamber: house
+      start: '2025-01-03'

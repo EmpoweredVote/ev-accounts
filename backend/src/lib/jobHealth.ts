@@ -45,6 +45,7 @@ const DAYS = 24 * HOURS;
  *  - ev-jobs-trivia-election-detection: writes nothing on a day with zero races.
  *  - ev-jobs-legiscan: writes only when a state's dataset changed; out of session that
  *    can be weeks, so a staleness rule would cry wolf.
+ *  - ev-jobs-leadership-drift: writes only when leadership changes, so nothing proves an uneventful week ran.
  */
 const RENDER_PROOFS: Array<{ job: string; maxAgeMinutes: number; sql: string }> = [
   {
