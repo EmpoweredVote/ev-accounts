@@ -433,7 +433,8 @@ export async function getLeadershipByPolitician(
 ): Promise<LeadershipPosition[]> {
   const queryText = `
     SELECT
-      COALESCE(title, '') AS title,
+      -- public_title: a party caucus role is shown without the party's name (CA_0443).
+      COALESCE(public_title, title, '') AS title,
       COALESCE(chamber, '') AS chamber,
       COALESCE(is_current, false) AS is_current,
       start_date,
