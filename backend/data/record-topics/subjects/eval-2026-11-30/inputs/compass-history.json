@@ -1,0 +1,1355 @@
+{
+  "changes": [
+    {
+      "id": "C1",
+      "date": "2026-04 (month only)",
+      "kind": "substantive-rewrite",
+      "topic_keys": [
+        "ai-regulation",
+        "deportation",
+        "healthcare",
+        "housing",
+        "immigration",
+        "taxes"
+      ],
+      "question_before": "not in repo (the v1 rows were deleted in April 2026; ADR 0004 says the content is not recoverable)",
+      "question_after": {
+        "ai-regulation": "How much should government oversee artificial intelligence development and deployment?",
+        "deportation": "Who should be deported, and how aggressively?",
+        "healthcare": "What role should government play in healthcare access?",
+        "housing": "What role should government play in making sure people can afford housing?",
+        "immigration": "How welcoming or restrictive should government be toward immigrants?",
+        "taxes": "How should government balance what it collects in taxes against what it spends on public services?"
+      },
+      "description": "Six topics were rewritten to a version 2 through the old topic_rewrites workflow, before revision tracking existed; the old topic ids were later deleted.",
+      "sources": [
+        "docs/adr/0004-compass-content-versioning.md (lines ~63-66, ~527-535)",
+        "backend/migrations/248_cleanup_dead_topic_ids.sql",
+        "backend/migrations/061_topic_rewrite_workflow.sql",
+        "backend/migrations/193_compass_topic_roles_missing_scopes.sql",
+        "backend/data/stance-research/*/topics*.json (served-question snapshots, dated by folder)"
+      ],
+      "note": "The 'after' texts are the questions seen in the earliest research snapshots (2026-06-08); the repo does not state they are exactly the April wording."
+    },
+    {
+      "id": "C2",
+      "date": "about 2026-05-07 (rev 1 publish date of judicial-prosecution-priorities per the Season 3 worksheet)",
+      "kind": "new",
+      "topic_keys": [
+        "judicial-criminal-justice",
+        "judicial-access-to-justice",
+        "judicial-government-deference",
+        "judicial-transparency",
+        "judicial-interpretation",
+        "judicial-bail-pretrial",
+        "judicial-prosecution-priorities",
+        "judicial-police-accountability"
+      ],
+      "question_before": null,
+      "question_after": {
+        "judicial-criminal-justice": "When someone breaks the law, what matters most?",
+        "judicial-access-to-justice": "Should it be easy or hard to take someone to court?",
+        "judicial-government-deference": "When government and a citizen clash, who gets the benefit of the doubt?",
+        "judicial-transparency": "How much should the public know about what happens in court?",
+        "judicial-interpretation": "Does the law change with the times, or does it mean what it said when it was written?",
+        "judicial-bail-pretrial": "Should a judge trust what prosecutors say, or watch them closely?",
+        "judicial-prosecution-priorities": "Does the office try to put people away, or find better solutions?",
+        "judicial-police-accountability": "When city employees do wrong, does the office defend them or hold them accountable?"
+      },
+      "description": "Eight judicial Compass topics were added for judges and city attorneys / DAs (Phase 27, Judicial Compass): four universal, four role-specific.",
+      "sources": [
+        "backend/migrations/112_judicial_compass_schema.sql",
+        "backend/migrations/113_judicial_compass_topics.sql",
+        "backend/migrations/1735_judicial_topic_scope.sql",
+        "docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md"
+      ]
+    },
+    {
+      "id": "C3",
+      "date": "between 2026-06-10 and 2026-07-19 (inferred from snapshots; file is undated)",
+      "kind": "clarifying",
+      "topic_keys": [
+        "city-sanitation",
+        "homelessness-response",
+        "local-environment",
+        "local-immigration",
+        "public-safety-approach",
+        "residential-zoning",
+        "economic-development",
+        "growth-and-development",
+        "rent-regulation",
+        "transportation-priorities",
+        "judicial-police-accountability"
+      ],
+      "question_before": {
+        "city-sanitation": "How should your city approach street cleanliness and sanitation?",
+        "homelessness-response": "What should be your city's primary strategy for addressing homelessness?",
+        "local-environment": "How should your city balance new development with environmental preservation?",
+        "local-immigration": "How should your city's police department relate to federal immigration enforcement?",
+        "public-safety-approach": "How should your city fund and operate public safety services?",
+        "residential-zoning": "What should guide decisions about housing density and neighborhood character in your city?",
+        "economic-development": "How should your city attract businesses and support economic development?",
+        "growth-and-development": "How should your city manage population growth and new development?",
+        "rent-regulation": "What role should your city play in regulating rents and protecting tenants?",
+        "transportation-priorities": "Where should your city focus its transportation investment?",
+        "judicial-police-accountability": "When city employees do wrong, does the office defend them or hold them accountable?"
+      },
+      "question_after": {
+        "city-sanitation": "How should your community approach street cleanliness and sanitation?",
+        "homelessness-response": "What should be your community's primary strategy for addressing homelessness?",
+        "local-environment": "How should your community balance new development with environmental preservation?",
+        "local-immigration": "How should your community's law enforcement relate to federal immigration enforcement?",
+        "public-safety-approach": "How should your community fund and operate public safety services?",
+        "residential-zoning": "What should guide decisions about housing density and neighborhood character in your community?",
+        "economic-development": "How should government attract businesses and support economic development?",
+        "growth-and-development": "How should government manage population growth and new development?",
+        "rent-regulation": "What role should government play in regulating rents and protecting tenants?",
+        "transportation-priorities": "Where should government focus its transportation investment?",
+        "judicial-police-accountability": "When government employees do wrong, does the office defend them or hold them accountable?"
+      },
+      "description": "The local-lens questions stopped saying 'your city': local-only topics now say 'your community', local+state topics and one judicial topic say 'government'; some chair labels were reworded the same way, with no change in meaning.",
+      "sources": [
+        "backend/migrations/1428_rescope_local_lens_compass_questions.sql",
+        "backend/data/stance-research/*/topics*.json (served-question snapshots, dated by folder)"
+      ],
+      "note": "'Before' texts come from the 2026-06-08/06-10 snapshots, not from the migration (which only records the new text)."
+    },
+    {
+      "id": "C4",
+      "date": "2026-08-29",
+      "kind": "new",
+      "topic_keys": [
+        "border-security"
+      ],
+      "question_before": null,
+      "question_after": "How should the government handle people who cross the border?",
+      "description": "New federal topic that splits the border and asylum question out of the immigration area: what happens when someone crosses the border or claims asylum, from a civil hearing for all to sealing the border.",
+      "sources": [
+        "backend/migrations/CA_0025_border_security_topic.sql",
+        "backend/migrations/CC_0041_season2_new_topic_categories.sql",
+        "backend/migrations/CC_0085_senate_border_security_floor.sql",
+        "docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md"
+      ],
+      "note": "Created staged (is_live=false); live when Season 2 opened 2026-09-04. Part of the immigration split, see C33."
+    },
+    {
+      "id": "C5",
+      "date": "2026-08-29",
+      "kind": "new",
+      "topic_keys": [
+        "2020-election"
+      ],
+      "question_before": null,
+      "question_after": "What is your view of the outcome of the 2020 presidential election?",
+      "description": "New belief topic: whether the official says the 2020 presidential election was legitimate or stolen (1 = legitimate, 5 = stolen), asked at federal, state and local levels.",
+      "sources": [
+        "backend/migrations/CA_0027_2020_election_topic.sql",
+        "backend/migrations/CC_0235_2020_election_guidance.sql",
+        "docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md"
+      ]
+    },
+    {
+      "id": "C6",
+      "date": "2026-08-29",
+      "kind": "clarifying",
+      "topic_keys": [
+        "residential-zoning"
+      ],
+      "question_before": "What should guide decisions about housing density and neighborhood character in your community?",
+      "question_after": "unchanged",
+      "description": "Chairs 1, 2 and 4 lost an extra mechanism clause each so each chair states one position; rungs did not move. Earlier substantive drafts rev2/rev3 were rejected.",
+      "sources": [
+        "backend/migrations/CA_0028_residential_zoning_clarify_ladder.sql",
+        "backend/migrations/1547_reresearch_corman_residential_zoning.sql",
+        "docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md"
+      ]
+    },
+    {
+      "id": "C7",
+      "date": "2026-08-29 (approved/parked); live with Season 2 on 2026-09-04",
+      "kind": "substantive-rewrite",
+      "topic_keys": [
+        "religious-freedom"
+      ],
+      "question_before": "What role should religion play in government, public institutions, and policymaking?",
+      "question_after": "How should the law balance religious freedom with protection from discrimination?",
+      "description": "Re-axed from the role of religion in government to the balance between religious freedom and anti-discrimination protection; chair 1 drops the church-state-separation clause.",
+      "sources": [
+        "backend/migrations/CA_0030_religious_freedom_axis_b_reframe.sql",
+        "backend/migrations/CA_0034_religious_freedom_season2_pin.sql",
+        "backend/migrations/CA_0035_religious_freedom_chair1_reaudit.sql",
+        "backend/data/season2-carry/religious-freedom-chair1-dispositions.json",
+        "docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md"
+      ]
+    },
+    {
+      "id": "C8",
+      "date": "2026-08-29 (migration); rev 3 published 2026-08-30 per worksheet",
+      "kind": "clarifying",
+      "topic_keys": [
+        "trans-athletes"
+      ],
+      "question_before": "How should sports leagues determine eligibility for transgender athletes?",
+      "question_after": "unchanged",
+      "description": "Chair 3 drops the 'create separate transgender divisions' branch and keeps case-by-case eligibility decisions.",
+      "sources": [
+        "backend/migrations/CA_0031_trans_athletes_clarify_chair3.sql",
+        "docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md"
+      ]
+    },
+    {
+      "id": "C9",
+      "date": "2026-08-29",
+      "kind": "clarifying",
+      "topic_keys": [
+        "abortion"
+      ],
+      "question_before": "What legal framework should govern abortion access?",
+      "question_after": "How should the law handle abortion?",
+      "description": "Revision 5 (clarifying, version 1) reworded the ladder so rungs order when abortion is legal and which exceptions apply; chair 3 became first-trimester access only and chair 4 a ban with rape/incest/life exceptions; public funding left the ladder.",
+      "sources": [
+        "backend/migrations/CA_0039_abortion_chair3_reaudit.sql",
+        "backend/migrations/CA_0044_abortion_chair3_ambiguous_reaudit.sql",
+        "docs/codebook/annex/abortion.md",
+        "docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md",
+        "backend/data/stance-research/*/topics*.json (served-question snapshots, dated by folder)"
+      ],
+      "note": "No migration in the repo creates revision 5; the question change is inferred from the snapshots (old text last seen 2026-07-19) and the codebook annex."
+    },
+    {
+      "id": "C10",
+      "date": "2026-08-29",
+      "kind": "clarifying",
+      "topic_keys": [
+        "fossil-fuels"
+      ],
+      "question_before": "What role should fossil fuels play in the nation's energy future?",
+      "question_after": "unchanged",
+      "description": "Revision 3 (clarifying) removed off-axis environmental-regulation limbs from the chairs; positions kept (identity rung map).",
+      "sources": [
+        "docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md",
+        "docs/codebook/annex/fossil-fuels.md"
+      ],
+      "note": "No migration file in repo; known from the worksheet's revision rationale."
+    },
+    {
+      "id": "C11",
+      "date": "2026-08-29",
+      "kind": "clarifying",
+      "topic_keys": [
+        "tariffs"
+      ],
+      "question_before": "How should trade policy balance domestic industry with global commerce?",
+      "question_after": "unchanged",
+      "description": "Revision 3 reclassified from substantive to clarifying: chair 2's environmental-tariff carve-out was generalised to limited exceptions.",
+      "sources": [
+        "docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md",
+        "docs/codebook/annex/tariffs.md"
+      ],
+      "note": "No migration file in repo."
+    },
+    {
+      "id": "C12",
+      "date": "2026-08-29",
+      "kind": "clarifying",
+      "topic_keys": [
+        "public-safety-approach"
+      ],
+      "question_before": "How should your community fund and operate public safety services?",
+      "question_after": "What approach should your community take to public safety?",
+      "description": "Revision 4 (clarifying, published into the open season) reworded the question to drop the 'fund and operate' double-barrel; chairs 2 and 3 moved from a funding dial to a role model (~462 seatings owed a re-audit).",
+      "sources": [
+        "docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md",
+        "docs/codebook/annex/public-safety-approach.md",
+        ".claude/skills/compass-topic-builder/SKILL.md (design principle 7)",
+        "backend/data/stance-research/*/topics*.json (served-question snapshots, dated by folder)"
+      ],
+      "note": "No migration file in repo. The worksheet rationale itself says chairs 2-3 'shifted meaning' although the class is clarifying."
+    },
+    {
+      "id": "C13",
+      "date": "2026-08-29 (redesign); live 2026-09-04",
+      "kind": "substantive-rewrite",
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "question_before": "How should voter access be balanced with election security?",
+      "question_after": "How should the government verify a voter's identity and eligibility?",
+      "description": "Season 2 redesign rebuilt the topic as a single verification axis (how much ID or eligibility proof is required to vote); early voting, mail access and registration left the ladder.",
+      "sources": [
+        "docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md",
+        "docs/codebook/annex/voting-rights.md",
+        "docs/superpowers/specs/2026-09-23-stance-program-design.md (sec 12.2 P7)",
+        "backend/data/stance-research/*/topics*.json (served-question snapshots, dated by folder)"
+      ],
+      "note": "No migration file for this revision in repo."
+    },
+    {
+      "id": "C14",
+      "date": "2026-08-30; reclassified 2026-09-01",
+      "kind": "clarifying",
+      "topic_keys": [
+        "data-centers"
+      ],
+      "question_before": "How should government manage the growth of large-scale data centers?",
+      "question_after": "unchanged",
+      "description": "Chairs 2 and 5 each dropped one barrel (dedicated power generation; competitive incentives); filed substantive, then reclassified clarifying by CC_0031.",
+      "sources": [
+        "backend/migrations/CA_0033_data_centers_reaudit_and_season2_pin.sql",
+        "backend/migrations/CC_0031_season2_clarifying_reclass.sql",
+        "docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md"
+      ]
+    },
+    {
+      "id": "C15",
+      "date": "2026-08-30 (parked); live 2026-09-04",
+      "kind": "substantive-rewrite",
+      "topic_keys": [
+        "childcare"
+      ],
+      "question_before": "How should government address the cost and availability of childcare?",
+      "question_after": "unchanged",
+      "description": "Option 4 split: keeps means-tested subsidies only, drops the childcare deregulation clause.",
+      "sources": [
+        "backend/migrations/CA_0036_childcare_chair4_v2_park.sql",
+        "backend/migrations/CA_0037_childcare_season2_pin.sql",
+        "backend/migrations/CA_0038_childcare_chair4_reseat.sql",
+        "backend/data/season2-carry/childcare-chair4-reaudit.json",
+        "docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md"
+      ]
+    },
+    {
+      "id": "C16",
+      "date": "2026-08-30; pinned 2026-08-31; reclassified 2026-09-01",
+      "kind": "clarifying",
+      "topic_keys": [
+        "city-sanitation"
+      ],
+      "question_before": "How should your community approach street cleanliness and sanitation?",
+      "question_after": "unchanged",
+      "description": "Chairs 1-3 de-barrelled on a public-to-private provision spine; filed substantive (CA_0040), reclassified clarifying (CC_0031).",
+      "sources": [
+        "backend/migrations/CA_0040_city_sanitation_debarrel_v2_park.sql",
+        "backend/migrations/CA_0067_city_sanitation_pin_v2_season2.sql",
+        "backend/migrations/CC_0031_season2_clarifying_reclass.sql",
+        "backend/data/season2-carry/city-sanitation-dispositions.json",
+        "docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md"
+      ]
+    },
+    {
+      "id": "C17",
+      "date": "2026-08-30 (parked); live 2026-09-04",
+      "kind": "split",
+      "topic_keys": [
+        "campaign-finance",
+        "campaign-transparency"
+      ],
+      "question_before": "What rules should govern money in political campaigns and elections?",
+      "question_after": "unchanged",
+      "description": "Campaign finance became a single limits axis (how much government limits private money in campaigns); the old disclosure chair 3 was replaced by 'keep contribution limits at current levels' and disclosure was split out to a new topic (C18).",
+      "sources": [
+        "backend/migrations/CA_0041_campaign_finance_v3_axis_split.sql",
+        "backend/data/season2-carry/campaign-finance-chair3-reaudit.json",
+        "docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md"
+      ]
+    },
+    {
+      "id": "C18",
+      "date": "2026-08-30",
+      "kind": "new",
+      "topic_keys": [
+        "campaign-transparency"
+      ],
+      "question_before": null,
+      "question_after": "What should the public be able to know about who funds political campaigns?",
+      "description": "New topic on the disclosure axis (how much campaign-donor disclosure government should require), created to rehome 96 disclosure seatings from campaign-finance.",
+      "sources": [
+        "backend/migrations/CA_0042_campaign_transparency_topic.sql",
+        "backend/migrations/CA_0344_season2_topics_live.sql"
+      ],
+      "note": "Created staged and never pinned to any season (CA_0344, 2026-10-31: 'in no season'). Not voter-visible."
+    },
+    {
+      "id": "C19",
+      "date": "2026-08-30 (parked); pinned 2026-08-31; live 2026-09-04",
+      "kind": "substantive-rewrite",
+      "topic_keys": [
+        "housing"
+      ],
+      "question_before": "What role should government play in making sure people can afford housing?",
+      "question_after": "unchanged",
+      "description": "Five-chair reshuffle by how far government goes on housing; new 'public option' chair 2 inserted, old chairs 4 and 5 merged (rung map 1:1,2:3,3:4,4:5,5:5); answers re-pointed for Season 2.",
+      "sources": [
+        "backend/migrations/CA_0043_housing_v2_five_chair_reshuffle.sql",
+        "backend/migrations/CA_0068_housing_pin_v2_season2.sql",
+        "backend/migrations/CC_0058_season2_repoint_housing_ssm.sql",
+        "backend/migrations/CA_0193_season2_housing_barragan_reresearch.sql",
+        "docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md"
+      ]
+    },
+    {
+      "id": "C20",
+      "date": "2026-08-30; reclassified 2026-09-01",
+      "kind": "clarifying",
+      "topic_keys": [
+        "rent-regulation"
+      ],
+      "question_before": "What role should government play in regulating rents and protecting tenants?",
+      "question_after": "unchanged",
+      "description": "Chair 1 narrowed to 'Expand rent control to cover all rental units communitywide' (drops tenant-protection and just-cause clauses); filed substantive, reclassified clarifying by CC_0031.",
+      "sources": [
+        "backend/migrations/CA_0045_rent_regulation_chair1_reseat.sql",
+        "backend/migrations/CA_0046_rent_regulation_approve_pin_season2.sql",
+        "backend/migrations/CC_0031_season2_clarifying_reclass.sql",
+        "docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md"
+      ]
+    },
+    {
+      "id": "C21",
+      "date": "2026-08-30",
+      "kind": "clarifying",
+      "topic_keys": [
+        "ukraine-support"
+      ],
+      "question_before": "What level of military and financial support should be provided to Ukraine?",
+      "question_after": "unchanged",
+      "description": "Chair 1 drops 'until complete victory over Russia' and adds 'financial' aid.",
+      "sources": [
+        "backend/migrations/CA_0047_ukraine_support_clarify_chair1.sql",
+        "docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md"
+      ]
+    },
+    {
+      "id": "C22",
+      "date": "2026-08-30",
+      "kind": "clarifying",
+      "topic_keys": [
+        "transportation-priorities"
+      ],
+      "question_before": "Where should government focus its transportation investment?",
+      "question_after": "unchanged",
+      "description": "Chairs 1 and 2 each lose a mandate clause (parking requirements; bike lanes on all new roads); chair 1 adds 'over new road capacity'.",
+      "sources": [
+        "backend/migrations/CA_0048_transportation_priorities_clarify_chairs12.sql",
+        "backend/migrations/CA_0049_transportation_chair2_reseat.sql",
+        "backend/migrations/CA_0050_transportation_chair2_resource.sql",
+        "backend/migrations/CA_0051_transportation_madison_chair1.sql",
+        "backend/migrations/CA_0052_transportation_blank_two_thin.sql",
+        "docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md"
+      ]
+    },
+    {
+      "id": "C23",
+      "date": "2026-08-30/31 (published 2026-08-31)",
+      "kind": "clarifying",
+      "topic_keys": [
+        "taxes"
+      ],
+      "question_before": "How should government balance what it collects in taxes against what it spends on public services?",
+      "question_after": "unchanged",
+      "description": "Chairs 3-5 reworded: chair 3 widened to 'closing loopholes or granting narrow relief', chair 4 dropped 'scale back public services to match'; reclassified from substantive.",
+      "sources": [
+        "backend/migrations/CA_0053_taxes_reclassify_clarifying.sql",
+        "docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md"
+      ]
+    },
+    {
+      "id": "C24",
+      "date": "2026-08-30 (approved); pinned 2026-08-30; live 2026-09-04",
+      "kind": "substantive-rewrite",
+      "topic_keys": [
+        "social-security"
+      ],
+      "question_before": "How should Social Security be funded and structured for the future?",
+      "question_after": "unchanged",
+      "description": "Chair 4 changed from 'raise the retirement age and reduce benefits for higher earners' to 'gradually reduce future benefits rather than raise taxes'.",
+      "sources": [
+        "backend/migrations/CA_0054_social_security_approve_v2.sql",
+        "backend/migrations/CA_0056_social_security_chair4_reaudit.sql",
+        "backend/migrations/CA_0057_social_security_pin_season2.sql",
+        "docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md"
+      ]
+    },
+    {
+      "id": "C25",
+      "date": "2026-08-30/31 (published 2026-08-31)",
+      "kind": "clarifying",
+      "topic_keys": [
+        "healthcare"
+      ],
+      "question_before": "What role should government play in healthcare access?",
+      "question_after": "unchanged",
+      "description": "Chair 1 'paid for and run by the public sector' became 'fully paid for by the public sector'; reclassified from substantive.",
+      "sources": [
+        "backend/migrations/CA_0055_healthcare_reclassify_clarifying.sql",
+        "docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md"
+      ]
+    },
+    {
+      "id": "C26",
+      "date": "2026-08-31 (approved/pinned); live 2026-09-04",
+      "kind": "substantive-rewrite",
+      "topic_keys": [
+        "misinformation"
+      ],
+      "question_before": "What responsibility do platforms and government have in combating online misinformation?",
+      "question_after": "unchanged",
+      "description": "Ladder moved onto one content axis (remove > label > voluntary > protect speech > no role); new chair 2 'label false content rather than remove it'; title 'Misinformation and the Role of Algorithms in Democracy' -> 'Online Misinformation and Content Moderation'.",
+      "sources": [
+        "backend/migrations/CA_0058_misinformation_content_axis_rework.sql",
+        "docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md"
+      ],
+      "note": "The worksheet (2026-10-07) still lists the old title; whether the rename was served is not confirmed in repo."
+    },
+    {
+      "id": "C27",
+      "date": "2026-08-31",
+      "kind": "clarifying",
+      "topic_keys": [
+        "jail-capacity"
+      ],
+      "question_before": "How should government respond to jail overcrowding and criminal justice demand?",
+      "question_after": "unchanged",
+      "description": "Chair 2 uses 'alternatives to incarceration' instead of a three-item list; chair 5 drops 'and enforcement'; reclassified from substantive.",
+      "sources": [
+        "backend/migrations/CA_0059_jail_capacity_reclassify_clarifying.sql",
+        "docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md"
+      ]
+    },
+    {
+      "id": "C28",
+      "date": "2026-08-31",
+      "kind": "clarifying",
+      "topic_keys": [
+        "local-immigration"
+      ],
+      "question_before": "How should your community's law enforcement relate to federal immigration enforcement?",
+      "question_after": "unchanged",
+      "description": "Chair 2 drops the victim/witness-protection clause and keeps 'comply with ICE detainers only when they are ordered by a court'.",
+      "sources": [
+        "backend/migrations/CA_0061_local_immigration_reclassify_clarifying.sql",
+        "backend/migrations/1932_seed_local_immigration_sanctuary_authors.sql",
+        "docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md"
+      ]
+    },
+    {
+      "id": "C29",
+      "date": "2026-08-31",
+      "kind": "substantive-rewrite",
+      "topic_keys": [
+        "local-environment"
+      ],
+      "question_before": "How should your community balance new development with environmental preservation?",
+      "question_after": "unchanged",
+      "description": "Re-axis: every rung rewritten as one point on a protection-vs-development stringency spine.",
+      "sources": [
+        "backend/migrations/CA_0062_local_environment_reaxis_substantive.sql",
+        "docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md"
+      ]
+    },
+    {
+      "id": "C30",
+      "date": "2026-08-31 (approved/pinned); live 2026-09-04",
+      "kind": "substantive-rewrite",
+      "topic_keys": [
+        "homelessness"
+      ],
+      "question_before": "How should government address people sleeping or camping in public spaces?",
+      "question_after": "unchanged",
+      "description": "Chairs 1, 2, 4, 5 drop trailing barrels; chair 4 narrowed to 'graduated warnings and civil penalties', moving criminal bans to chair 5.",
+      "sources": [
+        "backend/migrations/CA_0063_homelessness_approve_v2_season2_pin.sql",
+        "backend/migrations/CA_0096_homelessness_chair4_reaudit.sql",
+        "docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md"
+      ]
+    },
+    {
+      "id": "C31",
+      "date": "2026-08-31 (approved/pinned); live 2026-09-04",
+      "kind": "substantive-rewrite",
+      "topic_keys": [
+        "civil-rights"
+      ],
+      "question_before": "What role should government play in addressing racial and social inequality?",
+      "question_after": "unchanged",
+      "description": "Chair 1 drops 'and provide reparations' (now 'mandate racial equity requirements in all institutions').",
+      "sources": [
+        "backend/migrations/CA_0064_civil_rights_approve_v2_season2_pin.sql",
+        "backend/data/season2-carry/civil-rights-chair1-dispositions.json",
+        "docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md"
+      ]
+    },
+    {
+      "id": "C32",
+      "date": "2026-08-31 (approved/pinned); live 2026-09-04",
+      "kind": "substantive-rewrite",
+      "topic_keys": [
+        "ai-regulation"
+      ],
+      "question_before": "How much should government oversee artificial intelligence development and deployment?",
+      "question_after": "unchanged",
+      "description": "Chairs 3-5 each drop a barrel: liability only (3), safety testing before use (4), universal pre-approval (5). Axis stays reversed (chair 1 = least oversight).",
+      "sources": [
+        "backend/migrations/CA_0065_ai_regulation_approve_v2_season2_pin.sql",
+        "backend/migrations/CA_0098_ai_regulation_chairs345_reaudit.sql",
+        "backend/migrations/CA_0100_ai_regulation_v2_stance_prose.sql",
+        "docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md"
+      ]
+    },
+    {
+      "id": "C33",
+      "date": "2026-08-31",
+      "kind": "retired",
+      "topic_keys": [
+        "immigration"
+      ],
+      "question_before": "How welcoming or restrictive should government be toward immigrants?",
+      "question_after": null,
+      "description": "The broad immigration topic was removed from Season 2 (stays only in Season 1) and its v2 'legal admission dial' draft was rejected, because deportation, border-security and local-immigration now cover its dimensions (72% overlap with deportation).",
+      "sources": [
+        "backend/migrations/CA_0066_immigration_freeze_remove_s2.sql",
+        "backend/migrations/CA_0025_border_security_topic.sql",
+        "docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md (immigration absent from the 61 Season 3 topics)"
+      ],
+      "note": "This answers the ADR 0004 question: 'immigration' was not renamed; it was split by adding border-security (C4), keeping deportation and local-immigration, and then dropped from Season 2 onward."
+    },
+    {
+      "id": "C34",
+      "date": "2026-08-28 (approved); pinned 2026-08-31; reclassified 2026-09-01",
+      "kind": "clarifying",
+      "topic_keys": [
+        "medicare/aid"
+      ],
+      "question_before": "How should Medicare and Medicaid be funded and structured?",
+      "question_after": "unchanged",
+      "description": "Chairs 2 and 4 split double-barrels (chair 2: expand Medicare or Medicaid eligibility short of universal; chair 4: scale back both programs toward private insurance); final revision 4 is clarifying.",
+      "sources": [
+        "backend/migrations/CA_0069_medicare_aid_pin_v2_season2.sql",
+        "backend/migrations/CC_0031_season2_clarifying_reclass.sql",
+        "docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md"
+      ]
+    },
+    {
+      "id": "C35",
+      "date": "2026-08-31 (approved/pinned); live 2026-09-04",
+      "kind": "substantive-rewrite",
+      "topic_keys": [
+        "judicial-criminal-justice"
+      ],
+      "question_before": "When someone breaks the law, what matters most?",
+      "question_after": "When someone breaks the law, how should the system respond?",
+      "description": "Single support-to-punishment axis replacing a mix of goals and mechanisms; rejected a mechanism draft (rev 2).",
+      "sources": [
+        "backend/migrations/CA_0070_judicial_criminal_justice_reaxis_substantive.sql",
+        "backend/migrations/1543_federal_scope_housing_criminal_justice.sql",
+        "backend/migrations/1545_state_scope_criminal_justice.sql",
+        "docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md"
+      ]
+    },
+    {
+      "id": "C36",
+      "date": "2026-08-31 (approved/pinned); live 2026-09-04",
+      "kind": "substantive-rewrite",
+      "topic_keys": [
+        "deportation"
+      ],
+      "question_before": "Who should be deported, and how aggressively?",
+      "question_after": "How far should the government go in deporting undocumented immigrants?",
+      "description": "Question restated onto breadth of removal; referent normalised to 'undocumented immigrants'; chairs 4/5 re-cut from speed to prioritised enforcement vs a mass-deportation program.",
+      "sources": [
+        "backend/migrations/CA_0071_deportation_reaxis_substantive.sql",
+        "backend/migrations/1930_blank_sanctuary_seated_deportation_chairs.sql",
+        "backend/migrations/1950_deportation_research_outcomes_102.sql",
+        "docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md"
+      ]
+    },
+    {
+      "id": "C37",
+      "date": "2026-08-31 (approved/pinned); live 2026-09-04",
+      "kind": "substantive-rewrite",
+      "topic_keys": [
+        "economic-development"
+      ],
+      "question_before": "How should government attract businesses and support economic development?",
+      "question_after": "unchanged",
+      "description": "Chairs 1-3 put in plain language; chairs 4/5 re-cut from magnitude to 'large incentives with limits' vs 'largest incentives with no conditions'.",
+      "sources": [
+        "backend/migrations/CA_0072_economic_development_chairs_45_refork_substantive.sql",
+        "docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md"
+      ]
+    },
+    {
+      "id": "C38",
+      "date": "2026-08-31 (approved/pinned); live 2026-09-04",
+      "kind": "substantive-rewrite",
+      "topic_keys": [
+        "homelessness-response"
+      ],
+      "question_before": "What should be your community's primary strategy for addressing homelessness?",
+      "question_after": "How much should your community spend on housing and services to reduce homelessness?",
+      "description": "Re-axed from enforcement-vs-services (which duplicated 'homelessness') to how much the community funds the response; retitled 'Homelessness Response' -> 'Homelessness Funding'.",
+      "sources": [
+        "backend/migrations/CA_0073_homelessness_response_reaxis_substantive.sql",
+        "docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md"
+      ]
+    },
+    {
+      "id": "C39",
+      "date": "2026-08-31 (approved/pinned); live 2026-09-04",
+      "kind": "substantive-rewrite",
+      "topic_keys": [
+        "same-sex-marriage"
+      ],
+      "question_before": "What legal recognition should same-sex marriages receive?",
+      "question_after": "unchanged",
+      "description": "Pro-equality chair split in two (full civil equality incl. anti-discrimination vs marriage equality alone); the 'let each state decide' rung removed; rung map 1:2,2:3,3:invalidated,4:4,5:5, with 28 answers blanked in Season 2.",
+      "sources": [
+        "backend/migrations/CA_0074_same_sex_marriage_v2_split_reshuffle.sql",
+        "backend/migrations/CC_0058_season2_repoint_housing_ssm.sql",
+        "docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md"
+      ]
+    },
+    {
+      "id": "C40",
+      "date": "2026-08-31 (created); pinned to Season 2 2026-08-31; live 2026-09-04",
+      "kind": "new",
+      "topic_keys": [
+        "education-school-budget",
+        "education-curriculum",
+        "education-equity-programs",
+        "education-gender-identity",
+        "education-library-books",
+        "education-school-police",
+        "education-charter-authorization",
+        "education-ai"
+      ],
+      "question_before": null,
+      "question_after": {
+        "education-school-budget": "How should schools set spending levels and decide whether to raise more revenue?",
+        "education-curriculum": "How should schools handle contested topics like race, gender, and history in what they teach?",
+        "education-equity-programs": "How should schools address gaps in achievement and opportunity between groups of students?",
+        "education-gender-identity": "What should schools do when a student uses a different name or gender identity at school than at home?",
+        "education-library-books": "How should schools handle challenges to books in libraries and classrooms?",
+        "education-school-police": "What role should police officers play in schools?",
+        "education-charter-authorization": "How should the board handle charter schools that want to open in the district?",
+        "education-ai": "What role should artificial intelligence play in classrooms and student work?"
+      },
+      "description": "Eight school-board topics for a new Education lens (budget, curriculum, equity programs, gender identity and parental notice, library books, police in schools, charter schools, AI in schools).",
+      "sources": [
+        "backend/migrations/CA_0075_education_lens_topics.sql",
+        "backend/migrations/CA_0076_education_lens_row.sql",
+        "backend/migrations/CA_0103_pin_education_topics_season2.sql",
+        "backend/migrations/CC_0052_school_topic_tiers.sql",
+        "backend/migrations/CA_0256_school_board_role_scope.sql",
+        "backend/migrations/CC_0041_season2_new_topic_categories.sql"
+      ]
+    },
+    {
+      "id": "C41",
+      "date": "2026-08-31 (approved/pinned); live 2026-09-04",
+      "kind": "substantive-rewrite",
+      "topic_keys": [
+        "growth-and-development"
+      ],
+      "question_before": "How should government manage population growth and new development?",
+      "question_after": "unchanged",
+      "description": "Chairs reworded in plain language, chairs 1 and 4 de-barrelled, and chairs 4/5 re-cut to 'promote growth with guardrails' vs 'step back and let the market set the pace'.",
+      "sources": [
+        "backend/migrations/CA_0077_growth_and_development_chairs_45_refork_substantive.sql",
+        "backend/migrations/CC_0084_cohen_higgins_gd_cite_planning_resolutions.sql",
+        "docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md"
+      ]
+    },
+    {
+      "id": "C42",
+      "date": "2026-08-31 (approved/pinned); live 2026-09-04",
+      "kind": "substantive-rewrite",
+      "topic_keys": [
+        "judicial-transparency"
+      ],
+      "question_before": "How much should the public know about what happens in court?",
+      "question_after": "unchanged",
+      "description": "Five chairs re-cut onto the strength of the presumption of openness instead of which reasons justify sealing.",
+      "sources": [
+        "backend/migrations/CA_0078_judicial_transparency_reaxis_substantive.sql",
+        "docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md"
+      ]
+    },
+    {
+      "id": "C43",
+      "date": "2026-08-31 (approved/pinned); live 2026-09-04",
+      "kind": "substantive-rewrite",
+      "topic_keys": [
+        "judicial-interpretation"
+      ],
+      "question_before": "Does the law change with the times, or does it mean what it said when it was written?",
+      "question_after": "unchanged",
+      "description": "Chairs re-cut onto one evolving-vs-fixed-meaning axis; off-axis precedent chair 1 replaced.",
+      "sources": [
+        "backend/migrations/CA_0079_judicial_interpretation_reaxis_substantive.sql",
+        "docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md"
+      ]
+    },
+    {
+      "id": "C44",
+      "date": "2026-09-01 (approved/pinned); live 2026-09-04",
+      "kind": "substantive-rewrite",
+      "topic_keys": [
+        "judicial-police-accountability"
+      ],
+      "question_before": "When government employees do wrong, does the office defend them or hold them accountable?",
+      "question_after": "When a government employee is accused of misconduct, should the office defend them or hold them accountable?",
+      "description": "All chairs rewritten onto one protect-vs-hold-accountable orientation that fits both DAs (charge/decline) and city attorneys (settle/defend).",
+      "sources": [
+        "backend/migrations/CA_0080_police_accountability_reaxis_substantive.sql",
+        "backend/migrations/CA_0097_police_accountability_reaudit.sql",
+        "backend/migrations/148_police_accountability_category.sql",
+        "docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md"
+      ]
+    },
+    {
+      "id": "C45",
+      "date": "2026-08-31 (approved/pinned); live 2026-09-04",
+      "kind": "substantive-rewrite",
+      "topic_keys": [
+        "judicial-government-deference"
+      ],
+      "question_before": "When government and a citizen clash, who gets the benefit of the doubt?",
+      "question_after": "When elected officials or a government agency make a decision, how closely should courts review it?",
+      "description": "Re-axed to how closely courts review decisions by elected officials and agencies; title 'Judicial & Prosecutorial Discretion' -> 'Judicial Deference to Government'.",
+      "sources": [
+        "backend/migrations/CA_0081_judicial_government_deference_reaxis_substantive.sql",
+        "docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md"
+      ]
+    },
+    {
+      "id": "C46",
+      "date": "2026-08-31 (approved/pinned); live 2026-09-04",
+      "kind": "substantive-rewrite",
+      "topic_keys": [
+        "judicial-access-to-justice"
+      ],
+      "question_before": "Should it be easy or hard to take someone to court?",
+      "question_after": "How easy should it be to use the courts?",
+      "description": "Reframed from a policy opinion about litigation to an access axis that a legal-system actor enacts through their role; middle chairs sharpened.",
+      "sources": [
+        "backend/migrations/CA_0082_judicial_access_to_justice_reaxis_substantive.sql",
+        "docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md"
+      ]
+    },
+    {
+      "id": "C47",
+      "date": "2026-08-31; live 2026-09-04",
+      "kind": "new",
+      "topic_keys": [
+        "cannabis-policy"
+      ],
+      "question_before": null,
+      "question_after": "How should the government regulate cannabis?",
+      "description": "New topic on government control of cannabis, from criminal prohibition (1) to minimal-restriction legalisation (5).",
+      "sources": [
+        "backend/migrations/CA_0083_cannabis_policy_topic.sql",
+        "backend/migrations/CC_0041_season2_new_topic_categories.sql",
+        "docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md"
+      ]
+    },
+    {
+      "id": "C48",
+      "date": "2026-08-31; live 2026-09-04",
+      "kind": "new",
+      "topic_keys": [
+        "israel-military-aid"
+      ],
+      "question_before": null,
+      "question_after": "What level of military aid should the U.S. provide to Israel?",
+      "description": "New federal-only topic on the level of U.S. military aid to Israel, from full unconditional aid to a complete cutoff.",
+      "sources": [
+        "backend/migrations/CA_0087_israel_military_aid_topic.sql",
+        "backend/migrations/CA_0088_pin_israel_military_aid_season2.sql",
+        "backend/migrations/CC_0080_senate_israel_military_aid.sql",
+        "backend/migrations/CC_0234_foreign_aid_guidance.sql",
+        "docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md"
+      ]
+    },
+    {
+      "id": "C49",
+      "date": "2026-08-31; live 2026-09-04",
+      "kind": "new",
+      "topic_keys": [
+        "military-intervention"
+      ],
+      "question_before": null,
+      "question_after": "How should the United States use military force abroad?",
+      "description": "New federal-only topic on U.S. force-projection posture, from global primacy to restraint and withdrawal.",
+      "sources": [
+        "backend/migrations/CA_0089_military_intervention_topic.sql",
+        "backend/migrations/CA_0090_pin_military_intervention_season2.sql",
+        "docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md"
+      ]
+    },
+    {
+      "id": "C50",
+      "date": "2026-08-31; live 2026-09-04",
+      "kind": "new",
+      "topic_keys": [
+        "defense-spending"
+      ],
+      "question_before": null,
+      "question_after": "How much should the government spend on the military?",
+      "description": "New topic on the size of the military budget only (posture deliberately excluded).",
+      "sources": [
+        "backend/migrations/CA_0091_defense_spending_topic.sql",
+        "docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md"
+      ]
+    },
+    {
+      "id": "C51",
+      "date": "2026-08-31; live 2026-09-04",
+      "kind": "new",
+      "topic_keys": [
+        "minimum-wage"
+      ],
+      "question_before": null,
+      "question_after": "What approach should government take to the minimum wage?",
+      "description": "New topic on the strength of a government wage floor, from an indexed floor to no floor, at all three levels.",
+      "sources": [
+        "backend/migrations/CA_0092_minimum_wage_topic.sql",
+        "docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md"
+      ]
+    },
+    {
+      "id": "C52",
+      "date": "2026-08-31; live 2026-09-04",
+      "kind": "new",
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "question_before": null,
+      "question_after": "How should the government regulate firearms?",
+      "description": "New topic on how far the law restricts civilian firearms; the founding cumulative ladder was replaced the same day by a mutually-exclusive 'furthest you would go' ladder (CA_0095) before going public.",
+      "sources": [
+        "backend/migrations/CA_0093_gun_policy_topic.sql",
+        "backend/migrations/CA_0094_gun_policy_pin_season2.sql",
+        "backend/migrations/CA_0095_gun_policy_reaxis_exclusive.sql",
+        "docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md"
+      ]
+    },
+    {
+      "id": "C53",
+      "date": "2026-09-01 (created); rev 1 published 2026-09-02; live 2026-09-04",
+      "kind": "new",
+      "topic_keys": [
+        "ranked-choice-voting"
+      ],
+      "question_before": null,
+      "question_after": "How should votes be cast and counted in elections?",
+      "description": "New topic on openness to changing the voting method, from proportional ranked-choice voting to banning RCV.",
+      "sources": [
+        "backend/migrations/CA_0101_ranked_choice_voting_topic.sql",
+        "docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md"
+      ]
+    },
+    {
+      "id": "C54",
+      "date": "review 2026-08-31; live 2026-09-04",
+      "kind": "substantive-rewrite",
+      "topic_keys": [
+        "school-vouchers"
+      ],
+      "question_before": "What role should vouchers and school choice play in the public education system?",
+      "question_after": "unchanged",
+      "description": "Revision 3 re-authored the axis: removed public-school-funding clauses welded to the voucher chairs (rev 2 rejected).",
+      "sources": [
+        "docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md"
+      ],
+      "note": "No migration file in repo; known from the worksheet's revision rationale."
+    },
+    {
+      "id": "C55",
+      "date": "live 2026-09-04 (rev 3 publish date; authoring date not in repo)",
+      "kind": "substantive-rewrite",
+      "topic_keys": [
+        "climate-change",
+        "fossil-fuels"
+      ],
+      "question_before": "What priority should climate change receive in energy and economic policy?",
+      "question_after": "How much should government do to expand clean energy?",
+      "description": "Climate Change was reframed and renamed 'Clean Energy': it now covers how actively government promotes clean energy, while Fossil Fuels keeps the fossil side, splitting their former overlap.",
+      "sources": [
+        "docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md",
+        "docs/codebook/annex/climate-change.md",
+        ".claude/skills/compass-topic-builder/SKILL.md (split example 'Climate -> Clean Energy + Fossil Fuels')",
+        "backend/data/stance-research/*/topics*.json (served-question snapshots, dated by folder)"
+      ],
+      "note": "No migration file in repo. topic_key stays 'climate-change'."
+    },
+    {
+      "id": "C56",
+      "date": "written 2026-08-24 by an automated audit; published 2026-08-28",
+      "kind": "substantive-rewrite",
+      "topic_keys": [
+        "judicial-bail-pretrial"
+      ],
+      "question_before": "Should a judge trust what prosecutors say, or watch them closely?",
+      "question_after": "unchanged",
+      "description": "Revision 3 (version 2) of the bail ladder; rationale says it was written by an automated content audit with no human author.",
+      "sources": [
+        "docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md"
+      ],
+      "note": "Ladder content not in repo; only the rationale excerpt."
+    },
+    {
+      "id": "C57",
+      "date": "2026-09-08",
+      "kind": "clarifying",
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "question_before": "How should the government regulate firearms?",
+      "question_after": "unchanged",
+      "description": "Rung 4 'Keep current gun laws, adding no new restrictions.' became 'Add no new restrictions, and at most loosen rules on carrying, such as honoring permits across state lines.'",
+      "sources": [
+        "backend/migrations/CA_0104_gun_policy_rung4_clarifying.sql",
+        "backend/migrations/CC_0079_senate_gun_policy_rung4.sql",
+        "docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md"
+      ]
+    },
+    {
+      "id": "C58",
+      "date": "2026-09-12",
+      "kind": "new",
+      "topic_keys": [
+        "surveillance-technology"
+      ],
+      "question_before": null,
+      "question_after": "How should your community use surveillance technology like license plate readers and facial recognition?",
+      "description": "New topic on police surveillance technology and who authorises it (1 = prohibition, 5 = maximal buildout); pinned only in draft Season 3.",
+      "sources": [
+        "backend/migrations/CA_0111_surveillance_technology_topic.sql",
+        "backend/migrations/CA_0113_draft_season_3_pin_surveillance.sql",
+        "docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md",
+        "docs/superpowers/specs/2026-09-23-stance-program-design.md (sec 12.2 P1)"
+      ]
+    },
+    {
+      "id": "C59",
+      "date": "2026-10-15",
+      "kind": "substantive-rewrite",
+      "topic_keys": [
+        "education-library-books"
+      ],
+      "question_before": "How should schools handle challenges to books in libraries and classrooms?",
+      "question_after": "unchanged",
+      "description": "Season 3 Draft A: five rungs, one act each ('the most a challenge can do to a book'); local evidence basis set to own-words.",
+      "sources": [
+        "backend/migrations/CA_0310_library_books_s3_draft_a_revision.sql",
+        "backend/migrations/CA_0311_library_books_local_own_words.sql",
+        "docs/codebook/annex/season3/education-library-books.md"
+      ],
+      "note": "Pinned in draft Season 3; not yet live."
+    },
+    {
+      "id": "C60",
+      "date": "2026-10-16",
+      "kind": "retired",
+      "topic_keys": [
+        "education-school-budget",
+        "education-gender-identity"
+      ],
+      "question_before": null,
+      "question_after": null,
+      "description": "School budget was removed from draft Season 3 (parked, not dropped: 167 of 176 school acts were Yes votes); school budget and gender identity were removed from the Education lens (school boards could not be seated on gender identity).",
+      "sources": [
+        "backend/migrations/CA_0313_s3_education_lens_cleanup.sql",
+        "docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md (EGI and school-budget decision records)"
+      ],
+      "note": "Gender identity stays in Season 3 on rev 1; school budget stays in open Season 2."
+    },
+    {
+      "id": "C61",
+      "date": "2026-10-19/20",
+      "kind": "substantive-rewrite",
+      "topic_keys": [
+        "education-equity-programs"
+      ],
+      "question_before": "How should schools address gaps in achievement and opportunity between groups of students?",
+      "question_after": "What should schools do about equity programs, such as equity offices, plans and staff training?",
+      "description": "Season 3 draft B': the question now asks about equity programs (offices, plans, training), from requiring them to banning them; rung map 1:2,2:1,3:invalidated,4:4,5:5.",
+      "sources": [
+        "backend/migrations/CA_0314_equity_programs_s3_draft_b_prime_revision.sql",
+        "backend/migrations/CA_0312_curriculum_equity_local_own_words.sql",
+        "docs/codebook/annex/season3/education-equity-programs.md"
+      ],
+      "note": "Pinned in draft Season 3."
+    },
+    {
+      "id": "C62",
+      "date": "2026-10-20",
+      "kind": "substantive-rewrite",
+      "topic_keys": [
+        "education-school-police"
+      ],
+      "question_before": "What role should police officers play in schools?",
+      "question_after": "Should schools have police officers on campus?",
+      "description": "Season 3 draft C: rungs ordered by how much police presence schools have (remove from all schools ... officer in every school); the officer's role is off the ladder.",
+      "sources": [
+        "backend/migrations/CA_0315_school_police_s3_draft_c_revision.sql",
+        "docs/codebook/annex/season3/education-school-police.md"
+      ],
+      "note": "Pinned in draft Season 3."
+    },
+    {
+      "id": "C63",
+      "date": "2026-10-21 (rev 4), 2026-10-26 (rev 5), 2026-10-29 (rev 6)",
+      "kind": "substantive-rewrite",
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "question_before": "How should the government verify a voter's identity and eligibility?",
+      "question_after": "What proof of identity or citizenship should a person have to show to cast a ballot or to register to vote?",
+      "description": "Season 3 revisions: rungs run from no ID, to non-photo ID, to photo ID with affidavit, to ID required before a ballot counts, to documentary proof of citizenship. Rev 4 asked '...to show to vote?'; revs 5-6 added 'to cast a ballot or to register to vote'; rev 6 reworded rung 2.",
+      "sources": [
+        "backend/migrations/CA_0318_voting_rights_s3_draft_c_revision.sql",
+        "backend/migrations/CA_0334_voting_rights_s3_draft_f_revision.sql",
+        "backend/migrations/CA_0336_voting_rights_s3_draft_i_revision.sql",
+        "docs/codebook/annex/season3/voting-rights.md",
+        ".claude/skills/season-topic-prep/RULINGS.md"
+      ],
+      "note": "Pinned in draft Season 3 (rev 6)."
+    },
+    {
+      "id": "C64",
+      "date": "2026-10-30 (rev 4), 2026-11-03 (rev 5), 2026-11-22 (rev 6)",
+      "kind": "substantive-rewrite",
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "question_before": "How should the government regulate firearms?",
+      "question_after": "unchanged",
+      "description": "Season 3 rewrite: each rung names one kind of gun law (ban ownership; ban a type; add limits on buying/having/carrying; make buying/having/carrying easier; repeal permit or registration laws); local evidence basis set to own-words.",
+      "sources": [
+        "backend/migrations/CA_0338_gun_policy_s3_draft_b_revision.sql",
+        "backend/migrations/CA_0356_gun_policy_s3_rev5_rung3_rewrite.sql",
+        "backend/migrations/CA_0412_gun_policy_s3_rev6_rung4_rewrite.sql",
+        "backend/migrations/CA_0414_gun_policy_local_evidence_basis_own_words.sql",
+        "docs/codebook/annex/season3/gun-policy.md"
+      ],
+      "note": "Pinned in draft Season 3 (rev 6)."
+    },
+    {
+      "id": "C65",
+      "date": "2026-10-31",
+      "kind": "new",
+      "topic_keys": [
+        "border-security",
+        "2020-election",
+        "cannabis-policy",
+        "israel-military-aid",
+        "military-intervention",
+        "defense-spending",
+        "minimum-wage",
+        "gun-policy",
+        "ranked-choice-voting",
+        "education-school-budget",
+        "education-curriculum",
+        "education-equity-programs",
+        "education-gender-identity",
+        "education-library-books",
+        "education-school-police",
+        "education-charter-authorization",
+        "education-ai"
+      ],
+      "question_before": null,
+      "question_after": null,
+      "description": "The 17 topics new in Season 2 got Focused Communities and were marked is_live, so candidates (not just voters) could answer them; they had been voter-visible since Season 2 opened.",
+      "sources": [
+        "backend/migrations/CA_0343_focused_communities_season2_backfill.sql",
+        "backend/migrations/CA_0344_season2_topics_live.sql",
+        "backend/migrations/CA_0341_focused_communities_seasons.sql",
+        "backend/migrations/CC_0041_season2_new_topic_categories.sql"
+      ],
+      "note": "Status change only; the 17-key list is inferred (CA_0344 lists them only by gate, not by name in its header). This is the same set as C4, C5, C40, C47-C53."
+    },
+    {
+      "id": "C66",
+      "date": "unknown (before 2026-10-31)",
+      "kind": "new",
+      "topic_keys": [
+        "election-access"
+      ],
+      "question_before": "not in repo",
+      "question_after": "not in repo",
+      "description": "A staged topic 'election-access' exists in no season; the repo has no creation migration, question or ladder for it.",
+      "sources": [
+        "backend/migrations/CA_0344_season2_topics_live.sql (line ~160)"
+      ],
+      "note": "Possibly the answer to the 'ballot access ladder' proposal (F12), but the repo does not say so."
+    }
+  ],
+  "candidates": [
+    {
+      "id": "F1",
+      "name": "Legal immigration levels / 'legal front door'",
+      "question_or_description": "CA_0025: 'Legal-immigration LEVELS were deliberately deferred (a magnitude dial, decision pending Season 2)'. CA_0066: 'A proper \"legal front door\" rebuild (admission + treatment of legal/prospective immigrants) can be authored fresh later if that dimension is wanted back.' The rejected v2 draft was a 'pure legal-admission dial (\"much/modestly easier ... stop most legal immigration\")'.",
+      "source": [
+        "backend/migrations/CA_0025_border_security_topic.sql",
+        "backend/migrations/CA_0066_immigration_freeze_remove_s2.sql",
+        ".claude/skills/compass-topic-builder/SKILL.md (split example 'Immigration -> Legal Immigration + Border Security')"
+      ]
+    },
+    {
+      "id": "F2",
+      "name": "Immigrant benefits / services",
+      "question_or_description": "CA_0025: 'benefits/services and family-vs-skills composition are left as possible future topics.'",
+      "source": [
+        "backend/migrations/CA_0025_border_security_topic.sql"
+      ]
+    },
+    {
+      "id": "F3",
+      "name": "Family-based vs skills-based immigration composition",
+      "question_or_description": "Same CA_0025 sentence: 'family-vs-skills composition are left as possible future topics.'",
+      "source": [
+        "backend/migrations/CA_0025_border_security_topic.sql"
+      ]
+    },
+    {
+      "id": "F4",
+      "name": "Drug policy (harder drugs)",
+      "question_or_description": "CA_0083 scoped cannabis narrowly instead of 'the broad prohibition-to-harm-reduction \"Drug Policy\" axis'; 'A future harder-drugs topic can take the broad axis without colliding on topic_key.'",
+      "source": [
+        "backend/migrations/CA_0083_cannabis_policy_topic.sql"
+      ]
+    },
+    {
+      "id": "F5",
+      "name": "Iran strike question",
+      "question_or_description": "CA_0089: '\"Should the US have struck Iran?\" is a one-time event, not a standing spectrum, so it fails the axis test.' Rejected; absorbed by military-intervention.",
+      "source": [
+        "backend/migrations/CA_0089_military_intervention_topic.sql"
+      ],
+      "note": "Discussed and rejected, not pending."
+    },
+    {
+      "id": "F6",
+      "name": "Global force posture (separate from budget)",
+      "question_or_description": "CA_0091: 'Budget size and global engagement are independent ... If a posture axis is wanted later, build it as a separate topic.'",
+      "source": [
+        "backend/migrations/CA_0091_defense_spending_topic.sql"
+      ],
+      "note": "military-intervention (C49) may already cover this; the repo does not say."
+    },
+    {
+      "id": "F7",
+      "name": "education-discipline",
+      "question_or_description": "Dropped from the original 9 education drafts: 'education-discipline (bundles into other votes)'.",
+      "source": [
+        "backend/migrations/CA_0075_education_lens_topics.sql"
+      ],
+      "note": "Draft question text not in repo."
+    },
+    {
+      "id": "F8",
+      "name": "education-teacher-pay",
+      "question_or_description": "Dropped: 'education-teacher-pay (valence — absorbed by School Budget)'.",
+      "source": [
+        "backend/migrations/CA_0075_education_lens_topics.sql"
+      ],
+      "note": "Draft question text not in repo."
+    },
+    {
+      "id": "F9",
+      "name": "education-school-closures",
+      "question_or_description": "Dropped from the original 9 drafts: 'education-school-closures' (no reason given).",
+      "source": [
+        "backend/migrations/CA_0075_education_lens_topics.sql"
+      ],
+      "note": "Draft question text not in repo."
+    },
+    {
+      "id": "F10",
+      "name": "Campaign Transparency (staged, never pinned)",
+      "question_or_description": "'What should the public be able to know about who funds political campaigns?' Rungs: real-time disclosure of every donor ... require no public disclosure.",
+      "source": [
+        "backend/migrations/CA_0042_campaign_transparency_topic.sql",
+        "backend/migrations/CA_0344_season2_topics_live.sql"
+      ],
+      "note": "Exists in the database as a staged topic (change C18) but is in no season."
+    },
+    {
+      "id": "F11",
+      "name": "election-access (staged, no content in repo)",
+      "question_or_description": "Named only as a staged topic in no season.",
+      "source": [
+        "backend/migrations/CA_0344_season2_topics_live.sql"
+      ],
+      "note": "See change C66."
+    },
+    {
+      "id": "F12",
+      "name": "Ballot access ladder",
+      "question_or_description": "P7: 'voting-rights is now voter-ID only ... early voting, mail access and registration are no longer anywhere on it.' Proposed: 'a ruling on whether ballot access deserves its own ladder'.",
+      "source": [
+        "docs/superpowers/specs/2026-09-23-stance-program-design.md (sec 12.2 P7, 12.3 item 3)",
+        "docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md (voting-rights: 'Ballot access has no ladder (P7)')"
+      ]
+    },
+    {
+      "id": "F13",
+      "name": "Local elections topic (county clerks)",
+      "question_or_description": "'elections / voting-rights | LOCAL ... The state scale has voting-rights; the local one does not — yet county clerks are the officials most likely to hold a public position on exactly this axis'.",
+      "source": [
+        "backend/data/stance-research/colorado-springs/NOTES.md (Scale-coverage gaps)"
+      ],
+      "note": "Same note lists privacy/surveillance (state) and firearms (state) gaps, later covered by surveillance-technology and gun-policy."
+    },
+    {
+      "id": "F14",
+      "name": "tenant-protections (local)",
+      "question_or_description": "'A tenant-protections ladder at local, whose rungs are enforcement mechanisms — who acts when a repair is not made ... tenant self-help with rent deduction · a city inspection-and-order regime · landlord licensing conditions · state-law remedies only (escrow and the courts) · no local role.' Alternative: widen rent-regulation chair 3.",
+      "source": [
+        ".planning/todos/2026-10-03-local-ladder-defects-season-3.md (items 1 and 8)"
+      ]
+    },
+    {
+      "id": "F15",
+      "name": "Medicaid-only state ladder",
+      "question_or_description": "For medicare/aid: 'Options: a Medicaid-only state ladder, or a per-level note. Suggested state rung 4: \"scale back Medicaid eligibility or benefits, shifting more coverage to private insurance\".'",
+      "source": [
+        ".planning/todos/2026-10-01-season-3-ladder-notes.md (line ~164)"
+      ],
+      "note": "A per-level variant of an existing topic, not a separate topic."
+    },
+    {
+      "id": "F16",
+      "name": "Climate adaptation / resilience",
+      "question_or_description": "'bay water quality, septic-to-sewer and sea-level-rise resilience now match no topic at all ... Whoever next reads the climate-change ladder should decide whether they belong there.'",
+      "source": [
+        "backend/data/stance-research/2026-09-07-miamidade-refusals.md",
+        ".planning/todos/2026-09-07-miamidade-compass-stances.md"
+      ],
+      "note": "Raised as a gap; could become a new topic or a climate-change change."
+    },
+    {
+      "id": "F17",
+      "name": "Short-Term Rental Regulation",
+      "question_or_description": "Skill worked example: title 'Short-Term Rental Regulation', question 'How should government regulate short-term rental properties like Airbnb?'",
+      "source": [
+        ".claude/skills/compass-topic-builder/SKILL.md (STEP 3a)"
+      ],
+      "note": "Illustrative example in the skill, not a recorded proposal."
+    },
+    {
+      "id": "F18",
+      "name": "Parental notification draft A1 v2 (education-gender-identity)",
+      "question_or_description": "Draft question: 'When a student wants to use a different name or gender identity at school, who decides whether parents are told?' Parked 2026-10-14, not dropped; rung 5 widening ruled (A1 v2.1).",
+      "source": [
+        "docs/superpowers/specs/2026-10-08-egi-pilot-draft-ladders.md",
+        "docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md (EGI decision record)",
+        "docs/superpowers/specs/2026-10-08-egi-a1v2-broad-research.md"
+      ],
+      "note": "A candidate revision of an existing topic, not a new topic."
+    }
+  ],
+  "notes": "Sources: migration headers in backend/migrations, the Season 3 ladder worksheet (docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md, which lists every topic's revisions, classes and publish dates as read from prod on 2026-10-07), codebook annexes, and dated research snapshots (backend/data/stance-research/*/topics*.json) used to recover old question texts. Git history is shallow (51 commits; all migration files show as added 2026-11-25), so git log gave no dates. Uncertain: (1) Ten revisions have no migration in the repo and are known only from the worksheet rationale excerpts and snapshots: abortion rev5, fossil-fuels rev3, tariffs rev3, public-safety-approach rev4, voting-rights S2 rev3, climate-change/Clean Energy rev3, school-vouchers rev3, judicial-bail-pretrial rev3 (and the CC_0031 reclassified revisions). CC_0031 says Chris Andrews staged 28 revisions for Season 2, most through the admin UI. (2) The founding Season 1 topics (44 by 2026-08-21) were mostly created through the admin UI; only the 8 judicial topics (113) have a creation migration. Migration 063 says 26 topics were live on 2026-04-11; creation dates of the others (e.g. data-centers, the 10 local-lens topics, redistricting published 2026-03-15) are not documented. (3) The April 2026 v1 texts of the six rewritten topics are not in the repo. (4) Many 'clarifying' entries changed only chair (rung) text, with the question unchanged; question_after = 'unchanged' marks those. (5) Excluded as not question changes: scope/role changes (193, 063, 1543-1545, 1735, CA_0302, CA_0256, CC_0052, CA_0311/0312/0414 evidence-basis), lens changes (CA_0076, CC_0086), category changes (148, CC_0041), the topic_key column (055) and the season machinery (CA_0011-CA_0024, CA_0341). They appear only as supporting sources. (6) Season timeline: Season 1 open from 2026-08-27 (44 topics); Season 2 opened 2026-09-04 with 60 topics (43 carried, immigration removed, 17 new); draft Season 3 created 2026-09-12 with 61 (Season 2 plus surveillance-technology), later minus education-school-budget."
+}
