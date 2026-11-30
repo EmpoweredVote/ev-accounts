@@ -1,0 +1,180 @@
+<title>Record Filter Check</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one centred reading column; subject card on top, item below, answer bar under it. */
+:root {
+  --bg: #f5f6f4; --surface: #ffffff; --fg: #1c211e; --muted: #5d6762; --line: #d9ddd9;
+  --accent: #2f5d50; --accent-soft: #e3ece8;
+  --yes: #2f6b3c; --no: #9b3b2e; --cant: #6b6455;
+  --font: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #141816; --surface: #1c211f; --fg: #e6ebe8; --muted: #9aa49f; --line: #303834;
+  --accent: #8cc2b1; --accent-soft: #23302c; --yes: #7fc08d; --no: #e58c7c; --cant: #bdb49f; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #141816; --surface: #1c211f; --fg: #e6ebe8; --muted: #9aa49f; --line: #303834;
+  --accent: #8cc2b1; --accent-soft: #23302c; --yes: #7fc08d; --no: #e58c7c; --cant: #bdb49f; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font-family: var(--font); font-size: 16px; line-height: 1.55; }
+.wrap { max-width: 720px; margin: 0 auto; padding-block: 24px 48px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 16px; }
+header { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px 16px; }
+h1 { font-size: 1.15rem; font-weight: 600; margin: 0; text-wrap: balance; }
+.progress { font-family: var(--mono); font-size: .85rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.bar { height: 4px; background: var(--line); border-radius: 2px; overflow: hidden; }
+.bar > span { display: block; height: 100%; background: var(--accent); width: 0; transition: width .2s; }
+.subject { background: var(--accent-soft); border-radius: 8px; padding: 14px 16px; display: grid; gap: 4px; }
+.label { font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); font-weight: 500; }
+.subject .name { font-size: 1.25rem; font-weight: 600; color: var(--accent); }
+.subject .def { color: var(--fg); }
+.item { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 18px; display: grid; gap: 10px; min-width: 0; }
+.meta { display: flex; flex-wrap: wrap; gap: 6px 14px; font-family: var(--mono); font-size: .85rem; color: var(--muted); }
+.meta b { color: var(--fg); font-weight: 500; }
+.title { font-size: 1.05rem; font-weight: 600; overflow-wrap: anywhere; }
+.summary { color: var(--fg); overflow-wrap: anywhere; white-space: pre-wrap; }
+.nosum { color: var(--muted); font-style: italic; }
+.answers { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+@media (max-width: 520px) { .answers { grid-template-columns: 1fr; } }
+button { font: inherit; cursor: pointer; border-radius: 8px; }
+.ans { padding: 14px 10px; border: 2px solid var(--line); background: var(--surface); color: var(--fg); font-weight: 600; display: grid; gap: 2px; }
+.ans small { font-weight: 400; font-family: var(--mono); color: var(--muted); font-size: .75rem; }
+.ans[data-a="yes"]:hover, .ans[data-a="yes"].on { border-color: var(--yes); color: var(--yes); }
+.ans[data-a="no"]:hover, .ans[data-a="no"].on { border-color: var(--no); color: var(--no); }
+.ans[data-a="cant"]:hover, .ans[data-a="cant"].on { border-color: var(--cant); color: var(--cant); }
+.ans.on { background: var(--bg); }
+.nav { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; }
+.nav button { padding: 8px 12px; border: 1px solid var(--line); background: transparent; color: var(--fg); font-size: .9rem; }
+.nav button:disabled { opacity: .4; cursor: default; }
+.status { font-size: .85rem; color: var(--muted); min-height: 1.3em; }
+.status.err { color: var(--no); }
+.done { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 18px; }
+button:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) { .bar > span { transition: none; } }
+</style>
+
+<div class="wrap">
+  <header>
+    <h1>Is this item about this subject?</h1>
+    <div class="progress" id="progress">Loading items…</div>
+  </header>
+  <div class="bar"><span id="barfill"></span></div>
+
+  <div id="card" hidden>
+    <div style="display:grid;gap:16px">
+      <section class="subject" aria-label="Subject">
+        <span class="label">Subject</span>
+        <span class="name" id="sname"></span>
+        <span class="def" id="sdef"></span>
+      </section>
+      <section class="item" aria-label="Item">
+        <div class="meta"><span>Item <b id="inum"></b></span><span id="iplace"></span><span id="isession"></span><span id="ipos"></span></div>
+        <div class="title" id="ititle"></div>
+        <div class="summary" id="isum"></div>
+      </section>
+      <div class="answers">
+        <button class="ans" id="btn-yes" data-a="yes">Yes, about this subject<small>key Y</small></button>
+        <button class="ans" id="btn-no" data-a="no">No<small>key N</small></button>
+        <button class="ans" id="btn-cant" data-a="cant">Can't tell<small>key C</small></button>
+      </div>
+      <div class="nav">
+        <button id="prev">← Previous</button>
+        <span class="status" id="status"></span>
+        <button id="next">Next →</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="done" id="done" hidden>
+    <strong>All items answered.</strong> Tell Claude you are done and it will score your answers.
+    You can still go back and change any answer.
+    <div style="margin-top:12px"><button class="nav" id="review" style="padding:8px 12px;border:1px solid var(--line);background:transparent;color:var(--fg)">Back to the first item</button></div>
+  </div>
+  <div class="status" id="global"></div>
+</div>
+
+<script>
+(function () {
+  let items = [], answers = {}, idx = 0, db = null, coll = null, ready = false;
+  const $ = (id) => document.getElementById(id);
+  const LABEL = { yes: "Yes", no: "No", cant: "Can't tell" };
+
+  function countDone() { return items.filter((it) => answers[it.id]).length; }
+  function firstOpen(from) {
+    for (let k = 0; k < items.length; k++) { const j = (from + k) % items.length; if (!answers[items[j].id]) return j; }
+    return -1;
+  }
+  function render() {
+    const n = countDone();
+    $("progress").textContent = n + " of " + items.length + " answered";
+    $("barfill").style.width = items.length ? (100 * n / items.length) + "%" : "0";
+    if (!items.length) return;
+    const it = items[idx];
+    $("card").hidden = false;
+    $("sname").textContent = it.subject;
+    $("sdef").textContent = it.include;
+    $("inum").textContent = it.number;
+    $("iplace").textContent = it.place;
+    $("isession").textContent = it.session;
+    $("ipos").textContent = "#" + (idx + 1);
+    $("ititle").textContent = it.title || "(no title)";
+    if (it.summary) { $("isum").textContent = it.summary; $("isum").className = "summary"; }
+    else { $("isum").textContent = "No summary on file."; $("isum").className = "summary nosum"; }
+    const a = answers[it.id];
+    ["yes", "no", "cant"].forEach((k) => $("btn-" + k).classList.toggle("on", a === k));
+    $("prev").disabled = idx === 0;
+    $("next").disabled = idx === items.length - 1;
+    $("done").hidden = n < items.length;
+  }
+  async function answer(a) {
+    if (!items.length) return;
+    const it = items[idx];
+    if (!coll) { $("status").textContent = "Answers cannot be saved here. Open the page while signed in to claude.ai."; $("status").className = "status err"; return; }
+    const prev = answers[it.id];
+    answers[it.id] = a; // show at once; snapshot confirms
+    $("status").textContent = "Saving…"; $("status").className = "status";
+    try {
+      await coll.doc(it.id).set({ a: a, at: new Date().toISOString() });
+      $("status").textContent = "Saved: " + LABEL[a];
+      const nxt = firstOpen(idx + 1);
+      if (nxt >= 0) idx = nxt;
+    } catch (e) {
+      if (prev) answers[it.id] = prev; else delete answers[it.id];
+      $("status").textContent = "Not saved (" + ((e && e.code) || "error") + "). Press the button again.";
+      $("status").className = "status err";
+    }
+    render();
+  }
+  ["yes", "no", "cant"].forEach((k) => $("btn-" + k).addEventListener("click", () => answer(k)));
+  $("prev").addEventListener("click", () => { if (idx > 0) { idx--; $("status").textContent = ""; render(); } });
+  $("next").addEventListener("click", () => { if (idx < items.length - 1) { idx++; $("status").textContent = ""; render(); } });
+  $("review").addEventListener("click", () => { idx = 0; render(); });
+  document.addEventListener("keydown", (e) => {
+    if (e.metaKey || e.ctrlKey || e.altKey) return;
+    const k = e.key.toLowerCase();
+    if (k === "y") answer("yes"); else if (k === "n") answer("no"); else if (k === "c") answer("cant");
+    else if (e.key === "ArrowLeft") $("prev").click(); else if (e.key === "ArrowRight") $("next").click();
+  });
+
+  fetch("items.json").then((r) => r.json()).then((data) => {
+    items = data; render();
+    connect();
+  }).catch(() => { $("progress").textContent = "Could not load the items. Reload the page."; });
+
+  async function connect() {
+    const timer = setTimeout(() => { if (!ready) $("global").textContent = "Still connecting to saved answers…"; }, 10000);
+    try { db = window.claude && (await window.claude.use("db")); } catch (e) { db = null; }
+    if (!db) { clearTimeout(timer); $("global").textContent = "Saved answers are not available in this view. Open the page signed in to claude.ai to answer."; return; }
+    coll = db.collection("answers");
+    coll.onSnapshot((snap) => {
+      clearTimeout(timer); $("global").textContent = "";
+      const next = {};
+      snap.docs.forEach((d) => { const v = d.data(); if (v && LABEL[v.a]) next[d.id] = v.a; });
+      answers = next;
+      if (!ready) { ready = true; const j = firstOpen(0); idx = j >= 0 ? j : 0; }
+      render();
+    }, (e) => { clearTimeout(timer); $("global").textContent = "Lost the link to saved answers (" + (e && e.code) + "). Reload the page."; });
+  }
+})();
+</script>
