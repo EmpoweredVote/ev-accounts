@@ -193,6 +193,30 @@ FROM pick ORDER BY type, state, votes DESC
 Rob Bishop (Utah House, 11,971 votes) was left out: that is far more than a state term allows and looks like the
 former congressman's federal votes on the same row. Worth a separate look; not part of this check.
 
+**Resolved 2026-11-30: the row is correct.** Politician `9c3974cb-355e-49ce-8633-c4450e27e4a8` is the former US
+Representative Rob Bishop (Bioguide `B001250`, Utah 1st district 2003–2021), now in Utah House District 6. A person
+confirmed it by hand against the Utah House member page and his congressional biography. There is one row and no
+merge. Production, read-only, filtered by `politician_id`:
+
+| Vote source | Bill source / jurisdiction | Rows | Vote dates |
+|---|---|---:|---|
+| `house-clerk` | `congress` / `federal` | 9,906 (331 with no bill: procedural votes) | 2003-01-07 to 2016-12-08 |
+| `legiscan` | `congress` / `federal` | 2,065 | 2017-01-03 to 2020-12-28 |
+
+None is a Utah vote. The Utah roster loader (`load-ut-state-legislators.ts`) created the row on 2026-05-22.
+`CA_0358` set the Bioguide id and `CA_0359` linked LegiScan person 9243 (the federal record), both on purpose, so the
+federal vote loaders attached his House votes.
+
+What this means for the record work: **a person's record is not one level.** A former member of Congress who now
+holds a state or local seat carries their federal votes on the same row (`CA_0358` covers 59 such people), and a
+candidate list built from all of a person's items would offer 2003–2020 US House votes as their Utah House record.
+`candidate-record-items.ts` should select items by the level of the bill (`legislative_bills.jurisdiction`) and,
+where it matters, the vote date, not by the person alone.
+
+Separate gap, not part of this check: Bishop has **no Utah votes**, and neither do 33 of the other 74 current Utah
+House members (41 of 75 have a `legiscan-state-people` link in `legislative_politician_id_map`). The Utah state
+LegiScan import should be checked for why they were not linked.
+
 **Classification coverage per person** (the same items query, then
 `LEFT JOIN essentials.bill_record_class k ON k.bill_id = items.bill_id AND k.status = 'published'`, counting
 `k.bill_id` and `k.ceremonial`). **Controls** as described above, each filtered by one `politician_id` or one
