@@ -6,7 +6,8 @@
  * as a rehearsal on production data (scripts/leadership-drift-rehearse.ts, always rolled back).
  */
 import type { PoolClient } from 'pg';
-import type { OurFullRow, PersonRecord, ResolvedInsert, RoleChange } from './plan.js';
+import { personKey, type OurFullRow, type PersonRecord, type PlannedInsert, type ResolvedChange } from './plan.js';
+import { namesMatch, nameTokens } from './rules.js';
 
 type Q = Pick<PoolClient, 'query'>;
 
@@ -34,31 +35,63 @@ export async function readOurFullRows(client: Q): Promise<OurFullRow[]> {
   }));
 }
 
-/** Rule 5's facts: every politician carrying each bioguide id, and whether they hold a current House / Senate seat. */
-export async function resolvePeople(client: Q, bioguides: string[]): Promise<Map<string, PersonRecord>> {
-  const out = new Map<string, PersonRecord>(bioguides.map((b) => [b, { bioguide: b, matches: [] }]));
-  if (!bioguides.length) return out;
-  const { rows } = await client.query(
-    `SELECT p.bioguide_id, p.id, p.full_name,
-            EXISTS (SELECT 1 FROM essentials.office_current_holder och
+const SEATED = (chamber: string) => `EXISTS (SELECT 1 FROM essentials.office_current_holder och
                       JOIN essentials.offices o ON o.id = och.office_id
                       JOIN essentials.chambers c ON c.id = o.chamber_id
-                     WHERE och.politician_id = p.id AND c.name = 'U.S. House of Representatives') AS seated_house,
-            EXISTS (SELECT 1 FROM essentials.office_current_holder och
-                      JOIN essentials.offices o ON o.id = och.office_id
-                      JOIN essentials.chambers c ON c.id = o.chamber_id
-                     WHERE och.politician_id = p.id AND c.name = 'U.S. Senate') AS seated_senate
-       FROM essentials.politicians p
-      WHERE p.bioguide_id = ANY($1::text[])`,
-    [bioguides],
-  );
-  for (const r of rows) {
-    out.get(r.bioguide_id)?.matches.push({ id: r.id, fullName: r.full_name, seatedHouse: r.seated_house, seatedSenate: r.seated_senate });
+                     WHERE och.politician_id = p.id AND c.name = '${chamber}')`;
+const HOUSE = 'U.S. House of Representatives';
+const SENATE = 'U.S. Senate';
+
+/**
+ * Rule 5's facts, one record per insert (keyed by `personKey`): every politician carrying the bioguide id, or — when
+ * no source gave one — every member seated in that chamber whose name matches, with where each is seated.
+ */
+export async function resolvePeople(client: Q, inserts: Array<Pick<PlannedInsert, 'holder' | 'chamber'>>): Promise<Map<string, PersonRecord>> {
+  const out = new Map<string, PersonRecord>();
+  const bioguides = [...new Set(inserts.map((i) => i.holder.bioguide).filter((b): b is string => !!b))];
+  if (bioguides.length) {
+    const { rows } = await client.query(
+      `SELECT p.bioguide_id, p.id, p.full_name, ${SEATED(HOUSE)} AS seated_house, ${SEATED(SENATE)} AS seated_senate
+         FROM essentials.politicians p WHERE p.bioguide_id = ANY($1::text[])`,
+      [bioguides],
+    );
+    for (const b of bioguides) out.set(`bio:${b}`, { by: 'bioguide', matches: [] });
+    for (const r of rows) {
+      out.get(`bio:${r.bioguide_id}`)!.matches.push({
+        id: r.id, fullName: r.full_name, bioguide: r.bioguide_id, seatedHouse: r.seated_house, seatedSenate: r.seated_senate,
+      });
+    }
+  }
+  for (const chamber of ['house', 'senate'] as const) {
+    const wanted = inserts.filter((i) => !i.holder.bioguide && i.chamber === chamber);
+    if (!wanted.length) continue;
+    // The chamber's seated members (about 435 or 100 rows), matched by name here, not in SQL (no unaccent in prod).
+    const { rows } = await client.query(
+      `SELECT DISTINCT ON (p.id) p.id, p.full_name, p.bioguide_id
+         FROM essentials.office_current_holder och
+         JOIN essentials.offices o ON o.id = och.office_id
+         JOIN essentials.chambers c ON c.id = o.chamber_id
+         JOIN essentials.politicians p ON p.id = och.politician_id
+        WHERE c.name = $1`,
+      [chamber === 'house' ? HOUSE : SENATE],
+    );
+    for (const i of wanted) {
+      // Look up by full names only; a surname a site printed alone would match every namesake.
+      const all = [i.holder.name, ...i.holder.alt];
+      const full = all.filter((n) => nameTokens(n).length > 1);
+      const names = full.length ? full : all;
+      out.set(personKey(i), {
+        by: 'name',
+        matches: rows
+          .filter((r) => names.some((n) => namesMatch(r.full_name, n)))
+          .map((r) => ({ id: r.id, fullName: r.full_name, bioguide: r.bioguide_id, seatedHouse: chamber === 'house', seatedSenate: chamber === 'senate' })),
+      });
+    }
   }
   return out;
 }
 
-export type ExecChange = Omit<RoleChange, 'inserts'> & { inserts: ResolvedInsert[] };
+export type ExecChange = ResolvedChange;
 
 /**
  * Write the changes, then check the result in the same transaction. Throws on any failed check; the caller rolls back.

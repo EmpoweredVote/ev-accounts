@@ -3,7 +3,7 @@
  * Ids and politician ids are stand-ins; titles, holders, bioguide ids, role kinds, public titles and sources are real.
  */
 import type { OurFullRow } from '../plan.js';
-import { TITLE_META, theirWord } from '../plan.js';
+import { fillTitle, wordTitle } from '../titling.js';
 
 const RAW: Array<[string, string, string, string, string]> = [
   ['house', 'Assistant House Minority Leader', 'N000191', 'Joe Neguse', 'congress-legislators | CA_0444'],
@@ -36,14 +36,15 @@ const RAW: Array<[string, string, string, string, string]> = [
 ];
 
 export const OURS_FULL: OurFullRow[] = RAW.map(([chamber, title, bioguide, fullName, source], i) => {
-  const meta = TITLE_META[title];
+  const w = wordTitle(title);
+  if ('held' in w) throw new Error(`fixture title not worded: ${title}`);
   return {
     id: `row-${i}`,
     politicianId: `pol-${bioguide}`,
     chamber: chamber as 'house' | 'senate',
     title,
-    roleKind: meta.roleKind,
-    publicTitle: meta.publicTitle ? meta.publicTitle.replace('{their}', theirWord(bioguide === 'S000033' ? 'Independent' : 'Democrat')!) : null,
+    roleKind: w.roleKind,
+    publicTitle: w.template ? fillTitle(w.template, bioguide === 'S000033' ? 'Independent' : 'Democrat') : null,
     source,
     startDate: new Date(title.includes('Policy Committee Chair') && chamber === 'house' ? '2026-04-15T00:00:00Z' : '2025-01-03T00:00:00Z'),
     bioguide,

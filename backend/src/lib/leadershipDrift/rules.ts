@@ -29,6 +29,8 @@ export interface Holder {
   /** congress-legislators only: the party of the latest term ("Independent" for Sanders). Used ONLY to word a
    *  party-free public title ("their party's" vs "their caucus's"); never stored or shown. */
   party?: string;
+  /** The bioguide id was attached by linkToRoster (a name matched one member), not printed by the source itself. */
+  linked?: true;
 }
 
 export interface SourceRole {
@@ -55,6 +57,16 @@ export interface SourceReading {
   unmapped: Array<{ chamber: Chamber; label: string; name: string }>;
   /** Set when the source could not be read or did not look like a leadership list: the check has no verdict from it. */
   blind?: string;
+  /** Office sites only: the titles this site speaks for. A blind site holds changes to these roles. */
+  covers?: string[];
+  /** senate.gov / house.gov: the party the page calls the majority (office sites need it to read "Democratic Leader"). */
+  majority?: Party | null;
+  /** congress-legislators only: latest-term party of EVERY current member, by bioguide id (to word a public title). */
+  partyByBioguide?: Record<string, string>;
+  /** true for the chamber's official sources (senate.gov, house.gov, clerk.house.gov, office sites). */
+  official?: boolean;
+  /** congress-legislators only: every current member, for identity (linkToRoster) — never for who holds a role. */
+  roster?: Array<{ bioguide: string; chamber: Chamber; names: string[] }>;
 }
 
 export interface OurRow {
@@ -63,32 +75,6 @@ export interface OurRow {
   bioguide: string | null;
   fullName: string;
 }
-
-/**
- * A disagreement a person has checked and accepted, so the weekly mail does not repeat it. It suppresses only the
- * EXACT reading named: the source still listing exactly these holders (by bioguide) for this role. When the source
- * changes, the entry stops matching and is reported as stale, so it gets removed rather than kept forever.
- * Bioguide-less (official page) readings cannot be accepted; only congress-legislators has ids.
- */
-export interface AcceptedDisagreement {
-  chamber: Chamber;
-  title: string;
-  source: string;
-  holds: string[];
-  reason: string;
-}
-
-export const ACCEPTED_DISAGREEMENTS: AcceptedDisagreement[] = [
-  {
-    chamber: 'house',
-    title: 'House Republican Policy Committee Chair',
-    source: 'congress-legislators',
-    holds: ['H001082'],
-    reason:
-      'congress-legislators still lists Kevin Hern. Jay Obernolte replaced him on 2026-04-15 (house.gov, ' +
-      'clerk.house.gov, republicanpolicy.house.gov; CA_0444 header). Accepted 2026-11-29; remove when the file is fixed.',
-  },
-];
 
 // ---------------------------------------------------------------------------------------------------------------
 // Names
@@ -116,13 +102,34 @@ export function firstNameFirst(name: string): string {
   return `${s.slice(i + 1).trim()} ${s.slice(0, i).trim()}`.trim();
 }
 
-/** Same person by name: same first token and the same surname (the last token, or the last two for compounds). */
+/** Common short forms of a first name. Both directions are checked; a pair not here is not the same name. */
+const NICKNAMES: Array<[string, string[]]> = [
+  ['richard', ['dick', 'rick', 'rich']], ['christopher', ['chris']], ['charles', ['chuck', 'charlie']],
+  ['william', ['bill', 'will']], ['robert', ['bob', 'rob', 'bobby']], ['james', ['jim', 'jimmy']], ['michael', ['mike']],
+  ['thomas', ['tom']], ['joseph', ['joe']], ['edward', ['ed', 'ted']], ['theodore', ['ted']], ['katherine', ['kate', 'katie']],
+  ['catherine', ['cathy', 'kate']], ['elizabeth', ['liz', 'beth']], ['patrick', ['pat']], ['daniel', ['dan']],
+  ['steven', ['steve']], ['stephen', ['steve']], ['anthony', ['tony']], ['bernard', ['bernie']], ['peter', ['pete']],
+  ['kenneth', ['ken']], ['gregory', ['greg']], ['timothy', ['tim']], ['samuel', ['sam']], ['benjamin', ['ben']],
+  ['andrew', ['andy']], ['nicholas', ['nick']], ['matthew', ['matt']], ['jeffrey', ['jeff']], ['gerald', ['jerry']],
+  ['donald', ['don']], ['ronald', ['ron']], ['douglas', ['doug']], ['frederick', ['fred']], ['charlotte', ['charlie']],
+];
+const NICK = new Map<string, Set<string>>();
+for (const [full, shorts] of NICKNAMES) {
+  for (const n of [full, ...shorts]) NICK.set(n, new Set([...(NICK.get(n) ?? []), full, ...shorts]));
+}
+const sameFirst = (a: string, b: string) => a === b || !!NICK.get(a)?.has(b);
+
+/**
+ * Same person by name: the same surname (the last token) and the same first name, allowing a common short form
+ * ("Dick" / "Richard"). A name of one token is a surname as a site printed it ("Chairman Obernolte"), and is compared
+ * on the surname alone.
+ */
 export function namesMatch(a: string, b: string): boolean {
   const ta = nameTokens(a);
   const tb = nameTokens(b);
   if (!ta.length || !tb.length) return false;
-  if (ta[0] !== tb[0]) return false;
-  return ta[ta.length - 1] === tb[tb.length - 1];
+  if (ta[ta.length - 1] !== tb[tb.length - 1]) return false;
+  return ta.length === 1 || tb.length === 1 || sameFirst(ta[0], tb[0]);
 }
 
 export function samePerson(x: Holder, y: Holder): boolean {
@@ -241,6 +248,10 @@ export const CONGRESS_LEGISLATORS_URL =
 /** congress-legislators: current `leadership_roles` (no `end`). Titles are already ours. */
 export function readCongressLegislators(text: string, url = CONGRESS_LEGISLATORS_URL): SourceReading {
   const reading = emptyReading('congress-legislators', url, ['house', 'senate'], true);
+  const parties: Record<string, string> = {};
+  reading.partyByBioguide = parties;
+  const roster: NonNullable<SourceReading['roster']> = [];
+  reading.roster = roster;
   let doc: unknown;
   try {
     doc = yamlLoad(text);
@@ -254,11 +265,20 @@ export function readCongressLegislators(text: string, url = CONGRESS_LEGISLATORS
   }
   type Yaml = {
     id?: { bioguide?: string };
-    terms?: Array<{ party?: string }>;
+    terms?: Array<{ party?: string; type?: string }>;
     name?: { first?: string; last?: string; nickname?: string; official_full?: string };
     leadership_roles?: Array<{ title?: string; chamber?: string; start?: string; end?: string }>;
   };
   for (const p of doc as Yaml[]) {
+    const lastTerm = p?.terms?.[p.terms.length - 1] as { party?: string; type?: string } | undefined;
+    const lastParty = lastTerm?.party;
+    if (p?.id?.bioguide && lastParty) parties[p.id.bioguide] = lastParty;
+    if (p?.id?.bioguide && (lastTerm?.type === 'rep' || lastTerm?.type === 'sen')) {
+      const n = p.name ?? {};
+      const names = [n.official_full, [n.first, n.last].filter(Boolean).join(' '), n.nickname ? `${n.nickname} ${n.last}` : '']
+        .filter((x): x is string => !!x);
+      roster.push({ bioguide: p.id.bioguide, chamber: lastTerm.type === 'rep' ? 'house' : 'senate', names });
+    }
     for (const r of p?.leadership_roles ?? []) {
       if (r.end) continue;
       const chamber = r.chamber as Chamber;
@@ -293,7 +313,7 @@ export const SENATE_URL = 'https://www.senate.gov/senators/leadership.htm';
  * so the committee chairs further down (same card shape) are never read as leadership.
  */
 export function readSenatePage(html: string, url = SENATE_URL): SourceReading {
-  const reading = emptyReading('senate.gov', url, ['senate'], true);
+  const reading = { ...emptyReading('senate.gov', url, ['senate'], true), official: true };
   const $ = cheerio.load(html);
   if (!/leadership/i.test($('title').text()) || !/current leadership/i.test($('body').text())) {
     reading.blind = `page does not look like the leadership list (title "${$('title').text().trim().slice(0, 80)}")`;
@@ -322,6 +342,7 @@ export function readSenatePage(html: string, url = SENATE_URL): SourceReading {
     entries.push({ party, label, holder: { bioguide, name, alt: [] } });
   });
   const majority = majorityOf(entries);
+  reading.majority = majority;
   for (const en of entries) place(reading, 'senate', en.party, en.label, en.holder, majority);
   if (reading.roles.length < 10 || !reading.roles.some((r) => r.title === 'President Pro Tempore of the Senate')) {
     reading.blind = `parsed ${reading.roles.length} roles; expected 10+ including the President Pro Tempore`;
@@ -333,7 +354,7 @@ export const HOUSE_URL = 'https://www.house.gov/leadership';
 
 /** house.gov: a Speaker block, then one `.leadership` column per party: <p><a>Label</a><br>Rep. Name<br>... */
 export function readHousePage(html: string, url = HOUSE_URL): SourceReading {
-  const reading = emptyReading('house.gov', url, ['house'], true);
+  const reading = { ...emptyReading('house.gov', url, ['house'], true), official: true };
   const $ = cheerio.load(html);
   const entries: Array<{ party: Party | null; label: string; holder: Holder }> = [];
   $('.leadership').each((_, col) => {
@@ -354,6 +375,7 @@ export function readHousePage(html: string, url = HOUSE_URL): SourceReading {
     });
   });
   const majority = majorityOf(entries);
+  reading.majority = majority;
   for (const en of entries) place(reading, 'house', en.party, en.label, en.holder, majority);
   if (reading.roles.length < 8 || !reading.roles.some((r) => r.title === 'Speaker of the House')) {
     reading.blind = `parsed ${reading.roles.length} roles; expected 8+ including the Speaker`;
@@ -365,7 +387,7 @@ export const CLERK_URL = 'https://clerk.house.gov/';
 
 /** clerk.house.gov home page: a Leadership panel of links labelled "Rep. Name, Title" under a party heading. Partial. */
 export function readClerkPage(html: string, url = CLERK_URL): SourceReading {
-  const reading = emptyReading('clerk.house.gov', url, ['house'], false);
+  const reading = { ...emptyReading('clerk.house.gov', url, ['house'], false), official: true };
   const $ = cheerio.load(html);
   const entries: Array<{ party: Party | null; label: string; holder: Holder }> = [];
   $('ul[aria-label$="leadership"]').each((_, ul) => {
@@ -386,16 +408,113 @@ export function readClerkPage(html: string, url = CLERK_URL): SourceReading {
   return reading;
 }
 
+/**
+ * Give a name-only holder (house.gov, clerk.house.gov, office sites) a bioguide id when exactly one current member of
+ * that chamber in congress-legislators' roster matches the name. Identity only: who holds a role still comes from each
+ * source. A name matching no member, or two, stays name-only.
+ */
+export function linkToRoster(sources: SourceReading[]): SourceReading[] {
+  const roster = sources.find((s) => s.source === PRIMARY && !s.blind)?.roster;
+  if (!roster?.length) return sources;
+  const link = (chamber: Chamber, h: Holder): Holder => {
+    if (h.bioguide) return h;
+    const m = roster.filter((r) => r.chamber === chamber && r.names.some((n) => [h.name, ...h.alt].some((x) => namesMatch(n, x))));
+    return m.length === 1 ? { ...h, bioguide: m[0].bioguide, alt: [...new Set([...h.alt, ...m[0].names])], linked: true } : h;
+  };
+  return sources.map((s) =>
+    s.source === PRIMARY ? s : { ...s, roles: s.roles.map((r) => ({ ...r, holder: link(r.chamber, r.holder) })) },
+  );
+}
+
+// ---------------------------------------------------------------------------------------------------------------
+// Settling one role (ruling 2026-11-29)
+//
+// Official sources are the chamber's own pages (senate.gov, house.gov, clerk.house.gov) and the office sites. A role
+// is SETTLED when either
+//   - two or more official sources name it and all of them agree — they outrank congress-legislators, which is then
+//     reported as stale if it disagrees (the Hern/Obernolte case: it was wrong for seven months); or
+//   - exactly one official source names it and congress-legislators agrees.
+// It is NOT settled when the official sources disagree with each other, or when only one source speaks for it.
+
+export const PRIMARY = 'congress-legislators';
+
+export interface Witness {
+  source: string;
+  holders: Holder[];
+}
+
+export interface Settlement {
+  /** Official sources that name the role (complete pages count even when they list nobody). */
+  officials: Witness[];
+  /** congress-legislators' reading, or null when it is unreadable. */
+  primary: Holder[] | null;
+  /** The answer, when settled. */
+  settled: Holder[] | null;
+  /** The sources that agree on the settled answer. */
+  basis: string[];
+  /** Why it is not settled. */
+  unsettled?: string;
+  /** Settled by two officials while congress-legislators says otherwise. */
+  primaryStale: boolean;
+}
+
+export const sameSet = (a: Holder[], b: Holder[]) =>
+  a.every((x) => b.some((y) => samePerson(x, y))) && b.every((y) => a.some((x) => samePerson(x, y)));
+
+/** What each source says about one role: holders, or null when the source is no witness (partial and silent, or blind). */
+export function readingsFor(sources: SourceReading[], chamber: Chamber, title: string): Map<string, Holder[] | null> {
+  const out = new Map<string, Holder[] | null>();
+  for (const s of sources) {
+    if (!s.chambers.includes(chamber)) continue;
+    if (s.covers && !s.covers.includes(title)) continue; // an office site speaks only for the roles it covers
+    if (s.blind) {
+      out.set(s.source, null);
+      continue;
+    }
+    const hs = s.roles.filter((r) => r.chamber === chamber && r.title === title).map((r) => r.holder);
+    out.set(s.source, hs.length || s.complete ? hs : null);
+  }
+  return out;
+}
+
+export function settle(sources: SourceReading[], readings: Map<string, Holder[] | null>): Settlement {
+  const official = new Set(sources.filter((s) => s.official).map((s) => s.source));
+  const officials: Witness[] = [...readings].filter(([src, hs]) => hs && official.has(src)).map(([source, hs]) => ({ source, holders: hs! }));
+  const primary = readings.get(PRIMARY) ?? null;
+  const base = { officials, primary, primaryStale: false };
+  const show = (w: Witness) => `${w.source}: ${list(w.holders)}`;
+
+  if (officials.length && !officials.every((w) => sameSet(w.holders, officials[0].holders))) {
+    return { ...base, settled: null, basis: [], unsettled: `the official sources disagree — ${officials.map(show).join('; ')}` };
+  }
+  if (officials.length >= 2) {
+    const stale = !!primary && !sameSet(primary, officials[0].holders);
+    return {
+      ...base, settled: officials[0].holders, primaryStale: stale,
+      basis: [...officials.map((w) => w.source), ...(primary && !stale ? [PRIMARY] : [])],
+    };
+  }
+  if (officials.length === 1) {
+    if (primary && sameSet(primary, officials[0].holders)) {
+      return { ...base, settled: primary, basis: [officials[0].source, PRIMARY] };
+    }
+    return {
+      ...base, settled: null, basis: [],
+      unsettled: `only one official source names it, and ${PRIMARY} ${primary ? `disagrees (${list(primary)})` : 'gave no verdict'} — ${show(officials[0])}`,
+    };
+  }
+  return { ...base, settled: null, basis: [], unsettled: `no official source names it; only ${PRIMARY} does (${primary ? list(primary) : 'no verdict'})` };
+}
+
 // ---------------------------------------------------------------------------------------------------------------
 // Comparison
 
 export type FindingKind =
-  | 'ours-not-in-source' // (1) we hold a role a source does not list
-  | 'source-not-ours' // (2) a source lists a role we do not hold
-  | 'sources-disagree' // (3) congress-legislators and an official page disagree
+  | 'ours-not-in-source' // (1) we hold a role the sources do not list
+  | 'source-not-ours' // (2) the sources list a role we do not hold
+  | 'sources-disagree' // (3) the sources disagree, so the role is not settled
   | 'source-unreadable'
-  | 'unmapped-label'
-  | 'stale-acceptance';
+  | 'unmapped-label';
 
 export interface Finding {
   kind: FindingKind;
@@ -409,16 +528,18 @@ export interface ComparedRow {
   title: string;
   ours: Holder[];
   cells: Array<{ source: string; holders: Holder[] | null /* null = not listed by a partial source, or blind */ }>;
-  verdict: 'agree' | 'differs' | 'accepted';
+  /** agree: settled and ours matches. stale: same, but congress-legislators is out of date. */
+  verdict: 'agree' | 'stale' | 'differs';
+  settlement: Settlement;
 }
 
 export interface Comparison {
   rows: ComparedRow[];
   findings: Finding[];
-  accepted: string[];
+  /** Roles where two official sources outrank a stale congress-legislators; reported, never a problem on their own. */
+  staleNotes: string[];
 }
 
-const PRIMARY = 'congress-legislators';
 const key = (c: Chamber, t: string) => `${c}|${t}`;
 const list = (hs: Holder[]) => (hs.length ? hs.map(showHolder).join(', ') : 'nobody');
 
@@ -426,10 +547,9 @@ function missingFrom(a: Holder[], b: Holder[]): Holder[] {
   return a.filter((x) => !b.some((y) => samePerson(x, y)));
 }
 
-export function compare(ours: OurRow[], sources: SourceReading[], accepted = ACCEPTED_DISAGREEMENTS): Comparison {
+export function compare(ours: OurRow[], sources: SourceReading[]): Comparison {
   const findings: Finding[] = [];
-  const acceptedLines: string[] = [];
-  const usedAcceptances = new Set<AcceptedDisagreement>();
+  const staleNotes: string[] = [];
 
   for (const s of sources) {
     if (s.blind) findings.push({ kind: 'source-unreadable', text: `${s.source} (${s.url}) gave no verdict: ${s.blind}` });
@@ -454,55 +574,24 @@ export function compare(ours: OurRow[], sources: SourceReading[], accepted = ACC
     const ourHolders: Holder[] = ours
       .filter((r) => r.chamber === chamber && r.title === title)
       .map((r) => ({ bioguide: r.bioguide, name: r.fullName, alt: [] }));
-
-    const readings = new Map<string, Holder[] | null>();
-    for (const s of sources) {
-      if (!s.chambers.includes(chamber)) continue;
-      if (s.blind) {
-        readings.set(s.source, null);
-        continue;
-      }
-      const hs = s.roles.filter((r) => r.chamber === chamber && r.title === title).map((r) => r.holder);
-      readings.set(s.source, hs.length || s.complete ? hs : null);
-    }
-
-    // An accepted disagreement silences one source on one role, only while it reads exactly as accepted.
-    const silenced = new Set<string>();
-    for (const a of accepted) {
-      if (a.chamber !== chamber || a.title !== title) continue;
-      const hs = readings.get(a.source);
-      if (!hs) continue;
-      const ids = hs.map((h) => h.bioguide ?? '?').sort();
-      if (ids.length === a.holds.length && [...a.holds].sort().every((id, i) => id === ids[i])) {
-        silenced.add(a.source);
-        usedAcceptances.add(a);
-        acceptedLines.push(`${title}: ${a.source} lists ${list(hs)} — accepted: ${a.reason}`);
-      }
-    }
+    const readings = readingsFor(sources, chamber, title);
+    const st = settle(sources, readings);
 
     const local: Finding[] = [];
-    for (const [src, hs] of readings) {
-      if (!hs || silenced.has(src)) continue;
-      for (const h of missingFrom(ourHolders, hs)) {
-        local.push({ kind: 'ours-not-in-source', chamber, title, text: `${title}: we show ${showHolder(h)}; ${src} lists ${list(hs)}.` });
+    if (st.settled) {
+      const by = st.basis.join(', ');
+      for (const h of missingFrom(ourHolders, st.settled)) {
+        local.push({ kind: 'ours-not-in-source', chamber, title, text: `${title}: we show ${showHolder(h)}; ${by} list ${list(st.settled)}.` });
       }
-      for (const h of missingFrom(hs, ourHolders)) {
-        local.push({ kind: 'source-not-ours', chamber, title, text: `${title}: ${src} lists ${showHolder(h)}; we show ${list(ourHolders)}.` });
+      for (const h of missingFrom(st.settled, ourHolders)) {
+        local.push({ kind: 'source-not-ours', chamber, title, text: `${title}: ${by} list ${showHolder(h)}; we show ${list(ourHolders)}.` });
       }
-    }
-    const primary = readings.get(PRIMARY);
-    if (primary && !silenced.has(PRIMARY)) {
-      for (const [src, hs] of readings) {
-        if (src === PRIMARY || !hs) continue;
-        if (missingFrom(primary, hs).length || missingFrom(hs, primary).length) {
-          local.push({
-            kind: 'sources-disagree',
-            chamber,
-            title,
-            text: `${title}: ${PRIMARY} lists ${list(primary)}; ${src} lists ${list(hs)}.`,
-          });
-        }
+      if (st.primaryStale) {
+        staleNotes.push(`${title}: ${PRIMARY} is stale — it lists ${list(st.primary!)}, while ${by} list ${list(st.settled)}.`);
       }
+    } else {
+      const anyDiffers = [...readings.values()].some((hs) => hs && !sameSet(hs, ourHolders));
+      if (anyDiffers) local.push({ kind: 'sources-disagree', chamber, title, text: `${title}: not settled — ${st.unsettled}; we show ${list(ourHolders)}.` });
     }
     findings.push(...local);
     rows.push({
@@ -510,32 +599,20 @@ export function compare(ours: OurRow[], sources: SourceReading[], accepted = ACC
       title,
       ours: ourHolders,
       cells: [...readings].map(([source, holders]) => ({ source, holders })),
-      verdict: local.length ? 'differs' : silenced.size ? 'accepted' : 'agree',
+      verdict: local.length ? 'differs' : st.primaryStale ? 'stale' : 'agree',
+      settlement: st,
     });
   }
 
-  for (const a of accepted) {
-    if (usedAcceptances.has(a)) continue;
-    const src = sources.find((s) => s.source === a.source);
-    if (!src || src.blind) continue; // cannot tell while that source is unreadable
-    findings.push({
-      kind: 'stale-acceptance',
-      chamber: a.chamber,
-      title: a.title,
-      text: `The accepted disagreement "${a.title}: ${a.source} lists ${a.holds.join(', ')}" no longer matches what ${a.source} says. Remove it from ACCEPTED_DISAGREEMENTS (src/lib/leadershipDrift/rules.ts).`,
-    });
-  }
-
-  return { rows, findings, accepted: acceptedLines };
+  return { rows, findings, staleNotes };
 }
 
 export const KIND_LABEL: Record<FindingKind, string> = {
-  'ours-not-in-source': '(1) we hold a role the source does not list',
-  'source-not-ours': '(2) the source lists a role we do not hold',
-  'sources-disagree': '(3) the sources disagree with each other',
+  'ours-not-in-source': '(1) we hold a role the sources do not list',
+  'source-not-ours': '(2) the sources list a role we do not hold',
+  'sources-disagree': '(3) the sources disagree, so the role is not settled',
   'source-unreadable': 'a source could not be read',
   'unmapped-label': 'a title the check does not know',
-  'stale-acceptance': 'an accepted disagreement is out of date',
 };
 
 /** One line per compared role, every role, so a passing run shows its evidence too. */

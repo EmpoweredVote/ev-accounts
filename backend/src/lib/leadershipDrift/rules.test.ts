@@ -10,7 +10,6 @@ import {
   readCongressLegislators,
   readHousePage,
   readSenatePage,
-  type AcceptedDisagreement,
   type OurRow,
   type SourceReading,
 } from './rules.js';
@@ -108,15 +107,16 @@ describe('readers on the real pages of 2026-11-29', () => {
 });
 
 describe('the real comparison of 2026-11-29', () => {
-  it('reports nothing: every role agrees, and Hern is the one accepted disagreement', () => {
+  it('reports nothing: every role is settled and ours matches; congress-legislators is stale on Hern only', () => {
     const c = compare(OURS, readAll());
     expect(c.findings).toEqual([]);
     // 27 rows of ours, 25 roles: the Senate Democrats' Vice Chair and Deputy Secretary each have two holders.
     expect(c.rows).toHaveLength(25);
-    expect(c.rows.filter((r) => r.verdict === 'accepted').map((r) => r.title)).toEqual([
-      'House Republican Policy Committee Chair',
-    ]);
+    expect(c.rows.filter((r) => r.verdict === 'stale').map((r) => r.title)).toEqual(['House Republican Policy Committee Chair']);
     expect(c.rows.filter((r) => r.verdict === 'agree')).toHaveLength(24);
+    expect(c.staleNotes).toEqual([
+      expect.stringMatching(/^House Republican Policy Committee Chair: congress-legislators is stale — it lists Kevin Hern \(H001082\), while house\.gov, clerk\.house\.gov list Jay Obernolte/),
+    ]);
   });
 });
 
@@ -127,8 +127,7 @@ describe('positive controls', () => {
     const c = compare(OURS.filter((r) => r.title !== 'Senate Majority Whip'), readAll());
     expect(c.findings.length).toBeGreaterThan(0);
     expect(c.findings.every((f) => f.kind === 'source-not-ours' && f.title === 'Senate Majority Whip')).toBe(true);
-    expect(c.findings.map((f) => f.text).join('\n')).toMatch(/congress-legislators lists John Barrasso \(B001261\); we show nobody/);
-    expect(c.findings.map((f) => f.text).join('\n')).toMatch(/senate\.gov lists/);
+    expect(c.findings.map((f) => f.text)).toEqual(['Senate Majority Whip: senate.gov, congress-legislators list John Barrasso (B001261); we show nobody.']);
   });
 
   it('a wrong holder in our table → kinds (1) and (2), named', () => {
@@ -140,16 +139,16 @@ describe('positive controls', () => {
     expect(kinds).toEqual(new Set(['ours-not-in-source', 'source-not-ours']));
     expect(c.findings.every((f) => f.title === 'House Majority Whip')).toBe(true);
     // house.gov has names only: it must catch the wrong holder by name, not only by bioguide.
-    expect(c.findings.some((f) => /house\.gov lists Tom Emmer/.test(f.text))).toBe(true);
-    expect(c.findings.some((f) => /we show Kevin Hern \(H001082\); house\.gov lists Tom Emmer/.test(f.text))).toBe(true);
+    expect(c.findings.some((f) => /we show Kevin Hern \(H001082\); house\.gov, clerk\.house\.gov, congress-legislators list Tom Emmer/.test(f.text))).toBe(true);
   });
 
   it('a source page that returns an error body with HTTP 200 → no verdict from it, reported', () => {
     const errorBody = '<html><head><title>Access Denied</title></head><body>Request blocked. Reference #18.a2</body></html>';
     const c = compare(OURS, readAll({ house: errorBody }));
-    expect(c.findings).toHaveLength(1);
     expect(c.findings[0].kind).toBe('source-unreadable');
     expect(c.findings[0].text).toMatch(/^house\.gov .* gave no verdict: parsed 0 roles/);
+    // Without house.gov, the Hern role has one official witness (the clerk) against congress-legislators: not settled.
+    expect(c.findings.slice(1).map((f) => [f.kind, f.title])).toEqual([['sources-disagree', 'House Republican Policy Committee Chair']]);
     // And it is not read as "house.gov says nobody holds anything".
     expect(c.findings.some((f) => f.kind === 'ours-not-in-source')).toBe(false);
   });
@@ -159,28 +158,34 @@ describe('positive controls', () => {
     expect(r.blind).toMatch(/does not look like the leadership list/);
   });
 
-  it('congress-legislators and an official page disagreeing → kind (3)', () => {
-    // congress-legislators (correctly matched to us) vs house.gov naming someone else as Majority Leader.
+  it('two official sources disagreeing → kind (3), not settled', () => {
+    // house.gov names someone else as Majority Leader; the clerk still names Scalise.
     const tampered = HOUSE.replace('Rep. Steve Scalise', 'Rep. Jim Jordan');
     expect(tampered).not.toBe(HOUSE); // the tamper applied
     const c = compare(OURS, readAll({ house: tampered }));
     const disagree = c.findings.filter((f) => f.kind === 'sources-disagree');
-    expect(disagree).toHaveLength(1);
-    expect(disagree[0].title).toBe('House Majority Leader');
-    expect(disagree[0].text).toMatch(/congress-legislators lists Steve Scalise \(S001176\); house\.gov lists Jim Jordan/);
+    expect(disagree.map((f) => f.title)).toEqual(['House Majority Leader']);
+    expect(disagree[0].text).toMatch(/the official sources disagree — clerk\.house\.gov: Steve Scalise; house\.gov: Jim Jordan|the official sources disagree — house\.gov: Jim Jordan; clerk\.house\.gov: Steve Scalise/);
   });
 
-  it('the Hern case itself, without its acceptance → kinds (1), (2) and (3) on that one role', () => {
-    const c = compare(OURS, readAll(), []);
-    expect(new Set(c.findings.map((f) => f.kind))).toEqual(new Set(['ours-not-in-source', 'source-not-ours', 'sources-disagree']));
-    expect(c.findings.every((f) => f.title === 'House Republican Policy Committee Chair')).toBe(true);
+  it('one official source against congress-legislators → kind (3), not settled', () => {
+    // senate.gov is the only official source for the Senate here; it names someone else as whip.
+    const tampered = SENATE.replace('photo/B/B001261.jpg" alt="Barrasso, John"', 'photo/C/C001047.jpg" alt="Capito, Shelley Moore"');
+    expect(tampered).not.toBe(SENATE);
+    const c = compare(OURS, readAll({ senate: tampered }));
+    expect(c.findings.map((f) => [f.kind, f.title])).toEqual([['sources-disagree', 'Senate Majority Whip']]);
+    expect(c.findings[0].text).toMatch(/only one official source names it, and congress-legislators disagrees \(John Barrasso \(B001261\)\)/);
   });
 
-  it('an acceptance stops matching once the source changes → reported as stale, and the role is compared again', () => {
-    const fixed = YAML.replace(/H001082/g, 'O000019').replace(/Kevin Hern/g, 'Jay Obernolte');
-    const c = compare(OURS, readAll({ yaml: fixed }));
-    // The trimmed fixture's Hern entry becomes Obernolte, so the source now agrees; the acceptance is stale.
-    expect(c.findings.map((f) => f.kind)).toEqual(['stale-acceptance']);
+  it('the Hern case: our table saying Hern while two official sources say Obernolte → kinds (1) and (2), from the officials', () => {
+    const hern = OURS.map((r) =>
+      r.title === 'House Republican Policy Committee Chair' ? { ...r, bioguide: 'H001082', fullName: 'Kevin Hern' } : r,
+    );
+    const c = compare(hern, readAll());
+    expect(c.findings.map((f) => f.text)).toEqual([
+      'House Republican Policy Committee Chair: we show Kevin Hern (H001082); house.gov, clerk.house.gov list Jay Obernolte.',
+      'House Republican Policy Committee Chair: house.gov, clerk.house.gov list Jay Obernolte; we show Kevin Hern (H001082).',
+    ]);
   });
 
   it('a title the check does not know is reported, not dropped', () => {
@@ -221,8 +226,10 @@ describe('namesMatch', () => {
     ['Catherine Cortez Masto', 'Catherine Cortez Masto', true],
     ['Steve Scalise', 'Jim Jordan', false],
     ['Mike Johnson', 'Ron Johnson', false],
+    // A surname a site printed alone ("Chairman Obernolte") is compared on the surname.
+    ['Obernolte', 'Jay Obernolte', true],
+    ['Obernolte', 'Kevin Hern', false],
+    ['LISA McCLAIN', 'Lisa C. McClain', true],
   ])('%s ~ %s = %s', (a, b, want) => expect(namesMatch(a, b)).toBe(want));
 });
 
-// Type-only use so the import is checked.
-export type _A = AcceptedDisagreement;

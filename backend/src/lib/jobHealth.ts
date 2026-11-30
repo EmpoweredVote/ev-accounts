@@ -32,6 +32,7 @@ import {
   type PgCronRow,
   type Problem,
   type ProofRow,
+  type RunPlausibilityRow,
   type StrandedRow,
 } from './jobHealthRules.js';
 
@@ -45,7 +46,6 @@ const DAYS = 24 * HOURS;
  *  - ev-jobs-trivia-election-detection: writes nothing on a day with zero races.
  *  - ev-jobs-legiscan: writes only when a state's dataset changed; out of session that
  *    can be weeks, so a staleness rule would cry wolf.
- *  - ev-jobs-leadership-drift: writes only when leadership changes, so nothing proves an uneventful week ran.
  */
 const RENDER_PROOFS: Array<{ job: string; maxAgeMinutes: number; sql: string }> = [
   {
@@ -86,6 +86,13 @@ const RENDER_PROOFS: Array<{ job: string; maxAgeMinutes: number; sql: string }> 
           WHERE source_system LIKE 'indiana_zip_etag_%'`,
   },
   {
+    // Writes its table only when leadership changes, so each finished run logs a row instead (CA_0446). It runs at
+    // least every Monday (leadershipDrift/schedule.ts), so 8 days without a row means it stopped.
+    job: 'ev-jobs-leadership-drift',
+    maxAgeMinutes: 8 * DAYS,
+    sql: `SELECT max(finished_at) AS newest FROM ops.job_run_log WHERE job = 'leadership-drift'`,
+  },
+  {
     job: 'ev-jobs-la-county-netfile',
     maxAgeMinutes: 40 * DAYS,
     sql: `SELECT max(completed_at) AS newest FROM transparent_motivations.ingestion_runs
@@ -96,6 +103,23 @@ const RENDER_PROOFS: Array<{ job: string; maxAgeMinutes: number; sql: string }> 
     maxAgeMinutes: 40 * DAYS,
     sql: `SELECT max(completed_at) AS newest FROM transparent_motivations.ingestion_runs
           WHERE adapter_name = 'ocpf' AND status = 'completed'`,
+  },
+];
+
+/**
+ * What the newest logged run of a job read, against the range a healthy run reads (rule (f)). Reads one row per job
+ * through the (job, finished_at) index of ops.job_run_log.
+ */
+const RUN_PLAUSIBILITY: Array<{ job: string; metric: string; min: number; max: number; sql: string }> = [
+  {
+    // 27 current federal leadership rows on 2026-11-29 (CA_0444). Far fewer means a broken read of our table; far more
+    // means rows were added without old ones being ended.
+    job: 'ev-jobs-leadership-drift',
+    metric: 'current federal leadership rows',
+    min: 20,
+    max: 40,
+    sql: `SELECT finished_at, (metrics->>'ours_rows')::int AS value FROM ops.job_run_log
+          WHERE job = 'leadership-drift' ORDER BY finished_at DESC LIMIT 1`,
   },
 ];
 
@@ -160,7 +184,13 @@ export async function runJobHealthCheck(): Promise<JobHealthResult> {
 
   const fecCoverage = (await pool.query<FecCoverageRow>(FEC_COVERAGE_SQL)).rows[0] ?? null;
 
-  const problems = evaluate({ now, pgCron, proofs, http, stranded, fecCoverage, staleOverrideMinutes });
+  const plausibility: RunPlausibilityRow[] = [];
+  for (const p of RUN_PLAUSIBILITY) {
+    const row = (await pool.query<{ finished_at: Date; value: number | null }>(p.sql)).rows[0];
+    plausibility.push({ job: p.job, metric: p.metric, min: p.min, max: p.max, finishedAt: row?.finished_at ?? null, value: row?.value ?? null });
+  }
+
+  const problems = evaluate({ now, pgCron, proofs, http, stranded, fecCoverage, plausibility, staleOverrideMinutes });
   const lines = problems.map((p) => formatProblemLine(p, now));
   console.info(
     `[job-health] checked ${pgCron.length} pg_cron jobs, ${proofs.length} Render proofs` +

@@ -1,5 +1,5 @@
 # Trimmed from unitedstates/congress-legislators legislators-current.yaml (main, read 2026-11-29):
-# only people with leadership_roles; only id.bioguide, name, the latest term (type, state, party, caucus) and leadership_roles kept.
+# only people with leadership_roles, plus Jay Obernolte (no leadership_roles there; party lookup for the Hern/Obernolte case); only id.bioguide, name, the latest term (type, state, party, caucus) and leadership_roles kept.
 - id:
     bioguide: K000367
   name:
@@ -945,3 +945,13 @@
     - title: House Republican Conference Chair
       chamber: house
       start: '2025-01-03'
+- id:
+    bioguide: O000019
+  name:
+    first: Jay
+    last: Obernolte
+    official_full: Jay Obernolte
+  terms:
+    - type: rep
+      state: CA
+      party: Republican
