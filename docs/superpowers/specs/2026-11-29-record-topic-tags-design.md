@@ -134,6 +134,19 @@ screen, saved as they go), so no spreadsheet work is needed.
 - A **blind gold set**: ~300 bills (state, federal, council, including ceremonial ones) coded this way.
 - The model's tags publish only if precision on the gold set is ≥ 90% (an agreed number, set before the run).
   Below that, its tags stay `held` and we change the prompt or the model, then re-run the gold check.
+
+**Outcome, 2026-11-29 (ruling, Chris Andrews): the human gold check was waived.** Coding 300 bills by hand took too
+long, and the operator judged the model's tags more accurate than a rushed human pass. Model tags publish directly
+(`RECORD_TOPICS_MODEL_PUBLISH=1`). What was measured instead:
+- 5 bills were coded by hand before the waiver. Opus 5.5 matched 4 (it tagged a military-honoree licence-plate fee
+  bill as national security); Sonnet 5.5 matched all 5.
+- Sonnet 5.5 re-coded the same 300 bills with the same inputs (title, summary, source subjects). Scored against Opus
+  5.5: precision 0.893, recall 0.814, exact match 0.780. Of 66 disagreements, 31 were Opus adding a tag Sonnet left
+  out, mostly a stretch (e.g. a memorial bill under Environment); 34 were different readings; 1 the other way.
+- **Ruling: the production model is `claude-sonnet-5-5`**, chosen on cost after that comparison. Expect slightly
+  fewer secondary topics per bill than Opus would give.
+- Files: `backend/data/record-topics/gold/` (sample, both models' answers); tools `draw-gold-sample.ts`,
+  `recode-gold-sample.ts`, `score-gold.ts`. A later human check can still be scored with `score-gold.ts`.
 - Federal mappings: review the top ~300 CRS terms by bill count by hand; check a random sample of the rest.
 - Every run prints counts per method, per state and per status, so a run that tagged nothing is visible.
 

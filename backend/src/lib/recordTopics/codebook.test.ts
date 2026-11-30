@@ -48,6 +48,8 @@ describe('renderBill', () => {
   });
   it('names a council and a multi-word state', () => {
     expect(renderBill({ jurisdiction: 'place:1805860', number: 'Ord 1', title: 'X', summary: '', subjects: [] })).toContain('Body: City or county council');
+    expect(renderBill({ jurisdiction: 'bloomington-in', number: 'Ord 2', title: 'X', summary: '', subjects: [] })).toContain('Body: City or county council');
+    expect(renderBill({ jurisdiction: 'south carolina', number: 'H 1', title: 'X', summary: '', subjects: [] })).toContain('Body: South Carolina state legislature');
     expect(renderBill({ jurisdiction: 'new hampshire', number: 'HB 1', title: 'X', summary: '', subjects: [] })).toContain('Body: New Hampshire state legislature');
   });
   it('drops a summary that only repeats the title', () => {

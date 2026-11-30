@@ -116,7 +116,8 @@ const MAX_SUMMARY = 3000;
 export function renderBill(b: BillInput): string {
   const j = b.jurisdiction.trim();
   const where = j === 'federal' ? 'US Congress'
-    : /^(place|county|ocd-division):/.test(j) ? 'City or county council'
+    // Council rows carry a place key ('place:1805860') or a city slug ('bloomington-in'); state rows a state name.
+    : /^(place|county|ocd-division):/.test(j) || /-[a-z]{2}$/.test(j) ? 'City or county council'
     : `${j.replace(/\b\w/g, (ch) => ch.toUpperCase())} state legislature`;
   const lines = [`Body: ${where}`, `Number: ${b.number}`, `Title: ${b.title.trim()}`];
   const summary = b.summary.trim();

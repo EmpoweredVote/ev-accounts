@@ -9,7 +9,7 @@
  * Idempotent and resumable: a bill whose input_hash is unchanged is dequeued untouched. Never touches
  * method = 'manual' tags. A model outage leaves bills in the queue for the next run; loaders never call the model.
  *
- * Env: ANTHROPIC_API_KEY · RECORD_TOPICS_MODEL (default claude-opus-5-5) · RECORD_TOPICS_MAX_MODEL_CALLS (default
+ * Env: ANTHROPIC_API_KEY · RECORD_TOPICS_MODEL (default claude-sonnet-5-5) · RECORD_TOPICS_MAX_MODEL_CALLS (default
  * 3000 per run) · RECORD_TOPICS_CONCURRENCY (default 4) · RECORD_TOPICS_MODEL_PUBLISH=1 · RECORD_TOPICS_DRY_RUN=1
  * (reads and classifies, writes nothing).
  */
@@ -24,7 +24,7 @@ import { deriveFromSubjects, indexMap, type MapRow } from './subjectMap.js';
 const log = (m: string) => console.log(`[record-topics] ${m}`);
 const PAGE = 500;
 
-export const DEFAULT_MODEL = 'claude-opus-5-5';
+export const DEFAULT_MODEL = 'claude-sonnet-5-5';
 
 interface QueuedBill extends BillInput {
   id: string;
@@ -73,7 +73,11 @@ export function anthropicCall(model: string, client = new Anthropic()): ModelCal
   };
 }
 
-async function loadQueuePage(after: string): Promise<QueuedBill[]> {
+/**
+ * `only`: optional LIKE patterns on legislative_bills.jurisdiction (env RECORD_TOPICS_JURISDICTIONS, comma-separated,
+ * e.g. "indiana,place:%"), so a first pass can work the jurisdictions a page serves before the rest of the queue.
+ */
+async function loadQueuePage(after: string, only: string[] | null): Promise<QueuedBill[]> {
   const { rows } = await pool.query(
     `SELECT b.id, b.jurisdiction, coalesce(b.number, '') AS number, coalesce(b.title, '') AS title,
             coalesce(b.summary, '') AS summary, b.source, c.input_hash AS prior_hash,
@@ -84,9 +88,10 @@ async function loadQueuePage(after: string): Promise<QueuedBill[]> {
        JOIN essentials.legislative_bills b ON b.id = q.bill_id
        LEFT JOIN essentials.bill_record_class c ON c.bill_id = b.id
       WHERE q.bill_id > $1::uuid
+        AND ($2::text[] IS NULL OR b.jurisdiction LIKE ANY($2::text[]))
       ORDER BY q.bill_id
       LIMIT ${PAGE}`,
-    [after],
+    [after, only],
   );
   return rows.map((r) => ({
     id: r.id, jurisdiction: r.jurisdiction, number: r.number, title: r.title, summary: r.summary, source: r.source,
@@ -178,6 +183,8 @@ export interface RunOptions {
   concurrency?: number;
   publishModel?: boolean;
   dryRun?: boolean;
+  /** LIKE patterns on jurisdiction; null/undefined = the whole queue. */
+  jurisdictions?: string;
 }
 
 export async function runRecordTopics(opts: RunOptions = {}): Promise<RecordTopicsResult> {
@@ -187,6 +194,8 @@ export async function runRecordTopics(opts: RunOptions = {}): Promise<RecordTopi
   const concurrency = opts.concurrency ?? Number(process.env.RECORD_TOPICS_CONCURRENCY ?? 4);
   const publishModel = opts.publishModel ?? process.env.RECORD_TOPICS_MODEL_PUBLISH === '1';
   const dryRun = opts.dryRun ?? process.env.RECORD_TOPICS_DRY_RUN === '1';
+  const onlyEnv = opts.jurisdictions ?? process.env.RECORD_TOPICS_JURISDICTIONS;
+  const only = onlyEnv ? onlyEnv.split(',').map((s) => s.trim()).filter(Boolean) : null;
   const modelAllowed = isApproved(cb);
   const call = modelAllowed ? (opts.call ?? anthropicCall(model)) : undefined;
   if (!modelAllowed) log(`codebook ${cb.version} is not approved: model classification is OFF this run`);
@@ -206,7 +215,7 @@ export async function runRecordTopics(opts: RunOptions = {}): Promise<RecordTopi
   let calls = 0;
   let after = '00000000-0000-0000-0000-000000000000';
   for (;;) {
-    const page = await loadQueuePage(after);
+    const page = await loadQueuePage(after, only);
     if (!page.length) break;
     after = page[page.length - 1].id;
     res.seen += page.length;
