@@ -187,6 +187,26 @@ long, and the operator judged the model's tags more accurate than a rushed human
   overwritten.
 - The `record_subjects_unmapped` view and the job's run summary are where gaps surface.
 
+### 9a. Vocabulary first, so a Compass change does not re-tag bills (proposal, 2026-11-30)
+
+Compass topics are added, split and reworded every season. A bill tagged directly with topic keys has to go back to
+a model whenever they move. So tags are decided in two layers:
+
+1. **A bill carries stable subject terms.** Federal bills already do: CRS legislative subjects, maintained by the
+   Library of Congress (4,437 distinct terms; the top 500 cover 80% of uses, the top 1,000 cover 92%).
+2. **`record_subject_map` maps each term to Compass topics or categories.** A topic change is an edit to this
+   table (hundreds of rows), after which the bills carrying the edited terms are queued and re-derived with no
+   model call (`deriveFromSubjects`, digest in `input_hash`).
+
+A term maps to a topic only when nearly every bill carrying it is about that topic. A bill carries up to ten
+terms and most are incidental ("Congressional oversight", "Appropriations"), so a loose mapping on a common term
+mis-tags thousands of bills. Broad terms map to a category's Other box or to nothing.
+
+Federal first: `scripts/record-topics/propose-crs-subject-map.ts` has Opus propose a mapping for each of the top
+1,000 terms, with example titles; a person confirms them by volume (§9). Open question for state and council
+bills: the model could tag them with CRS terms instead of topic keys, which would put them on the same footing.
+That is one more full re-tag, and the last one a topic change would need.
+
 ## 10. Risks
 
 1. **Model precision.** Mitigated by the gold gate and `held` status. A wrong tag is a claim on a public page.
