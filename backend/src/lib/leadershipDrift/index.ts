@@ -18,6 +18,10 @@
  * photos), house.gov and clerk.house.gov (partial); and the office sites in officeSites.ts (each partial). Each page
  * is asserted to look like what it should before it is trusted: a 200 can be an error page.
  *
+ * Local boards (localBodies.ts, 2026-11-30): the same run also keeps the officers of the LA County Board of
+ * Supervisors (Chair, Chair Pro Tem) and the Bloomington Common Council (President, Vice President, Parliamentarian)
+ * current, under their own agreement rules (localPlan.ts) and in their own transaction, after the federal write.
+ *
  * Mail: like job-health (CA_0332), to JOB_HEALTH_ALERT_TO, else ADMIN_EMAIL: every write (rule 6), every hold, stop
  * and difference. Silent on a clean week. Throws (non-zero exit, so Render's own failure email fires) when the
  * database cannot be read, when a write fails (after mailing it), or when the mail cannot be sent. Every compared role
@@ -30,6 +34,19 @@ import { executeChanges, readOurFullRows, resolvePeople, type ExecChange } from 
 import { OFFICE_SITES, readOfficeSite } from './officeSites.js';
 import { decidePeople, planChanges, type Hold, type OurFullRow, type PersonRecord, type PlannedInsert, type RoleChange } from './plan.js';
 import { isRunDay } from './schedule.js';
+import {
+  BLOOMINGTON_ONBOARD_URL,
+  LA_AGENDAS_URL,
+  LOCAL_BODIES,
+  listRegularAgendas,
+  readAgendaCover,
+  readOnboardRoster,
+  type BodyKey,
+  type LocalReading,
+  type OfficerDoc,
+} from './localBodies.js';
+import { executeLocalChanges, readBodyHolders, readLocalRows, readPriorReading } from './localExecute.js';
+import { decideLocalPeople, planLocal, type BodyHolder, type LocalHold, type LocalRow, type PriorReading, type ResolvedLocalChange } from './localPlan.js';
 import {
   CLERK_URL,
   CONGRESS_LEGISLATORS_URL,
@@ -170,6 +187,125 @@ export async function readAllSources(fetcher: Fetcher = defaultFetch): Promise<S
   return linkToRoster([...main, ...sites]);
 }
 
+/**
+ * The local bodies' sources (localBodies.ts). LA County: the agenda listing, then the two newest regular agendas.
+ * Bloomington: the OnBoard roster. A failed fetch or a page that does not look right is that body's blind reading.
+ */
+export async function readLocalSources(fetcher: Fetcher = defaultFetch): Promise<LocalReading[]> {
+  const get = async (url: string): Promise<string> => {
+    const { status, text } = await fetcher(url);
+    if (status !== 200) throw new Error(`HTTP ${status} from ${url}`);
+    return text;
+  };
+  const la = async (): Promise<LocalReading> => {
+    const r: LocalReading = { body: 'la-county-bos', docs: [], unmapped: [] };
+    try {
+      const agendas = listRegularAgendas(await get(LA_AGENDAS_URL)).slice(0, 2);
+      if (agendas.length < 2) return { ...r, blind: `the agenda listing links ${agendas.length} regular agendas, not 2 or more` };
+      for (const a of agendas) {
+        const doc = readAgendaCover(await get(a.url), a.url);
+        if ('blind' in doc) return { ...r, blind: `${a.meeting} agenda: ${doc.blind}` };
+        r.docs.push(doc);
+      }
+      return r;
+    } catch (e) {
+      return { ...r, blind: `fetch failed: ${(e as Error).message}` };
+    }
+  };
+  const bloomington = async (): Promise<LocalReading> => {
+    try {
+      return readOnboardRoster(await get(BLOOMINGTON_ONBOARD_URL), BLOOMINGTON_ONBOARD_URL, LOCAL_BODIES[1]);
+    } catch (e) {
+      return { body: 'bloomington-council', docs: [], unmapped: [], blind: `fetch failed: ${(e as Error).message}` };
+    }
+  };
+  return Promise.all([la(), bloomington()]);
+}
+
+/** Our local rows, each body's seated members, and Bloomington's reading from a week ago, in one READ ONLY transaction. */
+async function readLocalSideWithPool(now: Date): Promise<{ ours: LocalRow[]; holders: Map<BodyKey, BodyHolder[]>; priors: Partial<Record<BodyKey, PriorReading | null>> }> {
+  const client = await pool.connect();
+  try {
+    await client.query('BEGIN READ ONLY');
+    const ours = await readLocalRows(client);
+    const holders = await readBodyHolders(client);
+    const priors: Partial<Record<BodyKey, PriorReading | null>> = {};
+    for (const b of LOCAL_BODIES) if (b.rule === 'two-weekly-runs') priors[b.key] = await readPriorReading(client, b.key, now);
+    await client.query('ROLLBACK');
+    return { ours, holders, priors };
+  } catch (e) {
+    await client.query('ROLLBACK').catch(() => undefined);
+    throw e;
+  } finally {
+    client.release();
+  }
+}
+
+async function executeLocalWithPool(changes: ResolvedLocalChange[], apply: boolean): Promise<string[]> {
+  const client = await pool.connect();
+  try {
+    await client.query('BEGIN');
+    const done = await executeLocalChanges(client, changes);
+    await client.query(apply ? 'COMMIT' : 'ROLLBACK');
+    return done;
+  } catch (e) {
+    await client.query('ROLLBACK').catch(() => undefined);
+    throw e;
+  } finally {
+    client.release();
+  }
+}
+
+/** Test seams for the local half. Every field defaults to the real database / network. */
+export interface LocalOptions {
+  fetcher?: Fetcher;
+  ourRows?: LocalRow[];
+  holders?: Map<BodyKey, BodyHolder[]>;
+  priors?: Partial<Record<BodyKey, PriorReading | null>>;
+  execute?: (changes: ResolvedLocalChange[], apply: boolean) => Promise<string[]>;
+}
+
+export interface LocalResult {
+  readings: LocalReading[];
+  ours: LocalRow[];
+  written: string[];
+  holds: LocalHold[];
+  notes: string[];
+  evidence: string[];
+  writeError?: string;
+}
+
+/** The local half of a run: read, plan (localPlan.ts), resolve, write. Throws only when our side cannot be read. */
+export async function runLocalCheck(opts: LocalOptions, apply: boolean, now: Date, log: (l: string) => void): Promise<LocalResult> {
+  const side = opts.ourRows
+    ? { ours: opts.ourRows, holders: opts.holders ?? new Map(), priors: opts.priors ?? {} }
+    : await readLocalSideWithPool(now);
+  const readings = await readLocalSources(opts.fetcher);
+  log(`[leadership-drift] local ours: ${side.ours.length} current rows (${side.ours.map((r) => `${r.title}: ${r.fullName}`).join('; ')})`);
+  for (const r of readings) {
+    log(`[leadership-drift] local source ${r.body}: ${r.blind ? `NO VERDICT (${r.blind})` : r.docs.map((d: OfficerDoc) => `${d.what}: ${Object.entries(d.officers).map(([k, v]) => `${k} ${v}`).join(', ')}`).join(' | ')}`);
+  }
+  const plan = planLocal(LOCAL_BODIES, readings, side.ours, side.priors, now);
+  const decided = decideLocalPeople(plan, opts.holders ?? side.holders);
+  const holds = [...plan.holds, ...decided.holds];
+  let written: string[] = [];
+  let writeError: string | undefined;
+  if (decided.changes.length) {
+    try {
+      written = await (opts.execute ?? executeLocalWithPool)(decided.changes, apply);
+    } catch (e) {
+      writeError = (e as Error).message;
+      log(`[leadership-drift] LOCAL WRITE FAILED, rolled back: ${writeError}`);
+    }
+  }
+  const evidence = decided.changes.map((c) => `${c.title}: ${c.evidence}`);
+  for (const e of evidence) log(`[leadership-drift] LOCAL CHANGE ${e}`);
+  for (const w of written) log(`[leadership-drift] ${apply ? 'WROTE' : 'DRY RUN, would write'}: ${w}`);
+  for (const h of holds) log(`[leadership-drift] LOCAL HELD ${h.title}: ${h.reason}`);
+  for (const n of plan.notes) log(`[leadership-drift] LOCAL NOTE ${n}`);
+  return { readings, ours: side.ours, written, holds, notes: plan.notes, evidence: writeError ? [] : evidence, writeError };
+}
+
 /** What a finished run read, for job-health (ops.job_run_log, CA_0446). */
 export interface RunRecord {
   ok: boolean;
@@ -205,6 +341,8 @@ export interface LeadershipDriftOptions {
   send?: typeof sendEmail;
   /** Write the run-log row (default: ops.job_run_log). */
   recordRun?: (r: RunRecord) => Promise<void>;
+  /** The local bodies (localBodies.ts): test seams, or false to skip them. */
+  local?: LocalOptions | false;
 }
 
 /**
@@ -276,6 +414,9 @@ export async function runLeadershipDriftCheck(opts: LeadershipDriftOptions = {})
   // A difference the job has just written is reported as a change, not again as a difference to check.
   const findings = result.findings.filter((f) => !(apply && f.chamber && f.title && writtenKeys.has(`${f.chamber}|${f.title}`)));
   for (const f of findings) log(`[leadership-drift] FINDING ${KIND_LABEL[f.kind]}: ${f.text}`);
+
+  // The local bodies run after the federal write, in their own transaction: a failure there never undoes Congress.
+  const local = opts.local === false ? null : await runLocalCheck(opts.local ?? {}, apply, now, log);
   log(
     `[leadership-drift] compared ${result.rows.length} roles — ${findings.length} finding(s), ${written.length} row(s) ${apply ? 'written' : 'in the dry run'}, ${holds.length} held` +
       (plan.stop ? ', STOPPED' : '') + (writeError ? ', WRITE FAILED' : ''),
@@ -294,10 +435,19 @@ export async function runLeadershipDriftCheck(opts: LeadershipDriftOptions = {})
     held: holds.length,
     stopped: !!plan.stop,
     write_failed: !!writeError,
+    ...(local && {
+      local_rows: local.ours.length,
+      local_written: local.written.length,
+      local_held: local.holds.length,
+      local_write_failed: !!local.writeError,
+      // What each body's source said this run. Bloomington's next run compares with this (two weekly runs).
+      local: Object.fromEntries(local.readings.filter((r) => !r.blind && r.docs[0]).map((r) => [r.body, r.docs[0].officers])),
+    }),
   };
   const recordRun = opts.recordRun ?? recordRunWithPool;
   // Rule 6: every write is mailed, even a clean one. So is every hold, stop and difference.
-  if (!findings.length && !written.length && !holds.length && !plan.stop && !writeError) {
+  const localReport = !!local && (local.written.length > 0 || local.holds.length > 0 || local.notes.length > 0 || !!local.writeError);
+  if (!findings.length && !written.length && !holds.length && !plan.stop && !writeError && !localReport) {
     await recordRun({ ok: true, metrics });
     return { ...base, emailed: false };
   }
@@ -308,23 +458,28 @@ export async function runLeadershipDriftCheck(opts: LeadershipDriftOptions = {})
     .filter(Boolean);
   if (to.length === 0) throw new Error('[leadership-drift] something to report but neither JOB_HEALTH_ALERT_TO nor ADMIN_EMAIL is set');
   const parts = [
-    writeError ? 'write failed' : '',
-    written.length ? `${written.length} row${written.length === 1 ? '' : 's'} ${apply ? 'written' : 'in a dry run'}` : '',
-    holds.length || plan.stop ? `${holds.length + (plan.stop ? 1 : 0)} held` : '',
+    writeError || local?.writeError ? 'write failed' : '',
+    written.length + (local?.written.length ?? 0)
+      ? `${written.length + (local?.written.length ?? 0)} row${written.length + (local?.written.length ?? 0) === 1 ? '' : 's'} ${apply ? 'written' : 'in a dry run'}`
+      : '',
+    holds.length || plan.stop || local?.holds.length ? `${holds.length + (plan.stop ? 1 : 0) + (local?.holds.length ?? 0)} held` : '',
     findings.length ? `${findings.length} difference${findings.length === 1 ? '' : 's'}` : '',
   ].filter(Boolean);
-  const subject = `Congressional leadership: ${parts.join(', ')}`;
+  const federalReport = !!(findings.length || written.length || holds.length || plan.stop || writeError);
+  const subject = `${federalReport && localReport ? 'Leadership' : localReport ? 'Local board leadership' : 'Congressional leadership'}: ${parts.join(', ')}`;
   const sent = await send({
     to, subject,
     html: renderEmail({
       findings, written, apply, holds, stop: plan.stop, writeError, staleNotes: result.staleNotes,
       changes: plan.changes.filter((c) => writtenKeys.has(`${c.chamber}|${c.title}`)),
+      local: localReport ? local! : undefined,
     }, now),
   });
-  await recordRun({ ok: sent && !writeError, metrics: { ...metrics, emailed: sent } });
+  await recordRun({ ok: sent && !writeError && !local?.writeError, metrics: { ...metrics, emailed: sent } });
   if (!sent) throw new Error(`[leadership-drift] there was something to report but the alert email was not sent`);
   log(`[leadership-drift] emailed ${to.join(', ')}`);
   if (writeError) throw new Error(`[leadership-drift] write failed and was rolled back: ${writeError}`);
+  if (local?.writeError) throw new Error(`[leadership-drift] local write failed and was rolled back: ${local.writeError}`);
   return { ...base, emailed: true };
 }
 
@@ -341,6 +496,27 @@ export interface EmailParts {
   changes: Array<Pick<RoleChange, 'chamber' | 'title' | 'evidence' | 'staleNote'>>;
   /** Roles where two official sources outrank a stale congress-legislators. */
   staleNotes?: string[];
+  /** The local bodies' part, when it has something to report. */
+  local?: Pick<LocalResult, 'written' | 'holds' | 'notes' | 'evidence' | 'writeError'>;
+}
+
+function renderLocal(l: NonNullable<EmailParts['local']>, apply: boolean): string {
+  const out: string[] = ['<h3>Local boards (LA County Board of Supervisors, Bloomington Common Council)</h3>'];
+  if (l.writeError) out.push(`<p><strong>The local write failed and was rolled back; nothing changed.</strong> ${escapeHtml(l.writeError)}</p>`);
+  if (l.written.length) {
+    out.push(apply ? '<p><strong>Changes written</strong> (old rows ended, never deleted):</p>' : '<p><strong>DRY RUN — nothing was written.</strong> The job would write:</p>');
+    out.push(ul(l.written));
+    out.push('<p>What the sources said:</p>' + ul(l.evidence));
+  }
+  if (l.holds.length) out.push('<p><strong>Held for a person</strong> (not written):</p>' + ul(l.holds.map((h) => `${h.title}: ${h.reason}`)));
+  if (l.notes.length) out.push('<p>For information:</p>' + ul(l.notes));
+  if (l.holds.length) {
+    out.push(`<p>A hold that says "waiting" clears itself: LA County needs two agendas in a row to agree, Bloomington needs
+the same roster on two runs a week apart. Anything else: confirm the officers on the board's agenda cover
+(bos.lacounty.gov/board-meeting-agendas) or the council roster (bloomington.in.gov/onboard/committees/1/members),
+then end the old row and insert the new one in a migration, with the operator's OK.</p>`);
+  }
+  return out.join('\n');
 }
 
 export function renderEmail(p: EmailParts, now: Date): string {
@@ -384,6 +560,7 @@ that matches no wording pattern needs a pattern or a named exception in <code>ti
   if (otherStale.length) {
     out.push('<p>For information — congress-legislators is out of date here, and our table already matches the official sources:</p>' + ul(otherStale));
   }
+  if (p.local) out.push(renderLocal(p.local, p.apply));
   out.push('<p>The Render log of ev-jobs-leadership-drift lists every role compared, not only these.</p>');
   return out.join('\n');
 }

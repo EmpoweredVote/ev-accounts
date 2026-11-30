@@ -11,7 +11,7 @@
  *  2. Known wording only. A new row's role_kind and party-free public_title come from titling.ts (patterns checked
  *     against every CA_0443/CA_0444 title, and CA_0443's no-party CHECK). Anything else is held for a person.
  *  3. Never delete. A change ends the old row (is_current = false, end_date) and inserts a new one. Only federal rows
- *     this job or CA_0443/CA_0444 wrote are ever ended (OWNED_SOURCE); CA_0442's local rows are never even read.
+ *     this job or CA_0443/CA_0444 wrote are ever ended (OWNED_SOURCE); CA_0442's local rows are never even read here (localPlan.ts handles them).
  *  4. A blank page is a broken page. A main source (congress-legislators, senate.gov, house.gov, clerk.house.gov)
  *     with no verdict stops the whole run; a blind office site holds every change to the roles it covers. A run that
  *     would end more than MAX_ENDS_OUTSIDE_NEW_CONGRESS rows outside January of an odd year also stops.

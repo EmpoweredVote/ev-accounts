@@ -7,6 +7,7 @@ vi.mock('../emailService.js', () => ({ sendEmail: async () => { throw new Error(
 import { dump as yamlDump, load as yamlLoad } from 'js-yaml';
 import { OURS_FULL } from './__fixtures__/ours.js';
 import { PAGES } from './__fixtures__/sources.js';
+import { LOCAL_QUIET } from './__fixtures__/localSources.js';
 import { renderEmail, runLeadershipDriftCheck, runLeadershipDriftJob, type Fetcher, type RunRecord } from './index.js';
 import type { PersonRecord } from './plan.js';
 
@@ -47,7 +48,7 @@ describe('runLeadershipDriftCheck', () => {
     let sent = 0;
     let executed = 0;
     const lines: string[] = [];
-    const r = await runLeadershipDriftCheck({
+    const r = await runLeadershipDriftCheck({ local: LOCAL_QUIET,
       fetcher, ourRows: OURS_FULL, today: NOV, log: (l) => lines.push(l), recordRun,
       send: async () => (sent++, true), execute: async () => (executed++, []),
     });
@@ -63,7 +64,7 @@ describe('runLeadershipDriftCheck', () => {
   });
 
   it('the whip test scenario is really a change both sources agree on', async () => {
-    const r = await runLeadershipDriftCheck({
+    const r = await runLeadershipDriftCheck({ local: LOCAL_QUIET,
       recordRun, fetcher: whipChanged, ourRows: OURS_FULL, today: NOV, log: () => undefined, resolve: async () => capito,
       execute: async (cs) => cs.flatMap((c) => c.inserts.map((i) => `ADDED ${i.title}: ${i.dbName}`)), send: async () => true,
     });
@@ -74,7 +75,7 @@ describe('runLeadershipDriftCheck', () => {
   it('rule 6: a clean write is mailed, listing each row and both sources', async () => {
     const mails: Array<{ subject: string; html: string }> = [];
     let applied: boolean | null = null;
-    await runLeadershipDriftCheck({
+    await runLeadershipDriftCheck({ local: LOCAL_QUIET,
       recordRun, fetcher: whipChanged, ourRows: OURS_FULL, today: NOV, apply: true, log: () => undefined, resolve: async () => capito,
       execute: async (cs, apply) => {
         applied = apply;
@@ -97,7 +98,7 @@ describe('runLeadershipDriftCheck', () => {
   it('is a dry run unless LEADERSHIP_DRIFT_APPLY=1, and says so', async () => {
     const mails: Array<{ subject: string; html: string }> = [];
     let applied: boolean | null = null;
-    await runLeadershipDriftCheck({
+    await runLeadershipDriftCheck({ local: LOCAL_QUIET,
       recordRun, fetcher: whipChanged, ourRows: OURS_FULL, today: NOV, log: () => undefined, resolve: async () => capito,
       execute: async (_cs, apply) => ((applied = apply), ['ADDED x']), send: async (m) => (mails.push(m), true),
     });
@@ -109,7 +110,7 @@ describe('runLeadershipDriftCheck', () => {
   it('a failed write (post-check) is mailed, then the run fails', async () => {
     const mails: Array<{ subject: string; html: string }> = [];
     await expect(
-      runLeadershipDriftCheck({
+      runLeadershipDriftCheck({ local: LOCAL_QUIET,
         recordRun, fetcher: whipChanged, ourRows: OURS_FULL, today: NOV, apply: true, log: () => undefined, resolve: async () => capito,
         execute: async () => { throw new Error('post-check failed: Senate Majority Whip has 2 current holders'); },
         send: async (m) => (mails.push(m), true),
@@ -121,7 +122,7 @@ describe('runLeadershipDriftCheck', () => {
 
   it('mails once on a difference it may not write, naming the role and the fix', async () => {
     const mails: Array<{ to: string | string[]; subject: string; html: string }> = [];
-    const r = await runLeadershipDriftCheck({
+    const r = await runLeadershipDriftCheck({ local: LOCAL_QUIET,
       recordRun, fetcher, today: NOV, log: () => undefined, execute: async () => { throw new Error('must not write'); },
       // Our table is missing the Speaker; both sources agree on Johnson, but a missing row is an INSERT the
       // person check must clear first, and this test gives it no record of him.
@@ -145,7 +146,7 @@ describe('runLeadershipDriftCheck', () => {
       if (url === 'https://www.senate.gov/senators/leadership.htm') return { status: 503, text: 'Service Unavailable' };
       return fetcher(url);
     };
-    const r = await runLeadershipDriftCheck({
+    const r = await runLeadershipDriftCheck({ local: LOCAL_QUIET,
       recordRun, fetcher: flaky, ourRows: OURS_FULL, today: NOV, log: () => undefined, send: async () => true,
       execute: async () => { throw new Error('must not write'); },
     });
@@ -160,7 +161,7 @@ describe('runLeadershipDriftCheck', () => {
   });
 
   it('a blind office site is reported but does not stop the run', async () => {
-    const r = await runLeadershipDriftCheck({
+    const r = await runLeadershipDriftCheck({ local: LOCAL_QUIET,
       recordRun, today: NOV, ourRows: OURS_FULL, log: () => undefined, send: async () => true,
       fetcher: async (url) => (url.includes('speaker.gov') ? { status: 200, text: '<title>Maintenance</title>' } : fetcher(url)),
       execute: async () => { throw new Error('must not write'); },
@@ -172,7 +173,7 @@ describe('runLeadershipDriftCheck', () => {
   it('THE HERN CASE end to end: our table says Hern, three official sources say Obernolte → written, and the mail says congress-legislators was stale', async () => {
     const mails: Array<{ subject: string; html: string }> = [];
     const ours = OURS_FULL.map((x) => (x.title === 'House Republican Policy Committee Chair' ? { ...x, bioguide: 'H001082', fullName: 'Kevin Hern' } : x));
-    const r = await runLeadershipDriftCheck({
+    const r = await runLeadershipDriftCheck({ local: LOCAL_QUIET,
       recordRun, fetcher, ourRows: ours, today: NOV, apply: true, log: () => undefined,
       resolve: async () => new Map([['bio:O000019', { by: 'bioguide', matches: [{ id: 'pol-O000019', fullName: 'Jay Obernolte', bioguide: 'O000019', seatedHouse: true, seatedSenate: false }] }]]),
       execute: async (cs) => cs.flatMap((c) => [...c.ends.map((e) => `ENDED ${c.title}: ${e.row.fullName}`), ...c.inserts.map((i) => `ADDED ${c.title}: ${i.dbName} as "${i.publicTitle}"`)]),
@@ -189,12 +190,12 @@ describe('runLeadershipDriftCheck', () => {
 
   it('throws when there is something to report and the mail is not sent', async () => {
     await expect(
-      runLeadershipDriftCheck({ recordRun, fetcher, ourRows: OURS_FULL.slice(1), today: NOV, log: () => undefined, resolve: async () => new Map(), send: async () => false }),
+      runLeadershipDriftCheck({ local: LOCAL_QUIET, recordRun, fetcher, ourRows: OURS_FULL.slice(1), today: NOV, log: () => undefined, resolve: async () => new Map(), send: async () => false }),
     ).rejects.toThrow(/alert email was not sent/);
   });
 
   it('refuses to compare against zero rows of ours', async () => {
-    await expect(runLeadershipDriftCheck({ recordRun, fetcher, ourRows: [], log: () => undefined })).rejects.toThrow(/read 0/);
+    await expect(runLeadershipDriftCheck({ local: LOCAL_QUIET, recordRun, fetcher, ourRows: [], log: () => undefined })).rejects.toThrow(/read 0/);
   });
 });
 
