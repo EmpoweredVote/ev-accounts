@@ -1,6 +1,6 @@
 {
- "version": "2026-11-30-v1.1",
- "status": "APPROVED 2026-11-30 by Chris Andrews (design C). Not loaded anywhere yet. The draft evaluated was sha256 a105338f...; v1 adds immigrant-benefits and short-term-rentals and the salary ruling. v1.1 (2026-11-30, Chris Andrews) adds coding rules 16-19 from the filter check; no subject changed.",
+ "version": "2026-11-30-v1.2",
+ "status": "APPROVED 2026-11-30 by Chris Andrews (design C). Not loaded anywhere yet. The draft evaluated was sha256 a105338f...; v1 adds immigrant-benefits and short-term-rentals and the salary ruling. v1.1 (2026-11-30, Chris Andrews) adds coding rules 16-19 from the filter check; no subject changed. v1.2 (2026-11-30, Chris Andrews) adds coding rules 20-21 from the gold re-score; no subject changed.",
  "rules": [
   "A subject names an area of law or government work. It never states a position and never quotes a Compass question.",
   "Subjects are only ever ADDED. A subject is never split, merged, narrowed or widened; only a clarifying edit to its wording is allowed. So a tag on an item never goes stale.",
@@ -20,7 +20,8 @@
   "2026-11-30: tags may be used to FIND candidate items for stance research, never as evidence for a chair. The researcher reads and cites the item.",
   "2026-11-30, after check 1: the category Other box leaves the default stance-research candidate list; the omnibus rule (coding rule 9) also tags the subjects a summary names, so whole-area bills such as H.R. 1 are still found by subject.",
   "2026-11-30: the federal 'never model-coded' ruling is about bulk coding. Judging one politician's federal items at research time is allowed.",
-  "2026-11-30, after check 2 (Chris Andrews): adopt four clarifying coding rules (16-19): sex and gender identity outside schools, sports and marriage is civil-rights; college items are higher-education, with civil-rights only when the text names it; automated traffic enforcement is traffic-and-vehicles and public-safety-approach; police, corrections and fire staff pay goes to its public-safety subject, not government-workforce. Evidence: subjects/checks/2026-11-filter-check-rules.md."
+  "2026-11-30, after check 2 (Chris Andrews): adopt four clarifying coding rules (16-19): sex and gender identity outside schools, sports and marriage is civil-rights; college items are higher-education, with civil-rights only when the text names it; automated traffic enforcement is traffic-and-vehicles and public-safety-approach; police, corrections and fire staff pay goes to its public-safety subject, not government-workforce. Evidence: subjects/checks/2026-11-filter-check-rules.md.",
+  "2026-11-30, after the gold re-score (Chris Andrews): a city development-code amendment package that names only chapters or a count of amendments is 'No subject fits' (coding rule 20); a resolution supporting the goals of a named day is Ceremonial even when it commends programmes (rule 21). Evidence: subjects/checks/2026-11-gold-rescore.md."
  ],
  "coding_rules": [
   "Read the item's number, title and summary. Tag what the item would actually do or say, not words that merely appear in it.",
@@ -41,7 +42,9 @@
   "Sex and gender identity outside schools, sports and marriage is civil-rights: how the law defines sex, the sex shown on birth certificates, licences and other government records, access to facilities by sex, limits on gender-transition medical care (also healthcare), and protection from discrimination by sexual orientation or gender identity. Schools go to education-gender-identity, sports to trans-athletes, marriage to same-sex-marriage.",
   "A college or university item (admissions, coursework, hiring) is higher-education. Add civil-rights only when the title or summary itself names DEI, race- or sex-based preferences, or discrimination.",
   "Automated traffic enforcement (speed cameras, red-light cameras, photo radar), including who may run it and whether voters must approve it, is traffic-and-vehicles and public-safety-approach: it is a traffic rule and a choice about how enforcement is run.",
-  "Pay, recruitment and retention of police, corrections and other law-enforcement staff are public-safety-approach, and of fire and EMS staff fire-and-ems, not government-workforce. The salary ruling covers other public officials and employees."
+  "Pay, recruitment and retention of police, corrections and other law-enforcement staff are public-safety-approach, and of fire and EMS staff fire-and-ems, not government-workforce. The salary ruling covers other public officials and employees.",
+  "A package of amendments to a city's development code (for example Bloomington's Title 20, the Unified Development Ordinance) whose title and summary name only chapters, sections or a count of amendments is 'No subject fits'. When the summary says what changes, tag that: housing density or residential uses are residential-zoning, a comprehensive or land-use plan growth-and-development, and so on.",
+  "A resolution that supports the goals and ideals of, commemorates, or recognizes a named day, week or month is Ceremonial and nothing else, even when it also commends programmes on its subject or urges support for them."
  ],
  "stance_research_candidates": "For a (politician, topic): the politician's voted and sponsored items carrying any subject the topic points at. The topic's category Other box is added only on request (--widen): it is shared by every topic in the category, and check 1 (2026-11-30) found it made candidate lists 15 times too long.",
  "categories": [

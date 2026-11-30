@@ -149,10 +149,10 @@ BEGIN
   END LOOP;
 END $$;
 
--- Seed: the subject list (2026-11-30-v1.1).
+-- Seed: the subject list (2026-11-30-v1.2).
 INSERT INTO essentials.record_subjects (key, label, category_id, include, not_this, origin, list_version)
 SELECT v.key, v.label, (SELECT id FROM inform.compass_categories WHERE title = v.category),
-       v.include, v.not_this, v.origin, '2026-11-30-v1.1'
+       v.include, v.not_this, v.origin, '2026-11-30-v1.2'
   FROM (VALUES
     ('border-security', 'Border Security', 'Civil Rights and Social Policy', 'Controlling entry at the national border: barriers, border patrol, asylum and entry processing, unlawful entry.', 'Deporting people already living in the US (deportation); local police cooperation with ICE (local-immigration).', 'codebook-v2-topic'),
     ('civil-rights', 'Civil Rights', 'Civil Rights and Social Policy', 'Racial and social inequality: anti-discrimination law, hate crimes, reparations, DEI in government, civil-rights enforcement.', 'Religious exemptions (religious-freedom); school equity programs (education-equity-programs); same-sex marriage.', 'codebook-v2-topic'),
