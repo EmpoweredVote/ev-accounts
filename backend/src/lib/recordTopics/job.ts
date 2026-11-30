@@ -2,6 +2,7 @@
  * record-topics job (design §8): drain essentials.bill_topic_queue and (re)classify each bill.
  *
  *  - Federal bills with mapped CRS subjects: tags from record_subject_map (confirmed rows only), published.
+ *  - Federal bills with NO mapped subject: dequeued untagged. The model never codes a federal bill.
  *  - Everything else: the AI model, reading only the bill's text fields and source subjects against the codebook.
  *    Model work stays `held` (invisible to voters) until the blind gold check passes and
  *    RECORD_TOPICS_MODEL_PUBLISH=1 is set. It refuses to run at all against a codebook that is not approved.
@@ -9,7 +10,7 @@
  * Idempotent and resumable: a bill whose input_hash is unchanged is dequeued untouched. Never touches
  * method = 'manual' tags. A model outage leaves bills in the queue for the next run; loaders never call the model.
  *
- * Env: ANTHROPIC_API_KEY · RECORD_TOPICS_MODEL (default claude-sonnet-5-5) · RECORD_TOPICS_MAX_MODEL_CALLS (default
+ * Env: ANTHROPIC_API_KEY · RECORD_TOPICS_MODEL (default claude-haiku-5-5) · RECORD_TOPICS_MAX_MODEL_CALLS (default
  * 3000 per run) · RECORD_TOPICS_CONCURRENCY (default 4) · RECORD_TOPICS_MODEL_PUBLISH=1 · RECORD_TOPICS_DRY_RUN=1
  * (reads and classifies, writes nothing) · RECORD_TOPICS_CALLER=cli (code through the local Claude Code CLI on the
  * operator's subscription, in batches of RECORD_TOPICS_BATCH bills, default 20; see cliCall.ts) ·
@@ -30,7 +31,7 @@ import { claudeCliBatchCall, UsageLimitError, type BatchCall } from './cliCall.j
 const log = (m: string) => console.log(`[record-topics] ${m}`);
 const PAGE = 500;
 
-export const DEFAULT_MODEL = 'claude-sonnet-5-5';
+export const DEFAULT_MODEL = 'claude-haiku-5-5';
 
 interface QueuedBill extends BillInput {
   id: string;
@@ -59,6 +60,8 @@ export interface RecordTopicsResult {
   noTopic: number;
   left: number;
   modelErrors: number;
+  /** Federal bills with no mapped CRS subject: dequeued untagged, never sent to the model. */
+  federalUnmapped: number;
   /** Set when the CLI caller hit the plan's usage limit; the run stopped early and the rest stays queued. */
   usageLimit?: string;
 }
@@ -228,7 +231,7 @@ export async function runRecordTopics(opts: RunOptions = {}): Promise<RecordTopi
   const map = indexMap(mapRows);
 
   const res: RecordTopicsResult = {
-    seen: 0, unchanged: 0, bySubjectMap: 0, byModel: 0, ceremonial: 0, withTags: 0, noTopic: 0, left: 0, modelErrors: 0,
+    seen: 0, unchanged: 0, bySubjectMap: 0, byModel: 0, ceremonial: 0, withTags: 0, noTopic: 0, left: 0, modelErrors: 0, federalUnmapped: 0,
   };
   let calls = 0;
   let after = '00000000-0000-0000-0000-000000000000';
@@ -252,6 +255,10 @@ export async function runRecordTopics(opts: RunOptions = {}): Promise<RecordTopi
         res.bySubjectMap++;
         continue;
       }
+      // Federal bills are tagged from the Congress (CRS) subject map ONLY, never by the model (ruling 2026-11-29).
+      // One whose subjects map to nothing is dequeued unclassified: it reads as "not classified", and it is queued
+      // again when federal-bills next changes its subjects.
+      if (bill.source === 'congress') { res.federalUnmapped++; dequeue.push(bill.id); continue; }
       if (!canModel) { res.left++; continue; }
       const hash = inputHash({ codebookHash: cbHash, method: 'model', model, bill });
       if (hash === bill.priorHash) { res.unchanged++; dequeue.push(bill.id); continue; }

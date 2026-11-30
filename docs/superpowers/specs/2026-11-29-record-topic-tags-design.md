@@ -152,6 +152,12 @@ long, and the operator judged the model's tags more accurate than a rushed human
   The Render run sets `RECORD_TOPICS_MAX_MODEL_CALLS=0` and does the federal subject map only. Batching was measured
   on the same 300 bills: batched vs one-at-a-time CLI agree exactly on 89% of bills (precision 0.938), while two
   one-at-a-time runs (API vs CLI) agree on 79%, so batching moves answers less than a re-run does.
+- **Ruling, same evening: the rest of the run uses `claude-haiku-5-5`**, on the main Claude login. Haiku re-coded
+  the 300 bills (batched CLI): exact agreement with Sonnet 83% overall and 87% on state bills (almost all of the
+  queue), with Opus 73% / 81%; on the 5 hand-coded bills 4 of 5, the same miss as Opus. Its differences are mostly
+  one fewer secondary tag. The 13,591 bills already coded keep their Sonnet tags (`bill_record_class.model`).
+- **Federal bills are never model-coded.** They take tags from the CRS subject map only; one whose subjects map to
+  nothing stays unclassified. None had been model-coded when this was ruled; 3 were in the queue and were removed.
 - Federal mappings: review the top ~300 CRS terms by bill count by hand; check a random sample of the rest.
 - Every run prints counts per method, per state and per status, so a run that tagged nothing is visible.
 
