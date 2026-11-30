@@ -205,11 +205,23 @@ DECLARE n int; t text; ok boolean;
 BEGIN
   -- Control: the privilege check below must be able to fail. A table made here without the access block is readable
   -- by anon through the schema's default privileges; if the check cannot see that, it is blind.
-  CREATE TABLE essentials.record_subjects_access_control (x int);
-  IF NOT has_table_privilege('anon', 'essentials.record_subjects_access_control', 'SELECT') THEN
-    RAISE EXCEPTION 'control: anon cannot read a table made without the access block, so the check below proves nothing here';
+  -- The control table is made inside a sub-block that always ends in an exception, so it is rolled back with no DROP
+  -- (scripts/apply-migration-file.mjs refuses a file that drops a real table).
+  ok := false;
+  BEGIN
+    CREATE TABLE essentials.record_subjects_access_control (x int);
+    IF NOT has_table_privilege('anon', 'essentials.record_subjects_access_control', 'SELECT') THEN
+      RAISE EXCEPTION 'control: anon cannot read a table made without the access block, so the check below proves nothing here';
+    END IF;
+    RAISE EXCEPTION 'control_rollback';
+  EXCEPTION WHEN raise_exception THEN
+    IF SQLERRM <> 'control_rollback' THEN RAISE; END IF;
+    ok := true;
+  END;
+  IF NOT ok THEN RAISE EXCEPTION 'control did not run'; END IF;
+  IF to_regclass('essentials.record_subjects_access_control') IS NOT NULL THEN
+    RAISE EXCEPTION 'control: the control table outlived its sub-block';
   END IF;
-  DROP TABLE essentials.record_subjects_access_control;
 
   FOREACH t IN ARRAY ARRAY['record_subjects', 'compass_topic_subjects', 'bill_subject_tags', 'bill_question_links'] LOOP
     IF NOT (SELECT relrowsecurity FROM pg_class WHERE oid = ('essentials.' || t)::regclass) THEN
