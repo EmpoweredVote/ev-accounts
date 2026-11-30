@@ -20,15 +20,15 @@ interface AuthState {
   setLoading: (loading: boolean) => void;
 }
 
-const TOKEN_KEY = 'ev_token';
-
+// The access token lives here, in memory only. Never in browser storage: any
+// script on the page could read it there (security audit F6-04). Start-up gets
+// a fresh one from the session cookie; see lib/session.ts.
 export const useAuthStore = create<AuthState>((set, get) => ({
   accessToken: null,
   user: null,
   isAuthenticated: false,
   isLoading: true,
   setAuth: (token, user) => {
-    localStorage.setItem(TOKEN_KEY, token);
     set({ accessToken: token, user, isAuthenticated: true, isLoading: false });
   },
   updateUser: (patch) => {
@@ -36,12 +36,8 @@ export const useAuthStore = create<AuthState>((set, get) => ({
     if (user) set({ user: { ...user, ...patch } });
   },
   clearAuth: () => {
-    localStorage.removeItem(TOKEN_KEY);
     set({ accessToken: null, user: null, isAuthenticated: false, isLoading: false });
   },
   setLoading: (loading) => set({ isLoading: loading }),
 }));
 
-export function getStoredToken(): string | null {
-  return localStorage.getItem(TOKEN_KEY);
-}
