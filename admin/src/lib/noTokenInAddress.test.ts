@@ -6,6 +6,8 @@ import { describe, expect, it } from 'vitest';
  * sign-in from the shared cookie. app/ has no test runner of its own, so this
  * scan covers it from here. The regex matches only a template that
  * interpolates a value, so a comment naming the old pattern does not trip it.
+ * Test files are skipped in both trees: a test may plant the fragment on
+ * purpose to prove the app strips it (app/src/lib/session.f6-04.test.tsx).
  */
 
 const WRITE = /#access_token=\$\{/;
@@ -14,6 +16,7 @@ const sources = import.meta.glob<string>(
   [
     '../**/*.ts', '../**/*.tsx', '!../**/*.test.ts', '!../**/*.test.tsx',
     '../../../app/src/**/*.ts', '../../../app/src/**/*.tsx',
+    '!../../../app/src/**/*.test.ts', '!../../../app/src/**/*.test.tsx',
   ],
   { query: '?raw', import: 'default', eager: true },
 );
