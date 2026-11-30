@@ -76,7 +76,14 @@ npx tsx scripts/record-topics/import-crs-subject-map.ts --in decisions.json --ba
 ```
 and run `run.ts` to re-derive the queued federal bills (no model).
 
-### 6. Check 2: human filter check (plan §0.2) — can run any time
+### 6. Check 2: human filter check (plan §0.2)
+
+**Done on today's tags, 2026-11-30: PASS** (`backend/data/record-topics/subjects/checks/2026-11-filter-check.md`):
+precision 0.961, recall 0.937 over 283 items. The operator answered 30 items directly and settled the 18 where a
+blind Opus judge and the tags disagreed; the judge's answers stood for the other 250. Weak spots: sex and gender
+bills under civil-rights, traffic cameras under public-safety-approach. **Still owed: the repeat on real subject
+tags after step 4**, done the same way, before publishing the new tags. How it was built:
+
 
 Pass marks: precision at least 0.90, recall at least 0.80. Build a private review page (Artifact with a database;
 load the artifact-capabilities and artifact-design skills first), one item per screen, buttons "Yes, about this
