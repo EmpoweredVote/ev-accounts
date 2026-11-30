@@ -188,3 +188,80 @@ export function deriveFromSubjectMap(
   )].filter((id) => !covered.has(catTitleById.get(id) ?? ''));
   return { tags: { ceremonial: false, subjectKeys: [...new Set(keys)].sort(), categoryIds: categoryIds.sort() }, digest };
 }
+
+/**
+ * Parse labels written as a subject key or `OTHER:<category title>` (an Other box), as add-subject.ts takes them.
+ * Unknown labels are returned, never guessed at.
+ */
+export function parseLabels(list: SubjectList, labels: string[]): { subjectKeys: string[]; categoryIds: string[]; unknown: string[] } {
+  const keys = new Set(list.subjects.map((s) => s.key));
+  const catId = new Map(list.categories.map((c) => [c.title, c.id]));
+  const out = { subjectKeys: [] as string[], categoryIds: [] as string[], unknown: [] as string[] };
+  for (const raw of labels) {
+    const l = raw.trim();
+    if (l.startsWith('OTHER:')) {
+      const id = catId.get(l.slice('OTHER:'.length).trim());
+      if (id) out.categoryIds.push(id); else out.unknown.push(raw);
+    } else if (keys.has(l)) out.subjectKeys.push(l);
+    else out.unknown.push(raw);
+  }
+  return out;
+}
+
+/** A reviewer's decision on one proposed source-term mapping (import-crs-subject-map.ts). */
+export interface TermDecision {
+  /** The source term, verbatim (e.g. a CRS legislative subject). */
+  subject: string;
+  source?: string;
+  decision: 'confirm' | 'reject';
+  /** Present when confirming: the targets. `edited` says the reviewer changed the model's proposal. */
+  subjects?: string[];
+  categories?: string[];
+  ceremonial?: boolean;
+  none?: boolean;
+  edited?: boolean;
+  reviewed_by: string;
+  note?: string;
+}
+
+export interface MapRowToWrite {
+  source: string;
+  subject: string;
+  target_kind: 'subject' | 'category' | 'none' | 'ceremonial';
+  subject_key: string | null;
+  category_id: string | null;
+  method: 'manual' | 'model';
+  status: 'confirmed' | 'rejected';
+  reviewed_by: string;
+  note: string | null;
+}
+
+/**
+ * Decision → record_subject_map rows. A confirmation yields one row per target; ceremonial and none stand alone.
+ * A rejection yields one 'none' row with status 'rejected', which keeps the term out of the unmapped list without
+ * tagging anything (only confirmed rows produce tags). Throws on anything ambiguous rather than guessing.
+ */
+export function rowsForDecision(list: SubjectList, d: TermDecision): MapRowToWrite[] {
+  const source = d.source ?? 'crs_subject';
+  if (!d.subject?.trim()) throw new Error('decision without a term');
+  if (!d.reviewed_by?.trim()) throw new Error(`${d.subject}: reviewed_by is required`);
+  const base = { source, subject: d.subject, reviewed_by: d.reviewed_by, note: d.note ?? null,
+    method: (d.edited ? 'manual' : 'model') as 'manual' | 'model' };
+  if (d.decision === 'reject') {
+    return [{ ...base, target_kind: 'none', subject_key: null, category_id: null, status: 'rejected' }];
+  }
+  if (d.decision !== 'confirm') throw new Error(`${d.subject}: decision must be confirm or reject`);
+  const subjects = d.subjects ?? []; const categories = d.categories ?? [];
+  const kinds = [d.ceremonial ? 1 : 0, d.none ? 1 : 0, subjects.length + categories.length ? 1 : 0].reduce((a, b) => a + b, 0);
+  if (kinds !== 1) throw new Error(`${d.subject}: confirm exactly one of subjects/categories, ceremonial, none`);
+  if (d.ceremonial) return [{ ...base, target_kind: 'ceremonial', subject_key: null, category_id: null, status: 'confirmed' }];
+  if (d.none) return [{ ...base, target_kind: 'none', subject_key: null, category_id: null, status: 'confirmed' }];
+  const known = new Set(list.subjects.map((s) => s.key));
+  const catId = new Map(list.categories.map((c) => [c.title, c.id]));
+  const bad = [...subjects.filter((k) => !known.has(k)), ...categories.filter((c) => !catId.has(c))];
+  if (bad.length) throw new Error(`${d.subject}: unknown target(s) ${bad.join(', ')}`);
+  return [
+    ...subjects.map((k) => ({ ...base, target_kind: 'subject' as const, subject_key: k, category_id: null, status: 'confirmed' as const })),
+    ...categories.map((c) => ({ ...base, target_kind: 'category' as const, subject_key: null, category_id: catId.get(c)!, status: 'confirmed' as const })),
+  ];
+}

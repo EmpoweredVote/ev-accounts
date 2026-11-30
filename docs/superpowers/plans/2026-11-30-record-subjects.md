@@ -4,11 +4,15 @@ Date: 2026-11-30. Design: `specs/2026-11-29-record-topic-tags-design.md` §9b. E
 `specs/2026-11-30-record-tagging-evaluation.md`. Subject list: `backend/data/record-topics/subjects/subject-list.json`
 (v1, 130 subjects, coding rules and rulings inside).
 
-**Status (2026-11-30):** §2 and §3 are written, not applied or merged. The two migrations are drafts in
-`backend/data/record-topics/subjects/migration-drafts/` (the slot allocator was unreachable from the cloud session
-that wrote them; its README says how to reserve, rename, dry-run and apply them). §3's code, the subject mode of
-`recode-gold-sample.ts` (§5.1) and `queue-subject-reread.ts` (§5.2) are on this branch with tests. Nothing has been
-applied to production or run against it.
+**Status (2026-11-30):** §2, §3, §4 (scripts), §6 and §7 are written, not applied or merged. The two migrations are
+drafts in `backend/data/record-topics/subjects/migration-drafts/` (the slot allocator was unreachable from the cloud
+session that wrote them; its README says how to reserve, rename, dry-run and apply them). On this branch, with tests:
+§3's code; `recode-gold-sample.ts` subject mode (§5.1); `queue-subject-reread.ts` (§5.2); `propose-crs-subject-map.ts`
+now targeting subjects and `import-crs-subject-map.ts` (§4); `add-subject.ts`, `point-topic-at-subject.ts` and the
+job's forced re-reads (`reread:` queue reasons) (§6); `candidate-record-items.ts`, `save-question-links.ts` and a
+STEP 0.6 in the research-stances skill (§7). Every script was run against a local Postgres stand-in; nothing has been
+applied to production or run against it. Not done: wiring §7 into season-topic-prep Stage 5, which has its own
+instrument census (operator's call), and the review page for §4's proposals.
 
 ## What changes, in one paragraph
 

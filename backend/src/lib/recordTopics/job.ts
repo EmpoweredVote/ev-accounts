@@ -14,6 +14,10 @@
  *    tables do not exist yet, so this code can deploy before or after its migrations without breaking the run.
  *  RECORD_TOPICS_VOCAB=topics|subjects overrides the detection.
  *
+ * FORCED RE-READS. A queue row whose reason starts with `reread:` is coded again even when its input_hash is
+ * unchanged. Adding a subject does not change any hash (subjects.ts header), so the items under the labels a new
+ * subject is carved from are queued this way (scripts/record-topics/add-subject.ts, plan §6).
+ *
  * Idempotent and resumable: a bill whose input_hash is unchanged is dequeued untouched. Never touches
  * method = 'manual' tags. A model outage leaves bills in the queue for the next run; loaders never call the model.
  *
@@ -47,6 +51,7 @@ export const DEFAULT_MODEL = 'claude-haiku-5-5';
 interface QueuedBill extends BillInput {
   id: string;
   source: string;
+  reason: string;
   subjectRefs: Array<{ source: string; subject: string }>;
   priorHash: string | null;
 }
@@ -112,7 +117,7 @@ export function anthropicCall(model: string, client = new Anthropic()): ModelCal
 async function loadQueuePage(after: string, only: string[] | null): Promise<QueuedBill[]> {
   const { rows } = await pool.query(
     `SELECT b.id, b.jurisdiction, coalesce(b.number, '') AS number, coalesce(b.title, '') AS title,
-            coalesce(b.summary, '') AS summary, b.source, c.input_hash AS prior_hash,
+            coalesce(b.summary, '') AS summary, b.source, q.reason, c.input_hash AS prior_hash,
             coalesce((SELECT jsonb_agg(jsonb_build_object('source', s.source, 'subject', s.subject)
                                        ORDER BY s.source, s.subject)
                         FROM essentials.bill_source_subjects s WHERE s.bill_id = b.id), '[]'::jsonb) AS subjects
@@ -127,7 +132,7 @@ async function loadQueuePage(after: string, only: string[] | null): Promise<Queu
   );
   return rows.map((r) => ({
     id: r.id, jurisdiction: r.jurisdiction, number: r.number, title: r.title, summary: r.summary, source: r.source,
-    priorHash: r.prior_hash,
+    reason: r.reason ?? '', priorHash: r.prior_hash,
     subjectRefs: r.subjects,
     subjects: (r.subjects as Array<{ subject: string }>).map((s) => s.subject),
   }));
@@ -253,6 +258,22 @@ export async function writeSubjectClassifications(
   }
 }
 
+/** A queue reason that asks for the item to be read again whatever its input_hash says. */
+export function isForcedReread(reason: string | null | undefined): boolean {
+  return (reason ?? '').startsWith('reread:');
+}
+
+/**
+ * Subject keys in the list file that the database does not hold. The job writes keys from the file into
+ * bill_subject_tags, whose subject_key references record_subjects, so a key missing there fails the write mid-run.
+ */
+export async function subjectsMissingFromDb(list: SubjectList): Promise<string[]> {
+  const { rows } = await pool.query(
+    `SELECT k FROM unnest($1::text[]) AS k WHERE NOT EXISTS (SELECT 1 FROM essentials.record_subjects s WHERE s.key = k)`,
+    [list.subjects.map((s) => s.key)]);
+  return rows.map((r) => r.k as string);
+}
+
 /** Subjects when essentials.bill_subject_tags exists, else topics; RECORD_TOPICS_VOCAB overrides. */
 export async function detectVocab(env = process.env.RECORD_TOPICS_VOCAB): Promise<Vocab> {
   if (env === 'topics' || env === 'subjects') return env;
@@ -308,6 +329,13 @@ export async function runRecordTopics(opts: RunOptions = {}): Promise<RecordTopi
   const batchSize = opts.batchSize ?? Number(process.env.RECORD_TOPICS_BATCH ?? 20);
   const call = modelOn && !batchCall ? (opts.call ?? anthropicCall(model)) : undefined;
   const canModel = Boolean(call || batchCall);
+  if (sl) {
+    const missing = await subjectsMissingFromDb(sl.list);
+    if (missing.length) {
+      throw new Error(`record-topics: ${missing.length} subject(s) in subject-list.json are not in essentials.record_subjects `
+        + `(${missing.slice(0, 5).join(', ')}${missing.length > 5 ? ', ...' : ''}); add them with scripts/record-topics/add-subject.ts first`);
+    }
+  }
   log(sl ? `vocabulary: SUBJECTS (list ${sl.list.version}, rules ${sl.rulesHash}) → essentials.bill_subject_tags`
          : `vocabulary: TOPICS (codebook ${cb.version}) → essentials.bill_topic_tags`);
   if (!modelAllowed) log(`${sl ? `subject list ${sl.list.version}` : `codebook ${cb.version}`} is not approved: model classification is OFF this run`);
@@ -348,7 +376,7 @@ export async function runRecordTopics(opts: RunOptions = {}): Promise<RecordTopi
         : deriveFromSubjects(cb, map, bill.subjectRefs);
       if (fromMap) {
         const hash = inputHash({ codebookHash: 'subject_map', method: 'subject_map', bill, mapDigest: fromMap.digest });
-        if (hash === bill.priorHash) { res.unchanged++; dequeue.push(bill.id); continue; }
+        if (hash === bill.priorHash && !isForcedReread(bill.reason)) { res.unchanged++; dequeue.push(bill.id); continue; }
         done.push({ billId: bill.id, tags: fromMap.tags, method: 'subject_map', model: null,
           promptVersion: `subject_map ${fromMap.digest}`, hash, status: 'published' });
         dequeue.push(bill.id);
@@ -361,7 +389,7 @@ export async function runRecordTopics(opts: RunOptions = {}): Promise<RecordTopi
       if (bill.source === 'congress') { res.federalUnmapped++; dequeue.push(bill.id); continue; }
       if (!canModel) { res.left++; continue; }
       const hash = inputHash({ codebookHash: hashKey, method: 'model', model, bill });
-      if (hash === bill.priorHash) { res.unchanged++; dequeue.push(bill.id); continue; }
+      if (hash === bill.priorHash && !isForcedReread(bill.reason)) { res.unchanged++; dequeue.push(bill.id); continue; }
       if (calls >= maxCalls) { res.left++; continue; }
       calls++;
       forModel.push({ bill, hash });

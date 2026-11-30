@@ -12,13 +12,13 @@
  *
  * Reads essentials.bill_subject_tags (a few hundred thousand rows) and joins legislative_bills by primary key only:
  * no whole-table read of a big table (root CLAUDE.md). Writes only essentials.bill_topic_queue, reason
- * 'subject-list-v1'; then run scripts/record-topics/run.ts on the logged-in machine.
+ * 'reread:subject-list-v1'; then run scripts/record-topics/run.ts on the logged-in machine.
  */
 import 'dotenv/config';
 import { pool } from '../../src/lib/db.js';
 
 const apply = process.argv.includes('--apply');
-const REASON = 'subject-list-v1';
+const REASON = 'reread:subject-list-v1'; // `reread:` forces a re-read (job.ts)
 
 const SELECT = `
   WITH other_only AS (
