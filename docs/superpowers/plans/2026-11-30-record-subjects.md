@@ -4,7 +4,11 @@ Date: 2026-11-30. Design: `specs/2026-11-29-record-topic-tags-design.md` §9b. E
 `specs/2026-11-30-record-tagging-evaluation.md`. Subject list: `backend/data/record-topics/subjects/subject-list.json`
 (v1, 130 subjects, coding rules and rulings inside).
 
-**Status: plan only.** Nothing here has been run, migrated or merged.
+**Status (2026-11-30):** §2 and §3 are written, not applied or merged. The two migrations are drafts in
+`backend/data/record-topics/subjects/migration-drafts/` (the slot allocator was unreachable from the cloud session
+that wrote them; its README says how to reserve, rename, dry-run and apply them). §3's code, the subject mode of
+`recode-gold-sample.ts` (§5.1) and `queue-subject-reread.ts` (§5.2) are on this branch with tests. Nothing has been
+applied to production or run against it.
 
 ## What changes, in one paragraph
 
