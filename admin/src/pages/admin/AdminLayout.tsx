@@ -53,7 +53,6 @@ export function AdminLayout() {
     } catch { /* ignore */ }
     try { await workosSignOut(); } catch { /* ignore */ }
     clearAuth();
-    sessionStorage.removeItem('admin_token');
     navigate('/login');
   }
 

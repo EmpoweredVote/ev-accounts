@@ -631,7 +631,6 @@ export default function ProfilePage() {
     // (decision 0002 transition); no-op for classic sessions.
     try { await workosSignOut(); } catch { /* ignore */ }
     clearAuth();
-    sessionStorage.removeItem('admin_token');
     navigate('/login');
   }
 

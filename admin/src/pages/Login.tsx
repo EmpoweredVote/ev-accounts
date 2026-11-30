@@ -65,8 +65,8 @@ export default function Login({ allowClassic = false }: { allowClassic?: boolean
     ? `/forgot-password?email=${encodeURIComponent(email)}`
     : '/forgot-password';
 
-  // Shared post-login continuation for both flows: hydrate identity, persist
-  // the token, honor a validated redirect target or land on /profile.
+  // Shared post-login continuation for both flows: hydrate identity, keep
+  // the token in memory (never browser storage — audit F6-04), honor a validated redirect target or land on /profile.
   async function finishLogin(token: string, redirectTarget: string | null, fallbackEmail = '') {
     const meRes = await fetch(`${API_BASE}/account/me`, {
       headers: { Authorization: `Bearer ${token}` },
@@ -86,7 +86,7 @@ export default function Login({ allowClassic = false }: { allowClassic?: boolean
       completedOnboarding: meData.completed_onboarding ?? false,
     });
 
-    sessionStorage.setItem('admin_token', token);
+    // The token stays in memory (the auth store). Never browser storage: audit F6-04.
 
     // After login, honor an explicit (validated) redirect target; otherwise
     // navigate to /profile on the CURRENT origin. Previously this hard-coded

@@ -43,8 +43,16 @@ export const authkitOnly = workosEnabled && import.meta.env.VITE_AUTHKIT_ONLY ==
 // VITE_EMBEDDED_AUTH turns on our own headless form instead of the hosted
 // AuthKit redirect. Requires VITE_WORKOS_CLIENT_ID (workosEnabled) so we never
 // lock everyone out of a build that has no WorkOS at all.
-export const embeddedAuthEnabled =
-  workosEnabled && import.meta.env.VITE_EMBEDDED_AUTH === 'true';
+//
+// Local dev (`npm run dev`) defaults to the embedded form with no env file:
+// every production account signs in through WorkOS, and the embedded form only
+// needs the backend (reached through the dev /api proxy), not a client id.
+// VITE_EMBEDDED_AUTH=false turns it off locally. A production build has
+// import.meta.env.DEV === false, so this default is compiled out and the rule
+// above is unchanged.
+export const embeddedAuthEnabled = import.meta.env.DEV
+  ? import.meta.env.VITE_EMBEDDED_AUTH !== 'false'
+  : workosEnabled && import.meta.env.VITE_EMBEDDED_AUTH === 'true';
 
 const PROVIDER_KEY = 'ev_auth_provider';
 
