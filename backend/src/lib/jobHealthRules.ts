@@ -48,6 +48,21 @@ export interface StrandedRow {
   oldest_start: Date;
 }
 
+/**
+ * A number the newest run of a job recorded (ops.job_run_log, CA_0446), with the range a healthy run reads. A run that
+ * "succeeded" while reading far too few or too many rows is the shape of a broken read, not of a quiet week.
+ */
+export interface RunPlausibilityRow {
+  job: string;
+  /** When the newest logged run finished; null when the job has never logged one (rule (c) reports that). */
+  finishedAt: Date | null;
+  /** What was counted, as a person would say it. */
+  metric: string;
+  value: number | null;
+  min: number;
+  max: number;
+}
+
 /** How many sources the last complete FEC burst window covered (see FEC_COVERAGE_MIN_SHARE). */
 export interface FecCoverageRow {
   /** Start of the burst window checked: 06:00 UTC the day before the newest burst. */
@@ -128,6 +143,7 @@ export function evaluate(input: {
   http: HttpRow[];
   stranded: StrandedRow[];
   fecCoverage?: FecCoverageRow | null;
+  plausibility?: RunPlausibilityRow[];
   staleOverrideMinutes?: number;
 }): Problem[] {
   const { now, staleOverrideMinutes } = input;
@@ -196,6 +212,20 @@ export function evaluate(input: {
         `(${Math.round((100 * cov.covered) / cov.sources)}%, below ${Math.round(100 * FEC_COVERAGE_MIN_SHARE)}%)`,
       since: cov.window_start,
     });
+  }
+
+  // (f) The newest logged run read an implausible number of rows.
+  for (const r of input.plausibility ?? []) {
+    if (!r.finishedAt) continue; // never logged: rule (c) already says so
+    if (r.value === null || !(r.value >= r.min && r.value <= r.max)) {
+      problems.push({
+        job: r.job,
+        what:
+          `the last run (${r.finishedAt.toISOString()}) read ${r.value ?? 'no count of'} ${r.metric}; ` +
+          `a healthy run reads ${r.min}-${r.max}`,
+        since: r.finishedAt,
+      });
+    }
   }
 
   // HTTP triggers that pg_cron recorded as 'succeeded' but the API refused or never answered.
