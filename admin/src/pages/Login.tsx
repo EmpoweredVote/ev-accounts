@@ -1,14 +1,10 @@
 import { useState, useEffect, useRef, FormEvent } from 'react';
 import { useNavigate, Link } from 'react-router';
 import { useAuthStore } from '../store/authStore';
-import { getValidRedirect, getAppNameFromRedirect, validateRedirectUrl } from '../lib/redirect';
+import { getValidRedirect, getAppNameFromRedirect } from '../lib/redirect';
+import { leavePage } from '../lib/leavePage';
 import {
-  workosEnabled,
-  authkitOnly,
   embeddedAuthEnabled,
-  startWorkosSignIn,
-  completeWorkosLogin,
-  consumeWorkosRedirectState,
   loginWithPassword,
   verifyEmailCode,
 } from '../lib/workosAuth';
@@ -20,17 +16,18 @@ const API_BASE = import.meta.env.VITE_API_URL
   : '/api';
 
 /**
- * allowClassic — break-glass. The /login/classic route renders this with the
- * classic email/password form forced visible even under AuthKit-only mode.
+ * allowClassic — break-glass. The /login/classic route posts the form to the
+ * classic Supabase sign-in instead of the embedded WorkOS one.
+ *
+ * Every sign-in path here sets the accounts API's httpOnly `.empowered.vote`
+ * cookie before it returns a token: embedded WorkOS sets `ev_wos_session`,
+ * classic sets `ev_session`. That cookie is how a feature app knows the visitor
+ * after the redirect (audit F6-04/F6-05). The hosted AuthKit redirect (a
+ * `?code=` return leg) was removed on 2026-11-30: its session lived in the
+ * AuthKit SDK and set no API cookie, so the visitor would have arrived at the
+ * app signed out. With it gone, the form always shows.
  */
 export default function Login({ allowClassic = false }: { allowClassic?: boolean }) {
-  // Classic form shows unless AuthKit-only mode has hidden it — and always on
-  // the break-glass route.
-  const showClassic = allowClassic || !authkitOnly;
-  // When the embedded flag is on, the login form must be available even
-  // under AuthKit-only mode — it's our own form now, not the hidden classic
-  // Supabase one, so it isn't subject to authkitOnly's hide-the-form rule.
-  const showLoginForm = showClassic || embeddedAuthEnabled;
   const navigate = useNavigate();
   const { setAuth, accessToken, isAuthenticated, isLoading } = useAuthStore();
   const [email, setEmail] = useState('');
@@ -50,7 +47,6 @@ export default function Login({ allowClassic = false }: { allowClassic?: boolean
 
   const validRedirect = getValidRedirect();
   const appName = validRedirect ? getAppNameFromRedirect(validRedirect) : null;
-  const isCodeCallback = workosEnabled && new URLSearchParams(window.location.search).has('code');
   const ssoHandledRef = useRef(false);
 
   const signupHref = validRedirect
@@ -95,101 +91,27 @@ export default function Login({ allowClassic = false }: { allowClassic?: boolean
     // just-saved session lived in this origin's storage, not login's, so they
     // landed logged-out and had to sign in a second time.
     if (redirectTarget) {
-      // Cross-app handoff: feature apps (compass, VQ, essentials, …) read the
-      // token from the URL HASH fragment — never a query param, so it stays out
-      // of server logs and history. Matches CompassV2's documented contract and
-      // the app build's handoff.
-      window.location.href = `${redirectTarget}#access_token=${encodeURIComponent(token)}`;
+      // The plain target, never `#access_token=`: the app restores sign-in
+      // from the shared cookie, and page analytics recorded the address with
+      // the token in it (audit F6-05).
+      leavePage(redirectTarget);
     } else {
       navigate('/profile');
     }
   }
 
-  // WorkOS AuthKit return leg (decision 0002): the hosted page redirects back
-  // here with ?code=. The SDK exchanges it inside completeWorkosLogin; the
-  // redirect target round-trips through OAuth state and is UNTRUSTED, so it
-  // goes through the same allowlist as ?redirect=.
-  const [workosCompleting, setWorkosCompleting] = useState(
-    () => workosEnabled && new URLSearchParams(window.location.search).has('code')
-  );
-  const workosCallbackStarted = useRef(false);
-
-  // Auto-forward (decision 0002): under AuthKit-only mode the classic form is
-  // hidden and AuthKit's own hosted page already offers sign-in AND sign-up, so
-  // this landing is a redundant click. Skip straight to AuthKit — EXCEPT on the
-  // break-glass route (allowClassic), EXCEPT while completing a ?code=
-  // callback (that would loop), and EXCEPT when the embedded flag is on — the
-  // embedded flow renders our own form instead of bouncing to the hosted
-  // page, so authkitOnly must not auto-forward past it. Invite-code signup
-  // has its own /signup entry, so nothing is lost by not rendering the landing.
-  const [autoForwarding, setAutoForwarding] = useState(
-    () =>
-      authkitOnly &&
-      !allowClassic &&
-      !embeddedAuthEnabled &&
-      !(workosEnabled && new URLSearchParams(window.location.search).has('code'))
-  );
-  const autoForwardStarted = useRef(false);
-
-  useEffect(() => {
-    if (!workosCompleting || workosCallbackStarted.current) return;
-    workosCallbackStarted.current = true; // StrictMode re-runs effects — exchange once
-    (async () => {
-      try {
-        const state = await consumeWorkosRedirectState();
-        const token = await completeWorkosLogin();
-        const target = validateRedirectUrl(
-          typeof state?.redirect === 'string' ? state.redirect : null
-        );
-        await finishLogin(token, target);
-      } catch (err) {
-        setError(err instanceof Error ? err.message : 'Sign-in failed');
-        setWorkosCompleting(false);
-      }
-    })();
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
-
-  async function handleWorkosSignIn() {
-    setError(null);
-    try {
-      await startWorkosSignIn(validRedirect ? { redirect: validRedirect } : undefined);
-    } catch (err) {
-      setError(err instanceof Error ? err.message : 'Could not start sign-in');
-    }
-  }
-
-  useEffect(() => {
-    // Wait for bootstrap; never auto-forward an already-signed-in user — the SSO
-    // effect below hands them off (or to /profile) instead.
-    if (isLoading || isAuthenticated || !autoForwarding || autoForwardStarted.current) return;
-    autoForwardStarted.current = true; // StrictMode re-runs effects — start once
-    (async () => {
-      try {
-        await startWorkosSignIn(validRedirect ? { redirect: validRedirect } : undefined);
-        // The page redirects to AuthKit; nothing further renders.
-      } catch (err) {
-        // AuthKit unreachable — fall back to the full landing so the user (and
-        // the /login/classic break-glass link) are never stranded on a spinner.
-        setError(err instanceof Error ? err.message : 'Could not start sign-in');
-        setAutoForwarding(false);
-      }
-    })();
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [isLoading, isAuthenticated]);
-
   // Silent cross-app SSO + already-signed-in handoff. Reuses the session App
   // bootstrap already restored (a second /session call here would race the
   // cookie rotation and could sign the user out). Once bootstrap resolves: if
-  // signed in, hand the token to the requesting feature app via the
-  // #access_token= fragment it expects, or land on /profile. Break-glass never
-  // auto-continues; a ?code= callback has its own effect.
+  // signed in, send the visitor on to the requesting feature app (the plain
+  // address; the app reads the same cookie), or land on /profile. Break-glass
+  // never auto-continues.
   useEffect(() => {
-    if (isLoading || allowClassic || isCodeCallback || ssoHandledRef.current) return;
+    if (isLoading || allowClassic || ssoHandledRef.current) return;
     if (!isAuthenticated || !accessToken) return; // signed out → show the form
     ssoHandledRef.current = true;
     if (validRedirect) {
-      window.location.href = `${validRedirect}#access_token=${encodeURIComponent(accessToken)}`;
+      leavePage(validRedirect);
     } else {
       navigate('/profile', { replace: true });
     }
@@ -291,9 +213,9 @@ export default function Login({ allowClassic = false }: { allowClassic?: boolean
 
   // While bootstrap is still resolving the session — or we're about to hand an
   // existing one back — show a brief notice instead of flashing the form.
-  // Break-glass always shows the form; a ?code= callback renders its own state.
+  // Break-glass always shows the form.
   const showResolving =
-    !allowClassic && !isCodeCallback && (isLoading || (isAuthenticated && !!accessToken));
+    !allowClassic && (isLoading || (isAuthenticated && !!accessToken));
   if (showResolving) {
     return (
       <AuthShell>
@@ -302,26 +224,10 @@ export default function Login({ allowClassic = false }: { allowClassic?: boolean
     );
   }
 
-  // While auto-forwarding to AuthKit, show only a redirect notice — the full
-  // landing would flash for a frame before the page navigates away.
-  if (autoForwarding) {
-    return (
-      <AuthShell>
-        <p className="text-sm text-center text-gray-500 dark:text-gray-400">Redirecting to sign in…</p>
-      </AuthShell>
-    );
-  }
-
   return (
     <>
     <AuthShell heading={codeStep ? 'Enter your code' : 'Log in'}>
       <div className="space-y-5">
-
-        {workosCompleting && (
-          <div className="p-3 bg-ev-teal/10 dark:bg-ev-teal-light/10 border border-ev-teal/20 dark:border-ev-teal-light/20 rounded-xl text-sm text-ev-teal dark:text-ev-teal-light text-center">
-            Completing sign-in…
-          </div>
-        )}
 
         {appName && (
           <div className="p-3 bg-ev-teal/10 dark:bg-ev-teal-light/10 border border-ev-teal/20 dark:border-ev-teal-light/20 rounded-xl text-sm text-ev-teal dark:text-ev-teal-light text-center">
@@ -342,7 +248,7 @@ export default function Login({ allowClassic = false }: { allowClassic?: boolean
           </div>
         )}
 
-        {showLoginForm && !codeStep && (
+        {!codeStep && (
         <form onSubmit={embeddedAuthEnabled && !allowClassic ? handleEmbeddedSubmit : handleSubmit} className="space-y-4">
           <div>
             <label htmlFor="email" className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1.5">
@@ -390,7 +296,7 @@ export default function Login({ allowClassic = false }: { allowClassic?: boolean
         </form>
         )}
 
-        {showLoginForm && codeStep && (
+        {codeStep && (
         <form onSubmit={handleCodeSubmit} className="space-y-4">
           <div>
             <label htmlFor="code" className="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1.5">
@@ -440,30 +346,6 @@ export default function Login({ allowClassic = false }: { allowClassic?: boolean
             Back to email and password
           </button>
         </form>
-        )}
-
-        {workosEnabled && !embeddedAuthEnabled && (
-          <div className="space-y-3">
-            {showClassic && (
-              <div className="flex items-center gap-3">
-                <div className="flex-1 h-px bg-gray-200 dark:bg-gray-800" />
-                <span className="text-xs text-gray-400 dark:text-gray-600">or</span>
-                <div className="flex-1 h-px bg-gray-200 dark:bg-gray-800" />
-              </div>
-            )}
-            <button
-              type="button"
-              onClick={handleWorkosSignIn}
-              disabled={workosCompleting}
-              className={
-                showClassic
-                  ? 'w-full py-3 px-4 bg-white dark:bg-gray-800 border border-ev-teal dark:border-ev-teal-light text-ev-teal dark:text-ev-teal-light hover:bg-ev-teal/5 dark:hover:bg-ev-teal-light/10 disabled:opacity-60 font-semibold rounded-xl text-sm transition-colors'
-                  : 'w-full py-3 px-4 bg-ev-teal dark:bg-ev-teal-light hover:bg-ev-teal/90 dark:hover:bg-ev-teal-light/90 disabled:opacity-60 text-white dark:text-ev-black font-semibold rounded-xl text-sm transition-colors'
-              }
-            >
-              {workosCompleting ? 'Signing in…' : showClassic ? 'Sign in with the new login (beta)' : 'Sign in'}
-            </button>
-          </div>
         )}
 
         <div className="space-y-3 pt-2">
