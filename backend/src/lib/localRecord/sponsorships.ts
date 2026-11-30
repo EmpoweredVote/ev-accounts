@@ -22,6 +22,10 @@ export interface SponsorFinding {
   /** Where the source can be opened (the document, or the feed URL). For checks that run before documents are saved. */
   sourceUrl?: string | null;
   found: SponsorSentence;
+  /** The 1-based PDF page the sentence is printed on (locate.ts); absent or null when not known. */
+  documentPage?: number | null;
+  /** The amendment's or condition's Synopsis paragraph, verbatim (locate.ts); absent or null when not found. */
+  synopsis?: string | null;
 }
 
 export interface Sponsorship {
@@ -34,6 +38,10 @@ export interface Sponsorship {
   sourceKind: SponsorFinding['sourceKind'];
   sourceDocumentId: string | null;
   sourceUrl?: string | null;
+  /** From the governing finding: the page of its document the sentence is on. */
+  documentPage?: number | null;
+  /** From the governing finding: the amendment's Synopsis in the same document. Never set on an item row. */
+  synopsis?: string | null;
 }
 
 export interface SponsorProblem {
@@ -178,6 +186,8 @@ export function resolveSponsorships(
         sourceKind: governing.finding.sourceKind,
         sourceDocumentId: governing.finding.sourceDocumentId,
         sourceUrl: governing.finding.sourceUrl,
+        documentPage: governing.finding.documentPage ?? null,
+        synopsis: governing.finding.label ? governing.finding.synopsis ?? null : null,
       });
     }
   }

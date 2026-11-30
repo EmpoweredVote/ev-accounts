@@ -15,7 +15,7 @@ import path from 'node:path';
 import type { NameFile } from '../../src/lib/localRecord/names.js';
 import type { PacketDocument } from '../../src/lib/localRecord/onboard/feed.js';
 import type { IgnoredSponsorLine, PacketSponsorSentence } from '../../src/lib/localRecord/onboard/packets.js';
-import { itemDatesFrom, packetSponsorFindings, type CityConfig, type PacketSkip } from '../../src/lib/localRecord/refresh.js';
+import { itemDatesFrom, packetSponsorFindings, withPages, type CityConfig, type PacketSkip } from '../../src/lib/localRecord/refresh.js';
 import { resolveSponsorships, sponsorSubject, type SponsorFinding, type Sponsorship } from '../../src/lib/localRecord/sponsorships.js';
 import { itemNumberForms } from '../../src/lib/localRecord/itemNumber.js';
 import { saveDocument, sha256Hex } from '../../src/lib/localRecord/store.js';
@@ -255,7 +255,7 @@ export async function runPackets(ctx: PacketRunContext, deps: FirstLoadDeps): Pr
     for (const x of got2.ignored) ignored[x.reason]++;
     ys.lines += got2.findings.length;
     ys.exceptions += got2.problems.length;
-    packetFindings.push(...got2.findings);
+    packetFindings.push(...(await withPages(deps, got, text, got2.findings)));
     packetProblems.push(...got2.problems);
   }
 

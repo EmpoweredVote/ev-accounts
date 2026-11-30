@@ -924,13 +924,24 @@ const median = (xs: number[]): number => {
  * Sideways runs are dropped. A vertical gap wider than 1.6 line spacings starts a new paragraph (blank line).
  */
 export function layoutLines(items: PdfTextItem[]): string[] {
+  return layoutPages(items).flatMap((p) => p.lines);
+}
+
+/**
+ * layoutLines, kept per PDF page: `page` is the 1-based PDF page number, `lines` that page's lines. Joining every
+ * page's lines in order gives exactly layoutLines, so a line index in the joined text names its page. A page with no
+ * text has no entry.
+ */
+export function layoutPages(items: PdfTextItem[]): { page: number; lines: string[] }[] {
   const flat = items.filter((i) => (i.dir ?? 0) === 0 && i.str.trim());
   if (!flat.length) return [];
   const cw = median(flat.filter((i) => i.str.length >= 3).map((i) => i.w / i.str.length)) || 5;
   const minX = Math.min(...flat.map((i) => i.x));
-  const out: string[] = [];
+  const result: { page: number; lines: string[] }[] = [];
   const pages = [...new Set(flat.map((i) => i.page))].sort((a, b) => a - b);
   for (const page of pages) {
+    const out: string[] = [];
+    result.push({ page, lines: out });
     const rows: { y: number; runs: PdfTextItem[] }[] = [];
     for (const it of flat.filter((i) => i.page === page).sort((a, b) => b.y - a.y || a.x - b.x)) {
       const row = rows.find((r) => Math.abs(r.y - it.y) < 2);
@@ -956,7 +967,7 @@ export function layoutLines(items: PdfTextItem[]): string[] {
       out.push(line.replace(/\s+$/, ''));
     });
   }
-  return out;
+  return result;
 }
 
 /**

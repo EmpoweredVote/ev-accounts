@@ -461,16 +461,25 @@ export async function writeSponsorships(
       await db.query(
         `INSERT INTO essentials.legislative_sponsorships AS s
            (id, city_scope, bill_id, amendment_label, politician_id, role, name_as_printed, sentence, source_kind,
-            source_document_id)
-         VALUES (gen_random_uuid(), $1, $2, $3, $4, $5, $6, $7, $8, $9)
+            source_document_id, document_page, synopsis)
+         VALUES (gen_random_uuid(), $1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11)
          ON CONFLICT (bill_id, coalesce(amendment_label, ''), politician_id) DO UPDATE SET
            role = EXCLUDED.role,
            name_as_printed = EXCLUDED.name_as_printed,
            sentence = EXCLUDED.sentence,
            source_kind = EXCLUDED.source_kind,
            source_document_id = EXCLUDED.source_document_id,
+           -- Page and synopsis describe the source document: a new document brings its own (or none); the same
+           -- document read without them (a run that did not lay the PDF out) keeps what is stored.
+           document_page = CASE WHEN EXCLUDED.source_document_id = s.source_document_id
+                                THEN coalesce(EXCLUDED.document_page, s.document_page) ELSE EXCLUDED.document_page END,
+           synopsis = CASE WHEN EXCLUDED.source_document_id = s.source_document_id
+                           THEN coalesce(EXCLUDED.synopsis, s.synopsis) ELSE EXCLUDED.synopsis END,
            updated_at = now()`,
-        [city, billId, r.label, r.politicianId, r.role, r.nameAsPrinted, r.sentence, r.sourceKind, r.sourceDocumentId],
+        [
+          city, billId, r.label, r.politicianId, r.role, r.nameAsPrinted, r.sentence, r.sourceKind, r.sourceDocumentId,
+          r.documentPage ?? null, r.label ? r.synopsis ?? null : null,
+        ],
       );
       written++;
     }

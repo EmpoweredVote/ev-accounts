@@ -47,6 +47,7 @@ import { runFederalBillsRefresh } from '../lib/federal/federalBillsRefresh.js';
 import { runFederalVotesRefresh } from '../lib/federal/federalVotesRefresh.js';
 import { runJobHealthCheck } from '../lib/jobHealth.js';
 import { runRecordTopics } from '../lib/recordTopics/job.js';
+import { runLeadershipDriftJob } from '../lib/leadershipDrift/index.js';
 
 export type JobFn = () => Promise<unknown>;
 
@@ -150,6 +151,13 @@ export const JOBS: Record<string, JobFn> = {
   // each Render job's proof-of-run, emails JOB_HEALTH_ALERT_TO (else ADMIN_EMAIL) once when anything failed or went
   // stale, and is silent on a healthy day. Daily via Supabase Cron job `ev-job-health`.
   'job-health': () => runJobHealthCheck(),
+  // Keeps essentials.legislative_leadership_roles naming who holds each congressional leadership role. Started
+  // daily; runs on Mondays, Jan 1-21 of odd years and two weeks after a general election (leadershipDrift/schedule.ts).
+  // Compares it with congress-legislators, senate.gov, house.gov, clerk.house.gov and the leaders' office sites; writes
+  // a change only when it is settled (rules in src/lib/leadershipDrift/plan.ts), ending the old row, never deleting;
+  // holds and mails everything else to JOB_HEALTH_ALERT_TO (else ADMIN_EMAIL), and mails every write. Commits only
+  // with LEADERSHIP_DRIFT_APPLY=1; otherwise a dry run. Logs each run to ops.job_run_log. Render ev-jobs-leadership-drift.
+  'leadership-drift': () => runLeadershipDriftJob(),
 };
 
 /** Sorted job names, for help text and tests. */
