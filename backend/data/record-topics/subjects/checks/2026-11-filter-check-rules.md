@@ -1,8 +1,10 @@
 # Draft coding rules from the filter check — proposal
 
-Date: 2026-11-30. **Status: DRAFT, not adopted.** `subject-list.json` (v1, approved) is unchanged. Adopting these means
-appending them to its `coding_rules` and recording a ruling, as a clarifying edit: none of them adds, splits, narrows or
-widens a subject. Each one says where items go that the existing wording already allows but the tagger missed.
+Date: 2026-11-30. **Status: ADOPTED 2026-11-30 (Chris Andrews), all four**, as coding rules 16-19 of subject list
+**v1.1** (`make_subjects.py` → `subject-list.json`, ruling recorded there; migration drafts regenerated). A clarifying
+edit: none of them adds, splits, narrows or widens a subject. Each one says where items go that the existing wording
+already allows but the tagger missed. The coding-rules hash changes with them; no item had been coded with subjects
+yet, so nothing is re-queued.
 
 Source: the human filter check (`2026-11-filter-check.md`). Test files: `2026-11-filter-check/rule-test/`.
 
