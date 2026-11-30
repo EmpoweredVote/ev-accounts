@@ -40,6 +40,7 @@ const vote = (o: Record<string, unknown>) => ({
 /** council-record: terms + voted rolls + the sponsorship rows (or an error for that query). */
 function recordData(voted: any[], sponsorRows: any[] | Error) {
   mockQuery.mockImplementation(async (sql: string) => {
+    if (sql.includes('bill_record_class')) return { rows: [] };
     if (sql.includes('legislative_sponsorships')) {
       if (sponsorRows instanceof Error) throw sponsorRows;
       return { rows: sponsorRows };
@@ -133,9 +134,10 @@ describe('amendmentKey', () => {
   });
 });
 
-type Sdata = { own?: any[] | Error; rolls?: any[]; others?: any[] };
+type Sdata = { own?: any[] | Error; rolls?: any[]; others?: any[]; tags?: any[] };
 function sponsorshipsData(d: Sdata) {
   mockQuery.mockImplementation(async (sql: string) => {
+    if (sql.includes('bill_record_class')) return { rows: d.tags ?? [] };
     if (sql.includes('local_record_source_documents')) {
       if (d.own instanceof Error) throw d.own;
       return { rows: d.own ?? [] };
@@ -154,6 +156,20 @@ const rc = (o: Record<string, unknown>) => ({
 });
 
 describe('getCouncilSponsorshipsByPolitician', () => {
+  it('carries published topic tags by bill, and null for an item not classified yet (CA_0440)', async () => {
+    sponsorshipsData({
+      own: [own({ bill_id: 'b1' }), own({ bill_id: 'b2' }), own({ bill_id: 'b3' })],
+      tags: [{ bill_id: 'b1', tags: ['topic-uuid', 'Healthcare and Social Safety Nets'] }, { bill_id: 'b2', tags: [] }],
+    });
+    const out = await getCouncilSponsorshipsByPolitician(PID);
+    const byBill = Object.fromEntries(out.items.map((i) => [i.bill_id, i.topic_tags]));
+    expect(byBill).toEqual({ b1: ['topic-uuid', 'Healthcare and Social Safety Nets'], b2: [], b3: null });
+    const tagCall = mockQuery.mock.calls.find(([sql]) => String(sql).includes('bill_record_class'))!;
+    expect(String(tagCall[0])).toContain("k.status = 'published'");
+    expect(String(tagCall[0])).toContain("t.status = 'published'");
+    expect([...(tagCall[1] as any[])[0]].sort()).toEqual(['b1', 'b2', 'b3']);
+  });
+
   it('lists a withdrawn item with status Withdrawn', async () => {
     sponsorshipsData({ own: [own({ status_label: 'Withdrawn' })] });
     const out = await getCouncilSponsorshipsByPolitician(PID);

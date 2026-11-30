@@ -1,0 +1,705 @@
+{
+  "version": "2026-11-29-v1",
+  "status": "approved 2026-11-29 by Chris Andrews (model: claude-sonnet-5-5)",
+  "purpose": "A priori codebook for tagging bills, resolutions and council items with Empowered Vote Compass topics. The same text is the AI coder's instructions and the human reviewer's checklist. A tag says what an item is ABOUT. It never says what any politician thinks, and it must never be used as evidence for a Compass stance.",
+  "rules": [
+    "Read the item's number, title and summary. Tag what the item would actually do or say, not words that merely appear in it.",
+    "Tick every topic the item substantially addresses. Most items get 0, 1 or 2 topics; more than 3 is rare.",
+    "A topic fits when the item would change, fund, study or formally urge action on the thing the topic's question is about. A passing mention does not count.",
+    "If the item clearly belongs to a category but no topic in it fits, tick the category's 'Other' box instead of forcing a topic.",
+    "If the item is ceremonial, tick 'Ceremonial' and nothing else.",
+    "If nothing fits — routine administration, technical corrections, salaries, naming a road, a vehicle bill with no content — tick 'No Compass topic fits'.",
+    "Budgets and appropriations: tag the policy areas the money is aimed at when the title names them; a whole-government budget with no named purpose gets 'taxes' only.",
+    "Never use the sponsor, their party, or how anyone voted to decide a tag. The coder is not given them."
+  ],
+  "ceremonial": {
+    "label": "Ceremonial",
+    "include": "The item only recognizes, honors, congratulates, commends, commemorates, mourns or memorializes a person, group, team, event, anniversary, day, week or month.",
+    "examples": [
+      "Recognizing February as American Heart Month.",
+      "Congratulating the Indiana University Hoosiers football team on its national championship.",
+      "Honoring the life of a former legislator.",
+      "Designating a week as Tardive Dyskinesia Awareness Week."
+    ],
+    "not_this": [
+      "A resolution that URGES a government to do something ('urging Congress to pass the PRO Act') is substantive: tag its subject.",
+      "A memorial in the old legal sense that petitions Congress to act is substantive.",
+      "A bill that names a highway or building and does nothing else is 'No Compass topic fits', not ceremonial."
+    ]
+  },
+  "none": {
+    "label": "No Compass topic fits",
+    "include": "Routine or technical items: salaries of officials, technical corrections, bonds for general purposes, procedure of the chamber, vehicle bills, appointments, annexation fiscal plans, historic-district designations, parking zones, alley vacations."
+  },
+  "categories": [
+    {
+      "title": "Civil Rights and Social Policy",
+      "other": "Civil rights or social policy items that fit no topic below (e.g. disability rights, human rights commissions, anti-discrimination law outside religion).",
+      "id": "eff63c93-dab4-498b-9868-28742caa0132"
+    },
+    {
+      "title": "Economic Policy and Labor",
+      "other": "Economic or labor items that fit no topic below (e.g. collective bargaining, occupational licensing, business regulation, consumer protection, insurance, banking).",
+      "id": "e167477a-d3b6-43ea-8348-d451946bfdda"
+    },
+    {
+      "title": "Education and Schools",
+      "other": "School or university items that fit no topic below (e.g. teacher licensing, higher education, student loans, school safety drills, testing).",
+      "id": "c7f4a1e8-3b96-4d52-8a07-51e2c9d6b430"
+    },
+    {
+      "title": "Environment and Climate Policy",
+      "other": "Environmental items that fit no topic below (e.g. water quality, wildlife, parks and public lands, waste and recycling, forestry).",
+      "id": "1bc8f1e8-9ca9-425a-8da1-38d8b476a60c"
+    },
+    {
+      "title": "Foreign Policy and National Security",
+      "other": "Foreign policy or security items that fit no topic below (e.g. veterans, sanctions, treaties, foreign aid other than Israel and Ukraine, intelligence).",
+      "id": "f41cef76-e438-4a0a-a9f3-13beba247f73"
+    },
+    {
+      "title": "Governance, Democracy, and Institutional Reform",
+      "other": "Government-process items that fit no topic below (e.g. open records, ethics rules, term limits, government reorganization, election administration not about voter eligibility or counting method).",
+      "id": "6e958103-8877-4421-9279-39e96e00e6f9"
+    },
+    {
+      "title": "Healthcare and Social Safety Nets",
+      "other": "Health or safety-net items that fit no topic below (e.g. public health, mental health, drug pricing, food assistance, unemployment benefits).",
+      "id": "b670be8a-ff95-4d89-9a1d-14d1fb2b5b5b"
+    },
+    {
+      "title": "Judicial & Legal",
+      "other": "Court and legal-system items that fit no topic below (e.g. civil procedure, judges' pay and number, sentencing structure, juvenile courts).",
+      "id": "e5d26154-d308-48a9-9a25-21d41d19a44f"
+    },
+    {
+      "title": "Public Safety and Law Enforcement",
+      "other": "Public safety items that fit no topic below (e.g. new crimes and penalties, fire and EMS, emergency management, traffic safety, drug crimes other than cannabis).",
+      "id": "699a14d1-fc6d-48ac-b3dc-492f3f59ec6c"
+    },
+    {
+      "title": "Technology, Data, and Innovation",
+      "other": "Technology items that fit no topic below (e.g. data privacy, broadband, cybersecurity, children's online safety).",
+      "id": "b15168c7-19bb-44a2-b462-4e75b2d9cf8c"
+    }
+  ],
+  "topics": [
+    {
+      "topic_key": "border-security",
+      "id": "407614a8-ba2c-4145-8224-233655e6ac3f",
+      "name": "Border Security",
+      "include": "Controlling entry at the national border: barriers, border patrol, asylum and entry processing, unlawful entry.",
+      "not_this": "Deporting people already living in the US (deportation); local police cooperation with ICE (local-immigration).",
+      "categories": [
+        "Civil Rights and Social Policy"
+      ]
+    },
+    {
+      "topic_key": "civil-rights",
+      "id": "0bc588c6-39e1-4084-b5de-cac909b8b762",
+      "name": "Civil Rights",
+      "include": "Racial and social inequality: anti-discrimination law, hate crimes, reparations, DEI in government, civil-rights enforcement.",
+      "not_this": "Religious exemptions (religious-freedom); school equity programs (education-equity-programs); same-sex marriage.",
+      "categories": [
+        "Civil Rights and Social Policy"
+      ]
+    },
+    {
+      "topic_key": "deportation",
+      "id": "44905f3b-e105-4f6c-afc7-5d223813dbac",
+      "name": "Deportation",
+      "include": "Removing or protecting undocumented immigrants already in the country: removal priorities, detention, DACA, legal status.",
+      "not_this": "Border crossing (border-security); city or county police and ICE (local-immigration).",
+      "categories": [
+        "Civil Rights and Social Policy"
+      ]
+    },
+    {
+      "topic_key": "local-immigration",
+      "id": "b9ccee94-ad96-4f10-b655-889d8e5abe92",
+      "name": "Local Immigration Enforcement",
+      "include": "Whether state or local police and jails cooperate with federal immigration enforcement: sanctuary policies, 287(g), detainers.",
+      "not_this": "Federal removal policy (deportation).",
+      "categories": [
+        "Civil Rights and Social Policy"
+      ]
+    },
+    {
+      "topic_key": "same-sex-marriage",
+      "id": "c5ab4eab-702f-49b8-9277-8ea53f3835c6",
+      "name": "Same-Sex Marriage",
+      "include": "Legal recognition of same-sex marriage or unions.",
+      "not_this": "Other LGBTQ items (civil-rights, trans-athletes, education-gender-identity).",
+      "categories": [
+        "Civil Rights and Social Policy"
+      ]
+    },
+    {
+      "topic_key": "trans-athletes",
+      "id": "d1618b9c-0b9e-45af-b986-bb33d270b8e4",
+      "name": "Trans Athletes",
+      "include": "Eligibility of transgender athletes for sports teams.",
+      "not_this": "Names and pronouns at school (education-gender-identity).",
+      "categories": [
+        "Civil Rights and Social Policy"
+      ]
+    },
+    {
+      "topic_key": "education-equity-programs",
+      "id": "66b389c7-86fc-45e9-bf34-964bb747f27b",
+      "name": "School Equity Programs",
+      "include": "School programs that address gaps between groups of students: DEI offices in schools, targeted funding, discipline disparities.",
+      "not_this": "Curriculum content (education-curriculum); general school funding (education-school-budget).",
+      "categories": [
+        "Civil Rights and Social Policy",
+        "Education and Schools"
+      ]
+    },
+    {
+      "topic_key": "education-gender-identity",
+      "id": "d96f987e-3404-4667-909d-5889116ba6e5",
+      "name": "Student Gender Identity",
+      "include": "Schools and students' names, pronouns or gender identity, including notifying parents.",
+      "not_this": "Sports eligibility (trans-athletes).",
+      "categories": [
+        "Civil Rights and Social Policy",
+        "Education and Schools"
+      ]
+    },
+    {
+      "topic_key": "religious-freedom",
+      "id": "6b9ba6d9-1001-43f5-b073-4d37130696fd",
+      "name": "Religious Freedom",
+      "include": "Religious exemptions and the balance between religious liberty and anti-discrimination law; religion in public institutions.",
+      "not_this": "General anti-discrimination law (civil-rights).",
+      "categories": [
+        "Civil Rights and Social Policy",
+        "Governance, Democracy, and Institutional Reform"
+      ]
+    },
+    {
+      "topic_key": "abortion",
+      "id": "af2fdfd6-02c4-49df-b09c-cf8536f4773f",
+      "name": "Abortion",
+      "include": "Abortion access, limits, funding, or related reproductive-rights law (including IVF where framed as reproductive rights).",
+      "not_this": "General maternal health (category: Healthcare 'Other').",
+      "categories": [
+        "Civil Rights and Social Policy",
+        "Healthcare and Social Safety Nets"
+      ]
+    },
+    {
+      "topic_key": "homelessness",
+      "id": "4938766b-b45a-46e3-93bd-b8b30651271a",
+      "name": "Homelessness (public camping)",
+      "include": "Rules or penalties for sleeping or camping in public spaces; encampment clearing.",
+      "not_this": "Funding housing and services for homeless people (homelessness-response).",
+      "categories": [
+        "Civil Rights and Social Policy",
+        "Public Safety and Law Enforcement"
+      ]
+    },
+    {
+      "topic_key": "economic-development",
+      "id": "eb3d1247-0de1-4b7f-baec-7259861efd53",
+      "name": "Economic Development Incentives",
+      "include": "Tax breaks, grants, TIF districts, abatements or other incentives to attract or keep businesses; local income tax shares for economic development.",
+      "not_this": "General tax rates (taxes); data center incentives (data-centers).",
+      "categories": [
+        "Economic Policy and Labor"
+      ]
+    },
+    {
+      "topic_key": "growth-and-development",
+      "id": "fb25c1ac-91cc-49bf-8afc-c7fa22ef45e4",
+      "name": "Growth and Development Pace",
+      "include": "How fast a place grows: annexation policy, growth limits, comprehensive and land-use plans.",
+      "not_this": "Housing density rules (residential-zoning); environment vs development trade-offs (local-environment). Routine annexation fiscal plans are 'No Compass topic fits' unless they set growth policy.",
+      "categories": [
+        "Economic Policy and Labor"
+      ]
+    },
+    {
+      "topic_key": "housing",
+      "id": "669cac97-66a6-4087-b036-936fbe62efb3",
+      "name": "Affordable Housing",
+      "include": "Making housing affordable: subsidies, housing authorities, housing trust funds, first-time buyer help, affordable-housing requirements.",
+      "not_this": "Rent limits and tenant protections (rent-regulation); zoning density (residential-zoning).",
+      "categories": [
+        "Economic Policy and Labor"
+      ]
+    },
+    {
+      "topic_key": "minimum-wage",
+      "id": "43d9e981-f25e-471f-ae92-b8e2a700900c",
+      "name": "Minimum Wage",
+      "include": "Minimum or living wage levels and who they cover.",
+      "not_this": "Pay of public employees (none, or category 'Other').",
+      "categories": [
+        "Economic Policy and Labor"
+      ]
+    },
+    {
+      "topic_key": "rent-regulation",
+      "id": "c308e8e8-caac-44f5-ab04-dbfecf40bbe2",
+      "name": "Rent Regulation",
+      "include": "Rent control or stabilization, eviction rules, tenant protections, landlord duties.",
+      "not_this": "Affordable-housing funding (housing).",
+      "categories": [
+        "Economic Policy and Labor"
+      ]
+    },
+    {
+      "topic_key": "residential-zoning",
+      "id": "d4f18138-a2e0-4110-b925-7387d9d0d16d",
+      "name": "Residential Zoning",
+      "include": "Rules on housing density and type: single-family zoning, accessory dwellings, single-room occupancy, development-code changes to residential uses.",
+      "not_this": "Purely technical code corrections ('No Compass topic fits').",
+      "categories": [
+        "Economic Policy and Labor"
+      ]
+    },
+    {
+      "topic_key": "tariffs",
+      "id": "683c8084-2281-4920-a07c-18439b2dd413",
+      "name": "Tariffs",
+      "include": "Tariffs, import duties and trade agreements.",
+      "not_this": "Domestic business regulation (category 'Other').",
+      "categories": [
+        "Economic Policy and Labor"
+      ]
+    },
+    {
+      "topic_key": "taxes",
+      "id": "f7e5678d-dadd-4556-a2fc-446e24642ceb",
+      "name": "Taxes and Public Spending",
+      "include": "Tax rates, tax credits and deductions, overall budgets and appropriations, property-tax levies, debt limits.",
+      "not_this": "Business incentives (economic-development); school levies and budgets (education-school-budget).",
+      "categories": [
+        "Economic Policy and Labor"
+      ]
+    },
+    {
+      "topic_key": "childcare",
+      "id": "c1ac1330-47f7-44ec-baf3-c913d926b97c",
+      "name": "Childcare",
+      "include": "Cost and availability of childcare and early childhood care; pre-K when framed as childcare.",
+      "not_this": "K-12 schooling (Education).",
+      "categories": [
+        "Economic Policy and Labor",
+        "Healthcare and Social Safety Nets"
+      ]
+    },
+    {
+      "topic_key": "social-security",
+      "id": "87d20824-a6e9-407b-983c-65440084a0ab",
+      "name": "Social Security",
+      "include": "Social Security benefits, funding, eligibility, payroll tax for it, and taxation of benefits.",
+      "not_this": "Public-employee pensions (category 'Other').",
+      "categories": [
+        "Economic Policy and Labor",
+        "Healthcare and Social Safety Nets"
+      ]
+    },
+    {
+      "topic_key": "data-centers",
+      "id": "4559b513-0fd8-4ed1-babd-f3b554162f40",
+      "name": "Data Centers",
+      "include": "Siting, incentives, energy and water use, or utility costs of large data centers.",
+      "not_this": "General AI rules (ai-regulation).",
+      "categories": [
+        "Economic Policy and Labor",
+        "Technology, Data, and Innovation"
+      ]
+    },
+    {
+      "topic_key": "education-charter-authorization",
+      "id": "c8807d3d-4264-47ce-b8c4-08c6c9c33ce3",
+      "name": "Charter Schools",
+      "include": "Creating, authorizing, funding or closing charter schools.",
+      "not_this": "Vouchers for private schools (school-vouchers).",
+      "categories": [
+        "Education and Schools"
+      ]
+    },
+    {
+      "topic_key": "education-curriculum",
+      "id": "6c43fdec-d084-415d-a15d-d78f48d4fb34",
+      "name": "Curriculum Content",
+      "include": "What schools must or must not teach on contested subjects (race, gender, history, sex education, religion).",
+      "not_this": "Required non-contested subjects like financial literacy (category 'Other'); library books (education-library-books).",
+      "categories": [
+        "Education and Schools"
+      ]
+    },
+    {
+      "topic_key": "education-library-books",
+      "id": "1fcff1e8-c913-4d97-91da-1145952d7c65",
+      "name": "School Library Books",
+      "include": "Challenges to, removal of, or rules for books and materials in school or public libraries.",
+      "not_this": "Curriculum standards (education-curriculum).",
+      "categories": [
+        "Education and Schools"
+      ]
+    },
+    {
+      "topic_key": "education-school-budget",
+      "id": "49f0b171-2ddf-4e68-887f-0ba78a2562f1",
+      "name": "School Budget",
+      "include": "School funding levels, school funding formulas, school levies and referendums, teacher pay as a budget item.",
+      "not_this": "Vouchers (school-vouchers); charter funding (education-charter-authorization).",
+      "categories": [
+        "Education and Schools"
+      ]
+    },
+    {
+      "topic_key": "climate-change",
+      "id": "f1e44d66-5d27-4b51-b54f-b7ace86f6a3c",
+      "name": "Clean Energy",
+      "include": "Expanding clean or renewable energy, emissions limits, climate goals, EV incentives, energy efficiency.",
+      "not_this": "Oil, gas and coal policy (fossil-fuels).",
+      "categories": [
+        "Environment and Climate Policy"
+      ]
+    },
+    {
+      "topic_key": "fossil-fuels",
+      "id": "a22215c3-6693-4bc2-b248-01aebba14570",
+      "name": "Fossil Fuels",
+      "include": "Oil, gas and coal: drilling, pipelines, fracking, leases, fuel taxes and subsidies.",
+      "not_this": "Renewable energy (climate-change).",
+      "categories": [
+        "Environment and Climate Policy"
+      ]
+    },
+    {
+      "topic_key": "local-environment",
+      "id": "1935979c-b290-42e4-baa5-8cb0138b4ffa",
+      "name": "Environmental Protection vs. Development",
+      "include": "Protecting land, trees, wetlands or open space against development; environmental review of projects.",
+      "not_this": "Statewide water or wildlife law with no development trade-off (Environment 'Other').",
+      "categories": [
+        "Environment and Climate Policy"
+      ]
+    },
+    {
+      "topic_key": "transportation-priorities",
+      "id": "ba59337e-30e2-4aba-a39a-426b3366eb27",
+      "name": "Transportation Priorities",
+      "include": "Where transportation money goes: roads, transit, rail, bike and pedestrian infrastructure, transportation budgets and funds.",
+      "not_this": "Parking zones, traffic rules and speed limits (Public Safety 'Other' or 'No Compass topic fits').",
+      "categories": [
+        "Environment and Climate Policy"
+      ]
+    },
+    {
+      "topic_key": "defense-spending",
+      "id": "3fd1aa81-e032-4335-8785-452ed10ce9ce",
+      "name": "Defense Spending",
+      "include": "Military budgets, defense authorization, weapons procurement, size of the armed forces.",
+      "not_this": "Veterans' benefits (Foreign Policy 'Other').",
+      "categories": [
+        "Foreign Policy and National Security"
+      ]
+    },
+    {
+      "topic_key": "israel-military-aid",
+      "id": "6783e65c-0722-45d9-8579-65327af7c15c",
+      "name": "Israel Military Aid",
+      "include": "US military aid, arms sales or security cooperation with Israel; state measures on Israel such as boycott (BDS) laws.",
+      "not_this": "Other Middle East policy (Foreign Policy 'Other').",
+      "categories": [
+        "Foreign Policy and National Security"
+      ]
+    },
+    {
+      "topic_key": "military-intervention",
+      "id": "710396dc-e618-4011-8118-43c62a786111",
+      "name": "Military Intervention",
+      "include": "Using US military force abroad: war powers, authorizations for use of force, troop deployments.",
+      "not_this": "Defense budgets (defense-spending).",
+      "categories": [
+        "Foreign Policy and National Security"
+      ]
+    },
+    {
+      "topic_key": "ukraine-support",
+      "id": "24e9212c-b011-422a-865c-093e35050901",
+      "name": "Ukraine Support",
+      "include": "Military or financial support for Ukraine; sanctions on Russia over the war.",
+      "not_this": "Other foreign aid (Foreign Policy 'Other').",
+      "categories": [
+        "Foreign Policy and National Security"
+      ]
+    },
+    {
+      "topic_key": "2020-election",
+      "id": "b5260e5a-5576-4071-8b2a-088af8d1f9eb",
+      "name": "2020 Election",
+      "include": "Items specifically about the 2020 presidential election: its certification, audits of it, or claims about its outcome.",
+      "not_this": "General election rules (voting-rights, Governance 'Other').",
+      "categories": [
+        "Governance, Democracy, and Institutional Reform"
+      ]
+    },
+    {
+      "topic_key": "campaign-finance",
+      "id": "92730f69-ae57-401c-8ad1-2d07834a895d",
+      "name": "Campaign Finance",
+      "include": "Rules on money in campaigns: contribution limits, disclosure, public financing, PACs, dark money.",
+      "not_this": "Ethics rules for officials unrelated to campaigns (Governance 'Other').",
+      "categories": [
+        "Governance, Democracy, and Institutional Reform"
+      ]
+    },
+    {
+      "topic_key": "ranked-choice-voting",
+      "id": "81ff12e2-0e4f-44b3-a936-2f154f7d9ab5",
+      "name": "Ranked-Choice Voting",
+      "include": "How votes are cast and counted: ranked-choice, runoffs, approval voting, primaries' format.",
+      "not_this": "Voter ID and eligibility (voting-rights).",
+      "categories": [
+        "Governance, Democracy, and Institutional Reform"
+      ]
+    },
+    {
+      "topic_key": "redistricting",
+      "id": "48cc9585-ec22-4f53-8d42-6839828dd36f",
+      "name": "Redistricting",
+      "include": "Drawing legislative, congressional or council district lines; redistricting commissions.",
+      "not_this": "Precinct administration (Governance 'Other').",
+      "categories": [
+        "Governance, Democracy, and Institutional Reform"
+      ]
+    },
+    {
+      "topic_key": "voting-rights",
+      "id": "d1792200-1d3b-4955-a0b7-0e6980d7a7b2",
+      "name": "Voting Rights",
+      "include": "Who may vote and how eligibility is checked: voter ID, registration, proof of citizenship, voter-roll maintenance, mail and early voting access, felon voting.",
+      "not_this": "Counting method (ranked-choice-voting); district lines (redistricting).",
+      "categories": [
+        "Governance, Democracy, and Institutional Reform"
+      ]
+    },
+    {
+      "topic_key": "school-vouchers",
+      "id": "00b95a6a-75db-4521-b523-3326bba938de",
+      "name": "School Vouchers",
+      "include": "Vouchers, education savings accounts, tax-credit scholarships and other public money for private or home schooling.",
+      "not_this": "Charter schools (education-charter-authorization).",
+      "categories": [
+        "Education and Schools",
+        "Governance, Democracy, and Institutional Reform"
+      ]
+    },
+    {
+      "topic_key": "misinformation",
+      "id": "ddd65d64-9dc7-4208-a30f-59f4b9c0653d",
+      "name": "Misinformation",
+      "include": "Online misinformation, platform content moderation, deepfakes in elections, rules on social-media speech.",
+      "not_this": "Data privacy and children's online safety (Technology 'Other').",
+      "categories": [
+        "Governance, Democracy, and Institutional Reform",
+        "Technology, Data, and Innovation"
+      ]
+    },
+    {
+      "topic_key": "healthcare",
+      "id": "e8dad4a8-eb93-4931-91f5-d8fb5d7dd529",
+      "name": "Healthcare Access",
+      "include": "Access to and cost of health care and insurance: coverage mandates, ACA, insurance rules, hospital and provider access, prescription drug costs.",
+      "not_this": "Medicare and Medicaid specifically (medicare/aid); abortion.",
+      "categories": [
+        "Healthcare and Social Safety Nets"
+      ]
+    },
+    {
+      "topic_key": "homelessness-response",
+      "id": "6fbf39ae-6b19-4182-b4c2-6a8d25c86c0f",
+      "name": "Homelessness Funding",
+      "include": "Spending on shelters, supportive housing and services to reduce homelessness.",
+      "not_this": "Penalties for public camping (homelessness).",
+      "categories": [
+        "Healthcare and Social Safety Nets"
+      ]
+    },
+    {
+      "topic_key": "medicare/aid",
+      "id": "cab61e8a-64fe-4bbd-bc08-fe9914d0091b",
+      "name": "Medicare / Medicaid",
+      "include": "Medicare or Medicaid funding, eligibility, expansion, work requirements, CHIP.",
+      "not_this": "Private insurance (healthcare).",
+      "categories": [
+        "Healthcare and Social Safety Nets"
+      ]
+    },
+    {
+      "topic_key": "judicial-access-to-justice",
+      "id": "9d45acaf-1ba4-4cb8-95e1-5ed985223b91",
+      "name": "Court Access",
+      "include": "How easy it is to use the courts: court fees, legal aid, public defenders' funding, self-help and language access.",
+      "not_this": "Judges' conduct in individual cases (not used for bills).",
+      "categories": [
+        "Judicial & Legal"
+      ]
+    },
+    {
+      "topic_key": "judicial-bail-pretrial",
+      "id": "1fab5edf-6151-4da0-9704-a7f2113ba54c",
+      "name": "Prosecutorial Deference",
+      "use_for_bills": false,
+      "include": "Judge-only topic about how a judge weighs prosecutors. Do not tick for bills; a bail or pretrial-release bill goes to judicial-criminal-justice.",
+      "not_this": "Any bill.",
+      "categories": [
+        "Judicial & Legal"
+      ]
+    },
+    {
+      "topic_key": "judicial-criminal-justice",
+      "id": "9db07b16-1076-4b7d-ad89-ebe7b51f4336",
+      "name": "Criminal Justice Approach",
+      "include": "How the system responds to lawbreaking: sentencing levels, bail and pretrial release, diversion, reentry, expungement, death penalty.",
+      "not_this": "Creating a new crime (Public Safety 'Other'); jail building (jail-capacity).",
+      "categories": [
+        "Judicial & Legal"
+      ]
+    },
+    {
+      "topic_key": "judicial-government-deference",
+      "id": "e5e48f0e-8f3a-40e1-8080-889fea389603",
+      "name": "Government Deference",
+      "use_for_bills": false,
+      "include": "Judge-only topic. Do not tick for bills.",
+      "not_this": "Any bill; agency rulemaking review bills go to Governance 'Other'.",
+      "categories": [
+        "Judicial & Legal"
+      ]
+    },
+    {
+      "topic_key": "judicial-interpretation",
+      "id": "448b1c9a-b6f3-42b8-8f39-d3bbb5bfa9ee",
+      "name": "Interpretation",
+      "use_for_bills": false,
+      "include": "Judge-only topic. Do not tick for bills.",
+      "not_this": "Any bill.",
+      "categories": [
+        "Judicial & Legal"
+      ]
+    },
+    {
+      "topic_key": "judicial-prosecution-priorities",
+      "id": "abb99d95-cbb1-4617-8f8b-f220ef6028ca",
+      "name": "Prosecution Priorities",
+      "use_for_bills": false,
+      "include": "Prosecutor-office topic. Do not tick for bills; bills on charging or sentencing go to judicial-criminal-justice.",
+      "not_this": "Any bill.",
+      "categories": [
+        "Judicial & Legal"
+      ]
+    },
+    {
+      "topic_key": "judicial-transparency",
+      "id": "6674d87e-999d-433a-aab7-3f626f59fd5f",
+      "name": "Legal Transparency",
+      "include": "Public access to court proceedings and records: cameras in court, sealing and openness of court records.",
+      "not_this": "Public records of other agencies (Governance 'Other').",
+      "categories": [
+        "Judicial & Legal"
+      ]
+    },
+    {
+      "topic_key": "cannabis-policy",
+      "id": "2d893b95-9365-48f3-b7d6-1d0db8216518",
+      "name": "Cannabis Policy",
+      "include": "Legalizing, decriminalizing, regulating or taxing cannabis, medical marijuana, hemp-derived THC.",
+      "not_this": "Other drugs (Public Safety 'Other').",
+      "categories": [
+        "Public Safety and Law Enforcement"
+      ]
+    },
+    {
+      "topic_key": "city-sanitation",
+      "id": "7687de4f-4d0b-462a-b803-bdfb23b16b42",
+      "name": "City Sanitation",
+      "include": "Street cleaning, litter, trash collection services, public restrooms, graffiti.",
+      "not_this": "Recycling and waste law at state level (Environment 'Other').",
+      "categories": [
+        "Public Safety and Law Enforcement"
+      ]
+    },
+    {
+      "topic_key": "gun-policy",
+      "id": "56125933-b82a-46c5-847b-b2e9a146b89f",
+      "name": "Gun Policy",
+      "include": "Regulating firearms: permits and carry, background checks, red-flag laws, assault weapons, where guns may be carried.",
+      "not_this": "Hunting seasons (Environment 'Other').",
+      "categories": [
+        "Public Safety and Law Enforcement"
+      ]
+    },
+    {
+      "topic_key": "judicial-police-accountability",
+      "id": "7bad33eb-e93e-4d94-8822-97212d49bde5",
+      "name": "Police Accountability",
+      "include": "Oversight and discipline of police and other officials accused of misconduct: body cameras, civilian review boards, qualified immunity, use-of-force rules.",
+      "not_this": "Police budgets and staffing (public-safety-approach).",
+      "categories": [
+        "Public Safety and Law Enforcement"
+      ]
+    },
+    {
+      "topic_key": "public-safety-approach",
+      "id": "e9ebefcd-c496-45e8-b816-a79f8442ba85",
+      "name": "Public Safety Approach",
+      "include": "How public safety is funded and run: police and fire budgets and staffing, alternative responders, crime-prevention programs.",
+      "not_this": "Individual crimes and penalties (Public Safety 'Other'); misconduct oversight (judicial-police-accountability).",
+      "categories": [
+        "Public Safety and Law Enforcement"
+      ]
+    },
+    {
+      "topic_key": "education-school-police",
+      "id": "15d7e730-119b-43a2-a351-1efb7352b86b",
+      "name": "Police in Schools",
+      "include": "School resource officers, armed staff and police presence in schools.",
+      "not_this": "General school safety drills (Education 'Other').",
+      "categories": [
+        "Education and Schools",
+        "Public Safety and Law Enforcement"
+      ]
+    },
+    {
+      "topic_key": "jail-capacity",
+      "id": "c267e137-0ff9-4e7d-9d13-e3cea1756cd0",
+      "name": "Jail Capacity",
+      "include": "Jail and prison capacity, new jails or prisons, overcrowding, alternatives to incarceration as a capacity measure.",
+      "not_this": "Sentencing policy (judicial-criminal-justice).",
+      "categories": [
+        "Judicial & Legal",
+        "Public Safety and Law Enforcement"
+      ]
+    },
+    {
+      "topic_key": "ai-regulation",
+      "id": "666bf03d-81fc-4138-ab15-69ae734c9023",
+      "name": "AI Oversight",
+      "include": "Rules for developing or using artificial intelligence: disclosure, safety testing, automated decisions, government use of AI.",
+      "not_this": "AI in classrooms (education-ai); election deepfakes (misinformation).",
+      "categories": [
+        "Technology, Data, and Innovation"
+      ]
+    },
+    {
+      "topic_key": "education-ai",
+      "id": "61269f44-9c7f-4b27-818a-3508009f6ae2",
+      "name": "AI in Schools",
+      "include": "Use of AI in classrooms, schoolwork and school operations.",
+      "not_this": "General AI rules (ai-regulation).",
+      "categories": [
+        "Education and Schools",
+        "Technology, Data, and Innovation"
+      ]
+    }
+  ]
+}

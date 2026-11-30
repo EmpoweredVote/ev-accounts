@@ -28,6 +28,7 @@ import {
   type SessionLabel,
 } from './helpers.js';
 import { archiveDataset } from './archive.js';
+import { legiscanSubjectRows, syncSourceSubjects, queueBills, type SourceSubjectRow } from '../recordTopics/sourceSubjects.js';
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
 type Json = any;
@@ -528,6 +529,38 @@ function chunk<T>(items: T[], size: number): T[][] {
   return out;
 }
 
+/**
+ * Store LegiScan subjects and fill empty summaries, queueing every bill whose topic inputs changed
+ * (CA_0440). New bills get subjects inserted, so they are queued too. Chunked so one statement
+ * never carries a whole state's session.
+ */
+async function syncLegiscanTopicInputs(
+  billIds: string[], rows: SourceSubjectRow[], summaryFills: Array<[string, string]>,
+): Promise<void> {
+  const db = { query };
+  const byBill = new Map<string, SourceSubjectRow[]>();
+  for (const r of rows) {
+    const list = byBill.get(r.billId);
+    if (list) list.push(r); else byBill.set(r.billId, [r]);
+  }
+  let added = 0, removed = 0, queued = 0;
+  for (const part of chunk(billIds, 1000)) {
+    const res = await syncSourceSubjects(db, part, ['legiscan'], part.flatMap((id) => byBill.get(id) ?? []));
+    added += res.added; removed += res.removed; queued += res.queued;
+  }
+  for (const part of chunk(summaryFills, 500)) {
+    const upd = await query(
+      `UPDATE essentials.legislative_bills b SET summary = v.summary
+         FROM (VALUES ${placeholders(part.length, 2)}) AS v(id, summary)
+        WHERE b.id = v.id::uuid AND coalesce(b.summary, '') = ''
+       RETURNING b.id`,
+      part.flat(),
+    );
+    queued += await queueBills(db, upd.rows.map((r) => r.id), 'summary');
+  }
+  log(`record topics: ${added} subjects added, ${removed} removed, ${summaryFills.length} summaries filled, ${queued} bills queued`);
+}
+
 /** Multi-row VALUES placeholders: ($1,$2,..),($n,..) for rows of `width` columns. */
 function placeholders(rows: number, width: number, startAt = 1): string {
   return Array.from({ length: rows }, (_, r) =>
@@ -539,17 +572,23 @@ async function importBills(
   bridge: Map<number, string>, dryRun: boolean,
 ): Promise<{ bills: number; votes: number; cosponsors: number; committees: Map<number, string>; errors: string[] }> {
   const existingRows = await query(
-    `SELECT external_id, id, raw_status FROM essentials.legislative_bills
+    `SELECT external_id, id, raw_status, coalesce(summary, '') = '' AS no_summary
+       FROM essentials.legislative_bills
      WHERE jurisdiction = $1 AND session_id = $2`,
     [jurisdiction, sessionId],
   );
-  const existing = new Map<string, { id: string; rawStatus: string }>(
-    existingRows.rows.map((r) => [r.external_id, { id: r.id, rawStatus: r.raw_status }]),
+  const existing = new Map<string, { id: string; rawStatus: string; noSummary: boolean }>(
+    existingRows.rows.map((r) => [r.external_id, { id: r.id, rawStatus: r.raw_status, noSummary: r.no_summary }]),
   );
   log(`${reader.billIds.length} bills in dataset, ${existing.size} already in the database`);
 
   const buffer = new VoteBuffer();
   const statusUpdates: Array<[string, string, string]> = [];
+  // Record topics (CA_0440): LegiScan's own subjects for every bill seen, and its description as the
+  // summary where we hold none. A fill of an empty summary only, never an overwrite.
+  const subjectBillIds: string[] = [];
+  const subjectRows: SourceSubjectRow[] = [];
+  const summaryFills: Array<[string, string]> = [];
   const committees = new Map<number, string>();
   const errors: string[] = [];
   let votes = 0, cosponsors = 0, count = 0;
@@ -575,6 +614,10 @@ async function importBills(
       if (String(status) !== String(prior.rawStatus)) {
         statusUpdates.push([prior.id, String(status), normalizeBillStatus(status, bill.status_desc ?? '')]);
       }
+      subjectBillIds.push(prior.id);
+      subjectRows.push(...legiscanSubjectRows(prior.id, bill));
+      const desc = typeof bill.description === 'string' ? bill.description.trim() : '';
+      if (prior.noSummary && desc) summaryFills.push([prior.id, desc]);
       queueVotes(bill, prior.id);
       count++;
       if (!dryRun && buffer.full) await buffer.flush();
@@ -618,7 +661,8 @@ async function importBills(
           const status = bill.status ?? 1;
           params.push(
             sessionId, `legiscan-${billId}`, jurisdiction, bill.bill_number ?? bill.number ?? '',
-            bill.title ?? '', String(status), normalizeBillStatus(status, bill.status_desc ?? ''),
+            bill.title ?? '', typeof bill.description === 'string' ? bill.description.trim() : '',
+            String(status), normalizeBillStatus(status, bill.status_desc ?? ''),
             parseIsoDate(bill.history?.[0]?.date), bill.url ?? '',
           );
         }
@@ -628,8 +672,8 @@ async function importBills(
               raw_status, status_label, introduced_at, url, source)
            SELECT gen_random_uuid(), v.* FROM (VALUES ${
              Array.from({ length: group.length }, (_, r) => {
-               const o = r * 9;
-               return `($${o + 1}::uuid, $${o + 2}, $${o + 3}, $${o + 4}, $${o + 5}, ''::text, $${o + 6}, $${o + 7}, $${o + 8}::date, $${o + 9}, 'legiscan'::text)`;
+               const o = r * 10;
+               return `($${o + 1}::uuid, $${o + 2}, $${o + 3}, $${o + 4}, $${o + 5}, $${o + 6}::text, $${o + 7}, $${o + 8}, $${o + 9}::date, $${o + 10}, 'legiscan'::text)`;
              }).join(', ')
            }) AS v(session_id, external_id, jurisdiction, number, title, summary,
                    raw_status, status_label, introduced_at, url, source)
@@ -646,6 +690,8 @@ async function importBills(
         for (const [billId, bill] of group) {
           const billDbId = ids.get(`legiscan-${billId}`);
           if (!billDbId) continue;
+          subjectBillIds.push(billDbId);
+          subjectRows.push(...legiscanSubjectRows(billDbId, bill));
           for (const sp of bill.sponsors ?? []) {
             const pol = bridge.get(sp.people_id);
             if (!pol) continue;
@@ -695,6 +741,11 @@ async function importBills(
       }
     } catch (err) {
       errors.push(`final flush: ${(err as Error).message}`);
+    }
+    try {
+      await syncLegiscanTopicInputs(subjectBillIds, subjectRows, summaryFills);
+    } catch (err) {
+      errors.push(`record-topic inputs: ${(err as Error).message}`);
     }
   }
   log(`bills processed ${count} (${statusUpdates.length} status changes), ${votes} vote rows, ${errors.length} errors`);
