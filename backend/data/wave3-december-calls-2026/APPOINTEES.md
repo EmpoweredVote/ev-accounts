@@ -7,6 +7,68 @@ broke** — the date does not discriminate, the source does. This file is the so
 
 **Nothing here is written yet.** See "What is still owed" at the end.
 
+> ⚠ **The file name says "appointees" and for these five that word is wrong.** Educ. Code 5328
+> has two limbs and only one of them is an appointment. All five fall under the other. The
+> statute, and what it means for the evidence, is the section immediately below; it was written
+> after the rest of this file and corrects it.
+
+## 🔴🔴 THERE IS NO APPOINTMENT HERE, AND SO NO BOARD RESOLUTION TO LOOK FOR
+
+This file first said the remaining evidence was each district's December board agenda recording
+the appointment. **That was wrong, and the statute says so in one sentence.** Educ. Code 5328:
+
+> "If pursuant to Section 5326 a district election is not held, **the qualified person or persons
+> nominated shall be seated at the organizational meeting of the board**, or if no person has been
+> nominated or if an insufficient number is nominated, **the governing board shall appoint** a
+> qualified person or persons … at a meeting prior to the day fixed for the election."
+
+Two limbs, needing opposite evidence:
+
+| | when | who decides | what we must source |
+|---|---|---|---|
+| **seated** | nominees **=** seats | nobody — it is automatic | that each nominee **qualified** |
+| **appointed** | nominees **<** seats | the governing board, by resolution | the board's minutes, because it may appoint *anyone* qualified |
+
+**All five are the first limb.** So there is no appointment act, no resolution, and a December
+agenda would not mention them. The thing that actually had to be checked is how many candidates
+**qualified** — and `CC_0378` already flagged why that is not the same as how many are in our
+rows: *"Azusa Trustee Area 3 is the proof: we hold two candidates for one seat and the county
+still cancelled it for insufficiency, so at least one of ours never qualified."*
+
+### The qualification evidence — nomination papers ISSUED is not FILED
+
+LA County RR/CC's **Candidate List** for the 2026-11-03 General carries both dates per candidate.
+A candidate who took out nomination papers and never filed them is not a candidate.
+
+| contest | took out papers | **filed** | seats | limb |
+|---|---|---|---|---|
+| Hawthorne SD Governing Board Member | 5 | **3** — Aguilar, Amador, Krank | 3 | seated |
+| Hermosa Beach City SD Governing Board Member | 4 | **3** — Cole, Oakes, Vargas Gardner | 3 | seated |
+| Manhattan Beach USD Governing Board Member | 3 | **3** — Rosen, Shivpuri, Weinstein | 3 | seated |
+| San Marino USD Governing Board Member | 3 | **3** — Chang, Kelly, Ryan | 3 | seated |
+| Norwalk-La Mirada USD Trustee Area 5 | 1 | **1** — Copland | 1 | seated |
+
+🟢 **Hawthorne and Hermosa Beach are the two that could have gone the other way** — five and four
+people respectively appear on the county's list, which reads like a contested election until you
+look at the filing column. Kenny J. Arroyo and Ozmani Haynes-Lafaurie (Hawthorne) and Vasudev
+(Dev) Shah (Hermosa Beach) were **issued** nomination papers and never **filed** them. That is the
+whole reason those elections were cancelled, and it is the Azusa shape with the opposite outcome.
+🟢 Our own candidate rows match the filed set exactly in all five.
+🟢 Independent corroboration of the same column: Norwalk-La Mirada's three **contested** areas
+(2, 4 and 6) each show two filers for one seat, and those elections were held.
+
+🔴 **THE CANDIDATE LIST IS A TABLE AND MUST BE READ AS ONE.** Flattening it to text and reading in
+document order reported **Ken Chase, Kevin Kim and George Michel Saikali** as San Marino's three
+candidates — contradicting the booklet, the district roster and our own data simultaneously. Real
+names from the real document, against the wrong contest. The tell was a 661 area code on a 626
+district and the address `chase4sssd@gmail.com`, which is Sulphur Springs.
+⚠ **And the table itself has a trap**: the data rows carry **one more cell than the header**,
+because the candidate's name is printed twice. Mapping headers onto cells positionally puts every
+column one to the left and lands "Office" on "NOM File Date" — which did not crash, it reported
+`480 candidates across 23 contests`, and those 23 "contests" were 23 distinct filing dates.
+`read-candidate-list.mjs` normalises the row, asserts the duplicate really is a duplicate, and
+**refuses if more than a tenth of its "office" values look like dates**.
+
 ## The answer
 
 | board | departing | arriving | how the pairing was established |
@@ -99,14 +161,24 @@ reader mistake a tidy-looking row for a sourced one. It changes nothing a voter 
 
 ## What is still owed before this can be written
 
-1. 🔴 **The board's own act.** Educ. Code 5328 makes the nominee the appointee, and all 91 seats
-   `CC_0437` wrote rest on the cancelled list alone. These five have a newcomer arriving, so the
-   stronger evidence is each district's **December board agenda or minutes recording the
-   appointment**. None of the five was checked for that here — the December meetings mostly fall
-   between now and 2026-12-11. ▶ Check each before writing, and if a district has not met yet,
-   say so in the header rather than implying it had.
-2. **Link the Copland candidacy row to the existing politician**, in the same migration, and gate
+~~The board's own act.~~ **Settled: there is none.** All five are Educ. Code 5328's *seated*
+limb, every nominee qualified, and no district resolution exists or is needed. Checked against
+the county's own candidate list, above.
+
+1. **Link the Copland candidacy row to the existing politician**, in the same migration, and gate
    on no second Mark Copland being created.
-3. **Close the TA 6 term at 2026-12-10** and seat the TA 6 winner on 12-11, as one chain.
+2. **Close the TA 6 term at 2026-12-10** and seat the TA 6 winner on 12-11, as one chain.
+3. **Decide and declare the Hermosa Beach pairing rule**, per the section above.
 4. Four of the offices behind these five seats are also flagged `is_vacant` elsewhere in this
    window — keep that with the six `CC_0456` already owes on 2026-12-11, and clear them together.
+
+⚠ **These five do not wait on certification.** A cancelled election has no count to certify, so
+this migration is independent of the 2026-12-01 Los Angeles certification that the other 60 seats
+wait on. It can be written and applied first.
+
+## Seating date
+
+Unchanged: **2026-12-11**, the Educ. Code 5017 term commencement, per Ruling 2 (`CC_0382`) —
+*"seat whichever is earliest, everywhere"* — not the § 35143 organizational meeting, which may
+fall up to 15 days later. 5328 speaks of the organizational meeting; 5017 commences the term; the
+repo already chose the earlier of the two and the other 91 cancelled seats were written on it.
