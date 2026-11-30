@@ -8,6 +8,23 @@ C = {"civ":"Civil Rights and Social Policy","eco":"Economic Policy and Labor","e
      "gov":"Governance, Democracy, and Institutional Reform","hea":"Healthcare and Social Safety Nets",
      "jud":"Judicial & Legal","pub":"Public Safety and Law Enforcement","tec":"Technology, Data, and Innovation"}
 assert set(C.values()) <= set(cats), set(C.values()) - set(cats)
+CODING_RULES = [
+ "Read the item's number, title and summary. Tag what the item would actually do or say, not words that merely appear in it.",
+ "Tick every subject the item substantially addresses. Most items get 0, 1 or 2 subjects; more than 3 is rare.",
+ "A subject fits when the item would change, fund, study or formally urge action on that subject. A passing mention does not count.",
+ "If the item clearly belongs to a category but no subject in it fits, tick the category's 'Other' box instead of forcing a subject.",
+ "If the item is ceremonial, tick 'Ceremonial' and nothing else.",
+ "If nothing fits (technical corrections, naming a road, a vehicle bill with no content, chamber procedure, appointments, alley vacations, single-parcel rezonings), tick 'No subject fits'. Salaries and pay of public officials and employees are government-workforce, not 'No subject fits'.",
+ "Budgets and appropriations: tag the subjects the money is aimed at when the title names them; a whole-government budget with no named purpose gets 'taxes' only. A grant to one named town or county for one local project gets the project's subject if one fits, otherwise 'No subject fits'. 'taxes' is for tax rates, credits, levies and whole-government budgets.",
+ "Never use the sponsor, their party, or how anyone voted to decide a tag. The coder is not given them.",
+ "A bill that covers a whole department or a broad area (an omnibus bill, a department's finance-and-policy bill, a department appropriation) gets the category's 'Other' box only. Use a specific subject only when the title or summary names it.",
+ "Creating or changing a crime or a penalty: tick the subject of the crime (a gun crime is gun-policy, a drug crime drug-enforcement, a child exploitation crime crimes-against-children); if no subject fits, Public Safety 'Other'. Use judicial-criminal-justice only for sentencing levels, bail and pretrial release, diversion, reentry and expungement.",
+ "City zoning: a text change to what may be built in residential areas is residential-zoning. Rezoning one parcel, or a planned development for one site, is 'No subject fits'. A comprehensive or land-use plan is growth-and-development.",
+ "Designating or supporting an awareness day, week or month, or authorizing a commemorative coin, is Ceremonial, even when its subject is a policy area.",
+ "Add a second tag only when the item does a separate thing in that area, not when the area is a side effect. Test: would a voter filtering by that subject want to see this item?",
+ "Tag a Technology subject only when the bill regulates technology itself, not when technology is only how a crime is committed.",
+ "A rule or order for floor consideration of another bill ('Providing for consideration of H.R. ...') is 'No subject fits', whatever the scheduled bill is about."
+]
 subjects = []
 for t in cb["topics"]:
     if t["topic_key"] in JUDGE_ONLY: continue
@@ -18,6 +35,7 @@ NEW = [
  ("disability-rights","civ","Disability rights","Rights of and accommodations for people with disabilities: ADA compliance and transition plans, accessibility rules, independent-living centers, disability discrimination.","Disability benefits and care services (disability-and-elder-services).","CRS 'Disability and health-based discrimination' 699; sample: Bloomington ADA transition plan, MN centers for independent living"),
  ("legal-immigration","civ","Legal immigration and citizenship","Visas, green cards, work permits for foreign workers, refugee admission, naturalization and citizenship rules.","Border entry and asylum processing (border-security); removal of people already here (deportation); local police and ICE (local-immigration).","CRS 'Immigration status and procedures' 1,826, 'Visas and passports' 689, 'Citizenship and naturalization' 597, 'Refugees' 364, 'Foreign labor' 683"),
  ("tribal-affairs","civ","Tribal nations and Native American affairs","Tribal sovereignty, tribal lands and claims, services and programs for Native Americans and Alaska Natives.",None,"CRS 'Indian claims' 374; sample: drinking water for Native Americans resolution"),
+ ("immigrant-benefits","civ","Immigrants' access to public benefits and services","Whether and which immigrants may receive public benefits and services: eligibility rules by immigration status for health coverage, food aid, cash aid, housing, in-state tuition, driver's licences.","The benefit programs themselves (healthcare, food-assistance, welfare-and-cash-assistance); visas and citizenship (legal-immigration).","Added 2026-11-30 by ruling (Chris Andrews) after the replay test: candidate F2 'immigrant benefits / services' could not be found under any subject."),
  ("speech-and-assembly","civ","Free speech, press and assembly","Rules on speech, protest, assembly and the press, including campus speech and reporters' privilege.","Religious exemptions (religious-freedom); online content moderation (misinformation).","CRS 'First Amendment rights' 314"),
  ("unions-and-collective-bargaining","eco","Unions and collective bargaining","Union organizing, recognition, collective bargaining agreements, right-to-work, public-sector bargaining.",None,"CRS 'Labor-management relations' 731, 'Collective bargaining' 170; sample: Bloomington AFSCME agreement, graduate workers union resolution"),
  ("workplace-standards","eco","Workplace rules and benefits","Rules on work other than the minimum wage: overtime, paid and family leave, worker safety, child labor, hiring rules, employer-provided benefits.","Minimum and living wage levels (minimum-wage); government employees' pay (government-workforce).","CRS 'Labor standards' 521, 'Worker safety and health' 583, 'Employee leave' 496, 'Employee benefits and pensions' 2,549; sample: Preserving Employee Wellness Programs Act"),
@@ -29,6 +47,7 @@ NEW = [
  ("business-licensing","eco","Business and professional licensing","Licensing, permits and background checks for occupations and businesses: contractors, towing, cosmetology, licensing boards.","Health professions licensing (health-workforce); teacher licensing (teacher-workforce).","sample: Bloomington towing business licence, MO background checks for board applicants, MI licensing department"),
  ("agriculture","eco","Agriculture and farming","Farm programs, crop and livestock rules, farm subsidies and credit, agricultural markets and research.","Farm pollution and conservation (pollution-and-toxics or water); food assistance (food-assistance).","CRS 'Agricultural prices, subsidies, credit' 668, 'Livestock' 333, agricultural terms ~3,000 uses; sample: deer crop damage compensation, Environmental Farming Act"),
  ("utility-regulation","eco","Utility rates and service","Regulation of utilities as businesses: electric, gas and water rates, utility customer assistance, shutoffs, public utility commissions.","Generating electricity and the grid (electricity-and-grid); city water and sewer systems (water).","CRS 'Public utilities and utility rates' 401; sample: utility customer assistance programs"),
+ ("short-term-rentals","eco","Short-term rentals","Rules on short-term and vacation rentals: permits and registration, caps and bans, taxes and fees on them, platform duties.","Long-term tenancy and rent rules (rent-regulation); what may be built (residential-zoning).","Added 2026-11-30 by ruling (Chris Andrews) after the replay test: candidate F17 'Short-Term Rental Regulation' could not be found under any subject."),
  ("gambling","eco","Gambling and lotteries","Casinos, sports betting, lotteries, gaming taxes and regulation.",None,"CRS 'Gambling' 306"),
  ("higher-education","edu","Colleges and universities","Public colleges and universities, student aid and loans, tuition, campus rules.","Speech on campus (speech-and-assembly).","CRS 'Higher education' 6,351, 'Student aid and college costs' 2,120; sample: Parent PLUS Parity Act, Reconnect Grant Program, higher-ed online resources"),
  ("teacher-workforce","edu","Teachers and school staff","Teacher training, licensure, recruitment and evaluation; school staff roles.","Teacher pay levels (education-school-budget).","CRS 'Teaching, teachers, curricula' 1,590; sample: educator training and licensure, TN school nurses"),
@@ -91,11 +110,11 @@ NEW = [
 keys = {s["key"] for s in subjects}
 for k,c,l,inc,nt,ev in NEW:
     assert k not in keys, k; keys.add(k)
-    subjects.append({"key":k,"label":l,"category":C[c],"include":inc,"not_this":nt,"origin":"new-2026-11-30","evidence":ev})
+    subjects.append({"key":k,"label":l,"category":C[c],"include":inc,"not_this":nt,"origin":("ruling-2026-11-30" if k in ("immigrant-benefits","short-term-rentals") else "new-2026-11-30"),"evidence":ev})
 for s in subjects: s["category_id"] = cats[s["category"]]
 out = {
- "version": "draft-2026-11-30",
- "status": "DRAFT for evaluation. Not approved, not loaded anywhere.",
+ "version": "2026-11-30-v1",
+ "status": "APPROVED 2026-11-30 by Chris Andrews (design C). Not loaded anywhere yet. The draft evaluated was sha256 a105338f...; v1 adds immigrant-benefits and short-term-rentals and the salary ruling.",
  "rules": [
   "A subject names an area of law or government work. It never states a position and never quotes a Compass question.",
   "Subjects are only ever ADDED. A subject is never split, merged, narrowed or widened; only a clarifying edit to its wording is allowed. So a tag on an item never goes stale.",
@@ -105,6 +124,15 @@ out = {
  ],
  "counts": {"carried_from_codebook_v2": sum(s["origin"]=="codebook-v2-topic" for s in subjects),
             "new": sum(s["origin"]!="codebook-v2-topic" for s in subjects), "total": len(subjects)},
+ "rulings": [
+  "2026-11-30 (Chris Andrews): adopt design C. Items carry subjects; Compass topics point at subjects; stance research judges candidate items against the question at research time and records the topic version judged against.",
+  "2026-11-30: salary and pay ordinances for public officials and employees are government-workforce, not 'No subject fits'.",
+  "2026-11-30: add subjects now for the replay test's uncovered candidates (immigrant-benefits, short-term-rentals). Gender identity in schools was already a subject (education-gender-identity); it failed only under the test's hold-out.",
+  "2026-11-30: tags may be used to FIND candidate items for stance research, never as evidence for a chair. The researcher reads and cites the item.",
+  "2026-11-30: the federal 'never model-coded' ruling is about bulk coding. Judging one politician's federal items at research time is allowed."
+ ],
+ "coding_rules": CODING_RULES,
+ "stance_research_candidates": "For a (politician, topic): items carrying any subject the topic points at, plus the politician's items in the topic's category Other box (the omnibus rule files whole-area bills there, e.g. H.R. 1 For the People Act).",
  "categories": [{"title":t,"id":i} for t,i in cats.items()],
  "subjects": subjects,
  "compass_topic_to_subjects": {s["key"]:[s["key"]] for s in subjects if s["origin"]=="codebook-v2-topic"},

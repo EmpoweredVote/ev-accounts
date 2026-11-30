@@ -187,7 +187,7 @@ long, and the operator judged the model's tags more accurate than a rushed human
   overwritten.
 - The `record_subjects_unmapped` view and the job's run summary are where gaps surface.
 
-### 9a. Vocabulary first, so a Compass change does not re-tag bills (proposal, 2026-11-30)
+### 9a. Vocabulary first, so a Compass change does not re-tag bills (proposal, 2026-11-30; superseded by §9b)
 
 Compass topics are added, split and reworded every season. A bill tagged directly with topic keys has to go back to
 a model whenever they move. So tags are decided in two layers:
@@ -207,12 +207,36 @@ Federal first: `scripts/record-topics/propose-crs-subject-map.ts` has Opus propo
 bills: the model could tag them with CRS terms instead of topic keys, which would put them on the same footing.
 That is one more full re-tag, and the last one a topic change would need.
 
+### 9b. Decision: items carry subjects; Compass topics point at subjects (ruling 2026-11-30, Chris Andrews)
+
+Evaluation: `2026-11-30-record-tagging-evaluation.md`. Subject list:
+`backend/data/record-topics/subjects/subject-list.json` (v1, 130 subjects, coding rules and rulings inside).
+
+- **Items carry subjects, not Compass topic keys.** The list is our own, covers every level (federal, state,
+  county, city, school board) and only ever grows: a subject is never split, merged, narrowed or widened.
+  It starts from the 56 bill topics of codebook v2 (carried over unchanged, so existing tags keep their
+  meaning) plus 74 subjects that split each category's Other box.
+- **Compass topics point at subjects** through a mapping table, one row per (topic, subject). A Compass
+  change is a mapping edit. Which topics a level shows comes from `compass_topic_roles` at read time.
+- **The record page filters by subject, grouped by category.**
+- **Stance research** pulls a politician's items carrying any subject the topic points at, plus their items
+  in the topic's category Other box, and judges each against the question text at research time. The link
+  records the topic version it was judged against (ADR 0006), so only a substantive revision makes it stale.
+- **Federal:** Congress terms map to subjects in `record_subject_map`; still no bulk model coding. Judging
+  one politician's federal items at research time is allowed (the 2026-11-29 ruling was about bulk cost).
+- **Salary ordinances** are `government-workforce`, not "no subject fits".
+- **Moving over:** items with a v2 topic keep it as their subject; only category-only items are re-read
+  (about 27,000); the paused queue resumes on the subject list.
+
+This replaces §9a's open question: state and council items are coded with our subjects, not CRS terms.
+
 ## 10. Risks
 
 1. **Model precision.** Mitigated by the gold gate and `held` status. A wrong tag is a claim on a public page.
 2. **One bad mapping tags thousands of bills.** Mitigated by review by volume and by `basis`, which finds them all.
 3. **A topic tag says what a bill is about, not what the politician thinks.** It must never feed Compass chairs or
-   stance research. Stated in the table comments.
+   stance research as evidence. Ruling 2026-11-30: stance research may use tags to FIND candidate items;
+   the researcher reads and cites the item itself. Stated in the table comments.
 4. **Disk IO.** Backfill reads `legislative_bills` once in batches; no whole-table writes; check
    `pg_stat_statements` after the first run.
 5. **Cost.** About 216k bill classifications for the backfill (~15M input and ~5M output tokens, rough). Priced

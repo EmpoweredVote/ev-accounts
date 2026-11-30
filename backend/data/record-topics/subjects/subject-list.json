@@ -1,0 +1,1499 @@
+{
+ "version": "2026-11-30-v1",
+ "status": "APPROVED 2026-11-30 by Chris Andrews (design C). Not loaded anywhere yet. The draft evaluated was sha256 a105338f...; v1 adds immigrant-benefits and short-term-rentals and the salary ruling.",
+ "rules": [
+  "A subject names an area of law or government work. It never states a position and never quotes a Compass question.",
+  "Subjects are only ever ADDED. A subject is never split, merged, narrowed or widened; only a clarifying edit to its wording is allowed. So a tag on an item never goes stale.",
+  "Each category keeps an 'Other' box for items that fit the category and no subject.",
+  "Compass topics point at subjects through a separate mapping. A Compass change edits the mapping, not the items.",
+  "Judge-only Compass topics (bail-pretrial, government-deference, interpretation, prosecution-priorities) are not subjects: bills never carried them."
+ ],
+ "counts": {
+  "carried_from_codebook_v2": 56,
+  "new": 74,
+  "total": 130
+ },
+ "rulings": [
+  "2026-11-30 (Chris Andrews): adopt design C. Items carry subjects; Compass topics point at subjects; stance research judges candidate items against the question at research time and records the topic version judged against.",
+  "2026-11-30: salary and pay ordinances for public officials and employees are government-workforce, not 'No subject fits'.",
+  "2026-11-30: add subjects now for the replay test's uncovered candidates (immigrant-benefits, short-term-rentals). Gender identity in schools was already a subject (education-gender-identity); it failed only under the test's hold-out.",
+  "2026-11-30: tags may be used to FIND candidate items for stance research, never as evidence for a chair. The researcher reads and cites the item.",
+  "2026-11-30: the federal 'never model-coded' ruling is about bulk coding. Judging one politician's federal items at research time is allowed."
+ ],
+ "coding_rules": [
+  "Read the item's number, title and summary. Tag what the item would actually do or say, not words that merely appear in it.",
+  "Tick every subject the item substantially addresses. Most items get 0, 1 or 2 subjects; more than 3 is rare.",
+  "A subject fits when the item would change, fund, study or formally urge action on that subject. A passing mention does not count.",
+  "If the item clearly belongs to a category but no subject in it fits, tick the category's 'Other' box instead of forcing a subject.",
+  "If the item is ceremonial, tick 'Ceremonial' and nothing else.",
+  "If nothing fits (technical corrections, naming a road, a vehicle bill with no content, chamber procedure, appointments, alley vacations, single-parcel rezonings), tick 'No subject fits'. Salaries and pay of public officials and employees are government-workforce, not 'No subject fits'.",
+  "Budgets and appropriations: tag the subjects the money is aimed at when the title names them; a whole-government budget with no named purpose gets 'taxes' only. A grant to one named town or county for one local project gets the project's subject if one fits, otherwise 'No subject fits'. 'taxes' is for tax rates, credits, levies and whole-government budgets.",
+  "Never use the sponsor, their party, or how anyone voted to decide a tag. The coder is not given them.",
+  "A bill that covers a whole department or a broad area (an omnibus bill, a department's finance-and-policy bill, a department appropriation) gets the category's 'Other' box only. Use a specific subject only when the title or summary names it.",
+  "Creating or changing a crime or a penalty: tick the subject of the crime (a gun crime is gun-policy, a drug crime drug-enforcement, a child exploitation crime crimes-against-children); if no subject fits, Public Safety 'Other'. Use judicial-criminal-justice only for sentencing levels, bail and pretrial release, diversion, reentry and expungement.",
+  "City zoning: a text change to what may be built in residential areas is residential-zoning. Rezoning one parcel, or a planned development for one site, is 'No subject fits'. A comprehensive or land-use plan is growth-and-development.",
+  "Designating or supporting an awareness day, week or month, or authorizing a commemorative coin, is Ceremonial, even when its subject is a policy area.",
+  "Add a second tag only when the item does a separate thing in that area, not when the area is a side effect. Test: would a voter filtering by that subject want to see this item?",
+  "Tag a Technology subject only when the bill regulates technology itself, not when technology is only how a crime is committed.",
+  "A rule or order for floor consideration of another bill ('Providing for consideration of H.R. ...') is 'No subject fits', whatever the scheduled bill is about."
+ ],
+ "stance_research_candidates": "For a (politician, topic): items carrying any subject the topic points at, plus the politician's items in the topic's category Other box (the omnibus rule files whole-area bills there, e.g. H.R. 1 For the People Act).",
+ "categories": [
+  {
+   "title": "Civil Rights and Social Policy",
+   "id": "eff63c93-dab4-498b-9868-28742caa0132"
+  },
+  {
+   "title": "Economic Policy and Labor",
+   "id": "e167477a-d3b6-43ea-8348-d451946bfdda"
+  },
+  {
+   "title": "Education and Schools",
+   "id": "c7f4a1e8-3b96-4d52-8a07-51e2c9d6b430"
+  },
+  {
+   "title": "Environment and Climate Policy",
+   "id": "1bc8f1e8-9ca9-425a-8da1-38d8b476a60c"
+  },
+  {
+   "title": "Foreign Policy and National Security",
+   "id": "f41cef76-e438-4a0a-a9f3-13beba247f73"
+  },
+  {
+   "title": "Governance, Democracy, and Institutional Reform",
+   "id": "6e958103-8877-4421-9279-39e96e00e6f9"
+  },
+  {
+   "title": "Healthcare and Social Safety Nets",
+   "id": "b670be8a-ff95-4d89-9a1d-14d1fb2b5b5b"
+  },
+  {
+   "title": "Judicial & Legal",
+   "id": "e5d26154-d308-48a9-9a25-21d41d19a44f"
+  },
+  {
+   "title": "Public Safety and Law Enforcement",
+   "id": "699a14d1-fc6d-48ac-b3dc-492f3f59ec6c"
+  },
+  {
+   "title": "Technology, Data, and Innovation",
+   "id": "b15168c7-19bb-44a2-b462-4e75b2d9cf8c"
+  }
+ ],
+ "subjects": [
+  {
+   "key": "border-security",
+   "label": "Border Security",
+   "category": "Civil Rights and Social Policy",
+   "include": "Controlling entry at the national border: barriers, border patrol, asylum and entry processing, unlawful entry.",
+   "not_this": "Deporting people already living in the US (deportation); local police cooperation with ICE (local-immigration).",
+   "origin": "codebook-v2-topic",
+   "category_id": "eff63c93-dab4-498b-9868-28742caa0132"
+  },
+  {
+   "key": "civil-rights",
+   "label": "Civil Rights",
+   "category": "Civil Rights and Social Policy",
+   "include": "Racial and social inequality: anti-discrimination law, hate crimes, reparations, DEI in government, civil-rights enforcement.",
+   "not_this": "Religious exemptions (religious-freedom); school equity programs (education-equity-programs); same-sex marriage.",
+   "origin": "codebook-v2-topic",
+   "category_id": "eff63c93-dab4-498b-9868-28742caa0132"
+  },
+  {
+   "key": "deportation",
+   "label": "Deportation",
+   "category": "Civil Rights and Social Policy",
+   "include": "Removing or protecting undocumented immigrants already in the country: removal priorities, detention, DACA, legal status.",
+   "not_this": "Border crossing (border-security); city or county police and ICE (local-immigration).",
+   "origin": "codebook-v2-topic",
+   "category_id": "eff63c93-dab4-498b-9868-28742caa0132"
+  },
+  {
+   "key": "local-immigration",
+   "label": "Local Immigration Enforcement",
+   "category": "Civil Rights and Social Policy",
+   "include": "Whether state or local police and jails cooperate with federal immigration enforcement: sanctuary policies, 287(g), detainers.",
+   "not_this": "Federal removal policy (deportation).",
+   "origin": "codebook-v2-topic",
+   "category_id": "eff63c93-dab4-498b-9868-28742caa0132"
+  },
+  {
+   "key": "same-sex-marriage",
+   "label": "Same-Sex Marriage",
+   "category": "Civil Rights and Social Policy",
+   "include": "Legal recognition of same-sex marriage or unions.",
+   "not_this": "Other LGBTQ items (civil-rights, trans-athletes, education-gender-identity).",
+   "origin": "codebook-v2-topic",
+   "category_id": "eff63c93-dab4-498b-9868-28742caa0132"
+  },
+  {
+   "key": "trans-athletes",
+   "label": "Trans Athletes",
+   "category": "Civil Rights and Social Policy",
+   "include": "Eligibility of transgender athletes for sports teams.",
+   "not_this": "Names and pronouns at school (education-gender-identity).",
+   "origin": "codebook-v2-topic",
+   "category_id": "eff63c93-dab4-498b-9868-28742caa0132"
+  },
+  {
+   "key": "education-equity-programs",
+   "label": "School Equity Programs",
+   "category": "Civil Rights and Social Policy",
+   "include": "School programs that address gaps between groups of students: DEI offices in schools, targeted funding, discipline disparities.",
+   "not_this": "Curriculum content (education-curriculum); general school funding (education-school-budget).",
+   "origin": "codebook-v2-topic",
+   "category_id": "eff63c93-dab4-498b-9868-28742caa0132"
+  },
+  {
+   "key": "education-gender-identity",
+   "label": "Student Gender Identity",
+   "category": "Civil Rights and Social Policy",
+   "include": "Schools and students' names, pronouns or gender identity, including notifying parents.",
+   "not_this": "Sports eligibility (trans-athletes).",
+   "origin": "codebook-v2-topic",
+   "category_id": "eff63c93-dab4-498b-9868-28742caa0132"
+  },
+  {
+   "key": "religious-freedom",
+   "label": "Religious Freedom",
+   "category": "Civil Rights and Social Policy",
+   "include": "Religious exemptions and the balance between religious liberty and anti-discrimination law; religion in public institutions.",
+   "not_this": "General anti-discrimination law (civil-rights).",
+   "origin": "codebook-v2-topic",
+   "category_id": "eff63c93-dab4-498b-9868-28742caa0132"
+  },
+  {
+   "key": "abortion",
+   "label": "Abortion",
+   "category": "Civil Rights and Social Policy",
+   "include": "Abortion access, limits, funding, or related reproductive-rights law (including IVF where framed as reproductive rights).",
+   "not_this": "General maternal health (category: Healthcare 'Other').",
+   "origin": "codebook-v2-topic",
+   "category_id": "eff63c93-dab4-498b-9868-28742caa0132"
+  },
+  {
+   "key": "homelessness",
+   "label": "Homelessness (public camping)",
+   "category": "Civil Rights and Social Policy",
+   "include": "Rules or penalties for sleeping or camping in public spaces; encampment clearing.",
+   "not_this": "Funding housing and services for homeless people (homelessness-response).",
+   "origin": "codebook-v2-topic",
+   "category_id": "eff63c93-dab4-498b-9868-28742caa0132"
+  },
+  {
+   "key": "economic-development",
+   "label": "Economic Development Incentives",
+   "category": "Economic Policy and Labor",
+   "include": "Tax breaks, grants, TIF districts, abatements or other incentives to attract or keep businesses; local income tax shares for economic development.",
+   "not_this": "General tax rates (taxes); data center incentives (data-centers).",
+   "origin": "codebook-v2-topic",
+   "category_id": "e167477a-d3b6-43ea-8348-d451946bfdda"
+  },
+  {
+   "key": "growth-and-development",
+   "label": "Growth and Development Pace",
+   "category": "Economic Policy and Labor",
+   "include": "How fast a place grows: annexation policy, growth limits, comprehensive and land-use plans.",
+   "not_this": "Housing density rules (residential-zoning); environment vs development trade-offs (local-environment). Routine annexation fiscal plans are 'No Compass topic fits' unless they set growth policy.",
+   "origin": "codebook-v2-topic",
+   "category_id": "e167477a-d3b6-43ea-8348-d451946bfdda"
+  },
+  {
+   "key": "housing",
+   "label": "Affordable Housing",
+   "category": "Economic Policy and Labor",
+   "include": "Making housing affordable: subsidies, housing authorities, housing trust funds, first-time buyer help, affordable-housing requirements.",
+   "not_this": "Rent limits and tenant protections (rent-regulation); zoning density (residential-zoning).",
+   "origin": "codebook-v2-topic",
+   "category_id": "e167477a-d3b6-43ea-8348-d451946bfdda"
+  },
+  {
+   "key": "minimum-wage",
+   "label": "Minimum Wage",
+   "category": "Economic Policy and Labor",
+   "include": "Minimum or living wage levels and who they cover.",
+   "not_this": "Pay of public employees (none, or category 'Other').",
+   "origin": "codebook-v2-topic",
+   "category_id": "e167477a-d3b6-43ea-8348-d451946bfdda"
+  },
+  {
+   "key": "rent-regulation",
+   "label": "Rent Regulation",
+   "category": "Economic Policy and Labor",
+   "include": "Rent control or stabilization, eviction rules, tenant protections, landlord duties.",
+   "not_this": "Affordable-housing funding (housing).",
+   "origin": "codebook-v2-topic",
+   "category_id": "e167477a-d3b6-43ea-8348-d451946bfdda"
+  },
+  {
+   "key": "residential-zoning",
+   "label": "Residential Zoning",
+   "category": "Economic Policy and Labor",
+   "include": "Rules on housing density and type: single-family zoning, accessory dwellings, single-room occupancy, development-code changes to residential uses.",
+   "not_this": "Purely technical code corrections ('No Compass topic fits').",
+   "origin": "codebook-v2-topic",
+   "category_id": "e167477a-d3b6-43ea-8348-d451946bfdda"
+  },
+  {
+   "key": "tariffs",
+   "label": "Tariffs",
+   "category": "Economic Policy and Labor",
+   "include": "Tariffs, import duties and trade agreements.",
+   "not_this": "Domestic business regulation (category 'Other').",
+   "origin": "codebook-v2-topic",
+   "category_id": "e167477a-d3b6-43ea-8348-d451946bfdda"
+  },
+  {
+   "key": "taxes",
+   "label": "Taxes and Public Spending",
+   "category": "Economic Policy and Labor",
+   "include": "Tax rates, tax credits and deductions, overall budgets and appropriations, property-tax levies, debt limits.",
+   "not_this": "Business incentives (economic-development); school levies and budgets (education-school-budget).",
+   "origin": "codebook-v2-topic",
+   "category_id": "e167477a-d3b6-43ea-8348-d451946bfdda"
+  },
+  {
+   "key": "childcare",
+   "label": "Childcare",
+   "category": "Economic Policy and Labor",
+   "include": "Cost and availability of childcare and early childhood care; pre-K when framed as childcare.",
+   "not_this": "K-12 schooling (Education).",
+   "origin": "codebook-v2-topic",
+   "category_id": "e167477a-d3b6-43ea-8348-d451946bfdda"
+  },
+  {
+   "key": "social-security",
+   "label": "Social Security",
+   "category": "Economic Policy and Labor",
+   "include": "Social Security benefits, funding, eligibility, payroll tax for it, and taxation of benefits.",
+   "not_this": "Public-employee pensions (category 'Other').",
+   "origin": "codebook-v2-topic",
+   "category_id": "e167477a-d3b6-43ea-8348-d451946bfdda"
+  },
+  {
+   "key": "data-centers",
+   "label": "Data Centers",
+   "category": "Economic Policy and Labor",
+   "include": "Siting, incentives, energy and water use, or utility costs of large data centers.",
+   "not_this": "General AI rules (ai-regulation).",
+   "origin": "codebook-v2-topic",
+   "category_id": "e167477a-d3b6-43ea-8348-d451946bfdda"
+  },
+  {
+   "key": "education-charter-authorization",
+   "label": "Charter Schools",
+   "category": "Education and Schools",
+   "include": "Creating, authorizing, funding or closing charter schools.",
+   "not_this": "Vouchers for private schools (school-vouchers).",
+   "origin": "codebook-v2-topic",
+   "category_id": "c7f4a1e8-3b96-4d52-8a07-51e2c9d6b430"
+  },
+  {
+   "key": "education-curriculum",
+   "label": "Curriculum Content",
+   "category": "Education and Schools",
+   "include": "What schools must or must not teach on contested subjects (race, gender, history, sex education, religion).",
+   "not_this": "Required non-contested subjects like financial literacy (category 'Other'); library books (education-library-books).",
+   "origin": "codebook-v2-topic",
+   "category_id": "c7f4a1e8-3b96-4d52-8a07-51e2c9d6b430"
+  },
+  {
+   "key": "education-library-books",
+   "label": "School Library Books",
+   "category": "Education and Schools",
+   "include": "Challenges to, removal of, or rules for books and materials in school or public libraries.",
+   "not_this": "Curriculum standards (education-curriculum).",
+   "origin": "codebook-v2-topic",
+   "category_id": "c7f4a1e8-3b96-4d52-8a07-51e2c9d6b430"
+  },
+  {
+   "key": "education-school-budget",
+   "label": "School Budget",
+   "category": "Education and Schools",
+   "include": "School funding levels, school funding formulas, school levies and referendums, teacher pay as a budget item.",
+   "not_this": "Vouchers (school-vouchers); charter funding (education-charter-authorization).",
+   "origin": "codebook-v2-topic",
+   "category_id": "c7f4a1e8-3b96-4d52-8a07-51e2c9d6b430"
+  },
+  {
+   "key": "climate-change",
+   "label": "Clean Energy",
+   "category": "Environment and Climate Policy",
+   "include": "Expanding clean or renewable energy, emissions limits, climate goals, EV incentives, energy efficiency.",
+   "not_this": "Oil, gas and coal policy (fossil-fuels).",
+   "origin": "codebook-v2-topic",
+   "category_id": "1bc8f1e8-9ca9-425a-8da1-38d8b476a60c"
+  },
+  {
+   "key": "fossil-fuels",
+   "label": "Fossil Fuels",
+   "category": "Environment and Climate Policy",
+   "include": "Oil, gas and coal: drilling, pipelines, fracking, leases, fuel taxes and subsidies.",
+   "not_this": "Renewable energy (climate-change).",
+   "origin": "codebook-v2-topic",
+   "category_id": "1bc8f1e8-9ca9-425a-8da1-38d8b476a60c"
+  },
+  {
+   "key": "local-environment",
+   "label": "Environmental Protection vs. Development",
+   "category": "Environment and Climate Policy",
+   "include": "Protecting land, trees, wetlands or open space against development; environmental review of projects.",
+   "not_this": "Statewide water or wildlife law with no development trade-off (Environment 'Other').",
+   "origin": "codebook-v2-topic",
+   "category_id": "1bc8f1e8-9ca9-425a-8da1-38d8b476a60c"
+  },
+  {
+   "key": "transportation-priorities",
+   "label": "Transportation Priorities",
+   "category": "Environment and Climate Policy",
+   "include": "Where transportation money goes: roads, transit, rail, bike and pedestrian infrastructure, transportation budgets and funds.",
+   "not_this": "Parking zones, traffic rules and speed limits (Public Safety 'Other' or 'No Compass topic fits').",
+   "origin": "codebook-v2-topic",
+   "category_id": "1bc8f1e8-9ca9-425a-8da1-38d8b476a60c"
+  },
+  {
+   "key": "defense-spending",
+   "label": "Defense Spending",
+   "category": "Foreign Policy and National Security",
+   "include": "Military budgets, defense authorization, weapons procurement, size of the armed forces.",
+   "not_this": "Veterans' benefits (Foreign Policy 'Other').",
+   "origin": "codebook-v2-topic",
+   "category_id": "f41cef76-e438-4a0a-a9f3-13beba247f73"
+  },
+  {
+   "key": "israel-military-aid",
+   "label": "Israel Military Aid",
+   "category": "Foreign Policy and National Security",
+   "include": "US military aid, arms sales or security cooperation with Israel; state measures on Israel such as boycott (BDS) laws.",
+   "not_this": "Other Middle East policy (Foreign Policy 'Other').",
+   "origin": "codebook-v2-topic",
+   "category_id": "f41cef76-e438-4a0a-a9f3-13beba247f73"
+  },
+  {
+   "key": "military-intervention",
+   "label": "Military Intervention",
+   "category": "Foreign Policy and National Security",
+   "include": "Using US military force abroad: war powers, authorizations for use of force, troop deployments.",
+   "not_this": "Defense budgets (defense-spending).",
+   "origin": "codebook-v2-topic",
+   "category_id": "f41cef76-e438-4a0a-a9f3-13beba247f73"
+  },
+  {
+   "key": "ukraine-support",
+   "label": "Ukraine Support",
+   "category": "Foreign Policy and National Security",
+   "include": "Military or financial support for Ukraine; sanctions on Russia over the war.",
+   "not_this": "Other foreign aid (Foreign Policy 'Other').",
+   "origin": "codebook-v2-topic",
+   "category_id": "f41cef76-e438-4a0a-a9f3-13beba247f73"
+  },
+  {
+   "key": "2020-election",
+   "label": "2020 Election",
+   "category": "Governance, Democracy, and Institutional Reform",
+   "include": "Items specifically about the 2020 presidential election: its certification, audits of it, or claims about its outcome.",
+   "not_this": "General election rules (voting-rights, Governance 'Other').",
+   "origin": "codebook-v2-topic",
+   "category_id": "6e958103-8877-4421-9279-39e96e00e6f9"
+  },
+  {
+   "key": "campaign-finance",
+   "label": "Campaign Finance",
+   "category": "Governance, Democracy, and Institutional Reform",
+   "include": "Rules on money in campaigns: contribution limits, disclosure, public financing, PACs, dark money.",
+   "not_this": "Ethics rules for officials unrelated to campaigns (Governance 'Other').",
+   "origin": "codebook-v2-topic",
+   "category_id": "6e958103-8877-4421-9279-39e96e00e6f9"
+  },
+  {
+   "key": "ranked-choice-voting",
+   "label": "Ranked-Choice Voting",
+   "category": "Governance, Democracy, and Institutional Reform",
+   "include": "How votes are cast and counted: ranked-choice, runoffs, approval voting, primaries' format.",
+   "not_this": "Voter ID and eligibility (voting-rights).",
+   "origin": "codebook-v2-topic",
+   "category_id": "6e958103-8877-4421-9279-39e96e00e6f9"
+  },
+  {
+   "key": "redistricting",
+   "label": "Redistricting",
+   "category": "Governance, Democracy, and Institutional Reform",
+   "include": "Drawing legislative, congressional or council district lines; redistricting commissions.",
+   "not_this": "Precinct administration (Governance 'Other').",
+   "origin": "codebook-v2-topic",
+   "category_id": "6e958103-8877-4421-9279-39e96e00e6f9"
+  },
+  {
+   "key": "voting-rights",
+   "label": "Voting Rights",
+   "category": "Governance, Democracy, and Institutional Reform",
+   "include": "Who may vote and how eligibility is checked: voter ID, registration, proof of citizenship, voter-roll maintenance, mail and early voting access, felon voting.",
+   "not_this": "Counting method (ranked-choice-voting); district lines (redistricting).",
+   "origin": "codebook-v2-topic",
+   "category_id": "6e958103-8877-4421-9279-39e96e00e6f9"
+  },
+  {
+   "key": "school-vouchers",
+   "label": "School Vouchers",
+   "category": "Education and Schools",
+   "include": "Vouchers, education savings accounts, tax-credit scholarships and other public money for private or home schooling.",
+   "not_this": "Charter schools (education-charter-authorization).",
+   "origin": "codebook-v2-topic",
+   "category_id": "c7f4a1e8-3b96-4d52-8a07-51e2c9d6b430"
+  },
+  {
+   "key": "misinformation",
+   "label": "Misinformation",
+   "category": "Governance, Democracy, and Institutional Reform",
+   "include": "Online misinformation, platform content moderation, deepfakes in elections, rules on social-media speech.",
+   "not_this": "Data privacy and children's online safety (Technology 'Other').",
+   "origin": "codebook-v2-topic",
+   "category_id": "6e958103-8877-4421-9279-39e96e00e6f9"
+  },
+  {
+   "key": "healthcare",
+   "label": "Healthcare Access",
+   "category": "Healthcare and Social Safety Nets",
+   "include": "Access to and cost of health care and insurance: coverage mandates, ACA, insurance rules, hospital and provider access, prescription drug costs.",
+   "not_this": "Medicare and Medicaid specifically (medicare/aid); abortion.",
+   "origin": "codebook-v2-topic",
+   "category_id": "b670be8a-ff95-4d89-9a1d-14d1fb2b5b5b"
+  },
+  {
+   "key": "homelessness-response",
+   "label": "Homelessness Funding",
+   "category": "Healthcare and Social Safety Nets",
+   "include": "Spending on shelters, supportive housing and services to reduce homelessness.",
+   "not_this": "Penalties for public camping (homelessness).",
+   "origin": "codebook-v2-topic",
+   "category_id": "b670be8a-ff95-4d89-9a1d-14d1fb2b5b5b"
+  },
+  {
+   "key": "medicare/aid",
+   "label": "Medicare / Medicaid",
+   "category": "Healthcare and Social Safety Nets",
+   "include": "Medicare or Medicaid funding, eligibility, expansion, work requirements, CHIP.",
+   "not_this": "Private insurance (healthcare).",
+   "origin": "codebook-v2-topic",
+   "category_id": "b670be8a-ff95-4d89-9a1d-14d1fb2b5b5b"
+  },
+  {
+   "key": "judicial-access-to-justice",
+   "label": "Court Access",
+   "category": "Judicial & Legal",
+   "include": "How easy it is to use the courts: court fees, legal aid, public defenders' funding, self-help and language access.",
+   "not_this": "Judges' conduct in individual cases (not used for bills).",
+   "origin": "codebook-v2-topic",
+   "category_id": "e5d26154-d308-48a9-9a25-21d41d19a44f"
+  },
+  {
+   "key": "judicial-criminal-justice",
+   "label": "Criminal Justice Approach",
+   "category": "Judicial & Legal",
+   "include": "How the system responds to lawbreaking: sentencing levels, bail and pretrial release, diversion, reentry, expungement, death penalty.",
+   "not_this": "Creating a new crime (Public Safety 'Other'); jail building (jail-capacity).",
+   "origin": "codebook-v2-topic",
+   "category_id": "e5d26154-d308-48a9-9a25-21d41d19a44f"
+  },
+  {
+   "key": "judicial-transparency",
+   "label": "Legal Transparency",
+   "category": "Judicial & Legal",
+   "include": "Public access to court proceedings and records: cameras in court, sealing and openness of court records.",
+   "not_this": "Public records of other agencies (Governance 'Other').",
+   "origin": "codebook-v2-topic",
+   "category_id": "e5d26154-d308-48a9-9a25-21d41d19a44f"
+  },
+  {
+   "key": "cannabis-policy",
+   "label": "Cannabis Policy",
+   "category": "Public Safety and Law Enforcement",
+   "include": "Legalizing, decriminalizing, regulating or taxing cannabis, medical marijuana, hemp-derived THC.",
+   "not_this": "Other drugs (Public Safety 'Other').",
+   "origin": "codebook-v2-topic",
+   "category_id": "699a14d1-fc6d-48ac-b3dc-492f3f59ec6c"
+  },
+  {
+   "key": "city-sanitation",
+   "label": "City Sanitation",
+   "category": "Public Safety and Law Enforcement",
+   "include": "Street cleaning, litter, trash collection services, public restrooms, graffiti.",
+   "not_this": "Recycling and waste law at state level (Environment 'Other').",
+   "origin": "codebook-v2-topic",
+   "category_id": "699a14d1-fc6d-48ac-b3dc-492f3f59ec6c"
+  },
+  {
+   "key": "gun-policy",
+   "label": "Gun Policy",
+   "category": "Public Safety and Law Enforcement",
+   "include": "Regulating firearms: permits and carry, background checks, red-flag laws, assault weapons, where guns may be carried.",
+   "not_this": "Hunting seasons (Environment 'Other').",
+   "origin": "codebook-v2-topic",
+   "category_id": "699a14d1-fc6d-48ac-b3dc-492f3f59ec6c"
+  },
+  {
+   "key": "judicial-police-accountability",
+   "label": "Police Accountability",
+   "category": "Public Safety and Law Enforcement",
+   "include": "Oversight and discipline of police and other officials accused of misconduct: body cameras, civilian review boards, qualified immunity, use-of-force rules.",
+   "not_this": "Police budgets and staffing (public-safety-approach).",
+   "origin": "codebook-v2-topic",
+   "category_id": "699a14d1-fc6d-48ac-b3dc-492f3f59ec6c"
+  },
+  {
+   "key": "public-safety-approach",
+   "label": "Public Safety Approach",
+   "category": "Public Safety and Law Enforcement",
+   "include": "How public safety is funded and run: police and fire budgets and staffing, alternative responders, crime-prevention programs.",
+   "not_this": "Individual crimes and penalties (Public Safety 'Other'); misconduct oversight (judicial-police-accountability).",
+   "origin": "codebook-v2-topic",
+   "category_id": "699a14d1-fc6d-48ac-b3dc-492f3f59ec6c"
+  },
+  {
+   "key": "education-school-police",
+   "label": "Police in Schools",
+   "category": "Education and Schools",
+   "include": "School resource officers, armed staff and police presence in schools.",
+   "not_this": "General school safety drills (Education 'Other').",
+   "origin": "codebook-v2-topic",
+   "category_id": "c7f4a1e8-3b96-4d52-8a07-51e2c9d6b430"
+  },
+  {
+   "key": "jail-capacity",
+   "label": "Jail Capacity",
+   "category": "Judicial & Legal",
+   "include": "Jail and prison capacity, new jails or prisons, overcrowding, alternatives to incarceration as a capacity measure.",
+   "not_this": "Sentencing policy (judicial-criminal-justice).",
+   "origin": "codebook-v2-topic",
+   "category_id": "e5d26154-d308-48a9-9a25-21d41d19a44f"
+  },
+  {
+   "key": "ai-regulation",
+   "label": "AI Oversight",
+   "category": "Technology, Data, and Innovation",
+   "include": "Rules for developing or using artificial intelligence: disclosure, safety testing, automated decisions, government use of AI.",
+   "not_this": "AI in classrooms (education-ai); election deepfakes (misinformation).",
+   "origin": "codebook-v2-topic",
+   "category_id": "b15168c7-19bb-44a2-b462-4e75b2d9cf8c"
+  },
+  {
+   "key": "education-ai",
+   "label": "AI in Schools",
+   "category": "Education and Schools",
+   "include": "Use of AI in classrooms, schoolwork and school operations.",
+   "not_this": "General AI rules (ai-regulation).",
+   "origin": "codebook-v2-topic",
+   "category_id": "c7f4a1e8-3b96-4d52-8a07-51e2c9d6b430"
+  },
+  {
+   "key": "disability-rights",
+   "label": "Disability rights",
+   "category": "Civil Rights and Social Policy",
+   "include": "Rights of and accommodations for people with disabilities: ADA compliance and transition plans, accessibility rules, independent-living centers, disability discrimination.",
+   "not_this": "Disability benefits and care services (disability-and-elder-services).",
+   "origin": "new-2026-11-30",
+   "evidence": "CRS 'Disability and health-based discrimination' 699; sample: Bloomington ADA transition plan, MN centers for independent living",
+   "category_id": "eff63c93-dab4-498b-9868-28742caa0132"
+  },
+  {
+   "key": "legal-immigration",
+   "label": "Legal immigration and citizenship",
+   "category": "Civil Rights and Social Policy",
+   "include": "Visas, green cards, work permits for foreign workers, refugee admission, naturalization and citizenship rules.",
+   "not_this": "Border entry and asylum processing (border-security); removal of people already here (deportation); local police and ICE (local-immigration).",
+   "origin": "new-2026-11-30",
+   "evidence": "CRS 'Immigration status and procedures' 1,826, 'Visas and passports' 689, 'Citizenship and naturalization' 597, 'Refugees' 364, 'Foreign labor' 683",
+   "category_id": "eff63c93-dab4-498b-9868-28742caa0132"
+  },
+  {
+   "key": "tribal-affairs",
+   "label": "Tribal nations and Native American affairs",
+   "category": "Civil Rights and Social Policy",
+   "include": "Tribal sovereignty, tribal lands and claims, services and programs for Native Americans and Alaska Natives.",
+   "not_this": null,
+   "origin": "new-2026-11-30",
+   "evidence": "CRS 'Indian claims' 374; sample: drinking water for Native Americans resolution",
+   "category_id": "eff63c93-dab4-498b-9868-28742caa0132"
+  },
+  {
+   "key": "immigrant-benefits",
+   "label": "Immigrants' access to public benefits and services",
+   "category": "Civil Rights and Social Policy",
+   "include": "Whether and which immigrants may receive public benefits and services: eligibility rules by immigration status for health coverage, food aid, cash aid, housing, in-state tuition, driver's licences.",
+   "not_this": "The benefit programs themselves (healthcare, food-assistance, welfare-and-cash-assistance); visas and citizenship (legal-immigration).",
+   "origin": "ruling-2026-11-30",
+   "evidence": "Added 2026-11-30 by ruling (Chris Andrews) after the replay test: candidate F2 'immigrant benefits / services' could not be found under any subject.",
+   "category_id": "eff63c93-dab4-498b-9868-28742caa0132"
+  },
+  {
+   "key": "speech-and-assembly",
+   "label": "Free speech, press and assembly",
+   "category": "Civil Rights and Social Policy",
+   "include": "Rules on speech, protest, assembly and the press, including campus speech and reporters' privilege.",
+   "not_this": "Religious exemptions (religious-freedom); online content moderation (misinformation).",
+   "origin": "new-2026-11-30",
+   "evidence": "CRS 'First Amendment rights' 314",
+   "category_id": "eff63c93-dab4-498b-9868-28742caa0132"
+  },
+  {
+   "key": "unions-and-collective-bargaining",
+   "label": "Unions and collective bargaining",
+   "category": "Economic Policy and Labor",
+   "include": "Union organizing, recognition, collective bargaining agreements, right-to-work, public-sector bargaining.",
+   "not_this": null,
+   "origin": "new-2026-11-30",
+   "evidence": "CRS 'Labor-management relations' 731, 'Collective bargaining' 170; sample: Bloomington AFSCME agreement, graduate workers union resolution",
+   "category_id": "e167477a-d3b6-43ea-8348-d451946bfdda"
+  },
+  {
+   "key": "workplace-standards",
+   "label": "Workplace rules and benefits",
+   "category": "Economic Policy and Labor",
+   "include": "Rules on work other than the minimum wage: overtime, paid and family leave, worker safety, child labor, hiring rules, employer-provided benefits.",
+   "not_this": "Minimum and living wage levels (minimum-wage); government employees' pay (government-workforce).",
+   "origin": "new-2026-11-30",
+   "evidence": "CRS 'Labor standards' 521, 'Worker safety and health' 583, 'Employee leave' 496, 'Employee benefits and pensions' 2,549; sample: Preserving Employee Wellness Programs Act",
+   "category_id": "e167477a-d3b6-43ea-8348-d451946bfdda"
+  },
+  {
+   "key": "job-training",
+   "label": "Job training and unemployment",
+   "category": "Economic Policy and Labor",
+   "include": "Workforce training programs, apprenticeships, unemployment insurance, programs to get people into jobs.",
+   "not_this": "Career and technical education in schools (career-technical-education).",
+   "origin": "new-2026-11-30",
+   "evidence": "CRS 'Employment and training programs' 3,031, 'Unemployment' 701; sample: America Works Act, Training for Realtime Writers Act",
+   "category_id": "e167477a-d3b6-43ea-8348-d451946bfdda"
+  },
+  {
+   "key": "banking-and-finance",
+   "label": "Banking, credit and financial markets",
+   "category": "Economic Policy and Labor",
+   "include": "Banks, credit unions, lending, securities, financial regulators, payday lending, debt collection, bankruptcy.",
+   "not_this": "Consumer product rules (consumer-protection); insurance (insurance).",
+   "origin": "new-2026-11-30",
+   "evidence": "CRS 'Finance and Financial Sector' 2,678, 'Banking and financial institutions regulation' 1,573, 'Securities' 1,478, 'Consumer credit' 1,249; sample: cooperative financial institutions",
+   "category_id": "e167477a-d3b6-43ea-8348-d451946bfdda"
+  },
+  {
+   "key": "consumer-protection",
+   "label": "Consumer protection",
+   "category": "Economic Policy and Labor",
+   "include": "Protecting buyers: deceptive practices, product safety, warranties, pricing rules, consumer complaints.",
+   "not_this": "Consumer data privacy (data-privacy); lending (banking-and-finance).",
+   "origin": "new-2026-11-30",
+   "evidence": "CRS 'Consumer affairs' 2,539, 'Consumer protection' 432, 'Product safety and quality' 422",
+   "category_id": "e167477a-d3b6-43ea-8348-d451946bfdda"
+  },
+  {
+   "key": "insurance",
+   "label": "Insurance regulation",
+   "category": "Economic Policy and Labor",
+   "include": "Regulation of insurers and insurance products other than health insurance: home, auto, life, property, crop and flood insurance.",
+   "not_this": "Health insurance (healthcare).",
+   "origin": "new-2026-11-30",
+   "evidence": "CRS 'Insurance industry and regulation' 485, 'Insurance premiums' 312, 'Life, casualty, property insurance' 307",
+   "category_id": "e167477a-d3b6-43ea-8348-d451946bfdda"
+  },
+  {
+   "key": "small-business",
+   "label": "Small business and commerce",
+   "category": "Economic Policy and Labor",
+   "include": "Support for and rules on small and local businesses, business formation, corporate law, retail and commerce generally.",
+   "not_this": "Incentives to attract a specific business (economic-development); licensing (business-licensing).",
+   "origin": "new-2026-11-30",
+   "evidence": "CRS 'Commerce' 7,141, 'Small business' 2,273; sample: Main Street Growth Act, downtown outdoor dining program",
+   "category_id": "e167477a-d3b6-43ea-8348-d451946bfdda"
+  },
+  {
+   "key": "business-licensing",
+   "label": "Business and professional licensing",
+   "category": "Economic Policy and Labor",
+   "include": "Licensing, permits and background checks for occupations and businesses: contractors, towing, cosmetology, licensing boards.",
+   "not_this": "Health professions licensing (health-workforce); teacher licensing (teacher-workforce).",
+   "origin": "new-2026-11-30",
+   "evidence": "sample: Bloomington towing business licence, MO background checks for board applicants, MI licensing department",
+   "category_id": "e167477a-d3b6-43ea-8348-d451946bfdda"
+  },
+  {
+   "key": "agriculture",
+   "label": "Agriculture and farming",
+   "category": "Economic Policy and Labor",
+   "include": "Farm programs, crop and livestock rules, farm subsidies and credit, agricultural markets and research.",
+   "not_this": "Farm pollution and conservation (pollution-and-toxics or water); food assistance (food-assistance).",
+   "origin": "new-2026-11-30",
+   "evidence": "CRS 'Agricultural prices, subsidies, credit' 668, 'Livestock' 333, agricultural terms ~3,000 uses; sample: deer crop damage compensation, Environmental Farming Act",
+   "category_id": "e167477a-d3b6-43ea-8348-d451946bfdda"
+  },
+  {
+   "key": "utility-regulation",
+   "label": "Utility rates and service",
+   "category": "Economic Policy and Labor",
+   "include": "Regulation of utilities as businesses: electric, gas and water rates, utility customer assistance, shutoffs, public utility commissions.",
+   "not_this": "Generating electricity and the grid (electricity-and-grid); city water and sewer systems (water).",
+   "origin": "new-2026-11-30",
+   "evidence": "CRS 'Public utilities and utility rates' 401; sample: utility customer assistance programs",
+   "category_id": "e167477a-d3b6-43ea-8348-d451946bfdda"
+  },
+  {
+   "key": "short-term-rentals",
+   "label": "Short-term rentals",
+   "category": "Economic Policy and Labor",
+   "include": "Rules on short-term and vacation rentals: permits and registration, caps and bans, taxes and fees on them, platform duties.",
+   "not_this": "Long-term tenancy and rent rules (rent-regulation); what may be built (residential-zoning).",
+   "origin": "ruling-2026-11-30",
+   "evidence": "Added 2026-11-30 by ruling (Chris Andrews) after the replay test: candidate F17 'Short-Term Rental Regulation' could not be found under any subject.",
+   "category_id": "e167477a-d3b6-43ea-8348-d451946bfdda"
+  },
+  {
+   "key": "gambling",
+   "label": "Gambling and lotteries",
+   "category": "Economic Policy and Labor",
+   "include": "Casinos, sports betting, lotteries, gaming taxes and regulation.",
+   "not_this": null,
+   "origin": "new-2026-11-30",
+   "evidence": "CRS 'Gambling' 306",
+   "category_id": "e167477a-d3b6-43ea-8348-d451946bfdda"
+  },
+  {
+   "key": "higher-education",
+   "label": "Colleges and universities",
+   "category": "Education and Schools",
+   "include": "Public colleges and universities, student aid and loans, tuition, campus rules.",
+   "not_this": "Speech on campus (speech-and-assembly).",
+   "origin": "new-2026-11-30",
+   "evidence": "CRS 'Higher education' 6,351, 'Student aid and college costs' 2,120; sample: Parent PLUS Parity Act, Reconnect Grant Program, higher-ed online resources",
+   "category_id": "c7f4a1e8-3b96-4d52-8a07-51e2c9d6b430"
+  },
+  {
+   "key": "teacher-workforce",
+   "label": "Teachers and school staff",
+   "category": "Education and Schools",
+   "include": "Teacher training, licensure, recruitment and evaluation; school staff roles.",
+   "not_this": "Teacher pay levels (education-school-budget).",
+   "origin": "new-2026-11-30",
+   "evidence": "CRS 'Teaching, teachers, curricula' 1,590; sample: educator training and licensure, TN school nurses",
+   "category_id": "c7f4a1e8-3b96-4d52-8a07-51e2c9d6b430"
+  },
+  {
+   "key": "academic-standards-and-testing",
+   "label": "Academic standards and testing",
+   "category": "Education and Schools",
+   "include": "Learning standards, required subjects in general, standardized tests, graduation requirements, school accountability ratings.",
+   "not_this": "Contested content such as race, gender or sex education (education-curriculum).",
+   "origin": "new-2026-11-30",
+   "evidence": "CRS 'Academic performance and assessments' 1,052, 'Educational accountability' 305; sample: ESEA state control over standards, Teaching Geography Is Fundamental Act",
+   "category_id": "c7f4a1e8-3b96-4d52-8a07-51e2c9d6b430"
+  },
+  {
+   "key": "special-education",
+   "label": "Special education",
+   "category": "Education and Schools",
+   "include": "Services for students with disabilities, IEPs, special-education funding.",
+   "not_this": null,
+   "origin": "new-2026-11-30",
+   "evidence": "CRS 'Special education' 192",
+   "category_id": "c7f4a1e8-3b96-4d52-8a07-51e2c9d6b430"
+  },
+  {
+   "key": "early-childhood-education",
+   "label": "Preschool and early learning",
+   "category": "Education and Schools",
+   "include": "Public preschool and pre-K programs run as education, early literacy.",
+   "not_this": "Childcare cost and availability (childcare).",
+   "origin": "new-2026-11-30",
+   "evidence": "CRS 'Preschool education' 346; sample: St. Cloud preschool grant",
+   "category_id": "c7f4a1e8-3b96-4d52-8a07-51e2c9d6b430"
+  },
+  {
+   "key": "career-technical-education",
+   "label": "Career and technical education",
+   "category": "Education and Schools",
+   "include": "Vocational and technical programs in schools and community colleges.",
+   "not_this": "Adult job training programs (job-training).",
+   "origin": "new-2026-11-30",
+   "evidence": "CRS 'Vocational and technical education' 511",
+   "category_id": "c7f4a1e8-3b96-4d52-8a07-51e2c9d6b430"
+  },
+  {
+   "key": "school-operations",
+   "label": "School operations and student services",
+   "category": "Education and Schools",
+   "include": "How schools run day to day: attendance rules, school meals, school health services, transportation, calendars, facilities, safety drills.",
+   "not_this": "School police (education-school-police); funding levels (education-school-budget).",
+   "origin": "new-2026-11-30",
+   "evidence": "sample: compulsory attendance age, community eligibility (school meals), Indiana grown produce for students, Wi-Fi on school buses, nontraditional settings",
+   "category_id": "c7f4a1e8-3b96-4d52-8a07-51e2c9d6b430"
+  },
+  {
+   "key": "water",
+   "label": "Water, sewers and stormwater",
+   "category": "Environment and Climate Policy",
+   "include": "Drinking water, water quality, water supply and rights, wastewater and sewer systems, stormwater, rivers and flood control.",
+   "not_this": null,
+   "origin": "new-2026-11-30",
+   "evidence": "CRS 'Water use and supply' 1,041, 'Water quality' 1,001, 'Lakes and rivers' 775, 'Floods and storm protection' 723; sample: Bloomington wastewater and stormwater codes, utilities budget, WATER Act, nutrient buffers",
+   "category_id": "1bc8f1e8-9ca9-425a-8da1-38d8b476a60c"
+  },
+  {
+   "key": "parks-and-recreation",
+   "label": "Parks and recreation",
+   "category": "Environment and Climate Policy",
+   "include": "Parks, trails, recreation areas and programs, park bonds.",
+   "not_this": "Wilderness and national forests (public-lands).",
+   "origin": "new-2026-11-30",
+   "evidence": "CRS 'Parks, recreation areas, trails' 1,661, 'Outdoor recreation' 721; sample: Bloomington park district bonds",
+   "category_id": "1bc8f1e8-9ca9-425a-8da1-38d8b476a60c"
+  },
+  {
+   "key": "public-lands",
+   "label": "Public lands and forests",
+   "category": "Environment and Climate Policy",
+   "include": "Federal and state lands, national forests, wilderness, land transfers, mining and grazing on public land.",
+   "not_this": "Oil and gas leasing (fossil-fuels).",
+   "origin": "new-2026-11-30",
+   "evidence": "CRS 'Land transfers' 2,996, 'Forests, forestry, trees' 1,691, 'Wilderness' 826, 'Mining' 630; sample: Charles C. Deam Wilderness, Colorado Charter Forest, Forest Service Accountability",
+   "category_id": "1bc8f1e8-9ca9-425a-8da1-38d8b476a60c"
+  },
+  {
+   "key": "wildlife-and-fisheries",
+   "label": "Wildlife, hunting and fishing",
+   "category": "Environment and Climate Policy",
+   "include": "Wildlife conservation, endangered species, fisheries, hunting and fishing rules.",
+   "not_this": null,
+   "origin": "new-2026-11-30",
+   "evidence": "CRS 'Marine and coastal resources, fisheries' 1,768, 'Wildlife conservation' 926, 'Endangered species' 687, 'Hunting and fishing' 390; sample: Kisatchie deer hunting",
+   "category_id": "1bc8f1e8-9ca9-425a-8da1-38d8b476a60c"
+  },
+  {
+   "key": "pollution-and-toxics",
+   "label": "Pollution and toxic substances",
+   "category": "Environment and Climate Policy",
+   "include": "Air pollution, hazardous waste, toxic chemicals, mercury, PFAS, pesticide rules, environmental cleanup.",
+   "not_this": "Greenhouse-gas limits (climate-change).",
+   "origin": "new-2026-11-30",
+   "evidence": "CRS 'Air quality' 2,601, 'Hazardous wastes and toxic substances' 1,571; sample: Mercury Use Reduction Act",
+   "category_id": "1bc8f1e8-9ca9-425a-8da1-38d8b476a60c"
+  },
+  {
+   "key": "solid-waste-and-recycling",
+   "label": "Landfills and recycling",
+   "category": "Environment and Climate Policy",
+   "include": "Landfills, recycling and waste-diversion rules, tire and waste facility regulation.",
+   "not_this": "City trash pickup and street cleaning (city-sanitation).",
+   "origin": "new-2026-11-30",
+   "evidence": "CRS 'Solid waste and recycling' 535; sample: MSW facility financial responsibility, surety bond for tire collectors",
+   "category_id": "1bc8f1e8-9ca9-425a-8da1-38d8b476a60c"
+  },
+  {
+   "key": "electricity-and-grid",
+   "label": "Electricity and the power grid",
+   "category": "Environment and Climate Policy",
+   "include": "Power generation and transmission, the grid, nuclear power, energy supply and prices in general.",
+   "not_this": "Renewables and climate goals (climate-change); oil, gas, coal (fossil-fuels); rates charged to customers (utility-regulation).",
+   "origin": "new-2026-11-30",
+   "evidence": "CRS 'Electric power generation and transmission' 1,702, 'Energy' 1,306, 'Nuclear power' 320",
+   "category_id": "1bc8f1e8-9ca9-425a-8da1-38d8b476a60c"
+  },
+  {
+   "key": "animal-welfare",
+   "label": "Animals and animal welfare",
+   "category": "Environment and Climate Policy",
+   "include": "Animal cruelty, pets, animal control, animal welfare standards.",
+   "not_this": "Wildlife conservation and hunting (wildlife-and-fisheries); livestock farming (agriculture).",
+   "origin": "new-2026-11-30",
+   "evidence": "CRS 'Animal protection and human-animal relationships' 773, 'Crimes against animals' 210",
+   "category_id": "1bc8f1e8-9ca9-425a-8da1-38d8b476a60c"
+  },
+  {
+   "key": "historic-preservation",
+   "label": "Historic and cultural sites",
+   "category": "Environment and Climate Policy",
+   "include": "Historic sites, landmarks, heritage areas, museums and cultural property.",
+   "not_this": null,
+   "origin": "new-2026-11-30",
+   "evidence": "CRS 'Historic sites and heritage areas' 1,221, 'Historical and cultural resources' 668",
+   "category_id": "1bc8f1e8-9ca9-425a-8da1-38d8b476a60c"
+  },
+  {
+   "key": "veterans",
+   "label": "Veterans",
+   "category": "Foreign Policy and National Security",
+   "include": "Veterans' health care, benefits, pensions, housing, education and employment; the VA.",
+   "not_this": null,
+   "origin": "new-2026-11-30",
+   "evidence": "CRS 'Veterans' medical care' 2,137, 'Department of Veterans Affairs' 1,520, 'Veterans' education' 1,516, 'Veterans' pensions' 1,099; sample: Independent VA Audit Act, MI military and veterans affairs, MD veteran status notation",
+   "category_id": "f41cef76-e438-4a0a-a9f3-13beba247f73"
+  },
+  {
+   "key": "military-personnel",
+   "label": "Military personnel and bases",
+   "category": "Foreign Policy and National Security",
+   "include": "Service members' pay, benefits and families, military bases, the National Guard and reserves, military justice.",
+   "not_this": "Overall military budgets (defense-spending).",
+   "origin": "new-2026-11-30",
+   "evidence": "CRS 'Military personnel and dependents' 3,619, 'National Guard and reserves' 668, 'Military facilities' 793",
+   "category_id": "f41cef76-e438-4a0a-a9f3-13beba247f73"
+  },
+  {
+   "key": "diplomacy-and-foreign-aid",
+   "label": "Diplomacy and foreign aid",
+   "category": "Foreign Policy and National Security",
+   "include": "Relations with other countries, embassies, treaties, international organizations, foreign and humanitarian aid, sanctions.",
+   "not_this": "Aid to Ukraine (ukraine-support); military aid to Israel (israel-military-aid).",
+   "origin": "new-2026-11-30",
+   "evidence": "CRS 'Diplomacy' 2,843, 'Foreign aid and international relief' 2,126, 'International organizations' 1,740, 'Sanctions' 499",
+   "category_id": "f41cef76-e438-4a0a-a9f3-13beba247f73"
+  },
+  {
+   "key": "human-rights-abroad",
+   "label": "Human rights abroad",
+   "category": "Foreign Policy and National Security",
+   "include": "Human-rights conditions in other countries, statements on foreign governments' treatment of their people, ceasefire and humanitarian appeals.",
+   "not_this": null,
+   "origin": "new-2026-11-30",
+   "evidence": "CRS 'Human rights' 2,258; sample: Iranian protesters, Indonesia reconciliation, Gaza ceasefire and humanitarian aid",
+   "category_id": "f41cef76-e438-4a0a-a9f3-13beba247f73"
+  },
+  {
+   "key": "terrorism-and-homeland-security",
+   "label": "Terrorism and homeland security",
+   "category": "Foreign Policy and National Security",
+   "include": "Counterterrorism, homeland security programs, critical infrastructure protection.",
+   "not_this": "Border control (border-security).",
+   "origin": "new-2026-11-30",
+   "evidence": "CRS 'Terrorism' 1,381, 'Homeland security' 498",
+   "category_id": "f41cef76-e438-4a0a-a9f3-13beba247f73"
+  },
+  {
+   "key": "arms-control",
+   "label": "Nuclear weapons and arms control",
+   "category": "Foreign Policy and National Security",
+   "include": "Nuclear, chemical and biological weapons, nonproliferation and arms-control agreements.",
+   "not_this": "Arms sales to a named ally (israel-military-aid).",
+   "origin": "new-2026-11-30",
+   "evidence": "CRS 'Arms control and nonproliferation' 814, 'Nuclear weapons' 388",
+   "category_id": "f41cef76-e438-4a0a-a9f3-13beba247f73"
+  },
+  {
+   "key": "intelligence-and-surveillance",
+   "label": "Intelligence and government surveillance",
+   "category": "Foreign Policy and National Security",
+   "include": "Intelligence agencies, government surveillance programs, classified information.",
+   "not_this": "Private companies' use of data (data-privacy).",
+   "origin": "new-2026-11-30",
+   "evidence": "CRS 'Intelligence activities, surveillance, classified information' 961",
+   "category_id": "f41cef76-e438-4a0a-a9f3-13beba247f73"
+  },
+  {
+   "key": "government-workforce",
+   "label": "Government employees",
+   "category": "Governance, Democracy, and Institutional Reform",
+   "include": "Pay, pensions, benefits, hiring and personnel rules for public employees, including salary ordinances.",
+   "not_this": "Teachers (teacher-workforce); police and fire staffing (public-safety-approach).",
+   "origin": "new-2026-11-30",
+   "evidence": "CRS 'Government employee pay, benefits, personnel management' 4,627; sample: Wisconsin rehired annuitants, Bloomington salary ordinances, Kansas KPERS",
+   "category_id": "6e958103-8877-4421-9279-39e96e00e6f9"
+  },
+  {
+   "key": "ethics-and-transparency",
+   "label": "Government ethics and open records",
+   "category": "Governance, Democracy, and Institutional Reform",
+   "include": "Ethics rules, conflicts of interest, lobbying, open-records and open-meetings law.",
+   "not_this": "Campaign money (campaign-finance).",
+   "origin": "new-2026-11-30",
+   "evidence": "CRS 'Government ethics and transparency' 1,816, 'Public participation and lobbying' 526; sample: KORA exception, personnel data disclosure limits",
+   "category_id": "6e958103-8877-4421-9279-39e96e00e6f9"
+  },
+  {
+   "key": "election-administration",
+   "label": "Running elections",
+   "category": "Governance, Democracy, and Institutional Reform",
+   "include": "Election dates, polling places, election workers, ballots and counting procedures, election security.",
+   "not_this": "Who may vote (voting-rights); voting method such as ranked choice (ranked-choice-voting).",
+   "origin": "new-2026-11-30",
+   "evidence": "CRS 'Elections, voting, political campaign regulation' 1,915, 'Election administration' 123; sample: Election Worker and Polling Place Protection Act, presidential primary in May",
+   "category_id": "6e958103-8877-4421-9279-39e96e00e6f9"
+  },
+  {
+   "key": "direct-democracy",
+   "label": "Ballot initiatives and referendums",
+   "category": "Governance, Democracy, and Institutional Reform",
+   "include": "Rules for citizen initiatives, referendums, recalls and ballot measures.",
+   "not_this": null,
+   "origin": "new-2026-11-30",
+   "evidence": "sample: Initiatives and referendums",
+   "category_id": "6e958103-8877-4421-9279-39e96e00e6f9"
+  },
+  {
+   "key": "legislative-operations",
+   "label": "Legislative operations",
+   "category": "Governance, Democracy, and Institutional Reform",
+   "include": "How a legislature or council runs itself: rules, members' pay, sessions, staff, legislative oversight powers.",
+   "not_this": null,
+   "origin": "new-2026-11-30",
+   "evidence": "CRS 'Members of Congress' 2,402, 'Congressional operations' 918; sample: Youth records inspection by legislators",
+   "category_id": "6e958103-8877-4421-9279-39e96e00e6f9"
+  },
+  {
+   "key": "government-structure",
+   "label": "Government structure and powers",
+   "category": "Governance, Democracy, and Institutional Reform",
+   "include": "Creating, merging or reorganizing agencies and offices; powers of state and local governments; interlocal agreements; postal and public services administration.",
+   "not_this": null,
+   "origin": "new-2026-11-30",
+   "evidence": "CRS 'Executive reorganization' 597; sample: Bloomington Title 2 administration, Postal Service suspension website",
+   "category_id": "6e958103-8877-4421-9279-39e96e00e6f9"
+  },
+  {
+   "key": "public-debt-and-budget-rules",
+   "label": "Public debt and budget rules",
+   "category": "Governance, Democracy, and Institutional Reform",
+   "include": "Government borrowing, bonds and debt limits in general, balanced-budget rules, the budget process itself.",
+   "not_this": "Tax rates and whole budgets (taxes); a bond for a named purpose (that purpose).",
+   "origin": "new-2026-11-30",
+   "evidence": "CRS 'Budget process' 1,078",
+   "category_id": "6e958103-8877-4421-9279-39e96e00e6f9"
+  },
+  {
+   "key": "mental-health-and-addiction",
+   "label": "Mental health and addiction",
+   "category": "Healthcare and Social Safety Nets",
+   "include": "Mental and behavioral health services, substance-use treatment, overdose prevention, opioid settlement spending.",
+   "not_this": null,
+   "origin": "new-2026-11-30",
+   "evidence": "CRS 'Mental health' 1,739, 'Drug, alcohol, tobacco use' 1,948; sample: opioid settlement outreach, evidence-based behavioral health",
+   "category_id": "b670be8a-ff95-4d89-9a1d-14d1fb2b5b5b"
+  },
+  {
+   "key": "public-health",
+   "label": "Public health",
+   "category": "Healthcare and Social Safety Nets",
+   "include": "Disease prevention and control, vaccination, tobacco and vaping rules, health departments and labs, health monitoring.",
+   "not_this": null,
+   "origin": "new-2026-11-30",
+   "evidence": "CRS 'Infectious and parasitic diseases' 2,316, 'Health promotion and preventive care' 3,210, 'Immunology and vaccination' 593; sample: Tobacco to 21, mosquito control lab, wastewater drug testing",
+   "category_id": "b670be8a-ff95-4d89-9a1d-14d1fb2b5b5b"
+  },
+  {
+   "key": "prescription-drugs",
+   "label": "Prescription drugs and medical products",
+   "category": "Healthcare and Social Safety Nets",
+   "include": "Drug prices, drug approval and safety, medical devices, pharmacies.",
+   "not_this": null,
+   "origin": "new-2026-11-30",
+   "evidence": "CRS 'Prescription drugs' 1,274, 'Drug safety, medical device, and laboratory regulation' 1,175; sample: FD&C emerging signals notification",
+   "category_id": "b670be8a-ff95-4d89-9a1d-14d1fb2b5b5b"
+  },
+  {
+   "key": "health-workforce",
+   "label": "Health professionals and facilities",
+   "category": "Healthcare and Social Safety Nets",
+   "include": "Licensing and scope of practice for health professions, hospitals and clinics, medical education.",
+   "not_this": "Insurance coverage (healthcare).",
+   "origin": "new-2026-11-30",
+   "evidence": "CRS 'Health personnel' 3,183, 'Health facilities and institutions' 2,176; sample: health occupations boards veteran notation",
+   "category_id": "b670be8a-ff95-4d89-9a1d-14d1fb2b5b5b"
+  },
+  {
+   "key": "food-assistance",
+   "label": "Food assistance",
+   "category": "Healthcare and Social Safety Nets",
+   "include": "SNAP, WIC, food banks and other food aid.",
+   "not_this": "School meals (school-operations).",
+   "origin": "new-2026-11-30",
+   "evidence": "CRS 'Food assistance and relief' 1,000; sample: State Nutrition Assistance Flexibility Act",
+   "category_id": "b670be8a-ff95-4d89-9a1d-14d1fb2b5b5b"
+  },
+  {
+   "key": "welfare-and-cash-assistance",
+   "label": "Welfare and anti-poverty programs",
+   "category": "Healthcare and Social Safety Nets",
+   "include": "Cash assistance, TANF, anti-poverty programs, energy assistance, community action agencies.",
+   "not_this": null,
+   "origin": "new-2026-11-30",
+   "evidence": "CRS 'Poverty and welfare assistance' 1,314, 'Social Welfare' 1,456; sample: Community Economic Opportunity Act, ARPA community investment plan",
+   "category_id": "b670be8a-ff95-4d89-9a1d-14d1fb2b5b5b"
+  },
+  {
+   "key": "child-welfare",
+   "label": "Child welfare and foster care",
+   "category": "Healthcare and Social Safety Nets",
+   "include": "Child protective services, foster care, adoption, family services.",
+   "not_this": null,
+   "origin": "new-2026-11-30",
+   "evidence": "CRS 'Adoption and foster care' 977, 'Child welfare' 277",
+   "category_id": "b670be8a-ff95-4d89-9a1d-14d1fb2b5b5b"
+  },
+  {
+   "key": "disability-and-elder-services",
+   "label": "Disability and elder care services",
+   "category": "Healthcare and Social Safety Nets",
+   "include": "Long-term care, home care, nursing homes, services for older adults and people with disabilities, elder abuse prevention.",
+   "not_this": "Disability rights and accessibility (disability-rights).",
+   "origin": "new-2026-11-30",
+   "evidence": "CRS 'Long-term, rehabilitative, and terminal care' 802, 'Disability assistance' 1,103; sample: Elder Justice Act",
+   "category_id": "b670be8a-ff95-4d89-9a1d-14d1fb2b5b5b"
+  },
+  {
+   "key": "reproductive-health",
+   "label": "Maternal and reproductive health",
+   "category": "Healthcare and Social Safety Nets",
+   "include": "Maternal health care, contraception and family planning, fertility services other than IVF limits.",
+   "not_this": "Abortion and IVF limits (abortion).",
+   "origin": "new-2026-11-30",
+   "evidence": "CRS 'Sex and reproductive health' 440, 'Family planning and birth control' 387, 'Women's health' 908",
+   "category_id": "b670be8a-ff95-4d89-9a1d-14d1fb2b5b5b"
+  },
+  {
+   "key": "civil-law-and-liability",
+   "label": "Lawsuits and civil liability",
+   "category": "Judicial & Legal",
+   "include": "Who can sue whom and for what: tort law, liability shields, damages, arbitration.",
+   "not_this": null,
+   "origin": "new-2026-11-30",
+   "evidence": "CRS 'Civil actions and liability' 6,723, 'Damages' 390, 'Alternative dispute resolution' 525",
+   "category_id": "e5d26154-d308-48a9-9a25-21d41d19a44f"
+  },
+  {
+   "key": "courts-and-procedure",
+   "label": "Courts and legal procedure",
+   "category": "Judicial & Legal",
+   "include": "Court organization, judgeships, jurisdiction, rules of evidence and procedure, grand juries, statutes of limitation, service of process.",
+   "not_this": "Fees and legal aid (judicial-access-to-justice); court openness (judicial-transparency).",
+   "origin": "new-2026-11-30",
+   "evidence": "CRS 'Evidence and witnesses' 1,513, 'Judicial procedure' 677; sample: grand jury record access, DNA felony time limits, mens rea reform, service under protection-from-abuse act",
+   "category_id": "e5d26154-d308-48a9-9a25-21d41d19a44f"
+  },
+  {
+   "key": "family-law",
+   "label": "Family law",
+   "category": "Judicial & Legal",
+   "include": "Marriage and divorce rules, custody, child support, guardianship.",
+   "not_this": "Same-sex marriage recognition (same-sex-marriage).",
+   "origin": "new-2026-11-30",
+   "evidence": "CRS 'Separation, divorce, custody, support' 142; sample: irretrievable-breakdown divorce",
+   "category_id": "e5d26154-d308-48a9-9a25-21d41d19a44f"
+  },
+  {
+   "key": "crime-victims",
+   "label": "Crime victims",
+   "category": "Judicial & Legal",
+   "include": "Victims' rights, victim compensation and services.",
+   "not_this": null,
+   "origin": "new-2026-11-30",
+   "evidence": "CRS 'Compensation for victims of crime' 149; sample: MI crime victim compensation for pet expenses",
+   "category_id": "e5d26154-d308-48a9-9a25-21d41d19a44f"
+  },
+  {
+   "key": "juvenile-justice",
+   "label": "Juvenile justice",
+   "category": "Judicial & Legal",
+   "include": "How the justice system treats minors: juvenile courts, youth records, youth detention.",
+   "not_this": null,
+   "origin": "new-2026-11-30",
+   "evidence": "CRS 'Juvenile crime and gang violence' 262; sample: youth records",
+   "category_id": "e5d26154-d308-48a9-9a25-21d41d19a44f"
+  },
+  {
+   "key": "emergency-management",
+   "label": "Emergencies and disasters",
+   "category": "Public Safety and Law Enforcement",
+   "include": "Disaster preparedness, emergency management agencies, hazard mitigation plans, emergency alerts, disaster relief.",
+   "not_this": null,
+   "origin": "new-2026-11-30",
+   "evidence": "CRS 'Emergency Management' 1,564, 'Disaster relief and insurance' 1,752; sample: Monroe County hazard mitigation plan, severe weather alerts, MN local emergency management, Rogers emergency operations center",
+   "category_id": "699a14d1-fc6d-48ac-b3dc-492f3f59ec6c"
+  },
+  {
+   "key": "fire-and-ems",
+   "label": "Firefighters and emergency medical services",
+   "category": "Public Safety and Law Enforcement",
+   "include": "Fire departments, fire prevention, EMS and ambulance services, 911 systems, first-responder benefits.",
+   "not_this": "Police (public-safety-approach).",
+   "origin": "new-2026-11-30",
+   "evidence": "CRS 'Fires' 1,125, 'Emergency medical services and trauma care' 3,978, 'First responders' 846; sample: Lifting Up Our First Responders Act, line-of-duty compensation",
+   "category_id": "699a14d1-fc6d-48ac-b3dc-492f3f59ec6c"
+  },
+  {
+   "key": "traffic-and-vehicles",
+   "label": "Traffic safety and vehicles",
+   "category": "Public Safety and Law Enforcement",
+   "include": "Traffic laws, road safety goals, speed limits, driver's licences, vehicle registration and equipment.",
+   "not_this": "Road and transit funding (transportation-priorities).",
+   "origin": "new-2026-11-30",
+   "evidence": "CRS 'Motor vehicles' 1,292, 'Transportation safety and security' 1,455; sample: Bloomington turns on red and traffic code, Vision Zero goal, school-zone speed, passing stopped vehicles, military honoree registration fees",
+   "category_id": "699a14d1-fc6d-48ac-b3dc-492f3f59ec6c"
+  },
+  {
+   "key": "domestic-and-sexual-violence",
+   "label": "Domestic violence and sexual assault",
+   "category": "Public Safety and Law Enforcement",
+   "include": "Domestic violence, protection orders, sexual assault, stalking and harassment.",
+   "not_this": null,
+   "origin": "new-2026-11-30",
+   "evidence": "CRS 'Domestic violence and child abuse' 854, 'Crimes against women' 781, 'Sex offenses' 574; sample: electronic monitoring for protection-order violators",
+   "category_id": "699a14d1-fc6d-48ac-b3dc-492f3f59ec6c"
+  },
+  {
+   "key": "crimes-against-children",
+   "label": "Crimes against children",
+   "category": "Public Safety and Law Enforcement",
+   "include": "Child abuse, child sexual exploitation, online enticement of minors.",
+   "not_this": "Foster care and child protective services (child-welfare).",
+   "origin": "new-2026-11-30",
+   "evidence": "CRS 'Crimes against children' 878; sample: enticement of children online, Carla Walker Act",
+   "category_id": "699a14d1-fc6d-48ac-b3dc-492f3f59ec6c"
+  },
+  {
+   "key": "drug-enforcement",
+   "label": "Drug crimes and enforcement",
+   "category": "Public Safety and Law Enforcement",
+   "include": "Drug trafficking, controlled-substance scheduling and penalties, drug enforcement agencies.",
+   "not_this": "Cannabis (cannabis-policy); treatment (mental-health-and-addiction).",
+   "origin": "new-2026-11-30",
+   "evidence": "CRS 'Drug trafficking and controlled substances' 1,741; sample: Ensuring Patient Access and Effective Drug Enforcement Act",
+   "category_id": "699a14d1-fc6d-48ac-b3dc-492f3f59ec6c"
+  },
+  {
+   "key": "fraud-and-financial-crime",
+   "label": "Fraud and financial crime",
+   "category": "Public Safety and Law Enforcement",
+   "include": "Fraud, scams, money laundering, identity fraud as crimes.",
+   "not_this": "Cybersecurity of systems (cybersecurity).",
+   "origin": "new-2026-11-30",
+   "evidence": "CRS 'Fraud offenses and financial crimes' 2,073",
+   "category_id": "699a14d1-fc6d-48ac-b3dc-492f3f59ec6c"
+  },
+  {
+   "key": "alcohol-regulation",
+   "label": "Alcohol",
+   "category": "Public Safety and Law Enforcement",
+   "include": "Alcohol sales, licences, drinking age, drunk driving.",
+   "not_this": null,
+   "origin": "new-2026-11-30",
+   "evidence": "CRS 'Alcoholic beverages' 197",
+   "category_id": "699a14d1-fc6d-48ac-b3dc-492f3f59ec6c"
+  },
+  {
+   "key": "code-enforcement",
+   "label": "Building codes and nuisance rules",
+   "category": "Public Safety and Law Enforcement",
+   "include": "Building and fire codes, property maintenance, nuisance, noise and false-alarm ordinances.",
+   "not_this": "Zoning of what may be built (residential-zoning).",
+   "origin": "new-2026-11-30",
+   "evidence": "sample: Bloomington false emergency alarms ordinance",
+   "category_id": "699a14d1-fc6d-48ac-b3dc-492f3f59ec6c"
+  },
+  {
+   "key": "data-privacy",
+   "label": "Data privacy",
+   "category": "Technology, Data, and Innovation",
+   "include": "Who may collect, use and share personal data: consumer data privacy, genetic data, location tracking, children's data.",
+   "not_this": "Government surveillance (intelligence-and-surveillance).",
+   "origin": "new-2026-11-30",
+   "evidence": "CRS 'Right of privacy' 813, 'Data collection, sharing, protection' 174; sample: VA consumer data privacy, consumer genetic testing, vehicle tracking devices",
+   "category_id": "b15168c7-19bb-44a2-b462-4e75b2d9cf8c"
+  },
+  {
+   "key": "cybersecurity",
+   "label": "Cybersecurity",
+   "category": "Technology, Data, and Innovation",
+   "include": "Security of computer systems and networks, data breaches, identity theft prevention.",
+   "not_this": null,
+   "origin": "new-2026-11-30",
+   "evidence": "CRS 'Computer security and identity theft' 1,971",
+   "category_id": "b15168c7-19bb-44a2-b462-4e75b2d9cf8c"
+  },
+  {
+   "key": "broadband-and-telecom",
+   "label": "Broadband and telecommunications",
+   "category": "Technology, Data, and Innovation",
+   "include": "Internet access and broadband buildout, phone service, broadcasting, the FCC.",
+   "not_this": null,
+   "origin": "new-2026-11-30",
+   "evidence": "CRS 'Internet and video services' 1,745, 'Telephone and wireless communication' 997, 'Broadband' 134; sample: Wi-Fi on school buses",
+   "category_id": "b15168c7-19bb-44a2-b462-4e75b2d9cf8c"
+  },
+  {
+   "key": "science-and-research",
+   "label": "Science, research and space",
+   "category": "Technology, Data, and Innovation",
+   "include": "Public research funding and agencies, technology transfer, space programs.",
+   "not_this": "Medical research (public-health or prescription-drugs).",
+   "origin": "new-2026-11-30",
+   "evidence": "CRS 'Technology transfer' 230, 'Space flight and exploration' 207; sample: Hawaii Technology Development Corporation",
+   "category_id": "b15168c7-19bb-44a2-b462-4e75b2d9cf8c"
+  }
+ ],
+ "compass_topic_to_subjects": {
+  "border-security": [
+   "border-security"
+  ],
+  "civil-rights": [
+   "civil-rights"
+  ],
+  "deportation": [
+   "deportation"
+  ],
+  "local-immigration": [
+   "local-immigration"
+  ],
+  "same-sex-marriage": [
+   "same-sex-marriage"
+  ],
+  "trans-athletes": [
+   "trans-athletes"
+  ],
+  "education-equity-programs": [
+   "education-equity-programs"
+  ],
+  "education-gender-identity": [
+   "education-gender-identity"
+  ],
+  "religious-freedom": [
+   "religious-freedom"
+  ],
+  "abortion": [
+   "abortion"
+  ],
+  "homelessness": [
+   "homelessness"
+  ],
+  "economic-development": [
+   "economic-development"
+  ],
+  "growth-and-development": [
+   "growth-and-development"
+  ],
+  "housing": [
+   "housing"
+  ],
+  "minimum-wage": [
+   "minimum-wage"
+  ],
+  "rent-regulation": [
+   "rent-regulation"
+  ],
+  "residential-zoning": [
+   "residential-zoning"
+  ],
+  "tariffs": [
+   "tariffs"
+  ],
+  "taxes": [
+   "taxes"
+  ],
+  "childcare": [
+   "childcare"
+  ],
+  "social-security": [
+   "social-security"
+  ],
+  "data-centers": [
+   "data-centers"
+  ],
+  "education-charter-authorization": [
+   "education-charter-authorization"
+  ],
+  "education-curriculum": [
+   "education-curriculum"
+  ],
+  "education-library-books": [
+   "education-library-books"
+  ],
+  "education-school-budget": [
+   "education-school-budget"
+  ],
+  "climate-change": [
+   "climate-change"
+  ],
+  "fossil-fuels": [
+   "fossil-fuels"
+  ],
+  "local-environment": [
+   "local-environment"
+  ],
+  "transportation-priorities": [
+   "transportation-priorities"
+  ],
+  "defense-spending": [
+   "defense-spending"
+  ],
+  "israel-military-aid": [
+   "israel-military-aid"
+  ],
+  "military-intervention": [
+   "military-intervention"
+  ],
+  "ukraine-support": [
+   "ukraine-support"
+  ],
+  "2020-election": [
+   "2020-election"
+  ],
+  "campaign-finance": [
+   "campaign-finance"
+  ],
+  "ranked-choice-voting": [
+   "ranked-choice-voting"
+  ],
+  "redistricting": [
+   "redistricting"
+  ],
+  "voting-rights": [
+   "voting-rights"
+  ],
+  "school-vouchers": [
+   "school-vouchers"
+  ],
+  "misinformation": [
+   "misinformation"
+  ],
+  "healthcare": [
+   "healthcare"
+  ],
+  "homelessness-response": [
+   "homelessness-response"
+  ],
+  "medicare/aid": [
+   "medicare/aid"
+  ],
+  "judicial-access-to-justice": [
+   "judicial-access-to-justice"
+  ],
+  "judicial-criminal-justice": [
+   "judicial-criminal-justice"
+  ],
+  "judicial-transparency": [
+   "judicial-transparency"
+  ],
+  "cannabis-policy": [
+   "cannabis-policy"
+  ],
+  "city-sanitation": [
+   "city-sanitation"
+  ],
+  "gun-policy": [
+   "gun-policy"
+  ],
+  "judicial-police-accountability": [
+   "judicial-police-accountability"
+  ],
+  "public-safety-approach": [
+   "public-safety-approach"
+  ],
+  "education-school-police": [
+   "education-school-police"
+  ],
+  "jail-capacity": [
+   "jail-capacity"
+  ],
+  "ai-regulation": [
+   "ai-regulation"
+  ],
+  "education-ai": [
+   "education-ai"
+  ]
+ }
+}

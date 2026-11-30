@@ -151,12 +151,15 @@ topic's category Other box.
 - **Each later Compass change**: a mapping edit. Re-reading happens only when a new subject is added, and
   only for the items under the labels it splits.
 
-## Open decisions
+## Decisions (ruling 2026-11-30, Chris Andrews)
 
-1. Adopt C, with stance research pulling candidates by subject and by category Other box, and judging
-   them at research time against the topic version.
-2. Salary ordinances: "Government employees" (draft) or "no subject fits" (v2)?
-3. Add subjects now for the three re-read cases (gender identity in schools, immigrant eligibility for
-   benefits, short-term rentals) or wait until Compass asks?
-4. Before the full run: test 3's burden check in production, and a short human check of record-page
-   filters (ten politician-subject pairs, yes or no per item).
+1. **Adopt C**, with stance research pulling candidates by subject and by category Other box, and judging
+   them at research time against the topic version. Recorded in the design spec §9b.
+2. **Salary ordinances are "Government employees"** (`government-workforce`).
+3. **Add subjects now** for the uncovered cases. Two were added: `immigrant-benefits` and
+   `short-term-rentals`. Gender identity in schools was already a subject (`education-gender-identity`);
+   it failed only because the test held out each past topic's own subject. The approved list is
+   `subjects/subject-list.json` (v1, 130 subjects); the draft evaluated here is kept unchanged.
+
+Still to do before the full run: test 3's burden check in production, and a short human check of
+record-page filters (ten politician-subject pairs, yes or no per item).
