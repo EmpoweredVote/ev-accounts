@@ -80,7 +80,7 @@ export default function Signup() {
       completedOnboarding: meData.completed_onboarding ?? false,
     });
 
-    sessionStorage.setItem('admin_token', token);
+    // The token stays in memory (the auth store). Never browser storage: audit F6-04.
 
     if (redirectTarget) {
       window.location.href = redirectTarget;
