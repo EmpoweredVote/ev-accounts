@@ -1867,7 +1867,7 @@ jobs:
   # still runs when you think it does — this check will not tell you.
   frontends:
     # /admin (the deployed auth app) and /app had no CI at all, so a dependency bump there
-    # was never built before merge. Build both, and run admin's unit tests.
+    # was never built before merge. Build both, and run their unit tests.
     name: frontend build (${{ matrix.dir }})
     runs-on: ubuntu-latest
     needs: changes
@@ -1895,7 +1895,6 @@ jobs:
         run: npm run build
 
       - name: Unit tests
-        if: matrix.dir == 'admin'
         run: npm test
 
   ci-ok:
