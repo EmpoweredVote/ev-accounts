@@ -219,8 +219,10 @@ Evaluation: `2026-11-30-record-tagging-evaluation.md`. Subject list:
 - **Compass topics point at subjects** through a mapping table, one row per (topic, subject). A Compass
   change is a mapping edit. Which topics a level shows comes from `compass_topic_roles` at read time.
 - **The record page filters by subject, grouped by category.**
-- **Stance research** pulls a politician's items carrying any subject the topic points at, plus their items
-  in the topic's category Other box, and judges each against the question text at research time. The link
+- **Stance research** pulls a politician's items carrying any subject the topic points at, and judges each
+  against the question text at research time. The category Other box is added only on request: check 1
+  (2026-11-30) found it made candidate lists about 15 times too long, because every topic in a category shares
+  it. To keep whole-area bills findable, the omnibus coding rule also tags the subjects a summary names. The link
   records the topic version it was judged against (ADR 0006), so only a substantive revision makes it stale.
 - **Federal:** Congress terms map to subjects in `record_subject_map`; still no bulk model coding. Judging
   one politician's federal items at research time is allowed (the 2026-11-29 ruling was about bulk cost).

@@ -25,6 +25,13 @@ These two were not run in the evaluation. Both need production or a person, so t
    `politician_id` only (its index leads with it); `EXPLAIN` first; no unfiltered aggregate (root `CLAUDE.md`).
    **Pass mark, set now:** median at most 40 candidates per (politician, topic). Above that, stance research
    needs a pre-filter before judging, and §7 below gains a step.
+   **Result, 2026-11-30** (`backend/data/record-topics/subjects/checks/2026-11-candidate-count.md`): federal
+   median 600 (FAIL), state 33 on 29% of items, projected about 80 (expected FAIL), city 7 (PASS). Nearly all of
+   it was the category Other box, which every topic in a category shares (Steny Hoyer: the same 2,042 items for
+   five democracy topics). Topic-tagged candidates alone: median 0 federal (no topic tags yet), 1 state, 0 city;
+   largest 99 (Shelby Slawson, taxes). **Changes made in response** (ruling 2026-11-30, Chris Andrews): §7 drops
+   the Other box from the default candidate list; coding rule 9 (omnibus) now also tags the subjects a summary
+   names; federal candidates wait for §4; the check is re-run on real subject tags in §5 with a second measure.
 2. **Human check of filters.** Ten (politician, subject) pairs, one yes or no per item: "is this item about
    this subject?" Built as a private review page from the gold sample until real subject tags exist; repeated
    on real tags after §4. Report the share of shown items that were wrong and the share of right items missing.
@@ -94,7 +101,8 @@ replaces the one on hold; apply `confirmed` rows only. Federal items still never
 ## 5. Re-read and resume (operator's Mac, CLI, main login)
 
 1. Score the coding prompt on the 300-item gold sample through the real CLI path (`recode-gold-sample.ts`,
-   batch 20), Haiku and Opus. **Pass mark, set now:** exact Haiku-Opus agreement at least 0.78. The evaluation
+   batch 20), Haiku and Opus. This is also the first measurement of the revised omnibus rule (rule 9), which the
+   evaluation did not test. **Pass mark, set now:** exact Haiku-Opus agreement at least 0.78. The evaluation
    measured 0.817 through subagents in batches of 75 and 0.797 for v2 through the CLI; 0.78 allows for the
    difference in how they were run. If `--effort low` is wanted, score it on the same 300 first.
 2. Queue the category-only state and council items (reason `subject-list-v1`, about 27,000) and run.
@@ -102,6 +110,12 @@ replaces the one on hold; apply `confirmed` rows only. Federal items still never
 4. Every run prints counts per method, level, status and subject; a run that tagged nothing must say so.
 5. After the first run, check `extensions.pg_stat_statements` for the job's reads.
 6. Repeat the human filter check (§0.2) on real tags, then set `status = 'published'`.
+7. Re-run check 1 (§0.1) on real subject tags, with the §7 candidate rule, for federal (after §4) and state.
+   Same 20 people. Two measures, pass marks set now:
+   - median candidates per (politician, topic) at most 40;
+   - **distinct (item, topic) pairs to judge** across all 20 people, reported per level. A judgement is cached per
+     (item, topic version) and reused for everyone who voted on that item, so this, not the per-person list, is
+     what judging costs. No pass mark: it is reported so the cost of a season's judging can be priced.
 
 ## 6. Adding a subject later
 
@@ -113,8 +127,18 @@ trigger in §2a enforces it).
 ## 7. Stance research
 
 - `candidate-record-items.ts --politician <id> --topic <key> --season open|draft|<uuid>`: lists the politician's
-  voted and sponsored items carrying any subject the topic points at, plus their items in the topic's category
-  Other box, with any cached `bill_question_links` verdict for the topic version the season serves.
+  voted and sponsored items carrying any subject the topic points at, with any cached `bill_question_links`
+  verdict for the topic version the season serves.
+  - **The category Other box is not in the default list** (check 1: it is shared by every topic in the category
+    and made the lists 15 times too long). `--widen` adds it on purpose, for a politician with too few
+    candidates; its items are listed after the subject-tagged ones and marked as such.
+  - Over 40 candidates: sort by how recent the item is and whether it reached a recorded vote, and show the
+    count left out. Nothing is dropped silently.
+  - **Federal:** refuse federal candidates until §4 has put subjects on federal items; until then federal
+    research uses its existing sources.
+  - **Speed:** run the council arm (votes joined to `legislative_roll_calls`) only for council members, or drive
+    it from `legislative_roll_calls`. Check 1 showed it forces a read of every vote row the person has, because
+    `roll_call_id` is not in `idx_leg_vote`.
 - The judging step writes `bill_question_links` for items with no verdict at that version. A link reached under
   an older version shows as stale and is judged again only when used.
 - Wire it into `research-stances` and `season-topic-prep` Stage 5 as a source of candidates. The researcher
