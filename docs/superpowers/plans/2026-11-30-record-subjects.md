@@ -28,6 +28,8 @@ These two were not run in the evaluation. Both need production or a person, so t
 2. **Human check of filters.** Ten (politician, subject) pairs, one yes or no per item: "is this item about
    this subject?" Built as a private review page from the gold sample until real subject tags exist; repeated
    on real tags after §4. Report the share of shown items that were wrong and the share of right items missing.
+   Until subjects exist it uses today's tags on the 56 carried subjects, which keep their keys. **Pass marks, set
+   now:** precision at least 0.90 (the number agreed in spec §7) and recall at least 0.80.
 
 ## 1. Merge order
 
