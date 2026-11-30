@@ -20,6 +20,9 @@ import path from 'node:path';
 /** Codes several bills in one call. Returns one JSON answer string per input, or an Error for that bill. */
 export type BatchCall = (system: string, schema: Record<string, unknown>, users: string[]) => Promise<Array<string | Error>>;
 
+/** The plan's usage limit (HTTP 429 from the CLI). The job stops at the first one instead of failing every batch. */
+export class UsageLimitError extends Error {}
+
 /** Running totals for this process, printed by scripts/record-topics/run.ts so a run's cost to the plan is visible. */
 export const cliUsage = { calls: 0, inputTokens: 0, cacheReadTokens: 0, cacheWriteTokens: 0, outputTokens: 0, listPriceUsd: 0 };
 
@@ -79,7 +82,12 @@ function runCli(args: string[], input: string, timeoutMs: number): Promise<strin
     child.on('error', (e) => { clearTimeout(timer); reject(e); });
     child.on('close', (code) => {
       clearTimeout(timer);
-      if (code !== 0) reject(new Error(`claude -p exited ${code}: ${(err || out).slice(0, 300)}`));
+      if (code !== 0) {
+        let limit = false;
+        try { const j = JSON.parse(out); limit = j.api_error_status === 429 || /hit your .*limit/i.test(String(j.result)); } catch { /* not JSON */ }
+        if (limit) reject(new UsageLimitError(`usage limit: ${(() => { try { return String(JSON.parse(out).result); } catch { return out; } })().slice(0, 200)}`));
+        else reject(new Error(`claude -p exited ${code}: ${(err || out).slice(0, 300)}`));
+      }
       else resolve(out);
     });
     child.stdin.end(input);
@@ -101,7 +109,7 @@ export function claudeCliBatchCall(model: string, timeoutMs = 300_000): BatchCal
       '--json-schema', JSON.stringify(batchSchema(schema)),
     ], batchPrompt(users), timeoutMs);
     const j = JSON.parse(out) as {
-      is_error?: boolean; result?: string; structured_output?: unknown; total_cost_usd?: number;
+      is_error?: boolean; result?: string; api_error_status?: number; structured_output?: unknown; total_cost_usd?: number;
       usage?: { input_tokens?: number; cache_read_input_tokens?: number; cache_creation_input_tokens?: number; output_tokens?: number };
     };
     cliUsage.calls++;
@@ -110,6 +118,7 @@ export function claudeCliBatchCall(model: string, timeoutMs = 300_000): BatchCal
     cliUsage.cacheWriteTokens += j.usage?.cache_creation_input_tokens ?? 0;
     cliUsage.outputTokens += j.usage?.output_tokens ?? 0;
     cliUsage.listPriceUsd += j.total_cost_usd ?? 0;
+    if (j.is_error && j.api_error_status === 429) throw new UsageLimitError(`usage limit: ${String(j.result).slice(0, 200)}`);
     if (j.is_error) throw new Error(`claude -p error: ${String(j.result).slice(0, 300)}`);
     return splitBatchAnswer(j.structured_output, users.length);
   };

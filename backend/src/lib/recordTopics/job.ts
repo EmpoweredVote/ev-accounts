@@ -25,7 +25,7 @@ import {
   type BillInput, type Codebook, type DerivedTags,
 } from './codebook.js';
 import { deriveFromSubjects, indexMap, type MapRow } from './subjectMap.js';
-import { claudeCliBatchCall, type BatchCall } from './cliCall.js';
+import { claudeCliBatchCall, UsageLimitError, type BatchCall } from './cliCall.js';
 
 const log = (m: string) => console.log(`[record-topics] ${m}`);
 const PAGE = 500;
@@ -59,6 +59,8 @@ export interface RecordTopicsResult {
   noTopic: number;
   left: number;
   modelErrors: number;
+  /** Set when the CLI caller hit the plan's usage limit; the run stopped early and the rest stays queued. */
+  usageLimit?: string;
 }
 
 export type ModelCall = (system: string, schema: Record<string, unknown>, user: string) => Promise<string>;
@@ -268,9 +270,13 @@ export async function runRecordTopics(opts: RunOptions = {}): Promise<RecordTopi
       const batches: Array<typeof forModel> = [];
       for (let i = 0; i < forModel.length; i += batchSize) batches.push(forModel.slice(i, i + batchSize));
       const out = await mapLimit(batches, concurrency, async (batch) => {
+        if (res.usageLimit) return batch.map(() => null); // stopped: leave these queued, count no error
         let raw: Array<string | Error>;
         try { raw = await batchCall(system, schema, batch.map(({ bill }) => renderBill(bill))); }
-        catch (err) { return batch.map(({ bill }) => fail(bill, err)); }
+        catch (err) {
+          if (err instanceof UsageLimitError) { res.usageLimit ??= err.message; log(err.message); return batch.map(() => null); }
+          return batch.map(({ bill }) => fail(bill, err));
+        }
         return batch.map(({ bill, hash }, i) => {
           try {
             if (raw[i] instanceof Error) throw raw[i];
@@ -300,6 +306,7 @@ export async function runRecordTopics(opts: RunOptions = {}): Promise<RecordTopi
       else res.noTopic++;
     }
     if (!dryRun) await writePage(done, dequeue);
+    if (res.usageLimit) { log('stopping: usage limit reached; the rest stays queued'); break; }
     log(`page done: ${res.seen} seen, ${res.bySubjectMap} subject-map, ${res.byModel} model, ${res.unchanged} unchanged, ${res.left} left`);
   }
 
@@ -307,7 +314,7 @@ export async function runRecordTopics(opts: RunOptions = {}): Promise<RecordTopi
     + `(${publishModel ? 'published' : 'held'}); unchanged ${res.unchanged}; ceremonial ${res.ceremonial}; `
     + `with tags ${res.withTags}; no topic ${res.noTopic}; left in queue ${res.left}; model errors ${res.modelErrors}`);
   // Fail loudly (job health sees it) when the model was tried and nothing came back.
-  if (res.modelErrors > 0 && res.byModel === 0) {
+  if (res.modelErrors > 0 && res.byModel === 0 && !res.usageLimit) {
     throw new Error(`record-topics: every model call failed (${res.modelErrors}); bills stay queued`);
   }
   return res;
