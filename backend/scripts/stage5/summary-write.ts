@@ -5,18 +5,21 @@
  *
  *   npx tsx scripts/stage5/summary-write.ts --profile <stage5>/topic-profile.json --batch <name> [--apply --yes "<runner's words>"]
  *
- * The check set for each summary is `<batch>/checks.jsonl` (the GPT and Gemini checks) plus one JSON file per Claude
- * checker in `<batch>/claude-checks/` (an object or an array; a missing `checker` is filled with "claude-subagent" and a missing `at` with the file's mtime; each must pass SummaryCheckSchema and be family
- * 'claude'). Required families: claude, gpt, gemini (`summaryVerdict`). Before a summary is trusted, its text is
- * re-hashed with `shownSha256`; a stored sha256 that differs refuses the row. Every check, of every family, must give
- * a verdict on every sentence: a check that skips sentence k is a failed check ("claude check skipped sentence k").
- * The code file (`<stage5>/codes/<politician_id>.json`) is re-read: a row whose code outcome, seat value or file sha256
- * differs from what summary-assemble recorded is held ("code changed since check").
+ * The check set for each summary is one JSON file per Claude check in `<batch>/claude-checks/` (an object or an array;
+ * a missing `checker` is filled with "claude-subagent:<file name>" and a missing `at` with the file's mtime; each must
+ * pass SummaryCheckSchema and be family 'claude'), plus `<batch>/checks.jsonl` if present (old GPT and Gemini checks).
+ * Required: two Claude checks with different checker names, both passing (`REQUIRED`, `missingChecks`); summary-assemble
+ * writes their prompts as `checker/<id>.md` (-> `<id>.1.json`) and `checker/<id>.2.md` (-> `<id>.2.json`). Any failed
+ * sentence of any check present holds the summary; a Claude fail makes it `failed`. Before a summary is trusted, its
+ * text is re-hashed with `shownSha256`; a stored sha256 that differs refuses the row. Every check, of every family,
+ * must give a verdict on every sentence: a check that skips sentence k is a failed check ("claude check skipped
+ * sentence k"). The code file (`<stage5>/codes/<politician_id>.json`) is re-read: a row whose code outcome, seat value
+ * or file sha256 differs from what summary-assemble recorded is held ("code changed since check").
  *
  * Dry run (default): writes PREVIEW.md (table, then each passed summary with numbered sources) and held.md (each held
- * or failed person, every failing sentence, every checker's reason) and prints the all-pass rate (all three checks
- * present and passing) and, per outside family, its verdict agreement with Claude (summaries checked by both whose
- * summary-level pass/fail matches). PREVIEW.md carries both. No writes.
+ * or failed person, every failing sentence, every checker's reason) and prints the all-pass rate (both Claude checks
+ * present and passing, no other check failing) and how often the two Claude checks agree (summary-level pass/fail),
+ * plus each outside family's agreement with Claude where it checked anything. PREVIEW.md carries both. No writes.
  * Apply: needs `--yes` with the runner's words; the season must be the draft one (assertDraftSeason). In ONE
  * transaction: SELECT each passed person's current reasoning/sources, append them to `old-context.jsonl`, then
  * `UPDATE ... WHERE politician_id, topic_id, season_id`. An UPDATE only: a person with no context row in the season is
@@ -29,13 +32,18 @@ import { fileURLToPath } from 'node:url';
 import { assertDraftSeason } from '../lib/stage5Write.js';
 import { shownSha256 } from '../lib/stage5QuoteCheck.js';
 import { resolveSeasonTarget } from '../lib/seasonTarget.js';
-import { SummaryCheckSchema, agreementRate, summaryVerdict, type SummaryCheck } from '../lib/stage5Summary.js';
+import { SummaryCheckSchema, agreementRate, missingChecks, summaryVerdict, type SummaryCheck } from '../lib/stage5Summary.js';
 import { parseArgs } from './coder-io.js';
 import { readCodeRecord, type CodeRecord } from './summary-assemble.js';
 
 type Query = (sql: string, params?: unknown[]) => Promise<{ rows: any[]; rowCount?: number | null }>;
 type Family = SummaryCheck['family'];
-export const REQUIRED: Family[] = ['claude', 'gpt', 'gemini'];
+/**
+ * Two independent Claude checks on the same text, both passing (runner, 2026-12-01: "do two claude checks instead").
+ * A family named twice needs two checks with different `checker` names (`missingChecks`). GPT and Gemini checks in
+ * checks.jsonl are still read: any fail there holds the summary, but neither is required.
+ */
+export const REQUIRED: Family[] = ['claude', 'claude'];
 
 export interface SummaryRow {
   politician_id: string; topic_key: string; text: string; sha256: string; sources: string[]; cites: string[][]; sentences?: string[];
@@ -45,7 +53,7 @@ export interface SummaryRow {
 /** The code file as it is now, for one person. */
 export type CodeLookup = (politicianId: string) => CodeRecord | { error: string };
 type OutsideFamily = Exclude<Family, 'claude'>;
-export type FamilyAgreement = Record<OutsideFamily, { agree: number; both: number }>;
+export type FamilyAgreement = Record<Family, { agree: number; both: number }>;
 interface PersonRow { politician_id: string; name?: string; outcome?: string }
 export interface Batch { dir: string; summaries: SummaryRow[]; checks: SummaryCheck[]; people: Map<string, PersonRow>; problems: string[] }
 export interface Evaluated {
@@ -83,10 +91,13 @@ export function loadBatch(dir: string): Batch {
       let v: unknown;
       try { v = JSON.parse(readFileSync(join(cdir, f), 'utf8')); } catch { problems.push(`claude-checks/${f}: not JSON`); continue; }
       // The checker template gives no `checker` or `at`; fill those two (never `family`) before validating.
+      // A missing `checker` is named after the file (and the item, in an array), so two files count as two checks.
       const mtime = statSync(join(cdir, f)).mtime.toISOString();
-      for (const raw of Array.isArray(v) ? v : [v]) {
+      const items = Array.isArray(v) ? v : [v];
+      for (const [i, raw] of items.entries()) {
+        const auto = `claude-subagent:${f.replace(/\.json$/, '')}${items.length > 1 ? `#${i + 1}` : ''}`;
         const item = raw && typeof raw === 'object' && !Array.isArray(raw)
-          ? { ...(raw as Record<string, unknown>), checker: (raw as any).checker ?? 'claude-subagent', at: (raw as any).at ?? mtime }
+          ? { ...(raw as Record<string, unknown>), checker: (raw as any).checker ?? auto, at: (raw as any).at ?? mtime }
           : raw;
         const before = checks.length;
         const c = take(item, `claude-checks/${f}`);
@@ -152,7 +163,7 @@ export function evaluate(summaries: SummaryRow[], checks: SummaryCheck[], requir
       .filter((c) => c.politician_id === s.politician_id && c.topic_key === s.topic_key && c.text_sha256 === real)
       .map((c) => requireCoverage(c, nSentences));
     const verdict = problems.length ? 'held' : summaryVerdict(mine, real, required);
-    const allAgree = problems.length === 0 && required.every((f) => mine.some((c) => c.family === f)) && !mine.some(failedCheck);
+    const allAgree = problems.length === 0 && missingChecks(mine, required).length === 0 && !mine.some(failedCheck);
     return { summary: s, verdict, allAgree, problems, checks: mine };
   });
 }
@@ -163,15 +174,22 @@ export function splitSentences(text: string): string[] {
 }
 
 /**
- * For each outside family: among summaries that have both a Claude check and a check of that family, how many give
- * the same summary-level verdict (any failed check of a family = that family fails the summary).
+ * `claude`: among summaries with two or more Claude checks on the text, how many got the same summary-level verdict
+ * from every one of them (the checker's consistency; a flip is a disagreement). `gpt` / `gemini`: among summaries with
+ * a Claude check and a check of that family, how many give the same summary-level verdict.
  */
 export function familyAgreement(ev: Evaluated[]): FamilyAgreement {
   const verdictOf = (cs: SummaryCheck[], f: Family) => {
     const x = cs.filter((c) => c.family === f);
     return x.length === 0 ? null : x.some(failedCheck) ? 'fail' : 'pass';
   };
-  const out = { gpt: { agree: 0, both: 0 }, gemini: { agree: 0, both: 0 } };
+  const out: FamilyAgreement = { claude: { agree: 0, both: 0 }, gpt: { agree: 0, both: 0 }, gemini: { agree: 0, both: 0 } };
+  for (const e of ev) {
+    const cl = e.checks.filter((c) => c.family === 'claude');
+    if (new Set(cl.map((c) => c.checker)).size < 2) continue;
+    out.claude.both += 1;
+    if (new Set(cl.map((c) => failedCheck(c))).size === 1) out.claude.agree += 1;
+  }
   for (const f of ['gpt', 'gemini'] as const) {
     for (const e of ev) {
       const cl = verdictOf(e.checks, 'claude'); const o = verdictOf(e.checks, f);
@@ -185,11 +203,18 @@ export function familyAgreement(ev: Evaluated[]): FamilyAgreement {
 
 const pct = (a: number, b: number) => `${((a / b) * 100).toFixed(0)}%`;
 const LABEL: Record<OutsideFamily, string> = { gpt: 'GPT', gemini: 'Gemini' };
-/** "GPT agrees with Claude on 1 of 3 (33%); Gemini agrees with Claude on 2 of 3 (67%)". */
+/**
+ * "the two Claude checks agree on 2 of 3 (67%)", then each outside family that checked anything:
+ * "GPT agrees with Claude on 1 of 3 (33%)".
+ */
 export function familyAgreementText(fa: FamilyAgreement): string {
-  return (['gpt', 'gemini'] as const).map((f) => fa[f].both
-    ? `${LABEL[f]} agrees with Claude on ${fa[f].agree} of ${fa[f].both} (${pct(fa[f].agree, fa[f].both)})`
-    : `${LABEL[f]} agrees with Claude on 0 of 0 (no summary checked by both)`).join('; ');
+  const parts = [fa.claude.both
+    ? `the two Claude checks agree on ${fa.claude.agree} of ${fa.claude.both} (${pct(fa.claude.agree, fa.claude.both)})`
+    : 'the two Claude checks agree on 0 of 0 (no summary has both)'];
+  for (const f of ['gpt', 'gemini'] as const) {
+    if (fa[f].both) parts.push(`${LABEL[f]} agrees with Claude on ${fa[f].agree} of ${fa[f].both} (${pct(fa[f].agree, fa[f].both)})`);
+  }
+  return parts.join('; ');
 }
 
 export function writeReports(dir: string, b: Batch, ev: Evaluated[], topicKey: string): { agreement: number; familyAgreement: FamilyAgreement; passed: number; held: number; failed: number } {
@@ -203,8 +228,8 @@ export function writeReports(dir: string, b: Batch, ev: Evaluated[], topicKey: s
     ...ev.map((e) => `| ${name(e.summary.politician_id)} | ${outcome(e.summary.politician_id)} | ${e.verdict} | ${e.allAgree ? 'yes' : 'no'} |`)].join('\n');
   const preview = [
     `# Position summaries to write: ${topicKey}`, '',
-    `${passed.length} of ${ev.length} passed every check. All-pass rate ${(agreement * 100).toFixed(0)}% (all three checks present and passing).`, '',
-    `Verdict agreement with Claude, per summary: ${familyAgreementText(fa)}.`, '', table, '',
+    `${passed.length} of ${ev.length} passed every check. All-pass rate ${(agreement * 100).toFixed(0)}% (both Claude checks present and passing, and no other check failing).`, '',
+    `Verdict agreement, per summary: ${familyAgreementText(fa)}.`, '', table, '',
     ...passed.flatMap((e) => [
       `## ${name(e.summary.politician_id)}`, '', e.summary.text, '',
       ...e.summary.sources.map((u, i) => `${i + 1}. ${u}`), '',
@@ -217,7 +242,7 @@ export function writeReports(dir: string, b: Batch, ev: Evaluated[], topicKey: s
       const sents = e.summary.sentences ?? splitSentences(e.summary.text);
       const lines = [`## ${name(e.summary.politician_id)} (${e.summary.politician_id}) — ${e.verdict}`, '', e.summary.text, ''];
       for (const p of e.problems) lines.push(`- PROBLEM: ${p}`);
-      for (const f of REQUIRED) if (!e.checks.some((c) => c.family === f)) lines.push(`- no ${f} check on this text`);
+      for (const m of missingChecks(e.checks, REQUIRED)) lines.push(`- ${m}`);
       for (const c of e.checks) {
         lines.push(`- ${c.checker} (${c.family}): ${c.verdict}`);
         for (const s of c.sentences) {
@@ -317,7 +342,7 @@ async function main(argv: string[]): Promise<void> {
   await finish(await run({ profile, batch }));
 }
 
-/** The run's one-line tally: counts, the all-pass rate, and each outside family's verdict agreement with Claude. */
+/** The run's one-line tally: counts, the all-pass rate, how often the two Claude checks agree, and any outside family's agreement. */
 export function summaryLine(r: Pick<RunResult, 'passed' | 'held' | 'failed' | 'agreement' | 'familyAgreement'>): string {
   return `passed ${r.passed}, held ${r.held}, failed ${r.failed}; all-pass rate ${(r.agreement * 100).toFixed(0)}%; ${familyAgreementText(r.familyAgreement)}`;
 }

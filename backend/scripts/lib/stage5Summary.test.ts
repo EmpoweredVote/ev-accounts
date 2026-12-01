@@ -132,6 +132,16 @@ describe('summaryVerdict', () => {
     const c = { ...mk('gpt', 'pass'), sentences: [{ index: 0, verdict: 'fail', reason: 'x' }] };
     expect(() => SummaryCheckSchema.parse(c)).toThrow();
   });
+  it('a family named twice in required needs two checks by different checkers', () => {
+    const two: SummaryCheck['family'][] = ['claude', 'claude'];
+    const a = { ...mk('claude', 'pass'), checker: 'claude-a' };
+    const b = { ...mk('claude', 'pass'), checker: 'claude-b' };
+    expect(summaryVerdict([a], 'S', two)).toBe('held');
+    expect(summaryVerdict([a, { ...a, at: '2026-11-22T11:00:00Z' }], 'S', two)).toBe('held');
+    expect(summaryVerdict([a, b], 'S', two)).toBe('passed');
+    expect(summaryVerdict([a, { ...b, text_sha256: 'OTHER' }], 'S', two)).toBe('held');
+    expect(summaryVerdict([a, { ...b, verdict: 'fail' }], 'S', two)).toBe('failed');
+  });
   it('fails when claude fails', () => { expect(summaryVerdict([mk('claude', 'fail'), mk('gpt', 'pass')], 'S', req)).toBe('failed'); });
 });
 

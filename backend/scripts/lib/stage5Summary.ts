@@ -258,13 +258,28 @@ export function lintSummary(draft: SummaryDraft, ctx: { findings: Finding[]; cod
  * verdict or any sentence verdict is 'fail'; a re-run never clears an earlier fail (a rewrite has a new sha). Any fail
  * holds, a claude fail fails outright, and a required family with no check holds.
  */
+/** A family listed twice in `required` needs two checks by different checkers (see `missingChecks`). */
 export function summaryVerdict(checks: SummaryCheck[], sha256: string, required: SummaryCheck['family'][]): 'passed' | 'held' | 'failed' {
   const mine = checks.filter((c) => c.text_sha256 === sha256);
   const failed = (c: SummaryCheck) => c.verdict === 'fail' || c.sentences.some((x) => x.verdict === 'fail');
   if (mine.some((c) => c.family === 'claude' && failed(c))) return 'failed';
   if (mine.some(failed)) return 'held';
-  for (const fam of required) if (!mine.some((c) => c.family === fam)) return 'held';
+  if (missingChecks(mine, required).length) return 'held';
   return 'passed';
+}
+
+/**
+ * What `required` still lacks among `checks` (already filtered to one text). A family named n times needs n checks
+ * from n different `checker` names: two files that name the same checker count once. Returns one line per gap.
+ */
+export function missingChecks(checks: SummaryCheck[], required: SummaryCheck['family'][]): string[] {
+  const out: string[] = [];
+  for (const fam of [...new Set(required)]) {
+    const need = required.filter((f) => f === fam).length;
+    const have = new Set(checks.filter((c) => c.family === fam).map((c) => c.checker)).size;
+    if (have < need) out.push(need === 1 ? `no ${fam} check on this text` : `${have} of ${need} ${fam} checks on this text (each needs its own checker name)`);
+  }
+  return out;
 }
 
 /** Share of items on which every checker agreed; 0 for none. */
