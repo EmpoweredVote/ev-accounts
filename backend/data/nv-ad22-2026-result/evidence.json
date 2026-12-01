@@ -1,0 +1,94 @@
+{
+  "ap": {
+    "raceID": "20261103NV35",
+    "officeName": "State Assembly",
+    "seatName": "District 22",
+    "censusDistrict": "022",
+    "raceCallStatus": "Too Early to Call",
+    "tabulationStatus": "Gathering Certified Results",
+    "isCertified": false,
+    "incumbentID": "132528",
+    "eevp": 98.63,
+    "lastUpdated": "2026-11-11T17:27:23.773000Z",
+    "candidates": {
+      "172822": {
+        "first": "Shenea",
+        "last": "Booth",
+        "party": "Dem"
+      },
+      "132528": {
+        "first": "Melissa",
+        "last": "Hardy",
+        "party": "GOP"
+      }
+    },
+    "progress": [
+      {
+        "candidateID": "172822",
+        "voteCount": 17273,
+        "votePct": 50.11,
+        "winnerFlag": null
+      },
+      {
+        "candidateID": "132528",
+        "voteCount": 17196,
+        "votePct": 49.89,
+        "winnerFlag": null
+      }
+    ],
+    "note": "No candidate carries winner==\"X\"; raceCallStatus is \"Too Early to Call\". AP never called this race."
+  },
+  "nv_sos": {
+    "electionId": "2a6d1aef-f8eb-424f-9130-ac9bdc2cced5",
+    "electionName": "2026 General Election",
+    "resultsStatus": "Unofficial",
+    "releaseId": "28b25907-6c08-4cec-9e4b-83c129b5079f",
+    "sequence": 90,
+    "generatedAtUtc": "2026-11-13T23:36:19.4065457Z",
+    "overviewSha256": "071af879cc52991877f6f77c5ab94587c62f087c530faae45adb03d8d6e790c1",
+    "contestId": "2597daa8-f22b-4b52-b30b-8c861a218bfc",
+    "contestName": "State Assembly, District 22",
+    "voteFor": 1,
+    "scope": {
+      "level": "District",
+      "label": "Assembly District 22",
+      "countyCodes": [
+        "03"
+      ],
+      "coverageConfirmed": true,
+      "city": null
+    },
+    "totalVotes": 34638,
+    "choices": [
+      {
+        "label": "Booth, Shenea",
+        "votes": 17393
+      },
+      {
+        "label": "Hardy, Melissa",
+        "votes": 17245
+      }
+    ],
+    "lead": {
+      "status": "Leading",
+      "choiceIds": [
+        "c47819da-385a-4378-ba07-c2cea78a72a5"
+      ],
+      "marginVotes": 148
+    },
+    "note": "lead.status reads \"Leading\" on ALL 372 contests in this release - it is a property of the Unofficial release, not a statement about this contest."
+  },
+  "clark_county": {
+    "document": "Candidates Elected in the 2026 Elections in Clark County, Nevada",
+    "url": "https://www.clarkcountynv.gov/adobe/assets/urn:aaid:aem:06aa55c1-531a-4118-a1fa-52d805b1cd91/original/as/Elected-Cands-2026.pdf",
+    "bytes": 236908,
+    "sha256": "4938d65bde0bb55160f97314e5785fc4648e90826ff88c233e23dde48b8b81c9",
+    "pages": 12,
+    "footer": "J:\\2026\\Cand\\Elected-Cands-2026 (jab) 12/1/2026 Clark County Election Dept.",
+    "ad22_row": "State Assembly District 22 Booth Shenea DEM 2",
+    "ad3_row": "State Assembly District 3 VACANT (appointment will be made) DEM 2",
+    "ad7_row": "State Assembly District 7 Miller Cameron \"C.H.\" DEM 2",
+    "ad37_row": "State Assembly District 37 Backus Shea M. DEM 2",
+    "extraction": "rows clustered by y (tol 2.0pt) and read left-to-right by x; never content-stream order"
+  }
+}
