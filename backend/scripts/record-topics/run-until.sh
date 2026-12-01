@@ -4,6 +4,11 @@
 #
 #   cd backend && caffeinate -i bash scripts/record-topics/run-until.sh 50000 [wait-minutes, default 30]
 #
+# It calls the plain `claude` CLI, logged in as whatever CLAUDE_CONFIG_DIR points at (the default login if unset).
+# Federal bills only (ruling 2026-12-01):
+#   RECORD_TOPICS_JURISDICTIONS=federal caffeinate -i bash scripts/record-topics/run-until.sh 180000
+# (Chris Andrews' machine adds CLAUDE_CONFIG_DIR=$HOME/.claude-ev to use his claude-ev login; elsewhere leave it unset.)
+#
 # Every run's output is appended to record-topics-runs.log in the current directory.
 set -u
 TARGET=${1:?usage: run-until.sh <bills> [wait-minutes]}

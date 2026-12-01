@@ -6,7 +6,7 @@
  *   cd backend && npx tsx scripts/record-topics/queue-subject-reread.ts --apply    # write the queue rows
  *
  * An item qualifies when every subject-tag row it has is an Other box (no subject), none of them is manual, and it is
- * not a federal bill (federal items are never model-coded; they get subjects from the source-term mapping, plan §4).
+ * not a federal bill (federal bills are re-coded as a whole by queue-federal-model.ts, ruling 2026-12-01).
  * Items with a carried subject keep it and are not re-read (the evaluation's design). Ceremonial and "nothing fits"
  * items have no tag rows and are not touched.
  *
