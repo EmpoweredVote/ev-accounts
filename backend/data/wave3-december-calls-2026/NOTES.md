@@ -289,6 +289,26 @@ and there is no short term hiding in it.
 
 ## What happens next, in order
 
+> **STATE OF PLAY 2026-11-30, evening.** Steps 1 and the booklet half of step 2 are **done** — the
+> certification date is corrected and the certified SOV is read (0 winners moved), and all 44
+> at-large chairs are named. What is left, in order:
+>
+> 1. 🔴 **WRITE THE SEATING MIGRATION FOR THE 60.** 45 single-seat offices are mechanical; 37
+>    at-large chairs across 13 boards now have their assignment from `seats-up-2026-11-30.json`,
+>    under the three rules ruled on above. ⏳ **Nine of the 60 hand over on 2026-12-04 — four days.**
+> 2. **Upgrade `CC_0456`'s 72 rows from `called` to `certified`**, with the SOV as the source.
+>    Same pass, same evidence; it needs no new research.
+> 3. **Clear the `is_vacant` flags**: the six `CC_0456` owes on 2026-12-11, plus Lennox's third
+>    chair (Julio C. Vargas resigned 2026-08-30) and the other flagged offices in this window.
+> 4. **Apply `CC_0557`** (written, dry-run green, unapplied) and open its PR.
+> 5. **Kern, Ventura and Orange** for the shared contests — Kern first, Antelope Valley CCD TA 2
+>    is 49 votes. Each county certifies on its own schedule; the statutory deadline is 2026-12-03.
+> 6. **Norwalk-La Mirada**, the whole chain in one migration, now that the count is certified.
+> 7. **Lynwood Unified**, the two-vote margin, which the certified count did not move.
+
+### The original list, for the detail
+
+
 1. 🔴 **CORRECTED 2026-11-30: LOS ANGELES CERTIFIED ON 2026-11-27, NOT 2026-12-01.** The
    earlier date in this file was wrong, and it was wrong in a way that read as a reason to wait.
    **2026-12-01 is the day the Board of Supervisors declares the election concluded**; the
