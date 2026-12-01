@@ -191,6 +191,41 @@ Two bodies missing together is a pattern, and the booklet's own subtitle says wh
 *General and School Districts*. Santa Monica is a charter city that runs its own election. ▶ It
 costs us nothing here: those chairs were already dated and are already seated.
 
+## RULING 2026-11-30 — how a winner is paired with a chair at an at-large board
+
+Settled, and it follows `CC_0557`'s Hermosa Beach paragraph rather than inventing a second
+convention. Three rules, in order, and **only the first two are facts**:
+
+1. **A re-elected sitting member keeps the chair they already hold.** A convention with a reason,
+   not a source: the alternative invents a seat change that did not happen and breaks a continuing
+   member's tenure in two.
+2. **Where exactly one newcomer arrives, they take the one remaining free chair.** Forced by
+   elimination once rule 1 has run, so for these boards it is a fact and not a choice. 🔴 But
+   elimination is a COUNT, not a SOURCE — it is only safe here because the booklet has already
+   named which chairs are up. It is what `CC_0437` got wrong at El Monte.
+3. **Where two or more newcomers arrive into two or more free chairs, pair them by the arriving
+   person's full name ascending against the free office id ascending.** Deterministic, repeatable
+   and deliberately meaningless. 🔴 **THE SET IS EVIDENCED; THE PAIRING IS NOT.** Say so in the
+   migration header on every such board, so nobody later reads a tidy row as a sourced one.
+
+Rule 3 applies to exactly three boards: **La Puente Valley County Water** (2 newcomers into 2),
+**Palos Verdes Peninsula Unified** (3 into 3) and **Lennox** (2 into 2).
+
+### Why no document can settle rule 3, measured rather than assumed
+
+🟢 **THE BOOKLET'S SEAT COLUMN DISCRIMINATES, SO ITS EMPTINESS HERE IS A MEASUREMENT.** Of the 338
+officeholder rows in the booklet, **221 carry a seat identity** — `Trustee Area N` 167 (plus 8
+lettered areas), `Division N` 43, `Seat N` 3 — and 117 carry none. The county prints a seat's
+identity wherever a seat has one. For all three of these boards it prints none, on every row. The
+seats are at large: they have no public identity to be right or wrong about, and a voter sees
+"Board Member" or "Director" either way.
+
+⚠ **Lennox's third chair is the vacant one** — Julio C. Vargas resigned 2026-08-30 — so one of its
+two newcomers lands in a chair with no departing member to close, and that chair's `is_vacant`
+flag has to be cleared in the same migration. That is mechanics, not pairing: the booklet says
+"3 Full Terms", and Vargas's own term began 2022-12-01, so the chair was up at full term anyway
+and there is no short term hiding in it.
+
 ## What happens next, in order
 
 1. 🔴 **CORRECTED 2026-11-30: LOS ANGELES CERTIFIED ON 2026-11-27, NOT 2026-12-01.** The
