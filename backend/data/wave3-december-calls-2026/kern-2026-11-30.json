@@ -1,0 +1,140 @@
+{
+  "generated": "2026-12-01T07:20:00Z",
+  "what": "Kern County's slice of the two Antelope Valley contests the December wave held back, read on the day Kern certified. Written by hand from the sources named below; nothing here is derived from a script in this directory.",
+
+  "certification": {
+    "certified": true,
+    "date": "2026-11-30",
+    "instrument": "Certification of County Clerk/Registrar of Voters of the Results of the Canvass of the General Election held November 3, 2026",
+    "signed_by": "Aimee X. Espinoza, Auditor-Controller-County Clerk, County of Kern",
+    "authority": "Elections Code section 15300 et seq.",
+    "wording": "I hereby set my hand and official seal this 30th day of November 2026, at the County of Kern.",
+    "where": "page 52 of 'November 3 2026 Statement of Votes Cast.pdf'",
+    "statutory_deadline": "2026-12-03 (E+30)",
+    "how_read": "The page carries NO TEXT LAYER — it is a scan. It was rendered to an image at scale 2.0 and read as a picture. A text extraction returns nothing, and a positive control (the same extractor on page 6, which returned 39 rows) is what separates 'this page has no text' from 'the extractor is broken'."
+  },
+
+  "count_basis": {
+    "publisher": "Kern County Elections Division, 'Unprocessed Ballots' report on the November 3 2026 General Election page",
+    "final_report_date": "2026-11-30",
+    "vbm_on_or_before_election_day": 0,
+    "vbm_after_election_day": 0,
+    "forwarded_by_other_counties": 0,
+    "provisional": 0,
+    "conditional_voter_registration_provisional": 0,
+    "other_damaged_or_under_review": 0,
+    "challenged_and_left_to_cure": 0,
+    "total_estimated_unprocessed": 0,
+    "total_processed_ballots": 238496,
+    "note": "Every category reads zero. The arithmetic bound on anything still to count is therefore 0 — but the certification above, not this report, is what settles these two contests. A zero bound says nothing about a canvass correction or a recount."
+  },
+
+  "sources": [
+    {
+      "id": "results-app",
+      "what": "Kern County Election Results application, 'Official Final Results as of 11/30/2026 11:17:54 AM'",
+      "url": "https://electionsapps.kerncounty.com/ElectionInformation/Results?ID=133",
+      "local_copy": "raw/kern-results-app-2026-11-30.html",
+      "read_two_ways": "Headless-browser innerText and a plain curl of the same URL parsed independently. Both return the same figures. ⚠ The timestamp is split across tags, so a naive grep for 'Official Final Results as of' finds nothing in the raw HTML — a false absence, not a missing stamp."
+    },
+    {
+      "id": "summary-report",
+      "what": "Final Election Summary Report, generated 11/30/2026 11:16:42 AM, pages 6-51 of the Statement of Votes Cast PDF",
+      "adds": "undervotes and overvotes, which the results application does not publish"
+    },
+    {
+      "id": "sov-by-district",
+      "what": "Per-district Statement of Votes Cast, generated 11/30/2026 1:14:43 PM — a different run from the summary — pages 452 and 496 of the same PDF",
+      "adds": "the vote-by-mail / election-day split, which closes the arithmetic a second way"
+    },
+    {
+      "id": "pdf",
+      "url": "https://www.kernvote.com/home/showpublisheddocument/28337",
+      "filename": "November 3 2026 Statement of Votes Cast.pdf",
+      "bytes": 11972093,
+      "pages": 1261,
+      "last_modified": "Mon, 30 Nov 2026 17:03:19 GMT"
+    }
+  ],
+
+  "fetching": {
+    "akamai_blocks_curl": "www.kernvote.com and www.kerncounty.com sit behind AkamaiGHost and answer HTTP 403 to curl EVEN WITH the full browser header set (User-Agent, Accept, Accept-Language, the three sec-ch-ua headers, the four Sec-Fetch-* headers and Upgrade-Insecure-Requests). This is a TLS-fingerprint rejection, not a thin request, so the documented escalation applies: it was read in Playwright.",
+    "the_403_covers_files_too": "The PDF itself 403s on curl, which is the opposite of the usual case where a challenge covers pages but leaves files open. ⚠ The 403 body is HTML, 408 bytes — a reader that checked only the byte count or saved the file blind would have a 408-byte 'PDF'. The magic bytes were checked.",
+    "results_app_is_a_different_host": "electionsapps.kerncounty.com is NOT behind Akamai and answers plain curl with the full 218 KB page. That is what made a second, independent mechanical read of the results possible.",
+    "how_the_pdf_was_read": "pdf.js inside the Playwright page, which inherits the browser's own network stack. Text was clustered by y and read left-to-right by x — never in content-stream order."
+  },
+
+  "contests": [
+    {
+      "contest": "Antelope Valley Community College District, Governing Board Member, Trustee Area 2",
+      "seats": 1,
+      "race_id": "faa78ca6-2b57-529a-a2bc-7c551882b24d",
+      "office_id": "aa206a9b-d65c-5ae4-9934-1e08a89727f3",
+      "la_contest_id": "10571",
+      "kern": {
+        "precincts": "15 of 15",
+        "total_votes": 5122,
+        "undervotes": 950,
+        "overvotes": 2,
+        "ballots_cast": 6074,
+        "privacy_marker": "Insufficient Turnout to Protect Voter Privacy — suppresses the PRECINCT breakdown only; no votes are withheld, and the published totals agree across both reports",
+        "by_counting_group": {
+          "vote_by_mail": { "NEWTON CHELETTE": 2079, "RICARDO ORTEGA": 2136, "total": 4215 },
+          "election_day": { "NEWTON CHELETTE": 449, "RICARDO ORTEGA": 458, "total": 907 }
+        }
+      },
+      "candidates": [
+        { "name": "RICARDO ORTEGA", "rc_id": "757c77be-dab8-4918-b064-808245e3c3bf", "la": 8162, "kern": 2594, "combined": 10756, "rank": 1, "outcome": "won" },
+        { "name": "NEWTON CHELETTE", "rc_id": "52a89955-1679-4b03-89b7-5d672045a262", "la": 8113, "kern": 2528, "combined": 10641, "rank": 2, "outcome": "lost" }
+      ],
+      "la_only_margin": 49,
+      "combined_margin": 115,
+      "leader_changed_by_kern": false,
+      "predecessor": { "name": "Steve Buffalo", "politician_id": "cd237ac3-1197-5599-9fbd-5ed34b8996a3", "term_start": "2022-12-01" }
+    },
+    {
+      "contest": "Antelope Valley Joint Union High School District, Governing Board Member, Trustee Area 1",
+      "seats": 1,
+      "race_id": "38d59f81-b654-4809-90a7-b690a77cf1f3",
+      "office_id": "c6ff47cb-aa1e-48d0-84e0-118b802d215d",
+      "la_contest_id": "10679",
+      "kern": {
+        "precincts": "2 of 2",
+        "total_votes": 42,
+        "undervotes": 24,
+        "overvotes": 0,
+        "ballots_cast": 66,
+        "privacy_marker": "Insufficient Turnout to Protect Voter Privacy",
+        "by_counting_group": {
+          "vote_by_mail": { "SYLVIA P. WILLIAMS": 22, "BEN BERK": 18, "total": 40 },
+          "election_day": { "SYLVIA P. WILLIAMS": 1, "BEN BERK": 1, "total": 2 }
+        }
+      },
+      "candidates": [
+        { "name": "BEN BERK", "rc_id": "f5697f94-e07e-4691-ad5f-23a66461dfde", "la": 12220, "kern": 19, "combined": 12239, "rank": 1, "outcome": "won" },
+        { "name": "SYLVIA P. WILLIAMS", "rc_id": "e6141e5c-8d81-4751-b639-1547f717eb6d", "la": 12118, "kern": 23, "combined": 12141, "rank": 2, "outcome": "lost" }
+      ],
+      "la_only_margin": 102,
+      "combined_margin": 98,
+      "leader_changed_by_kern": false,
+      "kern_leads_the_other_way": true,
+      "predecessor": { "name": "Charles Hughes", "politician_id": "98b2d8bf-08fa-54f4-a70a-405505259804", "term_start": "2022-12-01" }
+    }
+  ],
+
+  "checks": {
+    "candidate_sets_match": "Kern prints exactly the same two candidates as Los Angeles in both contests. That is the detector that the right contest was matched — a coordinate or title slip would produce a name that does not belong to the race.",
+    "kern_percentages_close": "2594/5122 = 50.64%, 2528/5122 = 49.36%, 23/42 = 54.76%, 19/42 = 45.24% — each matches the published percentage.",
+    "kern_ballot_arithmetic_closes": "votes + undervotes + overvotes = ballots cast: 5122+950+2 = 6074, and 42+24+0 = 66.",
+    "kern_closes_in_two_independent_cuts": "The summary report's Total Votes equals the sum of the per-district report's vote-by-mail and election-day rows, in both contests, from runs generated two hours apart.",
+    "robust_to_the_la_source": "LA's certified PER-PRECINCT file is short by design (single-ballot precincts redacted) and gives Ortega 8155 / Chelette 8098 and Berk 12189 / Williams 12102. Summed with Kern those give margins of 123 and 83 — the SAME two winners. The outcome does not depend on which Los Angeles reading is used.",
+    "cycle_agrees": "Both predecessors were seated 2022-12-01 on a four-year term, so our own data independently agrees these two chairs were up in 2026. Neither sitting member stood for re-election."
+  },
+
+  "still_held": {
+    "Las Virgenes Unified (3 seats)": "Ventura's slice — not read",
+    "Rowland Unified Trustee Area 5": "Orange's slice — not read",
+    "Wrightwood CSD (3 seats)": "San Bernardino — the state reports COMPLETED while the county's own page still reads 'Final Unofficial ... Summary Report #5'. Two publishers, two answers.",
+    "Lynwood Unified": "a two-vote margin on the certified count; a recount candidate, and not this file's business"
+  }
+}

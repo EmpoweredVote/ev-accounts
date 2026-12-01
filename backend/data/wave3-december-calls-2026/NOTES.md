@@ -562,3 +562,363 @@ and there is no short term hiding in it.
 5. **Lynwood** when it settles.
 6. 🔴 **Still owed and dated from `CC_0456`: clear the six `is_vacant` flags on 2026-12-11.**
    Four of the offices in the table above are also flagged vacant and will need the same act.
+
+## KERN, 2026-11-30 — two of the five cross-county contests are settled
+
+`CC_0563`. Written, dry-run green against production, 15 controls on 15 gates, **unapplied**.
+Evidence: `kern-2026-11-30.json`, `raw/kern-results-app-2026-11-30.html`, `controls563.mjs`.
+
+| | |
+|---|---|
+| Antelope Valley CCD TA 2 | Ortega **10,756** (LA 8,162 + Kern 2,594) · Chelette 10,641 — margin **115** |
+| AV Joint Union HS TA 1 | Berk **12,239** (LA 12,220 + Kern 19) · Williams 12,141 — margin **98** |
+| neither leader changed | the LA-only margins were 49 and 102 |
+
+🟢 **KERN CERTIFIED ON 2026-11-30**, three days inside the E+30 deadline — Certification of the
+County Clerk/Registrar of Voters of the Results of the Canvass, signed by Aimee X. Espinoza under
+Elections Code § 15300 et seq. Its unprocessed-ballot report, Final Report Date November 30, reads
+**zero in every category** including challenged-and-left-to-cure, over 238,496 processed ballots.
+So both counties have now certified and the hold on these two is over.
+
+🔴 **KERN LEADS THE OTHER WAY IN TRUSTEE AREA 1.** Williams takes Kern's 2-precinct sliver 23–19,
+which NARROWS Berk's lead from 102 to 98 instead of widening it. That is the case the hold existed
+for, and it is why "the other county is tiny" is not a reason to call a contest early.
+
+🔴🔴 **DO NOT SUM `certified-2026-11-27.json` WITH KERN.** That file holds LA's per-PRECINCT SOV,
+which is short by design, and for these two contests it reads Ortega 8,155 / Chelette 8,098 and
+Berk 12,189 / Williams 12,102 — 7 to 31 votes light. The county totals are what a cross-county sum
+needs. ▶ **It changes no outcome and that is measured, not asserted**: on the redacted figures the
+margins are 123 and 83 and the same two candidates lead. The answer survives either LA reading.
+
+### How Kern was read, and what blocked it
+
+🔴 **AKAMAI 403s `curl` ON `www.kernvote.com` EVEN WITH THE WHOLE BROWSER HEADER SET** — all of
+`Accept`, `Accept-Language`, the three `sec-ch-ua`, the four `Sec-Fetch-*` and
+`Upgrade-Insecure-Requests`. That is a TLS-fingerprint rejection, so Playwright is the right
+escalation and not a thin-request shortcut. ⚠ **The 403 covers the FILES too**, which is the
+inverse of the usual case: the SOV PDF came back as a **408-byte HTML error body**, and a reader
+checking only `size_download` would have saved it as a PDF. The magic bytes were checked.
+🟢 **`electionsapps.kerncounty.com` IS A DIFFERENT HOST AND IS NOT BEHIND AKAMAI** — plain `curl`
+returns the whole 218 KB results page, which gave a second, independent mechanical read.
+
+⚠ **A GREP FOR THE TIMESTAMP FOUND NOTHING AND THE TIMESTAMP WAS THERE.** `Official Final Results
+as of 11/30/2026 11:17:54 AM` is split across three tags, so a search for the whole phrase in the
+raw HTML returns a false absence. Strip the tags first, then search.
+
+🔴 **THE CERTIFICATE PAGE HAS NO TEXT LAYER AND AN EXTRACTOR RETURNS `[]` FOR IT.** Page 52 is a
+scan. The same extractor on page 6 returns 39 clean rows — that positive control is the only thing
+separating "this page is an image" from "my reader is broken". The page was rendered at scale 2.0
+and read as a picture.
+
+🟢 **THE PDF WAS BOUNDED BY ITS OWN OUTLINE, NOT BY A GUESS.** 1,261 pages; the 14-entry outline
+names the Summary Report (6), the Clerk's Certificate (52) and the rest, and a scan of every page
+from 151 to 1261 found each contest on exactly ONE page (452 and 496) — so there is no second
+tabulation of either contest to sum by mistake.
+
+### What closes the arithmetic
+
+- Kern's percentages match its own counts: 2594/5122 = 50.64%, 23/42 = 54.76%.
+- votes + undervotes + overvotes = ballots cast: 5,122+950+2 = 6,074 and 42+24+0 = 66.
+- The Summary Report (generated 11:16:42) and the per-district SOV (generated **13:14:43**, a
+  different run) agree: 2,079+449 = 2,528 and 2,136+458 = 2,594; 22+1 = 23 and 18+1 = 19.
+- Kern prints the **same two candidates** as LA in both contests — which is the detector that the
+  right contest was matched at all.
+- ⚠ Both contests carry Kern's **"Insufficient Turnout to Protect Voter Privacy"** marker. It
+  suppresses the PRECINCT breakdown and withholds no votes; the totals agree across both reports.
+
+### The gate found something nobody was looking for
+
+🟢 **CHARLES HUGHES DID NOT "FAIL TO RUN" — HE WON AN ASSEMBLY SEAT.** The incumbency guard put
+**three** race rows in scope rather than the two arrivals, and the third was the sitting TA 1
+trustee against an `Assembly Member` race. Read rather than assumed, because a race row on a
+different office is also what a namesake merge looks like: the same politician row **won**
+California's 2026-11-03 Assembly race and another wave has already seated him from 2026-12-07.
+⚠ **He therefore holds two offices for four days**, 12-07 to 12-10, because the board's statutory
+handover is 12-11. That is left alone: shortening it would assert a resignation nobody has shown
+us, and it changes nothing about who won.
+
+### Still held after this file
+
+**Las Virgenes Unified** (Ventura), **Rowland Unified TA 5** (Orange), **Wrightwood CSD** (San
+Bernardino — the state says COMPLETED while the county's own page still reads "Final Unofficial …
+Summary Report #5"), and **Lynwood Unified** (two votes, a recount candidate).
+
+## ORANGE, 2026-12-01 — Rowland Unified TA 5, and a county with no certificate to read
+
+`CC_0564`. Evidence: `orange-2026-12-01.json`, `raw/oc-enr-rowland-2026-12-01.html`, `controls564.mjs`.
+
+| | |
+|---|---|
+| Rowland Unified TA 5 | **Kevin T. Hayakawa 4,259** (LA 4,237 + Orange 22) · Thompson 1,522 (1,507 + 15) |
+| margin | **2,737**, from an LA-only 2,730 |
+| the seat | 🟢 **A RE-ELECTION** — the only one in this cross-county set |
+
+🟢 **BOTH LOS ANGELES READINGS AGREE EXACTLY HERE.** The county total and the certified
+per-precinct file both give 4,237 and 1,507 over 6,588 ballots: this contest has no redacted
+single-ballot precinct, so CC_0563's "never sum the precinct file" warning does not bite on this
+row. ▶ It is a per-contest property, not a per-county one. Check it, do not assume either way.
+
+### 🔴 Orange has published no certificate, and that had to be handled rather than hidden
+
+Kern could be quoted: a signed Certification of the Canvass under Elections Code § 15300. **Orange
+has not published its Statement of Votes for this election.** Its archive stops at the June 2026
+primary, and `fileadmin/live/gen2026/sov-web.pdf` is a true 404 — while the June file
+(`pri2026/sov-web.pdf`) returns 9.8 MB, so the probe works and the absence is real.
+
+Three things are established instead, each measured:
+
+1. 🟢 **THE ENR'S OWN LABEL FLIPPED, AND IT WAS WATCHED HOLDING THE OTHER VALUE.** The element
+   `lblOfficialResults` read **"Unofficial Election Results"** in the Internet Archive's
+   2026-11-16 snapshot and reads **"Official Election Results"** now. It is not decorative text
+   that always says Official, so its current value is a measurement.
+2. Orange's published schedule says results update daily "**until certification**"; updates
+   stopped at the 2026-11-25 19:18 posting.
+3. The Secretary of State records Orange **0 remaining, 0 to cure, COMPLETED** as of 2026-11-30
+   19:00. 🟢 That column discriminates: only **32 of 59** counties read COMPLETED and five still
+   hold ballots.
+
+🔴🔴 **AND THE FILE DOES NOT REST ON ANY OF THAT.** Orange contributes **37 votes** against a
+**certified Los Angeles margin of 2,730**, so no possible Orange figure changes the winner.
+`CC_0564`'s **P6 asserts exactly that in SQL** — the single-county margin must strictly exceed the
+other county's whole turnout. ⚠ **It is a claim about this contest and must not be generalised**:
+it is false for both Kern contests, where the LA margin was 49 against 5,122. P6 is written so a
+later file copying this one onto a closer contest **fails** instead of inheriting the reasoning.
+▶ When Orange posts `gen2026/sov-web.pdf`, check it against the 22 and 15.
+
+### Three false leads, all mine
+
+🔴 **A GREP FOR `ROWLAND` OVER THE 4.3 MB PAGE RETURNED NOTHING, AND THE CONTEST WAS THERE.** The
+pattern demanded 200 characters before the word on the same line. The positive control — counting
+`Unified` (72) and `Trustee` (138) — proved the page held contests, which turned a false absence
+into a search for the real reason. ▶ **An empty grep is a claim about the pattern first.**
+
+⚠ **`ocvote.gov` RENDERS ITS NUMBERS IN JAVASCRIPT**, so the static HTML of "Total Ballots Left to
+Process" carries the heading and no figure. The count basis had to come from the state instead.
+
+⚠ **THE SOS PAGE `/returns/status` LOOKS LIKE THE RIGHT PAGE AND IS NOT** — its Report Type column
+reads `U` for all 60 rows. The one that answers is `/unprocessed-ballots-status`.
+
+🟢 **No WAF on `ocvote.gov` or on the ENR host**: plain `curl` returns everything. Kern's Akamai
+block is per-county, not a California rule — probe before escalating.
+
+### The re-election, and what it changes
+
+`seat_officeholder` **refuses** when the person already holds the seat, and that refusal is the
+guard on every seat that changes hands. `allow_reelect` is therefore **derived** from
+`office_current_holder`, never hard-coded, and **P9's second arm asserts the derivation came out
+true** — control K disarms it and is caught. His 2022 term is **closed at 2026-12-10, not
+restarted**, so it still covers 2026-11-03 and his `is_incumbent = true` stays correct; writing
+2026-12-11 as his tenure start would have been the `CC_0394` mistake.
+
+### 17 controls, 17 gates — and one that moved
+
+`A→P1 · B→P2 · C→P2 · D→P3 · E→P4 · F→P5 · G→P6 · H→P7 · I→P8 · J→P9 · K→P9 · L→V1 · M→V2 · N→V3 ·
+O→V4 · P→V5 · Q→incumbency`
+
+🔴 **THE SAME TAMPER FIRED ON A DIFFERENT GATE THAN IT DID IN `CC_0563`.** Reassigning the closed
+term to another person reached **V6** there and reaches **V5** here, because this file counts the
+member's terms on the seat and that one did not. ▶ **Which gate a tamper reaches is a property of
+the FILE, not of the fault.** Re-measure it per file; do not carry the mapping across.
+
+Shadowed and documented rather than skipped: **P10** and **V6** (every route overlaps a term and
+dies on `office_terms_no_overlap`), **V7** (caught by V3 and V5 first), and the incumbency drift
+arm (the member is re-elected, so no written date crosses the election day).
+
+### Still held after this file
+
+**Las Virgenes Unified** (Ventura — SOS shows 0 remaining, 0 to cure, Next Results Expected N/A)
+and **Wrightwood CSD** (San Bernardino — the state says COMPLETED while the county's own page
+still reads "Final Unofficial … Summary Report #5"). Plus **Lynwood Unified**, two votes.
+
+## SAN BERNARDINO, 2026-12-01 — Wrightwood CSD, and the numbers on file were stale
+
+`CC_0565`. Evidence: `sanbernardino-2026-12-01.json`, `raw/sb-enr-wrightwood-2026-12-01.html`,
+`raw/sb-offices-up-2026-p8.txt`, `controls565.mjs`.
+
+🔴🔴 **THE NEAREST HANDOVER IN THE WAVE — 2026-12-04, not 12-11.** Cal. Gov. Code § 61042(a), the
+first Friday in December.
+
+### 🟢 The two-publisher disagreement resolved, and not the way the file assumed
+
+San Bernardino's results system now reads **"Certified Final Results"**. "Unofficial" appears on it
+**zero** times and "Summary Report" zero times, where the 2026-11-30 capture in `raw/` reads
+*"Final Unofficial Election Night Results … Summary Report #5"*. Its 635,144 ballots match the
+state's figure for the county exactly.
+
+### 🔴🔴 EVERY NUMBER FOR THIS CONTEST WAS STALE — RE-READ A HELD CONTEST, NEVER RE-SUM IT
+
+`analysis-2026-11-30.json` summed San Bernardino's **election-night** report with Los Angeles.
+That is arithmetically proven, not guessed: its combined DeGroot 624 is exactly **585 + 39**, and
+the same decomposition holds for all five rows.
+
+| candidate | SB certified | LA | combined | was |
+|---|---|---|---|---|
+| Erin C. DeGroot | 969 | 39 | **1,008** | 624 |
+| Wes Zuber | 766 | 25 | **791** | 526 |
+| Russ Drew | 719 | 35 | **754** | 517 |
+| David E. Schoenwetter | 632 | 20 | 652 | 418 |
+| Jason Agraz | 508 | 24 | 532 | 364 |
+
+The third-seat margin is **102**, not the 99 on file. 🟢 **The winner set did not move and neither
+did the ranks** — the stale numbers happened to give the right answer; they were not the right
+numbers. ⚠ A sitting member, **Schoenwetter, lost**.
+
+### 🔴 A candidate the county counts and we do not — why P6 exists
+
+San Bernardino publishes **two extra rows with identical figures**: a generic `Write-in` 457 and a
+named `CHAD KEEL` 457 (identical parts `[0,362,95,0]`). Its own percentage base counts both, which
+is why its percentages sum past 100. Neither is in `race_candidates`.
+
+▶ **The usual P2 arm asks whether OUR table holds a row we did not pin. This is the opposite fault
+— the county counting somebody we never recorded — and P2 is blind to it.** `CC_0565` P6 pins the
+highest excluded total and asserts it cannot reach a seat. Control G raises it to 800 and every
+other gate still passes.
+
+### Which three chairs are up — sourced, not counted
+
+🔴 *"Seat the oldest `term_start`"* is what `CC_0437` broke at El Monte. **Two sources agree:**
+
+1. **The district's own board page** prints every term: Schoenwetter `08/06/2025 – 12/06/2026`,
+   DeGroot `05/07/2025 – 12/06/2026`, Claiborne `12/06/2022 – 12/06/2026` — and Christensen and
+   McFauls both `12/06/2024 – 12/06/2028`.
+2. **San Bernardino's "List of Offices Up for Election"**, page 8: *3 to be elected, 4-year term*.
+   🟢 **Its Short Term column discriminates** — Thunderbird County Water and Yucca Valley Airport
+   each carry a separate `(Short Term)` row at 2 years — so Wrightwood having none is a
+   measurement: no short term is hiding in the three.
+
+⚠ **SAN BERNARDINO'S OWN ROSTER IS STALE AND IS NOT EVIDENCE OF A VACANCY.** It lists McFauls,
+Claiborne, **VACANCY**, Christensen, DeGroot — no Schoenwetter. That is the vacancy he was
+appointed to fill on 2025-08-06. The district's page lists him with a term and agrees with our
+data. ▶ A county roster showing a VACANCY is not evidence that a seat is vacant.
+
+🔴 **`office_swearing_in` IS ON THE OFFICE THE RACE HANGS OFF, NOT ON EVERY CHAIR** — four of this
+board's five Director rows carry no statutory date. P7 asks the **body** for its date and that the
+body publishes exactly one; per-office it would pass vacuously on four (`NULL <> date` is NULL).
+
+### The seat assignment
+
+🟢 **Evidenced:** DeGroot was re-elected and keeps her chair. `allow_reelect` is **derived** per
+row, never hard-coded, and P10 asserts exactly one re-election came out of the derivation.
+🔴 **Not evidenced:** Drew and Zuber are two newcomers into two free chairs, paired by the declared
+rule (name ascending against free office id ascending). **THE SET IS EVIDENCED; THE PAIRING IS
+NOT**, and the migration header says so on both rows.
+
+⚠ **A date difference left alone:** the district prints its terms ending **12/06/2026** and we seat
+on **12/04** because the statute says the first Friday. Our December `term_start`s for this board
+(12-01) also differ from the district's 12/06, while both 2025 appointment dates match exactly.
+Pre-existing and out of scope — recorded so the next reader does not report it as a finding.
+
+### 20 controls, 18 gates
+
+`A→P1 · B→P2 · C→P2 · D→P3 · E→P4 · F→P5 · G→P6 · H→P7 · I→P7 · J→P8 · K→P9 · L→P10 · M→P10 ·
+N→V1 · O→V2 · P→V3 · Q→V4 · R→V5 · S→V3 · T→incumbency`
+
+🔴🔴 **ONE TAMPER HAS NOW FIRED ON THREE DIFFERENT GATES IN THREE FILES.** Reassigning a closed
+term to another person hit **V6** in `CC_0563`, **V5** in `CC_0564`, and **V3's count arm** here —
+because this file's V3 states how many predecessors it checked, and that number drops from 3 to 2.
+▶ **Which gate a tamper reaches is a property of the FILE, not of the fault.** Re-measure per file;
+a mapping carried across is wrong. ⚠ V3's *first* arm is blind to it — it joins on `expect_holder`,
+so a row that is no longer theirs produces nothing to compare. **The count arm is what saves it.**
+
+🟢 **R is the control for the two chairs that are NOT up.** Christensen runs to 2028; closing his
+term moves no count at all — `office_terms` has the same rows, no flag moves, the three seated
+chairs are untouched — so only a before/after comparison of the rows this file promised to leave
+alone can see it.
+
+Shadowed and documented: P4's tie and winner-count arms (its own first arm fires first), P11 and
+V8 (the overlap constraint), V6 and V7 (V2, V3 and V5 reach them first), and the incumbency drift
+arm (every closed term ends five weeks after the election).
+
+### Still held
+
+**Las Virgenes Unified** (Ventura) and **Lynwood Unified** (two votes). That is all that is left.
+
+## VENTURA, 2026-12-01 — Las Virgenes Unified, and the cross-county set is closed
+
+`CC_0566`. Evidence: `ventura-2026-12-01.json`, `raw/vc-las-virgenes-detail-2026-12-01.xml`,
+`controls566.mjs`. **With this file every cross-county contest in the December pass is settled.**
+
+| | |
+|---|---|
+| Las Virgenes Unified, 3 seats | **Cutbill 15,443 · Lawrence 13,145 · Edwardsen 11,421** · Pope 10,380 |
+| Ventura's slice | 450 · 386 · 346 · 331 |
+| margin over 4th | **1,041**, from an LA-only 1,026 |
+
+🟢 **VENTURA CERTIFIED 2026-11-25**, announced by Clerk-Recorder and Registrar of Voters Michelle
+Ascencion in a county press release. A named instrument — stronger than Orange, where none had
+been published. ⚠ The SOS column reading **N/A** rather than COMPLETED prompted the check and
+turned out to mean nothing: the county had certified five days earlier.
+
+### 🔴 The county's own page links a stale results version
+
+Ventura links Clarity version **`web.345435`**; `current_ver.txt` answers **387479**. Reading the
+linked one would have repeated exactly the defect `CC_0565` found in San Bernardino — summing a
+snapshot the publisher had already superseded. ▶ **On a Clarity host, read `current_ver.txt` first
+and build the path from it. Never trust the version in a page link.**
+
+🟢 **Two independent Clarity documents agree** — the summary JSON and the 23 MB detail report —
+and the detail report closes completely: each candidate's vote types sum to their total, each vote
+type's precincts sum to it, and votes 1,513 + undervotes 1,475 + overvotes 0 = 2,988 = exactly
+**3 × 996 ballots**. ⚠ The summary JSON's `TV` and `BC` fields are **0 for every contest**; a
+reader that trusted `TV` as the total would read zero.
+
+🟢 **The candidate sets match exactly** — four names in Ventura, four in LA, four in
+`race_candidates`, no write-in to reconcile. `CC_0565`'s P6 is therefore **not** repeated here.
+
+### 🟢 The strongest sourcing in the whole cross-county set
+
+LA County's own **List of Offices booklet**, page 9, under Unified School Districts:
+
+```
+Las Virgenes^        3 Full Terms       Angela Cutbill
+                                        Dallas Lawrence
+                                        Lesli Stein
+```
+
+and the footnote on page 15: **`^Shared with Ventura County`** — the county's document naming both
+the three members whose seats are up *and* the cross-county status. So the assignment falls out of
+rules 1 and 2 and **never reaches rule 3**: Cutbill and Lawrence keep their chairs, and with
+exactly one newcomer Edwardsen takes Stein's by elimination. 🔴 **Nothing in this file is
+unsourced** — unlike `CC_0565`, no name-ordering pairing was needed. P9 asserts the newcomer count
+is exactly 1, because with two, elimination stops being a fact.
+
+### 🔴🔴 An undated term, and the two things it forces
+
+**Linda Menges is not up and her term carries NULL in BOTH date columns.**
+
+1. No cycle check over `term_start` could ever have told us whether her chair was up. That is
+   precisely why the booklet matters rather than arithmetic over dates.
+2. Every coverage gate must read **`term_start IS NULL OR term_start <= D`**. Written as a bare
+   `<=`, V6 would call her chair **uncovered** and fail this migration for a reason that has
+   nothing to do with it.
+3. V5's before/after comparison must use **`IS NOT DISTINCT FROM`**. With `=` the NULLs would
+   never match, the gate would count 1 of 2 **on a clean run**, and the file would fail wrongly.
+
+🟢 **Control R is the proof.** It gives her undated term a start date: no count moves anywhere —
+same rows, same flags, three seated chairs untouched, and she is still the holder, so V6 and V7
+are satisfied too. Only V5 sees it.
+
+### 19 controls, 15 gates, all green first time
+
+`A→P1 · B→P2 · C→P2 · D→P3 · E→P4 · F→P5 · G→P6 · H→P6 · I→P7 · J→P8 · K→P9 · L→P9 · M→P9 ·
+N→V1 · O→V2 · P→V3 · Q→V4 · R→V5 · S→incumbency`
+
+**M is the one that keeps rule 2 honest**: relabel a re-election as a newcomer and the count
+becomes 2, at which point elimination is no longer forced and the file would owe a declared
+pairing rule and a header saying it is unsourced.
+
+Shadowed and documented: P4's tie and winner-count arms, P10 (the overlap constraint), V6 and V7
+(V2 and V5 reach them first), and the incumbency drift arm.
+
+### 🔴 A fourth false absence, and it was a truncated display
+
+A search of the booklet for `virgenes` appeared to find only the Municipal **Water** District on
+page 5. The Unified School District was on page 9 all along — **`head -40` had cut the output
+off**. ▶ *A truncated display manufactures findings*, and this time it manufactured an absence.
+Fourth time in this wave that my own tooling, not the source, produced a false negative — after a
+too-narrow regex (Orange), a case-sensitive `indexOf` (San Bernardino) and an over-exact grep.
+
+### What is left in the December pass
+
+**Nothing cross-county.** Only **Lynwood Unified**, two votes apart on the certified count and a
+recount candidate.
