@@ -173,7 +173,15 @@ def _text_line(bill_file, cited, full_name, pick=None):
         intro = [x.get('state_link') or '' for x in b.get('texts') or []]
         intro = [x for x in intro if re.search(r'/Downloads/MeasureDocument/[A-Z]+\d+/Introduced$', x)]
         tl = pick or (intro[0] if intro else '')
-    if not tl or tl == cited or not has_intro or not (tl.lower().endswith('.pdf') or ST == 'OR'): return None, None, None
+    # Maine (runner, 2026-12-01, me-01): the bill page (display_ps.asp) prints the committee's report signers and no
+    # sponsor. The bill as printed (getPDF.asp ... item=1) prints them on page 1 ("Presented by Representative BOYER of
+    # Poland. Cosponsored by Representatives: EATON of Deer Isle, ... Senator: HICKMAN of Kennebec."), so it is cited.
+    # The dump types other items "Introduced" too (a committee amendment, the final disposition): item 1 is the bill.
+    if ST == 'ME':
+        intro = [x.get('state_link') or '' for x in b.get('texts') or []]
+        intro = [x for x in intro if re.search(r'/getPDF\.asp\?paper=[HS]P\d+&item=1&snum=\d+$', x)]
+        tl = pick or (intro[0] if intro else '')
+    if not tl or tl == cited or not has_intro or not (tl.lower().endswith('.pdf') or ST in ('OR', 'ME')): return None, None, None
     f = f'{B}/pages/{hashlib.sha1(tl.encode()).hexdigest()}.txt'
     if os.path.exists(f): t = open(f).read()
     else:
@@ -205,6 +213,24 @@ def _text_line(bill_file, cited, full_name, pick=None):
         by = re.sub(r'(\w)- (\w)', r'\1\2', by)
         return (tl, None, f'{full_name} is not printed in the sponsor line of {tl}') if not or_sponsor_named(by, full_name) else \
             (tl, ' '.join(t[m.start():].split(' ')[:min(max(len(t[m.start():end].split(' ')) + 8, 25), 80)]), None)
+    elif ST == 'ME':
+        # "Legislative Document No. 1103 H.P. 698 House of Representatives, March 9, 2023 An Act ... Presented by
+        # Representative BOYER of Poland. Cosponsored by Representatives: EATON of Deer Isle, ... Printed on recycled
+        # paper". The line starts at "Legislative Document No." so it prints the LD the gate looks for, and runs
+        # through the sponsor list. The family name must be printed as a whole word in that list, or no line (held).
+        m = re.search(r'Presented by\s*', t)
+        if not m: return tl, None, f'no "Presented by" line in {tl}'
+        by = re.split(r'\s*(?:Printed on recycled paper|\b1\s+Be it enacted|Be it enacted|Emergency preamble)', t[m.end():], maxsplit=1)[0]
+        hd = [h for h in re.finditer(r'Legislative Document No\.\s*\d+', t[:m.start()])]
+        st = hd[-1].start() if hd and m.start() - hd[-1].start() < 1500 else m.start()
+        import unicodedata
+        fold = lambda s: ''.join(c for c in unicodedata.normalize('NFKD', s) if not unicodedata.combining(c)).replace('\u2019', "'")
+        toks = [x.strip(',.') for x in full_name.split()]
+        while len(toks) > 1 and toks[-1].lower() in ('jr', 'sr', 'ii', 'iii', 'iv', 'v'): toks.pop()
+        sur = toks[-1] if toks else ''
+        if not sur or not re.search(r'(?<![\w-])' + re.escape(fold(sur)) + r'(?![\w-])', fold(by), re.I):
+            return tl, None, f'{sur} is not printed in the sponsor line of {tl}'
+        return tl, t[st:m.end() + len(by)].strip(), None
     else:
         m = re.search(r'(?:(?:House|Senate)\s+(?:Bill|Joint Resolution|Concurrent Resolution|Commemoration|Resolution)\s+(?:No\.\s*)?\d+\s+)?Introduced by:\s*', t, re.I)
         if not m: return tl, None, f'no "Introduced by:" line in {tl}'

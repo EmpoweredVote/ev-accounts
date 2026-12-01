@@ -216,6 +216,45 @@ def oregon_sponsorship_is_cited_on_the_introduced_text_and_initials_decide(t):
 
 
 @check
+def maine_sponsorship_is_cited_on_the_bill_as_printed(t):
+    """Maine (runner, 2026-12-01, me-01): the bill page (display_ps.asp) names no sponsor, so a sponsorship on a
+    converted bill is cited on the bill as printed (getPDF.asp item=1), never a later item the dump also types
+    "Introduced". The line runs from "Legislative Document No." through the sponsor list; a person whose family name
+    the list does not print as a whole word gets no line (Ann Fecteau: "FECTEAUX" is not "FECTEAU")."""
+    people = [('Tavis Hasenfus', 'a'), ('David Boyer', 'b'), ('Craig V. Hickman', 'c'), ('Ann Fecteau', 'd')]
+    page = 'https://legislature.maine.gov/legis/bills/display_ps.asp?LD=1103&snum=131'
+    tx = 'https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=HP0698&item=1&snum=131'
+    t2 = tx.replace('item=1', 'item=2')
+    B = batch(f'{t}/b', people, [{'full_name': n, 'topic_key': 'tp', 'evidence_type': 'record', 'urls': [page]} for n, _ in people])
+    os.makedirs(f'{t}/f')
+    for n, p in people:
+        json.dump({'findings': [{'kind': 'record', 'url': page, 'act': 'sponsor', 'instrument_id': 'ME-LD-1103-2023'}]}, open(f'{t}/f/{p}.json', 'w'))
+    d = f'{t}/ds/ME-1/ME/131st/bill'; os.makedirs(d); open(f'{t}/ds/ME-1/.openstates.json', 'w').write('{}')
+    json.dump({'bill': {'bill_number': 'LD1103', 'state_link': page, 'session': {'year_start': 2023, 'year_end': 2024, 'special': 0},
+                        'texts': [{'type': 'Introduced', 'state_link': t2}, {'type': 'Introduced', 'state_link': tx}]}}, open(f'{d}/LD1103.json', 'w'))
+    os.makedirs(f'{B}/pages')
+    open(f'{B}/pages/{hashlib.sha1(t2.encode()).hexdigest()}.txt', 'w').write('COMMITTEE AMENDMENT to H.P. 698, L.D. 1103 HASENFUS FECTEAU')
+    open(f'{B}/pages/{hashlib.sha1(tx.encode()).hexdigest()}.txt', 'w').write(
+        '131st MAINE LEGISLATURE FIRST REGULAR SESSION-2023 Legislative Document No. 1103 H.P. 698 House of Representatives, '
+        'March 9, 2023 An Act to Allow Persons Who Lawfully Use or Possess Cannabis to Own or Possess Firearms or Ammunition '
+        'Reference to the Committee on Criminal Justice and Public Safety suggested and ordered printed. ROBERT B. HUNT Clerk '
+        'Presented by Representative BOYER of Poland. Cosponsored by Representatives: EATON of Deer Isle, FECTEAUX of Biddeford, '
+        'HASENFUS of Readfield, Senator: HICKMAN of Kennebec. Printed on recycled paper 1 Be it enacted by the People')
+    env = {'LEGISCAN_DATASETS': f'{t}/ds'}
+    run('state_legiscan.py', 'plan', B, f'{t}/f', '--state', 'ME', '--host', 'legislature.maine.gov', env=env)
+    json.dump([], open(f'{B}/legiscan/rollcall-hits.json', 'w'))
+    run('state_legiscan.py', 'pairs', B, f'{t}/f', '--state', 'ME', '--host', 'legislature.maine.gov', '--topic', 'tp', env=env)
+    lines = read_csv(f'{B}/legiscan/sponsor-text-lines.csv')
+    got = sorted((r['full_name'], r['source_url']) for r in lines)
+    assert got == [('Craig V. Hickman', tx), ('David Boyer', tx), ('Tavis Hasenfus', tx)], got
+    sn = [r['snippet'] for r in lines if r['full_name'] == 'Tavis Hasenfus'][0]
+    assert sn.startswith('Legislative Document No. 1103 H.P. 698') and sn.endswith('Senator: HICKMAN of Kennebec.'), sn
+    no = json.load(open(f'{B}/legiscan/sponsor-text-no-line.json'))
+    assert [x[0] for x in no] == ['Ann Fecteau'], no
+    assert json.load(open(f'{B}/legiscan/sponsor-own-page.json')) == [], 'no Maine sponsorship is left on display_ps.asp'
+
+
+@check
 def legiscan_is_read_from_the_datasets_on_disk_by_default(t):
     """The recipe and the write script set LEGISCAN_DATASETS themselves when the state has datasets on disk; the live
     API only on LEGISCAN_LIVE=1 / "legiscan_live". Step 7 says which was read and the newest roll call on disk, stops
