@@ -42,7 +42,9 @@ function setup(opts: { fails?: Record<string, 'claude' | 'gpt'>; skipClaude?: st
     const sha = shownSha256(r.text);
     for (const fam of ['gpt', 'gemini'] as const) lines.push(JSON.stringify(check(r.politician_id, sha, fam, opts.fails?.[r.politician_id] !== fam)));
     if (!opts.skipClaude?.includes(r.politician_id)) {
-      writeFileSync(join(dir, 'claude-checks', `${r.politician_id}.json`), JSON.stringify(check(r.politician_id, sha, 'claude', opts.fails?.[r.politician_id] !== 'claude')));
+      // Two Claude checks per person, as summary-assemble asks for; a Claude fail is in the first.
+      writeFileSync(join(dir, 'claude-checks', `${r.politician_id}.1.json`), JSON.stringify({ ...check(r.politician_id, sha, 'claude', opts.fails?.[r.politician_id] !== 'claude'), checker: 'claude-a' }));
+      writeFileSync(join(dir, 'claude-checks', `${r.politician_id}.2.json`), JSON.stringify({ ...check(r.politician_id, sha, 'claude'), checker: 'claude-b' }));
     }
   }
   writeFileSync(join(dir, 'checks.jsonl'), lines.join('\n') + '\n');
@@ -75,7 +77,100 @@ function fakeDb(opts: { status?: string; missing?: string[] } = {}) {
 }
 
 describe('summary-write', () => {
-  it('requires claude, gpt and gemini', () => { expect(REQUIRED).toEqual(['claude', 'gpt', 'gemini']); });
+  it('requires two Claude checks and no outside family', () => { expect(REQUIRED).toEqual(['claude', 'claude']); });
+
+  it('holds a summary with one Claude check, and passes it with two from different files', () => {
+    const { dir } = setup({ skipClaude: ['p1'] });
+    const sha = shownSha256(mkText('p1'));
+    const { checker: _c, at: _a, ...bare } = check('p1', sha, 'claude');
+    writeFileSync(join(dir, 'claude-checks', 'p1.1.json'), JSON.stringify(bare));
+    let [e] = evaluate(loadBatch(dir).summaries.slice(0, 1), loadBatch(dir).checks, REQUIRED);
+    expect(e.verdict).toBe('held');
+    writeReports(dir, loadBatch(dir), [e], 'gun-policy');
+    expect(readFileSync(join(dir, 'held.md'), 'utf8')).toMatch(/1 of 2 claude checks on this text/);
+    writeFileSync(join(dir, 'claude-checks', 'p1.2.json'), JSON.stringify(bare));
+    [e] = evaluate(loadBatch(dir).summaries.slice(0, 1), loadBatch(dir).checks, REQUIRED);
+    expect(e.verdict).toBe('passed');
+  });
+
+  it('two Claude checks that name the same checker count once', () => {
+    const { dir } = setup({ skipClaude: ['p1'] });
+    const c = check('p1', shownSha256(mkText('p1')), 'claude');
+    writeFileSync(join(dir, 'claude-checks', 'p1.1.json'), JSON.stringify(c));
+    writeFileSync(join(dir, 'claude-checks', 'p1.2.json'), JSON.stringify(c));
+    const b = loadBatch(dir);
+    expect(evaluate(b.summaries.slice(0, 1), b.checks, REQUIRED)[0].verdict).toBe('held');
+  });
+
+  it('two Claude checks that disagree send the summary to review, not to failed', () => {
+    const { dir } = setup({ skipClaude: ['p1'] });
+    const sha = shownSha256(mkText('p1'));
+    writeFileSync(join(dir, 'claude-checks', 'p1.1.json'), JSON.stringify({ ...check('p1', sha, 'claude'), checker: 'a' }));
+    writeFileSync(join(dir, 'claude-checks', 'p1.2.json'), JSON.stringify({ ...check('p1', sha, 'claude', false), checker: 'b' }));
+    const b = loadBatch(dir);
+    expect(evaluate(b.summaries.slice(0, 1), b.checks, REQUIRED)[0].verdict).toBe('review');
+  });
+
+  it('two failing Claude checks fail the summary; an outside fail beside a disagreement fails it too', () => {
+    const { dir } = setup({ skipClaude: ['p1'] });
+    const sha = shownSha256(mkText('p1'));
+    writeFileSync(join(dir, 'claude-checks', 'p1.1.json'), JSON.stringify({ ...check('p1', sha, 'claude', false), checker: 'a' }));
+    writeFileSync(join(dir, 'claude-checks', 'p1.2.json'), JSON.stringify({ ...check('p1', sha, 'claude', false), checker: 'b' }));
+    let b = loadBatch(dir);
+    expect(evaluate(b.summaries.slice(0, 1), b.checks, REQUIRED)[0].verdict).toBe('failed');
+    writeFileSync(join(dir, 'claude-checks', 'p1.2.json'), JSON.stringify({ ...check('p1', sha, 'claude'), checker: 'b' }));
+    const gptFail = JSON.stringify(check('p1', sha, 'gpt', false));
+    writeFileSync(join(dir, 'checks.jsonl'), gptFail + '\n');
+    b = loadBatch(dir);
+    expect(evaluate(b.summaries.slice(0, 1), b.checks, REQUIRED)[0].verdict).toBe('failed');
+  });
+
+  it('a runner ruling on the exact text settles a review; a ruling on other text does not', async () => {
+    const { profile, dir } = setup({ fails: { p2: 'claude', p3: 'claude' } });
+    let r = await run({ profile, batch: 'b1' });
+    expect(r.review).toBe(2);
+    const review = readFileSync(join(dir, 'review.md'), 'utf8');
+    expect(review).toMatch(/Name p2[\s\S]*claude says unsupported[\s\S]*fine/);
+    expect(review).toMatch(/rulings\.jsonl/);
+    expect(readFileSync(join(dir, 'held.md'), 'utf8')).not.toMatch(/Name p2/);
+    const rule = (pid: string, decision: 'pass' | 'fail', sha = shownSha256(mkText(pid))) =>
+      JSON.stringify({ politician_id: pid, text_sha256: sha, decision, reason: 'read it', at: AT });
+    writeFileSync(join(dir, 'rulings.jsonl'), [rule('p2', 'pass'), rule('p3', 'pass', 'OTHER')].join('\n') + '\n');
+    r = await run({ profile, batch: 'b1' });
+    expect(r.passed).toBe(2);
+    expect(r.review).toBe(1);
+    expect(readFileSync(join(dir, 'PREVIEW.md'), 'utf8')).toMatch(/runner ruled pass: read it/);
+    writeFileSync(join(dir, 'rulings.jsonl'), [rule('p2', 'pass'), rule('p2', 'fail')].join('\n') + '\n');
+    r = await run({ profile, batch: 'b1' });
+    expect(r.passed).toBe(1);
+    expect(r.failed).toBe(1);
+  });
+
+  it('a ruling never turns a failed summary (both checks fail) into a pass, and a bad ruling line is a problem', () => {
+    const { dir } = setup({ skipClaude: ['p1'] });
+    const sha = shownSha256(mkText('p1'));
+    for (const k of ['a', 'b']) writeFileSync(join(dir, 'claude-checks', `p1.${k}.json`), JSON.stringify({ ...check('p1', sha, 'claude', false), checker: k }));
+    writeFileSync(join(dir, 'rulings.jsonl'), JSON.stringify({ politician_id: 'p1', text_sha256: sha, decision: 'pass', reason: 'x', at: AT }) + '\n{"nope":1}\n');
+    const b = loadBatch(dir);
+    expect(b.problems.join(' ')).toMatch(/rulings\.jsonl line 2/);
+    expect(evaluate(b.summaries.slice(0, 1), b.checks, REQUIRED, undefined, undefined, b.rulings)[0].verdict).toBe('failed');
+  });
+
+  it('reports how often the two Claude checks agree', async () => {
+    const { profile, dir } = setup({ skipClaude: ['p1', 'p2', 'p3'] });
+    for (const [pid, second] of [['p1', true], ['p2', false], ['p3', true]] as const) {
+      const sha = shownSha256(mkText(pid));
+      writeFileSync(join(dir, 'claude-checks', `${pid}.1.json`), JSON.stringify({ ...check(pid, sha, 'claude'), checker: 'a' }));
+      writeFileSync(join(dir, 'claude-checks', `${pid}.2.json`), JSON.stringify({ ...check(pid, sha, 'claude', second), checker: 'b' }));
+    }
+    writeFileSync(join(dir, 'checks.jsonl'), '');
+    const r = await run({ profile, batch: 'b1' });
+    expect(r.passed).toBe(2);
+    expect(r.familyAgreement.claude).toEqual({ agree: 2, both: 3 });
+    expect(summaryLine(r)).toMatch(/the two Claude checks agree on 2 of 3 \(67%\)/);
+    expect(summaryLine(r)).not.toMatch(/GPT|Gemini/);
+    expect(readFileSync(join(dir, 'PREVIEW.md'), 'utf8')).toMatch(/the two Claude checks agree on 2 of 3/);
+  });
 
   it('dry run writes nothing to the database, and writes PREVIEW.md and held.md', async () => {
     const { profile, dir } = setup({ fails: { p2: 'gpt' } });
@@ -191,7 +286,7 @@ describe('summary-write', () => {
     const b = loadBatch(dir);
     expect(b.problems).toEqual([]);
     const c = b.checks.find((x) => x.family === 'claude' && x.politician_id === 'p1')!;
-    expect(c.checker).toBe('claude-subagent');
+    expect(c.checker).toBe('claude-subagent:1');
     expect(Number.isNaN(Date.parse(c.at))).toBe(false);
   });
 
@@ -250,7 +345,7 @@ describe('summary-write', () => {
 
   it('a Claude check covering every sentence still passes', () => {
     const sha = shownSha256(TWO.text);
-    const [e] = evaluate([TWO], [both('claude', sha), both('gpt', sha), both('gemini', sha)], REQUIRED);
+    const [e] = evaluate([TWO], [both('claude', sha), { ...both('claude', sha), checker: 'claude-y' }], REQUIRED);
     expect(e.verdict).toBe('passed');
   });
 

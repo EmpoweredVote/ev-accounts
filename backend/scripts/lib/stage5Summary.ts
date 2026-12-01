@@ -208,8 +208,93 @@ export function actClaimProblems(draft: SummaryDraft, findings: Finding[]): stri
   return problems;
 }
 
+const GUN_WORD = String.raw`(?:firearms?|guns?|weapons?|handguns?|ammunition)`;
+/**
+ * A bill named only by its subject: "a bill relating to firearms", "a gun bill", "legislation on weapons", where the
+ * phrase ends the clause (a citation marker, punctuation or the end follows). "A bill on guns in schools" says what
+ * the bill does and is left to the checker.
+ */
+const SUBJECT_ONLY = [
+  new RegExp(String.raw`\b(?:bills?|measures?|legislation|acts?)\s+(?:relating|related|pertaining|concerning|regarding|about|on|dealing with|addressing)\s+(?:to\s+)?${GUN_WORD}(?:\s+(?:and|or)\s+${GUN_WORD})?\s*(?=$|[.,;:\[]|\s(?:and|but)\s)`, 'i'),
+  new RegExp(String.raw`\b${GUN_WORD}(?:[- ]related)?\s+(?:bills?|measures?|legislation)\s*(?=$|[.,;:\[]|\s(?:and|but)\s)(?!\s*,?\s*(?:which|that|to)\b)`, 'i'),
+];
+/**
+ * Words that read the person's vote as a stand on the bill. A gated vote shows no position, so these may not describe
+ * one. Describing the vote itself ("a bill nearly all senators supported", "passed without opposition") is fine: a
+ * match with a word for the other voters just before it, or with no object after it, is skipped.
+ */
+const POSITION_WORDS = /\b(?:in (?:support|favou?r) of|(?:his|her|their) (?:support|backing|opposition|position|stance)|(?:support(?:s|ed)?|back(?:s|ed)?|favou?r(?:s|ed)?|champion(?:s|ed)?|opposed) (?:the|a|an|this|that|bills?|measures?|legislation)\b)/i;
+const OTHER_VOTERS = /\b(?:everyone|everybody|nearly|almost|all|unanimous(?:ly)?|members|senators|representatives|legislators|lawmakers|colleagues)\b[^.;]{0,30}$/i;
+const gatesOf = (f: Finding) => [...new Set(Object.values(f.gate_by_topic ?? {}).filter((g) => g && g !== 'none'))];
+
+/**
+ * Two of the checker's rules that need no judgement (checker rules 8 and 10), refused by code:
+ * - a bill described only by its subject (`SUBJECT_ONLY`);
+ * - a part whose every cited record is a gated vote (and cites no non-gated finding on the same bill) that calls the
+ *   vote support, backing, opposition or a position (`POSITION_WORDS`).
+ * Whether a multi-subject vote is described as the whole bill is left to the checker.
+ */
+export function gateAndSubjectProblems(draft: SummaryDraft, findings: Finding[]): string[] {
+  const byId = new Map(findings.map((f) => [f.id, f]));
+  const problems: string[] = [];
+  draft.sentences.forEach((s, i) => {
+    if (s.lead) return;
+    const ps = partsOf(s);
+    ps.forEach((p, j) => {
+      const where = ps.length > 1 ? `sentence ${i + 1}, part ${j + 1}` : `sentence ${i + 1}`;
+      const records = p.cites.map((id) => byId.get(id)).filter((f): f is Finding => f?.kind === 'record');
+      // Only a part that cites a vote or a sponsorship describes a bill; a statement may name its subject.
+      const m = records.length ? SUBJECT_ONLY.map((re) => re.exec(p.text)).find(Boolean) : undefined;
+      if (m) problems.push(`${where}: describes a bill only by its subject ("${m[0].trim()}"); say what the bill does, or leave it out`);
+      if (!records.length) return;
+      const byBill = new Map<string, Finding[]>();
+      for (const f of records) byBill.set(f.instrument_id ?? f.id, [...(byBill.get(f.instrument_id ?? f.id) ?? []), f]);
+      const allGated = [...byBill.values()].every((fs) => fs.every((f) => gatesOf(f).length > 0));
+      const w = POSITION_WORDS.exec(p.text);
+      if (allGated && w && !OTHER_VOTERS.test(p.text.slice(0, w.index))) {
+        const kinds = [...new Set(records.flatMap(gatesOf))].join(', ');
+        problems.push(`${where}: calls a gated vote (${kinds}) "${w[0]}"; a gated vote shows no position on the topic, so say only how the person voted`);
+      }
+    });
+  });
+  return problems;
+}
+
+const DOES = String.raw`(?:require[sd]?|requiring|ban(?:s|ned)?|banning|allow(?:s|ed)?|allowing|let(?:s|ting)?|end(?:s|ed)?|ending|make[sd]?|making|made|bar(?:s|red)?|barring|create[sd]?|creating|repeal(?:s|ed)?|repealing|add(?:s|ed)?|adding|set(?:s|ting)?|expand(?:s|ed)?|expanding|limit(?:s|ed)?|limiting|restrict(?:s|ed)?|restricting|remove[sd]?|removing|change[sd]?|changing|move[sd]?|moving|cut(?:s|ting)?|stop(?:s|ped)?|stopping)`;
+/** Words that say what a bill does: "a bill to …", "which requires …", "voted to end …", "a bill requiring …". */
+const DESCRIBES = [
+  new RegExp(String.raw`\b(?:bills?|acts?|measures?|legislation|amendments?|resolutions?)\b[^.;\[]{0,40}?\b(?:to|that|which|would)\b`, 'i'),
+  new RegExp(String.raw`\b(?:bills?|acts?|measures?|legislation|amendments?)\s+${DOES}\b`, 'i'),
+  new RegExp(String.raw`\b(?:which|that)\s+(?:would\s+)?${DOES}\b`, 'i'),
+  new RegExp(String.raw`\b(?:voted|moved|sought|worked)\s+to\s+\w`, 'i'),
+];
+
+/**
+ * Ruling 8, amended 2026-12-01 ("No, needs bill text"): what a bill does may be said only from its stored text or the
+ * bill reading. A part that cites a vote or sponsorship on a bill with neither, and says what a bill does
+ * (`DESCRIBES`), is refused; naming the bill ("voted for SB 9") is fine. `hasText(instrument_id)` is true when the
+ * store holds the bill's operative text or `subjects.json` holds a reading of it.
+ */
+export function billTextProblems(draft: SummaryDraft, findings: Finding[], hasText: (instrumentId: string) => boolean): string[] {
+  const byId = new Map(findings.map((f) => [f.id, f]));
+  const problems: string[] = [];
+  draft.sentences.forEach((s, i) => {
+    if (s.lead) return;
+    const ps = partsOf(s);
+    ps.forEach((p, j) => {
+      const cited = p.cites.map((id) => byId.get(id)).filter((f): f is Finding => !!f);
+      const where = ps.length > 1 ? `sentence ${i + 1}, part ${j + 1}` : `sentence ${i + 1}`;
+      const bills = [...new Set(cited.filter((f) => f.kind === 'record' && !!f.instrument_id).map((f) => f.instrument_id!))];
+      const missing = bills.filter((b) => !hasText(b));
+      if (!missing.length || !DESCRIBES.some((re) => re.test(p.text))) return;
+      for (const b of missing) problems.push(`${where}: describes ${b}, but no text of that bill is stored, so only the finding's note says what it does; cite a bill whose text is stored, or say only how the person voted (Ruling 8)`);
+    });
+  });
+  return problems;
+}
+
 /** Mechanical problems with a draft, in plain words; empty = clean. */
-export function lintSummary(draft: SummaryDraft, ctx: { findings: Finding[]; code: Stage5Code; sides: string }): string[] {
+export function lintSummary(draft: SummaryDraft, ctx: { findings: Finding[]; code: Stage5Code; sides: string; hasBillText?: (instrumentId: string) => boolean }): string[] {
   const problems: string[] = [];
   const ids = new Set(ctx.findings.map((f) => f.id));
   const n = draft.sentences.length;
@@ -250,6 +335,8 @@ export function lintSummary(draft: SummaryDraft, ctx: { findings: Finding[]; cod
     }
   });
   problems.push(...actClaimProblems(draft, ctx.findings));
+  problems.push(...gateAndSubjectProblems(draft, ctx.findings));
+  if (ctx.hasBillText) problems.push(...billTextProblems(draft, ctx.findings, ctx.hasBillText));
   return problems;
 }
 
@@ -258,13 +345,28 @@ export function lintSummary(draft: SummaryDraft, ctx: { findings: Finding[]; cod
  * verdict or any sentence verdict is 'fail'; a re-run never clears an earlier fail (a rewrite has a new sha). Any fail
  * holds, a claude fail fails outright, and a required family with no check holds.
  */
+/** A family listed twice in `required` needs two checks by different checkers (see `missingChecks`). */
 export function summaryVerdict(checks: SummaryCheck[], sha256: string, required: SummaryCheck['family'][]): 'passed' | 'held' | 'failed' {
   const mine = checks.filter((c) => c.text_sha256 === sha256);
   const failed = (c: SummaryCheck) => c.verdict === 'fail' || c.sentences.some((x) => x.verdict === 'fail');
   if (mine.some((c) => c.family === 'claude' && failed(c))) return 'failed';
   if (mine.some(failed)) return 'held';
-  for (const fam of required) if (!mine.some((c) => c.family === fam)) return 'held';
+  if (missingChecks(mine, required).length) return 'held';
   return 'passed';
+}
+
+/**
+ * What `required` still lacks among `checks` (already filtered to one text). A family named n times needs n checks
+ * from n different `checker` names: two files that name the same checker count once. Returns one line per gap.
+ */
+export function missingChecks(checks: SummaryCheck[], required: SummaryCheck['family'][]): string[] {
+  const out: string[] = [];
+  for (const fam of [...new Set(required)]) {
+    const need = required.filter((f) => f === fam).length;
+    const have = new Set(checks.filter((c) => c.family === fam).map((c) => c.checker)).size;
+    if (have < need) out.push(need === 1 ? `no ${fam} check on this text` : `${have} of ${need} ${fam} checks on this text (each needs its own checker name)`);
+  }
+  return out;
 }
 
 /** Share of items on which every checker agreed; 0 for none. */

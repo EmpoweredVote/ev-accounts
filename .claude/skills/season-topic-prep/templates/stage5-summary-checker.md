@@ -1,8 +1,8 @@
 # Stage 5 summary check — {{TOPIC_KEY}} — {{PERSON}}
 
 <!-- Orchestrator: do not fill this by hand. `checkerPrompt()` in `backend/scripts/stage5/summary-inputs.ts` fills
-     every slot and refuses an unfilled {{…}}. The checker is never the writer. It reads this file only. Outside
-     models (GPT, Gemini) get the same file and the same output format; no database, no `.env`, no other files. -->
+     every slot and refuses an unfilled {{…}}. The checker is never the writer. It reads this file only. Each summary
+     gets two of these files, checked by two separate subagents; no database, no `.env`, no other files. -->
 
 You check one summary of what a person has said or done on **{{TOPIC_NAME}}**. You see the summary as it will be
 shown, the full text of every finding it cites (placed under the sentence that cites it), and the person's outcome.
