@@ -191,6 +191,67 @@ Two bodies missing together is a pattern, and the booklet's own subtitle says wh
 *General and School Districts*. Santa Monica is a charter city that runs its own election. ▶ It
 costs us nothing here: those chairs were already dated and are already seated.
 
+## 🟢 THE CERTIFIED READ IS DONE, AND NOT ONE WINNER MOVED
+
+`read-certified-sov.mjs` reads Los Angeles's certified **Statement of Votes Cast**
+(`4348_scv_excelv2.zip`, published 2026-11-27 17:43 Pacific) and compares it with the table this
+directory built from the live feed on 2026-11-30. Output: `certified-2026-11-27.json`.
+
+| | |
+|---|---|
+| workbooks in the archive | 409 — 307 candidate contests, the rest measures and judicial retentions |
+| contests our table anchors to | 124; **123 read** (the missing one is the San Bernardino Wrightwood slice, another county) |
+| candidate totals compared | 332 |
+| **races whose winner set moved** | **0** |
+
+🟢 **THE JOIN IS ON THE COUNTY'S OWN CONTEST ID, NEVER ON A TITLE.** Every filename and every
+workbook carries it (`cc10541`), and our anchors already hold it. The workbook's id is checked
+against the filename's, so a renamed or mis-shipped file cannot pass as the contest we asked for.
+
+🟢 **AND THE EXCEL ARCHIVE SIDESTEPS THE WHOLE PDF FAMILY OF DEFECT**: each workbook names its own
+columns in a header row, so there is no coordinate pairing to get wrong.
+
+### What the read had to get right
+
+🔴🔴 **THERE IS NO GRAND TOTAL ROW.** Each precinct prints three rows — `POLLING PLACE`,
+`VBM PORTION`, `TOTAL` — so a reader that sums every row counts the county twice. `--control`
+proves that filter is load-bearing rather than decorative: summing every row returns **exactly
+double** (1,739 votes over 4 rows becomes 3,478 over 12), and the run stops if it does not.
+
+🟢 **THE DOCUMENT CLOSES ITS OWN ARITHMETIC AND IS MADE TO.** For every precinct, `TOTAL` must
+equal `POLLING PLACE` + `VBM PORTION`, column by column: **27,441 column totals checked, 0
+failed.** That one check covers the row filter, the column mapping and the number parsing at once.
+
+### 🔴 THE PRECINCT FILE IS SHORT ON PURPOSE — DO NOT USE IT FOR A TOTAL
+
+69 of the 123 contests sum BELOW the live feed, by 1 to 33 votes. That is not a discrepancy; it is
+the county's disclosure, in its own words on the results page:
+
+> Records containing voter selection in precincts with 1 ballot cast has been redacted to protect
+> a voter's right to cast a secret ballot.
+
+▶ **The explanation is tested, not recited.** A ballot carries at most `seats` votes, so the votes
+missing can never exceed the ballots missing times the seats — anything more would be a different
+defect wearing redaction's clothes. **69 of 69 fit**, over 1,204 absent ballots. The gate fires on
+the direction and the arithmetic, not on the size.
+
+### 🟢 WHICH IS WHY IT DOES NOT MATTER HERE: WE STORE NO VOTE COUNTS
+
+`essentials.race_candidates` has **no vote column**. It carries `result` (`won`/`lost`/…),
+`result_source`, `result_recorded_at` and `result_certainty`, and the constraint allows
+`result_certainty` to be only **`called`** or **`certified`**. So what the certified document has
+to settle is the **winner set**, and it settles all 123 identically.
+
+⚠ **AND THE FEED WAS ALREADY THE CERTIFIED COUNT WHEN WE READ IT.** Los Angeles certified on
+2026-11-27 and the 2026-11-30 read came three days later, so the SOV is not a replacement for
+those numbers — it is a second, independent document that agrees with them. That is worth more
+than a fresher copy of the same source.
+
+🔴 **`CC_0456` RECORDED ITS 72 SEATS AS `result_certainty = 'called'`, AND THEY ARE NOW
+CERTIFIABLE.** Its own header says so: *"every one of the 72 is `result_certainty = 'called'`;
+none is `certified` yet."* Upgrading them, with the SOV as `result_source`, is part of this pass
+and not a separate errand.
+
 ## RULING 2026-11-30 — how a winner is paired with a chair at an at-large board
 
 Settled, and it follows `CC_0557`'s Hermosa Beach paragraph rather than inventing a second
