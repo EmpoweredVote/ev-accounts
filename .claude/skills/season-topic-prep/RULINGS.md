@@ -473,6 +473,10 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
     other time"); a different act ("funding their own" for "accepting a grant"); a bill said to set standards it
     only requires others to meet; a qualifier dropped from a person's own words; an added word of size or degree
     ("large").
+  - **Amended 2026-12-01 (voting rights, Utah answer key): a requirement stated bigger than the text is a real error.**
+    "Requires ID numbers on mail ballot envelopes" for a bill that asks for "the last four digits" of an ID is a fail:
+    how much a voter must give is part of what the bill does. Runner: "Yes, an error". Say "the last four digits of
+    an ID number". Leaving out an alternative (a photocopy for a voter with no state ID) is still fine under Ruling 7.
 - **Date and source:** 2026-11-22, Chris Andrews, in conversation, on the answer keys in
   `.planning/research/s3-prep-gun-policy/stage5/summaries/consistency-test/key/` and `…/trial-nv/key.html`.
 
