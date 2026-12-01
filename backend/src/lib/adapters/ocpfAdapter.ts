@@ -33,7 +33,8 @@
  * largest QUARTER, not the whole history. Live-verified behaviour the windows rely on:
  *   - StartDate / EndDate are INCLUSIVE ("12/31/2025" to "12/31/2025" returns that day).
  *   - Either bound may be sent alone, so the two open-ended edge windows below catch any
- *     record dated before OCPF_FIRST_YEAR or after the current year.
+ *     record dated before OCPF_FIRST_YEAR or after the current year. (Re-checked 2026-11-21.)
+ *   - pageSize is capped at 50,000 by the server (see OCPF_MAX_WINDOW).
  * 🔴 A record with NO date cannot fall in any window. There were none among the 212,497
  * stored ocpf rows on 2026-10-02 (contribution_date is never null), but that is the one
  * shape the windows cannot see.
@@ -68,12 +69,19 @@ const OCPF_BASE = 'https://api.ocpf.us';
 // file header). It must exceed the largest window any filer can produce, because there is
 // no total-count field to check against: `summary` is null on every response.
 //
-// Sizing evidence, measured live 2026-08-17 across ALL 20 ocpf politician_sources, each
-// fetched as full history in one request: the largest filer is cpf 15710 at 89,557 records
-// in 3,491 ms, next is 15931 at 32,941. pageSize=100000 returned 89,557 (not truncated), so
-// the server imposes no ceiling below that. 250,000 leaves ~2.8x headroom over the current
-// worst case while still being a real bound rather than "infinity".
-const OCPF_MAX_WINDOW = parseInt(process.env.OCPF_MAX_WINDOW ?? '250000', 10);
+// 🔴 OCPF REFUSES pageSize > 50,000. Measured live 2026-11-21: any larger value is answered
+// HTTP 400 `{"title":"Search too broad","detail":"pageSize can be at most 50000."}`, and the
+// 2026-11-01 run failed all 20 sources that way. Until then this was 250,000 (sized
+// 2026-08-17, when the server imposed no ceiling and whole-history requests reached 89,557
+// records). Windows are calendar quarters now, and the largest quarter measured is 12,149
+// (cpf 15710, 2026-10-02), so 50,000 is ~4x headroom. An env value above the ceiling is
+// clamped rather than sent, because the server would reject every request.
+export const OCPF_PAGE_SIZE_CEILING = 50_000;
+export function ocpfMaxWindow(raw: string | undefined): number {
+  const n = parseInt(raw ?? '', 10);
+  return n > 0 ? Math.min(n, OCPF_PAGE_SIZE_CEILING) : OCPF_PAGE_SIZE_CEILING;
+}
+const OCPF_MAX_WINDOW = ocpfMaxWindow(process.env.OCPF_MAX_WINDOW);
 
 // First calendar year fetched in quarterly windows. Anything older is still read, by the
 // open-ended "before" window — this only decides where the quarters start. The oldest
@@ -140,6 +148,49 @@ export function ocpfWindows(firstYear: number, lastYear: number): OcpfWindow[] {
   return windows;
 }
 
+// ---------------------------------------------------------------------------
+// Rate limit — OCPF answers 429 after ~58 quick requests (measured 2026-11-21)
+// ---------------------------------------------------------------------------
+//
+// 🔴 Measured live 2026-11-21: 58 back-to-back requests succeed, the 59th gets HTTP 429 with
+// `Retry-After: 10` ("Too many requests. Please slow down..."). A source is ~130 quarter requests,
+// so the 2026-11-21 hand run failed all 20 sources within 10 seconds, the first one at 2009-Q4.
+// Two defences: space requests at least OCPF_MIN_INTERVAL_MS apart (default 1,100 ms, under 60 a
+// minute), and on a 429 wait Retry-After and try again. Pacing makes a source ~2.5 min of fetching,
+// inside the 10-minute per-source budget in campaignFinanceScheduler.ts.
+const OCPF_MAX_429_RETRIES = 5;
+let lastOcpfRequestAt = 0;
+
+function ocpfMinIntervalMs(): number {
+  const n = parseInt(process.env.OCPF_MIN_INTERVAL_MS ?? '', 10);
+  return n >= 0 ? n : 1_100;
+}
+
+/** Retry-After in ms: seconds or an HTTP date; 10 s when absent or unreadable, at most 2 min. */
+export function retryAfterMs(header: string | null, now = Date.now()): number {
+  const fallback = 10_000;
+  if (!header) return fallback;
+  const secs = Number(header);
+  const ms = Number.isFinite(secs) ? secs * 1000 : Date.parse(header) - now;
+  return Number.isFinite(ms) && ms >= 0 ? Math.min(ms, 120_000) : fallback;
+}
+
+function sleepOrAbort(ms: number, signal?: AbortSignal): Promise<void> {
+  if (ms <= 0) return Promise.resolve();
+  return new Promise((resolve, reject) => {
+    signal?.throwIfAborted();
+    const t = setTimeout(() => { signal?.removeEventListener('abort', onAbort); resolve(); }, ms);
+    const onAbort = () => { clearTimeout(t); reject(signal!.reason); };
+    signal?.addEventListener('abort', onAbort, { once: true });
+  });
+}
+
+async function paceOcpf(signal?: AbortSignal): Promise<void> {
+  const wait = lastOcpfRequestAt + ocpfMinIntervalMs() - Date.now();
+  await sleepOrAbort(wait, signal);
+  lastOcpfRequestAt = Date.now();
+}
+
 async function fetchOcpfWindow(
   cpfId: string,
   window: OcpfWindow,
@@ -160,21 +211,31 @@ async function fetchOcpfWindow(
     (window.end ? `&EndDate=${window.end}` : '');
 
   let response: Response;
-  try {
-    const requestSignal = externalSignal
-      ? AbortSignal.any([externalSignal, AbortSignal.timeout(30_000)])
-      : AbortSignal.timeout(30_000);
-    response = await fetch(url, { signal: requestSignal });
-  } catch (err) {
-    throw new Error(
-      `[ocpfAdapter] fetch error cpfId=${cpfId} window=${label}: ${err instanceof Error ? err.message : String(err)}`,
-      { cause: err }
-    );
+  for (let attempt = 0; ; attempt++) {
+    await paceOcpf(externalSignal);
+    try {
+      const requestSignal = externalSignal
+        ? AbortSignal.any([externalSignal, AbortSignal.timeout(30_000)])
+        : AbortSignal.timeout(30_000);
+      response = await fetch(url, { signal: requestSignal });
+    } catch (err) {
+      throw new Error(
+        `[ocpfAdapter] fetch error cpfId=${cpfId} window=${label}: ${err instanceof Error ? err.message : String(err)}`,
+        { cause: err }
+      );
+    }
+    if (response.status !== 429 || attempt >= OCPF_MAX_429_RETRIES) break;
+    const waitMs = retryAfterMs(response.headers?.get?.('retry-after') ?? null);
+    console.warn(`[ocpfAdapter] 429 for cpfId=${cpfId} window=${label} — waiting ${waitMs}ms (retry ${attempt + 1}/${OCPF_MAX_429_RETRIES})`);
+    await sleepOrAbort(waitMs, externalSignal);
   }
 
   if (response.status !== 200) {
+    // Carry OCPF's own reason: on 2026-11-01 every request failed with "HTTP 400 ... window=…–12/31/1994",
+    // which read as a bad date window. The body said "pageSize can be at most 50000."
+    const detail = (await response.text().catch(() => '')).replace(/\s+/g, ' ').slice(0, 200);
     throw new Error(
-      `[ocpfAdapter] HTTP ${response.status} for cpfId=${cpfId} window=${label}`
+      `[ocpfAdapter] HTTP ${response.status} for cpfId=${cpfId} window=${label}${detail ? `: ${detail}` : ''}`
     );
   }
 
@@ -546,4 +607,16 @@ class OcpfAdapter implements SourceAdapter, StreamingAdapter {
  */
 export function createOcpfAdapter(signal?: AbortSignal): SourceAdapter {
   return new OcpfAdapter(signal);
+}
+
+/**
+ * assertOcpfRunHealthy throws when every source in a run failed, so the job exits non-zero and
+ * Render emails the same day. Each source has already had its turn; a partial failure stays a
+ * per-source 'failed' row. Until 2026-11-21 a run where all 20 sources got HTTP 400 exited 0,
+ * and the monthly job-health staleness rule would have needed 40 days to notice.
+ */
+export function assertOcpfRunHealthy(run: { sources: number; failed: number }): void {
+  if (run.sources > 0 && run.failed >= run.sources) {
+    throw new Error(`ocpf: all ${run.sources} source(s) failed — see ingestion_runs`);
+  }
 }

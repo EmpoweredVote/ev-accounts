@@ -17,8 +17,10 @@ vi.mock('./db.js', () => ({
 import {
   getRecalibrationFlags,
   getAllRecalibrationFlags,
+  getUserLenses,
   replaceUserLenses,
   findUnknownTopicIds,
+  isUnacknowledgedLensDeletionError,
 } from './compassUserLensService.js';
 
 // ---------------------------------------------------------------------------
@@ -322,20 +324,116 @@ describe('findUnknownTopicIds — existence, not season membership', () => {
 // replaceUserLenses
 // ---------------------------------------------------------------------------
 
-describe('replaceUserLenses — whole-set replace, atomically', () => {
+/**
+ * Stand in for the owner's stored set. The service reads it inside the
+ * transaction (FOR UPDATE) to work out what the caller is about to destroy.
+ */
+function storedKeys(keys: string[]) {
+  clientQueryMock.mockImplementation(async (sql: string) =>
+    String(sql).includes('SELECT key') ? { rows: keys.map(key => ({ key })) } : { rows: [] }
+  );
+}
+
+describe('replaceUserLenses — a deletion must be named', () => {
   const LENS = { key: 'u_7f3a91', name: 'My lens', topic_ids: [TOPIC] };
 
-  it('deletes the lenses the caller no longer sends', async () => {
-    clientQueryMock.mockResolvedValue({ rows: [] });
+  // 🔴 THE REGRESSION THIS FILE EXISTS FOR. Measured against prod 2026-11-22:
+  // three lenses stored, a one-lens PUT, two gone, HTTP 200, no history table.
+  // One transient GET failure is enough to make the client send that payload.
+  it('refuses to destroy a stored lens the caller neither kept nor named', async () => {
+    storedKeys(['u_7f3a91', 'u_aaa001', 'u_bbb002']);
+    poolQueryMock.mockResolvedValue({ rows: [] });
+
+    await expect(replaceUserLenses(USER, [LENS])).rejects.toMatchObject({
+      code: 'LENS_DELETE_NOT_ACKNOWLEDGED',
+      keys: ['u_aaa001', 'u_bbb002'],
+    });
+
+    const issued = clientQueryMock.mock.calls.map(c => String(c[0]));
+    expect(issued).toContain('ROLLBACK');
+    expect(issued).not.toContain('COMMIT');
+    expect(issued.some(q => q.includes('DELETE'))).toBe(false);
+    expect(issued.some(q => q.includes('INSERT'))).toBe(false);
+  });
+
+  // The degenerate case, also measured: lenses:[] wiped the account at HTTP 200.
+  it('refuses an empty payload against a non-empty stored set', async () => {
+    storedKeys(['u_7f3a91']);
+    poolQueryMock.mockResolvedValue({ rows: [] });
+
+    await expect(replaceUserLenses(USER, [])).rejects.toMatchObject({
+      code: 'LENS_DELETE_NOT_ACKNOWLEDGED',
+      keys: ['u_7f3a91'],
+    });
+  });
+
+  // ⚠ REPOINTED AT THE SOFT DELETE, NOT RETIRED. The statement changed shape in
+  // CC_0468 (a `deleted_at = now()` UPDATE, not a DELETE); the behaviour it
+  // guards did not. A guard that passes because the thing it watched no longer
+  // exists is not a guard, so it now watches the statement that actually does
+  // the deleting.
+  it('deletes exactly the keys the caller named, and no others', async () => {
+    storedKeys(['u_7f3a91', 'u_aaa001']);
+    poolQueryMock.mockResolvedValue({ rows: [] });
+
+    await replaceUserLenses(USER, [LENS], ['u_aaa001']);
+
+    const deleteCall = clientQueryMock.mock.calls.find(c =>
+      String(c[0]).includes('deleted_at = now()')
+    );
+    expect(String(deleteCall?.[0])).toContain('owner_id = $1');
+    // 🔴 THE NAMED KEYS, NOT THE SURVIVORS. This parameter used to be the
+    // complement of the payload — `NOT (key = ANY(...))` — which is what made a
+    // short payload a delete-the-rest.
+    expect(deleteCall?.[1]).toEqual([USER, ['u_aaa001']]);
+    expect(String(deleteCall?.[0])).not.toContain('NOT (key');
+  });
+
+  it('lets a user clear every lens when they say so', async () => {
+    storedKeys(['u_7f3a91']);
+    poolQueryMock.mockResolvedValue({ rows: [] });
+
+    await expect(replaceUserLenses(USER, [], ['u_7f3a91'])).resolves.toEqual([]);
+
+    const issued = clientQueryMock.mock.calls.map(c => String(c[0]));
+    expect(issued).toContain('COMMIT');
+  });
+
+  // ⚠ RENAMED AND REPOINTED. As written against the old code this asserted that
+  // no `DELETE` was issued — which, after CC_0468, would pass no matter what the
+  // function did, because there is no DELETE in it any more. It now asserts what
+  // it always meant: an unnamed key is not deleted, by any statement.
+  it('issues no soft delete at all when nothing was named', async () => {
+    storedKeys(['u_7f3a91']);
     poolQueryMock.mockResolvedValue({ rows: [] });
 
     await replaceUserLenses(USER, [LENS]);
 
-    const deleteCall = clientQueryMock.mock.calls.find(c => String(c[0]).includes('DELETE'));
-    expect(deleteCall).toBeDefined();
-    // Scoped to the owner AND to the keys that survived — never a blanket delete.
-    expect(String(deleteCall?.[0])).toContain('owner_id = $1');
-    expect(deleteCall?.[1]).toEqual([USER, ['u_7f3a91']]);
+    expect(
+      clientQueryMock.mock.calls.some(c => String(c[0]).includes('deleted_at = now()'))
+    ).toBe(false);
+    expect(clientQueryMock.mock.calls.some(c => String(c[0]).includes('DELETE'))).toBe(false);
+  });
+
+  // The read that decides has to hold the rows it read, or a concurrent PUT can
+  // slip a new lens in between the check and the delete.
+  it("locks the owner's rows while it decides", async () => {
+    storedKeys([]);
+    poolQueryMock.mockResolvedValue({ rows: [] });
+
+    await replaceUserLenses(USER, [LENS]);
+
+    const select = clientQueryMock.mock.calls.find(c => String(c[0]).includes('SELECT key'));
+    expect(String(select?.[0])).toContain('FOR UPDATE');
+    expect(select?.[1]).toEqual([USER]);
+  });
+
+  it('exposes the error through a type guard', async () => {
+    storedKeys(['u_aaa001']);
+    poolQueryMock.mockResolvedValue({ rows: [] });
+
+    const err = await replaceUserLenses(USER, []).catch(e => e);
+    expect(isUnacknowledgedLensDeletionError(err)).toBe(true);
   });
 
   it('rolls back and releases the client when a write fails', async () => {
@@ -368,13 +466,91 @@ describe('replaceUserLenses — whole-set replace, atomically', () => {
   });
 
   it('trims the name so a lens cannot be saved as whitespace', async () => {
-    clientQueryMock.mockResolvedValue({ rows: [] });
+    storedKeys([]);
     poolQueryMock.mockResolvedValue({ rows: [] });
 
     await replaceUserLenses(USER, [{ ...LENS, name: '  My lens  ' }]);
 
     const insert = clientQueryMock.mock.calls.find(c => String(c[0]).includes('INSERT'));
     expect(insert?.[1]?.[2]).toBe('My lens');
+  });
+
+  it('soft-deletes a named lens instead of destroying the row', async () => {
+    storedKeys(['u_7f3a91', 'u_aaa001']);
+    poolQueryMock.mockResolvedValue({ rows: [] });
+
+    await replaceUserLenses(USER, [LENS], ['u_aaa001']);
+
+    const issued = clientQueryMock.mock.calls.map(c => String(c[0]));
+    // 🔴 The row must survive. A DELETE here is the thing this task removed.
+    expect(issued.some(q => /DELETE\s+FROM\s+inform\.compass_user_lenses/i.test(q))).toBe(false);
+    const soft = clientQueryMock.mock.calls.find(c => String(c[0]).includes('deleted_at = now()'));
+    expect(String(soft?.[0])).toContain('owner_id = $1');
+    expect(String(soft?.[0])).toContain('key = ANY($2::text[])');
+    // 🔴 Load-bearing for retry idempotency: a repeated PUT naming an already
+    // deleted key must match nothing and write no second history row.
+    expect(String(soft?.[0])).toContain('AND deleted_at IS NULL');
+    expect(soft?.[1]).toEqual([USER, ['u_aaa001']]);
+  });
+
+  it('does not count the owner\'s own soft-deleted lenses as stored', async () => {
+    // Without the filter, every later PUT 409s forever on a lens they deleted.
+    storedKeys(['u_7f3a91']);
+    poolQueryMock.mockResolvedValue({ rows: [] });
+
+    await replaceUserLenses(USER, [LENS]);
+
+    const select = clientQueryMock.mock.calls.find(c => String(c[0]).includes('FOR UPDATE'));
+    expect(String(select?.[0])).toContain('deleted_at IS NULL');
+  });
+
+  it('still sees ANOTHER owner\'s soft-deleted key as taken', async () => {
+    // 🔴 THE LOAD-BEARING EXCEPTION. Soft-deleted rows stay under the global
+    // unique index, so the upsert's `WHERE owner_id = $1` predicate fails against
+    // them — updating nothing, inserting nothing, 200, and a lens quietly missing.
+    poolQueryMock.mockResolvedValue({ rows: [{ key: 'u_7f3a91' }] });
+
+    await expect(replaceUserLenses(USER, [LENS])).rejects.toMatchObject({
+      code: 'LENS_KEY_TAKEN',
+      keys: ['u_7f3a91'],
+    });
+
+    const probe = poolQueryMock.mock.calls.find(c => String(c[0]).includes('owner_id <> $1'));
+    // ⚠ Without this, an undefined probe passes the next line forever
+    // (String(undefined) contains no deleted_at).
+    expect(probe).toBeDefined();
+    expect(String(probe?.[0])).not.toContain('deleted_at');
+  });
+
+  it('resurrects a key its own owner re-creates, keeping created_at', async () => {
+    storedKeys([]);
+    poolQueryMock.mockResolvedValue({ rows: [] });
+
+    await replaceUserLenses(USER, [LENS]);
+
+    const upsert = clientQueryMock.mock.calls.find(c => String(c[0]).includes('ON CONFLICT'));
+    expect(String(upsert?.[0])).toContain('deleted_at = NULL');
+    expect(String(upsert?.[0])).not.toContain('created_at = ');
+  });
+
+  it('writes nothing at all when the saved lens is unchanged', async () => {
+    // Review Focus 4. The client PUTs the whole set on every save; without this
+    // one rename writes a history row per lens, each with two full row copies.
+    storedKeys(['u_7f3a91']);
+    poolQueryMock.mockResolvedValue({ rows: [] });
+
+    await replaceUserLenses(USER, [LENS]);
+
+    const upsert = clientQueryMock.mock.calls.find(c => String(c[0]).includes('ON CONFLICT'));
+    expect(String(upsert?.[0])).toContain('IS DISTINCT FROM');
+  });
+});
+
+describe('getUserLenses — a deleted lens is gone from the read', () => {
+  it('asks only for live lenses', async () => {
+    mockRows([]);
+    await getUserLenses(USER);
+    expect(String(poolQueryMock.mock.calls[0]?.[0])).toContain('deleted_at IS NULL');
   });
 });
 

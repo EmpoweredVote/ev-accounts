@@ -3,7 +3,8 @@ import { mkdirSync, mkdtempSync, readFileSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { californiaBillIdOf, pubinfoBody, nvBillUrlFromList, nvFollow, nvListUrl, nvReadVotes, alsoVotes, buildRollCall, CO_FLOOR_ACTION, CO_MOTION_ACTION, INDEX, ndAssembly, mnLegislature, mnResolverUrl, mnVoteFromResolver, KS_MOTION_ACTION, mdVoteFromProceedings, sdIntroducedText, sdNamedOnText, sdRecordSponsors, sdSameMember, sdSessionMembers, sdSponsorsOnText, type IndexedVote, meFollow, meHouseListUrl, meHousePdfs, meHouseRows, meListMotionIsOnTheBill, meReadVotes, meSenateRows } from './fetch-legislature-rollcalls.js';
+import { californiaBillIdOf, pubinfoBody, nvBillUrlFromList, nvFollow, nvListUrl, nvReadVotes, alsoVotes, buildRollCall, CO_FLOOR_ACTION, CO_MOTION_ACTION, INDEX, ndAssembly, mnLegislature, mnResolverUrl, mnVoteFromResolver, KS_MOTION_ACTION, mdVoteFromProceedings, sdIntroducedText, sdNamedOnText, sdRecordSponsors, sdSameMember, sdSessionMembers, sdSponsorsOnText, type IndexedVote, meFollow, meHouseListUrl, meListDay, meRecordFiles, meHousePdfs, meHouseRows, meListMotionIsOnTheBill, meReadVotes, meSenateBlockedRows, meSenateRows, hiReadBillPage, hiYear } from './fetch-legislature-rollcalls.js';
+import { ME_SENATE_LISTS } from '../../../src/lib/maineLegislatureMembers.js';
 
 // The saved Utah House page: roll call 100 of the 2025 General Session, HB 237, 71 yeas, 0 nays, 4 absent.
 const HOUSE = readFileSync(fileURLToPath(new URL('../../../src/lib/__fixtures__/stateRollCall/ut-2025GS-100-H.html', import.meta.url)), 'latin1');
@@ -836,11 +837,11 @@ describe('the legislature\'s own vote list — California, from the PUBINFO copy
 describe('the legislature\'s own vote list — Maine', () => {
   // Saved 2026-11-19 from legislature.maine.gov and cut to what the tool reads: the House's list and PDF list (rows of
   // LD 1971, roll calls 1 and 67), and the Senate's list (LD 1971, and rows typed by hand in ways the tool must survey).
+  // Senators are named from the saved lists (maineLegislatureMembers.ts): no members page is fetched.
   const fx = (f: string): string => readFileSync(fileURLToPath(new URL(`../../../src/lib/__fixtures__/stateRollCall/${f}`, import.meta.url)), 'utf8');
   const LIST = fx('me-132-house-list.html');
   const PDFS = fx('me-132-house-pdfs.html');
   const SEN = fx('me-132-senate-list.html');
-  const SENATORS = fx('me-senators-132.html');
   const swap = (t: string, from: string, to: string): string => {
     expect(t.includes(from)).toBe(true);
     return t.replace(from, to);
@@ -848,21 +849,32 @@ describe('the legislature\'s own vote list — Maine', () => {
   const H = 'https://legislature.maine.gov/house/Repository/Documents/132/RollCalls/';
   const S = 'https://legislature.maine.gov/uploads/visual_edit/';
 
-  it('starts from the House\'s list of the Legislature, then its PDF list, the Senate\'s list and the Senate\'s members', () => {
+  it('starts from the House\'s list of the Legislature, then its PDF list and the Senate\'s list', () => {
     expect(meHouseListUrl('132')).toBe('https://legislature.maine.gov/house/Documents/RollCalls?Legislature=132');
-    expect(meHouseListUrl('2025')).toBeNull();
+    expect(meHouseListUrl('128')).toBe('https://legislature.maine.gov/house/Documents/RollCalls?Legislature=128');
+    for (const s of ['2025', '127', '12']) expect([s, meHouseListUrl(s)]).toEqual([s, null]);
+    // then the Legislative Record's two listings, for the votes neither list gives a file for
+    const rec = (n: string) => [`https://lldc.mainelegislature.org/Open/LegRec/${n}/House/`, `https://lldc.mainelegislature.org/Open/LegRec/${n}/Senate/`];
     expect(meFollow(LIST, '132')).toEqual(['https://legislature.maine.gov/house/Documents/RollCallPDF?Legislature=132',
-      'https://legislature.maine.gov/132nd-roll-calls', 'https://legislature.maine.gov/senate/senators/9536']);
+      'https://legislature.maine.gov/132nd-roll-calls', ...rec('132')]);
+    expect(meFollow(LIST, '130')).toEqual(['https://legislature.maine.gov/house/Documents/RollCallPDF?Legislature=130',
+      'https://legislature.maine.gov/130th-roll-calls', ...rec('130')]);
+    // the 129th's list has its own address; the 128th's rows link only /LawMakerWeb pages, read from the Record
+    expect(meFollow(LIST, '129')).toEqual(['https://legislature.maine.gov/house/Documents/RollCallPDF?Legislature=129',
+      'https://legislature.maine.gov/129th-senate-roll-calls', ...rec('129')]);
+    expect(meFollow(LIST, '128')).toEqual(['https://legislature.maine.gov/house/Documents/RollCallPDF?Legislature=128',
+      'https://legislature.maine.gov/128th-roll-calls', ...rec('128')]);
+    for (const s of ['128', '129', '130', '131', '132']) for (const u of meFollow(LIST, s)) expect([u, /LawMakerWeb|\/senators\//i.test(u)]).toEqual([u, false]);
     expect(INDEX.ME.minGapMs).toBe(1_000);
   });
 
   it('finds the bill\'s floor votes on the bill and on its Majority report in both chambers, and counts its motions', () => {
-    const bi = meReadVotes(LIST, '132', 'LD 1971', [PDFS, SEN, SENATORS]);
+    const bi = meReadVotes(LIST, '132', 'LD 1971', [PDFS, SEN]);
     expect(bi.floor.map((v) => [v.url, v.motion])).toEqual([[`${H}033.541.132S1.pdf#LD1971`, 'ACC MAJ OTP AS AMENDED REP'], [`${H}034.574.132S1.pdf#LD1971`, 'Enactment'],
       [`${S}roll-call-605-ld-1971.pdf#LD1971`, 'ACCEPT MAJ OTP-A REPORT'], [`${S}roll-call-606-ld-1971.pdf#LD1971`, 'PASSAGE TO BE ENGROSSED'], [`${S}roll-call-634-ld-1971.pdf#LD1971`, 'ENACTMENT']]);
     expect(bi.motions).toEqual([]);
     expect(bi.unread).toEqual([]);
-    const min = meReadVotes(swap(LIST, 'ACC MAJ OTP AS AMENDED REP', 'ACC MIN OUGHT NOT TO PASS REP'), '132', 'LD 1971', [PDFS, swap(SEN, '(Motion: ACCEPT&nbsp;MAJ&nbsp;OTP-A REPORT)', '(Motion: ACCEPT REPORT "B" OTP-A)'), SENATORS]);
+    const min = meReadVotes(swap(LIST, 'ACC MAJ OTP AS AMENDED REP', 'ACC MIN OUGHT NOT TO PASS REP'), '132', 'LD 1971', [PDFS, swap(SEN, '(Motion: ACCEPT&nbsp;MAJ&nbsp;OTP-A REPORT)', '(Motion: ACCEPT REPORT "B" OTP-A)')]);
     expect(min.motions).toEqual(['House 541 ACC MIN OUGHT NOT TO PASS REP', 'Senate 605 ACCEPT REPORT "B" OTP-A']);
     expect(min.floor).toHaveLength(3);
   });
@@ -886,10 +898,10 @@ describe('the legislature\'s own vote list — Maine', () => {
     // "# 107" links roll-call-108-ld-436.pdf: the file's number is kept, and the PDF must print it
     expect(rows.filter((r) => r.rc === 108).map((r) => r.files[0])).toEqual([`${S}roll-call-108-ld-436.pdf`, `${S}roll-call-108-ld-827.pdf`]);
     // a row with no motion typed is read (the PDF's question decides); a row linking two files is not
-    const bi = meReadVotes(LIST.replace(/LD 1971/g, 'LD 209'), '132', 'LD 209', [PDFS, SEN, SENATORS]);
+    const bi = meReadVotes(LIST.replace(/LD 1971/g, 'LD 209'), '132', 'LD 209', [PDFS, SEN]);
     expect(bi.floor.map((v) => v.url)).toContain(`${S}roll-call-39-ld-209.pdf#LD209`);
     expect(bi.motions).toContain('Senate 31 ADOPTION');
-    const two = meReadVotes(LIST, '132', 'LD 209', [PDFS, swap(SEN, '(Motion: ADOPTION)', '(Motion: ENACTMENT)'), SENATORS]);
+    const two = meReadVotes(LIST, '132', 'LD 209', [PDFS, swap(SEN, '(Motion: ADOPTION)', '(Motion: ENACTMENT)')]);
     expect(two.unread).toEqual([`Senate 31 ENACTMENT: the list links 2 files for it (${S}roll-call-31-hp-131-1.pdf, ${S}roll-call-31-hp-131.pdf)`]);
   });
 
@@ -898,16 +910,70 @@ describe('the legislature\'s own vote list — Maine', () => {
     const joined = swap(SEN, `${p605}<p>`, p605.replace(/<\/p>\n$/, ' ')); // the 131st's list has #304 and #305 so
     expect(meSenateRows(joined, '132').filter((r) => r.rc === 605 || r.rc === 606).map((r) => [r.rc, r.files.length, r.motion]))
       .toEqual([[605, 1, 'ACCEPT MAJ OTP-A REPORT'], [606, 1, 'PASSAGE TO BE ENGROSSED']]);
-    expect(meReadVotes(LIST, '132', 'LD 1971', [PDFS, joined, SENATORS]).floor).toHaveLength(5);
+    expect(meReadVotes(LIST, '132', 'LD 1971', [PDFS, joined]).floor).toHaveLength(5);
     const p634 = /<p><a href="\/uploads\/visual_edit\/roll-call-634-[^]*?<\/p>\n/.exec(SEN)![0];
-    expect(meReadVotes(LIST, '132', 'LD 1971', [PDFS, swap(SEN, p634, p634 + p634), SENATORS]).floor).toHaveLength(5);
+    expect(meReadVotes(LIST, '132', 'LD 1971', [PDFS, swap(SEN, p634, p634 + p634)]).floor).toHaveLength(5);
   });
 
-  it('reads no Senate vote while the member list is of another Legislature, and says so', () => {
-    const bi = meReadVotes(LIST, '132', 'LD 1971', [PDFS, SEN, swap(SENATORS, '132nd Maine Senators', '133rd Maine Senators')]);
-    expect(bi.floor.map((v) => v.url)).toEqual([`${H}033.541.132S1.pdf#LD1971`, `${H}034.574.132S1.pdf#LD1971`]);
-    expect(bi.unread).toHaveLength(3);
-    expect(bi.unread![0]).toMatch(/^Senate 605 ACCEPT MAJ OTP-A REPORT: the Senate's member list is of the 133rd Legislature/);
+  it('counts a Senate row that links only a /LawMakerWeb page as not read, relative or absolute, two to a paragraph', () => {
+    // most of the 130th's rows: robots.txt closes /LawMakerWeb, so the row is reported, never opened
+    const lmw = (n: number, abs = false) => `<a href="${abs ? 'http://legislature.maine.gov' : ''}/LawMakerWeb/rollcall.asp?ID=1&amp;chamber=S&amp;serialnumber=${n}"># ${n}</a>`;
+    const blocked = swap(SEN, '<a href="/uploads/visual_edit/roll-call-634-ld-1971.pdf"># 634 </a>', lmw(634, true))
+      .replace('<p><a href="/uploads/visual_edit/roll-call-39-', `<p>${lmw(900)}&nbsp;(6-18-25) LD 1971 - "An Act" (Motion: ENACTMENT) ${lmw(901)} (6-18-25) LD 1971 - "An Act" (Motion: ADOPTION)</p>\n<p><a href="/uploads/visual_edit/roll-call-39-`);
+    expect(meSenateBlockedRows(blocked).map((r) => [r.rc, r.papers, r.motion])).toEqual([[900, ['LD 1971'], 'ENACTMENT'], [901, ['LD 1971'], 'ADOPTION'], [634, ['LD 1971'], 'ENACTMENT']]);
+    const bi = meReadVotes(LIST, '132', 'LD 1971', [PDFS, blocked]);
+    expect(bi.floor).toHaveLength(4);
+    expect(bi.unread).toEqual(['Senate 900 ENACTMENT: the list links no PDF, only a /LawMakerWeb page, which robots.txt closes',
+      'Senate 634 ENACTMENT: the list links no PDF, only a /LawMakerWeb page, which robots.txt closes']);
+    expect(bi.motions).toContain('Senate 901 ADOPTION');
+    expect(meSenateBlockedRows(SEN)).toEqual([]);
+    // a row it cannot read is an error, not a row left out
+    expect(() => meSenateBlockedRows(`<p>${lmw(5)} no date here</p>`)).toThrow(/a \/LawMakerWeb row the reader cannot read/);
+  });
+
+  it('reads no Senate vote of a Legislature with no saved member list, and says so', () => {
+    const was = ME_SENATE_LISTS[132];
+    delete ME_SENATE_LISTS[132];
+    try {
+      const bi = meReadVotes(LIST, '132', 'LD 1971', [PDFS, SEN]);
+      expect(bi.floor.map((v) => v.url)).toEqual([`${H}033.541.132S1.pdf#LD1971`, `${H}034.574.132S1.pdf#LD1971`]);
+      expect(bi.unread).toHaveLength(3);
+      expect(bi.unread![0]).toBe('Senate 605 ACCEPT MAJ OTP-A REPORT: no Senate member list of the 132nd Legislature is saved, so its surnames name no one');
+    } finally { ME_SENATE_LISTS[132] = was; }
+    expect(meReadVotes(LIST, '132', 'LD 1971', [PDFS, SEN]).floor).toHaveLength(5);
+  });
+
+  it('reads the 128th\'s and 129th\'s PDF lists by their own file names, and their Senate lists', () => {
+    const as = (leg: string, files: [string, string][]): string => files.reduce((t, [a, b]) => swap(t, `Documents/132/RollCalls/${a}`, `Documents/${leg}/RollCalls/${b}`),
+      swap(PDFS, '132nd Legislature', leg === '128' ? '128th Legislature' : '129th Legislature'));
+    const p128 = as('128', [['002.001.132R1.pdf', '00001.pdf'], ['004.067.132S1.pdf', '00067.pdf'], ['033.541.132S1.pdf', '00541.pdf'], ['034.574.132S1.pdf', '00574.pdf']]);
+    expect([...meHousePdfs(p128, '128')]).toEqual([[1, `https://legislature.maine.gov/house/Repository/Documents/128/RollCalls/00001.pdf`],
+      [67, `https://legislature.maine.gov/house/Repository/Documents/128/RollCalls/00067.pdf`], [541, `https://legislature.maine.gov/house/Repository/Documents/128/RollCalls/00541.pdf`],
+      [574, `https://legislature.maine.gov/house/Repository/Documents/128/RollCalls/00574.pdf`]]);
+    // the 129th's: no session in the name, and one roll call listed twice (038.089.pdf and 038.089V.pdf) is not read
+    const p129 = as('129', [['002.001.132R1.pdf', '002.001.pdf'], ['004.067.132S1.pdf', '004.067.pdf'], ['033.541.132S1.pdf', '033.541.pdf'], ['034.574.132S1.pdf', '033.541V.pdf']]);
+    expect(meHousePdfs(p129, '129').get(1)).toBe('https://legislature.maine.gov/house/Repository/Documents/129/RollCalls/002.001.pdf');
+    expect(meHousePdfs(p129, '129').get(541)).toBeNull();
+    // another Legislature's file form is a file the list cannot read
+    expect(() => meHousePdfs(p128, '129')).toThrow(/not the House's PDF list of the 129th/);
+    expect(() => meHousePdfs(swap(p128, '00067.pdf', '004.067.pdf'), '128')).toThrow(/the PDF list prints 4 files, links 4 and 3 read/);
+    expect(() => meHousePdfs(swap(p129, '004.067.pdf', '004.067.129R1.pdf'), '129')).toThrow(/the PDF list prints 4 files, links 4 and 3 read/);
+    const L128 = swap(LIST.replace(/Legislature=132/g, 'Legislature=128'), '<option value="132" selected', '<option value="128" selected');
+    // the 128th's Senate list, typed by hand: "Roll Call Number 299", a vote linked twice, a broken link, "number #300"
+    const S128 = '<h1>128th Senate Roll Calls</h1>\n<p><a href="/LawMakerWeb/rollcall.asp?ID=1&amp;chamber=Senate&amp;serialnumber=299">Roll Call Number 299</a> (06/13/17) '
+      + '<a href="/LawMakerWeb/summary.asp?ID=1">LD 1971</a> - An Act (Motion: ENACTMENT)</p>\n<p><a href="rhttp://legislature.maine.gov/LawMakerWeb/rollcall.asp?ID=2&amp;chamber=S&amp;serialnumber=300">'
+      + 'Roll Call number #300</a>&nbsp;(06/14/17) <a href="/LawMakerWeb/rollcall.asp?ID=2&amp;chamber=S&amp;serialnumber=300">LD 1971</a> - An Act (Motion: ACCEPT MIN ONTP RPT)</p>\n';
+    expect(meSenateRows(S128, '128')).toEqual([]);
+    const b128 = meReadVotes(L128, '128', 'LD 1971', [p128, S128]);
+    expect(b128.floor.map((v) => v.url)).toEqual([`https://legislature.maine.gov/house/Repository/Documents/128/RollCalls/00541.pdf#LD1971`,
+      `https://legislature.maine.gov/house/Repository/Documents/128/RollCalls/00574.pdf#LD1971`]);
+    expect(b128.unread).toEqual(['Senate 299 ENACTMENT: the list links no PDF, only a /LawMakerWeb page, which robots.txt closes']);
+    expect(b128.motions).toContain('Senate 300 ACCEPT MIN ONTP RPT');
+    expect(() => meSenateRows(S128, '129')).toThrow(/not the Senate's roll-call list of the 129th/);
+    expect(() => meReadVotes(L128, '128', 'LD 1971', [p128])).toThrow(/needed/);
+    // the 129th's: "129th Senate Roll Calls", and its first files "rc-N.pdf"
+    const S129 = '<h1>129th Senate Roll Calls</h1>\n<p><a href="/uploads/visual_edit/rc-5.pdf">#5</a>&nbsp;(1-31-2019) LD 12 -&nbsp;"An Act" (Motion: ENACTMENT)&nbsp;</p>\n';
+    expect(meSenateRows(S129, '129')).toEqual([{ rc: 5, files: ['https://legislature.maine.gov/uploads/visual_edit/rc-5.pdf'], papers: ['LD 12'], motion: 'ENACTMENT' }]);
   });
 
   it('refuses a list whose printed count is not the rows it read, a row it cannot read, and another Legislature\'s list', () => {
@@ -915,12 +981,109 @@ describe('the legislature\'s own vote list — Maine', () => {
     expect(() => meHouseRows(LIST, '131')).toThrow(/not the House's roll-call list of the 131st/);
     expect(() => meHousePdfs(swap(PDFS, '<strong>4</strong> PDF', '<strong>3</strong> PDF'), '132')).toThrow(/the PDF list prints 3 files, links 4 and 4 read/);
     expect(() => meHousePdfs(swap(PDFS, '034.574.132S1.pdf', '034.574.132X1.pdf'), '132')).toThrow(/the PDF list prints 4 files, links 4 and 3 read/);
-    expect(() => meHousePdfs(swap(PDFS, '033.541.132S1.pdf', '033.574.132S1.pdf'), '132')).toThrow(/roll call 574 has two PDFs/);
+    // two PDFs for one roll call: neither is read, and the vote is reported
+    const twice = swap(PDFS, '033.541.132S1.pdf', '033.574.132S1.pdf');
+    expect(meHousePdfs(twice, '132').get(574)).toBeNull();
+    expect(meReadVotes(LIST, '132', 'LD 1971', [twice, SEN]).unread).toContain('House 574 Enactment: the House\'s list holds two PDFs for it');
     expect(() => meSenateRows(swap(SEN, '<p><a href="/uploads/visual_edit/roll-call-39', '<span><a href="/uploads/visual_edit/roll-call-39'), '132')).toThrow(/the list links \d+ roll-call files and \d+ are in a row/);
     expect(() => meSenateRows(SEN, '131')).toThrow(/not the Senate's roll-call list of the 131st/);
-    expect(() => meReadVotes(LIST, '132', 'SP 97', [PDFS, SEN, SENATORS])).toThrow(/not an LD/);
+    expect(() => meReadVotes(LIST, '132', 'SP 97', [PDFS, SEN])).toThrow(/not an LD/);
     // a House vote on the bill with no PDF is not read, and is reported
     const noPdf = swap(swap(PDFS, '<strong>4</strong> PDF', '<strong>3</strong> PDF'), /<tr>(?:(?!<tr>).)*?034\.574\.132S1\.pdf.*?<\/tr>/s.exec(PDFS)![0], '');
-    expect(meReadVotes(LIST, '132', 'LD 1971', [noPdf, SEN, SENATORS]).unread).toEqual(['House 574 Enactment: no PDF on the House\'s list']);
+    expect(meReadVotes(LIST, '132', 'LD 1971', [noPdf, SEN]).unread).toEqual(['House 574 Enactment: no PDF on the House\'s list']);
+  });
+
+  // The Legislative Record's listings, in the form lldc.mainelegislature.org serves them (read 2026-11-22), cut to a few files.
+  const LR = 'https://lldc.mainelegislature.org/Open/LegRec/132/';
+  const recList = (chamber: 'House' | 'Senate', ...names: string[]): string => `<html><head><title>lldc.mainelegislature.org - /Open/LegRec/132/${chamber}/</title></head><body>`
+    + `<pre><A HREF="/Open/LegRec/132/">[To Parent Directory]</A><br><br>`
+    + [`LegRec132v${chamber === 'House' ? 'HD' : 'SD'}_p2041-2052_RollCallNumberIndex.pdf`, ...names]
+      .map((n) => `    Friday, November 19, 2021  8:45 AM       166525 <A HREF="/Open/LegRec/132/${chamber}/${n}">${n}</A><br>`).join('') + '</pre><hr></body></html>';
+  const RH = recList('House', 'LegRec_2025-06-17_HD_pH0901-0950.pdf', 'LegRec_2025-06-18_HD_pH0951-0999.pdf');
+  const RS = recList('Senate', 'LegRec_2025-06-18_SD_pS724-0764.pdf', 'LegRec_2025-06-19_SD_p0765-0800.pdf');
+
+  it('reads the Legislative Record\'s listing: each sitting day\'s file, the volume\'s indexes passed over', () => {
+    expect([...meRecordFiles(RH, '132', 'House')]).toEqual([['2025-06-17', `${LR}House/LegRec_2025-06-17_HD_pH0901-0950.pdf`], ['2025-06-18', `${LR}House/LegRec_2025-06-18_HD_pH0951-0999.pdf`]]);
+    expect(meRecordFiles(RS, '132', 'Senate').get('2025-06-18')).toBe(`${LR}Senate/LegRec_2025-06-18_SD_pS724-0764.pdf`);
+    // two files of one day: which holds the vote is not known, so neither is read
+    expect(meRecordFiles(recList('House', 'LegRec_2025-06-18_HD_pH0951-0970.pdf', 'LegRec_2025-06-18_HD_pH0971-0999.pdf'), '132', 'House').get('2025-06-18')).toBeNull();
+    expect(() => meRecordFiles(RH, '132', 'Senate')).toThrow(/not the Legislative Record's Senate listing of the 132nd/);
+    expect(() => meRecordFiles(RH, '131', 'House')).toThrow(/not the Legislative Record's House listing of the 131st/);
+    expect(() => meRecordFiles(swap(RH, 'HREF="/Open/LegRec/132/House/LegRec_2025-06-17', 'HREF="/Open/LegRec/131/House/LegRec_2025-06-17'), '132', 'House')).toThrow(/links outside itself/);
+    expect(() => meRecordFiles(recList('House', 'LegRec_2025-06-18_SD_pS0951-0999.pdf'), '132', 'House')).toThrow(/a file of the Record's House listing the fetch cannot read: LegRec_2025-06-18_SD/);
+    expect(() => meRecordFiles(recList('House'), '132', 'House')).toThrow(/holds no day/);
+  });
+
+  it('reads a list\'s typed day in each of its forms, and no day that is not one', () => {
+    for (const [s, d] of [['06/20/2018', '2018-06-20'], ['6-14-2021', '2021-06-14'], ['06/21/18', '2018-06-21'], ['6-18-25', '2025-06-18']]) expect([s, meListDay(s)]).toEqual([s, d]);
+    for (const s of ['02/30/2021', '13/01/2021', '2021-06-14', 'June 14', '']) expect([s, meListDay(s)]).toEqual([s, null]);
+  });
+
+  it('reads from the Legislative Record the House vote with no PDF and the Senate rows that link only /LawMakerWeb', () => {
+    const noPdf = swap(swap(PDFS, '<strong>4</strong> PDF', '<strong>3</strong> PDF'), /<tr>(?:(?!<tr>).)*?034\.574\.132S1\.pdf.*?<\/tr>/s.exec(PDFS)![0], '');
+    const lmw = (n: number) => `<a href="/LawMakerWeb/rollcall.asp?ID=1&amp;chamber=S&amp;serialnumber=${n}"># ${n}</a>`;
+    const blocked = swap(SEN, '<a href="/uploads/visual_edit/roll-call-634-ld-1971.pdf"># 634 </a>', lmw(634))
+      .replace('<p><a href="/uploads/visual_edit/roll-call-39-', `<p>${lmw(900)}&nbsp;(6-19-25) LD 1971 - "An Act" (Motion: ENACTMENT) ${lmw(901)} (6-20-25) LD 1971 - "An Act" (Motion: ENACTMENT)</p>\n<p><a href="/uploads/visual_edit/roll-call-39-`);
+    const bi = meReadVotes(LIST, '132', 'LD 1971', [noPdf, blocked, RH, RS]);
+    expect(bi.floor.map((v) => v.url)).toEqual(expect.arrayContaining([`${LR}House/LegRec_2025-06-18_HD_pH0951-0999.pdf#RC574-LD1971`,
+      `${LR}Senate/LegRec_2025-06-19_SD_p0765-0800.pdf#RC900-LD1971`, `${LR}Senate/LegRec_2025-06-18_SD_pS724-0764.pdf#RC634-LD1971`]));
+    // a day the listing holds no file of is reported with both reasons
+    expect(bi.unread).toEqual(['Senate 901 ENACTMENT: the list links no PDF, only a /LawMakerWeb page, which robots.txt closes, and the Legislative Record\'s Senate listing holds no file of 2025-06-20']);
+    // a typed day that is not one chooses no file
+    expect(meReadVotes(LIST, '132', 'LD 1971', [noPdf, swap(blocked, '(6-19-25)', '(6-31-25)'), RH, RS]).unread).toContain('Senate 900 ENACTMENT: the list links no PDF, only a /LawMakerWeb page, which robots.txt closes, and the list types no day for it, so no file of the Legislative Record is chosen');
+    // two files of the day: reported, not read
+    const two = recList('House', 'LegRec_2025-06-18_HD_pH0951-0970.pdf', 'LegRec_2025-06-18_HD_pH0971-0999.pdf');
+    expect(meReadVotes(LIST, '132', 'LD 1971', [noPdf, SEN, two, RS]).unread).toEqual(['House 574 Enactment: no PDF on the House\'s list, and the Legislative Record\'s House listing holds two files of 2025-06-18']);
+    // with no member list saved, a Senate vote read from the Record names no one either
+    const was = ME_SENATE_LISTS[132];
+    delete ME_SENATE_LISTS[132];
+    try {
+      expect(meReadVotes(LIST, '132', 'LD 1971', [noPdf, blocked, RH, RS]).unread).toContain('Senate 900 ENACTMENT: no Senate member list of the 132nd Legislature is saved, so its surnames name no one');
+    } finally { ME_SENATE_LISTS[132] = was; }
+    expect(() => meReadVotes(LIST, '132', 'LD 1971', [noPdf, blocked, RH])).toThrow(/needed/);
+  });
+});
+
+
+describe('the legislature\'s own vote list — Hawaii', () => {
+  // Cut 2026-11-21 from data.capitol.hawaii.gov (see stateRollCallEvidence.test.ts).
+  const page = (name: string): string => readFileSync(fileURLToPath(new URL(`../../../src/lib/__fixtures__/stateRollCall/${name}.html`, import.meta.url)), 'utf8');
+  const B22 = page('hi-hb1688-2022-bill');
+  const CITE = 'https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=1688&year=2022#';
+  /** Change one thing in a page, and fail the test when the change did not apply. */
+  const edit = (html: string, from: string, to: string): string => { expect(html.includes(from)).toBe(true); return html.replace(from, to); };
+
+  it('names the bill page on the data host by the session\'s year, in both of Open States\' session names', () => {
+    expect(hiYear('2017 Regular Session')).toBe(2017);
+    expect(hiYear('2024')).toBe(2024);
+    expect(hiYear('2024 Special Session')).toBeNull();
+    expect(INDEX.HI.billUrl('2022 Regular Session', 'HB 1688')).toBe('https://data.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=1688&year=2022');
+    expect(INDEX.HI.billUrl('2026', 'SB0012')).toBe('https://data.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=12&year=2026');
+    expect(INDEX.HI.billUrl('2026', 'Bill 12')).toBeNull();
+    expect(INDEX.HI.minGapMs).toBe(1_000);
+  });
+
+  it('cites each floor vote on www with the vote after a #, with the Senate\'s printed tally; counts committee votes and motions', () => {
+    const bi = hiReadBillPage(B22, '2022 Regular Session', 'HB 1688');
+    expect(bi.floor.map((v) => [v.url.replace(CITE, ''), v.tally])).toEqual([
+      ['2022-05-03-House-Final-Reading', null], ['2022-05-03-Senate-Final-Reading', [25, 0, 0]],
+      ['2022-04-12-Senate-Third-Reading', [25, 0, 0]], ['2022-03-03-House-Third-Reading', null]]);
+    // three committee reports and the conference committee's vote; a second reading and a report adopted and referred
+    expect([bi.committee, bi.motion, bi.earlier]).toEqual([4, 2, undefined]);
+    expect(bi.motions!.map((m) => m.slice(0, 22))).toEqual(['2022-02-17 House Repor', '2022-02-08 House Passe']);
+  });
+
+  it('reads no vote of the year before on a carried-over bill\'s page: that year\'s session reads it, once', () => {
+    const bi = hiReadBillPage(edit(B22, '<td><font color="Black">3/3/2022</font></td><td><font color="Black">H</font></td><td><font color="Black">Passed Third Reading with',
+      '<td><font color="Black">3/3/2021</font></td><td><font color="Black">H</font></td><td><font color="Black">Passed Third Reading with'), '2022 Regular Session', 'HB 1688');
+    expect(bi.floor.map((v) => v.url.replace(CITE, ''))).not.toContain('2021-03-03-House-Third-Reading');
+    expect([bi.floor.length, bi.earlier]).toEqual([3, 1]);
+  });
+
+  it('refuses a page of another bill or year, and a floor vote it cannot read', () => {
+    expect(() => hiReadBillPage(B22, '2022 Regular Session', 'HB 1689')).toThrow(/not the status page of HB 1689: HB 1688/);
+    expect(() => hiReadBillPage(B22, '2026', 'HB 1688')).toThrow(/is of 2022, not 2026/);
+    expect(() => hiReadBillPage(edit(B22, 'Representative(s) McDermott, Ward voting no (2)', 'Representative(s) McDermott, Ward voting no (3)'), '2022 Regular Session', 'HB 1688'))
+      .toThrow(/a count that is not the members named/);
   });
 });

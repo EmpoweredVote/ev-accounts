@@ -15,7 +15,11 @@ export function AuthGuard() {
   if (!isAuthenticated) {
     // Redirect to accounts auth hub with return URL
     const returnUrl = encodeURIComponent(window.location.origin + window.location.pathname);
-    window.location.href = `https://login.empowered.vote/login?redirect=${returnUrl}`;
+    // Local dev: the hub never redirects to localhost, so sign in on the
+    // dev-only page instead (compiled out of a production build).
+    window.location.href = import.meta.env.DEV
+      ? `/dev-sign-in?redirect=${returnUrl}`
+      : `https://login.empowered.vote/login?redirect=${returnUrl}`;
     // Return spinner while redirect happens
     return (
       <div className="min-h-screen flex items-center justify-center">

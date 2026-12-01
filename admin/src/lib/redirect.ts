@@ -9,11 +9,12 @@
  * purpose; do not let the copies drift.
  */
 
-const TRUSTED_HOST = 'empowered.vote';
+import { EV_APP_ORIGINS } from './evAppOrigins';
 
 /**
- * Returns `raw` when it is an https URL on empowered.vote or a subdomain of it.
- * Returns null for anything else: missing, malformed, non-https, or off-domain.
+ * Returns `raw` when its origin is one of EV's named apps (evAppOrigins.ts).
+ * Returns null for anything else: missing, malformed, non-https, another port, or
+ * a host not on the list — including other *.empowered.vote subdomains (F6-02).
  *
  * Pure and side-effect free so it can be unit tested without a DOM.
  */
@@ -30,11 +31,10 @@ export function validateRedirectUrl(raw: string | null | undefined): string | nu
   // https only. The hostname check alone accepted http:// until 2026-08-26.
   if (url.protocol !== 'https:') return null;
 
-  // Exact host, or a subdomain. `endsWith` is safe only with the leading dot:
-  // without it, `empowered.vote.example.com` would pass.
-  if (url.hostname !== TRUSTED_HOST && !url.hostname.endsWith(`.${TRUSTED_HOST}`)) {
-    return null;
-  }
+  // The exact origin (scheme, host and port) must be on the named list. Until
+  // 2026-11-29 any subdomain of empowered.vote passed, including
+  // framer.empowered.vote, which Framer hosts (audit F6-02).
+  if (!EV_APP_ORIGINS.includes(url.origin)) return null;
 
   return raw;
 }

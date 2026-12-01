@@ -71,10 +71,38 @@ on:
   # `readrank-question-unit`) also
   # run on a schedule: their
   # data drifts on its own — terms start and end, boundary loads land, research passes write rows —
-  # with no commit to trigger anything. 13:00 UTC = ~06:00 US/Pacific, after the 06:00 UTC FEC ingest
-  # window.
+  # with no commit to trigger anything. 13:00 UTC is chosen to sit after the 06:00 UTC FEC ingest
+  # window and before the 16:00 UTC cal-access ingest, so the checks read a settled day.
+  #
+  # 🔴 :37 AND NOT :00 — GITHUB FIRES SCHEDULED RUNS LATE, AND THE TOP OF THE HOUR IS THE WORST SLOT.
+  # Scheduled workflows are best-effort: GitHub's own guidance is to avoid the start of an hour,
+  # because that is when every cron in the world fires at once. MEASURED 2026-11-25 over the 117
+  # scheduled runs since 2026-07-31, lateness against the 13:00 due time:
+  #
+  #     2026-08   n=31   mean +2.2h   best +0.6h
+  #     2026-09   n=30   mean +4.4h   best +2.9h
+  #     2026-10   n=31   mean +5.3h   best +3.3h
+  #     2026-11   n=24   mean +7.7h   best +5.0h   ← not one run within an hour of due
+  #
+  # ⚠ READ THE TIME IN THIS CRON AS "WHICH DAY", NOT "WHICH HOUR". At the November figures a run due
+  # 13:00 lands between 18:00 and 01:00 UTC — roughly 10:00–17:00 US/Pacific, NOT the ~06:00 the
+  # previous version of this comment implied. Anyone reasoning about ordering against the Render
+  # crons from the number above alone will be wrong by most of a working day.
+  #
+  # WHAT WAS RULED OUT, so nobody re-derives it: the cron expression has not changed since
+  # 2026-07-30; `createdAt == startedAt` on every run, so GitHub is CREATING the run late rather
+  # than queueing it, which excludes concurrency limits and spending caps (those delay a job's
+  # START); the `concurrency` group below is keyed on `github.event_name`, so a push cannot cancel
+  # a scheduled run. It is load-sensitive — across the same 117 runs, weekends average +3.6h
+  # against weekdays' +5.1h.
+  #
+  # ⚠ CADENCE IS NOT THE PROBLEM AND IS NOT WHAT THIS CHANGES: 117 scheduled days since
+  # 2026-07-31, 117 covered, none missed and none doubled. Moving off the hour cannot make
+  # scheduled runs punctual — they are best-effort by contract — it only stops us standing in the
+  # most contended minute of the day. If the monthly figures above keep climbing ~1.5h, runs slip
+  # past 24h and `check:lens-durability`'s 7-day window is the first thing to re-examine.
   schedule:
-    - cron: '0 13 * * *'
+    - cron: '37 13 * * *'
   workflow_dispatch:
 
 # One run per event per ref; a newer push cancels the run it supersedes.
@@ -362,6 +390,33 @@ jobs:
       # downstream. That is the master-only-gate rule in CLAUDE.md, and this is the half that can run
       # on a PR: it reads TEXT, needs no database, and asks whether the author measured — not what the
       # measurement says. Dependency-free and carries the same `if:` as its four siblings.
+      # --- nightly freshness -----------------------------------------------------------------------
+      # 🔴 THE ONLY CHECK HERE THAT WATCHES THIS WORKFLOW RATHER THAN THE CODE, AND IT HAS TO LIVE ON
+      # THIS TRIGGER. Every live-DB tripwire in this file — lens durability, duplicate people,
+      # coverage honesty, rls coverage and the rest — runs ONLY on the schedule. If the schedule
+      # stops, not one of them goes red: they stop running, and a tripwire that is not running reads
+      # exactly like a tripwire with nothing to report. A freshness check placed on the schedule
+      # would die with the thing it watches, so it rides push + PR instead, where the schedule
+      # cannot take it down. Measured 2026-11-25: 60 pushes to master in six days, median gap 1.0h,
+      # worst 18.9h.
+      #
+      # 💰 ZERO ADDED MINUTES, which is the only reason it is allowed to run this often. This job
+      # already runs on every push and PR and finishes inside the one-minute minimum it already
+      # pays. Its own job would have cost ~300 billed minutes a month — the trade the lens-durability
+      # comment already refuses. It qualifies for this job on the stated terms: dependency-free
+      # (`fetch`, no `npm ci`) and carrying the same `if:`.
+      #
+      # ⚠ Gated behind `needs.changes` with the rest of this job, so docs-only pushes pause the
+      # heartbeat; harmless against a 40h threshold. Degrades GREEN if the API is unreachable, per
+      # `migration reservations`' precedent for forks, and says so loudly rather than silently.
+      # Threshold and measurements: scripts/check-nightly-freshness.mjs.
+      - name: nightly freshness
+        if: ${{ !cancelled() }}
+        working-directory: backend
+        run: node scripts/check-nightly-freshness.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
       - name: office-terms incumbency guards
         if: ${{ !cancelled() }}
         run: node backend/scripts/check-office-terms-incumbency-guards.mjs
@@ -1292,6 +1347,58 @@ jobs:
         env:
           DATABASE_URL: ${{ secrets.DATABASE_URL }}
 
+  lens-durability:
+    name: lens durability
+    runs-on: ubuntu-latest
+    # 🔴 ITS OWN JOB PER THE RULE AT THE TOP OF THIS FILE: a check that talks to the database does not
+    # share a job (a masked tripwire is exactly the 2026-08-14 defect). It watches for a user's custom
+    # lenses being DESTROYED. On 2026-11-22 that was measured in production: three lenses stored, a
+    # one-lens PUT, one survivor, HTTP 200, no record of the other two. Nothing else would have said so.
+    # The script and what a drop means live in scripts/check-lens-durability.mjs.
+    #
+    # 🔴 WHY NIGHTLY IS THE RIGHT CADENCE: the recovery floor is daily backups with 7-day retention
+    # (PITR is OFF), so a nightly run leaves about six days of margin to act before the last good
+    # backup ages out.
+    #
+    # 💰 SCHEDULE ONLY — NOT ON PUSH/PR, and the header above requires stating the price of a new job.
+    # This is the 26th job in the file. It costs ~30 billed minutes a month (one nightly run at the
+    # one-minute minimum). What it measures is the lens rows in PROD, which change on the CALENDAR, by
+    # what users and write paths do in production — not by our commits. A push cannot remove a user's
+    # lens, so charging it per push would bill ~494 minutes a month to watch for something pushes never
+    # cause. Same reasoning as `spatial-ref-baseline`, `child-county` and `season-corpus-floor`.
+    #
+    # ⚠ DELIBERATELY NOT IN `ci-ok`'s `needs`. A red nightly must block no merges; the design's
+    # explicit non-goal is "no pager". (Had it joined, the job id is hyphenated, so it would need
+    # bracket syntax: `needs['lens-durability'].result` — `needs.lens-durability.result` parses as
+    # subtraction and reads as failure forever.)
+    #
+    # ⚠ IT FAILS WITHOUT DATABASE_URL INSTEAD OF SKIPPING, deliberately, same as `season-corpus-floor`:
+    # with no connection it measures nothing, and a green "skip" from a tripwire is indistinguishable
+    # from a green "no lens was lost". Use the script's --allow-skip locally.
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    defaults:
+      run:
+        working-directory: backend
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          # Read the pin rather than repeating it. CI on 22 while backend/.node-version
+          # said 20 is what hid the @supabase/supabase-js WebSocket break until production
+          # boot (2026-08-28). The two must not be able to drift again.
+          node-version-file: backend/.node-version
+          cache: npm
+          cache-dependency-path: backend/package-lock.json
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Check no user's custom lenses have gone missing
+        run: npm run check:lens-durability
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+
   headshot-faces:
     name: headshot faces
     runs-on: ubuntu-latest
@@ -1760,7 +1867,7 @@ jobs:
   # still runs when you think it does — this check will not tell you.
   frontends:
     # /admin (the deployed auth app) and /app had no CI at all, so a dependency bump there
-    # was never built before merge. Build both, and run admin's unit tests.
+    # was never built before merge. Build both, and run their unit tests.
     name: frontend build (${{ matrix.dir }})
     runs-on: ubuntu-latest
     needs: changes
@@ -1788,7 +1895,6 @@ jobs:
         run: npm run build
 
       - name: Unit tests
-        if: matrix.dir == 'admin'
         run: npm test
 
   ci-ok:

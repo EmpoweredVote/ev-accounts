@@ -1,0 +1,158 @@
+{
+  "fips": "18083",
+  "county": "Knox",
+  "read": "2026-11-28",
+  "website": "https://knoxcounty.in.gov",
+  "sources": {
+    "commissioners": "knoxcounty.in.gov/commissioners: \"T.J. Brink / President, District 1\", \"Tim Ellerman / Vice-President, District 2\", \"Kellie Streeter / District 3\"",
+    "council": "knoxcounty.in.gov/county-council: \"Mike Morris / President, District 2\", \"Jon Hillenbrand / Vice-President, At-Large\", \"Mary Crismore / Member, District 1\", \"Jay Yochum / Member, District 3\", \"Rich Chattin / Member, District 4\", \"Kevin Meyer / Member, At-Large\", \"Dan Reitmeyer / Vice-President, At-Large\" (the page labels both Hillenbrand and Reitmeyer Vice-President)",
+    "office": "the office's own page, knoxcounty.in.gov/county-departments/<office>, which names the officeholder",
+    "sheriff": "knoxcountyindianasheriffsoffice.com (rendered in Chrome): \"SHERIFF DOUG VANTLIN\"",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"12th Judicial Circuit ( Knox County) / Prosecutor: J. Dirk Carnahan\""
+  },
+  "seats": [
+    {
+      "kind": "commissioner",
+      "district": "1",
+      "holder": "T.J. Brink",
+      "alt": [
+        "Thomas (TJ) Brink"
+      ],
+      "src": "commissioners"
+    },
+    {
+      "kind": "commissioner",
+      "district": "2",
+      "holder": "Tim Ellerman",
+      "alt": [
+        "Timothy J Ellerman II"
+      ],
+      "src": "commissioners"
+    },
+    {
+      "kind": "council",
+      "district": "1",
+      "holder": "Mary Crismore",
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "2",
+      "holder": "Mike Morris",
+      "alt": [
+        "Micheal P Morris"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "3",
+      "holder": "Jay Yochum",
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "4",
+      "holder": "Rich Chattin",
+      "alt": [
+        "Richard Chattin"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Jon Hillenbrand",
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Kevin Meyer",
+      "alt": [
+        "Kevin L Meyer"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Dan Reitmeyer",
+      "src": "council"
+    },
+    {
+      "kind": "assessor",
+      "holder": "Robert Woodward",
+      "alt": [
+        "Robert Woody Woodward"
+      ],
+      "src": "office",
+      "quote": "county-departments/assessor: \"Robert Woodward / Knox County Assessor\""
+    },
+    {
+      "kind": "auditor",
+      "holder": "Lisa Clark-Benock",
+      "src": "office",
+      "quote": "county-departments/auditor: \"Lisa Clark-Benock / Auditor\""
+    },
+    {
+      "kind": "clerk",
+      "holder": "David Shelton",
+      "alt": [
+        "David W Shelton"
+      ],
+      "src": "office",
+      "quote": "county-departments/clerk-of-the-courts: \"Clerk of the Courts / David Shelton / clerk\""
+    },
+    {
+      "kind": "coroner",
+      "holder": "Joseph J. Millspaugh Jr",
+      "alt": [
+        "Joe J Millspaugh"
+      ],
+      "src": "office",
+      "quote": "county-departments/coroner: \"Coroner / Joseph J. Millspaugh Jr / Coroner\""
+    },
+    {
+      "kind": "recorder",
+      "holder": "Kelley Kopp Hopwood",
+      "src": "office",
+      "quote": "county-departments/recorder: \"Kelley Kopp Hopwood / Knox County Recorder\""
+    },
+    {
+      "kind": "sheriff",
+      "holder": "Doug Vantlin",
+      "src": "sheriff"
+    },
+    {
+      "kind": "surveyor",
+      "holder": "Richard A. Vermillion",
+      "alt": [
+        "Richard Dick A Vermillion"
+      ],
+      "src": "office",
+      "quote": "county-departments/surveyor: \"Richard A. Vermillion, PS / Knox County Surveyor\""
+    },
+    {
+      "kind": "treasurer",
+      "holder": "Cendy Joslin",
+      "alt": [
+        "Cendy L Joslin"
+      ],
+      "src": "office",
+      "quote": "county-departments/treasurer: \"Cendy Joslin / Treasurer\""
+    },
+    {
+      "kind": "prosecutor",
+      "holder": "J. Dirk Carnahan",
+      "src": "prosecutor"
+    }
+  ],
+  "omit": [
+    {
+      "kind": "commissioner",
+      "district": "3",
+      "why": "the county page names Kellie Streeter, but she is the same person as the existing row 65aadaef who won Indiana House District 45 on 2026-11-03 and holds it from 2026-11-04; Indiana bars holding both, so who sits now is unsettled. Matt Hoffman won the seat 2026-11-03: create the office and seat him from 2027-01-01, and settle the interim"
+    }
+  ]
+}

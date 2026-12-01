@@ -187,15 +187,30 @@ the bills under `rollcalls_from_legislature`.
 - 🔴 Maine: **no dump vote is placed** either (`record_is_the_floor`). The dump labels members "FAIRCLOTH of
   Bangor" and links some to the wrong person (MILLETT of Waterford, 1,162 votes, to the Cape Elizabeth member), and its
   bill and vote pages are under `/LawMakerWeb/`, which robots.txt disallows. The fetch reads each LD's roll-call list on
-  legislature.maine.gov (House: `/house/Documents/RollCalls`; Senate: `/<132nd>-roll-calls`) and each floor vote's PDF,
+  legislature.maine.gov (House: `/house/Documents/RollCalls`; Senate: `/<132nd>-roll-calls`, the 129th's
+  `/129th-senate-roll-calls`) and each floor vote's PDF,
   pairing each Y/N/X mark with its member by position (`meQuestionIsRead`: enactment, passage to be engrossed,
   final passage, a veto vote, and the vote to accept the **Majority** report, Ought to Pass or Ought Not to Pass,
   `meMajorityReport`; a Minority, lettered or unanimous report, a referral, tabling or indefinite postponement is a
   motion and is skipped). Maine's committees report out every bill, so the Majority report vote decides it (runner,
   2026-11-20). 🔴 **A Yea to accept Ought Not to Pass is a vote AGAINST the bill**: the finding keeps `act: yea` (the
   record's word) and carries `against_bill: true` (`_against.py`, `againstTheBill` in `stage5Prefill.ts`); the bill
-  table counts it as a No, the coder inputs keep it word for word, and the record script leaves it to Opus. The House record before the 131st prints surnames only, and the Senate reads only the Legislature
-  whose member list the Senate's site shows (the 132nd until December 2026): earlier votes fail closed.
+  table counts it as a No, the coder inputs keep it word for word, and the record script leaves it to Opus. Senators are named from saved member lists of the 128th to 132nd
+  (`backend/src/lib/maineLegislatureMembers.ts`, built by `me-member-lists.ts` from the senators pages, the earlier ones
+  as Internet Archive copies); the live senators page is never read, and a Legislature with no saved list (the 133rd
+  until it is added) reads no Senate vote. The 128th to 130th House PDFs print surnames only: each is named from our
+  Open States roster of that Legislature (the same file) as the one member of that family seated on the day, and a
+  surname two seated members share, or one the roster lacks, is kept as printed with no line (the fetch prints how
+  many); a name the PDF prints that Open States lacks is added from the House's own member profile (`HOUSE_ALSO`).
+  The 128th's Senate list links every row only to a /LawMakerWeb page, and the 130th's most rows (`meSenateBlockedRows`);
+  those pages are never opened. Each such vote, and each 128th House vote past roll call 476 (its PDF list stops
+  there), is read from the **Legislative Record**: one PDF per chamber per sitting day on lldc.mainelegislature.org
+  (no robots.txt), found on the Record's directory listing (`meRecordFiles`) by the day the list types, and cited as
+  `…/LegRec/130/Senate/LegRec_2021-06-14_SD_pS0915-0963.pdf#RC338-LD805`. The reader (`readMaineRecord`) checks the
+  cover, the title page's chamber and Legislature, the day at the top of every page and the page number at its foot,
+  reads the two columns by position, and requires the roll call to be printed once, after the address's LD, with each
+  group equal to the counts the tally and the closing sentence print. A day the listing holds no file of, or two, is
+  reported as not read.
 - 🔴 Oregon: **no dump vote is placed** either (`record_is_the_floor`). The dump's floor votes agree with the record
   (0 of 1,320 member votes differ), but each points at the bill's Overview page, which holds every vote of the bill, so
   none can be cited as one vote. The Legislature publishes an Open Data Service (OData, no key, no robots.txt) whose
@@ -304,7 +319,7 @@ roll-call pages.
 | Nevada | 79th to 83rd session (2017-2025, regular sessions; the scan found no special-session bill) | 76 floor roll calls of a 78-bill dry batch, 0 refused; 39 (2019, 2021) have no dump copy; of 37 with one, 1 settled by the tally; 0 tally and 0 of 1,134 member-vote differences (13 dump labels read only after repairing "OâNeill"); see `backend/data/legislatures/nv.json` (2026-11-19) |
 | Oregon | 2017R1 to 2026R1 (regular sessions; the scan found no special-session bill); 2015 SB 941 read live only | 33 floor roll calls of a 184-bill dry batch, 0 refused, 15 votes on a motion skipped; 3 have no dump copy; of 30 with one, 6 settled by the question or the tally; 0 tally and 0 of 1,320 member-vote differences (5 members the dump names otherwise: a short given name or a former name); see `backend/data/legislatures/or.json` (2026-11-20) |
 | California | 2015-2016 to 2025-2026 (regular sessions; the scan found no special-session bill) | 890 floor roll calls of a 577-bill dry batch, read from the PUBINFO copy on this machine, 0 refused, 0 network requests; 21 (all 2017-2018) have no dump copy; of 869 with one, 7 settled among same-moment votes by the exact member votes; 0 tally and 0 of 53,359 member-vote differences; "No vote recorded" counted from the member rows (the summary's abstain figure differs on 357 of 43,971 floor votes); see `backend/data/legislatures/ca.json` (2026-11-20) |
-| Maine | 131st (House only) and 132nd Legislature (2023-2026); the 128th-130th give no line (House surnames only, no Senate member list) | 7 floor roll calls of a 130-bill dry batch (5 House 131st, 1 House and 1 Senate 132nd), 119 votes on a motion skipped from the lists (80 to accept a committee report) and 3 more found to be motions in the PDF (to refer to committee), 6 Senate votes of the 131st not read (no member list for it); 6 with a dump copy, 2 settled by the tally, 1 day with two copies of one tally left unsettled; 0 tally and 0 of 786 member-vote differences; see `backend/data/legislatures/me.json` (2026-11-20) |
+| Maine | House and Senate, 128th to 132nd Legislature (2017-2026); the 128th Senate, most of the 130th's and the 128th House past roll call 476 read from the Legislative Record (lldc.mainelegislature.org) | 101 floor roll calls of a 130-bill dry batch (House 5, 6, 10, 14, 22 for the 128th to 132nd; Senate 6, 17 and 21 for the 129th, 131st and 132nd), Majority report votes counted as on the bill; 5 refused by the PDF (4 motions, 1 with no tally); 21 of 3,169 member votes of the 128th-130th House kept as printed (a surname two seated members share); 99 with a dump copy; 6 of 9,819 member votes differ, all paired senators (the dump counts a pair as the way each would have voted), and 2 tallies differ by those pairs; a separate 130th sample read 5 Senate roll calls (2026-11-21). The 128th and 130th read again with the Record (2026-11-22): 32 floor roll calls, up from 15, 0 refused; all 17 votes not read before now read (128th House 3, Senate 3; 130th Senate 11); all 32 with a dump copy, 0 tally and 0 of 3,194 member-vote differences; 13 dump labels placed nowhere (the two 128th Pierces; one Record misprint, "GUREIN"); see `backend/data/legislatures/me.json` (2026-11-22) |
 | Mississippi | 2018 to 2026 (2017 holds no bills; 20171E only resolutions) | 67 floor roll calls of a 289-bill dry batch, all with a dump copy: 2 dump tallies short by one vote (the name before a total that runs over a line), 8 member votes missing from the dump, 0 of 5,975 member-vote differences; 5,919 of 5,983 record votes linked to a person (four members Open States does not hold); see `backend/data/legislatures/ms.json` (2026-11-17) |
 
 Washington's own sites refuse our reader (`robots.txt`), so Washington has no roll-call reader here and keeps its

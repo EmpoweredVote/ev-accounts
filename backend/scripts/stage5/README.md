@@ -31,6 +31,7 @@ Python as `python3 -I scripts/stage5/<tool>.py`. `<batch>` is the batch folder, 
 | prompts | `stage5_prompts.py search-briefs\|bill-table\|quote-check\|coder-jobs --profile <topic-profile.json> …` | The builders every state copied and edited (7 copies of the search-brief script alone). Search briefs from the profile's `search` block, written per state so an import reads one state only; bill-table prompts with the `{all}` rulings and this state's; quote-check prompts and `qc/to-check.json` from the dry run; a jobs file for any coder wave. Exit 1, writing nothing, on an unfilled slot |
 | prompts | `quote-check-validate.ts <batch dir> <stage5 dir>` | Checks every finding on `qc/to-check.json` has an answer that parses, then appends the answers to `quote-checks.jsonl` once |
 | slim | `leg.py A\|B --profile <topic-profile.json> --state xx --state-name <Name> [--answer <file>] [--cap N]` · `leg.py sessions …` · `leg.py log "<line>"` | Runs a session leg as a SLIM Opus session: its card plus `templates/stage5-slim-rules.md`, started with `claude -p --safe-mode`. A desktop session starts at 110,000 to 126,000 tokens and re-reads them on every step; a slim one starts at about 7,000 (13,000 with its card). The leg ends with one last line, which is the exit code: `DONE` 0, `STOP question <file>` 10, `STOP write <preview>` 11, `STOP blocked` 12, anything else 2. `--answer` resumes the same session with the runner's words. The small desktop session that starts the legs follows `session_card.py desk`. 🔴 A slim session is unattended, so every leg runs with `STAGE5_NO_DB_WRITE=1`: `topic:stage5-write --apply`, `verify-stance-research --apply`, `approve-batch` and `write-batch.sh apply` refuse (exit 5, `scripts/lib/noWriteGuard.ts`). The desk runs the write and the approval on the runner's yes. The guard covers those tools, not a hand-written SQL statement **Size cap (2026-11-14):** a leg is a chain of sessions. The session adds each log line with `leg.py log`, which answers with its size read from its own transcript; past the cap (default 100,000 tokens; the profile's `slim_cap`; `--cap 0` = off) it writes `<desk>/CONTINUE-<leg>-<n>.md`, ends with `STOP handover <file>`, and this tool starts a fresh session with the card, the rules and that note, without waking the desk. An `--answer` goes to a fresh session when the stopped one is past the cap and left a note. A hand-over inside 8 steps stops the leg as blocked. Replayed over Tennessee's legs (159 and 152 steps, ending at 322,000 and 233,000 tokens), a cap of 100,000 costs 43% to 45% less |
+| local pilot | `local_pilot_sample.py --roster <roster.tsv> --out <dir> [--n 100]` | The 100-person local-official pilot draw (spec 2026-11-22 §8). Reads the seed from `<out>/seed.txt` (exit 2 if the runner has not recorded it), keeps the first row per politician_id among `level = local`, strata by office title (council-and-mayor / county / sheriff / other; each at least 10 when the pool allows), California capped at its pool share, no state over its share + 1. Writes `sample.tsv` and `strata.md`. `stage5_prompts.py search-briefs` uses the profile's `search.local_subjects` for local people |
 | legislature | `legislature.py show xx \| check [xx] \| new xx --name <Name>` | Legislature profiles, `backend/data/legislatures/<xx>.json`: what a state's legislature is like (hosts, votes mode and floor rule, how texts mark changes, what our reader can open, the search and bill-table notes), written once and read by every topic. `check` fails a profile that is missing a part, leaves a votes or texts host out of `reader_access`, or names a topic or a rung. The cards, `stage5_prompts.py` and `check_fill_quotes.py` read it; session A writes or refreshes it at hand-over. On file: mo, ca, wa |
 | bills | `check_fill_quotes.py --fills <dir> --texts <dir> --state xx [--flag <key>] [--skip <id>]...` | Each quote in a bill-text fill must be in the saved text, as printed or as it reads after struck words are removed (9 per-state copies replaced). The legislature's own section labels come from its profile. Exit 1 on a miss or a fill with no saved text. Washington: 795 parts, 2 misses, the same as its own script; California: 774, 0 |
 | session | `session_card.py A\|B --profile <topic-profile.json> --state xx --state-name <Name> [--worktree <dir>] [--out <file>]` | Writes the one short page a Stage 5 session reads in place of the skill file, STAGE5.md, the runbook and this README (about 3,000 tokens for about 31,000, which were carried on every step). Every topic value comes from the profile (`templates/stage5-topic-profile.example.json`): topic key, folders, the ladder's sides, whether the record pass by script is approved, the skip rule's control groups, the settled rulings. With no control groups the card says to search everyone. Exit 1, writing nothing, on an unfilled `{{…}}` slot or a half-filled profile |
@@ -206,3 +207,68 @@ does the start-up in one step (fetch, `.env` link, install, tracker, the state f
 lease, the desk card) and `desk.py close` the close-out (`close_state.py`, then `DESK-REPORT.md` with the facts the
 final report needs). It never takes a held lease, never picks a 🛑 row, and writes nothing to the database.
 
+
+**Maine's record, older Legislatures (2026-11-21).** The Maine reader read 57 floor roll calls of its 130-bill dry
+batch and now reads 95: the 128th to 130th House (21) and the 131st Senate (17, up from 0). Senators are named from
+member lists of the 128th to 132nd saved in the repo (`backend/src/lib/maineLegislatureMembers.ts`, rebuilt with
+`openstates/me-member-lists.ts`), so the live senators page is no longer fetched and the 132nd keeps reading after the
+133rd is seated; add the 133rd's list when it is. The older House PDFs print surnames only, and each is named from our
+Open States roster of that Legislature: 42 of 3,169 member votes stay as printed with no line (21 a surname two seated
+members share), and the fetch prints the count. Against the dump, 6 of 9,603 member votes differ, all six paired
+senators. Each new refusal was watched failing on a planted fault (46 in the reader, 7 in the fetch). Maine leaves 🛑
+in `STATE-QUEUE-gun-policy.md`. Details and gaps: `backend/data/legislatures/me.json`.
+
+**After Oregon and Hawaii (2026-11-21).** Measured over eight states: a state costs 8M to 13M units whatever its
+size (Nevada, 55 people: 143,115 a person; Minnesota, 203: 65,389), because about 3.6M of it is fixed: the desk
+(1.4M to 1.9M over its whole session), session A's own steps (132 to 151 steps, 1.36M to 1.77M, in seven of eight
+states) and session B's (0.67M when nothing goes wrong). What changed, each with the number behind it:
+
+- **Sponsorships in the reader test.** Nevada, Oregon and Hawaii each stopped a live run at recipe step 9 on the page
+  that proves a sponsorship (three runner stops, three tool edits mid-run, 13 of their 18 gate runs). Their dry
+  batches had listed those pages (81, 428 and 1,266) and nothing read one. `sponsor-page-check.ts` reads a sample as
+  the verifier will, and `pilot_batch.py --verdict` gives no verdict without it. On Nevada's old list it fails 6 of
+  6 pages; on Colorado's it passes 6 of 6.
+- **Session A is `run_setup.py`**: eight steps for A1 to A5, stopping only where a person is needed. The scripts each
+  state copied from the state before are shared tools now: `results_scope.py` with `results-scope-data.ts` (the same
+  scope, ids and roster as Oregon's, Hawaii's and Nevada's own copies, byte for byte), `stage5_prompts.py triage`,
+  `setup_store.py` (Oregon's store step replayed: the same files, apart from two rows a ruling changed later) and
+  `bill_table.py join`. The link check runs before the sponsor cover. The quote check's control is built in.
+- **`check_fill_quotes.py` reads numbers and single words.** Over 3,848 real quote parts of eight states, the old
+  rule caught 0 of 996 planted number changes and 424 of 1,422 planted word changes; the new one about 9 in 10 of
+  each, and fails 32 honest parts (a label the fill added in front).
+- **`link_check.py` wants every record of a linked member.** Nevada: 39 of the 40 lines leg B added by hand are
+  named. It also names 3 unlinked records in Hawaii and 257 in North Dakota, on batches already written: check
+  whether the votes on them reached those people another way.
+- **The gate's `snippet-page-code`**: 122 of 27,939 written snippets hold markup or an unreadable character (100 of
+  them in one Virginia batch).
+- **The desk.** `desk.py write` is the write stop in one step, on one of the runner's two kinds of yes, and it never
+  approves when the read-back does not match the write. `leg.py --say` files the runner's words and resumes, and a
+  stop prints its question. `desk.py slim` prints the commands for a desk in a terminal: 6,470 tokens at the start,
+  against about 135,000 in the desktop app.
+- **A log line is never a step of its own** (3 to 17 such steps a leg, about 0.15M a state), and a searcher runs
+  `topic-stage5-find.ts check` on its own file (10 files in three states were refused for a party word and reworded
+  by the main session).
+- Not built: mapping a blank to its reason without a hand step. All 31 such rows of four states were blanks the
+  record script wrote with no `shows_side`; whether a vote on a no-position bill shows a side is in the bill table's
+  free text. It needs a `side` key on a no-position row, which is a ruling.
+- **`summary-second-opinion.ts`** (position summaries, step 3). `--profile <topic-profile.json> --batch <name> [--models a,b] [--timeout 180]`
+  sends each `checker/<politician_id>.md` to one GPT and one Gemini model through `opencode run`, in an empty temp dir
+  with secrets stripped from the environment, and appends one check per (summary, model) to `checks.jsonl`. It skips a
+  (person, sha256, model) already in `checks.jsonl`, so a whole-batch re-run sends only new text, and it refuses
+  (records nothing) a checker file whose embedded sha256 or person is not that row's. A timeout, error or
+  unusable reply is recorded as a fail ("no usable reply: …"), never a pass. Models come from `--models` or the profile's
+  `second_opinion_models`; use `opencode-go/gpt-6-luna` and `opencode-go/gemini-4-argon`. 🔴 The `opencode/…` models are
+  pay-as-you-go and answered "Insufficient balance" (HTTP 402, as an error event with exit 0) on 2026-11-22; only
+  `opencode-go/…` models run on the plan.
+- **The rest of the position-summary tools** (recipe: STAGE5.md section 7b; all take `--profile <topic-profile.json> --batch <name>`):
+  - `summary-inputs.ts [--state xx|federal] [--people id,id] [--max-findings 25]` builds `summaries/<batch>/writer/<n>.md`
+    (about 10 people each), `people.json` and an empty `drafts/` for people coded `seated` or `doesnt-fit` with a saved finding.
+  - `summary-assemble.ts` turns the writers' `drafts/*.json` into `summaries.jsonl` (each row carries the code's
+    outcome, seat value and file sha256), `lint-refused.jsonl` and `checker/<politician_id>.md` (whose Claude checker
+    writes `claude-checks/<politician_id>.json`). A bad draft goes to the refused file; it never stops the run. A
+    `drafts/rewrite-*.json` draft replaces that person's earlier one, once per person.
+  - `summary-write.ts [--apply --yes "<the runner's words>"]` is a dry run by default (`PREVIEW.md`, `held.md`, the
+    all-pass rate and each outside model's verdict agreement with Claude). It fails a check that skips a sentence and
+    holds a row whose code file changed since step 3. With `--apply --yes` it writes the draft season only and records the old text in
+    `old-context.jsonl` and the run in `write-log.jsonl`. It refuses off-topic and duplicated rows, and it needs the
+    `summary_sha256` column (its migration is applied separately).

@@ -1,6 +1,7 @@
 import { useEffect, useState, useCallback } from 'react';
 import { useAuthStore } from '../store/authStore';
 import { workosEnabled, hasWorkosSession } from '../lib/workosAuth';
+import { refreshAccessToken } from '../lib/api';
 
 interface FCPost {
   postId: string;
@@ -40,9 +41,8 @@ export default function PostHistory() {
     }
 
     try {
-      const res = await fetch(url, {
-        headers: { Authorization: `Bearer ${accessToken}` },
-      });
+      const get = (token: string) => fetch(url, { headers: { Authorization: `Bearer ${token}` } });
+      let res = await get(accessToken);
 
       if (res.status === 401) {
         // fc cannot verify WorkOS-issued tokens until it gets the dual-issuer
@@ -52,8 +52,25 @@ export default function PostHistory() {
           setState('error-generic');
           return;
         }
-        useAuthStore.getState().clearAuth();
-        return;
+        // Our token may just have expired: get a fresh one from the session
+        // cookie and retry once. Only a 401 from the session check itself signs
+        // the visitor out; a server or network failure does not (audit F6-04).
+        let fresh: string | null;
+        try {
+          fresh = await refreshAccessToken();
+        } catch {
+          setState('error-generic');
+          return;
+        }
+        if (!fresh) {
+          useAuthStore.getState().clearAuth();
+          return;
+        }
+        res = await get(fresh);
+        if (res.status === 401) {
+          setState('error-generic');
+          return;
+        }
       }
 
       if (res.status === 403) {

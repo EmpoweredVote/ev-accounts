@@ -1,5 +1,5 @@
 import { Routes, Route, Navigate } from 'react-router';
-import { useEffect } from 'react';
+import { lazy, Suspense, useEffect } from 'react';
 import { AuthGuard } from './components/AuthGuard';
 import { OnboardingGuard } from './components/OnboardingGuard';
 import LoginPage from './pages/LoginPage';
@@ -9,26 +9,23 @@ import DashboardPage from './pages/DashboardPage';
 import ProfilePage from './pages/ProfilePage';
 import OnboardingPage from './pages/onboarding/OnboardingPage';
 import UpdateLocationPage from './pages/settings/UpdateLocationPage';
-import { useAuthStore, getStoredToken, User } from './store/authStore';
-import { apiFetch } from './lib/api';
-import { workosEnabled, hasWorkosSession, refreshWorkosToken, embeddedAuthEnabled } from './lib/workosAuth';
+import { useAuthStore } from './store/authStore';
+import { bootstrapAuth } from './lib/session';
+import { workosEnabled, hasWorkosSession, embeddedAuthEnabled } from './lib/workosAuth';
 import ContributorLayout from './pages/contributor/ContributorLayout';
 import ContributorDashboard from './pages/contributor/ContributorDashboard';
 import CompassEditorPage from './pages/contributor/CompassEditorPage';
 import CampaignManagerPage from './pages/contributor/CampaignManagerPage';
 import EssentialsEditorPage from './pages/contributor/EssentialsEditorPage';
 
-interface MeResponse {
-  id: string;
-  email: string;
-  tier: 'inform' | 'connected' | 'empowered';
-  display_name: string | null;
-  completed_onboarding: boolean;
-  location_consent: boolean;
-}
+// Local dev only (security audit F6-04): the hub never redirects to localhost,
+// so a dev-only page signs in through the /api proxy, which stores the session
+// cookie for localhost. A production build has import.meta.env.DEV === false,
+// so this import and its route are compiled out.
+const DevSignInPage = import.meta.env.DEV ? lazy(() => import('./dev/DevSignInPage')) : null;
 
 function App() {
-  const { setAuth, clearAuth, setLoading, accessToken } = useAuthStore();
+  const { clearAuth, accessToken } = useAuthStore();
 
   useEffect(() => {
     // SECURITY: this app deliberately does NOT accept an access token from its
@@ -42,7 +39,7 @@ function App() {
     // written into an account that person can read at will.
     //
     // Nothing needs it here. This app gets its session from the ev_session
-    // cookie via the silent SSO check below, which is same-site to the API and
+    // cookie via the start-up session check below (lib/session.ts), which is same-site to the API and
     // is the documented mechanism (docs/INTEGRATION-GUIDE-v2.md 3.3). The one
     // caller that used to hand a token to this app in a fragment — the
     // contributor role links on the admin Profile page — was changed to a plain
@@ -59,148 +56,12 @@ function App() {
       window.history.replaceState(null, '', window.location.pathname + window.location.search);
     }
 
-    const token = getStoredToken();
-    if (token) {
-      useAuthStore.setState({ accessToken: token });
-      apiFetch<MeResponse>('/account/me')
-        .then((me) => {
-          const user: User = {
-            id: me.id,
-            email: me.email,
-            tier: me.tier,
-            displayName: me.display_name,
-            completedOnboarding: me.completed_onboarding,
-            locationConsent: me.location_consent,
-          };
-          // apiFetch may have refreshed the token (WorkOS sessions rotate
-          // every few minutes) — persist the store's current one.
-          setAuth(useAuthStore.getState().accessToken ?? token, user);
-        })
-        .catch(() => {
-          clearAuth();
-        });
-    } else if (embeddedAuthEnabled) {
-      // Cookie-backed WorkOS session restore (mirrors admin/src/App.tsx, Task
-      // 10): a new tab or hard reload has no stored token. apiFetch starts
-      // with no Authorization header, so /account/me 401s and its own
-      // refresh path pulls a token from GET /api/auth/session, which reads
-      // the httpOnly ev_wos_session cookie. No SDK, no localStorage hint.
-      apiFetch<MeResponse>('/account/me')
-        .then((me) => {
-          const token = useAuthStore.getState().accessToken;
-          if (!token) {
-            clearAuth();
-            return;
-          }
-          const user: User = {
-            id: me.id,
-            email: me.email,
-            tier: me.tier,
-            displayName: me.display_name,
-            completedOnboarding: me.completed_onboarding,
-            locationConsent: me.location_consent,
-          };
-          setAuth(token, user);
-        })
-        .catch(() => clearAuth());
-    } else if (workosEnabled && hasWorkosSession()) {
-      // WorkOS session restore (decision 0002 transition): no stored token,
-      // but the last login here came through AuthKit — ask the SDK before
-      // falling back to the classic cookie SSO or logged-out state.
-      refreshWorkosToken()
-        .then((workosToken) => {
-          if (!workosToken) {
-            setLoading(false);
-            return;
-          }
-          useAuthStore.setState({ accessToken: workosToken });
-          return apiFetch<MeResponse>('/account/me').then((me) => {
-            const user: User = {
-              id: me.id,
-              email: me.email,
-              tier: me.tier,
-              displayName: me.display_name,
-              completedOnboarding: me.completed_onboarding,
-              locationConsent: me.location_consent,
-            };
-            setAuth(workosToken, user);
-          });
-        })
-        .catch(() => clearAuth());
-    } else {
-      // Silent SSO check — inherit ev_session cookie from accounts.empowered.vote
-      const silentSsoCheck = async (): Promise<{ access_token: string; refresh_token: string } | null> => {
-        const API_URL = import.meta.env.VITE_API_URL || '';
-        const url = `${API_URL}/api/auth/session`;
-
-        const doFetch = async (): Promise<{ access_token: string; refresh_token: string } | null> => {
-          const controller = new AbortController();
-          const timeoutId = setTimeout(() => controller.abort(), 3000);
-          try {
-            const res = await fetch(url, {
-              credentials: 'include',
-              signal: controller.signal,
-            });
-            clearTimeout(timeoutId);
-            if (res.status === 401) return null;
-            if (res.ok) return res.json() as Promise<{ access_token: string; refresh_token: string }>;
-            // 5xx — will retry once
-            if (res.status >= 500) throw new Error('server_error');
-            return null;
-          } catch (err: unknown) {
-            clearTimeout(timeoutId);
-            const isAbort = err instanceof Error && err.name === 'AbortError';
-            if (isAbort) return null;
-            throw err; // re-throw for retry
-          }
-        };
-
-        try {
-          return await doFetch();
-        } catch {
-          // Retry once after 1 second on 5xx or network error
-          await new Promise<void>((resolve) => setTimeout(resolve, 1000));
-          try {
-            return await doFetch();
-          } catch {
-            return null;
-          }
-        }
-      };
-
-      // Keep isLoading=true until SSO check completes — prevents AuthGuard redirect race
-      silentSsoCheck().then((result) => {
-        if (result) {
-          localStorage.setItem('ev_token', result.access_token);
-          useAuthStore.setState({ accessToken: result.access_token });
-          apiFetch<MeResponse>('/account/me')
-            .then((me) => {
-              const user: User = {
-                id: me.id,
-                email: me.email,
-                tier: me.tier,
-                displayName: me.display_name,
-                completedOnboarding: me.completed_onboarding,
-                locationConsent: me.location_consent,
-              };
-              setAuth(result.access_token, user);
-            })
-            .catch(() => {
-              clearAuth();
-            });
-        } else {
-          setLoading(false);
-        }
-      });
-    }
+    // Restore the sign-in from the session cookie. The token is held in memory
+    // only (security audit F6-04); see lib/session.ts. Only a 401 from the
+    // session check signs the visitor out — a server or network failure does not.
+    void bootstrapAuth();
   // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
-
-  useEffect(() => {
-    if (accessToken) {
-      localStorage.setItem('ev_token', accessToken);
-    }
-  }, [accessToken]);
 
   // Cross-app logout sync — detect ev_session cookie cleared by another app
   useEffect(() => {
@@ -225,7 +86,6 @@ function App() {
         } else if (res.ok) {
           const data = await res.json() as { access_token: string; refresh_token: string };
           if (data.access_token && data.access_token !== accessToken) {
-            localStorage.setItem('ev_token', data.access_token);
             useAuthStore.setState({ accessToken: data.access_token });
           }
         }
@@ -245,6 +105,16 @@ function App() {
       <Route path="/login/classic" element={<LoginPage allowClassic />} />
       <Route path="/signup" element={<SignupPage />} />
       <Route path="/welcome" element={<WelcomeScreen />} />
+      {DevSignInPage && (
+        <Route
+          path="/dev-sign-in"
+          element={
+            <Suspense fallback={null}>
+              <DevSignInPage />
+            </Suspense>
+          }
+        />
+      )}
 
       {/* Authenticated */}
       <Route element={<AuthGuard />}>

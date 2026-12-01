@@ -29,6 +29,7 @@ import {
   type FederalBill, type FederalBillType,
 } from './billStatus.js';
 import { LightZip } from './lightZip.js';
+import { syncSourceSubjects, queueBills, type SourceSubjectRow } from '../recordTopics/sourceSubjects.js';
 
 const log = (msg: string) => console.info(`[federal-bills] ${msg}`);
 const truthy = (v: string | undefined) => !!v && !['0', 'false', 'no', ''].includes(v.toLowerCase());
@@ -116,7 +117,7 @@ const UPSERT_BILLS = `
         (EXCLUDED.session_id, EXCLUDED.number, EXCLUDED.title, EXCLUDED.summary, EXCLUDED.raw_status,
          EXCLUDED.status_label, COALESCE(EXCLUDED.sponsor_id, b.sponsor_id), EXCLUDED.introduced_at,
          EXCLUDED.passed_at, EXCLUDED.signed_at, EXCLUDED.topic_tags, EXCLUDED.url)
-  RETURNING (xmax = 0) AS inserted`;
+  RETURNING b.id, (xmax = 0) AS inserted`;
 
 const SYNC_COSPONSORS = `
   WITH want AS (
@@ -190,6 +191,18 @@ export async function writeBatch(
     const sync = await client.query(SYNC_COSPONSORS, [JSON.stringify(want), [...idOf.values()]]);
     res.cosponsorsAdded += sync.rows[0].added;
     res.cosponsorsRemoved += sync.rows[0].removed;
+
+    // Record topics (CA_0440): the CRS policy area and subjects, kept in line like the cosponsors.
+    // A changed subject set queues the bill; a new bill is queued whatever it carries.
+    const subjectRows: SourceSubjectRow[] = [];
+    for (const b of batch) {
+      const billId = idOf.get(b.externalId);
+      if (!billId) continue;
+      if (b.policyArea) subjectRows.push({ billId, source: 'crs_policy_area', subject: b.policyArea });
+      for (const s of b.subjects) subjectRows.push({ billId, source: 'crs_subject', subject: s });
+    }
+    await syncSourceSubjects(client, [...idOf.values()], ['crs_policy_area', 'crs_subject'], subjectRows);
+    await queueBills(client, up.rows.filter((r) => r.inserted).map((r) => r.id as string), 'new');
   }, rollback);
 }
 

@@ -99,6 +99,21 @@ a jurisdiction; `steward who` runs on session start and shows every claim.
     running session is the failure — `C:\EV-Accounts` changed branch three times under one
     session that day, and again the same evening. If you need another branch, make another
     worktree.
+  - 🔴🔴 **AND THE MIRROR OF THAT RULE: NEVER *RUN CODE* OUT OF A WORKTREE YOU DID NOT CREATE.**
+    Whether `C:\EV-Accounts` even contains the script you are about to run is a property of a
+    branch somebody else controls, and so is its contents. Measured 2026-11-25: it was on
+    `chore/nightly-freshness-tripwire` at session start and on a **detached HEAD** by the end of
+    the same session. ▶ **Make your worktree stand alone** — `npm ci` in `backend/` and a copy of
+    `backend/.env`, **byte-compared** — and run everything from there. ⚠ **Many tools read `.env`
+    from the CWD rather than from their own directory**, so run them from `backend/` itself; from
+    the repository root they find no `DATABASE_URL` and the failure does not say why.
+    🔴 **THE FAILURE MODE IS SILENT, NOT LOUD.** The 2026-11-25 Colorado wave ran its whole
+    toolchain out of the main checkout and got away with it: that branch happened to hold no
+    difference from `origin/master`, and all eight scripts were afterwards byte-compared against
+    the working branch and found identical. **A branch mid-rebase, or one predating
+    `scripts/lib/seating-wave.mjs`, would have computed a migration's pinned selection digest with
+    somebody else's library — and the migration would have agreed with it, because the migration
+    compares against the digest that library produced.**
   - 🟢 **THE BOARD NOW WATCHES THIS RULE.** The SessionStart hook runs `steward worktree`,
     which records the directory and branch and then tells you what moved:
     **`🔴 HEAD MOVED in <path> — it was on X …, and is now on Y`**, or **`⚠ another session was
@@ -336,6 +351,29 @@ each was first learned.
   on the class some `WHERE` clause catches, `GROUP BY` the discriminating field and read a sample
   of real rows. **Deleting raises that bar, it does not lower it.** ⚠ A lookalike key can be a
   clean permutation of a real one, so "this looks malformed" is a hypothesis, not a finding.
+  - 🔴🔴 **AND A COUNT OF MATCHING ROWS IS NOT A CLAIM ABOUT *WHICH* ROW.** Texas holds **three
+    identical `Texas Railroad Commissioner` office rows** in one district and only one was up; a
+    gate asserting "exactly one of the three is in the selection" **passed while the wrong
+    commissioner was dated**, because a tamper that SWAPS the selected sibling leaves every count
+    in the file correct. ▶ **Assert the discriminating FIELD** — here, that the selected row carries
+    the election's race — not the cardinality. ⚠ A sibling-**expansion** tamper does not test this:
+    adding rows moves a total, so an earlier count fires and the arm that matters is never reached.
+- 🔴🔴 **A SUBSTRING TEST ON A NARRATIVE FIELD TESTS NOTHING, BECAUSE THE NARRATIVE DISCUSSES THE
+  RULE AND SO CONTAINS ITS NAME.** A gate asked whether the Texas Lieutenant Governor's
+  `office_swearing_in.authority` contained `'§ 16(a)'` **anywhere**. It does — twice — because the
+  text goes on to explain *that Art. IV § 4 names only the Governor*. So the control that swapped
+  the **opening** citation to § 4 came back **green**: the gate was satisfied by the sentence
+  explaining the distinction it exists to enforce. ▶ **A citation is the instrument a row is
+  governed UNDER — a claim about the FRONT of the field.** Use `LIKE 'prefix%'`, never
+  `LIKE '%needle%'`. ⚠ It matters most where nothing else can see the defect: both Texas offices
+  start 2027-01-19, so the date is right under either citation and the `authority` text and
+  `rule_id` are the only mechanical trace (the Washington shape, `CC_0487`).
+- 🔴🔴 **A RECOVERY KEY THAT IS A `LIKE` ON A PROSE COLUMN IS POISONED BY A CROSS-REFERENCE.** A
+  wave is recovered with `source LIKE '%<slot>%'`, and `CC_0514`'s `seat_officeholder` narrative
+  explained what `CC_0515` does — and named it — so all **12** of its rows answered to `CC_0515`'s
+  own "have I already run?" gate and the chain aborted. **The prose was correct and the key was
+  poisoned.** ▶ **Describe a sibling file in the HEADER, never in a column a recovery query matches
+  on**, and gate on this file's rows carrying no other slot.
 - 🔴🔴 **GREEN CI IS NOT "THE SERVER BOOTS".** Four deploys have gone out green and failed to
   start. Boot the built artifact against a **dead** `DATABASE_URL` and watch it come up; and note
   that `npm install` passing is not `npm ci` passing — the lockfile is what the deploy resolves.

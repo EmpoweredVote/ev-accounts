@@ -1,0 +1,36 @@
+{
+  "fips": "18161",
+  "county": "Union",
+  "read": "2026-11-28",
+  "website": "https://www.in.gov/counties/union/",
+  "sources": {
+    "commissioners": "in.gov/counties/union/departments/commissioners: \"Howard Curry\", \"Tim Williams (President)\", \"Dean Van Winkle\" (no districts on the page; districts from the 2022/2024 winners)",
+    "council": "in.gov/counties/union/departments/council: \"Marilyn Revalee\", \"Bonnie Adams\", \"Ravenna Brown\", \"Trish Persinger\", \"Elaine Witter\", \"Tyler Clavell\", \"Chris Rosenberger\" (no districts on the page; districts from the 2022/2024 winners)",
+    "directory": "in.gov/counties/union/office-directory: \"Assessor / Diana Baker\", \"Auditor / Dennis Spaeth\", \"Clerk / Susan Ray\", \"Commissioners / Tim Williams / Dean Van Winkle / Howard Curry\", \"Coroner / Rob Leavitt\", \"Recorder / Brenda Stipp\", \"Sheriff / Jeff Adams\", Surveyor \"Ted Young\", Treasurer \"Tammy Hartman\"",
+    "office": "the office's own page under in.gov/counties/union/departments/, which names the officeholder",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"89th Judicial Circuit ( Union County) / Prosecutor: Andrew \\\"A.J.\\\" Bryson\""
+  },
+  "seats": [
+    { "kind": "commissioner", "district": "1", "holder": "Howard Curry", "alt": ["HOWARD N CURRY"], "src": "commissioners" },
+    { "kind": "commissioner", "district": "2", "holder": "Tim Williams", "alt": ["Tim M Williams"], "src": "commissioners" },
+    { "kind": "commissioner", "district": "3", "holder": "Dean Van Winkle", "alt": ["Dean VanWinkle"], "src": "commissioners" },
+    { "kind": "council", "district": "1", "holder": "Ravenna Brown", "alt": ["Ravenna Gavin Brown"], "src": "council" },
+    { "kind": "council", "district": "2", "holder": "Tyler Clavell", "src": "council" },
+    { "kind": "council", "district": "3", "holder": "Elaine Witter", "alt": ["Elaine C (Ellie) Witter"], "how": "appointed", "src": "council",
+      "quote": "the council page and office directory list \"Elaine Witter\" and not Nancy Witter, who won District 3 in 2022; so Elaine Witter came in by party caucus (reason and date not stated); she won District 3 on 2026-11-03. The page gives no district; District 3 is the seat Nancy Witter vacated" },
+    { "kind": "council", "district": "4", "holder": "Trish Persinger", "alt": ["Trisha Dearth Persinger", "Trisha Dearth-Adkins"], "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Chris Rosenberger", "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Bonnie Adams", "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Marilyn Revalee", "alt": ["Marilyn K Revalee"], "src": "council" },
+    { "kind": "auditor", "holder": "Dennis Spaeth", "alt": ["Dennis E Spaeth"], "src": "directory", "quote": "office-directory: \"Auditor / Dennis Spaeth / (765) 458-5464 / auditor@unioncountyin.us\"" },
+    { "kind": "clerk", "holder": "Susan Ray", "alt": ["SUSAN M RAY"], "src": "directory", "quote": "office-directory: \"Clerk / Susan Ray / (765) 458-6121\"; departments/clerk also names \"Susan Ray\"" },
+    { "kind": "recorder", "holder": "Brenda Stipp", "alt": ["Brenda L Stipp"], "how": "appointed", "src": "directory",
+      "quote": "office-directory: \"Recorder / Brenda Stipp / (765) 458-5434 / ucrecorder@unioncountyin.us\"; Sue A Rude won the seat in 2022, so Stipp came in by party caucus (reason and date not stated; the recorder's page names no one); she won the seat 2026-11-03" },
+    { "kind": "treasurer", "holder": "Tammy Hartman", "alt": ["Tammy Davis Hartman"], "src": "office", "quote": "departments/treasurer: \"Tammy Hartman\"" },
+    { "kind": "sheriff", "holder": "Jeff Adams", "alt": ["Jeffrey Wayne Adams"], "src": "office", "quote": "departments/sheriff: \"Jeff Adams\"; office-directory: \"Sheriff / Jeff Adams\"" },
+    { "kind": "coroner", "holder": "Robert Leavitt", "alt": ["Robert E Leavitt II", "Rob Leavitt"], "src": "office", "quote": "departments/coroner: \"Robert Leavitt\"; office-directory: \"Coroner / Rob Leavitt\"" },
+    { "kind": "surveyor", "holder": "Ted Young", "alt": ["TED YOUNG"], "src": "office", "quote": "departments/surveyor: \"Ted Young\"" },
+    { "kind": "assessor", "holder": "Diana Baker", "alt": ["DIANA L BAKER"], "src": "directory", "quote": "office-directory: \"Assessor / Diana Baker / (765) 458-5331\"" },
+    { "kind": "prosecutor", "holder": "Andrew \"A.J.\" Bryson", "alt": ["Andrew (A.J.) Bryson"], "src": "prosecutor" }
+  ]
+}

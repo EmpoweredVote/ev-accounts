@@ -1,0 +1,72 @@
+all      bills 300  precision 0.877  recall 0.851  exact 0.797
+state    bills 150  precision 0.908  recall 0.872  exact 0.840
+council  bills  75  precision 0.871  recall 0.831  exact 0.787
+federal  bills  75  precision 0.830  recall 0.830  exact 0.720
+left out: 0 not coded by the reviewer, 0 model errors
+
+disagreements:
+  #9 SB63 | model school-operations | human cat:Education and Schools | Creates and modifies provisions relating to the participation of certain student
+  #11 HB2376 | model health-workforce | human disability-and-elder-services, health-workforce | AN ACT to amend Tennessee Code Annotated, Title 4; Title 8; Title 14; Title 29; 
+  #13 AB798 | model traffic-and-vehicles | human traffic-and-vehicles, disability-and-elder-services | Caregiver records maintained by the Department of Transportation. (FE)
+  #14 Res 22-18 | model taxes, public-safety-approach | human taxes, fire-and-ems, public-safety-approach | RESOLUTION PROPOSING AN ORDINANCE MODIFYING LOCAL INCOME TAX ALLOCATIONS IN MONR
+  #16 App Ord 2025-02 | model mental-health-and-addiction | human mental-health-and-addiction, homelessness-response | TO ADDITIONALLY APPROPRIATE FROM THE OPIOID SETTLEMENT FUNDS FOR THE DOWNTOWN OU
+  #21 Ord 21-11 | model cat:Governance, Democracy, and Institutional Reform | human NONE | TO AMEND TITLE 2 OF THE BLOOMINGTON MUNICIPAL CODE ENTITLED "ADMINISTRATION AND 
+  #31 HB4689 | model economic-development | human economic-development, taxes | Relating to hotel and convention center projects, including the authority of cer
+  #33 Ord 23-10 | model residential-zoning | human animal-welfare | TO AMEND TITLE 20 (UNIFIED DEVELOPMENT ORDINANCE)
+OF THE BLOOMINGTON MUNICIPAL 
+  #35 Res 2024-23 | model housing | human housing, residential-zoning | TO INITIATE A PROPOSAL TO AMEND TITLE 20 (UNIFIED DEVELOPMENT ORDINANCE) OF THE 
+  #55 HR 5562 | model border-security | human border-security, military-personnel | To authorize the National Guard to provide support for the border control activi
+  #61 HR 2174 | model public-debt-and-budget-rules, government-structure | human public-debt-and-budget-rules | Unauthorized Spending Accountability Act of 2017
+  #80 HB2576 | model education-school-budget | human education-school-budget, education-charter-authorization | School funding; inflation adjustment
+  #105 Ord 2024-05 | model NONE | human residential-zoning | TO AMEND TITLE 20 (UNIFIED DEVELOPMENT ORDINANCE) OF THE BLOOMINGTON MUNICIPAL C
+  #122 Ord 2024-06 | model NONE | human residential-zoning | TO AMEND TITLE 20 (UNIFIED DEVELOPMENT ORDINANCE) OF THE BLOOMINGTON MUNICIPAL C
+  #123 HF1610 | model school-operations, teacher-workforce | human cat:Education and Schools | Kids in Need Foundation funding provided for a school supply distribution and ed
+  #124 Ord 2025-23 | model water | human water, pollution-and-toxics | TO AMEND TITLE 10 OF THE BLOOMINGTON MUNICIPAL CODE ENTITLED "WASTEWATER"
+  #131 HR 542 | model wildlife-and-fisheries | human wildlife-and-fisheries, public-lands | To limit restrictions on deer hunting within the Kisatchie National Forest.
+  #138 S 1863 | model cat:Education and Schools | human veterans | VALOR Act of 2025
+  #144 HB2185 | model domestic-and-sexual-violence, family-law | human domestic-and-sexual-violence, courts-and-procedure | Permitting short form notification service and alternative methods of service un
+  #145 HR 581 | model agriculture | human agriculture, cat:Environment and Climate Policy | Agriculture Conservation Stamp Act
+  #147 SB166 | model traffic-and-vehicles | human NONE | In general provisions, further providing for definitions.
+  #155 HB1175 | model water | human water, pollution-and-toxics | Nutrient Management - Tidal Buffer - Vegetative Buffers and Restriction on Ferti
+  #157 S 4026 | model taxes | human higher-education, taxes | American Dream Accounts Act of 2026
+  #160 HB1163 | model parks-and-recreation, water | human code-enforcement | Task Force to Study Fencing for Bodies of Water and Playgrounds - Established
+  #161 Res 2024-03 | model public-lands | human public-lands, parks-and-recreation | RESOLUTION URGING PASSAGE OF UNITED STATES SENATE BILL 2990, REGARDING THE EXPAN
+  #162 AB712 | model residential-zoning | human housing | Housing reform laws: enforcement actions: fines and penalties.
+  #163 Ord 17-09 | model NONE | human growth-and-development | AN ORDINANCE OF THE CITY OF BLOOMINGTON, 
+MONROE COUNTY, INDIANA, ANNEXING TERR
+  #166 Ord 2025-13 | model cat:Economic Policy and Labor | human residential-zoning | TO AMEND TITLE 20 (UNIFIED DEVELOPMENT ORDINANCE) OF THE BLOOMINGTON MUNICIPAL C
+  #170 S 2958 | model broadband-and-telecom | human broadband-and-telecom, school-operations | A bill to require the Federal Communications Commission to make the provision of
+  #172 HR 3583 | model education-curriculum, reproductive-health | human education-curriculum | Real Education and Access for Healthy Youth Act of 2023
+  #174 S 434 | model teacher-workforce | human academic-standards-and-testing, teacher-workforce | Teaching Geography Is Fundamental Act
+  #178 HR 3591 | model data-privacy, public-safety-approach | human public-safety-approach | Carla Walker Act
+  #180 SB2528 | model job-training | human higher-education | Reconnect Grant Program; create.
+  #182 Ord 2024-04 | model NONE | human residential-zoning | TO AMEND TITLE 20 (UNIFIED DEVELOPMENT ORDINANCE) OF THE BLOOMINGTON MUNICIPAL C
+  #183 HR 3793 | model education-school-budget, climate-change | human school-operations | Investing for Tomorrow's Schools Act of 2012
+  #185 SB636 | model government-workforce | human business-licensing | Modifies provisions relating to background checks for certain applicants of agen
+  #190 SRES 597 | model public-health, diplomacy-and-foreign-aid | human CEREMONIAL | A resolution commemorating and supporting the goals of World AIDS day.
+  #202 HR 7542 | model civil-rights, government-workforce | human civil-rights, legislative-operations | Congressional Accountability Act Enhancement Act
+  #209 HR 1581 | model food-assistance, welfare-and-cash-assistance | human food-assistance | America Works Act of 2023
+  #211 Ord 23-21 | model disability-rights, traffic-and-vehicles | human disability-rights | TO AMEND TITLE 15 OF THE BLOOMINGTON MUNICIPAL CODE ENTITLED "VEHICLES AND TRAFF
+  #212 HB2419 | model data-privacy, ethics-and-transparency | human ethics-and-transparency | Providing an exception to KORA that authorizes certain retired KPERS members to 
+  #225 HR 2967 | model taxes | human taxes, climate-change | To amend the Internal Revenue Code of 1986 to deny the alternative fuel and alte
+  #229 SF2517 | model wildlife-and-fisheries | human agriculture, wildlife-and-fisheries | Compensation for crop damage caused by deer requirement and appropriation
+  #234 HB1675 | model teacher-workforce | human education-school-budget | AN ACT to amend Tennessee Code Annotated, Title 49 and Title 68, relative to sch
+  #236 SB1216 | model cat:Environment and Climate Policy | human courts-and-procedure, cat:Environment and Climate Policy | Further providing for jurisdiction.
+  #239 H1577 | model drug-enforcement | human drug-enforcement, judicial-police-accountability | Relative to civil asset forfeiture improvements
+  #241 SB731 | model cat:Economic Policy and Labor | human taxes, fire-and-ems | Authorizes an income tax deduction for first responders
+  #242 S 2298 | model cat:Judicial & Legal | human courts-and-procedure | Mens Rea Reform Act of 2015
+  #243 HR 1864 | model minimum-wage | human workplace-standards | Pay Equity for All Act of 2019
+  #250 HR 6675 | model judicial-criminal-justice, healthcare, mental-health-and-addiction | human medicare/aid, mental-health-and-addiction | Rehabilitation and Recovery During Incarceration Act
+  #252 SB624 | model solid-waste-and-recycling | human solid-waste-and-recycling, pollution-and-toxics | Method for establishing proof of financial responsibility for municipal solid wa
+  #253 S 3669 | model diplomacy-and-foreign-aid, immigrant-benefits, deportation, public-health | human diplomacy-and-foreign-aid, public-health, legal-immigration | COVID–19 International Response and Recovery Act of 2020
+  #257 Ord 2025-20 | model business-licensing, utility-regulation | human business-licensing, consumer-protection | TO AMEND CHAPTER 4.32 OF THE BLOOMINGTON MUNICIPAL CODE ENTITLED "NON-CONSENSUAL
+  #259 SB0272 | model cat:Economic Policy and Labor | human NONE | Vehicle Bill.
+  #260 H1963 | model healthcare, mental-health-and-addiction | human mental-health-and-addiction | To promote high value and evidence-based behavioral health care
+  #262 Res 2026-20 | model NONE | human economic-development | REQUEST TO APPROVE THE 2027 OPERATING BUDGET OF THE MONROE COUNTY CAPITAL IMPROV
+  #272 SB101 | model cat:Public Safety and Law Enforcement | human drug-enforcement | First-degree reckless homicide and providing a penalty.
+  #279 HB2137 | model taxes | human taxes, banking-and-finance | Relating to a temporary decrease in the rates of state sales and use taxes appli
+  #284 HCONRES 36 | model transportation-priorities | human transportation-priorities, climate-change | Supporting efforts to enact a bold jobs and infrastructure package that benefits
+  #289 Res 21-07 | model CEREMONIAL | human economic-development | A RESOLUTION REGARDING DIMENSION MILL, INC.
+  #298 HR 2 | model fossil-fuels, wildlife-and-fisheries | human fossil-fuels, electricity-and-grid | American Energy Solutions for Lower Costs and More American Jobs Act
+
+FAIL: precision 0.877 against 0.9

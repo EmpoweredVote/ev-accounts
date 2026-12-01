@@ -6,7 +6,7 @@ vi.mock('./db.js', () => ({ pool: { query: (...a: unknown[]) => poolQueryMock(..
 import {
   pendingFecSourcesSql,
   BURST_WINDOW_START_SQL,
-  FEC_INCREMENTAL_FIRST_ORDER_SQL,
+  FEC_LEAST_RECENTLY_TRIED_ORDER_SQL,
 } from './fecBurstResume.js';
 
 beforeEach(() => poolQueryMock.mockReset());
@@ -37,24 +37,29 @@ describe('pending-source derivation for FEC burst resume', () => {
   });
 });
 
-describe('incremental-first walk order', () => {
-  it('sorts sources with a prior terminal success ahead of first-time backfills', () => {
-    // 🔴 A backfill takes ~45s against the shared FEC key; an incremental source ~1.6s.
-    // Known sources must come first so a run cut short by Render's 12h ceiling drops only
-    // backfills. NOT EXISTS is false for a known source, and false sorts first.
-    expect(FEC_INCREMENTAL_FIRST_ORDER_SQL).toMatch(/^\s*NOT EXISTS/i);
-    expect(FEC_INCREMENTAL_FIRST_ORDER_SQL).toMatch(/completed_with_warning/);
-    expect(FEC_INCREMENTAL_FIRST_ORDER_SQL).not.toMatch(/'running'|'failed'/);
-    expect(FEC_INCREMENTAL_FIRST_ORDER_SQL).toMatch(/adapter_name = 'fec'/);
+describe('least-recently-tried walk order', () => {
+  it('orders by the last attempt of any outcome, oldest first, never-tried last', () => {
+    // 🔴 2026-11-19..21: a fixed order let every cut-off run drop the SAME tail. Ordering by
+    // last attempt makes today's tail tomorrow's head.
+    expect(FEC_LEAST_RECENTLY_TRIED_ORDER_SQL).toMatch(/max\(prior\.started_at\)/);
+    expect(FEC_LEAST_RECENTLY_TRIED_ORDER_SQL).toMatch(/\)\s*ASC NULLS LAST/);
+    expect(FEC_LEAST_RECENTLY_TRIED_ORDER_SQL).toMatch(/adapter_name = 'fec'/);
   });
 
-  it('judges "known" over all history, not just this burst window', () => {
-    // Scoping it to the window would reclassify every source as new each morning.
-    expect(FEC_INCREMENTAL_FIRST_ORDER_SQL).not.toMatch(/started_at/);
+  it('counts a FAILED attempt as tried, so a source that times out does not lead again tomorrow', () => {
+    // 🔴 2026-11-22: ordered by last SUCCESS, a source that hit the 10-minute per-source cap
+    // stayed the stalest and led the next run too. 13 of that day's 20 failures had already
+    // failed earlier in the week, and the run spent its first 2.5 hours on 16 sources.
+    expect(FEC_LEAST_RECENTLY_TRIED_ORDER_SQL).not.toMatch(/status/);
+  });
+
+  it('judges recency over all history, not just this burst window', () => {
+    // Scoping it to the window would make every source look never-tried each morning.
+    expect(FEC_LEAST_RECENTLY_TRIED_ORDER_SQL).not.toMatch(/interval/);
   });
 
   it('keeps the resume pass in the same order as the burst it finishes', () => {
-    expect(pendingFecSourcesSql).toContain(`ORDER BY ${FEC_INCREMENTAL_FIRST_ORDER_SQL}`);
+    expect(pendingFecSourcesSql).toContain(`ORDER BY ${FEC_LEAST_RECENTLY_TRIED_ORDER_SQL}`);
   });
 });
 

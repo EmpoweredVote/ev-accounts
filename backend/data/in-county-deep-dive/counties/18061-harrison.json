@@ -1,0 +1,36 @@
+{
+  "fips": "18061", "county": "Harrison", "read": "2026-11-28", "website": "https://www.in.gov/counties/harrison/",
+  "sources": {
+    "commissioners": "in.gov/counties/harrison/leadership/commissioners: \"Commissioner District #1 Annissa Kellum\", \"Commissioner District #2 Nelson Stepro\", \"Commissioner District #3 Brad Wiseman\"",
+    "council": "in.gov/counties/harrison/leadership/council: \"District 1 Kyle Nix\", \"District 2 Joe Kellum\", \"District 3 Holli Castetter\", \"District 4 Jake Blackman\", \"At Large Richard Gerdon\", \"At Large Sherry Brown\", \"At Large Jeremy McKim\"",
+    "office": "the office's own page under in.gov/counties/harrison/departments/, which names the officeholder (\"Office Holder : <name> - <title>\" or \"<name> - <title>\")",
+    "sheriffs_association": "NOT NAMED on any county page read 2026-11-28; seated because the seat's 2022 winner is named by the Indiana Sheriffs' Association list (indianasheriffs.org/resources/find-your-sheriff-office/, rendered in Chrome): \"Harrison County Sheriff Nick Smith 1445 Gardner Lane Ste 1000 Corydon, IN 47112\"",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"3rd Judicial Circuit ( Harrison County) / Prosecutor: Emily Poe Stumler\""
+  },
+  "seats": [
+    { "kind": "commissioner", "district": "1", "holder": "Annissa Kellum", "alt": ["Annissa Kellum-Reas"], "src": "commissioners" },
+    { "kind": "commissioner", "district": "2", "holder": "Nelson Stepro", "src": "commissioners" },
+    { "kind": "commissioner", "district": "3", "holder": "Brad Wiseman", "src": "commissioners" },
+    { "kind": "council", "district": "1", "holder": "Kyle Nix", "alt": ["Kyle S. Nix"], "src": "council" },
+    { "kind": "council", "district": "2", "holder": "Joe Kellum", "src": "council" },
+    { "kind": "council", "district": "3", "holder": "Holli Castetter", "alt": ["Holli Baker Castetter"], "src": "council" },
+    { "kind": "council", "district": "4", "holder": "Jake Blackman", "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Richard Gerdon", "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Sherry Brown", "alt": ["Sherry L. Brown"], "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Jeremy McKim", "alt": ["Jeremy R. McKim"], "how": "appointed", "src": "council",
+      "quote": "the council page reads \"At Large Jeremy McKim j.mckim@harrisoncounty.in.gov\"; the 2024 at-large winner Donald (Donnie) Hussung is not listed (no reason given). McKim was elected coroner in 2024, and the coroner page now reads \"Office Holder : Position Not Filled At Moment\"" },
+    { "kind": "assessor", "holder": "Rena Stepro", "alt": ["Lorena (Rena) A. Stepro"], "src": "office", "quote": "departments/assessor: \"Rena Stepro - Assessor\"" },
+    { "kind": "auditor", "holder": "Sara Burdick", "alt": ["Sara J. Burdick"], "how": "appointed", "src": "office",
+      "quote": "departments/auditor: \"Office Holder : Sara Burdick - Auditor\"; the 2022 winner was Chad Shireman (the page does not say why he left). Burdick also won the seat 2026-11-03" },
+    { "kind": "clerk", "holder": "Debbie Dennison", "src": "office", "quote": "departments/clerk: \"Debbie Dennison - Clerk\"" },
+    { "kind": "recorder", "holder": "Sandy Stepro", "src": "office", "quote": "departments/recorders-office: \"Sandy Stepro - Recorder\"" },
+    { "kind": "sheriff", "holder": "Nick Smith", "src": "sheriffs_association" },
+    { "kind": "surveyor", "holder": "Harold Klinstiver", "alt": ["Harold L. Klinstiver"], "src": "office", "quote": "departments/surveyor: \"Harold Klinstiver - County Surveyor\"" },
+    { "kind": "treasurer", "holder": "Christa Day", "src": "office", "quote": "departments/treasurer: \"Christa Day - Treasurer\"" },
+    { "kind": "prosecutor", "holder": "Emily Poe Stumler", "how": "appointed", "src": "prosecutor",
+      "quote": "IPAC names \"Emily Poe Stumler\"; the 2022 winner was J. Otto Schalk. The 2026-11-16 commissioner agenda also lists \"EMILY POE STUMLER, COUNTY PROSECUTOR\". She also won the seat 2026-11-03" }
+  ],
+  "omit": [
+    { "kind": "coroner", "why": "in.gov/counties/harrison/departments/coroner reads \"Office Holder : Position Not Filled At Moment\". The 2024 winner, Jeremy McKim, now sits on the county council (at large). The State Coroners Training Board list still names McKim, so it lags here" }
+  ]
+}

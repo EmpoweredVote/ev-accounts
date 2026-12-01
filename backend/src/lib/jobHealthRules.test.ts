@@ -1,5 +1,7 @@
 import { describe, it, expect } from 'vitest';
-import { evaluate, formatProblemLine, HTTP_CONFLICT_MIN_RESPONSES, scheduleIntervalMinutes, type PgCronRow } from './jobHealthRules.js';
+import {
+  evaluate, FEC_COVERAGE_MIN_SHARE, formatProblemLine, HTTP_CONFLICT_MIN_RESPONSES, scheduleIntervalMinutes, type PgCronRow,
+} from './jobHealthRules.js';
 
 const now = new Date('2026-10-26T13:00:00Z');
 const ago = (minutes: number) => new Date(now.getTime() - minutes * 60_000);
@@ -142,5 +144,70 @@ describe('evaluate', () => {
       proofs: [{ job: 'ev-jobs-ocpf', newest: ago(2), maxAgeMinutes: 40 * 1440 }],
     });
     expect(problems.map((p) => p.job)).toEqual(['j', 'odd', 'ev-jobs-ocpf']);
+  });
+});
+
+describe('evaluate — FEC burst coverage (watchlist #102)', () => {
+  const window_start = new Date('2026-11-20T06:00:00Z');
+
+  it('is silent on a healthy day (2026-11-17: 1,652 of 1,656)', () => {
+    expect(evaluate({ ...base, fecCoverage: { window_start, sources: 1656, covered: 1652 } })).toEqual([]);
+  });
+
+  it('flags a burst cut off part-way (2026-11-20: 1,074 of 1,656)', () => {
+    const [p, ...rest] = evaluate({ ...base, fecCoverage: { window_start, sources: 1656, covered: 1074 } });
+    expect(rest).toEqual([]);
+    expect(p.job).toBe('ev-jobs-fec-burst');
+    expect(p.what).toMatch(/covered 1074 of 1656 FEC sources \(65%/);
+    expect(p.since).toEqual(window_start);
+  });
+
+  it('flags a burst that covered nothing, and stays quiet with no data or no sources', () => {
+    expect(evaluate({ ...base, fecCoverage: { window_start, sources: 1656, covered: 0 } })).toHaveLength(1);
+    expect(evaluate({ ...base, fecCoverage: null })).toEqual([]);
+    expect(evaluate({ ...base, fecCoverage: { window_start, sources: 0, covered: 0 } })).toEqual([]);
+  });
+
+  it('draws the line at the declared share', () => {
+    const at = Math.ceil(FEC_COVERAGE_MIN_SHARE * 1000);
+    expect(evaluate({ ...base, fecCoverage: { window_start, sources: 1000, covered: at } })).toEqual([]);
+    expect(evaluate({ ...base, fecCoverage: { window_start, sources: 1000, covered: at - 1 } })).toHaveLength(1);
+  });
+});
+
+describe('evaluate — run plausibility (ops.job_run_log, CA_0446)', () => {
+  const finishedAt = new Date('2026-11-30T13:31:00Z');
+  const row = (value: number | null, over = {}) => ({
+    job: 'ev-jobs-leadership-drift', metric: 'current federal leadership rows', min: 20, max: 40, finishedAt, value, ...over,
+  });
+
+  it('is silent on a healthy run (27 rows, 2026-11-29)', () => {
+    expect(evaluate({ ...base, plausibility: [row(27)] })).toEqual([]);
+  });
+
+  it.each([[0], [19], [41], [400]])('flags a run that read %i rows', (n) => {
+    const [p, ...rest] = evaluate({ ...base, plausibility: [row(n)] });
+    expect(rest).toEqual([]);
+    expect(p.job).toBe('ev-jobs-leadership-drift');
+    expect(p.what).toBe(`the last run (2026-11-30T13:31:00.000Z) read ${n} current federal leadership rows; a healthy run reads 20-40`);
+    expect(p.since).toEqual(finishedAt);
+  });
+
+  it('draws the line at both ends inclusively', () => {
+    expect(evaluate({ ...base, plausibility: [row(20), row(40)] })).toEqual([]);
+  });
+
+  it('flags a run that logged no count at all', () => {
+    expect(evaluate({ ...base, plausibility: [row(null)] })[0].what).toMatch(/read no count of current federal/);
+  });
+
+  it('leaves a job that never logged a run to the proof-of-run rule', () => {
+    expect(evaluate({ ...base, plausibility: [row(null, { finishedAt: null })] })).toEqual([]);
+  });
+
+  it('the proof-of-run rule reports 8 days without a run', () => {
+    const [p] = evaluate({ ...base, proofs: [{ job: 'ev-jobs-leadership-drift', newest: ago(8 * 1440 + 1), maxAgeMinutes: 8 * 1440 }] });
+    expect(p.what).toMatch(/no proof it ran since/);
+    expect(evaluate({ ...base, proofs: [{ job: 'ev-jobs-leadership-drift', newest: ago(7 * 1440), maxAgeMinutes: 8 * 1440 }] })).toEqual([]);
   });
 });

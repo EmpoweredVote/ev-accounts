@@ -328,7 +328,6 @@ function FeatureTile({ feature, href, dotClass, borderHover, vr, vrPercent, read
 // ── Civic Spaces tile ─────────────────────────────────────────────────────────
 
 interface CivicSpacesTileProps {
-  accessToken: string | null;
   city: string | null;
   showForm: boolean;
   onToggleForm: () => void;
@@ -341,10 +340,11 @@ interface CivicSpacesTileProps {
 }
 
 function CivicSpacesTile({
-  accessToken, city, showForm, onToggleForm, address, onAddressChange, onSubmit,
+  city, showForm, onToggleForm, address, onAddressChange, onSubmit,
   locationLoading, locationSuccess, locationError,
 }: CivicSpacesTileProps) {
-  const href = `https://civicspaces.empowered.vote${accessToken ? `#access_token=${accessToken}` : ''}`;
+  // A plain link: the app restores sign-in from the shared cookie (audit F6-05).
+  const href = 'https://civicspaces.empowered.vote';
   return (
     <div className="bg-gray-50 dark:bg-gray-800/60 rounded-xl border border-gray-200 dark:border-gray-700 flex flex-col min-h-[13rem] hover:border-ev-blue/50 hover:bg-gray-100 dark:hover:bg-gray-800 transition-colors overflow-hidden">
       <a href={href} target="_blank" rel="noopener noreferrer" className="flex flex-col gap-1.5 p-3 flex-1">
@@ -631,7 +631,6 @@ export default function ProfilePage() {
     // (decision 0002 transition); no-op for classic sessions.
     try { await workosSignOut(); } catch { /* ignore */ }
     clearAuth();
-    sessionStorage.removeItem('admin_token');
     navigate('/login');
   }
 
@@ -830,7 +829,7 @@ export default function ProfilePage() {
                       <FeatureTile
                         key={f.name}
                         feature={f}
-                        href={accessToken ? `${f.href}#access_token=${accessToken}` : f.href}
+                        href={f.href}
                         dotClass="bg-ev-yellow"
                         borderHover="hover:border-ev-yellow/50"
                         {...sharedTileProps}
@@ -856,7 +855,7 @@ export default function ProfilePage() {
                   <div className="grid gap-2" style={{ gridTemplateColumns: 'repeat(auto-fill, 15rem)' }}>
                     <FeatureTile
                       feature={CONNECT_FEATURES[0]}
-                      href={accessToken ? `${CONNECT_FEATURES[0].href}#access_token=${accessToken}` : CONNECT_FEATURES[0].href}
+                      href={CONNECT_FEATURES[0].href}
                       dotClass="bg-ev-blue"
                       borderHover="hover:border-ev-blue/50"
                       locked={!cp}
@@ -864,7 +863,6 @@ export default function ProfilePage() {
                     />
                     {cp ? (
                       <CivicSpacesTile
-                        accessToken={accessToken}
                         city={city}
                         showForm={showLocationForm}
                         onToggleForm={() => setShowLocationForm((v) => !v)}
@@ -878,7 +876,7 @@ export default function ProfilePage() {
                     ) : (
                       <FeatureTile
                         feature={{ name: 'Civic Spaces', description: 'Engage with your local civic community online.', href: 'https://civicspaces.empowered.vote' }}
-                        href={accessToken ? `https://civicspaces.empowered.vote#access_token=${accessToken}` : 'https://civicspaces.empowered.vote'}
+                        href="https://civicspaces.empowered.vote"
                         dotClass="bg-ev-blue"
                         borderHover="hover:border-ev-blue/50"
                         locked={!cp}
@@ -889,7 +887,7 @@ export default function ProfilePage() {
                       <FeatureTile
                         key={f.name}
                         feature={f}
-                        href={accessToken ? `${f.href}#access_token=${accessToken}` : f.href}
+                        href={f.href}
                         dotClass="bg-ev-blue"
                         borderHover="hover:border-ev-blue/50"
                         locked={!cp}

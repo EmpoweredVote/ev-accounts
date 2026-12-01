@@ -11,6 +11,30 @@
  * Writes ONLY to essentials.geofence_boundaries. The follow-up migration (CA_0217) points the districts at
  * these boundaries and refuses to run if they are absent.
  *
+ * STATEWIDE (2026-11-28) — EVERY COUNTY IN THE LAYER, NOT ONLY THE SEATS THAT EXIST
+ * -------------------------------------------------------------------------------
+ *   The Indiana county deep dive loads the map BEFORE the seats, so this loader now takes every county the
+ *   layer holds (92, keyed '<fips3>-District N', fips3 = the county's FIPS code) except the three it must not:
+ *     Monroe, Allen  — GATE 6's controls; their districts come from the counties' own maps (X0001, X0049).
+ *     Lake           — already loaded from this same layer as X0051 by load-lake-county-council-boundaries.ts.
+ *   A boundary with no district row is harmless: address search reaches a person through a district, so it
+ *   shows nothing until a seeding migration puts that county's council districts on these geo_ids.
+ *   The geo_id form is unchanged: <state fips><county fips><5-digit seat>, '1800100001' .. '1818300004'.
+ *
+ *   EXPECTED DISTRICTS are NOT read from the layer (a count derived from the data under test moves with the
+ *   defect). Under Indiana Code 36-2-3 a county council has seven members, four elected from single-member
+ *   districts and three at large; Indianapolis-Marion's City-County Council has 25 districts (General
+ *   Ordinance 18, 2022). St. Joseph County is the exception the layer shows, with 9 districts. ⚠ That 9 is
+ *   NOT yet confirmed against the county's own council page — confirm it before seeding St. Joseph's seats.
+ *   Any county whose feature count differs from its expected number is set aside and reported, not loaded.
+ *
+ *   ONE BAD COUNTY NO LONGER STOPS THE RUN. GATES 1-5 now REJECT a new county (reported with its reason, and
+ *   not written) instead of exiting. Two things stay fatal, because they speak for the whole layer rather than
+ *   one county: a failure in the eight counties loaded before 2026-11-28 (a layer that changed under seats we
+ *   already serve), and any GATE 6 / 6b control. The run prints a per-county verdict table either way.
+ *   The cross-check GATE 1b compares the layer's county name with the name on production's G4020 polygon
+ *   for that FIPS code, so a mis-keyed county cannot be tiled against its neighbour's outline.
+ *
  * WHY (measured 2026-09-24)
  * -------------------------
  *   15 council seats have a district with NO geofence, so no address reaches them (reachability
@@ -71,7 +95,7 @@
  *   digitising artefact look the same to a threshold.
  *
  * Usage (DATABASE_URL from backend/.env, or in the environment):
- *   npx tsx scripts/load-indiana-wayeo-council-boundaries.ts --dry-run
+ *   npx tsx scripts/load-indiana-wayeo-council-boundaries.ts --dry-run      (from backend/; prints a per-county VERDICT)
  *   npx tsx scripts/load-indiana-wayeo-council-boundaries.ts
  */
 import 'dotenv/config';
@@ -98,6 +122,7 @@ const SOURCE =
   'gis.indy.gov City Council (General Ordinance 18, 2022) 0.000%';
 
 interface Target {
+  legacy?: boolean;          // loaded before 2026-11-28: a gate failure here is fatal, not a rejection
   county: string;            // WAYEO `County` value
   fips3: string;             // WAYEO councildistrictid prefix and precinct-layer `county`
   countyGeoId: string;       // G4020 geo_id in production
@@ -110,7 +135,7 @@ interface Target {
 const range = (fips5: string, ns: number[]) =>
   Object.fromEntries(ns.map((n) => [String(n), `${fips5}${String(n).padStart(5, '0')}`]));
 
-const TARGETS: Target[] = [
+const LEGACY_TARGETS: Target[] = [
   { county: 'Greene',   fips3: '055', countyGeoId: '18055', expected: 4,  load: range('18055', [1, 2, 3, 4]), body: 'Greene County Council',   ocd: 'greene' },
   { county: 'Lawrence', fips3: '093', countyGeoId: '18093', expected: 4,  load: range('18093', [1, 2, 3, 4]), body: 'Lawrence County Council', ocd: 'lawrence' },
   { county: 'Jackson',  fips3: '071', countyGeoId: '18071', expected: 4,  load: range('18071', [1, 2, 3, 4]), body: 'Jackson County Council',  ocd: 'jackson' },
@@ -128,7 +153,50 @@ const TARGETS: Target[] = [
   //   moment a wave seats someone. The layer always held all 25 — GATE 1 expects 25 and GATE 6b has always
   //   compared all 25 against Indianapolis's own City Council layer at 0.000%. Only the write list was short.
   { county: 'Marion',   fips3: '097', countyGeoId: '18097', expected: 25, load: range('18097', Array.from({ length: 25 }, (_, i) => i + 1)), body: 'Indianapolis City-County Council', ocd: 'marion' },
-];
+].map((t) => ({ ...t, legacy: true }));
+
+/** Counties in the layer this loader must not write. See the header, STATEWIDE. */
+const EXCLUDED = new Set(['Monroe', 'Allen', 'Lake']);
+/** Districts per council where it is not four. See the header — NOT read from the layer. */
+const EXPECTED_OVERRIDES: Record<string, number> = { 'St. Joseph': 9, Marion: 25 };
+/** WAYEO spells three counties differently from TIGER's G4020 names; GATE 1b compares the normalised forms. */
+const normName = (s: string) => s.toLowerCase().replace(/ county$/, '').replace(/[^a-z]/g, '');
+/** OCD county slugs: lower case, spaces to '_', the period kept ('st._joseph'); DeKalb/LaGrange/LaPorte run together. */
+/** The county's own spelling (and TIGER's) where WAYEO's differs, for the boundary name. */
+const DISPLAY_NAME: Record<string, string> = { 'De Kalb': 'DeKalb', Lagrange: 'LaGrange' };
+const ocdSlug = (county: string) => county.toLowerCase().replace(/^de kalb$/, 'dekalb').replace(/ /g, '_');
+
+class GateError extends Error {}
+
+/** Every county the layer holds, keyed by the fips3 prefix of its councildistrictid — the statewide target list. */
+async function statewideTargets(): Promise<Target[]> {
+  const j = await fetchJson(`${WAYEO}/query?where=1%3D1&outFields=OBJECTID,County,councildistrictid&returnGeometry=false&f=json`,
+                            'statewide county list');
+  if (j.exceededTransferLimit) fail('GATE 1: the statewide county list was truncated.');
+  const fipsByCounty = new Map<string, Set<string>>();
+  const blank: number[] = [];
+  for (const f of j.features ?? []) {
+    const a = f.attributes ?? {};
+    if (!a.County || !a.councildistrictid) { blank.push(a.OBJECTID); continue; }
+    const m = /^(\d{3})-District \d+$/.exec(String(a.councildistrictid));
+    if (!m) fail(`GATE 1: ${a.County} carries councildistrictid ${JSON.stringify(a.councildistrictid)}.`);
+    if (!fipsByCounty.has(a.County)) fipsByCounty.set(a.County, new Set());
+    fipsByCounty.get(a.County)!.add(m[1]);
+  }
+  if (blank.length) console.log(`  · ${blank.length} feature(s) with no County or district id, ignored: OBJECTID ${blank.join(', ')}`);
+  const legacy = new Set(LEGACY_TARGETS.map((t) => t.county));
+  const out: Target[] = [...LEGACY_TARGETS];
+  for (const [county, prefixes] of [...fipsByCounty].sort()) {
+    if (legacy.has(county) || EXCLUDED.has(county)) continue;
+    if (prefixes.size !== 1) fail(`GATE 1: ${county} carries ${prefixes.size} FIPS prefixes: ${[...prefixes].join(', ')}.`);
+    const fips3 = [...prefixes][0];
+    const expected = EXPECTED_OVERRIDES[county] ?? 4;
+    out.push({ county, fips3, countyGeoId: `18${fips3}`, expected,
+               load: range(`18${fips3}`, Array.from({ length: expected }, (_, i) => i + 1)),
+               body: `${DISPLAY_NAME[county] ?? county} County Council`, ocd: ocdSlug(county) });
+  }
+  return out;
+}
 
 /** GATE 6 — counties whose districts we already hold from an independent county source. */
 interface Control { county: string; fips3: string; countyGeoId: string; expected: number; mtfcc: string; geoId: (n: string) => string; }
@@ -184,17 +252,18 @@ async function fetchCountyDistricts(county: string, fips3: string, expected: num
     `&outFields=County,CountyCouncil,councildistrictid&returnGeometry=true&outSR=4326&f=geojson`;
   const j = await fetchJson(url, `WAYEO County='${county}'`);
   const feats: Feature[] = Array.isArray(j.features) ? j.features : [];
-  if (feats.length !== expected) fail(`GATE 1: County='${county}' returned ${feats.length} features, expected ${expected}.`);
+  const gate = (msg: string): never => { throw new GateError(msg); };
+  if (feats.length !== expected) gate(`GATE 1: County='${county}' returned ${feats.length} features, expected ${expected}.`);
   const byDistrict = new Map<string, Feature>();
   for (const f of feats) {
     const id = String(f.properties?.councildistrictid ?? '').trim();
     const m = new RegExp(`^${fips3}-District (\\d+)$`).exec(id);
-    if (!m) fail(`GATE 1: ${county} carries councildistrictid ${JSON.stringify(id)}, expected "${fips3}-District N".`);
-    if (!f.geometry) fail(`GATE 1: ${county} ${id} carries no geometry.`);
-    if (byDistrict.has(m[1])) fail(`GATE 1: ${county} district ${m[1]} appears twice.`);
-    byDistrict.set(m[1], f);
+    if (!m) gate(`GATE 1: ${county} carries councildistrictid ${JSON.stringify(id)}, expected "${fips3}-District N".`);
+    if (!f.geometry) gate(`GATE 1: ${county} ${id} carries no geometry.`);
+    if (byDistrict.has(m![1])) gate(`GATE 1: ${county} district ${m![1]} appears twice.`);
+    byDistrict.set(m![1], f);
   }
-  for (let n = 1; n <= expected; n++) if (!byDistrict.has(String(n))) fail(`GATE 1: ${county} district ${n} is missing.`);
+  for (let n = 1; n <= expected; n++) if (!byDistrict.has(String(n))) gate(`GATE 1: ${county} district ${n} is missing.`);
   return byDistrict;
 }
 
@@ -207,14 +276,14 @@ async function fetchCountyPrecincts(layer: PrecinctLayer, fips3: string): Promis
   const j = await fetchJson(url, `precincts ${layer.vintage} county='${fips3}'`);
   const out: Feature[] = Array.isArray(j.features) ? j.features : [];
   if (j.properties?.exceededTransferLimit || j.exceededTransferLimit) {
-    fail(`GATE 5: the ${layer.vintage} precinct query for county '${fips3}' was truncated (${out.length} features).`);
+    throw new GateError(`GATE 5: the ${layer.vintage} precinct query for county '${fips3}' was truncated (${out.length} features).`);
   }
   const counted = await fetchJson(`${layer.url}/query?where=${encodeURIComponent(`county='${fips3}'`)}&returnCountOnly=true&f=json`,
                                   `precinct count ${layer.vintage} county='${fips3}'`);
   if (Number(counted.count) !== out.length) {
-    fail(`GATE 5: county '${fips3}' ${layer.vintage}: ${out.length} precincts returned, ${counted.count} counted.`);
+    throw new GateError(`GATE 5: county '${fips3}' ${layer.vintage}: ${out.length} precincts returned, ${counted.count} counted.`);
   }
-  if (out.length === 0) fail(`GATE 5: the ${layer.vintage} precinct layer returned no precincts for county '${fips3}'.`);
+  if (out.length === 0) throw new GateError(`GATE 5: the ${layer.vintage} precinct layer returned no precincts for county '${fips3}'.`);
   return out;
 }
 
@@ -231,59 +300,115 @@ async function main() {
     fail(`GATE 1: the statewide layer holds ${total} features, expected ~${EXPECTED_STATEWIDE_FEATURES}.`);
   }
   console.log(`  ✓ ${total} features statewide`);
+  const TARGETS = await statewideTargets();
+  const nLegacy = TARGETS.filter((t) => t.legacy).length;
+  console.log(`  ✓ ${TARGETS.length} target counties (${nLegacy} loaded before 2026-11-28, ${TARGETS.length - nLegacy} new); ` +
+              `${CONTROLS.length} controls; excluded ${[...EXCLUDED].join(', ')}`);
+
+  const all = [...TARGETS.map((t) => ({ ...t, control: false as const })), ...CONTROLS.map((c) => ({ ...c, control: true as const }))];
+  const byCounty = new Map<string, { control: boolean; legacy?: boolean }>(all.map((c) => [c.county, c]));
+  /** A new county that fails a gate is set aside; a legacy county or a control failing is fatal. */
+  const rejected = new Map<string, string>();
+  const reject = (county: string, msg: string) => {
+    const c = byCounty.get(county);
+    if (!c || c.control || c.legacy) fail(msg);
+    if (!rejected.has(county)) rejected.set(county, msg);
+    console.log(`  ✗ ${msg}\n      -> ${county} set aside, not written`);
+  };
+  const live = () => all.filter((c) => !rejected.has(c.county));
+
+  console.log('\nGATE 1b — every county the layer names is the county production holds under that FIPS code (G4020)');
+  const g4020 = new Map<string, string>(
+    (await q(`SELECT geo_id, name FROM essentials.geofence_boundaries WHERE mtfcc = 'G4020' AND geo_id = ANY($1)`,
+             [all.map((c) => c.countyGeoId)])).map((r: any) => [String(r.geo_id), String(r.name)]));
+  let named = 0;
+  for (const c of all) {
+    const name = g4020.get(c.countyGeoId);
+    if (!name) reject(c.county, `GATE 1b: county polygon ${c.countyGeoId}/G4020 is not in production.`);
+    else if (normName(name) !== normName(c.county)) reject(c.county, `GATE 1b: WAYEO '${c.county}' is keyed ${c.fips3}, but ${c.countyGeoId}/G4020 is '${name}'.`);
+    else named++;
+  }
+  console.log(`  ✓ ${named} of ${all.length} agree`);
 
   await q(`CREATE TEMP TABLE w_dist (county text, district text, geom geometry) ON COMMIT PRESERVE ROWS`);
   await q(`CREATE TEMP TABLE w_prec (vintage text, county text, label text, geom geometry) ON COMMIT PRESERVE ROWS`);
+  await q(`CREATE INDEX ON w_dist USING gist (geom)`);
+  await q(`CREATE INDEX ON w_prec USING gist (geom)`);
+  await q(`CREATE INDEX ON w_prec (vintage, county)`);
   const geomSql = `ST_Multi(ST_CollectionExtract(ST_MakeValid(ST_SetSRID(ST_GeomFromGeoJSON($GJ), 4326)), 3))`;
   const insertDistrict = async (county: string, key: string, f: Feature) =>
     q(`INSERT INTO w_dist VALUES ($1, $2, ${geomSql.replace('$GJ', '$3')})`, [county, key, JSON.stringify(f.geometry)]);
-  const insertPrecinct = async (vintage: string, county: string, key: string, f: Feature) =>
-    q(`INSERT INTO w_prec VALUES ($1, $2, $3, ${geomSql.replace('$GJ', '$4')})`, [vintage, county, key, JSON.stringify(f.geometry)]);
+  // One statement per county and vintage: ~10,000 precincts statewide, so a round trip each would dominate the run.
+  const insertPrecincts = async (vintage: string, county: string, rows: { label: string; g: unknown }[]) =>
+    q(`INSERT INTO w_prec SELECT $1, $2, x->>'label', ${geomSql.replace('$GJ', "(x->'g')::text")}
+         FROM jsonb_array_elements($3::jsonb) x`, [vintage, county, JSON.stringify(rows)]);
 
-  const all = [...TARGETS.map((t) => ({ ...t, control: false as const })), ...CONTROLS.map((c) => ({ ...c, control: true as const }))];
-  for (const c of all) {
-    const byDistrict = await fetchCountyDistricts(c.county, c.fips3, c.expected);
-    for (const [n, f] of byDistrict) await insertDistrict(c.county, n, f);
-    const counts: string[] = [];
-    for (const layer of [PRECINCTS_2024, PRECINCTS_2026]) {
-      const precincts = await fetchCountyPrecincts(layer, c.fips3);
-      for (const f of precincts) {
-        const label = String(f.properties?.[layer.field] ?? '').trim();
-        if (!label) fail(`GATE 5: a ${c.county} ${layer.vintage} precinct carries no ${layer.field} label.`);
-        if (!f.geometry) fail(`GATE 5: ${c.county} ${layer.vintage} precinct ${label} carries no geometry.`);
-        await insertPrecinct(layer.vintage, c.county, label, f);
+  console.log("\nGATE 1 / 5 inputs — each county's districts and its 2024 and 2026 precincts");
+  for (const c of live()) {
+    try {
+      const byDistrict = await fetchCountyDistricts(c.county, c.fips3, c.expected);
+      for (const [n, f] of byDistrict) await insertDistrict(c.county, n, f);
+      const counts: string[] = [];
+      for (const layer of [PRECINCTS_2024, PRECINCTS_2026]) {
+        const precincts = await fetchCountyPrecincts(layer, c.fips3);
+        const rows = precincts.map((f) => {
+          const label = String(f.properties?.[layer.field] ?? '').trim();
+          if (!label) throw new GateError(`GATE 5: a ${c.county} ${layer.vintage} precinct carries no ${layer.field} label.`);
+          if (!f.geometry) throw new GateError(`GATE 5: ${c.county} ${layer.vintage} precinct ${label} carries no geometry.`);
+          return { label, g: f.geometry };
+        });
+        await insertPrecincts(layer.vintage, c.county, rows);
+        counts.push(`${precincts.length} precincts ${layer.vintage}`);
       }
-      counts.push(`${precincts.length} precincts ${layer.vintage}`);
+      console.log(`  ✓ ${c.county.padEnd(12)} ${c.expected} districts keyed ${c.fips3}-District 1..${c.expected}; ${counts.join(', ')}${c.control ? '  (control)' : ''}`);
+    } catch (e) {
+      if (!(e instanceof GateError)) throw e;
+      reject(c.county, e.message);
     }
-    console.log(`  ✓ ${c.county.padEnd(8)} ${c.expected} districts keyed ${c.fips3}-District 1..${c.expected}; ${counts.join(', ')}${c.control ? '  (control)' : ''}`);
   }
 
   console.log('\nGATE 2 — valid multipolygons');
   const bad = await q(`SELECT county, district, ST_GeometryType(geom) t, ST_IsValid(geom) v FROM w_dist
                        WHERE ST_GeometryType(geom) <> 'ST_MultiPolygon' OR NOT ST_IsValid(geom) OR ST_IsEmpty(geom)`);
-  if (bad.length) fail(`GATE 2: ${bad.map((b: any) => `${b.county} D${b.district} ${b.t} valid=${b.v}`).join(', ')}`);
-  console.log('  ✓ all valid');
+  for (const b of bad as any[]) reject(b.county, `GATE 2: ${b.county} D${b.district} ${b.t} valid=${b.v}`);
+  console.log(`  ${bad.length ? '✗' : '✓'} ${bad.length} invalid district geometries`);
 
   console.log('\nGATE 3 — no overlaps within a county');
   const laps = await q(`SELECT a.county, a.district a, b.district b, ST_Area(ST_Intersection(a.geom, b.geom)::geography)/$1 sq_mi
                         FROM w_dist a JOIN w_dist b ON a.county = b.county AND a.district < b.district
                         WHERE ST_Intersects(a.geom, b.geom) AND ST_Area(ST_Intersection(a.geom, b.geom)::geography)/$1 > $2`,
                        [SQM_PER_SQMI, MAX_PAIR_OVERLAP_SQ_MI]);
-  if (laps.length) fail(`GATE 3: ${laps.map((l: any) => `${l.county} D${l.a}/D${l.b} ${Number(l.sq_mi).toFixed(4)}`).join(', ')}`);
-  console.log('  ✓ no overlapping pair');
+  for (const l of laps as any[]) reject(l.county, `GATE 3: ${l.county} D${l.a}/D${l.b} overlap ${Number(l.sq_mi).toFixed(4)} sq mi`);
+  console.log(`  ${laps.length ? '✗' : '✓'} ${laps.length} overlapping pair(s)`);
 
-  console.log('\nGATE 4 — CLOSURE against each county polygon (G4020)');
-  for (const c of all) {
+  // NON-VOTING PRECINCTS ARE NOT A HOLE IN THE MAP (measured 2026-11-28, statewide dry run).
+  // Indiana's precinct layer labels a precinct with no registered voters "NV" — 'LAKE MICHIGAN NV',
+  // 'DICK JOHNSON (NV)', '09-H (NV)'. A council map need not cover one, and Porter's does not cover its
+  // 99.15 sq mi of Lake Michigan: the county's G4020 outline includes the water, so before this allowance
+  // Porter failed closure by 99.17 sq mi — the lake precinct's own area to two decimals — while every one
+  // of its other 123 precincts nested 100% in one district. So the uncovered area is measured AFTER
+  // subtracting the county's 2024 NV precincts, and the part they explain is printed beside it. Every
+  // other gap still answers to MAX_UNCOVERED_SQ_MI, unchanged.
+  const NV_LABEL = `p.label ~ '(^|[ (])NV\\)?$'`;
+  console.log('\nGATE 4 — CLOSURE against each county polygon (G4020), non-voting precincts aside');
+  for (const c of live()) {
     const [cov] = await q(
-      `SELECT ST_Area(cb.geometry::geography)/$1 county_sq_mi, ST_Area(u.g::geography)/$1 union_sq_mi,
-              ST_Area(ST_Difference(cb.geometry, u.g)::geography)/$1 uncovered,
+      `WITH u AS (SELECT ST_Union(geom) g FROM w_dist WHERE county = $2),
+            nv AS (SELECT COALESCE(ST_Union(p.geom), ST_GeomFromText('POLYGON EMPTY', 4326)) g
+                     FROM w_prec p WHERE p.vintage = '2024' AND p.county = $2 AND ${NV_LABEL})
+       SELECT ST_Area(cb.geometry::geography)/$1 county_sq_mi, ST_Area(u.g::geography)/$1 union_sq_mi,
+              ST_Area(ST_Difference(cb.geometry, u.g)::geography)/$1 uncovered_raw,
+              ST_Area(ST_Difference(ST_Difference(cb.geometry, u.g), nv.g)::geography)/$1 uncovered,
               ST_Area(ST_Difference(u.g, cb.geometry)::geography)/$1 outside
-         FROM essentials.geofence_boundaries cb, (SELECT ST_Union(geom) g FROM w_dist WHERE county = $2) u
+         FROM essentials.geofence_boundaries cb, u, nv
         WHERE cb.geo_id = $3 AND cb.mtfcc = 'G4020'`, [SQM_PER_SQMI, c.county, c.countyGeoId]);
-    if (!cov) fail(`GATE 4: county polygon ${c.countyGeoId}/G4020 is not in production.`);
-    const line = `${c.county.padEnd(8)} county ${Number(cov.county_sq_mi).toFixed(2)} · union ${Number(cov.union_sq_mi).toFixed(2)} · ` +
-                 `uncovered ${Number(cov.uncovered).toFixed(4)} · outside ${Number(cov.outside).toFixed(4)} sq mi`;
-    if (Number(cov.uncovered) > MAX_UNCOVERED_SQ_MI || Number(cov.outside) > MAX_OUTSIDE_SQ_MI) fail(`GATE 4: ${line}`);
+    if (!cov) { reject(c.county, `GATE 4: county polygon ${c.countyGeoId}/G4020 is not in production.`); continue; }
+    const nvPart = Number(cov.uncovered_raw) - Number(cov.uncovered);
+    const line = `${c.county.padEnd(12)} county ${Number(cov.county_sq_mi).toFixed(2)} · union ${Number(cov.union_sq_mi).toFixed(2)} · ` +
+                 `uncovered ${Number(cov.uncovered).toFixed(4)}` +
+                 (nvPart > 0.0001 ? ` (+ ${nvPart.toFixed(4)} in non-voting precincts)` : '') +
+                 ` · outside ${Number(cov.outside).toFixed(4)} sq mi`;
+    if (Number(cov.uncovered) > MAX_UNCOVERED_SQ_MI || Number(cov.outside) > MAX_OUTSIDE_SQ_MI) { reject(c.county, `GATE 4: ${line}`); continue; }
     console.log(`  ✓ ${line}`);
   }
 
@@ -316,31 +441,45 @@ async function main() {
     const [{ n }] = await q(`SELECT count(*)::int n FROM w_prec WHERE vintage = $1 AND county = $2`, [vintage, county]);
     const strict = (r: any) => Number(r.top_frac) >= INSIDE_FRACTION && Number(r.partial) === 0;
     const sliver = (r: any) => !strict(r) && Number(r.top_frac) >= SLIVER_MIN_TOP_FRACTION && Number(r.rest_sq_mi) <= SLIVER_MAX_REST_SQ_MI;
-    return { n, rows, split: rows.filter((r: any) => !strict(r) && !sliver(r)), slivers: rows.filter(sliver),
-             used: new Set(rows.map((r: any) => String(r.district))) };
+    // A HOLE is a precinct that lies in NO district (no share over 1%): a gap in the council map, not a line
+    // drawn through a precinct, so it says nothing about vintage. GATE 4 bounds the gaps' area; they are
+    // REPORTED here by name, because a hole that is not a non-voting precinct leaves its residents with no
+    // district member (measured: Vigo '09-A (PRAIRIETON)', 0.47 sq mi; Clay 'DICK JOHNSON (NV)', 0.10 sq mi).
+    const hole = (r: any) => Number(r.top_frac) <= OUTSIDE_FRACTION;
+    // Only districts a real (non-hole) precinct resolves to count as used: a hole touches a district by a hair.
+    return { n, rows, holes: rows.filter(hole), split: rows.filter((r: any) => !strict(r) && !sliver(r) && !hole(r)),
+             slivers: rows.filter(sliver), used: new Set(rows.filter((r: any) => !hole(r)).map((r: any) => String(r.district))) };
   };
 
-  console.log('\nGATE 5 — VINTAGE: every 2024 precinct nests in exactly one district, and all districts are used');
-  for (const c of all) {
-    const { n, rows, split, slivers, used } = await nesting(PRECINCTS_2024.vintage, c.county);
-    if (rows.length !== n) fail(`GATE 5: ${c.county}: ${n} precincts but ${rows.length} intersect a district.`);
+  const holesFound: string[] = [];
+  console.log('\nGATE 5 — VINTAGE: every 2024 precinct nests in exactly one district (or in none: a hole), and all districts are used');
+  for (const c of live()) {
+    const { n, rows, holes, split, slivers, used } = await nesting(PRECINCTS_2024.vintage, c.county);
+    for (const h of holes as any[]) {
+      const nv = /(^|[ (])NV\)?$/.test(String(h.label));
+      holesFound.push(`${c.county} '${h.label}' ${Number(h.rest_sq_mi).toFixed(4)} sq mi${nv ? ' (non-voting)' : ' — NOT marked non-voting: residents here get no district member'}`);
+    }
+    if (rows.length !== n) { reject(c.county, `GATE 5: ${c.county}: ${n} precincts but ${rows.length} intersect a district.`); continue; }
     if (split.length) {
-      fail(`GATE 5: ${c.county}: ${split.length} of ${n} 2024 precinct(s) do not nest in exactly one district: ` +
+      reject(c.county, `GATE 5: ${c.county}: ${split.length} of ${n} 2024 precinct(s) do not nest in exactly one district: ` +
            split.slice(0, 12).map((r: any) => `${r.label} (${r.shares}; rest ${Number(r.rest_sq_mi).toFixed(4)} sq mi)`).join(', ') +
            `\n    A split precinct of the current terms' era means the district layer is a different vintage.`);
+      continue;
     }
-    if (used.size !== c.expected) fail(`GATE 5: ${c.county}: precincts resolve to ${used.size} of ${c.expected} districts — not discriminating.`);
-    console.log(`  ✓ ${c.county.padEnd(8)} ${n} precincts, each inside one of ${used.size} districts` +
+    if (used.size !== c.expected) { reject(c.county, `GATE 5: ${c.county}: precincts resolve to ${used.size} of ${c.expected} districts — not discriminating.`); continue; }
+    console.log(`  ✓ ${c.county.padEnd(12)} ${n} precincts, each inside one of ${used.size} districts` +
       (slivers.length ? `  (${slivers.length} by the sliver allowance: ` +
         slivers.map((r: any) => `${r.label} ${r.shares} rest ${Number(r.rest_sq_mi).toFixed(4)} sq mi`).join('; ') + ')' : ''));
   }
 
   console.log('\nREPORT — 2026 precincts that cross a district line (next-election geography; not gated)');
-  for (const c of all) {
+  const crossed2026 = new Set<string>();
+  for (const c of live()) {
     const { n, split } = await nesting(PRECINCTS_2026.vintage, c.county);
+    if (split.length) crossed2026.add(c.county);
     console.log(split.length
-      ? `  ⚠ ${c.county.padEnd(8)} ${split.length} of ${n}: ` + split.map((r: any) => `${r.label} (${r.shares})`).join('; ')
-      : `  · ${c.county.padEnd(8)} all ${n} nest`);
+      ? `  ⚠ ${c.county.padEnd(12)} ${split.length} of ${n}: ` + split.map((r: any) => `${r.label} (${r.shares})`).join('; ')
+      : `  · ${c.county.padEnd(12)} all ${n} nest`);
   }
 
   console.log('\nGATE 6 — CONTROLS: the state layer agrees with the county sources we already hold');
@@ -385,9 +524,22 @@ async function main() {
       WHERE sq_mi < $2 GROUP BY county, district ORDER BY county, district`, [SQM_PER_SQMI, FRAGMENT_MAX_SQ_MI]);
   console.log(frags.length ? frags.map((f: any) => `  ${f.county} D${f.district}: ${f.n} fragment(s), ${Number(f.total).toFixed(5)} sq mi`).join('\n') : '  none');
 
+  console.log('\nREPORT — holes: 2024 precincts that lie in no district (not gated; GATE 4 bounds their area)');
+  console.log(holesFound.length ? holesFound.map((h) => `  ${h}`).join('\n') : '  none');
+
+  console.log('\nVERDICT — per county');
+  for (const t of TARGETS) {
+    const why = rejected.get(t.county);
+    console.log(`  ${why ? '✗ SET ASIDE' : '✓ load     '} ${t.county.padEnd(12)} ${t.legacy ? 'legacy' : 'new   '} ` +
+                (why ? why.split('\n')[0]
+                     : `${t.expected} districts${crossed2026.has(t.county) ? '  (2026 precincts cross a line — see REPORT)' : ''}`));
+  }
+  const loadable = TARGETS.filter((t) => !rejected.has(t.county));
+  console.log(`  ${loadable.length} of ${TARGETS.length} counties pass; ${rejected.size} set aside.`);
+
   console.log('\nTO WRITE');
   const rows: { geo_id: string; ocd: string; name: string; county: string; district: string }[] = [];
-  for (const t of TARGETS) {
+  for (const t of loadable) {
     for (const [n, geoId] of Object.entries(t.load)) {
       rows.push({ geo_id: geoId, ocd: `ocd-division/country:us/state:in/county:${t.ocd}/council_district:${n}`,
                   name: `${t.body} District ${n}`, county: t.county, district: n });
@@ -395,13 +547,16 @@ async function main() {
   }
   const existing = await q(`SELECT geo_id FROM essentials.geofence_boundaries WHERE mtfcc = $1 AND geo_id = ANY($2)`,
                            [MTFCC, rows.map((r) => r.geo_id)]);
-  console.log(`  ${rows.length} boundaries: ` + rows.map((r) => r.geo_id).join(', '));
-  console.log(`  already present: ${existing.length}`);
+  console.log(`  ${rows.length} boundaries in ${loadable.length} counties; already present: ${existing.length}; new: ${rows.length - existing.length}`);
+  for (const t of loadable.filter((t) => !t.legacy).slice(0, 3)) {
+    console.log(`  e.g. ${t.load['1']}  ${t.body} District 1  ocd-division/country:us/state:in/county:${t.ocd}/council_district:1`);
+  }
 
   if (DRY_RUN) { console.log('\nDRY RUN — nothing written.'); client.release(); await pool.end(); return; }
 
-  console.log('\nWriting…');
+  console.log('\nWriting… (one transaction)');
   let inserted = 0;
+  await q('BEGIN');
   for (const r of rows) {
     const res = await q(
       `INSERT INTO essentials.geofence_boundaries (geo_id, ocd_id, name, state, mtfcc, geometry, source, imported_at)
@@ -410,9 +565,13 @@ async function main() {
       [r.geo_id, r.ocd, r.name, STATE_CODE, MTFCC, SOURCE, r.county, r.district]);
     inserted += res.length;
   }
+  const [present] = await q(`SELECT count(*)::int n FROM essentials.geofence_boundaries WHERE mtfcc = $1 AND geo_id = ANY($2)`,
+                            [MTFCC, rows.map((r) => r.geo_id)]);
+  if (present.n !== rows.length) { await q('ROLLBACK'); fail(`post-write: ${present.n} of ${rows.length} boundaries present — rolled back.`); }
+  if (inserted !== rows.length - existing.length) { await q('ROLLBACK'); fail(`post-write: inserted ${inserted}, expected ${rows.length - existing.length} — rolled back.`); }
+  await q('COMMIT');
   console.log(`  inserted ${inserted} boundary row(s)`);
   const [after] = await q(`SELECT count(*)::int n FROM essentials.geofence_boundaries WHERE mtfcc = $1`, [MTFCC]);
-  if (after.n !== rows.length) fail(`post-write: ${MTFCC} holds ${after.n} rows, expected ${rows.length}.`);
   console.log(`  ✓ ${MTFCC} holds ${after.n} boundaries`);
   client.release();
   await pool.end();

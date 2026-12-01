@@ -1,0 +1,167 @@
+{
+  "fips": "18037",
+  "county": "Dubois",
+  "read": "2026-11-28",
+  "website": "https://duboiscountyin.org",
+  "sources": {
+    "commissioners": "duboiscountyin.org/government/county_offices/county_commissioners/index.php: \"Chad A. Blessinger, President\", \"Nick Hostetter\", \"Serice Stenftenagel\" (the page gives no districts; districts are the ones each won)",
+    "council": "duboiscountyin.org/government/county_offices/county_council/council_member_details.php: \"DISTRICT 1 DEENA LEWIS (R) 2024-2026\", \"DISTRICT 2 MICHAEL STALLMAN (R) TERM-2026\", \"DISTRICT 3 ... MEREDITH VOEGERL (R) 2023-2026\", \"DISTRICT 4 ALEX P. HOHL (R) 2023-2026\", \"AT LARGE MICHAEL KLUESNER (R) 2025 - 2028\", \"AT LARGE SONYA HAAS ( R ) 2025 - 2028\", \"AT LARGE DOUG UEBELHOR (R) 2025 - 2028\"",
+    "office": "the office's own page under duboiscountyin.org/government/county_offices/, which names the officeholder",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"57th Judicial Circuit ( Dubois County) / Prosecutor: Beth E. Schroeder\""
+  },
+  "seats": [
+    {
+      "kind": "commissioner",
+      "district": "1",
+      "holder": "Chad A. Blessinger",
+      "alt": [
+        "Chad Blessinger"
+      ],
+      "src": "commissioners"
+    },
+    {
+      "kind": "commissioner",
+      "district": "2",
+      "holder": "Serice Stenftenagel",
+      "src": "commissioners"
+    },
+    {
+      "kind": "commissioner",
+      "district": "3",
+      "holder": "Nick Hostetter",
+      "src": "commissioners"
+    },
+    {
+      "kind": "council",
+      "district": "1",
+      "holder": "Deena Lewis",
+      "how": "appointed",
+      "src": "council",
+      "quote": "\"DISTRICT 1 DEENA LEWIS (R) 2024-2026\"; the 2022 winner, Craig M. Greulich, was elected treasurer in 2024 (treasurer page: \"Craig M. Greulich - Treasurer\")"
+    },
+    {
+      "kind": "council",
+      "district": "2",
+      "holder": "Michael Stallman",
+      "alt": [
+        "Michael J Stallman",
+        "Michael J. Stallman"
+      ],
+      "how": "appointed",
+      "src": "council",
+      "quote": "\"DISTRICT 2 MICHAEL STALLMAN (R) TERM-2026\"; the 2022 winner was Ryan Craig (the page does not say why he left). Stallman also won the seat 2026-11-03"
+    },
+    {
+      "kind": "council",
+      "district": "3",
+      "holder": "Meredith Voegerl",
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "4",
+      "holder": "Alex P. Hohl",
+      "alt": [
+        "Alex Hohl",
+        "Alex P Hohl"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Michael Kluesner",
+      "alt": [
+        "Mike Kluesner",
+        "Michael W Kluesner"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Sonya Haas",
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Doug Uebelhor",
+      "alt": [
+        "Doug M. Uebelhor"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "assessor",
+      "holder": "Angela C. Giesler",
+      "alt": [
+        "Angela (Angie) Giesler"
+      ],
+      "src": "office",
+      "quote": "county_assessor.php: \"County Assessor Angela C. Giesler\""
+    },
+    {
+      "kind": "auditor",
+      "holder": "Sandra L Morton",
+      "alt": [
+        "Sandra L. (Sandy) Morton",
+        "Sandy Morton"
+      ],
+      "src": "office",
+      "quote": "county_auditor/index.php: \"Dubois County Auditor Sandra L Morton \\\"Sandy\\\"\""
+    },
+    {
+      "kind": "coroner",
+      "holder": "Katie Schuck",
+      "alt": [
+        "Katie M. Schuck"
+      ],
+      "src": "office",
+      "quote": "county_coroner.php: \"County Coroner Katie Schuck\""
+    },
+    {
+      "kind": "recorder",
+      "holder": "Jackie McPherron",
+      "alt": [
+        "Jackie Messmer McPherron"
+      ],
+      "src": "office",
+      "quote": "county_recorder.php: \"Dubois County Recorder Jackie McPherron\""
+    },
+    {
+      "kind": "sheriff",
+      "holder": "Tom Kleinhelter",
+      "alt": [
+        "Tom J. Kleinhelter"
+      ],
+      "src": "office",
+      "quote": "county_sheriff/index.php: \"County Sheriff Tom Kleinhelter\""
+    },
+    {
+      "kind": "surveyor",
+      "holder": "Kenneth R. Brosmer",
+      "src": "office",
+      "quote": "county_surveyor.php: \"County Surveyor Kenneth R. Brosmer\""
+    },
+    {
+      "kind": "treasurer",
+      "holder": "Craig M. Greulich",
+      "src": "office",
+      "quote": "county_treasurer/index.php: \"Craig M. Greulich - Treasurer\""
+    },
+    {
+      "kind": "prosecutor",
+      "holder": "Beth E. Schroeder",
+      "src": "prosecutor",
+      "quote": "IPAC lists \"Beth E. Schroeder\" as prosecutor; the 2022 winner was Beth E. Sermersheim. Possibly one person under a changed surname, but no source read says so, so no identity is asserted and how she took office is recorded as unknown",
+      "how": "unknown"
+    }
+  ],
+  "omit": [
+    {
+      "kind": "clerk",
+      "why": "the clerk page (read 2026-11-28) still names Amy Kippenbrock, but she is the same person as the existing row d098cb69 who won Indiana House District 63 on 2026-11-03 and holds that seat from 2026-11-04 (CA_0374); Indiana bars holding both, so who is clerk now is unsettled. Stephanie (Stallwood) Fair won the clerk seat 2026-11-03: create the office and seat her from 2027-01-01, and settle the interim"
+    }
+  ]
+}

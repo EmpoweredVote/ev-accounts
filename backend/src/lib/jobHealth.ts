@@ -23,13 +23,16 @@
  */
 import { pool } from './db.js';
 import { sendEmail } from './emailService.js';
+import { BURST_WINDOW_START_SQL } from './fecBurstResume.js';
 import {
   evaluate,
   formatProblemLine,
+  type FecCoverageRow,
   type HttpRow,
   type PgCronRow,
   type Problem,
   type ProofRow,
+  type RunPlausibilityRow,
   type StrandedRow,
 } from './jobHealthRules.js';
 
@@ -54,7 +57,7 @@ const RENDER_PROOFS: Array<{ job: string; maxAgeMinutes: number; sql: string }> 
   },
   {
     // Written for every daily zip read, even one with nothing kept (CA_0392). FEC posts a zip every day.
-    job: 'ev-jobs-fec-burst (pac-career-nightly)',
+    job: 'ev-jobs-pac-career-nightly',
     maxAgeMinutes: 48 * HOURS,
     sql: `SELECT max(loaded_at) AS newest FROM transparent_motivations.fec_pac_efiling_days`,
   },
@@ -83,6 +86,13 @@ const RENDER_PROOFS: Array<{ job: string; maxAgeMinutes: number; sql: string }> 
           WHERE source_system LIKE 'indiana_zip_etag_%'`,
   },
   {
+    // Writes its table only when leadership changes, so each finished run logs a row instead (CA_0446). It runs at
+    // least every Monday (leadershipDrift/schedule.ts), so 8 days without a row means it stopped.
+    job: 'ev-jobs-leadership-drift',
+    maxAgeMinutes: 8 * DAYS,
+    sql: `SELECT max(finished_at) AS newest FROM ops.job_run_log WHERE job = 'leadership-drift'`,
+  },
+  {
     job: 'ev-jobs-la-county-netfile',
     maxAgeMinutes: 40 * DAYS,
     sql: `SELECT max(completed_at) AS newest FROM transparent_motivations.ingestion_runs
@@ -95,6 +105,58 @@ const RENDER_PROOFS: Array<{ job: string; maxAgeMinutes: number; sql: string }> 
           WHERE adapter_name = 'ocpf' AND status = 'completed'`,
   },
 ];
+
+/**
+ * What the newest logged run of a job read, against the range a healthy run reads (rule (f)). Reads one row per job
+ * through the (job, finished_at) index of ops.job_run_log.
+ */
+const RUN_PLAUSIBILITY: Array<{ job: string; metric: string; min: number; max: number; sql: string }> = [
+  {
+    // 27 current federal leadership rows on 2026-11-29 (CA_0444). Far fewer means a broken read of our table; far more
+    // means rows were added without old ones being ended.
+    job: 'ev-jobs-leadership-drift',
+    metric: 'current federal leadership rows',
+    min: 20,
+    max: 40,
+    sql: `SELECT finished_at, (metrics->>'ours_rows')::int AS value FROM ops.job_run_log
+          WHERE job = 'leadership-drift' ORDER BY finished_at DESC LIMIT 1`,
+  },
+  {
+    // The local bodies' officer rows (leadershipDrift/localBodies.ts): LA County Chair and Chair Pro Tem, Bloomington
+    // President, Vice President and Parliamentarian. Exactly 5: the job only ever ends one row as it inserts its
+    // successor, so any other count means a broken read or a hand edit. Read from the newest run that logged it, so
+    // runs from before the local half existed (2026-11-30) are not read as a count of none.
+    job: 'ev-jobs-leadership-drift',
+    metric: 'current local board officer rows',
+    min: 5,
+    max: 5,
+    sql: `SELECT finished_at, (metrics->>'local_rows')::int AS value FROM ops.job_run_log
+          WHERE job = 'leadership-drift' AND metrics ? 'local_rows' ORDER BY finished_at DESC LIMIT 1`,
+  },
+];
+
+/**
+ * The last COMPLETE FEC burst window — 06:00 UTC yesterday to 06:00 UTC today (relative to the
+ * newest burst) — against the confirmed source list. Not today's window: this check runs at 13:00
+ * UTC, while a burst may still be walking. Small tables only (ingestion_runs is ~270k rows and
+ * read through its politician_source_id index; politician_sources is small).
+ */
+export const FEC_COVERAGE_SQL = `
+  WITH w AS (SELECT (${BURST_WINDOW_START_SQL}) - interval '1 day' AS ws),
+  confirmed AS (
+    SELECT id FROM transparent_motivations.politician_sources
+     WHERE source_system IN ('fec_house', 'fec_senate') AND research_status = 'confirmed'
+  )
+  SELECT w.ws AS window_start,
+         (SELECT count(*) FROM confirmed)::int AS sources,
+         (SELECT count(DISTINCT r.politician_source_id)
+            FROM transparent_motivations.ingestion_runs r
+            JOIN confirmed c ON c.id = r.politician_source_id
+           WHERE r.adapter_name = 'fec'
+             AND r.status IN ('completed', 'completed_with_warning')
+             AND r.started_at >= w.ws AND r.started_at < w.ws + interval '1 day')::int AS covered
+    FROM w
+`;
 
 export interface JobHealthResult {
   problems: Problem[];
@@ -132,10 +194,19 @@ export async function runJobHealthCheck(): Promise<JobHealthResult> {
     proofs.push({ job: p.job, newest: rows[0]?.newest ?? null, maxAgeMinutes: p.maxAgeMinutes });
   }
 
-  const problems = evaluate({ now, pgCron, proofs, http, stranded, staleOverrideMinutes });
+  const fecCoverage = (await pool.query<FecCoverageRow>(FEC_COVERAGE_SQL)).rows[0] ?? null;
+
+  const plausibility: RunPlausibilityRow[] = [];
+  for (const p of RUN_PLAUSIBILITY) {
+    const row = (await pool.query<{ finished_at: Date; value: number | null }>(p.sql)).rows[0];
+    plausibility.push({ job: p.job, metric: p.metric, min: p.min, max: p.max, finishedAt: row?.finished_at ?? null, value: row?.value ?? null });
+  }
+
+  const problems = evaluate({ now, pgCron, proofs, http, stranded, fecCoverage, plausibility, staleOverrideMinutes });
   const lines = problems.map((p) => formatProblemLine(p, now));
   console.info(
     `[job-health] checked ${pgCron.length} pg_cron jobs, ${proofs.length} Render proofs` +
+      (fecCoverage ? `, FEC coverage ${fecCoverage.covered}/${fecCoverage.sources}` : '') +
       `${staleOverrideMinutes !== undefined ? ` (TEST: stale after ${staleOverrideMinutes}m)` : ''}` +
       ` — ${problems.length} problem(s)`,
   );

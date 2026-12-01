@@ -1,0 +1,35 @@
+{
+  "fips": "18063",
+  "county": "Hendricks",
+  "read": "2026-11-28",
+  "website": "https://www.co.hendricks.in.us",
+  "sources": {
+    "commissioners": "co.hendricks.in.us/commissioners: \"District 1 - Bob Gentry\", \"District 2 - Dennis Dawes\", \"District 3 - Brad Whicker\"",
+    "council": "co.hendricks.in.us/council: \"District 1: Vice President David Cox Elected Term January 1, 2023-December 31, 2026\", \"District 2: President Larry Scott Elected Term ...\", \"District 3: Charles Parsons Caucused Term January 1, 2025-December 31, 2026\", \"District 4: Eric Wathen Elected Term ...\", \"At Large: Larry Hesson\", \"At Large: Nancy Marsh\", \"At Large: David Wyeth\" (each at-large \"Elected Term January 1, 2025-December 31, 2028\")",
+    "office": "the office's own page, co.hendricks.in.us/department/index.php?structureid=N, which names the officeholder",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"55th Judicial Circuit (Hendricks County) / Prosecutor: Loren P. Delp\""
+  },
+  "seats": [
+    { "kind": "commissioner", "district": "1", "holder": "Bob Gentry", "alt": ["Robert (Bob) L Gentry", "Robert L. Gentry"], "src": "commissioners" },
+    { "kind": "commissioner", "district": "2", "holder": "Dennis Dawes", "alt": ["Dennis W Dawes"], "src": "commissioners" },
+    { "kind": "commissioner", "district": "3", "holder": "Brad Whicker", "src": "commissioners" },
+    { "kind": "council", "district": "1", "holder": "David Cox", "alt": ["David (Dave) Cox"], "src": "council" },
+    { "kind": "council", "district": "2", "holder": "Larry Scott", "alt": ["Larry R Scott"], "src": "council" },
+    { "kind": "council", "district": "3", "holder": "Charles Parsons", "alt": ["Charles (Chuck) Parsons", "Chuck Parsons"], "how": "appointed", "src": "council",
+      "quote": "the council page reads \"District 3: Charles Parsons Caucused Term January 1, 2025-December 31, 2026\"; the 2022 winner, Brad Whicker, was elected commissioner in 2024",
+      "start": "2025-01-01", "start_quote": "\"Caucused Term January 1, 2025-December 31, 2026\"" },
+    { "kind": "council", "district": "4", "holder": "Eric Wathen", "alt": ["Eric L Wathen"], "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Larry Hesson", "alt": ["Larry R Hesson"], "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Nancy Marsh", "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "David Wyeth", "alt": ["David L (Dave) Wyeth"], "src": "council" },
+    { "kind": "assessor", "holder": "Nicole Lawson", "alt": ["Nicole (Nicki) Lawson"], "src": "office", "quote": "structureid=12: \"Nicole Lawson\"" },
+    { "kind": "auditor", "holder": "Ann Stark", "src": "office", "quote": "structureid=25: \"Ann Stark\"" },
+    { "kind": "clerk", "holder": "Marjorie Pike", "src": "office", "quote": "structureid=30: \"Marjorie Pike\"" },
+    { "kind": "coroner", "holder": "Dan Chubb", "alt": ["Daniel M (Dan) Chubb", "Daniel M. Chubb"], "src": "office", "quote": "structureid=133: \"Dan Chubb- Coroner\"" },
+    { "kind": "recorder", "holder": "Laura Herzog", "src": "office", "quote": "structureid=20: \"Laura Herzog\"" },
+    { "kind": "sheriff", "holder": "Jack Sadler", "src": "office", "quote": "structureid=59: \"JACK SADLER, SHERIFF\"" },
+    { "kind": "surveyor", "holder": "David Gaston", "alt": ["David L Gaston"], "src": "office", "quote": "structureid=33: \"David Gaston, PS\"" },
+    { "kind": "treasurer", "holder": "Dawn R. Mayhood", "alt": ["Dawn Mayhood"], "src": "office", "quote": "structureid=22: \"Dawn R. Mayhood\"" },
+    { "kind": "prosecutor", "holder": "Loren P. Delp", "src": "prosecutor" }
+  ]
+}

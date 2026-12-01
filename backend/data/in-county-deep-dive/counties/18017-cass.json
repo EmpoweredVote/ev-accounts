@@ -1,0 +1,36 @@
+{
+  "fips": "18017",
+  "county": "Cass",
+  "read": "2026-11-28",
+  "website": "https://www.in.gov/counties/cass/",
+  "sources": {
+    "commissioners": "in.gov/counties/cass/administration/commissioners-office: \"Staff Profile: Ruth Baker District 1 Commissioner (Term: 2025 - 2028)\", \"Staff Profile: Roger Spencer District 2 Commissioner (Term: 2025 - 2028)\", \"Staff Profile: Mike Deitrich District 3 Commissioner (Term: 2023-2026)\"",
+    "council": "in.gov/counties/cass/administration/county-council: \"David Redweik Council Member (Term: 2023 - 2026) 1st District\", \"Shawn Shoemaker ... 2nd District\", \"John Wicker Council Member (Term: 2023-2026) ... 3rd District\", \"Derek Pullen ... 4th District\", \"Tracy Williamson Council Member (Term: 2025 - 2028) At Large\", \"Cheryl Alcorn ... At Large\", \"Dean Davenport ... At Large\"",
+    "office": "the office's own page, in.gov/counties/cass/departments/<office>, which names the officeholder under \"Department Head\"",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"29th Judicial Circuit ( Cass County) / Prosecutor: Noah Schafer\""
+  },
+  "seats": [
+    { "kind": "commissioner", "district": "1", "holder": "Ruth Baker", "alt": ["Ruth E Baker"], "src": "commissioners" },
+    { "kind": "commissioner", "district": "2", "holder": "Roger Spencer", "how": "appointed", "src": "commissioners",
+      "quote": "the commissioners page reads \"Staff Profile: Roger Spencer District 2 Commissioner (Term: 2025 - 2028)\"; the 2024 winner was Michael W Stajduhar, who is named on no county page read. No page states why Stajduhar left or when Spencer took the seat" },
+    { "kind": "commissioner", "district": "3", "holder": "Mike Deitrich", "alt": ["Michael W Deitrich", "Michael W. (Mike) Deitrich"], "src": "commissioners" },
+    { "kind": "council", "district": "1", "holder": "David Redweik", "alt": ["David A Redweik", "David (Dave) Redweik"], "src": "council" },
+    { "kind": "council", "district": "2", "holder": "Shawn Shoemaker", "src": "council" },
+    { "kind": "council", "district": "3", "holder": "John Wicker", "alt": ["John C Wicker"], "how": "appointed", "src": "council",
+      "quote": "the council page reads \"Staff Profile: John Wicker Council Member (Term: 2023-2026) ... 3rd District\"; the 2022 winner was Damon C Foreman, who is named on no county page read. Wicker also won the seat on 2026-11-03. No page states why Foreman left or when Wicker took the seat" },
+    { "kind": "council", "district": "4", "holder": "Derek Pullen", "alt": ["Derek D Pullen"], "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Tracy Williamson", "alt": ["Tracy W Williamson"], "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Cheryl Alcorn", "alt": ["Cheryl K Alcorn"], "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Dean Davenport", "alt": ["Dean E Davenport"], "src": "council" },
+    { "kind": "assessor", "holder": "Cathy Isaacs", "alt": ["Cathy J Isaacs"], "src": "office", "quote": "departments/assessor: \"Department Head Cass County Assessor Cathy Isaacs\"" },
+    { "kind": "auditor", "holder": "Alicia Pifer", "alt": ["Alicia G Pifer"], "src": "office", "quote": "departments/auditor: \"Department Head Cass County Auditor Alicia Pifer\"" },
+    { "kind": "clerk", "holder": "Destry Richey", "alt": ["Destry R Richey"], "src": "office", "quote": "departments/clerk: \"Department Head Cass County Clerk Destry Richey\"" },
+    { "kind": "coroner", "holder": "George Franklin, Jr", "alt": ["George L Franklin Jr."], "src": "office", "quote": "departments/coroner: \"Department Head Cass County Coroner George Franklin, Jr\"" },
+    { "kind": "recorder", "holder": "Beth Liming", "alt": ["Beth A Liming"], "src": "office", "quote": "departments/recorders-office: \"Department Head Cass County Recorder Beth Liming\"" },
+    { "kind": "sheriff", "holder": "Ed Schroder", "alt": ["Edward C Schroder"], "src": "office", "quote": "departments/sheriffs-office: \"Administration Sheriff Ed Schroder Chief Deputy Kevin Pruiett\"; the Sheriff/Tax Sales page reads \"Cass County Sheriff Ed Schroder\"" },
+    { "kind": "surveyor", "holder": "Josh LeDonne", "alt": ["Josh J Ledonne"], "src": "office", "quote": "departments/surveyors-office: \"Department Head Surveyor Josh LeDonne\"" },
+    { "kind": "treasurer", "holder": "Heather Draper", "how": "appointed", "src": "office",
+      "quote": "departments/treasurers-office: \"Department Head Cass County Treasurer Heather Draper ... Email : heather.draper@casscountyin.gov\"; the 2024 winner was Daphne L Slusher, who is named on no county page read. No page states why Slusher left or when Draper took the office" },
+    { "kind": "prosecutor", "holder": "Noah Schafer", "src": "prosecutor" }
+  ]
+}

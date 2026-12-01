@@ -1,0 +1,33 @@
+{
+  "fips": "18099", "county": "Marshall", "read": "2026-11-28", "website": "https://www.co.marshall.in.us",
+  "sources": {
+    "commissioners": "co.marshall.in.us/commissioners (name / phone / district / term ends): \"Stan Klotz, President / District 1 / 2026\", \"Adam Faulstich / District 2 / 2028\", \"Jesse Bohannon / District 3 / 2028\"",
+    "council": "co.marshall.in.us/council (name / phone / district / term ends): \"Jim Masterson / At-Large / 2028\", \"Tim Harman / At-Large / 2028\", \"Brandon Schadek / At-Large / 2028\", \"Will Patterson / District 1 / 2026\", \"Deborah Johnson / District 2 / 2026\", \"Nicole Cox / District 3 / 2026\", \"Greg Compton / District 4 / 2026\"",
+    "office": "the office's own page, co.marshall.in.us/department/index.php?structureid=N, whose Contact Us block names the officeholder and title",
+    "isa": "NOT NAMED on any county page read 2026-11-28 (the county's Sheriff's Office link goes to sheriffmarshallcounty.org, which answers \"This site is currently private\"; the staff directory has no entry for Hassel; the Internet Archive was offline). Indiana Sheriffs' Association, indianasheriffs.org/resources/find-your-sheriff-office/ (rendered in Chrome): \"Marshall County / Sheriff Matthew Hassel\" — a statewide directory, not a county page; he is also the 2022 winner",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"72nd Judicial Circuit ( Marshall County) / Prosecutor: E. Nelson Chipman Jr.\""
+  },
+  "seats": [
+    { "kind": "commissioner", "district": "1", "holder": "Stan Klotz", "src": "commissioners" },
+    { "kind": "commissioner", "district": "2", "holder": "Adam Faulstich", "src": "commissioners" },
+    { "kind": "commissioner", "district": "3", "holder": "Jesse Bohannon", "src": "commissioners" },
+    { "kind": "council", "district": "1", "holder": "Will Patterson", "src": "council" },
+    { "kind": "council", "district": "2", "holder": "Deborah Johnson", "alt": ["Deborah M Johnson"], "src": "council" },
+    { "kind": "council", "district": "3", "holder": "Nicole Cox", "src": "council" },
+    { "kind": "council", "district": "4", "holder": "Greg Compton", "how": "appointed", "src": "council",
+      "quote": "council page: \"Greg Compton / District 4 / 2026\"; the 2022 winner, Adam Faulstich, was elected commissioner in 2024 (commissioners page: \"Adam Faulstich / District 2 / 2028\")" },
+    { "kind": "council", "district": "At Large", "holder": "Jim Masterson", "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Tim Harman", "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Brandon Schadek", "alt": ["Brandon S Schadek"], "src": "council" },
+    { "kind": "assessor", "holder": "Peter Paul", "alt": ["Peter A Paul"], "src": "office", "quote": "structureid=11: \"Peter Paul, County Assessor\"" },
+    { "kind": "auditor", "holder": "Angie Birchmeier", "alt": ["Angie Johnson Birchmeier"], "src": "office", "quote": "structureid=12: \"Angie Birchmeier, County Auditor\"" },
+    { "kind": "clerk", "holder": "Jenny Bennitt", "alt": ["Jenny S Bennitt"], "src": "office", "quote": "structureid=15: \"Jenny Bennitt, County Clerk\"" },
+    { "kind": "coroner", "holder": "Dean Byers", "alt": ["G Dean Byers"], "src": "office", "quote": "structureid=16: \"Dean Byers, Coroner\"" },
+    { "kind": "recorder", "holder": "Janet Howard", "src": "office", "quote": "structureid=23: \"Janet Howard, County Recorder\"" },
+    { "kind": "sheriff", "holder": "Matthew Hassel", "src": "isa" },
+    { "kind": "surveyor", "holder": "Craig Cultice", "alt": ["Craig D Cultice"], "src": "office", "quote": "structureid=24: \"Craig Cultice, County Surveyor\"" },
+    { "kind": "treasurer", "holder": "Wendy Tapia", "how": "appointed", "src": "office",
+      "quote": "structureid=25 (Treasurer's Office): \"Wendy Tapia, County Treasurer\"; staff directory: \"Tapia, Wendy / County Treasurer\"; the 2024 winner, Sandra L Dodson, is not named. The page does not say why she left" },
+    { "kind": "prosecutor", "holder": "E. Nelson Chipman Jr.", "alt": ["E. Nelson Chipman, Jr."], "src": "prosecutor" }
+  ]
+}

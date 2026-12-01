@@ -1,0 +1,163 @@
+{
+  "fips": "18163",
+  "county": "Vanderburgh",
+  "read": "2026-11-28",
+  "website": "https://www.evansvillegov.org/county/",
+  "sources": {
+    "commissioners": "evansvillegov.org/county/department/index.php?structureid=35 (County Commissioners) names Mike Goebel, Justin Elpers, Amy Canterbury",
+    "council": "evansvillegov.org/county/topic/index.php?topicid=1004&structureid=4: \"Council District 1 James Raben\", \"Council District 2 Tom Shetler, Jr.\", \"Council District 3 Nick Iaccarino\", \"Council District 4 John Montrastelle, President\", \"Council At Large Ed Bassemier\", \"Council At Large Joe M. Kiefer II\", \"Council At Large Jill Anne Hahn\"",
+    "office": "the office's own page under evansvillegov.org/county/departments/, which names the officeholder",
+    "directory": "evansvillegov.org/egov/apps/staff/directory.egov: \"Bassemier, Theresa / Vanderburgh County Auditor\"",
+    "sheriff": "vanderburghsheriff.org/featured-staff/: \"Sheriff Noah Robinson\"",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"1st Judicial Circuit (Vanderburgh County) / Prosecutor: Diana Moers\"",
+    "elections": "NOT NAMED on any county page read 2026-11-28 (the assessor's link goes to a property-data vendor site that names no one); seated on the election record alone: the 2022 winner, re-elected 2026-11-03"
+  },
+  "seats": [
+    {
+      "kind": "commissioner",
+      "district": "1",
+      "holder": "Mike Goebel",
+      "src": "commissioners"
+    },
+    {
+      "kind": "commissioner",
+      "district": "2",
+      "holder": "Justin Elpers",
+      "src": "commissioners"
+    },
+    {
+      "kind": "commissioner",
+      "district": "3",
+      "holder": "Amy Canterbury",
+      "alt": [
+        "Amy T. Canterbury"
+      ],
+      "src": "commissioners"
+    },
+    {
+      "kind": "council",
+      "district": "1",
+      "holder": "James Raben",
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "2",
+      "holder": "Tom Shetler, Jr.",
+      "alt": [
+        "Tom Shetler"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "3",
+      "holder": "Nick Iaccarino",
+      "how": "appointed",
+      "src": "council",
+      "quote": "the council page lists \"Council District 3 Nick Iaccarino\"; Stephanie Terry won the seat in 2022, so he came in by party caucus (date not found); he won the seat 2026-11-03"
+    },
+    {
+      "kind": "council",
+      "district": "4",
+      "holder": "John Montrastelle",
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Ed Bassemier",
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Joe M. Kiefer II",
+      "alt": [
+        "Joe Kiefer II",
+        "Joe Kiefer"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Jill Anne Hahn",
+      "src": "council"
+    },
+    {
+      "kind": "auditor",
+      "holder": "Theresa Bassemier",
+      "alt": [
+        "Theresa R. Bassemier"
+      ],
+      "how": "appointed",
+      "src": "directory",
+      "quote": "the 2022 winner, Brian Gerth, won the treasurer's seat in 2024 and the Treasurer's page names him; the directory lists Theresa Bassemier as auditor, so she came in by party caucus (date not found); she won the seat 2026-11-03"
+    },
+    {
+      "kind": "clerk",
+      "holder": "Dottie Thomas",
+      "src": "office",
+      "quote": "structureid=34 (Clerk of the Courts): \"Dottie Thomas\""
+    },
+    {
+      "kind": "coroner",
+      "holder": "Bryan L. Underwood",
+      "alt": [
+        "Bryan Underwood"
+      ],
+      "src": "office",
+      "quote": "structureid=37: \"Coroner: Bryan L. Underwood\""
+    },
+    {
+      "kind": "recorder",
+      "holder": "Russell G. Lloyd Jr.",
+      "alt": [
+        "Russell Lloyd"
+      ],
+      "src": "office",
+      "quote": "structureid=32: \"Russell G. Lloyd Jr. CPA\""
+    },
+    {
+      "kind": "surveyor",
+      "holder": "Linda Freeman",
+      "src": "office",
+      "quote": "structureid=27: \"Linda Freeman\""
+    },
+    {
+      "kind": "treasurer",
+      "holder": "Brian Gerth",
+      "alt": [
+        "Brian A. Gerth"
+      ],
+      "src": "office",
+      "quote": "structureid=28: \"Brian Gerth\""
+    },
+    {
+      "kind": "assessor",
+      "holder": "Bill Fluty",
+      "src": "elections"
+    },
+    {
+      "kind": "sheriff",
+      "holder": "Noah Robinson",
+      "src": "sheriff"
+    },
+    {
+      "kind": "prosecutor",
+      "holder": "Diana Moers",
+      "alt": [
+        "Diana L. Moers"
+      ],
+      "src": "prosecutor"
+    }
+  ],
+  "namesakes": [
+    {
+      "name": "Noah Robinson",
+      "id": "13ce589f-756e-4968-881f-c8cc95dae404",
+      "why": "Oregon State Senator (his only seat), not the Vanderburgh County IN sheriff"
+    }
+  ]
+}

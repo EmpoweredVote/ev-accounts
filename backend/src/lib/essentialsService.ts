@@ -35,6 +35,7 @@
  *   - experiences: politician_id FK, title, organization, type, start, end
  */
 
+import { NOT_FULL_BODY_SQL } from './committeeFilters.js';
 import { pool } from './db.js';
 import { cache } from './cache.js';
 import { geocodeAddress, GeocodingError } from './geocodingService.js';
@@ -375,7 +376,7 @@ async function batchFetchCommittees(
             COALESCE(c.name, '') AS name,
             COALESCE(m.role, 'Member') AS position
      FROM essentials.legislative_committee_memberships m
-     JOIN essentials.legislative_committees c ON c.id = m.committee_id
+     JOIN essentials.legislative_committees c ON c.id = m.committee_id AND ${NOT_FULL_BODY_SQL}
      WHERE m.politician_id = ANY($1)
      ORDER BY m.is_current DESC, c.name ASC`,
     [ids]
@@ -1678,7 +1679,7 @@ export async function getPoliticianById(id: string): Promise<PoliticianDetail | 
         `SELECT COALESCE(c.name, '') AS name,
                 COALESCE(m.role, 'Member') AS position
          FROM essentials.legislative_committee_memberships m
-         JOIN essentials.legislative_committees c ON c.id = m.committee_id
+         JOIN essentials.legislative_committees c ON c.id = m.committee_id AND ${NOT_FULL_BODY_SQL}
          WHERE m.politician_id = $1
          ORDER BY m.is_current DESC, c.name ASC`,
         [id]

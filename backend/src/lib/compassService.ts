@@ -1,6 +1,5 @@
 import { adminRpc, supabaseAnon, createUserClient } from './supabase.js';
 import { pool } from './db.js';
-import { cache } from './cache.js';
 import { SEASON_IS_PUBLISHED, servedRevisionLateral } from './seasonService.js';
 import { appliesFromRoles } from './topicApplicability.js';
 
@@ -24,7 +23,7 @@ import { appliesFromRoles } from './topicApplicability.js';
 //
 // The view is used by the reads that DISPLAY a value or score against it:
 // getCandidateAnswers (Path B), getPoliticianAnswers, compareWithPoliticians,
-// getBatchPoliticianAnswers, getPoliticianCitations, getTopicAnswerStats.
+// getBatchPoliticianAnswers and getPoliticianCitations.
 //
 // It is deliberately NOT used by the reads that ask "did we research this
 // person at all" — coverage counts, getResearchStates, and the `value = 0`
@@ -954,18 +953,21 @@ export async function getPoliticianContext(politicianId: string, topicId: string
   //   - source_date is cast to text: a pg `date` would become a JS Date and shift a
   //     day with the time zone. Year and month dates keep their precision so the
   //     caller never renders them as a full day.
-  const { rows } = await pool.query<{
-    reasoning: string;
-    sources: string[];
-    evidence: ContextEvidenceDate[];
-  }>(
+  type ContextRow = { reasoning: string; sources: string[]; evidence: ContextEvidenceDate[] };
+  // `summaryColumn` / `blankGuard` are the only parts that differ between the checked-summary query and the
+  // legacy one. Until the migration adding politician_context.summary_sha256 is applied the column is missing
+  // (42703), so the legacy guard (every blank hidden) runs instead, exactly as before.
+  const read = (summaryColumn: string, blankGuard: string) => pool.query<ContextRow>(
     // Q2 (ruling 2026-10-07): a blank's reasoning is never shown to voters — they see an empty
     // spoke only. The newest-season row is chosen FIRST (inner LIMIT 1) and dropped afterwards
     // when that same season's answer is 0; a filter inside the collapse would fall back to an older
     // season's reasoning, arguing a position the person no longer holds.
-    // @zero-scope: excludes-blanks — voter-facing "why this position?" text.
+    // The one exception is a blank's CHECKED position summary: the row stays when summary_sha256 equals the
+    // sha256 of the stored reasoning, so any edit to the text after the check hides it again. The inner
+    // query only sees published seasons, so a draft-season row never reaches this guard.
+    // @zero-scope: shows a blank's checked position summary, never a position
     `SELECT x.reasoning, x.sources, x.evidence FROM (
-     SELECT c.reasoning, c.sources, c.season_id,
+     SELECT c.reasoning, c.sources, c.season_id${summaryColumn},
             COALESCE((
               SELECT jsonb_agg(jsonb_build_object(
                        'source_url', d.source_url,
@@ -992,11 +994,18 @@ export async function getPoliticianContext(politicianId: string, topicId: string
       ORDER BY s.number DESC
       LIMIT 1
      ) x
-     WHERE NOT EXISTS (
+     WHERE ${blankGuard}NOT EXISTS (
        SELECT 1 FROM inform.politician_answers a
         WHERE a.politician_id = $1 AND a.topic_id = $2 AND a.season_id = x.season_id AND a.value = 0)`,
     [politicianId, topicId]
   );
+  const { rows } = await read(
+    ', c.summary_sha256',
+    `x.summary_sha256 = encode(sha256(convert_to(x.reasoning, 'UTF8')), 'hex') OR `
+  ).catch((err: { code?: string; message?: string }) => {
+    if (err?.code === '42703' && /summary_sha256/.test(err.message ?? '')) return read('', '');
+    throw err;
+  });
   // The route turns null into a 404 — the documented contract for "no context on
   // this topic". rows[0] is undefined when empty, so the coalesce is load-bearing.
   return rows[0] ?? null;
@@ -1092,6 +1101,59 @@ export async function resetCompassAnswers(
   });
 
   if (error) throw new Error(error.message);
+}
+
+/**
+ * clearCompassAnswer
+ *
+ * Soft-deletes ONE user's answer to ONE topic. Idempotent: returns 0 when
+ * there was nothing to clear.
+ *
+ * 🔴 THE GAP THIS FILLS. Every other write to compass_responses carries a
+ * value, because every other write IS an answer. Abandoning a write-in is not:
+ * the user discards what they typed and the question goes back to unanswered,
+ * so there is no value to post. Until this existed the client cleared its own
+ * state and the server kept the row, and the next hydration handed the
+ * abandoned write-in straight back — a question the user had explicitly
+ * cancelled, answered in their own words, returning on the next page load.
+ *
+ * Picking a PRE-WRITTEN stance after a write-in was never affected: that is a
+ * real answer, so the value-only POST that records it also drops the row's
+ * write_in_text. Only the abandon path had nowhere to go.
+ *
+ * 🔴 THE OPEN SEASON ONLY. Written first without the season join, which
+ * check-answer-season-consumers caught and was right to: unconstrained, this
+ * clears the user's answer to that topic in EVERY season, destroying a closed
+ * season's record — the one thing seasons exist to make impossible.
+ * DELETE_ANSWER_OPEN_SEASON_SQL says the same for the politician side, and this
+ * is its user-side twin.
+ *
+ * It is also the better behaviour, not merely the safer one. Cancelling undoes
+ * the answer the user just gave, not their history. If a closed season's answer
+ * then resurfaces through the newest-season collapse, that IS their standing
+ * answer — the one the card was covering — and showing it back is what "cancel"
+ * should mean. Today the `compass_responses_legacy_pair_scaffold` unique index
+ * still holds a user to one row per topic, so this clears exactly one either
+ * way; the distinction becomes real when CC_0045 stage 2 drops it.
+ *
+ * Soft, not hard, matching reset_compass_answers: deleted rows are kept for
+ * recovery and audit, and every read already filters `deleted_at IS NULL`.
+ */
+export async function clearCompassAnswer(
+  userId: string,
+  topicId: string
+): Promise<number> {
+  const { rowCount } = await pool.query(
+    `UPDATE inform.compass_responses r
+        SET deleted_at = now()
+       FROM inform.seasons s
+      WHERE s.id = r.season_id AND s.status = 'open'
+        AND r.user_id = $1
+        AND r.topic_id = $2
+        AND r.deleted_at IS NULL`,
+    [userId, topicId]
+  );
+  return rowCount ?? 0;
 }
 
 /**
@@ -1579,129 +1641,4 @@ export async function getPoliticianCitations(politicianId: string): Promise<Topi
     block.all_stances = (rev && stancesByRevision.get(rev)) || [];
   }
   return blocks;
-}
-
-// ---------------------------------------------------------------------------
-// getTopicAnswerStats — how the officials answered, per promoted topic.
-// ---------------------------------------------------------------------------
-
-export interface TopicAnswerStats {
-  topicId: string;
-  /** Officials holding a real position (rungs 1–5) on this question. */
-  total: number;
-  /**
-   * Officials per rung, '1'..'5'. ABSENT when the ladder is not comparable —
-   * see the rung_map note below. A consumer with no `byValue` cannot state an
-   * agreement figure, which is the point: the shape makes the unsafe claim
-   * unavailable rather than merely discouraged.
-   */
-  byValue?: Record<string, number>;
-}
-
-/** Below this, a share of the room is a fact about the room, not about politics. */
-export const MIN_STATS_SAMPLE = 25;
-
-/**
- * Per-topic answer counts for the promoted set — the line a voter sees AFTER
- * they choose. Public, identical for everyone, cached for an hour.
- *
- * 🔴 VALUE 0 IS NOT AN ANSWER. 1,629 rows across the promoted topics carry
- * value 0 — the "no position recorded" sentinel, not a rung.
- *
- * It does NOT change `total`, and that is worth knowing rather than guessing:
- * measured across all 60 promoted topics, there is no topic where a value-0 row
- * belongs to somebody who has no real answer as well, so counting DISTINCT
- * politicians gives the same number either way. The filter is load-bearing for
- * the other two things:
- *   - without it `byValue` grows a sixth bucket keyed '0' that is not a rung,
- *     and the client divides by a denominator that includes non-answers;
- *   - `latest` takes the most recent row per person, so a stale 0 would
- *     outrank the real position underneath it and move that official out of
- *     their bucket entirely.
- * It is applied before DISTINCT ON for exactly that second reason.
- *
- * 🔴 WHY THIS COUNTS ACROSS REVISIONS, AND WHAT MAKES THAT SAFE. The obvious
- * rule — only answers stamped on the revision this voter is reading — was
- * measured first and is unusable: it leaves 30 of the 60 promoted topics at
- * ZERO and 55 of 60 under the sample floor, because officials' answers are
- * spread over whichever revision was current when each was researched.
- *
- * What makes the looser rule honest is `rung_map`. Of the 74 revisions that
- * carry one, 72 are the identity map {1:1,2:2,3:3,4:4,5:5} — the wording moved,
- * the ladder did not — and exactly TWO are not. Everywhere else a value means
- * the position it always meant, which is already the assumption the compass
- * makes when it scores a voter against an official.
- *
- * ⚠ SO THOSE TOPICS ARE DROPPED WHOLE, AND DELIBERATELY BLUNTLY. This does NOT
- * reimplement CC_0061's per-answer disposition; that rule has an owner and one
- * copy. It asks a far weaker question — did this topic's ladder EVER move? —
- * and on a yes withholds `byValue` for the whole topic, so no share can be
- * computed from it at all. Those topics lose the agreement line and keep their
- * count. Being right about two topics is not worth a second implementation of
- * an editorial decision.
- */
-export async function getTopicAnswerStats(): Promise<TopicAnswerStats[]> {
-  const CACHE_KEY = 'compass:topic-answer-stats:v1';
-  const cached = await cache.get<TopicAnswerStats[]>(CACHE_KEY);
-  if (cached) return cached;
-
-  const { rows } = await pool.query<{
-    topic_id: string;
-    total: number;
-    comparable: boolean;
-    by_value: Record<string, number> | null;
-  }>(
-    `WITH ladder_moved AS (
-       -- Topics whose rungs have ever been remapped to anything but themselves.
-       -- jsonb equality is order-insensitive, so this is an exact test and not
-       -- a string compare that a reformatted map would slip past.
-       SELECT DISTINCT topic_id
-         FROM inform.compass_topic_revisions
-        WHERE rung_map IS NOT NULL
-          AND rung_map <> '{"1":1,"2":2,"3":3,"4":4,"5":5}'::jsonb
-     ),
-     -- One row per person per topic. A politician answered on two revisions of
-     -- the same question is one official, counted once, in the bucket of their
-     -- most recent answer — not once per revision they were researched under.
-     latest AS (
-       SELECT DISTINCT ON (pa.politician_id, pa.topic_id)
-              pa.politician_id, pa.topic_id, pa.value::int AS value
-         FROM inform.politician_answers_effective pa
-         JOIN inform.compass_topics_promoted p ON p.id = pa.topic_id
-         -- Research can be PRE-STAGED into a DRAFT season, and those rows must
-         -- reach no voter read. This one is as voter-facing as they come: it is
-         -- the sentence a person is shown about real officials the instant
-         -- after they answer. Caught by draftSeasonWrites.test.ts, which exists
-         -- because this exact omission had already put unpublished research on
-         -- the public coverage maps once.
-         JOIN inform.seasons s ON s.id = pa.season_id AND ${SEASON_IS_PUBLISHED}
-        WHERE pa.value BETWEEN 1 AND 5
-        ORDER BY pa.politician_id, pa.topic_id,
-                 pa.updated_at DESC NULLS LAST, pa.created_at DESC NULLS LAST
-     ),
-     buckets AS (
-       SELECT topic_id, value, count(*)::int AS n
-         FROM latest GROUP BY topic_id, value
-     )
-     SELECT p.id::text AS topic_id,
-            COALESCE((SELECT sum(b.n)::int FROM buckets b WHERE b.topic_id = p.id), 0) AS total,
-            (m.topic_id IS NULL) AS comparable,
-            CASE WHEN m.topic_id IS NULL THEN
-              COALESCE(
-                (SELECT jsonb_object_agg(b.value::text, b.n)
-                   FROM buckets b WHERE b.topic_id = p.id),
-                '{}'::jsonb)
-            END AS by_value
-       FROM inform.compass_topics_promoted p
-       LEFT JOIN ladder_moved m ON m.topic_id = p.id`
-  );
-
-  const stats: TopicAnswerStats[] = rows.map(r => ({
-    topicId: r.topic_id,
-    total: Number(r.total) || 0,
-    ...(r.comparable && r.by_value ? { byValue: r.by_value } : {}),
-  }));
-
-  await cache.set(CACHE_KEY, stats, 3600);
-  return stats;
 }

@@ -67,6 +67,7 @@
 import { parseHTML } from 'linkedom';
 import { normalizeText, type SnippetVerdict } from './researchVerifier.js';
 import { getNameVariants } from './legiscan/helpers.js';
+import { ME_HOUSE_ROSTERS, ME_SENATE_LISTS, type MeHouseMember } from './maineLegislatureMembers.js';
 
 export const STATE_VOTES = ['Yea', 'Nay', 'Absent or not voting'] as const;
 export type StateVote = (typeof STATE_VOTES)[number];
@@ -3331,16 +3332,22 @@ export function explainOregonVote(bodies: string[], url: string): OrVoteRecord |
 // label, Y in the first, N in the second, and X (not voting), E (excused) or Z (restricted) in the third. A long label runs
 // onto a second line in its column ("Schmersal-Burgess," / "T.L."). Last, "EXCUSED DAY:", "EXCUSED VOTE:" and "RESTRICTED
 // VOTE:" each name their members ("Rep. Eaton, H.R., Rep. Griffin, A.W."). The 131st and 132nd print every label as
-// "Surname, Initials"; the 130th prints surnames only, so its votes are refused: a bare surname names no one.
+// "Surname, Initials". The 129th and 130th print the same page with surnames only, and a surname two members share with
+// its initial run on ("MartinJ"); the 128th's page is laid out differently (readMaineHouse128). Those three name each
+// surname from our House roster of that Legislature (maineLegislatureMembers.ts): the one member of that family name
+// seated on the vote's day, in full. A surname two seated members share, or no seated member has, is kept as printed and
+// gives no line (the record lists it under unnamed). The PDF list names 129th files <day>.<roll call>.pdf and 128th files
+// by roll call alone (00245.pdf); the 128th's PDFs stop at roll call 476.
 //
 // The Senate: /uploads/visual_edit/roll-call-<n>[-<paper>].pdf, listed at /<n>th-roll-calls. The page prints "MAINE STATE
 // SENATE", the LD and paper ("LD 1971", "HP 1315"), "1st Special Session", "132nd Legislature", "DATE: June 18, 2025",
 // "Question: Enactment (L.D. 1971) ( H.P. 1315)" (it may run onto a second line), one tally row ("YEA: 20", "NAY: 14",
 // "ABSENT: 0", "EXCUSED: 1", "MOTION: PREVAILS"), two column heads "Yea Nay Abs Exc", and per member a surname ("Bailey",
 // "Talbot Ross", "Pro Tem Bennett") with an X under one head. Below: "Senator Rafferty excused." (and "Senator Hickman
-// abstain.", whose X is under Exc), and "ROLL CALL #634". A surname is named in full from the Senate's member list
-// (/senate/senators/9536), which lists the current Legislature only: a vote is read only when the list's Legislature is the
-// vote's. A surname no member or two members of the list fit is kept as printed, and gives no line.
+// abstain.", whose X is under Exc), and "ROLL CALL #634". A surname is named in full from the saved member list of
+// the vote's Legislature (maineLegislatureMembers.ts: the Senate's own member page, read live for the 132nd and from the
+// Internet Archive's copies of it for the 128th to 131st). The reader never reads the live page: a vote of a Legislature
+// with no saved list is refused. A surname no member or two members of the list fit is kept as printed, and gives no line.
 //
 // A mark is paired with its member by position, never by the order the PDF stores its text (root CLAUDE.md, "PDF text has no
 // rows"): same row, the label to the right, in the slot (House) or under the head (Senate) the letter belongs to. The address
@@ -3381,17 +3388,16 @@ function pdfItems(body: string): Item[] | null {
 
 export const ME_HOUSE_VOTES = ['Yea', 'Nay', 'Not voting', 'Excused', 'Restricted'] as const;
 export const ME_SENATE_VOTES = ['Yea', 'Nay', 'Absent', 'Excused'] as const;
-export type MeVote = (typeof ME_HOUSE_VOTES)[number] | (typeof ME_SENATE_VOTES)[number];
+/** Paired: a senator paired with another (131st roll call 760), who did not vote; listed after the four groups, and given no line. */
+export type MeVote = (typeof ME_HOUSE_VOTES)[number] | (typeof ME_SENATE_VOTES)[number] | 'Paired';
 const meVotes = (c: Chamber): readonly MeVote[] => (c === 'House' ? ME_HOUSE_VOTES : ME_SENATE_VOTES);
-const ME_SITE = 'https://legislature.maine.gov/';
-/** The Senate's member list: the current Legislature's senators, each linked to a district page. */
-export const ME_SENATORS = `${ME_SITE}senate/senators/9536`;
 /** robots.txt states no Crawl-delay (2026-11-20): one request a second is ours. */
 const ME_GAP_MS = 1_000;
 const ME_HOUSE_SEATS = 151;
 const ME_SENATE_SEATS = 35;
-const ME_HOUSE_URL = /^https:\/\/legislature\.maine\.gov\/house\/Repository\/Documents\/(1[3-9]\d)\/RollCalls\/(\d{3})\.(\d{3,4})\.(1[3-9]\d)(R[12]|S[1-9])\.pdf#LD([1-9]\d{0,3})$/;
-const ME_SENATE_URL = /^https:\/\/legislature\.maine\.gov\/uploads\/visual_edit\/roll-call-([1-9]\d{0,3})(?:-[a-z0-9]+)*\.pdf#LD([1-9]\d{0,3})$/;
+// 130th on: <day>.<roll call>.<legislature><session>.pdf; 129th: <day>.<roll call>.pdf; 128th: the roll call alone, 00245.pdf
+const ME_HOUSE_URL = /^https:\/\/legislature\.maine\.gov\/house\/Repository\/Documents\/(12[89]|1[3-9]\d)\/RollCalls\/(?:(\d{3})\.(\d{3,4})(?:\.(1[3-9]\d)(R[12]|S[1-9]))?|(\d{5}))\.pdf#LD([1-9]\d{0,3})$/;
+const ME_SENATE_URL = /^https:\/\/legislature\.maine\.gov\/uploads\/visual_edit\/(?:roll-call|rc)-([1-9]\d{0,3})(?:-[a-z0-9]+)*\.pdf#LD([1-9]\d{0,3})$/;
 const ME_ORDINAL = ['First', 'Second', 'Third', 'Fourth'];
 const ME_MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 /** The House's presiding officer, printed by office: kept as printed, so it gives no line. */
@@ -3400,8 +3406,11 @@ const ME_SPEAKER = /^(?:Mr\.|Madam) Speaker$/;
 // "Abdi, M.H."; the 132nd prints one member "Collins, A. C" on every roll call, so a space between initials and a last
 // initial without its point are read too.
 const ME_HOUSE_LABEL = /^[\p{L}][\p{L}'’ -]*[\p{L}], (?:[\p{L}]\. ?){0,3}[\p{L}]\.?$/u;
+/** A House label of the 128th to 130th: a surname of one or more words; the 128th adds an initial ("Austin, B."), the 129th and 130th run it on ("MartinJ"). */
+const ME_HOUSE_SURNAME = /^[\p{L}][\p{L}'’ -]*[\p{L}](?:, \p{Lu}\.)?$/u;
 /** A Senate label: a surname of one or two words, with the office some members are printed under. */
-const ME_SENATE_LABEL = /^(?:(?:Pro Tem|President) )?([\p{L}][\p{L}'’-]*(?: [\p{L}][\p{L}'’-]*)?)$/u;
+// a surname with the senator's initial after it where two share the surname ("Sanborn H.", 130th roll call 55)
+const ME_SENATE_LABEL = /^(?:(?:Pro Tem|President) )?([\p{L}][\p{L}'’-]*(?: [\p{L}][\p{L}'’-]*)?(?: \p{Lu}\.)?)$/u;
 
 /**
  * Is a Maine question a vote on the bill? Its parenthesised papers dropped ("Enactment (L.D. 1971) ( H.P. 1315)"). Enactment,
@@ -3411,7 +3420,7 @@ const ME_SENATE_LABEL = /^(?:(?:Pro Tem|President) )?([\p{L}][\p{L}'’-]*(?: [\
  */
 export function meQuestionIsOnTheBill(q: string): boolean {
   const s = squash(q.replace(/\([^)]*\)/g, ' ')).replace(/[.?]$/, '');
-  return /^(?:Final )?Enactment(?: ?- ?(?:Emer|Emergency|Bond Issue|Mandate))?$|^Emergency ?-? ?Enactment$|^Final Passage(?: ?- ?Emer)?$|^Passage$|^Passage of Emergency Measure$|^Passage to be Engrossed(?: as Amended(?: by (?:Committee|Senate|House) Amendments? "[A-Z]"(?: as Amended by (?:Senate|House) Amendment "[A-Z]")?)?)?$|^Reconsideration ?- ?Veto$|^Shall (?:this|the) (?:Bill|Resolve) become (?:a )?law notwithstanding the objections? of the Governor$/i.test(s);
+  return /^(?:Final )?Enactment(?: ?- ?(?:Emer|Emergency|Bond Issue|Mandate))?$|^Emergency ?-? ?Enactment$|^Final Passage(?: ?- ?Emer)?$|^Passage$|^Passage to be Enacted$|^Passage of Emergency Measure$|^Passage to be Engrossed(?: as Amended(?: by (?:Committee|Senate|House) Amendments? "[A-Z]"(?: as Amended by (?:Senate|House) Amendment "[A-Z]")?)?)?$|^Reconsideration ?- ?Veto$|^Shall (?:this|the) (?:Bill|Resolve) become (?:a )?law notwithstanding the objections? of the Governor$/i.test(s);
 }
 
 /**
@@ -3427,9 +3436,12 @@ export function meQuestionIsOnTheBill(q: string): boolean {
  */
 export function meMajorityReport(q: string): 'for' | 'against' | null {
   // read with every space dropped: the PDFs split words ("Accept M ajority", "Committee o n Judiciary")
-  const t = q.replace(/\([^)]*\)/g, ' ').replace(/\s+/g, '').replace(/[.?]$/, '').toLowerCase();
+  // the 129th Senate's pages curl the amendment's quotes (“A”, roll call 280) and may say "Accept the Majority" (345)
+  const t = q.replace(/\([^)]*\)/g, ' ').replace(/[“”]/g, '"').replace(/\s+/g, '').replace(/[.?]$/, '').toLowerCase();
   const house = /^acc(?:ept)?maj(otp|oughttopass|ontp|otnp|oughtnottopass)(?:-a|-am|asamended)?(?:byca(?:-[a-z]|"[a-z]"))?(?:rep|rpt|report)?$/.exec(t);
-  const senate = /^accept(?:ance)?majority(oughttopass|oughtnot(?:to)?pass)(?:asamended(?:bycommitteeamendment"[a-z]")?)?(?:report)?(?:fromthecommitteeon[a-z,&'’-]+)?$/.exec(t);
+  // the Legislative Record's House asks "Acceptance of the Majority Ought to Pass as Amended Report"; its Senate once prints
+  // "ACCEPT the Majority OUGHT TO PASS AS AMENDMENT Report" (130th roll call 344)
+  const senate = /^accept(?:ance)?(?:of)?(?:the)?majority(oughttopass|oughtnot(?:to)?pass)(?:asamend(?:ed|ment)(?:bycommitteeamendment"[a-z]")?)?(?:report)?(?:fromthecommitteeon[a-z,&'’-]+)?$/.exec(t);
   const way = (house ?? senate)?.[1];
   if (!way) return null;
   return /not|ontp|otnp/.test(way) ? 'against' : 'for';
@@ -3440,24 +3452,39 @@ export function meQuestionIsRead(q: string): boolean {
   return meQuestionIsOnTheBill(q) || meMajorityReport(q) !== null;
 }
 
-export interface MeVoteRef { state: 'ME'; stateName: 'Maine'; chamber: Chamber; rollNum: number; ld: number; file: string; legislature?: number; session?: string; day?: number }
-export interface MeVoteRecord { state: 'ME'; stateName: 'Maine'; chamber: Chamber; rollNum: number; session: string; bill: string; question: string; date: string; groups: Record<MeVote, string[]> }
+/** recordDay: a roll call read from the day's Legislative Record (readMaineRecord), on that day. */
+export interface MeVoteRef { state: 'ME'; stateName: 'Maine'; chamber: Chamber; rollNum: number; ld: number; file: string; legislature?: number; session?: string; day?: number; recordDay?: string }
+/** unnamed: members printed by surname whom the member list or roster does not name (two share it, or none has it), kept as printed. */
+export interface MeVoteRecord { state: 'ME'; stateName: 'Maine'; chamber: Chamber; rollNum: number; session: string; bill: string; question: string; date: string; groups: Record<MeVote, string[]>; unnamed?: { label: string; why: string }[] }
 export interface MeVoteLine extends Omit<MeVoteRecord, 'groups'> { name: string; vote: MeVote }
 
 export function parseMaineVoteUrl(url: string): MeVoteRef | null {
   const u = url.trim();
   const h = ME_HOUSE_URL.exec(u);
   if (h) {
-    if (h[1] !== h[4]) return null;
-    return { state: 'ME', stateName: 'Maine', chamber: 'House', rollNum: Number(h[3]), ld: Number(h[6]), file: u.replace(/#.*$/, ''), legislature: Number(h[1]), session: h[5], day: Number(h[2]) };
+    const leg = Number(h[1]);
+    const base = { state: 'ME' as const, stateName: 'Maine' as const, chamber: 'House' as Chamber, ld: Number(h[7]), file: u.replace(/#.*$/, ''), legislature: leg };
+    // each Legislature's one file form: the 128th by roll call alone, the 129th with no session, the 130th on with it
+    if (h[6]) return leg === 128 && Number(h[6]) > 0 ? { ...base, rollNum: Number(h[6]) } : null;
+    if (h[4]) return leg >= 130 && h[4] === h[1] ? { ...base, rollNum: Number(h[3]), session: h[5], day: Number(h[2]) } : null;
+    return leg === 129 ? { ...base, rollNum: Number(h[3]), day: Number(h[2]) } : null;
   }
   const s = ME_SENATE_URL.exec(u);
   if (s) return { state: 'ME', stateName: 'Maine', chamber: 'Senate', rollNum: Number(s[1]), ld: Number(s[2]), file: u.replace(/#.*$/, '') };
+  // the Legislative Record: the day's file, named by its chamber twice (directory and HD/SD), in the Legislature it names
+  const rec = ME_RECORD_URL.exec(u);
+  if (rec) {
+    const leg = Number(rec[1]);
+    const chamber = rec[2] as Chamber;
+    const day = meDay(Number(rec[3]), Number(rec[4]), Number(rec[5]));
+    if ((chamber === 'House') !== (rec[6] === 'HD') || !day || !meInLegislature(day, leg)) return null;
+    return { state: 'ME', stateName: 'Maine', chamber, rollNum: Number(rec[7]), ld: Number(rec[8]), file: u.replace(/#.*$/, ''), legislature: leg, recordDay: day };
+  }
   return null;
 }
 
 function maineDocs(r: MeVoteRef): string[] {
-  return r.chamber === 'House' ? [r.file] : [r.file, ME_SENATORS];
+  return [r.file];
 }
 
 /** "132nd Legislature, First Special Session" */
@@ -3478,13 +3505,13 @@ function readMaineHouse(body: string, r: MeVoteRef): MeVoteRecord {
   const items = pdfItems(body);
   if (!items) throw new Error('the vote is not a PDF');
   if (items.some((i) => i.page !== 1)) throw new Error('the vote runs past one page');
+  if (r.legislature === 128) return readMaineHouse128(items, r);
   const title = meOne(items, /^MAINE HOUSE OF REPRESENTATIVES$/, 'House heading');
   const leg = meOne(items, /^(\d{3})(?:st|nd|rd|th) LEGISLATURE$/, 'Legislature');
   if (Number(leg.m[1]) !== r.legislature) throw new Error(`the vote is of the ${leg.m[1]} Legislature`);
-  if (r.legislature! < 131) throw new Error(`the ${ordinal(r.legislature!)} Legislature's House votes print surnames only`);
   const sess = meOne(items, /^(First|Second) (Regular|Special) Session$/, 'session');
-  if (`${sess.m[2][0]}${ME_ORDINAL.indexOf(sess.m[1]) + 1}` !== r.session) throw new Error(`the vote is of the ${sess.m[0]}, not ${r.session}`);
-  const no = meOne(items, /^ROLL CALL NO\. (\d+)$/, 'roll-call number');
+  if (r.session && `${sess.m[2][0]}${ME_ORDINAL.indexOf(sess.m[1]) + 1}` !== r.session) throw new Error(`the vote is of the ${sess.m[0]}, not ${r.session}`);
+  const no = meOne(items, /^ROLL CALL NO\. (\d+)V?$/, 'roll-call number');
   if (Number(no.m[1]) !== r.rollNum) throw new Error(`the vote is roll call ${no.m[1]}`);
   const ld = meOne(items, /^LD (\d+)$/, 'LD');
   if (Number(ld.m[1]) !== r.ld) throw new Error(`the vote is on LD ${ld.m[1]}`);
@@ -3567,8 +3594,9 @@ function readMaineHouse(body: string, r: MeVoteRef): MeVoteRecord {
   const KIND: Record<string, MeVote> = { Y: 'Yea', N: 'Nay', X: 'Not voting', E: 'Excused', Z: 'Restricted' };
   // reading order: column by column, top to bottom (as printed)
   members.sort((a, b) => a.label.localeCompare(b.label));
+  const labelRe = r.legislature! < 131 ? ME_HOUSE_SURNAME : ME_HOUSE_LABEL;
   for (const { label, mark } of members) {
-    if (!ME_HOUSE_LABEL.test(label) && !ME_SPEAKER.test(label)) throw new Error(`a label the reader cannot read: ${label}`);
+    if (!labelRe.test(label) && !ME_SPEAKER.test(label)) throw new Error(`a label the reader cannot read: ${label}`);
     groups[KIND[mark]].push(label);
   }
   for (const v of ME_HOUSE_VOTES) if (groups[v].length !== tally[v as keyof typeof tally]) throw new Error(`the ${v} group lists ${groups[v].length} members and the tally prints ${tally[v as keyof typeof tally]}`);
@@ -3579,29 +3607,178 @@ function readMaineHouse(body: string, r: MeVoteRef): MeVoteRecord {
   if (!sameSet(footNames.get('EXCUSED DAY') ?? [], groups.Excused)) throw new Error('the EXCUSED DAY list is not the members marked E');
   if ((footNames.get('EXCUSED VOTE') ?? []).length) throw new Error('the EXCUSED VOTE list names members');
   if (!sameSet(footNames.get('RESTRICTED VOTE') ?? [], groups.Restricted)) throw new Error('the RESTRICTED VOTE list is not the members marked Z');
-  return { state: 'ME', stateName: 'Maine', chamber: 'House', rollNum: r.rollNum, session: meSession(r.legislature!, sess.m[1], sess.m[2]), bill: `LD ${r.ld}`, question, date, groups };
+  const out: MeVoteRecord = { state: 'ME', stateName: 'Maine', chamber: 'House', rollNum: r.rollNum, session: meSession(r.legislature!, sess.m[1], sess.m[2]), bill: `LD ${r.ld}`, question, date, groups };
+  return r.legislature! < 131 ? meNameHouse(out, r.legislature!) : out;
 }
 
-/** The member list's Legislature and its senators' names ("Donna Bailey"), or null when it is not that list. */
-export function meSenators(html: string): { legislature: number; names: string[] } | null {
-  const head = /<strong>\s*(\d{3})(?:st|nd|rd|th) Maine Senators\s*<\/strong>/.exec(html);
-  if (!head) return null;
-  const names: string[] = [];
-  const rest = html.slice(head.index + head[0].length);
-  for (const m of rest.matchAll(/<p>\s*<a href="\/[Dd]istrict(\d{1,2})">([^<]+)<\/a>/g)) names.push(htmlText(m[2]));
-  if (names.length < 30 || names.length > ME_SENATE_SEATS) return null;
-  if (new Set(names.map(fold)).size !== names.length) return null;
-  return { legislature: Number(head[1]), names };
+/** A roster member seated on a day. A date Open States does not give counts as seated, so a surname is refused rather than guessed. */
+const meSeated = (m: MeHouseMember, day: string): boolean => (m.from === null || m.from <= day) && (m.to === null || m.to >= day);
+/** A family name compared without case, accents, spaces, hyphens or apostrophes ("OConnor", "O'Connor"). */
+const meFamily = (s: string): string => fold(s).replace(/['’ -]/g, '');
+
+/**
+ * Name the members of a 128th to 130th House vote, printed by surname, from our House roster of that Legislature
+ * (maineLegislatureMembers.ts): a label names the one member of that family name seated on the vote's day (and, when the
+ * label prints an initial, whose given name starts with it), in full. A surname two seated members share, one no seated
+ * member has, or two labels that fit one member are kept as printed, give no line, and are listed under unnamed. The
+ * Speaker is printed by office and kept.
+ */
+function meNameHouse(v: MeVoteRecord, legislature: number): MeVoteRecord {
+  const roster = ME_HOUSE_ROSTERS[legislature];
+  if (!roster) throw new Error(`no House roster of the ${ordinal(legislature)} Legislature is saved`);
+  const seated = roster.filter((m) => meSeated(m, v.date));
+  const initialOf = (name: string, family: string): string => {
+    const words = dropSuffix(fold(name)).split(' ');
+    const given = words.slice(0, Math.max(0, words.length - fold(family).split(' ').length));
+    return (given[0] ?? '')[0] ?? '';
+  };
+  const pick = (label: string): MeHouseMember | string => {
+    const m = /^(.+), (\p{Lu})\.$/u.exec(label) ?? /^(.*\p{Ll})(\p{Lu})$/u.exec(label);
+    const sur = m ? m[1] : label;
+    const ini = m ? fold(m[2]) : '';
+    // the family name, or the last word of a name the member is also known by ("Roberts-Lovell", 129th)
+    const family = seated.filter((x) => meFamily(x.family) === meFamily(sur) || x.also.some((n) => meFamily(dropSuffix(n).split(' ').slice(-1)[0]) === meFamily(sur)));
+    const fits = family.filter((x) => !ini || [x.name, ...x.also].some((n) => initialOf(n, dropSuffix(n).split(' ').slice(-1)[0]) === ini));
+    if (fits.length === 1) return fits[0];
+    if (fits.length) return `${fits.length} seated members share it (${fits.map((x) => x.name).join(', ')})`;
+    return family.length ? `no seated ${family.map((x) => x.name).join(' or ')} has the initial ${ini.toUpperCase()}` : 'no seated member of the roster has it';
+  };
+  const picked = new Map<string, MeHouseMember | string>();
+  for (const k of meVotes('House')) for (const l of v.groups[k]) if (!ME_SPEAKER.test(l)) picked.set(l, pick(l));
+  const uses = new Map<MeHouseMember, number>();
+  for (const p of picked.values()) if (typeof p !== 'string') uses.set(p, (uses.get(p) ?? 0) + 1);
+  for (const [l, p] of picked) if (typeof p !== 'string' && uses.get(p)! > 1) picked.set(l, `another label fits ${p.name} too`);
+  const unnamed: { label: string; why: string }[] = [];
+  const groups = Object.fromEntries(Object.entries(v.groups).map(([k, ls]) => [k, ls.map((l) => {
+    const p = picked.get(l);
+    if (p === undefined) return l;
+    if (typeof p === 'string') { unnamed.push({ label: l, why: p }); return l; }
+    return p.name;
+  })])) as Record<MeVote, string[]>;
+  for (const k of meVotes('House')) if (new Set(groups[k].map(fold)).size !== groups[k].length) throw new Error('two members render as one name');
+  unnamed.sort((a, b) => a.label.localeCompare(b.label));
+  return { ...v, groups, unnamed };
 }
 
-/** Runs of one page on one baseline (within 2 units) as a row, left to right; rows from the top. */
-function meRows(items: Item[]): { y: number; items: Item[]; text: string }[] {
+/**
+ * The 128th Legislature's House page: "First Regular Session  128th LEGISLATURE  ROLL CALL NO.  245" on one row, the
+ * heading, "LD 9" with the bill's title to its right, "DATE:  6/06/2017", "MOTION: ACC MAJ OTP AS AMENDED REP" with "VOTES
+ * REQUIRED: 74", one tally row "YES: 122  NO: 24  ABSENT: 4  MOTION: PREVAILS" and below it "EXCUSED: 1", then one
+ * sentence a member excused ("Rep. Devin excused pursuant to House Rule 401.12."). Then four columns: a mark and a
+ * label, the mark 28.8 units before its label for Y, 21.6 for N and 14.4 for X (absent) or E (excused); a mark that close
+ * is sometimes stored with its label as one run ("X Lockman"). Labels are surnames, with an initial where two members
+ * share one ("Austin, B."), and "Madam Speaker". It prints no count of vacant seats, so the members must add up to the
+ * tally and number no more than the House's seats.
+ */
+function readMaineHouse128(items: Item[], r: MeVoteRef): MeVoteRecord {
+  const rows = meRows(items);
+  const at = (re: RegExp, what: string): { row: (typeof rows)[number]; m: RegExpExecArray } => {
+    const hits = rows.map((row) => ({ row, m: re.exec(row.text) })).filter((x): x is { row: (typeof rows)[number]; m: RegExpExecArray } => x.m !== null);
+    if (hits.length !== 1) throw new Error(`the vote prints ${hits.length === 0 ? 'no' : 'more than one'} ${what}`);
+    return hits[0];
+  };
+  const top = at(/^(First|Second) (Regular|Special) Session (\d{3})(?:st|nd|rd|th) LEGISLATURE ROLL CALL NO\. ?(\d+)$/, 'heading row');
+  if (Number(top.m[3]) !== r.legislature) throw new Error(`the vote is of the ${top.m[3]} Legislature`);
+  if (Number(top.m[4]) !== r.rollNum) throw new Error(`the vote is roll call ${top.m[4]}`);
+  const title = at(/^MAINE HOUSE OF REPRESENTATIVES$/, 'House heading');
+  const ld = meOne(items, /^LD (\d+)$/, 'LD');
+  if (Number(ld.m[1]) !== r.ld) throw new Error(`the vote is on LD ${ld.m[1]}`);
+  const dt = at(/^DATE: ?(\d{1,2})\/(\d{1,2})\/(\d{4})$/, 'date');
+  const date = meDay(Number(dt.m[3]), Number(dt.m[1]), Number(dt.m[2]));
+  if (!date) throw new Error('the date is not a real day');
+  const mo = at(/^MOTION: (.+?)(?: VOTES REQUIRED: \d+)?$/, 'question');
+  const question = squash(mo.m[1]);
+  if (!meQuestionIsRead(question)) throw new Error(`the question is not a vote on the bill: ${question}`);
+  const tally = at(/^YES: (\d+) NO: (\d+) ABSENT: (\d+) MOTION: (?:PREVAILS|FAILS)$/, 'tally');
+  const exc = at(/^EXCUSED: (\d+)$/, 'EXCUSED count');
+  const printed = { Yea: Number(tally.m[1]), Nay: Number(tally.m[2]), 'Not voting': Number(tally.m[3]), Excused: Number(exc.m[1]) };
+  // the header: the rows read above, the bill's title (right of the LD, down to the date), and nothing else
+  const known = new Set([top.row, title.row, dt.row, mo.row, tally.row, exc.row]);
+  for (const row of rows.filter((x) => x.y > tally.row.y + 2 && !known.has(x))) {
+    const titleRow = row.y <= ld.it.y + 2 && row.y > dt.row.y + 2 && row.items.every((i) => i === ld.it || i.x > 150);
+    if (!titleRow) throw new Error(`a header row the reader cannot read: ${row.text}`);
+  }
+  // below the EXCUSED count: the excused sentences, down to the first row of the grid (the first that holds a mark)
+  const MARK = /^([YNXE])(?: (.+))?$/;
+  const below = rows.filter((x) => x.y < exc.row.y - 2);
+  const gridAt = below.findIndex((row) => row.items.some((i) => MARK.test(i.s)));
+  if (gridAt < 0) throw new Error('the vote prints no members');
+  const said: string[] = [];
+  for (const row of below.slice(0, gridAt)) {
+    const m = /^Reps?\. (.+?) (?:is |are )?excused pursuant to House Rule [\d.]+?\.$/.exec(row.text);
+    if (!m) throw new Error(`a sentence the reader cannot read: ${row.text}`);
+    said.push(...m[1].split(/,\s*(?:and\s+)?|\s+and\s+/).map((x) => squash(x.replace(/^Reps?\.\s*/, ''))).filter(Boolean));
+  }
+  // the grid: each mark paired with the label to its right on its row, by its distance from it
+  const GAP: Record<string, number> = { Y: 28.8, N: 21.6, X: 14.4, E: 14.4 };
+  const KIND: Record<string, MeVote> = { Y: 'Yea', N: 'Nay', X: 'Not voting', E: 'Excused' };
+  const groups = Object.fromEntries(ME_HOUSE_VOTES.map((v) => [v, [] as string[]])) as Record<MeVote, string[]>;
+  const all: string[] = [];
+  for (const row of below.slice(gridAt)) {
+    const used = new Set<Item>();
+    for (const i of row.items) {
+      const m = MARK.exec(i.s);
+      if (!m) continue;
+      used.add(i);
+      let label: string;
+      let gap: number;
+      if (m[2]) { label = m[2]; gap = GAP.X; if (m[1] !== 'X' && m[1] !== 'E') throw new Error(`the mark ${m[1]} of ${label} is stored with its label`); } else {
+        const right = row.items.filter((l) => !MARK.test(l.s) && l.x > i.x && l.x - i.x < 40).sort((a, b) => a.x - b.x)[0];
+        if (!right) throw new Error(`a mark ${m[1]} with no member beside it`);
+        if (used.has(right)) throw new Error(`two marks for ${right.s}`);
+        used.add(right);
+        label = right.s;
+        gap = right.x - i.x;
+      }
+      if (Math.abs(gap - GAP[m[1]]) > 1.5) throw new Error(`the mark ${m[1]} of ${label} sits ${gap.toFixed(1)} before it`);
+      label = squash(label);
+      if (!ME_HOUSE_SURNAME.test(label) && !ME_SPEAKER.test(label)) throw new Error(`a label the reader cannot read: ${label}`);
+      groups[KIND[m[1]]].push(label);
+      all.push(label);
+    }
+    const loose = row.items.filter((i) => !used.has(i));
+    if (loose.length) throw new Error(`a member with no mark: ${loose.map((i) => i.s).join(', ')}`);
+  }
+  for (const v of ['Yea', 'Nay', 'Not voting', 'Excused'] as const) {
+    groups[v].sort((a, b) => a.localeCompare(b));
+    if (groups[v].length !== printed[v]) throw new Error(`the ${v} group lists ${groups[v].length} members and the tally prints ${printed[v]}`);
+  }
+  if (new Set(all.map(fold)).size !== all.length) throw new Error('a label is printed twice');
+  if (all.length > ME_HOUSE_SEATS) throw new Error(`${all.length} members are more than the House's ${ME_HOUSE_SEATS}`);
+  if (said.length !== groups.Excused.length || !said.every((n) => groups.Excused.some((g) => fold(g) === fold(n)))) throw new Error('the members the sentences name excused are not the members marked E');
+  const out: MeVoteRecord = { state: 'ME', stateName: 'Maine', chamber: 'House', rollNum: r.rollNum, session: meSession(128, top.m[1], top.m[2]), bill: `LD ${r.ld}`, question, date, groups };
+  return meNameHouse(out, 128);
+}
+
+/**
+ * Runs of one page on one baseline (within 2 units) as a row, left to right; rows from the top. With `pieces` (the
+ * Senate's word-processor PDFs, which store a word or a number in pieces), a run is joined to the one before it with no
+ * space when it is part of the same word: digits right after a run ending in a digit, within that run's width ("YEA: 1"
+ * "6", 131st roll call 760; "1" "6" in a TOTALS row); a run opening with a colon ("Question" ": E"); and a lower-case run
+ * after a lone letter ("E" "nactment", "M" "otion").
+ */
+function meRows(items: Item[], pieces = false): { y: number; items: Item[]; text: string }[] {
   const rows: { y: number; items: Item[]; text: string }[] = [];
   for (const i of [...items].sort((a, b) => b.y - a.y || a.x - b.x)) {
     const last = rows[rows.length - 1];
     if (last && Math.abs(last.y - i.y) <= 2) last.items.push(i); else rows.push({ y: i.y, items: [i], text: '' });
   }
-  for (const r of rows) { r.items.sort((a, b) => a.x - b.x); r.text = squash(r.items.map((i) => i.s).join(' ')); }
+  for (const r of rows) {
+    r.items.sort((a, b) => a.x - b.x);
+    if (pieces) {
+      const joined: Item[] = [];
+      for (const i of r.items) {
+        const prev = joined[joined.length - 1];
+        const digits = prev && /\d$/.test(prev.s) && /^\d+$/.test(i.s) && i.x - prev.x <= prev.s.length * 6.5 + 2;
+        const word = prev && (/^:/.test(i.s) || (/(?:^|[\s:])\p{L}$/u.test(prev.s) && /^\p{Ll}/u.test(i.s)));
+        // the 130th's pair mark is a P and a star stored apart ("P" "*", roll call 494)
+        const star = prev && prev.s === 'P' && i.s === '*' && i.x - prev.x <= 10;
+        if (digits || word || star) joined[joined.length - 1] = { ...prev, s: prev.s + i.s }; else joined.push(i);
+      }
+      r.items = joined;
+    }
+    r.text = squash(r.items.map((i) => i.s).join(' '));
+  }
   return rows;
 }
 
@@ -3611,16 +3788,18 @@ function readMaineSenate(bodies: string[], r: MeVoteRef): MeVoteRecord {
   if (items.some((i) => i.page !== 1)) throw new Error('the vote runs past one page');
   // the Senate's PDFs are typed in a word processor, which stores a line in pieces ("M" / "otion by Senator ..."): every
   // check below reads a row's pieces together, left to right
-  const rows = meRows(items);
+  const rows = meRows(items, true);
   const at = (re: RegExp, what: string): { row: (typeof rows)[number]; m: RegExpExecArray } => {
     const hits = rows.map((row) => ({ row, m: re.exec(row.text) })).filter((x): x is { row: (typeof rows)[number]; m: RegExpExecArray } => x.m !== null);
     if (hits.length !== 1) throw new Error(`the vote prints ${hits.length === 0 ? 'no' : 'more than one'} ${what}`);
     return hits[0];
   };
   meOne(items, /^MAINE STATE SENATE$/, 'Senate heading');
-  const leg = meOne(items, /^(\d{3})(?:st|nd|rd|th) Legislature$/, 'Legislature');
+  // the 130th prints "130th LEGISLATURE" (roll call 494), the 131st on "131st Legislature"
+  const leg = meOne(items, /^(\d{3})(?:st|nd|rd|th) (?:Legislature|LEGISLATURE)$/, 'Legislature');
   const legislature = Number(leg.m[1]);
-  const sess = meOne(items, /^(1st|2nd) (Regular|Special) Session$/, 'session');
+  // the 129th spells it out, "First Regular Session" (roll call 162)
+  const sess = meOne(items, /^(1st|2nd|First|Second) (Regular|Special) Session$/, 'session');
   const no = at(/^ROLL CALL #(\d+)$/, 'roll-call number');
   if (Number(no.m[1]) !== r.rollNum) throw new Error(`the vote is roll call ${no.m[1]}`);
   // the bill and its paper print at the right of the first two rows ("LD 1971", "HP 1315")
@@ -3632,10 +3811,15 @@ function readMaineSenate(bodies: string[], r: MeVoteRef): MeVoteRecord {
   const dt = at(new RegExp(`^DATE: (${ME_MONTHS.join('|')}) (\\d{1,2}), (\\d{4})$`), 'date');
   const date = meDay(Number(dt.m[3]), ME_MONTHS.indexOf(dt.m[1]) + 1, Number(dt.m[2]));
   if (!date) throw new Error('the date is not a real day');
+  // the Legislature is read from the page alone (the address names none), so it must fit the date: the Nth sits from its
+  // swearing-in in December of an even year to the end of the second year after (the 130th, December 2020 to 2022)
+  if (date < `${2 * legislature + 1760}-12-01` || date > `${2 * legislature + 1762}-12-31`) throw new Error(`the vote's date ${date} is not in the ${ordinal(legislature)} Legislature`);
   const tally = at(/^YEA: (\d+) NAY: (\d+) ABSENT: (\d+) EXCUSED: (\d+) MOTION: (?:PREVAILS|FAILS)$/, 'tally');
   const printed = { Yea: Number(tally.m[1]), Nay: Number(tally.m[2]), Absent: Number(tally.m[3]), Excused: Number(tally.m[4]) };
   // the question, and the rows it runs onto, down to the tally
-  const q = at(/^Question: (.+)$/, 'question');
+  // "Question: Enactment"; a vote on a veto prints "Motion: Reconsideration - Veto" (131st roll call 797)
+  // the 130th prints it in capitals, "MOTION: ENACTMENT" (roll call 494); read that form only where neither of the others is
+  const q = rows.some((row) => /^(?:Question|Motion): /.test(row.text)) ? at(/^(?:Question|Motion): (.+)$/, 'question') : at(/^MOTION: (.+)$/, 'question');
   const question = squash([q.m[1], ...rows.filter((row) => row.y < q.row.y - 2 && row.y > tally.row.y + 2).map((row) => row.text)].join(' ')
     .replace(/\([^)]*\)/g, ' ')).replace(/[.?]$/, '');
   // the header: the headings read above, the bill's title, and who moved the question
@@ -3648,17 +3832,33 @@ function readMaineSenate(bodies: string[], r: MeVoteRef): MeVoteRecord {
   const headRow = at(/^Yea Nay Abs Exc Yea Nay Abs Exc$/, 'row of column heads').row;
   const heads = headRow.items;
   if (heads.length !== 8) throw new Error('the column heads are not eight');
+  // between the tally and the heads, only a veto vote's outcome ("(Veto Sustained)", 131st roll call 797)
+  for (const row of rows.filter((x) => x.y < tally.row.y - 2 && x.y > headRow.y + 2)) {
+    if (!/^\(Veto (?:Sustained|Overridden)\)$/.test(row.text)) throw new Error(`a row the reader cannot read above the column heads: ${row.text}`);
+  }
   const KIND = ['Yea', 'Nay', 'Absent', 'Excused'] as const;
-  const groups = Object.fromEntries(ME_SENATE_VOTES.map((v) => [v, [] as string[]])) as Record<MeVote, string[]>;
+  const groups = Object.fromEntries([...ME_SENATE_VOTES, 'Paired'].map((v) => [v, [] as string[]])) as Record<MeVote, string[]>;
+  // a paired member (131st roll call 760): a P under Yea or Nay, the way they would have voted, and the pair's number
+  // printed just above the P, on its own row; the tally does not count them. A vote with one pair may print no number
+  // and mark the pair "P" and "P*" instead (roll call 759)
+  const pairNo = new Map<(typeof rows)[number], Item[]>();
+  const pairs: { label: string; col: number; no: string; star: boolean }[] = [];
   // the rows below the heads: members down to the footer (the first row that opens with "Senator "), then the footer
   const below = rows.filter((row) => row.y < headRow.y - 2 && row.y > no.row.y + 2);
-  const footAt = below.findIndex((row) => /^Senator /.test(row.text));
+  const footAt = below.findIndex((row) => /^\*? ?Senator /.test(row.text));
   const grid = footAt < 0 ? below : below.slice(0, footAt);
   const foot = footAt < 0 ? [] : below.slice(footAt);
   const all: string[] = [];
   // the 132nd's pages close the right column with each head's count: "TOTALS =>  20  14  0  1"
   const totals: number[][] = [];
-  for (const row of grid) {
+  for (const [k, row] of grid.entries()) {
+    // a row of pair numbers only: kept for the member row below it
+    if (row.items.every((i) => /^\d+$/.test(i.s))) {
+      const next = grid[k + 1];
+      if (!next || row.y - next.y > 6) throw new Error(`a pair number with no member below it (${row.text})`);
+      pairNo.set(next, row.items);
+      continue;
+    }
     const t = row.items.findIndex((i) => i.s === 'TOTALS =>');
     if (t >= 0) {
       const nums = row.items.slice(t + 1);
@@ -3674,24 +3874,61 @@ function readMaineSenate(bodies: string[], r: MeVoteRef): MeVoteRecord {
       if (!nameItems.length && !markItems.length) continue;
       const label = squash(nameItems.map((i) => i.s).join(' '));
       if (!label) throw new Error(`a mark with no member beside it (${row.text})`);
-      if (markItems.length !== 1 || markItems[0].s !== 'X') throw new Error(`${label} has ${markItems.filter((i) => i.s === 'X').length} marks`);
+      // the 130th names the presiding officer by office alone ("Mr. President", roll call 494): kept as printed, and
+      // recorded as unnamed below
+      const office = label === 'Mr. President';
+      const isMark = (i: Item) => i.s === 'X' || i.s === 'P' || i.s === 'P*';
+      if (markItems.length !== 1 || !isMark(markItems[0])) throw new Error(`${label} has ${markItems.filter(isMark).length} marks`);
       const col = heads.slice(h * 4, h * 4 + 4).findIndex((c) => markItems[0].x - c.x >= 2 && markItems[0].x - c.x <= 10);
       if (col < 0) throw new Error(`the mark of ${label} is under no column head`);
-      const l = ME_SENATE_LABEL.exec(label);
+      const l = office ? [label, label] : ME_SENATE_LABEL.exec(label);
       if (!l) throw new Error(`a label the reader cannot read: ${label}`);
-      groups[KIND[col]].push(l[1]);
+      if (markItems[0].s !== 'X') {
+        if (col > 1) throw new Error(`the pair mark of ${label} is under ${KIND[col]}`);
+        const no = (pairNo.get(row) ?? []).filter((n) => n.x > markItems[0].x && n.x - markItems[0].x <= 10);
+        if (no.length > 1) throw new Error(`the pair mark of ${label} has ${no.length} pair numbers`);
+        pairs.push({ label: l[1], col, no: no.length ? no[0].s : '', star: markItems[0].s === 'P*' });
+        groups.Paired.push(l[1]);
+      } else groups[KIND[col]].push(l[1]);
       all.push(l[1]);
     }
     if (row.items.some((i) => i.x > heads[7].x + 14)) throw new Error(`an item right of the column heads: ${row.text}`);
   }
   // the footer: "Senator A, Senator B excused." and "Senator C abstain.", each a sentence that may run onto a second row
   const said: string[] = [];
+  // the 130th explains a starred pair (roll call 494): "* Senator Lawrence of York would have voted Yea, requested and
+  // received leave of the Senate, to pair his vote with Senator Deschambault of York who would have voted Nay."
+  const starNotes: { star: string; starVote: string; other: string; otherVote: string }[] = [];
   const footText = squash(foot.map((row) => row.text).join(' '));
-  for (const sentence of footText ? footText.split(/(?<=\.)\s+/) : []) {
-    const m = /^(Senator [\p{L}'’ -]+?(?:, Senator [\p{L}'’ -]+?)*) (?:excused|abstain)\.$/u.exec(sentence);
+  // a sentence ends at a period before the next "Senator" (not at an initial's: "Senator Sanborn L. excused.", 129th #345)
+  for (const sentence of footText ? footText.split(/(?<=\.)\s+(?=\*? ?Senator )/) : []) {
+    const pn = /^\* ?Senator ([\p{L}'’ -]+?) of [\p{L} ]+? would have voted (Yea|Nay), requested and received leave of the Senate, to pair (?:his|her|their) vote with Senator ([\p{L}'’ -]+?) of [\p{L} ]+? who would have voted (Yea|Nay)\.$/u.exec(sentence);
+    if (pn) { starNotes.push({ star: pn[1], starVote: pn[2], other: pn[3], otherVote: pn[4] }); continue; }
+    // "excused." ("Excused.", 129th roll call 154)
+    const m = /^(Senator [\p{L}'’ .-]+?(?:, Senator [\p{L}'’ .-]+?)*) (?:[Ee]xcused|abstain)\.$/u.exec(sentence);
     if (!m) throw new Error(`a footer sentence the reader cannot read: ${sentence}`);
     said.push(...m[1].split(/,\s*/).map((x) => squash(x.replace(/^Senator /, ''))));
   }
+  // every pair number by two members, one under Yea and one under Nay; every pair number printed is used
+  const numbersPrinted = [...pairNo.values()].flat().length;
+  // with no numbers printed, the one pair is a P and a P*; with numbers, every paired member has one and no P* is used
+  if (pairs.length && !numbersPrinted && (pairs.length !== 2 || pairs.filter((p) => p.star).length !== 1)) throw new Error(`${pairs.length} paired members and no pair numbers`);
+  if (numbersPrinted && pairs.some((p) => !p.no || p.star)) throw new Error('a pair mark with no pair number');
+  // a footnote explaining the pair must name the P* member and the P member, each with the column of their mark
+  if (starNotes.length > 1) throw new Error('the vote explains more than one pair');
+  if (starNotes.length) {
+    const n = starNotes[0];
+    const star = pairs.find((p) => p.star);
+    const other = pairs.find((p) => !p.star);
+    if (!star || !other || pairs.length !== 2) throw new Error('the vote explains a pair it does not mark');
+    if (fold(star.label) !== fold(n.star) || fold(other.label) !== fold(n.other)) throw new Error(`the pair footnote names ${n.star} and ${n.other}, not ${star.label} and ${other.label}`);
+    if (KIND[star.col] !== n.starVote || KIND[other.col] !== n.otherVote || n.starVote === n.otherVote) throw new Error('the pair footnote and the pair marks disagree on how they would have voted');
+  }
+  for (const no of new Set(pairs.map((p) => p.no))) {
+    const two = pairs.filter((p) => p.no === no);
+    if (two.length !== 2 || two[0].col === two[1].col) throw new Error(`pair ${no} is not one Yea and one Nay`);
+  }
+  if (numbersPrinted && numbersPrinted !== pairs.length) throw new Error(`the vote prints ${numbersPrinted} pair numbers for ${pairs.length} paired members`);
   if (totals.length > 1) throw new Error('the vote prints more than one TOTALS row');
   if (totals.length && totals[0].join() !== [printed.Yea, printed.Nay, printed.Absent, printed.Excused].join()) throw new Error(`the TOTALS row ${totals[0].join('-')} is not the tally`);
   for (const v of ME_SENATE_VOTES) {
@@ -3701,20 +3938,242 @@ function readMaineSenate(bodies: string[], r: MeVoteRef): MeVoteRecord {
   if (said.length !== groups.Excused.length || !said.every((n) => groups.Excused.some((g) => fold(g) === fold(n)))) throw new Error('the members the footer names excused or abstaining are not the members marked Exc');
   if (new Set(all.map(fold)).size !== all.length) throw new Error('a label is printed twice');
   if (all.length > ME_SENATE_SEATS) throw new Error('more members than the Senate has');
-  // the members in full, from the Senate's list of the same Legislature
-  const list = meSenators(bodies[1] ?? '');
-  if (!list) throw new Error('the member list is not the Senate\'s list of senators');
-  if (list.legislature !== legislature) throw new Error(`the member list is the ${ordinal(list.legislature)} Legislature's, the vote the ${ordinal(legislature)}'s`);
+  // the members in full, from the saved member list of the same Legislature (the live page is never read here)
+  const list = ME_SENATE_LISTS[legislature];
+  if (!list) throw new Error(`no Senate member list of the ${ordinal(legislature)} Legislature is saved`);
+  const unnamed: { label: string; why: string }[] = [];
   const full = (label: string): string => {
-    const fits = list.names.filter((n) => fold(n) === fold(label) || fold(n).endsWith(` ${fold(label)}`));
-    return fits.length === 1 ? fits[0] : label;
+    if (label === 'Mr. President') { unnamed.push({ label, why: 'the vote names the President by office, not by name' }); return label; }
+    const ini = / (\p{Lu})\.$/u.exec(label);
+    const sur = ini ? label.slice(0, -3) : label;
+    const fits = list.names.filter((n) => (fold(dropSuffix(n)) === fold(sur) || fold(dropSuffix(n)).endsWith(` ${fold(sur)}`)) && (!ini || n.startsWith(ini[1])));
+    if (fits.length === 1) return fits[0];
+    unnamed.push({ label, why: fits.length ? `${fits.length} senators of the list share it (${fits.join(', ')})` : 'no senator of the list has it' });
+    return label;
   };
-  for (const v of ME_SENATE_VOTES) groups[v] = groups[v].map(full);
-  const ord = sess.m[1] === '1st' ? 'First' : 'Second';
-  return { state: 'ME', stateName: 'Maine', chamber: 'Senate', rollNum: r.rollNum, session: meSession(legislature, ord, sess.m[2]), bill: `LD ${r.ld}`, question, date, groups };
+  groups.Paired.sort((a, b) => a.localeCompare(b));
+  for (const v of [...ME_SENATE_VOTES, 'Paired' as const]) groups[v] = groups[v].map(full);
+  const ord = sess.m[1] === '1st' || sess.m[1] === 'First' ? 'First' : 'Second';
+  return { state: 'ME', stateName: 'Maine', chamber: 'Senate', rollNum: r.rollNum, session: meSession(legislature, ord, sess.m[2]), bill: `LD ${r.ld}`, question, date, groups, unnamed };
 }
 
-const ME_SAID: Record<MeVote, string> = { Yea: 'voted Yea', Nay: 'voted Nay', 'Not voting': 'did not vote', Absent: 'was absent', Excused: 'was excused', Restricted: 'was restricted from voting' };
+// ── Maine: the Legislative Record, one PDF a chamber a day ─────────────────────────────────────────────────────────────
+// lldc.mainelegislature.org (the Law and Legislative Reference Library's digital library; read 2026-11-22, no robots.txt)
+// publishes the Legislative Record as a directory listing, /Open/LegRec/<legislature>/<House|Senate>/, one PDF a chamber a
+// sitting day: LegRec_2018-07-09_HD_pH1790-1837.pdf (House), LegRec_2021-06-14_SD_pS0915-0963.pdf (Senate; the 130th's
+// later files drop the S, LegRec_2022-04-07_SD_p1785-1817.pdf). It is read only for the roll calls whose own PDF the
+// legislature's site does not give on an allowed path: the 128th House past roll call 476, and the Senate rows that link
+// only a /LawMakerWeb page (every 128th row, most of the 130th's).
+//
+// Page 1 is the library's cover; page 2 the title page ("Legislative Record House of Representatives" or "Senate
+// Legislative Record", "One Hundred and Twenty-Eighth Legislature", "Second Special Session"); every later page prints the
+// day at the top ("JOURNAL AND LEGISLATIVE RECORD - HOUSE, July 9, 2018", "LEGISLATIVE RECORD - SENATE, MONDAY, JUNE 14,
+// 2021") and its page number at the foot ("H-1825"), and two text columns between. The text is read by position: each
+// page's left column top to bottom, then its right (x 300 divides them; nothing prints between 296 and 310), lines joined.
+// A roll call prints in the flow of the floor text, and may run on into the next column or page:
+//
+//   House:  ROLL CALL NO. 729V  YEA - Austin B, Babbidge, …, Madam Speaker.  NAY - Ackley, …  ABSENT - Duchesne, …
+//           Yes, 76; No, 67; Absent, 8; Excused, 0.  76 having voted in the affirmative and 67 voted in the negative,
+//           with 8 being absent, and accordingly the Veto was SUSTAINED.
+//   Senate: ROLL CALL (#338)  YEAS: Senators: BALDACCI, …, PRESIDENT JACKSON  NAYS: Senators: BAILEY, …
+//           25 Senators having voted in the affirmative and 10 Senators having voted in the negative, the motion by
+//           Senator BALDACCI of Penobscot to ACCEPT the Majority OUGHT NOT TO PASS Report PREVAILED.
+//
+// A vote is read only when: its number is printed once that day; the last bill the text names before it ("S.P. 123 L.D.
+// 805", "(H.P. 1303) (L.D. 1867)", or a veto letter's "vetoing LD 1884") is the bill the address names; each group holds
+// the count the tally line (House) and the closing sentence print; the members and the vacancies the sentence states fill
+// the chamber's seats; and its question is a vote on the bill or on its Majority report (meQuestionIsRead). The House's
+// question is the last "The pending question before the House is …" printed after the roll call before it; the Senate's is
+// the motion its closing sentence names ("to ACCEPT the Majority OUGHT NOT TO PASS Report"), or, for a bill read as an
+// enactor, the act the sentence records ("was PASSED TO BE ENACTED" is Enactment, "was FINALLY PASSED" Final Passage).
+// Members are printed by surname, a shared one with its initial ("Austin B"), the presiding officer by office: the House is
+// named from the saved roster of the Legislature (meNameHouse), the Senate from its saved member list, as the PDFs are.
+//
+// The address is the day's file, with the roll call and the bill after a #: …/LegRec_2021-06-14_SD_pS0915-0963.pdf#RC338-LD805.
+
+const ME_RECORD_URL = /^https:\/\/lldc\.mainelegislature\.org\/Open\/LegRec\/(12[89]|1[3-9]\d)\/(House|Senate)\/LegRec_(\d{4})-(\d{2})-(\d{2})_(HD|SD)_p[HS]?\d{3,4}(?:-\d{3,4})?\.pdf#RC([1-9]\d{0,3})-LD([1-9]\d{0,3})$/;
+/** The Legislature as the title page spells it. */
+const ME_LEG_WORDS: Record<number, string> = { 128: 'Twenty-Eighth', 129: 'Twenty-Ninth', 130: 'Thirtieth', 131: 'Thirty-First', 132: 'Thirty-Second' };
+/** The Nth Legislature sits from its swearing-in in December of an even year to the end of the second year after. */
+const meInLegislature = (day: string, legislature: number): boolean => day >= `${2 * legislature + 1760}-12-01` && day <= `${2 * legislature + 1762}-12-31`;
+const ME_COVER = 'MAINE STATE LEGISLATURE The following document is provided by the LAW AND LEGISLATIVE DIGITAL LIBRARY at the Maine State Law and Legislative Reference Library http://legislature.maine.gov/lawlib Reproduced from electronic originals (may include minor formatting differences from printed original)';
+const ME_WEEKDAYS = 'MONDAY|TUESDAY|WEDNESDAY|THURSDAY|FRIDAY|SATURDAY|SUNDAY';
+
+/** The address of a roll call in the day's Record. */
+export function maineRecordVoteUrl(file: string, rollNum: number, ld: number): string {
+  return `${file}#RC${rollNum}-LD${ld}`;
+}
+
+/**
+ * The day's Record as one text in reading order, checked page by page: the cover, the title page (its Legislature, and
+ * the session it names, returned), and on every later page the day at the top and the page number at the foot.
+ */
+function meRecordText(items: Item[], r: MeVoteRef): { text: string; nth: string; kind: string } {
+  const pages = new Map<number, Item[]>();
+  for (const i of items) { if (!pages.has(i.page)) pages.set(i.page, []); pages.get(i.page)!.push(i); }
+  const flat = (p: number): string => squash(meRows(pages.get(p) ?? []).map((row) => row.text).join(' '));
+  if (flat(1) !== ME_COVER) throw new Error('the first page is not the library\'s cover');
+  const title = new RegExp(`^(?:${r.chamber === 'House' ? 'Legislative Record House of Representatives' : 'Senate Legislative Record'}) One Hundred and ${ME_LEG_WORDS[r.legislature!] ?? '-'} Legislature State of Maine Daily Edition (First|Second) (Regular|Special) Session beginning (${ME_MONTHS.join('|')}) (\\d{1,2}), (\\d{4}) beginning at [Pp]age [HS]?-?\\d+$`).exec(flat(2).replace(/ ,/g, ',').replace(/(\d) (?=\d)/g, '$1'));
+  if (!title) throw new Error(`the title page is not the ${r.chamber}'s Record of the ${ordinal(r.legislature!)} Legislature: ${flat(2).slice(0, 300)}`);
+  const began = meDay(Number(title[5]), ME_MONTHS.indexOf(title[3]) + 1, Number(title[4]));
+  if (!began || began > r.recordDay! || !meInLegislature(began, r.legislature!)) throw new Error(`the session the title page names began ${began ?? 'on no real day'}, not before ${r.recordDay}`);
+  const head = r.chamber === 'House'
+    ? new RegExp(`^JOURNAL AND LEGISLATIVE RECORD - HOUSE, (${ME_MONTHS.join('|')}) (\\d{1,2}), (\\d{4})$`)
+    : new RegExp(`^LEGISLATIVE RECORD - SENATE, (?:${ME_WEEKDAYS}), (${ME_MONTHS.join('|').toUpperCase()}) (\\d{1,2}), (\\d{4})$`);
+  const foot = r.chamber === 'House' ? /^H-\d{1,4}$/ : /^S-\d{1,4}$/;
+  const lines: string[] = [];
+  const nums = [...pages.keys()].sort((a, b) => a - b);
+  if (nums[0] !== 1 || nums[1] !== 2 || nums.length < 3) throw new Error('the Record has no pages past its title page');
+  for (const p of nums.slice(2)) {
+    const body: Item[] = [];
+    for (const row of meRows(pages.get(p)!)) {
+      if (row.y > 740) {
+        const h = head.exec(row.text);
+        if (!h) throw new Error(`page ${p} prints at its top something the reader cannot read: ${row.text}`);
+        const day = meDay(Number(h[3]), ME_MONTHS.findIndex((m) => m.toUpperCase() === h[1].toUpperCase()) + 1, Number(h[2]));
+        if (day !== r.recordDay) throw new Error(`page ${p} is of ${day ?? h[0]}, not ${r.recordDay}`);
+      } else if (row.y < 45) {
+        if (!foot.test(row.text)) throw new Error(`page ${p} prints at its foot something the reader cannot read: ${row.text}`);
+      } else body.push(...row.items);
+    }
+    const gutter = body.find((i) => i.x >= 296 && i.x < 310);
+    if (gutter) throw new Error(`page ${p} prints text between the columns: ${gutter.s}`);
+    for (const col of [body.filter((i) => i.x < 300), body.filter((i) => i.x >= 310)]) for (const row of meRows(col)) lines.push(row.text);
+  }
+  // a word broken at a hyphen ("Beebe-" / "Center") is joined; every other line break is a space
+  let text = '';
+  for (const l of lines) text += text && !(/\p{L}-$/u.test(text) && /^\p{L}/u.test(l)) ? ` ${l}` : l;
+  return { text: squash(text).replace(/ ([,.;:])/g, '$1'), nth: title[1], kind: title[2] };
+}
+
+/** A Senate label printed in capitals, its office dropped ("PRESIDENT PRO TEMPORE MASON"), with a shared surname's initial. */
+const ME_RECORD_SENATOR = /^(?:PRESIDENT (?:PRO TEMPORE )?)?(\p{Lu}[\p{Lu}'’ -]*\p{Lu})(?:,? (\p{Lu})\.)?$/u;
+/** A House label: a surname of one or more words, a shared one with its initial after a space ("Austin B", "Talbot Ross"). */
+const ME_RECORD_HOUSE = /^(\p{Lu}[\p{L}'’ -]*\p{Ll})(?: (\p{Lu}))?$/u;
+
+/** A printed list of members; "None" is an empty one. */
+/** A count in words or figures: "No Senator", "no Senators", "none being". */
+const meCount = (s: string): number => (/^(?:no|none)$/i.test(s) ? 0 : Number(s));
+const meList = (s: string | undefined): string[] => (s === undefined || /^none$/i.test(s.trim()) ? [] : s.split(',').map(squash).filter(Boolean));
+
+function readMaineRecord(body: string, r: MeVoteRef): MeVoteRecord {
+  const items = pdfItems(body);
+  if (!items) throw new Error('the Record is not a PDF');
+  const { text, nth, kind } = meRecordText(items, r);
+  const heads = [...text.matchAll(r.chamber === 'House' ? /ROLL CALL NO\. ?(\d+)V?(?= )/g : /ROLL CALL \(#(\d+)\)/g)];
+  const mine = heads.filter((h) => Number(h[1]) === r.rollNum);
+  if (mine.length !== 1) throw new Error(`the day's Record prints roll call ${r.rollNum} ${mine.length === 0 ? 'nowhere' : `${mine.length} times`}`);
+  const at = mine[0].index!;
+  const k = heads.indexOf(mine[0]);
+  const block = text.slice(at, heads[k + 1]?.index ?? text.length);
+  // the bill: the last one the text names before the roll call
+  const papers = [...text.slice(0, at).matchAll(/\b[HS]\.P\. \d+\)? \(?L\.D\. (\d+)\b|\bvetoing LD (\d+)\b/g)];
+  if (!papers.length) throw new Error('the Record names no bill before the roll call');
+  const ld = Number(papers[papers.length - 1][1] ?? papers[papers.length - 1][2]);
+  if (ld !== r.ld) throw new Error(`the roll call follows LD ${ld}, not LD ${r.ld}`);
+  const date = r.recordDay!;
+  const session = meSession(r.legislature!, nth, kind);
+  if (r.chamber === 'House') {
+    const g = /^ROLL CALL NO\. ?\d+V? YEA - (.*?)\. NAY - (.*?)\.(?: ABSENT - (.*?)\.)?(?: EXCUSED - (.*?)\.)? Yes, (\d+); No, (\d+); Absent, (\d+);(?: Vacant, (\d+);)? Excused, (\d+)\. (\d+) having voted in the affirmative and (\d+) voted in the negative(.*?),? and accordingly (.+?)\./.exec(block);
+    if (!g) throw new Error(`a roll call the reader cannot read: ${block.slice(0, 600)}`);
+    const mid = /^(?:,? (\d+) vacanc(?:y|ies))?(?:,? with (\d+) being absent)?(?:,? and (\d+) being excused)?$/.exec(g[12]);
+    if (!mid) throw new Error(`a closing sentence the reader cannot read: ${g[12]}`);
+    const asked = [...text.slice(heads[k - 1]?.index ?? 0, at).matchAll(/The pending question before the House is ['‘’"]?(.+?)[.?]['’"]? All those in favor will vote yes/g)];
+    if (!asked.length) throw new Error('the Record prints no pending question before the roll call');
+    const question = squash(asked[asked.length - 1][1]);
+    if (!meQuestionIsRead(question)) throw new Error(`the question is not a vote on the bill: ${question}`);
+    const groups = Object.fromEntries([...ME_HOUSE_VOTES, ...ME_SENATE_VOTES, 'Paired'].map((v) => [v, [] as string[]])) as Record<MeVote, string[]>;
+    const lists: [MeVote, string | undefined][] = [['Yea', g[1]], ['Nay', g[2]], ['Not voting', g[3]], ['Excused', g[4]]];
+    for (const [v, s] of lists) {
+      for (const l of meList(s)) {
+        const m = ME_RECORD_HOUSE.exec(l);
+        if (!m && !ME_SPEAKER.test(l)) throw new Error(`a label the reader cannot read: ${l}`);
+        groups[v].push(m && !ME_SPEAKER.test(l) && m[2] ? `${m[1]}, ${m[2]}.` : l);
+      }
+    }
+    const tally: Partial<Record<MeVote, number>> = { Yea: Number(g[5]), Nay: Number(g[6]), 'Not voting': Number(g[7]), Excused: Number(g[9]) };
+    const said: Partial<Record<MeVote, number>> = { Yea: Number(g[10]), Nay: Number(g[11]), 'Not voting': Number(mid[2] ?? 0), Excused: Number(mid[3] ?? 0) };
+    const vacant = Number(g[8] ?? 0);
+    if (Number(mid[1] ?? 0) !== vacant) throw new Error(`the tally prints ${vacant} vacant seats and the sentence ${mid[1] ?? 0}`);
+    for (const [v] of lists) {
+      if (groups[v].length !== tally[v] || groups[v].length !== said[v]) throw new Error(`the ${v} group lists ${groups[v].length} members, the tally prints ${tally[v]} and the sentence ${said[v]}`);
+      groups[v].sort((a, b) => a.localeCompare(b));
+    }
+    const all = lists.flatMap(([v]) => groups[v]);
+    if (new Set(all.map(fold)).size !== all.length) throw new Error('a label is printed twice');
+    if (all.length + vacant !== ME_HOUSE_SEATS) throw new Error(`${all.length} members and ${vacant} vacant seats are not the House's ${ME_HOUSE_SEATS}`);
+    return meNameHouse({ state: 'ME', stateName: 'Maine', chamber: 'House', rollNum: r.rollNum, session, bill: `LD ${r.ld}`, question, date, groups }, r.legislature!);
+  }
+  // the four lists ("Senators: None" for an empty one), then the closing sentence
+  const g = /^ROLL CALL \(#\d+\) YEAS: Senators?: (.*?) NAYS: Senators?: (.*?)(?: ABSENT: Senators?: (.*?))?(?: EXCUSED: Senators?: (.*?))? (?=(?:\d+|No) Senators? having voted in the affirmative|This being an Emergency Measure)/.exec(block);
+  if (!g) throw new Error(`a roll call the reader cannot read: ${block.slice(0, 600)}`);
+  const close = block.slice(g[0].length);
+  // the counts: "25 Senators having voted in the affirmative and 10 Senators having voted in the negative, with 4 Senators
+  // being excused, …", or an emergency measure's "This being an Emergency Measure and having received the affirmative vote
+  // of 32 Members of the Senate, with 2 Senators having voted in the negative, and 32 being more than two-thirds of the
+  // entire elected Membership of the Senate, was PASSED TO BE ENACTED"
+  const BEING = '(?:,? (?:with |and )?(\\d+) Senators? being (absent|excused))?(?:,? and (\\d+) Senators? being (absent|excused))?';
+  const plain = new RegExp(`^(\\d+|No) Senators? having voted in the affirmative and (\\d+|no) Senators? having voted in the negative${BEING}, (.*)$`).exec(close);
+  const emer = new RegExp(`^This being an Emergency Measure and having received the affirmative vote of (\\d+) Members? of the Senate, with (\\d+|no) Senators? having voted in the negative${BEING}, and (\\d+) being (more|less) than two-thirds of the entire elected Membership of the Senate, (was PASSED TO BE ENACTED|FAILED (?:OF )?ENACTMENT)\\b`).exec(close);
+  const c = plain ?? emer;
+  if (!c) throw new Error(`a closing sentence the reader cannot read: ${close.slice(0, 300)}`);
+  let question: string;
+  if (emer) {
+    if (Number(emer[7]) !== Number(emer[1]) || (emer[8] === 'more') !== /^was/.test(emer[9])) throw new Error(`the emergency sentence's two-thirds clause does not fit its count: ${close.slice(0, 300)}`);
+    question = 'Emergency Enactment';
+  } else {
+    const rest = plain![7];
+    // the motion it names; an act it records; a veto vote; or the Majority report it records accepted
+    const motion = /^the motion by Senator [\p{L}'’. -]+? of [\p{L}. ]+? to (.+?),? (PREVAILED|FAILED)\./u.exec(rest);
+    const act = /^(?:this Bill )?(?:was (PASSED TO BE ENACTED|FINALLY PASSED)|(FAILED) ENACTMENT)\b/.exec(rest);
+    const veto = /^and (\d+|none) being (more|less) than two-thirds of the (?:members|Membership) present and voting, it was the vote of the Senate that the veto of the Governor be (OVERRIDDEN|SUSTAINED)\b/.exec(rest);
+    const report = /^the (Majority [^.]+? Report) ACCEPTED\b/.exec(rest);
+    if (motion) question = squash(motion[1].replace(/,? (?:in )?(?:NON-)?CONCURRENCE,?$/i, ''));
+    else if (act) question = act[1] === 'FINALLY PASSED' ? 'Final Passage' : 'Enactment';
+    else if (veto) {
+      if (meCount(veto[1]) !== meCount(plain![1]) || (veto[2] === 'more') !== (veto[3] === 'OVERRIDDEN')) throw new Error(`the veto sentence's two-thirds clause does not fit its count: ${rest.slice(0, 300)}`);
+      question = 'Shall this Bill become law notwithstanding the objections of the Governor';
+    } else if (report) question = `ACCEPT the ${report[1]}`;
+    else throw new Error(`a closing sentence the reader cannot read: ${rest.slice(0, 300)}`);
+  }
+  if (!meQuestionIsRead(question)) throw new Error(`the question is not a vote on the bill: ${question}`);
+  const groups = Object.fromEntries([...ME_SENATE_VOTES, 'Paired'].map((v) => [v, [] as string[]])) as Record<MeVote, string[]>;
+  const lists: [MeVote, string | undefined][] = [['Yea', g[1]], ['Nay', g[2]], ['Absent', g[3]], ['Excused', g[4]]];
+  // a group the sentence does not count (an emergency measure's sentence counts no one excused, 130th roll call 305) is
+  // closed by the seats instead: then every seat must be filled
+  const said: Partial<Record<MeVote, number>> = { Yea: meCount(c[1]), Nay: meCount(c[2]) };
+  for (const [n, w] of [[c[3], c[4]], [c[5], c[6]]]) if (n !== undefined) said[w === 'absent' ? 'Absent' : 'Excused'] = Number(n);
+  if (plain) for (const v of ['Absent', 'Excused'] as const) said[v] ??= 0;
+  if (c[4] && c[4] === c[6]) throw new Error('the sentence counts one group twice');
+  const list = ME_SENATE_LISTS[r.legislature!];
+  if (!list) throw new Error(`no Senate member list of the ${ordinal(r.legislature!)} Legislature is saved`);
+  const unnamed: { label: string; why: string }[] = [];
+  const all: string[] = [];
+  for (const [v, s] of lists) {
+    for (const l of meList(s)) {
+      const m = ME_RECORD_SENATOR.exec(l);
+      if (!m) throw new Error(`a label the reader cannot read: ${l}`);
+      all.push(`${m[1]}${m[2] ? ` ${m[2]}.` : ''}`);
+      const fits = list.names.filter((n) => (fold(dropSuffix(n)) === fold(m[1]) || fold(dropSuffix(n)).endsWith(` ${fold(m[1])}`)) && (!m[2] || n.startsWith(m[2])));
+      if (fits.length === 1) groups[v].push(fits[0]); else {
+        unnamed.push({ label: l, why: fits.length ? `${fits.length} senators of the list share it (${fits.join(', ')})` : 'no senator of the list has it' });
+        groups[v].push(l);
+      }
+    }
+    if (said[v] !== undefined && groups[v].length !== said[v]) throw new Error(`the ${v} group lists ${groups[v].length} members and the sentence ${said[v]}`);
+    groups[v].sort((a, b) => a.localeCompare(b));
+  }
+  if (new Set(all.map(fold)).size !== all.length) throw new Error('a label is printed twice');
+  if (new Set(ME_SENATE_VOTES.flatMap((v) => groups[v]).map(fold)).size !== all.length) throw new Error('two labels name one senator');
+  // the sentence prints no vacancies: fewer members than seats is read only when the sentence counts every group (the
+  // 130th's Hancock seat was empty from Senator Luchini's resignation in 2022, so its April votes list 34)
+  const uncounted = ME_SENATE_VOTES.filter((v) => said[v] === undefined);
+  if (all.length > ME_SENATE_SEATS || (uncounted.length && all.length !== ME_SENATE_SEATS)) throw new Error(`${all.length} members are not the Senate's ${ME_SENATE_SEATS}${uncounted.length ? `, and the sentence does not count the ${uncounted.join(' or ')} group` : ''}`);
+  unnamed.sort((a, b) => a.label.localeCompare(b.label));
+  return { state: 'ME', stateName: 'Maine', chamber: 'Senate', rollNum: r.rollNum, session, bill: `LD ${r.ld}`, question, date, groups, unnamed };
+}
+
+const ME_SAID: Record<MeVote, string> = { Yea: 'voted Yea', Nay: 'voted Nay', 'Not voting': 'did not vote', Absent: 'was absent', Excused: 'was excused', Restricted: 'was restricted from voting', Paired: 'was paired' };
 
 export function renderMaineVote(v: MeVoteRecord): string {
   const kinds = meVotes(v.chamber);
@@ -3723,6 +4182,7 @@ export function renderMaineVote(v: MeVoteRecord): string {
     `Question: ${v.question}`,
     kinds.map((k) => `${k} ${v.groups[k].length}`).join('; ') + '.',
     ...kinds.map((k) => `${k} (${v.groups[k].length}): ${v.groups[k].join('; ')}`.trim()),
+    ...(v.groups.Paired?.length ? [`Paired (${v.groups.Paired.length}): ${v.groups.Paired.join('; ')}`] : []),
   ].join('\n');
 }
 
@@ -3736,10 +4196,12 @@ function parseMaineRender(text: string, url: string): MeVoteRecord | null {
   const q = /^Question: (.+)$/.exec(rows[1] ?? '');
   if (!r || !h || !q) return null;
   const kinds = meVotes(r.chamber);
-  if (rows.length !== 3 + kinds.length) return null;
+  // a Paired row may follow the Senate's four
+  const paired = r.chamber === 'Senate' && rows.length === 4 + kinds.length ? /^Paired \((\d+)\):(.*)$/.exec(rows[3 + kinds.length]) : null;
+  if (rows.length !== 3 + kinds.length && !paired) return null;
   if (h[1] !== r.chamber || Number(h[2]) !== r.rollNum || h[4] !== `LD ${r.ld}`) return null;
   if (r.legislature !== undefined && !h[3].startsWith(`${ordinal(r.legislature)} Legislature, `)) return null;
-  const groups = Object.fromEntries([...ME_HOUSE_VOTES, ...ME_SENATE_VOTES].map((v) => [v, [] as string[]])) as Record<MeVote, string[]>;
+  const groups = Object.fromEntries([...ME_HOUSE_VOTES, ...ME_SENATE_VOTES, 'Paired'].map((v) => [v, [] as string[]])) as Record<MeVote, string[]>;
   for (const [i, v] of kinds.entries()) {
     const m = new RegExp(`^${v} \\((\\d+)\\):(.*)$`).exec(rows[3 + i]);
     if (!m) return null;
@@ -3747,6 +4209,10 @@ function parseMaineRender(text: string, url: string): MeVoteRecord | null {
     if (groups[v].length !== Number(m[1])) return null;
   }
   if (rows[2] !== kinds.map((v) => `${v} ${groups[v].length}`).join('; ') + '.') return null;
+  if (paired) {
+    groups.Paired = paired[2].split(';').map((x) => x.trim()).filter(Boolean);
+    if (!groups.Paired.length || groups.Paired.length !== Number(paired[1])) return null;
+  }
   return { state: 'ME', stateName: 'Maine', chamber: r.chamber, rollNum: r.rollNum, session: h[3], bill: h[4], date: h[5], question: q[1], groups };
 }
 
@@ -3765,9 +4231,13 @@ function parseMaineLine(text: string): MeVoteLine | null {
   return { state: 'ME', stateName: 'Maine', chamber, rollNum: Number(m[2]), session: m[3], bill: m[4], question: m[5], date: m[6], name: m[7].trim(), vote };
 }
 
-/** A House label ("Abdi, M.H.") fits by surname and initials; a Senate name is printed in full ("Donna Bailey"). */
-const meFits = (chamber: Chamber, printed: string, lastName: string, fullName: string): boolean =>
-  (chamber === 'House' ? stateLabelFits(printed, lastName, fullName) : fullNameLabelFits(printed, lastName, fullName));
+/**
+ * A 131st-on House label ("Abdi, M.H.") fits by surname and initials. A senator, and a 128th to 130th House member, is
+ * rendered in full from the member list or roster ("Donna Bailey"); one they did not name stays a bare surname (or "Austin,
+ * B."), which fits no one.
+ */
+const meFits = (r: Pick<MeVoteRecord, 'chamber' | 'session'>, printed: string, lastName: string, fullName: string): boolean =>
+  (r.chamber === 'House' && Number(r.session.slice(0, 3)) >= 131 ? stateLabelFits(printed, lastName, fullName) : fullNameLabelFits(printed, lastName, fullName));
 
 function verifyMaineLine(line: string, url: string, text: string, lastName: string, fullName: string): SnippetVerdict {
   const l = parseMaineLine(line);
@@ -3776,7 +4246,7 @@ function verifyMaineLine(line: string, url: string, text: string, lastName: stri
   if (l.rollNum !== r.rollNum || l.chamber !== r.chamber || l.session !== r.session || l.bill !== r.bill || l.date !== r.date) return { verdict: 'snippet_not_found' };
   if (normalizeText(l.question) !== normalizeText(r.question)) return { verdict: 'snippet_not_found' };
   if (!r.groups[l.vote].some((n) => sameLabel(n, l.name))) return { verdict: 'snippet_not_found' };
-  const fits = meVotes(r.chamber).flatMap((v) => r.groups[v]).filter((n) => meFits(r.chamber, n, lastName, fullName));
+  const fits = meVotes(r.chamber).flatMap((v) => r.groups[v]).filter((n) => meFits(r, n, lastName, fullName));
   if (fits.length !== 1 || !sameLabel(fits[0], l.name)) return { verdict: 'name_not_present' };
   return { verdict: 'verified', matchOffset: 0 };
 }
@@ -4004,7 +4474,7 @@ function maineLinesFor(url: string, text: string, lastName: string, fullName: st
   const out: string[] = [];
   for (const vote of meVotes(r.chamber)) {
     for (const name of r.groups[vote]) {
-      if (meFits(r.chamber, name, lastName, fullName)) out.push(formatMaineVoteLine({ ...r, name, vote }));
+      if (meFits(r, name, lastName, fullName)) out.push(formatMaineVoteLine({ ...r, name, vote }));
     }
   }
   return out.length === 1 ? out : [];
@@ -4033,7 +4503,7 @@ export function explainMaineVote(bodies: string[], url: string): MeVoteRecord | 
   const r = parseMaineVoteUrl(url);
   if (!r) return { refused: 'not a Maine vote address' };
   if (bodies.length !== maineDocs(r).length) return { refused: 'not the vote and its documents' };
-  try { return r.chamber === 'House' ? readMaineHouse(bodies[0], r) : readMaineSenate(bodies, r); } catch (e) { return { refused: e instanceof Error ? e.message : String(e) }; }
+  try { return r.recordDay ? readMaineRecord(bodies[0], r) : r.chamber === 'House' ? readMaineHouse(bodies[0], r) : readMaineSenate(bodies, r); } catch (e) { return { refused: e instanceof Error ? e.message : String(e) }; }
 }
 
 /** The vote an address names, read from the PUBINFO bill file and member list. Null when any check fails. */
@@ -4049,10 +4519,459 @@ export function explainCaliforniaVote(bodies: string[], url: string): CaVoteReco
   try { return readCalifornia(bodies, r); } catch (e) { return { refused: `the reader failed: ${e instanceof Error ? e.message : e}` }; }
 }
 
+// ── Hawaii: one bill page holds every vote of the bill ───────────────────────────────────────────────────────────────
+// www.capitol.hawaii.gov answers our reader 403 (a Cloudflare bot check, 2026-11-20). data.capitol.hawaii.gov serves the
+// same site with an open robots.txt (User-agent: * Allow: /; only *.axd is disallowed); the runner allowed reading it and
+// ruled that a vote is cited on www.capitol.hawaii.gov, the address a person opens, and read from the same path on the
+// data host (2026-11-21). The bill status page (/session/measure_indiv.aspx?billtype=HB&billnumber=2033&year=2026; a past
+// year redirects to /session/archives/measure_indiv_Archives.aspx with the same query) lists every action of the bill,
+// one table row each: day, chamber letter, status text. A floor vote is one row:
+//
+//   House:  "Passed Third Reading with none voting aye with reservations; Representative(s) Amato voting no (1) and
+//            Representative(s) Perruso excused (1).  Transmitted to Senate."
+//   Senate: "Report adopted; Passed Third Reading, as amended (SD 2). Ayes, 24; Aye(s) with reservations: none . Noes, 1
+//            (Senator(s) Awa). Excused, 0 (none).  Transmitted to House."
+//
+// Members who voted no, voted aye with reservations or were excused are named, by family name ("Lee, C.", "S. Chang",
+// "J.Keohokalole"); a member who voted aye is a count (the Senate) or nothing at all (the House). So the Ayes are the
+// chamber's members seated that day less the members named (runner, 2026-11-21: refused unless the numbers close). The
+// members come from the Legislature's member list for the year (/legislature/legislators.aspx, its year chosen by a form
+// post: statePostbackOf), which lists every member who sat that year with their district, and prints "Appointed
+// 01/12/2026" or "Term of Office Ended: 02/13/2026" on a member who joined or left during it. A vote is read only when:
+// the page is the bill and year asked for; exactly one row of that day and chamber is a floor vote of the kind the
+// address names; each district holds at most one member that day (a member with no date in a district where another
+// member left or joined that year may or may not have sat: they get no line, unless the page names them or the Senate's
+// printed Aye count settles it); every named label is exactly one seated member; each
+// printed count equals the members named under it; the Senate's printed Aye count (it includes the ayes with
+// reservations) equals the seated members less the noes and the excused; and the House's override count, where printed,
+// does too. A floor vote here is a third reading (passed or failed), a final reading (a conference draft, or agreeing to
+// the other chamber's amendments) and a veto override. A second reading, a report adopted and referred, a recommittal and
+// every committee vote are not read. The render prints no party (the member list prints one; it is never read):
+//
+//   Hawaii House vote of 2026-03-05 (2026), HB 2033, Third Reading.
+//   Question: Passed Third Reading
+//   Aye 49; Aye with reservations 0; No 1; Excused 1.
+//   Aye (49): David Alcos III; …
+//   Hawaii House vote of 2026-03-05 (2026), HB 2033 - Passed Third Reading: David Alcos III voted Aye.
+
+export const HI_VOTES = ['Aye', 'Aye with reservations', 'No', 'Excused'] as const;
+export type HiVote = (typeof HI_VOTES)[number];
+export const HI_KINDS = ['Third-Reading', 'Final-Reading', 'Veto-Override'] as const;
+export type HiKind = (typeof HI_KINDS)[number];
+const HI_CITE = 'https://www.capitol.hawaii.gov/session/measure_indiv.aspx';
+export const HI_DATA = 'https://data.capitol.hawaii.gov/';
+/** robots.txt states no Crawl-delay (2026-11-21): one request a second is ours. */
+const HI_GAP_MS = 1_000;
+const HI_SIZE: Record<Chamber, number> = { House: 51, Senate: 25 };
+const HI_TYPES = '(?:HB|SB|HCR|SCR|HR|SR|GM)';
+const HI_URL = new RegExp(`^https://www\\.capitol\\.hawaii\\.gov/session/measure_indiv\\.aspx\\?billtype=(${HI_TYPES})&billnumber=([1-9]\\d{0,4})&year=(20\\d{2})#(20\\d{2}-\\d{2}-\\d{2})-(House|Senate)-(${HI_KINDS.join('|')})$`);
+const HI_LIST = /^https:\/\/data\.capitol\.hawaii\.gov\/legislature\/legislators\.aspx\?chamber=([HS])&year=(20\d{2})$/;
+
+export interface HiVoteRef { state: 'HI'; stateName: 'Hawaii'; type: string; number: number; year: number; date: string; chamber: Chamber; kind: HiKind; bill: string }
+/** unplaced: members who may have sat (the list gives no date) and whom the page does not name: they get no line. */
+export interface HiVoteRecord { state: 'HI'; stateName: 'Hawaii'; chamber: Chamber; session: string; year: number; kind: HiKind; bill: string; question: string; date: string; groups: Record<HiVote, string[]>; unplaced: string[] }
+export interface HiVoteLine extends Omit<HiVoteRecord, 'groups' | 'year' | 'kind' | 'unplaced'> { name: string; vote: HiVote }
+
+export function parseHawaiiVoteUrl(url: string): HiVoteRef | null {
+  const m = HI_URL.exec(url.trim());
+  if (!m) return null;
+  const year = Number(m[3]);
+  // a bill carried into the second year of the two-year Legislature lists the first year's votes on its page of that
+  // year too (2018 SB 1037: the Senate's third reading of 2017-03-07). Such a vote is cited on the page of its own year,
+  // once: an address whose day is of another year is not one
+  if (Number(m[4].slice(0, 4)) !== year) return null;
+  return { state: 'HI', stateName: 'Hawaii', type: m[1], number: Number(m[2]), year, date: m[4], chamber: m[5] as Chamber, kind: m[6] as HiKind, bill: `${m[1]} ${Number(m[2])}` };
+}
+
+/** The address a vote is cited on: the bill's status page on www.capitol.hawaii.gov, the vote after a #. */
+export function hawaiiVoteUrl(type: string, number: number, year: number, date: string, chamber: Chamber, kind: HiKind): string {
+  return `${HI_CITE}?billtype=${type.toUpperCase()}&billnumber=${number}&year=${year}#${date}-${chamber}-${kind}`;
+}
+
+/** The bill's status page on the data host (the fetch tool's index, and the reader's first document). */
+export function hawaiiBillPageUrl(type: string, number: number, year: number): string {
+  return `${HI_DATA}session/measure_indiv.aspx?billtype=${type.toUpperCase()}&billnumber=${number}&year=${year}`;
+}
+
+/** The member list of one chamber and year: read by a form post (statePostbackOf). */
+export function hawaiiMemberListUrl(chamber: Chamber, year: number): string {
+  return `${HI_DATA}legislature/legislators.aspx?chamber=${chamber === 'House' ? 'H' : 'S'}&year=${year}`;
+}
+
+function hawaiiDocs(r: HiVoteRef): string[] {
+  return [hawaiiBillPageUrl(r.type, r.number, r.year), hawaiiMemberListUrl(r.chamber, r.year)];
+}
+
+/**
+ * A document that is read by an ASP.NET form post rather than a plain GET: `page` is fetched first, and `form` builds the
+ * post from its hidden fields. Hawaii's member list chooses its year this way and ignores a year in the address, so a
+ * plain GET of the address answers with the current year's list, which the reader refuses (it checks the year chosen).
+ */
+export interface StatePostback { page: string; form: (pageBody: string) => URLSearchParams }
+
+export function statePostbackOf(url: string): StatePostback | null {
+  const m = HI_LIST.exec(url.trim());
+  if (!m) return null;
+  const page = `${HI_DATA}legislature/legislators.aspx?chamber=${m[1]}`;
+  return {
+    page,
+    form(body: string): URLSearchParams {
+      const hidden = (name: string): string => {
+        const h = new RegExp(`<input[^>]*\\bname="${name}"[^>]*\\bvalue="([^"]*)"`, 'i').exec(body) ?? new RegExp(`<input[^>]*\\bid="${name}"[^>]*\\bvalue="([^"]*)"`, 'i').exec(body);
+        if (!h) throw new Error(`the member list form has no ${name}`);
+        return decodeEntities(h[1]);
+      };
+      if (!/name="ctl00\$MainContent\$DropDownListYear"/.test(body)) throw new Error('the member list has no year field');
+      return new URLSearchParams({
+        __EVENTTARGET: 'ctl00$MainContent$DropDownListYear', __EVENTARGUMENT: '', __VIEWSTATE: hidden('__VIEWSTATE'),
+        __VIEWSTATEGENERATOR: hidden('__VIEWSTATEGENERATOR'), __EVENTVALIDATION: hidden('__EVENTVALIDATION'), ctl00$MainContent$DropDownListYear: m[2],
+      });
+    },
+  };
+}
+
+const decodeEntities = (s: string): string => s
+  .replace(/&#(\d+);/g, (_, d: string) => String.fromCodePoint(Number(d)))
+  .replace(/&#x([0-9a-f]+);/gi, (_, h: string) => String.fromCodePoint(parseInt(h, 16)))
+  .replace(/&nbsp;/g, ' ').replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
+const hiText = (html: string): string => squash(decodeEntities(html.replace(/<[^>]+>/g, ' ')));
+const hiDay = (mdy: string): string | null => {
+  const m = /^(\d{1,2})\/(\d{1,2})\/(20\d{2})$/.exec(mdy.trim());
+  return m ? `${m[3]}-${m[1].padStart(2, '0')}-${m[2].padStart(2, '0')}` : null;
+};
+
+/** One row of the bill's status table. */
+export interface HiStatusRow { date: string; chamber: 'H' | 'S' | 'D'; text: string }
+
+/** Every status row of a bill page, in page order. */
+export function hawaiiStatusRows(html: string): HiStatusRow[] {
+  const out: HiStatusRow[] = [];
+  for (const tr of html.matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/gi)) {
+    const cells = [...tr[1].matchAll(/<td\b[^>]*>([\s\S]*?)<\/td>/gi)].map((c) => hiText(c[1]));
+    if (cells.length !== 3) continue;
+    const date = hiDay(cells[0]);
+    if (!date || !/^[HSD]$/.test(cells[1])) continue;
+    out.push({ date, chamber: cells[1] as 'H' | 'S' | 'D', text: cells[2] });
+  }
+  return out;
+}
+
+/** The bill and year a status page is of: from its title, and for the current year from its own text links. */
+export function hawaiiPageBill(html: string): { bill: string; year: number | null } | null {
+  const t = /<title>\s*Measure Status Details for ((?:HB|SB|HCR|SCR|HR|SR|GM) \d+)(?: \((20\d{2}) Archives\))?\s*<\/title>/i.exec(html);
+  if (!t) return null;
+  const bill = t[1].toUpperCase().replace(/\s+/, ' ');
+  if (t[2]) return { bill, year: Number(t[2]) };
+  const tag = bill.replace(' ', '');
+  const years = new Set([...html.matchAll(new RegExp(`/sessions?/session(20\\d{2})/bills/${tag}_`, 'gi'))].map((m) => Number(m[1])));
+  return { bill, year: years.size === 1 ? [...years][0] : null };
+}
+
+/** A floor vote's status text, read: its kind, the question as printed, the counts and the labels named. */
+export interface HiFloorLine {
+  kind: HiKind; passed: boolean; question: string;
+  /** The Senate's (and a House override's) printed Aye count, ayes with reservations included; null when none is printed. */
+  ayes: number | null;
+  named: { 'Aye with reservations': string[]; No: string[]; Excused: string[] };
+}
+
+const HI_FLOOR_KIND: [RegExp, HiKind, boolean][] = [
+  [/^(?:Report adopted;\s*)?Passed Third Reading\b/i, 'Third-Reading', true],
+  [/^(?:Report adopted;\s*)?Failed to pass Third Reading\b/i, 'Third-Reading', false],
+  [/^Passed Final Reading\b/i, 'Final-Reading', true],
+  [/^Failed to pass Final Reading\b/i, 'Final-Reading', false],
+  [/^Veto overridden\b/i, 'Veto-Override', true],
+];
+/** A row that records a vote (a tally or named members): a floor vote, or a motion the reader counts and does not read. */
+export function hawaiiRowHasVote(text: string): boolean {
+  return /\bvoting no \(\d+\)|\bAyes,\s*\d+|\d+\s+Aye\(s\)|\bwith \d+ Ayes\b/i.test(text);
+}
+
+/** A list of labels after "Senator(s)" or "Representative(s)", or none. Throws on any other form. */
+function hiNames(s: string, who: 'Senator' | 'Representative'): string[] {
+  const t = squash(s).replace(/\s*\.$/, '');
+  if (/^none$/i.test(t)) return [];
+  const m = new RegExp(`^${who}\\(s\\)\\s+(.+)$`).exec(t);
+  if (!m) throw new Error(`a list of names the reader cannot read: ${s}`);
+  const out: string[] = [];
+  for (const x of m[1].split(/\s*,\s*(?:and\s+)?|\s+and\s+/).map((y) => y.trim()).filter(Boolean)) {
+    // "Lee, C." is one label inside a comma list: a lone initial closes the label before it
+    if (/^[A-Z]\.?$/.test(x) && out.length) out[out.length - 1] += `, ${x.replace(/\.?$/, '.')}`; else out.push(x);
+  }
+  return out;
+}
+
+/**
+ * Read a floor vote's status text. Null when the row is not a floor vote on the bill (a second reading, a referral, a
+ * recommittal, a committee report). Throws when it is one and its tally is in a form the reader does not know.
+ */
+export function hawaiiFloorLine(text: string, chamber: Chamber): HiFloorLine | null {
+  const t = squash(text);
+  const k = HI_FLOOR_KIND.find(([re]) => re.test(t));
+  if (!k || !hawaiiRowHasVote(t)) return null;
+  const [, kind, passed] = k;
+  if (chamber === 'House') {
+    const ov = /^(.+?) with (\d+) Ayes; (\d+) Noes (none|Representative\(s\) [^;]+); and (\d+) Excused (none|Representative\(s\) .+?)\.?$/.exec(t);
+    if (ov && kind === 'Veto-Override') {
+      const no = hiNames(ov[4], 'Representative');
+      const ex = hiNames(ov[6], 'Representative');
+      if (no.length !== Number(ov[3]) || ex.length !== Number(ov[5])) throw new Error(`a count that is not the members named: ${t}`);
+      return { kind, passed, question: ov[1], ayes: Number(ov[2]), named: { 'Aye with reservations': [], No: no, Excused: ex } };
+    }
+    // the clause of ayes with reservations is left out on some votes (2017: "Passed Final Reading with none voting no (0) and ...")
+    const m = /^(.+?) with (?:(none|Representative\(s\) .+?) voting aye with reservations; )?(none|Representative\(s\) .+?) voting no \((\d+)\) and (none|Representative\(s\) .+?) excused \((\d+)\)\.(?:\s+Transmitted to Senate\.)?$/.exec(t);
+    if (!m) throw new Error(`a House floor vote the reader cannot read: ${t}`);
+    const res = hiNames(m[2] ?? 'none', 'Representative');
+    const no = hiNames(m[3], 'Representative');
+    const ex = hiNames(m[5], 'Representative');
+    if (no.length !== Number(m[4]) || ex.length !== Number(m[6])) throw new Error(`a count that is not the members named: ${t}`);
+    return { kind, passed, question: m[1].replace(/[;,]\s*$/, ''), ayes: null, named: { 'Aye with reservations': res, No: no, Excused: ex } };
+  }
+  const head = /^(.+?)[.:]?\s+(?:Ayes,\s*(\d+)|(\d+)\s+Aye\(s\))[;.]\s*(.*)$/.exec(t);
+  if (!head) throw new Error(`a Senate floor vote the reader cannot read: ${t}`);
+  // the clause of ayes with reservations is left out on some votes ("Ayes, 9. Noes, 16 (...)")
+  const rest = /^Aye\(s\) with reservations:/.test(head[4]) ? head[4].replace(/^Aye\(s\) with reservations:\s*/, '') : `none . ${head[4]}`;
+  const r = /^(none|Senator\(s\) .+?)\s*\.\s+(?=Noes,|\d+\s+No\(es\):)(.*)$/.exec(rest);
+  if (!r) throw new Error(`a Senate floor vote the reader cannot read: ${t}`);
+  const noM = /^(?:Noes,\s*(\d+)\s*\((none|Senator\(s\) [^)]*)\)|(\d+)\s+No\(es\):\s*(none|Senator\(s\) .+?))\s*\.\s+(?=Excused,|\d+\s+Excused:)(.*)$/.exec(r[2]);
+  if (!noM) throw new Error(`a Senate floor vote the reader cannot read: ${t}`);
+  const exM = /^(?:Excused,\s*(\d+)\s*\((none|Senator\(s\) [^)]*)\)|(\d+)\s+Excused:\s*(none|Senator\(s\) .+?))\s*\.(?:\s+Transmitted to House\.)?$/.exec(noM[5]);
+  if (!exM) throw new Error(`a Senate floor vote the reader cannot read: ${t}`);
+  const res = hiNames(r[1], 'Senator');
+  const no = hiNames(noM[2] ?? noM[4], 'Senator');
+  const ex = hiNames(exM[2] ?? exM[4], 'Senator');
+  if (no.length !== Number(noM[1] ?? noM[3]) || ex.length !== Number(exM[1] ?? exM[3])) throw new Error(`a count that is not the members named: ${t}`);
+  return { kind, passed, question: head[1].replace(/[;,.]\s*$/, ''), ayes: Number(head[2] ?? head[3]), named: { 'Aye with reservations': res, No: no, Excused: ex } };
+}
+
+/** One member card of the year's member list. `name` is printed "Family, Given"; the party after it is dropped. */
+export interface HiMember { name: string; family: string; given: string; district: number; from: string | null; to: string | null }
+
+const HI_SUFFIX = /^(?:jr|sr|ii|iii|iv)\.?$/i;
+
+/** "Alcos III, David" -> ["Alcos", "III", "David"]; "Ihara, Jr., Les" -> ["Ihara", "Jr.", "Les"]; "Richards, III, Herbert M. "Tim"". */
+function hiSplitName(printed: string): { family: string; suffix: string; given: string } | null {
+  const parts = squash(printed).split(/\s*,\s*/);
+  if (parts.length < 2) return null;
+  let family = parts[0];
+  let suffix = '';
+  const rest = parts.slice(1);
+  if (rest.length > 1 && HI_SUFFIX.test(rest[0])) suffix = rest.shift()!;
+  const fw = family.split(' ');
+  if (fw.length > 1 && HI_SUFFIX.test(fw[fw.length - 1])) { suffix = fw.pop()!; family = fw.join(' '); }
+  const given = rest.join(', ').trim();
+  return family && given ? { family, suffix, given } : null;
+}
+
+/** The member list of the chamber and year asked for. Throws when the page is of another year or chamber, or a card cannot be read. */
+export function hawaiiMembers(html: string, chamber: Chamber, year: number): HiMember[] {
+  const sel = /<select[^>]*name="ctl00\$MainContent\$DropDownListYear"[^>]*>([\s\S]*?)<\/select>/i.exec(html);
+  const chosen = sel ? /<option[^>]*selected="selected"[^>]*value="(\d{4})"/i.exec(sel[1]) : null;
+  if (!chosen || Number(chosen[1]) !== year) throw new Error(`the member list is of ${chosen?.[1] ?? 'no year'}, not ${year}`);
+  const body = html.replace(/<script[\s\S]*?<\/script>/gi, '');
+  const heads = [...body.matchAll(/<h2[^>]*>\s*<strong>([\s\S]*?)<\/strong>\s*<\/h2>/gi)];
+  const out: HiMember[] = [];
+  for (const [i, h] of heads.entries()) {
+    const seg = body.slice(h.index! + h[0].length, i + 1 < heads.length ? heads[i + 1].index : body.length);
+    const head = hiText(h[1]);
+    const nm = /^(.+?)\s*\([A-Z]{1,3}\)$/.exec(head); // the party letter in brackets is dropped, never read
+    if (!nm) throw new Error(`a member card the reader cannot read: ${head}`);
+    const txt = hiText(seg);
+    const d = /\b(House|Senate) District (\d+)\b/.exec(txt);
+    if (!d) throw new Error(`a member card with no district: ${nm[1]}`);
+    if (d[1] !== chamber) throw new Error(`the member list holds a ${d[1]} member (${nm[1]}): it is not the ${chamber}'s`);
+    const sp = hiSplitName(nm[1]);
+    if (!sp) throw new Error(`a member name the reader cannot read: ${nm[1]}`);
+    const from = /\bAppointed:?\s*(\d{1,2}\/\d{1,2}\/20\d{2})/.exec(txt);
+    const to = /\bTerm of Office Ended:?\s*(\d{1,2}\/\d{1,2}\/20\d{2})/.exec(txt);
+    const name = [sp.given, sp.family, sp.suffix].filter(Boolean).join(' ');
+    out.push({ name, family: sp.family, given: sp.given, district: Number(d[2]), from: from ? hiDay(from[1]) : null, to: to ? hiDay(to[1]) : null });
+  }
+  if (!out.length) throw new Error('the member list holds no member');
+  return out;
+}
+
+/**
+ * The members seated on a day. The list prints "Appointed" on some members who joined during the year and "Term of Office
+ * Ended" on members who left, so a member's start is often unknown. A member with a start sits from it to their end (or
+ * the year's end). A member with no start sits from the year's start, unless another member of the district left before
+ * this one's end: then this one came after, on a day the list does not give, so on a day after the other left they are
+ * `uncertain` (they may or may not have been seated yet), and on a day before it they are not seated. Measured: 2023's
+ * House prints "Term of Office Ended: 01/02/2023" for Tokioka and nothing for his successor Evslin; 2024's Senate prints
+ * an end for both members of district 22, Shimabukuro (05/31/2024) and her successor Crabbe (11/05/2024).
+ * Throws when a district holds two members on the day, or two members with no date at all.
+ */
+export function hawaiiSeated(members: HiMember[], day: string): { seated: HiMember[]; uncertain: HiMember[] } {
+  const byDistrict = new Map<number, HiMember[]>();
+  for (const m of members) byDistrict.set(m.district, [...(byDistrict.get(m.district) ?? []), m]);
+  const seated: HiMember[] = [];
+  const uncertain: HiMember[] = [];
+  for (const [d, ms] of byDistrict) {
+    if (ms.filter((m) => !m.from && !m.to).length > 1) throw new Error(`district ${d} has ${ms.filter((m) => !m.from && !m.to).length} members with no dates`);
+    const sure: HiMember[] = [];
+    const maybe: HiMember[] = [];
+    for (const m of ms) {
+      if (m.to && day > m.to) continue;
+      if (m.from) { if (m.from <= day) sure.push(m); continue; }
+      // the latest end, before this member's own, of another member of the district: this member came after it
+      const before = ms.filter((o) => o !== m && o.to && (!m.to || o.to < m.to)).map((o) => o.to!).sort().pop();
+      if (!before) sure.push(m); else if (day > before) maybe.push(m);
+    }
+    if (sure.length > 1) throw new Error(`district ${d} has two members on ${day}`);
+    if (sure.length) seated.push(sure[0]); else uncertain.push(...maybe);
+  }
+  return { seated, uncertain };
+}
+
+/**
+ * The seated member a printed label names: "Amato", "Lee, C.", "S. Chang", "J.Keohokalole", "Keohokapu-Lee Loy". The
+ * family name must be the member's, and a printed initial the first letter of their given name. Null unless exactly one
+ * member fits.
+ */
+export function hawaiiLabelMember(label: string, seated: HiMember[]): HiMember | null {
+  const l = squash(label);
+  let family = l;
+  let initial = '';
+  const after = /^(.+?),\s*([A-Z])\.?$/.exec(l);
+  const before = /^([A-Z])\.\s*(.+)$/.exec(l);
+  if (after) { family = after[1]; initial = after[2]; } else if (before) { initial = before[1]; family = before[2]; }
+  const fits = seated.filter((m) => fold(m.family) === fold(family) && (!initial || fold(m.given).startsWith(initial.toLowerCase())));
+  return fits.length === 1 ? fits[0] : null;
+}
+
+/** The vote, or why it was refused (the first check that failed). */
+function readHawaii(bodies: string[], r: HiVoteRef): HiVoteRecord | { refused: string } {
+  const fail = (refused: string): { refused: string } => ({ refused });
+  if (bodies.length !== 2) return fail('not a bill page and a member list');
+  const page = hawaiiPageBill(bodies[0]);
+  if (!page) return fail('the page is not a bill status page');
+  if (page.bill !== r.bill) return fail(`the page is for ${page.bill}, not ${r.bill}`);
+  if (page.year !== r.year) return fail(`the page is of ${page.year ?? 'no year it names'}, not ${r.year}`);
+  const letter = r.chamber === 'House' ? 'H' : 'S';
+  const hits: { row: HiStatusRow; line: HiFloorLine }[] = [];
+  for (const row of hawaiiStatusRows(bodies[0])) {
+    if (row.date !== r.date || row.chamber !== letter) continue;
+    const line = hawaiiFloorLine(row.text, r.chamber);
+    if (line && line.kind === r.kind) hits.push({ row, line });
+  }
+  if (hits.length !== 1) return fail(`the page holds ${hits.length} ${r.chamber} ${r.kind.replace('-', ' ')} votes on ${r.date}`);
+  const { line } = hits[0];
+  const { seated, uncertain } = hawaiiSeated(hawaiiMembers(bodies[1], r.chamber, r.year), r.date);
+  if (seated.length > HI_SIZE[r.chamber]) return fail('more members than the chamber has');
+  const named = new Map<HiMember, HiVote>();
+  for (const k of ['Aye with reservations', 'No', 'Excused'] as const) {
+    for (const label of line.named[k]) {
+      // a member the list does not date is placed when the page names them: they sat that day
+      const m = hawaiiLabelMember(label, [...seated, ...uncertain]);
+      if (!m) return fail(`"${label}" is not exactly one member seated on ${r.date}`);
+      if (named.has(m)) return fail(`${m.name} is named twice`);
+      named.set(m, k);
+    }
+  }
+  const sitting = [...seated, ...uncertain.filter((m) => named.has(m))];
+  let unplaced = uncertain.filter((m) => !named.has(m));
+  const groups = Object.fromEntries(HI_VOTES.map((k) => [k, [] as string[]])) as Record<HiVote, string[]>;
+  for (const m of sitting) groups[named.get(m) ?? 'Aye'].push(m.name);
+  let ayes = groups.Aye.length + groups['Aye with reservations'].length;
+  if (line.ayes !== null && unplaced.length && line.ayes === ayes + unplaced.length) {
+    // the printed count settles it: the undated members sat, and voted aye
+    groups.Aye.push(...unplaced.map((m) => m.name));
+    ayes += unplaced.length;
+    unplaced = [];
+  } else if (line.ayes !== null) unplaced = [];
+  if (sitting.length + (line.ayes !== null ? 0 : unplaced.length) > HI_SIZE[r.chamber]) return fail('more members than the chamber has');
+  for (const k of HI_VOTES) groups[k].sort((a, b) => a.localeCompare(b));
+  if (line.ayes !== null && line.ayes !== ayes) return fail(`the page prints ${line.ayes} Ayes and the members seated less those named are ${ayes}`);
+  const names = HI_VOTES.flatMap((k) => groups[k]).map(fold);
+  if (new Set(names).size !== names.length) return fail('two members render as one name');
+  return { state: 'HI', stateName: 'Hawaii', chamber: r.chamber, session: String(r.year), year: r.year, kind: r.kind, bill: r.bill, question: line.question, date: r.date, groups, unplaced: unplaced.map((m) => m.name) };
+}
+
+const HI_SAID: Record<HiVote, string> = { Aye: 'voted Aye', 'Aye with reservations': 'voted Aye with reservations', No: 'voted No', Excused: 'was excused' };
+
+export function renderHawaiiVote(v: HiVoteRecord): string {
+  return [
+    `Hawaii ${v.chamber} vote of ${v.date} (${v.session}), ${v.bill}, ${v.kind.replace('-', ' ')}.`,
+    `Question: ${v.question}`,
+    HI_VOTES.map((k) => `${k} ${v.groups[k].length}`).join('; ') + '.',
+    ...HI_VOTES.map((k) => `${k} (${v.groups[k].length}): ${v.groups[k].join('; ')}`.trim()),
+  ].join('\n');
+}
+
+const HI_RENDER_HEAD = /^Hawaii (House|Senate) vote of (\d{4}-\d{2}-\d{2}) \((20\d{2})\), ([A-Z]{2,3} \d{1,5}), (Third Reading|Final Reading|Veto Override)\.$/;
+
+function parseHawaiiRender(text: string, url: string): Omit<HiVoteRecord, 'year' | 'unplaced'> | null {
+  const r = parseHawaiiVoteUrl(url);
+  const rows = text.split('\n');
+  const h = HI_RENDER_HEAD.exec(rows[0] ?? '');
+  const q = /^Question: (.+)$/.exec(rows[1] ?? '');
+  if (!r || !h || !q || rows.length !== 3 + HI_VOTES.length) return null;
+  if (h[1] !== r.chamber || h[2] !== r.date || Number(h[3]) !== r.year || h[4] !== r.bill || h[5] !== r.kind.replace('-', ' ')) return null;
+  const groups = {} as Record<HiVote, string[]>;
+  for (const [i, v] of HI_VOTES.entries()) {
+    const m = /^([A-Za-z ]+) \((\d+)\):(.*)$/.exec(rows[3 + i]);
+    if (!m || m[1] !== v) return null;
+    groups[v] = m[3].split(';').map((s) => s.trim()).filter(Boolean);
+    if (groups[v].length !== Number(m[2])) return null;
+  }
+  if (rows[2] !== HI_VOTES.map((v) => `${v} ${groups[v].length}`).join('; ') + '.') return null;
+  return { state: 'HI', stateName: 'Hawaii', chamber: r.chamber, session: String(r.year), kind: r.kind, bill: r.bill, date: r.date, question: q[1], groups };
+}
+
+const HI_LINE = /^Hawaii (House|Senate) vote of (\d{4}-\d{2}-\d{2}) \((20\d{2})\), ([A-Z]{2,3} \d{1,5}) - (.+): (.+?) (voted Aye with reservations|voted Aye|voted No|was excused)\.$/;
+
+export function formatHawaiiVoteLine(l: HiVoteLine): string {
+  return `Hawaii ${l.chamber} vote of ${l.date} (${l.session}), ${l.bill} - ${l.question}: ${l.name} ${HI_SAID[l.vote]}.`;
+}
+
+function parseHawaiiLine(text: string): HiVoteLine | null {
+  const m = HI_LINE.exec(text.trim());
+  const vote = m ? HI_VOTES.find((v) => HI_SAID[v] === m[7]) : undefined;
+  if (!m || !vote) return null;
+  return { state: 'HI', stateName: 'Hawaii', chamber: m[1] as Chamber, date: m[2], session: m[3], bill: m[4], question: m[5], name: m[6].trim(), vote };
+}
+
+function verifyHawaiiLine(line: string, url: string, text: string, lastName: string, fullName: string): SnippetVerdict {
+  const l = parseHawaiiLine(line);
+  const r = parseHawaiiRender(text, url);
+  if (!l || !r) return { verdict: 'snippet_not_found' };
+  if (l.chamber !== r.chamber || l.session !== r.session || l.bill !== r.bill || l.date !== r.date) return { verdict: 'snippet_not_found' };
+  if (normalizeText(l.question) !== normalizeText(r.question)) return { verdict: 'snippet_not_found' };
+  if (!r.groups[l.vote].some((n) => sameLabel(n, l.name))) return { verdict: 'snippet_not_found' };
+  const fits = HI_VOTES.flatMap((v) => r.groups[v]).filter((n) => fullNameLabelFits(n, lastName, fullName));
+  if (fits.length !== 1 || !sameLabel(fits[0], l.name)) return { verdict: 'name_not_present' };
+  return { verdict: 'verified', matchOffset: 0 };
+}
+
+function hawaiiLinesFor(url: string, text: string, lastName: string, fullName: string): string[] {
+  const r = parseHawaiiRender(text, url);
+  if (!r) return [];
+  const out: string[] = [];
+  for (const vote of HI_VOTES) {
+    for (const name of r.groups[vote]) {
+      if (fullNameLabelFits(name, lastName, fullName)) out.push(formatHawaiiVoteLine({ ...r, name, vote }));
+    }
+  }
+  return out.length === 1 ? out : [];
+}
+
+/** The vote an address names, read from the bill page and the year's member list. Null when any check fails. */
+export function readHawaiiVote(bodies: string[], url: string): HiVoteRecord | null {
+  const v = explainHawaiiVote(bodies, url);
+  return 'refused' in v ? null : v;
+}
+
+/** As readHawaiiVote, with the reason a vote is refused: for the fetch tool's report and the tests. */
+export function explainHawaiiVote(bodies: string[], url: string): HiVoteRecord | { refused: string } {
+  const r = parseHawaiiVoteUrl(url);
+  if (!r) return { refused: 'not a Hawaii vote address' };
+  try { return readHawaii(bodies, r); } catch (e) { return { refused: `the reader failed: ${e instanceof Error ? e.message : e}` }; }
+}
+
 /** How a fetched PDF reaches its reader: Maryland's and Minnesota's as cells (pdfCellsBody), every other state's as lines (pdfLinesBody). */
 export function pdfBodyFor(url: string, items: { page: number; x: number; y: number; str: string; dir?: number }[]): string {
   // Maine's marks are paired with their members by position, so its reader gets every run with its place (pdfItemsBody)
-  if (/^https:\/\/legislature\.maine\.gov\/(?:house\/Repository\/Documents\/\d+\/RollCalls\/|uploads\/visual_edit\/roll-call-)/i.test(url.trim())) return pdfItemsBody(items);
+  if (/^https:\/\/legislature\.maine\.gov\/(?:house\/Repository\/Documents\/\d+\/RollCalls\/|uploads\/visual_edit\/roll-call-)|^https:\/\/lldc\.mainelegislature\.org\/Open\/LegRec\//i.test(url.trim())) return pdfItemsBody(items);
   return /^https:\/\/mgaleg\.maryland\.gov\/20\d{2}RS\/votes\/|^https:\/\/www\.mnsenate\.gov\/journals\//i.test(url.trim()) ? pdfCellsBody(items) : pdfLinesBody(items);
 }
 
@@ -4082,11 +5001,12 @@ export function stateRollCallMinGapMs(url: string): number {
   if (parseOregonVoteUrl(url)) return OR_GAP_MS;
   if (parseMaineVoteUrl(url)) return ME_GAP_MS;
   if (parseCaliforniaVoteUrl(url)) return CA_GAP_MS;
+  if (parseHawaiiVoteUrl(url)) return HI_GAP_MS;
   return formatOf(url)?.f.minGapMs ?? 0;
 }
 
 export function isStateRollCallUrl(url: string): boolean {
-  return formatOf(url) !== null || parseOhioVoteUrl(url) !== null || parseSouthDakotaVoteUrl(url) !== null || parseMississippiVoteUrl(url) !== null || parseMarylandVoteUrl(url) !== null || parseKansasVoteUrl(url) !== null || parseColoradoVoteUrl(url) !== null || parseNorthDakotaVoteUrl(url) !== null || parseMinnesotaVoteUrl(url) !== null || parseNevadaVoteUrl(url) !== null || parseOregonVoteUrl(url) !== null || parseMaineVoteUrl(url) !== null || parseCaliforniaVoteUrl(url) !== null;
+  return formatOf(url) !== null || parseOhioVoteUrl(url) !== null || parseSouthDakotaVoteUrl(url) !== null || parseMississippiVoteUrl(url) !== null || parseMarylandVoteUrl(url) !== null || parseKansasVoteUrl(url) !== null || parseColoradoVoteUrl(url) !== null || parseNorthDakotaVoteUrl(url) !== null || parseMinnesotaVoteUrl(url) !== null || parseNevadaVoteUrl(url) !== null || parseOregonVoteUrl(url) !== null || parseMaineVoteUrl(url) !== null || parseCaliforniaVoteUrl(url) !== null || parseHawaiiVoteUrl(url) !== null;
 }
 
 /**
@@ -4118,6 +5038,8 @@ export function stateRollCallDocs(url: string): string[] | null {
   if (me) return maineDocs(me);
   const ca = parseCaliforniaVoteUrl(url);
   if (ca) return californiaDocs(ca);
+  const hi = parseHawaiiVoteUrl(url);
+  if (hi) return hawaiiDocs(hi);
   return formatOf(url) ? [url.trim()] : null;
 }
 
@@ -4176,6 +5098,10 @@ export function readStateRollCallDocs(bodies: string[], url: string): string | n
   if (parseCaliforniaVoteUrl(url)) {
     const v = readCaliforniaVote(bodies, url);
     return v ? renderCaliforniaVote(v) : null;
+  }
+  if (parseHawaiiVoteUrl(url)) {
+    const v = readHawaiiVote(bodies, url);
+    return v ? renderHawaiiVote(v) : null;
   }
   if (bodies.length !== 1) return null;
   const r = readStateRollCallHtml(bodies[0], url);
@@ -4258,10 +5184,10 @@ export function readStateRollCallRecord(bodies: string[], url: string): StateRol
   }
   if (parseMaineVoteUrl(url)) {
     // Maine: House members by the label the PDF prints ("Abdi, M.H."), Senate members by their full names from the Senate's
-    // member list (a surname no member or two fit, as printed). Not voting, absent, excused and restricted are one group here.
+    // member list (a surname no member or two fit, as printed). Not voting, absent, excused, restricted and paired are one group here.
     const v = readMaineVote(bodies, url);
     return v ? { state: v.state, stateName: v.stateName, chamber: v.chamber, session: v.session, rollNum: v.rollNum, bill: v.bill, question: v.question,
-      date: v.date, groups: { Yea: v.groups.Yea, Nay: v.groups.Nay, 'Absent or not voting': meVotes(v.chamber).filter((k) => k !== 'Yea' && k !== 'Nay').flatMap((k) => v.groups[k]) } } : null;
+      date: v.date, groups: { Yea: v.groups.Yea, Nay: v.groups.Nay, 'Absent or not voting': [...meVotes(v.chamber).filter((k) => k !== 'Yea' && k !== 'Nay').flatMap((k) => v.groups[k]), ...(v.groups.Paired ?? [])] } } : null;
   }
   if (parseCaliforniaVoteUrl(url)) {
     // California: members by the names the session's member list gives their labels (a label the list does not hold, as
@@ -4269,6 +5195,11 @@ export function readStateRollCallRecord(bodies: string[], url: string): StateRol
     const v = readCaliforniaVote(bodies, url);
     return v ? { state: v.state, stateName: v.stateName, chamber: v.chamber, session: v.session, rollNum: Number(v.seq), bill: v.bill, question: v.question,
       date: v.date, groups: { Yea: v.groups.Aye, Nay: v.groups.No, 'Absent or not voting': v.groups['No vote recorded'] } } : null;
+  }
+  if (parseHawaiiVoteUrl(url)) {
+    const v = readHawaiiVote(bodies, url);
+    return v ? { state: v.state, stateName: v.stateName, chamber: v.chamber, session: v.session, rollNum: 0, bill: v.bill, question: v.question,
+      date: v.date, groups: { Yea: [...v.groups.Aye, ...v.groups['Aye with reservations']], Nay: v.groups.No, 'Absent or not voting': v.groups.Excused } } : null;
   }
   return bodies.length === 1 ? readStateRollCallHtml(bodies[0], url) : null;
 }
@@ -4294,7 +5225,8 @@ export function renderStateRollCall(r: StateRollCall): string {
 
 const RENDER_HEAD = /^(.+) (House|Senate) roll call (\d+) \(([A-Za-z0-9]+)\), (\d{4}-\d{2}-\d{2})\.$/;
 
-export function parseStateRollCallRender(text: string, url: string): StateRollCall | OhioVoteRecord | Omit<SdVoteRecord, 'unique'> | Omit<MsVoteRecord, 'billType' | 'billNum'> | MdVoteRecord | KsVoteRecord | CoVoteRecord | NdVoteRecord | MnVoteRecord | NvVoteRecord | Omit<OrVoteRecord, 'codes'> | Omit<CaVoteRecord, 'labels'> | MeVoteRecord | null {
+export function parseStateRollCallRender(text: string, url: string): StateRollCall | OhioVoteRecord | Omit<SdVoteRecord, 'unique'> | Omit<MsVoteRecord, 'billType' | 'billNum'> | MdVoteRecord | KsVoteRecord | CoVoteRecord | NdVoteRecord | MnVoteRecord | NvVoteRecord | Omit<OrVoteRecord, 'codes'> | Omit<CaVoteRecord, 'labels'> | MeVoteRecord | Omit<HiVoteRecord, 'year' | 'unplaced'> | null {
+  if (parseHawaiiVoteUrl(url)) return parseHawaiiRender(text, url);
   if (parseMaineVoteUrl(url)) return parseMaineRender(text, url);
   if (parseCaliforniaVoteUrl(url)) return parseCaliforniaRender(text, url);
   if (parseOregonVoteUrl(url)) return parseOregonRender(text, url);
@@ -4335,8 +5267,8 @@ export function formatStateRollCallLine(l: StateRollCallLine): string {
   return `${l.stateName} ${l.chamber} roll call ${l.rollNum} (${l.session}), ${l.bill} - ${l.question} (${l.date}): ${l.name} ${SAID[l.vote]}.`;
 }
 
-export function parseStateRollCallLine(text: string): StateRollCallLine | OhioVoteLine | SdVoteLine | MsVoteLine | MdVoteLine | KsVoteLine | CoVoteLine | NdVoteLine | MnVoteLine | NvVoteLine | OrVoteLine | CaVoteLine | MeVoteLine | null {
-  return parseUtahLine(text) ?? parseOhioLine(text) ?? parseSouthDakotaLine(text) ?? parseMississippiLine(text) ?? parseMarylandLine(text) ?? parseKansasLine(text) ?? parseColoradoLine(text) ?? parseNorthDakotaLine(text) ?? parseMinnesotaLine(text) ?? parseNevadaLine(text) ?? parseOregonLine(text) ?? parseCaliforniaLine(text) ?? parseMaineLine(text);
+export function parseStateRollCallLine(text: string): StateRollCallLine | OhioVoteLine | SdVoteLine | MsVoteLine | MdVoteLine | KsVoteLine | CoVoteLine | NdVoteLine | MnVoteLine | NvVoteLine | OrVoteLine | CaVoteLine | MeVoteLine | HiVoteLine | null {
+  return parseUtahLine(text) ?? parseOhioLine(text) ?? parseSouthDakotaLine(text) ?? parseMississippiLine(text) ?? parseMarylandLine(text) ?? parseKansasLine(text) ?? parseColoradoLine(text) ?? parseNorthDakotaLine(text) ?? parseMinnesotaLine(text) ?? parseNevadaLine(text) ?? parseOregonLine(text) ?? parseCaliforniaLine(text) ?? parseMaineLine(text) ?? parseHawaiiLine(text);
 }
 
 function parseUtahLine(text: string): StateRollCallLine | null {
@@ -4426,6 +5358,7 @@ function verifyOneName(line: string, url: string, text: string, lastName: string
   if (parseOregonVoteUrl(url)) return verifyOregonLine(line, url, text, lastName, fullName);
   if (parseMaineVoteUrl(url)) return verifyMaineLine(line, url, text, lastName, fullName);
   if (parseCaliforniaVoteUrl(url)) return verifyCaliforniaLine(line, url, text, lastName, fullName);
+  if (parseHawaiiVoteUrl(url)) return verifyHawaiiLine(line, url, text, lastName, fullName);
   const l = parseUtahLine(line);
   const r = parseUtahRender(text, url);
   if (!l || !r) return { verdict: 'snippet_not_found' };
@@ -4459,6 +5392,7 @@ function linesForOneName(url: string, text: string, lastName: string, fullName: 
   if (parseOregonVoteUrl(url)) return oregonLinesFor(url, text, lastName, fullName);
   if (parseMaineVoteUrl(url)) return maineLinesFor(url, text, lastName, fullName);
   if (parseCaliforniaVoteUrl(url)) return californiaLinesFor(url, text, lastName, fullName);
+  if (parseHawaiiVoteUrl(url)) return hawaiiLinesFor(url, text, lastName, fullName);
   const r = parseUtahRender(text, url);
   if (!r) return [];
   const out: string[] = [];

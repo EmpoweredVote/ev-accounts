@@ -1,0 +1,182 @@
+{
+  "fips": "18183",
+  "county": "Whitley",
+  "read": "2026-11-28",
+  "website": "https://www.whitleycounty.in.gov",
+  "sources": {
+    "commissioners": "whitleycounty.in.gov/commissioners: \"Commissioner / Theresa Baysinger / 01/01/25-12/31/28 / District 3: Jefferson, Smith & Union Townships\", \"Commissioner / Rob Schuman / 01/01/23-12/31/26 / District 2: Columbia, Thorncreek & Washington Townships\", \"Commissioner / Stacey Petrovas / 10/14/25-12/31/28 / District 1: Cleveland, Etna-Troy, Richland Townships\"",
+    "council": "whitleycounty.in.gov/council: \"John Barrett / Member, District 1\", \"Thomas Warner / Member, District 4\", \"Kim Wheeler / Member, District 2\", \"Joan Western / Member, District / At-Large\", \"Timothy Longenbaugh / Member, District / At-Large\", \"Nicholas Brewer / Vice-President, District 3\", \"Thor Hodges / President, District / At-Large\"",
+    "office": "the office's own page, whitleycounty.in.gov/department/index.php?structureid=<n>, which names the officeholder",
+    "directory": "whitleycounty.in.gov/egov/apps/staff/directory.egov?structureid=<n> (Name / Title / Department): \"Deakins, Tiffany / Auditor / Auditor\", \"Doolittle, Cindy / Clerk of Courts / Clerk of Courts\", \"Spencer, Jason / Sheriff / Sheriff's Department / Jail\", \"Drew, Dane / County Surveyor / Engineer / Surveyor\"",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"82nd Judicial Circuit ( Whitley County) / Prosecutor: Daniel J. Sigler, Jr.\""
+  },
+  "seats": [
+    {
+      "kind": "commissioner",
+      "district": "1",
+      "holder": "Stacey Petrovas",
+      "how": "appointed",
+      "src": "commissioners",
+      "quote": "the commissioners page lists \"Commissioner / Stacey Petrovas / 10/14/25-12/31/28 / District 1: Cleveland, Etna-Troy, Richland Townships\"; Chad Banks won the seat in 2024, so Petrovas came in by party caucus (reason not stated)",
+      "start": "2025-10-14",
+      "start_quote": "Stacey Petrovas / 10/14/25-12/31/28"
+    },
+    {
+      "kind": "commissioner",
+      "district": "2",
+      "holder": "Rob Schuman",
+      "src": "commissioners"
+    },
+    {
+      "kind": "commissioner",
+      "district": "3",
+      "holder": "Theresa Baysinger",
+      "alt": [
+        "Theresa (Green) Baysinger"
+      ],
+      "src": "commissioners"
+    },
+    {
+      "kind": "council",
+      "district": "1",
+      "holder": "John Barrett",
+      "alt": [
+        "John M Barrett"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "2",
+      "holder": "Kim Wheeler",
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "3",
+      "holder": "Nicholas Brewer",
+      "alt": [
+        "Nick Brewer"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "4",
+      "holder": "Thomas Warner",
+      "alt": [
+        "Thomas L Warner"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Joan Western",
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Timothy Longenbaugh",
+      "alt": [
+        "Tim Longenbaugh"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Thor Hodges",
+      "alt": [
+        "Thor Allan Hodges"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "auditor",
+      "holder": "Tiffany Deakins",
+      "src": "directory",
+      "quote": "directory.egov?structureid=5: \"Deakins, Tiffany / Auditor / Auditor\""
+    },
+    {
+      "kind": "clerk",
+      "holder": "Cindy Doolittle",
+      "alt": [
+        "Cindy (Auer) Doolittle"
+      ],
+      "src": "directory",
+      "quote": "directory.egov?structureid=29: \"Doolittle, Cindy / Clerk of Courts / Clerk of Courts\""
+    },
+    {
+      "kind": "recorder",
+      "holder": "Rosemary Brown",
+      "src": "office",
+      "quote": "structureid=8: \"Rosemary Brown\""
+    },
+    {
+      "kind": "treasurer",
+      "holder": "Kay Gatton",
+      "src": "office",
+      "quote": "structureid=11: \"Kay Gatton - Treasurer\""
+    },
+    {
+      "kind": "sheriff",
+      "holder": "Jason Spencer",
+      "src": "directory",
+      "quote": "directory.egov?structureid=9: \"Spencer, Jason / Sheriff / Sheriff's Department / Jail\""
+    },
+    {
+      "kind": "coroner",
+      "holder": "Scott Smith",
+      "src": "office",
+      "quote": "structureid=6 (Coroner): \"Scott Smith\""
+    },
+    {
+      "kind": "surveyor",
+      "holder": "Dane Drew",
+      "src": "directory",
+      "quote": "directory.egov?structureid=14: \"Drew, Dane / County Surveyor / Engineer / Surveyor\""
+    },
+    {
+      "kind": "assessor",
+      "holder": "Kim Erdly",
+      "alt": [
+        "Kimberly K Erdly"
+      ],
+      "src": "office",
+      "quote": "structureid=4 (Assessor): \"Kim Erdly\""
+    },
+    {
+      "kind": "prosecutor",
+      "holder": "Daniel J. Sigler, Jr.",
+      "alt": [
+        "Daniel John Sigler, Jr. (D.J.)",
+        "D.J. Sigler"
+      ],
+      "src": "prosecutor"
+    }
+  ],
+  "namesakes": [
+    {
+      "name": "Scott E Smith",
+      "id": "4e663791-4b3a-4df3-8cd1-aff5a133d100",
+      "why": "Polk Township (Monroe County IN) board member, not the Whitley County official"
+    },
+    {
+      "name": "Scott Smith",
+      "id": "bcd556db-a139-4b87-8887-a1bad73726ea",
+      "why": "City of Murphy TX council member, not the Whitley County IN official"
+    },
+    {
+      "name": "John Barrett",
+      "id": "ecddb344-846b-4b7d-b712-3a7db8b47ef6",
+      "why": "Massachusetts State Representative, not the Whitley County IN official"
+    },
+    {
+      "name": "Rosemary M. Brown",
+      "id": "7eed0b57-d81b-4711-a327-6230ed3e48e8",
+      "why": "Pennsylvania State Senator, not the Whitley County IN official"
+    }
+  ]
+}

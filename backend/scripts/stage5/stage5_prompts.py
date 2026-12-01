@@ -5,6 +5,7 @@ usage: python3 -I scripts/stage5/stage5_prompts.py search-briefs --profile <json
                                                     [--round 2] [--note-file <md>] [--worktree <dir>] [--date YYYY-MM-DD]
        python3 -I scripts/stage5/stage5_prompts.py bill-table --profile <json> --state xx --state-name <Name> --bills <file>
                                                     [--parts 3] [--note-file <md>] [--worktree <dir>]
+       python3 -I scripts/stage5/stage5_prompts.py triage --profile <json> --state xx --state-name <Name> [--note-file <md>] [--worktree <dir>]
        python3 -I scripts/stage5/stage5_prompts.py quote-check --profile <json> --batch <dir> --dry-run <file> [--per 20]
        python3 -I scripts/stage5/stage5_prompts.py coder-jobs --briefs <dir> --name <prefix> --wave <dir>
 
@@ -14,6 +15,7 @@ Everything about the topic comes from its profile (templates/stage5-topic-profil
 search-briefs  one brief per id in --ids (a file of ids, or a TSV with a politician_id column) that has no search file
                yet, from templates/BRIEF-stage5-find.md. Each agent writes <stage5>/<xx>/find/<id>.json, so an import
                reads one state only. Briefs go to <stage5>/<xx>/briefs/, jobs to <stage5>/waves/<xx>-search/jobs.tsv
+               A level-'local' person is searched with the profile's search.local_subjects when it has them (spec 2026-11-22 §8).
                Without --note-file the note is the legislature profile's `search_note` (legislature.py), if any.
                (--round 2: <xx>-search-2, agents named find2-<id>, files in <xx>/find-2/ so the second import reads only them). --note-file adds the state's own note under what
                is on file (for example "sponsorships come from the bulk bill data: skip the legislature's lists").
@@ -21,6 +23,12 @@ bill-table     splits --bills (a JSON list, a JSON object with "kept", or one id
                templates/stage5-bill-table-prompt.md, each writing <stage5>/bill-table-<xx>.part<k>.json; jobs in
                <stage5>/waves/<xx>-billtable/. The rulings given are the `{all}` sections and this state's own.
                --note-file, or else the legislature profile's `bill_table_note`, is added as the state's notes.
+triage         the sponsor-cover title triage (card A, step A2): one Opus prompt from
+               templates/stage5-sponsor-triage-prompt.md, in <stage5>/waves/<xx>-triage/, reading
+               <stage5>/sponsor-candidates-<xx>.json and writing <stage5>/sponsor-triage-<xx>.json. What a bill must do
+               to matter, and the kinds that can carry no position, are the profile's "triage" (two sentences per
+               topic). --note-file, or else the legislature profile's `triage_note`, is added as the state's notes.
+               Until 2026-11-21 each state copied the state before's filled prompt and reworded it by hand.
 quote-check    reads the dry run's "finding <id>…: no quote check" lines, writes <batch>/qc/to-check.json, one prompt
                per --per findings from templates/stage5-quote-check-prompt.md, and <batch>/qc/jobs.tsv. Validate
                the answers with quote-check-validate.ts.
@@ -35,7 +43,7 @@ from _args import opt, positional
 from session_card import load_profile
 import legislature
 
-USAGE = 'stage5_prompts.py search-briefs|bill-table|quote-check|coder-jobs --profile <json> … (see the file header)'
+USAGE = 'stage5_prompts.py search-briefs|bill-table|triage|quote-check|coder-jobs --profile <json> … (see the file header)'
 HERE = os.path.dirname(os.path.abspath(__file__))
 HEAD = 'name\tprompt_file\tmodel\ttools'
 STATES = {'AL': 'Alabama', 'AK': 'Alaska', 'AZ': 'Arizona', 'AR': 'Arkansas', 'CA': 'California', 'CO': 'Colorado', 'CT': 'Connecticut',
@@ -90,6 +98,9 @@ def role(r):
     if r['level'] == 'federal':
         return {'sitting': f'sitting member of Congress from {name}', 'both': f'sitting member of Congress from {name}, and a candidate',
                 'candidate': f'candidate for Congress (or another federal office) in {name}'}.get(sc, sc)
+    if r['level'] == 'local':
+        return {'sitting': f'sitting local elected official (city or county) in {name}', 'both': f'sitting local elected official (city or county) in {name}, and a candidate',
+                'candidate': f'candidate for a local office (city or county) in {name}'}.get(sc, sc)
     return {'sitting': f'sitting {name} state official (legislator or statewide office)',
             'both': f'sitting {name} state official (legislator or statewide office), and a candidate',
             'candidate': f'candidate for a {name} state office'}.get(sc, sc)
@@ -103,6 +114,9 @@ def search_briefs():
         if not isinstance(srch.get(k), list) or not srch[k]:
             raise SystemExit(f'the profile needs "search": {{"subjects": […], "words": […], "subject_examples": […]}} ("{k}" is missing)')
     cfg = config(prof)
+    local = srch.get('local_subjects')  # level 'local' people are searched for local acts; absent or empty: the general subjects
+    if local is not None and (not isinstance(local, list) or not all(isinstance(x, str) and x.strip() for x in local)):
+        raise SystemExit('the profile\'s "search": {"local_subjects": […]} must be a list of non-empty strings')
     roster = {r['politician_id']: r for r in csv.DictReader(open(opt('--roster', required=True, usage=USAGE)), delimiter='\t')}
     ids = read_ids(opt('--ids', required=True, usage=USAGE))
     unknown = [p for p in ids if p not in roster]
@@ -125,7 +139,8 @@ def search_briefs():
         text = fill(T, {
             'TOPIC_KEY': topic, 'DATE': today(), 'FORBIDDEN_FOLDERS': f'any folder under {os.path.dirname(prof["research"].rstrip("/"))} (and any other research folder)',
             'PERSON_LINE': f'{r["full_name"]} — {role(r)}, {r["state"].upper()} (politician_id {p}). Make sure every source is about this person, not someone with the same name.',
-            'TOPIC_QUESTION': cfg['question'], 'SUBJECT_LIST': '\n'.join(f'- {x}' for x in srch['subjects']),
+            'TOPIC_QUESTION': cfg['question'],
+            'SUBJECT_LIST': '\n'.join(f'- {x}' for x in (local if r['level'] == 'local' and local else srch['subjects'])),
             'ON_FILE': ('\n'.join(sorted(on)) or '- nothing on file yet') + ('\n\n' + note if note else ''),
             'POLITICIAN_ID': p, 'FULL_NAME': r['full_name'].replace('"', '\\"'), 'WORKTREE': wt,
             'SEARCH_WORDS': ', '.join(f'"{w}"' for w in srch['words']), 'SUBJECT_EXAMPLES': ', '.join(f'"{w}"' for w in srch['subject_examples']),
@@ -161,6 +176,27 @@ def bill_table():
         open(f'{wave}/part{k}.md', 'w').write(text); jobs.append((f'billtable-{xx}-{k}', f'{wave}/part{k}.md', 'opus', 'Read,Write,Bash'))
     write_jobs(f'{wave}/jobs.tsv', jobs)
     print(f'{len(ids)} bill(s) in {len(jobs)} part(s); rulings sections {len(keep)}; jobs: {wave}/jobs.tsv')
+
+
+def triage():
+    prof = load_profile(os.path.abspath(opt('--profile', required=True, usage=USAGE)))
+    xx = opt('--state', required=True, usage=USAGE).lower(); name = opt('--state-name', required=True, usage=USAGE)
+    S, wt, cfg = prof['stage5'].rstrip('/'), worktree(), config(prof)
+    tr = prof.get('triage') or {}
+    if not all(isinstance(tr.get(k), str) and tr[k].strip() for k in ('rung_acts', 'no_rung_kinds')):
+        raise SystemExit('the profile has no "triage": {"rung_acts": "...", "no_rung_kinds": "..."} (what a bill must do to carry a position on this '
+                         'topic, and the kinds of bill that carry none). Nothing written.')
+    cand = f'{S}/sponsor-candidates-{xx}.json'
+    if not os.path.exists(cand): raise SystemExit(f'{cand} is missing: run sponsor_cover.py --candidates first. Nothing written.')
+    leg = legislature.load(xx, wt)
+    note = open(opt('--note-file')).read().strip() if opt('--note-file') else (leg or {}).get('triage_note', '')
+    note = (f'\n\nNotes for {name}: ' + note + '\n') if note else ''
+    rungs = '\n'.join(l for l in cfg['ladder_text'].splitlines() if re.match(r'\s*\d+\.\s', l))
+    text = fill(template(wt, 'stage5-sponsor-triage-prompt.md'), {'TOPIC_KEY': prof['topic_key'], 'STATE': name, 'QUESTION': cfg['question'], 'LADDER_TEXT': rungs,
+                'CANDIDATES': cand, 'OUT': f'{S}/sponsor-triage-{xx}.json', 'RUNG_ACTS': tr['rung_acts'].strip(), 'NO_RUNG_KINDS': tr['no_rung_kinds'].strip()}, 'triage') + note
+    wave = f'{S}/waves/{xx}-triage'; os.makedirs(wave, exist_ok=True)
+    open(f'{wave}/prompt.md', 'w').write(text); write_jobs(f'{wave}/jobs.tsv', [(f'triage-{xx}', f'{wave}/prompt.md', 'opus', 'Read,Write')])
+    print(f'{len(json.load(open(cand)))} candidate bill(s); jobs: {wave}/jobs.tsv')
 
 
 def quote_check():
@@ -204,7 +240,7 @@ def coder_jobs():
 
 def main():
     cmd = positional(1, USAGE)[0]
-    f = {'search-briefs': search_briefs, 'bill-table': bill_table, 'quote-check': quote_check, 'coder-jobs': coder_jobs}.get(cmd)
+    f = {'search-briefs': search_briefs, 'bill-table': bill_table, 'triage': triage, 'quote-check': quote_check, 'coder-jobs': coder_jobs}.get(cmd)
     if not f: raise SystemExit(USAGE)
     f(); return 0
 

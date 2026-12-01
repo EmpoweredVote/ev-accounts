@@ -1,0 +1,168 @@
+{
+  "fips": "18015",
+  "county": "Carroll",
+  "read": "2026-11-28",
+  "website": "https://www.in.gov/counties/carroll/",
+  "sources": {
+    "commissioners": "in.gov/counties/carroll/commissioners/: \"District 1 Loren Hylton - Vice Chairman\", \"District 2 Scott Ayres\", \"District 3 William R. Brown - Chairman\"",
+    "council": "in.gov/counties/carroll/council-members/: \"District 1 ... Tracy Martin ... Term Ends 2026\", \"District 2 ... Brady Wiles ... council2@carrollcountyin.gov Term Ends 2026\", \"District 3 ... Taylor Fife - Vice President ... council3@carrollcountyin.gov Term Ends 2026\", \"District 4 ... Paul Rider - President\", \"At Large Angela C Brown (Angie) ... Term ends 2028\", \"Sheri Johnson ... Term ends 2028\", \"Cody Martin\"",
+    "countyinfo": "in.gov/counties/carroll/county-information (\"County Offices\"): \"Assessor's Office Neda K. Duff\", \"Auditor's Office Beth L. Myers\", \"Clerk's Office-Election Sharon Milburn\", \"Coroner Kristin Enoch\", \"Recorder's Office Kathi O'Farrell\", \"Sheriff's Office Tony Liggett\", \"Surveyor's Office Robert W Gross\", \"Treasurer's Office Melinda Rossetter\"",
+    "sheriffsite": "cacoshrf.com/deputies (the Sheriff's Office's own site): \"Sheriff Tony Liggett Chief Deputy Tobe Leazenby\"",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"74th Judicial Circuit ( Carroll County) / Prosecutor: Nicholas C. McLeland\""
+  },
+  "seats": [
+    {
+      "kind": "commissioner",
+      "district": "1",
+      "holder": "Loren Hylton",
+      "alt": [
+        "Loren T Hylton"
+      ],
+      "src": "commissioners"
+    },
+    {
+      "kind": "commissioner",
+      "district": "2",
+      "holder": "Scott Ayres",
+      "alt": [
+        "Scott W Ayres"
+      ],
+      "src": "commissioners"
+    },
+    {
+      "kind": "commissioner",
+      "district": "3",
+      "holder": "William R. Brown",
+      "alt": [
+        "William R Brown (Bill)",
+        "Bill Brown"
+      ],
+      "src": "commissioners"
+    },
+    {
+      "kind": "council",
+      "district": "1",
+      "holder": "Tracy Martin",
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "2",
+      "holder": "Brady Wiles",
+      "how": "appointed",
+      "src": "council",
+      "quote": "the council page reads \"District 2 ... Brady Wiles ... Term Ends 2026\"; the 2022 winner, Scott W Ayres, was elected District 2 commissioner in 2024 and the commissioners page lists him there. Wiles also won this council seat on 2026-11-03"
+    },
+    {
+      "kind": "council",
+      "district": "3",
+      "holder": "Taylor Fife",
+      "how": "appointed",
+      "src": "council",
+      "quote": "the council page reads \"District 3 ... Taylor Fife - Vice President ... Term Ends 2026\"; the 2022 winner was Ethan H Brown, who is named on no county page read. Fife also won this seat on 2026-11-03. No page states why Brown left or when Fife took the seat"
+    },
+    {
+      "kind": "council",
+      "district": "4",
+      "holder": "Paul Rider",
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Angela C Brown",
+      "alt": [
+        "Angela (Angie) C Brown",
+        "Angie Brown"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Sheri Johnson",
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Cody Martin",
+      "src": "council"
+    },
+    {
+      "kind": "assessor",
+      "holder": "Neda K. Duff",
+      "alt": [
+        "Neda K Duff",
+        "Neda Duff"
+      ],
+      "src": "countyinfo",
+      "incoming_same_person": false,
+      "incoming_note": "different first names (Neda K. Duff, Lauren E Duff): different people"
+    },
+    {
+      "kind": "auditor",
+      "holder": "Beth L. Myers",
+      "alt": [
+        "Beth L Myers"
+      ],
+      "src": "countyinfo",
+      "quote": "/departments/auditors-office also reads \"Auditor Beth L. Myers\""
+    },
+    {
+      "kind": "clerk",
+      "holder": "Sharon Milburn",
+      "src": "countyinfo"
+    },
+    {
+      "kind": "coroner",
+      "holder": "Kristin Enoch",
+      "src": "countyinfo"
+    },
+    {
+      "kind": "recorder",
+      "holder": "Kathi O'Farrell",
+      "alt": [
+        "Kathryn N O'Farrell"
+      ],
+      "src": "countyinfo",
+      "quote": "/departments/recorders-office also reads \"Kathi O'Farrell, Recorder\""
+    },
+    {
+      "kind": "sheriff",
+      "holder": "Tony Liggett",
+      "src": "sheriffsite",
+      "quote": "the county-information page also reads \"Sheriff's Office Tony Liggett\""
+    },
+    {
+      "kind": "surveyor",
+      "holder": "Robert W Gross",
+      "alt": [
+        "Bob Gross",
+        "Robert Gross"
+      ],
+      "src": "countyinfo",
+      "quote": "/departments/surveyors-office also reads \"Robert Gross Carroll County Surveyor\""
+    },
+    {
+      "kind": "treasurer",
+      "holder": "Melinda Rossetter",
+      "alt": [
+        "Melinda K Rossetter"
+      ],
+      "src": "countyinfo"
+    },
+    {
+      "kind": "prosecutor",
+      "holder": "Nicholas C. McLeland",
+      "src": "prosecutor"
+    }
+  ],
+  "namesakes": [
+    {
+      "name": "William Brown Jr.",
+      "id": "c8e9e575-b632-4f50-916a-70c9660cbb15",
+      "why": "2026 California State Senate District 12 candidate, not the Carroll County IN commissioner"
+    }
+  ]
+}

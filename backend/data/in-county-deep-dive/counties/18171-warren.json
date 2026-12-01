@@ -1,0 +1,35 @@
+{
+  "fips": "18171",
+  "county": "Warren",
+  "read": "2026-11-28",
+  "website": "https://www.warrencounty.in.gov",
+  "sources": {
+    "board": "warrencounty.in.gov/government/offices/county_commissioners_county_council.php: \"Craig Greenwood - District 1\", \"Clay Andrews - District 2\", \"John Comer - District 3\", \"Neil Ellis - District 1\", \"Nicholas Weston - District 2\", \"Ben Dispennett - District 3\", \"Dwaine Akers - District 4\", \"Ethan Foxworthy - At Large\", \"Brady Foster - At Large\", \"John Hetrick - At Large\"",
+    "office": "the office's own page under warrencounty.in.gov/government/offices/, which lists the office title then the officeholder's name",
+    "sheriff": "warrencounty.in.gov/departments/sheriff_department_jail.php: \"Sheriff / Anthony Pruitt\"",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"21st Judicial Circuit ( Warren County) / Prosecutor: Bonnie J. Adams\""
+  },
+  "seats": [
+    { "kind": "commissioner", "district": "1", "holder": "Craig Greenwood", "alt": ["CRAIG GREENWOOD"], "src": "board" },
+    { "kind": "commissioner", "district": "2", "holder": "Clay Andrews", "src": "board" },
+    { "kind": "commissioner", "district": "3", "holder": "John Comer", "src": "board" },
+    { "kind": "council", "district": "1", "holder": "Neil Ellis", "src": "board" },
+    { "kind": "council", "district": "2", "holder": "Nicholas Weston", "how": "appointed", "src": "board",
+      "quote": "the board page lists \"Nicholas Weston - District 2 nweston@warrencounty.in.gov\"; Matt Commons won District 2 in 2022 and is not on the page, so Weston came in by party caucus (reason and date not stated). Note: show.mjs has Weston winning District 3 and Dispennett District 2 on 2026-11-03" },
+    { "kind": "council", "district": "3", "holder": "Ben Dispennett", "src": "board" },
+    { "kind": "council", "district": "4", "holder": "Dwaine Akers", "alt": ["Dwain Akers"], "src": "board" },
+    { "kind": "council", "district": "At Large", "holder": "Ethan Foxworthy", "alt": ["Ethan L. Foxworthy"], "src": "board" },
+    { "kind": "council", "district": "At Large", "holder": "Brady Foster", "src": "board" },
+    { "kind": "council", "district": "At Large", "holder": "John Hetrick", "alt": ["John Thomas Hetrick"], "src": "board" },
+    { "kind": "auditor", "holder": "Robin Weston-Hubner", "how": "appointed", "src": "office",
+      "quote": "government/offices/auditor.php: \"Auditor / Robin Weston-Hubner\"; Lori Heidenreich won the seat in 2022 and is now listed on the treasurer's page as \"Deputy / Lori Heidenreich\", so Weston-Hubner came in by party caucus (date not stated); she won the seat 2026-11-03" },
+    { "kind": "clerk", "holder": "Deb Hiatt", "alt": ["DEBRA L. HIATT"], "src": "office", "quote": "government/offices/clerk.php: \"Clerk / Deb Hiatt\"" },
+    { "kind": "recorder", "holder": "Mellisa Drake", "alt": ["MELLISA DRAKE"], "src": "office", "quote": "government/offices/recorder.php: \"Recorder / Mellisa Drake\"" },
+    { "kind": "treasurer", "holder": "Kira Bailiff", "src": "office", "quote": "government/offices/treasurer.php: \"Treasurer / Kira Bailiff\"" },
+    { "kind": "sheriff", "holder": "Anthony Pruitt", "alt": ["Anthony R. Pruitt"], "src": "sheriff" },
+    { "kind": "coroner", "holder": "Justin W. Brummett", "alt": ["Justin Brummett"], "src": "office", "quote": "government/offices/coroner.php: \"Coroner / Justin W. Brummett\"" },
+    { "kind": "surveyor", "holder": "Randy Haddock", "src": "office", "quote": "government/offices/surveyor.php: \"Randy Haddock, Surveyor\"" },
+    { "kind": "assessor", "holder": "Jessie Kerst", "src": "office", "quote": "government/offices/assessor.php: \"Assessor / Jessie Kerst\"" },
+    { "kind": "prosecutor", "holder": "Bonnie J. Adams", "src": "prosecutor" }
+  ]
+}

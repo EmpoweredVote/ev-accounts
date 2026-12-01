@@ -35,8 +35,9 @@ import { fileURLToPath } from 'node:url';
 import { decodeHtmlBytes, EMPOWERED_VOTE_UA } from '../../../src/lib/verificationFetch.js';
 import { fetchWithHostTrust } from '../../../src/lib/adapters/hostTrust.js';
 import { isPubinfoDoc, readPubinfoDoc } from '../../../src/lib/adapters/caPubinfo.js';
+import { ME_SENATE_LISTS } from '../../../src/lib/maineLegislatureMembers.js';
 import { extractPdfItems, extractPdfText, looksLikePdfBytes } from '../../../src/lib/pdfText.js';
-import { caBillDoc, californiaBillDoc, californiaBillId, californiaVoteUrl, caQuestionIsOnTheBill, explainCaliforniaVote, parseCaliforniaVoteUrl, explainMaineVote, meQuestionIsRead, meSenators, ME_SENATORS, parseMaineVoteUrl, oregonBillActionsUrl, oregonVoteUrl, orQuestionIsOnTheBill, orTally, OR_SESSIONS, nevadaVoteListUrl, nevadaVoteUrl, NV_SESSIONS, nvVoteList, explainNevadaVote, parseNevadaVoteUrl, explainOregonVote, parseOregonVoteUrl, coBillTag, explainColoradoVote, explainNorthDakotaVote, parseNorthDakotaVoteUrl, explainMinnesotaVote, parseMinnesotaVoteUrl, explainKansasVote, parseColoradoVoteUrl, explainMarylandVote, explainMississippiVote, isStateRollCallUrl, KS_ARCHIVE, KS_CURRENT, ksQuestionIsOnTheBill, MD_PAGE_YEARS, parseKansasVoteUrl, parseMarylandVoteUrl, msQuestionIsOnTheBill, parseMississippiVoteUrl, pdfBodyFor, readStateRollCallRecord, sdQuestionIsOnTheBill, SD_SESSIONS, stateRollCallDocs, stateRollCallMinGapMs, type StateRollCall } from '../../../src/lib/stateRollCallEvidence.js';
+import { caBillDoc, californiaBillDoc, californiaBillId, californiaVoteUrl, caQuestionIsOnTheBill, explainCaliforniaVote, parseCaliforniaVoteUrl, explainMaineVote, maineRecordVoteUrl, meQuestionIsRead, parseMaineVoteUrl, oregonBillActionsUrl, oregonVoteUrl, orQuestionIsOnTheBill, orTally, OR_SESSIONS, nevadaVoteListUrl, nevadaVoteUrl, NV_SESSIONS, nvVoteList, explainNevadaVote, parseNevadaVoteUrl, explainOregonVote, parseOregonVoteUrl, coBillTag, explainColoradoVote, explainNorthDakotaVote, parseNorthDakotaVoteUrl, explainMinnesotaVote, parseMinnesotaVoteUrl, explainKansasVote, parseColoradoVoteUrl, explainMarylandVote, explainMississippiVote, isStateRollCallUrl, KS_ARCHIVE, KS_CURRENT, ksQuestionIsOnTheBill, MD_PAGE_YEARS, parseKansasVoteUrl, parseMarylandVoteUrl, msQuestionIsOnTheBill, parseMississippiVoteUrl, pdfBodyFor, readStateRollCallRecord, sdQuestionIsOnTheBill, SD_SESSIONS, stateRollCallDocs, stateRollCallMinGapMs, statePostbackOf, hawaiiBillPageUrl, hawaiiStatusRows, hawaiiPageBill, hawaiiFloorLine, hawaiiRowHasVote, hawaiiVoteUrl, explainHawaiiVote, parseHawaiiVoteUrl, type StateRollCall } from '../../../src/lib/stateRollCallEvidence.js';
 
 /** One floor roll call as a bill's vote list gives it. */
 /** tally: null when the vote list prints none (Mississippi): the reader's own checks of the printed totals stand alone. */
@@ -48,7 +49,9 @@ export interface IndexedVote { url: string; motion: string; tally: [number, numb
  * reads that page with the state's voteFromIndex and then reads the vote like a linked one, its tally compared.
  */
 /** unread: floor votes on the bill that are not read, each with the reason (Maine: a Senate with no member list of its Legislature). */
-export interface BillIndex { floor: IndexedVote[]; committee: number; voice: number; motion?: number; motions?: string[]; committeeUrls?: string[]; viaIndex?: IndexedVoteVia[]; unread?: string[] }
+export interface BillIndex { floor: IndexedVote[]; committee: number; voice: number; motion?: number; motions?: string[]; committeeUrls?: string[]; viaIndex?: IndexedVoteVia[]; unread?: string[];
+  /** Hawaii: votes of the year before, on a carried-over bill's page; read in that year's session instead. */
+  earlier?: number }
 export interface IndexedVoteVia { index: string; chamber: 'house' | 'senate'; motion: string; tally: [number, number, number] }
 interface StateIndex {
   /** The least time between two requests to the site (its robots.txt Crawl-delay). */
@@ -82,22 +85,68 @@ const meText = (s: string): string => s.replace(/<[^>]+>/g, ' ').replace(/&nbsp;
 
 /** The House's list of the Legislature's roll calls: number, day, paper and motion. Its links go to /LawMakerWeb and are never followed. */
 export function meHouseListUrl(session: string): string | null {
-  return /^1[3-9]\d$/.test(session) ? `${ME_SITE}/house/Documents/RollCalls?Legislature=${session}` : null;
+  return /^(?:12[89]|1[3-9]\d)$/.test(session) ? `${ME_SITE}/house/Documents/RollCalls?Legislature=${session}` : null;
 }
 
-/** The House's PDF list, the Senate's roll-call list, and the Senate's member list (whose Legislature says whether its votes can be read). */
+/**
+ * The House's PDF list and the Senate's roll-call list. The Senate's members are named from the saved list of the
+ * Legislature (maineLegislatureMembers.ts), never the live page. The 129th's list is /129th-senate-roll-calls, the others
+ * /Nth-roll-calls. The 128th's rows link only /LawMakerWeb pages, which robots.txt closes: each is counted as not read.
+ */
+export const ME_SENATE_FROM = 128;
+/** The Legislative Record's directory listing of one chamber of a Legislature (lldc.mainelegislature.org; no robots.txt). */
+export const meRecordDirUrl = (session: string, chamber: 'House' | 'Senate'): string => `https://lldc.mainelegislature.org/Open/LegRec/${session}/${chamber}/`;
 export function meFollow(_list: string, session: string): string[] {
-  return [`${ME_SITE}/house/Documents/RollCallPDF?Legislature=${session}`, `${ME_SITE}/${meOrdinal(Number(session))}-roll-calls`, ME_SENATORS];
+  const pdfs = `${ME_SITE}/house/Documents/RollCallPDF?Legislature=${session}`;
+  const n = Number(session);
+  // and the Record's two listings, for the votes neither the House's PDF list nor the Senate's list gives a file for
+  return n >= ME_SENATE_FROM ? [pdfs, `${ME_SITE}/${meOrdinal(n)}${n === 129 ? '-senate' : ''}-roll-calls`, meRecordDirUrl(session, 'House'), meRecordDirUrl(session, 'Senate')] : [pdfs];
+}
+
+/**
+ * The Legislative Record's listing of one chamber: sitting day -> its file, or null when the listing holds two files for
+ * the day (which holds the vote is not known, so neither is read). The day's files are "LegRec_2018-07-09_HD_pH1790-1837.pdf"
+ * (the 130th's later ones "LegRec_2022-04-07_SD_p1785-1817.pdf"); the volume's indexes and appendices
+ * ("LegRec128vHD_p2041-2052_RollCallNumberIndex.pdf") are not days and are passed over. Throws when the listing is not
+ * this chamber's of this Legislature, or links a dated file of another form.
+ */
+export function meRecordFiles(html: string, session: string, chamber: 'House' | 'Senate'): Map<string, string | null> {
+  const dir = `/Open/LegRec/${session}/${chamber}/`;
+  if (!html.includes(`<title>lldc.mainelegislature.org - ${dir}</title>`)) throw new Error(`Maine: not the Legislative Record's ${chamber} listing of the ${meOrdinal(Number(session))}`);
+  const out = new Map<string, string | null>();
+  const hd = chamber === 'House' ? 'HD' : 'SD';
+  for (const m of html.matchAll(/HREF="([^"]+)"/gi)) {
+    const href = m[1];
+    if (href === dir.replace(/[^/]+\/$/, '')) continue; // the parent directory
+    if (!href.startsWith(dir)) throw new Error(`Maine: the Record's ${chamber} listing links outside itself: ${href}`);
+    const name = href.slice(dir.length);
+    if (/^LegRec\d{3}v[HS]D_/.test(name)) continue;
+    const f = new RegExp(`^LegRec_(\\d{4}-\\d{2}-\\d{2})_${hd}_p[HS]?\\d{3,4}(?:-\\d{3,4})?\\.pdf$`).exec(name);
+    if (!f) throw new Error(`Maine: a file of the Record's ${chamber} listing the fetch cannot read: ${name}`);
+    out.set(f[1], out.has(f[1]) ? null : `https://lldc.mainelegislature.org${href}`);
+  }
+  if (!out.size) throw new Error(`Maine: the Record's ${chamber} listing of the ${meOrdinal(Number(session))} holds no day`);
+  return out;
+}
+
+/** A list's typed day ("06/20/2018", "6-14-2021", "06/21/18") as yyyy-mm-dd; null when it is not one. */
+export function meListDay(s: string): string | null {
+  const m = /^(\d{1,2})[/-](\d{1,2})[/-](\d{2}|\d{4})$/.exec(s.trim());
+  if (!m) return null;
+  const y = m[3].length === 2 ? 2000 + Number(m[3]) : Number(m[3]);
+  const iso = `${y}-${m[1].padStart(2, '0')}-${m[2].padStart(2, '0')}`;
+  const t = new Date(`${iso}T00:00:00Z`);
+  return !Number.isNaN(t.getTime()) && t.getUTCMonth() === Number(m[1]) - 1 && t.getUTCDate() === Number(m[2]) ? iso : null;
 }
 
 /** The House list's rows: roll call, paper ("LD 1349", "HO 1") and motion. Throws when the list is not this Legislature's. */
-export function meHouseRows(html: string, session: string): { rc: number; paper: string; motion: string }[] {
+export function meHouseRows(html: string, session: string): { rc: number; paper: string; motion: string; day: string | null }[] {
   if (!new RegExp(`<option value="${session}" selected`).test(html) || !/id="rollCallsTable"/.test(html)) throw new Error(`Maine: not the House's roll-call list of the ${meOrdinal(Number(session))}`);
-  const out: { rc: number; paper: string; motion: string }[] = [];
+  const out: { rc: number; paper: string; motion: string; day: string | null }[] = [];
   for (const tr of html.replace(/\s+/g, ' ').matchAll(/<tr> <td> <span class="badge bg-secondary">(\d+)<\/span> <\/td>(.*?)<\/tr>/g)) {
     const cells = [...tr[2].matchAll(/<td\b[^>]*>(.*?)<\/td>/g)].map((c) => meText(c[1]));
     if (cells.length !== 5) throw new Error(`Maine House roll call ${tr[1]}: a list row the fetch cannot read`);
-    out.push({ rc: Number(tr[1]), paper: cells[1], motion: cells[3] });
+    out.push({ rc: Number(tr[1]), paper: cells[1], motion: cells[3], day: meListDay(cells[0]) });
   }
   if (!out.length) throw new Error('Maine: the House list holds no roll call');
   // the list prints its own count ("<strong>812</strong> roll call vote(s) found"): a row the pattern missed is a vote never looked at
@@ -106,20 +155,25 @@ export function meHouseRows(html: string, session: string): { rc: number; paper:
   return out;
 }
 
-/** The House PDF list: roll call -> its file. Throws on a roll call listed twice. */
-export function meHousePdfs(html: string, session: string): Map<number, string> {
+/**
+ * The House PDF list: roll call -> its file, or null when two files are listed for it (the 129th lists 038.089.pdf and
+ * 038.089V.pdf): that roll call is not read. Each Legislature's one file form: 130th on <day>.<roll call>.<legislature><session>.pdf,
+ * 129th <day>.<roll call>.pdf, 128th the roll call alone (00245.pdf).
+ */
+export function meHousePdfs(html: string, session: string): Map<number, string | null> {
   if (!new RegExp(`Roll Call PDF documents for the ${meOrdinal(Number(session))} Legislature`).test(html)) throw new Error(`Maine: not the House's PDF list of the ${meOrdinal(Number(session))}`);
-  const out = new Map<number, string>();
+  const out = new Map<number, string | null>();
   // the list prints its own count ("<strong>835</strong> PDF file(s)"), and every file of it must be of the address form
   const printed = /<strong>(\d+)<\/strong> PDF file\(s\)/.exec(html);
-  const files = [...html.matchAll(new RegExp(`href="(/house/Repository/Documents/${session}/RollCalls/\\d{3}\\.(\\d{3,4})\\.${session}(?:R[12]|S[1-9])\\.pdf)"`, 'g'))];
+  const name = session === '128' ? '()(\\d{5})' : session === '129' ? '(\\d{3})\\.(\\d{3,4})V?' : `(\\d{3})\\.(\\d{3,4})\\.${session}(?:R[12]|S[1-9])`;
+  const files = [...html.matchAll(new RegExp(`href="(/house/Repository/Documents/${session}/RollCalls/${name}\\.pdf)"`, 'g'))].map((m) => [m[1], m[1], m[3]]);
   const any = (html.match(/href="\/house\/Repository\/Documents\/[^"]*\/RollCalls\//g) ?? []).length;
   if (!printed || Number(printed[1]) !== files.length || any !== files.length) throw new Error(`Maine House: the PDF list prints ${printed ? printed[1] : 'no'} files, links ${any} and ${files.length} read`);
   for (const m of files) {
     const rc = Number(m[2]);
     if (rc === 0) continue;
-    if (out.has(rc)) throw new Error(`Maine House: roll call ${rc} has two PDFs`);
-    out.set(rc, `${ME_SITE}${m[1]}`);
+    // two files for one roll call: which one is the vote is not known, so neither is read
+    out.set(rc, out.has(rc) ? null : `${ME_SITE}${m[1]}`);
   }
   return out;
 }
@@ -132,9 +186,10 @@ export function meHousePdfs(html: string, session: string): Map<number, string> 
  * look: the PDF's own bill and question decide.
  */
 export function meSenateRows(html: string, session: string): { rc: number; files: string[]; papers: string[]; motion: string }[] {
-  if (!new RegExp(`<h1>${meOrdinal(Number(session))} Roll Calls</h1>`).test(html)) throw new Error(`Maine: not the Senate's roll-call list of the ${meOrdinal(Number(session))}`);
+  if (!new RegExp(`<h1>${meOrdinal(Number(session))} (?:Senate )?Roll Calls</h1>`).test(html)) throw new Error(`Maine: not the Senate's roll-call list of the ${meOrdinal(Number(session))}`);
   const flat = html.replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ');
-  const FILE = /href="(\/uploads\/visual_edit\/roll-call-([1-9]\d*)[^"]*\.pdf)"/g;
+  // the 129th's first files are "rc-1.pdf"
+  const FILE = /href="(\/uploads\/visual_edit\/(?:roll-call|rc)-([1-9]\d*)[^"]*\.pdf)"/g;
   const everywhere = new Set([...flat.matchAll(FILE)].map((m) => m[1]));
   const out: { rc: number; files: string[]; papers: string[]; motion: string }[] = [];
   const seen = new Set<string>();
@@ -157,7 +212,7 @@ export function meSenateRows(html: string, session: string): { rc: number; files
       out.push({ rc: Number(links.find((m) => m.index === at)![2]), files: files.map((f) => `${ME_SITE}${f}`), papers: [...papers], motion });
     });
   }
-  if (!out.length) throw new Error('Maine: the Senate list holds no roll call');
+  if (!out.length && !meSenateBlockedRows(html).length) throw new Error('Maine: the Senate list holds no roll call');
   if (seen.size !== everywhere.size) throw new Error(`Maine Senate: the list links ${everywhere.size} roll-call files and ${seen.size} are in a row`);
   return out;
 }
@@ -174,23 +229,67 @@ export function meListMotionIsOnTheBill(motion: string): boolean {
   return meQuestionIsRead(m) || majority || /^PTBE(?:-A)?$|^Emergency[- ]Enactment$|^Enact-Emer\b|^Veto Override$|^Final Enactment$/i.test(m);
 }
 
-/** Every floor roll call on the bill, House and Senate, from the three lists; motions are counted. */
+/**
+ * The Senate list's rows that link no PDF, only a /LawMakerWeb/rollcall.asp page (most of the 130th's rows: robots.txt
+ * closes /LawMakerWeb to us, so they are never opened). Kept so the bill's report counts them as not read, not as absent.
+ */
+export function meSenateBlockedRows(html: string): { rc: number; papers: string[]; motion: string; day: string | null }[] {
+  const flat = html.replace(/&nbsp;/g, ' ').replace(/\s+/g, ' ');
+  const out: { rc: number; papers: string[]; motion: string; day: string | null }[] = [];
+  for (const para of flat.split(/<(?:p\b[^>]*|div class="bill-title")>/).slice(1).map((x) => x.split(/<\/(?:p|div)>/)[0])) {
+    if (/\/uploads\/visual_edit\/(?:roll-call|rc)-/.test(para)) continue;
+    // several rows may share one <p>: a row runs from its link to the next row's link
+    // (a row may link its vote twice, number and paper: the 128th's #10). Any prefix: the page's links are typed by hand,
+    // relative, absolute or broken ("rhttp://legislature...", 128th #37), and these rows are counted, never opened
+    const links = [...para.matchAll(/<a [^>]*href="[^"]*\/LawMakerWeb\/rollcall\.asp[^"]*serialnumber=(\d+)[^"]*"/gi)];
+    const starts = links.filter((m, i) => i === 0 || m[1] !== links[i - 1][1]).map((m) => m.index!);
+    starts.forEach((at, i) => {
+      const rest = meText(para.slice(at, starts[i + 1] ?? para.length));
+      // "# 430 (6-17-2021) LD 498"; the 128th's "Roll Call Number 299 (06/13/17) LD 1418", typed by hand ("number 322", "Number #676")
+      const m = /^(?:Roll Call [Nn]umber\s*)?#?\s*(\d+)\s*\(([\d/-]+)\)\s*((?:LD|SP|HP|SC|SO|HO|HC|SA) ?\d+)\b/.exec(rest);
+      if (!m) throw new Error(`Maine Senate: a /LawMakerWeb row the reader cannot read: ${rest.slice(0, 80)}`);
+      const motion = /\(Motion:\s*([^)]*)\)\s*$/.exec(rest)?.[1].trim() ?? '';
+      out.push({ rc: Number(m[1]), papers: [m[3].replace(/^([A-Z]+) ?/, '$1 ')], motion, day: meListDay(m[2]) });
+    });
+  }
+  return out;
+}
+
+/**
+ * Every floor roll call on the bill, House and Senate, from the three lists; motions are counted. With the Legislative
+ * Record's two listings as well (`more[2]`, `more[3]`, from the 128th on), a vote the House's PDF list gives no single
+ * file for, and a Senate row that links only /LawMakerWeb, is read from the Record's file of the day the list types.
+ */
 export function meReadVotes(houseList: string, session: string, bill: string, more: string[] = []): BillIndex {
   const b = ME_BILL.exec(bill.replace(/\s+/g, ' ').trim());
   if (!b) throw new Error(`Maine: not an LD: ${bill}`);
-  if (more.length !== 3) throw new Error('Maine: the House PDF list, the Senate list and the Senate member list are needed');
+  const withSenate = Number(session) >= ME_SENATE_FROM;
+  if (withSenate ? more.length !== 2 && more.length !== 4 : more.length !== 1) throw new Error(`Maine: the House PDF list${withSenate ? ' and the Senate list are' : ' is'} needed`);
+  const record = more.length === 4 ? { House: meRecordFiles(more[2], session, 'House'), Senate: meRecordFiles(more[3], session, 'Senate') } : null;
+  /** The Record's vote address for a row, or why there is none. */
+  const fromRecord = (chamber: 'House' | 'Senate', rc: number, day: string | null): { url: string } | { why: string } => {
+    if (!record) return { why: 'the Legislative Record is not read' };
+    if (!day) return { why: 'the list types no day for it, so no file of the Legislative Record is chosen' };
+    const f = record[chamber].get(day);
+    if (f === undefined) return { why: `the Legislative Record's ${chamber} listing holds no file of ${day}` };
+    if (f === null) return { why: `the Legislative Record's ${chamber} listing holds two files of ${day}` };
+    return { url: maineRecordVoteUrl(f, rc, ld) };
+  };
   const ld = Number(b[1]);
   const pdfs = meHousePdfs(more[0], session);
-  const senate = meSenateRows(more[1], session);
-  const senators = meSenators(more[2]);
+  const senate = withSenate ? meSenateRows(more[1], session) : [];
   const floor: IndexedVote[] = [];
   const motions: string[] = [];
   const unread: string[] = [];
+  if (!withSenate) unread.push(`Senate: the ${meOrdinal(Number(session))} Senate's roll-call list is not read`);
   for (const row of meHouseRows(houseList, session).filter((x) => x.paper === `LD ${ld}`)) {
     if (row.motion && !meListMotionIsOnTheBill(row.motion)) { motions.push(`House ${row.rc} ${row.motion}`); continue; }
     const f = pdfs.get(row.rc);
-    if (!f) { unread.push(`House ${row.rc} ${row.motion}: no PDF on the House's list`); continue; }
-    floor.push({ url: `${f}#LD${ld}`, motion: row.motion, tally: null });
+    if (f) { floor.push({ url: `${f}#LD${ld}`, motion: row.motion, tally: null }); continue; }
+    const why = f === undefined ? 'no PDF on the House\'s list' : 'the House\'s list holds two PDFs for it';
+    const r = fromRecord('House', row.rc, row.day);
+    if ('url' in r) floor.push({ url: r.url, motion: row.motion, tally: null });
+    else unread.push(`House ${row.rc} ${row.motion}: ${why}${record ? `, and ${r.why}` : ''}`);
   }
   const sent = new Set<string>();
   for (const row of senate.filter((x) => x.papers.includes(`LD ${ld}`))) {
@@ -199,8 +298,16 @@ export function meReadVotes(houseList: string, session: string, bill: string, mo
     if (row.files.length !== 1) { unread.push(`Senate ${row.rc} ${row.motion}: the list links ${row.files.length} files for it (${row.files.join(', ')})`); continue; }
     if (sent.has(row.files[0])) continue;
     sent.add(row.files[0]);
-    if (!senators || senators.legislature !== Number(session)) { unread.push(`Senate ${row.rc} ${row.motion}: the Senate's member list is of the ${senators ? meOrdinal(senators.legislature) : 'no'} Legislature, so its surnames name no one`); continue; }
+    if (!ME_SENATE_LISTS[Number(session)]) { unread.push(`Senate ${row.rc} ${row.motion}: no Senate member list of the ${meOrdinal(Number(session))} Legislature is saved, so its surnames name no one`); continue; }
     floor.push({ url: `${row.files[0]}#LD${ld}`, motion: row.motion, tally: null });
+  }
+  for (const row of withSenate ? meSenateBlockedRows(more[1]).filter((x) => x.papers.includes(`LD ${ld}`)) : []) {
+    if (row.motion && !meListMotionIsOnTheBill(row.motion)) { motions.push(`Senate ${row.rc} ${row.motion}`); continue; }
+    const why = 'the list links no PDF, only a /LawMakerWeb page, which robots.txt closes';
+    const r = fromRecord('Senate', row.rc, row.day);
+    if (!('url' in r)) { unread.push(`Senate ${row.rc} ${row.motion}: ${why}${record ? `, and ${r.why}` : ''}`); continue; }
+    if (!ME_SENATE_LISTS[Number(session)]) { unread.push(`Senate ${row.rc} ${row.motion}: no Senate member list of the ${meOrdinal(Number(session))} Legislature is saved, so its surnames name no one`); continue; }
+    floor.push({ url: r.url, motion: row.motion, tally: null });
   }
   return { floor, committee: 0, voice: 0, motion: motions.length, motions, unread };
 }
@@ -678,13 +785,71 @@ function headOverHttp1(url: string): Promise<Response> {
   });
 }
 
+const HI_BILL = /^(HB|SB|HCR|SCR|HR|SR|GM)\s*0*([1-9]\d{0,4})$/i;
+/** Open States names Hawaii's sessions "2017 Regular Session" to "2023 Regular Session", then "2024", "2025", "2026". */
+export function hiYear(session: string): number | null {
+  const m = /^(20\d{2})(?: Regular Session)?$/.exec(session.trim());
+  return m ? Number(m[1]) : null;
+}
+
+/**
+ * Hawaii: every floor vote on one bill page, each cited on www.capitol.hawaii.gov with the vote after a # (day, chamber,
+ * kind). A row with a committee's vote ("The committee(s) on ... recommend(s) ...") is counted; any other row that records a
+ * vote and is not a floor vote on the bill (a second reading, a report adopted and referred, a recommittal) is a motion.
+ * Two floor votes of one kind, chamber and day give one address, which the reader refuses (it finds two).
+ */
+export function hiReadBillPage(body: string, session: string, bill: string): BillIndex {
+  const year = hiYear(session);
+  const m = HI_BILL.exec(bill.replace(/[\s.]+/g, ''));
+  if (!year || !m) throw new Error(`Hawaii: no session ${session} or no bill ${bill}`);
+  const type = m[1].toUpperCase();
+  const number = Number(m[2]);
+  const page = hawaiiPageBill(body);
+  if (!page || page.bill !== `${type} ${number}`) throw new Error(`the page is not the status page of ${type} ${number}: ${page?.bill ?? 'no title'}`);
+  if (page.year !== year) throw new Error(`the page of ${type} ${number} is of ${page.year ?? 'no year it names'}, not ${year}`);
+  const out: BillIndex = { floor: [], committee: 0, voice: 0, motion: 0, motions: [] };
+  for (const row of hawaiiStatusRows(body)) {
+    if (row.chamber === 'D' || !hawaiiRowHasVote(row.text)) continue;
+    // a carried-over bill's page of the second year lists the first year's votes too: they are read from the first
+    // year's page, in that session (Open States repeats them in both; the record gives each vote once)
+    if (Number(row.date.slice(0, 4)) !== year) { out.earlier = (out.earlier ?? 0) + 1; continue; }
+    if (/^The (?:Conference )?committee/i.test(row.text)) { out.committee++; continue; } // a conference committee is a committee too
+    const chamber = row.chamber === 'H' ? 'House' : 'Senate';
+    const line = hawaiiFloorLine(row.text, chamber);
+    if (!line) { out.motion!++; out.motions!.push(`${row.date} ${chamber} ${row.text}`); continue; }
+    const url = hawaiiVoteUrl(type, number, year, row.date, chamber, line.kind);
+    if (out.floor.some((v) => v.url === url)) continue;
+    // the House prints no Aye count: its votes are checked by the reader alone
+    const ayes = line.ayes;
+    out.floor.push({ url, motion: `${line.question}, ${line.passed ? 'passed' : 'failed'}`,
+      tally: ayes === null ? null : [ayes, line.named.No.length, line.named.Excused.length] });
+  }
+  return out;
+}
+
 export const INDEX: Record<string, StateIndex> = {
+  // data.capitol.hawaii.gov (read 2026-11-21; robots.txt allows every agent, disallows only *.axd, states no Crawl-delay).
+  // www.capitol.hawaii.gov answers bots 403 (Cloudflare); the runner allowed the data host and ruled that votes are cited
+  // on www (2026-11-21). The bill's status page lists every floor vote; each is read from that page and the year's member
+  // list (stateRollCallEvidence.ts).
+  HI: {
+    minGapMs: 1_000, // robots.txt states no Crawl-delay: one a second is ours
+    billUrl(session, bill) {
+      const year = hiYear(session);
+      const m = HI_BILL.exec(bill.replace(/[\s.]+/g, ''));
+      return year && m ? hawaiiBillPageUrl(m[1], Number(m[2]), year) : null;
+    },
+    read: hiReadBillPage,
+  },
   // legislature.maine.gov (read 2026-11-20; robots.txt disallows /LawMakerWeb and /legis/LawMakerWeb, where every House list
   // links its roll calls, and states no Crawl-delay). No page lists a bill's votes on an allowed path, so each Legislature's
   // roll-call lists are the index: the House's list (number, paper, motion), its PDF list (number -> file), and the Senate's
-  // list (number, file, paper, motion). Each vote on the bill is read from its PDF (stateRollCallEvidence.ts).
+  // list (number, file, paper, motion). Each vote on the bill is read from its PDF (stateRollCallEvidence.ts). A vote the
+  // two lists give no file for (the 128th House past roll call 476; Senate rows that link only /LawMakerWeb) is read from
+  // the Legislative Record's file of the day, found on the Record's directory listings at lldc.mainelegislature.org (no
+  // robots.txt; read 2026-11-22).
   ME: {
-    minGapMs: 1_000, // robots.txt states no Crawl-delay: one a second is ours
+    minGapMs: 1_000, // robots.txt states no Crawl-delay: one a second is ours, on lldc too
     billUrl: (session) => meHouseListUrl(session),
     follow: meFollow,
     read: meReadVotes,
@@ -1180,6 +1345,8 @@ export function sdSponsorsOnText(
 export interface SupplementRollCall {
   url: string; date: string; motion: string; question: string; chamber: 'H' | 'S';
   yea: number; nay: number; absent: number; passed: 0 | 1; groups: StateRollCall['groups'];
+  /** Maine: members printed by surname whom the member list or roster did not name, kept as printed (they give no line). */
+  unnamed?: { label: string; why: string }[];
 }
 
 const norm = (b: string): string => b.replace(/[\s.]+/g, '').replace(/^([A-Z]+)0+(?=\d)/i, '$1').toUpperCase();
@@ -1201,7 +1368,8 @@ export function buildRollCall(bill: string, v: IndexedVote, docs: string | strin
       : parseNevadaVoteUrl(v.url) ? explainNevadaVote(Array.isArray(docs) ? docs : [docs], v.url)
       : parseOregonVoteUrl(v.url) ? explainOregonVote(Array.isArray(docs) ? docs : [docs], v.url)
       : parseMaineVoteUrl(v.url) ? explainMaineVote(Array.isArray(docs) ? docs : [docs], v.url)
-      : parseCaliforniaVoteUrl(v.url) ? explainCaliforniaVote(Array.isArray(docs) ? docs : [docs], v.url) : null;
+      : parseCaliforniaVoteUrl(v.url) ? explainCaliforniaVote(Array.isArray(docs) ? docs : [docs], v.url)
+      : parseHawaiiVoteUrl(v.url) ? explainHawaiiVote(Array.isArray(docs) ? docs : [docs], v.url) : null;
     return { refused: ms && 'refused' in ms ? `the page did not read as a roll call: ${ms.refused}` : 'the page did not read as a roll call' };
   }
   // South Dakota's record names its session; it must be the session asked for
@@ -1223,9 +1391,11 @@ export function buildRollCall(bill: string, v: IndexedVote, docs: string | strin
   if (v.tally && got.slice(0, compared).join() !== v.tally.slice(0, compared).join()) return { refused: `the page's tally ${got.join('-')} is not the bill file's ${v.tally.join('-')}` };
   const failed = /\b(fail(ed|s)?|defeated|rejected|refuse[sd]?)\b/i.test(v.motion);
   const passed = /\b(pass(ed|es)?|adopt(ed|s)?|concurs?|approved)\b/i.test(v.motion) && !failed ? 1 : failed ? 0 : got[0] > got[1] ? 1 : 0;
+  const me = r.state === 'ME' ? explainMaineVote(Array.isArray(docs) ? docs : [docs], v.url) : null;
+  const unnamed = me && !('refused' in me) && me.unnamed?.length ? { unnamed: me.unnamed } : {};
   return {
     url: v.url, date: r.date, motion: v.motion, question: r.question, chamber: r.chamber === 'House' ? 'H' : 'S',
-    yea: got[0], nay: got[1], absent: got[2], passed, groups: r.groups,
+    yea: got[0], nay: got[1], absent: got[2], passed, groups: r.groups, ...unnamed,
   };
 }
 
@@ -1279,15 +1449,33 @@ async function main(): Promise<void> {
     if (isPubinfoDoc(url)) return pubinfoBody(url);
     const file = path.join(raw, createHash('sha256').update(url).digest('hex').slice(0, 24));
     if (!refetch && existsSync(file)) return readFileSync(file, 'utf8');
+    // Hawaii's member list for a year: its form page, then the post its hidden fields build (statePostbackOf)
+    const pb = statePostbackOf(url);
+    if (pb) {
+      const formPage = await getOnce(pb.page, gap);
+      const body = await getOnce(pb.page, gap, pb.form(formPage));
+      writeFileSync(file, body);
+      return body;
+    }
+    const body = await getOnce(url, gap, undefined, manualOf(url));
+    writeFileSync(file, body);
+    return body;
+  }
+  const manualOf = (url: string): boolean => idx.manualRedirect?.(url) ?? false;
+
+  /** One paced request, not kept (get() keeps it). With `form`, a POST of that form. */
+  async function getOnce(url: string, gap: number, form?: URLSearchParams, manual = false): Promise<string> {
     for (let attempt = 0; ; attempt++) {
       const wait = last + gap - Date.now();
       if (wait > 0) await new Promise((r) => setTimeout(r, wait));
       last = Date.now();
       asked++;
-      const manual = idx.manualRedirect?.(url) ?? false;
       let res: Response;
       try {
-        res = manual ? await headOverHttp1(url) : await fetchWithHostTrust(url, { headers: { 'user-agent': EMPOWERED_VOTE_UA }, signal: AbortSignal.timeout(60_000) });
+        res = manual ? await headOverHttp1(url) : await fetchWithHostTrust(url, {
+          headers: { 'user-agent': EMPOWERED_VOTE_UA, ...(form ? { 'content-type': 'application/x-www-form-urlencoded' } : {}) },
+          ...(form ? { method: 'POST', body: form.toString() } : {}), signal: AbortSignal.timeout(60_000),
+        });
       } catch (e) {
         // Node's "fetch failed" names neither the address nor the cause: say both, and try twice more after a pause
         const why = `${e instanceof Error ? e.message : String(e)}${e instanceof Error && e.cause ? ` (${String((e.cause as Error).message ?? e.cause)})` : ''}`;
@@ -1298,16 +1486,13 @@ async function main(): Promise<void> {
       if (manual) {
         const loc = res.headers.get('location');
         if (res.status < 300 || res.status > 399 || !loc) throw new Error(`HTTP ${res.status} and no redirect for ${url}`);
-        writeFileSync(file, `LOCATION ${loc}`);
         return `LOCATION ${loc}`;
       }
       if (!res.ok) throw new Error(`HTTP ${res.status} for ${url}`);
       const bytes = new Uint8Array(await res.arrayBuffer());
       // a PDF (Mississippi's and Maryland's votes) is kept as the verifier's reader reads it (pdfBodyFor); anything else by
       // the page's declared charset, as the verifier reads it
-      const body = looksLikePdfBytes(bytes) ? pdfBodyFor(url, await extractPdfItems(bytes)) : decodeHtmlBytes(bytes, res.headers.get('content-type') ?? '');
-      writeFileSync(file, body);
-      return body;
+      return looksLikePdfBytes(bytes) ? pdfBodyFor(url, await extractPdfItems(bytes)) : decodeHtmlBytes(bytes, res.headers.get('content-type') ?? '');
     }
   }
 
@@ -1336,6 +1521,7 @@ async function main(): Promise<void> {
   const sponsorsOut = ((out as { sponsors?: Record<string, SdSponsorship> }).sponsors ??= {});
   let floor = 0;
   const refusedNow: string[] = [];
+  let unnamedNow = 0;
   for (const bill of bills) {
     let url = idx.billUrl(session, bill);
     if (!url && idx.listUrl && idx.billUrlFromList) {
@@ -1361,11 +1547,19 @@ async function main(): Promise<void> {
     for (const v of [...bi.floor, ...extra]) {
       const isExtra = !bi.floor.includes(v);
       const docs: string[] = [];
+      // Hawaii's cited host answers 403 to a reader (a bot check): its address is cited, never fetched. A vote the reader
+      // cannot place gives no documents to read from the data host, so it is refused, not fetched from the cited host.
+      if (!stateRollCallDocs(v.url) && /^https:\/\/www\.capitol\.hawaii\.gov\//.test(v.url)) {
+        refused.push({ url: v.url, why: 'the reader cannot place this address' });
+        refusedNow.push(`${bill} ${v.url}: the reader cannot place this address`);
+        continue;
+      }
       for (const d of stateRollCallDocs(v.url) ?? [v.url]) docs.push(await get(d, Math.max(idx.minGapMs, stateRollCallMinGapMs(v.url))));
       const rc = buildRollCall(bill, v, docs, session);
       if ('refused' in rc && isExtra) { alsoRefused.push({ url: v.url, why: rc.refused }); continue; }
       if ('refused' in rc) { refused.push({ url: v.url, why: rc.refused }); refusedNow.push(`${bill} ${v.url}: ${rc.refused}`); } else {
         rcs.push(rc);
+        if (rc.unnamed?.length) { unnamedNow += rc.unnamed.length; console.log(`  ${v.url}: ${rc.unnamed.length} members not named: ${rc.unnamed.map((u) => `${u.label} (${u.why})`).join('; ')}`); }
         if (v.tally && v.tally[2] >= 0 && rc.absent !== v.tally[2]) absentDiffers.push(`${v.url} (vote list ${v.tally[2]}, record ${rc.absent})`);
       }
     }
@@ -1373,7 +1567,7 @@ async function main(): Promise<void> {
     if (refused.length) out.refused[bill] = refused; else delete out.refused[bill];
     out.checked[bill] = { vote_list: url, floor: bi.floor.length, read: rcs.length, committee_not_read: bi.committee, voice_not_read: bi.voice, ...(bi.motion ? { motion_not_read: bi.motion } : {}),
       ...(bi.motions?.length ? { motions: bi.motions } : {}), ...(extra.length ? { not_on_the_vote_list: extra.length, not_on_the_vote_list_refused: alsoRefused } : {}), ...(absentDiffers.length ? { absent_count_differs_from_vote_list: absentDiffers } : {}), ...(bi.committeeUrls?.length ? { committee_urls: bi.committeeUrls } : {}),
-      ...(bi.viaIndex?.length ? { vote_index_pages: [...new Set(bi.viaIndex.map((v) => v.index))] } : {}), ...(bi.unread?.length ? { floor_not_read: bi.unread } : {}) };
+      ...(bi.viaIndex?.length ? { vote_index_pages: [...new Set(bi.viaIndex.map((v) => v.index))] } : {}), ...(bi.unread?.length ? { floor_not_read: bi.unread } : {}), ...(bi.earlier ? { earlier_year_votes_not_read_here: bi.earlier } : {}) };
     floor += rcs.length;
     if (ST === 'SD') {
       // the bill's sponsors and its introduced text (see sdSponsorsOnText); a fault refuses the sponsors, not the votes
@@ -1399,6 +1593,7 @@ async function main(): Promise<void> {
     fetched_at: new Date().toISOString(), bills: out.bills, checked: out.checked, refused: out.refused, ...(Object.keys(sponsorsOut).length ? { sponsors: sponsorsOut } : {}),
   }, null, 1));
   console.log(`${bills.length} bills, ${floor} floor roll calls read, ${refusedNow.length} refused, ${asked} requests -> ${outFile}`);
+  if (unnamedNow) console.log(`${unnamedNow} member votes kept as printed: a surname the member list or roster does not name (no line)`);
   for (const r of refusedNow) console.log(`REFUSED ${r}`);
   if (refusedNow.length) process.exit(1);
 }

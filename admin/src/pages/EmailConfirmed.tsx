@@ -40,8 +40,6 @@ export default function EmailConfirmed() {
           completedOnboarding: meData.completed_onboarding ?? false,
         });
 
-        sessionStorage.setItem('admin_token', accessToken);
-
         // Navigate to /profile on the CURRENT origin (replace drops the token
         // hash from history). Hard-coding login.empowered.vote here threw users
         // who confirmed on another origin off-origin, losing the just-set session.

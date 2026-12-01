@@ -12,10 +12,12 @@ import {
   explainNevadaVote, nvMemberName, nvVoteList, parseNevadaVoteUrl,
   explainCaliforniaVote, caQuestionIsOnTheBill, californiaVoteUrl, californiaBillId, isLocalStateRollCallUrl, parseCaliforniaVoteUrl,
   explainOregonVote, orQuestionIsOnTheBill, orTally, parseOregonVoteUrl, oregonVoteUrl, OR_DATA,
-  explainMaineVote, meMajorityReport, meQuestionIsOnTheBill, meQuestionIsRead, meSenators, parseMaineVoteUrl, pdfItemsBody, PDF_ITEMS_MARK, ME_SENATORS,
+  explainMaineVote, maineRecordVoteUrl, type MeVoteRecord, meMajorityReport, meQuestionIsOnTheBill, meQuestionIsRead, parseMaineVoteUrl, pdfItemsBody, PDF_ITEMS_MARK,
   explainMinnesotaVote, mnQuestionIsOnTheBill, mnMembers, mnMemberNames, MN_LABEL_ALIASES, parseMinnesotaVoteUrl, pdfBodyFor,
+  explainHawaiiVote, hawaiiFloorLine, hawaiiLabelMember, hawaiiMembers, hawaiiSeated, hawaiiVoteUrl, parseHawaiiVoteUrl, statePostbackOf, type HiMember,
 } from './stateRollCallEvidence.js';
 import { fetchStateRollCallText, renderStateRollCallHtml, resetStateRollCallPacing } from './adapters/stateRollCallAdapter.js';
+import { ME_HOUSE_ROSTERS, ME_SENATE_LISTS, type MeHouseMember } from './maineLegislatureMembers.js';
 import { verifyEvidence, type StanceRow } from './researchVerifier.js';
 
 // Saved 2026-11-15 from le.utah.gov with the verifier's own user-agent. Neither page prints a party.
@@ -2293,22 +2295,51 @@ describe('state roll-call pages — California lines', () => {
 
 // ── Maine ─────────────────────────────────────────────────────────────────────────────────────────────────
 // Saved 2026-11-19 and 2026-11-20 from legislature.maine.gov (allowed paths; robots.txt disallows /LawMakerWeb only):
-// House and Senate roll-call PDFs, kept as the positioned runs the adapter hands on (pdfItemsBody), one House PDF as
-// the file itself, and the Senate's member list cut to its heading and its members' links (the page also names each
-// senator's party; the fixture does not). No fixture prints a party.
+// House and Senate roll-call PDFs, kept as the positioned runs the adapter hands on (pdfItemsBody), and one House PDF as
+// the file itself; 2026-11-21, the 128th and 129th House PDFs and four 131st Senate PDFs (a pair, a pair marked P and P*,
+// a veto vote, a question stored in pieces), and two 130th Senate PDFs (capital headings, a starred pair explained in a
+// footnote, "Mr. President", "Sanborn H.") and a 130th House veto vote ("ROLL CALL NO. 448V"); two 129th Senate PDFs (the
+// session spelled out, curled quotes, "Sanborn L. excused.", "Excused."). No fixture prints a party. Senators are named from the saved member lists
+// and the 128th-130th House from the saved rosters (maineLegislatureMembers.ts), which a test may change and restore.
 const meFix = (name: string): string => readFileSync(fileURLToPath(new URL(`./__fixtures__/stateRollCall/${name}`, import.meta.url)), 'utf8').replace(/\n$/, '');
 const ME_H131 = 'https://legislature.maine.gov/house/Repository/Documents/131/RollCalls/020.012.131R1.pdf#LD32';
 const ME_H132 = 'https://legislature.maine.gov/house/Repository/Documents/132/RollCalls/034.574.132S1.pdf#LD1971';
-const ME_H130 = 'https://legislature.maine.gov/house/Repository/Documents/130/RollCalls/002.002.130R1.pdf#LD1';
+const ME_H130 = 'https://legislature.maine.gov/house/Repository/Documents/130/RollCalls/004.118.130S1.pdf#LD1138';
+const ME_H130M = 'https://legislature.maine.gov/house/Repository/Documents/130/RollCalls/002.002.130R1.pdf#LD115';
+const ME_H129 = 'https://legislature.maine.gov/house/Repository/Documents/129/RollCalls/049.204.pdf#LD379';
+const ME_H128 = 'https://legislature.maine.gov/house/Repository/Documents/128/RollCalls/00245.pdf#LD9';
+const ME_S760 = 'https://legislature.maine.gov/uploads/visual_edit/roll-call-760-ld-2238.pdf#LD2238';
+const ME_S759 = 'https://legislature.maine.gov/uploads/visual_edit/roll-call-759-ld-2086.pdf#LD2086';
+const ME_S797 = 'https://legislature.maine.gov/uploads/visual_edit/roll-call-797-ld-2086.pdf#LD2086';
+const ME_S783 = 'https://legislature.maine.gov/uploads/visual_edit/roll-call-783-ld-2224.pdf#LD2224';
 const ME_HMOT = 'https://legislature.maine.gov/house/Repository/Documents/132/RollCalls/016.127.132S1.pdf#LD644';
 const ME_S634 = 'https://legislature.maine.gov/uploads/visual_edit/roll-call-634-ld-1971.pdf#LD1971';
 const ME_S454 = 'https://legislature.maine.gov/uploads/visual_edit/roll-call-454-ld-1138.pdf#LD1138';
 const ME_S184 = 'https://legislature.maine.gov/uploads/visual_edit/roll-call-184-ld-16.pdf#LD16';
 const ME_HMIN = 'https://legislature.maine.gov/house/Repository/Documents/131/RollCalls/012.051.131S1.pdf#LD541';
-const meBody: Record<string, string> = { [ME_H131]: 'me-131-house-012', [ME_H132]: 'me-132-house-574', [ME_H130]: 'me-130-house-002', [ME_HMOT]: 'me-132-house-127',
-  [ME_S634]: 'me-132-senate-634', [ME_S454]: 'me-132-senate-454', [ME_S184]: 'me-132-senate-184', [ME_HMIN]: 'me-131-house-051' };
-const ME_SEN = meFix('me-senators-132.html');
-const meDocs = (url: string, body = meFix(`${meBody[url]}.txt`), sen = ME_SEN): string[] => (/uploads/.test(url) ? [body, sen] : [body]);
+const ME_S807 = 'https://legislature.maine.gov/uploads/visual_edit/roll-call-807-ld-1919.pdf#LD1919';
+const ME_S055 = 'https://legislature.maine.gov/uploads/visual_edit/roll-call-55-ld-102-1.pdf#LD102';
+const ME_H448 = 'https://legislature.maine.gov/house/Repository/Documents/130/RollCalls/002.448.130R2.pdf#LD151';
+const ME_S345 = 'https://legislature.maine.gov/uploads/visual_edit/roll-call-345-ld-1811.pdf#LD1811';
+const ME_S154 = 'https://legislature.maine.gov/uploads/visual_edit/roll-call-154-ld-121.pdf#LD121';
+const meBody: Record<string, string> = { [ME_H131]: 'me-131-house-012', [ME_H132]: 'me-132-house-574', [ME_H130]: 'me-130-house-118', [ME_H130M]: 'me-130-house-002', [ME_HMOT]: 'me-132-house-127',
+  [ME_S634]: 'me-132-senate-634', [ME_S454]: 'me-132-senate-454', [ME_S184]: 'me-132-senate-184', [ME_HMIN]: 'me-131-house-051',
+  [ME_H129]: 'me-129-house-204', [ME_H128]: 'me-128-house-245', [ME_S760]: 'me-131-senate-760', [ME_S759]: 'me-131-senate-759',
+  [ME_S797]: 'me-131-senate-797', [ME_S783]: 'me-131-senate-783', [ME_S807]: 'me-130-senate-807', [ME_S055]: 'me-130-senate-055',
+  [ME_H448]: 'me-130-house-448', [ME_S345]: 'me-129-senate-345', [ME_S154]: 'me-129-senate-154' };
+const meDocs = (url: string, body = meFix(`${meBody[url]}.txt`)): string[] => [body];
+/** Run with one saved Senate list or House roster changed (or removed, with null), restoring it after. */
+const meWith = <T,>(saved: Record<number, T>, legislature: number, value: T | null, fn: () => void): void => {
+  const was = saved[legislature];
+  if (value === null) delete saved[legislature]; else saved[legislature] = value;
+  try { fn(); } finally { saved[legislature] = was; }
+};
+const meRoster = (legislature: number, change: (m: MeHouseMember[]) => MeHouseMember[]) => change(ME_HOUSE_ROSTERS[legislature].map((m) => ({ ...m, also: [...m.also] })));
+const meUnnamed = (url: string, docs = meDocs(url)): string[] => {
+  const v = explainMaineVote(docs, url);
+  if ('refused' in v) throw new Error(v.refused);
+  return (v.unnamed ?? []).map((u) => `${u.label}: ${u.why}`);
+};
 const meWhy = (url: string, docs: string[]): string => {
   const v = explainMaineVote(docs, url);
   return 'refused' in v ? v.refused : 'read';
@@ -2324,12 +2355,13 @@ const ME_ABDI = 'Maine House roll call 574 (132nd Legislature, First Special Ses
 const ME_LIBBY = 'Maine Senate roll call 634 (132nd Legislature, First Special Session), LD 1971 - Enactment (2025-06-18): James D. Libby voted Nay.';
 
 describe('state roll-call pages — Maine address', () => {
-  it('knows a House PDF and a Senate PDF named with the LD, read a second apart; the Senate with its member list', () => {
+  it('knows a House PDF and a Senate PDF named with the LD, read a second apart, each alone', () => {
     expect(parseMaineVoteUrl(ME_H132)).toEqual({ state: 'ME', stateName: 'Maine', chamber: 'House', rollNum: 574, ld: 1971,
       file: ME_H132.replace('#LD1971', ''), legislature: 132, session: 'S1', day: 34 });
     expect(parseMaineVoteUrl(ME_S634)).toEqual({ state: 'ME', stateName: 'Maine', chamber: 'Senate', rollNum: 634, ld: 1971, file: ME_S634.replace('#LD1971', '') });
     expect(stateRollCallDocs(ME_H132)).toEqual([ME_H132.replace('#LD1971', '')]);
-    expect(stateRollCallDocs(ME_S634)).toEqual([ME_S634.replace('#LD1971', ''), ME_SENATORS]);
+    // the senators come from the saved list: the live senators page is never asked for
+    expect(stateRollCallDocs(ME_S634)).toEqual([ME_S634.replace('#LD1971', '')]);
     expect(stateRollCallMinGapMs(ME_H132)).toBe(1_000);
     expect(stateRollCallMinGapMs(ME_S634)).toBe(1_000);
     // no LD, the two Legislatures of a House path disagreeing, the disallowed roll-call pages, http, a look-alike host, LD 0
@@ -2337,6 +2369,18 @@ describe('state roll-call pages — Maine address', () => {
       'https://legislature.maine.gov/LawMakerWeb/rollcall.asp?ID=280096418&chamber=House&serialnumber=574',
       'https://legislature.maine.gov/legis/LawMakerWeb/rollcall.asp?ID=280096418&chamber=Senate&serialnumber=634',
       ME_H132.replace('https', 'http'), ME_S634.replace('legislature.maine.gov', 'legislature.maine.gov.example.com'), ME_S634.replace('#LD1971', '#LD0')]) {
+      expect([u, isStateRollCallUrl(u)]).toEqual([u, false]);
+    }
+  });
+
+  it('knows each Legislature\'s House file name, and no other', () => {
+    expect(parseMaineVoteUrl(ME_H128)).toMatchObject({ chamber: 'House', rollNum: 245, ld: 9, legislature: 128, file: ME_H128.replace('#LD9', '') });
+    expect(parseMaineVoteUrl(ME_H129)).toMatchObject({ chamber: 'House', rollNum: 204, ld: 379, legislature: 129, day: 49 });
+    expect(parseMaineVoteUrl(ME_H130)).toMatchObject({ chamber: 'House', rollNum: 118, ld: 1138, legislature: 130, session: 'S1' });
+    const H = 'https://legislature.maine.gov/house/Repository/Documents/';
+    for (const u of [`${H}128/RollCalls/054.252.pdf#LD1`, `${H}128/RollCalls/054.252.128R1.pdf#LD1`, `${H}129/RollCalls/00245.pdf#LD1`,
+      `${H}129/RollCalls/054.252.129R1.pdf#LD1`, `${H}130/RollCalls/054.252.pdf#LD1`, `${H}130/RollCalls/00245.pdf#LD1`,
+      `${H}130/RollCalls/054.252.131R1.pdf#LD1`, `${H}131/RollCalls/00245.pdf#LD1`, `${H}127/RollCalls/00245.pdf#LD1`, `${H}128/RollCalls/0245.pdf#LD1`]) {
       expect([u, isStateRollCallUrl(u)]).toEqual([u, false]);
     }
   });
@@ -2356,7 +2400,11 @@ describe('state roll-call pages — Maine address', () => {
       ['Accept Majority Ought to Pass as Amended by Committee Amendment "A" Report from the Committee on Judiciary', 'for'],
       ['acc maj otp-am by ca-a', 'for'], ['Accept Majority Ought Not Pass Report from the Committee on Judiciary', 'against'],
       ['Accept M ajority Ought Not to Pass Report from the Committee on Judiciary', 'against'],
-      ['Acceptance Majority Ought Not to Pass Report from the Committee on Judiciary', 'against']] as const) {
+      ['Acceptance Majority Ought Not to Pass Report from the Committee on Judiciary', 'against'],
+      // as the Legislative Record prints them: the Senate's motion in capitals, the House's "Acceptance of the", and the
+      // 130th Senate's roll call 344, which prints "AS AMENDMENT"
+      ['ACCEPT the Majority OUGHT NOT TO PASS Report', 'against'], ['Acceptance of the Majority Ought to Pass as Amended Report', 'for'],
+      ['ACCEPT the Majority OUGHT TO PASS AS AMENDMENT Report', 'for']] as const) {
       expect([q, meMajorityReport(q), meQuestionIsRead(q), meQuestionIsOnTheBill(q)]).toEqual([q, way, true, false]);
     }
     for (const q of ['ACC MIN OUGHT NOT TO PASS REP', 'ACC MIN OTP AS AMENDED REP', 'Accept Minority Ought to Pass as Amended Report from the Committee on Taxation',
@@ -2371,7 +2419,7 @@ describe('state roll-call pages — Maine address', () => {
   it('takes enactment, engrossing, final passage and a veto vote as votes on the bill, and every motion as not', () => {
     for (const q of ['Enactment', 'ENACTMENT', 'Enactment - Emer', 'Emergency Enactment', 'Final Enactment', 'PASSAGE TO BE ENGROSSED', 'Passage to be Engrossed as Amended by Committee Amendment "A"',
       'Passage to be Engrossed as Amended by Committee Amendment "A" as Amended by Senate Amendment "B"', 'Final Passage', 'Reconsideration - Veto',
-      'Shall this Bill become law notwithstanding the objections of the Governor?']) {
+      'Shall this Bill become law notwithstanding the objections of the Governor?', 'Passage to be Enacted']) {
       expect([q, meQuestionIsOnTheBill(q)]).toEqual([q, true]);
     }
     // accepting a committee's report is a motion: the bill is not voted on (standing answer 3)
@@ -2390,14 +2438,16 @@ describe('state roll-call pages — Maine address', () => {
     expect(pdfBodyFor('https://www.mnsenate.gov/journals/2025-2026/20250519.pdf#x', items).startsWith(PDF_ITEMS_MARK)).toBe(false);
   });
 
-  it('reads the 132nd Senate\'s member list, and nothing else', () => {
-    const l = meSenators(ME_SEN)!;
-    expect(l.legislature).toBe(132);
-    expect(l.names).toHaveLength(35);
-    expect(l.names).toContain('James D. Libby');
-    expect(meSenators(ME_SEN.replace(/<p>\s*<a href="\/[Dd]istrict\d+">[^<]+<\/a><\/p>\n/g, ''))).toBeNull();
-    expect(meSenators(tamper(ME_SEN, 'Maine Senators', 'Maine Representatives'))).toBeNull();
-    expect(meSenators(tamper(ME_SEN, 'Mike Tipping', 'Donna Bailey'))).toBeNull();
+  it('holds the saved Senate lists of the 128th to 132nd, from allowed pages only, and the House rosters of the 128th to 130th', () => {
+    expect(Object.keys(ME_SENATE_LISTS).map(Number)).toEqual([128, 129, 130, 131, 132]);
+    for (const [l, list] of Object.entries(ME_SENATE_LISTS)) {
+      // 35 seats; a Legislature's list also names a senator who took a seat mid-term
+      expect([l, list.names.length >= 35 && list.names.length <= 37, new Set(list.names).size === list.names.length]).toEqual([l, true, true]);
+      for (const src of list.sources) expect([src, /LawMakerWeb/i.test(src), /^https:\/\/(?:legislature\.maine\.gov|web\.archive\.org)\//.test(src)]).toEqual([src, false, true]);
+    }
+    expect(ME_SENATE_LISTS[132].names).toContain('James D. Libby');
+    expect(ME_SENATE_LISTS[131].names).toContain('Teresa S. Pierce');
+    expect(Object.keys(ME_HOUSE_ROSTERS).map(Number)).toEqual([128, 129, 130]);
   });
 });
 
@@ -2443,19 +2493,117 @@ describe('state roll-call pages — reading Maine', () => {
     expect(meRender(ME_S454).split('\n')[1]).toBe('Question: Passage to be Engrossed as Amended by Committee Amendment "A"');
   });
 
-  it('keeps a Senate surname as printed when no senator or two of them fit it', () => {
-    const t = meRender(ME_S634, meDocs(ME_S634, undefined, tamper(ME_SEN, 'Joseph Martin', 'Joseph Libby')));
-    expect(t).toMatch(/^Nay \(14\): .*; Libby; Martin;/m);
-    expect(stateRollCallLinesFor(ME_S634, t, 'Libby', 'James D. Libby')).toEqual([]);
+  it('keeps a Senate surname as printed when no senator or two of them fit it, and refuses a Legislature with no saved list', () => {
+    const list = ME_SENATE_LISTS[132];
+    meWith(ME_SENATE_LISTS, 132, { ...list, names: list.names.map((n) => (n === 'Joseph Martin' ? 'Joseph Libby' : n)) }, () => {
+      const t = meRender(ME_S634);
+      expect(t).toMatch(/^Nay \(14\): .*; Libby; Martin;/m);
+      expect(stateRollCallLinesFor(ME_S634, t, 'Libby', 'James D. Libby')).toEqual([]);
+      expect(meUnnamed(ME_S634)).toEqual(['Libby: 2 senators of the list share it (James D. Libby, Joseph Libby)', 'Martin: no senator of the list has it']);
+    });
+    expect(meUnnamed(ME_S634)).toEqual([]);
+    meWith(ME_SENATE_LISTS, 132, null, () => expect(meWhy(ME_S634, meDocs(ME_S634))).toBe('no Senate member list of the 132nd Legislature is saved'));
+  });
+
+  it('reads a 131st Senate vote that stores its numbers and words in pieces, a veto vote, and a vote with pairs', () => {
+    // "YEA: 1" "6", "Question" ": E" "nactment", "M" "otion" ": Reconsideration - Veto"
+    expect(meRender(ME_S760).split('\n').slice(0, 3)).toEqual(['Maine Senate roll call 760 (131st Legislature, Second Regular Session), LD 2238, 2024-04-17.',
+      'Question: Enactment', 'Yea 16; Nay 15; Absent 0; Excused 0.']);
+    expect(meRender(ME_S783).split('\n').slice(1, 3)).toEqual(['Question: Enactment', 'Yea 18; Nay 15; Absent 0; Excused 2.']);
+    expect(meRender(ME_S797).split('\n').slice(1, 3)).toEqual(['Question: Reconsideration - Veto', 'Yea 18; Nay 16; Absent 0; Excused 1.']);
+    // two pairs, each a P under Yea and a P under Nay with the pair's number above: listed, not counted, given no line
+    const t = meRender(ME_S760);
+    expect(t).toMatch(/^Paired \(4\): Joseph M\. Baldacci; David P\. LaFountain; Teresa S\. Pierce; Cameron D\. Reny$/m);
+    expect(stateRollCallLinesFor(ME_S760, t, 'Pierce', 'Teresa S. Pierce')).toEqual([]);
+    expect(readStateRollCallRecord(meDocs(ME_S760), ME_S760)!.groups['Absent or not voting']).toEqual(['Joseph M. Baldacci', 'David P. LaFountain', 'Teresa S. Pierce', 'Cameron D. Reny']);
+    // one pair, printed P and P* with no number
+    expect(meRender(ME_S759)).toMatch(/^Paired \(2\): Timothy E\. Nangle; Teresa S\. Pierce$/m);
+  });
+
+  it('refuses a pair that is not one Yea and one Nay, a pair number with no pair, and a row above the heads it cannot read', () => {
+    for (const [url, from, to, why] of [
+      [ME_S760, '1\t441.1\t408.1\t1\n', '', /^a pair mark with no pair number$/],
+      [ME_S760, '1\t441.1\t408.1\t1', '1\t441.1\t408.1\t2', /^pair 2 is not one Yea and one Nay$/],
+      // two numbers right of one P, far enough apart not to read as one number
+      [ME_S760, '1\t441.1\t408.1\t1', '1\t434.0\t408.1\t1\n1\t443.5\t408.1\t3', /^the pair mark of Pierce has 2 pair numbers$/],
+      [ME_S760, '1\t441.1\t408.1\t1', '1\t441.1\t408.1\t1\n1\t500.0\t408.1\t3', /^the vote prints 5 pair numbers for 4 paired members$/],
+      [ME_S760, '1\t441.1\t408.1\t1', '1\t441.1\t418.1\t1', /^a pair number with no member below it/],
+      [ME_S760, '1\t433.7\t404.7\tP', '1\t491.6\t404.7\tP', /^the pair mark of Pierce is under Absent$/],
+      [ME_S759, '1\t433.7\t404.7\tP*', '1\t433.7\t404.7\tP', /^2 paired members and no pair numbers$/],
+      [ME_S759, '1\t464.7\t426.6\tP', '1\t433.7\t426.6\tP', /^pair {2}is not one Yea and one Nay$/],
+      [ME_S797, '(Veto Sustained)', '(Veto Pending)', /^a row the reader cannot read above the column heads: \(Veto Pending\)$/],
+    ] as const) {
+      expect([to, meWhy(url, meTamper(url, from, to))]).toEqual([to, expect.stringMatching(why)]);
+    }
+  });
+
+  it('reads a 130th Senate vote: capital headings, a starred pair with its footnote, the President by office, a surname with an initial', () => {
+    const t = meRender(ME_S807);
+    expect(t.split('\n').slice(0, 3)).toEqual(['Maine Senate roll call 807 (130th Legislature, Second Regular Session), LD 1919, 2022-04-25.',
+      'Question: ENACTMENT', 'Yea 15; Nay 13; Absent 0; Excused 4.']);
+    expect(t).toMatch(/^Paired \(2\): Stacy Brenner; Heather B\. Sanborn$/m);
+    expect(t).toMatch(/^Yea \(15\):.*; Mr\. President(;|$)/m);
+    // the President is printed by office: kept as printed, so no line names him
+    expect(meUnnamed(ME_S807)).toEqual(['Mr. President: the vote names the President by office, not by name']);
+    // "Sanborn H.": the surname and the initial must both fit (the 130th's list holds one Sanborn, Heather)
+    expect(meRender(ME_S055)).toMatch(/Heather B\. Sanborn/);
+    expect(meUnnamed(ME_S055)).toEqual(['Mr. President: the vote names the President by office, not by name']);
+    expect(meUnnamed(ME_S055, meTamper(ME_S055, 'Sanborn H.', 'Sanborn Q.'))).toContain('Sanborn Q.: no senator of the list has it');
+    // a House veto vote prints its number with a V
+    expect(meRender(ME_H448).split('\n')[0]).toMatch(/^Maine House roll call 448 \(130th Legislature, Second Regular Session\), LD 151, 2022-01-26\.$/);
+  });
+
+  it('reads a 129th Senate vote: the session spelled out, a Majority report in curled quotes, an initial in the footer', () => {
+    const t = meRender(ME_S345);
+    expect(t.split('\n')[0]).toBe('Maine Senate roll call 345 (129th Legislature, First Regular Session), LD 1811, 2019-06-19.');
+    expect(t.split('\n')[1]).toMatch(/^Question: Accept the Majority Ought to Pass as Amended by Committee Amendment “A” Report from the Committee on Judiciary$/);
+    // "Sanborn H." and "Sanborn L.": the 129th's list holds both, and the initial names each
+    expect(t).toMatch(/^Excused \(3\): Catherine Breen; Bradlee Farrin; Linda Sanborn$/m);
+    expect(t).toMatch(/; Heather Sanborn;/);
+    expect(meUnnamed(ME_S345)).toEqual(['Mr. President: the vote names the President by office, not by name']);
+    expect(meRender(ME_S154)).toMatch(/^Excused \(2\): /m);
+    // a rc-N address is a Senate address
+    expect(meWhy('https://legislature.maine.gov/uploads/visual_edit/rc-5.pdf#LD12', ['not a pdf'])).toBe('the vote is not a PDF');
+  });
+
+  it('refuses a 129th vote whose question, footer, session or Legislature does not fit', () => {
+    for (const [url, from, to, why] of [
+      [ME_S345, 'Accept the Majority', 'Accept the Minority', /^the question is not a vote on the bill: Accept the Minority/],
+      [ME_S345, 'Amendment “A” (S-357)', 'Amendment «A» (S-357)', /^the question is not a vote on the bill: /],
+      [ME_S345, 'Senator Sanborn L. excused.', 'Senator Sanborn Q. excused.', /^the members the footer names excused or abstaining are not the members marked Exc$/],
+      [ME_S154, 'Senator Moore Excused.', 'Senator Moore Exempted.', /^a footer sentence the reader cannot read: Senator Keim, Senator Moore Exempted\.$/],
+      [ME_S154, 'First Regular Session', 'Third Regular Session', /^the vote prints no session$/],
+      [ME_S154, '129th LEGISLATURE', '130th LEGISLATURE', /^the vote's date 2019-\d\d-\d\d is not in the 130th Legislature$/],
+    ] as const) {
+      expect([to, meWhy(url, meTamper(url, from, to))]).toEqual([to, expect.stringMatching(why)]);
+    }
+    expect(meUnnamed(ME_S154, meTamper(ME_S154, 'Sanborn L.', 'Sanborn Q.'))).toContain('Sanborn Q.: no senator of the list has it');
+  });
+
+  it('refuses a 130th vote whose pair footnote, Legislature or roll-call number does not fit', () => {
+    const P = '1\t202.6\t448.8\tP\n1\t209.9\t448.8\t*';
+    const NOTE = '* Senator Brenner of Cumberland would have voted Yea, requested and received leave of the Senate, to pair her vote with Senator Sanborn of Cumberland who would have voted Nay.';
+    for (const [url, docs, why] of [
+      [ME_S807, meTamper(ME_S807, '* Senator Brenner of', '* Senator Bailey of'), /^the pair footnote names Bailey and Sanborn, not Brenner and Sanborn$/],
+      [ME_S807, meTamper(ME_S807, 'who would have voted Nay.', 'who would have voted Yea.'), /^the pair footnote and the pair marks disagree on how they would have voted$/],
+      [ME_S807, meTamper(ME_S807, '1\t75.6\t26.9\tROLL CALL', `1\t76.6\t60\t${NOTE}\n1\t75.6\t26.9\tROLL CALL`), /^the vote explains more than one pair$/],
+      [ME_S807, [tamper(tamper(meFix('me-130-senate-807.txt'), P, '1\t202.6\t448.8\tX'), '1\t462.5\t317.3\tP', '1\t464.7\t317.3\tX')], /^the vote explains a pair it does not mark$/],
+      [ME_S807, meTamper(ME_S807, '130th LEGISLATURE', '131st LEGISLATURE'), /^the vote's date 2022-04-25 is not in the 131st Legislature$/],
+      [ME_H448, meTamper(ME_H448, 'ROLL CALL NO. 448V', 'ROLL CALL NO. 448X'), /^the vote prints no roll-call number$/],
+      [ME_H448, meTamper(ME_H448, 'ROLL CALL NO. 448V', 'ROLL CALL NO. 449V'), /^the vote is roll call 449$/],
+    ] as const) {
+      expect(meWhy(url, [...docs])).toMatch(why);
+    }
   });
 
   it('refuses a vote that is not on the bill, a Legislature that prints surnames only, and a vote with no LD', () => {
     expect(meWhy(ME_HMIN, meDocs(ME_HMIN))).toBe('the question is not a vote on the bill: ACC MIN OUGHT NOT TO PASS REP');
     expect(meWhy(ME_HMOT, meTamper(ME_HMOT, 'MOTION: ACC MAJ OUGHT NOT TO PASS REP', 'MOTION: ACC MIN OUGHT NOT TO PASS REP'))).toBe('the question is not a vote on the bill: ACC MIN OUGHT NOT TO PASS REP');
     expect(meWhy(ME_S184, meTamper(ME_S184, 'Accept Majority', 'Accept Minority'))).toMatch(/^the question is not a vote on the bill: Accept Minority Ought Not to Pass Report/);
-    expect(meWhy(ME_H130, meDocs(ME_H130))).toBe('the 130th Legislature\'s House votes print surnames only');
     expect(meWhy(ME_H132, ['not a pdf'])).toBe('the vote is not a PDF');
-    expect(meWhy(ME_S634, [meFix('me-132-senate-634.txt')])).toBe('not the vote and its documents');
+    expect(meWhy(ME_S634, [meFix('me-132-senate-634.txt'), '<p>a second body</p>'])).toBe('not the vote and its documents');
+    // a 130th vote reaches the question check like any other
+    expect(meWhy(ME_H130M, meDocs(ME_H130M))).toBe('the question is not a vote on the bill: ACC MIN OUGHT TO PASS REP');
   });
 
   it('refuses a House PDF whose heading is not the address\'s vote', () => {
@@ -2490,7 +2638,7 @@ describe('state roll-call pages — reading Maine', () => {
     }
   });
 
-  it('refuses a Senate PDF whose heading, marks, totals or footer disagree, and a member list of another Legislature', () => {
+  it('refuses a Senate PDF whose heading, marks, totals or footer disagree', () => {
     for (const [from, to, why] of [
       ['ROLL CALL #634', 'ROLL CALL #635', /^the vote is roll call 635$/],
       ['1\t495.5\t766.2\tLD 1971', '1\t495.5\t766.2\tLD 1972', /^the vote is on LD 1972$/],
@@ -2508,8 +2656,104 @@ describe('state roll-call pages — reading Maine', () => {
     ] as const) {
       expect([to, meWhy(ME_S634, meTamper(ME_S634, from, to))]).toEqual([to, expect.stringMatching(why)]);
     }
-    expect(meWhy(ME_S634, meDocs(ME_S634, undefined, tamper(ME_SEN, '132nd Maine Senators', '133rd Maine Senators')))).toBe('the member list is the 133rd Legislature\'s, the vote the 132nd\'s');
-    expect(meWhy(ME_S634, meDocs(ME_S634, undefined, '<p>no list</p>'))).toBe('the member list is not the Senate\'s list of senators');
+  });
+});
+
+describe('state roll-call pages — Maine House 128th to 130th, printed by surname', () => {
+  const pick = (t: string, kind: string): string[] => (new RegExp(`^${kind} \\(\\d+\\): (.*)$`, 'm').exec(t)?.[1] ?? '').split('; ');
+  it('names each member from our roster of that Legislature, and keeps a surname two seated members share', () => {
+    const t = meRender(ME_H130);
+    expect(t.split('\n').slice(0, 3)).toEqual(['Maine House roll call 118 (130th Legislature, First Special Session), LD 1138, 2021-06-03.',
+      'Question: ACC MAJ OUGHT NOT TO PASS REP', 'Yea 79; Nay 62; Not voting 10; Excused 0; Restricted 0.']);
+    // "MartinJ", "MartinR", "MartinT": an initial glued on where members share a surname
+    expect(pick(t, 'Yea')).toEqual(expect.arrayContaining(['Roland Danny Martin', 'Reb Millett', 'Teresa Pierce', 'Bruce White']));
+    expect(pick(t, 'Nay')).toEqual(expect.arrayContaining(['John L. Martin', 'Sawin Millett', 'Dustin Michael White']));
+    expect(pick(t, 'Not voting')).toContain('Thomas H. Martin');
+    // "MillettH": Open States names him "Sawin Millett", with no H; the House's profile name, "H. Sawin Millett Jr.", is under also
+    expect(meUnnamed(ME_H130)).toEqual([]);
+    meWith(ME_HOUSE_ROSTERS, 130, meRoster(130, (r) => r.map((m) => (m.name === 'Sawin Millett' ? { ...m, also: [] } : m))),
+      () => expect(meUnnamed(ME_H130)).toEqual(['MillettH: no seated Reb Millett or Sawin Millett has the initial H']));
+    expect(stateRollCallLinesFor(ME_H130, t, 'Martin', 'John L. Martin')).toEqual([
+      'Maine House roll call 118 (130th Legislature, First Special Session), LD 1138 - ACC MAJ OUGHT NOT TO PASS REP (2021-06-03): John L. Martin voted Nay.']);
+    expect(stateRollCallLinesFor(ME_H130, t, 'Millett', 'Sawin Millett')).toEqual([
+      'Maine House roll call 118 (130th Legislature, First Special Session), LD 1138 - ACC MAJ OUGHT NOT TO PASS REP (2021-06-03): Sawin Millett voted Nay.']);
+
+    const t129 = meRender(ME_H129);
+    expect(t129.split('\n')[2]).toBe('Yea 67; Nay 64; Not voting 17; Excused 2; Restricted 0.');
+    // "Roberts-Lovell": the family of a name under also ("Tiffany Roberts-Lovell", the House's profile in 2019)
+    expect(meUnnamed(ME_H129)).toEqual(['Foley: 2 seated members share it (Bob Foley, Victoria Foley)']);
+    expect(t129).toMatch(/Tiffany Roberts(;|$)/m);
+    meWith(ME_HOUSE_ROSTERS, 129, meRoster(129, (r) => r.map((m) => (m.name === 'Tiffany Roberts' ? { ...m, also: [] } : m))),
+      () => expect(meUnnamed(ME_H129)).toContain('Roberts-Lovell: no seated member of the roster has it'));
+    expect(pick(t129, 'Nay')).toEqual(expect.arrayContaining(['Foley', 'Madam Speaker', 'Teresa Pierce']));
+    expect(stateRollCallLinesFor(ME_H129, t129, 'Foley', 'Victoria Foley')).toEqual([]);
+  });
+
+  it('reads a 128th vote, laid out on its own, with its excused member', () => {
+    const t = meRender(ME_H128);
+    expect(t.split('\n').slice(0, 3)).toEqual(['Maine House roll call 245 (128th Legislature, First Regular Session), LD 9, 2017-06-06.',
+      'Question: ACC MAJ OTP AS AMENDED REP', 'Yea 122; Nay 24; Not voting 4; Excused 1; Restricted 0.']);
+    expect(t).toMatch(/^Excused \(1\): Michael G\. Devin$/m);
+    // "X Lockman", a close mark stored with its label; "Austin, B." and "Austin, S."
+    expect(pick(t, 'Not voting')).toContain('Lawrence E. Lockman');
+    expect(pick(t, 'Yea')).toEqual(expect.arrayContaining(['Betty A. Austin', 'Susan M. W. Austin', 'Robert W. Alley']));
+    // "Casas": Open States' extract spells him "CasÃ¡s"; the roster puts back "Casás", which folds to the label
+    expect(pick(t, 'Yea').concat(pick(t, 'Nay'), pick(t, 'Not voting'))).toContain('Owen D. Casás');
+    expect(meUnnamed(ME_H128)).toEqual(['Fecteau: 2 seated members share it (Justin Fecteau, Ryan Fecteau)',
+      'Foley: 2 seated members share it (Bob Foley, Victoria Foley)', 'White: 2 seated members share it (Bruce White, Dustin Michael White)']);
+    expect(stateRollCallLinesFor(ME_H128, t, 'Alley', 'Robert W. Alley')).toEqual([
+      'Maine House roll call 245 (128th Legislature, First Regular Session), LD 9 - ACC MAJ OTP AS AMENDED REP (2017-06-06): Robert W. Alley voted Yea.']);
+  });
+
+  it('keeps as printed a surname the roster shares, lacks, has unseated that day, or fits to two labels; refuses a missing roster', () => {
+    const was = ME_HOUSE_ROSTERS[130];
+    const pierce = was.find((m) => m.name === 'Teresa Pierce')!;
+    const cases: [MeHouseMember[] | null, string[] | string][] = [
+      [meRoster(130, (r) => [...r, { name: 'Jeffrey K. Pierce', family: 'Pierce', also: [], from: null, to: null }]),
+        ['Pierce: 2 seated members share it (Teresa Pierce, Jeffrey K. Pierce)']],
+      [meRoster(130, (r) => r.filter((m) => m.name !== 'Teresa Pierce')), ['Pierce: no seated member of the roster has it']],
+      [meRoster(130, (r) => r.map((m) => (m.name === pierce.name ? { ...m, to: '2021-06-02' } : m))), ['Pierce: no seated member of the roster has it']],
+      [meRoster(130, (r) => r.filter((m) => m.name !== 'Roland Danny Martin').map((m) => (m.name === 'John L. Martin' ? { ...m, also: ['Roland L. Martin'] } : m))),
+        ['MartinJ: another label fits John L. Martin too', 'MartinR: another label fits John L. Martin too']],
+      [meRoster(130, (r) => r.map((m) => (m.name === 'Reb Millett' ? { ...m, name: 'Roland Danny Martin' } : m))), 'two members render as one name'],
+      [null, 'no House roster of the 130th Legislature is saved'],
+    ];
+    for (const [roster, want] of cases) {
+      meWith(ME_HOUSE_ROSTERS, 130, roster, () => {
+        if (typeof want === 'string') expect(meWhy(ME_H130, meDocs(ME_H130))).toBe(want);
+        else expect(meUnnamed(ME_H130)).toEqual(want);
+      });
+    }
+    expect(ME_HOUSE_ROSTERS[130]).toBe(was);
+  });
+
+  it('refuses a 128th page whose heading, tally, sentences, marks or labels disagree', () => {
+    const body = meFix('me-128-house-245.txt');
+    expect(meWhy(ME_H128, meDocs(ME_H128, body.split('\n').slice(0, 20).join('\n')))).toBe('the vote prints no members');
+    for (const [from, to, why] of [
+      ['128th LEGISLATURE', '129th LEGISLATURE', /^the vote is of the 129 Legislature$/],
+      ['1\t554.4\t754.6\t245', '1\t554.4\t754.6\t246', /^the vote is roll call 246$/],
+      ['MAINE HOUSE OF REPRESENTATIVES', 'MAINE STATE SENATE', /^the vote prints no House heading$/],
+      ['1\t28.8\t713.5\tLD 9', '1\t28.8\t713.5\tLD 10', /^the vote is on LD 10$/],
+      ['6/06/2017', '6/31/2017', /^the date is not a real day$/],
+      ['MOTION: ACC MAJ OTP AS AMENDED REP', 'MOTION: ACC MIN OTP AS AMENDED REP', /^the question is not a vote on the bill: ACC MIN OTP AS AMENDED REP$/],
+      ['YES: 122', 'YES: 123', /^the Yea group lists 122 members and the tally prints 123$/],
+      ['EXCUSED: 1', 'EXCUSED: 2', /^the Excused group lists 1 members and the tally prints 2$/],
+      ['1\t446.4\t617.8\tMOTION: PREVAILS', '1\t446.4\t617.8\tMOTION: TABLED', /^the vote prints no tally$/],
+      ['Rep. Devin excused', 'Rep. Lockman excused', /^the members the sentences name excused are not the members marked E$/],
+      ['Rep. Devin excused pursuant to House Rule 401.12.', 'Rep. Devin left.', /^a sentence the reader cannot read: Rep\. Devin left\.$/],
+      ['1\t201.6\t604.1\tEXCUSED: 1', '1\t201.6\t604.1\tEXCUSED: 1\n1\t28.8\t630.0\tNOTE: 1', /^a header row the reader cannot read: NOTE: 1$/],
+      ['1\t28.8\t549.4\tY', '1\t36.0\t549.4\tY', /^the mark Y of Ackley sits 21\.6 before it$/],
+      ['X Lockman', 'Y Lockman', /^the mark Y of Lockman is stored with its label$/],
+      ['1\t57.6\t549.4\tAckley', '1\t57.6\t549.4\tAckley3', /^a label the reader cannot read: Ackley3$/],
+      ['1\t57.6\t535.7\tAlley', '1\t57.6\t535.7\tAckley', /^a label is printed twice$/],
+      ['1\t28.8\t549.4\tY\n', '', /^a member with no mark: Ackley$/],
+      ['1\t57.6\t549.4\tAckley\n', '', /^a mark Y with no member beside it$/],
+      ['1\t28.8\t549.4\tY', '1\t28.8\t549.4\tY\n1\t36.0\t549.4\tN', /^two marks for Ackley$/],
+      ['YES: 122', 'YES: 123\n1\t28.8\t40.0\tY\n1\t57.6\t40.0\tZed', /^152 members are more than the House's 151$/],
+    ] as const) {
+      expect([to, meWhy(ME_H128, meTamper(ME_H128, from, to))]).toEqual([to, expect.stringMatching(why)]);
+    }
   });
 });
 
@@ -2540,6 +2784,397 @@ describe('state roll-call pages — Maine lines', () => {
     const pdf = readFileSync(fileURLToPath(new URL('./__fixtures__/stateRollCall/me-132-house-574.pdf', import.meta.url)));
     const fetchImpl = async (u: string) => new Response(u === ME_H132.replace('#LD1971', '') ? pdf : 'not found', { status: u === ME_H132.replace('#LD1971', '') ? 200 : 404 });
     expect(await fetchStateRollCallText(ME_H132, { fetchImpl, now: () => 0, sleep: async () => {} })).toBe(meRender(ME_H132));
+    resetStateRollCallPacing();
+  });
+});
+
+
+// ── Hawaii ───────────────────────────────────────────────────────────────────────────────────────────
+// Cut 2026-11-21 from data.capitol.hawaii.gov: each bill page to its title, status tables and text links; each member list
+// to its year field, hidden fields and member cards (name, district, dates). Every party letter is replaced by P.
+const hiPage = (name: string): string => readFileSync(fileURLToPath(new URL(`./__fixtures__/stateRollCall/${name}.html`, import.meta.url)), 'utf8');
+const HI_26H = hawaiiVoteUrl('HB', 2033, 2026, '2026-03-05', 'House', 'Third-Reading');
+const HI_22H = hawaiiVoteUrl('HB', 1688, 2022, '2022-05-03', 'House', 'Final-Reading');
+const HI_22S = hawaiiVoteUrl('HB', 1688, 2022, '2022-05-03', 'Senate', 'Final-Reading');
+const HI_17S = hawaiiVoteUrl('HB', 1478, 2017, '2017-04-11', 'Senate', 'Third-Reading');
+const HI_17H = hawaiiVoteUrl('HB', 1478, 2017, '2017-03-07', 'House', 'Third-Reading');
+const hiFix: Record<string, [string, string]> = {
+  [HI_26H]: ['hi-hb2033-2026-bill', 'hi-h-2026-members'], [HI_22H]: ['hi-hb1688-2022-bill', 'hi-h-2022-members'],
+  [HI_22S]: ['hi-hb1688-2022-bill', 'hi-s-2022-members'], [HI_17S]: ['hi-hb1478-2017-bill', 'hi-s-2017-members'],
+  [HI_17H]: ['hi-hb1478-2017-bill', 'hi-h-2017-members'],
+};
+const hiBodies = (url: string): string[] => hiFix[url].map(hiPage);
+const hiWhy = (url: string, docs = hiBodies(url)): string => { const v = explainHawaiiVote(docs, url); return 'refused' in v ? v.refused : 'read'; };
+const hiRender = (url: string, docs = hiBodies(url)): string => {
+  const t = readStateRollCallDocs(docs, url);
+  if (!t) throw new Error(`the vote did not read: ${hiWhy(url, docs)}`);
+  return t;
+};
+const HI_AMATO = 'Hawaii House vote of 2026-03-05 (2026), HB 2033 - Passed Third Reading: Terez Amato voted No.';
+const hm = (name: string, district: number, from: string | null = null, to: string | null = null): HiMember => {
+  const [given, ...rest] = name.split(' ');
+  return { name, given, family: rest.join(' '), district, from, to };
+};
+
+// The Legislative Record: one PDF per chamber per sitting day, kept at lldc.mainelegislature.org (no robots.txt). Trimmed
+// to the library's cover, the title page and the two pages that hold the vote (fetched 2026-11-22).
+const ME_RH = 'https://lldc.mainelegislature.org/Open/LegRec/128/House/LegRec_2018-07-09_HD_pH1790-1837.pdf#RC729-LD1884';
+const ME_RS = 'https://lldc.mainelegislature.org/Open/LegRec/130/Senate/LegRec_2021-06-14_SD_pS0915-0963.pdf#RC338-LD805';
+const meRec: Record<string, string> = { [ME_RH]: 'me-record-128-house-2018-07-09.txt', [ME_RS]: 'me-record-130-senate-2021-06-14.txt' };
+const meRecDocs = (url: string): string[] => [meFix(meRec[url])];
+/** The Record's body for `url` with each change made in turn (one that changes nothing is skipped), failing the test when one did not apply. */
+const meRecTamper = (url: string, ...changes: [string, string][]): string[] => [changes.filter(([f, t]) => f !== t).reduce((b, [f, t]) => tamper(b, f, t), meFix(meRec[url]))];
+const meRecRead = (url: string, docs = meRecDocs(url)): MeVoteRecord => {
+  const v = explainMaineVote(docs, url);
+  if ('refused' in v) throw new Error(v.refused);
+  return v;
+};
+/** The Senate fixture's closing sentence, as its first two runs print it. */
+const ME_RS_CLOSE1 = '44\t34.2\t142.3\t25 Senators having voted in the affirmative and 10 Senators';
+const ME_RS_CLOSE2 = '44\t34.2\t131.9\thaving voted in the negative, the motion by Senator';
+/** The Senate fixture with its closing sentence's two first runs replaced. */
+const meRsClose = (one: string, two: string, ...more: [string, string][]): string[] =>
+  meRecTamper(ME_RS, [ME_RS_CLOSE1, `44\t34.2\t142.3\t${one}`], [ME_RS_CLOSE2, `44\t34.2\t131.9\t${two}`], ...more);
+
+describe('state roll-call pages — Maine Legislative Record address', () => {
+  it('knows a vote by the day\'s file, its roll call and its LD, read a second apart, alone', () => {
+    expect(parseMaineVoteUrl(ME_RH)).toEqual({ state: 'ME', stateName: 'Maine', chamber: 'House', rollNum: 729, ld: 1884,
+      file: ME_RH.replace('#RC729-LD1884', ''), legislature: 128, recordDay: '2018-07-09' });
+    expect(parseMaineVoteUrl(ME_RS)).toMatchObject({ chamber: 'Senate', rollNum: 338, ld: 805, legislature: 130, recordDay: '2021-06-14' });
+    expect(stateRollCallDocs(ME_RS)).toEqual([ME_RS.replace('#RC338-LD805', '')]);
+    expect(stateRollCallMinGapMs(ME_RS)).toBe(1_000);
+    expect(maineRecordVoteUrl(ME_RS.replace(/#.*/, ''), 338, 805)).toBe(ME_RS);
+    // the later 130th's page numbers carry no letter, and some run to three digits
+    for (const u of ['https://lldc.mainelegislature.org/Open/LegRec/130/Senate/LegRec_2022-04-07_SD_p1785-1817.pdf#RC709-LD1884',
+      'https://lldc.mainelegislature.org/Open/LegRec/129/Senate/LegRec_2019-05-23_SD_pS724-0764.pdf#RC1-LD1']) expect([u, !!parseMaineVoteUrl(u)]).toEqual([u, true]);
+    // a House file in the Senate's folder, a day that is not one, a day outside the Legislature, no roll call, no LD,
+    // roll call 0, http, a look-alike host, a volume's index
+    for (const u of [ME_RS.replace('/Senate/', '/House/'), ME_RS.replace('2021-06-14', '2021-02-30'), ME_RS.replace('2021-06-14', '2019-06-14'),
+      ME_RS.replace('#RC338-LD805', '#LD805'), ME_RS.replace('-LD805', ''), ME_RS.replace('#RC338', '#RC0'), ME_RS.replace('https:', 'http:'),
+      ME_RS.replace('lldc.mainelegislature.org', 'lldc.mainelegislature.org.example.com'),
+      'https://lldc.mainelegislature.org/Open/LegRec/128/House/LegRec128vHD_p2041-2052_RollCallNumberIndex.pdf#RC1-LD1']) {
+      expect([u, parseMaineVoteUrl(u)]).toEqual([u, null]);
+    }
+  });
+});
+
+describe('state roll-call pages — reading Maine\'s Legislative Record', () => {
+  it('reads a 128th House veto vote: bill, question, day, tally, and every member named from the roster', () => {
+    const t = readStateRollCallDocs(meRecDocs(ME_RH), ME_RH)!;
+    expect(t.split('\n').slice(0, 3)).toEqual(['Maine House roll call 729 (128th Legislature, Second Special Session), LD 1884, 2018-07-09.',
+      'Question: Shall this Bill become a law notwithstanding the objections of the Governor', 'Yea 76; Nay 67; Not voting 8; Excused 0; Restricted 0.']);
+    expect(t).toContain('Christopher W. Babbidge');
+    // the same four shared surnames the House's own PDF of the 128th leaves as printed
+    expect(meRecRead(ME_RH).unnamed?.map((u) => u.label)).toEqual(['Fecteau', 'Foley', 'Mason', 'White']);
+    // a title page whose date is stored in pieces ("January 5 , 202 2", the 130th Senate's 2022 files) reads the same
+    expect(meRecRead(ME_RH, meRecTamper(ME_RH, ['beginning June 19, 2018', 'beginning June 19 , 201 8'])).groups.Yea).toHaveLength(76);
+  });
+
+  it('reads a 130th Senate vote to accept the Majority report, each senator named from the member list', () => {
+    const v = meRecRead(ME_RS);
+    expect([v.question, v.groups.Yea.length, v.groups.Nay.length, v.groups.Absent.length, v.groups.Excused.length, v.unnamed]).toEqual(['ACCEPT the Majority OUGHT NOT TO PASS Report', 25, 10, 0, 0, []]);
+    expect(v.groups.Yea).toContain('Troy D. Jackson');
+    expect(readStateRollCallDocs(meRecDocs(ME_RS), ME_RS)!.split('\n')[0]).toBe('Maine Senate roll call 338 (130th Legislature, First Special Session), LD 805, 2021-06-14.');
+  });
+
+  it('reads the Senate\'s other closing sentences: an act, a veto, an emergency measure and a report accepted', () => {
+    expect(meRecRead(ME_RS, meRsClose('25 Senators having voted in the affirmative and 10 Senators', 'having voted in the negative, this Bill was PASSED TO BE ENACTED.')).question).toBe('Enactment');
+    expect(meRecRead(ME_RS, meRsClose('25 Senators having voted in the affirmative and 10 Senators', 'having voted in the negative, was FINALLY PASSED.')).question).toBe('Final Passage');
+    expect(meRecRead(ME_RS, meRsClose('25 Senators having voted in the affirmative and 10 Senators',
+      'having voted in the negative, and 25 being more than two-thirds of the members present and voting, it was the vote of the Senate that the veto of the Governor be OVERRIDDEN.')).question)
+      .toBe('Shall this Bill become law notwithstanding the objections of the Governor');
+    expect(meRecRead(ME_RS, meRsClose('25 Senators having voted in the affirmative and 10 Senators', 'having voted in the negative, the Majority OUGHT NOT TO PASS Report ACCEPTED.')).question)
+      .toBe('ACCEPT the Majority OUGHT NOT TO PASS Report');
+    // an emergency measure's sentence counts no one absent or excused: the seats close the vote instead
+    const emer = meRecRead(ME_RS, meRsClose('This being an Emergency Measure and having received the affirmative vote of 25 Members of the Senate, with 10 Senators',
+      'having voted in the negative, and 25 being more than two-thirds of the entire elected Membership of the Senate, was PASSED TO BE ENACTED.'));
+    expect([emer.question, emer.groups.Yea.length]).toEqual(['Emergency Enactment', 25]);
+  });
+
+  it('refuses a Record whose cover, title page, session, day, header, footer or columns do not fit', () => {
+    const why = (docs: string[], url = ME_RH): string => { const v = explainMaineVote(docs, url); return 'refused' in v ? v.refused : 'read'; };
+    expect(why(meRecTamper(ME_RH, ['MAINE STATE LEGISLATURE', 'MAINE STATE ARCHIVES']))).toMatch(/not the library's cover/);
+    expect(why(meRecTamper(ME_RH, ['One Hundred and Twenty-Eighth Legislature', 'One Hundred and Twenty-Ninth Legislature']))).toMatch(/title page is not the House's Record of the 128th/);
+    expect(why(meRecDocs(ME_RS), ME_RS.replace('/Senate/', '/House/').replace('_SD_', '_HD_'))).toMatch(/title page is not the House's Record/);
+    expect(why(meRecTamper(ME_RH, ['beginning June 19, 2018', 'beginning July 19, 2018']))).toMatch(/began 2018-07-19, not before 2018-07-09/);
+    expect(why(meRecTamper(ME_RH, ['39\t176.7\t747.7\tJOURNAL AND LEGISLATIVE RECORD - HOUSE, July 9, 2018', '39\t176.7\t747.7\tJOURNAL AND LEGISLATIVE RECORD - HOUSE, July 10, 2018']))).toMatch(/page 39 is of 2018-07-10, not 2018-07-09/);
+    expect(why(meRecTamper(ME_RH, ['39\t176.7\t747.7\tJOURNAL AND LEGISLATIVE RECORD - HOUSE, July 9, 2018', '39\t176.7\t747.7\tLEGISLATIVE RECORD - HOUSE, July 9, 2018']))).toMatch(/page 39 prints at its top something/);
+    expect(why(meRecTamper(ME_RH, ['39\t291.2\t38\tH-1826', '39\t291.2\t38\tS-1826']))).toMatch(/page 39 prints at its foot something/);
+    expect(why(meRecTamper(ME_RH, ['39\t338.4\t726.1\tThe SPEAKER:', '39\t300\t726.1\tThe SPEAKER:']))).toMatch(/page 39 prints text between the columns/);
+    expect(why([meFix(meRec[ME_RH]).split('\n').filter((l) => !/^(?:39|40)\t/.test(l)).join('\n')])).toMatch(/no pages past its title page/);
+    expect(why(['%PDF-1.7 not read as runs'])).toMatch(/the Record is not a PDF/);
+  });
+
+  it('refuses a roll call printed twice or nowhere, after another bill or none, or not a vote on the bill', () => {
+    const why = (docs: string[], url = ME_RH): string => { const v = explainMaineVote(docs, url); return 'refused' in v ? v.refused : 'read'; };
+    expect(why(meRecDocs(ME_RH), ME_RH.replace('#RC729', '#RC999'))).toMatch(/prints roll call 999 nowhere/);
+    expect(why(meRecTamper(ME_RH, ['ROLL CALL NO. 730V', 'ROLL CALL NO. 729V']))).toMatch(/prints roll call 729 2 times/);
+    expect(why(meRecDocs(ME_RH), ME_RH.replace('-LD1884', '-LD1885'))).toMatch(/follows LD 1884, not LD 1885/);
+    expect(why(meRecTamper(ME_RS, ['S.P. 123 L.D. 805', 'S.P. 123']), ME_RS)).toMatch(/names no bill before the roll call/);
+    expect(why(meRecTamper(ME_RH, ['39\t407.1\t726.1\tThe pending question before the House is', '39\t407.1\t726.1\tThe question before the House is']))).toMatch(/prints no pending question/);
+    expect(why(meRecTamper(ME_RH, ["39\t324\t715.7\t'Shall this Bill become a law notwithstanding the objections of", "39\t324\t715.7\t'Shall this Bill be tabled pending the objections of"]))).toMatch(/question is not a vote on the bill/);
+    expect(why(meRecTamper(ME_RS, ['44\t99.4\t121.5\tACCEPT', '44\t99.4\t121.5\tTABLE']), ME_RS)).toMatch(/question is not a vote on the bill: TABLE/);
+  });
+
+  it('refuses a House roll call whose groups, tally, sentence, vacancies, labels or seats disagree', () => {
+    const why = (docs: string[]): string => { const v = explainMaineVote(docs, ME_RH); return 'refused' in v ? v.refused : 'read'; };
+    expect(why(meRecTamper(ME_RH, ['Yes, 76; No, 67;', 'Yes 76; No, 67;']))).toMatch(/a roll call the reader cannot read/);
+    expect(why(meRecTamper(ME_RH, ['negative, with 8 being absent, and accordingly the Veto was', 'negative, with 8 being away, and accordingly the Veto was']))).toMatch(/a closing sentence the reader cannot read: , with 8 being away/);
+    expect(why(meRecTamper(ME_RH, ['Yes, 76; No, 67;', 'Yes, 75; No, 67;']))).toMatch(/the Yea group lists 76 members, the tally prints 75 and the sentence 76/);
+    expect(why(meRecTamper(ME_RH, ['76 having voted in the affirmative and 67', '77 having voted in the affirmative and 67']))).toMatch(/the Yea group lists 76 members, the tally prints 76 and the sentence 77/);
+    expect(why(meRecTamper(ME_RH, ['Absent, 8; Excused, 0.', 'Absent, 8; Vacant, 1; Excused, 0.']))).toMatch(/the tally prints 1 vacant seats and the sentence 0/);
+    expect(why(meRecTamper(ME_RH, ['Absent, 8; Excused, 0.', 'Absent, 8; Vacant, 1; Excused, 0.'],
+      ['negative, with 8 being absent, and accordingly the Veto was', 'negative, 1 vacancy, with 8 being absent, and accordingly the Veto was']))).toMatch(/151 members and 1 vacant seats are not the House's 151/);
+    expect(why(meRecTamper(ME_RH, ['YEA - Austin B, Babbidge,', 'YEA - Austin B, 8abbidge,']))).toMatch(/a label the reader cannot read: 8abbidge/);
+    expect(why(meRecTamper(ME_RH, ['YEA - Austin B, Babbidge, Bates,', 'YEA - Austin B, Babbidge, Babbidge,']))).toMatch(/a label is printed twice/);
+    // the roster is asked for by meNameHouse, as for the House's own PDFs
+    meWith(ME_HOUSE_ROSTERS, 128, null, () => expect(why(meRecDocs(ME_RH))).toMatch(/no House roster of the 128th Legislature is saved/));
+  });
+
+  it('refuses a Senate roll call whose lists, sentence, counts, labels or seats disagree', () => {
+    const why = (docs: string[]): string => { const v = explainMaineVote(docs, ME_RS); return 'refused' in v ? v.refused : 'read'; };
+    expect(why(meRecTamper(ME_RS, ['44\t34.2\t183.7\tNAYS:', '44\t34.2\t183.7\tNOES:']))).toMatch(/a roll call the reader cannot read/);
+    expect(why(meRecTamper(ME_RS, ['44\t34.2\t121.5\tof Penobscot to', '44\t34.2\t121.5\tof Penobscot, to']))).toMatch(/a closing sentence the reader cannot read: the motion by Senator/);
+    expect(why(meRsClose('This being an Emergency Measure and having received the affirmative vote of 25 Members of the Senate, with 10 Senators', 'having voted in the negative, with no luck.'))).toMatch(/a closing sentence the reader cannot read: This being/);
+    expect(why(meRsClose('This being an Emergency Measure and having received the affirmative vote of 25 Members of the Senate, with 10 Senators',
+      'having voted in the negative, and 25 being less than two-thirds of the entire elected Membership of the Senate, was PASSED TO BE ENACTED.'))).toMatch(/emergency sentence's two-thirds clause does not fit/);
+    expect(why(meRsClose('25 Senators having voted in the affirmative and 10 Senators',
+      'having voted in the negative, and 25 being more than two-thirds of the members present and voting, it was the vote of the Senate that the veto of the Governor be SUSTAINED.'))).toMatch(/veto sentence's two-thirds clause does not fit/);
+    expect(why(meRsClose('24 Senators having voted in the affirmative and 10 Senators', 'having voted in the negative, the motion by Senator'))).toMatch(/the Yea group lists 25 members and the sentence 24/);
+    expect(why(meRsClose('25 Senators having voted in the affirmative and 10 Senators', 'having voted in the negative, with 0 Senators being excused and 0 Senators being excused, the motion by Senator'))).toMatch(/counts one group twice/);
+    expect(why(meRecTamper(ME_RS, ['Senators: BALDACCI, BENNETT, BLACK,', 'Senators: BALDACCI, Bennett, BLACK,']))).toMatch(/a label the reader cannot read: Bennett/);
+    expect(why(meRecTamper(ME_RS, ['Senators: BALDACCI, BENNETT, BLACK,', 'Senators: BALDACCI, BALDACCI, BLACK,']))).toMatch(/a label is printed twice/);
+    expect(why(meRecTamper(ME_RS, ['Senators: BALDACCI, BENNETT, BLACK,', 'Senators: JACKSON T., BENNETT, BLACK,']))).toMatch(/two labels name one senator/);
+    expect(why(meRecTamper(ME_RS, ['Senators: BAILEY, BREEN, CARNEY, CHIPMAN,', 'Senators: BAILEY, JACKSON T., CARNEY, CHIPMAN,']))).toMatch(/two labels name one senator/);
+    // an emergency measure with a senator dropped: nothing counts the other groups, so the seats must all be filled
+    expect(why(meRsClose('This being an Emergency Measure and having received the affirmative vote of 24 Members of the Senate, with 10 Senators',
+      'having voted in the negative, and 24 being more than two-thirds of the entire elected Membership of the Senate, was PASSED TO BE ENACTED.',
+      ['Senators: BALDACCI, BENNETT, BLACK,', 'Senators: BENNETT, BLACK,']))).toMatch(/34 members are not the Senate's 35, and the sentence does not count the Absent or Excused group/);
+    // the same senator dropped where the sentence counts every group is the 2022 vacancy: read
+    expect(meRecRead(ME_RS, meRsClose('24 Senators having voted in the affirmative and 10 Senators', 'having voted in the negative, the motion by Senator',
+      ['Senators: BALDACCI, BENNETT, BLACK,', 'Senators: BENNETT, BLACK,'])).groups.Yea).toHaveLength(24);
+    meWith(ME_SENATE_LISTS, 130, null, () => expect(why(meRecDocs(ME_RS))).toMatch(/no Senate member list of the 130th Legislature is saved/));
+  });
+});
+
+describe('state roll-call pages — Hawaii address', () => {
+  it('knows a vote cited on www by bill, year, day, chamber and kind, and reads it from the data host a second apart', () => {
+    expect(HI_26H).toBe('https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=2033&year=2026#2026-03-05-House-Third-Reading');
+    expect(parseHawaiiVoteUrl(HI_26H)).toEqual({ state: 'HI', stateName: 'Hawaii', type: 'HB', number: 2033, year: 2026, date: '2026-03-05', chamber: 'House', kind: 'Third-Reading', bill: 'HB 2033' });
+    expect(stateRollCallDocs(HI_26H)).toEqual(['https://data.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=2033&year=2026',
+      'https://data.capitol.hawaii.gov/legislature/legislators.aspx?chamber=H&year=2026']);
+    expect(stateRollCallDocs(HI_22S)![1]).toBe('https://data.capitol.hawaii.gov/legislature/legislators.aspx?chamber=S&year=2022');
+    expect(stateRollCallMinGapMs(HI_26H)).toBe(1_000);
+    expect(isStateRollCallUrl(HI_26H)).toBe(true);
+    // cited on the data host, plain http, no vote after the #, a kind it does not read, a look-alike host, and a day of
+    // another year (a carried-over bill's first-year vote is cited on its own year's page, once)
+    for (const u of [HI_26H.replace('www.', 'data.'), HI_26H.replace('https', 'http'), HI_26H.replace(/#.*/, ''), HI_26H.replace('Third-Reading', 'Second-Reading'),
+      HI_26H.replace('www.capitol.hawaii.gov', 'www.capitol.hawaii.gov.example.com'), hawaiiVoteUrl('SB', 1037, 2018, '2017-03-07', 'Senate', 'Third-Reading')]) {
+      expect(isStateRollCallUrl(u)).toBe(false);
+    }
+  });
+
+  it('chooses the member list\'s year by the form the page posts, and only for a member list', () => {
+    const pb = statePostbackOf(stateRollCallDocs(HI_22H)![1])!;
+    expect(pb.page).toBe('https://data.capitol.hawaii.gov/legislature/legislators.aspx?chamber=H');
+    const form = pb.form(hiPage('hi-h-2026-members'));
+    expect(form.get('ctl00$MainContent$DropDownListYear')).toBe('2022');
+    expect(form.get('__EVENTTARGET')).toBe('ctl00$MainContent$DropDownListYear');
+    expect([form.get('__VIEWSTATE'), form.get('__EVENTVALIDATION'), form.get('__VIEWSTATEGENERATOR')]).toEqual(['cut', 'cut', 'cut']);
+    expect(() => pb.form(tamper(hiPage('hi-h-2026-members'), 'name="__EVENTVALIDATION" id="__EVENTVALIDATION"', 'name="__OTHER" id="__OTHER"'))).toThrow(/has no __EVENTVALIDATION/);
+    expect(() => pb.form('<html></html>')).toThrow(/has no year field/);
+    expect(statePostbackOf(HI_26H)).toBeNull();
+    expect(statePostbackOf(stateRollCallDocs(HI_26H)![0])).toBeNull();
+  });
+});
+
+describe('state roll-call pages — Hawaii status rows', () => {
+  it('reads a House floor vote: the members named, and no Aye count, since the House prints none', () => {
+    expect(hawaiiFloorLine('Passed Third Reading with Representative(s) Garcia voting aye with reservations; Representative(s) Amato, Lee, M. voting no (2) and Representative(s) Perruso excused (1).  Transmitted to Senate.', 'House'))
+      .toEqual({ kind: 'Third-Reading', passed: true, question: 'Passed Third Reading', ayes: null, named: { 'Aye with reservations': ['Garcia'], No: ['Amato', 'Lee, M.'], Excused: ['Perruso'] } });
+    // the clause of ayes with reservations is left out on some votes (2017)
+    expect(hawaiiFloorLine('Passed Final Reading with none voting no (0) and Representative(s) Ichiyama excused (1).', 'House')!.named)
+      .toEqual({ 'Aye with reservations': [], No: [], Excused: ['Ichiyama'] });
+    expect(hawaiiFloorLine('Failed to pass Third Reading with none voting aye with reservations; none voting no (0) and none excused (0).', 'House')).toMatchObject({ kind: 'Third-Reading', passed: false });
+  });
+
+  it('reads a Senate floor vote in both of its forms, with every label form the page prints', () => {
+    expect(hawaiiFloorLine('Report adopted; Passed Third Reading, as amended (SD 2). Ayes, 22; Aye(s) with reservations: Senator(s) Lee, C. . Noes, 2 (Senator(s) S. Chang, J.Keohokalole). Excused, 1 (Senator(s) Awa).  Transmitted to House.', 'Senate'))
+      .toEqual({ kind: 'Third-Reading', passed: true, question: 'Report adopted; Passed Third Reading, as amended (SD 2)', ayes: 22, named: { 'Aye with reservations': ['Lee, C.'], No: ['S. Chang', 'J.Keohokalole'], Excused: ['Awa'] } });
+    expect(hawaiiFloorLine('Passed Final Reading, as amended (CD 1). 24 Aye(s); Aye(s) with reservations: none . 1 No(es): Senator(s) Awa. 0 Excused: none.', 'Senate'))
+      .toMatchObject({ kind: 'Final-Reading', ayes: 24, named: { No: ['Awa'], Excused: [] } });
+    // the clause of ayes with reservations left out
+    expect(hawaiiFloorLine('Failed to pass Third Reading. Ayes, 9. Noes, 16 (Senator(s) Awa, Fevella, Inouye, Kanuha, Keith-Agaran, Kidani, Kim, Lee, C., Misalucha, Moriwaki, Nishihara, Rhoads, Riviere, San Buenaventura, Shimabukuro, Wakai). Excused, 0 (none).', 'Senate'))
+      .toMatchObject({ passed: false, ayes: 9, named: { No: expect.arrayContaining(['Lee, C.', 'San Buenaventura', 'Keith-Agaran']) } });
+  });
+
+  it('reads a House veto override with its printed counts', () => {
+    expect(hawaiiFloorLine('Veto overridden with 45 Ayes; 5 Noes Representative(s) Amato, Garcia, Matsumoto, Pierick, Ward; and 1 Excused Representative(s) Perruso.', 'House'))
+      .toMatchObject({ kind: 'Veto-Override', ayes: 45, named: { No: ['Amato', 'Garcia', 'Matsumoto', 'Pierick', 'Ward'], Excused: ['Perruso'] } });
+  });
+
+  it('reads no second reading, referral, committee report or motion, and refuses a count that is not the members named', () => {
+    expect(hawaiiFloorLine('Passed Second Reading as amended in HD 1 and referred to the committee(s) on FIN with none voting aye with reservations; none voting no (0) and none excused (0).', 'House')).toBeNull();
+    expect(hawaiiFloorLine('The committee(s) on JDC recommend(s) that the measure be PASSED, WITH AMENDMENTS. The votes in JDC were as follows: 5 Aye(s)', 'Senate')).toBeNull();
+    expect(hawaiiFloorLine('Passed Third Reading', 'House')).toBeNull();
+    expect(() => hawaiiFloorLine('Passed Third Reading with none voting aye with reservations; Representative(s) Amato voting no (2) and none excused (0).', 'House')).toThrow(/a count that is not the members named/);
+    expect(() => hawaiiFloorLine('Passed Third Reading, as amended (SD 2). Ayes, 24; Aye(s) with reservations: none . Noes, 0 (Senator(s) Awa). Excused, 0 (none).', 'Senate')).toThrow(/a count that is not the members named/);
+    expect(hawaiiFloorLine('Passed Third Reading by a show of hands.', 'Senate')).toBeNull();
+  });
+});
+
+describe('state roll-call pages — Hawaii members', () => {
+  it('reads the year\'s member list, with the dates of a member who joined or left, and refuses another year or chamber', () => {
+    const ms = hawaiiMembers(hiPage('hi-h-2026-members'), 'House', 2026);
+    expect(ms).toHaveLength(52);
+    expect(ms.find((m) => m.family === 'Holt')).toMatchObject({ name: 'Daniel Holt', district: 28, from: null, to: '2026-02-13' });
+    expect(ms.find((m) => m.family === 'Hartsfield')).toMatchObject({ district: 36, from: '2026-01-12', to: null });
+    expect(ms.find((m) => m.family === 'Alcos')).toMatchObject({ name: 'David Alcos III', given: 'David' });
+    expect(() => hawaiiMembers(hiPage('hi-h-2026-members'), 'House', 2022)).toThrow(/is of 2026, not 2022/);
+    expect(() => hawaiiMembers(hiPage('hi-h-2026-members'), 'Senate', 2026)).toThrow(/it is not the Senate's/);
+  });
+
+  it('seats a dated member inside their dates, and leaves unplaced an undated member whose district changed hands that year', () => {
+    const ms = [hm('Ann Able', 1), hm('Ben Baker', 2, null, '2026-02-13'), hm('Cal Cole', 2), hm('Dee Dunn', 3, '2026-01-12'), hm('Eve Ennis', 4, null, '2026-01-02')];
+    const at = (day: string) => { const s = hawaiiSeated(ms, day); return [s.seated.map((m) => m.given), s.uncertain.map((m) => m.given)]; };
+    expect(at('2026-02-01')).toEqual([['Ann', 'Ben', 'Dee'], []]);
+    // Cal is the likely successor, but the list does not date him: he may or may not have sat
+    expect(at('2026-03-05')).toEqual([['Ann', 'Dee'], ['Cal']]);
+    // before Dee's appointment, district 3 is empty; after Eve left, district 4 is
+    expect(at('2026-01-05')).toEqual([['Ann', 'Ben'], []]);
+    expect(() => hawaiiSeated([...ms, hm('Fay Fox', 3, '2026-01-01')], '2026-03-05')).toThrow(/district 3 has two members on 2026-03-05/);
+    expect(() => hawaiiSeated([...ms, hm('Gus Gray', 1)], '2026-03-05')).toThrow(/district 1 has 2 members with no dates/);  });
+
+  it('seats a successor the list gives only an end date after the member before them left (2024 Senate district 22)', () => {
+    const d22 = [hm('Maile Shimabukuro', 22, null, '2024-05-31'), hm('Cross Crabbe', 22, null, '2024-11-05')];
+    const at = (day: string) => { const s = hawaiiSeated(d22, day); return [s.seated.map((m) => m.given), s.uncertain.map((m) => m.given)]; };
+    expect(at('2024-03-05')).toEqual([['Maile'], []]);
+    expect(at('2024-05-31')).toEqual([['Maile'], []]);
+    // when Crabbe was appointed the list does not say: after Shimabukuro left he may or may not have sat
+    expect(at('2024-06-10')).toEqual([[], ['Cross']]);
+    expect(at('2024-11-06')).toEqual([[], []]);
+  });
+
+  it('names a member by family name, and by the initial the page adds when two members share it', () => {
+    const seated = [hm('Chris Lee', 25), hm('Mike Lee', 3), hm('Stanley Chang', 9), hm('Jarrett Keohokalole', 24), hm('Sue Keohokapu-Lee Loy', 4), hm('Terez Amato', 5)];
+    expect(hawaiiLabelMember('Amato', seated)?.name).toBe('Terez Amato');
+    expect(hawaiiLabelMember('Lee, C.', seated)?.name).toBe('Chris Lee');
+    expect(hawaiiLabelMember('S. Chang', seated)?.name).toBe('Stanley Chang');
+    expect(hawaiiLabelMember('J.Keohokalole', seated)?.name).toBe('Jarrett Keohokalole');
+    expect(hawaiiLabelMember('Keohokapu-Lee Loy', seated)?.name).toBe('Sue Keohokapu-Lee Loy');
+    // two members fit, or none does
+    expect(hawaiiLabelMember('Lee', seated)).toBeNull();
+    expect(hawaiiLabelMember('Lee, J.', seated)).toBeNull();
+    expect(hawaiiLabelMember('Chang, T.', seated)).toBeNull();
+  });
+});
+
+describe('state roll-call pages — reading Hawaii', () => {
+  it('reads a 2026 House vote: the Ayes are the members seated that day less those named', () => {
+    const t = hiRender(HI_26H);
+    expect(t.split('\n').slice(0, 3)).toEqual(['Hawaii House vote of 2026-03-05 (2026), HB 2033, Third Reading.', 'Question: Passed Third Reading',
+      'Aye 48; Aye with reservations 0; No 1; Excused 1.']);
+    expect(t).toMatch(/^No \(1\): Terez Amato$/m);
+    expect(t).toMatch(/^Excused \(1\): Amy A\. Perruso$/m);
+    // Holt left on 02-13 and Hartsfield joined on 01-12; Ratcliffe, Holt's undated successor, is unplaced and in no group
+    expect(t).not.toMatch(/Daniel Holt|Ratcliffe/);
+    expect(t).toMatch(/Daisy Hartsfield/);
+    expect(explainHawaiiVote(hiBodies(HI_26H), HI_26H)).toMatchObject({ unplaced: ['M. Cov Ratcliffe'] });
+  });
+
+  it('reads a Senate vote whose printed Aye count equals the members seated less those named', () => {
+    expect(hiRender(HI_22S).split('\n').slice(0, 3)).toEqual(['Hawaii Senate vote of 2022-05-03 (2022), HB 1688, Final Reading.',
+      'Question: Passed Final Reading, as amended (CD 1)', 'Aye 25; Aye with reservations 0; No 0; Excused 0.']);
+    expect(hiRender(HI_17S).split('\n')[2]).toBe('Aye 25; Aye with reservations 0; No 0; Excused 0.');
+  });
+
+  it('reads a 2022 final reading and a 2017 third reading of the House', () => {
+    expect(hiRender(HI_22H).split('\n').slice(1, 3)).toEqual(['Question: Passed Final Reading as amended in CD 1', 'Aye 48; Aye with reservations 0; No 2; Excused 0.']);
+    expect(hiRender(HI_22H)).toMatch(/^No \(2\): Bob McDermott; Gene Ward$/m);
+    expect(explainHawaiiVote(hiBodies(HI_22H), HI_22H)).toMatchObject({ unplaced: ['Luella Costales'] });
+    expect(hiRender(HI_17H).split('\n')[2]).toBe('Aye 50; Aye with reservations 0; No 0; Excused 1.');
+  });
+
+  it('maps the record to Yea (ayes with reservations too), Nay and Absent, with no party', () => {
+    const r = readStateRollCallRecord(hiBodies(HI_26H), HI_26H)!;
+    expect(r).toMatchObject({ bill: 'HB 2033', date: '2026-03-05', chamber: 'House' });
+    expect([r.groups.Yea.length, r.groups.Nay, r.groups['Absent or not voting']]).toEqual([48, ['Terez Amato'], ['Amy A. Perruso']]);
+    expect(hiRender(HI_26H)).not.toMatch(/\((?:D|R|P)\)/);
+  });
+
+  it('refuses a vote whose page or member list does not hold together', () => {
+    const [b, m] = hiBodies(HI_26H);
+    // the member list of another year, the page of another bill, the wrong number of documents
+    expect(hiWhy(HI_26H, [b, hiPage('hi-h-2022-members')])).toMatch(/the member list is of 2022, not 2026/);
+    expect(hiWhy(HI_26H, [hiPage('hi-hb1688-2022-bill'), m])).toMatch(/^the page is for HB 1688, not HB 2033$/);
+    expect(hiWhy(HI_26H, [b])).toBe('not a bill page and a member list');
+    // a vote the page does not hold on that day, or a label no seated member fits
+    expect(hiWhy(HI_26H.replace('2026-03-05', '2026-03-06'), [b, m])).toMatch(/^the page holds 0 House Third Reading votes on 2026-03-06$/);
+    expect(hiWhy(HI_26H, [tamper(b, 'Representative(s) Amato voting no', 'Representative(s) Amatox voting no'), m])).toMatch(/^"Amatox" is not exactly one member seated on 2026-03-05$/);
+    // Holt, who left on 02-13, is named in the vote
+    expect(hiWhy(HI_26H, [tamper(b, 'Representative(s) Amato voting no', 'Representative(s) Holt voting no'), m])).toMatch(/^"Holt" is not exactly one member seated/);
+    // a member named twice
+    expect(hiWhy(HI_26H, [tamper(b, 'Representative(s) Perruso excused (1)', 'Representative(s) Amato excused (1)'), m])).toMatch(/Terez Amato is named twice/);
+    // the Senate's printed Aye count no longer closes
+    const [sb, sm] = hiBodies(HI_22S);
+    const row = /Passed Final Reading, as amended \(CD 1\)\. Ayes, 25;/.exec(sb);
+    expect(row).not.toBeNull();
+    expect(hiWhy(HI_22S, [tamper(sb, row![0], row![0].replace('Ayes, 25', 'Ayes, 24')), sm])).toMatch(/^the page prints 24 Ayes and the members seated less those named are 25$/);
+    // a member card the reader cannot read
+    expect(hiWhy(HI_26H, [b, tamper(m, '<strong>Holt, Daniel (P)</strong>', '<strong>Holt Daniel</strong>')])).toMatch(/a member card the reader cannot read/);
+  });
+});
+
+describe('state roll-call pages — Hawaii lines', () => {
+  const t = hiRender(HI_26H);
+
+  it('builds one line for a member and verifies it', () => {
+    expect(stateRollCallLinesFor(HI_26H, t, 'Amato', 'Terez Amato')).toEqual([HI_AMATO]);
+    expect(verifyStateRollCallLine(HI_AMATO, HI_26H, t, 'Amato', 'Terez Amato')).toMatchObject({ verdict: 'verified' });
+    expect(parseStateRollCallLine(HI_AMATO)).toMatchObject({ state: 'HI', chamber: 'House', vote: 'No', name: 'Terez Amato', bill: 'HB 2033', date: '2026-03-05' });
+  });
+
+  it('refuses the line with the vote flipped, given to another member, or on another day', () => {
+    const v = (line: string, last = 'Amato', full = 'Terez Amato', url = HI_26H) => verifyStateRollCallLine(line, url, t, last, full).verdict;
+    expect(v(HI_AMATO.replace('voted No', 'voted Aye'))).not.toBe('verified');
+    expect(v(HI_AMATO.replace('Terez Amato', 'Amy A. Perruso'), 'Perruso', 'Amy A. Perruso')).not.toBe('verified');
+    expect(v(HI_AMATO, 'Perruso', 'Amy A. Perruso')).not.toBe('verified');
+    expect(v(HI_AMATO.replace('2026-03-05', '2026-03-06'))).not.toBe('verified');
+  });
+
+  it('gives an excused member "was excused", an Aye "voted Aye", and an unplaced member no line', () => {
+    expect(stateRollCallLinesFor(HI_26H, t, 'Perruso', 'Amy A. Perruso')).toEqual(['Hawaii House vote of 2026-03-05 (2026), HB 2033 - Passed Third Reading: Amy A. Perruso was excused.']);
+    expect(stateRollCallLinesFor(HI_26H, t, 'Alcos', 'David Alcos III')).toEqual(['Hawaii House vote of 2026-03-05 (2026), HB 2033 - Passed Third Reading: David Alcos III voted Aye.']);
+    expect(stateRollCallLinesFor(HI_26H, t, 'Ratcliffe', 'M. Cov Ratcliffe')).toEqual([]);
+    expect(stateRollCallLinesFor(HI_26H, t, 'Holt', 'Daniel Holt')).toEqual([]);
+  });
+});
+
+describe('state roll-call pages — the Hawaii adapter', () => {
+  it('reads the bill page by GET and the member list by the form its own page posts, and never asks the cited host', async () => {
+    resetStateRollCallPacing();
+    let clock = 9_000_000;
+    const asked: string[] = [];
+    const [bill, members22] = hiBodies(HI_22H);
+    const deps = {
+      now: () => clock, sleep: async (ms: number) => { clock += ms; },
+      fetchImpl: async (u: string, init?: RequestInit) => {
+        asked.push(`${init?.method ?? 'GET'} ${u}`);
+        clock += 100;
+        if (u.startsWith('https://data.capitol.hawaii.gov/session/measure_indiv.aspx')) return new Response(bill, { status: 200 });
+        if (u === 'https://data.capitol.hawaii.gov/legislature/legislators.aspx?chamber=H') {
+          // the page answers the current year to a GET, and the year posted to a POST
+          if (init?.method !== 'POST') return new Response(hiPage('hi-h-2026-members'), { status: 200 });
+          const form = new URLSearchParams(String(init.body));
+          return new Response(form.get('ctl00$MainContent$DropDownListYear') === '2022' ? members22 : '', { status: 200 });
+        }
+        return new Response('', { status: 403 });
+      },
+    };
+    expect(await fetchStateRollCallText(HI_22H, deps)).toBe(hiRender(HI_22H));
+    expect(asked).toEqual(['GET https://data.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=HB&billnumber=1688&year=2022',
+      'GET https://data.capitol.hawaii.gov/legislature/legislators.aspx?chamber=H', 'POST https://data.capitol.hawaii.gov/legislature/legislators.aspx?chamber=H']);
+    expect(asked.some((a) => a.includes('www.'))).toBe(false);
     resetStateRollCallPacing();
   });
 });
