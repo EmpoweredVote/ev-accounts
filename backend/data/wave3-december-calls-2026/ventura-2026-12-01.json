@@ -1,0 +1,101 @@
+{
+  "generated": "2026-12-01T08:45:00Z",
+  "what": "Las Virgenes Unified School District, Governing Board Member (3 seats) — the Los Angeles / Ventura shared contest, and THE LAST of the five cross-county contests CC_0558 held back.",
+
+  "certification": {
+    "signed_instrument_read": true,
+    "certified": "2026-11-25",
+    "by": "Michelle Ascencion, Ventura County Clerk-Recorder and Registrar of Voters",
+    "instrument": "County press release 'Ventura County Certifies the November 3, 2026 General Election', dated 11/25/2026",
+    "quote": "Ventura County Clerk-Recorder and Registrar of Voters Michelle Ascencion announced the certification of the November 3rd General Election on November 25, 2026.",
+    "note": "A named instrument, unlike Orange (CC_0564), where no certificate had been published and the file leaned on a results label plus the state's figures.",
+    "⚠_sos_column": "The Secretary of State's unprocessed-ballots page shows Ventura with 0 remaining and 0 to cure but 'Next Results Expected: N/A' rather than COMPLETED — unlike Kern, Los Angeles, Orange and San Bernardino. That difference prompted the check and turned out to mean nothing: the county had certified five days before."
+  },
+
+  "🔴_the_county_page_links_a_stale_version": {
+    "what": "clerkrecorder.venturacounty.gov links Clarity version 'web.345435'. /CA/Ventura/127362/current_ver.txt answers 387479.",
+    "why_it_matters": "Reading the linked version would have repeated exactly the defect CC_0565 found in San Bernardino — summing a snapshot the publisher had already superseded.",
+    "rule": "▶ On a Clarity host, read current_ver.txt FIRST and build the path from it. Never trust the version embedded in a page link."
+  },
+
+  "sources": [
+    {
+      "id": "clarity-summary",
+      "url": "https://results.enr.clarityelections.com/CA/Ventura/127362/387479/json/en/summary.json",
+      "what": "Clarity summary JSON, 118 contests",
+      "⚠": "Its TV (total votes) and BC (ballots cast) fields are 0 for every contest in this file — they are not populated. A reader that trusted TV as the contest total would read zero."
+    },
+    {
+      "id": "clarity-detail",
+      "url": "https://results.enr.clarityelections.com/CA/Ventura/127362/387479/reports/detailxml.zip",
+      "what": "Clarity detail report, 23 MB of XML, 118 <Contest> elements — a genuinely different document from the summary",
+      "local_extract": "raw/vc-las-virgenes-detail-2026-12-01.xml"
+    },
+    {
+      "id": "la-booklet",
+      "what": "Los Angeles County, List of Offices booklet (raw/list-of-offices-booklet-8-14-2026-v-2.pdf), page 9 and the footnote legend on page 15"
+    }
+  ],
+
+  "contest": {
+    "name": "Las Virgenes Unified School District, Governing Board Member",
+    "seats": 3,
+    "race_id": "5fd9a005-3769-406a-954f-d934c4ed3546",
+    "race_office_id": "39028c31-c6fa-4734-a78a-d38c135f959d",
+    "la_contest_id": "10652",
+    "ventura_contest_key": 43,
+    "handover": "2026-12-11",
+    "handover_rule": "office_swearing_in rule_id 'ca-edc-5017'",
+    "candidates": [
+      { "name": "ANGELA CUTBILL",  "rc_id": "275342ca-e66d-4ad5-8b97-9537db6a853e", "politician_id": "60f3632e-892a-4c7a-bd10-92994858eaa1", "la": 14993, "ventura": 450, "combined": 15443, "rank": 1, "outcome": "won",  "incumbent": true },
+      { "name": "DALLAS LAWRENCE", "rc_id": "adf66625-684f-496f-9551-cf9548e53446", "politician_id": "8622fa01-401f-4638-9511-a502050eaa4f", "la": 12759, "ventura": 386, "combined": 13145, "rank": 2, "outcome": "won",  "incumbent": true },
+      { "name": "CORAL EDWARDSEN", "rc_id": "1ca7ade9-91d3-41af-bb5e-52afd26c2760", "politician_id": "58cb4afb-4ad1-4b21-b789-c62f25cd7c4f", "la": 11075, "ventura": 346, "combined": 11421, "rank": 3, "outcome": "won",  "incumbent": false },
+      { "name": "SANDRA POPE",     "rc_id": "7872c729-5ccc-4e1f-bd51-070a60d3a469", "politician_id": "c54c1794-160e-433b-81f8-0923f3edcc46", "la": 10049, "ventura": 331, "combined": 10380, "rank": 4, "outcome": "lost", "incumbent": false }
+    ],
+    "la_only_margin": 1026,
+    "combined_margin": 1041,
+    "leader_set_changed_by_ventura": false
+  },
+
+  "arithmetic_that_closes": {
+    "two_clarity_documents_agree": "The summary JSON and the detail report give the same four totals: 450, 386, 346, 331.",
+    "detail_report_closes_completely": "Every candidate's vote types sum to their total (Cutbill 40 in person + 410 by mail = 450), every vote type's precincts sum to it (29+11 = 40), undervotes 1,475 and overvotes 0 each sum from their two precincts.",
+    "ballots_come_out_whole": "votes 1,513 + undervotes 1,475 + overvotes 0 = 2,988 = exactly 3 × 996 ballots, with voteFor = 3.",
+    "candidate_sets_match": "🟢 Four names in Ventura, the same four in Los Angeles, the same four in race_candidates. No write-in row to reconcile — which is what CC_0565's P6 had to handle for San Bernardino, so that gate is not repeated here.",
+    "⚠_la_precinct_file": "certified-2026-11-27.json is the per-PRECINCT file and is short by design: Cutbill 14,992, Lawrence 12,758, Pope 10,048 — one vote light on three of four. The county total is the right figure for a cross-county sum; the winner set is identical either way."
+  },
+
+  "which_three_chairs_are_up": {
+    "🟢_strongest_sourcing_in_the_set": "Los Angeles County's own List of Offices booklet, page 9, under Unified School Districts, names the three sitting members whose seats are up — no inference needed.",
+    "booklet_entry": {
+      "district": "Las Virgenes^",
+      "number_to_be_elected": "3 Full Terms",
+      "officeholders": ["Angela Cutbill", "Dallas Lawrence", "Lesli Stein"]
+    },
+    "footnote": "^Shared with Ventura County — the county's own document also confirming the cross-county status.",
+    "assignment": {
+      "rule_1_evidenced": "Cutbill and Lawrence were re-elected and keep the chairs they already hold.",
+      "rule_2_evidenced_by_elimination": "Exactly one newcomer arrives, so Coral Edwardsen takes the one remaining free chair — Lesli Stein's. Elimination is a COUNT not a SOURCE in general, and is safe here only because the booklet has already named which three chairs are up (the CC_0437 El Monte rule).",
+      "rule_3_not_used": "🔴 NOTHING IN THIS FILE IS UNSOURCED. Unlike CC_0565, no name-ordering pairing was needed."
+    },
+    "not_up": [
+      { "office_id": "f1cccaec-0c97-4717-8c9d-50fc4559df80", "holder": "Alan Lazar", "term_start": "2024-12-01", "runs_to": "2028" },
+      { "office_id": "84953d82-f759-47ef-9c91-378654a533e0", "holder": "Linda Menges", "term_start": null, "term_end": null, "⚠": "UNDATED — both date columns NULL" }
+    ]
+  },
+
+  "🔴_the_undated_term_and_what_it_forces": {
+    "fact": "Linda Menges's term carries NULL in BOTH term_start and term_end.",
+    "consequence_1": "No cycle check over term_start could ever have said whether her chair was up. That is precisely why the booklet matters rather than arithmetic over dates.",
+    "consequence_2": "Every coverage gate must read `term_start IS NULL OR term_start <= D`. Written as a bare `<=`, V6 would call her chair UNCOVERED and fail the migration for a reason that has nothing to do with it.",
+    "consequence_3": "V5's before/after comparison must use `IS NOT DISTINCT FROM`. With `=`, the NULLs would never match, the gate would count 1 of 2 on a CLEAN run, and the file would fail wrongly. Control R proves the gate works: it gives her undated term a start date, which moves no count anywhere, and only V5 sees it."
+  },
+
+  "false_leads_worth_recording": [
+    "🔴 A search of the LA booklet for 'virgenes' appeared to find only the Municipal WATER District on page 5 — the Unified School District on page 9 was there all along, and my `head -40` had truncated the output. A TRUNCATED DISPLAY MANUFACTURED AN ABSENCE. Fourth time in this wave that my own tooling, not the source, produced a false negative.",
+    "⚠ Los Angeles spells it 'Shared with Venture County' in its own contest note. A typo in the source, not a different county.",
+    "⚠ The first Clarity probes 404'd because the path needs the CURRENT version number and the language segment — json/en/summary.json, not json/summary.json."
+  ],
+
+  "wave_status": "With CC_0566 every cross-county contest in the December pass is settled. Only Lynwood Unified's two-vote margin remains open, and it is a recount candidate."
+}

@@ -832,3 +832,93 @@ arm (every closed term ends five weeks after the election).
 ### Still held
 
 **Las Virgenes Unified** (Ventura) and **Lynwood Unified** (two votes). That is all that is left.
+
+## VENTURA, 2026-12-01 — Las Virgenes Unified, and the cross-county set is closed
+
+`CC_0566`. Evidence: `ventura-2026-12-01.json`, `raw/vc-las-virgenes-detail-2026-12-01.xml`,
+`controls566.mjs`. **With this file every cross-county contest in the December pass is settled.**
+
+| | |
+|---|---|
+| Las Virgenes Unified, 3 seats | **Cutbill 15,443 · Lawrence 13,145 · Edwardsen 11,421** · Pope 10,380 |
+| Ventura's slice | 450 · 386 · 346 · 331 |
+| margin over 4th | **1,041**, from an LA-only 1,026 |
+
+🟢 **VENTURA CERTIFIED 2026-11-25**, announced by Clerk-Recorder and Registrar of Voters Michelle
+Ascencion in a county press release. A named instrument — stronger than Orange, where none had
+been published. ⚠ The SOS column reading **N/A** rather than COMPLETED prompted the check and
+turned out to mean nothing: the county had certified five days earlier.
+
+### 🔴 The county's own page links a stale results version
+
+Ventura links Clarity version **`web.345435`**; `current_ver.txt` answers **387479**. Reading the
+linked one would have repeated exactly the defect `CC_0565` found in San Bernardino — summing a
+snapshot the publisher had already superseded. ▶ **On a Clarity host, read `current_ver.txt` first
+and build the path from it. Never trust the version in a page link.**
+
+🟢 **Two independent Clarity documents agree** — the summary JSON and the 23 MB detail report —
+and the detail report closes completely: each candidate's vote types sum to their total, each vote
+type's precincts sum to it, and votes 1,513 + undervotes 1,475 + overvotes 0 = 2,988 = exactly
+**3 × 996 ballots**. ⚠ The summary JSON's `TV` and `BC` fields are **0 for every contest**; a
+reader that trusted `TV` as the total would read zero.
+
+🟢 **The candidate sets match exactly** — four names in Ventura, four in LA, four in
+`race_candidates`, no write-in to reconcile. `CC_0565`'s P6 is therefore **not** repeated here.
+
+### 🟢 The strongest sourcing in the whole cross-county set
+
+LA County's own **List of Offices booklet**, page 9, under Unified School Districts:
+
+```
+Las Virgenes^        3 Full Terms       Angela Cutbill
+                                        Dallas Lawrence
+                                        Lesli Stein
+```
+
+and the footnote on page 15: **`^Shared with Ventura County`** — the county's document naming both
+the three members whose seats are up *and* the cross-county status. So the assignment falls out of
+rules 1 and 2 and **never reaches rule 3**: Cutbill and Lawrence keep their chairs, and with
+exactly one newcomer Edwardsen takes Stein's by elimination. 🔴 **Nothing in this file is
+unsourced** — unlike `CC_0565`, no name-ordering pairing was needed. P9 asserts the newcomer count
+is exactly 1, because with two, elimination stops being a fact.
+
+### 🔴🔴 An undated term, and the two things it forces
+
+**Linda Menges is not up and her term carries NULL in BOTH date columns.**
+
+1. No cycle check over `term_start` could ever have told us whether her chair was up. That is
+   precisely why the booklet matters rather than arithmetic over dates.
+2. Every coverage gate must read **`term_start IS NULL OR term_start <= D`**. Written as a bare
+   `<=`, V6 would call her chair **uncovered** and fail this migration for a reason that has
+   nothing to do with it.
+3. V5's before/after comparison must use **`IS NOT DISTINCT FROM`**. With `=` the NULLs would
+   never match, the gate would count 1 of 2 **on a clean run**, and the file would fail wrongly.
+
+🟢 **Control R is the proof.** It gives her undated term a start date: no count moves anywhere —
+same rows, same flags, three seated chairs untouched, and she is still the holder, so V6 and V7
+are satisfied too. Only V5 sees it.
+
+### 19 controls, 15 gates, all green first time
+
+`A→P1 · B→P2 · C→P2 · D→P3 · E→P4 · F→P5 · G→P6 · H→P6 · I→P7 · J→P8 · K→P9 · L→P9 · M→P9 ·
+N→V1 · O→V2 · P→V3 · Q→V4 · R→V5 · S→incumbency`
+
+**M is the one that keeps rule 2 honest**: relabel a re-election as a newcomer and the count
+becomes 2, at which point elimination is no longer forced and the file would owe a declared
+pairing rule and a header saying it is unsourced.
+
+Shadowed and documented: P4's tie and winner-count arms, P10 (the overlap constraint), V6 and V7
+(V2 and V5 reach them first), and the incumbency drift arm.
+
+### 🔴 A fourth false absence, and it was a truncated display
+
+A search of the booklet for `virgenes` appeared to find only the Municipal **Water** District on
+page 5. The Unified School District was on page 9 all along — **`head -40` had cut the output
+off**. ▶ *A truncated display manufactures findings*, and this time it manufactured an absence.
+Fourth time in this wave that my own tooling, not the source, produced a false negative — after a
+too-narrow regex (Orange), a case-sensitive `indexOf` (San Bernardino) and an over-exact grep.
+
+### What is left in the December pass
+
+**Nothing cross-county.** Only **Lynwood Unified**, two votes apart on the certified count and a
+recount candidate.
