@@ -252,6 +252,70 @@ CERTIFIABLE.** Its own header says so: *"every one of the 72 is `result_certaint
 none is `certified` yet."* Upgrading them, with the SOV as `result_source`, is part of this pass
 and not a separate errand.
 
+## `CC_0561` and `CC_0562` — the vacancy flags, and the debt was larger than the ledger said
+
+Written, rehearsed, controlled, **and deliberately not applied: both refuse until their own
+morning.** `CC_0561` clears 2 flags on 2026-12-04, `CC_0562` clears 17 on 2026-12-11.
+
+🔴🔴 **THE PROGRAMME HAS BEEN SAYING SIX AND IT IS SEVENTEEN.** `CC_0456`'s header records six
+flags owed on 12-11 and `CC_0559`'s records seven of its own. Six more were seated by
+`CC_0434` and **nobody ever wrote them down** — Acton-Agua Dulce TA 1 and TA 2, Montebello
+Unified TA 1 and TA 3, Paramount Unified TA 1 and TA 5. They have read held-and-vacant ever since.
+▶ `CC_0434` is the file whose over-wide flag clearing caused the DEAD_GEOGRAPHY incident, so the
+wave that followed it cleared nothing and recorded the debt only for its own seats. **The
+correction left a second debt**, and this is the first file to count the whole of it. The number
+comes from a derivation over production, not from the ledger.
+
+### Why two files and not one
+
+The flags fall due on two different days. One file gated on the later date would leave 12-04's
+two wrong for a week; one gated on the earlier would clear 12-11's seventeen while those seats
+are still empty, which is the whole mistake. ⚠ Six further flagged offices carry a future term
+and belong to their own dated files — AD 3 and SD 10 (`CC_0480`, 12-07), two Massachusetts
+districts (`CC_0486`, 2027-01-06), TX-23 and FL-20 (`CC_0455`, 2027-01-03). **P5 refuses if one
+of them leaks in.**
+
+🟢 **P3 ASKS WHETHER THE SEAT IS HELD, NOT WHAT TODAY'S DATE IS.** A date in a file is a claim;
+the term rows are the evidence. Same interlock as `CC_0480` and `CC_0486`.
+
+### Rehearsed, because a file that refuses tests nothing behind the refusal
+
+Run against production on 2026-12-01 both files refuse at P3, naming the seat and the day — which
+is the interlock **watched working**, and the only control P3 needs. But everything behind P3
+would then stay unproven until the morning it runs, which is the one morning nobody wants to be
+debugging it. So each was also run with **the clock moved and nothing else changed**: 2 and 17
+rows updated, every other gate green. The rehearsal variants live in the scratchpad and are not
+committed; they are not migrations.
+
+### Six controls, six gates — and two of them found real defects
+
+A → P1 · B → P2 · D → P4 · F → V2 · G → V3 · H → V4.
+
+🔴🔴 **B CAME BACK `DRY RUN OK` THROUGH EVERY GATE IN THE FILE, AND IT WAS RIGHT TO.** P2 asks
+whether a flag is already down — and it was reading the SELECTION TABLE, which captures
+`is_vacant` as a value when it is built. A flag lowered after that reads as still raised. The
+tamper cleared one flag before the run and the file sailed through: P1 counted the snapshot's 17,
+P2 saw the snapshot's `true`, and V2's delta still came to −17 because the tamper had done one
+of the seventeen clearings itself. ▶ **P2 now re-reads `essentials.offices`.** The same blindness
+is in `CC_0480`, which this file was modelled on.
+
+🔴 **AND H FIRED NOTHING UNTIL IT WAS AIMED PROPERLY.** It manufactures the dead-district shape
+after the write, where no count moves and only V4's per-district predicate can see it — but it
+picked the lowest office id in the selection, which is a **Lennox** chair, and Lennox is a
+five-seat board whose other four members cover the day. **A control that picks an arbitrary row
+picks the wrong one.** It now picks a seat that is the only office in its district — sixteen of
+the seventeen are. ⚠ It also had to push the term's start forward rather than end it early,
+because `term_end` before `term_start` is rejected by the table: a red that tests a constraint
+and not the gate.
+
+⚠ **P5 has no control**: giving a selected office a second future term would overlap its
+open-ended one and die on `office_terms_no_overlap`, so the fault cannot be built. **V1 has
+none** either — every tamper that removes a flag trips an earlier gate first.
+
+🟢 `CC_0561` is `CC_0562` with three constants changed — the date, the count and the digest — so
+this suite is evidence about both. Said out loud because it is the kind of claim that rots the
+moment somebody edits one of the two.
+
 ## `CC_0560` — the Norwalk-La Mirada chain, and it turned out to be one link
 
 Applied 2026-12-01. **Mark Copland seated in Trustee Area 5 at 2026-12-11**, closing Narcis
