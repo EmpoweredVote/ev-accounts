@@ -33,7 +33,7 @@ The v1 guide (`empowered-accounts-integration-guide.md`) was written when a Go s
 | Area | v1 (old) | v2 (current) |
 |------|----------|--------------|
 | JWT signing | HS256 symmetric (`SUPABASE_JWT_SECRET`) | ES256 asymmetric (JWKS endpoint) |
-| Auth flow | Direct login returning token | SSO via `accounts.empowered.vote`, token in hash fragment |
+| Auth flow | Direct login returning token | SSO via `accounts.empowered.vote`; the app signs in from the session cookie (`GET /api/auth/session`), never from the address |
 | Go server | `ev-backend-h3n8.onrender.com` active | Permanently down — do NOT use |
 | Politician IDs | Mix of `inform.politicians` integers and `essentials.politicians` UUIDs | All UUIDs from `essentials.politicians` only |
 | Compass values | Integers, 1–5 range assumed | Float, 0.5–5.5 half-step scale |
@@ -122,24 +122,29 @@ All user-facing partner apps authenticate via the Accounts app. Users never log 
 1. User visits a partner app and is not authenticated.
 2. Partner app redirects to: `https://accounts.empowered.vote/login?redirect={encodeURIComponent(returnUrl)}`
 3. User logs in at `accounts.empowered.vote`.
-4. On success, Accounts redirects back to `returnUrl` with `#access_token=eyJ...&refresh_token=...` in the URL hash.
-5. Partner app reads `location.hash`, extracts `access_token`, stores it (e.g., `localStorage.setItem('ev_token', token)`).
-6. All authenticated API calls include `Authorization: Bearer <access_token>`.
+4. On success, Accounts sets the session cookie (`ev_session`, or `ev_wos_session` for a WorkOS sign-in: httpOnly, `Domain=.empowered.vote`) and redirects back to the plain `returnUrl`. **No token is put in the address.**
+5. Partner app calls `GET /api/auth/session` with `credentials: 'include'` and keeps the returned `access_token` **in memory only** — never in `localStorage` or `sessionStorage`, where any script on the page could copy it (security audit F6-04).
+6. All authenticated API calls include `Authorization: Bearer <access_token>`. On a 401, ask `/api/auth/session` again once, then retry.
 
-**Silent session renewal (SSO cookie):**
+**Never accept a token from the address (security audit F6-05).** Until 2026-11-30 the sign-in page handed the token over as `#access_token=…`. It no longer does, and apps must not read one: a fragment carries no proof of who put it there, so a link holding someone else's token would sign the visitor into that account (login CSRF). If an `#access_token=` arrives (an old bookmark, a planted link), remove it from the address with `history.replaceState` and ignore it.
 
-The `ev_session` httpOnly cookie is set on login at `accounts.empowered.vote`. It contains the Supabase refresh token. Partner apps can call `GET /api/auth/session` (no Bearer token needed) to silently exchange the cookie for a fresh token pair without requiring the user to re-authenticate.
+**Session cookie:**
+
+The cookie is set on login at `accounts.empowered.vote` and holds the refresh token. `GET /api/auth/session` (no Bearer token needed) exchanges it for a fresh access token, and rotates the cookie. Every `*.empowered.vote` app is same-site with the API, so the browser sends the cookie even where third-party cookies are blocked.
+
+React and Next.js apps should use `@empoweredvote/ev-ui/session` (`createAccessTokenHolder`, `accountsApiBase`, `purgeStoredTokens`), which does all of this, including a single-flight refresh and treating a 5xx as "unavailable" rather than signed out. See the ev-ui README, "Sign-in session".
 
 ```javascript
-// On app load — check for silent session before showing login
-const res = await fetch('https://api.empowered.vote/api/auth/session', {
-  credentials: 'include', // required for cookie to be sent cross-origin
+// On app load — the cookie is the only way in
+let accessToken = null; // memory only
+const res = await fetch('https://accounts-api.empowered.vote/api/auth/session', {
+  credentials: 'include', // required for the cookie to be sent
 });
 if (res.ok) {
-  const { access_token } = await res.json();
-  localStorage.setItem('ev_token', access_token);
+  accessToken = (await res.json()).access_token ?? null;
 }
-// 401 = no valid session — redirect to login
+// 401 = no valid session: show the signed-out page; "Sign in" goes to accounts.empowered.vote/login?redirect=…
+// 5xx or network error = unknown: do NOT sign the visitor out; ask again later
 ```
 
 ### 3.4 Service-to-Service Auth
@@ -870,8 +875,8 @@ Steps for a partner app to migrate from Go-server integration to ev-accounts int
 
 - [ ] **Update base URL** — Replace `ev-backend-h3n8.onrender.com` with `api.empowered.vote` everywhere.
 - [ ] **Update JWT verification** — Remove `SUPABASE_JWT_SECRET` env var. Update middleware to use `createRemoteJWKSet` from `jose` with the JWKS endpoint `https://kxsdzaojfaibhuzmclfq.supabase.co/auth/v1/.well-known/jwks.json`.
-- [ ] **Update login flow to SSO** — Replace direct `POST /api/auth/login` form with redirect to `https://accounts.empowered.vote/login?redirect=...`. Read token from `#access_token=` hash fragment on return.
-- [ ] **Add GET /api/auth/session call on app load** — For silent token renewal via `ev_session` cookie. Send with `credentials: 'include'`.
+- [ ] **Update login flow to SSO** — Replace direct `POST /api/auth/login` form with redirect to `https://accounts.empowered.vote/login?redirect=...`. On return, sign in from the cookie (`GET /api/auth/session`). Never read a token from the address (`#access_token=`); strip one if present (audit F6-05).
+- [ ] **Add GET /api/auth/session call on app load** — The only sign-in path, and the renewal path on a 401. Send with `credentials: 'include'`. Keep the token in memory, never in browser storage (audit F6-04).
 - [ ] **Update all politician ID references** — Replace `inform.politicians` integer IDs with `essentials.politicians` UUIDs. Check `POST /api/compass/compare`, `POST /api/vq/confirm-stance`, and any direct DB calls.
 - [ ] **Update compass value handling** — Ensure all compass value inputs and displays support the 0.5–5.5 half-step range. Remove integer casts.
 - [ ] **Update essentials DB access** — Replace any `supabase.schema('essentials')` calls with `pool.query()` against fully-qualified table names.

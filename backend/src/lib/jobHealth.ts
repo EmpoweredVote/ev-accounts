@@ -121,6 +121,18 @@ const RUN_PLAUSIBILITY: Array<{ job: string; metric: string; min: number; max: n
     sql: `SELECT finished_at, (metrics->>'ours_rows')::int AS value FROM ops.job_run_log
           WHERE job = 'leadership-drift' ORDER BY finished_at DESC LIMIT 1`,
   },
+  {
+    // The local bodies' officer rows (leadershipDrift/localBodies.ts): LA County Chair and Chair Pro Tem, Bloomington
+    // President, Vice President and Parliamentarian. Exactly 5: the job only ever ends one row as it inserts its
+    // successor, so any other count means a broken read or a hand edit. Read from the newest run that logged it, so
+    // runs from before the local half existed (2026-11-30) are not read as a count of none.
+    job: 'ev-jobs-leadership-drift',
+    metric: 'current local board officer rows',
+    min: 5,
+    max: 5,
+    sql: `SELECT finished_at, (metrics->>'local_rows')::int AS value FROM ops.job_run_log
+          WHERE job = 'leadership-drift' AND metrics ? 'local_rows' ORDER BY finished_at DESC LIMIT 1`,
+  },
 ];
 
 /**

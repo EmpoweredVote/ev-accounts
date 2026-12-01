@@ -1,6 +1,6 @@
 {
-  "version": "2026-11-29-v1",
-  "status": "approved 2026-11-29 by Chris Andrews (model: claude-haiku-5-5 from 2026-11-29; earlier rows claude-sonnet-5-5)",
+  "version": "2026-11-30-v2",
+  "status": "approved 2026-11-30 by Chris Andrews (v2 adds tie-break rules 9-17; model: claude-haiku-5-5; earlier rows claude-sonnet-5-5)",
   "purpose": "A priori codebook for tagging bills, resolutions and council items with Empowered Vote Compass topics. The same text is the AI coder's instructions and the human reviewer's checklist. A tag says what an item is ABOUT. It never says what any politician thinks, and it must never be used as evidence for a Compass stance.",
   "rules": [
     "Read the item's number, title and summary. Tag what the item would actually do or say, not words that merely appear in it.",
@@ -10,7 +10,16 @@
     "If the item is ceremonial, tick 'Ceremonial' and nothing else.",
     "If nothing fits — routine administration, technical corrections, salaries, naming a road, a vehicle bill with no content — tick 'No Compass topic fits'.",
     "Budgets and appropriations: tag the policy areas the money is aimed at when the title names them; a whole-government budget with no named purpose gets 'taxes' only.",
-    "Never use the sponsor, their party, or how anyone voted to decide a tag. The coder is not given them."
+    "Never use the sponsor, their party, or how anyone voted to decide a tag. The coder is not given them.",
+    "Tie-break rules (2026-11-30). A bill that covers a whole department or a broad area (an omnibus bill, a department's finance-and-policy bill, a department appropriation) gets the category's 'Other' box only. Use a specific topic only when the title or summary names that topic's subject.",
+    "Creating or changing a crime or a penalty: tick Public Safety 'Other', plus the topic of the crime's subject (a gun crime also gets gun-policy). Use judicial-criminal-justice only for sentencing levels, bail and pretrial release, diversion, reentry and expungement.",
+    "City zoning: a text change to what may be built in residential areas is residential-zoning. Rezoning one parcel, or a planned development for one site, is 'No Compass topic fits'. A comprehensive or land-use plan is growth-and-development.",
+    "Designating or supporting an awareness day, week or month, or authorizing a commemorative coin, is Ceremonial, even when its subject is a policy area.",
+    "Add a second tag only when the bill does a separate thing in that area, not when the area is a side effect. Test: would a voter filtering by that topic want to see this bill?",
+    "Appropriations: one that names its purpose gets the purpose only, not 'taxes'. A grant to one named town or county for one local project (a pump, a well, a building) is 'No Compass topic fits' unless the project itself is a Compass topic. 'taxes' is for tax rates, credits, levies and whole-government budgets.",
+    "Regulating health professions, health facilities, or health and food safety (licensing pharmacy technicians, allergen labels) is Healthcare 'Other', not Economic Policy. General occupational licensing is Economic Policy 'Other'.",
+    "Tag Technology only when the bill regulates technology itself (data privacy, AI, devices as products), not when technology is only how a crime is committed.",
+    "A rule or order for floor consideration of another bill ('Providing for consideration of H.R. ...') is 'No Compass topic fits', whatever the scheduled bill is about."
   ],
   "ceremonial": {
     "label": "Ceremonial",
@@ -19,7 +28,9 @@
       "Recognizing February as American Heart Month.",
       "Congratulating the Indiana University Hoosiers football team on its national championship.",
       "Honoring the life of a former legislator.",
-      "Designating a week as Tardive Dyskinesia Awareness Week."
+      "Designating a week as Tardive Dyskinesia Awareness Week.",
+      "Supporting the goals and ideals of National Women and Girls HIV/AIDS Awareness Day.",
+      "Mother's Day Centennial Commemorative Coin Act."
     ],
     "not_this": [
       "A resolution that URGES a government to do something ('urging Congress to pass the PRO Act') is substantive: tag its subject.",
@@ -29,7 +40,7 @@
   },
   "none": {
     "label": "No Compass topic fits",
-    "include": "Routine or technical items: salaries of officials, technical corrections, bonds for general purposes, procedure of the chamber, vehicle bills, appointments, annexation fiscal plans, historic-district designations, parking zones, alley vacations."
+    "include": "Routine or technical items: salaries of officials, technical corrections, bonds for general purposes, procedure of the chamber, vehicle bills, appointments, annexation fiscal plans, historic-district designations, parking zones, alley vacations. Single-parcel rezonings and site plans; floor-consideration rules; grants to one town for one local project."
   },
   "categories": [
     {

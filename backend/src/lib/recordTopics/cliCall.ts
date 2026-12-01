@@ -46,12 +46,14 @@ export function batchSchema(schema: Record<string, unknown>): Record<string, unk
   };
 }
 
-export function batchPrompt(users: string[]): string {
+/** `noun` names the items ('bill' by default; the CRS subject-map proposer passes 'term'). */
+export function batchPrompt(users: string[], noun = 'bill'): string {
+  const Noun = noun[0].toUpperCase() + noun.slice(1);
   return [
-    `Code each of the ${users.length} bills below on its own, exactly as you would code it alone.`,
-    'Return one answer per bill in "answers", with "n" set to that bill\'s number.',
+    `Code each of the ${users.length} ${noun}s below on its own, exactly as you would code it alone.`,
+    `Return one answer per ${noun} in "answers", with "n" set to that ${noun}'s number.`,
     '',
-    ...users.map((u, i) => `### Bill ${i + 1}\n${u}\n`),
+    ...users.map((u, i) => `### ${Noun} ${i + 1}\n${u}\n`),
   ].join('\n');
 }
 
@@ -94,7 +96,7 @@ function runCli(args: string[], input: string, timeoutMs: number): Promise<strin
   });
 }
 
-export function claudeCliBatchCall(model: string, timeoutMs = 300_000): BatchCall {
+export function claudeCliBatchCall(model: string, timeoutMs = 300_000, noun = 'bill'): BatchCall {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'record-topics-'));
   let lastSystem = '', systemFile = '';
   return async (system, schema, users) => {
@@ -107,7 +109,7 @@ export function claudeCliBatchCall(model: string, timeoutMs = 300_000): BatchCal
       '-p', '--model', model, '--system-prompt-file', systemFile, '--tools', '', '--strict-mcp-config',
       '--setting-sources', '', '--no-session-persistence', '--output-format', 'json',
       '--json-schema', JSON.stringify(batchSchema(schema)),
-    ], batchPrompt(users), timeoutMs);
+    ], batchPrompt(users, noun), timeoutMs);
     const j = JSON.parse(out) as {
       is_error?: boolean; result?: string; api_error_status?: number; structured_output?: unknown; total_cost_usd?: number;
       usage?: { input_tokens?: number; cache_read_input_tokens?: number; cache_creation_input_tokens?: number; output_tokens?: number };
