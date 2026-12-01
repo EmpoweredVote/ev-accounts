@@ -228,8 +228,19 @@ def _text_line(bill_file, cited, full_name, pick=None):
         toks = [x.strip(',.') for x in full_name.split()]
         while len(toks) > 1 and toks[-1].lower() in ('jr', 'sr', 'ii', 'iii', 'iv', 'v'): toks.pop()
         sur = toks[-1] if toks else ''
-        if not sur or not re.search(r'(?<![\w-])' + re.escape(fold(sur)) + r'(?![\w-])', fold(by), re.I):
-            return tl, None, f'{sur} is not printed in the sponsor line of {tl}'
+        hit = re.search(r'(?<![\w-])' + re.escape(fold(sur)) + r'(?![\w-])', fold(by), re.I) if sur else None
+        if not hit: return tl, None, f'{sur} is not printed in the sponsor line of {tl}'
+        # The verifier finds a name only within 500 characters of where a line starts (researchVerifier.ts,
+        # NAME_PROXIMITY_CHARS): LD 2238 (2024) lists about 80 cosponsors, so a name far down the list is out of reach
+        # of the line above (me-01: 39 of 97 failed). A second line, the text's own words from a few words before the
+        # name, 25 words or more, puts it in reach. The offset is read on the printed text itself when it spells the
+        # name as the record does (fold() can change a length: a ligature).
+        raw = re.search(r'(?<![\w-])' + re.escape(sur) + r'(?![\w-])', by, re.I)
+        at = m.end() + (raw or hit).start()
+        words = list(re.finditer(r'\S+', t[m.end():]))
+        k = next((i for i, w in enumerate(words) if m.end() + w.start() >= at), 0)
+        near = words[max(0, k - 4):k + 26]
+        if near: NEAR_LINES[(full_name, tl)] = t[m.end() + near[0].start():m.end() + near[-1].end()]
         return tl, t[st:m.end() + len(by)].strip(), None
     else:
         m = re.search(r'(?:(?:House|Senate)\s+(?:Bill|Joint Resolution|Concurrent Resolution|Commemoration|Resolution)\s+(?:No\.\s*)?\d+\s+)?Introduced by:\s*', t, re.I)
@@ -317,6 +328,9 @@ def introduced_text_line(bill_file, cited, full_name):
         got = _text_line(bill_file, cited, full_name, pick=r)
         if got[1]: return got
     return first
+
+
+NEAR_LINES = {}  # (full_name, text url) -> a second Maine sponsor line that starts near the name (_text_line)
 
 
 VOTE = ('yea', 'nay', 'abstain'); AUTH =('author', 'coauthor', 'sponsor', 'cosponsor', 'co-sponsor', 'chief patron', 'patron', 'copatron')
@@ -411,6 +425,8 @@ else:
                     if e not in needs.setdefault(n, []): needs[n].append(e)
                     if line:
                         text_lines.append({'full_name': n, 'topic_key': TOPIC, 'source_url': tl, 'snippet': line, 'snippet_index': ''})
+                        if (n, tl) in NEAR_LINES:
+                            text_lines.append({'full_name': n, 'topic_key': TOPIC, 'source_url': tl, 'snippet': NEAR_LINES[(n, tl)], 'snippet_index': ''})
                     else: text_why.append([n, tl, ins, why])
                     continue
                 own_page.append([n, u, ins, act]); continue
@@ -428,7 +444,7 @@ else:
     json.dump(own_page, open(f'{B}/legiscan/sponsor-own-page.json', 'w'), indent=1)
     # legiscan_merge.py reads these lines with legiscan-evidence.csv; a sponsorship with no line is in no-line.json.
     tw = csv.DictWriter(open(f'{B}/legiscan/sponsor-text-lines.csv', 'w', newline=''), fieldnames=['full_name', 'topic_key', 'source_url', 'snippet', 'snippet_index'])
-    tw.writeheader(); tw.writerows(list({(x['full_name'], x['source_url']): x for x in text_lines}.values()))
+    tw.writeheader(); tw.writerows(list({(x['full_name'], x['source_url'], x['snippet']): x for x in text_lines}.values()))
     json.dump(text_why, open(f'{B}/legiscan/sponsor-text-no-line.json', 'w'), indent=1)
     if text_lines or text_why: print('sponsorships cited on the introduced text', len({(x['full_name'], x['source_url']) for x in text_lines}), 'with no line', len(text_why))
     w = csv.writer(open(f'{B}/legiscan/pairs.csv', 'w', newline='')); w.writerow(['full_name', 'last_name', 'topic_key', 'source_url']); w.writerows(pairs)

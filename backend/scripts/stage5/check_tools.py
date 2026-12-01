@@ -246,9 +246,13 @@ def maine_sponsorship_is_cited_on_the_bill_as_printed(t):
     run('state_legiscan.py', 'pairs', B, f'{t}/f', '--state', 'ME', '--host', 'legislature.maine.gov', '--topic', 'tp', env=env)
     lines = read_csv(f'{B}/legiscan/sponsor-text-lines.csv')
     got = sorted((r['full_name'], r['source_url']) for r in lines)
-    assert got == [('Craig V. Hickman', tx), ('David Boyer', tx), ('Tavis Hasenfus', tx)], got
-    sn = [r['snippet'] for r in lines if r['full_name'] == 'Tavis Hasenfus'][0]
-    assert sn.startswith('Legislative Document No. 1103 H.P. 698') and sn.endswith('Senator: HICKMAN of Kennebec.'), sn
+    assert sorted(set(got)) == [('Craig V. Hickman', tx), ('David Boyer', tx), ('Tavis Hasenfus', tx)], got
+    sn = [r['snippet'] for r in lines if r['full_name'] == 'Tavis Hasenfus']
+    assert len(sn) == 2, sn  # the heading line (for the gate) and one that starts near the name (for the verifier)
+    assert sn[0].startswith('Legislative Document No. 1103 H.P. 698') and sn[0].endswith('Senator: HICKMAN of Kennebec.'), sn
+    assert sn[1].startswith('Isle, FECTEAUX of Biddeford, HASENFUS of Readfield'), sn  # 4 words before the name
+    page = open(f'{B}/pages/{hashlib.sha1(tx.encode()).hexdigest()}.txt').read()
+    assert all(x in page for r in lines for x in [r['snippet']]), 'every line is the text own words'
     no = json.load(open(f'{B}/legiscan/sponsor-text-no-line.json'))
     assert [x[0] for x in no] == ['Ann Fecteau'], no
     assert json.load(open(f'{B}/legiscan/sponsor-own-page.json')) == [], 'no Maine sponsorship is left on display_ps.asp'
