@@ -43,7 +43,7 @@ The judge saw each subject's definition, not the 21 coding rules. Four of its "n
   (healthcare). The tags follow the rule.
 - Rule 10 (a gun crime is gun-policy): Michigan HB5079, a penalty for disarming an officer of a firearm.
 
-Counted as yes, the estimate is 0.917 and Texas civil-rights 0.79. Whether to count them is the operator's call.
+Counted as yes, the estimate is 0.924 (healthcare 0.93, gun-policy 0.96, Texas civil-rights 0.79). Whether to count them is the operator's call.
 
 ## Clear misses
 
