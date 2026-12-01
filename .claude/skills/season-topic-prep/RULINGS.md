@@ -477,6 +477,9 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
     "Requires ID numbers on mail ballot envelopes" for a bill that asks for "the last four digits" of an ID is a fail:
     how much a voter must give is part of what the bill does. Runner: "Yes, an error". Say "the last four digits of
     an ID number". Leaving out an alternative (a photocopy for a voter with no state ID) is still fine under Ruling 7.
+  - **Amended 2026-12-01: what a bill does needs the bill text.** A bill described only from a finding's note, with no
+    bill text stored, is a real error, even when the note is probably right. Runner: "No, needs bill text". Cite a
+    bill whose text is stored, or say only how the person voted or what they said.
 - **Date and source:** 2026-11-22, Chris Andrews, in conversation, on the answer keys in
   `.planning/research/s3-prep-gun-policy/stage5/summaries/consistency-test/key/` and `…/trial-nv/key.html`.
 
