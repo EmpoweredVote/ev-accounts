@@ -208,6 +208,58 @@ export function actClaimProblems(draft: SummaryDraft, findings: Finding[]): stri
   return problems;
 }
 
+const GUN_WORD = String.raw`(?:firearms?|guns?|weapons?|handguns?|ammunition)`;
+/**
+ * A bill named only by its subject: "a bill relating to firearms", "a gun bill", "legislation on weapons", where the
+ * phrase ends the clause (a citation marker, punctuation or the end follows). "A bill on guns in schools" says what
+ * the bill does and is left to the checker.
+ */
+const SUBJECT_ONLY = [
+  new RegExp(String.raw`\b(?:bills?|measures?|legislation|acts?)\s+(?:relating|related|pertaining|concerning|regarding|about|on|dealing with|addressing)\s+(?:to\s+)?${GUN_WORD}(?:\s+(?:and|or)\s+${GUN_WORD})?\s*(?=$|[.,;:\[]|\s(?:and|but)\s)`, 'i'),
+  new RegExp(String.raw`\b${GUN_WORD}(?:[- ]related)?\s+(?:bills?|measures?|legislation)\s*(?=$|[.,;:\[]|\s(?:and|but)\s)(?!\s*,?\s*(?:which|that|to)\b)`, 'i'),
+];
+/**
+ * Words that read the person's vote as a stand on the bill. A gated vote shows no position, so these may not describe
+ * one. Describing the vote itself ("a bill nearly all senators supported", "passed without opposition") is fine: a
+ * match with a word for the other voters just before it, or with no object after it, is skipped.
+ */
+const POSITION_WORDS = /\b(?:in (?:support|favou?r) of|(?:his|her|their) (?:support|backing|opposition|position|stance)|(?:support(?:s|ed)?|back(?:s|ed)?|favou?r(?:s|ed)?|champion(?:s|ed)?|opposed) (?:the|a|an|this|that|bills?|measures?|legislation)\b)/i;
+const OTHER_VOTERS = /\b(?:everyone|everybody|nearly|almost|all|unanimous(?:ly)?|members|senators|representatives|legislators|lawmakers|colleagues)\b[^.;]{0,30}$/i;
+const gatesOf = (f: Finding) => [...new Set(Object.values(f.gate_by_topic ?? {}).filter((g) => g && g !== 'none'))];
+
+/**
+ * Two of the checker's rules that need no judgement (checker rules 8 and 10), refused by code:
+ * - a bill described only by its subject (`SUBJECT_ONLY`);
+ * - a part whose every cited record is a gated vote (and cites no non-gated finding on the same bill) that calls the
+ *   vote support, backing, opposition or a position (`POSITION_WORDS`).
+ * Whether a multi-subject vote is described as the whole bill is left to the checker.
+ */
+export function gateAndSubjectProblems(draft: SummaryDraft, findings: Finding[]): string[] {
+  const byId = new Map(findings.map((f) => [f.id, f]));
+  const problems: string[] = [];
+  draft.sentences.forEach((s, i) => {
+    if (s.lead) return;
+    const ps = partsOf(s);
+    ps.forEach((p, j) => {
+      const where = ps.length > 1 ? `sentence ${i + 1}, part ${j + 1}` : `sentence ${i + 1}`;
+      const records = p.cites.map((id) => byId.get(id)).filter((f): f is Finding => f?.kind === 'record');
+      // Only a part that cites a vote or a sponsorship describes a bill; a statement may name its subject.
+      const m = records.length ? SUBJECT_ONLY.map((re) => re.exec(p.text)).find(Boolean) : undefined;
+      if (m) problems.push(`${where}: describes a bill only by its subject ("${m[0].trim()}"); say what the bill does, or leave it out`);
+      if (!records.length) return;
+      const byBill = new Map<string, Finding[]>();
+      for (const f of records) byBill.set(f.instrument_id ?? f.id, [...(byBill.get(f.instrument_id ?? f.id) ?? []), f]);
+      const allGated = [...byBill.values()].every((fs) => fs.every((f) => gatesOf(f).length > 0));
+      const w = POSITION_WORDS.exec(p.text);
+      if (allGated && w && !OTHER_VOTERS.test(p.text.slice(0, w.index))) {
+        const kinds = [...new Set(records.flatMap(gatesOf))].join(', ');
+        problems.push(`${where}: calls a gated vote (${kinds}) "${w[0]}"; a gated vote shows no position on the topic, so say only how the person voted`);
+      }
+    });
+  });
+  return problems;
+}
+
 /** Mechanical problems with a draft, in plain words; empty = clean. */
 export function lintSummary(draft: SummaryDraft, ctx: { findings: Finding[]; code: Stage5Code; sides: string }): string[] {
   const problems: string[] = [];
@@ -250,6 +302,7 @@ export function lintSummary(draft: SummaryDraft, ctx: { findings: Finding[]; cod
     }
   });
   problems.push(...actClaimProblems(draft, ctx.findings));
+  problems.push(...gateAndSubjectProblems(draft, ctx.findings));
   return problems;
 }
 

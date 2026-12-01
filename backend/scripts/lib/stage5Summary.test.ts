@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import {
-  actClaimProblems, buildSummary, lintSummary, summaryVerdict, agreementRate, SummaryDraftSchema, SummaryCheckSchema,
+  actClaimProblems, gateAndSubjectProblems, buildSummary, lintSummary, summaryVerdict, agreementRate, SummaryDraftSchema, SummaryCheckSchema,
   type SummaryDraft, type SummaryCheck,
 } from './stage5Summary.js';
 import { shownSha256 } from './stage5QuoteCheck.js';
@@ -243,5 +243,42 @@ describe('actClaimProblems: "sponsored" or "voted" must match the cited findings
   it('is part of lintSummary', () => {
     const draft: SummaryDraft = { politician_id: 'p', topic_key: 'gun-policy', sentences: [{ text: 'He co-sponsored a bill to do B.', cites: ['v2'] }] };
     expect(lintSummary(draft, { findings: fs, code: { outcome: 'doesnt-fit' } as Stage5Code, sides: '1,2,3/4,5' }).join(' ')).toContain('says the person sponsored XX-HB-2-2024');
+  });
+});
+
+describe('gateAndSubjectProblems: a subject-only bill and a gated vote called a position', () => {
+  const rec = (id: string, bill: string, gate?: string): Finding => ({
+    id, kind: 'record', url: `https://example.gov/${bill}`, date: '2024-01-01', date_precision: 'day', act: 'yea', instrument_id: bill,
+    note: 'n', subjects: ['s'], topic_keys: ['gun-policy'], provenance: {} as Finding['provenance'],
+    ...(gate ? { gate_by_topic: { 'gun-policy': gate } } : {}),
+  } as Finding);
+  const fs = [rec('v1', 'XX-HB-1-2024'), rec('g2', 'XX-HB-2-2024', 'near-unanimous'), rec('m3', 'XX-HB-3-2024', 'multi-subject'),
+    rec('g4', 'XX-HB-4-2024', 'near-unanimous'), { ...rec('s4', 'XX-HB-4-2024'), act: 'sponsor' } as Finding, finding('w5', 'https://example.com/s')];
+  const one = (text: string, cites: string[]) => gateAndSubjectProblems({ politician_id: 'p', topic_key: 'gun-policy', sentences: [{ text, cites }] }, fs);
+
+  it('refuses a bill named only by its subject', () => {
+    for (const t of ['She voted for a 2024 bill relating to firearms.', 'He voted for two firearms bills.', 'He voted for a bill on guns.',
+      'He voted for SB 1, a gun bill, in 2024.', 'He also voted for a 2017 bill on handguns']) {
+      expect(one(t, ['v1']), t).toEqual([expect.stringMatching(/sentence 1: describes a bill only by its subject/)]);
+    }
+  });
+  it('lets a subject phrase pass when the bill is also described, or when only a statement is cited', () => {
+    for (const t of ['He voted for a bill on guns in schools.', 'She co-sponsored a concealed firearms bill, which lowered the carry age to 18.',
+      'He voted for a firearms bill to end the waiting period.', 'He voted for a bill to ban bump stocks.']) {
+      expect(one(t, ['v1']), t).toEqual([]);
+    }
+    expect(one('Presenting her gun bills, she said guns harm families.', ['w5'])).toEqual([]);
+  });
+  it('refuses a gated vote called support, backing or a position', () => {
+    for (const [t, c] of [['She voted in support of the bill to ban X.', ['g2']], ['He backed a bill to allow Y.', ['m3']],
+      ['Her support for the bill to ban X shows in her vote.', ['g2']]] as const) {
+      expect(one(t, [...c]), t).toEqual([expect.stringMatching(/calls a gated vote \((near-unanimous|multi-subject)\)/)]);
+    }
+  });
+  it('lets a gated vote pass when the words describe the other voters, the bill is not gated, or a sponsorship is also cited', () => {
+    expect(one('He voted against a bill on machine guns that nearly all senators supported.', ['g2'])).toEqual([]);
+    expect(one('He voted for a bill to ban X, which passed without opposition.', ['g2'])).toEqual([]);
+    expect(one('She voted in support of the bill to ban X.', ['v1'])).toEqual([]);
+    expect(one('She voted in support of the bill to ban X.', ['g4', 's4'])).toEqual([]);
   });
 });

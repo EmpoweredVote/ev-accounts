@@ -45,6 +45,11 @@ export const Stage5CodeSchema = z.object({
    * `record-script.ts adopt` (a seeded sample of the script's people coded blind by Opus, all agreeing).
    */
   script_check: z.string().min(1).optional(),
+  /**
+   * Every on-topic finding id in the person's store file when the code was made (set by `finalizeCode`, never by the
+   * coder). `stale-codes.ts` lists a code whose person has gained findings since. Older codes lack it.
+   */
+  seen_finding_ids: z.array(z.string()).optional(),
 });
 export type Stage5Code = z.infer<typeof Stage5CodeSchema>;
 

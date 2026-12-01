@@ -762,6 +762,19 @@ leaves files in `<stage5>/summaries/<batch>/`.
   says "co-sponsored" of a bill whose cited findings show only a vote, or "voted" of one with only a sponsorship. It
   refuses only clear cases; a part that makes two separate claims is left to the checker. Over the 163 distinct drafts
   of the first gun-policy batches it refused 2 people's drafts, both real errors, and no sound one.
+- **A bill named only by its subject, and a gated vote called a position, are checked by the lint**
+  (`gateAndSubjectProblems` in `stage5Summary.ts`, 2026-12-01). Step 3 refuses a part that cites a vote or sponsorship
+  and names the bill only as "a bill relating to firearms", "a gun bill" or the like, where nothing after it says what
+  the bill does; and a part whose every cited record is a gated vote that calls it support, backing or a position
+  ("in support of", "her support", "backed a bill"). Words about the other voters ("a bill nearly all senators
+  supported", "passed without opposition") pass. Over the 233 distinct gun-policy drafts so far it refused 7, every one
+  a real subject-only description from before Ruling 6; the gated-vote rule refused none (its tests plant the cases).
+- **Disagreements go to the runner** (2026-12-01). When one Claude check passes a summary and the other fails it, and no
+  other check failed, the verdict is `review`, not `failed`. `summary-write.ts` writes `review.md`: each disputed
+  sentence with both checkers' reasons, and the line to add. The runner rules by adding a line to `rulings.jsonl`
+  (`politician_id`, `text_sha256`, `decision` pass or fail, `reason`, `at`) and running the dry run again. A ruling
+  counts only for that exact text and only on a `review` row; any fail ruling wins; it never turns a summary both
+  checks failed into a pass. On round 5 of the gun-policy sample the two checks agreed on 30 of 33.
 - **Bill text is shown up to 6,000 characters** (`BILL_TEXT_CAP`). The earlier 1,500 cut 100 of the 163 cited bills,
   and a true claim could then not be shown from the text. With the full text the checker caught four errors it had
   been missing some of the time, in every one of 3 runs.
@@ -792,6 +805,12 @@ leaves files in `<stage5>/summaries/<batch>/`.
   counts as a fail, and so does a check that skips a sentence (every check must give a verdict on every sentence;
   "claude check skipped sentence k"). Held and failed summaries are not shown, and `held.md` names every failing
   sentence and each checker's reason.
+- **Codes made before their evidence was complete** (`stale-codes.ts --profile … [--records-only]`, 2026-12-01). Each
+  code now records `seen_finding_ids`: every on-topic finding in the store when it was made (`finalizeCode`). The
+  script lists codes whose person has gained findings since, in `<stage5>/stale-codes.md`; re-code those people
+  (`split-codes.ts --replace`) before writing their summaries. An older code has no list, so only a finding fetched
+  after `coded_at` counts for it, which misses one saved later with an older fetch time. First run on gun policy: 13
+  of 4,522 codes, 12 of them Minnesota sponsorships saved about 20 minutes after that state was coded.
 - **The seat it was checked against.** Step 3 records each summary's code (outcome, seat value, and a sha256 of the
   code file). The write re-reads `codes/<politician_id>.json` and holds the row ("code changed since check") if any of
   the three differs. After a re-code, run steps 3-6 again for that person.
