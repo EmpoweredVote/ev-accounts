@@ -769,6 +769,13 @@ leaves files in `<stage5>/summaries/<batch>/`.
   ("in support of", "her support", "backed a bill"). Words about the other voters ("a bill nearly all senators
   supported", "passed without opposition") pass. Over the 233 distinct gun-policy drafts so far it refused 7, every one
   a real subject-only description from before Ruling 6; the gated-vote rule refused none (its tests plant the cases).
+- **A bill with no stored text may not be described** (`billTextProblems`, Ruling 8 amended 2026-12-01). Step 3
+  refuses a part that cites a vote or sponsorship on a bill with neither stored text nor a reading in `subjects.json`
+  and says what the bill does ("a bill to …", "which …", "voted to …"); naming it ("voted for SB 9") is fine. Measured
+  2026-12-01: 4 of 133 voting-rights drafts and 9 of 233 gun-policy drafts, every one describing such a bill, including
+  two that passed both checks in round 5 (7377cc55, e6ed11d7). Not covered: a bill described in a sentence that cites
+  only the person's own words, from the finding's note (Otterstrom, Cox's SAVE Act line); a word test for that refused
+  context the checkers rightly passed and still missed two of three known cases, so the checker keeps it.
 - **Disagreements go to the runner** (2026-12-01). When one Claude check passes a summary and the other fails it, and no
   other check failed, the verdict is `review`, not `failed`. `summary-write.ts` writes `review.md`: each disputed
   sentence with both checkers' reasons, and the line to add. The runner rules by adding a line to `rulings.jsonl`

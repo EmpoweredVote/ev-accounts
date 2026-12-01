@@ -260,8 +260,41 @@ export function gateAndSubjectProblems(draft: SummaryDraft, findings: Finding[])
   return problems;
 }
 
+const DOES = String.raw`(?:require[sd]?|requiring|ban(?:s|ned)?|banning|allow(?:s|ed)?|allowing|let(?:s|ting)?|end(?:s|ed)?|ending|make[sd]?|making|made|bar(?:s|red)?|barring|create[sd]?|creating|repeal(?:s|ed)?|repealing|add(?:s|ed)?|adding|set(?:s|ting)?|expand(?:s|ed)?|expanding|limit(?:s|ed)?|limiting|restrict(?:s|ed)?|restricting|remove[sd]?|removing|change[sd]?|changing|move[sd]?|moving|cut(?:s|ting)?|stop(?:s|ped)?|stopping)`;
+/** Words that say what a bill does: "a bill to …", "which requires …", "voted to end …", "a bill requiring …". */
+const DESCRIBES = [
+  new RegExp(String.raw`\b(?:bills?|acts?|measures?|legislation|amendments?|resolutions?)\b[^.;\[]{0,40}?\b(?:to|that|which|would)\b`, 'i'),
+  new RegExp(String.raw`\b(?:bills?|acts?|measures?|legislation|amendments?)\s+${DOES}\b`, 'i'),
+  new RegExp(String.raw`\b(?:which|that)\s+(?:would\s+)?${DOES}\b`, 'i'),
+  new RegExp(String.raw`\b(?:voted|moved|sought|worked)\s+to\s+\w`, 'i'),
+];
+
+/**
+ * Ruling 8, amended 2026-12-01 ("No, needs bill text"): what a bill does may be said only from its stored text or the
+ * bill reading. A part that cites a vote or sponsorship on a bill with neither, and says what a bill does
+ * (`DESCRIBES`), is refused; naming the bill ("voted for SB 9") is fine. `hasText(instrument_id)` is true when the
+ * store holds the bill's operative text or `subjects.json` holds a reading of it.
+ */
+export function billTextProblems(draft: SummaryDraft, findings: Finding[], hasText: (instrumentId: string) => boolean): string[] {
+  const byId = new Map(findings.map((f) => [f.id, f]));
+  const problems: string[] = [];
+  draft.sentences.forEach((s, i) => {
+    if (s.lead) return;
+    const ps = partsOf(s);
+    ps.forEach((p, j) => {
+      const cited = p.cites.map((id) => byId.get(id)).filter((f): f is Finding => !!f);
+      const where = ps.length > 1 ? `sentence ${i + 1}, part ${j + 1}` : `sentence ${i + 1}`;
+      const bills = [...new Set(cited.filter((f) => f.kind === 'record' && !!f.instrument_id).map((f) => f.instrument_id!))];
+      const missing = bills.filter((b) => !hasText(b));
+      if (!missing.length || !DESCRIBES.some((re) => re.test(p.text))) return;
+      for (const b of missing) problems.push(`${where}: describes ${b}, but no text of that bill is stored, so only the finding's note says what it does; cite a bill whose text is stored, or say only how the person voted (Ruling 8)`);
+    });
+  });
+  return problems;
+}
+
 /** Mechanical problems with a draft, in plain words; empty = clean. */
-export function lintSummary(draft: SummaryDraft, ctx: { findings: Finding[]; code: Stage5Code; sides: string }): string[] {
+export function lintSummary(draft: SummaryDraft, ctx: { findings: Finding[]; code: Stage5Code; sides: string; hasBillText?: (instrumentId: string) => boolean }): string[] {
   const problems: string[] = [];
   const ids = new Set(ctx.findings.map((f) => f.id));
   const n = draft.sentences.length;
@@ -303,6 +336,7 @@ export function lintSummary(draft: SummaryDraft, ctx: { findings: Finding[]; cod
   });
   problems.push(...actClaimProblems(draft, ctx.findings));
   problems.push(...gateAndSubjectProblems(draft, ctx.findings));
+  if (ctx.hasBillText) problems.push(...billTextProblems(draft, ctx.findings, ctx.hasBillText));
   return problems;
 }
 

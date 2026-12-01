@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import {
-  actClaimProblems, gateAndSubjectProblems, buildSummary, lintSummary, summaryVerdict, agreementRate, SummaryDraftSchema, SummaryCheckSchema,
+  actClaimProblems, gateAndSubjectProblems, billTextProblems, buildSummary, lintSummary, summaryVerdict, agreementRate, SummaryDraftSchema, SummaryCheckSchema,
   type SummaryDraft, type SummaryCheck,
 } from './stage5Summary.js';
 import { shownSha256 } from './stage5QuoteCheck.js';
@@ -280,5 +280,32 @@ describe('gateAndSubjectProblems: a subject-only bill and a gated vote called a 
     expect(one('He voted for a bill to ban X, which passed without opposition.', ['g2'])).toEqual([]);
     expect(one('She voted in support of the bill to ban X.', ['v1'])).toEqual([]);
     expect(one('She voted in support of the bill to ban X.', ['g4', 's4'])).toEqual([]);
+  });
+});
+
+describe('billTextProblems: a bill described with no stored text (Ruling 8, 2026-12-01)', () => {
+  const rec = (id: string, bill: string, act = 'yea'): Finding => ({
+    id, kind: 'record', url: `https://example.gov/${bill}`, date: '2025-01-01', date_precision: 'day', act, instrument_id: bill,
+    note: 'n', subjects: ['s'], topic_keys: ['voting-rights'], provenance: {} as Finding['provenance'],
+  } as Finding);
+  const fs = [rec('t1', 'UT-HB-300-2025'), rec('n2', 'UT-SB-9-2025'), rec('n3', 'UT-HB-7-2025', 'sponsor'), finding('w4', 'https://example.com/s')];
+  const has = (id: string) => id === 'UT-HB-300-2025';
+  const one = (text: string, cites: string[]) => billTextProblems({ politician_id: 'p', topic_key: 'voting-rights', sentences: [{ text, cites }] }, fs, has);
+
+  it('refuses a description of a bill whose text is not stored', () => {
+    for (const t of ['She voted for a bill to require ID on mail ballots.', 'He voted for SB 9, which ends signature-only voting.',
+      'He co-sponsored a bill requiring proof of citizenship.', 'She voted to end the signature-only option.',
+      'He voted against SB 9, a bill that would bar drop boxes.']) {
+      expect(one(t, ['n2']), t).toEqual([expect.stringMatching(/^sentence 1: describes UT-SB-9-2025, but no text of that bill is stored/)]);
+    }
+    expect(one('He sponsored a bill to bar drop boxes.', ['n3'])).toEqual([expect.stringMatching(/UT-HB-7-2025/)]);
+  });
+  it('lets a part pass that only names the bill, cites a bill with text, or cites only a statement', () => {
+    expect(one('She voted for SB 9 in 2025.', ['n2'])).toEqual([]);
+    expect(one('She voted for a bill to require the last four digits of an ID.', ['t1'])).toEqual([]);
+    expect(one('She said a bill to require ID would keep voters out.', ['w4'])).toEqual([]);
+  });
+  it('names each textless bill once when a part cites one with text and one without', () => {
+    expect(one('He voted for bills to require ID and to end drop boxes.', ['t1', 'n2'])).toEqual([expect.stringMatching(/UT-SB-9-2025/)]);
   });
 });
