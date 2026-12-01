@@ -721,7 +721,8 @@ leaves files in `<stage5>/summaries/<batch>/`.
 | 5 | (retired) Second opinion | `summary-second-opinion.ts` is no longer a step (runner, 2026-12-01). Old `checks.jsonl` lines are still read | — |
 | 6 | Write, dry run | `summary-write.ts --profile … --batch <name>` | `PREVIEW.md`, `held.md`; prints the all-pass rate and how often the two Claude checks agree |
 | 7 | 🛑 The runner's yes for this batch (the batch stop) | show `PREVIEW.md` and `held.md` | nothing |
-| 8 | Write | `summary-write.ts --profile … --batch <name> --apply --yes "<the runner's words>"` | `old-context.jsonl`, `write-log.jsonl` |
+| 7b | Check the database | `summary-write.ts --profile … --batch <name> --check-db --editor-id <uuid>` | nothing; prints who would be updated, who would get blank rows, and who is refused, then rolls back |
+| 8 | Write | `summary-write.ts --profile … --batch <name> --apply --yes "<the runner's words>" --editor-id <uuid>` | `old-context.jsonl`, `created-rows.jsonl`, `write-log.jsonl` |
 
 - **Step 3** sends a draft that fails the lint (a missing citation, an unknown finding id, a rung word, a party
   word) to `lint-refused.jsonl`. It never reaches a checker. A refused person, or one a checker failed, may be
@@ -822,8 +823,14 @@ leaves files in `<stage5>/summaries/<batch>/`.
   code file). The write re-reads `codes/<politician_id>.json` and holds the row ("code changed since check") if any of
   the three differs. After a re-code, run steps 3-6 again for that person.
 - **The dry run is the default.** Without `--apply` it writes no row. With `--apply --yes` it writes the draft season
-  only, in one transaction, as an `UPDATE` of an existing `politician_context` row (it never creates a seat or a
-  blank). The old reasoning and sources go to `old-context.jsonl` first. It refuses a summary whose text no longer
+  only, in one transaction, as an `UPDATE` of an existing `politician_context` row. The old reasoning and sources go
+  to `old-context.jsonl` first. It never creates a seat. For a `doesnt-fit` person with no row (Ruling 9) it creates
+  the blank answer (`value = 0`) and the context row, but only when the database records that same outcome for the
+  season and the person has no answer for the topic in any season (otherwise: the review queue). That needs
+  `--editor-id` (the editor uuid `approve-batch.ts` uses), and each pair goes to `created-rows.jsonl` first, with the run's `run_id`. A run
+  that rolls back leaves its lines there, so an undo deletes only rows whose `run_id` is also in `write-log.jsonl`
+  (written after the commit). `--check-db` runs the same transaction and rolls it back; run it and show the runner the counts
+  before asking for the yes. It refuses a summary whose text no longer
   matches its sha256, an off-topic row, and a duplicated row.
 - 🔴 **Apply needs the `summary_sha256` column.** Its migration is applied on its own, with the runner's yes, before
   any `--apply`. Without it the write fails; do not work around it.

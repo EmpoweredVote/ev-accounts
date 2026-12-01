@@ -482,6 +482,16 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
     bill whose text is stored, or say only how the person voted or what they said.
 - **Date and source:** 2026-11-22, Chris Andrews, in conversation, on the answer keys in
   `.planning/research/s3-prep-gun-policy/stage5/summaries/consistency-test/key/` and `…/trial-nv/key.html`.
+- **Ruling 9, a doesn't-fit summary gets its own blank rows:** the summary design assumed Stage 5 gives every
+  `doesnt-fit` person a `value = 0` answer and a `politician_context` row. It does not: in Season 3 gun-policy, 72 of
+  828 had them on 2026-12-01 (each made when a review row for a person with an older answer was approved); 756 had
+  neither, so their checked summaries had nowhere to go. The summary write now creates both rows for such a person,
+  with the summary and its `summary_sha256`, when the database records the same `doesnt-fit` outcome for the season
+  and the person has no answer for the topic in any season. A person with an older answer still goes through the
+  review queue, and a seated person with no row is still refused: a summary never creates a seat. Runner: "Yes, plan
+  that fix".
+- **Date and source:** 2026-12-01, Chris Andrews, in conversation after round 5 (`sample-04`), when 6 of its 29
+  passed summaries were refused for having no context row.
 
 ## Topic-scoped readings
 
