@@ -1,0 +1,441 @@
+# The 71 December 2026 California seats that `CC_0456` could not write
+
+Read `../seat-wave3-december-2026/NOTES.md` first — this is its "still open" list, worked against
+the **final** county count. Nothing here is applied. No migration is written yet, deliberately;
+see "Why nothing is recorded from this count" below.
+
+## What was measured
+
+| | |
+|---|---|
+| offices dated 12-04 / 12-11 / 12-14 | 19 / 197 / 4 = **220 races** |
+| already seated by `CC_0456`, `CC_0434`, `CC_0437` | 149 |
+| **not seated** | **71** — 69 with no winner recorded, plus 2 at-large race-carrying offices |
+| of the 71: decided on the final count | **60** |
+| held | **11** — 5 cross-county, 5 cancelled-election appointees, 1 two-vote margin |
+
+## 🔴🔴 BOTH COUNTIES HAVE FINISHED COUNTING, AND THAT IS WHY THIS FILE CALLS NOTHING
+
+`CC_0377`'s bound was an apportioned share of a published **131,000** outstanding Los Angeles
+ballots, times three. Both counties now publish **zero remaining and zero left to cure**
+(`count-basis-2026-11-30.json`, with the provenance and the positive control). So the arithmetic
+bound is **0**, and a one-vote lead is "safe" by arithmetic.
+
+▶ **A ZERO BOUND IS THE SIGNAL TO STOP CALLING, NOT TO CALL EVERYTHING.** A bound of zero is a
+true statement about uncounted ballots and says nothing about a canvass correction, a recount, or
+a tie resolved by lot. And it is unnecessary: **Los Angeles had already certified when this pass
+ran** — see the corrected date below. The certified count is strictly better evidence than a call
+and it arrives before all three handover dates (12-04, 12-11, 12-14). So this pass produces the **expected** result and pins it; the
+recording migration is written against the certified numbers, and any row where certification
+disagrees with the table below is a finding rather than a surprise.
+
+🔴 **THE READ ITSELF NEEDED A BROWSER.** `electionresults.sos.ca.gov` sits behind an Incapsula
+WAF that answers plain `curl` — with the full browser header set — **HTTP 200 and a 212-byte
+JavaScript challenge**. A status code or a byte count would have read as success over a page
+containing no table. It was read in Playwright.
+🟢 **And the column discriminates**: 8 of 58 counties still hold ballots, 45 are not COMPLETED,
+46 have ballots left to cure. Los Angeles and San Bernardino reading zero is a measurement, not a
+blind detector. ⚠ The statewide figures (5,201 remaining, 42,318 to cure) are nothing to do with
+these contests; do not quote them as if they were.
+
+## 🟢 The regression check: `CC_0456`'s 72 seats hold up on the final count
+
+The dump deliberately covers **all** 220 races, not only the unresolved ones. 58 already-seated
+races could be re-ranked against the final count and **not one disagrees** with the winner already
+recorded. Twenty days of counting moved 1,021 of 1,023 Los Angeles candidate counters and changed
+no outcome we had written.
+
+⚠ **THAT CHECK COVERS 58 OF 149 SEATED RACES, NOT ALL OF THEM.** The other 91 are cancelled
+elections with no county contest to rank against, so they are **unchecked, not confirmed**. The
+regression claim is about the 58.
+
+## The 11 that are held, and what each one actually needs
+
+### Five cross-county contests — another county's slice is missing
+
+A district that straddles a county line is published by each county as its own slice, and a
+slice looks exactly like a complete contest. Four carry the county's own warning in the contest
+note; Wrightwood carries none and was caught by summing.
+
+| contest | shared with | LA-only margin | state's status for the other county |
+|---|---|---|---|
+| Antelope Valley CCD Trustee Area 2 | **Kern** | **49** | still counting — next results 11/30 5:00 PM |
+| Antelope Valley Joint Union HS TA 1 | **Kern** | 102 | still counting |
+| Las Virgenes Unified (3 seats) | **Ventura** | 1,026 | next results N/A |
+| Rowland Unified Trustee Area 5 | **Orange** | 2,730 | COMPLETED |
+| Wrightwood CSD (3 seats) | San Bernardino — **already summed**, 1,384 ballots | 99 combined | COMPLETED |
+
+🔴 **Antelope Valley CCD TA 2 is 49 votes on the Los Angeles slice alone and Kern has not
+finished.** It is the one contest here that could genuinely turn. Do not let the other three
+decided-looking margins carry it.
+⚠ **Wrightwood is held on a disagreement between publishers, not on arithmetic.** The state
+reports San Bernardino COMPLETED with zero remaining; the county's own page still reads **"Final
+Unofficial Election Night Results, Summary Report #5"**, as it did on 2026-11-08. Two publishers,
+two answers, and the county is the one that will certify.
+
+### Five cancelled elections whose appointee cannot be read off our data
+
+96 races in this window had their election cancelled for insufficiency of candidates (Educ. Code
+5328) and all 96 are named on the county's final list — established by `CC_0378`, unchanged here.
+🔴 **We know the election was cancelled. We do not know who was appointed**, and naming an
+appointee from the September nomination list is guessing an officeholder.
+
+`CC_0437` seated the ones where that guess is not needed: **every nominee already sat on the
+board**, so the roster does not change and no seat has to be assigned. These five fall outside
+that rule, and the reason is visible in the data:
+
+| board | seats | nominees | why it is not self-mapping |
+|---|---|---|---|
+| Hawthorne | 3 | Krank ✓, Aguilar ✓, **Amador** | one newcomer, three at-large office rows |
+| Hermosa Beach City Elementary | 3 | Cole ✓, **Oakes**, **Gardner** | two newcomers |
+| Manhattan Beach Unified | 3 | Shivpuri ✓, Weinstein ✓, **Rosen** | one newcomer |
+| San Marino Unified | 3 | Chang ✓, Ryan ✓, **Kelly** | one newcomer |
+| Norwalk-La Mirada Unified TA 5 | 1 | **Mark Copland** | single seat, unambiguous — but **no politician row exists** |
+
+(✓ = sits on the board today.)
+
+▶ **The first four need the departing member named from a source**, exactly as `CC_0456` needed
+it for Dillon, Staenberg and Blades-Snell. 🔴 **"Seat the oldest `term_start`" is the rule El Monte
+broke** (`CC_0437`): the date does not discriminate, the source does. Each board's own roster or
+minutes is the evidence.
+▶ **Norwalk-La Mirada TA 5 needs no seat assignment at all** — one seat, one nominee. It needs a
+politician row created and the district's record that Copland was appointed.
+
+### One contest too close to call
+
+**Lynwood Unified, 2 seats, a margin of 2 votes** between Alma Ruby Andrade (3,857) and the
+incumbent Julian Del Real-Calleros (3,855). Correctly held: it is inside any honest floor, and it
+is a recount candidate. It waits for the certified count and may wait longer.
+
+## Files
+
+| file | what it is |
+|---|---|
+| `count-basis-2026-11-30.json` | the remaining-ballot figures, their publisher, how they were read, and the positive control |
+| `dump-candidacies.mjs` | every candidacy on the three handover dates, with `already_seated` |
+| `our-candidacies-2026-11-30.json` | 452 candidacies across 220 races |
+| `analyse-calls.mjs` | derived from `CC_0377`'s analyser; the bound now comes from the basis file, San Bernardino can be bounded, and nothing is called |
+| `analysis-2026-11-30.json` | the full ranked table — every row scanned, not only the flagged ones |
+| `raw/` | the four raw extracts, retrieved 2026-11-30 |
+
+## 🟢 THE BOOKLET PASS IS DONE: ALL 44 AT-LARGE CHAIRS ARE NAMED
+
+`read-seats-up.mjs` reads the county booklet's OFFICEHOLDER column by coordinates and pairs each
+named sitting member with one of our office rows. **44 of 44 chairs identified across 15 boards**,
+no unmatched name left. Output: `seats-up-2026-11-30.json`.
+
+Seven of the 44 turn out to be **already seated** by `CC_0456` — Mountain View Elementary (3) and
+Santa Monica-Malibu Unified (4), which are the two bodies that already carried dated terms. So the
+work left is **13 boards and 37 chairs**: 21 where the sitting member was re-elected and keeps the
+chair, 16 where a newcomer takes a departing member's chair.
+
+🔴 **THREE BOARDS STILL NEED A STATED PAIRING RULE, AND NO DOCUMENT WILL SUPPLY ONE.** Where two or
+more newcomers arrive into two or more chairs at an at-large board, nothing says which newcomer
+sits in which chair, because at an at-large board it is not a fact — the seats are not distinct
+offices to the voter. La Puente Valley County Water (2 into 2), Palos Verdes Peninsula Unified
+(3 into 3) and Lennox (2 into 2). ▶ Declare the rule in the migration header as `CC_0557` did for
+Hermosa Beach, so nobody later reads a tidy row as a sourced one.
+
+### What the pass had to get right, and how it is held
+
+| | |
+|---|---|
+| the booklet names 119 district blocks | a block is bounded by the document's own structure — a row carrying `N Full Terms`, until the next one or the next section heading |
+| the district name is **not** unique | two blocks are called `San Gabriel` and two `La Canada`, in different sections; **section + name** is the key, and a control asserts both names are still ambiguous and still in distinct sections |
+| 339 seats stated, 334 officeholders named | the global invariant: summed over every block, names may be **fewer** than seats (a resigned member prints none) and **never more** |
+| the names are matched against our own roster | coordinate drift produces real names against the wrong district — and a name from the wrong district does not match that body's five chairs, so the 44/44 match rate is itself the detector |
+
+🔴🔴 **THE GLOBAL INVARIANT WENT RED ON THE FIRST RUN, WHICH IS WHY IT IS IN THE FILE.** Fifteen
+blocks named more officeholders than the document said they had seats — the worst, Wilsona, named
+32 for 3. The cause was page furniture in the same column band: every page repeats `OFFICEHOLDER`
+at x408 and a footer at x486, so a block crossing a page break collected two extra "names", and the
+last block of the last content page ran on into the **year calendar on page 15**. ▶ No single
+district read would have looked wrong. Only the sum over the whole document could see it.
+
+### The cycle cross-check, and the one thing it caught
+
+Our own `term_start` is a second, independent derivation: a four-year chair filled in 2022 comes up
+in 2026. It is **not a vote** — the county says what is on the ballot — but every chair it does not
+confirm must have a reason, and all of them now do:
+
+| chairs | |
+|---|---|
+| 33 | four-year cycle agrees — two sources |
+| 7 | already seated for this cycle by `CC_0456` |
+| 2 | appointed to a vacancy; the booklet marks them `(A)`, so an early chair is expected |
+| 1 | **Baldwin Park, Norma Olmos** — see below |
+| 1 | Beverly Hills, Rachelle Marcus — our term carries no start date, so the cycle cannot be checked at all |
+
+**Norma Olmos's chair was the one real disagreement, and the county resolved it.** Her term starts
+2024-12-01, which no four-year cycle puts on the 2026 ballot. LA County's own November 5, 2024
+results page carries a contest of its own: *"BALDWIN PARK UNIFIED SCHOOL DISTRICT SPECIAL ELECTION —
+Governing Board Member (Unexpired term ending December 11, 2026) — NORMA OLMOS 8,332 / ANNALYNN C.
+APOLINARIO 6,479"*. She was elected to somebody else's unexpired term, it expires at this handover,
+and the chair is up on schedule. The losing candidate was the sitting appointee. Saved as
+`raw/la-text-results-2024-general-4324.html`.
+
+### Three names the two sources spell differently
+
+Listed one by one in the script rather than dissolved into a fuzzy matcher, because this is a file
+whose whole job is deciding whose chair is whose. **Julio C. Vargas** (Lennox) — the August booklet
+still names him; he resigned 2026-08-30, so his chair has no current holder and carries
+`is_vacant`, and matching his *last* term is the correct read. **Maria de Los Angeles Gonzalez**
+(Lennox) is our *Angeles Gonzalez*, a compound given name. **Rudolph Martinez** (Valle Lindo) is our
+*Rudy Martinez*. Each was checked against that body's term history before it was written down.
+
+### Santa Monica is not in this booklet, and that is not a dropped row
+
+Neither **Santa Monica-Malibu Unified** nor **Santa Monica Community College** appears: the Unified
+list runs San Marino → Snowline Joint and the Community College list runs Rio Hondo → Santa Clarita.
+Two bodies missing together is a pattern, and the booklet's own subtitle says what it covers —
+*General and School Districts*. Santa Monica is a charter city that runs its own election. ▶ It
+costs us nothing here: those chairs were already dated and are already seated.
+
+## 🟢 THE CERTIFIED READ IS DONE, AND NOT ONE WINNER MOVED
+
+`read-certified-sov.mjs` reads Los Angeles's certified **Statement of Votes Cast**
+(`4348_scv_excelv2.zip`, published 2026-11-27 17:43 Pacific) and compares it with the table this
+directory built from the live feed on 2026-11-30. Output: `certified-2026-11-27.json`.
+
+| | |
+|---|---|
+| workbooks in the archive | 409 — 307 candidate contests, the rest measures and judicial retentions |
+| contests our table anchors to | 124; **123 read** (the missing one is the San Bernardino Wrightwood slice, another county) |
+| candidate totals compared | 332 |
+| **races whose winner set moved** | **0** |
+
+🟢 **THE JOIN IS ON THE COUNTY'S OWN CONTEST ID, NEVER ON A TITLE.** Every filename and every
+workbook carries it (`cc10541`), and our anchors already hold it. The workbook's id is checked
+against the filename's, so a renamed or mis-shipped file cannot pass as the contest we asked for.
+
+🟢 **AND THE EXCEL ARCHIVE SIDESTEPS THE WHOLE PDF FAMILY OF DEFECT**: each workbook names its own
+columns in a header row, so there is no coordinate pairing to get wrong.
+
+### What the read had to get right
+
+🔴🔴 **THERE IS NO GRAND TOTAL ROW.** Each precinct prints three rows — `POLLING PLACE`,
+`VBM PORTION`, `TOTAL` — so a reader that sums every row counts the county twice. `--control`
+proves that filter is load-bearing rather than decorative: summing every row returns **exactly
+double** (1,739 votes over 4 rows becomes 3,478 over 12), and the run stops if it does not.
+
+🟢 **THE DOCUMENT CLOSES ITS OWN ARITHMETIC AND IS MADE TO.** For every precinct, `TOTAL` must
+equal `POLLING PLACE` + `VBM PORTION`, column by column: **27,441 column totals checked, 0
+failed.** That one check covers the row filter, the column mapping and the number parsing at once.
+
+### 🔴 THE PRECINCT FILE IS SHORT ON PURPOSE — DO NOT USE IT FOR A TOTAL
+
+69 of the 123 contests sum BELOW the live feed, by 1 to 33 votes. That is not a discrepancy; it is
+the county's disclosure, in its own words on the results page:
+
+> Records containing voter selection in precincts with 1 ballot cast has been redacted to protect
+> a voter's right to cast a secret ballot.
+
+▶ **The explanation is tested, not recited.** A ballot carries at most `seats` votes, so the votes
+missing can never exceed the ballots missing times the seats — anything more would be a different
+defect wearing redaction's clothes. **69 of 69 fit**, over 1,204 absent ballots. The gate fires on
+the direction and the arithmetic, not on the size.
+
+### 🟢 WHICH IS WHY IT DOES NOT MATTER HERE: WE STORE NO VOTE COUNTS
+
+`essentials.race_candidates` has **no vote column**. It carries `result` (`won`/`lost`/…),
+`result_source`, `result_recorded_at` and `result_certainty`, and the constraint allows
+`result_certainty` to be only **`called`** or **`certified`**. So what the certified document has
+to settle is the **winner set**, and it settles all 123 identically.
+
+⚠ **AND THE FEED WAS ALREADY THE CERTIFIED COUNT WHEN WE READ IT.** Los Angeles certified on
+2026-11-27 and the 2026-11-30 read came three days later, so the SOV is not a replacement for
+those numbers — it is a second, independent document that agrees with them. That is worth more
+than a fresher copy of the same source.
+
+🔴 **`CC_0456` RECORDED ITS 72 SEATS AS `result_certainty = 'called'`, AND THEY ARE NOW
+CERTIFIABLE.** Its own header says so: *"every one of the 72 is `result_certainty = 'called'`;
+none is `certified` yet."* Upgrading them, with the SOV as `result_source`, is part of this pass
+and not a separate errand.
+
+## THE TWO MIGRATIONS — `CC_0558` (results) and `CC_0559` (seating)
+
+Written, dry-run green against production, controlled, **unapplied**.
+
+| | |
+|---|---|
+| `CC_0558` | 168 certified candidacies across 58 races — 82 won, 86 lost, `result_certainty = 'certified'` |
+| `CC_0559` | 82 chairs: 45 single-seat offices, 21 at-large kept, 9 lone newcomers, 7 paired |
+| handover dates | 15 on 2026-12-04 · 65 on 2026-12-11 · 2 on 2026-12-14 |
+
+They are two files because the count is one act and the tenure is another — `CC_0377`/`CC_0378`
+→ `CC_0456`, the same shape. `CC_0559` **derives** its 45 single seats from the rows `CC_0558`
+writes (scoped by that source's own wording, not by `result = 'won'` alone, which would sweep in
+winners another wave recorded against another document). Applied in the wrong order it finds 37
+rows instead of 82 and P1 refuses — which is how the first dry run went, correctly.
+
+⚠ **NEITHER FILE CAN BE DRY-RUN ALONE**, for that reason. The harness that joins the two bodies in
+one transaction lives in the scratchpad and is rebuilt on demand; it is **not** a migration and is
+not committed. `build-seating-plan.mjs` emits both pinned blocks and both digests.
+
+### Three things the gates found that no amount of reading would have
+
+🔴🔴 **`office_swearing_in` IS NOT ON EVERY CHAIR — IT IS ON THE OFFICE THE RACE HANGS OFF.**
+25 of the 37 at-large chairs carry no row at all. P2 began as "every seat date must equal the
+office's own statutory date" and failed on 25 perfectly correct dates. Far worse the other way:
+written as `sw.swearing_in_date <> s.seat_date` it would have **passed all 25 vacuously**,
+because `NULL <> date` is NULL. It now asks for the statutory date of the **body**, and that the
+body publishes exactly one.
+
+🔴 **A CHAIR WITH NO PREDECESSOR IS NOT A CHAIR WITH A CLOSED ONE.** V2 asks that the previous
+term end exactly the day before — a gap violates no constraint, which is the whole reason the gate
+is written that way (`office_terms_no_overlap` already forbids an overlap, so "no overlap" could
+never fire; the `CC_0557` finding). It fired on all seven vacant chairs, where a gap is correct.
+V2 now has two arms, each asserting its own row count — 75 must close the day before, 7 must have
+been genuinely empty — so neither arm can quietly cover nothing.
+
+🔴 **"THE HOLDER" IS NOT "THE CURRENT HOLDER."** P4 pins who production must still show in each
+at-large chair, and Lennox's third chair has nobody: Julio C. Vargas resigned 2026-08-30. Pinning
+it as simply empty would match *any* vacant chair on that board, so the pin names him and the gate
+reads the open term where there is one and the most recently ended term where there is not.
+
+### Ten controls, ten distinct gates
+
+| | fires on | the fault |
+|---|---|---|
+| A | `CC_0558` P1 | a pinned candidacy dropped |
+| B | `CC_0558` P3 | a loser recorded as a winner, **with the digest repinned** |
+| C | `CC_0558` P4 | the rank column no longer the order of the votes |
+| D | `CC_0558` P7 | two candidacy ids swapped inside one race, digest repinned |
+| E | `CC_0558` V4 | a result recorded in a held contest (Lynwood) after the write |
+| F | `CC_0559` P1 | a pinned chair moved to another office of the same board |
+| G | `CC_0559` P4 | the wrong departing member named for a chair |
+| H | `CC_0559` V2 | a predecessor closed a day early |
+| I | `CC_0559` V3 | an `is_vacant` flag cleared outside this file's scope |
+| J | `CC_0559` V1 | one of the 82 written terms deleted after the write |
+
+🔴🔴 **TWO OF THEM HAD TO BE REWRITTEN BECAUSE THEY WERE PLANTED AFTER THE GATE THEY TESTED.**
+H sat beside V3 and I beside V4 — both runs came back **DRY RUN OK**, because V2 and V3 had
+already executed by the time the tamper ran. A tamper planted after its own gate tests nothing and
+reads as a pass. They are now planted before the whole post-verify block, so the gates run in
+order and the first one that can see the fault is the one that fires.
+
+🔴 **AND B AND D REPIN THE DIGEST ON PURPOSE.** P1 hashes `rc_id|outcome|votes`, so any tamper to
+those three is caught by P1 and P3 and P7 are never reached — P1 firing would have looked like
+success while the two gates that matter stayed untested. A plan rebuilt from a wrong input carries
+a digest that agrees with it, which is the real failure anyway.
+
+⚠ **GATES WITH NO CONTROL OF THEIR OWN, AND WHY.** `CC_0558` P2, P5, P6, P8, V1–V3 and
+`CC_0559` P3, P5, P6, P7, V4, V5. **P5 of `CC_0558` (a tie at the last seat) is unreachable by
+construction**: making a loser's votes equal the last winner's makes `rank()` tie them, so P3
+computes "won" for a row pinned "lost" and fires first — and flipping that row to "won" to satisfy
+P3 then trips P6's seat count. It is shadowed by two earlier gates, not untested by neglect.
+🟢 Three more were **watched failing for real** during development rather than by a planted
+tamper: `CC_0559` P2 (the swearing-in finding), P4 (Lennox) and V2 (the seven vacant chairs).
+
+All five static guards pass: occupancy, office-terms incumbency, answer-delete, numbering,
+reservations.
+
+## RULING 2026-11-30 — how a winner is paired with a chair at an at-large board
+
+Settled, and it follows `CC_0557`'s Hermosa Beach paragraph rather than inventing a second
+convention. Three rules, in order, and **only the first two are facts**:
+
+1. **A re-elected sitting member keeps the chair they already hold.** A convention with a reason,
+   not a source: the alternative invents a seat change that did not happen and breaks a continuing
+   member's tenure in two.
+2. **Where exactly one newcomer arrives, they take the one remaining free chair.** Forced by
+   elimination once rule 1 has run, so for these boards it is a fact and not a choice. 🔴 But
+   elimination is a COUNT, not a SOURCE — it is only safe here because the booklet has already
+   named which chairs are up. It is what `CC_0437` got wrong at El Monte.
+3. **Where two or more newcomers arrive into two or more free chairs, pair them by the arriving
+   person's full name ascending against the free office id ascending.** Deterministic, repeatable
+   and deliberately meaningless. 🔴 **THE SET IS EVIDENCED; THE PAIRING IS NOT.** Say so in the
+   migration header on every such board, so nobody later reads a tidy row as a sourced one.
+
+Rule 3 applies to exactly three boards: **La Puente Valley County Water** (2 newcomers into 2),
+**Palos Verdes Peninsula Unified** (3 into 3) and **Lennox** (2 into 2).
+
+### Why no document can settle rule 3, measured rather than assumed
+
+🟢 **THE BOOKLET'S SEAT COLUMN DISCRIMINATES, SO ITS EMPTINESS HERE IS A MEASUREMENT.** Of the 338
+officeholder rows in the booklet, **221 carry a seat identity** — `Trustee Area N` 167 (plus 8
+lettered areas), `Division N` 43, `Seat N` 3 — and 117 carry none. The county prints a seat's
+identity wherever a seat has one. For all three of these boards it prints none, on every row. The
+seats are at large: they have no public identity to be right or wrong about, and a voter sees
+"Board Member" or "Director" either way.
+
+⚠ **Lennox's third chair is the vacant one** — Julio C. Vargas resigned 2026-08-30 — so one of its
+two newcomers lands in a chair with no departing member to close, and that chair's `is_vacant`
+flag has to be cleared in the same migration. That is mechanics, not pairing: the booklet says
+"3 Full Terms", and Vargas's own term began 2022-12-01, so the chair was up at full term anyway
+and there is no short term hiding in it.
+
+## What happens next, in order
+
+> **STATE OF PLAY 2026-11-30, evening.** Steps 1 and the booklet half of step 2 are **done** — the
+> certification date is corrected and the certified SOV is read (0 winners moved), and all 44
+> at-large chairs are named. What is left, in order:
+>
+> 1. 🔴 **WRITE THE SEATING MIGRATION FOR THE 60.** 45 single-seat offices are mechanical; 37
+>    at-large chairs across 13 boards now have their assignment from `seats-up-2026-11-30.json`,
+>    under the three rules ruled on above. ⏳ **Nine of the 60 hand over on 2026-12-04 — four days.**
+> 2. **Upgrade `CC_0456`'s 72 rows from `called` to `certified`**, with the SOV as the source.
+>    Same pass, same evidence; it needs no new research.
+> 3. **Clear the `is_vacant` flags**: the six `CC_0456` owes on 2026-12-11, plus Lennox's third
+>    chair (Julio C. Vargas resigned 2026-08-30) and the other flagged offices in this window.
+> 4. **Apply `CC_0557`** (written, dry-run green, unapplied) and open its PR.
+> 5. **Kern, Ventura and Orange** for the shared contests — Kern first, Antelope Valley CCD TA 2
+>    is 49 votes. Each county certifies on its own schedule; the statutory deadline is 2026-12-03.
+> 6. **Norwalk-La Mirada**, the whole chain in one migration, now that the count is certified.
+> 7. **Lynwood Unified**, the two-vote margin, which the certified count did not move.
+
+### The original list, for the detail
+
+
+1. 🔴 **CORRECTED 2026-11-30: LOS ANGELES CERTIFIED ON 2026-11-27, NOT 2026-12-01.** The
+   earlier date in this file was wrong, and it was wrong in a way that read as a reason to wait.
+   **2026-12-01 is the day the Board of Supervisors declares the election concluded**; the
+   Registrar-Recorder's own certification is three days earlier. Both dates are printed in the
+   county's `Calendar of Events` (candidate handbook v7, p30, under `DEC. 3 (Th) E+30 —
+   COMPLETION OF OFFICIAL CANVASS`): *"On November 27, the Registrar-Recorder/County Clerk is
+   tentatively scheduled to certify the election results. On December 1, the Board of Supervisors
+   is scheduled to declare the election concluded."* The statutory deadline is E+30 = 2026-12-03
+   (E.C. §§ 15301, 15372, 15400, 15401); the Secretary of State's statement of votes cast is
+   E+38 = 2026-12-11.
+   🟢 **AND THE CERTIFIED STATEMENT OF VOTES CAST IS ALREADY PUBLISHED**, so nothing in this file
+   is waiting on a date. Listed under *November 3, 2026 General Election* on the county's
+   `past-election-results` page, served from its own CDN with `Last-Modified: Sat, 28 Nov 2026
+   01:43 GMT` — 2026-11-27 17:43 Pacific, the evening of the certification day:
+   | file | bytes |
+   |---|---|
+   | `https://content.lavote.gov/docs/rrcc/svc/4348_scv_excelv2.zip` | 17,228,167 |
+   | `https://content.lavote.gov/docs/rrcc/svc/4348_final_svc_districts.pdf` | 18,768,768 |
+   | `https://content.lavote.gov/docs/rrcc/svc/4348_final_svc_precinct_public.pdf` | (precinct) |
+   ⚠ **RE-RUNNING `analyse-calls.mjs` UNCHANGED IS NOT A CERTIFIED PASS.** It reads
+   `results.lavote.gov`, which is the same live feed this table was built from — re-running it
+   would re-read the unofficial numbers and agree with itself. The certified pass needs a reader
+   for the SOV above. ▶ Prefer the **Excel** zip: it is a workbook, so its columns are named by
+   the document and need no coordinate pairing. The PDF needs `read-offices-booklet.mjs`.
+   Then diff the ranked table against `analysis-2026-11-30.json`; a row that moves is a finding.
+2. **Record and seat the 60**, from the certified count. Nine are dated 2026-12-04, forty-nine
+   2026-12-11 and two 2026-12-14. 🔴 **THEY ARE NOT ONE JOB — 45 ARE MECHANICAL AND 15 ARE NOT.**
+   | | |
+   |---|---|
+   | single-seat offices (trustee areas and the like) | **45** — one office, one winner, nothing to decide |
+   | offices in a multi-seat **at-large** race | **15**, across 15 boards electing **44** members between them |
+   | of the 60, flagged `is_vacant` | 6 |
+   🔴🔴 **THE 15 AT-LARGE BOARDS HAVE NO SEAT ASSIGNMENT, AND OUR OWN DATA CANNOT SUPPLY ONE.**
+   Each board carries the race on exactly **one** office row while electing 2–4 members, so a
+   winner list does not say which chair each winner takes. Measured against production
+   2026-11-30: every one of these bodies holds **5 offices** (Santa Monica-Malibu holds 7), all
+   of them occupied, and **13 of the 15 have no term dated to end 2026-12-10 at all** — only
+   Mountain View Elementary (3 of 5) and Santa Monica-Malibu (4 of 7) say which chairs are up.
+   So for 13 boards nothing we hold even names the members who are leaving.
+   ▶ **This is `CC_0557`'s problem at fifteen times the size, and it is already solved once.**
+   The county booklet's OFFICEHOLDER column names the sitting member of each seat up for
+   election; `raw/list-of-offices-booklet-8-14-2026-v-2.pdf` is already here and
+   `read-offices-booklet.mjs` already reads it by coordinates.
+   🟢 **AND IT DOES NOT WAIT FOR ANYTHING.** The booklet is a pre-election document, so this
+   pairing can be built before the certified numbers are read, and the certified pass then only
+   has to confirm who won. Do it first; it is the long pole, not the counting.
+3. **Kern, Ventura and Orange** for the four shared contests. Kern first and carefully — Antelope
+   Valley CCD TA 2 is 49 votes.
+4. **Research the five appointees.** Independent of certification; can start now.
+5. **Lynwood** when it settles.
+6. 🔴 **Still owed and dated from `CC_0456`: clear the six `is_vacant` flags on 2026-12-11.**
+   Four of the offices in the table above are also flagged vacant and will need the same act.
