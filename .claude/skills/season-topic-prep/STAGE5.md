@@ -44,7 +44,7 @@ A leg is a chain of slim sessions (2026-11-14): each adds its log lines with `le
 session's size, and past the cap (100,000 tokens, or the profile's `slim_cap`) it writes a hand-over note and a
 fresh session carries on. Tennessee's two legs reached 322,000 and 233,000 tokens with no cap.
 
-Each session ends with `close_state.py` (tools README), as its last act.
+Each session ends with `close_state.py` (tools README), then the Season 3 tracker step (SKILL.md, "Tracker step"), as its last acts.
 
 ## Hard rules
 

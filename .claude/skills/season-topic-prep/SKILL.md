@@ -374,3 +374,15 @@ topic stands. The latest update is the status.
 4. 🔴 Never create or edit subitems (they are `/standup`'s day-slices). Never write to the private My Sprints board
    (`18426889128`). Never touch board-relation columns.
 5. **No Monday access?** Print the update you would have posted, say so in one line, and carry on.
+
+## Tracker step (after the Monday step, and after every Stage 5 session)
+
+The Season 3 tracker page shows the runner, in one place, which states each topic has done, which ladder revision
+each was coded under, what must be re-coded after a rung change, local research, lens changes, and the prompt for
+the next run. It is only useful if every session that changes any of that updates it.
+
+1. If `~/Documents/GitHub/.planning/s3-tracker/` exists on this machine, follow its `README.md`: edit
+   `notes.json` for what this session changed (a state's bills part or people part finished, a ruling, a new
+   revision or re-coding round, a topic started, parked or cut, a lens change, a local step, the next prompt), set
+   `updated` to today, run `build-data.mjs`, and republish the page to its URL.
+2. The folder is local to one machine and is never committed. If it is not there, say so in one line and carry on.
