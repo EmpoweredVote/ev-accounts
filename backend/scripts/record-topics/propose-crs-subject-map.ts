@@ -16,6 +16,9 @@
  * maps to a category's Other box, or to nothing.
  *
  * Runs through the Claude Code CLI on the subscription (cliCall.ts), never the API.
+ *
+ * --terms-from <proposals.json> reuses the terms, bill counts and example titles of an earlier run instead of reading
+ * the database, so a second model (or a repeat run) codes exactly the same input. Used by the 2026-12 federal-map test.
  */
 import 'dotenv/config';
 import fs from 'node:fs';
@@ -36,19 +39,28 @@ if (!out) { console.error('need --out <file>'); process.exit(2); }
 const { codebook: cb } = loadCodebook();
 const { list, rulesHash } = loadSubjectList(undefined, cb);
 
-// Index on (source, subject) leads with source, so both reads touch only the CRS rows.
-const { rows: terms } = await pool.query<{ subject: string; n: number }>(
-  `SELECT subject, count(*)::int AS n FROM essentials.bill_source_subjects
-    WHERE source = 'crs_subject' GROUP BY subject ORDER BY n DESC, subject LIMIT $1`, [TOP]);
-const { rows: ex } = await pool.query<{ subject: string; titles: string[] }>(
-  `SELECT t.subject, array(SELECT left(b.title, 160) FROM essentials.bill_source_subjects s
-                             JOIN essentials.legislative_bills b ON b.id = s.bill_id
-                            WHERE s.source = 'crs_subject' AND s.subject = t.subject
-                            ORDER BY md5(s.bill_id::text) LIMIT 4) AS titles
-     FROM unnest($1::text[]) AS t(subject)`, [terms.map((t) => t.subject)]);
+const termsFrom = arg('--terms-from');
+let terms: Array<{ subject: string; n: number }>;
+let titlesOf: Map<string, string[]>;
+if (termsFrom) {
+  const prior = JSON.parse(fs.readFileSync(termsFrom, 'utf8')) as { rows: Array<{ subject: string; bills: number; examples: string[] }> };
+  terms = prior.rows.slice(0, TOP).map((r) => ({ subject: r.subject, n: r.bills }));
+  titlesOf = new Map(prior.rows.map((r) => [r.subject, r.examples]));
+} else {
+  // Index on (source, subject) leads with source, so both reads touch only the CRS rows.
+  ({ rows: terms } = await pool.query<{ subject: string; n: number }>(
+    `SELECT subject, count(*)::int AS n FROM essentials.bill_source_subjects
+      WHERE source = 'crs_subject' GROUP BY subject ORDER BY n DESC, subject LIMIT $1`, [TOP]));
+  const { rows: ex } = await pool.query<{ subject: string; titles: string[] }>(
+    `SELECT t.subject, array(SELECT left(b.title, 160) FROM essentials.bill_source_subjects s
+                               JOIN essentials.legislative_bills b ON b.id = s.bill_id
+                              WHERE s.source = 'crs_subject' AND s.subject = t.subject
+                              ORDER BY md5(s.bill_id::text) LIMIT 4) AS titles
+       FROM unnest($1::text[]) AS t(subject)`, [terms.map((t) => t.subject)]);
+  titlesOf = new Map(ex.map((r) => [r.subject, r.titles]));
+}
 await pool.end();
-const titlesOf = new Map(ex.map((r) => [r.subject, r.titles]));
-console.log(`${terms.length} terms; examples for ${ex.length}`);
+console.log(`${terms.length} terms; examples for ${titlesOf.size}${termsFrom ? ` (from ${termsFrom})` : ''}`);
 
 const system = [
   'You map Library of Congress (CRS) legislative subject terms to Empowered Vote record subjects.',

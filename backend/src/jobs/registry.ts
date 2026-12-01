@@ -117,10 +117,11 @@ export const JOBS: Record<string, JobFn> = {
   // exit) when a NEW exception is logged, so job health shows it. LOCAL_RECORD_DRY_RUN=1 rolls every city back.
   'local-record': () => runLocalRecordJob(),
   // Topic tags for bills, votes and council items (CA_0440, design docs/superpowers/specs/2026-11-29-record-topic-tags-
-  // design.md). Drains essentials.bill_topic_queue, which legiscan, federal-bills and local-record fill. Federal bills
-  // are tagged from the reviewed CRS mapping; other bills by the AI model against the approved codebook (held until the
-  // gold check passes). LAST step of ev-jobs-legiscan, after local-record. Needs ANTHROPIC_API_KEY on the jobs
-  // service. RECORD_TOPICS_DRY_RUN=1 writes nothing.
+  // design.md). Drains essentials.bill_topic_queue, which legiscan, federal-bills and local-record fill. Every bill,
+  // federal included since 2026-12-01, is coded by the AI model against the subject list. The model runs on the
+  // subscription from a logged-in machine (scripts/record-topics/run.ts); this Render step runs with
+  // RECORD_TOPICS_MAX_MODEL_CALLS=0, so it leaves bills queued for that run. LAST step of ev-jobs-legiscan, after
+  // local-record. RECORD_TOPICS_DRY_RUN=1 writes nothing.
   'record-topics': () => runRecordTopics(),
   // Never had an in-process cron: until 2026-09-23 it ran only from the admin endpoint.
   // Heavy (1.58 GB ZIP held in memory while it is parsed), so it runs as its own process.

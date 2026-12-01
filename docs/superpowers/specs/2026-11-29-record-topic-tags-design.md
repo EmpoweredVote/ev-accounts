@@ -156,8 +156,16 @@ long, and the operator judged the model's tags more accurate than a rushed human
   the 300 bills (batched CLI): exact agreement with Sonnet 83% overall and 87% on state bills (almost all of the
   queue), with Opus 73% / 81%; on the 5 hand-coded bills 4 of 5, the same miss as Opus. Its differences are mostly
   one fewer secondary tag. The 13,591 bills already coded keep their Sonnet tags (`bill_record_class.model`).
-- **Federal bills are never model-coded.** They take tags from the CRS subject map only; one whose subjects map to
-  nothing stays unclassified. None had been model-coded when this was ruled; 3 were in the queue and were removed.
+- ~~**Federal bills are never model-coded.**~~ **Superseded 2026-12-01** (next bullet). They took tags from the CRS
+  subject map only; one whose subjects mapped to nothing stayed unclassified.
+- **Ruling 2026-12-01 (Chris Andrews): federal bills are coded by Haiku, like state bills**, reading the title and
+  CRS summary only (the CRS terms are left out of the prompt and the input hash, `modelInput` in `codebook.ts`).
+  A bill-level test (`backend/data/record-topics/subjects/checks/2026-12-federal-map/test.md`) found the Opus CRS
+  term map right on about 50% of its subject tags and Haiku reading the bill right on 94%, with the same recall.
+  CRS attaches a term whenever any provision touches it, so fixing terms one by one reached only 49-54%. The run calls
+  the plain `claude` CLI; the code names no login. (On Chris Andrews' own machine the federal backfill sets
+  `CLAUDE_CONFIG_DIR=~/.claude-ev` to use his `claude-ev` login; that setting exists only there.) The Render run (no model) leaves federal
+  bills queued for it. `record_subject_map` is no longer read for federal subjects (topics mode only).
 - Federal mappings: review the top ~300 CRS terms by bill count by hand; check a random sample of the rest.
 - Every run prints counts per method, per state and per status, so a run that tagged nothing is visible.
 
@@ -224,8 +232,8 @@ Evaluation: `2026-11-30-record-tagging-evaluation.md`. Subject list:
   (2026-11-30) found it made candidate lists about 15 times too long, because every topic in a category shares
   it. To keep whole-area bills findable, the omnibus coding rule also tags the subjects a summary names. The link
   records the topic version it was judged against (ADR 0006), so only a substantive revision makes it stale.
-- **Federal:** Congress terms map to subjects in `record_subject_map`; still no bulk model coding. Judging
-  one politician's federal items at research time is allowed (the 2026-11-29 ruling was about bulk cost).
+- **Federal:** ~~Congress terms map to subjects in `record_subject_map`; still no bulk model coding.~~ Superseded
+  2026-12-01: federal bills are model-coded from title and summary (§8 rulings).
 - **Salary ordinances** are `government-workforce`, not "no subject fits".
 - **Moving over:** items with a v2 topic keep it as their subject; only category-only items are re-read
   (about 27,000); the paused queue resumes on the subject list.

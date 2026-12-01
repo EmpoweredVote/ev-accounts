@@ -1,8 +1,13 @@
 /**
  * record-topics job (design §8): drain essentials.bill_topic_queue and (re)classify each bill.
  *
- *  - Federal bills with mapped CRS subjects: tags from record_subject_map (confirmed rows only), published.
- *  - Federal bills with NO mapped subject: dequeued untagged. The model never codes a federal bill.
+ *  - Federal bills (source 'congress'), subjects mode: the AI model, reading the TITLE AND SUMMARY ONLY — the CRS terms
+ *    are left out of both the prompt and the input hash (`modelInput`). Ruling 2026-12-01 (Chris Andrews, option B of
+ *    backend/data/record-topics/subjects/checks/2026-12-federal-map/test.md): the CRS term map was right on about half
+ *    its subject tags, Haiku reading the bill on 94%. With no model this run (the Render run), they stay queued for
+ *    the logged-in machine; they are never tagged from record_subject_map in subjects mode.
+ *  - Federal bills, topics mode (legacy, before the subject tables): tags from record_subject_map as before; a bill
+ *    whose subjects map to nothing is dequeued untagged.
  *  - Everything else: the AI model, reading only the bill's text fields and source subjects against the codebook.
  *    Model work stays `held` (invisible to voters) until the blind gold check passes and
  *    RECORD_TOPICS_MODEL_PUBLISH=1 is set. It refuses to run at all against a codebook that is not approved.
@@ -33,12 +38,13 @@
 import Anthropic from '@anthropic-ai/sdk';
 import { pool } from '../db.js';
 import {
-  answerSchema, deriveFromAnswer, inputHash, isApproved, loadCodebook, parseAnswer, renderBill, renderInstructions,
+  answerSchema, deriveFromAnswer, inputHash, isApproved, loadCodebook, modelInput, parseAnswer, renderBill,
+  renderInstructions,
   type BillInput, type Codebook, type DerivedTags,
 } from './codebook.js';
 import { deriveFromSubjects, indexMap, type MapRow } from './subjectMap.js';
 import {
-  deriveFromSubjectMap, deriveSubjectTags, indexSubjectMap, isListApproved, loadSubjectList, parseSubjectAnswer,
+  deriveSubjectTags, isListApproved, loadSubjectList, parseSubjectAnswer,
   renderSubjectInstructions, subjectAnswerSchema, type SubjectList, type SubjectMapRow, type SubjectTags,
 } from './subjects.js';
 import { claudeCliBatchCall, UsageLimitError, type BatchCall } from './cliCall.js';
@@ -86,8 +92,10 @@ export interface RecordTopicsResult {
   noTopic: number;
   left: number;
   modelErrors: number;
-  /** Federal bills with no mapped CRS subject: dequeued untagged, never sent to the model. */
+  /** Topics mode: federal bills with no mapped CRS subject, dequeued untagged. Subjects mode: always 0. */
   federalUnmapped: number;
+  /** Subjects mode: federal bills sent to the model this run (also counted in byModel). */
+  federalByModel: number;
   /** Set when the CLI caller hit the plan's usage limit; the run stopped early and the rest stays queued. */
   usageLimit?: string;
 }
@@ -350,14 +358,13 @@ export async function runRecordTopics(opts: RunOptions = {}): Promise<RecordTopi
        FROM essentials.record_subject_map WHERE status = 'confirmed'`,
   );
   const map = indexMap(mapRows);
-  const subjectMap = indexSubjectMap(mapRows);
   const fromAnswer = (text: string): AnyTags => (sl
     ? deriveSubjectTags(sl.list, parseSubjectAnswer(text))
     : deriveFromAnswer(cb, parseAnswer(text)));
 
   const res: RecordTopicsResult = {
     vocab,
-    seen: 0, unchanged: 0, bySubjectMap: 0, byModel: 0, ceremonial: 0, withTags: 0, noTopic: 0, left: 0, modelErrors: 0, federalUnmapped: 0,
+    seen: 0, unchanged: 0, bySubjectMap: 0, byModel: 0, ceremonial: 0, withTags: 0, noTopic: 0, left: 0, modelErrors: 0, federalUnmapped: 0, federalByModel: 0,
   };
   let calls = 0;
   let after = '00000000-0000-0000-0000-000000000000';
@@ -371,9 +378,8 @@ export async function runRecordTopics(opts: RunOptions = {}): Promise<RecordTopi
     const dequeue: string[] = [];
     const forModel: Array<{ bill: QueuedBill; hash: string }> = [];
     for (const bill of page) {
-      const fromMap = bill.source !== 'congress' ? null
-        : sl ? deriveFromSubjectMap(sl.list, cb, subjectMap, bill.subjectRefs)
-        : deriveFromSubjects(cb, map, bill.subjectRefs);
+      // Subjects mode: federal bills go to the model, never the CRS map (ruling 2026-12-01, header).
+      const fromMap = bill.source !== 'congress' || sl ? null : deriveFromSubjects(cb, map, bill.subjectRefs);
       if (fromMap) {
         const hash = inputHash({ codebookHash: 'subject_map', method: 'subject_map', bill, mapDigest: fromMap.digest });
         if (hash === bill.priorHash && !isForcedReread(bill.reason)) { res.unchanged++; dequeue.push(bill.id); continue; }
@@ -383,12 +389,10 @@ export async function runRecordTopics(opts: RunOptions = {}): Promise<RecordTopi
         res.bySubjectMap++;
         continue;
       }
-      // Federal bills are tagged from the Congress (CRS) subject map ONLY, never by the model (ruling 2026-11-29).
-      // One whose subjects map to nothing is dequeued unclassified: it reads as "not classified", and it is queued
-      // again when federal-bills next changes its subjects.
-      if (bill.source === 'congress') { res.federalUnmapped++; dequeue.push(bill.id); continue; }
+      // Topics mode only: a federal bill whose subjects map to nothing is dequeued unclassified (ruling 2026-11-29).
+      if (bill.source === 'congress' && !sl) { res.federalUnmapped++; dequeue.push(bill.id); continue; }
       if (!canModel) { res.left++; continue; }
-      const hash = inputHash({ codebookHash: hashKey, method: 'model', model, bill });
+      const hash = inputHash({ codebookHash: hashKey, method: 'model', model, bill: modelInput(bill) });
       if (hash === bill.priorHash && !isForcedReread(bill.reason)) { res.unchanged++; dequeue.push(bill.id); continue; }
       if (calls >= maxCalls) { res.left++; continue; }
       calls++;
@@ -407,7 +411,7 @@ export async function runRecordTopics(opts: RunOptions = {}): Promise<RecordTopi
       const out = await mapLimit(batches, concurrency, async (batch) => {
         if (res.usageLimit) return batch.map(() => null); // stopped: leave these queued, count no error
         let raw: Array<string | Error>;
-        try { raw = await batchCall(system, schema, batch.map(({ bill }) => renderBill(bill))); }
+        try { raw = await batchCall(system, schema, batch.map(({ bill }) => renderBill(modelInput(bill)))); }
         catch (err) {
           if (err instanceof UsageLimitError) { res.usageLimit ??= err.message; log(err.message); return batch.map(() => null); }
           return batch.map(({ bill }) => fail(bill, err));
@@ -423,7 +427,7 @@ export async function runRecordTopics(opts: RunOptions = {}): Promise<RecordTopi
     } else {
       answers = await mapLimit(forModel, concurrency, async ({ bill, hash }) => {
         try {
-          return { bill, hash, tags: fromAnswer(await call!(system, schema, renderBill(bill))) };
+          return { bill, hash, tags: fromAnswer(await call!(system, schema, renderBill(modelInput(bill)))) };
         } catch (err) { return fail(bill, err); }
       });
     }
@@ -433,6 +437,7 @@ export async function runRecordTopics(opts: RunOptions = {}): Promise<RecordTopi
         status: publishModel ? 'published' : 'held' });
       dequeue.push(a.bill.id);
       res.byModel++;
+      if (a.bill.source === 'congress') res.federalByModel++;
     }
     for (const c of done) {
       if (c.tags.ceremonial) res.ceremonial++;

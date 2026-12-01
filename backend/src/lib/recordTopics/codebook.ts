@@ -126,6 +126,15 @@ export function renderBill(b: BillInput): string {
   return lines.join('\n');
 }
 
+/**
+ * What the model reads for a bill, and what its input hash covers. A federal bill is read from its title and summary
+ * only: the CRS terms attached to it are often incidental (backend/data/record-topics/subjects/checks/2026-12-federal-map/test.md; ruling 2026-12-01), and leaving them out also means a CRS
+ * re-index does not re-code the bill. Every other bill keeps its source subjects.
+ */
+export function modelInput<B extends { source: string; subjects: string[] }>(bill: B): B {
+  return bill.source === 'congress' ? { ...bill, subjects: [] } : bill;
+}
+
 export interface ModelAnswer { ceremonial: boolean; topics: string[]; categories: string[] }
 
 export interface DerivedTags {
