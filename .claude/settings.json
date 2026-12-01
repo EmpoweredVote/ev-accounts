@@ -28,5 +28,19 @@
         ]
       }
     ]
+  },
+  "_enabledPlugins": [
+    "Plugins turned off for this repo on 2026-12-01 to cut the tokens every session starts with.",
+    "Each was never used in this repo's 1,524 session logs (deploy-on-aws: once, in a workspace-root helper agent, 2026-08-25),",
+    "and github fails to connect every session (the gh CLI does that work). Setting a plugin you do not have installed to false is harmless.",
+    "Turn one back on for yourself in .claude/settings.local.json."
+  ],
+  "enabledPlugins": {
+    "aws-serverless@claude-plugins-official": false,
+    "deploy-on-aws@claude-plugins-official": false,
+    "claude-for-nonprofits@claude-for-nonprofits": false,
+    "interfaces@interfaces": false,
+    "unslop@heydamir": false,
+    "github@claude-plugins-official": false
   }
 }
