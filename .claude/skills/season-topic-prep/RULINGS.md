@@ -409,6 +409,9 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
   through OpenCode, and any failed sentence holds the summary. The runner retires the second opinion: "Just until we
   feel confident with the level of quality and accuracy we're getting." The batch's agreement rate is how the runner
   judges that.
+  - **Amended 2026-12-01:** the GPT and Gemini checks are replaced by a second Claude check. The runner: "do two
+    claude checks instead". Every summary needs two independent Claude checks on its exact text, both passing; any
+    failed sentence still holds it. The batch prints how often the two Claude checks agree.
 - **Ruling 4, one sentence is enough:** a summary is one to five sentences (the lint floor was two). The runner said
   one piece of evidence is often enough, so a person with one supported finding gets a one-sentence summary rather
   than none.

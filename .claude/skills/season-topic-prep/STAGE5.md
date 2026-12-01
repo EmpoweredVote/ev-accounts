@@ -717,9 +717,9 @@ leaves files in `<stage5>/summaries/<batch>/`.
 | 1 | Inputs | `summary-inputs.ts --profile … --batch <name> [--state xx\|federal] [--people id,id] [--max-findings 25]` | `writer/<n>.md` (about 10 people each), `people.json`, an empty `drafts/` |
 | 2 | Writers | one fresh subagent per `writer/<n>.md`, most capable model, reads that file only (template `templates/stage5-summary-writer.md`) | `drafts/<n>.json` |
 | 3 | Assemble | `summary-assemble.ts --profile … --batch <name>` | `summaries.jsonl` (with the code each summary is checked against), `lint-refused.jsonl`, `checker/<politician_id>.md` |
-| 4 | Claude checkers | one fresh subagent per `checker/<politician_id>.md` (template `templates/stage5-summary-checker.md`), never the writer; each file names the absolute path the subagent writes its JSON to | `claude-checks/<politician_id>.json` (a missing `checker` and `at` are filled by `summary-write.ts`) |
-| 5 | Second opinion | `summary-second-opinion.ts --profile … --batch <name> [--models a,b] [--timeout 180] [--retry-unusable]` | lines appended to `checks.jsonl` |
-| 6 | Write, dry run | `summary-write.ts --profile … --batch <name>` | `PREVIEW.md`, `held.md`; prints the all-pass rate and each outside model's agreement with Claude |
+| 4 | Two Claude checks | one fresh subagent per file in `checker/` (template `templates/stage5-summary-checker.md`), never the writer: each person has `<politician_id>.md` and `<politician_id>.2.md`, identical but for the absolute path each names for its JSON. Run the two in separate subagents, so neither sees the other's verdict | `claude-checks/<politician_id>.1.json` and `.2.json` (a missing `checker` is filled from the file name, a missing `at` from its time) |
+| 5 | (retired) Second opinion | `summary-second-opinion.ts` is no longer a step (runner, 2026-12-01). Old `checks.jsonl` lines are still read | — |
+| 6 | Write, dry run | `summary-write.ts --profile … --batch <name>` | `PREVIEW.md`, `held.md`; prints the all-pass rate and how often the two Claude checks agree |
 | 7 | 🛑 The runner's yes for this batch (the batch stop) | show `PREVIEW.md` and `held.md` | nothing |
 | 8 | Write | `summary-write.ts --profile … --batch <name> --apply --yes "<the runner's words>"` | `old-context.jsonl`, `write-log.jsonl` |
 
@@ -728,9 +728,8 @@ leaves files in `<stage5>/summaries/<batch>/`.
   rewritten once: put the new draft in `drafts/rewrite-<anything>.json` and run step 3 again. A clean rewrite
   replaces that person's earlier draft (step 3 prints each replacement); a second rewrite for one person is refused.
   A second failure leaves the person with today's display. Files are named by `politician_id`, so a rewrite changes
-  only that person's `checker/` file and sha256; run the step 4 checker for that person alone (it overwrites only
-  their own `claude-checks/` file) and step 5 again for the batch, which checks only the new text.
-- **Step 4**: run the Claude checkers before step 5. Step 5 checks every summary in `summaries.jsonl`, including ones a Claude checker failed.
+  only that person's `checker/` file and sha256; run both step 4 checkers for that person alone (they overwrite only
+  that person's two `claude-checks/` files).
 - **What the checker prompt holds** (`checkerPrompt()` in `summary-inputs.ts`). Each sentence is followed by the findings
   its markers cite and each bill's stored text, so the checker does not match lists by finding id. Above them is a block
   of facts read by code: per marker, whether the findings are votes or sponsorships and whether every one is gated; and
@@ -777,15 +776,18 @@ leaves files in `<stage5>/summaries/<batch>/`.
   4.3 to 8.0, 4.7 and 11.3 (of 13, 14 and 14); what still fails is what the runner ruled a real error, chiefly one bill
   described as banning unserialized guns when it covers frames and receivers. On the 34 earlier summaries passes went
   from 17.0 to 22.7 a run, and every error in the agreed key that was caught before is still caught.
-- **Step 5** uses `opencode-go/gpt-6-luna` and `opencode-go/gemini-4-argon` (the profile key
-  `second_opinion_models`). It runs locked down: a deny-all OpenCode config in an empty temp folder, and an
+- **Step 5 (retired 2026-12-01)** used `opencode-go/gpt-6-luna` and `opencode-go/gemini-4-argon`; kept for the record (the profile key
+  `second_opinion_models`). It ran locked down: a deny-all OpenCode config in an empty temp folder, and an
   environment with secrets stripped. Never pass `--auto`. It appends to `checks.jsonl` and **skips every
   (person, sha256, model) already there**, so re-running it for the whole batch is safe: it sends only text that has no
   check yet (a rewrite has a new sha256), and never a second check on the same text. It refuses to send a
   `checker/<politician_id>.md` whose embedded sha256 or person is not that person's row in `summaries.jsonl`: it
   prints `REFUSED` and records nothing (re-run step 3). To redo failed calls, run it with `--retry-unusable`: it
   re-runs just the calls that got no usable reply, never a judgement.
-- **The verdict** (`summary-write.ts`): the Claude check, the GPT check and the Gemini check must all be present.
+- **The verdict** (`summary-write.ts`): two Claude checks on the same text must be present, with different `checker`
+  names (two files that name the same checker count once), and both must pass (runner, 2026-12-01: "do two claude
+  checks instead"; it replaced the GPT and Gemini checks of Ruling 3). One check misses a different subset of real
+  errors each run (consistency test, 2026-11-22), so two independent runs catch more than one.
   **Any failed sentence from any checker holds the summary.** A Claude fail makes it `failed`; a checker error
   counts as a fail, and so does a check that skips a sentence (every check must give a verdict on every sentence;
   "claude check skipped sentence k"). Held and failed summaries are not shown, and `held.md` names every failing
@@ -799,10 +801,11 @@ leaves files in `<stage5>/summaries/<batch>/`.
   matches its sha256, an off-topic row, and a duplicated row.
 - 🔴 **Apply needs the `summary_sha256` column.** Its migration is applied on its own, with the runner's yes, before
   any `--apply`. Without it the write fails; do not work around it.
-- **Agreement.** Each batch prints, and `PREVIEW.md` shows, two things. The **all-pass rate**: summaries with all three
-  checks present and passing. And, **per outside model (GPT, Gemini), its verdict agreement with Claude**: of the
-  summaries both checked, how many got the same summary-level pass or fail. The second is what the runner reads to
-  decide when to retire the second opinion (RULINGS.md): it shows how often an outside model disagrees with Claude.
+- **Agreement.** Each batch prints, and `PREVIEW.md` shows, two things. The **all-pass rate**: summaries with both
+  Claude checks present and passing. And **how often the two Claude checks agree**: of the summaries with both, how
+  many got the same summary-level pass or fail. A disagreement is the checker reading one text two ways; a falling
+  agreement rate is the first sign the checker prompt or a new topic needs looking at. (Old GPT or Gemini lines in
+  `checks.jsonl` still print their agreement with Claude.)
 
 🛑 **First-run stop, once per topic (gun-policy first).** Before the first write for a topic, show the runner **20
 passed summaries with their references**. Draw them so anyone can repeat the draw: write a seed (any short text) to
