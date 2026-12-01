@@ -1,0 +1,97 @@
+{
+  "generated": "2026-12-01T07:55:00Z",
+  "what": "Orange County's slice of Rowland Unified Trustee Area 5, the third of the five cross-county contests the December wave held back. Read 2026-12-01.",
+
+  "certification": {
+    "signed_instrument_read": false,
+    "why_not": "Orange has NOT yet published a Statement of Votes for the November 3, 2026 general election. Its archive stops at the June 2, 2026 primary, and fileadmin/live/gen2026/sov-web.pdf is a true 404 (196-byte HTML) while the June file pri2026/sov-web.pdf returns 9,782,715 bytes of PDF — so the probe works and the absence is real, not a broken detector.",
+    "statutory_deadline": "2026-12-03 (E+30)",
+    "what_is_established_instead": [
+      {
+        "id": "enr-label-flipped",
+        "claim": "The Registrar's own results system now labels these results official.",
+        "evidence": "The element id=lblOfficialResults read 'Unofficial Election Results' in the Internet Archive snapshot of 2026-11-16 (data timestamped 11/13/2026 5:00:05 PM) and reads 'Official Election Results' in the live page (data timestamped 11/25/2026 7:18:42 PM).",
+        "why_it_counts": "🟢 THE LABEL WAS WATCHED HOLDING THE OTHER VALUE. It is not decorative text that always says Official, so its current value is a measurement."
+      },
+      {
+        "id": "updates-stopped",
+        "claim": "Orange stopped updating at the point its own schedule says updates stop.",
+        "evidence": "ocvote.gov/results/customized-election-results/election-results-reporting-schedule: 'Results will continue to be updated daily at 5:00 p.m. until certification.' The last update is 2026-11-25 19:18:42."
+      },
+      {
+        "id": "sos-completed",
+        "claim": "The Secretary of State records Orange as finished.",
+        "evidence": "electionresults.sos.ca.gov/unprocessed-ballots-status, as of 2026-11-30 7:00 p.m.: Orange — Estimated Total Ballots Remaining 0, Ballots Left to Cure 0, Next Results Expected COMPLETED, Last Report 11/25/26 6:54 PM, 1,168,281 processed.",
+        "control": "🟢 The column discriminates: of 59 counties, only 32 read COMPLETED; 5 still hold ballots (Glenn 2, Riverside 100, San Luis Obispo 2,879, Santa Clara 300, Tuolumne 2) and most still have ballots to cure. Orange's zeros are a measurement, not a blind detector."
+      }
+    ],
+    "follow_up": "When Orange publishes fileadmin/live/gen2026/sov-web.pdf, check it against the 22 and 15 recorded here."
+  },
+
+  "sources": [
+    {
+      "id": "oc-enr",
+      "what": "Orange County Registrar of Voters results system (LiveVoterTurnout ENR)",
+      "url": "https://www.livevoterturnout.com/ENR/orangecaenr/24/en/phkv4sV_Index_24.html",
+      "reached_from": "https://ocvote.gov/results/current-election-results (iframe)",
+      "data_timestamp": "11/25/2026 7:18:42 PM",
+      "header": "Official Election Results",
+      "local_extract": "raw/oc-enr-rowland-2026-12-01.html",
+      "note": "No WAF on this host or on ocvote.gov — plain curl returns the full page. The contrast with Kern, where Akamai 403s curl entirely, is per-county and not a California-wide rule."
+    },
+    {
+      "id": "sos-unprocessed",
+      "what": "California Secretary of State, Unprocessed Ballots Status",
+      "url": "https://electionresults.sos.ca.gov/unprocessed-ballots-status",
+      "note": "Behind an Incapsula WAF; read in Playwright. ⚠ The SEPARATE page /returns/status is useless for this question — its Report Type column reads 'U' for all 60 rows, a uniform answer that discriminates nothing."
+    }
+  ],
+
+  "contest": {
+    "contest": "Rowland Unified School District, Governing Board Member, Trustee Area 5",
+    "seats": 1,
+    "race_id": "faff7dd8-b96e-4216-b525-b67dba5c44b8",
+    "office_id": "9c2474d1-8f43-43cc-b375-b1ebd72b3030",
+    "la_contest_id": "10668",
+    "oc_contest_title": "ROWLAND UNIFIED SCHOOL DISTRICT Governing Board Member, Trustee Area 5, VOTE FOR 1",
+    "oc_race_id_internal": 3189,
+    "orange": {
+      "total_votes": 37,
+      "candidates": { "KEVIN T. HAYAKAWA": 22, "FALYNN LOVE THOMPSON": 15 },
+      "percentages_published": { "KEVIN T. HAYAKAWA": "59.46%", "FALYNN LOVE THOMPSON": "40.54%" },
+      "incumbent_marker": "Orange prefixes the sitting member with an asterisk: '*KEVIN T. HAYAKAWA'. That agrees with our own data, which has him seated since 2022-12-01.",
+      "raw_data_array": "[['*KEVIN T. HAYAKAWA', 0, 22, 0, 0, 22],['FALYNN LOVE THOMPSON', 0, 15, 0, 0, 15]]",
+      "⚠_not_paired": "The array's positions were NOT paired to the table's 'Vote-by-Mail / Vote Center' column labels. That pairing is done in JavaScript at render time and is not visible in the document, so assigning the 22 to a counting group would be a guess. What IS asserted: the components sum to the published total in both rows (0+22+0+0 = 22, 0+15+0+0 = 15)."
+    },
+    "candidates": [
+      { "name": "KEVIN T. HAYAKAWA", "rc_id": "6eac6d49-672e-402a-a3f0-b571e4eea2c2", "politician_id": "d1fca249-74be-4e94-926a-5bf52f57ab7d", "la": 4237, "orange": 22, "combined": 4259, "rank": 1, "outcome": "won", "incumbent": true },
+      { "name": "FALYNN LOVE THOMPSON", "rc_id": "49a8fdef-2814-4362-a95c-d346e72ca911", "politician_id": "837dae75-0c44-4dd9-9c75-367136ad1c8a", "la": 1507, "orange": 15, "combined": 1522, "rank": 2, "outcome": "lost", "incumbent": false }
+    ],
+    "la_only_margin": 2730,
+    "combined_margin": 2737,
+    "leader_changed_by_orange": false,
+    "orange_total_turnout": 37,
+    "decisive_without_orange": true,
+    "decisive_note": "The Los Angeles CERTIFIED margin alone (2,730) exceeds Orange's entire turnout (37), so no possible Orange figure changes the winner. CC_0564's P6 asserts this in SQL. ⚠ It is a claim about THIS contest: it is false for both of CC_0563's Kern contests, where the LA margin was 49 against a Kern turnout of 5,122."
+  },
+
+  "checks": {
+    "candidate_sets_match": "Orange prints the same two candidates as Los Angeles — the detector that the right contest was matched.",
+    "orange_percentages_close": "22/37 = 59.46% and 15/37 = 40.54%, both matching the published percentages.",
+    "orange_components_sum": "The per-group components in the page's own data array sum to the published total in both rows.",
+    "both_la_readings_agree": "🟢 Unlike CC_0563's two contests, the LA county total and the certified per-precinct file agree EXACTLY here — 4,237 and 1,507 over 6,588 ballots in both. This contest has no redacted single-ballot precinct, so the CC_0563 warning does not bite on this row.",
+    "re_election_not_open_seat": "Kevin Hayakawa already holds Trustee Area 5 (term from 2022-12-01, open-ended), and Orange's own asterisk marks him the incumbent. seat_officeholder therefore needs allow_reelection, DERIVED from office_current_holder rather than hard-coded."
+  },
+
+  "false_leads_worth_recording": [
+    "🔴 A first grep for ROWLAND over the 4.3 MB page returned NOTHING, and the contest was there. The pattern required 200 characters before the word on the same line. A positive control — counting 'Unified' (72) and 'Trustee' (138) — showed the page did hold contests, which is what turned a false absence into a search for the real reason.",
+    "🔴 ocvote.gov pages render their numbers in JavaScript, so the static HTML of 'Total Ballots Left to Process' carries the heading and not the figure. The count basis had to come from the Secretary of State instead.",
+    "⚠ The SOS page /returns/status looks like the right page and is not: its Report Type column reads 'U' for all 60 counties."
+  ],
+
+  "still_held": {
+    "Las Virgenes Unified (3 seats)": "Ventura's slice — not read. SOS shows Ventura 0 remaining, 0 to cure, Next Results Expected N/A.",
+    "Wrightwood CSD (3 seats)": "San Bernardino — the state reports 0 remaining and COMPLETED while the county's own page still read 'Final Unofficial Election Night Results, Summary Report #5'. Two publishers, two answers.",
+    "Lynwood Unified": "a two-vote margin on the certified count; a recount candidate."
+  }
+}
