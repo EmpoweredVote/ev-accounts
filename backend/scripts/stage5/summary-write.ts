@@ -3,7 +3,8 @@
  * runner's explicit yes, write them into the draft season's politician_context rows (plan 2026-11-22-position-
  * summaries, task 8).
  *
- *   npx tsx scripts/stage5/summary-write.ts --profile <stage5>/topic-profile.json --batch <name> [--apply --yes "<runner's words>"]
+ *   npx tsx scripts/stage5/summary-write.ts --profile <stage5>/topic-profile.json --batch <name>
+ *     [--check-db] [--apply --yes "<runner's words>"] [--editor-id <uuid>]
  *
  * The check set for each summary is one JSON file per Claude check in `<batch>/claude-checks/` (an object or an array;
  * a missing `checker` is filled with "claude-subagent:<file name>" and a missing `at` with the file's mtime; each must
@@ -22,8 +23,11 @@
  * plus each outside family's agreement with Claude where it checked anything. PREVIEW.md carries both. No writes.
  * Apply: needs `--yes` with the runner's words; the season must be the draft one (assertDraftSeason). In ONE
  * transaction: SELECT each passed person's current reasoning/sources, append them to `old-context.jsonl`, then
- * `UPDATE ... WHERE politician_id, topic_id, season_id`. An UPDATE only: a person with no context row in the season is
- * refused, never inserted (a summary never creates a seat or a blank).
+ * `UPDATE ... WHERE politician_id, topic_id, season_id`. A person with no context row in the season is refused, except a
+ * doesnt-fit person whose outcome the database records for this season and who has no answer for the topic in any
+ * season: for them it INSERTs the blank answer (value 0) and the context row with the checked summary, needs
+ * `--editor-id`, and records each pair first in `created-rows.jsonl` (ruling 2026-12-01). A summary never creates a seat.
+ * Check-db (`--check-db`, no `--yes`): the same transaction and checks, then ROLLBACK; writes no file.
  * Exit 2: bad arguments. Exit 1: refused.
  */
 import { z } from 'zod';
@@ -311,14 +315,21 @@ export function writeReports(dir: string, b: Batch, ev: Evaluated[], topicKey: s
   return { agreement, familyAgreement: fa, passed: passed.length, held: ev.filter((e) => e.verdict === 'held').length, failed: ev.filter((e) => e.verdict === 'failed').length, review: inReview.length };
 }
 
-export interface WriteResult { written: string[]; refused: { politician_id: string; reason: string }[] }
+export interface WriteResult { written: string[]; created: string[]; refused: { politician_id: string; reason: string }[] }
 
 /**
  * The write, in one transaction. Season re-checked inside (held FOR SHARE). Old reasoning/sources are selected for every
- * passed person and appended to old-context.jsonl before the first UPDATE. Update only: a missing row is refused.
+ * passed person and appended to old-context.jsonl before the first UPDATE. A person with no context row is refused,
+ * except a `doesnt-fit` person (ruling 2026-12-01): when the database records that same outcome for this season and
+ * the person has no answer for the topic in any season, the write creates their blank answer (value 0) and a context
+ * row carrying the checked summary, recorded first in created-rows.jsonl. A person with an older answer belongs to the
+ * review queue; a summary never creates a seat. `commit: false` (--check-db) runs the same statements, writes no file
+ * and ends in ROLLBACK.
  */
-export async function applyWrite(q: Query, o: { rows: Evaluated[]; topicKey: string; seasonId: string; dir: string }): Promise<WriteResult> {
+export async function applyWrite(q: Query, o: { rows: Evaluated[]; topicKey: string; seasonId: string; dir: string; editorId?: string; commit?: boolean }): Promise<WriteResult> {
+  const commit = o.commit ?? true;
   const written: string[] = [];
+  const created: string[] = [];
   const refused: WriteResult['refused'] = [];
   await q('BEGIN');
   try {
@@ -327,20 +338,40 @@ export async function applyWrite(q: Query, o: { rows: Evaluated[]; topicKey: str
     const { rows: tr } = await q('SELECT id::text AS id FROM inform.compass_topics WHERE topic_key = $1', [o.topicKey]);
     if (tr.length !== 1) throw new Error(`topic "${o.topicKey}" not found in inform.compass_topics; nothing written`);
     const topicId = tr[0].id as string;
+    const { rows: pr } = await q('SELECT topic_revision_id::text AS topic_revision_id FROM inform.season_questions WHERE season_id = $1 AND topic_id = $2', [o.seasonId, topicId]);
+    if (pr.length !== 1) throw new Error(`season ${o.seasonId} pins topic "${o.topicKey}" ${pr.length} times, not once; nothing written`);
+    const revisionId = pr[0].topic_revision_id as string;
 
     const todo: { e: Evaluated; old: { reasoning: string | null; sources: string[] | null } }[] = [];
+    const toCreate: Evaluated[] = [];
     for (const e of o.rows) {
+      const pid = e.summary.politician_id;
       const { rows } = await q(
         'SELECT reasoning, sources FROM inform.politician_context WHERE politician_id = $1 AND topic_id = $2 AND season_id = $3',
-        [e.summary.politician_id, topicId, o.seasonId]);
-      if (rows.length === 0) { refused.push({ politician_id: e.summary.politician_id, reason: 'no context row in the draft season (a summary never creates one)' }); continue; }
-      todo.push({ e, old: rows[0] });
+        [pid, topicId, o.seasonId]);
+      if (rows.length > 0) { todo.push({ e, old: rows[0] }); continue; }
+      const refuse = (reason: string) => refused.push({ politician_id: pid, reason });
+      if (e.summary.code_outcome !== 'doesnt-fit') { refuse('no context row in the draft season (a summary never creates a seat)'); continue; }
+      const { rows: or } = await q(
+        'SELECT outcome FROM inform.topic_research_outcomes WHERE politician_id = $1 AND topic_id = $2 AND season_id = $3',
+        [pid, topicId, o.seasonId]);
+      if (or[0]?.outcome !== 'doesnt-fit') { refuse(`no context row, and the database outcome for this season is ${or[0]?.outcome ?? 'missing'}, not doesnt-fit; write the code first`); continue; }
+      const { rows: ar } = await q('SELECT 1 AS n FROM inform.politician_answers WHERE politician_id = $1 AND topic_id = $2 LIMIT 1', [pid, topicId]);
+      if (ar.length > 0) { refuse('no context row, but the person has an answer for this topic in some season; that goes through the review queue'); continue; }
+      if (!o.editorId) { refuse('no context row; creating the blank rows needs --editor-id <uuid>'); continue; }
+      toCreate.push(e);
     }
     const savedAt = new Date().toISOString();
-    if (todo.length) {
+    if (commit && todo.length) {
       appendFileSync(join(o.dir, 'old-context.jsonl'), todo.map(({ e, old }) => JSON.stringify({
         saved_at: savedAt, politician_id: e.summary.politician_id, topic_id: topicId, season_id: o.seasonId,
         reasoning: old.reasoning, sources: old.sources,
+      }) + '\n').join(''));
+    }
+    if (commit && toCreate.length) {
+      appendFileSync(join(o.dir, 'created-rows.jsonl'), toCreate.map((e) => JSON.stringify({
+        saved_at: savedAt, politician_id: e.summary.politician_id, topic_id: topicId, season_id: o.seasonId,
+        topic_revision_id: revisionId, created: ['politician_answers', 'politician_context'],
       }) + '\n').join(''));
     }
     for (const { e } of todo) {
@@ -352,47 +383,68 @@ export async function applyWrite(q: Query, o: { rows: Evaluated[]; topicKey: str
       if (r.rowCount !== 1) throw new Error(`UPDATE for ${e.summary.politician_id} changed ${r.rowCount ?? 0} rows; nothing written`);
       written.push(e.summary.politician_id);
     }
-    await q('COMMIT');
+    for (const e of toCreate) {
+      const pid = e.summary.politician_id;
+      // @zero-scope: writes a blank (value 0), never a position; displays and averages exclude it.
+      const a = await q(
+        `INSERT INTO inform.politician_answers (politician_id, topic_id, season_id, value, topic_revision_id, editor_id)
+         VALUES ($1, $2, $3, 0, $4, $5)`,
+        [pid, topicId, o.seasonId, revisionId, o.editorId]);
+      if (a.rowCount !== 1) throw new Error(`answer INSERT for ${pid} added ${a.rowCount ?? 0} rows; nothing written`);
+      const c = await q(
+        `INSERT INTO inform.politician_context (politician_id, topic_id, season_id, reasoning, sources, summary_sha256, topic_revision_id, editor_id)
+         VALUES ($1, $2, $3, $4, $5::text[], $6, $7, $8)`,
+        [pid, topicId, o.seasonId, e.summary.text, e.summary.sources, e.summary.sha256, revisionId, o.editorId]);
+      if (c.rowCount !== 1) throw new Error(`context INSERT for ${pid} added ${c.rowCount ?? 0} rows; nothing written`);
+      created.push(pid);
+    }
+    await q(commit ? 'COMMIT' : 'ROLLBACK');
   } catch (err) {
     await q('ROLLBACK');
     throw err;
   }
-  return { written, refused };
+  return { written, created, refused };
 }
 
-export interface RunResult extends WriteResult { applied: boolean; passed: number; held: number; failed: number; review: number; agreement: number; familyAgreement: FamilyAgreement; problems: string[] }
+export interface RunResult extends WriteResult { applied: boolean; checkedDb: boolean; passed: number; held: number; failed: number; review: number; agreement: number; familyAgreement: FamilyAgreement; problems: string[] }
 
-export async function run(o: { profile: string; batch: string; q?: Query; apply?: boolean; yes?: string }): Promise<RunResult> {
+export async function run(o: { profile: string; batch: string; q?: Query; apply?: boolean; yes?: string; editorId?: string; checkDb?: boolean }): Promise<RunResult> {
   const profile = JSON.parse(readFileSync(o.profile, 'utf8')) as { topic_key: string; stage5: string };
   if (o.apply && !(o.yes ?? '').trim()) throw new Error('--apply needs --yes "<the runner\'s words>"; nothing written');
   const dir = join(profile.stage5, 'summaries', o.batch);
   const b = loadBatch(dir);
   const ev = evaluate(b.summaries, b.checks, REQUIRED, profile.topic_key, (pid) => readCodeRecord(join(profile.stage5, 'codes', `${pid}.json`)), b.rulings);
   const rep = writeReports(dir, b, ev, profile.topic_key);
-  let result: WriteResult = { written: [], refused: [] };
-  if (o.apply) {
+  let result: WriteResult = { written: [], created: [], refused: [] };
+  if (o.checkDb && !o.apply) {
+    if (!o.q) throw new Error('--check-db needs a database connection');
+    const season = await resolveSeasonTarget('draft', o.q);
+    assertDraftSeason(season);
+    result = await applyWrite(o.q, { rows: ev.filter((e) => e.verdict === 'passed'), topicKey: profile.topic_key, seasonId: season.id, dir, editorId: o.editorId, commit: false });
+  } else if (o.apply) {
     if (!o.q) throw new Error('--apply needs a database connection');
     const season = await resolveSeasonTarget('draft', o.q);
     assertDraftSeason(season);
-    result = await applyWrite(o.q, { rows: ev.filter((e) => e.verdict === 'passed'), topicKey: profile.topic_key, seasonId: season.id, dir });
-    appendFileSync(join(dir, 'write-log.jsonl'), JSON.stringify({ at: new Date().toISOString(), yes: o.yes, written: result.written, refused: result.refused }) + '\n');
+    result = await applyWrite(o.q, { rows: ev.filter((e) => e.verdict === 'passed'), topicKey: profile.topic_key, seasonId: season.id, dir, editorId: o.editorId });
+    appendFileSync(join(dir, 'write-log.jsonl'), JSON.stringify({ at: new Date().toISOString(), yes: o.yes, written: result.written, created: result.created, refused: result.refused }) + '\n');
   }
-  return { ...result, applied: !!o.apply, ...rep, problems: b.problems };
+  return { ...result, applied: !!o.apply, checkedDb: !!o.checkDb && !o.apply, ...rep, problems: b.problems };
 }
 
 async function main(argv: string[]): Promise<void> {
   const { flags } = parseArgs(argv);
   const last = (k: string) => flags.get(k)?.[flags.get(k)!.length - 1];
   const profile = last('profile'); const batch = last('batch');
-  if (!profile || !batch) { console.error('usage: summary-write.ts --profile <topic-profile.json> --batch <name> [--apply --yes "<runner\'s words>"]'); process.exit(2); }
+  if (!profile || !batch) { console.error('usage: summary-write.ts --profile <topic-profile.json> --batch <name> [--check-db] [--apply --yes "<runner\'s words>"] [--editor-id <uuid>]'); process.exit(2); }
   const apply = flags.has('apply');
-  let q: Query | undefined;
-  if (apply) {
-    if (!(last('yes') ?? '').trim()) { console.error('--apply needs --yes "<the runner\'s words>"; nothing written'); process.exit(1); }
+  const checkDb = flags.has('check-db');
+  const editorId = last('editor-id');
+  if (apply || checkDb) {
+    if (apply && !(last('yes') ?? '').trim()) { console.error('--apply needs --yes "<the runner\'s words>"; nothing written'); process.exit(1); }
     const { pool } = await import('../../src/lib/db.js');
     const client = await pool.connect();
-    q = (sql, params) => client.query(sql, params as unknown[]);
-    try { await finish(await run({ profile, batch, q, apply, yes: last('yes') })); } finally { client.release(); await pool.end(); }
+    const q: Query = (sql, params) => client.query(sql, params as unknown[]);
+    try { await finish(await run({ profile, batch, q, apply, yes: last('yes'), editorId, checkDb })); } finally { client.release(); await pool.end(); }
     return;
   }
   await finish(await run({ profile, batch }));
@@ -406,9 +458,12 @@ export function summaryLine(r: Pick<RunResult, 'passed' | 'held' | 'failed' | 'a
 function finish(r: RunResult): void {
   for (const p of r.problems) console.log(`WARNING: ${p}`);
   console.log(summaryLine(r));
-  if (r.applied) {
-    console.log(`written ${r.written.length}: ${r.written.join(', ')}`);
+  if (r.applied || r.checkedDb) {
+    const would = r.checkedDb ? 'would ' : '';
+    console.log(`${would}update ${r.written.length}: ${r.written.join(', ')}`);
+    console.log(`${would}create blank rows for ${r.created.length}: ${r.created.join(', ')}`);
     for (const x of r.refused) console.log(`REFUSED ${x.politician_id}: ${x.reason}`);
+    if (r.checkedDb) console.log('check-db: rolled back; nothing written to the database.');
   } else console.log('dry run: nothing written to the database. See PREVIEW.md and held.md.');
 }
 

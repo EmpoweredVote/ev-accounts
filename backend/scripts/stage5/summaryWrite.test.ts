@@ -20,7 +20,9 @@ const TWO = { politician_id: 'p9', topic_key: 'gun-policy', text: 'A voted yes [
 const both = (family: 'claude' | 'gpt' | 'gemini', sha: string) => ({
   ...check('p9', sha, family), sentences: [0, 1].map((index) => ({ index, verdict: 'pass' as const, reason: 'fine' })),
 });
-function setup(opts: { fails?: Record<string, 'claude' | 'gpt'>; skipClaude?: string[]; badSha?: string } = {}): Setup {
+function setup(opts: { fails?: Record<string, 'claude' | 'gpt'>; skipClaude?: string[]; badSha?: string; outcome?: Record<string, 'seated' | 'doesnt-fit'> } = {}): Setup {
+  const oc = (id: string) => opts.outcome?.[id] ?? 'seated';
+  const val = (id: string) => (oc(id) === 'seated' ? 1 : null);
   const stage5 = mkdtempSync(join(tmpdir(), 'sw-'));
   const dir = join(stage5, 'summaries', 'b1');
   mkdirSync(join(dir, 'claude-checks'), { recursive: true });
@@ -28,15 +30,15 @@ function setup(opts: { fails?: Record<string, 'claude' | 'gpt'>; skipClaude?: st
   mkdirSync(join(stage5, 'codes'), { recursive: true });
   const rows = ids.map((id) => {
     const text = mkText(id);
-    const code = JSON.stringify({ politician_id: id, topic_key: 'gun-policy', outcome: 'seated', value: 1, finding_ids: ['f1'] });
+    const code = JSON.stringify({ politician_id: id, topic_key: 'gun-policy', outcome: oc(id), ...(val(id) !== null ? { value: val(id) } : {}), finding_ids: ['f1'] });
     writeFileSync(join(stage5, 'codes', `${id}.json`), code);
     return {
       politician_id: id, topic_key: 'gun-policy', text, sha256: id === opts.badSha ? 'deadbeef' : shownSha256(text), sources: [`https://x.gov/${id}`], cites: [['f1']],
-      code_outcome: 'seated', code_value: 1, code_sha256: createHash('sha256').update(code).digest('hex'),
+      code_outcome: oc(id), code_value: val(id), code_sha256: createHash('sha256').update(code).digest('hex'),
     };
   });
   writeFileSync(join(dir, 'summaries.jsonl'), rows.map((r) => JSON.stringify(r)).join('\n') + '\n');
-  writeFileSync(join(dir, 'people.json'), JSON.stringify(ids.map((id) => ({ politician_id: id, name: `Name ${id}`, outcome: 'seated', value: 1, finding_ids: ['f1'] }))));
+  writeFileSync(join(dir, 'people.json'), JSON.stringify(ids.map((id) => ({ politician_id: id, name: `Name ${id}`, outcome: oc(id), value: val(id), finding_ids: ['f1'] }))));
   const lines: string[] = [];
   for (const r of rows) {
     const sha = shownSha256(r.text);
@@ -54,7 +56,7 @@ function setup(opts: { fails?: Record<string, 'claude' | 'gpt'>; skipClaude?: st
 }
 
 /** A fake database: context rows keyed by politician id; records every statement. */
-function fakeDb(opts: { status?: string; missing?: string[] } = {}) {
+function fakeDb(opts: { status?: string; missing?: string[]; outcomes?: Record<string, string>; answersElsewhere?: string[]; pins?: number; failInsertFor?: string; onAnswerInsert?: (pid: string) => void } = {}) {
   const log: { sql: string; params?: unknown[] }[] = [];
   const ctx = new Map<string, { reasoning: string; sources: string[] }>(
     ['p1', 'p2', 'p3'].filter((p) => !opts.missing?.includes(p)).map((p) => [p, { reasoning: `old ${p}`, sources: [`https://old/${p}`] }]));
@@ -64,7 +66,16 @@ function fakeDb(opts: { status?: string; missing?: string[] } = {}) {
     if (s.startsWith('SELECT id::text AS id, number, name, status FROM inform.seasons')) return { rows: [{ id: 'S3', number: 3, name: 'Season 3', status: opts.status ?? 'draft' }], rowCount: 1 };
     if (s.includes('FROM inform.seasons WHERE id')) return { rows: [{ status: opts.status ?? 'draft' }], rowCount: 1 };
     if (s.includes('FROM inform.compass_topics')) return { rows: [{ id: 'T1' }], rowCount: 1 };
+    if (s.includes('FROM inform.season_questions')) { const n = opts.pins ?? 1; return { rows: Array.from({ length: n }, (_, i) => ({ topic_revision_id: i === 0 ? 'R1' : `R${i + 1}` })), rowCount: n }; }
+    if (s.includes('FROM inform.topic_research_outcomes')) { const o = opts.outcomes?.[String(params![0])]; return { rows: o ? [{ outcome: o }] : [], rowCount: o ? 1 : 0 }; }
+    if (s.includes('FROM inform.politician_answers')) { const has = opts.answersElsewhere?.includes(String(params![0])); return { rows: has ? [{ n: 1 }] : [], rowCount: has ? 1 : 0 }; }
     if (s.startsWith('SELECT reasoning')) { const c = ctx.get(String(params![0])); return { rows: c ? [c] : [], rowCount: c ? 1 : 0 }; }
+    if (s.startsWith('INSERT INTO inform.politician_answers') || s.startsWith('INSERT INTO inform.politician_context')) {
+      const pid = String(params![0]);
+      if (pid === opts.failInsertFor) throw new Error('duplicate key value violates unique constraint');
+      if (s.startsWith('INSERT INTO inform.politician_answers')) opts.onAnswerInsert?.(pid);
+      return { rows: [], rowCount: 1 };
+    }
     if (s.startsWith('UPDATE inform.politician_context')) {
       const pid = String(params![0]);
       if (!ctx.has(pid)) return { rows: [], rowCount: 0 };
@@ -73,7 +84,7 @@ function fakeDb(opts: { status?: string; missing?: string[] } = {}) {
     }
     return { rows: [], rowCount: 0 };
   };
-  return { q, log, ctx, updates: () => log.filter((l) => l.sql.includes('UPDATE inform.politician_context')) };
+  return { q, log, ctx, updates: () => log.filter((l) => l.sql.includes('UPDATE inform.politician_context')), inserts: (t: string) => log.filter((l) => l.sql.includes(`INSERT INTO inform.${t}`)) };
 }
 
 describe('summary-write', () => {
@@ -252,14 +263,104 @@ describe('summary-write', () => {
     expect(u.params).toContain(shownSha256(mkText('p1')));
   });
 
-  it('a person with no context row in the season is refused, not inserted', async () => {
+  it('refuses a seated person with no context row, and inserts nothing', async () => {
     const { profile } = setup();
     const db = fakeDb({ missing: ['p2'] });
-    const r = await run({ profile, batch: 'b1', q: db.q, apply: true, yes: 'go' });
+    const r = await run({ profile, batch: 'b1', q: db.q, apply: true, yes: 'go', editorId: 'E1' });
     expect(r.written).toEqual(['p1', 'p3']);
+    expect(r.created).toEqual([]);
     expect(r.refused.map((x) => x.politician_id)).toEqual(['p2']);
     expect(r.refused[0].reason).toMatch(/no context row/);
     expect(db.log.some((l) => /INSERT/i.test(l.sql))).toBe(false);
+  });
+
+  const blank = () => setup({ outcome: { p2: 'doesnt-fit' } });
+
+  it('creates a blank answer and a context row for a doesnt-fit person with no row', async () => {
+    const { profile } = blank();
+    const db = fakeDb({ missing: ['p2'], outcomes: { p2: 'doesnt-fit' } });
+    const r = await run({ profile, batch: 'b1', q: db.q, apply: true, yes: 'go', editorId: 'E1' });
+    expect(r.created).toEqual(['p2']);
+    expect(r.written).toEqual(['p1', 'p3']);
+    const a = db.inserts('politician_answers');
+    expect(a).toHaveLength(1);
+    expect(a[0].sql).toMatch(/value/);
+    expect(a[0].params).toEqual(expect.arrayContaining(['p2', 'T1', 'S3', 'R1', 'E1']));
+    expect(a[0].sql.replace(/\s+/g, ' ')).toMatch(/VALUES \([^)]*\b0\b/);
+    const c = db.inserts('politician_context');
+    expect(c).toHaveLength(1);
+    expect(c[0].params).toEqual(expect.arrayContaining(['p2', 'T1', 'S3', mkText('p2'), [`https://x.gov/p2`], shownSha256(mkText('p2')), 'R1', 'E1']));
+    expect(db.log.at(-1)!.sql).toBe('COMMIT');
+  });
+
+  it('refuses when the database outcome is not doesnt-fit', async () => {
+    for (const outcomes of [{ p2: 'seated' }, {}] as Record<string, string>[]) {
+      const { profile } = blank();
+      const db = fakeDb({ missing: ['p2'], outcomes });
+      const r = await run({ profile, batch: 'b1', q: db.q, apply: true, yes: 'go', editorId: 'E1' });
+      expect(r.refused.map((x) => x.politician_id)).toEqual(['p2']);
+      expect(r.refused[0].reason).toMatch(/outcome/);
+      expect(db.log.some((l) => /INSERT/i.test(l.sql))).toBe(false);
+    }
+  });
+
+  it('refuses a person with an answer in another season', async () => {
+    const { profile } = blank();
+    const db = fakeDb({ missing: ['p2'], outcomes: { p2: 'doesnt-fit' }, answersElsewhere: ['p2'] });
+    const r = await run({ profile, batch: 'b1', q: db.q, apply: true, yes: 'go', editorId: 'E1' });
+    expect(r.refused.map((x) => x.politician_id)).toEqual(['p2']);
+    expect(r.refused[0].reason).toMatch(/review queue/);
+    expect(db.log.some((l) => /INSERT/i.test(l.sql))).toBe(false);
+  });
+
+  it('refuses creating rows without --editor-id, and still runs the updates', async () => {
+    const { profile } = blank();
+    const db = fakeDb({ missing: ['p2'], outcomes: { p2: 'doesnt-fit' } });
+    const r = await run({ profile, batch: 'b1', q: db.q, apply: true, yes: 'go' });
+    expect(r.written).toEqual(['p1', 'p3']);
+    expect(r.refused.map((x) => x.politician_id)).toEqual(['p2']);
+    expect(r.refused[0].reason).toMatch(/--editor-id/);
+    expect(db.log.some((l) => /INSERT/i.test(l.sql))).toBe(false);
+  });
+
+  it('records created rows before inserting them', async () => {
+    const { profile, dir } = blank();
+    let seenBefore = false;
+    const db = fakeDb({ missing: ['p2'], outcomes: { p2: 'doesnt-fit' }, onAnswerInsert: () => {
+      const f = join(dir, 'created-rows.jsonl');
+      seenBefore = existsSync(f) && readFileSync(f, 'utf8').includes('"p2"');
+    } });
+    await run({ profile, batch: 'b1', q: db.q, apply: true, yes: 'go', editorId: 'E1' });
+    expect(seenBefore).toBe(true);
+    const line = JSON.parse(readFileSync(join(dir, 'created-rows.jsonl'), 'utf8').trim());
+    expect(line).toMatchObject({ politician_id: 'p2', topic_id: 'T1', season_id: 'S3', topic_revision_id: 'R1', created: ['politician_answers', 'politician_context'] });
+  });
+
+  it('refuses the run when the season pins the topic other than once', async () => {
+    for (const pins of [0, 2]) {
+      const { profile } = blank();
+      const db = fakeDb({ missing: ['p2'], outcomes: { p2: 'doesnt-fit' }, pins });
+      await expect(run({ profile, batch: 'b1', q: db.q, apply: true, yes: 'go', editorId: 'E1' })).rejects.toThrow(/pin/);
+      expect(db.log.some((l) => /^\s*(UPDATE|INSERT)/i.test(l.sql))).toBe(false);
+      expect(db.log.at(-1)!.sql).toBe('ROLLBACK');
+    }
+  });
+
+  it('an INSERT error rolls back every write', async () => {
+    const { profile } = blank();
+    const db = fakeDb({ missing: ['p2'], outcomes: { p2: 'doesnt-fit' }, failInsertFor: 'p2' });
+    await expect(run({ profile, batch: 'b1', q: db.q, apply: true, yes: 'go', editorId: 'E1' })).rejects.toThrow(/duplicate key/);
+    expect(db.log.at(-1)!.sql).toBe('ROLLBACK');
+  });
+
+  it('check-db ends in ROLLBACK and writes no file', async () => {
+    const { profile, dir } = blank();
+    const db = fakeDb({ missing: ['p2'], outcomes: { p2: 'doesnt-fit' } });
+    const r = await run({ profile, batch: 'b1', q: db.q, checkDb: true, editorId: 'E1' });
+    expect(r.written).toEqual(['p1', 'p3']);
+    expect(r.created).toEqual(['p2']);
+    expect(db.log.at(-1)!.sql).toBe('ROLLBACK');
+    for (const f of ['old-context.jsonl', 'created-rows.jsonl', 'write-log.jsonl']) expect(existsSync(join(dir, f))).toBe(false);
   });
 
   it('refuses a row whose stored sha256 differs from the recomputed one', () => {
