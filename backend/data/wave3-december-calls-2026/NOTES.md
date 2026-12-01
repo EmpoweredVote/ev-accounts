@@ -118,6 +118,79 @@ is a recount candidate. It waits for the certified count and may wait longer.
 | `analysis-2026-11-30.json` | the full ranked table — every row scanned, not only the flagged ones |
 | `raw/` | the four raw extracts, retrieved 2026-11-30 |
 
+## 🟢 THE BOOKLET PASS IS DONE: ALL 44 AT-LARGE CHAIRS ARE NAMED
+
+`read-seats-up.mjs` reads the county booklet's OFFICEHOLDER column by coordinates and pairs each
+named sitting member with one of our office rows. **44 of 44 chairs identified across 15 boards**,
+no unmatched name left. Output: `seats-up-2026-11-30.json`.
+
+Seven of the 44 turn out to be **already seated** by `CC_0456` — Mountain View Elementary (3) and
+Santa Monica-Malibu Unified (4), which are the two bodies that already carried dated terms. So the
+work left is **13 boards and 37 chairs**: 21 where the sitting member was re-elected and keeps the
+chair, 16 where a newcomer takes a departing member's chair.
+
+🔴 **THREE BOARDS STILL NEED A STATED PAIRING RULE, AND NO DOCUMENT WILL SUPPLY ONE.** Where two or
+more newcomers arrive into two or more chairs at an at-large board, nothing says which newcomer
+sits in which chair, because at an at-large board it is not a fact — the seats are not distinct
+offices to the voter. La Puente Valley County Water (2 into 2), Palos Verdes Peninsula Unified
+(3 into 3) and Lennox (2 into 2). ▶ Declare the rule in the migration header as `CC_0557` did for
+Hermosa Beach, so nobody later reads a tidy row as a sourced one.
+
+### What the pass had to get right, and how it is held
+
+| | |
+|---|---|
+| the booklet names 119 district blocks | a block is bounded by the document's own structure — a row carrying `N Full Terms`, until the next one or the next section heading |
+| the district name is **not** unique | two blocks are called `San Gabriel` and two `La Canada`, in different sections; **section + name** is the key, and a control asserts both names are still ambiguous and still in distinct sections |
+| 339 seats stated, 334 officeholders named | the global invariant: summed over every block, names may be **fewer** than seats (a resigned member prints none) and **never more** |
+| the names are matched against our own roster | coordinate drift produces real names against the wrong district — and a name from the wrong district does not match that body's five chairs, so the 44/44 match rate is itself the detector |
+
+🔴🔴 **THE GLOBAL INVARIANT WENT RED ON THE FIRST RUN, WHICH IS WHY IT IS IN THE FILE.** Fifteen
+blocks named more officeholders than the document said they had seats — the worst, Wilsona, named
+32 for 3. The cause was page furniture in the same column band: every page repeats `OFFICEHOLDER`
+at x408 and a footer at x486, so a block crossing a page break collected two extra "names", and the
+last block of the last content page ran on into the **year calendar on page 15**. ▶ No single
+district read would have looked wrong. Only the sum over the whole document could see it.
+
+### The cycle cross-check, and the one thing it caught
+
+Our own `term_start` is a second, independent derivation: a four-year chair filled in 2022 comes up
+in 2026. It is **not a vote** — the county says what is on the ballot — but every chair it does not
+confirm must have a reason, and all of them now do:
+
+| chairs | |
+|---|---|
+| 33 | four-year cycle agrees — two sources |
+| 7 | already seated for this cycle by `CC_0456` |
+| 2 | appointed to a vacancy; the booklet marks them `(A)`, so an early chair is expected |
+| 1 | **Baldwin Park, Norma Olmos** — see below |
+| 1 | Beverly Hills, Rachelle Marcus — our term carries no start date, so the cycle cannot be checked at all |
+
+**Norma Olmos's chair was the one real disagreement, and the county resolved it.** Her term starts
+2024-12-01, which no four-year cycle puts on the 2026 ballot. LA County's own November 5, 2024
+results page carries a contest of its own: *"BALDWIN PARK UNIFIED SCHOOL DISTRICT SPECIAL ELECTION —
+Governing Board Member (Unexpired term ending December 11, 2026) — NORMA OLMOS 8,332 / ANNALYNN C.
+APOLINARIO 6,479"*. She was elected to somebody else's unexpired term, it expires at this handover,
+and the chair is up on schedule. The losing candidate was the sitting appointee. Saved as
+`raw/la-text-results-2024-general-4324.html`.
+
+### Three names the two sources spell differently
+
+Listed one by one in the script rather than dissolved into a fuzzy matcher, because this is a file
+whose whole job is deciding whose chair is whose. **Julio C. Vargas** (Lennox) — the August booklet
+still names him; he resigned 2026-08-30, so his chair has no current holder and carries
+`is_vacant`, and matching his *last* term is the correct read. **Maria de Los Angeles Gonzalez**
+(Lennox) is our *Angeles Gonzalez*, a compound given name. **Rudolph Martinez** (Valle Lindo) is our
+*Rudy Martinez*. Each was checked against that body's term history before it was written down.
+
+### Santa Monica is not in this booklet, and that is not a dropped row
+
+Neither **Santa Monica-Malibu Unified** nor **Santa Monica Community College** appears: the Unified
+list runs San Marino → Snowline Joint and the Community College list runs Rio Hondo → Santa Clarita.
+Two bodies missing together is a pattern, and the booklet's own subtitle says what it covers —
+*General and School Districts*. Santa Monica is a charter city that runs its own election. ▶ It
+costs us nothing here: those chairs were already dated and are already seated.
+
 ## What happens next, in order
 
 1. 🔴 **CORRECTED 2026-11-30: LOS ANGELES CERTIFIED ON 2026-11-27, NOT 2026-12-01.** The
