@@ -1,8 +1,8 @@
 {
   "state": "me",
   "name": "Maine",
-  "verified": "2026-11-22",
-  "source": "Maine reader session (Stage 5 tools), 2026-11-20: the November 2026 Open States dump converted with scripts/stage5/openstates/ (128th to 132nd Legislature); every House and Senate floor roll call of a 130-bill dry batch (the LD bills of 2017-2026 one topic's scan found; 7 roll calls) read from the Legislature's own roll-call PDFs, and each member's vote compared with the dump. No bill text was measured. Extended 2026-11-21: the Senate's member lists of the 128th to 132nd saved in the repo (backend/src/lib/maineLegislatureMembers.ts), the 128th to 130th House read by surname against our Open States roster of each Legislature, and the same dry batch read and compared again (95 floor roll calls). Extended again 2026-11-21: the 129th Senate read (its list and PDFs), the 130th Senate's PDF layout read, every 128th and 130th Senate row that links only a /LawMakerWeb page counted as not read, names the House PDFs print that Open States lacks added to the House roster from the House's own member profiles, and the same dry batch read and compared again (101 floor roll calls). Extended 2026-11-22: the Legislative Record (lldc.mainelegislature.org) read for the votes neither list gives a file for, and the 128th and 130th of the same dry batch read and compared again (32 floor roll calls).",
+  "verified": "2026-12-01",
+  "source": "Maine reader session (Stage 5 tools), 2026-11-20: the November 2026 Open States dump converted with scripts/stage5/openstates/ (128th to 132nd Legislature); every House and Senate floor roll call of a 130-bill dry batch (the LD bills of 2017-2026 one topic's scan found; 7 roll calls) read from the Legislature's own roll-call PDFs, and each member's vote compared with the dump. No bill text was measured. Extended 2026-11-21: the Senate's member lists of the 128th to 132nd saved in the repo (backend/src/lib/maineLegislatureMembers.ts), the 128th to 130th House read by surname against our Open States roster of each Legislature, and the same dry batch read and compared again (95 floor roll calls). Extended again 2026-11-21: the 129th Senate read (its list and PDFs), the 130th Senate's PDF layout read, every 128th and 130th Senate row that links only a /LawMakerWeb page counted as not read, names the House PDFs print that Open States lacks added to the House roster from the House's own member profiles, and the same dry batch read and compared again (101 floor roll calls). Extended 2026-11-22: the Legislative Record (lldc.mainelegislature.org) read for the votes neither list gives a file for, and the 128th and 130th of the same dry batch read and compared again (32 floor roll calls). Extended 2026-12-01 (Stage 5 session A, one topic): 79 bill texts of the 128th to 132nd read from the Legislature's PDFs, with their committee amendments, \"Adopted Amendments\" files and chaptered laws.",
   "chambers": {
     "lower": "House",
     "upper": "Senate"
@@ -42,8 +42,8 @@
     "hosts": [
       "www.mainelegislature.org"
     ],
-    "marks": "Not checked (2026-11-20).",
-    "note": "Texts are PDFs at /legis/bills/getPDF.asp?paper=<HP0001>&item=<n>&snum=<132>, served over https (https_texts). They print line numbers inline and the sponsors on page 1 (\"Presented by Representative ... Cosponsored by ...\"). How amendments mark new and deleted words was not read."
+    "marks": "Read 2026-12-01: the print draws a line through words deleted from law (or from the bill by an amendment) and underlines new words; both are drawn lines, not characters, so plain pdftotext merges them. Read with PyMuPDF: a horizontal line crossing a word above its lower quarter is a strike, one at its foot an underline (the cover page's rules are layout). Margin line numbers sit at x 92-97, often as their own text blocks.",
+    "note": "Texts are PDFs at /legis/bills/getPDF.asp?paper=<HP0001>&item=<n>&snum=<132>, served over https (https_texts). They print margin line numbers and the sponsors on page 1 (\"Presented by Representative ... Cosponsored by ...\"). Item 1 is the bill as printed. The Open States dump labels the other items by Legislature: the 132nd lists each amendment by its letter and filing number (\"Amendment C-A (H-660)\", \"Amendment S-B to C-A (S-468)\") and the law as \"Chapter 537\"; the 128th to 131st list one \"Adopted Amendments\" file and a \"Chaptered Law\", with \"Final Disposition\" and \"Status In Committee\" items typed Introduced. An item may be empty (0 bytes). The dump does not say which 132nd amendments were adopted."
   },
   "reader_access": {
     "legislature.maine.gov": "open",
@@ -58,7 +58,7 @@
     ]
   },
   "quirks": [
-    "robots.txt on legislature.maine.gov disallows /LawMakerWeb and /legis/LawMakerWeb only; the roll-call lists and PDFs are on allowed paths. robots.txt on www.mainelegislature.org disallows /LawMakerWeb and blocks several named AI crawlers entirely; the verifier's user agent is not among them, and the texts (/legis/bills/getPDF.asp) are on an allowed path.",
+    "robots.txt on legislature.maine.gov disallows /LawMakerWeb and /legis/LawMakerWeb only; the roll-call lists and PDFs are on allowed paths. robots.txt on www.mainelegislature.org disallows /LawMakerWeb and blocks several named AI crawlers entirely; the verifier's user agent is not among them, and the texts (/legis/bills/getPDF.asp) are on an allowed path. Since 2026-12-01 robots.txt on legislature.maine.gov also disallows /bills/default_ps.asp, /legis/bills/default_ps.asp, /bills/search_ps.asp and /legis/bills/search_ps.asp; the bill page /legis/bills/display_ps.asp stays allowed.",
     "One House roll-call page in the disallowed /LawMakerWeb path was fetched by mistake on 2026-11-20 and deleted unread; nothing from it was used.",
     "The 132nd House PDFs print \"Collins, A. C\" (no stop after the last initial) on every roll call; the label rule allows it.",
     "The House record prints \"OHalloran, D.L.\" without the apostrophe; the label fit ignores apostrophes in a family name.",
