@@ -23,9 +23,9 @@ bound is **0**, and a one-vote lead is "safe" by arithmetic.
 
 ▶ **A ZERO BOUND IS THE SIGNAL TO STOP CALLING, NOT TO CALL EVERYTHING.** A bound of zero is a
 true statement about uncounted ballots and says nothing about a canvass correction, a recount, or
-a tie resolved by lot. And it is unnecessary: **Los Angeles certifies 2026-12-01, which is before
-all three handover dates** (12-04, 12-11, 12-14). The certified count is strictly better evidence
-than a call and it arrives in time. So this pass produces the **expected** result and pins it; the
+a tie resolved by lot. And it is unnecessary: **Los Angeles had already certified when this pass
+ran** — see the corrected date below. The certified count is strictly better evidence than a call
+and it arrives before all three handover dates (12-04, 12-11, 12-14). So this pass produces the **expected** result and pins it; the
 recording migration is written against the certified numbers, and any row where certification
 disagrees with the table below is a finding rather than a surprise.
 
@@ -120,9 +120,52 @@ is a recount candidate. It waits for the certified count and may wait longer.
 
 ## What happens next, in order
 
-1. **2026-12-01 — Los Angeles certifies.** Re-fetch, re-run `analyse-calls.mjs`, and diff the
-   ranked table against `analysis-2026-11-30.json`. A row that moves is a finding.
-2. **Record and seat the 60**, from the certified count, before 2026-12-04.
+1. 🔴 **CORRECTED 2026-11-30: LOS ANGELES CERTIFIED ON 2026-11-27, NOT 2026-12-01.** The
+   earlier date in this file was wrong, and it was wrong in a way that read as a reason to wait.
+   **2026-12-01 is the day the Board of Supervisors declares the election concluded**; the
+   Registrar-Recorder's own certification is three days earlier. Both dates are printed in the
+   county's `Calendar of Events` (candidate handbook v7, p30, under `DEC. 3 (Th) E+30 —
+   COMPLETION OF OFFICIAL CANVASS`): *"On November 27, the Registrar-Recorder/County Clerk is
+   tentatively scheduled to certify the election results. On December 1, the Board of Supervisors
+   is scheduled to declare the election concluded."* The statutory deadline is E+30 = 2026-12-03
+   (E.C. §§ 15301, 15372, 15400, 15401); the Secretary of State's statement of votes cast is
+   E+38 = 2026-12-11.
+   🟢 **AND THE CERTIFIED STATEMENT OF VOTES CAST IS ALREADY PUBLISHED**, so nothing in this file
+   is waiting on a date. Listed under *November 3, 2026 General Election* on the county's
+   `past-election-results` page, served from its own CDN with `Last-Modified: Sat, 28 Nov 2026
+   01:43 GMT` — 2026-11-27 17:43 Pacific, the evening of the certification day:
+   | file | bytes |
+   |---|---|
+   | `https://content.lavote.gov/docs/rrcc/svc/4348_scv_excelv2.zip` | 17,228,167 |
+   | `https://content.lavote.gov/docs/rrcc/svc/4348_final_svc_districts.pdf` | 18,768,768 |
+   | `https://content.lavote.gov/docs/rrcc/svc/4348_final_svc_precinct_public.pdf` | (precinct) |
+   ⚠ **RE-RUNNING `analyse-calls.mjs` UNCHANGED IS NOT A CERTIFIED PASS.** It reads
+   `results.lavote.gov`, which is the same live feed this table was built from — re-running it
+   would re-read the unofficial numbers and agree with itself. The certified pass needs a reader
+   for the SOV above. ▶ Prefer the **Excel** zip: it is a workbook, so its columns are named by
+   the document and need no coordinate pairing. The PDF needs `read-offices-booklet.mjs`.
+   Then diff the ranked table against `analysis-2026-11-30.json`; a row that moves is a finding.
+2. **Record and seat the 60**, from the certified count. Nine are dated 2026-12-04, forty-nine
+   2026-12-11 and two 2026-12-14. 🔴 **THEY ARE NOT ONE JOB — 45 ARE MECHANICAL AND 15 ARE NOT.**
+   | | |
+   |---|---|
+   | single-seat offices (trustee areas and the like) | **45** — one office, one winner, nothing to decide |
+   | offices in a multi-seat **at-large** race | **15**, across 15 boards electing **44** members between them |
+   | of the 60, flagged `is_vacant` | 6 |
+   🔴🔴 **THE 15 AT-LARGE BOARDS HAVE NO SEAT ASSIGNMENT, AND OUR OWN DATA CANNOT SUPPLY ONE.**
+   Each board carries the race on exactly **one** office row while electing 2–4 members, so a
+   winner list does not say which chair each winner takes. Measured against production
+   2026-11-30: every one of these bodies holds **5 offices** (Santa Monica-Malibu holds 7), all
+   of them occupied, and **13 of the 15 have no term dated to end 2026-12-10 at all** — only
+   Mountain View Elementary (3 of 5) and Santa Monica-Malibu (4 of 7) say which chairs are up.
+   So for 13 boards nothing we hold even names the members who are leaving.
+   ▶ **This is `CC_0557`'s problem at fifteen times the size, and it is already solved once.**
+   The county booklet's OFFICEHOLDER column names the sitting member of each seat up for
+   election; `raw/list-of-offices-booklet-8-14-2026-v-2.pdf` is already here and
+   `read-offices-booklet.mjs` already reads it by coordinates.
+   🟢 **AND IT DOES NOT WAIT FOR ANYTHING.** The booklet is a pre-election document, so this
+   pairing can be built before the certified numbers are read, and the certified pass then only
+   has to confirm who won. Do it first; it is the long pole, not the counting.
 3. **Kern, Ventura and Orange** for the four shared contests. Kern first and carefully — Antelope
    Valley CCD TA 2 is 49 votes.
 4. **Research the five appointees.** Independent of certification; can start now.
