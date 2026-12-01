@@ -47,8 +47,12 @@ text.** The tool numbers the sources and writes the reference list from the find
    may leave out exceptions, exemptions and minor details, but everything you say must be true, and you must not
    add a condition the bill does not have or narrow whom it covers in a way that changes its meaning.
    - **Never describe a bill only by its subject**, such as "a bill relating to firearms" or "a bill on guns". Say in
-     a few words what it does: "a bill to ban guns that metal detectors cannot find". If neither the title nor the
+     a few words what it does: "a bill to raise the age to buy a rifle to 21". If neither the title nor the
      text says what the bill does, leave that bill out of the summary.
+   - **Use the bill's own term when you cannot show what it means.** Say "undetectable guns" for a bill on an
+     "undetectable firearm"; do not explain the term ("guns that metal detectors cannot find") unless the text shown
+     defines it that way. An explanation the text does not show is a claim the evidence does not show, even when it
+     is probably true.
    - **A bill with several parts:** name the parts about guns and leave out the rest. The federal background check
      system (NICS) is about guns.
    - **Two bills in one part:** when a part cites more than one bill, every word of it must be true of each bill

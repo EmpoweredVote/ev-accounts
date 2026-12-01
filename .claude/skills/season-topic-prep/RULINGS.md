@@ -480,6 +480,12 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
   - **Amended 2026-12-01: what a bill does needs the bill text.** A bill described only from a finding's note, with no
     bill text stored, is a real error, even when the note is probably right. Runner: "No, needs bill text". Cite a
     bill whose text is stored, or say only how the person voted or what they said.
+  - **Amended 2026-12-01 (gun policy, Oregon batch `or-01`): explaining a legal term the text does not define is a
+    real error.** OR HB 2005 (2023) bans an "undetectable firearm"; "a bill to ban guns that metal detectors cannot
+    find" adds a definition the stored text does not show. The checks split on it (10 disagreements and 3 fails of
+    78), and 28 of 78 drafts used the phrase, because the writer template gave it as its example. Runner: "Error,
+    rewrite 12". Say "undetectable guns". The writer template's example and rule now say so. This is not the
+    plain-name reading: a plain name says the same thing in everyday words; an explanation adds what the thing is.
 - **Date and source:** 2026-11-22, Chris Andrews, in conversation, on the answer keys in
   `.planning/research/s3-prep-gun-policy/stage5/summaries/consistency-test/key/` and `…/trial-nv/key.html`.
 - **Ruling 9, a doesn't-fit summary gets its own blank rows:** the summary design assumed Stage 5 gives every
