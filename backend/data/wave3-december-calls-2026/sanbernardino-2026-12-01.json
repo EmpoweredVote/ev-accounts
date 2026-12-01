@@ -1,0 +1,94 @@
+{
+  "generated": "2026-12-01T08:20:00Z",
+  "what": "Wrightwood Community Services District, Board of Directors (3 seats) — the Los Angeles / San Bernardino shared contest, re-read on the day San Bernardino's certified results were confirmed. The LAST of the five cross-county contests apart from Ventura.",
+
+  "the_hold_is_resolved": {
+    "why_it_was_held": "The state reported San Bernardino COMPLETED while the county's own results page still read 'Final Unofficial Election Night Results, San Bernardino County General Election November 3, 2026 Summary Report #5'. Two publishers, two answers, and the county is the one that certifies.",
+    "how_it_resolved": "The county's results system now reads 'Certified Final Results'. The word 'Unofficial' appears on it ZERO times, and 'Summary Report' zero times.",
+    "data_timestamp": "11/25/2026 6:02:33 PM",
+    "ballots_counted": 635144,
+    "cross_check": "That ballot figure matches the Secretary of State's 'Cumulative Total Number of Processed Ballots' for San Bernardino exactly (635,144), with 0 remaining and 0 left to cure."
+  },
+
+  "🔴_the_numbers_on_file_were_stale": {
+    "finding": "analysis-2026-11-30.json summed San Bernardino's ELECTION-NIGHT report with Los Angeles, not a certified count. Every figure in it for this contest is low.",
+    "proof": "Its combined DeGroot 624 is exactly 585 (Summary Report #5) + 39 (Los Angeles). The same decomposition holds for all five: 501+25=526, 482+35=517, 340+24=364.",
+    "election_night_ballots": 1309,
+    "margin_then": 99,
+    "margin_now": 102,
+    "winner_set_moved": false,
+    "lesson": "The stale numbers happened to give the right answer; they were not the right numbers. ▶ A held contest must be RE-READ, never re-summed from the snapshot that prompted the hold."
+  },
+
+  "contest": {
+    "name": "Wrightwood Community Services District, Member, Board of Directors",
+    "seats": 3,
+    "race_id": "5c81536d-9f07-5401-a11b-2c3e2d482df3",
+    "race_office_id": "25a12bc5-e862-5f97-8b78-1ef83fd26da7",
+    "la_contest_id": "10375",
+    "handover": "2026-12-04",
+    "handover_authority": "Cal. Gov. Code § 61042(a) — 'Directors shall take office at noon on the first Friday in December following their election' (stored as office_swearing_in.rule_id = 'ca-gov-61042')",
+    "candidates": [
+      { "name": "ERIN C. DEGROOT",       "rc_id": "54733b5c-96dd-4755-8d7b-d20676f891ff", "politician_id": "c1488832-9356-5fce-a141-01b49125032c", "sb": 969, "la": 39, "combined": 1008, "rank": 1, "outcome": "won",  "incumbent": true },
+      { "name": "WES ZUBER",             "rc_id": "e628a802-df9e-42c5-be14-e4741453c5ad", "politician_id": "d5ce31ed-507f-4f26-b293-83036f48636e", "sb": 766, "la": 25, "combined":  791, "rank": 2, "outcome": "won",  "incumbent": false },
+      { "name": "RUSS DREW",             "rc_id": "a7c748d8-d0c5-492e-9537-8cf3157d106e", "politician_id": "657df1a7-713f-4391-bf64-92c04abc7d6e", "sb": 719, "la": 35, "combined":  754, "rank": 3, "outcome": "won",  "incumbent": false },
+      { "name": "DAVID E. SCHOENWETTER", "rc_id": "23a6d5a6-dbe2-4c71-8dbd-1ac09d0ab3ac", "politician_id": "2ce2810a-25ae-5f59-9347-028ee0c82a62", "sb": 632, "la": 20, "combined":  652, "rank": 4, "outcome": "lost", "incumbent": true },
+      { "name": "JASON AGRAZ",           "rc_id": "8defabdf-6ea2-4ffb-b443-1e2d74838f42", "politician_id": "6dba7d10-d9e6-49cf-8008-1140e7402b55", "sb": 508, "la": 24, "combined":  532, "rank": 5, "outcome": "lost", "incumbent": false }
+    ],
+    "third_seat_margin": 102,
+    "a_sitting_member_lost": "David E. Schoenwetter, appointed 2025-08-06, finished fourth."
+  },
+
+  "🔴_a_candidate_our_data_does_not_have": {
+    "what": "San Bernardino publishes TWO extra rows for this contest with identical figures: a generic 'Write-in' 457 and a named 'CHAD KEEL' 457 — identical component parts [0,362,95,0] in both.",
+    "effect_on_the_county_page": "Its own percentage base counts both, which is why the published percentages sum past 100 (base 4,508 against 4,051 real votes).",
+    "effect_on_us": "Neither is in essentials.race_candidates. 457 is well below the third seat's 754, so the winner set is unaffected.",
+    "why_it_mattered_anyway": "CC_0565 P6 exists for this. The usual P2 arm asks whether OUR table holds a row we did not pin; this is the OPPOSITE fault — the county counting somebody we never recorded — and P2 is blind to it. P6 pins the highest excluded total and asserts it cannot reach a seat."
+  },
+
+  "which_three_chairs_are_up": {
+    "rule_being_honoured": "'Seat the oldest term_start' is what CC_0437 broke at El Monte: the date does not discriminate, the source does. Two independent sources agree here.",
+    "source_1_the_district": {
+      "url": "https://www.wrightwoodcsd.org/our-team",
+      "terms": [
+        { "director": "David E. Schoenwetter", "term": "08/06/2025 – 12/06/2026", "up": true },
+        { "director": "Erin DeGroot",          "term": "05/07/2025 – 12/06/2026", "up": true },
+        { "director": "Alexis Claiborne",      "term": "12/06/2022 – 12/06/2026", "up": true },
+        { "director": "Rick Christensen",      "term": "12/06/2024 – 12/06/2028", "up": false },
+        { "director": "Martha McFauls",        "term": "12/06/2024 – 12/06/2028", "up": false }
+      ]
+    },
+    "source_2_the_county": {
+      "document": "San Bernardino County, List of Offices Up for Election, November 3 2026 (Report_OfficesUpForElection.pdf), page 8",
+      "row": "Wrightwood Community Services District, Member, Board of Directors | Number to be Elected: 3 | Term (years): 4",
+      "control": "🟢 The document's Short Term column DISCRIMINATES — Thunderbird County Water District and Yucca Valley Airport District each carry a separate '(Short Term)' row with a 2-year term. Wrightwood has none, so all three seats being full four-year terms is a measurement, not an assumption.",
+      "how_read": "pdfjs by COORDINATES — glyph runs clustered by y, each row read left-to-right by x — never in content-stream order. Positive control: page 1 returns 28 rows."
+    },
+    "⚠_san_bernardinos_roster_is_stale": "The county's elected-officials page lists McFauls, Claiborne, VACANCY, Christensen, DeGroot — no Schoenwetter. That is the vacancy he was appointed to fill on 2025-08-06; the county has not updated it. The district's own page lists him with a term and agrees with our data, so it is the better source. ▶ A county roster showing a VACANCY is not evidence of a vacancy."
+  },
+
+  "seat_assignment": {
+    "evidenced": [
+      "Erin DeGroot was re-elected and keeps the chair she already holds (office 7a2adc81). Rule 1."
+    ],
+    "🔴_not_evidenced": "Russ Drew and Wes Zuber are two newcomers arriving into two free chairs (Claiborne's 25a12bc5 and Schoenwetter's b3fb1b74). Nothing says which takes which — at an at-large board it is not a fact, because the seats have no public identity. They are paired by the declared rule (arriving full name ascending against free office id ascending): Drew -> 25a12bc5, Zuber -> b3fb1b74. Deterministic, repeatable and deliberately meaningless. THE SET IS EVIDENCED; THIS PAIRING IS NOT, and the migration header says so.",
+    "allow_reelect": "DERIVED from office_current_holder per row, never hard-coded — seat_officeholder's refusal is the guard on the two chairs that DO change hands. P10 asserts exactly one re-election was derived."
+  },
+
+  "⚠_a_date_difference_left_alone": {
+    "what": "The district prints its terms as ending 12/06/2026; we seat on 2026-12-04.",
+    "why_ours": "Cal. Gov. Code § 61042(a) — the first Friday in December, which in 2026 is the 4th. We already hold that as office_swearing_in basis 'statute', rule_id 'ca-gov-61042'.",
+    "related": "Our December term_starts for this board are 2022-12-01 and 2024-12-01 where the district prints 12/06. The two 2025 APPOINTMENT dates match exactly (05/07 and 08/06), so only the December convention differs. Pre-existing, out of scope, recorded so the next reader does not report it as a finding."
+  },
+
+  "false_leads_worth_recording": [
+    "🔴 An indexOf('WRIGHTWOOD') over the San Bernardino page returned ZERO and the contest was there — the page spells it 'Wrightwood'. An earlier case-insensitive check was the control that caught it. This is the THIRD time in this wave that a pattern of mine, not the source, manufactured an absence.",
+    "⚠ elections.sbcounty.gov/election-results/ answers HTTP 200 and REDIRECTS to an FAQ page ('election-results-are-accurate'). A soft redirect, not the results.",
+    "⚠ Bounding the contest block by 'the next Contest: marker' produced a 150-byte block, because each contest prints its title TWICE (once as an attribute, once as text). The boundary is the next title that DIFFERS."
+  ],
+
+  "still_held_after_this": {
+    "Las Virgenes Unified (3 seats)": "Ventura's slice — not read. SOS shows Ventura 0 remaining, 0 to cure, Next Results Expected N/A.",
+    "Lynwood Unified": "a two-vote margin on the certified count; a recount candidate."
+  }
+}

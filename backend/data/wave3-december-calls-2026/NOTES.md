@@ -729,3 +729,106 @@ arm (the member is re-elected, so no written date crosses the election day).
 **Las Virgenes Unified** (Ventura — SOS shows 0 remaining, 0 to cure, Next Results Expected N/A)
 and **Wrightwood CSD** (San Bernardino — the state says COMPLETED while the county's own page
 still reads "Final Unofficial … Summary Report #5"). Plus **Lynwood Unified**, two votes.
+
+## SAN BERNARDINO, 2026-12-01 — Wrightwood CSD, and the numbers on file were stale
+
+`CC_0565`. Evidence: `sanbernardino-2026-12-01.json`, `raw/sb-enr-wrightwood-2026-12-01.html`,
+`raw/sb-offices-up-2026-p8.txt`, `controls565.mjs`.
+
+🔴🔴 **THE NEAREST HANDOVER IN THE WAVE — 2026-12-04, not 12-11.** Cal. Gov. Code § 61042(a), the
+first Friday in December.
+
+### 🟢 The two-publisher disagreement resolved, and not the way the file assumed
+
+San Bernardino's results system now reads **"Certified Final Results"**. "Unofficial" appears on it
+**zero** times and "Summary Report" zero times, where the 2026-11-30 capture in `raw/` reads
+*"Final Unofficial Election Night Results … Summary Report #5"*. Its 635,144 ballots match the
+state's figure for the county exactly.
+
+### 🔴🔴 EVERY NUMBER FOR THIS CONTEST WAS STALE — RE-READ A HELD CONTEST, NEVER RE-SUM IT
+
+`analysis-2026-11-30.json` summed San Bernardino's **election-night** report with Los Angeles.
+That is arithmetically proven, not guessed: its combined DeGroot 624 is exactly **585 + 39**, and
+the same decomposition holds for all five rows.
+
+| candidate | SB certified | LA | combined | was |
+|---|---|---|---|---|
+| Erin C. DeGroot | 969 | 39 | **1,008** | 624 |
+| Wes Zuber | 766 | 25 | **791** | 526 |
+| Russ Drew | 719 | 35 | **754** | 517 |
+| David E. Schoenwetter | 632 | 20 | 652 | 418 |
+| Jason Agraz | 508 | 24 | 532 | 364 |
+
+The third-seat margin is **102**, not the 99 on file. 🟢 **The winner set did not move and neither
+did the ranks** — the stale numbers happened to give the right answer; they were not the right
+numbers. ⚠ A sitting member, **Schoenwetter, lost**.
+
+### 🔴 A candidate the county counts and we do not — why P6 exists
+
+San Bernardino publishes **two extra rows with identical figures**: a generic `Write-in` 457 and a
+named `CHAD KEEL` 457 (identical parts `[0,362,95,0]`). Its own percentage base counts both, which
+is why its percentages sum past 100. Neither is in `race_candidates`.
+
+▶ **The usual P2 arm asks whether OUR table holds a row we did not pin. This is the opposite fault
+— the county counting somebody we never recorded — and P2 is blind to it.** `CC_0565` P6 pins the
+highest excluded total and asserts it cannot reach a seat. Control G raises it to 800 and every
+other gate still passes.
+
+### Which three chairs are up — sourced, not counted
+
+🔴 *"Seat the oldest `term_start`"* is what `CC_0437` broke at El Monte. **Two sources agree:**
+
+1. **The district's own board page** prints every term: Schoenwetter `08/06/2025 – 12/06/2026`,
+   DeGroot `05/07/2025 – 12/06/2026`, Claiborne `12/06/2022 – 12/06/2026` — and Christensen and
+   McFauls both `12/06/2024 – 12/06/2028`.
+2. **San Bernardino's "List of Offices Up for Election"**, page 8: *3 to be elected, 4-year term*.
+   🟢 **Its Short Term column discriminates** — Thunderbird County Water and Yucca Valley Airport
+   each carry a separate `(Short Term)` row at 2 years — so Wrightwood having none is a
+   measurement: no short term is hiding in the three.
+
+⚠ **SAN BERNARDINO'S OWN ROSTER IS STALE AND IS NOT EVIDENCE OF A VACANCY.** It lists McFauls,
+Claiborne, **VACANCY**, Christensen, DeGroot — no Schoenwetter. That is the vacancy he was
+appointed to fill on 2025-08-06. The district's page lists him with a term and agrees with our
+data. ▶ A county roster showing a VACANCY is not evidence that a seat is vacant.
+
+🔴 **`office_swearing_in` IS ON THE OFFICE THE RACE HANGS OFF, NOT ON EVERY CHAIR** — four of this
+board's five Director rows carry no statutory date. P7 asks the **body** for its date and that the
+body publishes exactly one; per-office it would pass vacuously on four (`NULL <> date` is NULL).
+
+### The seat assignment
+
+🟢 **Evidenced:** DeGroot was re-elected and keeps her chair. `allow_reelect` is **derived** per
+row, never hard-coded, and P10 asserts exactly one re-election came out of the derivation.
+🔴 **Not evidenced:** Drew and Zuber are two newcomers into two free chairs, paired by the declared
+rule (name ascending against free office id ascending). **THE SET IS EVIDENCED; THE PAIRING IS
+NOT**, and the migration header says so on both rows.
+
+⚠ **A date difference left alone:** the district prints its terms ending **12/06/2026** and we seat
+on **12/04** because the statute says the first Friday. Our December `term_start`s for this board
+(12-01) also differ from the district's 12/06, while both 2025 appointment dates match exactly.
+Pre-existing and out of scope — recorded so the next reader does not report it as a finding.
+
+### 20 controls, 18 gates
+
+`A→P1 · B→P2 · C→P2 · D→P3 · E→P4 · F→P5 · G→P6 · H→P7 · I→P7 · J→P8 · K→P9 · L→P10 · M→P10 ·
+N→V1 · O→V2 · P→V3 · Q→V4 · R→V5 · S→V3 · T→incumbency`
+
+🔴🔴 **ONE TAMPER HAS NOW FIRED ON THREE DIFFERENT GATES IN THREE FILES.** Reassigning a closed
+term to another person hit **V6** in `CC_0563`, **V5** in `CC_0564`, and **V3's count arm** here —
+because this file's V3 states how many predecessors it checked, and that number drops from 3 to 2.
+▶ **Which gate a tamper reaches is a property of the FILE, not of the fault.** Re-measure per file;
+a mapping carried across is wrong. ⚠ V3's *first* arm is blind to it — it joins on `expect_holder`,
+so a row that is no longer theirs produces nothing to compare. **The count arm is what saves it.**
+
+🟢 **R is the control for the two chairs that are NOT up.** Christensen runs to 2028; closing his
+term moves no count at all — `office_terms` has the same rows, no flag moves, the three seated
+chairs are untouched — so only a before/after comparison of the rows this file promised to leave
+alone can see it.
+
+Shadowed and documented: P4's tie and winner-count arms (its own first arm fires first), P11 and
+V8 (the overlap constraint), V6 and V7 (V2, V3 and V5 reach them first), and the incumbency drift
+arm (every closed term ends five weeks after the election).
+
+### Still held
+
+**Las Virgenes Unified** (Ventura) and **Lynwood Unified** (two votes). That is all that is left.
