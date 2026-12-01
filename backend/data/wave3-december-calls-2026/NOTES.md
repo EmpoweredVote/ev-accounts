@@ -252,6 +252,84 @@ CERTIFIABLE.** Its own header says so: *"every one of the 72 is `result_certaint
 none is `certified` yet."* Upgrading them, with the SOV as `result_source`, is part of this pass
 and not a separate errand.
 
+## THE TWO MIGRATIONS — `CC_0558` (results) and `CC_0559` (seating)
+
+Written, dry-run green against production, controlled, **unapplied**.
+
+| | |
+|---|---|
+| `CC_0558` | 168 certified candidacies across 58 races — 82 won, 86 lost, `result_certainty = 'certified'` |
+| `CC_0559` | 82 chairs: 45 single-seat offices, 21 at-large kept, 9 lone newcomers, 7 paired |
+| handover dates | 15 on 2026-12-04 · 65 on 2026-12-11 · 2 on 2026-12-14 |
+
+They are two files because the count is one act and the tenure is another — `CC_0377`/`CC_0378`
+→ `CC_0456`, the same shape. `CC_0559` **derives** its 45 single seats from the rows `CC_0558`
+writes (scoped by that source's own wording, not by `result = 'won'` alone, which would sweep in
+winners another wave recorded against another document). Applied in the wrong order it finds 37
+rows instead of 82 and P1 refuses — which is how the first dry run went, correctly.
+
+⚠ **NEITHER FILE CAN BE DRY-RUN ALONE**, for that reason. The harness that joins the two bodies in
+one transaction lives in the scratchpad and is rebuilt on demand; it is **not** a migration and is
+not committed. `build-seating-plan.mjs` emits both pinned blocks and both digests.
+
+### Three things the gates found that no amount of reading would have
+
+🔴🔴 **`office_swearing_in` IS NOT ON EVERY CHAIR — IT IS ON THE OFFICE THE RACE HANGS OFF.**
+25 of the 37 at-large chairs carry no row at all. P2 began as "every seat date must equal the
+office's own statutory date" and failed on 25 perfectly correct dates. Far worse the other way:
+written as `sw.swearing_in_date <> s.seat_date` it would have **passed all 25 vacuously**,
+because `NULL <> date` is NULL. It now asks for the statutory date of the **body**, and that the
+body publishes exactly one.
+
+🔴 **A CHAIR WITH NO PREDECESSOR IS NOT A CHAIR WITH A CLOSED ONE.** V2 asks that the previous
+term end exactly the day before — a gap violates no constraint, which is the whole reason the gate
+is written that way (`office_terms_no_overlap` already forbids an overlap, so "no overlap" could
+never fire; the `CC_0557` finding). It fired on all seven vacant chairs, where a gap is correct.
+V2 now has two arms, each asserting its own row count — 75 must close the day before, 7 must have
+been genuinely empty — so neither arm can quietly cover nothing.
+
+🔴 **"THE HOLDER" IS NOT "THE CURRENT HOLDER."** P4 pins who production must still show in each
+at-large chair, and Lennox's third chair has nobody: Julio C. Vargas resigned 2026-08-30. Pinning
+it as simply empty would match *any* vacant chair on that board, so the pin names him and the gate
+reads the open term where there is one and the most recently ended term where there is not.
+
+### Ten controls, ten distinct gates
+
+| | fires on | the fault |
+|---|---|---|
+| A | `CC_0558` P1 | a pinned candidacy dropped |
+| B | `CC_0558` P3 | a loser recorded as a winner, **with the digest repinned** |
+| C | `CC_0558` P4 | the rank column no longer the order of the votes |
+| D | `CC_0558` P7 | two candidacy ids swapped inside one race, digest repinned |
+| E | `CC_0558` V4 | a result recorded in a held contest (Lynwood) after the write |
+| F | `CC_0559` P1 | a pinned chair moved to another office of the same board |
+| G | `CC_0559` P4 | the wrong departing member named for a chair |
+| H | `CC_0559` V2 | a predecessor closed a day early |
+| I | `CC_0559` V3 | an `is_vacant` flag cleared outside this file's scope |
+| J | `CC_0559` V1 | one of the 82 written terms deleted after the write |
+
+🔴🔴 **TWO OF THEM HAD TO BE REWRITTEN BECAUSE THEY WERE PLANTED AFTER THE GATE THEY TESTED.**
+H sat beside V3 and I beside V4 — both runs came back **DRY RUN OK**, because V2 and V3 had
+already executed by the time the tamper ran. A tamper planted after its own gate tests nothing and
+reads as a pass. They are now planted before the whole post-verify block, so the gates run in
+order and the first one that can see the fault is the one that fires.
+
+🔴 **AND B AND D REPIN THE DIGEST ON PURPOSE.** P1 hashes `rc_id|outcome|votes`, so any tamper to
+those three is caught by P1 and P3 and P7 are never reached — P1 firing would have looked like
+success while the two gates that matter stayed untested. A plan rebuilt from a wrong input carries
+a digest that agrees with it, which is the real failure anyway.
+
+⚠ **GATES WITH NO CONTROL OF THEIR OWN, AND WHY.** `CC_0558` P2, P5, P6, P8, V1–V3 and
+`CC_0559` P3, P5, P6, P7, V4, V5. **P5 of `CC_0558` (a tie at the last seat) is unreachable by
+construction**: making a loser's votes equal the last winner's makes `rank()` tie them, so P3
+computes "won" for a row pinned "lost" and fires first — and flipping that row to "won" to satisfy
+P3 then trips P6's seat count. It is shadowed by two earlier gates, not untested by neglect.
+🟢 Three more were **watched failing for real** during development rather than by a planted
+tamper: `CC_0559` P2 (the swearing-in finding), P4 (Lennox) and V2 (the seven vacant chairs).
+
+All five static guards pass: occupancy, office-terms incumbency, answer-delete, numbering,
+reservations.
+
 ## RULING 2026-11-30 — how a winner is paired with a chair at an at-large board
 
 Settled, and it follows `CC_0557`'s Hermosa Beach paragraph rather than inventing a second
