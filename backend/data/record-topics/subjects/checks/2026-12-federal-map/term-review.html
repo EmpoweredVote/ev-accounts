@@ -1,0 +1,199 @@
+<title>Federal Term Review</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one review column; a sticky bar with progress and tabs; one card per Library of Congress term, ranked by bill count. */
+:root {
+  --bg: #f6f7f9; --panel: #ffffff; --fg: #1b2230; --muted: #5d6779; --line: #dde1e8;
+  --accent: #1f5fbf; --accent-soft: #e6eefb;
+  --ok: #1d7a46; --ok-soft: #e3f3ea; --bad: #b3362b; --bad-soft: #fbe9e7; --warn: #946200; --warn-soft: #fbf1db;
+  --sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #11151c; --panel: #181d26; --fg: #e4e8ef; --muted: #98a2b3; --line: #2b3240;
+  --accent: #7aa7f0; --accent-soft: #1d2a40; --ok: #5cc58a; --ok-soft: #16301f; --bad: #f08a7f; --bad-soft: #3a1d1a;
+  --warn: #e3b552; --warn-soft: #362a10; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #11151c; --panel: #181d26; --fg: #e4e8ef; --muted: #98a2b3; --line: #2b3240;
+  --accent: #7aa7f0; --accent-soft: #1d2a40; --ok: #5cc58a; --ok-soft: #16301f; --bad: #f08a7f; --bad-soft: #3a1d1a;
+  --warn: #e3b552; --warn-soft: #362a10; color-scheme: dark }
+body { background: var(--bg); color: var(--fg); font: 15px/1.5 var(--sans); }
+.wrap { max-width: 860px; margin: 0 auto; padding-block: 24px 64px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+h1 { font-size: 1.6rem; font-weight: 600; margin: 0 0 4px; text-wrap: balance; }
+.lede { color: var(--muted); margin: 0 0 16px; max-width: 65ch; }
+.bar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--bg); padding-block: 10px; border-bottom: 1px solid var(--line); display: grid; gap: 8px; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--bg); }
+.progress { display: flex; flex-wrap: wrap; gap: 6px 16px; font-size: .85rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+.progress b { color: var(--fg); font-weight: 600; }
+.tabs { display: flex; flex-wrap: wrap; gap: 6px; }
+.tabs button { font: 500 .85rem var(--sans); border: 1px solid var(--line); background: var(--panel); color: var(--fg); border-radius: 999px; padding: 4px 12px; cursor: pointer; }
+.tabs button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--bg); }
+.list { display: grid; gap: 12px; margin-top: 16px; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; display: grid; gap: 8px; min-width: 0; }
+.card.done-confirm { border-left: 4px solid var(--ok); }
+.card.done-reject { border-left: 4px solid var(--bad); }
+.head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+.term { font-weight: 600; font-size: 1.05rem; }
+.count { font: .8rem var(--mono); color: var(--muted); font-variant-numeric: tabular-nums; }
+.rank { font: .75rem var(--mono); color: var(--muted); margin-left: auto; }
+.ex { margin: 0; padding-left: 18px; color: var(--muted); font-size: .85rem; }
+.ex li { overflow-wrap: anywhere; }
+.prop { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+.chip { font-size: .8rem; border-radius: 4px; padding: 2px 8px; background: var(--accent-soft); color: var(--accent); font-weight: 500; }
+.chip.other { background: var(--line); color: var(--fg); }
+.chip.none, .chip.cer { background: transparent; border: 1px dashed var(--line); color: var(--muted); }
+.flag { font-size: .75rem; border-radius: 4px; padding: 2px 6px; background: var(--warn-soft); color: var(--warn); }
+.note { font-size: .85rem; color: var(--muted); }
+.actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+.actions button { font: 500 .85rem var(--sans); border-radius: 6px; padding: 6px 12px; cursor: pointer; border: 1px solid var(--line); background: var(--panel); color: var(--fg); }
+.actions .yes { border-color: var(--ok); color: var(--ok); }
+.actions .no { border-color: var(--bad); color: var(--bad); }
+.actions button:focus-visible, .tabs button:focus-visible, select:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.decided { font-size: .85rem; }
+.decided.ok { color: var(--ok); } .decided.bad { color: var(--bad); }
+.edit { display: grid; gap: 8px; border-top: 1px solid var(--line); padding-top: 8px; }
+.edit select { font: .9rem var(--sans); padding: 6px; max-width: 100%; background: var(--panel); color: var(--fg); border: 1px solid var(--line); border-radius: 6px; }
+.edit input { font: .9rem var(--sans); padding: 6px; background: var(--panel); color: var(--fg); border: 1px solid var(--line); border-radius: 6px; }
+.empty { color: var(--muted); padding: 24px 0; }
+.status { font-size: .8rem; color: var(--muted); }
+@media (prefers-reduced-motion: no-preference) { .card { transition: border-color .15s; } }
+</style>
+
+<div class="wrap">
+  <h1>Federal Term Review</h1>
+  <p class="lede">Each card is a Library of Congress subject term and the subject Opus proposes for it. Every federal bill that carries the term gets that tag, so a loose match on a common term mislabels thousands of bills. Confirm the proposal, change it, or reject the term (no tag).</p>
+  <div class="bar">
+    <div class="progress" id="progress">Loading terms…</div>
+    <div class="tabs" role="group" aria-label="Which terms to show">
+      <button id="tab-flag" data-tab="flag" aria-pressed="true">Flagged in top 300</button>
+      <button id="tab-top" data-tab="top" aria-pressed="false">Top 300</button>
+      <button id="tab-sample" data-tab="sample" aria-pressed="false">Sample of the rest</button>
+      <button id="tab-done" data-tab="done" aria-pressed="false">Decided</button>
+    </div>
+  </div>
+  <div class="list" id="list"></div>
+  <p class="status" id="status"></p>
+</div>
+
+<script>
+const LABEL = { subject: s => s, other: c => 'Other: ' + c };
+let DATA = null, SUBJ = new Map(), CATS = [], decisions = new Map(), tab = 'flag', db = null, me = null, open = new Set();
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+function idOf(t) { let h = 2166136261; for (const ch of t) { h ^= ch.codePointAt(0); h = Math.imul(h, 16777619) >>> 0; } return 't' + h.toString(16) + t.length; }
+
+function chips(p) {
+  if (!p) return '<span class="chip none">No proposal (error)</span>';
+  if (p.ceremonial) return '<span class="chip cer">Ceremonial</span>';
+  if (p.none) return '<span class="chip none">No tag</span>';
+  return [...(p.subjects || []).map(k => `<span class="chip">${esc(SUBJ.get(k)?.label || k)}<span class="count"> · ${esc(SUBJ.get(k)?.category || '')}</span></span>`),
+          ...(p.categories || []).map(c => `<span class="chip other">${esc(LABEL.other(c))}</span>`)].join('');
+}
+function flags(r) {
+  const f = [];
+  if (r.p && r.p.confidence === 'low') f.push('low confidence: the example bills disagree');
+  if (r.prevDiffers) f.push('differs from 30 Nov draft: ' + r.prevDiffers);
+  return f;
+}
+function show(r) {
+  if (tab === 'done') return decisions.has(r.t);
+  if (tab === 'top') return r.tier === 'top';
+  if (tab === 'sample') return r.tier === 'sample';
+  return r.tier === 'top' && flags(r).length > 0;
+}
+function editor(r) {
+  const d = decisions.get(r.t);
+  const cur = d && d.decision === 'confirm' ? (d.ceremonial ? 'cer' : d.none ? 'none' : d.subjects?.[0] ? 's:' + d.subjects[0] : d.categories?.[0] ? 'c:' + d.categories[0] : '')
+    : (r.p?.ceremonial ? 'cer' : r.p?.none ? 'none' : r.p?.subjects?.[0] ? 's:' + r.p.subjects[0] : r.p?.categories?.[0] ? 'c:' + r.p.categories[0] : 'none');
+  const opts = ['<option value="none">No tag</option>', '<option value="cer">Ceremonial</option>',
+    ...CATS.map(c => `<optgroup label="${esc(c)}">${DATA.subjects.filter(s => s.category === c).map(s => `<option value="s:${esc(s.key)}">${esc(s.label)}</option>`).join('')}<option value="c:${esc(c)}">Other: ${esc(c)}</option></optgroup>`)];
+  const id = idOf(r.t);
+  return `<div class="edit"><label for="sel-${id}">Tag every bill carrying this term with</label>
+    <select id="sel-${id}">${opts.join('')}</select>
+    <input id="note-${id}" placeholder="Note (optional)" value="${esc(d?.note || '')}">
+    <div class="actions"><button class="yes" data-act="save" data-t="${esc(r.t)}">Save this tag</button><button data-act="cancel" data-t="${esc(r.t)}">Cancel</button></div></div>`
+    .replace(`value="${esc(cur)}"`, `value="${esc(cur)}" selected`);
+}
+function card(r) {
+  const d = decisions.get(r.t), f = flags(r);
+  const cls = d ? (d.decision === 'confirm' ? 'done-confirm' : 'done-reject') : '';
+  let state = '';
+  if (d) state = d.decision === 'reject'
+    ? `<span class="decided bad">Rejected: no tag${d.note ? ' — ' + esc(d.note) : ''}</span>`
+    : `<span class="decided ok">${d.edited ? 'Changed to' : 'Confirmed'}: </span>${chips(d)}${d.note ? `<span class="note"> — ${esc(d.note)}</span>` : ''}`;
+  return `<article class="card ${cls}">
+    <div class="head"><span class="term">${esc(r.t)}</span><span class="count">${r.n.toLocaleString()} bills</span><span class="rank">#${r.rank}</span></div>
+    <ul class="ex">${r.ex.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+    <div class="prop"><span class="note">Opus:</span>${chips(r.p)}${f.map(x => `<span class="flag">${esc(x)}</span>`).join('')}</div>
+    ${r.p?.note ? `<div class="note">${esc(r.p.note)}</div>` : ''}
+    ${state ? `<div class="prop">${state}</div>` : ''}
+    <div class="actions">
+      <button class="yes" data-act="confirm" data-t="${esc(r.t)}">Confirm</button>
+      <button data-act="change" data-t="${esc(r.t)}">Change…</button>
+      <button class="no" data-act="reject" data-t="${esc(r.t)}">Reject</button>
+      ${d ? `<button data-act="undo" data-t="${esc(r.t)}">Undo</button>` : ''}
+    </div>
+    ${open.has(r.t) ? editor(r) : ''}
+  </article>`;
+}
+function render() {
+  if (!DATA) return;
+  const rows = DATA.rows.filter(show);
+  const pending = tab === 'done' ? rows : [...rows.filter(r => !decisions.has(r.t)), ...rows.filter(r => decisions.has(r.t))];
+  $('#list').innerHTML = pending.length ? pending.map(card).join('') : `<p class="empty">${tab === 'done' ? 'No decisions yet. Confirm, change or reject a term and it shows here.' : 'Nothing left in this view.'}</p>`;
+  const top = DATA.rows.filter(r => r.tier === 'top'), smp = DATA.rows.filter(r => r.tier === 'sample');
+  const dn = a => a.filter(r => decisions.has(r.t)).length;
+  const flagged = top.filter(r => flags(r).length);
+  const smpOk = smp.filter(r => decisions.get(r.t)?.decision === 'confirm' && !decisions.get(r.t)?.edited).length;
+  $('#progress').innerHTML = `<span>Flagged: <b>${dn(flagged)}</b> of ${flagged.length}</span><span>Top 300: <b>${dn(top)}</b> of ${top.length}</span><span>Sample: <b>${dn(smp)}</b> of ${smp.length}${dn(smp) ? `, ${smpOk} confirmed as proposed` : ''}</span><span>Bills under the top 300: ${top.reduce((a, r) => a + r.n, 0).toLocaleString()} tag uses</span>`;
+}
+async function write(t, body) {
+  const r = DATA.rows.find(x => x.t === t);
+  if (!db) { $('#status').textContent = 'Saving is not available in this view. Open the page signed in to claude.ai.'; return; }
+  const ref = db.collection('decisions').doc(idOf(t));
+  try {
+    if (body === null) { await ref.delete(); decisions.delete(t); }
+    else { const doc = { term: t, bills: r.n, ...body, reviewed_by: me || 'Chris Andrews', at: new Date().toISOString() }; await ref.set(doc); decisions.set(t, doc); }
+    $('#status').textContent = 'Saved.';
+  } catch (e) { $('#status').textContent = 'Could not save (' + (e.code || e.message) + '). Try again.'; }
+  render();
+}
+document.addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return;
+  if (b.dataset.tab) { tab = b.dataset.tab; document.querySelectorAll('.tabs button').forEach(x => x.setAttribute('aria-pressed', String(x === b))); render(); return; }
+  const t = b.dataset.t, act = b.dataset.act, r = DATA?.rows.find(x => x.t === t); if (!r) return;
+  if (act === 'confirm') {
+    const p = r.p || { none: true, subjects: [], categories: [] };
+    write(t, { decision: 'confirm', subjects: p.subjects || [], categories: p.categories || [], ceremonial: !!p.ceremonial, none: !!p.none && !p.ceremonial, edited: false });
+  } else if (act === 'reject') write(t, { decision: 'reject', edited: false });
+  else if (act === 'undo') write(t, null);
+  else if (act === 'change') { open.add(t); render(); }
+  else if (act === 'cancel') { open.delete(t); render(); }
+  else if (act === 'save') {
+    const id = idOf(t), v = document.getElementById('sel-' + id).value, note = document.getElementById('note-' + id).value.trim();
+    const d = { decision: 'confirm', subjects: [], categories: [], ceremonial: v === 'cer', none: v === 'none', edited: true };
+    if (v.startsWith('s:')) d.subjects = [v.slice(2)]; if (v.startsWith('c:')) d.categories = [v.slice(2)];
+    if (note) d.note = note;
+    open.delete(t); write(t, d);
+  }
+});
+(async () => {
+  try {
+    DATA = await (await fetch('terms.json')).json();
+    for (const s of DATA.subjects) SUBJ.set(s.key, s);
+    CATS = DATA.categories;
+    render();
+  } catch (e) { $('#progress').textContent = 'Could not load the terms file.'; return; }
+  const timer = setTimeout(() => { $('#status').textContent = 'Saved decisions did not load. Reload the page to try again.'; }, 10000);
+  try {
+    db = await claude.use('db'); const user = await claude.use('user');
+    if (user) { try { me = (await user.me()).name; } catch {} }
+    if (!db) { clearTimeout(timer); $('#status').textContent = 'Read-only view: sign in to claude.ai to save decisions.'; return; }
+    db.collection('decisions').limit(1000).onSnapshot(snap => {
+      clearTimeout(timer); decisions = new Map(snap.docs.map(d => [d.data().term, d.data()])); render();
+    }, err => { clearTimeout(timer); $('#status').textContent = 'Saved decisions could not load (' + err.code + ').'; });
+  } catch (e) { clearTimeout(timer); $('#status').textContent = 'Saving is not available here.'; }
+})();
+</script>

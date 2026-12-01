@@ -1,0 +1,12 @@
+policy-area topic rows: [('Economics and Public Finance', None), ('Taxation', None)]
+federal bills 174210
+  subject           128904 74.0%
+  other-box only     37318 21.4%
+  ceremonial          5462 3.1%
+  nothing             2526 1.4%
+subjects per bill (bills with a subject): [(1, 46778), (2, 37305), (3, 25923), (4, 12437), (5, 4608), (6, 1853)]
+nothing: no CRS terms at all 2378 | all terms outside top 1000 21 | terms mapped but all to no-tag 127
+nothing by policy area: [('Transportation and Public Works', 1442), ('Private Legislation', 580), ('Arts, Culture, Religion', 289), ('Sports and Recreation', 212), ('Social Sciences and History', 3)]
+other-box only by category: [('Economic Policy and Labor', 8463), ('Foreign Policy and National Security', 6752), ('Healthcare and Social Safety Nets', 5576), ('Governance, Democracy, and Institutional Reform', 5227), ('Environment and Climate Policy', 4468), ('Public Safety and Law Enforcement', 3491), ('Civil Rights and Social Policy', 3104), ('Education and Schools', 2515), ('Technology, Data, and Innovation', 1693), ('Judicial & Legal', 1216)]
+subjects used 95 of 130; top [(None, 15572), ('taxes', 12397), ('healthcare', 9890), ('diplomacy-and-foreign-aid', 8890), ('legislative-operations', 7651), ('civil-law-and-liability', 7604), ('public-health', 7595), ('tariffs', 7473), ('higher-education', 7305), ('banking-and-finance', 7148)]
+fewest [('juvenile-justice', 262), ('deportation', 250), ('local-environment', 231), ('alcohol-regulation', 197), ('special-education', 192), ('immigrant-benefits', 173), ('education-equity-programs', 151), ('family-law', 142), ('rent-regulation', 123), ('election-administration', 123)]
