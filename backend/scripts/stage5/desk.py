@@ -167,7 +167,8 @@ def start():
 def own_transcript():
     """This desk session's transcript: the newest .jsonl of the project folder Claude Code keeps for this worktree."""
     slug = re.sub(r'[^A-Za-z0-9]', '-', ROOT)
-    files = sorted(glob.glob(os.path.expanduser(f'~/.claude/projects/{slug}/*.jsonl')), key=os.path.getmtime)
+    files = sorted((f for root in ('~/.claude/projects', '~/.claude-ev/projects')
+                    for f in glob.glob(os.path.expanduser(f'{root}/{slug}/*.jsonl'))), key=os.path.getmtime)
     return files[-1] if files else ''
 
 
