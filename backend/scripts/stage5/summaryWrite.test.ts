@@ -102,13 +102,58 @@ describe('summary-write', () => {
     expect(evaluate(b.summaries.slice(0, 1), b.checks, REQUIRED)[0].verdict).toBe('held');
   });
 
-  it('one failing Claude check of two fails the summary', () => {
+  it('two Claude checks that disagree send the summary to review, not to failed', () => {
     const { dir } = setup({ skipClaude: ['p1'] });
     const sha = shownSha256(mkText('p1'));
     writeFileSync(join(dir, 'claude-checks', 'p1.1.json'), JSON.stringify({ ...check('p1', sha, 'claude'), checker: 'a' }));
     writeFileSync(join(dir, 'claude-checks', 'p1.2.json'), JSON.stringify({ ...check('p1', sha, 'claude', false), checker: 'b' }));
     const b = loadBatch(dir);
+    expect(evaluate(b.summaries.slice(0, 1), b.checks, REQUIRED)[0].verdict).toBe('review');
+  });
+
+  it('two failing Claude checks fail the summary; an outside fail beside a disagreement fails it too', () => {
+    const { dir } = setup({ skipClaude: ['p1'] });
+    const sha = shownSha256(mkText('p1'));
+    writeFileSync(join(dir, 'claude-checks', 'p1.1.json'), JSON.stringify({ ...check('p1', sha, 'claude', false), checker: 'a' }));
+    writeFileSync(join(dir, 'claude-checks', 'p1.2.json'), JSON.stringify({ ...check('p1', sha, 'claude', false), checker: 'b' }));
+    let b = loadBatch(dir);
     expect(evaluate(b.summaries.slice(0, 1), b.checks, REQUIRED)[0].verdict).toBe('failed');
+    writeFileSync(join(dir, 'claude-checks', 'p1.2.json'), JSON.stringify({ ...check('p1', sha, 'claude'), checker: 'b' }));
+    const gptFail = JSON.stringify(check('p1', sha, 'gpt', false));
+    writeFileSync(join(dir, 'checks.jsonl'), gptFail + '\n');
+    b = loadBatch(dir);
+    expect(evaluate(b.summaries.slice(0, 1), b.checks, REQUIRED)[0].verdict).toBe('failed');
+  });
+
+  it('a runner ruling on the exact text settles a review; a ruling on other text does not', async () => {
+    const { profile, dir } = setup({ fails: { p2: 'claude', p3: 'claude' } });
+    let r = await run({ profile, batch: 'b1' });
+    expect(r.review).toBe(2);
+    const review = readFileSync(join(dir, 'review.md'), 'utf8');
+    expect(review).toMatch(/Name p2[\s\S]*claude says unsupported[\s\S]*fine/);
+    expect(review).toMatch(/rulings\.jsonl/);
+    expect(readFileSync(join(dir, 'held.md'), 'utf8')).not.toMatch(/Name p2/);
+    const rule = (pid: string, decision: 'pass' | 'fail', sha = shownSha256(mkText(pid))) =>
+      JSON.stringify({ politician_id: pid, text_sha256: sha, decision, reason: 'read it', at: AT });
+    writeFileSync(join(dir, 'rulings.jsonl'), [rule('p2', 'pass'), rule('p3', 'pass', 'OTHER')].join('\n') + '\n');
+    r = await run({ profile, batch: 'b1' });
+    expect(r.passed).toBe(2);
+    expect(r.review).toBe(1);
+    expect(readFileSync(join(dir, 'PREVIEW.md'), 'utf8')).toMatch(/runner ruled pass: read it/);
+    writeFileSync(join(dir, 'rulings.jsonl'), [rule('p2', 'pass'), rule('p2', 'fail')].join('\n') + '\n');
+    r = await run({ profile, batch: 'b1' });
+    expect(r.passed).toBe(1);
+    expect(r.failed).toBe(1);
+  });
+
+  it('a ruling never turns a failed summary (both checks fail) into a pass, and a bad ruling line is a problem', () => {
+    const { dir } = setup({ skipClaude: ['p1'] });
+    const sha = shownSha256(mkText('p1'));
+    for (const k of ['a', 'b']) writeFileSync(join(dir, 'claude-checks', `p1.${k}.json`), JSON.stringify({ ...check('p1', sha, 'claude', false), checker: k }));
+    writeFileSync(join(dir, 'rulings.jsonl'), JSON.stringify({ politician_id: 'p1', text_sha256: sha, decision: 'pass', reason: 'x', at: AT }) + '\n{"nope":1}\n');
+    const b = loadBatch(dir);
+    expect(b.problems.join(' ')).toMatch(/rulings\.jsonl line 2/);
+    expect(evaluate(b.summaries.slice(0, 1), b.checks, REQUIRED, undefined, undefined, b.rulings)[0].verdict).toBe('failed');
   });
 
   it('reports how often the two Claude checks agree', async () => {

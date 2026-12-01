@@ -26,6 +26,7 @@
  * refused, never inserted (a summary never creates a seat or a blank).
  * Exit 2: bad arguments. Exit 1: refused.
  */
+import { z } from 'zod';
 import { appendFileSync, existsSync, readFileSync, readdirSync, statSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -55,10 +56,24 @@ export type CodeLookup = (politicianId: string) => CodeRecord | { error: string 
 type OutsideFamily = Exclude<Family, 'claude'>;
 export type FamilyAgreement = Record<Family, { agree: number; both: number }>;
 interface PersonRow { politician_id: string; name?: string; outcome?: string }
-export interface Batch { dir: string; summaries: SummaryRow[]; checks: SummaryCheck[]; people: Map<string, PersonRow>; problems: string[] }
+export interface Batch { dir: string; summaries: SummaryRow[]; checks: SummaryCheck[]; people: Map<string, PersonRow>; problems: string[]; rulings: RunnerRuling[] }
+export type Verdict = 'passed' | 'held' | 'failed' | 'review';
 export interface Evaluated {
-  summary: SummaryRow; verdict: 'passed' | 'held' | 'failed'; allAgree: boolean; problems: string[]; checks: SummaryCheck[];
+  summary: SummaryRow; verdict: Verdict; allAgree: boolean; problems: string[]; checks: SummaryCheck[];
+  /** The runner's ruling that settled a review, if any. */
+  ruling?: RunnerRuling;
 }
+
+/**
+ * The runner's ruling on a summary the two Claude checks disagreed on (`review`), one line of `<batch>/rulings.jsonl`.
+ * It counts only for the exact text (`text_sha256`) and only on a `review` row; it never turns a `failed` or `held`
+ * row into a pass. If any ruling for the text says fail, the row fails.
+ */
+export const RunnerRulingSchema = z.object({
+  politician_id: z.string().min(1), text_sha256: z.string().min(1),
+  decision: z.enum(['pass', 'fail']), reason: z.string().min(1), at: z.string().datetime(),
+}).strict();
+export type RunnerRuling = z.infer<typeof RunnerRulingSchema>;
 
 const readJsonl = (path: string) => readFileSync(path, 'utf8').split('\n').filter((l) => l.trim());
 
@@ -105,7 +120,17 @@ export function loadBatch(dir: string): Batch {
       }
     }
   }
-  return { dir, summaries, checks, people, problems };
+  const rulings: RunnerRuling[] = [];
+  const rf = join(dir, 'rulings.jsonl');
+  if (existsSync(rf)) {
+    readJsonl(rf).forEach((l, i) => {
+      let v: unknown;
+      try { v = JSON.parse(l); } catch { problems.push(`rulings.jsonl line ${i + 1}: not JSON`); return; }
+      const p = RunnerRulingSchema.safeParse(v);
+      if (p.success) rulings.push(p.data); else problems.push(`rulings.jsonl line ${i + 1}: not a valid ruling (${p.error.issues[0]?.message ?? 'schema'})`);
+    });
+  }
+  return { dir, summaries, checks, people, problems, rulings };
 }
 
 const failedCheck = (c: SummaryCheck) => c.verdict === 'fail' || c.sentences.some((x) => x.verdict === 'fail');
@@ -147,7 +172,7 @@ function codeDrift(s: SummaryRow, codeNow: CodeLookup): string | null {
  * One verdict per summary. A row whose stored sha256 is not the hash of its text is refused (held, with the reason).
  * With `codeNow`, a row whose code file changed since it was assembled (outcome, value or bytes) is held.
  */
-export function evaluate(summaries: SummaryRow[], checks: SummaryCheck[], required: Family[], topicKey?: string, codeNow?: CodeLookup): Evaluated[] {
+export function evaluate(summaries: SummaryRow[], checks: SummaryCheck[], required: Family[], topicKey?: string, codeNow?: CodeLookup, rulings: RunnerRuling[] = []): Evaluated[] {
   const count = new Map<string, number>();
   for (const s of summaries) count.set(`${s.politician_id}|${s.topic_key}`, (count.get(`${s.politician_id}|${s.topic_key}`) ?? 0) + 1);
   return summaries.map((s) => {
@@ -162,9 +187,19 @@ export function evaluate(summaries: SummaryRow[], checks: SummaryCheck[], requir
     const mine = checks
       .filter((c) => c.politician_id === s.politician_id && c.topic_key === s.topic_key && c.text_sha256 === real)
       .map((c) => requireCoverage(c, nSentences));
-    const verdict = problems.length ? 'held' : summaryVerdict(mine, real, required);
+    let verdict: Verdict = problems.length ? 'held' : summaryVerdict(mine, real, required);
+    // The two Claude checks disagree and nothing else failed: the runner decides (review.md, rulings.jsonl).
+    const claude = mine.filter((c) => c.family === 'claude');
+    if (verdict === 'failed' && claude.some(failedCheck) && claude.some((c) => !failedCheck(c))
+      && !mine.some((c) => c.family !== 'claude' && failedCheck(c)) && missingChecks(mine, required).length === 0) verdict = 'review';
+    let ruling: RunnerRuling | undefined;
+    if (verdict === 'review') {
+      const mineR = rulings.filter((r) => r.politician_id === s.politician_id && r.text_sha256 === real);
+      ruling = mineR.find((r) => r.decision === 'fail') ?? mineR.find((r) => r.decision === 'pass');
+      if (ruling) verdict = ruling.decision === 'pass' ? 'passed' : 'failed';
+    }
     const allAgree = problems.length === 0 && missingChecks(mine, required).length === 0 && !mine.some(failedCheck);
-    return { summary: s, verdict, allAgree, problems, checks: mine };
+    return { summary: s, verdict, allAgree, problems, checks: mine, ...(ruling ? { ruling } : {}) };
   });
 }
 
@@ -217,13 +252,14 @@ export function familyAgreementText(fa: FamilyAgreement): string {
   return parts.join('; ');
 }
 
-export function writeReports(dir: string, b: Batch, ev: Evaluated[], topicKey: string): { agreement: number; familyAgreement: FamilyAgreement; passed: number; held: number; failed: number } {
+export function writeReports(dir: string, b: Batch, ev: Evaluated[], topicKey: string): { agreement: number; familyAgreement: FamilyAgreement; passed: number; held: number; failed: number; review: number } {
   const name = (id: string) => b.people.get(id)?.name ?? id;
   const outcome = (id: string) => b.people.get(id)?.outcome ?? '';
   const agreement = agreementRate(ev.map((e) => ({ all_agree: e.allAgree })));
   const fa = familyAgreement(ev);
   const passed = ev.filter((e) => e.verdict === 'passed');
-  const notPassed = ev.filter((e) => e.verdict !== 'passed');
+  const notPassed = ev.filter((e) => e.verdict === 'held' || e.verdict === 'failed');
+  const inReview = ev.filter((e) => e.verdict === 'review');
   const table = ['| Person | Outcome | Verdict | Every check agrees |', '| --- | --- | --- | --- |',
     ...ev.map((e) => `| ${name(e.summary.politician_id)} | ${outcome(e.summary.politician_id)} | ${e.verdict} | ${e.allAgree ? 'yes' : 'no'} |`)].join('\n');
   const preview = [
@@ -231,7 +267,7 @@ export function writeReports(dir: string, b: Batch, ev: Evaluated[], topicKey: s
     `${passed.length} of ${ev.length} passed every check. All-pass rate ${(agreement * 100).toFixed(0)}% (both Claude checks present and passing, and no other check failing).`, '',
     `Verdict agreement, per summary: ${familyAgreementText(fa)}.`, '', table, '',
     ...passed.flatMap((e) => [
-      `## ${name(e.summary.politician_id)}`, '', e.summary.text, '',
+      `## ${name(e.summary.politician_id)}`, '', ...(e.ruling ? [`(The checks disagreed; runner ruled pass: ${e.ruling.reason})`, ''] : []), e.summary.text, '',
       ...e.summary.sources.map((u, i) => `${i + 1}. ${u}`), '',
     ]),
   ].join('\n');
@@ -252,7 +288,27 @@ export function writeReports(dir: string, b: Batch, ev: Evaluated[], topicKey: s
       return [...lines, ''];
     })].join('\n');
   writeFileSync(join(dir, 'held.md'), heldMd);
-  return { agreement, familyAgreement: fa, passed: passed.length, held: ev.filter((e) => e.verdict === 'held').length, failed: ev.filter((e) => e.verdict === 'failed').length };
+
+  // review.md: the two Claude checks disagreed. Per sentence any check failed, every check's verdict and reason.
+  const reviewMd = [`# Summaries for the runner to rule on: ${topicKey}`, '',
+    `${inReview.length} of ${ev.length}. The two Claude checks disagreed on each. To rule, add one line per person to`,
+    '`rulings.jsonl` in this folder and run the dry run again. A ruling counts only for this exact text.', '',
+    ...inReview.flatMap((e) => {
+      const sents = e.summary.sentences ?? splitSentences(e.summary.text);
+      const lines = [`## ${name(e.summary.politician_id)} (${e.summary.politician_id})`, '', e.summary.text, ''];
+      const failing = [...new Set(e.checks.flatMap((c) => c.sentences.filter((x) => x.verdict === 'fail').map((x) => x.index)))].sort((a, z) => a - z);
+      for (const k of failing) {
+        lines.push(`- sentence ${k + 1}: "${sents[k] ?? ''}"`);
+        for (const c of e.checks) {
+          const x = c.sentences.find((y) => y.index === k);
+          lines.push(`  - ${c.checker}: ${x?.verdict ?? 'no verdict'} — ${x?.reason ?? ''}`);
+        }
+      }
+      lines.push('', '```', JSON.stringify({ politician_id: e.summary.politician_id, text_sha256: shownSha256(e.summary.text), decision: 'pass|fail', reason: '<why>', at: '<ISO time>' }), '```', '');
+      return lines;
+    })].join('\n');
+  writeFileSync(join(dir, 'review.md'), reviewMd);
+  return { agreement, familyAgreement: fa, passed: passed.length, held: ev.filter((e) => e.verdict === 'held').length, failed: ev.filter((e) => e.verdict === 'failed').length, review: inReview.length };
 }
 
 export interface WriteResult { written: string[]; refused: { politician_id: string; reason: string }[] }
@@ -304,14 +360,14 @@ export async function applyWrite(q: Query, o: { rows: Evaluated[]; topicKey: str
   return { written, refused };
 }
 
-export interface RunResult extends WriteResult { applied: boolean; passed: number; held: number; failed: number; agreement: number; familyAgreement: FamilyAgreement; problems: string[] }
+export interface RunResult extends WriteResult { applied: boolean; passed: number; held: number; failed: number; review: number; agreement: number; familyAgreement: FamilyAgreement; problems: string[] }
 
 export async function run(o: { profile: string; batch: string; q?: Query; apply?: boolean; yes?: string }): Promise<RunResult> {
   const profile = JSON.parse(readFileSync(o.profile, 'utf8')) as { topic_key: string; stage5: string };
   if (o.apply && !(o.yes ?? '').trim()) throw new Error('--apply needs --yes "<the runner\'s words>"; nothing written');
   const dir = join(profile.stage5, 'summaries', o.batch);
   const b = loadBatch(dir);
-  const ev = evaluate(b.summaries, b.checks, REQUIRED, profile.topic_key, (pid) => readCodeRecord(join(profile.stage5, 'codes', `${pid}.json`)));
+  const ev = evaluate(b.summaries, b.checks, REQUIRED, profile.topic_key, (pid) => readCodeRecord(join(profile.stage5, 'codes', `${pid}.json`)), b.rulings);
   const rep = writeReports(dir, b, ev, profile.topic_key);
   let result: WriteResult = { written: [], refused: [] };
   if (o.apply) {
@@ -343,8 +399,8 @@ async function main(argv: string[]): Promise<void> {
 }
 
 /** The run's one-line tally: counts, the all-pass rate, how often the two Claude checks agree, and any outside family's agreement. */
-export function summaryLine(r: Pick<RunResult, 'passed' | 'held' | 'failed' | 'agreement' | 'familyAgreement'>): string {
-  return `passed ${r.passed}, held ${r.held}, failed ${r.failed}; all-pass rate ${(r.agreement * 100).toFixed(0)}%; ${familyAgreementText(r.familyAgreement)}`;
+export function summaryLine(r: Pick<RunResult, 'passed' | 'held' | 'failed' | 'agreement' | 'familyAgreement'> & { review?: number }): string {
+  return `passed ${r.passed}, held ${r.held}, failed ${r.failed}, for the runner to rule on ${r.review ?? 0}; all-pass rate ${(r.agreement * 100).toFixed(0)}%; ${familyAgreementText(r.familyAgreement)}`;
 }
 
 function finish(r: RunResult): void {
