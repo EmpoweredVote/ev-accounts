@@ -805,6 +805,12 @@ leaves files in `<stage5>/summaries/<batch>/`.
   counts as a fail, and so does a check that skips a sentence (every check must give a verdict on every sentence;
   "claude check skipped sentence k"). Held and failed summaries are not shown, and `held.md` names every failing
   sentence and each checker's reason.
+- **Codes made before their evidence was complete** (`stale-codes.ts --profile … [--records-only]`, 2026-12-01). Each
+  code now records `seen_finding_ids`: every on-topic finding in the store when it was made (`finalizeCode`). The
+  script lists codes whose person has gained findings since, in `<stage5>/stale-codes.md`; re-code those people
+  (`split-codes.ts --replace`) before writing their summaries. An older code has no list, so only a finding fetched
+  after `coded_at` counts for it, which misses one saved later with an older fetch time. First run on gun policy: 13
+  of 4,522 codes, 12 of them Minnesota sponsorships saved about 20 minutes after that state was coded.
 - **The seat it was checked against.** Step 3 records each summary's code (outcome, seat value, and a sha256 of the
   code file). The write re-reads `codes/<politician_id>.json` and holds the row ("code changed since check") if any of
   the three differs. After a re-code, run steps 3-6 again for that person.
