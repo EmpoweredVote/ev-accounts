@@ -353,6 +353,22 @@ describe('summary-write', () => {
     expect(db.log.at(-1)!.sql).toBe('ROLLBACK');
   });
 
+  it('ties created rows to a committed run: a rolled-back run id never reaches write-log', async () => {
+    const { profile, dir } = blank();
+    const bad = fakeDb({ missing: ['p2'], outcomes: { p2: 'doesnt-fit' }, failInsertFor: 'p2' });
+    await expect(run({ profile, batch: 'b1', q: bad.q, apply: true, yes: 'go', editorId: 'E1' })).rejects.toThrow();
+    const good = fakeDb({ missing: ['p2'], outcomes: { p2: 'doesnt-fit' } });
+    await run({ profile, batch: 'b1', q: good.q, apply: true, yes: 'go', editorId: 'E1' });
+    const created = readFileSync(join(dir, 'created-rows.jsonl'), 'utf8').trim().split('\n').map((l) => JSON.parse(l));
+    const log = readFileSync(join(dir, 'write-log.jsonl'), 'utf8').trim().split('\n').map((l) => JSON.parse(l));
+    expect(created).toHaveLength(2);
+    expect(created[0].run_id).toBeTruthy();
+    expect(created[0].run_id).not.toBe(created[1].run_id);
+    expect(log).toHaveLength(1);
+    expect(log[0].run_id).toBe(created[1].run_id);
+    expect(log[0].created).toEqual(['p2']);
+  });
+
   it('check-db ends in ROLLBACK and writes no file', async () => {
     const { profile, dir } = blank();
     const db = fakeDb({ missing: ['p2'], outcomes: { p2: 'doesnt-fit' } });

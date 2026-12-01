@@ -827,8 +827,9 @@ leaves files in `<stage5>/summaries/<batch>/`.
   to `old-context.jsonl` first. It never creates a seat. For a `doesnt-fit` person with no row (Ruling 9) it creates
   the blank answer (`value = 0`) and the context row, but only when the database records that same outcome for the
   season and the person has no answer for the topic in any season (otherwise: the review queue). That needs
-  `--editor-id` (the editor uuid `approve-batch.ts` uses), and each pair goes to `created-rows.jsonl` first: that file
-  is the undo list. `--check-db` runs the same transaction and rolls it back; run it and show the runner the counts
+  `--editor-id` (the editor uuid `approve-batch.ts` uses), and each pair goes to `created-rows.jsonl` first, with the run's `run_id`. A run
+  that rolls back leaves its lines there, so an undo deletes only rows whose `run_id` is also in `write-log.jsonl`
+  (written after the commit). `--check-db` runs the same transaction and rolls it back; run it and show the runner the counts
   before asking for the yes. It refuses a summary whose text no longer
   matches its sha256, an off-topic row, and a duplicated row.
 - 🔴 **Apply needs the `summary_sha256` column.** Its migration is applied on its own, with the runner's yes, before

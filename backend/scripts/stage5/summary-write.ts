@@ -31,6 +31,7 @@
  * Exit 2: bad arguments. Exit 1: refused.
  */
 import { z } from 'zod';
+import { randomUUID } from 'node:crypto';
 import { appendFileSync, existsSync, readFileSync, readdirSync, statSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -326,7 +327,7 @@ export interface WriteResult { written: string[]; created: string[]; refused: { 
  * review queue; a summary never creates a seat. `commit: false` (--check-db) runs the same statements, writes no file
  * and ends in ROLLBACK.
  */
-export async function applyWrite(q: Query, o: { rows: Evaluated[]; topicKey: string; seasonId: string; dir: string; editorId?: string; commit?: boolean }): Promise<WriteResult> {
+export async function applyWrite(q: Query, o: { rows: Evaluated[]; topicKey: string; seasonId: string; dir: string; editorId?: string; commit?: boolean; runId?: string }): Promise<WriteResult> {
   const commit = o.commit ?? true;
   const written: string[] = [];
   const created: string[] = [];
@@ -370,7 +371,7 @@ export async function applyWrite(q: Query, o: { rows: Evaluated[]; topicKey: str
     }
     if (commit && toCreate.length) {
       appendFileSync(join(o.dir, 'created-rows.jsonl'), toCreate.map((e) => JSON.stringify({
-        saved_at: savedAt, politician_id: e.summary.politician_id, topic_id: topicId, season_id: o.seasonId,
+        run_id: o.runId ?? null, saved_at: savedAt, politician_id: e.summary.politician_id, topic_id: topicId, season_id: o.seasonId,
         topic_revision_id: revisionId, created: ['politician_answers', 'politician_context'],
       }) + '\n').join(''));
     }
@@ -425,8 +426,11 @@ export async function run(o: { profile: string; batch: string; q?: Query; apply?
     if (!o.q) throw new Error('--apply needs a database connection');
     const season = await resolveSeasonTarget('draft', o.q);
     assertDraftSeason(season);
-    result = await applyWrite(o.q, { rows: ev.filter((e) => e.verdict === 'passed'), topicKey: profile.topic_key, seasonId: season.id, dir, editorId: o.editorId });
-    appendFileSync(join(dir, 'write-log.jsonl'), JSON.stringify({ at: new Date().toISOString(), yes: o.yes, written: result.written, created: result.created, refused: result.refused }) + '\n');
+    // created-rows.jsonl is written before the INSERTs, so a rolled-back run leaves lines there; only a run_id that
+    // write-log.jsonl also carries (written after COMMIT) names rows that exist. An undo trusts nothing else.
+    const runId = randomUUID();
+    result = await applyWrite(o.q, { rows: ev.filter((e) => e.verdict === 'passed'), topicKey: profile.topic_key, seasonId: season.id, dir, editorId: o.editorId, runId });
+    appendFileSync(join(dir, 'write-log.jsonl'), JSON.stringify({ run_id: runId, at: new Date().toISOString(), yes: o.yes, written: result.written, created: result.created, refused: result.refused }) + '\n');
   }
   return { ...result, applied: !!o.apply, checkedDb: !!o.checkDb && !o.apply, ...rep, problems: b.problems };
 }
