@@ -4,13 +4,14 @@ Date: 2026-12-01. Read-only on production. Same ten (politician, subject) pairs 
 step 4 re-tagged every state and council item with subject list v1.2. Pass marks unchanged: precision ≥ 0.90,
 recall ≥ 0.80. Materials: `2026-12-filter-check-subjects/`.
 
-## Verdict: PASS on recall; precision at the mark (0.91 estimated), with one weak pair
+## Verdict: PASS — precision 0.924 (estimated), recall 0.987. One weak pair: Texas civil-rights (0.79)
 
 | Reading | Precision | Recall |
 |---|---:|---:|
 | Check 1, old tags, 283 items | 0.961 | 0.937 |
 | New tags, same 283 items, same answers | 0.897 (78/87) | **0.987** (78/79) |
-| New tags, all 396 tags of the ten pairs, estimated (below) | **0.910** | — |
+| New tags, all 396 tags of the ten pairs, estimated (below), judge alone | 0.910 | — |
+| **Final:** the same, with the four rule-following tags counted right (ruling below) | **0.924** | — |
 
 ## Method
 
@@ -43,7 +44,7 @@ The judge saw each subject's definition, not the 21 coding rules. Four of its "n
   (healthcare). The tags follow the rule.
 - Rule 10 (a gun crime is gun-policy): Michigan HB5079, a penalty for disarming an officer of a firearm.
 
-Counted as yes, the estimate is 0.924 (healthcare 0.93, gun-policy 0.96, Texas civil-rights 0.79). Whether to count them is the operator's call.
+Counted as yes, the estimate is 0.924 (healthcare 0.93, gun-policy 0.96, Texas civil-rights 0.79). **Ruling (Chris Andrews, 2026-12-01): count them as right** — a tag that follows an adopted coding rule is correct even where the judge, who never saw the rules, said no.
 
 ## Clear misses
 
