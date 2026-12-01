@@ -53,7 +53,9 @@
   "search_note": "Maine sponsorships for 2017 to 2026 and House and Senate floor votes on the bill and on its Majority report for the 128th to 132nd Legislature come from the bill data on disk, checked against the Legislature's own roll-call PDFs or its Legislative Record: skip the Legislature's roll-call lists and PDFs and the Record, and add the place \"sponsor list: covered by bulk bill data\". A vote the fetch could not read is named in the bill's report; search those as usual. Never open a /LawMakerWeb page (robots.txt). Spend the search on their own words (statements, campaign pages, newsletters, floor remarks, interviews, questionnaires). If any page returns 403, 429, an empty page or a bot check, record it as blocked and move on: do not retry it with a different user agent, headers or tool.",
   "bill_table_note": "- Maine bills are Legislative Documents (LD) numbered through the whole two-year Legislature; the paper number (HP, SP) names the chamber a bill starts in.\n- Floor votes kept: enactment, passage to be engrossed, final passage, a veto vote, and the vote to accept the Majority report. A Yea to accept the Majority Ought Not to Pass report is a vote against the bill (the finding carries against_bill). Minority and lettered reports and other motions are skipped.\n- Texts: the marks for new and deleted words were not checked.",
   "fill_quotes": {
-    "label_strips": []
+    "label_strips": [
+      "^\\s*(?:CA-[A-Z]+|AA|PL)\\b[^:]{0,160}:\\s*"
+    ]
   },
   "quirks": [
     "robots.txt on legislature.maine.gov disallows /LawMakerWeb and /legis/LawMakerWeb only; the roll-call lists and PDFs are on allowed paths. robots.txt on www.mainelegislature.org disallows /LawMakerWeb and blocks several named AI crawlers entirely; the verifier's user agent is not among them, and the texts (/legis/bills/getPDF.asp) are on an allowed path.",
@@ -68,5 +70,9 @@
     "Earlier Legislatures' senators pages were read from Internet Archive copies (web.archive.org, the raw \"id_\" form), two per Legislature where they exist, and merged; every source is listed beside its list.",
     "The 130th Senate PDFs print \"130th LEGISLATURE\" and \"MOTION: ENACTMENT\" in capitals, store a pair's star apart from its P, and name the presiding officer \"Mr. President\"; the 129th spells the session out (\"First Regular Session\"), curls the amendment's quotes (Committee Amendment “A”), and may write \"Excused.\" or an initial in the footer (\"Senator Sanborn L. excused.\"). A 130th House veto vote prints \"ROLL CALL NO. 448V\". The 128th's Senate list is typed by hand (\"Roll Call Number 299\", \"Roll Call number 322\", \"Roll Call Number #676\") with two links broken (\"rhttp://legislature...\"). Open States' 2026-11 extract double-encodes one name (\"CasÃ¡s\"); the roster builder puts it back.",
     "lldc.mainelegislature.org (the Law and Legislative Reference Library's digital library) has no robots.txt (2026-11-22) and serves plain directory listings. The Legislative Record's day files are named LegRec_<day>_HD_pH<first>-<last>.pdf and LegRec_<day>_SD_pS<first>-<last>.pdf; the 130th's later Senate files drop the S (LegRec_2022-04-07_SD_p1785-1817.pdf) and some page numbers run to three digits (pS724-0764). Each volume's indexes and appendices (LegRec128vHD_..._RollCallNumberIndex.pdf) sit in the same folder and are passed over. The title page stores its date in pieces on some days (\"January 5 , 202 2\"). The House Record prints shared surnames with an initial after a space (\"Austin B\", \"Pierce T\"); the Senate prints a vacancy by listing fewer senators (34 on 2022-04-07, the Hancock seat Senator Luchini left), prints \"None\" for an empty list, and misprints \"GUREIN\" for Guerin on 130th roll call 297. Its roll call 344 asks to accept the Majority \"OUGHT TO PASS AS AMENDMENT\" report."
+  ],
+  "seats": [
+    151,
+    35
   ]
 }

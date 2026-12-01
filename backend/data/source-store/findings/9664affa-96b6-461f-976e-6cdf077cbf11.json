@@ -1,0 +1,99 @@
+{
+  "politician_id": "9664affa-96b6-461f-976e-6cdf077cbf11",
+  "findings": [
+    {
+      "id": "01f6400b83c989e86682db04e60c0c2020bb9a70ea7d8ce35db0aaf506f8dfba",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=1009&snum=132",
+      "date": "2026-04-09",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-1009-2025",
+      "act": "yea",
+      "motion": "House ACC MAJ OUGHT NOT TO PASS REP",
+      "against_bill": true,
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "ME House, House ACC MAJ OUGHT NOT TO PASS REP, 2026-04-09: yea (tally 66–81); census gate: none. A Yea on this motion is a vote against the bill.",
+      "subjects": [
+        "restoring firearm rights 10 years after sentence for some felonies",
+        "hunting-licence bar lifted on restoration"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Maine) (gun-policy Stage 5, Maine); operative text read by a Sonnet fill agent from the official Maine text (Introduced, official copy, https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=HP0656&item=1&snum=132; sha256 dcc49efa41447e66bfbfc01a6d3a955e60ae998950478158b02a0be3d886a0de)",
+        "fetched_at": "2026-12-01T20:53:42.175823Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/ME-LD-1009-2025.introduced.pdf",
+          "sha256": "dcc49efa41447e66bfbfc01a6d3a955e60ae998950478158b02a0be3d886a0de"
+        }
+      }
+    },
+    {
+      "id": "0da9620e7492e2f7b77cba255a1af6ac920a71dcebcd353aa7a25fdecaf8bfab",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=1230&snum=132",
+      "date": "2026-04-09",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-1230-2025",
+      "act": "yea",
+      "motion": "House ACC MAJ OUGHT NOT TO PASS REP",
+      "against_bill": true,
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "ME House, House ACC MAJ OUGHT NOT TO PASS REP, 2026-04-09: yea (tally 76–72); census gate: none. A Yea on this motion is a vote against the bill.",
+      "subjects": [
+        "repeal of the 72-hour waiting period for gun purchases"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Maine) (gun-policy Stage 5, Maine); operative text read by a Sonnet fill agent from the official Maine text (Introduced, official copy, https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=HP0805&item=1&snum=132; sha256 6e52760c23238a16d1c4be6b5668d9036015a64b591a90f1119890767b7b0fb8)",
+        "fetched_at": "2026-12-01T20:53:42.175823Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/ME-LD-1230-2025.introduced.pdf",
+          "sha256": "6e52760c23238a16d1c4be6b5668d9036015a64b591a90f1119890767b7b0fb8"
+        }
+      }
+    },
+    {
+      "id": "2b425b9639afdf9fdbc871c95b79d4c9ac98eb477567bae1846e63c217f8dee8",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=1821&snum=132",
+      "date": "2026-04-09",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-1821-2025",
+      "act": "nay",
+      "motion": "House ACC MAJ OUGHT NOT TO PASS REP",
+      "against_bill": true,
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "ME House, House ACC MAJ OUGHT NOT TO PASS REP, 2026-04-09: nay (tally 85–63); census gate: none. A Yea on this motion is a vote against the bill.",
+      "subjects": [
+        "security, vetting and training rules for firearm dealers",
+        "dealer record, theft-reporting and warning-sign duties",
+        "civil fines for dealers who break the rules"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Maine) (gun-policy Stage 5, Maine); operative text read by a Sonnet fill agent from the official Maine text (Introduced, official copy, https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=HP1219&item=1&snum=132; sha256 8b4cd5fd3d5db822c34b8de2d6d05072e98c7f42f2a8d45fb3fb1d4992fb070a)",
+        "fetched_at": "2026-12-01T20:53:42.175823Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/ME-LD-1821-2025.introduced.pdf",
+          "sha256": "8b4cd5fd3d5db822c34b8de2d6d05072e98c7f42f2a8d45fb3fb1d4992fb070a"
+        }
+      }
+    }
+  ],
+  "searches": []
+}

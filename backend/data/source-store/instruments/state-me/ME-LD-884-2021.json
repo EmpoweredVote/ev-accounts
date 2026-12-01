@@ -1,0 +1,59 @@
+{
+  "id": "ME-LD-884-2021",
+  "scope": "state:me",
+  "title": "LD884 (130th Legislature (2021-2022)): An Act To Ban The Surveillance Of Firearm Purchases",
+  "urls": [
+    "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=884&snum=130",
+    "https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=SP0299&item=1&snum=130",
+    "https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=SP0299&item=2&snum=130"
+  ],
+  "version": "other",
+  "sponsors": [
+    {
+      "name": "Trey Stewart",
+      "role": "prime",
+      "version": "Open States sponsor list",
+      "politician_id": "9a76f4d8-61d0-4a4b-a5d2-cff71b608f05"
+    },
+    {
+      "name": "Jack Ducharme",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "dc6a829a-5501-4f63-9d34-fa5210b80fc2"
+    },
+    {
+      "name": "Richard A. Pickett",
+      "role": "co",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Jeff Timberlake",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "f6c4c795-fac0-4b57-8b6e-0ae57515f941"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "multi",
+      "other_topics": [
+        "surveillance-technology: AA Sec. 1 (25 MRSA §1510) — limits what surveillance video and data the State Police fusion center may keep"
+      ]
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "Open States bulk data (Maine) (gun-policy Stage 5, Maine); operative text read by a Sonnet fill agent from the official Maine text (Introduced, official copy, https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=SP0299&item=1&snum=130; sha256 3bf4a348490f2590905835d2240c6275e062ad3f9f1db481488669a2fc1c9c82)",
+    "fetched_at": "2026-12-01T20:53:42.175823Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/ME-LD-884-2021.introduced.pdf",
+      "sha256": "3bf4a348490f2590905835d2240c6275e062ad3f9f1db481488669a2fc1c9c82"
+    },
+    "note": "Quoted from the Majority Committee Amendment (130LR0313(02), filing no. blank, in the Adopted Amendments file), which replaces the bill; the bill as printed (Sec. 1, 25 MRSA §1509-B) barred the Department of Public Safety from retaining any firearm-purchase data from its terrorism and crime information activity. Status 3 (no chaptered law saved; no votes saved), so enactment is not confirmed."
+  },
+  "operative_text": "AA Sec. 1 (25 MRSA §1510): Except as necessary for the purposes of investigating suspected criminal activity or terrorism, administering civil, criminal or juvenile justice pursuant to Title 16, chapter 9 or protecting a person's health and welfare under Title 34-B, chapter 3, subchapter 4, article 3, the State Police may not collect in its records any surveillance video, information or data concerning lawful firearm purchases obtained by the Maine Information and Analysis Center created by executive order of the Governor issued December 8, 2006."
+}
