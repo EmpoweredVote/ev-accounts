@@ -47,6 +47,16 @@ function world(draftFiles: Record<string, unknown>) {
 const lines = (p: string) => (existsSync(p) ? readFileSync(p, 'utf8').split('\n').filter(Boolean).map((l) => JSON.parse(l)) : []);
 
 describe('assemble', () => {
+  it('refuses a bill described with no stored text, and accepts it once the bill has a reading (Ruling 8)', () => {
+    const d = draft(1, ['Voted for a bill to ban bump stocks.'], [[fid(1)]]);
+    const w = world({ '1.json': [d] });
+    w.run();
+    expect(lines(join(w.batchDir, 'lint-refused.jsonl'))[0].problems.join(' ')).toMatch(/describes PA-HB-1-2024, but no text of that bill is stored/);
+    writeFileSync(join(w.batchDir, '..', '..', 'subjects.json'), JSON.stringify({ 'PA-HB-1-2024': ['bans bump stocks'] }));
+    w.run();
+    expect(lines(join(w.batchDir, 'lint-refused.jsonl'))).toEqual([]);
+  });
+
   it('a clean draft gets a summary and a checker file; a linted-out draft gets neither', () => {
     const bad = draft(2, ['Voted for a bill.', 'Voted with the Republican caucus.'], [[fid(1)], [fid(2)]]);
     const { batchDir, run } = world({ '1.json': [draft(1), bad] });

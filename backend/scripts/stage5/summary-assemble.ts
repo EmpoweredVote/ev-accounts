@@ -64,6 +64,10 @@ export function assemble(o: { profile: Profile; batch: string; store?: string })
   const refuse = (file: string, d: { politician_id?: unknown; topic_key?: unknown } | null, problems: string[]) =>
     refused.push({ politician_id: typeof d?.politician_id === 'string' ? d.politician_id : null, topic_key: typeof d?.topic_key === 'string' ? d.topic_key : null, file, problems });
 
+  // Ruling 8 (2026-12-01): a bill may be described only from its stored text or its reading in subjects.json.
+  const index = existsSync(join(store, 'instruments')) ? instrumentIndex(store) : new Map<string, string>();
+  const subjects = readBillSubjects(profile.stage5);
+  const hasBillText = (id: string) => !!subjects.get(id)?.length || !!instrumentTexts(store, index, [id]).get(id)?.operative_text?.trim();
   const clean = new Map<string, { draft: SummaryDraft; text: string; sources: string[]; sha256: string; cites: string[][]; sentences: string[]; findings: Finding[]; code: CodeRecord }>();
   const rewritten = new Set<string>();
   const replaced: string[] = [];
@@ -98,7 +102,7 @@ export function assemble(o: { profile: Profile; batch: string; store?: string })
       if (!code.success) { refuse(file, draft, ['code file unreadable: does not match the code schema']); continue; }
       const codeRecord = readCodeRecord(codePath);
       if ('error' in codeRecord) { refuse(file, draft, [`code file unreadable: ${codeRecord.error}`]); continue; }
-      const problems = lintSummary(draft, { findings, code: code.data, sides: profile.sides ?? '' });
+      const problems = lintSummary(draft, { findings, code: code.data, sides: profile.sides ?? '', hasBillText });
       if (problems.length) { refuse(file, draft, problems); continue; }
       const built = buildSummary(draft, findings);
       if (rewrite && clean.has(draft.politician_id)) replaced.push(draft.politician_id);
@@ -109,8 +113,6 @@ export function assemble(o: { profile: Profile; batch: string; store?: string })
   // Render the checker prompts; a summary whose prompt cannot be built is refused, never half-written.
   const ids = [...clean.keys()].sort();
   // The checker sees each bill's title and capped text, as the writer did; without them every bill description reads as unsupported.
-  const index = existsSync(join(store, 'instruments')) ? instrumentIndex(store) : new Map<string, string>();
-  const subjects = readBillSubjects(profile.stage5);
   const lines: string[] = [];
   const prompts: { file: string; text: string }[] = [];
   for (const id of ids) {
