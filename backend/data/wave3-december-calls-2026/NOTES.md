@@ -252,6 +252,65 @@ CERTIFIABLE.** Its own header says so: *"every one of the 72 is `result_certaint
 none is `certified` yet."* Upgrading them, with the SOV as `result_source`, is part of this pass
 and not a separate errand.
 
+## `CC_0560` — the Norwalk-La Mirada chain, and it turned out to be one link
+
+Applied 2026-12-01. **Mark Copland seated in Trustee Area 5 at 2026-12-11**, closing Narcis
+Brasov's term at 12-10, and his cancelled-election candidacy linked to his person row.
+
+🟢 **THE CHAIN CLOSED ITSELF FROM THE OTHER END WHILE WE WERE WORKING.** This seat was held back
+from `CC_0557` because seating Copland in Area 5 obliges a file to close Area 6 the day before,
+and in November Area 6's own contested race had no recorded result — closing it would have left
+the district with no active holder and no vacant office, verbatim `DEAD_GEOGRAPHY`, the
+`CC_0434` mistake. But Area 6 was one of the 60: `CC_0558` recorded it from the certified count
+(Malaika Ware won, Christopher Staples lost) and `CC_0559` seated her, closing Copland's
+provisional term at 12-10 as part of that wave. ▶ **So the three-step chain became one step**, and
+what was left was the half that could never have been done first.
+
+⚠ **BETWEEN THOSE TWO FILES COPLAND HELD NOTHING FROM 2026-12-11**, which is a real gap and the
+reason this one should not have waited: his Area 6 term ended because Area 6 elected somebody else.
+
+🔴 **P6 IS THE GATE THIS FILE EXISTS FOR AND IT READS PRODUCTION, NOT THE HEADER.** Both arms:
+Copland's Area 6 term must already end 2026-12-10, **and** Area 6 must already carry an elected
+successor at 12-11. A header's account of what two earlier files did is not evidence that they did
+it.
+
+🔴 **NO RESULT IS RECORDED.** The election was cancelled for insufficiency — the county's final
+canceled list names *Norwalk-La Mirada (Trustee Area 5)* — so `result` stays NULL, as on
+`CC_0557`'s twelve, and V5 asserts it still is after the write. P3 turns the Educ. Code 5328 limb
+into a gate: one nominee, one seat, so the statute seats him and no board act exists to look for.
+
+### Ten controls, nine gates
+
+A → P6 (no successor in Area 6) · B → P6 (Area 6 term ends on the wrong day) · C → P1 · D → P2
+(a result on a cancelled election) · E → P3 (the board-appoints limb) · F → P5 · G → V2 · H → V3
+· I → V6 · J → V1.
+
+🔴 **TWO OF THEM ARE SHAPED BY FAULTS THIS WAVE ALREADY PAID FOR.** **D** sets `result_source`
+along with `result`, because `race_candidates_result_needs_source` would otherwise reject the
+tamper itself and report a constraint instead of the gate — `CC_0559`'s unparsed green reds. And
+**B** closes Copland's Area 6 term EARLY rather than late, because closing it late would overlap
+Ware's term and die on `office_terms_no_overlap`, testing the constraint and not this file.
+
+🟢 **H IS THE REGRESSION ITSELF, ON A SEAT THE FILE NEVER TOUCHES**: it empties Trustee Area 3
+after the write, which no pre-flight looks at and neither V1 nor V2 covers, so only V3's
+whole-board check can see it. V3 asks that **all seven** areas be covered by exactly one term on
+the handover day — not six, not eight.
+
+⚠ **Gates with no control of their own**: P4 (the date is read from `office_swearing_in`), P7
+(Copland holding a second seat — unreachable without inventing a term that the overlap constraint
+would reject), P8, V4 and V5. P7 and P8 are shadowed: any tamper that would reach them trips an
+earlier gate or the constraint first.
+
+### After applying
+
+| | |
+|---|---|
+| the board | **seven of seven** areas covered by exactly one term on 2026-12-11 |
+| `check:reachability` | DEAD_GEOGRAPHY **17** against a baseline of 18 — unchanged, still below |
+| `check:seating` | OK, `office_next_term` agrees on 2,106 offices with a pending handover |
+| `check:incumbency` | drift rows 0 |
+| `is_vacant` | 68, unmoved |
+
 ## THE TWO MIGRATIONS — `CC_0558` (results) and `CC_0559` (seating)
 
 Written, dry-run green against production, controlled, **unapplied**.
