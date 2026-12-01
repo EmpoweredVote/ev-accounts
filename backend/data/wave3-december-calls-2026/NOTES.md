@@ -562,3 +562,83 @@ and there is no short term hiding in it.
 5. **Lynwood** when it settles.
 6. 🔴 **Still owed and dated from `CC_0456`: clear the six `is_vacant` flags on 2026-12-11.**
    Four of the offices in the table above are also flagged vacant and will need the same act.
+
+## KERN, 2026-11-30 — two of the five cross-county contests are settled
+
+`CC_0563`. Written, dry-run green against production, 15 controls on 15 gates, **unapplied**.
+Evidence: `kern-2026-11-30.json`, `raw/kern-results-app-2026-11-30.html`, `controls563.mjs`.
+
+| | |
+|---|---|
+| Antelope Valley CCD TA 2 | Ortega **10,756** (LA 8,162 + Kern 2,594) · Chelette 10,641 — margin **115** |
+| AV Joint Union HS TA 1 | Berk **12,239** (LA 12,220 + Kern 19) · Williams 12,141 — margin **98** |
+| neither leader changed | the LA-only margins were 49 and 102 |
+
+🟢 **KERN CERTIFIED ON 2026-11-30**, three days inside the E+30 deadline — Certification of the
+County Clerk/Registrar of Voters of the Results of the Canvass, signed by Aimee X. Espinoza under
+Elections Code § 15300 et seq. Its unprocessed-ballot report, Final Report Date November 30, reads
+**zero in every category** including challenged-and-left-to-cure, over 238,496 processed ballots.
+So both counties have now certified and the hold on these two is over.
+
+🔴 **KERN LEADS THE OTHER WAY IN TRUSTEE AREA 1.** Williams takes Kern's 2-precinct sliver 23–19,
+which NARROWS Berk's lead from 102 to 98 instead of widening it. That is the case the hold existed
+for, and it is why "the other county is tiny" is not a reason to call a contest early.
+
+🔴🔴 **DO NOT SUM `certified-2026-11-27.json` WITH KERN.** That file holds LA's per-PRECINCT SOV,
+which is short by design, and for these two contests it reads Ortega 8,155 / Chelette 8,098 and
+Berk 12,189 / Williams 12,102 — 7 to 31 votes light. The county totals are what a cross-county sum
+needs. ▶ **It changes no outcome and that is measured, not asserted**: on the redacted figures the
+margins are 123 and 83 and the same two candidates lead. The answer survives either LA reading.
+
+### How Kern was read, and what blocked it
+
+🔴 **AKAMAI 403s `curl` ON `www.kernvote.com` EVEN WITH THE WHOLE BROWSER HEADER SET** — all of
+`Accept`, `Accept-Language`, the three `sec-ch-ua`, the four `Sec-Fetch-*` and
+`Upgrade-Insecure-Requests`. That is a TLS-fingerprint rejection, so Playwright is the right
+escalation and not a thin-request shortcut. ⚠ **The 403 covers the FILES too**, which is the
+inverse of the usual case: the SOV PDF came back as a **408-byte HTML error body**, and a reader
+checking only `size_download` would have saved it as a PDF. The magic bytes were checked.
+🟢 **`electionsapps.kerncounty.com` IS A DIFFERENT HOST AND IS NOT BEHIND AKAMAI** — plain `curl`
+returns the whole 218 KB results page, which gave a second, independent mechanical read.
+
+⚠ **A GREP FOR THE TIMESTAMP FOUND NOTHING AND THE TIMESTAMP WAS THERE.** `Official Final Results
+as of 11/30/2026 11:17:54 AM` is split across three tags, so a search for the whole phrase in the
+raw HTML returns a false absence. Strip the tags first, then search.
+
+🔴 **THE CERTIFICATE PAGE HAS NO TEXT LAYER AND AN EXTRACTOR RETURNS `[]` FOR IT.** Page 52 is a
+scan. The same extractor on page 6 returns 39 clean rows — that positive control is the only thing
+separating "this page is an image" from "my reader is broken". The page was rendered at scale 2.0
+and read as a picture.
+
+🟢 **THE PDF WAS BOUNDED BY ITS OWN OUTLINE, NOT BY A GUESS.** 1,261 pages; the 14-entry outline
+names the Summary Report (6), the Clerk's Certificate (52) and the rest, and a scan of every page
+from 151 to 1261 found each contest on exactly ONE page (452 and 496) — so there is no second
+tabulation of either contest to sum by mistake.
+
+### What closes the arithmetic
+
+- Kern's percentages match its own counts: 2594/5122 = 50.64%, 23/42 = 54.76%.
+- votes + undervotes + overvotes = ballots cast: 5,122+950+2 = 6,074 and 42+24+0 = 66.
+- The Summary Report (generated 11:16:42) and the per-district SOV (generated **13:14:43**, a
+  different run) agree: 2,079+449 = 2,528 and 2,136+458 = 2,594; 22+1 = 23 and 18+1 = 19.
+- Kern prints the **same two candidates** as LA in both contests — which is the detector that the
+  right contest was matched at all.
+- ⚠ Both contests carry Kern's **"Insufficient Turnout to Protect Voter Privacy"** marker. It
+  suppresses the PRECINCT breakdown and withholds no votes; the totals agree across both reports.
+
+### The gate found something nobody was looking for
+
+🟢 **CHARLES HUGHES DID NOT "FAIL TO RUN" — HE WON AN ASSEMBLY SEAT.** The incumbency guard put
+**three** race rows in scope rather than the two arrivals, and the third was the sitting TA 1
+trustee against an `Assembly Member` race. Read rather than assumed, because a race row on a
+different office is also what a namesake merge looks like: the same politician row **won**
+California's 2026-11-03 Assembly race and another wave has already seated him from 2026-12-07.
+⚠ **He therefore holds two offices for four days**, 12-07 to 12-10, because the board's statutory
+handover is 12-11. That is left alone: shortening it would assert a resignation nobody has shown
+us, and it changes nothing about who won.
+
+### Still held after this file
+
+**Las Virgenes Unified** (Ventura), **Rowland Unified TA 5** (Orange), **Wrightwood CSD** (San
+Bernardino — the state says COMPLETED while the county's own page still reads "Final Unofficial …
+Summary Report #5"), and **Lynwood Unified** (two votes, a recount candidate).
