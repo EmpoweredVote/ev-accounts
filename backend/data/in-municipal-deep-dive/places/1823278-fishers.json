@@ -5,7 +5,6 @@
   "state": "IN",
   "read": "2026-12-02",
   "website": "https://fishersin.gov",
-
   "class": {
     "is": "city",
     "census_label_was": "TOWN OF FISHERS at http://www.fishers.in.us/ (seeding-queue.json, census_name_class_UNRELIABLE)",
@@ -13,14 +12,12 @@
     "shape": "Separately elected Mayor, nine-member City Council, elected City Clerk, and a Controller APPOINTED BY THE MAYOR. The City Court judge is elected. This is the second-class-city shape PROGRAM.md describes, confirmed from the ordinance rather than carried over from another city.",
     "src": "ordinance"
   },
-
   "access": {
     "method": "Playwright (Chromium) for fishersin.gov; plain node fetch and curl for hamiltoncounty.in.gov and secure2.hamiltoncounty.in.gov.",
     "waf": "fishersin.gov sits behind a Cloudflare JS interstitial ('Just a moment...'). node fetch carrying the full browser header set got HTTP 403. curl with that same header set got 200 once and 403 on every later attempt, so the 200 was not reproducible and was not relied on. This is the JS-challenge case, which is what Playwright is for (CLAUDE.md: Playwright answers a TLS-fingerprint or JS challenge, not a thin request). Sub-pages were then read with same-origin fetch() inside the browser context, which carries the clearance cookie.",
     "pdf": "The Hamilton County office-detail PDFs were read BY COORDINATES, never by stream order. Three things had to be handled, and two of them produced wrong readings first: (1) precinct rows are horizontal and cluster on y; (2) candidate names are ROTATED 90 degrees, one glyph per text item, so they cluster on x and read down the page — a y-clustering reader turns each name into dozens of one-letter rows and loses every column label; (3) A PAGE CAN HOLD TWO CONTESTS whose columns sit at the SAME x, so the page must first be cut into bands by the contest headings' own y. Without the band cut the reader concatenated two contests into one label, '(R)JohnP.Delucia(R)BradDereamer', and put a Democrat in the wrong district.",
     "reader": "A copy of backend/data/local-races-2026-audit/read-racine-pdf.mjs was used, with its hardcoded createRequire('C:/EV-Accounts/backend/package.json') repointed at this worktree. As written it resolves pdfjs-dist out of the MAIN checkout, which was on a detached HEAD."
   },
-
   "sources": {
     "council": "https://fishersin.gov/government/mayors-office/city-council/ (read 2026-12-02): \"Every four years, residents of Fishers elect a mayor, a nine-member city council, and a city clerk... Six councilors are elected to represent their districts and three are elected 'at-large'... The City Council elects a council president and vice-president each year.\" Lists all nine by name and district.",
     "council_bios": "https://fishersin.gov/government/mayors-office/city-council/<slug>/ — one page per councillor, each repeating that member's district in its heading. Read 2026-12-02 as an independent second reading of the roster.",
@@ -34,9 +31,7 @@
     "enr2014": "https://secure2.hamiltoncounty.in.gov/Elections/2014G/results/ElectionSummary.htm — \"Hamilton County, Indiana 2014 General Election\", the reorganisation election that chose Fishers' first city officials for the one-year terms beginning 2015-01-01.",
     "enr2011": "https://secure2.hamiltoncounty.in.gov/Elections/2011G/results/ElectionSummary.htm — \"2011 Municipal General Election\". Holds \"Fishers Town Court Judge: Daniel E. Henke (R) 3,151 / Eric J. Benner (I) 1,572\" and \"Fishers Town Council District 4: John W. Weingardt (R) 3,564\"."
   },
-
   "roster_is_current_because": "Two independent readings of the city's own site agree on all nine council seats and their districts: the City Council roster page, and the nine separate per-councillor bio pages. Every one of the twelve holders is also the winner of that seat's contest at the 2023 municipal general election (terms from 2024-01-01), read from the county's certified office detail report. Indiana municipal elections are odd-year on four-year terms (IC 3-10-6-5), so no election has been held for any of these seats since, and the next is November 2027.",
-
   "discrepancies": [
     {
       "what": "Council president and vice-president disagree between the roster page and the bio pages.",
@@ -46,7 +41,6 @@
       "resolution": "Left unresolved deliberately. No office row is created for either role and no claim about who holds them is recorded."
     }
   ],
-
   "term_dates": {
     "cycle": "Indiana municipal elections are odd-year on a four-year term (IC 3-10-6-5): 2015, 2019, 2023, next November 2027. Terms begin at noon on January 1 after the election; this repo's convention closes the previous cycle on December 31, so starts are written as January 1.",
     "term_start_is_the_tenure": "term_start is when this person began holding THIS seat continuously, not when the current four-year term began. Every start below was traced back election by election through 2023, 2019, 2015 and the 2014 reorganisation election, and is the earliest election after which the holder served without a break. Three of the twelve start in 2024 and one in 2016 precisely because the chain breaks there.",
@@ -54,7 +48,6 @@
     "no_successors": "No successor rows are seeded. The next municipal election is November 2027.",
     "sb355_hb1055": "PROGRAM.md flags that bills to move Indiana municipalities to even-year elections (SB 355 of 2025, HB 1055 of 2026) were not confirmed enacted. Nothing here depends on that: every date below is read from a past certified result, not projected from the 2027 cycle."
   },
-
   "seats": [
     {
       "kind": "mayor",
@@ -70,7 +63,9 @@
       "kind": "clerk",
       "title": "City Clerk",
       "holder": "Jennifer Kehl",
-      "alt": ["Jennifer L. Kehl"],
+      "alt": [
+        "Jennifer L. Kehl"
+      ],
       "term_start": "2015-01-01",
       "start_precision": "day",
       "src": "clerk",
@@ -81,7 +76,9 @@
       "kind": "judge",
       "title": "Judge of the Fishers City Court",
       "holder": "Dan Henke",
-      "alt": ["Daniel E. Henke"],
+      "alt": [
+        "Daniel E. Henke"
+      ],
       "term_start": "2015-01-01",
       "start_precision": "day",
       "src": "court",
@@ -121,7 +118,9 @@
       "kind": "council",
       "district": "South Central District (4)",
       "holder": "John Weingardt",
-      "alt": ["John W. Weingardt"],
+      "alt": [
+        "John W. Weingardt"
+      ],
       "term_start": "2015-01-01",
       "start_precision": "day",
       "src": "council",
@@ -142,7 +141,10 @@
       "kind": "council",
       "district": "North East District (6)",
       "holder": "Brad DeReamer",
-      "alt": ["Brad Dereamer", "Brad DeReamer"],
+      "alt": [
+        "Brad Dereamer",
+        "Brad DeReamer"
+      ],
       "term_start": "2016-01-01",
       "start_precision": "day",
       "src": "council",
@@ -177,18 +179,44 @@
       "chain": "First won in 2023 (9,860, third of five candidates for three seats). The third at-large seat was held by Jocelyn Vare from 2020 (4,950 in 2019, third of four) and by Rich Block from 2015 (he won 2014 and 2015 and finished fourth in 2019 with 4,390)."
     }
   ],
-
   "not_seeded": [
-    { "what": "City Controller", "why": "Appointed by the Mayor under IC 36-4-9-6 (ordinance, CITY CONTROLLER). Not an elected office. This is the half of the second-class-city shape that is appointed, and the reason the city has an elected Clerk rather than an elected Clerk-Treasurer." },
-    { "what": "Deputy Mayor (Elliott Hultgren)", "why": "Appointed. The ordinance treats the deputy mayor as a position the city may establish, not a seat on a ballot." },
-    { "what": "Council President and Vice-President", "why": "Elected annually by the council from among its own members (ordinance 30.04(A)). Creating an office for either would be the Maine failure — a 'Mayor' that is really a rotating chair, whose phantom office eats a council seat." },
-    { "what": "School boards", "why": "Out of scope by operator ruling 2 (2026-12-02): separate governments on boundaries that rarely match city limits, and their own programme." }
+    {
+      "what": "City Controller",
+      "why": "Appointed by the Mayor under IC 36-4-9-6 (ordinance, CITY CONTROLLER). Not an elected office. This is the half of the second-class-city shape that is appointed, and the reason the city has an elected Clerk rather than an elected Clerk-Treasurer."
+    },
+    {
+      "what": "Deputy Mayor (Elliott Hultgren)",
+      "why": "Appointed. The ordinance treats the deputy mayor as a position the city may establish, not a seat on a ballot."
+    },
+    {
+      "what": "Council President and Vice-President",
+      "why": "Elected annually by the council from among its own members (ordinance 30.04(A)). Creating an office for either would be the Maine failure — a 'Mayor' that is really a rotating chair, whose phantom office eats a council seat."
+    },
+    {
+      "what": "School boards",
+      "why": "Out of scope by operator ruling 2 (2026-12-02): separate governments on boundaries that rarely match city limits, and their own programme."
+    }
   ],
-
   "db_notes": {
     "government_row": "No essentials.governments row exists at geo_id 1823278 (measured 2026-12-02). Hamilton County is seeded at 18057 with 17 chambers and 19 offices.",
     "existing_people": "One of the twelve already exists: Cecilia Coble, id 2b98ac9e-f6b7-4826-8ee3-e5f416f8761c, source 'indiana_discovery', created 2026-05-22, is_active = false. The row is an empty shell — no party, urls, bio_text, photo, office_id, slug or external_id, and no office_terms, race_candidates, politician_answers or politician_context rows. It is to be adopted rather than duplicated (ONE ROW PER PERSON), and the migration header must record that it carried nothing but the name, so that the adoption can be re-judged later. The other eleven return no row, checked on full_name AND on (first_name, last_name) separately, because the duplicate-name guard keys on the pair and an identically-named row split differently is invisible to it.",
     "namesake_checked": "David Henke (id fde9c8e9-da8c-43be-958d-38560f5a7393), an Elkhart city councillor seeded by CA_0417, is a different person from Daniel E. Henke of Fishers. Not reused.",
     "party": "Not recorded for anyone. A null party is finished work here: no one-party primary makes party load-bearing for these races."
+  },
+  "headshots": {
+    "migration": "CC_0578, applied 2026-12-02",
+    "sourced": 11,
+    "not_found": 1,
+    "storage": "Uploaded to our own bucket as <politician_id>-headshot.jpg; nothing is hotlinked. Each file was re-fetched from the public URL actually stored and its sha256 compared with the local render - the upload's own 200 is not evidence of what is served. All 11 matched.",
+    "render": "Production crop is 4:5, 600x750, Lanczos, q90. The council portraits are square 4200x4200 studio files, so the crop trims width only and keeps the source's own vertical framing (eyes at 31-34%). Scales run x0.18 to x0.94 - every one a downscale, nothing enlarged.",
+    "checks": "All 11 upright at YuNet confidence 0.92-0.95 (bar 0.80), exactly one face each (no group photos), EXIF orientation applied on open. Looked at as a montage with names underneath before the contact sheet was published: no seals, maps, yard signs, circular mattes, text overlays or clipped crowns.",
+    "licence": {
+      "press_use": "Scott Fadness only. His portrait is MSF Headshot.jpg from https://fishersin.gov/media/media-toolkit/, a page addressed to reporters that offers 'Mayor's Office Headshots' for download. The folder holds only the Mayor and the Deputy Mayor, which is why no one else can borrow this reading.",
+      "unknown": "The other ten. Only FEDERAL US government work is public domain; a city's is not, fishersin.gov publishes no photo policy, and its footer reads 'Copyright 2026 Fishers, IN. All rights reserved.' - a positive reservation rather than silence. Recorded unknown rather than a guessed press_use, because an unknown is findable by the missing-provenance query and a confident wrong licence is not."
+    },
+    "identity_check": "The City Clerk's file is TOF_Swearingin-81.jpg, an event frame number that names nobody - the off-by-one class. Resolved independently rather than assumed from the page it sits on: Current Publishing's article on her re-election bid carries CIF-COM-0228-Kehl-photo-351x413.jpg and it is THE SAME PHOTOGRAPH (same pose, flag, necklace, jacket). An unrelated outlet filing that frame under her surname is what makes it hers. That newspaper file is evidence only and is not stored.",
+    "blank_by_decision": "Dan Henke, Judge of the Fishers City Court. The court's own page names him and carries no portrait, no official photograph is published anywhere, and his attorney listing records 'No Photo'. The only remaining routes are social platforms, which are out of policy. A blank seat is the correct outcome.",
+    "third_column": "essentials.race_candidates.photo_url outranks both sides on election and ballot pages, but all twelve of these people carry ZERO race_candidates rows, so there is nothing to set. CC_0578's post-verify asserts that is still true.",
+    "verified_live": "essentials.empowered.vote for 1 Municipal Drive renders the Fishers cards with the portraits decoded at 600x750 and the correct name in each alt attribute. Henke's card correctly shows no image."
   }
 }

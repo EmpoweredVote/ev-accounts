@@ -166,7 +166,18 @@ migration that touches offices, terms or politicians.
 4. **Allocate a slot** — `npm run steward -- slot CC --purpose "..."`. Never count.
 5. **Generate, dry-run, tamper, apply.** One migration per file. Gate on the discriminating
    field, not on counts. Watch each control go red, on a *different* gate each time.
-6. **`steward release`** when the PR is merged.
+6. **Headshots, in the same pass.** The officials are on the place's own site already, so source
+   them while it is open rather than leaving a second sweep for later. The contract is in
+   `.claude/skills/find-headshots` and the seven rules in memory; the three that decide most of it:
+   approval is **one contact-sheet artifact**, never a dialog per person; the **licence is read,
+   never inferred from the host** (only FEDERAL work is public domain, so a city's portraits are
+   `unknown` unless a press page says otherwise); and **write BOTH** `photo_custom_url` and the
+   `type='default'` image row, then read the rendered `<img>`.
+   ⚠ A filename that names an event rather than a person (`TOF_Swearingin-81.jpg`) is the
+   off-by-one class: resolve it against an independent source before seating it.
+   🟢 Check the city's **media or press page first** — Fishers publishes a Media Toolkit offering
+   the Mayor's headshot to reporters, which is a real licence for that one row.
+7. **`steward release`** when the PR is merged.
 
 ### What a seeded place must have
 
