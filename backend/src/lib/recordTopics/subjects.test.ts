@@ -120,26 +120,24 @@ describe('deriveFromSubjectMap (federal)', () => {
 });
 
 describe('composeRecordTags (read path)', () => {
-  const row = (key: string | null, category: string, topic_ids: string[] = [], topic_categories: string[] = []) =>
-    ({ key, label: key ?? category, category, topic_ids, topic_categories });
+  const row = (key: string | null, category: string) => ({ key, label: key ?? category, category });
 
-  it('topic_tags: topics pointing at the subjects, then categories of unmapped subjects and Other boxes not covered', () => {
+  it('maps each subject row, an Other box included, and no longer derives topic_tags', () => {
     const r = composeRecordTags(false, [
-      row('healthcare', HEALTH, ['t-health'], [HEALTH]),
-      row('public-health', HEALTH),               // no topic points at it; its category is covered by t-health
-      row('unions-and-collective-bargaining', ECON), // no topic: falls back to its category
-      row(null, 'Judicial & Legal'),              // an Other box
+      row('healthcare', HEALTH),
+      row('unions-and-collective-bargaining', ECON),
+      row(null, 'Judicial & Legal'),
     ]);
-    expect(r.topics).toEqual(['t-health', ECON, 'Judicial & Legal']);
-    expect(r.subjects!.map((s) => s.key)).toEqual(['healthcare', 'public-health', 'unions-and-collective-bargaining', null]);
-  });
-  it('a subject two topics point at yields both topics once', () => {
-    const r = composeRecordTags(false, [row('voting-rights', 'Gov', ['t-b', 't-a'], ['Gov']), row('election-administration', 'Gov', ['t-b'], ['Gov'])]);
-    expect(r.topics).toEqual(['t-a', 't-b']);
+    expect(r).toEqual({ subjects: [
+      { key: 'healthcare', label: 'healthcare', category: HEALTH },
+      { key: 'unions-and-collective-bargaining', label: 'unions-and-collective-bargaining', category: ECON },
+      { key: null, label: 'Judicial & Legal', category: 'Judicial & Legal' },
+    ] });
+    expect('topics' in r).toBe(false);
   });
   it('ceremonial and empty', () => {
-    expect(composeRecordTags(true, [row('taxes', ECON, ['t'])])).toEqual({ topics: [], subjects: [] });
-    expect(composeRecordTags(false, [])).toEqual({ topics: [], subjects: [] });
+    expect(composeRecordTags(true, [row('taxes', ECON)])).toEqual({ subjects: [] });
+    expect(composeRecordTags(false, [])).toEqual({ subjects: [] });
   });
 });
 
