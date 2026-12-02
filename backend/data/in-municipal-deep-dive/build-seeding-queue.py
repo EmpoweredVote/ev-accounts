@@ -32,6 +32,7 @@ SEEDED = {
     # Indiana municipal deep dive, place 1 (CC_0577, applied 2026-12-02): mayor, nine councillors,
     # city clerk and the elected city court judge, all twelve with dated terms.
     "1823278": "Fishers - CC_0577, the deep dive's first place",
+    "1854180": "Noblesville - CC_0579, deep dive place 2",
     "1836003": "Indianapolis - held as the CONSOLIDATED city-county at geo_id 18097",
 }
 
