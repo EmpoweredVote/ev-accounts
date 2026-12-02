@@ -1,20 +1,35 @@
-# Indiana county deep dive — status (2026-11-28)
+# Indiana county deep dive — status (2026-12-02)
 
-**89 of 92 counties have county officials.** 11 were seeded before this work; 78 were seeded on 2026-11-28 by
-CC_0537–CC_0545 and CC_0547 (CC_0546 merged one duplicate person). Every migration's own STATUS block lists what review
+**All 92 counties have county officials.** 11 were seeded before this work; 78 were seeded on 2026-11-28 by
+CC_0537–CC_0545 and CC_0547 (CC_0546 merged one duplicate person); the last 3 — Elkhart, Starke and Switzerland —
+on 2026-12-02 by CC_0574. Every migration's own STATUS block lists what review
 changed. Step 1, council district boundaries for every county (X0062), is in `scripts/load-indiana-wayeo-council-boundaries.ts`.
 
 Each county: today's holders checked against the county's own pages (prosecutors against IPAC's statewide list), and
-each seat's Nov 2026 winner queued from 2027-01-01 where it changes hands. After the run: `check:reachability` at
-baseline; `offices_missing_terms` 282 / 44 / **238** (unchanged baseline) — no office was created without a holder.
+each seat's Nov 2026 winner queued from 2027-01-01 where it changes hands. After the 2026-11-28 run:
+`check:reachability` at baseline; `offices_missing_terms` 282 / 44 / **238** (unchanged baseline) — no office was
+created without a holder. After CC_0574: 276 / 38 / **238**, the same baseline, 57 more offices all seated.
 
-## Blocked — not seeded (3)
+## Blocked — none. All 92 counties have county officials (CC_0574, 2026-12-02)
 
-| County | Why |
+The three counties below were recorded BLOCKED on 2026-11-28 and were seeded on 2026-12-02 by `CC_0574`:
+19 offices each, every one held. **Two of the three were never actually blocked — the host was wrong.**
+
+| County | What the block really was |
 |---|---|
-| Elkhart (18039) | elkhartcounty.com returns a Cloudflare block page to curl, Node and headless Chrome; the Internet Archive cannot capture it (HTTP 520) and holds 2026 copies only of the commissioners, treasurer and prosecutor pages |
-| Starke (18149) | starkecounty.in.gov and co.starke.in.us time out for every client |
-| Switzerland (18155) | switzerland-county.com returns a Cloudflare block page; the archive holds one 2026 image |
+| Starke (18149) | `starkecounty.in.gov` and `co.starke.in.us` do time out, because neither is the county's site. It is **`starke.in.gov`**, which answers HTTP 200 to the ordinary browser header set. |
+| Switzerland (18155) | `switzerland-county.com` does return a Cloudflare page, but the county does not publish there any more. It publishes on the state's own platform at **`in.gov/counties/switzerland/`**, HTTP 200. |
+| Elkhart (18039) | A real Cloudflare block, and still one: 403 to curl, to Node with the full browser header set, and to headless Chrome; `www.` answers ERR_TOO_MANY_REDIRECTS. It opens in a **real automated browser (Playwright) on the `/en/` path**. Once that page holds the challenge clearance, the remaining department pages can be read with same-origin `fetch()` from inside it, which is how all 17 seats were read in two calls. |
+
+▶ **Before recording a county BLOCKED, check that the host is the county's current one.** Two of three
+"blocks" here were a dead domain and a moved site. Indiana counties commonly publish at `<name>.in.gov` or
+under `in.gov/counties/<name>/`, and a search for the county's own commissioners page finds the live host.
+
+⚠ **Switzerland publishes no sheriff and no coroner department page.** Those two seats come from the county's
+own `ELECTED-OFFICIALS-2026.pdf`, which **must be read by coordinates** — `pdftotext -layout` drifts its office
+column against its name column and pairs "Judge" with the clerk, "Prosecutor" with a commissioner and "Sheriff"
+with a school-board member. Clustering the glyph runs by `y` and reading each row left-to-right by `x` recovers
+the table; the reading is controlled by the sixteen seats the department pages name independently.
 
 ## Seats left out ("omit": the office is not created) — 22
 
