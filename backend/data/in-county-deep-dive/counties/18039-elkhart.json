@@ -1,0 +1,37 @@
+{
+  "fips": "18039",
+  "county": "Elkhart",
+  "read": "2026-12-02",
+  "website": "https://elkhartcounty.com",
+  "sources": {
+    "access": "elkhartcounty.com sits behind Cloudflare and answers HTTP 403 (\"Attention Required!\") to curl, to Node fetch with the full browser header set, and to headless Chrome --dump-dom; www.elkhartcounty.com answers ERR_TOO_MANY_REDIRECTS. CC_0537-CC_0547 recorded it BLOCKED for that reason. It opens in a real automated browser (Playwright) on the /en/ path, which is how every page below was read on 2026-12-02; the remaining pages were then fetched same-origin from inside that page, which carries the challenge clearance.",
+    "commissioners": "elkhartcounty.com/en/government/elkhart-county-government-officials/elkhart-county-commissioners/: \"Bob Barnes Member, District 1 - representing townships of Concord and Washington\", \"Brad Rogers President, District 2 - representing townships of Benton, Clinton, Elkhart, Jackson, Jefferson, Middlebury and York\", \"Suzanne Weirick Vice-President, District 3 - representing townships of Baugo, Cleveland, Harrison, Locke, Olive, Osolo and Union\"",
+    "council": "elkhartcounty.com/en/government/elkhart-county-government-officials/elkhart-county-council/: \"Douglas S. Graham, District 1 ... Dates in Office: 1/1/2019 to 12/31/2026\", \"Randall Yohn, District 2 ... Dates in Office: 1/1/2007 to 12/31/2026\", \"Darryl J. Riegsecker, District 3 ... Dates in Office: 1/1/2015 to 12/31/2026\", \"David L. Hess, District 4 County Council Vice-President ... Dates in Office: 1/1/2011 to 12/31/2026\", \"Adam M. Bujalski, At Large ... Dates in Office: 1/1/2021 to 12/31/2028\", \"Thomas W. Stump, At Large County Council President ... Dates in Office: 1/1/2013 to 12/31/2028\", \"Steven E. Clark, At Large ... Dates in Office 1/7/2022 to 12/31/2028\"",
+    "office": "the department's own page at elkhartcounty.com/en/all-departments/<dept>/, which names the officeholder in a \"The People\" block",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"34th Judicial Circuit ( Elkhart ) / Vicki E. Becker\"",
+    "currency": "the council page is a CURRENT-holder roster, not an incoming one: it still seats Randall Yohn (District 2) and David L. Hess (District 4), both of whom lose the seat on 2027-01-01 to Brian Dickerson and Brian Clayton. That is what licenses reading the auditor and clerk pages below as today's holders rather than as the 2027 winners."
+  },
+  "seats": [
+    { "kind": "commissioner", "district": "1", "holder": "Bob Barnes", "src": "commissioners" },
+    { "kind": "commissioner", "district": "2", "holder": "Brad Rogers", "alt": ["Bradley D Rogers"], "src": "commissioners" },
+    { "kind": "commissioner", "district": "3", "holder": "Suzanne Weirick", "alt": ["SUZIE WEIRICK", "Suzie Weirick"], "src": "commissioners" },
+    { "kind": "council", "district": "1", "holder": "Douglas S. Graham", "alt": ["Doug S Graham"], "src": "council" },
+    { "kind": "council", "district": "2", "holder": "Randall Yohn", "alt": ["Randall (Randy) D Yohn", "Randy Yohn"], "src": "council" },
+    { "kind": "council", "district": "3", "holder": "Darryl J. Riegsecker", "alt": ["Darryl Jay Riegsecker"], "src": "council" },
+    { "kind": "council", "district": "4", "holder": "David L. Hess", "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Adam M. Bujalski", "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Thomas W. Stump", "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Steven E. Clark", "src": "council" },
+    { "kind": "assessor", "holder": "Cathy Searcy", "alt": ["Cathy S Searcy"], "src": "office", "quote": "/en/all-departments/assessor/: \"Elkhart County Assessor / Cathy Searcy\"" },
+    { "kind": "auditor", "holder": "Tiara Jackson", "how": "appointed", "src": "office",
+      "quote": "/en/all-departments/auditor/: \"Auditor / Tiara Jackson\". The 2022 winner of this seat was Patty A Pickens, who the clerk's page now shows holding the CLERK seat; Jackson then won the auditor's seat outright in November 2026. Indiana fills a county vacancy by party caucus, but no Elkhart page states the mechanism or the date, so none is recorded." },
+    { "kind": "clerk", "holder": "Patricia A. Pickens", "alt": ["Patty Pickens", "Patty A Pickens"], "how": "appointed", "src": "office",
+      "quote": "/en/all-departments/clerk/: \"Elkhart County Clerk / Patricia A. Pickens\". The 2022 winner of this seat was Christopher J Anderson. Pickens won the clerk's seat outright in November 2026, so she holds it now and from 2027 on the same page's evidence; no Elkhart page states how or when she arrived, so no date is recorded." },
+    { "kind": "coroner", "holder": "Mervin D. Miller", "src": "office", "quote": "/en/all-departments/coroner/: \"Coroner / Mervin D. Miller\" and \"Mervin D. Miller, Elkhart County Coroner\"" },
+    { "kind": "recorder", "holder": "Kaala Baker", "src": "office", "quote": "/en/all-departments/recorder/: \"Recorder / Kaala Baker\"" },
+    { "kind": "sheriff", "holder": "Jeff Siegel", "alt": ["Jeff A Siegel"], "src": "office", "quote": "/en/all-departments/sheriff/: \"Elkhart County Sheriff / Jeff Siegel\"" },
+    { "kind": "surveyor", "holder": "Phil Barker", "alt": ["Philip C Barker"], "src": "office", "quote": "/en/all-departments/surveyor/: \"Surveyor / Phil Barker\"" },
+    { "kind": "treasurer", "holder": "Cynthia Chadwell", "alt": ["Cynthia (Cindy) Chadwell", "Cindy Chadwell"], "src": "office", "quote": "/en/all-departments/treasurer/: \"Treasurer / Cynthia Chadwell\"" },
+    { "kind": "prosecutor", "holder": "Vicki E. Becker", "alt": ["Vicki Elaine Becker"], "src": "prosecutor" }
+  ]
+}

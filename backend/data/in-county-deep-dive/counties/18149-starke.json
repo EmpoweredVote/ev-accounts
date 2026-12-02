@@ -1,0 +1,38 @@
+{
+  "fips": "18149",
+  "county": "Starke",
+  "read": "2026-12-02",
+  "website": "https://starke.in.gov",
+  "sources": {
+    "access": "CC_0537-CC_0547 recorded Starke BLOCKED because starkecounty.in.gov and co.starke.in.us time out for every client. Both are the wrong host: the county's site is starke.in.gov, which answers HTTP 200 to the ordinary browser header set. Nothing was blocked.",
+    "officials": "starke.in.gov/homepage/board-committee/ (\"Officials & Committees\"): \"Board of Commissioners / Mike VanDeMark — President / Charles Chesak — Vice-President / Don Binkley — Member\"; and \"County Council / Bill Crase — President (2026) / Dave Pearman — Vice President (2026) / Justin Schramm — Council Attorney (2027)\". ⚠ This page names only the council's OFFICERS, not its seven members.",
+    "council-minutes": "starke.in.gov/wp-content/uploads/2026/10/8-17-26-Council-meeting-and-public-hearing-on-budgets-minutes.pdf, the roll call of the 2026-08-17 meeting: \"Council Members Present: Bill Crase (President), Dave Pearman (Vice-President), Cassandra Hine, Todd Leinbach, Bruce Bennett, and Howard Bailey.\" and \"Absent: Kay Gudeman.\" — all seven seats. ⚠ THESE MINUTES ARE AI-TRANSCRIBED and say so (\"and others who may not have been picked up by AI\"), so they are used here only because the same roll call independently names EIGHT officials already confirmed from their own department pages — Crase, Pearman and Gudeman (officials), Houston (auditor), Schouten (assessor), Graham (treasurer), Madsen (recorder) and Rentz (surveyor). Those eight are the control; the four council members they corroborate are Hine, Leinbach, Bennett and Bailey, each of whom is also the 2022 winner of the seat recorded against them.",
+    "office": "the office's own page: /annex-1/assessor/, /annex-1/auditor/, /annex-1/recorder/, /annex-1/surveyor/, /annex-1/treasurer/, /homepage/departments/clerk/, /sheriffs/, /sheriffs/coroner/",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"44th Judicial Circuit ( Starke ) / Leslie A. Baker\"",
+    "identity": "the auditor (Michaelene Houston) and the assessor (Michelle Schouten, who the election record calls \"Michelle (Houston) Schouten\") are DIFFERENT PEOPLE who share the Houston name. The 2026-08-17 roll call lists both in the same room — \"Auditor Michaelene J. Houston (Secretary)\" and \"Michelle Schouten (Assessor)\" — which is what settles it."
+  },
+  "seats": [
+    { "kind": "commissioner", "district": "1", "holder": "Mike VanDeMark", "alt": ["Michael VanDeMark"], "src": "officials" },
+    { "kind": "commissioner", "district": "2", "holder": "Don Binkley", "src": "officials" },
+    { "kind": "commissioner", "district": "3", "holder": "Charles Chesak", "alt": ["Charles R Chesak", "Charlie Chesak"], "src": "officials" },
+    { "kind": "council", "district": "1", "holder": "Bruce Bennett", "alt": ["Norman Bruce Bennett"], "src": "council-minutes" },
+    { "kind": "council", "district": "2", "holder": "Howard Bailey", "alt": ["Howard A Bailey Jr", "Howard A. Bailey, Jr."], "src": "council-minutes" },
+    { "kind": "council", "district": "3", "holder": "Dave Pearman", "alt": ["David Dave Pearman", "David (Dave) Pearman"], "src": "officials" },
+    { "kind": "council", "district": "4", "holder": "Cassandra Hine", "src": "council-minutes" },
+    { "kind": "council", "district": "At Large", "holder": "Bill Crase", "alt": ["Bill R Crase Jr."], "src": "officials" },
+    { "kind": "council", "district": "At Large", "holder": "Kay Gudeman", "src": "council-minutes" },
+    { "kind": "council", "district": "At Large", "holder": "Todd Leinbach", "alt": ["E. Todd Leinbach"], "src": "council-minutes" },
+    { "kind": "assessor", "holder": "Michelle Schouten", "alt": ["Michelle (Houston) Schouten", "Michelle Houston Schouten"], "src": "office", "quote": "/annex-1/assessor/: \"Michelle Schouten\"" },
+    { "kind": "auditor", "holder": "Michaelene Houston", "alt": ["Michaelene J. Houston"], "how": "appointed", "src": "office",
+      "quote": "/annex-1/auditor/: \"Auditor / Michaelene Houston / County Auditor\". The 2022 winner of this seat was Rachel Milner Oesterreich, and the November 2026 winner is Bernadette M. Manuel (today's clerk), so Houston holds it only for the remainder of this term. No Starke page states how or when she arrived, so no date is recorded." },
+    { "kind": "clerk", "holder": "Bernadette Manuel", "alt": ["Bernadette Welter - Manuel", "Bernadette M. Manuel"], "src": "office", "quote": "/homepage/departments/clerk/: \"Bernadette Manuel\"" },
+    { "kind": "coroner", "holder": "April Wilhelm", "how": "appointed", "src": "office",
+      "quote": "/sheriffs/coroner/: \"Coroner / County Coroner / April Wilhelm\". ⚠ IDENTITY NOT SETTLED: the 2022 winner of this seat is recorded as April C Cooke and the November 2026 winner as April Wilhelm. These are plausibly one person under a changed name, but no page read says so, so this file does NOT assert that; the holder is seated as the county names her. If they are the same person, the two rows want merging — the shape STATUS.md records for Grant council D1 and Shelby clerk." },
+    { "kind": "recorder", "holder": "Jennifer Madsen", "alt": ["Jennifer Shepherd Madsen"], "how": "appointed", "src": "office",
+      "quote": "/annex-1/recorder/: \"Recorder / Jennifer Madsen / County Recorder\". The 2022 winner of this seat was Mandy M Thomason; Madsen then won it outright in November 2026. No Starke page states how or when she arrived, so no date is recorded." },
+    { "kind": "sheriff", "holder": "Jack Rosa", "alt": ["Jack E Rosa Jr."], "src": "office", "quote": "/sheriffs/: \"Sheriff — Jack Rosa\"" },
+    { "kind": "surveyor", "holder": "Gwen Rentz", "src": "office", "quote": "/annex-1/surveyor/: \"Gwen Rentz\"" },
+    { "kind": "treasurer", "holder": "Kelly Graham", "src": "office", "quote": "/annex-1/treasurer/: \"Kelly Graham\"" },
+    { "kind": "prosecutor", "holder": "Leslie A. Baker", "alt": ["Leslie Baker"], "src": "prosecutor" }
+  ]
+}

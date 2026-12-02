@@ -1,0 +1,38 @@
+{
+  "fips": "18155",
+  "county": "Switzerland",
+  "read": "2026-12-02",
+  "website": "https://www.in.gov/counties/switzerland/",
+  "sources": {
+    "access": "CC_0537-CC_0547 recorded Switzerland BLOCKED because switzerland-county.com returns a Cloudflare block page. That host is not the county's current site: Switzerland County publishes on the state's own platform at in.gov/counties/switzerland/, which answers HTTP 200 to the ordinary browser header set. Nothing was blocked.",
+    "commissioners": "in.gov/counties/switzerland/departments-a-e/commissioners/: \"Current Commisioners / Ryan Harrison ... Joe Bennett ... Jamie Peters\" (the page states no districts; they come from the elected-officials roster below)",
+    "council": "in.gov/counties/switzerland/departments-a-e/county-council/: \"Current Council Members / Lance Collier ... Carrie Barwick ... Todd Chase ... Scott Crandell ... Mathew Dutkiewicz ... Kim Hutcherson-Janssen ... Patty Kappes\" (no districts stated)",
+    "office": "the office's own page under in.gov/counties/switzerland/: departments-a-e/assessor, /auditor, /circuit-court-clerk, departments-f-z/recorder, /surveyor, /treasurer, /prosecutors-office",
+    "roster": "in.gov/counties/switzerland/files/ELECTED-OFFICIALS-2026.pdf, the county's own \"SWITZERLAND COUNTY ELECTED OFFICIALS AND BOARD MEMBERS\", REVISED 12.12.2025. It supplies the council and commissioner DISTRICTS, which no HTML page states, and the only reading of the sheriff and coroner, for which the county publishes no department page. 🔴 IT MUST BE READ BY COORDINATES, NOT BY `pdftotext -layout`: in layout order its office column and name column drift apart and it pairs \"Judge\" with the clerk, \"Prosecutor\" with a commissioner and \"Sheriff\" with a school-board member — every name and every office real, every pairing wrong, which is the CLAUDE.md \"PDF TEXT HAS NO ROWS\" failure. Clustering the glyph runs by y and reading each row left-to-right by x recovers the table, and the reading is controlled: it reproduces SIXTEEN of the seventeen county seats exactly as the department pages above independently name them. The seventeenth is the auditor, where the roster writes the legal name SULLIVAN, ELODIA and the auditor's own page writes Gayle Sullivan.",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"91st Judicial Circuit ( Switzerland ) / Ryan Marshall\""
+  },
+  "seats": [
+    { "kind": "commissioner", "district": "1", "holder": "Ryan Harrison", "src": "commissioners", "quote": "roster: \"County Commissioner, District 1 (Craig 1 & 2, Jefferson 1, 2 & 3) | HARRISON, RYAN\"" },
+    { "kind": "commissioner", "district": "2", "holder": "Joe Bennett", "alt": ["Joseph L Bennett", "Joseph Bennett"], "src": "commissioners", "quote": "roster: \"County Commissioner, District 2 (Posey 1 & 2, York) | BENNETT, JOSEPH\"" },
+    { "kind": "commissioner", "district": "3", "holder": "Jamie Peters", "alt": ["James (Jamie) Peters", "James Peters"], "src": "commissioners", "quote": "roster: \"County Commissioner, District 3 (Cotton 1 & 2, Pleasant 1 & 2) | PETERS, JAMIE\"" },
+    { "kind": "council", "district": "1", "holder": "Mathew Dutkiewicz", "src": "council", "quote": "roster: \"County Council, District 1 (Jeff 1 & 2) | DUTKIEWICZ, MATHEW\"" },
+    { "kind": "council", "district": "2", "holder": "Patty Kappes", "how": "appointed", "src": "council",
+      "quote": "the council page lists Patty Kappes and does NOT list Mike Bear, the 2022 winner of District 2. The county's own roster gives the seat and the mechanism: \"County Council, District 2 ( Jeff 3, York, Posey 1) | KAPPES, PATTY | REPUBLICAN | CAUCUS | 1-Jan-23 | 2026\". The roster's term column reads CAUCUS, not a date of arrival, so no start date is recorded." },
+    { "kind": "council", "district": "3", "holder": "Lance Collier", "alt": ["Lance M Collier"], "src": "council", "quote": "roster: \"County Council, District 3 (Craig 1 & 2, Pleasant 1 & 2) | COLLIER, LANCE\"" },
+    { "kind": "council", "district": "4", "holder": "Todd Chase", "src": "council", "quote": "roster: \"County Council, District 4 (Cotton 1 & 2, Posey 2) | CHASE, TODD\"" },
+    { "kind": "council", "district": "At Large", "holder": "Carrie Barwick", "src": "council", "quote": "roster: \"County Council, At Large | BARWICK, CARRIE\"" },
+    { "kind": "council", "district": "At Large", "holder": "Scott Crandell", "src": "council", "quote": "roster: \"County Council, At Large | CRANDELL, SCOTT\"" },
+    { "kind": "council", "district": "At Large", "holder": "Kim Hutcherson-Janssen", "src": "council", "quote": "roster: \"County Council, At Large | HUTCHERSON-JANSSEN, KIM\"" },
+    { "kind": "assessor", "holder": "Stacey Mathews", "alt": ["STACEY L MATHEWS"], "src": "office", "quote": "departments-a-e/assessor/: \"Stacey Mathews\"" },
+    { "kind": "auditor", "holder": "Gayle Sullivan", "alt": ["Elodia Gayle Sullivan", "Elodia Sullivan"], "src": "office",
+      "quote": "departments-a-e/auditor/ and the commissioners' and council pages: \"Gayle Sullivan / Secretary / Auditor\". The county's roster writes the same seat \"Auditor | SULLIVAN, ELODIA\" — the one row of seventeen where the roster and the department pages differ, and it reads as a legal name against a used name rather than as two people." },
+    { "kind": "clerk", "holder": "Karin S Dutkiewicz", "alt": ["Karin Dutkiewicz", "KARIN S DUTKIEWICZ"], "how": "appointed", "src": "office",
+      "quote": "departments-a-e/circuit-court-clerk/: \"Karin S Dutkiewicz / Circuit Court Clerk\". The 2022 winner of this seat was Brittany (Hankins) Carfield. The county's roster gives the mechanism: \"Circuit Court Clerk | DUTKIEWICZ, KARIN | REPUBLICAN | CAUCUS | 1-Jan-23 | 2026\". She then won the seat outright in November 2026. The roster's term column reads CAUCUS, not a date of arrival, so no start date is recorded." },
+    { "kind": "coroner", "holder": "Joseph Spilman", "alt": ["Joe M. Spilman", "Joe Spilman"], "src": "roster", "quote": "roster: \"Coroner | SPILMAN, JOSEPH | REPUBLICAN | 4-YEARS | 1-Jan-25 | 2028\". Switzerland County publishes no coroner department page; this is the county's own elected-officials roster, and the name matches the 2024 winner of the seat." },
+    { "kind": "recorder", "holder": "Dawn Naylor", "src": "office", "quote": "departments-f-z/recorder/: \"Dawn Naylor\"" },
+    { "kind": "sheriff", "holder": "Brian Morton", "src": "roster", "quote": "roster: \"Sheriff | MORTON, BRIAN | REPUBLICAN | 4-YEARS | 1-Jan-23 | 2026\". Switzerland County publishes no sheriff department page; this is the county's own elected-officials roster, and the name matches the 2022 winner of the seat." },
+    { "kind": "surveyor", "holder": "Brian McAllister", "alt": ["BRIAN MCALLISTER"], "src": "office", "quote": "departments-f-z/surveyor/: \"Brian McAllister\"" },
+    { "kind": "treasurer", "holder": "H. Yvette Emmich", "alt": ["Helen Yvette Emmich", "Yvette Emmich"], "src": "office", "quote": "departments-f-z/treasurer/: \"H. Yvette Emmich / Treasurer\"; the roster writes the same seat \"Treasurer | EMMICH, HELEN\"" },
+    { "kind": "prosecutor", "holder": "Ryan Marshall", "src": "prosecutor" }
+  ]
+}
