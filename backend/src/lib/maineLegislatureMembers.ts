@@ -4,6 +4,11 @@
 // Senate: each Legislature's senators in full, from the Senate's own member page (legislature.maine.gov/senate/senators/9536,
 // and for the 128th /senate/128th-senators/9332), read live for the current Legislature and from the Internet Archive's
 // copies of the same page for earlier ones; each copy names the Legislature it is filed under.
+// 127th, both chambers: the certified list of members-elect in the Legislative Record of the day it convened (a scan with
+// text recognition; each name read by a strict shape, the entries below read as stated, an unreadable initial left out):
+//   https://lldc.mainelegislature.org/Open/LegRec/127/House/LegRec_2014-12-03_HD_pH0001-0022.pdf
+//   https://lldc.mainelegislature.org/Open/LegRec/127/Senate/LegRec_2014-12-03_SD_pS0001-0019.pdf
+//   House District 121: "Duchesne, Robert 8., Hudson" read "Duchesne, Robert, Hudson" (the scan prints "8." where the middle initial stands; it is left out, not guessed)
 // House (128th to 130th): our Open States extract's House memberships (dump 2026-11-public.pgdump), each with its dates
 // (null: not given); one person Open States holds twice is kept once, with the other name under also. A name the House's
 // PDFs print that the extract does not hold is added under also from the House's own member profile:
@@ -14,6 +19,48 @@ export interface MeSenateList { sources: string[]; names: string[] }
 export interface MeHouseMember { name: string; family: string; also: string[]; from: string | null; to: string | null }
 
 export const ME_SENATE_LISTS: Record<number, MeSenateList> = {
+  "127": {
+    "sources": [
+      "https://lldc.mainelegislature.org/Open/LegRec/127/Senate/LegRec_2014-12-03_SD_pS0001-0019.pdf"
+    ],
+    "names": [
+      "Amy F. Volk",
+      "Andre E. Cushing, III",
+      "Anne M. Haskell",
+      "Brian D. Langley",
+      "Catherine Breen",
+      "Christopher K. Johnson",
+      "David C. Burns",
+      "David E. Dutremble",
+      "David R. Miramant",
+      "David Woodsome",
+      "Dawn Hill",
+      "Earle L. McCormick",
+      "Eric L. Brakey",
+      "G. William Diamond",
+      "Garrett Paul Mason",
+      "Geoffrey M. Gratwick",
+      "James F. Dill",
+      "James M. Hamper",
+      "John L. Patrick",
+      "Justin L. Alfond",
+      "Kimberley C. Rosen",
+      "Linda L. Baker",
+      "Linda M. Valentino",
+      "Michael D. Thibodeau",
+      "Michael James Willette",
+      "Nathan L. Libby",
+      "Paul T. Davis, Sr.",
+      "Peter Edgecomb",
+      "Rebecca J. Millett",
+      "Rodney L. Whittemore",
+      "Roger J. Katz",
+      "Ronald F. Collins",
+      "Scott W. Cyrway",
+      "Stanley J. Gerzofsky",
+      "Thomas B. Saviello"
+    ]
+  },
   "128": {
     "sources": [
       "https://web.archive.org/web/20170126211749id_/http://legislature.maine.gov/senate/128th-senators/9332",
@@ -233,6 +280,1065 @@ export const ME_SENATE_LISTS: Record<number, MeSenateList> = {
 };
 
 export const ME_HOUSE_ROSTERS: Record<number, MeHouseMember[]> = {
+  "127": [
+    {
+      "name": "Robert W. Alley, Sr.",
+      "family": "Alley",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Susan M. Austin",
+      "family": "Austin",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Christopher W. Babbidge",
+      "family": "Babbidge",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Dillon Bates",
+      "family": "Bates",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Kevin J. Battle",
+      "family": "Battle",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Roberta B. Beavers",
+      "family": "Beavers",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Bruce A. Bickford",
+      "family": "Bickford",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Russell J. Black",
+      "family": "Black",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Lydia Blume",
+      "family": "Blume",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Heidi E. Brooks",
+      "family": "Brooks",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Mark E. Bryant",
+      "family": "Bryant",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Andrew Russell Buckland",
+      "family": "Buckland",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Christine S. Burstein",
+      "family": "Burstein",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "James J. Campbell, Sr.",
+      "family": "Campbell",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Richard H. Campbell",
+      "family": "Campbell",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Paul Chace",
+      "family": "Chace",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Ralph Chapman",
+      "family": "Chapman",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Justin M. Chenette",
+      "family": "Chenette",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Benjamin M. Chipman",
+      "family": "Chipman",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Janice E. Cooper",
+      "family": "Cooper",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Patrick W. Corey",
+      "family": "Corey",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Dale J. Crafts",
+      "family": "Crafts",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Matthea Elisabeth Daughtry",
+      "family": "Daughtry",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "James E. Davitt",
+      "family": "Davitt",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Jennifer L. DeChant",
+      "family": "DeChant",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Michael G. Devin",
+      "family": "Devin",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Elizabeth E. Dickerson",
+      "family": "Dickerson",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Kathleen Rose Jackson Dillingham",
+      "family": "Dillingham",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Mark N. Dion",
+      "family": "Dion",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Donna R. Doore",
+      "family": "Doore",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Robert Duchesne",
+      "family": "Duchesne",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Larry C. Dunphy",
+      "family": "Dunphy",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Michelle Ann Dunphy",
+      "family": "Dunphy",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Anthony J. Edgecomb",
+      "family": "Edgecomb",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Eleanor M. Espling",
+      "family": "Espling",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Jeffrey Evangelos",
+      "family": "Evangelos",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Mark Westwood Eves",
+      "family": "Eves",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Richard R. Farnsworth",
+      "family": "Farnsworth",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Bradlee Thomas Farrin",
+      "family": "Farrin",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Ryan M. Fecteau",
+      "family": "Fecteau",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Robert A. Foley",
+      "family": "Foley",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Lori A. Fowle",
+      "family": "Fowle",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Kenneth Wade Fredette",
+      "family": "Fredette",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Aaron M. Frey",
+      "family": "Frey",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Andrew M. Gattine",
+      "family": "Gattine",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Karen A. Gerrish",
+      "family": "Gerrish",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Sara Gideon",
+      "family": "Gideon",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Paul E. Gilbert",
+      "family": "Gilbert",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "James S. Gillway",
+      "family": "Gillway",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Phyllis A. Ginzler",
+      "family": "Ginzler",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Jared F. Golden",
+      "family": "Golden",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Adam A. Goode",
+      "family": "Goode",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Gay M. Grant",
+      "family": "Grant",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Randall Adam Greenwood",
+      "family": "Greenwood",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Martin J. Grohman",
+      "family": "Grohman",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Stacey K. Guerin",
+      "family": "Guerin",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Scott M. Hamann",
+      "family": "Hamann",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Sheldon Mark Hanington",
+      "family": "Hanington",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Jeffery P. Hanley",
+      "family": "Hanley",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Denise Patricia Harlow",
+      "family": "Harlow",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Stephanie Hawke",
+      "family": "Hawke",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Frances M. Head",
+      "family": "Head",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Erin D. Herbig",
+      "family": "Herbig",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Lloyd C. Herrick",
+      "family": "Herrick",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Craig V. Hickman",
+      "family": "Hickman",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Norman E. Higgins",
+      "family": "Higgins",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Gary L. Hilliard",
+      "family": "Hilliard",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Brian D. Hobart",
+      "family": "Hobart",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Barry J. Hobbins",
+      "family": "Hobbins",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "George W. Hogan",
+      "family": "Hogan",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Brian L. Hubbell",
+      "family": "Hubbell",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Patricia Hymanson",
+      "family": "Hymanson",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Erik Clark Jorgensen",
+      "family": "Jorgensen",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Jonathan L. Kinney",
+      "family": "Kinney",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "MaryAnne Kinney",
+      "family": "Kinney",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Victoria P. Kornfield",
+      "family": "Kornfield",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Charles B. Kruger",
+      "family": "Kruger",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Walter A. Kumiega, III",
+      "family": "Kumiega",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Michel A. Lajoie",
+      "family": "Lajoie",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Lawrence E. Lockman",
+      "family": "Lockman",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Ricky D. Long",
+      "family": "Long",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Thomas R. W. Longstaff",
+      "family": "Longstaff",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Louis J. Luchini",
+      "family": "Luchini",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Peter A. Lyford",
+      "family": "Lyford",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Joyce A. Maker",
+      "family": "Maker",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Richard S. Malaby",
+      "family": "Malaby",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Donald G. Marean",
+      "family": "Marean",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "John L. Martin",
+      "family": "Martin",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Roland Daniel Martin",
+      "family": "Martin",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Anne-Marie Mastraccio",
+      "family": "Mastraccio",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Jeffrey M. McCabe",
+      "family": "McCabe",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Michael D. McClellan",
+      "family": "McClellan",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Joyce McCreight",
+      "family": "McCreight",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Carol A. McElwee",
+      "family": "McElwee",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Andrew J. McLean",
+      "family": "McLean",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Gina M. Melaragno",
+      "family": "Melaragno",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Kimberly Joan Monaghan-Derrig",
+      "family": "Monaghan-Derrig",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Matthew W. Moonen",
+      "family": "Moonen",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Terry K. Morrison",
+      "family": "Morrison",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Henry E. Murphy Beck",
+      "family": "Murphy Beck",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Catherine M. Nadeau",
+      "family": "Nadeau",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "William F. Noon",
+      "family": "Noon",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Robert W. Nutting",
+      "family": "Nutting",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Beth A. O'Connor",
+      "family": "O'Connor",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Wayne R. Parry",
+      "family": "Parry",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Matthew John Peterson",
+      "family": "Peterson",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "John Joseph Picchiotti",
+      "family": "Picchiotti",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Richard A. Pickett",
+      "family": "Pickett",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Jeffrey K. Pierce",
+      "family": "Pierce",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Teresa S. Pierce",
+      "family": "Pierce",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Matthew G. Pouliot",
+      "family": "Pouliot",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Christine B. Powers",
+      "family": "Powers",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Dwayne W. Prescott",
+      "family": "Prescott",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Roger E. Reed",
+      "family": "Reed",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Margaret R. Rotundo",
+      "family": "Rotundo",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Diane M. Russell",
+      "family": "Russell",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Deane Rykerson",
+      "family": "Rykerson",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Linda F. Sanborn",
+      "family": "Sanborn",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Deborah J. Sanderson",
+      "family": "Sanderson",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Robert J. Saucier",
+      "family": "Saucier",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "David P. Sawicki",
+      "family": "Sawicki",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "John C. Schneck",
+      "family": "Schneck",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "H. Stedman Seavey",
+      "family": "Seavey",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Michael A. Shaw",
+      "family": "Shaw",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Roger L. Sherman",
+      "family": "Sherman",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Stanley Byron Short, Jr.",
+      "family": "Short",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Heather W. Sirocki",
+      "family": "Sirocki",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Thomas H. Skolfield",
+      "family": "Skolfield",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Stephen S. Stanley",
+      "family": "Stanley",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Paul A. Stearns",
+      "family": "Stearns",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Joel R. Stetkis",
+      "family": "Stetkis",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Peter C. Stuckey",
+      "family": "Stuckey",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Gary E. Sukeforth",
+      "family": "Sukeforth",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Denise Tepler",
+      "family": "Tepler",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Timothy S. Theriault",
+      "family": "Theriault",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Jeffrey Lloyd Timberlake",
+      "family": "Timberlake",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Michael J. Timmons",
+      "family": "Timmons",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Ryan D. Tipping-Spitz",
+      "family": "Tipping-Spitz",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Ralph L. Tucker",
+      "family": "Tucker",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "William R. Tuell",
+      "family": "Tuell",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Beth P. Turner",
+      "family": "Turner",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Karen Vachon",
+      "family": "Vachon",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Arthur C. Verow",
+      "family": "Verow",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Nathan J. Wadsworth",
+      "family": "Wadsworth",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Raymond A. Wallace",
+      "family": "Wallace",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Karleton S. Ward",
+      "family": "Ward",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Charlotte May Warren",
+      "family": "Warren",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Joan W. Welsh",
+      "family": "Welsh",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Dustin Michael White",
+      "family": "White",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Tom J. Winsor",
+      "family": "Winsor",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    },
+    {
+      "name": "Stephen J. Wood",
+      "family": "Wood",
+      "also": [],
+      "from": "2014-12-03",
+      "to": null
+    }
+  ],
   "128": [
     {
       "name": "Kent Ackley",

@@ -511,6 +511,16 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
 - **Date and source:** 2026-12-01, Chris Andrews, in conversation after round 5 (`sample-04`), when 6 of its 29
   passed summaries were refused for having no context row.
 
+### A vote to concur in the other chamber's passage is a vote on the bill
+- **Ruling:** a floor vote "to Concur" counts as a vote on the bill only when the record says what it concurs in is
+  the other chamber's passage to be engrossed (as amended or not). A concurrence in anything else (an indefinite
+  postponement, a report, an amendment, a referral) stays a motion and gets no line. A record that does not say what
+  came from the other chamber, or says it twice, is refused.
+- **Date and source:** 2026-12-01, Chris Andrews, gun-policy Maine me-02-held (LD 652, House roll call 152 of
+  2015-06-04, "Came from the Senate, PASSED TO BE ENGROSSED AS AMENDED"); the reader is `meConcurQuestion` in
+  `backend/src/lib/stateRollCallEvidence.ts`.
+- **Scope:** every topic; written for Maine's Legislative Record, the only reader that reads a concur so far.
+
 ## Topic-scoped readings
 
 These change how a general rule reads for **one topic only**. They are not general. Do not apply them to another

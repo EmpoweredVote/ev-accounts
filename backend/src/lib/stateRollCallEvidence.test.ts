@@ -2438,16 +2438,20 @@ describe('state roll-call pages — Maine address', () => {
     expect(pdfBodyFor('https://www.mnsenate.gov/journals/2025-2026/20250519.pdf#x', items).startsWith(PDF_ITEMS_MARK)).toBe(false);
   });
 
-  it('holds the saved Senate lists of the 128th to 132nd, from allowed pages only, and the House rosters of the 128th to 130th', () => {
-    expect(Object.keys(ME_SENATE_LISTS).map(Number)).toEqual([128, 129, 130, 131, 132]);
+  it('holds the saved Senate lists of the 127th to 132nd, from allowed pages only, and the House rosters of the 127th to 130th', () => {
+    expect(Object.keys(ME_SENATE_LISTS).map(Number)).toEqual([127, 128, 129, 130, 131, 132]);
     for (const [l, list] of Object.entries(ME_SENATE_LISTS)) {
       // 35 seats; a Legislature's list also names a senator who took a seat mid-term
       expect([l, list.names.length >= 35 && list.names.length <= 37, new Set(list.names).size === list.names.length]).toEqual([l, true, true]);
-      for (const src of list.sources) expect([src, /LawMakerWeb/i.test(src), /^https:\/\/(?:legislature\.maine\.gov|web\.archive\.org)\//.test(src)]).toEqual([src, false, true]);
+      for (const src of list.sources) expect([src, /LawMakerWeb/i.test(src), /^https:\/\/(?:legislature\.maine\.gov|web\.archive\.org|lldc\.mainelegislature\.org\/Open\/LegRec)\//.test(src)]).toEqual([src, false, true]);
     }
     expect(ME_SENATE_LISTS[132].names).toContain('James D. Libby');
     expect(ME_SENATE_LISTS[131].names).toContain('Teresa S. Pierce');
-    expect(Object.keys(ME_HOUSE_ROSTERS).map(Number)).toEqual([128, 129, 130]);
+    expect(Object.keys(ME_HOUSE_ROSTERS).map(Number)).toEqual([127, 128, 129, 130]);
+    // the 127th: the certified list of the day it convened, one member a seat, seated from that day
+    expect([ME_HOUSE_ROSTERS[127].length, ME_SENATE_LISTS[127].names.length]).toEqual([151, 35]);
+    expect(ME_HOUSE_ROSTERS[127].every((m) => m.from === '2014-12-03' && m.to === null)).toBe(true);
+    expect(ME_HOUSE_ROSTERS[127].find((m) => m.family === 'Hickman')?.name).toBe('Craig V. Hickman');
   });
 });
 
@@ -2954,6 +2958,48 @@ describe('state roll-call pages — reading Maine\'s Legislative Record', () => 
     expect(meRecRead(ME_RS, meRsClose('24 Senators having voted in the affirmative and 10 Senators', 'having voted in the negative, the motion by Senator',
       ['Senators: BALDACCI, BENNETT, BLACK,', 'Senators: BENNETT, BLACK,'])).groups.Yea).toHaveLength(24);
     meWith(ME_SENATE_LISTS, 130, null, () => expect(why(meRecDocs(ME_RS))).toMatch(/no Senate member list of the 130th Legislature is saved/));
+  });
+});
+
+// The 127th Legislature (2015-2016): the Record is the only copy of its roll calls the tools can cite (no LegiScan or Open
+// States copy, and the House's own roll-call PDFs start with the 128th). Trimmed to the cover, the title page and the pages
+// from the bill to the vote (fetched 2026-12-01; LD 652 of 2015, carrying a concealed handgun without a permit).
+const ME_RH127 = 'https://lldc.mainelegislature.org/Open/LegRec/127/House/LegRec_2015-06-04_HD_pH0622-0638.pdf#RC152-LD652';
+const ME_RS127 = 'https://lldc.mainelegislature.org/Open/LegRec/127/Senate/LegRec_2015-06-30_SD_pS1318-1391.pdf#RC372-LD652';
+meRec[ME_RH127] = 'me-record-127-house-2015-06-04.txt';
+meRec[ME_RS127] = 'me-record-127-senate-2015-06-30.txt';
+
+describe('state roll-call pages — Maine Legislative Record of the 127th', () => {
+  const why = (docs: string[], url: string): string => { const v = explainMaineVote(docs, url); return 'refused' in v ? v.refused : 'read'; };
+
+  it('reads the House vote to concur in the Senate\'s passage to be engrossed as a vote on the bill (runner, 2026-12-01)', () => {
+    const v = meRecRead(ME_RH127);
+    expect([v.session, v.question, v.groups.Yea.length, v.groups.Nay.length, v.groups['Not voting'].length]).toEqual(['127th Legislature, First Regular Session', 'Concur with the Senate: Passed to be Engrossed as Amended', 87, 60, 4]);
+    // every person the Maine batch holds on this vote, as the Legislative Record prints their vote (me/b-items/NOTES.md Q4)
+    for (const n of ['Craig V. Hickman', 'Jeffrey Lloyd Timberlake', 'Kenneth Wade Fredette', 'Randall Adam Greenwood', 'Russell J. Black', 'Stacey K. Guerin', 'Stephen J. Wood', 'Wayne R. Parry', 'William R. Tuell']) expect([n, v.groups.Yea.includes(n)]).toEqual([n, true]);
+    for (const n of ['Denise Tepler', 'Matthew W. Moonen', 'Matthea Elisabeth Daughtry', 'Ryan M. Fecteau']) expect([n, v.groups.Nay.includes(n)]).toEqual([n, true]);
+    // three labels the certified list of 2014-12-03 does not hold as printed: a member seated later, and two changed names
+    expect(v.unnamed?.map((u) => u.label)).toEqual(['Beck', 'Beebe-Center', 'Monaghan']);
+    expect(readStateRollCallDocs(meRecDocs(ME_RH127), ME_RH127)!.split('\n')[0]).toBe('Maine House roll call 152 (127th Legislature, First Regular Session), LD 652, 2015-06-04.');
+  });
+
+  it('keeps every other concur a motion: one that concurs in anything but passage to be engrossed, or that the Record does not pin to one', () => {
+    expect(why(meRecTamper(ME_RH127, ['3\t149.5\t270.8\tPASSED TO BE ENGROSSED AS', '3\t149.5\t270.8\tINDEFINITELY POSTPONED AS']), ME_RH127)).toMatch(/not a vote on the bill: to Concur \(in: INDEFINITELY POSTPONED/);
+    expect(why(meRecTamper(ME_RH127, ['3\t50.4\t270.8\tCame from the Senate', '3\t50.4\t270.8\tReported by the Senate']), ME_RH127)).toMatch(/not a vote on the bill: to Concur \(the Record says nowhere what came from the Senate\)/);
+    // the question as the Record words it must be the concur: an amendment vote of the same bill that day is not read
+    expect(why(meRecDocs(ME_RH127), ME_RH127.replace('#RC152', '#RC151'))).toMatch(/not a vote on the bill: Adoption of House Amendment "A" \(H-290\)/);
+  });
+
+  it('reads the 127th\'s page header without "JOURNAL AND", and only for the 127th', () => {
+    expect(why(meRecTamper(ME_RH127, ['4\t208\t747.6\tLEGISLATIVE RECORD - HOUSE, June 4, 2015', '4\t208\t747.6\tJOURNAL AND LEGISLATIVE RECORD - HOUSE, June 4, 2015']), ME_RH127)).toMatch(/page 4 prints at its top something/);
+  });
+
+  it('reads the Senate\'s enactment, naming the presiding officer by full name and senators whose names carry a suffix', () => {
+    const v = meRecRead(ME_RS127);
+    expect([v.question, v.groups.Yea.length, v.groups.Nay.length, v.unnamed]).toEqual(['Enactment', 23, 12, []]);
+    for (const n of ['Garrett Paul Mason', 'James F. Dill', 'Paul T. Davis, Sr.', 'Andre E. Cushing, III']) expect([n, v.groups.Yea.includes(n)]).toEqual([n, true]);
+    // a presiding officer whose first name is not the senator's of that family name is not named
+    expect(meRecRead(ME_RS127, meRecTamper(ME_RS127, ['GARRETT P. MASON', 'GEORGE P. MASON'])).unnamed?.map((u) => u.label)).toEqual(['THE PRESIDENT PRO TEMPORE - GEORGE P. MASON']);
   });
 });
 
