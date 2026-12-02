@@ -217,19 +217,18 @@
       }
     },
     {
-      "id": "066d23fd9ec1835201302b20c85f19b668fe0306e10b1a0d82a17eec3c24420d",
+      "id": "f495e55379e915e9139b5db8bae9d0b47c6d6569e6b39b2ac8d0ca90298689ce",
       "kind": "record",
       "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=1743&snum=132",
       "date": "2025-06-12",
       "date_precision": "day",
       "instrument_id": "ME-LD-1743-2025",
       "act": "yea",
-      "motion": "Senate ACCEPT MAJ ONTP REPORT",
-      "against_bill": true,
+      "motion": "Senate ACCEPT MAJ OUGHT TO PASS REPORT",
       "gate_by_topic": {
         "gun-policy": "none"
       },
-      "note": "ME Senate, Senate ACCEPT MAJ ONTP REPORT, 2025-06-12: yea (tally 18–17); census gate: none. A Yea on this motion is a vote against the bill.",
+      "note": "ME Senate, Senate ACCEPT MAJ OUGHT TO PASS REPORT, 2025-06-12: yea (tally 18–17); census gate: none. (Motion corrected 2026-12-01: the Senate PDF prints \"Ought Not to Pass\"; it was the Majority Ought to Pass report. See the instrument.)",
       "subjects": [
         "local bans on firearms in municipal buildings and polling places",
         "civil penalty up to $1,000",
@@ -1008,7 +1007,51 @@
           "sha256": "09b11b9ad83af3ffda75d29d340f7a8452e21846885752255cf0ed4abb4036be"
         }
       }
+    },
+    {
+      "id": "0a344bdefd8cf8f5b07c87efcccfca39d4c12e71593275600be6465e71b6196c",
+      "kind": "own-words",
+      "url": "https://www.mainesenate.org/sens-carney-rotundo-celebrate-maine-senates-initial-passage-of-suite-of-bills-to-reduce-gun-violence-bolster-public-safety/",
+      "date": "2024-04-12",
+      "date_precision": "day",
+      "passage": "During my work on gun safety legislation, I have come to appreciate the strong policy disagreements among members of this body. I’ve also come to appreciate the one area in which we all seem to agree — firearms should be kept out of the hands of people who will hurt themselves or others.",
+      "note": "Statement in a Senate caucus release after the Senate passed a suite of gun bills (including LD 2238 waiting period, LD 2086, LD 2224, LD 2237); she wrote that the bills will save lives, citing firearm suicide numbers.",
+      "subjects": [
+        "keep guns from people who may hurt themselves or others",
+        "waiting period for gun purchases",
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-01T22:36:21.070Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "waiting period for gun purchases",
+        "keep guns from people who may hurt themselves or others",
+        "red flag orders",
+        "gun safety laws"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "the Maine Senate caucus site, release of 2024-04-12 read (own words)",
+        "blocked: https://www.maine.gov/housedems/news/leaders-legislatures-gun-safety-caucus-respond-governor-mills-gun-safety-proposal (403)",
+        "one news search on name plus gun words (leads only; a news story fetched returned no quote text)",
+        "sponsor list: covered by bulk bill data",
+        "not reviewed: Ballotpedia, campaign site, other URL patterns (not fetched)"
+      ],
+      "found": 1,
+      "at": "2026-12-01T22:36:21.070Z",
+      "by": "source-collector"
+    }
+  ]
 }

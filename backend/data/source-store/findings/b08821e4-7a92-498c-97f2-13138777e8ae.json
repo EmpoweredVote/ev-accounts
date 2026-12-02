@@ -854,5 +854,60 @@
       }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "ban on assault-style guns",
+        "check every gun buyer",
+        "red flag orders",
+        "ghost guns",
+        "carry a gun without a permit",
+        "Second Amendment general statements"
+      ],
+      "places": [
+        "On the Record (0 appearances)",
+        "the Maine House member profile page (read; confirms District 77 seat, no gun statements)",
+        "https://themainemonitor.org/maine-state-house-district-77/ (profile read; lists membership in gun and sportsmen groups, not a statement or act, so not saved)",
+        "one 2025 testimony document by her on a school budget bill (nothing on the subject)",
+        "Wikipedia (nothing on the subject)",
+        "blocked: https://ballotpedia.org/Tammy_Schmersal-Burgess (403)",
+        "blocked: https://www.sunjournal.com/?p=10530032 (403)",
+        "not reviewed: the House caucus site (host did not resolve); no campaign site found",
+        "web search on her name plus gun words: nothing in her own words on the subject",
+        "sponsor list: covered by bulk bill data",
+        "votes: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-01T22:37:48.500Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "ban on assault-style guns",
+        "check every gun buyer",
+        "waiting period",
+        "carry a gun without a permit",
+        "red flag orders",
+        "Second Amendment general statements"
+      ],
+      "places": [
+        "On the Record (0 appearances)",
+        "https://legislature.maine.gov/house/MemberProfiles/Details/1483 (member page read: confirms House District 77 member, current term; no gun statements)",
+        "sponsor list: covered by bulk bill data",
+        "blocked: https://www.sunjournal.com/2024/05/19/rep-tammy-schmersal-burgess-maines-72-hour-waiting-period-violates-the-constitution/ (bot check and 403; an opinion piece under her name on the 72-hour waiting period, not read, so not saved)",
+        "blocked: https://ballotpedia.org/Tammy_Schmersal-Burgess (empty page)",
+        "https://en.wikipedia.org/wiki/Tammy_Schmersal-Burgess (nothing on the subject)",
+        "https://legislature.maine.gov/legis/bills/getTestimonyDoc.asp?id=192066 (her testimony on a school budget bill; nothing on the subject)",
+        "web searches on her name with gun words (leads only); 2026 ballot status not confirmed from a fetched page, her term runs to 2026-12-02",
+        "no campaign site found; not reviewed"
+      ],
+      "found": 0,
+      "at": "2026-12-01T22:38:53.975Z",
+      "by": "source-collector"
+    }
+  ]
 }

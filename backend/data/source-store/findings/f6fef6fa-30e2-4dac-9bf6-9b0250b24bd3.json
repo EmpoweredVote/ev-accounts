@@ -277,19 +277,18 @@
       }
     },
     {
-      "id": "2d2b4eb91ad03c14362f493919e99763269b70686d39022a0487e32e4cd5e85b",
+      "id": "b057da624c74de3b27edecf153f74b789b859c8d6a706117ef5310d826102fcf",
       "kind": "record",
       "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=1743&snum=132",
       "date": "2025-06-12",
       "date_precision": "day",
       "instrument_id": "ME-LD-1743-2025",
       "act": "nay",
-      "motion": "Senate ACCEPT MAJ ONTP REPORT",
-      "against_bill": true,
+      "motion": "Senate ACCEPT MAJ OUGHT TO PASS REPORT",
       "gate_by_topic": {
         "gun-policy": "none"
       },
-      "note": "ME Senate, Senate ACCEPT MAJ ONTP REPORT, 2025-06-12: nay (tally 18–17); census gate: none. A Yea on this motion is a vote against the bill.",
+      "note": "ME Senate, Senate ACCEPT MAJ OUGHT TO PASS REPORT, 2025-06-12: nay (tally 18–17); census gate: none. (Motion corrected 2026-12-01: the Senate PDF prints \"Ought Not to Pass\"; it was the Majority Ought to Pass report. See the instrument.)",
       "subjects": [
         "local bans on firearms in municipal buildings and polling places",
         "civil penalty up to $1,000",
@@ -1030,7 +1029,75 @@
           "sha256": "948a3d05a00654f1eb000d8e5d7ebb3487fa448b3b2c1c45b50363f50b5a8daa"
         }
       }
+    },
+    {
+      "id": "551930b86355ac41af31b5e679168d86365ef4b5bc488ff4c2bab6e045fd1a89",
+      "kind": "own-words",
+      "url": "https://mesenategop.com/2025/10/12/red-flag-laws-arent-the-answer-for-maine",
+      "date": "2025-10-12",
+      "date_precision": "day",
+      "passage": "I believe our existing yellow flag law is effective and a better choice for Maine.",
+      "note": "Column by the senator (originally in the Bangor Daily News) opposing the citizen-initiated red flag referendum in favour of Maine's existing yellow flag law.",
+      "subjects": [
+        "red flag orders",
+        "limits on who may have a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-01T22:36:04.405Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9e096ce80de47adab27ff51865fe720a39cd8fa24544f239d31ced86540eb24d",
+      "kind": "own-words",
+      "url": "https://mesenategop.com/2025/10/12/red-flag-laws-arent-the-answer-for-maine",
+      "date": "2025-10-12",
+      "date_precision": "day",
+      "passage": "In short, Maine already has a process that works. It protects communities, respects due process and ensures individuals in crisis receive the help they need.",
+      "note": "Same column: says the existing yellow flag process protects communities and respects due process, and calls the red flag proposal flawed.",
+      "subjects": [
+        "red flag orders",
+        "due process"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-01T22:36:04.405Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "red flag and yellow flag orders",
+        "who may have a gun",
+        "gun rights",
+        "machine gun definition",
+        "undetectable and unserialised guns",
+        "carry permits"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "the Senate caucus site: column by the senator on the red flag referendum (read); its gun-rights tag page lists senators only",
+        "blocked: https://ballotpedia.org/David_Haggan (empty response)",
+        "one news search on name plus the subject words; one search on 2026 status (won the June 2026 primary, on the November ballot)",
+        "legislature testimony PDF id=187289: compressed PDF, not reviewed: https://legislature.maine.gov/legis/bills/getTestimonyDoc.asp?id=187289",
+        "sponsor list: covered by bulk bill data",
+        "not reviewed: https://www.themainewire.com/2025/03/maines-gun-grabbers-propose-new-legislation-to-crack-down-on-firearms-including-a-ban-on-magazines-that-hold-over-10-rounds/",
+        "not reviewed: official campaign site, other URL patterns (not located within allowance)"
+      ],
+      "found": 2,
+      "at": "2026-12-01T22:36:04.405Z",
+      "by": "source-collector"
+    }
+  ]
 }

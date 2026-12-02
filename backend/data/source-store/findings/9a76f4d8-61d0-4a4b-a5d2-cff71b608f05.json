@@ -217,19 +217,18 @@
       }
     },
     {
-      "id": "2d2b4eb91ad03c14362f493919e99763269b70686d39022a0487e32e4cd5e85b",
+      "id": "b057da624c74de3b27edecf153f74b789b859c8d6a706117ef5310d826102fcf",
       "kind": "record",
       "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=1743&snum=132",
       "date": "2025-06-12",
       "date_precision": "day",
       "instrument_id": "ME-LD-1743-2025",
       "act": "nay",
-      "motion": "Senate ACCEPT MAJ ONTP REPORT",
-      "against_bill": true,
+      "motion": "Senate ACCEPT MAJ OUGHT TO PASS REPORT",
       "gate_by_topic": {
         "gun-policy": "none"
       },
-      "note": "ME Senate, Senate ACCEPT MAJ ONTP REPORT, 2025-06-12: nay (tally 18–17); census gate: none. A Yea on this motion is a vote against the bill.",
+      "note": "ME Senate, Senate ACCEPT MAJ OUGHT TO PASS REPORT, 2025-06-12: nay (tally 18–17); census gate: none. (Motion corrected 2026-12-01: the Senate PDF prints \"Ought Not to Pass\"; it was the Majority Ought to Pass report. See the instrument.)",
       "subjects": [
         "local bans on firearms in municipal buildings and polling places",
         "civil penalty up to $1,000",
@@ -598,7 +597,51 @@
           "sha256": "3bf4a348490f2590905835d2240c6275e062ad3f9f1db481488669a2fc1c9c82"
         }
       }
+    },
+    {
+      "id": "c6d57b2a31cecca801506588fec8f794b0df90da92c974ac8bf8b0b33c029cd3",
+      "kind": "own-words",
+      "url": "https://komonews.com/news/nation-world/republican-lawmakers-push-back-against-maine-governors-calls-for-gun-reform-robbert-card-lewiston-mass-shootings-just-in-time-recreation-schemengees-bar-and-grille-background-checks-red-flag-laws",
+      "date": "2024-02-02",
+      "date_precision": "day",
+      "passage": "I think that is the key point here, let's see what the bill actually says,",
+      "note": "Quoted in a news story (syndicated on a TV station site) responding to the governor's gun-reform proposals after the Lewiston shootings; he said there are questions about what will be required and when, and wanted to wait for the bill text.",
+      "subjects": [
+        "governor's gun-reform proposals",
+        "check every gun buyer"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-01T22:37:15.824Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun bills",
+        "red-flag orders",
+        "background checks",
+        "Second Amendment",
+        "carry permits"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "sponsor list: covered by bulk bill data",
+        "the Senate caucus site (https://mesenategop.com): member list and gun-rights tag page read; posts on red flag laws are caucus posts with no byline for this person, not saved",
+        "a gun-rights group news item (https://www.nraila.org/articles/20250606/maine-senate-president-blocks-repeated-calls-for-red-flag-hearing): describes his procedural motions in the writer's words, not his own words",
+        "one news search on name plus the subject words",
+        "not reviewed: Ballotpedia, campaign site, official Senate member page, other URL patterns (search allowance not used further)"
+      ],
+      "found": 1,
+      "at": "2026-12-01T22:37:15.824Z",
+      "by": "source-collector"
+    }
+  ]
 }

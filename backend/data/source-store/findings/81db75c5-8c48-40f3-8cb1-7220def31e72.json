@@ -246,19 +246,18 @@
       }
     },
     {
-      "id": "2d2b4eb91ad03c14362f493919e99763269b70686d39022a0487e32e4cd5e85b",
+      "id": "b057da624c74de3b27edecf153f74b789b859c8d6a706117ef5310d826102fcf",
       "kind": "record",
       "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=1743&snum=132",
       "date": "2025-06-12",
       "date_precision": "day",
       "instrument_id": "ME-LD-1743-2025",
       "act": "nay",
-      "motion": "Senate ACCEPT MAJ ONTP REPORT",
-      "against_bill": true,
+      "motion": "Senate ACCEPT MAJ OUGHT TO PASS REPORT",
       "gate_by_topic": {
         "gun-policy": "none"
       },
-      "note": "ME Senate, Senate ACCEPT MAJ ONTP REPORT, 2025-06-12: nay (tally 18–17); census gate: none. A Yea on this motion is a vote against the bill.",
+      "note": "ME Senate, Senate ACCEPT MAJ OUGHT TO PASS REPORT, 2025-06-12: nay (tally 18–17); census gate: none. (Motion corrected 2026-12-01: the Senate PDF prints \"Ought Not to Pass\"; it was the Majority Ought to Pass report. See the instrument.)",
       "subjects": [
         "local bans on firearms in municipal buildings and polling places",
         "civil penalty up to $1,000",
@@ -516,5 +515,51 @@
       }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "ban on assault-style guns or magazines",
+        "check every gun buyer",
+        "red-flag orders",
+        "carry a gun without a permit",
+        "general statement on gun rights"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "the Senate caucus site page listing Senator Black's posts (3 pages): nothing on the subject",
+        "the Senate caucus site Second Amendment category, red-flag tag and gun-rights tag: fetched, posts are caucus-wide with no passage attributable to him found; not read in full",
+        "one web search on his name plus firearm words: no statement of his own found",
+        "sponsor list: covered by bulk bill data",
+        "not reviewed: Ballotpedia, campaign site, news archives (no further fetches made)"
+      ],
+      "found": 0,
+      "at": "2026-12-01T22:36:40.328Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "ban on assault-style guns and large-capacity magazines",
+        "check every gun buyer",
+        "red-flag orders",
+        "carry a gun without a permit",
+        "general Second Amendment statements"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "the Senate caucus site's category pages for this senator (pages 1-3 read; nothing by him on the subject)",
+        "https://mesenategop.com/2025/03/30/republicans-stand-up-for-mainers-second-amendment-rights/ (a weekly address written by another senator, not his words)",
+        "one web search on name plus Second Amendment: nothing by him on the subject",
+        "sponsor list: covered by bulk bill data",
+        "Ballotpedia: not reviewed: https://ballotpedia.org",
+        "campaign site: not reviewed, none found"
+      ],
+      "found": 0,
+      "at": "2026-12-01T22:38:34.354Z",
+      "by": "source-collector"
+    }
+  ]
 }

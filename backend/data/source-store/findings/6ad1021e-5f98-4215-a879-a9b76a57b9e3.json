@@ -852,7 +852,73 @@
           "sha256": "948a3d05a00654f1eb000d8e5d7ebb3487fa448b3b2c1c45b50363f50b5a8daa"
         }
       }
+    },
+    {
+      "id": "2d2d6d45206209be6147b3f30dc55696a519c257c05c2a4030322f90fd914fec",
+      "kind": "own-words",
+      "url": "https://legislature.maine.gov/legis/bills/getTestimonyDoc.asp?id=192165",
+      "date": "2025-05-01",
+      "date_precision": "day",
+      "passage": "LD 1743 is a common sense public safety measure. It is also not a mandate — merely a measure that allows a community — using its power of local control — to make an informed decision about whether or not to impose prudent limits on firearms in public places where passions and tensions can run high.",
+      "note": "From his written testimony to the Judiciary Committee on LD 1743 (towns may bar guns from municipal buildings, voting places and public proceedings); he describes the bill as optional for towns.",
+      "subjects": [
+        "local limits on guns in public buildings and polling places"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-01T22:37:11.177Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "10fa0270920748147296cbb27b11f5fc5d6896aeba329b9efe43c1f037ba9dff",
+      "kind": "own-words",
+      "url": "https://legislature.maine.gov/legis/bills/getTestimonyDoc.asp?id=192165",
+      "date": "2025-05-01",
+      "date_precision": "day",
+      "passage": "I know that this concept has been considered by past legislatures and that it will generate some heat, but I believe that it is an important and timely measure that balances Second Amendment concerns against public safety concerns.",
+      "note": "Same testimony; he says the bill weighs Second Amendment concerns against public safety.",
+      "subjects": [
+        "Second Amendment and public safety balance",
+        "local limits on guns in public buildings and polling places"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-01T22:37:11.177Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "local limits on guns in public buildings and polling places",
+        "Second Amendment and public safety balance",
+        "ban on assault-style guns",
+        "check every gun buyer",
+        "red-flag orders",
+        "carry a gun without a permit"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "https://legislature.maine.gov/housedems/bridgeo/index.html (member page: nothing on the subject)",
+        "https://legislature.maine.gov/legis/bills/getTestimonyDoc.asp?id=192165 (own committee testimony, read)",
+        "sponsor list: covered by bulk bill data",
+        "blocked: https://www.centralmaine.com/?p=3103736 (bot check)",
+        "one web search on name plus firearms words; Ballotpedia and campaign site not reviewed separately",
+        "not reviewed: https://ballotpedia.org"
+      ],
+      "found": 2,
+      "at": "2026-12-01T22:37:11.177Z",
+      "by": "source-collector"
+    }
+  ]
 }

@@ -246,19 +246,18 @@
       }
     },
     {
-      "id": "066d23fd9ec1835201302b20c85f19b668fe0306e10b1a0d82a17eec3c24420d",
+      "id": "f495e55379e915e9139b5db8bae9d0b47c6d6569e6b39b2ac8d0ca90298689ce",
       "kind": "record",
       "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=1743&snum=132",
       "date": "2025-06-12",
       "date_precision": "day",
       "instrument_id": "ME-LD-1743-2025",
       "act": "yea",
-      "motion": "Senate ACCEPT MAJ ONTP REPORT",
-      "against_bill": true,
+      "motion": "Senate ACCEPT MAJ OUGHT TO PASS REPORT",
       "gate_by_topic": {
         "gun-policy": "none"
       },
-      "note": "ME Senate, Senate ACCEPT MAJ ONTP REPORT, 2025-06-12: yea (tally 18–17); census gate: none. A Yea on this motion is a vote against the bill.",
+      "note": "ME Senate, Senate ACCEPT MAJ OUGHT TO PASS REPORT, 2025-06-12: yea (tally 18–17); census gate: none. (Motion corrected 2026-12-01: the Senate PDF prints \"Ought Not to Pass\"; it was the Majority Ought to Pass report. See the instrument.)",
       "subjects": [
         "local bans on firearms in municipal buildings and polling places",
         "civil penalty up to $1,000",
@@ -685,7 +684,54 @@
           "sha256": "95182f2e482bd8a2bcb69d5431d17ce39c76b7bf17e944aa845345e83741ed23"
         }
       }
+    },
+    {
+      "id": "8ad70b14aff7c663acecaf365c9bfdd43463915a9ed1ddc7ca24b11a75143f05",
+      "kind": "own-words",
+      "url": "https://www.mainesenate.org/maine-senate-democratic-leaders-stand-in-support-of-suite-of-gun-safety-legislation/",
+      "date": "2024-02-28",
+      "date_precision": "day",
+      "passage": "Mainers agree that we must keep firearms out of the hands of people who are a danger to other people or themselves. That’s why I’ve been supportive of common-sense safety measures, like these, for my entire legislative career.",
+      "note": "Statement in a Senate release (posted 2024-02-29, about a suite released the day before) backing a set of gun-safety bills after the Lewiston shooting, including a waiting-period bill, LD 2238; says she has supported such measures throughout her career.",
+      "subjects": [
+        "keep guns from dangerous people",
+        "gun safety laws",
+        "waiting period for gun purchase"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-01T22:36:52.831Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "keep guns from dangerous people",
+        "gun safety laws",
+        "waiting period for gun purchase",
+        "red-flag orders",
+        "ban on assault-style guns",
+        "background checks",
+        "carry permits"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "the Maine Senate majority caucus site: press release of 2024-02-29 read, and its site search for gun words returned nothing further",
+        "sponsor list: covered by bulk bill data",
+        "web search: Daughtry firearms (one search run)",
+        "Ballotpedia: not reviewed",
+        "not reviewed: https://legislature.maine.gov roll-call lists (covered by bulk bill data)"
+      ],
+      "found": 1,
+      "at": "2026-12-01T22:36:52.831Z",
+      "by": "source-collector"
+    }
+  ]
 }

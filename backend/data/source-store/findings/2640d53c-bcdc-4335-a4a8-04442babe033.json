@@ -960,7 +960,55 @@
           "sha256": "66159fccbae1a8bef11f28f31ee6aa025012216171c0fb5ef8fdfac5750df397"
         }
       }
+    },
+    {
+      "id": "f5d3ae77a0ec710ffc7310e26ef346416dce72fa1504da431cd5e1802655ca7f",
+      "kind": "own-words",
+      "url": "https://www.pressherald.com/2025/04/16/republican-lawmakers-want-to-repeal-maines-72-hour-waiting-period-on-firearms-purchases/",
+      "date": "2025-04-16",
+      "date_precision": "day",
+      "passage": "If it's just military and first responders, it would be fewer people and they could make the room for them,",
+      "note": "Quoted in a news story (Portland Press Herald, read via its Yahoo copy) at the Judiciary hearing on his LD 1174, which lets gun shops hold firearms for people. He was speaking about limiting the storage program to military and first responders so shops would not be swamped.",
+      "subjects": [
+        "gun storage with a gun shop for veterans and first responders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-01T22:36:36.801Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun storage with a gun shop for veterans and first responders",
+        "waiting period on gun purchases",
+        "assault-style weapon bans",
+        "background checks",
+        "carry permits",
+        "red flag orders",
+        "Second Amendment general statements"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "sponsor list: covered by bulk bill data",
+        "House member page https://legislature.maine.gov/house/house/MemberProfiles/Details/40 (read; confirms the office, nothing on the subject)",
+        "blocked: https://legislature.maine.gov/legis/bills/getTestimonyDoc.asp?id=190229 (scanned image PDF, text not readable; April 2025 testimony on LD 1174, not reviewed)",
+        "Ballotpedia (fetched, nothing on the subject)",
+        "news story on the April 16, 2025 Judiciary hearing (Portland Press Herald via Yahoo)",
+        "news story on March 2025 gun bills hearing (Portland Press Herald via Yahoo): does not mention him",
+        "personal campaign site: not found in search",
+        "not reviewed: https://www.billtrack50.com/public/scorecard/legislator/hIH-xHoVFEGynYu5LstWVA/28554/embed"
+      ],
+      "found": 1,
+      "at": "2026-12-01T22:36:36.801Z",
+      "by": "source-collector"
+    }
+  ]
 }

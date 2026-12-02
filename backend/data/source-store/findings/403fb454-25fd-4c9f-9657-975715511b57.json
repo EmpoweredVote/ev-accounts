@@ -1042,7 +1042,91 @@
           "sha256": "8026b24a64db072a936a4066f988b139bc2949b9ccada7c567a686d6c8d0f2c3"
         }
       }
+    },
+    {
+      "id": "1919345e7e6ebf9480b70808215f6b3bc58fbcec85adbd31b4be21586a1e3779",
+      "kind": "own-words",
+      "url": "https://legislature.maine.gov/legis/bills/getTestimonyDoc.asp?id=192178",
+      "date": "2025-05-01",
+      "date_precision": "day",
+      "passage": "This bill seeks to enhance public safety here in Maine by filling critical gaps in dealer security, employee vetting and training, record keeping and reporting and overall business and consumer awareness about responsible gun ownership.",
+      "note": "Her written testimony introducing LD 1821 (dealer business practices) before the Judiciary Committee, describing the bill's aims.",
+      "subjects": [
+        "rules for licensed gun dealers"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-01T22:36:36.691Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "78ea5d52cb87ebd090578c160da7d092caecbb0821cf0672a77bebaf6d50ec1f",
+      "kind": "own-words",
+      "url": "https://legislature.maine.gov/legis/bills/getTestimonyDoc.asp?id=192178",
+      "date": "2025-05-01",
+      "date_precision": "day",
+      "passage": "Rather than adopting specific security requirements laid out in other similar state laws, the bill directs DPS to engage in a public process here to identify the right standards for Maine.",
+      "note": "Her testimony on LD 1821 describing the dealer security standards rulemaking.",
+      "subjects": [
+        "rules for licensed gun dealers"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-01T22:36:36.691Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "665c67bcdb83131386dfe56ad91d28d7d028259a80d8b629f2af8fdf2c299275",
+      "kind": "own-words",
+      "url": "https://legislature.maine.gov/legis/bills/getTestimonyDoc.asp?id=196446",
+      "date": "2026-01-21",
+      "date_precision": "day",
+      "passage": "It is a pleasure to be with you today to introduce LD 2032, An Act to Amend the Extreme Risk Protection Order Procedure.",
+      "note": "Her testimony introducing LD 2032, a judicial-branch department bill on the extreme risk protection order procedure; she says courts staff will explain it.",
+      "subjects": [
+        "extreme risk protection orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-01T22:36:36.691Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "dealer rules",
+        "extreme risk protection order",
+        "serial numbers on guns",
+        "waiting period",
+        "firearms in municipal buildings"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "sponsor list: covered by bulk bill data",
+        "https://legislature.maine.gov/house/MemberProfiles/Details/1474 (member page read, nothing on the subject)",
+        "blocked: https://www.maine.gov/housedems/kuhn",
+        "web search on her name plus firearms: led to Judiciary testimony PDFs",
+        "a Portland news story on the gun debate: no words of hers in it",
+        "Ballotpedia, campaign site: not reviewed: https://ballotpedia.org/Amy_Kuhn"
+      ],
+      "found": 3,
+      "at": "2026-12-01T22:36:36.691Z",
+      "by": "source-collector"
+    }
+  ]
 }

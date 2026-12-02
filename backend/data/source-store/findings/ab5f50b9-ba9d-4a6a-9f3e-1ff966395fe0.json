@@ -1,0 +1,93 @@
+{
+  "politician_id": "ab5f50b9-ba9d-4a6a-9f3e-1ff966395fe0",
+  "findings": [
+    {
+      "id": "4c9932706866a0e919f4d222be95d4348d7d1dd841ce6c01d4f03f4cff50cac2",
+      "kind": "own-words",
+      "url": "https://www.mainepublic.org/courts-and-crime/2025-02-18/maine-attorney-general-asks-judge-to-restore-3-day-waiting-period-for-gun-sales",
+      "date": "2025-02-18",
+      "date_precision": "day",
+      "passage": "The undisputed evidence in the record is that waiting periods save lives by meaningfully reducing both suicides and homicides,",
+      "note": "Words from a court filing by Frey and his chief deputy asking the First Circuit to reinstate Maine's 3-day waiting period, as quoted by Maine Public. The filing says one year of a waiting period would have prevented twelve suicides.",
+      "subjects": [
+        "waiting period on gun purchases"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-01T22:34:21.415Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "fb402e86ed8d0bc84c73108578f2ecbaeec0e30a173c30e5f35a38f1682151c1",
+      "kind": "record",
+      "url": "https://www.mainepublic.org/courts-and-crime/2025-02-18/maine-attorney-general-asks-judge-to-restore-3-day-waiting-period-for-gun-sales",
+      "date": "2025-02-18",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "Beckwith v. Frey, request to the First Circuit to reinstate the 3-day waiting period",
+      "note": "As Attorney General, Frey asked the federal appeals court to restore the state's 3-day gun purchase waiting period after a district judge suspended it, defending the law against a Second Amendment challenge.",
+      "subjects": [
+        "waiting period on gun purchases"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-01T22:34:21.415Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "10a11cfac783aaacbe596c17e54ffaf1e4984731c987c32eb92053cbcf04c49e",
+      "kind": "record",
+      "url": "https://www.themainewire.com/2024/01/maine-attorney-general-aaron-frey-signs-letter-urging-ban-on-civilian-use-of-5-56-ammunition/",
+      "date": "2024-01-09",
+      "date_precision": "day",
+      "act": "signed",
+      "motion": "Multistate attorneys general letter calling for ending civilian sale of Lake City 5.56 ammunition",
+      "note": "A news story reports Frey signed, on January 9, a letter written by New York's attorney general calling for a ban on civilian sale of 5.56 ammunition made at the Lake City plant.",
+      "subjects": [
+        "ban on 5.56 ammunition for civilians"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-01T22:34:21.415Z",
+        "method": "webfetch"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "waiting period on gun purchases",
+        "ban on 5.56 ammunition for civilians",
+        "Second Amendment court defence",
+        "gun sales to prohibited people"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "sponsor list: covered by bulk bill data",
+        "the Attorney General's office site (sitemap page fetched, nothing on the subject)",
+        "one news search on name plus firearm words",
+        "a Maine public radio news story and a Maine news site story, both fetched",
+        "not reviewed: https://www.maine.gov/ag/ press release list beyond the sitemap page",
+        "not reviewed: https://ballotpedia.org/Aaron_Frey",
+        "not reviewed: https://www.pressherald.com/tag/aaron-frey/page/3/",
+        "no campaign site found"
+      ],
+      "found": 3,
+      "at": "2026-12-01T22:34:21.415Z",
+      "by": "source-collector"
+    }
+  ]
+}

@@ -93,7 +93,93 @@
           "sha256": "8b4cd5fd3d5db822c34b8de2d6d05072e98c7f42f2a8d45fb3fb1d4992fb070a"
         }
       }
+    },
+    {
+      "id": "de539f2b510f5aad30d2aff6fb7f54afb2caf82a4c1c1a9f5ae4b9955ac094a2",
+      "kind": "own-words",
+      "url": "https://legislature.maine.gov/testimony/resources/JUD20250501Harriman133921760358968910.pdf",
+      "date": "2025-05-01",
+      "date_precision": "day",
+      "passage": "Passing this legislation would allow municipalities to decide, based on their own local conditions, whether people can bring guns to gatherings like city council meetings, school board meetings, and voting places.",
+      "note": "Written testimony to the Judiciary Committee in support of LD 1743 (let towns bar guns in municipal buildings, voting places and public proceedings); he asks for an Ought to Pass vote.",
+      "subjects": [
+        "places where guns may be carried",
+        "local control of guns in municipal buildings and voting places"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-01T22:33:53.887Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "2fe188a8a9d7385cff9c5f9635409f03f62d3198b31dbd15ca4386091caa05ef",
+      "kind": "own-words",
+      "url": "https://legislature.maine.gov/legis/bills/getTestimonyDoc.asp?id=182828",
+      "date": "2024-02",
+      "date_precision": "month",
+      "passage": "They didn't do anything because we didn't have a true extreme risk protection order law in place. Maine's current yellow-flag law leaves too many opportunities for the system to break down and allow someone who is truly dangerous to fall through the cracks.",
+      "note": "Testimony to the Judiciary Committee in support of LD 2283, the Crisis Intervention Order Act (extreme risk protection order); he asks for Ought To Pass. Date is approximate (hearing about four months after the October 2023 Lewiston shooting).",
+      "subjects": [
+        "red-flag or extreme risk orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-01T22:33:53.887Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "64d8128333062b47e9f3ea97b1fc49b7961a1cddc8536238dde3aff25beaf7d9",
+      "kind": "own-words",
+      "url": "https://legislature.maine.gov/legis/bills/getTestimonyDoc.asp?id=182633",
+      "date": "2024-02",
+      "date_precision": "month",
+      "passage": "But the overarching theme was about how the system has failed us: \"Why didn't anyone do anything?\"",
+      "note": "Testimony in support of LD 2224 (firearm laws and mental health system) and LD 2238 (waiting period for certain firearm purchases). Date approximate; the text is garbled in the PDF extraction and this is the one clean sentence.",
+      "subjects": [
+        "waiting period on gun purchases",
+        "firearm laws and mental health system"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-01T22:33:53.887Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "red-flag / extreme risk orders",
+        "waiting period on gun purchases",
+        "guns in municipal buildings and voting places",
+        "firearm safety laws and mental health system"
+      ],
+      "places": [
+        "status: sitting state House member; member page https://legislature.maine.gov/house/MemberProfiles/Details/3141 names him with a 2026 photo; a search summary said he is running for reelection, not confirmed on a ballot page",
+        "On the Record (0 appearances, nothing on the subject)",
+        "official House member page https://legislature.maine.gov/house/MemberProfiles/Details/3141 (read, no issue statements)",
+        "Legislature committee testimony PDFs (LD 1743, LD 2224/2238, LD 2283) read",
+        "sponsor list: covered by bulk bill data",
+        "blocked: https://ballotpedia.org/Scott_Harriman (empty page)",
+        "one web search on name plus firearm words",
+        "not reviewed: campaign site, news stories, ontheissues/vote411 (not searched further)"
+      ],
+      "found": 3,
+      "at": "2026-12-01T22:33:53.887Z",
+      "by": "source-collector"
+    }
+  ]
 }

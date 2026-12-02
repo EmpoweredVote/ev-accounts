@@ -1089,7 +1089,97 @@
           "sha256": "e71950802acdf38cf4d9beab880c26a68a184e5dec8be88b929c70f0b0b809ad"
         }
       }
+    },
+    {
+      "id": "ec495dc355671a0d7ba88ee0b04e46eed3b276676557c59ab46fc1176a09627c",
+      "kind": "own-words",
+      "url": "https://www.themainewire.com/2025/03/guilford-rep-seeks-to-repeal-paramilitary-training-ban/",
+      "date": "2025-03-10",
+      "date_precision": "day",
+      "passage": "This law was put in place to fix a problem that wasn’t there, it opens up standards so vague that an old man telling war stories to his grandson in a diner could be considered grounds to convict. This law stands in contradiction to some of our most basic constitutional rights and freedoms,",
+      "note": "Quoted by a news outlet (Maine Wire) at the committee hearing for his LD 303 to repeal the state's paramilitary training ban, which the story ties to Second Amendment concerns.",
+      "subjects": [
+        "repeal of limits on paramilitary training",
+        "gun rights general statement"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-01T22:37:59.955Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d3d3672045e195639cea6e7bf0814f40e296abc74e8598613067a5f6b85703d5",
+      "kind": "own-words",
+      "url": "https://www.themainewire.com/2025/03/guilford-rep-seeks-to-repeal-paramilitary-training-ban/",
+      "date": "2025-03-10",
+      "date_precision": "day",
+      "passage": "The verbiage in the law currently on the books is totally subjective, and allows the beliefs of the attorney general, no matter who that attorney general is, to judge what someone’s intent may be in the future,",
+      "note": "Quoted by a news outlet in his hearing testimony on LD 303, arguing the paramilitary training law is vague.",
+      "subjects": [
+        "repeal of limits on paramilitary training"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-01T22:37:59.955Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3f7c52bedbdd9e2c981f7dfaf20b10e3e63a08cfa7c3c4478c9f44d0b8bbf904",
+      "kind": "record",
+      "url": "https://www.themainewire.com/2025/03/republican-led-maine-bill-would-allow-teachers-to-conceal-carry-at-schools/",
+      "date": "2025-03-10",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-885-2025",
+      "act": "sponsor",
+      "note": "News story reports his bill (LD 885, already on file as prime sponsor) would let adults 21 and over holding a concealed handgun permit carry a firearm on school property.",
+      "subjects": [
+        "carry guns on school property",
+        "concealed carry permit holders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-01T22:37:59.955Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "ban on a type of firearm",
+        "check every gun buyer",
+        "carry a gun without a permit",
+        "carry guns on school property",
+        "waiting period",
+        "limits on training with firearms",
+        "Second Amendment general statements"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "the House member page (Maine Legislature, lists occupation gunsmith, nothing on the subject beyond that)",
+        "sponsor list: covered by bulk bill data",
+        "Ballotpedia (page fetch returned nothing on the subject)",
+        "news search on name plus gun words (Maine Wire stories used)",
+        "not reviewed: https://legislature.maine.gov/legis/bills/getTestimonyDoc.asp?id=192891 (testimony PDF, image-only, not readable)",
+        "not reviewed: https://legiscan.com/ME/people/james-white/id/23289?type=bill (no readable text)",
+        "no campaign site found; search allowance for other URL patterns not exhausted but nothing further located"
+      ],
+      "found": 3,
+      "at": "2026-12-01T22:37:59.955Z",
+      "by": "source-collector"
+    }
+  ]
 }

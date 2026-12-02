@@ -246,19 +246,18 @@
       }
     },
     {
-      "id": "2d2b4eb91ad03c14362f493919e99763269b70686d39022a0487e32e4cd5e85b",
+      "id": "b057da624c74de3b27edecf153f74b789b859c8d6a706117ef5310d826102fcf",
       "kind": "record",
       "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=1743&snum=132",
       "date": "2025-06-12",
       "date_precision": "day",
       "instrument_id": "ME-LD-1743-2025",
       "act": "nay",
-      "motion": "Senate ACCEPT MAJ ONTP REPORT",
-      "against_bill": true,
+      "motion": "Senate ACCEPT MAJ OUGHT TO PASS REPORT",
       "gate_by_topic": {
         "gun-policy": "none"
       },
-      "note": "ME Senate, Senate ACCEPT MAJ ONTP REPORT, 2025-06-12: nay (tally 18–17); census gate: none. A Yea on this motion is a vote against the bill.",
+      "note": "ME Senate, Senate ACCEPT MAJ OUGHT TO PASS REPORT, 2025-06-12: nay (tally 18–17); census gate: none. (Motion corrected 2026-12-01: the Senate PDF prints \"Ought Not to Pass\"; it was the Majority Ought to Pass report. See the instrument.)",
       "subjects": [
         "local bans on firearms in municipal buildings and polling places",
         "civil penalty up to $1,000",
@@ -603,5 +602,55 @@
       }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun bans",
+        "background checks",
+        "red flag orders",
+        "carry permits",
+        "Second Amendment general statements"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "the Senate caucus site, Guerin category page: no gun posts",
+        "the Senate caucus site, Second Amendment post of 2025-03-30: names her only in a sidebar, no words of hers",
+        "blocked: https://ballotpedia.org/Stacey_Guerin (fetch returned an empty page)",
+        "one news search on name plus firearms: no words of hers found",
+        "sponsor list: covered by bulk bill data",
+        "not reviewed: campaign site (none found)"
+      ],
+      "found": 0,
+      "at": "2026-12-01T22:35:17.547Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "firearms regulation",
+        "Second Amendment",
+        "background checks",
+        "red flag orders",
+        "assault-style weapons",
+        "carry permits"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "https://mesenategop.com/stacey-guerin/ (member page on the Senate caucus site; read, nothing on the subject)",
+        "https://mesenategop.com/?s=Guerin+firearm (site search, no post by her on the subject)",
+        "https://mesenategop.com/category/issues/2nd-amendment/ (caucus category page, nothing by her)",
+        "https://mesenategop.com/2025/03/30/republicans-stand-up-for-mainers-second-amendment-rights/ (caucus post, not in her name)",
+        "https://legislature.maine.gov/senate/stacey-k-guerin/9849 (member page, empty text, nothing on the subject)",
+        "blocked: https://ballotpedia.org/Stacey_Guerin (403)",
+        "one web search on her name plus firearm words: nothing by her",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-01T22:38:30.693Z",
+      "by": "source-collector"
+    }
+  ]
 }
