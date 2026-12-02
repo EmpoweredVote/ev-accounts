@@ -22,6 +22,7 @@ import { getRequestAuthUser } from './authService.js';
 import { pool } from './db.js';
 import { isUserAdmin } from './adminService.js';
 import { firstNonBlank, deterministicAutoName } from './displayName.js';
+import { resolveShownEmail } from './accountEmail.js';
 
 export async function getAccountMe(
   accessToken: string,
@@ -134,7 +135,8 @@ export async function getAccountMe(
 
   const meResponse: Record<string, unknown> = {
     id: user.id,
-    email: authUser.email,
+    // D1.2: a placeholder in auth.users is never shown; the real address comes from WorkOS.
+    email: await resolveShownEmail(user.id as string, authUser.email),
     // Never null/empty (watchlist #70): base name → Connected pseudonym → deterministic
     // pseudonym. The row already selects connected.display_name above. This is what surfaces
     // a chosen pseudonym stranded in connect when the base name was left null.

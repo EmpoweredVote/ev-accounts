@@ -23,6 +23,9 @@ import { supabaseAdmin } from './supabase.js';
 import { pool } from './db.js';
 import { env } from './env.js';
 import { generateUniqueAutoName } from './displayName.js';
+import { PLACEHOLDER_EMAIL_DOMAIN } from './accountEmail.js';
+import { isSignupRedesignEnabled } from './signupRedesign.js';
+import { randomUUID } from 'node:crypto';
 
 const WORKOS_API = 'https://api.workos.com';
 
@@ -208,8 +211,15 @@ export async function signUpWorkosFirst(
   // bcrypt hash anyway (see the ⚠ note above — cleared by the batch step).
   // email_confirm:true marks the INTERNAL row's email confirmed; WorkOS runs
   // its own verification separately.
+  //
+  // SIGN-UP REDESIGN (D1.2, flag SIGNUP_REDESIGN): with the flag on, the shadow row carries a PLACEHOLDER address
+  // instead of the real one, so a breach of Supabase alone does not link an email to activity. WorkOS keeps the
+  // real address. ⚠ NOT VERIFIED against Supabase: whether createUser accepts the reserved .invalid domain. If it
+  // refuses, sign-up fails (loudly, behind the flag) rather than falling back to the real email.
+  const redesign = isSignupRedesignEnabled();
+  const shadowEmail = redesign ? `${randomUUID()}@${PLACEHOLDER_EMAIL_DOMAIN}` : email;
   const { data, error } = await supabaseAdmin.auth.admin.createUser({
-    email,
+    email: shadowEmail,
     email_confirm: true,
   });
 
@@ -246,6 +256,15 @@ export async function signUpWorkosFirst(
     body: JSON.stringify({ external_id: userId }),
   });
   if (!putRes.ok) {
+    if (redesign) {
+      // FATAL under the redesign: the self-heal below matches by REAL email, and this shadow row holds a
+      // placeholder, so a missing external_id could never be repaired and the next sign-in would create a
+      // second account. Roll both rows back so the person can simply retry (D1.2: link by external_id only).
+      console.error('[workosSignup] external_id write failed under redesign — rolling back:', putRes.status);
+      await fetch(`${WORKOS_API}/user_management/users/${workosUser.id}`, { method: 'DELETE', headers }).catch(() => undefined);
+      await supabaseAdmin.auth.admin.deleteUser(userId).catch(() => undefined);
+      return { ok: false, code: 'WORKOS_ERROR' };
+    }
     // Not fatal: provisionWorkosUser() links by email on first sign-in.
     console.error(
       '[workosSignup] external_id write failed:',

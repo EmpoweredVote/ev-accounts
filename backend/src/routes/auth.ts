@@ -1,6 +1,7 @@
 import { Router } from 'express';
 import rateLimit from 'express-rate-limit';
 import { createSharedRateLimitStore } from '../lib/rateLimitStore.js';
+import { isSignupRedesignEnabled } from '../lib/signupRedesign.js';
 import { z } from 'zod';
 import { isAuthApiError, isAuthRetryableFetchError } from '@supabase/supabase-js';
 import { signUpWithEmail, signInWithEmail, signOutUser, recordLogout } from '../lib/authService.js';
@@ -124,6 +125,18 @@ const signUpBodySchema = z.object({
 });
 
 /**
+ * Sign-up body when the redesign flag is on (D2, D31): email and password only. No display name (Inform users
+ * have no visible name), and no invite_code / legal_name: a Connect account is made by POST /api/signup/finish
+ * after the email is verified. `.strict()` rejects those fields instead of ignoring them.
+ */
+const signUpBodySchemaRedesign = z.object({
+  email: z.string().email(),
+  password: z.string().min(8),
+  defer_verification_email: z.boolean().optional(),
+  guest_state: signUpBodySchema.shape.guest_state,
+}).strict();
+
+/**
  * POST /api/auth/signup
  *
  * Two credential paths, selected by env.AUTHKIT_PRIMARY (decision 0002):
@@ -146,7 +159,9 @@ const signUpBodySchema = z.object({
  * when a new auth user is created.
  */
 router.post('/signup', authLimiter, async (req: Request, res: Response): Promise<void> => {
-  const parsed = signUpBodySchema.safeParse(req.body);
+  // Flag off: today's schema and behaviour, untouched. Flag on: email + password only (see above).
+  const redesign = isSignupRedesignEnabled();
+  const parsed = redesign ? signUpBodySchemaRedesign.safeParse(req.body) : signUpBodySchema.safeParse(req.body);
   if (!parsed.success) {
     const firstIssue = parsed.error.issues[0];
     res.status(422).json({
@@ -156,7 +171,10 @@ router.post('/signup', authLimiter, async (req: Request, res: Response): Promise
     return;
   }
 
-  const { email, password, display_name, guest_state, legal_name, invite_code } = parsed.data;
+  const { email, password, guest_state } = parsed.data;
+  const { display_name, legal_name, invite_code } = parsed.data as {
+    display_name?: string; legal_name?: string; invite_code?: string;
+  };
 
   // Phase 24: Pre-validate invite code BEFORE creating the auth user.
   // If the code is absent or invalid, bail out early — this prevents orphaned
@@ -298,7 +316,8 @@ router.post('/signup', authLimiter, async (req: Request, res: Response): Promise
   // we ONLY do this UPDATE when no invite_code is present (Inform path).
   // Non-fatal: if the UPDATE fails, the user is already created — they can update
   // display_name from the profile page later. We log and continue.
-  if (!invite_code) {
+  // With the redesign flag on, an Inform sign-up stores NO display name at all (D2): there is none to store.
+  if (!invite_code && !redesign) {
     try {
       await pool.query(
         `UPDATE public.users

@@ -46,3 +46,13 @@ export async function getAccountEmail(userId: string): Promise<string | null> {
     return null;
   }
 }
+
+/**
+ * The email to SHOW the account holder. Old accounts: the Supabase address, exactly as before. A placeholder
+ * address (new sign-ups with the redesign flag on) is never shown: the real one comes from WorkOS, or '' if
+ * WorkOS cannot be reached (an empty string, not the placeholder, so nothing fake is displayed).
+ */
+export async function resolveShownEmail(userId: string, supabaseEmail: string | null | undefined): Promise<string> {
+  if (!isPlaceholderEmail(supabaseEmail)) return supabaseEmail ?? '';
+  return (await getWorkosEmail(userId)) ?? '';
+}
