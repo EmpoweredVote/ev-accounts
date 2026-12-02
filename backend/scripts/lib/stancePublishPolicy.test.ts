@@ -1,5 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import { decidePublish, type PolicyInput } from './stancePublishPolicy.js';
+import { planRefresh } from './stanceRefresh.js';
 import type { GateFinding } from './stanceGate.js';
 
 const f = (check_id: GateFinding['check_id'], severity: GateFinding['severity']): GateFinding =>
@@ -177,5 +178,121 @@ describe('human-saved own-site copies (ruling 2026-10-07)', () => {
   });
   it('a high gate finding still wins', () => {
     expect(decidePublish({ ...saved, gateFindings: [f('no-source', 'high')] })).toEqual({ action: 're-research', reasons: ['gate-high'] });
+  });
+});
+
+// Refresh (runner, 2026-12-01: "we should allow rewrites of evidence or summaries even if the stance itself did not
+// change"). The value already stored equals the proposed one, but the reasoning, sources or evidence differ: the row is
+// refreshed — never re-valued. A row that holds a written position summary, or that a person still has to decide in
+// the review queue, is left alone and says why.
+describe('decidePublish — refresh of an unchanged value', () => {
+  const same: PolicyInput = { ...base, existingOpenSeasonValue: 2, displayedValue: 2, autoPushEnabled: false };
+  const stored = (over: Partial<NonNullable<PolicyInput['storedContext']>> = {}): PolicyInput['storedContext'] =>
+    ({ changed: ['reasoning'], summaryWritten: false, pendingReview: false, ...over });
+
+  it('same value, new reasoning → refresh, naming what changed', () => {
+    expect(decidePublish({ ...same, storedContext: stored({ changed: ['reasoning', 'sources', 'evidence'] }) }))
+      .toEqual({ action: 'refresh', changed: ['reasoning', 'sources', 'evidence'], reasons: [] });
+  });
+  it('is a refresh in review-all mode and with --auto-push alike (the batch yes covers it)', () => {
+    for (const autoPushEnabled of [true, false]) {
+      expect(decidePublish({ ...same, autoPushEnabled, storedContext: stored() }).action).toBe('refresh');
+    }
+  });
+  it('nothing differs → unchanged, as before', () => {
+    expect(decidePublish({ ...same, storedContext: stored({ changed: [] }) })).toEqual({ action: 'unchanged' });
+  });
+  it('no stored context row → unchanged: a refresh never creates a row', () => {
+    expect(decidePublish({ ...same, storedContext: null })).toEqual({ action: 'unchanged' });
+    expect(decidePublish(same)).toEqual({ action: 'unchanged' });
+  });
+  it('🔴 a row holding a written position summary is never refreshed (Stage 7b owns its reasoning)', () => {
+    expect(decidePublish({ ...same, storedContext: stored({ summaryWritten: true }) }))
+      .toEqual({ action: 'unchanged', reasons: ['summary-written'] });
+  });
+  it('a pair with a pending review row is left to the person deciding it', () => {
+    expect(decidePublish({ ...same, storedContext: stored({ pendingReview: true }) }))
+      .toEqual({ action: 'unchanged', reasons: ['pending-review'] });
+    expect(decidePublish({ ...same, storedContext: stored({ pendingReview: true, summaryWritten: true }) }))
+      .toEqual({ action: 'unchanged', reasons: ['summary-written', 'pending-review'] });
+  });
+  it('carries medium gate findings along for the preview; they do not stop a refresh', () => {
+    expect(decidePublish({ ...same, gateFindings: [f('statement-needs-review', 'medium'), f('level-unknown', 'medium')], storedContext: stored() }))
+      .toEqual({ action: 'refresh', changed: ['reasoning'], reasons: ['statement-evidence', 'gate-medium'] });
+  });
+  it('🔴 a different value is still value-change review — refresh never moves a value', () => {
+    expect(decidePublish({ ...same, existingOpenSeasonValue: 4, displayedValue: 4, storedContext: stored() }))
+      .toEqual({ action: 'review', reasons: ['value-change'] });
+  });
+  it('the same chair as an older season\'s fallback is still review (there is no open-season row to refresh)', () => {
+    expect(decidePublish({ ...same, existingOpenSeasonValue: null, displayedValue: 2, storedContext: stored() }))
+      .toEqual({ action: 'review', reasons: ['replaces-published-chair'] });
+  });
+  it('a defective or unverified row is never refreshed', () => {
+    expect(decidePublish({ ...same, gateFindings: [f('no-source', 'high')], storedContext: stored() }))
+      .toEqual({ action: 're-research', reasons: ['gate-high'] });
+    expect(decidePublish({ ...same, verifiedSourceCount: 0, storedContext: stored() }))
+      .toEqual({ action: 're-research', reasons: ['below-threshold'] });
+    expect(decidePublish({ ...same, gateFindings: [f('topic-out-of-scope', 'high')], storedContext: stored() }))
+      .toEqual({ action: 'out-of-scope' });
+  });
+  it('a stored blank (0) proposed again with new reasoning → refresh; a blank with nothing stored stays unchanged', () => {
+    const blank: PolicyInput = { ...same, proposedValue: 0, existingOpenSeasonValue: 0, displayedValue: 0 };
+    expect(decidePublish({ ...blank, storedContext: stored() })).toEqual({ action: 'refresh', changed: ['reasoning'], reasons: [] });
+    expect(decidePublish({ ...blank, existingOpenSeasonValue: null, displayedValue: null, storedContext: null }))
+      .toEqual({ action: 'unchanged' });
+    expect(decidePublish({ ...blank, storedContext: stored({ summaryWritten: true }) }))
+      .toEqual({ action: 'unchanged', reasons: ['summary-written'] });
+  });
+});
+
+describe('planRefresh — what a refresh would change', () => {
+  const ev = (source_url: string, snippet_index: number, snippet: string, batch_id = 'mn-01', id = `${source_url}#${snippet_index}`) =>
+    ({ id, source_url, snippet_index, snippet, batch_id });
+  const stored = {
+    reasoning: 'Sponsored SF 3631 (2025).', sources: ['https://a', 'https://b'], summary_sha256: null,
+    evidence: [ev('https://a', 1, 'span a'), ev('https://b', 2, 'span b')],
+  };
+  const proposed = {
+    reasoning: 'Sponsored SF 3631 (2025).', sources: ['https://b', 'https://a'],
+    evidence: [{ source_url: 'https://a', snippet_index: 1, snippet: 'span a' }, { source_url: 'https://b', snippet_index: 2, snippet: 'span b' }],
+  };
+
+  it('identical content (sources in another order) → nothing changed', () => {
+    expect(planRefresh(stored, proposed).changed).toEqual([]);
+  });
+  it('new reasoning only → reasoning', () => {
+    const p = planRefresh(stored, { ...proposed, reasoning: 'Sponsored SF 1429 and SF 4847 (2025).' });
+    expect(p.changed).toEqual(['reasoning']);
+    expect(p.oldReasoning).toBe('Sponsored SF 3631 (2025).');
+  });
+  it('whitespace at the ends is not a change', () => {
+    expect(planRefresh(stored, { ...proposed, reasoning: '  Sponsored SF 3631 (2025).\n' }).changed).toEqual([]);
+  });
+  it('a blank\'s stored "researched on" date is not a change; its body or reason is', () => {
+    const b = (reason: string, date: string, body: string) => `Blank in Season 3 (${reason}) — researched on ${date}. ${body}`;
+    const s = { ...stored, reasoning: b('no-evidence', '2026-11-19', 'No act on the ladder.') };
+    expect(planRefresh(s, { ...proposed, reasoning: b('no-evidence', '2026-12-01', 'No act on the ladder.') }).changed).toEqual([]);
+    expect(planRefresh(s, { ...proposed, reasoning: b('no-evidence', '2026-12-01', 'No act; SF 733 has no rung.') }).changed).toEqual(['reasoning']);
+    expect(planRefresh(s, { ...proposed, reasoning: b('direction-only', '2026-12-01', 'No act on the ladder.') }).changed).toEqual(['reasoning']);
+  });
+  it('evidence: adds the new, rewrites a changed span, removes what the new reasoning no longer cites', () => {
+    const p = planRefresh(stored, {
+      reasoning: stored.reasoning, sources: ['https://a', 'https://c'],
+      evidence: [{ source_url: 'https://a', snippet_index: 1, snippet: 'span a, longer' }, { source_url: 'https://c', snippet_index: 1, snippet: 'span c' }],
+    });
+    expect(p.changed).toEqual(['sources', 'evidence']);
+    expect(p.add.map((e) => e.source_url)).toEqual(['https://c']);
+    expect(p.change).toEqual([{ id: 'https://a#1', source_url: 'https://a', snippet_index: 1, oldSnippet: 'span a', newSnippet: 'span a, longer' }]);
+    expect(p.remove.map((e) => e.id)).toEqual(['https://b#2']);
+    expect(p.sources).toEqual(['https://a', 'https://c']);
+  });
+  it('🔴 a person\'s human-verified citation is kept, and its URL stays in sources', () => {
+    const human = ev('https://h', 0, '[Human verified during review]', 'human-review-1234');
+    const p = planRefresh({ ...stored, sources: [...stored.sources, 'https://h'], evidence: [...stored.evidence, human] }, proposed);
+    expect(p.remove).toEqual([]);
+    expect(p.keptHuman.map((e) => e.id)).toEqual(['https://h#0']);
+    expect(p.sources).toEqual(['https://b', 'https://a', 'https://h']);
+    expect(p.changed).toEqual([]);
   });
 });

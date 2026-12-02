@@ -15,6 +15,16 @@
  *
  * A BLANK (proposedValue 0, spec 2026-10-07-season2-blank-review-design.md §3.3) never auto-pushes:
  * a blank either replaces a chair voters see — a person decides that — or changes nothing.
+ *
+ * REFRESH (runner, 2026-12-01: "we should allow rewrites of evidence or summaries even if the stance itself did not
+ * change"). When the target season already holds the proposed value but the stored reasoning, sources or evidence
+ * differ (a re-code reworded the reasoning or cites other findings for the same seat), the row is `refresh`: the
+ * context row and its evidence are rewritten and the value is never touched (scripts/lib/stanceRefresh.ts). It is not
+ * queued for review: the value a person approved stands, and the batch's own yes (STAGE5.md step 13) covers the new
+ * wording. Two cases stay `unchanged` and say why: a row holding a written position summary (`summary-written`;
+ * Stage 7b's summary-write.ts owns that reasoning), and a pair a person still has to decide in the review queue
+ * (`pending-review`). A refresh only ever follows the checks a write needs (scope, gate-high, threshold), so a
+ * defective or unverified row is never refreshed.
  */
 import type { GateFinding } from './stanceGate.js';
 
@@ -22,9 +32,16 @@ export type ReviewReason =
   | 'unresolved-politician' | 'statement-evidence' | 'gate-medium' | 'value-change' | 'review-all-mode'
   | 'replaces-published-chair' | 'blank-replaces-published-chair' | 'human-saved-source';
 export type ReReason = 'gate-high' | 'below-threshold';
+/** What a refresh rewrites: the context row's reasoning, its sources, or its evidence snippets. */
+export type RefreshField = 'reasoning' | 'sources' | 'evidence';
+/** Why a row whose content differs is still left unchanged. */
+export type KeepReason = 'summary-written' | 'pending-review';
 export type Decision =
   | { action: 'auto-push' }
-  | { action: 'unchanged' }
+  | { action: 'unchanged'; reasons?: KeepReason[] }
+  // Same value, different reasoning/sources/evidence: rewrite the context row and evidence, never the value.
+  // `reasons` carries medium gate findings for the preview only; they do not stop a refresh.
+  | { action: 'refresh'; changed: RefreshField[]; reasons: ReviewReason[] }
   | { action: 'review'; reasons: ReviewReason[] }
   | { action: 're-research'; reasons: ReReason[] }
   // C43/D3: a scope finding is not a research defect — re-researching the same (person, topic) pair
@@ -59,6 +76,40 @@ export interface PolicyInput {
    * snippet (ruling 2026-10-07). They never count in verifiedSourceCount. Default 0.
    */
   humanSavedSourceCount?: number;
+  /**
+   * The target season's stored context row for this pair, compared with what this batch would write
+   * (stanceRefresh.planRefresh). Read only when the stored value equals the proposed one. null/absent = no context
+   * row: nothing to refresh, and a refresh never creates one.
+   */
+  storedContext?: StoredContextState | null;
+}
+
+export interface StoredContextState {
+  /** What differs between the stored row and this batch's row; empty = nothing to refresh. */
+  changed: RefreshField[];
+  /** The row's summary_sha256 is set: a Stage 7b position summary was written there. */
+  summaryWritten: boolean;
+  /** A `pending` review row exists for the pair in this season. */
+  pendingReview: boolean;
+}
+
+/** The value is unchanged: refresh the stored content when it differs, unless a summary or a pending review owns it. */
+function unchangedOrRefresh(i: PolicyInput, reasons: ReviewReason[]): Decision {
+  const s = i.storedContext;
+  if (!s || s.changed.length === 0) return { action: 'unchanged' };
+  const keep: KeepReason[] = [];
+  if (s.summaryWritten) keep.push('summary-written');
+  if (s.pendingReview) keep.push('pending-review');
+  if (keep.length) return { action: 'unchanged', reasons: keep };
+  return { action: 'refresh', changed: [...s.changed], reasons };
+}
+
+/** The medium gate findings as review reasons (statement evidence first). */
+function mediumReasons(i: PolicyInput): ReviewReason[] {
+  const reasons: ReviewReason[] = [];
+  if (i.gateFindings.some((f) => f.check_id === 'statement-needs-review')) reasons.push('statement-evidence');
+  if (i.gateFindings.some((f) => f.severity === 'medium' && f.check_id !== 'statement-needs-review')) reasons.push('gate-medium');
+  return reasons;
 }
 
 /**
@@ -89,7 +140,7 @@ export function decidePublish(i: PolicyInput): Decision {
   if (i.proposedValue === 0) return decideBlank(i);
   if (supportedOnlyByHumanSaved(i)) return { action: 'review', reasons: ['human-saved-source'] };
   if (i.verifiedSourceCount < i.threshold) return { action: 're-research', reasons: ['below-threshold'] };
-  if (i.existingOpenSeasonValue !== null && i.existingOpenSeasonValue === i.proposedValue) return { action: 'unchanged' };
+  if (i.existingOpenSeasonValue !== null && i.existingOpenSeasonValue === i.proposedValue) return unchangedOrRefresh(i, mediumReasons(i));
   // Ruling 2026-09-24: a row that would change what voters see now is never written without a
   // person, even with --auto-push. With no open-season value, a displayed value can only be an
   // older season's chair (or blank) shown as the fallback — and the write REPLACES it, because the
@@ -100,9 +151,7 @@ export function decidePublish(i: PolicyInput): Decision {
   // OPEN-season value, where nothing voters see would move).
   const replacesFallback = i.existingOpenSeasonValue === null && i.displayedValue !== null;
 
-  const reasons: ReviewReason[] = [];
-  if (i.gateFindings.some((f) => f.check_id === 'statement-needs-review')) reasons.push('statement-evidence');
-  if (i.gateFindings.some((f) => f.severity === 'medium' && f.check_id !== 'statement-needs-review')) reasons.push('gate-medium');
+  const reasons = mediumReasons(i);
   // 🔴 A value already in the open season is never changed without a human — including a 0 (blank).
   if (i.existingOpenSeasonValue !== null) reasons.push('value-change');
   if (replacesFallback) reasons.push('replaces-published-chair');
@@ -115,7 +164,7 @@ export function decidePublish(i: PolicyInput): Decision {
  * A blank (spec §3.3, operator ruling 2026-10-07 Q1: a blank where voters see nothing writes nothing).
  *
  *   voters see nothing (no row, or a blank) and the open season holds nothing → unchanged
- *   the open season already holds 0                                            → unchanged
+ *   the open season already holds 0                                            → unchanged (or refresh)
  *   voters see an older season's chair (the fallback)                          → review
  *   the open season holds a chair                                              → review (value-change)
  *
@@ -124,7 +173,9 @@ export function decidePublish(i: PolicyInput): Decision {
  * that removes a chair must name the sources it examined, and its context row cites them.
  */
 function decideBlank(i: PolicyInput): Decision {
-  if (i.existingOpenSeasonValue === 0) return { action: 'unchanged' };
+  if (i.existingOpenSeasonValue === 0) {
+    return unchangedOrRefresh(i, i.gateFindings.some((f) => f.severity === 'medium') ? ['gate-medium'] : []);
+  }
   const showsChair = i.displayedValue !== null && i.displayedValue !== 0;
   if (i.existingOpenSeasonValue === null && !showsChair) return { action: 'unchanged' };
   if (supportedOnlyByHumanSaved(i)) return { action: 'review', reasons: ['human-saved-source', 'blank-replaces-published-chair'] };

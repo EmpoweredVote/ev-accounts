@@ -164,10 +164,13 @@ No new table.
   citation order) on the person's `politician_context` row for that topic and season. It replaces the coder's
   reasoning text **(builder's call:** keep the coder's text in the batch folder as history; the migration or write
   tool records the old value, root `CLAUDE.md`). `politician_context_evidence` snippets stay as they are.
-- **`doesnt-fit` people:** Stage 5 already writes them a `value = 0` answer and a `politician_context` row (the
-  coder's blank reasoning and the URLs it examined; `stage5Write.ts` `planBatch`), so there is no orphan to
-  explain. What hides it is the read: `getPoliticianContext` returns nothing when the season's answer is `0`. The
-  summary step overwrites that row's `reasoning` and `sources`, and a new column
+- **`doesnt-fit` people:** this section first said Stage 5 already writes them a `value = 0` answer and a
+  `politician_context` row. **Corrected 2026-12-01:** only a person queued for review (one with an older answer)
+  gets them, when that row is approved; in Season 3 gun-policy that was 72 of 828, and 756 had neither. So the summary
+  step creates both rows for a `doesnt-fit` person with no row, when the database records that outcome for the season
+  and the person has no answer for the topic in any season (RULINGS.md, Position summaries, Ruling 9).
+  What hides a blank's context is the read: `getPoliticianContext` returns nothing when the season's answer is `0`.
+  The summary step writes (or overwrites) that row's `reasoning` and `sources`, and a new column
   `politician_context.summary_sha256` records the sha256 of the checked summary text. The read serves a `0`-answer
   context **only when** that column equals the sha256 of the stored `reasoning`, so a coder's blank notes never
   reach a voter, and text edited after the check falls back to hidden. Mark the read `-- @zero-scope:` (root

@@ -662,8 +662,19 @@ fail. An own-words seat that names no bill is flagged; that is expected, and it 
 ADMIN_INGEST_TOKEN=placeholder npx tsx --env-file=.env scripts/verify-stance-research.ts --dir <batch> --season draft --threshold 1 --batch-id <batch>
 ```
 
-Read the counts (review, unchanged, re-research) and `publish-report.json`. Every seat needs at least one verified
-source. A blank whose old answer has no verified source is queued but cannot be approved: name those in the
+Read the counts (review, unchanged, re-research, refresh) and `publish-report.json`. Every seat needs at least one verified
+source.
+
+**Refresh (2026-12-01).** A person whose value the draft season already holds (after a re-code that kept the seat or
+the blank) is `refresh`, not `unchanged`, when the stored reasoning, sources or evidence differ from this batch's. The
+runner: "we should allow rewrites of evidence or summaries even if the stance itself did not change". `--apply`
+rewrites the context row's reasoning and sources and makes its evidence match the new verified snippets; 🔴 it never
+writes the value. Read `refresh-preview.md` (old and new reasoning, per person) and put the refresh count in the
+preview. A refresh is **not** queued for review: the value a person approved stands, and this batch's yes covers the
+new wording. It is left alone (`unchanged`, with the reason) for a row that holds a written position summary
+(`summary-written`; section 7b owns it) and for a pair with a pending review row (`pending-review`). A blank with no
+stored row stays `unchanged`: a refresh never creates a row. The old content goes to `refresh-undo-<batch>.jsonl`
+before the write. Worked example: `s3-prep-gun-policy/stage5/write/mn-03-stale/refresh-dry-run/`. A blank whose old answer has no verified source is queued but cannot be approved: name those in the
 preview. A host whose certificate chain is incomplete needs `NODE_EXTRA_CA_CERTS` (Ohio,
 `write/federal-merrin/`).
 
@@ -681,7 +692,7 @@ Write nothing until the runner says yes **for this batch**.
    those people would stay live. Running it again for the same people replaces their outcome and their passages.
    It refuses any season but the draft one.
 2. `verify-stance-research.ts` with the step 12 flags plus `--apply --editor-id <editor uuid>`. It queues every row
-   for review (review-all).
+   for review (review-all), and rewrites each `refresh` row in place (step 12), with its undo file.
 3. Read back (`readback.ts --topic <key> <batch>/pids-write.txt --batch-id <batch>`): outcomes by type, passages, and review rows by status must
    match the preview.
 4. Add the counts to `PREVIEW.md` under "WRITTEN", and a line to the topic's hand-over log.
@@ -721,7 +732,8 @@ leaves files in `<stage5>/summaries/<batch>/`.
 | 5 | (retired) Second opinion | `summary-second-opinion.ts` is no longer a step (runner, 2026-12-01). Old `checks.jsonl` lines are still read | — |
 | 6 | Write, dry run | `summary-write.ts --profile … --batch <name>` | `PREVIEW.md`, `held.md`; prints the all-pass rate and how often the two Claude checks agree |
 | 7 | 🛑 The runner's yes for this batch (the batch stop) | show `PREVIEW.md` and `held.md` | nothing |
-| 8 | Write | `summary-write.ts --profile … --batch <name> --apply --yes "<the runner's words>"` | `old-context.jsonl`, `write-log.jsonl` |
+| 7b | Check the database | `summary-write.ts --profile … --batch <name> --check-db --editor-id <uuid>` | nothing; prints who would be updated, who would get blank rows, and who is refused, then rolls back |
+| 8 | Write | `summary-write.ts --profile … --batch <name> --apply --yes "<the runner's words>" --editor-id <uuid>` | `old-context.jsonl`, `created-rows.jsonl`, `write-log.jsonl` |
 
 - **Step 3** sends a draft that fails the lint (a missing citation, an unknown finding id, a rung word, a party
   word) to `lint-refused.jsonl`. It never reaches a checker. A refused person, or one a checker failed, may be
@@ -818,12 +830,21 @@ leaves files in `<stage5>/summaries/<batch>/`.
   (`split-codes.ts --replace`) before writing their summaries. An older code has no list, so only a finding fetched
   after `coded_at` counts for it, which misses one saved later with an older fetch time. First run on gun policy: 13
   of 4,522 codes, 12 of them Minnesota sponsorships saved about 20 minutes after that state was coded.
+- **A refresh never overwrites a summary** (2026-12-01). Section 7's refresh (step 12) rewrites `politician_context`
+  reasoning only where `summary_sha256` is NULL; a row holding a written summary is reported `summary-written` and left
+  alone. A refresh before a summary is fine: the summary write later replaces the code reasoning, as it does today.
 - **The seat it was checked against.** Step 3 records each summary's code (outcome, seat value, and a sha256 of the
   code file). The write re-reads `codes/<politician_id>.json` and holds the row ("code changed since check") if any of
   the three differs. After a re-code, run steps 3-6 again for that person.
 - **The dry run is the default.** Without `--apply` it writes no row. With `--apply --yes` it writes the draft season
-  only, in one transaction, as an `UPDATE` of an existing `politician_context` row (it never creates a seat or a
-  blank). The old reasoning and sources go to `old-context.jsonl` first. It refuses a summary whose text no longer
+  only, in one transaction, as an `UPDATE` of an existing `politician_context` row. The old reasoning and sources go
+  to `old-context.jsonl` first. It never creates a seat. For a `doesnt-fit` person with no row (Ruling 9) it creates
+  the blank answer (`value = 0`) and the context row, but only when the database records that same outcome for the
+  season and the person has no answer for the topic in any season (otherwise: the review queue). That needs
+  `--editor-id` (the editor uuid `approve-batch.ts` uses), and each pair goes to `created-rows.jsonl` first, with the run's `run_id`. A run
+  that rolls back leaves its lines there, so an undo deletes only rows whose `run_id` is also in `write-log.jsonl`
+  (written after the commit). `--check-db` runs the same transaction and rolls it back; run it and show the runner the counts
+  before asking for the yes. It refuses a summary whose text no longer
   matches its sha256, an off-topic row, and a duplicated row.
 - 🔴 **Apply needs the `summary_sha256` column.** Its migration is applied on its own, with the runner's yes, before
   any `--apply`. Without it the write fails; do not work around it.

@@ -349,6 +349,18 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
   (`.planning/research/s3-prep-gun-policy/stage5/write/nc-01-close/PREVIEW.md`).
 - **Scope:** every topic.
 
+### A refresh of an unchanged value is not sent back to review
+- **Ruling:** when a re-code keeps a person's stance value but changes the reasoning, sources or evidence, the write
+  batch refreshes that row (`refresh` in `verify-stance-research.ts`) without a new review row. The batch's own yes
+  (PREVIEW.md, step 13) covers the new wording. The value is never written. The old reasoning, sources and evidence go
+  to `<batch>/refresh-undo-<batch>.jsonl` before any write. A row that holds a written position summary
+  (`summary_sha256` set, Stage 7b) and a pair with a pending review row are left alone.
+- **Date and source:** 2026-12-01, Chris Andrews ("we should allow rewrites of evidence or summaries even if the
+  stance itself did not change"; option A chosen over B, a `reasoning-refresh` review row), after the gun-policy
+  re-code of 13 stale codes (`.planning/research/s3-prep-gun-policy/stage5/recode-stale-2026-12-01.md`). Built in
+  PR #1698; first used on batch `mn-03-stale`.
+- **Scope:** every topic.
+
 ### OnTheIssues and Wikipedia are never sources
 - **Ruling:** OnTheIssues and Wikipedia are finding aids only: use them to find a primary source, then cite that.
   Neither is cited as stance evidence, and neither is listed as an "examined" old source on a blank row. An answer
@@ -480,8 +492,24 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
   - **Amended 2026-12-01: what a bill does needs the bill text.** A bill described only from a finding's note, with no
     bill text stored, is a real error, even when the note is probably right. Runner: "No, needs bill text". Cite a
     bill whose text is stored, or say only how the person voted or what they said.
+  - **Amended 2026-12-01 (gun policy, Oregon batch `or-01`): explaining a legal term the text does not define is a
+    real error.** OR HB 2005 (2023) bans an "undetectable firearm"; "a bill to ban guns that metal detectors cannot
+    find" adds a definition the stored text does not show. The checks split on it (10 disagreements and 3 fails of
+    78), and 24 of 78 drafts used the phrase, because the writer template gave it as its example. Runner: "Error,
+    rewrite 12". Say "undetectable guns". The writer template's example and rule now say so. This is not the
+    plain-name reading: a plain name says the same thing in everyday words; an explanation adds what the thing is.
 - **Date and source:** 2026-11-22, Chris Andrews, in conversation, on the answer keys in
   `.planning/research/s3-prep-gun-policy/stage5/summaries/consistency-test/key/` and `…/trial-nv/key.html`.
+- **Ruling 9, a doesn't-fit summary gets its own blank rows:** the summary design assumed Stage 5 gives every
+  `doesnt-fit` person a `value = 0` answer and a `politician_context` row. It does not: in Season 3 gun-policy, 72 of
+  828 had them on 2026-12-01 (each made when a review row for a person with an older answer was approved); 756 had
+  neither, so their checked summaries had nowhere to go. The summary write now creates both rows for such a person,
+  with the summary and its `summary_sha256`, when the database records the same `doesnt-fit` outcome for the season
+  and the person has no answer for the topic in any season. A person with an older answer still goes through the
+  review queue, and a seated person with no row is still refused: a summary never creates a seat. Runner: "Yes, plan
+  that fix".
+- **Date and source:** 2026-12-01, Chris Andrews, in conversation after round 5 (`sample-04`), when 6 of its 29
+  passed summaries were refused for having no context row.
 
 ## Topic-scoped readings
 
