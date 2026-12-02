@@ -162,41 +162,27 @@ const rc = (o: Record<string, unknown>) => ({
 });
 
 describe('getCouncilSponsorshipsByPolitician', () => {
-  it('carries published topic tags by bill, and null for an item not classified yet (CA_0440)', async () => {
-    sponsorshipsData({
-      own: [own({ bill_id: 'b1' }), own({ bill_id: 'b2' }), own({ bill_id: 'b3' })],
-      tags: [{ bill_id: 'b1', tags: ['topic-uuid', 'Healthcare and Social Safety Nets'] }, { bill_id: 'b2', tags: [] }],
-    });
-    const out = await getCouncilSponsorshipsByPolitician(PID);
-    const byBill = Object.fromEntries(out.items.map((i) => [i.bill_id, i.topic_tags]));
-    expect(byBill).toEqual({ b1: ['topic-uuid', 'Healthcare and Social Safety Nets'], b2: [], b3: null });
-    expect(Object.fromEntries(out.items.map((i) => [i.bill_id, i.subjects]))).toEqual({ b1: null, b2: null, b3: null });
-    const tagCall = mockQuery.mock.calls.find(([sql]) => String(sql).includes('bill_topic_tags'))!;
-    expect(String(tagCall[0])).toContain("k.status = 'published'");
-    expect(String(tagCall[0])).toContain("t.status = 'published'");
-    expect([...(tagCall[1] as any[])[0]].sort()).toEqual(['b1', 'b2', 'b3']);
-  });
-
-  it('once the subject tables exist, serves subjects and derives topic_tags from them (design §9b)', async () => {
+  it('once the subject tables exist, serves subjects, null for an item not classified yet, and no topic_tags (design §9b)', async () => {
     const hc = 'Healthcare and Social Safety Nets';
     sponsorshipsData({
       own: [own({ bill_id: 'b1' }), own({ bill_id: 'b2' }), own({ bill_id: 'b3' })],
       subjectTags: [
         { bill_id: 'b1', ceremonial: false, items: [
-          { key: 'healthcare', label: 'Healthcare', category: hc, topic_ids: ['topic-uuid'], topic_categories: [hc] },
-          { key: 'public-health', label: 'Public health', category: hc, topic_ids: [], topic_categories: [] },
+          { key: 'healthcare', label: 'Healthcare', category: hc },
+          { key: 'public-health', label: 'Public health', category: hc },
         ] },
         { bill_id: 'b2', ceremonial: true, items: [] },
       ],
     });
     const out = await getCouncilSponsorshipsByPolitician(PID);
-    const byBill = Object.fromEntries(out.items.map((i) => [i.bill_id, [i.topic_tags, i.subjects]]));
+    const byBill = Object.fromEntries(out.items.map((i) => [i.bill_id, i.subjects]));
     expect(byBill).toEqual({
-      b1: [['topic-uuid'], [{ key: 'healthcare', label: 'Healthcare', category: hc }, { key: 'public-health', label: 'Public health', category: hc }]],
-      b2: [[], []],
-      b3: [null, null],
+      b1: [{ key: 'healthcare', label: 'Healthcare', category: hc }, { key: 'public-health', label: 'Public health', category: hc }],
+      b2: [],
+      b3: null,
     });
     expect(mockQuery.mock.calls.some(([sql]) => String(sql).includes('bill_topic_tags'))).toBe(false);
+    expect(out.items.every((i) => !('topic_tags' in i))).toBe(true);
     const call = mockQuery.mock.calls.find(([sql]) => String(sql).includes('bill_subject_tags'))!;
     expect(String(call[0])).toContain("k.status = 'published'");
     expect(String(call[0])).toContain("t.status = 'published'");

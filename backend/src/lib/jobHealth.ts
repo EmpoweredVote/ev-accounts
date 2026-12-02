@@ -12,6 +12,8 @@
  *     ev-jobs-* service inherits it). This check adds proof-of-run staleness on top, for
  *     the failure Render cannot see: a job that stopped being scheduled, or that exits 0
  *     having done nothing.
+ *   - The weekly record-topics run on the operator's Mac (rule (g)): it leaves no mark of its own, so a queue whose
+ *     oldest bill is over 9 days old is the sign it stopped.
  *   - pg_cron (Supabase Cron): Supabase has no built-in alert, so this is the only
  *     watcher. Read through ops.pg_cron_health() / ops.http_trigger_health() (CA_0332),
  *     because ev_api cannot read the cron schema.
@@ -32,6 +34,7 @@ import {
   type PgCronRow,
   type Problem,
   type ProofRow,
+  type QueueRow,
   type RunPlausibilityRow,
   type StrandedRow,
 } from './jobHealthRules.js';
@@ -202,7 +205,15 @@ export async function runJobHealthCheck(): Promise<JobHealthResult> {
     plausibility.push({ job: p.job, metric: p.metric, min: p.min, max: p.max, finishedAt: row?.finished_at ?? null, value: row?.value ?? null });
   }
 
-  const problems = evaluate({ now, pgCron, proofs, http, stranded, fecCoverage, plausibility, staleOverrideMinutes });
+  // Bills waiting for the weekly Mac run. The queue is small (empty after each run); no index on queued_at needed.
+  const queueRow = (
+    await pool.query<{ count: number; oldest_queued_at: Date | null }>(
+      `SELECT count(*)::int AS count, min(queued_at) AS oldest_queued_at FROM essentials.bill_topic_queue`,
+    )
+  ).rows[0];
+  const queue: QueueRow = { count: queueRow?.count ?? 0, oldestQueuedAt: queueRow?.oldest_queued_at ?? null };
+
+  const problems = evaluate({ now, pgCron, proofs, http, stranded, fecCoverage, plausibility, queue, staleOverrideMinutes });
   const lines = problems.map((p) => formatProblemLine(p, now));
   console.info(
     `[job-health] checked ${pgCron.length} pg_cron jobs, ${proofs.length} Render proofs` +
