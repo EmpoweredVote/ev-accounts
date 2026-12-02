@@ -43,7 +43,12 @@ beforeEach(() => {
     if (url.endsWith('/signup/check-address')) return state.addressHttp === 200 ? json(200, { ok: true, city: 'BLOOMINGTON', state: 'IN' }) : json(state.addressHttp, { code: state.addressCode });
     if (url.endsWith('/signup/suggest-name')) return json(200, { name: state.suggest });
     if (url.endsWith('/signup/check-name')) return json(200, { status: state.nameStatus });
-    if (url.endsWith('/signup/finish')) return json(state.finishHttp, state.finishBody);
+    if (url.endsWith('/signup/finish')) {
+      // Like the real server: once the account is made, /account/me reports Connect (this caught a real bug:
+      // the "who may use this flow" redirect fired on the refreshed tier and skipped the done screen).
+      if (state.finishHttp === 201) state.tier = 'connected';
+      return json(state.finishHttp, state.finishBody);
+    }
     if (url.endsWith('/auth/signup')) return json(201, { id: 'u1' });
     if (url.endsWith('/auth/workos/authenticate')) return json(200, { status: 'email_verification_required' });
     if (url.endsWith('/auth/workos/verify-email')) return json(200, { access_token: 'TOK' });

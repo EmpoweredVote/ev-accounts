@@ -43,6 +43,7 @@ import { signupRedesignEnabled } from './lib/signupFlag';
 import SignupRoute from './pages/signup/SignupRoute';
 import InformFlow from './pages/signup/InformFlow';
 import ConnectFlow from './pages/signup/ConnectFlow';
+import PreviewIndex from './pages/signup/PreviewIndex';
 
 function App() {
   // Restore the sign-in from the session cookie. The token is held in memory
@@ -61,6 +62,7 @@ function App() {
       {/* Sign-up redesign (flag VITE_SIGNUP_REDESIGN, off by default): flag off = the two old pages, unchanged. */}
       <Route path="/signup" element={signupRedesignEnabled ? <SignupRoute /> : <Signup />} />
       <Route path="/signup/inform" element={signupRedesignEnabled ? <InformFlow /> : <InformSignup />} />
+      {import.meta.env.DEV && signupRedesignEnabled && <Route path="/signup/preview" element={<PreviewIndex />} />}
       <Route path="/signup/connect" element={signupRedesignEnabled ? <ConnectFlow /> : <Navigate to="/login" replace />} />
       <Route path="/email-confirmed" element={<EmailConfirmed />} />
       <Route path="/forgot-password" element={<ForgotPassword />} />

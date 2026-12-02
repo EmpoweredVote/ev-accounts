@@ -67,8 +67,13 @@ export default function ConnectFlow() {
 
   const arrivedWithCode = useRef(Boolean(peekCapturedCode()));
 
+  // Set the moment the account is made. The refreshed account then reports "connected", and without this the
+  // effect below would send the person to /profile and skip the done screen (found in the browser, Phase 5).
+  const finished = useRef(false);
+
   // A signed-in person who is not Inform has no use for this flow.
   useEffect(() => {
+    if (finished.current) return;
     if (!isLoading && isAuthenticated && user && user.tier !== 'inform' && screen !== 'done') navigate('/profile', { replace: true });
   }, [isLoading, isAuthenticated, user, screen, navigate]);
 
@@ -180,6 +185,7 @@ export default function ConnectFlow() {
         legal_name: legalName, address, code: useCode, name,
         name_source: name === suggested ? 'generated' : 'chosen',
       }, accessToken);
+      finished.current = true;
       setResult({ displayName: r.display_name, city: r.city, state: r.state, matched: r.districts_matched });
       setRaceError(null);
       try { await hydrateAccount(accessToken, user?.email ?? ''); } catch { /* the done screen still shows */ }
