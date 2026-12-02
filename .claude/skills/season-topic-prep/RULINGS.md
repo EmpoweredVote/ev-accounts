@@ -349,6 +349,18 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
   (`.planning/research/s3-prep-gun-policy/stage5/write/nc-01-close/PREVIEW.md`).
 - **Scope:** every topic.
 
+### A refresh of an unchanged value is not sent back to review
+- **Ruling:** when a re-code keeps a person's stance value but changes the reasoning, sources or evidence, the write
+  batch refreshes that row (`refresh` in `verify-stance-research.ts`) without a new review row. The batch's own yes
+  (PREVIEW.md, step 13) covers the new wording. The value is never written. The old reasoning, sources and evidence go
+  to `<batch>/refresh-undo-<batch>.jsonl` before any write. A row that holds a written position summary
+  (`summary_sha256` set, Stage 7b) and a pair with a pending review row are left alone.
+- **Date and source:** 2026-12-01, Chris Andrews ("we should allow rewrites of evidence or summaries even if the
+  stance itself did not change"; option A chosen over B, a `reasoning-refresh` review row), after the gun-policy
+  re-code of 13 stale codes (`.planning/research/s3-prep-gun-policy/stage5/recode-stale-2026-12-01.md`). Built in
+  PR #1698; first used on batch `mn-03-stale`.
+- **Scope:** every topic.
+
 ### OnTheIssues and Wikipedia are never sources
 - **Ruling:** OnTheIssues and Wikipedia are finding aids only: use them to find a primary source, then cite that.
   Neither is cited as stance evidence, and neither is listed as an "examined" old source on a blank row. An answer
