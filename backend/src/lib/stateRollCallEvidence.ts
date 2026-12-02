@@ -3948,7 +3948,7 @@ function readMaineSenate(bodies: string[], r: MeVoteRef): MeVoteRecord {
     if (label === 'Mr. President') { unnamed.push({ label, why: 'the vote names the President by office, not by name' }); return label; }
     const ini = / (\p{Lu})\.$/u.exec(label);
     const sur = ini ? label.slice(0, -3) : label;
-    const fits = list.names.filter((n) => (fold(dropSuffix(n)) === fold(sur) || fold(dropSuffix(n)).endsWith(` ${fold(sur)}`)) && (!ini || n.startsWith(ini[1])));
+    const fits = list.names.filter((n) => (dropSuffix(fold(n)) === fold(sur) || dropSuffix(fold(n)).endsWith(` ${fold(sur)}`)) && (!ini || n.startsWith(ini[1])));
     if (fits.length === 1) return fits[0];
     unnamed.push({ label, why: fits.length ? `${fits.length} senators of the list share it (${fits.join(', ')})` : 'no senator of the list has it' });
     return label;
@@ -4020,7 +4020,7 @@ function meRecordText(items: Item[], r: MeVoteRef): { text: string; nth: string;
   const began = meDay(Number(title[5]), ME_MONTHS.indexOf(title[3]) + 1, Number(title[4]));
   if (!began || began > r.recordDay! || !meInLegislature(began, r.legislature!)) throw new Error(`the session the title page names began ${began ?? 'on no real day'}, not before ${r.recordDay}`);
   const head = r.chamber === 'House'
-    ? new RegExp(`^(?:JOURNAL AND )?LEGISLATIVE RECORD - HOUSE, (${ME_MONTHS.join('|')}) (\\d{1,2}), (\\d{4})$`)
+    ? new RegExp(`^${r.legislature === 127 ? '' : 'JOURNAL AND '}LEGISLATIVE RECORD - HOUSE, (${ME_MONTHS.join('|')}) (\\d{1,2}), (\\d{4})$`)
     : new RegExp(`^LEGISLATIVE RECORD - SENATE, (?:${ME_WEEKDAYS}), (${ME_MONTHS.join('|').toUpperCase()}) (\\d{1,2}), (\\d{4})$`);
   const foot = r.chamber === 'House' ? /^H-\d{1,4}$/ : /^S-\d{1,4}$/;
   const lines: string[] = [];
@@ -4050,6 +4050,8 @@ function meRecordText(items: Item[], r: MeVoteRef): { text: string; nth: string;
 
 /** A Senate label printed in capitals, its office dropped ("PRESIDENT PRO TEMPORE MASON"), with a shared surname's initial. */
 const ME_RECORD_SENATOR = /^(?:PRESIDENT (?:PRO TEMPORE )?)?(\p{Lu}[\p{Lu}'’ -]*\p{Lu})(?:,? (\p{Lu})\.)?$/u;
+/** The 127th's presiding officer, printed by office and full name ("THE PRESIDENT PRO TEMPORE GARRETT P. MASON", "THE PRESIDENT - MICHAEL D. THIBODEAU"). */
+const ME_RECORD_PRESIDING = /^THE PRESIDENT(?: PRO TEMPORE)?(?: -)? (\p{Lu}[\p{Lu}'’-]+)(?: \p{Lu}[\p{Lu}'’.-]*)* (\p{Lu}[\p{Lu}'’-]+)$/u;
 /** A House label: a surname of one or more words, a shared one with its initial after a space ("Austin B", "Talbot Ross"). */
 const ME_RECORD_HOUSE = /^(\p{Lu}[\p{L}'’ -]*\p{Ll})(?: (\p{Lu}))?$/u;
 
@@ -4169,10 +4171,13 @@ function readMaineRecord(body: string, r: MeVoteRef): MeVoteRecord {
   const all: string[] = [];
   for (const [v, s] of lists) {
     for (const l of meList(s)) {
-      const m = ME_RECORD_SENATOR.exec(l);
+      // the presiding officer by full name: the family name, and the first given name in full
+      const pr = ME_RECORD_PRESIDING.exec(l);
+      const m = pr ? [l, pr[2], undefined] as const : ME_RECORD_SENATOR.exec(l);
       if (!m) throw new Error(`a label the reader cannot read: ${l}`);
       all.push(`${m[1]}${m[2] ? ` ${m[2]}.` : ''}`);
-      const fits = list.names.filter((n) => (fold(dropSuffix(n)) === fold(m[1]) || fold(dropSuffix(n)).endsWith(` ${fold(m[1])}`)) && (!m[2] || n.startsWith(m[2])));
+      const fits = list.names.filter((n) => (dropSuffix(fold(n)) === fold(m[1]) || dropSuffix(fold(n)).endsWith(` ${fold(m[1])}`)) && (!m[2] || n.startsWith(m[2]))
+        && (!pr || fold(n).startsWith(`${fold(pr[1])} `)));
       if (fits.length === 1) groups[v].push(fits[0]); else {
         unnamed.push({ label: l, why: fits.length ? `${fits.length} senators of the list share it (${fits.join(', ')})` : 'no senator of the list has it' });
         groups[v].push(l);

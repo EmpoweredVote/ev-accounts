@@ -197,15 +197,15 @@ export function readCertifiedEntry(entry: string): { name: string; family: strin
  * next line. The first list of District 1 to `seats`, each once and in order, is kept; RECORD_READS replaces an entry.
  */
 export function certifiedList(items: PdfTextItem[], seats: number, legislature: number, chamber: 'House' | 'Senate'): { district: number; name: string; family: string }[] {
-  const rows = new Map<string, { p: number; c: number; y: number; runs: PdfTextItem[] }>();
-  for (const i of items) {
-    const c = i.x < 300 ? 0 : 1;
-    const k = `${i.page}|${c}|${Math.round(i.y)}`;
-    if (!rows.has(k)) rows.set(k, { p: i.page, c, y: Math.round(i.y), runs: [] });
-    rows.get(k)!.runs.push(i);
+  // a run belongs to the row whose first run is within 2.5 units of its baseline (a scan's runs on one line differ by a few tenths)
+  const rows: { p: number; c: number; y: number; runs: PdfTextItem[] }[] = [];
+  const col = (i: PdfTextItem): number => (i.x < 300 ? 0 : 1);
+  for (const i of [...items].sort((a, b) => a.page - b.page || col(a) - col(b) || b.y - a.y)) {
+    const last = rows[rows.length - 1];
+    if (last && last.p === i.page && last.c === col(i) && Math.abs(last.y - i.y) <= 2.5) last.runs.push(i);
+    else rows.push({ p: i.page, c: col(i), y: i.y, runs: [i] });
   }
-  const lines = [...rows.values()].sort((a, b) => a.p - b.p || a.c - b.c || b.y - a.y)
-    .map((r) => squash(r.runs.sort((a, b) => a.x - b.x).map((x) => x.str).join(' ')));
+  const lines = rows.map((r) => squash(r.runs.sort((a, b) => a.x - b.x).map((x) => x.str).join(' ')));
   const entries: [number, string][] = [];
   for (const l of lines) {
     const m = /^District ([\d,]+) (.+)$/.exec(l);
