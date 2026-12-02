@@ -39,6 +39,10 @@ import ResetPassword from './pages/ResetPassword';
 import PrivacyPage from './pages/PrivacyPage';
 import ProfilePage from './pages/ProfilePage';
 import { bootstrapAuth } from './lib/session';
+import { signupRedesignEnabled } from './lib/signupFlag';
+import SignupRoute from './pages/signup/SignupRoute';
+import InformFlow from './pages/signup/InformFlow';
+import ConnectFlow from './pages/signup/ConnectFlow';
 
 function App() {
   // Restore the sign-in from the session cookie. The token is held in memory
@@ -54,8 +58,10 @@ function App() {
       {/* Break-glass: classic Supabase form, always shown, unadvertised.
           Slated for removal once Supabase Auth sign-ins are disabled (0002). */}
       <Route path="/login/classic" element={<Login allowClassic />} />
-      <Route path="/signup" element={<Signup />} />
-      <Route path="/signup/inform" element={<InformSignup />} />
+      {/* Sign-up redesign (flag VITE_SIGNUP_REDESIGN, off by default): flag off = the two old pages, unchanged. */}
+      <Route path="/signup" element={signupRedesignEnabled ? <SignupRoute /> : <Signup />} />
+      <Route path="/signup/inform" element={signupRedesignEnabled ? <InformFlow /> : <InformSignup />} />
+      <Route path="/signup/connect" element={signupRedesignEnabled ? <ConnectFlow /> : <Navigate to="/login" replace />} />
       <Route path="/email-confirmed" element={<EmailConfirmed />} />
       <Route path="/forgot-password" element={<ForgotPassword />} />
       <Route path="/reset-password" element={<ResetPassword />} />

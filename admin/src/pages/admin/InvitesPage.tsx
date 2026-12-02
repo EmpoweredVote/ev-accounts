@@ -1,6 +1,7 @@
 import { useEffect, useState, useCallback } from 'react';
 import { Link } from 'react-router';
 import { apiFetch } from '../../lib/api';
+import { signupRedesignEnabled } from '../../lib/signupFlag';
 
 interface InviteCode {
   id: string;
@@ -20,6 +21,11 @@ interface InvitesResponse {
   pages: number;
 }
 
+/** The link an admin hands over. Same secret as the code, only easier to use (D5). */
+export function inviteLink(code: string, origin: string = window.location.origin): string {
+  return `${origin}/signup?code=${encodeURIComponent(code)}`;
+}
+
 export function InvitesPage() {
   const [data, setData] = useState<InvitesResponse | null>(null);
   const [page, setPage] = useState(1);
@@ -27,6 +33,18 @@ export function InvitesPage() {
   const [loading, setLoading] = useState(true);
   const [actionError, setActionError] = useState<string | null>(null);
   const [creating, setCreating] = useState(false);
+  const [copied, setCopied] = useState<string | null>(null);
+
+  /** D5: a copyable /signup?code=XXXX-XXXX link. The sign-up page takes the code out of the address bar on arrival. */
+  async function copyInviteLink(code: string) {
+    try {
+      await navigator.clipboard.writeText(inviteLink(code));
+      setCopied(code);
+      setTimeout(() => setCopied((c) => (c === code ? null : c)), 2000);
+    } catch {
+      setActionError('Could not copy the link. Select the code and copy it by hand.');
+    }
+  }
 
   const fetchInvites = useCallback(() => {
     setLoading(true);
@@ -157,6 +175,15 @@ export function InvitesPage() {
                     {new Date(code.created_at).toLocaleDateString()}
                   </td>
                   <td className="px-4 py-3">
+                    {!code.is_claimed && signupRedesignEnabled && (
+                      <button
+                        type="button"
+                        onClick={() => void copyInviteLink(code.code)}
+                        className="mr-3 text-xs text-ev-teal hover:underline"
+                      >
+                        {copied === code.code ? 'Link copied' : 'Copy link'}
+                      </button>
+                    )}
                     {!code.is_claimed && (
                       <button
                         onClick={() => handleRevoke(code.id)}
