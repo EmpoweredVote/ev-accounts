@@ -27,7 +27,7 @@ import { sweepCategories, countyCategoryRoots, type SweepOptions } from './sweep
 import { filterCandidates } from './filter.js';
 import { rankCandidates, PAGE_SIZE } from './rank.js';
 import { renderSourceFrame } from './render.js';
-import { USER_AGENT } from './commonsClient.js';
+import { USER_AGENT, fetchWithDeadline } from './commonsClient.js';
 
 /** USPS -> the 2-digit FIPS `geofence_boundaries.state` actually holds. */
 export const STATE_FIPS: Record<string, string> = {
@@ -111,14 +111,19 @@ function leafOf(category: string): string {
 
 /** Read a page as text, for CONFIRMING a place name we already hold. Never for sourcing one. */
 async function fetchText(url: string): Promise<string> {
-  const res = await fetch(url, { headers: { 'User-Agent': USER_AGENT } });
+  const res = await fetchWithDeadline(url, { headers: { 'User-Agent': USER_AGENT } });
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   return (await res.text()).slice(0, 200_000);
 }
 
 /** Fetch the file and write its full, uncropped review frame. */
 async function defaultRender(file: CandidateFile, outPath: string): Promise<unknown> {
-  const res = await fetch(file.url, { headers: { 'User-Agent': USER_AGENT } });
+  // 🔴 THE LIKELIEST HANG OF THE THREE: this downloads a full-size Commons original, often
+  // tens of megabytes, and before the deadline was added a single stalled connection here
+  // wedged the entire state sweep with no error, no log line and no exit.
+  // A LONGER deadline than the API calls get — a 40MB original over a slow hop is legitimate
+  // work, and killing it too eagerly would throw away candidates rather than hangs.
+  const res = await fetchWithDeadline(file.url, { headers: { 'User-Agent': USER_AGENT } }, 90_000);
   if (!res.ok) throw new Error(`fetch ${file.title}: HTTP ${res.status}`);
   return renderSourceFrame(Buffer.from(await res.arrayBuffer()), outPath);
 }
@@ -175,10 +180,24 @@ export async function buildStateCandidates(stateUsps: string, outDir: string, de
       otherCounty: 0, unlocated: 0, outside: 0,
     };
 
+    // 🔴 A STALL MUST NAME ITSELF. This loop used to print nothing per county, and the CLI
+    // prints only a summary after every county is done — so a sweep that stopped mid-state was
+    // indistinguishable from one doing slow work, for as long as you cared to wait. Measured on
+    // Indiana 2026-12-01: 38 minutes of silence, twice, with the process healthy, a live
+    // connection to Wikimedia and ~5% CPU. Three separate hypotheses were argued from that
+    // silence and two were wrong, because there was nothing to read.
+    // ⚠ Timing EACH PHASE, not just the county: "Newton took 28 minutes" does not say which of
+    // the category walk, the geometry join, the caption lane or the image download took them.
+    const t0 = Date.now();
+    const since = () => `${((Date.now() - t0) / 1000).toFixed(1)}s`;
+    const phase = (msg: string) => process.stderr.write(`  · ${county.geoid} ${since()} ${msg}\n`);
+    process.stderr.write(`→ ${county.geoid} ${county.name}\n`);
+
     try {
       const errored: string[] = [];
       // No county-seat source exists yet, so the seat is null and the seat's photographs
       // are reached through the county category's subcategories instead.
+      phase('walking categories');
       const swept = await sweep(countyCategoryRoots(county.name, stateName, null), {
         onError: (cat, e) => {
           errored.push(cat);
@@ -189,7 +208,9 @@ export async function buildStateCandidates(stateUsps: string, outDir: string, de
       row.filesSwept = swept.length;
       row.categoryErrors = errored.length;
 
+      phase(`swept ${swept.length} file(s) in ${row.categoriesFound} categor(ies); attaching coordinates`);
       const withCoords = await attach(swept);
+      phase('assigning to counties by geometry');
       const placed = await assign(withCoords, stateFips, deps.query);
       const mine = placed.located.get(county.geoid) ?? [];
       // Located in the state but in some other county. Counted, so the accounting
@@ -211,6 +232,7 @@ export async function buildStateCandidates(stateUsps: string, outDir: string, de
       // 🔴 RUN ONLY WHEN THE GEOMETRY LANE LEFT ROOM. Coordinates are the stronger claim and
       // the two are never summed; the caption lane fills the remaining option slots, it does
       // not compete for them.
+      phase(`geometry gave ${row.candidates.length} of ${PAGE_SIZE}; ${placed.unlocated.length} unlocated file(s)`);
       if (row.candidates.length < PAGE_SIZE && placed.unlocated.length > 0) {
         const { places, placeListAvailable } =
           await listPlacesInCounty(stateFips, county.geoid, deps.query);
@@ -236,6 +258,7 @@ export async function buildStateCandidates(stateUsps: string, outDir: string, de
       }
 
       // Render only what the operator will actually see.
+      phase(`rendering ${row.candidates.length} frame(s)`);
       for (let i = 0; i < row.candidates.length; i++) {
         const out = path.join(imgDir, `${county.geoid}-${i}.jpg`);
         try {
