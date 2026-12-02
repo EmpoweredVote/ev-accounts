@@ -6,6 +6,7 @@ import cors from 'cors';
 import cookieParser from 'cookie-parser';
 import healthRouter from './routes/health.js';
 import authRouter from './routes/auth.js';
+import signupRedesignRouter from './routes/signupRedesign.js';
 import accountRouter from './routes/account.js';
 import invitesRouter from './routes/invites.js';
 import connectRouter from './routes/connect.js';
@@ -152,6 +153,7 @@ app.use(express.json());
 // Routes
 app.use('/api/health', healthRouter);
 app.use('/api/auth', authRouter);
+app.use('/api/signup', signupRedesignRouter);
 app.use('/api/account/profile', profileRouter);
 app.use('/api/account', accountRouter);
 app.use('/api/invites', invitesRouter);

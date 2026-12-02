@@ -127,6 +127,11 @@ const envSchema = z.object({
   // the UI AuthKit-only, new signups could not sign in; with this true and the
   // UI classic-only, they could not either.
   AUTHKIT_PRIMARY: z.enum(['true', 'false']).default('false'),
+  // SIGNUP_REDESIGN: the ONE flag for the redesigned sign-up flow (Inform + Connect,
+  // D1-D39). Default 'false' = every /api/signup/* route (except /config) answers 404 and
+  // POST /api/auth/signup behaves exactly as before. Pair with VITE_SIGNUP_REDESIGN in admin/
+  // and app/. Do not flip in production until the Phase 6 go-live checklist is done.
+  SIGNUP_REDESIGN: z.enum(['true', 'false']).default('false'),
   // EV_ROLE selects what THIS process does (job/API split — ev-cto decision 0002 /
   // hosting-decision-followup step 5). The always-on jobs used to run in the login API
   // process; that mix blocks a second API copy and caused the 2026-07-22 P1.
