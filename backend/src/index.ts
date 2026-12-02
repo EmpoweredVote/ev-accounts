@@ -1,8 +1,9 @@
 import 'dotenv/config'; // Must be first import
 import { env } from './lib/env.js'; // Validates env vars — exits if invalid
+import { classifyOrigin } from './lib/corsOrigin.js';
 import express from 'express';
 import helmet from 'helmet';
-import cors from 'cors';
+import cors, { type CorsOptionsDelegate, type CorsRequest } from 'cors';
 import cookieParser from 'cookie-parser';
 import healthRouter from './routes/health.js';
 import authRouter from './routes/auth.js';
@@ -127,26 +128,27 @@ const allowedOrigins = env.CORS_ORIGIN
   ? env.CORS_ORIGIN.split(',').map((o) => o.trim())
   : [];
 
-app.use(
-  cors({
-    origin: (origin, callback) => {
-      // Allow same-origin / server-to-server (no Origin header)
-      if (!origin) return callback(null, true);
-      // Dev: allow any origin (Vite proxy + cross-origin testing)
-      if (env.NODE_ENV === 'development') return callback(null, true);
-      // Prod: exact-match against CORS_ORIGIN list
-      if (allowedOrigins.includes(origin)) return callback(null, true);
-      // Disallowed origin: respond WITHOUT CORS headers so the browser blocks
-      // it client-side. Passing an Error here surfaced as a 500 (including on
-      // OPTIONS preflights, e.g. an app loaded via its onrender.com URL); a
-      // clean rejection blocks cross-origin access without the 500 noise.
-      console.warn('[cors] blocked origin:', origin);
-      callback(null, false);
-    },
-    credentials: true,
+// Decided per request, because the two tiers of caller differ in whether they are
+// answered with credentials. classifyOrigin() holds the rules and the reasoning.
+const corsDelegate: CorsOptionsDelegate<CorsRequest> = (req, callback) => {
+  const origin = req.headers.origin;
+  const decision = classifyOrigin(origin, { allowedOrigins, nodeEnv: env.NODE_ENV });
+  if (!decision.allow) {
+    // Respond WITHOUT CORS headers so the browser blocks it client-side. Passing an
+    // Error here surfaced as a 500 (including on OPTIONS preflights, e.g. an app loaded
+    // via its onrender.com URL); a clean rejection blocks cross-origin access without
+    // the 500 noise.
+    console.warn('[cors] blocked origin:', origin);
+  }
+  callback(null, {
+    // true reflects the request Origin, matching the previous behaviour.
+    origin: decision.allow,
+    credentials: decision.credentials,
     exposedHeaders: ['X-Data-Updated-At', 'X-Data-Status', 'X-Formatted-Address'],
-  })
-);
+  });
+};
+
+app.use(cors(corsDelegate));
 app.use(express.json());
 
 // Routes
