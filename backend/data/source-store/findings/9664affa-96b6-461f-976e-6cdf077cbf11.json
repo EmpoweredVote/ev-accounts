@@ -1,0 +1,185 @@
+{
+  "politician_id": "9664affa-96b6-461f-976e-6cdf077cbf11",
+  "findings": [
+    {
+      "id": "01f6400b83c989e86682db04e60c0c2020bb9a70ea7d8ce35db0aaf506f8dfba",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=1009&snum=132",
+      "date": "2026-04-09",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-1009-2025",
+      "act": "yea",
+      "motion": "House ACC MAJ OUGHT NOT TO PASS REP",
+      "against_bill": true,
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "ME House, House ACC MAJ OUGHT NOT TO PASS REP, 2026-04-09: yea (tally 66–81); census gate: none. A Yea on this motion is a vote against the bill.",
+      "subjects": [
+        "restoring firearm rights 10 years after sentence for some felonies",
+        "hunting-licence bar lifted on restoration"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Maine) (gun-policy Stage 5, Maine); operative text read by a Sonnet fill agent from the official Maine text (Introduced, official copy, https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=HP0656&item=1&snum=132; sha256 dcc49efa41447e66bfbfc01a6d3a955e60ae998950478158b02a0be3d886a0de)",
+        "fetched_at": "2026-12-01T20:53:42.175823Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/ME-LD-1009-2025.introduced.pdf",
+          "sha256": "dcc49efa41447e66bfbfc01a6d3a955e60ae998950478158b02a0be3d886a0de"
+        }
+      }
+    },
+    {
+      "id": "0da9620e7492e2f7b77cba255a1af6ac920a71dcebcd353aa7a25fdecaf8bfab",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=1230&snum=132",
+      "date": "2026-04-09",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-1230-2025",
+      "act": "yea",
+      "motion": "House ACC MAJ OUGHT NOT TO PASS REP",
+      "against_bill": true,
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "ME House, House ACC MAJ OUGHT NOT TO PASS REP, 2026-04-09: yea (tally 76–72); census gate: none. A Yea on this motion is a vote against the bill.",
+      "subjects": [
+        "repeal of the 72-hour waiting period for gun purchases"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Maine) (gun-policy Stage 5, Maine); operative text read by a Sonnet fill agent from the official Maine text (Introduced, official copy, https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=HP0805&item=1&snum=132; sha256 6e52760c23238a16d1c4be6b5668d9036015a64b591a90f1119890767b7b0fb8)",
+        "fetched_at": "2026-12-01T20:53:42.175823Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/ME-LD-1230-2025.introduced.pdf",
+          "sha256": "6e52760c23238a16d1c4be6b5668d9036015a64b591a90f1119890767b7b0fb8"
+        }
+      }
+    },
+    {
+      "id": "2b425b9639afdf9fdbc871c95b79d4c9ac98eb477567bae1846e63c217f8dee8",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=1821&snum=132",
+      "date": "2026-04-09",
+      "date_precision": "day",
+      "instrument_id": "ME-LD-1821-2025",
+      "act": "nay",
+      "motion": "House ACC MAJ OUGHT NOT TO PASS REP",
+      "against_bill": true,
+      "gate_by_topic": {
+        "gun-policy": "none"
+      },
+      "note": "ME House, House ACC MAJ OUGHT NOT TO PASS REP, 2026-04-09: nay (tally 85–63); census gate: none. A Yea on this motion is a vote against the bill.",
+      "subjects": [
+        "security, vetting and training rules for firearm dealers",
+        "dealer record, theft-reporting and warning-sign duties",
+        "civil fines for dealers who break the rules"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Maine) (gun-policy Stage 5, Maine); operative text read by a Sonnet fill agent from the official Maine text (Introduced, official copy, https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=HP1219&item=1&snum=132; sha256 8b4cd5fd3d5db822c34b8de2d6d05072e98c7f42f2a8d45fb3fb1d4992fb070a)",
+        "fetched_at": "2026-12-01T20:53:42.175823Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/ME-LD-1821-2025.introduced.pdf",
+          "sha256": "8b4cd5fd3d5db822c34b8de2d6d05072e98c7f42f2a8d45fb3fb1d4992fb070a"
+        }
+      }
+    },
+    {
+      "id": "de539f2b510f5aad30d2aff6fb7f54afb2caf82a4c1c1a9f5ae4b9955ac094a2",
+      "kind": "own-words",
+      "url": "https://legislature.maine.gov/testimony/resources/JUD20250501Harriman133921760358968910.pdf",
+      "date": "2025-05-01",
+      "date_precision": "day",
+      "passage": "Passing this legislation would allow municipalities to decide, based on their own local conditions, whether people can bring guns to gatherings like city council meetings, school board meetings, and voting places.",
+      "note": "Written testimony to the Judiciary Committee in support of LD 1743 (let towns bar guns in municipal buildings, voting places and public proceedings); he asks for an Ought to Pass vote.",
+      "subjects": [
+        "places where guns may be carried",
+        "local control of guns in municipal buildings and voting places"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-01T22:33:53.887Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "2fe188a8a9d7385cff9c5f9635409f03f62d3198b31dbd15ca4386091caa05ef",
+      "kind": "own-words",
+      "url": "https://legislature.maine.gov/legis/bills/getTestimonyDoc.asp?id=182828",
+      "date": "2024-02",
+      "date_precision": "month",
+      "passage": "They didn't do anything because we didn't have a true extreme risk protection order law in place. Maine's current yellow-flag law leaves too many opportunities for the system to break down and allow someone who is truly dangerous to fall through the cracks.",
+      "note": "Testimony to the Judiciary Committee in support of LD 2283, the Crisis Intervention Order Act (extreme risk protection order); he asks for Ought To Pass. Date is approximate (hearing about four months after the October 2023 Lewiston shooting).",
+      "subjects": [
+        "red-flag or extreme risk orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-01T22:33:53.887Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "64d8128333062b47e9f3ea97b1fc49b7961a1cddc8536238dde3aff25beaf7d9",
+      "kind": "own-words",
+      "url": "https://legislature.maine.gov/legis/bills/getTestimonyDoc.asp?id=182633",
+      "date": "2024-02",
+      "date_precision": "month",
+      "passage": "But the overarching theme was about how the system has failed us: \"Why didn't anyone do anything?\"",
+      "note": "Testimony in support of LD 2224 (firearm laws and mental health system) and LD 2238 (waiting period for certain firearm purchases). Date approximate; the text is garbled in the PDF extraction and this is the one clean sentence.",
+      "subjects": [
+        "waiting period on gun purchases",
+        "firearm laws and mental health system"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-01T22:33:53.887Z",
+        "method": "webfetch"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "red-flag / extreme risk orders",
+        "waiting period on gun purchases",
+        "guns in municipal buildings and voting places",
+        "firearm safety laws and mental health system"
+      ],
+      "places": [
+        "status: sitting state House member; member page https://legislature.maine.gov/house/MemberProfiles/Details/3141 names him with a 2026 photo; a search summary said he is running for reelection, not confirmed on a ballot page",
+        "On the Record (0 appearances, nothing on the subject)",
+        "official House member page https://legislature.maine.gov/house/MemberProfiles/Details/3141 (read, no issue statements)",
+        "Legislature committee testimony PDFs (LD 1743, LD 2224/2238, LD 2283) read",
+        "sponsor list: covered by bulk bill data",
+        "blocked: https://ballotpedia.org/Scott_Harriman (empty page)",
+        "one web search on name plus firearm words",
+        "not reviewed: campaign site, news stories, ontheissues/vote411 (not searched further)"
+      ],
+      "found": 3,
+      "at": "2026-12-01T22:33:53.887Z",
+      "by": "source-collector"
+    }
+  ]
+}

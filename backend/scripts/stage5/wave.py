@@ -18,6 +18,7 @@ Agents start slim by default: `--safe-mode` (no CLAUDE.md, skills, plugins, hook
 and `--disable-slash-commands`. Measured 2026-11-12 in this repo: a headless agent's first turn was 175k tokens
 by default and 4.9k slim. `--full` turns this off, for a prompt that relies on CLAUDE.md or a skill (none of the
 Stage 5 prompts does). `--profile` sets CLAUDE_CONFIG_DIR instead; a new config folder needs its own `/login` first.
+With no `--profile`, a machine that has `~/.claude-ev` runs agents on that login (`_login.py`); elsewhere plain `claude`.
 See backend/scripts/stage5/README.md "Slim agents".
 Model choice is per row and is never lowered by this tool: coders and every judgment step stay on Opus.
 
@@ -28,6 +29,7 @@ wave can be run again after a failure. Exit 0 when every agent succeeded, 1 othe
 import concurrent.futures as cf, csv, json, os, subprocess, sys, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir
 from _args import opt, opts, positional
+from _login import claude_env
 
 USAGE = 'wave.py <jobs.tsv> --out <dir> [--max 8] [--full] [--profile <config dir>] [--add-dir <dir>]... [--print]'
 MODELS = {'opus': 'claude-opus-5-5', 'sonnet': 'claude-sonnet-5-5', 'haiku': 'claude-haiku-5-5'}
@@ -75,7 +77,7 @@ def main():
         if not os.path.exists(r['prompt_file']): raise SystemExit(f"no prompt file {r['prompt_file']}")
     if len({r['name'] for r in rows}) != len(rows): raise SystemExit('job names must be unique')
     full = '--full' in sys.argv
-    env = dict(os.environ)
+    env = claude_env()
     if opt('--profile'): env['CLAUDE_CONFIG_DIR'] = os.path.expanduser(opt('--profile'))
     if '--print' in sys.argv:
         for r in rows:

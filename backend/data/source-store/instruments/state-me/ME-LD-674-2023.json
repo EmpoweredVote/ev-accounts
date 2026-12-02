@@ -1,0 +1,71 @@
+{
+  "id": "ME-LD-674-2023",
+  "scope": "state:me",
+  "title": "LD674 (131st Legislature (2023-2024)): An Act To Allow Bail Commissioners To Carry Firearms In Correctional Facilities And Jails",
+  "urls": [
+    "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=674&snum=131",
+    "https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=HP0443&item=1&snum=131"
+  ],
+  "version": "as-filed",
+  "sponsors": [
+    {
+      "name": "Mike Lajoie",
+      "role": "prime",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Eric Brakey",
+      "role": "co",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Bill Bridgeo",
+      "role": "co",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Adam Lee",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "5200d94b-cca2-4927-89bf-48c2c4f527fd"
+    },
+    {
+      "name": "Laurel Libby",
+      "role": "co",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Chad Perkins",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "84f4f54e-6b77-4094-b6bd-d2304b919160"
+    },
+    {
+      "name": "Steve Wood",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "2640d53c-bcdc-4335-a4a8-04442babe033"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "Open States bulk data (Maine) (gun-policy Stage 5, Maine); operative text read by a Sonnet fill agent from the official Maine text (Introduced, official copy, https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=HP0443&item=1&snum=131; sha256 66159fccbae1a8bef11f28f31ee6aa025012216171c0fb5ef8fdfac5750df397)",
+    "fetched_at": "2026-12-01T20:53:42.175823Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/ME-LD-674-2023.introduced.pdf",
+      "sha256": "66159fccbae1a8bef11f28f31ee6aa025012216171c0fb5ef8fdfac5750df397"
+    },
+    "note": "Introduced text only; no votes recorded. The firearm ban itself is in existing law and not restated. | Opus 2026-12-01: one quote that skipped a lettered paragraph split with \"...\" (quote check)."
+  },
+  "operative_text": "Sec. 1 (17-A MRSA §1059, sub-§2): 2. This section does not apply to: ... D. A bail commissioner while performing official duties under Title 15, section 1023, that are approved by the chief administrative officer of the correctional facility or the jail administrator."
+}

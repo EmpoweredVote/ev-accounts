@@ -1,0 +1,56 @@
+{
+  "id": "ME-LD-22-2023",
+  "scope": "state:me",
+  "title": "LD22 (131st Legislature (2023-2024)): An Act To Impede The Transfer Of Firearms To Prohibited Persons",
+  "urls": [
+    "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=22&snum=131",
+    "https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=SP0014&item=1&snum=131",
+    "https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=SP0014&item=3&snum=131",
+    "https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=SP0014&item=2&snum=131"
+  ],
+  "version": "enrolled",
+  "sponsors": [
+    {
+      "name": "Anne Carney",
+      "role": "prime",
+      "version": "Open States sponsor list",
+      "politician_id": "0b0e2f33-d54b-486b-abe8-70c30b7c33eb"
+    },
+    {
+      "name": "Vicki Doudera",
+      "role": "co",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Mark Lawrence",
+      "role": "co",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Erin Sheehan",
+      "role": "co",
+      "version": "Open States sponsor list"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "Open States bulk data (Maine) (gun-policy Stage 5, Maine); operative text read by a Sonnet fill agent from the official Maine text (Introduced, official copy, https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=SP0014&item=1&snum=131; sha256 aa2ef14783575b054b81f154563b15b1906df5a4738f3dcbec5568f26e043ab0)",
+    "fetched_at": "2026-12-01T20:53:42.175823Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/ME-LD-22-2023.introduced.pdf",
+      "sha256": "aa2ef14783575b054b81f154563b15b1906df5a4738f3dcbec5568f26e043ab0"
+    },
+    "note": "Enacted (LegiScan status 4). The \"Chaptered law\" file prints the majority-report committee amendment text (filing no. blank, 131LR0046(02)) that replaced the bill, not a chapter page with a chapter number; quoted as PL. The bill as printed made any violation a Class D crime; the \"Adopted Amendments\" file instead holds the minority-report amendment (adds antique-firearm exemption), not quoted. No votes saved."
+  },
+  "operative_text": "PL Sec. 1 (15 MRSA §394, sub-§2): 2. Sale or transfer prohibited. A person may not knowingly or intentionally sell or transfer a firearm to another person when the person selling or transferring knows or has reason to believe that the person buying or receiving the firearm is prohibited from owning, possessing or having under that person's control a firearm pursuant to section 393 and does not have a permit issued under section 393.\nPL Sec. 1 (15 MRSA §394, sub-§3): 3. Penalties. A person who violates subsection 2 commits a civil violation for which a fine of $1,000 may be adjudged, except that a person who violates subsection 2 after having been adjudicated as having committed one or more violations under subsection 2 commits a Class D crime.\nPL Sec. 1 (15 MRSA §394, sub-§4): 4. Affirmative defense. It is an affirmative defense to a prosecution under subsection 2 that the person sold or transferred the firearm to another person because the person was compelled to do so by the other person or by a different person under threat of imminent risk to the person's health or safety or otherwise."
+}

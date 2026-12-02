@@ -162,6 +162,10 @@ Notes:
   names every file the agent reads and states every rule it applies: the coder brief, the bill-table, triage and
   quote-check prompts are. A separate `CLAUDE_CONFIG_DIR` (for example `~/.claude-ev`) also works but needs its own
   `/login` once. Re-measure with `stage5_usage.py` after a change to CLAUDE.md or the installed plugins.
+- **Which login agents use.** `wave.py` and `leg.py` run `claude -p` with `CLAUDE_CONFIG_DIR=~/.claude-ev` when that
+  folder exists and no `CLAUDE_CONFIG_DIR` or `--profile` is set (`_login.py`); on a machine without it (one login,
+  Windows included) they run plain `claude`. Why: on Chris Andrews' Mac plain `claude` is a personal login, and
+  Maine's search wave hit its 5-hour limit on it (2026-12-01, 91 of 91 failed).
 - **The roster names the office.** `topic:stage5-roster` writes an `office` column (the office title, else its chamber)
   since 2026-11-12; older rosters still read. A record-only coder that does not know the seat cannot tell a record from
   another office (Missouri, Scott Fitzpatrick: House votes, now State Auditor).

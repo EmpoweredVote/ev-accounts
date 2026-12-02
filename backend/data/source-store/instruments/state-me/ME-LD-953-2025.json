@@ -1,0 +1,81 @@
+{
+  "id": "ME-LD-953-2025",
+  "scope": "state:me",
+  "title": "LD953 (132nd Legislature (2025-2026)): An Act To Change The Definition Of \"Machine Gun\" In The Maine Criminal Code",
+  "urls": [
+    "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=953&snum=132",
+    "https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=SP0409&item=1&snum=132",
+    "https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=SP0409&item=3&snum=132"
+  ],
+  "version": "as-filed",
+  "sponsors": [
+    {
+      "name": "David Haggan",
+      "role": "prime",
+      "version": "Open States sponsor list",
+      "politician_id": "f6fef6fa-30e2-4dac-9bf6-9b0250b24bd3"
+    },
+    {
+      "name": "Donald Ardell",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "c31211fb-24d8-4698-b2f1-e6a26b562b35"
+    },
+    {
+      "name": "Matt Harrington",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "4248ed15-3a23-47e7-a24d-6235379b8e43"
+    },
+    {
+      "name": "Rachel Henderson",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "a37ec3f9-faa6-4c06-8856-92fa618a28ad"
+    },
+    {
+      "name": "Josh Morris",
+      "role": "co",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Chad Perkins",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "84f4f54e-6b77-4094-b6bd-d2304b919160"
+    },
+    {
+      "name": "Jennifer Poirier",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "f4c74fad-1aa0-46d3-98ea-f377f4e639ba"
+    },
+    {
+      "name": "Jim White",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "cfa073a3-70af-4552-ae30-7c3236137cf0"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "Open States bulk data (Maine) (gun-policy Stage 5, Maine); operative text read by a Sonnet fill agent from the official Maine text (Introduced, official copy, https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=SP0409&item=1&snum=132; sha256 e71950802acdf38cf4d9beab880c26a68a184e5dec8be88b929c70f0b0b809ad)",
+    "fetched_at": "2026-12-01T20:53:42.175823Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/ME-LD-953-2025.introduced.pdf",
+      "sha256": "e71950802acdf38cf4d9beab880c26a68a184e5dec8be88b929c70f0b0b809ad"
+    },
+    "note": "Quoted from the introduced text (LD 953, as printed). The file list also shows Committee Amendment C-A S-364 (Judiciary, 132LR1375(03)), which replaces the bill with a one-word change in the existing definition ('projectiles' becomes 'shots') and drops the new definition and parts language. No votes are recorded, so which version was acted on is unknown; the amendment is not quoted."
+  },
+  "operative_text": "Sec. 1 (17-A MRSA §1051, sub-§2): 2. As used in this chapter, \"machine gun\" means a weapon that shoots, is designed to shoot or can be readily restored to shoot automatically more than one shot by a single function of the trigger without manually reloading. \"Machine gun\" includes: A. The frame or receiver of a weapon described in this subsection. For purposes of this paragraph, \"frame\" means the housing of a firearm that surrounds the receiver and \"receiver\" means the rotor, bolts and firing mechanism of a firearm; B. A part or combination of parts designed and intended solely to convert a weapon into a weapon described in this subsection; or C. Any combination of parts, if the parts are collected together in one group, from which a weapon described in this subsection can be assembled."
+}
