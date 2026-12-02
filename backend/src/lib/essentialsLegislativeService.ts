@@ -39,7 +39,7 @@
 import { NOT_FULL_BODY_SQL } from './committeeFilters.js';
 import { readFileSync } from 'node:fs';
 import { pool } from './db.js';
-import { loadTopicTags, subjectsFor, tagsFor, type SubjectTags, type TopicTags } from './recordTopics/read.js';
+import { loadRecordTags, subjectsFor, type SubjectTags } from './recordTopics/read.js';
 
 /**
  * Ids of every bill the politician ($1) sponsored or cosponsored, for `b.id IN (...)`.
@@ -101,7 +101,6 @@ export interface Bill {
   passed_at: string | null;
   signed_at: string | null;
   /** Compass topic ids, then category titles (CA_0440). null = not classified yet; [] = no topic applies. */
-  topic_tags: TopicTags;
   /** Subjects (design §9b), same null / [] rules; null too while the subject tables do not exist. */
   subjects: SubjectTags;
   url: string;
@@ -123,7 +122,6 @@ export interface Vote {
   /** Bill page URL (LegiScan rows link to legiscan.com; used for CC BY credit + Source link). */
   bill_url: string | null;
   /** The voted bill's topics (CA_0440): a vote inherits its bill's tags. null = not classified yet. */
-  topic_tags: TopicTags;
   /** The voted bill's subjects (design §9b). */
   subjects: SubjectTags;
 }
@@ -320,7 +318,7 @@ export async function getBillsByPolitician(
 
   const { rows } = await pool.query(queryText, [politicianId, clampedLimit]);
   // The legacy legislative_bills.topic_tags column (raw CRS labels) is no longer read: CA_0440 design §6.
-  const tags = await loadTopicTags(rows.map((r) => r.id as string));
+  const tags = await loadRecordTags(rows.map((r) => r.id as string));
 
   return rows.map((row) => ({
     id: row.id as string,
@@ -335,7 +333,6 @@ export async function getBillsByPolitician(
     introduced_at: row.introduced_at ? (row.introduced_at as Date).toISOString() : null,
     passed_at: row.passed_at ? (row.passed_at as Date).toISOString() : null,
     signed_at: row.signed_at ? (row.signed_at as Date).toISOString() : null,
-    topic_tags: tagsFor(tags, row.id),
     subjects: subjectsFor(tags, row.id),
     url: row.url ?? '',
     is_sponsor: row.is_sponsor ?? false,
@@ -387,7 +384,7 @@ export async function getVotesByPolitician(
   `;
 
   const { rows } = await pool.query(queryText, [politicianId, clampedLimit]);
-  const tags = await loadTopicTags(rows.map((r) => r.bill_id as string | null));
+  const tags = await loadRecordTags(rows.map((r) => r.bill_id as string | null));
 
   return rows.map((row) => ({
     id: row.id as string,
@@ -402,7 +399,6 @@ export async function getVotesByPolitician(
     nay_count: row.nay_count != null ? Number(row.nay_count) : null,
     session_id: row.session_id ?? null,
     bill_url: row.bill_url ?? null,
-    topic_tags: tagsFor(tags, row.bill_id),
     subjects: subjectsFor(tags, row.bill_id),
   }));
 }
@@ -517,7 +513,6 @@ export interface CouncilRecordItem {
   pending: CouncilRecordPending | null;
   votes: CouncilRecordVote[];
   /** The item's topics (CA_0440). null = not classified yet; [] = no topic applies. */
-  topic_tags: TopicTags;
   /** The item's subjects (design §9b). */
   subjects: SubjectTags;
 }
@@ -723,7 +718,7 @@ export async function getCouncilRecordByPolitician(
     if (!it) {
       it = {
         bill_id: row.bill_id, sponsors: [], number: row.number, title: row.title, url: row.url,
-        status_label: row.status_label, pending: null, votes: [], topic_tags: null, subjects: null, latest: '',
+        status_label: row.status_label, pending: null, votes: [], subjects: null, latest: '',
       };
       items.set(row.bill_id, it);
     }
@@ -778,13 +773,12 @@ export async function getCouncilRecordByPolitician(
   const pageItems = all.slice(clampedOffset, clampedOffset + clampedLimit);
   const [sponsorships, tags] = await Promise.all([
     loadSponsorships(pageItems.map((it) => it.bill_id)),
-    loadTopicTags(pageItems.map((it) => it.bill_id)),
+    loadRecordTags(pageItems.map((it) => it.bill_id)),
   ]);
   const page = pageItems.map(({ latest: _latest, ...it }) => {
     const rows = sponsorships.get(it.bill_id) ?? [];
     return {
       ...it,
-      topic_tags: tagsFor(tags, it.bill_id),
       subjects: subjectsFor(tags, it.bill_id),
       sponsors: rows.filter((r) => r.label === null).map((r) => r.sponsor),
       votes: it.votes
@@ -823,7 +817,6 @@ export interface CouncilSponsorshipItem {
   document_page: number | null;
   status: string;
   /** The sponsored item's topics (CA_0440). null = not classified yet; [] = no topic applies. */
-  topic_tags: TopicTags;
   /** The sponsored item's subjects (design §9b). */
   subjects: SubjectTags;
 }
@@ -909,7 +902,7 @@ export async function getCouncilSponsorshipsByPolitician(
   });
   const pageRows = sorted.slice(clampedOffset, clampedOffset + clampedLimit);
   const pageBillIds = [...new Set(pageRows.map((r) => r.bill_id as string))];
-  const [others, tags] = await Promise.all([loadSponsorships(pageBillIds), loadTopicTags(pageBillIds)]);
+  const [others, tags] = await Promise.all([loadSponsorships(pageBillIds), loadRecordTags(pageBillIds)]);
 
   const items = pageRows.map((r): CouncilSponsorshipItem => {
     const label: string | null = r.amendment_label ?? null;
@@ -934,7 +927,6 @@ export async function getCouncilSponsorshipsByPolitician(
       summary: typeof r.summary === 'string' ? r.summary.replace(/\r\n?/g, '\n') : null,
       document_page: r.document_page ?? null,
       status: own_ ?? final ?? feed ?? 'No recorded vote',
-      topic_tags: tagsFor(tags, r.bill_id),
       subjects: subjectsFor(tags, r.bill_id),
     };
   });
