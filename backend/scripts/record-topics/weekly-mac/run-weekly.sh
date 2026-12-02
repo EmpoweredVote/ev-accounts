@@ -1,0 +1,30 @@
+#!/bin/bash
+# Weekly record-topics run on Chris Andrews' Mac (launchd: vote.empowered.record-topics).
+# Codes queued bills with Haiku via the claude-ev CLI login. Local-only; not in git.
+# Runs from a standalone clone (launchd TCC cannot read ~/Documents git).
+set -u
+ROOT="$HOME/ev-record-topics"
+CK="$ROOT/checkout"
+LOG="$ROOT/weekly.log"
+export PATH="/opt/homebrew/bin:$HOME/.local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
+export CLAUDE_CONFIG_DIR="$HOME/.claude-ev"
+MAX_BILLS="${MAX_BILLS:-20000}"
+note() { echo "[weekly] $(date '+%F %T') $*" | tee -a "$LOG"; }
+alert() { osascript -e "display notification \"$1\" with title \"record-topics\"" >/dev/null 2>&1 || true; }
+
+note "start"
+cd "$CK" || { note "no checkout"; alert "weekly run: checkout missing"; exit 1; }
+before=$(git rev-parse HEAD:backend/package-lock.json)
+git pull -q --ff-only origin master || { note "git pull failed; running the code already here"; }
+after=$(git rev-parse HEAD:backend/package-lock.json)
+cd backend
+if [ "$before" != "$after" ]; then note "lockfile changed; npm ci"; npm ci --silent >>"$LOG" 2>&1 || { note "npm ci failed"; alert "weekly run: npm ci failed"; exit 1; }; fi
+
+caffeinate -i bash scripts/record-topics/run-until.sh "$MAX_BILLS" 30 >>"$LOG" 2>&1
+rc=$?
+q=$(npx tsx scripts/record-topics/queue-count.mts 2>>"$LOG" | tail -1)
+coded=$(grep 'finished:' record-topics-runs.log | tail -1 | sed 's/.*finished: //')
+note "done rc=$rc; $coded; queue now $q"
+n=$(echo "$q" | sed -n 's/.*"n":\([0-9]*\).*/\1/p')
+if [ "$rc" -ne 0 ] || [ -z "$n" ] || [ "$n" -gt 0 ]; then alert "weekly run: rc=$rc, queue left ${n:-unknown}. See ~/ev-record-topics/weekly.log"; fi
+exit $rc
