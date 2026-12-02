@@ -12,9 +12,11 @@
 --   Every row was copied into essentials.bill_subject_tags by CA_0448 (388,098 rows there on 2026-12-02), which
 --   refuses to finish if a topic tag has no subject of the same key. The old values are kept there as method 'carried'
 --   until the job re-codes the bill. No foreign key, view or function points at the table.
--- KEEPS: legislative_bills.topic_tags. federalBillsRefresh.ts still writes Congress's subject terms there and the
---   federal loader does not yet write essentials.bill_source_subjects, so dropping the column would lose that feed.
---   Drop it in a later migration once the loader writes bill_source_subjects.
+-- KEEPS: legislative_bills.topic_tags, for now. It is a leftover duplicate, not a missing feed: the federal loader
+--   (federalBillsRefresh.ts, since CA_0440) already writes Congress's policy area and subjects to
+--   essentials.bill_source_subjects, and on 2026-12-02 the two held identical sets for all 174,210 federal bills.
+--   Nothing reads the column. It is kept only because the loader and three scripts under scripts/federal-bills/
+--   still write it; drop it in a later migration after they stop.
 -- KEEPS: essentials.compass_topic_subjects, essentials.record_subject_map and bill_topic_queue: still used by other code.
 -- SIZE: 51 MB table, dropped in one statement; not a big table under the root CLAUDE.md rule.
 -- ROLLBACK: one-way. The table could only be restored from a backup; its content lives on in bill_subject_tags.
