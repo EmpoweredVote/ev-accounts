@@ -216,6 +216,73 @@ def oregon_sponsorship_is_cited_on_the_introduced_text_and_initials_decide(t):
 
 
 @check
+def maine_record_vote_is_cited_on_the_record(t):
+    """Maine before the 128th (me-02-held, 2026-12-01): no dataset holds a 2015 roll call, so legiscan-rollcalls.ts reads
+    the day's Legislative Record (me-record-votes.ts) and marks the hit `record: true` with the Record's address as
+    state_link. plan gives each vote page its date (the lookup picks the day's file by it); pairs cites the Record, never
+    a legiscan.com page, and a record hit with no address goes to unmapped.json."""
+    B = batch(f'{t}/b', [('Ann Able', 'a')], [{'full_name': 'Ann Able', 'topic_key': 'tp', 'evidence_type': 'record', 'urls': ['https://off.gov/ld652', 'https://off.gov/ld9']}], ncols=2)
+    os.makedirs(f'{t}/f')
+    v = lambda u, ins, d, tal: {'kind': 'record', 'url': u, 'act': 'yea', 'instrument_id': ins, 'chamber': 'H', 'date': d, 'note': f'tally {tal}', 'motion': 'Concur'}
+    json.dump({'findings': [v('https://off.gov/ld652', 'XX-HB-652-2015', '2015-06-04', '87-60'), v('https://off.gov/ld9', 'XX-HB-9-2015', '2015-06-05', '80-60')]}, open(f'{t}/f/a.json', 'w'))
+    run('state_legiscan.py', 'plan', B, f'{t}/f', '--state', 'XX', '--host', 'off.gov')
+    pages = json.load(open(f'{B}/legiscan/vote-pages.json'))
+    assert sorted(p.get('date') for p in pages) == ['2015-06-04', '2015-06-05'], pages
+    rec = 'https://lldc.mainelegislature.org/Open/LegRec/127/House/LegRec_2015-06-04_HD_pH0622-0638.pdf#RC152-LD652'
+    h = lambda rc, d, link: {'roll_call_id': rc, 'date': d, 'desc': 'Concur with the Senate: Passed to be Engrossed as Amended', 'bill_url': '', 'record': True, 'special': 0, 'state_link': link}
+    json.dump([{'url': 'XX-HB-652-2015|H|2015-06-04|87-60', 'hits': [h(152, '2015-06-04', rec)]},
+               {'url': 'XX-HB-9-2015|H|2015-06-05|80-60', 'hits': [h(7, '2015-06-05', '')]}], open(f'{B}/legiscan/rollcall-hits.json', 'w'))
+    run('state_legiscan.py', 'pairs', B, f'{t}/f', '--state', 'XX', '--host', 'off.gov', '--topic', 'tp')
+    got = [r['source_url'] for r in read_csv(f'{B}/legiscan/pairs.csv')]
+    assert got == [rec], got
+    un = json.load(open(f'{B}/legiscan/unmapped.json'))
+    assert [u[2] for u in un] == ['XX-HB-9-2015'] and 'Legislative Record' in un[0][3], un
+
+
+@check
+def maine_sponsorship_is_cited_on_the_bill_as_printed(t):
+    """Maine (runner, 2026-12-01, me-01): the bill page (display_ps.asp) names no sponsor, so a sponsorship on a
+    converted bill is cited on the bill as printed (getPDF.asp item=1), never a later item the dump also types
+    "Introduced". The line runs from "Legislative Document No." through the sponsor list; a person whose family name
+    the list does not print as a whole word gets no line (Ann Fecteau: "FECTEAUX" is not "FECTEAU")."""
+    people = [('Tavis Hasenfus', 'a'), ('David Boyer', 'b'), ('Craig V. Hickman', 'c'), ('Ann Fecteau', 'd')]
+    page = 'https://legislature.maine.gov/legis/bills/display_ps.asp?LD=1103&snum=131'
+    tx = 'https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=HP0698&item=1&snum=131'
+    t2 = tx.replace('item=1', 'item=2')
+    B = batch(f'{t}/b', people, [{'full_name': n, 'topic_key': 'tp', 'evidence_type': 'record', 'urls': [page]} for n, _ in people])
+    os.makedirs(f'{t}/f')
+    for n, p in people:
+        json.dump({'findings': [{'kind': 'record', 'url': page, 'act': 'sponsor', 'instrument_id': 'ME-LD-1103-2023'}]}, open(f'{t}/f/{p}.json', 'w'))
+    d = f'{t}/ds/ME-1/ME/131st/bill'; os.makedirs(d); open(f'{t}/ds/ME-1/.openstates.json', 'w').write('{}')
+    json.dump({'bill': {'bill_number': 'LD1103', 'state_link': page, 'session': {'year_start': 2023, 'year_end': 2024, 'special': 0},
+                        'texts': [{'type': 'Introduced', 'state_link': t2}, {'type': 'Introduced', 'state_link': tx}]}}, open(f'{d}/LD1103.json', 'w'))
+    os.makedirs(f'{B}/pages')
+    open(f'{B}/pages/{hashlib.sha1(t2.encode()).hexdigest()}.txt', 'w').write('COMMITTEE AMENDMENT to H.P. 698, L.D. 1103 HASENFUS FECTEAU')
+    open(f'{B}/pages/{hashlib.sha1(tx.encode()).hexdigest()}.txt', 'w').write(
+        '131st MAINE LEGISLATURE FIRST REGULAR SESSION-2023 Legislative Document No. 1103 H.P. 698 House of Representatives, '
+        'March 9, 2023 An Act to Allow Persons Who Lawfully Use or Possess Cannabis to Own or Possess Firearms or Ammunition '
+        'Reference to the Committee on Criminal Justice and Public Safety suggested and ordered printed. ROBERT B. HUNT Clerk '
+        'Presented by Representative BOYER of Poland. Cosponsored by Representatives: EATON of Deer Isle, FECTEAUX of Biddeford, '
+        'HASENFUS of Readfield, Senator: HICKMAN of Kennebec. Printed on recycled paper 1 Be it enacted by the People')
+    env = {'LEGISCAN_DATASETS': f'{t}/ds'}
+    run('state_legiscan.py', 'plan', B, f'{t}/f', '--state', 'ME', '--host', 'legislature.maine.gov', env=env)
+    json.dump([], open(f'{B}/legiscan/rollcall-hits.json', 'w'))
+    run('state_legiscan.py', 'pairs', B, f'{t}/f', '--state', 'ME', '--host', 'legislature.maine.gov', '--topic', 'tp', env=env)
+    lines = read_csv(f'{B}/legiscan/sponsor-text-lines.csv')
+    got = sorted((r['full_name'], r['source_url']) for r in lines)
+    assert sorted(set(got)) == [('Craig V. Hickman', tx), ('David Boyer', tx), ('Tavis Hasenfus', tx)], got
+    sn = [r['snippet'] for r in lines if r['full_name'] == 'Tavis Hasenfus']
+    assert len(sn) == 2, sn  # the heading line (for the gate) and one that starts near the name (for the verifier)
+    assert sn[0].startswith('Legislative Document No. 1103 H.P. 698') and sn[0].endswith('Senator: HICKMAN of Kennebec.'), sn
+    assert sn[1].startswith('Isle, FECTEAUX of Biddeford, HASENFUS of Readfield'), sn  # 4 words before the name
+    page = open(f'{B}/pages/{hashlib.sha1(tx.encode()).hexdigest()}.txt').read()
+    assert all(x in page for r in lines for x in [r['snippet']]), 'every line is the text own words'
+    no = json.load(open(f'{B}/legiscan/sponsor-text-no-line.json'))
+    assert [x[0] for x in no] == ['Ann Fecteau'], no
+    assert json.load(open(f'{B}/legiscan/sponsor-own-page.json')) == [], 'no Maine sponsorship is left on display_ps.asp'
+
+
+@check
 def legiscan_is_read_from_the_datasets_on_disk_by_default(t):
     """The recipe and the write script set LEGISCAN_DATASETS themselves when the state has datasets on disk; the live
     API only on LEGISCAN_LIVE=1 / "legiscan_live". Step 7 says which was read and the newest roll call on disk, stops
@@ -867,6 +934,8 @@ def bill_table_reads_a_yea_to_kill_the_bill_as_a_vote_against_it(t):
                    ('ACC MIN OUGHT NOT TO PASS REP', False), ('Enactment', False), ('', False)]:
         assert _against.against_the_bill(m) is way, m
     assert _against.act_words({'act': 'yea', 'against_bill': True}) == 'yea (a vote against the bill)' and _against.act_words({'act': 'nay'}) == 'nay'
+    # a Nay on a motion to kill the bill is a vote FOR it (Maine 2026-12-01: the briefs printed it "against", 117 people)
+    assert _against.act_words({'act': 'nay', 'against_bill': True}) == 'nay (a vote for the bill)', _against.act_words({'act': 'nay', 'against_bill': True})
 
 
 @check
@@ -1429,7 +1498,7 @@ def run_state_chains_the_steps_and_stops_only_where_a_person_is_needed(t):
         for f in os.listdir(C):
             if f.startswith(('exit ', 'say ')): os.remove(f'{C}/{f}')
     p, calls = go()
-    want = ['roster_sync.py', 'bill_table.py check', 'record-script.ts plan', 'coder-inputs.ts', 'stage5_prompts.py coder-jobs', 'wave.py', 'split-codes.ts', 'split-codes.ts', 'record-script.ts adopt',
+    want = ['roster_sync.py', 'bill_table.py brief', 'bill_table.py check', 'record-script.ts plan', 'coder-inputs.ts', 'stage5_prompts.py coder-jobs', 'wave.py', 'split-codes.ts', 'split-codes.ts', 'record-script.ts adopt',
             'search_list.py plan', 'stage5_prompts.py search-briefs', 'wave.py', 'topic:stage5-find', 'search_list.py recode',
             'stage5_prompts.py search-briefs', 'wave.py', 'topic:stage5-find', 'search_list.py recode',
             'coder-inputs.ts', 'stage5_prompts.py coder-jobs', 'wave.py', 'split-codes.ts', 'search_list.py adopt', 'search_effect.py',
@@ -3139,6 +3208,51 @@ def openstates_convert_rewrites_hawaii_addresses_to_the_cited_page_and_the_data_
               'https://www.capitol.hawaii.gov/legislature/legislators.aspx?chamber=H',
               'https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=2793'):
         assert hi(u) == u, (u, hi(u))
+
+@check
+def bill_table_brief_lists_amendments_rosters_and_a_bill_with_no_file(t):
+    """`brief` is the one-line-per-bill view a session reads instead of paging bill texts. Each fact it prints is planted
+    and asserted: the amendment header the text prints, a pdf-only version, a vote with no roster, no vote, a flag."""
+    os.makedirs(f'{t}/store/instruments/state-xx'); os.makedirs(f'{t}/texts')
+    inst = {'XX-HB-1-2025': {'title': 'HB1 (1st): An Act To Ban Things', 'operative_text': 'Sec. 1. A thing is banned.',
+                             'votes': [{'kind': 'roll-call', 'members': [{'name': 'A B', 'vote': 'yea'}]}, {'kind': 'roll-call', 'yes': 5, 'no': 4}]},
+            'XX-HB-2-2025': {'title': 'HB2 (1st): An Act To Allow Things', 'operative_text': 'Sec. 1. A thing is allowed.',
+                             'votes': [{'kind': 'roll-call', 'yes': 5, 'no': 4}]},
+            'XX-HB-3-2025': {'title': 'HB3 (1st): An Act On Fees', 'operative_text': 'Sec. 1. Fees.'}}
+    for b, d in inst.items(): json.dump(d, open(f'{t}/store/instruments/state-xx/{b}.json', 'w'))
+    open(f'{t}/texts/XX-HB-1-2025.introduced.txt', 'w').write('##### x | Committee Amendment C-A H-659 | official copy\nSec. 1. A thing is banned.\n')
+    open(f'{t}/texts/XX-HB-1-2025.ca-a.pdf', 'w').write('%PDF')
+    table = {'topic_key': 'tp', 'bills': {'XX-HB-1-2025': {'rung': 4, 'deciding_words': 'banned', 'why': '', 'flag': ''},
+                                          'XX-HB-2-2025': {'rung': None, 'why': 'x', 'flag': 'is it a ban?'},
+                                          'XX-HB-3-2025': {'rung': None, 'why': 'x', 'flag': ''}}}
+    json.dump(table, open(f'{t}/t.json', 'w'))
+    p = run('bill_table.py', 'brief', f'{t}/t.json', '--store', f'{t}/store', '--texts', f'{t}/texts')
+    row = {l.split('|')[1].strip(): l for l in p.stdout.splitlines() if l.startswith('| XX-')}
+    assert 'Committee amendment C-A H-659' in row['XX-HB-1-2025'] and 'ca-a (pdf only)' in row['XX-HB-1-2025'] and '1 with a roster' in row['XX-HB-1-2025'], p.stdout
+    assert 'NO ROSTER' in row['XX-HB-2-2025'] and 'FLAG' in row['XX-HB-2-2025'] and '| none |' in row['XX-HB-3-2025'], p.stdout
+    assert 'An Act To Ban Things' in row['XX-HB-1-2025'] and 'HB1 (1st)' not in row['XX-HB-1-2025'], p.stdout
+    assert '3 bills, 1 flagged' in p.stdout, p.stdout
+    table['bills']['XX-HB-9-2025'] = {'rung': None, 'why': 'x', 'flag': ''}; json.dump(table, open(f'{t}/t.json', 'w'))
+    q = run('bill_table.py', 'brief', f'{t}/t.json', '--store', f'{t}/store', '--texts', f'{t}/texts', ok=False)
+    assert q.returncode == 2 and 'NO INSTRUMENT FILE' in q.stdout, q.stdout
+
+
+@check
+def run_state_until_by_name_stops_there_and_status_reports_from_the_files(t):
+    """`--until plan` prints steps 1 and 2 and no more; an unknown step is refused; `--status` counts what is on disk."""
+    S = f'{t}/stage5'; os.makedirs(f'{S}/batches'); os.makedirs(f'{S}/record-codes'); os.makedirs(f'{S}/search-plan-xx')
+    open(f'{S}/batches/xx-ids.txt', 'w').write('p1\np2\np3\n')
+    for p in ('p1', 'p2'): open(f'{S}/record-codes/{p}.json', 'w').write('{}')
+    open(f'{S}/search-plan-xx/search.tsv', 'w').write('id\np3\n'); open(f'{S}/search-plan-xx/recode-ids.txt', 'w').write('p3\n')
+    json.dump({'bills': {'B1': {'rung': 3, 'flag': 'open?'}, 'B2': {'rung': 4, 'flag': ''}}}, open(f'{S}/bill-table-xx.json', 'w'))
+    prof = f'{t}/profile.json'
+    json.dump({'topic_key': 'tp', 'label': 'tp', 'research': t, 'stage5': S, 'control_groups': ['5,2:5']}, open(prof, 'w'))
+    a = run('run_state.py', '--profile', prof, '--state', 'xx', '--print', '--until', 'plan')
+    assert '# step 1: record' in a.stdout and '# step 2: plan' in a.stdout and '# step 3' not in a.stdout, a.stdout
+    assert run('run_state.py', '--profile', prof, '--state', 'xx', '--print', '--until', 'bogus', ok=False).returncode != 0
+    st = run('run_state.py', '--profile', prof, '--state', 'xx', '--status').stdout
+    assert '3 people in scope; record codes 2, second-pass codes 0' in st and 'search 1' in st and 'second pass 1' in st and '1 open flag(s)' in st, st
+
 
 fails = 0
 with tempfile.TemporaryDirectory() as root:

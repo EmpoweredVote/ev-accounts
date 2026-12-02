@@ -21,6 +21,10 @@ The card holds the commands in order with real paths, the runner stops, the hard
 it names the section of this file to open for each step. Why: a session that reads this file, the skill file, the
 runbook and the tools README carries about 31,000 tokens on every later step (three-state review, 2026-11-13).
 
+**Run card:** [STAGE5-RUN-CARD.md](STAGE5-RUN-CARD.md) is the one page with every command, stop point and what to do at it.
+Read it instead of the tools' code. `run_state.py --status` shows where a state stands; `bill_table.py brief` shows which
+bills matter, so no session pages bill texts.
+
 Everything about the topic comes from its **profile**, `<stage5>/topic-profile.json`
 ([templates/stage5-topic-profile.example.json](templates/stage5-topic-profile.example.json)). 🔴 A new topic starts
 with `"control_groups": []` and `"record_script": false`: search everyone and let Opus code everyone, until that
@@ -662,8 +666,19 @@ fail. An own-words seat that names no bill is flagged; that is expected, and it 
 ADMIN_INGEST_TOKEN=placeholder npx tsx --env-file=.env scripts/verify-stance-research.ts --dir <batch> --season draft --threshold 1 --batch-id <batch>
 ```
 
-Read the counts (review, unchanged, re-research) and `publish-report.json`. Every seat needs at least one verified
-source. A blank whose old answer has no verified source is queued but cannot be approved: name those in the
+Read the counts (review, unchanged, re-research, refresh) and `publish-report.json`. Every seat needs at least one verified
+source.
+
+**Refresh (2026-12-01).** A person whose value the draft season already holds (after a re-code that kept the seat or
+the blank) is `refresh`, not `unchanged`, when the stored reasoning, sources or evidence differ from this batch's. The
+runner: "we should allow rewrites of evidence or summaries even if the stance itself did not change". `--apply`
+rewrites the context row's reasoning and sources and makes its evidence match the new verified snippets; 🔴 it never
+writes the value. Read `refresh-preview.md` (old and new reasoning, per person) and put the refresh count in the
+preview. A refresh is **not** queued for review: the value a person approved stands, and this batch's yes covers the
+new wording. It is left alone (`unchanged`, with the reason) for a row that holds a written position summary
+(`summary-written`; section 7b owns it) and for a pair with a pending review row (`pending-review`). A blank with no
+stored row stays `unchanged`: a refresh never creates a row. The old content goes to `refresh-undo-<batch>.jsonl`
+before the write. Worked example: `s3-prep-gun-policy/stage5/write/mn-03-stale/refresh-dry-run/`. A blank whose old answer has no verified source is queued but cannot be approved: name those in the
 preview. A host whose certificate chain is incomplete needs `NODE_EXTRA_CA_CERTS` (Ohio,
 `write/federal-merrin/`).
 
@@ -681,7 +696,7 @@ Write nothing until the runner says yes **for this batch**.
    those people would stay live. Running it again for the same people replaces their outcome and their passages.
    It refuses any season but the draft one.
 2. `verify-stance-research.ts` with the step 12 flags plus `--apply --editor-id <editor uuid>`. It queues every row
-   for review (review-all).
+   for review (review-all), and rewrites each `refresh` row in place (step 12), with its undo file.
 3. Read back (`readback.ts --topic <key> <batch>/pids-write.txt --batch-id <batch>`): outcomes by type, passages, and review rows by status must
    match the preview.
 4. Add the counts to `PREVIEW.md` under "WRITTEN", and a line to the topic's hand-over log.
@@ -819,6 +834,9 @@ leaves files in `<stage5>/summaries/<batch>/`.
   (`split-codes.ts --replace`) before writing their summaries. An older code has no list, so only a finding fetched
   after `coded_at` counts for it, which misses one saved later with an older fetch time. First run on gun policy: 13
   of 4,522 codes, 12 of them Minnesota sponsorships saved about 20 minutes after that state was coded.
+- **A refresh never overwrites a summary** (2026-12-01). Section 7's refresh (step 12) rewrites `politician_context`
+  reasoning only where `summary_sha256` is NULL; a row holding a written summary is reported `summary-written` and left
+  alone. A refresh before a summary is fine: the summary write later replaces the code reasoning, as it does today.
 - **The seat it was checked against.** Step 3 records each summary's code (outcome, seat value, and a sha256 of the
   code file). The write re-reads `codes/<politician_id>.json` and holds the row ("code changed since check") if any of
   the three differs. After a re-code, run steps 3-6 again for that person.

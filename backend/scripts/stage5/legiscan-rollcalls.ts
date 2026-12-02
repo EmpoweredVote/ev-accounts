@@ -7,11 +7,15 @@
  * A hit on a bill converted from Open States data also carries `openstates: true` and the roll call's own page.
  * Prints one line per page with every candidate LegiScan roll call; pick by date and motion, and check the
  * person-level votes later with the cross-check (STAGE5 step 7.7). Every LegiScan call counts against the cap.
+ * A Maine vote before the 128th Legislature that no dataset holds is looked up in the Legislative Record of its day
+ * (me-record-votes.ts); such a hit carries `record: true` and the Record's address as `state_link`.
  */
 import { readFileSync, writeFileSync } from 'node:fs';
 import { pool } from '../../src/lib/db.js';
 import { legiscanQuery } from '../../src/lib/legiscan/client.js';
 import { sessionsForYear } from './lib.js';
+import { meLegislatureOn, meRecordHits, ME_RECORD_BEFORE } from './me-record-votes.js';
+import path from 'node:path';
 
 const [st, inp, outp] = process.argv.slice(2);
 const key = process.env.LEGISCAN_API_KEY;
@@ -45,6 +49,9 @@ for (const pg of pages) {
         }
       }
     }
+  }
+  if (st === 'ME' && !hits.length && pg.date && meLegislatureOn(pg.date) < ME_RECORD_BEFORE) {
+    hits.push(...await meRecordHits(pg, path.join(path.dirname(outp), 'me-record')));
   }
   out.push({ ...pg, hits });
   console.log(pg.url.slice(-14), pg.bill, hits.map((h) => `${h.roll_call_id} ${h.date} ${h.desc} ${h.yea}-${h.nay} [${h.session}]`).join(' | ') || 'NONE');

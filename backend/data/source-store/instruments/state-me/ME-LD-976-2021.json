@@ -1,0 +1,65 @@
+{
+  "id": "ME-LD-976-2021",
+  "scope": "state:me",
+  "title": "LD976 (130th Legislature (2021-2022)): An Act To Amend The Definition Of \"Machine Gun\" To Include Bump Stock Devices",
+  "urls": [
+    "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=976&snum=130",
+    "https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=HP0722&item=1&snum=130"
+  ],
+  "version": "as-filed",
+  "sponsors": [
+    {
+      "name": "Vicki Doudera",
+      "role": "prime",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Anne Carney",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "0b0e2f33-d54b-486b-abe8-70c30b7c33eb"
+    },
+    {
+      "name": "Jan Dodge",
+      "role": "co",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Laurie Osher",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "dc70f61b-e541-4947-b09a-af8f983929a9"
+    },
+    {
+      "name": "Lois Galgay Reckitt",
+      "role": "co",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Melanie Sachs",
+      "role": "co",
+      "version": "Open States sponsor list"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "Open States bulk data (Maine) (gun-policy Stage 5, Maine); operative text read by a Sonnet fill agent from the official Maine text (Introduced, official copy, https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=HP0722&item=1&snum=130; sha256 09b11b9ad83af3ffda75d29d340f7a8452e21846885752255cf0ed4abb4036be)",
+    "fetched_at": "2026-12-01T20:53:42.175823Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/ME-LD-976-2021.introduced.pdf",
+      "sha256": "09b11b9ad83af3ffda75d29d340f7a8452e21846885752255cf0ed4abb4036be"
+    },
+    "note": "Introduced text (LD 976, as printed). No votes recorded in the file; no committee amendment text saved."
+  },
+  "operative_text": "Sec. 1 (17-A MRSA §1051, sub-§2): 2. As used in this chapter, \"machine gun\" means a weapon of any description, by whatever name known, loaded or unloaded, that is capable of discharging a number of projectiles in rapid succession by one manual or mechanical action on the trigger or firing mechanism, including a weapon to which a bump stock device is affixed. For purposes of this subsection, \"bump stock device\" means a device that allows a firearm to discharge more than one projectile with a single mechanical action on the trigger by harnessing the recoil energy of the firearm to which the bump stock device is affixed so that the trigger resets and the firearm continues firing without additional physical manipulation of the trigger."
+}

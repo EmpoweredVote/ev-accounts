@@ -2,8 +2,9 @@
 needed (three-state review 2026-11-13, change 4). It does for session B's steps B1 to B8 what run_recipe.py does for
 the write: in three states these were about 60 single commands, each one a full-price step of the main session.
 
-usage: python3 -I scripts/stage5/run_state.py --profile <topic-profile.json> --state xx [--from N] [--to N] [--print]
+usage: python3 -I scripts/stage5/run_state.py --profile <topic-profile.json> --state xx [--from N] [--to N | --until <step>] [--print]
                                               [--worktree <dir>] [--tools <dir>]
+       python3 -I scripts/stage5/run_state.py --profile <topic-profile.json> --state xx --status
        python3 -I scripts/stage5/run_state.py --profile <topic-profile.json> --state xx --round <name> [--ids <file>] [--why <file>]
 
 Run it in the background from a worktree's `backend/` whose `.env` is linked. It wakes the session once per stop.
@@ -28,6 +29,12 @@ Each step's full output is in <stage5>/<xx>/run/step-<n>.log; <stage5>/<xx>/run/
 A step is never skipped because its files exist: `--from` is the only way to resume. Waves skip agents already done.
 The state's own search note, if any, is <stage5>/<xx>/search-note.md (added to every search brief).
 
+`--until <step>` is `--to` by name (record, plan, search, recode, code, adopt, check) or number. Every stop, and every
+finished run, prints a SHORT report (people, codes, search plan, open flags, early check, what the session decides next);
+`--status` prints it without running anything. Step 1 also writes the bill brief (`bill_table.py brief`, one line per
+bill) to <stage5>/<xx>/bill-brief.md: read that, never the bill texts, to see which bills matter.
+Run card: .claude/skills/season-topic-prep/STAGE5-RUN-CARD.md.
+
 `--round <name>` codes some people AGAIN, as one command (2026-11-14): a send-back round (no --ids: everyone named in
 an unanswered `<batch>.sendback.md` of this state, each with the code check's reasons) or a re-code after a ruling
 (--ids <file>, with --why <file> for one or two sentences the coders should know). It builds a brief that holds ONLY
@@ -44,7 +51,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the s
 from _args import opt
 from session_card import control_args, load_profile, skip_rungs
 
-USAGE = ('run_state.py --profile <topic-profile.json> --state xx [--from N] [--to N] [--print] [--worktree <dir>] [--tools <dir>]\n'
+USAGE = ('run_state.py --profile <topic-profile.json> --state xx [--from N] [--to N | --until <step>] [--status] [--print] [--worktree <dir>] [--tools <dir>]\n'
          '       run_state.py --profile <topic-profile.json> --state xx --round <name> [--ids <file>] [--why <file>] [--print]')
 PID = r'[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}'
 
@@ -119,6 +126,31 @@ class Run:
 
     def ids(self, path): return open(path).read().split() if os.path.exists(path) else []
 
+    def rows(self, path):
+        try: return max(0, sum(1 for _ in open(path)) - 1)
+        except OSError: return None
+
+    def report(self, code=None, at=None):
+        """The short report: counts read from the files, then what the session decides next. Reads only."""
+        S, xx = self.S, self.xx; P = f'{S}/search-plan-{xx}'; who = self.ids(f'{S}/batches/{xx}-ids.txt')
+        have = lambda d: sum(1 for p in who if os.path.exists(f'{S}/{d}/{p}.json'))
+        flags = None
+        try: flags = sum(1 for r in json.load(open(f'{S}/bill-table-{xx}.json'))['bills'].values() if (r.get('flag') or '').strip())
+        except (OSError, ValueError, KeyError): pass
+        n = lambda v: '-' if v is None else str(v)
+        early = f'{S}/early-check-{xx}1.md'
+        L = [f'REPORT {xx} ({self.topic}): {len(who)} people in scope; record codes {have("record-codes")}, second-pass codes {have("codes")}',
+             f'  search plan: search {n(self.rows(P + "/search.tsv"))}, keep {n(self.rows(P + "/keep.tsv"))}, skipped {n(self.rows(P + "/skipped.tsv"))}, '
+             f'second pass {len(self.ids(P + "/recode-ids.txt"))}, searched again {len(self.ids(P + "/research-again-ids.txt"))}',
+             f'  bill table: {n(flags)} open flag(s); brief {S}/{xx}/bill-brief.md' + ('' if os.path.exists(f'{S}/{xx}/bill-brief.md') else ' (not written yet)'),
+             f'  early check: {early if os.path.exists(early) else "not run"}; logs {self.dir}/step-<n>.log']
+        need = {4: 'JUDGMENT: the runner rules (standing check, changed control, or the early check bar); show both codes or the split, ask one question.',
+                10: 'JUDGMENT: work for the session (codes sent back, or search files refused): run the named round or fix the files, then resume.',
+                2: 'MECHANICAL FAILURE: a command failed; read the step log, fix the cause, resume with --from.', 0: None}.get(code)
+        if need: L.append('  next: ' + need + (f' (stopped at step {at})' if at else ''))
+        elif code == 0: L.append('  next: nothing here is waiting on judgment. Bills the searchers named with no stored bill (card B7), then run_recipe.py.')
+        return '\n'.join(L)
+
     # --- the steps -----------------------------------------------------------------------------------------------
     def s1(self):
         S, xx, B = self.S, self.xx, f'{self.S}/record-briefs-{self.xx}'; name = f'{xx}-rec'; who = f'{S}/batches/{xx}-ids.txt'
@@ -126,6 +158,9 @@ class Run:
         # the state's own. Utah 2026-11-15: a stale shared file stopped this step twice and left one person unwritten.
         self.sh(f'{self.py}/roster_sync.py --shared {S}/roster.tsv --batch {S}/batches/{xx}-roster.tsv --ids {who} --write')
         # Ohio 2026-11-16: one row still quoted a text the store no longer held, and 80 people went to Opus for it.
+        # the one-line-per-bill view (title, text length, amendment headers, roll-call roster): read this, not the bill texts
+        if not self.dry: os.makedirs(f'{S}/{xx}', exist_ok=True)
+        self.sh(f'{self.py}/bill_table.py brief {S}/bill-table-{xx}.json --out {S}/{xx}/bill-brief.md', ok=(0, 2))
         if self.prof['record_script']:
             rc, out = self.sh(f'{self.py}/bill_table.py check {S}/bill-table-{xx}.json', ok=(0, 2))
             if rc: raise Stop(2, 'the bill table does not pass its check, so the record script would refuse its own text for everyone on those '
@@ -271,7 +306,12 @@ class Run:
 
 
 def main():
-    r = Run(); first, last = int(opt('--from', '1')), int(opt('--to', '7'))
+    r = Run(); first = int(opt('--from', '1'))
+    until = opt('--until') or opt('--to', '7'); names = {v: k for k, v in NAMES.items()}
+    if until in names: until = names[until]
+    if not str(until).isdigit(): raise SystemExit(f'--until is a step number 1-7 or one of: {", ".join(NAMES.values())}')
+    last = int(until)
+    if '--status' in sys.argv: print(r.report()); return 0
     if opt('--round'):
         if not r.dry: os.makedirs(r.dir, exist_ok=True)
         try: print(r.round(opt('--round'), opt('--ids'), opt('--why'))); return 0
@@ -285,11 +325,11 @@ def main():
         elif os.path.exists(f'{r.dir}/step-{n}.log'): os.replace(f'{r.dir}/step-{n}.log', f'{r.dir}/step-{n}.log.prev')
         try: summary = getattr(r, f's{n}')()
         except Stop as e:
-            print(f'STOP at step {n} ({NAMES[n]}), exit {e.code}:\n{e.msg}'); return e.code
+            print(f'STOP at step {n} ({NAMES[n]}), exit {e.code}:\n{e.msg}'); print(r.report(e.code, n)); return e.code
         if not r.dry:
             log[str(n)] = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds'); json.dump(log, open(log_path, 'w'), indent=1)
             print(f'step {n} {NAMES[n]}: {summary}')
-    if not r.dry and last == 7: print('Next: bills the searchers named with no stored bill (card step B7), then the write recipe (run_recipe.py).')
+    if not r.dry: print(r.report(0 if last == 7 else None))
     return 0
 
 

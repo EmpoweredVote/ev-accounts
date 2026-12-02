@@ -27,6 +27,12 @@ votes      (set-up, before stop 1) lists every bill with a rung that an in-scope
            person is held: Maryland 2026-11-18, 20 people held at the write for a 2013 bill older than the data, and a
            second batch. It cannot tell whether the vote's own page is one the verifier reads (Kansas cited a 2015 bill page
            and held no one): it lists the bills, and the session checks. Exit 0 none, 1 some (listed, people to --out), 2 no verdict (no dataset, or no vote examined).
+brief      one line per bill, so a session never pages full bill texts to find which ones matter:
+           `brief <table.json> [--store <dir>] [--texts <dir>] [--out <md>]`. Title, characters of operative text, the
+           saved text versions (introduced, committee amendment ...), the amendment headers the texts print, whether the
+           bill has roll calls and whether they name members (a vote with no roster cannot be cited at the write), and the
+           table's rung and flag. --texts defaults to legiscan/texts beside the table. Reads only; exit 0, or 2 when a
+           table bill has no instrument file.
 check      validates the table against the store: each bill has an instrument file, each rung is in range, each
            `deciding_words` is found in the bill's operative_text (whitespace and case folded). With --ids it also lists
            every on-topic bill those people have a finding on that the table leaves out. Exit 2 on any problem.
@@ -57,7 +63,7 @@ from _against import act_for_bill
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 STORE = os.path.normpath(os.path.join(HERE, '..', '..', 'data', 'source-store'))
-USAGE = 'bill_table.py check|questions|join|settle|affected|votes <table.json> [--ds <datasets dir> --state XX] [<bill id>... | --all] [--answer <text>] [--store <dir>] [--ids <file>] [--rungs 5] [--out <md>]'
+USAGE = 'bill_table.py check|questions|join|settle|affected|votes|brief <table.json> [--ds <datasets dir> --state XX] [<bill id>... | --all] [--answer <text>] [--store <dir>] [--ids <file>] [--rungs 5] [--out <md>]'
 ANSWERED = re.compile(r'\[\s*(settled|answered|resolved|ruled)\b|\bas recommended\b', re.I)  # an answer note, not a question that mentions a ruling
 YES = {'yea', 'sponsor', 'author', 'signed'}
 
@@ -251,6 +257,36 @@ def votes_report(table, store, ids, ds, state):
     return L, 1, people
 
 
+AMENDMENT = re.compile(r'(?i)\b(committee|house|senate|floor|conference|substitute)\s+amendment\b(?:\s+((?-i:[A-Z]-[A-Z]\s+[HS]-\d+|[A-Z]\b)))?')  # "Committee Amendment C-A H-659" is Maine's label
+
+
+def brief(table, store, texts):
+    """(markdown, problems) for the `brief` command: one row per table bill, read from its instrument and saved texts."""
+    paths, rows, problems = instrument_paths(store), [], []
+    for bid in sorted(table['bills']):
+        row = table['bills'][bid]
+        if bid not in paths: problems.append(bid); rows.append(f'| {bid} | - | - | NO INSTRUMENT FILE | | | | |'); continue
+        inst = json.load(open(paths[bid])); op = inst.get('operative_text') or ''
+        files = sorted(glob.glob(os.path.join(texts, f'{bid}.*.txt')))
+        txt = [f"{os.path.basename(f)[len(bid) + 1:-4]} {os.path.getsize(f) // 1000}k" for f in files]
+        pdf = [os.path.basename(f)[len(bid) + 1:-4] + ' (pdf only)' for f in sorted(glob.glob(os.path.join(texts, f'{bid}.*.pdf'))) if not os.path.exists(f[:-3] + 'txt')]
+        vers = ', '.join(txt + pdf) or 'none saved'
+        heads = []
+        for t in [op] + [open(f, errors='replace').read() for f in files]:
+            for m in AMENDMENT.finditer(t):
+                h = m.group(1).capitalize() + ' amendment' + (f' {m.group(2)}' if m.group(2) else '')
+                if h not in heads: heads.append(h)
+        heads = [h for h in heads if h.endswith('amendment') is False or not any(o != h and o.startswith(h) for o in heads)]
+        votes = inst.get('votes') or []; named = [v for v in votes if v.get('members')]
+        vcell = 'none' if not votes else f"{len(votes)} vote(s), {len(named)} with a roster" + ('' if named else ' (NO ROSTER)')
+        title = (inst.get('title') or '').split('): ', 1)[-1].replace('|', '/')
+        rung = row.get('rung'); flag = 'FLAG' if (row.get('flag') or '').strip() else ''
+        rows.append(f"| {bid} | {'-' if rung is None else rung} | {flag} | {title[:70]} | {len(op)} | {vers} | {'; '.join(heads[:4]) or '-'} | {vcell} |")
+    head = '| bill | rung | flag | title | op chars | texts | amendment headers | votes |\n|---|---|---|---|---|---|---|---|\n'
+    nf = sum(1 for r in table['bills'].values() if (r.get('flag') or '').strip())
+    return head + '\n'.join(rows) + f"\n\n{len(rows)} bills, {nf} flagged, {len(problems)} with no instrument file\n", problems
+
+
 def main():
     every = '--all' in sys.argv
     if every: sys.argv.remove('--all')  # positional() reads the word after any --flag as its value
@@ -265,6 +301,13 @@ def main():
         nf = sum(1 for r in table['bills'].values() if (r.get('flag') or '').strip())
         print(f"{len(table['bills'])} bills, {len(p)} problem(s), {nf} flagged (open questions)" + (': the record script codes nobody with an act on a flagged bill' if nf else ''))
         sys.exit(2 if p else 0)
+    if cmd == 'brief':
+        texts = opt('--texts', os.path.join(os.path.dirname(os.path.abspath(path)), 'legiscan', 'texts'))
+        md, bad = brief(table, store, texts)
+        dest = opt('--out')
+        if dest: open(dest, 'w').write(md); print(md.strip().splitlines()[-1] + f' -> {dest}')
+        else: print(md)
+        sys.exit(2 if bad else 0)
     if cmd == 'affected':
         if not ids: raise SystemExit('affected needs --ids')
         bills = positional(3, USAGE)[2:]

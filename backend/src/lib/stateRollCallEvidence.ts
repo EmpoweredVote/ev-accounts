@@ -3416,11 +3416,13 @@ const ME_SENATE_LABEL = /^(?:(?:Pro Tem|President) )?([\p{L}][\p{L}'’-]*(?: [\
  * Is a Maine question a vote on the bill? Its parenthesised papers dropped ("Enactment (L.D. 1971) ( H.P. 1315)"). Enactment,
  * final passage, passage to be engrossed, an emergency measure's passage, and the vote on a veto are. Every motion is not
  * (runner, 2026-11-16): to accept a committee's report (the Majority report is read on its own, meMajorityReport), to adopt or postpone an amendment,
- * to recede, concur, insist or adhere, to table, to reconsider, to commit. Only the wordings listed are read.
+ * to recede, concur, insist or adhere, to table, to reconsider, to commit. Only the wordings listed are read. One concur is read
+ * (runner, 2026-12-01): the Legislative Record's House vote to concur in the Senate's passage to be engrossed, which
+ * readMaineRecord words "Concur with the Senate: Passed to be Engrossed" (meConcurQuestion).
  */
 export function meQuestionIsOnTheBill(q: string): boolean {
   const s = squash(q.replace(/\([^)]*\)/g, ' ')).replace(/[.?]$/, '');
-  return /^(?:Final )?Enactment(?: ?- ?(?:Emer|Emergency|Bond Issue|Mandate))?$|^Emergency ?-? ?Enactment$|^Final Passage(?: ?- ?Emer)?$|^Passage$|^Passage to be Enacted$|^Passage of Emergency Measure$|^Passage to be Engrossed(?: as Amended(?: by (?:Committee|Senate|House) Amendments? "[A-Z]"(?: as Amended by (?:Senate|House) Amendment "[A-Z]")?)?)?$|^Reconsideration ?- ?Veto$|^Shall (?:this|the) (?:Bill|Resolve) become (?:a )?law notwithstanding the objections? of the Governor$/i.test(s);
+  return /^(?:Final )?Enactment(?: ?- ?(?:Emer|Emergency|Bond Issue|Mandate))?$|^Emergency ?-? ?Enactment$|^Final Passage(?: ?- ?Emer)?$|^Passage$|^Passage to be Enacted$|^Passage of Emergency Measure$|^Concur with the Senate: Passed to be Engrossed(?: as Amended)?$|^Passage to be Engrossed(?: as Amended(?: by (?:Committee|Senate|House) Amendments? "[A-Z]"(?: as Amended by (?:Senate|House) Amendment "[A-Z]")?)?)?$|^Reconsideration ?- ?Veto$|^Shall (?:this|the) (?:Bill|Resolve) become (?:a )?law notwithstanding the objections? of the Governor$/i.test(s);
 }
 
 /**
@@ -3946,7 +3948,7 @@ function readMaineSenate(bodies: string[], r: MeVoteRef): MeVoteRecord {
     if (label === 'Mr. President') { unnamed.push({ label, why: 'the vote names the President by office, not by name' }); return label; }
     const ini = / (\p{Lu})\.$/u.exec(label);
     const sur = ini ? label.slice(0, -3) : label;
-    const fits = list.names.filter((n) => (fold(dropSuffix(n)) === fold(sur) || fold(dropSuffix(n)).endsWith(` ${fold(sur)}`)) && (!ini || n.startsWith(ini[1])));
+    const fits = list.names.filter((n) => (dropSuffix(fold(n)) === fold(sur) || dropSuffix(fold(n)).endsWith(` ${fold(sur)}`)) && (!ini || n.startsWith(ini[1])));
     if (fits.length === 1) return fits[0];
     unnamed.push({ label, why: fits.length ? `${fits.length} senators of the list share it (${fits.join(', ')})` : 'no senator of the list has it' });
     return label;
@@ -3991,9 +3993,9 @@ function readMaineSenate(bodies: string[], r: MeVoteRef): MeVoteRecord {
 //
 // The address is the day's file, with the roll call and the bill after a #: …/LegRec_2021-06-14_SD_pS0915-0963.pdf#RC338-LD805.
 
-const ME_RECORD_URL = /^https:\/\/lldc\.mainelegislature\.org\/Open\/LegRec\/(12[89]|1[3-9]\d)\/(House|Senate)\/LegRec_(\d{4})-(\d{2})-(\d{2})_(HD|SD)_p[HS]?\d{3,4}(?:-\d{3,4})?\.pdf#RC([1-9]\d{0,3})-LD([1-9]\d{0,3})$/;
+const ME_RECORD_URL = /^https:\/\/lldc\.mainelegislature\.org\/Open\/LegRec\/(12[7-9]|1[3-9]\d)\/(House|Senate)\/LegRec_(\d{4})-(\d{2})-(\d{2})_(HD|SD)_p[HS]?\d{3,4}(?:-\d{3,4})?\.pdf#RC([1-9]\d{0,3})-LD([1-9]\d{0,3})$/;
 /** The Legislature as the title page spells it. */
-const ME_LEG_WORDS: Record<number, string> = { 128: 'Twenty-Eighth', 129: 'Twenty-Ninth', 130: 'Thirtieth', 131: 'Thirty-First', 132: 'Thirty-Second' };
+const ME_LEG_WORDS: Record<number, string> = { 127: 'Twenty-Seventh', 128: 'Twenty-Eighth', 129: 'Twenty-Ninth', 130: 'Thirtieth', 131: 'Thirty-First', 132: 'Thirty-Second' };
 /** The Nth Legislature sits from its swearing-in in December of an even year to the end of the second year after. */
 const meInLegislature = (day: string, legislature: number): boolean => day >= `${2 * legislature + 1760}-12-01` && day <= `${2 * legislature + 1762}-12-31`;
 const ME_COVER = 'MAINE STATE LEGISLATURE The following document is provided by the LAW AND LEGISLATIVE DIGITAL LIBRARY at the Maine State Law and Legislative Reference Library http://legislature.maine.gov/lawlib Reproduced from electronic originals (may include minor formatting differences from printed original)';
@@ -4018,7 +4020,7 @@ function meRecordText(items: Item[], r: MeVoteRef): { text: string; nth: string;
   const began = meDay(Number(title[5]), ME_MONTHS.indexOf(title[3]) + 1, Number(title[4]));
   if (!began || began > r.recordDay! || !meInLegislature(began, r.legislature!)) throw new Error(`the session the title page names began ${began ?? 'on no real day'}, not before ${r.recordDay}`);
   const head = r.chamber === 'House'
-    ? new RegExp(`^JOURNAL AND LEGISLATIVE RECORD - HOUSE, (${ME_MONTHS.join('|')}) (\\d{1,2}), (\\d{4})$`)
+    ? new RegExp(`^${r.legislature === 127 ? '' : 'JOURNAL AND '}LEGISLATIVE RECORD - HOUSE, (${ME_MONTHS.join('|')}) (\\d{1,2}), (\\d{4})$`)
     : new RegExp(`^LEGISLATIVE RECORD - SENATE, (?:${ME_WEEKDAYS}), (${ME_MONTHS.join('|').toUpperCase()}) (\\d{1,2}), (\\d{4})$`);
   const foot = r.chamber === 'House' ? /^H-\d{1,4}$/ : /^S-\d{1,4}$/;
   const lines: string[] = [];
@@ -4048,6 +4050,8 @@ function meRecordText(items: Item[], r: MeVoteRef): { text: string; nth: string;
 
 /** A Senate label printed in capitals, its office dropped ("PRESIDENT PRO TEMPORE MASON"), with a shared surname's initial. */
 const ME_RECORD_SENATOR = /^(?:PRESIDENT (?:PRO TEMPORE )?)?(\p{Lu}[\p{Lu}'’ -]*\p{Lu})(?:,? (\p{Lu})\.)?$/u;
+/** The 127th's presiding officer, printed by office and full name ("THE PRESIDENT PRO TEMPORE GARRETT P. MASON", "THE PRESIDENT - MICHAEL D. THIBODEAU"). */
+const ME_RECORD_PRESIDING = /^THE PRESIDENT(?: PRO TEMPORE)?(?: -)? (\p{Lu}[\p{Lu}'’-]+)(?: \p{Lu}[\p{Lu}'’.-]*)* (\p{Lu}[\p{Lu}'’-]+)$/u;
 /** A House label: a surname of one or more words, a shared one with its initial after a space ("Austin B", "Talbot Ross"). */
 const ME_RECORD_HOUSE = /^(\p{Lu}[\p{L}'’ -]*\p{Ll})(?: (\p{Lu}))?$/u;
 
@@ -4055,6 +4059,21 @@ const ME_RECORD_HOUSE = /^(\p{Lu}[\p{L}'’ -]*\p{Ll})(?: (\p{Lu}))?$/u;
 /** A count in words or figures: "No Senator", "no Senators", "none being". */
 const meCount = (s: string): number => (/^(?:no|none)$/i.test(s) ? 0 : Number(s));
 const meList = (s: string | undefined): string[] => (s === undefined || /^none$/i.test(s.trim()) ? [] : s.split(',').map(squash).filter(Boolean));
+
+/**
+ * A House motion "to Concur", read as a vote on the bill only when what it concurs in is the Senate's passage to be
+ * engrossed (runner, 2026-12-01, LD 652 of 2015: the House enacted it with no roll call, so its last recorded vote on the
+ * bill is the vote to concur in the Senate's "PASSED TO BE ENGROSSED AS AMENDED ... in NON-CONCURRENCE"). Every other
+ * concur stays a motion (2026-11-16). `span` is the Record's text from the bill's paper to the roll call: it must say
+ * once what came from the Senate, and that must be its passage to be engrossed.
+ */
+function meConcurQuestion(span: string): string {
+  const came = [...span.matchAll(/\bCame from the Senate,? (.+?)(?: thereto)?,? in NON-CONCURRENCE\./g)];
+  if (came.length !== 1) return `to Concur (the Record says ${came.length ? `${came.length} times` : 'nowhere'} what came from the Senate)`;
+  const what = squash(came[0][1]);
+  if (!/^PASSED TO BE ENGROSSED\b/.test(what)) return `to Concur (in: ${what})`;
+  return `Concur with the Senate: Passed to be Engrossed${/^PASSED TO BE ENGROSSED AS AMENDED\b/.test(what) ? ' as Amended' : ''}`;
+}
 
 function readMaineRecord(body: string, r: MeVoteRef): MeVoteRecord {
   const items = pdfItems(body);
@@ -4080,7 +4099,8 @@ function readMaineRecord(body: string, r: MeVoteRef): MeVoteRecord {
     if (!mid) throw new Error(`a closing sentence the reader cannot read: ${g[12]}`);
     const asked = [...text.slice(heads[k - 1]?.index ?? 0, at).matchAll(/The pending question before the House is ['‘’"]?(.+?)[.?]['’"]? All those in favor will vote yes/g)];
     if (!asked.length) throw new Error('the Record prints no pending question before the roll call');
-    const question = squash(asked[asked.length - 1][1]);
+    const asked1 = squash(asked[asked.length - 1][1]);
+    const question = /^to Concur$/i.test(asked1) ? meConcurQuestion(text.slice(papers[papers.length - 1].index!, at)) : asked1;
     if (!meQuestionIsRead(question)) throw new Error(`the question is not a vote on the bill: ${question}`);
     const groups = Object.fromEntries([...ME_HOUSE_VOTES, ...ME_SENATE_VOTES, 'Paired'].map((v) => [v, [] as string[]])) as Record<MeVote, string[]>;
     const lists: [MeVote, string | undefined][] = [['Yea', g[1]], ['Nay', g[2]], ['Not voting', g[3]], ['Excused', g[4]]];
@@ -4151,10 +4171,13 @@ function readMaineRecord(body: string, r: MeVoteRef): MeVoteRecord {
   const all: string[] = [];
   for (const [v, s] of lists) {
     for (const l of meList(s)) {
-      const m = ME_RECORD_SENATOR.exec(l);
+      // the presiding officer by full name: the family name, and the first given name in full
+      const pr = ME_RECORD_PRESIDING.exec(l);
+      const m = pr ? [l, pr[2], undefined] as const : ME_RECORD_SENATOR.exec(l);
       if (!m) throw new Error(`a label the reader cannot read: ${l}`);
       all.push(`${m[1]}${m[2] ? ` ${m[2]}.` : ''}`);
-      const fits = list.names.filter((n) => (fold(dropSuffix(n)) === fold(m[1]) || fold(dropSuffix(n)).endsWith(` ${fold(m[1])}`)) && (!m[2] || n.startsWith(m[2])));
+      const fits = list.names.filter((n) => (dropSuffix(fold(n)) === fold(m[1]) || dropSuffix(fold(n)).endsWith(` ${fold(m[1])}`)) && (!m[2] || n.startsWith(m[2]))
+        && (!pr || fold(n).startsWith(`${fold(pr[1])} `)));
       if (fits.length === 1) groups[v].push(fits[0]); else {
         unnamed.push({ label: l, why: fits.length ? `${fits.length} senators of the list share it (${fits.join(', ')})` : 'no senator of the list has it' });
         groups[v].push(l);

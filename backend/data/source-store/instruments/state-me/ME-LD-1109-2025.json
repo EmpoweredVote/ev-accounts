@@ -1,0 +1,73 @@
+{
+  "id": "ME-LD-1109-2025",
+  "scope": "state:me",
+  "title": "LD1109 (132nd Legislature (2025-2026)): An Act To Reduce Gun Violence Casualties In Maine By Prohibiting The Possession Of Large-Capacity Ammunition Feeding Devices",
+  "urls": [
+    "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=1109&snum=132",
+    "https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=HP0728&item=1&snum=132",
+    "https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=HP0728&item=2&snum=132",
+    "https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=HP0728&item=3&snum=132"
+  ],
+  "version": "as-filed",
+  "sponsors": [
+    {
+      "name": "Matt Beck",
+      "role": "prime",
+      "version": "Open States sponsor list",
+      "politician_id": "6e1fd819-cbf6-4f93-9917-220ad3294902"
+    },
+    {
+      "name": "Anne Carney",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "0b0e2f33-d54b-486b-abe8-70c30b7c33eb"
+    },
+    {
+      "name": "Kristen Cloutier",
+      "role": "co",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Vicki Doudera",
+      "role": "co",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Lori Gramlich",
+      "role": "co",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Amy Kuhn",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "403fb454-25fd-4c9f-9657-975715511b57"
+    },
+    {
+      "name": "Dylan Pugh",
+      "role": "co",
+      "version": "Open States sponsor list"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "Open States bulk data (Maine) (gun-policy Stage 5, Maine); operative text read by a Sonnet fill agent from the official Maine text (Introduced, official copy, https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=HP0728&item=1&snum=132; sha256 f409e77219b8795e5f030ccc61eecef96f7da0c5a50c2369557e6dd82ee07474)",
+    "fetched_at": "2026-12-01T20:53:42.175823Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/ME-LD-1109-2025.introduced.pdf",
+      "sha256": "f409e77219b8795e5f030ccc61eecef96f7da0c5a50c2369557e6dd82ee07474"
+    },
+    "note": "Introduced bill (LD 1109, H.P. 728, March 18, 2025). Status 6 in the file but no votes are recorded, so which text was decisive is unknown. Committee Amendment C-A (H-662) replaces the bill: limit of more than 10 rounds for a rifle or 15 for a handgun, offence of \"possession\" worded as manufacturing, importing, purchasing, selling or transferring, and an exemption for devices a licensed dealer lawfully held before the effective date. Committee Amendment C-B (H-663) retitles the bill to cover trafficking, sets the limit at more than 20 rounds, and drops the modify/surrender provisions. Neither amendment was quoted."
+  },
+  "operative_text": "Sec. 1 (17-A MRSA §1060, sub-§1): 1. A person is guilty of possession of a large-capacity ammunition feeding device if that person knowingly manufactures, imports, purchases, possesses, sells, offers or transfers ownership of a large-capacity ammunition feeding device.\nSec. 1 (17-A MRSA §1060, sub-§2, ¶A): A. \"Large-capacity ammunition feeding device\" means a magazine, belt, drum, box, tube, feed strip or similar device that has a capacity of, or that can be readily restored or converted to accept, more than 10 rounds of ammunition.\nSec. 1 (17-A MRSA §1060, sub-§3): 3. A person who violates subsection 1 commits a Class D crime.\nSec. 1 (17-A MRSA §1060, sub-§4, ¶A): A. A person who, on the effective date of this section, lawfully possesses a large- capacity ammunition feeding device as long as within 180 days of the effective date of this section the person: (1) Permanently modifies the large-capacity ammunition feeding device so that it cannot hold more than 10 rounds of ammunition; (2) Surrenders the large-capacity ammunition feeding device to the appropriate law enforcement agency designated by the Department of Public Safety to be destroyed in accordance with the department's procedures; or (3) Transfers or sells the large-capacity ammunition feeding device to a federally licensed firearm dealer outside the State that is lawfully entitled to own or possess such a device;"
+}

@@ -349,6 +349,18 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
   (`.planning/research/s3-prep-gun-policy/stage5/write/nc-01-close/PREVIEW.md`).
 - **Scope:** every topic.
 
+### A refresh of an unchanged value is not sent back to review
+- **Ruling:** when a re-code keeps a person's stance value but changes the reasoning, sources or evidence, the write
+  batch refreshes that row (`refresh` in `verify-stance-research.ts`) without a new review row. The batch's own yes
+  (PREVIEW.md, step 13) covers the new wording. The value is never written. The old reasoning, sources and evidence go
+  to `<batch>/refresh-undo-<batch>.jsonl` before any write. A row that holds a written position summary
+  (`summary_sha256` set, Stage 7b) and a pair with a pending review row are left alone.
+- **Date and source:** 2026-12-01, Chris Andrews ("we should allow rewrites of evidence or summaries even if the
+  stance itself did not change"; option A chosen over B, a `reasoning-refresh` review row), after the gun-policy
+  re-code of 13 stale codes (`.planning/research/s3-prep-gun-policy/stage5/recode-stale-2026-12-01.md`). Built in
+  PR #1698; first used on batch `mn-03-stale`.
+- **Scope:** every topic.
+
 ### OnTheIssues and Wikipedia are never sources
 - **Ruling:** OnTheIssues and Wikipedia are finding aids only: use them to find a primary source, then cite that.
   Neither is cited as stance evidence, and neither is listed as an "examined" old source on a blank row. An answer
@@ -498,6 +510,16 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
   that fix".
 - **Date and source:** 2026-12-01, Chris Andrews, in conversation after round 5 (`sample-04`), when 6 of its 29
   passed summaries were refused for having no context row.
+
+### A vote to concur in the other chamber's passage is a vote on the bill
+- **Ruling:** a floor vote "to Concur" counts as a vote on the bill only when the record says what it concurs in is
+  the other chamber's passage to be engrossed (as amended or not). A concurrence in anything else (an indefinite
+  postponement, a report, an amendment, a referral) stays a motion and gets no line. A record that does not say what
+  came from the other chamber, or says it twice, is refused.
+- **Date and source:** 2026-12-01, Chris Andrews, gun-policy Maine me-02-held (LD 652, House roll call 152 of
+  2015-06-04, "Came from the Senate, PASSED TO BE ENGROSSED AS AMENDED"); the reader is `meConcurQuestion` in
+  `backend/src/lib/stateRollCallEvidence.ts`.
+- **Scope:** every topic; written for Maine's Legislative Record, the only reader that reads a concur so far.
 
 ## Topic-scoped readings
 

@@ -173,7 +173,15 @@ def _text_line(bill_file, cited, full_name, pick=None):
         intro = [x.get('state_link') or '' for x in b.get('texts') or []]
         intro = [x for x in intro if re.search(r'/Downloads/MeasureDocument/[A-Z]+\d+/Introduced$', x)]
         tl = pick or (intro[0] if intro else '')
-    if not tl or tl == cited or not has_intro or not (tl.lower().endswith('.pdf') or ST == 'OR'): return None, None, None
+    # Maine (runner, 2026-12-01, me-01): the bill page (display_ps.asp) prints the committee's report signers and no
+    # sponsor. The bill as printed (getPDF.asp ... item=1) prints them on page 1 ("Presented by Representative BOYER of
+    # Poland. Cosponsored by Representatives: EATON of Deer Isle, ... Senator: HICKMAN of Kennebec."), so it is cited.
+    # The dump types other items "Introduced" too (a committee amendment, the final disposition): item 1 is the bill.
+    if ST == 'ME':
+        intro = [x.get('state_link') or '' for x in b.get('texts') or []]
+        intro = [x for x in intro if re.search(r'/getPDF\.asp\?paper=[HS]P\d+&item=1&snum=\d+$', x)]
+        tl = pick or (intro[0] if intro else '')
+    if not tl or tl == cited or not has_intro or not (tl.lower().endswith('.pdf') or ST in ('OR', 'ME')): return None, None, None
     f = f'{B}/pages/{hashlib.sha1(tl.encode()).hexdigest()}.txt'
     if os.path.exists(f): t = open(f).read()
     else:
@@ -205,6 +213,35 @@ def _text_line(bill_file, cited, full_name, pick=None):
         by = re.sub(r'(\w)- (\w)', r'\1\2', by)
         return (tl, None, f'{full_name} is not printed in the sponsor line of {tl}') if not or_sponsor_named(by, full_name) else \
             (tl, ' '.join(t[m.start():].split(' ')[:min(max(len(t[m.start():end].split(' ')) + 8, 25), 80)]), None)
+    elif ST == 'ME':
+        # "Legislative Document No. 1103 H.P. 698 House of Representatives, March 9, 2023 An Act ... Presented by
+        # Representative BOYER of Poland. Cosponsored by Representatives: EATON of Deer Isle, ... Printed on recycled
+        # paper". The line starts at "Legislative Document No." so it prints the LD the gate looks for, and runs
+        # through the sponsor list. The family name must be printed as a whole word in that list, or no line (held).
+        m = re.search(r'Presented by\s*', t)
+        if not m: return tl, None, f'no "Presented by" line in {tl}'
+        by = re.split(r'\s*(?:Printed on recycled paper|\b1\s+Be it enacted|Be it enacted|Emergency preamble)', t[m.end():], maxsplit=1)[0]
+        hd = [h for h in re.finditer(r'Legislative Document No\.\s*\d+', t[:m.start()])]
+        st = hd[-1].start() if hd and m.start() - hd[-1].start() < 1500 else m.start()
+        import unicodedata
+        fold = lambda s: ''.join(c for c in unicodedata.normalize('NFKD', s) if not unicodedata.combining(c)).replace('\u2019', "'")
+        toks = [x.strip(',.') for x in full_name.split()]
+        while len(toks) > 1 and toks[-1].lower() in ('jr', 'sr', 'ii', 'iii', 'iv', 'v'): toks.pop()
+        sur = toks[-1] if toks else ''
+        hit = re.search(r'(?<![\w-])' + re.escape(fold(sur)) + r'(?![\w-])', fold(by), re.I) if sur else None
+        if not hit: return tl, None, f'{sur} is not printed in the sponsor line of {tl}'
+        # The verifier finds a name only within 500 characters of where a line starts (researchVerifier.ts,
+        # NAME_PROXIMITY_CHARS): LD 2238 (2024) lists about 80 cosponsors, so a name far down the list is out of reach
+        # of the line above (me-01: 39 of 97 failed). A second line, the text's own words from a few words before the
+        # name, 25 words or more, puts it in reach. The offset is read on the printed text itself when it spells the
+        # name as the record does (fold() can change a length: a ligature).
+        raw = re.search(r'(?<![\w-])' + re.escape(sur) + r'(?![\w-])', by, re.I)
+        at = m.end() + (raw or hit).start()
+        words = list(re.finditer(r'\S+', t[m.end():]))
+        k = next((i for i, w in enumerate(words) if m.end() + w.start() >= at), 0)
+        near = words[max(0, k - 4):k + 26]
+        if near: NEAR_LINES[(full_name, tl)] = t[m.end() + near[0].start():m.end() + near[-1].end()]
+        return tl, t[st:m.end() + len(by)].strip(), None
     else:
         m = re.search(r'(?:(?:House|Senate)\s+(?:Bill|Joint Resolution|Concurrent Resolution|Commemoration|Resolution)\s+(?:No\.\s*)?\d+\s+)?Introduced by:\s*', t, re.I)
         if not m: return tl, None, f'no "Introduced by:" line in {tl}'
@@ -293,6 +330,9 @@ def introduced_text_line(bill_file, cited, full_name):
     return first
 
 
+NEAR_LINES = {}  # (full_name, text url) -> a second Maine sponsor line that starts near the name (_text_line)
+
+
 VOTE = ('yea', 'nay', 'abstain'); AUTH =('author', 'coauthor', 'sponsor', 'cosponsor', 'co-sponsor', 'chief patron', 'patron', 'copatron')
 
 
@@ -330,7 +370,7 @@ kid = lambda k: f"{k['instrument']}|{k['chamber']}|{k['date']}|{k['yea']}-{k['na
 if mode == 'plan':
     pages = {}
     for r, f, u in acts():
-        if f.get('act') in VOTE and (k := key(f)): pages[kid(k)] = {'url': kid(k), 'bill': k['bill'], 'year': k['year'], 'chamber': k['chamber'], 'yea': k['yea'], 'nay': k['nay']}
+        if f.get('act') in VOTE and (k := key(f)): pages[kid(k)] = {'url': kid(k), 'bill': k['bill'], 'year': k['year'], 'chamber': k['chamber'], 'yea': k['yea'], 'nay': k['nay'], 'date': k['date']}
     os.makedirs(f'{B}/legiscan', exist_ok=True)
     json.dump(list(pages.values()), open(f'{B}/legiscan/vote-pages.json', 'w'), indent=1); print('vote pages', len(pages))
 else:
@@ -346,11 +386,11 @@ else:
             # A special session reuses the regular session's bill numbers: keep only the hits from the matching
             # session (LegiScan's special-session bill URL ends /X<n>; a regular one ends with the year).
             # An Open States hit has no LegiScan URL; it says itself whether its session is a special one.
-            hs = [h for h in hs if (bool(h.get('special')) == bool(k['sp']) if h.get('openstates') else (re.search(r'/X(\d+)/?$', h['bill_url']) or [None, None])[1] == k['sp'])]
+            hs = [h for h in hs if (bool(h.get('special')) == bool(k['sp']) if h.get('openstates') or h.get('record') else (re.search(r'/X(\d+)/?$', h['bill_url']) or [None, None])[1] == k['sp'])]
             # convert.py keeps a dump row the legislature's record did not place as "<Chamber> Committee or not placed
             # (...)", so that no step maps it; the record's own copy is the vote (co-01: SB25-003's House third reading
             # and Senate concurrence each had both, and the finding's motion wording matched neither, so 49 were held).
-            hs = [h for h in hs if not (h.get('openstates') and re.match(r'\w+ Committee or not placed\b', h.get('desc') or ''))]
+            hs = [h for h in hs if not ((h.get('openstates') or h.get('record')) and re.match(r'\w+ Committee or not placed\b', h.get('desc') or ''))]
             if len(hs) > 1:  # same day, same tally: break the tie on the motion text, then on identical duplicates
                 mo = re.sub(r'[^a-z0-9 ]', '', (f.get('motion') or '').lower()).strip()
                 by = [h for h in hs if mo and re.sub(r'[^a-z0-9 ]', '', (h.get('desc') or '').lower()).startswith(mo)]
@@ -364,11 +404,12 @@ else:
                 last_day = newest_roll_call(os.environ['LEGISCAN_DATASETS'], ST)[0] if not hs and os.environ.get('LEGISCAN_DATASETS') else None
                 if last_day and k['date'] > last_day: why += f' (the vote is NEWER than the datasets on disk, whose last roll call is {last_day}: it needs a newer download or the live API, on the runner\'s yes)'
                 unmapped.append([n, u, ins, why]); continue
-            if hs[0].get('openstates'):
-                # No legiscan.com page exists for a roll call converted from Open States data: cite the
-                # legislature's own roll-call page, which the verifier reads (src/lib/stateRollCallEvidence.ts).
+            if hs[0].get('openstates') or hs[0].get('record'):
+                # No legiscan.com page exists for a roll call converted from Open States data, or for a Maine vote before
+                # the 128th read from the Legislative Record (me-record-votes.ts): cite the legislature's own page, which
+                # the verifier reads (src/lib/stateRollCallEvidence.ts).
                 ls = hs[0].get('state_link') or ''
-                if not ls: unmapped.append([n, u, ins, f'{act}: the roll call is from Open States data and names no page of the legislature']); continue
+                if not ls: unmapped.append([n, u, ins, f'{act}: the roll call is from ' + ('the Maine Legislative Record' if hs[0].get('record') else 'Open States data') + ' and names no page of the legislature']); continue
             else:
                 bill = re.search(r'/bill/([^/]+)/', hs[0]['bill_url']).group(1)  # .../bill/HB16/2020 or .../bill/HB16/2020/X1
                 ls = f"https://legiscan.com/{ST}/rollcall/{bill}/id/{hs[0]['roll_call_id']}"
@@ -385,6 +426,8 @@ else:
                     if e not in needs.setdefault(n, []): needs[n].append(e)
                     if line:
                         text_lines.append({'full_name': n, 'topic_key': TOPIC, 'source_url': tl, 'snippet': line, 'snippet_index': ''})
+                        if (n, tl) in NEAR_LINES:
+                            text_lines.append({'full_name': n, 'topic_key': TOPIC, 'source_url': tl, 'snippet': NEAR_LINES[(n, tl)], 'snippet_index': ''})
                     else: text_why.append([n, tl, ins, why])
                     continue
                 own_page.append([n, u, ins, act]); continue
@@ -402,7 +445,7 @@ else:
     json.dump(own_page, open(f'{B}/legiscan/sponsor-own-page.json', 'w'), indent=1)
     # legiscan_merge.py reads these lines with legiscan-evidence.csv; a sponsorship with no line is in no-line.json.
     tw = csv.DictWriter(open(f'{B}/legiscan/sponsor-text-lines.csv', 'w', newline=''), fieldnames=['full_name', 'topic_key', 'source_url', 'snippet', 'snippet_index'])
-    tw.writeheader(); tw.writerows(list({(x['full_name'], x['source_url']): x for x in text_lines}.values()))
+    tw.writeheader(); tw.writerows(list({(x['full_name'], x['source_url'], x['snippet']): x for x in text_lines}.values()))
     json.dump(text_why, open(f'{B}/legiscan/sponsor-text-no-line.json', 'w'), indent=1)
     if text_lines or text_why: print('sponsorships cited on the introduced text', len({(x['full_name'], x['source_url']) for x in text_lines}), 'with no line', len(text_why))
     w = csv.writer(open(f'{B}/legiscan/pairs.csv', 'w', newline='')); w.writerow(['full_name', 'last_name', 'topic_key', 'source_url']); w.writerows(pairs)

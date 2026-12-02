@@ -45,6 +45,7 @@ desk session, on the runner's yes. That guard covers those tools only; see noWri
 import datetime, glob, json, os, re, subprocess, sys, uuid, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir
 from _args import opt, positional
+from _login import claude_env
 from session_card import load_profile
 import stage5_usage as U
 
@@ -175,7 +176,7 @@ def main():
         print(' '.join(c if len(c) < 200 else f'<{len(c):,} characters: the card and the slim rules>' for c in cmd)); return 0
     handovers = 0
     while True:
-        env = dict(os.environ, STAGE5_NO_DB_WRITE='1', STAGE5_LEG_SESSION=sid, STAGE5_LEG_CAP=str(cap), STAGE5_LEG_LOG=f'{desk}/LOG-{leg}.md')
+        env = claude_env(dict(os.environ, STAGE5_NO_DB_WRITE='1', STAGE5_LEG_SESSION=sid, STAGE5_LEG_CAP=str(cap), STAGE5_LEG_LOG=f'{desk}/LOG-{leg}.md'))
         started = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds'); t0 = time.monotonic()
         p = subprocess.run(cmd, cwd=os.path.join(wt, 'backend'), capture_output=True, text=True, env=env)
         try: res = json.loads(p.stdout)

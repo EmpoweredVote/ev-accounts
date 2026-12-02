@@ -465,6 +465,14 @@ describe('instrument-not-cited: Nevada text headings (2026-11-21)', () => {
     expect(ids({ ...good, reasoning: 'Co-sponsored SB 647 (2017).' }, { evidence: snip('SENATE BILL 6476 State of Washington') })).toContain('instrument-not-cited'));
 });
 
+describe('instrument-not-cited: Maine text headings (2026-12-01)', () => {
+  const snip = (t: string) => [{ ...ev[0], snippet: `${t} H.P. 698 House of Representatives, March 9, 2023 Presented by Representative BOYER of Poland.` }];
+  it('reads "Legislative Document No. 1103" as LD 1103', () =>
+    expect(ids({ ...good, reasoning: 'Co-sponsored LD 1103 (2023).' }, { evidence: snip('Legislative Document No. 1103') })).not.toContain('instrument-not-cited'));
+  it('still tells LD 110 from "Legislative Document No. 1103"', () =>
+    expect(ids({ ...good, reasoning: 'Co-sponsored LD 110 (2023).' }, { evidence: snip('Legislative Document No. 1103') })).toContain('instrument-not-cited'));
+});
+
 describe('instrument-not-cited: Ohio bill headings (2026-11-06)', () => {
   const snip = (t: string) => [{ ...ev[0], snippet: `${t} General Assembly Regular Session 2025-2026 Representative Doe` }];
   it('reads "Sub. S. J. R. No. 10" and "(Substitute House Bill Number 458)" as SJR 10 and HB 458', () => {

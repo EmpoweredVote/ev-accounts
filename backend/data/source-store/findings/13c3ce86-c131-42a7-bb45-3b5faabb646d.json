@@ -1,0 +1,54 @@
+{
+  "politician_id": "13c3ce86-c131-42a7-bb45-3b5faabb646d",
+  "findings": [
+    {
+      "id": "bb2cdc5700e4f2c1801b1f6cde7e07c7e874dc8922f96086b10c6ab79e18d255",
+      "kind": "own-words",
+      "url": "https://shannaformaine.com/issues",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "People in Lewiston and across Maine want to feel safe in their homes, neighborhoods, and workplaces. Concerns about gun violence and community instability are real — and they affect families, businesses, and the sense of trust that holds communities together.",
+      "note": "Community Safety & Stability section of her campaign issues page. Names gun violence as a real concern; it names no specific gun law or policy.",
+      "subjects": [
+        "gun violence",
+        "general statement on gun safety"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-01T22:30:22.335Z",
+        "method": "webfetch"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun violence",
+        "check every gun buyer",
+        "ban on assault-style guns",
+        "red-flag orders",
+        "carry a gun without a permit",
+        "Second Amendment",
+        "gun safety laws"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "campaign site https://shannaformaine.com and its issues page (read; one passage on gun violence)",
+        "status: won the June 9, 2026 primary for Senate District 21 (Lewiston) per a news search result; confirmed she is the general-election candidate, a candidate rather than a sitting member in this search; her campaign donation page https://secure.actblue.com/donate/shannaformaine is a close-out page",
+        "Ballotpedia https://ballotpedia.org/Shanna_Cox: fetch returned an empty page, not reviewed",
+        "Press Herald voter guide https://www.pressherald.com/voter-guide/?p=1354: nothing on the subject in the fetched text",
+        "news search on name plus gun words: only advocacy-group endorsement lists (not her words), nothing else on the subject",
+        "sponsor list: covered by bulk bill data",
+        "Maine Legislature roll-call lists and Record: skipped per brief"
+      ],
+      "found": 1,
+      "at": "2026-12-01T22:30:22.335Z",
+      "by": "source-collector"
+    }
+  ]
+}

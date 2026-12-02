@@ -28,5 +28,8 @@ def act_for_bill(f):
 
 
 def act_words(f):
-    """The act as printed, with what it means for the bill when the two differ."""
-    return f"{f.get('act')} (a vote against the bill)" if f.get('against_bill') and f.get('act') in ('yea', 'nay') else f.get('act')
+    """The act as printed, with what it means for the bill when the two differ: on a motion to kill the bill a Yea is a
+    vote against it and a Nay a vote for it (Maine, 2026-12-01: the Nay was printed "against" too, the opposite)."""
+    a = f.get('act')
+    if f.get('against_bill') and a in ('yea', 'nay'): return f"{a} (a vote {'against' if a == 'yea' else 'for'} the bill)"
+    return a

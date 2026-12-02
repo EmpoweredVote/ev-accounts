@@ -29,6 +29,88 @@
           "sha256": "fba3b06cb25aba0d489b98593deeb7afc3746986105e17024896f5f1daadf6c7"
         }
       }
+    },
+    {
+      "id": "8c8dfe191c394e27f2899a65b402df8682b026efb3df815139ac32d2d1c01f4d",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=1126&snum=132",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "ME-LD-1126-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of ME-LD-1126-2025 (Open States sponsor list): LD1126 (132nd Legislature (2025-2026)): An Act Requiring Serial Numbers On Firearms And Prohibiting Undetectable Firearms.",
+      "subjects": [
+        "ban on undetectable firearms",
+        "serial numbers required on firearms and unfinished frames or receivers",
+        "background check when a firearm is returned after serial-number imprinting"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Maine) (gun-policy Stage 5, Maine); operative text read by a Sonnet fill agent from the official Maine text (Introduced, official copy, https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=HP0745&item=1&snum=132; sha256 e39f52d040f3c081f5d86c9758c74330e48545acc221e7d0d47090c22678b05e)",
+        "fetched_at": "2026-12-01T20:53:42.175823Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/ME-LD-1126-2025.introduced.pdf",
+          "sha256": "e39f52d040f3c081f5d86c9758c74330e48545acc221e7d0d47090c22678b05e"
+        }
+      }
+    },
+    {
+      "id": "b886b265993dfb116c48db30c6b3ac4fa1ee6024f61d4b65bb00a2dbd8fce5b9",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=1299&snum=132",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "ME-LD-1299-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of ME-LD-1299-2025 (Open States sponsor list): LD1299 (132nd Legislature (2025-2026)): An Act To Prohibit The Unsecured Storage Of Handguns In Motor Vehicles.",
+      "subjects": [
+        "handgun storage in unoccupied vehicles must be locked and out of view",
+        "civil fine for unsecured handgun in vehicle"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Maine) (gun-policy Stage 5, Maine); operative text read by a Sonnet fill agent from the official Maine text (Introduced, official copy, https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=SP0529&item=1&snum=132; sha256 e83d19c44721ec0ee5ad94e54bf9704e67eeb0d9c68b0065c324d3031b35cc99)",
+        "fetched_at": "2026-12-01T20:53:42.175823Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/ME-LD-1299-2025.introduced.pdf",
+          "sha256": "e83d19c44721ec0ee5ad94e54bf9704e67eeb0d9c68b0065c324d3031b35cc99"
+        }
+      }
+    },
+    {
+      "id": "4d133d58d70fe6805045884b4bc9ce93fd5bd69047d7f096de049983f833ff3a",
+      "kind": "record",
+      "url": "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=759&snum=130",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "ME-LD-759-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of ME-LD-759-2021 (Open States sponsor list): LD759 (130th Legislature (2021-2022)): An Act To Amend The Child Endangerment Laws To Include Certain Unauthorized Access To A Loaded Firearm.",
+      "subjects": [
+        "safe storage of loaded firearms around children",
+        "Class D crime when a child under 16 gets and misuses a loaded gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Maine) (gun-policy Stage 5, Maine); operative text read by a Sonnet fill agent from the official Maine text (Introduced, official copy, https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=HP0564&item=1&snum=130; sha256 e2608791bfce2b155103c79697f6c5ddbe384aad9fc027a7892f0113750d3ee1)",
+        "fetched_at": "2026-12-01T20:53:42.175823Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/ME-LD-759-2021.introduced.pdf",
+          "sha256": "e2608791bfce2b155103c79697f6c5ddbe384aad9fc027a7892f0113750d3ee1"
+        }
+      }
     }
   ],
   "searches": []

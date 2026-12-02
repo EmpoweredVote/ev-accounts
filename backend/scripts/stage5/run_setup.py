@@ -1,7 +1,7 @@
 """Run one state's Stage 5 SET-UP (session A, steps A1 to A5) in order, and stop only where a person is needed.
 It does for session A what run_state.py does for session B's steps and run_recipe.py for the write.
 
-usage: python3 -I scripts/stage5/run_setup.py --profile <topic-profile.json> --state xx [--from N] [--to N] [--print]
+usage: python3 -I scripts/stage5/run_setup.py --profile <topic-profile.json> --state xx [--from N] [--to N | --until <step>] [--print]
                                               [--seats <lower>,<upper>] [--election "<name>"] [--date YYYY-MM-DD]
                                               [--worktree <dir>] [--tools <dir>]
 
@@ -242,6 +242,7 @@ class Run:
         parts = sorted(glob.glob(f'{S}/bill-table-{xx}.part[0-9]*.json')) if not self.dry else [f'{S}/bill-table-{xx}.part<k>.json']
         if not parts: raise Stop(2, f'the bill-table wave wrote no part file: read {S}/waves/{xx}-billtable/out')
         self.sh(f'{self.py}/bill_table.py join {table} {" ".join(parts)}' + (' --force' if os.path.exists(table) else ''))
+        self.sh(f'{self.py}/bill_table.py brief {table} --out {self.M}/bill-brief.md', ok=(0, 2))   # the one-line-per-bill view
         check = f'{self.py}/bill_table.py check {table} --ids {self.ids}'
         rc, out = self.sh(check, ok=(0, 2)); verdict = self.last(out)
         if self.dry: print('# then: a wrong deciding phrase planted in a scratch copy of the table must FAIL bill_table.py check'); rc2 = 2
@@ -259,12 +260,15 @@ class Run:
         if self.dry: return ''
         raise Stop(4 if not rc else 10,
                    said + ('\nThe check lists problems: fix each (a bill people hold findings on that the table leaves out needs a row), then --from 8 is NOT needed: run the check again.' if rc else '')
-                   + f'\nNext, by hand (card step A5): settle each flag the rulings in {S}/coder-rulings.md settle (`bill_table.py settle`), put every bill '
+                   + f'\nBill brief (one line per bill; read it, never the bill texts): {self.M}/bill-brief.md.\nNext, by hand (card step A5): settle each flag the rulings in {S}/coder-rulings.md settle (`bill_table.py settle`), put every bill '
                      f'the questions file lists as older than the data on the stop 1 sheet with its people, write {self.M}/STOP1-QUESTIONS.md, then the probes (A5b) and the hand-over (A6).')
 
 
 def main():
-    r = Run(); first, last = int(opt('--from', '1')), int(opt('--to', '8'))
+    r = Run(); first = int(opt('--from', '1')); until = opt('--until') or opt('--to', '8')
+    until = {v: k for k, v in NAMES.items()}.get(until, until)   # --until takes a step name or number
+    if not str(until).isdigit(): raise SystemExit(f'--until is a step number 1-8 or one of: {", ".join(NAMES.values())}')
+    last = int(until)
     if not (1 <= first <= last <= 8): raise SystemExit(USAGE)
     if not r.dry: os.makedirs(r.dir, exist_ok=True)
     log_path = f'{r.dir}/log.json'; log = json.load(open(log_path)) if os.path.exists(log_path) else {}

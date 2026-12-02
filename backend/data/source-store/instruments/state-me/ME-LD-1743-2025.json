@@ -1,0 +1,988 @@
+{
+  "id": "ME-LD-1743-2025",
+  "scope": "state:me",
+  "title": "LD1743 (132nd Legislature (2025-2026)): An Act To Allow Municipalities To Prohibit Firearms Within Their Municipal Buildings And Voting Places And At Their Municipal Public Proceedings",
+  "urls": [
+    "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=1743&snum=132",
+    "https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=HP1161&item=1&snum=132"
+  ],
+  "version": "as-filed",
+  "sponsors": [
+    {
+      "name": "Poppy Arford",
+      "role": "prime",
+      "version": "Open States sponsor list",
+      "politician_id": "a82316c1-dc9f-4ed7-9f3c-3866ed4ebe6f"
+    },
+    {
+      "name": "Matt Beck",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "6e1fd819-cbf6-4f93-9917-220ad3294902"
+    },
+    {
+      "name": "Bill Bridgeo",
+      "role": "co",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Anne Carney",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "0b0e2f33-d54b-486b-abe8-70c30b7c33eb"
+    },
+    {
+      "name": "Kristen Cloutier",
+      "role": "co",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Jill Duson",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "4eda22f0-a6db-485b-9d76-e76cf7a9a716"
+    },
+    {
+      "name": "Amy Kuhn",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "403fb454-25fd-4c9f-9657-975715511b57"
+    },
+    {
+      "name": "Matt Moonen",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "0705d7cf-7e28-4543-9852-298bcafe4e66"
+    },
+    {
+      "name": "Dave Rollins",
+      "role": "co",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Rachel Talbot Ross",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "ab357826-a155-4d8a-872f-de865129a256"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [
+    {
+      "date": "2025-06-12",
+      "body": "ME House",
+      "motion": "House ACC MAJ OUGHT TO PASS REP",
+      "kind": "roll-call",
+      "yes": 69,
+      "no": 77,
+      "absent": 5,
+      "note": "legislature.maine.gov roll call (read from the legislature) 90528121 https://legislature.maine.gov/house/Repository/Documents/132/RollCalls/030.461.132S1.pdf#LD1743",
+      "members": [
+        {
+          "name": "Mana Abdi",
+          "vote": "yea"
+        },
+        {
+          "name": "Dan Ankeles",
+          "vote": "yea",
+          "politician_id": "fb5600ed-e81a-4e9d-b3e2-9d57237349ad"
+        },
+        {
+          "name": "Marshall Archer",
+          "vote": "yea",
+          "politician_id": "453e9798-bbe1-45f3-9898-4cd13d91fc61"
+        },
+        {
+          "name": "Poppy Arford",
+          "vote": "yea",
+          "politician_id": "a82316c1-dc9f-4ed7-9f3c-3866ed4ebe6f"
+        },
+        {
+          "name": "Matt Beck",
+          "vote": "yea",
+          "politician_id": "6e1fd819-cbf6-4f93-9917-220ad3294902"
+        },
+        {
+          "name": "Art Bell",
+          "vote": "yea"
+        },
+        {
+          "name": "Michelle Boyer",
+          "vote": "yea",
+          "politician_id": "d3f89474-72f0-4a7a-a803-c32a865cec3a"
+        },
+        {
+          "name": "Michael Brennan",
+          "vote": "yea"
+        },
+        {
+          "name": "Bridgeo, W.R.",
+          "vote": "yea",
+          "politician_id": "6ad1021e-5f98-4215-a879-a9b76a57b9e3"
+        },
+        {
+          "name": "Steve Bunker",
+          "vote": "yea"
+        },
+        {
+          "name": "Kristen Cloutier",
+          "vote": "yea"
+        },
+        {
+          "name": "Sally Cluchey",
+          "vote": "yea",
+          "politician_id": "8b288fec-b935-40b3-a7b1-ecb65d184b51"
+        },
+        {
+          "name": "Lynn Copeland",
+          "vote": "yea",
+          "politician_id": "a44d3934-0db6-4fe4-9ba1-316098279e38"
+        },
+        {
+          "name": "Lydia Crafts",
+          "vote": "yea"
+        },
+        {
+          "name": "Crockett, W.E.",
+          "vote": "yea"
+        },
+        {
+          "name": "Flavia DeBrito",
+          "vote": "yea",
+          "politician_id": "21f45688-4e19-42bb-b1c0-e17b5dba2d3a"
+        },
+        {
+          "name": "Deqa Dhalac",
+          "vote": "yea"
+        },
+        {
+          "name": "Jim Dill",
+          "vote": "yea",
+          "politician_id": "c0b96558-d6b2-4029-b680-40c5cc815688"
+        },
+        {
+          "name": "Jan Dodge",
+          "vote": "yea"
+        },
+        {
+          "name": "Vicki Doudera",
+          "vote": "yea"
+        },
+        {
+          "name": "Sean Faircloth",
+          "vote": "yea",
+          "politician_id": "9c446f79-a394-4d25-85a6-31304ae1ec58"
+        },
+        {
+          "name": "Gary Friedmann",
+          "vote": "yea",
+          "politician_id": "047962c6-216a-4ff6-b63e-04c900fb8af9"
+        },
+        {
+          "name": "Drew Gattine",
+          "vote": "yea",
+          "politician_id": "f7303b7d-0e06-4037-b9a4-9c7d12f37d6e"
+        },
+        {
+          "name": "Valli Geiger",
+          "vote": "yea",
+          "politician_id": "73f801b5-b71b-4f01-9043-9dc2638049ff"
+        },
+        {
+          "name": "Traci Gere",
+          "vote": "yea",
+          "politician_id": "6793f0eb-ddaa-4c72-ac99-70876295279a"
+        },
+        {
+          "name": "Cheryl Golek",
+          "vote": "yea",
+          "politician_id": "d2c740be-74fc-4ab6-bca7-af9d6e7c7463"
+        },
+        {
+          "name": "Annie Graham",
+          "vote": "yea",
+          "politician_id": "0593d23d-88b2-4aa8-81e4-f974a7d9c793"
+        },
+        {
+          "name": "Lori Gramlich",
+          "vote": "yea"
+        },
+        {
+          "name": "Tavis Hasenfus",
+          "vote": "yea",
+          "politician_id": "0c1b5005-e1e5-4ba1-9e85-ce858371cd6e"
+        },
+        {
+          "name": "Cassie Julia",
+          "vote": "yea",
+          "politician_id": "ad28f54e-0639-4005-ade9-3be3b90c3d39"
+        },
+        {
+          "name": "Christopher Kessler",
+          "vote": "yea"
+        },
+        {
+          "name": "Amy Kuhn",
+          "vote": "yea",
+          "politician_id": "403fb454-25fd-4c9f-9657-975715511b57"
+        },
+        {
+          "name": "Mike Lajoie",
+          "vote": "yea"
+        },
+        {
+          "name": "Adam Lee",
+          "vote": "yea",
+          "politician_id": "5200d94b-cca2-4927-89bf-48c2c4f527fd"
+        },
+        {
+          "name": "Grayson Lookner",
+          "vote": "yea",
+          "politician_id": "6794d63a-05d5-4bcc-99fc-f4f860529d16"
+        },
+        {
+          "name": "Rafael Macias",
+          "vote": "yea",
+          "politician_id": "c08c1cf6-c505-4490-a1a3-be7945b8f2f2"
+        },
+        {
+          "name": "Marc Malon",
+          "vote": "yea",
+          "politician_id": "6465949e-7832-40cb-962f-839ebecf32ce"
+        },
+        {
+          "name": "Anne-Marie Mastraccio",
+          "vote": "yea"
+        },
+        {
+          "name": "Kristi Mathieson",
+          "vote": "yea",
+          "politician_id": "7ebe7923-3a6a-464e-9646-4e688459f614"
+        },
+        {
+          "name": "Ann Matlack",
+          "vote": "yea",
+          "politician_id": "0bd82de2-6f06-4775-a716-cfa6568671ef"
+        },
+        {
+          "name": "Julie McCabe",
+          "vote": "yea",
+          "politician_id": "0e4492df-b9b8-429c-8a1e-1ab909042d7d"
+        },
+        {
+          "name": "Michele Meyer",
+          "vote": "yea",
+          "politician_id": "ee8f52bc-ad53-4abf-b136-3898ead3e41b"
+        },
+        {
+          "name": "Christina Mitchell",
+          "vote": "yea",
+          "politician_id": "1507e55f-fdce-4c66-8629-327444850fe7"
+        },
+        {
+          "name": "Karen Montell",
+          "vote": "yea",
+          "politician_id": "54600569-46e8-4830-88c1-c86cabed4488"
+        },
+        {
+          "name": "Matt Moonen",
+          "vote": "yea",
+          "politician_id": "0705d7cf-7e28-4543-9852-298bcafe4e66"
+        },
+        {
+          "name": "Mr. Speaker",
+          "vote": "yea"
+        },
+        {
+          "name": "Kelly Murphy",
+          "vote": "yea",
+          "politician_id": "5d1feb93-3532-4e63-a175-5502fbcddae1"
+        },
+        {
+          "name": "Laurie Osher",
+          "vote": "yea",
+          "politician_id": "dc70f61b-e541-4947-b09a-af8f983929a9"
+        },
+        {
+          "name": "Pluecker, W.D.",
+          "vote": "yea"
+        },
+        {
+          "name": "Dylan Pugh",
+          "vote": "yea"
+        },
+        {
+          "name": "Ambureen Rana",
+          "vote": "yea",
+          "politician_id": "c9d094fe-1054-4804-bd24-f2cd6ceb748d"
+        },
+        {
+          "name": "Ray, D.M.",
+          "vote": "yea",
+          "politician_id": "bf3d8a5d-f5a6-4bfa-b144-513898d12ed5"
+        },
+        {
+          "name": "Morgan Rielly",
+          "vote": "yea",
+          "politician_id": "835e9c91-f373-4c9d-af75-6a5dd68539ec"
+        },
+        {
+          "name": "Amy Roeder",
+          "vote": "yea",
+          "politician_id": "74eb8c85-b789-4767-bdd1-206009b7cd11"
+        },
+        {
+          "name": "Dave Rollins",
+          "vote": "yea"
+        },
+        {
+          "name": "Runte, W.G.",
+          "vote": "yea",
+          "politician_id": "a54704f7-023d-4351-80b5-9cfb397dfcf6"
+        },
+        {
+          "name": "Melanie Sachs",
+          "vote": "yea"
+        },
+        {
+          "name": "Sue Salisbury",
+          "vote": "yea",
+          "politician_id": "d921e2be-d1e4-456a-915c-a4b3780dd633"
+        },
+        {
+          "name": "Holly Sargent",
+          "vote": "yea",
+          "politician_id": "0199d6a7-271e-40b1-aad0-2cf262c7046b"
+        },
+        {
+          "name": "Ellie Sato",
+          "vote": "yea"
+        },
+        {
+          "name": "Dan Sayre",
+          "vote": "yea",
+          "politician_id": "18b11787-c861-4996-aba5-3b863ea33b1d"
+        },
+        {
+          "name": "Dan Shagoury",
+          "vote": "yea"
+        },
+        {
+          "name": "David Sinclair",
+          "vote": "yea",
+          "politician_id": "0316ee2f-fe0c-4122-a95a-2f43f55ce260"
+        },
+        {
+          "name": "Charles Skold",
+          "vote": "yea"
+        },
+        {
+          "name": "Holly Stover",
+          "vote": "yea"
+        },
+        {
+          "name": "Parnell Terry",
+          "vote": "yea",
+          "politician_id": "0cf86dbe-b7be-4cf1-977b-97a98fc60fa9"
+        },
+        {
+          "name": "Sophie Warren",
+          "vote": "yea",
+          "politician_id": "24e1ccb6-7ac1-4d98-a35f-d73c347dd906"
+        },
+        {
+          "name": "Yusuf Yusuf",
+          "vote": "yea",
+          "politician_id": "8a68b1f1-52d6-442d-ba75-77885f30de58"
+        },
+        {
+          "name": "Sam Zager",
+          "vote": "yea",
+          "politician_id": "8d45a199-5054-417f-b9a9-3874e113c5f4"
+        },
+        {
+          "name": "Jeff Adams",
+          "vote": "nay"
+        },
+        {
+          "name": "Roger Albert",
+          "vote": "nay",
+          "politician_id": "a3ea95d3-cc5c-4867-a6b3-6004d5bd437a"
+        },
+        {
+          "name": "Donald Ardell",
+          "vote": "nay",
+          "politician_id": "c31211fb-24d8-4698-b2f1-e6a26b562b35"
+        },
+        {
+          "name": "Mark Babin",
+          "vote": "nay"
+        },
+        {
+          "name": "Barbara Bagshaw",
+          "vote": "nay",
+          "politician_id": "d2828ca3-78e1-4885-a93e-af3a1976215b"
+        },
+        {
+          "name": "Steve Bishop",
+          "vote": "nay",
+          "politician_id": "a5c70691-3834-48f8-aeca-79b95c131884"
+        },
+        {
+          "name": "Mark Blier",
+          "vote": "nay"
+        },
+        {
+          "name": "David Boyer",
+          "vote": "nay",
+          "politician_id": "14f6c68b-af34-495e-9179-9c767dd9f222"
+        },
+        {
+          "name": "Campbell, R.H.",
+          "vote": "nay",
+          "politician_id": "1f6fb9ae-a29b-4174-baf3-1116371c4955"
+        },
+        {
+          "name": "Nathan Carlow",
+          "vote": "nay",
+          "politician_id": "ebd1c39c-73cc-4346-a7f3-55a4274045a3"
+        },
+        {
+          "name": "Caruso, E.M.",
+          "vote": "nay",
+          "politician_id": "80747346-be87-4d1b-9bf6-9ee80356ba7f"
+        },
+        {
+          "name": "Quentin Chapman",
+          "vote": "nay",
+          "politician_id": "233ca29f-b25c-4191-8cf4-3f529fb933e9"
+        },
+        {
+          "name": "Marygrace Cimino",
+          "vote": "nay",
+          "politician_id": "26fa2e76-137e-4ace-b40a-fc49105c2a05"
+        },
+        {
+          "name": "Amanda Collamore",
+          "vote": "nay",
+          "politician_id": "ee2ff8c8-d9b6-46a3-a13e-d97b9fdc8cab"
+        },
+        {
+          "name": "Collins, A. C",
+          "vote": "nay",
+          "politician_id": "ac47488f-8044-4f39-a33e-0e3ff1c450fb"
+        },
+        {
+          "name": "Mark Cooper",
+          "vote": "nay",
+          "politician_id": "307081dc-33cc-4bd2-9343-06fa90d29f03"
+        },
+        {
+          "name": "Dean Cray",
+          "vote": "nay",
+          "politician_id": "fe465340-16b2-43c4-8d0a-d748b201f3d5"
+        },
+        {
+          "name": "Lucien Daigle",
+          "vote": "nay",
+          "politician_id": "3a5abb5e-e742-4d99-94e9-5330c32f7cf4"
+        },
+        {
+          "name": "Gary Drinkwater",
+          "vote": "nay"
+        },
+        {
+          "name": "Jack Ducharme",
+          "vote": "nay",
+          "politician_id": "dc6a829a-5501-4f63-9d34-fa5210b80fc2"
+        },
+        {
+          "name": "John Eder",
+          "vote": "nay",
+          "politician_id": "289e568d-a9e5-4e9d-9626-3b11891cd12b"
+        },
+        {
+          "name": "Wayne Farrin",
+          "vote": "nay",
+          "politician_id": "2d5859a0-18ba-42d2-b272-fb9acd9890a1"
+        },
+        {
+          "name": "Billy Bob Faulkingham",
+          "vote": "nay",
+          "politician_id": "993299cd-a7b5-4246-a8f2-57e6eb7df1b9"
+        },
+        {
+          "name": "Paul Flynn",
+          "vote": "nay",
+          "politician_id": "a793b036-460a-4752-961f-53d460f8130a"
+        },
+        {
+          "name": "Foley, R.A.",
+          "vote": "nay"
+        },
+        {
+          "name": "Steven Foster",
+          "vote": "nay"
+        },
+        {
+          "name": "Ann Fredericks",
+          "vote": "nay"
+        },
+        {
+          "name": "Ken Fredette",
+          "vote": "nay",
+          "politician_id": "2c454f77-c706-491c-87d5-0796b59371d4"
+        },
+        {
+          "name": "Sharon Frost",
+          "vote": "nay",
+          "politician_id": "7e3b308c-05e2-4109-91c0-cae55bba4534"
+        },
+        {
+          "name": "Irene Gifford",
+          "vote": "nay",
+          "politician_id": "4d943425-994b-4761-a3a8-b77f69f6b4bf"
+        },
+        {
+          "name": "Randall Greenwood",
+          "vote": "nay",
+          "politician_id": "85a1ae07-3743-4192-b516-b04f6035440a"
+        },
+        {
+          "name": "Timmy Guerrette",
+          "vote": "nay",
+          "politician_id": "176c355c-b056-4131-8767-6805592af0d0"
+        },
+        {
+          "name": "Kim Haggan",
+          "vote": "nay",
+          "politician_id": "1c64f6b9-cd4e-4482-9208-4d8fa74ad9e2"
+        },
+        {
+          "name": "Randy Hall",
+          "vote": "nay"
+        },
+        {
+          "name": "Rachel Henderson",
+          "vote": "nay",
+          "politician_id": "a37ec3f9-faa6-4c06-8856-92fa618a28ad"
+        },
+        {
+          "name": "Allison Hepler",
+          "vote": "nay"
+        },
+        {
+          "name": "Ben Hymes",
+          "vote": "nay",
+          "politician_id": "ee45697c-6dc7-4789-bfe0-c97a34835e6e"
+        },
+        {
+          "name": "Caldwell Jackson",
+          "vote": "nay"
+        },
+        {
+          "name": "Kathy Javner",
+          "vote": "nay"
+        },
+        {
+          "name": "Mike Lance",
+          "vote": "nay",
+          "politician_id": "6f9a255b-0f39-4907-8b96-682a59b91f39"
+        },
+        {
+          "name": "Thomas Lavigne",
+          "vote": "nay",
+          "politician_id": "b13ec962-0772-4fdd-8399-59c3bc7fa19a"
+        },
+        {
+          "name": "Michael Lemelin",
+          "vote": "nay",
+          "politician_id": "8b1dca67-2cfa-456f-81b0-27cab1690388"
+        },
+        {
+          "name": "Laurel Libby",
+          "vote": "nay"
+        },
+        {
+          "name": "Sheila Lyman",
+          "vote": "nay",
+          "politician_id": "7a9ebcbf-d2fa-4ca0-a133-178fb0d6fce1"
+        },
+        {
+          "name": "Rick Mason",
+          "vote": "nay",
+          "politician_id": "b43d9033-090f-4fea-9000-7f7360dbd0e6"
+        },
+        {
+          "name": "Mathew McIntyre",
+          "vote": "nay",
+          "politician_id": "084e79da-0515-491e-99cd-a663d1f85819"
+        },
+        {
+          "name": "Nina Milliken",
+          "vote": "nay",
+          "politician_id": "1037ec72-4bfe-4d5c-87b8-4eb2fa7d998b"
+        },
+        {
+          "name": "Artie Mingo",
+          "vote": "nay",
+          "politician_id": "825c6de9-e46d-44ec-9093-fea10f93f60f"
+        },
+        {
+          "name": "Josh Morris",
+          "vote": "nay"
+        },
+        {
+          "name": "Nutting, R.W.",
+          "vote": "nay"
+        },
+        {
+          "name": "Dani O'Halloran",
+          "vote": "nay",
+          "politician_id": "59df0b0d-f559-4e37-8f3a-1f8ae5b09485"
+        },
+        {
+          "name": "Rolf Olsen",
+          "vote": "nay",
+          "politician_id": "775d8ed7-0f01-43e0-b7c3-cd7b7f80f9c2"
+        },
+        {
+          "name": "Wayne Parry",
+          "vote": "nay",
+          "politician_id": "6a008bbb-a2dd-4128-87cf-f2fe0278738b"
+        },
+        {
+          "name": "Reagan Paul",
+          "vote": "nay",
+          "politician_id": "cce50333-2b4e-48f0-987c-7d1b579ee691"
+        },
+        {
+          "name": "Chad Perkins",
+          "vote": "nay",
+          "politician_id": "84f4f54e-6b77-4094-b6bd-d2304b919160"
+        },
+        {
+          "name": "Jennifer Poirier",
+          "vote": "nay",
+          "politician_id": "f4c74fad-1aa0-46d3-98ea-f377f4e639ba"
+        },
+        {
+          "name": "Kim Pomerleau",
+          "vote": "nay",
+          "politician_id": "496cc607-2296-4a7c-b2a0-0d56210805fd"
+        },
+        {
+          "name": "Tracy Quint",
+          "vote": "nay",
+          "politician_id": "7560948b-f1f1-422c-be0c-f92865c100f9"
+        },
+        {
+          "name": "Tiffany Roberts",
+          "vote": "nay"
+        },
+        {
+          "name": "Shelley Rudnicki",
+          "vote": "nay"
+        },
+        {
+          "name": "Tammy Schmersal-Burgess",
+          "vote": "nay",
+          "politician_id": "b08821e4-7a92-498c-97f2-13138777e8ae"
+        },
+        {
+          "name": "Abden Simmons",
+          "vote": "nay"
+        },
+        {
+          "name": "Katrina Smith",
+          "vote": "nay",
+          "politician_id": "05b465cb-f538-4a17-bb47-a12e4409b62b"
+        },
+        {
+          "name": "Mike Soboleski",
+          "vote": "nay",
+          "politician_id": "78c675a3-137e-4d9c-bf85-38bdf7f45c51"
+        },
+        {
+          "name": "Tiffany Strout",
+          "vote": "nay",
+          "politician_id": "8eaadc47-e2ed-475e-bf29-6235039b4a60"
+        },
+        {
+          "name": "Laura Supica",
+          "vote": "nay",
+          "politician_id": "e6bd2fa6-6e8c-46e2-b13d-59f340a1a38f"
+        },
+        {
+          "name": "Gregg Swallow",
+          "vote": "nay"
+        },
+        {
+          "name": "Jim Thorne",
+          "vote": "nay",
+          "politician_id": "ecb8eddd-c6e2-4e90-a239-d98f4d7e0542"
+        },
+        {
+          "name": "Will Tuell",
+          "vote": "nay",
+          "politician_id": "e6155a4a-4fcf-4195-85c1-509f5d4c016d"
+        },
+        {
+          "name": "Joseph Underwood",
+          "vote": "nay"
+        },
+        {
+          "name": "Nate Wadsworth",
+          "vote": "nay"
+        },
+        {
+          "name": "Mark Walker",
+          "vote": "nay",
+          "politician_id": "96e540d3-cf64-412e-8a09-bf28f6689d15"
+        },
+        {
+          "name": "Kilton Webb",
+          "vote": "nay",
+          "politician_id": "8b0fe853-b289-40ad-95ba-dc1ea25e1c34"
+        },
+        {
+          "name": "Jim White",
+          "vote": "nay",
+          "politician_id": "cfa073a3-70af-4552-ae30-7c3236137cf0"
+        },
+        {
+          "name": "Russ White",
+          "vote": "nay",
+          "politician_id": "6ca03396-08d7-43ff-a101-f5a1aec11e3e"
+        },
+        {
+          "name": "Peter Wood",
+          "vote": "nay",
+          "politician_id": "c6b1a2ed-c20a-44ef-b9b0-58de24c5f837"
+        },
+        {
+          "name": "Steve Wood",
+          "vote": "nay",
+          "politician_id": "2640d53c-bcdc-4335-a4a8-04442babe033"
+        },
+        {
+          "name": "Amy Arata",
+          "vote": "absent"
+        },
+        {
+          "name": "Lucas Lanigan",
+          "vote": "absent"
+        },
+        {
+          "name": "Woodsome, D.",
+          "vote": "absent"
+        },
+        {
+          "name": "Holly Eaton",
+          "vote": "absent",
+          "politician_id": "1f171f1f-14e4-47ef-b715-0d676e815568"
+        },
+        {
+          "name": "Abigail Griffin",
+          "vote": "absent"
+        }
+      ]
+    },
+    {
+      "date": "2025-06-12",
+      "body": "ME Senate",
+      "motion": "Senate ACCEPT MAJ OUGHT TO PASS REPORT",
+      "kind": "roll-call",
+      "yes": 18,
+      "no": 17,
+      "absent": 0,
+      "note": "legislature.maine.gov roll call (read from the legislature) 90528122 https://legislature.maine.gov/uploads/visual_edit/roll-call-518-ld-1743.pdf#LD1743 Motion corrected 2026-12-01: the Senate roll-call PDF and Open States print \"Accept Majority Ought Not to Pass Report\", but the Judiciary Committee's majority report was Ought to Pass (House roll call 461 the same day: \"ACC MAJ OUGHT TO PASS REP\"; LegiScan 90268495: \"ACCEPT MAJORITY OUGHT TO PASS REPORT\"), the motion was Senator Carney's (a backer), the bill's co-sponsors voted Yea, and the bill history says the Senate later \"INSISTED on ACCEPTANCE of the Majority Ought to Pass Report\". A Yea was a vote for the bill.",
+      "members": [
+        {
+          "name": "Donna Bailey",
+          "vote": "yea",
+          "politician_id": "514dc276-d1a3-4ca2-9ee0-743684cd4bc9"
+        },
+        {
+          "name": "Pinny Beebe-Center",
+          "vote": "yea"
+        },
+        {
+          "name": "Stacy Brenner",
+          "vote": "yea"
+        },
+        {
+          "name": "Anne Carney",
+          "vote": "yea",
+          "politician_id": "0b0e2f33-d54b-486b-abe8-70c30b7c33eb"
+        },
+        {
+          "name": "Chip Curry",
+          "vote": "yea",
+          "politician_id": "ff20c338-594f-4f9b-b667-08c29dc735b8"
+        },
+        {
+          "name": "Mattie Daughtry",
+          "vote": "yea",
+          "politician_id": "0ed25b30-633f-45f5-99f1-a32009b134f5"
+        },
+        {
+          "name": "Jill Duson",
+          "vote": "yea",
+          "politician_id": "4eda22f0-a6db-485b-9d76-e76cf7a9a716"
+        },
+        {
+          "name": "Nicole Grohoski",
+          "vote": "yea",
+          "politician_id": "1c14da77-9b45-478c-85b5-9b2f5dad1481"
+        },
+        {
+          "name": "Henry Ingwersen",
+          "vote": "yea",
+          "politician_id": "d03913a3-a9d8-44f8-a8af-e07786e1ef2e"
+        },
+        {
+          "name": "Mark Lawrence",
+          "vote": "yea"
+        },
+        {
+          "name": "Tim Nangle",
+          "vote": "yea",
+          "politician_id": "b8bac865-38a9-45f7-8641-ebdedf416f30"
+        },
+        {
+          "name": "Teresa Pierce",
+          "vote": "yea",
+          "politician_id": "69fece92-eade-468e-bf34-82bbac5b3da9"
+        },
+        {
+          "name": "Joe Rafferty",
+          "vote": "yea"
+        },
+        {
+          "name": "Cameron Reny",
+          "vote": "yea",
+          "politician_id": "ceace463-1299-4c49-b5aa-e73af2534e0a"
+        },
+        {
+          "name": "Peggy Rotundo",
+          "vote": "yea"
+        },
+        {
+          "name": "Rachel Talbot Ross",
+          "vote": "yea",
+          "politician_id": "ab357826-a155-4d8a-872f-de865129a256"
+        },
+        {
+          "name": "Denise Tepler",
+          "vote": "yea",
+          "politician_id": "71522fd3-94ba-442a-b52e-50b5f77adfcd"
+        },
+        {
+          "name": "Mike Tipping",
+          "vote": "yea",
+          "politician_id": "653b504d-e5fd-4bc5-ab86-fc2b8129caf5"
+        },
+        {
+          "name": "Joe Baldacci",
+          "vote": "nay"
+        },
+        {
+          "name": "Rick Bennett",
+          "vote": "nay",
+          "politician_id": "e73bd689-240f-492a-bf01-f7be307367f8"
+        },
+        {
+          "name": "Susan Bernard",
+          "vote": "nay",
+          "politician_id": "4fcdb98d-b61f-499d-8d19-8f9462c907dd"
+        },
+        {
+          "name": "Bruce Bickford",
+          "vote": "nay",
+          "politician_id": "f1b5eb73-bc60-4e7a-a6b4-2702e8c40238"
+        },
+        {
+          "name": "Russell Black",
+          "vote": "nay",
+          "politician_id": "81db75c5-8c48-40f3-8cb1-7220def31e72"
+        },
+        {
+          "name": "Dick Bradstreet",
+          "vote": "nay"
+        },
+        {
+          "name": "Scott Cyrway",
+          "vote": "nay",
+          "politician_id": "dc583785-9207-41b7-a790-1bc87e0685de"
+        },
+        {
+          "name": "Brad Farrin",
+          "vote": "nay"
+        },
+        {
+          "name": "Stacey Guerin",
+          "vote": "nay",
+          "politician_id": "d435e628-4145-41c3-9dc4-4ff2b91b9acf"
+        },
+        {
+          "name": "David Haggan",
+          "vote": "nay",
+          "politician_id": "f6fef6fa-30e2-4dac-9bf6-9b0250b24bd3"
+        },
+        {
+          "name": "Matt Harrington",
+          "vote": "nay",
+          "politician_id": "4248ed15-3a23-47e7-a24d-6235379b8e43"
+        },
+        {
+          "name": "Craig Hickman",
+          "vote": "nay",
+          "politician_id": "838be693-3b76-413d-a37a-f1da2f3f1286"
+        },
+        {
+          "name": "Jim Libby",
+          "vote": "nay"
+        },
+        {
+          "name": "Joe Martin",
+          "vote": "nay",
+          "politician_id": "90e18f37-3ae3-4466-8f56-1f1bcecdac7d"
+        },
+        {
+          "name": "Marianne Moore",
+          "vote": "nay"
+        },
+        {
+          "name": "Trey Stewart",
+          "vote": "nay",
+          "politician_id": "9a76f4d8-61d0-4a4b-a5d2-cff71b608f05"
+        },
+        {
+          "name": "Jeff Timberlake",
+          "vote": "nay",
+          "politician_id": "f6c4c795-fac0-4b57-8b6e-0ae57515f941"
+        }
+      ]
+    }
+  ],
+  "provenance": {
+    "fetched_by": "Open States bulk data (Maine) (gun-policy Stage 5, Maine); operative text read by a Sonnet fill agent from the official Maine text (Introduced, official copy, https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=HP1161&item=1&snum=132; sha256 1b270fdca20d58275bfada118fd377bf9168bb6b0d665ea829327c6acdf8f3c4)",
+    "fetched_at": "2026-12-01T20:53:42.175823Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/ME-LD-1743-2025.introduced.pdf",
+      "sha256": "1b270fdca20d58275bfada118fd377bf9168bb6b0d665ea829327c6acdf8f3c4"
+    },
+    "note": "Introduced LD 1743 as printed. Votes: House 69-77 on the Majority Ought to Pass report, Senate 18-17 accepting the Majority ONTP report (2025-06-12); the report text and any amendment were not saved, so the printed bill is quoted."
+  },
+  "operative_text": "Sec. 1 (25 MRSA §2011, sub-§3): 3. Exception. This section does not prohibit an order, ordinance, rule or regulation of any political subdivision that, with the exception of appropriate civil penalty provisions, conforms exactly with any applicable provision of state law which; that regulates the discharge of firearms within a jurisdiction; or that regulates the possession of firearms within a municipality's buildings and voting places and at municipal public proceedings within a municipality in accordance with Title 30-A, section 3015.\nSec. 2 (30-A MRSA §3015): Notwithstanding any provision of law to the contrary, in accordance with this section, a municipality may adopt an order, ordinance, policy or regulation that limits or prohibits the possession of firearms within the municipality's buildings and voting places and at municipal public proceedings within the municipality.\nSec. 2 (30-A MRSA §3015, sub-§2): The order, ordinance, policy or regulation may impose a civil penalty of not more than $1,000 per violation of the order, ordinance, policy or regulation.\nSec. 2 (30-A MRSA §3015, sub-§3): 3. Exceptions. An order, ordinance, policy or regulation adopted by a municipality pursuant to this section must provide an exception to allow a federal, state, county or local law enforcement officer to possess a firearm in the municipality's buildings and its voting places and at municipal public proceedings and may not regulate the possession of a firearm on school property in a manner that conflicts with the prohibition in Title 20-A, section 6552.\nSec. 2 (30-A MRSA §3015, sub-§4): 4. Posting. If a municipality adopts an order, ordinance, policy or regulation pursuant to this section, it shall post, in a prominent location outside of all buildings and other places to which the order, ordinance, policy or regulation applies, notice of the limitation or prohibition against the possession of firearms, including any adopted exceptions to the limitation or prohibition."
+}
