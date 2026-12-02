@@ -910,6 +910,8 @@ def bill_table_reads_a_yea_to_kill_the_bill_as_a_vote_against_it(t):
                    ('ACC MIN OUGHT NOT TO PASS REP', False), ('Enactment', False), ('', False)]:
         assert _against.against_the_bill(m) is way, m
     assert _against.act_words({'act': 'yea', 'against_bill': True}) == 'yea (a vote against the bill)' and _against.act_words({'act': 'nay'}) == 'nay'
+    # a Nay on a motion to kill the bill is a vote FOR it (Maine 2026-12-01: the briefs printed it "against", 117 people)
+    assert _against.act_words({'act': 'nay', 'against_bill': True}) == 'nay (a vote for the bill)', _against.act_words({'act': 'nay', 'against_bill': True})
 
 
 @check
