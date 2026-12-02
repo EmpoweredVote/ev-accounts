@@ -21,7 +21,7 @@
         "hooks": [
           {
             "type": "command",
-            "command": "m=\"$(git rev-parse --path-format=absolute --git-common-dir 2>/dev/null)/../backend\"; if [ -d backend/node_modules ] || [ -d \"$m/node_modules\" ]; then p=; [ -f backend/scripts/lib/main-checkout-fallback.mjs ] && p=\"--import ./backend/scripts/lib/main-checkout-fallback.mjs\"; node $p backend/scripts/steward.mjs worktree 2>&1 1>/dev/null; node $p backend/scripts/steward.mjs who 2>&1; else echo \"steward: board skipped -- no backend/node_modules here or in the main checkout\"; fi; true",
+            "command": "m=\"$(git rev-parse --path-format=absolute --git-common-dir 2>/dev/null)/../backend\"; if [ -d backend/node_modules ] || [ -d \"$m/node_modules\" ]; then p=; [ -f backend/scripts/lib/main-checkout-fallback.mjs ] && p=\"--import ./backend/scripts/lib/main-checkout-fallback.mjs\"; node $p backend/scripts/steward.mjs worktree 2>&1 1>/dev/null; node $p backend/scripts/steward.mjs who --brief 2>&1; else echo \"steward: board skipped -- no backend/node_modules here or in the main checkout\"; fi; true",
             "timeout": 5,
             "statusMessage": "Checking the steward board"
           }
