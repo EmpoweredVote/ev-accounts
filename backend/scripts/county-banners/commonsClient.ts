@@ -65,7 +65,9 @@ export async function fetchWithDeadline(
   } catch (e) {
     const name = (e as { name?: string } | null)?.name;
     if (name === 'TimeoutError' || name === 'AbortError') {
-      throw new Error(`timed out after ${timeoutMs}ms: ${url.slice(0, 120)}`);
+      // Keep the original abort as `cause`: the message below names the symptom, and without
+      // the cause a reader loses which of the two it was and the stack beneath it.
+      throw new Error(`timed out after ${timeoutMs}ms: ${url.slice(0, 120)}`, { cause: e });
     }
     throw e;
   }
