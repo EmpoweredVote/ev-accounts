@@ -27,7 +27,7 @@ import { sweepCategories, countyCategoryRoots, type SweepOptions } from './sweep
 import { filterCandidates } from './filter.js';
 import { rankCandidates, PAGE_SIZE } from './rank.js';
 import { renderSourceFrame } from './render.js';
-import { USER_AGENT } from './commonsClient.js';
+import { USER_AGENT, fetchWithDeadline } from './commonsClient.js';
 
 /** USPS -> the 2-digit FIPS `geofence_boundaries.state` actually holds. */
 export const STATE_FIPS: Record<string, string> = {
@@ -111,14 +111,19 @@ function leafOf(category: string): string {
 
 /** Read a page as text, for CONFIRMING a place name we already hold. Never for sourcing one. */
 async function fetchText(url: string): Promise<string> {
-  const res = await fetch(url, { headers: { 'User-Agent': USER_AGENT } });
+  const res = await fetchWithDeadline(url, { headers: { 'User-Agent': USER_AGENT } });
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   return (await res.text()).slice(0, 200_000);
 }
 
 /** Fetch the file and write its full, uncropped review frame. */
 async function defaultRender(file: CandidateFile, outPath: string): Promise<unknown> {
-  const res = await fetch(file.url, { headers: { 'User-Agent': USER_AGENT } });
+  // 🔴 THE LIKELIEST HANG OF THE THREE: this downloads a full-size Commons original, often
+  // tens of megabytes, and before the deadline was added a single stalled connection here
+  // wedged the entire state sweep with no error, no log line and no exit.
+  // A LONGER deadline than the API calls get — a 40MB original over a slow hop is legitimate
+  // work, and killing it too eagerly would throw away candidates rather than hangs.
+  const res = await fetchWithDeadline(file.url, { headers: { 'User-Agent': USER_AGENT } }, 90_000);
   if (!res.ok) throw new Error(`fetch ${file.title}: HTTP ${res.status}`);
   return renderSourceFrame(Buffer.from(await res.arrayBuffer()), outPath);
 }
