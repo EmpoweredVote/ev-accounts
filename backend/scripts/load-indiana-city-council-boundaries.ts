@@ -78,6 +78,9 @@ interface CityMap {
   slug: string; name: string; geoid: string; url: string; where?: string; layers?: { url: string; key: number }[];
   district_field: string; expected: number; key_map?: Record<string, number>; key_regex?: string; keys?: number[];
   source_note: string; max_uncovered_pct?: number; max_outside_pct?: number; bound_reason?: string;
+  // Which programme loaded the row, written into geofence_boundaries.source. Defaults to the wave this
+  // loader was built for, so the existing wave configs keep the exact string they already wrote.
+  wave_label?: string;
 }
 
 class GateError extends Error {}
@@ -236,7 +239,7 @@ async function main() {
            FROM ccb_geom
            ON CONFLICT (geo_id, mtfcc) DO NOTHING RETURNING geo_id`,
           [c.slug, c.name.toLowerCase().replace(/[ -]/g, '_'), c.name, STATE_CODE, MTFCC,
-           `${c.url} · ${c.source_note} · loaded ${new Date().toISOString().slice(0, 10)} (Indiana cities Wave A)`]);
+           `${c.url} · ${c.source_note} · loaded ${new Date().toISOString().slice(0, 10)} (${c.wave_label ?? 'Indiana cities Wave A'})`]);
         const [n] = await q(`SELECT count(*) n FROM essentials.geofence_boundaries WHERE mtfcc=$1 AND geo_id LIKE $2`,
                             [MTFCC, `${c.slug}-council-district-%`]);
         if (Number(n.n) !== c.expected) fail(`post-write: ${n.n} rows for ${c.slug}, expected ${c.expected}`);
@@ -253,6 +256,37 @@ async function main() {
   }
   client.release();
   await pool.end();
+
+  // 🔴 A WRITE TO geofence_boundaries OWES A WARM-UP, AND THE OBLIGATION FOLLOWS THE TRIGGER, NOT
+  // THE SCHEMA. Since CC_0511 every INSERT here bumps essentials.geofence_version through a
+  // statement trigger, which makes every stored answer in essentials.geo_overlap_pairs superseded —
+  // correctly, but it means the next visitor to ANY state pays the cold recompute (California is
+  // 3.3s cold). backend/migrations/CLAUDE.md states this for migrations; this loader trips the same
+  // trigger and so owes the same thing, and until now did not do it. Neither a loader nor a
+  // migration can invoke the Render cron job, so nothing else will until the schedule next fires.
+  // Non-fatal, and only on the commit path: a load that succeeded must not report failure because
+  // the warm-up did.
+  if (COMMIT && results.some((r) => r.ok)) {
+    try {
+      const { warmGeoOverlapPairs } = await import('../src/lib/geoOverlapWarm.js');
+      const warm = await warmGeoOverlapPairs();
+      console.log(
+        `[load-in-council] geo-overlap warm: version=${warm.version} computed=${warm.computed} ` +
+          `alreadyCurrent=${warm.alreadyCurrent} swept=${warm.swept}`,
+      );
+    } catch (err) {
+      console.warn('[load-in-council] geo-overlap warm failed — the load itself is fine:', err);
+    } finally {
+      // That import opened the shared pool. Close it, or this script never exits.
+      try {
+        const { pool: shared } = await import('../src/lib/db.js');
+        await shared.end();
+      } catch {
+        /* nothing to close */
+      }
+    }
+  }
+
   console.log('\nSummary');
   for (const r of results) console.log(`  ${r.ok ? 'PASS' : 'FAIL'}  ${r.slug.padEnd(20)} ${r.ok ? '' : r.msg}`);
   process.exit(results.every((r) => r.ok) ? 0 : 1);

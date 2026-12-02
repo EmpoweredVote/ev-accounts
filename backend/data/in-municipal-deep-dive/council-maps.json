@@ -1,0 +1,15 @@
+[
+  {
+    "slug": "fishers-in",
+    "name": "Fishers",
+    "geoid": "1823278",
+    "url": "https://gis1.hamiltoncounty.in.gov/arcgis/rest/services/HamCoPolitical/MapServer/7",
+    "where": "MUNI='Fishers'",
+    "district_field": "DIST",
+    "expected": 6,
+    "wave_label": "Indiana municipal deep dive",
+    "max_outside_pct": 8,
+    "bound_reason": "Fishers annexes constantly and our place polygon is census_tiger_2024 (imported 2026-02-12), so the county's current district map covers ground TIGER does not yet call Fishers. Measured: the districts reach 6.82% of the place's area outside it, against the 5% default. This was CHECKED, not assumed: Hamilton County's HamCoAnnexation layer holds 454 Fishers annexation records, of which 4 carry ordinance year 2024, 8 carry 2025 and 10 carry 2026 — all after the TIGER vintage. The signature is one-directional, which is what distinguishes annexation drift from a wrong layer or a wrong projection: uncovered is only 0.53%, so the districts cover essentially the whole TIGER outline and simply extend past it. The bound is set to 8, not to whatever clears today's number, so a genuinely wrong layer still trips the gate. ⚠ Separately worth knowing: the loader CLIPS every district to the TIGER place polygon before writing, so nothing stored extends beyond it — which also means addresses in territory annexed since early 2024 do not resolve to Fishers at all. That is a property of the place polygon's vintage, not of this district load, and it is not fixed here.",
+    "source_note": "Hamilton County GIS 'Municipal Council Districts' (HamCoPolitical layer 7). This is the layer the CITY's own district map uses: fishersin.gov links an ArcGIS Instant app (appid 668cddf7...), whose web map 'Fishers Council Districts Map' (item d3fcc369ac1b4532814c621edf2c6fdc) has this MapServer layer as its operational layer. The layer holds all eight Hamilton County municipalities, 37 features, so it is filtered to MUNI='Fishers'. VINTAGE: all six Fishers features were created 2022-12-30 — the post-2020-census redistricting, which is the map the November 2023 municipal election was run under and so the map the sitting council was elected from. Later last_edited dates (2026-09-24 to 2026-11-24) are boundary upkeep on a city that annexes often, not a new districting. NUMBER-TO-NAME MAPPING, checked rather than assumed: the layer's MAPNAME carries only 'Fishers 1'..'Fishers 6', while the city names its districts by compass point with the number in brackets. Each district's vertex centroid was compared with the city's, and all six agree with the city's own labels, unambiguously and in order — north: 2 west (-0.047 lon), 3 central (-0.013), 6 east (+0.063); south: 5 west (-0.055), 4 central (+0.007), 1 east (+0.047). So DIST 1=South East, 2=North West, 3=North Central, 4=South Central, 5=South West, 6=North East. A wrong mapping here would seat every district councillor in the wrong district while every geometric gate passed."
+  }
+]
