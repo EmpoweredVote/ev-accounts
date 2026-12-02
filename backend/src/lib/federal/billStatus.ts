@@ -39,7 +39,6 @@ export interface FederalBill {
   introducedAt: string | null;
   passedAt: string | null;
   signedAt: string | null;
-  topicTags: string[];
   /** CRS policy area (one per bill, or ''), and every CRS legislative subject, uncapped (CA_0440). */
   policyArea: string;
   subjects: string[];
@@ -139,14 +138,10 @@ export function parseBillStatus(
     .sort((a, b) => a.updated.localeCompare(b.updated));
   const summary = summaries.length ? stripHtml(summaries[summaries.length - 1].body).slice(0, 4000) : '';
 
-  const tags: string[] = [];
-  const addTag = (n: string) => { if (n && !tags.includes(n)) tags.push(n); };
   const policyArea = text('> policyArea > name').replace(/\s+/g, ' ').trim();
-  addTag(policyArea);
   const subjects: string[] = [];
   bill.find('subjects > legislativeSubjects > item > name').each((_, el) => {
     const n = $(el).text().replace(/\s+/g, ' ').trim();
-    addTag(n);
     if (n && !subjects.includes(n)) subjects.push(n);
   });
 
@@ -168,7 +163,6 @@ export function parseBillStatus(
     introducedAt: child('introducedDate') || null,
     passedAt: (statusLabel === 'Passed' || statusLabel === 'Signed') && passedAt ? passedAt : null,
     signedAt: laws.length > 0 && lawDate ? lawDate : null,
-    topicTags: tags.slice(0, 10),
     policyArea,
     subjects,
     url: congressGovUrl(congress, type, num),
