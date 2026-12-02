@@ -51,7 +51,8 @@ export function batchPrompt(users: string[], noun = 'bill'): string {
   const Noun = noun[0].toUpperCase() + noun.slice(1);
   return [
     `Code each of the ${users.length} ${noun}s below on its own, exactly as you would code it alone.`,
-    `Return one answer per ${noun} in "answers", with "n" set to that ${noun}'s number.`,
+    `Return one answer per ${noun} in "answers", with "n" set to that ${noun}'s position below (1, 2, 3 …),`,
+    `not to any number in its text.`,
     '',
     ...users.map((u, i) => `### ${Noun} ${i + 1}\n${u}\n`),
   ].join('\n');
@@ -63,6 +64,9 @@ export function splitBatchAnswer(raw: unknown, count: number): Array<string | Er
   if (!Array.isArray(answers)) return Array.from({ length: count }, () => new Error('batch answer has no answers array'));
   const byN = new Map<number, Record<string, unknown>>();
   for (const a of answers) if (typeof a.n === 'number' && !byN.has(a.n)) byN.set(a.n, a);
+  // One bill, one answer: nothing to match, so take it whatever "n" says. Haiku sometimes copies the bill's own
+  // number into "n" (HR 7632 came back as n = 7632), which used to fail the bill on every retry (2026-12-02).
+  if (count === 1 && answers.length === 1 && !byN.has(1)) byN.set(1, answers[0]);
   return Array.from({ length: count }, (_, i) => {
     const a = byN.get(i + 1);
     if (!a) return new Error(`bill ${i + 1} missing from the batch answer`);
