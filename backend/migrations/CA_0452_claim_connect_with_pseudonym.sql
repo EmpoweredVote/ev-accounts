@@ -2,15 +2,20 @@
 -- (sign-up redesign D4, D6, D24; Phase 1 item 2). Serves BOTH a new Connect sign-up (after the email is
 -- verified) and an Inform upgrade: it is the same action (D24, D34).
 --
--- connect.claim_connect_with_pseudonym(p_user_id, p_invite_code, p_name, p_name_source) -> jsonb
+-- connect.claim_connect_with_pseudonym(p_user_id, p_invite_code, p_name, p_name_source,
+--                                      p_sealed_name, p_sealed_address, p_key_version) -> jsonb
 --   {ok, inviter_id, pseudonym_id, display_name}
 --
--- ALL OR NOTHING: one function = one transaction. Any exception (code problem, name taken, name shape) rolls
---   back the code claim, the profile row, the chain row and the pseudonym together. The code stays unclaimed.
---   The backend seals name + address in the vault BEFORE calling this (a vault failure stops everything, D24).
+-- ALL OR NOTHING: one function = one transaction. Any exception (code problem, name taken, name shape, a failed
+--   vault write) rolls back the code claim, the profile row, the chain row, the pseudonym AND the vault seal
+--   together. The code stays unclaimed and the vault holds nothing for the person.
+--   The backend ENCRYPTS name + address first (public key, off-database; a failure there stops everything, D24)
+--   and passes the ciphertext in. This function writes it through id_vault.seal_upsert INSIDE the same
+--   transaction, so there is never a sealed identity without a Connect account (Chris, 2026-12-02: no removal
+--   function needed, nothing reaches the vault until everything else has succeeded).
 --
 -- Distinct, ordered errors (the exception MESSAGE): CODE_NOT_FOUND (404) / CODE_USED (409) / CODE_EXPIRED (410) /
---   OWN_CODE (403), then ALREADY_CONNECT, then the name errors from behavior.create_pseudonym
+--   OWN_CODE (403), then ALREADY_CONNECT, then VAULT_FAILED (a missing sealed part), then the name errors from behavior.create_pseudonym
 --   (NAME_TAKEN, BAD_SHAPE, ...). Row lock on the code: FOR UPDATE, as claim_invite_code and signup_with_invite.
 --
 -- WHAT IT WRITES (matches the LIVE connect.signup_with_invite, read from prod 2026-12-02, NOT migration 085):
@@ -23,11 +28,12 @@
 --   upgrading Inform account keeps its inform_profiles row as it is. Whether gems should move is open.
 --
 -- Not callable by anon or authenticated; ev_api only (the backend route rate limits and authenticates).
--- Depends on CA_0449-0451. Overwrites no value.
+-- Depends on CA_0118 (id_vault.seal_upsert), CA_0449-0451. Overwrites no value (seal_upsert upserts the person's own row).
 BEGIN;
 
 CREATE OR REPLACE FUNCTION connect.claim_connect_with_pseudonym(
-  p_user_id uuid, p_invite_code text, p_name text, p_name_source text)
+  p_user_id uuid, p_invite_code text, p_name text, p_name_source text,
+  p_sealed_name bytea, p_sealed_address bytea, p_key_version smallint)
 RETURNS jsonb
 LANGUAGE plpgsql
 SECURITY DEFINER
@@ -47,7 +53,14 @@ BEGIN
     RAISE EXCEPTION 'ALREADY_CONNECT';
   END IF;
 
+  -- Both sealed parts are required: the new flow never makes a Connect account without them (D24).
+  IF p_sealed_name IS NULL OR p_sealed_address IS NULL OR p_key_version IS NULL THEN
+    RAISE EXCEPTION 'VAULT_FAILED';
+  END IF;
+
   v_ps := behavior.create_pseudonym(p_user_id, p_name, p_name_source);
+
+  PERFORM id_vault.seal_upsert(p_user_id, p_sealed_name, p_sealed_address, p_key_version);
 
   UPDATE connect.invite_codes
      SET is_claimed = true, claimed_by = p_user_id, claimed_at = now(), updated_at = now()
@@ -75,16 +88,16 @@ BEGIN
 END;
 $$;
 
-REVOKE ALL ON FUNCTION connect.claim_connect_with_pseudonym(uuid, text, text, text) FROM PUBLIC, anon, authenticated;
-GRANT EXECUTE ON FUNCTION connect.claim_connect_with_pseudonym(uuid, text, text, text) TO ev_api;
+REVOKE ALL ON FUNCTION connect.claim_connect_with_pseudonym(uuid, text, text, text, bytea, bytea, smallint) FROM PUBLIC, anon, authenticated;
+GRANT EXECUTE ON FUNCTION connect.claim_connect_with_pseudonym(uuid, text, text, text, bytea, bytea, smallint) TO ev_api;
 
 DO $$
 BEGIN
-  IF NOT has_function_privilege('ev_api', 'connect.claim_connect_with_pseudonym(uuid, text, text, text)', 'EXECUTE') THEN
+  IF NOT has_function_privilege('ev_api', 'connect.claim_connect_with_pseudonym(uuid, text, text, text, bytea, bytea, smallint)', 'EXECUTE') THEN
     RAISE EXCEPTION 'ev_api needs EXECUTE';
   END IF;
-  IF has_function_privilege('anon', 'connect.claim_connect_with_pseudonym(uuid, text, text, text)', 'EXECUTE')
-     OR has_function_privilege('authenticated', 'connect.claim_connect_with_pseudonym(uuid, text, text, text)', 'EXECUTE') THEN
+  IF has_function_privilege('anon', 'connect.claim_connect_with_pseudonym(uuid, text, text, text, bytea, bytea, smallint)', 'EXECUTE')
+     OR has_function_privilege('authenticated', 'connect.claim_connect_with_pseudonym(uuid, text, text, text, bytea, bytea, smallint)', 'EXECUTE') THEN
     RAISE EXCEPTION 'anon/authenticated must not execute claim_connect_with_pseudonym';
   END IF;
 END $$;

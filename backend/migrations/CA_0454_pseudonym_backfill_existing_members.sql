@@ -11,9 +11,8 @@
 --   name (D18), so they are NOT written into git here. Before applying, the owner reads the rows once and
 --   records them in the PR description or a private note:
 --       SELECT user_id, display_name FROM connect.connected_profiles WHERE display_name IS NOT NULL;
---   Set v_expected below to the number read. The brief says 12; a dry run on 2026-12-02 counted 13 members with a
---   name. The file is left at 12 ON PURPOSE so it refuses to apply until the owner has looked: the gate failed
---   with "expected 12 ... found 13", and with 13 the rest of the file ran clean in a rolled-back rehearsal.
+--   v_expected is 13: the brief said 12, a dry run on 2026-12-02 counted 13 members with a name, and Chris
+--   confirmed 13 is right. The gate still refuses if the count differs at apply time.
 --
 -- The gate REFUSES (writes nothing) if: the row count differs from v_expected; any name is blank or has
 --   surrounding spaces (it would not survive the pseudonyms CHECK, and "unchanged" could not be true); two names
@@ -25,7 +24,7 @@ BEGIN;
 
 DO $$
 DECLARE
-  v_expected constant int := 12;   -- 🔴 confirm against the read above before applying
+  v_expected constant int := 13;   -- confirmed by Chris 2026-12-02: 13 is right
   v_n        int;
   r          record;
   v_ps       uuid;
