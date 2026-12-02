@@ -8,8 +8,14 @@ reports Indiana's largest city as missing.
 """
 import csv, json, os
 
-SRC = r"C:/EV-Accounts/backend/data/census-coverage-national"
-OUT = r"C:/ev-accounts-inmuni/backend/data/in-municipal-deep-dive/seeding-queue.json"
+# BOTH OF THESE USED TO BE ABSOLUTE PATHS INTO ANOTHER CHECKOUT. OUT pointed at
+# C:/ev-accounts-inmuni, a worktree that no longer exists, so a re-run from anywhere else wrote
+# into a tree the author was not working in, or failed. OUT now lands beside this script, whichever
+# worktree it runs from. SRC still needs the census-coverage-national download, which is untracked
+# and so lives only where it was fetched; override it with CENSUS_COVERAGE_DIR.
+HERE = os.path.dirname(os.path.abspath(__file__))
+SRC = os.environ.get("CENSUS_COVERAGE_DIR", r"C:/EV-Accounts/backend/data/census-coverage-national")
+OUT = os.path.join(HERE, "seeding-queue.json")
 
 # Measured live on 2026-12-02 against production, not read from the CSV's own columns.
 SEEDED = {
@@ -23,6 +29,9 @@ SEEDED = {
     "1852326": "New Albany", "1852992": "New Haven", "1871000": "South Bend",
     "1873232": "Stinesville (town)", "1875428": "Terre Haute", "1880306": "Warsaw",
     "1882700": "Westfield",
+    # Indiana municipal deep dive, place 1 (CC_0577, applied 2026-12-02): mayor, nine councillors,
+    # city clerk and the elected city court judge, all twelve with dated terms.
+    "1823278": "Fishers - CC_0577, the deep dive's first place",
     "1836003": "Indianapolis - held as the CONSOLIDATED city-county at geo_id 18097",
 }
 
