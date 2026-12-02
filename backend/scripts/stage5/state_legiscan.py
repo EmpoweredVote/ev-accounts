@@ -370,7 +370,7 @@ kid = lambda k: f"{k['instrument']}|{k['chamber']}|{k['date']}|{k['yea']}-{k['na
 if mode == 'plan':
     pages = {}
     for r, f, u in acts():
-        if f.get('act') in VOTE and (k := key(f)): pages[kid(k)] = {'url': kid(k), 'bill': k['bill'], 'year': k['year'], 'chamber': k['chamber'], 'yea': k['yea'], 'nay': k['nay']}
+        if f.get('act') in VOTE and (k := key(f)): pages[kid(k)] = {'url': kid(k), 'bill': k['bill'], 'year': k['year'], 'chamber': k['chamber'], 'yea': k['yea'], 'nay': k['nay'], 'date': k['date']}
     os.makedirs(f'{B}/legiscan', exist_ok=True)
     json.dump(list(pages.values()), open(f'{B}/legiscan/vote-pages.json', 'w'), indent=1); print('vote pages', len(pages))
 else:
@@ -386,11 +386,11 @@ else:
             # A special session reuses the regular session's bill numbers: keep only the hits from the matching
             # session (LegiScan's special-session bill URL ends /X<n>; a regular one ends with the year).
             # An Open States hit has no LegiScan URL; it says itself whether its session is a special one.
-            hs = [h for h in hs if (bool(h.get('special')) == bool(k['sp']) if h.get('openstates') else (re.search(r'/X(\d+)/?$', h['bill_url']) or [None, None])[1] == k['sp'])]
+            hs = [h for h in hs if (bool(h.get('special')) == bool(k['sp']) if h.get('openstates') or h.get('record') else (re.search(r'/X(\d+)/?$', h['bill_url']) or [None, None])[1] == k['sp'])]
             # convert.py keeps a dump row the legislature's record did not place as "<Chamber> Committee or not placed
             # (...)", so that no step maps it; the record's own copy is the vote (co-01: SB25-003's House third reading
             # and Senate concurrence each had both, and the finding's motion wording matched neither, so 49 were held).
-            hs = [h for h in hs if not (h.get('openstates') and re.match(r'\w+ Committee or not placed\b', h.get('desc') or ''))]
+            hs = [h for h in hs if not ((h.get('openstates') or h.get('record')) and re.match(r'\w+ Committee or not placed\b', h.get('desc') or ''))]
             if len(hs) > 1:  # same day, same tally: break the tie on the motion text, then on identical duplicates
                 mo = re.sub(r'[^a-z0-9 ]', '', (f.get('motion') or '').lower()).strip()
                 by = [h for h in hs if mo and re.sub(r'[^a-z0-9 ]', '', (h.get('desc') or '').lower()).startswith(mo)]
@@ -404,11 +404,12 @@ else:
                 last_day = newest_roll_call(os.environ['LEGISCAN_DATASETS'], ST)[0] if not hs and os.environ.get('LEGISCAN_DATASETS') else None
                 if last_day and k['date'] > last_day: why += f' (the vote is NEWER than the datasets on disk, whose last roll call is {last_day}: it needs a newer download or the live API, on the runner\'s yes)'
                 unmapped.append([n, u, ins, why]); continue
-            if hs[0].get('openstates'):
-                # No legiscan.com page exists for a roll call converted from Open States data: cite the
-                # legislature's own roll-call page, which the verifier reads (src/lib/stateRollCallEvidence.ts).
+            if hs[0].get('openstates') or hs[0].get('record'):
+                # No legiscan.com page exists for a roll call converted from Open States data, or for a Maine vote before
+                # the 128th read from the Legislative Record (me-record-votes.ts): cite the legislature's own page, which
+                # the verifier reads (src/lib/stateRollCallEvidence.ts).
                 ls = hs[0].get('state_link') or ''
-                if not ls: unmapped.append([n, u, ins, f'{act}: the roll call is from Open States data and names no page of the legislature']); continue
+                if not ls: unmapped.append([n, u, ins, f'{act}: the roll call is from ' + ('the Maine Legislative Record' if hs[0].get('record') else 'Open States data') + ' and names no page of the legislature']); continue
             else:
                 bill = re.search(r'/bill/([^/]+)/', hs[0]['bill_url']).group(1)  # .../bill/HB16/2020 or .../bill/HB16/2020/X1
                 ls = f"https://legiscan.com/{ST}/rollcall/{bill}/id/{hs[0]['roll_call_id']}"

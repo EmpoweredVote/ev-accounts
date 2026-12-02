@@ -216,6 +216,30 @@ def oregon_sponsorship_is_cited_on_the_introduced_text_and_initials_decide(t):
 
 
 @check
+def maine_record_vote_is_cited_on_the_record(t):
+    """Maine before the 128th (me-02-held, 2026-12-01): no dataset holds a 2015 roll call, so legiscan-rollcalls.ts reads
+    the day's Legislative Record (me-record-votes.ts) and marks the hit `record: true` with the Record's address as
+    state_link. plan gives each vote page its date (the lookup picks the day's file by it); pairs cites the Record, never
+    a legiscan.com page, and a record hit with no address goes to unmapped.json."""
+    B = batch(f'{t}/b', [('Ann Able', 'a')], [{'full_name': 'Ann Able', 'topic_key': 'tp', 'evidence_type': 'record', 'urls': ['https://off.gov/ld652', 'https://off.gov/ld9']}], ncols=2)
+    os.makedirs(f'{t}/f')
+    v = lambda u, ins, d, tal: {'kind': 'record', 'url': u, 'act': 'yea', 'instrument_id': ins, 'chamber': 'H', 'date': d, 'note': f'tally {tal}', 'motion': 'Concur'}
+    json.dump({'findings': [v('https://off.gov/ld652', 'XX-HB-652-2015', '2015-06-04', '87-60'), v('https://off.gov/ld9', 'XX-HB-9-2015', '2015-06-05', '80-60')]}, open(f'{t}/f/a.json', 'w'))
+    run('state_legiscan.py', 'plan', B, f'{t}/f', '--state', 'XX', '--host', 'off.gov')
+    pages = json.load(open(f'{B}/legiscan/vote-pages.json'))
+    assert sorted(p.get('date') for p in pages) == ['2015-06-04', '2015-06-05'], pages
+    rec = 'https://lldc.mainelegislature.org/Open/LegRec/127/House/LegRec_2015-06-04_HD_pH0622-0638.pdf#RC152-LD652'
+    h = lambda rc, d, link: {'roll_call_id': rc, 'date': d, 'desc': 'Concur with the Senate: Passed to be Engrossed as Amended', 'bill_url': '', 'record': True, 'special': 0, 'state_link': link}
+    json.dump([{'url': 'XX-HB-652-2015|H|2015-06-04|87-60', 'hits': [h(152, '2015-06-04', rec)]},
+               {'url': 'XX-HB-9-2015|H|2015-06-05|80-60', 'hits': [h(7, '2015-06-05', '')]}], open(f'{B}/legiscan/rollcall-hits.json', 'w'))
+    run('state_legiscan.py', 'pairs', B, f'{t}/f', '--state', 'XX', '--host', 'off.gov', '--topic', 'tp')
+    got = [r['source_url'] for r in read_csv(f'{B}/legiscan/pairs.csv')]
+    assert got == [rec], got
+    un = json.load(open(f'{B}/legiscan/unmapped.json'))
+    assert [u[2] for u in un] == ['XX-HB-9-2015'] and 'Legislative Record' in un[0][3], un
+
+
+@check
 def maine_sponsorship_is_cited_on_the_bill_as_printed(t):
     """Maine (runner, 2026-12-01, me-01): the bill page (display_ps.asp) names no sponsor, so a sponsorship on a
     converted bill is cited on the bill as printed (getPDF.asp item=1), never a later item the dump also types
