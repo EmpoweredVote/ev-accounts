@@ -1498,7 +1498,7 @@ def run_state_chains_the_steps_and_stops_only_where_a_person_is_needed(t):
         for f in os.listdir(C):
             if f.startswith(('exit ', 'say ')): os.remove(f'{C}/{f}')
     p, calls = go()
-    want = ['roster_sync.py', 'bill_table.py check', 'record-script.ts plan', 'coder-inputs.ts', 'stage5_prompts.py coder-jobs', 'wave.py', 'split-codes.ts', 'split-codes.ts', 'record-script.ts adopt',
+    want = ['roster_sync.py', 'bill_table.py brief', 'bill_table.py check', 'record-script.ts plan', 'coder-inputs.ts', 'stage5_prompts.py coder-jobs', 'wave.py', 'split-codes.ts', 'split-codes.ts', 'record-script.ts adopt',
             'search_list.py plan', 'stage5_prompts.py search-briefs', 'wave.py', 'topic:stage5-find', 'search_list.py recode',
             'stage5_prompts.py search-briefs', 'wave.py', 'topic:stage5-find', 'search_list.py recode',
             'coder-inputs.ts', 'stage5_prompts.py coder-jobs', 'wave.py', 'split-codes.ts', 'search_list.py adopt', 'search_effect.py',
@@ -3208,6 +3208,51 @@ def openstates_convert_rewrites_hawaii_addresses_to_the_cited_page_and_the_data_
               'https://www.capitol.hawaii.gov/legislature/legislators.aspx?chamber=H',
               'https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=2793'):
         assert hi(u) == u, (u, hi(u))
+
+@check
+def bill_table_brief_lists_amendments_rosters_and_a_bill_with_no_file(t):
+    """`brief` is the one-line-per-bill view a session reads instead of paging bill texts. Each fact it prints is planted
+    and asserted: the amendment header the text prints, a pdf-only version, a vote with no roster, no vote, a flag."""
+    os.makedirs(f'{t}/store/instruments/state-xx'); os.makedirs(f'{t}/texts')
+    inst = {'XX-HB-1-2025': {'title': 'HB1 (1st): An Act To Ban Things', 'operative_text': 'Sec. 1. A thing is banned.',
+                             'votes': [{'kind': 'roll-call', 'members': [{'name': 'A B', 'vote': 'yea'}]}, {'kind': 'roll-call', 'yes': 5, 'no': 4}]},
+            'XX-HB-2-2025': {'title': 'HB2 (1st): An Act To Allow Things', 'operative_text': 'Sec. 1. A thing is allowed.',
+                             'votes': [{'kind': 'roll-call', 'yes': 5, 'no': 4}]},
+            'XX-HB-3-2025': {'title': 'HB3 (1st): An Act On Fees', 'operative_text': 'Sec. 1. Fees.'}}
+    for b, d in inst.items(): json.dump(d, open(f'{t}/store/instruments/state-xx/{b}.json', 'w'))
+    open(f'{t}/texts/XX-HB-1-2025.introduced.txt', 'w').write('##### x | Committee Amendment C-A H-659 | official copy\nSec. 1. A thing is banned.\n')
+    open(f'{t}/texts/XX-HB-1-2025.ca-a.pdf', 'w').write('%PDF')
+    table = {'topic_key': 'tp', 'bills': {'XX-HB-1-2025': {'rung': 4, 'deciding_words': 'banned', 'why': '', 'flag': ''},
+                                          'XX-HB-2-2025': {'rung': None, 'why': 'x', 'flag': 'is it a ban?'},
+                                          'XX-HB-3-2025': {'rung': None, 'why': 'x', 'flag': ''}}}
+    json.dump(table, open(f'{t}/t.json', 'w'))
+    p = run('bill_table.py', 'brief', f'{t}/t.json', '--store', f'{t}/store', '--texts', f'{t}/texts')
+    row = {l.split('|')[1].strip(): l for l in p.stdout.splitlines() if l.startswith('| XX-')}
+    assert 'Committee amendment C-A H-659' in row['XX-HB-1-2025'] and 'ca-a (pdf only)' in row['XX-HB-1-2025'] and '1 with a roster' in row['XX-HB-1-2025'], p.stdout
+    assert 'NO ROSTER' in row['XX-HB-2-2025'] and 'FLAG' in row['XX-HB-2-2025'] and '| none |' in row['XX-HB-3-2025'], p.stdout
+    assert 'An Act To Ban Things' in row['XX-HB-1-2025'] and 'HB1 (1st)' not in row['XX-HB-1-2025'], p.stdout
+    assert '3 bills, 1 flagged' in p.stdout, p.stdout
+    table['bills']['XX-HB-9-2025'] = {'rung': None, 'why': 'x', 'flag': ''}; json.dump(table, open(f'{t}/t.json', 'w'))
+    q = run('bill_table.py', 'brief', f'{t}/t.json', '--store', f'{t}/store', '--texts', f'{t}/texts', ok=False)
+    assert q.returncode == 2 and 'NO INSTRUMENT FILE' in q.stdout, q.stdout
+
+
+@check
+def run_state_until_by_name_stops_there_and_status_reports_from_the_files(t):
+    """`--until plan` prints steps 1 and 2 and no more; an unknown step is refused; `--status` counts what is on disk."""
+    S = f'{t}/stage5'; os.makedirs(f'{S}/batches'); os.makedirs(f'{S}/record-codes'); os.makedirs(f'{S}/search-plan-xx')
+    open(f'{S}/batches/xx-ids.txt', 'w').write('p1\np2\np3\n')
+    for p in ('p1', 'p2'): open(f'{S}/record-codes/{p}.json', 'w').write('{}')
+    open(f'{S}/search-plan-xx/search.tsv', 'w').write('id\np3\n'); open(f'{S}/search-plan-xx/recode-ids.txt', 'w').write('p3\n')
+    json.dump({'bills': {'B1': {'rung': 3, 'flag': 'open?'}, 'B2': {'rung': 4, 'flag': ''}}}, open(f'{S}/bill-table-xx.json', 'w'))
+    prof = f'{t}/profile.json'
+    json.dump({'topic_key': 'tp', 'label': 'tp', 'research': t, 'stage5': S, 'control_groups': ['5,2:5']}, open(prof, 'w'))
+    a = run('run_state.py', '--profile', prof, '--state', 'xx', '--print', '--until', 'plan')
+    assert '# step 1: record' in a.stdout and '# step 2: plan' in a.stdout and '# step 3' not in a.stdout, a.stdout
+    assert run('run_state.py', '--profile', prof, '--state', 'xx', '--print', '--until', 'bogus', ok=False).returncode != 0
+    st = run('run_state.py', '--profile', prof, '--state', 'xx', '--status').stdout
+    assert '3 people in scope; record codes 2, second-pass codes 0' in st and 'search 1' in st and 'second pass 1' in st and '1 open flag(s)' in st, st
+
 
 fails = 0
 with tempfile.TemporaryDirectory() as root:
