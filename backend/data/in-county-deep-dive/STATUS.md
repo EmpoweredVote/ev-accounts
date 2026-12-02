@@ -102,6 +102,36 @@ The tightened matcher (everyone in the county counts as "someone else") removed 
 the 274 published. What is left (~1,490, mostly council 581 and commissioners 202) is not on the counties' sites; the next
 source would have to be outside them (campaign sites, local newspapers — check licensing first).
 
+**Pass 3 (CC_0576, applied 2026-12-02): +3, all Elkhart.** The question this pass asked was the one CC_0575 did not:
+CC_0575 took the only four portraits the three CC_0574 counties publish on **their own websites**, and that was never a
+claim about the rest of the web. Twelve off-county hosts were checked for the remaining 66 people. Two paid:
+`sheriff.elkhartcounty.com` — the Sheriff's Office runs its own site on its **own host**, and its "Meet Our Team" page
+carried Sheriff Jeff Siegel and Sheriff-elect Michael D Culp — and `www.in.gov/ipac`, which carried Prosecutor Vicki E.
+Becker. 🔴 Becker's **own office site publishes no portrait at all**, so the statewide directory was the only source;
+do not assume an officeholder's own office outranks the association directory.
+- 🔴 **A SEPARATE OFFICE HOST IS A SEPARATE SWEEP.** The thing that made this pass yield anything is that a county
+  department can live on a domain the county crawl never visits. `in.gov/sheriffs` is the index that names them for all
+  92 counties; it is how both sheriff hosts here were found. ▶ Run it before calling a sheriff photo absent.
+- ⚠ **THE HOST REFUSED PYTHON AND SERVED CURL** — the inverse of the case in CLAUDE.md. `sheriff.elkhartcounty.com`
+  answered **403 to python-requests carrying the complete browser header set and 200 to curl carrying the same
+  headers**: a TLS-fingerprint judgement, not a header one. Do not re-derive this by changing headers that were never
+  wrong.
+- ⚠ The upscale factor must be measured on the **cropped** pixels. `600 / source_width` read 1.2x for two landscape
+  sources whose true figure is 1.88x, because the 4:5 crop throws the sides away first.
+- Checked and empty: elkhartcountyprosecutor.com · starkecountysheriff.com (redirects to the county site; gallery is
+  buildings, K-9s and a group shot) · **scso-in.org (Switzerland County Sheriff) is DOWN** — HTTP 500 "Composer
+  dependencies require PHP >= 8.3.0", and the Internet Archive's copy caught a bot-challenge page, not content; worth
+  re-testing later · in.gov/prosecutors (boilerplate) · IPAC Starke (no image) · starke.in.gov roster (no `img` element
+  at all) · elkhartcounty.com council page (one 2022 **group** photo) · ballotpedia.org (no article at this tier — even
+  the Elkhart County Prosecutor is a 404) · elkhartgop.com/team2 (empty) · the auditors', clerks', recorders',
+  treasurers' and commissioners' associations (none publishes a photo directory).
+- **63 of the 66 still have nothing**, overwhelmingly council members, recorders, assessors, surveyors and treasurers —
+  offices that publish a name and a phone number and no photograph anywhere. Two **sitting sheriffs** are among them:
+  Starke publishes only group and building shots, and Switzerland's sheriff site is broken.
+- ▶ **A correction found on the way, not acted on:** IPAC still lists Switzerland County's prosecutor as Monica
+  Hensley. The office's own staff page names **Ryan Marshall**, which is what we hold — our row is right and the state
+  directory is stale.
+
 ## Duplicate-people fixes (CC_0549, applied 2026-11-29)
 
 `check:duplicate-people` failed on the first master run after #1633: 21 new name pairs, all involving rows this deep dive
