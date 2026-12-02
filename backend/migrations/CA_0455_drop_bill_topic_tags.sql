@@ -22,6 +22,7 @@
 -- ROLLBACK: one-way. The table could only be restored from a backup; its content lives on in bill_subject_tags.
 -- MERGE ORDER: merge the code change (this PR) before or with applying this. The code no longer touches the table.
 -- Slot: CA_0455, reserved from the allocator. Idempotent.
+-- APPLIED to prod 2026-12-02 (dry-run clean first; applied by the owner with psql).
 
 BEGIN;
 
