@@ -21,9 +21,10 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import type { CandidateFile, CountyCandidates } from './types.js';
-import { listCounties, listPlacesInCounty, attachCoordinates, assignToCounties, type QueryFn, type AssignResult } from './locate.js';
+import { listCounties, listPlacesInCounty, countyBoundingBox, attachCoordinates, assignToCounties, type QueryFn, type AssignResult, type CountyBox } from './locate.js';
+import { geosearchCounty, type GeosearchOptions } from './geosearch.js';
 import { confirmByCaption, type PlaceNames, type CaptionResult } from './caption.js';
-import { sweepCategories, countyCategoryRoots, type SweepOptions } from './sweep.js';
+import { sweepCategories, countyCategoryRoots, placeCategoryRoots, type SweepOptions } from './sweep.js';
 import { filterCandidates } from './filter.js';
 import { rankCandidates, PAGE_SIZE } from './rank.js';
 import { renderSourceFrame } from './render.js';
@@ -76,6 +77,8 @@ export interface BuildDeps {
   assign?: (files: CandidateFile[], stateFips: string, query: QueryFn) => Promise<AssignResult>;
   /** Download and write the review frame. Injected in tests; defaults to a real fetch. */
   render?: (file: CandidateFile, outPath: string) => Promise<unknown>;
+  /** Ask Commons what is geotagged inside the county's box. Injected in tests. */
+  geosearch?: (box: CountyBox, opts?: GeosearchOptions) => Promise<CandidateFile[]>;
   /** Read a confirming page's text for the caption lane. Injected in tests. */
   fetchText?: (url: string) => Promise<string>;
 }
@@ -102,6 +105,19 @@ export interface CountyFile extends CountyCandidates {
   otherCounty: number;
   unlocated: number;
   outside: number;
+  /**
+   * 🔴 WHICH RECALL LANES PRODUCED THIS ROW. The lanes were added at different times and
+   * PIPELINE_VERSION was deliberately NOT bumped when the coordinate lane landed (2026-12-02),
+   * because re-sweeping a county can push a photograph the operator already chose off its
+   * shortlist. So Indiana holds counties swept by one lane beside counties swept by three, and
+   * without this field nothing in the data says which — a county with two candidates would read
+   * as a county with little to offer rather than as a county nobody has finished searching.
+   */
+  lanes: string[];
+  /** Bounding-box cells the coordinate lane asked Commons about. 0 means it did not run. */
+  geosearchCells: number;
+  /** Place photographs the coordinate lane returned, after survey and orbital imagery. */
+  geosearchKept: number;
 }
 
 /** 'Category:Bombay Hook, Delaware' -> 'Bombay Hook'. Recall only, never evidence on its own. */
@@ -156,6 +172,7 @@ export async function buildStateCandidates(stateUsps: string, outDir: string, de
   const attach = deps.attach ?? ((f: CandidateFile[]) => attachCoordinates(f));
   const assign = deps.assign ?? assignToCounties;
   const render = deps.render ?? defaultRender;
+  const geosearch = deps.geosearch ?? geosearchCounty;
 
   const imgDir = path.join(outDir, 'img');
   fs.mkdirSync(imgDir, { recursive: true });
@@ -178,6 +195,7 @@ export async function buildStateCandidates(stateUsps: string, outDir: string, de
       allCandidates: [], unlocatedFiles: [], pipelineVersion: PIPELINE_VERSION,
       filesSwept: 0, categoriesFound: 0, categoryErrors: 0,
       otherCounty: 0, unlocated: 0, outside: 0,
+      lanes: [], geosearchCells: 0, geosearchKept: 0,
     };
 
     // 🔴 A STALL MUST NAME ITSELF. This loop used to print nothing per county, and the CLI
@@ -195,16 +213,43 @@ export async function buildStateCandidates(stateUsps: string, outDir: string, de
 
     try {
       const errored: string[] = [];
-      // No county-seat source exists yet, so the seat is null and the seat's photographs
-      // are reached through the county category's subcategories instead.
-      phase('walking categories');
-      const swept = await sweep(countyCategoryRoots(county.name, stateName, null), {
+      // The county's own places are swept as roots in their own right, because they are not
+      // reliably subcategories of the county -- see placeCategoryRoots. `seatName` stays null:
+      // the seat is one of these places, so naming it separately would add nothing.
+      const { places: sweepPlaces } = await listPlacesInCounty(stateFips, county.geoid, deps.query);
+      const roots = [...countyCategoryRoots(county.name, stateName, null), ...placeCategoryRoots(sweepPlaces, stateName)];
+      phase(`walking ${roots.length} category root(s), ${sweepPlaces.length} of them places`);
+      const swept = await sweep(roots, {
         onError: (cat, e) => {
           errored.push(cat);
           process.stderr.write(`  ! ${county.geoid} ${cat}: ${(e as Error).message}\n`);
         },
         onStats: (s) => { row.categoriesFound = s.categories; },
       });
+      row.lanes = ['category', ...(sweepPlaces.length ? ['places'] : [])];
+
+      // Stage 1b: ask Commons by COORDINATE. A photograph nobody filed under the county is
+      // invisible to the category walk however good it is -- see geosearch.ts for the measurement.
+      // Geometry still arbitrates: these files go through assignToCounties like any others.
+      const box = await countyBoundingBox(stateFips, county.geoid, deps.query);
+      let geo: CandidateFile[] = [];
+      if (box) {
+        phase('coordinate search');
+        geo = await geosearch(box, {
+          onError: (cell, e) => {
+            errored.push(`geosearch ${cell}`);
+            process.stderr.write(`  ! ${county.geoid} geosearch ${cell}: ${(e as Error).message}
+`);
+          },
+          onStats: (s) => { row.geosearchCells = s.cells; row.geosearchKept = s.kept; },
+        });
+        row.lanes.push('geosearch');
+      }
+      // 🔴 A county with no box was NOT searched by coordinate, and `lanes` says so rather than
+      // leaving the row indistinguishable from one the lane found nothing in.
+      const seenTitles = new Set(swept.map((f) => f.title));
+      for (const f of geo) if (!seenTitles.has(f.title)) { seenTitles.add(f.title); swept.push(f); }
+
       row.filesSwept = swept.length;
       row.categoryErrors = errored.length;
 

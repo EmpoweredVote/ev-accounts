@@ -142,6 +142,32 @@ export async function listCounties(stateFips: string, query: QueryFn): Promise<A
   return rows.map((r) => ({ geoid: String(r.geo_id), name: String(r.name) }));
 }
 
+/**
+ * The county's own bounding box, for the coordinate lane.
+ *
+ * 🔴 RETURNED AS NULL ONLY WHEN THE COUNTY IS ABSENT, NEVER WHEN IT IS MERELY EMPTY. A county we
+ * cannot box is a county the coordinate lane cannot search, and that must read as "not searched",
+ * not as "searched and found nothing" — the same distinction `swept` exists to keep.
+ */
+const COUNTY_BBOX_SQL = `
+  SELECT ST_YMax(geometry) AS north, ST_YMin(geometry) AS south,
+         ST_XMin(geometry) AS west,  ST_XMax(geometry) AS east
+    FROM essentials.geofence_boundaries
+   WHERE mtfcc = 'G4020' AND state = $1 AND geo_id = $2 AND geometry IS NOT NULL`;
+
+export interface CountyBox { north: number; south: number; west: number; east: number }
+
+export async function countyBoundingBox(
+  stateFips: string, geoid: string, query: QueryFn,
+): Promise<CountyBox | null> {
+  const rows = await query(COUNTY_BBOX_SQL, [stateFips, geoid]);
+  const r = rows[0];
+  if (!r) return null;
+  const box = { north: Number(r.north), south: Number(r.south), west: Number(r.west), east: Number(r.east) };
+  if (![box.north, box.south, box.west, box.east].every(Number.isFinite)) return null;
+  return box;
+}
+
 export interface AssignResult {
   located: Map<string, CandidateFile[]>;
   unlocated: CandidateFile[];
