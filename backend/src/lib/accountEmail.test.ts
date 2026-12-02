@@ -1,8 +1,8 @@
 import { describe, it, expect, vi, beforeEach } from 'vitest';
 
-const h = vi.hoisted(() => ({ env: { WORKOS_API_KEY: 'sk_test' } as Record<string, string>, getUserById: vi.fn() }));
+const h = vi.hoisted(() => ({ env: { WORKOS_API_KEY: 'sk_test' } as Record<string, string>, getEmail: vi.fn() }));
 vi.mock('./env.js', () => ({ env: h.env }));
-vi.mock('./supabase.js', () => ({ supabaseAdmin: { auth: { admin: { getUserById: h.getUserById } } } }));
+vi.mock('./authService.js', () => ({ getSupabaseEmailById: h.getEmail }));
 
 import { resolveShownEmail, isPlaceholderEmail, getAccountEmail } from './accountEmail.js';
 
@@ -38,9 +38,9 @@ describe('getAccountEmail', () => {
     workosReturns('w@example.org');
     expect(await getAccountEmail('u1')).toBe('w@example.org');
     workosReturns(null);
-    h.getUserById.mockResolvedValue({ data: { user: { email: 's@example.org' } } });
+    h.getEmail.mockResolvedValue('s@example.org');
     expect(await getAccountEmail('u1')).toBe('s@example.org');
-    h.getUserById.mockResolvedValue({ data: { user: { email: 'abc@signup-placeholder.invalid' } } });
+    h.getEmail.mockResolvedValue('abc@signup-placeholder.invalid');
     expect(await getAccountEmail('u1')).toBeNull();
   });
 });

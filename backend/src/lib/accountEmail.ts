@@ -7,7 +7,7 @@
  * one. Never throws; returns null when neither knows.
  */
 import { env } from './env.js';
-import { supabaseAdmin } from './supabase.js';
+import { getSupabaseEmailById } from './authService.js';
 
 const WORKOS_API = 'https://api.workos.com';
 
@@ -37,14 +37,8 @@ export function isPlaceholderEmail(email: string | null | undefined): boolean {
 export async function getAccountEmail(userId: string): Promise<string | null> {
   const fromWorkos = await getWorkosEmail(userId);
   if (fromWorkos) return fromWorkos;
-  try {
-    const { data } = await supabaseAdmin.auth.admin.getUserById(userId);
-    const e = data?.user?.email ?? null;
-    return e && !isPlaceholderEmail(e) ? e : null;
-  } catch (err) {
-    console.error('[accountEmail] Supabase lookup failed:', err);
-    return null;
-  }
+  const e = await getSupabaseEmailById(userId);
+  return e && !isPlaceholderEmail(e) ? e : null;
 }
 
 /**
