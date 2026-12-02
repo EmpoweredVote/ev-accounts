@@ -61,12 +61,51 @@ const CONTAINS_SQL = `
 
 export interface AttachOptions { api?: ApiFn }
 
-/** Fill in lat/lon from Commons, 50 titles per request. */
+/**
+ * The MediaWiki API's cap on a `titles=` list is **50 titles**, and that is the number this
+ * batching used. But the request is a GET, so the OTHER cap — the server's URL length, ~8 KB —
+ * binds first whenever the titles are long, and nothing here was counting bytes.
+ *
+ * 🔴 MEASURED, NOT INFERRED (2026-12-01, against Commons itself, using real swept titles):
+ *     50 LONGEST  titles -> URL 14,865 chars -> HTTP 414 URI Too Long
+ *     50 shortest titles -> URL  1,234 chars -> HTTP 200
+ * Indiana's titles average 70 characters but run to 244, so an ordinary batch of 50 is ~4 KB and
+ * fine, while a batch that happens to collect long ones is ~15 KB and fails.
+ *
+ * 🔴 AND IT FAILED THE WHOLE COUNTY, DETERMINISTICALLY. A 414 is not retryable, but the client
+ * retried it four times and then threw, so Allen County (128 files) and Posey County (307) died
+ * at exactly the same file count on every single run — which reads like a hang, not a bug.
+ * They were the two counties that never completed across four sweeps of Indiana.
+ *
+ * ⚠ This is national, not an Indiana quirk: any county whose photographs have long filenames hits
+ * it, and the failure mode is a county silently missing from the state's candidates.
+ */
+const MAX_TITLES_PER_REQUEST = 50;
+/** Encoded budget for the `titles=` value alone, well under the ~8 KB whole-URL cap. */
+const MAX_TITLES_ENCODED_CHARS = 5000;
+
+/** Split titles into batches that respect BOTH the API's 50-title cap and the URL length cap. */
+export function batchTitles(files: CandidateFile[]): CandidateFile[][] {
+  const out: CandidateFile[][] = [];
+  let cur: CandidateFile[] = [];
+  let encoded = 0;
+  for (const f of files) {
+    // +3 for the encoded '|' separator.
+    const cost = encodeURIComponent(f.title).length + 3;
+    const wouldOverflow = cur.length >= MAX_TITLES_PER_REQUEST || (cur.length > 0 && encoded + cost > MAX_TITLES_ENCODED_CHARS);
+    if (wouldOverflow) { out.push(cur); cur = []; encoded = 0; }
+    cur.push(f);
+    encoded += cost;
+  }
+  if (cur.length) out.push(cur);
+  return out;
+}
+
+/** Fill in lat/lon from Commons, batched to respect the title cap AND the URL length cap. */
 export async function attachCoordinates(files: CandidateFile[], opts: AttachOptions = {}): Promise<CandidateFile[]> {
   const api = opts.api ?? commonsApi;
   const coords = new Map<string, { lat: number; lon: number }>();
-  for (let i = 0; i < files.length; i += 50) {
-    const batch = files.slice(i, i + 50);
+  for (const batch of batchTitles(files)) {
     const d = (await api({ action: 'query', titles: batch.map((f) => f.title).join('|'), prop: 'coordinates', coprimary: 'all', colimit: 500 })) as
       { query?: { pages?: Array<{ title: string; coordinates?: Array<{ lat?: number; lon?: number }> }> } };
     for (const p of d.query?.pages ?? []) {
