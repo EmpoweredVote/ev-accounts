@@ -2,7 +2,7 @@
 run_setup.py --unit federal runs them in order; each also runs alone.
 
 usage: python3 -I scripts/stage5/federal_setup.py remaining --roster <topic roster.tsv> --done <db:ro json> --out-roster <tsv> --out-ids <file>
-       python3 -I scripts/stage5/federal_setup.py split --ids <file> --topic <key> --store <source-store dir> --out <dir>
+       python3 -I scripts/stage5/federal_setup.py split --ids <file> --topic <key> --season <N> --store <source-store dir> --out <dir>
        python3 -I scripts/stage5/federal_setup.py bills --ids <file> --topic <key> --store <source-store dir> --out <bills.json>
 
 remaining  the roster's level-federal rows whose politician has no Season 3 outcome yet. --done is the output of
@@ -11,13 +11,15 @@ remaining  the roster's level-federal rows whose politician has no Season 3 outc
            finish: 25 executive officials and 27 "Candidate for U.S. Senate — <State>" seats): congress (a seat in
            the House or Senate, a delegate or the resident commissioner), executive, candidate office.
 split      the people in --ids by what the source store holds for the topic: record-ids.txt (findings, no search
-           logged), norecord-ids.txt (no finding, no search), searched-ids.txt (a search already logged).
+           logged), norecord-ids.txt (no finding, no search), searched-ids.txt (a search already logged for this topic
+           in this season: searched.py's rule; another topic's or an earlier season's search does not count).
 bills      every US- instrument in those people's findings on the topic, sorted, as a JSON list (stage5_prompts.py
            bill-table --bills). Exit 2, writing nothing, when the store holds no instruments/federal/<id>.json for one.
 """
 import csv, json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir
 from _args import opt, positional
+from searched import searched
 
 USAGE = 'federal_setup.py remaining|split|bills … (see the file header)'
 
@@ -59,10 +61,11 @@ def ids(): return open(opt('--ids', required=True, usage=USAGE)).read().split()
 
 def split():
     store, topic, out = opt('--store', required=True, usage=USAGE), opt('--topic', required=True, usage=USAGE), opt('--out', required=True, usage=USAGE)
+    season = opt('--season', required=True, usage=USAGE)
     got = {'record': [], 'norecord': [], 'searched': []}
     for p in ids():
         d = findings(store, p)
-        if any(topic in json.dumps(s) for s in d.get('searches', [])): got['searched'].append(p)
+        if searched(store, p, topic, season): got['searched'].append(p)
         elif any(topic in (f.get('topic_keys') or []) for f in d.get('findings', [])): got['record'].append(p)
         else: got['norecord'].append(p)
     os.makedirs(out, exist_ok=True)
