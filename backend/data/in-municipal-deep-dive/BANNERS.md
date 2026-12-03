@@ -22,33 +22,50 @@ banner system and is not.
 landmarks. Real licensed photos only — CC0 / CC BY / CC BY-SA / PD, Wikimedia Commons preferred. The
 `banner-design` skill is the WRONG tool here.
 
-## The measurement (2026-12-02)
+## The measurement — CORRECTED 2026-12-02
 
-Counted against the 28 seeded Indiana places in `seeding-queue.json`:
+🔴 **THE FIRST NUMBER IN THIS FILE WAS WRONG, AND THE OPERATOR CAUGHT IT FROM MEMORY.** It said
+"1 of 28". The operator replied that Bloomington is an alpha city and he could see its banner in his
+mind's eye, then pulled it up in Essentials. He was right. The corrected measurement, taken by
+CALLING the registry's own `getBuildingImages()` instead of parsing its source:
 
 | | |
 |---|---|
-| seeded Indiana places | **28** |
-| with a **city** banner | **1** — Fort Wayne |
-| without | **27**, covering **2,295,145 people** |
-| Indiana **county** banners | **92 — all of them** |
+| Indiana municipalities we hold | **30** (production, `essentials.governments`, state IN, 7-char geo_id) |
+| with a **city** banner | **3** — Bloomington, Gary, Fort Wayne |
+| falling back | **27**, to the **state** image `states/IN-v2.jpg` |
 
-⚠ **THE GAP IS A QUALITY GAP, NOT A BLANK PAGE, AND SAYING OTHERWISE WOULD BE WRONG.** Every Indiana
-county has a banner, so a city with no entry of its own still renders its county's image. Measured on
-the live site: the Fishers page shows **Hamilton County's** banner (`counties/hamilton-county-in.jpg`,
-"Downtown Atlanta Indiana") above the heading "Fishers, IN". A reader is not looking at a hole; they
-are looking at a picture of somewhere else in the county.
+### Three separate defects produced "1 of 28", and each is worth keeping
 
-⚠ **Indianapolis is covered and is NOT one of the 27 in the way the list implies.** It is held as the
-consolidated city-county at `18097`, which has a county banner (`counties/marion-county-in.jpg`). It
-appears in the missing-city list because the list is keyed on city slugs — the same shape as trap 3
-in `PROGRAM.md`. It wants a city banner no more urgently than any other county seat.
+1. 🔴🔴 **THE EXTRACTOR REQUIRED QUOTED KEYS, AND THE REGISTRY MIXES BOTH STYLES.** `'fort wayne':`
+   is quoted; `bloomington:` and `gary:` are **bare**. The regex dropped every bare key silently.
+2. 🔴🔴 **AND THE POSITIVE CONTROL PASSED FOR THE WRONG REASON.** The control was "Fort Wayne
+   matched, so the matcher works" — but Fort Wayne is a QUOTED key, the only kind the regex could
+   ever see. The control was **uniform in the exact property the detector depended on**, so it
+   proved the matcher could read quoted keys and nothing more, while a whole class walked through.
+   This is the `check-portrait-framing.mjs` failure in a different language: two fixtures that were
+   both the wrong colour. ▶ **List what your control holds constant, and vary that.** The probe now
+   controls on a bare key, a quoted key with a space, AND a city that must NOT resolve.
+3. ⚠ **THE UNIVERSE WAS WRONG TOO.** The count ran over `seeding-queue.json`, which holds **563**
+   units from the September census CSV — and **Bloomington, Ellettsville and Stinesville are not in
+   it at all**. The queue's own `SEEDED` dict names all three, so those three entries had been
+   matching nothing, silently, since the queue was built. Production holds 30 Indiana
+   municipalities; the queue knows about 27 of them plus Indianapolis.
+   ▶ **Take the universe from the DATABASE, not from the census CSV**, whenever the question is
+   "what do we hold".
 
-🟢 **The count was controlled rather than trusted.** 27 of 28 missing is a nearly uniform answer, which
-is the signature of a broken detector. Fort Wayne matching is the built-in positive control — the
-matcher demonstrably can match — and the largest "missing" names were then grepped directly: `carmel`,
-`evansville`, `south bend`, `gary`, `muncie`, `fishers` and `noblesville` return **zero** occurrences
-anywhere in the registry. The gap is real.
+⚠ **THE FALLBACK TIER WAS ALSO REPORTED WRONG.** This file first said an uncovered city renders its
+COUNTY's picture, inferred from seeing Hamilton County's banner on the Fishers page. The module
+actually resolves an uncovered Indiana city to the **state** image. The county banner on that page
+belongs to the county tier, which is rendered separately. Either way the reader sees a generic
+image rather than their city — but the two claims are not the same claim, and only one is true.
+
+🟢 **STOP PARSING THE REGISTRY; CALL IT.** Three hand-rolled regexes over the source produced three
+different answers (1, 3, 2). The instrument was the problem. `getBuildingImages(city, state, countyGeoId)`
+is exported and answers the real question. The probe lives at
+`scratchpad/banner-probe.mjs` in this session; it needs one patch to run under plain node, because
+`buildingImages.js` imports `./localityLabel` without an extension and Vite resolves that while node
+does not.
 
 ## 🔴 The crop is the hard part, and it is why this needs a tool
 
@@ -119,6 +136,7 @@ better served by a city-published photo with a licence that has to be read rathe
 
 ## Where to start
 
-Not with the two cities that prompted the question. **Start with the largest gaps that are real
-cities** — Evansville, South Bend, Carmel, Hammond — because the work is per-city and the readership
+Not with the two cities that prompted the question. **Start with the largest real gaps** —
+Indianapolis is covered at county level, and Gary, Bloomington and Fort Wayne are already done, so
+the top of the list is **Evansville, South Bend, Carmel, Hammond** — because the work is per-city and the readership
 is proportional to population. Fishers and Noblesville are 3rd and 7th on that list.

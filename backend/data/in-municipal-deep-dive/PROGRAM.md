@@ -202,10 +202,12 @@ migration that touches offices, terms or politicians.
 | Migrations | `CC_0577` Fishers · `CC_0578` Fishers headshots · `CC_0579` Noblesville · `CC_0580` Noblesville headshots — all applied 2026-12-02 |
 
 🔴 **BANNERS ARE A SEPARATE PROGRAMME AND A SEPARATE REPO — see [`BANNERS.md`](BANNERS.md).**
-Measured 2026-12-02: of the 28 seeded Indiana places, **1 has a city banner** (Fort Wayne) and 27 do
-not, covering 2.3m people. ⚠ That is a QUALITY gap, not a blank page — all 92 Indiana counties have
-banners, so a city with no entry renders its county's picture instead (Fishers currently shows
-Hamilton County's). ▶ Do it **after a context clear**, start with the largest real cities rather than
+Measured 2026-12-02, **corrected after the operator caught the first number from memory**: of the
+**30** Indiana municipalities we hold, **3 have a city banner** (Bloomington, Gary, Fort Wayne)
+and 27 fall back to the **state** image. ⚠ A QUALITY gap, not a blank page. 🔴 The first count said
+"1 of 28" because its extractor required QUOTED registry keys while two entries are written bare,
+and its positive control was itself a quoted key — uniform in the property the detector depended
+on. It also took its universe from `seeding-queue.json`, which does not contain Bloomington at all. ▶ Do it **after a context clear**, start with the largest real cities rather than
 with Fishers and Noblesville, and present candidates in an artifact the operator can **adjust the crop
 in** — the desktop slice is only the middle 52.5% of the asset, which is how a broken banner shipped
 before.
