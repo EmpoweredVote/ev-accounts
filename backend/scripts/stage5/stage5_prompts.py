@@ -96,6 +96,8 @@ def write_jobs(path, rows):
 
 def role(r):
     name = STATES.get(r['state'].upper(), r['state'].upper()); sc = r.get('scope') or 'sitting'
+    if r['level'] == 'federal' and not r['state'].strip():  # the executive branch (cabinet, VP) has no state: say the office
+        return (r.get('office') or '').strip() or 'sitting federal executive-branch official'
     if r['level'] == 'federal':
         return {'sitting': f'sitting member of Congress from {name}', 'both': f'sitting member of Congress from {name}, and a candidate',
                 'candidate': f'candidate for Congress (or another federal office) in {name}'}.get(sc, sc)
@@ -139,7 +141,7 @@ def search_briefs():
                 elif f.get('kind') == 'own-words': on.add(f"- own words already saved: {f.get('url')} ({f.get('date')})")
         text = fill(T, {
             'TOPIC_KEY': topic, 'DATE': today(), 'FORBIDDEN_FOLDERS': f'any folder under {os.path.dirname(prof["research"].rstrip("/"))} (and any other research folder)',
-            'PERSON_LINE': f'{r["full_name"]} — {role(r)}, {r["state"].upper()} (politician_id {p}). Make sure every source is about this person, not someone with the same name.',
+            'PERSON_LINE': f'{r["full_name"]} — {role(r)}{", " + r["state"].upper() if r["state"].strip() else ""} (politician_id {p}). Make sure every source is about this person, not someone with the same name.',
             'TOPIC_QUESTION': cfg['question'],
             'SUBJECT_LIST': '\n'.join(f'- {x}' for x in (local if r['level'] == 'local' and local else srch['subjects'])),
             'ON_FILE': ('\n'.join(sorted(on)) or '- nothing on file yet') + ('\n\n' + note if note else ''),
