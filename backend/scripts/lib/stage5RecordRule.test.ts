@@ -224,6 +224,19 @@ describe('wordsFor', () => {
   });
 });
 
+describe('billName — federal ids as Congress prints them (2026-12-02)', () => {
+  // The first federal record-script run wrote "HR 1674" and "HJRES 44". The stance gate read neither as a bill
+  // (273 record-no-instrument in gun-policy federal-06-finish) and the ingest check read "HJRES 44" as a bare
+  // "HJRES". A state id keeps its spelling.
+  it.each([
+    ['US-HR-1674-2025', 'H.R. 1674 (2025)'],
+    ['US-S-65-2025', 'S. 65 (2025)'],
+    ['US-HJRES-44-2023', 'H.J.Res. 44 (2023)'],
+    ['US-SJRES-20-2023', 'S.J.Res. 20 (2023)'],
+    ['CA-AB-1127-2025', 'AB 1127 (2025)'],
+  ])('%s -> %s', (id, want) => expect(billName(id)).toBe(want));
+});
+
 describe('the standing check', () => {
   const s = (o: string, v?: number) => ({ outcome: o, value: v });
   const scripts: Record<string, ReturnType<typeof s>> = { a: s('seated', 5), b: s('seated', 2), c: s('doesnt-fit') };

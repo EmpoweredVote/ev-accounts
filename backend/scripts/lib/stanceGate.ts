@@ -163,6 +163,9 @@ const INSTRUMENT_IDENTIFIER_PATTERNS: RegExp[] = [
   /\bH\.?\s?R\.?\s?\d+\b/,
   /\bH\.?\s?(?:J\.?\s?|Con\.?\s?)?Res\.?\s?\d+\b/i,
   /\bS\.?J\.?\s?Res\.?\s?\d+\b/,
+  // Congress.gov's own id spelling, undotted: "SJRES 20" (2026-12-02, gun-policy federal-06-finish). "HJRES 44" is
+  // read by the case-insensitive H pattern above. Both fold to "sjres20" / "hjres44", as storeIdToken does.
+  /\bSJRES\s?\d+\b/,
   // Asymmetric on purpose: unlike HB/SB/HR above, the hyphen sits AFTER the optional periods ("A.B.-123"
   // as well as "AB-123"), because NAMES_INSTRUMENT's own AB form pairs the hyphen with the digits, not
   // with a period a reasoning-writer might also add — canonicalization strips both, so the extra
@@ -183,7 +186,8 @@ const INSTRUMENT_IDENTIFIER_PATTERNS: RegExp[] = [
   /\b(?:House|Senate) (?:Joint|Concurrent) Resolution \d{1,4}\b/,
   // Michigan names joint resolutions by letter: "HJR B" (reasoning), "HJRB" (LegiScan), "House Joint
   // Resolution B" (the official heading); canonicalizeInstrumentId folds all three to "hjrb" (2026-10-30).
-  /\b[HS]JR\s?[A-Z]{1,2}\b/,
+  // Never the "ES" of a federal "HJRES 44" / "SJRES 20": that read a bare "HJRES" as a bill nobody holds (2026-12-02).
+  /\b[HS]JR(?!ES\b)\s?[A-Z]{1,2}\b/,
   /\b(?:House|Senate) Joint Resolution [A-Z]{1,2}\b/,
   // Georgia Senate Resolutions (2026-10-31): "SR 838" (reasoning), "SR838" (LegiScan), "Senate Resolution 838"
   // (official heading); canonicalizeInstrumentId folds all three to "sr838". Case-sensitive: "Sr." never matches.

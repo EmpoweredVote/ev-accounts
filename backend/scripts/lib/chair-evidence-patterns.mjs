@@ -161,8 +161,17 @@
 //   · `HJR` / `SJR` / `HCR` / `SCR` + number, undotted.
 // Refused: `H.B. Fuller` and `S.C.R. Smith` (no number), `H. Smith`. stanceGate's INSTRUMENT_IDENTIFIER_PATTERNS
 // already had all three forms, so nothing needs copying there.
+// ⚠ TWELFTH WIDENING (2026-12-02, gun-policy federal Stage 5). The record script's first federal run wrote
+// `HR 1674 (2025)` and `HJRES 44 (2023)`, and this pattern saw neither (`\bH\.R\.` needs the dots), so 273 rows of
+// federal-06-finish failed record-no-instrument and were respelled by hand. It also never saw the dotted
+// `H.J.Res. 44` at all. billName now writes the dotted form; this is the safety net for a coder who writes it bare.
+// Three additions, all identifier-bearing — a number is required in each:
+//   · `HR <n>`, undotted (`\bHR\s?\d`). Refused: "the HR department".
+//   · `H.J.Res. <n>` / `H. J. RES. <n>` / `HJRES <n>`, and the same for `S.J.Res.`.
+// The Michigan letter form `HJR B` no longer reads the `ES` of `HJRES` as a letter, so a bare `HJRES` with no
+// number is refused. stanceGate's INSTRUMENT_IDENTIFIER_PATTERNS takes the same two changes.
 export const NAMES_INSTRUMENT =
-  /(\bHB\s?\d|\bSB\s?\d|\b(?:House|Senate) Bill \d{1,4}\b|\bS\.L\. 20\d{2}-\d{1,4}\b|\bH\.R\.|\bS\.J\.Res|\bAB-?\s?\d|\bLD\s?\d|\bSJR\s?\d|\b[HS]JR\s?[A-Z]{1,2}\b|\b(?:House|Senate) Joint Resolution [A-Z]{1,2}\b|\bSR\s?\d{1,4}\b|\bSenate Resolution \d{1,4}\b|\bAct\b|\bOrdinance\b|[Vv]oted (YES|Yes|NO|No|Yea|YEA|Nay|NAY|AYE|Aye)|[Rr]oll [Cc]all|Chapter \d|Resolution No\.|Ordinance No\.|referrals? (approved|adopted|considered)|recorded roll call|Measure \d+\.\d+|\bO-\d{4,5}\b|\bR-\d{5,6}\b|\bProposition [A-Z0-9]{1,3}\b|Commissioners Court (approved|adopted|voted)|(?<![A-Za-z]\.)\bS\.\s?\d{1,4}\b|\bBan of (?:19|20)\d{2}\b|\bR-\d{1,4}-\d{2}\b|\b(?:Senate|House) File (?:No\. )?\d{1,4}\b|\b[SH]F\s?\d{1,4}\b|\bH\.\d{3,5}\b|(?<![A-Za-z]\.)\b[HS] \d{2,4}\b|\bBill (?:No\.\s?|#)\d{6}\b|\bExecutive Order (?:No\.\s?)?\d{1,4}-\d{2}\b|\b[HS]\.\s?B\.\s?(?:No\.\s?)?\d{1,4}\b|\b[HS]\.\s?[JC]\.\s?R\.\s?(?:No\.\s?)?\d{1,4}\b|\b[HS][JC]R\s?\d{1,4}\b)/;
+  /(\bHB\s?\d|\bSB\s?\d|\b(?:House|Senate) Bill \d{1,4}\b|\bS\.L\. 20\d{2}-\d{1,4}\b|\bH\.R\.|\bS\.J\.Res|\bAB-?\s?\d|\bLD\s?\d|\bSJR\s?\d|\b[HS]JR(?!ES\b)\s?[A-Z]{1,2}\b|\bHR\s?\d|\b[HS]\.?\s?J\.?\s?(?:Res|RES)\.?\s?\d|\b(?:House|Senate) Joint Resolution [A-Z]{1,2}\b|\bSR\s?\d{1,4}\b|\bSenate Resolution \d{1,4}\b|\bAct\b|\bOrdinance\b|[Vv]oted (YES|Yes|NO|No|Yea|YEA|Nay|NAY|AYE|Aye)|[Rr]oll [Cc]all|Chapter \d|Resolution No\.|Ordinance No\.|referrals? (approved|adopted|considered)|recorded roll call|Measure \d+\.\d+|\bO-\d{4,5}\b|\bR-\d{5,6}\b|\bProposition [A-Z0-9]{1,3}\b|Commissioners Court (approved|adopted|voted)|(?<![A-Za-z]\.)\bS\.\s?\d{1,4}\b|\bBan of (?:19|20)\d{2}\b|\bR-\d{1,4}-\d{2}\b|\b(?:Senate|House) File (?:No\. )?\d{1,4}\b|\b[SH]F\s?\d{1,4}\b|\bH\.\d{3,5}\b|(?<![A-Za-z]\.)\b[HS] \d{2,4}\b|\bBill (?:No\.\s?|#)\d{6}\b|\bExecutive Order (?:No\.\s?)?\d{1,4}-\d{2}\b|\b[HS]\.\s?B\.\s?(?:No\.\s?)?\d{1,4}\b|\b[HS]\.\s?[JC]\.\s?R\.\s?(?:No\.\s?)?\d{1,4}\b|\b[HS][JC]R\s?\d{1,4}\b)/;
 // A source that could carry such an instrument, as opposed to a bio or an aggregator profile.
 export const INSTRUMENT_SRC =
   /(legislature|mgaleg|leginfo|congress\.gov|govtrack|clerk\.house|senate\.gov\/legislative|\/bill|\/legislation|rollcall|roll_call|ordinance|agenda|minutes|\.pdf|capitol|legiscan)/i;
