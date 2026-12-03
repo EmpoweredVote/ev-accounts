@@ -727,6 +727,75 @@ export const PLACE_LOADED_STATES = new Set([
 ]);
 
 /**
+ * PLACE_DISPLAY_NAMES — the voter-facing name for a TIGER place whose own name is
+ * an administrative term of art.
+ *
+ * `essentials.geofence_boundaries.name` holds the Census Bureau's name for the polygon.
+ * For a consolidated city-county that name describes a legal entity, not a place a
+ * person lives in: "Indianapolis city (balance)" means the consolidated government
+ * MINUS the separately incorporated towns inside it (Speedway, Lawrence, Beech Grove,
+ * Southport). Exact, and not what a resident calls where they live. Reported by the
+ * operator 2026-12-02: *"Indianapolis doesn't even pull up properly on Essentials."*
+ *
+ * 🔴 KEYED ON geo_id, NEVER ON A NAME PATTERN. A regex that strips "(balance)",
+ * "unified government" or "city and borough" is a predicate over the SHAPE of a
+ * string, and it will eventually mangle a place legitimately named that way.
+ * Fifteen rows is a lookup table, and a lookup table cannot have a false positive.
+ *
+ * ▶ THE RAW TIGER NAME IS NOT OVERWRITTEN. `geofence_boundaries.name` stays as the
+ * Census wrote it — it is the evidence, and other things key on it. The display name
+ * is a separate claim, made here, at the single point every consumer reads
+ * `place_name` from.
+ *
+ * COMPLETE as measured against production 2026-12-02: of all 13,604 G4110 rows, the
+ * names matching /(balance|government|urban county|city and borough|metropolitan|
+ * consolidated|unified)/ are exactly these 15. Only Indianapolis is inside
+ * PLACE_LOADED_STATES today; the other 14 are latent and become voter-visible the
+ * day AK, GA, KS, KY or TN load places.
+ *
+ * ⚠ Echols, Webster and Greeley read as their COUNTY because no city exists to name:
+ * Statenville (Echols GA) is the unincorporated county seat and never was a city;
+ * Preston and Weston (Webster GA) gave up their charters in 2009; Tribune (Greeley KS)
+ * dissolved into the unified government in 2009, Horace staying out — which is what
+ * that row's "(balance)" excludes. For those three, place_name legitimately equals
+ * county_name. That is a reading of each government's own name, not a transform.
+ */
+export const PLACE_DISPLAY_NAMES: ReadonlyMap<string, string> = new Map([
+  ['0236400', 'Juneau'], // Juneau city and borough
+  ['0270540', 'Sitka'], // Sitka city and borough
+  ['0286380', 'Wrangell'], // Wrangell city and borough
+  ['1303440', 'Athens'], // Athens-Clarke County unified government (balance)
+  ['1304204', 'Augusta'], // Augusta-Richmond County consolidated government (balance)
+  ['1321017', 'Cusseta'], // Cusseta-Chattahoochee County unified government
+  ['1326156', 'Echols County'], // Echols County consolidated government
+  ['1332528', 'Georgetown'], // Georgetown-Quitman County unified government
+  ['1381128', 'Webster County'], // Webster County unified government
+  ['1836003', 'Indianapolis'], // Indianapolis city (balance)
+  ['2028412', 'Greeley County'], // Greeley County unified government (balance)
+  ['2146027', 'Lexington'], // Lexington-Fayette urban county
+  ['2148006', 'Louisville'], // Louisville/Jefferson County metro government (balance)
+  ['4744382', 'Lynchburg'], // Lynchburg, Moore County metropolitan government
+  ['4752006', 'Nashville'], // Nashville-Davidson metropolitan government (balance)
+]);
+
+/**
+ * displayPlaceName — the name a voter should read for a place polygon.
+ *
+ * Returns the curated name when this geo_id has one, and otherwise the TIGER name
+ * unchanged. A row with no geo_id can only fall through to its raw name.
+ */
+export function displayPlaceName(
+  geoId: string | null | undefined,
+  rawName: string | null | undefined,
+): string | null {
+  if (geoId) {
+    const curated = PLACE_DISPLAY_NAMES.get(geoId);
+    if (curated) return curated;
+  }
+  return rawName ?? null;
+}
+
+/**
  * buildLocality — pure gate/shape helper for the Phase 216 `locality` field
  * (LOC-01/02). Mirrors the `tribal_land` precedent's default-then-flip
  * shape, but with a three-state `incorporated` (true/false/null) instead of
@@ -747,7 +816,7 @@ export const PLACE_LOADED_STATES = new Set([
  */
 export function buildLocality(
   state: string | null | undefined,
-  placeRows: Array<{ name?: string | null }>,
+  placeRows: Array<{ geo_id?: string | null; name?: string | null }>,
   countyRow: { name?: string | null; geo_id?: string | null } | null | undefined,
 ): {
   incorporated: boolean | null;
@@ -763,7 +832,13 @@ export function buildLocality(
   }
 
   if (placeRows.length > 0) {
-    return { incorporated: true, place_name: placeRows[0].name ?? null, county_name, county_geoid };
+    const place = placeRows[0];
+    return {
+      incorporated: true,
+      place_name: displayPlaceName(place.geo_id, place.name),
+      county_name,
+      county_geoid,
+    };
   }
 
   return { incorporated: false, place_name: null, county_name, county_geoid };
