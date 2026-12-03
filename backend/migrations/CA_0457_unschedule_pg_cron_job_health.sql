@@ -5,6 +5,8 @@
 -- pg_cron, its failure became an HTTP 500 that only the alarm itself reads.
 --
 -- Created 2026-12-03 with Chris Andrews. Steward slot CA_0457.
+-- APPLIED to prod 2026-12-03 ~20:45 UTC, after ev-jobs-job-health (crn-dc8t6neq1p3s73fijvr0) ran green at 20:41 UTC
+--   (Resend key ok, alert emailed). Post-verify passed: ev-job-health gone, 19 other pg_cron jobs remain.
 --
 -- 🔴 APPLY ONLY AFTER ev-jobs-job-health HAS RUN ONCE, GREEN, ON RENDER. Until then this pg_cron job is the only
 -- thing that starts the alarm. Both running for a day sends at most two copies of the same alert; that is harmless.
