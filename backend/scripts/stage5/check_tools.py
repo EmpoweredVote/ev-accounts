@@ -3331,8 +3331,8 @@ def federal_setup_lists_who_is_left_splits_them_by_the_store_and_lists_their_bil
     st = f'{t}/store'; os.makedirs(f'{st}/findings'); os.makedirs(f'{st}/instruments/federal')
     rec = lambda i, topic='gun-policy': {'kind': 'record', 'instrument_id': i, 'topic_keys': [topic], 'act': 'yea'}
     json.dump({'findings': [rec('US-HR-8-2021'), rec('US-S-9-2025'), rec('US-HR-1-2025', 'voting-rights')], 'searches': []}, open(f'{st}/findings/A.json', 'w'))
-    json.dump({'findings': [rec('US-HR-8-2021')], 'searches': [{'topic': 'gun-policy', 'date': '2026-11-01'}]}, open(f'{st}/findings/C.json', 'w'))
-    run('federal_setup.py', 'split', '--ids', f'{t}/us-ids.txt', '--topic', 'gun-policy', '--store', st, '--out', f'{t}/split')
+    json.dump({'findings': [rec('US-HR-8-2021')], 'searches': [{'topic_key': 'gun-policy', 'season': 3, 'at': '2026-11-01T00:00:00Z'}]}, open(f'{st}/findings/C.json', 'w'))
+    run('federal_setup.py', 'split', '--ids', f'{t}/us-ids.txt', '--topic', 'gun-policy', '--season', '3', '--store', st, '--out', f'{t}/split')
     got = {n: open(f'{t}/split/{n}-ids.txt').read().split() for n in ('record', 'norecord', 'searched')}
     assert got == {'record': ['A'], 'norecord': ['B'], 'searched': ['C']}, got
     json.dump({'id': 'US-HR-8-2021'}, open(f'{st}/instruments/federal/US-HR-8-2021.json', 'w'))
@@ -3414,6 +3414,40 @@ def run_state_searches_everyone_then_codes_once_when_the_topic_has_no_control_gr
     open(f'{t}/ids.txt', 'w').write('p1\n')
     r = run('run_state.py', '--profile', prof, '--state', 'xx', '--print', '--round', 'r1', '--ids', f'{t}/ids.txt').stdout
     assert 'coder-inputs.ts' in r and '--record-only' not in r and f'--codes {S}/codes' in r, r
+
+
+@check
+def search_everyone_skips_people_already_searched_for_the_topic_this_season(t):
+    """The first full federal finish (2026-12-02) found 11 people with a search logged for the topic but no outcome yet;
+    the search-everyone flow briefed them again. A search counts only for this topic AND this season: another topic's
+    search, a Season 2 search, or a search whose words merely name the topic does not."""
+    st = f'{t}/store/findings'; os.makedirs(st)
+    srch = lambda topic, season, subjects=(): {'topic_key': topic, 'season': season, 'subjects': list(subjects), 'places': [], 'found': 0, 'at': '2026-11-01T00:00:00Z', 'by': 'x'}
+    json.dump({'findings': [], 'searches': [srch('tp', 3)]}, open(f'{st}/A.json', 'w'))                       # searched: skip
+    json.dump({'findings': [], 'searches': [srch('tp', 2)]}, open(f'{st}/B.json', 'w'))                       # last season: search
+    json.dump({'findings': [], 'searches': [srch('other', 3, ['tp laws'])]}, open(f'{st}/C.json', 'w'))      # another topic naming it: search
+    json.dump({'findings': [{'kind': 'record', 'topic_keys': ['tp']}], 'searches': []}, open(f'{st}/D.json', 'w'))  # a record, no search: search
+    # F: only an identity check (subjects only roll calls / sponsor lists, sourceStore.ts searchedFor): search
+    json.dump({'findings': [{'kind': 'record', 'topic_keys': ['tp']}], 'searches': [srch('tp', 3, ['roll calls', 'sponsor lists'])]}, open(f'{st}/F.json', 'w'))
+    # G: an identity check and a real search: skip
+    json.dump({'findings': [], 'searches': [srch('tp', 3, ['roll calls']), srch('tp', 3, ['voter ID'])]}, open(f'{st}/G.json', 'w'))
+    open(f'{t}/ids.txt', 'w').write('A\nB\nC\nD\nE\nF\nG\n')                                          # E: no store file: search
+    r = run('searched.py', '--ids', f'{t}/ids.txt', '--topic', 'tp', '--season', '3', '--store', f'{t}/store', '--out', f'{t}/to-search.txt')
+    assert open(f'{t}/to-search.txt').read().split() == ['B', 'C', 'D', 'E', 'F'], open(f'{t}/to-search.txt').read()
+    assert 'already searched 2' in r.stdout and 'to search 5' in r.stdout, r.stdout
+    # the federal set-up's split reads a search the same way
+    run('federal_setup.py', 'split', '--ids', f'{t}/ids.txt', '--topic', 'tp', '--season', '3', '--store', f'{t}/store', '--out', f'{t}/split')
+    got = {n: open(f'{t}/split/{n}-ids.txt').read().split() for n in ('record', 'norecord', 'searched')}
+    assert got == {'record': ['D', 'F'], 'norecord': ['B', 'C', 'E'], 'searched': ['A', 'G']}, got
+    # run_state's search step briefs only the people left
+    S, prof = stage5_dir(f'{t}/rs', [], record_script=False)
+    json.dump({'topic_key': 'tp', 'season': 3, 'codebook': 'v1', 'ladder_text': 'Question: "Q?"\n1. a\n'}, open(f'{S}/coder-config.json', 'w'))
+    out = run('run_state.py', '--profile', prof, '--state', 'xx', '--print').stdout
+    b = out.split('# step 2')[0]; c = out.split('# step 2')[1]
+    assert f'searched.py --ids {S}/batches/xx-ids.txt --topic tp --season 3' in b and f'--out {S}/xx/search-ids.txt' in b, b
+    assert f'search-briefs' in b and f'--ids {S}/xx/search-ids.txt' in b, b
+    assert f'--ids {S}/batches/xx-ids.txt' in c, 'everyone is still coded'
+
 
 fails = 0
 with tempfile.TemporaryDirectory() as root:

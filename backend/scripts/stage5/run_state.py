@@ -13,7 +13,8 @@ Everything about the topic comes from the profile: the topic key, the ladder's s
 is approved, and the skip rule's control groups. With control groups it runs the record-first flow below. With none,
 no skip rule is approved, and it runs "search everyone, then code once" (STAGE5.md sections 3 and 4):
 
-  1 search   search briefs for everyone in batches/<xx>-ids.txt → Sonnet wave → import from <stage5>/<xx>/find
+  1 search   searched.py drops anyone the store already logs a search for (this topic, this season) →
+             search briefs for the rest (<stage5>/<xx>/search-ids.txt) → Sonnet wave → import from <stage5>/<xx>/find
   2 code     coder-inputs on everyone (with the bill table when one is on disk) → Opus wave → split-codes into codes/
   3 check    as step 7 below
 A round (--round) in that flow codes from all findings into codes/. Until 2026-12-02 such a topic was refused
@@ -266,7 +267,20 @@ class Run:
 
 
     # --- search everyone, then code once (a topic with no control groups) ------------------------------------------
-    def a1(self): self.search(f'{self.S}/batches/{self.xx}-ids.txt', 1); return 'searched and imported'
+    def season(self):
+        """The draft season's number, from coder-config.json (a placeholder under --print when it is not written yet)."""
+        cfg = f'{self.S}/coder-config.json'
+        if os.path.exists(cfg) and json.load(open(cfg)).get('season'): return json.load(open(cfg))['season']
+        if self.dry: return '<season from coder-config.json>'
+        raise Stop(2, f'{cfg} is missing or has no "season": the season number comes from it')
+
+    def a1(self):
+        S, xx = self.S, self.xx; left = f'{S}/{xx}/search-ids.txt'
+        # everyone is coded at step 2, but a person already searched for this topic this season is not searched again
+        _, out = self.sh(f'{self.py}/searched.py --ids {S}/batches/{xx}-ids.txt --topic {self.topic} --season {self.season()} '
+                         f'--store {self.backend}/data/source-store --out {left}')
+        if not self.dry and not self.ids(left): return 'everyone was already searched: ' + out.strip()
+        self.search(left, 1); return 'searched and imported; ' + (out.strip().split(' (')[0] if out else '')
 
     def a2(self):
         S, xx = self.S, self.xx; who = f'{S}/batches/{xx}-ids.txt'

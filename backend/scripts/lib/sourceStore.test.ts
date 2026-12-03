@@ -294,6 +294,19 @@ describe('findings', () => {
     expect(searchedFor(saved, 'voting-rights', 4)).toBe(false);
     expect(searchedFor(saved, 'abortion', 3)).toBe(false);
   });
+  it('does not count an identity check as a search', () => {
+    // The census identity step logs records whose subjects are only "roll calls" / "sponsor lists": it matched the
+    // person to votes and never looked for their own words. 186 voting-rights people held only such a record and no
+    // outcome on 2026-12-03 (15 still in scope), and `next` never listed them again.
+    const id = (subjects: string[]) => ({ ...search(3), subjects });
+    const pf = (searches: ReturnType<typeof search>[]) => PersonFindingsSchema.parse({ politician_id: PID, findings: [], searches });
+    expect(searchedFor(pf([id(['roll calls', 'sponsor lists'])]), 'voting-rights', 3)).toBe(false);
+    expect(searchedFor(pf([id(['roll calls'])]), 'voting-rights', 3)).toBe(false);
+    expect(searchedFor(pf([id(['sponsor lists'])]), 'voting-rights', 3)).toBe(false);
+    // a real search beside it still counts, and one topic subject among identity ones makes it a search
+    expect(searchedFor(pf([id(['roll calls']), search(3)]), 'voting-rights', 3)).toBe(true);
+    expect(searchedFor(pf([id(['roll calls', 'voter ID at the polls'])]), 'voting-rights', 3)).toBe(true);
+  });
   it('is checked by validateStore', () => {
     mkdirSync(join(root, 'findings'), { recursive: true });
     writeFileSync(storePaths(root).findings(PID), JSON.stringify({ politician_id: PID, findings: [{ id: 'x' }], searches: [] }));
