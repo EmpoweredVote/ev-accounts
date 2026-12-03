@@ -29,6 +29,7 @@
 --
 -- Not callable by anon or authenticated; ev_api only (the backend route rate limits and authenticates).
 -- Depends on CA_0118 (id_vault.seal_upsert), CA_0449-0451. Overwrites no value (seal_upsert upserts the person's own row).
+-- APPLIED to prod 2026-12-03 (rehearsal CHAIN DRY RUN OK first; applied in order CA_0449 to CA_0454 with apply-migration-file.mjs; read-only post-checks passed).
 BEGIN;
 
 CREATE OR REPLACE FUNCTION connect.claim_connect_with_pseudonym(

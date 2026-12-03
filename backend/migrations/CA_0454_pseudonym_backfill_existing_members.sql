@@ -20,6 +20,7 @@
 -- Idempotent: members already linked are skipped. Post-verify: every Connect member with a name has a link,
 --   and the pseudonym name equals the profile name for all of them.
 -- Depends on CA_0449, CA_0450.
+-- APPLIED to prod 2026-12-03 (rehearsal CHAIN DRY RUN OK first; applied in order CA_0449 to CA_0454 with apply-migration-file.mjs; read-only post-checks passed). The 13 member names were recorded privately by the owner first.
 BEGIN;
 
 DO $$

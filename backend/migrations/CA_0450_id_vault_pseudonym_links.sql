@@ -16,6 +16,7 @@
 --   Releasing the name on deletion is NOT decided here (listed in the Phase 5 handoff).
 --
 -- Depends on CA_0449. Overwrites no value.
+-- APPLIED to prod 2026-12-03 (rehearsal CHAIN DRY RUN OK first; applied in order CA_0449 to CA_0454 with apply-migration-file.mjs; read-only post-checks passed).
 BEGIN;
 
 CREATE TABLE IF NOT EXISTS id_vault.pseudonym_links (
