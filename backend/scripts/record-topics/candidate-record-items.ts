@@ -12,8 +12,9 @@
  * as stale. The console shows the first 40 in reading order and how many more there are; --out gets them all.
  *
  * 🔴 A candidate is a lead. The researcher reads and cites the item; a tag or a cached verdict is never a source.
- * Federal items are left out until federal items carry subjects (plan §4: a confirmed 'subject' row exists in
- * record_subject_map); the run says so when it leaves them out.
+ * Federal items are included like any other: since the 2026-12-01 ruling Haiku codes federal bills from title and
+ * summary, so a federal item that reaches this list carries a model subject tag. (Until then federal items were left
+ * out while the CRS term map was unconfirmed; that map is no longer used for subjects.)
  *
  * Read-only. Every read is filtered by an indexed column (root CLAUDE.md big-table rule); --explain prints the plan
  * of the main query (EXPLAIN, never ANALYZE) and exits, which is the check to run once on a new machine.
@@ -54,21 +55,16 @@ try {
     for (const r of rows) console.log(r['QUERY PLAN']);
     process.exit(0);
   }
-  const federalReady = (await pool.query(
-    `SELECT EXISTS (SELECT 1 FROM essentials.record_subject_map WHERE target_kind = 'subject' AND status = 'confirmed') AS ok`)).rows[0].ok;
   const { rows } = await pool.query(CANDIDATES_SQL, params);
   const all = (rows as Candidate[]).map((c) => ({ ...c, level: jurisdictionLevel(c.jurisdiction), acts: c.acts ?? [] }));
   const byLevel = all.reduce<Record<string, number>>((a, c) => { a[c.level] = (a[c.level] ?? 0) + 1; return a; }, {});
-  const kept = orderCandidates(all.filter((c) => (!level || c.level === level) && (federalReady || c.level !== 'federal')));
+  const kept = orderCandidates(all.filter((c) => !level || c.level === level));
   const subjects = (await pool.query(
     `SELECT subject_key FROM essentials.compass_topic_subjects WHERE topic_id = $1 ORDER BY 1`, [topicId])).rows.map((r) => r.subject_key);
 
   console.log(`season ${season.number} (${season.status}); ${topicKey} v${version}: ${question}`);
   console.log(`subjects the topic points at: ${subjects.join(', ') || '(none)'}${widen ? ' + its category Other box' : ''}`);
   console.log(`candidates by level of the item: ${JSON.stringify(byLevel)}${level ? `; showing ${level} only` : ''}`);
-  if (!federalReady && byLevel.federal) {
-    console.log(`left out ${byLevel.federal} federal item(s): federal items carry no subjects until the source-term mapping is confirmed (plan §4)`);
-  }
   const judged = kept.filter((c) => c.verdict).length; const stale = kept.filter((c) => !c.verdict && c.other_versions?.length).length;
   console.log(`${kept.length} candidate(s); judged at v${version}: ${judged}; judged only at another version (stale): ${stale}`);
   for (const c of kept.slice(0, CANDIDATE_CAP)) {
@@ -79,7 +75,7 @@ try {
   if (kept.length > CANDIDATE_CAP) console.log(`... ${kept.length - CANDIDATE_CAP} more${out ? ` in ${out}` : ' (pass --out to get them all)'}`);
   if (out) {
     fs.writeFileSync(out, JSON.stringify({ politician, topic: topicKey, topic_id: topicId, topic_version: version, question,
-      season: season.number, season_status: season.status, widen, level: level ?? null, federal_included: federalReady,
+      season: season.number, season_status: season.status, widen, level: level ?? null, federal_included: true,
       by_level: byLevel, candidates: kept }, null, 2) + '\n');
     console.log(`wrote ${kept.length} candidate(s) to ${out}`);
   }

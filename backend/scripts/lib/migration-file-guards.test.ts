@@ -150,6 +150,8 @@ describe('the migrations directory', () => {
       // 0038 Part D: the swap drops its copy-bookkeeping tables; CA_0406 drops contributions_old.
       'CA_0398_contributions_swap.sql',
       'CA_0406_drop_contributions_old.sql',
+      // CA_0455 drops the retired essentials.bill_topic_tags; applied by hand with psql (the apply tool refuses it).
+      'CA_0455_drop_bill_topic_tags.sql',
     ]);
   });
 });

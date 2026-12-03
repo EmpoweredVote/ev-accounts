@@ -254,7 +254,54 @@
           "sha256": "d35362313d852ff9cc41c95f1bfcebc775eed59c7d0a3977d15ff07c13559e45"
         }
       }
+    },
+    {
+      "id": "3e161ca0c3376f872ad0167bacc45a2550b415cc4b36f0535518fc20a5bab9c0",
+      "kind": "own-words",
+      "url": "https://www.nhpr.org/nh-news/2024-10-28/goodlander-tang-williams-debate-housing-taxes-gun-safety-in-cd2-forum",
+      "date": "2024-10-28",
+      "date_precision": "day",
+      "passage": "I believe in our Constitution and I believe in our Second Amendment,” Goodlander said. “I believe that our Second Amendment allows for a wide-range of common sense gun safety solutions that will address what is the No. 1 killer of our kids in America.",
+      "note": "Quoted by NHPR (story by Laconia Daily Sun) from a 2024 candidate forum: she links the Second Amendment to a wide range of gun safety measures. The same story reports she backed a voluntary buy-back and closing gaps such as the Charleston loophole (reporter's summary, not saved as her words).",
+      "subjects": [
+        "general statement on gun rights and gun safety laws",
+        "Second Amendment",
+        "voluntary gun buy-back"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:26:44.787Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun safety laws",
+        "Second Amendment",
+        "check every gun buyer",
+        "ban on assault-style guns",
+        "voluntary buy-back"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "official House site (home page, search feed for gun, firearm, Second Amendment, background check; nothing on the subject)",
+        "official House site votes and legislation page (nothing on the subject)",
+        "blocked: https://maggieforNH.com/issues",
+        "Ballotpedia (fetched; nothing on the subject in the page text)",
+        "NHPR news story on the October 2024 forum (one direct quote saved)",
+        "advocacy group endorsement pages (leads only, not saved)",
+        "not reviewed: https://www.congress.gov (sponsorship search not run; votes and cosponsorship already on file)"
+      ],
+      "found": 1,
+      "at": "2026-12-03T00:26:44.787Z",
+      "by": "source-collector"
+    }
+  ]
 }

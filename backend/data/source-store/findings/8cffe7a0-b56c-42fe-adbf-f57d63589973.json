@@ -254,7 +254,102 @@
           "sha256": "0eaaa7cc5526464d22459d097de221fb72ed82b50625475b2294e52829e78e63"
         }
       }
+    },
+    {
+      "id": "2dd5edf8336278d71c75e5559ed6047069353b21f2be22d1310d0306ec45778c",
+      "kind": "own-words",
+      "url": "https://www.kaine.senate.gov/press-releases/warner-and-kaine-introduce-legislation-to-safeguard-americans-from-the-scourge-of-gun-violence",
+      "date": "2026-04-16",
+      "date_precision": "day",
+      "passage": "Far too many communities throughout the United States have been shattered by gun violence just as Blacksburg was. That’s why I’m introducing legislation to build on our progress and implement our strategies on the national level.",
+      "note": "Quote in his name in an official release introducing the Virginia Plan to Reduce Gun Violence Act of 2026, which the release says covers assault weapon sales, ghost guns, lost/stolen reporting, child access and one handgun a month.",
+      "subjects": [
+        "ban on assault-style guns",
+        "ghost guns",
+        "gun safety laws in general"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:28:56.930Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "30ab835704b2730372b9e95621d0e5acde90a666df62c4f6cfce5c35a7aecd56",
+      "kind": "own-words",
+      "url": "https://www.kaine.senate.gov/issues/gun-violence-prevention",
+      "date": "2022-06-30",
+      "date_precision": "year",
+      "passage": "Tim has also cosponsored legislation to place responsible limits on combat-style weapons and high-capacity magazines, hold gun manufacturers accountable, and close loopholes that allow domestic abusers to legally obtain weapons.",
+      "note": "Issue page on his official Senate site (third person, issued by his office; undated, written after June 2022). Also says he voted for the Bipartisan Safer Communities Act, covering background checks and orders to temporarily remove firearms from high-risk people.",
+      "subjects": [
+        "ban on assault-style guns",
+        "high-capacity magazines",
+        "background checks",
+        "red-flag orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:28:56.930Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "664fb14020fa105e76270d9291ad986614b971129684d6d609c269a8e9cb3006",
+      "kind": "record",
+      "url": "https://www.kaine.senate.gov/press-releases/warner-and-kaine-introduce-legislation-to-safeguard-americans-from-the-scourge-of-gun-violence",
+      "date": "2026-04-16",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "Virginia Plan to Reduce Gun Violence Act of 2026 introduced",
+      "note": "Introduced with another senator a bill for one handgun a month, lost/stolen gun reporting in 48 hours, child access prevention, a ban on assault weapon sales and a ban on ghost guns.",
+      "subjects": [
+        "ban on assault-style guns",
+        "ghost guns",
+        "one handgun a month"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:28:56.930Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "ban on assault-style guns",
+        "high-capacity magazines",
+        "background checks",
+        "red-flag orders",
+        "ghost guns",
+        "one handgun a month",
+        "lost or stolen gun reporting",
+        "gun safety laws in general"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "official Senate site gun violence issue page (read)",
+        "official Senate site press release of the Virginia Plan bill (read)",
+        "not reviewed: https://www.congress.gov",
+        "not reviewed: Ballotpedia",
+        "not reviewed: news search",
+        "not reviewed: campaign site"
+      ],
+      "found": 3,
+      "at": "2026-12-03T00:28:56.930Z",
+      "by": "source-collector"
+    }
+  ]
 }

@@ -719,6 +719,95 @@
           "sha256": "6ac3412f9e51329fa293af248b4527bc8588c4c65705448fa8a2b6c5e1e46734"
         }
       }
+    },
+    {
+      "id": "79d2177462f7601049b16623fb2d8c58ebaf9fe31f032bdd70ca924faef4536e",
+      "kind": "own-words",
+      "url": "https://judiciary.house.gov/media/press-releases/ranking-member-jordan-opening-statement-for-business-meeting-on-the-second",
+      "date": "2022-06-02",
+      "date_precision": "day",
+      "passage": "The bill won't make your school safer. It will hamper the rights of law-abiding citizens, and it will do nothing to stop mass shootings.",
+      "note": "Opening statement at a House Judiciary markup of a package of gun measures; he says the bill would limit the rights of law-abiding citizens and would not prevent shootings.",
+      "subjects": [
+        "gun rights and the Second Amendment",
+        "limits on who may have a gun",
+        "school safety gun bill"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:29:35.145Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e29f4f2bdbf2b11903c9cc1d493d797011194512d67165c8b86176e7c6bb46d4",
+      "kind": "own-words",
+      "url": "https://judiciary.house.gov/media/press-releases/ranking-member-jordan-attacking-the-second-amendment-is-not-the-solution",
+      "date": "2022-06-09",
+      "date_precision": "day",
+      "passage": "what this bill does is it tells law-abiding citizens when you can get a gun, what kind of gun you can get, what accessories you can get for your gun, and where and how you have to store it in your own darn home.",
+      "note": "Quoted in a committee release from the markup hearing; he describes what the gun package would regulate and opposes it. He also says the committee should work across the aisle on school safety measures.",
+      "subjects": [
+        "gun rights and the Second Amendment",
+        "minimum ages and waiting periods",
+        "safe storage of guns",
+        "school safety gun bill"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:29:35.145Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "024913751691bcd86e9a7555dd5e92c2cea85da3174939a1deb331d8f38315d3",
+      "kind": "own-words",
+      "url": "https://judiciary.house.gov/media/press-releases/jim-jordan-dems-coming-directly-after-your-second-amendment-liberties",
+      "date": "2022-07-18",
+      "date_precision": "day",
+      "passage": "I always tell folks it says arms, not muskets; it says shall not infringe — it doesn't say shall not infringe unless it's an assault weapon, or whatever the Democrats want to go after that particular week.",
+      "note": "TV interview quoted in a committee release; he opposes a ban on so-called assault rifles, citing the Second Amendment's text.",
+      "subjects": [
+        "ban on assault-style guns",
+        "gun rights and the Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:29:35.145Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "7b10159707b235206236c3b2d8036006e1485ec5ebcdc9343fc3939a1971cc13",
+      "kind": "record",
+      "url": "https://jordan.house.gov/media/in-the-news/jim-jordan-aims-shoot-down-new-gun-dealing-rule-ohios-steve-dettelbach",
+      "date": "2024-02-29",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "Letter to ATF Director Dettelbach on the proposed 'engaged in the business' gun dealer licensing rule",
+      "note": "As Judiciary chairman he sent a letter to the ATF director asking for records on the proposed rule widening who must hold a federal dealer licence; a news story quotes the letter as saying the rule threatens Second Amendment rights.",
+      "subjects": [
+        "federal agency gun rules",
+        "background checks and private sales",
+        "gun rights and the Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:29:35.145Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -745,6 +834,32 @@
       ],
       "found": 1,
       "at": "2026-10-22T22:07:11.244Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "ban on assault-style guns",
+        "gun rights and the Second Amendment",
+        "federal agency gun dealer licensing rule",
+        "school safety gun bill",
+        "limits on who may buy or carry a gun"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "his official House site (search page for Second Amendment returned no gun items; Issues menu has no firearms category; ballot status for 2026 not confirmed on it)",
+        "the House Judiciary Committee majority site (three pages read)",
+        "a news story from Cleveland.com on his official site",
+        "blocked: https://ballotpedia.org/Jim_Jordan (page came back empty)",
+        "blocked: https://www.dailysignal.com/2018/02/15/jim-jordan-warns-against-infringing-upon-second-amendment-rights-to-enact-gun-control/ (bot check)",
+        "one web search on his name plus Second Amendment",
+        "not reviewed: congress.gov sponsorship pages",
+        "not reviewed: https://jordan.house.gov/media/blog/rep-jim-jordan-democrats-launching-constant-attacks-americans-first-second-amendment",
+        "not reviewed: https://judiciary.house.gov/committee-activity/markups/hr-2814-hr-1808"
+      ],
+      "found": 4,
+      "at": "2026-12-03T00:29:35.145Z",
       "by": "source-collector"
     }
   ]

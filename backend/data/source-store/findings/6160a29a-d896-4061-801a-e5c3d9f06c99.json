@@ -137,7 +137,99 @@
           "sha256": "0eaaa7cc5526464d22459d097de221fb72ed82b50625475b2294e52829e78e63"
         }
       }
+    },
+    {
+      "id": "142796577091f3882d6a925e8e5e81e23834f9df0f9adaf8d158412c5cec67f8",
+      "kind": "own-words",
+      "url": "https://giffords.org/press-release/2025/07/giffords-pac-endorses-sen-jon-ossoff-for-reelection-in-georgia/",
+      "date": "2025-07-30",
+      "date_precision": "day",
+      "passage": "Keeping Georgia families safe means strengthening common sense gun safety laws, which is why I will not stop fighting for universal background checks, expanded mental health support for our kids, and crackdowns on illegal gun trafficking.",
+      "note": "Quoted in a gun-safety group's endorsement release, the group's own site. He says he will keep pushing for universal background checks and action on gun trafficking.",
+      "subjects": [
+        "check every gun buyer",
+        "illegal gun trafficking",
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:46:34.921Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "6dfabd2fa40b72f0a555ee4e972d05674bd823d430f210004d71d5c0c3d99661",
+      "kind": "own-words",
+      "url": "https://www.ossoff.senate.gov/press-releases/sen-ossoff-statement-on-bipartisan-action-to-prevent-gun-violence/",
+      "date": "2022-06-23",
+      "date_precision": "day",
+      "passage": "The bipartisan legislation we passed tonight will save lives by cracking down on illegal gun trafficking, by strengthening background checks, by keeping guns out of the hands of domestic abusers, and by strengthening mental health care programs.",
+      "note": "His Senate office statement after the Senate passed the 2022 bipartisan gun-violence bill (S. 2938).",
+      "subjects": [
+        "check every gun buyer",
+        "keep guns from domestic abusers",
+        "illegal gun trafficking"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:46:34.921Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "795dcbe62cfe95345e84c321b114f6723477007e33a5e832856c75d26ab642cd",
+      "kind": "own-words",
+      "url": "https://www.ossoff.senate.gov/press-releases/sen-ossoff-on-midtown-atlanta-shooting/",
+      "date": "2023-05-03",
+      "date_precision": "day",
+      "passage": "The level of gun violence in America today is unconscionable and unacceptable, and policymakers at all levels have a responsibility to ensure public safety and implement long-overdue reforms.",
+      "note": "Statement on a shooting in Midtown Atlanta; calls for reforms to reduce gun violence without naming a specific measure.",
+      "subjects": [
+        "general gun safety statement",
+        "gun violence reforms"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:46:34.921Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "check every gun buyer",
+        "ban on assault-style guns",
+        "red-flag orders",
+        "gun trafficking",
+        "keep guns from domestic abusers",
+        "general gun safety statements",
+        "carry permits"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "official Senate site: three press releases on shootings and gun laws read",
+        "a gun-safety group's endorsement release, read for a quoted statement",
+        "web search on name plus gun words; news results show he won the November 2026 general election, so he was on the ballot",
+        "blocked: https://ballotpedia.org/Jon_Ossoff (fetch returned empty)",
+        "nothing on the subject: carry permits, ghost guns, pistol-brace rule, suppressor rules (no hit in search)",
+        "not reviewed: https://www.congress.gov (sponsorship pages; the on-file votes and sponsorships cover them)",
+        "not reviewed: https://ontheissues.org/domestic/Jon_Ossoff_Gun_Control.htm (lead only, 2020 summary)"
+      ],
+      "found": 3,
+      "at": "2026-12-03T00:46:34.921Z",
+      "by": "source-collector"
+    }
+  ]
 }

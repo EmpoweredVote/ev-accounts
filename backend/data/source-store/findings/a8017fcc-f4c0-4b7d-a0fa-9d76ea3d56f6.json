@@ -137,7 +137,95 @@
           "sha256": "0eaaa7cc5526464d22459d097de221fb72ed82b50625475b2294e52829e78e63"
         }
       }
+    },
+    {
+      "id": "9a1c7a4d157db6c9edd8461b8838f563d61b84ab9420aa63aaaddc2513a5c732",
+      "kind": "own-words",
+      "url": "https://www.smith.senate.gov/?p=1733",
+      "date": "2021-03-24",
+      "date_precision": "day",
+      "passage": "We need universal background checks. We need to ban assault weapons and high-capacity magazines. We need to end this cycle. We need Republicans in Congress to find the strength and humanity to take action.",
+      "note": "Quoted in a Senate floor speech release on gun violence, delivered 24 March 2021; she calls for universal background checks and a ban on assault weapons and high-capacity magazines.",
+      "subjects": [
+        "check every gun buyer",
+        "ban on assault-style guns",
+        "ban on large-capacity magazines"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:47:11.258Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "98eeb5db5a2bd90bf121a0d776347861059a07fff7003b28092c8f22748bf77d",
+      "kind": "own-words",
+      "url": "https://www.smith.senate.gov/u-s-senator-tina-smiths-statement-on-the-passage-of-the-bipartisan-gun-safety-bill/",
+      "date": "2022-06-24",
+      "date_precision": "day",
+      "passage": "This is the most important step Congress has taken in nearly three decades to curb gun violence and I was proud to vote for it. This legislation will reduce gun violence, improve our mental health systems, and while we need to do much more, these reforms will save lives and improve public safety.",
+      "note": "Her statement after the Senate passed the Bipartisan Safer Communities Act; she says she voted for it and that much more is needed.",
+      "subjects": [
+        "gun safety laws in general",
+        "Bipartisan Safer Communities Act"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:47:11.258Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5ee0837367a842f27621ffa603da1bfe796723e9fe1234b20098f3243a21c544",
+      "kind": "own-words",
+      "url": "https://www.smith.senate.gov/?p=8288",
+      "date": "2025-09-04",
+      "date_precision": "day",
+      "passage": "The shooter in Minneapolis was able to buy these guns that they had legally and then fire all these rounds into a church sanctuary from a rifle that was designed not for hunting, not for self-defense, but for killing people.",
+      "note": "From her Senate floor speech after the Annunciation Catholic School shooting, urging action on gun safety legislation and criticising the gun lobby's influence.",
+      "subjects": [
+        "gun safety laws in general",
+        "ban on assault-style guns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:47:11.258Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "check every gun buyer",
+        "ban on assault-style guns",
+        "ban on large-capacity magazines",
+        "gun safety laws in general",
+        "Bipartisan Safer Communities Act"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "official Senate site: press releases and floor speeches on gun violence (read three pages)",
+        "sitting senator, not on a 2026 ballot as a candidate; still in office at time of search",
+        "blocked: https://ballotpedia.org/Tina_Smith (returned no readable text)",
+        "one news search on name plus gun safety terms (a lead to the official pages, which were read)",
+        "not reviewed: congress.gov bill pages beyond the votes and sponsorships already on file",
+        "not reviewed: campaign site, other URL patterns, red-flag, carry, ghost gun and NFA subjects (nothing found in the pages read)"
+      ],
+      "found": 3,
+      "at": "2026-12-03T00:47:11.258Z",
+      "by": "source-collector"
+    }
+  ]
 }

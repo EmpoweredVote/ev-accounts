@@ -1,0 +1,55 @@
+{
+  "politician_id": "239d8ac5-4dc5-4266-831d-5aa821996435",
+  "findings": [
+    {
+      "id": "c0c1cbeaeac1be37553b28c51758a98f3393b49fbb84fe85403be449a928538e",
+      "kind": "own-words",
+      "url": "https://www.ballotready.org/people/ankit-jain",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "Ankit will use his platform as Shadow Senator to push Congress to pass common-sense federal gun laws that will reduce crime more than any other step the government can take.",
+      "note": "Issue-stance text on his verified candidate profile (a voter-guide site), written in the campaign's voice; general statement favoring federal gun laws, no specific measure named.",
+      "subjects": [
+        "federal gun safety laws",
+        "general statement on gun laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-02T21:52:35.338Z",
+        "method": "webfetch"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "federal gun laws",
+        "gun safety laws",
+        "assault-style weapons",
+        "check every gun buyer",
+        "red-flag orders",
+        "carry permits"
+      ],
+      "places": [
+        "On the Record (0 appearances)",
+        "BallotReady candidate profile (his verified issue stances; read)",
+        "https://www.jainfordc.com/ (campaign site; page text not readable, nothing on the subject returned)",
+        "blocked: https://www.jainfordc.com/priorities (404)",
+        "blocked: https://www.ankitjain.org (no content returned)",
+        "Ballotpedia (page fetched; nothing on the subject found)",
+        "Wikipedia (mentions only past March for Our Lives work; no stance)",
+        "news search on name plus gun words (no bills, votes or quotes found)",
+        "congress.gov not applicable: shadow senator has no legislative bill role",
+        "https://www.fox5dc.com/news/dc-shadow-senator-ankit-jain-enters-race-at-large-council-seat (news story; nothing on guns); profile shows he holds the shadow Senate office through January 2031"
+      ],
+      "found": 1,
+      "at": "2026-12-02T21:52:35.338Z",
+      "by": "source-collector"
+    }
+  ]
+}

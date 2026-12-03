@@ -211,3 +211,40 @@ describe('evaluate — run plausibility (ops.job_run_log, CA_0446)', () => {
     expect(evaluate({ ...base, proofs: [{ job: 'ev-jobs-leadership-drift', newest: ago(7 * 1440), maxAgeMinutes: 8 * 1440 }] })).toEqual([]);
   });
 });
+
+describe('evaluate — bills waiting for the weekly Mac run (essentials.bill_topic_queue)', () => {
+  const queue = (count: number, ageMinutes: number | null) => ({ count, oldestQueuedAt: ageMinutes === null ? null : ago(ageMinutes) });
+
+  it('is silent on an empty queue', () => {
+    expect(evaluate({ ...base, queue: queue(0, null) })).toEqual([]);
+  });
+
+  it('is silent when the queue holds only this week\'s bills', () => {
+    expect(evaluate({ ...base, queue: queue(1200, 8 * 1440) })).toEqual([]);
+  });
+
+  it('flags a queue whose oldest bill has waited more than 9 days', () => {
+    const [p, ...rest] = evaluate({ ...base, queue: queue(1200, 9 * 1440 + 1) });
+    expect(rest).toEqual([]);
+    expect(p.job).toBe('record-topics (weekly Mac run)');
+    expect(p.what).toBe('1200 bills have waited in the queue since 2026-10-17T12:59:00.000Z; the Sunday run on the Mac has not coded them');
+    expect(p.since).toEqual(ago(9 * 1440 + 1));
+  });
+
+  it('says "1 bill" for one bill', () => {
+    expect(evaluate({ ...base, queue: queue(1, 10 * 1440) })[0].what).toMatch(/^1 bill has waited/);
+  });
+
+  it('draws the line at exactly 9 days', () => {
+    expect(evaluate({ ...base, queue: queue(5, 9 * 1440) })).toEqual([]);
+  });
+
+  it('does not run when the caller passes no queue reading', () => {
+    expect(evaluate({ ...base })).toEqual([]);
+  });
+
+  it('the test override tightens the threshold, but an empty queue stays silent', () => {
+    expect(evaluate({ ...base, queue: queue(3, 90), staleOverrideMinutes: 60 })).toHaveLength(1);
+    expect(evaluate({ ...base, queue: queue(0, null), staleOverrideMinutes: 60 })).toEqual([]);
+  });
+});

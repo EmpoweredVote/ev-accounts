@@ -281,7 +281,77 @@
           "sha256": "d35362313d852ff9cc41c95f1bfcebc775eed59c7d0a3977d15ff07c13559e45"
         }
       }
+    },
+    {
+      "id": "48e6562b5a94e6f8e31a4656a8e1d4addb8a5d16c442db442c9b49cb10688171",
+      "kind": "own-words",
+      "url": "https://calmatters.org/justice/2019/03/safe-gun-storage/",
+      "date": "2019-03-20",
+      "date_precision": "day",
+      "passage": "AB 276 will hold gun owners accountable by requiring all firearms to be securely stored with Department of Justice-approved firearm safety devices, when they leave their residence.",
+      "note": "Op-ed she wrote in a state news outlet while in the California Assembly, describing her own bill AB 276 on storing guns safely when away from home.",
+      "subjects": [
+        "secure storage of firearms",
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:28:11.803Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "edbd4df6417a225894fef707598102ccc1323d26cee0c87dfe240291df2a9fc7",
+      "kind": "own-words",
+      "url": "https://calmatters.org/justice/2019/03/safe-gun-storage/",
+      "date": "2019-03-20",
+      "date_precision": "day",
+      "passage": "Deterring unauthorized access or theft of firearms is a common-sense solution to this insensible, complex, and horrific problem.",
+      "note": "Same op-ed; she gives her reason for backing safe-storage rules for guns.",
+      "subjects": [
+        "secure storage of firearms",
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:28:11.803Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "secure storage of firearms",
+        "lost or stolen guns",
+        "check every gun buyer",
+        "ban on assault-style guns",
+        "carry a gun without a permit",
+        "red flag orders",
+        "ghost guns"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "https://friedman.house.gov/ (home page read, nothing on the subject)",
+        "blocked: https://friedman.house.gov/search?q=gun",
+        "https://friedman.house.gov/media/press-releases (fetched, no gun items found in the text returned)",
+        "not reviewed: https://www.congress.gov (sponsorships; two federal co-sponsorships already on file)",
+        "Ballotpedia: only seen as a search lead, not fetched",
+        "news search on name plus gun words (found a 2019 state-legislature op-ed)",
+        "https://giffords.org/candidates/laura-friedman (search lead only, not fetched)",
+        "status check: search results show the incumbent leading the November 2026 general election in CA-30"
+      ],
+      "found": 2,
+      "at": "2026-12-03T00:28:11.803Z",
+      "by": "source-collector"
+    }
+  ]
 }

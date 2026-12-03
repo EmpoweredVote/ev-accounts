@@ -142,8 +142,9 @@ trigger in §2a enforces it).
     candidates; its items are listed after the subject-tagged ones and marked as such.
   - Over 40 candidates: sort by how recent the item is and whether it reached a recorded vote, and show the
     count left out. Nothing is dropped silently.
-  - **Federal:** refuse federal candidates until §4 has put subjects on federal items; until then federal
-    research uses its existing sources.
+  - ~~**Federal:** refuse federal candidates until §4 has put subjects on federal items; until then federal
+    research uses its existing sources.~~ Superseded 2026-12-02: federal bills are Haiku-coded (ruling 2026-12-01),
+    so federal candidates are listed like any other.
   - **Speed:** run the council arm (votes joined to `legislative_roll_calls`) only for council members, or drive
     it from `legislative_roll_calls`. Check 1 showed it forces a read of every vote row the person has, because
     `roll_call_id` is not in `idx_leg_vote`.

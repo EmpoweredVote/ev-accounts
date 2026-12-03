@@ -63,6 +63,23 @@ export interface RunPlausibilityRow {
   max: number;
 }
 
+/**
+ * Bills waiting in essentials.bill_topic_queue for the weekly record-topics run on the operator's Mac. The Render job
+ * never codes them (RECORD_TOPICS_MAX_MODEL_CALLS=0), so a Mac that stopped running shows up only as a queue that
+ * stops draining.
+ */
+export interface QueueRow {
+  count: number;
+  /** queued_at of the oldest waiting bill; null when the queue is empty. */
+  oldestQueuedAt: Date | null;
+}
+
+/**
+ * The Mac run is weekly (Sundays 18:00 local), so a bill queued by the Sunday 14:00 UTC loaders is coded within hours.
+ * 9 days = one missed run plus two days of slack.
+ */
+export const QUEUE_MAX_AGE_MINUTES = 9 * 24 * 60;
+
 /** How many sources the last complete FEC burst window covered (see FEC_COVERAGE_MIN_SHARE). */
 export interface FecCoverageRow {
   /** Start of the burst window checked: 06:00 UTC the day before the newest burst. */
@@ -144,6 +161,7 @@ export function evaluate(input: {
   stranded: StrandedRow[];
   fecCoverage?: FecCoverageRow | null;
   plausibility?: RunPlausibilityRow[];
+  queue?: QueueRow | null;
   staleOverrideMinutes?: number;
 }): Problem[] {
   const { now, staleOverrideMinutes } = input;
@@ -226,6 +244,18 @@ export function evaluate(input: {
         since: r.finishedAt,
       });
     }
+  }
+
+  // (g) Bills left waiting for the weekly Mac run (record-topics). An empty queue is healthy.
+  const q = input.queue;
+  if (q && q.count > 0 && q.oldestQueuedAt && ageMin(q.oldestQueuedAt) > (staleOverrideMinutes ?? QUEUE_MAX_AGE_MINUTES)) {
+    problems.push({
+      job: 'record-topics (weekly Mac run)',
+      what:
+        `${q.count} bill${q.count === 1 ? ' has' : 's have'} waited in the queue since ${q.oldestQueuedAt.toISOString()}; ` +
+        `the Sunday run on the Mac has not coded ${q.count === 1 ? 'it' : 'them'}`,
+      since: q.oldestQueuedAt,
+    });
   }
 
   // HTTP triggers that pg_cron recorded as 'succeeded' but the API refused or never answered.
