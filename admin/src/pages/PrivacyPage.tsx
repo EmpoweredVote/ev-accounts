@@ -18,7 +18,7 @@ export default function PrivacyPage() {
         {/* Title */}
         <div>
           <h2 className="text-xl font-semibold text-gray-900 dark:text-white">Privacy Policy</h2>
-          <p className="mt-1 text-sm text-gray-500 dark:text-gray-400">Effective date: March 24, 2026</p>
+          <p className="mt-1 text-sm text-gray-500 dark:text-gray-400">Effective date: December 2, 2026</p>
           <p className="mt-3 text-sm text-gray-700 dark:text-gray-300 leading-relaxed">
             Empowered Vote operates civic engagement tools including Empowered Accounts
             (login.empowered.vote), CompassV2, Essentials, Validation Quests, and related
@@ -32,9 +32,14 @@ export default function PrivacyPage() {
           <h2 className="text-xl font-semibold text-gray-900 dark:text-white">1. Information We Collect</h2>
           <ul className="text-sm text-gray-700 dark:text-gray-300 leading-relaxed list-disc list-inside space-y-1">
             <li>
-              <span className="font-medium">Account information</span> — email address and legal name
-              provided at registration. Legal name is used for identity accountability within the
-              platform and is never displayed publicly.
+              <span className="font-medium">Account information</span> — email address, legal name,
+              and home address provided at registration. Legal name is used for identity
+              accountability within the platform and is never displayed publicly. Your legal name
+              and home address are encrypted before they are stored.
+            </li>
+            <li>
+              <span className="font-medium">Public name</span> — the name other members see. It is
+              separate from your legal name.
             </li>
             <li>
               <span className="font-medium">Usage data</span> — pages visited, features used, and
@@ -81,10 +86,21 @@ export default function PrivacyPage() {
               <span className="font-medium">Supabase</span> — database and authentication
               infrastructure hosted on AWS. Data is stored in the United States.
             </li>
+            <li>
+              <span className="font-medium">WorkOS</span> — sign-in and email verification. Holds
+              your email address and password.
+            </li>
+            <li>
+              <span className="font-medium">Resend</span> — sends our emails to your address.
+            </li>
+            <li>
+              <span className="font-medium">PostHog</span> — product analytics on some Empowered
+              Vote apps (pages visited and features used). When you are signed in, these apps send
+              PostHog your account ID. They do not send your email address.
+            </li>
           </ul>
           <p className="text-sm text-gray-700 dark:text-gray-300 leading-relaxed">
-            We do not share data with advertising networks, data brokers, or third-party analytics
-            services.
+            We do not share data with advertising networks or data brokers.
           </p>
         </div>
 
