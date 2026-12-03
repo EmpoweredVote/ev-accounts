@@ -1,6 +1,9 @@
 #!/usr/bin/env python3 -I
-"""Fill in title, summary, topic tags and sponsor for the federal bills from the
+"""Fill in title, summary and sponsor for the federal bills from the
 102nd-107th Congress (no govinfo bulk files exist for them) using api.congress.gov.
+
+NOTE (CA_0456): legislative_bills.topic_tags is dropped. CRS policy areas and subjects now live only in
+essentials.bill_source_subjects, written by src/lib/federal/federalBillsRefresh.ts. The fetched tags are no longer stored.
 
   federal_bills_enrich_old.py <out_dir>             fetch from the API, write files only
   federal_bills_enrich_old.py <out_dir> --rehearse  also run the UPDATE, then ROLL BACK
@@ -109,8 +112,6 @@ group by bioguide having count(distinct pid) = 1;
 update essentials.legislative_bills b
 set title = coalesce(nullif(b.title, ''), s.title),
     summary = coalesce(nullif(b.summary, ''), s.summary),
-    topic_tags = case when b.topic_tags is null or cardinality(b.topic_tags) = 0
-                      then string_to_array(s.tags, E'\x1f') else b.topic_tags end,
     sponsor_id = coalesce(b.sponsor_id, bg.pid)
 from stg_old s left join bg on bg.bioguide = s.sponsor_bioguide
 where b.external_id = s.external_id and b.jurisdiction = 'federal';

@@ -41,7 +41,8 @@ describe('parseBillStatus', () => {
     expect(b.passedAt).toBe('2022-12-15');
     expect(b.introducedAt).toBe('2022-03-30');
     expect(b.summary).toBe('Latest summary & more.');
-    expect(b.topicTags).toEqual(['Armed Forces and National Security', 'Computer security']);
+    expect(b.policyArea).toBe('Armed Forces and National Security');
+    expect(b.subjects).toEqual(['Computer security', 'Armed Forces and National Security']);
     expect(b.url).toBe('https://www.congress.gov/bill/117th-congress/house-bill/7299');
     expect(b.rawStatus).toBe('Became Public Law No: 117-302.');
   });
