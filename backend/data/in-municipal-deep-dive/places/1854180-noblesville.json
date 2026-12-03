@@ -1,0 +1,200 @@
+{
+  "geo_id": "1854180",
+  "place": "Noblesville",
+  "county": "Hamilton",
+  "state": "IN",
+  "read": "2026-12-02",
+  "website": "https://www.noblesville.in.gov",
+  "class": {
+    "is": "city",
+    "census_label_was": "CITY OF NOBLESVILLE at http://www.cityofnoblesville.org/",
+    "why": "The class was right this time; the WEB ADDRESS was not. cityofnoblesville.org does not resolve at all (curl returns 000, not a redirect), and the live site is noblesville.in.gov. Both halves of the census row have now been wrong once each across two places, in different ways.",
+    "shape": "Separately elected Mayor, nine-member Common Council (six districts + three at-large), elected Clerk, and an elected City Judge. The city calls its legislature the COMMON COUNCIL, not the City Council, and that is the name used here.",
+    "src": "council"
+  },
+  "access": {
+    "method": "Playwright for noblesville.in.gov, which answers 403 to curl and to node fetch even with the full browser header set. It is a CivicPlus site, so the roster renders in JS and a plain fetch would read as a blank page rather than an error.",
+    "county_sources": "Hamilton County again, so the result archive discovered for Fishers was reused unchanged: the 2023 and 2019 office detail PDFs and the 2015 ElectionSummary page. That is the whole reason this place cost a fraction of the first one."
+  },
+  "sources": {
+    "council": "https://www.noblesville.in.gov/185/Common-Council (read 2026-12-02). Lists all nine members with district or at-large. \"The Council consists of nine members. Three are elected across the city (at large), and six are elected specific to certain areas of the city (districts). All Council terms last four years. The current term for all members began January 1, 2024 and will end December 31, 2027.\"",
+    "mayor": "https://www.noblesville.in.gov/27/Mayors-Office (read 2026-12-02): \"Mayor Jensen was elected to office in 2020, and he's currently serving in his second term.\" Also: \"Jensen served on the Noblesville Common Council from 2016 to 2019\".",
+    "clerk": "https://www.noblesville.in.gov/177/Clerk (read 2026-12-02): \"The City Clerk is an elected office currently held by Evelyn Lees, who began her first term in 2016. Her current term will expire December 31, 2027... The Clerk also serves as the statutory Clerk of the Noblesville City Court.\"",
+    "court": "https://www.noblesville.in.gov/161/City-Court (read 2026-12-02): \"Judge S. Matthew Cook... was appointed to serve as the Noblesville City Judge by Governor Mike Pence and took the Oath of Office on December 7, 2016. He was then reelected to a four-year term starting January 1, 2020.\"",
+    "enr2023": "Hamilton County 2023 General Office Detail Report (PDF), /DocumentCenter/View/22615.",
+    "enr2019": "Hamilton County 2019 General Office Detail Report (PDF), /DocumentCenter/View/13988.",
+    "enr2015": "https://secure2.hamiltoncounty.in.gov/Elections/2015G/results/ElectionSummary.htm"
+  },
+  "roster_is_current_because": "The city's own Common Council page lists all nine members, and every one is the winner of that seat's contest at the 2023 municipal general, read from the county's certified report. The Mayor, Clerk and Judge pages each name their holder in prose. Indiana municipal elections are odd-year (IC 3-10-6-5), so no election has touched these seats since, and the next is November 2027.",
+  "term_dates": {
+    "term_start_is_the_tenure": "Per seat, and traced election by election through 2023, 2019 and 2015. The council page gives only the current term (2024-01-01 to 2027-12-31) for all nine, which is exactly the trap: four of the twelve started well before it.",
+    "two_members_changed_seats": "🔴 THE FINDING OF THIS PLACE. Mark Boice and Pete Schwartz have both served on this council continuously since before 2024 — and both are seated here at 2024-01-01, because they changed WHICH SEAT they hold. Boice was elected at-large in 2015 and 2019 and won DISTRICT 4 in 2023. Schwartz was elected to DISTRICT 2 in 2019 and won an AT-LARGE seat in 2023. term_start belongs to the office row, not to the person, so continuous service on the body is not continuous service in the seat. Reading 'first elected 2016' off a biography and writing it as this seat's start would have been wrong for both, and nothing would have errored.",
+    "judge_is_an_appointment": "S. Matthew Cook was appointed by the Governor mid-term and the city publishes the OATH date, 2016-12-07. That is when he began holding the seat, so it is written as a day-precision start rather than rounded to a January 1. His predecessor Greg Caldwell won the seat in 2015.",
+    "no_successors": "None. Next municipal election November 2027."
+  },
+  "seats": [
+    {
+      "kind": "mayor",
+      "title": "Mayor",
+      "holder": "Chris Jensen",
+      "alt": [
+        "Christopher Jensen"
+      ],
+      "term_start": "2020-01-01",
+      "start_precision": "day",
+      "src": "mayor",
+      "chain": "Won 2019 and 2023. Held Common Council District 2 from 2016 to 2019 - a different seat in the same government, not counted here. His predecessor as Mayor was John Ditslear, who won in 2015."
+    },
+    {
+      "kind": "clerk",
+      "title": "City Clerk",
+      "holder": "Evelyn Lees",
+      "alt": [
+        "Evelyn L. Lees"
+      ],
+      "term_start": "2016-01-01",
+      "start_precision": "day",
+      "src": "clerk",
+      "chain": "Won 2015, 2019 and 2023, each unopposed. The city states she began her first term in 2016, which agrees with the 2015 result."
+    },
+    {
+      "kind": "judge",
+      "title": "Judge of the Noblesville City Court",
+      "holder": "S. Matthew Cook",
+      "alt": [
+        "Matt Cook",
+        "Matthew Cook"
+      ],
+      "term_start": "2016-12-07",
+      "start_precision": "day",
+      "src": "court",
+      "chain": "APPOINTED by Governor Mike Pence and took the oath 2016-12-07, mid-term, after Greg Caldwell (who won the seat in 2015). Then elected in his own right in 2019 and 2023."
+    },
+    {
+      "kind": "council",
+      "district": "District 1",
+      "holder": "Mike Davis",
+      "term_start": "2020-01-01",
+      "start_precision": "day",
+      "src": "council",
+      "chain": "Won 2019 and 2023. Roy Johnson held the seat from 2016.",
+      "note": "Council President in the reading of 2026-12-02."
+    },
+    {
+      "kind": "council",
+      "district": "District 2",
+      "holder": "Todd Thurston",
+      "term_start": "2024-01-01",
+      "start_precision": "day",
+      "src": "council",
+      "chain": "First won 2023. Pete Schwartz held District 2 from 2020, and Christopher Jensen from 2016."
+    },
+    {
+      "kind": "council",
+      "district": "District 3",
+      "holder": "Aaron Smith",
+      "term_start": "2020-01-01",
+      "start_precision": "day",
+      "src": "council",
+      "chain": "Won 2019 and 2023. Rick Taylor held the seat from 2016.",
+      "note": "Council Vice President in the reading of 2026-12-02."
+    },
+    {
+      "kind": "council",
+      "district": "District 4",
+      "holder": "Mark Boice",
+      "alt": [
+        "Mark W. Boice",
+        "Mark W Boice"
+      ],
+      "term_start": "2024-01-01",
+      "start_precision": "day",
+      "src": "council",
+      "chain": "Won District 4 in 2023. He had served AT-LARGE since 2016 (elected 2015 with 25.76% and re-elected 2019 with 3,409, second of three). Continuous on the council since 2016, but in THIS seat only since 2024-01-01. Wil Hampton held District 4 from 2016 to 2023."
+    },
+    {
+      "kind": "council",
+      "district": "District 5",
+      "holder": "David Johnson",
+      "alt": [
+        "Dave Johnson"
+      ],
+      "term_start": "2024-01-01",
+      "start_precision": "day",
+      "src": "council",
+      "chain": "First won 2023. Gregory P. O'Connor held the seat from 2016."
+    },
+    {
+      "kind": "council",
+      "district": "District 6",
+      "holder": "Megan Wiles",
+      "alt": [
+        "Megan G. Wiles"
+      ],
+      "term_start": "2016-01-01",
+      "start_precision": "day",
+      "src": "council",
+      "chain": "Won 2015, 2019 (over Jeremy Hawk) and 2023. The longest unbroken tenure in a single seat on this council."
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Darren Peterson",
+      "term_start": "2020-01-01",
+      "start_precision": "day",
+      "src": "council",
+      "chain": "Won at-large in 2019 (3,498, FIRST of four for three seats) and again in 2023 (3,768, first)."
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Evan Elliott",
+      "term_start": "2024-01-01",
+      "start_precision": "day",
+      "src": "council",
+      "chain": "First won 2023 (3,518, second of four for three seats). Brian K. Ayer held the third at-large seat from 2016 to 2023."
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Pete Schwartz",
+      "term_start": "2024-01-01",
+      "start_precision": "day",
+      "src": "council",
+      "chain": "Won AT-LARGE in 2023 (3,172, third of four for three seats). He had held DISTRICT 2 since 2020. Continuous on the council since 2020, but in THIS seat only since 2024-01-01."
+    }
+  ],
+  "measured_2019_at_large": "Peterson 3,498 - Boice 3,409 - Ayer 3,336 - Gilliam (D) 2,027. Read from the TOTAL row rather than assumed from three Republicans standing for three seats in a Republican city: which three won is a measurement, and the fourth-place margin is what makes Boice's and Peterson's start dates defensible.",
+  "not_seeded": [
+    {
+      "what": "Council President and Vice President",
+      "why": "Internal offices of the body (Mike Davis and Aaron Smith on 2026-12-02), not seats on a ballot."
+    },
+    {
+      "what": "Appointed department heads",
+      "why": "Not elected."
+    },
+    {
+      "what": "School boards",
+      "why": "Out of scope by operator ruling 2."
+    }
+  ],
+  "geometry": {
+    "layer": "The SAME Hamilton County 'Municipal Council Districts' layer used for Fishers, filtered to MUNI='Noblesville' - 6 features, DIST 1-6, MAPNAME 'Noblesville 1'..'Noblesville 6'.",
+    "mapping": "Unlike Fishers, Noblesville numbers its districts plainly on both sides, so there is no compass-to-number question. That makes the mapping an identity rather than a claim - but it still wants a point-in-polygon spot check against a named address before anyone is seated, for the same reason."
+  },
+  "db_notes": {
+    "government_row": "To be measured before seeding; no government row existed at 1854180 when the queue was built.",
+    "existing_people": "To be swept on full_name AND on (first_name, last_name) separately before any insert, the way Fishers was - that sweep found one empty indiana_discovery shell there."
+  },
+  "headshots": {
+    "migration": "CC_0580, applied 2026-12-02",
+    "sourced": 12,
+    "not_found": 0,
+    "accepted_upscales": "🔴 NINE of the twelve are 3.00x UPSCALES, accepted by operator decision 2026-12-02 after seeing the production renders at full size with the factor on every card. Noblesville publishes its councillors at 200x300. There is no larger file and that was READ, not assumed: each councillor's 'More Information' link goes to a staff-directory page serving the SAME documentID, and the CivicPlus ImageRepository endpoint ignores the resize parameters. 200x300 is what the body publishes - a finding about the body, not a search failure. These nine are a CEILING, not a precedent, and are the first rows to re-source if the city ever publishes larger originals. The Mayor (x0.55), Clerk (x0.43) and Judge (x0.36) are comfortable downscales.",
+    "licence": "unknown for ALL TWELVE. noblesville.in.gov/copyright: 'All content (c) 2006-2026 Noblesville, IN and its representatives. All rights reserved.' - a positive reservation, not silence. Unlike Fishers there is NO media or press page offering photographs, so not even the Mayor has a grant to read.",
+    "identity": "Every source filename is a bare documentID that names nobody, so the whole set is the off-by-one class rather than one row. The binding is the ALT TEXT, on two independent pages: the Common Council roster renders alt='Mike Davis' and that member's staff-directory page renders alt='Profile picture of Mike Davis' over the same documentID. All twelve were also looked at as a montage with names underneath before publishing the sheet; all upright, single-face, 0.91-0.96.",
+    "storage": "Our own bucket; each file re-fetched from the public URL actually stored and sha256-compared with the local render. All 12 matched.",
+    "verified_live": "api.empowered.vote address-search for 16 S 10th Street returns all seven Noblesville cards with images."
+  }
+}
