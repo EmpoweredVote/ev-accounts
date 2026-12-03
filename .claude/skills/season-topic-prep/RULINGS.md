@@ -1,6 +1,8 @@
 # Standing rulebook — season topic prep
 
 Rulings that apply across topics. Read this file before every stage. A ruling here is applied, not re-argued.
+Read the parts your stage needs, not the whole file: SKILL.md "Before every stage" lists them, and a Stage 5
+coder's brief lists its own.
 The codebook (`docs/codebook/stance-and-quote-codebook.md`) still governs: where this file and the codebook
 disagree, the codebook wins and this file is fixed.
 
