@@ -5,8 +5,9 @@ Branch `feat/signup-redesign-phase6` (on `feat/signup-redesign-phase5`), worktre
 `~/Documents/GitHub/_worktrees/ev-accounts/signup-redesign-p6`. Checklist: `docs/signup-redesign-go-live.md`.
 
 ## Decisions made this phase
-- None by Chris yet. Five questions are open, each with a recommendation in the checklist section 6: moderator tools
-  timing, deleted-account names, staging database, privacy page, public prior names (D17).
+- Chris, 2026-12-02: moderator tools AFTER launch; deleted-account pseudonym OPEN (keep for a time, but think through
+  the right to be forgotten); test on the LIVE database for now (staging needed later; needs his explicit go, no
+  production writes were made); privacy page updated AT launch; public prior names (D17) OPEN. See checklist section 6.
 - My calls: invite links use `#code=` (older `?code=` still accepted); official-name rule also catches names with no
   separator; welcome email points to info@empowered.vote because the sender is noreply@.
 

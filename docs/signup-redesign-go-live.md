@@ -10,7 +10,7 @@ deferred with an owner.
 
 | # | Blocker | How to close |
 |---|---|---|
-| B1 | **Supabase may refuse the placeholder email.** Never tested. With the flag on, a refusal makes every new sign-up fail. | There is no staging Supabase project. Make one (or a Supabase branch), then run `backend/scripts/check-placeholder-email.mjs` against it (it refuses the production URL). Exit 0 = go. If refused: change `PLACEHOLDER_EMAIL_DOMAIN` in `backend/src/lib/accountEmail.ts` to a domain we control, and re-run. |
+| B1 | **Supabase may refuse the placeholder email.** Never tested. With the flag on, a refusal makes every new sign-up fail. | Chris decided to test on the live database (section 6, item 3). Do it as one throwaway user: create it with the placeholder email, read it back, delete it, and confirm it is gone. The script refuses the production URL on purpose, so a deliberate change (and Chris's go) is needed first. A staging project is still wanted later. Exit 0 = go. If refused: change `PLACEHOLDER_EMAIL_DOMAIN` in `backend/src/lib/accountEmail.ts` to a domain we control, and re-run. |
 | B2 | **No end-to-end run with real services.** Fakes were used for Supabase, WorkOS, Resend, Upstash, geocoder. | Run one full Connect sign-up and one Inform upgrade on staging (WorkOS has a staging environment: `sk_test_`). |
 | B3 | **Upstash must be set on `ev-accounts-api`.** Without it the code-guess limit is per server copy, not shared. The log shows `[rateLimitStore] UPSTASH_REDIS_REST_URL/TOKEN not set`. | Check the two variables in the Render dashboard (names are already in ev-infra). After launch, search the logs for that line: it must be absent. |
 
@@ -103,11 +103,11 @@ Status: **decided**, **deferred** (who, when), or **blocking**.
 | R4 (was 6) | Readers of the Supabase email not moved: admin account pages, invite-quota list, trivia admin | Deferred. Owner: Chris Andrews. When: after launch, before the first non-test member. They show the placeholder for new accounts. |
 | 7 | Email prefix shown as a name in nav, leaderboards, apps | Deferred. Owner: Chris Andrews. When: after launch. Not checked. |
 | 8 | Word lists give 17.5 M names, not 25 M | Decided: enough. |
-| 9 | Account deletion keeps the name | **Needs Chris's decision** (section 6). Measured: the name row stays, the link goes, the name is held forever. |
+| 9 | Account deletion keeps the name | **Open** (section 6, item 2): keep for a time, but think through the right to be forgotten first. Measured: the name row stays, the link goes, the name is held forever. |
 | 10 | Vault link is not yet a protection | **Open goal, stated in section 7.** |
-| 11 | Moderator tools (rename, report a name) | **Needs Chris's decision** (section 6). |
+| 11 | Moderator tools (rename, report a name) | **Decided: after launch** (first week). |
 | 12 | "Renamed recently" tag | Deferred with item 11. |
-| 13 | Privacy page lists only Supabase | **Needs Chris's decision** (section 6). Proposed text below. |
+| 13 | Privacy page lists only Supabase | **Decided: update at launch** (section 6, item 4). |
 | 14 | Duplicate district-writing code | Deferred. Owner: Chris Andrews. When: after launch. |
 | R5 | A legacy Supabase-only account that signs up again now makes a second account (before, it was linked by email). Production had 22 accounts, all imported into WorkOS, so this needs a classic-path sign-up since the import. | Deferred. Low risk. Check at launch: count `auth.users` rows with no WorkOS user. |
 | R6 | A name chosen with a separator-free spelling of an official's name was allowed | **Fixed in Phase 6.** |
@@ -115,24 +115,25 @@ Status: **decided**, **deferred** (who, when), or **blocking**.
 | R8 | A client can label a free-form name `generated` and get a number added on a clash. The code still enforces the shape. | Deferred. Cosmetic. |
 | R9 | Hosted WorkOS sign-up (not our page) still creates a Supabase row with the REAL email | Deferred. Check at launch whether hosted sign-up is disabled for new users. |
 | R10 | After a failed code check, keyboard focus drops to the page. The error is still announced. | Deferred. Low. |
-| R11 | Public prior names (D17) | **Needs Chris's decision** (section 6). |
+| R11 | Public prior names (D17) | **Open** (section 6, item 5). Not shipped. |
 
-## 6. Decisions waiting for Chris (one at a time, with a recommendation)
+## 6. Decisions (Chris, 2026-12-02)
 
-1. **Moderator tools and the "renamed recently" tag: before or after launch?** Recommend **after, but not later than
-   the first week**, and launch to invited members only until then. Reason: the blocklist is a filter, not a wall. The
-   Phase 6 probe found spellings it cannot catch (for example `Admln`). A way to force a rename is the real backstop.
-2. **Deleted accounts and their pseudonym.** Recommend: delete the pseudonym row with the account and hold the name
-   for 90 days (the same rule as a rename). Today the row stays forever with no owner, which holds the name and keeps
-   the old name text in the database.
-3. **Staging database.** There is none. Recommend a small separate Supabase project plus the WorkOS staging
-   environment, used for B1 and B2. A production test is not allowed by this session's rules.
-4. **Privacy page as part of launch?** Recommend **yes, same day**. It lists only Supabase and says "no third-party
-   analytics". It omits WorkOS (sign-in) and Resend (email). Proposed addition: "WorkOS — sign-in and email
-   verification. Holds your email address and password. Resend — sends our emails to your address."
-   Phase 6 found no analytics script in this repo's pages; check the host before keeping the analytics sentence.
-5. **Public prior names later (D17).** Recommend: **apply only to future changes**, and tell members on the change
-   screen that a past name may become public later only for changes made after that notice.
+1. **Moderator tools and the "renamed recently" tag: AFTER launch.** Decided. Recommendation kept: build within the first
+   week and invite members only until then. The blocklist is a filter, not a wall (`Admln` gets through).
+2. **Deleted accounts and their pseudonym: OPEN, leaning keep for a time.** Chris: the name should stay for at least some
+   time, but the "right to be forgotten" must be thought through first. Today the row stays forever and holds the old
+   name text. Needs a legal/privacy answer (what must be erased, and when) before the first account deletion that
+   matters. Until then nothing changes. Recommended default to propose later: erase the name text on request, keep
+   only a held, unreadable marker for 90 days.
+3. **Staging database: use the LIVE database for launch testing.** Decided, with the note that a staging database is
+   needed at some point. Few members today. This changes B1 and B2 (below). It needs Chris's explicit go in the go-live
+   phase: Phase 6 made no production writes.
+4. **Privacy page: update at launch.** Decided. Add WorkOS and Resend; re-check the "no third-party analytics" line
+   against the host. Proposed text: "WorkOS: sign-in and email verification. Holds your email address and password.
+   Resend: sends our emails to your address."
+5. **Public prior names (D17): OPEN, not decided.** Nothing ships that makes prior names public. If it is decided
+   later, apply it only to changes made after members are told.
 
 ## 7. The privacy goal is still open
 
