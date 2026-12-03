@@ -150,7 +150,7 @@ export const JOBS: Record<string, JobFn> = {
   'trivia-pipeline': () => runPipelineCron(),
   // The alarm for all of the above (ev-cto task 2026-09-14): reads pg_cron run history and
   // each Render job's proof-of-run, emails JOB_HEALTH_ALERT_TO (else ADMIN_EMAIL) once when anything failed or went
-  // stale, and is silent on a healthy day. Daily via Supabase Cron job `ev-job-health`.
+  // stale, and is silent on a healthy day. Daily via Render cron `ev-jobs-job-health` (was Supabase Cron `ev-job-health`, CA_0457).
   'job-health': () => runJobHealthCheck(),
   // Keeps essentials.legislative_leadership_roles naming who holds each congressional leadership role. Started
   // daily; runs on Mondays, Jan 1-21 of odd years and two weeks after a general election (leadershipDrift/schedule.ts).

@@ -4,6 +4,7 @@
  * No database, no env, no email: it turns already-fetched rows into a list of problems,
  * so the rules can be unit-tested without secrets (CI's unit step runs without them).
  */
+import type { ResendKeyResult } from './resendKeyCheck.js';
 
 export interface Problem {
   /** The job as a person would look it up: pg_cron jobname or Render cron service name. */
@@ -162,6 +163,7 @@ export function evaluate(input: {
   fecCoverage?: FecCoverageRow | null;
   plausibility?: RunPlausibilityRow[];
   queue?: QueueRow | null;
+  resendKey?: ResendKeyResult | null;
   staleOverrideMinutes?: number;
 }): Problem[] {
   const { now, staleOverrideMinutes } = input;
@@ -255,6 +257,22 @@ export function evaluate(input: {
         `${q.count} bill${q.count === 1 ? ' has' : 's have'} waited in the queue since ${q.oldestQueuedAt.toISOString()}; ` +
         `the Sunday run on the Mac has not coded ${q.count === 1 ? 'it' : 'them'}`,
       since: q.oldestQueuedAt,
+    });
+  }
+
+  // (h) Resend refuses our key (ev-cto watchlist #110). Every email the API sends fails with it, and so does this
+  // alarm's own email: runJobHealthCheck then throws, the Render cron exits 1, and Render's failure email (sent by
+  // Render, not Resend) is what reaches a person. `unknown` (a 5xx, a 429, a network error) is not alarmed on.
+  const rk = input.resendKey;
+  if (rk && (rk.state === 'rejected' || rk.state === 'unset')) {
+    problems.push({
+      job: 'Resend email key (RESEND_API_KEY)',
+      what:
+        (rk.state === 'unset' ? 'RESEND_API_KEY is not set on this job' : `Resend refused the key (${rk.detail})`) +
+        '; password resets, admin notices and this alarm cannot be emailed. Resend revokes a key it finds in public ' +
+        'and emails its admins: check the Resend API Keys page, make a new key, and set it on ev-accounts-api and ' +
+        'the ev-jobs-shared group',
+      since: null,
     });
   }
 
