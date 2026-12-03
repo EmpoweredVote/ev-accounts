@@ -4,6 +4,7 @@ It does for session A what run_state.py does for session B's steps and run_recip
 usage: python3 -I scripts/stage5/run_setup.py --profile <topic-profile.json> --state xx [--from N] [--to N | --until <step>] [--print]
                                               [--seats <lower>,<upper>] [--election "<name>"] [--date YYYY-MM-DD]
                                               [--worktree <dir>] [--tools <dir>]
+       python3 -I scripts/stage5/run_setup.py --profile <topic-profile.json> --unit federal [--from N] [--to N | --until <step>] [--print] [--date YYYY-MM-DD]
 
 Why (review 2026-11-21, eight states): session A took 132 to 151 steps and 1.36M to 1.77M units in seven of eight
 states, whatever the state's size. Each step re-reads the session, and about half of them were the same small
@@ -33,6 +34,18 @@ It stops with what to do and the `--from` to resume with:
   exit 2   a command failed, or a control did not fail when it should have.
   exit 4   the runner's material is ready: settle what the rulings settle, write the stop 1 sheet (step 8).
   exit 10  work for the session: the core set, a link, the text fetch, the fill brief, a quote the text does not hold.
+--unit federal (2026-12-02; the first full federal finish did each of these by hand) sets up Congress, folder name `us`:
+
+  1 roster     topic:stage5-roster -> the people with a Season 3 outcome for the topic (db:ro, read-only) ->
+               federal_setup.py remaining: <stage5>/batches/us-roster.tsv and us-ids.txt, the federal roster minus
+               the done -> roster_sync.py. STOPS (exit 4) with the count of each kind: the runner rules on who is in
+               (executive officials, "Candidate for U.S. Senate" seats). Take anyone out of both files, then --from 2.
+  2 split      federal_setup.py split: <stage5>/us/record-ids.txt, norecord-ids.txt, searched-ids.txt.
+  3 bills      federal_setup.py bills: every US bill in their findings on the topic (<stage5>/us/billtable-ids.json);
+               STOPS when the store lacks one.
+  4 table      as step 8 for a state, from instruments/federal and the `{federal}` rulings.
+Then run_state.py --unit federal. A topic that codes with no bill table can stop after step 3 (--to 3).
+
 Each step's full output is in <stage5>/<xx>/setup/step-<n>.log; <stage5>/<xx>/setup/log.json records when each ended.
 A step is never skipped because its files exist: `--from` is the only way to resume. Waves skip agents already done.
 
@@ -48,10 +61,11 @@ from session_card import load_profile
 import legislature
 from stage5_prompts import STATES
 
-USAGE = ('run_setup.py --profile <topic-profile.json> --state xx [--from N] [--to N] [--print] [--seats <lower>,<upper>] '
+USAGE = ('run_setup.py --profile <topic-profile.json> --state xx | --unit federal [--from N] [--to N] [--print] [--seats <lower>,<upper>] '
          '[--election "<name>"] [--date YYYY-MM-DD] [--worktree <dir>] [--tools <dir>]')
 HERE = os.path.dirname(os.path.abspath(__file__))
 NAMES = {1: 'roster', 2: 'scan', 3: 'link', 4: 'sponsors', 5: 'texts', 6: 'fill', 7: 'store', 8: 'table'}
+FEDERAL = {1: 'roster', 2: 'split', 3: 'bills', 4: 'table'}
 
 
 class Stop(Exception):
@@ -83,14 +97,18 @@ def plant_number(fill_path, texts_dir, out_dir):
 class Run:
     def __init__(self):
         self.path = os.path.abspath(opt('--profile', required=True, usage=USAGE)); self.prof = load_profile(self.path)
-        self.xx = opt('--state', required=True, usage=USAGE).lower(); self.XX = self.xx.upper()
+        unit = opt('--unit')
+        if unit not in (None, 'federal'): raise SystemExit(f'--unit is "federal" (a state is --state xx), not {unit!r}')
+        if unit and opt('--state'): raise SystemExit('give --unit federal or --state xx, not both')
+        self.fed = unit == 'federal'; self.names = FEDERAL if self.fed else NAMES; self.f = 'f' if self.fed else 's'
+        self.xx = 'us' if self.fed else opt('--state', required=True, usage=USAGE).lower(); self.XX = self.xx.upper()
         self.S = self.prof['stage5'].rstrip('/'); self.R = os.path.dirname(self.S); self.L = f'{self.S}/legiscan'; self.topic = self.prof['topic_key']
         self.wt = os.path.abspath(opt('--worktree') or os.path.join(HERE, '..', '..', '..'))
         self.backend = os.path.join(self.wt, 'backend'); self.tools = os.path.abspath(opt('--tools') or HERE)
         self.dry = '--print' in sys.argv; self.step = 0; self.dir = f'{self.S}/{self.xx}/setup'; self.M = f'{self.S}/{self.xx}'
         self.py = f'python3 -I {self.tools}'; self.date = opt('--date') or datetime.date.today().isoformat()
-        self.leg = legislature.load(self.xx, self.wt) or {}
-        self.name = self.leg.get('name') or STATES.get(self.XX)
+        self.leg = {} if self.fed else legislature.load(self.xx, self.wt) or {}
+        self.name = 'the U.S. Congress' if self.fed else self.leg.get('name') or STATES.get(self.XX)
         if not self.name: raise SystemExit(f'no name on file for {self.XX}: start its legislature profile (legislature.py new {self.xx} --name "<Name>")')
         self.add = f'--add-dir {os.path.dirname(self.prof["research"].rstrip("/"))} --add-dir {self.wt}'
         self.roster = f'{self.S}/batches/{self.xx}-roster.tsv'; self.ids = f'{self.S}/batches/{self.xx}-ids.txt'
@@ -230,11 +248,16 @@ class Run:
         return f'merge: {merged} · {stored} · validate OK · pre-fill: {self.last(out, 2)}'
 
     def s8(self):
-        S, xx = self.S, self.xx; table = f'{S}/bill-table-{xx}.json'; bills = f'{self.M}/billtable-ids.json'
+        bills = f'{self.M}/billtable-ids.json'
         if not self.dry:
-            rep = json.load(open(f'{self.L}/merge-report-{xx}.json')); kept = rep.get('kept')
-            if not kept: raise Stop(2, f'{self.L}/merge-report-{xx}.json lists no kept bill: run step 7 first')
+            rep = json.load(open(f'{self.L}/merge-report-{self.xx}.json')); kept = rep.get('kept')
+            if not kept: raise Stop(2, f'{self.L}/merge-report-{self.xx}.json lists no kept bill: run step 7 first')
             json.dump(sorted(kept), open(bills, 'w'))
+        self.table(bills)
+
+    def table(self, bills):
+        """The bill-table wave on the bills in `bills`, joined, checked (with its control), and its questions written."""
+        S, xx = self.S, self.xx; table = f'{S}/bill-table-{xx}.json'
         note = f'{self.M}/billtable-note.md'
         self.sh(f'{self.py}/stage5_prompts.py bill-table --profile {self.path} --state {xx} --state-name "{self.name}" --bills {bills} --parts 3'
                 + (f' --note-file {note}' if os.path.exists(note) else ''))
@@ -259,24 +282,55 @@ class Run:
         said = f'{verdict}; control: a planted deciding phrase failed; questions: {self.last(out3)}'
         if self.dry: return ''
         raise Stop(4 if not rc else 10,
-                   said + ('\nThe check lists problems: fix each (a bill people hold findings on that the table leaves out needs a row), then --from 8 is NOT needed: run the check again.' if rc else '')
+                   said + (f'\nThe check lists problems: fix each (a bill people hold findings on that the table leaves out needs a row), then --from {self.step} is NOT needed: run the check again.' if rc else '')
                    + f'\nBill brief (one line per bill; read it, never the bill texts): {self.M}/bill-brief.md.\nNext, by hand (card step A5): settle each flag the rulings in {S}/coder-rulings.md settle (`bill_table.py settle`), put every bill '
                      f'the questions file lists as older than the data on the stop 1 sheet with its people, write {self.M}/STOP1-QUESTIONS.md, then the probes (A5b) and the hand-over (A6).')
 
+    # --- the federal unit (--unit federal) ---------------------------------------------------------------------------
+    def f1(self):
+        S, M = self.S, self.M; fresh = f'{M}/roster-{self.date}.tsv'; sql = f'{M}/done.sql'
+        if not self.dry:
+            os.makedirs(M, exist_ok=True)
+            if os.path.exists(fresh): os.replace(fresh, fresh + '.prev')   # topic:stage5-roster refuses a file that exists
+            cfg = f'{S}/coder-config.json'
+            if not os.path.exists(cfg): raise Stop(2, f'{cfg} is missing: the draft season\'s id comes from it')
+            season = json.load(open(cfg)).get('season_id')
+            if not season: raise Stop(2, f'{cfg} has no season_id')
+            open(sql, 'w').write("SELECT tro.politician_id::text FROM inform.topic_research_outcomes tro\n"
+                                 "  JOIN inform.compass_topics t ON t.id = tro.topic_id\n"
+                                 f" WHERE t.topic_key = '{self.topic}' AND tro.season_id = '{season}';\n")
+        self.sh(f'npm run topic:stage5-roster --prefix . -- --topic {self.topic} --out {fresh}')
+        self.sh(f'npm run --silent db:ro --prefix . -- --file {sql} --json > {M}/done.json')
+        _, out = self.sh(f'{self.py}/federal_setup.py remaining --roster {fresh} --done {M}/done.json --out-roster {self.roster} --out-ids {self.ids}')
+        self.sh(f'{self.py}/roster_sync.py --shared {S}/roster.tsv --batch {self.roster} --ids {self.ids} --write')
+        if self.dry: return ''
+        raise Stop(4, f'{self.last(out)}\nThe runner rules on who is in (executive officials; "Candidate for U.S. Senate" seats, which may be '
+                      f'sitting House members). To leave anyone out, take their rows out of {self.roster} and {self.ids}. Then --from 2.')
+
+    def f2(self):
+        _, out = self.sh(f'{self.py}/federal_setup.py split --ids {self.ids} --topic {self.topic} --store {self.backend}/data/source-store --out {self.M}')
+        return self.last(out)
+
+    def f3(self):
+        _, out = self.sh(f'{self.py}/federal_setup.py bills --ids {self.ids} --topic {self.topic} --store {self.backend}/data/source-store --out {self.M}/billtable-ids.json')
+        return self.last(out)
+
+    def f4(self): self.table(f'{self.M}/billtable-ids.json')
+
 
 def main():
-    r = Run(); first = int(opt('--from', '1')); until = opt('--until') or opt('--to', '8')
+    r = Run(); NAMES = r.names; top = max(NAMES); first = int(opt('--from', '1')); until = opt('--until') or opt('--to', str(top))
     until = {v: k for k, v in NAMES.items()}.get(until, until)   # --until takes a step name or number
-    if not str(until).isdigit(): raise SystemExit(f'--until is a step number 1-8 or one of: {", ".join(NAMES.values())}')
+    if not str(until).isdigit(): raise SystemExit(f'--until is a step number 1-{top} or one of: {", ".join(NAMES.values())}')
     last = int(until)
-    if not (1 <= first <= last <= 8): raise SystemExit(USAGE)
+    if not (1 <= first <= last <= top): raise SystemExit(USAGE)
     if not r.dry: os.makedirs(r.dir, exist_ok=True)
     log_path = f'{r.dir}/log.json'; log = json.load(open(log_path)) if os.path.exists(log_path) else {}
     for n in range(first, last + 1):
         r.step = n
         if r.dry: print(f'# step {n}: {NAMES[n]}')
         elif os.path.exists(f'{r.dir}/step-{n}.log'): os.replace(f'{r.dir}/step-{n}.log', f'{r.dir}/step-{n}.log.prev')
-        try: summary = getattr(r, f's{n}')()
+        try: summary = getattr(r, f'{r.f}{n}')()
         except Stop as e:
             if not r.dry and e.code == 4:
                 log[str(n)] = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds'); json.dump(log, open(log_path, 'w'), indent=1)
