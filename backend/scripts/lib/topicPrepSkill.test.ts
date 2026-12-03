@@ -74,7 +74,9 @@ describe('season-topic-prep Stage 5', () => {
 describe('season-topic-prep companion files', () => {
   const files = ['SKILL.md', 'STAGE4-RECIPE.md', 'SOURCE-STORE.md', 'ADVERSARIAL-CHECK.md', 'RULINGS.md',
     'templates/drafter-prompt.md', 'templates/BRIEF-census-local.md', 'templates/BRIEF-census-state.md', 'templates/BRIEF-stage1.md',
-    'STAGE5.md', 'templates/BRIEF-stage5-find.md', 'templates/stage5-coder-prompt.md', 'templates/stage5-theme-prompt.md'];
+    'STAGE5.md', 'templates/BRIEF-stage5-find.md', 'templates/stage5-coder-prompt.md', 'templates/stage5-theme-prompt.md',
+    'reference/settings-and-commands.md', 'reference/stage0a-audit.md', 'reference/source-path.md', 'reference/stage0-census.md',
+    'reference/stage1-2-test-set-and-drafts.md', 'reference/stage3-seatability.md', 'reference/monday-and-tracker.md'];
 
   it('every npm script any of them names exists, and every link resolves', () => {
     const scripts = JSON.parse(readFileSync(join(backendDir, 'package.json'), 'utf8')).scripts as Record<string, string>;
