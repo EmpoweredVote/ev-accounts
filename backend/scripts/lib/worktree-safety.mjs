@@ -35,9 +35,32 @@
  * 🔴 EVERY FUNCTION HERE IS PURE. The runner owns git, the filesystem and the printing.
  */
 
-/** Untracked paths that are, by their nature, not unique content. */
+/**
+ * Untracked paths that are, by their nature, not unique content.
+ *
+ * 🔴 EACH ENTRY MUST NAME THE MECHANISM THAT REBUILDS IT, not merely look disposable.
+ *    `node_modules` is rebuilt from the lockfile. `.cache` holds what a tool fetches on demand:
+ *    `model_path()` in `scripts/lib/headshot_image.py` downloads the YuNet model and checks it
+ *    against a sha256 pinned in that same file, so a regenerated copy is byte-identical BY
+ *    CONSTRUCTION — a stronger guarantee than the lockfile gives, which pins a version and not
+ *    the bytes. `__pycache__` and `.pyc` are compiled by the interpreter from tracked `.py`
+ *    source. `.env` is the one conditional entry — see `isOurEnv` below.
+ *
+ * ⚠ ADDING A LINE HERE WIDENS WHAT CAN BE DELETED, SILENTLY. Before adding one, say what
+ *    regenerates the file and what regenerating costs. If the answer is "a person", it does not
+ *    belong here.
+ *
+ * The `.cache`, `__pycache__` and `.pyc` entries were added 2026-12-03, after the check refused
+ * a merged, content-identical `/c/ev-accounts-fishers` over a 228K model file and one `.pyc`.
+ * Clearing that by hand meant sha256-ing the model against the main checkout, and every worktree
+ * that has run the headshot tooling would have paid the same toll. ▶ A check that refuses for
+ * a reason nobody can act on is the one that teaches people to reach for --force.
+ */
 export const IGNORABLE = [
   /(^|\/)node_modules(\/|$)/,
+  /(^|\/)\.cache(\/|$)/,
+  /(^|\/)__pycache__(\/|$)/,
+  /\.pyc$/,
   /(^|\/)\.env$/,
 ];
 

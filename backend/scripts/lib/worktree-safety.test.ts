@@ -119,6 +119,42 @@ describe('verdictFor', () => {
     expect(v.blockers).toHaveLength(5);
   });
 
+  // 🔴 A CACHE IS NOT UNIQUE CONTENT, AND REFUSING ONE COSTS A BYTE-COMPARISON EVERY TIME.
+  //    Measured 2026-12-03 on `/c/ev-accounts-fishers`, a merged, content-identical worktree: the
+  //    check refused it over `backend/.cache/face_detection_yunet_2023mar.onnx` and
+  //    `backend/scripts/lib/__pycache__/headshot_image.cpython-314.pyc`, so clearing it by hand
+  //    meant sha256-ing a model against the main checkout. Both rebuild themselves:
+  //    `model_path()` in `scripts/lib/headshot_image.py` DOWNLOADS the model on demand and
+  //    verifies it against a sha256 pinned in that same file, so a regenerated copy is
+  //    byte-identical BY CONSTRUCTION — a stronger guarantee than node_modules has, where the
+  //    lockfile pins a version and not the bytes — and Python recompiles a .pyc from tracked
+  //    source. Refusing them taught people to reach for --force, which is the opposite of what
+  //    this check is for.
+  it('ignores a downloaded model cache, which the code refetches and sha256-verifies', () => {
+    const v = verdictFor({ ...ok, untracked: ['backend/.cache/face_detection_yunet_2023mar.onnx'] });
+    expect(v.safe).toBe(true);
+    expect(v.ignored).toEqual(['backend/.cache/face_detection_yunet_2023mar.onnx']);
+  });
+
+  it('ignores __pycache__ and the .pyc files Python rebuilds from tracked source', () => {
+    const v = verdictFor({ ...ok, untracked: [
+      'backend/scripts/lib/__pycache__/headshot_image.cpython-314.pyc',
+      'backend/scripts/lib/headshot_image.pyc',
+    ] });
+    expect(v.safe).toBe(true);
+    expect(v.ignored).toHaveLength(2);
+  });
+
+  // ⚠ THE CARVE-OUT IS THE DOT, AND THE SEPARATOR. `.cache` is the conventional name for
+  //    content a tool rebuilds; a directory merely called `cache` may be anything, and a file
+  //    whose name STARTS with `.cache` is a different file. This is the `.envrc` lesson one
+  //    rule down: a prefix match would quietly widen the carve-out past what was argued for.
+  it('does NOT ignore a plain cache directory, or a name that merely starts with .cache', () => {
+    const v = verdictFor({ ...ok, untracked: ['backend/data/cache/pages.json', 'backend/.cacherc'] });
+    expect(v.safe).toBe(false);
+    const b = v.blockers.find((x) => x.kind === 'unique-files');
+    expect(b!.files).toEqual(['backend/data/cache/pages.json', 'backend/.cacherc']);
+  });
   it('exposes what counts as ignorable so the caller can print it', () => {
     expect(IGNORABLE.some((r) => r.test('node_modules/foo/bar'))).toBe(true);
     expect(IGNORABLE.some((r) => r.test('backend/.env'))).toBe(true);
