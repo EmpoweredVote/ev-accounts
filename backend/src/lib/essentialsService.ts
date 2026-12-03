@@ -727,6 +727,87 @@ export const PLACE_LOADED_STATES = new Set([
 ]);
 
 /**
+ * PLACE_DISPLAY_NAMES — the voter-facing name for a TIGER place whose own name is
+ * an administrative term of art.
+ *
+ * `essentials.geofence_boundaries.name` holds the Census Bureau's name for the polygon.
+ * For a consolidated city-county that name describes a legal entity, not a place a
+ * person lives in: "Indianapolis city (balance)" means the consolidated government
+ * MINUS the separately incorporated towns inside it (Speedway, Lawrence, Beech Grove,
+ * Southport). Exact, and not what a resident calls where they live. Reported by the
+ * operator 2026-12-02: *"Indianapolis doesn't even pull up properly on Essentials."*
+ *
+ * 🔴 KEYED ON geo_id, NEVER ON A NAME PATTERN. A regex that strips "(balance)",
+ * "unified government" or "city and borough" is a predicate over the SHAPE of a
+ * string, and it will eventually mangle a place legitimately named that way.
+ * Fifteen rows is a lookup table, and a lookup table cannot have a false positive.
+ *
+ * ▶ THE RAW TIGER NAME IS NOT OVERWRITTEN. `geofence_boundaries.name` stays as the
+ * Census wrote it — it is the evidence, and other things key on it. The display name
+ * is a separate claim, made here, at the single point every consumer reads
+ * `place_name` from.
+ *
+ * 🔴 THIS TABLE IS ONLY WHAT `CC_0582` COULD NOT FIX. That migration moved this column
+ * to TIGER's own `NAME` field, so "Tucson city" became "Tucson" for 13,030 rows without
+ * anything here. What survives is the handful of places whose NAME is itself the
+ * administrative string.
+ *
+ * BOUNDED BY THE CENSUS'S OWN STRUCTURE, NOT BY A WORD LIST. The class is TIGER
+ * `LSAD = '00'` — its marker for a consolidated/balance place, where NAME === NAMELSAD —
+ * which is exactly 9 rows across the 32 loaded states, plus four `UG`/`CG`/`UC`/`MG`
+ * rows whose NAME is still a compound nobody says out loud. ⚠ The first version of this
+ * table was built from a word list (`balance|government|unified|…`) and that list missed
+ * Macon-Bibb and Hartsville/Trousdale, which contain none of those words, while matching
+ * **Government Camp, Oregon**, which is a real place. Read the LSAD, not the string.
+ *
+ * ⚠ CARSON CITY IS DELIBERATELY ABSENT. 3209700 is LSAD 00 like Indianapolis, but
+ * "Carson City" is the city's name. A suffix-stripping regex would have made it "Carson",
+ * and Nevada is place-loaded, so that would have shipped. It is the reason this is a
+ * lookup table and not a predicate.
+ *
+ * ⚠ FIVE ROWS THAT USED TO BE HERE ARE GONE, because TIGER NAME already answers them:
+ * Juneau, Sitka and Wrangell (were "… city and borough") and Echols County and Webster
+ * County (were "… consolidated/unified government"). Those last two read as their COUNTY
+ * because no city exists to name — Statenville (Echols GA) is the unincorporated county
+ * seat and never was a city, and Preston and Weston (Webster GA) gave up their charters
+ * in 2009 — and TIGER says so itself. Greeley KS is the same shape but still needs a row,
+ * because its NAME carries the "(balance)": Tribune dissolved into the unified government
+ * in 2009 and Horace stayed out, which is what that word excludes. For those three,
+ * place_name legitimately equals county_name.
+ */
+export const PLACE_DISPLAY_NAMES: ReadonlyMap<string, string> = new Map([
+  ['1303440', 'Athens'], // LSAD 00 — Athens-Clarke County unified government (balance)
+  ['1304204', 'Augusta'], // LSAD 00 — Augusta-Richmond County consolidated government (balance)
+  ['1321017', 'Cusseta'], // LSAD UG — TIGER NAME "Cusseta-Chattahoochee County"
+  ['1332528', 'Georgetown'], // LSAD UG — TIGER NAME "Georgetown-Quitman County"
+  ['1349008', 'Macon'], // LSAD 00 — Macon-Bibb County
+  ['1836003', 'Indianapolis'], // LSAD 00 — Indianapolis city (balance)
+  ['2028412', 'Greeley County'], // LSAD 00 — Greeley County unified government (balance)
+  ['2146027', 'Lexington'], // LSAD UC — TIGER NAME "Lexington-Fayette"
+  ['2148006', 'Louisville'], // LSAD 00 — Louisville/Jefferson County metro government (balance)
+  ['4732742', 'Hartsville'], // LSAD 00 — Hartsville/Trousdale County
+  ['4744382', 'Lynchburg'], // LSAD MG — TIGER NAME "Lynchburg, Moore County"
+  ['4752006', 'Nashville'], // LSAD 00 — Nashville-Davidson metropolitan government (balance)
+]);
+
+/**
+ * displayPlaceName — the name a voter should read for a place polygon.
+ *
+ * Returns the curated name when this geo_id has one, and otherwise the TIGER name
+ * unchanged. A row with no geo_id can only fall through to its raw name.
+ */
+export function displayPlaceName(
+  geoId: string | null | undefined,
+  rawName: string | null | undefined,
+): string | null {
+  if (geoId) {
+    const curated = PLACE_DISPLAY_NAMES.get(geoId);
+    if (curated) return curated;
+  }
+  return rawName ?? null;
+}
+
+/**
  * buildLocality — pure gate/shape helper for the Phase 216 `locality` field
  * (LOC-01/02). Mirrors the `tribal_land` precedent's default-then-flip
  * shape, but with a three-state `incorporated` (true/false/null) instead of
@@ -747,7 +828,7 @@ export const PLACE_LOADED_STATES = new Set([
  */
 export function buildLocality(
   state: string | null | undefined,
-  placeRows: Array<{ name?: string | null }>,
+  placeRows: Array<{ geo_id?: string | null; name?: string | null }>,
   countyRow: { name?: string | null; geo_id?: string | null } | null | undefined,
 ): {
   incorporated: boolean | null;
@@ -763,7 +844,13 @@ export function buildLocality(
   }
 
   if (placeRows.length > 0) {
-    return { incorporated: true, place_name: placeRows[0].name ?? null, county_name, county_geoid };
+    const place = placeRows[0];
+    return {
+      incorporated: true,
+      place_name: displayPlaceName(place.geo_id, place.name),
+      county_name,
+      county_geoid,
+    };
   }
 
   return { incorporated: false, place_name: null, county_name, county_geoid };

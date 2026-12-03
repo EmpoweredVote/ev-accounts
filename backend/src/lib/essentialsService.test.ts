@@ -13,6 +13,8 @@ import {
   getPoliticianById,
   buildLocality,
   resolveOfficialsAtPoint,
+  displayPlaceName,
+  PLACE_DISPLAY_NAMES,
 } from './essentialsService.js';
 
 describe('pickCountyFromDistrictRows', () => {
@@ -410,5 +412,92 @@ describe('resolveOfficialsAtPoint — county falls back to the nationwide probe 
     const result = await resolveOfficialsAtPoint({ lng: -119.8, lat: 39.5 }, 'NV', '');
 
     expect(result.county).toBeNull();
+  });
+});
+
+// ---------------------------------------------------------------------------
+// Voter-facing place display names (2026-12-02).
+//
+// ⚠ THIS BLOCK LIVES IN src/ ON PURPOSE. CI's backend job runs `npm run test:unit`,
+//   which is `vitest run src scripts` — a test under backend/test/ is NEVER executed
+//   by it. Measured 2026-12-02: all 10 tests in backend/test/essentialsService-locality
+//   .test.ts were failing at master and nothing reported it.
+// ---------------------------------------------------------------------------
+describe('PLACE_DISPLAY_NAMES — what is left after the database holds TIGER NAME', () => {
+  it('rewrites the reported defect: Indianapolis city (balance) -> Indianapolis', () => {
+    expect(
+      buildLocality('IN', [{ geo_id: '1836003', name: 'Indianapolis city (balance)' }], null)
+        .place_name,
+    ).toBe('Indianapolis');
+  });
+
+  it('leaves an ordinary place alone', () => {
+    expect(displayPlaceName('1823278', 'Fishers')).toBe('Fishers');
+    expect(displayPlaceName('0477000', 'Tucson')).toBe('Tucson');
+  });
+
+  it('keys on geo_id, never on the name', () => {
+    expect(displayPlaceName('1899999', 'Indianapolis city (balance)')).toBe(
+      'Indianapolis city (balance)',
+    );
+    expect(displayPlaceName(null, 'Indianapolis city (balance)')).toBe(
+      'Indianapolis city (balance)',
+    );
+  });
+
+  it('holds exactly the places TIGER NAME cannot fix', () => {
+    // CC_0582 moved geofence_boundaries.name to TIGER's NAME field, so every place whose
+    // NAME is already clean needs no entry here. What is left is the 9 rows TIGER marks
+    // LSAD 00 — its own marker for a consolidated/balance place, where NAME === NAMELSAD —
+    // minus Carson City, plus the four consolidated governments whose NAME is still a
+    // compound nobody says out loud.
+    const expected: Record<string, string> = {
+      '1303440': 'Athens', // Athens-Clarke County unified government (balance)
+      '1304204': 'Augusta', // Augusta-Richmond County consolidated government (balance)
+      '1321017': 'Cusseta', // TIGER NAME "Cusseta-Chattahoochee County"
+      '1332528': 'Georgetown', // TIGER NAME "Georgetown-Quitman County"
+      '1349008': 'Macon', // Macon-Bibb County
+      '1836003': 'Indianapolis', // Indianapolis city (balance)
+      '2028412': 'Greeley County', // Greeley County unified government (balance)
+      '2146027': 'Lexington', // TIGER NAME "Lexington-Fayette"
+      '2148006': 'Louisville', // Louisville/Jefferson County metro government (balance)
+      '4732742': 'Hartsville', // Hartsville/Trousdale County
+      '4744382': 'Lynchburg', // TIGER NAME "Lynchburg, Moore County"
+      '4752006': 'Nashville', // Nashville-Davidson metropolitan government (balance)
+    };
+    expect(Object.fromEntries([...PLACE_DISPLAY_NAMES].sort())).toEqual(expected);
+  });
+
+  it('does NOT touch Carson City, which is genuinely the city name', () => {
+    // 3209700 is LSAD 00 like Indianapolis, but "Carson City" is what residents say and
+    // what the state capital is called. A suffix-stripping regex would have made it
+    // "Carson", and Nevada is a place-loaded state, so that would have been live.
+    expect(PLACE_DISPLAY_NAMES.has('3209700')).toBe(false);
+    expect(displayPlaceName('3209700', 'Carson City')).toBe('Carson City');
+  });
+
+  it('needs no entry for the five TIGER NAME already answers correctly', () => {
+    // Juneau/Sitka/Wrangell were "… city and borough"; Echols and Webster were
+    // "… consolidated/unified government". TIGER's own NAME field is now the stored
+    // value and it is already the right answer, so an entry here would be a no-op.
+    for (const [geoId, name] of [
+      ['0236400', 'Juneau'],
+      ['0270540', 'Sitka'],
+      ['0286380', 'Wrangell'],
+      ['1326156', 'Echols County'],
+      ['1381128', 'Webster County'],
+    ] as const) {
+      expect(PLACE_DISPLAY_NAMES.has(geoId)).toBe(false);
+      expect(displayPlaceName(geoId, name)).toBe(name);
+    }
+  });
+
+  it('reads the two county-wide governments as their county, because no city exists to name', () => {
+    // Greeley KS: Tribune dissolved into the unified government in 2009, Horace stayed out
+    // — which is what that row's "(balance)" excludes. Echols GA and Webster GA are the
+    // same shape and TIGER NAME already says so (above).
+    expect(displayPlaceName('2028412', 'Greeley County unified government (balance)')).toBe(
+      'Greeley County',
+    );
   });
 });

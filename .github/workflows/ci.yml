@@ -253,6 +253,33 @@ jobs:
       # ⚠ A TEST OUTSIDE CI IS NOT A TEST, AND IT LOOKS EXACTLY LIKE ONE. There is nothing in a
       # green run that says which files it chose, which is why this went unnoticed. If you narrow
       # this filter again, say what it excludes and why — as the line above does.
+      #
+      # 🔴 2026-12-02: WIDENED AGAIN, TO `test/`, AND backend/test/ HAD BEEN OUTSIDE THIS JOB SINCE
+      # IT WAS WRITTEN. `lint` was `eslint src scripts` and missed it too. Three assertions in that
+      # directory had been red on master for months and nothing reported it: two demanded a
+      # `public.` prefix that 02a357891 deliberately dropped on 2026-09-11 (ev-cto 0006), and one
+      # demanded `district_type = 'STATE_BOARD'` for X0003 after 1537655c0 reclassified it to
+      # STATE_BOARD_EDUCATION on 2026-08-31 — production holds 49 X0003 rows, all of them
+      # STATE_BOARD_EDUCATION and none STATE_BOARD. In every case the SOURCE was right and the
+      # TEST was stale, and each of those commits said it had updated the tests: they updated the
+      # ones this job runs. A test outside CI does not just fail to catch a regression, it rots.
+      #
+      # 🔴 THE TRAILING SLASH IN `test/` IS LOAD-BEARING. These positionals are substring filters
+      # on the file PATH, so a bare `test` matches every `*.test.ts` in the repo: measured here, it
+      # selected all 462 files, including the ../tests/** integration suite this job deliberately
+      # excludes. `test/` selects exactly the 7 in backend/test/, because `tests/` does not contain
+      # `test/`. Verified with `vitest list`: 0 integration files, 6 of the 7 (see below).
+      #
+      # 🔴 THE SECOND EXCLUSION IS THE SAME REASON AS THE FIRST: `treasury-3level.test.ts` throws
+      # `DATABASE_URL is not set` in a beforeAll, so the file collapses before a test runs. Its 5
+      # tests are skipped even where it does load. It belongs with the ../tests/** suite.
+      #
+      # Measured on widening: 425 files/7,009 tests -> 431 files/7,058 tests, and the failing-file
+      # list was diffed before and after — identical, so the 6 new files add no failures. Controls:
+      # a planted failing test in test/arcgis-sources-coverage.test.ts (a file the widening did not
+      # otherwise touch) took this step from 9 red files to 10; a planted `require()` in
+      # test/essentialsService-finance-summary.test.ts took `npm run lint` to exit 1; and dropping
+      # the treasury exclusion put that file back in the red list, so it is doing work.
       - name: Unit tests
         run: npm run test:unit
 
