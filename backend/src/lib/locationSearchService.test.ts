@@ -392,7 +392,7 @@ describe('a school district is not a place a voter looks up', () => {
 
 // deriveAreaType is not exported; this mirrors it so the control above states a real fact
 // about the function it is guarding rather than asserting nothing.
-function deriveAreaTypeProbe(mtfcc, govType) {
+function deriveAreaTypeProbe(mtfcc: string | null, govType: string | null): string {
   if (mtfcc === 'G4110') return 'City';
   if (mtfcc === 'G4020') return 'County';
   if (govType) return govType.toLowerCase() === 'state' ? 'State' : govType;

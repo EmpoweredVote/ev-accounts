@@ -540,7 +540,7 @@ describe('a consolidated government is labelled by its city on the city page', (
   // ⚠ RENAMING THE ROW BACK IS NOT THE FIX — it re-merges the search entries and puts Beech
   // Grove's council back on the Indianapolis page.
   it('swaps only the leading segment, carrying the state tail verbatim', () => {
-    const relabel = (name, city) => name.replace(/^[^,]+/, city);
+    const relabel = (name: string, city: string): string => name.replace(/^[^,]+/, city);
     expect(relabel('Marion County, Indiana, US', 'Indianapolis')).toBe('Indianapolis, Indiana, US');
     expect(relabel('Davidson County, Tennessee, US', 'Nashville')).toBe('Nashville, Tennessee, US');
   });
