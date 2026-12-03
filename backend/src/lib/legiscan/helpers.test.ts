@@ -44,6 +44,9 @@ describe('names and jurisdictions', () => {
     // Kansas prints Rep. Chip VanHouden as Charles (member id rep_vanhouden_charles_1)
     expect(getNameVariants('Chip')).toEqual(expect.arrayContaining(['charles']));
     expect(getNameVariants('Zed')).toEqual(['zed']);
+    // LegiScan prints Sen. Bernie Sanders as "Bernard Sanders" (people_id 9434), 2026-12-02.
+    expect(getNameVariants('Bernie')).toEqual(expect.arrayContaining(['bernie', 'bernard']));
+    expect(getNameVariants('Bernard')).toEqual(expect.arrayContaining(['bernard', 'bernie']));
     // LegiScan prints NC Rep. Phil Shepard as "Phillip" (2026-11-06); "Philip" stays matched too.
     expect(getNameVariants('Phil')).toEqual(expect.arrayContaining(['phil', 'philip', 'phillip']));
     expect(getNameVariants('Phillip')).toEqual(expect.arrayContaining(['phillip', 'phil']));
