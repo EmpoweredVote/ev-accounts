@@ -296,9 +296,9 @@ class Run:
             if not os.path.exists(cfg): raise Stop(2, f'{cfg} is missing: the draft season\'s id comes from it')
             season = json.load(open(cfg)).get('season_id')
             if not season: raise Stop(2, f'{cfg} has no season_id')
-            open(sql, 'w').write("SELECT o.politician_id::text FROM inform.topic_research_outcomes o\n"
-                                 "  JOIN inform.compass_topics t ON t.id = o.topic_id\n"
-                                 f" WHERE t.topic_key = '{self.topic}' AND o.season_id = '{season}';\n")
+            open(sql, 'w').write("SELECT tro.politician_id::text FROM inform.topic_research_outcomes tro\n"
+                                 "  JOIN inform.compass_topics t ON t.id = tro.topic_id\n"
+                                 f" WHERE t.topic_key = '{self.topic}' AND tro.season_id = '{season}';\n")
         self.sh(f'npm run topic:stage5-roster --prefix . -- --topic {self.topic} --out {fresh}')
         self.sh(f'npm run --silent db:ro --prefix . -- --file {sql} --json > {M}/done.json')
         _, out = self.sh(f'{self.py}/federal_setup.py remaining --roster {fresh} --done {M}/done.json --out-roster {self.roster} --out-ids {self.ids}')
