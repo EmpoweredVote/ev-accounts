@@ -12,6 +12,7 @@
 -- anon or authenticated; ev_api only.
 --
 -- Does not change claim_invite_code or signup_with_invite. Overwrites no value.
+-- APPLIED to prod 2026-12-03 (rehearsal CHAIN DRY RUN OK first; applied in order CA_0449 to CA_0454 with apply-migration-file.mjs; read-only post-checks passed).
 BEGIN;
 
 CREATE OR REPLACE FUNCTION connect.check_invite_code(p_code text, p_caller uuid DEFAULT NULL)

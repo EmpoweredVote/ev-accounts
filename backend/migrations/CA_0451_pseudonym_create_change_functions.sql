@@ -23,6 +23,7 @@
 -- Error codes are the exception MESSAGE: BAD_SOURCE, BAD_SHAPE, NAME_TAKEN, ALREADY_HAS_PSEUDONYM,
 -- NO_PSEUDONYM, CHANGE_TOO_SOON, REASON_REQUIRED.
 -- Depends on CA_0449, CA_0450. Overwrites no value.
+-- APPLIED to prod 2026-12-03 (rehearsal CHAIN DRY RUN OK first; applied in order CA_0449 to CA_0454 with apply-migration-file.mjs; read-only post-checks passed).
 BEGIN;
 
 CREATE OR REPLACE FUNCTION behavior.create_pseudonym(p_account uuid, p_name text, p_source text)

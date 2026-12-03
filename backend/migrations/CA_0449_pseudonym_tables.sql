@@ -17,6 +17,7 @@
 --   does not bypass RLS. Names are read through the SECURITY DEFINER functions in this schema and in id_vault.
 --
 -- Overwrites no value. Applies nothing to existing rows.
+-- APPLIED to prod 2026-12-03 (rehearsal CHAIN DRY RUN OK first; applied in order CA_0449 to CA_0454 with apply-migration-file.mjs; read-only post-checks passed).
 BEGIN;
 
 CREATE SCHEMA IF NOT EXISTS behavior;
