@@ -280,7 +280,15 @@ if (v.safe) {
       ? "   # -D because the tip is not an ancestor; the content check above is why that is safe"
       : "";
     console.log(`  git branch ${flag} ${branch}${note}`);
-    console.log(`  git push origin --delete ${branch}   # optional — this repo keeps merged branches`);
+    // 🔴 THE REMOTE BRANCH IS USUALLY ALREADY GONE, AND THIS LINE USED TO SAY THE OPPOSITE.
+    // It read "optional — this repo keeps merged branches". The repo has "Automatically delete
+    // head branches" ON (deleteBranchOnMerge), so GitHub removes the head branch the moment the
+    // PR merges. Measured 2026-12-03: the head branches of the ten most recently merged PRs were
+    // ALL absent from origin, while seven stale origin/* refs were still sitting in this clone.
+    // So what is actually owed after a merge is pruning the dead pointer, not deleting a branch,
+    // and the delete is the exception — a branch merged outside a PR, or one never pushed at all.
+    console.log(`  git remote prune origin   # the branch is auto-deleted on merge; this drops the stale origin/ ref`);
+    console.log(`  git push origin --delete ${branch}   # only if it is STILL there: git ls-remote --heads origin ${branch}`);
   }
   process.exit(0);
 }
