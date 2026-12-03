@@ -25,8 +25,17 @@ function fakeDb(opts: { official?: string[]; unavailable?: string[] } = {}) {
 
 describe('officialNameVariants', () => {
   it('turns separators into spaces and drops trailing digits', () => {
-    expect(officialNameVariants('Joe_Biden2')).toEqual(['joe biden2', 'joe biden']);
-    expect(officialNameVariants('SwiftCedarOtter')).toEqual([]);
+    const v = officialNameVariants('Joe_Biden2');
+    expect(v.slice(0, 2)).toEqual(['joe biden2', 'joe biden']);
+  });
+  it('catches a name with no separator at all (Phase 6 finding)', () => {
+    expect(officialNameVariants('JoeBiden')).toContain('joe biden');
+    expect(officialNameVariants('joebiden')).toContain('joe biden');
+    expect(officialNameVariants('BarackObama7')).toContain('barack obama');
+    expect(officialNameVariants('abc')).toEqual([]);
+  });
+  it('stays small so the one query stays cheap', () => {
+    expect(officialNameVariants('abcdefghijklmnopqrstuvwx').length).toBeLessThanOrEqual(25);
   });
 });
 
@@ -50,9 +59,14 @@ describe('checkName', () => {
     expect(await checkName('quietmaple7', db)).toBe('taken');
     expect(await checkName('QuietMaple8', db)).toBe('available');
   });
-  it('isOfficialName with no spaced variant asks nothing', async () => {
+  it('isOfficialName: a name with no official match is false, with ONE query (not one per variant)', async () => {
     const db = fakeDb();
     expect(await isOfficialName('SwiftCedarOtter', db)).toBe(false);
+    expect(db.calls.length).toBe(1);
+  });
+  it('isOfficialName: a name too short to split asks nothing', async () => {
+    const db = fakeDb();
+    expect(await isOfficialName('abcd', db)).toBe(false);
     expect(db.calls).toEqual([]);
   });
 });

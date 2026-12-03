@@ -30,7 +30,7 @@ export default function PreviewIndex() {
             <li><Link className={link} to="/login?redirect=https%3A%2F%2Fcompass.empowered.vote%2F">Login, with a return address</Link></li>
           </ul>
           <p className="mt-2 text-xs">A code link (the code leaves the address bar at once): open
-            {' '}<code>/signup?code=GOOD-1234</code> in the address bar.</p>
+            {' '}<code>/signup#code=GOOD-1234</code> in the address bar.</p>
         </section>
         <section>
           <h2 className="font-semibold">Upgrade path and profile (signed in)</h2>

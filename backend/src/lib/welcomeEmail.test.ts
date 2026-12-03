@@ -21,6 +21,9 @@ describe('welcome email (D28)', () => {
     expect(WELCOME_HTML).not.toMatch(/\$\{|{{|%s|\[name\]/i);
     expect(WELCOME_SUBJECT).toBe('Your Empowered Vote Connect account is ready');
     expect(WELCOME_HTML).toContain('Other members only see the public name you chose.');
+    // the sender is noreply@: the text must not tell people to reply to it (Phase 6 finding)
+    expect(WELCOME_HTML).not.toMatch(/reply to this email/i);
+    expect(WELCOME_HTML).toContain('info@empowered.vote');
   });
   it('no address known: sends nothing and does not throw', async () => {
     getAccountEmail.mockResolvedValue(null);

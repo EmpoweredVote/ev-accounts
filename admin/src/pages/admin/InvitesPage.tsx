@@ -23,7 +23,8 @@ interface InvitesResponse {
 
 /** The link an admin hands over. Same secret as the code, only easier to use (D5). */
 export function inviteLink(code: string, origin: string = window.location.origin): string {
-  return `${origin}/signup?code=${encodeURIComponent(code)}`;
+  // After # on purpose: a browser never sends that part to a server, so the code stays out of request logs.
+  return `${origin}/signup#code=${encodeURIComponent(code)}`;
 }
 
 export function InvitesPage() {
@@ -35,7 +36,7 @@ export function InvitesPage() {
   const [creating, setCreating] = useState(false);
   const [copied, setCopied] = useState<string | null>(null);
 
-  /** D5: a copyable /signup?code=XXXX-XXXX link. The sign-up page takes the code out of the address bar on arrival. */
+  /** D5: a copyable /signup#code=XXXX-XXXX link. The sign-up page takes the code out of the address bar on arrival. */
   async function copyInviteLink(code: string) {
     try {
       await navigator.clipboard.writeText(inviteLink(code));

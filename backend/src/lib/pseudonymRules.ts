@@ -40,7 +40,7 @@ const SUBSTRING_TERMS = [
   // profanity and sexual terms
   'fuck', 'shit', 'bitch', 'cunt', 'whore', 'slut', 'dick', 'pussy', 'penis', 'vagina', 'boob', 'tits',
   'asshole', 'bastard', 'piss', 'wank', 'porn', 'rapist', 'molest', 'pedo', 'blowjob', 'handjob',
-  'cumshot', 'jizz', 'dildo', 'orgasm', 'horny', 'nude', 'naked', 'sexy', 'incest', 'cocksucker',
+  'cumshot', 'jizz', 'fcuk', 'phuck', 'fvck', 'dildo', 'orgasm', 'horny', 'nude', 'naked', 'sexy', 'incest', 'cocksucker',
   // slurs and hate
   'nigg', 'fagg', 'faggot', 'dyke', 'tranny', 'retard', 'chink', 'kike', 'wetback', 'gook', 'beaner',
   'raghead', 'towelhead', 'nazi', 'hitler', 'heil', 'kkk', 'whitepower', 'swastika', 'jihad',
@@ -64,6 +64,9 @@ const ALLOWED_WORDS = [
   'peninsula', 'peacock', 'woodcock', 'hancock', 'sussex', 'essex', 'middlesex', 'cocktail', 'shiitake', 'shitake',
   'document', 'analyst', 'analysis', 'dickens', 'dickinson', 'pissarro', 'raccoon', 'hellish', 'skilled', 'assistant',
   'tithe', 'title', 'titan', 'official-', 'nudge', 'bombay', 'superb',
+  // Phase 6: real words and surnames the dictionary run showed blocked by mistake
+  'therapist', 'scunthorpe', 'dickson', 'dickerson', 'heilman', 'torpedo', 'penistone', 'moderate', 'moderately',
+  'immoderate', 'supporter', 'supporters', 'supportive',
 ];
 
 const SUBSTRING_RES = SUBSTRING_TERMS.map(

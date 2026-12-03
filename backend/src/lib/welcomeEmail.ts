@@ -12,7 +12,7 @@ export const WELCOME_SUBJECT = 'Your Empowered Vote Connect account is ready';
 
 export const WELCOME_HTML = `<p>Your Connect account is ready. Sign in at login.empowered.vote.</p>
 <p>Your real name and address are sealed in a vault. Other members only see the public name you chose.</p>
-<p>If you didn't create this account, reply to this email or contact us right away.</p>`;
+<p>If you didn't create this account, email info@empowered.vote right away. This address cannot receive replies.</p>`;
 
 /** Never throws; a failed send never changes the sign-up result. Returns whether an email was sent. */
 export async function sendWelcomeEmail(userId: string): Promise<boolean> {

@@ -19,13 +19,29 @@ export function splitCode(search: string): { code: string | null; rest: string }
   return { code: code && code.trim() ? code.trim() : null, rest: rest ? `?${rest}` : '' };
 }
 
-/** Reads and removes `?code=` from the current address. Safe to call more than once. */
+/**
+ * Reads and removes the code from the current address. Two forms are accepted:
+ *   `/signup#code=ABCD-2345`  (the form invite links use: a browser never sends the part after # to any server,
+ *                              so the code stays out of host, CDN and proxy request logs; Phase 6 finding)
+ *   `/signup?code=ABCD-2345`  (older links: the code WAS sent to the server in the request, so it is the weaker form)
+ * Safe to call more than once.
+ */
 export function takeCodeFromAddress(): string | null {
   if (typeof window === 'undefined') return captured;
-  const { code, rest } = splitCode(window.location.search);
-  if (new URLSearchParams(window.location.search).has(CODE_PARAM)) {
-    window.history.replaceState(window.history.state, '', `${window.location.pathname}${rest}${window.location.hash}`);
+  const { pathname, search, hash } = window.location;
+  // Only the sign-up pages carry an invite code. `?code=` on /login is the WorkOS sign-in callback: leave it alone.
+  if (pathname !== '/signup' && !pathname.startsWith('/signup/')) return captured;
+  const fromQuery = splitCode(search);
+  const hashParams = new URLSearchParams(hash.startsWith('#') ? hash.slice(1) : hash);
+  const hashCode = hashParams.get(CODE_PARAM);
+  const hadQuery = new URLSearchParams(search).has(CODE_PARAM);
+  const hadHash = hashParams.has(CODE_PARAM);
+  if (hadQuery || hadHash) {
+    hashParams.delete(CODE_PARAM);
+    const restHash = hashParams.toString();
+    window.history.replaceState(window.history.state, '', `${pathname}${fromQuery.rest}${restHash ? `#${restHash}` : ''}`);
   }
+  const code = (hashCode && hashCode.trim()) || fromQuery.code;
   if (code) captured = code;
   return captured;
 }

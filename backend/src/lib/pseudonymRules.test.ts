@@ -44,6 +44,22 @@ describe('isBlockedName', () => {
   });
 });
 
+describe('Phase 6: real-word sample and bypass probes', () => {
+  it('lets through real words and surnames the dictionary run wrongly blocked', () => {
+    for (const w of ['Scunthorpe', 'Therapist', 'Dickson', 'Dickerson', 'Heilman', 'Torpedo', 'Moderate', 'Supporter', 'Penistone']) {
+      expect(isBlockedName(w), w).toBe(false);
+    }
+  });
+  it('an allowed word does not hide a blocked one next to it', () => {
+    expect(isBlockedName('FuckTherapist')).toBe(true);
+    expect(isBlockedName('Moderator')).toBe(true);
+    expect(isBlockedName('Moderate-Admin')).toBe(true);
+  });
+  it('blocks letter-swap spellings seen in the probe', () => {
+    for (const w of ['Fvck-you', 'fcuk-off', 'phuck', 'Phuck_7']) expect(isBlockedName(w), w).toBe(true);
+  });
+});
+
 describe('the word lists and the generator', () => {
   it('no word is blocked, each slot is non-trivial, and nothing is duplicated within a slot', () => {
     for (const [label, list] of [['qualities', QUALITIES], ['nature', NATURE], ['animals', ANIMALS]] as const) {
