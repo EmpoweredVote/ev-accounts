@@ -15,8 +15,9 @@ setting yet. Measured from the session logs on this Mac; the pilot is in section
 - **Same work, three to four times the price per step.** Maine's set-up (Dec 1, desktop): 175 steps, 5.32M units,
   30,400 units a step. The eight set-ups run as slim legs in November: 132–225 steps, 1.36M–2.48M units,
   about 11,000 units a step.
-- **Pilot (voting-rights, Minnesota, set-up as a slim leg, today):** 128 steps, 1.61M units, 12,600 a step, one
-  automatic hand-over, 50 minutes to stop 1. The same steps at Maine's desktop rate: 3.89M. **59% less.**
+- **Pilot (voting-rights, Minnesota, whole set-up as a slim leg, today):** 148 steps, 1.87M units, 12,600 a step,
+  one automatic hand-over, 77 minutes of run time including the runner's stop. The same steps at Maine's desktop
+  rate: 4.50M. **58% less.**
 - **Recommendation (approach A, chosen):** make the slim path the only documented way to run Stage 5, extend it to
   the work that does not fit leg A or B (federal, re-code rounds, finishes, tool fixes), run the one interactive
   session (the desk) from the terminal with four tools, and fold the commands that main sessions still repeat into
@@ -168,28 +169,30 @@ re-measure coders after it.
 
 ## 7. Pilot — voting-rights, Minnesota, leg A (set-up), slim
 
-Run 2026-12-03 22:16–23:06 UTC (50 minutes) with `leg.py A --profile <voting-rights>/topic-profile.json --state mn`,
-unchanged from master, from this worktree. It ran set-up steps A0–A8 and ended at stop 1 with
-`mn/desk/QUESTION-A-1.md` (11 questions, 18 open flags, 221 stub bills). No database write (the leg runs with
-`STAGE5_NO_DB_WRITE=1`). Lease `state:mn` held for it.
+Run 2026-12-03 with `leg.py A --profile <voting-rights>/topic-profile.json --state mn`, unchanged from master.
+Part 1, 22:16–23:06 UTC: steps A0–A8, ending at stop 1 (`mn/desk/QUESTION-A-1.md`: 11 questions, 18 open flags,
+221 stub bills). The runner answered "1-11 as recommended", passed word for word with `leg.py A … --say`.
+Part 2, 23:32–23:35 UTC (resumed session): rulings recorded in `coder-rulings.md`, 18 flags settled, `check` 0
+problems, `mn.json` quirks added, leg A committed and closed: `DONE A`. No database write (`STAGE5_NO_DB_WRITE=1`).
 
-**Result: the set-up's own steps cost 1.61M units, 12,600 a step — 59% less than the same number of steps at
+**Result: the whole set-up's own steps cost 1.87M units, 12,600 a step — 58% less than the same number of steps at
 Maine's desktop rate.**
 
 | | Pilot: voting-rights MN, slim leg A | Maine gun-policy set-up, desktop (Dec 1) | Gun-policy legs A, slim (Nov 13–21, 8 states) |
 |---|---|---|---|
 | Sessions | 2 (one automatic hand-over) | 1 | 1–3 a leg |
-| Steps (turns) | 128 (99 + 29) | 175 | 132–225 |
+| Steps (turns) | 148 (99 + 49) | 175 | 132–225 |
 | First turn | 18,000 / 20,000 | 122,000 | about 13,000 with the card |
-| Median turn | 87,000 / 54,000 | 215,000 | — |
+| Median turn | 87,000 / 69,000 | 215,000 | — |
 | Largest turn | 136,000 | 365,000 | — |
-| Main-session units | **1.61M** | **5.32M** | 1.36M–2.48M (Minnesota 2.48M, 225 steps) |
+| Main-session units | **1.87M** | **5.32M** | 1.36M–2.48M (gun-policy Minnesota 2.48M, 225 steps) |
 | Units a step | **12,600** | **30,400** | about 11,000 |
 | Helper waves (units) | 3.44M: bill-text fill 2.58M (14 Sonnet), bill table 0.45M (3 Opus), triage 0.41M (1 Opus) | not in this session | 0.74M–5.09M |
-| Total to stop 1, per person | 5.05M, 24,900 (203 people) | — | — |
+| Whole leg A, per person | 5.31M, 26,200 (203 people) | — | gun-policy Minnesota 7.57M (2.48M + 5.09M waves) |
 
-- If the pilot's 128 steps had run at Maine's 30,400 a step they would have cost 3.89M: **2.28M (59%) saved on
-  the main session**. Maine's figure includes its own tool fixes; so does the pilot's (below), so the work is
+- If the pilot's 148 steps had run at Maine's 30,400 a step they would have cost 4.50M: **2.63M (58%) saved on
+  the main session**. Gun-policy Minnesota's own slim leg A (Nov) cost 11,000 a step over 225 steps: the pilot
+  matches the earlier slim legs, not the desktop runs. Maine's figure includes its own tool fixes; so does the pilot's (below), so the work is
   comparable in kind, not identical.
 - The hand-over worked as designed: session 1 wrote `CONTINUE-A-1.md` and session 2 started at 20,000 tokens and
   finished the leg without a question to the desk.
@@ -201,10 +204,17 @@ Maine's desktop rate.**
   (`fetch-legislature-rollcalls.ts`); `bill_merge` wanting the official page beside each text; the store's name
   form for a special session (`-S6-2020`); `bill_merge` refusing files its own failed run wrote. Two notes the card
   asks for before a step were written late (`triage-note.md`, `billtable-note.md`).
-- **Not measured:** quality. The runner has not answered stop 1, and nothing is coded. Session B is not run.
-- The leg's state files are in `.planning/…/s3-prep-voting-rights/stage5/mn/`; its store records and the two tool
-  fixes are uncommitted in this worktree and are **not** part of this PR. Minnesota continues from here on the
-  runner's answer (`leg.py A … --answer <file>`), then leg B; its commits go on a branch of their own.
+- **Two tool faults in the slim path itself:**
+  - **The leg commits on whatever branch its worktree holds.** It committed Minnesota's 256 files (`d34d19e46`) on
+    this spec's branch. Moved by hand to `feat/stage5-voting-rights-mn` (worktree `_worktrees/ev-accounts/vr-mn`,
+    not pushed). Fix: `desk.py start` and `leg.py` make or require a state branch and refuse a branch with an open
+    pull request.
+  - **`close_state.py` measured the wrong session**: it reported 6.44M units, 31,707 a person, from the newest
+    transcript in the project folder, which was this desk session, not the leg's. Fix: read `leg-A.json`'s
+    `sessions` list. The figures above come from `session_cost.py` over the leg's two sessions and wave folders.
+- **Open item from the leg:** Q9 (bring in Klobuchar) is recorded but not applied: `results_scope` has no keep hint
+  for "new winner, other level".
+- **Not measured:** quality. Nothing is coded yet; Session B is not run.
 
 ## 8. Proposed text changes (not made; other sessions own these files)
 
@@ -240,8 +250,8 @@ matters only if research-stances is ever run slim; not proposed here.)
    repo (`.claude/settings.json`) or (d) only the desk (`--settings` on its command line).
 4. **Build list, in order:** `leg.py job` and its three cards; the desk start-up check for the topic's lists; the
    three `run_state.py` read commands; then re-measure with `session_cost.py` over the next two states.
-5. **Minnesota (voting-rights):** answer stop 1 (`mn/STOP1-QUESTIONS.md`) and carry on as the first state of the
-   slim rule, or release the lease (`state:mn`, held until 2026-12-04 22:16 UTC) and leave it for later.
+5. **Minnesota (voting-rights):** leg A is done (branch `feat/stage5-voting-rights-mn`, not pushed). Run leg B as
+   the first state under the slim rule, or release the lease (`state:mn`, held until 2026-12-04 22:16 UTC).
 
 ## 10. Files in this PR
 
