@@ -3249,6 +3249,47 @@ def bill_table_brief_lists_amendments_rosters_and_a_bill_with_no_file(t):
 
 
 @check
+def legiscan_line_the_datasets_do_not_hold_stops_before_the_verifier(t):
+    """federal-07-held (2026-12-02): the datasets on disk began with the 115th Congress, and 19 senators cited a 2013
+    roll call (S.Amdt. 711, roll call 267231). With LEGISCAN_DATASETS set the verifier failed each such line without
+    saying why, and each row rested on its side pages. Step 7's check and the start of step 12 now stop on a cited
+    LegiScan roll call or bill page the datasets do not hold, and name its session; the live API (the runner's yes)
+    reads it, so no stop then."""
+    S = f'{t}/stage5'; ds = f'{S}/legiscan/ds'; d = f'{ds}/XX-1/XX/s1'
+    os.makedirs(f'{d}/bill'); os.makedirs(f'{d}/vote'); os.makedirs(f'{S}/codes')
+    json.dump({'bill': {'bill_number': 'SB1', 'session': {'year_start': 2017, 'year_end': 2018, 'special': 0}}}, open(f'{d}/bill/SB1.json', 'w'))
+    json.dump({'roll_call': {'roll_call_id': 566955, 'date': '2017-03-01'}}, open(f'{d}/vote/566955.json', 'w'))
+    B = f'{t}/b'; os.makedirs(f'{B}/legiscan')
+    rec = {'stage5': S, 'topic': 'tp', 'unit': 'federal', 'level': 'federal', 'state': 'XX', 'roster': f'{t}/r.tsv', 'codes': f'{S}/codes',
+           'saved_root': t, 'votes': 'legiscan-plan'}
+    put = lambda f, x: json.dump(x, open(f'{B}/{f}', 'w'))
+    put('recipe.json', rec); put('legiscan/crosscheck.json', []); put('legiscan/unmapped.json', []); put('legiscan/no-line.json', [])
+    line = lambda sess, rc, day: f'LegiScan XX {sess} SB649, roll call {rc} (Senate, {day}, "On the Amendment"): Ann Able voted Yea.'
+    ok_rows = [{'full_name': 'Ann Able', 'topic_key': 'tp', 'source_url': 'https://legiscan.com/XX/rollcall/SB1/id/566955', 'snippet': line('115th Congress', 566955, '2017-03-01'), 'snippet_index': '1'},
+               {'full_name': 'Ann Able', 'topic_key': 'tp', 'source_url': 'https://legiscan.com/XX/bill/SB1/2017', 'snippet': 'LegiScan XX 115th Congress SB1: Ann Able is listed as a cosponsor.', 'snippet_index': '1'},
+               {'full_name': 'Ann Able', 'topic_key': 'tp', 'source_url': 'https://www.senate.gov/x', 'snippet': 'roll call 267231', 'snippet_index': '1'}]
+    gap = {'full_name': 'Ann Able', 'topic_key': 'tp', 'source_url': 'https://legiscan.com/XX/rollcall/SB649/id/267231', 'snippet': line('113th Congress', 267231, '2013-04-17'), 'snippet_index': '1'}
+    old_bill = {'full_name': 'Ann Able', 'topic_key': 'tp', 'source_url': 'https://legiscan.com/XX/bill/SB649/2013', 'snippet': 'LegiScan XX 113th Congress SB649: Ann Able is listed as a cosponsor.', 'snippet_index': '1'}
+    cols = ['full_name', 'topic_key', 'source_url', 'snippet', 'snippet_index']
+    # control: every cited LegiScan line is on disk (and a non-LegiScan page naming the roll call is not read): no stop
+    write_csv(f'{B}/evidence.csv', ok_rows, cols)
+    p = run('run_recipe.py', B, '--check-only', '7', ok=False)
+    assert p.returncode == 0 and 'datasets on disk, 0 API calls' in p.stdout, (p.returncode, p.stdout)
+    for extra, want in (([gap], ['267231', '113th Congress', '2013-04-17']), ([old_bill], ['legiscan.com/XX/bill/SB649/2013', '113th Congress'])):
+        write_csv(f'{B}/evidence.csv', ok_rows + extra, cols)
+        p = run('run_recipe.py', B, '--check-only', '7', ok=False)
+        assert p.returncode == 10 and 'the datasets on disk do not hold' in p.stdout and all(w in p.stdout for w in want), (p.returncode, p.stdout)
+        assert '2017-2018' in p.stdout and '"legiscan_live": true' in p.stdout, p.stdout
+    # the runner allowed the live API: it reads that line, no stop
+    assert run('run_recipe.py', B, '--check-only', '7', env={'LEGISCAN_LIVE': '1'}).returncode == 0
+    # step 12 stops BEFORE the verifier runs (a fake npx would record that it ran)
+    write_csv(f'{B}/evidence.csv', ok_rows + [gap], cols)
+    os.makedirs(f'{t}/bin'); open(f'{t}/bin/npx', 'w').write(f'#!/bin/sh\ntouch {t}/ran\n'); os.chmod(f'{t}/bin/npx', 0o755)
+    p = run('run_recipe.py', B, '--from', '12', '--to', '12', ok=False, env={'PATH': f'{t}/bin:' + os.environ['PATH']})
+    assert p.returncode == 10 and '267231' in p.stdout and not os.path.exists(f'{t}/ran'), (p.returncode, p.stdout)
+
+
+@check
 def run_state_until_by_name_stops_there_and_status_reports_from_the_files(t):
     """`--until plan` prints steps 1 and 2 and no more; an unknown step is refused; `--status` counts what is on disk."""
     S = f'{t}/stage5'; os.makedirs(f'{S}/batches'); os.makedirs(f'{S}/record-codes'); os.makedirs(f'{S}/search-plan-xx')
