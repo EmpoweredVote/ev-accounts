@@ -1,0 +1,95 @@
+{
+  "place": "Indianapolis (Consolidated City of Indianapolis and Marion County)",
+  "census_place_geoid": "1836003",
+  "stored_as": {
+    "governments.geo_id": "18097",
+    "governments.mtfcc": "G4020",
+    "governments.name": "Marion County, Indiana, US",
+    "government_id": "10dc8fce-2722-4301-a896-3bcad3d5e01e",
+    "note": "A COUNTY geoid, not the 7-character place geoid. Any coverage query keyed on length(geo_id)=7 reports Indiana's largest city as absent. See PROGRAM.md section 3."
+  },
+  "read_on": "2026-12-03",
+  "read_by": "chris@empowered.vote (DESKTOP-G6KDNN2)",
+  "scope_of_this_reading": "Headshot sourcing for the 24 seated officeholders with no photo, plus a roster-currency check on the 25-member council. This was NOT a full re-seed; terms and districts were not re-sourced.",
+
+  "structure_as_held": {
+    "offices_total": 64,
+    "seated": 63,
+    "vacant": 1,
+    "breakdown": {
+      "City-County Council": 25,
+      "Office of the Mayor": 1,
+      "Marion Superior Court Judge": 28,
+      "Indiana Circuit Court Judge - 19th Circuit": 1,
+      "county row officers": 9
+    },
+    "vacant_seat": {
+      "office": "Sheriff",
+      "office_id": "ad15e649-a298-4333-9569-cdf72b48a0ee",
+      "verdict": "CORRECTLY VACANT as held",
+      "reason": "Kerry Forestal resigned in early November 2026 after winning an Indiana Senate seat; the Indiana Constitution bars holding both. Chief Deputy Reginald Roney Sr. is interim. Kelvis Williams takes office 2027-01-01.",
+      "action": "None now. Seat Williams on or after 2027-01-01, not before."
+    }
+  },
+
+  "access": {
+    "council_roster": {
+      "method": "Public GraphQL endpoint behind the indy.gov SPA, found in the site's own vendor bundle.",
+      "endpoint": "https://api-us-east-1-indy.graphcms.com/v2/ckp3xrh1i657g01xp53az2mv4/master",
+      "query": "{ people(first:500){ id title name agency_group image { url width height fileName mimeType } } }",
+      "why_this_and_not_scraping": "www.indy.gov serves a 1.5 KB JS app shell for every agency URL - a clean HTTP 200 with no roster in it. The CMS returns 41 people across 14 agency groups, and each person's NAME and IMAGE are fields of the SAME record, so the name/photo pairing is the city's own rather than inferred from page order or filename. That removes the off-by-one class entirely.",
+      "legistar": "NOT APPLICABLE. Indianapolis is not a Legistar client; webapi.legistar.com returns 'LegistarConnectionString setting is not set up' for indianapolis, indy and indianapolis-in."
+    },
+    "judges": {
+      "indyjudges.org": "IndyBar's judicial-retention site. Flat /<first>-<last> slugs listed on the homepage. 17 existing rows were sourced here. It carries a page for Jeffrey Marchal that shows a STOCK PLACEHOLDER (img1.wsimg.com/isteam/stock/4008), not a portrait - so a 200 and a page is not a photo. It does not list Klineman, Dietrick or Clark Rogers at all.",
+      "indycourts.org": "The Marion Superior Court's own site (Squarespace). Publishes only the county seal and building photographs. No judge portraits anywhere.",
+      "verdict": "4 of 28 Superior Court judges have no freely-usable portrait. Ballotpedia was NOT used: its person photos are candidate-submitted and it cannot license them."
+    },
+    "waf": "None encountered. Plain curl with a full browser header set reached indy.gov, indyjudges.org and indycourts.org."
+  },
+
+  "licence": {
+    "value_written": "unknown",
+    "applies_to": "all 18 council headshots",
+    "evidence": "indy.gov publishes a Privacy Policy and NO photo, media, press-kit or copyright policy. Checked 2026-12-03 against the CMS activity list (600 activities): a 'privacy-policy' activity exists; there is no terms-of-use activity, and the 'press-releases' / Media Center activity has an empty description. The privacy policy text covers data collection and cookies only and says nothing about reuse of site content.",
+    "reasoning": "Only FEDERAL works are public domain (17 USC 105). A city's are not, and silence is not a grant. Do not upgrade this to press_use without reading a statement that grants it.",
+    "contrast": "Same rule, opposite answer, as Fishers (press_use, because its Media Toolkit offers the Mayor's headshot to reporters) and the same answer as Noblesville (unknown)."
+  },
+
+  "roster_drift_found": {
+    "summary": "23 of 25 councillors matched our data by name. Both mismatches were real seat changes we had missed, each confirmed against named reporting.",
+    "district_10": {
+      "we_held": "Ali Brown",
+      "actually": "Shaila Mulholland",
+      "ali_brown_resigned": "2026-09-10",
+      "mulholland_sworn_in": "2026-10-05",
+      "reason": "Brown left to lead the Indiana Alliance of Boys & Girls Clubs; Democratic precinct committee members caucused to fill the seat.",
+      "cms_state": "indy.gov already lists Mulholland and has dropped Brown."
+    },
+    "district_11": {
+      "we_held": "Crista Lee Wells",
+      "actually": "Jaclyn Fries",
+      "wells_resignation_effective": "2026-10-31",
+      "fries_caucus_win": "2026-11-23",
+      "caucus_margin": "11-3 over Carla Simon",
+      "cms_state": "indy.gov still listed Wells on 2026-12-03 and did not yet list Fries - so the CMS is authoritative for the pairing but LAGS on turnover. Do not treat it as a currency check on its own."
+    },
+    "lesson": "The CMS is the right source for name->photo, and the wrong source for who currently holds a seat. Cross-check turnover against reporting before trusting either our data or the city's roster."
+  },
+
+  "work_done": {
+    "CC_0586": {
+      "what": "18 council headshots - essentials.politician_images (type='default', licence 'unknown') plus politicians.photo_custom_url and photo_origin_url.",
+      "applied": "2026-12-03",
+      "controls": "Two tampers watched red on two different gates: a name mismatch fired pre-check 1 (the namesake guard, '1 of 18'); a wrong licence fired the post-verify ('0 of 18'). One change per tamper, each asserted present before the run.",
+      "verified": "57 of 63 seated officeholders now carry both the scalar and the image row, and the two agree. All 18 files serve live at 600x750 over HTTP."
+    }
+  },
+
+  "still_open": {
+    "occupancy": "Vacate District 10 (Ali Brown) and District 11 (Crista Lee Wells); seat Shaila Mulholland and Jaclyn Fries. Neither replacement exists in essentials.politicians.",
+    "headshots": "4 Marion Superior Court judges have no source: Christina R Klineman, Patrick J Dietrick, Jeffrey L Marchal, Clark Rogers.",
+    "stances": "Zero compass responses for all 63 seated officeholders. Operator scope set 2026-12-03: Mayor + 25 council + 8 row officers = 34 runs.",
+    "sheriff": "Seat Kelvis Williams on or after 2027-01-01."
+  }
+}
