@@ -199,7 +199,16 @@ migration that touches offices, terms or politicians.
 |---|---|
 | Places seeded by this programme | **2** — Fishers and Noblesville, both 2026-12-02 |
 | Next | **Anderson (1801468)**, Madison County, 55,199 — a NEW county, so its result archive has to be found again |
-| Migrations | `CC_0577` Fishers · `CC_0578` Fishers headshots · `CC_0579` Noblesville — all applied 2026-12-02 |
+| Migrations | `CC_0577` Fishers · `CC_0578` Fishers headshots · `CC_0579` Noblesville · `CC_0580` Noblesville headshots — all applied 2026-12-02 |
+
+🔴 **BANNERS ARE A SEPARATE PROGRAMME AND A SEPARATE REPO — see [`BANNERS.md`](BANNERS.md).**
+Measured 2026-12-02: of the 28 seeded Indiana places, **1 has a city banner** (Fort Wayne) and 27 do
+not, covering 2.3m people. ⚠ That is a QUALITY gap, not a blank page — all 92 Indiana counties have
+banners, so a city with no entry renders its county's picture instead (Fishers currently shows
+Hamilton County's). ▶ Do it **after a context clear**, start with the largest real cities rather than
+with Fishers and Noblesville, and present candidates in an artifact the operator can **adjust the crop
+in** — the desktop slice is only the middle 52.5% of the asset, which is how a broken banner shipped
+before.
 
 Fishers is seeded and verified end to end: 12 offices, 12 seated, **0 undated**, and a live
 `address-search` for 1 Municipal Drive returns the Mayor, the City Clerk, the City Court judge, the
