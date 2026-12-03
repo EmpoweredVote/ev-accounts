@@ -329,6 +329,20 @@ export async function searchPlaceNames(query: string, limit: number): Promise<Pl
     )
     SELECT geo_id, mtfcc, name, gov_state, geofence_state_fips, gov_type, has_local_data, sim, exact_match
     FROM deduped
+    -- 🔴 A SCHOOL DISTRICT IS NOT A PLACE A VOTER LOOKS UP. "Indianapolis Public Schools" ranked
+    -- ABOVE the city of Indianapolis itself, because the curated row outranks the Census one and
+    -- the query matched its name. School boards reach a reader through the school tier of a place
+    -- they actually live in, which is where their own seats already appear.
+    --
+    -- ⚠ FILTERED HERE, BEFORE THE LIMIT, not after mapping — filtering the mapped list would
+    -- silently return fewer candidates than the caller asked for, and make a page of results
+    -- reason the caller can see.
+    --
+    -- ⚠ BOTH SHAPES ARE EXCLUDED. A curated government carries gov_type 'School District'; a
+    -- Census school geofence carries one of the G54xx layers and may have NO gov_type at all,
+    -- in which case deriveAreaType() would have called it a City.
+    WHERE COALESCE(gov_type, '') <> 'School District'
+      AND COALESCE(mtfcc, '') NOT IN ('G5400', 'G5410', 'G5420')
     ORDER BY source_boost DESC, sim DESC, exact_match DESC, name ASC
     LIMIT $2
   `;
