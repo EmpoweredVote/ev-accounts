@@ -1,6 +1,9 @@
 #!/usr/bin/env python3 -I
 """Apply a federal-bills reload (108th-119th from govinfo BILLSTATUS) to essentials.
 
+NOTE (CA_0456): legislative_bills.topic_tags is dropped. CRS policy areas and subjects now live only in
+essentials.bill_source_subjects, written by src/lib/federal/federalBillsRefresh.ts. This script no longer writes them.
+
 Takes the bills.ndjson written by federal_bills_dryrun.py and builds a psql script.
 By DEFAULT it only writes files (nothing touches the database).
 
@@ -124,10 +127,10 @@ group by bioguide having count(distinct pid) = 1;
 
 insert into essentials.legislative_bills
   (session_id, external_id, jurisdiction, number, title, summary, raw_status, status_label, sponsor_id,
-   introduced_at, passed_at, signed_at, topic_tags, url, source)
+   introduced_at, passed_at, signed_at, url, source)
 select s.id, b.external_id, 'federal', b.number, b.title, b.summary, b.raw_status, b.status_label, bg.pid,
   b.introduced_at, b.passed_at, b.signed_at,
-  case when b.tags is null then null else string_to_array(b.tags, E'\x1f') end, b.url, 'congress'
+  b.url, 'congress'
 from stg_bills b
 join essentials.legislative_sessions s on s.jurisdiction='federal' and s.external_id=b.congress::text
 left join bg on bg.bioguide = b.sponsor_bioguide;

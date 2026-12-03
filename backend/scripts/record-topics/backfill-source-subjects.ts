@@ -5,13 +5,10 @@
  * Writes nothing without --apply.
  *
  *   cd backend
- *   npx tsx scripts/record-topics/backfill-source-subjects.ts --federal [--apply] [--after <uuid>]
  *   npx tsx scripts/record-topics/backfill-source-subjects.ts --state <cache-dir> [--apply] [--only IN,OH]
  *
- * --federal  Copies legislative_bills.topic_tags (source 'congress') into bill_source_subjects. The first tag is the
- *            CRS policy area when it is one of the seeded 34 (record_subject_map), the rest are CRS subjects. Reads
- *            the table in primary-key batches (one pass, off-peak; design §3). ⚠ The legacy column kept at most 10
- *            tags, so a bill with more CRS subjects is short of some until federal-bills next reloads its Congress.
+ * (The old --federal mode copied legislative_bills.topic_tags into bill_source_subjects. It is gone with that column, CA_0456;
+ *  the federal loader, src/lib/federal/federalBillsRefresh.ts, writes the CRS subjects itself.)
  * --state    Reads a local LegiScan dataset cache (<dir>/<ST>-<session>/<ST>/<session name>/bill/*.json), the same
  *            files the weekly job loads, so no LegiScan call is made. Stores subjects and fills empty summaries
  *            with the bill's description, for bills we already hold (matched on external_id legiscan-<bill_id>).
@@ -46,35 +43,6 @@ async function inTx<T>(fn: (c: { query: (t: string, p?: unknown[]) => Promise<an
   } finally {
     client.release();
   }
-}
-
-async function federal(): Promise<void> {
-  const { rows: pa } = await pool.query(
-    `SELECT subject FROM essentials.record_subject_map WHERE source = 'crs_policy_area' AND status = 'confirmed'`);
-  const policyAreas = new Set(pa.map((r) => r.subject as string));
-  if (policyAreas.size !== 34) throw new Error(`expected the 34 seeded CRS policy areas, found ${policyAreas.size} (is CA_0440 applied?)`);
-  let after = value('--after') ?? '00000000-0000-0000-0000-000000000000';
-  let bills = 0, added = 0, removed = 0, queued = 0, noPolicyArea = 0;
-  for (;;) {
-    const { rows } = await pool.query(
-      `SELECT id, topic_tags FROM essentials.legislative_bills
-        WHERE id > $1::uuid AND source = 'congress' ORDER BY id LIMIT ${BATCH}`, [after]);
-    if (!rows.length) break;
-    after = rows[rows.length - 1].id;
-    const subjectRows: SourceSubjectRow[] = [];
-    for (const r of rows) {
-      const tags = ((r.topic_tags ?? []) as string[]).map(cleanSubject).filter(Boolean);
-      tags.forEach((t, i) => {
-        const isPa = i === 0 && policyAreas.has(t);
-        subjectRows.push({ billId: r.id, source: isPa ? 'crs_policy_area' : 'crs_subject', subject: t });
-      });
-      if (!tags.length || !policyAreas.has(tags[0])) noPolicyArea++;
-    }
-    const res = await inTx((c) => syncSourceSubjects(c, rows.map((r) => r.id), ['crs_policy_area', 'crs_subject'], subjectRows));
-    bills += rows.length; added += res.added; removed += res.removed; queued += res.queued;
-    console.log(`federal: ${bills} bills, +${added} −${removed} subjects, ${queued} queued, ${noPolicyArea} with no policy area; last ${after}`);
-  }
-  console.log(`${apply ? 'APPLIED' : 'DRY RUN (rolled back)'} federal: ${bills} bills, ${added} subjects added, ${removed} removed, ${queued} queued`);
 }
 
 function* cachedBills(dir: string, only: Set<string> | null): Generator<{ state: string; files: string[] }> {
@@ -142,9 +110,8 @@ async function state(dir: string): Promise<void> {
 }
 
 try {
-  if (flag('--federal')) await federal();
-  else if (value('--state')) await state(value('--state')!);
-  else { console.error('usage: --federal | --state <cache-dir>  [--apply]'); process.exitCode = 2; }
+  if (value('--state')) await state(value('--state')!);
+  else { console.error('usage: --state <cache-dir>  [--apply]'); process.exitCode = 2; }
 } finally {
   await pool.end();
 }
