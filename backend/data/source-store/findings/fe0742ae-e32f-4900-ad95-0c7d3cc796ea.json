@@ -121,6 +121,64 @@
           "sha256": "ae675998f8c1f8452c32a45786d0d8aabdeb98943195c761f1973958a4c52574"
         }
       }
+    },
+    {
+      "id": "36a1bf1f0162bab590a2b0cdcd2e1a6cf6a26d367781e810dd76161d7a52859f",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/94/2025/0/SF/1527?body=Senate",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-1527-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of MN-SF-1527-2025 (Open States sponsor list): SF1527 (2025-2026 Regular): Minnesota Elections Integrity Act establishment and appropriation.",
+      "subjects": [
+        "photo ID to vote at the polls and register on election day",
+        "list of accepted identity and residence documents",
+        "provisional ballot for a voter without ID",
+        "voter identification card"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0), 2025-02-14; official copy, https://www.revisor.mn.gov/bills/94/2025/0/SF/1527/versions/0/ (Open States text id 90386031))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-SF-1527-2025.v0.html",
+          "sha256": "8959aad50ceb7339e4d114bf8124bdd324d89b442866797542fbb2ba6813d488"
+        }
+      }
+    },
+    {
+      "id": "8cd25f87ae8362cc9e482c92776523a7329f68582c8740215b0e170ecb7b6bfc",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/94/2026/0/SF/5050?body=Senate",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-5050-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-SF-5050-2025 (Open States sponsor list): SF5050 (2025-2026 Regular): Photo ID requirement to register to vote and to vote.",
+      "subjects": [
+        "photo ID and proof of residence to vote and to register at the polls",
+        "documentary proof of citizenship to register and vote (SAVE Minnesota Act)",
+        "voter identification card",
+        "provisional ballot or sworn affidavit if proof is unavailable"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0), 2026-04-08; official copy, https://www.revisor.mn.gov/bills/94/2026/0/SF/5050/versions/0/ (Open States text id 90379925))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-SF-5050-2025.v0.html",
+          "sha256": "fd9cc45bc6bf249490f8e2a2a92ff5632a6998096ee6fb92d1a04ac055225519"
+        }
+      }
     }
   ],
   "searches": []

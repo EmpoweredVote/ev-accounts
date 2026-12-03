@@ -1,0 +1,42 @@
+{
+  "id": "MN-SF-399-2021",
+  "scope": "state:mn",
+  "title": "SF399 (2021-2022 Regular): Noncompliant drivers license or identification card requirements modifications, technical changes, and appropriation",
+  "urls": [
+    "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF0399&ssn=0&y=2021",
+    "https://www.revisor.mn.gov/bills/text.php?number=SF399&version=0&session=ls92&session_year=2021&session_number=0&format=pdf"
+  ],
+  "version": "as-filed",
+  "sponsors": [
+    {
+      "name": "Bobby Joe Champion",
+      "role": "prime",
+      "version": "Open States sponsor list",
+      "politician_id": "24e523eb-c8b0-4b30-915b-6982c1d1a3cb"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "multi",
+      "other_topics": [
+        "local-immigration: Article 1, Sections 1-9 (Minn. Stat. 171) — noncompliant driver's license and ID card for a person who cannot show lawful presence",
+        "civil-rights: Article 2, Sections 6-8 (Minn. Stat. 171.12, 363A.28) — nondiscrimination, civil penalty and national origin discrimination rules for noncompliant licenses"
+      ]
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0), 2021-01-25; official copy, https://www.revisor.mn.gov/bills/92/2021/0/SF/399/versions/0/ (Open States text id 90358683))",
+    "fetched_at": "2026-12-03T22:39:35.181474Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-SF-399-2021.v0.html",
+      "sha256": "103777dc4b4d083fc156d5c96a12cc677a19e9f46a6361f6bdd1410dce6a531c"
+    },
+    "note": "Version 0, 2021-01-25. Mainly a driver's license bill (Article 1 eligibility and documents, Article 2 data practices and nondiscrimination, Article 3 voter registration); the voting part is Article 3 (2 sections). Struck/added: the bill adds 'that is not marked as provided in section 171.07, subdivision 1, paragraph (g), or 3, paragraph (g)' to clause (1); the quote shows clause (1) as it reads after the bill. Article 1, Section 9 (171.07, subd. 3) adds the same marking rule for ID cards. Effective August 1, 2021 for applications and issuance on or after that date. No vote recorded."
+  },
+  "operative_text": "Article 1, Section 8 (Minn. Stat. 171.07, subd. 1): (g) A noncompliant license issued under any of the following circumstances must be marked \"not for voting\" on the back side and must bear no other indication regarding lawful presence of the license holder: (1) the application is for first-time issuance of a license in Minnesota, and the applicant has not demonstrated United States citizenship; (2) the applicant's most recently issued noncompliant license or identification card is marked as required under this paragraph or subdivision 3, paragraph (g), and the applicant has not demonstrated United States citizenship; or (3) the applicant submits a document that identifies a temporary lawful status or admission period.\nArticle 3, Section 1 (Minn. Stat. 201.061, subd. 3): (1) presenting a driver's license or Minnesota identification card issued pursuant to section 171.07 that is not marked as provided in section 171.07, subdivision 1, paragraph (g), or 3, paragraph (g);\nArticle 3, Section 2 (uncodified): (a) The secretary of state shall inform each county auditor that a driver's license or Minnesota identification card must not be used or accepted for voter registration purposes under Minnesota Statutes, section 201.061, if it is marked as provided in Minnesota Statutes, section 171.07, subdivision 1, paragraph (g), or 3, paragraph (g)."
+}

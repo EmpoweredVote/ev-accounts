@@ -573,6 +573,32 @@
           "sha256": "0196bd28ff9fe894454b3dce0cece813991dd4e4a4738a0e34b7ee6c7e313f2b"
         }
       }
+    },
+    {
+      "id": "6375753340e773df359324b6549d517e9cc8cf7d614ee17ac3de5228db5f5285",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/94/2025/0/HF/2428?body=House",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-2428-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of MN-HF-2428-2025 (Open States sponsor list): HF2428 (2025-2026 Regular): Various laws related to election administration modified, absentee voting requirements and procedures modified, timelines modified, notice with absentee ballot applications and sample ballots required, and filing period for certain local offices modified..",
+      "subjects": [
+        "driver's license or ID number and Social Security last four required for online absentee application"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0), 2025-03-14; official copy, https://www.revisor.mn.gov/bills/94/2025/0/HF/2428/versions/0/ (Open States text id 90380466))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-HF-2428-2025.v0.html",
+          "sha256": "139ada8084b7aefb9fe5d183baf79c2aa01b1a628a07a9f1381c72d92afb6d03"
+        }
+      }
     }
   ],
   "searches": []

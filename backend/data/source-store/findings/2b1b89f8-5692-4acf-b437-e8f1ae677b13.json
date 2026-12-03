@@ -518,6 +518,32 @@
           "sha256": "bda79f8ca46dedd6830d4cec11d3dff4d39bffc54150d0d1b6bf46c34ffaad40"
         }
       }
+    },
+    {
+      "id": "23d83053da0829fbda9d7daf4af86dc0ad7b10d5b43d36f44af2d5d8f10f8ebf",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/94/2025/0/HF/2600?body=House",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-2600-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-HF-2600-2025 (Open States sponsor list): HF2600 (2025-2026 Regular): Voter registration provisions modified for individuals in jail, secretary of state required to make grants to sheriffs, and money appropriated..",
+      "subjects": [
+        "jail intake-form address accepted as proof of residence"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0), 2025-03-20; official copy, https://www.revisor.mn.gov/bills/94/2025/0/HF/2600/versions/0/ (Open States text id 90389707))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-HF-2600-2025.v0.html",
+          "sha256": "5012306d4c0da143cefe16894a7863fb0c7fff99c99ec622b0e5ebfc63ccd005"
+        }
+      }
     }
   ],
   "searches": []

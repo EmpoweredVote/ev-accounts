@@ -1,0 +1,792 @@
+{
+  "id": "MN-HF-1500-2019",
+  "scope": "state:mn",
+  "title": "HF1500 (2019-2020 Regular): Noncompliant driver's license or Minnesota identification card requirements modified and related changes made, including eligibility, proof of lawful presence, primary and secondary documentation, voter registration, and data practices; technical changes made; and money appropriated.",
+  "urls": [
+    "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF1500&ssn=0&y=2019",
+    "https://www.revisor.mn.gov/bills/text.php?number=HF1500&version=2&session=ls91&session_year=2019&session_number=0&type=div"
+  ],
+  "version": "other",
+  "sponsors": [
+    {
+      "name": "Ryan Winkler",
+      "role": "prime",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Aisha Gomez",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "81033847-4e48-4080-a0c5-8daf154a4761"
+    },
+    {
+      "name": "Rod Hamilton",
+      "role": "co",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Brad Tabke",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "cdcc38fe-555e-456f-9511-85f4cf7283e3"
+    },
+    {
+      "name": "Carlos Mariani",
+      "role": "co",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Hodan Hassan",
+      "role": "co",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Raymond Dehn",
+      "role": "co",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Mohamud Noor",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "afd02cc7-9c13-4345-b3b4-7a507c062414"
+    },
+    {
+      "name": "Fue Lee",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "556de586-e176-4e68-90de-1eabb24a5b4d"
+    },
+    {
+      "name": "Mary Kunesh",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "bb07b87a-b92b-426d-af32-9d505ff3bb7a"
+    },
+    {
+      "name": "Kaohly Her",
+      "role": "co",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Samantha Vang",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "ba34c6bc-b9cf-4097-aa83-fdc191a3622c"
+    },
+    {
+      "name": "Alice Mann",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "6fb577f3-ac0b-4faa-9685-d4a0485e4860"
+    },
+    {
+      "name": "Jay Xiong",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "36ac7eb0-5bb1-4fa6-b0e9-bc984a73fdb8"
+    },
+    {
+      "name": "Jamie Becker-Finn",
+      "role": "co",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Lyndon Carlson Sr.",
+      "role": "co",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Mike Freiberg",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "ace1dba6-9927-4224-9e45-6aef5b6b75d6"
+    },
+    {
+      "name": "Frank Hornstein",
+      "role": "co",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Cheryl Youakim",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "7d365578-3cfd-444b-80fa-bd6927b3b72c"
+    },
+    {
+      "name": "Jean Wagenius",
+      "role": "co",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Mike Howard",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "e6082f4d-56fd-4fc7-b29a-2da8ad703979"
+    },
+    {
+      "name": "Diane Loeffler",
+      "role": "co",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Dave Pinto",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "8ae767e1-a3bc-406d-a191-5fb5133ec190"
+    },
+    {
+      "name": "Liz Olson",
+      "role": "co",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Jamie Long",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "9e9ae384-03ef-4f76-831b-3ccc266509a4"
+    },
+    {
+      "name": "Jennifer Schultz",
+      "role": "co",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Alice Hausman",
+      "role": "co",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Peter Fischer",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "e6333290-8189-415a-af13-7cfc594ca86b"
+    },
+    {
+      "name": "Heather Edelson",
+      "role": "co",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Ruth Richardson",
+      "role": "co",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Todd Lippert",
+      "role": "co",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "John Huot",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "ff1fbc23-7d83-4b4e-93ca-22a58b60e481"
+    },
+    {
+      "name": "Connie Bernardy",
+      "role": "co",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Hunter Cantrell",
+      "role": "co",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Rena Moran",
+      "role": "co",
+      "version": "Open States sponsor list"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "multi",
+      "other_topics": [
+        "local-immigration: Article 1 and Article 2 — driver's licenses and ID cards without proof of lawful presence, data-sharing limits and nondiscrimination for holders (a judgment call on the topic)"
+      ]
+    }
+  ],
+  "votes": [
+    {
+      "date": "2019-04-05",
+      "body": "MN House",
+      "motion": "House Bill was passed as amended",
+      "kind": "roll-call",
+      "yes": 74,
+      "no": 52,
+      "absent": 0,
+      "note": "house.mn.gov roll call (read from the legislature) 90595684 https://www.house.mn.gov/cco/journals/2019-20/J0405033.htm#Page1867-HF1500",
+      "members": [
+        {
+          "name": "Patty Acomb",
+          "vote": "yea",
+          "politician_id": "f1f2ffaf-c9fb-4555-adf8-6c9c8114d9f3"
+        },
+        {
+          "name": "Kristin Bahner",
+          "vote": "yea",
+          "politician_id": "4269e293-60c0-4348-adca-7a2dbc98dd18"
+        },
+        {
+          "name": "Dave Baker",
+          "vote": "yea",
+          "politician_id": "70ad1a5d-f216-415e-a307-f31c83785abb"
+        },
+        {
+          "name": "Jamie Becker-Finn",
+          "vote": "yea"
+        },
+        {
+          "name": "Connie Bernardy",
+          "vote": "yea"
+        },
+        {
+          "name": "Robert Bierman",
+          "vote": "yea",
+          "politician_id": "32422c01-9158-4264-b2b9-b021e3438cce"
+        },
+        {
+          "name": "Jeff Brand",
+          "vote": "yea"
+        },
+        {
+          "name": "Hunter Cantrell",
+          "vote": "yea"
+        },
+        {
+          "name": "Andrew Carlson",
+          "vote": "yea"
+        },
+        {
+          "name": "Lyndon Carlson Sr.",
+          "vote": "yea"
+        },
+        {
+          "name": "Michelle (Shelly) Christensen",
+          "vote": "yea"
+        },
+        {
+          "name": "Anne Claflin",
+          "vote": "yea"
+        },
+        {
+          "name": "John (Jack) Considine Jr.",
+          "vote": "yea"
+        },
+        {
+          "name": "Raymond Dehn",
+          "vote": "yea"
+        },
+        {
+          "name": "Rob Ecklund",
+          "vote": "yea"
+        },
+        {
+          "name": "Heather Edelson",
+          "vote": "yea"
+        },
+        {
+          "name": "Steve Elkins",
+          "vote": "yea",
+          "politician_id": "7c525707-de26-453c-9d7b-166ab5dcf9e5"
+        },
+        {
+          "name": "Peter Fischer",
+          "vote": "yea",
+          "politician_id": "e6333290-8189-415a-af13-7cfc594ca86b"
+        },
+        {
+          "name": "Mike Freiberg",
+          "vote": "yea",
+          "politician_id": "ace1dba6-9927-4224-9e45-6aef5b6b75d6"
+        },
+        {
+          "name": "Aisha Gomez",
+          "vote": "yea",
+          "politician_id": "81033847-4e48-4080-a0c5-8daf154a4761"
+        },
+        {
+          "name": "Laurie Halverson",
+          "vote": "yea"
+        },
+        {
+          "name": "Rod Hamilton",
+          "vote": "yea"
+        },
+        {
+          "name": "Rick Hansen",
+          "vote": "yea",
+          "politician_id": "007efefd-7680-44b7-9f07-813340f52366"
+        },
+        {
+          "name": "Hodan Hassan",
+          "vote": "yea"
+        },
+        {
+          "name": "Alice Hausman",
+          "vote": "yea"
+        },
+        {
+          "name": "Kaohly Her",
+          "vote": "yea"
+        },
+        {
+          "name": "Frank Hornstein",
+          "vote": "yea"
+        },
+        {
+          "name": "Mike Howard",
+          "vote": "yea",
+          "politician_id": "e6082f4d-56fd-4fc7-b29a-2da8ad703979"
+        },
+        {
+          "name": "John Huot",
+          "vote": "yea",
+          "politician_id": "ff1fbc23-7d83-4b4e-93ca-22a58b60e481"
+        },
+        {
+          "name": "Ginny Klevorn",
+          "vote": "yea",
+          "politician_id": "34b532b9-de36-4647-82f1-6bc17ed0d627"
+        },
+        {
+          "name": "Erin Koegel",
+          "vote": "yea",
+          "politician_id": "3b0dc78e-e73a-47e7-b45a-73b880a1ab7c"
+        },
+        {
+          "name": "Carlie Kotyza-Witthuhn",
+          "vote": "yea",
+          "politician_id": "e3311ba8-aeed-497c-b61c-4487f7a22383"
+        },
+        {
+          "name": "Mary Kunesh",
+          "vote": "yea",
+          "politician_id": "bb07b87a-b92b-426d-af32-9d505ff3bb7a"
+        },
+        {
+          "name": "Fue Lee",
+          "vote": "yea",
+          "politician_id": "556de586-e176-4e68-90de-1eabb24a5b4d"
+        },
+        {
+          "name": "John Lesch",
+          "vote": "yea"
+        },
+        {
+          "name": "Tina Liebling",
+          "vote": "yea",
+          "politician_id": "73b22a9e-e9f8-4419-8f64-7c0ed9806da3"
+        },
+        {
+          "name": "Leon Lillie",
+          "vote": "yea",
+          "politician_id": "31699ccd-426b-4708-9a1d-bdaced1a56dc"
+        },
+        {
+          "name": "Todd Lippert",
+          "vote": "yea"
+        },
+        {
+          "name": "Dave Lislegard",
+          "vote": "yea"
+        },
+        {
+          "name": "Diane Loeffler",
+          "vote": "yea"
+        },
+        {
+          "name": "Jamie Long",
+          "vote": "yea",
+          "politician_id": "9e9ae384-03ef-4f76-831b-3ccc266509a4"
+        },
+        {
+          "name": "Tim Mahoney",
+          "vote": "yea"
+        },
+        {
+          "name": "Alice Mann",
+          "vote": "yea",
+          "politician_id": "6fb577f3-ac0b-4faa-9685-d4a0485e4860"
+        },
+        {
+          "name": "Carlos Mariani",
+          "vote": "yea"
+        },
+        {
+          "name": "Sandra Masin",
+          "vote": "yea"
+        },
+        {
+          "name": "Kelly Moller",
+          "vote": "yea",
+          "politician_id": "ac902e73-18b8-48dd-9409-657e8bb85af0"
+        },
+        {
+          "name": "Rena Moran",
+          "vote": "yea"
+        },
+        {
+          "name": "Kelly Morrison",
+          "vote": "yea"
+        },
+        {
+          "name": "Mary Murphy",
+          "vote": "yea"
+        },
+        {
+          "name": "Michael V. Nelson",
+          "vote": "yea"
+        },
+        {
+          "name": "Mohamud Noor",
+          "vote": "yea",
+          "politician_id": "afd02cc7-9c13-4345-b3b4-7a507c062414"
+        },
+        {
+          "name": "Liz Olson",
+          "vote": "yea"
+        },
+        {
+          "name": "Gene Pelowski",
+          "vote": "yea"
+        },
+        {
+          "name": "John Persell",
+          "vote": "yea"
+        },
+        {
+          "name": "Dave Pinto",
+          "vote": "yea",
+          "politician_id": "8ae767e1-a3bc-406d-a191-5fb5133ec190"
+        },
+        {
+          "name": "Jeanne Poppe",
+          "vote": "yea"
+        },
+        {
+          "name": "Laurie Pryor",
+          "vote": "yea"
+        },
+        {
+          "name": "Ruth Richardson",
+          "vote": "yea"
+        },
+        {
+          "name": "Steve Sandell",
+          "vote": "yea"
+        },
+        {
+          "name": "Julie Sandstede",
+          "vote": "yea"
+        },
+        {
+          "name": "Duane Sauke",
+          "vote": "yea"
+        },
+        {
+          "name": "Jennifer Schultz",
+          "vote": "yea"
+        },
+        {
+          "name": "Zack Stephenson",
+          "vote": "yea",
+          "politician_id": "a04547cf-8928-4638-9fe4-bef286cfba0f"
+        },
+        {
+          "name": "Mike Sundin",
+          "vote": "yea"
+        },
+        {
+          "name": "Brad Tabke",
+          "vote": "yea",
+          "politician_id": "cdcc38fe-555e-456f-9511-85f4cf7283e3"
+        },
+        {
+          "name": "Samantha Vang",
+          "vote": "yea",
+          "politician_id": "ba34c6bc-b9cf-4097-aa83-fdc191a3622c"
+        },
+        {
+          "name": "Jean Wagenius",
+          "vote": "yea"
+        },
+        {
+          "name": "Ami Wazlawik",
+          "vote": "yea"
+        },
+        {
+          "name": "Ryan Winkler",
+          "vote": "yea"
+        },
+        {
+          "name": "Dan Wolgamott",
+          "vote": "yea",
+          "politician_id": "bef03b5f-8da7-46b6-b609-433ffb993f10"
+        },
+        {
+          "name": "Jay Xiong",
+          "vote": "yea",
+          "politician_id": "36ac7eb0-5bb1-4fa6-b0e9-bc984a73fdb8"
+        },
+        {
+          "name": "Tou Xiong",
+          "vote": "yea",
+          "politician_id": "c5aac466-971e-4b44-ac6e-91c4cbfa39d7"
+        },
+        {
+          "name": "Cheryl Youakim",
+          "vote": "yea",
+          "politician_id": "7d365578-3cfd-444b-80fa-bd6927b3b72c"
+        },
+        {
+          "name": "Melissa Hortman",
+          "vote": "yea"
+        },
+        {
+          "name": "Tony Albright",
+          "vote": "nay"
+        },
+        {
+          "name": "Paul Anderson",
+          "vote": "nay",
+          "politician_id": "8d46d88e-ad1e-4a88-81c2-782da83d77f1"
+        },
+        {
+          "name": "Cal Bahr",
+          "vote": "nay",
+          "politician_id": "aa1104a3-2bf0-4fa5-81e4-00b3c95f649f"
+        },
+        {
+          "name": "Greg Boe",
+          "vote": "nay"
+        },
+        {
+          "name": "Brian Daniels",
+          "vote": "nay"
+        },
+        {
+          "name": "Kurt Daudt",
+          "vote": "nay"
+        },
+        {
+          "name": "Lisa Demuth",
+          "vote": "nay",
+          "politician_id": "e49ed577-d00e-402f-bf80-5546baae414f"
+        },
+        {
+          "name": "Bob Dettmer",
+          "vote": "nay"
+        },
+        {
+          "name": "Steve Drazkowski",
+          "vote": "nay",
+          "politician_id": "b697907e-c2ac-40d5-805d-c6a06d88943b"
+        },
+        {
+          "name": "Sondra Erickson",
+          "vote": "nay"
+        },
+        {
+          "name": "Dan Fabian",
+          "vote": "nay"
+        },
+        {
+          "name": "Mary Franson",
+          "vote": "nay",
+          "politician_id": "b96b430e-5ba7-42cc-825f-38e2dbceb466"
+        },
+        {
+          "name": "Pat Garofalo",
+          "vote": "nay"
+        },
+        {
+          "name": "Steve Green",
+          "vote": "nay",
+          "politician_id": "4aba3726-4227-4e5b-8498-8a05ff6119b0"
+        },
+        {
+          "name": "Matt Grossell",
+          "vote": "nay"
+        },
+        {
+          "name": "Glenn Gruenhagen",
+          "vote": "nay",
+          "politician_id": "9c835ab1-0d18-463f-a6ad-5991e1281523"
+        },
+        {
+          "name": "Bob Gunther",
+          "vote": "nay"
+        },
+        {
+          "name": "Barb Haley",
+          "vote": "nay"
+        },
+        {
+          "name": "John Heinrich",
+          "vote": "nay"
+        },
+        {
+          "name": "Josh Heintzeman",
+          "vote": "nay",
+          "politician_id": "0bfc2626-fbf0-44cc-bd0d-ffcd10b12d44"
+        },
+        {
+          "name": "Jerry Hertaus",
+          "vote": "nay"
+        },
+        {
+          "name": "Brian Johnson",
+          "vote": "nay"
+        },
+        {
+          "name": "Tony Jurgens",
+          "vote": "nay"
+        },
+        {
+          "name": "Deb Kiel",
+          "vote": "nay"
+        },
+        {
+          "name": "Jon Koznick",
+          "vote": "nay",
+          "politician_id": "ad0a254b-0082-41da-8eef-3567066d2bbf"
+        },
+        {
+          "name": "Sandy Layman",
+          "vote": "nay"
+        },
+        {
+          "name": "Ben Lien",
+          "vote": "nay"
+        },
+        {
+          "name": "Eric Lucero",
+          "vote": "nay",
+          "politician_id": "830820d7-c5a5-4dec-ba83-f8a785a2fb41"
+        },
+        {
+          "name": "Dale Lueck",
+          "vote": "nay"
+        },
+        {
+          "name": "Paul Marquart",
+          "vote": "nay"
+        },
+        {
+          "name": "Joe McDonald",
+          "vote": "nay",
+          "politician_id": "50ce958b-8215-41c2-afa0-cb993d31d2fd"
+        },
+        {
+          "name": "Shane Mekeland",
+          "vote": "nay",
+          "politician_id": "463cdab3-b3bd-4aa9-b834-bf573f4f34bf"
+        },
+        {
+          "name": "Jeremy Munson",
+          "vote": "nay"
+        },
+        {
+          "name": "Nathan Nelson",
+          "vote": "nay",
+          "politician_id": "bd04bd63-5a7b-44ba-a34f-a293b51de5b9"
+        },
+        {
+          "name": "Anne Neu Brindley",
+          "vote": "nay"
+        },
+        {
+          "name": "Bud Nornes",
+          "vote": "nay"
+        },
+        {
+          "name": "Tim O'Driscoll",
+          "vote": "nay",
+          "politician_id": "a146f476-d15d-40e5-948a-40724c920ca4"
+        },
+        {
+          "name": "Marion Rarick",
+          "vote": "nay",
+          "politician_id": "aecee77e-b104-43a1-a907-fc44287dfd06"
+        },
+        {
+          "name": "John Petersburg",
+          "vote": "nay"
+        },
+        {
+          "name": "Nels Pierson",
+          "vote": "nay"
+        },
+        {
+          "name": "John Poston",
+          "vote": "nay"
+        },
+        {
+          "name": "Duane Quam",
+          "vote": "nay",
+          "politician_id": "8f781313-476b-48a0-b80c-c57a683b7db8"
+        },
+        {
+          "name": "Kristin Robbins",
+          "vote": "nay",
+          "politician_id": "0a48874e-3d5a-4160-9481-a67cb23cfafc"
+        },
+        {
+          "name": "Linda Runbeck",
+          "vote": "nay"
+        },
+        {
+          "name": "Joe Schomacker",
+          "vote": "nay"
+        },
+        {
+          "name": "Peggy Scott",
+          "vote": "nay",
+          "politician_id": "15843ab1-33c5-480d-b4b4-c98935e9d880"
+        },
+        {
+          "name": "Chris Swedzinski",
+          "vote": "nay",
+          "politician_id": "394260b2-ddfe-4c6d-91dc-544d7fef9fe8"
+        },
+        {
+          "name": "Tama Theis",
+          "vote": "nay"
+        },
+        {
+          "name": "Paul Torkelson",
+          "vote": "nay",
+          "politician_id": "df16a6e7-95e5-4c40-b81e-690dfc7d3aeb"
+        },
+        {
+          "name": "Dean Urdahl",
+          "vote": "nay"
+        },
+        {
+          "name": "Bob Vogel",
+          "vote": "nay"
+        },
+        {
+          "name": "Nick Zerwas",
+          "vote": "nay"
+        }
+      ]
+    }
+  ],
+  "provenance": {
+    "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 2); official copy, https://www.revisor.mn.gov/bills/91/2019/0/HF/1500/versions/div/2/ (Open States text id 90346536))",
+    "fetched_at": "2026-12-03T22:39:35.181474Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-HF-1500-2019.v2.html",
+      "sha256": "683adbf1016c8eb279e11f26cff6edf8de2d154204fd461ba4c70999320c56fc"
+    },
+    "note": "Revisor version 2 ('div/2'); the file shows no date. House passed HF1500 as amended 2019-04-05 (74-52); this version's date is not shown, so it cannot be tied to the text voted on, and amendments after it are not in it. Broad: Articles 1-2 are driver's license / ID card rules (noncompliant license, lawful-presence documents, data practices, appropriations); the voter part is Article 3, Sections 1-2 only. The quoted 201.061 paragraph is existing law plus one addition: 'that is not marked as provided in section 171.07, subdivision 1, paragraph (g), or 3, paragraph (g)'. The marking itself is set in Article 1."
+  },
+  "operative_text": "Article 3, Section 1 (Minn. Stat. 201.061, subd. 3): (1) presenting a driver's license or Minnesota identification card issued pursuant to section 171.07 that is not marked as provided in section 171.07, subdivision 1, paragraph (g), or 3, paragraph (g); (2) presenting any document approved by the secretary of state as proper identification; (3) presenting one of the following: (i) a current valid student identification card from a postsecondary educational institution in Minnesota, if a list of students from that institution has been prepared under section 135A.17 and certified to the county auditor in the manner provided in rules of the secretary of state; or (ii) a current student fee statement that contains the student's valid address in the precinct together with a picture identification card; or (4) having a voter who is registered to vote in the precinct, or an employee employed by and working in a residential facility in the precinct and vouching for a resident in the facility, sign an oath in the presence of the election judge vouching that the voter or employee personally knows that the individual is a resident of the precinct.\nArticle 3, Section 2 (uncodified, county notification; election judge training): The secretary of state shall inform each county auditor that a driver's license or Minnesota identification card must not be used or accepted for voter registration purposes under Minnesota Statutes, section 201.061, if it is marked as provided in Minnesota Statutes, section 171.07, subdivision 1, paragraph (g), or 3, paragraph (g). EFFECTIVE DATE. This section is effective January 1, 2020."
+}

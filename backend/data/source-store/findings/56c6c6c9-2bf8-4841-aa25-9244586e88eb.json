@@ -205,6 +205,67 @@
           "sha256": "a752d9a288cf93ead3a42b22fa78e73845da03caf6a57a810d2091bb2631c6a1"
         }
       }
+    },
+    {
+      "id": "acb6283b7a5931dc11a52b8806e02c6455c8fb78b60fc41afc9e379ea46b91ef",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF0173&ssn=0&y=2021",
+      "date": "2021-05-03",
+      "date_precision": "day",
+      "instrument_id": "MN-SF-173-2021",
+      "act": "nay",
+      "motion": "Senate Third reading Passed",
+      "gate_by_topic": {
+        "voting-rights": "none"
+      },
+      "note": "MN Senate, Senate Third reading Passed, 2021-05-03: nay (tally 34–32); census gate: none.",
+      "subjects": [
+        "photo ID required to vote in person and to register on election day",
+        "proof of identity and residence with absentee ballots",
+        "free voter identification card",
+        "provisional ballot with seven-day cure or sworn affidavit"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 3), 2021-05-03; official copy, https://www.revisor.mn.gov/bills/92/2021/0/SF/173/versions/3/ (Open States text id 90357275))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-SF-173-2021.v3.html",
+          "sha256": "02e3dc440c28c7b2a2e545052844344f035695cf98363081e9b2f70462839239"
+        }
+      }
+    },
+    {
+      "id": "bf78ec897e57e250e87dc337b90e3351755c3db45392633123d985ca18b72a33",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF1065&ssn=0&y=2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-1065-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-SF-1065-2021 (Open States sponsor list): SF1065 (2021-2022 Regular): Voter registration and access improvement; voter intimidation prohibition; campaign finance system modernization; secret spending transparency and disclosure; redistricting fair principles creation; political contribution refund and campaign public subsidy programs repeal; appropriation.",
+      "subjects": [
+        "more documents accepted as proof of residence for election day registration",
+        "photo ID plus a bill or lease accepted as proof of residence",
+        "student photo ID accepted with a college housing list",
+        "proof-of-residence statement dropped from the absentee envelope"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0), 2021-02-15; official copy, https://www.revisor.mn.gov/bills/92/2021/0/SF/1065/versions/0/ (Open States text id 90364913))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-SF-1065-2021.v0.html",
+          "sha256": "9e5094cfd74d197b691e1b47b5b2ddb180a234e4d308b95163580d23639f0e2e"
+        }
+      }
     }
   ],
   "searches": []

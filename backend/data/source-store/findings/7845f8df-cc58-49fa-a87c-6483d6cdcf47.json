@@ -374,6 +374,170 @@
           "sha256": "5ddcf4cb29d3b78b4d30d39171d6bcdba8c1968ac24fd91256936e10bc42f7eb"
         }
       }
+    },
+    {
+      "id": "acb6283b7a5931dc11a52b8806e02c6455c8fb78b60fc41afc9e379ea46b91ef",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF0173&ssn=0&y=2021",
+      "date": "2021-05-03",
+      "date_precision": "day",
+      "instrument_id": "MN-SF-173-2021",
+      "act": "nay",
+      "motion": "Senate Third reading Passed",
+      "gate_by_topic": {
+        "voting-rights": "none"
+      },
+      "note": "MN Senate, Senate Third reading Passed, 2021-05-03: nay (tally 34–32); census gate: none.",
+      "subjects": [
+        "photo ID required to vote in person and to register on election day",
+        "proof of identity and residence with absentee ballots",
+        "free voter identification card",
+        "provisional ballot with seven-day cure or sworn affidavit"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 3), 2021-05-03; official copy, https://www.revisor.mn.gov/bills/92/2021/0/SF/173/versions/3/ (Open States text id 90357275))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-SF-173-2021.v3.html",
+          "sha256": "02e3dc440c28c7b2a2e545052844344f035695cf98363081e9b2f70462839239"
+        }
+      }
+    },
+    {
+      "id": "70e5d88687fca63272ae4cd32629083eeee5f1cacc5c419ea1aba7067a8d9873",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF1067&ssn=0&y=2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-1067-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of MN-SF-1067-2021 (Open States sponsor list): SF1067 (2021-2022 Regular): Voter registration and access improvement; voter intimidation prohibition; campaign finance system modernization; secret spending transparency and disclosure; redistricting fair principles creation; political contribution refund and campaign public subsidy programs repeal; appropriation.",
+      "subjects": [
+        "more documents accepted as proof of residence on election day",
+        "photo ID plus a bill or lease accepted as proof of residence",
+        "student ID accepted as proof of residence"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0), 2021-02-15; official copy, https://www.revisor.mn.gov/bills/92/2021/0/SF/1067/versions/0/ (Open States text id 90360213))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-SF-1067-2021.v0.html",
+          "sha256": "ec9c67ed1c45011b5f8c84c15ea71ca1685f63c194a876a14fc4fc0c43271972"
+        }
+      }
+    },
+    {
+      "id": "f0423770acf0ad46e353b3adeb5cf2707ae90709f016176600c9490f6e432b65",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/94/2025/0/SF/120?body=Senate",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-120-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of MN-SF-120-2025 (Open States sponsor list): SF120 (2025-2026 Regular): Recognizing a medical bill as proof of residence on election day rule amendment required by the Secretary of State.",
+      "subjects": [
+        "medical bill accepted as proof of residence on election day"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0), 2025-01-14; official copy, https://www.revisor.mn.gov/bills/94/2025/0/SF/120/versions/0/ (Open States text id 90382812))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-SF-120-2025.v0.html",
+          "sha256": "cabfc76ca8179405268617b8ddab62de05cf69cd1b95782b547d0ad291afbf7a"
+        }
+      }
+    },
+    {
+      "id": "b28fe0a915cb2d0a36fb7e3dac4c38666c09d5bd9b0e27e96b947a0a9da9900d",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF4390&ssn=0&y=2020",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-4390-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of MN-SF-4390-2019 (Open States sponsor list): SF4390 (2019-2020 Regular): Medical bill as proof of residence for election day registration.",
+      "subjects": [
+        "medical bill accepted as proof of residence on election day"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0); official copy, https://www.revisor.mn.gov/bills/91/2020/0/SF/4390/versions/0/ (Open States text id 90350370))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-SF-4390-2019.v0.html",
+          "sha256": "1ebc33c3e59feba475b26faafb852f229dc5c2835e12c9be46651e18caad212e"
+        }
+      }
+    },
+    {
+      "id": "2aebb786e487fbaf560f1f2e1560bbb26fa40534d8a26edbc19781df3a64ca14",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF4432&ssn=0&y=2024",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-4432-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-SF-4432-2023 (Open States sponsor list): SF4432 (2023-2024 Regular): Local election and certain absentee voting provisions modifications.",
+      "subjects": [
+        "ID number required for online absentee applications in more elections"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 1), 2024-03-07; official copy, https://www.revisor.mn.gov/bills/93/2024/0/SF/4432/versions/1/ (Open States text id 90376975))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-SF-4432-2023.v1.html",
+          "sha256": "5c8e6c9ff089ba7f85d4856c821505518b900180ab2d0299311f44e2cc09d1e7"
+        }
+      }
+    },
+    {
+      "id": "bce7e359adcce5e48a8243a163f0530deeac2fee22899b419830fb37f22a301e",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF0066&ssn=0&y=2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-66-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of MN-SF-66-2021 (Open States sponsor list): SF66 (2021-2022 Regular): Election day voter registration use of medical bill to prove residency authorization.",
+      "subjects": [
+        "medical bill accepted as proof of residence on election day"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0), 2021-01-13; official copy, https://www.revisor.mn.gov/bills/92/2021/0/SF/66/versions/0/ (Open States text id 90355986))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-SF-66-2021.v0.html",
+          "sha256": "3475c6f9b4fb087762771b1ee40e311dd8bceb0510d24cd4ff8c0caa195789ed"
+        }
+      }
     }
   ],
   "searches": []

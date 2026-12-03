@@ -314,6 +314,64 @@
         "fetched_at": "2026-11-19T22:29:41.156Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "4ebb9ba52f7d2cae0e10ae5a10ee75af582fc02dcff2047b7e19f56898792051",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF2732&ssn=0&y=2022",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-2732-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-HF-2732-2021 (Open States sponsor list): HF2732 (2021-2022 Regular): Voter ID required to register and vote, absentee ballot provisions modified, and money appropriated..",
+      "subjects": [
+        "photo ID to vote at the polls and by mail",
+        "photo ID plus proof of residence to register on election day",
+        "provisional ballot for a voter without ID",
+        "free voter identification card"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0), 2022-01-24; official copy, https://www.revisor.mn.gov/bills/92/2022/0/HF/2732/versions/0/ (Open States text id 90361317))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-HF-2732-2021.v0.html",
+          "sha256": "70c77b2fdda576be770f4dd11abf70a3b131b732607ffea643db7d8fe29fec77"
+        }
+      }
+    },
+    {
+      "id": "4abcaafbbb0217faade4aef0b7a92c6f3b78fd5f37501120f953fe4d1213df81",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0573&ssn=0&y=2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-573-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-HF-573-2023 (Open States sponsor list): HF573 (2023-2024 Regular): Photo ID required to register to vote and to vote; voter ID card created; provisional ballots established; compensation methods prohibited; identification of individuals acting as agent for absentee voter or providing assistance to voter required; counties, municipalities, and school districts prohibited from accepting contributions; absentee voting requirements amended; and money appropriated..",
+      "subjects": [
+        "photo ID to vote at the polls and to register on election day",
+        "list of accepted ID and address documents",
+        "provisional ballot with 7-day cure or sworn affidavit if no ID",
+        "voter identification card (free state card)"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0), 2023-01-19; official copy, https://www.revisor.mn.gov/bills/93/2023/0/HF/573/versions/0/ (Open States text id 90374905))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-HF-573-2023.v0.html",
+          "sha256": "790d08be8d630d9648289391e9374602773c72b39dd6e3865bbec949f0b38f2d"
+        }
+      }
     }
   ],
   "searches": [

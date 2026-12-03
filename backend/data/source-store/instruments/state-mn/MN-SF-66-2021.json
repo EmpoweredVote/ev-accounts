@@ -1,0 +1,39 @@
+{
+  "id": "MN-SF-66-2021",
+  "scope": "state:mn",
+  "title": "SF66 (2021-2022 Regular): Election day voter registration use of medical bill to prove residency authorization",
+  "urls": [
+    "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF0066&ssn=0&y=2021",
+    "https://www.revisor.mn.gov/bills/text.php?number=SF66&version=0&session=ls92&session_year=2021&session_number=0&format=pdf"
+  ],
+  "version": "as-filed",
+  "sponsors": [
+    {
+      "name": "Steve Cwodzinski",
+      "role": "prime",
+      "version": "Open States sponsor list",
+      "politician_id": "7845f8df-cc58-49fa-a87c-6483d6cdcf47"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0), 2021-01-13; official copy, https://www.revisor.mn.gov/bills/92/2021/0/SF/66/versions/0/ (Open States text id 90355986))",
+    "fetched_at": "2026-12-03T22:39:35.181474Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-SF-66-2021.v0.html",
+      "sha256": "3475c6f9b4fb087762771b1ee40e311dd8bceb0510d24cd4ff8c0caa195789ed"
+    },
+    "note": "Revisor version 0 (as introduced), dated 2021-01-13; no vote on record. The section is a free-standing uncodified section; it also lets the secretary use the good cause rulemaking exemption (Minn. Stat. 14.388). Effective the day following final enactment."
+  },
+  "operative_text": "Section 1 (uncodified): The secretary of state must amend Minnesota Rules, section 8200.5100, subpart 2, to allow an eligible voter to prove residence in a precinct on election day by presenting a medical bill. The amendment to the rule must be effective no later than August 1, 2021."
+}

@@ -1,0 +1,41 @@
+{
+  "id": "MN-SF-1856-2017",
+  "scope": "state:mn",
+  "title": "SF1856 (2017-2018 Regular): Driver's licenses and Minnesota identification cards requirements modification; driving card issuance authorization; election judges notification and training requirement",
+  "urls": [
+    "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF1856&ssn=0&y=2017",
+    "https://www.revisor.mn.gov/bills/text.php?number=SF1856&version=0&session=ls90&session_year=2017&session_number=0"
+  ],
+  "version": "as-filed",
+  "sponsors": [
+    {
+      "name": "Scott Dibble",
+      "role": "prime",
+      "version": "Open States sponsor list",
+      "politician_id": "22d35adf-72f2-4b26-b151-579f53c8f2c8"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "multi",
+      "other_topics": [
+        "local-immigration: Sections 1, 5, 6 (Minn. Stat. 171.01, 171.06, 171.07) — creates a driving card for people without proof of lawful presence and accepts foreign passport plus birth certificate as proof of identity for it"
+      ]
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0); official copy, https://www.revisor.mn.gov/bills/90/2017/0/SF/1856/versions/0/ (Open States text id 90340581))",
+    "fetched_at": "2026-12-03T22:39:35.181474Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-SF-1856-2017.v0.html",
+      "sha256": "0826c7e71ceeba2f2ee03f38b21caeb67f5de10a3ffdc918b68f4029b0b60f78"
+    },
+    "note": "Revisor version 0 as introduced (no date in data); no votes. Mainly a driver's-license bill; the voting part is Sections 2 and 7 of 9. Effective January 1, 2018."
+  },
+  "operative_text": "Section 2 (new Minn. Stat. 171.02, subd. 6): A driving card may only be used to operate the appropriate type of motor vehicle. A driving card may not be used or accepted for voter registration purposes under section 201.061.\nSection 7 (uncodified): (a) The secretary of state shall inform each county auditor that a driving card or Minnesota identification card must not be used or accepted for voter registration purposes under Minnesota Statutes, section 201.061, if it bears an inscription specified under Minnesota Statutes, section 171.07, subdivision 1c.\nSection 7 (uncodified): (b) Each county auditor must inform all election officials and election judges hired for an election that driver's licenses and Minnesota identification cards identified under paragraph (a) must not be used or accepted for voter registration purposes under Minnesota Statutes, section 201.061. County auditors and municipal clerks must include this information in all election judge training courses."
+}

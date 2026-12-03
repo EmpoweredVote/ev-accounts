@@ -801,6 +801,93 @@
           "sha256": "1b5fa602ff0b9e46ef3dded5023ccb3f194e4995d37cde77bd24940564534d85"
         }
       }
+    },
+    {
+      "id": "acb6283b7a5931dc11a52b8806e02c6455c8fb78b60fc41afc9e379ea46b91ef",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF0173&ssn=0&y=2021",
+      "date": "2021-05-03",
+      "date_precision": "day",
+      "instrument_id": "MN-SF-173-2021",
+      "act": "nay",
+      "motion": "Senate Third reading Passed",
+      "gate_by_topic": {
+        "voting-rights": "none"
+      },
+      "note": "MN Senate, Senate Third reading Passed, 2021-05-03: nay (tally 34–32); census gate: none.",
+      "subjects": [
+        "photo ID required to vote in person and to register on election day",
+        "proof of identity and residence with absentee ballots",
+        "free voter identification card",
+        "provisional ballot with seven-day cure or sworn affidavit"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 3), 2021-05-03; official copy, https://www.revisor.mn.gov/bills/92/2021/0/SF/173/versions/3/ (Open States text id 90357275))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-SF-173-2021.v3.html",
+          "sha256": "02e3dc440c28c7b2a2e545052844344f035695cf98363081e9b2f70462839239"
+        }
+      }
+    },
+    {
+      "id": "28374deabd660353df964c5f0a66450624e7d0dc016862dabb2fd6e7955a0db2",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF1069&ssn=0&y=2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-1069-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-SF-1069-2021 (Open States sponsor list): SF1069 (2021-2022 Regular): Voter registration and access improvement; voter intimidation prohibition; campaign finance system modernization; secret spending transparency and disclosure; redistricting fair principles creation; political contribution refund and campaign public subsidy programs repeal; appropriation.",
+      "subjects": [
+        "more documents accepted as proof of residence on election day",
+        "photo ID plus a bill or lease accepted as proof of residence",
+        "student ID accepted as proof of residence"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0), 2021-02-15; official copy, https://www.revisor.mn.gov/bills/92/2021/0/SF/1069/versions/0/ (Open States text id 90357627))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-SF-1069-2021.v0.html",
+          "sha256": "9fa03666b8f25b0484e20dcae7291e72c9eb00ca10f7ee67596ed61666530b9a"
+        }
+      }
+    },
+    {
+      "id": "0100e998f0c96b4df96064479ef22e94837b5aefbaa14acee7ebe198dc36bac3",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF2813&ssn=0&y=2019",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-2813-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of MN-SF-2813-2019 (Open States sponsor list): SF2813 (2019-2020 Regular): Noncompliant driver's license (consular identification) or identification card and related changes modifications.",
+      "subjects": [
+        "license marked \"not for voting\" not accepted as proof of residence for election-day registration",
+        "election judges told not to accept marked licenses"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0); official copy, https://www.revisor.mn.gov/bills/91/2019/0/SF/2813/versions/0/ (Open States text id 90349498))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-SF-2813-2019.v0.html",
+          "sha256": "14f93ef8d0ff82a6b5d7aaa8f5cb89c2419f64594db3e36aca8d91c290dca21e"
+        }
+      }
     }
   ],
   "searches": []

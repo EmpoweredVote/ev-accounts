@@ -371,6 +371,34 @@
           "sha256": "23ced56c4d8b641f87a6cd451882bea2b329e2142d748ca10b2ffe58110b9718"
         }
       }
+    },
+    {
+      "id": "91be63c52b4db8b08738c76f936573047e0eb734cac034bb775e3ee06a767e5d",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/94/2025/0/SF/3315?body=Senate",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-3315-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of MN-SF-3315-2025 (Open States sponsor list): SF3315 (2025-2026 Regular): Voters who register on election day requirement to cast provisional ballots.",
+      "subjects": [
+        "provisional ballot for every election-day registrant",
+        "no proof-of-residence documents or vouching to register on election day",
+        "no proof of residence for absentee registration"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0), 2025-04-03; official copy, https://www.revisor.mn.gov/bills/94/2025/0/SF/3315/versions/0/ (Open States text id 90386051))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-SF-3315-2025.v0.html",
+          "sha256": "c4b90681c57f8a521156cf6bb0b9d46051abb41785f7309798024ee95c8633cc"
+        }
+      }
     }
   ],
   "searches": []

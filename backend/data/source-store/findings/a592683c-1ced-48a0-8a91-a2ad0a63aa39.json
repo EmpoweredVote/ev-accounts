@@ -145,6 +145,35 @@
           "sha256": "e052544998642d885c2e26218b476bf1d4d2656cc26889252ac5601a57b3adc1"
         }
       }
+    },
+    {
+      "id": "56e71e05e11686719506b80c1eb9bfdb425a0897bc30184348916a55dd8a992c",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/94/2026/0/HF/5045?body=House",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-5045-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-HF-5045-2025 (Open States sponsor list): HF5045 (2025-2026 Regular): Photo ID required to register to vote and to vote, SAVE Minnesota Act established, proof of citizenship to vote required, voter identification card created, provisional ballots established, driver's license requirements modified, and money appropriated..",
+      "subjects": [
+        "photo ID to vote at the polls and to register on election day",
+        "proof of citizenship (passport, REAL ID, birth certificate) to register and vote",
+        "provisional ballot with 7-day cure or sworn affidavit if no documents",
+        "voter identification card (free state card)"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0), 2026-04-20; official copy, https://www.revisor.mn.gov/bills/94/2026/0/HF/5045/versions/0/ (Open States text id 90380714))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-HF-5045-2025.v0.html",
+          "sha256": "544972baa6036c5562942ce99f4d7bb9c7d3d420f9cad081c70e30600b0cb5e6"
+        }
+      }
     }
   ],
   "searches": []

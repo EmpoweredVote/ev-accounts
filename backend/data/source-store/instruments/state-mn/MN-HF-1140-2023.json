@@ -1,0 +1,45 @@
+{
+  "id": "MN-HF-1140-2023",
+  "scope": "state:mn",
+  "title": "HF1140 (2023-2024 Regular): Technical and policy changes made to elections administration provisions.",
+  "urls": [
+    "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF1140&ssn=0&y=2023",
+    "https://www.revisor.mn.gov/bills/text.php?number=HF1140&version=1&session=ls93&session_year=2023&session_number=0&format=pdf"
+  ],
+  "version": "other",
+  "sponsors": [
+    {
+      "name": "Mike Freiberg",
+      "role": "prime",
+      "version": "Open States sponsor list",
+      "politician_id": "ace1dba6-9927-4224-9e45-6aef5b6b75d6"
+    },
+    {
+      "name": "Emma Greenman",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "a9303183-ae2a-4c1b-9777-587bb356f488"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 1), 2023-03-13; official copy, https://www.revisor.mn.gov/bills/93/2023/0/HF/1140/versions/1/ (Open States text id 90370982))",
+    "fetched_at": "2026-12-03T22:39:35.181474Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-HF-1140-2023.v1.html",
+      "sha256": "74799d2cf742a7f7a93ef5a38e281adbb2b2afd4b1a485136e0f87cb9958c7b2"
+    },
+    "note": "Revisor version 1 (first engrossment), 2023-03-13; the data labels it 'Introduced'. No floor vote recorded in the data; amendments after version 1 are not in it. Broad technical elections bill (program-participant ballots, online registration, voter-list maintenance, challenges, absentee deadlines, early voting, ballot boards, candidates, canvass, etc.); ID/residence-proof is only 201.061 subd. 3(c), Section 3 of many. Reviewer: a close call; if only a change to who the facility definition covers is judged not to change a document, mark false. Other ID text (online-registration verification, ID numbers in 201.071, 203B.12) is unchanged apart from lettering."
+  },
+  "operative_text": "Section 3 (Minn. Stat. 201.061, subd. 3, para. (a)(4), existing text kept): (4) having a voter who is registered to vote in the precinct, or an employee employed by and working in a residential facility in the precinct and vouching for a resident in the facility, sign an oath in the presence of the election judge vouching that the voter or employee personally knows that the individual is a resident of the precinct.\nSection 3 (Minn. Stat. 201.061, subd. 3, para. (c)): (c) \"Residential facility\" means transitional housing as defined in section 256E.33, subdivision 1; a supervised living facility licensed by the commissioner of health under section 144.50, subdivision 6; a nursing home as defined in section 144A.01, subdivision 5; an assisted living facility licensed by the commissioner of health under chapter 144G; a veterans home operated by the board of directors of the Minnesota Veterans Homes under chapter 198; a residence licensed by the commissioner of human services to provide a residential program as defined in section 245A.02, subdivision 14; a residential facility for persons with a developmental disability licensed by the commissioner of human services under section 252.28; setting authorized to provide housing support as defined in section 256I.03, subdivision 3; a shelter for battered women as defined in section 611A.37, subdivision 4; a supervised publicly or privately operated shelter or dwelling designed to provide temporary living accommodations for the homeless; a facility where a provider operates a residential treatment program as defined in section 245.462, subdivision 23; or a facility where a provider operates an adult foster care program as defined in section 245A.02, subdivision 6c."
+}

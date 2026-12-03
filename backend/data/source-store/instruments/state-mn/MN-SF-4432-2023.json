@@ -1,0 +1,51 @@
+{
+  "id": "MN-SF-4432-2023",
+  "scope": "state:mn",
+  "title": "SF4432 (2023-2024 Regular): Local election and certain absentee voting provisions modifications",
+  "urls": [
+    "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF4432&ssn=0&y=2024",
+    "https://www.revisor.mn.gov/bills/text.php?number=SF4432&version=1&session=ls93&session_year=2024&session_number=0&format=pdf"
+  ],
+  "version": "other",
+  "sponsors": [
+    {
+      "name": "Bonnie Westlin",
+      "role": "prime",
+      "version": "Open States sponsor list",
+      "politician_id": "51a9e676-8adb-4682-b121-aed21a58e66f"
+    },
+    {
+      "name": "Ann Rest",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "3295d8e3-953f-4312-b660-a08b5ba8d862"
+    },
+    {
+      "name": "Steve Cwodzinski",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "7845f8df-cc58-49fa-a87c-6483d6cdcf47"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 1), 2024-03-07; official copy, https://www.revisor.mn.gov/bills/93/2024/0/SF/4432/versions/1/ (Open States text id 90376975))",
+    "fetched_at": "2026-12-03T22:39:35.181474Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-SF-4432-2023.v1.html",
+      "sha256": "5c8e6c9ff089ba7f85d4856c821505518b900180ab2d0299311f44e2cc09d1e7"
+    },
+    "note": "Version read is Revisor version 1 (dated 2024-03-07), not version 0; the data's label 'Introduced' is ignored. No passage vote in the data; amendments after this version are not in it. Borderline: the only change to the ID-number rule is Section 1 striking 'For a federal, state, or county election,' (so the website rule covers all elections) and adding that it does not apply to a March town election; paragraph (d) and 203B.07 subd. 3 (ID number on the envelope certificate) are existing text, quoted for context. Section 1 effective September 1, 2025 for elections on or after November 4, 2025. Broad election-law bill: also local-election and absentee timing items, the witness for absentee ballots (Section 2 strikes 'registered to vote in Minnesota' and requires the witness to be at least 18 and a citizen), counting late absentee ballots, exit polling (new 204C.06 subd. 1a(b): an exit pollster shows photo identification to the head judge, which is not a voter rule), 24-hour canvass staying time, and a repealer of 383B.031 (Hennepin County board vacancies)."
+  },
+  "operative_text": "Section 1 (Minn. Stat. 203B.04, subd. 1): (b) An absentee ballot application may alternatively be submitted electronically through a secure website that shall be maintained by the secretary of state for this purpose. Notwithstanding paragraph (d), the secretary of state must require applicants using the website to submit the applicant's email address and verifiable Minnesota driver's license number, Minnesota state identification card number, or the last four digits of the applicant's Social Security number. This paragraph does not apply to a town election held in March.\nSection 1 (Minn. Stat. 203B.04, subd. 1, paragraph (d)): (d) An application shall be approved if it is timely received, signed and dated by the applicant, contains the applicant's name and residence and mailing addresses, date of birth, and at least one of the following: (1) the applicant's Minnesota driver's license number; (2) Minnesota state identification card number; (3) the last four digits of the applicant's Social Security number; or (4) a statement that the applicant does not have any of these numbers.\nSection 2 (Minn. Stat. 203B.07, subd. 3): The certificate shall contain space for the voter's Minnesota driver's license number, state identification number, or the last four digits of the voter's Social Security number, or to indicate that the voter does not have one of these numbers. The space must be designed to ensure that the voter provides the same type of identification as provided on the voter's absentee ballot application for purposes of comparison."
+}

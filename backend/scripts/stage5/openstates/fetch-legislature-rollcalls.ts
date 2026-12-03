@@ -661,10 +661,10 @@ const MN_ORDINAL_SESSION = ['1st', '2nd', '3rd', '4th', '5th', '6th', '7th', '8t
  * the other chamber's. Any other row with a tally stops the tool.
  */
 export const MN_FLOOR_ACTION: Record<'Senate' | 'House', RegExp> = {
-  Senate: /^(?:Third reading(?: Passed| Failed| as amended)?|Senate adopted (?:CC|conference committee) report and repassed bill|Repassed(?: the bill)?|Bill was repassed(?: as amended(?: by Conference)?)?|Veto overridden?|Repassed, the objections of the Governor notwithstanding)$/i,
-  House: /^(?:Bill was (?:passed|repassed|not passed)(?: as amended(?: by Conference| by Senate)?)?|Bill was (?:passed|repassed), the objections of the Governor notwithstanding)$/i,
+  Senate: /^(?:Third reading(?: Passed(?: as amended)?| Failed(?: to pass)?| as amended)?|Senate adopted (?:CC|conference committee) report and repassed bill|Repassed(?: the bill)?|Bill was repassed(?: as amended(?: by Conference)?)?|Veto overridden?|Repassed, the objections of the Governor notwithstanding)$/i,
+  House: /^(?:Bill was (?:passed|repassed|not passed)(?: as amended(?: by Conference| by (?:the )?Senate)?)?|Bill was (?:passed|repassed), the objections of the Governor notwithstanding)$/i,
 };
-export const MN_MOTION_ACTION = /^(?:Motion\b|Point of order\b|Amendment\b|Amended\b|Call of the (?:House|Senate)\b|Appeal\b|Ruling\b|Rule \d|Question divided\b|Senate concurred?\b|House concurred?\b|Concurred?\b|Laid on table\b|Lay on table\b|Taken from table\b|Reconsider\b|Speaker\b|Chair\b|Special Order: Amended\b|Final passage\b.*\bmotion\b)/i;
+export const MN_MOTION_ACTION = /^(?:Motion\b|Committee report\b|Point of order\b|Amendment\b|Amended\b|Call of the (?:House|Senate)\b|Appeal\b|Ruling\b|Rule \d|Question divided\b|Senate concurred?\b|House concurred?\b|Concurred?\b|Laid on table\b|Lay on table\b|Taken from table\b|Reconsider\b|Speaker\b|Chair\b|Special Order: Amended\b|Final passage\b.*\bmotion\b)/i;
 const MN_CC_ADOPTED = /^Senate adopted (?:CC|conference committee) report and repassed bill$/i;
 export const MN_OTHER_CHAMBER: Record<'Senate' | 'House', RegExp> = { Senate: /^House\b/i, House: /^Senate\b/i };
 
