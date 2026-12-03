@@ -15,6 +15,7 @@
 -- MERGE ORDER: merge the code (this PR) BEFORE applying. Until the loader stops writing the column, dropping it makes
 --   the weekly federal refresh fail.
 -- Slot: CA_0456, reserved from the allocator. Idempotent.
+-- APPLIED to prod 2026-12-03 (dry-run clean first; code from #1718 was live before it ran).
 
 BEGIN;
 
