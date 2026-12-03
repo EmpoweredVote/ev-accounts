@@ -747,35 +747,47 @@ export const PLACE_LOADED_STATES = new Set([
  * is a separate claim, made here, at the single point every consumer reads
  * `place_name` from.
  *
- * COMPLETE as measured against production 2026-12-02: of all 13,604 G4110 rows, the
- * names matching /(balance|government|urban county|city and borough|metropolitan|
- * consolidated|unified)/ are exactly these 15. Only Indianapolis is inside
- * PLACE_LOADED_STATES today; the other 14 are latent and become voter-visible the
- * day AK, GA, KS, KY or TN load places.
+ * 🔴 THIS TABLE IS ONLY WHAT `CC_0582` COULD NOT FIX. That migration moved this column
+ * to TIGER's own `NAME` field, so "Tucson city" became "Tucson" for 13,030 rows without
+ * anything here. What survives is the handful of places whose NAME is itself the
+ * administrative string.
  *
- * ⚠ Echols, Webster and Greeley read as their COUNTY because no city exists to name:
- * Statenville (Echols GA) is the unincorporated county seat and never was a city;
- * Preston and Weston (Webster GA) gave up their charters in 2009; Tribune (Greeley KS)
- * dissolved into the unified government in 2009, Horace staying out — which is what
- * that row's "(balance)" excludes. For those three, place_name legitimately equals
- * county_name. That is a reading of each government's own name, not a transform.
+ * BOUNDED BY THE CENSUS'S OWN STRUCTURE, NOT BY A WORD LIST. The class is TIGER
+ * `LSAD = '00'` — its marker for a consolidated/balance place, where NAME === NAMELSAD —
+ * which is exactly 9 rows across the 32 loaded states, plus four `UG`/`CG`/`UC`/`MG`
+ * rows whose NAME is still a compound nobody says out loud. ⚠ The first version of this
+ * table was built from a word list (`balance|government|unified|…`) and that list missed
+ * Macon-Bibb and Hartsville/Trousdale, which contain none of those words, while matching
+ * **Government Camp, Oregon**, which is a real place. Read the LSAD, not the string.
+ *
+ * ⚠ CARSON CITY IS DELIBERATELY ABSENT. 3209700 is LSAD 00 like Indianapolis, but
+ * "Carson City" is the city's name. A suffix-stripping regex would have made it "Carson",
+ * and Nevada is place-loaded, so that would have shipped. It is the reason this is a
+ * lookup table and not a predicate.
+ *
+ * ⚠ FIVE ROWS THAT USED TO BE HERE ARE GONE, because TIGER NAME already answers them:
+ * Juneau, Sitka and Wrangell (were "… city and borough") and Echols County and Webster
+ * County (were "… consolidated/unified government"). Those last two read as their COUNTY
+ * because no city exists to name — Statenville (Echols GA) is the unincorporated county
+ * seat and never was a city, and Preston and Weston (Webster GA) gave up their charters
+ * in 2009 — and TIGER says so itself. Greeley KS is the same shape but still needs a row,
+ * because its NAME carries the "(balance)": Tribune dissolved into the unified government
+ * in 2009 and Horace stayed out, which is what that word excludes. For those three,
+ * place_name legitimately equals county_name.
  */
 export const PLACE_DISPLAY_NAMES: ReadonlyMap<string, string> = new Map([
-  ['0236400', 'Juneau'], // Juneau city and borough
-  ['0270540', 'Sitka'], // Sitka city and borough
-  ['0286380', 'Wrangell'], // Wrangell city and borough
-  ['1303440', 'Athens'], // Athens-Clarke County unified government (balance)
-  ['1304204', 'Augusta'], // Augusta-Richmond County consolidated government (balance)
-  ['1321017', 'Cusseta'], // Cusseta-Chattahoochee County unified government
-  ['1326156', 'Echols County'], // Echols County consolidated government
-  ['1332528', 'Georgetown'], // Georgetown-Quitman County unified government
-  ['1381128', 'Webster County'], // Webster County unified government
-  ['1836003', 'Indianapolis'], // Indianapolis city (balance)
-  ['2028412', 'Greeley County'], // Greeley County unified government (balance)
-  ['2146027', 'Lexington'], // Lexington-Fayette urban county
-  ['2148006', 'Louisville'], // Louisville/Jefferson County metro government (balance)
-  ['4744382', 'Lynchburg'], // Lynchburg, Moore County metropolitan government
-  ['4752006', 'Nashville'], // Nashville-Davidson metropolitan government (balance)
+  ['1303440', 'Athens'], // LSAD 00 — Athens-Clarke County unified government (balance)
+  ['1304204', 'Augusta'], // LSAD 00 — Augusta-Richmond County consolidated government (balance)
+  ['1321017', 'Cusseta'], // LSAD UG — TIGER NAME "Cusseta-Chattahoochee County"
+  ['1332528', 'Georgetown'], // LSAD UG — TIGER NAME "Georgetown-Quitman County"
+  ['1349008', 'Macon'], // LSAD 00 — Macon-Bibb County
+  ['1836003', 'Indianapolis'], // LSAD 00 — Indianapolis city (balance)
+  ['2028412', 'Greeley County'], // LSAD 00 — Greeley County unified government (balance)
+  ['2146027', 'Lexington'], // LSAD UC — TIGER NAME "Lexington-Fayette"
+  ['2148006', 'Louisville'], // LSAD 00 — Louisville/Jefferson County metro government (balance)
+  ['4732742', 'Hartsville'], // LSAD 00 — Hartsville/Trousdale County
+  ['4744382', 'Lynchburg'], // LSAD MG — TIGER NAME "Lynchburg, Moore County"
+  ['4752006', 'Nashville'], // LSAD 00 — Nashville-Davidson metropolitan government (balance)
 ]);
 
 /**
