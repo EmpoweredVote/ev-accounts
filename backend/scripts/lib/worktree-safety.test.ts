@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import {
-  verdictFor, IGNORABLE, parsePorcelain, isOurEnv, mainWorktreeRoot, canCompareEnv,
+  verdictFor, IGNORABLE, parsePorcelain, isOurEnv, mainWorktreeRoot, canCompareEnv, isDefaultBranch,
 } from './worktree-safety.mjs';
 
 // §9 rule 4: "Verify before deleting a worktree or branch: untracked-and-ignored count is zero,
@@ -176,6 +176,49 @@ describe('verdictFor', () => {
 //    It blocked as "unique-files: these exist nowhere else", which misdescribes the risk: the
 //    file IS in git, it is the EDIT that exists nowhere else. Different fact, different fix.
 
+// 🔴🔴 THE ADVICE BLOCK PRINTS `git push origin --delete <branch>`, AND ON A WORKTREE THAT
+//    HOLDS THE DEFAULT BRANCH THAT COMMAND DELETES THE DEFAULT BRANCH ON THE REMOTE. Measured
+//    2026-12-03 on `/c/ev-accounts-claudemd`, which held `master`: the check cleared it and then
+//    advised `git branch -d master` and `git push origin --delete master`. The verdict was
+//    correct — nothing in that worktree existed only there — and the advice that followed it was
+//    not survivable. The branch delete is recoverable from the reflog; the remote one is not,
+//    and it takes the repository's default branch with it.
+//
+// ▶ A VERDICT ABOUT A WORKTREE IS NOT A VERDICT ABOUT ITS BRANCH. The four checks ask whether
+//    this DIRECTORY holds anything unique. Nothing in them asks what the branch IS, so the
+//    advice has to.
+describe('isDefaultBranch', () => {
+  it('recognises the branch the remote calls default', () => {
+    expect(isDefaultBranch('master', 'origin/master')).toBe(true);
+    expect(isDefaultBranch('main', 'origin/main')).toBe(true);
+  });
+
+  it('leaves an ordinary branch alone, so its delete advice still prints', () => {
+    expect(isDefaultBranch('feat/place-names', 'origin/master')).toBe(false);
+    expect(isDefaultBranch('master-notes', 'origin/master')).toBe(false);
+    expect(isDefaultBranch('not/master', 'origin/master')).toBe(false);
+  });
+
+  // ⚠ A DEFAULT BRANCH MAY CONTAIN A SLASH, so the remote prefix is stripped exactly — never by
+  //    taking the last path segment, which would read `release/2.0` as `2.0` and protect the
+  //    wrong name while leaving the real default exposed.
+  it('handles a default branch whose name contains a slash', () => {
+    expect(isDefaultBranch('release/2.0', 'origin/release/2.0')).toBe(true);
+    expect(isDefaultBranch('2.0', 'origin/release/2.0')).toBe(false);
+  });
+
+  // 🔴 ABSENT IS NOT PERMISSION, the same rule the verdict uses. If the default cannot be
+  //    named, nothing can be shown to differ from it, so the branch is treated as protected.
+  it('protects rather than permits when the default cannot be resolved', () => {
+    expect(isDefaultBranch('master', '')).toBe(true);
+    expect(isDefaultBranch('master', null)).toBe(true);
+    expect(isDefaultBranch('master', undefined)).toBe(true);
+  });
+
+  it('is not fooled by a branch literally named like the remote ref', () => {
+    expect(isDefaultBranch('origin/master', 'origin/master')).toBe(false);
+  });
+});
 describe('parsePorcelain', () => {
   it('keeps the first path intact when the first line is a tracked modification', () => {
     const out = ' M backend/data/harvest.json\n?? backend/data/_scratch.png\n';

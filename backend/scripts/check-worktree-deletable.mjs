@@ -28,7 +28,7 @@ import { existsSync, writeFileSync, rmSync, readFileSync } from "node:fs";
 import path from "node:path";
 
 import {
-  parsePorcelain, verdictFor, isOurEnv, mainWorktreeRoot, canCompareEnv,
+  parsePorcelain, verdictFor, isOurEnv, mainWorktreeRoot, canCompareEnv, isDefaultBranch,
 } from "./lib/worktree-safety.mjs";
 
 const target = process.argv[2];
@@ -271,7 +271,14 @@ console.log(`  tracked, uncommitted edits: ${modified.length} file(s)`);
 if (v.safe) {
   console.log("\nSAFE TO DELETE. Nothing here exists only here.");
   console.log(`  git worktree remove --force ${wt}   # --force is for node_modules/.env, checked above`);
-  if (branch) {
+  if (branch && isDefaultBranch(branch, MAIN)) {
+    // 🔴🔴 NEVER OFFER TO DELETE THE DEFAULT BRANCH. This block used to print
+    //    `git branch -d master` and `git push origin --delete master` for a worktree that
+    //    happened to hold it (2026-12-03, /c/ev-accounts-claudemd). The four checks above were
+    //    right and say nothing about what the branch IS, so the refusal belongs here.
+    console.log(`  (the branch stays: ${branch} is this repository's default — remove the worktree only)`);
+    console.log("  git remote prune origin   # drops any stale origin/ refs left by merges");
+  } else if (branch) {
     // `git branch -d` refuses a squash-merged branch — its tip is not an ancestor, which is the
     // very thing this check now looks past. Advising -d there sends people into an error they
     // resolve with -D anyway, having lost the reason it was safe. Say -D, and say why.
