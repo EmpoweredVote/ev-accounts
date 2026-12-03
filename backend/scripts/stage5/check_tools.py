@@ -3427,14 +3427,18 @@ def search_everyone_skips_people_already_searched_for_the_topic_this_season(t):
     json.dump({'findings': [], 'searches': [srch('tp', 2)]}, open(f'{st}/B.json', 'w'))                       # last season: search
     json.dump({'findings': [], 'searches': [srch('other', 3, ['tp laws'])]}, open(f'{st}/C.json', 'w'))      # another topic naming it: search
     json.dump({'findings': [{'kind': 'record', 'topic_keys': ['tp']}], 'searches': []}, open(f'{st}/D.json', 'w'))  # a record, no search: search
-    open(f'{t}/ids.txt', 'w').write('A\nB\nC\nD\nE\n')                                                    # E: no store file: search
+    # F: only an identity check (subjects only roll calls / sponsor lists, sourceStore.ts searchedFor): search
+    json.dump({'findings': [{'kind': 'record', 'topic_keys': ['tp']}], 'searches': [srch('tp', 3, ['roll calls', 'sponsor lists'])]}, open(f'{st}/F.json', 'w'))
+    # G: an identity check and a real search: skip
+    json.dump({'findings': [], 'searches': [srch('tp', 3, ['roll calls']), srch('tp', 3, ['voter ID'])]}, open(f'{st}/G.json', 'w'))
+    open(f'{t}/ids.txt', 'w').write('A\nB\nC\nD\nE\nF\nG\n')                                          # E: no store file: search
     r = run('searched.py', '--ids', f'{t}/ids.txt', '--topic', 'tp', '--season', '3', '--store', f'{t}/store', '--out', f'{t}/to-search.txt')
-    assert open(f'{t}/to-search.txt').read().split() == ['B', 'C', 'D', 'E'], open(f'{t}/to-search.txt').read()
-    assert 'already searched 1' in r.stdout and 'to search 4' in r.stdout, r.stdout
+    assert open(f'{t}/to-search.txt').read().split() == ['B', 'C', 'D', 'E', 'F'], open(f'{t}/to-search.txt').read()
+    assert 'already searched 2' in r.stdout and 'to search 5' in r.stdout, r.stdout
     # the federal set-up's split reads a search the same way
     run('federal_setup.py', 'split', '--ids', f'{t}/ids.txt', '--topic', 'tp', '--season', '3', '--store', f'{t}/store', '--out', f'{t}/split')
     got = {n: open(f'{t}/split/{n}-ids.txt').read().split() for n in ('record', 'norecord', 'searched')}
-    assert got == {'record': ['D'], 'norecord': ['B', 'C', 'E'], 'searched': ['A']}, got
+    assert got == {'record': ['D', 'F'], 'norecord': ['B', 'C', 'E'], 'searched': ['A', 'G']}, got
     # run_state's search step briefs only the people left
     S, prof = stage5_dir(f'{t}/rs', [], record_script=False)
     json.dump({'topic_key': 'tp', 'season': 3, 'codebook': 'v1', 'ladder_text': 'Question: "Q?"\n1. a\n'}, open(f'{S}/coder-config.json', 'w'))

@@ -5,21 +5,28 @@ logged and no outcome yet, and briefing everyone in the list would have searched
 usage: python3 -I scripts/stage5/searched.py --ids <file> --topic <key> --season <N> --store <source-store dir> --out <file>
 
 A search counts only when its record names this topic_key AND this season number: another topic's search (even one
-whose subjects name this topic) and an earlier season's search do not. Writes the ids still to search, one per line,
-in the list's order, and prints both counts.
+whose subjects name this topic) and an earlier season's search do not. Neither does an identity check (subjects only
+"roll calls" / "sponsor lists"): it matched the person to votes and never looked for their own words. This is
+searchedFor() in scripts/lib/sourceStore.ts, which `topic:stage5-find next` uses; change both together.
+Writes the ids still to search, one per line, in the list's order, and prints both counts.
 """
 import json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir
 from _args import opt
 
 USAGE = 'searched.py --ids <file> --topic <key> --season <N> --store <source-store dir> --out <file>'
+IDENTITY_CHECK_SUBJECTS = {'roll calls', 'sponsor lists'}   # sourceStore.ts IDENTITY_CHECK_SUBJECTS
+
+
+def identity_check(s): return bool(s.get('subjects')) and set(s['subjects']) <= IDENTITY_CHECK_SUBJECTS
 
 
 def searched(store, pid, topic, season):
     """Has the store logged a search of this person for this topic in this season?"""
     p = os.path.join(store, 'findings', f'{pid}.json')
     if not os.path.exists(p): return False
-    return any(s.get('topic_key') == topic and str(s.get('season')) == str(season) for s in json.load(open(p)).get('searches', []))
+    return any(s.get('topic_key') == topic and str(s.get('season')) == str(season) and not identity_check(s)
+               for s in json.load(open(p)).get('searches', []))
 
 
 def main():

@@ -225,9 +225,25 @@ export function findingId(f: Pick<Finding, 'kind' | 'url' | 'passage' | 'instrum
   return createHash('sha256').update(`${f.kind}\n${f.url}\n${what}`).digest('hex');
 }
 
-/** True when this person was searched for this topic in this season. */
+/**
+ * The subjects the census identity step logs. A record with these subjects alone matched the person to roll calls or
+ * sponsor lists and never looked for their own words, so it is not a search. Read by shape, not by the `by` label:
+ * 129 such Tennessee records were logged by "source-collector".
+ */
+export const IDENTITY_CHECK_SUBJECTS = ['roll calls', 'sponsor lists'] as const;
+
+/** An identity-step record: every subject is one of IDENTITY_CHECK_SUBJECTS. */
+export function isIdentityCheck(s: Pick<PersonFindings['searches'][number], 'subjects'>): boolean {
+  return s.subjects.length > 0 && s.subjects.every((x) => (IDENTITY_CHECK_SUBJECTS as readonly string[]).includes(x));
+}
+
+/**
+ * True when this person was searched for this topic in this season. An identity check does not count
+ * (2026-12-03: 186 voting-rights people held only one and no outcome, and `next` never listed them again).
+ * scripts/stage5/searched.py reads the same rule; change both together.
+ */
 export function searchedFor(pf: PersonFindings, topicKey: string, season: number): boolean {
-  return pf.searches.some((s) => s.topic_key === topicKey && s.season === season);
+  return pf.searches.some((s) => s.topic_key === topicKey && s.season === season && !isIdentityCheck(s));
 }
 
 // ---------- paths ----------
