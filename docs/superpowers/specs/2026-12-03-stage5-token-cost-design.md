@@ -248,7 +248,7 @@ matters only if research-stances is ever run slim; not proposed here.)
    and review sessions.
 3. **Size guard:** (a) warn only, or (b) warn at 150,000 and end the turn at 200,000; and (c) every session in this
    repo (`.claude/settings.json`) or (d) only the desk (`--settings` on its command line).
-4. **Build list, in order:** `leg.py job` and its three cards; the desk start-up check for the topic's lists; the
+4. **Build list, in order:** the two slim-path faults from the pilot (a leg's own state branch; `close_state.py` reading `leg-A.json`); `leg.py job` and its three cards; the desk start-up check for the topic's lists; the
    three `run_state.py` read commands; then re-measure with `session_cost.py` over the next two states.
 5. **Minnesota (voting-rights):** leg A is done (branch `feat/stage5-voting-rights-mn`, not pushed). Run leg B as
    the first state under the slim rule, or release the lease (`state:mn`, held until 2026-12-04 22:16 UTC).
