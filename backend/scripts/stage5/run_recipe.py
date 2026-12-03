@@ -14,7 +14,9 @@ The batch folder holds `recipe.json`, written once by hand:
 LegiScan is read from the datasets on disk (`<stage5>/legiscan/ds/<ST>-*`) whenever they exist for the state: the run
 sets LEGISCAN_DATASETS itself and spends no API call. The live API is used only when there are none, or when the
 runner said yes and recipe.json holds `"legiscan_live": true`. Step 7 prints which was read and the newest roll call
-on disk; a vote after that date is not in the datasets.
+on disk; a vote after that date is not in the datasets. A cited LegiScan page the datasets do not hold (a session older
+than the oldest on disk) stops step 7's check and the start of steps 5 and 12, which run the verifier: with the datasets
+set, the verifier fails such a line without saying why (federal-07-held, 2026-12-02: a 2013 Senate roll call).
 
 Each step's commands are the ones STAGE5.md names. After each step a check reads what it left; the run stops on:
 - a command that fails, or a check that fails (exit 2), with the file to read;
@@ -44,7 +46,7 @@ At the end it prints the PREVIEW numbers (step 13 is still written by hand, and 
 import csv, glob, json, os, re, shutil, subprocess, sys, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir
 from _args import opt, positional
-from _onfile import newest_roll_call, onfile_env
+from _onfile import dataset_gaps, newest_roll_call, onfile_env, sessions_on_disk
 
 BACKEND = os.path.normpath(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..'))
 FINDINGS = os.path.join(BACKEND, 'data', 'source-store', 'findings')
@@ -242,6 +244,7 @@ def check(n, c, b):
         if nl: raise Stop(HAND, f'HAND: {nl} vote(s) or sponsorship(s) got NO LegiScan line (legiscan/no-line.json): each keeps a page the verifier cannot read. '
                                 f'Find the cause first (a bill page named wrong, a name LegiScan prints differently, a bill the datasets on disk do not hold); '
                                 f'hold a person only when there is none. Then --from 8.')
+        gap_stop(c, b, 8)
         return f'cross-check 0 disagree, 0 unmapped' + source_note()
     if n == 8:
         p = os.path.join(b, 'bill-text.json')
@@ -365,6 +368,7 @@ def run_step(n, c, b, dry):
     if n == 9 and log.get('8_stale') and not dry:
         raise Stop(2, 'step 8 (bill text) is stale: step 7 ran after it, and a LegiScan merge drops bill-text pages. Run --from 8.')
     print(f'== step {n}: {name}')
+    if n in (5, 12) and not dry: gap_stop(c, b, n)   # both run the verifier: never let it fail a line quietly
     if kind == 'save' and not dry: save_copies(b, n)
     if n == 3:
         ids = write_pids(c, b) if not dry else []
@@ -392,6 +396,24 @@ def run_step(n, c, b, dry):
     extra = quote_repair(c, b) if n == 9 and '--no-repair' not in sys.argv else ''
     if extra: print('  repair' + extra[1:])  # said before the check, which may stop on what is left
     print('  ok:', check(n, c, b))
+
+
+def gap_stop(c, b, resume):
+    """Stop when the batch cites a LegiScan roll call or bill page the datasets on disk do not hold. With
+    LEGISCAN_DATASETS set the verifier fails such a line and says nothing, so the row rests on its other pages
+    (federal-07-held, 2026-12-02: a 2013 Senate roll call, datasets from 2017). Nothing to check on the live API."""
+    root, st = os.environ.get('LEGISCAN_DATASETS'), (os.environ.get('LEGISCAN_DATASET_STATES', '').split(',') or [''])[0]
+    if not root or not st: return
+    gaps = dataset_gaps(root, st, os.path.join(b, 'evidence.csv'))
+    if not gaps: return
+    held = ', '.join(f'{a}-{z}' if a != z else str(a) for a, z, _ in sessions_on_disk(root, st)) or 'none'
+    by = {}
+    for u, sess, day in gaps: by.setdefault(sess or 'session not named in the line', []).append(f'{u}' + (f' ({day})' if day else ''))
+    said = '; '.join(f'{k}: {len(v)} page(s), e.g. {v[0]}' for k, v in by.items())
+    raise Stop(HAND, f'HAND: {len(gaps)} cited LegiScan page(s) the datasets on disk do not hold ({said}). The {st} datasets on disk '
+                     f'cover {held}, and the verifier fails each such line without saying why. Download that session\'s dataset into '
+                     f'{root} (the runner\'s yes: it spends API calls), or, with the runner\'s yes, set "legiscan_live": true in '
+                     f'recipe.json. Then --from {resume}.')
 
 
 def source_note():
