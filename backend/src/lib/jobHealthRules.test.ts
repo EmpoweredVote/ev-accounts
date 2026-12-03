@@ -248,3 +248,27 @@ describe('evaluate — bills waiting for the weekly Mac run (essentials.bill_top
     expect(evaluate({ ...base, queue: queue(0, null), staleOverrideMinutes: 60 })).toEqual([]);
   });
 });
+
+describe('rule (h): the Resend key (watchlist #110)', () => {
+  it('a rejected key is a problem that names the cost', () => {
+    const problems = evaluate({ ...base, resendKey: { state: 'rejected', detail: 'HTTP 400 validation_error: API key is invalid' } });
+    expect(problems).toHaveLength(1);
+    expect(problems[0].job).toBe('Resend email key (RESEND_API_KEY)');
+    expect(problems[0].what).toContain('HTTP 400 validation_error: API key is invalid');
+    expect(problems[0].what).toContain('password resets');
+  });
+
+  it('an unset key is a problem', () => {
+    const problems = evaluate({ ...base, resendKey: { state: 'unset', detail: 'RESEND_API_KEY is not set' } });
+    expect(problems).toHaveLength(1);
+    expect(problems[0].what).toContain('not set');
+  });
+
+  it.each(['ok', 'unknown'] as const)('%s is not a problem', (state) => {
+    expect(evaluate({ ...base, resendKey: { state, detail: 'x' } })).toEqual([]);
+  });
+
+  it('no probe result (older callers) is not a problem', () => {
+    expect(evaluate({ ...base, resendKey: null })).toEqual([]);
+  });
+});

@@ -18,14 +18,20 @@
  *     watcher. Read through ops.pg_cron_health() / ops.http_trigger_health() (CA_0332),
  *     because ev_api cannot read the cron schema.
  *
- * The check is itself scheduled by pg_cron (job `ev-job-health`), so its own run history
- * sits in cron.job_run_details — and a stall of it trips rule (b) for everyone else's
- * next look. Proof-of-run signals come from the manifest in docs/JOB-API-SPLIT.md; keep
- * RENDER_PROOFS in step with it.
+ *   - The Resend key (rule (h), ev-cto watchlist #110): this alarm sends through Resend, so a
+ *     revoked key would silence it along with every other email. The check runs as the
+ *     Render cron `ev-jobs-job-health`, not pg_cron: when the alert email cannot be sent,
+ *     runJobHealthCheck throws, the run exits 1, and Render's own failure email (sent by
+ *     Render, not Resend) reaches the admins. A pg_cron-triggered run had no such path —
+ *     a throw became an HTTP 500 that only this check reads.
+ *
+ * Proof-of-run signals come from the manifest in docs/JOB-API-SPLIT.md; keep RENDER_PROOFS in
+ * step with it.
  */
 import { pool } from './db.js';
 import { sendEmail } from './emailService.js';
 import { BURST_WINDOW_START_SQL } from './fecBurstResume.js';
+import { probeResendKey } from './resendKeyCheck.js';
 import {
   evaluate,
   formatProblemLine,
@@ -213,12 +219,16 @@ export async function runJobHealthCheck(): Promise<JobHealthResult> {
   ).rows[0];
   const queue: QueueRow = { count: queueRow?.count ?? 0, oldestQueuedAt: queueRow?.oldest_queued_at ?? null };
 
-  const problems = evaluate({ now, pgCron, proofs, http, stranded, fecCoverage, plausibility, queue, staleOverrideMinutes });
+  const resendKey = await probeResendKey();
+  if (resendKey.state === 'unknown') console.warn(`[job-health] could not tell whether Resend accepts the key: ${resendKey.detail}`);
+
+  const problems = evaluate({ now, pgCron, proofs, http, stranded, fecCoverage, plausibility, queue, resendKey, staleOverrideMinutes });
   const lines = problems.map((p) => formatProblemLine(p, now));
   console.info(
     `[job-health] checked ${pgCron.length} pg_cron jobs, ${proofs.length} Render proofs` +
       (fecCoverage ? `, FEC coverage ${fecCoverage.covered}/${fecCoverage.sources}` : '') +
       `${staleOverrideMinutes !== undefined ? ` (TEST: stale after ${staleOverrideMinutes}m)` : ''}` +
+      `, Resend key ${resendKey.state}` +
       ` — ${problems.length} problem(s)`,
   );
   for (const line of lines) console.warn(`[job-health] ${line}`);
@@ -236,7 +246,10 @@ export async function runJobHealthCheck(): Promise<JobHealthResult> {
     `${staleOverrideMinutes !== undefined ? '[TEST] ' : ''}` +
     `Scheduled jobs: ${problems.length} problem${problems.length === 1 ? '' : 's'}`;
   const sent = await sendEmail({ to, subject, html: renderEmail(lines, now, staleOverrideMinutes) });
-  if (!sent) throw new Error(`[job-health] ${problems.length} problem(s) found but the alert email was not sent`);
+  // The lines go into the error too: when the email cannot be sent, the Render run log is the only copy.
+  if (!sent) {
+    throw new Error(`[job-health] ${problems.length} problem(s) found but the alert email was not sent:\n${lines.join('\n')}`);
+  }
   console.info(`[job-health] alert emailed to ${to.join(', ')}`);
   return { problems, lines, emailed: true };
 }
