@@ -83,13 +83,22 @@
       "applied": "2026-12-03",
       "controls": "Two tampers watched red on two different gates: a name mismatch fired pre-check 1 (the namesake guard, '1 of 18'); a wrong licence fired the post-verify ('0 of 18'). One change per tamper, each asserted present before the run.",
       "verified": "57 of 63 seated officeholders now carry both the scalar and the image row, and the two agree. All 18 files serve live at 600x750 over HTTP."
+    },
+    "CC_0587": {
+      "what": "Council turnover. Vacated D10 (Ali Brown, term_end 2026-09-10) and D11 (Crista Lee Wells, term_end 2026-10-31); created and seated Shaila Mulholland (D10, 2026-10-05, sworn-in date) and Jaclyn Fries (D11, 2026-11-23, CAUCUS date); dated Josh Masquelier's previously undated D21 term to 2026-09-02; seated Mulholland's headshot.",
+      "applied": "2026-12-03",
+      "fries_caveat": "2026-11-23 is the caucus date, NOT an oath date - no outlet published her swearing-in. An undated row was not possible: the exclusion constraint office_terms_no_overlap treats a NULL term_start as unbounded, so it would overlap Wells's closed term. The 'month' convention's 2026-11-01 was rejected because it would erase the real 2026-11-01..2026-11-22 vacancy. Sharpen when the oath date is published.",
+      "controls": "Three tampers watched red on three different gates: an emptied plan table fired the incumbency guard's plan-wiring check; a wrong Mulholland date fired the post-verify date assertion; omitting the is_vacant clear fired the is_vacant trap check.",
+      "incumbency_guard": "gated. Reported '5 planned, 0 with a race row in the last year' - the legitimate no-races case, distinguishable from a mis-pointed plan table only because the plan count is 5. The drift branch could NOT be exercised: with zero race rows in scope there is nothing to drift.",
+      "verified": "All 25 council seats now match the city's own roster by name. 24 of 25 carry a headshot; only Fries has none."
     }
   },
 
   "still_open": {
-    "occupancy": "Vacate District 10 (Ali Brown) and District 11 (Crista Lee Wells); seat Shaila Mulholland and Jaclyn Fries. Neither replacement exists in essentials.politicians.",
-    "headshots": "4 Marion Superior Court judges have no source: Christina R Klineman, Patrick J Dietrick, Jeffrey L Marchal, Clark Rogers.",
+    "headshots": "5 with no source: 4 Marion Superior Court judges (Christina R Klineman, Patrick J Dietrick, Jeffrey L Marchal, Clark Rogers) and Jaclyn Fries (D11), who has no published portrait anywhere.",
     "stances": "Zero compass responses for all 63 seated officeholders. Operator scope set 2026-12-03: Mayor + 25 council + 8 row officers = 34 runs.",
-    "sheriff": "Seat Kelvis Williams on or after 2027-01-01."
+    "sheriff": "Seat Kelvis Williams on or after 2027-01-01.",
+    "fries_term_start": "Sharpen D11 term_start from the caucus date 2026-11-23 to the oath date once published.",
+    "undated_tenures": "22 of 25 council terms remain undated (term_start NULL, start_precision 'unknown') from CC_0185. Only D10, D11 and D21 are dated. Indianapolis is part of the 315-seat undated tail."
   }
 }
