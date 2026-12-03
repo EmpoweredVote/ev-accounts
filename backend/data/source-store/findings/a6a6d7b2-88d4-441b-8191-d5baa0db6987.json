@@ -254,7 +254,76 @@
           "sha256": "d35362313d852ff9cc41c95f1bfcebc775eed59c7d0a3977d15ff07c13559e45"
         }
       }
+    },
+    {
+      "id": "58db431dd7aef8bbfa927c6ed6f000dad7a0414bdcb3e7c01692b6d57fe566fc",
+      "kind": "own-words",
+      "url": "https://joshrileyforcongress.com/policy-positions/",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "Josh believes we can keep vulnerable populations safe from gun violence while honoring law-abiding gun owners’ Second Amendment rights.",
+      "note": "Campaign site issue page, 'Ending Gun Violence' section, written in the third person in his campaign's name; page date is approximate (campaign-era page, undated).",
+      "subjects": [
+        "general statement on gun rights and gun safety",
+        "Second Amendment rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:28:15.740Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "2778ac9f5199695971fdcbc71a2707cda012a23c9282b513bb77feb9e985539a",
+      "kind": "own-words",
+      "url": "https://joshrileyforcongress.com/policy-positions/",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "Fighting for universal background checks to close dangerous loopholes and keep weapons out of the hands of individuals who pose a danger to themselves or others; and Backing common-sense safe storage laws to protect children by ensuring firearms are kept secure in residential homes.",
+      "note": "Same campaign issue page; lists universal background checks and safe storage laws as what he is working for. Page date is approximate.",
+      "subjects": [
+        "check every gun buyer",
+        "safe storage of guns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:28:15.740Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "check every gun buyer",
+        "safe storage of guns",
+        "Second Amendment rights",
+        "ban on assault-style guns",
+        "carry permits",
+        "red flag orders",
+        "ghost guns"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "official House site https://riley.house.gov (home page, about page, site search API for gun/firearm/second amendment/gun violence: nothing on the subject; press list not fully paged)",
+        "campaign site https://joshrileyforcongress.com/policy-positions/ (gun violence section found)",
+        "blocked: https://joshrileyny.com/",
+        "blocked: https://ballotpedia.org/Josh_Riley (page did not load; election result confirmed via news search: won the 2026 general election in NY-19)",
+        "news searches on name plus gun words: only an advocacy group endorsement page, which is not his own words",
+        "not reviewed: https://www.congress.gov (sponsorships; the cosponsorship of HR-1564 is already on file)",
+        "ontheissues.org and vote411: leads only, nothing cited"
+      ],
+      "found": 2,
+      "at": "2026-12-03T00:28:15.740Z",
+      "by": "source-collector"
+    }
+  ]
 }

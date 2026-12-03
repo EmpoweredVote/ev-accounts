@@ -113,7 +113,77 @@
           "sha256": "fa1ff70ba178164165b54edc4d889da9c2c6179318956c59d78b3700d1c443f4"
         }
       }
+    },
+    {
+      "id": "9f7d4aa2a09ba8863c7ab6d11c16cac7d64a374e2580a34381b7b391b142d2ff",
+      "kind": "own-words",
+      "url": "https://alaskapublic.org/news/2023-03-29/peltola-speaks-of-second-amendment-rights-not-gun-control-following-nashville-shooting",
+      "date": "2023-03-28",
+      "date_precision": "day",
+      "passage": "I just appreciate the opportunity to put a plug in for the many, many, many Americans who are responsible gun owners,",
+      "note": "Said at a House Natural Resources subcommittee hearing, quoted by Alaska Public Media; she spoke in support of responsible gun owners and Second Amendment rights, and of gun ranges teaching gun safety, the day after the Nashville school shooting.",
+      "subjects": [
+        "gun rights and the Second Amendment",
+        "gun safety"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:27:04.952Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c243cd17b4530d32a1f5ed9a9e38e607da9d71868609f575f87d098a6aa7c5b7",
+      "kind": "own-words",
+      "url": "https://nativenewsonline.net/currents/rep-peltola-sen-mullin-legislation-to-protect-2nd-amendment-rights-of-native-americans",
+      "date": "2023-03-22",
+      "date_precision": "day",
+      "passage": "In Alaska, firearms are an essential tool for subsistence and self-defense alike,",
+      "note": "Statement quoted by Native News Online on a bipartisan bill to let tribal government ID cards count as valid ID when buying a firearm; she says it extends Second Amendment rights to tribal members.",
+      "subjects": [
+        "gun rights and the Second Amendment",
+        "tribal ID to buy a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:27:04.952Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun rights and the Second Amendment",
+        "check every gun buyer",
+        "ban on assault-style guns",
+        "red-flag orders",
+        "waiting periods",
+        "tribal ID to buy a gun",
+        "safe gun storage"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "confirmed in scope: 2026 Alaska U.S. Senate candidate, advanced from the Aug 18 2026 top-four primary (news search result pages)",
+        "blocked: https://peltolaforalaska.com",
+        "not reviewed: https://www.maryforalaska.com (page returned no readable text)",
+        "blocked: https://peltola.house.gov/issues",
+        "blocked: https://ballotpedia.org/Mary_Peltola (returned a placeholder, no text)",
+        "congress.gov not fetched; tribal-ID gun bill number not confirmed",
+        "news search on name plus gun words: two 2023 news stories read (Alaska Public Media, Native News Online, Anchorage Daily News); no 2026 campaign gun statement found",
+        "ontheissues.org: lead only, not cited"
+      ],
+      "found": 2,
+      "at": "2026-12-03T00:27:04.952Z",
+      "by": "source-collector"
+    }
+  ]
 }

@@ -1,0 +1,99 @@
+{
+  "politician_id": "a809747d-3e53-4e9e-b3a1-6641dac2455c",
+  "findings": [
+    {
+      "id": "1e76d8f150b1d7a4b241e906c760dc88c173f35513d36d3f0a5224fcda3ed3ca",
+      "kind": "own-words",
+      "url": "https://www.foxnews.com/media/jd-vance-atf-gun-registry-disarming-citizens",
+      "date": "2022-02-04",
+      "date_precision": "day",
+      "passage": "This database is ultimately a back door to a gun registry in this country. And if you look at what liberals have done in Europe, what they've done in Australia, once you allow gun registry, you effectively allow the disarming of your citizenry. This is ultimately about destroying the Second Amendment, just as the Democrats' alliance with Big Tech is about destroying the First Amendment. And my basic argument here, Tucker, is look, if the Democrats are going to ignore the heavily armed drug cartels on our southern border that use the ATF to go after law-abiding citizens, why don't we just get rid of the ATF?",
+      "note": "Spoken in a TV interview carried by a news outlet; he calls a federal database a back door to a gun registry and asks why the ATF should not be abolished.",
+      "subjects": [
+        "gun registry",
+        "abolish the ATF",
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-02T21:51:47.473Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "1206a301fac48a4b379218d4af3004d1d9fb7dfba98e5ea10482e18e7bb849a9",
+      "kind": "own-words",
+      "url": "https://thetrace.org/2024/09/jd-vance-tim-walz-gun-policy-stances",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "I think red flag laws, in particular, they certainly are a slippery slope. They also don't solve the problem of gun violence.",
+      "note": "Quoted by The Trace from a 2022 podcast interview; he speaks on red flag laws.",
+      "subjects": [
+        "red flag orders"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-02T21:51:47.473Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "573de11c81ffe9e0e159f81dbdd1d9473a42bc7bb7bbad96de5fc4b462bc1b6f",
+      "kind": "own-words",
+      "url": "https://thetrace.org/2024/09/jd-vance-tim-walz-gun-policy-stances",
+      "date": "2018",
+      "date_precision": "year",
+      "passage": "should make it easier to take those guns out of the hands of people who are about to use them to murder large numbers of people",
+      "note": "Quoted by The Trace from remarks to an audience at an Ohio golf club after the Parkland shooting; the story says he also voiced worry about effects on Second Amendment rights. Fragment of a sentence as printed by the outlet.",
+      "subjects": [
+        "red flag orders",
+        "limits on who may have a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-02T21:51:47.473Z",
+        "method": "webfetch"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "ban on assault-style guns",
+        "check every gun buyer",
+        "red flag orders",
+        "gun registry",
+        "federal gun agency (ATF)",
+        "bump stocks",
+        "general Second Amendment statements",
+        "school shootings and guns"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "blocked: https://www.vance.senate.gov/ (no response)",
+        "not reviewed: https://www.whitehouse.gov/ (site search page returned but no on-subject page read)",
+        "blocked: https://www.congress.gov (403)",
+        "Ballotpedia page fetched; nothing on the subject in the text retrieved",
+        "news search on name plus gun words (two searches); read a 2022 TV-interview news story and a 2024 gun-policy explainer that quote him directly",
+        "not reviewed: https://www.nraila.org/articles/20240722/trump-s-running-mate-jd-vance-is-a-true-second-amendment-champion (interest-group page, read as a lead only; links to his co-sponsored bills not followed)",
+        "not reviewed: https://www.aol.com/jd-vance-decries-school-shootings-182737089.html (no usable text retrieved)",
+        "not reviewed: https://ontheissues.org/2024/JD_Vance_Gun_Control.htm (lead only)",
+        "no own official or campaign page on the subject was readable; all own-words findings come from outlets quoting him"
+      ],
+      "found": 3,
+      "at": "2026-12-02T21:51:47.473Z",
+      "by": "source-collector"
+    }
+  ]
+}

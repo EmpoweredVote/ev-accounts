@@ -256,7 +256,118 @@
           "sha256": "01e71824e8991c247f827837d8852968be726f4c2b3d843bf11bbb3a396d8f75"
         }
       }
+    },
+    {
+      "id": "56b82e0707c0f92b8124aa258347d36aaf6c5136796b58f13da7d8a7d747daa3",
+      "kind": "own-words",
+      "url": "https://www.breitbart.com/politics/2022/06/12/exclusive-rep-markwayne-mullin-warns-against-conceding-to-far-left-gun-grabbing-agenda",
+      "date": "2022-06-10",
+      "date_precision": "day",
+      "passage": "Not only is gun control completely unconstitutional, it also doesn't work. If it did, New York City and Chicago would be the safest cities in America.",
+      "note": "Statement given to Breitbart News (quoted in its story dated 2022-06-12, given the Friday before) as the Senate weighed gun measures after school shootings.",
+      "subjects": [
+        "general statement on gun control",
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:26:58.418Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "035ddbd0fe365c3d4f81da0ea17a94f82994d2730c983f49a2e67b0ea43e5b6c",
+      "kind": "own-words",
+      "url": "https://www.breitbart.com/politics/2022/06/12/exclusive-rep-markwayne-mullin-warns-against-conceding-to-far-left-gun-grabbing-agenda",
+      "date": "2022-06-10",
+      "date_precision": "day",
+      "passage": "Instead of forfeiting our constitutional rights and conceding to the far-left's gun-grabbing agenda, the U.S. Senate should look to the Trump administration's Federal Commission on School Safety for strong, common sense solutions.",
+      "note": "Quoted by Breitbart News; urges the Senate to follow the school safety commission's approach rather than pass new gun limits.",
+      "subjects": [
+        "gun safety laws",
+        "Second Amendment",
+        "school safety"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:26:58.418Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "dd45cd711e81aaa53b033969f9be272e49c7313d445f11e16945937e9df89cae",
+      "kind": "own-words",
+      "url": "https://cole.house.gov/oklahoman-us-house-members-oklahoma-oppose-executive-action-gun-control",
+      "date": "2013-01",
+      "date_precision": "month",
+      "passage": "The president's use of executive orders to limit Second Amendment rights is only a tactic to bypass Congress and force untested laws onto the American people.",
+      "note": "Quoted in The Oklahoman (reposted on a House member's site) on possible executive action on guns by the President.",
+      "subjects": [
+        "federal executive action on guns",
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:26:58.418Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ee50bd8e72151de019bab129d61954b9586189e35073c0db0c3644250e90523c",
+      "kind": "own-words",
+      "url": "https://cole.house.gov/oklahoman-us-house-members-oklahoma-oppose-executive-action-gun-control",
+      "date": "2013-01",
+      "date_precision": "month",
+      "passage": "I will continue to fight against the President's agenda on gun control. As American citizens we have the Constitutional right to bear arms.",
+      "note": "Same Oklahoman story; states opposition to the President's gun control plans and cites the right to bear arms.",
+      "subjects": [
+        "general statement on gun rights",
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:26:58.418Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun control in general",
+        "Second Amendment",
+        "executive action on guns",
+        "federal gun registry",
+        "tribal members buying firearms"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "blocked: https://www.mullin.senate.gov/newsroom/press-releases/mullin-introduces-bill-to-protect-tribal-members-second-amendment-rights/",
+        "blocked: https://www.mullin.senate.gov/newsroom/press-releases/release-mullin-risch-cloud-introduce-bill-to-block-federal-gun-registry-protect-second-amendment-rights",
+        "blocked: https://www.mullin.senate.gov/newsroom/press-releases/release-senator-mullin-congressman-johnson-introduce-legislation-to-remove-barriers-to-tribal-firearm-access/",
+        "not reviewed: https://votesmart.org/public-statement/1067289/mullin-reacts-to-presidents-attempts-to-violate-the-second-amendment (page text not readable)",
+        "not reviewed: https://ontheissues.org/domestic/Markwayne_Mullin_Gun_Control.htm (lead only)",
+        "not reviewed: Ballotpedia, congress.gov (not fetched)",
+        "web search: one news search on name plus Second Amendment",
+        "news story (Breitbart, 2022) and a House member's page reposting a 2013 newspaper story"
+      ],
+      "found": 4,
+      "at": "2026-12-03T00:26:58.418Z",
+      "by": "source-collector"
+    }
+  ]
 }

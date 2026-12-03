@@ -55,7 +55,121 @@
           "sha256": "01e71824e8991c247f827837d8852968be726f4c2b3d843bf11bbb3a396d8f75"
         }
       }
+    },
+    {
+      "id": "bdaf5e9d3b2794f831e25be8418ec687291b185e977d2d4ea5d61abe2e8d2365",
+      "kind": "own-words",
+      "url": "https://www.presidency.ucsb.edu/documents/rubio-campaign-press-release-marco-the-second-amendment-not-option-its-right",
+      "date": "2016-01-14",
+      "date_precision": "day",
+      "passage": "Look, the Second Amendment is not an option, it's not a suggestion, it's a Constitutional right.",
+      "note": "Answer in a Fox Business debate (2016 presidential campaign) to a question on whether the White House was unfriendly to gun owners; reproduced in a campaign press release archived by the American Presidency Project.",
+      "subjects": [
+        "general statement on the Second Amendment",
+        "gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:27:20.395Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "1a620f594e1402980edd3a71d88001818f5becc285b8bdc84dee6c4551e917b3",
+      "kind": "own-words",
+      "url": "https://www.presidency.ucsb.edu/documents/rubio-campaign-press-release-day-one-marco-will-eliminate-obamas-executive-orders",
+      "date": "2016-01-04",
+      "date_precision": "day",
+      "passage": "I believe that every single American has a Constitution—and therefore God-given right—to defend themselves and their families,",
+      "note": "Remark at a New Hampshire rally quoted in a campaign press release, which also says that as president he would repeal the new federal executive gun rules on day one.",
+      "subjects": [
+        "general statement on gun rights",
+        "federal executive gun rules",
+        "repeal of executive gun rules"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:27:20.395Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e4b9e7dfadd90feb8a69ce3cccf876fb5e8b2a3af9a259d0ac17cbefed301e59",
+      "kind": "own-words",
+      "url": "https://abc7chicago.com/post/rubio-goes-all-in-on-guns-following-debate/1162417/",
+      "date": "2016-01-17",
+      "date_precision": "day",
+      "passage": "You can pass all the gun laws you want,\" he said Saturday. \"Criminals don't follow the law. That's why they're called criminals.",
+      "note": "Campaign remark quoted by a TV news story (ABC News piece on a local station site), made at a stop on Saturday 2016-01-16; story dated 2016-01-17. He also says in the same piece that gun laws will only impede families' ability to protect themselves.",
+      "subjects": [
+        "new gun laws",
+        "gun laws and criminals"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:27:20.395Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b8bb522997e2fea97692cb84984ab9ba58336dc218f00a49986e03ea3ba439e8",
+      "kind": "own-words",
+      "url": "https://abc7chicago.com/post/rubio-goes-all-in-on-guns-following-debate/1162417/",
+      "date": "2016-01-17",
+      "date_precision": "day",
+      "passage": "The only thing these gun laws will do is impede our ability to protect our families,",
+      "note": "Campaign remark quoted by the same TV news story, on the effect of gun laws on law-abiding people.",
+      "subjects": [
+        "new gun laws",
+        "gun laws and law-abiding owners"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:27:20.395Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun rights and the Second Amendment",
+        "gun laws and criminals",
+        "federal executive gun rules",
+        "background checks",
+        "bans on assault-style guns and magazines",
+        "minimum age to buy",
+        "red-flag orders",
+        "carry permits"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "blocked: https://www.state.gov/biographies/marco-rubio/",
+        "blocked: https://www.rubio.senate.gov/?s=second+amendment",
+        "blocked: https://ballotpedia.org/Marco_Rubio",
+        "blocked: https://www.congress.gov/member/marco-rubio/R000595",
+        "blocked: https://www.cpr.org/2018/02/22/florida-sen-marco-rubio-softens-on-gun-restrictions/",
+        "blocked: https://www.washingtontimes.com/news/2014/apr/25/rubio-offers-strong-defense-gun-rights/",
+        "one web search on name plus Second Amendment; results led to the American Presidency Project campaign releases and a TV news story, both read",
+        "not reviewed: https://ontheissues.org/Domestic/Marco_Rubio_Gun_Control.htm (lead only)"
+      ],
+      "found": 4,
+      "at": "2026-12-03T00:27:20.395Z",
+      "by": "source-collector"
+    }
+  ]
 }

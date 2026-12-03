@@ -541,6 +541,69 @@
           "sha256": "0eaaa7cc5526464d22459d097de221fb72ed82b50625475b2294e52829e78e63"
         }
       }
+    },
+    {
+      "id": "6b9338cd37c20db5a29bf01bb16d8837c4a7b19a478196c54524dc1df880c47b",
+      "kind": "own-words",
+      "url": "https://www.heinrich.senate.gov/newsroom/press-releases/news-ballistics-technology-heinrich-secured-helps-law-enforcement-identify-suspect-in-roswell-murders",
+      "date": "2026-09-09",
+      "date_precision": "day",
+      "passage": "“This is exactly why I fought to bring this technology to communities like Roswell,” said Heinrich. “When someone commits a violent crime with a firearm, law enforcement needs every possible tool to identify that weapon, connect it to other crimes, and get a dangerous criminal off the streets before they can hurt anyone else. That is what these investments are designed to do — help law enforcement solve crimes faster and keep New Mexicans safe.”",
+      "note": "Quote in a Senate press release about funding he secured for ballistic tracing machines used to link crime guns to crimes.",
+      "subjects": [
+        "tracing guns used in crimes",
+        "federal funding for crime gun tracing"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:45:50.473Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "fae7b05b3340ef2e6d15fe69259c0b72555582785a32b71eab523caa46ed25e4",
+      "kind": "own-words",
+      "url": "https://www.heinrich.senate.gov/newsroom/press-releases/heinrich-announces-committee-passage-of-65-million-to-combat-crime-save-lives-and-keep-new-mexicans-safe",
+      "date": "2025-07-22",
+      "date_precision": "day",
+      "passage": "This language builds on Heinrich’s work to negotiate and author the provision in the Bipartisan Safer Communities Act that increased criminal penalties for straw purchases and made it illegal to traffic firearms out of the United States.",
+      "note": "Release text (not a direct quote) describing his appropriations language on straw-purchase awareness and his earlier work on the 2022 safer communities law's trafficking and straw-purchase penalties.",
+      "subjects": [
+        "gun trafficking and straw purchases"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:45:50.473Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c29f79ee02d922527531e6bcc40991c5a9f44e9994e99d4f1adb752667184974",
+      "kind": "record",
+      "url": "https://www.heinrich.senate.gov/newsroom/press-releases/heinrich-cosponsors-legislation-to-close-the-charleston-loophole",
+      "date": "2025-12-12",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "Cosponsor, Background Check Completion Act (Charleston loophole)",
+      "note": "Cosponsored a bill requiring a completed background check before any sale by a licensed dealer, ending the rule that lets a sale go ahead if the check is not finished in 72 hours (10 days for under 21).",
+      "subjects": [
+        "check every gun buyer",
+        "background checks"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:45:50.473Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -599,6 +662,27 @@
       "found": 5,
       "at": "2026-10-27T19:00:12.619Z",
       "by": "source-collector-rerun"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "check every gun buyer",
+        "background check completion",
+        "firearm trafficking and straw purchases",
+        "ballistics tracing of crime guns"
+      ],
+      "places": [
+        "On the Record (no meetings found)",
+        "https://www.heinrich.senate.gov/ (official site, press release search and three releases read)",
+        "nothing found at the site's issue page for gun violence (404)",
+        "not reviewed: congress.gov",
+        "not reviewed: Ballotpedia",
+        "not reviewed: news search, campaign site, other URL patterns"
+      ],
+      "found": 3,
+      "at": "2026-12-03T00:45:50.473Z",
+      "by": "source-collector"
     }
   ]
 }

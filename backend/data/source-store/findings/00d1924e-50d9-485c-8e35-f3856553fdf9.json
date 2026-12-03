@@ -114,7 +114,138 @@
           "sha256": "616db93c5dbc0f8d42ff56878c6d7302412f4feaade1ac2794ac4020fae05e55"
         }
       }
+    },
+    {
+      "id": "eb5840dab021f9379baa840f8a63d5c4cadd21e27b3ace8cb46a1b79d0c629e2",
+      "kind": "own-words",
+      "url": "https://judiciary.house.gov/media/press-releases/collins-opposes-hr-8",
+      "date": "2019-02-27",
+      "date_precision": "day",
+      "passage": "My Democrat friends exploit every mass shooting by calling for universal background checks, but H.R. 8 would not have stopped a single mass shooting from Columbine to Aurora, Illinois.",
+      "note": "House floor remarks, posted as a committee release, opposing H.R. 8 (universal background checks) as burdening lawful gun owners and not reaching criminals; he promoted his own H.R. 1339 instead.",
+      "subjects": [
+        "check every gun buyer",
+        "background checks on private sales"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:25:48.319Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "88207aace86391d2b9045311f3f9972d775cd01c18e0ff50eae6c877f1e149c1",
+      "kind": "own-words",
+      "url": "https://judiciary.house.gov/media/press-releases/collins-statement-on-hr-1236-markup",
+      "date": "2019-09-10",
+      "date_precision": "day",
+      "passage": "Namely, this bill allows for the confiscation of an individual's firearms without notice or an opportunity to be heard.",
+      "note": "Committee markup statement objecting to H.R. 1236, the Extreme Risk Protection Order Act, on due process grounds.",
+      "subjects": [
+        "red-flag orders",
+        "limits on who may have a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:25:48.319Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "536bedd6ceb319f06a152be3f33b701e59e5cd6a3198427ddd0a4d5cf55b25f2",
+      "kind": "own-words",
+      "url": "https://judiciary.house.gov/media/press-releases/collins-opposes-hr-1112",
+      "date": "2019-02-28",
+      "date_precision": "day",
+      "passage": "Mr. Speaker, oppose this absurd legislation. It will do nothing to make our communities safer, but it will make it harder for law-abiding citizens to exercise their Second Amendment rights to defend themselves and their families.",
+      "note": "House floor remarks against H.R. 1112, which lengthens the NICS review period for gun sales.",
+      "subjects": [
+        "waiting periods for gun purchases",
+        "check every gun buyer"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:25:48.319Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9f0d447efe53fc4f7324eca0f5486f8396d17366a1db541b90331be4663dafc2",
+      "kind": "own-words",
+      "url": "https://judiciary.house.gov/media/press-releases/collins-files-amicus-brief-in-second-amendment-case",
+      "date": "2019-10-25",
+      "date_precision": "day",
+      "passage": "Our legal system must preserve the constitutional rights of law-abiding citizens, but I’m concerned lower courts are not faithfully applying Supreme Court precedent in Second Amendment cases.",
+      "note": "Statement on filing a brief for over 90 members of Congress asking the Supreme Court to hear Worman v. Healey, a challenge to a state ban on sales of certain firearms and large-capacity magazines.",
+      "subjects": [
+        "ban on assault-style guns and large-capacity magazines",
+        "Second Amendment general statement"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:25:48.319Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "8ca83fd9b92a5c9bf240b16f639d8df2d818d269a7ab643252c6391bf5eef2f0",
+      "kind": "record",
+      "url": "https://judiciary.house.gov/media/press-releases/collins-files-amicus-brief-in-second-amendment-case",
+      "date": "2019-10-25",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "Amicus brief in Worman v. Healey asking the Supreme Court to take the case",
+      "note": "Filed a friend-of-the-court brief for more than 90 members of Congress urging review of a Massachusetts ban on sales of certain firearms and large-capacity magazines.",
+      "subjects": [
+        "ban on assault-style guns and large-capacity magazines"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:25:48.319Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "check every gun buyer",
+        "waiting periods for gun purchases",
+        "red-flag orders",
+        "ban on large-capacity magazines and assault-style guns",
+        "carry permits",
+        "Second Amendment general statements"
+      ],
+      "places": [
+        "On the Record (0 appearances)",
+        "https://www.va.gov/opa/bios/secretary.asp (official page, confirms Secretary of Veterans Affairs; nothing on the subject)",
+        "VA news releases, speeches and statements lists: nothing on the subject",
+        "https://judiciary.house.gov/media/press-releases (former committee release pages, read four)",
+        "blocked: https://www.congress.gov/member/douglas-collins/C001093",
+        "one web search on name plus Second Amendment/gun words",
+        "not reviewed: https://accesswdun.com/article/2017/12/613944/collins-applauds-house-passage-of-concealed-carry-reciprocity-act (no matching text returned)",
+        "not reviewed: Ballotpedia, campaign site (not a candidate in 2026)"
+      ],
+      "found": 5,
+      "at": "2026-12-03T00:25:48.319Z",
+      "by": "source-collector"
+    }
+  ]
 }

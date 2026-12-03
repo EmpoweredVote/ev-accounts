@@ -578,7 +578,98 @@
           "sha256": "6ac3412f9e51329fa293af248b4527bc8588c4c65705448fa8a2b6c5e1e46734"
         }
       }
+    },
+    {
+      "id": "fda95340978bdbf5becec94d19eddfd3e17edb26a64367fa24147fd625f2e124",
+      "kind": "own-words",
+      "url": "https://garbarino.house.gov/issues/second-amendment",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "I strongly support the Second Amendment. Law abiding Americans should be unencumbered by excessive regulations that would undermine the Second Amendment rights beyond reasonable measure.",
+      "note": "Opening of his official Second Amendment issue page (page undated; year approximate). States general support for gun rights and limits on regulation.",
+      "subjects": [
+        "general statement on gun rights",
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:46:01.385Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "000e870ca4eacd328bb34480d048f8ec30c2b82dbd22a5eda92cfe5a8d572533",
+      "kind": "own-words",
+      "url": "https://garbarino.house.gov/issues/second-amendment",
+      "date": "2022",
+      "date_precision": "year",
+      "passage": "During my time in Albany as a New York State Assemblyman, I voted against the Secure Ammunition and Firearms Enforcement (SAFE) Act because it infringed on those rights through excessive regulation. In Congress, I voted against H.R. 1446, the Enhanced Background Checks Act, which would expand the scope of background checks and make it more difficult for law-abiding citizens to purchase firearms.",
+      "note": "His issue page describes his vote against the state SAFE Act, his vote against H.R. 1446 background-check bill, and says he signed an amicus brief in the NYSRPA v. Corlett carry-licence case arguing New York's concealed-carry licensing law violates the Second Amendment. Undated page.",
+      "subjects": [
+        "check every gun buyer",
+        "carry a gun with a permit",
+        "state gun law (SAFE Act)",
+        "ammunition tax"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:46:01.385Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "469de0bb6dc1bca6dc4c8c6597b8d9c74b05e18ff1c706fef835e8552daf2648",
+      "kind": "own-words",
+      "url": "https://garbarino.house.gov/media/press-releases/rep-garbarino-issues-statement-following-his-vote-against-democrats-gun",
+      "date": "2022-06-08",
+      "date_precision": "day",
+      "passage": "It is essential that we find actionable bipartisan solutions to stem the tide of mass shootings in America while also safeguarding the Second Amendment rights of law-abiding gun owners.",
+      "note": "Statement issued after his vote against H.R. 7910 (Protect Our Kids Act). He says the package does not address root causes and could disrupt Senate talks, and he wants a bipartisan solution that protects gun owners' rights.",
+      "subjects": [
+        "general statement on gun rights",
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:46:01.385Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "ban on assault-style guns",
+        "check every gun buyer",
+        "carry a gun with a permit",
+        "state gun law (SAFE Act)",
+        "ammunition tax",
+        "general Second Amendment statements"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "official site: https://garbarino.house.gov/issues/second-amendment (read)",
+        "official site press release on H.R. 7910 (read)",
+        "official site home page (confirmed member, NY-02)",
+        "blocked: https://ballotpedia.org/Andrew_Garbarino (fetched empty); a search result shows he was the incumbent with no contested primary for the 2026 general election, so in scope",
+        "news search on name plus gun words: one advocacy-group release on the 2021 vote (no quote from him), not saved",
+        "not reviewed: congress.gov sponsorship pages (votes and cosponsorship already on file)",
+        "no separate campaign site reviewed; nothing on the subject beyond the official site"
+      ],
+      "found": 3,
+      "at": "2026-12-03T00:46:01.385Z",
+      "by": "source-collector"
+    }
+  ]
 }

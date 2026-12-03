@@ -27,6 +27,28 @@
           "sha256": "fa1ff70ba178164165b54edc4d889da9c2c6179318956c59d78b3700d1c443f4"
         }
       }
+    },
+    {
+      "id": "4d0b0008a40b161d8b0c95445f62cf0baa8e0a07d5944ed6abf36ade81861b66",
+      "kind": "record",
+      "url": "https://www.breitbart.com/2nd-amendment/2024/05/02/gop-reps-who-voted-against-rep-eli-cranes-amendment-to-restore-veterans-gun-rights",
+      "date": "2024-05-01",
+      "date_precision": "day",
+      "act": "nay",
+      "motion": "Crane amendment to restore gun rights of veterans flagged in the background check system (committee markup, per news story)",
+      "note": "A news story (not an official roll call) reports she voted against an amendment by Rep. Eli Crane that would restore gun rights to veterans reported to the background check system.",
+      "subjects": [
+        "veterans reported to the background check system",
+        "who may own a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:25:47.180Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -81,6 +103,33 @@
       "found": 0,
       "at": "2026-10-27T01:22:19.000Z",
       "by": "source-collector-rerun"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "check every gun buyer",
+        "ban on assault-style guns",
+        "carry a gun without a permit",
+        "red-flag orders",
+        "gun rights and the Second Amendment",
+        "veterans reported to the background check system"
+      ],
+      "places": [
+        "On the Record (0 appearances)",
+        "https://radewagen.house.gov/ (official site, read; front page shows her still in office as of 2026-12-01; no gun item)",
+        "https://radewagen.house.gov/media/press-releases (site filter by 'gun' showed no gun item)",
+        "blocked: https://radewagen.house.gov/search?keys=firearm",
+        "https://radewagen.house.gov/issues (read; nothing on the subject)",
+        "blocked: https://www.congress.gov/bill/118th-congress/house-bill/6492 (returned no readable text)",
+        "blocked: https://www.congress.gov/member/aumua-amata-radewagen/R000600",
+        "blocked: https://ballotpedia.org/Aumua_Amata_Coleman_Radewagen",
+        "news search on her name plus gun words (one story found, a 2024 amendment vote report)",
+        "no own-words statement on guns found"
+      ],
+      "found": 1,
+      "at": "2026-12-03T00:25:47.180Z",
+      "by": "source-collector"
     }
   ]
 }

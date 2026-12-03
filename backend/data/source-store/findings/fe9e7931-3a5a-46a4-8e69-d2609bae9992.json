@@ -53,6 +53,32 @@
       "found": 0,
       "at": "2026-10-27T16:42:11.158Z",
       "by": "source-collector-rerun"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "ban on assault-style guns",
+        "check every gun buyer",
+        "red-flag orders",
+        "carry a gun without a permit",
+        "repeal of gun laws",
+        "general statements on gun rights and gun safety"
+      ],
+      "places": [
+        "On the Record (0 appearances, 0 name matches)",
+        "official site home page (read, nothing on the subject)",
+        "blocked: https://king-hinds.house.gov/search?search_api_fulltext=firearm (403, site search also blocked for gun and second amendment)",
+        "official site press release and in-the-news lists (fetched in-the-news page, nothing on the subject; press releases seen in search results cover territory trade, veterans, defense amendments)",
+        "blocked: https://www.congress.gov/member/kimberlyn-king-hinds/K000404 (403)",
+        "https://www.billsponsor.com/politicians/11503/kimberlyn-king-hinds (bill tracker, no gun bills sponsored or co-sponsored seen)",
+        "blocked: https://ballotpedia.org/Kimberlyn_King-Hinds (empty page returned)",
+        "news searches on name plus firearm, Second Amendment (nothing about this person on the subject); a different delegate's earlier firearms co-sponsorship surfaced and was not saved",
+        "scope: still in office; search results show a 2026 re-election win for the delegate seat, not independently verified from a fetched page"
+      ],
+      "found": 0,
+      "at": "2026-12-02T21:53:23.601Z",
+      "by": "source-collector"
     }
   ]
 }

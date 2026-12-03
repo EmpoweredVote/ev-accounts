@@ -1,0 +1,122 @@
+{
+  "politician_id": "ba3d9cfd-9c80-45cc-9c25-b66471f0e3b7",
+  "findings": [
+    {
+      "id": "3edcf9d64c41277e45eb791da656252a59033d8cef9040f4cee684d186d9bf0a",
+      "kind": "own-words",
+      "url": "https://www.georgiapol.com/2020/02/12/sen-loeffler/",
+      "date": "2020-02-12",
+      "date_precision": "day",
+      "passage": "As a lifelong conservative, I know that the U.S. Constitution is not optional, and our Second Amendment rights are not up for debate. That’s why I signed on to three common-sense bills that protect and expand the freedoms of gun-owners across America.",
+      "note": "Statement quoted by a Georgia news site after she co-sponsored three gun bills, including S. 817 (Hearing Protection Act, easing suppressor purchase) and S. 1331 (Veterans' Second Amendment Rights Restoration Act). Quoted by the outlet, not read on her own site.",
+      "subjects": [
+        "general statement on gun rights",
+        "suppressors",
+        "veterans and gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-02T21:51:36.224Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "1fe2f0d4fe11f19086e44e566476fc77c0ff028e5f54c227db27ce8e3c8d7a87",
+      "kind": "own-words",
+      "url": "https://freebeacon.com/elections/loeffler-introduces-gun-rights-bill-in-senate/",
+      "date": "2020-06-23",
+      "date_precision": "day",
+      "passage": "Law-abiding citizens should be free to exercise their Second Amendment rights without overly intrusive government regulation.",
+      "note": "Statement quoted by a news outlet (Washington Free Beacon) on the day she introduced S. 4040 and a resolution against limits on carry permits.",
+      "subjects": [
+        "general statement on gun rights",
+        "carry permits"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-02T21:51:36.224Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "25ffb393bc6a2b64ac482dc3fa745145baaa76ca9720926862714fe700b45b79",
+      "kind": "own-words",
+      "url": "https://freebeacon.com/elections/loeffler-introduces-gun-rights-bill-in-senate/",
+      "date": "2020-06-23",
+      "date_precision": "day",
+      "passage": "The Gun Owner Privacy Act [will] ensure that firearm owners are not unlawfully tracked by the federal government,",
+      "note": "Quoted by the same news story from her release about S. 4040, which bars federal funds for storing background-check data on gun buyers.",
+      "subjects": [
+        "background check records on gun buyers",
+        "gun registry"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-02T21:51:36.224Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "fa62eedfb4a405155b10f31744c12b22637b3388bfae05ee217e5aee4a70a62d",
+      "kind": "record",
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-116s4040is/html/BILLS-116s4040is.htm",
+      "date": "2020-06-23",
+      "date_precision": "day",
+      "instrument_id": "US-S-4040-2020",
+      "act": "sponsor",
+      "note": "Introduced S. 4040, Gun Owner Privacy Act: amends 18 U.S.C. 922(t) so appropriated funds cannot be used for background-check systems that keep information on gun buyers; referred to the Judiciary Committee.",
+      "subjects": [
+        "background check records on gun buyers",
+        "gun registry"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-02T21:51:36.224Z",
+        "method": "webfetch"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "Second Amendment rights",
+        "gun owner privacy and background-check records",
+        "carry permits",
+        "suppressors",
+        "veterans and gun rights",
+        "assault-style weapon bans",
+        "check every gun buyer",
+        "red-flag orders"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "Scope: now head of the Small Business Administration, not on a 2026 ballot; her earlier Senate term (2020-2021) is the record searched",
+        "the SBA site search for second amendment: returned nothing readable (blocked: https://www.sba.gov/search?term=second%20amendment)",
+        "blocked: https://ballotpedia.org/Kelly_Loeffler (page returned no readable text)",
+        "congress.gov bill pages: not reviewed: https://www.congress.gov/bill/116th-congress/senate-bill/4040/all-info; bill text read at govinfo instead",
+        "govinfo text of S. 4040 (read)",
+        "news search on name plus Second Amendment (two news stories read)",
+        "ontheissues.org: lead only, not cited",
+        "not reviewed: S. 817 and S. 1331 congress.gov cosponsor pages",
+        "no votes on the subject found in the web results"
+      ],
+      "found": 4,
+      "at": "2026-12-02T21:51:36.224Z",
+      "by": "source-collector"
+    }
+  ]
+}

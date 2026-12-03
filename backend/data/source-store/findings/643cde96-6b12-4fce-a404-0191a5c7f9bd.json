@@ -255,7 +255,52 @@
           "sha256": "dc2e63136aaa75fcc392af14f19bb2aae027e280992db65f70d454213a650e4e"
         }
       }
+    },
+    {
+      "id": "9828804452eec1ce0f2d34587e3edf359460c427f0a09fb0f10713cc4b343dd8",
+      "kind": "own-words",
+      "url": "https://gillen.house.gov/media/press-releases/gillen-statement-passing-carolyn-mccarthy",
+      "date": "2025-06-26",
+      "date_precision": "day",
+      "passage": "After a tragic shooting killed her husband and injured her son on the Long Island Railroad, Carolyn turned her pain into action, running for Congress and advocating for commonsense gun reform, including comprehensive background checks. We must honor her legacy by continuing her life’s work to keep our communities and our children safe from the scourge of gun violence.",
+      "note": "Statement issued in her name on the death of a former House member; praises that member's push for comprehensive background checks and says to continue the work against gun violence.",
+      "subjects": [
+        "check every gun buyer",
+        "general gun safety statement"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:26:30.112Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "check every gun buyer",
+        "ban on assault-style guns",
+        "red-flag orders",
+        "ghost guns",
+        "carry permits",
+        "safe storage",
+        "general gun safety statements"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "official House site: press release page read; issues page https://gillen.house.gov/issues/gun-violence-prevention returned 404; site search page returned nothing on guns",
+        "not reviewed: https://giffords.org/candidates/laura-gillen-3 (advocacy group's description, a lead only)",
+        "web search on name plus gun subject words (two searches): no bill sponsorships or other own words found",
+        "not reviewed: congress.gov, Ballotpedia, campaign site (allowance used on other steps first)"
+      ],
+      "found": 1,
+      "at": "2026-12-03T00:26:30.112Z",
+      "by": "source-collector"
+    }
+  ]
 }
