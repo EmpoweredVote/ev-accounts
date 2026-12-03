@@ -1,4 +1,6 @@
 import { describe, it, expect, vi, beforeEach } from 'vitest';
+import { readFileSync } from 'node:fs';
+import path from 'node:path';
 
 // Stub the env vars src/lib/env.ts requires at module-load time (it calls
 // process.exit(1) on missing/invalid vars). Real values are never needed —
@@ -103,9 +105,7 @@ describe('buildLocality (Phase 216, LOC-01/02)', () => {
 });
 
 describe('resolveOfficialsAtPoint locality wiring (static-source assertions, Phase 216 Task 2)', () => {
-  const fs = require('node:fs');
-  const path = require('node:path');
-  const src = fs.readFileSync(
+  const src = readFileSync(
     path.resolve(__dirname, '../src/lib/essentialsService.ts'),
     'utf-8',
   );
