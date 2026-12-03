@@ -84,6 +84,37 @@ const IN_NODE_MODULES = /(^|\/)node_modules(\/|$)/;
  *    rule wins. This narrows only the conditional half: `node_modules/x/.env` stays ignorable
  *    unconditionally, `backend/.env` still has to be compared.
  */
+/**
+ * Is `branch` the branch the remote calls default, named by `mainRef` (e.g. "origin/master")?
+ *
+ * 🔴🔴 THIS EXISTS BECAUSE THE ADVICE BLOCK ONCE OFFERED TO DELETE THE DEFAULT BRANCH ON
+ *    THE REMOTE. On 2026-12-03 the check cleared `/c/ev-accounts-claudemd`, which held
+ *    `master`, and then printed `git branch -d master` and `git push origin --delete master`.
+ *    The verdict was right — nothing in that directory existed only there — and the advice
+ *    after it was not survivable. A local branch delete is recoverable from the reflog; the
+ *    remote one takes the repository default with it and is not.
+ *
+ * ▶ A VERDICT ABOUT A WORKTREE IS NOT A VERDICT ABOUT ITS BRANCH. The four checks ask only
+ *    whether this DIRECTORY holds unique content. None of them asks what the branch IS, so
+ *    nothing upstream of the advice can catch this — the advice has to ask for itself.
+ *
+ * ⚠ THE PREFIX IS STRIPPED EXACTLY, NOT BY TAKING THE LAST SEGMENT. A default branch may
+ *    contain a slash: `origin/release/2.0` names `release/2.0`, and a last-segment split would
+ *    protect `2.0` while leaving the real default exposed — a guard that is worse than none,
+ *    because it reads as present.
+ *
+ * 🔴 ABSENT IS NOT PERMISSION, as everywhere else in this file. With no resolvable default,
+ *    nothing can be shown to DIFFER from it, so the branch is treated as protected.
+ */
+export function isDefaultBranch(branch, mainRef) {
+  const b = String(branch ?? "");
+  if (!b) return true;
+  const ref = String(mainRef ?? "");
+  if (!ref) return true;
+  const prefix = "origin/";
+  const name = ref.startsWith(prefix) ? ref.slice(prefix.length) : ref;
+  return b === name;
+}
 export function isOurEnv(p) {
   const norm = String(p ?? "").replace(/\\/g, "/");
   return /(^|\/)\.env$/.test(norm) && !IN_NODE_MODULES.test(norm);
