@@ -129,3 +129,17 @@ export async function getRequestAuthUser(accessToken: string, userId: string) {
   const { data, error } = await supabaseAdmin.auth.getUser(accessToken);
   return { user: data?.user ?? null, error };
 }
+
+/**
+ * The address Supabase holds for a user (may be a placeholder for new sign-ups, D1.2), or null. Lives here
+ * because supabaseAdmin is only permitted in this file's set (architecture test).
+ */
+export async function getSupabaseEmailById(userId: string): Promise<string | null> {
+  try {
+    const { data } = await supabaseAdmin.auth.admin.getUserById(userId);
+    return data?.user?.email ?? null;
+  } catch (err) {
+    console.error('[authService] getSupabaseEmailById failed:', err);
+    return null;
+  }
+}

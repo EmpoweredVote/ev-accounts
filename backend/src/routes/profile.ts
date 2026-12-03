@@ -13,6 +13,7 @@
  */
 
 import { Router } from 'express';
+import { resolveShownEmail } from '../lib/accountEmail.js';
 import { requireAuth } from '../middleware/auth.js';
 import type { AuthenticatedRequest } from '../middleware/auth.js';
 import { getRequestAuthUser } from '../lib/authService.js';
@@ -44,7 +45,7 @@ router.get('/me', requireAuth as any, async (req, res) => {
       return;
     }
 
-    const email = authUser.email ?? '';
+    const email = await resolveShownEmail(userId, authUser.email);
     const profile = await getOwnerProfile(userId, email);
     if (!profile) {
       res.status(404).json({ error: 'Profile not found' });

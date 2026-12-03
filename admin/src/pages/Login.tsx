@@ -9,6 +9,7 @@ import {
   verifyEmailCode,
 } from '../lib/workosAuth';
 import InformConstraintsModal from '../components/InformConstraintsModal';
+import { signupRedesignEnabled } from '../lib/signupFlag';
 import AuthShell from '../components/AuthShell';
 
 const API_BASE = import.meta.env.VITE_API_URL
@@ -349,19 +350,32 @@ export default function Login({ allowClassic = false }: { allowClassic?: boolean
         )}
 
         <div className="space-y-3 pt-2">
-          <button
-            type="button"
-            onClick={() => setSignupModalOpen(true)}
-            className="w-full py-3 px-4 bg-ev-yellow hover:bg-ev-yellow/90 text-ev-black font-semibold rounded-xl text-sm transition-colors"
-          >
-            Create an Account
-          </button>
-          <p className="text-center text-xs text-gray-600 dark:text-gray-400">
-            Have an invite code?{' '}
-            <Link to={signupHref} className="text-ev-teal dark:text-ev-teal-light hover:underline font-medium">
-              Create a Connected Account
+          {signupRedesignEnabled ? (
+            // D30: "Create an Account" is a plain link to the entry screen, carrying ?redirect=. The modal and the
+            // "Have an invite code?" line are gone with the flag on.
+            <Link
+              to={signupHref}
+              className="block w-full text-center py-3 px-4 bg-ev-yellow hover:bg-ev-yellow/90 text-ev-black font-semibold rounded-xl text-sm transition-colors"
+            >
+              Create an Account
             </Link>
-          </p>
+          ) : (
+            <>
+              <button
+                type="button"
+                onClick={() => setSignupModalOpen(true)}
+                className="w-full py-3 px-4 bg-ev-yellow hover:bg-ev-yellow/90 text-ev-black font-semibold rounded-xl text-sm transition-colors"
+              >
+                Create an Account
+              </button>
+              <p className="text-center text-xs text-gray-600 dark:text-gray-400">
+                Have an invite code?{' '}
+                <Link to={signupHref} className="text-ev-teal dark:text-ev-teal-light hover:underline font-medium">
+                  Create a Connected Account
+                </Link>
+              </p>
+            </>
+          )}
         </div>
 
         <p className="text-center text-xs text-gray-500 dark:text-gray-400">

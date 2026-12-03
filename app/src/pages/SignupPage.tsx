@@ -1,4 +1,4 @@
-import { useState, useMemo } from 'react';
+import { useState, useMemo, useEffect } from 'react';
 import { Link, useNavigate } from 'react-router';
 import { apiFetch } from '../lib/api';
 import { getValidRedirect } from '../lib/redirect';
@@ -6,6 +6,7 @@ import { AuthPageLayout } from '../components/AuthPageLayout';
 import { AuthCard } from '../components/AuthCard';
 import { AuthInput } from '../components/AuthInput';
 import { PrimaryButton } from '../components/PrimaryButton';
+import { signupRedesignEnabled, signupEntryUrl } from '../lib/signupFlag';
 
 const ERROR_MESSAGES: Record<string, string> = {
   INVALID_INVITE_CODE: 'That invite code is invalid or has already been used.',
@@ -15,7 +16,22 @@ const ERROR_MESSAGES: Record<string, string> = {
   EMAIL_DELIVERY_FAILED: 'Unable to send confirmation email right now. Please try again shortly.',
 };
 
+/**
+ * Sign-up redesign (D8): with the flag on, this page sends people to the new entry screen on login.empowered.vote
+ * and shows nothing of its own. Flag off: the older form below, unchanged.
+ */
+function RedirectToEntry() {
+  useEffect(() => {
+    window.location.replace(signupEntryUrl(getValidRedirect() ?? window.location.origin));
+  }, []);
+  return null;
+}
+
 export default function SignupPage() {
+  return signupRedesignEnabled ? <RedirectToEntry /> : <LegacySignupPage />;
+}
+
+function LegacySignupPage() {
   const navigate = useNavigate();
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');

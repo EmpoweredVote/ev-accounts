@@ -5,6 +5,8 @@ import { apiFetch } from '../lib/api';
 import { workosSignOut, workosEnabled, hasWorkosSession } from '../lib/workosAuth';
 import { useTheme } from '../hooks/useTheme';
 import ConnectedExplainerModal from '../components/ConnectedExplainerModal';
+import { signupRedesignEnabled } from '../lib/signupFlag';
+import JoinConnectCard from './signup/JoinConnectCard';
 
 // ── Types ─────────────────────────────────────────────────────────────────────
 
@@ -683,7 +685,13 @@ export default function ProfilePage() {
     : 0;
   const xpLevelTotal = xp ? xp.xp_in_level + xp.xp_to_next_level : 0;
   const vrPercent = cp ? Math.min(100, Math.round((cp.verification_rating / 150) * 100)) : 0;
-  const displayName = profile?.display_name ?? user?.email?.split('@')[0] ?? 'Member';
+  // Sign-up redesign (D37): with the flag on, an Inform account has no visible name: the heading is "Your account"
+  // and the person's own email, and an old display_name (or the email prefix) is never shown. Connect members show
+  // their public name. Flag off: exactly as before.
+  const informHeading = signupRedesignEnabled && profile?.tier === 'inform';
+  const displayName = signupRedesignEnabled
+    ? (profile?.display_name ?? 'Member')
+    : (profile?.display_name ?? user?.email?.split('@')[0] ?? 'Member');
 
   const sharedTileProps = { vr: cp?.verification_rating ?? null, vrPercent, readRankStats, compassStats, jurisdiction: profile?.jurisdiction ?? null, lastEssentialsLocation: profile?.inform_profile?.last_essentials_location ?? null };
 
@@ -778,7 +786,14 @@ export default function ProfilePage() {
                   : 'border-gray-200 dark:border-gray-800'
               }`}>
                 <div>
-                  <h1 className="text-3xl font-bold text-gray-900 dark:text-white mb-3">{displayName}</h1>
+                  {informHeading ? (
+                    <div className="mb-3">
+                      <h1 className="text-3xl font-bold text-gray-900 dark:text-white">Your account</h1>
+                      <p className="mt-1 text-sm text-gray-600 dark:text-gray-400 break-words">{user?.email}</p>
+                    </div>
+                  ) : (
+                    <h1 className="text-3xl font-bold text-gray-900 dark:text-white mb-3">{displayName}</h1>
+                  )}
                   {cp && xp ? (
                     <div className="flex items-center justify-between">
                       <span className="bg-ev-blue text-white text-xs font-bold px-2.5 py-1 rounded-full">Level {xp.level}</span>
@@ -898,7 +913,9 @@ export default function ProfilePage() {
                 </div>
               </div>
 
-              {profile.tier === 'inform' && (
+              {signupRedesignEnabled && profile.tier === 'inform' && <JoinConnectCard />}
+
+              {!signupRedesignEnabled && profile.tier === 'inform' && (
                 <div className="text-center py-4 space-y-1.5">
                   <p className="text-xs text-gray-500 dark:text-gray-600">
                     Ready to participate? Connect your account when you are —
