@@ -1,3 +1,41 @@
+# RESOLVED 2026-12-03 — fixed by #1721. This is the original filing, kept for its measurement.
+
+The fix and its traps are written up in
+[`done/2026-12-02-tiger-lsad-suffix-reaches-voters.md`](2026-12-02-tiger-lsad-suffix-reaches-voters.md).
+
+🔴 **It sat OPEN in `.planning/todos/` for an hour after the defect was fixed**, because it
+travelled on a different branch (#1719, Indiana) from the one that fixed it (#1721). Two files,
+two directories, no text conflict — so neither git's merge nor `steward who`'s drift report could
+see the duplicate, and master briefly carried an open todo and a closed one for the same defect.
+That is the shape CLAUDE.md calls a duplicated registration.
+
+## What shipped
+
+- **`PLACE_DISPLAY_NAMES`** in `backend/src/lib/essentialsService.ts`, keyed on `geo_id` exactly as
+  this document asked, read in `buildLocality()`. The raw TIGER name is **not** overwritten.
+- **`CC_0581` + `CC_0582`** — `geofence_boundaries.name` now holds TIGER's own `NAME` field, with the
+  old `NAMELSAD` preserved beside it. 13,030 rows changed.
+- The loader reads `NAME` for the place layer, so future loads land clean.
+
+## 🟢 Five of its fourteen rows never needed the map at all
+
+Measured on production 2026-12-03, after the fix:
+
+| rows from the table below | what happened |
+|---|---|
+| Juneau, Sitka, Wrangell (AK) | `name` now reads **"Juneau"**, **"Sitka"**, **"Wrangell"**. TIGER's own `NAME` was already right, so `CC_0582` fixed them. **No map entry.** |
+| Echols County, Webster County (GA) | `name` now reads **"Echols County"**, **"Webster County"**. The open question below — *"no obvious short name… that is a reading, not a transform"* — was answered by TIGER itself: the county's own name. **No map entry.** |
+| Greeley County (KS) | `NAME` **===** `NAMELSAD` here, so `CC_0582` could not touch it. Mapped to **"Greeley County"**. |
+| Indianapolis, Louisville, Nashville, Lexington, Athens, Augusta, Cusseta, Georgetown | mapped, as proposed. |
+
+⚠ **And the list was short by three.** The shipped table also holds **Macon-Bibb**,
+**Hartsville/Trousdale** and **Lynchburg, Moore County**, which are absent below — none of them
+contains the words "balance", "unified" or "government". The shipped table is bounded by TIGER's
+own **`LSAD`** rather than by a word list, and that is what found them. ▶ The warning below against
+a regex over the *output* was right, and the same care is owed to whatever selects the *input*.
+
+---
+
 # Voters are shown TIGER's administrative place names — "Indianapolis city (balance), IN"
 
 Found 2026-12-02 by the operator, in Essentials: *"Indianapolis doesn't even pull up properly on
