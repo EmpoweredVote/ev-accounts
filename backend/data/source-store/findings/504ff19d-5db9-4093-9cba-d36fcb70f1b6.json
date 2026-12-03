@@ -308,7 +308,72 @@
           "sha256": "d35362313d852ff9cc41c95f1bfcebc775eed59c7d0a3977d15ff07c13559e45"
         }
       }
+    },
+    {
+      "id": "5d35bca15079bccbc56a3edcf7c2f046cf8c1f3c49d14f52222cf5c6a83ecfcb",
+      "kind": "own-words",
+      "url": "https://olszewski.house.gov/media/press-releases/olszewski-introduces-bill-keep-stolen-guns-streets",
+      "date": "2025-02-07",
+      "date_precision": "day",
+      "passage": "As Baltimore County Executive, I led the successful passage of nearly-identical bipartisan legislation at the local level that was replicated in Maryland. I am proud to again champion this common sense solution at the national level with the full backing of both law enforcement and gun safety advocates.",
+      "note": "Quoted in his own office's release on his bill requiring licensed gun dealers to lock up inventory when closed; he cites his county-level version.",
+      "subjects": [
+        "secure gun dealer inventory",
+        "gun theft"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:26:26.990Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "8781d8418fb8cbc1c0cfa58094914c7f1f475e0267873635b44393791ce27070",
+      "kind": "record",
+      "url": "https://olszewski.house.gov/media/press-releases/olszewski-introduces-bill-keep-stolen-guns-streets",
+      "date": "2025-02-07",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "Introduction of the SECURE Firearm Storage Act",
+      "note": "Introduced the bicameral SECURE Firearm Storage Act, requiring licensed dealers to secure firearms and records when closed, with civil penalties and possible licence loss for violations.",
+      "subjects": [
+        "secure gun dealer inventory",
+        "gun theft"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:26:26.990Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "secure gun dealer inventory",
+        "gun theft",
+        "gun safety laws"
+      ],
+      "places": [
+        "On the Record (0 appearances)",
+        "official site home page (no gun issue category)",
+        "official site press release on the SECURE Firearm Storage Act",
+        "one web search on name plus firearm words (found the 2025 bill release and a gun-safety group endorsement lead)",
+        "not reviewed: congress.gov",
+        "not reviewed: Ballotpedia",
+        "not reviewed: campaign site"
+      ],
+      "found": 2,
+      "at": "2026-12-03T00:26:26.990Z",
+      "by": "source-collector"
+    }
+  ]
 }

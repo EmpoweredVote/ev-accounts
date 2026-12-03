@@ -869,6 +869,51 @@
           "sha256": "1f42e6e5f01a0732fbeebe8720c0185c496b2252d387bb7618d35ce849fdfce3"
         }
       }
+    },
+    {
+      "id": "514537095cfe89ab6e928f6a3f07e908e96fcdb78bab8a088d5587112df67e31",
+      "kind": "own-words",
+      "url": "https://www.firearmspolicy.org/nj_com_after_las_vegas_massacre_n_j_republican_will_oppose_effort_to_weaken_this_gun_law",
+      "date": "2017-10-02",
+      "date_precision": "day",
+      "passage": "I have been asked anew by some about my position on the Share Act,\" he said Monday. \"Because the current regulations governing the purchasing of silencers are designed to protect Americans and do not threaten Americans' fundamental Second Amendment rights, I advised the Republican leadership several days ago that I will be voting no.",
+      "note": "Quoted by NJ.com (reposted by a gun-rights group): he says he will vote no on the SHARE Act, which would ease silencer purchases, giving his reason that the current rules do not threaten Second Amendment rights. Date is the Monday after the Las Vegas shooting, inferred from the story text.",
+      "subjects": [
+        "silencer purchase rules",
+        "repeal of National Firearms Act rules",
+        "Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:47:14.344Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "93a18e2c276966277b91a77288c76075dd95c531933ced66b5f8b1f85c27ea38",
+      "kind": "record",
+      "url": "https://giffords.org/candidates/chris-smith/",
+      "date": "2019-02-27",
+      "date_precision": "day",
+      "instrument_id": "US-HR-8-2019",
+      "act": "sponsor",
+      "note": "A gun-safety group's 2020 candidate page says he was an original cosponsor of H.R. 8 (2019), the House-passed bill on background checks for gun sales. It also says he supports extreme-risk laws and barring convicted domestic abusers and stalkers from buying guns; that part is the group's description, not his words. Congress.gov was blocked so the cosponsor list was not checked directly. Date is the 2019 passage date; the cosponsorship date was not confirmed.",
+      "subjects": [
+        "check every gun buyer",
+        "extreme-risk orders",
+        "limits on who may have a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:47:14.344Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -897,6 +942,31 @@
       ],
       "found": 8,
       "at": "2026-10-22T21:38:05.991Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "check every gun buyer",
+        "silencer purchase rules",
+        "carry permits from other states",
+        "extreme-risk orders",
+        "Second Amendment general statements"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "official House site issues list (https://chrissmith.house.gov/issues/): no gun issue page",
+        "official House site news search for gun and firearm: nothing on the subject",
+        "blocked: https://www.congress.gov/bill/116th-congress/house-bill/8/cosponsors",
+        "blocked: https://elections.bradyunited.org/press-releases/brady-campaign-endorses-rep-chris-smith-nj-04-for-re-election",
+        "Ballotpedia page fetched: nothing on the subject in the text returned",
+        "one news search on name plus Second Amendment and firearms; one on the H.R. 38 carry bill (only advocacy-group and news pages, no own-words page found)",
+        "Giffords candidate page (third-party, used for the sponsorship record)",
+        "a gun-rights group's repost of a 2017 NJ.com story (source of the silencer quote)"
+      ],
+      "found": 2,
+      "at": "2026-12-03T00:47:14.344Z",
       "by": "source-collector"
     }
   ]

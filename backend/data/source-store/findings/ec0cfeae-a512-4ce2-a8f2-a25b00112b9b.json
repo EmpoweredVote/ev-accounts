@@ -1,0 +1,121 @@
+{
+  "politician_id": "ec0cfeae-a512-4ce2-a8f2-a25b00112b9b",
+  "findings": [
+    {
+      "id": "dcdc6d391feaea69a444b3c0389fc1ab33768cac585c64b7f108d28cf95310c8",
+      "kind": "own-words",
+      "url": "https://giffords.org/press-release/2026/08/giffords-pac-endorses-abdul-el-sayed-for-us-senate/",
+      "date": "2026-08-14",
+      "date_precision": "day",
+      "passage": "Gun violence is a public health crisis. And as the first former health official in the Senate, I will tackle this crisis head on alongside fighters like GIFFORDS,\" said Dr. Abdul El-Sayed . \"We can't afford to wait any longer to take real action. I'm proud to stand with leaders like Congresswoman Giffords to reject the gun lobby and keep our communities safe.",
+      "note": "Statement in his name in a gun-safety group's endorsement release: calls gun violence a public health crisis, says he will act on it in the Senate and reject the gun lobby. No specific policy named.",
+      "subjects": [
+        "gun violence as public health",
+        "general statement on gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-02T21:53:50.434Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a7c0c0d6580f874efd7fc95c6567d8f410d24dcc2e08344733d89e6ce7010699",
+      "kind": "own-words",
+      "url": "https://www.foxnews.com/politics/el-sayed-argued-against-second-amendment-unearthed-social-media-videos",
+      "date": "2023-04-06",
+      "date_precision": "day",
+      "passage": "What if we tweaked the Constitution, amended the amendment, and instead of the right to bear arms, we change it to the right to have health care?",
+      "note": "Quoted by a news outlet from a YouTube video he posted on April 6, 2023 (later made private). He floats changing the Second Amendment's right to bear arms into a right to health care.",
+      "subjects": [
+        "Second Amendment general statement",
+        "amending the Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-02T21:53:50.434Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d075ff973a838c0e7b1fb7341237de1e3c6beb1db97d0c72275cb09a5df05606",
+      "kind": "own-words",
+      "url": "https://www.foxnews.com/politics/el-sayed-argued-against-second-amendment-unearthed-social-media-videos",
+      "date": "2026-08-12",
+      "date_precision": "month",
+      "passage": "Abdul respects the Second Amendment, and also believes that access to healthcare is a right,",
+      "note": "Statement from his campaign spokeswoman Roxie Richner to a news outlet, answering questions about the older video. Issued for the campaign, not spoken by him.",
+      "subjects": [
+        "Second Amendment general statement"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-02T21:53:50.434Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3cdadb0b8dccf7f2371f5d0aea695d4844cfb690614aa6a6d5134ea5358f2e9e",
+      "kind": "own-words",
+      "url": "https://ontheissues.org/Domestic/Abdul_El-Sayed_Gun_Control.htm",
+      "date": "2018-01-01",
+      "date_precision": "year",
+      "passage": "Here are my commitments to make Michigan a safer and more responsible state: Prohibit the sale or possession of \"weapons of war,\" large capacity magazines, and any modifiers that increase fire rate. Close background check loopholes. Include domestic abusers in Michigan's prohibited purchaser provisions. Require law enforcement to disarm individuals who become prohibited purchasers after purchasing a weapon, being issued a handgun purchase license, or receiving a concealed carry permit. Reintroduce discretion into the concealed pistol permit process. Michigan is known as a \"shall issue\" state. Prohibit the open carry of firearms in public buildings and registered private establishments.",
+      "note": "Text of his 2018 Michigan governor campaign site as reproduced by ontheissues.org (original site not reachable). Lists state-level commitments: ban on weapons of war and large magazines, closing background check gaps, barring domestic abusers, disarming newly prohibited buyers, more discretion in carry permits, no open carry in public buildings. Governor race, not the Senate; date is the year only.",
+      "subjects": [
+        "ban on assault-style guns and large magazines",
+        "check every gun buyer",
+        "carry permits",
+        "limits on who may have a gun",
+        "open carry"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-02T21:53:50.434Z",
+        "method": "webfetch"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "ban on assault-style guns and large-capacity magazines",
+        "check every gun buyer",
+        "domestic abusers and gun possession",
+        "carry permits and open carry",
+        "Second Amendment general statements",
+        "gun violence as public health"
+      ],
+      "places": [
+        "On the Record (2 meetings, both primary debates; nothing on the subject)",
+        "campaign site https://abdulforsenate.com (home, priorities and about pages read; nothing on the subject; the /issues path returned 404)",
+        "Giffords PAC endorsement release",
+        "Fox News story and opinion piece on his old videos",
+        "Bridge Michigan 2018 fact check",
+        "https://ontheissues.org/Domestic/Abdul_El-Sayed_Gun_Control.htm (lead only; reproduces his 2018 governor campaign site)",
+        "not reviewed: https://www.abdulformichigan.com (2018 site; archive copy unreachable)",
+        "not reviewed: CNN report on the removed videos; the videos themselves",
+        "not reviewed: congress.gov (not a legislator)",
+        "Ballotpedia not fetched separately; news searches run for the person plus gun terms",
+        "status confirmed: won the August 2026 primary and was the nominee on the general-election ballot"
+      ],
+      "found": 4,
+      "at": "2026-12-02T21:53:50.434Z",
+      "by": "source-collector"
+    }
+  ]
+}

@@ -780,7 +780,53 @@
           "sha256": "1f42e6e5f01a0732fbeebe8720c0185c496b2252d387bb7618d35ce849fdfce3"
         }
       }
+    },
+    {
+      "id": "5f3dd80e954087e50d69c3d77d8e3e2163352c644528ab3a410cd20157e7cd8e",
+      "kind": "own-words",
+      "url": "https://www.yourobserver.com/news/2021/mar/25/buchanan-goes-left-on-guns/",
+      "date": "2021-03-11",
+      "date_precision": "day",
+      "passage": "Our laws cannot be effective if there are gaping loopholes that allow criminals and deranged individuals to purchase firearms at gun shows or over the internet without being subject to background checks,",
+      "note": "His statement explaining his House vote on H.R. 8, as quoted in a local opinion column (Your Observer, 2021-03-25). He says he voted to close loopholes for gun-show and internet sales.",
+      "subjects": [
+        "check every gun buyer",
+        "background checks on private and gun-show sales"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:47:07.026Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "check every gun buyer",
+        "private gun sales background checks",
+        "bump stocks",
+        "Second Amendment general statement"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "official site search for gun and firearm: no results on the subject (buchanan.house.gov)",
+        "official site 2025 release on a police shooting: nothing on gun policy",
+        "blocked: https://ballotpedia.org/Vern_Buchanan (empty page, 2026 ballot status not confirmed)",
+        "blocked: https://www.mysuncoast.com/2019/08/12/buchanan-calls-us-senate-pass-background-checks/ (article text not readable; only headline and summary seen)",
+        "blocked: https://floridapolitics.com/?p=303094 (no text returned)",
+        "news search on name plus gun words: one local opinion column quoting his statement",
+        "not reviewed: congress.gov bill pages (not fetched)",
+        "nothing on the subject: bump stock statement search found no item by him"
+      ],
+      "found": 1,
+      "at": "2026-12-03T00:47:07.026Z",
+      "by": "source-collector"
+    }
+  ]
 }

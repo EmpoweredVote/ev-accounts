@@ -1,0 +1,76 @@
+{
+  "politician_id": "4fd59af4-eca7-4cdc-9082-178278ce3dc8",
+  "findings": [
+    {
+      "id": "3192d528678bcd64dff47d05199ab99cfc67606e725eecb5e1043d6856179e1e",
+      "kind": "own-words",
+      "url": "https://ontheissues.org/Domestic/Scott_Colom_Gun_Control.htm",
+      "date": "2023-10-06",
+      "date_precision": "day",
+      "passage": "\"It's real easy to get a gun,\" Colom said. \"In Mississippi you can buy a gun from an individual, and they don't have to do a background check on you. If you're of age, they can sell you a gun.\"",
+      "note": "Direct quote of Colom as reported in a news interview dated Oct 6, 2023, reproduced on an aggregator page (original article not reached). He describes private gun sales in Mississippi as requiring no background check on the buyer.",
+      "subjects": [
+        "private gun sales without background checks",
+        "check every gun buyer"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-02T21:54:16.481Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "557c33a04e3341f3c3c163269ba954d0f888f877e7258bdc83343c115f1ea0fe",
+      "kind": "own-words",
+      "url": "https://ontheissues.org/Domestic/Scott_Colom_Gun_Control.htm",
+      "date": "2023-10-06",
+      "date_precision": "day",
+      "passage": "\"When I was young and went to a party, nobody would have a gun,\" Colom said. \"Now you go to a party, and they all have guns.\"",
+      "note": "Direct quote of Colom from the same Oct 6, 2023 news interview, on how widespread guns have become. Cited via an aggregator page; original article not reached.",
+      "subjects": [
+        "how common guns are",
+        "general statement on guns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-02T21:54:16.481Z",
+        "method": "webfetch"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "check every gun buyer",
+        "private gun sales",
+        "ban on assault-style guns",
+        "red-flag orders",
+        "carry a gun without a permit",
+        "general statement on guns and the Second Amendment"
+      ],
+      "places": [
+        "On the Record (0 meetings found)",
+        "the campaign site https://www.scottcolom.com/ (home page read; its issue text covers prosecuting violent crime and jobs, nothing on guns; no separate issues page found)",
+        "Ballotpedia: blocked or empty on fetch, https://ballotpedia.org/Scott_Colom",
+        "news confirms he was on the Nov. 3, 2026 general-election ballot and is reported as the winner (https://www.wusf.org/2026-11-12/how-scott-colom-defied-the-odds-to-go-from-da-to-mississippis-democratic-u-s-senator, from search listing, not fetched)",
+        "ontheissues.org gun page (lead only; read its text, which quotes a 2023 news interview)",
+        "not reviewed: the original 2023 news article that ontheissues cites; could not locate it",
+        "blocked: https://mississippitoday.org/2026/07/14/scott-colom-ban-stocks-hyde-smith/ (403; the story appears to be about stock trading anyway)",
+        "congress.gov: not applicable, never a member of Congress; no legislative record",
+        "web searches on name plus gun, Second Amendment, background check, assault weapon found nothing else of his own",
+        "not reviewed: https://guides.vote/guide/2026-mississippi-us-senate-voters-guide/ (fetch returned no gun text)"
+      ],
+      "found": 2,
+      "at": "2026-12-02T21:54:16.481Z",
+      "by": "source-collector"
+    }
+  ]
+}

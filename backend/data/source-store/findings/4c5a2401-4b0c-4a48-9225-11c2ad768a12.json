@@ -430,7 +430,54 @@
           "sha256": "dc2e63136aaa75fcc392af14f19bb2aae027e280992db65f70d454213a650e4e"
         }
       }
+    },
+    {
+      "id": "99051f9bcedbd6624473c5e9b66589571aa39b236a14db349ed5ff47172c7fdc",
+      "kind": "own-words",
+      "url": "https://lalota.house.gov/media/press-releases/lalota-votes-pass-three-key-bills-support-and-protect-law-enforcement-officers",
+      "date": "2025-05-16",
+      "date_precision": "day",
+      "passage": "These commonsense measures enhance officer safety, cut needless red tape, and honor their service. Better data helps prevent tragedy by shaping smarter policy. Expanding carry rights ensures officers can respond to threats wherever they arise. And giving retired officers the chance to keep their service weapons is a meaningful way to recognize a lifetime of dedication to public safety.",
+      "note": "His release on voting for the LEOSA Reform Act (qualified active and retired officers carrying concealed across state lines) and the service weapon purchase bill for federal officers.",
+      "subjects": [
+        "carry a gun across state lines",
+        "officers carrying concealed firearms nationwide",
+        "retired officers buying service weapons"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:26:14.028Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "carry a gun across state lines (officers)",
+        "buying retired service weapons",
+        "assault-style weapons",
+        "background checks",
+        "red flag orders",
+        "Second Amendment"
+      ],
+      "places": [
+        "On the Record (0 appearances)",
+        "official House site (home page and a press release read)",
+        "official House site issues page: nothing on the subject",
+        "congress.gov: not reviewed, https://www.congress.gov",
+        "Ballotpedia: not reviewed, https://ballotpedia.org/Nick_LaLota",
+        "two news searches: nothing in his own words on the subject; only an opposition release saying he had not commented",
+        "campaign site: not reviewed"
+      ],
+      "found": 1,
+      "at": "2026-12-03T00:26:14.028Z",
+      "by": "source-collector"
+    }
+  ]
 }

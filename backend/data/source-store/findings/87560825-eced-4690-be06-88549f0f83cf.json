@@ -297,6 +297,93 @@
           "sha256": "d35362313d852ff9cc41c95f1bfcebc775eed59c7d0a3977d15ff07c13559e45"
         }
       }
+    },
+    {
+      "id": "f8b66204e262480b312ee4ff69c43b2ed9dc73937018af915701f6749f91340f",
+      "kind": "own-words",
+      "url": "https://elfreth.house.gov/issues/gun-violence-prevention",
+      "date": "2026-12-02",
+      "date_precision": "year",
+      "passage": "Congresswoman Elfreth believes in common-sense gun safety measures that will protect our schools, workplaces, streets, places of worship, and community gatherings. She is committed to expanding background checks, banning assault weapons, cracking down on ghost guns, and removing illegal firearms in our communities.",
+      "note": "Issues page on her official site, in her office's name, listing what she is committed to on guns. Page date not shown; year is approximate.",
+      "subjects": [
+        "check every gun buyer",
+        "ban on assault-style guns",
+        "ghost guns",
+        "gun safety laws in general"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:26:55.914Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "cdddf46af3dc4a9ae0f80f667d3fa192090b60fae9f03eb5a823b4174ab7aaa0",
+      "kind": "own-words",
+      "url": "https://elfreth.house.gov/media/press-releases/elfreth-honors-capital-gazette-shooting-anniversary-highlights-need-gun-safety",
+      "date": "2026-06-24",
+      "date_precision": "day",
+      "passage": "Congress has a responsibility to rise above thoughts and prayers. We can and we must bring action and solutions.",
+      "note": "House floor remarks on the Capital Gazette shooting anniversary, urging colleagues to pass gun safety legislation.",
+      "subjects": [
+        "gun safety laws in general"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:26:55.914Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "cfd5c657febdb06c24b6459b56227ca23adf2e1c8710d77f06d1e41d4b7a3ab3",
+      "kind": "own-words",
+      "url": "https://elfreth.house.gov/media/press-releases/elfreth-honors-capital-gazette-shooting-anniversary-highlights-need-gun-safety",
+      "date": "2026-06-24",
+      "date_precision": "day",
+      "passage": "Elfreth has consistently supported efforts to reduce gun violence and cosponsored legislation including the GOSAFE Act, the Bipartisan Background Checks Act, the Assault Weapons Ban of 2025, the Raise the Age Act of 2025, and Ethan's Law.",
+      "note": "Statement in her office's release listing gun bills she cosponsored: background checks, assault weapons ban, raising the minimum age, safe storage (Ethan's Law), and the GOSAFE Act.",
+      "subjects": [
+        "check every gun buyer",
+        "ban on assault-style guns",
+        "minimum age to buy",
+        "gun safety laws in general"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:26:55.914Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4147c33998432fd2e24700bd823002340b8f5cd367627782bc799a73af593482",
+      "kind": "own-words",
+      "url": "https://elfreth.house.gov/media/press-releases/elfreth-condemns-cdc-cuts-during-gun-violence-awareness-month",
+      "date": "2025-06-11",
+      "date_precision": "day",
+      "passage": "We simply cannot understand the scope and the depth of the gun violence epidemic without the CDC doing its job.",
+      "note": "House floor remarks against cuts to CDC violence-prevention offices, saying firearms are the leading cause of death for children and teens.",
+      "subjects": [
+        "federal gun-violence research",
+        "gun safety laws in general"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:26:55.914Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -345,6 +432,31 @@
       "found": 2,
       "at": "2026-10-27T20:33:37.987Z",
       "by": "source-collector-rerun"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "ban on assault-style guns",
+        "check every gun buyer",
+        "ghost guns",
+        "minimum age to buy",
+        "gun safety laws in general",
+        "federal gun-violence research"
+      ],
+      "places": [
+        "On the Record (0 appearances)",
+        "https://elfreth.house.gov/issues/gun-violence-prevention (member issue page, read)",
+        "https://elfreth.house.gov press releases (two on the subject read; site search page blocked: https://elfreth.house.gov/search?query=gun)",
+        "one news search on name plus gun words",
+        "Ballotpedia: page fetched, nothing usable returned",
+        "not reviewed: https://www.congress.gov (sponsorship pages; cosponsorships taken from the member's own release)",
+        "campaign site: not separately reviewed",
+        "nothing on carry permits, red-flag orders, or National Firearms Act repeal found"
+      ],
+      "found": 4,
+      "at": "2026-12-03T00:26:55.914Z",
+      "by": "source-collector"
     }
   ]
 }

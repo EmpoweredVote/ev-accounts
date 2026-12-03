@@ -553,7 +553,74 @@
           "sha256": "0a2fedce19846aa2979e9b5c658da25963f271a5e44d54fef9d6048e81873d76"
         }
       }
+    },
+    {
+      "id": "60d4dd29e0ec450073a400412c2b3475c0ac9010519b4ed7a000de2eae517487",
+      "kind": "own-words",
+      "url": "https://youngkim.house.gov/2023/04/24/rep-kim-helps-introduce-safe-storage-bill/",
+      "date": "2023-04-24",
+      "date_precision": "day",
+      "passage": "Incentivizing the safe storage of guns protects law abiding citizens’ safe usage of guns while reducing the chance of gun violence, suicide, or accidental shootings. I will always support common sense policies that save lives and keep our communities safe.",
+      "note": "Quote in her office's press release on introducing the Prevent Family Fire Act, a tax credit for retailers selling gun safe-storage devices.",
+      "subjects": [
+        "safe storage of guns",
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:26:23.980Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3e89fa2424f472a86a7c1ffb3933731320bb5e295880f019df654fa60026dddc",
+      "kind": "record",
+      "url": "https://youngkim.house.gov/2023/04/24/rep-kim-helps-introduce-safe-storage-bill/",
+      "date": "2023-04-24",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "Prevent Family Fire Act introduction, tax credit for retailers selling firearm safe-storage devices",
+      "note": "Joined three other House members in introducing a bill giving retailers a tax credit of 10 percent of sale cost, up to $40 per device, for lock and storage devices for firearms and ammunition.",
+      "subjects": [
+        "safe storage of guns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:26:23.980Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "safe storage of guns",
+        "Second Amendment",
+        "gun rights",
+        "check every gun buyer",
+        "ban on assault-style guns"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "official site: press release on safe storage bill read; site search for second amendment returned no results",
+        "blocked: https://votesmart.org/public-statement/1461836/issue-position-second-amendment-rights (no text returned)",
+        "blocked: https://www.congress.gov/member/young-kim/K000397",
+        "web search on name plus Second Amendment (one search; results were a safe-storage release, third-party trackers and opponent releases)",
+        "not reviewed: https://www.ontheissues.org/CA/Young_Kim_Gun_Control.htm (lead only)",
+        "not reviewed: Ballotpedia",
+        "campaign site not separately reviewed"
+      ],
+      "found": 2,
+      "at": "2026-12-03T00:26:23.980Z",
+      "by": "source-collector"
+    }
+  ]
 }

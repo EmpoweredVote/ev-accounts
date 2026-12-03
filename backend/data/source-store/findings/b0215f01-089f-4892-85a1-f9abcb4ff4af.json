@@ -144,7 +144,95 @@
           "sha256": "d35362313d852ff9cc41c95f1bfcebc775eed59c7d0a3977d15ff07c13559e45"
         }
       }
+    },
+    {
+      "id": "f9a54c48175c8bc0edd1d4537ad54131145e0bb664926f26446075effb0e1ecb",
+      "kind": "own-words",
+      "url": "https://grijalva.house.gov/media/press-releases/congresswoman-grijalva-statement-on-the-15th-anniversary-of-the-january-8th-shooting-in-tucson-arizona",
+      "date": "2026-01-08",
+      "date_precision": "day",
+      "passage": "Gun violence continues to devastate our schools, churches, and neighborhoods, leaving families and communities forever changed. Honoring those we lost means recommitting ourselves to ending gun violence and building a safer, more just future for all.",
+      "note": "Statement issued in her name on the anniversary of the 2011 Tucson shooting, calling for action to end gun violence. Names no specific policy.",
+      "subjects": [
+        "general statement on gun violence",
+        "gun safety laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:27:57.692Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4285c9536d15852901f0a7610f9bbba53a3f0684ece1587bec8502d1befaf5c8",
+      "kind": "own-words",
+      "url": "https://grijalva.house.gov/media/press-releases/rep-grijalva-statement-on-reported-hate-crime-and-shooting-at-lgbtqia-bar-in-tucson-killing-two",
+      "date": "2026-08-31",
+      "date_precision": "day",
+      "passage": "The House of Representatives is returning to session this week, and our first action should be passing common-sense gun safety reforms that we know can save lives.",
+      "note": "Statement after a fatal shooting at a Tucson bar. She says Congress should pass common-sense gun safety reforms and links easy access to firearms to deadly outcomes. No specific measure named.",
+      "subjects": [
+        "general statement on gun safety laws",
+        "easy access to firearms"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:27:57.692Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c539627f612f41dddd03de2c46653f69257f6d7d11dbf084b0fa665bb48efadb",
+      "kind": "own-words",
+      "url": "https://grijalva.house.gov/media/press-releases/rep-grijalva-holds-moment-of-silence-on-house-floor-for-tucson-hate-crime-victims-calls-on-congress-to-act",
+      "date": "2026-09-02",
+      "date_precision": "day",
+      "passage": "We should be acting today to pass commonsense gun safety laws and to combat hate and violence targeting LGBTQ+ folks.",
+      "note": "House floor remarks (text in her release). She says the shooting is a consequence of Congress's failure to act on gun violence, asks how many more people must die before the chamber stands up to the gun lobby, and calls for commonsense gun safety laws. No specific measure named.",
+      "subjects": [
+        "general statement on gun safety laws",
+        "gun violence"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:27:57.692Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun safety laws in general",
+        "gun violence",
+        "check every gun buyer",
+        "ban on assault-style guns",
+        "red-flag orders",
+        "carry a gun without a permit"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "official House site: press-release search for gun terms and the media list (three gun-related releases read in full)",
+        "news search: a 2026 report says she won re-election to the 7th District seat (confirms she was on the 2026 ballot)",
+        "blocked: https://ballotpedia.org/Adelita_Grijalva (403)",
+        "a gun-safety group's endorsement page read; it is third-party text, not her own words, so not saved",
+        "not reviewed: https://www.congress.gov (sponsorship pages not fetched; the sponsorship on file already covers HR-1564)",
+        "campaign site: not reviewed"
+      ],
+      "found": 3,
+      "at": "2026-12-03T00:27:57.692Z",
+      "by": "source-collector"
+    }
+  ]
 }

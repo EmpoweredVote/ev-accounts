@@ -137,7 +137,135 @@
           "sha256": "0eaaa7cc5526464d22459d097de221fb72ed82b50625475b2294e52829e78e63"
         }
       }
+    },
+    {
+      "id": "ec91636e47af7bded3fb963bd863f116f180ce835776e2439417d6346cd54202",
+      "kind": "own-words",
+      "url": "https://www.warnock.senate.gov/newsroom/press-releases/senator-reverend-warnock-statement-on-supreme-court-bump-stock-decision/",
+      "date": "2024-06-14",
+      "date_precision": "day",
+      "passage": "The Supreme Court’s decision to reverse the federal ban on bump stocks is a shameful setback in the fight to save lives and a blow to the hearts and minds of children and families who have been struck by gun violence.",
+      "note": "Statement issued in his name after the Supreme Court struck down the federal bump stock rule; he criticises the ruling and calls for a comprehensive gun safety approach.",
+      "subjects": [
+        "bump stock ban",
+        "federal agency gun rules",
+        "gun safety laws in general"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:29:24.657Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "2919bc0d9cbdf07baa628e813c1a9af9ab889f04c201727a1cb225ab42ae495e",
+      "kind": "own-words",
+      "url": "https://www.warnock.senate.gov/?p=71442",
+      "date": "2023-12-06",
+      "date_precision": "day",
+      "passage": "87% of Americans believe that we ought to have universal background checks.",
+      "note": "Senate floor remarks, quoted in his office's release, before a Senate attempt to pass gun violence bills by unanimous consent; he cites support for checking every gun buyer.",
+      "subjects": [
+        "check every gun buyer",
+        "gun safety laws in general"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:29:24.657Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c7f3cbdae602db7b1e180b16cd582ec0aa06c2be6f6a37975235c4573c0336ff",
+      "kind": "own-words",
+      "url": "https://www.denvergazette.com/?p=408583",
+      "date": "2024-09",
+      "date_precision": "month",
+      "passage": "Listen, 14-year-olds don’t need AR-15s, and we need to get these military-style weapons off the streets,",
+      "note": "Quoted in a Denver Gazette news story from his Meet the Press interview after the Apalachee High School shooting in Georgia.",
+      "subjects": [
+        "ban on assault-style guns",
+        "minimum age to have a gun"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:29:24.657Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4d825173ae268adfd7be35bb14ff360835326e5649c954ba98b0787b6badf898",
+      "kind": "own-words",
+      "url": "https://www.warnock.senate.gov/?p=73644",
+      "date": "2024-09-09",
+      "date_precision": "day",
+      "passage": "I do not believe that mass shootings as routine are the cost of freedom. I believe that it is the cost of blind obstinance.",
+      "note": "Senate floor remarks after the Apalachee High School shooting, criticising congressional inaction on gun violence.",
+      "subjects": [
+        "gun safety laws in general"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:29:24.657Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c4e0d94a8416981375ce61e76026c8859df1dfad9db3b13a367232071c63be1f",
+      "kind": "own-words",
+      "url": "https://www.warnock.senate.gov/newsroom/press-releases/its-past-time-the-senate-got-something-done-senator-reverend-warnock-votes-in-favor-of-bipartisan-legislation-to-help-keep-georgians-safe-from-gun-violence/",
+      "date": "2022-06-24",
+      "date_precision": "day",
+      "passage": "After over 20 years of inaction in Congress, I’m proud we finally came together and took action to pass common-sense policies supported by a majority of Georgians and Americans.",
+      "note": "Statement in his name on his vote for the 2022 bipartisan gun violence bill (65-33), saying work continues.",
+      "subjects": [
+        "gun safety laws in general",
+        "federal gun violence law of 2022"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:29:24.657Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "check every gun buyer",
+        "ban on assault-style guns",
+        "bump stocks",
+        "gun safety laws in general",
+        "federal gun violence law of 2022"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "official Senate site (press releases on gun violence, 2022-2025)",
+        "one news search on name plus gun subjects",
+        "news story from the Denver Gazette on a Meet the Press interview",
+        "not reviewed: https://www.ajc.com/news/we-must-act-on-gun-safety-warnock-says-on-senate-floor/YFQLTTZD45H3RBT54YPUHRCVWA/ (page text did not load)",
+        "not reviewed: congress.gov, Ballotpedia, campaign site, other URL patterns (not fetched in this pass)"
+      ],
+      "found": 5,
+      "at": "2026-12-03T00:29:24.657Z",
+      "by": "source-collector"
+    }
+  ]
 }

@@ -993,7 +993,113 @@
           "sha256": "bcd485e80695e42b52f42c9df04da75f089355a904f09ca097f8bd31d058a56d"
         }
       }
+    },
+    {
+      "id": "b0c76a43ed9ed38cc9714dca02a07191974bcdf7a0754d73056ba4593e79f6d0",
+      "kind": "own-words",
+      "url": "https://neguse.house.gov/media/press-releases/enough-enough-rep-joe-neguse-advocates-universal-background-checks-house-floor",
+      "date": "2021-03-10",
+      "date_precision": "day",
+      "passage": "Which is why I support H.R. 8. We must act on gun violence, we must pass H.R 8 and we must send it to President Biden’s desk.",
+      "note": "House floor remarks, published on his official site, backing H.R. 8 universal background checks.",
+      "subjects": [
+        "check every gun buyer"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:28:52.172Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a0a55e59cd3cf8162e98aa61e1d05966a4c90c59c91ff84f15ad0a947e06111d",
+      "kind": "own-words",
+      "url": "https://neguse.house.gov/media/press-releases/rep-neguse-helps-secure-passage-federal-assault-weapons-ban",
+      "date": "2022-07-29",
+      "date_precision": "day",
+      "passage": "I was honored to vote yes on this live-saving measure and will continue to do everything I can to ensure that in Washington we are putting Americans’ safety above all else.",
+      "note": "Statement on his yes vote for H.R. 1808, the Assault Weapons Ban of 2021, which bars sale, transfer, making and import of military-style assault weapons and high-capacity magazines.",
+      "subjects": [
+        "ban on assault-style guns and large magazines"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:28:52.172Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "871912251984a1a79ada57391cc230a36bdc73548a336962beb40b0590222f22",
+      "kind": "own-words",
+      "url": "https://neguse.house.gov/media/press-releases/house-assistant-minority-leader-neguse-applauds-final-rule-expanding",
+      "date": "2024-04-11",
+      "date_precision": "day",
+      "passage": "Today’s rule closes dangerous gaps in state and Federal gun laws, expanding background checks and doing more to prevent similar tragedies from happening again.",
+      "note": "Statement welcoming the DOJ final rule on who counts as a gun dealer, extending background checks to gun show and online sales.",
+      "subjects": [
+        "check every gun buyer",
+        "federal agency gun rules"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:28:52.172Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e003855b76a5d043ef5b4eb9cdbdc2c2de9ac16c753c3e3fd2617cb8d957e35b",
+      "kind": "record",
+      "url": "https://neguse.house.gov/media/press-releases/rep-neguse-and-colleagues-introduce-bill-reverse-gun-silencer-giveaway",
+      "date": "2025-12-22",
+      "date_precision": "day",
+      "act": "sponsor",
+      "motion": "Medicare Investment and Gun Violence Prevention Act, joined as introducing member",
+      "note": "He joined the introduction of a bill to repeal the 2025 tax breaks for silencers and sawed-off shotguns and put the money toward Medicare.",
+      "subjects": [
+        "silencers and short-barrelled shotguns tax rules"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:28:52.172Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "check every gun buyer",
+        "ban on assault-style guns and large magazines",
+        "red-flag orders",
+        "silencers and short-barrelled shotguns tax rules",
+        "federal agency gun rules"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "official House site: gun violence prevention priorities page",
+        "official House site: press releases on background checks, assault weapons ban, DOJ rule, silencer bill",
+        "one web search on name plus gun subject words",
+        "not reviewed: https://www.congress.gov (sponsorship lists already on file)",
+        "not reviewed: Ballotpedia",
+        "nothing on the subject: carry permits, permitless carry, ghost guns, waiting periods"
+      ],
+      "found": 4,
+      "at": "2026-12-03T00:28:52.172Z",
+      "by": "source-collector"
+    }
+  ]
 }

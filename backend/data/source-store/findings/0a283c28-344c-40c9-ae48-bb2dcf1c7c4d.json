@@ -1,0 +1,31 @@
+{
+  "politician_id": "0a283c28-344c-40c9-ae48-bb2dcf1c7c4d",
+  "findings": [],
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "ban on assault-style guns",
+        "check every gun buyer",
+        "red-flag orders",
+        "carry a gun without a permit",
+        "concealed carry permits",
+        "Second Amendment general statements",
+        "gun sponsorships"
+      ],
+      "places": [
+        "On the Record (1 House floor day, 2026-07-16: only a request to take over two water and habitat bills; nothing on the subject)",
+        "https://gallagher.house.gov/ (home page and site search read; nothing on the subject; he took office in June 2026 after a special election)",
+        "https://history.house.gov/People/Listing/G/GALLAGHER%2C-James-%28G000607%29/ (confirms current House member from California)",
+        "blocked: https://www.congress.gov/bill/119th-congress/house-bill/1420 (bot check; search shows the two bills he took over are a habitat bill and a water bill, not gun bills)",
+        "blocked: https://gvwire.com/2023/09/21/assemblyman-slams-ccw-bill-youre-punishing-law-abiding-people-who-are-simply-exercising-their-constitutional-rights (2023 state-level news story on a concealed-carry bill; page text unreachable by curl, only a summary seen, so no passage saved; lead for a later search)",
+        "web searches on his name plus Second Amendment and firearm words: no federal gun sponsorship, vote or statement found",
+        "not reviewed: Ballotpedia"
+      ],
+      "found": 0,
+      "at": "2026-12-02T21:52:32.816Z",
+      "by": "source-collector"
+    }
+  ]
+}

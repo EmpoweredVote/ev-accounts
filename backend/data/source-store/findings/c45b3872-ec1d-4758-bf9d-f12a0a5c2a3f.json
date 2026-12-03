@@ -848,7 +848,53 @@
           "sha256": "da45ad9a5aa568e5a0e9ce9a8b03c53db157373dd4a2572ad48978e3c16f0bec"
         }
       }
+    },
+    {
+      "id": "70282cf50015f2c1c982af0fb46de111d5fcc79c356834f0c4b62f26c493f1a6",
+      "kind": "own-words",
+      "url": "https://cammack.house.gov/media/press-releases/rep-cammack-joins-rep-hudson-colleagues-pro-second-amendment-press-conference",
+      "date": "2023-10-18",
+      "date_precision": "day",
+      "passage": "The Second Amendment is clear: shall not be infringed. I was glad to stand with my colleagues and advocates for women’s rights to keep and bear arms,",
+      "note": "Quote in her office's press release about joining a Capitol press conference with a gun-rights group on upcoming gun rights legislation.",
+      "subjects": [
+        "general statement on the Second Amendment",
+        "gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:29:59.608Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun rights and the Second Amendment",
+        "concealed carry reciprocity",
+        "bans on gun types",
+        "background checks",
+        "red flag orders",
+        "federal agency gun rules"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "official House site: press release page read (one 2023 release on the subject); site search blocked: https://cammack.house.gov/search?search_api_fulltext=second+amendment",
+        "official House site press release list fetched, no gun-word matches in the list page",
+        "one web search on name plus Second Amendment",
+        "not reviewed: https://www.congress.gov (sponsorships not fetched; votes already on file)",
+        "Ballotpedia: fetched, no usable text returned; ballot status for 2026 not confirmed from it",
+        "not reviewed: https://www.washingtontimes.com/news/2024/jul/17/second-amendment-2024-republican-national-conventi/ and the States Newsroom convention story (fetched, no passage by this person found in the page text)"
+      ],
+      "found": 1,
+      "at": "2026-12-03T00:29:59.608Z",
+      "by": "source-collector"
+    }
+  ]
 }
