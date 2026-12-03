@@ -391,6 +391,17 @@ def respell_ids_bill_numbers(t):
     assert got == {'XX-HB-12-2025': 'HB 12 (2025)', 'XX-HB-5-SP1-2020': 'HB 5 (2020 Special Session I)', 'XX-SB-3-AMDT-H1-2024': 'SB 3 (2024)'}, got
 
 
+
+@check
+def respell_ids_federal_as_congress_prints(t):
+    # 2026-12-02: "HR 1674" and "HJRES 44" are read by neither the stance gate nor the ingest check (federal-06-finish).
+    B = batch(t, [('Ann A', 'a')], [{'full_name': 'Ann A', 'topic_key': 't', 'evidence_type': 'record',
+                                     'reasoning': 'Voted for US-HR-1674-2025, US-S-65-2025, US-HJRES-44-2023 and US-SJRES-20-2023.'}])
+    run('respell_ids.py', B, '--state', 'US')
+    got = {t['removed']: t['now'] for t in json.load(open(f'{B}/overrides.json'))['trims']}
+    assert got == {'US-HR-1674-2025': 'H.R. 1674 (2025)', 'US-S-65-2025': 'S. 65 (2025)', 'US-HJRES-44-2023': 'H.J.Res. 44 (2023)',
+                   'US-SJRES-20-2023': 'S.J.Res. 20 (2023)'}, got
+
 @check
 def setup_batch_sets_aside_the_rest_of_the_unit(t):
     S = f'{t}/stage5'; os.makedirs(f'{S}/codes')

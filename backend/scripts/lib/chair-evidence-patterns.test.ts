@@ -130,6 +130,21 @@ describe('NAMES_INSTRUMENT — the eleventh widening (dotted bill numbers, Ohio)
   });
 });
 
+describe('NAMES_INSTRUMENT — the twelfth widening (federal bills without dots)', () => {
+  it('sees a federal bill or joint resolution written with or without dots', () => {
+    for (const s of ['Sponsored HR 1674 (2025).', 'Voted Yes on HR8.', 'Sponsored HJRES 44 (2023).', 'Sponsored H.J.Res. 44 (2023).',
+      'Voted Yes on SJRES 20 (2023).', 'S.J.Res. 20', 'H. J. Res. 44', 'H.R. 1674']) {
+      expect(NAMES_INSTRUMENT.test(s), s).toBe(true);
+    }
+  });
+
+  it('refuses the letters without a number', () => {
+    for (const s of ['the HR department reviewed it', 'HR rules apply', 'a joint resolution was debated']) {
+      expect(NAMES_INSTRUMENT.test(s), s).toBe(false);
+    }
+  });
+});
+
 describe('NAMES_INSTRUMENT — what it must keep refusing', () => {
   it('refuses direction with no instrument, which is the whole point of the gate', () => {
     expect(NAMES_INSTRUMENT.test('She supports better transit and has spoken about it often.')).toBe(false);

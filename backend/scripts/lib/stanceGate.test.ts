@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import { checkStanceRow, checkBatch, toStanceRows, PARTY_NAMES, PARTY_NOUNS_ANY_CASE, GATE_CHECK_IDS,
-  checkBlankExaminedFallback, canonicalUrl,
+  checkBlankExaminedFallback, canonicalUrl, extractInstrumentIdentifiers, canonicalizeInstrumentId,
   type ResearchRow, type BundleTopic, type BundlePolitician } from './stanceGate.js';
 
 const SNIP = 'Representative Jane Doe voted yes on HB 1001 in 2025 because she believes every '
@@ -399,6 +399,30 @@ describe('instrument-not-cited: federal spellings (2026-10-07)', () => {
     const j = [{ ...ev[0], snippet: clerk.replace('H. R. 22', 'H. J. RES. 44') }];
     expect(ids({ ...good, reasoning: 'Voted Yea on H.J.Res. 44 (118th).' }, { evidence: j })).not.toContain('instrument-not-cited');
     expect(ids({ ...good, reasoning: 'Voted Yea on H.J.Res. 45 (118th).' }, { evidence: j })).toContain('instrument-not-cited');
+  });
+});
+
+describe('federal bills written without dots (2026-12-02)', () => {
+  // The record script's first federal run wrote "HR 1674 (2025)" and "HJRES 44 (2023)": 273 rows failed
+  // record-no-instrument in gun-policy federal-06-finish, and "HJRES 44" was also read as a bare "HJRES".
+  it('reads each as one identifier, never a bare HJRES or SJRES', () => {
+    expect(extractInstrumentIdentifiers('HJRES 44 (2023)')).toEqual(['HJRES 44']);
+    expect(extractInstrumentIdentifiers('SJRES 20 (2023)')).toEqual(['SJRES 20']);
+    expect(extractInstrumentIdentifiers('HR 8 (2023)')).toEqual(['HR 8']);
+  });
+  it('folds the dotted and undotted spellings together', () => {
+    for (const [a, b] of [['HJRES 44', 'H.J.Res. 44'], ['SJRES 20', 'S.J.Res. 20'], ['HR 8', 'H.R. 8'], ['HJRES 44', 'H. J. RES. 44']])
+      expect(canonicalizeInstrumentId(a), a).toBe(canonicalizeInstrumentId(b));
+  });
+  it('still reads Michigan\'s letter-named HJR B', () => expect(extractInstrumentIdentifiers('MI HJR B (2025)')).toEqual(['HJR B']));
+  it('passes a record row that names its bill either way', () => {
+    for (const r of ['Sponsored HR 1674 (2025).', 'Sponsored H.R. 1674 (2025).', 'Sponsored HJRES 44 (2023).', 'Sponsored H.J.Res. 44 (2023).', 'Sponsored SJRES 20 (2023).'])
+      expect(ids({ ...good, reasoning: r }), r).not.toContain('record-no-instrument');
+  });
+  it('matches the Clerk\'s "H. J. RES. 44" to a reasoning\'s "HJRES 44", and still flags HJRES 45', () => {
+    const j = [{ ...ev[0], snippet: 'Roll Call 102 | Bill Number: H. J. RES. 44 | 118th Congress Vote Question: On Passage' }];
+    expect(ids({ ...good, reasoning: 'Voted Yea on HJRES 44 (2023).' }, { evidence: j })).not.toContain('instrument-not-cited');
+    expect(ids({ ...good, reasoning: 'Voted Yea on HJRES 45 (2023).' }, { evidence: j })).toContain('instrument-not-cited');
   });
 });
 
