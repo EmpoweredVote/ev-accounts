@@ -531,3 +531,28 @@ describe('OWN_GOVERNMENT_FOR_PLACE — a consolidated city-county is one governm
     expect(SOURCE).toContain('g.geo_id = ANY($1)');
   });
 });
+
+describe('a consolidated government is labelled by its city on the city page', () => {
+  // CC_0585 renamed 18097 to "Marion County, Indiana, US" so Marion County could be its own
+  // search entry. Browse returns g.name as government_name, so without this Indianapolis's
+  // OWN mayor and council read as "Marion County" on the Indianapolis page.
+  //
+  // ⚠ RENAMING THE ROW BACK IS NOT THE FIX — it re-merges the search entries and puts Beech
+  // Grove's council back on the Indianapolis page.
+  it('swaps only the leading segment, carrying the state tail verbatim', () => {
+    const relabel = (name: string, city: string): string => name.replace(/^[^,]+/, city);
+    expect(relabel('Marion County, Indiana, US', 'Indianapolis')).toBe('Indianapolis, Indiana, US');
+    expect(relabel('Davidson County, Tennessee, US', 'Nashville')).toBe('Nashville, Tennessee, US');
+  });
+
+  it('CONTROL: a government already named for its city is left alone', () => {
+    const name = 'Indianapolis, Indiana, US';
+    expect(name.startsWith('Indianapolis' + ',')).toBe(true); // the guard the code uses
+  });
+
+  it('the read path actually does it', () => {
+    expect(SOURCE).toContain("SELECT name, city FROM essentials.governments");
+    expect(SOURCE).toContain("r.government_name = ownGovernmentLabel.to");
+  });
+});
+

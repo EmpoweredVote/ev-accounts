@@ -662,6 +662,7 @@ export async function getPoliticiansByArea(
   // than widening the geometry — widening would pull in the enclave cities this seed exists to
   // exclude. Runs only for the two places in OWN_GOVERNMENT_FOR_PLACE; every other browse is
   // untouched, including its cost.
+  let ownGovernmentLabel: { from: string; to: string } | null = null;
   const ownGovernment = OWN_GOVERNMENT_FOR_PLACE[geoId];
   if (ownGovernment) {
     const { rows: ownRows } = await pool.query<{ geo_id: string; mtfcc: string }>(
@@ -674,6 +675,26 @@ export async function getPoliticiansByArea(
           AND COALESCE(d.geo_id, '') <> ''`,
       [[ownGovernment]]
     );
+    // 🔴 AND IT IS LABELLED BY ITS CITY, NOT BY THE COUNTY IT ALSO IS. The browse read returns
+    // g.name as government_name, and CC_0585 renamed 18097 to "Marion County, Indiana, US" so
+    // that Marion County could be its own search entry. Without this, Indianapolis's OWN mayor
+    // and council appear on the Indianapolis page under "Marion County" — the same government,
+    // labelled as the half the reader did not ask for.
+    //
+    // ⚠ RENAMING THE ROW BACK IS NOT THE FIX: it would re-merge the two search entries and put
+    // Beech Grove's and Lawrence's councils back on the Indianapolis page.
+    //
+    // Only the leading segment is swapped, so ", Indiana, US" is carried over verbatim rather
+    // than reconstructed from a state name this function does not hold.
+    const { rows: govRows } = await pool.query<{ name: string; city: string | null }>(
+      'SELECT name, city FROM essentials.governments WHERE geo_id = $1 LIMIT 1',
+      [ownGovernment]
+    );
+    const gov = govRows[0];
+    if (gov && gov.city && gov.name && !gov.name.startsWith(gov.city + ',')) {
+      ownGovernmentLabel = { from: gov.name, to: gov.name.replace(/^[^,]+/, gov.city) };
+    }
+
     const already = new Set(geoPairs.map((p) => `${p.geo_id}|${p.mtfcc}`));
     for (const r of ownRows) {
       const k = `${r.geo_id}|${r.mtfcc}`;
@@ -748,6 +769,11 @@ export async function getPoliticiansByArea(
   `;
 
   const { rows: polRows } = await pool.query(politicianQuery, [pairGeoIds, pairMtfccs]);
+  if (ownGovernmentLabel) {
+    for (const r of polRows) {
+      if (r.government_name === ownGovernmentLabel.from) r.government_name = ownGovernmentLabel.to;
+    }
+  }
 
   // Step 3: Use stateAbbrev (resolved by getOverlappingGeoIdsForArea) to add statewide officials
   let statewideRows: typeof polRows = [];

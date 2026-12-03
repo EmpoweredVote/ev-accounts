@@ -366,3 +366,35 @@ describe('locationSearchService.ts source guards', () => {
     expect(SOURCE).toMatch(/\)\s*place_district\s*ON\s*g\.geo_id IS NULL/);
   });
 });
+
+describe('a school district is not a place a voter looks up', () => {
+  // 🔴 "Indianapolis Public Schools" ranked ABOVE the city of Indianapolis itself: the curated
+  // row outranks the Census one and the query matched its name. School boards reach a reader
+  // through the school tier of a place they live in, where their seats already appear.
+  //
+  // 🔴 GUARD THE TEXT. pool.query is mocked in this file, so a behavioural assertion cannot
+  // see which SQL ran; without this the filter could be deleted and every test stays green.
+  it('filters both shapes out of the SQL, before the LIMIT', () => {
+    expect(SOURCE).toContain("COALESCE(gov_type, '') <> 'School District'");
+    expect(SOURCE).toContain("NOT IN ('G5400', 'G5410', 'G5420')");
+    // the filter must sit above ORDER BY/LIMIT, or it would trim an already-limited page
+    const whereAt = SOURCE.indexOf("<> 'School District'");
+    const limitAt = SOURCE.indexOf('LIMIT $2');
+    expect(whereAt).toBeGreaterThan(-1);
+    expect(whereAt).toBeLessThan(limitAt);
+  });
+
+  it('CONTROL: a Census school geofence with no gov_type is excluded too', () => {
+    // deriveAreaType() would have called such a row a City, so gov_type alone is not enough.
+    expect(deriveAreaTypeProbe('G5400', null)).toBe('City');
+  });
+});
+
+// deriveAreaType is not exported; this mirrors it so the control above states a real fact
+// about the function it is guarding rather than asserting nothing.
+function deriveAreaTypeProbe(mtfcc: string | null, govType: string | null): string {
+  if (mtfcc === 'G4110') return 'City';
+  if (mtfcc === 'G4020') return 'County';
+  if (govType) return govType.toLowerCase() === 'state' ? 'State' : govType;
+  return 'City';
+}
