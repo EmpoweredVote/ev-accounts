@@ -35,9 +35,15 @@ cited at the write). Steps A8 and B1 write it for you. Open one bill's text only
 
 Mechanical, never a step of yours: roster, scan, store copy, merge, table join, check and its control, questions.
 
+**Federal:** `run_setup.py --profile $P --unit federal` — 1 roster (the federal roster minus everyone with a Season 3
+outcome; exit 4: the runner rules on executive officials and "Candidate for U.S. Senate" seats, take anyone out of
+`batches/us-roster.tsv` and `us-ids.txt`, then `--from 2`), 2 split, 3 bills, 4 table (exit 4: settle flags, as step 8).
+Then Session B with `--unit federal` in place of `--state xx`.
+
 ## Session B — run: `run_state.py --profile $P --state xx [--from N] [--until <step>]`
 
 Steps: 1 record, 2 plan, 3 search, 4 recode, 5 code, 6 adopt, 7 check. `--until` takes a number or the name.
+A topic with no control groups (no skip rule) runs 1 search, 2 code, 3 check instead: everyone searched, then coded once.
 
 | Exit | Where | Stop | What you do |
 |---|---|---|---|

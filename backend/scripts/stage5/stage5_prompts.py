@@ -22,6 +22,7 @@ search-briefs  one brief per id in --ids (a file of ids, or a TSV with a politic
 bill-table     splits --bills (a JSON list, a JSON object with "kept", or one id per line) into --parts prompts from
                templates/stage5-bill-table-prompt.md, each writing <stage5>/bill-table-<xx>.part<k>.json; jobs in
                <stage5>/waves/<xx>-billtable/. The rulings given are the `{all}` sections and this state's own.
+               --state us is the federal unit: bills from instruments/federal, and the `{federal}` sections.
                --note-file, or else the legislature profile's `bill_table_note`, is added as the state's notes.
 triage         the sponsor-cover title triage (card A, step A2): one Opus prompt from
                templates/stage5-sponsor-triage-prompt.md, in <stage5>/waves/<xx>-triage/, reading
@@ -158,11 +159,13 @@ def bill_table():
     S, wt, cfg = prof['stage5'].rstrip('/'), worktree(), None
     cfg = config(prof)
     ids = sorted(set(read_ids(opt('--bills', required=True, usage=USAGE))))
-    store = os.path.join(wt, 'backend', 'data', 'source-store', 'instruments', f'state-{xx}')
+    fed = xx == 'us'   # the federal unit: its bills are in instruments/federal, its rulings are the {federal} sections
+    store = os.path.join(wt, 'backend', 'data', 'source-store', 'instruments', 'federal' if fed else f'state-{xx}')
     gone = [i for i in ids if not os.path.exists(f'{store}/{i}.json')]
     if gone: raise SystemExit(f'{len(gone)} bill(s) are not in {store}, e.g. {gone[0]}. Nothing written.')
     secs = re.split(r'(?m)^(?=## )', open(f'{S}/coder-rulings.md').read())
-    keep = [s for s in secs if s.startswith('## ') and ('{all}' in s.splitlines()[0] or f'state:{xx}' in s.splitlines()[0])]
+    mine = '{federal}' if fed else f'state:{xx}'
+    keep = [s for s in secs if s.startswith('## ') and ('{all}' in s.splitlines()[0] or mine in s.splitlines()[0])]
     n = max(1, int(opt('--parts', '3'))); wave = f'{S}/waves/{xx}-billtable'
     leg = legislature.load(xx, wt)
     note = open(opt('--note-file')).read().strip() if opt('--note-file') else (leg or {}).get('bill_table_note', '')

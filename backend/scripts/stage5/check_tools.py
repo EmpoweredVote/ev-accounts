@@ -1573,8 +1573,9 @@ def run_state_chains_the_steps_and_stops_only_where_a_person_is_needed(t):
     p, calls = go('--round', 'Bad Name'); assert p.returncode == 2 and not calls
     p, calls = go('--round', 'sb9', '--print'); assert not calls and not os.path.isdir(f'{S}/zz/rounds/sb9'), '--print runs nothing'
     json.dump({**json.load(open(P)), 'control_groups': [], 'record_script': False}, open(f'{t}/noskip.json', 'w'))
-    r = subprocess.run([sys.executable, '-I', f'{tools}/run_state.py', '--profile', f'{t}/noskip.json', '--state', 'zz'], capture_output=True, text=True, env=env)
-    assert r.returncode != 0 and 'no skip rule' in r.stderr, 'a topic with no skip rule is refused, not run with another topic\'s rule'
+    r = subprocess.run([sys.executable, '-I', f'{tools}/run_state.py', '--profile', f'{t}/noskip.json', '--state', 'zz', '--print'], capture_output=True, text=True, env=env)
+    assert r.returncode == 0 and '# step 1: search' in r.stdout and not re.search(r'record-script|search_list|--skip-rungs|--control-group', r.stdout), \
+        'a topic with no skip rule searches everyone and codes once; it is never run with another topic\'s rule'
 
 
 def leg_profile(wt, xx='zz', **over):
@@ -3264,6 +3265,114 @@ def run_state_until_by_name_stops_there_and_status_reports_from_the_files(t):
     st = run('run_state.py', '--profile', prof, '--state', 'xx', '--status').stdout
     assert '3 people in scope; record codes 2, second-pass codes 0' in st and 'search 1' in st and 'second pass 1' in st and '1 open flag(s)' in st, st
 
+
+
+ROSTER_COLS = ['politician_id', 'full_name', 'office_id', 'level', 'state', 'scope', 'leaving', 'race_ids', 'office']
+
+
+@check
+def federal_setup_lists_who_is_left_splits_them_by_the_store_and_lists_their_bills(t):
+    """The federal set-up the gun-policy finish did by hand (2026-12-02): the federal roster minus everyone with a
+    Season 3 outcome; the rest split by what the source store holds (a record not yet searched, nothing, a search
+    already logged); and every US bill in their findings on the topic, refusing one the store does not hold."""
+    os.makedirs(t)
+    rows = [['A', 'Ann Able', 'o1', 'federal', 'AK', 'sitting', '', '', 'Senator'], ['B', 'Bo Bee', 'o2', 'federal', '', 'sitting', '', '', 'Vice President'],
+            ['C', 'Cy Cee', 'o3', 'federal', 'AL', 'sitting', '', '', 'Candidate for U.S. Senate — Alabama'], ['D', 'Di Done', 'o4', 'federal', 'AZ', 'sitting', '', '', 'Representative'],
+            ['E', 'Ed Ess', 'o5', 'state', 'AK', 'sitting', '', '', 'State Senator']]
+    with open(f'{t}/roster.tsv', 'w', newline='') as fh:
+        w = csv.writer(fh, delimiter='\t'); w.writerow(ROSTER_COLS); w.writerows(rows)
+    # db:ro --json output, npm's banner included
+    open(f'{t}/done.json', 'w').write('\n> x@0.1.0 db:ro\n> tsx scripts/db-ro.ts\n\n' + json.dumps([{'politician_id': 'D', 'outcome': 'seated', 'researched_on': '2026-11-01'}]))
+    r = run('federal_setup.py', 'remaining', '--roster', f'{t}/roster.tsv', '--done', f'{t}/done.json', '--out-roster', f'{t}/us-roster.tsv', '--out-ids', f'{t}/us-ids.txt')
+    assert open(f'{t}/us-ids.txt').read().split() == ['A', 'B', 'C'], open(f'{t}/us-ids.txt').read()
+    assert [x['politician_id'] for x in csv.DictReader(open(f'{t}/us-roster.tsv'), delimiter='\t')] == ['A', 'B', 'C']
+    assert 'congress 1' in r.stdout and 'executive 1' in r.stdout and 'candidate office 1' in r.stdout and 'already done 1' in r.stdout, r.stdout
+    st = f'{t}/store'; os.makedirs(f'{st}/findings'); os.makedirs(f'{st}/instruments/federal')
+    rec = lambda i, topic='gun-policy': {'kind': 'record', 'instrument_id': i, 'topic_keys': [topic], 'act': 'yea'}
+    json.dump({'findings': [rec('US-HR-8-2021'), rec('US-S-9-2025'), rec('US-HR-1-2025', 'voting-rights')], 'searches': []}, open(f'{st}/findings/A.json', 'w'))
+    json.dump({'findings': [rec('US-HR-8-2021')], 'searches': [{'topic': 'gun-policy', 'date': '2026-11-01'}]}, open(f'{st}/findings/C.json', 'w'))
+    run('federal_setup.py', 'split', '--ids', f'{t}/us-ids.txt', '--topic', 'gun-policy', '--store', st, '--out', f'{t}/split')
+    got = {n: open(f'{t}/split/{n}-ids.txt').read().split() for n in ('record', 'norecord', 'searched')}
+    assert got == {'record': ['A'], 'norecord': ['B'], 'searched': ['C']}, got
+    json.dump({'id': 'US-HR-8-2021'}, open(f'{st}/instruments/federal/US-HR-8-2021.json', 'w'))
+    p = run('federal_setup.py', 'bills', '--ids', f'{t}/us-ids.txt', '--topic', 'gun-policy', '--store', st, '--out', f'{t}/bills.json', ok=False)
+    assert p.returncode == 2 and 'US-S-9-2025' in p.stdout + p.stderr and not os.path.exists(f'{t}/bills.json'), (p.returncode, p.stdout, p.stderr)
+    json.dump({'id': 'US-S-9-2025'}, open(f'{st}/instruments/federal/US-S-9-2025.json', 'w'))
+    run('federal_setup.py', 'bills', '--ids', f'{t}/us-ids.txt', '--topic', 'gun-policy', '--store', st, '--out', f'{t}/bills.json')
+    assert json.load(open(f'{t}/bills.json')) == ['US-HR-8-2021', 'US-S-9-2025'], 'the topic only, each bill once, sorted'
+
+
+def stage5_dir(t, groups, record_script=True):
+    S = f'{t}/stage5'; os.makedirs(f'{S}/batches', exist_ok=True)
+    prof = f'{t}/profile.json'
+    json.dump({'topic_key': 'tp', 'label': 'tp', 'research': t, 'stage5': S, 'control_groups': groups, 'record_script': record_script, 'sides': '1,2/3,4,5',
+               'search': {'subjects': ['a;'], 'words': ['w'], 'subject_examples': ['e']}}, open(prof, 'w'))
+    return S, prof
+
+
+@check
+def stage5_prompts_bill_table_reads_the_federal_store_and_federal_rulings_for_us(t):
+    """`--state us` is the federal unit: its bills are in instruments/federal, and its rulings are the {federal} ones."""
+    S, prof = stage5_dir(t, [], record_script=False)
+    json.dump({'topic_key': 'tp', 'codebook': 'v1', 'ladder_text': 'Question: "Q?"\n1. a\n2. b\n'}, open(f'{S}/coder-config.json', 'w'))
+    open(f'{S}/coder-rulings.md', 'w').write('## Every unit {all}\n- all rule\n\n## Congress {federal}\n- federal rule\n\n## Ohio {state:oh}\n- ohio rule\n')
+    wt = f'{t}/wt'; os.makedirs(f'{wt}/backend/data/source-store/instruments/federal'); tpl = f'{wt}/.claude/skills/season-topic-prep/templates'; os.makedirs(tpl)
+    shutil.copy(os.path.join(TOOLS, '..', '..', '..', '.claude', 'skills', 'season-topic-prep', 'templates', 'stage5-bill-table-prompt.md'), tpl)
+    json.dump({'id': 'US-HR-8-2021'}, open(f'{wt}/backend/data/source-store/instruments/federal/US-HR-8-2021.json', 'w'))
+    json.dump(['US-HR-8-2021'], open(f'{t}/bills.json', 'w'))
+    run('stage5_prompts.py', 'bill-table', '--profile', prof, '--state', 'us', '--state-name', 'the U.S. Congress', '--bills', f'{t}/bills.json', '--parts', '1', '--worktree', wt)
+    text = open(f'{S}/waves/us-billtable/part0.md').read()
+    assert 'instruments/federal' in text and 'state-us' not in text, 'the federal store'
+    assert 'federal rule' in text and 'all rule' in text and 'ohio rule' not in text, text
+
+
+@check
+def run_setup_federal_unit_prints_the_federal_set_up(t):
+    """`run_setup.py --unit federal`: roster minus the done (read-only), the store split, the bill list, the bill table."""
+    S, prof = stage5_dir(t, ['5,2:5'])
+    out = run('run_setup.py', '--profile', prof, '--unit', 'federal', '--print').stdout
+    for want in ('# step 1: roster', 'topic:stage5-roster', 'db:ro', 'federal_setup.py remaining', f'--out-ids {S}/batches/us-ids.txt', 'roster_sync.py',
+                 '# step 2: split', 'federal_setup.py split', '# step 3: bills', 'federal_setup.py bills',
+                 '# step 4: table', 'stage5_prompts.py bill-table', '--state us', '"the U.S. Congress"', 'bill_table.py check'):
+        assert want in out, (want, out)
+    for gone in ('scan_bills.py', 'link_check.py', 'sponsor_cover.py', 'state-us'): assert gone not in out, (gone, out)
+    assert run('run_setup.py', '--profile', prof, '--unit', 'federal', '--state', 'oh', '--print', ok=False).returncode != 0, '--unit federal or --state, not both'
+
+
+@check
+def run_state_federal_unit_runs_the_record_first_steps_with_the_federal_unit(t):
+    """`run_state.py --unit federal`: the same seven steps, for the unit `federal` and the folder name `us`."""
+    S, prof = stage5_dir(t, ['5,2:5'])
+    out = run('run_state.py', '--profile', prof, '--unit', 'federal', '--print').stdout
+    assert out.count('--unit federal') >= 3 and 'state:us' not in out, out
+    for want in (f'--ids {S}/batches/us-ids.txt', f'{S}/bill-table-us.json', 'search-briefs', '--state us', 'search_effect.py', '--units federal', '# step 7: check'):
+        assert want in out, (want, out)
+    st = run('run_state.py', '--profile', prof, '--unit', 'federal', '--status').stdout
+    assert st.startswith('REPORT us (tp)'), st
+
+
+@check
+def run_state_searches_everyone_then_codes_once_when_the_topic_has_no_control_groups(t):
+    """voting-rights has no control groups and no record script: no skip rule is approved, so every person is searched
+    and then coded once from all their findings (STAGE5.md sections 3 and 4). Until 2026-12-02 run_state.py refused
+    such a topic, at every level."""
+    S, prof = stage5_dir(t, [], record_script=False)
+    for unit in (['--state', 'xx'], ['--unit', 'federal']):
+        xx = 'xx' if unit[0] == '--state' else 'us'
+        out = run('run_state.py', '--profile', prof, *unit, '--print').stdout
+        assert '# step 1: search' in out and '# step 2: code' in out and '# step 3: check' in out and '# step 4' not in out, out
+        for gone in ('record-script', 'search_list.py', '--record-only', 'search_effect.py', '--bill-table'): assert gone not in out, (gone, out)
+        b = out.split('# step 2')[0]; c = out.split('# step 2')[1].split('# step 3')[0]
+        assert f'search-briefs' in b and f'--ids {S}/batches/{xx}-ids.txt' in b and 'stage5-find' in b and ' import ' in b, b
+        assert 'coder-inputs.ts' in c and f'--ids {S}/batches/{xx}-ids.txt' in c and f'--out {S}/code-briefs' in c and f'--codes {S}/codes' in c, c
+    open(f'{S}/bill-table-xx.json', 'w').write('{}')
+    assert f'--bill-table {S}/bill-table-xx.json' in run('run_state.py', '--profile', prof, '--state', 'xx', '--print').stdout, 'a table on disk is passed'
+    u = run('run_state.py', '--profile', prof, '--state', 'xx', '--print', '--until', 'code').stdout
+    assert '# step 2: code' in u and '# step 3' not in u, u
+    assert run('run_state.py', '--profile', prof, '--state', 'xx', '--print', '--until', 'record', ok=False).returncode != 0, 'no record step in this flow'
+    open(f'{t}/ids.txt', 'w').write('p1\n')
+    r = run('run_state.py', '--profile', prof, '--state', 'xx', '--print', '--round', 'r1', '--ids', f'{t}/ids.txt').stdout
+    assert 'coder-inputs.ts' in r and '--record-only' not in r and f'--codes {S}/codes' in r, r
 
 fails = 0
 with tempfile.TemporaryDirectory() as root:

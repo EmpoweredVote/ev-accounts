@@ -6,11 +6,20 @@ usage: python3 -I scripts/stage5/run_state.py --profile <topic-profile.json> --s
                                               [--worktree <dir>] [--tools <dir>]
        python3 -I scripts/stage5/run_state.py --profile <topic-profile.json> --state xx --status
        python3 -I scripts/stage5/run_state.py --profile <topic-profile.json> --state xx --round <name> [--ids <file>] [--why <file>]
+       (--unit federal in place of --state xx, everywhere: Congress, folder name `us`, set up by run_setup.py --unit federal)
 
 Run it in the background from a worktree's `backend/` whose `.env` is linked. It wakes the session once per stop.
 Everything about the topic comes from the profile: the topic key, the ladder's sides, whether the record pass by script
-is approved, and the skip rule's control groups. A topic with no control groups is refused here: with no skip rule
-the flow is "search everyone, then code once" (STAGE5.md sections 3 and 4), which this tool does not run.
+is approved, and the skip rule's control groups. With control groups it runs the record-first flow below. With none,
+no skip rule is approved, and it runs "search everyone, then code once" (STAGE5.md sections 3 and 4):
+
+  1 search   search briefs for everyone in batches/<xx>-ids.txt → Sonnet wave → import from <stage5>/<xx>/find
+  2 code     coder-inputs on everyone (with the bill table when one is on disk) → Opus wave → split-codes into codes/
+  3 check    as step 7 below
+A round (--round) in that flow codes from all findings into codes/. Until 2026-12-02 such a topic was refused
+here, at every level, and the federal unit too: the first full federal finish ran each step by hand.
+
+The record-first flow:
 
   1 record   [script: record-script plan] → coder-inputs --record-only → Opus wave → split-codes → [record-script adopt]
   2 plan     search_list.py plan with the profile's control groups
@@ -51,7 +60,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the s
 from _args import opt
 from session_card import control_args, load_profile, skip_rungs
 
-USAGE = ('run_state.py --profile <topic-profile.json> --state xx [--from N] [--to N | --until <step>] [--status] [--print] [--worktree <dir>] [--tools <dir>]\n'
+USAGE = ('run_state.py --profile <topic-profile.json> --state xx | --unit federal [--from N] [--to N | --until <step>] [--status] [--print] [--worktree <dir>] [--tools <dir>]\n'
          '       run_state.py --profile <topic-profile.json> --state xx --round <name> [--ids <file>] [--why <file>] [--print]')
 PID = r'[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}'
 
@@ -69,6 +78,7 @@ def sent_back(path):
     return out
 HERE = os.path.dirname(os.path.abspath(__file__))
 NAMES = {1: 'record', 2: 'plan', 3: 'search', 4: 'recode', 5: 'code', 6: 'adopt', 7: 'check'}
+SEARCH_ALL = {1: 'search', 2: 'code', 3: 'check'}
 
 
 class Stop(Exception):
@@ -79,10 +89,14 @@ class Run:
     def __init__(self):
         self.path = os.path.abspath(opt('--profile', required=True, usage=USAGE))
         self.prof = load_profile(self.path)
-        self.xx = opt('--state', required=True, usage=USAGE).lower()
-        if not self.prof['control_groups']:
-            raise SystemExit('this topic\'s profile names no control groups, so no skip rule is approved for it: search everyone, '
-                             'then code once (STAGE5.md sections 3 and 4). run_state.py runs the record-first flow only.')
+        unit = opt('--unit')
+        if unit not in (None, 'federal'): raise SystemExit(f'--unit is "federal" (a state is --state xx), not {unit!r}')
+        if unit and opt('--state'): raise SystemExit('give --unit federal or --state xx, not both')
+        self.xx = 'us' if unit else opt('--state', required=True, usage=USAGE).lower()
+        self.unit = 'federal' if unit else f'state:{self.xx}'
+        # no control groups: no skip rule is approved, so search everyone, then code once
+        self.search_all = not self.prof['control_groups']
+        self.names, self.f = (SEARCH_ALL, 'a') if self.search_all else (NAMES, 's')
         self.S = self.prof['stage5'].rstrip('/'); self.topic = self.prof['topic_key']
         self.wt = os.path.abspath(opt('--worktree') or os.path.join(HERE, '..', '..', '..'))
         self.backend = os.path.join(self.wt, 'backend'); self.tools = os.path.abspath(opt('--tools') or HERE)
@@ -90,8 +104,9 @@ class Run:
         self.dir = f'{self.S}/{self.xx}/run'
         self.py = f'python3 -I {self.tools}'
         self.common = (f'--config {self.S}/coder-config.json --rulings {self.S}/coder-rulings.md --roster {self.S}/roster.tsv '
-                       f'--unit state:{self.xx}')
-        self.table = f'--bill-table {self.S}/bill-table-{self.xx}.json'
+                       f'--unit {self.unit}')
+        tb = f'{self.S}/bill-table-{self.xx}.json'
+        self.table = f'--bill-table {tb}' if not self.search_all or os.path.exists(tb) else ''
         self.add = f'--add-dir {os.path.dirname(self.prof["research"].rstrip("/"))} --add-dir {self.wt}'
 
     def sh(self, cmd, ok=(0,)):
@@ -196,7 +211,7 @@ class Run:
         refused = re.findall(r'(?im)^.*\brefused\b.*[0-9a-f]{8}-[0-9a-f]{4}-.*$', out)
         if refused:
             raise Stop(10, f'the import refused {len(refused)} search file(s): fix each file or brief the person again, import {S}/{xx}/find{tail} again, '
-                           f'then resume with --from 4. First: {refused[0].strip()[:160]}')
+                           f'then resume with --from {self.step + 1}. First: {refused[0].strip()[:160]}')
 
     def s3(self): self.search(f'{self.S}/search-plan-{self.xx}/search.tsv', 1); return 'searched and imported'
 
@@ -225,7 +240,7 @@ class Run:
     def s6(self):
         S, xx = self.S, self.xx; P = f'{S}/search-plan-{xx}'
         rc, out = self.sh(f'{self.py}/search_list.py adopt --record-codes {S}/record-codes --codes {S}/codes --out {P}', ok=(0, 4))
-        self.sh(f'{self.py}/search_effect.py --roster {S}/roster.tsv --unit state:{xx} --ids {S}/batches/{xx}-ids.txt --record-codes {S}/record-codes '
+        self.sh(f'{self.py}/search_effect.py --roster {S}/roster.tsv --unit {self.unit} --ids {S}/batches/{xx}-ids.txt --record-codes {S}/record-codes '
                 f'--codes {S}/codes --plan {P} --json {S}/search-effect-{xx}.json')
         if rc == 4:
             raise Stop(4, f'a control person changed: {P}/reopened.tsv lists the skipped people of the group that failed. Search and code them '
@@ -235,9 +250,9 @@ class Run:
     def s7(self):
         S, xx = self.S, self.xx; notes = f'{S}/{xx}/notes-{xx}.jsonl'; themes = f'{S}/{xx}/themes-{xx}.json'; W = f'{S}/waves/{xx}-theme'
         report = (f'npm run topic:stage5-report --prefix {self.backend} -- --topic {self.topic} --research {self.prof["research"].rstrip("/")} '
-                  f'--units state:{xx} --notes-out {notes} --out {S}/early-check-{xx}1.md --early')
+                  f'--units {self.unit} --notes-out {notes} --out {S}/early-check-{xx}1.md --early')
         rc, _ = self.sh(report, ok=(0, 3, 4))
-        if rc == 3: raise Stop(10, f'some codes failed their check: read {self.dir}/step-7.log, send them back to a coder, then --from 7')
+        if rc == 3: raise Stop(10, f'some codes failed their check: read {self.dir}/step-{self.step}.log, send them back to a coder, then --from {self.step}')
         self.sh(f'npm run topic:stage5-theme-prompt --prefix {self.backend} -- --topic {self.topic} --season draft --notes {notes} --out {W}/theme-prompt.md')
         if not self.dry:
             with open(f'{W}/theme-prompt.md', 'a') as fh: fh.write(f'\n\nThe notes are in `{notes}`. Write the result to `{themes}`.\n')
@@ -250,6 +265,18 @@ class Run:
         return 'early check passed: ' + f'{S}/early-check-{xx}1.md'
 
 
+    # --- search everyone, then code once (a topic with no control groups) ------------------------------------------
+    def a1(self): self.search(f'{self.S}/batches/{self.xx}-ids.txt', 1); return 'searched and imported'
+
+    def a2(self):
+        S, xx = self.S, self.xx; who = f'{S}/batches/{xx}-ids.txt'
+        self.sh(f'npx tsx scripts/stage5/coder-inputs.ts {self.common} --ids {who} --name {xx} --out {S}/code-briefs --coded-dir {S}/coded {self.table}'.rstrip())
+        self.sh(f'{self.py}/stage5_prompts.py coder-jobs --briefs {S}/code-briefs --name {xx} --wave {S}/waves/{xx}-code')
+        self.wave('code'); self.split(f'{S}/coded', f'{S}/code-briefs', xx, f'{S}/codes')
+        return 'codes in ' + f'{S}/codes'
+
+    def a3(self): return self.s7()
+
     # --- a round: some people coded again ----------------------------------------------------------------------
     def round(self, name, ids_file, why_file):
         S, xx = self.S, self.xx; self.step = f'round-{name}'; R = f'{S}/{xx}/rounds/{name}'; keep = f'{S}/{xx}/codes-before-{name}'
@@ -257,7 +284,7 @@ class Run:
         if os.path.isdir(R) and not self.dry: raise Stop(2, f'round "{name}" was already run for {xx} ({R}): give the next round a new name')
         second = set(self.ids(f'{S}/search-plan-{xx}/recode-ids.txt')); why = {}; files = []; groups = {True: [], False: []}  # True = record-only
         if ids_file:
-            for p in dict.fromkeys(self.ids(ids_file)): groups[p not in second].append(p)
+            for p in dict.fromkeys(self.ids(ids_file)): groups[p not in second and not self.search_all].append(p)
         else:
             for rec, pat in ((True, f'{S}/record-coded/{xx}-rec-*.sendback.md'), (False, f'{S}/coded/{xx}-*.sendback.md'),
                              (True, f'{S}/{xx}/rounds/*/coded-rec/*.sendback.md'), (False, f'{S}/{xx}/rounds/*/coded/*.sendback.md')):
@@ -282,7 +309,7 @@ class Run:
                         if os.path.exists(f'{d}/{p}.json'):
                             os.makedirs(f'{keep}/{os.path.basename(d)}', exist_ok=True); shutil.copyfile(f'{d}/{p}.json', f'{keep}/{os.path.basename(d)}/{p}.json')
             self.sh(f'npx tsx scripts/stage5/coder-inputs.ts {self.common} --ids {ids} --name {n} --out {briefs} --coded-dir {coded}'
-                    + (' --record-only' if rec else '') + f' {self.table}')
+                    + (' --record-only' if rec else '') + (f' {self.table}' if self.table else ''))
             for b in sorted(glob.glob(f'{briefs}/{n}-*.ids.txt')):
                 mine = self.ids(b); lines = [f'- `{p}`: ' + '; '.join(dict.fromkeys(why[p])) for p in mine if why.get(p)]
                 with open(b[:-len('.ids.txt')] + '.md', 'a') as fh:
@@ -306,30 +333,30 @@ class Run:
 
 
 def main():
-    r = Run(); first = int(opt('--from', '1'))
-    until = opt('--until') or opt('--to', '7'); names = {v: k for k, v in NAMES.items()}
+    r = Run(); first = int(opt('--from', '1')); NAMES = r.names; top = max(NAMES)
+    until = opt('--until') or opt('--to', str(top)); names = {v: k for k, v in NAMES.items()}
     if until in names: until = names[until]
-    if not str(until).isdigit(): raise SystemExit(f'--until is a step number 1-7 or one of: {", ".join(NAMES.values())}')
+    if not str(until).isdigit(): raise SystemExit(f'--until is a step number 1-{top} or one of: {", ".join(NAMES.values())}')
     last = int(until)
     if '--status' in sys.argv: print(r.report()); return 0
     if opt('--round'):
         if not r.dry: os.makedirs(r.dir, exist_ok=True)
         try: print(r.round(opt('--round'), opt('--ids'), opt('--why'))); return 0
         except Stop as e: print(f'STOP in round {opt("--round")}, exit {e.code}:\n{e.msg}'); return e.code
-    if not (1 <= first <= last <= 7): raise SystemExit(USAGE)
+    if not (1 <= first <= last <= top): raise SystemExit(USAGE)
     if not r.dry: os.makedirs(r.dir, exist_ok=True); os.makedirs(f'{r.S}/waves/{r.xx}-theme', exist_ok=True)
     log_path = f'{r.dir}/log.json'; log = json.load(open(log_path)) if os.path.exists(log_path) else {}
     for n in range(first, last + 1):
         r.step = n
         if r.dry: print(f'# step {n}: {NAMES[n]}')
         elif os.path.exists(f'{r.dir}/step-{n}.log'): os.replace(f'{r.dir}/step-{n}.log', f'{r.dir}/step-{n}.log.prev')
-        try: summary = getattr(r, f's{n}')()
+        try: summary = getattr(r, f'{r.f}{n}')()
         except Stop as e:
             print(f'STOP at step {n} ({NAMES[n]}), exit {e.code}:\n{e.msg}'); print(r.report(e.code, n)); return e.code
         if not r.dry:
             log[str(n)] = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds'); json.dump(log, open(log_path, 'w'), indent=1)
             print(f'step {n} {NAMES[n]}: {summary}')
-    if not r.dry: print(r.report(0 if last == 7 else None))
+    if not r.dry: print(r.report(0 if last == top else None))
     return 0
 
 
