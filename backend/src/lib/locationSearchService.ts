@@ -145,12 +145,27 @@ function deriveAreaType(mtfcc: string | null, govType: string | null): string {
  * " municipality"/" CDP"). County / Township / Unified suffixes and mid-name
  * capitals (e.g. "Kansas City city" -> "Kansas City", never "Kansas") are
  * preserved. Falls back to the trimmed original if a rule would empty it.
+ *
+ * 🔴 THE BALANCE PARENTHETICAL CANNOT BE FIXED AT THE SOURCE. For a consolidated
+ * city-county government the Census ships "(balance)" inside its own NAME field, not
+ * only inside NAMELSAD — so CC_0582, which fixed the suffix class by preferring NAME,
+ * could not reach these rows, and there is no clean field to prefer instead. Eight rows
+ * carry it: six in geofence_boundaries, eight in gazetteer_places. The strip below
+ * resolves three of them on its own — "Indianapolis city (balance)" -> "Indianapolis",
+ * "Milford city (balance)" -> "Milford", "Butte-Silver Bow (balance)" -> unchanged. The
+ * other five reduce to corporate names ("Louisville/Jefferson County metro government")
+ * that NO rule can turn into a city name; CC_0584 writes those five by hand.
+ *
+ * ⚠ IT RUNS AFTER the ", {state}, US" strip and BEFORE the lowercase type token:
+ * "Indianapolis city (balance), Indiana, US" needs all three, in that order.
+ * Spec: docs/superpowers/specs/2026-12-03-place-names-and-browse-banners-design.md
  */
 export function cleanPlaceName(name: string): string {
   if (!name) return name;
   let base = name.trim();
   base = base.replace(/,\s*[^,]+,\s*US\s*$/i, '');
   base = base.replace(/^(?:City|Town|Village|Borough)\s+of\s+/i, '');
+  base = base.replace(/\s*\(balance\)\s*$/i, '');
   base = base.replace(/\s+(?:city|town|village|borough|municipality|CDP)$/, '');
   return base.trim() || name.trim();
 }

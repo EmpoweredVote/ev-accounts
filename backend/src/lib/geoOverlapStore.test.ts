@@ -40,6 +40,20 @@ describe('OVERLAP_QUERY_FINGERPRINT', () => {
     expect(sql).toContain(squash("'G5200', 'G5210', 'G5220', 'G4020', 'G5400', 'G5410', 'G5420'"));
   });
 
+  it('branch 3 matches CUSTOM X-LAYER districts by area, not by one representative point', () => {
+    // 🔴 Local council and commission districts live on ~97 custom X layers (~2,000 polygons).
+    // Until 2026-12-03 branch 3 listed only the Census G layers, so an X district could be
+    // matched ONLY by branch 1 — whose test is whether its representative point falls inside
+    // the seed. That drops a district whose point-on-surface lands outside.
+    //
+    // MEASURED on Indianapolis: 4 of 25 City-County Council districts vanished from the city,
+    // one of them 87.9% inside it. Districts 2 and 4 have IDENTICAL area overlap (87.91%) and
+    // differed only on where one point fell, which is why the pattern read as arbitrary.
+    const sql = squash(OVERLAP_QUERY_SQL);
+    expect(sql).toContain(squash("gb2.mtfcc LIKE 'X%'"));
+    // ⚠ and it must still honour the unresolvable list — X0004 is on it.
+    expect(sql).toContain(squash(`gb2.mtfcc LIKE 'X%' AND gb2.mtfcc NOT IN (${UNRESOLVABLE_PAIR_MTFCC_SQL_LIST})`));
+  });
   it('changes when any one of them changes', () => {
     const base = fingerprintOf(OVERLAP_QUERY_SQL);
     expect(fingerprintOf(OVERLAP_QUERY_SQL.replace('0.03', '0.04'))).not.toBe(base);
