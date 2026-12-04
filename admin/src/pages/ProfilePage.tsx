@@ -7,6 +7,7 @@ import { useTheme } from '../hooks/useTheme';
 import ConnectedExplainerModal from '../components/ConnectedExplainerModal';
 import { signupRedesignEnabled } from '../lib/signupFlag';
 import JoinConnectCard from './signup/JoinConnectCard';
+import DeleteAccount, { DeletedNotice } from './profile/DeleteAccount';
 
 // ── Types ─────────────────────────────────────────────────────────────────────
 
@@ -560,6 +561,7 @@ export default function ProfilePage() {
   const [compassStats, setCompassStats] = useState<CompassStats | null>(null);
   const [readRankStats, setReadRankStats] = useState<ReadRankStats | null>(null);
   const [roles, setRoles] = useState<UserRoleGrant[]>([]);
+  const [accountDeleted, setAccountDeleted] = useState(false);
   const [activeTab, setActiveTab] = useState<'profile' | 'location' | 'referrals' | 'posts' | 'contributor'>('profile');
 
   const [city, setCity] = useState<string | null>(null);
@@ -694,6 +696,8 @@ export default function ProfilePage() {
     : (profile?.display_name ?? user?.email?.split('@')[0] ?? 'Member');
 
   const sharedTileProps = { vr: cp?.verification_rating ?? null, vrPercent, readRankStats, compassStats, jurisdiction: profile?.jurisdiction ?? null, lastEssentialsLocation: profile?.inform_profile?.last_essentials_location ?? null };
+
+  if (accountDeleted) return <DeletedNotice />;
 
   return (
     <div className="min-h-screen bg-gray-50 dark:bg-gray-950 transition-colors duration-200">
@@ -1184,6 +1188,15 @@ export default function ProfilePage() {
 
         </div>
       )}
+
+      <div className="px-4 sm:px-8 lg:px-16 py-8">
+        <hr className="border-gray-200 dark:border-gray-800 mb-6" />
+        <DeleteAccount
+          publicName={profile?.display_name ?? null}
+          isStaff={Boolean(user?.isAdmin) || roles.length > 0}
+          onDeleted={() => setAccountDeleted(true)}
+        />
+      </div>
 
       <ConnectedExplainerModal open={explainerOpen} onClose={() => setExplainerOpen(false)} tier={profile?.tier === 'connected' ? 'connect' : profile?.tier === 'empowered' ? 'empower' : profile?.tier} />
     </div>
