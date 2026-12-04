@@ -44,6 +44,12 @@ def batch(tmp, people, research, evidence=None, ncols=2):
 
 CHECKS = []
 def check(f): CHECKS.append(f); return f
+LEG_BRANCH = {'STAGE5_TEST_BRANCH': 'stage5-tp-zz'}   # leg.py's branch check reads this instead of git (a test runs in any checkout)
+
+
+def fake_gh(bin_):
+    """A `gh` that lists no open pull requests, so a leg test never asks GitHub."""
+    open(f'{bin_}/gh', 'w').write('#!/bin/sh\necho "[]"\n'); os.chmod(f'{bin_}/gh', 0o755)
 
 
 @check
@@ -562,6 +568,23 @@ def desk_start_picks_the_state_and_the_step_and_close_gathers_the_report(t):
 
 
 @check
+def desk_runs_in_a_terminal_with_the_size_guard(t):
+    """Ruling 2026-12-03: the desk runs only in a terminal, started from the lines `desk.py slim` prints, with the size
+    guard (warn at 150,000, end the turn at 200,000) wired by --settings on that line alone. --safe-mode switches every
+    hook off, so a line that keeps it has no guard. `desk.py start` in the desktop app stops and points at `slim`."""
+    os.makedirs(t); json.dump({'topic_key': 'tp', 'stage5': f'{t}/s5', 'label': 'l', 'research': f'{t}/r/'}, open(f'{t}/p.json', 'w'))
+    for f in ('q.md', 'n.md'): open(f'{t}/{f}', 'w').write('x')
+    out = run('desk.py', 'slim', '--profile', f'{t}/p.json', '--queue', f'{t}/q.md', '--next', f'{t}/n.md', '--name', 'desk-x').stdout
+    line = next(l for l in out.splitlines() if ' claude ' in l); a = shlex.split(line.split('&& ', 1)[1])
+    assert '--safe-mode' not in a and a[a.index('--setting-sources') + 1] == '', a
+    hooks = json.loads(a[a.index('--settings') + 1])['hooks']['PostToolUse'][0]['hooks'][0]['command']
+    assert hooks.endswith('/desk-x/backend/scripts/research-cost/context_cap_hook.py'), hooks
+    assert os.path.exists(os.path.join(HERE, '..', 'research-cost', 'context_cap_hook.py')), 'the hook the line names is in this checkout'
+    p = run('desk.py', 'start', '--profile', f'{t}/p.json', ok=False, env={'CLAUDE_CODE_ENTRYPOINT': 'claude-desktop'})
+    assert p.returncode == 2 and 'runs in a terminal' in p.stdout and 'desk.py slim' in p.stdout, p.stdout + p.stderr
+
+
+@check
 def desk_start_refuses_a_topic_whose_lists_are_not_on_master(t):
     """Voting-rights Minnesota, 2026-12-03: the bill-scan keyword list sat on an unmerged branch, so leg A stopped to
     patch scan_bills.py. `desk.py start` checks origin/master for each of the topic's lists before it takes a lease."""
@@ -577,23 +600,6 @@ def desk_start_refuses_a_topic_whose_lists_are_not_on_master(t):
     # where the check sits: after the step is decided, before the lease
     src = open(os.path.join(TOOLS, 'desk.py')).read(); body = src[src.index('def start():'):src.index('def own_transcript')]
     assert body.index('missing_lists(') < body.index('-- claim state:'), 'the check runs before the lease is taken'
-
-
-@check
-def desk_runs_in_a_terminal_with_the_size_guard(t):
-    """Ruling 2026-12-03: the desk runs only in a terminal, started from the lines `desk.py slim` prints, with the size
-    guard (warn at 150,000, end the turn at 200,000) wired by --settings on that line alone. --safe-mode switches every
-    hook off, so a line that keeps it has no guard. `desk.py start` in the desktop app stops and points at `slim`."""
-    os.makedirs(t); json.dump({'topic_key': 'tp', 'stage5': f'{t}/s5', 'label': 'l', 'research': f'{t}/r/'}, open(f'{t}/p.json', 'w'))
-    for f in ('q.md', 'n.md'): open(f'{t}/{f}', 'w').write('x')
-    out = run('desk.py', 'slim', '--profile', f'{t}/p.json', '--queue', f'{t}/q.md', '--next', f'{t}/n.md', '--name', 'desk-x').stdout
-    line = next(l for l in out.splitlines() if ' claude ' in l); a = shlex.split(line.split('&& ', 1)[1])
-    assert '--safe-mode' not in a and a[a.index('--setting-sources') + 1] == '', a
-    hooks = json.loads(a[a.index('--settings') + 1])['hooks']['PostToolUse'][0]['hooks'][0]['command']
-    assert hooks.endswith('/desk-x/backend/scripts/research-cost/context_cap_hook.py'), hooks
-    assert os.path.exists(os.path.join(HERE, '..', 'research-cost', 'context_cap_hook.py')), 'the hook the line names is in this checkout'
-    p = run('desk.py', 'start', '--profile', f'{t}/p.json', ok=False, env={'CLAUDE_CODE_ENTRYPOINT': 'claude-desktop'})
-    assert p.returncode == 2 and 'runs in a terminal' in p.stdout and 'desk.py slim' in p.stdout, p.stdout + p.stderr
 
 
 @check
@@ -663,8 +669,8 @@ def leg_takes_the_runners_words_and_prints_what_it_stopped_on(t):
     answer file, resume). The leg runner prints the question it stopped on, and --say files the runner's words and
     resumes in one command. The words are filed exactly as given."""
     os.makedirs(t); P, S = topic_folder(t, control_groups=['1:7']); C, bin_ = f'{t}/stub', f'{t}/bin'; os.makedirs(C); os.makedirs(bin_)
-    open(f'{bin_}/claude', 'w').write(FAKE_CLAUDE); os.chmod(f'{bin_}/claude', 0o755)
-    env = dict(os.environ, STUB_DIR=C, PATH=bin_ + os.pathsep + os.environ['PATH']); env.pop('STAGE5_NO_DB_WRITE', None)
+    open(f'{bin_}/claude', 'w').write(FAKE_CLAUDE); os.chmod(f'{bin_}/claude', 0o755); fake_gh(bin_)
+    env = dict(os.environ, STUB_DIR=C, PATH=bin_ + os.pathsep + os.environ['PATH'], **LEG_BRANCH); env.pop('STAGE5_NO_DB_WRITE', None)
     D = f'{S}/zz/desk'; os.makedirs(D)
     def leg(reply, *a):
         open(f'{C}/reply.txt', 'w').write(reply)
@@ -1729,11 +1735,39 @@ print(json.dumps({'session_id': sid, 'result': reply, 'num_turns': turns}))
 
 
 @check
+def leg_starts_only_on_a_branch_of_its_own_and_lists_the_running_session(t):
+    """Minnesota 2026-12-03: leg A committed 256 files on a spec branch with an open pull request, and its close-out
+    measured the desk's transcript (the newest in the folder) instead of its own. A leg refuses master, main, a detached
+    HEAD and a branch with another open pull request; `leg.py sessions` adds the running session (STAGE5_LEG_SESSION)."""
+    os.makedirs(t); sys.path.insert(0, TOOLS)
+    import importlib; lg = importlib.import_module('leg'); importlib.reload(lg)
+    sys.path.remove(TOOLS)
+    none, other, own = (lambda w, b: []), (lambda w, b: [(1743, b)]), (lambda w, b: [(1745, b)])
+    for b in ('', 'master', 'main'): assert 'REFUSED' in lg.branch_refusal(t, 'mn', b, none), b
+    assert 'REFUSED' in lg.branch_refusal(t, 'mn', 'docs/s3-research-token-cost', other), 'another open pull request'
+    assert lg.branch_refusal(t, 'mn', 'feat/stage5-voting-rights-mn', own) == '', "the state's own pull request"
+    assert lg.branch_refusal(t, 'mn', 'desk-voting-rights-1203', none) == '', 'a branch of its own with no pull request'
+    assert lg.branch_refusal(t, 'mn', 'admin-fix', other) and lg.branch_refusal(t, 'mn', 'mnemonic', other), 'a state code inside a word is not the state'
+    assert lg.branch_refusal(t, 'mn', 'desk-x', lambda w, b: None) == '', 'GitHub not reachable: warn and go on'
+    P, S = topic_folder(t + '/tf', control_groups=['1:7']); home = f'{t}/home'; os.makedirs(f'{home}/.claude/projects/p'); D = f'{S}/zz/desk'; os.makedirs(D)
+    for sid in ('s1', 's2', 'live'): open(f'{home}/.claude/projects/p/{sid}.jsonl', 'w').write('{}\n')
+    json.dump({'session_id': 's2', 'sessions': ['s1', 's2']}, open(f'{D}/leg-A.json', 'w'))
+    env = {k: v for k, v in os.environ.items() if not k.startswith('STAGE5_')}; env['HOME'] = home
+    ls = lambda **e: subprocess.run([sys.executable, '-I', os.path.join(TOOLS, 'leg.py'), 'sessions', '--profile', P, '--state', 'zz'], capture_output=True, text=True, env={**env, **e}).stdout.split()
+    got = [os.path.basename(x) for x in ls()[1::2]]; assert got == ['s1.jsonl', 's2.jsonl'], got
+    got = [os.path.basename(x) for x in ls(STAGE5_LEG_SESSION='live')[1::2]]; assert got == ['s1.jsonl', 's2.jsonl', 'live.jsonl'], got
+    got = [os.path.basename(x) for x in ls(STAGE5_LEG_SESSION='s2')[1::2]]; assert got == ['s1.jsonl', 's2.jsonl'], 'listed once'
+    T = os.path.normpath(os.path.join(HERE, '..', '..', '..', '.claude', 'skills', 'season-topic-prep', 'templates'))
+    for c in ('stage5-card-A.md', 'stage5-card-B.md'):
+        x = open(f'{T}/{c}').read(); assert 'leg.py sessions' in x and "this session's .jsonl" not in x, f'{c} still asks the leg to name its own transcript'
+
+
+@check
 def leg_starts_a_slim_session_that_cannot_write_and_turns_its_last_line_into_a_stop(t):
     """A leg is the card plus the slim rules, started slim with the no-write flag; only a listed last line counts."""
     os.makedirs(t); P, S = topic_folder(t, control_groups=['1:7']); C, bin_ = f'{t}/stub', f'{t}/bin'; os.makedirs(C); os.makedirs(bin_)
-    open(f'{bin_}/claude', 'w').write(FAKE_CLAUDE); os.chmod(f'{bin_}/claude', 0o755)
-    env = dict(os.environ, STUB_DIR=C, PATH=bin_ + os.pathsep + os.environ['PATH']); env.pop('STAGE5_NO_DB_WRITE', None)
+    open(f'{bin_}/claude', 'w').write(FAKE_CLAUDE); os.chmod(f'{bin_}/claude', 0o755); fake_gh(bin_)
+    env = dict(os.environ, STUB_DIR=C, PATH=bin_ + os.pathsep + os.environ['PATH'], **LEG_BRANCH); env.pop('STAGE5_NO_DB_WRITE', None)
     T = os.path.normpath(os.path.join(HERE, '..', '..', '..', '.claude', 'skills', 'season-topic-prep', 'templates'))
     rules = open(f'{T}/stage5-slim-rules.md').read(); deskT = open(f'{T}/stage5-card-desk.md').read()
     for word in ('gun', 'firearm', 'voter', 'rung 5', '1,2,3'): assert word not in rules and word not in deskT, f'a slim-session template names {word!r}'
@@ -1780,10 +1814,10 @@ def leg_starts_a_slim_session_that_cannot_write_and_turns_its_last_line_into_a_s
 def leg_hands_over_to_a_fresh_session_past_the_size_cap(t):
     """A leg is a chain of sessions: `leg.py log` reports the session's size from its transcript, and a hand-over starts a fresh session."""
     os.makedirs(t); P, S = topic_folder(t, control_groups=['1:7']); C, bin_, home = f'{t}/stub', f'{t}/bin', f'{t}/home'; os.makedirs(C); os.makedirs(bin_)
-    open(f'{bin_}/claude', 'w').write(FAKE_CLAUDE); os.chmod(f'{bin_}/claude', 0o755); os.makedirs(f'{home}/.claude/projects/p')
+    open(f'{bin_}/claude', 'w').write(FAKE_CLAUDE); os.chmod(f'{bin_}/claude', 0o755); fake_gh(bin_); os.makedirs(f'{home}/.claude/projects/p')
     env = dict(os.environ, STUB_DIR=C, HOME=home, PATH=bin_ + os.pathsep + os.environ['PATH'])
     for k in [k for k in env if k.startswith('STAGE5_')]: env.pop(k)
-    D = f'{S}/zz/desk'; LEG = os.path.join(TOOLS, 'leg.py')
+    env.update(LEG_BRANCH); D = f'{S}/zz/desk'; LEG = os.path.join(TOOLS, 'leg.py')
     def transcript(sid, *sizes):   # one assistant step per size: new input, cache read and cache write all count
         with open(f'{home}/.claude/projects/p/{sid}.jsonl', 'w') as fh:
             fh.write(json.dumps({'type': 'user', 'message': {'content': 'go'}}) + '\n')
