@@ -88,9 +88,9 @@ def pins():
 def outcome_ids(key):
     """Politician ids with a Season 3 outcome on the topic (a small table; filtered by topic)."""
     k = key.replace("'", "''")
-    rows = db_json(f"""select o.politician_id::text as id from inform.topic_research_outcomes o
-                         join inform.compass_topics t on t.id = o.topic_id
-                        where t.topic_key = '{k}' and o.season_id = '{S3}'""")
+    rows = db_json(f"""select tro.politician_id::text as id from inform.topic_research_outcomes tro
+                         join inform.compass_topics t on t.id = tro.topic_id
+                        where t.topic_key = '{k}' and tro.season_id = '{S3}'""")
     return {r['id'] for r in rows}
 
 
