@@ -1188,10 +1188,8 @@ export default function ProfilePage() {
 
       <div className="px-4 sm:px-8 lg:px-16 py-8">
         <hr className="border-gray-200 dark:border-gray-800 mb-6" />
-        <DeleteAccount
-          publicName={profile?.display_name ?? null}
-          isStaff={Boolean(user?.isAdmin) || roles.length > 0}
-        />
+        {/* Staff, blocked and the confirm word are decided by GET /account/me/delete-check when the dialog opens. */}
+        <DeleteAccount publicName={profile?.display_name ?? null} />
       </div>
 
       <ConnectedExplainerModal open={explainerOpen} onClose={() => setExplainerOpen(false)} tier={profile?.tier === 'connected' ? 'connect' : profile?.tier === 'empowered' ? 'empower' : profile?.tier} />
