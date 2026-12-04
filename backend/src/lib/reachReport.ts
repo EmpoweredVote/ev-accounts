@@ -124,7 +124,7 @@ function sections(d: ReachData, o: ReachOptions): Section[] {
           ? [r.state, r.county, shown(r.members, o.internal), shown(r.new_in_month, o.internal)]
           : [r.state, r.county, shown(r.members, o.internal)],
       ),
-      footer: `Total members with a county: ${(total - noCounty).toLocaleString('en-US')} (plus ${shown(noCounty, o.internal)} without a saved address)`,
+      footer: `Total members with a county: ${(total - noCounty).toLocaleString('en-US')} (plus ${shown(noCounty, o.internal)} without a saved address). This total includes EV team and test accounts: subtract them before sharing it outside EV.`,
     },
     {
       heading: 'Visits by state and city',
