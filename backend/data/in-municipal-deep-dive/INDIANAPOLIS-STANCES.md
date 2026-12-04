@@ -228,10 +228,49 @@ first, exhaustively and with controls; the type changed because the evidence cha
 batch re-raised `record-no-instrument` (high=1). The clean result is a clean batch, not a check
 that stopped firing.
 
-**Step 3 — then the council, in district order**, one politician per run, committing after each.
+**Step 3 — the council, in district order.** ✅ **All 19 councillors who hold any usable record are
+DONE (2026-12-03).** 1,200 of 2,040 rows written, gate `high=0` throughout.
 
-**Step 4 — the 8 row officers last.** They hold no lever on most of the 60 topics and will be
-mostly scope blanks, which is closed research, not a gap.
+▶ **RESUME HERE — 14 people left.** Each is one run of the three-command loop below.
+
+| left to do | why they are quick |
+|---|---|
+| **6 councillors with no record at all** — Nick Roberts (D4), Shaila Mulholland (D10), Jaclyn Fries (D11), Josh Masquelier (D21), Paul Annee (D22), Michael Dilk (D24) | Nothing in the record to weigh. 🔴 Fries has **no CMS biography either** — she was appointed 2026-11-23 and the indy.gov directory has not caught up, so her 60 rows rest on nothing but a search. |
+| **8 row officers** — Eldridge (Auditor), Lawrence (Treasurer), Mears (Prosecutor), McGinty (Coroner), Jenkins (Surveyor), Kimbrough (Recorder), O'Connor (Assessor), Bell (Clerk) | They sponsor no council proposals, so the sponsorship index is empty for them. All eight DO have indy.gov biographies. |
+
+The loop, per person:
+```bash
+node backend/scripts/indy-person-rows.mjs  --batch <batch> --person "<full_name>" \
+     --seated <seated.json> --out <rows.json>
+node backend/scripts/stance-csv-upsert.mjs --dir   <batch> --rows <rows.json>
+cd backend && npx tsx scripts/stance-gate.ts --dir data/stance-research/2026-12-03-indianapolis
+```
+🔴 Copy `full_name` **exactly** as `politicians.json` spells it — the generator refuses anything else.
+
+**Step 4 — what the whole exercise actually yielded.** Twenty people in, **three chairs are seated**:
+Hogsett on `homelessness-response` (2) and `public-safety-approach` (3), both `statement`; Jesse
+Brown on `data-centers` (3), `record`. Everything else is a blank with a reason naming the
+instruments that were read and why each stops short.
+
+🔴🔴 **That is the finding, not a failure of the pass.** The council's instruments sit at a
+different grain from the compass ladders. The recurring reasons, each settled once and reused only
+where the instrument belongs:
+
+- **Vision Zero** (Proposal No. 224, 2024, 22-3, ten sponsors) sets a safety goal and a task force
+  to write a plan. A plan-development directive is a refusal, not a chair (C47).
+- **A whole-budget sponsorship** covers every service at once and takes no position on any one.
+- **Municipal-corporation budgets** (IndyGo, the Library) are an annual duty, not a priority.
+- **A confirmation vote** is a judgement about the person appointed.
+- **A provision a higher law imposes** is direction-only — Osili's price-preference ordinance
+  incorporates IC 5-22-15-20.9 rather than choosing it.
+- **A curfew** is a prevention rule aimed at young people; it answers neither public-safety scale.
+- ⚠ The temptation to watch for: McCormick's and Mowery's committees investigating the mayoral
+  administration look like the accountability scale, but that question is about **police** conduct
+  and these are harassment and personal conduct. Seating them there would tell a voter something
+  about those two that is not what they did.
+
+⚠ **Roughly 56% of usable proposal PDFs are scans with no text layer**, so they cannot carry a
+verbatim snippet and cannot be cited at all. Check for a text layer before planning to quote one.
 
 ### Rules that will bite on this specific body
 
