@@ -15,7 +15,7 @@
  * logAdminAction() writes to public.admin_audit_log via supabaseAdmin.
  */
 
-import { withShownEmails } from './accountEmail.js';
+import { withShownEmails, findStoredAccountByEmail } from './accountEmail.js';
 import { supabaseAdmin, adminRpc } from './supabase.js';
 import { pool } from './db.js';
 import { executeDemotion } from './empowerService.js';
@@ -83,6 +83,11 @@ export async function logAdminAction(
  *   - connected: has connect.connected_profiles row but no active empowered_profiles
  *   - inform:    no connect.connected_profiles row
  */
+/** A whole email address (something@domain.tld), not a fragment such as "gmail" or "@example". */
+function looksLikeEmail(text: string): boolean {
+  return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(text.trim());
+}
+
 export async function listAccounts(
   params: AccountListParams
 ): Promise<{ accounts: unknown[]; total: number; page: number; pages: number }> {
@@ -97,11 +102,36 @@ export async function listAccounts(
 
   if (error) throw new Error(error.message);
 
-  const result = data as { accounts: Array<{ email?: unknown }>; total: number; page: number; pages: number };
+  const result = data as { accounts: Array<{ id?: unknown; email?: unknown }>; total: number; page: number; pages: number };
+  let accounts = result.accounts ?? [];
+  let total = result.total ?? 0;
+
+  // New sign-ups keep only a placeholder email in Supabase, so the search above cannot find them by their real
+  // address. When the search is an email address, ask WorkOS (exact match) for the account id, read that account's
+  // Supabase address (the placeholder) and run the same search with it, so the tier and standing filters still
+  // apply. At most one account is added, on page 1 only, so paging stays consistent.
+  if (page === 1 && search && looksLikeEmail(search)) {
+    const found = await findStoredAccountByEmail(search);
+    if (found && !accounts.some((a) => a.id === found.id)) {
+      const extra = await adminRpc('admin_list_accounts', {
+        p_search: found.storedEmail,
+        p_tier: tier ?? null,
+        p_standing: standing ?? null,
+        p_page: 1,
+      });
+      if (extra.error) throw new Error(extra.error.message);
+      const hit = ((extra.data as typeof result | null)?.accounts ?? []).find((a) => a.id === found.id);
+      if (hit) {
+        accounts = [hit, ...accounts];
+        total += 1;
+      }
+    }
+  }
+
   return {
     // New sign-ups keep a placeholder in Supabase; show the real address from WorkOS (R4).
-    accounts: await withShownEmails(result.accounts ?? []),
-    total: result.total ?? 0,
+    accounts: await withShownEmails(accounts),
+    total,
     page: result.page ?? page,
     pages: result.pages ?? 1,
   };
