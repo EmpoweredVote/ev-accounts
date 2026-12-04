@@ -12,16 +12,25 @@ import { adminRpc } from './supabase.js';
 import { getAccountEmail } from './accountEmail.js';
 import { sendEmail } from './emailService.js';
 import { env } from './env.js';
+import { renderEmailHtml, renderEmailText, type EmailParts } from './emailLayout.js';
 
 export const CONNECT_INVITE_SUBJECT = "You're invited to Empowered Vote Connect";
 
-function inviteHtml(link: string): string {
-  return `<p>You've been invited to join Empowered Vote Connect.</p>
-<p>Connect is where verified people take part in civic discussion, under a public name that isn't your real name.</p>
-<p><a href="${link}">Finish joining Connect</a>. Sign in with this email address first. The invite works only for your
-account and lasts 30 days.</p>
-<p>You'll be asked for your real name and home address, which we keep sealed, and to choose your public name.</p>
-<p>If you weren't expecting this, you can ignore it, or email info@empowered.vote. This address cannot receive replies.</p>`;
+export const CONNECT_INVITE_REPLY_TO = 'info@empowered.vote';
+
+/** Fixed wording; the only variable part is the link, which carries the code after `#`. */
+function inviteParts(link: string): EmailParts {
+  return {
+    heading: "You're invited to Empowered Vote Connect",
+    paragraphs: [
+      "Connect is where verified people take part in civic discussion, under a public name that isn't their real name.",
+      // Same advice as the public-name screen (admin/src/pages/signup/copy.ts, name.intro): "Pick one that doesn't reveal who you are."
+      "To finish, you'll enter your real name and home address, which we keep sealed, then choose the name other members will see. Pick one that doesn't reveal who you are.",
+    ],
+    note: { lead: 'This invite works only for your account.', rest: 'Sign in with this email address first. It lasts 30 days.' },
+    button: { label: 'Finish joining Connect', url: link },
+    footer: "If you weren't expecting this, you can ignore it, or reply to this email.",
+  };
 }
 
 export interface InviteResult { emailSent: boolean; expiresAt: string; reused: boolean }
@@ -41,7 +50,10 @@ export async function inviteToConnect(adminId: string, targetUserId: string): Pr
   const to = await getAccountEmail(targetUserId);
   if (to) {
     const link = `${env.LOGIN_URL}/signup#code=${encodeURIComponent(r.code)}`;
-    emailSent = await sendEmail({ to, subject: CONNECT_INVITE_SUBJECT, html: inviteHtml(link) });
+    const parts = inviteParts(link);
+    emailSent = await sendEmail({
+      to, subject: CONNECT_INVITE_SUBJECT, html: renderEmailHtml(parts), text: renderEmailText(parts), replyTo: CONNECT_INVITE_REPLY_TO,
+    });
   }
   return { emailSent, expiresAt: r.expires_at, reused: r.reused };
 }
