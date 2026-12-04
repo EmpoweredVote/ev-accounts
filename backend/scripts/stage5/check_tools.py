@@ -3589,6 +3589,14 @@ def search_everyone_skips_people_already_searched_for_the_topic_this_season(t):
     assert f'--ids {S}/batches/xx-ids.txt' in c, 'everyone is still coded'
 
 
+
+@check
+def next_step_self_test_passes(t):
+    """next_step.py's positive control (a fake topic folder walks every stage; each stage file removed alone must be
+    reported) runs with the other checks, so a change to desk.py's picker or a stage file name that breaks it shows here."""
+    r = run('next_step.py', '--self-test', ok=False)
+    assert r.returncode == 0 and 'all checks pass' in r.stdout, r.stdout + r.stderr
+
 fails = 0
 with tempfile.TemporaryDirectory() as root:
     for i, f in enumerate(CHECKS):

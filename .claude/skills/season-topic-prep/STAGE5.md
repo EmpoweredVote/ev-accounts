@@ -21,6 +21,9 @@ The card holds the commands in order with real paths, the runner stops, the hard
 it names the section of this file to open for each step. Why: a session that reads this file, the skill file, the
 runbook and the tools README carries about 31,000 tokens on every later step (three-state review, 2026-11-13).
 
+**A new topic:** set it up with [STAGE5-NEW-TOPIC.md](STAGE5-NEW-TOPIC.md) (`stage5_init.py`). `next_step.py --topic <key>`
+says which step any topic needs next.
+
 **Run card:** [STAGE5-RUN-CARD.md](STAGE5-RUN-CARD.md) is the one page with every command, stop point and what to do at it.
 Read it instead of the tools' code. `run_state.py --status` shows where a state stands; `bill_table.py brief` shows which
 bills matter, so no session pages bill texts.
