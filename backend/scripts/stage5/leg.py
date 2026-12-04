@@ -3,6 +3,9 @@
 
 usage: python3 -I scripts/stage5/leg.py A|B --profile <topic-profile.json> --state xx --state-name <Name>
                                         [--answer <file> | --say "<the runner's words>"] [--worktree <dir>] [--cap N] [--print]
+       python3 -I scripts/stage5/leg.py job --card federal|round|finish|<card.md> --profile <topic-profile.json>
+                                        (--state xx | --unit federal) [--name <round name>] [--ids <file>] [--why <file>]
+                                        [--batch <name>] [--answer <file> | --say "<words>"] [--worktree <dir>] [--cap N] [--print]
        python3 -I scripts/stage5/leg.py sessions --profile <topic-profile.json> --state xx
        python3 -I scripts/stage5/leg.py log "<one line>"        (run by the slim session itself)
 
@@ -30,8 +33,15 @@ a transcript by date: the newest one in the project folder can be another sessio
 units read from the desk's own).
 
 🔴 A leg commits on the branch its worktree holds (Minnesota 2026-12-03: 256 files on a spec branch with an open pull
-request). So A and B start only on a branch of their own: never master, main or a detached HEAD, and never a branch
+request). So a leg (A, B or a job) starts only on a branch of its own: never master, main or a detached HEAD, and never a branch
 with an open pull request, unless that pull request is the state's own (its branch names the state).
+
+`job` (ruling 2026-12-03: every Stage 5 run is slim) runs any other run the same way, under the same rules, cap,
+hand-over and STOP lines: `--card federal` (run_setup and run_state with --unit federal, to the write preview),
+`round` (run_state --round <--name>, with --ids/--why, to the preview), `finish` (late bills, held people, their
+batch), or a card file of your own. The card is templates/stage5-job-<card>.md with its slots filled, saved as
+<stage5>/<xx>/CARD-<job>.md (xx = us for federal); the job's name (federal, round-<name>, finish, or the file's
+name) takes the place of A or B in every file name and in its DONE line.
 
 The size cap (2026-11-14). A slim session starts small but nothing clears it, so every step re-reads all the steps
 before it: Tennessee's leg A grew from 14,000 to 322,000 tokens over 159 steps, leg B to 233,000 over 152. So a leg
@@ -56,10 +66,11 @@ from _login import claude_env
 from session_card import load_profile
 import stage5_usage as U
 
-USAGE = 'leg.py A|B --profile <json> --state xx --state-name <Name> [--answer <file> | --say "<the runner\'s words>"] [--worktree <dir>] [--cap N] [--print]   |   leg.py sessions --profile <json> --state xx   |   leg.py log "<line>"'
+USAGE = 'leg.py A|B --profile <json> --state xx --state-name <Name> [--answer <file> | --say "<the runner\'s words>"] [--worktree <dir>] [--cap N] [--print]   |   leg.py job --card federal|round|finish|<card.md> --profile <json> (--state xx | --unit federal) [--name <round>] [--ids <file>] [--why <file>] [--batch <name>] [...]   |   leg.py sessions --profile <json> --state xx   |   leg.py log "<line>"'
 HERE = os.path.dirname(os.path.abspath(__file__))
 TOOLS = 'Bash,Read,Write,Edit,WebFetch,WebSearch'
-LAST = re.compile(r'^(DONE [AB]|STOP (question|write|approve|blocked|handover) .+)$')
+JOBS = ('federal', 'round', 'finish')
+LAST = re.compile(r'^(DONE [A-Za-z0-9][A-Za-z0-9-]*|STOP (question|write|approve|blocked|handover) .+)$')
 CODES = {'DONE': 0, 'question': 10, 'write': 11, 'approve': 11, 'blocked': 12, 'handover': 13}
 ROOTS = ['~/.claude/projects', '~/.claude-ev/projects']
 CAP, MIN_TURNS, MAX_HANDOVERS = 100000, 8, 12
@@ -95,6 +106,33 @@ def log_line():
     elif not cap or size < cap: print(f'logged. Session size {size:,}' + (f' of {cap:,}' if cap else '') + ' tokens: carry on.')
     else: print(f'logged. 🔴 Session size {size:,} of {cap:,} tokens: HAND OVER NOW (the slim rules, "When the session is large").')
     return 0
+
+
+def job_name(job, xx):
+    """The job's name: it stands where A or B stands in every file name and in its DONE line."""
+    rnd = opt('--name') or ''
+    if job == 'round' and not re.fullmatch(r'[a-z0-9][a-z0-9-]*', rnd): raise SystemExit('--card round needs --name <round name> (lower case, a new name each round)')
+    if job == 'federal' and xx != 'us': raise SystemExit('--card federal goes with --unit federal')
+    name = {'federal': 'federal', 'finish': 'finish', 'round': f'round-{rnd}'}.get(job) or re.sub(r'[^a-z0-9-]+', '-', os.path.splitext(os.path.basename(job))[0].lower()).strip('-')
+    if not name or name in ('a', 'b'): raise SystemExit(f'a job needs a name other than A or B (got {job!r})')
+    return name
+
+
+def job_card(job, name, prof, xx, wt, out):
+    """Fill a job card's slots and save it at `out`. Exit, writing nothing, when a slot stays unfilled."""
+    S = prof['stage5'].rstrip('/'); rnd = opt('--name') or ''
+    src = os.path.join(wt, '.claude', 'skills', 'season-topic-prep', 'templates', f'stage5-job-{job}.md') if job in JOBS else os.path.abspath(job)
+    if not os.path.exists(src): raise SystemExit(f'no card at {src}')
+    ids, why = (os.path.abspath(opt(k)) if opt(k) else '' for k in ('--ids', '--why'))
+    for f in (ids, why):
+        if f and not os.path.exists(f): raise SystemExit(f'{f} does not exist')
+    slots = {'PROFILE': os.path.abspath(opt('--profile')), 'S': S, 'xx': xx, 'UNIT': '--unit federal' if xx == 'us' else f'--state {xx}',
+             'DESK': f'{S}/{xx}/desk', 'JOB': name, 'ROUND': rnd, 'IDS': f' --ids {ids}' if ids else '', 'WHY': f' --why {why}' if why else '',
+             'BATCH': opt('--batch') or f'{xx}-01', 'BACKEND': os.path.join(wt, 'backend'), 'TOPIC': prof['topic_key']}
+    text = open(src).read()
+    for k, v in slots.items(): text = text.replace('{{' + k + '}}', v)
+    if '{{' in text: raise SystemExit(f'unfilled slot in {src}: {re.search(r"{{[^}]*}}", text).group(0)}. Nothing started.')
+    os.makedirs(os.path.dirname(out), exist_ok=True); open(out, 'w').write(text)
 
 
 def git_branch(wt):
@@ -135,7 +173,10 @@ def main():
     if len(sys.argv) > 1 and sys.argv[1] == 'log': return log_line()
     leg = positional(1, USAGE)[0]
     prof = load_profile(os.path.abspath(opt('--profile', required=True, usage=USAGE)))
-    xx = opt('--state', required=True, usage=USAGE).lower(); S = prof['stage5'].rstrip('/'); desk = f'{S}/{xx}/desk'
+    unit = opt('--unit') if leg == 'job' else None
+    if unit not in (None, 'federal'): raise SystemExit(f'--unit is "federal" (a state is --state xx), not {unit!r}')
+    if unit and opt('--state'): raise SystemExit('give --unit federal or --state xx, not both')
+    xx = 'us' if unit else opt('--state', required=True, usage=USAGE).lower(); S = prof['stage5'].rstrip('/'); desk = f'{S}/{xx}/desk'
     if leg == 'sessions':
         ids = []
         for L in 'AB':
@@ -151,9 +192,12 @@ def main():
             out += ['--session', p]
         if not out: raise SystemExit(f'no leg on file in {desk}')
         print(' '.join(out)); return 0
-    leg = leg.upper()
-    if leg not in ('A', 'B'): raise SystemExit(USAGE)
     wt = os.path.abspath(opt('--worktree') or os.path.join(HERE, '..', '..', '..'))
+    job = opt('--card', required=True, usage=USAGE) if leg == 'job' else None
+    if job: leg = job_name(job, xx)
+    else:
+        leg = leg.upper()
+        if leg not in ('A', 'B'): raise SystemExit(USAGE)
     if '--print' not in sys.argv:
         why = branch_refusal(wt, xx, git_branch(wt), open_prs)
         if why: raise SystemExit(why)
@@ -206,6 +250,8 @@ def main():
         if state and state.get('last', '').startswith('DONE'): raise SystemExit(f'leg {leg} is already DONE for {xx} ({state_file}). Remove that file to run it again.')
         if state: raise SystemExit(f'leg {leg} was already started for {xx} and stopped with "{state.get("last")}". Resume it with --answer <file>.')
         os.makedirs(desk, exist_ok=True)
+        if job: job_card(job, leg, prof, xx, wt, card); cmd, sid = fresh(opening())
+    if not answer and not job:
         name = opt('--state-name', required=True, usage=USAGE)
         r = subprocess.run([sys.executable, '-I', os.path.join(HERE, 'session_card.py'), leg, '--profile', os.path.abspath(opt('--profile')), '--state', xx,
                             '--state-name', name, '--worktree', wt, '--out', card], capture_output=True, text=True)
