@@ -38,6 +38,15 @@ function codeErrorText(status: Exclude<CodeStatus, 'ok'> | 'rate' | 'down'): str
  * button on the public-name screen (D24).
  */
 export default function ConnectFlow() {
+  // Wait until the sign-in is restored. On a fresh page load (a link from an email) it starts as "loading"; starting
+  // the flow then would check the code as signed out (a code locked to this account answers "reserved") and pick the
+  // new-account path for a signed-in member. Found in the live test, 2026-12-04.
+  const isLoading = useAuthStore((st) => st.isLoading);
+  if (isLoading) return null;
+  return <ConnectFlowReady />;
+}
+
+function ConnectFlowReady() {
   const navigate = useNavigate();
   const { accessToken, user, isAuthenticated, isLoading } = useAuthStore();
   const redirect = getValidRedirect();

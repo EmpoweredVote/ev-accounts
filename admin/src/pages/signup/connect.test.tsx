@@ -1,6 +1,7 @@
 // @vitest-environment jsdom
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { Route, Routes } from 'react-router';
+import { act } from 'react';
 import ConnectFlow, { stepFor } from './ConnectFlow';
 import { useAuthStore } from '../../store/authStore';
 import { clearCapturedCode, takeCodeFromAddress } from '../../lib/signupCode';
@@ -189,6 +190,37 @@ describe('screen 1: code + what Connect is (D20, D33)', () => {
     expect(byId(m, 'su-invite')!.value).toBe('ABCD-2345');
     expect(calls.filter((c) => c.url.endsWith('/check-code'))).toHaveLength(1);
     expect(m.container.querySelector('[role="status"]')!.textContent).toBe('Code accepted');
+  });
+
+  it('arrival by link on a FRESH page load waits for the sign-in to be restored, then checks the code AS that account (found live 2026-12-04)', async () => {
+    // A fresh load starts with the sign-in still being restored. Checking at once sent the check as signed out,
+    // so a code locked to this account answered "reserved".
+    useAuthStore.setState({ isLoading: true, isAuthenticated: false, accessToken: null, user: null });
+    window.history.replaceState(null, '', '/signup/connect#code=ABCD-2345');
+    takeCodeFromAddress();
+    const m = await mount(routes, '/signup/connect');
+    await flush();
+    expect(calls.filter((c) => c.url.endsWith('/check-code'))).toHaveLength(0); // nothing sent while loading
+    await act(async () => { signIn(); });
+    await flush();
+    const checks = calls.filter((c) => c.url.endsWith('/check-code'));
+    expect(checks).toHaveLength(1);
+    expect(checks[0]!.auth).toBe('Bearer TOK');
+    expect(m.container.querySelector('[role="status"]')!.textContent).toBe('Code accepted');
+    expect(text(m)).toContain('Step 1 of 3'); // the upgrade path, not the five-step new-account path
+  });
+
+  it('a fresh load that turns out signed OUT still checks the code once (as signed out)', async () => {
+    useAuthStore.setState({ isLoading: true, isAuthenticated: false, accessToken: null, user: null });
+    window.history.replaceState(null, '', '/signup/connect#code=ABCD-2345');
+    takeCodeFromAddress();
+    const m = await mount(routes, '/signup/connect');
+    await act(async () => { useAuthStore.getState().clearAuth(); });
+    await flush();
+    const checks = calls.filter((c) => c.url.endsWith('/check-code'));
+    expect(checks).toHaveLength(1);
+    expect(checks[0]!.auth).toBeNull();
+    expect(byId(m, 'su-invite')!.value).toBe('ABCD-2345');
   });
 
   it('a bad code that arrives by link shows the matching error under the box', async () => {
