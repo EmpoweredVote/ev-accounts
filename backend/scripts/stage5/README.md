@@ -249,8 +249,8 @@ states) and session B's (0.67M when nothing goes wrong). What changed, each with
   them in one Virginia batch).
 - **The desk.** `desk.py write` is the write stop in one step, on one of the runner's two kinds of yes, and it never
   approves when the read-back does not match the write. `leg.py --say` files the runner's words and resumes, and a
-  stop prints its question. `desk.py slim` prints the commands for a desk in a terminal: 6,470 tokens at the start,
-  against about 135,000 in the desktop app.
+  stop prints its question. `desk.py slim` prints the commands for a desk in a terminal: about 9,000 tokens at the start,
+  against about 135,000 in the desktop app, with the size guard (warn 150,000, stop 200,000). The only way to run the desk (2026-12-03).
 - **A log line is never a step of its own** (3 to 17 such steps a leg, about 0.15M a state), and a searcher runs
   `topic-stage5-find.ts check` on its own file (10 files in three states were refused for a party word and reworded
   by the main session).

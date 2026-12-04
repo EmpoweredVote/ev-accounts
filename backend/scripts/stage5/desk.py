@@ -42,7 +42,11 @@ write   the write stop, as one command (2026-11-21: 18 to 24 desk steps and 0.37
 slim    prints the two commands that start the desk in a TERMINAL instead of the desktop app: a fresh worktree, then a
   slim interactive session (no connectors, no skills, the five tools the desk uses). A desktop session starts at about
   135,000 tokens and the desk re-reads them on each of its 60 to 79 steps (about 1.5M units a state, eight states); a
-  slim one starts at 6,470 (measured). It starts nothing itself: the runner runs the commands, and answers in that terminal.
+  slim one starts at about 9,000 (measured 2026-12-03). It starts nothing itself: the runner runs the commands, and
+  answers in that terminal. Ruling 2026-12-03: the desk runs only this way, with the size guard
+  (research-cost/context_cap_hook.py: warn at 150,000, end the turn at 200,000) wired by --settings on this command
+  line alone. --safe-mode would switch that hook off, so the line uses --setting-sources "" instead: no user or project
+  settings or hooks, CLAUDE.md kept (2,500 tokens more).
 
 close   after leg B ended `DONE B`: runs close_state.py with every leg's transcripts and this desk's own, then
   gathers what the final report needs into `<stage5>/<xx>/desk/DESK-REPORT.md` and prints it: the written counts,
@@ -54,7 +58,7 @@ close   after leg B ended `DONE B`: runs close_state.py with every leg's transcr
 """
 import os, sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir
 from _args import opt
-import glob, json, re, subprocess
+import glob, json, re, shlex, subprocess
 
 USAGE = ('desk.py start --profile <json> [--queue <md>] [--state xx] | write --profile <json> --state xx (--standing | --yes "<words>") [--approve | --approve-yes "<words>"] '
          '| close --profile <json> --state xx [--batch xx-01] [--session <jsonl>] [--release] | slim --profile <json> --queue <md> --next <NEXT.md>')
@@ -126,6 +130,9 @@ def missing_lists(topic, show):
 def start():
     prof = json.load(open(opt('--profile', required=True, usage=USAGE))); S, topic = prof['stage5'], prof['topic_key']
     L, stop = [], lambda why: (print('\n'.join(L + [f'STOP: {why}'])), sys.exit(2))
+    if os.environ.get('CLAUDE_CODE_ENTRYPOINT') == 'claude-desktop':   # ruling 2026-12-03: the desk runs in a terminal
+        stop(f"this is a desktop-app session; the desk runs in a terminal. Print its two start lines with:\n"
+             f"  python3 -I scripts/stage5/desk.py slim --profile {opt('--profile')} --queue <STATE-QUEUE-{topic}.md> --next <NEXT.md>")
     rc, _ = sh('git fetch -q origin', ROOT)
     if rc: stop('git fetch failed')
     behind, dirty = int(sh('git rev-list --count HEAD..origin/master', ROOT)[1] or 0), bool(sh('git status --porcelain', ROOT)[1])
@@ -292,14 +299,16 @@ def slim():
     if rc: raise SystemExit('not inside a git checkout')
     repo = os.path.dirname(main.strip()); name = opt('--name') or f"desk-{prof['topic_key']}-{sh('date +%m%d-%H%M')[1]}"
     wt = os.path.join(os.path.dirname(repo), '_worktrees', os.path.basename(repo), name)
-    tools = 'Bash,Read,Write,Edit,AskUserQuestion'   # a session with these starts at 6,470 tokens (measured 2026-11-21)
+    tools = 'Bash,Read,Write,Edit,AskUserQuestion'   # with the flags below it starts at about 9,000 tokens (measured 2026-12-03)
+    guard = json.dumps({'hooks': {'PostToolUse': [{'matcher': '*', 'hooks': [{'type': 'command',
+             'command': f'python3 -I {wt}/backend/scripts/research-cost/context_cap_hook.py'}]}]}}, separators=(',', ':'))
     first = (f"You are the desk for Stage 5 of the topic {prof['topic_key']}. Read {nxt} and do what it says. The topic profile is {pfile} "
              f"and the queue is {queue}. This is a terminal session with no pull-request tools: use `gh` when the runner says to open one.")
     print('\n'.join([
         '# The desk, from a terminal (run both lines yourself; answer the desk\'s questions in that terminal):',
         f'git -C {repo} fetch -q origin && git -C {repo} worktree add -b {name} {wt} origin/master',
         f"cd {wt} && claude --model opus --tools {tools} --allowedTools {tools} --permission-mode acceptEdits --strict-mcp-config "
-        f"--safe-mode --disable-slash-commands --add-dir {os.path.dirname(prof['research'].rstrip('/'))} {json.dumps(first)}",
+        f"--setting-sources '' --settings {shlex.quote(guard)} --disable-slash-commands --add-dir {os.path.dirname(prof['research'].rstrip('/'))} {json.dumps(first)}",
         f'# Add your standing yes, or leave to open a pull request, to that first message in your own words if you mean to give them.',
         f'# When the pull request has merged: git -C {repo} worktree remove {wt}']))
 

@@ -185,6 +185,17 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
 
 ## Process rulings
 
+### Stage 5 runs only as slim sessions
+- **Ruling:** every Stage 5 run (Sessions A and B, federal, re-code rounds, finishes) runs as `leg.py` slim sessions;
+  a desktop-app session never runs `run_setup.py`, `run_state.py` or `run_recipe.py`. The desk runs in a terminal,
+  started from the lines `desk.py slim` prints, with the size guard (`research-cost/context_cap_hook.py`: warn at
+  150,000 tokens, end the turn at 200,000) wired by `--settings` on that line only, never `.claude/settings.json`.
+  The app stays the place for tool fixes and reviews. Replaces "may run as slim sessions" (runner, 2026-11-13); takes
+  effect once the two pilot faults are fixed (a leg's own state branch; `close_state.py` reading `leg-A.json`).
+- **Date and source:** 2026-12-03, Chris Andrews, on
+  `docs/superpowers/specs/2026-12-03-stage5-token-cost-design.md` §9 (a desktop step cost about three slim steps).
+- **Scope:** Stage 5, every topic.
+
 ### Revisions are applied without expert review
 - **Ruling:** T4 (blind operator labels) is replaced by the adversarial check. Revisions are applied once every
   dispute is ruled; every seated row that rests on a bill or ordinance is queued for future expert review in
