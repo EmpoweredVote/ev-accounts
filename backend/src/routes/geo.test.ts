@@ -3,6 +3,7 @@ import express from 'express';
 import request from 'supertest';
 import geoRouter from './geo.js';
 import { resetGeoDatabaseForTests } from '../lib/geoIp.js';
+import { pendingReachForTests, resetReachForTests } from '../lib/reachCounter.js';
 
 const RECORD = {
   city: { names: { en: 'Bloomington' } },
@@ -18,7 +19,7 @@ function appWithIp(ip: string) {
   return { app, ip };
 }
 
-afterEach(() => resetGeoDatabaseForTests());
+afterEach(() => { resetGeoDatabaseForTests(); resetReachForTests(); });
 
 describe('GET /api/geo', () => {
   it('returns only country, region and city for the caller', async () => {
@@ -35,5 +36,15 @@ describe('GET /api/geo', () => {
     const { app, ip } = appWithIp('129.79.1.1');
     const res = await request(app).get('/api/geo').set('X-Forwarded-For', ip);
     expect(res.body).toEqual({ country: null, region: null, city: null });
+  });
+
+  it('adds one to the reach total for a browser, and none for a bot', async () => {
+    resetGeoDatabaseForTests({ get: () => RECORD });
+    const { app, ip } = appWithIp('129.79.1.1');
+    await request(app).get('/api/geo').set('X-Forwarded-For', ip).set('User-Agent', 'Mozilla/5.0 (Macintosh)');
+    await request(app).get('/api/geo').set('X-Forwarded-For', ip).set('User-Agent', 'Googlebot/2.1');
+    const pending = pendingReachForTests();
+    expect(Object.values(pending)).toEqual([1]);
+    expect(Object.keys(pending)[0]).toMatch(/^\d{4}-\d{2}-\d{2}\|US\|Indiana\|Bloomington$/);
   });
 });
