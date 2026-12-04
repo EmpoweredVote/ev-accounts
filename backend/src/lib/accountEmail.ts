@@ -99,3 +99,15 @@ export async function findAccountIdByEmail(email: string): Promise<string | null
     return null;
   }
 }
+
+/**
+ * For admin search: the account with this REAL address, and the address Supabase holds for it (for a new sign-up,
+ * its placeholder). Searching the admin list by that stored address finds the account with the list's own filters.
+ * Returns null when WorkOS has nobody with that address or Supabase has no address for the id.
+ */
+export async function findStoredAccountByEmail(email: string): Promise<{ id: string; storedEmail: string } | null> {
+  const id = await findAccountIdByEmail(email);
+  if (!id) return null;
+  const storedEmail = await getSupabaseEmailById(id);
+  return storedEmail ? { id, storedEmail } : null;
+}
