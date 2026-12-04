@@ -1,6 +1,8 @@
 import { describe, it, expect, vi } from 'vitest';
 
 const rpc = vi.hoisted(() => vi.fn());
+// The email helper loads env.js; admin code now uses it for real addresses (R4).
+vi.mock('./accountEmail.js', () => ({ withShownEmails: async (r: unknown[]) => r }));
 vi.mock('./supabase.js', () => ({ adminRpc: rpc, supabaseAdmin: {} }));
 vi.mock('./db.js', () => ({ pool: { query: vi.fn() } }));
 

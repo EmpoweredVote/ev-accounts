@@ -8,8 +8,13 @@ import request from 'supertest';
 // in transitively and — without these mocks — supabase.js's env.js validation calls
 // process.exit(1) in a test environment with no real Supabase/DB env vars configured.
 // Mocking db.js/supabase.js here follows the essentialsService.test.ts convention.
+// The email helper loads env.js; admin code now uses it for real addresses (R4).
+vi.mock('../lib/accountEmail.js', () => ({ withShownEmails: async (r: unknown[]) => r, resolveShownEmail: async () => '', findAccountIdByEmail: async () => null, getAccountEmail: async () => null }));
 vi.mock('../lib/db.js', () => ({ pool: { query: vi.fn() } }));
 vi.mock('../lib/supabase.js', () => ({ supabaseAdmin: {}, adminRpc: vi.fn() }));
+// The promote route's sign-up-redesign branch (admin.promoteInvite.test.ts) imports these; both load env.js.
+vi.mock('../lib/signupRedesign.js', () => ({ isSignupRedesignEnabled: () => false }));
+vi.mock('../lib/connectInvite.js', () => ({ inviteToConnect: vi.fn() }));
 
 vi.mock('../middleware/auth.js', () => ({
   requireAuth: (_req: unknown, _res: unknown, next: () => void) => next(),

@@ -4,7 +4,7 @@ const h = vi.hoisted(() => ({ env: { WORKOS_API_KEY: 'sk_test' } as Record<strin
 vi.mock('./env.js', () => ({ env: h.env }));
 vi.mock('./authService.js', () => ({ getSupabaseEmailById: h.getEmail }));
 
-import { resolveShownEmail, isPlaceholderEmail, getAccountEmail, getWorkosEmail } from './accountEmail.js';
+import { resolveShownEmail, isPlaceholderEmail, getAccountEmail, getWorkosEmail, withShownEmails, findAccountIdByEmail } from './accountEmail.js';
 
 beforeEach(() => { vi.clearAllMocks(); h.env.WORKOS_API_KEY = 'sk_test'; });
 
@@ -65,5 +65,42 @@ describe('getAccountEmail', () => {
     expect(await getAccountEmail('u1')).toBe('s@example.org');
     h.getEmail.mockResolvedValue('abc@signup-placeholder.invalid');
     expect(await getAccountEmail('u1')).toBeNull();
+  });
+});
+
+describe('withShownEmails: lists show the real address, never a placeholder', () => {
+  it('replaces placeholder emails from WorkOS by row id, leaves real ones, and never calls WorkOS for them', async () => {
+    const fetchMock = vi.fn(async (url: string) =>
+      url.endsWith('/external_id/new-1')
+        ? new Response(JSON.stringify({ email: 'real.new@example.org' }), { status: 200 })
+        : new Response('{}', { status: 404 }));
+    vi.stubGlobal('fetch', fetchMock);
+    const rows = await withShownEmails([
+      { id: 'old-1', email: 'old@example.org', tier: 'inform' },
+      { id: 'new-1', email: 'a1b2@signup-placeholder.invalid', tier: 'inform' },
+      { id: 'new-2', email: 'c3d4@signup-placeholder.invalid', tier: 'inform' },
+    ]);
+    expect(rows.map((r) => r.email)).toEqual(['old@example.org', 'real.new@example.org', '']);
+    expect(rows[0]!.tier).toBe('inform');
+    expect(fetchMock).toHaveBeenCalledTimes(2);
+    expect(JSON.stringify(rows)).not.toContain('signup-placeholder');
+  });
+  it('a custom id key works (user_id rows)', async () => {
+    vi.stubGlobal('fetch', vi.fn(async () => new Response(JSON.stringify({ email: 'r@example.org' }), { status: 200 })));
+    const rows = await withShownEmails([{ user_id: 'u9', email: 'x@signup-placeholder.invalid' }], 'user_id');
+    expect(rows[0]!.email).toBe('r@example.org');
+  });
+});
+
+describe('findAccountIdByEmail: a new account is found by its REAL address', () => {
+  it('asks WorkOS with its documented email filter and returns the external id', async () => {
+    const fetchMock = vi.fn(async (_url: string) => new Response(JSON.stringify({ data: [{ email: 'real@example.org', external_id: 'u-new' }] }), { status: 200 }));
+    vi.stubGlobal('fetch', fetchMock);
+    expect(await findAccountIdByEmail('Real@Example.org')).toBe('u-new');
+    expect(String(vi.mocked(fetchMock).mock.calls[0]![0])).toBe('https://api.workos.com/user_management/users?email=real%40example.org');
+  });
+  it('a WorkOS user whose email does not match exactly is not accepted', async () => {
+    vi.stubGlobal('fetch', vi.fn(async () => new Response(JSON.stringify({ data: [{ email: 'someone@else.org', external_id: 'u-x' }] }), { status: 200 })));
+    expect(await findAccountIdByEmail('real@example.org')).toBeNull();
   });
 });

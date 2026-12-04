@@ -1,7 +1,7 @@
 /** Calls to the redesigned sign-up routes (backend/src/routes/signupRedesign.ts). */
 const API_BASE = import.meta.env.VITE_API_URL ? `${import.meta.env.VITE_API_URL}/api` : '/api';
 
-export type CodeStatus = 'ok' | 'not_found' | 'used' | 'expired' | 'own_code';
+export type CodeStatus = 'ok' | 'not_found' | 'used' | 'expired' | 'own_code' | 'reserved';
 export type NameStatus = 'available' | 'taken' | 'blocked' | 'bad_shape';
 
 export class SignupApiError extends Error {

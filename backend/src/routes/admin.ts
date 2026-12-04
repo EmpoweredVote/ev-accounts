@@ -12,6 +12,8 @@
  */
 
 import { Router } from 'express';
+import { isSignupRedesignEnabled } from '../lib/signupRedesign.js';
+import { inviteToConnect } from '../lib/connectInvite.js';
 import { z } from 'zod';
 import { requireAuth } from '../middleware/auth.js';
 import { requireAdmin } from '../middleware/requireAdmin.js';
@@ -466,6 +468,20 @@ router.post('/accounts/:userId/promote', async (req, res) => {
     }
 
     const adminId = actorId(req);
+
+    // Sign-up redesign ON: a Connect account needs a public name and a sealed name and address that only the member
+    // can give, so the admin sends a Connect invite locked to this account (CA_0460) and the member finishes it.
+    // The old direct promotion below would create a Connect profile with neither.
+    if (isSignupRedesignEnabled()) {
+      const r = await inviteToConnect(adminId, userId);
+      await logAdminAction(adminId, 'invite_to_connect', userId, {
+        note: parsed.data.note ?? null,
+        email_sent: r.emailSent,
+        reused: r.reused,
+      });
+      res.json({ ok: true, status: 'invited', email_sent: r.emailSent, expires_at: r.expiresAt, reused: r.reused });
+      return;
+    }
 
     // Resolve admin email server-side via supabaseAdmin.auth.admin.getUserById
     // (delegated to adminService to avoid supabaseAdmin in routes — architecture rule).

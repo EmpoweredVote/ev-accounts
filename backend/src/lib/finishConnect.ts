@@ -18,7 +18,7 @@ import { applyConnectLocation } from './connectLocation.js';
 import { sendWelcomeEmail } from './welcomeEmail.js';
 
 export type FinishErrorCode =
-  | 'CODE_NOT_FOUND' | 'CODE_USED' | 'CODE_EXPIRED' | 'OWN_CODE'
+  | 'CODE_NOT_FOUND' | 'CODE_USED' | 'CODE_EXPIRED' | 'OWN_CODE' | 'CODE_RESERVED'
   | 'NAME_TAKEN' | 'NAME_BLOCKED' | 'BAD_SHAPE'
   | 'ADDRESS_NOT_FOUND' | 'PO_BOX_REJECTED' | 'GEOCODER_UNAVAILABLE'
   | 'ALREADY_CONNECT' | 'VAULT_FAILED' | 'SAVE_FAILED';
@@ -37,7 +37,7 @@ export interface FinishInput {
 }
 
 const DB_ERRORS: FinishErrorCode[] = [
-  'CODE_NOT_FOUND', 'CODE_USED', 'CODE_EXPIRED', 'OWN_CODE', 'ALREADY_CONNECT', 'NAME_TAKEN', 'BAD_SHAPE', 'VAULT_FAILED',
+  'CODE_NOT_FOUND', 'CODE_USED', 'CODE_EXPIRED', 'OWN_CODE', 'CODE_RESERVED', 'ALREADY_CONNECT', 'NAME_TAKEN', 'BAD_SHAPE', 'VAULT_FAILED',
 ];
 
 export async function finishConnect(input: FinishInput): Promise<FinishResult> {

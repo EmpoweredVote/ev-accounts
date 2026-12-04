@@ -1,3 +1,4 @@
+import { resolveShownEmail, findAccountIdByEmail } from '../../lib/accountEmail.js';
 import { Router, Request, Response } from 'express';
 import { requireAuth, requireAdmin, requireSuperAdmin } from '../middleware/auth.js';
 import { supabaseAdmin } from '../config/supabase.js';
@@ -2175,9 +2176,11 @@ router.get('/admins', requireSuperAdmin, async (req: Request, res: Response) => 
     const enriched = await Promise.all(
       (data ?? []).map(async (row) => {
         const { data: userData } = await supabaseAdmin.auth.admin.getUserById(row.user_id);
+        // A new sign-up keeps a placeholder in Supabase: show the real address from WorkOS (R4).
+        const shown = await resolveShownEmail(row.user_id, userData?.user?.email);
         return {
           userId: row.user_id,
-          email: userData?.user?.email ?? '(unknown)',
+          email: shown || '(unknown)',
           superAdmin: row.super_admin,
           createdAt: row.created_at,
         };
@@ -2207,18 +2210,20 @@ router.post('/admins', requireSuperAdmin, async (req: Request, res: Response) =>
     const { data: listData, error: listError } = await supabaseAdmin.auth.admin.listUsers();
     if (listError) throw listError;
 
-    const user = listData.users.find((u) => u.email === email);
-    if (!user) {
+    // Old accounts carry their real address in Supabase; a new sign-up keeps only a placeholder there, so it is
+    // found by its real address in WorkOS (R4).
+    const userId = listData.users.find((u) => u.email === email)?.id ?? (await findAccountIdByEmail(email));
+    if (!userId) {
       return res.status(404).json({ error: `No user found with email: ${email}` });
     }
 
     const { error } = await supabaseAdmin
       .from('admin_users')
-      .upsert({ user_id: user.id, super_admin: superAdmin }, { onConflict: 'user_id' });
+      .upsert({ user_id: userId, super_admin: superAdmin }, { onConflict: 'user_id' });
 
     if (error) throw error;
 
-    return res.status(201).json({ userId: user.id, email, superAdmin });
+    return res.status(201).json({ userId, email, superAdmin });
   } catch (error: any) {
     console.error('Failed to add admin:', error);
     return res.status(500).json({ error: 'Failed to add admin' });

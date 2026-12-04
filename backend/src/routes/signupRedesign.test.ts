@@ -142,7 +142,7 @@ describe('POST /finish', () => {
     });
   });
   it.each([
-    ['CODE_NOT_FOUND', 404], ['CODE_USED', 409], ['CODE_EXPIRED', 410], ['OWN_CODE', 403], ['NAME_BLOCKED', 422],
+    ['CODE_NOT_FOUND', 404], ['CODE_USED', 409], ['CODE_EXPIRED', 410], ['OWN_CODE', 403], ['CODE_RESERVED', 403], ['NAME_BLOCKED', 422],
     ['BAD_SHAPE', 422], ['ADDRESS_NOT_FOUND', 422], ['PO_BOX_REJECTED', 422], ['GEOCODER_UNAVAILABLE', 503],
     ['VAULT_FAILED', 500], ['SAVE_FAILED', 500], ['ALREADY_CONNECT', 409],
   ])('%s -> %i', async (code, status) => {

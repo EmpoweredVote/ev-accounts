@@ -201,6 +201,7 @@ export default function ConnectFlow() {
       else if (c === 'CODE_NOT_FOUND') { setRaceError('other'); setRaceMsg(COPY.code.errors.not_found); }
       else if (c === 'CODE_EXPIRED') { setRaceError('other'); setRaceMsg(COPY.code.errors.expired); }
       else if (c === 'OWN_CODE') { setRaceError('other'); setRaceMsg(COPY.code.errors.own_code); }
+      else if (c === 'CODE_RESERVED') { setRaceError('other'); setRaceMsg(COPY.code.errors.reserved); }
       else if (c === 'ADDRESS_NOT_FOUND' || c === 'PO_BOX_REJECTED' || c === 'GEOCODER_UNAVAILABLE') {
         setScreen('who');
         setWhoError((COPY.who.errors as Record<string, string>)[c] ?? null);
@@ -217,7 +218,7 @@ export default function ConnectFlow() {
   let body: React.ReactNode;
 
   if (screen === 'code') {
-    const err = ['not_found', 'used', 'expired', 'own_code', 'rate', 'down'].includes(codeState) ? codeErrorText(codeState as never) : null;
+    const err = ['not_found', 'used', 'expired', 'own_code', 'reserved', 'rate', 'down'].includes(codeState) ? codeErrorText(codeState as never) : null;
     body = (
       <div className="space-y-5">
         <StepHeading heading={COPY.code.heading} step={step} />
@@ -234,6 +235,9 @@ export default function ConnectFlow() {
               className={`${INPUT_CLASS} text-center tracking-widest uppercase`} />
             {codeState === 'accepted' && <p role="status" className="mt-1.5 text-sm text-green-700 dark:text-green-400">{COPY.code.accepted}</p>}
             {err && <div className="mt-1.5"><ErrorText id="su-invite-err">{err}</ErrorText></div>}
+            {codeState === 'reserved' && !isAuthenticated && (
+              <p className="mt-1.5 text-sm"><a href={signInHref} className="text-ev-teal dark:text-ev-teal-light underline">{COPY.code.reservedSignIn}</a></p>
+            )}
           </div>
           <button type="submit" disabled={codeState === 'checking'} className={BUTTON_CLASS}>
             {codeState === 'checking' ? 'Checking…' : 'Continue'}
