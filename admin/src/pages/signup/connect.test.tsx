@@ -189,6 +189,8 @@ describe('the upgrade path: code -> who -> name -> done (D34)', () => {
     await toWho(m);
     expect(headingText(m)).toBe('Who you are, kept sealed');
     expect(text(m)).toContain('Step 2 of 3');
+    expect(text(m)).not.toContain('Email verified.');
+    expect(button(m, 'Back')).not.toBeNull();
     expect(text(m)).toContain('We never sell your name or address.');
     // each "why we ask" line is plain text tied to its field
     expect(byId(m, 'su-legal')!.getAttribute('aria-describedby')).toBe('su-legal-why');
@@ -357,7 +359,7 @@ describe('failures keep nothing (D24) and keep what was typed', () => {
 });
 
 describe('the new Connect sign-up: five steps (D19)', () => {
-  it('code -> email and password -> email code -> verified notice -> who -> name -> done, "Step N of 5"', async () => {
+  it('code -> email and password -> email code -> who (no extra Continue) -> name -> done, "Step N of 5"', async () => {
     const m = await mount(routes, '/signup/connect');
     expect(text(m)).toContain('Step 1 of 5');
     await enterCode(m);
@@ -372,10 +374,14 @@ describe('the new Connect sign-up: five steps (D19)', () => {
     await type(byId(m, 'su-code'), '123456');
     await submit(form(m));
     await flush();
-    expect(text(m)).toContain(COPY.verify.verifiedNotice);
-    expect(text(m)).toContain('Step 3 of 5');
-    await click(button(m, 'Continue'));
+    // straight to name and address: the verified notice is a status line on that screen, no Continue in between
+    expect(headingText(m)).toBe('Who you are, kept sealed');
     expect(text(m)).toContain('Step 4 of 5');
+    expect(COPY.verify.verifiedNotice).toBe('Email verified. Your account is saved, so if you stop now you can finish later with the same invite code.');
+    const status = [...m.container.querySelectorAll('[role="status"]')].map((e) => e.textContent);
+    expect(status).toContain(COPY.verify.verifiedNotice);
+    // the account exists and the email is verified: nothing to go back to
+    expect(button(m, 'Back')).toBeNull();
     await fillWho(m);
     expect(text(m)).toContain('Step 5 of 5');
     await submit(form(m)); await flush();
@@ -386,6 +392,24 @@ describe('the new Connect sign-up: five steps (D19)', () => {
     // (markWorkosSession). Nothing the person typed (name, address, code, password) is stored.
     expect(setItem.mock.calls.filter(([k]: unknown[]) => k !== 'ev_auth_provider')).toEqual([]);
     expect(JSON.stringify(setItem.mock.calls)).not.toMatch(/Lovelace|Main St|ABCD|Str0ng/);
+  });
+
+  it('the verified line does not come back after Back from the public-name screen', async () => {
+    const m = await mount(routes, '/signup/connect');
+    await enterCode(m);
+    await type(byId(m, 'su-email'), 'ada@example.org');
+    await type(byId(m, 'su-password'), 'Str0ng!passw0rd');
+    await type(byId(m, 'su-confirm'), 'Str0ng!passw0rd');
+    await submit(form(m));
+    await type(byId(m, 'su-code'), '123456');
+    await submit(form(m));
+    await flush();
+    expect(text(m)).toContain('Email verified.');
+    await fillWho(m);
+    expect(headingText(m)).toBe('Choose your public name');
+    await click(button(m, 'Back'));
+    expect(headingText(m)).toBe('Who you are, kept sealed');
+    expect(text(m)).not.toContain('Email verified.');
   });
 
   it('Back keeps what was typed (page memory only)', async () => {

@@ -21,7 +21,7 @@ export const COPY = {
   },
   verify: {
     heading: 'Check your email',
-    verifiedNotice: 'Email verified. One more step: tell us who you are. Your account is saved, so if you stop now you can finish later with the same invite code.',
+    verifiedNotice: 'Email verified. Your account is saved, so if you stop now you can finish later with the same invite code.',
   },
   code: {
     heading: 'Join Empowered Vote Connect',

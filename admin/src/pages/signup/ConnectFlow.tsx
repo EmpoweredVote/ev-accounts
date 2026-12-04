@@ -13,14 +13,14 @@ import VerifyStep from './VerifyStep';
 import { COPY } from './copy';
 import { BUTTON_CLASS, ErrorBox, ErrorText, Help, INPUT_CLASS, Label, LINK_CLASS, StepHeading } from './ui';
 
-type Screen = 'code' | 'account' | 'verify' | 'verified' | 'who' | 'name' | 'done';
+type Screen = 'code' | 'account' | 'verify' | 'who' | 'name' | 'done';
 export type Variant = 'new' | 'upgrade';
 
 /** The three step counters: new Connect sign-up 5, upgrade 3 (Inform sign-up is 2, in InformFlow). */
 export function stepFor(variant: Variant, screen: Screen): { n: number; total: number } | undefined {
   if (screen === 'done') return undefined;
   const upgrade: Partial<Record<Screen, number>> = { code: 1, who: 2, name: 3 };
-  const fresh: Partial<Record<Screen, number>> = { code: 1, account: 2, verify: 3, verified: 3, who: 4, name: 5 };
+  const fresh: Partial<Record<Screen, number>> = { code: 1, account: 2, verify: 3, who: 4, name: 5 };
   const n = (variant === 'upgrade' ? upgrade : fresh)[screen];
   return n ? { n, total: variant === 'upgrade' ? 3 : 5 } : undefined;
 }
@@ -63,6 +63,8 @@ export default function ConnectFlow() {
   const [raceError, setRaceError] = useState<'used' | 'other' | null>(null);
   const [raceMsg, setRaceMsg] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
+  // True only between the email code and leaving name-and-address: the "Email verified" line shows once.
+  const [justVerified, setJustVerified] = useState(false);
   const [result, setResult] = useState<{ displayName: string; city: string; state: string; matched: boolean; emailSent: boolean } | null>(null);
 
   const arrivedWithCode = useRef(Boolean(peekCapturedCode()));
@@ -122,7 +124,8 @@ export default function ConnectFlow() {
 
   async function onVerified(token: string) {
     await hydrateAccount(token, creds?.email ?? '');
-    setScreen('verified');
+    setJustVerified(true);
+    setScreen('who');
   }
 
   // --- screen 4: address check -------------------------------------------------
@@ -151,6 +154,7 @@ export default function ConnectFlow() {
 
   // --- screen 5: public name ---------------------------------------------------
   async function openNameScreen() {
+    setJustVerified(false);
     setScreen('name');
     if (!name && accessToken) await suggest();
   }
@@ -258,18 +262,11 @@ export default function ConnectFlow() {
       <VerifyStep email={creds!.email} password={creds!.password} step={step!} onVerified={(t) => void onVerified(t)}
         onBack={() => setScreen('account')} backLabel="Back to email and password" />
     );
-  } else if (screen === 'verified') {
-    body = (
-      <div className="space-y-5">
-        <StepHeading heading={COPY.verify.heading} step={step} />
-        <p role="status" className="text-sm text-gray-700 dark:text-gray-300">{COPY.verify.verifiedNotice}</p>
-        <button type="button" className={BUTTON_CLASS} onClick={() => setScreen('who')}>Continue</button>
-      </div>
-    );
   } else if (screen === 'who') {
     body = (
       <form onSubmit={onWhoSubmit} className="space-y-5" noValidate>
         <StepHeading heading={COPY.who.heading} step={step} />
+        {justVerified && <p role="status" className="text-xs text-gray-600 dark:text-gray-400">{COPY.verify.verifiedNotice}</p>}
         <div className="space-y-2 text-sm text-gray-600 dark:text-gray-400">
           {COPY.who.vault.map((line) => <p key={line}>{line}</p>)}
         </div>
@@ -296,9 +293,12 @@ export default function ConnectFlow() {
         <button type="submit" disabled={busy || !legalName.trim() || !address.trim()} className={BUTTON_CLASS}>
           {busy ? 'Checking address…' : 'Continue'}
         </button>
-        <p className="text-center">
-          <button type="button" onClick={() => setScreen(variant === 'upgrade' ? 'code' : 'verified')} className="text-xs text-gray-500 dark:text-gray-400 hover:underline">Back</button>
-        </p>
+        {/* Five-step path: the account exists and the email is verified, so there is nothing to go back to. */}
+        {variant === 'upgrade' && (
+          <p className="text-center">
+            <button type="button" onClick={() => setScreen('code')} className="text-xs text-gray-500 dark:text-gray-400 hover:underline">Back</button>
+          </p>
+        )}
       </form>
     );
   } else if (screen === 'name') {
