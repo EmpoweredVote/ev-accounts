@@ -146,7 +146,11 @@ Status: **decided**, **deferred** (who, when), or **blocking**.
      staff; the vote, proposal and speaker-score tables are empty. Staff accounts cannot self-delete.
    - **Also erased:** the WorkOS user (today's admin delete leaves it, so the email stays at WorkOS), and any plain
      90-day rename hold of the member's PRIOR names (moved to scrambled holds).
-   - **Not built.** Build is proposed as a separate step.
+   - **Built in #1785 (merged 2026-12-04).** CA_0462 and CA_0463 applied to prod first. Deletion checks for rows that
+     would block it before anything is erased; staff, admins and blocked accounts are deleted by an administrator.
+     Admin deletions send no email. Follow-ups: Empowered-Listening must show "Deleted member" for a NULL account link;
+     the rename build (Thread 2) must make the delete dialog read the vault name; the privacy page's older "within 30
+     days" line needs a look.
 3. **Staging database: use the LIVE database for launch testing.** Decided, with the note that a staging database is
    needed at some point. Few members today. This changes B1 and B2 (below). It needs Chris's explicit go in the go-live
    phase: Phase 6 made no production writes.
