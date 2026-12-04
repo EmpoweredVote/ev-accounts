@@ -1,6 +1,8 @@
 import { describe, it, expect, vi, beforeEach } from 'vitest';
 
 const h = vi.hoisted(() => ({ rpc: vi.fn(), shown: vi.fn(), byEmail: vi.fn(), sbEmail: vi.fn() }));
+// adminService.deleteAccount goes through accountDeletion.js, which loads env.js; not exercised here.
+vi.mock('./accountDeletion.js', () => ({ deleteAccountCompletely: vi.fn() }));
 vi.mock('./supabase.js', () => ({ adminRpc: h.rpc, supabaseAdmin: {} }));
 vi.mock('./db.js', () => ({ pool: { query: vi.fn() } }));
 vi.mock('./accountEmail.js', () => ({

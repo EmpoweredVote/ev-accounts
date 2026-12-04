@@ -1276,9 +1276,11 @@ router.get('/cron-log', async (req, res) => {
 
 /**
  * DELETE /api/admin/accounts/:userId
- * Hard-deletes a user from auth.users, which cascades to all child records.
+ * Deletes the account completely through lib/accountDeletion.ts: erases the public name, removes the WorkOS user,
+ * hard-deletes auth.users (cascades to all child records), emails a confirmation.
  * Cannot be used to delete your own account (returns 400).
- * Returns 404 if user does not exist.
+ * Returns 404 if user does not exist; 500 { code } naming the failed step otherwise. Running it again finishes a
+ * deletion that failed part-way.
  */
 router.delete('/accounts/:userId', async (req, res) => {
   try {
@@ -1296,7 +1298,13 @@ router.delete('/accounts/:userId', async (req, res) => {
       res.status(404).json({ error: 'User not found' });
       return;
     }
-    console.error('[admin/delete-account] error:', err);
+    // The deletion module has already logged the step and status; never log the error itself (it can carry names).
+    const known = ['ERASE_FAILED', 'WORKOS_FAILED', 'ACCOUNT_DELETE_FAILED'];
+    if (e.code && known.includes(e.code)) {
+      res.status(500).json({ error: 'Account deletion did not finish. Run it again.', code: e.code });
+      return;
+    }
+    console.error('[admin/delete-account] unexpected error', { code: e.code ?? 'unknown' });
     res.status(500).json({ error: 'Internal server error' });
   }
 });

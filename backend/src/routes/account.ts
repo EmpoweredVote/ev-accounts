@@ -11,6 +11,8 @@ import { readStoredJurisdiction, toJurisdictionResponse, locationNeedsConfirmati
 import { saveBasicJurisdiction } from '../lib/basicJurisdictionService.js';
 import { isUserAdmin } from '../lib/adminService.js';
 import { getAccountMe } from '../lib/accountMeService.js';
+import { checkSelfDeletion, deleteAccountCompletely } from '../lib/accountDeletion.js';
+import { evSessionCookieOptions, EV_SESSION_COOKIE, WOS_SESSION_COOKIE } from '../lib/sessionCookies.js';
 
 // All DB reads use requestDb(req.accessToken) — RLS enforced for Supabase
 // sessions; service-role + explicit userId scoping for WorkOS sessions during
@@ -634,6 +636,57 @@ router.post('/set-location', requireAuth, requireInform, async (req, res: Respon
     console.error('[POST /api/account/set-location] saving districts failed');
     res.status(500).json({ code: 'INTERNAL_ERROR', message: 'An unexpected error occurred' });
   }
+});
+
+// ---------------------------------------------------------------------------
+// POST /api/account/me/delete
+// A member deletes their own account, at once (decision 2026-12-04: no grace period).
+// Body: { confirm: string } — their current public name (case and outer spaces ignored), or DELETE (exactly) for
+// an account with no public name.
+// 403 STAFF_ACCOUNT: an account holding any role is removed by an admin, not here.
+// 400 CONFIRM_MISMATCH: the typed confirmation does not match. Nothing is touched.
+// 200 { deleted: true }: name erased, WorkOS user and account deleted; session cookies cleared as on logout.
+// 500 { code }: the step that failed (ERASE_FAILED | WORKOS_FAILED | ACCOUNT_DELETE_FAILED). Trying again finishes it.
+// ---------------------------------------------------------------------------
+
+router.post('/me/delete', requireAuth, async (req, res: Response) => {
+  const authReq = req as AuthenticatedRequest;
+  const confirm = typeof req.body?.confirm === 'string' ? req.body.confirm : '';
+
+  let check: Awaited<ReturnType<typeof checkSelfDeletion>>;
+  try {
+    check = await checkSelfDeletion(authReq.userId, confirm);
+  } catch {
+    console.error('[POST /api/account/me/delete] confirmation check failed');
+    res.status(500).json({ code: 'INTERNAL_ERROR', message: 'An unexpected error occurred' });
+    return;
+  }
+  if (check === 'STAFF_ACCOUNT') {
+    res.status(403).json({ code: 'STAFF_ACCOUNT', message: 'Staff accounts are deleted by an admin.' });
+    return;
+  }
+  if (check === 'CONFIRM_MISMATCH') {
+    res.status(400).json({ code: 'CONFIRM_MISMATCH', message: 'That does not match.' });
+    return;
+  }
+
+  try {
+    await deleteAccountCompletely(authReq.userId);
+  } catch (err) {
+    // The deletion module has logged the step and status. Never log the error: it can carry a name or an address.
+    const code = (err as { code?: string }).code;
+    const known = ['ERASE_FAILED', 'WORKOS_FAILED', 'ACCOUNT_DELETE_FAILED'];
+    res.status(500).json({
+      code: code && known.includes(code) ? code : 'INTERNAL_ERROR',
+      message: 'Your account was not fully deleted. Please try again.',
+    });
+    return;
+  }
+
+  // Same cookies and options as POST /api/auth/logout.
+  res.clearCookie(EV_SESSION_COOKIE, evSessionCookieOptions());
+  res.clearCookie(WOS_SESSION_COOKIE, evSessionCookieOptions());
+  res.status(200).json({ deleted: true });
 });
 
 export default router;

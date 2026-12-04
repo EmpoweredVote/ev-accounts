@@ -1,4 +1,4 @@
--- Run: node scripts/dry-run-migration-chain.mjs migrations/CA_0449*.sql ... CA_0454*.sql --verify scripts/signup-redesign-scenarios/chain-scenario.sql   (from backend/; always rolled back; prints counts, never names)
+-- Run: node scripts/dry-run-migration-chain.mjs migrations/CA_0449*.sql ... CA_0454*.sql CA_0462*.sql --verify scripts/signup-redesign-scenarios/chain-scenario.sql   (from backend/; always rolled back; prints counts, never names)
 -- Phase 6 independent scenario (rolled back). Prints counts only, never a member name or id.
 CREATE FUNCTION pg_temp.expect(p_sql text, p_msg text) RETURNS void LANGUAGE plpgsql AS $f$
 BEGIN
@@ -141,13 +141,24 @@ BEGIN
   IF NOT behavior.name_is_available('Quiet-Maple-12') = false THEN RAISE EXCEPTION 'T10 hold missing'; END IF;
   RAISE NOTICE 'T10 ok: 30-day, holds, moderator, mirror, case-only';
 
-  -- T11 deleting the account: what stays?
+  -- T11 deleting the account (decision 2026-12-04, CA_0462). The app (backend/src/lib/accountDeletion.ts) erases the
+  -- public name with id_vault.erase_account_pseudonym BEFORE it deletes the account: the vault link that finds the
+  -- name cascades away with the account row. So the pseudonym row does NOT keep the name: it is gone, and the name
+  -- stays held (as a hash) for 90 days. Needs CA_0462 in the chain (list it after CA_0454).
+  IF NOT id_vault.erase_account_pseudonym(u2) THEN RAISE EXCEPTION 'T11 erase found no name for the account'; END IF;
+  IF id_vault.erase_account_pseudonym(u2) THEN RAISE EXCEPTION 'T11 second erase should find nothing'; END IF;
+  SELECT count(*) INTO v_n FROM behavior.pseudonyms WHERE lower(display_name)='mod-name-33';
+  IF v_n <> 0 THEN RAISE EXCEPTION 'T11 pseudonym rows still holding the name=% (want 0)', v_n; END IF;
+  IF behavior.name_is_available('Mod-Name-33') THEN RAISE EXCEPTION 'T11 erased name is not held'; END IF;
+  -- The account delete itself can still be blocked by a foreign key this scenario does not set up; report it, as before.
   BEGIN
     DELETE FROM public.users WHERE id = u2;
-    SELECT count(*) INTO v_n FROM behavior.pseudonyms WHERE lower(display_name)='mod-name-33';
-    RAISE NOTICE 'T11 after account delete: pseudonym rows holding the name=%; link rows for account=%; name_is_available=%',
-      v_n, (SELECT count(*) FROM id_vault.pseudonym_links WHERE account_id=u2), behavior.name_is_available('Mod-Name-33');
-  EXCEPTION WHEN OTHERS THEN RAISE NOTICE 'T11 delete blocked/failed: % (sqlstate %)', SQLERRM, SQLSTATE; END;
+    IF (SELECT count(*) FROM id_vault.pseudonym_links WHERE account_id=u2) <> 0 THEN RAISE EXCEPTION 'T11 link row survived'; END IF;
+    RAISE NOTICE 'T11 ok: name erased before account delete, row and link gone, name held';
+  EXCEPTION WHEN OTHERS THEN
+    IF SQLERRM LIKE 'T11 %' THEN RAISE; END IF;
+    RAISE NOTICE 'T11 name erased and held; account delete blocked/failed: % (sqlstate %)', SQLERRM, SQLSTATE;
+  END;
 
   -- T12 check_invite_code
   IF connect.check_invite_code('test-0005') <> 'ok' OR connect.check_invite_code('TEST-0001') <> 'used' OR connect.check_invite_code('ZZZZ-9999') <> 'not_found' THEN RAISE EXCEPTION 'T12'; END IF;
