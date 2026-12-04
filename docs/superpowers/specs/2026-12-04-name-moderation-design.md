@@ -25,7 +25,7 @@ users records.
 **Goals**
 1. A member can change their public name from the profile page, under the same rules as sign-up, once per 30 days.
 2. A staff admin can rename any member, with a required reason, and see the member's past names.
-3. Any signed-in member can report a name from where they see it in Focused Communities and Civic Spaces.
+3. Any Connect member can report a name from where they see it in Focused Communities and Civic Spaces.
 4. A "renamed recently" tag shows for 30 days after any change, in Focused Communities, Civic Spaces and on the
    profile page.
 5. After a rename, **every** place shows the new name, including old posts (D16), so a name that gave too much
@@ -143,8 +143,8 @@ All name checks reuse `pseudonymRules.ts` and `pseudonymService.ts` (shape, bloc
   1–500 characters. `by = 'moderator'`; ignores the 30-day limit; same name checks.
 - **`GET /api/admin/accounts/:userId/name-history`** (`requireAdmin`): rows of `behavior.pseudonym_history`
   (old, new, when, chosen/generated, member/moderator, reason). Staff only (D17).
-- **`POST /api/name-reports`** (`requireAuth` only — any signed-in account, Connect or not, since non-Connect
-  members read Civic Spaces too; *my call, from the builder check*). Body `{ source, id }`. The server finds the author
+- **`POST /api/name-reports`** (`requireAuth`, `requireConnected`): **Connect members only**, so every reporter is
+  someone we have verified (Chris, 2026-12-04). Body `{ source, id }`. The server finds the author
   from the content (never trusts a client-sent account id), refuses a report of oneself, inserts with
   `ON CONFLICT DO NOTHING`, and answers 200 either way (a repeat looks the same as a first report). Rate limit per
   reporter (e.g. 20/day) using the existing limiter pattern.
@@ -167,7 +167,7 @@ small size, no colour, no badge shape.
   *"This member changed their public name in the last 30 days."* Never the old name.
 - **Flag**: a small outline flag icon, muted until hover/focus, placed with the item's other small controls (not
   beside the name). Tap → one short confirm *"Report this name to our staff?"* [Report] [Cancel] → a quiet
-  "Reported" note. Accessible label "Report this name". Not shown on your own content or when signed out.
+  "Reported" note. Accessible label "Report this name". Shown only to Connect members; not on your own content.
 
 **Profile page (`admin/src/pages/ProfilePage.tsx`)**
 ```
@@ -219,7 +219,8 @@ cleanup recipe in the go-live run log.
 - Report route: author resolved from content; self-report refused; duplicate is a silent 200 with no second row;
   alert batching; the email body contains no name.
 - Payloads: `authorRenamedRecently` true at 29 days, false at 31; hidden content carries no name.
-- Front ends: tag renders only when flagged; flag hidden on own content and signed out.
+- Front ends: tag renders only when flagged; flag hidden on own content, when signed out, and for non-Connect
+  accounts. Report route: a non-Connect account is refused.
 
 ## 6. Left to the builder
 
