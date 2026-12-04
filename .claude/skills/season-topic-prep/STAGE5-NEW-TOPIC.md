@@ -9,7 +9,7 @@ Read this when `next_step.py` prints "Stage 5 set-up". It replaces working the s
 1. From your own worktree's `backend/`: `python3 -I scripts/stage5/stage5_init.py --topic <key>`. It writes, each
    only if missing, into `<research>/s3-prep-<key>/stage5/`: `roster.tsv`, `coder-config.json` (the draft season's
    pinned question and rungs), `coder-rulings.md` (the standing rules only), `topic-profile.json` (no skip rule, no
-   record script, `sides` null, search and triage lines marked DRAFT) and `STATE-QUEUE.md`. It never overwrites.
+   record script, `sides` null, search and triage lines marked DRAFT) and `STATE-QUEUE.md`, linked from `process-efficiency-2026-11/STATE-QUEUE-<key>.md` (where `NEXT.md` reads it). It never overwrites.
 2. Replace every `DRAFT` line in the profile, reading only the ladder (`coder-config.json`), the topic's Season annex
    and its entries under RULINGS.md "Topic-scoped readings":
    - `search.subjects`: one plain line per thing a searcher should look for, plus one line for related things to save
