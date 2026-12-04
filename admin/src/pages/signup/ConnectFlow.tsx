@@ -11,16 +11,17 @@ import { useAuthStore } from '../../store/authStore';
 import AccountStep, { type AccountStepResult } from './AccountStep';
 import VerifyStep from './VerifyStep';
 import { COPY } from './copy';
+import { Icon, ICON, TwoOfFour } from './icons';
 import { BUTTON_CLASS, ErrorBox, ErrorText, Help, INPUT_CLASS, Label, LINK_CLASS, StepHeading } from './ui';
 
-type Screen = 'code' | 'account' | 'verify' | 'verified' | 'who' | 'name' | 'done';
+type Screen = 'code' | 'account' | 'verify' | 'who' | 'name' | 'done';
 export type Variant = 'new' | 'upgrade';
 
 /** The three step counters: new Connect sign-up 5, upgrade 3 (Inform sign-up is 2, in InformFlow). */
 export function stepFor(variant: Variant, screen: Screen): { n: number; total: number } | undefined {
   if (screen === 'done') return undefined;
   const upgrade: Partial<Record<Screen, number>> = { code: 1, who: 2, name: 3 };
-  const fresh: Partial<Record<Screen, number>> = { code: 1, account: 2, verify: 3, verified: 3, who: 4, name: 5 };
+  const fresh: Partial<Record<Screen, number>> = { code: 1, account: 2, verify: 3, who: 4, name: 5 };
   const n = (variant === 'upgrade' ? upgrade : fresh)[screen];
   return n ? { n, total: variant === 'upgrade' ? 3 : 5 } : undefined;
 }
@@ -63,6 +64,8 @@ export default function ConnectFlow() {
   const [raceError, setRaceError] = useState<'used' | 'other' | null>(null);
   const [raceMsg, setRaceMsg] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
+  // True only between the email code and leaving name-and-address: the "Email verified" line shows once.
+  const [justVerified, setJustVerified] = useState(false);
   const [result, setResult] = useState<{ displayName: string; city: string; state: string; matched: boolean; emailSent: boolean } | null>(null);
 
   const arrivedWithCode = useRef(Boolean(peekCapturedCode()));
@@ -122,7 +125,8 @@ export default function ConnectFlow() {
 
   async function onVerified(token: string) {
     await hydrateAccount(token, creds?.email ?? '');
-    setScreen('verified');
+    setJustVerified(true);
+    setScreen('who');
   }
 
   // --- screen 4: address check -------------------------------------------------
@@ -151,6 +155,7 @@ export default function ConnectFlow() {
 
   // --- screen 5: public name ---------------------------------------------------
   async function openNameScreen() {
+    setJustVerified(false);
     setScreen('name');
     if (!name && accessToken) await suggest();
   }
@@ -262,47 +267,71 @@ export default function ConnectFlow() {
       <VerifyStep email={creds!.email} password={creds!.password} step={step!} onVerified={(t) => void onVerified(t)}
         onBack={() => setScreen('account')} backLabel="Back to email and password" />
     );
-  } else if (screen === 'verified') {
-    body = (
-      <div className="space-y-5">
-        <StepHeading heading={COPY.verify.heading} step={step} />
-        <p role="status" className="text-sm text-gray-700 dark:text-gray-300">{COPY.verify.verifiedNotice}</p>
-        <button type="button" className={BUTTON_CLASS} onClick={() => setScreen('who')}>Continue</button>
-      </div>
-    );
   } else if (screen === 'who') {
+    // Design (sign-up polish 2026-12-04): the two fields sit inside the sealed vault, so it is plain that what is
+    // typed here goes in there; the public side is one line outside it. Teal means sealed and appears only on the
+    // vault; yellow only on the button. Secondary text on the teal tint is a teal ink, not gray.
+    const tealInk = 'text-[#1f5563] dark:text-[#9fcfda]';
+    const reason = (id: string, icon: string, lead: string, rest: string) => (
+      <p id={id} className={`mt-2 flex gap-2 text-xs leading-5 ${tealInk}`}>
+        <Icon d={icon} className="mt-0.5 h-4 w-4 shrink-0 text-ev-teal dark:text-ev-teal-light" />
+        <span><span className="font-semibold text-gray-900 dark:text-white">{lead}</span> {rest}</span>
+      </p>
+    );
     body = (
       <form onSubmit={onWhoSubmit} className="space-y-5" noValidate>
         <StepHeading heading={COPY.who.heading} step={step} />
-        <div className="space-y-2 text-sm text-gray-600 dark:text-gray-400">
-          {COPY.who.vault.map((line) => <p key={line}>{line}</p>)}
-        </div>
-        <div>
-          <Label htmlFor="su-legal">{COPY.who.nameLabel}</Label>
-          <input id="su-legal" type="text" required autoComplete="name" value={legalName} placeholder="First Last"
-            aria-describedby="su-legal-why" onChange={(e) => setLegalName(e.target.value)} className={INPUT_CLASS} />
-          <Help id="su-legal-why">{COPY.who.nameWhy}</Help>
-        </div>
-        <div>
-          <Label htmlFor="su-address">{COPY.who.addressLabel}</Label>
-          <input id="su-address" type="text" required autoComplete="street-address" value={address}
-            aria-describedby={whoError ? 'su-address-why su-address-err' : 'su-address-why'} aria-invalid={Boolean(whoError)}
-            onChange={(e) => { setAddress(e.target.value); setPlace(null); setWhoError(null); }}
-            onBlur={() => { if (address.trim().length >= 5) void lookUpAddress(); }} className={INPUT_CLASS} />
-          <Help id="su-address-why">{COPY.who.addressWhy}</Help>
-          {place && !whoError && (
-            <p role="status" className="mt-1.5 text-xs text-gray-600 dark:text-gray-400">
-              We'll place you in {titleCasePlace(place.city)}, {stateName(place.state)}.
-            </p>
-          )}
-          {whoError && <div className="mt-1.5"><ErrorText id="su-address-err">{whoError}</ErrorText></div>}
-        </div>
+        {justVerified && (
+          <p role="status" className="flex items-start gap-2 text-xs leading-5 text-gray-600 dark:text-gray-400">
+            <Icon d={ICON.check} className="mt-0.5 h-4 w-4 shrink-0 text-ev-teal dark:text-ev-teal-light" />
+            <span>{COPY.verify.verifiedNotice}</span>
+          </p>
+        )}
+        <section aria-labelledby="su-vault-h" className="rounded-2xl border border-ev-teal/30 bg-[#eef5f7] p-4 dark:border-ev-teal-light/25 dark:bg-ev-teal/15">
+          <h2 id="su-vault-h" className="flex items-center gap-2 text-sm font-semibold text-gray-900 dark:text-white">
+            <Icon d={ICON.lock} className="h-5 w-5 shrink-0 text-ev-teal dark:text-ev-teal-light" />
+            {COPY.who.vaultHeading}
+          </h2>
+          <div className="mt-4 space-y-5">
+            <div>
+              <Label htmlFor="su-legal">{COPY.who.nameLabel}</Label>
+              <input id="su-legal" type="text" required autoComplete="name" value={legalName} placeholder="First Last"
+                aria-describedby="su-legal-why" onChange={(e) => setLegalName(e.target.value)} className={INPUT_CLASS} />
+              {reason('su-legal-why', ICON.person, COPY.who.nameWhyLead, COPY.who.nameWhy)}
+            </div>
+            <div>
+              <Label htmlFor="su-address">{COPY.who.addressLabel}</Label>
+              <input id="su-address" type="text" required autoComplete="street-address" value={address}
+                aria-describedby={whoError ? 'su-address-why su-address-err' : 'su-address-why'} aria-invalid={Boolean(whoError)}
+                onChange={(e) => { setAddress(e.target.value); setPlace(null); setWhoError(null); }}
+                onBlur={() => { if (address.trim().length >= 5) void lookUpAddress(); }} className={INPUT_CLASS} />
+              {reason('su-address-why', ICON.pin, COPY.who.addressWhyLead, COPY.who.addressWhy)}
+              {place && !whoError && (
+                <p role="status" className={`mt-1.5 text-xs ${tealInk}`}>
+                  We'll place you in {titleCasePlace(place.city)}, {stateName(place.state)}.
+                </p>
+              )}
+              {whoError && <div className="mt-1.5"><ErrorText id="su-address-err">{whoError}</ErrorText></div>}
+            </div>
+          </div>
+          <div className="mt-5 space-y-2 border-t border-ev-teal/20 pt-4 dark:border-ev-teal-light/20">
+            <TwoOfFour />
+            <p className={`text-xs leading-5 ${tealInk}`}>{COPY.who.vaultRule}</p>
+          </div>
+        </section>
+        <p className="flex items-start gap-2 text-xs leading-5 text-gray-600 dark:text-gray-400">
+          <Icon d={ICON.eyeOff} className="mt-0.5 h-4 w-4 shrink-0 text-gray-500 dark:text-gray-400" />
+          <span><span className="font-semibold text-gray-900 dark:text-white">{COPY.who.publicLead}</span> {COPY.who.publicRest}</span>
+        </p>
         <button type="submit" disabled={busy || !legalName.trim() || !address.trim()} className={BUTTON_CLASS}>
           {busy ? 'Checking address…' : 'Continue'}
         </button>
-        <p className="text-center">
-          <button type="button" onClick={() => setScreen(variant === 'upgrade' ? 'code' : 'verified')} className="text-xs text-gray-500 dark:text-gray-400 hover:underline">Back</button>
-        </p>
+        {/* Five-step path: the account exists and the email is verified, so there is nothing to go back to. */}
+        {variant === 'upgrade' && (
+          <p className="text-center">
+            <button type="button" onClick={() => setScreen('code')} className="text-xs text-gray-500 dark:text-gray-400 hover:underline">Back</button>
+          </p>
+        )}
       </form>
     );
   } else if (screen === 'name') {

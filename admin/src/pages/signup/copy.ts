@@ -21,7 +21,7 @@ export const COPY = {
   },
   verify: {
     heading: 'Check your email',
-    verifiedNotice: 'Email verified. One more step: tell us who you are. Your account is saved, so if you stop now you can finish later with the same invite code.',
+    verifiedNotice: 'Email verified. Your account is saved, so if you stop now you can finish later with the same invite code.',
   },
   code: {
     heading: 'Join Empowered Vote Connect',
@@ -44,16 +44,16 @@ export const COPY = {
   },
   who: {
     heading: 'Who you are, kept sealed',
-    vault: [
-      'We ask for your real name and home address once. Both go into a sealed vault.',
-      'No one at Empowered Vote can read them alone. Opening the vault takes two of our four board members acting together, and every opening is logged.',
-      'Other members never see them.',
-      'We never sell your name or address.',
-    ],
+    vaultHeading: 'Your name and address go into a sealed vault',
     nameLabel: 'Your full legal name',
-    nameWhy: 'Why we ask: so each member is one real person, and so someone can be held accountable if the rules are broken.',
+    nameWhyLead: 'One real person, one voice.',
+    nameWhy: 'Someone can be held accountable if the rules are broken.',
     addressLabel: 'Your home street address',
-    addressWhy: "Why we ask: to find your voting districts, so you see your own representatives and local issues. We keep your districts, plus an encrypted map point so we can update them when boundaries change. We can't accept P.O. boxes.",
+    addressWhyLead: 'Your own representatives and local issues.',
+    addressWhy: 'We keep your voting districts and the location of the address you gave us, encrypted, so we can update your districts when the lines are redrawn. No P.O. boxes.',
+    vaultRule: "No one at Empowered Vote can open it alone. It takes two of our four board members acting together, and every opening is logged. We never sell what's inside.",
+    publicLead: 'Other members only see your public name.',
+    publicRest: 'You choose it on the next step.',
     errors: {
       ADDRESS_NOT_FOUND: "We couldn't find that address. Check the number, street and ZIP code, and try again.",
       PO_BOX_REJECTED: "Please use your home street address. We can't accept P.O. boxes.",

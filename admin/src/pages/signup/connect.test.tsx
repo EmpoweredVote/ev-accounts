@@ -208,10 +208,27 @@ describe('the upgrade path: code -> who -> name -> done (D34)', () => {
     await toWho(m);
     expect(headingText(m)).toBe('Who you are, kept sealed');
     expect(text(m)).toContain('Step 2 of 3');
-    expect(text(m)).toContain('We never sell your name or address.');
+    expect(text(m)).not.toContain('Email verified.');
+    expect(button(m, 'Back')).not.toBeNull();
+    // the fields sit inside the sealed vault, named by its heading
+    const vault = m.container.querySelector('section[aria-labelledby]')!;
+    expect(m.container.querySelector(`#${vault.getAttribute('aria-labelledby')}`)!.textContent).toBe(COPY.who.vaultHeading);
+    expect(COPY.who.vaultHeading).toBe('Your name and address go into a sealed vault');
+    expect(vault.contains(byId(m, 'su-legal'))).toBe(true);
+    expect(vault.contains(byId(m, 'su-address'))).toBe(true);
+    expect(vault.textContent).toContain('It takes two of our four board members acting together, and every opening is logged.');
+    expect(vault.textContent).toContain("We never sell what's inside.");
+    // the public side sits outside the vault
+    expect(text(m)).toContain('Other members only see your public name.');
+    expect(vault.textContent).not.toContain('Other members only see your public name.');
     // each "why we ask" line is plain text tied to its field
     expect(byId(m, 'su-legal')!.getAttribute('aria-describedby')).toBe('su-legal-why');
-    expect(m.container.querySelector('#su-legal-why')!.textContent).toContain('so each member is one real person');
+    expect(m.container.querySelector('#su-legal-why')!.textContent).toContain('One real person, one voice.');
+    expect(byId(m, 'su-address')!.getAttribute('aria-describedby')).toBe('su-address-why');
+    expect(m.container.querySelector('#su-address-why')!.textContent).toContain('We keep your voting districts and the location of the address you gave us, encrypted, so we can update your districts when the lines are redrawn.');
+    // no emoji anywhere on the screen; icons are drawn and hidden from screen readers
+    expect(text(m)).not.toMatch(/\p{Extended_Pictographic}/u);
+    for (const svg of m.container.querySelectorAll('svg')) expect(svg.getAttribute('aria-hidden')).toBe('true');
     await fillWho(m);
     expect(headingText(m)).toBe('Choose your public name');
     expect(text(m)).toContain('Step 3 of 3');
@@ -304,6 +321,8 @@ describe('failures keep nothing (D24) and keep what was typed', () => {
       await fillWho(m);
       expect(headingText(m)).toBe('Who you are, kept sealed');
       expect(m.container.querySelector('#su-address-err')!.textContent).toBe(COPY.who.errors[code]);
+      expect(m.container.querySelector('#su-address-err')!.getAttribute('role')).toBe('alert');
+      expect(byId(m, 'su-address')!.getAttribute('aria-describedby')).toBe('su-address-why su-address-err');
       expect(byId(m, 'su-legal')!.value).toBe('Ada Lovelace'); // still there
       await cleanup();
     }
@@ -385,7 +404,7 @@ describe('failures keep nothing (D24) and keep what was typed', () => {
 });
 
 describe('the new Connect sign-up: five steps (D19)', () => {
-  it('code -> email and password -> email code -> verified notice -> who -> name -> done, "Step N of 5"', async () => {
+  it('code -> email and password -> email code -> who (no extra Continue) -> name -> done, "Step N of 5"', async () => {
     const m = await mount(routes, '/signup/connect');
     expect(text(m)).toContain('Step 1 of 5');
     await enterCode(m);
@@ -400,10 +419,14 @@ describe('the new Connect sign-up: five steps (D19)', () => {
     await type(byId(m, 'su-code'), '123456');
     await submit(form(m));
     await flush();
-    expect(text(m)).toContain(COPY.verify.verifiedNotice);
-    expect(text(m)).toContain('Step 3 of 5');
-    await click(button(m, 'Continue'));
+    // straight to name and address: the verified notice is a status line on that screen, no Continue in between
+    expect(headingText(m)).toBe('Who you are, kept sealed');
     expect(text(m)).toContain('Step 4 of 5');
+    expect(COPY.verify.verifiedNotice).toBe('Email verified. Your account is saved, so if you stop now you can finish later with the same invite code.');
+    const status = [...m.container.querySelectorAll('[role="status"]')].map((e) => e.textContent);
+    expect(status).toContain(COPY.verify.verifiedNotice);
+    // the account exists and the email is verified: nothing to go back to
+    expect(button(m, 'Back')).toBeNull();
     await fillWho(m);
     expect(text(m)).toContain('Step 5 of 5');
     await submit(form(m)); await flush();
@@ -414,6 +437,24 @@ describe('the new Connect sign-up: five steps (D19)', () => {
     // (markWorkosSession). Nothing the person typed (name, address, code, password) is stored.
     expect(setItem.mock.calls.filter(([k]: unknown[]) => k !== 'ev_auth_provider')).toEqual([]);
     expect(JSON.stringify(setItem.mock.calls)).not.toMatch(/Lovelace|Main St|ABCD|Str0ng/);
+  });
+
+  it('the verified line does not come back after Back from the public-name screen', async () => {
+    const m = await mount(routes, '/signup/connect');
+    await enterCode(m);
+    await type(byId(m, 'su-email'), 'ada@example.org');
+    await type(byId(m, 'su-password'), 'Str0ng!passw0rd');
+    await type(byId(m, 'su-confirm'), 'Str0ng!passw0rd');
+    await submit(form(m));
+    await type(byId(m, 'su-code'), '123456');
+    await submit(form(m));
+    await flush();
+    expect(text(m)).toContain('Email verified.');
+    await fillWho(m);
+    expect(headingText(m)).toBe('Choose your public name');
+    await click(button(m, 'Back'));
+    expect(headingText(m)).toBe('Who you are, kept sealed');
+    expect(text(m)).not.toContain('Email verified.');
   });
 
   it('Back keeps what was typed (page memory only)', async () => {
