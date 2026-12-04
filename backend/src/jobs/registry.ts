@@ -38,6 +38,7 @@ import { runLocalRecordJob } from '../lib/localRecord/refresh.js';
 import { runConsensusPass } from '../vq/jobs/consensusBatchJob.js';
 import { runRotationPass } from '../vq/services/questRotation.js';
 import { runExpirationSweep } from '../trivia/cron/expirationSweep.js';
+import { runReachReportJob } from '../lib/reachReportJob.js';
 import { runElectionDetection } from '../trivia/cron/electionDetection.js';
 import { runPipelineCron } from '../trivia/cron/pipelineCron.js';
 import { runLegiscanRefresh } from '../lib/legiscan/refresh.js';
@@ -159,6 +160,10 @@ export const JOBS: Record<string, JobFn> = {
   // holds and mails everything else to JOB_HEALTH_ALERT_TO (else ADMIN_EMAIL), and mails every write. Commits only
   // with LEADERSHIP_DRIFT_APPLY=1; otherwise a dry run. Logs each run to ops.job_run_log. Render ev-jobs-leadership-drift.
   'leadership-drift': () => runLeadershipDriftJob(),
+  // Monthly funder reach report (ev-cto decision 0043): members by county and visits by place for the month that
+  // just ended, emailed (exact counts, internal) to JOB_HEALTH_ALERT_TO (else ADMIN_EMAIL). Fails if not sent.
+  // REACH_REPORT_MONTH=YYYY-MM for a manual run. Render cron ev-jobs-reach-report, 1st of the month.
+  'reach-report': () => runReachReportJob(),
 };
 
 /** Sorted job names, for help text and tests. */
