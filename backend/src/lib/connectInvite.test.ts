@@ -32,9 +32,20 @@ describe('inviteToConnect (admin "Promote to Connect" under the sign-up redesign
   });
   it('no names in the email: the function takes only ids, and the text has no placeholders', async () => {
     await inviteToConnect('admin-1', 'member-1');
-    const html = (h.sendEmail.mock.calls[0]![0] as { html: string }).html;
-    expect(html).not.toMatch(/\$\{|{{|undefined|null/);
-    expect(html).toContain('This address cannot receive replies');
+    const mail = h.sendEmail.mock.calls[0]![0] as { html: string; text: string };
+    expect(mail.html).not.toMatch(/\$\{|{{|undefined|null/);
+    expect(mail.text).not.toMatch(/\$\{|{{|undefined|null/);
+  });
+  it('uses the shared account-email look, with a plain-text copy and replies going to info@', async () => {
+    await inviteToConnect('admin-1', 'member-1');
+    const mail = h.sendEmail.mock.calls[0]![0] as { html: string; text: string; replyTo: string };
+    expect(mail.html).toContain('alt="Empowered Vote"');                 // the logo card
+    expect(mail.html).toContain('background:#FED12E');                    // the yellow button
+    expect(mail.html).toContain('>Finish joining Connect</a>');
+    expect(mail.html).toContain('href="https://login.empowered.vote/signup#code=ABCD-2345"');
+    expect(mail.html).toContain('This invite works only for your account.'); // the teal note
+    expect(mail.text).toContain('Finish joining Connect: https://login.empowered.vote/signup#code=ABCD-2345');
+    expect(mail.replyTo).toBe('info@empowered.vote');
   });
   it('no address known: nothing sent, emailSent false (the code still exists, "send again" reuses it)', async () => {
     h.getAccountEmail.mockResolvedValue(null);
