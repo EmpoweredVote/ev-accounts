@@ -23,6 +23,7 @@ import {
   confirmWorkosPasswordReset,
 } from '../lib/workosAuthService.js';
 import { isVaultEnabled, upsertSeal } from '../lib/idVault.js';
+import { evSessionCookieOptions, WOS_SESSION_COOKIE, WOS_PENDING_COOKIE } from '../lib/sessionCookies.js';
 
 const router = Router();
 
@@ -40,19 +41,7 @@ export async function resolveSignupLegalName(userId: string, legalName: string):
   return legalName;
 }
 
-/** Shared cookie options — used for both set and clear to ensure domain/path match */
-function evSessionCookieOptions() {
-  return {
-    httpOnly: true,
-    secure: env.NODE_ENV === 'production',
-    sameSite: 'lax' as const,
-    domain: env.COOKIE_DOMAIN ? env.COOKIE_DOMAIN : undefined,
-    path: '/',
-  };
-}
-
-const WOS_SESSION_COOKIE = 'ev_wos_session';
-const WOS_PENDING_COOKIE = 'ev_wos_pending';
+// Cookie names and options live in lib/sessionCookies.ts (routes/account.ts clears the same cookies).
 
 // The pending token is single-use and short-lived; hold it server-side in an
 // httpOnly cookie so it never touches browser JS (posture: no auth material in

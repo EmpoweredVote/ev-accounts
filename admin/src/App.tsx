@@ -1,6 +1,7 @@
 import { Routes, Route, Navigate } from 'react-router';
 import { useEffect } from 'react';
 import { AdminGuard } from './components/AdminGuard';
+import { DeletedNotice } from './pages/profile/DeleteAccount';
 import { AuthGuard } from './components/AuthGuard';
 import { AdminLayout } from './pages/admin/AdminLayout';
 import { AdminDashboard } from './pages/admin/AdminDashboard';
@@ -67,6 +68,7 @@ function App() {
       <Route path="/email-confirmed" element={<EmailConfirmed />} />
       <Route path="/forgot-password" element={<ForgotPassword />} />
       <Route path="/reset-password" element={<ResetPassword />} />
+      <Route path="/account-deleted" element={<DeletedNotice />} />
       <Route path="/privacy" element={<PrivacyPage />} />
 
       {/* Authenticated (any tier) */}

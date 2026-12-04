@@ -3,6 +3,8 @@ import express from 'express';
 import request from 'supertest';
 
 // The email helper loads env.js; admin code now uses it for real addresses (R4).
+// adminService.deleteAccount goes through accountDeletion.js, which loads env.js; not exercised here.
+vi.mock('../lib/accountDeletion.js', () => ({ deleteAccountCompletely: vi.fn() }));
 vi.mock('../lib/accountEmail.js', () => ({ withShownEmails: async (r: unknown[]) => r, resolveShownEmail: async () => '', findAccountIdByEmail: async () => null, getAccountEmail: async () => null }));
 vi.mock('../lib/db.js', () => ({ pool: { query: vi.fn() } }));
 vi.mock('../lib/supabase.js', () => ({ supabaseAdmin: {}, adminRpc: vi.fn() }));

@@ -16,6 +16,7 @@
  */
 
 import { withShownEmails, findStoredAccountByEmail } from './accountEmail.js';
+import { deleteAccountCompletely } from './accountDeletion.js';
 import { supabaseAdmin, adminRpc } from './supabase.js';
 import { pool } from './db.js';
 import { executeDemotion } from './empowerService.js';
@@ -1155,12 +1156,13 @@ export async function listAccessRequests(): Promise<
 // ---------------------------------------------------------------------------
 
 /**
- * Hard-delete a user account via Supabase auth admin API.
- * Deleting from auth.users cascades to public.users, which cascades to all
- * child records (connected_profiles, xp_transactions, etc.).
+ * Delete a user account completely (decision 2026-12-04): erase the public name, remove the WorkOS user, delete
+ * the auth.users row (which cascades to public.users and its child records). No confirmation email is sent. All of
+ * that is in accountDeletion.ts, shared with the member's own deletion route.
  *
- * Throws with code 'NOT_FOUND' if the user does not exist.
- * Throws with code 'SELF_DELETE' if admin tries to delete their own account.
+ * Throws with code 'SELF_DELETE' if admin tries to delete their own account (nothing is touched).
+ * Throws with code 'NOT_FOUND' if Supabase has no such user.
+ * Otherwise throws with code ERASE_FAILED | WORKOS_FAILED | ACCOUNT_DELETE_FAILED (see accountDeletion.ts).
  */
 export async function deleteAccount(
   adminId: string,
@@ -1170,15 +1172,6 @@ export async function deleteAccount(
     throw Object.assign(new Error('Cannot delete your own account'), { code: 'SELF_DELETE' });
   }
 
-  const { error } = await supabaseAdmin.auth.admin.deleteUser(targetUserId);
-
-  if (error) {
-    if (
-      error.message.toLowerCase().includes('not found') ||
-      error.message.toLowerCase().includes('user not found')
-    ) {
-      throw Object.assign(new Error('User not found'), { code: 'NOT_FOUND' });
-    }
-    throw new Error(error.message);
-  }
+  // No confirmation email: its copy ("deleted, as you asked") is for a member's own deletion.
+  await deleteAccountCompletely(targetUserId, undefined, { notify: false });
 }

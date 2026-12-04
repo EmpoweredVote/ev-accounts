@@ -13,10 +13,10 @@
 import { sendEmail } from './emailService.js';
 import { getAccountEmail } from './accountEmail.js';
 import { signupAlerts } from './signupAlerts.js';
-import { renderEmailHtml, renderEmailText, type EmailParts } from './emailLayout.js';
+import { renderEmailHtml, renderEmailText, EV_REPLY_TO, type EmailParts } from './emailLayout.js';
 
 export const WELCOME_SUBJECT = 'Your Empowered Vote Connect account is ready';
-export const WELCOME_REPLY_TO = 'info@empowered.vote';
+export const WELCOME_REPLY_TO = EV_REPLY_TO;
 
 const SIGN_IN_URL = 'https://login.empowered.vote/login';
 
