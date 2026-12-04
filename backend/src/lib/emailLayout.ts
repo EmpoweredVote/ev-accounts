@@ -13,7 +13,7 @@ export interface EmailParts {
   heading: string;
   paragraphs: string[];
   note?: { lead: string; rest: string };
-  button: { label: string; url: string };
+  button?: { label: string; url: string };
   footer: string;
 }
 
@@ -30,6 +30,14 @@ export function renderEmailHtml(p: EmailParts): string {
 </td></tr>
 `
     : '';
+  const button = p.button
+    ? `<tr><td style="padding:24px 32px 0;">
+<table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td style="border-radius:10px;background:#FED12E;">
+<a href="${p.button.url}" style="display:inline-block;padding:12px 24px;${F}font-size:15px;font-weight:600;color:#1c1c1c;text-decoration:none;border-radius:10px;">${p.button.label}</a>
+</td></tr></table>
+</td></tr>
+`
+    : '';
   return `<!DOCTYPE html><html><body style="margin:0;padding:0;background:#f3f4f6;">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="background:#f3f4f6;"><tr><td align="center" style="padding:32px 12px;">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width:520px;background:#ffffff;border-radius:16px;">
@@ -38,12 +46,7 @@ export function renderEmailHtml(p: EmailParts): string {
 <h1 style="margin:0 0 10px;font-size:21px;line-height:28px;font-weight:700;color:#1c1c1c;">${p.heading}</h1>
 ${paras}
 </td></tr>
-${note}<tr><td style="padding:24px 32px 0;">
-<table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr><td style="border-radius:10px;background:#FED12E;">
-<a href="${p.button.url}" style="display:inline-block;padding:12px 24px;${F}font-size:15px;font-weight:600;color:#1c1c1c;text-decoration:none;border-radius:10px;">${p.button.label}</a>
-</td></tr></table>
-</td></tr>
-<tr><td style="padding:28px 32px 32px;">
+${note}${button}<tr><td style="padding:28px 32px 32px;">
 <p style="margin:0;${F}font-size:12px;line-height:18px;color:#6b7280;">${p.footer}</p>
 </td></tr>
 </table>
@@ -56,7 +59,7 @@ export function renderEmailText(p: EmailParts): string {
     p.heading, '',
     ...p.paragraphs.flatMap((t) => [t, '']),
     ...(p.note ? [`${p.note.lead} ${p.note.rest}`, ''] : []),
-    `${p.button.label}: ${p.button.url}`, '',
+    ...(p.button ? [`${p.button.label}: ${p.button.url}`, ''] : []),
     p.footer,
   ].join('\n');
 }
