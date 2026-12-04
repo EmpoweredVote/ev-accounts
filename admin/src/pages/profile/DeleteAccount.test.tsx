@@ -2,6 +2,7 @@
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { act } from 'react';
 import DeleteAccount from './DeleteAccount';
+import { useAuthStore } from '../../store/authStore';
 import { button, cleanup, click, flush, json, mount, text, type, type Mounted } from '../signup/testkit';
 
 const workosSignOut = vi.fn();
@@ -71,7 +72,7 @@ describe('DeleteAccount', () => {
   });
 
   it('a 400 shows the mismatch text', async () => {
-    reply = () => json(400, { code: 'CONFIRM_MISMATCH', message: 'That does not match.' });
+    reply = () => json(400, { code: 'CONFIRM_MISMATCH', message: 'Some other wording' });
     const m = await mount(<DeleteAccount publicName="Ada" isStaff={false} />);
     await open(m);
     await type(field(m), 'ada');
@@ -82,7 +83,7 @@ describe('DeleteAccount', () => {
   });
 
   it('a 403 shows the staff text', async () => {
-    reply = () => json(403, { code: 'STAFF_ACCOUNT', message: 'Staff accounts are deleted by an admin.' });
+    reply = () => json(403, { code: 'STAFF_ACCOUNT', message: 'Different words' });
     const m = await mount(<DeleteAccount publicName="Ada" isStaff={false} />);
     await open(m); await type(field(m), 'Ada');
     await click(finalBtn(m)); await flush();
@@ -99,12 +100,54 @@ describe('DeleteAccount', () => {
 
   it('success signs out and shows the goodbye text', async () => {
     const onDeleted = vi.fn();
+    const clearSpy = vi.spyOn(useAuthStore.getState(), 'clearAuth');
     const m = await mount(<DeleteAccount publicName="Ada" isStaff={false} onDeleted={onDeleted} />);
     await open(m); await type(field(m), 'Ada');
     await click(finalBtn(m)); await flush();
     expect(workosSignOut).toHaveBeenCalled();
+    expect(clearSpy).toHaveBeenCalled();
     expect(onDeleted).toHaveBeenCalled();
     expect(text(m)).toContain('Your account has been deleted. We sent a confirmation to your email.');
     expect(m.container.querySelector('[role="dialog"]')).toBeNull();
+  });
+
+  it('Enter before a match sends no request', async () => {
+    const m = await mount(<DeleteAccount publicName="Ada" isStaff={false} />);
+    await open(m); await type(field(m), 'Ad');
+    await act(async () => { field(m).form!.dispatchEvent(new Event('submit', { bubbles: true, cancelable: true })); });
+    await flush();
+    expect(calls).toHaveLength(0);
+  });
+
+  it('a double click sends one request and controls are disabled while busy', async () => {
+    let release!: () => void;
+    reply = () => json(200, { deleted: true });
+    (fetch as unknown as ReturnType<typeof vi.fn>).mockImplementation(async (input: RequestInfo | URL, init?: RequestInit) => {
+      calls.push({ url: String(input), body: init?.body ? JSON.parse(String(init.body)) : null });
+      await new Promise<void>((r) => { release = r; });
+      return json(200, { deleted: true });
+    });
+    const m = await mount(<DeleteAccount publicName="Ada" isStaff={false} />);
+    await open(m); await type(field(m), 'Ada');
+    const f = field(m).form!;
+    await act(async () => { f.dispatchEvent(new Event('submit', { bubbles: true, cancelable: true })); f.dispatchEvent(new Event('submit', { bubbles: true, cancelable: true })); });
+    expect(calls).toHaveLength(1);
+    expect(finalBtn(m).disabled).toBe(true);
+    expect((button(m, 'Cancel') as HTMLButtonElement).disabled).toBe(true);
+    expect(field(m).disabled).toBe(true);
+    await act(async () => { release(); }); await flush();
+  });
+
+  it('Tab and Shift+Tab cycle inside the dialog', async () => {
+    const m = await mount(<DeleteAccount publicName="Ada" isStaff={false} />);
+    await open(m); await type(field(m), 'Ada');
+    const cancel = button(m, 'Cancel') as HTMLElement;
+    const last = finalBtn(m);
+    last.focus();
+    await act(async () => { last.dispatchEvent(new KeyboardEvent('keydown', { key: 'Tab', bubbles: true, cancelable: true })); });
+    expect(document.activeElement).toBe(field(m));
+    await act(async () => { field(m).dispatchEvent(new KeyboardEvent('keydown', { key: 'Tab', shiftKey: true, bubbles: true, cancelable: true })); });
+    expect(document.activeElement).toBe(last);
+    void cancel;
   });
 });

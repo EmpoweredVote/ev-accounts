@@ -1,5 +1,6 @@
 import { useEffect, useId, useRef, useState } from 'react';
 import { apiFetch } from '../../lib/api';
+import { useAuthStore } from '../../store/authStore';
 import { workosSignOut } from '../../lib/workosAuth';
 
 const STAFF_TEXT = 'Staff accounts are deleted by an administrator.';
@@ -40,6 +41,8 @@ export default function DeleteAccount({
   const inputRef = useRef<HTMLInputElement>(null);
   const linkRef = useRef<HTMLButtonElement>(null);
   const returnFocus = useRef(false);
+  const inFlight = useRef(false);
+  const dialogRef = useRef<HTMLDivElement>(null);
   const hasName = publicName !== null && publicName.trim() !== '';
 
   useEffect(() => {
@@ -49,7 +52,18 @@ export default function DeleteAccount({
   useEffect(() => {
     if (!open) return;
     inputRef.current?.focus();
-    const onKey = (e: KeyboardEvent) => { if (e.key === 'Escape' && !busy) close(); };
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === 'Escape' && !busy) { close(); return; }
+      if (e.key !== 'Tab') return;
+      const items = Array.from(dialogRef.current?.querySelectorAll<HTMLElement>('input, button')
+        ?? []).filter((el) => !(el as HTMLInputElement).disabled);
+      if (items.length === 0) return;
+      const first = items[0];
+      const last = items[items.length - 1];
+      const active = document.activeElement;
+      if (e.shiftKey && (active === first || !dialogRef.current?.contains(active))) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && (active === last || !dialogRef.current?.contains(active))) { e.preventDefault(); first.focus(); }
+    };
     document.addEventListener('keydown', onKey);
     return () => document.removeEventListener('keydown', onKey);
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -63,21 +77,24 @@ export default function DeleteAccount({
   }
 
   async function submit() {
-    if (busy || !matches(typed, publicName)) return;
+    if (inFlight.current || !matches(typed, publicName)) return;
+    inFlight.current = true;
     setBusy(true);
     setError(null);
     try {
       await apiFetch('/account/me/delete', { method: 'POST', body: JSON.stringify({ confirm: typed }) });
       // The server already cleared the session cookies; this ends the WorkOS session on this device.
       try { await workosSignOut(); } catch { /* ignore */ }
+      useAuthStore.getState().clearAuth();
       setOpen(false);
       setDone(true);
       onDeleted?.();
     } catch (e) {
-      const msg = e instanceof Error ? e.message : '';
-      if (msg.startsWith('Staff accounts')) { setOpen(false); setStaff(true); }
-      else if (msg === 'That does not match.') setError(MISMATCH);
+      const code = (e as { code?: string }).code;
+      if (code === 'STAFF_ACCOUNT') { setOpen(false); setStaff(true); }
+      else if (code === 'CONFIRM_MISMATCH') setError(MISMATCH);
       else setError(FAILED);
+      inFlight.current = false;
       setBusy(false);
     }
   }
@@ -101,6 +118,7 @@ export default function DeleteAccount({
       {open && (
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 p-4">
           <div
+            ref={dialogRef}
             role="dialog"
             aria-modal="true"
             aria-labelledby={titleId}
@@ -120,6 +138,7 @@ export default function DeleteAccount({
                   value={typed}
                   onChange={(e) => setTyped(e.target.value)}
                   autoComplete="off"
+                  disabled={busy}
                   className="mt-1 block w-full rounded-lg border border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-800 px-3 py-2 text-gray-900 dark:text-white"
                 />
               </label>
