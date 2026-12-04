@@ -288,6 +288,70 @@ their approach on the record, in public, and the committee publishes a schedule 
 releases. If a transcript or recording exists, that is the only source that could seat a judicial
 chair. Start there, not with a 29-person wave.
 
+### 🔴🔴 The 28 "Marion Superior Court Judge" offices are RETENTION BALLOT QUESTIONS, not seats
+
+Measured 2026-12-04 while trying to correct the Superior Court roster. **The correction was not
+made, because the thing that needs fixing is not what it looked like.**
+
+Each of our 28 offices carries its own `districts` row, and those rows are not districts:
+
+```
+label: "Marion County Superior Court Judge (Retain Osborn?)"
+label: "Marion County Superior Court Judge (Retain Gary Miller?)"
+label: "Marion County Superior Court Judge (Retain Klineman?)"   … and 25 more
+district_type JUDICIAL · retention true · num_officials 0 · 0 races on every office
+offices.normalized_position_name = 'State Trial Court Judge - Retention'
+```
+
+▶ **We modelled a retention ballot as a court roster.** One pseudo-district per judge, named after
+that judge, with the judge seated into it as an officeholder
+(`is_placeholder_occupancy = false`, so they DO show to voters as sitting judges).
+
+That explains the count. The court has **35 sitting judges** by the Indiana Judicial Branch's own
+directory — Civil 10, Criminal 19, Family Law 6 — and we hold 28, because 28 is however many stood
+for retention in whichever year this was imported.
+
+🟢 **Contained:** 33 offices carry a `(Retain …)` pseudo-district, **all of them in Indiana**, 28 of
+them Marion. This is not a national pattern.
+
+**Three of our 28 are not judges at all.** `Cynthia J Ayers`, `James B Osborn` and `Gary L Miller`
+appear **nowhere in the entire 47-page Indiana court directory** — not moved courts, off the bench.
+They are currently shown to voters as sitting Marion Superior Court judges.
+
+**Ten sitting judges are missing from us entirely:** Blaiklock, Broadwell, Freese (Pro Tem),
+Gaither, Gardner, Kendrick, McMath, Melton, Sheward, Snyder.
+
+🔴 **Why this was not simply fixed, and what the decision is.** Seating the ten the same way means
+creating ten more `(Retain X?)` pseudo-districts — propagating the ballot artifact as though it
+were a seat. The real fix is a modelling decision: Marion Superior Court judges are elected
+**county-wide**, so the court is one chamber of 35 seats with no per-judge district. Closing the
+three departures is also not free: the directory publishes **no dates at all**, and the rules
+forbid writing a vacancy span with an unknown start, so vacating them would leave three
+meaningless `(Retain X?)` offices flagged vacant in the vacancy queue.
+
+▶ **Recommended:** re-seed Marion Superior Court as one chamber of 35 county-wide seats, retire the
+28 retention pseudo-districts, and seat all 35 with `term_start` NULL /
+`start_precision => 'unknown'` (honest — the court publishes no dates). That is a seeding wave with
+its own slot, not a one-file correction.
+
+#### Reading that directory, if you pick this up
+
+- 🟢 Source: `https://www.in.gov/dA/73fb234765/court-directory.pdf` — "Directory of Courts & Clerks
+  in Indiana", Indiana Judicial Branch. Real text layer. Marion County is pages 28–30.
+- 🔴🔴 **Use `pdftotext -raw`, NOT `-layout`.** The page is two-column, and `-layout` puts both
+  columns on one physical line — a Civil Division judge beside a Criminal Division magistrate. A
+  whitespace-split of those lines mis-filed the Family Law judges under a small-claims heading and
+  merged two judges onto one line. `-raw` emits each column's block whole, heading first. This
+  build of `pdftotext` (xpdf 4.00) supports neither `-bbox` nor the crop flags.
+- 🔴 **Magistrates are not judges** and are listed in the same blocks. Match `Hon. … , Judge` only.
+- 🔴 **The official directory has typos.** `Hon. Marc T. Rothenberg. Judge` uses a **period** where
+  the comma belongs — a strict `, Judge` pattern reads it as a heading and mis-files the two judges
+  after it. It also prints `Patiricia McMath`. ⚠ So it is authoritative for WHO, not for spelling:
+  it writes `Gaughen` where both our data and indyjudges.org write `Gaughan`. **Do not "correct"
+  our spellings to match it.**
+- ⚠ Our `Angela Davis` is almost certainly the directory's `Angela Dow-Davis` (the only Angela in
+  Marion Superior), but that is an inference, not a check.
+
 ### 🔴 A seat that looks wrong, found while probing — DO NOT FIX FROM THIS NOTE ALONE
 
 We hold **Sheryl Lynch** on `Indiana Circuit Court Judge - 19th Circuit`. The succession appears to
