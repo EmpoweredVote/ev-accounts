@@ -22,10 +22,14 @@
 --   NOT NULL on any that is not, so the migration is safe if that has changed since.
 --
 -- NOT CHANGED: staff-owned inform.*, admin_audit_log and role_audit_log links stay as they are (staff cannot
---   self-delete).
+--   self-delete). CA_0462's id_vault.account_delete_blockers names them, so a deletion they would stop is refused
+--   before anything is erased.
 --
 -- CONSEQUENCE FOR READERS: after a deletion, debate_speakers.user_id and debates.created_by can be NULL. Readers in
 --   Empowered-Listening must handle NULL (for example show "Deleted member", or the politician link).
+--
+-- 🔴 DEPLOY ORDER: Apply CA_0462 and CA_0463 BEFORE the code that calls them merges (feat/account-delete-erasure).
+--   Both are safe with today's code.
 --
 -- NOT APPLIED.
 

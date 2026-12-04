@@ -15,6 +15,22 @@
 --                               account has no pseudonym (so a second call is harmless). ev_api may EXECUTE it.
 --                               The backend must call it BEFORE deleting the account row, because the vault link
 --                               cascades away with the account and nothing else can find the pseudonym after that.
+--   id_vault.account_delete_blockers(uuid) -> text[]
+--                               the distinct schema.table names that hold a row for the account under a foreign key
+--                               the account delete would trip: every single-column key to public.users(id) or
+--                               auth.users(id) whose delete rule is NO ACTION or RESTRICT (confdeltype 'a'/'r'), plus
+--                               SET NULL on a NOT NULL column (which fails the same way). Read from pg_constraint at
+--                               call time, so a key added later is covered. Empty array when none. ev_api may EXECUTE
+--                               it. The backend calls it BEFORE the erase: the erase and the WorkOS delete cannot be
+--                               undone, so they must not run for an account whose delete would then fail. Measured on
+--                               production 2026-12-04 (catalog only): 19 such keys, the largest table scanned
+--                               inform.politician_answers (~44k rows, no index on editor_id).
+--
+-- 🔴 DEPLOY ORDER: Apply CA_0462 and CA_0463 BEFORE the code that calls them merges (feat/account-delete-erasure).
+--   Both are safe with today's code.
+--
+-- NOTE: a prior name in the history that another live member now holds also gets a hashed hold. Harmless: that name
+--   is already taken by its live row, and the hold only keeps it taken for up to 90 days after that member leaves it.
 --
 -- WHY (D40): a deleted account's public name and its name history must not outlive the account, but the names must
 --   stay taken for 90 days so nobody can pick one up and pass as the former member. A plain-text hold would keep the
@@ -241,6 +257,106 @@ END;
 $$;
 REVOKE ALL ON FUNCTION id_vault.erase_account_pseudonym(uuid) FROM PUBLIC, anon, authenticated;
 GRANT EXECUTE ON FUNCTION id_vault.erase_account_pseudonym(uuid) TO ev_api;
+
+-- The tables whose rows would stop the account delete. Every key to the account is read live from the catalog;
+-- each check is one EXISTS with quoted identifiers, so nothing is aggregated.
+CREATE OR REPLACE FUNCTION id_vault.account_delete_blockers(p_account uuid)
+RETURNS text[]
+LANGUAGE plpgsql
+STABLE
+SECURITY DEFINER
+SET search_path = ''
+AS $$
+DECLARE
+  r     record;
+  v_hit boolean;
+  v_out text[] := ARRAY[]::text[];
+BEGIN
+  FOR r IN
+    SELECT n.nspname AS sch, t.relname AS tbl, a.attname AS col
+      FROM pg_catalog.pg_constraint c
+      JOIN pg_catalog.pg_class t      ON t.oid = c.conrelid
+      JOIN pg_catalog.pg_namespace n  ON n.oid = t.relnamespace
+      JOIN pg_catalog.pg_attribute a  ON a.attrelid = c.conrelid  AND a.attnum = c.conkey[1]
+      JOIN pg_catalog.pg_attribute fa ON fa.attrelid = c.confrelid AND fa.attnum = c.confkey[1]
+     WHERE c.contype = 'f'
+       AND c.confrelid IN ('public.users'::pg_catalog.regclass, 'auth.users'::pg_catalog.regclass)
+       AND pg_catalog.array_length(c.conkey, 1) = 1
+       AND fa.attname = 'id'
+       AND c.conparentid = 0
+       AND (c.confdeltype IN ('a', 'r') OR (c.confdeltype = 'n' AND a.attnotnull))
+     ORDER BY 1, 2, 3
+  LOOP
+    CONTINUE WHEN (r.sch || '.' || r.tbl) = ANY (v_out);
+    EXECUTE pg_catalog.format('SELECT EXISTS (SELECT 1 FROM %I.%I WHERE %I = $1)', r.sch, r.tbl, r.col)
+      INTO v_hit USING p_account;
+    IF v_hit THEN v_out := v_out || (r.sch || '.' || r.tbl); END IF;
+  END LOOP;
+  RETURN v_out;
+END;
+$$;
+REVOKE ALL ON FUNCTION id_vault.account_delete_blockers(uuid) FROM PUBLIC, anon, authenticated;
+GRANT EXECUTE ON FUNCTION id_vault.account_delete_blockers(uuid) TO ev_api;
+
+-- Post-verify for account_delete_blockers: an unknown account has none; a positive control (a real row under a
+-- blocking key) is named; grants as intended. The control reads one non-null value with LIMIT 1, never a count.
+DO $$
+DECLARE
+  r       record;
+  v_res   text[];
+  v_ctrl  uuid;
+  v_tbl   text;
+  v_keys  int := 0;
+BEGIN
+  v_res := id_vault.account_delete_blockers(gen_random_uuid());
+  IF v_res IS NULL OR cardinality(v_res) <> 0 THEN
+    RAISE EXCEPTION 'account_delete_blockers: an unknown account returned % (want an empty array)', v_res;
+  END IF;
+
+  -- Positive control: the first blocking key that holds any value; the function must name its table for that id.
+  FOR r IN
+    SELECT n.nspname AS sch, t.relname AS tbl, a.attname AS col
+      FROM pg_constraint c
+      JOIN pg_class t      ON t.oid = c.conrelid
+      JOIN pg_namespace n  ON n.oid = t.relnamespace
+      JOIN pg_attribute a  ON a.attrelid = c.conrelid  AND a.attnum = c.conkey[1]
+      JOIN pg_attribute fa ON fa.attrelid = c.confrelid AND fa.attnum = c.confkey[1]
+     WHERE c.contype = 'f'
+       AND c.confrelid IN ('public.users'::regclass, 'auth.users'::regclass)
+       AND array_length(c.conkey, 1) = 1 AND fa.attname = 'id' AND c.conparentid = 0
+       AND (c.confdeltype IN ('a', 'r') OR (c.confdeltype = 'n' AND a.attnotnull))
+     ORDER BY 1, 2, 3
+  LOOP
+    v_keys := v_keys + 1;
+    IF v_ctrl IS NULL THEN
+      EXECUTE format('SELECT %I FROM %I.%I WHERE %I IS NOT NULL LIMIT 1', r.col, r.sch, r.tbl, r.col) INTO v_ctrl;
+      IF v_ctrl IS NOT NULL THEN v_tbl := r.sch || '.' || r.tbl; END IF;
+    END IF;
+  END LOOP;
+  RAISE NOTICE 'account_delete_blockers: % blocking key(s) in the catalog', v_keys;
+  IF v_ctrl IS NULL THEN
+    RAISE NOTICE 'account_delete_blockers: no row under any blocking key; positive control skipped';
+  ELSE
+    v_res := id_vault.account_delete_blockers(v_ctrl);
+    IF NOT (v_tbl = ANY (v_res)) THEN
+      RAISE EXCEPTION 'account_delete_blockers: control row in % not reported (got %)', v_tbl, v_res;
+    END IF;
+    RAISE NOTICE 'account_delete_blockers: positive control named % (% table(s) for that account)', v_tbl, cardinality(v_res);
+  END IF;
+
+  IF NOT has_function_privilege('ev_api', 'id_vault.account_delete_blockers(uuid)', 'EXECUTE') THEN
+    RAISE EXCEPTION 'ev_api needs EXECUTE on id_vault.account_delete_blockers';
+  END IF;
+  IF has_function_privilege('anon', 'id_vault.account_delete_blockers(uuid)', 'EXECUTE')
+     OR has_function_privilege('authenticated', 'id_vault.account_delete_blockers(uuid)', 'EXECUTE') THEN
+    RAISE EXCEPTION 'anon/authenticated must not execute id_vault.account_delete_blockers';
+  END IF;
+  IF EXISTS (SELECT 1 FROM pg_proc p, aclexplode(p.proacl) x
+              WHERE p.oid = 'id_vault.account_delete_blockers(uuid)'::regprocedure
+                AND x.grantee = 0 AND x.privilege_type = 'EXECUTE') THEN
+    RAISE EXCEPTION 'PUBLIC must not execute id_vault.account_delete_blockers';
+  END IF;
+END $$;
 
 -- Post-verify: a self-test on a throwaway fixture (zzErTest_/zzErOld_ + random suffix) that leaves no row behind,
 -- then CA_0449's schema checks and the function grants.
