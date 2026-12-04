@@ -18,7 +18,7 @@ export default function PrivacyPage() {
         {/* Title */}
         <div>
           <h2 className="text-xl font-semibold text-gray-900 dark:text-white">Privacy Policy</h2>
-          <p className="mt-1 text-sm text-gray-500 dark:text-gray-400">Effective date: December 2, 2026</p>
+          <p className="mt-1 text-sm text-gray-500 dark:text-gray-400">Effective date: December 4, 2026</p>
           <p className="mt-3 text-sm text-gray-700 dark:text-gray-300 leading-relaxed">
             Empowered Vote operates civic engagement tools including Empowered Accounts
             (login.empowered.vote), CompassV2, Essentials, Validation Quests, and related
@@ -174,6 +174,7 @@ export default function PrivacyPage() {
               </Link>
               .
             </li>
+            <li>Delete your account yourself, at any time, from your profile page.</li>
             <li>
               Request a copy of your data, correction of inaccurate data, or deletion of your account
               by emailing{' '}
@@ -199,14 +200,14 @@ export default function PrivacyPage() {
         <div className="space-y-2">
           <h2 className="text-xl font-semibold text-gray-900 dark:text-white">6. Data Retention</h2>
           <p className="text-sm text-gray-700 dark:text-gray-300 leading-relaxed">
-            Your account data is retained for as long as your account is active. If you request
-            account deletion, we will remove your personal data within 30 days, except where
-            retention is required by law or necessary to resolve disputes. Aggregated, anonymized
+            Your account data is retained for as long as your account is active. When you delete
+            your account from your profile page, the deletion happens at once. If you ask us by email
+            to delete it instead, we will do so within 30 days. In both cases we may keep data where
+            the law requires it or where it is needed to resolve a dispute. Aggregated, anonymized
             data may be retained indefinitely.
           </p>
           <p className="text-sm text-gray-700 dark:text-gray-300 leading-relaxed">
-            You can delete your account from your profile page. Deletion is immediate and cannot be
-            undone. We erase your public name, sign-in details and private details. To stop anyone
+            Deletion cannot be undone. We erase your public name, sign-in details and private details. To stop anyone
             taking your public name, we keep a scrambled code made from it for 90 days. The code
             cannot be turned back into the name. Debate records you took part in stay, shown as
             &quot;Deleted member&quot;.
