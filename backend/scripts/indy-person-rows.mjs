@@ -138,8 +138,14 @@ function main() {
     if (!topics.some((t) => t.topic_key === k)) die(`notes names a topic_key not in the bundle: ${k}`);
   }
 
+  // "…and none of it addresses this question" is nonsense when there is no record
+  // to refer back to, and that case is real: Jaclyn Fries was appointed 2026-11-23,
+  // and no county row officer sponsors council proposals at all.
+  const hasRecord = Boolean(rec && rec.counts && rec.counts.total > 0) || Boolean(seated.record_clause);
+  const recordJoin = hasRecord ? ', and none of it addresses this question' : '';
+
   const leverBlank = (topicKey) =>
-    `${recordClause}, and none of it addresses this question. Also examined: ${bioClause}${extraSearches}. ` +
+    `${recordClause}${recordJoin}. Also examined: ${bioClause}${extraSearches}. ` +
     `No source examined places them on one of the five stances rather than another, so no value is recorded.` +
     (notes[topicKey] ? ` ${notes[topicKey]}` : '');
 
