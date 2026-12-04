@@ -235,26 +235,25 @@ export async function deleteAccountCompletely(
 
 export type SelfDeletionCheck = 'ok' | 'STAFF_ACCOUNT' | 'CONFIRM_MISMATCH';
 
-/** The word an account with no public name types to confirm. Case-sensitive. */
-export const NO_NAME_CONFIRM_WORD = 'DELETE';
+/**
+ * What every member types to confirm, with or without a public name (decision 2026-12-04, after the live test:
+ * members did not remember their public name). Compared ignoring case, outer spaces and repeated inner spaces.
+ */
+export const CONFIRM_PHRASE = 'delete my account';
+
+/** The typed text, normalised the way the dialog normalises it. */
+export function matchesConfirmPhrase(typed: string): boolean {
+  return typed.trim().replace(/\s+/g, ' ').toLowerCase() === CONFIRM_PHRASE;
+}
 
 /**
  * May this member delete their own account with this confirmation? Staff may not: any row in public.user_roles
  * (revoked rows count too: past compass edits hold NO ACTION foreign keys in inform.* that would stop a deletion part-way),
- * or a row in public.admin_users. Their account is removed by an administrator. Everyone else must type their current public name (case and outer spaces
- * ignored), or DELETE when the account has no public name.
- *
- * The name is read through id_vault.names_for_accounts (SECURITY DEFINER, granted to ev_api): ev_api has no
- * privileges on behavior.pseudonyms itself.
+ * or a row in public.admin_users. Their account is removed by an administrator. Everyone else types CONFIRM_PHRASE.
  */
 export async function checkSelfDeletion(userId: string, confirm: string, db: Queryable = pool): Promise<SelfDeletionCheck> {
   if (await isStaffAccount(userId, db)) return 'STAFF_ACCOUNT';
-
-  const name = await vaultName(userId, db);
-  const typed = confirm.trim();
-
-  if (name) return typed.toLowerCase() === name.trim().toLowerCase() ? 'ok' : 'CONFIRM_MISMATCH';
-  return typed === NO_NAME_CONFIRM_WORD ? 'ok' : 'CONFIRM_MISMATCH';
+  return matchesConfirmPhrase(confirm) ? 'ok' : 'CONFIRM_MISMATCH';
 }
 
 /** Any public.user_roles row (revoked too) or a public.admin_users row. */
@@ -268,7 +267,10 @@ async function isStaffAccount(userId: string, db: Queryable): Promise<boolean> {
   return staff.rows.length > 0;
 }
 
-/** The current public name from the vault (null when the account has none). */
+/**
+ * The current public name from the vault (null when the account has none). Read through id_vault.names_for_accounts
+ * (SECURITY DEFINER, granted to ev_api): ev_api has no privileges on behavior.pseudonyms itself.
+ */
 async function vaultName(userId: string, db: Queryable): Promise<string | null> {
   const names = await db.query<{ display_name: string | null }>(
     'SELECT display_name FROM id_vault.names_for_accounts(ARRAY[$1::uuid])',
@@ -278,8 +280,8 @@ async function vaultName(userId: string, db: Queryable): Promise<string | null> 
 }
 
 export interface SelfDeletionStatus {
-  /** 'name': the member types their public name; 'word': they type DELETE. The same rule checkSelfDeletion applies. */
-  mode: 'name' | 'word';
+  /** The account has a public name (Connect): the dialog then says the name is erased and held for 90 days. */
+  hasPublicName: boolean;
   /** Staff accounts are removed by an administrator (the POST answers 403 STAFF_ACCOUNT). */
   staff: boolean;
   /** A row would stop the deletion (the POST answers 409 ACCOUNT_DELETE_BLOCKED). */
@@ -296,5 +298,5 @@ export async function getSelfDeletionStatus(userId: string, db: Queryable = pool
     vaultName(userId, db),
     findDeleteBlockers(userId, db),
   ]);
-  return { mode: name ? 'name' : 'word', staff, blocked: blockers.length > 0 };
+  return { hasPublicName: Boolean(name), staff, blocked: blockers.length > 0 };
 }
