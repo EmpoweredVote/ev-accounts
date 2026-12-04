@@ -183,7 +183,7 @@ and read back again. Skip own-words seats at approval unless this topic's blind 
 
 ```bash
 python3 -I scripts/stage5/close_state.py --profile {{PROFILE}} --state {{xx}} \
-  --session <session A .jsonl> --session <this session's .jsonl> --batch {{xx}}-01
+  $(python3 -I scripts/stage5/leg.py sessions --profile {{PROFILE}} --state {{xx}}) --batch {{xx}}-01
 ```
 
 It writes the usage file, the search effect, `{{S}}/{{xx}}/MEASURES.md` and a hand-over skeleton. Fill the rows it

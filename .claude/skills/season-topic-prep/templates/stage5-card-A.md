@@ -124,7 +124,8 @@ set `verified` to today, and run `python3 -I scripts/stage5/legislature.py check
 only: no topic, no rung, no person. Commit it with the store files, by pathspec. Then close out:
 
 ```bash
-python3 -I scripts/stage5/close_state.py --profile {{PROFILE}} --state {{xx}} --session <this session's .jsonl> --leg A
+python3 -I scripts/stage5/close_state.py --profile {{PROFILE}} --state {{xx}} --leg A \
+  $(python3 -I scripts/stage5/leg.py sessions --profile {{PROFILE}} --state {{xx}})
 ```
 
 ## HANDOVER-A.md — ten parts, one page

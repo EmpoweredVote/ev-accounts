@@ -1,0 +1,104 @@
+{
+  "place": "Indianapolis (Consolidated City of Indianapolis and Marion County)",
+  "census_place_geoid": "1836003",
+  "stored_as": {
+    "governments.geo_id": "18097",
+    "governments.mtfcc": "G4020",
+    "governments.name": "Marion County, Indiana, US",
+    "government_id": "10dc8fce-2722-4301-a896-3bcad3d5e01e",
+    "note": "A COUNTY geoid, not the 7-character place geoid. Any coverage query keyed on length(geo_id)=7 reports Indiana's largest city as absent. See PROGRAM.md section 3."
+  },
+  "read_on": "2026-12-03",
+  "read_by": "chris@empowered.vote (DESKTOP-G6KDNN2)",
+  "scope_of_this_reading": "Headshot sourcing for the 24 seated officeholders with no photo, plus a roster-currency check on the 25-member council. This was NOT a full re-seed; terms and districts were not re-sourced.",
+
+  "structure_as_held": {
+    "offices_total": 64,
+    "seated": 63,
+    "vacant": 1,
+    "breakdown": {
+      "City-County Council": 25,
+      "Office of the Mayor": 1,
+      "Marion Superior Court Judge": 28,
+      "Indiana Circuit Court Judge - 19th Circuit": 1,
+      "county row officers": 9
+    },
+    "vacant_seat": {
+      "office": "Sheriff",
+      "office_id": "ad15e649-a298-4333-9569-cdf72b48a0ee",
+      "verdict": "CORRECTLY VACANT as held",
+      "reason": "Kerry Forestal resigned in early November 2026 after winning an Indiana Senate seat; the Indiana Constitution bars holding both. Chief Deputy Reginald Roney Sr. is interim. Kelvis Williams takes office 2027-01-01.",
+      "action": "None now. Seat Williams on or after 2027-01-01, not before."
+    }
+  },
+
+  "access": {
+    "council_roster": {
+      "method": "Public GraphQL endpoint behind the indy.gov SPA, found in the site's own vendor bundle.",
+      "endpoint": "https://api-us-east-1-indy.graphcms.com/v2/ckp3xrh1i657g01xp53az2mv4/master",
+      "query": "{ people(first:500){ id title name agency_group image { url width height fileName mimeType } } }",
+      "why_this_and_not_scraping": "www.indy.gov serves a 1.5 KB JS app shell for every agency URL - a clean HTTP 200 with no roster in it. The CMS returns 41 people across 14 agency groups, and each person's NAME and IMAGE are fields of the SAME record, so the name/photo pairing is the city's own rather than inferred from page order or filename. That removes the off-by-one class entirely.",
+      "legistar": "NOT APPLICABLE. Indianapolis is not a Legistar client; webapi.legistar.com returns 'LegistarConnectionString setting is not set up' for indianapolis, indy and indianapolis-in."
+    },
+    "judges": {
+      "indyjudges.org": "IndyBar's judicial-retention site. Flat /<first>-<last> slugs listed on the homepage. 17 existing rows were sourced here. It carries a page for Jeffrey Marchal that shows a STOCK PLACEHOLDER (img1.wsimg.com/isteam/stock/4008), not a portrait - so a 200 and a page is not a photo. It does not list Klineman, Dietrick or Clark Rogers at all.",
+      "indycourts.org": "The Marion Superior Court's own site (Squarespace). Publishes only the county seal and building photographs. No judge portraits anywhere.",
+      "verdict": "4 of 28 Superior Court judges have no freely-usable portrait. Ballotpedia was NOT used: its person photos are candidate-submitted and it cannot license them."
+    },
+    "waf": "None encountered. Plain curl with a full browser header set reached indy.gov, indyjudges.org and indycourts.org."
+  },
+
+  "licence": {
+    "value_written": "unknown",
+    "applies_to": "all 18 council headshots",
+    "evidence": "indy.gov publishes a Privacy Policy and NO photo, media, press-kit or copyright policy. Checked 2026-12-03 against the CMS activity list (600 activities): a 'privacy-policy' activity exists; there is no terms-of-use activity, and the 'press-releases' / Media Center activity has an empty description. The privacy policy text covers data collection and cookies only and says nothing about reuse of site content.",
+    "reasoning": "Only FEDERAL works are public domain (17 USC 105). A city's are not, and silence is not a grant. Do not upgrade this to press_use without reading a statement that grants it.",
+    "contrast": "Same rule, opposite answer, as Fishers (press_use, because its Media Toolkit offers the Mayor's headshot to reporters) and the same answer as Noblesville (unknown)."
+  },
+
+  "roster_drift_found": {
+    "summary": "23 of 25 councillors matched our data by name. Both mismatches were real seat changes we had missed, each confirmed against named reporting.",
+    "district_10": {
+      "we_held": "Ali Brown",
+      "actually": "Shaila Mulholland",
+      "ali_brown_resigned": "2026-09-10",
+      "mulholland_sworn_in": "2026-10-05",
+      "reason": "Brown left to lead the Indiana Alliance of Boys & Girls Clubs; Democratic precinct committee members caucused to fill the seat.",
+      "cms_state": "indy.gov already lists Mulholland and has dropped Brown."
+    },
+    "district_11": {
+      "we_held": "Crista Lee Wells",
+      "actually": "Jaclyn Fries",
+      "wells_resignation_effective": "2026-10-31",
+      "fries_caucus_win": "2026-11-23",
+      "caucus_margin": "11-3 over Carla Simon",
+      "cms_state": "indy.gov still listed Wells on 2026-12-03 and did not yet list Fries - so the CMS is authoritative for the pairing but LAGS on turnover. Do not treat it as a currency check on its own."
+    },
+    "lesson": "The CMS is the right source for name->photo, and the wrong source for who currently holds a seat. Cross-check turnover against reporting before trusting either our data or the city's roster."
+  },
+
+  "work_done": {
+    "CC_0586": {
+      "what": "18 council headshots - essentials.politician_images (type='default', licence 'unknown') plus politicians.photo_custom_url and photo_origin_url.",
+      "applied": "2026-12-03",
+      "controls": "Two tampers watched red on two different gates: a name mismatch fired pre-check 1 (the namesake guard, '1 of 18'); a wrong licence fired the post-verify ('0 of 18'). One change per tamper, each asserted present before the run.",
+      "verified": "57 of 63 seated officeholders now carry both the scalar and the image row, and the two agree. All 18 files serve live at 600x750 over HTTP."
+    },
+    "CC_0587": {
+      "what": "Council turnover. Vacated D10 (Ali Brown, term_end 2026-09-10) and D11 (Crista Lee Wells, term_end 2026-10-31); created and seated Shaila Mulholland (D10, 2026-10-05, sworn-in date) and Jaclyn Fries (D11, 2026-11-23, CAUCUS date); dated Josh Masquelier's previously undated D21 term to 2026-09-02; seated Mulholland's headshot.",
+      "applied": "2026-12-03",
+      "fries_caveat": "2026-11-23 is the caucus date, NOT an oath date - no outlet published her swearing-in. An undated row was not possible: the exclusion constraint office_terms_no_overlap treats a NULL term_start as unbounded, so it would overlap Wells's closed term. The 'month' convention's 2026-11-01 was rejected because it would erase the real 2026-11-01..2026-11-22 vacancy. Sharpen when the oath date is published.",
+      "controls": "Three tampers watched red on three different gates: an emptied plan table fired the incumbency guard's plan-wiring check; a wrong Mulholland date fired the post-verify date assertion; omitting the is_vacant clear fired the is_vacant trap check.",
+      "incumbency_guard": "gated. Reported '5 planned, 0 with a race row in the last year' - the legitimate no-races case, distinguishable from a mis-pointed plan table only because the plan count is 5. The drift branch could NOT be exercised: with zero race rows in scope there is nothing to drift.",
+      "verified": "All 25 council seats now match the city's own roster by name. 24 of 25 carry a headshot; only Fries has none."
+    }
+  },
+
+  "still_open": {
+    "headshots": "5 with no source: 4 Marion Superior Court judges (Christina R Klineman, Patrick J Dietrick, Jeffrey L Marchal, Clark Rogers) and Jaclyn Fries (D11), who has no published portrait anywhere.",
+    "stances": "Zero compass responses for all 63 seated officeholders. Operator scope set 2026-12-03: Mayor + 25 council + 8 row officers = 34 runs.",
+    "sheriff": "Seat Kelvis Williams on or after 2027-01-01.",
+    "fries_term_start": "Sharpen D11 term_start from the caucus date 2026-11-23 to the oath date once published.",
+    "undated_tenures": "22 of 25 council terms remain undated (term_start NULL, start_precision 'unknown') from CC_0185. Only D10, D11 and D21 are dated. Indianapolis is part of the 315-seat undated tail."
+  }
+}
