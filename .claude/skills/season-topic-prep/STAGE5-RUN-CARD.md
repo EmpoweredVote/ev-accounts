@@ -59,6 +59,9 @@ Coding a chair, ruling on a flag and writing a summary are the only judgment ste
 
 ## After a ruling: code some people again
 
+As a slim leg (ruling 2026-12-03): `leg.py job --card round --profile $P --state xx --name <round> [--ids f --why f]`;
+federal: `leg.py job --card federal --profile $P --unit federal`; late bills and held people: `--card finish`.
+
 ```bash
 python3 -I scripts/stage5/run_state.py --profile $P --state xx --round <name> --ids <ids file> --why <why file>
 python3 -I scripts/stage5/bill_table.py affected <table> <late bill ids…> --ids <ids file> --out <file>   # who a late bill moves

@@ -1694,6 +1694,44 @@ print(json.dumps({'session_id': sid, 'result': reply, 'num_turns': turns}))
 
 
 @check
+def leg_job_runs_federal_rounds_and_finishes_as_slim_legs(t):
+    """Ruling 2026-12-03: every Stage 5 run is slim. Federal, re-code rounds and finishes had no leg, so they ran in
+    desktop sessions at about three times the cost a step. `leg.py job --card …` runs any card through the same chain."""
+    os.makedirs(t); P, S = topic_folder(t, control_groups=['1:7']); C, bin_ = f'{t}/stub', f'{t}/bin'; os.makedirs(C); os.makedirs(bin_)
+    open(f'{bin_}/claude', 'w').write(FAKE_CLAUDE); os.chmod(f'{bin_}/claude', 0o755)
+    env = dict(os.environ, STUB_DIR=C, PATH=bin_ + os.pathsep + os.environ['PATH']); env.pop('STAGE5_NO_DB_WRITE', None)
+    def job(reply, *a):
+        open(f'{C}/reply.txt', 'w').write(reply)
+        for f in ('call.json', 'calls.jsonl', 'n.txt'):
+            if os.path.exists(f'{C}/{f}'): os.remove(f'{C}/{f}')
+        p = subprocess.run([sys.executable, '-I', os.path.join(TOOLS, 'leg.py'), 'job', '--profile', P, *a], capture_output=True, text=True, env=env)
+        return p, (json.load(open(f'{C}/call.json')) if os.path.exists(f'{C}/call.json') else None)
+    p, c = job('Set-up done.\n\nDONE federal', '--card', 'federal', '--unit', 'federal')
+    assert p.returncode == 0 and p.stdout.strip() == 'DONE federal', (p.returncode, p.stdout, p.stderr[-400:])
+    a = c['argv']; card = open(f'{S}/us/CARD-federal.md').read()
+    assert c['no_write'] == '1' and '--safe-mode' in a and a[a.index('--model') + 1] == 'opus', 'a job is a slim leg: no writes, Opus, safe mode'
+    assert '# Job card — federal' in a[1] and 'You are running this card as a slim session' in a[1] and f'{S}/us/desk/QUESTION-federal-<n>.md' in a[1] and '{{' not in a[1]
+    assert f'--profile {P} --unit federal' in card and '{{' not in card, card
+    st = json.load(open(f'{S}/us/desk/leg-federal.json')); assert st['last'] == 'DONE federal' and st['leg'] == 'federal', st
+    p, c = job('DONE federal', '--card', 'federal', '--unit', 'federal'); assert p.returncode != 0 and c is None and 'already DONE' in p.stderr, 'a finished job is not run twice'
+    p, c = job('DONE x', '--card', 'federal', '--state', 'zz'); assert p.returncode != 0 and c is None, 'federal goes with --unit federal'
+    p, c = job('DONE x', '--card', 'round', '--state', 'zz'); assert p.returncode != 0 and c is None and '--name' in p.stderr, 'a round needs a name'
+    open(f'{t}/ids.txt', 'w').write('p1\n'); open(f'{t}/why.txt', 'w').write('a ruling\n')
+    p, c = job(f'STOP question {S}/zz/desk/QUESTION-round-sb1-1.md', '--card', 'round', '--state', 'zz', '--name', 'sb1', '--ids', f'{t}/ids.txt', '--why', f'{t}/why.txt')
+    assert p.returncode == 10, (p.stdout, p.stderr[-300:])
+    card = open(f'{S}/zz/CARD-round-sb1.md').read(); assert f'--state zz --round sb1 --ids {t}/ids.txt --why {t}/why.txt' in card and 'DONE round-sb1' in card, card
+    p, c = job('DONE finish', '--card', 'finish', '--state', 'zz'); assert p.returncode == 0 and f'{S}/batches/zz-ids.txt' in open(f'{S}/zz/CARD-finish.md').read()
+    open(f'{t}/mine.md', 'w').write('# my card {{NOPE}}\n')
+    p, c = job('DONE mine', '--card', f'{t}/mine.md', '--state', 'zz'); assert p.returncode != 0 and c is None and 'unfilled slot' in p.stderr, 'an unfilled slot starts nothing'
+    open(f'{t}/mine.md', 'w').write('# my card for {{xx}}\n')
+    p, c = job('DONE mine', '--card', f'{t}/mine.md', '--state', 'zz'); assert p.returncode == 0 and '# my card for zz' in c['argv'][1], 'a card file of your own'
+    T = os.path.normpath(os.path.join(HERE, '..', '..', '..', '.claude', 'skills', 'season-topic-prep', 'templates'))
+    for j in ('federal', 'round', 'finish'):
+        x = open(f'{T}/stage5-job-{j}.md').read()
+        for word in ('gun', 'firearm', 'voter', 'rung 5'): assert word not in x, f'stage5-job-{j}.md names {word!r}'
+
+
+@check
 def leg_starts_a_slim_session_that_cannot_write_and_turns_its_last_line_into_a_stop(t):
     """A leg is the card plus the slim rules, started slim with the no-write flag; only a listed last line counts."""
     os.makedirs(t); P, S = topic_folder(t, control_groups=['1:7']); C, bin_ = f'{t}/stub', f'{t}/bin'; os.makedirs(C); os.makedirs(bin_)
