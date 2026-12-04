@@ -40,6 +40,10 @@
 --         USING (((SELECT auth.uid()) = id) AND (deleted_at IS NULL)) WITH CHECK (same)
 -- All three were PERMISSIVE.
 -- Overwrites no data.
+-- APPLIED to prod 2026-12-04 with apply-migration-file.mjs (dry run OK first; a tampered copy without the civic_spaces
+-- revoke failed the gate). Read back after: anon/authenticated hold SELECT only on all six; only the three SELECT
+-- policies remain; ev_api and civic_spaces_app keep UPDATE. Applied before the PATCH /me code merges (safe: no screen
+-- uses the revoked paths, and the server writes with its own role for WorkOS sign-ins).
 
 BEGIN;
 
