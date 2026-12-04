@@ -250,6 +250,57 @@ cd backend && npx tsx scripts/stance-gate.ts --dir data/stance-research/2026-12-
 🔴 For a member whose surname is shared, the generator **refuses to run** without a hand-written
 `record_clause`; that guard exists because the index counts both Browns under one name.
 
+## 🔴🔴 The 29 judges — PROBED 2026-12-04, and the answer is DO NOT RUN THE WAVE
+
+The batch covered 34 of the 64 Indianapolis offices. The missing block is **28 Marion Superior
+Court judges plus 1 Circuit Court judge**, and 8 of the 60 topics are judicial questions written
+for exactly those people. That looked like the obvious next wave. **It is not.**
+
+**1. They do not campaign, so nothing makes them state a position.** Our own data says it
+(`faces_retention_vote = true`, `is_appointed_position = true`, `partisan_type = nonpartisan` on
+all 28), and the Indiana Judicial Branch confirms it: Marion Superior Court judges are appointed
+and then stand for **retention** — approval or rejection, **no opponent**. HEA 1033, signed
+2026-03-04, added IC 33-33-49-13.8: the Marion County Judicial Selection Committee now interviews
+each judge, votes on their suitability, and only those found suitable reach the retention ballot.
+No opponent means no contest, no campaign and no candidate questionnaire.
+
+**2. The ethics rule discourages the very statements the compass needs.** Indiana Code of Judicial
+Conduct **Rule 4.1(A)(13)** bars pledges, promises or commitments on issues likely to come before
+the court. Comment [15] does permit "statements or announcements of personal views", so it is not
+a total bar — but the commentary warns in terms that **questionnaire responses may themselves be
+read as prohibited commitments**, which is why judicial questionnaires are avoided.
+
+**3. The one systematic source is explicitly biographical.** `indyjudges.org` (Indianapolis Bar
+Association) carries 26 judge profiles of 1,500–3,500 characters. Every one is headed "Biography
+and photo courtesy of Judge X" and is pure career history. 🔴 Its roster is **a different vintage
+from ours** — it lists Gaither, Kendrick, McMath, Melton and Sheward, who hold no seat in our
+data, and omits Davis, Klineman, Rogers, Ayers, Gary Miller, Rothenberg and Dietrick.
+- ⚠ **Fetch it WITHOUT `curl --compressed`.** With that flag it returns **HTTP 200 and zero
+  bytes**; without it, 157 KB. The same flag silently emptied chipindy.org and axios.com.
+
+**4. The positive control found nothing.** The two judges most likely to have spoken — David
+Certo (long-serving, Veterans Court, chaired the IMPD Citizens Police Complaint Board) and the one
+elected Circuit judge — returned no statement of approach. Certo's searches return **Florida's**
+Marion County.
+
+▶ **The one lead worth keeping:** the MCJSC **public interviews**. Judges answer questions about
+their approach on the record, in public, and the committee publishes a schedule and press
+releases. If a transcript or recording exists, that is the only source that could seat a judicial
+chair. Start there, not with a 29-person wave.
+
+### 🔴 A seat that looks wrong, found while probing — DO NOT FIX FROM THIS NOTE ALONE
+
+We hold **Sheryl Lynch** on `Indiana Circuit Court Judge - 19th Circuit`. The succession appears to
+be **Lynch (2015-01-01 → 2021-12-31) → Tiffany Vivo (2022, lost a special election) → Amber
+Collins-Gebrehiwet (2023-01-01 → 2029-12-31)**. If that is right, the seat is roughly four years
+and two holders stale.
+
+🔴 This is from Ballotpedia, which is a **pointer, not a record** — confirm against the Indiana
+Judicial Branch's own roster before writing anything, and follow the occupancy rules in
+`backend/migrations/CLAUDE.md` (a dated `office_terms` row, not an edit in place).
+⚠ Also note the in.gov release of 2026-09-23: the MCJSC named ten finalists for **two upcoming
+judicial openings**, so the judicial roster is moving right now.
+
 ### What the whole exercise yielded: 4 seats in 2,040 rows
 
 | person | topic | value | type |
