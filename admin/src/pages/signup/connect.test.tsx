@@ -206,7 +206,7 @@ describe('the upgrade path: code -> who -> name -> done (D34)', () => {
     expect(byId(m, 'su-legal')!.getAttribute('aria-describedby')).toBe('su-legal-why');
     expect(m.container.querySelector('#su-legal-why')!.textContent).toContain('One real person, one voice.');
     expect(byId(m, 'su-address')!.getAttribute('aria-describedby')).toBe('su-address-why');
-    expect(m.container.querySelector('#su-address-why')!.textContent).toContain('encrypted map point');
+    expect(m.container.querySelector('#su-address-why')!.textContent).toContain('We keep your voting districts and the location of the address you gave us, encrypted, so we can update your districts when the lines are redrawn.');
     // no emoji anywhere on the screen; icons are drawn and hidden from screen readers
     expect(text(m)).not.toMatch(/\p{Extended_Pictographic}/u);
     for (const svg of m.container.querySelectorAll('svg')) expect(svg.getAttribute('aria-hidden')).toBe('true');

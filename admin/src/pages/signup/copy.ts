@@ -48,7 +48,7 @@ export const COPY = {
     nameWhy: 'Someone can be held accountable if the rules are broken.',
     addressLabel: 'Your home street address',
     addressWhyLead: 'Your own representatives and local issues.',
-    addressWhy: 'We keep your voting districts and an encrypted map point. No P.O. boxes.',
+    addressWhy: 'We keep your voting districts and the location of the address you gave us, encrypted, so we can update your districts when the lines are redrawn. No P.O. boxes.',
     vaultRule: "No one at Empowered Vote can open it alone. It takes two of our four board members acting together, and every opening is logged. We never sell what's inside.",
     publicLead: 'Other members only see your public name.',
     publicRest: 'You choose it on the next step.',
