@@ -103,7 +103,7 @@ Status: **decided**, **deferred** (who, when), or **blocking**.
 | R4 (was 6) | Readers of the Supabase email not moved: admin account pages, invite-quota list, trivia admin | Deferred. Owner: Chris Andrews. When: after launch, before the first non-test member. They show the placeholder for new accounts. |
 | 7 | Email prefix shown as a name in nav, leaderboards, apps | Deferred. Owner: Chris Andrews. When: after launch. Not checked. |
 | 8 | Word lists give 17.5 M names, not 25 M | Decided: enough. |
-| 9 | Account deletion keeps the name | **Open** (section 6, item 2): keep for a time, but think through the right to be forgotten first. Measured: the name row stays, the link goes, the name is held forever. |
+| 9 | Account deletion keeps the name | **Decided 2026-12-04** (section 6, item 2): erase the name and its history on every deletion; keep only a scrambled 90-day hold. Members get a guarded "Delete my account" option. Not built yet. |
 | 10 | Vault link is not yet a protection | **Open goal, stated in section 7.** |
 | 11 | Moderator tools (rename, report a name) | **Decided: after launch** (first week). |
 | 12 | "Renamed recently" tag | Deferred with item 11. |
@@ -115,25 +115,43 @@ Status: **decided**, **deferred** (who, when), or **blocking**.
 | R8 | A client can label a free-form name `generated` and get a number added on a clash. The code still enforces the shape. | Deferred. Cosmetic. |
 | R9 | Hosted WorkOS sign-up (not our page) still creates a Supabase row with the REAL email | Deferred. Check at launch whether hosted sign-up is disabled for new users. |
 | R10 | After a failed code check, keyboard focus drops to the page. The error is still announced. | Deferred. Low. |
-| R11 | Public prior names (D17) | **Open** (section 6, item 5). Not shipped. |
+| R11 | Public prior names (D17) | **Decided 2026-12-04** (section 6, item 5): staff and moderators only, permanently. Nothing to build. |
 
 ## 6. Decisions (Chris, 2026-12-02)
 
 1. **Moderator tools and the "renamed recently" tag: AFTER launch.** Decided. Recommendation kept: build within the first
    week and invite members only until then. The blocklist is a filter, not a wall (`Admln` gets through).
-2. **Deleted accounts and their pseudonym: OPEN, leaning keep for a time.** Chris: the name should stay for at least some
-   time, but the "right to be forgotten" must be thought through first. Today the row stays forever and holds the old
-   name text. Needs a legal/privacy answer (what must be erased, and when) before the first account deletion that
-   matters. Until then nothing changes. Recommended default to propose later: erase the name text on request, keep
-   only a held, unreadable marker for 90 days.
+2. **Deleted accounts and their pseudonym: DECIDED (Chris, 2026-12-04).** Replaces the 2026-12-02 "open, leaning
+   keep for a time".
+   - **Every deletion erases the name**, whoever starts it (member or staff), not only on request: delete the
+     `behavior.pseudonyms` row and all its `behavior.pseudonym_history` rows. No readable copy of the name remains.
+   - **A 90-day hold remains, scrambled.** Only a one-way hash of the lowercased name is kept, so nobody can take the
+     name and pose as the member who left. The hold cannot be read back or listed as a name. (Today's
+     `behavior.pseudonym_holds.name_key` stores the plain lowercased name; the deletion hold must not.)
+   - **Posts and other activity by a deleted member show "Deleted member".**
+   - **Members get a "Delete my account" option.** Deletion is **immediate**: no waiting period, no restore
+     (Chris chose this over a 14-day waiting period, "for now"). Because nothing can be undone, the option is guarded
+     against accidental use: it sits at the bottom of the profile page, apart from other buttons; it opens a screen that
+     says exactly what will be lost; the final button works only after the member types their public name; a
+     confirmation email is sent after deletion.
+   - Before: the row stayed forever holding the name text, with the vault link cascaded away. Members had no delete
+     option; only staff could delete (`DELETE /api/admin/accounts/:userId`). The hand deletions of pseudonym rows during
+     go-live cleanup were not the product behaviour; this decision makes erasure the product behaviour.
+   - Not legal advice: GDPR and several US state laws that cover nonprofits (for example Colorado, Oregon) expect
+     erasure on request. Immediate erasure of the readable name meets that. The privacy page should say what is erased
+     and that a scrambled hold lasts 90 days.
+   - **Not built.** Build is proposed as a separate step.
 3. **Staging database: use the LIVE database for launch testing.** Decided, with the note that a staging database is
    needed at some point. Few members today. This changes B1 and B2 (below). It needs Chris's explicit go in the go-live
    phase: Phase 6 made no production writes.
 4. **Privacy page: update at launch.** Decided. Add WorkOS and Resend; re-check the "no third-party analytics" line
    against the host. Proposed text: "WorkOS: sign-in and email verification. Holds your email address and password.
    Resend: sends our emails to your address."
-5. **Public prior names (D17): OPEN, not decided.** Nothing ships that makes prior names public. If it is decided
-   later, apply it only to changes made after members are told.
+5. **Public prior names (D17): DECIDED (Chris, 2026-12-04): staff and moderators only, permanently.** The intent to
+   make history public later is dropped. The public sees only the current name and the 30-day "renamed recently" tag
+   (D16), which never shows the old name. Why: the main reason to rename is a name that gave too much away, and showing
+   it defeats the fix. If a real need arises later, the only acceptable form is public history for changes made after
+   members are told (the history table keeps dates, so this stays possible). Nothing to build.
 
 ## 7. The privacy goal is still open
 
