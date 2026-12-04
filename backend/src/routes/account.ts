@@ -121,13 +121,20 @@ router.get('/me/activity', requireAuth, requireConnected, async (req, res: Respo
 //   requireVerified:  Blocks unverified-email users (read-only access decision)
 //   requireConnected: Blocks Inform-tier users (AUTH-05: Connected+ only)
 //
-// Updates display_name and/or avatar_url. Unknown fields are stripped silently
+// Updates avatar_url. Unknown fields are stripped silently
 // (Zod default .object() strips unknowns — do NOT use .strict()).
 // Returns 200 with full updated profile (same shape as GET /me).
+//
+// 🔴 The public name is NOT changed here: a display_name answers 409 NAME_CHANGE_NOT_HERE and writes
+// nothing. This route used to take any 1-100 character name and write it straight to public.users and
+// connect.connected_profiles, skipping every public-name rule (sign-up redesign D13-D16: shape,
+// blocklist, official names, uniqueness, 30-day limit, history, 90-day hold) and leaving
+// behavior.pseudonyms on the old name. No screen called it; it was a back door. A name change has one
+// way in: behavior.change_pseudonym.
 // ---------------------------------------------------------------------------
 
 const PatchMeSchema = z.object({
-  display_name: z.string().min(1).max(100).optional(),
+  display_name: z.unknown().optional(),
   avatar_url: z.string().url().max(500).optional(),
 });
 // Note: No .strict() — Zod .object() strips unknown keys by default.
@@ -154,11 +161,17 @@ router.patch(
         return;
       }
 
-      // 2. Require at least one valid field
-      const hasFields =
-        result.data.display_name !== undefined || result.data.avatar_url !== undefined;
+      // 2. The public name has its own route and rules; refuse it here, before any write.
+      if (result.data.display_name !== undefined) {
+        res.status(409).json({
+          code: 'NAME_CHANGE_NOT_HERE',
+          message: 'Your public name cannot be changed here.',
+        });
+        return;
+      }
 
-      if (!hasFields) {
+      // 3. Require at least one valid field
+      if (result.data.avatar_url === undefined) {
         res.status(422).json({
           code: 'VALIDATION_ERROR',
           message: 'No valid fields to update',
@@ -166,50 +179,14 @@ router.patch(
         return;
       }
 
+      // 4. Write avatar_url with the server's own connection. Members have no direct write on
+      //    public.users (revoked in the same change), so the member's token cannot do this.
+      await pool.query(
+        `UPDATE public.users SET avatar_url = $2, updated_at = now() WHERE id = $1`,
+        [authReq.userId, result.data.avatar_url]
+      );
+
       const db = requestDb(authReq.accessToken);
-      const now = new Date().toISOString();
-
-      // 3. Build update payload for public.users
-      // Typed concretely rather than as Record<string, unknown>: postgrest-js
-      // guards .update() with RejectExcessProperties, which cannot prove an
-      // open index signature has no excess columns.
-      const updateFields: {
-        display_name?: string;
-        avatar_url?: string;
-        updated_at?: string;
-      } = {};
-      if (result.data.display_name !== undefined) {
-        updateFields.display_name = result.data.display_name;
-      }
-      if (result.data.avatar_url !== undefined) {
-        updateFields.avatar_url = result.data.avatar_url;
-      }
-
-      updateFields.updated_at = now;
-
-      const { error: updateError } = await db
-        .from('users')
-        .update(updateFields)
-        .eq('id', authReq.userId);
-
-      if (updateError) {
-        console.error('[PATCH /api/account/me] users update failed:', updateError);
-        res.status(500).json({ code: 'INTERNAL_ERROR', message: 'Failed to update profile' });
-        return;
-      }
-
-      // 4. Sync display_name to connected_profiles (non-fatal if it fails)
-      if (result.data.display_name !== undefined) {
-        await pool.query(
-          `UPDATE connect.connected_profiles
-           SET display_name = $2, updated_at = now()
-           WHERE user_id = $1`,
-          [authReq.userId, result.data.display_name]
-        ).catch((err: unknown) => {
-          console.error('[PATCH /api/account/me] connected_profiles sync failed:', err);
-          // Non-fatal: public.users was already updated.
-        });
-      }
 
       // 5. Re-fetch updated records to build authoritative response
       const { data: updatedUser, error: fetchError } = await db
