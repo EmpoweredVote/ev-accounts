@@ -1,0 +1,71 @@
+import { beforeEach, describe, expect, it, vi } from 'vitest';
+
+const importState = vi.fn();
+const query = vi.fn();
+vi.mock('./importer.js', () => ({
+  importState: (...a: unknown[]) => importState(...a),
+  statesWithLegislators: async () => ['CA', 'IN', 'TX'],
+  emptyResult: () => ({ bridgeRows: 0, bills: 0, votes: 0, cosponsors: 0, committees: 0, sessionsSkipped: 0, errors: [] }),
+}));
+vi.mock('./client.js', () => ({ MONTHLY_QUERY_CAP: 10000, readQueriesThisMonth: async () => 10015 }));
+vi.mock('../db.js', () => ({ pool: { query: (...a: unknown[]) => query(...a) } }));
+
+const { runLegiscanRefresh } = await import('./refresh.js');
+
+const ok = (over = {}) => ({ bridgeRows: 0, bills: 0, votes: 0, cosponsors: 0, committees: 0, sessionsSkipped: 2, errors: [], ...over });
+const logged = () => {
+  const calls = query.mock.calls.filter(([sql]) => String(sql).includes('ops.job_run_log'));
+  expect(calls).toHaveLength(1);
+  const [sql, [isOk, metrics]] = calls[0] as [string, [boolean, string]];
+  expect(sql).toMatch(/VALUES \('legiscan'/);
+  return { ok: isOk, metrics: JSON.parse(metrics) };
+};
+
+describe('runLegiscanRefresh writes one ops.job_run_log row per run (job-health rule (i))', () => {
+  beforeEach(() => {
+    importState.mockReset();
+    query.mockReset().mockResolvedValue({ rows: [] });
+    process.env.LEGISCAN_API_KEY = 'test';
+    delete process.env.LEGISCAN_STATES;
+    delete process.env.LEGISCAN_DRY_RUN;
+  });
+
+  it('an all-unchanged week logs every state as loaded', async () => {
+    importState.mockResolvedValue(ok());
+    await runLegiscanRefresh();
+    const r = logged();
+    expect(r.ok).toBe(true);
+    expect(r.metrics).toMatchObject({ states: 3, loaded: 3, failed_states: [], sessions_unchanged: 6, queries_this_month: 10015 });
+  });
+
+  it('a week where every state errors (2026-11-22 shape) logs loaded 0, then still throws for Render', async () => {
+    importState.mockResolvedValue(ok({ sessionsSkipped: 0, errors: ['LegiScan API error: monthly query limit'] }));
+    await expect(runLegiscanRefresh()).rejects.toThrow(/problems in: CA, IN, TX/);
+    const r = logged();
+    expect(r.ok).toBe(false);
+    expect(r.metrics).toMatchObject({ states: 3, loaded: 0, failed_states: ['CA', 'IN', 'TX'] });
+  });
+
+  it('a run stopped by the query budget counts the states it never reached as not loaded', async () => {
+    importState.mockRejectedValue(new Error('LegiScan budget nearly exhausted'));
+    await expect(runLegiscanRefresh()).rejects.toThrow();
+    expect(importState).toHaveBeenCalledTimes(1);
+    expect(logged().metrics).toMatchObject({ states: 3, loaded: 0, failed_states: ['CA'] });
+  });
+
+  it('a dry run or a hand-picked set of states writes no row', async () => {
+    importState.mockResolvedValue(ok());
+    process.env.LEGISCAN_DRY_RUN = '1';
+    await runLegiscanRefresh();
+    delete process.env.LEGISCAN_DRY_RUN;
+    process.env.LEGISCAN_STATES = 'CA';
+    await runLegiscanRefresh();
+    expect(query.mock.calls.filter(([sql]) => String(sql).includes('ops.job_run_log'))).toEqual([]);
+  });
+
+  it('a run-log write that fails does not hide the run\'s own result', async () => {
+    importState.mockResolvedValue(ok());
+    query.mockRejectedValue(new Error('db down'));
+    await expect(runLegiscanRefresh()).resolves.toBeDefined();
+  });
+});
