@@ -25,7 +25,9 @@
 -- Overwrites no data. Adds a NULL column, so every existing code behaves exactly as before.
 -- Grants: the table keeps its grants and RLS (only SELECT policies for authenticated; ev_api writes). The two new
 -- functions are ev_api only.
--- NOT APPLIED. Apply BEFORE the code that calls create_reserved_invite deploys (the change is backward compatible:
+-- APPLIED to prod 2026-12-04 with apply-migration-file.mjs (post-verify passed), before the code merged. Read back:
+-- column + CASCADE FK, trigger enabled, both functions ev_api only (control: now() open), RLS on, 23 codes / 17 used /
+-- 0 reserved. Applied BEFORE the code that calls create_reserved_invite deploys (the change is backward compatible:
 -- a NULL column, a trigger that is a no-op for ordinary codes, one new check status).
 -- Dry run: `node scripts/dry-run-migration.mjs migrations/CA_0460_invite_codes_reserved_for.sql` -> DRY RUN OK, post-verify
 -- passed. Controls watched failing: lock removed; 'reserved' status removed.
