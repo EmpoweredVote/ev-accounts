@@ -585,6 +585,24 @@ def desk_runs_in_a_terminal_with_the_size_guard(t):
 
 
 @check
+def desk_start_refuses_a_topic_whose_lists_are_not_on_master(t):
+    """Voting-rights Minnesota, 2026-12-03: the bill-scan keyword list sat on an unmerged branch, so leg A stopped to
+    patch scan_bills.py. `desk.py start` checks origin/master for each of the topic's lists before it takes a lease."""
+    os.makedirs(t); sys.path.insert(0, TOOLS)
+    import importlib; dk = importlib.import_module('desk'); importlib.reload(dk)
+    sys.path.remove(TOOLS)
+    scan = open(os.path.join(HERE, 'scan_bills.py')).read()
+    assert dk.missing_lists('gun-policy', lambda p: (0, scan)) == [], 'a topic with its list'
+    gap = dk.missing_lists('no-such-topic', lambda p: (0, scan)); assert len(gap) == 1 and 'TOPICS["no-such-topic"]' in gap[0], gap
+    assert dk.missing_lists('gun-policy', lambda p: (128, '')), 'a file git cannot show is a gap, never a pass'
+    assert dk.missing_lists('gun-policy', lambda p: (0, scan.replace('TOPICS["gun-policy"]', 'TOPICS["gun-polic"]'))), 'one letter off is a gap'
+    for path, key, _ in dk.LISTS: assert os.path.exists(os.path.join(HERE, '..', '..', '..', path)), f'{path} is not in this checkout'
+    # where the check sits: after the step is decided, before the lease
+    src = open(os.path.join(TOOLS, 'desk.py')).read(); body = src[src.index('def start():'):src.index('def own_transcript')]
+    assert body.index('missing_lists(') < body.index('-- claim state:'), 'the check runs before the lease is taken'
+
+
+@check
 def desk_write_runs_the_write_stop_as_one_command_and_only_on_a_yes(t):
     """Four states, 2026-11-21: the desk spent 18 to 24 steps on the write stop, finding the commands, the editor id and
     the file names again each time. `desk.py write` is the stop as one step. It writes the database, so: no yes, no

@@ -19,7 +19,9 @@ start   does, in order, and prints one short report:
      tracker shows as `not started` or `part`. A state shown `to approve` comes first: stop and tell the runner;
   4. decides the step from what is on disk and on origin/master: a lease someone holds (stop), no reader yet
      (reader session), or the desk;
-  5. for the desk only: takes the steward lease (`--if-held fail`, never a takeover) and makes the desk card.
+  5. for the desk only: checks that the topic's own lists are on origin/master (LISTS below; voting-rights Minnesota,
+     2026-12-03: the bill-scan list sat on an unmerged branch and leg A stopped to patch scan_bills.py), then takes the
+     steward lease (`--if-held fail`, never a takeover) and makes the desk card.
   Exit 0: desk, card made, the last line names it. Exit 3: this is a reader session, the last line says so.
   Exit 2: stop and tell the runner what the report says. It never asks which state, and never takes a held lease.
 
@@ -112,6 +114,19 @@ def decide_step(f):
     return 'desk', 'reader merged and proved' + ('' if f['openstates'] else '; no data folders linked yet (leg A converts)')
 
 
+# Each list a Stage 5 run needs per topic: (file on origin/master, the text that holds this topic's entry, what it is).
+LISTS = [('backend/scripts/stage5/scan_bills.py', 'TOPICS["{topic}"]', 'the bill scan keyword list (scan_bills.py TOPICS)')]
+
+
+def missing_lists(topic, show):
+    """The topic's lists that origin/master lacks. `show(path)` returns (rc, text) of a file at origin/master."""
+    out = []
+    for path, key, what in LISTS:
+        rc, text = show(path)
+        if rc or key.format(topic=topic) not in text: out.append(f'{what}: no {key.format(topic=topic)} in origin/master:{path}')
+    return out
+
+
 def start():
     prof = json.load(open(opt('--profile', required=True, usage=USAGE))); S, topic = prof['stage5'], prof['topic_key']
     L, stop = [], lambda why: (print('\n'.join(L + [f'STOP: {why}'])), sys.exit(2))
@@ -162,6 +177,9 @@ def start():
     line = f'Next for {topic}: {name}. Step: {step}. Because: {why}; {because}.'
     if step == 'stop': print('\n'.join(L + [line])); sys.exit(2)
     if step == 'reader': print('\n'.join(L + [line, f'READER SESSION for {name} ({xx}): follow the reader hand-off. No lease taken, no card made.'])); sys.exit(3)
+    gaps = missing_lists(topic, lambda path: sh(f'git show origin/master:{path}', ROOT))
+    if gaps: stop('the topic\'s lists are not on origin/master, so leg A would stop to add them: ' + '; '.join(gaps) +
+                  '. Merge the branch that adds them (or add them in a pull request) first. No lease taken.')
     rc, out = sh(f'npm run steward --silent -- claim state:{xx} --label "{prof["label"]} {name} desk" --if-held fail')
     if rc: stop(f'the lease on state:{xx} was not taken: {out[-300:]}')
     L.append(f'lease: state:{xx} taken')
