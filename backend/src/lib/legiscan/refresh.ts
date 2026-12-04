@@ -20,7 +20,7 @@
  * On 2026-11-22 and 2026-11-29 every state failed and only Render's failure email said so.
  */
 import { pool } from '../db.js';
-import { MONTHLY_QUERY_CAP, readQueriesThisMonth } from './client.js';
+import { MONTHLY_QUERY_CAP, readQueriesThisMonth, useProductionShare } from './client.js';
 import { STATE_NAMES, type SessionLabel } from './helpers.js';
 import { emptyResult, importState, statesWithLegislators } from './importer.js';
 
@@ -29,6 +29,7 @@ const truthy = (v: string | undefined) => !!v && !['0', 'false', 'no', ''].inclu
 export async function runLegiscanRefresh(): Promise<ReturnType<typeof emptyResult>> {
   const apiKey = process.env.LEGISCAN_API_KEY;
   if (!apiKey) throw new Error('LEGISCAN_API_KEY is not set');
+  useProductionShare(); // the weekly job, not research (CA_0459)
 
   const dryRun = truthy(process.env.LEGISCAN_DRY_RUN);
   const force = truthy(process.env.LEGISCAN_FORCE);

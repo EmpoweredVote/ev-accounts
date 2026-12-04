@@ -22,7 +22,7 @@
  * Antipartisan rule: LegiScan's party fields are never read.
  */
 import { pool } from '../db.js';
-import { legiscanDatasetZip, legiscanQuery, readQueriesThisMonth, MONTHLY_QUERY_CAP } from '../legiscan/client.js';
+import { legiscanDatasetZip, legiscanQuery, readQueriesThisMonth, MONTHLY_QUERY_CAP, useProductionShare } from '../legiscan/client.js';
 import { normalizeVoteCast, parseIsoDate, type DatasetListEntry } from '../legiscan/helpers.js';
 import { VoteBuffer, isUnchanged, markImported } from '../legiscan/importer.js';
 import { currentCongress, ordinal } from './billStatus.js';
@@ -185,6 +185,7 @@ export async function refreshFederalVotes(apiKey: string, opts: FederalVotesOpti
 export async function runFederalVotesRefresh(): Promise<FederalVotesResult> {
   const apiKey = process.env.LEGISCAN_API_KEY;
   if (!apiKey) throw new Error('LEGISCAN_API_KEY is not set');
+  useProductionShare(); // the weekly job, not research (CA_0459)
   return refreshFederalVotes(apiKey, {
     congress: process.env.FEDERAL_CONGRESS ? Number(process.env.FEDERAL_CONGRESS) : undefined,
     dryRun: truthy(process.env.FEDERAL_VOTES_DRY_RUN),

@@ -94,13 +94,13 @@ ROLLBACK;
 
 def refresh(out, congress):
     """Download LegiScan's latest US dataset for one Congress into <out>/fresh/US-<session_id>/."""
-    key = os.environ['LEGISCAN_API_KEY']
-    def api(**q):
-        url = 'https://api.legiscan.com/?key=' + key + ''.join(f'&{k}={v}' for k, v in q.items())
-        r = subprocess.run(['curl', '-s', '--compressed', '-m', '600', url], capture_output=True, text=True)
-        return json.loads(r.stdout)
+    # Counted, research share (CA_0459): every LegiScan call goes through scripts/lib/legiscan_counted.py.
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'lib'))
+    from legiscan_counted import query
+    def api(op, **q):
+        return query(op, **q)
     sess = None
-    for d in api(op='getDatasetList', state='US').get('datasetlist', []):
+    for d in api('getDatasetList', state='US').get('datasetlist', []):
         m = re.match(r'(\d+)\w+ Congress', d.get('session_name', ''))
         if m and int(m.group(1)) == congress:
             sess = d
@@ -108,9 +108,7 @@ def refresh(out, congress):
         sys.exit(f'no LegiScan dataset for the {congress}th Congress')
     dest = os.path.join(out, 'fresh', f"US-{sess['session_id']}")
     os.makedirs(dest, exist_ok=True)
-    body = api(op='getDataset', id=sess['session_id'], access_key=sess['access_key'])
-    if body.get('status') != 'OK':
-        sys.exit('LegiScan getDataset failed')
+    body = api('getDataset', id=sess['session_id'], access_key=sess['access_key'])
     zpath = os.path.join(out, 'fresh', 'dataset.zip')
     open(zpath, 'wb').write(base64.b64decode(body['dataset']['zip']))
     with zipfile.ZipFile(zpath) as z:
