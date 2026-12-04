@@ -42,6 +42,7 @@
     "check:office-terms-guards": "node scripts/check-office-terms-incumbency-guards.mjs",
     "check:office-terms-guards:list": "node scripts/check-office-terms-incumbency-guards.mjs --list",
     "check:occupancy": "node scripts/check-office-occupancy.mjs",
+    "check:term-start": "node scripts/check-term-start-filter.mjs --selftest && node scripts/check-term-start-filter.mjs",
     "check:cal-access-attribution": "node scripts/check-cal-access-attribution.mjs",
     "check:cal-access-attribution:write": "node scripts/check-cal-access-attribution.mjs --write-baseline",
     "check:ocd-loader": "node scripts/check-ocd-loader-suffix.mjs",

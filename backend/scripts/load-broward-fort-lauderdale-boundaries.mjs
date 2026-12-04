@@ -190,7 +190,7 @@ async function main() {
          JOIN essentials.chambers c ON c.id = o.chamber_id
          JOIN essentials.politicians p ON p.id = t.politician_id
         WHERE c.slug IN ('broward-board-of-county-commissioners','fort-lauderdale-city-commission')
-          AND t.term_start <= DATE '2026-11-02'
+          AND (t.term_start IS NULL OR t.term_start <= DATE '2026-11-02')
           AND (t.term_end IS NULL OR t.term_end >= DATE '2026-11-02')`,
     );
     if (roster.length !== 13) {
