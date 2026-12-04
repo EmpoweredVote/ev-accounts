@@ -81,6 +81,9 @@ otherwise unclear, 🛑 **ask the runner to rule the path** (one question, with 
    proof to register)? Count the people with records on each and on both. If many records sit on one object only,
    say so in the diagnosis; it is path row 1.
 8. 🛑 Path ruling, only when the table does not decide. 📋 Monday step.
+9. Once the path is decided (by the table or the ruling), add one line on its own to `diagnosis.md`:
+   `Path: wording`, `Path: source` or `Path: census-first`. `next_step.py` reads it to pick the topic's next stage;
+   after a census-first re-measure, change it to `wording` or `source`.
 
 ## Splitting or merging a topic
 
