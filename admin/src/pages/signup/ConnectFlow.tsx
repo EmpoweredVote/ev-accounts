@@ -219,7 +219,9 @@ function ConnectFlowReady() {
       else if (c === 'ADDRESS_NOT_FOUND' || c === 'PO_BOX_REJECTED' || c === 'GEOCODER_UNAVAILABLE') {
         setScreen('who');
         setWhoError((COPY.who.errors as Record<string, string>)[c] ?? null);
-      } else setSaveError(COPY.name.saveFailed);
+      } else if (c === 'SESSION_EXPIRED') setSaveError(COPY.name.signedOut);
+      else if (c === 'SESSION_UNAVAILABLE') setSaveError(COPY.name.sessionUnavailable);
+      else setSaveError(COPY.name.saveFailed);
     } finally {
       setBusy(false);
     }

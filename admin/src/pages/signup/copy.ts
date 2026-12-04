@@ -75,6 +75,8 @@ export const COPY = {
       bad_shape: 'Use 5 to 24 letters, numbers, - or _.',
     },
     saveFailed: "We couldn't save your details safely, so we saved nothing. Please try again. If this keeps happening, contact us.",
+    signedOut: 'Your sign-in ran out, so nothing was saved. Sign in again, then open your invite link to finish.',
+    sessionUnavailable: "We couldn't reach the sign-in service, so nothing was saved. Please try again in a moment.",
     race: {
       used: ['Someone used this code first.', "Your email is verified, so your account is safe.", "You don't have a Connect account yet. Ask for a new code, enter it below, and we'll finish setting you up."],
       other: ["Your email is verified, so your account is safe.", "You don't have a Connect account yet. Enter a code below, and we'll finish setting you up."],
