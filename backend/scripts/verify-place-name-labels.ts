@@ -42,9 +42,24 @@ const MIGRATED_ROWS: Record<string, string> = {
   '4752006': 'Nashville',
 };
 
-/** The three CC_0583 wrote, in essentials.governments. */
+/**
+ * The three CC_0583 wrote, in essentials.governments — with 18097 as CC_0585 left it.
+ *
+ * 🔴 18097 IS DELIBERATELY "Marion County" AND NOT "Indianapolis". CC_0583 set it to
+ * Indianapolis that morning; CC_0585 superseded it the same day, because while the two names
+ * collided Indianapolis and Marion County were ONE search entry, so looking up the city
+ * returned the whole county — Beech Grove's and Lawrence's councils included. The city is its
+ * own row already (Census place 1836003, "Indianapolis city (balance)"), so the county row has
+ * to read as the county for the two to separate.
+ *
+ * Expecting "Indianapolis" here reports the CORRECT production state as a failure, which is
+ * what this file did between CC_0585 being applied and 2026-12-03. Do not "fix" a red here by
+ * renaming the row back: that re-merges the two search entries. See CC_0585's header.
+ *
+ * `governments.city` still reads 'Indianapolis' and is asserted separately by CC_0585.
+ */
 const GOV_ROWS: Record<string, string> = {
-  '18097': 'Indianapolis',
+  '18097': 'Marion County',
   '47037': 'Nashville',
   '1319000': 'Columbus',
 };

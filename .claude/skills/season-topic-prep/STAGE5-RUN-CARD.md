@@ -4,6 +4,13 @@ Read this instead of the tools' code. Every flag you need is here. If a command 
 this card; do not read a script to learn its flags, and do not write a one-off script for something below.
 Run all commands from your own worktree's `backend/`. `P=<stage5>/topic-profile.json`, `xx` = the state.
 
+## Start here (ruling 2026-12-03)
+
+Stage 5 runs only as slim sessions. The desk runs in a terminal: run the two lines that
+`python3 -I scripts/stage5/desk.py slim --profile $P --queue <queue> --next <NEXT.md>` prints (they carry the size
+guard). Legs: `leg.py A|B --profile $P --state xx --state-name <Name>`. 🔴 A desktop-app session never runs
+`run_setup.py`, `run_state.py` or `run_recipe.py`: it is for tool fixes and reviews.
+
 ## See where a state stands (reads only, no model use)
 
 ```bash
