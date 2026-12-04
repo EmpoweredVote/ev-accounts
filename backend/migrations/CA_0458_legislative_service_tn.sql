@@ -52,7 +52,10 @@ BEGIN;
 -- Runs once: it refuses if TN already has rows.
 --
 -- ROLLBACK: delete from essentials.legislative_service where source like '%| CA_0458%';
--- STATUS: not applied.
+-- STATUS: APPLIED to prod 2026-12-04 via apply-migration-file.mjs (operator approval: Chris Andrews, after ID-1 /
+--   ADR 0009 merged in #1758). Dry run OK twice before; guards watched failing on tampered copies (open-span count;
+--   a person not seated in TN). After: TN 119 rows / 110 people / 110 open spans / 8 unknown starts, earliest
+--   1994-11-08; AZ 159, CA 170, IN 173 unchanged. McNally absent; Pody's 2011-17 span absent; Howell start unknown.
 -- =============================================================================
 
 DO $$
