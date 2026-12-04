@@ -58,7 +58,7 @@
 -- Overwrites no stored value: it adds one empty table and replaces three function bodies. Existing plain holds are
 --   left as they are; only an erase converts them.
 -- Depends on CA_0449, CA_0450, CA_0451.
--- NOT APPLIED.
+-- APPLIED to prod 2026-12-04 with apply-migration-file.mjs (dry run OK first; post-verify passed; read-only checks after: grants, availability, 13 blocking keys left).
 BEGIN;
 
 CREATE TABLE IF NOT EXISTS behavior.erased_name_holds (

@@ -31,7 +31,7 @@
 -- 🔴 DEPLOY ORDER: Apply CA_0462 and CA_0463 BEFORE the code that calls them merges (feat/account-delete-erasure).
 --   Both are safe with today's code.
 --
--- NOT APPLIED.
+-- APPLIED to prod 2026-12-04 with apply-migration-file.mjs (dry run OK first; post-verify passed; read-only checks after: grants, availability, 13 blocking keys left).
 
 -- CHANGE: read each constraint from the catalog (names are not assumed), drop it, re-add it with ON DELETE SET NULL.
 DO $$
