@@ -79,7 +79,7 @@ export async function workosDeleteByExternalId(id: string, email?: string | null
   const call = (url: string, init: RequestInit = {}) =>
     fetch(url, { ...init, headers, signal: AbortSignal.timeout(WORKOS_TIMEOUT_MS) });
 
-  let workosId: string | null = null;
+  let workosId: string | null;
   const found = await call(`${WORKOS_API}/user_management/users/external_id/${encodeURIComponent(id)}`);
   if (found.ok) {
     const body = (await found.json()) as { id?: unknown };
