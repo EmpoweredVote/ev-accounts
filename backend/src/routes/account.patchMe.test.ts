@@ -20,6 +20,9 @@ const { poolQueryMock, requestDbMock } = vi.hoisted(() => ({
   requestDbMock: vi.fn(),
 }));
 
+// account.ts also holds the self-delete route; its module and the cookie options load env.js.
+vi.mock('../lib/accountDeletion.js', () => ({ checkSelfDeletion: vi.fn(), deleteAccountCompletely: vi.fn(), getSelfDeletionStatus: vi.fn() }));
+vi.mock('../lib/sessionCookies.js', () => ({ evSessionCookieOptions: () => ({}), EV_SESSION_COOKIE: 'ev_session', WOS_SESSION_COOKIE: 'ev_wos_session', WOS_PENDING_COOKIE: 'ev_wos_pending' }));
 vi.mock('../lib/supabase.js', () => ({ supabaseAdmin: {}, requestDb: requestDbMock, adminRpc: vi.fn(async () => ({ data: null })) }));
 vi.mock('../lib/db.js', () => ({ pool: { query: poolQueryMock } }));
 vi.mock('../lib/geocodingService.js', () => ({ geocodeAddress: vi.fn(), GeocodingError: class extends Error {} }));
