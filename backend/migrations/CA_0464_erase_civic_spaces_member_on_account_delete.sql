@@ -52,7 +52,9 @@
 -- DRY RUN 2026-12-04 (dry-run-migration.mjs, rolled back): OK. Self-test passed; cleanup found 1 account and removed
 --   1 profile and 2 memberships; read back inside the transaction: 11 profiles, 0 uuid orphans, 0 fixture slices left.
 --   Control: a copy with the follows DELETE removed FAILED at the self-test's count check, as it must.
--- NOT YET APPLIED.
+-- APPLIED to prod 2026-12-04 with apply-migration-file.mjs (go from Chris Andrews). Self-test OK; cleanup removed
+--   1 profile and 2 memberships. Read back after: 11 profiles, 0 uuid orphans, ev_api may EXECUTE, anon may not,
+--   no fixture left. The code that calls it (this PR) is NOT merged yet.
 BEGIN;
 
 CREATE OR REPLACE FUNCTION id_vault.erase_civic_spaces_member(p_account uuid)
