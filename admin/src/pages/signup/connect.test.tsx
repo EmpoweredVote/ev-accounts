@@ -191,10 +191,25 @@ describe('the upgrade path: code -> who -> name -> done (D34)', () => {
     expect(text(m)).toContain('Step 2 of 3');
     expect(text(m)).not.toContain('Email verified.');
     expect(button(m, 'Back')).not.toBeNull();
-    expect(text(m)).toContain('We never sell your name or address.');
+    // the fields sit inside the sealed vault, named by its heading
+    const vault = m.container.querySelector('section[aria-labelledby]')!;
+    expect(m.container.querySelector(`#${vault.getAttribute('aria-labelledby')}`)!.textContent).toBe(COPY.who.vaultHeading);
+    expect(COPY.who.vaultHeading).toBe('Your name and address go into a sealed vault');
+    expect(vault.contains(byId(m, 'su-legal'))).toBe(true);
+    expect(vault.contains(byId(m, 'su-address'))).toBe(true);
+    expect(vault.textContent).toContain('It takes two of our four board members acting together, and every opening is logged.');
+    expect(vault.textContent).toContain("We never sell what's inside.");
+    // the public side sits outside the vault
+    expect(text(m)).toContain('Other members only see your public name.');
+    expect(vault.textContent).not.toContain('Other members only see your public name.');
     // each "why we ask" line is plain text tied to its field
     expect(byId(m, 'su-legal')!.getAttribute('aria-describedby')).toBe('su-legal-why');
-    expect(m.container.querySelector('#su-legal-why')!.textContent).toContain('so each member is one real person');
+    expect(m.container.querySelector('#su-legal-why')!.textContent).toContain('One real person, one voice.');
+    expect(byId(m, 'su-address')!.getAttribute('aria-describedby')).toBe('su-address-why');
+    expect(m.container.querySelector('#su-address-why')!.textContent).toContain('encrypted map point');
+    // no emoji anywhere on the screen; icons are drawn and hidden from screen readers
+    expect(text(m)).not.toMatch(/\p{Extended_Pictographic}/u);
+    for (const svg of m.container.querySelectorAll('svg')) expect(svg.getAttribute('aria-hidden')).toBe('true');
     await fillWho(m);
     expect(headingText(m)).toBe('Choose your public name');
     expect(text(m)).toContain('Step 3 of 3');
@@ -287,6 +302,8 @@ describe('failures keep nothing (D24) and keep what was typed', () => {
       await fillWho(m);
       expect(headingText(m)).toBe('Who you are, kept sealed');
       expect(m.container.querySelector('#su-address-err')!.textContent).toBe(COPY.who.errors[code]);
+      expect(m.container.querySelector('#su-address-err')!.getAttribute('role')).toBe('alert');
+      expect(byId(m, 'su-address')!.getAttribute('aria-describedby')).toBe('su-address-why su-address-err');
       expect(byId(m, 'su-legal')!.value).toBe('Ada Lovelace'); // still there
       await cleanup();
     }
