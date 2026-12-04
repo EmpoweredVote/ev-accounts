@@ -102,6 +102,7 @@ import { pool as enginePool } from './lib/db.js';
 import { pool as triviaPool } from './trivia/config/database.js';
 import robotsRouter from './routes/robots.js';
 import { trustProxy } from './lib/trustProxy.js';
+import { signupAlerts, signupErrorWatch } from './lib/signupAlerts.js';
 
 const app = express();
 
@@ -154,8 +155,9 @@ app.use(express.json());
 
 // Routes
 app.use('/api/health', healthRouter);
-app.use('/api/auth', authRouter);
-app.use('/api/signup', signupRedesignRouter);
+// Emails an alert on any 5xx under these two paths (at most one email an hour). See lib/signupAlerts.ts.
+app.use('/api/auth', signupErrorWatch(signupAlerts), authRouter);
+app.use('/api/signup', signupErrorWatch(signupAlerts), signupRedesignRouter);
 app.use('/api/account/profile', profileRouter);
 app.use('/api/account', accountRouter);
 app.use('/api/invites', invitesRouter);

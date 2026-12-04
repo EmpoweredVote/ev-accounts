@@ -172,6 +172,7 @@ router.post('/finish', finishLimiter, requireAuth, async (req: Request, res: Res
   if (result.code === 'NAME_TAKEN') {
     try { suggestion = await suggestName(); } catch { /* no suggestion; the client shows "taken" alone */ }
   }
+  res.locals.errorCode = result.code; // named in the error alert when the answer is a 5xx (lib/signupAlerts.ts)
   res.status(FINISH_STATUS[result.code]).json({ code: result.code, ...(suggestion ? { suggestion } : {}) });
 });
 
