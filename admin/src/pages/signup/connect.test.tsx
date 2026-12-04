@@ -17,6 +17,7 @@ const state = {
   codeStatus: 'ok' as string, codeHttp: 200, addressHttp: 200, addressCode: '', suggest: 'SwiftCedarOtter',
   nameStatus: 'available', finishHttp: 201, finishBody: { ok: true, display_name: 'SwiftCedarOtter', city: 'BLOOMINGTON', state: 'IN', districts_matched: true, welcome_email_sent: true } as Record<string, unknown>,
   tier: 'inform',
+  sessionToken: '' as string,
 };
 
 const ME = (tier: string) => ({ id: 'u1', email: 'ada@example.org', is_admin: false, tier, completed_onboarding: false });
@@ -29,7 +30,7 @@ beforeEach(() => {
   calls = [];
   Object.assign(state, {
     codeStatus: 'ok', codeHttp: 200, addressHttp: 200, addressCode: '', suggest: 'SwiftCedarOtter', nameStatus: 'available', finishHttp: 201,
-    finishBody: { ok: true, display_name: 'SwiftCedarOtter', city: 'BLOOMINGTON', state: 'IN', districts_matched: true, welcome_email_sent: true }, tier: 'inform',
+    finishBody: { ok: true, display_name: 'SwiftCedarOtter', city: 'BLOOMINGTON', state: 'IN', districts_matched: true, welcome_email_sent: true }, tier: 'inform', sessionToken: '',
   });
   leavePage.mockReset();
   clearCapturedCode();
@@ -54,6 +55,7 @@ beforeEach(() => {
     if (url.endsWith('/auth/workos/authenticate')) return json(200, { status: 'email_verification_required' });
     if (url.endsWith('/auth/workos/verify-email')) return json(200, { access_token: 'TOK' });
     if (url.endsWith('/account/me')) return json(200, ME(state.tier));
+    if (url.endsWith('/auth/session')) return state.sessionToken ? json(200, { access_token: state.sessionToken }) : json(401, {});
     return json(404, {});
   }));
 });
@@ -405,6 +407,33 @@ describe('failures keep nothing (D24) and keep what was typed', () => {
     await blur(byId(m, 'su-name'));
     await flush();
     expect(m.container.querySelector('[aria-live="polite"]')!.textContent).toBe('FreeName99 is available.');
+  });
+
+  it('an expired sign-in at the last step is renewed and the account is made (found live 2026-12-04)', async () => {
+    signIn();
+    state.sessionToken = 'TOK2';
+    let first = true;
+    const realFetch = globalThis.fetch;
+    vi.stubGlobal('fetch', vi.fn(async (input: RequestInfo | URL, init?: RequestInit) => {
+      if (String(input).endsWith('/signup/finish') && first) { first = false; return json(401, { code: 'UNAUTHORIZED' }); }
+      return realFetch(input, init);
+    }));
+    const m = await mount(routes, '/signup/connect');
+    await toWho(m); await fillWho(m);
+    await submit(form(m)); await flush();
+    expect(headingText(m)).toBe("You're in, SwiftCedarOtter.");
+    const fins = calls.filter((c) => c.url.endsWith('/signup/finish'));
+    expect(fins[fins.length - 1]!.auth).toBe('Bearer TOK2');
+  });
+
+  it('a sign-in that really ended says so, instead of "we saved nothing"', async () => {
+    signIn();
+    state.finishHttp = 401; state.finishBody = { code: 'UNAUTHORIZED' };
+    const m = await mount(routes, '/signup/connect');
+    await toWho(m); await fillWho(m);
+    await submit(form(m)); await flush();
+    expect(text(m)).toContain(COPY.name.signedOut);
+    expect(text(m)).not.toContain(COPY.name.saveFailed);
   });
 
   it('CODE_RESERVED at the last step shows the reserved message in the code panel', async () => {
