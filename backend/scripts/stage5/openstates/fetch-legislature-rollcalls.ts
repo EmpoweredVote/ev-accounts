@@ -386,9 +386,16 @@ function utSession(session: string): string | null {
   if (/^\d{4}$/.test(session)) return `${session}GS`; // Open States calls the General Session by its year
   return /^\d{4}S\d{1,2}$/.test(session) ? session : null;
 }
+/**
+ * The site's file name for a bill: its letters, then its number padded so the two make six characters (HB0237,
+ * HR0001, HCR001, SJR012, and a special session's HB1001 and HJR101). Every one of the 5,497 bill addresses of 2021 on
+ * in the 2026-11 Open States dump fits this; padding to four digits gave HCR0001 and HJR0101, which answer 404.
+ */
 function utBill(bill: string): string | null {
   const m = UT_BILL.exec(bill.trim());
-  return m ? `${[m[1], m[2], m[3]].filter(Boolean).join('').toUpperCase()}${m[4].padStart(4, '0')}` : null;
+  if (!m) return null;
+  const letters = [m[1], m[2], m[3]].filter(Boolean).join('').toUpperCase();
+  return `${letters}${m[4].padStart(6 - letters.length, '0')}`;
 }
 
 const OH_BILL = /^([HS])\.?\s*(B|R|J\.?\s*R|C\.?\s*R)\.?\s*0*([1-9]\d{0,3})$/i;
@@ -1443,7 +1450,7 @@ async function main(): Promise<void> {
 
   let last = -Infinity;
   let asked = 0;
-  /** A paced GET, kept on disk. A 429 or 503 is waited out twice, then it is an error: nothing is guessed. */
+  /** A paced GET, kept on disk. A 429 or any 5xx is waited out twice, then it is an error: nothing is guessed. */
   async function get(url: string, gap: number): Promise<string> {
     // California: a file on this machine (caPubinfo.ts), never a request
     if (isPubinfoDoc(url)) return pubinfoBody(url);
@@ -1482,7 +1489,9 @@ async function main(): Promise<void> {
         if (attempt < 2) { console.error(`  ${why} for ${url}; again in 30 s`); await new Promise((r) => setTimeout(r, 30_000)); continue; }
         throw new Error(`${why} for ${url}`, { cause: e });
       }
-      if ((res.status === 429 || res.status === 503) && attempt < 2) { await new Promise((r) => setTimeout(r, 30_000)); continue; }
+      // le.utah.gov answered a 502 and, hours later, a 500 at its crawl delay (2026-12-04), and served each page a moment
+      // later: a server error is the server's, not the page's, so it is waited out like a 429
+      if ((res.status === 429 || res.status >= 500) && attempt < 2) { await new Promise((r) => setTimeout(r, 30_000)); continue; }
       if (manual) {
         const loc = res.headers.get('location');
         if (res.status < 300 || res.status > 399 || !loc) throw new Error(`HTTP ${res.status} and no redirect for ${url}`);
