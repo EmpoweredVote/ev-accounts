@@ -26,6 +26,15 @@
 --   behavior.create_pseudonym(uuid, text, text)            — from CA_0451
 --   behavior.change_pseudonym(uuid, text, text, text, text) — from CA_0451
 --   The prior bodies are in those two files verbatim. Grants are restated as they were.
+--   The old hold clauses, verbatim, so this file records the old rule on its own:
+--     CA_0449 name_is_available:
+--       AND NOT EXISTS (SELECT 1 FROM behavior.pseudonym_holds
+--                        WHERE name_key = lower(btrim(p_name)) AND held_until > now());
+--     CA_0451 create_pseudonym:
+--       IF EXISTS (SELECT 1 FROM behavior.pseudonym_holds
+--                   WHERE name_key = lower(v_candidate) AND held_until > now()) THEN
+--     CA_0451 change_pseudonym:
+--       IF EXISTS (SELECT 1 FROM behavior.pseudonym_holds WHERE name_key = lower(v_new) AND held_until > now()) THEN
 --
 -- ACCESS MODEL: as CA_0449 / CA_0450. RLS on with no policies, no table privilege for PUBLIC, anon, authenticated
 --   or ev_api; every function SECURITY DEFINER with search_path = ''. The new table has no account column (D9).
@@ -197,9 +206,9 @@ BEGIN
   IF NOT FOUND THEN RETURN; END IF;
 
   SELECT array_agg(k ORDER BY k) INTO v_keys
-    FROM (SELECT lower(display_name) AS k FROM behavior.pseudonyms WHERE pseudonym_id = p_pseudonym
+    FROM (SELECT lower(btrim(display_name)) AS k FROM behavior.pseudonyms WHERE pseudonym_id = p_pseudonym
           UNION
-          SELECT lower(old_name) FROM behavior.pseudonym_history WHERE pseudonym_id = p_pseudonym) s;
+          SELECT lower(btrim(old_name)) FROM behavior.pseudonym_history WHERE pseudonym_id = p_pseudonym) s;
 
   FOREACH v_key IN ARRAY v_keys LOOP
     PERFORM pg_advisory_xact_lock(hashtext(v_key));
@@ -240,6 +249,7 @@ DECLARE
   v_sfx  text := substr(md5(random()::text || clock_timestamp()::text), 1, 8);
   v_cur  text := 'zzErTest_' || v_sfx;
   v_old  text := 'zzErOld_'  || v_sfx;
+  v_exp  text := 'zzErExp_'  || v_sfx;
   v_id   uuid;
   v_n    int;
   v_hit  boolean;
@@ -291,6 +301,16 @@ BEGIN
     IF SQLERRM = 'NAME_TAKEN' THEN v_hit := true; ELSE RAISE; END IF;
   END;
   IF NOT v_hit THEN RAISE EXCEPTION 'create_pseudonym accepted a name under a hashed hold'; END IF;
+
+  -- An expired hashed hold does not hold: a fresh name with a past held_until is available.
+  INSERT INTO behavior.erased_name_holds (name_hash, held_until)
+  VALUES (sha256(convert_to(lower(v_exp), 'UTF8')), now() - interval '1 day');
+  IF NOT behavior.name_is_available(v_exp) THEN
+    RAISE EXCEPTION 'an expired hashed hold still makes a name unavailable';
+  END IF;
+  DELETE FROM behavior.erased_name_holds WHERE name_hash = sha256(convert_to(lower(v_exp), 'UTF8'));
+  GET DIAGNOSTICS v_n = ROW_COUNT;
+  IF v_n <> 1 THEN RAISE EXCEPTION 'expired-hold fixture cleanup removed % row(s) (want 1)', v_n; END IF;
 
   -- An account with no pseudonym: false, and nothing written.
   IF id_vault.erase_account_pseudonym(gen_random_uuid()) THEN
