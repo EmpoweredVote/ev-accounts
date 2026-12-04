@@ -24,11 +24,21 @@ import { env } from './env.js';
 
 const USER = '11111111-1111-1111-1111-111111111111';
 
-/** A database that answers the blocker check with `blockers` and the erase with `erased`. */
-function dbFor(order: string[], blockers: string[], erased = true, eraseError?: unknown): DeletionDeps['db'] {
+/**
+ * A database that answers the blocker check with `blockers`, the civic-spaces erase with `civicError` (when given)
+ * or a count, and the name erase with `erased`.
+ */
+function dbFor(
+  order: string[], blockers: string[], erased = true, eraseError?: unknown, civicError?: unknown,
+): DeletionDeps['db'] {
   return {
     query: vi.fn(async (sql: string) => {
       if (sql.includes('id_vault.account_delete_blockers')) { order.push('blockers'); return { rows: [{ blockers }] }; }
+      if (sql.includes('id_vault.erase_civic_spaces_member')) {
+        order.push('civic');
+        if (civicError) throw civicError;
+        return { rows: [{ removed: { profiles: 1, memberships: 2 } }] };
+      }
       order.push('erase');
       if (eraseError) throw eraseError;
       return { rows: [{ erased }] };
@@ -56,7 +66,7 @@ describe('deleteAccountCompletely', () => {
     const order: string[] = [];
     const deps = makeDeps(order);
     const result = await deleteAccountCompletely(USER, deps);
-    expect(order).toEqual(['getEmail', 'blockers', 'erase', 'workos', 'supabase', 'send']);
+    expect(order).toEqual(['getEmail', 'blockers', 'erase', 'civic', 'workos', 'supabase', 'send']);
     expect(result).toEqual({ nameErased: true, workosDeleted: true, emailSent: true });
     // The blocker check and the erase go through SECURITY DEFINER functions, with the account id as a parameter.
     const [bsql, bparams] = (deps.db.query as ReturnType<typeof vi.fn>).mock.calls[0];
@@ -65,7 +75,32 @@ describe('deleteAccountCompletely', () => {
     const [sql, params] = (deps.db.query as ReturnType<typeof vi.fn>).mock.calls[1];
     expect(String(sql)).toContain('id_vault.erase_account_pseudonym($1');
     expect(params).toEqual([USER]);
+    // The civic-spaces copy of the name, memberships and links: a SECURITY DEFINER function, the id as a parameter.
+    const [csql, cparams] = (deps.db.query as ReturnType<typeof vi.fn>).mock.calls[2];
+    expect(String(csql)).toContain('id_vault.erase_civic_spaces_member($1');
+    expect(cparams).toEqual([USER]);
     expect(deps.sendConfirmation).toHaveBeenCalledWith('member@example.com');
+  });
+
+  it('a civic-spaces erase error throws ERASE_FAILED and stops before WorkOS; a second run completes', async () => {
+    const order: string[] = [];
+    const deps = makeDeps(order, {
+      db: dbFor(order, [], true, undefined, Object.assign(new Error('row for Blue-Otter'), { code: '40P01' })),
+    });
+    await expect(deleteAccountCompletely(USER, deps)).rejects.toMatchObject({ code: 'ERASE_FAILED', step: 'erase_civic_spaces' });
+    expect(order).toEqual(['getEmail', 'blockers', 'erase', 'civic']);
+    expect(deps.workos.deleteByExternalId).not.toHaveBeenCalled();
+    expect(deps.supabaseDeleteUser).not.toHaveBeenCalled();
+    const logged = JSON.stringify((console.error as unknown as ReturnType<typeof vi.fn>).mock.calls);
+    expect(logged).toContain('40P01');
+    expect(logged).not.toContain('Blue-Otter');
+
+    // The name is already erased (the second erase answers false); the civic step runs again and the deletion finishes.
+    const order2: string[] = [];
+    const second = makeDeps(order2, { db: dbFor(order2, [], false) });
+    const result = await deleteAccountCompletely(USER, second);
+    expect(order2).toEqual(['getEmail', 'blockers', 'erase', 'civic', 'workos', 'supabase', 'send']);
+    expect(result).toEqual({ nameErased: false, workosDeleted: true, emailSent: true });
   });
 
   it('a second run after a WorkOS failure completes', async () => {
