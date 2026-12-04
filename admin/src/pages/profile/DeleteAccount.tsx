@@ -1,5 +1,6 @@
 import { useEffect, useId, useRef, useState } from 'react';
 import { apiFetch } from '../../lib/api';
+import { useNavigate } from 'react-router';
 import { useAuthStore } from '../../store/authStore';
 import { workosSignOut } from '../../lib/workosAuth';
 
@@ -15,6 +16,7 @@ function matches(typed: string, publicName: string | null): boolean {
 }
 
 export function DeletedNotice() {
+  useEffect(() => { useAuthStore.getState().clearAuth(); }, []);
   return (
     <div className="max-w-xl mx-auto px-4 py-16 text-center" role="status">
       <p className="text-base text-gray-900 dark:text-white">{GOODBYE}</p>
@@ -25,18 +27,16 @@ export function DeletedNotice() {
 export default function DeleteAccount({
   publicName,
   isStaff,
-  onDeleted,
 }: {
   publicName: string | null;
   isStaff: boolean;
-  onDeleted?: () => void;
 }) {
   const [open, setOpen] = useState(false);
   const [typed, setTyped] = useState('');
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [staff, setStaff] = useState(false);
-  const [done, setDone] = useState(false);
+  const navigate = useNavigate();
   const titleId = useId();
   const inputRef = useRef<HTMLInputElement>(null);
   const linkRef = useRef<HTMLButtonElement>(null);
@@ -85,10 +85,9 @@ export default function DeleteAccount({
       await apiFetch('/account/me/delete', { method: 'POST', body: JSON.stringify({ confirm: typed }) });
       // The server already cleared the session cookies; this ends the WorkOS session on this device.
       try { await workosSignOut(); } catch { /* ignore */ }
-      useAuthStore.getState().clearAuth();
-      setOpen(false);
-      setDone(true);
-      onDeleted?.();
+      // Auth is cleared by the goodbye page once it is on screen: clearing here would let AuthGuard
+      // send the profile page to /login before the navigation lands.
+      navigate('/account-deleted', { replace: true });
     } catch (e) {
       const code = (e as { code?: string }).code;
       if (code === 'STAFF_ACCOUNT') { setOpen(false); setStaff(true); }
@@ -99,7 +98,6 @@ export default function DeleteAccount({
     }
   }
 
-  if (done) return <DeletedNotice />;
   if (isStaff || staff) {
     return <p className="text-sm text-gray-500 dark:text-gray-400">{STAFF_TEXT}</p>;
   }

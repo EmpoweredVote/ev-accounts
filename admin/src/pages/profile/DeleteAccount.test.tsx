@@ -3,6 +3,9 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 import { act } from 'react';
 import DeleteAccount from './DeleteAccount';
 import { useAuthStore } from '../../store/authStore';
+import { Route, Routes } from 'react-router';
+import { AuthGuard } from '../../components/AuthGuard';
+import { DeletedNotice } from './DeleteAccount';
 import { button, cleanup, click, flush, json, mount, text, type, type Mounted } from '../signup/testkit';
 
 const workosSignOut = vi.fn();
@@ -99,14 +102,16 @@ describe('DeleteAccount', () => {
   });
 
   it('success signs out and shows the goodbye text', async () => {
-    const onDeleted = vi.fn();
     const clearSpy = vi.spyOn(useAuthStore.getState(), 'clearAuth');
-    const m = await mount(<DeleteAccount publicName="Ada" isStaff={false} onDeleted={onDeleted} />);
+    const m = await mount(
+      <Routes>
+        <Route path="/account-deleted" element={<DeletedNotice />} />
+        <Route path="/" element={<DeleteAccount publicName="Ada" isStaff={false} />} />
+      </Routes>);
     await open(m); await type(field(m), 'Ada');
     await click(finalBtn(m)); await flush();
     expect(workosSignOut).toHaveBeenCalled();
     expect(clearSpy).toHaveBeenCalled();
-    expect(onDeleted).toHaveBeenCalled();
     expect(text(m)).toContain('Your account has been deleted. We sent a confirmation to your email.');
     expect(m.container.querySelector('[role="dialog"]')).toBeNull();
   });
@@ -148,6 +153,34 @@ describe('DeleteAccount', () => {
     expect(document.activeElement).toBe(field(m));
     await act(async () => { field(m).dispatchEvent(new KeyboardEvent('keydown', { key: 'Tab', shiftKey: true, bubbles: true, cancelable: true })); });
     expect(document.activeElement).toBe(last);
-    void cancel;
+    await act(async () => { cancel.focus(); });
+    const items = [field(m), cancel, last];
+    const seen: Element[] = [];
+    for (const _ of items) { seen.push(document.activeElement!); await act(async () => { document.activeElement!.dispatchEvent(new KeyboardEvent('keydown', { key: 'Tab', bubbles: true, cancelable: true })); }); }
+    expect(seen).toContain(cancel);
+    expect(document.activeElement).toBe(cancel);
+  });
+
+  it('deleting from /profile ends on the goodbye text, not the login form', async () => {
+    useAuthStore.getState().setAuth('TOK', { id: 'u1', email: 'a@b.org', isAdmin: false, tier: 'connected', completedOnboarding: true });
+    const m = await mount(
+      <Routes>
+        <Route path="/login" element={<p>LOGIN FORM</p>} />
+        <Route path="/account-deleted" element={<DeletedNotice />} />
+        <Route element={<AuthGuard />}>
+          <Route path="/profile" element={<DeleteAccount publicName="Ada" isStaff={false} />} />
+        </Route>
+      </Routes>, '/profile');
+    await open(m); await type(field(m), 'Ada');
+    await click(finalBtn(m)); await flush();
+    expect(text(m)).toContain('Your account has been deleted. We sent a confirmation to your email.');
+    expect(text(m)).not.toContain('LOGIN FORM');
+  });
+
+  it('/account-deleted renders with nobody signed in', async () => {
+    useAuthStore.getState().clearAuth();
+    const m = await mount(
+      <Routes><Route path="/account-deleted" element={<DeletedNotice />} /></Routes>, '/account-deleted');
+    expect(text(m)).toContain('Your account has been deleted.');
   });
 });
