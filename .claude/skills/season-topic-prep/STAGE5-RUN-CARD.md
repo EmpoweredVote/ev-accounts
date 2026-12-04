@@ -18,6 +18,8 @@ python3 -I scripts/stage5/run_state.py --profile $P --state xx --status
 ```
 
 Prints people in scope, record codes, second-pass codes, search-plan counts, open flags, early-check file.
+Instead of inline Python: `--person <id or name>` (one person's codes, search file, batch rows, verdict),
+`--wave <dir>` (one line per agent, failures first), `--line` (the state's tracker row). Each at most 40 lines.
 
 ## Which bills matter (never page bill texts)
 

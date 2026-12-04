@@ -1424,6 +1424,39 @@ def close_state_measures_whole_sessions_waits_and_refuses_to_replace_hand_work(t
     assert run('close_state.py', *args, '--session', f'{t}/proj/main/none.jsonl', ok=False).returncode != 0
 
 
+
+@check
+def run_state_reads_one_person_one_wave_and_one_tracker_line(t):
+    """Token-cost spec 2026-12-03, 6.3: a fifth of the main sessions' calls were inline Python reading one person's
+    files, a wave's results or the tracker. `run_state.py --person / --wave / --line` print each in at most 40 lines."""
+    os.makedirs(t); P, S = topic_folder(t, control_groups=['1:7'])
+    rs = lambda *a: run('run_state.py', '--profile', P, '--state', 'zz', *a).stdout
+    os.makedirs(f'{S}/codes'); os.makedirs(f'{S}/zz/find'); B = f'{S}/write/zz-01'; os.makedirs(B)
+    json.dump({'politician_id': 'a', 'outcome': 'seated', 'value': '4', 'coded_by': 'stage5-coder', 'coded_at': '2026-12-01', 'finding_ids': ['f1', 'f2'], 'reasoning': 'Yea on HB 1.'}, open(f'{S}/codes/a.json', 'w'))
+    json.dump({'politician_id': 'a', 'searched': {}, 'findings': [{'kind': 'record', 'url': 'https://x.gov/hb1', 'date': '2025'}, {'kind': 'own-words', 'url': 'https://x.gov/n', 'date': '2026'}]}, open(f'{S}/zz/find/a.json', 'w'))
+    open(f'{B}/research.csv', 'w').write('full_name,value,blank_reason,source_url_1,source_url_2\nPerson A,4,,https://x.gov/hb1,\nPerson D,,no-stance,,\n')
+    open(f'{B}/evidence.csv', 'w').write('full_name,source_url,snippet\nPerson A,https://x.gov/hb1,s1\nPerson A,https://x.gov/hb1,s2\n')
+    json.dump([{'full_name': 'Person A', 'action': 'review', 'value': 4, 'verified_sources': ['u'], 'failed_urls': []}], open(f'{B}/publish-report.json', 'w'))
+    open(f'{B}/held.txt', 'w').write('d\n')
+    out = rs('--person', 'a')
+    assert 'PERSON Person A (a)' in out and 'second-pass code: seated 4, by stage5-coder' in out and '2 finding(s): Yea on HB 1.' in out, out
+    assert 'search file: 2 finding(s) (record 1, own-words 1)' in out and 'https://x.gov/hb1' in out and 'record code: none' in out, out
+    assert 'batch zz-01: research value 4, 1 source(s), 2 evidence row(s); verifier review value 4, 1 verified, 0 failed URL(s)' in out, out
+    out = rs('--person', 'person d'); assert 'PERSON Person D (d)' in out and 'batch zz-01: held research value -' in out and '(no-stance)' in out, out
+    assert 'give the id' in rs('--person', 'person') and 'no one' in rs('--person', 'nobody'), 'several matches or none: say so'
+    W = f'{t}/wave'; os.makedirs(W)
+    for i in range(45): json.dump({'is_error': False, 'num_turns': 3, 'result': f'done\nwrote {i}'}, open(f'{W}/ok{i:02}.result.json', 'w'))
+    json.dump({'is_error': True, 'num_turns': 1, 'result': 'hit the fetch cap'}, open(f'{W}/zz-bad.result.json', 'w')); open(f'{W}/zz-bad.err', 'w').write('Error: cap\n')
+    open(f'{W}/zz-nojson.result.json', 'w').write('not json'); open(f'{W}/zz-nojson.err', 'w').write('')
+    out = rs('--wave', W).splitlines()
+    assert out[0].endswith('47 agent(s), 45 ok, 2 failed') and out[1].startswith('  FAIL zz-bad') and 'stderr: Error: cap' in out[1] and out[2].startswith('  FAIL zz-nojson'), out[:3]
+    assert len(out) <= 41 and out[-1].strip().startswith('…'), (len(out), out[-1])
+    assert 'ok00: turns 3: wrote 0' in '\n'.join(out), 'the last line of each reply'
+    open(f'{S}/PROGRESS.md', 'w').write('# x\n\nRead 2026-12-04T00:40Z from the draft season.\n\n| state | status |\n|---|---|\n| YY | done |\n| ZZ | part | 1 of 4 |\n')
+    out = rs('--line'); assert out.splitlines()[0].startswith('REPORT zz') and '| ZZ | part | 1 of 4 |' in out and 'Read 2026-12-04T00:40Z' in out and '| YY' not in out, out
+    os.remove(f'{S}/PROGRESS.md'); assert 'no row for ZZ' in rs('--line')
+    for a in (('--person', 'a'), ('--wave', W), ('--line',)): assert len(rs(*a).splitlines()) <= 41, a
+
 def topic_folder(t, **over):
     """A made-up topic's stage5 folder with a config, rulings, a roster of four and one stored bill. Returns (profile path, stage5)."""
     P = profile(t, topic_name='made-up topic', search={'subjects': ['widget limits;', 'widget permits.'], 'words': ['widget', 'gadget'],
