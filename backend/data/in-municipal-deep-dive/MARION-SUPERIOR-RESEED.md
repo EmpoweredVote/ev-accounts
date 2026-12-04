@@ -1,10 +1,55 @@
-# Marion Superior Court — re-seed as 35 county-wide seats
+# Marion Superior Court — re-seed as county-wide seats
 
-**Written 2026-12-04.** Everything needed to execute this cold. The finding behind it is in
+**Written 2026-12-04. ✅ EXECUTED 2026-12-03 as `CC_0589`, applied to production and verified
+end-to-end against the live address-search endpoint.** The finding behind it is in
 [`INDIANAPOLIS-STANCES.md`](INDIANAPOLIS-STANCES.md) § "The 28 … offices are RETENTION BALLOT
-QUESTIONS" (merged in #1762); this file is the plan.
+QUESTIONS" (merged in #1762); this file was the plan.
 
-🔴 Nothing below has been applied. No slot has been reserved yet.
+---
+
+## ✅ WHAT WAS ACTUALLY LANDED — AND THE FOUR PLACES THIS PLAN WAS WRONG
+
+🔴 **The target is 36 seats, not 35, and the roster below has four corrections.** Read
+`backend/migrations/CC_0589_marion_superior_court_36_seats.sql` — its header carries every source.
+The plan was written from the court directory alone; reading the Indiana Supreme Court's own orders
+moved four rows. In short:
+
+| plan said | truth | source |
+|---|---|---|
+| 35 seats | **36** (IC 33-33-49-6; and 34 sitting + 2 published vacancies) | statute, plus the count |
+| decide whether Freese holds a seat | **he does not** — a Judge Pro Tempore under Trial Rule 63 covers a seat, never holds one | order 26S-MS-343 |
+| close Gary L Miller, "not on the bench" | **still a judge**, term ends 2026-12-31 | press release 2026-03-13 |
+| reuse Osborn's office for an arrival | **his seat is vacant**, dated 2026-10-02 | order 26S-MS-343 |
+| no dates exist for anyone | **Ayers and McMath are dated** (2024-03-15 / 2024-07-13) | orders 24S-MS-110b, 24S-MS-62 |
+
+End state: **36 offices · 1 chamber · 1 county-wide `JUDICIAL` district · 35 seated · 1 vacant.**
+From 2027-01-01 that becomes 34 seated and 2 vacant, which is what the state publishes.
+The 238 unflagged drift baseline did not move.
+
+🔴 **A JUDGE PRO TEMPORE IS THE COVER FOR A VACANCY, NEVER THE HOLDER OF ONE.** Indiana appoints one
+every time a Marion seat empties — Shaheed into Court 4 for Ayers in 2024, Freese into Court 21 for
+Osborn in 2026 — and the order ends the moment the real successor is sworn. Seating a pro tem would
+have published a Hendricks County senior judge as a sitting Marion judge, and the directory, which
+prints him among the judges, would have looked like confirmation.
+
+🔴 **A ROSTER THAT OMITS A NAME IS NOT A DATE.** The 2026-11-30 directory omits Gary L Miller, who
+sits until 2026-12-31, and still lists Katie Melnick and Michelle Waymire as magistrates six days
+after they were appointed judges. It is authoritative for who sits; it is not a term table.
+
+### ▶ Still open after CC_0589
+
+- **Seat Melnick and Waymire.** Appointed 2026-11-24 to Courts 21 and 20. Neither has taken the
+  bench. Wait for the Supreme Court order that gives the day they assume their duties — that is what
+  24S-MS-110b did for McMath — then seat them and clear the two vacancy flags.
+- **The Indiana Supreme Court has the SAME defect.** Five districts, `Indiana Supreme Court Justice
+  (Retain Goff?)` and four more, one office each, on `State of Indiana`. Same shape, same fix, a
+  fifth the size. Not touched by CC_0589.
+- **Eight of the nine arrivals have no `term_start`.** Nothing publishes when they took the bench.
+  Do not fill these from an aggregator.
+
+---
+
+## The original plan follows, unedited except for this banner.
 
 ---
 
