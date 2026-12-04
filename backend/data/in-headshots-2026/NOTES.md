@@ -137,12 +137,163 @@ two Hammond people this batch did not bind.
 - **John Reed** and **Kellie Streeter** — both get the Indiana statehouse-dome graphic, 403,152 B,
   **byte-identical to each other**. It decodes perfectly and it is not a face.
 
+---
+
+# Batch 2 — `CC_0596`, applied 2026-12-04: Lafayette 9, South Bend 9
+
+Indiana's live faceless count: **1,629 → 1,612** (LOCAL 246 → 228; the COUNTY tier moved +1 on its
+own between the two reads, which is ordinary churn, not this file).
+
+Pipeline directory: `pipeline2/`. 🔴 **Each batch keeps its own**, because `matches.json` is what
+fetch, crop, upload and the generator all read: a second harvest written over the first quietly
+rewrites the evidence behind a migration that has already been applied.
+
+## Two new page shapes, and neither is the alt rule
+
+Batch 1 bound everything on **mode 1** — the image's own `alt` carries the person's full name.
+Neither of these cities publishes that shape, and "they publish no portraits" would have been false.
+
+**Mode 3 — Lafayette (CivicPlus).** The `alt` is part of the surname alone (`"Ahlersmeyer"`,
+`"Williamson"`, `"Hession-Weiss"`) and the whole name sits in the text immediately after the image.
+The rule: every word of the alt must be a word of this person's name, their last name-word must be
+among them, **and the person's whole name must be at the FRONT of the text beside the image.**
+
+> 🔴 **The front is the whole point.** The text after ONE image runs on into the names of everyone
+> further down the list — read the probe output: Ahlersmeyer's adjacent text continues into Brown
+> and then Downing. A `contains` test binds one face to the whole council.
+
+⚠ The alt test began as `alt === surname` and refused two people whose alt is only *part* of the
+surname. Widening it to the word-subset rule above took Lafayette from 7 of 11 to 9 of 11.
+
+**Mode 2 — South Bend.** No roster of portraits exists at all; each official has a page at
+`/official/<their-name>/` and the portrait on it has an **empty** alt. The slug must carry the whole
+name, and the image must appear on **no other** of the city's person-pages — an image shared between
+two of them is chrome or a group photograph. 4 of 9 also carry the name in the filename
+(`page-per-person`); the other 5 do not (`page-slug-only`) and are always badged "verify face".
+
+⚠ The first version of mode 2 demanded that the filename name them too, and bound 4 of 11. Five
+South Bend portraits have positional filenames (`IMG_8577.jpeg`,
+`2025-SB-City-Council-and-Clerk-43-scaled.jpg`). The cross-page collision test does the work the
+second carrier would, and reaches 9 of 11.
+
+## 🔴🔴 The control said the front-of-text rule was working. It was not.
+
+Changing `startsWith` to `includes` and re-running Lafayette produced a **byte-identical** binding.
+The front test decided nothing there: no two Lafayette officials share a surname, so the alt test
+alone separated all nine. **A control set uniform in the property a test depends on cannot test
+that property.**
+
+Both halves were fixed, and neither is cosmetic:
+
+- CONTROL 5 in `harvest-cities.mjs` now measures how many of a city's people pass the alt test on
+  one image — the only situation in which the front test decides anything — and prints, in plain
+  words, that the rule changed nothing when no two surnames collide. It no longer claims a
+  safeguard it has not watched work.
+- **`fixture-surname-collision.mjs`** varies that property: two councillors surnamed Brown on one
+  page, with the portraits in a different order from the names, **served over real HTTP on
+  127.0.0.1 so the unchanged harvest runs against it** — same fetch, same parser, same binder,
+  nothing stubbed. Arm 1: each Brown takes their own face. Arm 2: one change, `startsWith` →
+  `includes`, and the duplicate-binding guard throws. Both arms behaved.
+  - ⚠ It deadlocked first: `execFileSync` blocks the parent's event loop, so the fixture server
+    could never answer the child it had just spawned. The control **hung**, which reads as neither
+    a pass nor a fail. The child runs async now.
+
+▶ Run the fixture before trusting mode 3 on a new city.
+
+## Framing: the detector is blind on these pages, so the ruler is drawn instead
+
+Lafayette's nine are a seated council-chamber shot. The head measured **20–25% of the frame**
+against **38–42%** on two crops already live from `CC_0595` — a straight 4:5 cut would have put nine
+tiny faces on the grid beside Carmel's.
+
+🔴 `framing.mjs` could not measure them. It scans down from the frame's own top corners, and there
+is a US flag and an Indiana flag behind every head: it answered **"0%" for eight of the nine**.
+That is a blind detector, not a small headroom, and the number alone reads as a finding.
+
+**`grid.mjs`** is the answer: it draws a labelled 10% rule over each production crop **and over two
+crops already live**, so geometry is read off coordinates against production rather than judged by
+eye. A per-person zoom and vertical centre were computed from those readings, applied, and
+re-measured twice. All nine Lafayette heads now sit at **37–39% of frame with 11.7–15.9% headroom**,
+inside the house band and matching the baseline. Six tiles still read "0%" — every one is the blind
+detector against a flag or a dark studio sweep, confirmed by looking at the drawn line.
+
+## Two tools lied about this batch until they were fixed
+
+- **`build-sheet.mjs`** told the reviewer every portrait was bound "by the image's own alt text".
+  That is mode 1, and batch 2 uses none of it. A reviewer approving a face has to be told which
+  evidence they are trusting. Each card now names its real binding and shows the alt separately.
+- **`gen-city-migration.mjs`** reproduced batch 1's entire header prose over batch 2 — Carmel,
+  Hammond, Elkhart and Warsaw; mode 1 stated as THE rule; a gap of 1,659; those four cities'
+  copyright footers. 🔴 **A migration header is the only place the claim behind its rows can ever
+  be checked again, so one describing somebody else's batch is worse than none — it reads as
+  evidence.** The generator now takes a batch name and carries a loud warning that the prose must
+  be rewritten per batch; `CC_0596`'s header was rewritten and then checked: every batch-1 city
+  name in it sits on a line that also says `CC_0595`.
+
+## Ten tampers, ten gates, and two had to be re-aimed twice
+
+| gate | tamper |
+| --- | --- |
+| P1 count | drop a row |
+| P1 digest | change only the reviewed pin |
+| P2 | rename one person |
+| P3 | give one person a photo first, inside the transaction |
+| P4 | break the URL **derivation** so every file name points at one id |
+| P5 | a real, active, **faceless** politician who holds no Indiana city seat |
+| V1 licence | claim `public_domain` |
+| V1 type | write `gallery` instead of `default` |
+| V2 | write `photo_origin_url` only |
+| V4 | move an Indiana officeholder this file never names |
+
+🔴 **P4 and P5 both fired on the wrong gate twice before they were right**, and each miss looked
+like a pass in the raw output:
+
+1. Swapping a row's pid for another's breaks the name/pid pair, so **P2** fired and P4 was never
+   reached. The URL is derived from the pid inside the migration, so the only way to aim a file at
+   the wrong person without disturbing the name is to break the derivation itself.
+2. Re-pinning P4 with the ordinary URL formula produced the wrong digest, so **P1** fired. That
+   tamper needs its own pin, computed from the derivation it installed.
+3. P5's first stand-in already carried a photo, so **P3** fired. The stand-in must be active,
+   correctly named, out of scope **and faceless**.
+
+The runner now prints which `CC_0596` gate each tamper actually reached and fails the control
+unless that is the gate under test. Script: the session scratchpad's `tamper96.mjs`.
+
+## Verified live, not just in the API
+
+`essentials.empowered.vote` was loaded in a browser for **227 W Jefferson Blvd, South Bend** and
+**20 N 6th St, Lafayette**. The rendered `<img>` elements read: James Mueller, Oliver Davis,
+Ophelia Gooden-Rodgers, Rachel Morgan and Karen White; Perry Brown, Kevin Klinker, Nancy Nargi and
+Steve Snyder — each serving their own `politician_photos/<id>-headshot.jpg` at **600×750**,
+`complete = true`, and each face is the one that was approved for that name. Screenshots:
+`live-southbend-2026-12-04.png`, `live-lafayette-2026-12-04.png`. ⚠ Tony Roswarski still shows
+initials: he is one of the four this batch did not bind.
+
+## Who batch 2 did not reach, and why
+
+- **Lafayette's mayor (Tony Roswarski) and clerk (Cindy Murray)** — no page exists. The city
+  homepage does not contain the word "Mayor" at all (its navigation is built in the browser), and
+  `/160/Mayors-Office` and `/157/City-Clerk` both answer 404.
+- **South Bend's Bianca Tirado and Heidi Beidinger** — not on `southbendin.gov/official/`.
+
+🔴 Each is a finding about those pages on 2026-12-04, not a claim that no portrait exists.
+
+## Licence
+
+`unknown` for all 18, a read result and not a default. South Bend's pages carry "© 2026 City of
+South Bend, Indiana", a positive reservation and not silence; Lafayette links a "Copyright Notices"
+page. Neither city publishes a photo policy and neither grants anything.
+
 ## Next
 
-1. **Find the roster URL for the cities still unfound** — the yield per city is 0 to 9 portraits
-   and the cost is one page read.
+1. **Find the roster URL for the cities still unfound.** The yield per city is 0 to 9 portraits and
+   the cost is one page read. Still unfound: Terre Haute, Mishawaka, Muncie, Evansville, Michigan
+   City, Greenwood, Jeffersonville (connection refused), Westfield, New Haven, Beech Grove,
+   Bluffton, Jasper, Greensburg, Gary. Kokomo, Lawrence, Goshen and New Albany were probed and
+   publish no portraits — ⚠ do not re-probe them on a name count.
 2. **Import Randy Retter** (and re-test `iga.in.gov` for Reed and Streeter after the 2027 session
    organises; the dome is what a member with no portrait on file gets).
 3. 🔴 **2027-01-01: re-run the COUNTY harvest.** 344 new county officials take office that day and
    their counties' own directories are the source that does not exist yet.
 4. The judicial tier (27) has never been swept; Indiana courts publish judge portraits.
+5. **County banners** — the second MadVoters deliverable, untouched.

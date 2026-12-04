@@ -14,7 +14,22 @@ import { fileURLToPath } from 'node:url';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const slot = process.argv[2];
-if (!/^CC_\d{4}$/.test(slot || '')) { console.error('usage: gen-city-migration.mjs CC_NNNN'); process.exit(2); }
+if (!/^CC_\d{4}$/.test(slot || '')) { console.error('usage: gen-city-migration.mjs CC_NNNN [batchname]'); process.exit(2); }
+// 🔴 The batch name is part of the FILENAME, and the filename is how a later session finds which
+// rows this migration wrote. Two batches generated over one name would leave the second unable to
+// say what the first did. It was hardcoded `batch1`; it is an argument now.
+// 🔴🔴 THE HEADER TEMPLATE BELOW IS BATCH 1's PROSE, AND IT IS WRONG FOR EVERY OTHER BATCH.
+//    It names Carmel, Hammond, Elkhart and Warsaw, states binding mode 1 as THE rule, quotes a
+//    gap of 1,659 and reads those four cities' copyright footers. Generating CC_0596 reproduced
+//    all of it over Lafayette and South Bend, which use different binding modes entirely and
+//    publish different licence notices. A migration header is the record of WHY these rows were
+//    written and is the only place the claim behind them can ever be checked again — one that
+//    describes somebody else's batch is worse than none, because it reads as evidence.
+// ▶ AFTER GENERATING, REWRITE THE PROSE FOR THIS BATCH, then assert no other batch's city is
+//    named except beside its slot number. The counts, names, sizes and digest below are derived
+//    from the data and are safe; everything in the comment block is not.
+const batch = process.argv[3] || 'batch1';
+if (!/^[a-z0-9]+$/.test(batch)) { console.error('batch name must be lowercase letters and digits'); process.exit(2); }
 
 const rows = JSON.parse(readFileSync(join(HERE, 'uploaded.json'), 'utf8'))
   .filter(r => r.verified)
@@ -48,7 +63,7 @@ const verifyCount = rows.filter(r => !namesItself(r)).length;
 const perCity = cities.map(c => `--   ${c.padEnd(8)} ${String(rows.filter(r => r.county === c).length).padStart(2)}`).join('\n');
 const list = rows.map(r => `--   ${r.county.padEnd(8)} ${r.name.padEnd(22)} ${r.title.padEnd(30)} ${String(r.srcW) + 'x' + r.srcH} source, x${r.scale} enlarged`).join('\n');
 
-const sql = `-- ${slot}_in_city_headshots_batch1.sql
+const sql = `-- ${slot}_in_city_headshots_${batch}.sql
 -- ${slot}: headshots for ${rows.length} Indiana CITY officials — councillors, mayors and clerks of
 -- ${cities.join(', ')} — every one of them in office TODAY and rendering no face on the live site.
 --
@@ -127,7 +142,7 @@ ${list}
 -- Evidence: backend/data/in-headshots-2026/ — the queue and its control, the roster probes, the
 -- harvest report, fetched.json (sha256 of every source), cropped.json, uploaded.json, framing.json,
 -- and the contact sheet the operator approved.
--- Apply with: node scripts/apply-migration-file.mjs migrations/${slot}_in_city_headshots_batch1.sql
+-- Apply with: node scripts/apply-migration-file.mjs migrations/${slot}_in_city_headshots_${batch}.sql
 BEGIN;
 
 CREATE TEMP TABLE ${lower}_in ON COMMIT DROP AS
@@ -267,7 +282,7 @@ END $$;
 COMMIT;
 `;
 
-const file = join(HERE, '..', '..', '..', 'migrations', `${slot}_in_city_headshots_batch1.sql`);
+const file = join(HERE, '..', '..', '..', 'migrations', `${slot}_in_city_headshots_${batch}.sql`);
 writeFileSync(file, sql);
 console.log(`wrote ${file}`);
 console.log(`${rows.length} people across ${cities.length} cities · digest ${digest}`);
