@@ -33,6 +33,23 @@ describe('NAMES_INSTRUMENT — what each widening admits', () => {
     expect(NAMES_INSTRUMENT.test('Resolution R-316659')).toBe(true);
   });
 
+  it('sees an Indianapolis council proposal, and only with its year (Indianapolis slice)', () => {
+    // Indianapolis keys its whole public record on the proposal number, and an ordinance or
+    // resolution number is assigned only on passage — so a sponsorship cited on a proposal that
+    // FAILED, which is exactly what C37 says sponsorship evidences, has no other identifier.
+    // Real row: Jesse Brown's data-centers seat, on Proposal No. 30, 2026 (failed 11-13-1).
+    expect(NAMES_INSTRUMENT.test('Initiated and drafted Proposal No. 30, 2026')).toBe(true);
+    expect(NAMES_INSTRUMENT.test('asked the MDC to act in Proposal No. 237, 2026')).toBe(true);
+    expect(NAMES_INSTRUMENT.test('Proposal No. 30 (2026)')).toBe(true);
+    // The refusals are the point of the widening: the year is required, so an agenda line or an
+    // RFP response cannot pass, and a bare "Proposal" never could.
+    expect(NAMES_INSTRUMENT.test('Proposal No. 30')).toBe(false);
+    expect(NAMES_INSTRUMENT.test('the proposal was adopted by the council')).toBe(false);
+    expect(NAMES_INSTRUMENT.test('supported the mayor’s proposal')).toBe(false);
+    // Five digits is not this council's form; refusing it keeps the number bounded.
+    expect(NAMES_INSTRUMENT.test('Proposal No. 12345, 2026')).toBe(false);
+  });
+
   it('sees a county commissioners court (Travis wave)', () => {
     expect(NAMES_INSTRUMENT.test('Travis County Proposition A carried in Nov 2024')).toBe(true);
     expect(NAMES_INSTRUMENT.test('the Commissioners Court approved the budget')).toBe(true);

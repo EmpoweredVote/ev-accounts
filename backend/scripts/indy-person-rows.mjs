@@ -90,7 +90,20 @@ function main() {
   );
 
   let recordClause;
-  if (!rec) {
+  // 🔴 A SHARED SURNAME MAKES THE GENERATED COUNTS A LIE. The index is built from a sponsor search
+  // on the surname, and Ali Brown (District 10, to 2026-09-10) sat alongside Jesse Brown (District
+  // 13) for the whole window, so "Jesse Brown" carries BOTH Browns' proposals. Writing "6 they
+  // initiated themselves" into 59 blank rows would assert Ali's work as his, 59 times. When the
+  // index marks the surname shared, the caller must supply the clause by hand or the run stops.
+  if (rec && rec.surname_shared && !seated.record_clause) {
+    die(
+      `"${person}" shares a surname with another member, so the sponsorship counts in the index are not theirs alone.\n` +
+      `  Supply "record_clause" in the --seated file, describing only the proposals confirmed as this person's.`,
+    );
+  }
+  if (seated.record_clause) {
+    recordClause = seated.record_clause;
+  } else if (!rec) {
     recordClause = 'The City-County Council proposal record holds no sponsored proposals for this person for 2024-2026';
   } else {
     const c = rec.counts;
