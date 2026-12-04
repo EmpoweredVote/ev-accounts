@@ -63,7 +63,7 @@ export default function ConnectFlow() {
   const [raceError, setRaceError] = useState<'used' | 'other' | null>(null);
   const [raceMsg, setRaceMsg] = useState<string | null>(null);
   const [busy, setBusy] = useState(false);
-  const [result, setResult] = useState<{ displayName: string; city: string; state: string; matched: boolean } | null>(null);
+  const [result, setResult] = useState<{ displayName: string; city: string; state: string; matched: boolean; emailSent: boolean } | null>(null);
 
   const arrivedWithCode = useRef(Boolean(peekCapturedCode()));
 
@@ -186,7 +186,7 @@ export default function ConnectFlow() {
         name_source: name === suggested ? 'generated' : 'chosen',
       }, accessToken);
       finished.current = true;
-      setResult({ displayName: r.display_name, city: r.city, state: r.state, matched: r.districts_matched });
+      setResult({ displayName: r.display_name, city: r.city, state: r.state, matched: r.districts_matched, emailSent: r.welcome_email_sent === true });
       setRaceError(null);
       try { await hydrateAccount(accessToken, user?.email ?? ''); } catch { /* the done screen still shows */ }
       setScreen('done');
@@ -362,10 +362,10 @@ function RacePanel({ kind, message, busy, onFinish }: { kind: 'used' | 'other'; 
 
 function Done({ variant, result, redirect, appName, navigate }: {
   variant: Variant;
-  result: { displayName: string; city: string; state: string; matched: boolean };
+  result: { displayName: string; city: string; state: string; matched: boolean; emailSent: boolean };
   redirect: string | null; appName: string | null; navigate: (to: string) => void;
 }) {
-  const { displayName, city, state, matched } = result;
+  const { displayName, city, state, matched, emailSent } = result;
   return (
     <div className="space-y-5">
       <StepHeading heading={`You're in, ${displayName}.`} />
@@ -373,7 +373,7 @@ function Done({ variant, result, redirect, appName, navigate }: {
         <p>{variant === 'upgrade' ? COPY.done.upgradeIntro : COPY.done.newIntro}</p>
         <p>Other members will see you as {displayName}.</p>
         <p>{matched ? `We've placed you in ${titleCasePlace(city)}, ${stateName(state)}.` : COPY.done.noDistrict}</p>
-        <p>We've sent a confirmation to your email.</p>
+        <p>{emailSent ? COPY.done.emailSent : COPY.done.emailNotSent}</p>
         <p>{COPY.done.sealed}</p>
       </div>
       <button type="button" className={BUTTON_CLASS} onClick={() => (redirect ? leavePage(redirect) : navigate('/profile'))}>

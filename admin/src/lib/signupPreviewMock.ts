@@ -52,7 +52,7 @@ export function previewResponse(path: string, method: string, body: Json | null)
     previewState.displayName = String(b.name ?? '');
     return json(201, {
       ok: true, display_name: previewState.displayName, city: 'BLOOMINGTON', state: 'IN',
-      districts_matched: !String(b.address ?? '').toLowerCase().includes('rural'),
+      districts_matched: !String(b.address ?? '').toLowerCase().includes('rural'), welcome_email_sent: true,
     });
   }
   if (path.endsWith('/auth/signup') && method === 'POST') {

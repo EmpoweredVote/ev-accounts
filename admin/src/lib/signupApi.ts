@@ -44,4 +44,4 @@ export interface FinishBody {
   name_source: 'generated' | 'chosen';
 }
 export const finish = (body: FinishBody, token: string) =>
-  post<{ ok: true; display_name: string; city: string; state: string; districts_matched: boolean }>('finish', body, token);
+  post<{ ok: true; display_name: string; city: string; state: string; districts_matched: boolean; welcome_email_sent?: boolean }>('finish', body, token);

@@ -101,11 +101,13 @@ import { maybeResumeFecBurstOnBoot } from './lib/fecBurstResume.js';
 import { pool as enginePool } from './lib/db.js';
 import { pool as triviaPool } from './trivia/config/database.js';
 import robotsRouter from './routes/robots.js';
+import { trustProxy } from './lib/trustProxy.js';
 
 const app = express();
 
-// Trust Render's proxy so express-rate-limit can read X-Forwarded-For correctly
-app.set('trust proxy', 1);
+// req.ip must be the VISITOR: trust Render's proxy (hop 0) and Cloudflare's edges, nothing else. `1` gave the
+// Cloudflare edge, so every per-IP rate limit restarted its count (go-live finding, 2026-12-04). See trustProxy.ts.
+app.set('trust proxy', trustProxy);
 
 app.use(helmet());
 

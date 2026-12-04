@@ -14,7 +14,7 @@ interface Call { url: string; body: Record<string, unknown> | null; auth: string
 let calls: Call[] = [];
 const state = {
   codeStatus: 'ok' as string, codeHttp: 200, addressHttp: 200, addressCode: '', suggest: 'SwiftCedarOtter',
-  nameStatus: 'available', finishHttp: 201, finishBody: { ok: true, display_name: 'SwiftCedarOtter', city: 'BLOOMINGTON', state: 'IN', districts_matched: true } as Record<string, unknown>,
+  nameStatus: 'available', finishHttp: 201, finishBody: { ok: true, display_name: 'SwiftCedarOtter', city: 'BLOOMINGTON', state: 'IN', districts_matched: true, welcome_email_sent: true } as Record<string, unknown>,
   tier: 'inform',
 };
 
@@ -28,7 +28,7 @@ beforeEach(() => {
   calls = [];
   Object.assign(state, {
     codeStatus: 'ok', codeHttp: 200, addressHttp: 200, addressCode: '', suggest: 'SwiftCedarOtter', nameStatus: 'available', finishHttp: 201,
-    finishBody: { ok: true, display_name: 'SwiftCedarOtter', city: 'BLOOMINGTON', state: 'IN', districts_matched: true }, tier: 'inform',
+    finishBody: { ok: true, display_name: 'SwiftCedarOtter', city: 'BLOOMINGTON', state: 'IN', districts_matched: true, welcome_email_sent: true }, tier: 'inform',
   });
   leavePage.mockReset();
   clearCapturedCode();
@@ -204,6 +204,8 @@ describe('the upgrade path: code -> who -> name -> done (D34)', () => {
     expect(text(m)).toContain('Your account is now a Connect account. Your answers, XP and gems came with you.');
     expect(text(m)).not.toContain('Step ');
     expect(text(m)).toContain("We've placed you in Bloomington, Indiana.");
+    expect(text(m)).toContain(COPY.done.emailSent);
+    expect(text(m)).not.toContain(COPY.done.emailNotSent);
     expect(button(m, 'Go to my profile')).not.toBeNull();
     const fin = calls.find((c) => c.url.endsWith('/signup/finish'))!;
     expect(fin.body).toEqual({
@@ -231,6 +233,17 @@ describe('the upgrade path: code -> who -> name -> done (D34)', () => {
     await flush();
     const status = m.container.querySelector('[role="status"]')!;
     expect(status.textContent).toBe("We'll place you in Bloomington, Indiana.");
+  });
+
+  it('when the welcome email did not go out, the screen does not claim it did', async () => {
+    signIn();
+    state.finishBody = { ok: true, display_name: 'SwiftCedarOtter', city: 'BLOOMINGTON', state: 'IN', districts_matched: true, welcome_email_sent: false };
+    const m = await mount(routes, '/signup/connect');
+    await toWho(m); await fillWho(m);
+    await submit(form(m)); await flush();
+    expect(headingText(m)).toBe("You're in, SwiftCedarOtter.");
+    expect(text(m)).toContain(COPY.done.emailNotSent);
+    expect(text(m)).not.toContain(COPY.done.emailSent);
   });
 
   it('a district-less address is allowed and gets the no-district wording (D27)', async () => {
