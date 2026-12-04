@@ -17,7 +17,15 @@
       "version": "S.2967 bill page (reader summary)"
     }
   ],
-  "single_subject": [],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
   "higher_law_duty": "Not read for a stated federal or state requirement. Sec 23(b) sets standards that \"local governments\" must apply (a duty on local bodies), quoted in operative_parts.",
   "votes": [
     {
@@ -992,7 +1000,7 @@
   ],
   "provenance": {
     "fetched_by": "D (source-collector subagents, climate-change Stage 0, 2026-12-03)",
-    "fetched_at": "2026-12-04T03:02:45.812Z",
+    "fetched_at": "2026-12-04T03:06:57.479Z",
     "method": "webfetch"
   }
 }

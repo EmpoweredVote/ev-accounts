@@ -22,7 +22,15 @@
       "version": "bill page (reader summary)"
     }
   ],
-  "single_subject": [],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
   "votes": [
     {
       "date": "2021-10-06",
@@ -830,7 +838,7 @@
   ],
   "provenance": {
     "fetched_by": "D (source-collector subagents, climate-change Stage 0, 2026-12-03)",
-    "fetched_at": "2026-12-04T03:02:45.812Z",
+    "fetched_at": "2026-12-04T03:06:57.479Z",
     "method": "webfetch"
   }
 }
