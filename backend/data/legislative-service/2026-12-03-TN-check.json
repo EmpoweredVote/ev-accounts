@@ -1,0 +1,3522 @@
+{
+ "proposal": "data/legislative-service/2026-12-03-TN-proposal.json",
+ "checked": 131,
+ "tally": {
+  "person OFF-ROSTER": 21,
+  "person ON-ROSTER": 110,
+  "person page-without-ranges": 1,
+  "span UNCHECKED": 2,
+  "span OK": 111,
+  "span OUTSIDE": 5,
+  "person INCOMPLETE": 9,
+  "span UNKNOWN": 4
+ },
+ "people": {
+  "00851f7f-d940-4c22-82f9-377f6ea092fa": {
+   "full_name": "John Crawford",
+   "seat": "lower-1",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H1",
+   "page_name": "Jessica Means",
+   "page_ranges": {
+    "lower": [
+     [
+      115,
+      115
+     ]
+    ]
+   },
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": []
+  },
+  "b8ec6fca-3fe7-4f7f-b8ef-7b09db3aa664": {
+   "full_name": "Bud Hulsey",
+   "seat": "lower-2",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H2",
+   "page_name": "Gary Stidham",
+   "page_ranges": {
+    "lower": [
+     [
+      115,
+      115
+     ]
+    ]
+   },
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": []
+  },
+  "3c3bc83b-0622-4b2d-a194-884ef837f3c9": {
+   "full_name": "Timothy Hill",
+   "seat": "lower-3",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H3",
+   "page_name": "Timothy Hill",
+   "page_ranges": {},
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "3",
+     "service_start": "2023-05-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "UNCHECKED"
+    },
+    {
+     "chamber": "lower",
+     "district": "3",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2020-11-03",
+     "end_precision": "day",
+     "verdict": "UNCHECKED"
+    }
+   ],
+   "incomplete": []
+  },
+  "73efd4ad-68af-4b3c-81ce-8c07bea7b560": {
+   "full_name": "Renea Jones",
+   "seat": "lower-4",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H4",
+   "page_name": "Renea Jones",
+   "page_ranges": {
+    "lower": [
+     [
+      114,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "4",
+     "service_start": "2024-11-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "9836d436-bc6d-43fb-b3be-ba3cd96ddeb4": {
+   "full_name": "David B. Hawk",
+   "seat": "lower-5",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H5",
+   "page_name": "David Hawk",
+   "page_ranges": {
+    "lower": [
+     [
+      103,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "5",
+     "service_start": "2002-11-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "7ea75c1f-f04c-42ac-8b06-7a17bcfb8d9a": {
+   "full_name": "Tim Hicks",
+   "seat": "lower-6",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H6",
+   "page_name": "Tim Hicks",
+   "page_ranges": {
+    "lower": [
+     [
+      112,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "6",
+     "service_start": "2020-11-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "1559bfb6-6523-49d6-bc9a-c017d01c6118": {
+   "full_name": "Rebecca K. Alexander",
+   "seat": "lower-7",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H7",
+   "page_name": "Rebecca Alexander",
+   "page_ranges": {
+    "lower": [
+     [
+      112,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "7",
+     "service_start": "2020-11-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "9ee15ead-f2bc-47dd-b5f0-1f913f8a80f3": {
+   "full_name": "Jerome Moon",
+   "seat": "lower-8",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H8",
+   "page_name": "Jordan Henderson",
+   "page_ranges": {
+    "lower": [
+     [
+      115,
+      115
+     ]
+    ]
+   },
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": []
+  },
+  "144245f2-3e8f-48dd-8bb9-a87c683c5242": {
+   "full_name": "Gary Hicks",
+   "seat": "lower-9",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H9",
+   "page_name": "Gary Hicks",
+   "page_ranges": {
+    "lower": [
+     [
+      109,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "9",
+     "service_start": "2016-01-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "58be867d-b7c3-4105-9757-55d4abe59756": {
+   "full_name": "Rick Eldridge",
+   "seat": "lower-10",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H10",
+   "page_name": "Rick Eldridge",
+   "page_ranges": {
+    "lower": [
+     [
+      111,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "10",
+     "service_start": "2018-11-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "7f7ec834-b9d7-4ccd-aedb-56dfaab6ea28": {
+   "full_name": "Jeremy Faison",
+   "seat": "lower-11",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H11",
+   "page_name": "Kenny Cody",
+   "page_ranges": {
+    "lower": [
+     [
+      115,
+      115
+     ]
+    ]
+   },
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": []
+  },
+  "e51fc966-7475-4c24-9435-74d8fd2814c2": {
+   "full_name": "Fred Atchley",
+   "seat": "lower-12",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H12",
+   "page_name": "Fred Atchley",
+   "page_ranges": {
+    "lower": [
+     [
+      114,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "12",
+     "service_start": "2024-11-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "248e7885-1ca4-4304-874e-e5adc291216a": {
+   "full_name": "Robert Stevens",
+   "seat": "lower-13",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H13",
+   "page_name": "Brett Windrow",
+   "page_ranges": {
+    "lower": [
+     [
+      115,
+      115
+     ]
+    ]
+   },
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": []
+  },
+  "28d41dcf-2d8c-4008-a5e5-4e9cc50a59e9": {
+   "full_name": "Jason Zachary",
+   "seat": "lower-14",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H14",
+   "page_name": "Jason Zachary",
+   "page_ranges": {
+    "lower": [
+     [
+      109,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "14",
+     "service_start": "2015-08-24",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "b2c063d8-dfbc-4a38-8494-292304acd20d": {
+   "full_name": "Sam McKenzie",
+   "seat": "lower-15",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H15",
+   "page_name": "Sam McKenzie",
+   "page_ranges": {
+    "lower": [
+     [
+      112,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "15",
+     "service_start": "2020-11-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "dc50a463-773d-4aa3-8b04-9325bba10d2b": {
+   "full_name": "Michele Carringer",
+   "seat": "lower-16",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H16",
+   "page_name": "Michele Carringer",
+   "page_ranges": {
+    "lower": [
+     [
+      112,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "16",
+     "service_start": "2020-11-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "5ce2e5e4-b932-48a6-9e4b-9111321ca49b": {
+   "full_name": "Andrew Farmer",
+   "seat": "lower-17",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H17",
+   "page_name": "Andrew Farmer",
+   "page_ranges": {
+    "lower": [
+     [
+      108,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "17",
+     "service_start": "2013-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "eccfd8bb-0acb-42d4-a372-f06701cbb0ea": {
+   "full_name": "Elaine Davis",
+   "seat": "lower-18",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H18",
+   "page_name": "Bryan Goldberg",
+   "page_ranges": {
+    "lower": [
+     [
+      115,
+      115
+     ]
+    ]
+   },
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": []
+  },
+  "d5414dcc-6d0b-4a73-96a1-41b477cfd097": {
+   "full_name": "Dave Wright",
+   "seat": "lower-19",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H19",
+   "page_name": "Dave Wright",
+   "page_ranges": {
+    "lower": [
+     [
+      111,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "19",
+     "service_start": "2018-11-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "c7ae72df-0505-4752-9dbf-31239cff512d": {
+   "full_name": "Tom Stinnett",
+   "seat": "lower-20",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H20",
+   "page_name": "Tom Stinnett",
+   "page_ranges": {
+    "lower": [
+     [
+      114,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "20",
+     "service_start": "2024-11-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "9a396215-d948-45e3-b40c-8e7a9e20d868": {
+   "full_name": "Lowell Russell",
+   "seat": "lower-21",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H21",
+   "page_name": "Lowell Russell",
+   "page_ranges": {
+    "lower": [
+     [
+      111,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "21",
+     "service_start": "2018-11-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "d9d6e188-5019-4349-bf88-e475f341707c": {
+   "full_name": "Dan Howell",
+   "seat": "lower-22",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H22",
+   "page_name": "Dan Howell",
+   "page_ranges": {
+    "lower": [
+     [
+      109,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "22",
+     "service_start": "2014-08-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": []
+  },
+  "b254c419-7168-458e-8a74-8d7e0dfa650d": {
+   "full_name": "Mark Cochran",
+   "seat": "lower-23",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H23",
+   "page_name": "Mark Cochran",
+   "page_ranges": {
+    "lower": [
+     [
+      111,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "23",
+     "service_start": "2018-11-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "6dadcf28-e01d-4f84-b977-2fd5612eb35d": {
+   "full_name": "Kevin D. Raper",
+   "seat": "lower-24",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H24",
+   "page_name": "Kevin Raper",
+   "page_ranges": {
+    "lower": [
+     [
+      113,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "24",
+     "service_start": "2022-11-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "07e92498-f5e8-4dcf-8609-39a86632e15e": {
+   "full_name": "Cameron Sexton",
+   "seat": "lower-25",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H25",
+   "page_name": "Cameron Sexton",
+   "page_ranges": {
+    "lower": [
+     [
+      107,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "25",
+     "service_start": "2011-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "ed2bcd24-c284-4c46-badd-00b967c77815": {
+   "full_name": "Greg Martin",
+   "seat": "lower-26",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H26",
+   "page_name": "Greg Martin",
+   "page_ranges": {
+    "lower": [
+     [
+      112,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "26",
+     "service_start": "2022-04-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "6ca7d63a-d27f-4e33-816e-ad0053461e1e": {
+   "full_name": "Michele Reneau",
+   "seat": "lower-27",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H27",
+   "page_name": "Michele Reneau",
+   "page_ranges": {
+    "lower": [
+     [
+      114,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "27",
+     "service_start": "2024-11-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "dff0d1ad-869c-4397-87b0-bad415b6dee0": {
+   "full_name": "Yusuf Hakeem",
+   "seat": "lower-28",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H28",
+   "page_name": "Yusuf Hakeem",
+   "page_ranges": {
+    "lower": [
+     [
+      111,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "28",
+     "service_start": "2018-11-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "a56b05a7-d74b-43e6-8436-d0af5d7c708f": {
+   "full_name": "Greg Vital",
+   "seat": "lower-29",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H29",
+   "page_name": "Greg Vital",
+   "page_ranges": {
+    "lower": [
+     [
+      112,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "29",
+     "service_start": "2021-09-15",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "4c7a137d-fb1c-4ef0-bde7-c6a197c506bc": {
+   "full_name": "Esther Helton-Haynes",
+   "seat": "lower-30",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H30",
+   "page_name": "Esther Helton-Haynes",
+   "page_ranges": {
+    "lower": [
+     [
+      111,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "30",
+     "service_start": "2018-11-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "3042e374-ca51-4650-aa9b-c3dec53d5876": {
+   "full_name": "Ron Travis",
+   "seat": "lower-31",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H31",
+   "page_name": "Andy Swafford",
+   "page_ranges": {
+    "lower": [
+     [
+      115,
+      115
+     ]
+    ]
+   },
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": []
+  },
+  "9cff8f78-ffde-4821-91e7-6d14fb093ecc": {
+   "full_name": "Monty Fritts",
+   "seat": "lower-32",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H32",
+   "page_name": "Jack Stockton",
+   "page_ranges": {
+    "lower": [
+     [
+      115,
+      115
+     ]
+    ]
+   },
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": []
+  },
+  "7f21e657-f063-48a8-9af8-e87089995b8c": {
+   "full_name": "Rick Scarbrough",
+   "seat": "lower-33",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H33",
+   "page_name": "Rick Scarbrough",
+   "page_ranges": {
+    "lower": [
+     [
+      114,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "33",
+     "service_start": "2024-11-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "03d66202-6a28-4bd6-a689-475cdd0b9520": {
+   "full_name": "Tim Rudd",
+   "seat": "lower-34",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H34",
+   "page_name": "Owen Farnsworth",
+   "page_ranges": {
+    "lower": [
+     [
+      115,
+      115
+     ]
+    ]
+   },
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": []
+  },
+  "dcfe03c4-287c-4b82-a2c3-8ea4204dd008": {
+   "full_name": "William Slater",
+   "seat": "lower-35",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H35",
+   "page_name": "William Slater",
+   "page_ranges": {
+    "lower": [
+     [
+      113,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "35",
+     "service_start": "2022-11-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "fa7182a1-54a2-473a-979f-3ee5574b2f52": {
+   "full_name": "Dennis Powers",
+   "seat": "lower-36",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H36",
+   "page_name": "Noah Smith",
+   "page_ranges": {
+    "lower": [
+     [
+      115,
+      115
+     ]
+    ]
+   },
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": []
+  },
+  "792d4a91-f740-4778-a1ba-c9a899b9e490": {
+   "full_name": "Charlie Baum",
+   "seat": "lower-37",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H37",
+   "page_name": "Charlie Baum",
+   "page_ranges": {
+    "lower": [
+     [
+      111,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "37",
+     "service_start": "2018-11-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "8954855c-2669-4120-8449-c107465750a5": {
+   "full_name": "Kelly Keisling",
+   "seat": "lower-38",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H38",
+   "page_name": "Kelly Keisling",
+   "page_ranges": {
+    "lower": [
+     [
+      107,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "38",
+     "service_start": "2010-11-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "573bab49-5954-4838-b6b0-2e04e0540d02": {
+   "full_name": "Iris Rudder",
+   "seat": "lower-39",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H39",
+   "page_name": "Iris Rudder",
+   "page_ranges": {
+    "lower": [
+     [
+      111,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "39",
+     "service_start": "2018-11-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "2670bf78-e05d-4c04-b2f4-86be8fc9a785": {
+   "full_name": "Michael Hale",
+   "seat": "lower-40",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H40",
+   "page_name": "Michael Hale",
+   "page_ranges": {
+    "lower": [
+     [
+      113,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "40",
+     "service_start": "2022-11-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "e17e2579-9bf3-4ea4-8881-eba0c225b5b4": {
+   "full_name": "Ed Butler",
+   "seat": "lower-41",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H41",
+   "page_name": "Ed Butler",
+   "page_ranges": {
+    "lower": [
+     [
+      113,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "41",
+     "service_start": "2022-11-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "296df1be-a8bb-45ee-bb86-e1de328ed845": {
+   "full_name": "Ryan Williams",
+   "seat": "lower-42",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H42",
+   "page_name": "Ryan Williams",
+   "page_ranges": {
+    "lower": [
+     [
+      107,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "42",
+     "service_start": "2011-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "9dfac502-4cc4-4105-91de-cc25272e452e": {
+   "full_name": "Paul Sherrell",
+   "seat": "lower-43",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H43",
+   "page_name": "Paul Sherrell",
+   "page_ranges": {
+    "lower": [
+     [
+      110,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "43",
+     "service_start": "2016-11-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "e389c14c-b83f-4933-a5e6-25b3429fbb62": {
+   "full_name": "William Lamberth",
+   "seat": "lower-44",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H44",
+   "page_name": "William Lamberth",
+   "page_ranges": {
+    "lower": [
+     [
+      108,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "44",
+     "service_start": "2013-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "34266501-a4d8-4d2c-83c6-ee49335cf0b9": {
+   "full_name": "Johnny Garrett",
+   "seat": "lower-45",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H45",
+   "page_name": "Brian Stewart",
+   "page_ranges": {
+    "lower": [
+     [
+      115,
+      115
+     ]
+    ]
+   },
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": []
+  },
+  "fe941f15-bf81-4bb8-8834-f5cc312537b9": {
+   "full_name": "Clark Boyd",
+   "seat": "lower-46",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H46",
+   "page_name": "Clark Boyd",
+   "page_ranges": {
+    "lower": [
+     [
+      110,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "46",
+     "service_start": "2018-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "d1e02758-1839-4d89-8a1b-26b9aeda22d5": {
+   "full_name": "Rush Bricken",
+   "seat": "lower-47",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H47",
+   "page_name": "Rush Bricken",
+   "page_ranges": {
+    "lower": [
+     [
+      111,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "47",
+     "service_start": "2018-11-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "155630a5-d1d1-4b1b-81da-748b81b41d32": {
+   "full_name": "Bryan Terry",
+   "seat": "lower-48",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H48",
+   "page_name": "Bryan Terry",
+   "page_ranges": {
+    "lower": [
+     [
+      109,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "48",
+     "service_start": "2014-11-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "bbb3d2b1-0c0c-4f08-a76e-b742da13e612": {
+   "full_name": "Mike Sparks",
+   "seat": "lower-49",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H49",
+   "page_name": "Connie Casha",
+   "page_ranges": {
+    "lower": [
+     [
+      115,
+      115
+     ]
+    ]
+   },
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": []
+  },
+  "094afd56-f074-4fdc-a053-1482ea501fc8": {
+   "full_name": "Bo Mitchell",
+   "seat": "lower-50",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H50",
+   "page_name": "Bo Mitchell",
+   "page_ranges": {
+    "lower": [
+     [
+      108,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "50",
+     "service_start": "2012-11-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "973224eb-d62d-4ff8-8e3b-06e45bcbf00f": {
+   "full_name": "Aftyn Behn",
+   "seat": "lower-51",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H51",
+   "page_name": "Aftyn Behn",
+   "page_ranges": {
+    "lower": [
+     [
+      113,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "51",
+     "service_start": "2023-10-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "40bad041-2a76-48fa-a65b-2bb1763dfaeb": {
+   "full_name": "Justin Jones",
+   "seat": "lower-52",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H52",
+   "page_name": "Justin Jones",
+   "page_ranges": {
+    "lower": [
+     [
+      113,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "52",
+     "service_start": "2023-04-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "52",
+     "service_start": "2022-11-08",
+     "start_precision": "day",
+     "service_end": "2023-04-06",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "bb90f187-a2d1-410a-8172-5f66acad7a99": {
+   "full_name": "Jason Powell",
+   "seat": "lower-53",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H53",
+   "page_name": "Jason Powell",
+   "page_ranges": {
+    "lower": [
+     [
+      108,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "53",
+     "service_start": "2012-11-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "830d155a-394e-463c-999d-bcf154460225": {
+   "full_name": "Vincent Dixie",
+   "seat": "lower-54",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H54",
+   "page_name": "Vincent Dixie",
+   "page_ranges": {
+    "lower": [
+     [
+      111,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "54",
+     "service_start": "2018-11-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "cd4cbb33-0634-4c31-a466-7b282febefab": {
+   "full_name": "John Ray Clemmons",
+   "seat": "lower-55",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H55",
+   "page_name": "John Ray Clemmons",
+   "page_ranges": {
+    "lower": [
+     [
+      109,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "55",
+     "service_start": "2014-01-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": []
+  },
+  "e275bc99-103c-4a1f-8a57-c7a05e918cb0": {
+   "full_name": "Bob Freeman",
+   "seat": "lower-56",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H56",
+   "page_name": "Bob Freeman",
+   "page_ranges": {
+    "lower": [
+     [
+      111,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "56",
+     "service_start": "2018-11-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "6dbe4dd8-b749-4ef0-9ca4-f2c752e50ef1": {
+   "full_name": "Susan M. Lynn",
+   "seat": "lower-57",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H57",
+   "page_name": "Susan Lynn",
+   "page_ranges": {
+    "lower": [
+     [
+      103,
+      106
+     ],
+     [
+      109,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "57",
+     "service_start": "2012-11-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [
+    "lower from GA 103 (2003)"
+   ]
+  },
+  "3e57f2a5-5448-41a9-85a5-6766f2baa0ee": {
+   "full_name": "Harold Love, Jr.",
+   "seat": "lower-58",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H58",
+   "page_name": "Harold Love, Jr.",
+   "page_ranges": {
+    "lower": [
+     [
+      108,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "58",
+     "service_start": "2013-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "b4c5da13-3088-4510-bf9b-f14d467d3038": {
+   "full_name": "Caleb Hemmer",
+   "seat": "lower-59",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H59",
+   "page_name": "Mark Proctor",
+   "page_ranges": {
+    "lower": [
+     [
+      115,
+      115
+     ]
+    ]
+   },
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": []
+  },
+  "c6b4e101-42a6-4b1a-89d9-ef9d1a034dd1": {
+   "full_name": "Shaundelle Brooks",
+   "seat": "lower-60",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H60",
+   "page_name": "Shaundelle Brooks",
+   "page_ranges": {
+    "lower": [
+     [
+      114,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "60",
+     "service_start": "2024-11-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "b8caf1c6-7b5d-4a32-ae14-54d40b1000a9": {
+   "full_name": "Gino Bulso",
+   "seat": "lower-61",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H61",
+   "page_name": "Gino Bulso",
+   "page_ranges": {
+    "lower": [
+     [
+      113,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "61",
+     "service_start": "2022-11-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "2a25d3a6-fef9-4208-92e1-6f16c403e509": {
+   "full_name": "Pat Marsh",
+   "seat": "lower-62",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H62",
+   "page_name": "Pat Marsh",
+   "page_ranges": {
+    "lower": [
+     [
+      106,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "62",
+     "service_start": "2009-10-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "13dde449-93ec-4b04-8ba9-2ec0960ca052": {
+   "full_name": "Jake McCalmon",
+   "seat": "lower-63",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H63",
+   "page_name": "Jake McCalmon",
+   "page_ranges": {
+    "lower": [
+     [
+      113,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "63",
+     "service_start": "2022-11-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "2e6b4535-ba42-4329-8df1-747bfaa4909e": {
+   "full_name": "Scott Cepicky",
+   "seat": "lower-64",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H64",
+   "page_name": "Scott Cepicky",
+   "page_ranges": {
+    "lower": [
+     [
+      111,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "64",
+     "service_start": "2018-11-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "bb55f6b7-4052-4b32-93eb-97e840dd1abe": {
+   "full_name": "Lee Reeves",
+   "seat": "lower-65",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H65",
+   "page_name": "Lee Reeves",
+   "page_ranges": {
+    "lower": [
+     [
+      114,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "65",
+     "service_start": "2024-11-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "f9cf1fb9-ad68-4549-8b81-f45b6c4e1952": {
+   "full_name": "Sabi Kumar",
+   "seat": "lower-66",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H66",
+   "page_name": "Sabi 'Doc' Kumar",
+   "page_ranges": {
+    "lower": [
+     [
+      109,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "66",
+     "service_start": "2014-11-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "0f06de8b-1de8-467e-8267-723081d407fb": {
+   "full_name": "Ronnie Glynn",
+   "seat": "lower-67",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H67",
+   "page_name": "Ronnie Glynn",
+   "page_ranges": {
+    "lower": [
+     [
+      113,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "67",
+     "service_start": "2022-11-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "de5d1c0c-5738-4289-8850-dcb73b6b310a": {
+   "full_name": "Aron Maberry",
+   "seat": "lower-68",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H68",
+   "page_name": "Aron Maberry",
+   "page_ranges": {
+    "lower": [
+     [
+      114,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "68",
+     "service_start": "2024-11-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "a6b0df31-75ac-4a90-88e6-78db5c74a71e": {
+   "full_name": "Jody Barrett",
+   "seat": "lower-69",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H69",
+   "page_name": "Jody Barrett",
+   "page_ranges": {
+    "lower": [
+     [
+      113,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "69",
+     "service_start": "2022-11-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "9a9c3029-794a-4cb5-aa7e-342e9b480603": {
+   "full_name": "Clay Doggett",
+   "seat": "lower-70",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H70",
+   "page_name": "Clay Doggett",
+   "page_ranges": {
+    "lower": [
+     [
+      111,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "70",
+     "service_start": "2018-11-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "91c9fb1a-7df5-418b-9713-a2db4acd49a6": {
+   "full_name": "Kip Capley",
+   "seat": "lower-71",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H71",
+   "page_name": "Kip Capley",
+   "page_ranges": {
+    "lower": [
+     [
+      113,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "71",
+     "service_start": "2022-11-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "e9d96a57-9348-4828-b95c-d819eecf1915": {
+   "full_name": "Kirk Haston",
+   "seat": "lower-72",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H72",
+   "page_name": "Kirk Haston",
+   "page_ranges": {
+    "lower": [
+     [
+      111,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "72",
+     "service_start": "2018-11-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "cee11386-5dc5-4545-9a95-04c9d6b70df9": {
+   "full_name": "Chris Todd",
+   "seat": "lower-73",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H73",
+   "page_name": "Chris Todd",
+   "page_ranges": {
+    "lower": [
+     [
+      111,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "73",
+     "service_start": "2018-11-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "4e0eefb1-6a4f-4004-be8d-432a7131b475": {
+   "full_name": "Jay D. Reedy",
+   "seat": "lower-74",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H74",
+   "page_name": "Jay Reedy",
+   "page_ranges": {
+    "lower": [
+     [
+      109,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "74",
+     "service_start": "2014-11-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "030bcf80-e59a-485c-b80e-bf2fb8f45416": {
+   "full_name": "Michael Lankford",
+   "seat": "lower-75",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H75",
+   "page_name": "Allie Phillips",
+   "page_ranges": {
+    "lower": [
+     [
+      115,
+      115
+     ]
+    ]
+   },
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": []
+  },
+  "f32d1662-fcd5-4933-88a4-5749dfa158b2": {
+   "full_name": "Tandy Darby",
+   "seat": "lower-76",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H76",
+   "page_name": "Tandy Darby",
+   "page_ranges": {
+    "lower": [
+     [
+      112,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "76",
+     "service_start": "2020-11-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "70aa67e5-8df0-4dee-a034-1ea4f3470c57": {
+   "full_name": "Rusty Grills",
+   "seat": "lower-77",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H77",
+   "page_name": "Rusty Grills",
+   "page_ranges": {
+    "lower": [
+     [
+      111,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "77",
+     "service_start": "2020-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "eaf18ec7-04b7-4780-8996-69c6dd0c1223": {
+   "full_name": "Mary Littleton",
+   "seat": "lower-78",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H78",
+   "page_name": "Perry Keenan",
+   "page_ranges": {
+    "lower": [
+     [
+      115,
+      115
+     ]
+    ]
+   },
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": []
+  },
+  "d7260364-35f1-4633-b329-3d87cb8ae4c9": {
+   "full_name": "Brock Martin",
+   "seat": "lower-79",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H79",
+   "page_name": "Brock Martin",
+   "page_ranges": {
+    "lower": [
+     [
+      113,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "79",
+     "service_start": "2022-11-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "0589cb0e-688a-417e-8201-59f1298a99e3": {
+   "full_name": "Johnny Shaw",
+   "seat": "lower-80",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H80",
+   "page_name": "Andrea Bond Johnson",
+   "page_ranges": {
+    "lower": [
+     [
+      115,
+      115
+     ]
+    ]
+   },
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": []
+  },
+  "5fbea991-5a0d-4695-9b78-06700eb9ff3f": {
+   "full_name": "Debra Moody",
+   "seat": "lower-81",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H81",
+   "page_name": "Brett Giannini",
+   "page_ranges": {
+    "lower": [
+     [
+      115,
+      115
+     ]
+    ]
+   },
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": []
+  },
+  "bb56ab02-6229-47cd-830a-2a9fe74b0aa7": {
+   "full_name": "Chris Hurt",
+   "seat": "lower-82",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H82",
+   "page_name": "Chris Hurt",
+   "page_ranges": {
+    "lower": [
+     [
+      111,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "82",
+     "service_start": "2018-11-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "3b87c463-9e89-418d-bc39-043ad82616de": {
+   "full_name": "Mark White",
+   "seat": "lower-83",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H83",
+   "page_name": "Mark White",
+   "page_ranges": {
+    "lower": [
+     [
+      106,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "83",
+     "service_start": "2010-01-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "41ab229f-cc56-44ed-994e-d72bc36c4c11": {
+   "full_name": "Jesse Chism",
+   "seat": "lower-85",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H85",
+   "page_name": "Jesse Chism",
+   "page_ranges": {
+    "lower": [
+     [
+      111,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "85",
+     "service_start": "2018-11-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "5d56470c-fb82-42f7-82e3-d28bf74ace47": {
+   "full_name": "Justin J. Pearson",
+   "seat": "lower-86",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H86",
+   "page_name": "Justin J. Pearson",
+   "page_ranges": {
+    "lower": [
+     [
+      113,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "86",
+     "service_start": "2023-04-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "86",
+     "service_start": "2023-02-09",
+     "start_precision": "day",
+     "service_end": "2023-04-06",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "b3c3254b-83eb-489c-8871-b1ebdce6a140": {
+   "full_name": "Karen D. Camper",
+   "seat": "lower-87",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H87",
+   "page_name": "Karen Camper",
+   "page_ranges": {
+    "lower": [
+     [
+      105,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "87",
+     "service_start": "2008-03-31",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "c6214919-2804-40cf-8fda-efd070e2dc80": {
+   "full_name": "Larry J. Miller",
+   "seat": "lower-88",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H88",
+   "page_name": "Larry Miller",
+   "page_ranges": {
+    "lower": [
+     [
+      98,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "88",
+     "service_start": "1994-11-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "0fb90ee9-55bf-49e4-844c-3f3df6b4e607": {
+   "full_name": "Justin Lafferty",
+   "seat": "lower-89",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H89",
+   "page_name": "Justin Lafferty",
+   "page_ranges": {
+    "lower": [
+     [
+      111,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "89",
+     "service_start": "2018-11-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "20f60621-6745-44f2-ab3f-6ee35018051c": {
+   "full_name": "Gloria Johnson",
+   "seat": "lower-90",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H90",
+   "page_name": "Gloria Johnson",
+   "page_ranges": {
+    "lower": [
+     [
+      108,
+      108
+     ],
+     [
+      111,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "90",
+     "service_start": "2022-11-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from GA 108 (2013)"
+   ]
+  },
+  "5505f1bd-e4cf-403f-b61d-9b3cf847718a": {
+   "full_name": "Torrey C. Harris",
+   "seat": "lower-91",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H91",
+   "page_name": "Torrey Harris",
+   "page_ranges": {
+    "lower": [
+     [
+      112,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "91",
+     "service_start": "2022-11-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "90",
+     "service_start": "2020-11-03",
+     "start_precision": "day",
+     "service_end": "2022-11-07",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "0a90ac77-c426-4f4e-add8-f5454c42229f": {
+   "full_name": "Todd Warner",
+   "seat": "lower-92",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H92",
+   "page_name": "Todd Warner",
+   "page_ranges": {
+    "lower": [
+     [
+      112,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "92",
+     "service_start": "2020-11-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "55510246-f47a-44c0-a0e4-11314ae6543a": {
+   "full_name": "T.J. Hardaway",
+   "seat": "lower-93",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H93",
+   "page_name": "John Bradley",
+   "page_ranges": {
+    "lower": [
+     [
+      115,
+      115
+     ]
+    ]
+   },
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": []
+  },
+  "8f1d454c-399f-48d6-9850-dcc7b8b2cd0d": {
+   "full_name": "Ron M. Gant",
+   "seat": "lower-94",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H94",
+   "page_name": "Ron Gant",
+   "page_ranges": {
+    "lower": [
+     [
+      110,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "94",
+     "service_start": "2016-11-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "dc455df5-e62c-4480-bd13-7e24b7426611": {
+   "full_name": "Kevin Vaughan",
+   "seat": "lower-95",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H95",
+   "page_name": "Kevin Vaughan",
+   "page_ranges": {
+    "lower": [
+     [
+      110,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "95",
+     "service_start": "2017-06-15",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "6a3786b3-c3c9-4603-a425-b906ab2715eb": {
+   "full_name": "Gabby Salinas",
+   "seat": "lower-96",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H96",
+   "page_name": "Telisa Franklin",
+   "page_ranges": {
+    "lower": [
+     [
+      115,
+      115
+     ]
+    ]
+   },
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": []
+  },
+  "e3eba41c-2ccf-4566-85c9-888ca97dbb14": {
+   "full_name": "John Gillespie",
+   "seat": "lower-97",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H97",
+   "page_name": "Jesse Huseth",
+   "page_ranges": {
+    "lower": [
+     [
+      115,
+      115
+     ]
+    ]
+   },
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": []
+  },
+  "005a9962-c8a2-482a-95c4-68b49acb9cc6": {
+   "full_name": "Antonio Parkinson",
+   "seat": "lower-98",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H98",
+   "page_name": "Antonio Parkinson",
+   "page_ranges": {
+    "lower": [
+     [
+      107,
+      114
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "98",
+     "service_start": "2011-03-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "8ead6e45-7665-4f39-b50f-155146990b94": {
+   "full_name": "Tom Leatherwood",
+   "seat": "lower-99",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=H99",
+   "page_name": "Tom Leatherwood",
+   "page_ranges": {
+    "lower": [
+     [
+      111,
+      115
+     ]
+    ],
+    "upper": [
+     [
+      98,
+      101
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "99",
+     "service_start": "2018-11-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "upper from GA 98 (1993)"
+   ]
+  },
+  "0ac16142-df41-42b7-87c5-5018bfbe4fca": {
+   "full_name": "Adam Lowe",
+   "seat": "upper-1",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=S1",
+   "page_name": "Adam Lowe",
+   "page_ranges": {
+    "upper": [
+     [
+      113,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "1",
+     "service_start": "2022-11-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "ed2e43d5-7bfa-4d8f-b626-9f275306e070": {
+   "full_name": "Tom Hatcher",
+   "seat": "upper-2",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=S2",
+   "page_name": "Tom Hatcher",
+   "page_ranges": {
+    "upper": [
+     [
+      114,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "2",
+     "service_start": "2024-11-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "9c57cefb-1e93-48cc-abe4-9946ef0ebe43": {
+   "full_name": "Rusty Crowe",
+   "seat": "upper-3",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=S3",
+   "page_name": "Rusty Crowe",
+   "page_ranges": {
+    "upper": [
+     [
+      97,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "3",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": []
+  },
+  "e990467c-7bad-4af9-9ba8-2554018dd65e": {
+   "full_name": "Bobby Harshbarger",
+   "seat": "upper-4",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=S4",
+   "page_name": "Bobby Harshbarger",
+   "page_ranges": {
+    "upper": [
+     [
+      114,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "4",
+     "service_start": "2024-11-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "f1c1e147-193c-49cc-9b89-16956adb964c": {
+   "full_name": "Randy McNally",
+   "seat": "upper-5",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=S5",
+   "page_name": "Jimmy Matlock",
+   "page_ranges": {
+    "upper": [
+     [
+      115,
+      115
+     ]
+    ]
+   },
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": []
+  },
+  "a91cf2ed-26bf-43c7-aae1-964fb6c46840": {
+   "full_name": "Becky D. Massey",
+   "seat": "upper-6",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=S6",
+   "page_name": "Becky Massey",
+   "page_ranges": {
+    "upper": [
+     [
+      107,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "6",
+     "service_start": "2011-11-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "191efc70-78dc-4ada-99e5-4edceb919cf0": {
+   "full_name": "Richard Briggs",
+   "seat": "upper-7",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=S7",
+   "page_name": "Richard Briggs",
+   "page_ranges": {
+    "upper": [
+     [
+      109,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "7",
+     "service_start": "2014-11-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "1e348097-36df-4322-b120-44ad9256b748": {
+   "full_name": "Jessie Seal",
+   "seat": "upper-8",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=S8",
+   "page_name": "Jessie Seal",
+   "page_ranges": {
+    "upper": [
+     [
+      114,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "8",
+     "service_start": "2024-11-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "bd8f353d-19f9-4608-812d-987de934afeb": {
+   "full_name": "Steve Southerland",
+   "seat": "upper-9",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=S9",
+   "page_name": "Steve Southerland",
+   "page_ranges": {
+    "upper": [
+     [
+      103,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "9",
+     "service_start": "2022-11-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "1",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2022-11-08",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": []
+  },
+  "19829b74-5605-467e-8a6f-0c61b6384d2a": {
+   "full_name": "Todd Gardenhire",
+   "seat": "upper-10",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=S10",
+   "page_name": "Todd Gardenhire",
+   "page_ranges": {
+    "upper": [
+     [
+      108,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "10",
+     "service_start": "2012-11-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "7c987183-ffd4-4fc2-9670-3903496159ff": {
+   "full_name": "Bo Watson",
+   "seat": "upper-11",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=S11",
+   "page_name": "Bo Watson",
+   "page_ranges": {
+    "upper": [
+     [
+      105,
+      115
+     ]
+    ],
+    "lower": [
+     [
+      104,
+      104
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "11",
+     "service_start": "2007-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from GA 104 (2005)"
+   ]
+  },
+  "7c282d2f-5bff-40fd-ae69-12ecc650bfa7": {
+   "full_name": "Ken Yager",
+   "seat": "upper-12",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=S12",
+   "page_name": "Ken Yager",
+   "page_ranges": {
+    "upper": [
+     [
+      106,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "12",
+     "service_start": "2009-01-15",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "a676c8d7-1208-44f1-9d72-e13a6fc91f04": {
+   "full_name": "Dawn White",
+   "seat": "upper-13",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=S13",
+   "page_name": "Dawn White",
+   "page_ranges": {
+    "upper": [
+     [
+      111,
+      115
+     ]
+    ],
+    "lower": [
+     [
+      108,
+      110
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "13",
+     "service_start": "2018-11-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from GA 108 (2013)"
+   ]
+  },
+  "9a44e69a-9b73-4b3e-9c54-ad3cd141c929": {
+   "full_name": "Shane Reeves",
+   "seat": "upper-14",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=S14",
+   "page_name": "Shane Reeves",
+   "page_ranges": {
+    "upper": [
+     [
+      110,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "14",
+     "service_start": "2018-03-15",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "310955ff-3e44-4032-879f-b3b46026aadb": {
+   "full_name": "Paul Bailey",
+   "seat": "upper-15",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=S15",
+   "page_name": "Paul Bailey",
+   "page_ranges": {
+    "upper": [
+     [
+      109,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "15",
+     "service_start": "2014-11-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "e50369f1-10eb-467e-8604-b94675565631": {
+   "full_name": "Janice Bowling",
+   "seat": "upper-16",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=S16",
+   "page_name": "Janice Bowling",
+   "page_ranges": {
+    "upper": [
+     [
+      108,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "16",
+     "service_start": "2013-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "b333d211-ed1a-46fb-b947-427d2942acd0": {
+   "full_name": "Mark Pody",
+   "seat": "upper-17",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=S17",
+   "page_name": "Mark Pody",
+   "page_ranges": {
+    "upper": [
+     [
+      110,
+      115
+     ]
+    ],
+    "lower": [
+     [
+      107,
+      110
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "17",
+     "service_start": "2017-12-20",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "17",
+     "service_start": "2011-01-11",
+     "start_precision": "day",
+     "service_end": "2017-12-19",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [
+    "lower from GA 107 (2011)"
+   ]
+  },
+  "2e2b20db-b64d-4c20-b0c5-2a369241f6b1": {
+   "full_name": "Ferrell Haile",
+   "seat": "upper-18",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=S18",
+   "page_name": "Ferrell Haile",
+   "page_ranges": {
+    "upper": [
+     [
+      107,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "18",
+     "service_start": "2013-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "18",
+     "service_start": "2010-11-22",
+     "start_precision": "day",
+     "service_end": "2011-03-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "e92944ae-e865-4fd6-91c9-8ff1e045dc3d": {
+   "full_name": "Charlane Oliver",
+   "seat": "upper-19",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=S19",
+   "page_name": "Charlane Oliver",
+   "page_ranges": {
+    "upper": [
+     [
+      113,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "19",
+     "service_start": "2022-11-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "bca9c890-1fd4-4ab8-9ffe-a6fac4eb2d32": {
+   "full_name": "Heidi Campbell",
+   "seat": "upper-20",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=S20",
+   "page_name": "Heidi Campbell",
+   "page_ranges": {
+    "upper": [
+     [
+      112,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "20",
+     "service_start": "2020-11-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "142de671-f7ef-4923-9c3e-3499086da41a": {
+   "full_name": "Jeff Yarbro",
+   "seat": "upper-21",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=S21",
+   "page_name": "Jeff Yarbro",
+   "page_ranges": {
+    "upper": [
+     [
+      109,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "21",
+     "service_start": "2014-11-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "a74a9f29-bd97-4e3b-af06-5c02f994143d": {
+   "full_name": "Bill Powers",
+   "seat": "upper-22",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=S22",
+   "page_name": "Bill Powers",
+   "page_ranges": {
+    "upper": [
+     [
+      111,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "22",
+     "service_start": "2019-04-25",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "ccd45ab8-3a99-434b-8cb9-a0b05291d16a": {
+   "full_name": "Kerry Roberts",
+   "seat": "upper-23",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=S23",
+   "page_name": "Kerry Roberts",
+   "page_ranges": {
+    "upper": [
+     [
+      109,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "23",
+     "service_start": "2022-11-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "23",
+     "service_start": "2011-03-08",
+     "start_precision": "day",
+     "service_end": "2013-01-08",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    },
+    {
+     "chamber": "upper",
+     "district": "25",
+     "service_start": "2015-01-13",
+     "start_precision": "day",
+     "service_end": "2022-11-07",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "7bcb69a0-002d-459d-9c7a-45ebd4ab783e": {
+   "full_name": "John Stevens",
+   "seat": "upper-24",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=S24",
+   "page_name": "John Stevens",
+   "page_ranges": {
+    "upper": [
+     [
+      108,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "24",
+     "service_start": "2012-11-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "0d5fb0c4-9234-4cb8-8911-7e8de2467729": {
+   "full_name": "Ed Jackson",
+   "seat": "upper-25",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=S25",
+   "page_name": "Ed Jackson",
+   "page_ranges": {
+    "upper": [
+     [
+      109,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "25",
+     "service_start": "2022-11-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "27",
+     "service_start": "2014-11-04",
+     "start_precision": "day",
+     "service_end": "2022-11-07",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "dd755d2a-48a5-4be7-873f-14efba7e8301": {
+   "full_name": "Page Walley",
+   "seat": "upper-26",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=S26",
+   "page_name": "Page Walley",
+   "page_ranges": {
+    "upper": [
+     [
+      112,
+      115
+     ]
+    ],
+    "lower": [
+     [
+      97,
+      101
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "26",
+     "service_start": "2020-11-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from GA 97 (1991)"
+   ]
+  },
+  "f608a36d-a1c7-495d-8bc8-f0e011682e67": {
+   "full_name": "Jack Johnson",
+   "seat": "upper-27",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=S27",
+   "page_name": "Jack Johnson",
+   "page_ranges": {
+    "upper": [
+     [
+      105,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "27",
+     "service_start": "2022-11-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "23",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2022-01-08",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": []
+  },
+  "2bec572f-1c59-42e0-b3c0-c39f0e804c6a": {
+   "full_name": "Joey Hensley",
+   "seat": "upper-28",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=S28",
+   "page_name": "Joey Hensley",
+   "page_ranges": {
+    "upper": [
+     [
+      108,
+      115
+     ]
+    ],
+    "lower": [
+     [
+      103,
+      107
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "28",
+     "service_start": "2013-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from GA 103 (2003)"
+   ]
+  },
+  "2a79d564-dde0-4201-a072-789554bbf6d6": {
+   "full_name": "Raumesh Akbari",
+   "seat": "upper-29",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=S29",
+   "page_name": "Raumesh Akbari",
+   "page_ranges": {
+    "upper": [
+     [
+      111,
+      115
+     ]
+    ],
+    "lower": [
+     [
+      108,
+      110
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "29",
+     "service_start": "2018-11-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "91",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2018-11-05",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": []
+  },
+  "1b745bdf-e7cb-487d-9ca5-7bd043d602ac": {
+   "full_name": "Sara Kyle",
+   "seat": "upper-30",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=S30",
+   "page_name": "Sara Kyle",
+   "page_ranges": {
+    "upper": [
+     [
+      109,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "30",
+     "service_start": "2014-11-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "00b1ee2d-c4e1-47f8-aae8-83974a625ef3": {
+   "full_name": "Brent Taylor",
+   "seat": "upper-31",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=S31",
+   "page_name": "Brent Taylor",
+   "page_ranges": {
+    "upper": [
+     [
+      113,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "31",
+     "service_start": "2022-11-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "c5c76374-faa1-4a78-bee2-6e2b5ca171d7": {
+   "full_name": "Paul Rose",
+   "seat": "upper-32",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=S32",
+   "page_name": "Paul Rose",
+   "page_ranges": {
+    "upper": [
+     [
+      111,
+      115
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "32",
+     "service_start": "2019-03-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": []
+  },
+  "9c83e282-cb78-4e39-aa1e-13875a86e872": {
+   "full_name": "London Lamar",
+   "seat": "upper-33",
+   "page": "https://wapp.capitol.tn.gov/apps/legislatorinfo/member.aspx?district=S33",
+   "page_name": "London Lamar",
+   "page_ranges": {
+    "upper": [
+     [
+      112,
+      115
+     ]
+    ],
+    "lower": [
+     [
+      111,
+      111
+     ],
+     [
+      112,
+      112
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "33",
+     "service_start": "2022-03-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from GA 111 (2019)"
+   ]
+  }
+ }
+}

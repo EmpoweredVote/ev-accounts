@@ -1,0 +1,141 @@
+import { describe, it, expect } from 'vitest';
+import { learnChamberTypes, matchPerson, spansOf, type OsPerson, type Entry } from './legislativeServiceMatch.js';
+
+const J = 'ocd-jurisdiction/country:us/state:tn/government';
+const person = (id: string, name: string, family: string, roles: OsPerson['roles'], given?: string): OsPerson =>
+  ({ id, name, family_name: family, given_name: given ?? name.split(' ')[0], roles });
+
+const white = person('ocd-person/white', 'Dawn White', 'White', [
+  { type: 'upper', district: '13', start_date: '2018-11-06', jurisdiction: J },
+  { type: 'upper', district: '13', start_date: '2013-01-08', end_date: '2018-11-05', jurisdiction: J },
+  { type: 'lower', district: '37', end_date: '2018-11-05', jurisdiction: J },
+]);
+const smith = person('ocd-person/smith', 'Ann Smith', 'Smith', [{ type: 'lower', district: '5', start_date: '2022-11-08', jurisdiction: J }]);
+const smith2 = person('ocd-person/smith2', 'Bob Smith', 'Smith', [{ type: 'lower', district: '6', start_date: '2020-11-03', jurisdiction: J }]);
+const people = [white, smith, smith2];
+
+const seated = (pid: string, full_name: string, chamber: string, district: string): Entry =>
+  ({ politician_id: pid, full_name, kinds: new Set(['seated']), seats: [{ chamber, district }] });
+
+describe('learnChamberTypes — our chamber names mapped to upper/lower by the YAML of id-matched members', () => {
+  it('learns each chamber from the open roles of members matched by id', () => {
+    const r = learnChamberTypes([
+      { chamber: 'Tennessee Senate', district: '13', person: white },
+      { chamber: 'Tennessee House of Representatives', district: '5', person: smith },
+    ]);
+    expect(r.map).toEqual({ 'Tennessee Senate': 'upper', 'Tennessee House of Representatives': 'lower' });
+    expect(r.conflicts).toEqual([]);
+  });
+  it('reports a chamber the YAML places in both houses, and maps it to nothing (fail closed)', () => {
+    const r = learnChamberTypes([
+      { chamber: 'Senate', district: '13', person: white },
+      { chamber: 'Senate', district: '5', person: smith },
+    ]);
+    expect(r.map).toEqual({});
+    expect(r.conflicts[0]).toMatch(/Senate.*upper.*lower|Senate.*lower.*upper/);
+  });
+  it('ignores a member whose open roles do not include the seat district (no vote, no guess)', () => {
+    const r = learnChamberTypes([{ chamber: 'Senate', district: '99', person: white }]);
+    expect(r.map).toEqual({});
+  });
+});
+
+describe('matchPerson — Open States id first, then seat + surname, then a unique name', () => {
+  const types = { 'Tennessee Senate': 'upper', 'Tennessee House of Representatives': 'lower' } as const;
+  it('matches by the Open States id held in the id map', () => {
+    const m = matchPerson(seated('p1', 'Dawn White', 'Tennessee Senate', '13'), people, ['ocd-person/white'], types);
+    expect(m.os?.id).toBe('ocd-person/white');
+    expect(m.method).toBe('openstates id (id map)');
+    expect(m.flags).toEqual([]);
+  });
+  it('refuses an id whose person has a different surname, and does not fall back to a name match', () => {
+    const m = matchPerson(seated('p1', 'Dawn White', 'Tennessee Senate', '13'), people, ['ocd-person/smith'], types);
+    expect(m.os).toBeUndefined();
+    expect(m.flags).toContain('id-surname-disagrees');
+  });
+  it('refuses two different ids for one person', () => {
+    const m = matchPerson(seated('p1', 'Ann Smith', 'Tennessee House of Representatives', '5'), people, ['ocd-person/smith', 'ocd-person/smith2'], types);
+    expect(m.os).toBeUndefined();
+    expect(m.flags).toContain('id-map-ambiguous-2');
+  });
+  it('falls back to the seat when the id is not in the people data', () => {
+    const m = matchPerson(seated('p1', 'Ann Smith', 'Tennessee House of Representatives', '5'), people, ['ocd-person/gone'], types);
+    expect(m.os?.id).toBe('ocd-person/smith');
+    expect(m.method).toBe('seat lower 5 + surname');
+    expect(m.flags).toContain('openstates-id-not-in-people');
+  });
+  it('falls back to the seat when there is no id, using the learned chamber type', () => {
+    const m = matchPerson(seated('p1', 'Ann Smith', 'Tennessee House of Representatives', '5'), people, [], types);
+    expect(m.method).toBe('seat lower 5 + surname');
+  });
+  it('cannot seat-match in a chamber the YAML did not place; a non-unique name then stays unmatched', () => {
+    const m = matchPerson(seated('p1', 'Ann Smith', 'Mystery Chamber', '5'), [smith, person('x', 'Ann Smith', 'Smith', smith2.roles)], [], types);
+    expect(m.os).toBeUndefined();
+    expect(m.flags).toContain('openstates-ambiguous-2');
+  });
+  it('flags an id match whose person holds no open role in the seat (kept: the id map matched by seat)', () => {
+    const m = matchPerson(seated('p1', 'Dawn White', 'Tennessee Senate', '14'), people, ['ocd-person/white'], types);
+    expect(m.os?.id).toBe('ocd-person/white');
+    expect(m.flags).toContain('id-seat-differs');
+  });
+});
+
+describe('spansOf — dates exactly as the source gives them', () => {
+  it('keeps an unknown start as unknown, never a guess', () => {
+    const p = person('x', 'Raumesh Akbari', 'Akbari', [
+      { type: 'upper', district: '29', start_date: '2018-11-06', jurisdiction: J },
+      { type: 'lower', district: '91', end_date: '2018-11-05', jurisdiction: J },
+    ]);
+    const { spans, flags } = spansOf(p, J);
+    expect(flags).toEqual([]);
+    expect(spans).toEqual([
+      { chamber: 'upper', district: '29', service_start: '2018-11-06', start_precision: 'day', service_end: null, end_precision: null },
+      { chamber: 'lower', district: '91', service_start: null, start_precision: 'unknown', service_end: '2018-11-05', end_precision: 'day' },
+    ]);
+  });
+  it('drops and flags a span that ends before it starts', () => {
+    const p = person('x', 'X Y', 'Y', [{ type: 'lower', district: '1', start_date: '2020-11-04', end_date: '2018-11-06', jurisdiction: J }]);
+    const r = spansOf(p, J);
+    expect(r.spans).toHaveLength(0);
+    expect(r.flags).toContain('source-span-inverted');
+  });
+  it('drops every CLOSED span that overlaps another by more than a day: one of them is wrong, and we cannot tell which', () => {
+    const p = person('x', 'Gloria Johnson', 'Johnson', [
+      { type: 'lower', district: '90', start_date: '2022-11-08', jurisdiction: J },
+      { type: 'lower', district: '90', start_date: '2018-11-06', end_date: '2022-11-07', jurisdiction: J },
+      { type: 'lower', district: '13', start_date: '2018-11-06', end_date: '2022-11-08', jurisdiction: J },
+    ]);
+    const r = spansOf(p, J);
+    expect(r.spans.map((s) => s.district)).toEqual(['90']);
+    expect(r.spans[0].service_end).toBeNull();
+    expect(r.flags).toContain('source-spans-overlap-2');
+  });
+  it('treats an unknown start as open-ended backwards when testing overlap (both chambers at once is impossible)', () => {
+    const r = spansOf(white, J);
+    expect(r.spans).toEqual([{ chamber: 'upper', district: '13', service_start: '2018-11-06', start_precision: 'day', service_end: null, end_precision: null }]);
+    expect(r.flags).toContain('source-spans-overlap-2');
+  });
+  it('never drops the open span, even when a closed one overlaps it', () => {
+    const p = person('x', 'X Y', 'Y', [
+      { type: 'upper', district: '1', start_date: '2018-11-06', jurisdiction: J },
+      { type: 'lower', district: '2', start_date: '2016-11-08', end_date: '2020-11-03', jurisdiction: J },
+    ]);
+    const r = spansOf(p, J);
+    expect(r.spans.map((s) => s.chamber)).toEqual(['upper']);
+    expect(r.flags).toContain('source-spans-overlap-1');
+  });
+  it('does not flag a hand-over where one span ends the day the next begins', () => {
+    const p = person('x', 'X Y', 'Y', [
+      { type: 'upper', district: '18', start_date: '2013-01-08', jurisdiction: J },
+      { type: 'upper', district: '18', start_date: '2010-11-22', end_date: '2013-01-08', jurisdiction: J },
+    ]);
+    expect(spansOf(p, J).flags).toEqual([]);
+  });
+  it('ignores roles in another jurisdiction and non-legislative roles', () => {
+    const p = person('x', 'X Y', 'Y', [
+      { type: 'lower', district: '1', start_date: '2020-01-01', jurisdiction: 'ocd-jurisdiction/country:us/state:ky/government' },
+      { type: 'governor', district: '', start_date: '2020-01-01', jurisdiction: J },
+    ]);
+    expect(spansOf(p, J).spans).toEqual([]);
+  });
+});
