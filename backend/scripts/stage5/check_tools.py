@@ -585,6 +585,26 @@ def desk_runs_in_a_terminal_with_the_size_guard(t):
 
 
 @check
+def desk_start_finds_a_reader_proved_under_another_topic(t):
+    """Voting-rights Maine, 2026-12-03: a reader is per state, not per topic. Maine's was proved under gun-policy, so
+    `desk.py start` sent voting-rights to a reader session for want of a voting-rights READER-PROVED.md. The proof
+    of any topic counts; the topic's own is read first."""
+    os.makedirs(t); sys.path.insert(0, TOOLS)
+    import importlib; dk = importlib.import_module('desk'); importlib.reload(dk)
+    sys.path.remove(TOOLS)
+    A, B = f'{t}/s3-prep-a/stage5', f'{t}/s3-prep-b/stage5'
+    for d in (f'{A}/me', f'{B}/me', f'{B}/xx'): os.makedirs(d)
+    assert dk.reader_proof(B, 'me') == '', 'no proof anywhere is no proof'
+    open(f'{A}/me/READER-PROVED.md', 'w').write('proved\n')
+    assert dk.reader_proof(B, 'me') == f'{A}/me/READER-PROVED.md', 'another topic\'s proof counts'
+    assert dk.reader_proof(B, 'mn') == '', 'another state\'s proof never counts'
+    open(f'{B}/me/READER-PROVED.md', 'w').write('proved\n')
+    assert dk.reader_proof(B, 'me') == f'{B}/me/READER-PROVED.md', 'the topic\'s own proof first'
+    src = open(os.path.join(TOOLS, 'desk.py')).read(); body = src[src.index('def start():'):src.index('def own_transcript')]
+    assert "'proved': bool(proof)" in body and 'reader_proof(S, xx)' in body, 'start() decides with reader_proof'
+
+
+@check
 def desk_start_refuses_a_topic_whose_lists_are_not_on_master(t):
     """Voting-rights Minnesota, 2026-12-03: the bill-scan keyword list sat on an unmerged branch, so leg A stopped to
     patch scan_bills.py. `desk.py start` checks origin/master for each of the topic's lists before it takes a lease."""

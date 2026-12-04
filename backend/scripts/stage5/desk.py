@@ -104,6 +104,14 @@ def pick_state(rows, status):
     return None, 'no open state in the queue is free to start' + (f": {', '.join(left)} each wait on the runner (see the queue file)" if left else '')
 
 
+def reader_proof(S, xx):
+    """The state's READER-PROVED.md: this topic's own first, else one under any other topic's stage5 folder beside it.
+    A reader is per state, not per topic (voting-rights Maine, 2026-12-03: proved under gun-policy). '' when none."""
+    own = os.path.join(S, xx, 'READER-PROVED.md')
+    if os.path.exists(own): return own
+    return next(iter(sorted(glob.glob(os.path.join(os.path.dirname(os.path.dirname(S)), '*', 'stage5', xx, 'READER-PROVED.md')))), '')
+
+
 def decide_step(f):
     """'desk' | 'reader' | 'stop', and why. f: lease (the holder's line or ''), legiscan (LegiScan folders on disk),
     openstates (Open States folders on disk), profile, proved, reader (the three marks of a merged, proved reader)."""
@@ -168,9 +176,10 @@ def start():
     name = row[1] or (json.load(open(pf)).get('name') if os.path.exists(pf) else '') or XX
     ds = glob.glob(f'{S}/legiscan/ds/{XX}-*')
     who = sh('npm run steward --silent -- who')[1]
+    proof = reader_proof(S, xx)
     f = {'lease': next((' '.join(l.split()) for l in who.splitlines() if re.search(rf'\bstate:{xx}\b', l)), ''),
          'openstates': any(os.path.exists(os.path.join(d, '.openstates.json')) for d in ds), 'legiscan': any(not os.path.exists(os.path.join(d, '.openstates.json')) for d in ds),
-         'profile': not sh(f'git cat-file -e origin/master:backend/data/legislatures/{xx}.json', ROOT)[0], 'proved': os.path.exists(f'{S}/{xx}/READER-PROVED.md'),
+         'profile': not sh(f'git cat-file -e origin/master:backend/data/legislatures/{xx}.json', ROOT)[0], 'proved': bool(proof),
          'reader': name in read(os.path.join(BACKEND, 'src', 'lib', 'stateRollCallEvidence.ts'))}
     step, because = decide_step(f)
     L.append(f'data on disk: {len(ds)} folder(s) for {XX}' + (' (Open States)' if f['openstates'] else ' (LegiScan)' if f['legiscan'] else ''))
@@ -185,7 +194,7 @@ def start():
     L.append(f'lease: state:{xx} taken')
     rc, out = sh(f'python3 -I scripts/stage5/session_card.py desk --profile {opt("--profile")} --state {xx} --state-name "{name}"')
     if rc: stop(f'session_card.py failed: {out[-300:]}')
-    if f['proved']: L.append(f'reader proof: {S}/{xx}/READER-PROVED.md (read it: it is what the reader session proved)')
+    if f['proved']: L.append(f'reader proof: {proof} (read it: it is what the reader session proved)')
     print('\n'.join(L + [line, f'DESK for {name} ({xx}): read {S}/{xx}/CARD-DESK.md and follow it. It is all you read.']))
 
 
