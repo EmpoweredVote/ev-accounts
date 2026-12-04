@@ -4,7 +4,7 @@ const h = vi.hoisted(() => ({ env: { WORKOS_API_KEY: 'sk_test' } as Record<strin
 vi.mock('./env.js', () => ({ env: h.env }));
 vi.mock('./authService.js', () => ({ getSupabaseEmailById: h.getEmail }));
 
-import { resolveShownEmail, isPlaceholderEmail, getAccountEmail, getWorkosEmail, withShownEmails, findAccountIdByEmail } from './accountEmail.js';
+import { resolveShownEmail, isPlaceholderEmail, getAccountEmail, getWorkosEmail, withShownEmails, findAccountIdByEmail, findStoredAccountByEmail } from './accountEmail.js';
 
 beforeEach(() => { vi.clearAllMocks(); h.env.WORKOS_API_KEY = 'sk_test'; });
 
@@ -102,5 +102,24 @@ describe('findAccountIdByEmail: a new account is found by its REAL address', () 
   it('a WorkOS user whose email does not match exactly is not accepted', async () => {
     vi.stubGlobal('fetch', vi.fn(async () => new Response(JSON.stringify({ data: [{ email: 'someone@else.org', external_id: 'u-x' }] }), { status: 200 })));
     expect(await findAccountIdByEmail('real@example.org')).toBeNull();
+  });
+});
+
+describe('findStoredAccountByEmail: the account id and the address Supabase holds for it', () => {
+  it('returns the WorkOS account id with its Supabase (placeholder) address', async () => {
+    vi.stubGlobal('fetch', vi.fn(async () => new Response(JSON.stringify({ data: [{ email: 'real@example.org', external_id: 'u-new' }] }), { status: 200 })));
+    h.getEmail.mockResolvedValue('abc@signup-placeholder.invalid');
+    expect(await findStoredAccountByEmail('real@example.org')).toEqual({ id: 'u-new', storedEmail: 'abc@signup-placeholder.invalid' });
+    expect(h.getEmail).toHaveBeenCalledWith('u-new');
+  });
+  it('null when WorkOS has nobody with that address (Supabase is not asked)', async () => {
+    vi.stubGlobal('fetch', vi.fn(async () => new Response(JSON.stringify({ data: [] }), { status: 200 })));
+    expect(await findStoredAccountByEmail('real@example.org')).toBeNull();
+    expect(h.getEmail).not.toHaveBeenCalled();
+  });
+  it('null when Supabase has no address for the id', async () => {
+    vi.stubGlobal('fetch', vi.fn(async () => new Response(JSON.stringify({ data: [{ email: 'real@example.org', external_id: 'u-new' }] }), { status: 200 })));
+    h.getEmail.mockResolvedValue(null);
+    expect(await findStoredAccountByEmail('real@example.org')).toBeNull();
   });
 });
