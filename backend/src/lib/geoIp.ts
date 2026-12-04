@@ -43,14 +43,58 @@ let loadedFor: string | null = null; // 'YYYY-MM' of the month the loaded file w
 let inFlight: Promise<boolean> | null = null;
 let refreshTimer: NodeJS.Timeout | null = null;
 
+/**
+ * US city names in DB-IP City Lite need tidying before they are counted (measured 2026-12-04 over the December
+ * file, against the Census 2024 place and county-subdivision lists):
+ *   - about 8,000 carry a neighbourhood in brackets, "Chicago (West Loop)": finer than a city, so it is dropped;
+ *   - one city appears under several spellings, "Saint Paul" / "St Louis" / "Washington D.C.": Census style wins;
+ *   - some are abbreviated, "Indpls", "Mt.", "Ft", "Hts", "Spgs", "N Lauderdale": expanded.
+ * Outside the US only the bracketed neighbourhood is removed (the abbreviation rules are US conventions).
+ */
+const US_CITY_ALIASES: Record<string, string> = {
+  indpls: 'Indianapolis',
+  'washington d.c.': 'Washington',
+  'washington dc': 'Washington',
+  'district of columbia': 'Washington',
+};
+const US_WORDS: Array<[RegExp, string]> = [
+  [/\b(?:Saint|St\.?)(?=\s)/g, 'St.'],
+  [/\bMt\.?(?=\s)/g, 'Mount'],
+  [/\bFt\.?(?=\s)/g, 'Fort'],
+  [/^N(?=\s)/, 'North'],
+  [/^S(?=\s)/, 'South'],
+  [/^E(?=\s)/, 'East'],
+  [/^W(?=\s)/, 'West'],
+  [/\sHts\.?$/, ' Heights'],
+  [/\sSpgs?\.?$/, ' Springs'],
+  [/\sVlg\.?$/, ' Village'],
+  [/\sPt\.?$/, ' Point'],
+  [/\sTwp\.?$/, ' Township'],
+  [/\sRch\.?$/, ' Ranch'],
+  [/\sJct\.?$/, ' Junction'],
+];
+
+/** One spelling per city, never finer than a city. Null when nothing is left. */
+export function tidyCity(raw: string | null | undefined, country: string | null | undefined): string | null {
+  if (!raw) return null;
+  let c = raw.replace(/\s*\([^)]*\)\s*$/, '').replace(/\s+/g, ' ').trim();
+  if (!c) return null;
+  if (country !== 'US') return c;
+  const alias = US_CITY_ALIASES[c.toLowerCase()];
+  if (alias) return alias;
+  for (const [re, word] of US_WORDS) c = c.replace(re, word);
+  return c;
+}
+
 /** The three coarse fields, from a DB-IP record. An explicit whitelist: nothing else can leak through. */
 export function coarseLocation(record: unknown): CoarseLocation {
   if (!record || typeof record !== 'object') return { ...NONE };
   const r = record as DbipRecord;
+  const country = r.country?.iso_code ?? null;
   return {
-    country: r.country?.iso_code ?? null,
+    country,
     region: r.subdivisions?.[0]?.names?.en ?? null,
-    city: r.city?.names?.en ?? null,
+    city: tidyCity(r.city?.names?.en, country),
   };
 }
 

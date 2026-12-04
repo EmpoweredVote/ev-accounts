@@ -1,5 +1,5 @@
 import { describe, it, expect, vi, afterEach } from 'vitest';
-import { REFRESH_CHECK_MS, coarseLocation, dbipUrl, loadGeoDatabase, lookupCoarseLocation, resetGeoDatabaseForTests } from './geoIp.js';
+import { REFRESH_CHECK_MS, coarseLocation, tidyCity, dbipUrl, loadGeoDatabase, lookupCoarseLocation, resetGeoDatabaseForTests } from './geoIp.js';
 
 // ev-cto decision 0043: approximate visitor location, looked up on our own server in the DB-IP City Lite
 // file. Only country, region and city ever leave this module: never latitude, longitude or the IP.
@@ -96,5 +96,59 @@ describe('loadGeoDatabase concurrency', () => {
     release();
     await Promise.all([a, b]);
     expect(fetchMock).toHaveBeenCalledTimes(2); // this month + last month, once — not four times
+  });
+});
+
+describe('tidyCity — one spelling per city, never finer than a city', () => {
+  // Every input below is a real value from the DB-IP City Lite file, December 2026.
+  const cases: Array<[string, string]> = [
+    ['Chicago (West Loop)', 'Chicago'],
+    ['Indianapolis (Mile Square)', 'Indianapolis'],
+    ['Washington D.C. (Northwest Washington)', 'Washington'],
+    ['Washington D.C.', 'Washington'],
+    ['Indpls', 'Indianapolis'],
+    ['St Louis', 'St. Louis'],
+    ['Saint Paul', 'St. Paul'],
+    ['Port Saint Lucie', 'Port St. Lucie'],
+    ['Lake Saint Louis', 'Lake St. Louis'],
+    ['St. Johns', 'St. Johns'],
+    ['Mt. Pleasant', 'Mount Pleasant'],
+    ['Mt Pleasant', 'Mount Pleasant'],
+    ['Ft. Pierce', 'Fort Pierce'],
+    ['Ft Campbell', 'Fort Campbell'],
+    ['Madison Hts', 'Madison Heights'],
+    ['N Lauderdale', 'North Lauderdale'],
+    ['N Kingstown', 'North Kingstown'],
+    ['Highland Vlg', 'Highland Village'],
+    ['Pagosa Spgs', 'Pagosa Springs'],
+    ['Strawberry Pt', 'Strawberry Point'],
+    ['Monroe Twp', 'Monroe Township'],
+    ['Lakewood Rch', 'Lakewood Ranch'],
+    ['Bloomington', 'Bloomington'],
+    ['Kīhei', 'Kīhei'],
+    ['Stamford', 'Stamford'],
+  ];
+  it.each(cases)('%s → %s', (input, expected) => {
+    expect(tidyCity(input, 'US')).toBe(expected);
+  });
+
+  it('maps the District of Columbia used as a city to Washington', () => {
+    expect(tidyCity('District of Columbia', 'US')).toBe('Washington');
+  });
+
+  it('leaves non-US cities alone apart from the bracketed neighbourhood', () => {
+    expect(tidyCity('St Albans', 'GB')).toBe('St Albans');
+    expect(tidyCity('Paris (Le Marais)', 'FR')).toBe('Paris');
+  });
+
+  it('returns null for empty input', () => {
+    expect(tidyCity(null, 'US')).toBeNull();
+    expect(tidyCity('  ', 'US')).toBeNull();
+    expect(tidyCity('(Downtown)', 'US')).toBeNull();
+  });
+
+  it('coarseLocation applies it', () => {
+    expect(coarseLocation({ country: { iso_code: 'US' }, subdivisions: [{ names: { en: 'Indiana' } }], city: { names: { en: 'Indpls' } } }))
+      .toEqual({ country: 'US', region: 'Indiana', city: 'Indianapolis' });
   });
 });
