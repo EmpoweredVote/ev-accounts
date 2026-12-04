@@ -14,6 +14,7 @@ Writes into `<research root>/s3-prep-<key>/stage5/`, never over an existing file
                       search lists marked DRAFT (one line per rung, to be rewritten by the session from the ladder)
   STATE-QUEUE.md      every state with 20 or more sitting state-level people on the roster: states with a
                       legislature profile first (their readers exist), then by roster size. The runner reorders it.
+                      Linked from process-efficiency-2026-11/STATE-QUEUE-<key>.md, the path NEXT.md reads.
 Then prints the stop sheet. 🛑 It never writes "set_up_ok": that is the runner's yes, recorded in their words.
 Nothing is copied from another topic: no settled line, skip rule, side or coder ruling carries over.
 It writes nothing to the database. --print shows what it would write and writes nothing.
@@ -72,6 +73,16 @@ def queue_text(key, roster):
         '| Order | State | xx | Reader | People |', '|---|---|---|---|---|', *rows, ''])
 
 
+def link_queue(S, key, H, dry):
+    """Link H/STATE-QUEUE-<key>.md (where NEXT.md reads the queue) to S/STATE-QUEUE.md, so one queue answers at both
+    paths. Never over a file or link already there. Returns what it did, or '' when there was nothing to do."""
+    src, dst = os.path.join(S, 'STATE-QUEUE.md'), os.path.join(H, f'STATE-QUEUE-{key}.md')
+    if os.path.lexists(dst): return ''
+    if not os.path.exists(src): return f'no STATE-QUEUE.md yet, so no link at {dst}'
+    if dry: return f'would link {dst} -> {src}'
+    os.symlink(src, dst); return f'linked {dst} -> {src} (where NEXT.md reads the queue)'
+
+
 def main():
     key = opt('--topic', required=True, usage=USAGE); dry = '--print' in sys.argv
     R = os.path.join(RESEARCH, f's3-prep-{key}'); S = os.path.join(R, 'stage5'); did = []
@@ -113,6 +124,9 @@ def main():
     if not have('STATE-QUEUE.md') and not os.path.exists(os.path.join(RESEARCH, 'process-efficiency-2026-11', f'STATE-QUEUE-{key}.md')):
         if have('roster.tsv'): write('STATE-QUEUE.md', queue_text(key, os.path.join(S, 'roster.tsv')))
         else: did.append('would write STATE-QUEUE.md from the roster')
+    if dry and not have('STATE-QUEUE.md') and did and did[-1].startswith('would write STATE-QUEUE.md'):
+        did.append(f'would link {os.path.join(RESEARCH, "process-efficiency-2026-11", f"STATE-QUEUE-{key}.md")} to it')
+    elif (msg := link_queue(S, key, os.path.join(RESEARCH, 'process-efficiency-2026-11'), dry)): did.append(msg)
 
     prof = json.loads(open(os.path.join(S, 'topic-profile.json')).read()) if have('topic-profile.json') else {}
     drafts = [k for k in ('search', 'triage') if 'DRAFT' in json.dumps(prof.get(k, ''))]

@@ -605,6 +605,26 @@ def desk_start_finds_a_reader_proved_under_another_topic(t):
 
 
 @check
+def stage5_init_links_the_queue_where_next_md_reads_it(t):
+    """Voting-rights, 2026-12-03: stage5_init.py wrote the queue to the topic's stage5/STATE-QUEUE.md, while NEXT.md
+    reads process-efficiency-2026-11/STATE-QUEUE-<topic>.md and stops when it is missing. The set-up links the one to
+    the other, so there is one queue at both paths. It never replaces a file already there."""
+    os.makedirs(t); sys.path.insert(0, TOOLS)
+    import importlib; si = importlib.import_module('stage5_init'); importlib.reload(si)
+    sys.path.remove(TOOLS)
+    S, H = f'{t}/s3-prep-tp/stage5', f'{t}/process-efficiency-2026-11'; os.makedirs(S); os.makedirs(H)
+    link = f'{H}/STATE-QUEUE-tp.md'
+    assert 'no STATE-QUEUE.md' in si.link_queue(S, 'tp', H, dry=False) and not os.path.lexists(link), 'no queue, no link'
+    open(f'{S}/STATE-QUEUE.md', 'w').write('| q |\n')
+    assert 'would link' in si.link_queue(S, 'tp', H, dry=True) and not os.path.lexists(link), '--print writes nothing'
+    assert 'linked' in si.link_queue(S, 'tp', H, dry=False)
+    assert os.path.islink(link) and os.readlink(link) == f'{S}/STATE-QUEUE.md' and open(link).read() == '| q |\n'
+    assert si.link_queue(S, 'tp', H, dry=False) == '', 'a second run says nothing'
+    os.remove(link); open(link, 'w').write('hand-made\n')
+    assert si.link_queue(S, 'tp', H, dry=False) == '' and open(link).read() == 'hand-made\n', 'never over a file already there'
+
+
+@check
 def desk_start_refuses_a_topic_whose_lists_are_not_on_master(t):
     """Voting-rights Minnesota, 2026-12-03: the bill-scan keyword list sat on an unmerged branch, so leg A stopped to
     patch scan_bills.py. `desk.py start` checks origin/master for each of the topic's lists before it takes a lease."""
