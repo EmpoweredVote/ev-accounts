@@ -32,7 +32,8 @@
 --   Do not apply while the weekly LegiScan job runs (Sundays 14:00 UTC): a concurrent build waits for
 --   every open write transaction on the table.
 --
--- STATUS: NOT APPLIED. Apply before Task 3.3's first load.
+-- STATUS: APPLIED 2026-12-04 22:44 UTC (psql via the session pooler; pre-check ok, post-verify ok). idx_leg_bills_session
+--   2.8 MB, valid; duplicates gone; EXPLAIN of a WHERE session_id = $1 read now uses idx_leg_bills_session.
 --
 -- Idempotent: IF NOT EXISTS / IF EXISTS; the pre-check passes with the duplicates already gone.
 -- An interrupted CREATE INDEX CONCURRENTLY leaves an INVALID index of the same name, which IF NOT EXISTS
