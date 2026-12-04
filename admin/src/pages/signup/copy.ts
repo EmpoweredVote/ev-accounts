@@ -86,6 +86,8 @@ export const COPY = {
     sealed: 'Your real name and address are sealed in the vault. You can change your public name once every 30 days from your profile.',
     noDistrict: "We couldn't match your address to a district we cover yet. You can still use Connect. Local features will appear once we cover your area.",
     toProfile: 'Go to my profile',
+    emailSent: "We've sent a confirmation to your email.",
+    emailNotSent: "We couldn't send a confirmation email just now. Your account is ready anyway.",
   },
   startedAlready: 'You already started signing up with this email. Sign in to finish.',
 } as const;

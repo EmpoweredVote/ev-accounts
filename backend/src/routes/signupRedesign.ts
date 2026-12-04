@@ -163,6 +163,7 @@ router.post('/finish', finishLimiter, requireAuth, async (req: Request, res: Res
       city: result.city,
       state: result.state,
       districts_matched: result.districtsMatched,
+      welcome_email_sent: result.welcomeEmailSent,
     });
     return;
   }

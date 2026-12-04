@@ -133,10 +133,10 @@ describe('POST /finish', () => {
   const body = { legal_name: 'Ada Lovelace', address: '1 Main St, Bloomington IN', code: 'ABCD-2345', name: 'SwiftCedarOtter', name_source: 'generated' };
 
   it('success is 201 with the public fields only', async () => {
-    finish.mockResolvedValue({ ok: true, displayName: 'SwiftCedarOtter', city: 'Bloomington', state: 'IN', districtsMatched: true });
+    finish.mockResolvedValue({ ok: true, displayName: 'SwiftCedarOtter', city: 'Bloomington', state: 'IN', districtsMatched: true, welcomeEmailSent: false });
     const res = await request(app()).post('/api/signup/finish').send(body);
     expect(res.status).toBe(201);
-    expect(res.body).toEqual({ ok: true, display_name: 'SwiftCedarOtter', city: 'Bloomington', state: 'IN', districts_matched: true });
+    expect(res.body).toEqual({ ok: true, display_name: 'SwiftCedarOtter', city: 'Bloomington', state: 'IN', districts_matched: true, welcome_email_sent: false });
     expect(finish).toHaveBeenCalledWith({
       userId: 'user-1', legalName: 'Ada Lovelace', address: body.address, code: 'ABCD-2345', name: 'SwiftCedarOtter', nameSource: 'generated',
     });

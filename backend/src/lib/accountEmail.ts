@@ -14,13 +14,22 @@ const WORKOS_API = 'https://api.workos.com';
 export async function getWorkosEmail(userId: string): Promise<string | null> {
   if (!env.WORKOS_API_KEY) return null;
   try {
+    // "Get a user by external ID". The LIST endpoint has no external_id filter (WorkOS API reference, checked
+    // 2026-12-04): the old `users?external_id=` call got no usable answer in production, so new accounts got no
+    // welcome email and a blank email on their profile. Had WorkOS ignored the unknown filter instead, data[0]
+    // would have been the newest user — someone else's address.
     const res = await fetch(
-      `${WORKOS_API}/user_management/users?external_id=${encodeURIComponent(userId)}`,
+      `${WORKOS_API}/user_management/users/external_id/${encodeURIComponent(userId)}`,
       { headers: { Authorization: `Bearer ${env.WORKOS_API_KEY}` } },
     );
-    if (!res.ok) return null;
-    const body = (await res.json()) as { data?: Array<{ email?: string }> };
-    const email = body.data?.[0]?.email;
+    if (!res.ok) {
+      // 404 = no WorkOS user carries this id (an old account): expected, stays quiet. Anything else is logged
+      // (status only, never the address), so a broken lookup is no longer silent.
+      if (res.status !== 404) console.error('[accountEmail] WorkOS lookup failed with status', res.status);
+      return null;
+    }
+    const body = (await res.json()) as { email?: unknown };
+    const email = body.email;
     return typeof email === 'string' && email.includes('@') ? email : null;
   } catch (err) {
     console.error('[accountEmail] WorkOS lookup failed:', err);

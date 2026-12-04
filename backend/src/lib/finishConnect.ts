@@ -24,7 +24,7 @@ export type FinishErrorCode =
   | 'ALREADY_CONNECT' | 'VAULT_FAILED' | 'SAVE_FAILED';
 
 export type FinishResult =
-  | { ok: true; displayName: string; city: string; state: string; districtsMatched: boolean }
+  | { ok: true; displayName: string; city: string; state: string; districtsMatched: boolean; welcomeEmailSent: boolean }
   | { ok: false; code: FinishErrorCode };
 
 export interface FinishInput {
@@ -95,7 +95,9 @@ export async function finishConnect(input: FinishInput): Promise<FinishResult> {
 
   // 5. Districts (non-fatal) and the welcome email (never throws, no names in it).
   const loc = await applyConnectLocation({ userId, lat: geo.lat, lng: geo.lng, state: geo.state, city: geo.city });
-  await sendWelcomeEmail(userId);
+  // The result is reported, not fatal: the account exists either way. The screen uses it so it never claims an
+  // email that did not go out (found in the go-live run, 2026-12-04).
+  const welcomeEmailSent = await sendWelcomeEmail(userId);
 
-  return { ok: true, displayName, city: geo.city, state: geo.state, districtsMatched: loc.matched };
+  return { ok: true, displayName, city: geo.city, state: geo.state, districtsMatched: loc.matched, welcomeEmailSent };
 }

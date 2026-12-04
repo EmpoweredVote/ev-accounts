@@ -50,7 +50,7 @@ describe('finishConnect: success', () => {
     applyLoc.mockImplementation(async () => { order.push('districts'); return { matched: true }; });
     welcome.mockImplementation(async () => { order.push('email'); return true; });
     const res = await finishConnect(input);
-    expect(res).toEqual({ ok: true, displayName: 'SwiftCedarOtter', city: 'Bloomington', state: 'IN', districtsMatched: true });
+    expect(res).toEqual({ ok: true, displayName: 'SwiftCedarOtter', city: 'Bloomington', state: 'IN', districtsMatched: true, welcomeEmailSent: true });
     expect(order).toEqual(['seal', 'db', 'districts', 'email']);
     expect(sealName).toHaveBeenCalledWith('Ada Lovelace');
     expect(sealAddress).toHaveBeenCalledWith(input.address);
@@ -67,6 +67,10 @@ describe('finishConnect: success', () => {
   it('an email failure does not change the result (sendWelcomeEmail never throws, and false is fine)', async () => {
     welcome.mockResolvedValue(false);
     expect((await finishConnect(input)).ok).toBe(true);
+  });
+  it('reports whether the welcome email went out, so the screen never claims an email that was not sent', async () => {
+    welcome.mockResolvedValue(false);
+    expect(await finishConnect(input)).toMatchObject({ ok: true, welcomeEmailSent: false });
   });
 });
 
