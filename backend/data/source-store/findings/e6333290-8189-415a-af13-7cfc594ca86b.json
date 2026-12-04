@@ -749,7 +749,54 @@
           "sha256": "683adbf1016c8eb279e11f26cff6edf8de2d154204fd461ba4c70999320c56fc"
         }
       }
+    },
+    {
+      "id": "5acdecddeae18e885a7c2b0e514a85e21f3d850093f13844eba042eac5e5c58e",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15396/39265",
+      "date": "2024-04",
+      "date_precision": "month",
+      "passage": "On Monday, we passed the Elections Policy Bill , which focuses on improved voter access and election transparency.",
+      "note": "Constituent newsletter in his name describing the House passing a 2024 elections policy bill; he says it aims at voter access and election transparency. It does not mention ID or citizenship proof.",
+      "subjects": [
+        "election integrity laws in general",
+        "voter access and election transparency"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:50:23.122Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "no-ID fallback (affidavit, provisional ballot)",
+        "mail-ballot ID",
+        "proof of citizenship to register or vote",
+        "voter-roll checks",
+        "non-citizen voting",
+        "election integrity laws in general"
+      ],
+      "places": [
+        "On the Record (0 appearances)",
+        "official House member page https://www.house.mn.gov/members/profile/15396 (confirms sitting representative, district 44A)",
+        "official House news list and 2024-2026 newsletters (nothing on voter ID or citizenship proof; one 2024 newsletter mentions an elections policy bill)",
+        "blocked: https://ballotpedia.org/Peter_Fischer (empty page)",
+        "campaign site: not found",
+        "two web searches on name plus subject words: nothing on the subject",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 1,
+      "at": "2026-12-03T23:50:23.122Z",
+      "by": "source-collector"
+    }
+  ]
 }

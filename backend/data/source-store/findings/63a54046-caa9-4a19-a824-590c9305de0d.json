@@ -846,7 +846,97 @@
           "sha256": "d8a480ec210b819d283f3753da2b08a655f3fa6851d0748c7695df4e8828b9f9"
         }
       }
+    },
+    {
+      "id": "23d70c995a1fa92653e91d025740dc15f613217088c339712b0d4bd789a755d3",
+      "kind": "own-words",
+      "url": "https://www.mnsenaterepublicans.com/senator-utke-the-case-for-voter-id/",
+      "date": "2021-05-17",
+      "date_precision": "day",
+      "passage": "This is common sense legislation, and 70% of Minnesotans, regardless of party preference, agree. I’ve consistently supported these measures throughout my time in the Senate, and last week, I was happy to join a majority of the Senate to vote “yes” on this important legislation.",
+      "note": "Op-ed by Utke on the caucus site backing the Senate-passed bill requiring photo ID for in-person, absentee and mail-in voting.",
+      "subjects": [
+        "voter ID at the polls",
+        "mail-ballot ID"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:58:53.643Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "7d050f1857196c4907c91addb1656d03ec320abbaae739d299049db51517bc05",
+      "kind": "own-words",
+      "url": "https://www.mnsenaterepublicans.com/senator-utke-the-case-for-voter-id/",
+      "date": "2021-05-17",
+      "date_precision": "day",
+      "passage": "Not only would this bill require potential voters to present a form of photo ID, but it would also create a new voter identification card that would be available free of charge to individuals lacking proper identification.",
+      "note": "Utke describes and supports the free voter ID card for people without ID, and notes a provisional ballot remains for those still unable to show proof of identity.",
+      "subjects": [
+        "free state ID",
+        "provisional ballot for voters without ID",
+        "voter ID at the polls"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:58:53.643Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "732339e694f4f7f1c7e7d2dc71ad3ba6103433d2b3b4899776c8d5194b5d2b58",
+      "kind": "own-words",
+      "url": "https://www.mnsenaterepublicans.com/wp-content/uploads/2026/03/2026-0304-SAVE-Act-Letter.pdf",
+      "date": "2026-02-27",
+      "date_precision": "day",
+      "passage": "The SAVE Act addresses a fundamental democratic principle: only eligible U.S. citizens should vote in our elections. By mandating verifiable proof of citizenship, it would strengthen electoral integrity, enhance public confidence, and help prevent fraud or any potential noncitizen participation through a uniform national standard.",
+      "note": "Joint letter to the U.S. Senate majority leader urging passage of the SAVE Act; Utke is one of the listed signers (statement issued in his name with other legislators).",
+      "subjects": [
+        "proof of citizenship to register",
+        "non-citizen voting",
+        "election integrity"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:58:53.643Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "free voter ID card",
+        "provisional ballot for voters without ID",
+        "mail and absentee ballot ID",
+        "proof of citizenship to register (SAVE Act)",
+        "election integrity and voter fraud"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "the Senate caucus site (Utke op-ed and site search for voter)",
+        "the Senate caucus site search results page (https://www.mnsenaterepublicans.com/?s=Utke+voter): only the 2021 op-ed is on the subject; two 2021 legislative updates listed, not reviewed: https://www.mnsenaterepublicans.com/legislative-update-from-senator-utke-6/",
+        "blocked: https://ballotpedia.org/Paul_Utke",
+        "official Senate member page: not found (404 at https://www.senate.mn/members/member_bio.html?mem_id=1135)",
+        "two web searches on his name plus voter ID, SAVE Act, proof of citizenship, mail ballot; one found the 2026 SAVE Act letter",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 3,
+      "at": "2026-12-03T23:58:53.643Z",
+      "by": "source-collector"
+    }
+  ]
 }

@@ -224,7 +224,53 @@
           "sha256": "e052544998642d885c2e26218b476bf1d4d2656cc26889252ac5601a57b3adc1"
         }
       }
+    },
+    {
+      "id": "2e2714352398330c7b66d76b9fe94481e49a772b1cebbf62895770a20a42ae86",
+      "kind": "own-words",
+      "url": "https://ivoterguide.com/candidate/79095/race/34448/election/1498",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Citizens need access to the polls. We have long done this without photo ID, but I would prefer it.",
+      "note": "Answer attributed to him on a third-party voter guide profile, apparently to a statement that people should be able to vote without photo identification; exact date not shown on page.",
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID preference"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:41:22.326Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "no-ID voters",
+        "mail-ballot ID",
+        "proof of citizenship to register",
+        "election integrity"
+      ],
+      "places": [
+        "On the Record (0 appearances)",
+        "https://www.house.mn.gov/members/profile/15648/ (official member page, read; nothing on the subject)",
+        "https://www.house.mn.gov/members/profile/news/15648/52392 (official release, read; nothing on the subject)",
+        "blocked: https://ballotpedia.org/Cal_Warwas",
+        "web search on name plus voter ID and election-integrity words (2 searches)",
+        "https://ivoterguide.com/candidate/79095/race/34448/election/1498 (candidate guide page, read)",
+        "sponsor list: covered by bulk bill data",
+        "campaign site: not found in search results"
+      ],
+      "found": 1,
+      "at": "2026-12-03T23:41:22.326Z",
+      "by": "source-collector"
+    }
+  ]
 }

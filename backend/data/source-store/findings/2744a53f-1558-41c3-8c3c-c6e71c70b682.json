@@ -888,7 +888,100 @@
           "sha256": "14f93ef8d0ff82a6b5d7aaa8f5cb89c2419f64594db3e36aca8d91c290dca21e"
         }
       }
+    },
+    {
+      "id": "11eb1a4d1da4585dfdf243a7b292a57111c23dfb150860e65281b3abb8016d87",
+      "kind": "own-words",
+      "url": "https://www.mprnews.org/2012/09/05/marty/",
+      "date": "2012-09-05",
+      "date_precision": "day",
+      "passage": "Minnesota has an election system that has relied, successfully, on voters signing an oath that they are eligible to vote, with violators facing a five-year felony penalty. We have consistently had the nation's best voting system, and the highest voter turnout. This constitutional amendment would destroy that record.",
+      "note": "Opinion piece by Marty in MPR News on the 2012 photo-ID constitutional amendment; he defends the existing sworn-oath system.",
+      "subjects": [
+        "voter ID at the polls",
+        "sworn statement in place of ID",
+        "photo ID constitutional amendment"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:57:08.378Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3252ef9b71d5111d155c5bf76dddb61019f02a02e121b7205a03063c8efb951f",
+      "kind": "own-words",
+      "url": "https://www.mprnews.org/2012/09/05/marty/",
+      "date": "2012-09-05",
+      "date_precision": "day",
+      "passage": "The recent Minnesota Supreme Court ruling on the amendment shows that if it is ratified , people needing to vote absentee by mail might lose their right to vote.",
+      "note": "Same opinion piece; he says the amendment would put absentee voters' ability to vote at risk because of the photo ID rule.",
+      "subjects": [
+        "ID with mail or absentee ballot",
+        "photo ID constitutional amendment"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:57:08.378Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "55d7207dbfc4d3352b38b1e0a0d5905eeaef006758c749950a40853c97041cea",
+      "kind": "own-words",
+      "url": "https://www.mprnews.org/2012/09/05/marty/",
+      "date": "2012-09-05",
+      "date_precision": "day",
+      "passage": "This amendment won't prevent fraud, but it will prevent many seniors in nursing homes from voting.",
+      "note": "Same opinion piece; he argues photo ID would keep seniors, students, people with disabilities and homeless veterans from voting and would stop little fraud.",
+      "subjects": [
+        "voter ID at the polls",
+        "voter fraud and election integrity",
+        "voters without ID"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:57:08.378Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID constitutional amendment",
+        "absentee ballot ID",
+        "voters without ID",
+        "proof of citizenship to register",
+        "voter fraud and election integrity"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "scope: the Legislative Reference Library 2026 turnover report lists him among senators who won re-election in district 40 (https://www.lrl.mn.gov/webcontent/lrl/history/turnover/2026.pdf)",
+        "official Senate site https://sen.johnmarty.org/ (read; nothing on the subject beyond a general line about the right to vote)",
+        "2026 session report https://sen.johnmarty.org/?p=1161 (read; nothing on the subject)",
+        "campaign site https://www.johnmarty.org and https://www.johnmarty.org/meet-john (read; only a general line about ensuring the right to vote)",
+        "blocked: https://ballotpedia.org/John_Marty",
+        "news search on name plus subject words (found his 2012 op-ed; the 2021 and 2012 news stories fetched did not quote him)",
+        "https://patch.com/minnesota/roseville/sen-john-marty-voter-id-amendment-would-hurt-seniors-d6ada632e7 (reprint of the same 2012 op-ed; not saved again)",
+        "sponsor list: covered by bulk bill data",
+        "not reviewed: Revisor bill pages and journals (skipped by instruction)"
+      ],
+      "found": 3,
+      "at": "2026-12-03T23:57:08.378Z",
+      "by": "source-collector"
+    }
+  ]
 }

@@ -268,5 +268,35 @@
       }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "no-ID voter fallback",
+        "mail-ballot ID",
+        "proof of citizenship to register or vote",
+        "SAVE Act",
+        "voter-roll checks",
+        "non-citizen voting",
+        "election integrity laws"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "the legislator record page: https://www.lrl.mn.gov/legdb/fulldetail?id=15555 (confirms SD 45, elected 11/3/2026, term to 2031)",
+        "the campaign site https://annjohnsonstewart.com (home page and site search for voting terms): nothing on the subject",
+        "https://www.senate.mn/members/index.html?mem_id=15555: nothing on the subject",
+        "https://www.senate.mn/members/member_news.html?mem_id=15555: not found (404)",
+        "blocked: https://ballotpedia.org/Ann_Johnson_Stewart (403)",
+        "https://ivoterguide.com/candidate/56768/race/34352/election/1498 and the 2024 profile: the voter ID question is marked 'Did not answer'; nothing on the subject",
+        "https://www.revisor.mn.gov/bills/94/2026/0/SF/5050/ (photo ID bill): her name is not among the five listed authors; nothing on the subject",
+        "three web searches on her name plus voter ID, SAVE Act and proof of citizenship: no statements by her found",
+        "sponsor list and floor votes: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-03T23:54:12.818Z",
+      "by": "source-collector"
+    }
+  ]
 }

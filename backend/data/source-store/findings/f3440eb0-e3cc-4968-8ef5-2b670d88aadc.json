@@ -818,6 +818,51 @@
           "sha256": "d8a480ec210b819d283f3753da2b08a655f3fa6851d0748c7695df4e8828b9f9"
         }
       }
+    },
+    {
+      "id": "09dae30a9d818d4a75722fdf42fa9343270be3ec0ad7b7efed2fecb9f88df2f5",
+      "kind": "own-words",
+      "url": "https://mnsenaterepublicans.com/?p=31151",
+      "date": "2021-05-03",
+      "date_precision": "day",
+      "passage": "“People have started questioning the security of our election systems, and this common-sense solution simply adds to the security of our election process,” said Senator Jeff Howe (R-Rockville). “Voting is an important right, and we need to make sure that every Minnesotan that is eligible to vote is confident in our system. You need identification for many things—fishing, purchasing alcohol, traveling, driving, among a host of other activities. We’re not only ensuring access by giving no cost identification cards, we are focusing on restoring integrity in our elections. This is a logical step to protect our processes.”",
+      "note": "Caucus release on Senate passage of the photo ID bill (in-person, absentee and mail voting, free ID card, provisional ballot and affidavit fallback); Howe's quoted statement supports it as a security measure and stresses the free ID.",
+      "subjects": [
+        "voter ID at the polls",
+        "mail-ballot ID",
+        "free state ID card",
+        "provisional ballot or affidavit for voters without ID"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:56:37.499Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "304b3a702571190a6435f6c6f1c41e0b1f16926f3bfe13349a90215a285996ec",
+      "kind": "own-words",
+      "url": "https://www.mnsenaterepublicans.com/?p=30981",
+      "date": "2021-04-26",
+      "date_precision": "day",
+      "passage": "“Provisional ballots are an absolute necessity,” continued Sen. Howe. “They ensure that the same verification process is used for every vote, regardless of when a voter registered. We’ve had elections determined in this State by one vote, and verification is hugely important. Folks deserve to have confidence in the voting system.”",
+      "note": "Caucus release on the 2021 State Government and Elections omnibus; Howe, as committee vice chair, is quoted on provisional ballots and voter verification.",
+      "subjects": [
+        "provisional ballots",
+        "voter verification",
+        "election integrity laws in general"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:56:37.499Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -845,6 +890,32 @@
       ],
       "found": 4,
       "at": "2026-11-19T22:30:46.874Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "free state ID card",
+        "provisional ballot / affidavit for voters without ID",
+        "ID with absentee and mail ballots",
+        "proof of citizenship to register or vote",
+        "voter-roll checks and election integrity"
+      ],
+      "places": [
+        "On the Record (0 appearances, nothing on the subject)",
+        "the Senate caucus site: Howe release of 2021-05-03 and release of 2021-04-26 read",
+        "the Senate caucus site: release of 2025-11-22 where Howe says he will not seek reelection in 2026; he remains a sitting senator through January 2027, so kept in scope; nothing on the subject in it",
+        "https://www.mnsenaterepublicans.com/?p=28873 (2021 committee release quoting a different senator; nothing by Howe)",
+        "https://alphanews.org/?p=15081 (opinion piece by a reporter about SF 4523; no Howe words saved)",
+        "blocked: https://ballotpedia.org/Jeff_Howe (403)",
+        "not reviewed: https://www.senate.mn/members/member_bio.html?mem_id=1209 (page returned only site menu text)",
+        "web searches: 3 run (name plus voter ID, 2026 race status, photo ID absentee citizenship); no campaign site found",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 2,
+      "at": "2026-12-03T23:56:37.499Z",
       "by": "source-collector"
     }
   ]

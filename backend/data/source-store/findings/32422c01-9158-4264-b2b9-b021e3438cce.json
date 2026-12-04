@@ -730,5 +730,31 @@
       }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "no-ID voter fallback",
+        "mail-ballot ID",
+        "proof of citizenship to register",
+        "SAVE Act",
+        "election integrity",
+        "non-citizen voting"
+      ],
+      "places": [
+        "On the Record (0 meetings for this person)",
+        "https://www.house.mn.gov/members/profile/15526 (member page: in office since 2018, district 56A, named chair of the health finance committee for 2027-2028, so still in scope)",
+        "https://www.house.mn.gov/members/profile/news/15526 (all newsletters and releases scanned for voter ID, photo ID, citizenship, election integrity words: nothing on the subject; only a 2020 note on mail-in voting funding and absentee request reminders, not ID)",
+        "campaign site: not found, no working address located",
+        "blocked: https://ballotpedia.org/Robert_Bierman (empty page)",
+        "news and web search on name plus subject words: nothing on the subject by this person",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-03T23:51:37.038Z",
+      "by": "source-collector"
+    }
+  ]
 }

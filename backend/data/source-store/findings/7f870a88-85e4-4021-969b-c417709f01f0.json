@@ -363,6 +363,29 @@
           "sha256": "9244a19b7e016fc5e6d5930bfb93f97dfd4efb15d90c536db2883efb3bfeee8f"
         }
       }
+    },
+    {
+      "id": "fd5c7527015b53a5891ecc21a85464eb6d63f602fc1901ae5610b446851c4536",
+      "kind": "own-words",
+      "url": "https://www.mprnews.org/story/2011/04/28/voter-id-bill",
+      "date": "2011-04-28",
+      "date_precision": "day",
+      "passage": "I never said that there was, or justified this bill as a result of problems in the state, aside from the fact that we need to modernize, and the people of Minnesota deserve a system that is safe, secure and has the integrity expectation that every voter would want in the state of Minnesota,",
+      "note": "Quoted by MPR News on the day the Senate passed his 2011 photo ID bill; he says the bill was not justified by existing problems but by a need to modernize. The story also describes the bill: free photo IDs for voters without one, provisional ballots, and an end to vouching.",
+      "subjects": [
+        "voter ID at the polls",
+        "free state ID",
+        "provisional ballot",
+        "election integrity"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-04T00:00:20.757Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -394,6 +417,34 @@
       ],
       "found": 3,
       "at": "2026-11-19T22:28:19.504Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID",
+        "free state ID",
+        "provisional ballot",
+        "mail-ballot ID",
+        "proof of citizenship to register",
+        "election integrity"
+      ],
+      "places": [
+        "status: sitting state senator through January 2027, announced retirement Feb 2026 (not on the 2026 ballot); page confirming: https://www.fox9.com/news/gop-sen-warren-limmer-retiring-mn-legislature-feb-2026",
+        "On the Record (0 meetings)",
+        "official Senate member page: not reviewed: https://www.mnsenate.gov/members/member_bio.html?mem_id=1019 (404); Senate member index fetched, no subject content",
+        "campaign site: none found",
+        "blocked: https://ballotpedia.org/Warren_Limmer (403)",
+        "blocked: https://minnlawyer.com/2011/01/26/republicans-push-photo-id-bill/ (403)",
+        "blocked: https://minnlawyer.com/2012/01/26/constitutional-voter-id-bill-introduced-in-senate/ (403)",
+        "blocked: https://www.startribune.com/minnesota-senate-gop-passes-voter-id-requirement/600053138 (429)",
+        "news searches (3) on name plus voter ID, election integrity, absentee, proof of citizenship: one usable own-words quote (2011); nothing found from the 2020s",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 1,
+      "at": "2026-12-04T00:00:20.757Z",
       "by": "source-collector"
     }
   ]

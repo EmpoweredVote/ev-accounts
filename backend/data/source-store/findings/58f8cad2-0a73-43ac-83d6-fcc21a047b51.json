@@ -458,7 +458,56 @@
           "sha256": "9f81bb09ed32ab41a501d3c70367cf503e31b01a92b4295ea93423fbeec16b65"
         }
       }
+    },
+    {
+      "id": "b350131c78a58e7f1dff11c3bf4d8b2c917d462e3424e005deb82aeb66c62266",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15542/39295",
+      "date": "2024-04-12",
+      "date_precision": "day",
+      "passage": "The package also expands the ability to request absentee ballots online to all elections, including city-level, with few exceptions.",
+      "note": "In his member newsletter he describes the House elections policy bill, which he says he helped pass in the Elections Committee: easier voter registration, online absentee requests, and the Minnesota Voting Rights Act. It does not mention ID or citizenship proof.",
+      "subjects": [
+        "absentee ballot request access",
+        "election law in general",
+        "voter registration access"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:46:55.796Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID",
+        "mail-ballot ID",
+        "proof of citizenship to register",
+        "SAVE Act",
+        "election integrity",
+        "absentee ballot access"
+      ],
+      "places": [
+        "On the Record (0 appearances)",
+        "official House member page https://www.house.mn.gov/members/profile/15542 (confirms sitting member, newsletters listed through 2026-09-28)",
+        "member newsletters 2023-02-03, 2024-04-12, 2025-03-14 read; only the 2024-04-12 one touches election rules",
+        "blocked: https://ballotpedia.org/Luke_Frederick",
+        "one web search on name plus voter ID: no statement or vote on voter ID or proof of citizenship surfaced",
+        "sponsor list: covered by bulk bill data",
+        "campaign site: not reviewed: none located",
+        "2026 ballot status: not independently confirmed from an election page; member page shows him active in 2026"
+      ],
+      "found": 1,
+      "at": "2026-12-03T23:46:55.796Z",
+      "by": "source-collector"
+    }
+  ]
 }

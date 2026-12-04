@@ -715,6 +715,49 @@
           "sha256": "790d08be8d630d9648289391e9374602773c72b39dd6e3865bbec949f0b38f2d"
         }
       }
+    },
+    {
+      "id": "c3443e2c892785729814176ec21dd851943b51a89a72b6c37a5a9fd90aaec9bf",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15601/52291",
+      "date": "2026-02-12",
+      "date_precision": "day",
+      "passage": "Maintaining public confidence in our elections requires transparency, accountability, and a willingness to address concerns when they arise.",
+      "note": "Her House legislative update on voter-roll review: committee members requested voter registration records from counties; she lists problems found in Hennepin County data (impossible birth dates, missing data, possible duplicates and double voting, challenged voters).",
+      "subjects": [
+        "voter-roll checks",
+        "election integrity",
+        "possible duplicate registrations"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:41:03.064Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e3583b0b16d640888ffd8aa46ee8142d648993d633af44d9f59d511596a74b9b",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15601/52291",
+      "date": "2026-02-12",
+      "date_precision": "day",
+      "passage": "Election integrity should not be a partisan issue. Regardless of political views, voters expect elections that are fair, secure, and trustworthy. Addressing concerns openly and strengthening safeguards where needed helps maintain confidence in our democratic system.",
+      "note": "Same update: general statement supporting election-integrity safeguards; no mention of ID or citizenship proof.",
+      "subjects": [
+        "election integrity",
+        "voter-roll checks"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:41:03.064Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -744,6 +787,33 @@
       ],
       "found": 4,
       "at": "2026-11-19T22:31:34.866Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID to register",
+        "proof of citizenship",
+        "SAVE Act",
+        "mail-ballot ID",
+        "voter-roll checks",
+        "election integrity"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "official House member page https://www.house.mn.gov/members/profile/15601 (confirms Rep. Bobbie Harder, 17B)",
+        "official House news list, 2025-2026 updates (read the Feb 12 2026, May 21 2026, Jul 2025-Oct 2025 style updates by title; read three in full: 52291, 52307, 51260)",
+        "campaign site: not reviewed, none found",
+        "blocked: https://ballotpedia.org/Bobbie_Harder",
+        "Wikipedia and thecandidate.com page: no 2026 ballot status found; 2026 general-election ballot status not confirmed",
+        "news search on name plus voter ID, photo ID, proof of citizenship, SAVE Act: nothing own-words on the subject beyond the voter-roll update",
+        "sponsor list: covered by bulk bill data",
+        "nothing on the subject: voter ID, SAVE Act, proof of citizenship, mail-ballot ID statements"
+      ],
+      "found": 2,
+      "at": "2026-12-03T23:41:03.064Z",
       "by": "source-collector"
     }
   ]

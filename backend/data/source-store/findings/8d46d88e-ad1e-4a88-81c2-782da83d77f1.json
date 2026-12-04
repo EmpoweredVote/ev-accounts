@@ -505,5 +505,30 @@
       }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "no-ID voter options",
+        "mail-ballot ID",
+        "proof of citizenship to register",
+        "voter-roll checks and non-citizen voting",
+        "election integrity"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "https://www.house.mn.gov/members/profile/15301 (own House member page: sitting member, district 12A, news posted December 2026; nothing on the subject)",
+        "https://www.house.mn.gov/members/profile/news/15301 (full news list scanned; only a 2020 release about mail-only precincts, which is about where and how to return ballots, not ID; a May 2026 anti-fraud bill release has nothing on voting ID)",
+        "sponsor list: covered by bulk bill data",
+        "no separate campaign site found",
+        "blocked: https://ballotpedia.org/Paul_Anderson_(Minnesota) (fetch returned an empty page)",
+        "two news searches on name plus voter ID words: nothing tying him to the subject beyond the sponsorships already on file"
+      ],
+      "found": 0,
+      "at": "2026-12-03T23:49:36.515Z",
+      "by": "source-collector"
+    }
+  ]
 }

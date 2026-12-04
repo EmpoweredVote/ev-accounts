@@ -799,7 +799,77 @@
           "sha256": "02e3dc440c28c7b2a2e545052844344f035695cf98363081e9b2f70462839239"
         }
       }
+    },
+    {
+      "id": "1f4bb3d032c15bbd2497e6335ab75ce789d8967b5ebd5c814286b296439f0183",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15536/49400",
+      "date": "2024-04-12",
+      "date_precision": "day",
+      "passage": "This sort of change is a recipe for voter fraud. For example, all a person would have to do is claim that they live in the gray house near Main Street, and then they’ll be handed a ballot. No address is necessary.",
+      "note": "From his own House newsletter on the 2024 elections policy bill. He objects to a provision letting a registrant describe where they live instead of giving an address, and calls it a route to voter fraud.",
+      "subjects": [
+        "election integrity",
+        "voter registration address"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:49:57.661Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b19bf1051584092950be65b887237fe595ce261da7c5943f43fee84805cd7c73",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15536/49400",
+      "date": "2024-04-12",
+      "date_precision": "day",
+      "passage": "The bill also does nothing to guarantee people will live in a proposed Senate or House district when it comes to redistricting; fails to stop nonprofits that receive government funds from using that money for campaigns; and fails to add safeguards that will prevent illegal immigrants from voting in Minnesota’s election.",
+      "note": "Same newsletter. He faults the 2024 elections bill for not adding safeguards against non-citizens voting.",
+      "subjects": [
+        "non-citizen voting",
+        "election integrity"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:49:57.661Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID to register",
+        "proof of citizenship to register or vote",
+        "non-citizen voting",
+        "mail-ballot ID",
+        "election integrity",
+        "voter registration address"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "official House member page https://www.house.mn.gov/members/profile/15536 (read; he is a sitting member, 30B; a search result says he is not seeking reelection in 2026)",
+        "official House newsletter list and the April 12 2024 newsletter (election-integrity section saved); the two newest 2026 newsletters had nothing on the subject; older newsletters not individually opened",
+        "campaign site: not found",
+        "blocked: https://ballotpedia.org/Paul_Novotny",
+        "two web searches on his name plus the subject words",
+        "sponsor list: covered by bulk bill data",
+        "Legislative Reference Library record https://www.lrl.mn.gov/legdb/fulldetail?ID=15536 (identity check)",
+        "not reviewed: other URL-pattern sites (ontheissues, vote411)"
+      ],
+      "found": 2,
+      "at": "2026-12-03T23:49:57.661Z",
+      "by": "source-collector"
+    }
+  ]
 }

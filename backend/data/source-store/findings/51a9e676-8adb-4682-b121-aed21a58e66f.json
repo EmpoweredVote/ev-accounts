@@ -783,5 +783,35 @@
       }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID",
+        "no-ID voter options",
+        "mail-ballot ID",
+        "proof of citizenship to register or vote",
+        "SAVE Act",
+        "election integrity",
+        "non-citizen voting",
+        "voter-roll checks"
+      ],
+      "places": [
+        "On the Record (0 appearances, 0 candidates)",
+        "the Senate member page https://www.senate.mn/members/member_bio.html?leg_id=15585 (confirms Senator Bonnie S. Westlin, district 42; no issue content on the subject)",
+        "Minnesota Legislative Reference Library legislator record https://www.lrl.mn.gov/legdb/fulldetail?id=15585 (nothing on the subject)",
+        "Wikipedia https://en.wikipedia.org/wiki/Bonnie_Westlin (confirms district 42 senator since 2023; nothing on the subject)",
+        "blocked: https://ballotpedia.org/Bonnie_Westlin (403 to curl; fetch tool returned an empty page)",
+        "web search: name plus voter ID, photo ID, proof of citizenship, SAVE Act (no statement by her on the subject found; results were other legislators' bills and Senate elections committee bill logs listing her on unrelated election bills)",
+        "web search: name plus 2026 district 42 campaign (a voter-guide listing shows her as a 2026 general-election candidate; no campaign site found)",
+        "no personal campaign site found; not reviewed: https://ivoterguide.com/candidate/56764/race/12112/election/801",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-03T23:54:34.179Z",
+      "by": "source-collector"
+    }
+  ]
 }

@@ -794,7 +794,55 @@
           "sha256": "02e3dc440c28c7b2a2e545052844344f035695cf98363081e9b2f70462839239"
         }
       }
+    },
+    {
+      "id": "732339e694f4f7f1c7e7d2dc71ad3ba6103433d2b3b4899776c8d5194b5d2b58",
+      "kind": "own-words",
+      "url": "https://www.mnsenaterepublicans.com/wp-content/uploads/2026/03/2026-0304-SAVE-Act-Letter.pdf",
+      "date": "2026-02-27",
+      "date_precision": "day",
+      "passage": "The SAVE Act addresses a fundamental democratic principle: only eligible U.S. citizens should vote in our elections. By mandating verifiable proof of citizenship, it would strengthen electoral integrity, enhance public confidence, and help prevent fraud or any potential noncitizen participation through a uniform national standard.",
+      "note": "Joint letter to the U.S. Senate Majority Leader from Minnesota state senators and representatives, signed by Rep. Matt Bliss (House District 2B) on its signature page, urging passage of the SAVE Act (proof of citizenship) and citing election integrity and non-citizen participation.",
+      "subjects": [
+        "proof of citizenship to register or vote",
+        "SAVE Act",
+        "non-citizen voting",
+        "election integrity"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:48:02.044Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "proof of citizenship to register or vote",
+        "SAVE Act",
+        "election integrity",
+        "non-citizen voting"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "official House member page (https://www.house.mn.gov/members/profile/15458), read; its news list and two news items read, nothing on the subject in them",
+        "campaign site: not found",
+        "blocked: https://ballotpedia.org/Matt_Bliss",
+        "two web searches (voter ID; SAVE Act letter)",
+        "a Senate-caucus-hosted PDF of the Feb 2026 letter, read",
+        "an advocacy blog post about the letter, read as a lead only",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 1,
+      "at": "2026-12-03T23:48:02.044Z",
+      "by": "source-collector"
+    }
+  ]
 }

@@ -991,6 +991,133 @@
           "sha256": "790d08be8d630d9648289391e9374602773c72b39dd6e3865bbec949f0b38f2d"
         }
       }
+    },
+    {
+      "id": "9484967eac263fa9884cff1d70dd0fab566fe06b5c51716744c79b7d547201a2",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15366/51730",
+      "date": "2026-03-13",
+      "date_precision": "day",
+      "passage": "In a focus on election integrity, I have a Provisional Ballot bill. This bill will require a person registering and voting on the same day to receive a provisional ballot, because there is currently no time to verify whether or not there are issues with voters' information prior to their ballots being scanned through the machines.",
+      "note": "Weekly newsletter from the member describing his bill that would make same-day registrants vote provisionally until their information is verified.",
+      "subjects": [
+        "provisional ballot for same-day registrants",
+        "voter-roll checks"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:42:35.942Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ef72637beaad131f6f35ab1054015d446386fcfa3d2bb460c2cc2f3e4ad72927",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/SessionDaily/Story/19011",
+      "date": "2026-03-18",
+      "date_precision": "day",
+      "passage": "This would prevent those from being sent out to someone who has passed away or someone who has moved to a different state,",
+      "note": "House Session Daily quotes him on his bill HF3723, which would check non-electronic absentee ballot applications against a driver's license, state ID or Social Security number record.",
+      "subjects": [
+        "ID with absentee ballot application",
+        "voter-roll checks"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:42:35.942Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "cbe0ac626d45f1e073ad0e0b6b3a233a143a4d94286c5a00a26c8c54c3f7f710",
+      "kind": "record",
+      "url": "https://www.house.mn.gov/SessionDaily/Story/19011",
+      "date": "2026-03-18",
+      "date_precision": "day",
+      "instrument_id": "MN-HF-3723-2025",
+      "act": "sponsor",
+      "note": "He sponsored HF3723, requiring absentee ballot applications not made electronically to be verified against driver's license, state ID or Social Security number data, with mismatches marked as challenged. It failed 5-5 in the House Elections Finance and Government Operations Committee on March 18, 2026.",
+      "subjects": [
+        "ID with absentee ballot application",
+        "voter-roll checks"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:42:35.942Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "706f63b14d1e5a407cb6a5821775119c7ecffe0edc370cf2857e8582b1427a78",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15366/51231",
+      "date": "2025-09-26",
+      "date_precision": "day",
+      "passage": "Minnesota recently saw two voter fraud convictions, so it is perfectly reasonable that the Department of Justice would want to take a closer look at voter integrity.",
+      "note": "Statement issued in his name on the federal lawsuit over the statewide voter registration list, supporting giving the list to federal officials.",
+      "subjects": [
+        "voter-roll checks",
+        "election integrity in general"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:42:35.942Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f04a31e7162d2ba93cebd51cffb1de1baa6c0f36919f8e4174fd2779b8057d4b",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15366/50975",
+      "date": "2025-07-29",
+      "date_precision": "day",
+      "passage": "It is troubling that the Secretary of State would deny a lawful request from the Department of Justice, especially when Minnesota already shares similar data under federal law through HAVA,",
+      "note": "Caucus release quoting him on a letter urging the Secretary of State to hand over the voter registration list to the federal Justice Department.",
+      "subjects": [
+        "voter-roll checks",
+        "election integrity in general"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:42:35.942Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "913fb423b07efa5b169a9287c3a66aa98436353213268e7895988e26cdd13166",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15366/52042",
+      "date": "2026-05-01",
+      "date_precision": "day",
+      "passage": "It is my job to ensure that Minnesotans have faith in the integrity of our elections, and the unanimous refusal of my DFL colleagues to approve poll observers will only further public skepticism.",
+      "note": "Newsletter on his floor remarks for an amendment allowing observers at polling places and during ballot counting, which was rejected.",
+      "subjects": [
+        "poll observers",
+        "election integrity in general"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:42:35.942Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1018,6 +1145,30 @@
       ],
       "found": 1,
       "at": "2026-11-19T22:27:46.478Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "ID with absentee ballot application",
+        "provisional ballot for same-day registrants",
+        "proof of citizenship to register",
+        "voter-roll checks",
+        "election integrity in general"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "official House member page and its news list (https://www.house.mn.gov/members/profile/news/15366): read; releases and weekly updates 2025-2026 reviewed for the subject",
+        "House Session Daily stories on HF3845 and HF3723 (https://www.house.mn.gov/SessionDaily/Story/18957, https://www.house.mn.gov/SessionDaily/Story/19011)",
+        "one news search on name plus subject words: leads were the House site pages above",
+        "nothing on the subject: no photo ID or SAVE Act or proof-of-citizenship statement found on the official page",
+        "not reviewed: Ballotpedia and campaign site (search allowance used on the official site; no separate pages fetched)",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 6,
+      "at": "2026-12-03T23:42:35.942Z",
       "by": "source-collector"
     }
   ]

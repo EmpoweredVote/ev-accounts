@@ -545,7 +545,120 @@
           "sha256": "31cc7ac3606f44ee91847b325322ecd92997c86e019b85e1e2d7589e018a8f9a"
         }
       }
+    },
+    {
+      "id": "57817faf6a55a219dfea8012ec2948145d134b236d920520614465549e7c679d",
+      "kind": "own-words",
+      "url": "https://mnsenaterepublicans.com/?p=31171",
+      "date": "2021-05-03",
+      "date_precision": "day",
+      "passage": "Recent polling shows 75% of Americans and 69% of Minnesotans support the requirement to show some form of photo ID before casting a ballot to ensure you are who you say you are at the polls. Establishing Voter ID in Minnesota is an easy way to help ensure integrity and credibility with voters and show we prioritize security in our election process.",
+      "note": "Quote in a caucus release issued on the day the Senate passed a photo ID bill. The release describes the bill: photo ID for in-person, absentee and mail voting, a free ID card, provisional ballot, and a sworn affidavit as last resort. Those descriptions are the release's text, not his quoted words.",
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID with mail or absentee ballot",
+        "free state voter ID card",
+        "provisional ballot or affidavit for voter without ID"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:58:57.936Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "43105992d4f6aaf11f26befad311296a75647d4c2f94b3d888baf4513d4787b2",
+      "kind": "own-words",
+      "url": "https://mnsenaterepublicans.com/?p=31304",
+      "date": "2021-05-10",
+      "date_precision": "day",
+      "passage": "Establishing Voter ID in Minnesota is an easy way to help ensure integrity and credibility with voters and show we prioritize security in our election process.",
+      "note": "His weekly newsletter to constituents, signed by him, reporting the Senate's passage of the photo ID bill and repeating the polling and the bill's safeguards (provisional ballot, affidavit, same-day registration kept).",
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID with mail or absentee ballot",
+        "provisional ballot or affidavit for voter without ID"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:58:57.936Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ff070c48ec4c126e43dd50a01f096eef510a4bd5d9a1b9749347d13d474d5519",
+      "kind": "own-words",
+      "url": "https://www.mnsenaterepublicans.com/?p=37875",
+      "date": "2023-02-22",
+      "date_precision": "day",
+      "passage": "This bill is far more expansive than simply being a fix for public safety. It’s a seriously flawed bill that poses a real national security threat due to REAL ID gaps, and the lack of transparency and reporting requirements jeopardizes the integrity of our elections. One simple fix would be to clearly denote on the license that it is for driving purposes only.",
+      "note": "His statement on House File 4, which allows driver's licenses regardless of immigration status; he links it to election integrity and asks for a driving-purposes-only marking.",
+      "subjects": [
+        "non-citizen driver's licenses and election integrity",
+        "election integrity laws in general"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:58:57.936Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "1524bffff7e91b907d28b7d23f3ea882e21867a4b30fc881b386ef919ce4ff63",
+      "kind": "own-words",
+      "url": "https://www.mnsenaterepublicans.com/?p=37875",
+      "date": "2023-02-22",
+      "date_precision": "day",
+      "passage": "An offender’s rights should be restored only after they have completed their entire sentence.",
+      "note": "His statement on Senate File 26 (earlier voting rights for people on felony probation); related voting-eligibility point raised in the same statement.",
+      "subjects": [
+        "felon voting rights restoration"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:58:57.936Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID with mail or absentee ballot",
+        "free state voter ID card",
+        "provisional ballot or affidavit for voter without ID",
+        "proof of citizenship",
+        "non-citizen driver's licenses and election integrity",
+        "felon voting rights restoration"
+      ],
+      "places": [
+        "On the Record (0 meetings for this person)",
+        "the Senate caucus site (news pages read: 2021 voter ID release, 2021 weekly update, 2023 statement; site search for voter ID)",
+        "sponsor list: covered by bulk bill data",
+        "blocked: https://ballotpedia.org/Rich_Draheim",
+        "one web search on name plus voter ID words",
+        "the Senate member page on senate.mn returned only site navigation, nothing on the subject",
+        "nothing on the subject: SAVE Act and documentary proof of citizenship (no statement found)",
+        "status note: a 2026 caucus update says this is his last session, so he is not seeking another term; he remains a sitting senator"
+      ],
+      "found": 4,
+      "at": "2026-12-03T23:58:57.936Z",
+      "by": "source-collector"
+    }
+  ]
 }

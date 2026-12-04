@@ -351,7 +351,80 @@
           "sha256": "d6dbfbf7ce4890570169ccd5cde6694ce49e131264c2710ba4111090c6e645a3"
         }
       }
+    },
+    {
+      "id": "4f947da51384b54db90064b15a9f9d1944e808f0d66e7ec510ae475f81c00ae8",
+      "kind": "own-words",
+      "url": "https://mnsenaterepublicans.com/?p=31196",
+      "date": "2021-05-04",
+      "date_precision": "day",
+      "passage": "“Voter ID is a common-sense way to increase credibility, security, and integrity in our election process,” said Monday. “It is overwhelmingly popular across the state because it is so easily accessible. I believe we need to make these changes in order to protect the rights of all legal voters.”",
+      "note": "Quote in a Senate caucus release issued after the Senate passed a voter ID bill (SF 173). Name missing from the page text before 'said Monday'; release is titled as about Senator Dornink. The release also describes the bill: ID for in-person, absentee and mail voting, a free ID card, provisional ballot, and a sworn affidavit fallback.",
+      "subjects": [
+        "voter ID at the polls",
+        "mail-ballot ID",
+        "free state ID",
+        "provisional ballot and affidavit for voters without ID"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:55:59.205Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "df11a4259e58544f3aa3b4d8cbc1f8ed3951f29e3c74321b3301073c81115caa",
+      "kind": "own-words",
+      "url": "https://mnsenaterepublicans.com/?p=37903",
+      "date": "2023-02-23",
+      "date_precision": "day",
+      "passage": "There is another Democrat bill working its way through committee that seeks to tie automatic voter registration to a driver’s license application. When this proposal is combined with the Driver’s Licenses for All legislation, Minnesota’s elections will be significantly compromised.",
+      "note": "Statement issued in his name by the Senate caucus on the Driver's Licenses for All bill; he raises worry that licenses of non-citizens look the same as other licenses and could be linked to automatic voter registration.",
+      "subjects": [
+        "non-citizen voting",
+        "driver's license and voter registration link",
+        "election integrity"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:55:59.205Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "voter ID with absentee and mail ballots",
+        "provisional ballot and affidavit for voters without ID",
+        "free state ID",
+        "proof of citizenship to register",
+        "non-citizen voting",
+        "driver's license and voter registration link",
+        "election integrity"
+      ],
+      "places": [
+        "On the Record (0 appearances found)",
+        "the Senate caucus site (two releases read)",
+        "https://www.senate.mn/members/member_bio.html?mem_id=1210 (opened, but it was another member's page; his own member page not located)",
+        "blocked: https://ballotpedia.org/Gene_Dornink",
+        "https://ivoterguide.com/candidate/55007/race/12102/election/981 (page names him as a candidate for Senate District 23; nothing on the subject in the readable text)",
+        "news search on name plus subject words (two searches; only the caucus releases were his own words)",
+        "sponsor list: covered by bulk bill data",
+        "not reviewed: campaign site (not located)"
+      ],
+      "found": 2,
+      "at": "2026-12-03T23:55:59.205Z",
+      "by": "source-collector"
+    }
+  ]
 }

@@ -1117,7 +1117,78 @@
           "sha256": "a95e8c95c3ca449028565f608d6526f663bce724379b1a303dc467b2f2cf6055"
         }
       }
+    },
+    {
+      "id": "9de09e1dceccc2adf7350918b1df14521a83cdb57c8614212928badcf6254aa3",
+      "kind": "own-words",
+      "url": "https://www.mnsenaterepublicans.com/senator-lang-minnesota-senate-approves-voter-id-requirement/",
+      "date": "2021-05-04",
+      "date_precision": "day",
+      "passage": "“All Minnesotans deserve to have confidence in our voting system and over the last year that faith has waned, and this bill focuses on restoring security to our process,” said Sen. Lang. “This is a common-sense solution that focuses on election security so that every Minnesotan eligible to cast a vote is 100% confident in our election system. It includes provisions that would actually assist low income and immobile voters by offering a free ID and getting them to the polls.”",
+      "note": "Quoted in a Senate caucus release on the day after the Senate passed SF 173 (photo ID for in-person, absentee and mail voting, free ID card, provisional ballot and affidavit fallback). He describes the bill as an election-security measure with free ID for low-income and immobile voters.",
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID with mail and absentee ballots",
+        "free state ID for voters without ID"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:54:09.922Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "732339e694f4f7f1c7e7d2dc71ad3ba6103433d2b3b4899776c8d5194b5d2b58",
+      "kind": "own-words",
+      "url": "https://www.mnsenaterepublicans.com/wp-content/uploads/2026/03/2026-0304-SAVE-Act-Letter.pdf",
+      "date": "2026-02-27",
+      "date_precision": "day",
+      "passage": "The SAVE Act addresses a fundamental democratic principle: only eligible U.S. citizens should vote in our elections. By mandating verifiable proof of citizenship, it would strengthen electoral integrity, enhance public confidence, and help prevent fraud or any potential noncitizen participation through a uniform national standard.",
+      "note": "Joint letter to the U.S. Senate Majority Leader signed by a group of Minnesota legislators, including Sen. Andrew Lang (District 16), urging immediate action on the SAVE Act (documentary proof of citizenship). Co-signed text, not his alone.",
+      "subjects": [
+        "proof of citizenship to register or vote (SAVE Act)",
+        "non-citizen voting",
+        "election integrity"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:54:09.922Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID with absentee and mail ballots",
+        "free state ID and provisional ballot or affidavit for voters without ID",
+        "proof of citizenship to vote (SAVE Act)",
+        "election integrity and fraud",
+        "absentee ballot drop box security"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "status: on the 2026 general-election ballot and counted among the Senate incumbents who won re-election, per the Legislative Reference Library turnover list dated 2026-11-09 (pending recounts): https://www.lrl.mn.gov/webcontent/lrl/history/turnover/2026.pdf",
+        "Senate caucus member pages and news releases (read: 2021 voter ID release, 2022 State Government bill release, 2023 elections budget release, April 13 and May 11 2026 updates; only the 2021 release and the 2026 letter are on the subject)",
+        "blocked: https://www.ballotpedia.org/Andrew_Lang_(Minnesota) (403)",
+        "blocked: https://ballotpedia.org/Andrew_Lang (403)",
+        "not found: https://www.senate.mn/members/member_bio.html?mem_id=1127 (404)",
+        "no separate campaign site found in search results",
+        "news search on name plus voter ID, election integrity, proof of citizenship (leads only; original release cited)",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 2,
+      "at": "2026-12-03T23:54:09.922Z",
+      "by": "source-collector"
+    }
+  ]
 }

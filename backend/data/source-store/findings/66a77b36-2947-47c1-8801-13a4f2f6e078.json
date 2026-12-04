@@ -271,5 +271,37 @@
       }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID",
+        "no-ID voter options",
+        "mail-ballot ID",
+        "proof of citizenship to register",
+        "SAVE Act",
+        "election integrity",
+        "non-citizen voting",
+        "voter-roll checks"
+      ],
+      "places": [
+        "On the Record (0 appearances for this person)",
+        "official Senate member page https://www.senate.mn/members/member_bio.html?mem_id=1205 (loaded, nothing on the subject)",
+        "Senate member news page https://www.senate.mn/members/member_news.html?mem_id=1205 (no voter ID or photo ID mentions)",
+        "campaign site https://johnhoffmanmn.com (read; a letter about the past year, nothing on the subject)",
+        "blocked: https://ballotpedia.org/John_Hoffman_(Minnesota)",
+        "Wikipedia page (confirms Senate District 34 member since 2013, re-elected cycles; nothing on the subject)",
+        "web search: name plus voter ID / election integrity (nothing on the subject)",
+        "web search: name plus photo ID / voting rights (nothing on the subject)",
+        "web search: 2026 District 34 result (a news story reports he was projected to win re-election on 2026-11-04)",
+        "sponsor list: covered by bulk bill data",
+        "floor votes: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-03T23:56:56.729Z",
+      "by": "source-collector"
+    }
+  ]
 }

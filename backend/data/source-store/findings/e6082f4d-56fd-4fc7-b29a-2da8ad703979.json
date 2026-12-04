@@ -972,5 +972,28 @@
       }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "proof of citizenship to register",
+        "mail-ballot ID",
+        "election integrity"
+      ],
+      "places": [
+        "On the Record (0 appearances, 0 name candidates)",
+        "https://www.house.mn.gov/members/Profile/15518 (member page, news list read; nothing on the subject)",
+        "https://www.house.mn.gov/members/profile/news/15518/40282 (a 2025 newsletter; only a driver's-license ID note for flying, not voting; nothing on the subject)",
+        "web search on name plus subject words: nothing on the subject",
+        "blocked: https://ballotpedia.org/Michael_Howard_(Minnesota) (empty page on fetch)",
+        "sponsor list: covered by bulk bill data",
+        "campaign site: none found"
+      ],
+      "found": 0,
+      "at": "2026-12-03T23:48:01.773Z",
+      "by": "source-collector"
+    }
+  ]
 }

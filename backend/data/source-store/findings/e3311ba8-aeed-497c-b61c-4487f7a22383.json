@@ -835,5 +835,32 @@
       }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "no-ID voter options",
+        "mail-ballot ID",
+        "proof of citizenship to register",
+        "voter-roll checks",
+        "election integrity"
+      ],
+      "places": [
+        "On the Record (0 appearances found)",
+        "official House member page https://www.house.mn.gov/members/profile/15515 (read; confirms House District 49B, first elected 2018; nothing on the subject)",
+        "sponsor list: covered by bulk bill data",
+        "blocked: https://ballotpedia.org/Carlie_Kotyza-Witthuhn (fetch returned an empty page)",
+        "blocked: https://www.house.mn.gov/members/profile/15B (HTTP 500; wrong member id)",
+        "web searches on her name plus voter ID, proof of citizenship, absentee ballot, election integrity: nothing on the subject; results only concern the 2025 House power-sharing dispute",
+        "official news page https://www.house.mn.gov/members/profile/news/15515/40493 (nothing on the subject)",
+        "campaign site: not located in search; not reviewed",
+        "not reviewed: other news pages from search results (not about her on this subject)"
+      ],
+      "found": 0,
+      "at": "2026-12-03T23:41:28.877Z",
+      "by": "source-collector"
+    }
+  ]
 }

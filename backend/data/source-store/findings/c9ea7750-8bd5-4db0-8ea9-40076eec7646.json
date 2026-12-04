@@ -659,7 +659,78 @@
           "sha256": "70c77b2fdda576be770f4dd11abf70a3b131b732607ffea643db7d8fe29fec77"
         }
       }
+    },
+    {
+      "id": "6c24a22d2532a82371f2a6681c4e304c206ae88f1d0e59e64d193a547b9c88af",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/SessionDaily/Story/18527",
+      "date": "2025-02-26",
+      "date_precision": "day",
+      "passage": "This is really rooted in the idea of making it very, very clear that the thing you're getting in the mail is just a request from an organization that can send these out to make sure you're getting your absentee ballot,",
+      "note": "Quoted in a House Session Daily story about his HF931, which would require a disclosure statement on private mailings that contain an absentee ballot application or sample ballot. About mail-ballot mailings, not ID or citizenship.",
+      "subjects": [
+        "absentee ballot application mailings disclosure",
+        "election integrity laws in general"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:45:14.801Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5ceced7dabb5824ae7ab561552425f6d84da1d8be44190a5672d811ba4ee78d5",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/SessionDaily/Story/17669",
+      "date": "2023-02-15",
+      "date_precision": "day",
+      "passage": "I think the best thing we can possibly do is on the outside of the envelope say this is not an actual ballot and on the potential interior contents,",
+      "note": "Quoted in a House Session Daily story (date as shown on the page) about his HF1186, which would require private mailers of absentee ballot applications or sample ballots to label them as not official. About mail-ballot mailings, not ID or citizenship.",
+      "subjects": [
+        "absentee ballot application mailings disclosure",
+        "election integrity laws in general"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:45:14.801Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "no-ID voters (vouching, affidavit, provisional ballot)",
+        "mail-ballot ID",
+        "proof of citizenship to register or vote (SAVE Act)",
+        "voter-roll checks",
+        "non-citizen voting",
+        "election integrity laws",
+        "absentee ballot mailings"
+      ],
+      "places": [
+        "On the Record (0 meetings; extract returned none)",
+        "official House member page https://www.house.mn.gov/members/profile/15441 (confirms Rep. Jim Nash, District 48A, caucus whip); news list read in full, election-related releases and 2025-2026 updates opened: nothing on ID or citizenship",
+        "House Session Daily story https://www.house.mn.gov/SessionDaily/Story/19213 (Nov 2026 caucus leadership; confirms still a sitting member, named deputy minority leader; nothing on the subject)",
+        "campaign site: none found in search",
+        "Ballotpedia https://ballotpedia.org/Jim_Nash: fetch returned an empty page, not reviewed; search result says the 2026 primary was cancelled and he advanced",
+        "web news searches on name plus voter ID, proof of citizenship, vouching: nothing from him on the subject",
+        "sponsor list: covered by bulk bill data",
+        "not reviewed: https://www.house.mn.gov/members/profile/news/15441/49417 (April 2024 letter to the Attorney General, attached as a PDF only)",
+        "note: a House news page at /members/profile/news/15430/51715 on voter ID and the SAVE Act belongs to a different member (Rep. Peggy Bennett), not used"
+      ],
+      "found": 2,
+      "at": "2026-12-03T23:45:14.801Z",
+      "by": "source-collector"
+    }
+  ]
 }

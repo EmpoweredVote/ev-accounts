@@ -293,6 +293,27 @@
           "sha256": "9bb74a9d356bba6fc41bae9b1abe24561fae2400c63ae36baebc6d60ce521932"
         }
       }
+    },
+    {
+      "id": "39cb49e4e1d5daaea3e01375c90b5194b30b806b373f6474855862ff9d59ea2d",
+      "kind": "own-words",
+      "url": "https://www.mprnews.org/story/2021/05/03/senate-republicans-pass-voter-id-bill",
+      "date": "2021-05-03",
+      "date_precision": "day",
+      "passage": "“This bill makes it harder for Minnesotans to vote,” Frentz said. “We should not do things that make it harder to vote. People want to vote.”",
+      "note": "Quoted by MPR News in a story on the Senate floor debate over the photo-ID-to-vote bill; he spoke against it, citing hardship for disabled and elderly voters.",
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID requirement burden on voters"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:59:03.233Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -320,6 +341,32 @@
       ],
       "found": 1,
       "at": "2026-11-19T22:31:30.325Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "voters with no ID",
+        "ID with mail or absentee ballot",
+        "proof of citizenship to register or vote",
+        "non-citizen voting",
+        "election integrity laws"
+      ],
+      "places": [
+        "On the Record (0 appearances for this person)",
+        "official Senate member page https://www.mnsenate.gov/members/member_bio.html?mem_id=1224 (read; confirms Senator Nick A. Frentz, District 18, elected 2016, re-elected 2020, 2022, 2026; nothing on the subject)",
+        "https://www.ballotready.org/people/nick-frentz-c0bf1a94-c004-488a-984b-7c4447f62d90 (shows him as a candidate on the 2026 general-election ballot for Senate District 18)",
+        "https://ivoterguide.com/candidate/50471/race/34325/election/1498 (voter-guide questionnaire; the photo-ID item is marked unanswered)",
+        "blocked: https://ballotpedia.org/Nick_Frentz",
+        "campaign site: none found",
+        "news search on name plus voter ID, proof of citizenship, election integrity, absentee ballot (one 2021 floor-remarks story found)",
+        "sponsor list: covered by bulk bill data",
+        "not reviewed: Revisor bill pages and journals (skipped per brief, covered by bulk bill data)"
+      ],
+      "found": 1,
+      "at": "2026-12-03T23:59:03.233Z",
       "by": "source-collector"
     }
   ]

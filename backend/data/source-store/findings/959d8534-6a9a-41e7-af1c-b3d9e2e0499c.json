@@ -427,6 +427,71 @@
           "sha256": "3ff51d0bfdcb76465d5d110cfa3c88292cb470f4a60b76f1d49deeabd8143f15"
         }
       }
+    },
+    {
+      "id": "d42932e42d23cd88fcdec905affeaccb79efd9a83e2a29071b5c3fd0e5a2e199",
+      "kind": "own-words",
+      "url": "https://www.mnsenaterepublicans.com/jasinski-minnesota-senate-approves-widely-popular-voter-id-requirement/",
+      "date": "2021-05-03",
+      "date_precision": "day",
+      "passage": "“Requiring photo identification to vote is one of the easiest, most sensible changes we can make to restore faith and trust in our election process,” said Senator John Jasinski (R-Faribault). “This is exactly why it is so widely popular -- despite the fear-mongering, folks know that it will not harm or disenfranchise anyone. It is common-sense, plain and simple.”",
+      "note": "Statement in a caucus release on Senate passage of the photo ID bill (in person, absentee, mail); he says photo ID is sensible, restores trust and will not disenfranchise anyone. The release also describes the free voter ID card, provisional ballot and sworn affidavit fallback.",
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID for absentee and mail voting",
+        "provisional ballot and affidavit for voters without ID"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:57:40.080Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "6bacb2d3d2dd1ebe1d5c4f0c89209a39264eb46d5a57fe362f527bde957dbb28",
+      "kind": "own-words",
+      "url": "https://www.mnsenaterepublicans.com/jasinski-video-documenting-ballot-harvesting-in-minneapolis-is-alarming/",
+      "date": "2020-09-28",
+      "date_precision": "day",
+      "passage": "“The video is alarming. We have heard stories about ballot harvesting, but this appears to be pretty clear and irrefutable evidence. The only question that remains is at what scale is it taking place. As a member of the Senate’s State Government and Elections Committee, I am committed to getting to the bottom of this so our elections are conducted fairly and without fraud.",
+      "note": "Statement on a video about absentee ballot collection in Minneapolis; calls for investigations. Related election-integrity material, not about ID itself.",
+      "subjects": [
+        "ballot harvesting and absentee ballots",
+        "election integrity"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:57:40.080Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "732339e694f4f7f1c7e7d2dc71ad3ba6103433d2b3b4899776c8d5194b5d2b58",
+      "kind": "own-words",
+      "url": "https://www.mnsenaterepublicans.com/wp-content/uploads/2026/03/2026-0304-SAVE-Act-Letter.pdf",
+      "date": "2026-02-27",
+      "date_precision": "day",
+      "passage": "The SAVE Act addresses a fundamental democratic principle: only eligible U.S. citizens should vote in our elections. By mandating verifiable proof of citizenship, it would strengthen electoral integrity, enhance public confidence, and help prevent fraud or any potential noncitizen participation through a uniform national standard.",
+      "note": "Joint letter to the U.S. Senate majority leader urging passage of the SAVE Act; he is one of the state legislators who signed it with his name and district. Statement issued jointly, not his alone.",
+      "subjects": [
+        "proof of citizenship to vote",
+        "SAVE Act",
+        "non-citizen voting"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:57:40.080Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -453,6 +518,34 @@
       ],
       "found": 2,
       "at": "2026-11-19T22:32:17.588Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID for absentee and mail voting",
+        "voter ID card and provisional ballot or affidavit for voters without ID",
+        "proof of citizenship (SAVE Act)",
+        "ballot harvesting and election integrity"
+      ],
+      "places": [
+        "In scope: won the Aug 11 2026 primary for Senate District 19 and is the general-election nominee (https://www.kttc.com/2026/08/12/minnesota-senate-district-19-republican-primary-claimed-by-john-jasinski/)",
+        "On the Record (0 meetings)",
+        "sponsor list: covered by bulk bill data",
+        "the Senate caucus member page and its news search for his name plus voter ID (read; two releases saved)",
+        "the Senate caucus 2026 SAVE Act letter (read; signed by him)",
+        "the official Senate member page: not reviewed: https://www.mnsenate.gov/members/index.php?ls=&mem_id=1091 (no content naming him)",
+        "blocked: https://ballotpedia.org/John_Jasinski",
+        "blocked: https://picso101.sci.pitt.edu/CivicWatch/who/4809362352?topic=2",
+        "not reviewed: https://twitter.com/senatorjasinski",
+        "not reviewed: https://facebook.com/SenatorJohnJasinski",
+        "news searches on his name plus voter ID, photo ID, SAVE Act (leads only)",
+        "SF 5050 (2026 photo ID bill) author list: he is not listed"
+      ],
+      "found": 3,
+      "at": "2026-12-03T23:57:40.080Z",
       "by": "source-collector"
     }
   ]

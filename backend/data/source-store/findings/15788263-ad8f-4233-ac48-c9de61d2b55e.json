@@ -271,6 +271,27 @@
           "sha256": "58a954f5784aa2378d16c2427635e488d2e0e119f409a91f71c78b6b2d07cd60"
         }
       }
+    },
+    {
+      "id": "e77da90f256a3e25bc1f142a13309781feec06e9d22a79c0ad8f9ee1ee707a9d",
+      "kind": "own-words",
+      "url": "https://www.mnsenaterepublicans.com/?p=42605",
+      "date": "2024-05-17",
+      "date_precision": "day",
+      "passage": "In a constitutional representative democracy such as ours, the integrity of our election is critically important. And at a time like this, when there's great distrust in the integrity of our elections all across the board, it's more important than ever -- than ever -- that our elections are secure.",
+      "note": "Floor remarks (transcript in a caucus release) on the 2024 elections conference committee report. She speaks of election security and trust in general; the release also lists, as a concern, removal of a requirement that outside-group absentee ballot applications say they are not from the government. Does not mention ID or citizenship.",
+      "subjects": [
+        "election integrity laws in general",
+        "mail and absentee ballot applications"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:54:55.749Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -299,6 +320,33 @@
       ],
       "found": 0,
       "at": "2026-11-19T22:26:22.025Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID to register",
+        "mail and absentee ballot ID or application",
+        "proof of citizenship / SAVE Act",
+        "election integrity laws in general",
+        "non-citizen voting"
+      ],
+      "places": [
+        "status: sitting state senator (District 24) who announced in May 2026 she will not seek re-election; term runs to January 2027 (https://www.kttc.com/2026/05/14/sen-carla-nelson-announces-retirement-bringing-career-spanning-three-decades-close/); not a lost primary or withdrawal from office, so kept in scope",
+        "On the Record (0 meetings; extract returned no appearances)",
+        "official Senate member page https://www.senate.mn/SenatorNelson (read; contact and district info only, nothing on the subject)",
+        "the Senate caucus site (news release of 2024-05-17 read; site search for Nelson voter ID returned no usable item list)",
+        "sponsor list: covered by bulk bill data (Revisor bill pages and journals skipped)",
+        "blocked: https://ballotpedia.org/Carla_Nelson (403)",
+        "Wikipedia page for her (no statements on the subject)",
+        "web searches on her name with voter ID, photo ID, proof of citizenship, election integrity: only the 2024 release and the SF 1166 listing turned up; no newsletters, questionnaires or interviews on the subject found",
+        "not reviewed: campaign site (none found; she is not running in 2026)",
+        "not reviewed: floor video linked from the 2024 release"
+      ],
+      "found": 1,
+      "at": "2026-12-03T23:54:55.749Z",
       "by": "source-collector"
     }
   ]

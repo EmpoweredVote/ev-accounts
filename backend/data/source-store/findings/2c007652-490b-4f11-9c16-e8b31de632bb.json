@@ -321,7 +321,58 @@
           "sha256": "1e2bca55983d6af13799231518a4030bf4f8bf2dcc57d3aa811ab40459b52e28"
         }
       }
+    },
+    {
+      "id": "e5c4f8f84425e00256bc6ce505fc0a6656712df5bf447f635e0aacb3216054fa",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15626/49457",
+      "date": "2024-04-12",
+      "date_precision": "day",
+      "passage": "HF 4772, the Elections Policy Omnibus Bill, or the so-called “re-elect Democrats bill” makes many negative changes to election law. During times of low trust in our election results, strengthening election integrity should be a top priority for the good of our society. This bill does the exact opposite. It allows people to register to vote without providing an address. Instead, they would be allowed to simply describe where they live.",
+      "note": "From his official legislative newsletter. He criticizes the 2024 elections policy omnibus (HF 4772), saying it weakens election integrity, and objects that it lets people register without giving an address. He does not mention photo ID or proof of citizenship here.",
+      "subjects": [
+        "election integrity laws in general",
+        "voter registration without an address"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:41:55.276Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID",
+        "no-ID voter procedures",
+        "mail or absentee ballot ID",
+        "proof of citizenship to register",
+        "SAVE Act",
+        "voter registration address rules",
+        "voter-roll checks",
+        "non-citizen voting",
+        "election integrity laws in general"
+      ],
+      "places": [
+        "On the Record (0 meetings for this person)",
+        "official House member page https://www.house.mn.gov/members/profile/15626 (confirms Rep. Bryan Lawrence, District 27B, sitting)",
+        "official House member news list https://www.house.mn.gov/members/profile/news/15626 (all 2024-2026 newsletters and releases searched for the subject words; one hit, nothing else on the subject)",
+        "no campaign site found in search",
+        "blocked: https://ballotpedia.org/Bryan_Lawrence (403)",
+        "two web searches on name plus subject words: nothing on the subject beyond the official news page",
+        "sponsor list: covered by bulk bill data",
+        "Revisor bill pages and journals skipped as instructed; floor votes covered by bulk bill data"
+      ],
+      "found": 1,
+      "at": "2026-12-03T23:41:55.276Z",
+      "by": "source-collector"
+    }
+  ]
 }

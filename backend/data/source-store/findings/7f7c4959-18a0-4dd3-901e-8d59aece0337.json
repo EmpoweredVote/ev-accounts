@@ -712,7 +712,140 @@
           "sha256": "40d130991a361334fe4bb1f27b4b113fb92b63a13bc195b177bd7ac852253235"
         }
       }
+    },
+    {
+      "id": "4eb170eeaf0539d1af28fd1edf3ce46bc0d661c5cb8c9a762362079feb616c3a",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15548/41379",
+      "date": "2026-03-19",
+      "date_precision": "day",
+      "passage": "The SAVE Act is part of President Trump’s pattern of election interference – a thinly veiled attempt to disenfranchise millions of Americans. It does nothing to protect our elections.",
+      "note": "Joint statement issued in his name as co-chair of the Inclusive Democracy Caucus, on the US Senate taking up the SAVE Act (document proof of citizenship to register). Says the bill adds barriers and does nothing to protect elections.",
+      "subjects": [
+        "proof of citizenship to register",
+        "SAVE Act"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:41:32.369Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "09c891583146f759c02c6ff038799761ef7bef9f537c7a46e795effdc43bc81d",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15548/40457",
+      "date": "2025-04-11",
+      "date_precision": "day",
+      "passage": "The truth is that non-citizens are already legally barred from voting but that hasn’t stopped the Republicans from using it as an excuse to erect additional barriers for eligible voters.",
+      "note": "Joint caucus co-chair statement after the US House passed the SAVE Act. Says non-citizens are already barred and the bill would burden voters without passports or birth certificates.",
+      "subjects": [
+        "proof of citizenship to register",
+        "SAVE Act",
+        "non-citizen voting"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:41:32.369Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "fc0e2ea5c0518e4686df3238cc9792984c883d3ef72a9360c8bb7773c4dd6f6c",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15548/40347",
+      "date": "2025-03-26",
+      "date_precision": "day",
+      "passage": "Now, Trump is attempting another unconstitutional authoritarian power grab, taking away power from states, and threatening to retaliate against those that don’t adhere to his extreme agenda.",
+      "note": "Joint caucus co-chair statement on the March 2025 federal executive order requiring documented proof of citizenship to register and ballots received by Election Day. Opposes the order as taking power from states; release also says non-citizens are already prohibited from voting.",
+      "subjects": [
+        "proof of citizenship to register",
+        "federal executive order on elections",
+        "mail-ballot deadline",
+        "non-citizen voting"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:41:32.369Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "bbf69b9cbc87ceb39706f1950acb862d515f7b27ad62a6a02a0cbc3a7be5c016",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15548/40840",
+      "date": "2025-08-19",
+      "date_precision": "day",
+      "passage": "The President does not have the power to set the rules of our elections — states and Congress do.",
+      "note": "Joint caucus co-chair statement objecting to federal attempts to ban vote by mail and set state election rules; commits to defend Minnesota's election system.",
+      "subjects": [
+        "federal control of election rules",
+        "vote by mail",
+        "election integrity laws in general"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:41:32.369Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ddd48bfb110ca8d6a94373c1bb396a94879841b04baa233a256bfbce7a85d783",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15548/30965",
+      "date": "2021-01-21",
+      "date_precision": "day",
+      "passage": "Voting accessibility — early in-person, by mail, or on election day — is a vital component of the free practice of democracy with consideration to language, disability, and transportation barriers. Accessibility is freedom.",
+      "note": "Quoted in a release on a bill by another member that creates automatic voter registration, a permanent absentee list, and removes the absentee witness requirement; he speaks for voting access.",
+      "subjects": [
+        "voting access",
+        "absentee voting rules"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:41:32.369Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "proof of citizenship to register (SAVE Act)",
+        "mail-ballot ID and ballot deadlines",
+        "non-citizen voting",
+        "election integrity laws in general",
+        "voting access and felony rights restoration"
+      ],
+      "places": [
+        "On the Record (0 appearances)",
+        "official House member page and its news list (Rep. Cedrick Frazier, member 15548), 10 releases read",
+        "sponsor list: covered by bulk bill data",
+        "blocked: https://ballotpedia.org/Cedrick_Frazier",
+        "one web search on name plus voter ID; no statement on state photo ID bills found",
+        "campaign site: not reviewed, none located"
+      ],
+      "found": 5,
+      "at": "2026-12-03T23:41:32.369Z",
+      "by": "source-collector"
+    }
+  ]
 }

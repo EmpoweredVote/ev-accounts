@@ -1449,7 +1449,142 @@
           "sha256": "a95e8c95c3ca449028565f608d6526f663bce724379b1a303dc467b2f2cf6055"
         }
       }
+    },
+    {
+      "id": "eefe4d46d06d534844ec6c950d05398745a52937a7dafe8618e696cabef0e403",
+      "kind": "own-words",
+      "url": "https://www.mnsenaterepublicans.com/senator-koran-senate-approve-widely-popular-voter-id-requirement/",
+      "date": "2021-05-03",
+      "date_precision": "day",
+      "passage": "“Voter ID laws help preserve the integrity of our elections, plain and simple,” Senator Mark Koran (R-North Branch) said. \"In Minnesota, we are required to provide identification for travel, commerce, healthcare, and a multitude of other activities without any complaints that those practices are restrictive. We can do the same with our elections and ensure they are more secure without the slightest chance that someone will be disenfranchised.”",
+      "note": "Quoted in a caucus release on Senate passage of a photo-ID bill covering in-person, absentee and mail voting, with a free ID card, provisional ballot and sworn-affidavit fallback.",
+      "subjects": [
+        "voter ID at the polls",
+        "mail-ballot ID",
+        "free state ID",
+        "no-ID fallback"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:58:10.439Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "dbcaf8cb2c37505e61d2e1017cf67d80cc4693ed19ffc343543211babc34c0aa",
+      "kind": "own-words",
+      "url": "https://www.mnsenaterepublicans.com/?p=23706",
+      "date": "2020-03-04",
+      "date_precision": "day",
+      "passage": "Voter ID laws will increase people’s faith in the security of their ballot. There will be an option for a free government-issued voting card, meaning that absolutely no citizen will be left unprotected. We cannot continue to let fraudulent votes exist.",
+      "note": "Quoted in a caucus release on a committee-passed photo-ID bill for in-person and absentee voting; he backs it, citing ballot security and a free voting card.",
+      "subjects": [
+        "voter ID at the polls",
+        "absentee ballot ID",
+        "free state ID",
+        "election integrity"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:58:10.439Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "726798b826576844b671ddbf383b092ad7cf3ae4f71dc6d22757572ea01ac0e1",
+      "kind": "own-words",
+      "url": "https://www.mnsenaterepublicans.com/koran-week-5-legislative-updates/",
+      "date": "2026-03-30",
+      "date_precision": "day",
+      "passage": "In our most recent newsletter, we asked for your input on several election-related topics, and the response was both strong and clear. A significant majority of respondents expressed support for requiring proof of citizenship when registering to vote for the first time, as well as requiring photo identification at the polling place.",
+      "note": "His newsletter reports reader-survey results favouring proof of citizenship to register and photo ID at the polls, and says he will keep those views in mind.",
+      "subjects": [
+        "proof of citizenship to register",
+        "voter ID at the polls"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:58:10.439Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5dc31e484e1db578cf61665488efa43ffaa43a983cdff4b0d6a14629d3327000",
+      "kind": "own-words",
+      "url": "https://www.mnsenaterepublicans.com/koran-introduces-legislative-package-to-strengthen-minnesota-election-integrity-and-restore-voter-trust/",
+      "date": "2026-03-05",
+      "date_precision": "day",
+      "passage": "“We have to work relentlessly to keep our elections in Minnesota fair and trustworthy,” said Sen. Koran. “Every year we hear concerns from constituents about the process. These bills address those concerns. Minnesotans deserve confidence that their vote counts and that the system protects against fraud and error.”",
+      "note": "Caucus release on his 11-bill election package, including SF 4081 (state checks a driver's license or Social Security number before an absentee ballot is mailed) and SF 4084 (prompt removal of deceased voters from the voter roll).",
+      "subjects": [
+        "mail-ballot ID number check",
+        "voter-roll checks",
+        "election integrity laws in general"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:58:10.439Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0576fc3be5793d16596e7fdb1fd7a54540a2a601516a64f6e658ba134d225bed",
+      "kind": "own-words",
+      "url": "https://www.mnsenaterepublicans.com/koran-week-4-legislative-updates/",
+      "date": "2026-03-11",
+      "date_precision": "day",
+      "passage": "SF4081: Strengthens voter verification before an absentee ballot is mailed by requiring the Secretary of State to verify that the voter’s driver’s license number or Social Security Number matches the applicant’s information.",
+      "note": "His weekly newsletter describes the bill he introduced that would match a license or Social Security number before an absentee ballot is sent.",
+      "subjects": [
+        "mail-ballot ID number check",
+        "absentee ballot request ID"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:58:10.439Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "voter with no ID / provisional ballot / affidavit / free state ID",
+        "ID with absentee or mail ballot",
+        "proof of citizenship to register",
+        "voter-roll checks",
+        "election integrity laws in general"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "the Senate caucus site: Koran news releases and newsletters, including its site search for voter ID",
+        "blocked: https://ballotpedia.org/Mark_Koran",
+        "sponsor list: covered by bulk bill data",
+        "one web search on name plus voter ID words",
+        "not reviewed: the Senate member page (the bio URL I tried returned 404)",
+        "no separate campaign site found"
+      ],
+      "found": 5,
+      "at": "2026-12-03T23:58:10.439Z",
+      "by": "source-collector"
+    }
+  ]
 }

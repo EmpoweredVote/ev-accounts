@@ -321,7 +321,76 @@
           "sha256": "790d08be8d630d9648289391e9374602773c72b39dd6e3865bbec949f0b38f2d"
         }
       }
+    },
+    {
+      "id": "3e77d51a9173b4c80179fd5986ace25f57b6ab9e8b1a6310d9295c966b16c35a",
+      "kind": "own-words",
+      "url": "https://thepostmillennial.com/minnesota-elections-director-admits-illegal-immigrants-could-vote-with-state-issued-drivers-license",
+      "date": "2025-10-14",
+      "date_precision": "day",
+      "passage": "So we give a driver’s license to anyone here. You don’t have to be a citizen… So if someone comes in, they register, they have the driver’s license, but they have an incorrect social [security number], or no social, or whatever, then they become incomplete, but if they walk in to vote with their driver’s license, does that make them all the sudden now okay?",
+      "note": "Quoted in a news outlet's story on a House fraud committee hearing; she questions the state elections director about whether a driver's license issued without a citizenship requirement lets someone with an incomplete registration vote. Not a statement of a bill position.",
+      "subjects": [
+        "non-citizen voting",
+        "driver's license as voter ID",
+        "proof of citizenship to register"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:49:32.639Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "6ea61fd965e5219a0e1e07ac9c1ff385c585a74ea03ff2c8cae02948bc846802",
+      "kind": "own-words",
+      "url": "https://thepostmillennial.com/minnesota-elections-director-admits-illegal-immigrants-could-vote-with-state-issued-drivers-license",
+      "date": "2025-10-14",
+      "date_precision": "day",
+      "passage": "Well, okay. There’s your problem, potentially,",
+      "note": "Her reply, as quoted by a news outlet, after the elections director described how registration and voting work with a driver's license and a signed eligibility attestation.",
+      "subjects": [
+        "non-citizen voting",
+        "driver's license as voter ID"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:49:32.639Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "proof of citizenship to register or vote",
+        "non-citizen voting",
+        "driver's license as voter ID",
+        "voter-roll checks",
+        "election integrity"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "member page and news list on the House site (https://www.house.mn.gov/members/profile/15610); read about ten of her updates, including the May 2026 update and fraud-committee updates, nothing on the subject; she announced she will not seek re-election and serves until January 2027, so still a sitting member",
+        "campaign site: not reached (https://www.pattiforhouse.com did not connect)",
+        "blocked: https://ballotpedia.org/Patti_Anderson (empty page)",
+        "web searches on her name plus voter ID, photo ID, non-citizen voting and the October 2025 fraud-committee hearing",
+        "news story on the October 2025 House fraud committee hearing with the state elections director (direct quote of her)",
+        "sponsor list: covered by bulk bill data",
+        "House Fraud Committee hearing video: not reviewed: https://www.house.mn.gov/hinfo/hinfo.asp"
+      ],
+      "found": 2,
+      "at": "2026-12-03T23:49:32.639Z",
+      "by": "source-collector"
+    }
+  ]
 }

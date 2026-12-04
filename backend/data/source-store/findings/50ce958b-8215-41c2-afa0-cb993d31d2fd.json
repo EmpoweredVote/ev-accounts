@@ -686,7 +686,75 @@
           "sha256": "790d08be8d630d9648289391e9374602773c72b39dd6e3865bbec949f0b38f2d"
         }
       }
+    },
+    {
+      "id": "a35596474c814b23e1115a843941bb1136109e3de88120a9494d87be7fd4b8f0",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15360/51895",
+      "date": "2026-03-29",
+      "date_precision": "day",
+      "passage": "Another bill I introduced this week takes aim at strengthening election integrity—it’s all about bringing a little more common sense back into the process. House File 4665 focuses on Election Day registration, specifically the “vouching” system. Right now, a registered voter can vouch for up to eight people in their precinct to confirm residency. My bill simply brings that number down to two .",
+      "note": "Legislative update newsletter from his House page describing his HF 4665, which cuts the number of people one voter may vouch for at Election Day registration from eight to two.",
+      "subjects": [
+        "election-day registration vouching",
+        "election integrity",
+        "proof of residency to register"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:44:39.243Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "cc03c43df8411d39151e636d91bf45ec8f63da94340b2cf072c7542d3b5a5ef0",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15360/51895",
+      "date": "2026-03-29",
+      "date_precision": "day",
+      "passage": "This bill doesn’t eliminate same-day registration, and it doesn’t take away anyone’s ability to vote. It just tightens up the process to make sure it’s being used as intended; by people who can genuinely verify someone’s residency, not just sign off in bulk.",
+      "note": "Same newsletter; he says the vouching bill keeps same-day registration but tightens how residency is confirmed.",
+      "subjects": [
+        "election-day registration vouching",
+        "election integrity"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:44:39.243Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "no-ID voters",
+        "mail-ballot ID",
+        "proof of citizenship to register",
+        "election-day registration vouching",
+        "election integrity"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "official House member page https://www.house.mn.gov/members/profile/15360 (current member, 29A; read)",
+        "official House news list, six most recent newsletters read; one has election-day vouching passage, others nothing on the subject",
+        "sponsor list: covered by bulk bill data",
+        "blocked: https://ballotpedia.org/Joe_McDonald",
+        "one news search on name plus voter ID: results were mostly other legislators or undated; nothing usable beyond the bills already on file",
+        "not reviewed: older House newsletters (before 2026) and any campaign site"
+      ],
+      "found": 2,
+      "at": "2026-12-03T23:44:39.243Z",
+      "by": "source-collector"
+    }
+  ]
 }

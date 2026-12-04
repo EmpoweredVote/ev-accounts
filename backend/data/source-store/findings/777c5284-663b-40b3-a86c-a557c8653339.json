@@ -241,5 +241,36 @@
       }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "no-ID voters and sworn statements or vouching",
+        "mail-ballot ID",
+        "proof of citizenship to register or vote (SAVE Act)",
+        "election integrity laws",
+        "voter-roll checks",
+        "non-citizen voting"
+      ],
+      "places": [
+        "On the Record (0 appearances linked, none found by name)",
+        "https://www.senate.mn/members/member_bio.html?mem_id=1247 (official Senate member page, fetched; nothing on the subject)",
+        "https://www.omarfateh.com (campaign domain only redirects to a landing page; nothing on the subject)",
+        "blocked: https://ballotpedia.org/Omar_Fateh (403)",
+        "https://www.ballotready.org/people/omar-m-fateh (lists him as a candidate on the 3 Nov 2026 general-election ballot for Senate District 62; nothing on the subject)",
+        "https://thecandidate.com/states/mn/legislature/senate/62/omar-fateh (profile page only; nothing on the subject)",
+        "web search on his name plus voter ID, proof of citizenship, SAVE Act, vouching, election words (results about other lawmakers or his 2020 absentee-ballot controversy; none quoted him on the subject)",
+        "web search on his 2026 campaign and election/ballot/citizenship words (nothing on the subject)",
+        "sponsor list: covered by bulk bill data",
+        "not reviewed: https://www.startribune.com/sen-omar-fateh-minneapolis-mayor-2025-profile/601480088",
+        "not reviewed: https://www.thenation.com/article/politics/omar-fateh-minnesota-minneapolis-interview/",
+        "not reviewed: https://sahanjournal.com/tags/senate-district-62/"
+      ],
+      "found": 0,
+      "at": "2026-12-03T23:59:03.147Z",
+      "by": "source-collector"
+    }
+  ]
 }

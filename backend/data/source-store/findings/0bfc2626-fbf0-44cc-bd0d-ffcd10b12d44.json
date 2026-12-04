@@ -975,7 +975,117 @@
           "sha256": "02e3dc440c28c7b2a2e545052844344f035695cf98363081e9b2f70462839239"
         }
       }
+    },
+    {
+      "id": "54a701e823a510d4ff074ebc88bac61f534de50090bfe571dbe22c1988f7f578",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15435/52311",
+      "date": "2025-10-17",
+      "date_precision": "day",
+      "passage": "Election integrity should not be a partisan issue. Minnesotans deserve elections that are honest, secure, and trustworthy. I will continue supporting stronger voter ID and common-sense protections.",
+      "note": "From his official legislative update after an interim oversight committee hearing; he says he will keep supporting stronger voter ID.",
+      "subjects": [
+        "voter ID at the polls",
+        "election integrity in general"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:45:42.931Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e4195bf2edaa147d7ecf1ee2da075c6112adc43f8f1519667c184a38ad652d74",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15435/52311",
+      "date": "2025-10-17",
+      "date_precision": "day",
+      "passage": "There were also serious questions about non-citizens using Minnesota driver’s licenses to vote. When asked directly if that could happen, Secretary of State Steve Simon would not clearly say no. They confirmed that our system relies on self-attestation rather than verification.",
+      "note": "Describes a hearing on fraudulent voter registration applications and possible non-citizen voting using driver's licenses; criticizes reliance on self-attestation.",
+      "subjects": [
+        "non-citizen voting",
+        "voter registration verification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:45:42.931Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e093aba9326a41c60e846ff448f02b05d7f5b8f03a92fbe4182c765456291730",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15435/48450",
+      "date": "2023-04-14",
+      "date_precision": "day",
+      "passage": "The bill will regulate campaign speech, limit engagement in the political process, and threaten election integrity with automatic voter registration when you sign up for a driver’s license.",
+      "note": "Official update criticizing the 2023 House elections omnibus, including automatic voter registration through driver's licenses.",
+      "subjects": [
+        "automatic voter registration",
+        "election integrity in general"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:45:42.931Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "619bc7d568702eaa83dd8d66027f908e6d7fc7e84dbb5cc30890c3311b076034",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15435/50775",
+      "date": "2025-05-02",
+      "date_precision": "day",
+      "passage": "Every Minnesotan should have trust in the integrity of our elections. This year’s elections bill takes meaningful steps to increase transparency, ensure balanced party representation, and safeguards the security of our voting systems.",
+      "note": "Official update describing the 2025 elections bill (SF 3045 / HF 1837), noting tighter absentee ballot procedures.",
+      "subjects": [
+        "election integrity in general",
+        "absentee ballot procedures"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:45:42.931Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "no-ID voter fallbacks",
+        "mail and absentee ballot ID",
+        "proof of citizenship to register or vote",
+        "SAVE Act",
+        "non-citizen voting",
+        "voter-roll checks",
+        "election integrity in general"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "official House member page and legislative-update news list (read 2023-2026 updates; the 2026 session updates had nothing on the subject)",
+        "sponsor list: covered by bulk bill data",
+        "Ballotpedia (blocked: https://ballotpedia.org/Josh_Heintzeman)",
+        "web searches on name plus voter ID, SAVE Act, election integrity; a Senate caucus SAVE Act post is by Keri Heintzeman, a different person, so not used; an HF 1952 photo ID amendment post is by another member, so not used",
+        "local news election guide confirming he won the 2026 primary and general election for House District 6B (https://www.kaxe.org/elections/2026-11-04/heintzeman-defeats-hardy-for-house-district-6b)"
+      ],
+      "found": 4,
+      "at": "2026-12-03T23:45:42.931Z",
+      "by": "source-collector"
+    }
+  ]
 }

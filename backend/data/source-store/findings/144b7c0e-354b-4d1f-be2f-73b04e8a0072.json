@@ -379,5 +379,31 @@
       }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "ID with mail or absentee ballot",
+        "proof of citizenship to register or vote",
+        "election integrity laws",
+        "non-citizen voting",
+        "voter-roll checks"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "the member's official House page and its news list (https://www.house.mn.gov/members/profile/15540): confirms Rep. Igo, District 7A, elected 2020; recent releases are on mining, nuclear study, session recap, none on the subject",
+        "https://www.house.mn.gov/members/profile/news/15540: nothing on the subject",
+        "campaign site: not found",
+        "blocked: https://ballotpedia.org/Spencer_Igo",
+        "Revisor page for HF 2119 (2025): lists one author, not this person; a search summary suggesting otherwise was not confirmed",
+        "web search: name plus voter ID; one result was a different legislator's page (not used)",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-03T23:51:27.530Z",
+      "by": "source-collector"
+    }
+  ]
 }

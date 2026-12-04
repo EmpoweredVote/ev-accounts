@@ -595,6 +595,31 @@
       "found": 2,
       "at": "2026-11-19T22:32:17.587Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "no-ID voters and provisional ballots",
+        "mail-ballot ID",
+        "proof of citizenship to register or vote",
+        "voter fraud and election integrity"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "Legislative Reference Library member page https://www.lrl.mn.gov/legdb/fulldetail?ID=15485 (confirms the person is a sitting state senator for District 1, in office 2017 to present; did not confirm the 2026 general-election outcome)",
+        "the Senate caucus news page for this senator https://www.mnsenaterepublicans.com/category/sen-mark-johnson-news/page/14 (one page read, nothing on the subject)",
+        "blocked: https://www.mnsenaterepublicans.com/?p=27187 (a post headlined as being about voter fraud; server refused the request)",
+        "blocked: https://mnsenaterepublicans.com/?p=7277",
+        "blocked: https://ballotpedia.org/Mark_Johnson_(Minnesota) (bot check, empty page)",
+        "official Senate member page https://www.mnsenate.gov/members/member_bio.html?mem_id=1117 (404, wrong id)",
+        "web news searches on name plus voter ID, photo ID, proof of citizenship (no quote of his on the subject found)",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-03T23:58:13.611Z",
+      "by": "source-collector"
     }
   ]
 }

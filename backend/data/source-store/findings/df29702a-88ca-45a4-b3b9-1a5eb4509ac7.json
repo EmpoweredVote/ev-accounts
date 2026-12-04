@@ -454,5 +454,29 @@
       }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "no-ID voter fallbacks",
+        "mail-ballot ID",
+        "proof of citizenship to register or vote",
+        "election integrity and voter-roll checks"
+      ],
+      "places": [
+        "On the Record (0 appearances, nothing on the subject)",
+        "official House member page https://www.house.mn.gov/members/profile/15633 (confirms Rep. Julie Greene, 50A; her news list and 2026 and 2025 newsletters read, nothing on the subject; a March 2025 newsletter mentions only REAL ID for flights)",
+        "sponsor list: covered by bulk bill data",
+        "blocked: https://ballotpedia.org/Julie_Greene (403, empty page)",
+        "campaign site: none found (a guessed address did not load)",
+        "web searches on her name plus voter ID, SAVE Act and election integrity: nothing connecting her to the subject",
+        "not reviewed: 2026 candidate filing status was not confirmed from an official filing page; search results showed only her sitting term"
+      ],
+      "found": 0,
+      "at": "2026-12-03T23:45:25.114Z",
+      "by": "source-collector"
+    }
+  ]
 }

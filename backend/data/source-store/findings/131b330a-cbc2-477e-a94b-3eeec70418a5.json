@@ -873,5 +873,32 @@
       }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "no-ID voter options",
+        "mail-ballot ID",
+        "proof of citizenship to register",
+        "election integrity laws"
+      ],
+      "places": [
+        "On the Record (0 meetings found)",
+        "https://www.house.mn.gov/members/profile/15614 (official House page: Rep. Brion Curran, district 36B, elected 2022; nothing on the subject)",
+        "https://www.house.mn.gov/members/profile/news/15614 (newsletter list through April 2026; nothing on the subject)",
+        "blocked: https://ballotpedia.org/Brion_Curran (403)",
+        "campaign site: not reached (https://www.curranforhouse.com did not resolve)",
+        "web search on name plus voter ID: nothing on the subject by this person",
+        "web search on name plus 2026 elections bill HF4240: no result gives how he voted",
+        "sponsor list: covered by bulk bill data",
+        "House and Senate floor votes: covered by bulk bill data",
+        "not reviewed: 2026 ballot status, no page fetched that confirms he was on the November 2026 ballot"
+      ],
+      "found": 0,
+      "at": "2026-12-03T23:41:14.896Z",
+      "by": "source-collector"
+    }
+  ]
 }

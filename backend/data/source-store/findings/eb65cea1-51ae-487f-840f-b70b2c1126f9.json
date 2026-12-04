@@ -348,5 +348,31 @@
       }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "no-ID voter fallback",
+        "mail-ballot ID",
+        "proof of citizenship to register",
+        "election integrity",
+        "non-citizen voting"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "official House member page https://www.house.mn.gov/members/profile/15593 (read, nothing on the subject)",
+        "official House newsletters https://www.house.mn.gov/members/profile/news/15593/48454 and https://www.house.mn.gov/members/profile/news/15593/49375 (read, nothing on the subject)",
+        "campaign site: not found",
+        "Ballotpedia https://ballotpedia.org/Mike_Wiener (fetched, nothing on the subject)",
+        "news and web searches on name plus subject words (nothing on the subject in own words)",
+        "sponsor list: covered by bulk bill data",
+        "floor votes: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-03T23:48:23.365Z",
+      "by": "source-collector"
+    }
+  ]
 }

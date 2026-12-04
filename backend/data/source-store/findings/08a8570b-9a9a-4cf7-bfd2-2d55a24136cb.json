@@ -214,6 +214,27 @@
           "sha256": "02e3dc440c28c7b2a2e545052844344f035695cf98363081e9b2f70462839239"
         }
       }
+    },
+    {
+      "id": "e4ca4f3767d47a39c47f3a4446a52200a7f7182f87ee4b9aedaf42f9690f1abf",
+      "kind": "own-words",
+      "url": "https://lindseyportmn.com/priorities",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Minnesotans are proud to have the top voter turnout in the nation, and I will always fight to keep our elections easy to vote, hard to cheat, and accessible for all.",
+      "note": "Campaign priorities page statement on elections in general. It names no ID, citizenship or registration requirement. Page is undated; the 2026 re-election campaign page is dated by year only.",
+      "subjects": [
+        "election integrity in general",
+        "voting access"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:58:03.331Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -243,6 +264,35 @@
       ],
       "found": 0,
       "at": "2026-11-19T22:31:06.711Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID",
+        "no-ID voter options",
+        "mail-ballot ID",
+        "proof of citizenship to register",
+        "SAVE Act",
+        "election integrity in general",
+        "voter-roll checks",
+        "non-citizen voting"
+      ],
+      "places": [
+        "On the Record (0 meetings; extractor found no appearances for this person)",
+        "https://lindseyportmn.com/ (campaign site home page, re-election page, read)",
+        "https://lindseyportmn.com/priorities (read in full; one passage on keeping elections easy and secure, no ID or citizenship wording)",
+        "blocked: https://ballotpedia.org/Lindsey_Port (403)",
+        "https://www.lrl.mn.gov/legdb/fulldetail?id=15557 (Legislature member record page, fetched; nothing on the subject)",
+        "two web searches on her name plus voter ID, photo ID, SAVE Act, proof of citizenship, election integrity: no statement from her on ID or citizenship requirements found",
+        "blocked: https://picso101.sci.pitt.edu/CivicWatch/who/2998742473 (certificate rejected)",
+        "sponsor list: covered by bulk bill data",
+        "Revisor bill pages and journals: skipped per brief"
+      ],
+      "found": 1,
+      "at": "2026-12-03T23:58:03.331Z",
       "by": "source-collector"
     }
   ]

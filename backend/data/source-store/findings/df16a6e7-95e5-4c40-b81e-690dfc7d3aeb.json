@@ -504,5 +504,28 @@
       }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "proof of citizenship to register or vote",
+        "mail-ballot ID",
+        "election integrity"
+      ],
+      "places": [
+        "status: withdrew 2026-01-30: announced he will not seek re-election to the House in November 2026 (https://www.marshallindependent.com/news/local-news/2026/01/torkelson-wont-seek-re-election/)",
+        "withdrew 2026-01-30: not on the 2026 ballot, per https://www.marshallindependent.com/news/local-news/2026/01/torkelson-wont-seek-re-election/",
+        "On the Record (0 meetings)",
+        "official House member page https://www.house.mn.gov/members/profile/15304 (read; lists 2026 releases on fraud prevention, nothing read on ID)",
+        "sponsor list: covered by bulk bill data",
+        "web search: name plus voter ID and election integrity words (two searches); only lead was a March 2026 multi-legislator letter urging the federal SAVE Act that lists him as a signer, not saved because search stopped at out-of-scope status",
+        "not reviewed: https://ballotpedia.org/Paul_Torkelson"
+      ],
+      "found": 0,
+      "at": "2026-12-03T23:49:58.662Z",
+      "by": "source-collector"
+    }
+  ]
 }

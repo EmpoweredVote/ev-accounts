@@ -294,6 +294,33 @@
       "found": 3,
       "at": "2026-11-19T22:30:38.223Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID",
+        "mail-ballot ID",
+        "proof of citizenship to register or vote",
+        "election integrity",
+        "non-citizen voting"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "Legislative Reference Library member record https://www.lrl.mn.gov/legdb/fulldetail?ID=15584 (confirms Senate District 41, 2023 to present, term up 11/3/2026; nothing on the subject)",
+        "Minnesota Senate member bio page https://www.senate.mn/members/member_bio.html?mem_id=1217 (fetched; no statement on the subject)",
+        "campaign site: not found by search, https://www.seebergerforsenate.com did not respond",
+        "blocked: https://ballotpedia.org/Judy_Seeberger (403)",
+        "blocked: https://ballotpedia.org/Minnesota_State_Senate_District_41_candidate_surveys,_2022 (403)",
+        "news story https://www.mprnews.org/story/2026/10/15/judy-seeberger-and-tom-dippel-julia-coleman-and-dan-kessler-rematches-in-minnesota-senate (race profile; nothing on the subject)",
+        "two web searches on name plus subject words: nothing from her on the subject",
+        "sponsor list: covered by bulk bill data",
+        "not reviewed: the remaining URL-pattern pages, searches and fetches stopped after the above turned up nothing"
+      ],
+      "found": 0,
+      "at": "2026-12-03T23:57:19.086Z",
+      "by": "source-collector"
     }
   ]
 }

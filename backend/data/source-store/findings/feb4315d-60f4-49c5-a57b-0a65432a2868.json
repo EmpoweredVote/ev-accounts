@@ -182,5 +182,33 @@
       }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "no-ID voter fallback",
+        "mail-ballot ID",
+        "proof of citizenship to register",
+        "voter-roll checks",
+        "non-citizen voting",
+        "election integrity laws"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "https://www.lrl.mn.gov/legdb/fulldetail?ID=15583 (legislator record page, loaded; nothing on the subject)",
+        "official Senate member page: not reviewed: https://www.senate.mn/members/member_bio.html?mem_id=15583 (404 on the address tried)",
+        "campaign site: none found in search",
+        "blocked: https://ballotpedia.org/Susan_Pha",
+        "blocked: https://mshale.com/2026/08/12/susan-pha-easily-defeats-nehemiah-garley-in-minnesota-senate-district-38-dfl-primary/",
+        "blocked: https://bluevoterguide.org/MN/candidate_Susan_Pha/340519",
+        "news and web searches on her name plus voter ID, photo ID, proof of citizenship, election: nothing on the subject",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-04T00:00:09.768Z",
+      "by": "source-collector"
+    }
+  ]
 }

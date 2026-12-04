@@ -434,7 +434,55 @@
           "sha256": "02e3dc440c28c7b2a2e545052844344f035695cf98363081e9b2f70462839239"
         }
       }
+    },
+    {
+      "id": "cb3482d0d953b5beacfb99cb6b499667883cd4330d0110492543153ef4be042c",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/10123/49391",
+      "date": "2024-04-10",
+      "date_precision": "day",
+      "passage": "“This is just a recipe for voter fraud,” Davids said. “To think that all you need to do is claim you live in the gray house near Maple Street and they’ll hand you a ballot.”",
+      "note": "In a House member release, Davids objects to a provision in the 2024 elections bill letting a registrant describe where they live rather than give an address. The release also says the bill fails to add safeguards that will prevent illegal immigrants from voting in Minnesota's elections.",
+      "subjects": [
+        "voter registration address requirement",
+        "non-citizen voting",
+        "election integrity laws in general"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:43:26.890Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "proof of citizenship to register or vote",
+        "mail-ballot ID",
+        "non-citizen voting",
+        "election integrity laws in general",
+        "voter registration address requirement"
+      ],
+      "places": [
+        "On the Record (0 appearances, no meeting files)",
+        "official House member page https://www.house.mn.gov/members/profile/10123 (sitting Representative, District 26B)",
+        "official House news list for the member, all 2018-2026 releases scanned by title; 2026 releases read for voting words, nothing on the subject",
+        "campaign site: not found by search, not reviewed",
+        "blocked: https://ballotpedia.org/Greg_Davids (403)",
+        "news search on name plus subject words: nothing from the member beyond the House release saved here",
+        "sponsor list: covered by bulk bill data",
+        "no Davids-specific voter ID or proof-of-citizenship statement found in two web searches"
+      ],
+      "found": 1,
+      "at": "2026-12-03T23:43:26.890Z",
+      "by": "source-collector"
+    }
+  ]
 }

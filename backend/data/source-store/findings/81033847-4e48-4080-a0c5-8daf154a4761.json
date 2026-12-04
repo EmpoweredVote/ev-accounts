@@ -630,5 +630,32 @@
       }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "no-ID voters",
+        "mail-ballot ID",
+        "proof of citizenship to register or vote",
+        "SAVE Act",
+        "election integrity laws"
+      ],
+      "places": [
+        "On the Record (0 appearances, 0 candidates)",
+        "official House member page https://www.house.mn.gov/members/profile/15531 (confirms Rep. Aisha Gomez, 62A) - nothing on the subject",
+        "official House newsletter https://www.house.mn.gov/members/profile/news/15531/40315 - nothing on the subject (a Real ID flight-travel note only)",
+        "official House newsletter https://www.house.mn.gov/members/profile/news/15531/41714 - nothing on the subject",
+        "campaign site https://www.aishagomez.com - nothing on the subject",
+        "blocked: https://ballotpedia.org/Aisha_Gomez (403)",
+        "blocked: https://www.house.mn.gov/members/profile/15B (HTTP 500)",
+        "two web searches on her name plus subject words - nothing on the subject from her",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-03T23:39:58.731Z",
+      "by": "source-collector"
+    }
+  ]
 }

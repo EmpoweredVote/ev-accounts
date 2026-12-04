@@ -491,5 +491,33 @@
       }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "no-ID voter fallback",
+        "mail-ballot ID",
+        "proof of citizenship to register or vote",
+        "election integrity laws in general",
+        "voter-roll checks",
+        "non-citizen voting"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "https://www.house.mn.gov/members/profile/15549 (member page; confirms Rep. Liz Reyer, District 52A; nothing on the subject)",
+        "https://www.house.mn.gov/members/profile/news/15549/39862 (member newsletter; about House power-sharing, nothing on the subject)",
+        "https://www.house.mn.gov/members/profile/news/15549/34770 (member newsletter on the January 6 anniversary; mentions protecting voter participation and local elections, nothing on ID or citizenship proof)",
+        "https://www.house.mn.gov/members/profile/news/15549/40102 (member newsletter; nothing on the subject)",
+        "https://lizreyer.com/ (campaign site for state Senate District 52; only voting-logistics links, nothing on the subject)",
+        "https://ballotpedia.org/Liz_Reyer (fetch returned an empty page; blocked)",
+        "web searches on name plus voter ID, election and ballot words (no statement or bill by her on the subject found)",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-03T23:47:02.737Z",
+      "by": "source-collector"
+    }
+  ]
 }

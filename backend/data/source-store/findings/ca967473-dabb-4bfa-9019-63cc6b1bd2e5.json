@@ -565,7 +565,55 @@
           "sha256": "544972baa6036c5562942ce99f4d7bb9c7d3d420f9cad081c70e30600b0cb5e6"
         }
       }
+    },
+    {
+      "id": "1e9c78e14f31ec511c04a19cbc849771497c0c4d93fed26275bf0263513433ed",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15596/49700",
+      "date": "2024-04-12",
+      "date_precision": "day",
+      "passage": "One of the most egregious changes coming in the bill is the address needed to register. Instead of a verified postal address, potential voters could simply describe the location; for example “the shed on 3rd street.” This pushes Minnesota in the exact opposite direction of Voter ID and more secured elections.",
+      "note": "From his official legislative update newsletter, about the 2024 House elections bill: he objects to letting registrants describe a location instead of giving a verified postal address, and says this moves away from voter ID and more secure elections.",
+      "subjects": [
+        "voter ID at the polls",
+        "voter registration address verification",
+        "election integrity"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:52:28.088Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID",
+        "proof of citizenship to register",
+        "mail-ballot ID",
+        "voter registration address verification",
+        "election integrity"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "official House member page https://www.house.mn.gov/members/profile/15596 (confirms Rep. Tom Murphy, District 9B)",
+        "official House news list and newsletters of March to May 2026 (nothing on the subject)",
+        "official House newsletter of 2024-04-12 (one passage on the subject)",
+        "campaign site: not reviewed, none found",
+        "Ballotpedia: not reviewed: https://ballotpedia.org/Minnesota_House_of_Representatives_District_9B",
+        "two news searches on name plus subject words (no news story with his own words found)",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 1,
+      "at": "2026-12-03T23:52:28.088Z",
+      "by": "source-collector"
+    }
+  ]
 }

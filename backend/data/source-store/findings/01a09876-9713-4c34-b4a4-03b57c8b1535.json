@@ -599,7 +599,75 @@
           "sha256": "139ada8084b7aefb9fe5d183baf79c2aa01b1a628a07a9f1381c72d92afb6d03"
         }
       }
+    },
+    {
+      "id": "3e5b76caf2f5d95589861ea7792776aad6b8995afcc0507cb3a83620efecee06",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15398/41208",
+      "date": "2026-02-11",
+      "date_precision": "day",
+      "passage": "S. 1383’s requirement that voters provide documentary proof of citizenship each time they register to vote would silence Minnesotan voices in every community across the state.",
+      "note": "Excerpt of a joint letter to Minnesota's congressional delegation, sent by the members of the Senate Elections Committee and the House Elections Finance and Government Operations Committee who are named in the release. Virnig is named as one of the House signatories. The release is posted on another member's page, so it is a co-signed statement, not hers alone.",
+      "subjects": [
+        "proof of citizenship to register",
+        "SAVE Act (S. 1383)"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:40:41.398Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "cdbf085ef4e483cbf694ce5470d39efbc31423e7bbf56b4d141076c1c045ee06",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15398/41208",
+      "date": "2026-02-11",
+      "date_precision": "day",
+      "passage": "The bills’ voter ID requirement is equally out of step with Minnesota values. In 2012, Minnesotans decisively rejected a voter ID constitutional amendment, recognizing it for what it was: a discriminatory barrier to the ballot box.",
+      "note": "Second excerpt of the same co-signed joint letter, on the federal bill's voter ID requirement and the 2012 Minnesota amendment vote. Virnig is a named signatory with the other committee members.",
+      "subjects": [
+        "voter ID at the polls",
+        "SAVE Act (S. 1383)"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:40:41.398Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "documentary proof of citizenship to register",
+        "SAVE Act",
+        "mail-ballot ID",
+        "election integrity laws"
+      ],
+      "places": [
+        "On the Record (0 appearances found)",
+        "official House member page https://www.house.mn.gov/52B (nothing on the subject)",
+        "member profile https://www.house.mn.gov/members/members.asp?id=15625 (not reviewed: fetch failed in shell)",
+        "campaign site (not found; not reviewed)",
+        "Ballotpedia (not reviewed)",
+        "Wikipedia page (nothing on the subject)",
+        "one web search on name plus voter ID, and one on the joint letter",
+        "sponsor list: covered by bulk bill data",
+        "House floor votes: covered by bulk bill data"
+      ],
+      "found": 2,
+      "at": "2026-12-03T23:40:41.398Z",
+      "by": "source-collector"
+    }
+  ]
 }

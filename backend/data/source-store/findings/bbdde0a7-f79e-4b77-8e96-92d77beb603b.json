@@ -399,7 +399,57 @@
           "sha256": "c4b90681c57f8a521156cf6bb0b9d46051abb41785f7309798024ee95c8633cc"
         }
       }
+    },
+    {
+      "id": "c364a43c6225d2c01f893a76f4910d8fff2cdfa15896e137ad24d8e1c612e96f",
+      "kind": "record",
+      "url": "https://www.mnsenaterepublicans.com/wp-content/uploads/2026/03/2026-0304-SAVE-Act-Letter.pdf",
+      "date": "2026-02-27",
+      "date_precision": "day",
+      "act": "signed",
+      "motion": "Letter to U.S. Senate Majority Leader urging passage of the SAVE Act",
+      "note": "Listed among the signing Minnesota state senators and representatives on a letter urging the U.S. Senate to pass the SAVE Act, which the letter says would mandate verifiable proof of citizenship. The letter also cites Minnesota fraud problems and asks for a talking filibuster if needed.",
+      "subjects": [
+        "proof of citizenship to register or vote",
+        "SAVE Act",
+        "non-citizen voting",
+        "election integrity"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:54:02.335Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "proof of citizenship to register or vote (SAVE Act)",
+        "mail-ballot ID",
+        "election integrity",
+        "non-citizen voting"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "state senator, District 58, on the 2026 general-election ballot: https://ivoterguide.com/candidate/70095/race/12150/election/981",
+        "official Senate member page: not reviewed: https://www.senate.mn/members/index.php?mem_id=1307 (no usable page returned)",
+        "caucus site letter PDF and news post read: https://www.mnsenaterepublicans.com/wp-content/uploads/2026/03/2026-0304-SAVE-Act-Letter.pdf",
+        "blocked: https://ballotpedia.org/Bill_Lieske (403)",
+        "legislature bill pages: sponsor list: covered by bulk bill data",
+        "news/web searches on name plus subject words: nothing further on the subject",
+        "voter guide questionnaire: the voter ID / paper ballot question was marked as not answered; nothing on the subject",
+        "no personal campaign site found; no newsletter found"
+      ],
+      "found": 1,
+      "at": "2026-12-03T23:54:02.335Z",
+      "by": "source-collector"
+    }
+  ]
 }

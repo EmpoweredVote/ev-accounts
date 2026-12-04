@@ -742,7 +742,55 @@
           "sha256": "5012306d4c0da143cefe16894a7863fb0c7fff99c99ec622b0e5ebfc63ccd005"
         }
       }
+    },
+    {
+      "id": "cd6ca81c80dcbcebd5e62655c424094080fee50c062402af6116989b8e930121",
+      "kind": "own-words",
+      "url": "https://www.mprnews.org/story/2012/02/03/how-comparatively-easy-would-it-be-for-students-to-vote",
+      "date": "2012-02-03",
+      "date_precision": "day",
+      "passage": "We should not live in a state where it is easier for a young adult to purchase cigarettes and alcohol than it is to vote.",
+      "note": "Quoted by MPR News from her testimony at a 2012 legislative hearing on a photo ID bill, when she was a University of Minnesota student without an ID showing her current address. The story says she told the hearing a photo ID requirement would keep many college students from voting. Her campaign site links this story as hers.",
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID and students"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:51:57.423Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID and students",
+        "voters without ID",
+        "mail-ballot ID",
+        "proof of citizenship to register",
+        "SAVE Act",
+        "election integrity"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "House member page https://www.house.mn.gov/members/profile/15535 and its news list: nothing on the subject",
+        "campaign site https://pepper-smilodon-yddd.squarespace.com/meet-sydney: links to a 2012 news story quoting her at a photo-ID hearing; story fetched and cited",
+        "Ballotpedia: nothing on the subject",
+        "news searches on name plus subject words: only the 2012 story found",
+        "third-party voter guide https://ivoterguide.com/candidate/54823/race/12346/election/1249: lead only, not cited",
+        "sponsor list: covered by bulk bill data",
+        "Revisor bill pages and journals: skipped per brief"
+      ],
+      "found": 1,
+      "at": "2026-12-03T23:51:57.423Z",
+      "by": "source-collector"
+    }
+  ]
 }

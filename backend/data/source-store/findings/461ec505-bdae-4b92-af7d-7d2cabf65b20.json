@@ -927,5 +927,30 @@
       }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "voters with no ID",
+        "ID with mail or absentee ballot",
+        "proof of citizenship to register or vote (SAVE Act)",
+        "election integrity and voter-roll checks",
+        "non-citizen voting"
+      ],
+      "places": [
+        "On the Record (0 appearances, 0 meetings)",
+        "https://www.larrykraftslp.org/ (campaign site home page and the re-election announcement; only an absentee-ballot tracking link, nothing on ID or citizenship)",
+        "https://www.house.mn.gov/members/press.asp?memid=15619&party=1 (member press list; only the 2023 entries shown, one on pre-registering 16 and 17 year olds, nothing on ID or citizenship)",
+        "https://www.house.mn.gov/members/profile/news/15619/36118 (2023 release on HF 110 pre-registration of 16 and 17 year olds; nothing on ID or citizenship)",
+        "blocked: https://ballotpedia.org/Larry_Kraft (403)",
+        "web news searches on name plus voter ID, proof of citizenship, SAVE Act: nothing on the subject",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-03T23:46:23.037Z",
+      "by": "source-collector"
+    }
+  ]
 }

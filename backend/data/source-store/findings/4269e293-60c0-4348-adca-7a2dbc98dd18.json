@@ -960,7 +960,57 @@
           "sha256": "9f81bb09ed32ab41a501d3c70367cf503e31b01a92b4295ea93423fbeec16b65"
         }
       }
+    },
+    {
+      "id": "d0fa4b69d1203b5dfa7a80b663be2f653cd76b3ee8ae756ccec2e8eeee6f763d",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/SessionDaily/Story/17089",
+      "date": "2023-02",
+      "date_precision": "month",
+      "passage": "Responded Bahner: “The only thing this bill does is essentially ensure the security up front to make sure that we are vetting to make sure that you are who you say you are, you live where you say you live, and you are in fact an eligible voter. It does not require you to vote. You still have to step up and do your civic duty and show up at the polls.”",
+      "note": "House Session Daily story quoting her on her automatic voter registration bill (driver's license and state ID applications), describing the identity and eligibility checks it would run.",
+      "subjects": [
+        "voter-roll checks and eligibility verification",
+        "automatic voter registration",
+        "identity check at registration"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:46:27.307Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID",
+        "proof of citizenship to register",
+        "SAVE Act",
+        "mail-ballot ID",
+        "voter-roll checks and eligibility verification",
+        "automatic voter registration"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "official House member page https://www.house.mn.gov/members/profile/15505 (read; she is listed as the sitting member for 37B; nothing on the subject in the news list)",
+        "campaign site: none found in search",
+        "sponsor list: covered by bulk bill data",
+        "blocked: https://ballotpedia.org/Kristin_Bahner (403)",
+        "House Session Daily stories 17089, 17596, 15530 (read; 17089 has her words on registration checks)",
+        "MPR News story of 2023-02-08 (read)",
+        "two web searches (name plus voter ID; name plus 2026 race)",
+        "2026 ballot status: a ballot-listing site shows her as a 2026 general-election candidate for 37B; official filing page not fetched, so unconfirmed"
+      ],
+      "found": 1,
+      "at": "2026-12-03T23:46:27.307Z",
+      "by": "source-collector"
+    }
+  ]
 }

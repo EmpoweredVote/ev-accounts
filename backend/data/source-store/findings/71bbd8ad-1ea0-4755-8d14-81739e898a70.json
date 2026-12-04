@@ -231,5 +231,32 @@
       }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "no-ID voter fallback",
+        "mail-ballot ID",
+        "proof of citizenship to register or vote",
+        "voter-roll checks",
+        "election integrity laws"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "official House member page https://www.house.mn.gov/49A (read: confirms member of House district 49A, 2nd term; nothing on the subject)",
+        "official House news list https://www.house.mn.gov/members/profile/news/15630 (read; newsletters from 2025-2026 reviewed by title, four opened: nothing on the subject; the 2026-06-25 update only thanks the Secretary of State for a voter education event)",
+        "blocked: https://ballotpedia.org/Alex_Falconer",
+        "Wikipedia page https://en.wikipedia.org/wiki/Alex_Falconer_(American_politician) (nothing on the subject; lists only 2024 races, so 2026 ballot status not confirmed from it)",
+        "two news searches on name plus voter ID words (nothing tying him to the subject)",
+        "sponsor list: covered by bulk bill data",
+        "not reviewed: campaign site (none found)",
+        "not reviewed: 2026 election result or ballot listing (not found in searches)"
+      ],
+      "found": 0,
+      "at": "2026-12-03T23:40:11.520Z",
+      "by": "source-collector"
+    }
+  ]
 }

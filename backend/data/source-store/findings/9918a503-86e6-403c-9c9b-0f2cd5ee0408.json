@@ -560,5 +560,34 @@
       }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "no-ID voter fallback",
+        "mail-ballot ID",
+        "proof of citizenship to register or vote",
+        "SAVE Act",
+        "election integrity",
+        "non-citizen voting",
+        "voter-roll checks"
+      ],
+      "places": [
+        "On the Record (0 appearances, no meetings)",
+        "official House member page https://www.house.mn.gov/members/membersR.asp?id=Rep_Kari_Rehrauer (confirms Rep., District 35B; nothing on the subject)",
+        "official House legislative updates (10 newsletters read, e.g. https://www.house.mn.gov/members/profile/news/15640/41689): nothing on the subject",
+        "campaign site https://kariformn.com/ (home page only shows endorsements; nothing on the subject)",
+        "blocked: https://ballotpedia.org/Kari_Rehrauer (403)",
+        "iVoterGuide https://ivoterguide.com/candidate/71163/race/12176/election/1249 (lists the 2026 general race for District 35B; the photo-ID survey item is marked as not answered, so nothing to save)",
+        "web searches on name plus voter ID, proof of citizenship, election integrity: nothing naming her on the subject",
+        "sponsor list: covered by bulk bill data",
+        "House and Senate floor votes: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-03T23:45:39.895Z",
+      "by": "source-collector"
+    }
+  ]
 }

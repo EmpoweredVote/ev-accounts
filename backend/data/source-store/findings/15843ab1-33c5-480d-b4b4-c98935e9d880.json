@@ -1052,6 +1052,48 @@
           "sha256": "02e3dc440c28c7b2a2e545052844344f035695cf98363081e9b2f70462839239"
         }
       }
+    },
+    {
+      "id": "a7ea1a24dc685787adca1d2b2b05bb3bee4f0f8c9852ed37d0a1a39876c15806",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15314/39595",
+      "date": "2019-03-29",
+      "date_precision": "day",
+      "passage": "The problem here is that not everyone who can obtain a driver’s license is eligible to vote, which could result in people voting who aren’t eligible to do so.",
+      "note": "In her legislative update on the 2019 elections bill, she objects to automatic voter registration through driver's license applications because some license holders are not eligible voters.",
+      "subjects": [
+        "automatic voter registration",
+        "non-citizen voting"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:50:54.464Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b8e57cebc58b6a915a6a890eb3efbf42ebc5ce2c5fd850dd8ee7898702488644",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15314/39595",
+      "date": "2019-03-29",
+      "date_precision": "day",
+      "passage": "Ultimately, I believe this bill fails to promote the integrity and security of our elections. By weakening voting requirements, it also has the potential to lend itself to increased voter fraud and ineligible voters casting ballots.",
+      "note": "Closing view in the same update: she says the 2019 elections bill weakens voting requirements and could increase fraud and ineligible voting.",
+      "subjects": [
+        "election integrity laws in general",
+        "non-citizen voting"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:50:54.464Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -1081,6 +1123,32 @@
       ],
       "found": 6,
       "at": "2026-11-19T22:26:23.982Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "no-ID voter fallback",
+        "mail-ballot ID",
+        "proof of citizenship to register or vote",
+        "non-citizen voting",
+        "automatic voter registration",
+        "election integrity laws in general"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "official House member news page (about 80 legislative updates and releases; the 2015 to 2019 and later ones scanned for election words; the 2019 elections-bill update is the only one on the subject)",
+        "official House member page: sitting member for district 31B through January 2027; her office's post-session update says she is not seeking re-election, so she is not a 2026 candidate but is still a sitting official",
+        "blocked: https://ballotpedia.org/Peggy_Scott",
+        "web search (two searches, no voter ID statement of hers found; results pointed to a different legislator)",
+        "sponsor list: covered by bulk bill data",
+        "campaign site: none found",
+        "not reviewed: ontheissues.org and vote411 (leads only)"
+      ],
+      "found": 2,
+      "at": "2026-12-03T23:50:54.464Z",
       "by": "source-collector"
     }
   ]

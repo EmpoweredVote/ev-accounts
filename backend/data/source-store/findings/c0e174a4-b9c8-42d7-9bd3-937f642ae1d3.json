@@ -144,7 +144,82 @@
           "sha256": "e052544998642d885c2e26218b476bf1d4d2656cc26889252ac5601a57b3adc1"
         }
       }
+    },
+    {
+      "id": "3a4dc048183e5bfd559f8fcd31d45b52aefd62bc26c411314d4fe3db57ad383f",
+      "kind": "own-words",
+      "url": "https://www.ballotready.org/people/thomas-j-sexton",
+      "date": "2024",
+      "date_precision": "year",
+      "passage": "Institutionalize voter integrity by ensuring duly authorized citizens properly register to vote prior to the election, present a government issued photo identification to obtain a ballot, and receive a printed receipt upon casting their ballot using a voting machine. Voter drop boxes and other potential means of invalidating the election process must be eliminated.",
+      "note": "Candidate-profile issue statement written by Sexton on a voter-information site; date is approximate (profile undated, also lists the 2026 race). Calls for registration of authorized citizens, government photo ID to get a ballot, a printed receipt, and ending drop boxes.",
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID to obtain a ballot",
+        "voter registration eligibility",
+        "ballot drop boxes",
+        "election integrity"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:52:57.307Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "92170c5e55351f90fe60f463a05918781a16d1511ed825b43286c08ce9bfea76",
+      "kind": "own-words",
+      "url": "https://www.mnsenaterepublicans.com/wp-content/uploads/2026/03/2026-0304-SAVE-Act-Letter.pdf",
+      "date": "2026-02-27",
+      "date_precision": "day",
+      "passage": "By mandating verifiable proof of citizenship, it would strengthen electoral integrity, enhance public confidence, and help prevent fraud or any potential noncitizen participation through a uniform national standard.",
+      "note": "Jointly signed letter to the U.S. Senate majority leader urging passage of the SAVE Act; Sexton is one of the listed signers (Rep., House District 19B). Shared wording, not his alone.",
+      "subjects": [
+        "proof of citizenship to register",
+        "SAVE Act",
+        "non-citizen voting",
+        "election integrity"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:52:57.307Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID to obtain a ballot",
+        "drop boxes / mail ballot",
+        "proof of citizenship (SAVE Act)",
+        "voter registration eligibility",
+        "election integrity"
+      ],
+      "places": [
+        "On the Record (0 appearances, 0 candidate meetings)",
+        "official House member page https://www.house.mn.gov/members/profile/15645 (read; confirms Rep. Tom Sexton, District 19B)",
+        "House member news list https://www.house.mn.gov/members/profile/news/15645 (51 posts scanned for the subject words; nothing on the subject)",
+        "BallotReady candidate profile https://www.ballotready.org/people/thomas-j-sexton (lists him as a 2026 general-election candidate for 19B; has issue-stance text)",
+        "Legislative Reference Library member record https://www.lrl.mn.gov/legdb/fulldetail?id=15645 (term to January 2027)",
+        "blocked: https://ballotpedia.org/Tom_Sexton (bot check / error page)",
+        "news search on name plus subject words (found only the multi-legislator SAVE Act letter)",
+        "sponsor list: covered by bulk bill data",
+        "no separate campaign site found beyond the BallotReady-linked pages; not reviewed",
+        "web searches used: 3"
+      ],
+      "found": 2,
+      "at": "2026-12-03T23:52:57.307Z",
+      "by": "source-collector"
+    }
+  ]
 }

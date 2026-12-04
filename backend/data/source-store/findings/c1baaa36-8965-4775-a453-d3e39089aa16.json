@@ -431,7 +431,99 @@
           "sha256": "a436a795a0230d40eafaa3a1c7ff7a792a6878a3a7575253ae4f8c7c4716257f"
         }
       }
+    },
+    {
+      "id": "1803584a2c16569289937134ffb78734605ed0802a3cbde0a811cfa264b5010d",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15603/49392",
+      "date": "2024-04-10",
+      "date_precision": "day",
+      "passage": "“When you craft and approve a purely partisan bill and refuse to allow Republicans to improve the legislation, it’s easy to reach the conclusion that Democrats do not care about election integrity,” Jacob said.",
+      "note": "House news release on the 2024 elections policy bill. He objects to the bill and to a provision letting voters describe where they live on a registration form instead of giving an address; says it will not make elections safer.",
+      "subjects": [
+        "election integrity laws in general",
+        "voter registration address requirement"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:52:25.860Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5d12bb9d4b25eb5a11adff56886db8db7a6d11ae112a26c88412297599c90228",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15603/52226",
+      "date": "2026-07-17",
+      "date_precision": "day",
+      "passage": "Liquor store employees don’t let an 18-year-old buy a case of beer and tell him to come back and show his ID a month later. Why does our state continue to just shrug its shoulders and accept this nonsensical practice when it comes to handing a ballot to a challenged voter? Verify who you are and verify that you are legally able to cast a ballot in this state first and then – and only then – should your ballot be counted.",
+      "note": "Legislative update after a legislative auditor report on voter verification. He says a challenged voter's identity and eligibility should be verified before the ballot is counted, and criticises the roll upkeep for inactive voters.",
+      "subjects": [
+        "verifying identity and eligibility before a ballot counts",
+        "voter-roll checks",
+        "election-day registration verification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:52:25.860Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "be232001f19baceaf0873314e0586cd6f3b8644d562a783af185b64e0377b621",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15603/51686",
+      "date": "2026-03-05",
+      "date_precision": "day",
+      "passage": "This week, I signed a letter to Senate Majority Leader John Thune urging the United States Senate to take immediate action on the Safeguard American Voter Eligibility (SAVE) Act.",
+      "note": "Legislative update saying he signed a letter urging the U.S. Senate to act on the SAVE Act; he says it is needed to safeguard voter eligibility and combat fraud.",
+      "subjects": [
+        "proof of citizenship to register (SAVE Act)",
+        "non-citizen voting"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:52:25.860Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID to register or vote",
+        "proof of citizenship to register (SAVE Act)",
+        "provisional ballots / voters without ID",
+        "mail-ballot ID",
+        "voter-roll verification",
+        "non-citizen voting",
+        "election integrity laws in general"
+      ],
+      "places": [
+        "On the Record (0 meetings found for this person)",
+        "official House member page and news list (read; all 72 listed news items scanned for subject words, because the scan went past the 30-fetch allowance)",
+        "blocked: https://ballotpedia.org/Steven_Jacob",
+        "news search (KTTC stories confirm he won the Senate District 20 nomination in August 2026 and the November 2026 general election, so he is in scope)",
+        "web search for voter ID / SAVE Act / photo ID with his name (only the bills already on file turned up)",
+        "campaign site: not found by search, not reviewed",
+        "Minnesota Legislature bill pages and floor votes: sponsor list: covered by bulk bill data",
+        "debate or interview video: not reviewed, none found"
+      ],
+      "found": 3,
+      "at": "2026-12-03T23:52:25.860Z",
+      "by": "source-collector"
+    }
+  ]
 }

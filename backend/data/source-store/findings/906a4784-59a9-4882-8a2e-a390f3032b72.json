@@ -268,6 +268,49 @@
           "sha256": "d8a480ec210b819d283f3753da2b08a655f3fa6851d0748c7695df4e8828b9f9"
         }
       }
+    },
+    {
+      "id": "e2c396871d90b85903e19ba7f10514c4be82d59c19a3621ab0b343c8c92107df",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15541/47193",
+      "date": "2022-02-24",
+      "date_precision": "day",
+      "passage": "I personally am a sponsor of H.F. 1518, which brings provisional ballots to Minnesota to better ensure that it is easy to vote but hard to cheat in Minnesota's elections.",
+      "note": "In his own newsletter column he says he sponsors a bill to add provisional ballots, which are held for later checking of the voter's identity and eligibility.",
+      "subjects": [
+        "provisional ballots",
+        "what happens to a voter with no ID",
+        "election integrity laws"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:57:33.375Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c7e5cd40d03b45177c9453998ef7b536578faac6e3265c09902931fe9b6dfa23",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15541/47193",
+      "date": "2022-02-24",
+      "date_precision": "day",
+      "passage": "House Republicans have authored numerous bills to ensure just outcomes and public confidence in our elections process. Some proposals include requiring statewide voter ID and increasing penalties for voter fraud.",
+      "note": "In his own newsletter column he lists statewide voter ID among the House caucus election bills.",
+      "subjects": [
+        "voter ID at the polls",
+        "election integrity laws"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:57:33.375Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -295,6 +338,31 @@
       ],
       "found": 0,
       "at": "2026-11-19T22:27:59.870Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "provisional ballots",
+        "proof of citizenship to register",
+        "mail-ballot ID",
+        "voter-roll checks",
+        "election integrity laws"
+      ],
+      "places": [
+        "On the Record (0 appearances)",
+        "legislature member-page newsletter archive (read, one on-subject column from 2022)",
+        "sponsor list: covered by bulk bill data",
+        "blocked: https://ballotpedia.org/Jordan_Rasmusson (empty page, HTTP 202)",
+        "news search on name plus voter ID and voter-roll words (nothing in his own words found; a Hennepin voter-roll story was about a different legislator)",
+        "news search for SF 2304 hearing remarks: nothing on the subject",
+        "scope check: news reports say he was re-elected in Nov 2026 and chosen Senate minority leader; Ballotpedia unreachable",
+        "not reviewed: Senate member site and campaign site (no working page found)"
+      ],
+      "found": 2,
+      "at": "2026-12-03T23:57:33.375Z",
       "by": "source-collector"
     }
   ]

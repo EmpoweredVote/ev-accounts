@@ -594,5 +594,36 @@
       }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "no-ID voter fallback",
+        "mail-ballot ID",
+        "proof of citizenship to register or vote",
+        "election integrity",
+        "voter-roll checks",
+        "non-citizen voting"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "official House member page https://www.house.mn.gov/members/profile/15599 (confirms Rep. Bernie Perryman, District 14A, second term, in office)",
+        "official member news list https://www.house.mn.gov/members/profile/news/15599 (reviewed titles; opened 2026 session-start release and 2025 organizing release: nothing on the subject; other update titles are not about the subject)",
+        "https://www.house.mn.gov/members/profile/news/15599/52176 nothing on the subject",
+        "https://www.house.mn.gov/members/profile/news/15599/51574 nothing on the subject",
+        "https://www.house.mn.gov/members/profile/news/15599/50115 nothing on the subject",
+        "blocked: https://ballotpedia.org/Bernie_Perryman (403 / empty)",
+        "web search on name plus voter ID words: only the bill co-author listings already on file",
+        "web search on 2026 ballot status: no 2026 result found; member page shows her in office",
+        "campaign site: not reviewed (none found in search)",
+        "sponsor list: covered by bulk bill data",
+        "not reviewed: weekly 'Legislative update' releases other than those listed"
+      ],
+      "found": 0,
+      "at": "2026-12-03T23:40:48.831Z",
+      "by": "source-collector"
+    }
+  ]
 }

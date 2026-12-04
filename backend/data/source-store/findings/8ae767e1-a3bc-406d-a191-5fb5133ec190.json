@@ -1276,5 +1276,32 @@
       }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "proof of citizenship to register",
+        "SAVE Act",
+        "mail-ballot ID",
+        "election integrity"
+      ],
+      "places": [
+        "On the Record (0 appearances for this person)",
+        "official House member page https://www.house.mn.gov/members/profile/15444 (confirms Rep. Dave Pinto, District 64B; nothing on the subject)",
+        "official news page: March 18, 2025 legislative update https://www.house.mn.gov/members/profile/news/15444/40288 (nothing on the subject)",
+        "caucus statement on the SAVE Act https://www.house.mn.gov/members/profile/news/15548/41379 (issued by other members; does not name Pinto)",
+        "Feb 2026 election-committee letters https://www.house.mn.gov/members/profile/news/15548/40457 and https://www.house.mn.gov/members/profile/news/15552/40456 (do not name Pinto)",
+        "Ballotpedia https://ballotpedia.org/Dave_Pinto (page returned empty; treated as a gap, not nothing)",
+        "two web searches on his name plus the subject words (nothing by him on the subject)",
+        "2026 general-election ballot status not confirmed from a fetched page",
+        "sponsor list: covered by bulk bill data",
+        "not reviewed: campaign site (not located)"
+      ],
+      "found": 0,
+      "at": "2026-12-03T23:42:02.915Z",
+      "by": "source-collector"
+    }
+  ]
 }

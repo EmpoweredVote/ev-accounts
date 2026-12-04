@@ -638,7 +638,73 @@
           "sha256": "683adbf1016c8eb279e11f26cff6edf8de2d154204fd461ba4c70999320c56fc"
         }
       }
+    },
+    {
+      "id": "fd223bd0bc66838ed73b555ac825deca83ef0ac6b58ac6226cd531423ac057bf",
+      "kind": "record",
+      "url": "https://www.house.mn.gov/members/profile/news/15398/41208",
+      "date": "2026-02-11",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "Joint letter from House and Senate elections committee members to Minnesota's congressional delegation opposing S. 1383 (H.R. 7296)",
+      "note": "A caucus release lists her among the House elections committee members who sent a joint letter urging the state's congressional delegation to vote against the federal bill S. 1383 / H.R. 7296. The letter objects to its documentary proof of citizenship to register and its voter ID requirement. The passage is a letter excerpt quoted in the release; it is a group letter, not her individual statement.",
+      "subjects": [
+        "proof of citizenship to register",
+        "voter ID at the polls",
+        "federal SAVE Act"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:49:27.207Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "aad498076630b28a143d49d877c66a53c213bf657feaf8c69d3ad3b6028309fe",
+      "kind": "own-words",
+      "url": "https://www.pattyacomb.com",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Public education, reproductive freedom, safe communities, and even election integrity are constantly under attack.",
+      "note": "Campaign site statement that election integrity is under attack; no ID or citizenship-proof detail given. Page date not shown; year is approximate.",
+      "subjects": [
+        "election integrity"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:49:27.207Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "proof of citizenship to register (SAVE Act, S. 1383)",
+        "mail-ballot ID",
+        "election integrity"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "campaign site https://www.pattyacomb.com (read; one election-integrity line)",
+        "House member news page: joint elections-committee letter release, Feb 11 2026 (names her as a House Elections Finance and Government Operations Committee member)",
+        "blocked: https://ballotpedia.org/Patty_Acomb",
+        "news search on her name plus voter ID / proof of citizenship (nothing by her own words)",
+        "sponsor list: covered by bulk bill data",
+        "Revisor bill pages and journals skipped per brief"
+      ],
+      "found": 2,
+      "at": "2026-12-03T23:49:27.207Z",
+      "by": "source-collector"
+    }
+  ]
 }

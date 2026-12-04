@@ -553,6 +553,48 @@
           "sha256": "c8c5e69e23a444f0f3047ae24923c73c26a4b9a6a6037ac8c4b3b3f2442426c5"
         }
       }
+    },
+    {
+      "id": "a5bdd92a35ee9dade039a8cc12d4196adfd4d363341351684fdc89677a4854a8",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15499/34448",
+      "date": "2021-09-29",
+      "date_precision": "day",
+      "passage": "I held this town hall because this is a make or break moment for our democracy, and we needed to come together, debunk conspiracies, and defend our constitutional right to vote,",
+      "note": "Quote in a House member news release about a town hall with the Secretary of State on election misinformation. The release says he gave an overview of the Democracy for the People Act and criticizes new state laws as barriers to voting. It does not mention ID or citizenship proof.",
+      "subjects": [
+        "election integrity laws in general",
+        "voter suppression bills"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:42:00.661Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "22630632bb2775f5001b5052c71ca2e370b7a9b6b40be70f5a6803889007072e",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15499/36245",
+      "date": "2023-01-25",
+      "date_precision": "day",
+      "passage": "Whether it's for the soldiers serving our nation overseas, or the growing number of voters who have taken advantage of the benefits of an absentee ballot, it’s time to cut back on the paperwork and streamline this process for Minnesotans.",
+      "note": "Quote in a House member release on his HF 477, which lets voters choose to permanently receive an absentee ballot. Passed the elections committee 8-5. No mention of ID.",
+      "subjects": [
+        "mail-ballot request process",
+        "absentee ballot"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:42:00.661Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -578,6 +620,31 @@
       ],
       "found": 0,
       "at": "2026-11-19T22:31:29.551Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID",
+        "no-ID voter options",
+        "mail-ballot ID / absentee requests",
+        "proof of citizenship to register or vote",
+        "SAVE Act",
+        "election integrity / voter suppression claims"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "https://www.house.mn.gov/members/profile/15499 (official House page: sitting member, district 14B, elected 2018; news list checked)",
+        "official House news releases: 2021 town hall release, 2023 absentee-ballot bill release, 2025 session-start statement and 'honor the will of the voters' update (nothing on ID or citizenship in the latter two)",
+        "blocked: https://ballotpedia.org/Dan_Wolgamott",
+        "not reviewed: https://www.danwolgamott.com (loaded, page contents not read)",
+        "two web searches on name plus voter ID, proof of citizenship, SAVE Act: no statement on ID or citizenship found",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 2,
+      "at": "2026-12-03T23:42:00.661Z",
       "by": "source-collector"
     }
   ]

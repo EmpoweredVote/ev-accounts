@@ -492,6 +492,29 @@
           "sha256": "544972baa6036c5562942ce99f4d7bb9c7d3d420f9cad081c70e30600b0cb5e6"
         }
       }
+    },
+    {
+      "id": "03dfd79cbd586581b0011b2010ecfe46918533c0a31e398b80c995d216743e94",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15569/49529",
+      "date": "2024-04-12",
+      "date_precision": "day",
+      "passage": "Ensuring the integrity of our electoral process is paramount, and as such, I will continue to advocate for measures that protect every citizen's right to a fair and secure vote.",
+      "note": "From his House legislative update on the 2024 elections omnibus bill. He criticises the bill for allowing same-day registration with a general description of home instead of a recognized address and for not requiring provisional ballots, and says House amendments on absentee-ballot chain of custody were not adopted. No mention of photo ID or proof of citizenship.",
+      "subjects": [
+        "election integrity laws in general",
+        "provisional ballots",
+        "registration without a verified address",
+        "absentee ballot security"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:40:58.270Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -520,6 +543,33 @@
       ],
       "found": 7,
       "at": "2026-11-19T22:27:00.891Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "voter ID for people with no ID",
+        "mail or absentee ballot ID",
+        "proof of citizenship to register or vote (SAVE Act)",
+        "provisional ballots",
+        "registration without a verified address",
+        "election integrity laws in general",
+        "voter-roll checks"
+      ],
+      "places": [
+        "On the Record (0 meetings on file for this person)",
+        "official House member page and news list (https://www.house.mn.gov/members/profile/news/15569): read the 2024 elections-bill update; scanned 2025-2026 releases and updates, nothing on the subject",
+        "campaign site https://benbakebergmn.com (priorities, voting, bills pages): nothing on the subject; site is for the 2026 Senate District 54 race",
+        "sponsor list: covered by bulk bill data",
+        "Ballotpedia: page returned no readable text, treated as blocked: https://ballotpedia.org/Ben_Bakeberg",
+        "two web searches on name plus subject words: no further own-words found; two hits that looked relevant were pages by other members and were discarded",
+        "ballot status for the 2026 general election not confirmed from a fetched page (campaign site is titled as a Senate District 54 campaign)",
+        "not reviewed: debate or interview video, none found"
+      ],
+      "found": 1,
+      "at": "2026-12-03T23:40:58.270Z",
       "by": "source-collector"
     }
   ]

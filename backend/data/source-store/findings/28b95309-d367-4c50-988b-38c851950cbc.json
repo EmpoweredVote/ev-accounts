@@ -483,7 +483,55 @@
           "sha256": "790d08be8d630d9648289391e9374602773c72b39dd6e3865bbec949f0b38f2d"
         }
       }
+    },
+    {
+      "id": "f7d3e605697c4b41ea5893a56ef4db4e179e3ba3724536bd423ec59c6b0948d9",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15598/51576",
+      "date": "2026-02-17",
+      "date_precision": "day",
+      "passage": "“I also expect important discussions on election integrity and fairness in girls sports to happen.",
+      "note": "In his House release for the start of the 2026 session, he says he expects election integrity to be discussed. He names no specific policy.",
+      "subjects": [
+        "election integrity laws in general"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:44:35.995Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID to register",
+        "provisional ballots",
+        "proof of citizenship / SAVE Act",
+        "mail-ballot ID",
+        "election integrity",
+        "non-citizen voting",
+        "voter-roll checks"
+      ],
+      "places": [
+        "On the Record (0 appearances found)",
+        "official House member news page https://www.house.mn.gov/members/profile/news/15598 (confirms Rep. Jeff Dotseth, District 11A; read the list and the 2025 and 2026 legislative updates and session releases, one release names election integrity as a coming topic)",
+        "sponsor list: covered by bulk bill data",
+        "blocked: https://ballotpedia.org/Jeff_Dotseth (403)",
+        "campaign site: not reviewed: https://www.dotsethforhouse.com (did not load)",
+        "web searches on his name with voter ID, SAVE Act and provisional ballots: found only the bill sponsor lists already on file; no page with his own words on the subject",
+        "his 2025 legislative updates (Jan to May) and 2026 updates (Apr to May): nothing on the subject",
+        "his May 2026 anti-fraud release: about state program fraud, not voting, not saved"
+      ],
+      "found": 1,
+      "at": "2026-12-03T23:44:35.995Z",
+      "by": "source-collector"
+    }
+  ]
 }

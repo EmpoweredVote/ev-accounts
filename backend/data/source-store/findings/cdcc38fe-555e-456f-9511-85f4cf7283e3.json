@@ -769,7 +769,75 @@
           "sha256": "bc8b418d9d38b97bcf5a1543aa71c9abd6d581828198cef4a4ac012273ba4674"
         }
       }
+    },
+    {
+      "id": "ba358c36a47b3d40581ea6db2e6bd27cbabbc8e5bee0f5b4976b5b50887eb7e9",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15523/40292",
+      "date": "2025-03-19",
+      "date_precision": "day",
+      "passage": "Minnesota has an exemplary, accessible elections system, and we need to keep it that way. This bill will provide needed clarity so voters can continue to have high confidence that their vote is counted - whether they choose to vote in-person, early, or absentee.",
+      "note": "Statement in his name on HF 2474, about how absentee ballots are handled after the 2024 Scott County problem; says nothing on ID or citizenship.",
+      "subjects": [
+        "absentee ballot handling (related)",
+        "election integrity (related)"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:41:12.301Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "633242505f34a82ebb24bf34d984ab306add3518dbe31f6302d64d22e379c007",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15523/40545",
+      "date": "2025-05-01",
+      "date_precision": "day",
+      "passage": "Every voter should have 100% confidence their absentee ballot is counted,",
+      "note": "Statement in his name after the House passed the State Government and Elections budget bill containing his absentee and early voting provisions; about counting absentee ballots, not ID.",
+      "subjects": [
+        "absentee ballot handling (related)",
+        "election integrity (related)"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:41:12.301Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "voters with no ID",
+        "mail-ballot ID",
+        "proof of citizenship to register",
+        "SAVE Act",
+        "absentee ballot handling (related)",
+        "election integrity (related)"
+      ],
+      "places": [
+        "On the Record (0 appearances, nothing on the subject)",
+        "official House member page https://www.house.mn.gov/members/Profile/15523 (confirms Rep. Brad Tabke, District 54A)",
+        "official House news list https://www.house.mn.gov/members/profile/news/15523 (read; 2025 elections items saved; 2026 updates on fraud and other topics read, nothing on the subject)",
+        "campaign site: not reviewed, not found",
+        "blocked: https://ballotpedia.org/Brad_Tabke (empty page)",
+        "web search on name plus voter ID, proof of citizenship, SAVE Act: nothing by him on ID or citizenship",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 2,
+      "at": "2026-12-03T23:41:12.301Z",
+      "by": "source-collector"
+    }
+  ]
 }

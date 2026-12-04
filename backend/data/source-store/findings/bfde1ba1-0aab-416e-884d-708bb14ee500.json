@@ -572,7 +572,54 @@
           "sha256": "33cc0e431841e354ed0342162b8282cf338bcd118218c4397e6c9d39cf8999f3"
         }
       }
+    },
+    {
+      "id": "0f438379f4b00159ac84f3efe17b24414ad07b5de4d475d7894ac63c698eb6d0",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/Profile/News/15398/41208",
+      "date": "2026-02-11",
+      "date_precision": "day",
+      "passage": "S. 1383’s requirement that voters provide documentary proof of citizenship each time they register to vote would silence Minnesotan voices in every community across the state.",
+      "note": "Excerpt of a joint letter to Minnesota's congressional delegation, released by the Senate elections committee members including Chair Jim Carlson and House elections committee members. It urges a vote against S. 1383 (H.R. 7296), and also criticizes the bill's voter ID requirement and recalls the 2012 rejection of a voter ID amendment. A group statement, not Carlson alone.",
+      "subjects": [
+        "proof of citizenship to register",
+        "SAVE Act / S. 1383",
+        "voter ID at the polls"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:56:50.270Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "proof of citizenship to register (SAVE Act / S. 1383)",
+        "mail-ballot ID",
+        "election administration bills"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "status: sitting state senator, chairs the Senate elections committee; announced in October 2025 he will not seek re-election in 2026, so his term ends January 2027",
+        "Senate member page https://www.senate.mn/members/member_bio.html?mem_id=1215 (fetched; nothing on the subject)",
+        "Ballotpedia https://ballotpedia.org/Jim_Carlson (fetched; nothing on the subject)",
+        "sponsor list: covered by bulk bill data",
+        "House and Senate joint committee-members press release of 2026-02-11 (on subject, saved)",
+        "SF 3096 (2025) elections bill text and committee report: nothing on ID or citizenship",
+        "web news search on name plus voter ID and citizenship: nothing else by him",
+        "no personal campaign site found; not reviewed"
+      ],
+      "found": 1,
+      "at": "2026-12-03T23:56:50.270Z",
+      "by": "source-collector"
+    }
+  ]
 }

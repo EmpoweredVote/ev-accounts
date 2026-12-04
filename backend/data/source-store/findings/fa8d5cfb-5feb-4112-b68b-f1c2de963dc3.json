@@ -412,6 +412,29 @@
           "sha256": "fd9cc45bc6bf249490f8e2a2a92ff5632a6998096ee6fb92d1a04ac055225519"
         }
       }
+    },
+    {
+      "id": "732339e694f4f7f1c7e7d2dc71ad3ba6103433d2b3b4899776c8d5194b5d2b58",
+      "kind": "own-words",
+      "url": "https://www.mnsenaterepublicans.com/wp-content/uploads/2026/03/2026-0304-SAVE-Act-Letter.pdf",
+      "date": "2026-02-27",
+      "date_precision": "day",
+      "passage": "The SAVE Act addresses a fundamental democratic principle: only eligible U.S. citizens should vote in our elections. By mandating verifiable proof of citizenship, it would strengthen electoral integrity, enhance public confidence, and help prevent fraud or any potential noncitizen participation through a uniform national standard.",
+      "note": "Joint letter to the U.S. Senate Majority Leader from Minnesota legislators urging passage of the federal SAVE Act; he is one of the listed signers (Senate District 54). Words are the group's, issued over his signature.",
+      "subjects": [
+        "proof of citizenship to register",
+        "SAVE Act",
+        "non-citizen voting",
+        "election integrity laws"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:55:49.446Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -439,6 +462,34 @@
       ],
       "found": 0,
       "at": "2026-11-19T22:30:07.199Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "voters with no ID",
+        "mail-ballot ID",
+        "proof of citizenship to register (SAVE Act)",
+        "voter-roll checks",
+        "non-citizen voting",
+        "election integrity laws"
+      ],
+      "places": [
+        "in scope: sitting state senator for District 54 and the 2026 general-election nominee for the 2nd Congressional District (MPR News interview, https://www.mprnews.org/story/2026/08/12/republican-eric-pratt-advances-in-competitive-2nd-congressional-district-race); read, nothing on the subject in his answers",
+        "On the Record (0 meetings)",
+        "the Senate caucus site (https://www.mnsenaterepublicans.com): fetched a release and a site search; one joint letter signed by him found",
+        "the Senate member page https://www.senate.mn/members/member_bio.html?mem_id=1247: fetched, nothing on the subject",
+        "blocked: https://ballotpedia.org/Eric_Pratt (403)",
+        "blocked: https://www.yahoo.com/news/republican-sen-eric-pratt-launches-182011326.html (429)",
+        "campaign site: https://www.ericprattmn.com returned 404; a web search did not find a campaign issues page, not reviewed",
+        "web searches on his name with voter ID, SAVE Act, proof of citizenship, election integrity: no remarks of his own on the subject beyond the letter",
+        "a 2023 caucus release on the driver's-license bill (https://www.mnsenaterepublicans.com/?p=37900): his quote is about licensing and safety, not voting; not saved",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 1,
+      "at": "2026-12-03T23:55:49.446Z",
       "by": "source-collector"
     }
   ]

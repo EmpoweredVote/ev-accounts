@@ -849,7 +849,57 @@
           "sha256": "02e3dc440c28c7b2a2e545052844344f035695cf98363081e9b2f70462839239"
         }
       }
+    },
+    {
+      "id": "7ba53115e9eb705dd8bbe14eb6fbc7dcee917cf3ffaa1143dff856af7d4bf63b",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15538/49397",
+      "date": "2024-04-12",
+      "date_precision": "day",
+      "passage": "This bill solves nothing. It does not secure our elections. Our goal should be to make it easy to vote and difficult to cheat. That’s not going to happen here as this legislation is only going to cause more problems.",
+      "note": "In his official legislative update he comments on the House majority's 2024 elections bill, which passed with no votes from his caucus. He objects to a provision letting voters describe where they live instead of giving an address on a registration form, and to unfunded mandates on local election officials. Does not mention ID or citizenship proof.",
+      "subjects": [
+        "election integrity laws in general",
+        "voter registration address rules"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:45:20.250Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID to register",
+        "mail-ballot ID",
+        "proof of citizenship to register",
+        "SAVE Act",
+        "election integrity laws",
+        "voter registration address rules",
+        "non-citizen voting"
+      ],
+      "places": [
+        "status: still sitting; the House member page (https://www.house.mn.gov/members/profile/15538) names John Burkel, District 1A, with a news item dated 2026-12-03",
+        "On the Record (0 meetings)",
+        "official House member page and its news list (67 items); read the 2024-04-12 update and about 12 others from 2021 to 2026, only the 2024-04-12 update touches the subject",
+        "sponsor list: covered by bulk bill data",
+        "Revisor's bill pages and journals: skipped as instructed",
+        "blocked: https://ballotpedia.org/John_Burkel (returned an empty page)",
+        "two web searches on name plus voter ID, photo ID, proof of citizenship: only bill sponsor listings already on file, nothing in his own words",
+        "campaign site: no separate campaign site located; nothing on the subject",
+        "not reviewed: the 2025 and 2026 session updates not opened one by one (about 50 items)"
+      ],
+      "found": 1,
+      "at": "2026-12-03T23:45:20.250Z",
+      "by": "source-collector"
+    }
+  ]
 }

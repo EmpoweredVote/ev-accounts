@@ -459,7 +459,122 @@
           "sha256": "790d08be8d630d9648289391e9374602773c72b39dd6e3865bbec949f0b38f2d"
         }
       }
+    },
+    {
+      "id": "c64fbef8ae2c633ff2a364093bd373ce4ee741c4cd0df501745ab92de718152e",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15604/49390",
+      "date": "2024-04-10",
+      "date_precision": "day",
+      "passage": "“The argument can be made that this bill actually makes it easier for people to vote illegally, and that billionaires can spend money in Minnesota to influence our elections,” Fogelman said.",
+      "note": "Release issued in her name about the House's April 8, 2024 elections policy bill. She says the bill makes illegal voting easier.",
+      "subjects": [
+        "election integrity laws in general",
+        "voter registration address requirement"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:47:31.244Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "713426b80931fa6b7bd90876acd62bb5916472c94df2b7f817ea42a629911caf",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15604/49390",
+      "date": "2024-04-10",
+      "date_precision": "day",
+      "passage": "“We had amendments to implement chain of custody, prevent the mass mailing of ballots, make Election Day a holiday, or allow for provisional ballots, and all were opposed. There’s nothing here to address any concerns citizens have been voicing across the state regarding keeping our elections safe and secure. This bill hurts Minnesotans.”",
+      "note": "Quoted in her House release. She lists rejected amendments, including one to allow provisional ballots and one to prevent mass mailing of ballots.",
+      "subjects": [
+        "provisional ballots",
+        "mail ballots",
+        "election integrity laws in general"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:47:31.244Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "1509fec227837b73abf6837bcf3171b0dfd9f5ce3bd213d052df7c57da3eb7ca",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15604/51598",
+      "date": "2026-02-20",
+      "date_precision": "day",
+      "passage": "Expect to hear more about election integrity this session and to see some scrutiny of the way the Secretary of State’s Office is handling, or in this case not handling, the clean up of the state’s voter rolls.",
+      "note": "Her legislative update citing Hennepin County voter-roll data (missing data, challenged voters, duplicate entries) and saying she expects scrutiny of voter-roll cleanup in the 2026 session.",
+      "subjects": [
+        "voter-roll checks",
+        "election integrity laws in general"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:47:31.244Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "872cd85234942b8544b123c47eb7f68194ea8647dedba1eb3bbedb470c24fb7b",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15604/51598",
+      "date": "2026-02-20",
+      "date_precision": "day",
+      "passage": "To me, it’s a big leap of faith to believe that our elections system is squeaky clean when criminals have found numerous ways to steal from the state’s coffers.",
+      "note": "Same update. She links her doubts about election-system security to the state's fraud problem.",
+      "subjects": [
+        "election integrity laws in general",
+        "voter-roll checks"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:47:31.244Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID",
+        "mail-ballot ID",
+        "proof of citizenship to register",
+        "voter-roll checks",
+        "election integrity laws in general",
+        "provisional ballots",
+        "non-citizen voting"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "the member's House profile page https://www.house.mn.gov/members/profile/15604 (confirms sitting Representative, District 21B)",
+        "the member's House news list and four of her legislative updates (2024, 2025, 2026), two on election integrity",
+        "campaign site https://www.marjfogelman.com (page returned empty)",
+        "blocked: https://ballotpedia.org/Marj_Fogelman",
+        "campaign site https://www.fogelmanforhouse.com (no connection)",
+        "two web searches on her name plus voter ID, photo ID and proof of citizenship words: nothing on photo ID or citizenship proof in her own words",
+        "sponsor list: covered by bulk bill data",
+        "House and Senate floor votes: covered by bulk bill data",
+        "not reviewed: her remaining 2026 legislative updates (4/30, 5/7, 5/22, 6/12/2026) and the 12/3/2026 release"
+      ],
+      "found": 4,
+      "at": "2026-12-03T23:47:31.244Z",
+      "by": "source-collector"
+    }
+  ]
 }

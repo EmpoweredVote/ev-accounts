@@ -694,6 +694,27 @@
           "sha256": "02e3dc440c28c7b2a2e545052844344f035695cf98363081e9b2f70462839239"
         }
       }
+    },
+    {
+      "id": "42c68815293c36224fa20dd7f3e22eab4456a66e0a07615b3de1d5b865d430c1",
+      "kind": "own-words",
+      "url": "https://www.kaxe.org/2026-09-28/governor-demuth-klobuchar-young-mn-2026-election-guide",
+      "date": "2026-09-28",
+      "date_precision": "day",
+      "passage": "I will also ensure we finally pass voter ID to help protect the integrity of our elections.",
+      "note": "Her written answer to the question 'Why should voters elect you?' in a 2026 governor's-race voter guide (public radio questionnaire republished by KAXE). She says she would work to see voter ID passed, framing it as protecting election integrity. No detail on document types, fallback for voters without ID, or mail ballots.",
+      "subjects": [
+        "voter ID at the polls",
+        "election integrity"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:48:39.114Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -725,6 +746,31 @@
       ],
       "found": 4,
       "at": "2026-11-19T22:31:15.891Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "proof of citizenship to register or vote",
+        "mail and absentee ballot ID",
+        "election integrity",
+        "non-citizen voting"
+      ],
+      "places": [
+        "in scope: won the August 2026 primary for governor and was on the November 2026 ballot (news reports)",
+        "On the Record (0 meetings)",
+        "blocked: https://lisademuth.com (no response from the campaign site)",
+        "blocked: https://ballotpedia.org/Lisa_Demuth (403)",
+        "House member page and House caucus bulletins (swearing-in as Speaker, priorities list): nothing on the subject beyond a general fraud priority",
+        "2026 public radio voter guide, as republished by KAXE (own candidate answer)",
+        "smarter.vote profile (lead only, not cited)",
+        "news searches on her name plus voter ID, photo ID, citizenship, election integrity: no further quotes found",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 1,
+      "at": "2026-12-03T23:48:39.114Z",
       "by": "source-collector"
     }
   ]

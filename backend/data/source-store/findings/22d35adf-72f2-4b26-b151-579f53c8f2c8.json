@@ -601,7 +601,54 @@
           "sha256": "cf0adb01a3181535afff4d5d6f4739409892df0c0f6034ace87b19c92e6367fa"
         }
       }
+    },
+    {
+      "id": "8f5be2de50813b75e0176707675fc50fbe0718e5bc2d9a7e1e1948a0e26cc661",
+      "kind": "own-words",
+      "url": "https://alphanews.org/?p=24432",
+      "date": "2021-05-03",
+      "date_precision": "day",
+      "passage": "Sen. Scott Dibble, DFL-Minneapolis, said Monday that voter ID laws have proven “time and time again” to “deprive voters of their rights.”",
+      "note": "News story from Alpha News (published 2021-05-04) on the Senate floor debate over SF 173; it paraphrases him and directly quotes only the phrases 'time and time again' and 'deprive voters of their rights'. Not a full direct quote of a sentence by him.",
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID requirement"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:54:45.593Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID",
+        "proof of citizenship",
+        "mail-ballot ID",
+        "election integrity"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "campaign site https://www.scottdibble.com/ and https://www.scottdibble.com/meet-scott (read; nothing on the subject)",
+        "blocked: https://ballotpedia.org/Scott_Dibble (403)",
+        "web search: confirmed running for re-election in 2026, Senate District 61 (BallotReady listing, search result only)",
+        "news search on name plus voter ID words: one news story quoting him (2021)",
+        "https://www.mprnews.org/story/2021/05/03/senate-republicans-pass-voter-id-bill (nothing quoting him)",
+        "https://www.mprnews.org/story/2011/03/16/senate-should-students-need-photo-ids-to-vote (nothing quoting him)",
+        "https://www.mprnews.org/story/2011/04/28/voter-id-bill (nothing quoting him)",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 1,
+      "at": "2026-12-03T23:54:45.593Z",
+      "by": "source-collector"
+    }
+  ]
 }

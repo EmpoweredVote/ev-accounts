@@ -918,7 +918,75 @@
           "sha256": "9bb74a9d356bba6fc41bae9b1abe24561fae2400c63ae36baebc6d60ce521932"
         }
       }
+    },
+    {
+      "id": "e89491e4d2f3e7623946dad56bd0c8f1afad6a5d12e26a899ede2ba6d751cbf8",
+      "kind": "own-words",
+      "url": "https://patch.com/minnesota/hopkins/latz-gop-voter-id-proposals-targeted-at-dfl-voters",
+      "date": "2012-02-03",
+      "date_precision": "day",
+      "passage": "There are almost zero instances of someone trying to impersonate another voter—almost zero,",
+      "note": "Direct quote of Latz in a local news story (Patch) on the photo-ID constitutional amendment hearing; he says in-person impersonation is almost nonexistent. The story also paraphrases him as seeing no problem with current voting procedures and saying photo ID creates obstacles for seniors, students, military and the poor.",
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID constitutional amendment",
+        "voter fraud claims"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:59:32.739Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ecfad341a91e10795d5cf1a654726f6061646989e22f383c09c7357e3b12a722",
+      "kind": "own-words",
+      "url": "https://patch.com/minnesota/hopkins/latz-gop-voter-id-proposals-targeted-at-dfl-voters",
+      "date": "2012-02-03",
+      "date_precision": "day",
+      "passage": "I think that’s obnoxious what they’re trying to do with this and other amendment,",
+      "note": "Direct quote of Latz in the same Patch story, criticising the use of a constitutional amendment (bypassing the governor's veto of the earlier photo-ID bill) to put voter ID before voters.",
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID constitutional amendment"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:59:32.739Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID constitutional amendment",
+        "voter fraud claims",
+        "proof of citizenship to register",
+        "SAVE Act",
+        "mail-ballot ID"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "campaign site https://ronlatz.org/ (confirms 2026 Senate race, SD46; nothing on the subject)",
+        "campaign site policy page https://ronlatz.org/policy (nothing on the subject)",
+        "official Senate member page https://www.senate.mn/members/member_bio.html?mem_id=1115 (bio only, nothing on the subject)",
+        "blocked: https://ballotpedia.org/Ron_Latz (403)",
+        "news search on name plus voter ID / SAVE Act / proof of citizenship (one 2012 news story found; nothing recent)",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 2,
+      "at": "2026-12-03T23:59:32.739Z",
+      "by": "source-collector"
+    }
+  ]
 }

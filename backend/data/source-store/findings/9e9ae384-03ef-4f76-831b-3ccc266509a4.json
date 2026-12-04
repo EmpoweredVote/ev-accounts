@@ -996,5 +996,31 @@
       }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID",
+        "no-ID voter fallback",
+        "ID with mail or absentee ballot",
+        "proof of citizenship to register or vote",
+        "SAVE Act",
+        "election integrity in general"
+      ],
+      "places": [
+        "On the Record (0 appearances for this person)",
+        "official House member page https://www.house.mn.gov/members/profile/15529 (read: 61B, fifth term, floor leader; no 2026 ballot status stated, treated as sitting member)",
+        "official House member news list https://www.house.mn.gov/members/profile/news/15529 (read; three letters/releases on election results and the 2025 House power dispute checked, nothing on ID or citizenship proof)",
+        "blocked: https://ballotpedia.org/Jamie_Long (403)",
+        "web search on name plus voter ID, photo ID, SAVE Act, absentee, proof of citizenship: nothing by this person on the subject",
+        "sponsor list: covered by bulk bill data",
+        "not reviewed: https://www.house.mn.gov/members/profile/15B (HTTP 500)"
+      ],
+      "found": 0,
+      "at": "2026-12-03T23:43:53.248Z",
+      "by": "source-collector"
+    }
+  ]
 }

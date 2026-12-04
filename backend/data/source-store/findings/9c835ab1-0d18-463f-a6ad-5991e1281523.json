@@ -971,7 +971,97 @@
           "sha256": "9f87379ea101a51682ef5807a5fbfd1423ecde8f430dc24d1d342d25bc1063b0"
         }
       }
+    },
+    {
+      "id": "11129018d64e7c2d797a923fe450db30ca4e72490272f76e21e7158b52ae90e7",
+      "kind": "own-words",
+      "url": "https://www.mnsenaterepublicans.com/gruenhagen-automatic-voter-registration-opens-door-to-fraud/",
+      "date": "2024-06-27",
+      "date_precision": "day",
+      "passage": "Here's the problem: If illegal immigrants can obtain driver's licenses, and anyone getting a driver's license is automatically registered to vote, we've created a system that could register those illegal immigrants to vote.",
+      "note": "Newsletter on his official caucus page. He says automatic voter registration at driver's license issuance, combined with licenses for people here illegally, could register non-citizens, and calls for election integrity safeguards.",
+      "subjects": [
+        "non-citizen voting",
+        "voter registration safeguards",
+        "election integrity"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:56:13.528Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d76e6708882b2902dbd82882299b42ea471a821846ca46bcb3be4d39ef7b9b8e",
+      "kind": "own-words",
+      "url": "https://www.mnsenaterepublicans.com/gruenhagen-minnesota-democrats-prioritize-illegal-immigrants/",
+      "date": "2024-01-16",
+      "date_precision": "day",
+      "passage": "For example, same day voter registration policies allow people to register to vote on the day of an election using a driver's license to verify a potential voter's home address. Those ballots will be accepted without confirming that potential voter is even eligible.",
+      "note": "Newsletter on his official caucus page. He says same-day registration with a driver's license lets ballots be accepted without checking eligibility.",
+      "subjects": [
+        "non-citizen voting",
+        "voter registration safeguards",
+        "proof of identity to register"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:56:13.528Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4e8f2ecfa512b42bfa585709260b4d1e8611919441c755982b7f18c4a9f0ab0c",
+      "kind": "own-words",
+      "url": "https://www.mnsenaterepublicans.com/gruenhagen-voter-fraud-explained/",
+      "date": "2023-10-13",
+      "date_precision": "day",
+      "passage": "He calls them completely unreliable and notes that when you mail out a ballot to everyone, you have no idea who is mailing them back because there is no verification process.",
+      "note": "Newsletter on his official caucus page summarising a Texas attorney general's TV interview, which he recommends watching. He also writes that voter fraud does happen and is a fact.",
+      "subjects": [
+        "mail-ballot verification",
+        "election integrity"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:56:13.528Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID",
+        "mail-ballot verification",
+        "proof of citizenship to register",
+        "non-citizen voting",
+        "voter registration safeguards",
+        "election integrity"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "the Senate caucus member page and his newsletter posts (https://www.mnsenaterepublicans.com/glenn-gruenhagen), searched for voter ID, photo ID, election integrity, citizenship",
+        "sponsor list: covered by bulk bill data",
+        "blocked: https://ballotpedia.org/Glenn_Gruenhagen (403)",
+        "one news search on name plus subject words: only his own newsletter turned up",
+        "no campaign site, floor-remark transcript or questionnaire found in the search allowance; not reviewed: https://ivoterguide.com/voter-guide/eleck/1498"
+      ],
+      "found": 3,
+      "at": "2026-12-03T23:56:13.528Z",
+      "by": "source-collector"
+    }
+  ]
 }

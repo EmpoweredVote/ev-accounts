@@ -585,6 +585,33 @@
       "found": 5,
       "at": "2026-11-19T22:28:02.666Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "no-ID voter fallbacks",
+        "mail-ballot ID",
+        "proof of citizenship to register or vote",
+        "voter-roll checks",
+        "non-citizen voting",
+        "election integrity laws"
+      ],
+      "places": [
+        "On the Record (0 appearances, 0 meetings)",
+        "official House member page https://www.house.mn.gov/members/members.asp?leg_id=15570 (confirms Rep. Jeff Witte, District 57B)",
+        "official House news list https://www.house.mn.gov/members/profile/news/15570 (all listed updates and releases fetched and searched for the subject words: nothing on the subject)",
+        "https://www.ballotready.org/people/jeff-witte (confirms 2026 general-election candidacy for 57B; August 2026 primary also listed)",
+        "campaign site: no separate campaign site found in search results; not reviewed",
+        "blocked: https://ballotpedia.org/Jeff_Witte_(Minnesota)",
+        "web news search on name plus voter ID words: nothing on the subject",
+        "sponsor list: covered by bulk bill data",
+        "https://www.billsponsor.com/politicians/9208/jeff-witte: nothing on the subject"
+      ],
+      "found": 0,
+      "at": "2026-12-03T23:44:23.007Z",
+      "by": "source-collector"
     }
   ]
 }

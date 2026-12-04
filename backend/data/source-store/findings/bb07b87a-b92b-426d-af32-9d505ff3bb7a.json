@@ -665,5 +665,29 @@
       }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "no-ID voter fallback",
+        "mail-ballot ID",
+        "proof of citizenship to register or vote",
+        "election integrity laws in general"
+      ],
+      "places": [
+        "In scope: Legislative Reference Library page shows Senate District 39 term to 2027 and a new term listed as elected 11/3/2026; a public radio story after the election says she kept the seat",
+        "On the Record (0 meetings)",
+        "blocked: https://www.mnsenate.gov/members/member_bio.html?mem_id=1360&leg_id=94 (404, wrong member id); official Senate member page not read (search page returned empty content)",
+        "not reviewed: official campaign site (none found)",
+        "blocked: https://ballotpedia.org/Mary_Kunesh-Podein (empty page)",
+        "web search on her name plus voter ID / proof of citizenship / election integrity / floor remarks: no statement by her found (4 searches)",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-03T23:58:32.462Z",
+      "by": "source-collector"
+    }
+  ]
 }

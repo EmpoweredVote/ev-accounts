@@ -440,6 +440,113 @@
           "sha256": "790d08be8d630d9648289391e9374602773c72b39dd6e3865bbec949f0b38f2d"
         }
       }
+    },
+    {
+      "id": "15925757a9c928840527eaf007a330130c125c9bff7a9e1442a4f804bb528e60",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15404/47852",
+      "date": "2022-05-17",
+      "date_precision": "day",
+      "passage": "“With the magnitude and importance of elections, requiring an ID only makes sense,” Kresha said. “This amendment would allow us to provide free IDs to people.”",
+      "note": "Member's release on his floor amendment A-31 to HF4293 that would require a photo ID to vote, with free IDs provided; ruled not germane.",
+      "subjects": [
+        "voter ID at the polls",
+        "free state ID"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:50:38.048Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b60ee8cfb797c180c14444b7675612ba6e8ae3ca9cf69db30fb655fc4008233a",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15404/47852",
+      "date": "2022-05-17",
+      "date_precision": "day",
+      "passage": "“Our free elections are the pinnacle of freedom in our society. It is a sacred privilege,” Kresha said.",
+      "note": "Same release; his reason for the photo ID amendment.",
+      "subjects": [
+        "voter ID at the polls",
+        "election integrity"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:50:38.048Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ad266c5c46c565ffb5d06788bde5580b2afd249150c85646b11ac8f5daf480cd",
+      "kind": "record",
+      "url": "https://www.house.mn.gov/members/profile/news/15404/47852",
+      "date": "2022-05-17",
+      "date_precision": "day",
+      "instrument_id": "MN-HF-4293-2022",
+      "act": "other",
+      "motion": "Amendment A-31 to HF4293 requiring photo ID to vote, offered on House floor; ruled not germane",
+      "note": "He offered a floor amendment to the State Government Finance bill requiring photo ID to vote; the amendment was ruled not germane.",
+      "subjects": [
+        "voter ID at the polls"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:50:38.048Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9b6b37f66cc4d70ae8b4f1a943a7c957d6333725775dd4e4cdc42b39c3415641",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15404/47613",
+      "date": "2022-04-21",
+      "date_precision": "day",
+      "passage": "“We have seen what happens when voter security is not preserved,” Kresha said. “It is time we secure one of the most important rights we have as Americans and ensure our ballots are counted correctly and with integrity.”",
+      "note": "Member's release on co-authoring HF 4790, which would require identification to cast a ballot and allow day-of registration with ID plus proof of residency.",
+      "subjects": [
+        "voter ID at the polls",
+        "ID to register"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:50:38.048Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ee56f013b5c358f1b0cf9072bb38546966af3decf3284449b15c53c6202c98ac",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15404/49869",
+      "date": "2024-10-10",
+      "date_precision": "day",
+      "passage": "“With decreasing trust in our elections system this is the right move to rebuild Minnesotans’ confidence in our free and fair elections,” said Rep. Kresha.",
+      "note": "Member's release announcing a bill limiting ballot transport to certified election officers or the Secretary of State, who must prove US citizenship; follows an Edina ballot-handling incident.",
+      "subjects": [
+        "ballot transport security",
+        "election integrity",
+        "citizenship of ballot couriers"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:50:38.048Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -465,6 +572,31 @@
       ],
       "found": 0,
       "at": "2026-11-19T22:29:51.130Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "free state ID",
+        "ID to register / same-day registration",
+        "ballot transport and citizenship",
+        "election integrity",
+        "proof of citizenship",
+        "mail-ballot ID"
+      ],
+      "places": [
+        "On the Record (0 appearances)",
+        "official House member page and news releases (house.mn.gov)",
+        "one web search on name plus voter ID words",
+        "blocked: https://ballotpedia.org/Ron_Kresha",
+        "sponsor list: covered by bulk bill data",
+        "campaign site: not reviewed, none found in search results",
+        "nothing on the subject found for SAVE Act or mail-ballot ID"
+      ],
+      "found": 5,
+      "at": "2026-12-03T23:50:38.048Z",
       "by": "source-collector"
     }
   ]

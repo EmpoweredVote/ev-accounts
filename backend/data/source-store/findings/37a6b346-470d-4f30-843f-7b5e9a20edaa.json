@@ -568,7 +568,139 @@
           "sha256": "790d08be8d630d9648289391e9374602773c72b39dd6e3865bbec949f0b38f2d"
         }
       }
+    },
+    {
+      "id": "3333e1c30db97d306e224a9eaa4a0b4ceddec7276e30d14bc2106771393f5fbd",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15607/48174",
+      "date": "2023-02-03",
+      "date_precision": "day",
+      "passage": "First, this bill threatens to undermine election integrity by failing to include “not for voting purposes” language on the new license. This could create scores of potential new, and illegal, voters with an estimated 81,000 undocumented immigrants would be eligible for this driver’s license.",
+      "note": "Legislative update from Hudson on H.F. 4 (driver's license regardless of immigration status): he objects that the license lacks a 'not for voting purposes' indicator.",
+      "subjects": [
+        "non-citizen voting",
+        "driver's license not-for-voting indicator",
+        "election integrity"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:52:34.977Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "94c3490190c28e6cb238fdd023cf5042865287b6dd47a667a4dc2fb17e607340",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15607/48174",
+      "date": "2023-02-03",
+      "date_precision": "day",
+      "passage": "That bill, H.F. 3, expands absentee balloting without including proper safeguards. It may be clear to whom the state is mailing an absentee ballot, but this bill contains no verification of exactly who is returning said ballot to the box.",
+      "note": "Legislative update from Hudson on H.F. 3: he says it lacks verification of who returns an absentee ballot.",
+      "subjects": [
+        "mail-ballot verification",
+        "absentee ballot safeguards"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:52:34.977Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c8966a339e5a2d8d3e92c13de445c51ce44d6abb647e5351021b04a90e58d19e",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15607/48463",
+      "date": "2023-04-14",
+      "date_precision": "day",
+      "passage": "Regardless, our state must focus on ensuring citizens have meaningful ballot access so that rightful voters not only are able to participate in our elections, but also know their single vote carries its full weight, undiluted by fraud of other bad actors or machines.",
+      "note": "Legislative update on election policy, written when H.F. 3 passed the House; states his general aim of ballot access together with protection against fraud.",
+      "subjects": [
+        "election integrity",
+        "ballot access and fraud"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:52:34.977Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "1687006f8d0c92f2740b407a398f403410c33a943c00593bfef01d4d962c4883",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15607/48463",
+      "date": "2023-04-14",
+      "date_precision": "day",
+      "passage": "That bill, H.F. 4, is the Universal Driver’s License Bill, which fails to include “not for voting purposes” language on the new license. This could create scores of potential new, and illegal, voters with an estimated 81,000 undocumented immigrants eligible for this driver’s license.",
+      "note": "Repeats his objection to H.F. 4 lacking a not-for-voting indicator.",
+      "subjects": [
+        "non-citizen voting",
+        "driver's license not-for-voting indicator"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:52:34.977Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "20bb8af6e2b89888317364238738a3e1e9e714dd02533c7ffe24add73fd253e8",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15607/49412",
+      "date": "2024-04-12",
+      "date_precision": "day",
+      "passage": "Minnesota is one of just a few states that does not provide provisional ballots to make sure legitimate votes are not diluted by fraud or even error.",
+      "note": "Legislative update on the 2024 House elections omnibus bill; Hudson criticizes that it did not set up provisional ballots to verify same-day ballots.",
+      "subjects": [
+        "provisional ballots",
+        "election integrity",
+        "voters without verification at the polls"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:52:34.977Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID",
+        "voters with no ID / provisional ballots",
+        "mail and absentee ballot verification",
+        "proof of citizenship",
+        "non-citizen voting and driver's licenses",
+        "election integrity laws in general"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "official House member page and legislative update newsletters (https://www.house.mn.gov/members/profile/news/15607/48174, 48463, 49412, 49541)",
+        "campaign site https://www.walterhudson.com (loaded, nothing on the subject found)",
+        "Ballotpedia: nothing on the subject returned",
+        "one news/web search on name plus voter ID: only the House newsletters and a bill-tracker page surfaced",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 5,
+      "at": "2026-12-03T23:52:34.977Z",
+      "by": "source-collector"
+    }
+  ]
 }

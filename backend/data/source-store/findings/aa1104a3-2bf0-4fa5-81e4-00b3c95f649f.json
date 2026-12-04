@@ -1070,7 +1070,119 @@
           "sha256": "d6dbfbf7ce4890570169ccd5cde6694ce49e131264c2710ba4111090c6e645a3"
         }
       }
+    },
+    {
+      "id": "92170c5e55351f90fe60f463a05918781a16d1511ed825b43286c08ce9bfea76",
+      "kind": "own-words",
+      "url": "https://www.mnsenaterepublicans.com/wp-content/uploads/2026/03/2026-0304-SAVE-Act-Letter.pdf",
+      "date": "2026-02-27",
+      "date_precision": "day",
+      "passage": "By mandating verifiable proof of citizenship, it would strengthen electoral integrity, enhance public confidence, and help prevent fraud or any potential noncitizen participation through a uniform national standard.",
+      "note": "Joint letter to the U.S. Senate majority leader from Minnesota legislators urging passage of the federal SAVE Act; Sen. Cal Bahr is listed among the signers. Words are the letter's, issued over his signature.",
+      "subjects": [
+        "proof of citizenship to register or vote (SAVE Act)",
+        "non-citizen voting",
+        "election integrity laws in general"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:54:42.298Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "faf6eb9e54236b85e972dc55da4171049c9ac4629e727dd87737879d162a99fc",
+      "kind": "record",
+      "url": "https://www.mnsenaterepublicans.com/wp-content/uploads/2026/03/2026-0304-SAVE-Act-Letter.pdf",
+      "date": "2026-02-27",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "Signed letter urging U.S. Senate to enact the SAVE Act",
+      "note": "Signed a multi-legislator letter asking the U.S. Senate to bring the SAVE Act to a vote and pass it, including use of a talking filibuster if sought.",
+      "subjects": [
+        "proof of citizenship to register or vote (SAVE Act)"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:54:42.298Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d9cfa520f03696435aff90104061a3ba37d48403386ead3280b3f294eff35b76",
+      "kind": "own-words",
+      "url": "https://www.mnsenaterepublicans.com/senator-bahr-the-drivers-license-for-all-facilitates-further-lawlessness/",
+      "date": "2023-02-23",
+      "date_precision": "day",
+      "passage": "Additionally, the Driver’s Licenses for All bill will significantly compromise elections.",
+      "note": "Caucus release quoting and paraphrasing him on the 2023 bill giving driver's licenses to people regardless of immigration status; he links it to election security and to automatic voter registration through license applications, and notes the bill's text says the license cannot be used for voting.",
+      "subjects": [
+        "non-citizen voting",
+        "driver's license and voter registration link",
+        "election integrity laws in general"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:54:42.298Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "2ad9d41a59aa4ba5e71527f56e6cca6b205e4849d5f4710217f478684338506e",
+      "kind": "own-words",
+      "url": "https://www.mnsenaterepublicans.com/senator-bahr-senate-democrat-elections-bill-casts-bipartisanship-aside/",
+      "date": "2023-05-01",
+      "date_precision": "day",
+      "passage": "This bill will only chill free speech, reduce confidence in the electoral system, and put burdensome mandates on local elections officials.",
+      "note": "Caucus release quoting him opposing the 2023 elections policy and HF 3 bills passed by the Senate; the release also lists concerns about permanent absentee ballot lists with no address validation. No mention of ID or citizenship proof in his own quote.",
+      "subjects": [
+        "election integrity laws in general",
+        "mail and absentee ballot requests"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:54:42.298Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "documentary proof of citizenship (SAVE Act)",
+        "mail and absentee ballot ID",
+        "non-citizen voting",
+        "voter-roll checks",
+        "election integrity laws in general"
+      ],
+      "places": [
+        "On the Record (0 appearances found)",
+        "Senate caucus member page and its news list (https://www.mnsenaterepublicans.com/senators/bahr/): page read, no subject words on it; site search for his name plus election returned four posts, three read",
+        "sponsor list: covered by bulk bill data",
+        "Ballotpedia (https://ballotpedia.org/Calvin_Bahr): page fetched but returned no usable text; not reviewed",
+        "one news search on name plus subject words; one search on 2026 candidacy (a candidate-listing site shows him seeking Senate District 31 in 2026; Secretary of State filing not reviewed)",
+        "campaign site: not found in search",
+        "Revisor bill pages and journals: skipped per brief",
+        "nothing on the subject: caucus post https://www.mnsenaterepublicans.com/senator-bahr-putting-minnesotans-first/ (only a local-elections-timing bill, SF 634, not on this subject)"
+      ],
+      "found": 4,
+      "at": "2026-12-03T23:54:42.298Z",
+      "by": "source-collector"
+    }
+  ]
 }

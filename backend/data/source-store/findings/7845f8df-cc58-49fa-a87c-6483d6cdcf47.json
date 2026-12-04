@@ -538,7 +538,55 @@
           "sha256": "3475c6f9b4fb087762771b1ee40e311dd8bceb0510d24cd4ff8c0caa195789ed"
         }
       }
+    },
+    {
+      "id": "3e5b76caf2f5d95589861ea7792776aad6b8995afcc0507cb3a83620efecee06",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15398/41208",
+      "date": "2026-02-11",
+      "date_precision": "day",
+      "passage": "S. 1383’s requirement that voters provide documentary proof of citizenship each time they register to vote would silence Minnesotan voices in every community across the state.",
+      "note": "Excerpt of a joint letter to Minnesota's congressional delegation, released by the minority members of the Senate and House elections committees. The release names this senator as a member of the Senate group; it does not list individual signers, so signature is not confirmed. The letter urges a no vote on S. 1383 (H.R. 7296), which has documentary proof of citizenship for registration and a voter ID requirement. Posted on a House member's page.",
+      "subjects": [
+        "proof of citizenship to register",
+        "SAVE Act",
+        "voter ID at the polls"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:59:40.663Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "proof of citizenship to register",
+        "SAVE Act",
+        "mail-ballot ID",
+        "election integrity",
+        "non-citizen voting"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "sponsor list: covered by bulk bill data",
+        "Senate member page: https://www.mnsenate.gov/members/member_bio.html?mem_id=1387 returned 404, not reviewed",
+        "no campaign site found; a news story says they are not seeking re-election in 2026 but remain a sitting senator",
+        "blocked: https://ballotpedia.org/Steve_Cwodzinski (403)",
+        "news search on name plus voter ID / proof of citizenship / election integrity: one joint committee letter found",
+        "Legislative Reference Library member record, search lead only",
+        "https://www.fox9.com/news/sen-steve-cwodzinski-retirement (nothing on the subject)"
+      ],
+      "found": 1,
+      "at": "2026-12-03T23:59:40.663Z",
+      "by": "source-collector"
+    }
+  ]
 }

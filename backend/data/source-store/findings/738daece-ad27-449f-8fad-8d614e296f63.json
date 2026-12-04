@@ -841,7 +841,56 @@
           "sha256": "33cc0e431841e354ed0342162b8282cf338bcd118218c4397e6c9d39cf8999f3"
         }
       }
+    },
+    {
+      "id": "7ca82c324fa2bfdf48b83987cd385d927b9ca322efd6c7a89e51be618b851897",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15548/40457",
+      "date": "2025-04-11",
+      "date_precision": "day",
+      "passage": "The SAVE Act, which passed in Congress yesterday, is nothing more than an attempt to grab power by suppressing the freedom to vote. The truth is that non-citizens are already legally barred from voting but that hasn’t stopped the Republicans from using it as an excuse to erect additional barriers for eligible voters. This bill will disenfranchise millions of voters who don’t have a passport or birth certificate, and it presents significant obstacles for rural communities, young voters, and anyone who doesn’t have their current name on their original birth certificate.",
+      "note": "Joint statement released by the three chairs of the Minnesota Legislature's Inclusive Democracy Caucus, including her, on the US House passing the SAVE Act (documentary proof of citizenship to register). Hosted on a House member's news page. Statement is in the chairs' joint name.",
+      "subjects": [
+        "proof of citizenship to register",
+        "SAVE Act",
+        "non-citizen voting"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:57:46.176Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "proof of citizenship to register",
+        "SAVE Act",
+        "mail-ballot ID",
+        "non-citizen voting",
+        "election integrity"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "campaign site https://www.lizboldon.com (home and priorities pages read; nothing on the subject; priorities page is headed for a 2026 House 25B race, which I did not resolve)",
+        "official legislature member page https://www.senate.mn/members/member_bio.html?mem_id=1167 (returned only site navigation, not confirmed as her page)",
+        "blocked: https://ballotpedia.org/Liz_Boldon",
+        "one web search on her name plus the subject words; led to a House caucus release naming her as a co-chair",
+        "House member news page https://www.house.mn.gov/members/profile/news/15548/40457 (caucus statement naming her, read)",
+        "sponsor list: covered by bulk bill data",
+        "not reviewed: https://www.revisor.mn.gov/bills/94/2026/0/HF/5045/ (2026 photo ID bill; her role on it not established)",
+        "no photo-ID or mail-ballot-ID statement of hers found"
+      ],
+      "found": 1,
+      "at": "2026-12-03T23:57:46.176Z",
+      "by": "source-collector"
+    }
+  ]
 }

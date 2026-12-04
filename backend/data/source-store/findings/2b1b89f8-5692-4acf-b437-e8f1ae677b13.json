@@ -544,7 +544,54 @@
           "sha256": "5012306d4c0da143cefe16894a7863fb0c7fff99c99ec622b0e5ebfc63ccd005"
         }
       }
+    },
+    {
+      "id": "c4c949fea946d855114f6b3ffec30cafa7ac939241d92825360893ff1b50f633",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/Profile/News/15574/41742",
+      "date": "2026-10-06",
+      "date_precision": "day",
+      "passage": "“We commend the county for its work to ensure the safety, security, and integrity of our elections administration amid attempts at the federal level to undermine them,” the group stated. “Minnesota elections are safe and secure. Everyone deserves the opportunity to participate in our shared democracy.”",
+      "note": "Joint House release by two District 65 representatives after meeting Ramsey County on its election operations and preparedness for federal observation of voters. Speaks to election security in general; does not mention ID or citizenship proof.",
+      "subjects": [
+        "election security and integrity in general",
+        "federal election oversight"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:47:49.659Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "no-ID voters",
+        "mail-ballot ID",
+        "proof of citizenship to register or vote",
+        "SAVE Act",
+        "election security and integrity"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "House member page https://www.house.mn.gov/members/profile/15574 (read; one release on election security)",
+        "House member news list https://www.house.mn.gov/members/Profile/News/15574 (read)",
+        "campaign site: not found by search; not reviewed",
+        "Ballotpedia: blocked: https://ballotpedia.org/Mar%C3%ADa_Isa_P%C3%A9rez-Vega",
+        "Wikipedia page read to confirm office and the 2026 county-board run",
+        "news search on name plus voter ID, proof of citizenship, SAVE Act, election integrity: nothing on the subject beyond the release saved",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 1,
+      "at": "2026-12-03T23:47:49.659Z",
+      "by": "source-collector"
+    }
+  ]
 }

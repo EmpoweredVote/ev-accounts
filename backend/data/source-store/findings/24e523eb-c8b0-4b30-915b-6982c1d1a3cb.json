@@ -574,7 +574,99 @@
           "sha256": "30f6dc8a2871949a713bbdcfddadb023d74fd066caf60771ec361441e975eb36"
         }
       }
+    },
+    {
+      "id": "efb2cc1a16ae7a934cd0d3e14cc9a5bb42474f5f95cbd7daf8cd5365dd602533",
+      "kind": "own-words",
+      "url": "https://spokesman-recorder.com/2012/02/15/black-votes-on-the-line-with-voter-id/",
+      "date": "2012-02-15",
+      "date_precision": "day",
+      "passage": "“There have been no problems [of voter fraud in Minnesota],” says State Representative Bobby Joe Champion (DFL-Minneapolis), who told the MSR last week that there are more pressing issues that need addressing.",
+      "note": "Quoted by a Minneapolis newspaper (then a state representative) saying there has been no voter fraud problem in Minnesota, in a story about the proposed photo ID amendment.",
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID constitutional amendment",
+        "voter fraud claims"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:54:02.852Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "47ed71bc4fa7bb1baf7ac99a96315f3934d47603e90833ab91bdee055487dd68",
+      "kind": "own-words",
+      "url": "https://spokesman-recorder.com/2012/02/15/black-votes-on-the-line-with-voter-id/",
+      "date": "2012-02-15",
+      "date_precision": "day",
+      "passage": "Champion calls this latest attempt for new Voter ID rules “a real end game…to make it difficult for seniors, people of color, the homeless, and those who are reflected in our diverse community. It is geared toward preventing them from having the opportunity to vote.”",
+      "note": "A newspaper quotes him describing the 2012 photo ID amendment effort as aimed at making voting harder for seniors, people of color and the homeless. The sentence outside the quote marks is the reporter's.",
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID constitutional amendment"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:54:02.852Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f37a527738e7d2c981d2e5fc22de9c1db03a69fda0b204d9aaba965563254c84",
+      "kind": "own-words",
+      "url": "https://spokesman-recorder.com/2012/02/15/black-votes-on-the-line-with-voter-id/",
+      "date": "2012-02-15",
+      "date_precision": "day",
+      "passage": "“Public policy and legislation should be about solving a problem or a challenge,” Champion says. The current same-day voter registration “encourages people to come out and vote. If a person doesn’t have something [to verify their address], their neighbor can vouch for them,” says the lawmaker.",
+      "note": "Quoted in a newspaper saying law should solve a real problem and that same-day registration, with neighbor vouching for someone lacking proof of address, encourages turnout.",
+      "subjects": [
+        "voter ID at the polls",
+        "same-day registration vouching",
+        "proof of address to register"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:54:02.852Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID constitutional amendment",
+        "voter fraud claims",
+        "mail-ballot ID",
+        "proof of citizenship to register",
+        "election integrity",
+        "same-day registration vouching"
+      ],
+      "places": [
+        "On the Record (0 appearances for this person, 0 name matches)",
+        "scope check: a Wikipedia page names him as the sitting President of the Minnesota Senate for district 59 (https://en.wikipedia.org/wiki/Bobby_Joe_Champion); 2026 ballot status not separately confirmed",
+        "blocked: https://ballotpedia.org/Bobby_Joe_Champion (403)",
+        "blocked: https://www.senate.mn/members/index.html (403); no official member page or campaign site was readable, so none of his own pages was read",
+        "web search: his name plus voter ID, which surfaced one 2012 newspaper interview with him (saved)",
+        "web search: his name plus election integrity and voting rights, which surfaced only the 2024 state voting rights act (not about ID); nothing on the subject",
+        "sponsor list: covered by bulk bill data",
+        "not reviewed: https://www.startribune.com/why-a-state-voting-rights-act-is-needed-now/600359677 (commentary on the state voting rights act, not on ID)"
+      ],
+      "found": 3,
+      "at": "2026-12-03T23:54:02.852Z",
+      "by": "source-collector"
+    }
+  ]
 }

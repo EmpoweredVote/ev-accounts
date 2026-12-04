@@ -432,6 +432,27 @@
           "sha256": "02e3dc440c28c7b2a2e545052844344f035695cf98363081e9b2f70462839239"
         }
       }
+    },
+    {
+      "id": "5fb34e07c03d1e70c86307bfe42d4ea5fca78f246792f28e714cbd57d8108faa",
+      "kind": "own-words",
+      "url": "https://wjon.com/rep-odriscoll-expresses-disappointment-with-secretary-of-state",
+      "date": "2020-11-23",
+      "date_precision": "day",
+      "passage": "Literally, within hours we was in a Ramsey County court getting a lot of the laws suspended in the state of Minnesota, including signing off on election absentee ballots that you had to have a signature and a witness on the envelope of the person who was doing that. So I'm disappointed.",
+      "note": "Quoted by a local radio news outlet. He objects to the Secretary of State's court settlement that set aside the witness requirement on absentee ballot envelopes, and says the Legislature could have handled election-rule changes itself.",
+      "subjects": [
+        "absentee ballot witness and signature requirement",
+        "election integrity laws in general"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:52:18.120Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -461,6 +482,35 @@
       ],
       "found": 2,
       "at": "2026-11-19T22:28:41.793Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID amendment",
+        "provisional ballot",
+        "mail-ballot ID or witness rules",
+        "proof of citizenship to register",
+        "SAVE Act",
+        "election integrity laws"
+      ],
+      "places": [
+        "status note: retiring, will not seek re-election in 2026 (House news release of 2025-12-04 https://www.house.mn.gov/members/profile/news/15364/51410); still sitting until January 2027",
+        "On the Record (0 appearances found)",
+        "official House member news page https://www.house.mn.gov/members/profile/news/15364 (read the list and several legislative updates; nothing on the subject)",
+        "https://www.house.mn.gov/members/profile/news/15364/49965 (legislative update, nothing on the subject)",
+        "https://www.house.mn.gov/members/profile/news/15364/20465 (REAL ID statement, travel ID not voting; not saved)",
+        "Ballotpedia: page returned empty text to fetch; not reviewed: https://ballotpedia.org/Tim_O'Driscoll",
+        "news search on name plus voter ID words (2 searches)",
+        "https://wjon.com/gop-proposing-constitutional-amendment-on-photo-id-audio/ (2012 news story, reporter paraphrase only, no direct quote; not saved)",
+        "no campaign site (not a candidate in 2026); not reviewed",
+        "sponsor list: covered by bulk bill data",
+        "not reviewed: Revisor bill pages and journals (per brief)"
+      ],
+      "found": 1,
+      "at": "2026-12-03T23:52:18.120Z",
       "by": "source-collector"
     }
   ]

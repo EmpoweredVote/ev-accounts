@@ -429,5 +429,34 @@
       }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "no-ID voter fallback",
+        "mail-ballot ID",
+        "proof of citizenship to register or vote",
+        "election integrity",
+        "non-citizen voting",
+        "voter-roll checks"
+      ],
+      "places": [
+        "On the Record (0 appearances, nothing on the subject)",
+        "https://www.senate.mn/members/member_bio.html?mem_id=1256 (member page read; nothing on the subject)",
+        "https://www.mnsenaterepublicans.com/nathan-wesenberg/ (caucus member page read; news list showed nothing on the subject)",
+        "https://en.wikipedia.org/wiki/Nathan_Wesenberg (confirms Senate District 10; nothing on the subject)",
+        "https://www.kaxe.org/elections/2026-11-04/state-sen-nathan-wesenberg-wins-resounding-victory-in-district-10 (news story: won the 2026 general election, so in scope)",
+        "blocked: https://ballotpedia.org/Nathan_Wesenberg",
+        "sponsor list: covered by bulk bill data",
+        "https://www.lrl.mn.gov/archive/leg/floorlogs//senate/2025/20250429slog.pdf (floor log lists amendments of theirs on SF2077; log does not show they concern the subject, not saved)",
+        "two web searches on name plus subject words: no own words on the subject found",
+        "not reviewed: campaign site, other news searches, and the remaining URL-pattern pages (stopped after the pages above)"
+      ],
+      "found": 0,
+      "at": "2026-12-03T23:58:49.304Z",
+      "by": "source-collector"
+    }
+  ]
 }

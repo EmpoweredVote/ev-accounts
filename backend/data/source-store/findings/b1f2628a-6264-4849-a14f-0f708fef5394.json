@@ -392,6 +392,29 @@
           "sha256": "9f87379ea101a51682ef5807a5fbfd1423ecde8f430dc24d1d342d25bc1063b0"
         }
       }
+    },
+    {
+      "id": "d7ddacd004db23609c252e94f97d27bf86825b016eecce8e118512402d1abe36",
+      "kind": "own-words",
+      "url": "https://www.mnsenaterepublicans.com/?p=31148",
+      "date": "2021-05-03",
+      "date_precision": "day",
+      "passage": "“Each Minnesotan who is eligible to vote deserves to feel confident that their ballot is counted,” Senator Julia Coleman (R-Chanhassen) said Monday. “Voter ID is a simple, common-sense measure to uphold the integrity our election system was built upon. It is fair, easily accessible, and widely supported by the average voter. As your legislator, it is my job to ensure this process is done by the books and that is exactly what this bill will do.”",
+      "note": "Quote in a Senate caucus release issued the day of the Senate floor vote on SF 173 (2021). The release describes the bill as requiring a valid photo ID for in-person, absentee and mail-in voting, with a free voter ID card for those lacking ID. She speaks about voter ID and election integrity.",
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID for absentee and mail ballots",
+        "free state voter ID card",
+        "election integrity"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:57:26.113Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -417,6 +440,36 @@
       ],
       "found": 3,
       "at": "2026-11-19T22:28:56.875Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID for absentee and mail ballots",
+        "free state voter ID card",
+        "proof of citizenship to register",
+        "SAVE Act",
+        "election integrity",
+        "non-citizen voting",
+        "voter-roll checks"
+      ],
+      "places": [
+        "On the Record (0 appearances found)",
+        "the Senate caucus member page and news category for Coleman (read; 2021 release on the subject found)",
+        "the Senate caucus site search for 'Coleman voter' (one result, the 2021 release)",
+        "campaign site https://colemanforsenate.com/ (read home and issues pages; confirms 2026 re-election run; nothing on the subject)",
+        "campaign site Meet Julia page (read; old 2019-2022 content, nothing on the subject)",
+        "blocked: https://ballotpedia.org/Julia_Coleman (403)",
+        "one news/web search on her name plus voter ID words (no news stories with her own words beyond the caucus release)",
+        "web search confirming 2026 general-election candidacy for Senate District 48 (voter guide listing and campaign site)",
+        "caucus 2026 priorities / action plan to stop fraud pages: about benefits-program fraud, nothing on voting",
+        "sponsor list: covered by bulk bill data",
+        "Revisor bill pages and journals: skipped per brief"
+      ],
+      "found": 1,
+      "at": "2026-12-03T23:57:26.113Z",
       "by": "source-collector"
     }
   ]

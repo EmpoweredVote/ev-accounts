@@ -581,5 +581,33 @@
       }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "no-ID voter options",
+        "mail-ballot ID",
+        "proof of citizenship to register",
+        "voter-roll checks",
+        "non-citizen voting",
+        "election integrity"
+      ],
+      "places": [
+        "scope: Rick Hansen is the sitting state representative for House district 53B (South St. Paul), per https://www.house.mn.gov/members/Profile/12282; a Legislative Reference Library turnover list from Nov 2026 shows him re-elected, so in scope",
+        "On the Record (0 meetings)",
+        "official House member page and its news list (https://www.house.mn.gov/members/profile/news/12282); sampled three legislative updates (Jul 14, Jul 9 2026, Feb 18 2026): nothing on the subject",
+        "no campaign site found",
+        "blocked: https://ballotpedia.org/Rick_Hansen_(Minnesota)",
+        "blocked: https://justfacts.votesmart.org/bill/14946/39101/38981/requires-photo-identification-to-vote",
+        "blocked: https://www.lrl.mn.gov/legdb/fulltext.aspx?body=senate&search=hansen",
+        "web news searches on name plus voter ID words: no own words found",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-03T23:50:59.583Z",
+      "by": "source-collector"
+    }
+  ]
 }

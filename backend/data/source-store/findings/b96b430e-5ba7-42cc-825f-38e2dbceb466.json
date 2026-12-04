@@ -906,7 +906,102 @@
           "sha256": "790d08be8d630d9648289391e9374602773c72b39dd6e3865bbec949f0b38f2d"
         }
       }
+    },
+    {
+      "id": "fee85f48d26a85a286e0be6e8d346bb062dd6a19a6658f9d1a24b30eb07d59ea",
+      "kind": "own-words",
+      "url": "https://politicalemails.org/messages/1987570",
+      "date": "2025-10-17",
+      "date_precision": "day",
+      "passage": "This week’s fraud committee hearing revealed troubling information about Minnesota’s election process, including reports that some individuals may be able to register or vote using only a driver’s license. Because a driver’s license can be obtained without strict proof of eligibility, this creates serious concerns about voter verification. Election integrity is foundational to our democracy, and safeguards must be in place to block fraud before it can happen. I will continue supporting efforts to strengthen voter ID laws and ensure our elections are secure, fair, and trusted by all Minnesotans.",
+      "note": "Her interim newsletter, archived by a third-party email archive. She says she will keep supporting stronger voter ID laws and raises concern about registering or voting with only a driver's license.",
+      "subjects": [
+        "voter ID at the polls",
+        "driver's license used to register or vote",
+        "election integrity"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:47:40.492Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "b86ce468b5495ebdc58daf6f26e955fed66014de334cb388c383de5350e92293",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15347/48179",
+      "date": "2023-02-03",
+      "date_precision": "day",
+      "passage": "That also means that there is the possibility that they could take their driver’s license and use it for same-day voter registration.",
+      "note": "Her House newsletter on the bill giving driver's licenses to people without legal status. She says the licenses could be used for same-day registration and that her side's amendments (such as a 'not for election purposes' label) were rejected.",
+      "subjects": [
+        "driver's license used to register or vote",
+        "non-citizen voting",
+        "proof of identity to register"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:47:40.492Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "23bf8edd27466da2f33a5d9560592b2b212eac31e88f0fe792b27eebe6c24868",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15347/39603",
+      "date": "2019-03-29",
+      "date_precision": "day",
+      "passage": "If the Democrats pass automatic voter registration and driver’s licenses for illegal aliens, it is possible that illegal aliens could be registered to vote, and that is unacceptable.",
+      "note": "Her House newsletter on a bill to register people automatically when they get a driver's license or ID card, raising concern about non-citizens being registered.",
+      "subjects": [
+        "non-citizen voting",
+        "automatic voter registration",
+        "proof of citizenship to register"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:47:40.492Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID",
+        "ID with mail ballot",
+        "proof of citizenship to register",
+        "SAVE Act",
+        "non-citizen voting",
+        "driver's license used to register or vote",
+        "automatic voter registration",
+        "election integrity"
+      ],
+      "places": [
+        "On the Record (0 appearances)",
+        "official House member page and her House news archive (several updates read)",
+        "politicalemails.org archive copy of her October 2025 newsletter",
+        "blocked: https://ballotpedia.org/Mary_Franson",
+        "web search on her name plus voter ID words",
+        "sponsor list: covered by bulk bill data",
+        "HF 2119 (2025) text read: her name does not appear in it",
+        "not reviewed: campaign site (not located)"
+      ],
+      "found": 3,
+      "at": "2026-12-03T23:47:40.492Z",
+      "by": "source-collector"
+    }
+  ]
 }

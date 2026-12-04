@@ -792,7 +792,98 @@
           "sha256": "9f87379ea101a51682ef5807a5fbfd1423ecde8f430dc24d1d342d25bc1063b0"
         }
       }
+    },
+    {
+      "id": "66f5972c5167fb88c1fd9dd9195d120bb9e78ec420f4a2f30e1dcbe9e2185551",
+      "kind": "own-words",
+      "url": "https://www.mnsenaterepublicans.com/?p=31158",
+      "date": "2021-05-03",
+      "date_precision": "day",
+      "passage": "“With polling showing such widespread support of Voter ID to increase credibility and integrity in our elections, I cannot see a single reason to be opposed to this common-sense measure,” Senator Andrew Mathews (R-Princeton) said Monday. “Every Minnesotan deserves to be confident in their vote and that is what this bill will accomplish.”",
+      "note": "Caucus press release quoting him after the Senate passed a bill requiring photo ID for in-person, absentee and mail voting, with a free voter ID card, provisional ballot and sworn affidavit fallback for voters without ID.",
+      "subjects": [
+        "voter ID at the polls",
+        "mail-ballot ID",
+        "voters without ID",
+        "free state ID"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:53:21.890Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "2b7850c79b5b16caa8382a589fb9b99962c7d32df7ab2843a9b29e693832100c",
+      "kind": "own-words",
+      "url": "https://mnsenaterepublicans.com/?p=31302",
+      "date": "2021-05-10",
+      "date_precision": "day",
+      "passage": "Election integrity is an issue everyone should support. This past week, Senate Republicans passed a Voter ID bill that is widely supported by Minnesotans and Americans alike, with studies showing 69-75% supporting the issue.",
+      "note": "His own legislative update newsletter to constituents describing the photo ID bill (in-person, absentee, mail-in) and the free voter ID card for those lacking ID.",
+      "subjects": [
+        "voter ID at the polls",
+        "mail-ballot ID",
+        "free state ID",
+        "election integrity laws in general"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:53:21.890Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "66320d8c0ee6c80a8f2c2ded4c708805eb06cebb6ab9eb56727d87f912cca83a",
+      "kind": "own-words",
+      "url": "https://www.mnsenaterepublicans.com/?p=39302",
+      "date": "2023-05-02",
+      "date_precision": "day",
+      "passage": "“With the passage of the hyper-partisan elections bills, Democrats chose to cast aside Minnesota’s long-standing custom of only making elections changes when there is bipartisan support,” said Senator Andrew Mathews (R-Princeton), member of the Senate Elections Committee. “This tradition has served our state well, and it is a fundamental part of why our election system is so well respected around the nation. This legislation will make our elections significantly weaker and riskier, with a lack of transparency.”",
+      "note": "Caucus release quoting him on the 2023 Senate elections bills; about election law in general, with no ID content in the part read.",
+      "subjects": [
+        "election integrity laws in general"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:53:21.890Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "voter ID for absentee and mail ballots",
+        "voters without ID (provisional ballot, affidavit, free state ID)",
+        "proof of citizenship to register",
+        "election integrity laws in general"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "the Senate caucus member page and press releases (three releases read: https://www.mnsenaterepublicans.com/?p=31158, https://mnsenaterepublicans.com/?p=31302, https://www.mnsenaterepublicans.com/?p=39302)",
+        "blocked: https://ballotpedia.org/Andrew_Mathews_(Minnesota) (403)",
+        "https://www.ballotready.org/people/andrew-mathews confirms he is a candidate in the 2026 general election for Senate District 27",
+        "official Senate member page not found (404): https://www.senate.mn/members/member_bio.html?mem_id=11485",
+        "one news search on name plus voter ID; one search on 2026 candidacy",
+        "sponsor list: covered by bulk bill data",
+        "nothing on proof of citizenship or the SAVE Act in the pages read"
+      ],
+      "found": 3,
+      "at": "2026-12-03T23:53:21.890Z",
+      "by": "source-collector"
+    }
+  ]
 }

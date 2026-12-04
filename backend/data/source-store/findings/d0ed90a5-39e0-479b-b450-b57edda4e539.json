@@ -901,5 +901,31 @@
       }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "mail-ballot ID",
+        "proof of citizenship to register",
+        "election integrity",
+        "non-citizen voting"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "official House member page https://www.house.mn.gov/members/profile/15592 (read; confirms she is the sitting District 5A member; nothing on the subject)",
+        "House member news page https://www.house.mn.gov/members/profile/news/15592/52397 (nothing on the subject)",
+        "blocked: https://ballotpedia.org/Krista_Knudsen (empty page)",
+        "news search on name plus subject words (nothing on the subject in her own words)",
+        "https://www.kaxe.org/elections/2026-11-04/republican-knudsen-to-head-back-to-st-paul-with-win-over-dfler-mitchell (news story showing she won the 2026 general election; seen in search result, not fetched)",
+        "sponsor list: covered by bulk bill data",
+        "Revisor bill pages and journals: skipped per brief",
+        "not reviewed: campaign site (none found)"
+      ],
+      "found": 0,
+      "at": "2026-12-03T23:45:51.952Z",
+      "by": "source-collector"
+    }
+  ]
 }

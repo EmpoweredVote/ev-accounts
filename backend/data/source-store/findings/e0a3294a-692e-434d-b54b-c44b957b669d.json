@@ -309,7 +309,76 @@
           "sha256": "1e2bca55983d6af13799231518a4030bf4f8bf2dcc57d3aa811ab40459b52e28"
         }
       }
+    },
+    {
+      "id": "04640c521a3cf4677077ed18fb6190b749c26f3edc5f8a1db19a862215ee72b1",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15632/51623",
+      "date": "2026-02-27",
+      "date_precision": "day",
+      "passage": "These are both simple and common sense bills meant to tighten up and clarify our election practices to ensure that we maintain security and integrity.",
+      "note": "In his newsletter he describes two election-procedure bills he introduced (HF3587 and HF3589): one on election judges handling one ballot at a time when assisting voters outside a polling place, one on a voter leaving the polling place and returning to vote. Not about ID.",
+      "subjects": [
+        "election integrity laws in general",
+        "polling place procedures"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:44:42.648Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "716956f080f9573caf69819cb29a572f5bccede86128659058dcbec3b2fa8c94",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15632/52018",
+      "date": "2026-05-01",
+      "date_precision": "day",
+      "passage": "I am a staunch supporter of free and fair elections, and this clarification simplifies the process by giving election judges a clear procedure to follow.",
+      "note": "In his newsletter he describes his bill letting election judges allow a voter to leave the polling place, spoil the ballot and get a new one on return; says it passed the House floor. Not about ID.",
+      "subjects": [
+        "election integrity laws in general",
+        "polling place procedures"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:44:42.648Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "no-ID voter options",
+        "mail-ballot ID",
+        "proof of citizenship to register or vote",
+        "SAVE Act",
+        "voter-roll checks",
+        "non-citizen voting",
+        "election integrity laws in general"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "official House member page and all 33 of his House newsletter and news items (read; searched for voter ID, photo ID, citizenship, SAVE Act, ballot, election integrity)",
+        "campaign site: not reviewed, none found in search",
+        "blocked: https://ballotpedia.org/James_Gordon_(Minnesota)",
+        "one web search on his name (confirmed office, District 28A, sitting member)",
+        "sponsor list: covered by bulk bill data",
+        "nothing on the subject beyond the election-procedure items saved: no voter ID, proof of citizenship, mail-ballot ID or SAVE Act statement found"
+      ],
+      "found": 2,
+      "at": "2026-12-03T23:44:42.648Z",
+      "by": "source-collector"
+    }
+  ]
 }

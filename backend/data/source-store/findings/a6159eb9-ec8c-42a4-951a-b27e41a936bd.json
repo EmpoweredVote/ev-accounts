@@ -736,7 +736,57 @@
           "sha256": "790d08be8d630d9648289391e9374602773c72b39dd6e3865bbec949f0b38f2d"
         }
       }
+    },
+    {
+      "id": "863449602a44aa639c33097a9bf45edf84e6cc6722cb1b4a0e8a220c7d093e92",
+      "kind": "own-words",
+      "url": "https://content.govdelivery.com/accounts/MNHOUSEGOP/bulletins/3481f0b",
+      "date": "2023-02-14",
+      "date_precision": "day",
+      "passage": "Minnesota is the only state with both same-day voter registration and no provisional balloting to allow election judges to verify these same day registrants before their votes are officially cast. This is why we need Voter ID and why I am happy to sign onto HF 573 to improve the security of our elections through the following:",
+      "note": "From his own legislative update sent through the House caucus email service. He says Minnesota needs voter ID, citing same-day registration with no provisional ballots, and says he signed onto HF 573, whose listed provisions include a voter identification card, provisional ballots, and ID for people acting as agent for an absentee voter or assisting a voter at the polling place.",
+      "subjects": [
+        "voter ID at the polls",
+        "provisional ballots for voters without ID",
+        "ID for absentee-ballot agents",
+        "same-day registration verification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:43:57.619Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "provisional ballots for voters without ID",
+        "ID for absentee-ballot agents",
+        "proof of citizenship",
+        "same-day registration and election verification",
+        "election integrity"
+      ],
+      "places": [
+        "On the Record (0 appearances, nothing on the subject)",
+        "official House member page https://www.house.mn.gov/members/profile/15597 (read; confirms Rep. Isaac Schultz, District 10B, sitting member)",
+        "official House news list https://www.house.mn.gov/members/profile/news/15597 (list read; no release titled on the subject; opened the 2026 session recap and the impeachment-resolutions release, nothing on the subject)",
+        "House caucus legislative update bulletin of 2023-02-14 https://content.govdelivery.com/accounts/MNHOUSEGOP/bulletins/3481f0b (saved)",
+        "blocked: https://ballotpedia.org/Isaac_Schultz (403)",
+        "web search on his name plus voter ID, election integrity and proof of citizenship (found only the bulletin above; no statement on proof of citizenship)",
+        "web search for the 2026 general-election result for District 10B (nothing found; 2026 ballot status not confirmed, he is a sitting member with term to January 2027)",
+        "campaign site: not reviewed, none located",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 1,
+      "at": "2026-12-03T23:43:57.619Z",
+      "by": "source-collector"
+    }
+  ]
 }

@@ -608,6 +608,52 @@
           "sha256": "790d08be8d630d9648289391e9374602773c72b39dd6e3865bbec949f0b38f2d"
         }
       }
+    },
+    {
+      "id": "dc5ce06b00faca163d64202122a1831e1a8bd9be41e4a02924c91190c48d1a04",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15608/48175",
+      "date": "2023-02-03",
+      "date_precision": "day",
+      "passage": "It is essential we have a system which makes it easy to vote but hard to cheat in Minnesota’s elections. This includes implementing provisional ballots, a common-sense mechanism for confirming voters who arrive at the polls on Election Day.",
+      "note": "Official legislative newsletter from Niska. He calls election integrity a top priority and backs provisional ballots for Election Day voters. He says he signed onto HF 573, whose listed items include photo ID to register and to vote, a state voter ID card, and ID for people acting as an agent for an absentee voter.",
+      "subjects": [
+        "voter ID at the polls",
+        "provisional ballot for voters without ID",
+        "election integrity laws in general",
+        "mail-ballot ID"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:43:57.936Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "333af4b7056e86ed6e84a3195eea7dfa5e6d1660c58150c1cbe0c28a94216367",
+      "kind": "own-words",
+      "url": "https://www.mprnews.org/story/2012/09/06/nelson",
+      "date": "2012-09-06",
+      "date_precision": "day",
+      "passage": "Because we agree with the sensible recommendation of the Carter-Baker Commission, we believe Minnesotans should approve the proposed amendment.",
+      "note": "Op-ed co-written by Niska and Peter J. Nelson, published on MPR News, backing the 2012 photo ID constitutional amendment. It cites the commission's three features: government photo ID, free ID cards, and a provisional ballot for voters without ID. It argues photo ID would deter fraud including voting by ineligible felons and noncitizens. Niska was then a private attorney.",
+      "subjects": [
+        "voter ID at the polls",
+        "free state ID",
+        "provisional ballot for voters without ID",
+        "non-citizen voting"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:43:57.936Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -637,6 +683,33 @@
       ],
       "found": 8,
       "at": "2026-11-19T22:28:54.670Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID to register",
+        "provisional ballot for voters without ID",
+        "mail/absentee ballot ID",
+        "proof of citizenship to register",
+        "non-citizen voting",
+        "election integrity laws in general"
+      ],
+      "places": [
+        "On the Record (0 appearances)",
+        "https://www.house.mn.gov/members/members.asp?leg_id=15608 (official member page; confirms Rep. Harry Niska, 31A, sitting House member)",
+        "House member news list: newsletters of 2023-02-03, 2024-04-12, 2025-01-31, 2026-05-08 read; only 2023-02-03 is on the subject",
+        "blocked: https://ballotpedia.org/Harry_Niska (403)",
+        "campaign site https://www.harryniska.com (no usable page)",
+        "web news search on name plus voter ID words (two searches); one House floor-leader release read, nothing on the subject by Niska",
+        "sponsor list: covered by bulk bill data",
+        "not reviewed: https://www.house.mn.gov/goppdf/NiskaWrapPage1.pdf",
+        "no SAVE Act or proof-of-citizenship statement found"
+      ],
+      "found": 2,
+      "at": "2026-12-03T23:43:57.936Z",
       "by": "source-collector"
     }
   ]

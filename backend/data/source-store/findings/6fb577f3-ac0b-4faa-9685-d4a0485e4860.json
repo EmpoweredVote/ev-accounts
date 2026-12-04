@@ -519,5 +519,31 @@
       }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "proof of citizenship to register",
+        "SAVE Act",
+        "mail-ballot ID",
+        "election integrity",
+        "non-citizen voting"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "https://www.house.leg.state.mn.us/members/Profile/News/15525/26270 (member's House news page, December 2020 update, read: nothing on the subject)",
+        "https://www.lrl.mn.gov/legdb/fulldetail?id=15525 (Legislative Reference Library record, read; confirms legislator record; a search result says she announced on 2025-12-01 she would not seek re-election in 2026, her term runs to January 2027)",
+        "blocked: https://ballotpedia.org/Alice_Mann (403)",
+        "blocked: https://www.mnsenate.gov/members/member_bio.html?mem_id=15525 (returned only page styling, no member content)",
+        "web searches on her name plus voter ID, proof of citizenship, SAVE Act, election integrity, mail ballot: nothing on the subject by her",
+        "sponsor list: covered by bulk bill data",
+        "campaign site: none found"
+      ],
+      "found": 0,
+      "at": "2026-12-03T23:53:10.045Z",
+      "by": "source-collector"
+    }
+  ]
 }

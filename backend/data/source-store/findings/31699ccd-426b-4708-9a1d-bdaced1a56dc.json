@@ -723,5 +723,34 @@
       }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "no-ID voter fallback",
+        "mail-ballot ID",
+        "proof of citizenship to register",
+        "SAVE Act",
+        "election integrity",
+        "voter-roll checks"
+      ],
+      "places": [
+        "On the Record (0 meetings, name search also run)",
+        "https://www.house.mn.gov/members/profile/12269 (member page confirms Rep. Leon Lillie, House District 44B; nothing on the subject)",
+        "https://www.house.mn.gov/members/profile/news/12269 (member news list, newest item 2016, nothing on the subject)",
+        "blocked: https://ballotpedia.org/Leon_Lillie (403)",
+        "sponsor list: covered by bulk bill data",
+        "web search: name plus voter ID words (nothing on the subject by him)",
+        "web search: name plus photo ID, proof of citizenship, election integrity words (nothing on the subject by him)",
+        "web search: 2026 status (a candidate-listing page shows him as incumbent and a 2026 primary candidate; general-election ballot status not confirmed by an official page)",
+        "campaign site: none found",
+        "not reviewed: https://www.lrl.mn.gov/legdb/fulldetail?ID=12269 (only biography read)"
+      ],
+      "found": 0,
+      "at": "2026-12-03T23:46:32.617Z",
+      "by": "source-collector"
+    }
+  ]
 }

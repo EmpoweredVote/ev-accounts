@@ -256,6 +256,28 @@
           "sha256": "ed4c073ae7633bada77ff0fee0b11a9206c18b1f8423a53d8f440505126717fe"
         }
       }
+    },
+    {
+      "id": "f24aebbadc7bc6be78689b842066e74e0e553853c847cb6fb89b179757795af1",
+      "kind": "own-words",
+      "url": "https://www.mnsenaterepublicans.com/?p=42209",
+      "date": "2024-04-24",
+      "date_precision": "day",
+      "passage": "As a legislature, we should be prioritizing election laws that expand participation while simultaneously upholding the integrity of our systems. Republicans attempted to address this by offering an amendment that establishes provisional ballots as a way to ensure every vote is properly counted, but the amendment was not accepted.",
+      "note": "Quoted in a caucus release on the 2024 Senate elections policy omnibus. He says an amendment for provisional ballots was offered and not accepted. The release says the amendment was for voters who register on Election Day, and also criticises letting homeless voters mark a map location without address verification.",
+      "subjects": [
+        "provisional ballot for same-day registrants",
+        "election integrity laws in general",
+        "voter-roll address verification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:58:35.828Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -285,6 +307,31 @@
       ],
       "found": 1,
       "at": "2026-11-19T22:29:55.853Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "no-ID voter fallback / provisional ballot",
+        "mail-ballot ID",
+        "proof of citizenship to register",
+        "voter-roll checks",
+        "election integrity laws in general"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "https://www.mnsenaterepublicans.com/michael-kreun/ (caucus member page, read; nothing on the subject)",
+        "https://www.mnsenaterepublicans.com/?p=42209 (caucus release, April 2024, read)",
+        "sponsor list: covered by bulk bill data",
+        "blocked: https://ballotpedia.org/Michael_Kreun (403 on curl; the fetch tool returned an empty page)",
+        "web searches on name plus voter ID, photo ID, proof of citizenship, absentee, election integrity: no own-words hit beyond the 2024 release",
+        "scope: sitting state senator, term to Jan 2027; sources list him as a 2026 candidate; one source reports he lost the general election, not confirmed by a second source",
+        "not reviewed: campaign site (none found in search)"
+      ],
+      "found": 1,
+      "at": "2026-12-03T23:58:35.828Z",
       "by": "source-collector"
     }
   ]

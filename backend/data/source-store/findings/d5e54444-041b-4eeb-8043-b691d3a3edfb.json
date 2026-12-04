@@ -600,7 +600,79 @@
           "sha256": "79a554e25fd13bf370bf96dfb5b4aa262ca292ac77a78448ed9987c904539975"
         }
       }
+    },
+    {
+      "id": "70fb6423c8c5851b268879dadc119c449903869dd20b6a500365ff6cc7ef7d6b",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15576/41417",
+      "date": "2026-04-01",
+      "date_precision": "day",
+      "passage": "Trump’s order is not about election security, it is about undermining our democracy so he can artificially keep Republicans in control, regardless of the will of voters. We will not stand by while this administration attempts to erode the basic foundations of free and fair elections.",
+      "note": "Joint statement issued in the names of the Senate and House elections leaders, including Rep. Lee as House vice chair, on a March 31, 2026 federal executive order on election administration. The release describes the order as creating a national citizen list and limiting vote by mail, and says nearly 150,000 Minnesotans in small mail-ballot cities and townships would lose access.",
+      "subjects": [
+        "mail voting access",
+        "national list of citizens",
+        "federal control of election administration",
+        "election integrity in general"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:47:22.186Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "00f5c7252c382723e043a834a6b2a434e6dbbba4e859f66a2a1f4916fcf99e8c",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15576/41154",
+      "date": "2026-01-26",
+      "date_precision": "day",
+      "passage": "We stand firmly with Secretary of State Steve Simon in his refusal to comply with U.S. Attorney General Pam Bondi's unlawful demand for access to Minnesota's voter registration data.",
+      "note": "Joint statement by the House elections chair and Rep. Lee as vice chair, backing the Secretary of State's refusal of a federal request for the state's voter rolls. The release calls the request unlawful and a matter of Minnesotans' private data.",
+      "subjects": [
+        "voter-roll data requests",
+        "voter registration data privacy"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:47:22.186Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "no-ID voters and affidavits",
+        "mail-ballot ID",
+        "proof of citizenship to register",
+        "SAVE Act",
+        "voter-roll checks and data",
+        "non-citizen voting",
+        "election integrity laws in general"
+      ],
+      "places": [
+        "On the Record (0 meetings found)",
+        "official House member page and its full press-release list (56 items, 2023 to Nov 2026); read the profile and the elections-related releases",
+        "campaign site: none found by search",
+        "Ballotpedia: blocked: https://ballotpedia.org/Liz_Lee (empty page); candidate-survey page seen only as a search lead",
+        "Legislature member profile (lrl.mn.gov) seen as search lead; confirms House district 67A",
+        "news searches on name plus voter ID, photo ID, proof of citizenship, SAVE Act: nothing by her on these",
+        "sponsor list: covered by bulk bill data",
+        "Her Nov 2026 newsletter says she was returned to the House after the recent election"
+      ],
+      "found": 2,
+      "at": "2026-12-03T23:47:22.186Z",
+      "by": "source-collector"
+    }
+  ]
 }

@@ -372,6 +372,28 @@
           "sha256": "790d08be8d630d9648289391e9374602773c72b39dd6e3865bbec949f0b38f2d"
         }
       }
+    },
+    {
+      "id": "6dc710a5434764cf144720d4d017c17ed7c0433d676356c6a426083125d89f6a",
+      "kind": "own-words",
+      "url": "https://www.mnsenaterepublicans.com/wp-content/uploads/2026/03/2026-0304-SAVE-Act-Letter.pdf",
+      "date": "2026-02-27",
+      "date_precision": "day",
+      "passage": "As Minnesota State Senators and Representatives, and friendly neighbors to your home state of South Dakota, we write to urge the United States Senate to take immediate action on the Safeguard American Voter Eligibility Act (the SAVE Act).",
+      "note": "Joint letter to the U.S. Senate majority leader, dated Feb 27, 2026, signed by a list of Minnesota legislators that includes Rep. Patricia Mueller (House District 23B). It urges passage of the SAVE Act, which requires verifiable proof of citizenship to vote, and cites non-citizen participation and fraud. A statement issued jointly, not in her name alone.",
+      "subjects": [
+        "proof of citizenship to register or vote (SAVE Act)",
+        "non-citizen voting",
+        "election integrity"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:50:04.786Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -404,6 +426,33 @@
       ],
       "found": 1,
       "at": "2026-11-19T22:29:41.156Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID to register",
+        "proof of citizenship (SAVE Act)",
+        "mail-ballot ID",
+        "voter-roll checks",
+        "non-citizen voting",
+        "election integrity"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "official House member page and all news/newsletter items on it: nothing on the subject in her own releases (page listing scanned for voter ID, photo ID, election integrity, proof of citizenship, SAVE Act, voter roll, absentee, mail ballot)",
+        "campaign site: not found",
+        "blocked: https://ballotpedia.org/Patricia_Mueller (403)",
+        "blocked: https://www.albertleatribune.com/?p=783005 (error page)",
+        "news search on name plus subject words: a web search summary pointed to other members' statements and bills; nothing of her own words found",
+        "sponsor list: covered by bulk bill data",
+        "Revisor page for HF 2119 (2025) fetched: Mueller not shown as author in the text read",
+        "scope: a ballot-guide listing and a local news story name her as the 2026 incumbent in House District 23B; no official filing list reached"
+      ],
+      "found": 1,
+      "at": "2026-12-03T23:50:04.786Z",
       "by": "source-collector"
     }
   ]
