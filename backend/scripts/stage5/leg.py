@@ -24,7 +24,14 @@ needs the runner, then ends with one last line, which this tool turns into its e
 message. --say "<words>" does the same from the command line: it files the words, exactly as given, as the next
 `ANSWER-<leg>-<n>.md` and resumes (one desk step, not two). On `STOP question` and `STOP write` the file the leg named
 is printed above the last line, so the desk does not spend a step opening it. The session id and every run are kept in <stage5>/<xx>/desk/leg-<leg>.json.
-`sessions` prints `--session <transcript>` for every session of every leg on file, for close_state.py.
+`sessions` prints `--session <transcript>` for every session of every leg on file, for close_state.py, and, inside a
+leg, the running session too (its id is in STAGE5_LEG_SESSION; leg-<leg>.json gets it only when it ends). Never guess
+a transcript by date: the newest one in the project folder can be another session's (Minnesota 2026-12-03, 6.44M
+units read from the desk's own).
+
+🔴 A leg commits on the branch its worktree holds (Minnesota 2026-12-03: 256 files on a spec branch with an open pull
+request). So A and B start only on a branch of their own: never master, main or a detached HEAD, and never a branch
+with an open pull request, unless that pull request is the state's own (its branch names the state).
 
 The size cap (2026-11-14). A slim session starts small but nothing clears it, so every step re-reads all the steps
 before it: Tennessee's leg A grew from 14,000 to 322,000 tokens over 159 steps, leg B to 233,000 over 152. So a leg
@@ -90,6 +97,32 @@ def log_line():
     return 0
 
 
+def git_branch(wt):
+    if os.environ.get('STAGE5_TEST_BRANCH'): return os.environ['STAGE5_TEST_BRANCH']   # check_tools.py only
+    r = subprocess.run(['git', '-C', wt, 'branch', '--show-current'], capture_output=True, text=True)
+    return r.stdout.strip() if r.returncode == 0 else ''
+
+
+def open_prs(wt, branch):
+    """Open pull requests from this branch, as [(number, head)]; None when `gh` cannot say."""
+    r = subprocess.run(['gh', 'pr', 'list', '--head', branch, '--state', 'open', '--json', 'number,headRefName'], cwd=wt, capture_output=True, text=True)
+    if r.returncode: return None
+    try: return [(p['number'], p['headRefName']) for p in json.loads(r.stdout or '[]')]
+    except ValueError: return None
+
+
+def branch_refusal(wt, xx, branch, prs_of):
+    """Why a leg must not start on this worktree's branch, or ''. A leg commits on whatever branch it is on."""
+    fix = f'Give the leg a branch of its own: git -C {wt} switch -c stage5-<topic>-{xx} (or a fresh worktree on one).'
+    if branch in ('', 'master', 'main'): return f'REFUSED: the worktree is on {branch or "a detached HEAD"}, and a leg commits there. {fix}'
+    prs = prs_of(wt, branch)
+    if prs is None: print(f'⚠ could not ask GitHub whether {branch} has an open pull request; going on.', file=sys.stderr); return ''
+    mine = re.search(rf'(^|[-_/]){re.escape(xx)}([-_/]|$)', branch)
+    if prs and not mine:
+        return f"REFUSED: {branch} has an open pull request (#{prs[0][0]}) that is not this state's, and a leg commits on it. {fix}"
+    return ''
+
+
 def last_line(text):
     """(exit code, line) from a leg's reply: the last non-empty line must be one of the lines the rules list."""
     lines = [l.strip().strip('`') for l in (text or '').strip().splitlines() if l.strip().strip('`')]
@@ -104,20 +137,26 @@ def main():
     prof = load_profile(os.path.abspath(opt('--profile', required=True, usage=USAGE)))
     xx = opt('--state', required=True, usage=USAGE).lower(); S = prof['stage5'].rstrip('/'); desk = f'{S}/{xx}/desk'
     if leg == 'sessions':
-        out = []
+        ids = []
         for L in 'AB':
             f = f'{desk}/leg-{L}.json'
             if not os.path.exists(f): continue
-            st = json.load(open(f))
-            for sid in st.get('sessions') or [st['session_id']]:
-                p = U.find_session(sid, ROOTS)
-                if not p: raise SystemExit(f'leg {L}: no transcript on this machine for session {sid}')
-                out += ['--session', p]
+            st = json.load(open(f)); ids += [(L, s) for s in st.get('sessions') or [st['session_id']]]
+        live = os.environ.get('STAGE5_LEG_SESSION')   # the running leg session: on file only once it ends
+        if live and live not in [s for _, s in ids]: ids.append(('this', live))
+        out = []
+        for L, sid in ids:
+            p = U.find_session(sid, ROOTS)
+            if not p: raise SystemExit(f'leg {L}: no transcript on this machine for session {sid}')
+            out += ['--session', p]
         if not out: raise SystemExit(f'no leg on file in {desk}')
         print(' '.join(out)); return 0
     leg = leg.upper()
     if leg not in ('A', 'B'): raise SystemExit(USAGE)
     wt = os.path.abspath(opt('--worktree') or os.path.join(HERE, '..', '..', '..'))
+    if '--print' not in sys.argv:
+        why = branch_refusal(wt, xx, git_branch(wt), open_prs)
+        if why: raise SystemExit(why)
     state_file = f'{desk}/leg-{leg}.json'; state = json.load(open(state_file)) if os.path.exists(state_file) else None
     answer = opt('--answer'); cap = int(opt('--cap') or prof.get('slim_cap') or CAP); card = f'{S}/{xx}/CARD-{leg}.md'
     say = opt('--say')
