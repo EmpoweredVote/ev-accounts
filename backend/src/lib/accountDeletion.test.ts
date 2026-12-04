@@ -16,6 +16,7 @@ import {
   deleteAccountCompletely,
   workosDeleteByExternalId,
   checkSelfDeletion,
+  getSelfDeletionStatus,
   type DeletionDeps,
 } from './accountDeletion.js';
 import type { Queryable } from './pseudonymService.js';
@@ -23,13 +24,23 @@ import { env } from './env.js';
 
 const USER = '11111111-1111-1111-1111-111111111111';
 
+/** A database that answers the blocker check with `blockers` and the erase with `erased`. */
+function dbFor(order: string[], blockers: string[], erased = true, eraseError?: unknown): DeletionDeps['db'] {
+  return {
+    query: vi.fn(async (sql: string) => {
+      if (sql.includes('id_vault.account_delete_blockers')) { order.push('blockers'); return { rows: [{ blockers }] }; }
+      order.push('erase');
+      if (eraseError) throw eraseError;
+      return { rows: [{ erased }] };
+    }),
+  } as unknown as DeletionDeps['db'];
+}
+
 /** Deps whose every call is recorded, in one shared order list. */
 function makeDeps(order: string[], over: Partial<DeletionDeps> = {}): DeletionDeps {
   return {
     getEmail: vi.fn(async () => { order.push('getEmail'); return 'member@example.com'; }),
-    db: {
-      query: vi.fn(async () => { order.push('erase'); return { rows: [{ erased: true }] }; }),
-    } as unknown as DeletionDeps['db'],
+    db: dbFor(order, []),
     workos: { deleteByExternalId: vi.fn(async () => { order.push('workos'); return 'deleted' as const; }) },
     supabaseDeleteUser: vi.fn(async () => { order.push('supabase'); }),
     sendConfirmation: vi.fn(async () => { order.push('send'); return true; }),
@@ -45,10 +56,13 @@ describe('deleteAccountCompletely', () => {
     const order: string[] = [];
     const deps = makeDeps(order);
     const result = await deleteAccountCompletely(USER, deps);
-    expect(order).toEqual(['getEmail', 'erase', 'workos', 'supabase', 'send']);
+    expect(order).toEqual(['getEmail', 'blockers', 'erase', 'workos', 'supabase', 'send']);
     expect(result).toEqual({ nameErased: true, workosDeleted: true, emailSent: true });
-    // The erase goes through the SECURITY DEFINER function, with the account id as a parameter.
-    const [sql, params] = (deps.db.query as ReturnType<typeof vi.fn>).mock.calls[0];
+    // The blocker check and the erase go through SECURITY DEFINER functions, with the account id as a parameter.
+    const [bsql, bparams] = (deps.db.query as ReturnType<typeof vi.fn>).mock.calls[0];
+    expect(String(bsql)).toContain('id_vault.account_delete_blockers($1');
+    expect(bparams).toEqual([USER]);
+    const [sql, params] = (deps.db.query as ReturnType<typeof vi.fn>).mock.calls[1];
     expect(String(sql)).toContain('id_vault.erase_account_pseudonym($1');
     expect(params).toEqual([USER]);
     expect(deps.sendConfirmation).toHaveBeenCalledWith('member@example.com');
@@ -65,7 +79,7 @@ describe('deleteAccountCompletely', () => {
 
     const order2: string[] = [];
     const second = makeDeps(order2, {
-      db: { query: vi.fn(async () => { order2.push('erase'); return { rows: [{ erased: false }] }; }) } as unknown as DeletionDeps['db'],
+      db: dbFor(order2, [], false),
       workos: { deleteByExternalId: vi.fn(async () => { order2.push('workos'); return 'absent' as const; }) },
     });
     const result = await deleteAccountCompletely(USER, second);
@@ -125,7 +139,7 @@ describe('deleteAccountCompletely', () => {
   it('an erase error throws ERASE_FAILED and stops before WorkOS', async () => {
     const order: string[] = [];
     const deps = makeDeps(order, {
-      db: { query: vi.fn(async () => { throw Object.assign(new Error('name Blue-Otter clashes'), { code: '23505' }); }) } as unknown as DeletionDeps['db'],
+      db: dbFor(order, [], true, Object.assign(new Error('name Blue-Otter clashes'), { code: '23505' })),
     });
     await expect(deleteAccountCompletely(USER, deps)).rejects.toMatchObject({ code: 'ERASE_FAILED' });
     expect(deps.workos.deleteByExternalId).not.toHaveBeenCalled();
@@ -146,6 +160,50 @@ describe('deleteAccountCompletely', () => {
       supabaseDeleteUser: vi.fn(async () => { throw Object.assign(new Error('User not found'), { code: 'NOT_FOUND' }); }),
     });
     await expect(deleteAccountCompletely(USER, missing)).rejects.toMatchObject({ code: 'NOT_FOUND' });
+  });
+});
+
+describe('deleteAccountCompletely — a row that would block the deletion (review finding 2+3)', () => {
+  beforeEach(() => { vi.spyOn(console, 'error').mockImplementation(() => undefined); });
+  afterEach(() => { vi.restoreAllMocks(); });
+
+  for (const notify of [true, false]) {
+    it(`blocked (notify: ${notify}) → ACCOUNT_DELETE_BLOCKED with the table names; no erase, WorkOS, Supabase or email`, async () => {
+      const order: string[] = [];
+      const deps = makeDeps(order, { db: dbFor(order, ['inform.politician_answers', 'public.role_audit_log']) });
+      const err = await deleteAccountCompletely(USER, deps, { notify }).catch((e: unknown) => e);
+      expect(err).toMatchObject({ code: 'ACCOUNT_DELETE_BLOCKED', tables: ['inform.politician_answers', 'public.role_audit_log'] });
+      expect(order).toEqual(['getEmail', 'blockers']);
+      expect(deps.workos.deleteByExternalId).not.toHaveBeenCalled();
+      expect(deps.supabaseDeleteUser).not.toHaveBeenCalled();
+      expect(deps.sendConfirmation).not.toHaveBeenCalled();
+    });
+  }
+
+  it('a failed blocker check throws BLOCKER_CHECK_FAILED and erases nothing', async () => {
+    const order: string[] = [];
+    const deps = makeDeps(order, {
+      db: { query: vi.fn(async (sql: string) => {
+        if (sql.includes('account_delete_blockers')) throw Object.assign(new Error('x'), { code: '42883' });
+        order.push('erase'); return { rows: [{ erased: true }] };
+      }) } as unknown as DeletionDeps['db'],
+    });
+    await expect(deleteAccountCompletely(USER, deps)).rejects.toMatchObject({ code: 'BLOCKER_CHECK_FAILED' });
+    expect(order).toEqual(['getEmail']);
+    expect(deps.workos.deleteByExternalId).not.toHaveBeenCalled();
+    expect(deps.supabaseDeleteUser).not.toHaveBeenCalled();
+  });
+
+  it('a NULL answer (no blocking key) counts as none', async () => {
+    const order: string[] = [];
+    const deps = makeDeps(order, {
+      db: { query: vi.fn(async (sql: string) => {
+        if (sql.includes('account_delete_blockers')) return { rows: [{ blockers: null }] };
+        return { rows: [{ erased: true }] };
+      }) } as unknown as DeletionDeps['db'],
+    });
+    await expect(deleteAccountCompletely(USER, deps)).resolves.toMatchObject({ nameErased: true });
+    expect(deps.supabaseDeleteUser).toHaveBeenCalledWith(USER);
   });
 });
 
@@ -292,5 +350,29 @@ describe('checkSelfDeletion', () => {
     await expect(checkSelfDeletion(USER, 'DELETE', db(false, null))).resolves.toBe('ok');
     await expect(checkSelfDeletion(USER, 'delete', db(false, null))).resolves.toBe('CONFIRM_MISMATCH');
     await expect(checkSelfDeletion(USER, '', db(false, null))).resolves.toBe('CONFIRM_MISMATCH');
+  });
+});
+
+describe('getSelfDeletionStatus (GET /api/account/me/delete-check)', () => {
+  function db(staff: boolean, name: string | null, blockers: string[]): Queryable {
+    return {
+      query: vi.fn(async (sql: string) => {
+        if (sql.includes('public.user_roles')) return { rows: staff ? [{ one: 1 }] : [] };
+        if (sql.includes('id_vault.names_for_accounts')) return { rows: name ? [{ display_name: name }] : [] };
+        if (sql.includes('id_vault.account_delete_blockers')) return { rows: [{ blockers }] };
+        throw new Error(`unexpected SQL: ${sql}`);
+      }),
+    } as unknown as Queryable;
+  }
+
+  it('a vault name → mode name; none → mode word', async () => {
+    await expect(getSelfDeletionStatus(USER, db(false, 'Blue-Otter', []))).resolves.toEqual({ mode: 'name', staff: false, blocked: false });
+    await expect(getSelfDeletionStatus(USER, db(false, null, []))).resolves.toEqual({ mode: 'word', staff: false, blocked: false });
+  });
+  it('staff and blocked are reported, and the answer never carries the name or the tables', async () => {
+    const r = await getSelfDeletionStatus(USER, db(true, 'Blue-Otter', ['inform.politician_answers']));
+    expect(r).toEqual({ mode: 'name', staff: true, blocked: true });
+    expect(JSON.stringify(r)).not.toContain('Blue-Otter');
+    expect(JSON.stringify(r)).not.toContain('politician_answers');
   });
 });

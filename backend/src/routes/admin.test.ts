@@ -478,6 +478,26 @@ describe('DELETE /api/admin/accounts/:userId — one deletion module (decision 2
     expect(res.status).toBe(404);
   });
 
+  it('a blocked deletion → 409 naming the tables that hold rows', async () => {
+    mockDeleteAccountCompletely.mockRejectedValueOnce(Object.assign(new Error('x'), {
+      code: 'ACCOUNT_DELETE_BLOCKED', tables: ['inform.politician_answers', 'public.role_audit_log'],
+    }));
+    const res = await request(asAdmin).delete('/api/admin/accounts/member-9');
+    expect(res.status).toBe(409);
+    expect(res.body.code).toBe('ACCOUNT_DELETE_BLOCKED');
+    expect(res.body.error).toContain('inform.politician_answers');
+    expect(res.body.error).toContain('public.role_audit_log');
+    expect(res.body.tables).toEqual(['inform.politician_answers', 'public.role_audit_log']);
+  });
+
+  it('a failed blocker check → 500 BLOCKER_CHECK_FAILED', async () => {
+    mockDeleteAccountCompletely.mockRejectedValueOnce(Object.assign(new Error('x'), { code: 'BLOCKER_CHECK_FAILED' }));
+    vi.spyOn(console, 'error').mockImplementation(() => undefined);
+    const res = await request(asAdmin).delete('/api/admin/accounts/member-9');
+    expect(res.status).toBe(500);
+    expect(res.body.code).toBe('BLOCKER_CHECK_FAILED');
+  });
+
   it('a failed step → 500 with its code', async () => {
     mockDeleteAccountCompletely.mockRejectedValueOnce(Object.assign(new Error('x'), { code: 'ERASE_FAILED' }));
     vi.spyOn(console, 'error').mockImplementation(() => undefined);

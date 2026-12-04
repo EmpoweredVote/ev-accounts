@@ -4,6 +4,10 @@
  *
  * Order, and why:
  *   1. Read the email address. After step 3 WorkOS no longer has it, so it must be read first.
+ *   1b. Look for a row that would stop step 4: id_vault.account_delete_blockers (CA_0462) reads every NO ACTION /
+ *      RESTRICT foreign key to public.users or auth.users from the catalog and names the tables that still hold a
+ *      row for this account. Any hit throws ACCOUNT_DELETE_BLOCKED (with `tables`) BEFORE anything is erased: the
+ *      erase and the WorkOS delete cannot be undone, so they must not run for an account step 4 would refuse.
  *   2. Erase the public name: id_vault.erase_account_pseudonym (CA_0462). 🔴 It must run BEFORE step 4: the vault
  *      link that finds the name cascades away with the account row, after which the name cannot be found.
  *   3. Delete the WorkOS user (found by external_id = our account id). 404 = already gone. When no user carries the
@@ -14,8 +18,9 @@
  *      (`notify: false`); a failed send does not fail the deletion.
  *
  * Every step can be run again: the erase returns false when there is no name, WorkOS answers 'absent'. So a run
- * that failed part-way is finished by running it again. A failure in steps 2–4 throws an error whose `code` is
- * ERASE_FAILED, WORKOS_FAILED or ACCOUNT_DELETE_FAILED (NOT_FOUND when Supabase has no such user). It is logged
+ * that failed part-way is finished by running it again. A failure in steps 1b–4 throws an error whose `code` is
+ * BLOCKER_CHECK_FAILED, ACCOUNT_DELETE_BLOCKED, ERASE_FAILED, WORKOS_FAILED or ACCOUNT_DELETE_FAILED (NOT_FOUND when
+ * Supabase has no such user). It is logged
  * with the step and a status or database code only — never a name, an address or an error message.
  */
 import { pool } from './db.js';
@@ -30,7 +35,13 @@ const WORKOS_API = 'https://api.workos.com';
 /** Every WorkOS call gives up after this long; a timeout fails the step (WORKOS_FAILED) and a re-run retries it. */
 const WORKOS_TIMEOUT_MS = 10_000;
 
-export type DeletionErrorCode = 'ERASE_FAILED' | 'WORKOS_FAILED' | 'ACCOUNT_DELETE_FAILED' | 'NOT_FOUND';
+export type DeletionErrorCode =
+  | 'BLOCKER_CHECK_FAILED'
+  | 'ACCOUNT_DELETE_BLOCKED'
+  | 'ERASE_FAILED'
+  | 'WORKOS_FAILED'
+  | 'ACCOUNT_DELETE_FAILED'
+  | 'NOT_FOUND';
 
 export interface DeletionDeps {
   db: Queryable;
@@ -136,6 +147,18 @@ function stepFailed(step: string, code: DeletionErrorCode, cause: unknown): Erro
   return Object.assign(new Error(`Account deletion failed at step: ${step}`), { code, step, status });
 }
 
+/**
+ * The tables (schema.table) that hold a row for this account under a NO ACTION or RESTRICT foreign key, which would
+ * make the Supabase delete fail. Empty when none. Read through id_vault.account_delete_blockers (CA_0462).
+ */
+export async function findDeleteBlockers(userId: string, db: Queryable = pool): Promise<string[]> {
+  const { rows } = await db.query<{ blockers: string[] | null }>(
+    'SELECT id_vault.account_delete_blockers($1::uuid) AS blockers',
+    [userId],
+  );
+  return rows[0]?.blockers ?? [];
+}
+
 export async function deleteAccountCompletely(
   userId: string,
   deps: DeletionDeps = productionDeps(),
@@ -148,6 +171,19 @@ export async function deleteAccountCompletely(
     email = await deps.getEmail(userId);
   } catch (err) {
     console.error('[accountDeletion] email lookup failed', { status: statusOf(err) ?? 'unknown' });
+  }
+
+  // 1b. A row that would stop step 4. Nothing has been changed yet, so a failure or a hit here leaves the account whole.
+  const tables = await findDeleteBlockers(userId, deps.db).catch((err: unknown) => {
+    throw stepFailed('check_blockers', 'BLOCKER_CHECK_FAILED', err);
+  });
+  if (tables.length > 0) {
+    // Table names only: they say which kind of record is in the way, never whose.
+    console.error('[accountDeletion] deletion blocked', { tables });
+    throw Object.assign(new Error('Account deletion blocked by rows that point at the account'), {
+      code: 'ACCOUNT_DELETE_BLOCKED' as DeletionErrorCode,
+      tables,
+    });
   }
 
   // 2. The public name. Any database error, including a race with a rename, stops the deletion here.
@@ -212,21 +248,53 @@ export const NO_NAME_CONFIRM_WORD = 'DELETE';
  * privileges on behavior.pseudonyms itself.
  */
 export async function checkSelfDeletion(userId: string, confirm: string, db: Queryable = pool): Promise<SelfDeletionCheck> {
+  if (await isStaffAccount(userId, db)) return 'STAFF_ACCOUNT';
+
+  const name = await vaultName(userId, db);
+  const typed = confirm.trim();
+
+  if (name) return typed.toLowerCase() === name.trim().toLowerCase() ? 'ok' : 'CONFIRM_MISMATCH';
+  return typed === NO_NAME_CONFIRM_WORD ? 'ok' : 'CONFIRM_MISMATCH';
+}
+
+/** Any public.user_roles row (revoked too) or a public.admin_users row. */
+async function isStaffAccount(userId: string, db: Queryable): Promise<boolean> {
   const staff = await db.query<{ one: number }>(
     `SELECT 1 AS one
       WHERE EXISTS (SELECT 1 FROM public.user_roles WHERE user_id = $1)
          OR EXISTS (SELECT 1 FROM public.admin_users WHERE user_id = $1)`,
     [userId],
   );
-  if (staff.rows.length > 0) return 'STAFF_ACCOUNT';
+  return staff.rows.length > 0;
+}
 
+/** The current public name from the vault (null when the account has none). */
+async function vaultName(userId: string, db: Queryable): Promise<string | null> {
   const names = await db.query<{ display_name: string | null }>(
     'SELECT display_name FROM id_vault.names_for_accounts(ARRAY[$1::uuid])',
     [userId],
   );
-  const name = names.rows[0]?.display_name ?? null;
-  const typed = confirm.trim();
+  return names.rows[0]?.display_name ?? null;
+}
 
-  if (name) return typed.toLowerCase() === name.trim().toLowerCase() ? 'ok' : 'CONFIRM_MISMATCH';
-  return typed === NO_NAME_CONFIRM_WORD ? 'ok' : 'CONFIRM_MISMATCH';
+export interface SelfDeletionStatus {
+  /** 'name': the member types their public name; 'word': they type DELETE. The same rule checkSelfDeletion applies. */
+  mode: 'name' | 'word';
+  /** Staff accounts are removed by an administrator (the POST answers 403 STAFF_ACCOUNT). */
+  staff: boolean;
+  /** A row would stop the deletion (the POST answers 409 ACCOUNT_DELETE_BLOCKED). */
+  blocked: boolean;
+}
+
+/**
+ * What the delete dialog should ask for, decided by the server so the dialog and the POST cannot disagree.
+ * 🔴 Never returns the name, the email or the blocking table names.
+ */
+export async function getSelfDeletionStatus(userId: string, db: Queryable = pool): Promise<SelfDeletionStatus> {
+  const [staff, name, blockers] = await Promise.all([
+    isStaffAccount(userId, db),
+    vaultName(userId, db),
+    findDeleteBlockers(userId, db),
+  ]);
+  return { mode: name ? 'name' : 'word', staff, blocked: blockers.length > 0 };
 }
