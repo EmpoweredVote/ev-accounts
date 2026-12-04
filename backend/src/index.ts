@@ -5,6 +5,8 @@ import helmet from 'helmet';
 import cors from 'cors';
 import cookieParser from 'cookie-parser';
 import healthRouter from './routes/health.js';
+import geoRouter from './routes/geo.js';
+import { startGeoDatabase } from './lib/geoIp.js';
 import authRouter from './routes/auth.js';
 import signupRedesignRouter from './routes/signupRedesign.js';
 import accountRouter from './routes/account.js';
@@ -155,6 +157,7 @@ app.use(express.json());
 
 // Routes
 app.use('/api/health', healthRouter);
+app.use('/api/geo', geoRouter); // ev-cto 0043: coarse visitor location for analytics, looked up locally
 // Emails an alert on any 5xx under these two paths (at most one email an hour). See lib/signupAlerts.ts.
 app.use('/api/auth', signupErrorWatch(signupAlerts), authRouter);
 app.use('/api/signup', signupErrorWatch(signupAlerts), signupRedesignRouter);
@@ -358,6 +361,10 @@ if (env.NODE_ENV !== 'test' && !isLambda) {
         console.info(`[server] listening on port ${port}`);
         console.info(`[server] environment: ${env.NODE_ENV}`);
       });
+
+      // ev-cto 0043: load the DB-IP City Lite file for GET /api/geo. Fire-and-forget after the listener is
+      // up; until it loads (or if the download fails) /api/geo answers nulls. Refreshes every 30 days.
+      startGeoDatabase();
 
       // Warm the state overlap store, OUTSIDE the role branch so both roles get it.
       // Off unless GEO_OVERLAP_WARM_ON_BOOT is set: a boot that waits on PostGIS is a
