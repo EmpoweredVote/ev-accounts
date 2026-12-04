@@ -1,7 +1,12 @@
 // Harvest named portraits from Indiana CITY roster pages and write pipeline/matches.json for the
 // existing county headshot pipeline (fetch -> decide -> crop -> upload -> gen-migration).
 //
-// Run from this directory:  node harvest-cities.mjs
+// Run from this directory:  node harvest-cities.mjs [outDir] [place ...]
+//
+// 🔴 outDir DEFAULTS TO A NEW DIRECTORY, NEVER TO AN EXISTING ONE. Each batch keeps its own
+// pipeline directory, because matches.json is what fetch/crop/upload/gen-migration all read: a
+// second harvest written over the first would quietly rewrite the evidence behind a migration
+// that has already been applied.
 //
 // THE BINDING RULE, and why it is this one. A portrait is accepted for a person only when the
 // image's own `alt` attribute CONTAINS that person's full name as we hold it. Nothing is bound by
@@ -24,8 +29,28 @@
 import fs from 'node:fs';
 import { fetchPage, images } from './probe.mjs';
 
+// THE SECOND BINDING MODE: a page about ONE person.
+// Some cities (South Bend) publish no roster of portraits at all — each official has their own
+// page, whose single portrait carries an EMPTY alt. The alt rule above binds nothing there, and
+// "this city has no portraits" would be false.
+// 🔴 A one-person page is only a binding when TWO INDEPENDENT CARRIERS agree: the page's own URL
+//    slug and the image's filename must BOTH name the person. One of them alone is the filename
+//    rule this file exists to refuse — `Oliver-Davis-12.jpg` on a page about somebody else would
+//    pass a filename test, and a slug alone cannot tell a portrait from a building photo.
+//    Both are still only evidence; the operator approves the face from the contact sheet.
+const PER_PERSON = JSON.parse(fs.readFileSync('city-person-pages.json', 'utf8'));
+
 const ROSTERS = JSON.parse(fs.readFileSync('city-rosters.json', 'utf8'));
-const gap = JSON.parse(fs.readFileSync('local-live-gap-2026-12-04.json', 'utf8'));
+// 🔴 ALWAYS THE NEWEST GAP FILE. A batch run against a stale one re-offers people an earlier
+// migration already wired, and the pipeline would refuse them at P3 only after a review round.
+const GAP_FILE = fs.readdirSync('.').filter(f => /^local-live-gap-.*\.json$/.test(f)).sort().pop();
+const gap = JSON.parse(fs.readFileSync(GAP_FILE, 'utf8'));
+console.log(`gap file: ${GAP_FILE} — ${gap.length} faceless Indiana city officials in office today\n`);
+console.log();
+
+const OUT_DIR = process.argv[2] ?? 'pipeline';
+const ONLY = process.argv.slice(3);
+const wanted = place => !ONLY.length || ONLY.includes(place);
 
 const decodeEntities = s => s
   .replace(/&amp;/g, '&').replace(/&#0?39;/g, "'").replace(/&apos;/g, "'")
@@ -36,6 +61,12 @@ const decodeEntities = s => s
 const norm = s => decodeEntities(String(s)).replace(/\s+/g, ' ').trim();
 
 const matchesOn = (alt, fullName) => norm(alt).toLowerCase().includes(norm(fullName).toLowerCase());
+
+// Name words, lowercased: hyphens are word breaks (`Weast-Williamson` is two words), initials and
+// generational suffixes are dropped, and anything under three letters goes with them — a two-letter
+// token is `IN`, `Jr` or an initial, never a name a binding should rest on.
+const splitName = s => norm(s).toLowerCase().split(/[^a-zÀ-ɏ]+/i)
+  .filter(w => w.length > 2 && !/^(jr|sr|iii|iv|dr|the|and|for)$/.test(w));
 
 const pages = new Map();
 async function getImages(url) {
@@ -49,10 +80,12 @@ async function getImages(url) {
 
 const out = [];
 const report = [];
-let controlCrossCity = 0, controlNonsense = 0;
+let controlCrossCity = 0, controlNonsense = 0, controlSurnameNotFront = 0, controlLooseContains = 0;
 
-for (const [place, urls] of Object.entries(ROSTERS)) {
-  if (place.startsWith('_')) continue;
+const places = [...new Set([...Object.keys(ROSTERS), ...Object.keys(PER_PERSON)])].filter(p => !p.startsWith('_'));
+for (const place of places) {
+  if (!wanted(place)) continue;
+  const urls = ROSTERS[place] ?? [];
   const mine = gap.filter(r => (r.place ?? '') === place);
   const theirs = gap.filter(r => (r.place ?? '') && r.place !== place);
   const taken = new Map();   // image src -> person
@@ -84,6 +117,129 @@ for (const [place, urls] of Object.entries(ROSTERS)) {
     }
   }
 
+  // ─── THIRD BINDING MODE: alt = SURNAME, full name at the FRONT of the text beside it ───
+  // Lafayette (CivicPlus) labels each portrait with the surname alone — `alt="Ahlersmeyer"` — and
+  // puts the whole name in the text immediately after it:
+  //     alt "Ahlersmeyer"  >>  Lauren Ahlersmeyer  - District 4 Perry E. Brown  - District 3 …
+  // 🔴 A surname is NOT a person, and this file refuses a surname rule on its own: `in-county-deep-dive`
+  //    measured one and most hits were other people. So the surname is only half of this binding —
+  //    the other half is the FULL name, and it must be at the FRONT of the adjacent text.
+  // 🔴 THE FRONT IS THE WHOLE POINT. The text after ONE image carries the names of EVERY person
+  //    further down the list (read the probe line above: Ahlersmeyer's text runs on into Brown and
+  //    Downing). A "contains" test therefore matches all of them and binds the same face to the
+  //    whole council — the off-by-one class CONTROL 3 exists for. Only "starts with" names the
+  //    person this image belongs to. → the same rule as the citation gate: `LIKE 'prefix%'`.
+  // Both carriers must agree, and they are independent: the surname is in the image's own markup,
+  // the full name is in the document text. Neither is position, filename or size.
+  for (const url of urls) {
+    const { imgs } = await getImages(url);
+    for (const img of imgs) {
+      // 🔴 THE ALT IS A PART OF THE NAME, NOT ALWAYS THE WHOLE SURNAME. Lafayette labels
+      //    Melissa Weast-Williamson `"Williamson"` and Eileen Hession Weiss `"Hession-Weiss"`.
+      //    An `alt === surname` test refuses both, and "this city publishes no portrait of her"
+      //    would be false. So: every word of the alt must be a word of THIS person's name, and
+      //    their last name-word must be among them. The alt stays a carrier the text cannot
+      //    fake; the front-of-text rule below still decides WHICH person.
+      const altWords = splitName(img.alt);
+      if (!altWords.length) continue;
+      const after = norm(img.after).toLowerCase();
+      for (const p of mine) {
+        if (got.has(p.politician_id)) continue;
+        const words = splitName(p.full_name);
+        const surname = words[words.length - 1];
+        if (!surname || !altWords.includes(surname)) continue;
+        if (!altWords.every(w => words.includes(w))) continue;
+        const full = norm(p.full_name).toLowerCase();
+        // 🔴 FRONT of the field, never anywhere in it.
+        if (!after.startsWith(full)) {
+          console.log(`  ⚠ ${p.full_name}: alt "${norm(img.alt)}" is their surname, but the text beside it starts "${after.slice(0, 60)}…" — refused`);
+          controlSurnameNotFront++;
+          continue;
+        }
+        if (taken.has(img.src) && taken.get(img.src) !== p.politician_id) {
+          throw new Error(`CONTROL 3 FAILED: ${img.src} binds to two people — ${taken.get(img.src)} and ${p.politician_id} (${p.full_name})`);
+        }
+        taken.set(img.src, p.politician_id);
+        got.set(p.politician_id, {
+          field: 'alt-surname-text-front', score: 3,
+          text: `alt is their surname ("${norm(img.alt)}") and the text beside the image STARTS with their whole name`,
+          src: img.src, srcset: '', link: '', w: 0, h: 0,
+          page: url, near: norm(img.after).slice(0, 120), alt: norm(img.alt),
+        });
+      }
+      // 🔴 CONTROL 5 — THE PROPERTY THE FRONT-OF-TEXT TEST DEPENDS ON. The alt test above already
+      // narrows an image to the people who carry that surname. The front-of-text test only DECIDES
+      // anything when two or more of this city's people pass that alt test on the SAME image —
+      // that is, when they share a surname. So measure that, and nothing else.
+      //   Measured on Lafayette 2026-12-04: 0. Turning `startsWith` into `includes` and re-running
+      //   produced a byte-identical binding, which is the proof that the front test is NOT
+      //   load-bearing there. It is a second carrier held in reserve, and this file says so rather
+      //   than claiming a safeguard it has not watched work.
+      //   The fixture that DOES vary this property — two councillors surnamed Brown — is
+      //   `fixture-surname-collision.mjs`; run it before trusting mode 3 on a new city.
+      {
+        const share = mine.filter(p => {
+          const w = splitName(p.full_name);
+          return w.length && altWords.includes(w[w.length - 1]) && altWords.every(x => w.includes(x));
+        }).length;
+        if (share > 1) controlLooseContains = Math.max(controlLooseContains, share);
+      }
+    }
+  }
+
+  // ─── SECOND BINDING MODE: a page about ONE person ───
+  // Some cities publish no roster of portraits at all; each official has their own page and its
+  // single portrait carries an EMPTY alt. The alt rule above binds nothing there, and reporting
+  // "this city has no portraits" would be false.
+  //
+  // The page's URL slug must carry the WHOLE name. That is one carrier, and one carrier is the
+  // filename rule this file exists to refuse — so a second test does the work a second carrier
+  // would: an image that appears on MORE THAN ONE of the city's per-person pages is site chrome
+  // or a group photograph, and is dropped. What is left must be exactly one image.
+  //   • `page-per-person` — the filename ALSO names the person. Two independent carriers.
+  //   • `page-slug-only`  — the filename names nobody (`IMG_8577.jpeg`,
+  //     `2025-SB-City-Council-and-Clerk-43-scaled.jpg`). Bound, and ALWAYS badged "verify face",
+  //     because the only thing tying that file to that person is the page it sits on.
+  const pp = Object.entries(PER_PERSON[place] ?? {}).filter(([u, w]) => !u.startsWith('_') && !w.startsWith('_'));
+  if (pp.length) {
+    const pageImgs = new Map();
+    const seen = new Map();   // src -> how many of this city's person-pages carry it
+    for (const [url] of pp) {
+      const { imgs } = await getImages(url);
+      pageImgs.set(url, imgs);
+      imgCount += imgs.length;
+      for (const s of new Set(imgs.map(i => i.src))) seen.set(s, (seen.get(s) ?? 0) + 1);
+    }
+    for (const [url, who] of pp) {
+      const p = mine.find(x => x.full_name === who);
+      if (!p) { console.log(`  ⚠ ${who} is not among ${place}'s faceless people — skipped`); continue; }
+      if (got.has(p.politician_id)) continue;
+      const slug = decodeURIComponent(url).toLowerCase();
+      const parts = norm(p.full_name).replace(/[.,]/g, ' ').split(/\s+/)
+        .filter(w => w.length > 2 && !/^(jr|sr|iii|ii|iv|dr)$/i.test(w)).map(w => w.toLowerCase());
+      if (!parts.every(w => slug.includes(w))) {
+        console.log(`  ⚠ ${who}: the page slug does not carry the whole name — refused`); continue;
+      }
+      const own = (pageImgs.get(url) ?? []).filter(i => seen.get(i.src) === 1);
+      if (own.length !== 1) {
+        console.log(`  ⚠ ${who}: ${own.length} image(s) on this page alone — refused (needs exactly 1; an image shared with another person-page is chrome or a group shot)`);
+        continue;
+      }
+      const img = own[0];
+      const filenameNames = parts.every(w => decodeURIComponent(img.src).toLowerCase().includes(w));
+      if (taken.has(img.src)) throw new Error(`CONTROL 3 FAILED: ${img.src} binds to two people`);
+      taken.set(img.src, p.politician_id);
+      got.set(p.politician_id, {
+        field: filenameNames ? 'page-per-person' : 'page-slug-only', score: 3,
+        text: filenameNames
+          ? `the page slug and the filename both name them: ${slug.split('/').filter(Boolean).pop()} + ${img.src.split('/').pop().split('?')[0]}`
+          : `the page is about them (${slug.split('/').filter(Boolean).pop()}) and carries one image of its own; the filename names nobody`,
+        src: img.src, srcset: '', link: '', w: 0, h: 0,
+        page: url, near: norm(img.after || img.before), alt: norm(img.alt),
+      });
+    }
+  }
+
   for (const p of mine) {
     const c = got.get(p.politician_id);
     out.push({ id: p.politician_id, name: p.full_name, county: place, fips: '', titles: [p.title], cands: c ? [c] : [] });
@@ -99,8 +255,18 @@ console.log(`\nCONTROL 1  cross-city alt hits: ${controlCrossCity} (a non-zero c
 console.log(`CONTROL 2  nonsense-name hits: ${controlNonsense} (must be 0)`);
 console.log(`CONTROL 3  no image bound to two people, no person to two images — passed by construction above`);
 console.log(`CONTROL 4  ${totalBound} portrait(s) bound across ${report.filter(r => r.bound).length} city/cities`);
+console.log(`CONTROL 5  most people of one city passing the alt test on a single image: ${controlLooseContains || 1}`);
+if (controlLooseContains > 1) {
+  console.log(`           ▶ ${controlLooseContains} people share a surname here, so the FRONT-OF-TEXT test is what separates them. It is load-bearing on this corpus — read those bindings by eye.`);
+} else {
+  console.log(`           ⚠ No two people of any city here share a surname, so the alt test alone decides every binding and the`);
+  console.log(`             front-of-text test changes NOTHING. Measured, not assumed: 'startsWith' -> 'includes' gave a byte-identical`);
+  console.log(`             result on Lafayette. Do not report the front rule as a working safeguard for these pages.`);
+}
+console.log(`CONTROL 6  surname matched but the whole name was not at the FRONT of the text: ${controlSurnameNotFront} refusal(s) — each one printed above`);
 
-fs.mkdirSync('pipeline', { recursive: true });
-fs.writeFileSync('pipeline/matches.json', JSON.stringify(out, null, 1));
-fs.writeFileSync('harvest-report-2026-12-04.json', JSON.stringify({ report, controlCrossCity, controlNonsense }, null, 1));
-console.log(`\n${totalBound} of ${out.length} people have a portrait candidate; wrote pipeline/matches.json`);
+if (fs.existsSync(OUT_DIR + '/matches.json')) throw new Error('REFUSING: ' + OUT_DIR + '/matches.json already exists — give this batch its own directory');
+fs.mkdirSync(OUT_DIR, { recursive: true });
+fs.writeFileSync(OUT_DIR + '/matches.json', JSON.stringify(out, null, 1));
+fs.writeFileSync(OUT_DIR + '/harvest-report.json', JSON.stringify({ report, controlCrossCity, controlNonsense }, null, 1));
+console.log(`\n${totalBound} of ${out.length} people have a portrait candidate; wrote ${OUT_DIR}/matches.json`);
