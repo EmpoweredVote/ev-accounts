@@ -163,6 +163,24 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
 - **Date and source:** census Q1, 2026-10-29, Chris Andrews (`.planning/research/s3-prep-gun-policy/stage0/census.md`).
 - **Scope:** every census.
 
+### Census — a tax break that serves only the bill's own subject is not a second subject
+- **Ruling:** a tax preference limited to the bill's own on-topic object (a property-tax exemption for community
+  solar, a sales-tax preference for clean-energy equipment, a property-tax floor for nuclear plants) is not `taxes`
+  evidence. The `taxes` question asks how government balances total taxes against spending; a narrow preference that
+  only serves another topic's object is that topic's funding mechanism. The bill stays single-subject. A general rate
+  change, or a tax change for another subject, still makes it multi-subject while `taxes` is served.
+- **Date and source:** census Q1, 2026-12-03, Chris Andrews (`.planning/research/s3-prep-climate-change/stage0/census.md`).
+- **Scope:** every census.
+
+### Census — burning or moving fossil fuel is not producing it
+- **Ruling:** a part on fossil-fuel power plants or gas utilities (coal-plant retirement or operating limits, a bar on
+  new fossil generating plants, gas pipeline siting, gas-utility planning) is not `fossil-fuels` evidence: that
+  question is about production (drilling, leasing, output). It does not make a bill multi-subject while
+  `fossil-fuels` is served. A production part (leasing, drilling permits, output) still does.
+- **Date and source:** census Q2, 2026-12-03, Chris Andrews (`.planning/research/s3-prep-climate-change/stage0/census.md`);
+  rules the fossil-fuels annex line "Use, transport and export … are not production → `adjacent`" at the same time.
+- **Scope:** every census.
+
 ### Stage 1 sampling
 - **Ruling:** one coder row per board member. Absent = no row; an abstention = a row. For state laws: the prime
   sponsors plus a seeded draw of 2 Yea and 2 Nay per chamber per law, from identity-checked rows on each chamber's

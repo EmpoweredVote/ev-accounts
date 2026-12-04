@@ -4,7 +4,8 @@
   "title": "H.R.1 (119th) One Big Beautiful Bill Act (reconciliation) - includes $0 tax on suppressors, short-barrelled rifles and shotguns (2025 (119th Congress)) — Large reconciliation law; firearms part reportedly sets the National Firearms Act tax to $0 for suppressors, short-barrelled rifles, short-barrell",
   "urls": [
     "https://clerk.house.gov/Votes/2025190",
-    "https://web.archive.org/web/2024/2025/https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00372.htm"
+    "https://web.archive.org/web/2024/2025/https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00372.htm",
+    "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1191/vote_119_1_00372.htm"
   ],
   "version": "enrolled",
   "operative_text": "NFA tax change (per news snippets only): text not read",
@@ -1255,8 +1256,8 @@
         },
         {
           "name": "Cherfilus-McCormick",
-          "vote": "nay",
-          "politician_id": "3768a470-ae44-4621-bb46-7596653d2cf4"
+          "politician_id": "3768a470-ae44-4621-bb46-7596653d2cf4",
+          "vote": "nay"
         },
         {
           "name": "Chu",
@@ -1758,8 +1759,8 @@
         },
         {
           "name": "Meeks",
-          "vote": "nay",
-          "politician_id": "b2f09c72-ceda-4942-a7db-9f0c5f229713"
+          "politician_id": "b2f09c72-ceda-4942-a7db-9f0c5f229713",
+          "vote": "nay"
         },
         {
           "name": "Menendez",
@@ -1993,8 +1994,8 @@
         },
         {
           "name": "Scott, David",
-          "vote": "nay",
-          "politician_id": "281d268a-9f07-4bee-827f-94d7eb7d0716"
+          "politician_id": "281d268a-9f07-4bee-827f-94d7eb7d0716",
+          "vote": "nay"
         },
         {
           "name": "Sewell",
@@ -2008,8 +2009,8 @@
         },
         {
           "name": "Sherrill",
-          "vote": "nay",
-          "politician_id": "6609f174-6c1e-4fe9-afe6-2ed20f5f2463"
+          "politician_id": "6609f174-6c1e-4fe9-afe6-2ed20f5f2463",
+          "vote": "nay"
         },
         {
           "name": "Simon",
@@ -2289,8 +2290,8 @@
         },
         {
           "name": "Graham (SC)",
-          "vote": "yea",
-          "politician_id": "20aa1064-bbe7-484c-b779-28d99e92e608"
+          "politician_id": "20aa1064-bbe7-484c-b779-28d99e92e608",
+          "vote": "yea"
         },
         {
           "name": "Grassley (IA)",
@@ -2702,11 +2703,33 @@
           "vote": "nay"
         }
       ]
+    },
+    {
+      "date": "2025-07-01",
+      "body": "US Senate",
+      "motion": "On Passage of the Bill (H.R. 1 as amended), vote 372",
+      "kind": "roll-call",
+      "yes": 50,
+      "no": 50,
+      "body_size": 100,
+      "note": "names from: page text (tally line); member names not captured",
+      "members": []
+    },
+    {
+      "date": "2025-07-03",
+      "body": "US House",
+      "motion": "On Motion to Concur in the Senate Amendment, Roll Call 190",
+      "kind": "roll-call",
+      "yes": 218,
+      "no": 214,
+      "body_size": 435,
+      "note": "names from: page text (tally line); member names not captured",
+      "members": []
     }
   ],
   "provenance": {
-    "fetched_by": "A (source-collector subagents, gun-policy Stage 0, 2026-10-29)",
-    "fetched_at": "2026-10-29T23:15:37.091Z",
+    "fetched_by": "collector-A (source-collector subagents, climate-change Stage 0, 2026-12-03)",
+    "fetched_at": "2026-12-04T03:06:57.479Z",
     "method": "webfetch"
   }
 }
