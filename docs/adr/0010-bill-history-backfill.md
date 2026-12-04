@@ -4,6 +4,8 @@ status: accepted
 
 > **Decided 2026-12-04.** Placement and the former-member rule were decided by Chris Andrews on
 > 2026-12-04 (Task 1.2, `.planning/research/bill-history/backfill-size.md`, local planning folder).
+> Chris also ruled on 2026-12-04 that **Open States is the preferred source because it is open source**;
+> § 3 follows from that. (The task brief had said the opposite: LegiScan rows never overwritten.)
 > The rest was written as Task 1.3 of the bill-history build-out
 > (`.planning/todos/2026-12-03-bill-history-00-INDEX.md`) and is accepted when this file merges.
 > The Open States importer (Task 3.1), the WA overlap check (3.2), the loads (3.3, 4.x) and the
@@ -21,7 +23,8 @@ and they sometimes disagree. This record says where the history goes, how a bill
 recognised in the other, which source wins, and how votes reach the right person.
 
 We decided: **the history goes into the existing tables with `source = 'openstates'`; a session belongs
-to exactly one source; LegiScan rows are never touched; votes and sponsors attach only through a trusted
+to exactly one source; Open States is the preferred source and LegiScan fills only what it lacks;
+the two never mix inside one session; votes and sponsors attach only through a trusted
 Open States person id; former members we do not hold are not stored; party is never read.**
 
 ## 1. Where history lives
@@ -30,7 +33,8 @@ Open States person id; former members we do not hold are not stored; party is ne
   `legislative_bill_cosponsors`, `legislative_votes`.
 - Window: every Open States session from **2017** that starts before the first session LegiScan holds
   for that state. For the 14 annual-session states (AZ CO FL HI ID IN KY MD MS MO OR SD UT VA) that
-  includes 2023–24. Going back further is a per-state decision for Task 2.8's target list, not a change
+  includes 2023–24. The sessions LegiScan holds then move to Open States state by state (§ 3).
+  Going back further is a per-state decision for Task 2.8's target list, not a change
   to this record.
 - Every bill in a loaded session is stored. Votes and cosponsorships are stored only for people we hold
   (§ 5).
@@ -78,8 +82,9 @@ the form `2023-2024 Washington Regular Session` and the LegiScan id.
 
 - **Sessions are matched in a reviewed file, not at run time.** `backend/data/bill-history/session-crosswalk.tsv`
   holds one row per Open States session the backfill touches: state, Open States identifier, its
-  classification (primary or special), start and end year, and the LegiScan session id it matches, or
-  `none`.
+  classification (primary or special), start and end year, the LegiScan session id it matches (or
+  `none`), and which source holds the session in the database (`openstates` or `legiscan`, with a note
+  saying why when it is `legiscan`).
 - A row is matched when the state, the start and end years, and the primary/special class agree. A
   special session also needs the same ordinal (first, second …) or the same dates. Anything else is
   `none` with a note.
@@ -89,26 +94,41 @@ the form `2023-2024 Washington Regular Session` and the LegiScan id.
 
 ## 3. Precedence
 
-**A session belongs to exactly one source.**
+**Open States is the preferred source** (Chris, 2026-12-04). It is open source: its data and code are
+public, anyone can check or correct them, and it carries no query cap. LegiScan is a closed service
+capped at 10,000 queries a month, shared with production, and its links to people were made by name
+(ADR 0009). ADR 0009 already makes the Open States person id the primary id for state legislators.
 
-- **LegiScan rows are never changed by the Open States importer.** Every upsert it runs conflicts only
-  on its own ids, and every `DO UPDATE` carries `WHERE <table>.source = 'openstates'`.
-- **A session the crosswalk matches to a LegiScan session is not loaded.** Open States writes nothing
-  into it: no bills, no votes, no cosponsors, not even bills LegiScan lacks.
-- **Where both sources hold a session, differences are logged, never resolved.** The overlap check (Task
-  3.2 for WA, then once per state before its load) compares the two and writes a report: bills matched,
-  bills in only one source, and for matched bills each member vote that differs (same person, same bill,
-  same date, different position). Nothing picks a winner.
-- **Filling gaps inside a LegiScan session is not decided here.** If the overlap reports show that
-  Open States holds bills or roll calls LegiScan lacks in a useful number, a later amendment to this
-  record may allow it. It would then also need the LegiScan importer to look up the cross-source key
-  before it inserts, so the next weekly run does not add the same bill a second time.
-- **If LegiScan later loads a session Open States already holds**, LegiScan wins. The Open States rows
-  for that session are deleted in a migration that records their counts in its header, after an
-  overlap check.
-- Cosponsor rows have no `source` column. They take their source from their bill. The Open States
-  importer writes cosponsors only on `openstates` bills, and LegiScan only on its own, so the bill is a
-  reliable record of where a cosponsor row came from.
+**A session belongs to exactly one source.** Rows of two sources never mix inside one session, so a
+reader never has to choose between two copies of one bill or one vote.
+
+- **Sessions LegiScan does not hold** (everything before 2023, and 2023–24 in the annual-session
+  states): Open States, from the start.
+- **Sessions LegiScan holds today (about 2023–2026):** they move to Open States one state at a time.
+  For each state:
+  1. The overlap check (Task 3.2 for WA, then once per state) compares the two sources for that
+     session and writes a report: bills matched, bills in only one source, and for matched bills each
+     member vote that differs (same person, same bill, same date, different position). Differences are
+     logged and counted, never resolved by picking a value row by row.
+  2. If the check shows Open States holds the session as well as LegiScan does, or better, one
+     migration deletes that session's LegiScan bills, votes and cosponsors and records their counts in
+     its header; the Open States importer then loads it. The crosswalk row is marked `openstates`.
+  3. If Open States is clearly worse for that session (for example no member votes: MO, PR, MA before
+     2025), the session stays LegiScan and the crosswalk row says why.
+- **The current session stays on LegiScan's weekly feed for now.** The Open States dump is monthly, so
+  it lags the live session by up to a month. Whether to replace the weekly LegiScan job with an Open
+  States feed is a separate decision; until it is made, the current session is LegiScan's and moves to
+  Open States after it closes, by the steps above.
+- **The LegiScan importer never loads a session the crosswalk marks `openstates`.** Task 3.1 adds that
+  check to `src/lib/legiscan/refresh.ts`, so the weekly job cannot re-create rows the swap deleted.
+- **Each importer changes only its own rows.** Upserts conflict only on the importer's own ids, and
+  every `DO UPDATE` carries `WHERE <table>.source = '<its source>'`. A swap is done by a migration,
+  never by one importer overwriting the other's rows.
+- **Disk IO of a swap.** Deleting a session's LegiScan votes reads them by `session_id`
+  (`idx_leg_votes_session`). One state's two sessions at a time, with a size and IO check after each
+  (§ 7).
+- Cosponsor rows have no `source` column. They take their source from their bill. Each importer writes
+  cosponsors only on its own bills, so the bill is a reliable record of where a cosponsor row came from.
 
 ## 4. The `source` values
 
@@ -189,7 +209,13 @@ filters on. On 2026-12-04 those are:
 ## Consequences
 
 - Task 3.1 builds the importer to these rules, with a migration that adds the `legislative_bills
-  (session_id)` index and drops the two duplicates, and starts `session-crosswalk.tsv` with WA.
+  (session_id)` index and drops the two duplicates, starts `session-crosswalk.tsv` with WA, and makes
+  the LegiScan refresh skip sessions the crosswalk marks `openstates`.
+- Moving the 2023–2026 LegiScan sessions to Open States adds per-state swap work (check, delete, load)
+  to the Phase 4 template. The swap roughly replaces rows rather than adding them, so it changes the
+  4.4 GB estimate little; the index churn from the delete is reclaimed by autovacuum, not returned to disk.
+- A later decision may replace the weekly LegiScan job with an Open States feed. That would end the
+  LegiScan query cap problem; this record does not decide it.
 - Readers that show a member's record (Stage 5 from Task 3.4, profiles) see both sources in one place.
   They do not need to know which source a row came from, except to show it.
 - A sitting member's history is only as complete as the id map. A member with no trusted `openstates`
