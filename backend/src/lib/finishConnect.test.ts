@@ -130,3 +130,10 @@ describe('finishConnect: the name rules run before any side effect', () => {
     expect(await finishConnect({ ...input, name: 'f_u_c_k_1', nameSource: 'generated' })).toEqual({ ok: false, code: 'NAME_BLOCKED' });
   });
 });
+
+describe('finishConnect: a code locked to another account (CA_0460)', () => {
+  it('the database CODE_RESERVED becomes CODE_RESERVED', async () => {
+    poolQuery.mockRejectedValue(new Error('CODE_RESERVED'));
+    expect(await finishConnect(input)).toEqual({ ok: false, code: 'CODE_RESERVED' });
+  });
+});

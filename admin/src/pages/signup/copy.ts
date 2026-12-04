@@ -36,9 +36,11 @@ export const COPY = {
       used: 'This code has already been used. Each code works once. Ask the person who gave it to you for a new one.',
       expired: 'This code has expired. Codes last 30 days. Ask the person who gave it to you for a new one.',
       own_code: "This code was created by your own account, so you can't use it. Use a code that someone else gave you.",
+      reserved: 'This invite was sent to one particular account. Sign in with the email address it was sent to, then open the link in that email again.',
       rate: 'Too many tries. Please wait a few minutes and try again.',
       down: "We couldn't check the code right now. Please try again.",
     },
+    reservedSignIn: 'Sign in',
   },
   who: {
     heading: 'Who you are, kept sealed',

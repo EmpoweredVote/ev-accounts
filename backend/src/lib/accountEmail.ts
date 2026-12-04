@@ -59,3 +59,43 @@ export async function resolveShownEmail(userId: string, supabaseEmail: string | 
   if (!isPlaceholderEmail(supabaseEmail)) return supabaseEmail ?? '';
   return (await getWorkosEmail(userId)) ?? '';
 }
+
+/**
+ * Admin lists and pages: put the real address in place of a placeholder (new sign-ups), looked up in WorkOS by the
+ * row's account id. A placeholder that WorkOS cannot resolve becomes '' — the placeholder is never shown. Rows with
+ * a real address are returned as they are, with no WorkOS call. Admin lists are small (tens of accounts).
+ */
+export async function withShownEmails<T extends { email?: unknown }>(rows: T[], idKey: string = 'id'): Promise<T[]> {
+  return Promise.all(rows.map(async (row) => {
+    const email = typeof row.email === 'string' ? row.email : null;
+    if (!isPlaceholderEmail(email)) return row;
+    const id = (row as Record<string, unknown>)[idKey];
+    const real = typeof id === 'string' ? await getWorkosEmail(id) : null;
+    return { ...row, email: real ?? '' };
+  }));
+}
+
+/**
+ * The account id for a REAL email address. New sign-ups keep only a placeholder in Supabase, so the address is
+ * looked up in WorkOS (its list endpoint DOES filter by `email`) and the user's external_id is our account id.
+ * Only an exact (case-insensitive) match is accepted. Returns null when nobody has that address.
+ */
+export async function findAccountIdByEmail(email: string): Promise<string | null> {
+  if (!env.WORKOS_API_KEY) return null;
+  const wanted = email.trim().toLowerCase();
+  try {
+    const res = await fetch(`${WORKOS_API}/user_management/users?email=${encodeURIComponent(wanted)}`, {
+      headers: { Authorization: `Bearer ${env.WORKOS_API_KEY}` },
+    });
+    if (!res.ok) {
+      console.error('[accountEmail] WorkOS email search failed with status', res.status);
+      return null;
+    }
+    const body = (await res.json()) as { data?: Array<{ email?: unknown; external_id?: unknown }> };
+    const hit = (body.data ?? []).find((u) => typeof u.email === 'string' && u.email.toLowerCase() === wanted);
+    return hit && typeof hit.external_id === 'string' ? hit.external_id : null;
+  } catch (err) {
+    console.error('[accountEmail] WorkOS email search failed:', err);
+    return null;
+  }
+}

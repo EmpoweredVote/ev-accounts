@@ -1,6 +1,10 @@
 import React, { useEffect, useState } from 'react';
 import { useParams, Link, useNavigate } from 'react-router';
 import { apiFetch } from '../../lib/api';
+import { signupRedesignEnabled } from '../../lib/signupFlag';
+import { promoteCopy } from './promoteCopy';
+
+const PROMOTE = promoteCopy(signupRedesignEnabled);
 import { RolesTab } from '../../components/RolesTab';
 import type { Role } from '../../components/RolesTab';
 
@@ -244,13 +248,13 @@ export function AccountDetailPage() {
     setActionError(null);
     setPromotionLoading(true);
     try {
-      await apiFetch(`/admin/accounts/${userId}/promote`, {
+      const r = await apiFetch<{ email_sent?: boolean; reused?: boolean }>(`/admin/accounts/${userId}/promote`, {
         method: 'POST',
         body: JSON.stringify({ note: promoteNote || undefined }),
       });
       setShowPromoteModal(false);
       setPromoteNote('');
-      setPromotionSuccess('Account successfully promoted to Connected tier.');
+      setPromotionSuccess(PROMOTE.success(r ?? {}));
       fetchAccount();
       // Refresh promotion history
       setPromotionPage(1);
@@ -984,7 +988,7 @@ export function AccountDetailPage() {
               disabled={actionLoading}
               className="px-4 py-2 bg-ev-teal hover:bg-ev-teal/90 disabled:opacity-50 text-white text-sm font-medium rounded-md transition-colors"
             >
-              Promote to Connected
+              {PROMOTE.button}
             </button>
           )}
 
@@ -1053,9 +1057,9 @@ export function AccountDetailPage() {
       {showPromoteModal && (
         <div className="fixed inset-0 bg-black/50 z-50 flex items-center justify-center">
           <div className="bg-white dark:bg-gray-900 rounded-lg shadow-xl p-6 max-w-md w-full mx-4">
-            <h2 className="text-lg font-semibold text-gray-900 dark:text-white mb-3">Promote to Connected</h2>
+            <h2 className="text-lg font-semibold text-gray-900 dark:text-white mb-3">{PROMOTE.title}</h2>
             <p className="text-sm text-gray-700 dark:text-gray-300 mb-4">
-              Promote <strong>{account.display_name}</strong> from Inform to Connected tier?
+              {PROMOTE.question(account.display_name || 'this account')}
             </p>
             <textarea
               value={promoteNote}
@@ -1081,7 +1085,7 @@ export function AccountDetailPage() {
                 disabled={promotionLoading}
                 className="px-4 py-2 bg-ev-teal hover:bg-ev-teal/90 disabled:opacity-50 text-white text-sm font-medium rounded-md transition-colors"
               >
-                {promotionLoading ? 'Promoting...' : 'Promote to Connected'}
+                {promotionLoading ? PROMOTE.busy : PROMOTE.confirm}
               </button>
             </div>
           </div>

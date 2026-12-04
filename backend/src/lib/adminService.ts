@@ -15,6 +15,7 @@
  * logAdminAction() writes to public.admin_audit_log via supabaseAdmin.
  */
 
+import { withShownEmails } from './accountEmail.js';
 import { supabaseAdmin, adminRpc } from './supabase.js';
 import { pool } from './db.js';
 import { executeDemotion } from './empowerService.js';
@@ -96,9 +97,10 @@ export async function listAccounts(
 
   if (error) throw new Error(error.message);
 
-  const result = data as { accounts: unknown[]; total: number; page: number; pages: number };
+  const result = data as { accounts: Array<{ email?: unknown }>; total: number; page: number; pages: number };
   return {
-    accounts: result.accounts ?? [],
+    // New sign-ups keep a placeholder in Supabase; show the real address from WorkOS (R4).
+    accounts: await withShownEmails(result.accounts ?? []),
     total: result.total ?? 0,
     page: result.page ?? page,
     pages: result.pages ?? 1,
@@ -126,6 +128,8 @@ export async function getAccountDetail(userId: string): Promise<Record<string, u
   }
 
   const result = (data ?? {}) as Record<string, unknown>;
+  // New sign-ups keep a placeholder in Supabase; show the real address from WorkOS (R4).
+  result.email = (await withShownEmails([{ id: userId, email: result.email }]))[0]!.email;
 
   // Enrich roles with scope columns from getUserRoles (get_user_roles RPC returns
   // feature_scope, jurisdiction_geoid, and resource_id which may be absent from

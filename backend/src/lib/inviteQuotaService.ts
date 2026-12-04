@@ -7,6 +7,7 @@
  * All queries use pool.query() — NEVER PostgREST — per critical production pattern.
  */
 
+import { withShownEmails } from './accountEmail.js';
 import { pool } from './db.js';
 
 interface GenerateResult {
@@ -183,5 +184,6 @@ export async function getInviteOverrides(): Promise<InviteOverride[]> {
     WHERE cp.invite_cap_override IS NOT NULL
     ORDER BY u.display_name
   `);
-  return rows;
+  // New sign-ups keep a placeholder in Supabase; show the real address from WorkOS (R4).
+  return withShownEmails(rows as InviteOverride[], 'user_id');
 }

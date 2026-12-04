@@ -154,6 +154,25 @@ describe('screen 1: code + what Connect is (D20, D33)', () => {
     expect(calls.find((c) => c.url.endsWith('/check-code'))!.auth).toBe('Bearer TOK');
   });
 
+  it('a code locked to another account (admin Connect invite, CA_0460): says to sign in with that account, offers sign-in, does not move on', async () => {
+    state.codeStatus = 'reserved';
+    const m = await mount(routes, '/signup/connect');
+    await enterCode(m);
+    expect(m.container.querySelector('#su-invite-err')!.textContent).toBe(COPY.code.errors.reserved);
+    expect(headingText(m)).toBe('Join Empowered Vote Connect');
+    const signInLink = [...m.container.querySelectorAll('a')].find((a) => a.textContent === COPY.code.reservedSignIn);
+    expect(signInLink?.getAttribute('href')).toMatch(/^\/login/);
+  });
+
+  it('signed in with the wrong account: the reserved message, and no sign-in link', async () => {
+    signIn();
+    state.codeStatus = 'reserved';
+    const m = await mount(routes, '/signup/connect');
+    await enterCode(m);
+    expect(m.container.querySelector('#su-invite-err')!.textContent).toBe(COPY.code.errors.reserved);
+    expect([...m.container.querySelectorAll('a')].some((a) => a.textContent === COPY.code.reservedSignIn)).toBe(false);
+  });
+
   it('a rate-limited check says to wait', async () => {
     state.codeHttp = 429;
     const m = await mount(routes, '/signup/connect');
@@ -354,6 +373,15 @@ describe('failures keep nothing (D24) and keep what was typed', () => {
     await blur(byId(m, 'su-name'));
     await flush();
     expect(m.container.querySelector('[aria-live="polite"]')!.textContent).toBe('FreeName99 is available.');
+  });
+
+  it('CODE_RESERVED at the last step shows the reserved message in the code panel', async () => {
+    signIn();
+    state.finishHttp = 403; state.finishBody = { code: 'CODE_RESERVED' };
+    const m = await mount(routes, '/signup/connect');
+    await toWho(m); await fillWho(m);
+    await submit(form(m)); await flush();
+    expect(text(m)).toContain(COPY.code.errors.reserved);
   });
 
   it('"someone used it first": the race panel takes a new code and finishes WITHOUT retyping name or address', async () => {
