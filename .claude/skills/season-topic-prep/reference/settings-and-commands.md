@@ -41,6 +41,11 @@
 | Topic list hash for a single-subject verdict | `npm run source-store --prefix backend -- topic-list-hash --season open\|draft\|<uuid>` |
 | Read-only query (one SQL file, inside `BEGIN READ ONLY … ROLLBACK`) | `npm run db:ro --prefix backend -- --file <abs .sql> [--json]` |
 | Identity check (roll-call names to roster people) | `npm run census:identity --prefix backend -- --rollcalls <abs json> --sessions <abs json> --roster <abs tsv> --out <abs json>` |
+| Census votes from the datasets on disk (run from `backend/`) | `python3 -I scripts/census-votes.py sessions --ds <root> --state XX` · `find --ds <root> --state XX --year YYYY --bill <n>` · `link --ds <root> --picks <abs tsv> --idmap <tsv> [--idmap …] --out <abs json>` · `xcheck --linked <abs json> --official <abs json> … --roster <abs tsv> --out <abs json> [--tamper]` |
+| Member ids held in the database, for a roster (run from `backend/`) | `npx tsx scripts/member-ids/export-member-ids.ts --roster <abs tsv with politician_id> --out <abs tsv>` |
+
+The data sources a census reads (datasets, ID maps, state APIs), with what each gives and when it was last tested,
+are in [stage0-census.md](stage0-census.md#data-sources-for-votes-and-names).
 
 `--research <dir>` joins `<dir>/rows.tsv` onto the database rows. `--research-only <dir>` uses `rows.tsv` alone
 (for a frozen test set). Every file path passed to `db:ro` and `census:identity` must be absolute too.

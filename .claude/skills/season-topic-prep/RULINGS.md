@@ -144,6 +144,16 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
   2024 Senate).
 - **Scope:** every census.
 
+### Census — votes come from data first
+- **Ruling:** a census takes each roll call and its voters' ids from data we already hold (the LegiScan and Open
+  States datasets on disk, the Stage 5 ID maps, the state and federal APIs) before any collector fetches a vote.
+  Collectors read the operative text, and the official record for each roll call, which every ID link is
+  cross-checked against (a positive-controlled check; the official tally wins where the two differ). Only a law
+  with no roll call in the data goes by printed names and official member lists.
+- **Date and source:** "Method — hybrid census", 2026-12-04, Chris Andrews
+  (`.planning/research/s3-prep-abortion/stage0/census.md` § 1 and § Rulings).
+- **Scope:** every census.
+
 ### Census — private funding of election offices
 - **Ruling:** a ban on private funding of election offices is not campaign-finance evidence. It does not make a
   bill multi-subject while `campaign-finance` is served.
