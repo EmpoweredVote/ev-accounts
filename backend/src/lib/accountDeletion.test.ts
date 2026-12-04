@@ -19,6 +19,7 @@ import {
   type DeletionDeps,
 } from './accountDeletion.js';
 import type { Queryable } from './pseudonymService.js';
+import { env } from './env.js';
 
 const USER = '11111111-1111-1111-1111-111111111111';
 
@@ -98,6 +99,29 @@ describe('deleteAccountCompletely', () => {
     expect(result).toEqual({ nameErased: true, workosDeleted: true, emailSent: false });
   });
 
+  it('notify: false sends no email (admin path), and the default sends one', async () => {
+    const quiet = makeDeps([]);
+    const r1 = await deleteAccountCompletely(USER, quiet, { notify: false });
+    expect(quiet.sendConfirmation).not.toHaveBeenCalled();
+    expect(r1.emailSent).toBe(false);
+    expect(quiet.supabaseDeleteUser).toHaveBeenCalledWith(USER);
+
+    const loud = makeDeps([]);
+    const r2 = await deleteAccountCompletely(USER, loud, {});
+    expect(loud.sendConfirmation).toHaveBeenCalledWith('member@example.com');
+    expect(r2.emailSent).toBe(true);
+  });
+
+  it('passes the real address to the WorkOS step (for the email fallback), never a placeholder', async () => {
+    const real = makeDeps([]);
+    await deleteAccountCompletely(USER, real);
+    expect(real.workos.deleteByExternalId).toHaveBeenCalledWith(USER, 'member@example.com');
+
+    const placeholder = makeDeps([], { getEmail: vi.fn(async () => 'x1@signup-placeholder.invalid') });
+    await deleteAccountCompletely(USER, placeholder);
+    expect(placeholder.workos.deleteByExternalId).toHaveBeenCalledWith(USER, null);
+  });
+
   it('an erase error throws ERASE_FAILED and stops before WorkOS', async () => {
     const order: string[] = [];
     const deps = makeDeps(order, {
@@ -153,6 +177,87 @@ describe('workosDeleteByExternalId', () => {
     await expect(workosDeleteByExternalId(USER)).rejects.toThrow();
   });
 
+  it('every WorkOS call carries a timeout signal', async () => {
+    fetchMock.mockResolvedValueOnce(res(200, { id: 'user_01ABC' }));
+    fetchMock.mockResolvedValueOnce(res(202));
+    await workosDeleteByExternalId(USER);
+    for (const call of fetchMock.mock.calls) expect(call[1]?.signal).toBeInstanceOf(AbortSignal);
+  });
+
+  it('a timeout throws, and deleteAccountCompletely reports WORKOS_FAILED', async () => {
+    fetchMock.mockRejectedValueOnce(Object.assign(new Error('The operation was aborted due to timeout'), { name: 'TimeoutError' }));
+    await expect(workosDeleteByExternalId(USER)).rejects.toThrow();
+    vi.spyOn(console, 'error').mockImplementation(() => undefined);
+    const deps = makeDeps([], {
+      workos: { deleteByExternalId: vi.fn(async () => { throw Object.assign(new Error('timeout'), { name: 'TimeoutError' }); }) },
+    });
+    await expect(deleteAccountCompletely(USER, deps)).rejects.toMatchObject({ code: 'WORKOS_FAILED' });
+  });
+
+  it('a 404 on DELETE after a found user is absent, and the deletion continues', async () => {
+    fetchMock.mockResolvedValueOnce(res(200, { id: 'user_01ABC' }));
+    fetchMock.mockResolvedValueOnce(res(404));
+    await expect(workosDeleteByExternalId(USER)).resolves.toBe('absent');
+
+    const deps = makeDeps([], { workos: { deleteByExternalId: workosDeleteByExternalId } });
+    fetchMock.mockResolvedValueOnce(res(200, { id: 'user_01ABC' }));
+    fetchMock.mockResolvedValueOnce(res(404));
+    const result = await deleteAccountCompletely(USER, deps);
+    expect(result.workosDeleted).toBe(false);
+    expect(deps.supabaseDeleteUser).toHaveBeenCalledWith(USER);
+  });
+
+  it('no WORKOS_API_KEY is absent, with no fetch made', async () => {
+    const saved = env.WORKOS_API_KEY;
+    (env as { WORKOS_API_KEY?: string }).WORKOS_API_KEY = undefined;
+    try {
+      await expect(workosDeleteByExternalId(USER, 'member@example.com')).resolves.toBe('absent');
+      expect(fetchMock).not.toHaveBeenCalled();
+    } finally {
+      (env as { WORKOS_API_KEY?: string }).WORKOS_API_KEY = saved;
+    }
+  });
+
+  it('fallback: no external_id match, one unlinked user with the address → deleted', async () => {
+    fetchMock.mockResolvedValueOnce(res(404));
+    fetchMock.mockResolvedValueOnce(res(200, { data: [{ id: 'user_01UNL', email: 'Member@Example.com', external_id: null }] }));
+    fetchMock.mockResolvedValueOnce(res(202));
+    await expect(workosDeleteByExternalId(USER, 'member@example.com')).resolves.toBe('deleted');
+    expect(fetchMock.mock.calls[1][0]).toBe('https://api.workos.com/user_management/users?email=member%40example.com');
+    expect(fetchMock.mock.calls[2][0]).toBe('https://api.workos.com/user_management/users/user_01UNL');
+    expect(fetchMock.mock.calls[2][1]).toMatchObject({ method: 'DELETE' });
+  });
+
+  it('fallback: a user with the address linked to our id → deleted', async () => {
+    fetchMock.mockResolvedValueOnce(res(404));
+    fetchMock.mockResolvedValueOnce(res(200, { data: [{ id: 'user_01OWN', email: 'member@example.com', external_id: USER }] }));
+    fetchMock.mockResolvedValueOnce(res(202));
+    await expect(workosDeleteByExternalId(USER, 'member@example.com')).resolves.toBe('deleted');
+  });
+
+  it('fallback: a match linked to a different external_id is left alone', async () => {
+    fetchMock.mockResolvedValueOnce(res(404));
+    fetchMock.mockResolvedValueOnce(res(200, { data: [{ id: 'user_01OTH', email: 'member@example.com', external_id: 'someone-else' }] }));
+    await expect(workosDeleteByExternalId(USER, 'member@example.com')).resolves.toBe('absent');
+    expect(fetchMock).toHaveBeenCalledTimes(2);
+  });
+
+  it('fallback: more than one match is left alone', async () => {
+    fetchMock.mockResolvedValueOnce(res(404));
+    fetchMock.mockResolvedValueOnce(res(200, { data: [
+      { id: 'user_01A', email: 'member@example.com', external_id: null },
+      { id: 'user_01B', email: 'member@example.com', external_id: null },
+    ] }));
+    await expect(workosDeleteByExternalId(USER, 'member@example.com')).resolves.toBe('absent');
+    expect(fetchMock).toHaveBeenCalledTimes(2);
+  });
+
+  it('fallback: no address means no email search', async () => {
+    fetchMock.mockResolvedValueOnce(res(404));
+    await expect(workosDeleteByExternalId(USER, null)).resolves.toBe('absent');
+    expect(fetchMock).toHaveBeenCalledTimes(1);
+  });
+
   it('a failed delete throws', async () => {
     fetchMock.mockResolvedValueOnce(res(200, { id: 'user_01ABC' }));
     fetchMock.mockResolvedValueOnce(res(500));
@@ -161,10 +266,13 @@ describe('workosDeleteByExternalId', () => {
 });
 
 describe('checkSelfDeletion', () => {
-  function db(staff: boolean, name: string | null): Queryable {
+  function db(staff: boolean | 'admin', name: string | null): Queryable {
     return {
       query: vi.fn(async (sql: string) => {
-        if (sql.includes('public.user_roles')) return { rows: staff ? [{ one: 1 }] : [] };
+        if (sql.includes('public.user_roles') || sql.includes('public.admin_users')) {
+          const hit = (staff === true && sql.includes('public.user_roles')) || (staff === 'admin' && sql.includes('public.admin_users'));
+          return { rows: hit ? [{ one: 1 }] : [] };
+        }
         if (sql.includes('id_vault.names_for_accounts')) return { rows: name ? [{ display_name: name }] : [] };
         throw new Error(`unexpected SQL: ${sql}`);
       }),
@@ -173,6 +281,7 @@ describe('checkSelfDeletion', () => {
 
   it('staff accounts are refused', async () => {
     await expect(checkSelfDeletion(USER, 'Blue-Otter', db(true, 'Blue-Otter'))).resolves.toBe('STAFF_ACCOUNT');
+    await expect(checkSelfDeletion(USER, 'Blue-Otter', db('admin', 'Blue-Otter'))).resolves.toBe('STAFF_ACCOUNT');
   });
   it('the name matches ignoring case and outer spaces', async () => {
     await expect(checkSelfDeletion(USER, ' BLUE-otter ', db(false, 'Blue-Otter'))).resolves.toBe('ok');

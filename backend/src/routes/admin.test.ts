@@ -462,6 +462,8 @@ describe('DELETE /api/admin/accounts/:userId — one deletion module (decision 2
     expect(res.status).toBe(200);
     expect(mockDeleteAccountCompletely).toHaveBeenCalledTimes(1);
     expect(mockDeleteAccountCompletely.mock.calls[0][0]).toBe('member-9');
+    // An admin removal sends no "deleted, as you asked" email.
+    expect(mockDeleteAccountCompletely.mock.calls[0][2]).toEqual({ notify: false });
   });
 
   it('self-delete still 400, and nothing is deleted', async () => {

@@ -36,7 +36,7 @@ vi.mock('../lib/adminService.js', () => ({ isUserAdmin: vi.fn() }));
 vi.mock('../lib/accountMeService.js', () => ({ getAccountMe: vi.fn() }));
 // account.ts also holds the self-delete route; its module and the cookie options load env.js.
 vi.mock('../lib/accountDeletion.js', () => ({ checkSelfDeletion: vi.fn(), deleteAccountCompletely: vi.fn() }));
-vi.mock('../lib/sessionCookies.js', () => ({ evSessionCookieOptions: () => ({}), EV_SESSION_COOKIE: 'ev_session', WOS_SESSION_COOKIE: 'ev_wos_session' }));
+vi.mock('../lib/sessionCookies.js', () => ({ evSessionCookieOptions: () => ({}), EV_SESSION_COOKIE: 'ev_session', WOS_SESSION_COOKIE: 'ev_wos_session', WOS_PENDING_COOKIE: 'ev_wos_pending' }));
 vi.mock('../middleware/requireVerified.js', () => ({
   requireVerified: (_req: unknown, _res: unknown, next: () => void) => next(),
 }));

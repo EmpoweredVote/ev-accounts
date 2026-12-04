@@ -1157,7 +1157,7 @@ export async function listAccessRequests(): Promise<
 
 /**
  * Delete a user account completely (decision 2026-12-04): erase the public name, remove the WorkOS user, delete
- * the auth.users row (which cascades to public.users and its child records), then email a confirmation. All of
+ * the auth.users row (which cascades to public.users and its child records). No confirmation email is sent. All of
  * that is in accountDeletion.ts, shared with the member's own deletion route.
  *
  * Throws with code 'SELF_DELETE' if admin tries to delete their own account (nothing is touched).
@@ -1172,5 +1172,6 @@ export async function deleteAccount(
     throw Object.assign(new Error('Cannot delete your own account'), { code: 'SELF_DELETE' });
   }
 
-  await deleteAccountCompletely(targetUserId);
+  // No confirmation email: its copy ("deleted, as you asked") is for a member's own deletion.
+  await deleteAccountCompletely(targetUserId, undefined, { notify: false });
 }

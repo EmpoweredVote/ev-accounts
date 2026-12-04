@@ -12,7 +12,7 @@ import { saveBasicJurisdiction } from '../lib/basicJurisdictionService.js';
 import { isUserAdmin } from '../lib/adminService.js';
 import { getAccountMe } from '../lib/accountMeService.js';
 import { checkSelfDeletion, deleteAccountCompletely } from '../lib/accountDeletion.js';
-import { evSessionCookieOptions, EV_SESSION_COOKIE, WOS_SESSION_COOKIE } from '../lib/sessionCookies.js';
+import { evSessionCookieOptions, EV_SESSION_COOKIE, WOS_SESSION_COOKIE, WOS_PENDING_COOKIE } from '../lib/sessionCookies.js';
 
 // All DB reads use requestDb(req.accessToken) — RLS enforced for Supabase
 // sessions; service-role + explicit userId scoping for WorkOS sessions during
@@ -643,7 +643,7 @@ router.post('/set-location', requireAuth, requireInform, async (req, res: Respon
 // A member deletes their own account, at once (decision 2026-12-04: no grace period).
 // Body: { confirm: string } — their current public name (case and outer spaces ignored), or DELETE (exactly) for
 // an account with no public name.
-// 403 STAFF_ACCOUNT: an account holding any role is removed by an admin, not here.
+// 403 STAFF_ACCOUNT: an account with any user_roles row (revoked too) or an admin_users row is removed by an admin.
 // 400 CONFIRM_MISMATCH: the typed confirmation does not match. Nothing is touched.
 // 200 { deleted: true }: name erased, WorkOS user and account deleted; session cookies cleared as on logout.
 // 500 { code }: the step that failed (ERASE_FAILED | WORKOS_FAILED | ACCOUNT_DELETE_FAILED). Trying again finishes it.
@@ -686,6 +686,7 @@ router.post('/me/delete', requireAuth, async (req, res: Response) => {
   // Same cookies and options as POST /api/auth/logout.
   res.clearCookie(EV_SESSION_COOKIE, evSessionCookieOptions());
   res.clearCookie(WOS_SESSION_COOKIE, evSessionCookieOptions());
+  res.clearCookie(WOS_PENDING_COOKIE, evSessionCookieOptions());
   res.status(200).json({ deleted: true });
 });
 
