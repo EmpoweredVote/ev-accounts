@@ -7,12 +7,11 @@
  *
  * There is nothing for the member to do, so it has no button. The look is in emailLayout.ts.
  */
-import { renderEmailHtml, renderEmailText, type EmailParts } from './emailLayout.js';
-import { WELCOME_REPLY_TO } from './welcomeEmail.js';
+import { renderEmailHtml, renderEmailText, EV_REPLY_TO, type EmailParts } from './emailLayout.js';
 
 export const ACCOUNT_DELETED_SUBJECT = 'Your Empowered Vote account has been deleted';
-export const ACCOUNT_DELETED_REPLY_TO = WELCOME_REPLY_TO;
-export const ACCOUNT_DELETED_FOOTER = `If you did not ask for this, write to ${WELCOME_REPLY_TO} right away.`;
+export const ACCOUNT_DELETED_REPLY_TO = EV_REPLY_TO;
+export const ACCOUNT_DELETED_FOOTER = `Questions? Write to ${EV_REPLY_TO}.`;
 
 const BODY =
   'Your account has been deleted, as you asked. We have erased your public name, your sign-in details and the ' +

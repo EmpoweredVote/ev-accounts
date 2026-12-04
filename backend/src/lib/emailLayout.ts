@@ -7,6 +7,8 @@
  * Every caller passes FIXED text it owns: nothing here escapes, so never pass anything a person typed.
  */
 const LOGO_URL = 'https://login.empowered.vote/Empowered_Vote_Logo_2026.png';
+/** The address replies to Empowered Vote's account emails go to (the sender, noreply@, cannot receive mail). */
+export const EV_REPLY_TO = 'info@empowered.vote';
 export const EMAIL_FONT = "font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;";
 
 export interface EmailParts {
