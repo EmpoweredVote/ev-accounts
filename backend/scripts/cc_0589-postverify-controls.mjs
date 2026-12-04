@@ -16,6 +16,35 @@
  * attributable to it. Where a tamper could trip two gates, `expectGate` names the one that must fire
  * FIRST, because two gates catching one fault hide it.
  *
+ * 🔴 THIS SCRIPT CAN NO LONGER RUN. CC_0589 was applied to production on 2026-12-03, so its own
+ * step 0 now refuses every tampered dry run ("expected 28 offices on 28 chambers and 28
+ * districts") before the gate is reached, and the script would report 5/5 MISSED for a reason
+ * that has nothing to do with the gate. It is kept as the record of what was tested, with the
+ * output below. To probe the same gate against the applied state, use
+ * scripts/cc_0589-assertion-probes.mjs, which perturbs live rows inside a rolled-back
+ * transaction and extracts the gate from the migration file rather than copying it.
+ *
+ * ── RECORDED OUTPUT, 2026-12-03, against production inside BEGIN/ROLLBACK ──────────────────────
+ *   CC_0589 post-verify controls — 5 tampers
+ *
+ *   🟢 FIRED   C1 one seat never created
+ *              gate said: "expected 36 Marion Superior offices, found 35"
+ *   🟢 FIRED   C2 one new seat left unseated
+ *              gate said: "expected 35 judges seated today"
+ *   🟢 FIRED   C3 one office never repointed
+ *              gate said: "expected 1 chamber and 1 district, found 2 and 2"
+ *   🟢 FIRED   C4 Osborn vacated one day early
+ *              gate said: "Osborn's term did not close at 2026-10-01 as retired"
+ *   🟢 FIRED   C5 Gary L Miller flagged vacant while he still sits
+ *              gate said: "the offices flagged vacant are [f6df44b5-28f9-4e54-b770-cea68ffb2813,
+ *                          f9fbb544-2a46-46b3-b4e4-219b936a1ef3]"
+ *
+ *   All 5 controls fired. The post-verify has been watched failing, and each failure named the
+ *   row it was meant to name.
+ *
+ * ⚠ C1 and C5 did NOT fire on the first attempt, and that is the point of the exercise: each
+ * exposed a defect in the gate, which was then fixed. The migration header records both.
+ *
  * Usage, from backend/:
  *   node scripts/cc_0589-postverify-controls.mjs
  */

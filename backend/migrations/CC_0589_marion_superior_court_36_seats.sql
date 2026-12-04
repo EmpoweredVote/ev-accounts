@@ -35,12 +35,29 @@
 --       the cover for a vacancy, never the holder of one. So Freese is NOT seated and NOT created.
 --     ⚠ This is why the directory prints 35 names for a 36-seat court: 34 judges + 1 pro tem.
 --
---  2. THE COURT HAS 36 SEATS, NOT 35. Two independent routes agree:
---       • Statute — IC 33-33-49-6 sets the court at 36 judges from 2009-01-01, and
---         IC 33-33-49-13.2 divides "the thirty-six judges" into two retention classes.
---       • Count — the court's own directory of 2026-11-30 lists 35 `Hon. …, Judge` lines across
---         Civil (10), Criminal (19) and Family Law (6). Minus Freese that is 34 sitting judges,
---         and the state publishes exactly 2 open seats (Courts 20 and 21). 34 + 2 = 36.
+--  2. THE COURT HAS 36 SEATS, NOT 35. Counting the SEATS, each exactly once:
+--         34  judges in the court's own directory of 2026-11-30 — 35 `Hon. …, Judge` lines across
+--             Civil (10), Criminal (19) and Family Law (6), minus Freese, who is the pro tem.
+--             Gary L Miller is NOT among these 34; the directory omits him.
+--       +  1  Gary L Miller's seat, which he still holds, to 2026-12-31.
+--       +  1  Osborn's seat (Court 21), empty since 2026-10-02.
+--       = 36
+--     ⚠ EARLIER DRAFTS OF THIS BLOCK SAID "34 sitting judges + 2 published vacancies = 36". The
+--       arithmetic lands, but the words do not: one of the two vacancies the state publishes is
+--       Miller's, and Miller is sitting in it today. Counted as written it reads as though he were
+--       both on the bench and off it. The lines above count seats, which is what 36 is a number of.
+--     ▶ Corroboration, from the retention press release of 2026-03-13: the committee reviewed
+--       "sixteen incumbent Superior Court judges" — one of the court's two retention classes.
+--       A 36-seat court split into classes of 20 and 16 is the shape that produces that 16.
+--     ▶ IC 33-33-49-6 is reported to set the court at 36 judges from 2009-01-01, and
+--       IC 33-33-49-13.2 to divide "the thirty-six judges" into those two retention classes.
+--       ⚠ NOT READ FIRST-HAND: iga.in.gov serves its code through a client-side app and every
+--       mirror tried returned a WAF challenge, so this line rests on secondary reading. The seat
+--       count this file acts on is the count above, which is built only from documents read whole.
+--     ⚠ The court numbers (20 and 21) ARE published — the vacancy notice names "Judge James Osborn
+--       (Court 21, Criminal Division)" and "Judge Gary Miller's term (Court 20, Criminal
+--       Division)". They are descriptive only: nothing in our model carries a court number, and a
+--       Marion judge is appointed to the court rather than to a particular room.
 --
 --  3. GARY L MILLER IS STILL A JUDGE TODAY. The plan listed him as "NOT on the bench" because the
 --     directory omits him. The court's own press release of 2026-03-13 says otherwise:

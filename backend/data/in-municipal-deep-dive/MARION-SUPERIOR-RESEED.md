@@ -38,9 +38,25 @@ after they were appointed judges. It is authoritative for who sits; it is not a 
 
 ### ▶ Still open after CC_0589
 
+- 🔴🔴 **`CC_0590` IS MERGED AND UNAPPLIED. APPLY IT ON OR AFTER 2027-01-01.** It refuses to run
+  earlier. Gary L Miller's term ends 2026-12-31 and `CC_0589` correctly left his seat unflagged,
+  because he still held it. **From 2027-01-01 that seat does not go vacant — it DISAPPEARS from
+  address search**, because both queries end `AND (p.is_active = true OR o.is_vacant = true)` and an
+  expired term with no flag satisfies neither arm. Measured against prod inside a rollback: the
+  court drops to 35 rows, `offices_missing_terms` cannot see it (his closed term row keeps it out of
+  the view, so the 238 drift baseline never moves), and `check:reachability` cannot either. A
+  control in the same measurement confirmed Osborn's *flagged* vacancy still returns, so it is the
+  missing flag that removes the row.
+  ```
+  node scripts/apply-migration-file.mjs \
+    migrations/CC_0590_marion_superior_gary_miller_seat_vacant_2027_01_01.sql
+  ```
 - **Seat Melnick and Waymire.** Appointed 2026-11-24 to Courts 21 and 20. Neither has taken the
   bench. Wait for the Supreme Court order that gives the day they assume their duties — that is what
-  24S-MS-110b did for McMath — then seat them and clear the two vacancy flags.
+  24S-MS-110b did for McMath — then seat them. ⚠ **There is only ONE vacancy flag to clear today**
+  (Osborn's), not two; the second appears only when `CC_0590` runs. If a successor is seated before
+  2027-01-01, `CC_0590` becomes obsolete and refuses on its own — it checks who holds the seat, not
+  merely that a term exists. Delete it in that case.
 - **The Indiana Supreme Court has the SAME defect.** Five districts, `Indiana Supreme Court Justice
   (Retain Goff?)` and four more, one office each, on `State of Indiana`. Same shape, same fix, a
   fifth the size. Not touched by CC_0589.
