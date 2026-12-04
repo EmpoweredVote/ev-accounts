@@ -192,11 +192,41 @@ the classified result in `record-cache/sponsorship-index.json`. Research reads t
 - ⚠ Match on the DB's `last_name`, and check the hit: `sponsors` is free text
   (`"Councilor Nielsen"`). See the two-Browns section above — the index labels, never guesses.
 
-**Step 2 — re-research the three rejected Hogsett rows first.** They are the proof the unblock
-works. `public-safety-approach`, `homelessness`, `homelessness-response`. The mayor's instrument
-is the annual budget; search `keywords` and `proposal_type=Fiscal Ordinance` by year, then cite the
-ordinance number and a verbatim passage from its PDF. Re-run `stance-gate` and confirm
-`record-no-instrument` is gone before going further.
+**Step 2 — re-research the three rejected Hogsett rows. ✅ DONE 2026-12-03. `record-no-instrument`
+is gone (high=0), but NOT the way this plan expected.**
+
+🔴🔴 **The council API does not unblock the Mayor. There is no instrument to cite.** Measured:
+
+- All **38** proposals initiated by the Office of the Mayor, 2024–2026, are **personnel
+  appointments** (plus one technical amendment on the definition of confidential employees). None
+  of them touches any of the three topics.
+- The **only** homelessness instrument in three years is **Fiscal Ordinance No. 11, 2025**
+  (Proposal No. 273, 2025, adopted 24-0-1). It is initiated by the Office of Finance and
+  Management, sponsored by the four-name finance block, **does not name the Mayor**, and its
+  $20,000,000 covers "homelessness initiatives and the design of public infrastructure
+  improvements" — not the $2.7m Streets to Home allocation the news describes. Citing it for
+  Hogsett would be a one-way inference.
+- 🔴 **Its PDF is a scan from a RICOH MP 6503 copier with no text layer** — `pdftotext` yields
+  zero bytes. A scanned proposal cannot carry a verbatim snippet, so it cannot be a cited source
+  under the evidence contract at all. Check for a text layer before planning to quote a PDF.
+
+▶ So the three rows were re-researched from scratch, not patched. The honest evidence is
+**`statement`** — Hogsett's own words presenting his budget — and the rows now rest on passages
+fetched with `curl` and verified present:
+
+| topic | value | why |
+|---|---|---|
+| `homelessness-response` | **2** | His own 2026 budget address names a $2.7m city allocation already spent on phase one and a further $10m in the same package, while most departments were cut ~4%. New money to expand housing and services. |
+| `public-safety-approach` | **3** | Public safety exempted from the cuts, police sustained above $355m, 100 officers hired — with community-led mental health teams and MCAT sustained beside them, and the 2023 clinician-led team answering mental-health calls without an officer. Police remain the main responder; crisis teams are added alongside. |
+| `homelessness` | **blank** | Closed research, not a gap. The administration houses everyone at a camp before closing it and uses no citations or criminal penalties, but then closes the area permanently to camping. Chairs 2 and 3 both fit and nothing separates them. No Hogsett words on the enforcement question exist in the sources examined. |
+
+⚠ **Changing `evidence_type` from `record` to `statement` is only legitimate as the result of
+re-research, never as a way to clear the finding** (SKILL.md rule 4). The record was searched
+first, exhaustively and with controls; the type changed because the evidence changed.
+
+🔴 **The gate was then positive-controlled**: flipping one row back to `record` on a copy of the
+batch re-raised `record-no-instrument` (high=1). The clean result is a clean batch, not a check
+that stopped firing.
 
 **Step 3 — then the council, in district order**, one politician per run, committing after each.
 
