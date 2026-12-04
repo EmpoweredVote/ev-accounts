@@ -21,6 +21,12 @@ roster grows), `LEGISCAN_SESSIONS=current`.
 - Free tier: 10,000 queries a month, about 2 requests a second. The job spaces calls
   0.6 s apart and counts every call in `essentials.legiscan_query_counter`. It stops 100
   short of the cap. A quiet week costs about 1 query per state.
+- 🔴 **Research shares the same key, and gets 1,500 queries a month of its own** (CA_0459, after research
+  scripts used ~1,800 uncounted queries in November 2026 and the job failed for two weeks). Every call reserves
+  its query first through `essentials.legiscan_take_query`. TypeScript: `legiscanQuery` in
+  `src/lib/legiscan/client.ts` (research unless the caller runs `useProductionShare()`, which only the weekly
+  jobs do). Python: `scripts/lib/legiscan_counted.py`. Never call `api.legiscan.com` any other way:
+  `src/lib/legiscan/noDirectCalls.test.ts` fails the build.
 - A session whose `dataset_hash` matches `essentials.legiscan_dataset_state` is skipped.
   Datasets update Sundays about 5am Eastern; the cron runs Sundays 14:00 UTC.
 - Every dataset ZIP a job downloads is kept in the private Storage bucket `legiscan-datasets`

@@ -5,6 +5,14 @@
  *  - free tier = 10,000 queries a month, so every call is counted in
  *    `essentials.legiscan_query_counter` (the old file counter cannot survive on a Render cron);
  *  - about 2 requests a second, so calls are spaced at least MIN_GAP_MS apart.
+ *
+ * 🔴 Every call reserves its query BEFORE it is made, through `essentials.legiscan_take_query` (CA_0459).
+ * That one database function is the gate for TypeScript and Python alike (scripts/lib/legiscan_counted.py):
+ * everyone stops at 9,900 a month, and RESEARCH callers stop at 1,500 of their own. A caller is research
+ * unless it calls `useProductionShare()` first; only the weekly jobs do (refresh.ts, federalVotesRefresh.ts).
+ * Why: in November 2026 research scripts called the API directly, uncounted, and the shared key ran out
+ * (LegiScan 10,015 vs our counter 8,137); the weekly job then failed for two weeks.
+ * Never call api.legiscan.com any other way: legiscan/noDirectCalls.test.ts fails the build if you do.
  * Only the API key and public bill queries leave our systems. No user data.
  */
 import { pool } from '../db.js';
@@ -30,21 +38,34 @@ export async function readQueriesThisMonth(): Promise<number> {
   return rows.length ? Number(rows[0].queries) : 0;
 }
 
-async function countQuery(): Promise<number> {
-  const { rows } = await pool.query(
-    `INSERT INTO essentials.legiscan_query_counter (month, queries) VALUES ($1, 1)
-     ON CONFLICT (month) DO UPDATE SET queries = essentials.legiscan_query_counter.queries + 1
-     RETURNING queries`,
-    [currentMonth()],
-  );
-  return Number(rows[0].queries);
+/** Research share of the month's queries (CA_0459 enforces it; this copy is for messages and planning). */
+export const RESEARCH_MONTHLY_SHARE = 1_500;
+
+let production = false;
+
+/** Spend production's budget instead of the research share. Only the weekly jobs call this. */
+export function useProductionShare(): void {
+  production = true;
 }
 
-/** Budget check and call spacing, shared by every LegiScan call. */
+/**
+ * Reserve one query (counted at once, whatever the answer turns out to be) and space the calls.
+ * Throws when the month's budget is spent: the 9,900 overall, or the research share.
+ */
 async function reserveQuery(): Promise<void> {
-  const used = await readQueriesThisMonth();
-  if (used >= MONTHLY_QUERY_CAP - BUDGET_MARGIN) {
-    throw new Error(`LegiScan budget nearly exhausted: ${used}/${MONTHLY_QUERY_CAP} this month`);
+  const { rows } = await pool.query(
+    'SELECT queries, research_queries FROM essentials.legiscan_take_query($1)',
+    [!production],
+  );
+  if (!rows.length) {
+    const used = await readQueriesThisMonth();
+    if (used >= MONTHLY_QUERY_CAP - BUDGET_MARGIN) {
+      throw new Error(`LegiScan budget nearly exhausted: ${used}/${MONTHLY_QUERY_CAP} this month`);
+    }
+    throw new Error(
+      `LegiScan research share used up: ${RESEARCH_MONTHLY_SHARE} research queries this month ` +
+      `(${used}/${MONTHLY_QUERY_CAP} overall). Read the datasets on disk (LEGISCAN_DATASETS) instead.`,
+    );
   }
 
   const wait = MIN_GAP_MS - (Date.now() - lastCallAt);
@@ -74,8 +95,6 @@ export async function legiscanQuery(
   const url = queryUrl(apiKey, op, params);
 
   const res = await fetch(url, { signal: AbortSignal.timeout(120_000) });
-  // Count the call as soon as it was made, whatever the answer was.
-  await countQuery();
   if (!res.ok) throw new Error(`LegiScan ${op} HTTP ${res.status}`);
   const data: any = await res.json();
   if (data?.status !== 'OK') {
@@ -139,7 +158,6 @@ export async function legiscanDatasetZip(apiKey: string, sessionId: number, acce
   await reserveQuery();
   const url = queryUrl(apiKey, 'getDataset', { id: String(sessionId), access_key: accessKey });
   const res = await fetch(url, { signal: AbortSignal.timeout(10 * 60_000) });
-  await countQuery();
   if (!res.ok || !res.body) throw new Error(`LegiScan getDataset HTTP ${res.status}`);
   return zipFromDatasetStream(res.body as unknown as AsyncIterable<Uint8Array>);
 }

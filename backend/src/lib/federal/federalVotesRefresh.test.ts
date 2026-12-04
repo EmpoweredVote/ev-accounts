@@ -3,7 +3,7 @@ import { describe, expect, it, vi } from 'vitest';
 // The module imports the pool and the LegiScan client; these helpers never touch them.
 vi.mock('../db.js', () => ({ pool: { query: vi.fn() } }));
 vi.mock('../legiscan/client.js', () => ({
-  legiscanQuery: vi.fn(), legiscanDatasetZip: vi.fn(), readQueriesThisMonth: vi.fn(), MONTHLY_QUERY_CAP: 10000,
+  legiscanQuery: vi.fn(), legiscanDatasetZip: vi.fn(), readQueriesThisMonth: vi.fn(), MONTHLY_QUERY_CAP: 10000, useProductionShare: vi.fn(),
 }));
 
 import { billKeyFor, pickCongressDataset } from './federalVotesRefresh.js';

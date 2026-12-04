@@ -7,7 +7,7 @@ vi.mock('./importer.js', () => ({
   statesWithLegislators: async () => ['CA', 'IN', 'TX'],
   emptyResult: () => ({ bridgeRows: 0, bills: 0, votes: 0, cosponsors: 0, committees: 0, sessionsSkipped: 0, errors: [] }),
 }));
-vi.mock('./client.js', () => ({ MONTHLY_QUERY_CAP: 10000, readQueriesThisMonth: async () => 10015 }));
+vi.mock('./client.js', () => ({ MONTHLY_QUERY_CAP: 10000, readQueriesThisMonth: async () => 10015, useProductionShare: () => {} }));
 vi.mock('../db.js', () => ({ pool: { query: (...a: unknown[]) => query(...a) } }));
 
 const { runLegiscanRefresh } = await import('./refresh.js');
