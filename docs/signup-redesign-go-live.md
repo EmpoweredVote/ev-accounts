@@ -132,8 +132,9 @@ Status: **decided**, **deferred** (who, when), or **blocking**.
    - **Members get a "Delete my account" option.** Deletion is **immediate**: no waiting period, no restore
      (Chris chose this over a 14-day waiting period, "for now"). Because nothing can be undone, the option is guarded
      against accidental use: it sits at the bottom of the profile page, apart from other buttons; it opens a screen that
-     says exactly what will be lost; the final button works only after the member types their public name; a
-     confirmation email is sent after deletion.
+     says exactly what will be lost; the final button works only after the member types "delete my account"; a
+     confirmation email is sent after deletion. (The first build asked Connect members to type their public name;
+     the live test on 2026-12-04 showed members may not remember it, so Chris chose one phrase for everyone.)
    - Before: the row stayed forever holding the name text, with the vault link cascaded away. Members had no delete
      option; only staff could delete (`DELETE /api/admin/accounts/:userId`). The hand deletions of pseudonym rows during
      go-live cleanup were not the product behaviour; this decision makes erasure the product behaviour.

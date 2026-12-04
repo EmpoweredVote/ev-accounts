@@ -80,7 +80,7 @@ beforeEach(() => {
 describe('POST /api/account/me/delete', () => {
   it('staff → 403 STAFF_ACCOUNT, and nothing is deleted', async () => {
     dbState('role', 'Blue-Otter');
-    const res = await post('Blue-Otter');
+    const res = await post('delete my account');
     expect(res.status).toBe(403);
     expect(res.body.code).toBe('STAFF_ACCOUNT');
     expect(deleteMock).not.toHaveBeenCalled();
@@ -88,15 +88,15 @@ describe('POST /api/account/me/delete', () => {
 
   it('an account only in admin_users → 403 STAFF_ACCOUNT, and the module is not called', async () => {
     dbState('admin', 'Blue-Otter');
-    const res = await post('Blue-Otter');
+    const res = await post('delete my account');
     expect(res.status).toBe(403);
     expect(res.body.code).toBe('STAFF_ACCOUNT');
     expect(deleteMock).not.toHaveBeenCalled();
   });
 
-  it('wrong name → 400 CONFIRM_MISMATCH, and the module is not called', async () => {
+  it('the public name instead of the phrase → 400 CONFIRM_MISMATCH, and the module is not called', async () => {
     dbState(false, 'Blue-Otter');
-    const res = await post('Red-Fox');
+    const res = await post('Blue-Otter');
     expect(res.status).toBe(400);
     expect(res.body.code).toBe('CONFIRM_MISMATCH');
     expect(deleteMock).not.toHaveBeenCalled();
@@ -109,29 +109,29 @@ describe('POST /api/account/me/delete', () => {
     expect(deleteMock).not.toHaveBeenCalled();
   });
 
-  it('" BLUE-otter " against name Blue-Otter → 200', async () => {
+  it('" Delete  MY account " (case and extra spaces ignored) → 200', async () => {
     dbState(false, 'Blue-Otter');
-    const res = await post(' BLUE-otter ');
+    const res = await post(' Delete  MY account ');
     expect(res.status).toBe(200);
     expect(res.body).toEqual({ deleted: true, emailSent: true });
     expect(deleteMock).toHaveBeenCalledWith('user-1');
   });
 
-  it('Inform account (no public name): DELETE → 200, delete → 400', async () => {
+  it('Inform account (no public name) types the same phrase; DELETE alone → 400', async () => {
     dbState(false, null);
-    const ok = await post('DELETE');
-    expect(ok.status).toBe(200);
-    expect(deleteMock).toHaveBeenCalledTimes(1);
+    const old = await post('DELETE');
+    expect(old.status).toBe(400);
+    expect(old.body.code).toBe('CONFIRM_MISMATCH');
+    expect(deleteMock).not.toHaveBeenCalled();
 
-    const lower = await post('delete');
-    expect(lower.status).toBe(400);
-    expect(lower.body.code).toBe('CONFIRM_MISMATCH');
+    const ok = await post('delete my account');
+    expect(ok.status).toBe(200);
     expect(deleteMock).toHaveBeenCalledTimes(1);
   });
 
   it('success clears the session cookies (ev_session, ev_wos_session, ev_wos_pending)', async () => {
     dbState(false, 'Blue-Otter');
-    const res = await post('Blue-Otter');
+    const res = await post('delete my account');
     expect(res.status).toBe(200);
     const cookies = ([] as string[]).concat(res.headers['set-cookie'] ?? []);
     const cleared = (name: string) =>
@@ -144,7 +144,7 @@ describe('POST /api/account/me/delete', () => {
   it('a failed deletion → 500 with the step code, and no cookies cleared', async () => {
     dbState(false, 'Blue-Otter');
     deleteMock.mockRejectedValueOnce(Object.assign(new Error('x'), { code: 'WORKOS_FAILED' }));
-    const res = await post('Blue-Otter');
+    const res = await post('delete my account');
     expect(res.status).toBe(500);
     expect(res.body.code).toBe('WORKOS_FAILED');
     expect(res.headers['set-cookie']).toBeUndefined();
@@ -153,7 +153,7 @@ describe('POST /api/account/me/delete', () => {
   it('the 200 says when no confirmation email went out (emailSent: false)', async () => {
     dbState(false, 'Blue-Otter');
     deleteMock.mockResolvedValueOnce({ nameErased: true, workosDeleted: true, emailSent: false });
-    const res = await post('Blue-Otter');
+    const res = await post('delete my account');
     expect(res.status).toBe(200);
     expect(res.body).toEqual({ deleted: true, emailSent: false });
   });
@@ -163,7 +163,7 @@ describe('POST /api/account/me/delete', () => {
     deleteMock.mockRejectedValueOnce(Object.assign(new Error('x'), {
       code: 'ACCOUNT_DELETE_BLOCKED', tables: ['inform.politician_answers'],
     }));
-    const res = await post('Blue-Otter');
+    const res = await post('delete my account');
     expect(res.status).toBe(409);
     expect(res.body.code).toBe('ACCOUNT_DELETE_BLOCKED');
     expect(JSON.stringify(res.body)).not.toContain('politician_answers');
@@ -173,13 +173,13 @@ describe('POST /api/account/me/delete', () => {
   it('a failed blocker check → 500 BLOCKER_CHECK_FAILED', async () => {
     dbState(false, 'Blue-Otter');
     deleteMock.mockRejectedValueOnce(Object.assign(new Error('x'), { code: 'BLOCKER_CHECK_FAILED' }));
-    const res = await post('Blue-Otter');
+    const res = await post('delete my account');
     expect(res.status).toBe(500);
     expect(res.body.code).toBe('BLOCKER_CHECK_FAILED');
   });
 
   it('unauthenticated → 401', async () => {
-    const res = await request(app).post('/api/account/me/delete').send({ confirm: 'DELETE' });
+    const res = await request(app).post('/api/account/me/delete').send({ confirm: 'delete my account' });
     expect(res.status).toBe(401);
     expect(poolQueryMock).not.toHaveBeenCalled();
     expect(deleteMock).not.toHaveBeenCalled();
@@ -193,22 +193,22 @@ describe('POST /api/account/me/delete', () => {
 const check = () => request(app).get('/api/account/me/delete-check').set('Authorization', 'Bearer t');
 
 describe('GET /api/account/me/delete-check', () => {
-  it('a name in connected_profiles but no vault link → mode word, and POST with DELETE succeeds', async () => {
+  it('a name in connected_profiles but no vault link → hasPublicName false, and POST with the phrase succeeds', async () => {
     // /account/me would show a display name for this account (connected_profiles or users.display_name), but the
-    // vault holds none: the server asks for DELETE, and the POST accepts exactly that.
+    // vault holds none: the dialog must not promise to erase and hold a public name.
     dbState(false, null);
     const res = await check();
     expect(res.status).toBe(200);
-    expect(res.body).toEqual({ mode: 'word', staff: false, blocked: false });
-    const del = await post('DELETE');
+    expect(res.body).toEqual({ hasPublicName: false, staff: false, blocked: false });
+    const del = await post('delete my account');
     expect(del.status).toBe(200);
     expect(deleteMock).toHaveBeenCalledWith('user-1');
   });
 
-  it('a vault name → mode name, and the name is never in the answer', async () => {
+  it('a vault name → hasPublicName true, and the name is never in the answer', async () => {
     dbState(false, 'Blue-Otter');
     const res = await check();
-    expect(res.body).toEqual({ mode: 'name', staff: false, blocked: false });
+    expect(res.body).toEqual({ hasPublicName: true, staff: false, blocked: false });
     expect(JSON.stringify(res.body)).not.toContain('Blue-Otter');
   });
 
@@ -222,7 +222,7 @@ describe('GET /api/account/me/delete-check', () => {
   it('a blocking row → blocked: true, with no table names', async () => {
     dbState(false, null, ['inform.politician_context']);
     const res = await check();
-    expect(res.body).toEqual({ mode: 'word', staff: false, blocked: true });
+    expect(res.body).toEqual({ hasPublicName: false, staff: false, blocked: true });
     expect(JSON.stringify(res.body)).not.toContain('politician_context');
   });
 

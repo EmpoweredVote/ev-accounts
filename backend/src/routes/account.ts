@@ -618,9 +618,9 @@ router.post('/set-location', requireAuth, requireInform, async (req, res: Respon
 // ---------------------------------------------------------------------------
 // GET /api/account/me/delete-check
 // What the delete dialog asks for, decided here so the dialog and POST /me/delete apply one rule.
-// 200 { mode: 'name' | 'word', staff: boolean, blocked: boolean }
-//   mode 'name': the account has a public name in the vault (id_vault.names_for_accounts); type it.
-//   mode 'word': no vault name; type DELETE. (/account/me always shows a display name, so the client cannot tell.)
+// 200 { hasPublicName: boolean, staff: boolean, blocked: boolean }
+//   hasPublicName: the account has a public name in the vault (id_vault.names_for_accounts), so the dialog says it is
+//   erased and held for 90 days. (/account/me always shows a display name, so the client cannot tell.)
 //   staff: the POST would answer 403 STAFF_ACCOUNT. blocked: it would answer 409 ACCOUNT_DELETE_BLOCKED.
 // 🔴 Never returns the name, the email or the blocking table names.
 // ---------------------------------------------------------------------------
@@ -629,7 +629,7 @@ router.get('/me/delete-check', requireAuth, async (req, res: Response) => {
   const authReq = req as AuthenticatedRequest;
   try {
     const status = await getSelfDeletionStatus(authReq.userId);
-    res.status(200).json({ mode: status.mode, staff: status.staff, blocked: status.blocked });
+    res.status(200).json({ hasPublicName: status.hasPublicName, staff: status.staff, blocked: status.blocked });
   } catch {
     console.error('[GET /api/account/me/delete-check] check failed');
     res.status(500).json({ code: 'INTERNAL_ERROR', message: 'An unexpected error occurred' });
@@ -639,8 +639,7 @@ router.get('/me/delete-check', requireAuth, async (req, res: Response) => {
 // ---------------------------------------------------------------------------
 // POST /api/account/me/delete
 // A member deletes their own account, at once (decision 2026-12-04: no grace period).
-// Body: { confirm: string } — their current public name (case and outer spaces ignored), or DELETE (exactly) for
-// an account with no public name.
+// Body: { confirm: string } — "delete my account" (CONFIRM_PHRASE; case and extra spaces ignored), for every member.
 // 403 STAFF_ACCOUNT: an account with any user_roles row (revoked too) or an admin_users row is removed by an admin.
 // 400 CONFIRM_MISMATCH: the typed confirmation does not match. Nothing is touched.
 // 409 ACCOUNT_DELETE_BLOCKED: a record still points at the account (see id_vault.account_delete_blockers, CA_0462).

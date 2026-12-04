@@ -3,30 +3,29 @@ import { apiFetch } from '../../lib/api';
 import { useLocation, useNavigate } from 'react-router';
 import { useAuthStore } from '../../store/authStore';
 import { workosSignOut } from '../../lib/workosAuth';
+import AuthShell from '../../components/AuthShell';
 
 const STAFF_TEXT = 'Staff accounts are deleted by an administrator.';
 const BLOCKED_TEXT = "Your account can't be deleted from this page. Write to info@empowered.vote and we will delete it for you.";
 const GOODBYE = 'Your account has been deleted. We sent a confirmation to your email.';
 const GOODBYE_NO_EMAIL = 'Your account has been deleted.';
-const MISMATCH = "That doesn't match your public name.";
+const PHRASE = 'delete my account';
+const MISMATCH = 'Type "delete my account" to confirm.';
+const TEXT_WITH_NAME =
+  'This cannot be undone. We will erase your public name, your answers, your activity, your sign-in details and ' +
+  'the private details you gave us. Your public name stays reserved for 90 days so nobody else can use it.';
+const TEXT_NO_NAME = 'This cannot be undone. We will erase your account, your answers and your sign-in details.';
 const FAILED = 'Something went wrong. Reload the page and try again.';
 
 /** GET /account/me/delete-check: the server decides what the dialog asks for, so the two cannot disagree. */
-interface DeleteCheck { mode: 'name' | 'word'; staff: boolean; blocked: boolean }
+interface DeleteCheck { hasPublicName: boolean; staff: boolean; blocked: boolean }
 
 /** What the dialog shows: still asking, a message with no field, or the typed confirmation. */
-type View = 'loading' | 'failed' | 'staff' | 'blocked' | 'name' | 'word';
+type View = 'loading' | 'failed' | 'staff' | 'blocked' | 'confirm';
 
-/**
- * Same rule as the server. Mode 'word': exactly DELETE. Mode 'name': the public name, ignoring case and outer
- * spaces (for a member with a vault name, the profile's display_name is that name). With no name to compare, any
- * text is sent and the server decides.
- */
-function matches(typed: string, view: View, publicName: string | null): boolean {
-  if (view === 'word') return typed.trim() === 'DELETE';
-  if (view !== 'name') return false;
-  if (publicName === null || publicName.trim() === '') return typed.trim() !== '';
-  return typed.trim().toLowerCase() === publicName.trim().toLowerCase();
+/** Same rule as the server (CONFIRM_PHRASE): "delete my account", ignoring case and extra spaces. Everyone types it. */
+function matches(typed: string): boolean {
+  return typed.trim().replace(/\s+/g, ' ').toLowerCase() === PHRASE;
 }
 
 /** The goodbye page. `emailSent: false` in the navigation state drops the email sentence; a direct visit keeps it. */
@@ -34,19 +33,23 @@ export function DeletedNotice() {
   const location = useLocation();
   const emailSent = (location.state as { emailSent?: boolean } | null)?.emailSent;
   useEffect(() => { useAuthStore.getState().clearAuth(); }, []);
+  // AuthShell gives the page its own background: without it the dark theme drew white text on a white page.
   return (
-    <div className="max-w-xl mx-auto px-4 py-16 text-center" role="status">
-      <p className="text-base text-gray-900 dark:text-white">{emailSent === false ? GOODBYE_NO_EMAIL : GOODBYE}</p>
-    </div>
+    <AuthShell heading="Account deleted">
+      <p className="text-sm text-center text-gray-600 dark:text-gray-300" role="status">
+        {emailSent === false ? GOODBYE_NO_EMAIL : GOODBYE}
+      </p>
+    </AuthShell>
   );
 }
 
-export default function DeleteAccount({ publicName }: { publicName: string | null }) {
+export default function DeleteAccount() {
   const [open, setOpen] = useState(false);
   const [typed, setTyped] = useState('');
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [view, setView] = useState<View>('loading');
+  const [hasPublicName, setHasPublicName] = useState(false);
   const navigate = useNavigate();
   const titleId = useId();
   const inputRef = useRef<HTMLInputElement>(null);
@@ -66,7 +69,11 @@ export default function DeleteAccount({ publicName }: { publicName: string | nul
     let live = true;
     setView('loading');
     apiFetch<DeleteCheck>('/account/me/delete-check')
-      .then((c) => { if (live) setView(c.staff ? 'staff' : c.blocked ? 'blocked' : c.mode === 'word' ? 'word' : 'name'); })
+      .then((c) => {
+        if (!live) return;
+        setHasPublicName(c.hasPublicName === true);
+        setView(c.staff ? 'staff' : c.blocked ? 'blocked' : 'confirm');
+      })
       .catch(() => { if (live) setView('failed'); });
     return () => { live = false; };
   }, [open]);
@@ -104,7 +111,7 @@ export default function DeleteAccount({ publicName }: { publicName: string | nul
   }
 
   async function submit() {
-    if (inFlight.current || !matches(typed, view, publicName)) return;
+    if (inFlight.current || view !== 'confirm' || !matches(typed)) return;
     inFlight.current = true;
     setBusy(true);
     setError(null);
@@ -127,7 +134,7 @@ export default function DeleteAccount({ publicName }: { publicName: string | nul
     }
   }
 
-  const ok = matches(typed, view, publicName);
+  const ok = view === 'confirm' && matches(typed);
   const message =
     view === 'loading' ? 'Checking your account…'
     : view === 'failed' ? FAILED
@@ -170,13 +177,10 @@ export default function DeleteAccount({ publicName }: { publicName: string | nul
               </>
             ) : (
               <>
-                <p className="text-sm text-gray-600 dark:text-gray-300">
-                  This cannot be undone. We will erase your public name, your answers, your activity, your sign-in details and
-                  the private details you gave us. Your public name stays reserved for 90 days so nobody else can use it.
-                </p>
+                <p className="text-sm text-gray-600 dark:text-gray-300">{hasPublicName ? TEXT_WITH_NAME : TEXT_NO_NAME}</p>
                 <form onSubmit={(e) => { e.preventDefault(); void submit(); }} className="space-y-4">
                   <label className="block text-sm text-gray-700 dark:text-gray-200">
-                    {view === 'name' ? 'Type your public name to confirm' : 'Type DELETE to confirm'}
+                    Type <strong>delete my account</strong> to confirm
                     <input
                       ref={inputRef}
                       type="text"

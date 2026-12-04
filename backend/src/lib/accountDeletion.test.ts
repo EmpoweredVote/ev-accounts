@@ -341,15 +341,16 @@ describe('checkSelfDeletion', () => {
     await expect(checkSelfDeletion(USER, 'Blue-Otter', db(true, 'Blue-Otter'))).resolves.toBe('STAFF_ACCOUNT');
     await expect(checkSelfDeletion(USER, 'Blue-Otter', db('admin', 'Blue-Otter'))).resolves.toBe('STAFF_ACCOUNT');
   });
-  it('the name matches ignoring case and outer spaces', async () => {
-    await expect(checkSelfDeletion(USER, ' BLUE-otter ', db(false, 'Blue-Otter'))).resolves.toBe('ok');
-    await expect(checkSelfDeletion(USER, 'Blue Otter', db(false, 'Blue-Otter'))).resolves.toBe('CONFIRM_MISMATCH');
-    await expect(checkSelfDeletion(USER, 'DELETE', db(false, 'Blue-Otter'))).resolves.toBe('CONFIRM_MISMATCH');
+  it('every member types "delete my account", ignoring case and extra spaces', async () => {
+    for (const name of ['Blue-Otter', null]) {
+      await expect(checkSelfDeletion(USER, 'delete my account', db(false, name))).resolves.toBe('ok');
+      await expect(checkSelfDeletion(USER, '  Delete   MY account ', db(false, name))).resolves.toBe('ok');
+    }
   });
-  it('an account with no public name types DELETE, case-sensitive', async () => {
-    await expect(checkSelfDeletion(USER, 'DELETE', db(false, null))).resolves.toBe('ok');
-    await expect(checkSelfDeletion(USER, 'delete', db(false, null))).resolves.toBe('CONFIRM_MISMATCH');
-    await expect(checkSelfDeletion(USER, '', db(false, null))).resolves.toBe('CONFIRM_MISMATCH');
+  it('anything else is refused: the public name, DELETE, a partial phrase, empty', async () => {
+    for (const typed of ['Blue-Otter', 'DELETE', 'delete my', 'delete myaccount', '']) {
+      await expect(checkSelfDeletion(USER, typed, db(false, 'Blue-Otter'))).resolves.toBe('CONFIRM_MISMATCH');
+    }
   });
 });
 
@@ -365,13 +366,13 @@ describe('getSelfDeletionStatus (GET /api/account/me/delete-check)', () => {
     } as unknown as Queryable;
   }
 
-  it('a vault name → mode name; none → mode word', async () => {
-    await expect(getSelfDeletionStatus(USER, db(false, 'Blue-Otter', []))).resolves.toEqual({ mode: 'name', staff: false, blocked: false });
-    await expect(getSelfDeletionStatus(USER, db(false, null, []))).resolves.toEqual({ mode: 'word', staff: false, blocked: false });
+  it('a vault name → hasPublicName true; none → false', async () => {
+    await expect(getSelfDeletionStatus(USER, db(false, 'Blue-Otter', []))).resolves.toEqual({ hasPublicName: true, staff: false, blocked: false });
+    await expect(getSelfDeletionStatus(USER, db(false, null, []))).resolves.toEqual({ hasPublicName: false, staff: false, blocked: false });
   });
   it('staff and blocked are reported, and the answer never carries the name or the tables', async () => {
     const r = await getSelfDeletionStatus(USER, db(true, 'Blue-Otter', ['inform.politician_answers']));
-    expect(r).toEqual({ mode: 'name', staff: true, blocked: true });
+    expect(r).toEqual({ hasPublicName: true, staff: true, blocked: true });
     expect(JSON.stringify(r)).not.toContain('Blue-Otter');
     expect(JSON.stringify(r)).not.toContain('politician_answers');
   });
