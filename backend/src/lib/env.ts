@@ -21,6 +21,12 @@ const envSchema = z.object({
   // with no other job. Rotating it only changes tokens issued from then on --
   // computeRaceMatch matches on quote_id and never reads the token.
   READRANK_TOKEN_SECRET: z.string().min(1),
+  // ANALYTICS_ID_SECRET: HMAC secret for the id the apps pass to PostHog identify() (ev-cto
+  // P10-02, decided 2026-12-04; see lib/analyticsId.ts). An independent random secret with
+  // no other job -- never point it at an API key or reuse READRANK_TOKEN_SECRET. Optional so
+  // the API boots without it: absent = /api/account/me returns analytics_id: null and the apps
+  // send no identify at all. Rotating it re-keys every signed-in person in PostHog.
+  ANALYTICS_ID_SECRET: z.string().optional(),
   DATABASE_URL: z.string().min(1),
   // CIVIC_SPACES_DATABASE_URL: connection string for the folded Civic Spaces slice-assignment
   // module (engine consolidation — ev-cto decision 0018). It authenticates as a DEDICATED,

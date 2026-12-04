@@ -23,6 +23,8 @@ import { pool } from './db.js';
 import { isUserAdmin } from './adminService.js';
 import { firstNonBlank, deterministicAutoName } from './displayName.js';
 import { resolveShownEmail } from './accountEmail.js';
+import { analyticsIdFor } from './analyticsId.js';
+import { env } from './env.js';
 
 export async function getAccountMe(
   accessToken: string,
@@ -135,6 +137,9 @@ export async function getAccountMe(
 
   const meResponse: Record<string, unknown> = {
     id: user.id,
+    // The id for PostHog identify(): an HMAC of the account id, never the id itself
+    // (lib/analyticsId.ts). null when ANALYTICS_ID_SECRET is unset; apps then skip identify.
+    analytics_id: analyticsIdFor(user.id as string, env.ANALYTICS_ID_SECRET),
     // D1.2: a placeholder in auth.users is never shown; the real address comes from WorkOS.
     email: await resolveShownEmail(user.id as string, authUser.email),
     // Never null/empty (watchlist #70): base name → Connected pseudonym → deterministic

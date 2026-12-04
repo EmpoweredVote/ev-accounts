@@ -90,7 +90,7 @@ export async function apiFetch<T>(
     });
     if (!retry.ok) {
       const body = await retry.json().catch(() => ({ error: retry.statusText }));
-      throw new Error(body.error || body.message || `API error: ${retry.status}`);
+      throw Object.assign(new Error(body.error || body.message || `API error: ${retry.status}`), { status: retry.status, code: body?.code });
     }
     return retry.json();
   }
@@ -100,7 +100,7 @@ export async function apiFetch<T>(
     // Some routers reply { code, message } rather than { error } — the message
     // is written for a human (e.g. the season RPCs name the unblocking step),
     // so it must not collapse to "API error: 409".
-    throw new Error(body.error || body.message || `API error: ${res.status}`);
+    throw Object.assign(new Error(body.error || body.message || `API error: ${res.status}`), { status: res.status, code: body?.code });
   }
 
   return res.json();

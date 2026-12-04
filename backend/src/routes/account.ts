@@ -11,6 +11,8 @@ import { readStoredJurisdiction, toJurisdictionResponse, locationNeedsConfirmati
 import { saveBasicJurisdiction } from '../lib/basicJurisdictionService.js';
 import { isUserAdmin } from '../lib/adminService.js';
 import { getAccountMe } from '../lib/accountMeService.js';
+import { checkSelfDeletion, deleteAccountCompletely, getSelfDeletionStatus } from '../lib/accountDeletion.js';
+import { evSessionCookieOptions, EV_SESSION_COOKIE, WOS_SESSION_COOKIE, WOS_PENDING_COOKIE } from '../lib/sessionCookies.js';
 
 // All DB reads use requestDb(req.accessToken) — RLS enforced for Supabase
 // sessions; service-role + explicit userId scoping for WorkOS sessions during
@@ -121,13 +123,20 @@ router.get('/me/activity', requireAuth, requireConnected, async (req, res: Respo
 //   requireVerified:  Blocks unverified-email users (read-only access decision)
 //   requireConnected: Blocks Inform-tier users (AUTH-05: Connected+ only)
 //
-// Updates display_name and/or avatar_url. Unknown fields are stripped silently
+// Updates avatar_url. Unknown fields are stripped silently
 // (Zod default .object() strips unknowns — do NOT use .strict()).
 // Returns 200 with full updated profile (same shape as GET /me).
+//
+// 🔴 The public name is NOT changed here: a display_name answers 409 NAME_CHANGE_NOT_HERE and writes
+// nothing. This route used to take any 1-100 character name and write it straight to public.users and
+// connect.connected_profiles, skipping every public-name rule (sign-up redesign D13-D16: shape,
+// blocklist, official names, uniqueness, 30-day limit, history, 90-day hold) and leaving
+// behavior.pseudonyms on the old name. No screen called it; it was a back door. A name change has one
+// way in: behavior.change_pseudonym.
 // ---------------------------------------------------------------------------
 
 const PatchMeSchema = z.object({
-  display_name: z.string().min(1).max(100).optional(),
+  display_name: z.unknown().optional(),
   avatar_url: z.string().url().max(500).optional(),
 });
 // Note: No .strict() — Zod .object() strips unknown keys by default.
@@ -154,11 +163,17 @@ router.patch(
         return;
       }
 
-      // 2. Require at least one valid field
-      const hasFields =
-        result.data.display_name !== undefined || result.data.avatar_url !== undefined;
+      // 2. The public name has its own route and rules; refuse it here, before any write.
+      if (result.data.display_name !== undefined) {
+        res.status(409).json({
+          code: 'NAME_CHANGE_NOT_HERE',
+          message: 'Your public name cannot be changed here.',
+        });
+        return;
+      }
 
-      if (!hasFields) {
+      // 3. Require at least one valid field
+      if (result.data.avatar_url === undefined) {
         res.status(422).json({
           code: 'VALIDATION_ERROR',
           message: 'No valid fields to update',
@@ -166,50 +181,14 @@ router.patch(
         return;
       }
 
+      // 4. Write avatar_url with the server's own connection. Members have no direct write on
+      //    public.users (revoked in the same change), so the member's token cannot do this.
+      await pool.query(
+        `UPDATE public.users SET avatar_url = $2, updated_at = now() WHERE id = $1`,
+        [authReq.userId, result.data.avatar_url]
+      );
+
       const db = requestDb(authReq.accessToken);
-      const now = new Date().toISOString();
-
-      // 3. Build update payload for public.users
-      // Typed concretely rather than as Record<string, unknown>: postgrest-js
-      // guards .update() with RejectExcessProperties, which cannot prove an
-      // open index signature has no excess columns.
-      const updateFields: {
-        display_name?: string;
-        avatar_url?: string;
-        updated_at?: string;
-      } = {};
-      if (result.data.display_name !== undefined) {
-        updateFields.display_name = result.data.display_name;
-      }
-      if (result.data.avatar_url !== undefined) {
-        updateFields.avatar_url = result.data.avatar_url;
-      }
-
-      updateFields.updated_at = now;
-
-      const { error: updateError } = await db
-        .from('users')
-        .update(updateFields)
-        .eq('id', authReq.userId);
-
-      if (updateError) {
-        console.error('[PATCH /api/account/me] users update failed:', updateError);
-        res.status(500).json({ code: 'INTERNAL_ERROR', message: 'Failed to update profile' });
-        return;
-      }
-
-      // 4. Sync display_name to connected_profiles (non-fatal if it fails)
-      if (result.data.display_name !== undefined) {
-        await pool.query(
-          `UPDATE connect.connected_profiles
-           SET display_name = $2, updated_at = now()
-           WHERE user_id = $1`,
-          [authReq.userId, result.data.display_name]
-        ).catch((err: unknown) => {
-          console.error('[PATCH /api/account/me] connected_profiles sync failed:', err);
-          // Non-fatal: public.users was already updated.
-        });
-      }
 
       // 5. Re-fetch updated records to build authoritative response
       const { data: updatedUser, error: fetchError } = await db
@@ -634,6 +613,91 @@ router.post('/set-location', requireAuth, requireInform, async (req, res: Respon
     console.error('[POST /api/account/set-location] saving districts failed');
     res.status(500).json({ code: 'INTERNAL_ERROR', message: 'An unexpected error occurred' });
   }
+});
+
+// ---------------------------------------------------------------------------
+// GET /api/account/me/delete-check
+// What the delete dialog asks for, decided here so the dialog and POST /me/delete apply one rule.
+// 200 { mode: 'name' | 'word', staff: boolean, blocked: boolean }
+//   mode 'name': the account has a public name in the vault (id_vault.names_for_accounts); type it.
+//   mode 'word': no vault name; type DELETE. (/account/me always shows a display name, so the client cannot tell.)
+//   staff: the POST would answer 403 STAFF_ACCOUNT. blocked: it would answer 409 ACCOUNT_DELETE_BLOCKED.
+// 🔴 Never returns the name, the email or the blocking table names.
+// ---------------------------------------------------------------------------
+
+router.get('/me/delete-check', requireAuth, async (req, res: Response) => {
+  const authReq = req as AuthenticatedRequest;
+  try {
+    const status = await getSelfDeletionStatus(authReq.userId);
+    res.status(200).json({ mode: status.mode, staff: status.staff, blocked: status.blocked });
+  } catch {
+    console.error('[GET /api/account/me/delete-check] check failed');
+    res.status(500).json({ code: 'INTERNAL_ERROR', message: 'An unexpected error occurred' });
+  }
+});
+
+// ---------------------------------------------------------------------------
+// POST /api/account/me/delete
+// A member deletes their own account, at once (decision 2026-12-04: no grace period).
+// Body: { confirm: string } — their current public name (case and outer spaces ignored), or DELETE (exactly) for
+// an account with no public name.
+// 403 STAFF_ACCOUNT: an account with any user_roles row (revoked too) or an admin_users row is removed by an admin.
+// 400 CONFIRM_MISMATCH: the typed confirmation does not match. Nothing is touched.
+// 409 ACCOUNT_DELETE_BLOCKED: a record still points at the account (see id_vault.account_delete_blockers, CA_0462).
+//   Nothing was erased. The table names stay in the server log; the member is asked to write to us.
+// 200 { deleted: true, emailSent }: name erased, WorkOS user and account deleted; session cookies cleared as on
+//   logout. emailSent is false when no confirmation email went out (no address, a placeholder, or a failed send).
+// 500 { code }: the step that failed (BLOCKER_CHECK_FAILED | ERASE_FAILED | WORKOS_FAILED | ACCOUNT_DELETE_FAILED).
+//   Trying again finishes it.
+// ---------------------------------------------------------------------------
+
+router.post('/me/delete', requireAuth, async (req, res: Response) => {
+  const authReq = req as AuthenticatedRequest;
+  const confirm = typeof req.body?.confirm === 'string' ? req.body.confirm : '';
+
+  let check: Awaited<ReturnType<typeof checkSelfDeletion>>;
+  try {
+    check = await checkSelfDeletion(authReq.userId, confirm);
+  } catch {
+    console.error('[POST /api/account/me/delete] confirmation check failed');
+    res.status(500).json({ code: 'INTERNAL_ERROR', message: 'An unexpected error occurred' });
+    return;
+  }
+  if (check === 'STAFF_ACCOUNT') {
+    res.status(403).json({ code: 'STAFF_ACCOUNT', message: 'Staff accounts are deleted by an admin.' });
+    return;
+  }
+  if (check === 'CONFIRM_MISMATCH') {
+    res.status(400).json({ code: 'CONFIRM_MISMATCH', message: 'That does not match.' });
+    return;
+  }
+
+  let emailSent: boolean;
+  try {
+    ({ emailSent } = await deleteAccountCompletely(authReq.userId));
+  } catch (err) {
+    // The deletion module has logged the step and status. Never log the error: it can carry a name or an address.
+    const code = (err as { code?: string }).code;
+    if (code === 'ACCOUNT_DELETE_BLOCKED') {
+      res.status(409).json({
+        code: 'ACCOUNT_DELETE_BLOCKED',
+        message: "Your account can't be deleted from this page. Write to info@empowered.vote and we will delete it for you.",
+      });
+      return;
+    }
+    const known = ['BLOCKER_CHECK_FAILED', 'ERASE_FAILED', 'WORKOS_FAILED', 'ACCOUNT_DELETE_FAILED'];
+    res.status(500).json({
+      code: code && known.includes(code) ? code : 'INTERNAL_ERROR',
+      message: 'Your account was not fully deleted. Please try again.',
+    });
+    return;
+  }
+
+  // Same cookies and options as POST /api/auth/logout.
+  res.clearCookie(EV_SESSION_COOKIE, evSessionCookieOptions());
+  res.clearCookie(WOS_SESSION_COOKIE, evSessionCookieOptions());
+  res.clearCookie(WOS_PENDING_COOKIE, evSessionCookieOptions());
+  res.status(200).json({ deleted: true, emailSent });
 });
 
 export default router;
