@@ -1,0 +1,131 @@
+{
+ "_what": "Each state's OWN return for the five late House races, read 2026-12-04. These are the second source CC_0593 required: AP is never checked against AP twice. Every figure here was taken from the state's published file, and the NC and TN figures were produced by aggregating the state's precinct-level export independently rather than by reading a summary line.",
+ "_result": "AK-AL, NC-05, NC-10 and TN-04 agree with AP TO THE VOTE on every candidate line, and in each case the lines sum exactly to the published contest total. MN-01 DOES NOT, which is why CC_0593 does not record it.",
+
+ "AK-AL": {
+  "source": "https://www.elections.alaska.gov/enr/26GENR/results/statewide.js",
+  "updated": "11/23/2026 11:58 AM",
+  "certified": true,
+  "precincts": "401 of 403",
+  "contest": "U.S. Representative",
+  "first_choice": {
+   "Begich, Nick (REP)": 136402,
+   "Hill, Bill (NON)": 119899,
+   "Hafner, Eric (DEM)": 22734,
+   "McDermott, James C. \"Jim\" (LIB)": 7544,
+   "Write-in": 439
+  },
+  "contest_total": 287018,
+  "lines_sum_to_total": true,
+  "agrees_with_ap": "to the vote on all five lines",
+
+  "_ranked_choice": "Begich leads first choices on 47.52% — under 50% on either denominator (47.53% with write-ins, 47.60% without) — so round one decides nothing and transfers settle the seat.",
+  "rcv_report": {
+   "source": "https://www.elections.alaska.gov/enr/26GENR/results/RCV-USRep.pdf",
+   "heading": "RCV Detailed Report — General Election — State of Alaska — November 03, 2026",
+   "status": "Official results",
+   "tabulation_status": "All Positions Filled",
+   "tabulated_at": "11/23/2026 10:04:21 AM",
+   "method": "IRV",
+   "exclude_unresolved_write_ins": true,
+   "handling_skip_rankings": "Exhausted On Two Or More Ranks Skipped",
+   "rounds": [
+    { "round": 1, "Begich": 136723, "Hill": 120229, "Hafner": 22893, "McDermott": 7650, "continuing": 287495 },
+    { "round": 2, "Begich": 138784, "Hill": 122341, "Hafner": 23835, "continuing": 284960 },
+    { "round": 3, "Begich": 140412, "Hill": 133044, "continuing": 273456 }
+   ],
+   "round_3_pct": { "Begich": 51.35, "Hill": 48.65 },
+   "verdict": "Begich, Nick is elected because all other candidates have been eliminated.",
+   "_why_round_1_differs_from_the_summary": "The RCV report's round-1 continuing total is 287,495 against the summary return's 287,018. That is NOT an error in either document: with unresolved write-ins excluded and a single skipped ranking tolerated, a ballot whose first mark is a write-in or a skip advances to its next continuing choice in round one. The two documents measure different things. The outcome does not turn on it."
+  }
+ },
+
+ "NC-05": {
+  "source": "https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2026_11_03/results_pct_20261103.zip",
+  "zip_sha256": "7a81f2d016dbf323b6fb56d589d9f4124bde0c21c0ba529110c0ac73b7f93131",
+  "file": "results_pct_20261103.txt",
+  "contest": "US HOUSE OF REPRESENTATIVES DISTRICT 05",
+  "method": "aggregated independently from 270 precinct rows",
+  "candidates": {
+   "Chuck Hubbard (DEM)": 139769,
+   "Virginia Foxx (REP)": 139439,
+   "Robert B. Luffman (LIB)": 7578
+  },
+  "contest_total": 286786,
+  "lines_sum_to_total": true,
+  "agrees_with_ap": "to the vote on all three lines",
+  "margin": 330,
+  "margin_pct": 0.115,
+  "_recount": "Inside North Carolina's recount threshold. Foxx demanded the recount, it was run, it moved the margin by one vote, and she conceded afterwards. The 330 here is the post-recount margin and comes from our own aggregation, not from a news report.",
+  "_certification": "AP reports isCertified = false and tabulationStatus 'Gathering Certified Results'. A finished recount and a concession are not a state canvass, so CC_0593 records this as `called`, not `certified`."
+ },
+
+ "NC-10": {
+  "source": "https://s3.amazonaws.com/dl.ncsbe.gov/ENRS/2026_11_03/results_pct_20261103.zip",
+  "zip_sha256": "7a81f2d016dbf323b6fb56d589d9f4124bde0c21c0ba529110c0ac73b7f93131",
+  "contest": "US HOUSE OF REPRESENTATIVES DISTRICT 10",
+  "method": "aggregated independently from 191 precinct rows",
+  "candidates": {
+   "Pat Harrigan (REP)": 146589,
+   "Ashley Bell (DEM)": 144073,
+   "Steven Feldman (LIB)": 4711
+  },
+  "contest_total": 295373,
+  "lines_sum_to_total": true,
+  "agrees_with_ap": "to the vote on all three lines",
+  "margin": 2516,
+  "margin_pct": 0.852,
+  "_recount": "Outside North Carolina's recount threshold, so no recount was available to Bell.",
+  "_certification": "AP reports isCertified = false. Recorded as `called`."
+ },
+
+ "_nc_contest_name_trap": "North Carolina ZERO-PADS single-digit federal districts and uses three digits for its own state house. A first aggregation matching /DISTRICT (5|10)/ found NC-10 and returned NOTHING for NC-05 — a false absence that looked like a clean empty result, beside a separate 'NC HOUSE OF REPRESENTATIVES DISTRICT 005'. The aggregation now runs anchored controls asserting the state-house row does NOT match, that an unpadded 'DISTRICT 5' does NOT match, and that 'DISTRICT 05' DOES.",
+
+ "TN-04": {
+  "sources": [
+   "https://sos-prod.tnsosgovfiles.com/s3fs-public/document/20261103ResultsbyPrecinct.xlsx",
+   "https://sos-prod.tnsosgovfiles.com/s3fs-public/document/20261103ResultsbyOffice.pdf"
+  ],
+  "contest": "United States House of Representatives District 4",
+  "method": "the precinct spreadsheet aggregated independently from 199 precinct rows across 11 counties, then checked against the state's own by-office totals PDF dated 2026-12-01",
+  "candidates": {
+   "Victoria Broderick (Democratic)": 95722,
+   "Scott DesJarlais (Republican)": 95363,
+   "Jacob Kristopher Anders (Independent)": 2836,
+   "Clay Faircloth (Independent)": 1855,
+   "Write-In - Ralph Bristol": 14
+  },
+  "contest_total": 195790,
+  "lines_sum_to_total": true,
+  "agrees_with_ap": "to the vote on all five lines",
+  "by_office_pdf_agrees": "to the vote on all five lines, total 195,790",
+  "sources_in_agreement": 3,
+  "margin": 359,
+  "margin_pct": 0.183,
+  "_certification": "AP reports isCertified = true and tabulationStatus 'Vote Certified'; the state's by-office totals PDF is dated 2026-12-01. Recorded as `certified`."
+ },
+
+ "MN-01": {
+  "source": "https://electionresultsfiles.sos.mn.gov/20261103/ushouse.txt",
+  "read_at": "2026-12-04",
+  "contest": "U.S. Representative District 1",
+  "precincts": "750 of 750",
+  "candidates": {
+   "Jake Johnson (DFL)": 163065,
+   "Brad Finstad (R)": 162741,
+   "WRITE-IN": 391
+  },
+  "contest_total": 326197,
+  "margin": 324,
+  "ap_says": { "Jake Johnson": 163154, "Brad Finstad": 162837, "write_in": 0, "contest_total": 325991, "margin": 317 },
+  "agrees_with_ap": false,
+  "_why_not_recorded": [
+   "THE TWO SOURCES DISAGREE ON THE COUNT, by about the size of the margin. Minnesota says 324, AP says 317; the write-in line is 391 against 0; the contest totals differ by 206. Every other race in this file agrees with its state's return to the vote. This one does not.",
+   "A HAND RECOUNT IS RUNNING. The State Canvassing Board certified the 324-vote margin on 2026-11-19; Finstad then requested a publicly funded recount, which a federal race qualifies for under a 0.25% margin. All 21 counties are recounting by hand and the result goes to the State Canvassing Board on 2026-12-08 at 2 p.m., which rules on every challenged ballot and has the final say."
+  ],
+  "_action": "DATED ACT for 2026-12-08 or later. Not a backlog item. CC_0593 P8 and CC_0594 P7/V7 assert the MN rows and office stay untouched, so this decision cannot be quietly undone."
+ },
+
+ "LA-05": { "ap_raceCallStatus": "Runoff", "_note": "Not late and not missing. Louisiana's November contest is a nonpartisan primary, so a runoff is the correct outcome." },
+ "LA-06": { "ap_raceCallStatus": "Runoff", "_note": "Not late and not missing. Louisiana's November contest is a nonpartisan primary, so a runoff is the correct outcome." }
+}
