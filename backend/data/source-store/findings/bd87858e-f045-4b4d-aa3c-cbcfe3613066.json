@@ -626,5 +626,32 @@
       }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "no-ID voter fallback",
+        "mail-ballot ID",
+        "proof of citizenship to register or vote",
+        "voter-roll checks",
+        "non-citizen voting",
+        "election integrity laws"
+      ],
+      "places": [
+        "On the Record (0 meetings on file)",
+        "official House member page and legislator record https://www.lrl.mn.gov/legdb/fulldetail.asp?ID=15620 (confirms House 2023-2025, Senate District 47 since the November 2025 special election; nothing on the subject)",
+        "House member newsletters https://www.house.mn.gov/members/profile/news/15620/39878 and /40024, /39877, /40668, /40141 (read; nothing on the subject beyond an automatic voter registration mention with no ID content)",
+        "blocked: https://ballotpedia.org/Amanda_Hemmingsen-Jaeger (403)",
+        "two web searches on name plus voter ID, proof of citizenship, election integrity: nothing on the subject by her",
+        "campaign site: not found in search results",
+        "not reviewed: Senate member page (not located)",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-03T23:53:07.778Z",
+      "by": "source-collector"
+    }
+  ]
 }

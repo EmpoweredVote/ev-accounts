@@ -598,7 +598,58 @@
           "sha256": "79a554e25fd13bf370bf96dfb5b4aa262ca292ac77a78448ed9987c904539975"
         }
       }
+    },
+    {
+      "id": "81d55ff150a1d88032ede127ffdc12a769889e0d35c66f3f10d9ccef5bbdf82e",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15568/39311",
+      "date": "2024-04-17",
+      "date_precision": "day",
+      "passage": "We passed the Elections Policy Bill, which focuses on improved voter access and election transparency and includes policy areas where the state can improve voter turnout.",
+      "note": "From her official legislative update newsletter. A general description of the House elections policy bill; it names no ID or citizenship requirement.",
+      "subjects": [
+        "election law in general",
+        "voter access"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:47:33.131Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "voter with no ID",
+        "mail-ballot ID",
+        "proof of citizenship to register or vote",
+        "SAVE Act",
+        "voter-roll checks",
+        "non-citizen voting",
+        "election integrity laws in general"
+      ],
+      "places": [
+        "On the Record (0 appearances, 0 meetings)",
+        "official House member page https://www.house.mn.gov/members/profile/15568 (read; no subject material on the page itself)",
+        "official House newsletter of 2024-04-17 (read; one general mention of an elections policy bill)",
+        "sponsor list: covered by bulk bill data",
+        "blocked: https://ballotpedia.org/Mary_Frances_Clardy",
+        "news search on name plus subject words (nothing on the subject)",
+        "a local news story of 2026-06-04 confirming she is a 2026 general-election candidate for House District 53A",
+        "not reviewed: https://www.edmnvotes.org/wp-content/uploads/2026/07/53A-Mary-Frances-Clardy.pdf (a screening questionnaire PDF; text could not be extracted)",
+        "campaign site: none found",
+        "ontheissues, vote411: not found as leads"
+      ],
+      "found": 1,
+      "at": "2026-12-03T23:47:33.131Z",
+      "by": "source-collector"
+    }
+  ]
 }

@@ -121,7 +121,241 @@
           "sha256": "ae675998f8c1f8452c32a45786d0d8aabdeb98943195c761f1973958a4c52574"
         }
       }
+    },
+    {
+      "id": "36a1bf1f0162bab590a2b0cdcd2e1a6cf6a26d367781e810dd76161d7a52859f",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/94/2025/0/SF/1527?body=Senate",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-1527-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of MN-SF-1527-2025 (Open States sponsor list): SF1527 (2025-2026 Regular): Minnesota Elections Integrity Act establishment and appropriation.",
+      "subjects": [
+        "photo ID to vote at the polls and register on election day",
+        "list of accepted identity and residence documents",
+        "provisional ballot for a voter without ID",
+        "voter identification card"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0), 2025-02-14; official copy, https://www.revisor.mn.gov/bills/94/2025/0/SF/1527/versions/0/ (Open States text id 90386031))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-SF-1527-2025.v0.html",
+          "sha256": "8959aad50ceb7339e4d114bf8124bdd324d89b442866797542fbb2ba6813d488"
+        }
+      }
+    },
+    {
+      "id": "8cd25f87ae8362cc9e482c92776523a7329f68582c8740215b0e170ecb7b6bfc",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/94/2026/0/SF/5050?body=Senate",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-5050-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-SF-5050-2025 (Open States sponsor list): SF5050 (2025-2026 Regular): Photo ID requirement to register to vote and to vote.",
+      "subjects": [
+        "photo ID and proof of residence to vote and to register at the polls",
+        "documentary proof of citizenship to register and vote (SAVE Minnesota Act)",
+        "voter identification card",
+        "provisional ballot or sworn affidavit if proof is unavailable"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0), 2026-04-08; official copy, https://www.revisor.mn.gov/bills/94/2026/0/SF/5050/versions/0/ (Open States text id 90379925))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-SF-5050-2025.v0.html",
+          "sha256": "fd9cc45bc6bf249490f8e2a2a92ff5632a6998096ee6fb92d1a04ac055225519"
+        }
+      }
+    },
+    {
+      "id": "29f19b1061c9e84d3853c26d0ff53cff3bac8893aa6db3a3a70398da6de84469",
+      "kind": "own-words",
+      "url": "https://www.mnsenaterepublicans.com/heintzeman-america-needs-the-save-act/",
+      "date": "2026-03-05",
+      "date_precision": "day",
+      "passage": "The SAVE Act, or the Safeguard American Voter Eligibility Act, is pretty simple. It would require proof of U.S. citizenship when registering to vote in federal elections, along with a photo ID at the polls.",
+      "note": "Her caucus column urging the U.S. Senate to pass the federal SAVE Act; she says she signed the letter to the Senate majority leader.",
+      "subjects": [
+        "proof of citizenship to register",
+        "voter ID at the polls",
+        "SAVE Act"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:57:38.144Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "069abf3eb860f8045c98aa9ce9440871e974b9d61d0c119e6c537538ccc42420",
+      "kind": "own-words",
+      "url": "https://www.mnsenaterepublicans.com/heintzeman-the-save-act-for-minnesota/",
+      "date": "2026-04-10",
+      "date_precision": "day",
+      "passage": "Recently several of my colleagues and I introduced a Minnesota version of the SAVE Act. Our bill would bring common-sense election security standards to our state, regardless of what happens in Washington.",
+      "note": "Her caucus column on a state bill she and colleagues introduced.",
+      "subjects": [
+        "proof of citizenship to register",
+        "voter ID at the polls",
+        "SAVE Act"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:57:38.144Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "65814b2b9ac57dded6925030cf3d8c0a5b0f80d84e1ba7907a215733f3d71b68",
+      "kind": "own-words",
+      "url": "https://www.mnsenaterepublicans.com/heintzeman-the-save-act-for-minnesota/",
+      "date": "2026-04-10",
+      "date_precision": "day",
+      "passage": "Photo ID to vote: Voters would need to show qualifying photo ID at the polls, when voting absentee, and during early voting.",
+      "note": "She describes the state bill's photo ID rule, covering in-person, absentee and early voting.",
+      "subjects": [
+        "voter ID at the polls",
+        "mail-ballot ID"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:57:38.144Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d678a0f95437f8e39475473d9783b2c99a314c77066f2f2a58a85ccd110e4510",
+      "kind": "own-words",
+      "url": "https://www.mnsenaterepublicans.com/heintzeman-the-save-act-for-minnesota/",
+      "date": "2026-04-10",
+      "date_precision": "day",
+      "passage": "New Voter Identification Card: The bill creates a free, state-issued voter ID card through the Department of Public Safety for people who don't have a qualifying document. It would be issued at no cost, look distinct from a driver's license, and would be valid only for voting purposes.",
+      "note": "She describes the free voter ID card for people without a qualifying document.",
+      "subjects": [
+        "free state ID",
+        "voter ID at the polls"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:57:38.144Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "71bf6749cc3b58005134f943033159173fe139801b44945b1544000f98dbee41",
+      "kind": "own-words",
+      "url": "https://www.mnsenaterepublicans.com/heintzeman-the-save-act-for-minnesota/",
+      "date": "2026-04-10",
+      "date_precision": "day",
+      "passage": "Provisional ballots: Voters who can't prove citizenship or identity/residence at the polls could cast a provisional ballot, which would only be counted if they later provide the required documentation.",
+      "note": "She describes the provisional-ballot fallback in the state bill.",
+      "subjects": [
+        "provisional ballot for voters without ID",
+        "proof of citizenship to vote"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:57:38.144Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "fe0cc861f8ad4fd5f0e8e455eb2cfb0e6de7a69c1a1e3f359e2e7dcdd30e2ba1",
+      "kind": "own-words",
+      "url": "https://www.mnsenaterepublicans.com/heintzeman-the-save-act-for-minnesota/",
+      "date": "2026-04-10",
+      "date_precision": "day",
+      "passage": "Eliminates vouching: Current law allows a registered voter to vouch for people who can't prove their residence. It’s a policy that is incredibly vulnerable to fraud. Our bill removes that option.",
+      "note": "She describes ending voter vouching, a related election-integrity change.",
+      "subjects": [
+        "vouching for voters",
+        "election integrity"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:57:38.144Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ab7a1ab255cf503622e6483ab62eb88437a7bed03aafa9920a6d8a35cf3e215a",
+      "kind": "own-words",
+      "url": "https://www.mnsenaterepublicans.com/heintzeman-the-save-act-for-minnesota/",
+      "date": "2026-04-10",
+      "date_precision": "day",
+      "passage": "Citizenship verification for voter rolls: County auditors would be required to challenge and remove registered voters if they receive verified information that the person is not a U.S. citizen.",
+      "note": "She describes voter-roll citizenship checks in the state bill.",
+      "subjects": [
+        "voter-roll checks",
+        "non-citizen voting"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:57:38.144Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID with absentee and early voting",
+        "proof of citizenship to register or vote",
+        "free state voter ID card",
+        "provisional ballot for voters without documents",
+        "vouching",
+        "citizenship checks on voter rolls",
+        "SAVE Act"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "the Senate caucus site: her two 2026 newsletter columns on the SAVE Act (read in full)",
+        "web search on her name plus voter ID and election integrity",
+        "web search on her name plus SAVE Act letter",
+        "blocked: https://ballotpedia.org/Keri_Heintzeman (403)",
+        "not reviewed: https://www.mnsenaterepublicans.com/wp-content/uploads/2026/03/2026-0304-SAVE-Act-Letter.pdf (signer letter seen only in a search result)",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 7,
+      "at": "2026-12-03T23:57:38.144Z",
+      "by": "source-collector"
+    }
+  ]
 }

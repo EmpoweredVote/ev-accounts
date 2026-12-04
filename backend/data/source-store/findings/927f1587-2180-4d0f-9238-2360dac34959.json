@@ -134,6 +134,111 @@
         "fetched_at": "2026-11-19T22:28:05.421Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "da07dd44be90fa50cbcdf01b3688552b5c41dfa652d7c1539f8f4a1f1da7a1fc",
+      "kind": "own-words",
+      "url": "https://www.mnsenaterepublicans.com/?p=47545",
+      "date": "2026-01-22",
+      "date_precision": "day",
+      "passage": "While social services fraud gets attention, voter fraud often does not. Under current law, voters can vouch for up to eight people registering same-day without an ID.",
+      "note": "From his own constituent newsletter. He raises same-day registration vouching without ID as a fraud concern.",
+      "subjects": [
+        "same-day registration vouching without ID",
+        "voter fraud and election integrity"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:59:31.480Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "924a88e5c408d26373928b579bf3da168c8bd446b2813323a0ff5afe09f8de17",
+      "kind": "own-words",
+      "url": "https://www.mnsenaterepublicans.com/?p=47545",
+      "date": "2026-01-22",
+      "date_precision": "day",
+      "passage": "Minnesota already faces significant fraud issues in state programs under Gov. Walz, so election vulnerabilities are a serious concern.",
+      "note": "In the same newsletter's section on measures lawmakers have proposed (provisional ballots to verify voters before counting, requiring voter ID, limiting how many people one person can vouch for, rules for interpreters assisting voters), he describes election vulnerabilities as a serious concern and says more must be done so Minnesotans have confidence in elections.",
+      "subjects": [
+        "voter ID at the polls",
+        "provisional ballots",
+        "same-day registration vouching without ID",
+        "voter fraud and election integrity"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:59:31.480Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4296ca001e741e45a078fb2f73f69c14b756dbe677f6f5c85f749176c4100f3c",
+      "kind": "own-words",
+      "url": "https://www.mnsenaterepublicans.com/holmstrom-week-3-legislative-updates/",
+      "date": "2026-03-09",
+      "date_precision": "day",
+      "passage": "You’ve probably heard about the SAVE Act (Safeguard American Voter Eligibility) moving through Congress. It’s a straightforward, common-sense bill requiring proof of U.S. citizenship to register to vote in federal elections.",
+      "note": "From his own newsletter. He describes the federal SAVE Act's proof-of-citizenship requirement for registration as common-sense.",
+      "subjects": [
+        "proof of citizenship to register (SAVE Act)"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:59:31.480Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5c5fc34b42c252de6975fa5c4d9bf85766c5796876c857cd01b3959eef2aedce",
+      "kind": "own-words",
+      "url": "https://www.mnsenaterepublicans.com/holmstrom-week-3-legislative-updates/",
+      "date": "2026-03-09",
+      "date_precision": "day",
+      "passage": "I joined my GOP colleagues in signing a letter to Senate Majority Leader John Thune, urging him to bring the SAVE Act to the floor for an immediate vote. This issue has broad support from the American people, and Congress needs to act. I’ll keep pushing until we see progress.",
+      "note": "He says he signed the letter urging a Senate floor vote on the SAVE Act and will keep pushing for it.",
+      "subjects": [
+        "proof of citizenship to register (SAVE Act)"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:59:31.480Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "92170c5e55351f90fe60f463a05918781a16d1511ed825b43286c08ce9bfea76",
+      "kind": "own-words",
+      "url": "https://www.mnsenaterepublicans.com/wp-content/uploads/2026/03/2026-0304-SAVE-Act-Letter.pdf",
+      "date": "2026-02-27",
+      "date_precision": "day",
+      "passage": "By mandating verifiable proof of citizenship, it would strengthen electoral integrity, enhance public confidence, and help prevent fraud or any potential noncitizen participation through a uniform national standard.",
+      "note": "Joint letter to the U.S. Senate majority leader dated Feb 27, 2026, signed by Sen. Michael Holmstrom (District 29) among many Minnesota legislators, urging passage of the SAVE Act. A group statement, not his alone.",
+      "subjects": [
+        "proof of citizenship to register (SAVE Act)",
+        "non-citizen voting"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:59:31.480Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -161,6 +266,31 @@
       ],
       "found": 2,
       "at": "2026-11-19T22:28:05.421Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "same-day registration vouching without ID",
+        "provisional ballots",
+        "proof of citizenship to register (SAVE Act)",
+        "mail-ballot ID",
+        "voter fraud and election integrity"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "https://www.senate.mn/members/member_bio.html?mem_id=1277 (member page; nothing on the subject)",
+        "the Senate caucus site: his newsletters and a site search for voter and ID terms (2 pages read)",
+        "campaign site: blocked: https://www.holmstromforsenate.com (no response)",
+        "Ballotpedia: blocked: https://ballotpedia.org/Michael_Holmstrom_Jr. (403)",
+        "sponsor list: covered by bulk bill data",
+        "news search on name plus voter ID, proof of citizenship, election integrity (two searches; no news story quoting him on the subject)",
+        "not reviewed: his Facebook and X posts and Senate floor video"
+      ],
+      "found": 5,
+      "at": "2026-12-03T23:59:31.480Z",
       "by": "source-collector"
     }
   ]

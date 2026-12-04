@@ -379,7 +379,294 @@
           "sha256": "49a85498c23685146622242e492b5daab9fe3870b29cff82faf8efd95fee7733"
         }
       }
+    },
+    {
+      "id": "acb6283b7a5931dc11a52b8806e02c6455c8fb78b60fc41afc9e379ea46b91ef",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF0173&ssn=0&y=2021",
+      "date": "2021-05-03",
+      "date_precision": "day",
+      "instrument_id": "MN-SF-173-2021",
+      "act": "nay",
+      "motion": "Senate Third reading Passed",
+      "gate_by_topic": {
+        "voting-rights": "none"
+      },
+      "note": "MN Senate, Senate Third reading Passed, 2021-05-03: nay (tally 34–32); census gate: none.",
+      "subjects": [
+        "photo ID required to vote in person and to register on election day",
+        "proof of identity and residence with absentee ballots",
+        "free voter identification card",
+        "provisional ballot with seven-day cure or sworn affidavit"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 3), 2021-05-03; official copy, https://www.revisor.mn.gov/bills/92/2021/0/SF/173/versions/3/ (Open States text id 90357275))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-SF-173-2021.v3.html",
+          "sha256": "02e3dc440c28c7b2a2e545052844344f035695cf98363081e9b2f70462839239"
+        }
+      }
+    },
+    {
+      "id": "f299890393425c019de88903de83f03f36449e6110057d05cc89637ac5607ac7",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF1064&ssn=0&y=2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-1064-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of MN-SF-1064-2021 (Open States sponsor list): SF1064 (2021-2022 Regular): Voter registration and access improvement; voter intimidation prohibition; campaign finance system modernization; secret spending transparency and disclosure; redistricting fair principles creation; political contribution refund and campaign public subsidy programs repeal; appropriation.",
+      "subjects": [
+        "more documents accepted as proof of residence for election day registration",
+        "photo ID plus a bill or lease accepted as proof of residence",
+        "student photo ID accepted with a college housing list",
+        "proof-of-residence statement dropped from the absentee envelope"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0), 2021-02-15; official copy, https://www.revisor.mn.gov/bills/92/2021/0/SF/1064/versions/0/ (Open States text id 90358441))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-SF-1064-2021.v0.html",
+          "sha256": "9bb74a9d356bba6fc41bae9b1abe24561fae2400c63ae36baebc6d60ce521932"
+        }
+      }
+    },
+    {
+      "id": "4f5b0125d04486de0536333a661529005937cc86ed4e3cc37d246a0156796b6a",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/94/2025/0/SF/2724?body=Senate",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-2724-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of MN-SF-2724-2025 (Open States sponsor list): SF2724 (2025-2026 Regular): Voter registration provisions modification for individuals in jail.",
+      "subjects": [
+        "jail intake address accepted as proof of residence",
+        "county jail added to residential facilities for vouching"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0), 2025-03-17; official copy, https://www.revisor.mn.gov/bills/94/2025/0/SF/2724/versions/0/ (Open States text id 90379536))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-SF-2724-2025.v0.html",
+          "sha256": "b29f16fc1e5881ebd7b074c5f9a76ba90c2523dee1557fa2f23d5feb3ed18f07"
+        }
+      }
+    },
+    {
+      "id": "6dcf1c17dc66d6ab2f01f2dd69f38eb6c55e564146691a502c3e1c5ff1745035",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF0347&ssn=0&y=2019",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-347-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of MN-SF-347-2019 (Open States sponsor list): SF347 (2019-2020 Regular): Driver's licenses and Minnesota identification cards requirements modifications; driving card issuance authorization; driving card issuance fee establishment; notification and training of election judges requirement.",
+      "subjects": [
+        "driving card and 'identity only' ID not accepted to register to vote",
+        "election judges trained to refuse those cards"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0); official copy, https://www.revisor.mn.gov/bills/91/2019/0/SF/347/versions/0/ (Open States text id 90352450))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-SF-347-2019.v0.html",
+          "sha256": "80a44bd4687667c8bd55c8ebe439d396e352b8eb36e9d968c2f34a7b9e1c4b68"
+        }
+      }
+    },
+    {
+      "id": "a184fcdbd0b6343ccb3af56e10d8de8f759e18872e5e98654e41b5683cc66455",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF0399&ssn=0&y=2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-399-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of MN-SF-399-2021 (Open States sponsor list): SF399 (2021-2022 Regular): Noncompliant drivers license or identification card requirements modifications, technical changes, and appropriation.",
+      "subjects": [
+        "license marked 'not for voting' not accepted as election day proof of residence",
+        "county notice and election judge training on marked licenses"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0), 2021-01-25; official copy, https://www.revisor.mn.gov/bills/92/2021/0/SF/399/versions/0/ (Open States text id 90358683))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-SF-399-2021.v0.html",
+          "sha256": "103777dc4b4d083fc156d5c96a12cc677a19e9f46a6361f6bdd1410dce6a531c"
+        }
+      }
+    },
+    {
+      "id": "18a2c25a8bdd3cbf836dbd4d25c07855876e48c8011dfe84e7067c2398d5562d",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF0400&ssn=0&y=2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-400-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of MN-SF-400-2021 (Open States sponsor list): SF400 (2021-2022 Regular): Drivers licenses and identification cards requirements modifications; driving card issuance authorization and fee; election judges notification and training requirement.",
+      "subjects": [
+        "driving card and 'for identity only' ID card not accepted for voter registration",
+        "county notice and election judge training"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0), 2021-01-25; official copy, https://www.revisor.mn.gov/bills/92/2021/0/SF/400/versions/0/ (Open States text id 90364994))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-SF-400-2021.v0.html",
+          "sha256": "fed330b6bd7eb6f4aeeeb6a19fdafb8cafe234b7b667cbdded5bd40e1646647f"
+        }
+      }
+    },
+    {
+      "id": "8cecab012769766bd61cebe8ab0f6407d5fc0dce1e910ec218e5eccc6a32a0f8",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF4453&ssn=0&y=2020",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-4453-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of MN-SF-4453-2019 (Open States sponsor list): SF4453 (2019-2020 Regular): Minnesota identification card and noncompliant drivers licenses requirements modification and appropriation.",
+      "subjects": [
+        "noncompliant driver's license or ID card not accepted as proof of residence when registering at the polls"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0); official copy, https://www.revisor.mn.gov/bills/91/2020/0/SF/4453/versions/0/ (Open States text id 90353766))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-SF-4453-2019.v0.html",
+          "sha256": "30f6dc8a2871949a713bbdcfddadb023d74fd066caf60771ec361441e975eb36"
+        }
+      }
+    },
+    {
+      "id": "efb2cc1a16ae7a934cd0d3e14cc9a5bb42474f5f95cbd7daf8cd5365dd602533",
+      "kind": "own-words",
+      "url": "https://spokesman-recorder.com/2012/02/15/black-votes-on-the-line-with-voter-id/",
+      "date": "2012-02-15",
+      "date_precision": "day",
+      "passage": "“There have been no problems [of voter fraud in Minnesota],” says State Representative Bobby Joe Champion (DFL-Minneapolis), who told the MSR last week that there are more pressing issues that need addressing.",
+      "note": "Quoted by a Minneapolis newspaper (then a state representative) saying there has been no voter fraud problem in Minnesota, in a story about the proposed photo ID amendment.",
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID constitutional amendment",
+        "voter fraud claims"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:54:02.852Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "47ed71bc4fa7bb1baf7ac99a96315f3934d47603e90833ab91bdee055487dd68",
+      "kind": "own-words",
+      "url": "https://spokesman-recorder.com/2012/02/15/black-votes-on-the-line-with-voter-id/",
+      "date": "2012-02-15",
+      "date_precision": "day",
+      "passage": "Champion calls this latest attempt for new Voter ID rules “a real end game…to make it difficult for seniors, people of color, the homeless, and those who are reflected in our diverse community. It is geared toward preventing them from having the opportunity to vote.”",
+      "note": "A newspaper quotes him describing the 2012 photo ID amendment effort as aimed at making voting harder for seniors, people of color and the homeless. The sentence outside the quote marks is the reporter's.",
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID constitutional amendment"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:54:02.852Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f37a527738e7d2c981d2e5fc22de9c1db03a69fda0b204d9aaba965563254c84",
+      "kind": "own-words",
+      "url": "https://spokesman-recorder.com/2012/02/15/black-votes-on-the-line-with-voter-id/",
+      "date": "2012-02-15",
+      "date_precision": "day",
+      "passage": "“Public policy and legislation should be about solving a problem or a challenge,” Champion says. The current same-day voter registration “encourages people to come out and vote. If a person doesn’t have something [to verify their address], their neighbor can vouch for them,” says the lawmaker.",
+      "note": "Quoted in a newspaper saying law should solve a real problem and that same-day registration, with neighbor vouching for someone lacking proof of address, encourages turnout.",
+      "subjects": [
+        "voter ID at the polls",
+        "same-day registration vouching",
+        "proof of address to register"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:54:02.852Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID constitutional amendment",
+        "voter fraud claims",
+        "mail-ballot ID",
+        "proof of citizenship to register",
+        "election integrity",
+        "same-day registration vouching"
+      ],
+      "places": [
+        "On the Record (0 appearances for this person, 0 name matches)",
+        "scope check: a Wikipedia page names him as the sitting President of the Minnesota Senate for district 59 (https://en.wikipedia.org/wiki/Bobby_Joe_Champion); 2026 ballot status not separately confirmed",
+        "blocked: https://ballotpedia.org/Bobby_Joe_Champion (403)",
+        "blocked: https://www.senate.mn/members/index.html (403); no official member page or campaign site was readable, so none of his own pages was read",
+        "web search: his name plus voter ID, which surfaced one 2012 newspaper interview with him (saved)",
+        "web search: his name plus election integrity and voting rights, which surfaced only the 2024 state voting rights act (not about ID); nothing on the subject",
+        "sponsor list: covered by bulk bill data",
+        "not reviewed: https://www.startribune.com/why-a-state-voting-rights-act-is-needed-now/600359677 (commentary on the state voting rights act, not on ID)"
+      ],
+      "found": 3,
+      "at": "2026-12-03T23:54:02.852Z",
+      "by": "source-collector"
+    }
+  ]
 }

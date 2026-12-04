@@ -153,6 +153,51 @@
         "fetched_at": "2026-11-19T22:29:04.714Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "791e49adc2dabf92835b8797124bfcbf8f54d39ad3e7fbde2f2daf9f4faaa8f1",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15644/51386",
+      "date": "2025-10-24",
+      "date_precision": "day",
+      "passage": "Minnesotans deserve elections that are accessible, transparent, and protected from fraudsters looking to undermine our democracy. We’re all for making it easy to vote—but hard to cheat.",
+      "note": "From her official newsletter section on a House committee hearing about fraudulent voter registration forms; she describes the hearing's questions, including whether non-citizens could vote using state-issued IDs, and states a general goal of protecting elections from fraud.",
+      "subjects": [
+        "election integrity",
+        "voter registration fraud",
+        "non-citizen voting"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:42:49.253Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "7084cb01b71e0ce2b1368060c2c7043f1f874796fdc718fefe4ede41dcb33328",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15644/51386",
+      "date": "2025-10-24",
+      "date_precision": "day",
+      "passage": "As Rep. Robbins rightly pointed out, Minnesota doesn’t have provisional ballots for “challenged” or same-day registrations—meaning once a vote is cast, it can’t be withdrawn. That’s why we need to catch potential fraud upstream before it ever hits the ballot box.",
+      "note": "Newsletter text agreeing with a colleague's point that Minnesota has no provisional ballot for challenged or same-day registrations, and saying fraud should be caught before ballots are cast.",
+      "subjects": [
+        "provisional ballots",
+        "same-day registration",
+        "voter-roll checks",
+        "election integrity"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:42:49.253Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -180,6 +225,31 @@
       ],
       "found": 3,
       "at": "2026-11-19T22:29:04.714Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "no-ID fallback",
+        "mail-ballot ID",
+        "proof of citizenship to register or vote",
+        "voter-roll checks",
+        "non-citizen voting",
+        "election integrity laws"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "official House member page https://www.house.mn.gov/members/profile/15644 (confirms Rep., District 18A)",
+        "official House news list and newsletters (End of Session update 2026-05-29, Oct 2025 interim news, Dec 2025 release, others): one has election-integrity text, rest nothing on the subject",
+        "blocked: https://ballotpedia.org/Erica_Schwartz (403)",
+        "two web news/site searches on her name plus subject words: nothing from her beyond the newsletter",
+        "no campaign site found",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 2,
+      "at": "2026-12-03T23:42:49.253Z",
       "by": "source-collector"
     }
   ]

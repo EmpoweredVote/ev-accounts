@@ -399,6 +399,33 @@
       "found": 1,
       "at": "2026-11-19T22:30:50.900Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "no-ID voters and provisional ballots",
+        "mail or absentee ballot ID",
+        "proof of citizenship to register or vote (SAVE Act)",
+        "voter-roll checks",
+        "non-citizen voting",
+        "election integrity laws in general"
+      ],
+      "places": [
+        "https://www.ballotready.org/people/ethan-cha: confirms he is a 2026 general-election candidate for House District 47B and sitting member (in scope)",
+        "On the Record (0 appearances, 0 meetings found)",
+        "the campaign site https://ethanchamnhouse.com/: re-election page read, nothing on the subject",
+        "the official House member page https://www.house.mn.gov/members/profile/15621: read, news items are general legislative updates, nothing on the subject",
+        "Ballotpedia https://ballotpedia.org/Ethan_Cha: returned an empty page, treated as blocked",
+        "two web news searches on his name plus the subject words: no statement of his found",
+        "sponsor list: covered by bulk bill data",
+        "House news page https://www.house.mn.gov/members/profile/news/15548/40457: belongs to a different member, not used",
+        "not reviewed: House member legislative update pages (2024-2025), titles show no elections content"
+      ],
+      "found": 0,
+      "at": "2026-12-03T23:43:19.165Z",
+      "by": "source-collector"
     }
   ]
 }

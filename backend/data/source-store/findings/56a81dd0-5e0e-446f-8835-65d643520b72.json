@@ -710,7 +710,87 @@
           "sha256": "79a554e25fd13bf370bf96dfb5b4aa262ca292ac77a78448ed9987c904539975"
         }
       }
+    },
+    {
+      "id": "3ddf09a93956914752a26a64e8b4198f17cb8a2fb51c3fbaaae5d7abdaa5b4bd",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/94/2025/0/HF/1212?body=House",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-1212-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-HF-1212-2025 (Open States sponsor list): HF1212 (2025-2026 Regular): Secretary of state required to amend rules to recognize a medical bill as proof of residence on election day, and rulemaking authorized..",
+      "subjects": [
+        "medical bill accepted as proof of residence on election day"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0), 2025-02-19; official copy, https://www.revisor.mn.gov/bills/94/2025/0/HF/1212/versions/0/ (Open States text id 90381459))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-HF-1212-2025.v0.html",
+          "sha256": "88a02e4e88f0291e751c28bbdb7ea9ee82564b1d1eb393add15c0d3305a16fbe"
+        }
+      }
+    },
+    {
+      "id": "1ea5412f712753d2793eb146052ae82666b733ea67b2173a8f9b9e7532ec3d1c",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0495&ssn=0&y=2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-495-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of MN-HF-495-2023 (Open States sponsor list): HF495 (2023-2024 Regular): Postsecondary student voter registration provisions modified, and report required..",
+      "subjects": [
+        "college photo ID accepted as proof of residence for election day registration"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 1), 2023-03-06; official copy, https://www.revisor.mn.gov/bills/93/2023/0/HF/495/versions/1/ (Open States text id 90367063))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-HF-495-2023.v1.html",
+          "sha256": "9f81bb09ed32ab41a501d3c70367cf503e31b01a92b4295ea93423fbeec16b65"
+        }
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "no-ID voters",
+        "mail-ballot ID",
+        "proof of citizenship to register or vote",
+        "election integrity",
+        "voter-roll checks"
+      ],
+      "places": [
+        "On the Record (0 meetings; extract found no appearances)",
+        "House member page https://www.house.mn.gov/members/profile/15571 (read; confirms Rep., district 58A; nothing on the subject)",
+        "House member news: https://www.house.mn.gov/members/profile/news/15571/41615 (end-of-2026-session update; nothing on the subject)",
+        "House member news: https://www.house.mn.gov/members/profile/news/15571/41563 (nothing on the subject)",
+        "campaign site https://www.kristipursell.com (read; nothing on the subject)",
+        "blocked: https://ballotpedia.org/Kristi_Pursell (403)",
+        "web search: name plus voter ID words (no pages naming her on the subject); search on 2026 race (seeking re-election in 58A, general result not confirmed)",
+        "sponsor list: covered by bulk bill data",
+        "Revisor bill pages and journals skipped per brief",
+        "not reviewed: https://www.ontheissues.org (lead-only aggregator)"
+      ],
+      "found": 0,
+      "at": "2026-12-03T23:46:14.033Z",
+      "by": "source-collector"
+    }
+  ]
 }

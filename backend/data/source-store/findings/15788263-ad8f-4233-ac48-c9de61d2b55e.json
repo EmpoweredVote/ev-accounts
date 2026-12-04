@@ -210,6 +210,88 @@
           "sha256": "ed4c073ae7633bada77ff0fee0b11a9206c18b1f8423a53d8f440505126717fe"
         }
       }
+    },
+    {
+      "id": "6dd23835e34e4d0ed1dc3fc2e37e3ee58b26093220daa46d4aee14620b9262be",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF0173&ssn=0&y=2021",
+      "date": "2021-05-03",
+      "date_precision": "day",
+      "instrument_id": "MN-SF-173-2021",
+      "act": "yea",
+      "motion": "Senate Third reading Passed",
+      "gate_by_topic": {
+        "voting-rights": "none"
+      },
+      "note": "MN Senate, Senate Third reading Passed, 2021-05-03: yea (tally 34–32); census gate: none.",
+      "subjects": [
+        "photo ID required to vote in person and to register on election day",
+        "proof of identity and residence with absentee ballots",
+        "free voter identification card",
+        "provisional ballot with seven-day cure or sworn affidavit"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 3), 2021-05-03; official copy, https://www.revisor.mn.gov/bills/92/2021/0/SF/173/versions/3/ (Open States text id 90357275))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-SF-173-2021.v3.html",
+          "sha256": "02e3dc440c28c7b2a2e545052844344f035695cf98363081e9b2f70462839239"
+        }
+      }
+    },
+    {
+      "id": "2060695bd25db02619b900ab7a7fa903972c2387c234fe6067452cafc9b16064",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/94/2025/0/SF/1166?body=Senate",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-1166-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-SF-1166-2025 (Open States sponsor list): SF1166 (2025-2026 Regular): Photo ID requirement to register to vote and to vote requirement; voter identification card and provisional ballot establishment; appropriating money.",
+      "subjects": [
+        "photo ID to vote at the polls and register on election day",
+        "list of accepted identity and residence documents",
+        "provisional ballot for a voter without ID",
+        "voter identification card"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0), 2025-02-06; official copy, https://www.revisor.mn.gov/bills/94/2025/0/SF/1166/versions/0/ (Open States text id 90387536))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-SF-1166-2025.v0.html",
+          "sha256": "58a954f5784aa2378d16c2427635e488d2e0e119f409a91f71c78b6b2d07cd60"
+        }
+      }
+    },
+    {
+      "id": "e77da90f256a3e25bc1f142a13309781feec06e9d22a79c0ad8f9ee1ee707a9d",
+      "kind": "own-words",
+      "url": "https://www.mnsenaterepublicans.com/?p=42605",
+      "date": "2024-05-17",
+      "date_precision": "day",
+      "passage": "In a constitutional representative democracy such as ours, the integrity of our election is critically important. And at a time like this, when there's great distrust in the integrity of our elections all across the board, it's more important than ever -- than ever -- that our elections are secure.",
+      "note": "Floor remarks (transcript in a caucus release) on the 2024 elections conference committee report. She speaks of election security and trust in general; the release also lists, as a concern, removal of a requirement that outside-group absentee ballot applications say they are not from the government. Does not mention ID or citizenship.",
+      "subjects": [
+        "election integrity laws in general",
+        "mail and absentee ballot applications"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:54:55.749Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -238,6 +320,33 @@
       ],
       "found": 0,
       "at": "2026-11-19T22:26:22.025Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID to register",
+        "mail and absentee ballot ID or application",
+        "proof of citizenship / SAVE Act",
+        "election integrity laws in general",
+        "non-citizen voting"
+      ],
+      "places": [
+        "status: sitting state senator (District 24) who announced in May 2026 she will not seek re-election; term runs to January 2027 (https://www.kttc.com/2026/05/14/sen-carla-nelson-announces-retirement-bringing-career-spanning-three-decades-close/); not a lost primary or withdrawal from office, so kept in scope",
+        "On the Record (0 meetings; extract returned no appearances)",
+        "official Senate member page https://www.senate.mn/SenatorNelson (read; contact and district info only, nothing on the subject)",
+        "the Senate caucus site (news release of 2024-05-17 read; site search for Nelson voter ID returned no usable item list)",
+        "sponsor list: covered by bulk bill data (Revisor bill pages and journals skipped)",
+        "blocked: https://ballotpedia.org/Carla_Nelson (403)",
+        "Wikipedia page for her (no statements on the subject)",
+        "web searches on her name with voter ID, photo ID, proof of citizenship, election integrity: only the 2024 release and the SF 1166 listing turned up; no newsletters, questionnaires or interviews on the subject found",
+        "not reviewed: campaign site (none found; she is not running in 2026)",
+        "not reviewed: floor video linked from the 2024 release"
+      ],
+      "found": 1,
+      "at": "2026-12-03T23:54:55.749Z",
       "by": "source-collector"
     }
   ]

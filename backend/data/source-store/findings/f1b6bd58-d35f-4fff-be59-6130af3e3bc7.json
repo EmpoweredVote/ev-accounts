@@ -204,7 +204,52 @@
           "sha256": "bda79f8ca46dedd6830d4cec11d3dff4d39bffc54150d0d1b6bf46c34ffaad40"
         }
       }
+    },
+    {
+      "id": "2e965a1093aa3760e2eb72b746e4ad8d36abfaa8162cf079c4e608fdf880cf8d",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15639/40149",
+      "date": "2025-02-24",
+      "date_precision": "day",
+      "passage": "I’ve also been proud to coauthor many important bills, including protecting free elections, the Minnesota Equal Rights Amendment, funding for child and family services in Minneapolis, expanding energy assistance programs, and more!",
+      "note": "Official legislative newsletter; she says she coauthored bills on protecting free elections. General election-law remark; names no ID or citizenship rule.",
+      "subjects": [
+        "election integrity laws in general"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:39:46.707Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "no-ID voter options",
+        "mail-ballot ID",
+        "proof of citizenship to register",
+        "election integrity laws in general"
+      ],
+      "places": [
+        "On the Record (0 appearances)",
+        "official House member page https://www.house.mn.gov/members/profile/15639 (read; confirms 62B member, elected 2024, 2026 session updates listed)",
+        "official House newsletter of Feb 24 2025 (read)",
+        "sponsor list: covered by bulk bill data",
+        "Ballotpedia: https://ballotpedia.org/Anquam_Mahamoud returned an empty page (HTTP 202), blocked",
+        "one news search on name plus voter ID: nothing on the subject",
+        "campaign site: not found in search",
+        "other 2025-2026 newsletters: not reviewed: https://www.house.mn.gov/members/profile/15639"
+      ],
+      "found": 1,
+      "at": "2026-12-03T23:39:46.707Z",
+      "by": "source-collector"
+    }
+  ]
 }

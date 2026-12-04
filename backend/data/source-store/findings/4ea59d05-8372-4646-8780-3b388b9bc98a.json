@@ -426,6 +426,31 @@
       "found": 1,
       "at": "2026-11-19T22:31:10.842Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "no-ID voters",
+        "mail-ballot ID",
+        "proof of citizenship to register",
+        "election integrity laws in general"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "the Senate member page https://www.mnsenate.gov/members/member_bio.html?leg_id=15582 (confirms Senator, District 36; nothing on the subject)",
+        "the Legislature's member record https://www.lrl.mn.gov/legdb/fulldetail?id=15582 (confirms office; nothing on the subject)",
+        "blocked: https://ballotpedia.org/Heather_Gustafson (empty page)",
+        "blocked: https://ballotpedia.org/Minnesota_State_Senate_District_36_candidate_surveys,_2022 (empty page)",
+        "https://ivoterguide.com/candidate/71164/race/12332/election/981 (2022 questionnaire shows no answer on voter ID; nothing to quote)",
+        "https://dlcc.org/candidates/heather-gustafson (candidate page, says she won reelection in 2026; nothing on the subject)",
+        "two news and web searches on name plus subject words: nothing on the subject; no campaign issues page found",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-03T23:56:08.988Z",
+      "by": "source-collector"
     }
   ]
 }

@@ -1,0 +1,92 @@
+{
+  "id": "MN-HF-495-2023",
+  "scope": "state:mn",
+  "title": "HF495 (2023-2024 Regular): Postsecondary student voter registration provisions modified, and report required.",
+  "urls": [
+    "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0495&ssn=0&y=2023",
+    "https://www.revisor.mn.gov/bills/text.php?number=HF495&version=1&session=ls93&session_year=2023&session_number=0&format=pdf"
+  ],
+  "version": "other",
+  "sponsors": [
+    {
+      "name": "Kristi Pursell",
+      "role": "prime",
+      "version": "Open States sponsor list",
+      "politician_id": "56a81dd0-5e0e-446f-8835-65d643520b72"
+    },
+    {
+      "name": "Emma Greenman",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "a9303183-ae2a-4c1b-9777-587bb356f488"
+    },
+    {
+      "name": "Larry Kraft",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "461ec505-bdae-4b92-af7d-7d2cabf65b20"
+    },
+    {
+      "name": "Luke Frederick",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "58f8cad2-0a73-43ac-83d6-fcc21a047b51"
+    },
+    {
+      "name": "Mike Freiberg",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "ace1dba6-9927-4224-9e45-6aef5b6b75d6"
+    },
+    {
+      "name": "Kristin Bahner",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "4269e293-60c0-4348-adca-7a2dbc98dd18"
+    },
+    {
+      "name": "Nathan Coulter",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "3386966b-b6fe-4ffb-8796-e755be9b44ab"
+    },
+    {
+      "name": "Jeff Brand",
+      "role": "co",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Brion Curran",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "131b330a-cbc2-477e-a94b-3eeec70418a5"
+    },
+    {
+      "name": "Athena Hollins",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "27d3b46b-befc-4169-9bf0-f87e09d47d8b"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 1), 2023-03-06; official copy, https://www.revisor.mn.gov/bills/93/2023/0/HF/495/versions/1/ (Open States text id 90367063))",
+    "fetched_at": "2026-12-03T22:39:35.181474Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-HF-495-2023.v1.html",
+      "sha256": "9f81bb09ed32ab41a501d3c70367cf503e31b01a92b4295ea93423fbeec16b65"
+    },
+    "note": "Revisor version 1 (introduced, dated 2023-03-06; the data labels it 'Introduced' but it is version 1, not version 0). No passage vote is recorded in the data (votes list empty); the version read is the introduced bill, and no later amendments are in it. The rest of the bill (Sections 1, 3, 4) is about college housing lists, voter registration forms given to students, a webpage and a campus vote coordinator, and reports to the secretary of state; none of that sets what a voter must show. Section 2 also requires the college to send a written agreement 60 days before the election and a certified housing list no earlier than 20 days before it."
+  },
+  "operative_text": "Section 2 (new Minn. Stat. 201.061, subd. 3a): (a) An eligible voter may prove residence by presenting a current valid photo identification issued by a postsecondary educational institution in Minnesota if the voter's name; student identification number, if available; and address within the precinct appear on a current residential housing list under section 135A.17, certified to the county auditor by the postsecondary educational institution.\nSection 2 (new Minn. Stat. 201.061, subd. 3a): (e) The county auditor shall instruct the election judges of the precinct in procedures for use of the list in conjunction with photo identification. The auditor shall supply a list to the election judges with the election supplies for the precinct."
+}

@@ -765,7 +765,85 @@
           "sha256": "79a554e25fd13bf370bf96dfb5b4aa262ca292ac77a78448ed9987c904539975"
         }
       }
+    },
+    {
+      "id": "48bc066e17fef9b729ea9545ecf02bd34081ee5e23c319eeee029b4f92d1ebb4",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/94/2025/0/HF/2474?body=House",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-2474-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-HF-2474-2025 (Open States sponsor list): HF2474 (2025-2026 Regular): Absentee voting provisions modified..",
+      "subjects": [
+        "driver's license or ID number and Social Security last four required for online absentee application"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 1), 2025-03-26; official copy, https://www.revisor.mn.gov/bills/94/2025/0/HF/2474/versions/1/ (Open States text id 90383660))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-HF-2474-2025.v1.html",
+          "sha256": "bc8b418d9d38b97bcf5a1543aa71c9abd6d581828198cef4a4ac012273ba4674"
+        }
+      }
+    },
+    {
+      "id": "497a16fb0e39a6f16ed9eca63f4145782f91d22098a1a3983c1f6379febb5db2",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15622/36909",
+      "date": "2023-04-13",
+      "date_precision": "day",
+      "passage": "The people who elected us expect us to take meaningful action to protect, strengthen and expand our shared democracy, to ensure that all Minnesotans have the freedom to vote and have a say in the decisions that impact their lives. I’m proud to co-author this important package of legislation because democracy works best when everyone has the opportunity to participate and make their voice heard.",
+      "note": "House member release on the day the House passed the Democracy for the People Act. She says she co-authored it and voted for it, and speaks of the freedom to vote and wide participation. She does not mention ID or citizenship proof.",
+      "subjects": [
+        "election laws in general",
+        "freedom to vote / voting access"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:47:06.844Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "no-ID voters",
+        "mail-ballot ID",
+        "proof of citizenship to register or vote",
+        "SAVE Act",
+        "voter-roll checks",
+        "non-citizen voting",
+        "election laws in general"
+      ],
+      "places": [
+        "On the Record (0 appearances, no meetings)",
+        "official House member page https://www.house.mn.gov/members/profile/15622 (48B, in office; news list read)",
+        "official House news release https://www.house.mn.gov/members/profile/news/15622/36909",
+        "campaign site https://www.lucyrehm.com/ (home and about pages load, no issue text on the subject; /issues is 404)",
+        "Ballotpedia: page fetch returned no usable content; search snippet only, nothing on the subject",
+        "news search on name plus voter ID, photo ID, mail ballot, proof of citizenship: nothing by her on the subject",
+        "MPR News https://www.mprnews.org/story/2026/11/04/dfl-state-rep-lucy-rehm-wins-reelection (reports her re-election Nov 2026)",
+        "sponsor list: covered by bulk bill data",
+        "House and Senate floor votes: covered by bulk bill data",
+        "Inclusive Democracy Caucus statements on the SAVE Act: she is not named as a signer, nothing by her",
+        "ontheissues.org, vote411, Wikipedia: not used (lead-only)"
+      ],
+      "found": 1,
+      "at": "2026-12-03T23:47:06.844Z",
+      "by": "source-collector"
+    }
+  ]
 }

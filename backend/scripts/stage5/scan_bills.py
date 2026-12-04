@@ -19,6 +19,17 @@ TOPICS["gun-policy"] = (re.compile(r"\b(fire ?arms?|hand ?guns?|guns?|rifles?|sh
     re.compile(r"chemical weapons?|weapons? of mass destruction|offensive weapons?|nuclear weapons?|"
                  r"awareness (day|week|month)|gun violence survivors week", re.I),
     r"fire ?arm|hand ?gun|ammunition")
+# voting-rights (2026-11-23, Utah): wide on purpose, because the ladder's object (proof of identity or citizenship
+# to vote or register) sits inside general election bills more often than in their titles. The core set is picked
+# by hand and the sponsor triage reads each title against the rungs, so a wide scan costs a longer list, not a seat.
+TOPICS["voting-rights"] = (re.compile(r"\b(voter id(entification)?|photo id(entification)?|identification|proof of "
+                 r"(citizenship|identity|residence)|citizenship|voter registration|register(ing)? to vote|"
+                 r"voter (rolls?|lists?)|absentee|mail(ed)? ballots?|by.mail|vote by mail|ballots?|voting|voters?|"
+                 r"polling (place|location)s?|elections? (code|law|procedures?|amendments?|integrity|security|"
+                 r"administration|modifications?|changes?)|election integrity|save act)\b", re.I),
+    re.compile(r"(primary|presidential|general|special|municipal) election (date|dates|consolidation)|"
+                 r"(ballot|voting) (title|question)s? for|ballot propositions? on", re.I),
+    r"identification|citizenship|voter id|register")
 RES = re.compile(r"^(H|S|A)?(R|JR|CR|J|C|M|JM|CM|SR|HR)\d|R\d", re.I)
 def resolution(b):
     return b.get('bill_type') not in ('B',)

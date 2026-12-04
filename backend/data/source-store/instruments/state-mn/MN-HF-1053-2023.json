@@ -1,0 +1,45 @@
+{
+  "id": "MN-HF-1053-2023",
+  "scope": "state:mn",
+  "title": "HF1053 (2023-2024 Regular): Voters who register on election day required to cast provisional ballots, and conforming changes made.",
+  "urls": [
+    "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF1053&ssn=0&y=2023",
+    "https://www.revisor.mn.gov/bills/text.php?number=HF1053&version=0&session=ls93&session_year=2023&session_number=0&format=pdf"
+  ],
+  "version": "as-filed",
+  "sponsors": [
+    {
+      "name": "Duane Quam",
+      "role": "prime",
+      "version": "Open States sponsor list",
+      "politician_id": "8f781313-476b-48a0-b80c-c57a683b7db8"
+    },
+    {
+      "name": "Paul Novotny",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "fbbc53e2-d3c8-4fbc-9df5-28cec3be9f41"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0), 2023-01-27; official copy, https://www.revisor.mn.gov/bills/93/2023/0/HF/1053/versions/0/ (Open States text id 90370536))",
+    "fetched_at": "2026-12-03T22:39:35.181474Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-HF-1053-2023.v0.html",
+      "sha256": "ac79bcd9e6f3a675a199e744c85f6ee772156e747cfb91d5b2f0d7213766cc86"
+    },
+    "note": "Revisor version 0 (as introduced), 2023-01-27. No floor vote recorded; no amendments after this version are in it. Struck text not quoted: the proof-of-residence methods in subd. 3 (driver's license or Minnesota ID, secretary-of-state-approved document, student ID/fee statement, vouching oath, tribal ID); section also repeals 201.061 subd. 7, 201.121 subd. 3 and 135A.17 subd. 2. Other sections are conforming changes to absentee/canvass/provisional handling."
+  },
+  "operative_text": "Section 3 (Minn. Stat. 201.061, subd. 3): Subd. 3. Election day registration. (a) An individual who is eligible to vote may register on election day by appearing in person at the polling place for the precinct in which the individual maintains residence and completing a voter registration application. For purposes of registration under this subdivision, the voter registration application must be printed on or affixed to a provisional ballot envelope and contain the information required by section 201.071, subdivision 1. An individual who registers on election day is entitled to cast a provisional ballot pursuant to section 204C.135. (b) A county, school district, or municipality may require that an election judge responsible for election day registration initial each completed registration application.\nSection 14 (new Minn. Stat. 204C.135, subd. 1): Subdivision 1. Casting provisional ballots. (a) A voter who registered on election day pursuant to section 201.061, subdivision 3, is entitled to cast a provisional ballot. (b) A voter seeking to cast a provisional ballot must sign a provisional ballot roster or a provisional voter signature certificate and complete the voter registration application on the provisional ballot envelope. The voter registration application may be completed by an electronic roster and affixed to the provisional ballot envelope. The voter must also swear or affirm in writing that the voter is eligible to vote, has not voted previously in the same election, and meets the criteria for registering to vote in the precinct in which the voter appears."
+}

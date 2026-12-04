@@ -401,7 +401,180 @@
           "sha256": "e052544998642d885c2e26218b476bf1d4d2656cc26889252ac5601a57b3adc1"
         }
       }
+    },
+    {
+      "id": "56e71e05e11686719506b80c1eb9bfdb425a0897bc30184348916a55dd8a992c",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/94/2026/0/HF/5045?body=House",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-5045-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-HF-5045-2025 (Open States sponsor list): HF5045 (2025-2026 Regular): Photo ID required to register to vote and to vote, SAVE Minnesota Act established, proof of citizenship to vote required, voter identification card created, provisional ballots established, driver's license requirements modified, and money appropriated..",
+      "subjects": [
+        "photo ID to vote at the polls and to register on election day",
+        "proof of citizenship (passport, REAL ID, birth certificate) to register and vote",
+        "provisional ballot with 7-day cure or sworn affidavit if no documents",
+        "voter identification card (free state card)"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0), 2026-04-20; official copy, https://www.revisor.mn.gov/bills/94/2026/0/HF/5045/versions/0/ (Open States text id 90380714))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-HF-5045-2025.v0.html",
+          "sha256": "544972baa6036c5562942ce99f4d7bb9c7d3d420f9cad081c70e30600b0cb5e6"
+        }
+      }
+    },
+    {
+      "id": "4abcaafbbb0217faade4aef0b7a92c6f3b78fd5f37501120f953fe4d1213df81",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0573&ssn=0&y=2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-573-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-HF-573-2023 (Open States sponsor list): HF573 (2023-2024 Regular): Photo ID required to register to vote and to vote; voter ID card created; provisional ballots established; compensation methods prohibited; identification of individuals acting as agent for absentee voter or providing assistance to voter required; counties, municipalities, and school districts prohibited from accepting contributions; absentee voting requirements amended; and money appropriated..",
+      "subjects": [
+        "photo ID to vote at the polls and to register on election day",
+        "list of accepted ID and address documents",
+        "provisional ballot with 7-day cure or sworn affidavit if no ID",
+        "voter identification card (free state card)"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0), 2023-01-19; official copy, https://www.revisor.mn.gov/bills/93/2023/0/HF/573/versions/0/ (Open States text id 90374905))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-HF-573-2023.v0.html",
+          "sha256": "790d08be8d630d9648289391e9374602773c72b39dd6e3865bbec949f0b38f2d"
+        }
+      }
+    },
+    {
+      "id": "c64fbef8ae2c633ff2a364093bd373ce4ee741c4cd0df501745ab92de718152e",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15604/49390",
+      "date": "2024-04-10",
+      "date_precision": "day",
+      "passage": "“The argument can be made that this bill actually makes it easier for people to vote illegally, and that billionaires can spend money in Minnesota to influence our elections,” Fogelman said.",
+      "note": "Release issued in her name about the House's April 8, 2024 elections policy bill. She says the bill makes illegal voting easier.",
+      "subjects": [
+        "election integrity laws in general",
+        "voter registration address requirement"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:47:31.244Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "713426b80931fa6b7bd90876acd62bb5916472c94df2b7f817ea42a629911caf",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15604/49390",
+      "date": "2024-04-10",
+      "date_precision": "day",
+      "passage": "“We had amendments to implement chain of custody, prevent the mass mailing of ballots, make Election Day a holiday, or allow for provisional ballots, and all were opposed. There’s nothing here to address any concerns citizens have been voicing across the state regarding keeping our elections safe and secure. This bill hurts Minnesotans.”",
+      "note": "Quoted in her House release. She lists rejected amendments, including one to allow provisional ballots and one to prevent mass mailing of ballots.",
+      "subjects": [
+        "provisional ballots",
+        "mail ballots",
+        "election integrity laws in general"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:47:31.244Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "1509fec227837b73abf6837bcf3171b0dfd9f5ce3bd213d052df7c57da3eb7ca",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15604/51598",
+      "date": "2026-02-20",
+      "date_precision": "day",
+      "passage": "Expect to hear more about election integrity this session and to see some scrutiny of the way the Secretary of State’s Office is handling, or in this case not handling, the clean up of the state’s voter rolls.",
+      "note": "Her legislative update citing Hennepin County voter-roll data (missing data, challenged voters, duplicate entries) and saying she expects scrutiny of voter-roll cleanup in the 2026 session.",
+      "subjects": [
+        "voter-roll checks",
+        "election integrity laws in general"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:47:31.244Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "872cd85234942b8544b123c47eb7f68194ea8647dedba1eb3bbedb470c24fb7b",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15604/51598",
+      "date": "2026-02-20",
+      "date_precision": "day",
+      "passage": "To me, it’s a big leap of faith to believe that our elections system is squeaky clean when criminals have found numerous ways to steal from the state’s coffers.",
+      "note": "Same update. She links her doubts about election-system security to the state's fraud problem.",
+      "subjects": [
+        "election integrity laws in general",
+        "voter-roll checks"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:47:31.244Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID",
+        "mail-ballot ID",
+        "proof of citizenship to register",
+        "voter-roll checks",
+        "election integrity laws in general",
+        "provisional ballots",
+        "non-citizen voting"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "the member's House profile page https://www.house.mn.gov/members/profile/15604 (confirms sitting Representative, District 21B)",
+        "the member's House news list and four of her legislative updates (2024, 2025, 2026), two on election integrity",
+        "campaign site https://www.marjfogelman.com (page returned empty)",
+        "blocked: https://ballotpedia.org/Marj_Fogelman",
+        "campaign site https://www.fogelmanforhouse.com (no connection)",
+        "two web searches on her name plus voter ID, photo ID and proof of citizenship words: nothing on photo ID or citizenship proof in her own words",
+        "sponsor list: covered by bulk bill data",
+        "House and Senate floor votes: covered by bulk bill data",
+        "not reviewed: her remaining 2026 legislative updates (4/30, 5/7, 5/22, 6/12/2026) and the 12/3/2026 release"
+      ],
+      "found": 4,
+      "at": "2026-12-03T23:47:31.244Z",
+      "by": "source-collector"
+    }
+  ]
 }

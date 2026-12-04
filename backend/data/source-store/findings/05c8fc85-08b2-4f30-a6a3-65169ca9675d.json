@@ -683,5 +683,32 @@
       }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "voter with no ID",
+        "mail-ballot ID",
+        "proof of citizenship to register or vote",
+        "SAVE Act",
+        "election integrity laws",
+        "voter-roll checks",
+        "non-citizen voting"
+      ],
+      "places": [
+        "On the Record (0 appearances)",
+        "official House member page https://www.house.mn.gov/members/profile/15572 (confirms sitting 63A member, third term)",
+        "official House news list https://www.house.mn.gov/members/profile/news/15572 (update titles 2023-2026 show nothing on the subject; two older releases checked, nothing on the subject)",
+        "campaign site: not found in search",
+        "Ballotpedia: fetched, nothing on the subject",
+        "news search on name plus voter ID, photo ID, proof of citizenship, SAVE Act: nothing on the subject",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-03T23:51:01.135Z",
+      "by": "source-collector"
+    }
+  ]
 }

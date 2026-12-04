@@ -263,7 +263,134 @@
           "sha256": "74bc050658da7965042ca2f78e1cc7d7d36e6e035f0c82863377227d2df6e425"
         }
       }
+    },
+    {
+      "id": "4a7eac03fad789725e9a49590d76ed448b57a7583e3c420ece28914bb6caee52",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF1188&ssn=0&y=2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-1188-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-HF-1188-2023 (Open States sponsor list): HF1188 (2023-2024 Regular): Photo ID required to register to vote and to vote; voter ID card created; provisional ballots established; compensation methods prohibited; identification of individuals acting as agent for absentee voter or providing assistance to voter required; counties, municipalities, and school districts prohibited from accepting contributions; absentee voting requirements amended; and money appropriated..",
+      "subjects": [
+        "photo ID required to register on election day and to vote",
+        "voter identification card created",
+        "provisional ballot or affidavit for a voter without ID",
+        "closed list of accepted ID documents"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0), 2023-02-01; official copy, https://www.revisor.mn.gov/bills/93/2023/0/HF/1188/versions/0/ (Open States text id 90373329))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-HF-1188-2023.v0.html",
+          "sha256": "7b9a0753765ced0515d0f5c56ed4a6c0d7ac16512a8250bb929187618a297bc3"
+        }
+      }
+    },
+    {
+      "id": "4abcaafbbb0217faade4aef0b7a92c6f3b78fd5f37501120f953fe4d1213df81",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0573&ssn=0&y=2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-573-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-HF-573-2023 (Open States sponsor list): HF573 (2023-2024 Regular): Photo ID required to register to vote and to vote; voter ID card created; provisional ballots established; compensation methods prohibited; identification of individuals acting as agent for absentee voter or providing assistance to voter required; counties, municipalities, and school districts prohibited from accepting contributions; absentee voting requirements amended; and money appropriated..",
+      "subjects": [
+        "photo ID to vote at the polls and to register on election day",
+        "list of accepted ID and address documents",
+        "provisional ballot with 7-day cure or sworn affidavit if no ID",
+        "voter identification card (free state card)"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0), 2023-01-19; official copy, https://www.revisor.mn.gov/bills/93/2023/0/HF/573/versions/0/ (Open States text id 90374905))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-HF-573-2023.v0.html",
+          "sha256": "790d08be8d630d9648289391e9374602773c72b39dd6e3865bbec949f0b38f2d"
+        }
+      }
+    },
+    {
+      "id": "3e77d51a9173b4c80179fd5986ace25f57b6ab9e8b1a6310d9295c966b16c35a",
+      "kind": "own-words",
+      "url": "https://thepostmillennial.com/minnesota-elections-director-admits-illegal-immigrants-could-vote-with-state-issued-drivers-license",
+      "date": "2025-10-14",
+      "date_precision": "day",
+      "passage": "So we give a driver’s license to anyone here. You don’t have to be a citizen… So if someone comes in, they register, they have the driver’s license, but they have an incorrect social [security number], or no social, or whatever, then they become incomplete, but if they walk in to vote with their driver’s license, does that make them all the sudden now okay?",
+      "note": "Quoted in a news outlet's story on a House fraud committee hearing; she questions the state elections director about whether a driver's license issued without a citizenship requirement lets someone with an incomplete registration vote. Not a statement of a bill position.",
+      "subjects": [
+        "non-citizen voting",
+        "driver's license as voter ID",
+        "proof of citizenship to register"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:49:32.639Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "6ea61fd965e5219a0e1e07ac9c1ff385c585a74ea03ff2c8cae02948bc846802",
+      "kind": "own-words",
+      "url": "https://thepostmillennial.com/minnesota-elections-director-admits-illegal-immigrants-could-vote-with-state-issued-drivers-license",
+      "date": "2025-10-14",
+      "date_precision": "day",
+      "passage": "Well, okay. There’s your problem, potentially,",
+      "note": "Her reply, as quoted by a news outlet, after the elections director described how registration and voting work with a driver's license and a signed eligibility attestation.",
+      "subjects": [
+        "non-citizen voting",
+        "driver's license as voter ID"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:49:32.639Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "proof of citizenship to register or vote",
+        "non-citizen voting",
+        "driver's license as voter ID",
+        "voter-roll checks",
+        "election integrity"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "member page and news list on the House site (https://www.house.mn.gov/members/profile/15610); read about ten of her updates, including the May 2026 update and fraud-committee updates, nothing on the subject; she announced she will not seek re-election and serves until January 2027, so still a sitting member",
+        "campaign site: not reached (https://www.pattiforhouse.com did not connect)",
+        "blocked: https://ballotpedia.org/Patti_Anderson (empty page)",
+        "web searches on her name plus voter ID, photo ID, non-citizen voting and the October 2025 fraud-committee hearing",
+        "news story on the October 2025 House fraud committee hearing with the state elections director (direct quote of her)",
+        "sponsor list: covered by bulk bill data",
+        "House Fraud Committee hearing video: not reviewed: https://www.house.mn.gov/hinfo/hinfo.asp"
+      ],
+      "found": 2,
+      "at": "2026-12-03T23:49:32.639Z",
+      "by": "source-collector"
+    }
+  ]
 }

@@ -460,5 +460,32 @@
       }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID",
+        "mail-ballot ID",
+        "proof of citizenship to register or vote",
+        "SAVE Act",
+        "election integrity",
+        "non-citizen voting"
+      ],
+      "places": [
+        "On the Record (0 appearances, 0 meetings)",
+        "official House member page https://www.house.mn.gov/members/profile/15539 (read; nothing on the subject, latest item is about infrastructure funding)",
+        "campaign site: guessed addresses https://www.keelerformn.com and https://www.heatherkeeler.com returned nothing; no campaign site found",
+        "blocked: https://ballotpedia.org/Heather_Keeler (403)",
+        "news: MPR story of 2025-11-14 on her announcing a run for Congress (read; nothing on the subject); web searches on her name plus voter ID, voting rights and election words found nothing on the subject",
+        "web searches suggest she was not on the August 2026 congressional primary ballot (the other candidate won the nomination); not confirmed by a page that names her status, so scope is as given in the brief",
+        "sponsor list: covered by bulk bill data",
+        "not reviewed: https://kfgo.com/2025/11/13/state-rep-heather-keeler-announces-campaign-for-congress/ (audio interview)"
+      ],
+      "found": 0,
+      "at": "2026-12-03T23:43:28.582Z",
+      "by": "source-collector"
+    }
+  ]
 }

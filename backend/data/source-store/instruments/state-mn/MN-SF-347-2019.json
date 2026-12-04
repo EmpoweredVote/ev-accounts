@@ -1,0 +1,41 @@
+{
+  "id": "MN-SF-347-2019",
+  "scope": "state:mn",
+  "title": "SF347 (2019-2020 Regular): Driver's licenses and Minnesota identification cards requirements modifications; driving card issuance authorization; driving card issuance fee establishment; notification and training of election judges requirement",
+  "urls": [
+    "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF0347&ssn=0&y=2019",
+    "https://www.revisor.mn.gov/bills/text.php?number=SF347&version=0&session=ls91&session_year=2019&session_number=0"
+  ],
+  "version": "as-filed",
+  "sponsors": [
+    {
+      "name": "Bobby Joe Champion",
+      "role": "prime",
+      "version": "Open States sponsor list",
+      "politician_id": "24e523eb-c8b0-4b30-915b-6982c1d1a3cb"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "multi",
+      "other_topics": [
+        "local-immigration: Sections 1-6 — new 'driving card' license for people who cannot show lawful presence, and foreign passport + birth certificate accepted as proof of identity for state ID"
+      ]
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0); official copy, https://www.revisor.mn.gov/bills/91/2019/0/SF/347/versions/0/ (Open States text id 90352450))",
+    "fetched_at": "2026-12-03T22:39:35.181474Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-SF-347-2019.v0.html",
+      "sha256": "80a44bd4687667c8bd55c8ebe439d396e352b8eb36e9d968c2f34a7b9e1c4b68"
+    },
+    "note": "Revisor version 0, 2019 (introduced; no date in file header). No floor votes in the data. Mostly a driver's-license bill; the voting part is Section 7 of 9. The rest of the text file is the repealed Minn. Rules appendix. Effective January 1, 2020 for new or renewed licenses/cards issued on or after that date."
+  },
+  "operative_text": "Section 6 (Minn. Stat. 171.07, new subd. 1c): A driving card must be designed to say \"FOR DRIVING ONLY\" on the back side of the card. A Minnesota identification card issued to an applicant who is unable to demonstrate lawful presence in this country through current lawful admission status, permanent resident status, indefinite authorized presence status, or United States citizenship, must be designed to say \"FOR IDENTITY ONLY\" on the back side of the card.\nSection 7 (uncodified, county notification; election judge training): (a) The secretary of state shall inform each county auditor that a driving card or Minnesota identification card must not be used or accepted for voter registration purposes under Minnesota Statutes, section 201.061, if it bears an inscription specified under Minnesota Statutes, section 171.07, subdivision 1c. (b) Each county auditor must inform all election officials and election judges hired for an election that driver's licenses and Minnesota identification cards identified under paragraph (a) must not be used or accepted for voter registration purposes under Minnesota Statutes, section 201.061. County auditors and municipal clerks must include this information in all election judge training courses."
+}

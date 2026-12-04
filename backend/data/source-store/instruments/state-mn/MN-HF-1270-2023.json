@@ -1,0 +1,63 @@
+{
+  "id": "MN-HF-1270-2023",
+  "scope": "state:mn",
+  "title": "HF1270 (2023-2024 Regular): Voter registration, absentee voting, and campaign finance provisions modified; voting instructions, sample ballots, and election judges required to be multilingual; intimidation, deceptive practices, and interference with voter registration and voting regulated; Democracy Dollar coupon program established; and political contribution refund program repealed.",
+  "urls": [
+    "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF1270&ssn=0&y=2023",
+    "https://www.revisor.mn.gov/bills/text.php?number=HF1270&version=0&session=ls93&session_year=2023&session_number=0&format=pdf"
+  ],
+  "version": "as-filed",
+  "sponsors": [
+    {
+      "name": "Luke Frederick",
+      "role": "prime",
+      "version": "Open States sponsor list",
+      "politician_id": "58f8cad2-0a73-43ac-83d6-fcc21a047b51"
+    },
+    {
+      "name": "Dave Pinto",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "8ae767e1-a3bc-406d-a191-5fb5133ec190"
+    },
+    {
+      "name": "Frank Hornstein",
+      "role": "co",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Brad Tabke",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "cdcc38fe-555e-456f-9511-85f4cf7283e3"
+    },
+    {
+      "name": "Heather Edelson",
+      "role": "co",
+      "version": "Open States sponsor list"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "multi",
+      "other_topics": [
+        "campaign-finance: Article 3 (Democracy Dollar coupon program, repeal of political contribution refund program, express advocacy definition, contribution rules) — campaign finance"
+      ]
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0), 2023-02-02; official copy, https://www.revisor.mn.gov/bills/93/2023/0/HF/1270/versions/0/ (Open States text id 90370588))",
+    "fetched_at": "2026-12-03T22:39:35.181474Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-HF-1270-2023.v0.html",
+      "sha256": "a008e274956c08f94ae5911d336bc9d74006b9567f75fbce3f6f90a7cf964718"
+    },
+    "note": "Revisor version 0 (as introduced), 2023-02-02. No floor vote recorded; amendments after this version are not in it. Broad election-law bill: automatic registration, 16-year-old preregistration, permanent absentee list, multilingual voting materials and election judges, intimidation and deceptive practices, campaign finance (Article 3). ID part is only Article 1, Section 8 (201.161) of 29 sections; it adds no photo-ID or polling-place ID rule, and existing ID-number text in 201.071 and 203B.121 changes only by adding a permanent-absentee-list box and 'or voter record'. Effective July 1, 2023."
+  },
+  "operative_text": "Article 1, Section 8 (Minn. Stat. 201.161, subd. 1, para. (a)): (a) Except as otherwise provided in this section, an individual must be registered to vote if the individual is eligible to vote under section 201.014 and properly completes and submits one of the following applications, if the application includes documentation or verification of United States citizenship or records reflect that the applicant provided proof of citizenship during a previous agency transaction: (1) an application for a new or renewed Minnesota driver's license, instruction permit, or identification card; (2) an initial or renewal application for medical assistance under chapter 256B or MinnesotaCare under chapter 256L; or (3) an application for benefits or services to a state agency participating under subdivision 5.\nArticle 1, Section 8 (Minn. Stat. 201.161, subd. 3, para. (b)): (b) An applicant's information must not be transmitted to the secretary of state unless the applicant provides documentation of United States citizenship or records maintained by the Department of Public Safety indicate that the applicant provided documentation demonstrating United States citizenship as part of a previous license or identification card transaction. If the applicant does not provide or has not previously provided documentation of United States citizenship, the commissioner must provide information during the transaction regarding voter registration and eligibility criteria. If the applicant provides documentation during the transaction indicating that the applicant is not a United States citizen, no opportunity to register to vote shall be given.\nArticle 1, Section 8 (Minn. Stat. 201.161, subd. 4, para. (a)): (a) Subject to compliance with all applicable federal laws and regulations, the commissioner of human services, in consultation with the secretary of state, must ensure the applications described in subdivision 1, paragraph (a), clause (2), also serve as voter registration applications for any individual whose name appears on the application and who has presented documentary proof of United States citizenship."
+}

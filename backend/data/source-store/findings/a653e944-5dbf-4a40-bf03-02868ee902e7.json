@@ -522,6 +522,138 @@
         "fetched_at": "2026-11-19T22:28:54.670Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "1f450234680e8d2d1dff8254f0913eb22f6d965346587db1441a168f65ecd012",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF1644&ssn=0&y=2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-1644-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-HF-1644-2023 (Open States sponsor list): HF1644 (2023-2024 Regular): People who register on election day required to cast provisional ballots, voters with challenged registration status required to cast provisional ballots, and technical and conforming changes made..",
+      "subjects": [
+        "no proof-of-residence document or vouching to register on election day",
+        "provisional ballot for election-day registrants",
+        "challenged ballot with proof of eligibility within seven days"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0), 2023-02-10; official copy, https://www.revisor.mn.gov/bills/93/2023/0/HF/1644/versions/0/ (Open States text id 90370190))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-HF-1644-2023.v0.html",
+          "sha256": "d1bfd71dc1b33ead7aed2ac6e203a687f204fd7f851ff3be11d9a322bc383143"
+        }
+      }
+    },
+    {
+      "id": "3a24bcfc079ee646b0c04fd42abf07ab309b157b358cef1f025afa66748dca30",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF1651&ssn=0&y=2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-1651-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-HF-1651-2023 (Open States sponsor list): HF1651 (2023-2024 Regular): Photo ID required to register to vote and to vote, voter ID card created, provisional ballots established, reports required, and money appropriated..",
+      "subjects": [
+        "photo ID to register on election day and to vote",
+        "voter identification card",
+        "provisional ballot with seven-day cure or affidavit",
+        "vouching removed for election-day registration"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0), 2023-02-10; official copy, https://www.revisor.mn.gov/bills/93/2023/0/HF/1651/versions/0/ (Open States text id 90373090))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-HF-1651-2023.v0.html",
+          "sha256": "116470d0a5a0e2918f9983389b1147b9204e986dfec2cf42cab86c1651fe806f"
+        }
+      }
+    },
+    {
+      "id": "4abcaafbbb0217faade4aef0b7a92c6f3b78fd5f37501120f953fe4d1213df81",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0573&ssn=0&y=2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-573-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-HF-573-2023 (Open States sponsor list): HF573 (2023-2024 Regular): Photo ID required to register to vote and to vote; voter ID card created; provisional ballots established; compensation methods prohibited; identification of individuals acting as agent for absentee voter or providing assistance to voter required; counties, municipalities, and school districts prohibited from accepting contributions; absentee voting requirements amended; and money appropriated..",
+      "subjects": [
+        "photo ID to vote at the polls and to register on election day",
+        "list of accepted ID and address documents",
+        "provisional ballot with 7-day cure or sworn affidavit if no ID",
+        "voter identification card (free state card)"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0), 2023-01-19; official copy, https://www.revisor.mn.gov/bills/93/2023/0/HF/573/versions/0/ (Open States text id 90374905))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-HF-573-2023.v0.html",
+          "sha256": "790d08be8d630d9648289391e9374602773c72b39dd6e3865bbec949f0b38f2d"
+        }
+      }
+    },
+    {
+      "id": "dc5ce06b00faca163d64202122a1831e1a8bd9be41e4a02924c91190c48d1a04",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15608/48175",
+      "date": "2023-02-03",
+      "date_precision": "day",
+      "passage": "It is essential we have a system which makes it easy to vote but hard to cheat in Minnesota’s elections. This includes implementing provisional ballots, a common-sense mechanism for confirming voters who arrive at the polls on Election Day.",
+      "note": "Official legislative newsletter from Niska. He calls election integrity a top priority and backs provisional ballots for Election Day voters. He says he signed onto HF 573, whose listed items include photo ID to register and to vote, a state voter ID card, and ID for people acting as an agent for an absentee voter.",
+      "subjects": [
+        "voter ID at the polls",
+        "provisional ballot for voters without ID",
+        "election integrity laws in general",
+        "mail-ballot ID"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:43:57.936Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "333af4b7056e86ed6e84a3195eea7dfa5e6d1660c58150c1cbe0c28a94216367",
+      "kind": "own-words",
+      "url": "https://www.mprnews.org/story/2012/09/06/nelson",
+      "date": "2012-09-06",
+      "date_precision": "day",
+      "passage": "Because we agree with the sensible recommendation of the Carter-Baker Commission, we believe Minnesotans should approve the proposed amendment.",
+      "note": "Op-ed co-written by Niska and Peter J. Nelson, published on MPR News, backing the 2012 photo ID constitutional amendment. It cites the commission's three features: government photo ID, free ID cards, and a provisional ballot for voters without ID. It argues photo ID would deter fraud including voting by ineligible felons and noncitizens. Niska was then a private attorney.",
+      "subjects": [
+        "voter ID at the polls",
+        "free state ID",
+        "provisional ballot for voters without ID",
+        "non-citizen voting"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:43:57.936Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -551,6 +683,33 @@
       ],
       "found": 8,
       "at": "2026-11-19T22:28:54.670Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID to register",
+        "provisional ballot for voters without ID",
+        "mail/absentee ballot ID",
+        "proof of citizenship to register",
+        "non-citizen voting",
+        "election integrity laws in general"
+      ],
+      "places": [
+        "On the Record (0 appearances)",
+        "https://www.house.mn.gov/members/members.asp?leg_id=15608 (official member page; confirms Rep. Harry Niska, 31A, sitting House member)",
+        "House member news list: newsletters of 2023-02-03, 2024-04-12, 2025-01-31, 2026-05-08 read; only 2023-02-03 is on the subject",
+        "blocked: https://ballotpedia.org/Harry_Niska (403)",
+        "campaign site https://www.harryniska.com (no usable page)",
+        "web news search on name plus voter ID words (two searches); one House floor-leader release read, nothing on the subject by Niska",
+        "sponsor list: covered by bulk bill data",
+        "not reviewed: https://www.house.mn.gov/goppdf/NiskaWrapPage1.pdf",
+        "no SAVE Act or proof-of-citizenship statement found"
+      ],
+      "found": 2,
+      "at": "2026-12-03T23:43:57.936Z",
       "by": "source-collector"
     }
   ]

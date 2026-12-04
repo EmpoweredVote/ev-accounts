@@ -368,7 +368,297 @@
           "sha256": "23ced56c4d8b641f87a6cd451882bea2b329e2142d748ca10b2ffe58110b9718"
         }
       }
+    },
+    {
+      "id": "6dd23835e34e4d0ed1dc3fc2e37e3ee58b26093220daa46d4aee14620b9262be",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF0173&ssn=0&y=2021",
+      "date": "2021-05-03",
+      "date_precision": "day",
+      "instrument_id": "MN-SF-173-2021",
+      "act": "yea",
+      "motion": "Senate Third reading Passed",
+      "gate_by_topic": {
+        "voting-rights": "none"
+      },
+      "note": "MN Senate, Senate Third reading Passed, 2021-05-03: yea (tally 34–32); census gate: none.",
+      "subjects": [
+        "photo ID required to vote in person and to register on election day",
+        "proof of identity and residence with absentee ballots",
+        "free voter identification card",
+        "provisional ballot with seven-day cure or sworn affidavit"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 3), 2021-05-03; official copy, https://www.revisor.mn.gov/bills/92/2021/0/SF/173/versions/3/ (Open States text id 90357275))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-SF-173-2021.v3.html",
+          "sha256": "02e3dc440c28c7b2a2e545052844344f035695cf98363081e9b2f70462839239"
+        }
+      }
+    },
+    {
+      "id": "89e995e87e0409f603f39bfc79287b159e2f0584c9191381bf8fb67f9396839d",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF1128&ssn=0&y=2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-1128-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-SF-1128-2023 (Open States sponsor list): SF1128 (2023-2024 Regular): Minnesota Elections Integrity Act.",
+      "subjects": [
+        "photo ID to vote at the polls and register on election day",
+        "list of accepted identity and residence documents",
+        "provisional ballot for a voter without ID",
+        "voter identification card"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0), 2023-02-01; official copy, https://www.revisor.mn.gov/bills/93/2023/0/SF/1128/versions/0/ (Open States text id 90367800))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-SF-1128-2023.v0.html",
+          "sha256": "082d295d20a19eecb0832d38a8f4ce90cd53a962ef721ee23f823545bf534d87"
+        }
+      }
+    },
+    {
+      "id": "456202dcfd2da5a2c45729a260013a8c32c99ba5f1909c442d775448e6f05ef7",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/94/2025/0/SF/1527?body=Senate",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-1527-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-SF-1527-2025 (Open States sponsor list): SF1527 (2025-2026 Regular): Minnesota Elections Integrity Act establishment and appropriation.",
+      "subjects": [
+        "photo ID to vote at the polls and register on election day",
+        "list of accepted identity and residence documents",
+        "provisional ballot for a voter without ID",
+        "voter identification card"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0), 2025-02-14; official copy, https://www.revisor.mn.gov/bills/94/2025/0/SF/1527/versions/0/ (Open States text id 90386031))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-SF-1527-2025.v0.html",
+          "sha256": "8959aad50ceb7339e4d114bf8124bdd324d89b442866797542fbb2ba6813d488"
+        }
+      }
+    },
+    {
+      "id": "bb4940cb580e1a0b053ad81e663bf93e533d14fa737d13e3b96f4f0a2993e2fa",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/94/2025/0/SF/1586?body=Senate",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-1586-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-SF-1586-2025 (Open States sponsor list): SF1586 (2025-2026 Regular): Minnesota Elections Integrity Act.",
+      "subjects": [
+        "photo ID required to vote in person and to register on election day",
+        "proof of identity and residence with absentee ballots",
+        "free voter identification card",
+        "provisional ballot with seven-day cure or sworn affidavit"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0), 2025-02-17; official copy, https://www.revisor.mn.gov/bills/94/2025/0/SF/1586/versions/0/ (Open States text id 90385807))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-SF-1586-2025.v0.html",
+          "sha256": "d03b8bfdae0618057a8bfce0488bc5b797748d6395a766d73b1528da025681d4"
+        }
+      }
+    },
+    {
+      "id": "3bcf5460fbddb3b51fca6e5ddde2566489d3677bf7f46c4a4bee977d88e6dabc",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF0173&ssn=0&y=2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-173-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-SF-173-2021 (Open States sponsor list): SF173 (2021-2022 Regular): Election voter registration photo ID requirement; voter identification care creation; provisional ballots establishment; appropriations.",
+      "subjects": [
+        "photo ID required to vote in person and to register on election day",
+        "proof of identity and residence with absentee ballots",
+        "free voter identification card",
+        "provisional ballot with seven-day cure or sworn affidavit"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 3), 2021-05-03; official copy, https://www.revisor.mn.gov/bills/92/2021/0/SF/173/versions/3/ (Open States text id 90357275))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-SF-173-2021.v3.html",
+          "sha256": "02e3dc440c28c7b2a2e545052844344f035695cf98363081e9b2f70462839239"
+        }
+      }
+    },
+    {
+      "id": "e8ea78fd9c2351bfa6fc7abe755ce2e20779e3ab9e9f9d9dfac5548b23262cc1",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF0005&ssn=0&y=2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-5-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-SF-5-2021 (Open States sponsor list): SF5 (2021-2022 Regular): Photo identification requirement to register to vote and to vote; voter identification card requirement; provisional ballot establishment; appropriating money.",
+      "subjects": [
+        "photo ID with proof of residence to vote at the polls",
+        "photo ID to register on election day (vouching removed)",
+        "new voter identification card",
+        "provisional ballot if no ID, cured within seven days"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0), 2021-01-06; official copy, https://www.revisor.mn.gov/bills/92/2021/0/SF/5/versions/0/ (Open States text id 90359824))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-SF-5-2021.v0.html",
+          "sha256": "31cc7ac3606f44ee91847b325322ecd92997c86e019b85e1e2d7589e018a8f9a"
+        }
+      }
+    },
+    {
+      "id": "57817faf6a55a219dfea8012ec2948145d134b236d920520614465549e7c679d",
+      "kind": "own-words",
+      "url": "https://mnsenaterepublicans.com/?p=31171",
+      "date": "2021-05-03",
+      "date_precision": "day",
+      "passage": "Recent polling shows 75% of Americans and 69% of Minnesotans support the requirement to show some form of photo ID before casting a ballot to ensure you are who you say you are at the polls. Establishing Voter ID in Minnesota is an easy way to help ensure integrity and credibility with voters and show we prioritize security in our election process.",
+      "note": "Quote in a caucus release issued on the day the Senate passed a photo ID bill. The release describes the bill: photo ID for in-person, absentee and mail voting, a free ID card, provisional ballot, and a sworn affidavit as last resort. Those descriptions are the release's text, not his quoted words.",
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID with mail or absentee ballot",
+        "free state voter ID card",
+        "provisional ballot or affidavit for voter without ID"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:58:57.936Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "43105992d4f6aaf11f26befad311296a75647d4c2f94b3d888baf4513d4787b2",
+      "kind": "own-words",
+      "url": "https://mnsenaterepublicans.com/?p=31304",
+      "date": "2021-05-10",
+      "date_precision": "day",
+      "passage": "Establishing Voter ID in Minnesota is an easy way to help ensure integrity and credibility with voters and show we prioritize security in our election process.",
+      "note": "His weekly newsletter to constituents, signed by him, reporting the Senate's passage of the photo ID bill and repeating the polling and the bill's safeguards (provisional ballot, affidavit, same-day registration kept).",
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID with mail or absentee ballot",
+        "provisional ballot or affidavit for voter without ID"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:58:57.936Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ff070c48ec4c126e43dd50a01f096eef510a4bd5d9a1b9749347d13d474d5519",
+      "kind": "own-words",
+      "url": "https://www.mnsenaterepublicans.com/?p=37875",
+      "date": "2023-02-22",
+      "date_precision": "day",
+      "passage": "This bill is far more expansive than simply being a fix for public safety. It’s a seriously flawed bill that poses a real national security threat due to REAL ID gaps, and the lack of transparency and reporting requirements jeopardizes the integrity of our elections. One simple fix would be to clearly denote on the license that it is for driving purposes only.",
+      "note": "His statement on House File 4, which allows driver's licenses regardless of immigration status; he links it to election integrity and asks for a driving-purposes-only marking.",
+      "subjects": [
+        "non-citizen driver's licenses and election integrity",
+        "election integrity laws in general"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:58:57.936Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "1524bffff7e91b907d28b7d23f3ea882e21867a4b30fc881b386ef919ce4ff63",
+      "kind": "own-words",
+      "url": "https://www.mnsenaterepublicans.com/?p=37875",
+      "date": "2023-02-22",
+      "date_precision": "day",
+      "passage": "An offender’s rights should be restored only after they have completed their entire sentence.",
+      "note": "His statement on Senate File 26 (earlier voting rights for people on felony probation); related voting-eligibility point raised in the same statement.",
+      "subjects": [
+        "felon voting rights restoration"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:58:57.936Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID with mail or absentee ballot",
+        "free state voter ID card",
+        "provisional ballot or affidavit for voter without ID",
+        "proof of citizenship",
+        "non-citizen driver's licenses and election integrity",
+        "felon voting rights restoration"
+      ],
+      "places": [
+        "On the Record (0 meetings for this person)",
+        "the Senate caucus site (news pages read: 2021 voter ID release, 2021 weekly update, 2023 statement; site search for voter ID)",
+        "sponsor list: covered by bulk bill data",
+        "blocked: https://ballotpedia.org/Rich_Draheim",
+        "one web search on name plus voter ID words",
+        "the Senate member page on senate.mn returned only site navigation, nothing on the subject",
+        "nothing on the subject: SAVE Act and documentary proof of citizenship (no statement found)",
+        "status note: a 2026 caucus update says this is his last session, so he is not seeking another term; he remains a sitting senator"
+      ],
+      "found": 4,
+      "at": "2026-12-03T23:58:57.936Z",
+      "by": "source-collector"
+    }
+  ]
 }

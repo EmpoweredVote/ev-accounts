@@ -1,0 +1,45 @@
+{
+  "id": "MN-SF-3315-2025",
+  "scope": "state:mn",
+  "title": "SF3315 (2025-2026 Regular): Voters who register on election day requirement to cast provisional ballots",
+  "urls": [
+    "https://www.revisor.mn.gov/bills/94/2025/0/SF/3315?body=Senate",
+    "https://www.revisor.mn.gov/bills/94/2025/0/SF/3315/versions/0/"
+  ],
+  "version": "as-filed",
+  "sponsors": [
+    {
+      "name": "Bill Lieske",
+      "role": "prime",
+      "version": "Open States sponsor list",
+      "politician_id": "bbdde0a7-f79e-4b77-8e96-92d77beb603b"
+    },
+    {
+      "name": "Nathan Wesenberg",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "a3618859-16e1-4bd8-9fc8-cbad342443b4"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0), 2025-04-03; official copy, https://www.revisor.mn.gov/bills/94/2025/0/SF/3315/versions/0/ (Open States text id 90386051))",
+    "fetched_at": "2026-12-03T22:39:35.181474Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-SF-3315-2025.v0.html",
+      "sha256": "c4b90681c57f8a521156cf6bb0b9d46051abb41785f7309798024ee95c8633cc"
+    },
+    "note": "Revisor version 0, 2025-04-03 (introduced). No floor votes in the data; later amendments are not in it. Struck from law: the whole proof-of-residence list in 201.061 subd. 3 (items 1-4: driver's license or Minnesota ID; any document approved by the secretary of state; current student fee statement with picture ID; voucher or residential-facility employee oath), the tribal-ID proof-of-residence paragraph (d), the 'proof of residence' route in 201.061 subd. 1a (incomplete mail registration), and the proof-of-residence step in 203B.04 subd. 4. Section 1 (Minn. Stat. 171.072) strikes the exemption that kept tribal IDs used to prove residence outside that section's requirements. Section 9 (203B.07 subd. 3) keeps the ID-number space on the absentee certificate; only the witness wording changes. The voter's roster signature/oath (204C.10) is untouched in this bill. Effective January 1, 2026. Also repeals the residential housing list (135A.17 subd. 2) and 201.061 subd. 7 and 201.121 subd. 3."
+  },
+  "operative_text": "Section 3 (Minn. Stat. 201.061, subd. 3): (a) An individual who is eligible to vote may register on election day by appearing in person at the polling place for the precinct in which the individual maintains residence and completing a voter registration application. For purposes of registration under this subdivision, the voter registration application must be printed on or affixed to a provisional ballot envelope and contain the information required by section 201.071, subdivision 1. An individual who registers on election day is entitled to cast a provisional ballot pursuant to section 204C.135.\nSection 8 (Minn. Stat. 203B.04, subd. 4): An eligible voter who is not registered to vote but who is otherwise eligible to vote by absentee ballot may register by submitting a completed voter registration application with the absentee ballot.\nSection 16 (new Minn. Stat. 204C.135, subd. 1): (a) A voter who registered on election day pursuant to section 201.061, subdivision 3, or while early voting under 203B.30, subdivision 2, is entitled to cast a provisional ballot. (b) A voter seeking to cast a provisional ballot must sign a provisional ballot roster or a provisional voter signature certificate and complete the voter registration application on the provisional ballot signature envelope. The voter must also swear or affirm in writing that the voter is eligible to vote, has not voted previously in the same election, and meets the criteria for registering to vote in the precinct in which the voter appears.\nSection 16 (new Minn. Stat. 204C.135, subd. 2): (a) Beginning four days after the election and finishing no later than seven days after the election, the county auditor or municipal clerk must process each applicant's provisional ballot signature envelope. If the applicant is registered to vote, that voter's provisional ballot signature envelope must be accepted. If the applicant is not registered to vote, the provisional ballot signature envelope must be rejected."
+}

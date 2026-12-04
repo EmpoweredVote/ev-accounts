@@ -322,5 +322,33 @@
       }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "no-ID voter fallback",
+        "mail-ballot ID",
+        "proof of citizenship to register (SAVE Act)",
+        "voter-roll checks",
+        "non-citizen voting",
+        "election integrity laws"
+      ],
+      "places": [
+        "On the Record (0 meetings found)",
+        "official House member page https://www.house.mn.gov/members/profile/15617 and its news list https://www.house.mn.gov/members/profile/news/15617 (read; legislative updates list, nothing on the subject)",
+        "one 2025-2026 House news item https://www.house.mn.gov/members/profile/news/15617/41632 (nothing on the subject)",
+        "campaign site https://sites.google.com/view/nedcarrollforhouse (fetched; no text on the subject)",
+        "https://ccxmedia.org/ned-carroll-house-district-42a-minnesota-legislature (nothing on the subject)",
+        "blocked: https://ballotpedia.org/Ned_Carroll (403)",
+        "news/web search on name plus voter ID, SAVE Act, proof of citizenship, election integrity (no result names him)",
+        "sponsor list: covered by bulk bill data",
+        "scope: sitting House member for 42A; listed as a 2026 candidate for the same seat; the general-election result was not found"
+      ],
+      "found": 0,
+      "at": "2026-12-03T23:49:05.569Z",
+      "by": "source-collector"
+    }
+  ]
 }

@@ -399,7 +399,64 @@
           "sha256": "34381c0e216a4cb7c078f6966e74c4e58492761c377841e3c8fd9dc2d3c0d51c"
         }
       }
+    },
+    {
+      "id": "cd17ce17ed65e873de0bfd9c6b4ff20453d4e19b8c6879f314621f2d2b81616b",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/94/2025/0/SF/3315?body=Senate",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-3315-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-SF-3315-2025 (Open States sponsor list): SF3315 (2025-2026 Regular): Voters who register on election day requirement to cast provisional ballots.",
+      "subjects": [
+        "provisional ballot for every election-day registrant",
+        "no proof-of-residence documents or vouching to register on election day",
+        "no proof of residence for absentee registration"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0), 2025-04-03; official copy, https://www.revisor.mn.gov/bills/94/2025/0/SF/3315/versions/0/ (Open States text id 90386051))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-SF-3315-2025.v0.html",
+          "sha256": "c4b90681c57f8a521156cf6bb0b9d46051abb41785f7309798024ee95c8633cc"
+        }
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "no-ID voter fallback",
+        "mail-ballot ID",
+        "proof of citizenship to register or vote",
+        "election integrity",
+        "non-citizen voting",
+        "voter-roll checks"
+      ],
+      "places": [
+        "On the Record (0 appearances, nothing on the subject)",
+        "https://www.senate.mn/members/member_bio.html?mem_id=1256 (member page read; nothing on the subject)",
+        "https://www.mnsenaterepublicans.com/nathan-wesenberg/ (caucus member page read; news list showed nothing on the subject)",
+        "https://en.wikipedia.org/wiki/Nathan_Wesenberg (confirms Senate District 10; nothing on the subject)",
+        "https://www.kaxe.org/elections/2026-11-04/state-sen-nathan-wesenberg-wins-resounding-victory-in-district-10 (news story: won the 2026 general election, so in scope)",
+        "blocked: https://ballotpedia.org/Nathan_Wesenberg",
+        "sponsor list: covered by bulk bill data",
+        "https://www.lrl.mn.gov/archive/leg/floorlogs//senate/2025/20250429slog.pdf (floor log lists amendments of theirs on SF2077; log does not show they concern the subject, not saved)",
+        "two web searches on name plus subject words: no own words on the subject found",
+        "not reviewed: campaign site, other news searches, and the remaining URL-pattern pages (stopped after the pages above)"
+      ],
+      "found": 0,
+      "at": "2026-12-03T23:58:49.304Z",
+      "by": "source-collector"
+    }
+  ]
 }

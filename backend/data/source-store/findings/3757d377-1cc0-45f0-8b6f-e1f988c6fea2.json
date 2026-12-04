@@ -654,7 +654,75 @@
           "sha256": "79a554e25fd13bf370bf96dfb5b4aa262ca292ac77a78448ed9987c904539975"
         }
       }
+    },
+    {
+      "id": "8c177f26f9122e035816484627d8b46a36782e73e9fa9f21f7cc2f06fb097ffb",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15606/36339",
+      "date": "2023-02-02",
+      "date_precision": "day",
+      "passage": "I believe that voting is not a privilege, but a fundamental right of citizenship. It is an obligation and a duty that should not be taken away or used as a cudgel to punish.",
+      "note": "Statement issued in his name on House passage of HF28 (Restore the Vote, felony voting rights). Related voting-rights remark; says nothing about ID or proof of citizenship.",
+      "subjects": [
+        "voting as a right of citizenship (related)",
+        "felony voting rights (related)"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:40:16.473Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "d2ad1dc621fb4d2586ddbabb2aa48696f509dcc22d1b5c0559bf6f5e5ade5bad",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15606/39279",
+      "date": "2024-04-12",
+      "date_precision": "day",
+      "passage": "This week the House passed the 2024 Elections policy bill, which focuses on improved voter access and election transparency.",
+      "note": "His newsletter describes the 2024 elections policy bill, says he voted for it, and says it includes the Minnesota Voting Rights Act. It does not mention ID or proof of citizenship.",
+      "subjects": [
+        "election law in general (related)",
+        "voter access (related)"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:40:16.473Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID",
+        "no-ID voter / provisional ballot",
+        "mail-ballot ID",
+        "proof of citizenship to register or vote / SAVE Act",
+        "election integrity",
+        "voter access and voting rights (related)"
+      ],
+      "places": [
+        "On the Record (0 meetings found)",
+        "House member profile and newsletter archive (https://www.house.mn.gov/members/profile/15606): read 4 newsletters/releases; one on the subject area, none on ID or citizenship proof",
+        "campaign site https://www.andysmithmn.com (home page read; nothing on the subject)",
+        "blocked: https://ballotpedia.org/Andy_Smith_(Minnesota)",
+        "news search on name plus voter ID, proof of citizenship, SAVE Act, election integrity: nothing on the subject",
+        "https://www.kttc.com/2026/11/04/andy-smith-elected-minnesota-house-district-25b/ (news story reporting he won the 2026 general election for District 25B)",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 2,
+      "at": "2026-12-03T23:40:16.473Z",
+      "by": "source-collector"
+    }
+  ]
 }

@@ -198,7 +198,79 @@
           "sha256": "c604236999d42c0be2f45f464b6307b5e4ea3ed0f3160ef7067bb37aef9146e0"
         }
       }
+    },
+    {
+      "id": "732339e694f4f7f1c7e7d2dc71ad3ba6103433d2b3b4899776c8d5194b5d2b58",
+      "kind": "own-words",
+      "url": "https://www.mnsenaterepublicans.com/wp-content/uploads/2026/03/2026-0304-SAVE-Act-Letter.pdf",
+      "date": "2026-02-27",
+      "date_precision": "day",
+      "passage": "The SAVE Act addresses a fundamental democratic principle: only eligible U.S. citizens should vote in our elections. By mandating verifiable proof of citizenship, it would strengthen electoral integrity, enhance public confidence, and help prevent fraud or any potential noncitizen participation through a uniform national standard.",
+      "note": "Passage from a letter to U.S. Senate Majority Leader Thune urging passage of the federal SAVE Act, with a talking filibuster if needed. The letter is co-signed by many Minnesota legislators; Duran's name is among the signers (copied from the PDF text). Joint letter, not his solo words.",
+      "subjects": [
+        "proof of citizenship to register or vote",
+        "SAVE Act",
+        "non-citizen voting",
+        "election integrity"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:40:56.146Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "dab0376f658ceb7fe405e2b50cf1c9e1f6aa1e23d202d25f4c059408ecf22fb3",
+      "kind": "record",
+      "url": "https://www.mnsenaterepublicans.com/wp-content/uploads/2026/03/2026-0304-SAVE-Act-Letter.pdf",
+      "date": "2026-02-27",
+      "date_precision": "day",
+      "act": "signed",
+      "motion": "Co-signed letter to Sen. Thune urging U.S. Senate passage of the SAVE Act",
+      "note": "Duran is one of the Minnesota legislators who signed the letter asking the U.S. Senate to pass the SAVE Act, which requires proof of citizenship to register, and to enforce a talking filibuster.",
+      "subjects": [
+        "proof of citizenship to register or vote",
+        "SAVE Act"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:40:56.146Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "proof of citizenship to register or vote (SAVE Act)",
+        "mail-ballot ID",
+        "no-ID fallback",
+        "election integrity",
+        "non-citizen voting"
+      ],
+      "places": [
+        "On the Record (0 appearances, 0 meetings)",
+        "official House member page https://www.house.mn.gov/members/profile/15629 (read; nothing on the subject on the profile page)",
+        "House member news page, 8 May 2026 legislative update https://www.house.mn.gov/members/profile/news/15629/52253 (nothing on the subject)",
+        "sponsor list: covered by bulk bill data",
+        "Ballotpedia: blocked/empty page https://ballotpedia.org/Bidal_Duran",
+        "web search on name plus voter ID / election integrity (one search; no own statement on voter ID found)",
+        "web search on name plus SAVE Act letter (found the co-signed letter)",
+        "campaign site: not found in search results, not reviewed",
+        "no interview or debate video found"
+      ],
+      "found": 2,
+      "at": "2026-12-03T23:40:56.146Z",
+      "by": "source-collector"
+    }
+  ]
 }

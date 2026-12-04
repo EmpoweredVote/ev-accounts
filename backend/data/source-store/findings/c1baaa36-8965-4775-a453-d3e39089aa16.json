@@ -373,7 +373,157 @@
           "sha256": "4f94aec32f596484ffa0c53caf5b3880f83e870e263de116a3cce3557c78bc91"
         }
       }
+    },
+    {
+      "id": "56e71e05e11686719506b80c1eb9bfdb425a0897bc30184348916a55dd8a992c",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/94/2026/0/HF/5045?body=House",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-5045-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-HF-5045-2025 (Open States sponsor list): HF5045 (2025-2026 Regular): Photo ID required to register to vote and to vote, SAVE Minnesota Act established, proof of citizenship to vote required, voter identification card created, provisional ballots established, driver's license requirements modified, and money appropriated..",
+      "subjects": [
+        "photo ID to vote at the polls and to register on election day",
+        "proof of citizenship (passport, REAL ID, birth certificate) to register and vote",
+        "provisional ballot with 7-day cure or sworn affidavit if no documents",
+        "voter identification card (free state card)"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0), 2026-04-20; official copy, https://www.revisor.mn.gov/bills/94/2026/0/HF/5045/versions/0/ (Open States text id 90380714))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-HF-5045-2025.v0.html",
+          "sha256": "544972baa6036c5562942ce99f4d7bb9c7d3d420f9cad081c70e30600b0cb5e6"
+        }
+      }
+    },
+    {
+      "id": "0067812cb19caf054302f7c67d1b7947d3e668ea639506b82635396f0568badc",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0965&ssn=0&y=2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-965-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-HF-965-2023 (Open States sponsor list): HF965 (2023-2024 Regular): Photo ID required to register to vote and to vote, voter ID card created, provisional ballots established, reports required, and money appropriated..",
+      "subjects": [
+        "photo ID to vote at the polls and to register on election day",
+        "list of accepted ID and address documents",
+        "provisional ballot with 7-day cure or sworn affidavit if no ID",
+        "voter identification card (free state card)"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0), 2023-01-26; official copy, https://www.revisor.mn.gov/bills/93/2023/0/HF/965/versions/0/ (Open States text id 90368924))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-HF-965-2023.v0.html",
+          "sha256": "a436a795a0230d40eafaa3a1c7ff7a792a6878a3a7575253ae4f8c7c4716257f"
+        }
+      }
+    },
+    {
+      "id": "1803584a2c16569289937134ffb78734605ed0802a3cbde0a811cfa264b5010d",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15603/49392",
+      "date": "2024-04-10",
+      "date_precision": "day",
+      "passage": "“When you craft and approve a purely partisan bill and refuse to allow Republicans to improve the legislation, it’s easy to reach the conclusion that Democrats do not care about election integrity,” Jacob said.",
+      "note": "House news release on the 2024 elections policy bill. He objects to the bill and to a provision letting voters describe where they live on a registration form instead of giving an address; says it will not make elections safer.",
+      "subjects": [
+        "election integrity laws in general",
+        "voter registration address requirement"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:52:25.860Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5d12bb9d4b25eb5a11adff56886db8db7a6d11ae112a26c88412297599c90228",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15603/52226",
+      "date": "2026-07-17",
+      "date_precision": "day",
+      "passage": "Liquor store employees don’t let an 18-year-old buy a case of beer and tell him to come back and show his ID a month later. Why does our state continue to just shrug its shoulders and accept this nonsensical practice when it comes to handing a ballot to a challenged voter? Verify who you are and verify that you are legally able to cast a ballot in this state first and then – and only then – should your ballot be counted.",
+      "note": "Legislative update after a legislative auditor report on voter verification. He says a challenged voter's identity and eligibility should be verified before the ballot is counted, and criticises the roll upkeep for inactive voters.",
+      "subjects": [
+        "verifying identity and eligibility before a ballot counts",
+        "voter-roll checks",
+        "election-day registration verification"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:52:25.860Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "be232001f19baceaf0873314e0586cd6f3b8644d562a783af185b64e0377b621",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15603/51686",
+      "date": "2026-03-05",
+      "date_precision": "day",
+      "passage": "This week, I signed a letter to Senate Majority Leader John Thune urging the United States Senate to take immediate action on the Safeguard American Voter Eligibility (SAVE) Act.",
+      "note": "Legislative update saying he signed a letter urging the U.S. Senate to act on the SAVE Act; he says it is needed to safeguard voter eligibility and combat fraud.",
+      "subjects": [
+        "proof of citizenship to register (SAVE Act)",
+        "non-citizen voting"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:52:25.860Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID to register or vote",
+        "proof of citizenship to register (SAVE Act)",
+        "provisional ballots / voters without ID",
+        "mail-ballot ID",
+        "voter-roll verification",
+        "non-citizen voting",
+        "election integrity laws in general"
+      ],
+      "places": [
+        "On the Record (0 meetings found for this person)",
+        "official House member page and news list (read; all 72 listed news items scanned for subject words, because the scan went past the 30-fetch allowance)",
+        "blocked: https://ballotpedia.org/Steven_Jacob",
+        "news search (KTTC stories confirm he won the Senate District 20 nomination in August 2026 and the November 2026 general election, so he is in scope)",
+        "web search for voter ID / SAVE Act / photo ID with his name (only the bills already on file turned up)",
+        "campaign site: not found by search, not reviewed",
+        "Minnesota Legislature bill pages and floor votes: sponsor list: covered by bulk bill data",
+        "debate or interview video: not reviewed, none found"
+      ],
+      "found": 3,
+      "at": "2026-12-03T23:52:25.860Z",
+      "by": "source-collector"
+    }
+  ]
 }

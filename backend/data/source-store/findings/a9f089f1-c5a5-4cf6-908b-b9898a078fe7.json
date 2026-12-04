@@ -293,5 +293,34 @@
       }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID",
+        "proof of citizenship to register",
+        "SAVE Act",
+        "mail-ballot ID",
+        "election integrity",
+        "voter-roll checks"
+      ],
+      "places": [
+        "On the Record (0 appearances, nothing on the subject)",
+        "https://www.lrl.mn.gov/legdb/fulldetail?ID=15473 (legislator record: Senate 2023-present, District 56; confirms the office)",
+        "https://www.mnsenate.gov/members/member_bio.html?mem_id=1253 (member page fetched; nothing on the subject; the first id tried, 1256, was another member)",
+        "the Senate caucus site search for voter ID and election (https://senatedfl.mn/?s=voter+ID and https://senatedfl.mn/?s=election): results did not name her",
+        "blocked: https://ballotpedia.org/Erin_Maye_Quade",
+        "blocked: https://bluevoterguide.org/MN/candidate_Erin_Maye_Quade/17573",
+        "not reviewed: her campaign site (https://www.erinmayequade.com did not connect)",
+        "three web searches on her name with voter ID, proof of citizenship, SAVE Act and election: nothing on the subject",
+        "sponsor list: covered by bulk bill data",
+        "2026 ballot status not confirmed by a page I could read"
+      ],
+      "found": 0,
+      "at": "2026-12-03T23:55:40.495Z",
+      "by": "source-collector"
+    }
+  ]
 }
