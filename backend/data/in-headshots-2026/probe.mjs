@@ -55,7 +55,8 @@ export function images(html, base) {
 // 🔴 On Windows `file://${process.argv[1]}` is NOT this module's URL: argv[1] can be relative and
 // a drive path needs three slashes, so the guard was false and the script printed nothing at all,
 // exit 0. pathToFileURL resolves both.
-if (import.meta.url === pathToFileURL(process.argv[1]).href) {
+// (and argv[1] is undefined under `node -e`, which imports this module with no script path)
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   const url = process.argv[2];
   if (!url) { console.error('usage: node probe.mjs <url> [--save <slug>]'); process.exit(2); }
   const saveAt = process.argv.indexOf('--save');
