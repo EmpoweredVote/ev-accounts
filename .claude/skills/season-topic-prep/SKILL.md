@@ -67,7 +67,7 @@ stage starts, never before, and do not work a stage from this card alone.
 
 Read [reference/settings-and-commands.md](reference/settings-and-commands.md) at the first stage of each session:
 the settings file, the research folder, the source store, migration slots, the command table (`npm run
-topic:seat-rate`, `topic:ladder-lint`, `topic:blindness-check`, `source-store`, `db:ro`, `census:identity`) and the
+topic:seat-rate`, `topic:ladder-lint`, `topic:blindness-check`, `source-store`, `db:ro`, `census:identity`, `scripts/census-votes.py`) and the
 `gates.tsv` columns.
 
 **`rows.tsv` columns** (tab-separated, this header exactly): `politician_id`, `office_id`, `level`, `value`,
