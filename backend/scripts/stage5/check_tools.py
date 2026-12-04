@@ -2,7 +2,7 @@
 a tool is run as a subprocess, the way a batch runs it.
 python3 -I scripts/stage5/check_tools.py [--tools <dir>]   (default: this folder; point it at a tampered copy to watch
 a check fail). Exit 1 when any check fails. Needs no database, network or node_modules."""
-import csv, glob, hashlib, json, os, re, shutil, subprocess, sys, tempfile, traceback
+import csv, glob, hashlib, json, os, re, shlex, shutil, subprocess, sys, tempfile, traceback
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 TOOLS = sys.argv[sys.argv.index('--tools') + 1] if '--tools' in sys.argv else HERE
@@ -565,6 +565,23 @@ def desk_start_picks_the_state_and_the_step_and_close_gathers_the_report(t):
     json.dump({'topic_key': 'tp', 'stage5': S, 'label': 'l', 'research': t}, open(f'{t}/p.json', 'w'))
     p = run('desk.py', 'close', '--profile', f'{t}/p.json', '--state', 'xx', ok=False); assert p.returncode == 2 and 'leg B has not ended' in p.stdout, p.stdout
     assert not os.path.exists(f'{D}/DESK-REPORT.md')
+
+
+@check
+def desk_runs_in_a_terminal_with_the_size_guard(t):
+    """Ruling 2026-12-03: the desk runs only in a terminal, started from the lines `desk.py slim` prints, with the size
+    guard (warn at 150,000, end the turn at 200,000) wired by --settings on that line alone. --safe-mode switches every
+    hook off, so a line that keeps it has no guard. `desk.py start` in the desktop app stops and points at `slim`."""
+    os.makedirs(t); json.dump({'topic_key': 'tp', 'stage5': f'{t}/s5', 'label': 'l', 'research': f'{t}/r/'}, open(f'{t}/p.json', 'w'))
+    for f in ('q.md', 'n.md'): open(f'{t}/{f}', 'w').write('x')
+    out = run('desk.py', 'slim', '--profile', f'{t}/p.json', '--queue', f'{t}/q.md', '--next', f'{t}/n.md', '--name', 'desk-x').stdout
+    line = next(l for l in out.splitlines() if ' claude ' in l); a = shlex.split(line.split('&& ', 1)[1])
+    assert '--safe-mode' not in a and a[a.index('--setting-sources') + 1] == '', a
+    hooks = json.loads(a[a.index('--settings') + 1])['hooks']['PostToolUse'][0]['hooks'][0]['command']
+    assert hooks.endswith('/desk-x/backend/scripts/research-cost/context_cap_hook.py'), hooks
+    assert os.path.exists(os.path.join(HERE, '..', 'research-cost', 'context_cap_hook.py')), 'the hook the line names is in this checkout'
+    p = run('desk.py', 'start', '--profile', f'{t}/p.json', ok=False, env={'CLAUDE_CODE_ENTRYPOINT': 'claude-desktop'})
+    assert p.returncode == 2 and 'runs in a terminal' in p.stdout and 'desk.py slim' in p.stdout, p.stdout + p.stderr
 
 
 @check
