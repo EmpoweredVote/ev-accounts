@@ -5,8 +5,8 @@ color: green
 ---
 
 > 🔴 **REFERENCE ONLY — NOT A DISPATCH TARGET (ruling 2026-09-23).** Stance research runs inline,
-> one politician per run, in the session running `/research-stances` (SKILL.md STEP 1 gives the
-> reasons). Do not launch this file as a sub-agent. Read it with the Read tool for: the URL patterns
+> one politician per run, in the session running `/research-stances` (the skill's
+> `reference/background.md` gives the reasons). Do not launch this file as a sub-agent. Read it with the Read tool for: the URL patterns
 > (`### URL Patterns — Fetch These in Order`), the per-office guidance (`### Office-Type Evidence
 > Guidance`), the evidence contract (`## CRITICAL RULES`), and the output format
 > (`## OUTPUT FORMAT`). It carries no ladders: rung text comes only from the bundle that
@@ -121,8 +121,8 @@ The distinction matters: a **bill signing** (Governor) is a different evidentiar
 
 A school board is researched only on the eight Education Lens topics its TOPIC SCALE REFERENCE lists
 (CA_0256; rulings 2026-09-23 / 2026-09-24). Community-college boards are out of scope. The full rules,
-with per-topic notes, are the SCHOOL-BOARD RULES block in the research contract in
-`.claude/skills/research-stances/SKILL.md`. In short:
+with per-topic notes, are the SCHOOL-BOARD RULES block for the research contract, in
+`.claude/skills/research-stances/reference/school-board.md`. In short:
 
 - Evidence is the member's own board vote (policy, budget, levy or referendum resolution, SRO contract
   or MOU, materials adoption, charter petition) or own words. A superintendent's or staff decision is not.

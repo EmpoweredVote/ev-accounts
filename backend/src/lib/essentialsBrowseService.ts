@@ -160,6 +160,37 @@ export async function getAreasForState(stateAbbrev: string): Promise<BrowseArea[
 // (G52xx) are never seeds — they are RESULTS of resolution, not browse areas.
 const AREA_SEED_MTFCCS = ['G4020', 'G4040', 'G4110', 'G4120', 'X0001'];
 
+/**
+ * A Census "balance" place whose seats belong to a CONSOLIDATED city-county government.
+ *
+ * 🔴 A SEAT BELONGS TO A GOVERNMENT, NOT TO A POLYGON. Indianapolis's City-County Council has 25
+ * districts, and district 10 lies almost entirely inside the separate city of Lawrence — 0.16% of
+ * it is within the Indianapolis balance polygon, so NO area test can reach it. Browsing the city
+ * returned 24 of 25, and a body short of its chambers.official_count reads as a vacancy that is
+ * not there.
+ *
+ * Mapping the place to the government that owns its seats keeps BOTH halves of the rule:
+ *   - every seat of the place's OWN government        -> district 10 comes back
+ *   - another government only when it CONTAINS the place -> Beech Grove's council stays out
+ *
+ * ⚠ KEYED ON geo_id, NEVER ON A NAME. The place's name is Census text we rewrite for display;
+ * the geo_id is the only stable key.
+ *
+ * ⚠ ONLY PLACES WE ACTUALLY HOLD ARE LISTED. Louisville (21111), Athens-Clarke (13059),
+ * Augusta-Richmond (13245) and Greeley County (20071) are consolidated too, and none of their
+ * governments is seeded — measured 2026-12-03. Add the entry when the government arrives, or the
+ * map points at nothing and the extra query is wasted work.
+ *
+ * ⚠ Columbus, Georgia needs no entry: its government already sits on the place geo_id 1319000,
+ * so geometry alone reaches every seat.
+ */
+export const OWN_GOVERNMENT_FOR_PLACE: Readonly<Record<string, string>> = {
+  '1836003': '18097', // Indianapolis city (balance)       -> Consolidated City of Indianapolis and Marion County
+  '4752006': '47037', // Nashville-Davidson (balance)       -> Metropolitan Government of Nashville and Davidson County
+};
+
+
+
 // Split what used to be a single OR of three spatial predicates into a UNION
 // ALL of three branches, each with an explicit bounding-box pre-filter
 // (`&&`). Postgres cannot drive a GIST index through an OR of mixed-direction
@@ -226,7 +257,22 @@ export const OVERLAP_QUERY_SQL = `
       JOIN essentials.geofence_boundaries gb2
         ON NOT (gb2.geo_id = gb1.geo_id AND gb2.mtfcc = gb1.mtfcc)
        AND gb1.geometry && gb2.geometry
-      WHERE gb2.mtfcc IN ('G5200', 'G5210', 'G5220', 'G4020', 'G5400', 'G5410', 'G5420')
+      -- 🔴 CUSTOM X LAYERS BELONG HERE TOO, AND THEIR ABSENCE WAS A REAL DEFECT. Local council
+      -- and commission districts live on ~97 X layers (~2,000 polygons). Listed only in branch 1,
+      -- an X district is matched by whether its REPRESENTATIVE POINT falls inside the seed — so a
+      -- district can be most of the way inside an area and still be dropped, because one point
+      -- landed outside. Measured 2026-12-03 on Indianapolis: 4 of 25 City-County Council
+      -- districts missing, one 87.9% inside the city; districts 2 and 4 have IDENTICAL overlap
+      -- and differed only on that point. By area, 24 of 25 resolve — district 10 is excluded
+      -- correctly, being 0.16% inside and effectively the city of Lawrence.
+      --
+      -- ⚠ THE SLIVER GUARD IS WHAT MAKES THIS SAFE, and it is what keeps an enclave's own council
+      -- out of its neighbour: Beech Grove's 11 council districts (X0091) are 0% inside
+      -- Indianapolis and match only the COUNTY seed, which is correct in both directions.
+      --
+      -- ⚠ The unresolvable list still applies — X0004 is on it.
+      WHERE (gb2.mtfcc IN ('G5200', 'G5210', 'G5220', 'G4020', 'G5400', 'G5410', 'G5420')
+             OR (gb2.mtfcc LIKE 'X%' AND gb2.mtfcc NOT IN (${UNRESOLVABLE_PAIR_MTFCC_SQL_LIST})))
         AND ST_Intersects(gb1.geometry, gb2.geometry)
         AND NOT ST_Touches(gb1.geometry, gb2.geometry)
         -- Drop boundary-imprecision slivers: require a real interior overlap of at
@@ -611,6 +657,51 @@ export async function getPoliticiansByArea(
   // Step 1: Compute all overlapping district geo_ids + resolved state via shared helper
   const { geoPairs, stateAbbrev } = await getOverlappingGeoIdsForArea(geoId, mtfcc);
 
+  // Step 1b: a consolidated city-county owns seats whose districts fall OUTSIDE its balance
+  // polygon. Append that government's own district pairs so the query below reaches them, rather
+  // than widening the geometry — widening would pull in the enclave cities this seed exists to
+  // exclude. Runs only for the two places in OWN_GOVERNMENT_FOR_PLACE; every other browse is
+  // untouched, including its cost.
+  let ownGovernmentLabel: { from: string; to: string } | null = null;
+  const ownGovernment = OWN_GOVERNMENT_FOR_PLACE[geoId];
+  if (ownGovernment) {
+    const { rows: ownRows } = await pool.query<{ geo_id: string; mtfcc: string }>(
+      `SELECT DISTINCT d.geo_id, d.mtfcc
+         FROM essentials.districts d
+         JOIN essentials.offices o ON o.district_id = d.id
+         JOIN essentials.chambers c ON c.id = o.chamber_id
+         JOIN essentials.governments g ON g.id = c.government_id
+        WHERE g.geo_id = ANY($1)
+          AND COALESCE(d.geo_id, '') <> ''`,
+      [[ownGovernment]]
+    );
+    // 🔴 AND IT IS LABELLED BY ITS CITY, NOT BY THE COUNTY IT ALSO IS. The browse read returns
+    // g.name as government_name, and CC_0585 renamed 18097 to "Marion County, Indiana, US" so
+    // that Marion County could be its own search entry. Without this, Indianapolis's OWN mayor
+    // and council appear on the Indianapolis page under "Marion County" — the same government,
+    // labelled as the half the reader did not ask for.
+    //
+    // ⚠ RENAMING THE ROW BACK IS NOT THE FIX: it would re-merge the two search entries and put
+    // Beech Grove's and Lawrence's councils back on the Indianapolis page.
+    //
+    // Only the leading segment is swapped, so ", Indiana, US" is carried over verbatim rather
+    // than reconstructed from a state name this function does not hold.
+    const { rows: govRows } = await pool.query<{ name: string; city: string | null }>(
+      'SELECT name, city FROM essentials.governments WHERE geo_id = $1 LIMIT 1',
+      [ownGovernment]
+    );
+    const gov = govRows[0];
+    if (gov && gov.city && gov.name && !gov.name.startsWith(gov.city + ',')) {
+      ownGovernmentLabel = { from: gov.name, to: gov.name.replace(/^[^,]+/, gov.city) };
+    }
+
+    const already = new Set(geoPairs.map((p) => `${p.geo_id}|${p.mtfcc}`));
+    for (const r of ownRows) {
+      const k = `${r.geo_id}|${r.mtfcc}`;
+      if (!already.has(k)) { already.add(k); geoPairs.push({ geo_id: r.geo_id, mtfcc: r.mtfcc }); }
+    }
+  }
+
   if (geoPairs.length === 0) return [];
   const pairGeoIds = geoPairs.map((p) => p.geo_id);
   const pairMtfccs = geoPairs.map((p) => p.mtfcc);
@@ -678,6 +769,11 @@ export async function getPoliticiansByArea(
   `;
 
   const { rows: polRows } = await pool.query(politicianQuery, [pairGeoIds, pairMtfccs]);
+  if (ownGovernmentLabel) {
+    for (const r of polRows) {
+      if (r.government_name === ownGovernmentLabel.from) r.government_name = ownGovernmentLabel.to;
+    }
+  }
 
   // Step 3: Use stateAbbrev (resolved by getOverlappingGeoIdsForArea) to add statewide officials
   let statewideRows: typeof polRows = [];

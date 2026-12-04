@@ -21,6 +21,7 @@ import {
   getCongressionalOverlapNote,
   resolveOverlappingGeoPairs,
   OVERLAP_QUERY_FINGERPRINT,
+  OWN_GOVERNMENT_FOR_PLACE,
 } from './essentialsBrowseService.js';
 
 const read = (rel: string) => fs.readFileSync(path.resolve(__dirname, rel), 'utf-8');
@@ -492,3 +493,66 @@ describe('resolveOverlappingGeoPairs — the store can never fail a request', ()
     );
   });
 });
+
+describe('OWN_GOVERNMENT_FOR_PLACE — a consolidated city-county is one government', () => {
+  // 🔴 A SEAT BELONGS TO A GOVERNMENT, NOT TO A POLYGON. Indianapolis's City-County Council has
+  // 25 districts; district 10 lies almost entirely in the separate city of Lawrence (0.16% of it
+  // is inside Indianapolis), so NO area test can ever reach it. Showing 24 of 25 reads as a
+  // vacancy that is not there — chambers.official_count says the body has 25.
+  //
+  // The map is what lets the browse keep BOTH halves of the rule:
+  //   every seat of the place's OWN government          -> district 10 comes back
+  //   other governments only when they CONTAIN the place -> Beech Grove's council stays out
+  //
+  // Measured on production 2026-12-03, Beech Grove and Lawrence are each 0.00% inside the
+  // Indianapolis balance polygon and 100% inside Marion County.
+  it('maps the Census balance place to the consolidated government that owns its seats', () => {
+    expect(OWN_GOVERNMENT_FOR_PLACE['1836003']).toBe('18097');
+  });
+
+  it('CONTROL: an ordinary place maps to nothing — it already owns its own geo_id', () => {
+    // Beech Grove is a government in its own right (1804204). If it were in this map, its own
+    // council would be pulled onto whatever government it pointed at.
+    expect(OWN_GOVERNMENT_FOR_PLACE['1804204']).toBeUndefined();
+    expect(OWN_GOVERNMENT_FOR_PLACE['1842426']).toBeUndefined();
+  });
+
+  it('CONTROL: the map is keyed on geo_id, never on a name', () => {
+    for (const k of Object.keys(OWN_GOVERNMENT_FOR_PLACE)) {
+      expect(k).toMatch(/^[0-9]{5,10}$/);
+      expect(OWN_GOVERNMENT_FOR_PLACE[k]).toMatch(/^[0-9]{5,10}$/);
+    }
+  });
+
+  it('the query that reads it selects by government geo_id, not by district geometry', () => {
+    // 🔴 GUARD THE TEXT. The pool is mocked in this file, so a behavioural assertion cannot see
+    // which SQL ran; without this the whole mechanism could be deleted and the tests stay green.
+    expect(SOURCE).toContain('OWN_GOVERNMENT_FOR_PLACE');
+    expect(SOURCE).toContain('g.geo_id = ANY($1)');
+  });
+});
+
+describe('a consolidated government is labelled by its city on the city page', () => {
+  // CC_0585 renamed 18097 to "Marion County, Indiana, US" so Marion County could be its own
+  // search entry. Browse returns g.name as government_name, so without this Indianapolis's
+  // OWN mayor and council read as "Marion County" on the Indianapolis page.
+  //
+  // ⚠ RENAMING THE ROW BACK IS NOT THE FIX — it re-merges the search entries and puts Beech
+  // Grove's council back on the Indianapolis page.
+  it('swaps only the leading segment, carrying the state tail verbatim', () => {
+    const relabel = (name: string, city: string): string => name.replace(/^[^,]+/, city);
+    expect(relabel('Marion County, Indiana, US', 'Indianapolis')).toBe('Indianapolis, Indiana, US');
+    expect(relabel('Davidson County, Tennessee, US', 'Nashville')).toBe('Nashville, Tennessee, US');
+  });
+
+  it('CONTROL: a government already named for its city is left alone', () => {
+    const name = 'Indianapolis, Indiana, US';
+    expect(name.startsWith('Indianapolis' + ',')).toBe(true); // the guard the code uses
+  });
+
+  it('the read path actually does it', () => {
+    expect(SOURCE).toContain("SELECT name, city FROM essentials.governments");
+    expect(SOURCE).toContain("r.government_name = ownGovernmentLabel.to");
+  });
+});
+

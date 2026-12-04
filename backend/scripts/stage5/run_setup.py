@@ -308,8 +308,15 @@ class Run:
                       f'sitting House members). To leave anyone out, take their rows out of {self.roster} and {self.ids}. Then --from 2.')
 
     def f2(self):
-        _, out = self.sh(f'{self.py}/federal_setup.py split --ids {self.ids} --topic {self.topic} --store {self.backend}/data/source-store --out {self.M}')
+        _, out = self.sh(f'{self.py}/federal_setup.py split --ids {self.ids} --topic {self.topic} --season {self.season()} --store {self.backend}/data/source-store --out {self.M}')
         return self.last(out)
+
+    def season(self):
+        """The draft season's number, from coder-config.json (a placeholder under --print when it is not written yet)."""
+        cfg = f'{self.S}/coder-config.json'
+        if os.path.exists(cfg) and json.load(open(cfg)).get('season'): return json.load(open(cfg))['season']
+        if self.dry: return '<season from coder-config.json>'
+        raise Stop(2, f'{cfg} is missing or has no "season": the season number comes from it')
 
     def f3(self):
         _, out = self.sh(f'{self.py}/federal_setup.py bills --ids {self.ids} --topic {self.topic} --store {self.backend}/data/source-store --out {self.M}/billtable-ids.json')

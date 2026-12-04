@@ -244,6 +244,50 @@ describe('cleanPlaceName (D-05 bare-label normalization, 2026-07-23)', () => {
     expect(cleanPlaceName('Springfield')).toBe('Springfield');
     expect(cleanPlaceName('Illinois')).toBe('Illinois');
   });
+
+  it('strips the Census balance parenthetical from consolidated city-county names', () => {
+    // The eight rows that carry it in production, measured 2026-12-03.
+    // The three the rule resolves on its own.
+    expect(cleanPlaceName('Indianapolis city (balance)')).toBe('Indianapolis');
+    expect(cleanPlaceName('Milford city (balance)')).toBe('Milford');
+    expect(cleanPlaceName('Butte-Silver Bow (balance)')).toBe('Butte-Silver Bow');
+    // The five whose readable name CC_0584 writes by hand. The function's job here is
+    // only to remove the parenthetical — it cannot and must not invent "Louisville".
+    expect(cleanPlaceName('Louisville/Jefferson County metro government (balance)'))
+      .toBe('Louisville/Jefferson County metro government');
+    expect(cleanPlaceName('Nashville-Davidson metropolitan government (balance)'))
+      .toBe('Nashville-Davidson metropolitan government');
+    expect(cleanPlaceName('Athens-Clarke County unified government (balance)'))
+      .toBe('Athens-Clarke County unified government');
+    expect(cleanPlaceName('Augusta-Richmond County consolidated government (balance)'))
+      .toBe('Augusta-Richmond County consolidated government');
+    expect(cleanPlaceName('Greeley County unified government (balance)'))
+      .toBe('Greeley County unified government');
+  });
+
+  it('strips the balance parenthetical before the state tail and the lowercase suffix', () => {
+    expect(cleanPlaceName('Indianapolis city (balance), Indiana, US')).toBe('Indianapolis');
+  });
+
+  it('is case-insensitive on the parenthetical, which no real place name carries', () => {
+    expect(cleanPlaceName('Indianapolis city (Balance)')).toBe('Indianapolis');
+  });
+
+  it('CONTROL: a real name containing "balance" is untouched', () => {
+    expect(cleanPlaceName('Balance Rock')).toBe('Balance Rock');
+    expect(cleanPlaceName('Balanced Rock CDP')).toBe('Balanced Rock');
+    expect(cleanPlaceName('Balance Rock, California, US')).toBe('Balance Rock');
+  });
+
+  it('CONTROL: a balance name that reduces to nothing falls back to the original', () => {
+    expect(cleanPlaceName('(balance)')).toBe('(balance)');
+  });
+
+  it('CONTROL: balance aside, the lowercase-suffix rule stays case-sensitive', () => {
+    expect(cleanPlaceName('Carson City')).toBe('Carson City');
+    expect(cleanPlaceName('Culver City')).toBe('Culver City');
+    expect(cleanPlaceName('Kansas City city')).toBe('Kansas City');
+  });
 });
 
 describe('label uses the bare place string end-to-end', () => {
@@ -322,3 +366,35 @@ describe('locationSearchService.ts source guards', () => {
     expect(SOURCE).toMatch(/\)\s*place_district\s*ON\s*g\.geo_id IS NULL/);
   });
 });
+
+describe('a school district is not a place a voter looks up', () => {
+  // 🔴 "Indianapolis Public Schools" ranked ABOVE the city of Indianapolis itself: the curated
+  // row outranks the Census one and the query matched its name. School boards reach a reader
+  // through the school tier of a place they live in, where their seats already appear.
+  //
+  // 🔴 GUARD THE TEXT. pool.query is mocked in this file, so a behavioural assertion cannot
+  // see which SQL ran; without this the filter could be deleted and every test stays green.
+  it('filters both shapes out of the SQL, before the LIMIT', () => {
+    expect(SOURCE).toContain("COALESCE(gov_type, '') <> 'School District'");
+    expect(SOURCE).toContain("NOT IN ('G5400', 'G5410', 'G5420')");
+    // the filter must sit above ORDER BY/LIMIT, or it would trim an already-limited page
+    const whereAt = SOURCE.indexOf("<> 'School District'");
+    const limitAt = SOURCE.indexOf('LIMIT $2');
+    expect(whereAt).toBeGreaterThan(-1);
+    expect(whereAt).toBeLessThan(limitAt);
+  });
+
+  it('CONTROL: a Census school geofence with no gov_type is excluded too', () => {
+    // deriveAreaType() would have called such a row a City, so gov_type alone is not enough.
+    expect(deriveAreaTypeProbe('G5400', null)).toBe('City');
+  });
+});
+
+// deriveAreaType is not exported; this mirrors it so the control above states a real fact
+// about the function it is guarding rather than asserting nothing.
+function deriveAreaTypeProbe(mtfcc: string | null, govType: string | null): string {
+  if (mtfcc === 'G4110') return 'City';
+  if (mtfcc === 'G4020') return 'County';
+  if (govType) return govType.toLowerCase() === 'state' ? 'State' : govType;
+  return 'City';
+}

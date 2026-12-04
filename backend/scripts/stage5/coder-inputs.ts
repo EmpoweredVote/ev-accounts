@@ -25,9 +25,11 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { summaryJobSection, withSummaryJob } from '../lib/stage5CoderSummary.js';
 import { batchLine, collapseBatch, collapsedRoundTripProblems, compactBatch, filterRulings, onTopic, roundTripProblems, type BillTableRow, type CollapsedBatch, type CompactBatch } from '../lib/stage5CoderInputs.js';
+import { rulingsPartsText } from '../lib/stage5RulingsParts.js';
 import { REPO, STORE, findingsFileSize, instrumentIndex, parseArgs, readConfig, readPersonFindings, readRosters } from './coder-io.js';
 
 const TEMPLATE = join(REPO, '.claude/skills/season-topic-prep/templates/stage5-coder-prompt.md');
+const RULINGS_MD = join(REPO, '.claude/skills/season-topic-prep/RULINGS.md');
 const WRITER_TEMPLATE = join(REPO, '.claude/skills/season-topic-prep/templates/stage5-summary-writer.md');
 
 /** Put first in a record-first brief (`--record-only`): what the pass is, and why no-stance never fits it. */
@@ -137,6 +139,9 @@ function main() {
   mkdirSync(out, { recursive: true });
 
   console.log(`rulings for ${unit}: ${rulings.kept} kept, ${rulings.dropped.length} dropped`);
+  // The coder reads only these RULINGS.md parts (2026-12-03). Throws if a section it needs was renamed.
+  const rulingsParts = rulingsPartsText(readFileSync(RULINGS_MD, 'utf8'), config.topic_key);
+  console.log(`RULINGS.md parts a coder reads: ${rulingsParts}`);
   for (const d of rulings.dropped) console.log(`  dropped: ${d.slice(0, 140)}${d.length > 140 ? '…' : ''}`);
   console.log('batch\tpeople\tfindings\tbefore_chars\tafter_chars\tbrief_chars');
   let failed = false;
@@ -168,7 +173,7 @@ function main() {
       .replaceAll('{{LADDER_TEXT}}', config.ladder_text).replaceAll('{{EVIDENCE_BASIS_BY_LEVEL}}', config.evidence_basis_by_level)
       .replaceAll('{{BATCH_LINES}}', lines.join('\n')).replaceAll('{{FINDINGS_FILE}}', findingsPath)
       .replaceAll('{{INSTRUMENTS_DIR}}', join(store, 'instruments')).replaceAll('{{BATCH}}', batch)
-      .replaceAll('{{CODED_FILE}}', join(codedDir, `${batch}.json`)).replaceAll('{{RULINGS}}', rulings.text.trim());
+      .replaceAll('{{CODED_FILE}}', join(codedDir, `${batch}.json`)).replaceAll('{{RULINGS_PARTS}}', rulingsParts).replaceAll('{{RULINGS}}', rulings.text.trim());
     const brief = summaryJob ? withSummaryJob(filled, summaryJob) : filled;
     const left = brief.match(/\{\{\w+\}\}/g);
     if (left) throw new Error(`template slots left unfilled: ${[...new Set(left)].join(', ')}`);
