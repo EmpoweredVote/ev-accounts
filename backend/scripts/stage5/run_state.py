@@ -5,6 +5,7 @@ the write: in three states these were about 60 single commands, each one a full-
 usage: python3 -I scripts/stage5/run_state.py --profile <topic-profile.json> --state xx [--from N] [--to N | --until <step>] [--print]
                                               [--worktree <dir>] [--tools <dir>]
        python3 -I scripts/stage5/run_state.py --profile <topic-profile.json> --state xx --status
+       python3 -I scripts/stage5/run_state.py --profile <topic-profile.json> --state xx --person <id or name> | --wave <dir> | --line
        python3 -I scripts/stage5/run_state.py --profile <topic-profile.json> --state xx --round <name> [--ids <file>] [--why <file>]
        (--unit federal in place of --state xx, everywhere: Congress, folder name `us`, set up by run_setup.py --unit federal)
 
@@ -41,7 +42,11 @@ The state's own search note, if any, is <stage5>/<xx>/search-note.md (added to e
 
 `--until <step>` is `--to` by name (record, plan, search, recode, code, adopt, check) or number. Every stop, and every
 finished run, prints a SHORT report (people, codes, search plan, open flags, early check, what the session decides next);
-`--status` prints it without running anything. Step 1 also writes the bill brief (`bill_table.py brief`, one line per
+`--status` prints it without running anything. Three more reads, each at most 40 lines, for what desk and main
+sessions did by hand with inline Python (token-cost spec 2026-12-03, 6.3: 21% of their calls): `--person <id or
+name>` (roster row, record and second-pass codes, search file, and each written batch's rows, held/moved lists and
+verifier verdict), `--wave <dir>` (one line per agent: ok or failed, turns, last line; failures first) and `--line`
+(the state's row of <stage5>/PROGRESS.md, the tracker table `progress.ts` writes, with the scope counts). Step 1 also writes the bill brief (`bill_table.py brief`, one line per
 bill) to <stage5>/<xx>/bill-brief.md: read that, never the bill texts, to see which bills matter.
 Run card: .claude/skills/season-topic-prep/STAGE5-RUN-CARD.md.
 
@@ -56,13 +61,14 @@ batches. Why: in Tennessee a send-back coder was pointed at the whole batch's br
 (three such coders cost 0.89M units), and each round was about six hand-built commands in the main session.
 Exit 10 when the round itself sends a code back: run another round, under a new name.
 """
-import csv, datetime, glob, json, os, re, shutil, subprocess, sys, time
+import collections as C, csv, datetime, glob, json, os, re, shutil, subprocess, sys, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir
 from _args import opt
 from session_card import control_args, load_profile, skip_rungs
 
 USAGE = ('run_state.py --profile <topic-profile.json> --state xx | --unit federal [--from N] [--to N | --until <step>] [--status] [--print] [--worktree <dir>] [--tools <dir>]\n'
-         '       run_state.py --profile <topic-profile.json> --state xx --round <name> [--ids <file>] [--why <file>] [--print]')
+         '       run_state.py --profile <topic-profile.json> --state xx --round <name> [--ids <file>] [--why <file>] [--print]\n'
+         '       run_state.py --profile <topic-profile.json> --state xx --person <id or name> | --wave <dir> | --line')
 PID = r'[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}'
 
 
@@ -166,6 +172,65 @@ class Run:
         if need: L.append('  next: ' + need + (f' (stopped at step {at})' if at else ''))
         elif code == 0: L.append('  next: nothing here is waiting on judgment. Bills the searchers named with no stored bill (card B7), then run_recipe.py.')
         return '\n'.join(L)
+
+    # --- reads (no step, no model, at most 40 lines each) --------------------------------------------------------------
+    def person(self, who):
+        S, xx = self.S, self.xx
+        roster = f'{S}/batches/{xx}-roster.tsv' if os.path.exists(f'{S}/batches/{xx}-roster.tsv') else f'{S}/roster.tsv'
+        rows = list(csv.DictReader(open(roster), delimiter='\t')) if os.path.exists(roster) else []
+        hit = [r for r in rows if r.get('politician_id') == who] or [r for r in rows if who.casefold() in (r.get('full_name') or '').casefold()]
+        if not hit: return f'PERSON {who}: no one on {roster}'
+        if len(hit) > 1: return '\n'.join([f'PERSON {who}: {len(hit)} people match; give the id'] + [f"  {r['politician_id']}  {r.get('full_name')}  {r.get('office', '')}" for r in hit[:10]])
+        r = hit[0]; pid, name = r['politician_id'], r.get('full_name', '')
+        L = [f"PERSON {name} ({pid}): {r.get('office', '')}, scope {r.get('scope', '?')}, leaving {r.get('leaving', '?')}"]
+        for label, d in (('record code', 'record-codes'), ('second-pass code', 'codes')):
+            f = f'{S}/{d}/{pid}.json'
+            if not os.path.exists(f): L.append(f'  {label}: none'); continue
+            c = json.load(open(f)); ids = c.get('finding_ids') or []
+            L.append(f"  {label}: {c.get('outcome')}{' ' + str(c['value']) if c.get('value') not in (None, '') else ''}, by {c.get('coded_by', '?')} {c.get('coded_at', '')}, "
+                     f"{len(ids) if isinstance(ids, list) else ids} finding(s): {(c.get('reasoning') or '')[:160]}")
+        f = f'{S}/{xx}/find/{pid}.json'
+        if os.path.exists(f):
+            d = json.load(open(f)); fs = d.get('findings') or []; kinds = C.Counter(x.get('kind', '?') for x in fs)
+            L.append(f"  search file: {len(fs)} finding(s) ({', '.join(f'{k} {n}' for k, n in kinds.most_common()) or 'none'})")
+            L += [f"    {x.get('kind', '?')} {x.get('date', '')} {x.get('url', '')[:110]}" for x in fs[:5]]
+        else: L.append(f'  search file: none ({f})')
+        for B in sorted(glob.glob(f'{S}/write/{xx}-*')):
+            if not os.path.isdir(B): continue
+            lists = [n for n in ('held', 'moved') if pid in self.ids(f'{B}/{n}.txt')]
+            res = [x for x in self.csv_rows(f'{B}/research.csv') if x.get('full_name') == name]
+            ev = sum(1 for x in self.csv_rows(f'{B}/evidence.csv') if x.get('full_name') == name)
+            pub = [x for x in (json.load(open(f'{B}/publish-report.json')) if os.path.exists(f'{B}/publish-report.json') else []) if x.get('full_name') == name]
+            if not (lists or res or pub): continue
+            line = f'  batch {os.path.basename(B)}:' + (f" {' and '.join(lists)}" if lists else '')
+            for x in res[:1]: line += f" research value {x.get('value') or '-'}{' (' + x['blank_reason'] + ')' if x.get('blank_reason') else ''}, {sum(1 for k, v in x.items() if k.startswith('source_url_') and v)} source(s), {ev} evidence row(s)"
+            for x in pub[:1]: line += f"; verifier {x.get('action')} value {x.get('value')}, {len(x.get('verified_sources') or [])} verified, {len(x.get('failed_urls') or [])} failed URL(s)"
+            L.append(line)
+        return '\n'.join(L[:40])
+
+    def csv_rows(self, path):
+        return list(csv.DictReader(open(path))) if os.path.exists(path) else []
+
+    def wave_report(self, d):
+        if not os.path.isdir(d): return f'WAVE {d}: no such folder'
+        rows = []
+        for f in sorted(glob.glob(f'{d}/*.result.json')):
+            name = os.path.basename(f)[:-len('.result.json')]; err = f'{d}/{name}.err'
+            try: r = json.load(open(f)); ok = r.get('is_error') is False; last = ((r.get('result') or '').strip().splitlines() or [''])[-1][:110]; turns = r.get('num_turns', '?')
+            except (OSError, ValueError): ok, last, turns = False, 'no JSON result', '?'
+            e = (open(err).read().strip().splitlines() or [''])[0][:110] if os.path.exists(err) else ''
+            rows.append((ok, f"  {'ok  ' if ok else 'FAIL'} {name}: turns {turns}: {last}" + (f' | stderr: {e}' if e and not ok else '')))
+        bad = [l for ok, l in rows if not ok]; good = [l for ok, l in rows if ok]
+        head = f'WAVE {d}: {len(rows)} agent(s), {len(good)} ok, {len(bad)} failed'
+        shown = (bad + good)[:39]
+        return '\n'.join([head] + shown + ([f'  … {len(rows) - len(shown)} more ok'] if len(rows) > len(shown) else []))
+
+    def line(self):
+        f = f'{self.S}/PROGRESS.md'; text = open(f).read() if os.path.exists(f) else ''
+        row = next((l for l in text.splitlines() if l.startswith(f'| {self.xx.upper()} |')), None)
+        when = next((l for l in text.splitlines() if l.startswith('Read ')), '').split(' from ')[0]
+        top = self.report().splitlines()[0]
+        return f"{top}\n  tracker ({f}{', ' + when if when else ''}): " + (' '.join(row.split()) if row else f'no row for {self.xx.upper()} (run progress.ts, or desk.py start, to refresh it)')
 
     # --- the steps -----------------------------------------------------------------------------------------------
     def s1(self):
@@ -353,6 +418,9 @@ def main():
     if not str(until).isdigit(): raise SystemExit(f'--until is a step number 1-{top} or one of: {", ".join(NAMES.values())}')
     last = int(until)
     if '--status' in sys.argv: print(r.report()); return 0
+    if opt('--person'): print(r.person(opt('--person'))); return 0
+    if opt('--wave'): print(r.wave_report(os.path.abspath(opt('--wave')))); return 0
+    if '--line' in sys.argv: print(r.line()); return 0
     if opt('--round'):
         if not r.dry: os.makedirs(r.dir, exist_ok=True)
         try: print(r.round(opt('--round'), opt('--ids'), opt('--why'))); return 0
