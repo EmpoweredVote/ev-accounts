@@ -8,7 +8,8 @@
 --   listening.transcript_entries.edited_by
 --   listening.votes.voter_id
 --   Constraint names and definitions are read from pg_constraint at run time (the listening schema is created by
---   the Empowered-Listening app, not by this repo), dropped, and re-added with only the delete rule changed.
+--   the Empowered-Listening app, not by this repo), dropped, and re-added with only the delete rule changed (a definition that is deferrable, NOT VALID or already
+--   carries an ON DELETE clause makes the migration stop with an error instead).
 --
 -- WHY: with NO ACTION, any account that owns one of these rows cannot be deleted. Chris decided to keep the
 --   activity and clear the link. Measured on production 2026-12-04: 6 people linked, 5 of them staff; the vote,
@@ -48,13 +49,15 @@ BEGIN
              ('topic_proposals','proposed_by'), ('transcript_entries','edited_by'), ('votes','voter_id'))
   LOOP
     IF r.confdeltype = 'n' THEN CONTINUE; END IF;  -- idempotent: already SET NULL
-    -- Reuse the constraint's own definition (columns, referenced column, match type, deferrability), swap only the rule.
+    -- Reuse the constraint's own definition (columns, referenced column, match type) and append the new rule.
+    -- pg_get_constraintdef omits NO ACTION, so an existing ON DELETE clause here means something unexpected.
+    -- A definition ending in DEFERRABLE / INITIALLY / NOT VALID would make the append a syntax error: refuse it.
     def := pg_get_constraintdef(r.oid);
-    IF def !~ ' ON DELETE ' THEN
-      def := def || ' ON DELETE SET NULL';
-    ELSE
-      def := regexp_replace(def, ' ON DELETE [A-Z ]+?(?= ON UPDATE| DEFERRABLE| NOT DEFERRABLE|$)', ' ON DELETE SET NULL');
+    IF def ~* '(ON DELETE|DEFERRABLE|INITIALLY|NOT VALID)' THEN
+      RAISE EXCEPTION 'CA_0463: % on % has an unexpected definition (%); cannot append ON DELETE SET NULL safely',
+        r.conname, r.tbl, def;
     END IF;
+    def := def || ' ON DELETE SET NULL';
     EXECUTE format('ALTER TABLE %s DROP CONSTRAINT %I', r.tbl, r.conname);
     EXECUTE format('ALTER TABLE %s ADD CONSTRAINT %I %s', r.tbl, r.conname, def);
     IF r.attnotnull THEN
