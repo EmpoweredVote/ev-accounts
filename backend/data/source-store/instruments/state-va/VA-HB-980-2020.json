@@ -1,0 +1,92 @@
+{
+  "id": "VA-HB-980-2020",
+  "scope": "state:va",
+  "title": "HB 980 (Chapter 898 of 2020); identical SB 733 (Chapter 899) (2020 Regular) — LIS title: 'Abortion; expands who can perform in first trimester, informed consent required.' Lets nurse practitioners perform first-trimester abortions and deletes the ultrasound, 24-hour information and printed-materials",
+  "urls": [
+    "https://legacylis.virginia.gov/cgi-bin/legp604.exe?201+sum+HB980",
+    "https://legacylis.virginia.gov/cgi-bin/legp604.exe?201+ful+CHAP0898",
+    "https://legacylis.virginia.gov/cgi-bin/legp604.exe?201+vot+HV1437+HB0980",
+    "https://legacylis.virginia.gov/cgi-bin/legp604.exe?201+vot+SV0914HB0980+HB0980"
+  ],
+  "version": "enrolled",
+  "operative_text": "Va. Code 16.1-77: delete general district court civil jurisdiction over a civil violation of 18.2-76: [struck:] Jurisdiction to try and decide cases alleging a civil violation described in § 18.2-76.\n18.2-72 first trimester lawful: adds nurse practitioners: it shall be lawful for (i) any physician licensed by the Board of Medicine to practice medicine and surgery, or (ii) any person jointly licensed by the Boards of Medicine and Nursing as a nurse practitioner and acting within such person's scope of practice to terminate or attempt to terminate a human pregnancy\n18.2-76 informed written consent: now physician or NP obtains consent; subsections B to F struck: Before performing any abortion or inducing any miscarriage or terminating a pregnancy as provided in § 18.2-72, 18.2-73, or 18.2-74, the physician shall obtain the informed written consent of the pregnant woman.\n32.1-127 hospital regulations: struck clause classing 5+ first-trimester-abortion facilities as 'hospital': [struck:] For purposes of this paragraph, facilities in which five or more first trimester abortions per month are performed shall be classified as a category of \"hospital\"",
+  "sponsors": [
+    {
+      "name": "Charniele L. Herring",
+      "role": "co",
+      "version": "HB980"
+    },
+    {
+      "name": "Adams, D.M. (HB1060, incorporated)",
+      "role": "co",
+      "version": "committee substitute"
+    }
+  ],
+  "single_subject": [],
+  "votes": [
+    {
+      "date": "2020-02-26",
+      "body": "VA House",
+      "motion": "Adoption: Senate substitute agreed to by House (HB980S1)",
+      "kind": "roll-call",
+      "yes": 52,
+      "no": 44,
+      "body_size": 100,
+      "note": "names from: page text (curl of legacylis vote page, parsed by script; name counts equal the printed totals); linked voters from dataset roll call 936752 (https://lis.virginia.gov/cgi-bin/legp604.exe?201+vot+HV1437+HB0980) by the Stage 5 ID maps",
+      "members": [
+        {
+          "name": "M. Keith Hodges",
+          "politician_id": "95cdc29b-18d1-45e1-84c3-ba601f5bec40",
+          "vote": "nay"
+        },
+        {
+          "name": "Sam Rasoul",
+          "politician_id": "307597bd-3a05-41ad-a991-a7325ece5b5f",
+          "vote": "yea"
+        },
+        {
+          "name": "Lamont Bagby",
+          "politician_id": "52daeb4d-205d-426a-80a4-40e00b7ee9c0",
+          "vote": "yea"
+        },
+        {
+          "name": "Chris Runion",
+          "politician_id": "f3908370-f489-4a77-96f3-b19bf983618e",
+          "vote": "nay"
+        },
+        {
+          "name": "Dan Helmer",
+          "politician_id": "090cebbd-19b5-41ed-9c9a-5f537cdb5470",
+          "vote": "yea"
+        },
+        {
+          "name": "Don Scott",
+          "politician_id": "407ffdf5-dc46-4081-b883-1cda1cfbbaa0",
+          "vote": "yea"
+        }
+      ]
+    },
+    {
+      "date": "2020-02-24",
+      "body": "VA Senate",
+      "motion": "Passed Senate with substitute (20-Y 20-N); Chair votes Yes",
+      "kind": "roll-call",
+      "yes": 20,
+      "no": 20,
+      "body_size": 40,
+      "note": "names from: page text (curl of legacylis vote page, parsed by script; name counts equal the printed totals); linked voters from dataset roll call 931940 (https://lis.virginia.gov/cgi-bin/legp604.exe?201+vot+SV0914HB0980+HB0980) by the Stage 5 ID maps",
+      "members": [
+        {
+          "name": "Bill DeSteph",
+          "politician_id": "ec4a7239-4681-4284-b77d-9c2d5c5473dd",
+          "vote": "nay"
+        }
+      ]
+    }
+  ],
+  "provenance": {
+    "fetched_by": "collector-E.json (source-collector subagents, abortion Stage 0, 2026-12-04)",
+    "fetched_at": "2026-12-04T16:58:37.613Z",
+    "method": "webfetch"
+  }
+}
