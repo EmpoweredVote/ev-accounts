@@ -228,17 +228,18 @@ first, exhaustively and with controls; the type changed because the evidence cha
 batch re-raised `record-no-instrument` (high=1). The clean result is a clean batch, not a check
 that stopped firing.
 
-**Step 3 — the council, in district order.** ✅ **All 19 councillors who hold any usable record are
-DONE (2026-12-03).** 1,200 of 2,040 rows written, gate `high=0` throughout.
+**Step 3 and Step 4 — ✅ THE WHOLE BATCH IS RESEARCHED (2026-12-03).**
+**34 people × 60 topics = 2,040 rows. Gate `high=0`.** Integrity checked: exactly one row per
+`(full_name, topic_key)`, no empty reasoning, every scored row carries an `evidence_type`, and no
+reasoning names a party.
 
-▶ **RESUME HERE — 14 people left.** Each is one run of the three-command loop below.
+▶ **NEXT STEP IS STEP 4a, not more research** — `verify:quotes` is a no-op here (no quotes), then
+`verify-stance-research --dir … ` as a dry run, then `--apply` with an editor id to queue the rows.
+🔴 Nothing has been pushed to the database. ⚠ The verifier fetches every cited source; two of the
+four seats cite WFYI pages and one cites a **PDF**, which `verificationFetch` does extract — but
+only because that PDF has a text layer.
 
-| left to do | why they are quick |
-|---|---|
-| **6 councillors with no record at all** — Nick Roberts (D4), Shaila Mulholland (D10), Jaclyn Fries (D11), Josh Masquelier (D21), Paul Annee (D22), Michael Dilk (D24) | Nothing in the record to weigh. 🔴 Fries has **no CMS biography either** — she was appointed 2026-11-23 and the indy.gov directory has not caught up, so her 60 rows rest on nothing but a search. |
-| **8 row officers** — Eldridge (Auditor), Lawrence (Treasurer), Mears (Prosecutor), McGinty (Coroner), Jenkins (Surveyor), Kimbrough (Recorder), O'Connor (Assessor), Bell (Clerk) | They sponsor no council proposals, so the sponsorship index is empty for them. All eight DO have indy.gov biographies. |
-
-The loop, per person:
+The per-person loop, if a row ever has to be redone:
 ```bash
 node backend/scripts/indy-person-rows.mjs  --batch <batch> --person "<full_name>" \
      --seated <seated.json> --out <rows.json>
@@ -246,11 +247,29 @@ node backend/scripts/stance-csv-upsert.mjs --dir   <batch> --rows <rows.json>
 cd backend && npx tsx scripts/stance-gate.ts --dir data/stance-research/2026-12-03-indianapolis
 ```
 🔴 Copy `full_name` **exactly** as `politicians.json` spells it — the generator refuses anything else.
+🔴 For a member whose surname is shared, the generator **refuses to run** without a hand-written
+`record_clause`; that guard exists because the index counts both Browns under one name.
 
-**Step 4 — what the whole exercise actually yielded.** Twenty people in, **three chairs are seated**:
-Hogsett on `homelessness-response` (2) and `public-safety-approach` (3), both `statement`; Jesse
-Brown on `data-centers` (3), `record`. Everything else is a blank with a reason naming the
-instruments that were read and why each stops short.
+### What the whole exercise yielded: 4 seats in 2,040 rows
+
+| person | topic | value | type |
+|---|---|---|---|
+| Joe Hogsett | `homelessness-response` | 2 | statement |
+| Joe Hogsett | `public-safety-approach` | 3 | statement |
+| Jesse Brown | `data-centers` | 3 | **record** |
+| Ryan Mears | `cannabis-policy` | 3 | statement |
+
+🔴🔴 **That is the finding, not a failure of the pass**, and it is the number to quote if anyone
+asks what Indianapolis is worth. Everything else is a blank whose reason names the instruments
+that were read and says why each stops short. **An empty compass is honest; a confabulated one is
+a lie about a real person.**
+
+⚠ **The eight county row officers are mostly out of scope by office, and the reasons say so by
+office rather than uniformly** — the Assessor values property, the Recorder keeps land records,
+the Surveyor keeps survey records and regulated drains, and so on. Two exceptions worth knowing:
+the **Circuit Court Clerk administers elections**, so she genuinely holds a lever on
+`voting-rights` and `ranked-choice-voting` (blank only because no statement of her own was found),
+and the **Prosecutor has real charging discretion**, which is where the fourth seat came from.
 
 🔴🔴 **That is the finding, not a failure of the pass.** The council's instruments sit at a
 different grain from the compass ladders. The recurring reasons, each settled once and reused only
