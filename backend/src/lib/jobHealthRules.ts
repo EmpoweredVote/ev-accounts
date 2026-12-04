@@ -81,6 +81,28 @@ export interface QueueRow {
  */
 export const QUEUE_MAX_AGE_MINUTES = 9 * 24 * 60;
 
+/**
+ * One weekly run of ev-jobs-legiscan, from its ops.job_run_log row (job = 'legiscan'). The job writes to the bill
+ * tables only when a state's dataset changed, so an off-season week leaves no trace there; this row is written every
+ * run. `loaded` counts states that finished with no error, whether their sessions changed or were unchanged.
+ */
+export interface LegiscanRunRow {
+  finishedAt: Date;
+  ok: boolean;
+  /** States the run set out to load. */
+  states: number;
+  /** States that finished without an error (loaded, or every session unchanged). */
+  loaded: number;
+  failedStates: string[];
+}
+
+/**
+ * Rule (i) fires when this many runs in a row loaded no state. One failed run already reaches a person through
+ * Render's failure email; on 2026-11-22 and 2026-11-29 that email was the only signal, every state failed both weeks
+ * (LegiScan's monthly query cap was spent), and nobody saw it. A second empty week is the alarm.
+ */
+export const LEGISCAN_EMPTY_RUNS = 2;
+
 /** How many sources the last complete FEC burst window covered (see FEC_COVERAGE_MIN_SHARE). */
 export interface FecCoverageRow {
   /** Start of the burst window checked: 06:00 UTC the day before the newest burst. */
@@ -164,6 +186,8 @@ export function evaluate(input: {
   plausibility?: RunPlausibilityRow[];
   queue?: QueueRow | null;
   resendKey?: ResendKeyResult | null;
+  /** The newest ev-jobs-legiscan runs, newest first (rule (i)). */
+  legiscanRuns?: LegiscanRunRow[];
   staleOverrideMinutes?: number;
 }): Problem[] {
   const { now, staleOverrideMinutes } = input;
@@ -273,6 +297,21 @@ export function evaluate(input: {
         'and emails its admins: check the Resend API Keys page, make a new key, and set it on ev-accounts-api and ' +
         'the ev-jobs-shared group',
       since: null,
+    });
+  }
+
+  // (i) LegiScan ran but loaded no state, LEGISCAN_EMPTY_RUNS weeks in a row. An all-unchanged off-season week counts
+  // every state as loaded, so it never fires; nor does one state failing while the rest load (Render's email covers it).
+  const lr = (input.legiscanRuns ?? []).slice(0, LEGISCAN_EMPTY_RUNS);
+  if (lr.length === LEGISCAN_EMPTY_RUNS && lr.every((r) => r.loaded === 0)) {
+    const [newest] = lr;
+    const oldest = lr[lr.length - 1];
+    problems.push({
+      job: 'ev-jobs-legiscan',
+      what:
+        `the last ${lr.length} runs (${[...lr].reverse().map((r) => r.finishedAt.toISOString()).join(', ')}) loaded no state: ` +
+        `the newest failed in ${newest.failedStates.length} of ${newest.states} states; no state bills or votes are being written`,
+      since: oldest.finishedAt,
     });
   }
 

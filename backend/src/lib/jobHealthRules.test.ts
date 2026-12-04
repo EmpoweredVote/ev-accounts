@@ -272,3 +272,49 @@ describe('rule (h): the Resend key (watchlist #110)', () => {
     expect(evaluate({ ...base, resendKey: null })).toEqual([]);
   });
 });
+
+describe('rule (i): LegiScan runs that loaded no state (ops.job_run_log job=legiscan)', () => {
+  const ALL = ['AK', 'AZ', 'CA', 'CO', 'FL', 'GA', 'HI', 'ID', 'IN', 'KS', 'KY', 'MA', 'MD', 'ME', 'MI', 'MN', 'MO', 'MS',
+    'NC', 'ND', 'NV', 'OH', 'OR', 'PA', 'SC', 'SD', 'TN', 'TX', 'UT', 'VA', 'WA', 'WI'];
+  const nov22 = new Date('2026-11-22T14:20:00Z');
+  const nov29 = new Date('2026-11-29T14:20:00Z');
+  // A week where every state errored: the shape of 2026-11-22 and 2026-11-29 (LegiScan's monthly cap was spent).
+  const failed = (finishedAt: Date) => ({ finishedAt, ok: false, states: 32, loaded: 0, failedStates: ALL });
+  // An off-season week: every session unchanged, so nothing is written, and that is a success.
+  const unchanged = (finishedAt: Date) => ({ finishedAt, ok: true, states: 32, loaded: 32, failedStates: [] });
+
+  it('flags two runs in a row that loaded no state (2026-11-22 and 2026-11-29)', () => {
+    const [p, ...rest] = evaluate({ ...base, legiscanRuns: [failed(nov29), failed(nov22)] });
+    expect(rest).toEqual([]);
+    expect(p.job).toBe('ev-jobs-legiscan');
+    expect(p.what).toBe(
+      'the last 2 runs (2026-11-22T14:20:00.000Z, 2026-11-29T14:20:00.000Z) loaded no state: ' +
+        'the newest failed in 32 of 32 states; no state bills or votes are being written',
+    );
+    expect(p.since).toEqual(nov22);
+  });
+
+  it('is silent on two all-unchanged off-season weeks', () => {
+    expect(evaluate({ ...base, legiscanRuns: [unchanged(nov29), unchanged(nov22)] })).toEqual([]);
+  });
+
+  it('is silent on one empty week after a good one (Render\'s failure email covers a single run)', () => {
+    expect(evaluate({ ...base, legiscanRuns: [failed(nov29), unchanged(nov22)] })).toEqual([]);
+  });
+
+  it('is silent when one state fails two weeks running but the rest load', () => {
+    const partial = (finishedAt: Date) => ({ finishedAt, ok: false, states: 32, loaded: 31, failedStates: ['PA'] });
+    expect(evaluate({ ...base, legiscanRuns: [partial(nov29), partial(nov22)] })).toEqual([]);
+  });
+
+  it('counts a run stopped early by the query budget as empty when no state loaded', () => {
+    const stopped = (finishedAt: Date) => ({ finishedAt, ok: false, states: 32, loaded: 0, failedStates: ['AK'] });
+    expect(evaluate({ ...base, legiscanRuns: [stopped(nov29), stopped(nov22)] })[0].what).toMatch(/failed in 1 of 32 states/);
+  });
+
+  it('needs two logged runs; one, none, or no reading is silent', () => {
+    expect(evaluate({ ...base, legiscanRuns: [failed(nov29)] })).toEqual([]);
+    expect(evaluate({ ...base, legiscanRuns: [] })).toEqual([]);
+    expect(evaluate({ ...base })).toEqual([]);
+  });
+});
