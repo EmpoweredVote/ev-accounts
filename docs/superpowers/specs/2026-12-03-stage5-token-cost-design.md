@@ -112,7 +112,7 @@ Tested in the same runs:
 2. **The desk runs in the terminal, using the command that already exists.** `desk.py slim --profile … --queue …
    --next …` (added Nov 21, #1573) prints two lines: a fresh worktree, then a terminal session with five tools
    (`Bash,Read,Write,Edit,AskUserQuestion`), `--strict-mcp-config --safe-mode --disable-slash-commands`. That
-   session starts at 6,470 tokens (measured Nov 21), against 112,000–143,000 in the app. Nothing new is needed
+   session starts at 6,470 tokens (measured Nov 21; about 9,000 with the size guard, section 9), against 112,000–143,000 in the app. Nothing new is needed
    except a pointer: `desk.py start` should print the `desk.py slim` command when it detects the desktop app
    (`CLAUDE_CODE_ENTRYPOINT=claude-desktop`). (`--safe-mode` also drops the SessionStart steward hook, so the
    desk does not see branch drift at start.)
@@ -244,6 +244,12 @@ inside a sub-agent", is no longer true of the skill: it uses no MCP tool, only r
 matters only if research-stances is ever run slim; not proposed here.)
 
 ## 9. Rulings needed from Chris
+
+**Ruled 2026-12-03** (RULINGS.md "Stage 5 runs only as slim sessions"): 9.1 yes, slim is the rule, in effect once the
+two pilot faults are fixed; 9.2 the desk runs in the terminal from `desk.py slim`; 9.3 (b) and (d): warn at 150,000,
+end the turn at 200,000, wired only by `--settings` on the desk's line. That line drops `--safe-mode`, which switches
+every hook off, for `--setting-sources ''`: measured 9,000 tokens at the start with CLAUDE.md, against 6,000 with
+`--safe-mode`, and the hook fires; 9.4 approved as listed, each item its own PR; 9.5 settled (#1745).
 
 1. **Slim is the rule, not an option** (Stage 5): Sessions A, B, federal, rounds and finishes run as `leg.py`
    sessions; a desktop session never runs the Stage 5 run tools. Changes STAGE5.md's "may" (ruling 2026-11-13).
