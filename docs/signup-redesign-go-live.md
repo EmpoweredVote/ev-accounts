@@ -140,6 +140,12 @@ Status: **decided**, **deferred** (who, when), or **blocking**.
    - Not legal advice: GDPR and several US state laws that cover nonprofits (for example Colorado, Oregon) expect
      erasure on request. Immediate erasure of the readable name meets that. The privacy page should say what is erased
      and that a scrambled hold lasts 90 days.
+   - **On the Record activity is kept, with the account link cleared** (Chris, 2026-12-04). Six `listening.*` links to
+     `auth.users` use the rule "refuse" (`NO ACTION`), so today any account with such a row cannot be deleted at all.
+     They change to `ON DELETE SET NULL` and the reader shows "Deleted member". Measured: 6 people linked, 5 of them
+     staff; the vote, proposal and speaker-score tables are empty. Staff accounts cannot self-delete.
+   - **Also erased:** the WorkOS user (today's admin delete leaves it, so the email stays at WorkOS), and any plain
+     90-day rename hold of the member's PRIOR names (moved to scrambled holds).
    - **Not built.** Build is proposed as a separate step.
 3. **Staging database: use the LIVE database for launch testing.** Decided, with the note that a staging database is
    needed at some point. Few members today. This changes B1 and B2 (below). It needs Chris's explicit go in the go-live
