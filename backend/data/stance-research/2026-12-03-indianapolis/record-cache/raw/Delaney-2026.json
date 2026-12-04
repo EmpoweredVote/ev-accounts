@@ -1,0 +1,594 @@
+{
+ "fetched_at": "2026-12-04T01:49:34.858Z",
+ "url": "https://www.indy.gov/api/v1/indy_find_proposals?year=2026&councillor=Delaney",
+ "data": [
+  {
+   "error": null,
+   "code": 0,
+   "id": 19513,
+   "status": "Cancelled Business",
+   "digest": "accepting a Councilor's IC 36-1-21-5 Disclosure Form",
+   "committee_name": "Committee of the Whole",
+   "initiator": "Councilor Delaney",
+   "ordinance_number": 0,
+   "proposal_number": 144,
+   "proposal_type": "Council Resolution",
+   "action_list": [
+    {
+     "action_date": "2026-05-04",
+     "action_description": "Report Received",
+     "action_type": "Council"
+    }
+   ],
+   "document_list": [
+    {
+     "error": null,
+     "code": 0,
+     "id": 19513,
+     "name": "PROP26-144",
+     "type": 1,
+     "last_modified": "2026-05-06T12:57:08",
+     "content_type": "application/pdf",
+     "has_content": true,
+     "content_description": "PDF Document",
+     "content_link": "/api/v1/indy_proposal_document?id=19513&name=PROP26-144&type=1&content_type=application%2Fpdf"
+    },
+    {
+     "error": null,
+     "code": 0,
+     "id": 19513,
+     "name": "Exhibit A",
+     "type": 1,
+     "last_modified": "2026-04-24T15:08:15",
+     "content_type": "application/pdf",
+     "has_content": true,
+     "content_description": "PDF Document",
+     "content_link": "/api/v1/indy_proposal_document?id=19513&name=Exhibit+A&type=1&content_type=application%2Fpdf"
+    }
+   ],
+   "introduced": "2026-05-04",
+   "sponsors": "Councilor Delaney"
+  },
+  {
+   "error": null,
+   "code": 0,
+   "id": 19603,
+   "status": "Cancelled Business",
+   "digest": "appoints Kimberly Stowers to the Citizens' Police Complaint Board",
+   "committee_name": "Public Safety and Criminal Justice Committee",
+   "initiator": "Yulonda Winfield, Clerk of the Council",
+   "ordinance_number": 35,
+   "proposal_number": 247,
+   "proposal_type": "Council Resolution",
+   "action_list": [
+    {
+     "action_date": "2026-09-14",
+     "action_description": "Adopted 24-0",
+     "action_type": "Council"
+    }
+   ],
+   "document_list": [
+    {
+     "error": null,
+     "code": 0,
+     "id": 19603,
+     "name": "PROP26-247",
+     "type": 1,
+     "last_modified": "2026-09-17T09:49:09",
+     "content_type": "application/pdf",
+     "has_content": true,
+     "content_description": "PDF Document",
+     "content_link": "/api/v1/indy_proposal_document?id=19603&name=PROP26-247&type=1&content_type=application%2Fpdf"
+    }
+   ],
+   "introduced": "2026-08-10",
+   "sponsors": "Councilor Delaney\nCouncilor Robinson"
+  },
+  {
+   "error": null,
+   "code": 0,
+   "id": 19365,
+   "status": "Cancelled Business",
+   "digest": "approves an additional appropriation totaling $65,000 in the 2026 ...",
+   "committee_name": "Public Safety and Criminal Justice Committee",
+   "initiator": "Yulonda Winfield, Clerk of the Council",
+   "ordinance_number": 4,
+   "proposal_number": 10,
+   "proposal_type": "Fiscal Ordinance",
+   "action_list": [
+    {
+     "action_date": "2026-02-02",
+     "action_description": "Postponed until 3/2/2026",
+     "action_type": "Council"
+    },
+    {
+     "action_date": "2026-03-02",
+     "action_description": "Adopted 22-0",
+     "action_type": "Council"
+    }
+   ],
+   "document_list": [
+    {
+     "error": null,
+     "code": 0,
+     "id": 19365,
+     "name": "PROP26-010",
+     "type": 1,
+     "last_modified": "2026-03-04T14:20:15",
+     "content_type": "application/pdf",
+     "has_content": true,
+     "content_description": "PDF Document",
+     "content_link": "/api/v1/indy_proposal_document?id=19365&name=PROP26-010&type=1&content_type=application%2Fpdf"
+    }
+   ],
+   "introduced": "2026-01-05",
+   "sponsors": "Councilor Delaney"
+  },
+  {
+   "error": null,
+   "code": 0,
+   "id": 19490,
+   "status": "Cancelled Business",
+   "digest": "approves an additional appropriation of $4,830,000 in the 2026 Budget ...",
+   "committee_name": "Public Safety and Criminal Justice Committee",
+   "initiator": "Indianapolis Metropolitan Police Department",
+   "ordinance_number": 13,
+   "proposal_number": 135,
+   "proposal_type": "Fiscal Ordinance",
+   "action_list": [
+    {
+     "action_date": "2026-06-01",
+     "action_description": "Adopted",
+     "action_type": "Council"
+    }
+   ],
+   "document_list": [
+    {
+     "error": null,
+     "code": 0,
+     "id": 19490,
+     "name": "PROP26-135",
+     "type": 1,
+     "last_modified": "2026-06-09T07:26:13",
+     "content_type": "application/pdf",
+     "has_content": true,
+     "content_description": "PDF Document",
+     "content_link": "/api/v1/indy_proposal_document?id=19490&name=PROP26-135&type=1&content_type=application%2Fpdf"
+    }
+   ],
+   "introduced": "2026-05-04",
+   "sponsors": "Councilor Delaney\nCouncilor Robinson"
+  },
+  {
+   "error": null,
+   "code": 0,
+   "id": 19371,
+   "status": "Cancelled Business",
+   "digest": "amends the Code to add to the Firefighters' portion a new Section ...",
+   "committee_name": "Public Safety and Criminal Justice Committee",
+   "initiator": "Councilor Ali Brown",
+   "ordinance_number": 0,
+   "proposal_number": 16,
+   "proposal_type": "General Ordinance",
+   "action_list": [],
+   "document_list": [
+    {
+     "error": null,
+     "code": 0,
+     "id": 19371,
+     "name": "PROP26-016",
+     "type": 1,
+     "last_modified": "2026-01-05T09:49:09",
+     "content_type": "application/pdf",
+     "has_content": true,
+     "content_description": "PDF Document",
+     "content_link": "/api/v1/indy_proposal_document?id=19371&name=PROP26-016&type=1&content_type=application%2Fpdf"
+    }
+   ],
+   "introduced": "2026-01-05",
+   "sponsors": "Councilor Brown\nCouncilor Delaney\nCouncilor Brown"
+  },
+  {
+   "error": null,
+   "code": 0,
+   "id": 19386,
+   "status": "Cancelled Business",
+   "digest": "amends Section 261-408 of the Code pertaining to Responsible Bidding ...",
+   "committee_name": "Public Works Committee",
+   "initiator": "Councilor A. Brown",
+   "ordinance_number": 22,
+   "proposal_number": 31,
+   "proposal_type": "General Ordinance",
+   "action_list": [
+    {
+     "action_date": "2026-02-02",
+     "action_description": "Adopted 25-0",
+     "action_type": "Council"
+    }
+   ],
+   "document_list": [
+    {
+     "error": null,
+     "code": 0,
+     "id": 19386,
+     "name": "PROP26-031",
+     "type": 1,
+     "last_modified": "2026-02-04T11:38:54",
+     "content_type": "application/pdf",
+     "has_content": true,
+     "content_description": "PDF Document",
+     "content_link": "/api/v1/indy_proposal_document?id=19386&name=PROP26-031&type=1&content_type=application%2Fpdf"
+    }
+   ],
+   "introduced": "2026-01-05",
+   "sponsors": "Councilor Brown\nCouncilor Delaney\nCouncilor Boots\nCouncilor Brown\nCouncilor Evans\nCouncilor Roberts\nCouncilor Gibson\nCouncilor Osili"
+  },
+  {
+   "error": null,
+   "code": 0,
+   "id": 19670,
+   "status": "Cancelled Business",
+   "digest": "authorizes a speed limit reduction to 25 miles per hour in the Spring ...",
+   "committee_name": "Public Works Committee",
+   "initiator": "Department of Public Works",
+   "ordinance_number": 74,
+   "proposal_number": 314,
+   "proposal_type": "General Ordinance",
+   "action_list": [
+    {
+     "action_date": "2026-11-02",
+     "action_description": "Adopted 24-0",
+     "action_type": "Council"
+    }
+   ],
+   "document_list": [
+    {
+     "error": null,
+     "code": 0,
+     "id": 19670,
+     "name": "PROP26-314",
+     "type": 1,
+     "last_modified": "2026-10-05T07:57:37",
+     "content_type": "application/pdf",
+     "has_content": true,
+     "content_description": "PDF Document",
+     "content_link": "/api/v1/indy_proposal_document?id=19670&name=PROP26-314&type=1&content_type=application%2Fpdf"
+    }
+   ],
+   "introduced": "2026-10-05",
+   "sponsors": "Councilor Delaney"
+  },
+  {
+   "error": null,
+   "code": 0,
+   "id": 19723,
+   "status": "Final Adoption",
+   "digest": "authorizes a speed limit reduction to 25 miles per hour in the area ...",
+   "committee_name": "Public Works Committee",
+   "initiator": "Department of Public Works",
+   "ordinance_number": 0,
+   "proposal_number": 367,
+   "proposal_type": "General Ordinance",
+   "action_list": [],
+   "document_list": [
+    {
+     "error": null,
+     "code": 0,
+     "id": 19723,
+     "name": "PROP26-367",
+     "type": 1,
+     "last_modified": "2026-10-27T16:14:29",
+     "content_type": "application/pdf",
+     "has_content": true,
+     "content_description": "PDF Document",
+     "content_link": "/api/v1/indy_proposal_document?id=19723&name=PROP26-367&type=1&content_type=application%2Fpdf"
+    }
+   ],
+   "introduced": "2026-11-02",
+   "sponsors": "Councilor Delaney"
+  },
+  {
+   "error": null,
+   "code": 0,
+   "id": 19727,
+   "status": "Cancelled Business",
+   "digest": "creates a new Division 8 of Chapter 279 of the Revised Code of the ...",
+   "committee_name": "Rules and Public Policy Committee",
+   "initiator": "Councilors John Barth and Jesse Brown",
+   "ordinance_number": 0,
+   "proposal_number": 371,
+   "proposal_type": "General Ordinance",
+   "action_list": [],
+   "document_list": [
+    {
+     "error": null,
+     "code": 0,
+     "id": 19727,
+     "name": "PROP26-371",
+     "type": 1,
+     "last_modified": "2026-10-27T10:09:00",
+     "content_type": "application/pdf",
+     "has_content": false,
+     "content_description": "PDF Document",
+     "content_link": "/api/v1/indy_proposal_document?id=19727&name=PROP26-371&type=1&content_type=application%2Fpdf"
+    }
+   ],
+   "introduced": "2026-11-02",
+   "sponsors": "Councilor Delaney\nCouncilor Barth\nCouncilor Brown"
+  },
+  {
+   "error": null,
+   "code": 0,
+   "id": 19341,
+   "status": "Cancelled Business",
+   "digest": "authorizes a speed limit reduction to 25 mph within the Sherwood ...",
+   "committee_name": "Public Works Committee",
+   "initiator": "Department of Public Works",
+   "ordinance_number": 20,
+   "proposal_number": 395,
+   "proposal_type": "General Ordinance",
+   "action_list": [
+    {
+     "action_date": "2026-01-05",
+     "action_description": "Adopted 25-0",
+     "action_type": "Council"
+    }
+   ],
+   "document_list": [
+    {
+     "error": null,
+     "code": 0,
+     "id": 19341,
+     "name": "PROP25-395",
+     "type": 1,
+     "last_modified": "2025-11-26T07:54:48",
+     "content_type": "application/pdf",
+     "has_content": true,
+     "content_description": "PDF Document",
+     "content_link": "/api/v1/indy_proposal_document?id=19341&name=PROP25-395&type=1&content_type=application%2Fpdf"
+    }
+   ],
+   "introduced": "2025-12-01",
+   "sponsors": "Councilor Delaney"
+  },
+  {
+   "error": null,
+   "code": 0,
+   "id": 19390,
+   "status": "Cancelled Business",
+   "digest": "determines the need for the Marion County Election Board to lease ...",
+   "committee_name": "Administration and Finance Committee",
+   "initiator": "Marion County Election Board",
+   "ordinance_number": 5,
+   "proposal_number": 35,
+   "proposal_type": "General Resolution",
+   "action_list": [
+    {
+     "action_date": "2026-03-02",
+     "action_description": "Adopted 22-0",
+     "action_type": "Council"
+    }
+   ],
+   "document_list": [
+    {
+     "error": null,
+     "code": 0,
+     "id": 19390,
+     "name": "PROP26-035",
+     "type": 1,
+     "last_modified": "2026-03-04T14:22:28",
+     "content_type": "application/pdf",
+     "has_content": true,
+     "content_description": "PDF Document",
+     "content_link": "/api/v1/indy_proposal_document?id=19390&name=PROP26-035&type=1&content_type=application%2Fpdf"
+    }
+   ],
+   "introduced": "2026-02-02",
+   "sponsors": "Councilor Delaney\nCouncilor Jones"
+  },
+  {
+   "error": null,
+   "code": 0,
+   "id": 19384,
+   "status": "Cancelled Business",
+   "digest": "recognizes Greg Stowers, Jr. for his outstanding service, leadership ...",
+   "committee_name": "Committee of the Whole",
+   "initiator": "Councilor Rena Allen",
+   "ordinance_number": 1,
+   "proposal_number": 17,
+   "proposal_type": "Special Resolution",
+   "action_list": [
+    {
+     "action_date": "2026-01-05",
+     "action_description": "Adopted VV",
+     "action_type": "Council"
+    }
+   ],
+   "document_list": [
+    {
+     "error": null,
+     "code": 0,
+     "id": 19384,
+     "name": "PROP26-017",
+     "type": 1,
+     "last_modified": "2026-01-05T09:50:56",
+     "content_type": "application/pdf",
+     "has_content": true,
+     "content_description": "PDF Document",
+     "content_link": "/api/v1/indy_proposal_document?id=19384&name=PROP26-017&type=1&content_type=application%2Fpdf"
+    }
+   ],
+   "introduced": "2026-01-05",
+   "sponsors": "Councilor Brown\nCouncilor Nielsen\nCouncilor Delaney\nCouncilor Mowery\nCouncilor Wells\nCouncilor Perkins\nCouncilor Boots\nCouncilor Cahill\nCouncilor Mascari\nCouncilor Bain\nCouncilor Barth\nCouncilor Evans\nCouncilor McCormick\nCouncilor Graves\nCouncilor Jones\nCouncilor Robinson\nCouncilor Dilk\nCouncilor Lewis\nCouncilor Roberts\nCouncilor Annee\nCouncilor Allen\nCouncilor Gibson\nCouncilor Osili"
+  },
+  {
+   "error": null,
+   "code": 0,
+   "id": 19372,
+   "status": "Cancelled Business",
+   "digest": "recognizes Don Colvin for over 35 years of service to the City of ...",
+   "committee_name": "Committee of the Whole",
+   "initiator": "Councilor Boots",
+   "ordinance_number": 3,
+   "proposal_number": 29,
+   "proposal_type": "Special Resolution",
+   "action_list": [
+    {
+     "action_date": "2026-01-05",
+     "action_description": "Adopted UVV",
+     "action_type": "Council"
+    }
+   ],
+   "document_list": [
+    {
+     "error": null,
+     "code": 0,
+     "id": 19372,
+     "name": "PROP26-029",
+     "type": 1,
+     "last_modified": "2026-01-05T09:53:48",
+     "content_type": "application/pdf",
+     "has_content": true,
+     "content_description": "PDF Document",
+     "content_link": "/api/v1/indy_proposal_document?id=19372&name=PROP26-029&type=1&content_type=application%2Fpdf"
+    }
+   ],
+   "introduced": "2026-01-05",
+   "sponsors": "Councilor Delaney\nCouncilor Wells\nCouncilor Boots\nCouncilor Mascari\nCouncilor Bain\nCouncilor Brown\nCouncilor Evans\nCouncilor McCormick\nCouncilor Dilk\nCouncilor Roberts\nCouncilor Annee\nCouncilor Osili"
+  },
+  {
+   "error": null,
+   "code": 0,
+   "id": 19413,
+   "status": "Cancelled Business",
+   "digest": "recognizes 40 years of dedicated service by Indianapolis Fire ...",
+   "committee_name": "Committee of the Whole",
+   "initiator": "Councilor Wells",
+   "ordinance_number": 5,
+   "proposal_number": 58,
+   "proposal_type": "Special Resolution",
+   "action_list": [
+    {
+     "action_date": "2026-03-02",
+     "action_description": "Adopted UVV",
+     "action_type": "Council"
+    }
+   ],
+   "document_list": [
+    {
+     "error": null,
+     "code": 0,
+     "id": 19413,
+     "name": "PROP26-058",
+     "type": 1,
+     "last_modified": "2026-03-04T14:22:19",
+     "content_type": "application/pdf",
+     "has_content": true,
+     "content_description": "PDF Document",
+     "content_link": "/api/v1/indy_proposal_document?id=19413&name=PROP26-058&type=1&content_type=application%2Fpdf"
+    }
+   ],
+   "introduced": "2026-02-02",
+   "sponsors": "Councilor Brown\nCouncilor Nielsen\nCouncilor Delaney\nCouncilor Mowery\nCouncilor Wells\nCouncilor Perkins\nCouncilor Boots\nCouncilor Cahill\nCouncilor Mascari\nCouncilor Bain\nCouncilor Barth\nCouncilor Brown\nCouncilor Evans\nCouncilor Robinson\nCouncilor Dilk\nCouncilor Hart\nCouncilor Roberts\nCouncilor Annee\nCouncilor Allen\nCouncilor Gibson\nCouncilor Osili"
+  },
+  {
+   "error": null,
+   "code": 0,
+   "id": 19496,
+   "status": "Cancelled Business",
+   "digest": "condemns all forms of political violence and reaffirms the Council's ...",
+   "committee_name": "Committee of the Whole",
+   "initiator": "Councilor Roberts",
+   "ordinance_number": 9,
+   "proposal_number": 141,
+   "proposal_type": "Special Resolution",
+   "action_list": [
+    {
+     "action_date": "2026-05-04",
+     "action_description": "Adopted",
+     "action_type": "Council"
+    }
+   ],
+   "document_list": [
+    {
+     "error": null,
+     "code": 0,
+     "id": 19496,
+     "name": "PROP26-141",
+     "type": 1,
+     "last_modified": "2026-05-06T15:43:29",
+     "content_type": "application/pdf",
+     "has_content": true,
+     "content_description": "PDF Document",
+     "content_link": "/api/v1/indy_proposal_document?id=19496&name=PROP26-141&type=1&content_type=application%2Fpdf"
+    }
+   ],
+   "introduced": "2026-05-04",
+   "sponsors": "Councilor Brown\nCouncilor Nielsen\nCouncilor Delaney\nCouncilor Mowery\nCouncilor Perkins\nCouncilor Boots\nCouncilor Cahill\nCouncilor Mascari\nCouncilor Bain\nCouncilor Barth\nCouncilor Evans\nCouncilor McCormick\nCouncilor Graves\nCouncilor Jones\nCouncilor Robinson\nCouncilor Dilk\nCouncilor Hart\nCouncilor Lewis\nCouncilor Roberts\nCouncilor Annee\nCouncilor Allen\nCouncilor Gibson\nCouncilor Osili"
+  },
+  {
+   "error": null,
+   "code": 0,
+   "id": 19728,
+   "status": "Cancelled Business",
+   "digest": "honors and expresses gratitude to the first responders and volunteers ...",
+   "committee_name": "Committee of the Whole",
+   "initiator": "Councilor John Barth",
+   "ordinance_number": 15,
+   "proposal_number": 372,
+   "proposal_type": "Special Resolution",
+   "action_list": [
+    {
+     "action_date": "2026-11-02",
+     "action_description": "Adopted 24-0",
+     "action_type": "Council"
+    }
+   ],
+   "document_list": [
+    {
+     "error": null,
+     "code": 0,
+     "id": 19728,
+     "name": "PROP26-372",
+     "type": 1,
+     "last_modified": "2026-10-27T16:26:31",
+     "content_type": "application/pdf",
+     "has_content": true,
+     "content_description": "PDF Document",
+     "content_link": "/api/v1/indy_proposal_document?id=19728&name=PROP26-372&type=1&content_type=application%2Fpdf"
+    }
+   ],
+   "introduced": "2026-11-02",
+   "sponsors": "Councilor Delaney\nCouncilor Boots\nCouncilor Barth"
+  },
+  {
+   "error": null,
+   "code": 0,
+   "id": 19758,
+   "status": "Special Resolution",
+   "digest": "regards effluent discharge from the City of Lebanon LEAP Innovation ...",
+   "committee_name": "Committee of the Whole",
+   "initiator": "Councilors Boots and Evans",
+   "ordinance_number": 0,
+   "proposal_number": 402,
+   "proposal_type": "Special Resolution",
+   "action_list": [],
+   "document_list": [
+    {
+     "error": null,
+     "code": 0,
+     "id": 19758,
+     "name": "PROP26-402",
+     "type": 1,
+     "last_modified": "2026-12-01T12:27:23",
+     "content_type": "application/pdf",
+     "has_content": false,
+     "content_description": "PDF Document",
+     "content_link": "/api/v1/indy_proposal_document?id=19758&name=PROP26-402&type=1&content_type=application%2Fpdf"
+    }
+   ],
+   "introduced": "2026-12-07",
+   "sponsors": "Councilor Nielsen\nCouncilor Delaney\nCouncilor Boots\nCouncilor Mascari\nCouncilor Barth\nCouncilor Brown\nCouncilor Evans\nCouncilor Lewis\nCouncilor Mulholland"
+  }
+ ]
+}

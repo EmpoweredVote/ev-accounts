@@ -1,0 +1,76 @@
+{
+ "fetched_at": "2026-12-04T01:52:32.882Z",
+ "url": "https://www.indy.gov/api/v1/indy_find_proposals?year=2024&councillor=Dilk",
+ "data": [
+  {
+   "error": null,
+   "code": 0,
+   "id": 18601,
+   "status": "Cancelled Business",
+   "digest": "authorizes a speed limit reduction to 25 miles per hour in the Sherman ...",
+   "committee_name": "Public Works Committee",
+   "initiator": "Department of Public Works",
+   "ordinance_number": 6,
+   "proposal_number": 74,
+   "proposal_type": "General Ordinance",
+   "action_list": [
+    {
+     "action_date": "2024-04-01",
+     "action_description": "Adopted 24-0",
+     "action_type": "Council"
+    }
+   ],
+   "document_list": [
+    {
+     "error": null,
+     "code": 0,
+     "id": 18601,
+     "name": "PROP24-074",
+     "type": 1,
+     "last_modified": "2024-04-03T14:48:49",
+     "content_type": "application/pdf",
+     "has_content": true,
+     "content_description": "PDF Document",
+     "content_link": "/api/v1/indy_proposal_document?id=18601&name=PROP24-074&type=1&content_type=application%2Fpdf"
+    }
+   ],
+   "introduced": "2024-03-04",
+   "sponsors": "Councilor Dilk"
+  },
+  {
+   "error": null,
+   "code": 0,
+   "id": 18815,
+   "status": "Cancelled Business",
+   "digest": "forms a committee to investigate allegations against the Mayor's ...",
+   "committee_name": "Rules and Public Policy Committee",
+   "initiator": "Councilor Mowery",
+   "ordinance_number": 0,
+   "proposal_number": 288,
+   "proposal_type": "General Resolution",
+   "action_list": [
+    {
+     "action_date": "2024-09-09",
+     "action_description": "Withdrawn",
+     "action_type": "Council"
+    }
+   ],
+   "document_list": [
+    {
+     "error": null,
+     "code": 0,
+     "id": 18815,
+     "name": "PROP24-288",
+     "type": 1,
+     "last_modified": "2024-08-13T09:04:13",
+     "content_type": "application/pdf",
+     "has_content": true,
+     "content_description": "PDF Document",
+     "content_link": "/api/v1/indy_proposal_document?id=18815&name=PROP24-288&type=1&content_type=application%2Fpdf"
+    }
+   ],
+   "introduced": "2024-08-12",
+   "sponsors": "Councilor Mowery\nCouncilor Cahill\nCouncilor Bain\nCouncilor Dilk\nCouncilor Hart\nCouncilor Annee"
+  }
+ ]
+}

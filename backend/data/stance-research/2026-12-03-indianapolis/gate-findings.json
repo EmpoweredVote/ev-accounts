@@ -2,32 +2,32 @@
   "findings": [
     {
       "full_name": "Joe Hogsett",
-      "topic_key": "homelessness",
-      "check_id": "record-no-instrument",
-      "severity": "high",
-      "what": "record evidence must name the bill, act, ordinance or recorded vote"
-    },
-    {
-      "full_name": "Joe Hogsett",
       "topic_key": "homelessness-response",
-      "check_id": "record-no-instrument",
-      "severity": "high",
-      "what": "record evidence must name the bill, act, ordinance or recorded vote"
+      "check_id": "statement-needs-review",
+      "severity": "medium",
+      "what": "statement evidence (the person's own words) goes to human review"
     },
     {
       "full_name": "Joe Hogsett",
       "topic_key": "public-safety-approach",
-      "check_id": "record-no-instrument",
-      "severity": "high",
-      "what": "record evidence must name the bill, act, ordinance or recorded vote"
+      "check_id": "statement-needs-review",
+      "severity": "medium",
+      "what": "statement evidence (the person's own words) goes to human review"
+    },
+    {
+      "full_name": "Ryan Mears",
+      "topic_key": "cannabis-policy",
+      "check_id": "statement-needs-review",
+      "severity": "medium",
+      "what": "statement evidence (the person's own words) goes to human review"
     }
   ],
   "summary": {
-    "rows": 60,
-    "high": 3,
-    "medium": 0,
+    "rows": 2040,
+    "high": 0,
+    "medium": 3,
     "by_check": {
-      "record-no-instrument": 3
+      "statement-needs-review": 3
     }
   }
 }

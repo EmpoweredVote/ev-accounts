@@ -193,6 +193,13 @@ const INSTRUMENT_IDENTIFIER_PATTERNS: RegExp[] = [
   // (official heading); canonicalizeInstrumentId folds all three to "sr838". Case-sensitive: "Sr." never matches.
   /\bSR\s?\d+\b/,
   /\bSenate Resolution \d{1,4}\b/,
+  // Indianapolis numbers its council legislation by PROPOSAL (2026-12-03, Indianapolis municipal slice).
+  // The council's public API keys everything on proposal_number + year, and the filed PDF heads itself
+  // "PROPOSAL NO. 30, 2026" in capitals while a coder writes "Proposal No. 30, 2026" — canonicalizeInstrumentId
+  // folds both to "proposalno302026". An ordinance or resolution number is assigned only on passage, so a
+  // sponsorship cited on a FAILED proposal (what C37 calls the bill as filed) has no other identifier.
+  // The year is required: a bare "Proposal No. 30" is an agenda line or an RFP response as often as an instrument.
+  /\bProposal No\.\s?\d{1,4}[,\s(]+20\d{2}\b/i,
   /\bChapter\s?\d+\b/,
   /\bResolution No\.?\s?\d+\b/,
   /\bOrdinance No\.?\s?\d+\b/,
