@@ -98,7 +98,7 @@ Tested in the same runs:
 | Idea from the brief | Already in the repo | Gap |
 |---|---|---|
 | 1. Cheap helpers fetch, code checks, Opus judges | Search waves on Sonnet with a fetch cap (`wave.py`, search briefs); bill-text fill on Sonnet; `check_fill_quotes.py` and `verify-stance-research.ts` check quotes against fetched page bytes; chair coding on Opus `stage5-coder` waves | None for fetching. Coders are now the second cost (section 6.4). |
-| 2. Automatic fresh sessions | `leg.py` (slim leg, hand-over file `CONTINUE-<leg>-<n>.md` past 100,000 tokens, chained automatically), `desk.py start/close`, `session_card.py`, `wave.py` | Not used since Nov 21. No leg for federal, re-code rounds, finishes or tool fixes. The desk runs in the desktop app. |
+| 2. Automatic fresh sessions | `leg.py` (slim leg, hand-over file `CONTINUE-<leg>-<n>.md` past 100,000 tokens, chained automatically), `desk.py start/close/slim` (`slim` prints the commands for a terminal desk that starts at 6,470 tokens), `session_card.py`, `wave.py` | Not used since Nov 21. No leg for federal, re-code rounds, finishes or tool fixes. The desk runs in the desktop app, although `desk.py slim` (Nov 21, #1573) already prints the terminal command. |
 | 3. Fewer turns | `run_setup.py`/`run_state.py` with `--until`/`--status` and a short REPORT at each stop; `run_recipe.py`; the bill brief | Inline inspection still 37% of main-session calls (section 3). |
 | 4. Read long documents once | The bill table (Sonnet reads each bill once, Opus settles flags from it); `bill_table.py brief`; state roll-call readers in `stateRollCallEvidence.ts` | Bill-text reads are 2% of main-session calls. Small. |
 
@@ -109,10 +109,13 @@ Tested in the same runs:
 1. **One way in.** The run card's first section becomes "Start here: `desk.py start`" (gun-policy) or
    `leg.py A|B` (any topic), with the rule that a desktop or default-terminal session never runs `run_setup.py`,
    `run_state.py` or `run_recipe.py` itself. Proposed text in section 8.
-2. **The desk runs in the terminal with four tools**:
-   `cl --strict-mcp-config --disable-slash-commands --tools Bash,Read,Write,Edit` (20,000 tokens at the start,
-   against 112,000–143,000 in the app). It keeps CLAUDE.md and the SessionStart steward hook. `desk.py start`
-   prints this command line when it detects the desktop app (`CLAUDE_CODE_ENTRYPOINT=claude-desktop`).
+2. **The desk runs in the terminal, using the command that already exists.** `desk.py slim --profile … --queue …
+   --next …` (added Nov 21, #1573) prints two lines: a fresh worktree, then a terminal session with five tools
+   (`Bash,Read,Write,Edit,AskUserQuestion`), `--strict-mcp-config --safe-mode --disable-slash-commands`. That
+   session starts at 6,470 tokens (measured Nov 21; about 9,000 with the size guard, section 9), against 112,000–143,000 in the app. Nothing new is needed
+   except a pointer: `desk.py start` should print the `desk.py slim` command when it detects the desktop app
+   (`CLAUDE_CODE_ENTRYPOINT=claude-desktop`). (`--safe-mode` also drops the SessionStart steward hook, so the
+   desk does not see branch drift at start.)
 3. **A general slim job for work that is not leg A or B.** `leg.py job --card <file> --profile … --unit
    federal|xx` runs any card through the same chain (the same slim rules, cap, hand-over and STOP lines). Cards to
    write: federal set-up and run (`run_setup --unit federal`, `run_state --unit federal`), a re-code round
@@ -223,8 +226,8 @@ Maine's desktop rate.**
 > ## Start here
 >
 > Run Stage 5 only as slim sessions. Gun-policy: `python3 -I scripts/stage5/desk.py start --profile $P --queue
-> <queue>` from a terminal desk started with `cl --strict-mcp-config --disable-slash-commands --tools
-> Bash,Read,Write,Edit`. Any topic: `python3 -I scripts/stage5/leg.py A|B --profile $P --state xx --state-name
+> <queue>` from a terminal desk: run the two lines `desk.py slim --profile $P --queue <queue> --next <NEXT.md>`
+> prints. Any topic: `python3 -I scripts/stage5/leg.py A|B --profile $P --state xx --state-name
 > <Name>`. Federal, re-code rounds and finishes: `leg.py job --card <card>`. 🔴 A desktop-app session never runs
 > `run_setup.py`, `run_state.py` or `run_recipe.py` itself: one step there costs about three slim steps (Maine
 > set-up 30,400 units a step; slim legs about 11,000).
@@ -242,16 +245,23 @@ matters only if research-stances is ever run slim; not proposed here.)
 
 ## 9. Rulings needed from Chris
 
+**Ruled 2026-12-03** (RULINGS.md "Stage 5 runs only as slim sessions"): 9.1 yes, slim is the rule, in effect once the
+two pilot faults are fixed; 9.2 the desk runs in the terminal from `desk.py slim`; 9.3 (b) and (d): warn at 150,000,
+end the turn at 200,000, wired only by `--settings` on the desk's line. That line drops `--safe-mode`, which switches
+every hook off, for `--setting-sources ''`: measured 9,000 tokens at the start with CLAUDE.md, against 6,000 with
+`--safe-mode`, and the hook fires; 9.4 approved as listed, each item its own PR; 9.5 settled (#1745).
+
 1. **Slim is the rule, not an option** (Stage 5): Sessions A, B, federal, rounds and finishes run as `leg.py`
    sessions; a desktop session never runs the Stage 5 run tools. Changes STAGE5.md's "may" (ruling 2026-11-13).
-2. **The desk runs in the terminal** with the four-tool command line in 6.1(2). The app stays fine for tool-fix
+2. **The desk runs in the terminal**, started from the lines `desk.py slim` prints (6.1(2)). The app stays fine for tool-fix
    and review sessions.
 3. **Size guard:** (a) warn only, or (b) warn at 150,000 and end the turn at 200,000; and (c) every session in this
    repo (`.claude/settings.json`) or (d) only the desk (`--settings` on its command line).
 4. **Build list, in order:** the two slim-path faults from the pilot (a leg's own state branch; `close_state.py` reading `leg-A.json`); `leg.py job` and its three cards; the desk start-up check for the topic's lists; the
    three `run_state.py` read commands; then re-measure with `session_cost.py` over the next two states.
-5. **Minnesota (voting-rights):** leg A is done (branch `feat/stage5-voting-rights-mn`, not pushed). Run leg B as
-   the first state under the slim rule, or release the lease (`state:mn`, held until 2026-12-04 22:16 UTC).
+5. **Minnesota (voting-rights):** settled. Leg B ran as the first state under the slim rule, 202 outcomes were
+   written and 86 approved, and the lease is released (PR #1745). The close-out's 22.60M units (111,309 a person)
+   overstate the main-session share: the desk session counted there also wrote this spec.
 
 ## 10. Files in this PR
 
