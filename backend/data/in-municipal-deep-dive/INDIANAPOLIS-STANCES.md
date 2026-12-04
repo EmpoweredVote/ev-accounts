@@ -100,6 +100,68 @@ never read "Adopted" with no numbers as a contested vote.
 
 ---
 
+## 🔴🔴 Measured 2026-12-03 over the whole corpus: most "sponsorship" is not a position
+
+The index is built (`backend/scripts/indy-council-record.mjs`, cache in the batch's
+`record-cache/`). Over **1,194 distinct proposals, 2024–2026**, sponsorship splits like this:
+
+| class | count | can it seat a chair? |
+|---|---|---|
+| `administrative-rezoning` | **414** | 🔴 **No.** |
+| `initiated-ceremonial` | 56 | 🔴 No. |
+| `co-sponsored` | ~600 | ⚠ Weak on its own. |
+| `initiated-substantive` | ~34 | 🟢 Yes — this is what C37 is about. |
+| `contested-vote` (clears C46) | **22** | 🟢 Yes. |
+
+Three findings behind that table, each of which would have produced confabulated stances:
+
+- 🔴🔴 **A solo-sponsored `Rezoning Ordinance` initiated by the Metropolitan Development
+  Commission is district housekeeping, not a position.** The district's councillor is attached to
+  every parcel in their district **as a matter of procedure**. This is the whole reason Maggie
+  Lewis shows 433 "sponsorships" (290 of them rezonings) and Vop Osili 245 (123 rezonings).
+  Reading those as a housing or land-use stance would invent a position nobody took.
+- 🔴 **Most councillor-initiated proposals are courtesy resolutions** — "recognizes March as
+  Women's History Month", "congratulates the Bears Girls Basketball Team". 56 of the 90
+  councillor-initiated items. A courtesy resolution is not a chair on any compass topic.
+- 🔴 **Every Fiscal Ordinance carries the same four-name finance block**
+  (`Nielsen · Boots · Lewis · Osili`), by committee role, not by choice. A name in that block is
+  not evidence that the member holds the position.
+
+▶ **So the usable record evidence is 0 to 11 items per member**, and six members have **none**:
+Nick Roberts, Shaila Mulholland, Jaclyn Fries, Josh Masquelier, Paul Annee, Michael Dilk. For
+them the record is closed — a blank with that reason is finished research, not a gap, and the
+only other route is their own words (the indy.gov biographies).
+
+The index carries `evidence_class` per row, so research reads the classified list, never the raw
+sponsor count. 🔴 **Never quote a member's raw proposal total as a measure of their record.**
+
+## 🔴🔴 Two Browns sat at once — the API cannot tell them apart
+
+The doc previously read as though Ali Brown had already left. She had not: **Ali Brown sat as
+Councilor, District 10 until 2026-09-10**, alongside **Jesse Brown (District 13)**, so they
+overlap across the whole 2024–2026 window. `sponsors` carries only the surname, and one real
+proposal's sponsor block is literally `"Councilor Brown\nCouncilor Delaney\nCouncilor Brown"`.
+
+Two disambiguators, in order of cost:
+
+1. 🟢 **`initiator` carries the FULL name** — `"Councilor Ali Brown"`, `"Councilor J. Brown"`. Free,
+   already in the search response, and it settles every proposal a Brown *initiated* — which is
+   the only Brown sponsorship that is strong evidence anyway.
+2. The **PDF cover sheet** names the sponsor with an initial (`SPONSOR: Councilor A. Brown`) and
+   the initiator in full (`Initiated by: Councilor Ali Brown`). Needed only for co-sponsorships.
+
+🔴 The index labels every Brown row `initiator-confirmed`, `shared-surname-other-initiator` or
+`shared-surname-unresolved`. **It never guesses.** Jesse Brown's run must resolve his unresolved
+rows from the PDFs before any of them is cited.
+
+⚠ The PDF cover sheet is the bill **as filed** and can name **fewer sponsors than the API**, which
+carries co-sponsors added later. C37 is about the bill as filed, so the PDF wins.
+
+⚠ Also measured: the predecessor in District 11 was **Crista Lee Wells** (left 2026-10-31) and in
+District 10 **Ali Brown**; neither surname collides with a sitting member other than Brown.
+
+---
+
 ## The plan to finish
 
 The scope, re-measured from the bundle (never from a `compass_topic_roles` count):
@@ -112,13 +174,23 @@ Operator decisions already taken, 2026-12-03:
   quote rules cannot be read, and the skill says to stop rather than use remembered ones. Every
   quote field stays blank.
 
-**Step 1 — build a sponsorship index, once.** For each of the 26 council members and the Mayor,
-call `indy_find_proposals?year=YYYY&councillor=<last name>` for each year of their tenure, and
-cache the JSON under the batch directory. One pass, then research reads the cache. This is the
-whole unblock; do it before touching a single topic.
+**Step 1 — build a sponsorship index, once. ✅ DONE 2026-12-03.**
+```bash
+node backend/scripts/indy-council-record.mjs --self-test     # tally parser, 15 cases
+node backend/scripts/indy-council-record.mjs \
+  --roster backend/data/stance-research/2026-12-03-indianapolis/record-cache/roster.json \
+  --out    backend/data/stance-research/2026-12-03-indianapolis/record-cache \
+  --years  2024,2025,2026            # add --from-cache to re-classify without re-fetching
+```
+78 API calls, 1,801 sponsor rows, 1,194 distinct proposals, cached under `record-cache/raw/` with
+the classified result in `record-cache/sponsorship-index.json`. Research reads that file.
+- 🔴 `year` is **required**. Omitting it returns **zero rows under a clean HTTP 200**.
+- The script runs three positive controls before it indexes anything (a surname nobody holds must
+  return 0 rows; two real surnames must return different id sets; every row must name the queried
+  surname) and exits 1 if any fails. The tally parser has its own 15-case self-test, watched
+  failing on a tamper before it was trusted.
 - ⚠ Match on the DB's `last_name`, and check the hit: `sponsors` is free text
-  (`"Councilor Nielsen"`), and **Jeffrey and Helen Marchal share a surname**, as do the two Browns
-  (Jesse Brown sits; Ali Brown does not any more). Assert the person, not the string.
+  (`"Councilor Nielsen"`). See the two-Browns section above — the index labels, never guesses.
 
 **Step 2 — re-research the three rejected Hogsett rows first.** They are the proof the unblock
 works. `public-safety-approach`, `homelessness`, `homelessness-response`. The mayor's instrument
