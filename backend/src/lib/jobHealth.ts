@@ -34,9 +34,11 @@ import { BURST_WINDOW_START_SQL } from './fecBurstResume.js';
 import { probeResendKey } from './resendKeyCheck.js';
 import {
   evaluate,
+  LEGISCAN_EMPTY_RUNS,
   formatProblemLine,
   type FecCoverageRow,
   type HttpRow,
+  type LegiscanRunRow,
   type PgCronRow,
   type Problem,
   type ProofRow,
@@ -51,10 +53,8 @@ const DAYS = 24 * HOURS;
 /**
  * Render cron jobs and the durable write that proves each one ran.
  *
- * Deliberately NOT here — Render's own failure email is their only watcher:
+ * Deliberately NOT here — Render's own failure email is its only watcher:
  *  - ev-jobs-trivia-election-detection: writes nothing on a day with zero races.
- *  - ev-jobs-legiscan: writes only when a state's dataset changed; out of session that
- *    can be weeks, so a staleness rule would cry wolf.
  */
 const RENDER_PROOFS: Array<{ job: string; maxAgeMinutes: number; sql: string }> = [
   {
@@ -100,6 +100,13 @@ const RENDER_PROOFS: Array<{ job: string; maxAgeMinutes: number; sql: string }> 
     job: 'ev-jobs-leadership-drift',
     maxAgeMinutes: 8 * DAYS,
     sql: `SELECT max(finished_at) AS newest FROM ops.job_run_log WHERE job = 'leadership-drift'`,
+  },
+  {
+    // The bill tables change only when a state's dataset changed, so each scheduled run logs a row instead (rule (i)
+    // reads the same rows). Weekly, Sundays 14:00 UTC: 9 days is one missed run plus two days.
+    job: 'ev-jobs-legiscan',
+    maxAgeMinutes: 9 * DAYS,
+    sql: `SELECT max(finished_at) AS newest FROM ops.job_run_log WHERE job = 'legiscan'`,
   },
   {
     job: 'ev-jobs-la-county-netfile',
@@ -219,10 +226,24 @@ export async function runJobHealthCheck(): Promise<JobHealthResult> {
   ).rows[0];
   const queue: QueueRow = { count: queueRow?.count ?? 0, oldestQueuedAt: queueRow?.oldest_queued_at ?? null };
 
+  // Rule (i): the newest ev-jobs-legiscan runs, through the (job, finished_at) index.
+  const legiscanRuns: LegiscanRunRow[] = (
+    await pool.query<{ finished_at: Date; ok: boolean; metrics: Record<string, unknown> }>(
+      `SELECT finished_at, ok, metrics FROM ops.job_run_log WHERE job = 'legiscan'
+       ORDER BY finished_at DESC LIMIT ${LEGISCAN_EMPTY_RUNS}`,
+    )
+  ).rows.map((r) => ({
+    finishedAt: r.finished_at,
+    ok: r.ok,
+    states: Number(r.metrics.states ?? 0),
+    loaded: Number(r.metrics.loaded ?? 0),
+    failedStates: Array.isArray(r.metrics.failed_states) ? (r.metrics.failed_states as string[]) : [],
+  }));
+
   const resendKey = await probeResendKey();
   if (resendKey.state === 'unknown') console.warn(`[job-health] could not tell whether Resend accepts the key: ${resendKey.detail}`);
 
-  const problems = evaluate({ now, pgCron, proofs, http, stranded, fecCoverage, plausibility, queue, resendKey, staleOverrideMinutes });
+  const problems = evaluate({ now, pgCron, proofs, http, stranded, fecCoverage, plausibility, queue, resendKey, legiscanRuns, staleOverrideMinutes });
   const lines = problems.map((p) => formatProblemLine(p, now));
   console.info(
     `[job-health] checked ${pgCron.length} pg_cron jobs, ${proofs.length} Render proofs` +

@@ -472,6 +472,15 @@ jobs:
         env:
           BASE_REF: ${{ github.event_name == 'pull_request' && format('origin/{0}', github.base_ref) || '' }}
 
+      # --- undated office terms -------------------------------------------------------------------
+      # Most seated officeholders have no term_start, so `term_start <= <date>` silently drops them.
+      # Self-test first (plants good and bad lines), then the whole-repo scan. Dependency-free.
+      - name: term_start filter drops undated terms
+        if: ${{ !cancelled() }}
+        run: |
+          node backend/scripts/check-term-start-filter.mjs --selftest
+          node backend/scripts/check-term-start-filter.mjs
+
       # --- postgis spatial_ref_sys guard (ev-cto decision 0006) ------------------------------------
       # PostGIS sits in `public`, which we cannot change (the extension is owned by supabase_admin), so
       # `anon` holds an un-revocable write grant on public.spatial_ref_sys. Decision 0006 ACCEPTS that

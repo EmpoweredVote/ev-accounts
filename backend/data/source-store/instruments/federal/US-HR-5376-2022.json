@@ -1,0 +1,51 @@
+{
+  "id": "US-HR-5376-2022",
+  "scope": "federal",
+  "title": "H.R. 5376 (117th) Inflation Reduction Act of 2022 (reconciliation) (117th Congress, 2nd session (2022)) — Reconciliation act (not inventoried section by section, by instruction).",
+  "urls": [
+    "https://clerk.house.gov/Votes/2022420",
+    "https://www.senate.gov/legislative/LIS/roll_call_votes/vote1172/vote_117_2_00325.htm"
+  ],
+  "version": "enrolled",
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "multi",
+      "other_topics": [
+        "reconciliation (taxes, healthcare)"
+      ]
+    }
+  ],
+  "higher_law_duty": "not read",
+  "votes": [
+    {
+      "date": "2022-08-07",
+      "body": "US Senate",
+      "motion": "On Passage of the Bill (H.R. 5376 as amended), Vote 325",
+      "kind": "roll-call",
+      "yes": 50,
+      "no": 50,
+      "body_size": 100,
+      "note": "names from: page text (tally line); member names not captured",
+      "members": []
+    },
+    {
+      "date": "2022-08-12",
+      "body": "US House",
+      "motion": "On Motion to Concur in the Senate Amendment, Roll Call 420",
+      "kind": "roll-call",
+      "yes": 220,
+      "no": 207,
+      "body_size": 435,
+      "note": "names from: page text (tally line); member names not captured",
+      "members": []
+    }
+  ],
+  "provenance": {
+    "fetched_by": "collector-A (source-collector subagents, climate-change Stage 0, 2026-12-03)",
+    "fetched_at": "2026-12-04T03:06:57.479Z",
+    "method": "webfetch"
+  }
+}

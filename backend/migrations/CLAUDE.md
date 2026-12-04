@@ -80,6 +80,8 @@ npm run check:occupancy --prefix backend
 
 Runs in CI on PRs. Catches references to the dropped column; it cannot catch a missing term row.
 
+🔴 **Most seated terms have no `term_start`** (8,039 of 12,442 on 2026-12-03). A bare `term_start <= <date>` drops them all and nothing errors. Read `office_current_holder`, or write `(t.term_start IS NULL OR t.term_start <= …)` on one line. `npm run check:term-start --prefix backend` enforces this in CI.
+
 
 ## Migrations
 

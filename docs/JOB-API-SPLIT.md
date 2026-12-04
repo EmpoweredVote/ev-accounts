@@ -75,11 +75,13 @@ the job worked — the thing to watch after Move 2.
 | pg_cron HTTP trigger refused (401, 5xx, timeout) — pg_cron still says `succeeded` | `job-health`, via `ops.http_trigger_health()` (pg_net keeps ~6h of responses; `vq-consensus` fires every 5 min, so a dead API or a rotated token shows). **409 (`already-running`) is reported only at 3+ responses in that window** (`HTTP_CONFLICT_MIN_RESPONSES`): one or two are one slow run skipping its next starts, the overlap guard working; 3+ means a run stuck past ~15 min or repeated overlaps. Every other status alerts at any count | `job-health` email |
 | Resend refuses `RESEND_API_KEY` (revoked, deleted) — every email fails, and `sendEmail` only logs | `job-health` rule (h): `GET /domains` with the key once a day (`lib/resendKeyCheck.ts`); a 5xx, 429 or network error is logged, not alarmed on | the alert email fails, so `ev-jobs-job-health` exits 1 and **Render** emails both workspace admins; the problem lines are in that run's log. ⚠ The separate Resend key WorkOS holds for verification codes is not checked: WorkOS → Email Events shows its failures |
 | `ingestion_runs` stuck in `running` > 24h | `job-health` rule (d) | `job-health` email |
+| `ev-jobs-legiscan` — ran, but loaded no state (every state errored) | `job-health` rule (i): the two newest `ops.job_run_log` rows with `job='legiscan'` both have `loaded = 0`. An all-unchanged off-season week counts every state as loaded, so it never fires. One failed run is left to Render's email; on 2026-11-22 and 2026-11-29 that email was the only signal and nobody saw it. No row in 9 days is rule (c) | `job-health` email |
 | Render cron — ran, but read an implausible number of rows | `job-health` rule (f): the newest `ops.job_run_log` row's count against a declared range (`RUN_PLAUSIBILITY` in `lib/jobHealth.ts`; today only `leadership-drift`, 20–40 current federal leadership rows) | `job-health` email |
 
 Not covered by a staleness rule, on purpose: `trivia-election-detection` (writes nothing on a
-zero-race day) and `legiscan` (writes only when a dataset changed). Render's failure email is
-their only watcher. When a job is added here, add its proof to `RENDER_PROOFS` in
+zero-race day). Render's failure email is its only watcher. `legiscan` writes its bill tables only
+when a dataset changed, so from 2026-12 each scheduled run logs a row to `ops.job_run_log` (states,
+loaded, failed_states, sessions_unchanged, queries_this_month), proved within 9 days and read by rule (i). When a job is added here, add its proof to `RENDER_PROOFS` in
 `lib/jobHealth.ts` too. A job with no natural proof (it writes only when something changes) logs one row per
 run to `ops.job_run_log` (CA_0446) and is proved by that.
 
