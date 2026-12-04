@@ -24,7 +24,8 @@ function inviteParts(link: string): EmailParts {
     heading: "You're invited to Empowered Vote Connect",
     paragraphs: [
       "Connect is where verified people take part in civic discussion, under a public name that isn't their real name.",
-      "To finish, you'll enter your real name and home address, which we keep sealed, and choose your public name.",
+      // Same advice as the public-name screen (admin/src/pages/signup/copy.ts, name.intro): "Pick one that doesn't reveal who you are."
+      "To finish, you'll enter your real name and home address, which we keep sealed, then choose the name other members will see. Pick one that doesn't reveal who you are.",
     ],
     note: { lead: 'This invite works only for your account.', rest: 'Sign in with this email address first. It lasts 30 days.' },
     button: { label: 'Finish joining Connect', url: link },
