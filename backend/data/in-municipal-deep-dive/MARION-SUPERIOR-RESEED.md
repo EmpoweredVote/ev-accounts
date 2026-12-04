@@ -57,9 +57,15 @@ after they were appointed judges. It is authoritative for who sits; it is not a 
   (Osborn's), not two; the second appears only when `CC_0590` runs. If a successor is seated before
   2027-01-01, `CC_0590` becomes obsolete and refuses on its own — it checks who holds the seat, not
   merely that a term exists. Delete it in that case.
-- **The Indiana Supreme Court has the SAME defect.** Five districts, `Indiana Supreme Court Justice
-  (Retain Goff?)` and four more, one office each, on `State of Indiana`. Same shape, same fix, a
-  fifth the size. Not touched by CC_0589.
+- ✅ **The Indiana Supreme Court had the SAME defect — DONE, `CC_0592`, applied 2026-12-04.** Five
+  districts, `Indiana Supreme Court Justice (Retain Goff?)` and four more, collapsed to one chamber
+  and one statewide district. **No `(Retain` district remains anywhere in the database**; that count
+  was 33 before `CC_0589`.
+  - ⚠ Two findings recorded there and NOT acted on: the Indiana `Chief Justice` title is a rotating
+    role modelled as a seat (fixing it also touches California and the United States, the only other
+    Chief Justice titles we hold, and both of those ARE separate appointments); and
+    `Indiana Appeals Court Judge - District 5` exists as **three** district rows, one office each.
+    Read `CC_0592`'s header before acting on either.
 - **Eight of the nine arrivals have no `term_start`.** Nothing publishes when they took the bench.
   Do not fill these from an aggregator.
 
