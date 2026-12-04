@@ -55,3 +55,40 @@ export async function loadMemberIds(
   }
   return out;
 }
+
+/** How one outside id resolves to our politicians. */
+export interface MemberIdResolution {
+  /** Politicians this id names through a trusted row (seat / id_crosswalk / manual). */
+  trusted: string[];
+  /** Politicians this id names only through an untrusted row (name). Never used to attach a record. */
+  untrusted: string[];
+}
+
+/**
+ * The reverse of loadMemberIds: for outside ids (an Open States person id, say), which politician each
+ * names. Every row is returned with its trust split out, so a caller can count WHY an id did not attach
+ * (no row at all, a name row only, or one id on two people) — ADR 0010 § 5. The map's unique key is
+ * (politician_id, id_type, id_value), so one id CAN sit on two people; a caller attaches only when
+ * `trusted` has exactly one politician.
+ */
+export async function resolveMemberIds(
+  query: Query, idType: string, idValues: string[],
+): Promise<Map<string, MemberIdResolution>> {
+  const out = new Map<string, MemberIdResolution>();
+  if (!idValues.length) return out;
+  const trustedMethods = new Set<string>(TRUSTED_MATCH_METHODS);
+  const { rows } = await query(
+    `SELECT id_value, politician_id::text AS pid, match_method
+       FROM essentials.legislative_politician_id_map
+      WHERE id_type = $1 AND id_value = ANY($2::text[])`,
+    [idType, idValues],
+  );
+  for (const r of rows) {
+    const v = String(r.id_value);
+    const rec = out.get(v) ?? { trusted: [], untrusted: [] };
+    const list = trustedMethods.has(String(r.match_method)) ? rec.trusted : rec.untrusted;
+    if (!list.includes(String(r.pid))) list.push(String(r.pid));
+    out.set(v, rec);
+  }
+  return out;
+}

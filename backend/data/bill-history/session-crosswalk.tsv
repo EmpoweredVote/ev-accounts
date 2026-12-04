@@ -1,0 +1,13 @@
+# Session crosswalk: Open States sessions <-> LegiScan sessions, and which source holds each in the database.
+# ADR 0010 § 2 "Matching sessions" (docs/adr/0010-bill-history-backfill.md). Reviewed by hand; each state's load PR adds its rows.
+# The Open States importer refuses a session with no row. The weekly LegiScan refresh skips every LegiScan session a row marks openstates.
+# Columns: state (USPS); openstates_identifier (the dump's legislativesession.identifier); classification (primary|special);
+#   start_year, end_year (from the dump's start_date and end_date); legiscan_session_id (the LegiScan session id it matches, or none);
+#   held_by (openstates|legiscan: which source holds the session in the database); note (required when held_by is legiscan).
+# A row is matched when state, years and class agree (a special also needs the same ordinal or dates).
+state	openstates_identifier	classification	start_year	end_year	legiscan_session_id	held_by	note
+WA	2017-2018	primary	2017	2018	none	openstates	we hold no LegiScan WA session before 2023-2024; LegiScan's own id for it is not looked up (backfill work never calls the LegiScan API)
+WA	2019-2020	primary	2019	2020	none	openstates	we hold no LegiScan WA session before 2023-2024; LegiScan's own id for it is not looked up (backfill work never calls the LegiScan API)
+WA	2021-2022	primary	2021	2022	none	openstates	we hold no LegiScan WA session before 2023-2024; LegiScan's own id for it is not looked up (backfill work never calls the LegiScan API)
+WA	2023-2024	primary	2023	2024	2037	legiscan	held by LegiScan (2023-2024 Washington Regular Session); moves to Open States after the overlap check (Task 3.2)
+WA	2025-2026	primary	2025	2026	2166	legiscan	current session: stays on the weekly LegiScan feed (ADR 0010 § 3)

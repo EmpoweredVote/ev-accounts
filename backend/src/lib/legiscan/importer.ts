@@ -37,6 +37,11 @@ export interface ImportOptions {
   dryRun?: boolean;
   force?: boolean;
   sessions?: SessionLabel[];
+  /**
+   * LegiScan session ids that have moved to Open States (the session crosswalk marks them `openstates`,
+   * ADR 0010 § 3). Never loaded: loading one would re-create the rows the swap migration deleted.
+   */
+  handedToOpenStates?: ReadonlySet<number>;
 }
 
 export interface ImportResult {
@@ -756,6 +761,13 @@ async function importBills(
 // One state
 // ---------------------------------------------------------------------------
 
+/** The picked datasets less any session the crosswalk has handed to Open States (ADR 0010 § 3). */
+export function withoutHandedOver<T extends { dataset: { session_id: number } }>(
+  picks: T[], handed: ReadonlySet<number> | undefined,
+): T[] {
+  return handed?.size ? picks.filter((p) => !handed.has(p.dataset.session_id)) : picks;
+}
+
 export async function importState(
   apiKey: string, stateCode: string, opts: ImportOptions = {},
 ): Promise<ImportResult> {
@@ -768,8 +780,14 @@ export async function importState(
   let datasets: DatasetListEntry[] = list?.datasetlist ?? [];
   if (!Array.isArray(datasets)) datasets = Object.values(datasets);
 
-  const picks = pickSessionDatasets(datasets, opts.sessions);
-  if (!picks.length) {
+  const allPicks = pickSessionDatasets(datasets, opts.sessions);
+  const picks = withoutHandedOver(allPicks, opts.handedToOpenStates);
+  for (const { label, dataset } of allPicks) {
+    if (!picks.some((p) => p.dataset === dataset)) {
+      log(`${stateCode} ${label}: session ${dataset.session_id} is held by Open States (session crosswalk), skipped`);
+    }
+  }
+  if (!allPicks.length) {
     result.errors.push(`no regular-session datasets found for ${stateCode}`);
     return result;
   }

@@ -5,7 +5,7 @@ const queryMock = vi.hoisted(() => vi.fn(async () => ({ rows: [] })));
 vi.mock('../db.js', () => ({ pool: { query: queryMock } }));
 vi.mock('./client.js', () => ({ legiscanQuery: vi.fn() }));
 
-import { queueRollCall, VoteBuffer, MAX_ROWS_PER_STATEMENT } from './importer.js';
+import { queueRollCall, VoteBuffer, MAX_ROWS_PER_STATEMENT, withoutHandedOver } from './importer.js';
 
 const rc = {
   roll_call_id: 77, date: '2026-02-26', desc: 'Third reading', passed: 1, yea: 50, nay: 20,
@@ -52,5 +52,19 @@ describe('VoteBuffer.flush', () => {
       expect((call as unknown as [string, unknown[]])[1].length).toBeLessThanOrEqual(65_535);
     }
     expect(buffer.written).toBe(12_000);
+  });
+});
+
+describe('withoutHandedOver (ADR 0010 § 3)', () => {
+  const picks = [
+    { label: 'current', dataset: { session_id: 2166 } },
+    { label: 'previous', dataset: { session_id: 2037 } },
+  ];
+  it('drops a session the crosswalk handed to Open States, and keeps the rest', () => {
+    expect(withoutHandedOver(picks, new Set([2037])).map((p) => p.dataset.session_id)).toEqual([2166]);
+  });
+  it('keeps every pick when nothing was handed over', () => {
+    expect(withoutHandedOver(picks, new Set())).toEqual(picks);
+    expect(withoutHandedOver(picks, undefined)).toEqual(picks);
   });
 });
