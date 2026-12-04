@@ -1,0 +1,163 @@
+# Indianapolis stances — the record source, and the plan to finish
+
+**Written 2026-12-03, after `CC_0586`/`CC_0587` merged (#1744).** Read this with
+[`places/18097-indianapolis.json`](places/18097-indianapolis.json), which holds the per-place
+reading, and `PROGRAM.md` for the programme's method.
+
+Status: the batch is open at `backend/data/stance-research/2026-12-03-indianapolis/` with
+**3 rows the gate rejected and 57 blanks**. This file exists so the next session does not have to
+rediscover why, or find the record source again.
+
+---
+
+## Where it stopped, and why
+
+`stance-gate` rejected all three scored Hogsett rows with **`record-no-instrument`**: record
+evidence must name a bill, act, ordinance or recorded vote, and news coverage names the programme
+("Streets to Home Indy") and the dollar figure but never the ordinance. The rows were left flagged
+rather than edited, because editing a row to clear a gate finding is the thing the gate exists to
+stop.
+
+That is now fixed as a sourcing problem: **Indianapolis publishes its whole council record over a
+public JSON API, no key.**
+
+---
+
+## 🟢 The council proposal API — verified working 2026-12-03
+
+`indy.gov` is a JS shell over a workflow app. The app's form definition lives at
+`/api/v1/workflow/{workflow_id}`, where the id comes from the `workflow_id` attribute on
+`<div id="app">` in the page HTML. For the proposal search:
+
+```
+workflow_id = 89e1109f-eb67-4e0c-9cb9-40a51bb85c9d
+  from https://www.indy.gov/workflow/city-county-council-proposals
+```
+
+That document names three endpoints. **All three are GET and need no key.**
+
+| endpoint | params | gives |
+|---|---|---|
+| `/api/v1/indy_find_proposals` | `year`, `proposal_number`, `ordinance_number`, `proposal_type`, `councillor`, `committee`, `initiator`, `keywords` | the search; returns full records, not stubs |
+| `/api/v1/indy_proposal_details` | `id` | one proposal |
+| `/api/v1/indy_proposal_document` | `id`, `name`, `type`, `content_type` | the PDF itself |
+
+🔴 **`councillor` is a SPONSOR search by last name, and it is the high-value query.** One call per
+councillor per year returns every proposal they sponsored — 20 to 30 rows for a working member.
+
+A record, in full (real response, trimmed):
+
+```json
+{
+  "id": 19218,
+  "proposal_number": 273,
+  "ordinance_number": 11,
+  "proposal_type": "Fiscal Ordinance",
+  "introduced": "2025-08-11",
+  "status": "Cancelled Business",
+  "committee_name": "Administration and Finance Committee",
+  "initiator": "Office of Finance and Management",
+  "digest": "approves an additional appropriation totaling $20,000,000 in the 2025 ...",
+  "sponsors": "Councilor Nielsen\nCouncilor Boots\nCouncilor Lewis\nCouncilor Osili",
+  "action_list": [
+    { "action_date": "2025-10-06", "action_description": "Adopted 24-0-1", "action_type": "Council" }
+  ],
+  "document_list": [
+    { "id": 19218, "name": "PROP25-273", "type": 1, "content_type": "application/pdf",
+      "content_link": "/api/v1/indy_proposal_document?id=19218&name=PROP25-273&type=1&content_type=application%2Fpdf" }
+  ]
+}
+```
+
+This single record carries everything the gate wants: the **instrument**
+(`Fiscal Ordinance No. 11, 2025`, `Proposal No. 273, 2025`), the **recorded vote with its tally**,
+the **sponsors by name**, and the **PDF** to quote verbatim from.
+
+---
+
+## 🔴🔴 The finding that changes the plan: the council votes unanimously
+
+Measured over two sponsor searches (Nielsen 2025, Boots 2026, 50 proposals):
+
+```
+Adopted 25-0 · Adopted 24-0 · Adopted 22-0 · Adopted UVV (unanimous voice vote) · Adpoted 25-0 [sic]
+```
+
+Rule **C46** (spec §4.12): a cited vote needs **10% or more of the votes against**, or it is not a
+position. The small-body exception is for bodies of **10 or fewer** voting members; the
+City-County Council has **25**, so it does not apply.
+
+▶ **So almost no Indianapolis council vote is chair evidence.** Do not build the plan on roll
+calls. Build it on **sponsorship** (C37: sponsorship evidences the bill *as filed*, not as amended
+or enrolled), with the digest and the PDF as the cited text.
+
+⚠ Two parsing traps in `action_description`, both real: the typo **"Adpoted"**, and **"UVV"** for a
+unanimous voice vote, which has no numbers at all. Any tally parser must tolerate both and must
+never read "Adopted" with no numbers as a contested vote.
+
+⚠ A proposal's `status` can be `Cancelled Business` — introduced, then dropped. Read `status` and
+`action_list` before treating a sponsorship as a live position.
+
+---
+
+## The plan to finish
+
+The scope, re-measured from the bundle (never from a `compass_topic_roles` count):
+**34 politicians × 60 local topics = 2,040 rows.** 24 of the 60 are own-words-only at local level
+(no lever) and can be seated only from the person's own statements; 36 carry a real lever.
+
+Operator decisions already taken, 2026-12-03:
+- Scope is **Mayor + 25 council + 8 row officers**, in district order, Mayor first.
+- **Stances only, no quotes.** The on-the-record checkout is not on this machine, so the canonical
+  quote rules cannot be read, and the skill says to stop rather than use remembered ones. Every
+  quote field stays blank.
+
+**Step 1 — build a sponsorship index, once.** For each of the 26 council members and the Mayor,
+call `indy_find_proposals?year=YYYY&councillor=<last name>` for each year of their tenure, and
+cache the JSON under the batch directory. One pass, then research reads the cache. This is the
+whole unblock; do it before touching a single topic.
+- ⚠ Match on the DB's `last_name`, and check the hit: `sponsors` is free text
+  (`"Councilor Nielsen"`), and **Jeffrey and Helen Marchal share a surname**, as do the two Browns
+  (Jesse Brown sits; Ali Brown does not any more). Assert the person, not the string.
+
+**Step 2 — re-research the three rejected Hogsett rows first.** They are the proof the unblock
+works. `public-safety-approach`, `homelessness`, `homelessness-response`. The mayor's instrument
+is the annual budget; search `keywords` and `proposal_type=Fiscal Ordinance` by year, then cite the
+ordinance number and a verbatim passage from its PDF. Re-run `stance-gate` and confirm
+`record-no-instrument` is gone before going further.
+
+**Step 3 — then the council, in district order**, one politician per run, committing after each.
+
+**Step 4 — the 8 row officers last.** They hold no lever on most of the 60 topics and will be
+mostly scope blanks, which is closed research, not a gap.
+
+### Rules that will bite on this specific body
+
+- 🔴 **Verbatim snippets must come from the real bytes.** WebFetch fabricates quotations
+  (CLAUDE.md). Fetch with `curl` and read the text, or read the proposal PDF. Every cited page
+  needs a **25-word contiguous verbatim** snippet in `evidence.csv`.
+- 🔴 **One row per `(full_name, topic_key)`.** A re-research REPLACES that pair's rows in both CSVs.
+- 🔴 **Two adjacent chairs fitting means no value.** A blank with a reason is closed research.
+  "The least extreme chair the evidence allows" is a tiebreaker, not evidence.
+- ⚠ **Own-words chairs are a separate reliability stratum** and stay in review unless the topic has
+  passed its own blind check (passed so far: `voting-rights`, `gun-policy`).
+- ⚠ Nothing auto-publishes. `verify-stance-research --apply` queues every row for human review
+  (`review-all-mode`) unless `--auto-push` is passed, which is a per-run operator decision.
+
+### Already ruled out — do not retry
+
+- **Legistar.** Indianapolis is not a client; `webapi.legistar.com` returns
+  "LegistarConnectionString setting is not set up" for `indianapolis`, `indy`, `indianapolis-in`.
+- **On the Record.** `OTR_SOURCES=0` for Indianapolis, so the tier-1 transcript source does not
+  exist here and this is web- and record-sourced throughout.
+- **Scraping indy.gov HTML.** Every agency URL serves a ~1.5 KB JS shell with a clean HTTP 200 and
+  no content. Use the GraphCMS endpoint (roster, councillor bios) or the workflow API (proposals).
+
+### Useful, already measured
+
+- All 25 councillors have official **biographies of 1,000–3,000 characters** in the indy.gov
+  GraphCMS `person` records — a citable statement source for own-words topics.
+- The batch bundle is already built and valid at
+  `backend/data/stance-research/2026-12-03-indianapolis/` (Season 2, 34 people, 60 topics).
+  🔴 If the season's pin or served revision has moved since, `verify-stance-research` refuses the
+  batch — rebuild the bundle and re-research those topics rather than forcing it.
