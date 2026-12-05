@@ -9,6 +9,11 @@ vi.mock('./importer.js', () => ({
 }));
 vi.mock('./client.js', () => ({ MONTHLY_QUERY_CAP: 10000, readQueriesThisMonth: async () => 10015, useProductionShare: () => {} }));
 vi.mock('../db.js', () => ({ pool: { query: (...a: unknown[]) => query(...a) } }));
+const loadCrosswalk = vi.fn();
+vi.mock('../openstates/crosswalk.js', async (orig) => ({
+  ...(await orig<typeof import('../openstates/crosswalk.js')>()),
+  loadCrosswalk: () => loadCrosswalk(),
+}));
 
 const { runLegiscanRefresh } = await import('./refresh.js');
 
@@ -24,6 +29,7 @@ const logged = () => {
 describe('runLegiscanRefresh writes one ops.job_run_log row per run (job-health rule (i))', () => {
   beforeEach(() => {
     importState.mockReset();
+    loadCrosswalk.mockReset().mockReturnValue([]);
     query.mockReset().mockResolvedValue({ rows: [] });
     process.env.LEGISCAN_API_KEY = 'test';
     delete process.env.LEGISCAN_STATES;
@@ -67,5 +73,33 @@ describe('runLegiscanRefresh writes one ops.job_run_log row per run (job-health 
     importState.mockResolvedValue(ok());
     query.mockRejectedValue(new Error('db down'));
     await expect(runLegiscanRefresh()).resolves.toBeDefined();
+  });
+});
+
+describe('runLegiscanRefresh skips sessions the crosswalk handed to Open States (ADR 0010 § 3)', () => {
+  beforeEach(() => {
+    importState.mockReset().mockResolvedValue(ok());
+    query.mockReset().mockResolvedValue({ rows: [] });
+    process.env.LEGISCAN_API_KEY = 'test';
+    delete process.env.LEGISCAN_STATES;
+    delete process.env.LEGISCAN_DRY_RUN;
+  });
+
+  it('passes every LegiScan session marked openstates to each state import', async () => {
+    const { parseCrosswalk } = await import('../openstates/crosswalk.js');
+    loadCrosswalk.mockReturnValue(parseCrosswalk([
+      'state\topenstates_identifier\tclassification\tstart_year\tend_year\tlegiscan_session_id\theld_by\tnote',
+      'WA\t2023-2024\tprimary\t2023\t2024\t2037\topenstates\tswapped',
+      'WA\t2025-2026\tprimary\t2025\t2026\t2166\tlegiscan\tcurrent session',
+    ].join('\n')));
+    await runLegiscanRefresh();
+    expect(importState).toHaveBeenCalledTimes(3);
+    for (const call of importState.mock.calls) expect(call[2].handedToOpenStates).toEqual(new Set([2037]));
+  });
+
+  it('a crosswalk that will not load stops the run before any state', async () => {
+    loadCrosswalk.mockImplementation(() => { throw new Error('session crosswalk row 3: bad years'); });
+    await expect(runLegiscanRefresh()).rejects.toThrow(/bad years/);
+    expect(importState).not.toHaveBeenCalled();
   });
 });

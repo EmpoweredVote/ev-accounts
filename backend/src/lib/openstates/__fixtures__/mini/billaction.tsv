@@ -1,0 +1,5 @@
+id	description	date	classification	order	bill_id	organization_id
+a1	First reading	2019-01-20	{reading-1,referral-committee}	0	ocd-bill/b1	o
+a2	Third reading, passed	2019-03-01	{passage}	1	ocd-bill/b1	o
+a3	Governor signed.	2019-04-10	{executive-signature}	2	ocd-bill/b1	o
+a4	First reading, referred to Parks.	2019-01-22	{referral-committee}	0	ocd-bill/b2	o

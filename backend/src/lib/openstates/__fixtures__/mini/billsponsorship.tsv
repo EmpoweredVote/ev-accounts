@@ -1,0 +1,7 @@
+id	name	entity_type	primary	classification	bill_id	organization_id	person_id
+sp1	Alpha	person	t	primary	ocd-bill/b1	\N	ocd-person/A
+sp2	Xavier	person	f	cosponsor	ocd-bill/b1	\N	ocd-person/X
+sp3	Rules	organization	f	cosponsor	ocd-bill/b1	ocd-organization/rules	\N
+sp4	Xavier	person	t	primary	ocd-bill/b2	\N	ocd-person/X
+sp5	Beta	person	f	cosponsor	ocd-bill/b2	\N	ocd-person/B
+sp6	Alpha	person	t	primary	ocd-bill/b3	\N	ocd-person/A

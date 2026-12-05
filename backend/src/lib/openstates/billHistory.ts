@@ -1,0 +1,400 @@
+/**
+ * billHistory.ts — plan what one state's Open States history would write to the bill tables.
+ *
+ * ADR 0010 (docs/adr/0010-bill-history-backfill.md) is the rule; ADR 0009 governs person ids. Task 3.1
+ * builds the plan and prints it; nothing here writes. Task 3.3 adds the writes, from this plan.
+ *
+ * Input: one state's extract of the Open States monthly dump (`scripts/stage5/openstates/extract.py`,
+ * COPY-format TSVs). Open States' own ids are read and kept: `ocd-bill/…`, `ocd-vote/…`, `ocd-person/…`,
+ * and the session identifier. Never the made-up numbers from `convert.py` (ADR 0009 § 5).
+ *
+ * Rules carried out here:
+ *   - A session must have a row in the reviewed crosswalk (data/bill-history/session-crosswalk.tsv), or the
+ *     plan refuses. A session the crosswalk gives to LegiScan is skipped. A session the crosswalk gives to
+ *     Open States while the database still holds its LegiScan rows is refused: the swap migration is missing.
+ *   - The crosswalk row must agree with the dump: same years, same primary/special class.
+ *   - Votes, the primary sponsor and cosponsors attach only through ONE politician named by a trusted
+ *     `openstates` row of the id map (seat, id_crosswalk, manual). Never by name. Everyone else is skipped
+ *     and counted by reason (§ 5): no map row (a former member we do not hold), a name row only, one id on
+ *     two people, or no person id at all.
+ *   - Party is never read: the people tables (`person`, `membership`) are not opened, and every other
+ *     table is read by named columns only (TABLES below).
+ */
+import path from 'node:path';
+import { readCopyTsv } from './copyTsv.js';
+import type { CrosswalkRow } from './crosswalk.js';
+import { resolveMemberIds } from '../memberIds.js';
+import { STATE_NAMES, jurisdictionFor, normalizeVoteCast, parseIsoDate } from '../legiscan/helpers.js';
+
+type Query = (sql: string, params: unknown[]) => Promise<{ rows: Record<string, unknown>[] }>;
+
+/** Every table and column the planner reads. The people tables are absent on purpose: party lives there. */
+export const TABLES = {
+  legislativesession: ['id', 'identifier', 'name', 'classification', 'start_date', 'end_date', 'active'],
+  bill: ['id', 'identifier', 'title', 'legislative_session_id', 'first_action_date', 'latest_passage_date', 'latest_action_description'],
+  billabstract: ['bill_id', 'abstract'],
+  billaction: ['bill_id', 'date', 'classification'],
+  billsource: ['bill_id', 'url'],
+  billsponsorship: ['bill_id', 'name', 'entity_type', 'primary', 'person_id'],
+  voteevent: ['id', 'motion_text', 'start_date', 'result', 'bill_id', 'legislative_session_id'],
+  votecount: ['vote_event_id', 'option', 'value'],
+  personvote: ['vote_event_id', 'option', 'voter_name', 'voter_id'],
+} as const;
+
+/** The earliest year the backfill takes (ADR 0010 § 1). */
+export const FIRST_YEAR = 2017;
+
+export type SkipReason = 'not_held' | 'name_only' | 'two_people' | 'no_person_id';
+export const SKIP_REASONS: readonly SkipReason[] = ['not_held', 'name_only', 'two_people', 'no_person_id'];
+
+export interface BillPlan {
+  externalId: string;
+  number: string;
+  title: string;
+  summary: string | null;
+  rawStatus: string | null;
+  statusLabel: string;
+  introducedAt: string | null;
+  passedAt: string | null;
+  signedAt: string | null;
+  url: string | null;
+  sponsorId: string | null;
+  cosponsorIds: string[];
+}
+
+export interface VotePlan {
+  politicianId: string;
+  billExternalId: string;
+  externalVoteId: string;
+  voteQuestion: string;
+  position: string;
+  voteDate: string | null;
+  result: string;
+  yeaCount: number;
+  nayCount: number;
+}
+
+export interface SessionCounts {
+  bills: number;
+  /** Bills whose primary sponsor we hold (legislative_bills.sponsor_id set). */
+  sponsors: number;
+  cosponsors: number;
+  /** Roll calls with at least one member vote row planned. The votes table holds no roll call without one. */
+  rollCalls: number;
+  /** Roll calls on a bill of this session where no voter is someone we hold: nothing of them is stored. */
+  rollCallsNoHeldVoter: number;
+  /** Member vote rows planned: one per held member per roll call. */
+  memberVotes: number;
+  /** Roll calls left out: no bill, or a bill in another session. */
+  rollCallsNoBill: number;
+  rollCallsOtherSession: number;
+  /** Member votes not stored, by reason. */
+  votesSkipped: Record<SkipReason, number>;
+  /** Sponsorships (primary and co) not stored, by reason; `organization` is a committee sponsor. */
+  sponsorshipsSkipped: Record<SkipReason | 'organization', number>;
+  /** Bills with more than one primary person sponsor: sponsor_id left null, all of them become cosponsors. */
+  billsSeveralPrimaries: number;
+  /** Distinct people with at least one row planned. */
+  matchedPeople: number;
+  /** Distinct Open States person ids with at least one row skipped (not counting rows with no id). */
+  unmatchedPeople: number;
+}
+
+export interface SessionRow {
+  externalId: string;
+  jurisdiction: string;
+  name: string;
+  startDate: string | null;
+  endDate: string | null;
+  isCurrent: boolean;
+  source: 'openstates';
+}
+
+export interface UnmatchedPerson {
+  personId: string;
+  name: string;
+  reason: SkipReason;
+  votes: number;
+  sponsorships: number;
+}
+
+export interface SessionPlan {
+  identifier: string;
+  status: 'load' | 'skip_held';
+  /** Why it is skipped (the crosswalk note), for a skip. */
+  reason?: string;
+  session?: SessionRow;
+  bills: BillPlan[];
+  votes: VotePlan[];
+  counts: SessionCounts;
+  unmatched: UnmatchedPerson[];
+}
+
+export interface PlanOptions {
+  /** USPS code, e.g. WA. */
+  state: string;
+  /** Folder holding the state's extract TSVs (…/extracts/<YYYY-MM>/<st>). */
+  extractDir: string;
+  /** Open States session identifiers, or 'before-legiscan' (ADR 0010 § 1). */
+  sessions: string[] | 'before-legiscan';
+  crosswalk: CrosswalkRow[];
+  query: Query;
+}
+
+const emptyCounts = (): SessionCounts => ({
+  bills: 0, sponsors: 0, cosponsors: 0, rollCalls: 0, rollCallsNoHeldVoter: 0, memberVotes: 0, rollCallsNoBill: 0, rollCallsOtherSession: 0,
+  votesSkipped: { not_held: 0, name_only: 0, two_people: 0, no_person_id: 0 },
+  sponsorshipsSkipped: { not_held: 0, name_only: 0, two_people: 0, no_person_id: 0, organization: 0 },
+  billsSeveralPrimaries: 0, matchedPeople: 0, unmatchedPeople: 0,
+});
+
+/** The sessions `before-legiscan` means: Open States rows from FIRST_YEAR that start before the first LegiScan-held one. */
+export function sessionsBeforeLegiscan(rows: CrosswalkRow[], state: string): string[] {
+  const mine = rows.filter((r) => r.state === state);
+  const held = mine.filter((r) => r.heldBy === 'legiscan').map((r) => r.startYear);
+  const firstHeld = held.length ? Math.min(...held) : Infinity;
+  return mine
+    .filter((r) => r.heldBy === 'openstates' && r.legiscanSessionId === null && r.startYear >= FIRST_YEAR && r.startYear < firstHeld)
+    .sort((a, b) => a.startYear - b.startYear || a.identifier.localeCompare(b.identifier))
+    .map((r) => r.identifier);
+}
+
+const year = (d: string | null): number | null => (d && /^\d{4}/.test(d) ? Number(d.slice(0, 4)) : null);
+const day = (d: string | null): string | null => (d ? parseIsoDate(d.slice(0, 10)) : null);
+
+/** A bill's status from its action classifications (Open States' own vocabulary), newest meaning first. */
+export function statusFromActions(classes: Set<string>, passed: boolean): string {
+  if (classes.has('executive-signature') || classes.has('became-law')) return 'Signed';
+  if (classes.has('executive-veto') && !classes.has('veto-override-passage')) return 'Vetoed';
+  if (passed) return 'Passed';
+  if (classes.has('failure') || classes.has('committee-failure') || classes.has('withdrawal')) return 'Failed';
+  if (classes.has('referral-committee') || classes.has('committee-passage')) return 'In Committee';
+  return 'Introduced';
+}
+
+/** `{reading-1,referral-committee}` → ['reading-1', 'referral-committee']. */
+function pgArray(v: string | null): string[] {
+  if (!v || v === '{}') return [];
+  return v.replace(/^\{|\}$/g, '').split(',').map((s) => s.replace(/^"|"$/g, '')).filter(Boolean);
+}
+
+const resultLabel = (r: string | null) => (r === 'pass' ? 'passed' : r === 'fail' ? 'failed' : r ?? '');
+
+export async function planOpenStatesImport(opts: PlanOptions): Promise<SessionPlan[]> {
+  const { state, extractDir, crosswalk, query } = opts;
+  if (!STATE_NAMES[state]) throw new Error(`unknown state ${state}`);
+  const jurisdiction = jurisdictionFor(state);
+  const file = (t: keyof typeof TABLES) => path.join(extractDir, `${t}.tsv`);
+  const rows = (t: keyof typeof TABLES) => readCopyTsv(file(t), TABLES[t]);
+
+  const wanted = opts.sessions === 'before-legiscan' ? sessionsBeforeLegiscan(crosswalk, state) : opts.sessions;
+  if (!wanted.length) throw new Error(`no sessions to plan for ${state}`);
+
+  // --- The dump's sessions, checked against the crosswalk.
+  const dumpSessions = new Map<string, Record<string, string | null>>();
+  for await (const r of rows('legislativesession')) dumpSessions.set(r.identifier!, r);
+
+  const { rows: dbSessions } = await query(
+    'SELECT external_id, source FROM essentials.legislative_sessions WHERE jurisdiction = $1',
+    [jurisdiction],
+  );
+  const legiscanHeld = new Set(dbSessions.filter((r) => r.source === 'legiscan').map((r) => String(r.external_id)));
+
+  const plans: SessionPlan[] = [];
+  const loadBySessionUuid = new Map<string, SessionPlan>();
+  for (const identifier of wanted) {
+    const cw = crosswalk.find((r) => r.state === state && r.identifier === identifier);
+    if (!cw) throw new Error(`${state} ${identifier}: no row in the session crosswalk. Add a reviewed row first (ADR 0010 § 2).`);
+    const ds = dumpSessions.get(identifier);
+    if (!ds) throw new Error(`${state} ${identifier}: not in the extract (${extractDir})`);
+    const dumpClass = ds.classification === 'special' ? 'special' : 'primary'; // older sessions carry an empty class
+    if (year(ds.start_date) !== cw.startYear || year(ds.end_date) !== cw.endYear || dumpClass !== cw.classification) {
+      throw new Error(
+        `${state} ${identifier}: the crosswalk says ${cw.classification} ${cw.startYear}-${cw.endYear}, the dump ` +
+        `${dumpClass} ${ds.start_date}..${ds.end_date}. Fix the crosswalk row.`,
+      );
+    }
+    if (cw.heldBy === 'legiscan') {
+      plans.push({ identifier, status: 'skip_held', reason: cw.note, bills: [], votes: [], counts: emptyCounts(), unmatched: [] });
+      continue;
+    }
+    if (cw.legiscanSessionId !== null && legiscanHeld.has(String(cw.legiscanSessionId))) {
+      throw new Error(
+        `${state} ${identifier}: the crosswalk gives it to Open States, but the database still holds LegiScan session ` +
+        `${cw.legiscanSessionId}. The swap migration (delete the LegiScan rows) comes first (ADR 0010 § 3).`,
+      );
+    }
+    const name = cw.classification === 'special'
+      ? `${identifier} ${STATE_NAMES[state]} Special Session`
+      : cw.startYear === cw.endYear
+        ? `${cw.startYear} ${STATE_NAMES[state]} Regular Session`
+        : `${cw.startYear}-${cw.endYear} ${STATE_NAMES[state]} Regular Session`;
+    const plan: SessionPlan = {
+      identifier, status: 'load',
+      session: {
+        externalId: `openstates:${identifier}`, jurisdiction, name,
+        startDate: day(ds.start_date), endDate: day(ds.end_date), isCurrent: ds.active === 't', source: 'openstates',
+      },
+      bills: [], votes: [], counts: emptyCounts(), unmatched: [],
+    };
+    plans.push(plan);
+    loadBySessionUuid.set(ds.id!, plan);
+  }
+  if (!loadBySessionUuid.size) return plans;
+
+  // --- Bills of the sessions to load.
+  interface BillWork {
+    plan: SessionPlan; sessionUuid: string; bill: BillPlan; classes: Set<string>; passed: boolean;
+    sponsorships: Array<{ name: string; entity: string; primary: boolean; personId: string | null }>;
+  }
+  const bills = new Map<string, BillWork>();
+  for await (const r of rows('bill')) {
+    const plan = loadBySessionUuid.get(r.legislative_session_id!);
+    if (!plan) continue;
+    bills.set(r.id!, {
+      plan, sessionUuid: r.legislative_session_id!, classes: new Set(), passed: !!r.latest_passage_date, sponsorships: [],
+      bill: {
+        externalId: r.id!, number: r.identifier ?? '', title: r.title ?? '', summary: null,
+        rawStatus: r.latest_action_description, statusLabel: 'Introduced',
+        introducedAt: day(r.first_action_date), passedAt: day(r.latest_passage_date), signedAt: null,
+        url: null, sponsorId: null, cosponsorIds: [],
+      },
+    });
+  }
+  for await (const r of rows('billabstract')) {
+    const b = bills.get(r.bill_id!);
+    if (b && !b.bill.summary && r.abstract?.trim()) b.bill.summary = r.abstract.trim();
+  }
+  for await (const r of rows('billsource')) {
+    const b = bills.get(r.bill_id!);
+    if (b && !b.bill.url && r.url) b.bill.url = r.url;
+  }
+  for await (const r of rows('billaction')) {
+    const b = bills.get(r.bill_id!);
+    if (!b) continue;
+    const cls = pgArray(r.classification);
+    for (const c of cls) b.classes.add(c);
+    if (cls.includes('executive-signature') || cls.includes('became-law')) {
+      const d = day(r.date);
+      if (d && (!b.bill.signedAt || d < b.bill.signedAt)) b.bill.signedAt = d;
+    }
+  }
+  for await (const r of rows('billsponsorship')) {
+    const b = bills.get(r.bill_id!);
+    if (b) b.sponsorships.push({ name: r.name ?? '', entity: r.entity_type ?? '', primary: r.primary === 't', personId: r.person_id });
+  }
+
+  // --- Roll calls of the sessions to load.
+  interface EventWork { plan: SessionPlan; billId: string; motion: string; date: string | null; result: string; yes: number; no: number }
+  const events = new Map<string, EventWork>();
+  for await (const r of rows('voteevent')) {
+    const plan = loadBySessionUuid.get(r.legislative_session_id!);
+    if (!plan) continue;
+    const b = r.bill_id ? bills.get(r.bill_id) : undefined;
+    if (!r.bill_id) { plan.counts.rollCallsNoBill++; continue; }
+    if (!b || b.plan !== plan) { plan.counts.rollCallsOtherSession++; continue; }
+    events.set(r.id!, { plan, billId: r.bill_id, motion: r.motion_text || 'Vote', date: day(r.start_date), result: resultLabel(r.result), yes: 0, no: 0 });
+  }
+  for await (const r of rows('votecount')) {
+    const e = events.get(r.vote_event_id!);
+    if (!e) continue;
+    if (r.option === 'yes') e.yes = Number(r.value) || 0;
+    else if (r.option === 'no') e.no = Number(r.value) || 0;
+  }
+  const personVotes: Array<{ eventId: string; option: string; name: string; personId: string | null }> = [];
+  for await (const r of rows('personvote')) {
+    if (events.has(r.vote_event_id!)) personVotes.push({ eventId: r.vote_event_id!, option: r.option ?? '', name: r.voter_name ?? '', personId: r.voter_id });
+  }
+
+  // --- Who we hold. One lookup for every person id the plan names.
+  const personIds = new Set<string>();
+  for (const b of bills.values()) for (const s of b.sponsorships) if (s.personId) personIds.add(s.personId);
+  for (const v of personVotes) if (v.personId) personIds.add(v.personId);
+  const resolved = await resolveMemberIds(query, 'openstates', [...personIds]);
+  const resolve = (personId: string | null): { pid: string } | { skip: SkipReason } => {
+    if (!personId) return { skip: 'no_person_id' };
+    const r = resolved.get(personId);
+    if (!r) return { skip: 'not_held' };
+    if (r.trusted.length === 1) return { pid: r.trusted[0] };
+    if (r.trusted.length > 1) return { skip: 'two_people' };
+    return { skip: 'name_only' };
+  };
+
+  const matched = new Map<SessionPlan, Set<string>>();
+  const unmatched = new Map<SessionPlan, Map<string, UnmatchedPerson>>();
+  const noteMatched = (plan: SessionPlan, pid: string) => {
+    const s = matched.get(plan) ?? new Set<string>(); s.add(pid); matched.set(plan, s);
+  };
+  const noteUnmatched = (plan: SessionPlan, personId: string | null, name: string, reason: SkipReason, kind: 'votes' | 'sponsorships') => {
+    if (!personId) return;
+    const m = unmatched.get(plan) ?? new Map<string, UnmatchedPerson>();
+    const u = m.get(personId) ?? { personId, name, reason, votes: 0, sponsorships: 0 };
+    u[kind]++;
+    m.set(personId, u);
+    unmatched.set(plan, m);
+  };
+
+  // --- Bills: sponsor, cosponsors, status.
+  for (const b of bills.values()) {
+    const { plan, bill } = b;
+    bill.statusLabel = statusFromActions(b.classes, b.passed);
+    const primaries = b.sponsorships.filter((s) => s.primary && s.entity === 'person');
+    if (primaries.length > 1) plan.counts.billsSeveralPrimaries++;
+    const co = new Set<string>();
+    for (const s of b.sponsorships) {
+      if (s.entity !== 'person') { plan.counts.sponsorshipsSkipped.organization++; continue; }
+      const r = resolve(s.personId);
+      if ('skip' in r) {
+        plan.counts.sponsorshipsSkipped[r.skip]++;
+        noteUnmatched(plan, s.personId, s.name, r.skip, 'sponsorships');
+        continue;
+      }
+      noteMatched(plan, r.pid);
+      if (s.primary && primaries.length === 1) bill.sponsorId = r.pid;
+      else co.add(r.pid);
+    }
+    if (bill.sponsorId) co.delete(bill.sponsorId);
+    bill.cosponsorIds = [...co];
+    plan.bills.push(bill);
+    plan.counts.bills++;
+    if (bill.sponsorId) plan.counts.sponsors++;
+    plan.counts.cosponsors += bill.cosponsorIds.length;
+  }
+
+  // --- Member votes. One row per (politician, bill, session, roll call): the votes table's unique key.
+  const seen = new Set<string>();
+  const eventsWithRows = new Set<string>();
+  for (const v of personVotes) {
+    const e = events.get(v.eventId)!;
+    const r = resolve(v.personId);
+    if ('skip' in r) {
+      e.plan.counts.votesSkipped[r.skip]++;
+      noteUnmatched(e.plan, v.personId, v.name, r.skip, 'votes');
+      continue;
+    }
+    noteMatched(e.plan, r.pid);
+    const key = `${r.pid}|${e.billId}|${v.eventId}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    eventsWithRows.add(v.eventId);
+    e.plan.votes.push({
+      politicianId: r.pid, billExternalId: e.billId, externalVoteId: v.eventId, voteQuestion: e.motion,
+      position: normalizeVoteCast(v.option), voteDate: e.date, result: e.result, yeaCount: e.yes, nayCount: e.no,
+    });
+    e.plan.counts.memberVotes++;
+  }
+  for (const [id, e] of events) {
+    if (eventsWithRows.has(id)) e.plan.counts.rollCalls++;
+    else e.plan.counts.rollCallsNoHeldVoter++;
+  }
+
+  for (const plan of plans) {
+    if (plan.status !== 'load') continue;
+    plan.counts.matchedPeople = matched.get(plan)?.size ?? 0;
+    const u = [...(unmatched.get(plan)?.values() ?? [])].sort((a, b) => b.votes + b.sponsorships - (a.votes + a.sponsorships));
+    plan.unmatched = u;
+    plan.counts.unmatchedPeople = u.length;
+    plan.bills.sort((a, b) => a.externalId.localeCompare(b.externalId));
+  }
+  return plans;
+}

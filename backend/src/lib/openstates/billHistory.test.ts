@@ -1,0 +1,214 @@
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { describe, expect, it } from 'vitest';
+import { planOpenStatesImport, sessionsBeforeLegiscan, statusFromActions, TABLES, type SessionPlan } from './billHistory.js';
+import { legiscanSessionsHandedToOpenStates, loadCrosswalk, parseCrosswalk } from './crosswalk.js';
+import { unescapeCopy } from './copyTsv.js';
+
+const FIXTURE = path.join(path.dirname(fileURLToPath(import.meta.url)), '__fixtures__', 'mini');
+
+const HEADER = 'state\topenstates_identifier\tclassification\tstart_year\tend_year\tlegiscan_session_id\theld_by\tnote';
+const CROSSWALK = [
+  HEADER,
+  'WA\t2017-2018\tprimary\t2017\t2018\tnone\topenstates\t',
+  'WA\t2019-2020\tprimary\t2019\t2020\tnone\topenstates\t',
+  'WA\t2023-2024\tprimary\t2023\t2024\t2037\tlegiscan\theld by LegiScan until the overlap check',
+].join('\n');
+
+/**
+ * The id map as the fixture sees it: A is held by seat, B by id_crosswalk, C only by a name match.
+ * X has no row at all (a former member). D is one id on two people.
+ */
+const MAP_ROWS = [
+  { id_value: 'ocd-person/A', pid: 'pol-A', match_method: 'seat' },
+  { id_value: 'ocd-person/B', pid: 'pol-B', match_method: 'id_crosswalk' },
+  { id_value: 'ocd-person/C', pid: 'pol-C', match_method: 'name' },
+];
+
+function fakeQuery(dbSessions = [{ external_id: '2037', source: 'legiscan' }], mapRows = MAP_ROWS) {
+  const calls: Array<{ sql: string; params: unknown[] }> = [];
+  const query = async (sql: string, params: unknown[]) => {
+    calls.push({ sql, params });
+    if (sql.includes('legislative_sessions')) return { rows: dbSessions };
+    if (sql.includes('legislative_politician_id_map')) {
+      const wanted = new Set(params[1] as string[]);
+      expect(params[0]).toBe('openstates');
+      return { rows: mapRows.filter((r) => wanted.has(r.id_value)) };
+    }
+    throw new Error(`unexpected query: ${sql}`);
+  };
+  return { query, calls };
+}
+
+async function plan(sessions: string[] | 'before-legiscan', crosswalk = CROSSWALK, q = fakeQuery()) {
+  return planOpenStatesImport({ state: 'WA', extractDir: FIXTURE, sessions, crosswalk: parseCrosswalk(crosswalk), query: q.query });
+}
+
+const only = (plans: SessionPlan[], id: string) => plans.find((p) => p.identifier === id)!;
+
+describe('planOpenStatesImport (ADR 0010)', () => {
+  it('plans a session LegiScan does not hold, and counts every skipped row by reason', async () => {
+    const p = only(await plan(['2019-2020', '2023-2024']), '2019-2020');
+    expect(p.status).toBe('load');
+    expect(p.counts).toEqual({
+      bills: 2,
+      sponsors: 1,            // HB 1001 by A; SB 5002's primary sponsor X is not held, so sponsor_id stays null
+      cosponsors: 1,          // B on SB 5002
+      rollCalls: 1,
+      rollCallsNoHeldVoter: 0,
+      memberVotes: 2,         // A yea, B nay
+      rollCallsNoBill: 1,     // the motion to adjourn
+      rollCallsOtherSession: 0,
+      votesSkipped: { not_held: 1, name_only: 1, two_people: 0, no_person_id: 1 },
+      sponsorshipsSkipped: { not_held: 2, name_only: 0, two_people: 0, no_person_id: 0, organization: 1 },
+      billsSeveralPrimaries: 0,
+      matchedPeople: 2,
+      unmatchedPeople: 2,     // X (no map row) and C (a name row only)
+    });
+    expect(p.unmatched).toEqual([
+      { personId: 'ocd-person/X', name: 'Xavier', reason: 'not_held', votes: 1, sponsorships: 2 },
+      { personId: 'ocd-person/C', name: 'Carter', reason: 'name_only', votes: 1, sponsorships: 0 },
+    ]);
+  });
+
+  it('skips a session LegiScan holds, and reads none of its bills or votes', async () => {
+    const plans = await plan(['2019-2020', '2023-2024']);
+    const held = only(plans, '2023-2024');
+    expect(held.status).toBe('skip_held');
+    expect(held.reason).toMatch(/LegiScan/);
+    expect(held.bills).toEqual([]);
+    expect(held.votes).toEqual([]);
+    const all = JSON.stringify(plans);
+    expect(all).not.toContain('ocd-bill/b3');
+    expect(all).not.toContain('ocd-vote/v2');
+  });
+
+  it("writes Open States' own ids and the openstates source, never made-up numbers", async () => {
+    const p = only(await plan(['2019-2020']), '2019-2020');
+    expect(p.session).toEqual({
+      externalId: 'openstates:2019-2020', jurisdiction: 'washington', name: '2019-2020 Washington Regular Session',
+      startDate: '2019-01-14', endDate: '2020-03-12', isCurrent: false, source: 'openstates',
+    });
+    expect(p.bills.map((b) => b.externalId)).toEqual(['ocd-bill/b1', 'ocd-bill/b2']);
+    expect(p.votes.every((v) => v.externalVoteId === 'ocd-vote/v1')).toBe(true);
+    expect(JSON.stringify(p)).not.toMatch(/\b9\d{5,7}\b/);
+  });
+
+  it('builds a bill row: title unescaped, status from actions, dates, url, sponsor', async () => {
+    const b1 = only(await plan(['2019-2020']), '2019-2020').bills[0];
+    expect(b1).toEqual({
+      externalId: 'ocd-bill/b1', number: 'HB 1001', title: 'Concerning\ttabs and \\ slashes.', summary: null,
+      rawStatus: 'Effective date 7/28/2019.', statusLabel: 'Signed',
+      introducedAt: '2019-01-20', passedAt: '2019-03-01', signedAt: '2019-04-10',
+      url: 'https://app.leg.wa.gov/billsummary?BillNumber=1001&Year=2019', sponsorId: 'pol-A', cosponsorIds: [],
+    });
+  });
+
+  it('builds member vote rows with the roll call tally', async () => {
+    const votes = only(await plan(['2019-2020']), '2019-2020').votes;
+    expect(votes).toEqual([
+      { politicianId: 'pol-A', billExternalId: 'ocd-bill/b1', externalVoteId: 'ocd-vote/v1', voteQuestion: '3rd Reading & Final Passage', position: 'yea', voteDate: '2019-03-01', result: 'passed', yeaCount: 3, nayCount: 1 },
+      { politicianId: 'pol-B', billExternalId: 'ocd-bill/b1', externalVoteId: 'ocd-vote/v1', voteQuestion: '3rd Reading & Final Passage', position: 'nay', voteDate: '2019-03-01', result: 'passed', yeaCount: 3, nayCount: 1 },
+    ]);
+  });
+
+  it('never matches by name: a vote printed "Alpha" with no person id is not given to Alpha', async () => {
+    const p = only(await plan(['2019-2020']), '2019-2020');
+    expect(p.votes.filter((v) => v.politicianId === 'pol-A')).toHaveLength(1);
+    expect(p.counts.votesSkipped.no_person_id).toBe(1);
+  });
+
+  it('a name-only map row attaches nothing; promoting it to seat attaches it (control)', async () => {
+    const before = only(await plan(['2019-2020']), '2019-2020');
+    expect(before.votes.some((v) => v.politicianId === 'pol-C')).toBe(false);
+    const promoted = MAP_ROWS.map((r) => (r.pid === 'pol-C' ? { ...r, match_method: 'seat' } : r));
+    const after = only(await plan(['2019-2020'], CROSSWALK, fakeQuery(undefined, promoted)), '2019-2020');
+    expect(after.votes.find((v) => v.politicianId === 'pol-C')?.position).toBe('absent');
+    expect(after.counts.votesSkipped.name_only).toBe(0);
+  });
+
+  it('one id on two people attaches to neither', async () => {
+    const two = [...MAP_ROWS, { id_value: 'ocd-person/B', pid: 'pol-B2', match_method: 'seat' }];
+    const p = only(await plan(['2019-2020'], CROSSWALK, fakeQuery(undefined, two)), '2019-2020');
+    expect(p.votes.some((v) => v.politicianId.startsWith('pol-B'))).toBe(false);
+    expect(p.counts.votesSkipped.two_people).toBe(1);
+    expect(p.counts.cosponsors).toBe(0);
+  });
+
+  it('refuses a session with no crosswalk row', async () => {
+    const cw = CROSSWALK.split('\n').filter((l) => !l.startsWith('WA\t2019-2020')).join('\n');
+    await expect(plan(['2019-2020'], cw)).rejects.toThrow(/no row in the session crosswalk/);
+  });
+
+  it('refuses a session the crosswalk gives to Open States while the database still holds its LegiScan rows', async () => {
+    const cw = CROSSWALK.replace('2037\tlegiscan\theld by LegiScan until the overlap check', '2037\topenstates\t');
+    expect(cw).toContain('2037\topenstates'); // the tamper applied
+    await expect(plan(['2023-2024'], cw)).rejects.toThrow(/still holds LegiScan session 2037/);
+    // and once the swap migration has removed them, it plans the session
+    const ok = await plan(['2023-2024'], cw, fakeQuery([]));
+    expect(only(ok, '2023-2024').status).toBe('load');
+  });
+
+  it('refuses a crosswalk row whose years disagree with the dump', async () => {
+    const cw = CROSSWALK.replace('WA\t2019-2020\tprimary\t2019\t2020', 'WA\t2019-2020\tprimary\t2019\t2021');
+    await expect(plan(['2019-2020'], cw)).rejects.toThrow(/Fix the crosswalk row/);
+  });
+
+  it('before-legiscan takes the Open States rows from 2017 that start before the first LegiScan session', () => {
+    expect(sessionsBeforeLegiscan(parseCrosswalk(CROSSWALK), 'WA')).toEqual(['2017-2018', '2019-2020']);
+    expect(sessionsBeforeLegiscan(parseCrosswalk(CROSSWALK), 'OR')).toEqual([]);
+  });
+
+  it('reads no people table, so party is never read', async () => {
+    expect(Object.keys(TABLES)).not.toContain('person');
+    expect(Object.keys(TABLES)).not.toContain('membership');
+    expect(Object.values(TABLES).flat()).not.toContain('party');
+    const plans = await plan(['2019-2020']);
+    expect(JSON.stringify(plans)).not.toContain('Democratic'); // the fixture's person.tsv carries it
+  });
+});
+
+describe('statusFromActions', () => {
+  it('reads the strongest action', () => {
+    expect(statusFromActions(new Set(['passage', 'executive-signature']), true)).toBe('Signed');
+    expect(statusFromActions(new Set(['passage', 'executive-veto']), true)).toBe('Vetoed');
+    expect(statusFromActions(new Set(['executive-veto', 'veto-override-passage']), true)).toBe('Passed');
+    expect(statusFromActions(new Set(['referral-committee']), false)).toBe('In Committee');
+    expect(statusFromActions(new Set(['committee-failure']), false)).toBe('Failed');
+    expect(statusFromActions(new Set(), false)).toBe('Introduced');
+  });
+});
+
+describe('session crosswalk', () => {
+  it('the committed file parses, and gives WA 2023-2024 and 2025-2026 to LegiScan', () => {
+    const rows = loadCrosswalk();
+    const wa = rows.filter((r) => r.state === 'WA');
+    expect(wa.map((r) => `${r.identifier}:${r.heldBy}`)).toEqual([
+      '2017-2018:openstates', '2019-2020:openstates', '2021-2022:openstates', '2023-2024:legiscan', '2025-2026:legiscan',
+    ]);
+    expect(sessionsBeforeLegiscan(rows, 'WA')).toEqual(['2017-2018', '2019-2020', '2021-2022']);
+  });
+
+  it('lists the LegiScan sessions handed to Open States', () => {
+    expect(legiscanSessionsHandedToOpenStates(parseCrosswalk(CROSSWALK))).toEqual(new Set());
+    const swapped = parseCrosswalk(CROSSWALK.replace('2037\tlegiscan\theld by LegiScan until the overlap check', '2037\topenstates\tswapped'));
+    expect(legiscanSessionsHandedToOpenStates(swapped)).toEqual(new Set([2037]));
+  });
+
+  it('refuses malformed rows', () => {
+    expect(() => parseCrosswalk(`${HEADER}\nWA\t2023-2024\tprimary\t2023\t2024\t2037\tlegiscan\t`)).toThrow(/needs a note/);
+    expect(() => parseCrosswalk(`${HEADER}\nWA\t2023-2024\tprimary\t2023\t2024\tnone\tlegiscan\twhy`)).toThrow(/needs the LegiScan session id/);
+    expect(() => parseCrosswalk(`${HEADER}\nWA\tx\tregular\t2023\t2024\tnone\topenstates\t`)).toThrow(/primary\|special/);
+    expect(() => parseCrosswalk(`${HEADER}\nWA\tx\tprimary\t2023\t2024\tnone\topenstates\t\nWA\tx\tprimary\t2023\t2024\tnone\topenstates\t`)).toThrow(/twice/);
+    expect(() => parseCrosswalk(`${HEADER}\nWA\tx\tprimary\t2023\t2024\t7\topenstates\t\nWA\ty\tprimary\t2023\t2024\t7\topenstates\t`)).toThrow(/already matched/);
+    expect(() => parseCrosswalk('state\tidentifier\nWA\tx')).toThrow(/header/);
+  });
+});
+
+describe('unescapeCopy', () => {
+  it('decodes COPY text escapes', () => {
+    expect(unescapeCopy('\\N')).toBeNull();
+    expect(unescapeCopy('a\\tb\\nc\\\\d')).toBe('a\tb\nc\\d');
+    expect(unescapeCopy('plain')).toBe('plain');
+  });
+});
