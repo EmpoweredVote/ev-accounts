@@ -968,7 +968,8 @@ def name_only_json(name, ch, key):
             "first_name": "", "middle_name": "", "last_name": parts[0] if parts else name, "suffix": "", "nickname": "",
             "district": "", "ftm_eid": 0, "votesmart_id": 0, "opensecrets_id": "", "knowwho_pid": 0, "ballotpedia": "",
             "bioguide_id": "", "committee_sponsor": 0, "committee_id": 0, "state_federal": 0,
-            "_openstates": {"person_id": None, "name_only": True, "people_id_found_by": "made_up"}}
+            "_openstates": {"person_id": None, "name_only": True, "people_id_found_by": "made_up",
+                            "override_key": key[len("name:"):]}}   # the name_overrides.json key that would name this voter
 
 
 # ---------------- mapping helpers ----------------
