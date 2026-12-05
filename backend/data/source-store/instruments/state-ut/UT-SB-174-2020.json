@@ -1,27 +1,36 @@
 {
   "id": "UT-SB-174-2020",
   "scope": "state:ut",
-  "title": "SB 174 (Abortion Prohibition Amendments) (2020 General Session) — Trigger ban on abortion that takes effect when Roe is overturned (title: Abortion Prohibition Amendments); bill text NOT read",
+  "title": "SB 174 (Abortion Prohibition Amendments) (2020 General Session), Laws 2020 ch. 279 — abortion prohibited at any stage with exceptions (life, serious bodily impairment, lethal defect or severe brain abnormality, reported rape or incest); takes effect on a court ruling",
   "urls": [
+    "https://le.utah.gov/~2020/bills/sbillenr/SB0174.pdf",
     "https://le.utah.gov/~2020/bills/static/SB0174.html",
     "https://le.utah.gov/DynaBill/svotes.jsp?sessionid=2020GS&voteid=1195&house=H"
   ],
   "version": "enrolled",
-  "operative_text": "all: text not read",
+  "operative_text": "76-7a-201(1): An abortion may be performed in this state only under the following circumstances: (a) the abortion is necessary to avert: (i) the death of the woman on whom the abortion is performed; or (ii) a serious risk of substantial and irreversible impairment of a major bodily function of the woman on whom the abortion is performed; (b) two physicians who practice maternal fetal medicine concur, in writing, in the patient's medical record that the fetus: (i) has a defect that is uniformly diagnosable and uniformly lethal; or (ii) has a severe brain abnormality that is uniformly diagnosable; or (c) (i) the woman is pregnant as a result of: (A) rape; (B) rape of a child; or (C) incest; and (ii) before the abortion is performed, the physician who performs the abortion: (A) verifies that the incident described in Subsection (1)(c)(i) has been reported to law enforcement; and (B) if applicable, complies with requirements related to reporting suspicions of or known child abuse.\n76-7a-201(2): An abortion may be performed only: (a) by a physician; and (b) in an abortion clinic or a hospital, unless it is necessary to perform the abortion in another location due to a medical emergency.\n76-7a-201(3): A person who performs an abortion in violation of this section is guilty of a second degree felony.\nSection 4(2) contingent effective date: The provisions of this bill take effect on the date that the legislative general counsel certifies to the Legislative Management Committee that a court of binding authority has held that a state may prohibit the abortion of an unborn child at any time during the gestational period, subject to the exceptions enumerated in this bill.\nOther parts: 76-7a-101 definitions (abortion; severe brain abnormality excludes Down syndrome, spina bifida, cerebral palsy); 76-7a-301 superseding clause. No part on another subject.",
   "sponsors": [
     {
-      "name": "Sen. McCay, Daniel",
-      "role": "co",
-      "version": "official page"
+      "name": "Daniel McCay",
+      "role": "prime",
+      "version": "enrolled copy: \"Chief Sponsor: Daniel McCay\""
     },
     {
-      "name": "Rep. Lisonbee, Karianne",
+      "name": "Karianne Lisonbee",
       "role": "co",
-      "version": "official page"
+      "version": "enrolled copy: \"House Sponsor: Karianne Lisonbee\""
     }
   ],
-  "single_subject": [],
-  "higher_law_duty": "text not read",
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "higher_law_duty": "none cited (takes effect on a court ruling; no duty set by a higher law)",
   "votes": [
     {
       "date": "2020-03-12",
@@ -254,8 +263,8 @@
     }
   ],
   "provenance": {
-    "fetched_by": "collector-D.json (source-collector subagents, abortion Stage 0, 2026-12-04)",
-    "fetched_at": "2026-12-04T16:58:37.613Z",
-    "method": "webfetch"
+    "fetched_by": "abortion census supplement 1 (Chris Andrews session, 2026-12-04)",
+    "fetched_at": "2026-12-04T20:14:48.987Z",
+    "method": "curl"
   }
 }
