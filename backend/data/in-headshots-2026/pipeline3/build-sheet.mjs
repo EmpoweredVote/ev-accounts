@@ -61,6 +61,21 @@ for (const r of cropped.sort((a, b) => (a.county + a.name).localeCompare(b.count
 const notFound = matches.filter(m => !m.cands.length)
   .sort((a, b) => (a.county + a.name).localeCompare(b.county + b.name));
 
+// 🔴 A PERSON THE OPERATOR DECLINED MUST STILL APPEAR ON THE SHEET. They have a candidate, so the
+// "found nothing" list does not hold them, and they have no crop, so no city grid holds them
+// either: without this section six people would simply stop being on the page and the sheet would
+// read as if the city had never published them. That is the opposite of what happened — the city
+// published a face and WE refused it. The `why` carries what was searched before refusing, so the
+// next run does not spend the hunt again.
+const decisions = JSON.parse(readFileSync(join(HERE, 'decisions.json'), 'utf8'));
+const declined = Object.entries(decisions).filter(([, d]) => !d.ok)
+  .map(([id, d]) => {
+    const m = matches.find(x => x.id === id), f = fetched[id];
+    return { name: d.name ?? m?.name, why: d.why ?? '', place: m?.county ?? '', title: (m?.titles ?? [])[0] ?? '',
+             w: f?.w, h: f?.h, up: f ? +(750 / Math.min(f.h, f.w / 0.8)).toFixed(2) : null, src: f?.src };
+  })
+  .sort((a, b) => (a.place + a.name).localeCompare(b.place + b.name));
+
 const BIND = {
   "alt-fullname": "the alt names them in full",
   "alt-surname-text-front": "the alt carries their surname AND the text beside the image starts with their whole name",
@@ -123,6 +138,10 @@ const html = `<!DOCTYPE html>
   dd.url, dd a { word-break:break-all; }
   dd a { color:inherit; }
   ul.missing { columns:3; font-size:14px; padding-left:20px; }
+  ul.declined { font-size:14px; padding-left:20px; max-width:84ch; }
+  ul.declined li { margin:0 0 12px; }
+  ul.declined .dim { color:var(--dim); }
+  ul.declined .why { color:var(--dim); font-size:12.5px; }
   @media (max-width:760px) { ul.missing { columns:1; } header, main { padding-left:18px; padding-right:18px; } }
   .note { border-left:3px solid var(--line); padding:2px 0 2px 14px; color:var(--dim); font-size:14px; max-width:72ch; }
 </style>
@@ -132,6 +151,10 @@ const html = `<!DOCTYPE html>
   <h1>Indiana city headshots — batch 3</h1>
   <p><strong>${cards.length} portraits, from ${Object.keys(byPlace).length} Indiana cities’ own websites.</strong> Every picture below is the
      600×750 crop that would be published, not the source file. Nothing has been written to the database.</p>
+  <p><strong>Revised ${new Date().toISOString().slice(0, 10)} after review.</strong> Six portraits that did not meet the
+     quality bar were taken out and are listed under <b>Declined</b> below, with what was searched before each refusal;
+     their cities publish nothing larger, so those people stay blank. One crop (Bryant Dabney, Michigan City) cut the
+     forehead and has been re-framed from his 1700×2560 original — that was a framing fault, not a source fault.</p>
   <p>Nothing here is bound by position on the page, by filename or by size. Each card says, under <b>bound by</b>,
      which evidence put that face with that name — read it before you approve the face.
      ${cards.filter(c => c.field === 'alt-fullname').length} of the ${cards.length} rest on the image’s own
@@ -148,6 +171,14 @@ const html = `<!DOCTYPE html>
 ${Object.keys(byPlace).sort().map(place => `
   <h2>${esc(place)} <span>— ${byPlace[place].length} of ${matches.filter(m => m.county === place).length} faceless officials</span></h2>
   <div class="grid">${byPlace[place].map(cardHtml).join('')}</div>`).join('')}
+
+  <h2>Declined <span>— ${declined.length} portraits the city publishes that we are NOT using</span></h2>
+  <p class="note">These are not failures to find a photo. Each of these people has a portrait on their city’s own
+     site; it is too small to carry our 600×750 frame, and the city publishes nothing larger. Each line says what
+     was searched before the refusal, so the hunt is not repeated. They stay blank until a better source exists.</p>
+  <ul class="declined">${declined.map(d => `<li><b>${esc(d.name)}</b> — ${esc(d.place)}, ${esc(d.title)}
+     <span class="dim">· source ${d.w}×${d.h}, which our frame would enlarge ×${d.up}</span><br>
+     <span class="why">${esc(d.why)}</span></li>`).join('')}</ul>
 
   <h2>Found nothing <span>— ${notFound.length} people on these cities’ pages with no portrait published</span></h2>
   <p class="note">Listed so the coverage reads honestly. Each of these appears on the city’s roster by name only, or

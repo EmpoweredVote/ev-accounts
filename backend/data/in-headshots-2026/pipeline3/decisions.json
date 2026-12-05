@@ -80,12 +80,14 @@
   "name": "Chad Lueken"
  },
  "95ab65d5-6244-4507-b2c6-e4df22abe603": {
-  "ok": true,
-  "name": "John Schroeder"
+  "ok": false,
+  "name": "John Schroeder",
+  "why": "operator 2026-12-05: blocky. jasperindiana.gov serves three renditions of this upload — _t 40x50, _o 120x150, _m 256x320 — and `_m` is a SHARPENED ENLARGEMENT of the same 120x150 file, not a larger capture: it adds grain and JPEG blocking and no detail. Mean |Laplacian| said otherwise (12.87 against 3.80 for a plain upscale) and was wrong, because a sharpened upscale scores high on it. Looking at the two at 400px settled it. The city publishes no larger file. NO SOURCE."
  },
  "799b2985-1265-4dcb-8ac5-343015a7b861": {
-  "ok": true,
-  "name": "Nancy Eckerle"
+  "ok": false,
+  "name": "Nancy Eckerle",
+  "why": "operator 2026-12-05: needs a relook. Same three Jasper renditions and the same answer as John Schroeder — `_m` 256x320 is a sharpened enlargement of the 120x150 upload, not a capture. NO SOURCE."
  },
  "f396ab6e-299a-4869-a471-c1f6e2bbbd99": {
   "ok": true,
@@ -122,9 +124,9 @@
  "64c65388-5f20-4543-b53e-ddeb091481d2": {
   "ok": true,
   "name": "Bryant Dabney",
-  "zoom": 1.364,
-  "ax": 0.5,
-  "ay": 0.4464,
+  "zoom": 1.325,
+  "ax": 0.41,
+  "ay": 0.3286,
   "maxUp": 6.2
  },
  "33a79322-7388-4e8c-a27c-0137b56bc684": {
@@ -192,8 +194,9 @@
   "maxUp": 6.2
  },
  "6559ee57-a4b9-4b76-ad5a-75280aba663a": {
-  "ok": true,
-  "name": "Amelia Gascoigne"
+  "ok": false,
+  "name": "Amelia Gascoigne",
+  "why": "operator 2026-12-05: too blurry at x5.00. Swept all 305 pages in newhaven.in.gov's own sitemap, 551 distinct images: documentID=1993 at 130x150 is the only file of her the city publishes. NO SOURCE."
  },
  "caa65953-d57c-4c91-90cc-36ba054dac0a": {
   "ok": true,
@@ -204,24 +207,27 @@
   "name": "Bob Byrd"
  },
  "8f8a7757-37a5-4453-96b5-fecfe44ab5ed": {
-  "ok": true,
-  "name": "Craig Dellinger"
+  "ok": false,
+  "name": "Craig Dellinger",
+  "why": "operator 2026-12-05: too blurry at x5.36. Same 305-page sweep: documentID=376 at 130x140 is the only file of him the city publishes. NO SOURCE."
  },
  "4e9a7bf6-a607-4aa0-9a0e-db9d7e7f51e8": {
   "ok": true,
   "name": "Jeff Turner"
  },
  "2c6e906d-d44b-4fc8-8329-37d485ade7b6": {
-  "ok": true,
-  "name": "Matt Newbauer"
+  "ok": false,
+  "name": "Matt Newbauer",
+  "why": "operator 2026-12-05: too blurry at x5.36. Same 305-page sweep: documentID=1181 at 130x140 is the only file of him the city publishes. NO SOURCE."
  },
  "12c82f77-c8e1-4a27-a808-0839c86bb822": {
   "ok": true,
   "name": "Mike Mowery"
  },
  "c7f5fc08-d5d9-4188-bcfb-3cdb9989cf3f": {
-  "ok": true,
-  "name": "Steve McMichael"
+  "ok": false,
+  "name": "Steve McMichael",
+  "why": "operator 2026-12-05: too blurry at x5.36. Same 305-page sweep. 🔴 The Mayor's Office page (/577) carries a DIFFERENT file of him, documentID=1620 — and it is also 130x140, so the directory thumbnail was not the small one. The 2025 Annual Report PDF (DocumentCenter/View/3055, 28 pages) carries no portrait of him either. NO SOURCE."
  },
  "b837a11a-da63-4b1e-9526-26ba2f7be3d9": {
   "ok": true,

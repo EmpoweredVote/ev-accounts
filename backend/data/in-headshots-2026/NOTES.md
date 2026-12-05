@@ -543,3 +543,80 @@ first host is **a 404 with a 338 KB body**.
 **Mode 4's customer list is one person.** It was built for two cities and one of them turned out not
 to need it. That is worth stating plainly: the rule earns its place on Roswarski alone, and the cost
 of it is a binding whose second carrier is our own database.
+
+
+## Batch 3 review, 2026-12-05 — six declined, one re-framed
+
+The operator read the batch-3 contact sheet and named seven portraits that miss the quality bar:
+John Schroeder and Nancy Eckerle (Jasper), Bryant Dabney (Michigan City), and Amelia Gascoigne,
+Craig Dellinger, Steve McMichael and Matt Newbauer (New Haven). The instruction was to find a
+better source or leave the person blank. **Six are now blank and one is re-framed.**
+
+### The one that was never a source problem
+
+Bryant Dabney's upload is **1700x2560** and there is nothing wrong with it. His crop began at
+y=364, which is 14.2% of the source height, while his hair-top is at 7.8% — the window started
+**6.4% of the source below his hairline**, so it cut his forehead. `ax` was 0.5 while his face
+centres on 0.41, so he was off-centre as well. Re-measured on a 760px render under a 2% ruler
+(hair-top 0.078, chin 0.360, centre x 0.410) and recomputed, never judged:
+
+    ch   = (chin - hairtop) / 0.45 * H = 1604      zoom = min(H, W/0.8) / ch = 1.325
+    top  = hairtop * H - 0.10 * ch     = 39        ay   = (top + ch/2) / H   = 0.3286
+
+The new crop puts his hair-top on the 10% line and his chin on the 55% line, checked against a
+crop already live from `CC_0595`. 🔴 **Read a "bad crop" report as a question about the source
+first.** Five of the seven complaints were about resolution and one was about geometry, and they
+need opposite work.
+
+### Jasper: a bigger file that is not a better file
+
+`jasperindiana.gov` serves **three** renditions of one upload: `_t` 40x50, `_o` 120x150 and
+**`_m` 256x320**. So `_o` is not the original despite the suffix, and `_m` is 4.5x its pixels.
+That looked like the answer.
+
+🔴 **It was not, and the measurement said it was.** Mean |Laplacian| on `_m` scored **12.87**
+against **3.80** for the same file enlarged by us and **15.38** for a real capture taken down to
+the same size — a clear "this is real detail". It is not. `_m` is the 120x150 file enlarged by the
+CMS **with sharpening**, and sharpening is exactly what that measure rewards; the negative control
+was a plain bilinear upscale, which is the soft kind, so the control could not see the failure it
+was built for. Rendered at 400px the two sit side by side and `_m` is visibly worse: grain across
+the background and skin, JPEG blocking in the suit, haloes on every strong edge, and not one extra
+hair or eyelash.
+
+**A sharpness metric cannot tell detail from sharpening. Look at the two pictures.** The same trap
+as the chrome-filter arm above, in a different coat: a number that moves for the wrong reason.
+
+Phil Mundy (not flagged) sits on the identical 120x150 upload and would get the identical answer.
+
+### New Haven: swept, and the city really has nothing larger
+
+Not just the directory page — **all 305 pages in `newhaven.in.gov`'s own sitemap, 551 distinct
+images**, every `<img>` collected with its alt text and every portrait-named one measured. The
+largest file of any of the four is 130x150. Two things the sweep found that a single page could
+not:
+
+- 🔴 The **Mayor's Office page `/577`** carries a *different* file of Steve McMichael,
+  `documentID=1620`, not the directory's `383`. It is **also 130x140**. A second file is not a
+  second size, and without the sweep the obvious next guess ("the directory serves a thumbnail")
+  would have been wrong in a way that looks right.
+- The **2025 Annual Report** (`DocumentCenter/View/3055`, 28 pages) carries no portrait of any of
+  the four: its large images are artwork spreads, event photographs and page furniture.
+
+Angie Hamrick's 1254x1254 is the single exception in that city and is already in use.
+Jeff Turner, Terry Werling and Mike Mowery (not flagged) sit on the same 130x140/130x150 files.
+
+### What this leaves
+
+| | |
+| --- | --- |
+| Accepted and cropped | **46** across 9 cities |
+| Declined — city publishes nothing larger | **6** (2 Jasper, 4 New Haven) |
+| Re-framed from its own original | **1** (Dabney) |
+| No portrait published at all | 32 |
+
+🔴 **A declined person is written into `decisions.json` as `{ok:false, why}` and shown on the
+contact sheet under "Declined", never deleted.** They have a candidate, so the "found nothing" list
+does not hold them, and they have no crop, so no city grid holds them — without a section of their
+own, six people would simply stop appearing and the sheet would read as if their cities had never
+published a face. The opposite is true: the city published one and we refused it. Each `why`
+records **what was searched**, so the next run of this pipeline does not spend the hunt again.
