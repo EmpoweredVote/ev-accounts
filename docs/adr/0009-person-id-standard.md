@@ -46,10 +46,12 @@ government has one primary id, and only links made by seat or by a trusted id ma
 - **A copy of an id anywhere else is derived from the map and never edited by hand.** Today that means
   `politicians.bioguide_id` and the Stage 5 `idmap.tsv` files. Where the copy and the map disagree, the
   map is right and the copy is rebuilt. Task ID-5 builds `idmap.tsv` from the map only.
-- 🔴 **Correction (2026-12-04, Task ID-2): the table's unique key is `(politician_id, id_type, id_value)`,
-  not `(id_type, id_value)`.** Nothing in the schema stops one id sitting on two people. The health
-  check's first count (§ 7) is therefore a real check, not a control on an index. Adding
-  `UNIQUE (id_type, id_value)` belongs with Task ID-4.
+- **One id names one person.** `CA_0401` (2026-11-19) made this a rule: the unique index
+  `uq_leg_id_map_type_value` on `(id_type, id_value)`. A person may still hold many ids (an Open States id,
+  a bioguide id, a LegiScan id …); the rule is per id, not per person.
+  - ⚠ An earlier correction here (2026-12-04, Task ID-2) said this rule did not exist. It read
+    `pg_constraint` only, and the rule is an index, not a constraint. Task ID-4 found the index
+    (2026-12-05) and `CA_0480`'s gate proves it refuses a shared id.
 
 #### `politicians.bioguide_id` (decided 2026-12-04, Chris Andrews)
 
@@ -116,7 +118,14 @@ roll calls and documents from **90000001**. These numbers exist only inside thos
   `legislative_bill_cosponsors` or `legislative_sessions`.
 - The database importer for Open States (Task 3.1) reads Open States' own ids (`ocd-person/…`,
   `ocd-bill/…`, `ocd-vote/…`, session identifiers), not the `convert.py` output.
-- Task ID-4 makes the database refuse them (a CHECK on the LegiScan id ranges).
+- ✅ The database refuses them (`CA_0480`, Task ID-4): CHECK constraints on a `legiscan` id in the map
+  (below 9000001), on `legiscan_dataset_state` and `legiscan` sessions (below 900001), and on `legiscan-`
+  bill and roll-call ids (below 90000001; added NOT VALID on `legislative_bills` and `legislative_votes`, so
+  old rows are not re-read). The same CHECK requires an `openstates` session id to start `openstates:`.
+- `convert.py` writes, per person, how each `people_id` was found (`people_id_found_by` in
+  `.openstates.json` and in each person file): `photo` (a real LegiScan id matched by the legislature's
+  member photo number), `name` (a real id matched by name and chamber), `unknown` (a real id an older run
+  bridged without recording how), `made_up`. Only `photo` is a trusted link; a research tool refuses the rest.
 - Keep `id_registry.json` (in the local LegiScan cache, `.planning/research/legiscan-cache/openstates/`):
   it is the only record of which made-up number stands for which Open States id inside the disk folders.
 
