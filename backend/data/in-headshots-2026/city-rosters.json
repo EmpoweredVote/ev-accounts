@@ -21,7 +21,7 @@
     "https://www.lafayette.in.gov/646/City-Council",
     "https://www.lafayette.in.gov/153/City-Clerk"
   ],
-  "_lafayette": "Probed 2026-12-04. The council page labels each portrait with the SURNAME alone and puts the whole name at the FRONT of the text beside it — binding mode 3. The mayor's and clerk's pages were missed in batch 2 because the homepage does not contain the word \"Mayor\" at all; /27/Government does, and it lists both. /153/City-Clerk publishes Cindy Murray's portrait with her name in the alt (mode 1) and is now listed above. 🔴 TONY ROSWARSKI STILL CANNOT BE BOUND: /3797/About-the-Mayors-Office carries exactly one portrait and its alt is \"Mayor - portrait - 073026 resize small\" — it names the OFFICE, not him. Mode 2 refuses it too, because that mode needs the page slug to carry the person's whole name. This is the SAME missing rule as Michigan City's ward pages: a page about an OFFICE holding one portrait. Rendering does not help — the static HTML already carries it.",
+  "_lafayette": "Probed 2026-12-04. The council page labels each portrait with the SURNAME alone and puts the whole name at the FRONT of the text beside it — binding mode 3. The mayor's and clerk's pages were missed in batch 2 because the homepage does not contain the word \"Mayor\" at all; /27/Government does, and it lists both. /153/City-Clerk publishes Cindy Murray's portrait with her name in the alt (mode 1) and is now listed above. 🟢 TONY ROSWARSKI IS NOW BOUND, BY MODE 4, and is the only person in this corpus who is. /3797/About-the-Mayors-Office carries exactly one portrait and its alt is \"Mayor - portrait - 073026 resize small\" — it names the OFFICE, not the man, so mode 1 refuses it and mode 2 refuses it too (that mode needs the page slug to carry the whole name). The page is declared in city-office-pages.json as the Mayor's page; our records seat Roswarski there and nobody else; the page's own text writes \"Roswarski\"; and the portrait is the one image no other Lafayette page carries. 🔴 It is badged VERIFY FACE, because the only thing tying those pixels to that man is the page they sit on.",
   "_batch3": "Added 2026-12-04 for batch 3. Every page below was probed with find-roster.mjs and its alt text read by eye: each publishes portraits whose alt attribute NAMES the person (binding mode 1). Cities that NAME their council but picture nobody are in NOTES.md and deliberately absent: Terre Haute, Evansville, Jeffersonville, Muncie, Beech Grove.",
   "Greenwood": [
     "https://www.greenwood.in.gov/council/"
@@ -45,5 +45,16 @@
     "https://www.blufftonindiana.net/197/Common-Council"
   ],
   "_near_misses": "Two portraits will NOT bind, and that is the alt rule working: Jasper spells Kevin Manley's portrait alt \"Kevin Manly\", and Greensburg spells Jamie Cain's \"Jaime Cain\". A near miss is not a binding — a surname-or-fuzzy rule was measured in in-county-deep-dive and most of its hits were other people. Both are sourceable by hand from the page if the operator wants them.",
-  "_michigan_city": "Michigan City publishes ONE PAGE PER WARD (/government/boards-commissions/city-council/fifth-ward/), each with a single portrait. Mode 2 refuses it: that mode needs the page slug to carry the person's whole name, and a ward slug names a seat. It needs a fourth binding rule and is NOT listed here."
+  "_michigan_city": "🔴 THE EARLIER NOTE HERE WAS WRONG AND IS CORRECTED. It said Michigan City needed a fourth binding rule. Re-probed 2026-12-04: the ward pages that carry a portrait label it with the COUNCILLOR'S OWN NAME — alt=\"Tracie Tillman\" on fifth-ward, alt=\"Gregory Coulter\" on first-ward — so mode 1 binds them and always could have. The same is true of the at-large page (3 portraits), the mayor's office and the clerk. What was actually missing was the URLs, not a rule. Four of the six wards publish no portrait at all, which is the page's answer and not a gap. Two portraits will not bind and that is the alt rule working: the at-large page spells Donald Przybylinski \"Donald Przybylinkski\", and no ward page pictures Joseph Nelson, Daisy Lee, Tim Bietry or Nancy Moldenhauer. 🔴 The council INDEX page (/city-council/) carries no portrait — the per-ward pages are where they live. Note also two hostnames: the council pages answer on emichigancity.com and the mayor/clerk pages on michigancityin.gov; /government/mayors-office/ on the first host is a 404 WITH A 338 KB BODY.",
+  "Michigan City": [
+    "https://www.emichigancity.com/government/boards-commissions/city-council/at-large/",
+    "https://www.emichigancity.com/government/boards-commissions/city-council/first-ward/",
+    "https://www.emichigancity.com/government/boards-commissions/city-council/second-ward/",
+    "https://www.emichigancity.com/government/boards-commissions/city-council/third-ward/",
+    "https://www.emichigancity.com/government/boards-commissions/city-council/fourth-ward/",
+    "https://www.emichigancity.com/government/boards-commissions/city-council/fifth-ward/",
+    "https://www.emichigancity.com/government/boards-commissions/city-council/sixth-ward/",
+    "https://michigancityin.gov/city-departments/mayors-office/",
+    "https://michigancityin.gov/city-departments/city-clerk/"
+  ]
 }

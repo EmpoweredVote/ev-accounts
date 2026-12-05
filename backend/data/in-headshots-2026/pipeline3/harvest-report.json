@@ -9,8 +9,8 @@
   {
    "place": "Lafayette",
    "people": 2,
-   "images": 28,
-   "bound": 1
+   "images": 38,
+   "bound": 2
   },
   {
    "place": "Greenwood",
@@ -53,10 +53,20 @@
    "people": 8,
    "images": 11,
    "bound": 6
+  },
+  {
+   "place": "Michigan City",
+   "people": 11,
+   "images": 64,
+   "bound": 6
   }
  ],
  "controlCrossCity": 0,
  "controlNonsense": 0,
  "renderedPages": 0,
- "renderedPointless": 0
+ "renderedPointless": 0,
+ "officeBound": 1,
+ "officeRefused": 0,
+ "officeAmbiguousSeat": 0,
+ "officeNameAbsent": 0
 }

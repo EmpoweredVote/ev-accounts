@@ -491,3 +491,55 @@ byte count separates it from a roster; only named-person membership does.
 The renderer is still worth having: it is what let each of those four be *ruled out* as a rendering
 problem in one run instead of being argued about, and the next CivicPlus-free city that really does
 build its roster client-side will need it. But it added **no new portraits** on 2026-12-04.
+
+## The fourth binding rule, added 2026-12-04
+
+**What it binds.** A page about an **OFFICE**, not about a person. Lafayette publishes its mayor's
+portrait at `/3797/About-the-Mayors-Office` and labels it `alt="Mayor - portrait - 073026 resize
+small"`. Mode 1 refuses that — the alt names the seat. Mode 2 refuses it — that mode needs the page
+slug to carry the whole name, and this slug names the seat too. So the city published Tony
+Roswarski's face and we could not take it.
+
+**Why this mode is different in kind from the other three.** Modes 1–3 bind when two things the
+*city* published agree. Mode 4 binds when one thing the city published (this page is about the
+Mayor) agrees with one thing *we* hold (our records seat this person as Mayor). If our occupancy
+row is stale, the rule binds a face to the wrong person and nothing on the page contradicts it.
+`office_current_holder` is mostly candidates and LEFT JOINs from `offices`, so that is not a
+hypothetical. The mode therefore carries three gates, all of which must pass:
+
+| gate | what it refuses |
+| --- | --- |
+| our records put **exactly one** faceless person in that titled seat | Michigan City has three `Council Member, At Large` — there is no way to pick, so nobody is picked |
+| the page's **own text names that person** | a mayor's-office page that never writes "Roswarski" is a page about somebody else, or our row is stale. This is the only carrier that is not our own data |
+| **exactly one image** on the page appears on no other page of this city | site chrome and logos repeat; a portrait does not. With fewer than two pages read for a city, nothing can be shown to be chrome and the mode refuses — fail closed |
+
+Every mode-4 binding carries `verify: 'face'`. The alt still names a seat; the sole claim that these
+pixels show this man is the page they sit on.
+
+**The control, and the defect it found in itself.** `fixture-office-seat.mjs` serves four office
+pages over real HTTP on 127.0.0.1 and runs the unchanged harvest against them — one arm per gate,
+plus a clean arm. 10 of 10 checks pass. Each gate was then tampered, one at a time, and watched
+failing:
+
+- seat uniqueness `!== 1` → `< 1`: ARM 2 went red, CONTROL 8 counted 2 bound.
+- the page-names-the-person test disabled: ARM 3 went red.
+- the chrome filter `onPages.get(src) === 1` → always true: **nothing went red.**
+
+🔴 That third result is the finding. ARM 4's page had been written with the usual two chrome images,
+so `own.length !== 1` refused it whatever the chrome filter did — the arm was green for the wrong
+reason and tested nothing. Rewritten to carry **one image and no other**, the same tamper turns ARM 1
+and ARM 4 red together. A control can fail correctly, for the wrong property; this one was passing
+correctly, for the wrong property, which is harder to see.
+
+**Michigan City did not need this rule, and the earlier note saying it did was wrong.** Re-probed
+2026-12-04: the ward pages that carry a portrait label it with the councillor's own name —
+`alt="Tracie Tillman"`, `alt="Gregory Coulter"` — so mode 1 binds them and always could have. The
+at-large page carries three named portraits, and the mayor and clerk pages one each. What was
+missing was the URLs, not a rule. Four of the six wards publish no portrait at all, which is the
+page's answer. Two cautions worth carrying forward: the council pages answer on `emichigancity.com`
+while the mayor and clerk answer on `michigancityin.gov`, and `/government/mayors-office/` on the
+first host is **a 404 with a 338 KB body**.
+
+**Mode 4's customer list is one person.** It was built for two cities and one of them turned out not
+to need it. That is worth stating plainly: the rule earns its place on Roswarski alone, and the cost
+of it is a binding whose second carrier is our own database.

@@ -49,6 +49,32 @@ import { renderPage, renderLine, closeRenderer } from './render.mjs';
 //    Both are still only evidence; the operator approves the face from the contact sheet.
 const PER_PERSON = JSON.parse(fs.readFileSync('city-person-pages.json', 'utf8'));
 
+// THE FOURTH BINDING MODE: a page about an OFFICE, not about a person.
+// Lafayette's /3797/About-the-Mayors-Office carries exactly one portrait and labels it
+// `alt="Mayor - portrait - 073026 resize small"`. Mode 1 refuses it — the alt names the SEAT.
+// Mode 2 refuses it — that mode needs the page SLUG to carry the person's whole name, and this
+// slug names the seat too. So the city publishes its mayor's face and we cannot take it.
+//
+// 🔴🔴 THIS IS THE ONLY MODE WHOSE SECOND CARRIER IS OUR OWN DATA, AND THAT IS A DIFFERENT KIND
+//    OF EVIDENCE FROM THE OTHER THREE. Modes 1-3 read two things the CITY published and bind only
+//    when they agree. Mode 4 reads one thing the city published (this page is about the Mayor)
+//    and one thing WE hold (our records seat Tony Roswarski as Mayor). If our occupancy record is
+//    stale — and `office_current_holder` is mostly candidates and LEFT JOINs from offices — the
+//    rule binds the previous mayor's successor's face to the previous mayor, and NOTHING on the
+//    page contradicts it. So the mode demands a third thing before it binds:
+//      a. our records must put EXACTLY ONE of this city's faceless people in that titled seat.
+//         Two is a refusal: Michigan City has three `Council Member, At Large`, and there is no
+//         way to pick. Zero is a refusal.
+//      b. 🔴 THE PAGE'S OWN TEXT MUST NAME THAT PERSON. This is what stops a stale seat: a
+//         mayor's-office page that never writes "Roswarski" is a page about somebody else, and
+//         our record is the thing that is wrong. Without this test the mode is pure assertion.
+//      c. exactly one image on the page must be absent from EVERY OTHER page this harvest read
+//         for this city. Site chrome, logos and social icons repeat; a portrait does not. With
+//         only one page read for a city nothing is filtered and the mode refuses — fail closed.
+//    Even then the bound image is only ever `verify face`: the alt still names a seat, and the
+//    sole claim that these pixels show this man is the page he sits on.
+const OFFICE_PAGES = JSON.parse(fs.readFileSync('city-office-pages.json', 'utf8'));
+
 const ROSTERS = JSON.parse(fs.readFileSync('city-rosters.json', 'utf8'));
 // 🔴 ALWAYS THE NEWEST GAP FILE. A batch run against a stale one re-offers people an earlier
 // migration already wired, and the pipeline would refuse them at P3 only after a review round.
@@ -108,8 +134,9 @@ async function getImages(url) {
 const out = [];
 const report = [];
 let controlCrossCity = 0, controlNonsense = 0, controlSurnameNotFront = 0, controlLooseContains = 0;
+let officeBound = 0, officeRefused = 0, officeAmbiguousSeat = 0, officeNameAbsent = 0;
 
-const places = [...new Set([...Object.keys(ROSTERS), ...Object.keys(PER_PERSON)])].filter(p => !p.startsWith('_'));
+const places = [...new Set([...Object.keys(ROSTERS), ...Object.keys(PER_PERSON), ...Object.keys(OFFICE_PAGES)])].filter(p => !p.startsWith('_'));
 for (const place of places) {
   if (!wanted(place)) continue;
   const urls = ROSTERS[place] ?? [];
@@ -267,6 +294,62 @@ for (const place of places) {
     }
   }
 
+  // ─── FOURTH BINDING MODE: a page about an OFFICE ───
+  // See the long note at the top of this file. In one line: the city says this page is about a
+  // seat, our records say who sits in it, and the page's own text must name that person before
+  // the one image that is not site chrome is bound to them. ALWAYS "verify face".
+  const op = Object.entries(OFFICE_PAGES[place] ?? {}).filter(([u, t]) => !u.startsWith('_') && !t.startsWith('_'));
+  if (op.length) {
+    // 🔴 CHROME IS MEASURED ACROSS EVERY PAGE THIS HARVEST READ FOR THIS CITY, not across the
+    //    office pages alone. Lafayette's eight logos and social icons sit on the council page and
+    //    the clerk page as well; counting only the office pages would see each of them once and
+    //    call all nine images "its own".
+    for (const [u] of op) { const { imgs } = await getImages(u); imgCount += imgs.length; }
+    const cityUrls = [...new Set([...urls, ...pp.map(([u]) => u), ...op.map(([u]) => u)])];
+    const onPages = new Map();
+    for (const u of cityUrls) {
+      const got2 = pages.get(u);
+      if (!got2) continue;
+      for (const src of new Set(got2.imgs.map(i => i.src))) onPages.set(src, (onPages.get(src) ?? 0) + 1);
+    }
+    if (cityUrls.length < 2) {
+      console.log(`  ⚠ ${place}: only one page read, so no image can be shown to be chrome — every office page refused. Give the city a second page or bind it by hand.`);
+    }
+    for (const [url, title] of op) {
+      const seated = mine.filter(p => norm(p.title) === norm(title));
+      // (a) the seat must resolve to exactly one of our faceless people.
+      if (seated.length !== 1) {
+        console.log(`  ⚠ ${place} ${JSON.stringify(title)}: our records put ${seated.length} faceless people in that seat — refused (mode 4 needs exactly 1${seated.length > 1 ? ': ' + seated.map(p => p.full_name).join(', ') : ''})`);
+        officeAmbiguousSeat++; officeRefused++; continue;
+      }
+      const p = seated[0];
+      if (got.has(p.politician_id)) continue;   // an earlier mode already bound them, on better evidence
+      // (b) the page must name them in its own text. This is the carrier that is not our data.
+      const { page, imgs } = await getImages(url);
+      const text = norm(page.body.replace(/<[^>]+>/g, ' ')).toLowerCase();
+      if (!text.includes(norm(p.full_name).toLowerCase())) {
+        console.log(`  ⚠ ${place} ${JSON.stringify(title)}: our records seat ${p.full_name}, but this page never writes that name — refused. 🔴 Read it: either the URL is wrong or OUR OCCUPANCY ROW IS STALE.`);
+        officeNameAbsent++; officeRefused++; continue;
+      }
+      // (c) exactly one image that no other page of this city carries.
+      const own = imgs.filter(i => onPages.get(i.src) === 1 && !taken.has(i.src));
+      if (own.length !== 1) {
+        console.log(`  ⚠ ${place} ${JSON.stringify(title)} (${p.full_name}): ${own.length} image(s) on this page alone — refused (needs exactly 1; the rest repeat on the city's other pages and are chrome)`);
+        officeRefused++; continue;
+      }
+      const img = own[0];
+      if (taken.has(img.src)) throw new Error(`CONTROL 3 FAILED: ${img.src} binds to two people`);
+      taken.set(img.src, p.politician_id);
+      got.set(p.politician_id, {
+        field: 'page-office-seat', score: 2, verify: 'face',
+        text: `the page is about the ${norm(title)} (${decodeURIComponent(realUrl(url)).split('/').filter(Boolean).pop()}), our records seat ${p.full_name} there and no one else, the page's own text names them, and this is its only image that no other ${place} page carries. The alt names the SEAT: "${norm(img.alt)}". 🔴 VERIFY THE FACE.`,
+        src: img.src, srcset: '', link: '', w: 0, h: 0,
+        page: realUrl(url), via: via(url), near: norm(img.after || img.before), alt: norm(img.alt),
+      });
+      officeBound++;
+    }
+  }
+
   for (const p of mine) {
     const c = got.get(p.politician_id);
     out.push({ id: p.politician_id, name: p.full_name, county: place, fips: '', titles: [p.title], cands: c ? [c] : [] });
@@ -291,6 +374,13 @@ if (controlLooseContains > 1) {
   console.log(`             result on Lafayette. Do not report the front rule as a working safeguard for these pages.`);
 }
 console.log(`CONTROL 6  surname matched but the whole name was not at the FRONT of the text: ${controlSurnameNotFront} refusal(s) — each one printed above`);
+console.log(`CONTROL 8  office pages (mode 4): ${officeBound} bound, ${officeRefused} refused — ${officeAmbiguousSeat} because our records put 0 or 2+ people in the seat, ${officeNameAbsent} because the page never wrote the name we hold`);
+if (officeBound) {
+  console.log(`           🔴 EVERY mode-4 binding is "verify face". Its second carrier is OUR OCCUPANCY RECORD, not anything the city published about this person's appearance.`);
+}
+if (officeNameAbsent) {
+  console.log(`           🔴 ${officeNameAbsent} page(s) did not name the person our records seat there. That is a finding about OUR DATA, not only about the page — read each one.`);
+}
 
 await closeRenderer();
 console.log(`CONTROL 7  pages read through a browser: ${renderedPages}` +
@@ -299,5 +389,5 @@ console.log(`CONTROL 7  pages read through a browser: ${renderedPages}` +
 if (fs.existsSync(OUT_DIR + '/matches.json')) throw new Error('REFUSING: ' + OUT_DIR + '/matches.json already exists — give this batch its own directory');
 fs.mkdirSync(OUT_DIR, { recursive: true });
 fs.writeFileSync(OUT_DIR + '/matches.json', JSON.stringify(out, null, 1));
-fs.writeFileSync(OUT_DIR + '/harvest-report.json', JSON.stringify({ report, controlCrossCity, controlNonsense, renderedPages, renderedPointless }, null, 1));
+fs.writeFileSync(OUT_DIR + '/harvest-report.json', JSON.stringify({ report, controlCrossCity, controlNonsense, renderedPages, renderedPointless, officeBound, officeRefused, officeAmbiguousSeat, officeNameAbsent }, null, 1));
 console.log(`\n${totalBound} of ${out.length} people have a portrait candidate; wrote ${OUT_DIR}/matches.json`);
