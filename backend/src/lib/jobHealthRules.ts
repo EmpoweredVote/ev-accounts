@@ -103,6 +103,32 @@ export interface LegiscanRunRow {
  */
 export const LEGISCAN_EMPTY_RUNS = 2;
 
+/**
+ * One weekly run of the `member-ids` step (ev-jobs-legiscan), from its ops.job_run_log row (job = 'member-ids'):
+ * the id map's health counts after the seat sync (src/lib/memberIdHealth.ts, ADR 0009 § 7). Null counts: the run
+ * logged no health (the check failed; the run's own failure already reached Render's email).
+ */
+export interface MemberIdHealthRun {
+  finishedAt: Date;
+  counts: Record<string, number> | null;
+  examples: Record<string, string[]>;
+}
+
+/** What each member-id health count is, as a person would say it. `name_rows:<type>` is built from the type. */
+export const MEMBER_ID_HEALTH_LABELS: Record<string, string> = {
+  ids_on_two_people: 'outside ids held by two people (the unique index uq_leg_id_map_type_value should refuse this)',
+  people_two_ids_one_type: 'people holding two ids of one type',
+  state_legislators_no_openstates: 'sitting state legislators with no trusted Open States id',
+  congress_no_bioguide: 'sitting members of Congress with no bioguide id',
+  bioguide_column_differs: 'politicians whose bioguide_id column differs from the id map',
+};
+
+export function memberIdHealthLabel(key: string): string {
+  const t = /^name_rows:(.+)$/.exec(key)?.[1];
+  if (t) return `'${t}' id rows made by name`;
+  return MEMBER_ID_HEALTH_LABELS[key] ?? key;
+}
+
 /** How many sources the last complete FEC burst window covered (see FEC_COVERAGE_MIN_SHARE). */
 export interface FecCoverageRow {
   /** Start of the burst window checked: 06:00 UTC the day before the newest burst. */
@@ -188,6 +214,8 @@ export function evaluate(input: {
   resendKey?: ResendKeyResult | null;
   /** The newest ev-jobs-legiscan runs, newest first (rule (i)). */
   legiscanRuns?: LegiscanRunRow[];
+  /** The two newest member-ids runs, newest first (rule (j)). */
+  memberIdHealthRuns?: MemberIdHealthRun[];
   staleOverrideMinutes?: number;
 }): Problem[] {
   const { now, staleOverrideMinutes } = input;
@@ -313,6 +341,31 @@ export function evaluate(input: {
         `the newest failed in ${newest.failedStates.length} of ${newest.states} states; no state bills or votes are being written`,
       since: oldest.finishedAt,
     });
+  }
+
+  // (j) A member-id health count rose since the week before (ADR 0009 § 7). Standing counts are known backlogs and
+  // never alert. A count the earlier run did not have is compared with 0 only when that run had the same family of
+  // counts (a new `name_rows:<type>` is a rise from 0); a count added to the check later waits a week for its baseline.
+  const [newestIds, previousIds] = input.memberIdHealthRuns ?? [];
+  if (newestIds?.counts && previousIds?.counts) {
+    const before = previousIds.counts;
+    const families = new Set(Object.keys(before).map((k) => k.split(':')[0]));
+    for (const key of Object.keys(newestIds.counts).sort()) {
+      const cur = newestIds.counts[key];
+      const family = key.includes(':') ? key.split(':')[0] : null;
+      const was = key in before ? before[key] : family !== null && families.has(family) ? 0 : null;
+      if (was === null || !(cur > was)) continue;
+      const seen = new Set(previousIds.examples[key] ?? []);
+      const fresh = (newestIds.examples[key] ?? []).filter((e) => !seen.has(e)).slice(0, 5);
+      problems.push({
+        job: 'ev-jobs-legiscan (member-ids)',
+        what:
+          `${memberIdHealthLabel(key)} rose from ${was} to ${cur} between the runs of ` +
+          `${previousIds.finishedAt.toISOString()} and ${newestIds.finishedAt.toISOString()}` +
+          (fresh.length ? ` (new: ${fresh.join('; ')})` : ''),
+        since: newestIds.finishedAt,
+      });
+    }
   }
 
   // HTTP triggers that pg_cron recorded as 'succeeded' but the API refused or never answered.

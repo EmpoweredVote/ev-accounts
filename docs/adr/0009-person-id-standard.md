@@ -149,8 +149,8 @@ people who have since left. **A former member's key is also their Open States pe
 Task ID-6 adds a weekly report to job health (`src/lib/jobHealth.ts`, `jobHealthRules.ts`), run after the
 `member-ids` step of `ev-jobs-legiscan`. It counts:
 
-1. **ids pointing at two people.** Should be 0. The table does not yet guarantee it (see § 1), so this
-   count is a control on the index.
+1. **ids pointing at two people.** Should be 0. The unique index `uq_leg_id_map_type_value` (§ 1) refuses it,
+   so this count is a control on the index.
 2. **people with two ids of one type.** One today (a Kansas senator holding two LegiScan ids). Id types
    from states that issue a new id per session or chamber move (AZ, SD, WI; VA, KS, MA, MD) are exempt
    by rule.
@@ -160,6 +160,12 @@ Task ID-6 adds a weekly report to job health (`src/lib/jobHealth.ts`, `jobHealth
 5. **`politicians.bioguide_id` values that differ from the map** (after Task ID-2).
 
 It alerts on a rise from the week before, not on a standing count.
+
+Built 2026-12-05 (`src/lib/memberIdHealth.ts`, job-health rule (j)): the `member-ids` job logs the counts to
+`ops.job_run_log` (job `member-ids`) after each sync. `scripts/member-ids/id-health-control.ts` prints the report
+and proves each count moves, on production data, in a transaction it always rolls back. The standing counts on
+2026-12-05: 0 · 1 · 138 state legislators and 0 members of Congress · `name` rows legiscan 247, bioguide 60,
+onboard 9, legistar 5 · 0.
 
 ## Consequences
 
