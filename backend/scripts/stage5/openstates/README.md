@@ -307,7 +307,9 @@ roll-call pages.
 - `extract.py`: the dump -> one TSV per table for one state. Reads only.
 - `coverage.py`: sessions of an extract that hold bills and no roll calls. Reads only.
 - `convert.py`: the TSVs -> dataset folders. `--work`, `--out`, `--legiscan-root` (read only, to keep a person's real
-  LegiScan `people_id` when the state also has LegiScan datasets), `--sessions`.
+  LegiScan `people_id` when the state also has LegiScan datasets), `--sessions`. Each folder's `.openstates.json`
+  has `people_id_found_by` (`photo` | `name` | `unknown` | `made_up` per `people_id`); only `photo` is a trusted
+  LegiScan link. None of these numbers may be stored in the database, which refuses the made-up ranges (`CA_0480`).
 - `ca_pubinfo.py`: California's PUBINFO download -> a local copy, kept current, indexed by bill (`sync`, `daily`, `index`, `votes`).
 - `verify.py`: compare a converted session with a real LegiScan dataset of the same session, where one exists.
 

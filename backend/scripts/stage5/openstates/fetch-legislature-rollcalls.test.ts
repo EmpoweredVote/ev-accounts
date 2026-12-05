@@ -19,7 +19,17 @@ const file = (actions: Record<string, string>[], over: Record<string, string> = 
 describe('the legislature\'s own vote list — Utah', () => {
   it('names the data file by the site\'s session and bill numbers', () => {
     expect(INDEX.UT.billUrl('2025', 'HB 237')).toBe('https://le.utah.gov/data/2025GS/HB0237.json');
-    expect(INDEX.UT.billUrl('2025S1', 'S.J.R. 2')).toBe('https://le.utah.gov/data/2025S1/SJR0002.json');
+    expect(INDEX.UT.billUrl('2025S1', 'S.J.R. 2')).toBe('https://le.utah.gov/data/2025S1/SJR002.json');
+  });
+
+  it('pads the bill number so letters and digits make six characters, as every site address does', () => {
+    // from the bill addresses in the 2026-11 dump; HCR0001 and HJR0101 answer 404
+    expect(INDEX.UT.billUrl('2025', 'HCR 1')).toBe('https://le.utah.gov/data/2025GS/HCR001.json');
+    expect(INDEX.UT.billUrl('2025', 'HJR 12')).toBe('https://le.utah.gov/data/2025GS/HJR012.json');
+    expect(INDEX.UT.billUrl('2025', 'HR 1')).toBe('https://le.utah.gov/data/2025GS/HR0001.json');
+    expect(INDEX.UT.billUrl('2025', 'SR 1')).toBe('https://le.utah.gov/data/2025GS/SR0001.json');
+    expect(INDEX.UT.billUrl('2025S1', 'HJR 101')).toBe('https://le.utah.gov/data/2025S1/HJR101.json');
+    expect(INDEX.UT.billUrl('2025S1', 'SB 1012')).toBe('https://le.utah.gov/data/2025S1/SB1012.json');
     expect(INDEX.UT.billUrl('2025-2026', 'HB 237')).toBeNull();
     expect(INDEX.UT.billUrl('2025', 'Bill 237')).toBeNull();
   });

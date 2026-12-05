@@ -40,13 +40,38 @@ government has one primary id, and only links made by seat or by a trusted id ma
 
 - The anchor is `essentials.politicians.id` (our UUID).
 - Every outside person id lives in **`essentials.legislative_politician_id_map`**. Since `CA_0401` it has
-  NOT NULL `id_type` and `id_value`, a foreign key to `politicians`, `UNIQUE (id_type, id_value)`, and a
+  NOT NULL `id_type` and `id_value`, a foreign key to `politicians`, `UNIQUE (politician_id, id_type, id_value)`, and a
   `match_method` of `seat`, `id_crosswalk`, `name` or `manual`. `CA_0402` allows any state's own id as
   `<two-letter state>-<name>` (`mn-lrl`, `ga-member` …).
 - **A copy of an id anywhere else is derived from the map and never edited by hand.** Today that means
   `politicians.bioguide_id` and the Stage 5 `idmap.tsv` files. Where the copy and the map disagree, the
-  map is right and the copy is rebuilt. (Task ID-2 puts the ~946 bioguide ids that live only in
-  `politicians.bioguide_id` into the map. Task ID-5 builds `idmap.tsv` from the map only.)
+  map is right and the copy is rebuilt. Task ID-5 builds `idmap.tsv` from the map only.
+- **One id names one person.** `CA_0401` (2026-11-19) made this a rule: the unique index
+  `uq_leg_id_map_type_value` on `(id_type, id_value)`. A person may still hold many ids (an Open States id,
+  a bioguide id, a LegiScan id …); the rule is per id, not per person.
+  - ⚠ An earlier correction here (2026-12-04, Task ID-2) said this rule did not exist. It read
+    `pg_constraint` only, and the rule is an index, not a constraint. Task ID-4 found the index
+    (2026-12-05) and `CA_0480`'s gate proves it refuses a shared id.
+
+#### `politicians.bioguide_id` (decided 2026-12-04, Chris Andrews)
+
+- **Done:** `CA_0467` put every bioguide id into the map. The column held 601 real ids (an earlier count of
+  1,086 included 485 empty strings); 461 were missing from the map. Each id was checked against
+  unitedstates/congress-legislators: **541 rows are `seat`** (one of our House or Senate terms for the person
+  overlaps an official term of that id on the same seat) and **60 are `name`** (no seat in our data to confirm
+  it: former members now in other offices, and people whose only federal term with us starts in 2027).
+  After it ran, the map and the column agree for all 601 people.
+- **The column's future: move the readers to the map, then retire the column.** It is not dropped yet.
+  About 15 files read it: the federal vote and bill loaders (`src/lib/federal/`, `scripts/federal-bills/`),
+  `scripts/stage5/federal-votes.ts`, `scripts/lib/federalTableRead.ts`, `src/lib/leadershipDrift/`,
+  `src/lib/fecResearch.ts`, `src/lib/fecFinanceSummary.ts`, `scripts/congress-sponsorship-leads.mjs` and a few
+  reports. No frontend reads it, and the API does not return it.
+  - Readers that attach votes or findings read **trusted** rows only, so the 60 `name` ids stop reaching them.
+    That is the intended effect; each of those people needs a seat or crosswalk check before their record links.
+  - **Until the column is dropped, a migration that sets a bioguide id writes the map row and the column in the
+    same file.** The health check (§ 7, item 5) counts any difference.
+  - The column is dropped in its own task, after the last reader has moved and one weekly health check shows
+    no difference.
 
 ### 2. One primary id per level
 
@@ -93,7 +118,14 @@ roll calls and documents from **90000001**. These numbers exist only inside thos
   `legislative_bill_cosponsors` or `legislative_sessions`.
 - The database importer for Open States (Task 3.1) reads Open States' own ids (`ocd-person/…`,
   `ocd-bill/…`, `ocd-vote/…`, session identifiers), not the `convert.py` output.
-- Task ID-4 makes the database refuse them (a CHECK on the LegiScan id ranges).
+- ✅ The database refuses them (`CA_0480`, Task ID-4): CHECK constraints on a `legiscan` id in the map
+  (below 9000001), on `legiscan_dataset_state` and `legiscan` sessions (below 900001), and on `legiscan-`
+  bill and roll-call ids (below 90000001; added NOT VALID on `legislative_bills` and `legislative_votes`, so
+  old rows are not re-read). The same CHECK requires an `openstates` session id to start `openstates:`.
+- `convert.py` writes, per person, how each `people_id` was found (`people_id_found_by` in
+  `.openstates.json` and in each person file): `photo` (a real LegiScan id matched by the legislature's
+  member photo number), `name` (a real id matched by name and chamber), `unknown` (a real id an older run
+  bridged without recording how), `made_up`. Only `photo` is a trusted link; a research tool refuses the rest.
 - Keep `id_registry.json` (in the local LegiScan cache, `.planning/research/legiscan-cache/openstates/`):
   it is the only record of which made-up number stands for which Open States id inside the disk folders.
 
@@ -113,7 +145,7 @@ people who have since left. **A former member's key is also their Open States pe
 Task ID-6 adds a weekly report to job health (`src/lib/jobHealth.ts`, `jobHealthRules.ts`), run after the
 `member-ids` step of `ev-jobs-legiscan`. It counts:
 
-1. **ids pointing at two people.** Should be 0; `UNIQUE (id_type, id_value)` guarantees it, so this
+1. **ids pointing at two people.** Should be 0. The table does not yet guarantee it (see § 1), so this
    count is a control on the index.
 2. **people with two ids of one type.** One today (a Kansas senator holding two LegiScan ids). Id types
    from states that issue a new id per session or chamber move (AZ, SD, WI; VA, KS, MA, MD) are exempt

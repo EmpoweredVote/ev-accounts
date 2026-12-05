@@ -1,0 +1,3612 @@
+{
+ "proposal": "data/legislative-service/2026-12-05-UT-proposal.json",
+ "source": "the Utah Legislature member list (le.utah.gov/data/legislators.json, \"serviceStart\") and rosters by year (le.utah.gov/asp/roster/roster.asp, 1975 to 2026)",
+ "checked": 104,
+ "tally": {
+  "person ON-ROSTER": 103,
+  "span OK-EXACT": 64,
+  "span OK": 65,
+  "span OUTSIDE": 1,
+  "person INCOMPLETE": 12,
+  "span UNKNOWN": 25,
+  "person OFF-ROSTER": 1,
+  "person page-without-ranges": 2,
+  "span UNCHECKED": 2
+ },
+ "notes": [
+  "UT lower 39 Ken Ivory: service with a gap {'lower': [[2011, 2019], [2021, 2026]]} - read by hand",
+  "UT lower 67 Christine F. Watkins: service with a gap {'lower': [[2009, 2012], [2017, 2026]]} - read by hand",
+  "UT lower 7 Ryan D. Wilcox: service with a gap {'lower': [[2009, 2014], [2021, 2026]]} - read by hand"
+ ],
+ "people": {
+  "85eb733f-615f-4709-99ca-d524e793588d": {
+   "full_name": "Rosalba Dominguez",
+   "seat": "lower-35",
+   "page": "https://le.utah.gov/data/legislators.json (DOMINR) and the rosters by year 1975-2026",
+   "page_name": "Rosalba Dominguez",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2025",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "35",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK-EXACT"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "45c54f35-aa6b-498a-88b2-f36e1c3ab553": {
+   "full_name": "Thomas W. Peterson",
+   "seat": "lower-1",
+   "page": "https://le.utah.gov/data/legislators.json (PETERT) and the rosters by year 1975-2026",
+   "page_name": "Thomas W. Peterson",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "September 21, 2022",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "1",
+     "service_start": "2022-09-21",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK-EXACT"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "e05c6491-0a71-4c42-a57a-1447d91e34f0": {
+   "full_name": "Michael J. Petersen",
+   "seat": "lower-2",
+   "page": "https://le.utah.gov/data/legislators.json (PETERM) and the rosters by year 1975-2026",
+   "page_name": "Michael J. Petersen",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2021",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "2",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "3",
+     "service_start": "2021-01-01",
+     "start_precision": "day",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "OK-EXACT"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "8a5e17bd-54c4-405d-9cba-c62d139cc5a9": {
+   "full_name": "Mike Schultz",
+   "seat": "lower-12",
+   "page": "https://le.utah.gov/data/legislators.json (SCHULM) and the rosters by year 1975-2026",
+   "page_name": "Mike Schultz",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2015",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "12",
+     "service_start": "2015-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK-EXACT"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "abf08c5b-b4b6-432d-baf6-25459ca24405": {
+   "full_name": "Jason E. Thompson",
+   "seat": "lower-3",
+   "page": "https://le.utah.gov/data/legislators.json (THOMJA) and the rosters by year 1975-2026",
+   "page_name": "Jason E. Thompson",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2025",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "3",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK-EXACT"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "a77a88dc-e0cb-4ed6-8359-a6541347d49f": {
+   "full_name": "Tiara Auxier",
+   "seat": "lower-4",
+   "page": "https://le.utah.gov/data/legislators.json (AUXIET) and the rosters by year 1975-2026",
+   "page_name": "Tiara Auxier",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2025",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "4",
+     "service_start": "2025-01-21",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "a075db26-e31e-4d94-8a20-ddff7867725a": {
+   "full_name": "Casey Snider",
+   "seat": "lower-5",
+   "page": "https://le.utah.gov/data/legislators.json (SNIDEC) and the rosters by year 1975-2026",
+   "page_name": "Casey Snider",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Appointed October 15, 2018",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "5",
+     "service_start": "2018-10-15",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK-EXACT"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "9c3974cb-355e-49ce-8633-c4450e27e4a8": {
+   "full_name": "Rob Bishop",
+   "seat": "lower-6",
+   "page": "https://le.utah.gov/data/legislators.json (BISHORW) and the rosters by year 1975-2026",
+   "page_name": "Rob Bishop",
+   "page_ranges": {
+    "lower": [
+     [
+      1979,
+      1994
+     ]
+    ]
+   },
+   "page_raw": "May 6, 2026",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "6",
+     "service_start": "2026-05-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [
+    "lower from 1979"
+   ],
+   "earliest_service": 1979
+  },
+  "4bd1e5b2-b848-40a7-86b4-bab6140c525c": {
+   "full_name": "Karen M. Peterson",
+   "seat": "lower-13",
+   "page": "https://le.utah.gov/data/legislators.json (PETERK) and the rosters by year 1975-2026",
+   "page_name": "Karen M. Peterson",
+   "page_ranges": {
+    "lower": [
+     [
+      2022,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 5, 2022",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "13",
+     "service_start": "2022-01-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2022
+  },
+  "9140a0b5-fdfa-4677-984e-0c7d81ffb1ba": {
+   "full_name": "Ryan D. Wilcox",
+   "seat": "lower-7",
+   "page": "https://le.utah.gov/data/legislators.json (WILCORD) and the rosters by year 1975-2026",
+   "page_name": "Ryan D. Wilcox",
+   "page_ranges": {
+    "lower": [
+     [
+      2009,
+      2014
+     ],
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Served 2008-2014, January 1, 2021",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "7",
+     "service_start": "2021-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK-EXACT"
+    },
+    {
+     "chamber": "lower",
+     "district": "7",
+     "service_start": "2011-01-01",
+     "start_precision": "day",
+     "service_end": "2014-12-31",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2009"
+   ],
+   "earliest_service": 2009
+  },
+  "64bfee8f-81f4-4d4a-9caf-4ec6e948b547": {
+   "full_name": "Jason B. Kyle",
+   "seat": "lower-8",
+   "page": "https://le.utah.gov/data/legislators.json (KYLEJB) and the rosters by year 1975-2026",
+   "page_name": "Jason B. Kyle",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2023",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "8",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK-EXACT"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "4443756f-3108-4399-940e-5632c7ad3ca0": {
+   "full_name": "Nicholeen P. Peck",
+   "seat": "lower-28",
+   "page": "https://le.utah.gov/data/legislators.json (PECKNI) and the rosters by year 1975-2026",
+   "page_name": "Nicholeen P. Peck",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2025",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "28",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK-EXACT"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "78af9e6a-adcb-4003-b719-32fe035feae8": {
+   "full_name": "Ashlee Matthews",
+   "seat": "lower-37",
+   "page": "https://le.utah.gov/data/legislators.json (MATTHA) and the rosters by year 1975-2026",
+   "page_name": "Ashlee Matthews",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2021",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "37",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "38",
+     "service_start": "2021-01-01",
+     "start_precision": "day",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "OK-EXACT"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "10272f06-05cc-46ae-b2d0-0f2a68d44728": {
+   "full_name": "Bridger Bolinder",
+   "seat": "lower-29",
+   "page": "https://le.utah.gov/data/legislators.json (BOLINB) and the rosters by year 1975-2026",
+   "page_name": "Bridger Bolinder",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2023",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "29",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK-EXACT"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "3ea1438a-880b-476f-972d-4cd8d020e376": {
+   "full_name": "Jake Fitisemanu",
+   "seat": "lower-30",
+   "page": "https://le.utah.gov/data/legislators.json (FITISJ) and the rosters by year 1975-2026",
+   "page_name": "Jake Fitisemanu",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2025",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "30",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK-EXACT"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "fff09fb0-57ee-479f-bea1-6548cf622167": {
+   "full_name": "Verona Mauga",
+   "seat": "lower-31",
+   "page": "https://le.utah.gov/data/legislators.json (MAUGAV) and the rosters by year 1975-2026",
+   "page_name": "Verona Mauga",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2025",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "31",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK-EXACT"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "2798f59a-89d5-4a09-8d6b-252c91ce337e": {
+   "full_name": "Cheryl K. Acton",
+   "seat": "lower-38",
+   "page": "https://le.utah.gov/data/legislators.json (ACTONCK) and the rosters by year 1975-2026",
+   "page_name": "Cheryl K. Acton",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Appointed September 9, 2017",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "38",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "43",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "74da1006-5f57-476d-91b9-4a158ebc7c6d": {
+   "full_name": "Clinton Okerlund",
+   "seat": "lower-42",
+   "page": "https://le.utah.gov/data/legislators.json (OKERLC) and the rosters by year 1975-2026",
+   "page_name": "Clinton Okerlund",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2025",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "42",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK-EXACT"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "4956e47c-d051-4adf-a558-5f29c9f7e854": {
+   "full_name": "Andrew Stoddard",
+   "seat": "lower-40",
+   "page": "https://le.utah.gov/data/legislators.json (STODDA) and the rosters by year 1975-2026",
+   "page_name": "Andrew Stoddard",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2019",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "40",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "44",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "OK-EXACT"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "4dede46d-7aae-44e0-bc1b-b7246279fc75": {
+   "full_name": "John Arthur",
+   "seat": "lower-41",
+   "page": "https://le.utah.gov/data/legislators.json (ARTHUJ) and the rosters by year 1975-2026",
+   "page_name": "John Arthur",
+   "page_ranges": {
+    "lower": [
+     [
+      2026,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "December 9, 2025",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "41",
+     "service_start": "2025-12-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2026
+  },
+  "a3764449-b9d2-48f2-ac15-076a47ef11fb": {
+   "full_name": "Jordan D. Teuscher",
+   "seat": "lower-44",
+   "page": "https://le.utah.gov/data/legislators.json (TEUSCJ) and the rosters by year 1975-2026",
+   "page_name": "Jordan D. Teuscher",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2021",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "44",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "42",
+     "service_start": "2021-01-01",
+     "start_precision": "day",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "OK-EXACT"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "9a925e6b-6a07-4cba-abc0-3425b45e9331": {
+   "full_name": "Calvin Roberts",
+   "seat": "lower-46",
+   "page": "https://le.utah.gov/data/legislators.json (ROBERC) and the rosters by year 1975-2026",
+   "page_name": "Calvin Roberts",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2025",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "46",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK-EXACT"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "6b4748cf-5c32-4a6e-9476-80e2ed7d8d7d": {
+   "full_name": "Mark A. Strong",
+   "seat": "lower-47",
+   "page": "https://le.utah.gov/data/legislators.json (STRONMA) and the rosters by year 1975-2026",
+   "page_name": "Mark A. Strong",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2019",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "47",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "41",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "OK-EXACT"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "01eac4cc-d6f2-4b33-ab5f-c3d4d2b93dc0": {
+   "full_name": "Doug Fiefia",
+   "seat": "lower-48",
+   "page": "https://le.utah.gov/data/legislators.json (FIEFID) and the rosters by year 1975-2026",
+   "page_name": "Doug Fiefia",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2025",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "48",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK-EXACT"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "7ebd1d5d-f51f-49fd-98df-3e5223e49208": {
+   "full_name": "Stephanie Gricius",
+   "seat": "lower-50",
+   "page": "https://le.utah.gov/data/legislators.json (GRICIS) and the rosters by year 1975-2026",
+   "page_name": "Stephanie Gricius",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2023",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "50",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK-EXACT"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "b93948f7-8dbd-4229-93dd-8702c2695e76": {
+   "full_name": "Scott D. Sandall",
+   "seat": "upper-1",
+   "page": "https://le.utah.gov/data/legislators.json (SANDASD) and the rosters by year 1975-2026",
+   "page_name": "Scott D. Sandall",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2018
+     ]
+    ],
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "2015-2018 Utah House of Representatives; 2019 Senate",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "1",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "17",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2015"
+   ],
+   "earliest_service": 2015
+  },
+  "2d53f024-b180-47c1-9035-90835bc1ab2b": {
+   "full_name": "Wayne A. Harper",
+   "seat": "upper-16",
+   "page": "https://le.utah.gov/data/legislators.json (HARPEWA) and the rosters by year 1975-2026",
+   "page_name": "Wayne A. Harper",
+   "page_ranges": {
+    "lower": [
+     [
+      1997,
+      2012
+     ]
+    ],
+    "upper": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "House of Representatives January 1, 1997 - December 31, 2012; Senate January 1, 2013",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "16",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "6",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [
+    "lower from 1997"
+   ],
+   "earliest_service": 1997
+  },
+  "98f08e54-df08-43df-ba89-2cabd738d6bb": {
+   "full_name": "Chris H. Wilson",
+   "seat": "upper-2",
+   "page": "https://le.utah.gov/data/legislators.json (WILSOCH) and the rosters by year 1975-2026",
+   "page_name": "Chris H. Wilson",
+   "page_ranges": {
+    "upper": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2021",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "2",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "25",
+     "service_start": "2021-01-01",
+     "start_precision": "day",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "OK-EXACT"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "5ad69df3-3a03-45ed-9156-bcac82c93167": {
+   "full_name": "Calvin R. Musselman",
+   "seat": "upper-4",
+   "page": "https://le.utah.gov/data/legislators.json (MUSSECR) and the rosters by year 1975-2026",
+   "page_name": "Calvin R. Musselman",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2024
+     ]
+    ],
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2019",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "4",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "9",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": "2025-01-01",
+     "end_precision": "day",
+     "verdict": "OK-EXACT"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "93376853-c225-430c-bf89-dfee26c6c964": {
+   "full_name": "Karen Kwan",
+   "seat": "upper-12",
+   "page": "https://le.utah.gov/data/legislators.json (KWANK) and the rosters by year 1975-2026",
+   "page_name": "Karen Kwan",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2022
+     ]
+    ],
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2017",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "12",
+     "service_start": "2023-01-17",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "34",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-16",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "d8e92dad-6bb0-46e3-9c43-c3b7b3599d77": {
+   "full_name": "Jerry W Stevenson",
+   "seat": "upper-6",
+   "page": "https://le.utah.gov/data/legislators.json (STEVEJW) and the rosters by year 1975-2026",
+   "page_name": "Jerry W Stevenson",
+   "page_ranges": {
+    "upper": [
+     [
+      2010,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Appointed January 25, 2010",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "6",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "21",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2010
+  },
+  "34c55402-b570-4746-b6ca-70da00eac4d3": {
+   "full_name": "J. Stuart Adams",
+   "seat": "upper-7",
+   "page": "https://le.utah.gov/data/legislators.json (ADAMSJS) and the rosters by year 1975-2026",
+   "page_name": "J. Stuart Adams",
+   "page_ranges": {
+    "lower": [
+     [
+      2003,
+      2006
+     ]
+    ],
+    "upper": [
+     [
+      2010,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "2010 ",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "7",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "22",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [
+    "lower from 2003"
+   ],
+   "earliest_service": 2003
+  },
+  "612392b2-ab46-4287-a2fd-c74ae0961198": {
+   "full_name": "Todd Weiler",
+   "seat": "upper-8",
+   "page": "https://le.utah.gov/data/legislators.json (WEILET) and the rosters by year 1975-2026",
+   "page_name": "Todd Weiler",
+   "page_ranges": {
+    "upper": [
+     [
+      2012,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 13, 2012",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "8",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "23",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2012
+  },
+  "a02441f2-b338-45b1-bdf8-208b6bcc21b0": {
+   "full_name": "Nate Blouin",
+   "seat": "upper-13",
+   "page": "https://le.utah.gov/data/legislators.json (BLOUIN) and the rosters by year 1975-2026",
+   "page_name": "Nate Blouin",
+   "page_ranges": {
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2023",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "13",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK-EXACT"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "21786f7a-a6e5-4011-ac87-cecc01a10f9e": {
+   "full_name": "Jen Plumb",
+   "seat": "upper-9",
+   "page": "https://le.utah.gov/data/legislators.json (PLUMBJ) and the rosters by year 1975-2026",
+   "page_name": "Jen Plumb",
+   "page_ranges": {
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2023",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "9",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK-EXACT"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "bccbcc1f-50fe-4d76-8d1d-528ebbf800bf": {
+   "full_name": "Luz Escamilla",
+   "seat": "upper-10",
+   "page": "https://le.utah.gov/data/legislators.json (ESCAML) and the rosters by year 1975-2026",
+   "page_name": "Luz Escamilla",
+   "page_ranges": {
+    "upper": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2009",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "10",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "1",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "c361d768-2253-4731-954d-5df8b132b42e": {
+   "full_name": "Lincoln Fillmore",
+   "seat": "upper-17",
+   "page": "https://le.utah.gov/data/legislators.json (FILLML) and the rosters by year 1975-2026",
+   "page_name": "Lincoln Fillmore",
+   "page_ranges": {
+    "upper": [
+     [
+      2016,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Appointed January 5, 2016",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "17",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "10",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2022-12-31",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2016
+  },
+  "4f896b69-d922-4838-b54d-51a00a452e08": {
+   "full_name": "Stephanie Pitcher",
+   "seat": "upper-14",
+   "page": "https://le.utah.gov/data/legislators.json (PITCHS) and the rosters by year 1975-2026",
+   "page_name": "Stephanie Pitcher",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2022
+     ]
+    ],
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2019",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "14",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "40",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "OK-EXACT"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "497f54d5-f52e-4f0c-971d-dab4d65e8014": {
+   "full_name": "Kathleen A. Riebe",
+   "seat": "upper-15",
+   "page": "https://le.utah.gov/data/legislators.json (RIEBEK) and the rosters by year 1975-2026",
+   "page_name": "Kathleen A. Riebe",
+   "page_ranges": {
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2019",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "15",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "8",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "OK-EXACT"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "29a72e61-eb0b-44da-b535-974993a59838": {
+   "full_name": "Kirk A. Cullimore",
+   "seat": "upper-19",
+   "page": "https://le.utah.gov/data/legislators.json (CULLIKA) and the rosters by year 1975-2026",
+   "page_name": "Kirk A. Cullimore",
+   "page_ranges": {
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2019",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "19",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "9",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "OK-EXACT"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "6ca52345-ae36-4d19-8058-334f66076ee4": {
+   "full_name": "Daniel McCay",
+   "seat": "upper-18",
+   "page": "https://le.utah.gov/data/legislators.json (MCCAYD) and the rosters by year 1975-2026",
+   "page_name": "Daniel McCay",
+   "page_ranges": {
+    "lower": [
+     [
+      2012,
+      2018
+     ]
+    ],
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Appointed to House on January 20, 2012; Elected to Senate January 1, 2019",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "18",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "41",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2019-01-01",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    },
+    {
+     "chamber": "upper",
+     "district": "11",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2012
+  },
+  "8108dfd3-1039-4eab-b175-091d120ee213": {
+   "full_name": "Ronald M. Winterton",
+   "seat": "upper-20",
+   "page": "https://le.utah.gov/data/legislators.json (WINTER) and the rosters by year 1975-2026",
+   "page_name": "Ronald M. Winterton",
+   "page_ranges": {
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2019",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "20",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "26",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "OK-EXACT"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "a352d492-ecaf-45bd-b352-8c9a2cc9cc18": {
+   "full_name": "Heidi Balderree",
+   "seat": "upper-22",
+   "page": "https://le.utah.gov/data/legislators.json (BALDEH) and the rosters by year 1975-2026",
+   "page_name": "Heidi Balderree",
+   "page_ranges": {
+    "upper": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "October 17, 2023",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "22",
+     "service_start": "2023-10-17",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK-EXACT"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "dd75cf82-f0b2-4820-9356-28ccf0ee58f9": {
+   "full_name": "Keith Grover",
+   "seat": "upper-23",
+   "page": "https://le.utah.gov/data/legislators.json (GROVEK) and the rosters by year 1975-2026",
+   "page_name": "Keith Grover",
+   "page_ranges": {
+    "lower": [
+     [
+      2007,
+      2018
+     ]
+    ],
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2007",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "23",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2007",
+    "upper from 2019"
+   ],
+   "earliest_service": 2007
+  },
+  "80ec24cb-49d4-48a4-bc01-58d33caf15d7": {
+   "full_name": "Keven J. Stratton",
+   "seat": "upper-24",
+   "page": "https://le.utah.gov/data/legislators.json (STRATKJ) and the rosters by year 1975-2026",
+   "page_name": "Keven J. Stratton",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2024
+     ]
+    ],
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Appointed May 8, 2012",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "24",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "58",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": "2025-01-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "48",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "a7cc7fe1-b491-4498-bab5-3f3661987abb": {
+   "full_name": "Michael K. McKell",
+   "seat": "upper-25",
+   "page": "https://le.utah.gov/data/legislators.json (MCKELMK) and the rosters by year 1975-2026",
+   "page_name": "Michael K. McKell",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2020
+     ]
+    ],
+    "upper": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2013",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "25",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "66",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2020-12-31",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    },
+    {
+     "chamber": "upper",
+     "district": "7",
+     "service_start": "2021-01-01",
+     "start_precision": "day",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "f01f1d5b-aeca-4548-bd39-14137e552422": {
+   "full_name": "David P. Hinkins",
+   "seat": "upper-26",
+   "page": "https://le.utah.gov/data/legislators.json (HINKIDP) and the rosters by year 1975-2026",
+   "page_name": "David P. Hinkins",
+   "page_ranges": {
+    "upper": [
+     [
+      2009,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2009",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "26",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "27",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2009
+  },
+  "53162004-fa67-42f7-a2f8-6289dc8237b2": {
+   "full_name": "Derrin R. Owens",
+   "seat": "upper-27",
+   "page": "https://le.utah.gov/data/legislators.json (OWENSD) and the rosters by year 1975-2026",
+   "page_name": "Derrin R. Owens",
+   "page_ranges": {
+    "lower": [
+     [
+      2016,
+      2020
+     ]
+    ],
+    "upper": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "2015",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "27",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2016",
+    "upper from 2021"
+   ],
+   "earliest_service": 2016
+  },
+  "34fcabbb-bbc3-44fc-bd7e-32c05d7abd42": {
+   "full_name": "Evan J. Vickers",
+   "seat": "upper-28",
+   "page": "https://le.utah.gov/data/legislators.json (VICKEEJ) and the rosters by year 1975-2026",
+   "page_name": "Evan J. Vickers",
+   "page_ranges": {
+    "lower": [
+     [
+      2009,
+      2012
+     ]
+    ],
+    "upper": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Utah House of Representatives 2009-2012",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "28",
+     "service_start": "2013-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2009"
+   ],
+   "earliest_service": 2009
+  },
+  "389df734-b0a0-4223-befd-e02105c4160b": {
+   "full_name": "Don L. Ipson",
+   "seat": "upper-29",
+   "page": "https://le.utah.gov/data/legislators.json (IPSONDL) and the rosters by year 1975-2026",
+   "page_name": "Don L. Ipson",
+   "page_ranges": {
+    "lower": [
+     [
+      2009,
+      2016
+     ]
+    ],
+    "upper": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2009",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "29",
+     "service_start": "2016-09-21",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2009"
+   ],
+   "earliest_service": 2009
+  },
+  "70b5e5a8-2ae4-454e-b75e-adb200b7b91d": {
+   "full_name": "Emily Buss",
+   "seat": "upper-11",
+   "page": "https://le.utah.gov/data/legislators.json (BUSSEM) and the rosters by year 1975-2026",
+   "page_name": "Emily Buss",
+   "page_ranges": {
+    "upper": [
+     [
+      2026,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "December 17, 2025",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "11",
+     "service_start": "2025-12-17",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK-EXACT"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2026
+  },
+  "070c1c1c-ac9d-42e0-bff2-3f4467504cba": {
+   "full_name": "Brady Brammer",
+   "seat": "upper-21",
+   "page": "https://le.utah.gov/data/legislators.json (BRAMMB) and the rosters by year 1975-2026",
+   "page_name": "Brady Brammer",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2024
+     ]
+    ],
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2019",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "21",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "54",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": "2025-01-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "27",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "OK-EXACT"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "8aeb0ff5-e0b0-4933-8e97-5be1339e4729": {
+   "full_name": "Ann Millner",
+   "seat": "upper-5",
+   "page": "https://le.utah.gov/data/legislators.json (MILLNA) and the rosters by year 1975-2026",
+   "page_name": "Ann Millner",
+   "page_ranges": {
+    "upper": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 2015-Present",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "5",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "18",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "d8daeb9d-2437-4864-9efd-6031291fed86": {
+   "full_name": "John D. Johnson",
+   "seat": "upper-3",
+   "page": "https://le.utah.gov/data/legislators.json (JOHNSJD) and the rosters by year 1975-2026",
+   "page_name": "John D. Johnson",
+   "page_ranges": {
+    "upper": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2021",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "3",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "19",
+     "service_start": "2021-01-01",
+     "start_precision": "day",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "OK-EXACT"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "09e74af3-fef0-4ec2-9cda-6cce28ebae3a": {
+   "full_name": "Paul A. Cutler",
+   "seat": "lower-18",
+   "page": "https://le.utah.gov/data/legislators.json (CUTLEP) and the rosters by year 1975-2026",
+   "page_name": "Paul A. Cutler",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2023",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "18",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK-EXACT"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "96578195-c3dd-4f9a-b912-187dbb58c4ad": {
+   "full_name": "Jake Sawyer",
+   "seat": "lower-9",
+   "page": "https://le.utah.gov/data/legislators.json (SAWYEJ) and the rosters by year 1975-2026",
+   "page_name": "Jake Sawyer",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2025",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "9",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK-EXACT"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "da3ae2d0-95ab-4292-9d49-51f4576fe56b": {
+   "full_name": "Karianne Lisonbee",
+   "seat": "lower-14",
+   "page": "https://le.utah.gov/data/legislators.json (LISONK) and the rosters by year 1975-2026",
+   "page_name": "Karianne Lisonbee",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2017",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "14",
+     "service_start": "2017-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK-EXACT"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "7dcc0201-74b6-46f9-a567-2b4258656ebe": {
+   "full_name": "Jill Koford",
+   "seat": "lower-10",
+   "page": "https://le.utah.gov/data/legislators.json (KOFORJ) and the rosters by year 1975-2026",
+   "page_name": "Jill Koford",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2025",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "10",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK-EXACT"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "e1e4e88b-bfd0-4c16-8e95-72c51b59c1f4": {
+   "full_name": "Katy Hall",
+   "seat": "lower-11",
+   "page": "https://le.utah.gov/data/legislators.json (HALLK) and the rosters by year 1975-2026",
+   "page_name": "Katy Hall",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2023",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "11",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK-EXACT"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "93216d36-4824-4817-823e-a3e0dcbd1f7f": {
+   "full_name": "Ariel Defay",
+   "seat": "lower-15",
+   "page": "https://le.utah.gov/data/legislators.json (DEFAYA) and the rosters by year 1975-2026",
+   "page_name": "Ariel Defay",
+   "page_ranges": {
+    "lower": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "November 15, 2023",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "15",
+     "service_start": "2023-11-15",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK-EXACT"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "50ed5ba3-8c72-46f8-8369-91d7734908a6": {
+   "full_name": "Trevor Lee",
+   "seat": null,
+   "page": null,
+   "page_name": null,
+   "page_ranges": null,
+   "page_raw": null,
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "9cccdb83-cf9e-48ef-97b5-6da255733f74": {
+   "full_name": "Raymond P. Ward",
+   "seat": "lower-19",
+   "page": "https://le.utah.gov/data/legislators.json (WARDR) and the rosters by year 1975-2026",
+   "page_name": "Raymond P. Ward",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2015",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "19",
+     "service_start": "2015-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK-EXACT"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "2b2cf5ad-b226-48f6-a49b-616805019c35": {
+   "full_name": "Stewart E. Barlow",
+   "seat": "lower-17",
+   "page": "https://le.utah.gov/data/legislators.json (BARLOSE) and the rosters by year 1975-2026",
+   "page_name": "Stewart E. Barlow",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Appointed September 1, 2011",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "17",
+     "service_start": "2011-09-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK-EXACT"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  },
+  "c5d4b275-055f-4950-884e-96f63cf36bbd": {
+   "full_name": "Sandra Hollins",
+   "seat": "lower-21",
+   "page": "https://le.utah.gov/data/legislators.json (HOLLIS) and the rosters by year 1975-2026",
+   "page_name": "Sandra Hollins",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2015",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "21",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "23",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "acd23e3e-ef4c-451e-b227-e9c2b0c8a4cc": {
+   "full_name": "Melissa G. Ballard",
+   "seat": "lower-20",
+   "page": "https://le.utah.gov/data/legislators.json (BALLAMG) and the rosters by year 1975-2026",
+   "page_name": "Melissa G. Ballard",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2019",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "20",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK-EXACT"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "633a3500-8458-4719-bd0e-38c161321707": {
+   "full_name": "Jennifer Dailey-Provost",
+   "seat": "lower-22",
+   "page": "https://le.utah.gov/data/legislators.json (DAILEJ) and the rosters by year 1975-2026",
+   "page_name": "Jennifer Dailey-Provost",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2019",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "22",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "24",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "OK-EXACT"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "399b6cdd-f76b-4ef1-8cd1-4e30bce075b0": {
+   "full_name": "Hoang Nguyen",
+   "seat": "lower-23",
+   "page": "https://le.utah.gov/data/legislators.json (NGUYEH) and the rosters by year 1975-2026",
+   "page_name": "Hoang Nguyen",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2025",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "23",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK-EXACT"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "1e779b2b-8847-4542-9a73-1192c60eca40": {
+   "full_name": "Grant Amjad Miller",
+   "seat": "lower-24",
+   "page": "https://le.utah.gov/data/legislators.json (MILLGR) and the rosters by year 1975-2026",
+   "page_name": "Grant Amjad Miller",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2025",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "24",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK-EXACT"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "00af7081-b2f4-4b2d-add0-dd1c3d3b4787": {
+   "full_name": "Angela Romero",
+   "seat": "lower-25",
+   "page": "https://le.utah.gov/data/legislators.json (ROMERAY) and the rosters by year 1975-2026",
+   "page_name": "Angela Romero",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2013",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "25",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "26",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "ad15088a-caab-4234-ad12-a1aa0d148d5b": {
+   "full_name": "Matt MacPherson",
+   "seat": "lower-26",
+   "page": "https://le.utah.gov/data/legislators.json (MACPHM) and the rosters by year 1975-2026",
+   "page_name": "Matt MacPherson",
+   "page_ranges": {
+    "lower": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "October 10, 2023",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "26",
+     "service_start": "2023-10-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK-EXACT"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "c515ad70-3ced-4c95-b697-f3260bd80a71": {
+   "full_name": "Anthony E. Loubet",
+   "seat": "lower-27",
+   "page": "https://le.utah.gov/data/legislators.json (LOUBEA) and the rosters by year 1975-2026",
+   "page_name": "Anthony E. Loubet",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2023",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "27",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK-EXACT"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "01e8e34b-dc2e-47af-8c1b-e57e7c51da5e": {
+   "full_name": "Sahara Hayes",
+   "seat": "lower-32",
+   "page": "https://le.utah.gov/data/legislators.json (HAYESS) and the rosters by year 1975-2026",
+   "page_name": "Sahara Hayes",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2023",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "32",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK-EXACT"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "38aec107-ca28-454a-a7f0-d9225fcd4d8b": {
+   "full_name": "Doug Owens",
+   "seat": "lower-33",
+   "page": "https://le.utah.gov/data/legislators.json (OWENSDO) and the rosters by year 1975-2026",
+   "page_name": "Doug Owens",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2021",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "33",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "36",
+     "service_start": "2021-01-01",
+     "start_precision": "day",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "OK-EXACT"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "025945fe-7ea8-40aa-8ead-f7b8d5dfca29": {
+   "full_name": "Carol S. Moss",
+   "seat": "lower-34",
+   "page": "https://le.utah.gov/data/legislators.json (MOSSCS) and the rosters by year 1975-2026",
+   "page_name": "Carol S. Moss",
+   "page_ranges": {
+    "lower": [
+     [
+      2001,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2001",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "34",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "37",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2001
+  },
+  "f3c4cdf1-724e-43d6-ad59-70573badae75": {
+   "full_name": "Ken Ivory",
+   "seat": "lower-39",
+   "page": "https://le.utah.gov/data/legislators.json (IVORYK) and the rosters by year 1975-2026",
+   "page_name": "Ken Ivory",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2019
+     ],
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2011",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "39",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "47",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2019-08-19",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    },
+    {
+     "chamber": "lower",
+     "district": "47",
+     "service_start": "2021-11-17",
+     "start_precision": "day",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  },
+  "2627f1da-6783-4e12-911d-f54dfd2a7f42": {
+   "full_name": "James A. Dunnigan",
+   "seat": "lower-36",
+   "page": "https://le.utah.gov/data/legislators.json (DUNNIJA) and the rosters by year 1975-2026",
+   "page_name": "James A. Dunnigan",
+   "page_ranges": {
+    "lower": [
+     [
+      2003,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2003",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "36",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "39",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2003
+  },
+  "3e569f2a-041d-43e2-a96f-e007eb7d6656": {
+   "full_name": "Steve Eliason",
+   "seat": "lower-43",
+   "page": "https://le.utah.gov/data/legislators.json (ELIASS) and the rosters by year 1975-2026",
+   "page_name": "Steve Eliason",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2011",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "43",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "45",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  },
+  "d2d9d65d-138a-4b40-a4de-88642f35ec15": {
+   "full_name": "Tracy Miller",
+   "seat": "lower-45",
+   "page": "https://le.utah.gov/data/legislators.json (MILLET) and the rosters by year 1975-2026",
+   "page_name": "Tracy Miller",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2025",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "45",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK-EXACT"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "99198363-2ac9-4b56-9d80-7abfe7b2a01a": {
+   "full_name": "Candice B. Pierucci",
+   "seat": "lower-49",
+   "page": "https://le.utah.gov/data/legislators.json (PIERUC) and the rosters by year 1975-2026",
+   "page_name": "Candice B. Pierucci",
+   "page_ranges": {
+    "lower": [
+     [
+      2020,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Appointed November 5, 2019",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "49",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "52",
+     "service_start": "2019-11-05",
+     "start_precision": "day",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "OK-EXACT"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2020
+  },
+  "ef01b369-5092-4548-bfc3-e3fd611b1039": {
+   "full_name": "Leah Hansen",
+   "seat": "lower-51",
+   "page": "https://le.utah.gov/data/legislators.json (LHANSEN) and the rosters by year 1975-2026",
+   "page_name": "Leah Hansen",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "July 29, 2025",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "51",
+     "service_start": "2025-08-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "63901c61-d007-4cbd-b3bc-c50a4eaa73f3": {
+   "full_name": "Lisa Shepherd",
+   "seat": "lower-61",
+   "page": "https://le.utah.gov/data/legislators.json (SHEPHL) and the rosters by year 1975-2026",
+   "page_name": "Lisa Shepherd",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2025",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "61",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK-EXACT"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "a42272fb-f41b-4a64-86d5-a0a0eeec5b82": {
+   "full_name": "A. Cory Maloy",
+   "seat": "lower-52",
+   "page": "https://le.utah.gov/data/legislators.json (MALOYC) and the rosters by year 1975-2026",
+   "page_name": "A. Cory Maloy",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2017",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "52",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "6",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "2fa5347c-fb56-443d-8f1d-c1bff270bf9e": {
+   "full_name": "Kay J. Christofferson",
+   "seat": "lower-53",
+   "page": "https://le.utah.gov/data/legislators.json (CHRISKJ) and the rosters by year 1975-2026",
+   "page_name": "Kay J. Christofferson",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2013",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "53",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "56",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "596c0496-20ba-41f6-8b9a-f511bc7c2de8": {
+   "full_name": "Kristen Chevrier",
+   "seat": "lower-54",
+   "page": "https://le.utah.gov/data/legislators.json (CHEVRK) and the rosters by year 1975-2026",
+   "page_name": "Kristen Chevrier",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2025",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "54",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK-EXACT"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "0b36a14c-3d2d-4e05-88ab-47a738d1283b": {
+   "full_name": "Norman K Thurston",
+   "seat": "lower-62",
+   "page": "https://le.utah.gov/data/legislators.json (THURSNK) and the rosters by year 1975-2026",
+   "page_name": "Norman K Thurston",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2015",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "62",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "64",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "8928852d-0688-431b-aad2-bf55275583fb": {
+   "full_name": "Jon Hawkins",
+   "seat": "lower-55",
+   "page": "https://le.utah.gov/data/legislators.json (HAWKIJ) and the rosters by year 1975-2026",
+   "page_name": "Jon Hawkins",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2019",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "55",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "57",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "OK-EXACT"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "61816aa4-4de0-4e1a-a249-cea5e2a8d169": {
+   "full_name": "Val L. Peterson",
+   "seat": "lower-56",
+   "page": "https://le.utah.gov/data/legislators.json (PETERVL) and the rosters by year 1975-2026",
+   "page_name": "Val L. Peterson",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2011",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "56",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "59",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  },
+  "a3b3d1db-2305-452a-9d53-2627547d751f": {
+   "full_name": "Christine F. Watkins",
+   "seat": "lower-67",
+   "page": "https://le.utah.gov/data/legislators.json (WATKICF) and the rosters by year 1975-2026",
+   "page_name": "Christine F. Watkins",
+   "page_ranges": {
+    "lower": [
+     [
+      2009,
+      2012
+     ],
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2017",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "67",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "69",
+     "service_start": "2011-01-01",
+     "start_precision": "day",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2009"
+   ],
+   "earliest_service": 2009
+  },
+  "ec7d4cce-d016-48ba-82d1-4f246d44542e": {
+   "full_name": "Nelson T. Abbott",
+   "seat": "lower-57",
+   "page": "https://le.utah.gov/data/legislators.json (ABBOTN) and the rosters by year 1975-2026",
+   "page_name": "Nelson T. Abbott",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2021",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "57",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "60",
+     "service_start": "2021-01-01",
+     "start_precision": "day",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "OK-EXACT"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "bca7a17c-82d9-4cbc-8858-7763d4c5fe87": {
+   "full_name": "Stephen L. Whyte",
+   "seat": "lower-63",
+   "page": "https://le.utah.gov/data/legislators.json (WHYTESL) and the rosters by year 1975-2026",
+   "page_name": "Stephen L. Whyte",
+   "page_ranges": {
+    "lower": [
+     [
+      2022,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "November 9, 2021 Appointed",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "63",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "65",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2022
+  },
+  "f214eee8-0e54-450a-8a2b-1ca8ce8e9182": {
+   "full_name": "David Shallenberger",
+   "seat": "lower-58",
+   "page": "https://le.utah.gov/data/legislators.json (SHALLD) and the rosters by year 1975-2026",
+   "page_name": "David Shallenberger",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2025",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "58",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK-EXACT"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "01a5c863-c3f4-4a6b-aaa5-99eb8235a183": {
+   "full_name": "Mike L. Kohler",
+   "seat": "lower-59",
+   "page": "https://le.utah.gov/data/legislators.json (KOHLEM) and the rosters by year 1975-2026",
+   "page_name": "Mike L. Kohler",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2021",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "59",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "54",
+     "service_start": "2021-01-01",
+     "start_precision": "day",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "OK-EXACT"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "e5c70a0f-1b0a-4ea2-b159-a4d421223929": {
+   "full_name": "Grant Pace",
+   "seat": "lower-60",
+   "page": "https://le.utah.gov/data/legislators.json (PACEG) and the rosters by year 1975-2026",
+   "page_name": "Grant Pace",
+   "page_ranges": {},
+   "page_raw": "May 6, 2026",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "60",
+     "service_start": "2026-05-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "UNCHECKED"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "b86c57b4-9835-4fa3-8924-c52e52f19a66": {
+   "full_name": "Jackie Larson",
+   "seat": "lower-64",
+   "page": "https://le.utah.gov/data/legislators.json (LARSOJ) and the rosters by year 1975-2026",
+   "page_name": "Jackie Larson",
+   "page_ranges": {},
+   "page_raw": "May 6, 2026",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "64",
+     "service_start": "2026-05-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "UNCHECKED"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "2477ac16-810e-4d5c-a71e-a4f3b8f29d1e": {
+   "full_name": "Doug Welton",
+   "seat": "lower-65",
+   "page": "https://le.utah.gov/data/legislators.json (WELTOD) and the rosters by year 1975-2026",
+   "page_name": "Doug Welton",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2021",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "65",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "67",
+     "service_start": "2021-01-01",
+     "start_precision": "day",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "OK-EXACT"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "6cbb80d7-e32b-4ea8-9073-463e0e7c918a": {
+   "full_name": "Carl R. Albrecht",
+   "seat": "lower-70",
+   "page": "https://le.utah.gov/data/legislators.json (ALBRECR) and the rosters by year 1975-2026",
+   "page_name": "Carl R. Albrecht",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2017",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "70",
+     "service_start": "2017-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK-EXACT"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "09814c92-af5a-417c-b0fb-00d2a6f74451": {
+   "full_name": "Troy Shelley",
+   "seat": "lower-66",
+   "page": "https://le.utah.gov/data/legislators.json (SHELLT) and the rosters by year 1975-2026",
+   "page_name": "Troy Shelley",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2025",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "66",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK-EXACT"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "7dc8a341-6d22-48d9-b8fe-2c75fa3a3de5": {
+   "full_name": "Scott H. Chew",
+   "seat": "lower-68",
+   "page": "https://le.utah.gov/data/legislators.json (CHEWSH) and the rosters by year 1975-2026",
+   "page_name": "Scott H. Chew",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2015",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "68",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "55",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "1fefd1fe-b5d8-41ab-aac6-926ca8f6fee8": {
+   "full_name": "Logan Monson",
+   "seat": "lower-69",
+   "page": "https://le.utah.gov/data/legislators.json (MONSOL) and the rosters by year 1975-2026",
+   "page_name": "Logan Monson",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2025",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "69",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK-EXACT"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "9dc08f3d-5bef-4291-b385-edcfecdecbbf": {
+   "full_name": "Rex P. Shipp",
+   "seat": "lower-71",
+   "page": "https://le.utah.gov/data/legislators.json (SHIPPRP) and the rosters by year 1975-2026",
+   "page_name": "Rex P. Shipp",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2019",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "71",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "72",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "OK-EXACT"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "d5daa5b6-b5f4-45ba-a471-99d14c779afd": {
+   "full_name": "Joseph Elison",
+   "seat": "lower-72",
+   "page": "https://le.utah.gov/data/legislators.json (ELISOJ) and the rosters by year 1975-2026",
+   "page_name": "Joseph Elison",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2023",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "72",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK-EXACT"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "18798e94-2388-4f8c-96f1-f166aec1a9f7": {
+   "full_name": "Colin W. Jack",
+   "seat": "lower-73",
+   "page": "https://le.utah.gov/data/legislators.json (JACKC) and the rosters by year 1975-2026",
+   "page_name": "Colin W. Jack",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "July, 2022",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "73",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "01596122-3988-48db-a789-ed66c47ea76c": {
+   "full_name": "R. Neil Walter",
+   "seat": "lower-74",
+   "page": "https://le.utah.gov/data/legislators.json (WALTER) and the rosters by year 1975-2026",
+   "page_name": "R. Neil Walter",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "January 1, 2023",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "74",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK-EXACT"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "f496b2b2-78eb-4c58-905d-625320de5865": {
+   "full_name": "Walt Brooks",
+   "seat": "lower-75",
+   "page": "https://le.utah.gov/data/legislators.json (BROOKW) and the rosters by year 1975-2026",
+   "page_name": "Walt Brooks",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Appointed September 21, 2016",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "75",
+     "service_start": "2016-09-21",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK-EXACT"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  }
+ }
+}

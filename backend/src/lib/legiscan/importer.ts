@@ -16,7 +16,6 @@ import { legiscanQuery } from './client.js';
 import {
   STATE_NAMES,
   committeeChamber,
-  getNameVariants,
   isCommitteeRecord,
   jurisdictionFor,
   normalizeBillStatus,
@@ -28,6 +27,8 @@ import {
   type SessionLabel,
 } from './helpers.js';
 import { archiveDataset } from './archive.js';
+import { pairLegiscanPerson, parseOurSeat, type Chamber, type SeatCandidate } from '../legiscanSeatCheck.js';
+import { familyAgrees } from '../legislatorSeatMatch.js';
 import { legiscanSubjectRows, syncSourceSubjects, queueBills, type SourceSubjectRow } from '../recordTopics/sourceSubjects.js';
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
@@ -365,12 +366,46 @@ export async function markImported(
 // Legislator bridge: LegiScan people_id -> essentials.politicians.id
 // ---------------------------------------------------------------------------
 
+/**
+ * Everyone we hold a state legislative seat for in one state (current or past office_terms, and
+ * legislative_service history), with the seats parsed, for pairLegiscanPerson.
+ */
+export async function loadSeatCandidates(stateCode: string): Promise<SeatCandidate[]> {
+  const { rows } = await query(
+    `SELECT s.pid, p.full_name, s.ch, s.label, s.tail,
+            EXISTS (SELECT 1 FROM essentials.legislative_politician_id_map m
+                     WHERE m.politician_id = p.id AND m.id_type = 'openstates'
+                       AND m.match_method IN ('seat','id_crosswalk','manual')) AS trusted_os
+       FROM (SELECT ot.politician_id AS pid, CASE d.district_type WHEN 'STATE_UPPER' THEN 'upper' ELSE 'lower' END AS ch,
+                    coalesce(d.label, '') AS label, coalesce(substring(d.ocd_id from '[^:]+$'), '') AS tail
+               FROM essentials.office_terms ot
+               JOIN essentials.offices o ON o.id = ot.office_id
+               JOIN essentials.districts d ON d.id = o.district_id
+              WHERE d.district_type IN ('STATE_UPPER', 'STATE_LOWER') AND UPPER(d.state) = $1
+             UNION
+             SELECT ls.politician_id, ls.chamber, coalesce(ls.district_label, ''), ''
+               FROM essentials.legislative_service ls
+              WHERE ls.state_usps = $1 AND ls.chamber IN ('upper', 'lower')) s
+       JOIN essentials.politicians p ON p.id = s.pid`,
+    [stateCode.toUpperCase()],
+  );
+  const byPid = new Map<string, SeatCandidate>();
+  for (const r of rows) {
+    const c: SeatCandidate = byPid.get(r.pid) ?? { politicianId: r.pid, fullName: r.full_name, seats: [], hasTrustedOpenStatesId: !!r.trusted_os };
+    // Massachusetts ocd tails are a running count, not the district: the tail is read only when there is no label.
+    c.seats.push(parseOurSeat(r.ch as Chamber, r.label, r.label ? '' : r.tail));
+    byPid.set(r.pid, c);
+  }
+  return [...byPid.values()];
+}
+
 export async function buildLegislatorBridge(
   apiKey: string, legiscanSessionId: number, stateCode: string, dryRun: boolean,
-): Promise<{ bridge: Map<number, string>; people: Json[] }> {
+): Promise<{ bridge: Map<number, string>; people: Json[]; unmatched: string[] }> {
   const data = await legiscanQuery(apiKey, 'getSessionPeople', { id: String(legiscanSessionId) });
   const people: Json[] = data?.sessionpeople?.people ?? [];
   const bridge = new Map<number, string>();
+  const unmatched: string[] = [];
 
   // One query for every bridge that already exists.
   const existing = await query(
@@ -380,50 +415,42 @@ export async function buildLegislatorBridge(
   );
   const known = new Map<string, string>(existing.rows.map((r) => [r.id_value, r.politician_id]));
 
-  let matched = 0, alreadyBridged = 0, noMatch = 0, ambiguous = 0;
+  // A NEW LegiScan person is paired by SEAT, never by name alone (ADR 0009, task ID-3). Until 2026-12 this
+  // matched on first + last name within the state and wrote the link silently; five California senators'
+  // ids sat on Assembly members (fixed 2026-11-20) and five more were found on 2026-12-05.
+  let candidates: SeatCandidate[] | null = null;
+  let matched = 0, alreadyBridged = 0;
   for (const person of people) {
     // A committee listed as a sponsor is not a legislator, even if an old id row points at it.
     if (isCommitteeRecord(person)) continue;
-    const first = String(person.first_name ?? '').trim();
-    const last = String(person.last_name ?? '').trim();
-    if (!first || !last) { noMatch++; continue; }
 
     const prior = known.get(String(person.people_id));
     if (prior) { bridge.set(person.people_id, prior); alreadyBridged++; continue; }
 
-    // Same state only: a name shared with a legislator elsewhere must not match.
-    const { rows } = await query(
-      `SELECT DISTINCT p.id FROM essentials.politicians p
-       JOIN essentials.office_terms ot ON ot.politician_id = p.id
-       JOIN essentials.offices o ON o.id = ot.office_id
-       JOIN essentials.districts d ON o.district_id = d.id
-       WHERE LOWER(p.last_name) = LOWER($1)
-         AND LOWER(p.first_name) = ANY($2::text[])
-         AND d.district_type IN ('STATE_UPPER', 'STATE_LOWER', 'STATE_EXEC')
-         AND UPPER(d.state) = $3`,
-      [last, getNameVariants(first), stateCode.toUpperCase()],
+    candidates ??= await loadSeatCandidates(stateCode);
+    const r = pairLegiscanPerson(
+      { role: String(person.role ?? ''), district: String(person.district ?? ''), name: String(person.name ?? '') },
+      candidates, familyAgrees,
     );
-    if (rows.length === 1) {
-      bridge.set(person.people_id, rows[0].id);
-      matched++;
-      if (!dryRun) {
-        await query(
-          `INSERT INTO essentials.legislative_politician_id_map
-             (id, politician_id, id_type, id_value, verified_at, source)
-           VALUES (gen_random_uuid(), $1, 'legiscan', $2, NOW(), 'legiscan-state-people')
-           ON CONFLICT DO NOTHING`,
-          [rows[0].id, String(person.people_id)],
-        );
-      }
-    } else if (rows.length === 0) {
-      noMatch++;
-    } else {
-      ambiguous++;
-      log(`ambiguous: ${first} ${last} (${stateCode}) has ${rows.length} candidates, skipped`);
+    if (!r.ok) {
+      unmatched.push(`${person.people_id} ${person.name ?? '?'} (${person.role ?? '?'} ${person.district ?? '?'}): ${r.reason}`);
+      continue;
+    }
+    bridge.set(person.people_id, r.politicianId);
+    matched++;
+    if (!dryRun) {
+      await query(
+        `INSERT INTO essentials.legislative_politician_id_map
+           (id, politician_id, id_type, id_value, verified_at, source, match_method)
+         VALUES (gen_random_uuid(), $1, 'legiscan', $2, NOW(), $3, 'id_crosswalk')
+         ON CONFLICT DO NOTHING`,
+        [r.politicianId, String(person.people_id), `legiscan-state-people session ${legiscanSessionId}; ${r.rule}`],
+      );
     }
   }
-  log(`bridge ${stateCode}: ${matched} new, ${alreadyBridged} existing, ${noMatch} no match, ${ambiguous} ambiguous`);
-  return { bridge, people };
+  log(`bridge ${stateCode}: ${matched} new (by seat), ${alreadyBridged} existing, ${unmatched.length} unmatched`);
+  for (const u of unmatched) log(`  unmatched LegiScan person ${u}`);
+  return { bridge, people, unmatched };
 }
 
 // ---------------------------------------------------------------------------

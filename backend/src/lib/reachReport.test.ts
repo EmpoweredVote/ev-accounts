@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { shown, markdownTable, SMALL_CELL, stateFromCountyFips } from './reachReport.js';
+import { shown, markdownTable, SMALL_CELL, stateFromCountyFips, reachHtml, reachMarkdown } from './reachReport.js';
 
 // Reach report (ev-cto decision 0043): figures that leave EV hide any count under 5, so a small town's row
 // cannot point at one household. --internal shows exact counts for EV's own use.
@@ -35,5 +35,22 @@ describe('stateFromCountyFips', () => {
     expect(stateFromCountyFips('06037')).toBe('CA');
     expect(stateFromCountyFips('37021')).toBe('NC');
     expect(stateFromCountyFips('99001')).toBe('?');
+  });
+});
+
+describe('team and test accounts warning', () => {
+  const data = {
+    members: [{ state: 'Indiana', county: 'Monroe County', members: 9, new_in_month: 2 }],
+    visits: [],
+    range: { first: null, last: null },
+  };
+  const opts = { internal: true, month: '2026-12' };
+  // The member total includes EV's own team and test accounts. The warning sits next to the total, where a
+  // reader takes the figure from, in both the email (HTML) and the script's Markdown.
+  it('puts the warning beside the total in the email', () => {
+    expect(reachHtml(data, opts)).toMatch(/Total members with a county: 9[^<]*includes EV team and test accounts/);
+  });
+  it('puts the warning beside the total in the Markdown', () => {
+    expect(reachMarkdown(data, opts)).toMatch(/Total members with a county: 9.*includes EV team and test accounts/);
   });
 });

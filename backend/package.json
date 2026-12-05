@@ -52,6 +52,8 @@
     "check:season-scaffold": "node scripts/check-season-scaffold.mjs",
     "check:reachability": "node scripts/check-address-reachability.mjs",
     "check:body-completeness": "node scripts/check-body-completeness.mjs",
+    "check:council-labels": "node scripts/check-council-label-ambiguity.mjs",
+    "check:council-labels:selftest": "node scripts/check-council-label-ambiguity.mjs --selftest",
     "check:body-completeness:verbose": "node scripts/check-body-completeness.mjs --verbose",
     "check:body-completeness:selftest": "node scripts/check-body-completeness.mjs --selftest",
     "check:body-completeness:write": "node scripts/check-body-completeness.mjs --update-baseline",
