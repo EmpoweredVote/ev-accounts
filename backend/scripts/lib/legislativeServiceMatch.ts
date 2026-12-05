@@ -18,6 +18,8 @@ const familyOf = (p: OsPerson) => p.family_name ?? p.name.split(' ').pop()!;
 // "Turner Ford" and "Turner-Ford" are one surname (MS, 2026-12-05: three members refused over the hyphen alone).
 // OH's YAML spells Lawson-Rowe with U+2010; any Unicode hyphen or dash counts as a hyphen (2026-12-05).
 const unhyphen = (s: string) => s.replace(/[-\u2010-\u2015]/g, ' ');
+// surnameMatches drops periods from our name's words but not the family name's: "St. Germaine" never matched
+// "Alicia St. Germaine" (MI, 2026-12-05), so the family name loses its periods here.
 /**
  * Does our name carry this record's surname? Its family name, or a surname the record itself states in a "Last, First"
  * other name ("Van Schoiack, Dean" for family VanSchoiack; "Ramos, Ana-Maria" for Rodriguez Ramos; "Fairly, Caroline"
@@ -25,38 +27,65 @@ const unhyphen = (s: string) => s.replace(/[-\u2010-\u2015]/g, ' ');
  */
 const surnameAgrees = (fullName: string, p: OsPerson) =>
   [familyOf(p), ...(p.other_names ?? []).filter((o) => o.name.includes(',')).map((o) => o.name.split(',')[0])]
-    .some((fam) => fam.trim() !== '' && surnameMatches(unhyphen(fullName), unhyphen(fam)));
+    .some((fam) => fam.trim() !== '' && surnameMatches(unhyphen(fullName), unhyphen(fam).replace(/\./g, '')));
+/**
+ * Is our surname (the last word of our name, suffixes dropped) one whole part of the record's two-or-more-part family
+ * name? "Beth Helfrich" for "Gardner Helfrich" (NC), "Bagnall" for "Bagnall Tudball" (MD) (2026-12-05). This alone is
+ * NOT agreement: matchPerson accepts it only for the id our map holds AND a record sitting in our seat.
+ */
+const surnamePartOf = (fullName: string, p: OsPerson) => {
+  const ours = fold(unhyphen(fullName)).replace(/[.,]/g, '').split(/\s+/).filter((w) => !/^(jr|sr|ii|iii|iv)$/.test(w));
+  const parts = fold(unhyphen(familyOf(p))).replace(/\./g, '').split(/\s+/).filter(Boolean);
+  return parts.length > 1 && ours.length > 1 && parts.includes(ours[ours.length - 1]);
+};
+/**
+ * One spelling for a district, ours or the YAML's: case folded, leading zeros dropped, and a list of counties joined
+ * the same way. MA names its districts: our "Norfolk-Plymouth-Bristol" is the YAML's "Norfolk, Plymouth and Bristol"
+ * (2026-12-05, batch 3).
+ */
+export const districtKey = (d: string | null | undefined) =>
+  String(d ?? '').toLowerCase().trim().replace(/\s*,\s*(?:and\s+)?|\s+and\s+|\s*-\s*/g, '-').replace(/\s+/g, ' ').replace(/^0+(?=\d)/, '');
 const isLeg = (r: OsRole) => r.type === 'upper' || r.type === 'lower';
 const today = () => new Date().toISOString().slice(0, 10);
 const openRoles = (p: OsPerson) => (p.roles ?? []).filter((r) => isLeg(r) && (!r.end_date || r.end_date > today()));
 
 /**
  * Our chamber names → upper/lower, read from the YAML rather than a hard-coded map: each member matched by Open States
- * id votes with the type of their open role in the seat's district. A chamber with votes for both types is a conflict
- * and maps to nothing; a chamber with no votes maps to nothing. Either way its seats cannot be seat-matched.
+ * id votes with the type of their open role in the seat's district. A chamber whose votes split is a conflict and maps
+ * to nothing, unless one type holds at least 90% of at least 10 votes: then it maps to that type and the stray votes
+ * are reported in `outliers` (ME, 2026-12-05: the new Senate sat on Dec 3, the YAML still shows Lucien Daigle in House
+ * district 1, and our Senate district 1 seat cast one "lower" vote against 34 "upper"). A chamber with no votes maps
+ * to nothing. Either way an unmapped chamber's seats cannot be seat-matched.
  */
-export function learnChamberTypes(votes: { chamber: string; district: string | null; person: OsPerson }[]): { map: Record<string, Chamber>; conflicts: string[] } {
-  const seen = new Map<string, Set<Chamber>>();
+export function learnChamberTypes(votes: { chamber: string; district: string | null; person: OsPerson }[]): { map: Record<string, Chamber>; conflicts: string[]; outliers: string[] } {
+  const seen = new Map<string, Map<Chamber, string[]>>();
   for (const v of votes) {
     if (!v.district) continue;
     for (const r of openRoles(v.person)) {
-      if (String(r.district) !== v.district) continue;
-      const s = seen.get(v.chamber) ?? new Set<Chamber>(); s.add(r.type as Chamber); seen.set(v.chamber, s);
+      if (districtKey(r.district) !== districtKey(v.district)) continue;
+      const s = seen.get(v.chamber) ?? new Map<Chamber, string[]>();
+      s.set(r.type as Chamber, [...(s.get(r.type as Chamber) ?? []), `${v.person.name} (${r.type} ${r.district})`]); seen.set(v.chamber, s);
     }
   }
-  const map: Record<string, Chamber> = {}; const conflicts: string[] = [];
+  const map: Record<string, Chamber> = {}; const conflicts: string[] = []; const outliers: string[] = [];
   for (const [chamber, types] of seen) {
-    if (types.size === 1) map[chamber] = [...types][0];
-    else conflicts.push(`${chamber}: YAML says ${[...types].sort().join(' and ')}`);
+    const ranked = [...types].sort((a, b) => b[1].length - a[1].length);
+    const total = ranked.reduce((n, [, who]) => n + who.length, 0);
+    if (ranked.length === 1) map[chamber] = ranked[0][0];
+    else if (total >= 10 && ranked[0][1].length >= 0.9 * total) {
+      map[chamber] = ranked[0][0];
+      for (const [, who] of ranked.slice(1)) for (const w of who) outliers.push(`${chamber} = ${ranked[0][0]} (${ranked[0][1].length} of ${total}); stray: ${w}`);
+    } else conflicts.push(`${chamber}: YAML says ${ranked.map(([t, who]) => `${t} ${who.length}`).join(' and ')}`);
   }
-  return { map, conflicts };
+  return { map, conflicts, outliers };
 }
 
 export interface Match { os?: OsPerson; method: string; flags: string[] }
 
 /**
  * 1. By the Open States person id our id map holds for this person (seat-matched by the weekly member-ids job). The
- *    record's surname must agree with ours (surnameAgrees; a hyphen counts as a space); if it does not, or the map holds two ids for one person, the id is
+ *    record's surname must agree with ours (surnameAgrees; a hyphen counts as a space), or ours must be one whole part of
+ *    its compound family name while the record sits in our seat (flagged `surname-part-of-compound`); if neither, or the map holds two ids for one person, the id is
  *    refused and NO fallback runs (a wrong id row is a defect to fix, not a reason to guess by name). An id the people
  *    data does not hold falls back to rules 2 and 3, flagged `openstates-id-not-in-people`. An id match whose person holds no open role in our seat is
  *    kept and flagged `id-seat-differs`.
@@ -70,9 +99,12 @@ export function matchPerson(e: Entry, people: OsPerson[], osIds: string[], chamb
   if (ids.length === 1) {
     const os = people.find((p) => p.id === ids[0]);
     if (!os) flags.push('openstates-id-not-in-people');
-    else if (!surnameAgrees(e.full_name, os)) return { method: '', flags: [...flags, 'id-surname-disagrees'] };
     else {
-      const inSeat = e.seats.some((s) => openRoles(os).some((r) => r.type === chamberTypes[s.chamber] && String(r.district) === s.district));
+      const inSeat = e.seats.some((s) => openRoles(os).some((r) => r.type === chamberTypes[s.chamber] && districtKey(r.district) === districtKey(s.district)));
+      if (!surnameAgrees(e.full_name, os)) {
+        if (!(inSeat && surnamePartOf(e.full_name, os))) return { method: '', flags: [...flags, 'id-surname-disagrees'] };
+        flags.push('surname-part-of-compound');
+      }
       if (e.seats.length && !inSeat) flags.push('id-seat-differs');
       return { os, method: 'openstates id (id map)', flags };
     }
@@ -80,7 +112,7 @@ export function matchPerson(e: Entry, people: OsPerson[], osIds: string[], chamb
   for (const s of e.seats) {
     const type = chamberTypes[s.chamber];
     if (!s.district || !type) continue;
-    const hit = people.filter((p) => openRoles(p).some((r) => r.type === type && String(r.district) === s.district) && surnameAgrees(e.full_name, p));
+    const hit = people.filter((p) => openRoles(p).some((r) => r.type === type && districtKey(r.district) === districtKey(s.district)) && surnameAgrees(e.full_name, p));
     if (hit.length === 1) return { os: hit[0], method: `seat ${type} ${s.district} + surname`, flags };
   }
   // Name match: our surname must be the person's family name AT THE END of our name (suffixes dropped), and our first

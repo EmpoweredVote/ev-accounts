@@ -1,0 +1,55 @@
+{
+ "proposal": "/private/tmp/claude-501/s/001845747919/scratchpad/sweep/NC-compound.json",
+ "source": "who sits: the North Carolina General Assembly member lists for the 2025-2026 session (www.ncleg.gov/Members/MemberList/H and /S; cards marked Resigned or Deceased skipped), cross-checked with Members/MemberInfoReport/H and /S; service: the House and Senate Principal Clerks' per-session lists on the NCGA document site (www.ncleg.gov/Documents/9 and /10, one folder per session 2001-2026: the Senate \"Seniority\" list and the House \"Members Terms\" list, webservices.ncleg.gov/ViewDocSiteFile/N), a member named in session Y's list served Y-Y+1",
+ "checked": 1,
+ "tally": {
+  "person ON-ROSTER": 1,
+  "span OK": 1
+ },
+ "notes": [
+  "NC lower 40 Joe John color:#a01c1c\">(Deceased 1/20/25): former member, but the surname is in https://www.ncleg.gov/Members/MemberInfoReport/H (read by hand)",
+  "NC lower 47 Jarrod Lowery color:#a01c1c\">(Resigned 10/7/25): former member, but the surname is in https://www.ncleg.gov/Members/MemberInfoReport/H (read by hand)",
+  "NC upper 34 Paul Newton color:#a01c1c\">(Resigned 3/26/25): former member, but the surname is in https://www.ncleg.gov/Members/MemberInfoReport/S (read by hand)"
+ ],
+ "people": {
+  "cbbf5ae6-0793-46fb-ba4f-e6e3ffe90849": {
+   "full_name": "Beth Helfrich",
+   "seat": "lower-98",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 98) ; Members/Biography/H/832 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Beth Helfrich",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Beth Helfrich",
+     "id": "832",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2025": "Beth Helfrich"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "98",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  }
+ }
+}

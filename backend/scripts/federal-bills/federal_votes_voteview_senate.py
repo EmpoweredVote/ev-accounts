@@ -16,6 +16,14 @@ procedure) keep a null bill_id. Party is never stored.
 """
 import collections, csv, datetime, os, re, subprocess, sys
 
+# Bioguide ids from the id map only (ADR 0009 § 1, § 4): politicians.bioguide_id is a copy being retired, and a
+# `name` row is a lead, never a link. Copied in each script because `python3 -I` cannot import a sibling file;
+# memberIds.test.ts checks every copy against TRUSTED_BIOGUIDE_ROWS_SQL.
+TRUSTED_BIOGUIDE_SQL = (
+    "select politician_id, id_value as bioguide from essentials.legislative_politician_id_map "
+    "where id_type = 'bioguide' and match_method in ('seat', 'id_crosswalk', 'manual')"
+)
+
 CONGRESSES = range(108, 115)
 BASE = 'https://voteview.com/static/data/out'
 # Voteview cast_code: 1-3 yea (incl. paired/announced), 4-6 nay, 7-8 present, 9 not voting
@@ -104,9 +112,7 @@ def main():
     os.makedirs(out, exist_ok=True)
     d = download(out)
     bg = collections.defaultdict(set)
-    for pid, g in psql("select id, bioguide_id from essentials.politicians where bioguide_id is not null and bioguide_id <> ''"):
-        bg[g].add(pid)
-    for pid, g in psql("select politician_id, id_value from essentials.legislative_politician_id_map where id_type='bioguide'"):
+    for pid, g in psql(TRUSTED_BIOGUIDE_SQL):
         bg[g].add(pid)
     have = {r[0] for r in psql("select distinct politician_id from essentials.legislative_votes where source='voteview'")}
     n = rc = nobill = 0

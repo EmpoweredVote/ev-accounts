@@ -3,7 +3,7 @@
  *
  *   npx tsx scripts/bill-history/openstates-import.ts --state WA --extract <dir> \
  *     [--sessions 2017-2018,2019-2020 | before-legiscan] [--dry-run] [--json <out.json>] [--crosscheck <dir>]
- *     [--include-held] [--emit <dir>] [--apply]
+ *     [--include-held] [--emit <dir>] [--apply | --subjects-only]
  *
  *   --extract     one state's extract of the monthly dump (scripts/stage5/openstates/extract.py writes
  *                 <work dir>/extracts/<YYYY-MM>/<st>/). Open States' own ids are read from it.
@@ -12,7 +12,12 @@
  *   --dry-run     the default. Prints, per session, what the load WOULD write. Writes nothing.
  *   --apply       write the planned sessions: one transaction per session, batched upserts on Open States ids only
  *                 (src/lib/openstates/billHistoryWrite.ts). Then reads each session back by session_id and fails
- *                 unless the stored counts equal the plan. Refused with --include-held. Adds nothing to bill_topic_queue.
+ *                 unless the stored counts equal the plan. Refused with --include-held. Stores each bill's subjects
+ *                 (bill_source_subjects, source 'openstates', CA_0501) and puts every bill on bill_topic_queue
+ *                 (task 1.4: every old bill gets subject tags; the weekly Mac run codes them).
+ *   --subjects-only  for sessions already loaded (before task 1.4): write only the subjects and the queue rows,
+ *                 matching the plan's bills to stored rows by Open States id. Bills, cosponsors and votes are not
+ *                 touched. Fails if a planned bill is not stored. Same read-back of subjects and queue.
  *   --json        also write the per-session counts and the unmatched people to a file.
  *   --include-held  plan a session the crosswalk gives to LegiScan instead of skipping it. Dry run only: for the
  *                 overlap check (Task 3.2, scripts/bill-history/overlap-check.ts), which compares it with our LegiScan rows.
@@ -27,7 +32,8 @@
  *
  * Reads the database for the session list of the state and the `openstates` rows of
  * essentials.legislative_politician_id_map (both small); with --apply, also each written session by session_id
- * (idx_leg_bills_session, idx_leg_votes_session). Never reads party. Never calls LegiScan.
+ * (idx_leg_bills_session, idx_leg_votes_session), and its subjects and queue rows by bill_id (primary keys).
+ * Never reads party. Never calls LegiScan.
  */
 import 'dotenv/config';
 import fs from 'node:fs';
@@ -35,7 +41,7 @@ import path from 'node:path';
 import { pool } from '../../src/lib/db.js';
 import { loadCrosswalk } from '../../src/lib/openstates/crosswalk.js';
 import { planOpenStatesImport, type SessionPlan } from '../../src/lib/openstates/billHistory.js';
-import { writeSessionPlan } from '../../src/lib/openstates/billHistoryWrite.js';
+import { writeSessionPlan, writeSubjectsAndQueue } from '../../src/lib/openstates/billHistoryWrite.js';
 
 const argv = process.argv.slice(2);
 const arg = (n: string) => { const i = argv.indexOf(n); return i >= 0 ? argv[i + 1] : undefined; };
@@ -47,9 +53,14 @@ if (!state || !/^[A-Z]{2}$/.test(state) || !extract) {
   process.exit(2);
 }
 const apply = argv.includes('--apply');
+const subjectsOnly = argv.includes('--subjects-only');
 const includeHeld = argv.includes('--include-held');
-if (apply && includeHeld) {
-  console.error('--apply with --include-held is refused: a held session is only planned for the overlap check, never written.');
+if ((apply || subjectsOnly) && includeHeld) {
+  console.error('--apply / --subjects-only with --include-held is refused: a held session is only planned for the overlap check, never written.');
+  process.exit(2);
+}
+if (apply && subjectsOnly) {
+  console.error('--apply and --subjects-only are two different writes; give one.');
   process.exit(2);
 }
 const emitDir = arg('--emit');
@@ -97,7 +108,7 @@ if (onlyPeople) {
 }
 
 const n = (x: number) => x.toLocaleString('en-US');
-console.log(`Open States → bill tables, ${state}, ${apply ? 'PLAN (written below)' : 'DRY RUN (nothing written)'}. Extract: ${path.resolve(extract)}`);
+console.log(`Open States → bill tables, ${state}, ${apply ? 'PLAN (written below)' : subjectsOnly ? 'PLAN (subjects and queue written below)' : 'DRY RUN (nothing written)'}. Extract: ${path.resolve(extract)}`);
 for (const p of plans) {
   if (p.status === 'skip_held') {
     console.log(`\n${p.identifier}: SKIPPED, already held by LegiScan (${p.reason})`);
@@ -107,6 +118,7 @@ for (const p of plans) {
   const vs = c.votesSkipped, ss = c.sponsorshipsSkipped;
   console.log(`\n${p.identifier}: ${p.session!.name} → legislative_sessions.external_id ${p.session!.externalId}`);
   console.log(`  bills ${n(c.bills)} · sponsors ${n(c.sponsors)} · cosponsors ${n(c.cosponsors)} · roll calls ${n(c.rollCalls)} · member votes ${n(c.memberVotes)}`);
+  console.log(`  subjects ${n(c.subjectRows)} on ${n(c.billsWithSubjects)} of ${n(c.bills)} bills · every bill goes on the topic queue`);
   console.log(`  people matched ${n(c.matchedPeople)} · unmatched members ${n(c.unmatchedPeople)} (skipped, ADR 0010 § 5)`);
   console.log(`  member votes skipped: not held ${n(vs.not_held)} · name row only ${n(vs.name_only)} · one id on two people ${n(vs.two_people)} · no person id ${n(vs.no_person_id)}`);
   console.log(`  sponsorships skipped: not held ${n(ss.not_held)} · name row only ${n(ss.name_only)} · one id on two people ${n(ss.two_people)} · no person id ${n(ss.no_person_id)} · committee sponsor ${n(ss.organization)}`);
@@ -149,7 +161,7 @@ async function applyPlans(): Promise<boolean> {
       const w = await writeSessionPlan((sql, params) => client.query(sql, params), p);
       await client.query('COMMIT');
       sessionId = w.sessionId;
-      console.log(`\nAPPLIED ${p.identifier} (session ${w.sessionId}) in ${((Date.now() - t0) / 1000).toFixed(0)} s: bills ${n(w.bills)} · sponsors ${n(w.sponsors)} · cosponsors inserted ${n(w.cosponsorsInserted)} · member votes ${n(w.votes)}`);
+      console.log(`\nAPPLIED ${p.identifier} (session ${w.sessionId}) in ${((Date.now() - t0) / 1000).toFixed(0)} s: bills ${n(w.bills)} · sponsors ${n(w.sponsors)} · cosponsors inserted ${n(w.cosponsorsInserted)} · member votes ${n(w.votes)} · subjects +${n(w.subjectsAdded)} −${n(w.subjectsRemoved)} · newly queued ${n(w.queued)}`);
     } catch (err) {
       await client.query('ROLLBACK').catch(() => {});
       console.error(`\nFAILED ${p.identifier}, rolled back: ${(err as Error).message}`);
@@ -176,15 +188,74 @@ async function applyPlans(): Promise<boolean> {
     const diffs = Object.entries(want).filter(([k, v]) => Number(rb[k]) !== v).map(([k, v]) => `${k} stored ${rb[k]} planned ${v}`);
     console.log(`  read back: ${Object.keys(want).map((k) => `${k} ${n(Number(rb[k]))}`).join(' · ')} → ${diffs.length ? 'MISMATCH: ' + diffs.join('; ') : 'equal to the plan'}`);
     if (diffs.length) ok = false;
+    if (!(await readBackSubjectsAndQueue(sessionId, p))) ok = false;
   }
   const after = await dbBytes();
   console.log(`\ndatabase size: ${(before / 1e9).toFixed(3)} GB → ${(after / 1e9).toFixed(3)} GB (${after >= before ? '+' : ''}${((after - before) / 1e6).toFixed(0)} MB)`);
   return ok;
 }
 
+/**
+ * Subjects stored for the session's bills equal the plan, and no bill of the session is both off the topic queue and
+ * never coded. Reads lead with bill_id (bill_source_subjects, bill_topic_queue, bill_record_class primary keys).
+ */
+async function readBackSubjectsAndQueue(sessionId: string, p: SessionPlan): Promise<boolean> {
+  const rb = (await pool.query(
+    `WITH b AS (SELECT id FROM essentials.legislative_bills WHERE session_id = $1)
+     SELECT
+       (SELECT count(*) FROM essentials.bill_source_subjects s WHERE s.source = 'openstates' AND s.bill_id IN (SELECT id FROM b)) AS subjects,
+       (SELECT count(*) FROM b WHERE EXISTS (SELECT 1 FROM essentials.bill_topic_queue q WHERE q.bill_id = b.id)) AS queued,
+       (SELECT count(*) FROM b WHERE NOT EXISTS (SELECT 1 FROM essentials.bill_topic_queue q WHERE q.bill_id = b.id)
+                                  AND NOT EXISTS (SELECT 1 FROM essentials.bill_record_class c WHERE c.bill_id = b.id)) AS untagged_unqueued`,
+    [sessionId],
+  )).rows[0];
+  const diffs: string[] = [];
+  if (Number(rb.subjects) !== p.counts.subjectRows) diffs.push(`subjects stored ${rb.subjects} planned ${p.counts.subjectRows}`);
+  if (Number(rb.untagged_unqueued) !== 0) diffs.push(`${rb.untagged_unqueued} bill(s) neither queued nor coded`);
+  console.log(`  read back: subjects ${n(Number(rb.subjects))} · bills on the topic queue ${n(Number(rb.queued))} · neither queued nor coded ${n(Number(rb.untagged_unqueued))} → ${diffs.length ? 'MISMATCH: ' + diffs.join('; ') : 'as planned'}`);
+  return diffs.length === 0;
+}
+
+/** --subjects-only: sessions loaded before task 1.4 get their subjects and queue rows; nothing else is written. */
+async function subjectsOnlyPlans(): Promise<boolean> {
+  let ok = true;
+  for (const p of plans.filter((x) => x.status === 'load')) {
+    const ses = (await pool.query(
+      `SELECT id FROM essentials.legislative_sessions WHERE external_id = $1 AND jurisdiction = $2 AND source = 'openstates'`,
+      [p.session!.externalId, p.session!.jurisdiction],
+    )).rows;
+    if (ses.length !== 1) { console.error(`\nFAILED ${p.identifier}: session ${p.session!.externalId} is not loaded; run --apply instead`); ok = false; break; }
+    const sessionId = String(ses[0].id);
+    const stored = (await pool.query(
+      `SELECT external_id, id FROM essentials.legislative_bills WHERE session_id = $1 AND source = 'openstates'`, [sessionId],
+    )).rows;
+    const billIds = new Map(stored.map((r) => [String(r.external_id), String(r.id)]));
+    const missing = p.bills.filter((b) => !billIds.has(b.externalId)).length;
+    if (missing) { console.error(`\nFAILED ${p.identifier}: ${missing} planned bill(s) are not stored; run --apply instead`); ok = false; break; }
+    const client = await pool.connect();
+    try {
+      await client.query('BEGIN');
+      const t0 = Date.now();
+      const w = await writeSubjectsAndQueue((sql, params) => client.query(sql, params), p, billIds);
+      await client.query('COMMIT');
+      console.log(`\nSUBJECTS ${p.identifier} (session ${sessionId}) in ${((Date.now() - t0) / 1000).toFixed(0)} s: ${n(p.bills.length)} bills · subjects +${n(w.subjectsAdded)} −${n(w.subjectsRemoved)} · newly queued ${n(w.queued)}`);
+    } catch (err) {
+      await client.query('ROLLBACK').catch(() => {});
+      console.error(`\nFAILED ${p.identifier}, rolled back: ${(err as Error).message}`);
+      ok = false;
+      client.release();
+      break;
+    }
+    client.release();
+    if (!(await readBackSubjectsAndQueue(sessionId, p))) ok = false;
+  }
+  return ok;
+}
+
 let exitCode = 0;
 try {
   if (apply) exitCode = (await applyPlans()) ? 0 : 1;
+  else if (subjectsOnly) exitCode = (await subjectsOnlyPlans()) ? 0 : 1;
 } finally {
   await pool.end();
 }

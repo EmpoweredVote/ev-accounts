@@ -1,0 +1,6693 @@
+{
+ "proposal": "data/legislative-service/2026-12-05-MA-proposal.json",
+ "source": "who sits: the Massachusetts Legislature current member lists (malegislature.gov/Legislators/Members/House and /Senate, 194th General Court); service: the Legislature's public API member lists and member records by General Court (malegislature.gov/api/GeneralCourts/NNN/LegislativeMembers[/code], GC 178 = 1993-94 to the current GC: Name, Branch), and for members sitting in GC 178 the profile biography (Legislators/Profile/code/Biography)",
+ "checked": 198,
+ "tally": {
+  "person ON-ROSTER": 197,
+  "span OK": 209,
+  "person INCOMPLETE": 51,
+  "span OUTSIDE": 7,
+  "span UNKNOWN": 1,
+  "person OFF-ROSTER": 1
+ },
+ "notes": [
+  "MA vacant seats on the current member lists: [('lower', '16th Middlesex'), ('lower', '17th Middlesex'), ('lower', '1st Franklin')]",
+  "MA API codes not of the member shape, not used: ['A&F7']",
+  "MA lower 11th Norfolk Paul McMurtry: same-chamber code P M1 (ends where P_M1 starts) matched by name: [(185, 185, 'lower', 'Paul McMurtry')]",
+  "MA lower 12th Norfolk John Rogers: sat in GC 178 (the earliest held, 1993); biography gave no earlier start (1 line(s) read) - a span starting before 1993 reads OUTSIDE wrongly",
+  "MA lower 12th Suffolk Brandy Fluker-Reid: same-chamber code BFO1 (ends where BFR1 starts) matched by name: [(192, 193, 'lower', 'Brandy Fluker Oakley')]",
+  "MA lower 13th Bristol Antonio Cabral: lower start moved to 1991 from the biography line 'Mass. House 1991 - Present'",
+  "MA lower 17th Suffolk Kevin Honan: lower start moved to 1987 from the biography line 'Mass. House 1987 - present'",
+  "MA lower 23rd Middlesex Sean Garballey: code S G1 held by 'Shirley . Gomes' from GC 179, by our member ('Sean Garballey') from GC 185",
+  "MA lower 23rd Middlesex Sean Garballey: same-chamber code S G1 (ends where S_G1 starts) matched by name: [(185, 185, 'lower', 'Sean Garballey')]",
+  "MA lower 3rd Norfolk Ronald Mariano: same-chamber code R M1 (ends where R_M1 starts) matched by name: [(178, 185, 'lower', 'Ronald . Mariano')]",
+  "MA lower 3rd Norfolk Ronald Mariano: biography has no \"Education & Public Service\" list",
+  "MA lower 3rd Norfolk Ronald Mariano: sat in GC 178 (the earliest held, 1993); biography gave no earlier start (0 line(s) read) - a span starting before 1993 reads OUTSIDE wrongly",
+  "MA lower 4th Middlesex Danielle Gregoire: service with a gap {'lower': [[2009, 2010], [2013, 2026]]} - read by hand",
+  "MA lower 4th Norfolk James Murphy: code JMM1 held by 'Joan M. Menard' from GC 178, by our member ('James Murphy') from GC 182",
+  "MA lower 6th Norfolk William Galvin: service with a gap {'lower': [[1993, 2008], [2011, 2026]]} - read by hand",
+  "MA lower 6th Norfolk William Galvin: lower start moved to 1991 from the biography line 'Mass. House (1991-present)'",
+  "MA upper Berkshire, Hampden, Franklin and Hampshire Paul Mark: other code PWM1 matched by name: [(187, 192, 'lower', 'Paul W. Mark')]",
+  "MA upper Fifth Middlesex Jason Lewis: other code JML1 matched by name: [(186, 187, 'lower', 'Jason M.. Lewis')]",
+  "MA upper First Bristol and Plymouth Michael Rodrigues: other code MJR1 matched by name: [(179, 186, 'lower', 'Michael J. Rodrigues')]",
+  "MA upper First Essex and Middlesex Bruce Tarr: other code BET1 matched by name: [(178, 178, 'lower', 'Bruce E. Tarr')]",
+  "MA upper First Essex and Middlesex Bruce Tarr: lower start moved to 1991 from the biography line \"Mass. House (1991-'94)\"",
+  "MA upper First Middlesex Vanna Howard: other code V_H1 matched by name: [(192, 194, 'lower', 'Vanna Howard')]",
+  "MA upper First Suffolk Nick Collins: other code N_C1 matched by name: [(187, 190, 'lower', 'Nick Collins')]",
+  "MA upper Hampden and Hampshire John Velis: other code jcv1 matched by name: [(188, 191, 'lower', 'John Velis')]",
+  "MA upper Hampden, Hampshire and Worcester Jacob Oliveira: other code JRO1 matched by name: [(192, 192, 'lower', 'Jacob R. Oliveira')]",
+  "MA upper Middlesex and Norfolk Karen Spilka: other code K S1 matched by name: [(182, 183, 'lower', 'Karen Spilka')]",
+  "MA upper Middlesex and Worcester James Eldridge: other code JBE1 matched by name: [(183, 185, 'lower', 'James B. Eldridge')]",
+  "MA upper Norfolk and Plymouth John Keenan: other code JDK1 matched by name: [(184, 188, 'lower', 'John D. Keenan')]",
+  "MA upper Norfolk and Suffolk Michael Rush: other code MFR1 matched by name: [(183, 186, 'lower', 'Michael F. Rush')]",
+  "MA upper Norfolk, Plymouth and Bristol William Driscoll: other code WJD1 matched by name: [(190, 193, 'lower', 'William Driscoll')]",
+  "MA upper Plymouth and Barnstable Dylan Fernandes: other code DAF1 matched by name: [(190, 193, 'lower', 'Dylan Fernandes')]",
+  "MA upper Second Bristol and Plymouth Mark Montigny: sat in GC 178 (the earliest held, 1993); biography gave no earlier start (1 line(s) read) - a span starting before 1993 reads OUTSIDE wrongly",
+  "MA upper Second Essex and Middlesex Barry Finegold: other code BRF1 matched by name: [(180, 186, 'lower', 'Barry R. Finegold')]",
+  "MA upper Second Essex and Middlesex Barry Finegold: service with a gap {'upper': [[2011, 2014], [2019, 2026]], 'lower': [[1997, 2010]]} - read by hand",
+  "MA upper Second Middlesex Patricia Jehlen: other code PDJ1 matched by name: [(178, 184, 'lower', 'Patricia D. Jehlen')]",
+  "MA upper Second Middlesex Patricia Jehlen: lower start moved to 1991 from the biography line 'Mass. House (1991-2005)'",
+  "MA upper Second Plymouth and Norfolk Michael Brady: other code MDB1 matched by name: [(186, 188, 'lower', 'Michael D. Brady')]",
+  "MA upper Second Suffolk Liz Miranda: other code L_M2 matched by name: [(191, 192, 'lower', 'Liz Miranda')]",
+  "MA upper Suffolk and Middlesex William Brownsberger: code WNB1 changes chamber inside GC 185-187: [(185, 'lower'), (186, 'lower'), (187, 'upper')]",
+  "MA upper Suffolk and Middlesex William Brownsberger: other code WNB1 matched by name: [(185, 185, 'lower', 'William N. Brownsberger'), (186, 186, 'lower', 'William N. Brownsberger'), (187, 187, 'upper', 'William N. Brownsberger')]",
+  "MA upper Third Essex Brendan Crighton: other code BPC1 matched by name: [(189, 190, 'lower', 'Brendan P. Crighton')]",
+  "MA upper Third Middlesex Michael Barrett: service with a gap {'upper': [[1993, 1994], [2013, 2026]]} - read by hand",
+  "MA upper Third Middlesex Michael Barrett: biography has no \"Education & Public Service\" list",
+  "MA upper Third Middlesex Michael Barrett: sat in GC 178 (the earliest held, 1993); biography gave no earlier start (0 line(s) read) - a span starting before 1993 reads OUTSIDE wrongly",
+  "MA upper Worcester and Hampden Ryan Fattman: other code RCF1 matched by name: [(187, 188, 'lower', 'Ryan C. Fattman')]",
+  "MA upper Worcester and Hampshire Peter Durant: other code PJD2 matched by name: [(187, 193, 'lower', 'Peter J. Durant')]"
+ ],
+ "people": {
+  "f530be83-6f1b-4b04-a8c4-3a83dc35099f": {
+   "full_name": "Paul W. Mark",
+   "seat": "upper-Berkshire, Hampden, Franklin and Hampshire",
+   "page": "https://malegislature.gov/Legislators/Profile/PWM0 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Paul Mark",
+   "page_ranges": {
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2011,
+      2022
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC187-192 lower PWM1 'Paul W. Mark'",
+    "GC193-194 upper PWM0 'Paul W. Mark'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "Berkshire, Hampden, Franklin and Hampshire",
+     "service_start": "2023-01-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2011"
+   ],
+   "earliest_service": 2011
+  },
+  "973d60e2-fca7-4185-bd2a-84a686e925ab": {
+   "full_name": "John C. Velis",
+   "seat": "upper-Hampden and Hampshire",
+   "page": "https://malegislature.gov/Legislators/Profile/JCV0 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "John Velis",
+   "page_ranges": {
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2013,
+      2020
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC188-191 lower jcv1 'John Velis'",
+    "GC191-194 upper JCV0 'John C. Velis'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "Hampden and Hampshire",
+     "service_start": "2023-01-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "upper from 2019",
+    "lower from 2013"
+   ],
+   "earliest_service": 2013
+  },
+  "78ae3786-e71e-4dc4-8b84-0ab28b555632": {
+   "full_name": "Adam G\u00f3mez",
+   "seat": "upper-Hampden",
+   "page": "https://malegislature.gov/Legislators/Profile/A_G0 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Adam G\u00f3mez",
+   "page_ranges": {
+    "upper": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC192-194 upper A_G0 'Adam Gomez'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "Hampden",
+     "service_start": "2021-01-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "ccb7cc4c-2c8f-4590-a3a2-f8e4bfbd64d5": {
+   "full_name": "Jacob R. Oliveira",
+   "seat": "upper-Hampden, Hampshire and Worcester",
+   "page": "https://malegislature.gov/Legislators/Profile/JRO0 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Jacob Oliveira",
+   "page_ranges": {
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2021,
+      2022
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC192-192 lower JRO1 'Jacob R. Oliveira'",
+    "GC193-194 upper JRO0 'Jacob R. Oliveira'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "Hampden, Hampshire and Worcester",
+     "service_start": "2023-01-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2021"
+   ],
+   "earliest_service": 2021
+  },
+  "961506eb-3f00-4358-a9a3-1730e7004474": {
+   "full_name": "Joanne M. Comerford",
+   "seat": "upper-Hampshire, Franklin and Worcester",
+   "page": "https://malegislature.gov/Legislators/Profile/JMC0 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Joanne Comerford",
+   "page_ranges": {
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC191-194 upper JMC0 'Joanne M. Comerford'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "Hampshire, Franklin and Worcester",
+     "service_start": "2019-01-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "82943cda-5803-46c7-a854-697ad6052eda": {
+   "full_name": "Peter J. Durant",
+   "seat": "upper-Worcester and Hampshire",
+   "page": "https://malegislature.gov/Legislators/Profile/PJD0 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Peter Durant",
+   "page_ranges": {
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2011,
+      2024
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC187-193 lower PJD2 'Peter J. Durant'",
+    "GC193-194 upper PJD0 'Peter J. Durant'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "Worcester and Hampshire",
+     "service_start": "2023-11-29",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2011"
+   ],
+   "earliest_service": 2011
+  },
+  "785c2d95-9d99-41c9-b903-7aab661f8928": {
+   "full_name": "Ryan C. Fattman",
+   "seat": "upper-Worcester and Hampden",
+   "page": "https://malegislature.gov/Legislators/Profile/RCF0 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Ryan Fattman",
+   "page_ranges": {
+    "upper": [
+     [
+      2015,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2011,
+      2014
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC187-188 lower RCF1 'Ryan C. Fattman'",
+    "GC189-194 upper RCF0 'Ryan C. Fattman'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "Worcester and Hampden",
+     "service_start": "2023-01-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "Worcester and Norfolk",
+     "service_start": "2015-01-07",
+     "start_precision": "day",
+     "service_end": "2023-01-03",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "Worcester and Hampden",
+     "service_start": "2011-01-05",
+     "start_precision": "day",
+     "service_end": "2015-01-07",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [
+    "lower from 2011"
+   ],
+   "earliest_service": 2011
+  },
+  "c0b79f82-6ce7-413a-a18a-286c9a8fa5fd": {
+   "full_name": "Michael O. Moore",
+   "seat": "upper-Second Worcester",
+   "page": "https://malegislature.gov/Legislators/Profile/MOM0 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Michael Moore",
+   "page_ranges": {
+    "upper": [
+     [
+      2009,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC186-194 upper MOM0 'Michael O. Moore'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "Second Worcester",
+     "service_start": "2009-01-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2009
+  },
+  "e47f2082-6fcb-4961-9df5-c5fb94004b59": {
+   "full_name": "Robyn K. Kennedy",
+   "seat": "upper-First Worcester",
+   "page": "https://malegislature.gov/Legislators/Profile/RKK0 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Robyn Kennedy",
+   "page_ranges": {
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC193-194 upper RKK0 'Robyn K. Kennedy'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "First Worcester",
+     "service_start": "2023-01-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "ef888471-24a9-4a9f-9115-e530c16986ae": {
+   "full_name": "John J. Cronin",
+   "seat": "upper-Worcester and Middlesex",
+   "page": "https://malegislature.gov/Legislators/Profile/JJC0 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "John Cronin",
+   "page_ranges": {
+    "upper": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC192-194 upper JJC0 'John J. Cronin'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "Worcester and Middlesex",
+     "service_start": "2021-01-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "c947719a-cd1a-497a-8fc9-d9c4d434b18f": {
+   "full_name": "Vanna Howard",
+   "seat": "upper-First Middlesex",
+   "page": "https://malegislature.gov/Legislators/Profile/V_H0 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Vanna Howard",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC192-194 lower V_H1 'Vanna Howard'",
+    "GC194-194 upper V_H0 'Vanna Howard'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "First Middlesex",
+     "service_start": "2026-03-18",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "17th Middlesex",
+     "service_start": "2021-01-06",
+     "start_precision": "day",
+     "service_end": "2023-01-04",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "17th Middlesex",
+     "service_start": "2023-01-04",
+     "start_precision": "day",
+     "service_end": "2025-01-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "17th Middlesex",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": "2026-03-18",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "upper from 2025"
+   ],
+   "earliest_service": 2021
+  },
+  "9ed1b75f-a314-4241-87ff-231de4aba963": {
+   "full_name": "James B. Eldridge",
+   "seat": "upper-Middlesex and Worcester",
+   "page": "https://malegislature.gov/Legislators/Profile/JBE0 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "James Eldridge",
+   "page_ranges": {
+    "upper": [
+     [
+      2009,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2003,
+      2008
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC183-185 lower JBE1 'James B. Eldridge'",
+    "GC186-194 upper JBE0 'James B. Eldridge'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "Middlesex and Worcester",
+     "service_start": "2009-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "Middlesex and Worcester",
+     "service_start": "2003-01-01",
+     "start_precision": "day",
+     "service_end": "2008-12-31",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [
+    "lower from 2003"
+   ],
+   "earliest_service": 2003
+  },
+  "167d272b-fc1b-4a72-a44d-dfa1a9a42fcf": {
+   "full_name": "Karen E. Spilka",
+   "seat": "upper-Middlesex and Norfolk",
+   "page": "https://malegislature.gov/Legislators/Profile/KES0 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Karen Spilka",
+   "page_ranges": {
+    "upper": [
+     [
+      2005,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2001,
+      2004
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC182-183 lower K S1 'Karen Spilka'",
+    "GC184-194 upper KES0 'Karen E. Spilka'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "Middlesex and Norfolk",
+     "service_start": "2023-01-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "Second Middlesex and Norfolk",
+     "service_start": "2005-01-05",
+     "start_precision": "day",
+     "service_end": "2023-01-03",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2001"
+   ],
+   "earliest_service": 2001
+  },
+  "b7369e32-1916-413e-b0eb-2871a5348470": {
+   "full_name": "Rebecca L. Rausch",
+   "seat": "upper-Norfolk, Worcester and Middlesex",
+   "page": "https://malegislature.gov/Legislators/Profile/RLR0 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Rebecca Rausch",
+   "page_ranges": {
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC191-194 upper RLR0 'Rebecca L. Rausch'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "Norfolk, Worcester and Middlesex",
+     "service_start": "2023-01-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "Norfolk, Bristol and Middlesex",
+     "service_start": "2019-01-02",
+     "start_precision": "day",
+     "service_end": "2023-01-03",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "60e4da77-0c2b-4ca4-8d02-a4210bd91d90": {
+   "full_name": "Michael J. Barrett",
+   "seat": "upper-Third Middlesex",
+   "page": "https://malegislature.gov/Legislators/Profile/MJB0 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Michael Barrett",
+   "page_ranges": {
+    "upper": [
+     [
+      1993,
+      1994
+     ],
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC178-178 upper MJB0 'Michael J. Barrett'",
+    "GC188-194 upper MJB0 'Michael J. Barrett'",
+    {
+     "biography": "https://malegislature.gov/Legislators/Profile/MJB0/Biography",
+     "lines": []
+    }
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "Third Middlesex",
+     "service_start": "2013-01-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "upper from 1993"
+   ],
+   "earliest_service": 1993
+  },
+  "248f76d7-e76a-49e5-88b7-dc43a3131329": {
+   "full_name": "Cynthia F. Friedman",
+   "seat": "upper-Fourth Middlesex",
+   "page": "https://malegislature.gov/Legislators/Profile/CFF0 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Cindy Friedman",
+   "page_ranges": {
+    "upper": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC190-194 upper CFF0 'Cindy F. Friedman'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "Fourth Middlesex",
+     "service_start": "2017-07-25",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "b46a6774-2d85-4750-813a-6d4ef2eefb5b": {
+   "full_name": "Cynthia S. Creem",
+   "seat": "upper-Norfolk and Middlesex",
+   "page": "https://malegislature.gov/Legislators/Profile/CSC0 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Cynthia Creem",
+   "page_ranges": {
+    "upper": [
+     [
+      1999,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC181-194 upper CSC0 'Cynthia S. Creem'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "Norfolk and Middlesex",
+     "service_start": "2023-01-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "First Middlesex and Norfolk",
+     "service_start": "1999-01-06",
+     "start_precision": "day",
+     "service_end": "2023-01-03",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 1999
+  },
+  "62764b2a-5b54-4edb-9c69-06320cbebbad": {
+   "full_name": "Michael F. Rush",
+   "seat": "upper-Norfolk and Suffolk",
+   "page": "https://malegislature.gov/Legislators/Profile/MFR0 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Michael Rush",
+   "page_ranges": {
+    "upper": [
+     [
+      2011,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2003,
+      2010
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC183-186 lower MFR1 'Michael F. Rush'",
+    "GC187-194 upper MFR0 'Michael F. Rush'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "Norfolk and Suffolk",
+     "service_start": "2011-01-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2003"
+   ],
+   "earliest_service": 2003
+  },
+  "756f9e6b-5286-4a9e-9d05-f6341830bd12": {
+   "full_name": "Pavel M. Payano",
+   "seat": "upper-First Essex",
+   "page": "https://malegislature.gov/Legislators/Profile/PMP0 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Pavel Payano",
+   "page_ranges": {
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC193-194 upper PMP0 'Pavel Payano'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "First Essex",
+     "service_start": "2023-01-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "15f59b0c-f71c-4199-b195-7b653a05a310": {
+   "full_name": "Barry R. Finegold",
+   "seat": "upper-Second Essex and Middlesex",
+   "page": "https://malegislature.gov/Legislators/Profile/BRF0 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Barry Finegold",
+   "page_ranges": {
+    "upper": [
+     [
+      2011,
+      2014
+     ],
+     [
+      2019,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      1997,
+      2010
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC180-186 lower BRF1 'Barry R. Finegold'",
+    "GC187-188 upper BRF0 'Barry R. Finegold'",
+    "GC191-194 upper BRF0 'Barry R. Finegold'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "Second Essex and Middlesex",
+     "service_start": "2019-01-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "Second Essex and Middlesex",
+     "service_start": "2011-01-05",
+     "start_precision": "day",
+     "service_end": "2015-01-07",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 1997"
+   ],
+   "earliest_service": 1997
+  },
+  "b1bd9a21-a37e-49f4-907b-9fba480a1ca2": {
+   "full_name": "Bruce E. Tarr",
+   "seat": "upper-First Essex and Middlesex",
+   "page": "https://malegislature.gov/Legislators/Profile/BET0 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Bruce Tarr",
+   "page_ranges": {
+    "upper": [
+     [
+      1995,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      1991,
+      1994
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC178-178 lower BET1 'Bruce E. Tarr'",
+    "GC179-194 upper BET0 'Bruce E. Tarr'",
+    {
+     "biography": "https://malegislature.gov/Legislators/Profile/BET0/Biography",
+     "lines": [
+      "Mass. House (1991-'94)",
+      "Mass. Senate (1995-present)"
+     ]
+    }
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "First Essex and Middlesex",
+     "service_start": "1995-01-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "First Essex and Middlesex",
+     "service_start": "1991-01-03",
+     "start_precision": "day",
+     "service_end": "1995-01-03",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [
+    "lower from 1991"
+   ],
+   "earliest_service": 1991
+  },
+  "6d8717ca-45f9-42cf-bd28-6786a50d254f": {
+   "full_name": "Joan B. Lovely",
+   "seat": "upper-Second Essex",
+   "page": "https://malegislature.gov/Legislators/Profile/JBL0 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Joan Lovely",
+   "page_ranges": {
+    "upper": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC188-194 upper JBL0 'Joan B.  Lovely'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "Second Essex",
+     "service_start": "2013-01-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "a40f234e-1790-4b52-8670-090b6379eb03": {
+   "full_name": "Jason M. Lewis",
+   "seat": "upper-Fifth Middlesex",
+   "page": "https://malegislature.gov/Legislators/Profile/jml0 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Jason Lewis",
+   "page_ranges": {
+    "upper": [
+     [
+      2013,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2009,
+      2012
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC186-187 lower JML1 'Jason M.. Lewis'",
+    "GC188-194 upper jml0 'Jason M. Lewis'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "Fifth Middlesex",
+     "service_start": "2014-04-16",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "Fifth Middlesex",
+     "service_start": "2009-01-07",
+     "start_precision": "day",
+     "service_end": "2014-04-16",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [
+    "lower from 2009"
+   ],
+   "earliest_service": 2009
+  },
+  "99457307-afa4-4045-aebf-06ee8b39d28f": {
+   "full_name": "Brendan P. Crighton",
+   "seat": "upper-Third Essex",
+   "page": "https://malegislature.gov/Legislators/Profile/BPC0 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Brendan Crighton",
+   "page_ranges": {
+    "upper": [
+     [
+      2017,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2015,
+      2018
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC189-190 lower BPC1 'Brendan P. Crighton'",
+    "GC190-194 upper BPC0 'Brendan P. Crighton'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "Third Essex",
+     "service_start": "2018-03-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "upper from 2017",
+    "lower from 2015"
+   ],
+   "earliest_service": 2015
+  },
+  "11d73e67-bcd9-419a-8b0d-a26447eb0c0b": {
+   "full_name": "Lydia M. Edwards",
+   "seat": "upper-Third Suffolk",
+   "page": "https://malegislature.gov/Legislators/Profile/LME0 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Lydia Edwards",
+   "page_ranges": {
+    "upper": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC192-194 upper LME0 'Lydia Edwards'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "Third Suffolk",
+     "service_start": "2023-01-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "upper from 2021"
+   ],
+   "earliest_service": 2021
+  },
+  "c7e94dda-1862-40fe-bda5-5fa2fe68f536": {
+   "full_name": "Sal N. DiDomenico",
+   "seat": "upper-Middlesex and Suffolk",
+   "page": "https://malegislature.gov/Legislators/Profile/SND0 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Sal DiDomenico",
+   "page_ranges": {
+    "upper": [
+     [
+      2009,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC186-194 upper SND0 'Sal N. DiDomenico'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "Middlesex and Suffolk",
+     "service_start": "2010-05-20",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "upper from 2009"
+   ],
+   "earliest_service": 2009
+  },
+  "d40a0eda-36fc-4032-8382-20c76a36d6a6": {
+   "full_name": "Patricia D. Jehlen",
+   "seat": "upper-Second Middlesex",
+   "page": "https://malegislature.gov/Legislators/Profile/PDJ0 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Patricia Jehlen",
+   "page_ranges": {
+    "upper": [
+     [
+      2005,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      1991,
+      2006
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC178-184 lower PDJ1 'Patricia D. Jehlen'",
+    "GC184-194 upper PDJ0 'Patricia D. Jehlen'",
+    {
+     "biography": "https://malegislature.gov/Legislators/Profile/PDJ0/Biography",
+     "lines": [
+      "Mass. House (1991-2005)",
+      "Mass. Senate (2005-present)"
+     ]
+    }
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "Second Middlesex",
+     "service_start": "2005-10-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 1991"
+   ],
+   "earliest_service": 1991
+  },
+  "8a63eab9-1b32-48c6-ab4e-ba96c12ec5e7": {
+   "full_name": "William N. Brownsberger",
+   "seat": "upper-Suffolk and Middlesex",
+   "page": "https://malegislature.gov/Legislators/Profile/WNB0 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "William Brownsberger",
+   "page_ranges": {
+    "upper": [
+     [
+      2011,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2007,
+      2010
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC185-185 lower WNB1 'William N. Brownsberger'",
+    "GC186-186 lower WNB1 'William N. Brownsberger'",
+    "GC187-187 upper WNB1 'William N. Brownsberger'",
+    "GC188-194 upper WNB0 'William N. Brownsberger'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "Suffolk and Middlesex",
+     "service_start": "2023-01-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "Second Suffolk and Middlesex",
+     "service_start": "2012-01-24",
+     "start_precision": "day",
+     "service_end": "2023-01-03",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "Suffolk and Middlesex",
+     "service_start": "2007-01-03",
+     "start_precision": "day",
+     "service_end": "2012-01-24",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [
+    "lower from 2007"
+   ],
+   "earliest_service": 2007
+  },
+  "2f7d598c-c3d7-48ba-ac9c-fb059e032bfe": {
+   "full_name": "Liz Miranda",
+   "seat": "upper-Second Suffolk",
+   "page": "https://malegislature.gov/Legislators/Profile/L%20M0 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Liz Miranda",
+   "page_ranges": {
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2019,
+      2022
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC191-192 lower L_M2 'Liz Miranda'",
+    "GC193-194 upper L M0 'Liz Miranda'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "Second Suffolk",
+     "service_start": "2023-01-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2019"
+   ],
+   "earliest_service": 2019
+  },
+  "2c53dc2c-38ae-4f39-873d-9ea1841b1c4c": {
+   "full_name": "Nick Collins",
+   "seat": "upper-First Suffolk",
+   "page": "https://malegislature.gov/Legislators/Profile/N_C0 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Nick Collins",
+   "page_ranges": {
+    "upper": [
+     [
+      2017,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2011,
+      2018
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC187-190 lower N_C1 'Nick Collins'",
+    "GC190-194 upper N_C0 'Nick Collins'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "First Suffolk",
+     "service_start": "2018-05-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "upper from 2017",
+    "lower from 2011"
+   ],
+   "earliest_service": 2011
+  },
+  "e1f72270-5809-4d0e-969c-48d1ab34fbdc": {
+   "full_name": "Patrick M. O'Connor",
+   "seat": "upper-First Plymouth and Norfolk",
+   "page": "https://malegislature.gov/Legislators/Profile/PMO ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Patrick O'Connor",
+   "page_ranges": {
+    "upper": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC189-194 upper PMO \"Patrick O'Connor\""
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "First Plymouth and Norfolk",
+     "service_start": "2023-01-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "Plymouth and Norfolk",
+     "service_start": "2016-05-18",
+     "start_precision": "day",
+     "service_end": "2023-01-03",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "upper from 2015"
+   ],
+   "earliest_service": 2015
+  },
+  "5cd1c798-31dc-4e53-b578-7e2d81378478": {
+   "full_name": "John F. Keenan",
+   "seat": "upper-Norfolk and Plymouth",
+   "page": "https://malegislature.gov/Legislators/Profile/JFK0 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "John Keenan",
+   "page_ranges": {
+    "upper": [
+     [
+      2011,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2005,
+      2014
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC184-188 lower JDK1 'John D. Keenan'",
+    "GC187-194 upper JFK0 'John F. Keenan'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "Norfolk and Plymouth",
+     "service_start": "2011-01-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2005"
+   ],
+   "earliest_service": 2005
+  },
+  "ab975fdf-b4f1-4955-94a4-97681a2a8d08": {
+   "full_name": "William J. Driscoll",
+   "seat": "upper-Norfolk, Plymouth and Bristol",
+   "page": "https://malegislature.gov/Legislators/Profile/WJD0 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "William Driscoll",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2017,
+      2024
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC190-193 lower WJD1 'William Driscoll'",
+    "GC194-194 upper WJD0 'William Driscoll'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "Norfolk, Plymouth and Bristol",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2017"
+   ],
+   "earliest_service": 2017
+  },
+  "67ea7814-b7aa-42de-aba8-2230c181d15a": {
+   "full_name": "Michael D. Brady",
+   "seat": "upper-Second Plymouth and Norfolk",
+   "page": "https://malegislature.gov/Legislators/Profile/MDB0 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Michael Brady",
+   "page_ranges": {
+    "upper": [
+     [
+      2015,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2009,
+      2014
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC186-188 lower MDB1 'Michael D. Brady'",
+    "GC189-194 upper MDB0 'Michael D. Brady'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "Second Plymouth and Norfolk",
+     "service_start": "2023-01-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "Second Plymouth and Norfolk",
+     "service_start": "2009-01-06",
+     "start_precision": "day",
+     "service_end": "2015-11-03",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    },
+    {
+     "chamber": "upper",
+     "district": "Second Plymouth and Bristol",
+     "service_start": "2015-11-03",
+     "start_precision": "day",
+     "service_end": "2023-01-03",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2009"
+   ],
+   "earliest_service": 2009
+  },
+  "c435ab14-5d64-46e4-a59f-bba18ed483c9": {
+   "full_name": "Paul R. Feeney",
+   "seat": "upper-Bristol and Norfolk",
+   "page": "https://malegislature.gov/Legislators/Profile/PRF0 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Paul Feeney",
+   "page_ranges": {
+    "upper": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC190-194 upper PRF0 'Paul R. Feeney'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "Bristol and Norfolk",
+     "service_start": "2017-11-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "247cf8e5-426a-4104-9027-6a2a0b1b61c9": {
+   "full_name": "Kelly A. Dooner",
+   "seat": "upper-Third Bristol and Plymouth",
+   "page": "https://malegislature.gov/Legislators/Profile/KAD0 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Kelly Dooner",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC194-194 upper KAD0 'Kelly Dooner'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "Third Bristol and Plymouth",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "f865995d-ad3a-4d2d-827f-ed8a1a67af18": {
+   "full_name": "Michael J. Rodrigues",
+   "seat": "upper-First Bristol and Plymouth",
+   "page": "https://malegislature.gov/Legislators/Profile/MJR0 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Michael Rodrigues",
+   "page_ranges": {
+    "upper": [
+     [
+      2011,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      1995,
+      2010
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC179-186 lower MJR1 'Michael J. Rodrigues'",
+    "GC187-194 upper MJR0 'Michael J. Rodrigues'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "First Bristol and Plymouth",
+     "service_start": "2011-01-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "First Bristol and Plymouth",
+     "service_start": "1996-01-04",
+     "start_precision": "day",
+     "service_end": "2011-01-05",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [
+    "lower from 1995"
+   ],
+   "earliest_service": 1995
+  },
+  "6f66ea3f-d5a3-4a51-96be-58aa0097bfc0": {
+   "full_name": "Mark C. Montigny",
+   "seat": "upper-Second Bristol and Plymouth",
+   "page": "https://malegislature.gov/Legislators/Profile/MCM0 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Mark Montigny",
+   "page_ranges": {
+    "upper": [
+     [
+      1993,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC178-194 upper MCM0 'Mark C. Montigny'",
+    {
+     "biography": "https://malegislature.gov/Legislators/Profile/MCM0/Biography",
+     "lines": [
+      "Mass. Senate (1993-present)"
+     ]
+    }
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "Second Bristol and Plymouth",
+     "service_start": "1993-01-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 1993
+  },
+  "8c7d04dc-f567-4759-b99b-0ae8f26d6f32": {
+   "full_name": "Dylan A. Fernandes",
+   "seat": "upper-Plymouth and Barnstable",
+   "page": "https://malegislature.gov/Legislators/Profile/DAF0 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Dylan Fernandes",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2017,
+      2024
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC190-193 lower DAF1 'Dylan Fernandes'",
+    "GC194-194 upper DAF0 'Dylan Fernandes'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "Plymouth and Barnstable",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2017"
+   ],
+   "earliest_service": 2017
+  },
+  "bd451748-111f-461d-9752-95e7c243769e": {
+   "full_name": "Julian A. Cyr",
+   "seat": "upper-Cape and Islands",
+   "page": "https://malegislature.gov/Legislators/Profile/JAC0 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Julian Cyr",
+   "page_ranges": {
+    "upper": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC190-194 upper JAC0 'Julian Cyr'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "Cape and Islands",
+     "service_start": "2017-01-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "516feaaa-7086-4382-8cfa-9463f508dd74": {
+   "full_name": "Christopher R. Flanagan",
+   "seat": "lower-1st Barnstable",
+   "page": "https://malegislature.gov/Legislators/Profile/CRF1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Christopher Flanagan",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC193-194 lower CRF1 'Christopher Richard Flanagan'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "1st Barnstable",
+     "service_start": "2023-01-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "2386732f-e3af-4b76-8c34-1c8ff7fa2f4d": {
+   "full_name": "Kip A. Diggs",
+   "seat": "lower-2nd Barnstable",
+   "page": "https://malegislature.gov/Legislators/Profile/KAD1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Kip Diggs",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC192-194 lower KAD1 'Kip A. Diggs'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "2nd Barnstable",
+     "service_start": "2021-01-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "35f10acb-fe09-40eb-a847-195fffee6f25": {
+   "full_name": "David T. Vieira",
+   "seat": "lower-3rd Barnstable",
+   "page": "https://malegislature.gov/Legislators/Profile/DTV1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "David Vieira",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC187-194 lower DTV1 'David T. Vieira'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "3rd Barnstable",
+     "service_start": "2011-01-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  },
+  "03e35156-c179-4dd5-9c8c-8d418976914e": {
+   "full_name": "Hadley Luddy",
+   "seat": "lower-4th Barnstable",
+   "page": "https://malegislature.gov/Legislators/Profile/H_L1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Hadley Luddy",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC194-194 lower H_L1 'Hadley Luddy'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "4th Barnstable",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "892670a6-f15f-4014-86a8-434090c2a514": {
+   "full_name": "Steven G. Xiarhos",
+   "seat": "lower-5th Barnstable",
+   "page": "https://malegislature.gov/Legislators/Profile/SGX1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Steven Xiarhos",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC192-194 lower SGX1 'Steven G. Xiarhos'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "5th Barnstable",
+     "service_start": "2021-01-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "35cf0880-be86-45bb-97e9-4ef2097feba1": {
+   "full_name": "Thomas W. Moakley",
+   "seat": "lower-Barnstable, Dukes and Nantucket",
+   "page": "https://malegislature.gov/Legislators/Profile/TWM1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Thomas Moakley",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC194-194 lower TWM1 'Thomas Moakley'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "Barnstable, Dukes and Nantucket",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "ecddb344-846b-4b7d-b712-3a7db8b47ef6": {
+   "full_name": "John Barrett",
+   "seat": "lower-1st Berkshire",
+   "page": "https://malegislature.gov/Legislators/Profile/J_B1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "John Barrett",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC190-194 lower J_B1 'John Barrett'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "1st Berkshire",
+     "service_start": "2017-11-15",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "15c27efb-0402-4a3a-bfad-9df152874046": {
+   "full_name": "Tricia Farley-Bouvier",
+   "seat": "lower-2nd Berkshire",
+   "page": "https://malegislature.gov/Legislators/Profile/TFB1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Tricia Farley-Bouvier",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC187-194 lower TFB1 'Tricia Farley-Bouvier'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "2nd Berkshire",
+     "service_start": "2023-01-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2011"
+   ],
+   "earliest_service": 2011
+  },
+  "ca9208b4-47c6-4a4e-8d8f-62d6e179d7f4": {
+   "full_name": "Leigh S. Davis",
+   "seat": "lower-3rd Berkshire",
+   "page": "https://malegislature.gov/Legislators/Profile/LSD1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Leigh Davis",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC194-194 lower LSD1 'Leigh Davis'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "3rd Berkshire",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "69a4aaa2-5265-45e0-87c7-8cea22b2dc18": {
+   "full_name": "Michael S. Chaisson",
+   "seat": "lower-1st Bristol",
+   "page": "https://malegislature.gov/Legislators/Profile/MSC1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Michael Chaisson",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC194-194 lower MSC1 'Michael Chaisson'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "1st Bristol",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "95d5e111-b7dd-4440-8b51-070b72e33126": {
+   "full_name": "James K. Hawkins",
+   "seat": "lower-2nd Bristol",
+   "page": "https://malegislature.gov/Legislators/Profile/JKH1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "James Hawkins",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC190-194 lower JKH1 'James K. Hawkins'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "2nd Bristol",
+     "service_start": "2018-04-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2017"
+   ],
+   "earliest_service": 2017
+  },
+  "acf7819a-3e36-4d17-8828-3238adb894b0": {
+   "full_name": "Lisa M. Field",
+   "seat": "lower-3rd Bristol",
+   "page": "https://malegislature.gov/Legislators/Profile/LMF1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Lisa Field",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC194-194 lower LMF1 'Lisa Field'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "3rd Bristol",
+     "service_start": "2025-07-16",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "3107f5d0-2cfd-43bc-a8eb-6b8ddc75bfc1": {
+   "full_name": "Steven S. Howitt",
+   "seat": "lower-4th Bristol",
+   "page": "https://malegislature.gov/Legislators/Profile/SSH1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Steven Howitt",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC187-194 lower SSH1 'Steven S. Howitt'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "4th Bristol",
+     "service_start": "2011-01-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  },
+  "a485b386-65a5-4c6c-aaa1-a441facd45fc": {
+   "full_name": "Justin Thurber",
+   "seat": "lower-5th Bristol",
+   "page": "https://malegislature.gov/Legislators/Profile/J_T2 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Justin Thurber",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC194-194 lower J_T2 'Justin Thurber'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "5th Bristol",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "913143ad-c39b-4dde-9a93-8252a98b0181": {
+   "full_name": "Carole A. Fiola",
+   "seat": "lower-6th Bristol",
+   "page": "https://malegislature.gov/Legislators/Profile/CAF1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Carole Fiola",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC188-194 lower CAF1 'Carole Fiola'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "6th Bristol",
+     "service_start": "2013-09-25",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "a646d95b-7341-4181-a25b-87b5abcf0a6c": {
+   "full_name": "Alan Silvia",
+   "seat": "lower-7th Bristol",
+   "page": "https://malegislature.gov/Legislators/Profile/A_S1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Alan Silvia",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC188-194 lower A_S1 'Alan Silvia'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "7th Bristol",
+     "service_start": "2013-01-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "a4e6e14a-46f7-4574-94c6-5b7edd484d91": {
+   "full_name": "Steven J. Ouellette",
+   "seat": "lower-8th Bristol",
+   "page": "https://malegislature.gov/Legislators/Profile/SJO1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Steven Ouellette",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC194-194 lower SJO1 'Steven Ouellette'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "8th Bristol",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "2270da0d-09e7-40b4-858f-fe25bc822916": {
+   "full_name": "Christopher M. Markey",
+   "seat": "lower-9th Bristol",
+   "page": "https://malegislature.gov/Legislators/Profile/CMM1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Christopher Markey",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC187-194 lower CMM1 'Christopher M. Markey'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "9th Bristol",
+     "service_start": "2011-01-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  },
+  "8658e02a-1456-45ba-96bb-19ff438d8e1b": {
+   "full_name": "Mark D. Sylvia",
+   "seat": "lower-10th Bristol",
+   "page": "https://malegislature.gov/Legislators/Profile/MDS1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Mark Sylvia",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC194-194 lower MDS1 'Mark Sylvia'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "10th Bristol",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "9cb46542-a671-4bdd-bfcb-98fc1bc79415": {
+   "full_name": "Christopher Hendricks",
+   "seat": "lower-11th Bristol",
+   "page": "https://malegislature.gov/Legislators/Profile/C_H1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Christopher Hendricks",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC191-194 lower C_H1 'Christopher Hendricks'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "11th Bristol",
+     "service_start": "2019-01-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "c77f1324-a106-4d45-a044-0174bddfe8e0": {
+   "full_name": "Norman J. Orrall",
+   "seat": "lower-12th Bristol",
+   "page": "https://malegislature.gov/Legislators/Profile/NJO1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Norman Orrall",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC191-194 lower NJO1 'Norman J. Orrall'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "12th Bristol",
+     "service_start": "2019-01-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "5e27127a-4df3-4d16-a1a4-2bf081c92842": {
+   "full_name": "Antonio F. Cabral",
+   "seat": "lower-13th Bristol",
+   "page": "https://malegislature.gov/Legislators/Profile/AFC1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Antonio Cabral",
+   "page_ranges": {
+    "lower": [
+     [
+      1991,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC178-194 lower AFC1 'Antonio F. Cabral'",
+    {
+     "biography": "https://malegislature.gov/Legislators/Profile/AFC1/Biography",
+     "lines": [
+      "Mass. House 1991 - Present"
+     ]
+    }
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "13th Bristol",
+     "service_start": "1991-01-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 1991
+  },
+  "c0852fa6-8184-4f2d-b1cf-fde8cbf3c4b2": {
+   "full_name": "Adam J. Scanlon",
+   "seat": "lower-14th Bristol",
+   "page": "https://malegislature.gov/Legislators/Profile/AJS1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Adam Scanlon",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC192-194 lower AJS1 'Adam J. Scanlon'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "14th Bristol",
+     "service_start": "2021-01-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "8ee72aa5-b7a0-422f-817d-a330f29dd2b1": {
+   "full_name": "Dawne Shand",
+   "seat": "lower-1st Essex",
+   "page": "https://malegislature.gov/Legislators/Profile/D_S1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Dawne Shand",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC193-194 lower D_S1 'Dawne Shand'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "1st Essex",
+     "service_start": "2023-01-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "36343ab4-817f-44eb-9221-15eb338af57a": {
+   "full_name": "Kristin Kassner",
+   "seat": "lower-2nd Essex",
+   "page": "https://malegislature.gov/Legislators/Profile/K_K2 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Kristin Kassner",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC193-194 lower K_K2 'Kristin E. Kassner'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "2nd Essex",
+     "service_start": "2023-02-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "19b7c45b-57a7-468c-9762-82b926080646": {
+   "full_name": "Andres X. Vargas",
+   "seat": "lower-3rd Essex",
+   "page": "https://malegislature.gov/Legislators/Profile/AXV1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Andres Vargas",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC190-194 lower AXV1 'Andres X. Vargas'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "3rd Essex",
+     "service_start": "2017-11-15",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "8e125ae2-3101-49b1-b228-f172ad9c70d9": {
+   "full_name": "Estela A. Reyes",
+   "seat": "lower-4th Essex",
+   "page": "https://malegislature.gov/Legislators/Profile/EAR1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Estela Reyes",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC193-194 lower EAR1 'Estela A. Reyes'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "4th Essex",
+     "service_start": "2023-01-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "31aca73c-2006-49d2-901c-89ee2a13acb5": {
+   "full_name": "Andrew F. Tarr",
+   "seat": "lower-5th Essex",
+   "page": "https://malegislature.gov/Legislators/Profile/AFT1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Andrew Tarr",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC194-194 lower AFT1 'Andrew Tarr'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "5th Essex",
+     "service_start": "2026-04-15",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2025"
+   ],
+   "earliest_service": 2025
+  },
+  "b651cf67-37b4-4cbf-afcd-088010247788": {
+   "full_name": "Hannah L. Bowen",
+   "seat": "lower-6th Essex",
+   "page": "https://malegislature.gov/Legislators/Profile/HLB1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Hannah Bowen",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC194-194 lower HLB1 'Hannah Bowen'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "6th Essex",
+     "service_start": "2025-05-21",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "02eedd50-b5a5-48dd-b1a4-9b5220bf7e8e": {
+   "full_name": "Manny Cruz",
+   "seat": "lower-7th Essex",
+   "page": "https://malegislature.gov/Legislators/Profile/M_C3 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Manny Cruz",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC193-194 lower M_C3 'Manny Cruz'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "7th Essex",
+     "service_start": "2023-01-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "6148f954-b8cc-4204-96ca-34f2afc1d24a": {
+   "full_name": "Jennifer Balinsky Armini",
+   "seat": "lower-8th Essex",
+   "page": "https://malegislature.gov/Legislators/Profile/JBA1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Jennifer Balinsky Armini",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC193-194 lower JBA1 'Jennifer Balinsky Armini'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "8th Essex",
+     "service_start": "2023-01-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "44ca0b25-e4b9-4409-8407-f5119568be3e": {
+   "full_name": "Donald H. Wong",
+   "seat": "lower-9th Essex",
+   "page": "https://malegislature.gov/Legislators/Profile/DHW1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Donald Wong",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC187-194 lower DHW1 'Donald H. Wong'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "9th Essex",
+     "service_start": "2011-01-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  },
+  "ca6d9c06-e613-46a1-b938-0d89d488b583": {
+   "full_name": "Daniel F. Cahill",
+   "seat": "lower-10th Essex",
+   "page": "https://malegislature.gov/Legislators/Profile/DFC1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Daniel Cahill",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC189-194 lower DFC1 'Daniel Cahill'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "10th Essex",
+     "service_start": "2016-05-18",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2015"
+   ],
+   "earliest_service": 2015
+  },
+  "444ac209-7bfa-4f3a-a733-5666fd74fd66": {
+   "full_name": "Sean Reid",
+   "seat": "lower-11th Essex",
+   "page": "https://malegislature.gov/Legislators/Profile/S_R1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Sean Reid",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC194-194 lower S_R1 'Sean Reid'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "11th Essex",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "ff2939e8-befb-4c16-ace7-9f677847088c": {
+   "full_name": "Thomas P. Walsh",
+   "seat": "lower-12th Essex",
+   "page": "https://malegislature.gov/Legislators/Profile/TJW1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Thomas Walsh",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC189-194 lower TJW1 'Thomas P. Walsh'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "12th Essex",
+     "service_start": "2016-03-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2015"
+   ],
+   "earliest_service": 2015
+  },
+  "de40220c-2935-42a2-ac90-d662bb47d49b": {
+   "full_name": "Sally P. Kerans",
+   "seat": "lower-13th Essex",
+   "page": "https://malegislature.gov/Legislators/Profile/SPK1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Sally Kerans",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC192-194 lower SPK1 'Sally P. Kerans'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "13th Essex",
+     "service_start": "2021-01-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "ee861f58-dabf-429f-97ee-32591bdd3650": {
+   "full_name": "Adrianne P. Ramos",
+   "seat": "lower-14th Essex",
+   "page": "https://malegislature.gov/Legislators/Profile/APR1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Adrianne Ramos",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC193-194 lower APR1 'Adrianne Pusateri Ramos'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "14th Essex",
+     "service_start": "2023-01-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "bdc19d3c-1169-4923-9ed9-f914b73f63e9": {
+   "full_name": "Ryan M. Hamilton",
+   "seat": "lower-15th Essex",
+   "page": "https://malegislature.gov/Legislators/Profile/RMH2 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Ryan Hamilton",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC193-194 lower RMH2 'Ryan M. Hamilton'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "15th Essex",
+     "service_start": "2023-01-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "77ceaab2-846e-4bc8-b09d-faff40ddbc60": {
+   "full_name": "Francisco E. Paulino",
+   "seat": "lower-16th Essex",
+   "page": "https://malegislature.gov/Legislators/Profile/FEP1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Francisco Paulino",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC193-194 lower FEP1 'Francisco E. Paulino'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "16th Essex",
+     "service_start": "2023-01-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "5729a0a4-40a9-41bd-82a4-9a0bea757567": {
+   "full_name": "Frank A. Moran",
+   "seat": "lower-17th Essex",
+   "page": "https://malegislature.gov/Legislators/Profile/FAM1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Frank Moran",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC188-194 lower FAM1 'Frank A. Moran'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "17th Essex",
+     "service_start": "2013-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "fc1d7143-1be8-49b0-be31-6dbc5874230d": {
+   "full_name": "Tram T. Nguyen",
+   "seat": "lower-18th Essex",
+   "page": "https://malegislature.gov/Legislators/Profile/TTN1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Tram Nguyen",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC191-194 lower TTN1 'Tram T. Nguyen'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "18th Essex",
+     "service_start": "2019-01-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "9081c52c-92ea-4a75-84b1-96305fafd333": {
+   "full_name": "Susannah L. Whipps",
+   "seat": "lower-2nd Franklin",
+   "page": "https://malegislature.gov/Legislators/Profile/SLG1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Susannah Whipps",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC189-194 lower SLG1 'Susannah M. Whipps Lee'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "2nd Franklin",
+     "service_start": "2017-08-22",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "2nd Franklin",
+     "service_start": "2015-01-07",
+     "start_precision": "day",
+     "service_end": "2017-08-21",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "aca1e324-cc09-4492-a2f7-d795beb752ff": {
+   "full_name": "Todd M. Smola",
+   "seat": "lower-1st Hampden",
+   "page": "https://malegislature.gov/Legislators/Profile/TMS2 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Todd Smola",
+   "page_ranges": {
+    "lower": [
+     [
+      2005,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC184-194 lower TMS2 'Todd M. Smola'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "1st Hampden",
+     "service_start": "2005-01-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2005
+  },
+  "1e83f9fc-43c9-4568-937d-94383acdc117": {
+   "full_name": "Brian M. Ashe",
+   "seat": "lower-2nd Hampden",
+   "page": "https://malegislature.gov/Legislators/Profile/BMA1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Brian Ashe",
+   "page_ranges": {
+    "lower": [
+     [
+      2009,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC186-194 lower BMA1 'Brian M. Ashe'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "2nd Hampden",
+     "service_start": "2009-01-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2009
+  },
+  "541efc37-b332-4c80-8264-7b655efed5ac": {
+   "full_name": "Nicholas A. Boldyga",
+   "seat": "lower-3rd Hampden",
+   "page": "https://malegislature.gov/Legislators/Profile/NAG1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Nicholas Boldyga",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC187-194 lower NAG1 'Nicholas A. Boldyga'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "3rd Hampden",
+     "service_start": "2011-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  },
+  "296406bb-cc2a-4214-978f-d30333d62939": {
+   "full_name": "Kelly W. Pease",
+   "seat": "lower-4th Hampden",
+   "page": "https://malegislature.gov/Legislators/Profile/KWP1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Kelly Pease",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC192-194 lower KWP1 'Kelly W. Pease'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "4th Hampden",
+     "service_start": "2021-01-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "4a0609a0-7073-4de1-9bf8-b3ecaebc9638": {
+   "full_name": "Patricia A. Duffy",
+   "seat": "lower-5th Hampden",
+   "page": "https://malegislature.gov/Legislators/Profile/PAD1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Patricia Duffy",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC192-194 lower PAD1 'Patricia A. Duffy'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "5th Hampden",
+     "service_start": "2021-01-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "949b1930-0574-44f5-9389-efc75c654139": {
+   "full_name": "Michael J. Finn",
+   "seat": "lower-6th Hampden",
+   "page": "https://malegislature.gov/Legislators/Profile/MJF1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Michael Finn",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC187-194 lower MJF1 'Michael J. Finn'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "6th Hampden",
+     "service_start": "2011-01-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  },
+  "e2daa3aa-02b6-4a4d-859b-fb75f674625b": {
+   "full_name": "Aaron L. Saunders",
+   "seat": "lower-7th Hampden",
+   "page": "https://malegislature.gov/Legislators/Profile/ALS1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Aaron Saunders",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC193-194 lower ALS1 'Aaron L. Saunders'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "7th Hampden",
+     "service_start": "2023-01-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "8995a410-276d-4a84-87f2-b097c1535f90": {
+   "full_name": "Shirley A. Arriaga",
+   "seat": "lower-8th Hampden",
+   "page": "https://malegislature.gov/Legislators/Profile/SBA1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Shirley Arriaga",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC193-194 lower SBA1 'Shirley B. Arriaga'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "8th Hampden",
+     "service_start": "2023-01-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "ef8a23a0-7f93-425c-a773-dcec9eb96dfb": {
+   "full_name": "Orlando Ramos",
+   "seat": "lower-9th Hampden",
+   "page": "https://malegislature.gov/Legislators/Profile/O_R1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Orlando Ramos",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC192-194 lower O_R1 'Orlando Ramos'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "9th Hampden",
+     "service_start": "2021-01-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "64e0eeb2-c83a-4da4-b6a2-2047b1e25cab": {
+   "full_name": "Carlos Gonz\u00e1lez",
+   "seat": "lower-10th Hampden",
+   "page": "https://malegislature.gov/Legislators/Profile/C_G1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Carlos Gonz\u00e1lez",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC189-194 lower C_G1 'Carlos Gonzalez'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "10th Hampden",
+     "service_start": "2015-01-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "aee5ccea-d3ca-426c-9849-fbfc5e297e2a": {
+   "full_name": "Bud L. Williams",
+   "seat": "lower-11th Hampden",
+   "page": "https://malegislature.gov/Legislators/Profile/BLW1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Bud Williams",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC190-194 lower BLW1 'Bud Williams'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "11th Hampden",
+     "service_start": "2017-01-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "9b3772d3-3602-457a-82e7-479b5e557b13": {
+   "full_name": "Angelo J. Puppolo",
+   "seat": "lower-12th Hampden",
+   "page": "https://malegislature.gov/Legislators/Profile/AJP1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Angelo Puppolo",
+   "page_ranges": {
+    "lower": [
+     [
+      2007,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC185-194 lower AJP1 'Angelo J. Puppolo Jr.'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "12th Hampden",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2007
+  },
+  "853f0b26-a2b5-48b6-8dd6-f40ca48c87fd": {
+   "full_name": "Lindsay Sabadosa",
+   "seat": "lower-1st Hampshire",
+   "page": "https://malegislature.gov/Legislators/Profile/L_S1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Lindsay Sabadosa",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC191-194 lower L_S1 'Lindsay N. Sabadosa'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "1st Hampshire",
+     "service_start": "2019-01-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "3ea88aee-8bc7-4ddf-b897-5aa8111fadc8": {
+   "full_name": "Homar G\u00f3mez",
+   "seat": "lower-2nd Hampshire",
+   "page": "https://malegislature.gov/Legislators/Profile/H_G1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Homar G\u00f3mez",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC194-194 lower H_G1 'Homar G\u00f3mez'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "2nd Hampshire",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "ecafa801-15b3-4777-9c38-95f5ded5cbe6": {
+   "full_name": "Mindy Domb",
+   "seat": "lower-3rd Hampshire",
+   "page": "https://malegislature.gov/Legislators/Profile/M_D2 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Mindy Domb",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC191-194 lower M_D2 'Mindy Domb'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "3rd Hampshire",
+     "service_start": "2019-01-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "a0dc1cc3-efcf-4109-9f9b-4d8b36452361": {
+   "full_name": "Margaret R. Scarsdale",
+   "seat": "lower-1st Middlesex",
+   "page": "https://malegislature.gov/Legislators/Profile/MRS1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Margaret Scarsdale",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC193-194 lower MRS1 'Margaret R. Scarsdale'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "1st Middlesex",
+     "service_start": "2023-01-18",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "f392e7c6-0ab2-4834-9a57-df86541f55d3": {
+   "full_name": "James Arciero",
+   "seat": "lower-2nd Middlesex",
+   "page": "https://malegislature.gov/Legislators/Profile/J_A1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "James Arciero",
+   "page_ranges": {
+    "lower": [
+     [
+      2009,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC186-194 lower J_A1 'James Arciero'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "2nd Middlesex",
+     "service_start": "2009-01-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2009
+  },
+  "e96eddbe-4a4a-4499-8102-636f0cfac10e": {
+   "full_name": "Kate Hogan",
+   "seat": "lower-3rd Middlesex",
+   "page": "https://malegislature.gov/Legislators/Profile/K_H1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Kate Hogan",
+   "page_ranges": {
+    "lower": [
+     [
+      2009,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC186-194 lower K_H1 'Kate Hogan'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "3rd Middlesex",
+     "service_start": "2009-01-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2009
+  },
+  "3d9354a8-e7ee-4381-b91a-a40d0a2e8d3a": {
+   "full_name": "Danielle W. Gregoire",
+   "seat": "lower-4th Middlesex",
+   "page": "https://malegislature.gov/Legislators/Profile/DWG1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Danielle Gregoire",
+   "page_ranges": {
+    "lower": [
+     [
+      2009,
+      2010
+     ],
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC186-186 lower DWG1 'Danielle W. Gregoire'",
+    "GC188-194 lower DWG1 'Danielle W. Gregoire'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "4th Middlesex",
+     "service_start": "2013-01-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "4th Middlesex",
+     "service_start": "2009-01-07",
+     "start_precision": "day",
+     "service_end": "2011-01-05",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2009
+  },
+  "fa6beaf8-acfe-4365-82a2-6f282aa1b688": {
+   "full_name": "David P. Linsky",
+   "seat": "lower-5th Middlesex",
+   "page": "https://malegislature.gov/Legislators/Profile/DPL1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "David Linsky",
+   "page_ranges": {
+    "lower": [
+     [
+      1999,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC181-194 lower DPL1 'David P. Linsky'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "5th Middlesex",
+     "service_start": "1999-01-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 1999
+  },
+  "2ada2d01-a77a-44f6-a569-916d9639fbdc": {
+   "full_name": "Priscila S. Sousa",
+   "seat": "lower-6th Middlesex",
+   "page": "https://malegislature.gov/Legislators/Profile/PSS1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Priscila Sousa",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC193-194 lower PSS1 'Priscila S. Sousa'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "6th Middlesex",
+     "service_start": "2023-01-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "04a9edee-5d51-49f3-a2c9-585e2231bd08": {
+   "full_name": "Jack P. Lewis",
+   "seat": "lower-7th Middlesex",
+   "page": "https://malegislature.gov/Legislators/Profile/JPL1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Jack Lewis",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC190-194 lower JPL1 'Jack Lewis'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "7th Middlesex",
+     "service_start": "2017-01-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "ea8ed274-32d6-499d-a787-7ad1f0624280": {
+   "full_name": "James Arena-DeRosa",
+   "seat": "lower-8th Middlesex",
+   "page": "https://malegislature.gov/Legislators/Profile/JCD1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "James Arena-DeRosa",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC193-194 lower JCD1 'James C. Arena-DeRosa'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "8th Middlesex",
+     "service_start": "2023-01-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "c70bd1f2-6ba2-446e-a40c-d07f446db214": {
+   "full_name": "Thomas M. Stanley",
+   "seat": "lower-9th Middlesex",
+   "page": "https://malegislature.gov/Legislators/Profile/TMS1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Thomas Stanley",
+   "page_ranges": {
+    "lower": [
+     [
+      2001,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC182-194 lower TMS1 'Thomas M. Stanley'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "9th Middlesex",
+     "service_start": "2011-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2001"
+   ],
+   "earliest_service": 2001
+  },
+  "baddd174-93ea-47b6-9cbd-c48fc3acf2f6": {
+   "full_name": "John J. Lawn",
+   "seat": "lower-10th Middlesex",
+   "page": "https://malegislature.gov/Legislators/Profile/JJL2 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "John Lawn",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC187-194 lower JJL2 'John J. Lawn, Jr.'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "10th Middlesex",
+     "service_start": "2011-05-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  },
+  "2dcaf90d-f476-4fcf-af03-3d0a7aa5d3bf": {
+   "full_name": "Amy M. Sangiolo",
+   "seat": "lower-11th Middlesex",
+   "page": "https://malegislature.gov/Legislators/Profile/AMS3 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Amy Sangiolo",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC194-194 lower AMS3 'Amy Sangiolo'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "11th Middlesex",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "8167ef8d-b8c8-44aa-86a2-9128c9078547": {
+   "full_name": "Greg Schwartz",
+   "seat": "lower-12th Middlesex",
+   "page": "https://malegislature.gov/Legislators/Profile/G_S1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Greg Schwartz",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC194-194 lower G_S1 'Greg Schwartz'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "12th Middlesex",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "a9ea7006-d595-45aa-a301-9c71d5a3af4d": {
+   "full_name": "Carmine L. Gentile",
+   "seat": "lower-13th Middlesex",
+   "page": "https://malegislature.gov/Legislators/Profile/CLG1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Carmine Gentile",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC189-194 lower CLG1 'Carmine L. Gentile'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "13th Middlesex",
+     "service_start": "2015-01-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "918296a2-5def-4ddf-8986-860d542900e7": {
+   "full_name": "Simon Cataldo",
+   "seat": "lower-14th Middlesex",
+   "page": "https://malegislature.gov/Legislators/Profile/S_C1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Simon Cataldo",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC193-194 lower S_C1 'Simon Cataldo'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "14th Middlesex",
+     "service_start": "2023-01-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "0748d787-7e5d-4852-b461-3459312fae45": {
+   "full_name": "Michelle Ciccolo",
+   "seat": "lower-15th Middlesex",
+   "page": "https://malegislature.gov/Legislators/Profile/M_C2 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Michelle Ciccolo",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC191-194 lower M_C2 'Michelle L. Ciccolo'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "15th Middlesex",
+     "service_start": "2019-01-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "751464b8-069c-4a7e-b21b-06d36c338060": {
+   "full_name": "Rodney M. Elliott",
+   "seat": null,
+   "page": null,
+   "page_name": null,
+   "page_ranges": null,
+   "page_raw": null,
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "18477533-2ddf-47dd-8fc3-8eb8e65ccb2f": {
+   "full_name": "Tara T. Hong",
+   "seat": "lower-18th Middlesex",
+   "page": "https://malegislature.gov/Legislators/Profile/TTH1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Tara Hong",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC194-194 lower TTH1 'Tara Hong'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "18th Middlesex",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "f8ae17d7-bc53-4b74-a92e-efa122cd5f04": {
+   "full_name": "David Robertson",
+   "seat": "lower-19th Middlesex",
+   "page": "https://malegislature.gov/Legislators/Profile/D_R1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "David Robertson",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC191-194 lower D_R1 'David Allen Robertson'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "19th Middlesex",
+     "service_start": "2019-01-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "a6e1a867-1e4e-449f-bb10-4f55449762bf": {
+   "full_name": "Bradley H. Jones",
+   "seat": "lower-20th Middlesex",
+   "page": "https://malegislature.gov/Legislators/Profile/BHJ1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Bradley Jones",
+   "page_ranges": {
+    "lower": [
+     [
+      1995,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC179-194 lower BHJ1 'Bradley H. Jones Jr.'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "20th Middlesex",
+     "service_start": "1995-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 1995
+  },
+  "afb64fe5-b2a7-4c47-b113-5200ed26182a": {
+   "full_name": "Kenneth I. Gordon",
+   "seat": "lower-21st Middlesex",
+   "page": "https://malegislature.gov/Legislators/Profile/KIG1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Kenneth Gordon",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC188-194 lower KIG1 'Kenneth I. Gordon'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "21st Middlesex",
+     "service_start": "2013-01-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "e2c3e1a7-78b2-4c90-a136-c0a22c3f3e48": {
+   "full_name": "Marc T. Lombardo",
+   "seat": "lower-22nd Middlesex",
+   "page": "https://malegislature.gov/Legislators/Profile/MTL1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Marc Lombardo",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC187-194 lower MTL1 'Marc T. Lombardo'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "22nd Middlesex",
+     "service_start": "2011-01-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  },
+  "7072bd94-b465-414e-bcf5-6e3feb7ec8dd": {
+   "full_name": "Sean Garballey",
+   "seat": "lower-23rd Middlesex",
+   "page": "https://malegislature.gov/Legislators/Profile/S_G1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Sean Garballey",
+   "page_ranges": {
+    "lower": [
+     [
+      2007,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC185-185 lower S G1 'Sean Garballey'",
+    "GC186-194 lower S_G1 'Sean Garballey'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "23rd Middlesex",
+     "service_start": "2011-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2007"
+   ],
+   "earliest_service": 2007
+  },
+  "ffb8e526-7ad7-4911-92c5-d69528a0f280": {
+   "full_name": "David M. Rogers",
+   "seat": "lower-24th Middlesex",
+   "page": "https://malegislature.gov/Legislators/Profile/DMR1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "David Rogers",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC188-194 lower DMR1 'David M. Rogers'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "24th Middlesex",
+     "service_start": "2013-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "2b1a645a-72ce-4c0f-80ec-17565a2d6d10": {
+   "full_name": "Marjorie C. Decker",
+   "seat": "lower-25th Middlesex",
+   "page": "https://malegislature.gov/Legislators/Profile/MCD1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Marjorie Decker",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC188-194 lower MCD1 'Marjorie C. Decker'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "25th Middlesex",
+     "service_start": "2013-01-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "49963775-d2d5-4ae2-95cf-b2b8d0ed2a92": {
+   "full_name": "Mike Connolly",
+   "seat": "lower-26th Middlesex",
+   "page": "https://malegislature.gov/Legislators/Profile/M_C1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Mike Connolly",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC190-194 lower M_C1 'Mike Connolly'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "26th Middlesex",
+     "service_start": "2017-01-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "98291d86-d42d-49d0-a5b2-d689a8154b15": {
+   "full_name": "Erika Uyterhoeven",
+   "seat": "lower-27th Middlesex",
+   "page": "https://malegislature.gov/Legislators/Profile/E_U1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Erika Uyterhoeven",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC192-194 lower E_U1 'Erika Uyterhoeven'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "27th Middlesex",
+     "service_start": "2021-01-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "4a818693-d820-4f4a-94b7-3d43a2381e1c": {
+   "full_name": "Joseph W. McGonagle",
+   "seat": "lower-28th Middlesex",
+   "page": "https://malegislature.gov/Legislators/Profile/jwm1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Joseph McGonagle",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC189-194 lower jwm1 'Joseph W. McGonagle, Jr.'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "28th Middlesex",
+     "service_start": "2015-01-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "1d78debb-efd5-45e8-9204-06aab3076b2a": {
+   "full_name": "Steven C. Owens",
+   "seat": "lower-29th Middlesex",
+   "page": "https://malegislature.gov/Legislators/Profile/SCO1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Steven Owens",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC192-194 lower SCO1 'Steven C. Owens'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "29th Middlesex",
+     "service_start": "2021-01-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "2d3def44-9916-469d-8f8f-b098ad896768": {
+   "full_name": "Richard M. Haggerty",
+   "seat": "lower-30th Middlesex",
+   "page": "https://malegislature.gov/Legislators/Profile/RMH1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Richard Haggerty",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC191-194 lower RMH1 'Richard M. Haggerty'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "30th Middlesex",
+     "service_start": "2019-01-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "ff5cc07a-b904-4365-bcac-027bb50e8a8e": {
+   "full_name": "Michael S. Day",
+   "seat": "lower-31st Middlesex",
+   "page": "https://malegislature.gov/Legislators/Profile/MSD1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Michael Day",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC189-194 lower MSD1 'Michael S. Day'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "31st Middlesex",
+     "service_start": "2015-01-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "37e88d74-8fdf-4a66-8685-989248512b29": {
+   "full_name": "Kate Lipper-Garabedian",
+   "seat": "lower-32nd Middlesex",
+   "page": "https://malegislature.gov/Legislators/Profile/KLG1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Kate Lipper-Garabedian",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC191-194 lower KLG1 'Kate Lipper-Garabedian'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "32nd Middlesex",
+     "service_start": "2020-03-25",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2019"
+   ],
+   "earliest_service": 2019
+  },
+  "0cb5bf41-db67-4c4e-b4cf-79c4e4e8dcd7": {
+   "full_name": "Steven Ultrino",
+   "seat": "lower-33rd Middlesex",
+   "page": "https://malegislature.gov/Legislators/Profile/S_G2 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Steven Ultrino",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC189-194 lower S_G2 'Steven Ultrino'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "33rd Middlesex",
+     "service_start": "2015-01-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "7cbdb829-4836-49e9-afb2-cb8035afc6bf": {
+   "full_name": "Christine P. Barber",
+   "seat": "lower-34th Middlesex",
+   "page": "https://malegislature.gov/Legislators/Profile/CPB2 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Christine Barber",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC189-194 lower CPB2 'Christine P. Barber'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "34th Middlesex",
+     "service_start": "2015-01-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "a73b7873-74df-484f-bfab-3b0d905972d9": {
+   "full_name": "Paul J. Donato",
+   "seat": "lower-35th Middlesex",
+   "page": "https://malegislature.gov/Legislators/Profile/PJD1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Paul Donato",
+   "page_ranges": {
+    "lower": [
+     [
+      2001,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC182-194 lower PJD1 'Paul J. Donato'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "35th Middlesex",
+     "service_start": "2001-01-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2001
+  },
+  "c8f917f9-f6c4-49f8-b5a4-c330b07f90d2": {
+   "full_name": "Colleen M. Garry",
+   "seat": "lower-36th Middlesex",
+   "page": "https://malegislature.gov/Legislators/Profile/CMG1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Colleen Garry",
+   "page_ranges": {
+    "lower": [
+     [
+      1995,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC179-194 lower CMG1 'Colleen M. Garry'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "36th Middlesex",
+     "service_start": "2011-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 1995"
+   ],
+   "earliest_service": 1995
+  },
+  "f8986c05-2e32-4184-bfb2-9d4c244ffd3a": {
+   "full_name": "Danillo Sena",
+   "seat": "lower-37th Middlesex",
+   "page": "https://malegislature.gov/Legislators/Profile/DAS1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Danillo Sena",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC191-194 lower DAS1 'Danillo A. Sena'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "37th Middlesex",
+     "service_start": "2020-06-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2019"
+   ],
+   "earliest_service": 2019
+  },
+  "3582a053-ee20-4391-904f-3905a2d13a52": {
+   "full_name": "Bruce J. Ayers",
+   "seat": "lower-1st Norfolk",
+   "page": "https://malegislature.gov/Legislators/Profile/BJA1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Bruce Ayers",
+   "page_ranges": {
+    "lower": [
+     [
+      1999,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC181-194 lower BJA1 'Bruce J. Ayers'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "1st Norfolk",
+     "service_start": "1999-01-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 1999
+  },
+  "90602902-b178-4709-a74b-68b30fe45394": {
+   "full_name": "Tackey Chan",
+   "seat": "lower-2nd Norfolk",
+   "page": "https://malegislature.gov/Legislators/Profile/T_C1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Tackey Chan",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC187-194 lower T_C1 'Tackey Chan'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "2nd Norfolk",
+     "service_start": "2011-01-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  },
+  "5fdefd59-b543-4221-b6ed-b33532f9bd5f": {
+   "full_name": "Ronald Mariano",
+   "seat": "lower-3rd Norfolk",
+   "page": "https://malegislature.gov/Legislators/Profile/R_M1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Ronald Mariano",
+   "page_ranges": {
+    "lower": [
+     [
+      1993,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC178-185 lower R M1 'Ronald . Mariano'",
+    "GC186-194 lower R_M1 'Ronald Mariano'",
+    {
+     "biography": "https://malegislature.gov/Legislators/Profile/R_M1/Biography",
+     "lines": []
+    }
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "3rd Norfolk",
+     "service_start": "2011-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 1993"
+   ],
+   "earliest_service": 1993
+  },
+  "755d18f8-8c99-4d41-93eb-4f154d9bb7a9": {
+   "full_name": "James M. Murphy",
+   "seat": "lower-4th Norfolk",
+   "page": "https://malegislature.gov/Legislators/Profile/JMM1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "James Murphy",
+   "page_ranges": {
+    "lower": [
+     [
+      2001,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC182-194 lower JMM1 'James M. Murphy'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "4th Norfolk",
+     "service_start": "2011-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2001"
+   ],
+   "earliest_service": 2001
+  },
+  "99206e70-8173-4d6c-803c-1ae2d1109e30": {
+   "full_name": "Mark J. Cusack",
+   "seat": "lower-5th Norfolk",
+   "page": "https://malegislature.gov/Legislators/Profile/MJC1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Mark Cusack",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC187-194 lower MJC1 'Mark J. Cusack'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "5th Norfolk",
+     "service_start": "2011-01-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  },
+  "78f3bb2d-90e4-4263-925e-6203385bc6eb": {
+   "full_name": "William C. Galvin",
+   "seat": "lower-6th Norfolk",
+   "page": "https://malegislature.gov/Legislators/Profile/WCG1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "William Galvin",
+   "page_ranges": {
+    "lower": [
+     [
+      1991,
+      2008
+     ],
+     [
+      2011,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC178-185 lower WCG1 'William C. Galvin'",
+    "GC187-194 lower WCG1 'William C. Galvin'",
+    {
+     "biography": "https://malegislature.gov/Legislators/Profile/WCG1/Biography",
+     "lines": [
+      "Mass. House (1991-present)"
+     ]
+    }
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "6th Norfolk",
+     "service_start": "2011-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 1991"
+   ],
+   "earliest_service": 1991
+  },
+  "a3131d21-f3ad-4483-ac6d-13c9c7ecdd74": {
+   "full_name": "Richard G. Wells",
+   "seat": "lower-7th Norfolk",
+   "page": "https://malegislature.gov/Legislators/Profile/RGW1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Richard Wells",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC194-194 lower RGW1 'Richard Wells'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "7th Norfolk",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "73afbe36-aa0c-4474-a2fc-6ff13bf20d71": {
+   "full_name": "Edward R. Philips",
+   "seat": "lower-8th Norfolk",
+   "page": "https://malegislature.gov/Legislators/Profile/ERP1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Edward Philips",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC192-194 lower ERP1 'Edward R. Philips'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "8th Norfolk",
+     "service_start": "2021-01-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "c9a23774-469d-4c40-b316-7fbd46dab7d9": {
+   "full_name": "Marcus S. Vaughn",
+   "seat": "lower-9th Norfolk",
+   "page": "https://malegislature.gov/Legislators/Profile/MSV1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Marcus Vaughn",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC193-194 lower MSV1 'Marcus S. Vaughn'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "9th Norfolk",
+     "service_start": "2023-01-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "4024c884-6627-4496-b3ff-5e91862bf894": {
+   "full_name": "Jeffrey N. Roy",
+   "seat": "lower-10th Norfolk",
+   "page": "https://malegislature.gov/Legislators/Profile/JNR1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Jeffrey Roy",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC188-194 lower JNR1 'Jeffrey N. Roy'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "10th Norfolk",
+     "service_start": "2013-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "5020a35d-1f0c-44f7-b533-4e5e457238b5": {
+   "full_name": "Paul McMurtry",
+   "seat": "lower-11th Norfolk",
+   "page": "https://malegislature.gov/Legislators/Profile/P_M1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Paul McMurtry",
+   "page_ranges": {
+    "lower": [
+     [
+      2007,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC185-185 lower P M1 'Paul McMurtry'",
+    "GC186-194 lower P_M1 'Paul McMurtry'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "11th Norfolk",
+     "service_start": "2011-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2007"
+   ],
+   "earliest_service": 2007
+  },
+  "730f6bce-4d8c-4ad0-897b-f687971a4d87": {
+   "full_name": "John H. Rogers",
+   "seat": "lower-12th Norfolk",
+   "page": "https://malegislature.gov/Legislators/Profile/JHR1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "John Rogers",
+   "page_ranges": {
+    "lower": [
+     [
+      1993,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC178-194 lower JHR1 'John H. Rogers'",
+    {
+     "biography": "https://malegislature.gov/Legislators/Profile/JHR1/Biography",
+     "lines": [
+      "Mass. House 1993 - present"
+     ]
+    }
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "12th Norfolk",
+     "service_start": "2011-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 1993"
+   ],
+   "earliest_service": 1993
+  },
+  "de311b87-1026-4f61-8e42-110b90491160": {
+   "full_name": "Joshua Tarsky",
+   "seat": "lower-13th Norfolk",
+   "page": "https://malegislature.gov/Legislators/Profile/J_T1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Joshua Tarsky",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC194-194 lower J_T1 'Joshua Tarsky'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "13th Norfolk",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "ac853e6e-d419-4d05-b89c-77d11bb68fb2": {
+   "full_name": "Alice H. Peisch",
+   "seat": "lower-14th Norfolk",
+   "page": "https://malegislature.gov/Legislators/Profile/AHP1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Alice Peisch",
+   "page_ranges": {
+    "lower": [
+     [
+      2003,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC183-194 lower AHP1 'Alice H. Peisch'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "14th Norfolk",
+     "service_start": "2011-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2003"
+   ],
+   "earliest_service": 2003
+  },
+  "001147b2-5c07-499e-85b9-bae224fdc73a": {
+   "full_name": "Tommy Vitolo",
+   "seat": "lower-15th Norfolk",
+   "page": "https://malegislature.gov/Legislators/Profile/T_V1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Tommy Vitolo",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC191-194 lower T_V1 'Tommy Vitolo'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "15th Norfolk",
+     "service_start": "2019-01-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "29af459c-8142-487d-bb51-2224983faca3": {
+   "full_name": "Michelle L. Badger",
+   "seat": "lower-1st Plymouth",
+   "page": "https://malegislature.gov/Legislators/Profile/MLB1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Michelle Badger",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC194-194 lower MLB1 'Michelle Badger'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "1st Plymouth",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "08a2dfdf-43fb-408a-b758-aa94497fd871": {
+   "full_name": "John R. Gaskey",
+   "seat": "lower-2nd Plymouth",
+   "page": "https://malegislature.gov/Legislators/Profile/JRG2 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "John Gaskey",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC194-194 lower JRG2 'John Gaskey'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "2nd Plymouth",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "502890e3-ad59-4d40-88a4-3cdee03f025e": {
+   "full_name": "Joan Meschino",
+   "seat": "lower-3rd Plymouth",
+   "page": "https://malegislature.gov/Legislators/Profile/J_M1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Joan Meschino",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC190-194 lower J_M1 'Joan Meschino'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "3rd Plymouth",
+     "service_start": "2017-01-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "8c2553dd-437e-4614-89ab-f54031bc418e": {
+   "full_name": "Patrick J. Kearney",
+   "seat": "lower-4th Plymouth",
+   "page": "https://malegislature.gov/Legislators/Profile/PJK1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Patrick Kearney",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC191-194 lower PJK1 'Patrick Joseph Kearney'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "4th Plymouth",
+     "service_start": "2019-01-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "a743a9a0-711c-40cf-b6e2-0ce2b587949a": {
+   "full_name": "David F. DeCoste",
+   "seat": "lower-5th Plymouth",
+   "page": "https://malegislature.gov/Legislators/Profile/DFD1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "David DeCoste",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC189-194 lower DFD1 'David F. DeCoste'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "5th Plymouth",
+     "service_start": "2015-01-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "8512ef88-a285-4c6f-89d3-41fb4f8cfd48": {
+   "full_name": "Kenneth P. Sweezey",
+   "seat": "lower-6th Plymouth",
+   "page": "https://malegislature.gov/Legislators/Profile/KPS1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Kenneth Sweezey",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC194-194 lower KPS1 'Kenneth Sweezey'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "6th Plymouth",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "7131c893-90fc-4c27-b4f6-e3fc8fcf6ec2": {
+   "full_name": "Alyson Sullivan-Almeida",
+   "seat": "lower-7th Plymouth",
+   "page": "https://malegislature.gov/Legislators/Profile/AMS2 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Alyson Sullivan-Almeida",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC191-194 lower AMS2 'Alyson M. Sullivan'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "7th Plymouth",
+     "service_start": "2019-01-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "17035eb6-e7d3-4372-9b96-0741adb57468": {
+   "full_name": "Dennis C. Gallagher",
+   "seat": "lower-8th Plymouth",
+   "page": "https://malegislature.gov/Legislators/Profile/DCG2 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Dennis Gallagher",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC194-194 lower DCG2 'Dennis Gallagher'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "8th Plymouth",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "63df70bd-91d8-4576-8136-d2128ea5e9b9": {
+   "full_name": "Bridget M. Plouffe",
+   "seat": "lower-9th Plymouth",
+   "page": "https://malegislature.gov/Legislators/Profile/BMP1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Bridget Plouffe",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC194-194 lower BMP1 'Bridget Plouffe'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "9th Plymouth",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "75a2d83f-8db8-478b-a36d-5ecb707b8507": {
+   "full_name": "Michelle M. DuBois",
+   "seat": "lower-10th Plymouth",
+   "page": "https://malegislature.gov/Legislators/Profile/MMD1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Michelle DuBois",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC189-194 lower MMD1 'Michelle M. DuBois'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "10th Plymouth",
+     "service_start": "2015-01-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "042c79d6-2f15-4e90-b672-ce779a53cae0": {
+   "full_name": "Rita A. Mendes",
+   "seat": "lower-11th Plymouth",
+   "page": "https://malegislature.gov/Legislators/Profile/RAM1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Rita Mendes",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC193-194 lower RAM1 'Rita A. Mendes'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "11th Plymouth",
+     "service_start": "2023-01-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "bb235d49-c91a-45da-8d91-bf3d5b766196": {
+   "full_name": "Kathleen P. LaNatra",
+   "seat": "lower-12th Plymouth",
+   "page": "https://malegislature.gov/Legislators/Profile/KPL1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Kathleen LaNatra",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC191-194 lower KPL1 'Kathleen R. LaNatra'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "12th Plymouth",
+     "service_start": "2019-01-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "290ee018-6e9e-4a8c-9561-385cf5ef3d73": {
+   "full_name": "Adrian C. Madaro",
+   "seat": "lower-1st Suffolk",
+   "page": "https://malegislature.gov/Legislators/Profile/ACM1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Adrian Madaro",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC189-194 lower ACM1 'Adrian Madaro'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "1st Suffolk",
+     "service_start": "2015-04-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "6ab8e9cc-6315-40d8-bb99-eb00faed61fa": {
+   "full_name": "Daniel J. Ryan",
+   "seat": "lower-2nd Suffolk",
+   "page": "https://malegislature.gov/Legislators/Profile/djr1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Daniel Ryan",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC188-194 lower djr1 'Daniel J. Ryan'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "2nd Suffolk",
+     "service_start": "2014-04-16",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2013"
+   ],
+   "earliest_service": 2013
+  },
+  "9cf147de-64e0-4116-b461-95933e18c423": {
+   "full_name": "Aaron Michlewitz",
+   "seat": "lower-3rd Suffolk",
+   "page": "https://malegislature.gov/Legislators/Profile/AMM1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Aaron Michlewitz",
+   "page_ranges": {
+    "lower": [
+     [
+      2009,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC186-194 lower AMM1 'Aaron M. Michlewitz'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "3rd Suffolk",
+     "service_start": "2009-07-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2009
+  },
+  "f5ab360a-7ec0-4af9-8d9a-1eb17e842b9f": {
+   "full_name": "David Biele",
+   "seat": "lower-4th Suffolk",
+   "page": "https://malegislature.gov/Legislators/Profile/D_B1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "David Biele",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC191-194 lower D_B1 'David Biele'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "4th Suffolk",
+     "service_start": "2019-01-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "bca54df2-f059-44ce-81c3-f208f1e20752": {
+   "full_name": "Christopher J. Worrell",
+   "seat": "lower-5th Suffolk",
+   "page": "https://malegislature.gov/Legislators/Profile/CJW1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Christopher Worrell",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC193-194 lower CJW1 'Christopher J. Worrell'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "5th Suffolk",
+     "service_start": "2023-01-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "e96b35eb-dad1-4a29-b416-d9b10838840f": {
+   "full_name": "Russell E. Holmes",
+   "seat": "lower-6th Suffolk",
+   "page": "https://malegislature.gov/Legislators/Profile/REH1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Russell Holmes",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC187-194 lower REH1 'Russell E. Holmes'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "6th Suffolk",
+     "service_start": "2011-01-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  },
+  "fd3bf15c-265b-46a9-aa72-c9097749d762": {
+   "full_name": "Chynah Tyler",
+   "seat": "lower-7th Suffolk",
+   "page": "https://malegislature.gov/Legislators/Profile/C_T1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Chynah Tyler",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC190-194 lower C_T1 'Chynah Tyler'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "7th Suffolk",
+     "service_start": "2017-01-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "852e4a21-5750-4ac8-ba06-0376c5a31685": {
+   "full_name": "Jay Livingstone",
+   "seat": "lower-8th Suffolk",
+   "page": "https://malegislature.gov/Legislators/Profile/J_L1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Jay Livingstone",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC188-194 lower J_L1 'Jay Livingstone'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "8th Suffolk",
+     "service_start": "2013-07-17",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "7cc9694b-3bca-44ec-ab75-762c1f6d5136": {
+   "full_name": "John F. Moran",
+   "seat": "lower-9th Suffolk",
+   "page": "https://malegislature.gov/Legislators/Profile/JFM1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "John Moran",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC193-194 lower JFM1 'John Francis Moran'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "9th Suffolk",
+     "service_start": "2023-06-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "194b9b91-6986-423e-89a0-ee9750f275d8": {
+   "full_name": "William F. MacGregor",
+   "seat": "lower-10th Suffolk",
+   "page": "https://malegislature.gov/Legislators/Profile/WFM1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "William MacGregor",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC193-194 lower WFM1 'William F. MacGregor'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "10th Suffolk",
+     "service_start": "2023-06-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "c4c3ed02-2592-4505-a26c-0195d0b5314e": {
+   "full_name": "Judith A. Garcia",
+   "seat": "lower-11th Suffolk",
+   "page": "https://malegislature.gov/Legislators/Profile/JAG2 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Judith Garcia",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC193-194 lower JAG2 'Judith A. Garcia'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "11th Suffolk",
+     "service_start": "2023-01-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "5c497509-7a9d-492b-ac35-ff37f8fcfb82": {
+   "full_name": "Brandy Fluker-Reid",
+   "seat": "lower-12th Suffolk",
+   "page": "https://malegislature.gov/Legislators/Profile/BFR1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Brandy Fluker-Reid",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC192-193 lower BFO1 'Brandy Fluker Oakley'",
+    "GC194-194 lower BFR1 'Brandy Fluker-Reid'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "12th Suffolk",
+     "service_start": "2021-01-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "5c36a94c-9006-4550-a37e-978a65d2725c": {
+   "full_name": "Daniel J. Hunt",
+   "seat": "lower-13th Suffolk",
+   "page": "https://malegislature.gov/Legislators/Profile/djh1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Daniel Hunt",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC188-194 lower djh1 'Daniel Hunt'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "13th Suffolk",
+     "service_start": "2014-04-16",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2013"
+   ],
+   "earliest_service": 2013
+  },
+  "3f5dd4b3-c0b6-470b-861d-41a71637797c": {
+   "full_name": "Rob Consalvo",
+   "seat": "lower-14th Suffolk",
+   "page": "https://malegislature.gov/Legislators/Profile/R_C1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Rob Consalvo",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC192-194 lower R_C1 'Rob Consalvo'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "14th Suffolk",
+     "service_start": "2021-01-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "28a703f8-8316-4d3c-bfc0-3dcd77eab96c": {
+   "full_name": "Samantha Monta\u00f1o",
+   "seat": "lower-15th Suffolk",
+   "page": "https://malegislature.gov/Legislators/Profile/S_M1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Samantha Monta\u00f1o",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC193-194 lower S_M1 'Samantha Monta\u00f1o'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "15th Suffolk",
+     "service_start": "2023-01-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "1f4c93e7-37a6-4577-a2bc-d77218ad1feb": {
+   "full_name": "Jessica A. Giannino",
+   "seat": "lower-16th Suffolk",
+   "page": "https://malegislature.gov/Legislators/Profile/JAG1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Jessica Giannino",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC192-194 lower JAG1 'Jessica Ann Giannino'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "16th Suffolk",
+     "service_start": "2021-01-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "c7c8d91f-156b-42ea-93f1-7dac0c4080a4": {
+   "full_name": "Kevin G. Honan",
+   "seat": "lower-17th Suffolk",
+   "page": "https://malegislature.gov/Legislators/Profile/KGH1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Kevin Honan",
+   "page_ranges": {
+    "lower": [
+     [
+      1987,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC178-194 lower KGH1 'Kevin G. Honan'",
+    {
+     "biography": "https://malegislature.gov/Legislators/Profile/KGH1/Biography",
+     "lines": [
+      "Mass. House 1987 - present"
+     ]
+    }
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "17th Suffolk",
+     "service_start": "2011-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 1987"
+   ],
+   "earliest_service": 1987
+  },
+  "9b3c9aa8-d22a-4761-93e3-8054c762f4a5": {
+   "full_name": "Michael J. Moran",
+   "seat": "lower-18th Suffolk",
+   "page": "https://malegislature.gov/Legislators/Profile/MJM1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Michael Moran",
+   "page_ranges": {
+    "lower": [
+     [
+      2005,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC184-194 lower MJM1 'Michael J. Moran'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "18th Suffolk",
+     "service_start": "2011-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2005"
+   ],
+   "earliest_service": 2005
+  },
+  "c539c9fa-a531-456f-9125-8d30f1fcedfe": {
+   "full_name": "Jeffrey R. Turco",
+   "seat": "lower-19th Suffolk",
+   "page": "https://malegislature.gov/Legislators/Profile/JRT1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Jeffrey Turco",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC192-194 lower JRT1 'Jeffrey Rosario Turco'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "19th Suffolk",
+     "service_start": "2021-04-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "62aee074-7ed1-45e8-94fc-3b5b5007f85d": {
+   "full_name": "Kimberly N. Ferguson",
+   "seat": "lower-1st Worcester",
+   "page": "https://malegislature.gov/Legislators/Profile/KNF1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Kimberly Ferguson",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC187-194 lower KNF1 'Kimberly N. Ferguson'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "1st Worcester",
+     "service_start": "2011-01-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  },
+  "869ba820-3138-473c-b70d-383e67f5797d": {
+   "full_name": "Jonathan D. Zlotnik",
+   "seat": "lower-2nd Worcester",
+   "page": "https://malegislature.gov/Legislators/Profile/JDZ1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Jonathan Zlotnik",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC188-194 lower JDZ1 'Jonathan D. Zlotnik'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "2nd Worcester",
+     "service_start": "2013-01-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "d9b59bbc-90e5-435e-8c46-d8b555f1b932": {
+   "full_name": "Michael P. Kushmerek",
+   "seat": "lower-3rd Worcester",
+   "page": "https://malegislature.gov/Legislators/Profile/MPK1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Michael Kushmerek",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC192-194 lower MPK1 'Michael P. Kushmerek'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "3rd Worcester",
+     "service_start": "2021-01-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "c14b3502-f142-4c1f-bfa9-a8fa52351a8e": {
+   "full_name": "Natalie Higgins",
+   "seat": "lower-4th Worcester",
+   "page": "https://malegislature.gov/Legislators/Profile/N_H1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Natalie Higgins",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC190-194 lower N_H1 'Natalie Higgins'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "4th Worcester",
+     "service_start": "2017-01-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "329212d4-14ef-4685-9d95-cc7473aad949": {
+   "full_name": "Donald R. Berthiaume",
+   "seat": "lower-5th Worcester",
+   "page": "https://malegislature.gov/Legislators/Profile/DRB1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Donald Berthiaume",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC189-194 lower DRB1 'Donald R. Berthiaume, Jr.'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "5th Worcester",
+     "service_start": "2015-01-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "9dd7276b-1c24-466c-a530-d2297607a784": {
+   "full_name": "John J. Marsi",
+   "seat": "lower-6th Worcester",
+   "page": "https://malegislature.gov/Legislators/Profile/JJM1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "John Marsi",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC193-194 lower JJM1 'John J. Marsi'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "6th Worcester",
+     "service_start": "2024-03-27",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2023"
+   ],
+   "earliest_service": 2023
+  },
+  "799c1cea-4020-4c50-b7d1-1e9aac867529": {
+   "full_name": "Paul K. Frost",
+   "seat": "lower-7th Worcester",
+   "page": "https://malegislature.gov/Legislators/Profile/PKF1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Paul Frost",
+   "page_ranges": {
+    "lower": [
+     [
+      1997,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC180-194 lower PKF1 'Paul K. Frost'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "7th Worcester",
+     "service_start": "2011-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 1997"
+   ],
+   "earliest_service": 1997
+  },
+  "51e50b38-dbb2-4131-91bb-23c24bf6d741": {
+   "full_name": "Michael J. Soter",
+   "seat": "lower-8th Worcester",
+   "page": "https://malegislature.gov/Legislators/Profile/MJS3 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Michael Soter",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC191-194 lower MJS3 'Michael J. Soter'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "8th Worcester",
+     "service_start": "2019-01-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "891030da-39e2-496f-8a20-72aeb27093ba": {
+   "full_name": "David K. Muradian",
+   "seat": "lower-9th Worcester",
+   "page": "https://malegislature.gov/Legislators/Profile/DKM1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "David Muradian",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC189-194 lower DKM1 'David K. Muradian, Jr.'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "9th Worcester",
+     "service_start": "2015-01-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "4702bc3c-0820-42f4-a0ae-5bc244c44159": {
+   "full_name": "Brian W. Murray",
+   "seat": "lower-10th Worcester",
+   "page": "https://malegislature.gov/Legislators/Profile/BWM1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Brian Murray",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC190-194 lower BWM1 'Brian Murray'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "10th Worcester",
+     "service_start": "2017-01-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "d54b9791-0668-4397-b488-160d06f7c420": {
+   "full_name": "Hannah E. Kane",
+   "seat": "lower-11th Worcester",
+   "page": "https://malegislature.gov/Legislators/Profile/HEK1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Hannah Kane",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC189-194 lower HEK1 'Hannah Kane'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "11th Worcester",
+     "service_start": "2015-04-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "074555d9-2806-4f78-bce9-1958d61742c6": {
+   "full_name": "Meghan Kilcoyne",
+   "seat": "lower-12th Worcester",
+   "page": "https://malegislature.gov/Legislators/Profile/M_K1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Meghan Kilcoyne",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC192-194 lower M_K1 'Meghan Kilcoyne'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "12th Worcester",
+     "service_start": "2021-01-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "50838d91-2ce4-4aa6-8950-b87579860a4b": {
+   "full_name": "John J. Mahoney",
+   "seat": "lower-13th Worcester",
+   "page": "https://malegislature.gov/Legislators/Profile/JJM2 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "John Mahoney",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC187-194 lower JJM2 'John J. Mahoney'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "13th Worcester",
+     "service_start": "2011-01-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  },
+  "9b754d96-e0e7-4f6b-b3ae-e0d1c12ef1bf": {
+   "full_name": "James J. O'Day",
+   "seat": "lower-14th Worcester",
+   "page": "https://malegislature.gov/Legislators/Profile/JJO1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "James O'Day",
+   "page_ranges": {
+    "lower": [
+     [
+      2007,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC185-194 lower JJO1 \"James J. O'Day\""
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "14th Worcester",
+     "service_start": "2007-05-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2007
+  },
+  "a6eb79f8-c7e7-41b0-8a1c-baf85e7cd22c": {
+   "full_name": "Mary S. Keefe",
+   "seat": "lower-15th Worcester",
+   "page": "https://malegislature.gov/Legislators/Profile/MSK1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Mary Keefe",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC188-194 lower MSK1 'Mary S. Keefe'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "15th Worcester",
+     "service_start": "2013-01-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "71aa11da-0fa1-49d2-bcbd-3bce7d0bad2b": {
+   "full_name": "Daniel M. Donahue",
+   "seat": "lower-16th Worcester",
+   "page": "https://malegislature.gov/Legislators/Profile/DMD1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Daniel Donahue",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC188-194 lower DMD1 'Daniel M. Donahue'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "16th Worcester",
+     "service_start": "2013-09-25",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "3ca6c1b2-eec3-4e28-991d-fce8b6b67354": {
+   "full_name": "David A. LeBoeuf",
+   "seat": "lower-17th Worcester",
+   "page": "https://malegislature.gov/Legislators/Profile/DAL1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "David LeBoeuf",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC191-194 lower DAL1 'David Henry Argosky LeBoeuf'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "17th Worcester",
+     "service_start": "2019-01-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "2fadc37b-4d33-46b4-a3cc-a2ca5ebeb39a": {
+   "full_name": "Joseph D. McKenna",
+   "seat": "lower-18th Worcester",
+   "page": "https://malegislature.gov/Legislators/Profile/JDM1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Joseph McKenna",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC189-194 lower JDM1 'Joseph D. McKenna'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "18th Worcester",
+     "service_start": "2015-01-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "6eef204b-5d35-48e6-bf8c-dd3cac62e2cd": {
+   "full_name": "Kate Donaghue",
+   "seat": "lower-19th Worcester",
+   "page": "https://malegislature.gov/Legislators/Profile/K_D1 ; api/GeneralCourts/{178..194}/LegislativeMembers",
+   "page_name": "Kate Donaghue",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GC193-194 lower K_D1 'Kate Donaghue'"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "19th Worcester",
+     "service_start": "2023-01-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  }
+ }
+}

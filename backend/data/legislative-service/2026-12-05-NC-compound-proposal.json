@@ -1,0 +1,31 @@
+{
+ "state": "NC",
+ "openstates_commit": "dc7154ac",
+ "generated_at": "2026-12-05T22:22:08.421Z",
+ "proposals": [
+  {
+   "politician_id": "cbbf5ae6-0793-46fb-ba4f-e6e3ffe90849",
+   "full_name": "Beth Helfrich",
+   "kinds": [
+    "seated"
+   ],
+   "openstates_id": "ocd-person/cf469ccf-d24e-4ccd-a2fb-041806933b93",
+   "openstates_name": "Beth Gardner Helfrich",
+   "match": "openstates id (id map)",
+   "flags": [
+    "surname-part-of-compound"
+   ],
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "98",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null
+    }
+   ],
+   "source": "OpenStates people @dc7154ac ocd-person/cf469ccf-d24e-4ccd-a2fb-041806933b93 (openstates id (id map))"
+  }
+ ]
+}

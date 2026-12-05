@@ -14,13 +14,19 @@
  * date, totals within one); its positions, keyed by politician id, become the findings, with no name match.
  * The hand list is then only checked against it: a different act is `disagree`, a roster member the table
  * does not hold keeps the hand finding and is `handOnly`. When no table roll call fits, or more than one
- * does, that vote takes the hand path and is listed in `unmatchedRollCalls`; it never picks. Pure: no
- * database, no network.
+ * does, that vote takes the hand path and is listed in `unmatchedRollCalls`; it never picks.
+ *
+ * State roll calls take the same path for the states named in `tableStates` (two-letter codes): a census roll call
+ * on a `WA-` bill is paired with exactly one table roll call of that state (same bill, date, totals within one;
+ * stateTableVotes.ts), and the cross-check is the same. State instruments of any other state keep the hand path and
+ * are not listed. Pure: no database, no network.
  */
 import { findingId, type Finding, type Instrument, type PersonFindings, type Vote } from './sourceStore.js';
 import { meMajorityReport } from '../../src/lib/stateRollCallEvidence.js';
 import type { RosterRow } from './stage5Roster.js';
-import { instrumentBill, matchRollCall, tableAct, type TableRollCall } from './federalTableVotes.js';
+import { instrumentBill, matchRollCall, tableAct, type MatchResult, type TableRollCall } from './federalTableVotes.js';
+import { matchStateRollCall, stateInstrumentBill } from './stateTableVotes.js';
+import { jurisdictionFor } from '../../src/lib/legiscan/helpers.js';
 
 /**
  * A motion whose Yea is a vote against the bill: to accept a committee's Majority Ought Not to Pass report (Maine, runner
@@ -74,7 +80,7 @@ function findVote(inst: Instrument, g: GateRow): Vote | undefined {
 
 export function prefillFindings(
   instruments: Instrument[], gates: GateRow[], roster: RosterRow[], topicKey: string, subjects: Record<string, string[]>,
-  table?: TableRollCall[],
+  table?: TableRollCall[], tableStates: ReadonlySet<string> = new Set(),
 ): { findings: PersonFindings[]; unmatched: UnmatchedVote[]; skipped: SkippedVote[]; crosscheck: CrossCheck } {
   const onRoster = new Set(roster.map((r) => r.politician_id));
   const byId = new Map(instruments.map((i) => [i.id, i]));
@@ -113,7 +119,8 @@ export function prefillFindings(
       subjects: tags, topic_keys: [topicKey], provenance: inst.provenance,
     });
 
-    const roll = table && inst.id.startsWith('US-') && vote.kind === 'roll-call' ? tableRoll(inst.id, vote, g, table, crosscheck) : null;
+    const fromTable = inst.id.startsWith('US-') || tableStates.has(inst.id.slice(0, 2));
+    const roll = table && fromTable && vote.kind === 'roll-call' ? tableRoll(inst.id, vote, g, table, crosscheck) : null;
     if (roll) {
       usedRolls.add(roll.external_vote_id);
       const from = ` positions from essentials.legislative_votes (${roll.external_vote_id}).`;
@@ -188,9 +195,16 @@ function tableRoll(instrumentId: string, vote: Vote, g: GateRow, table: TableRol
     crosscheck.unmatchedRollCalls.push({ instrument_id: instrumentId, vote_date: g.vote_date, body: g.body, motion: g.motion, reason });
     return null;
   };
-  const bill = instrumentBill(instrumentId);
-  if (!bill) return miss('table: not a bill id');
-  const match = matchRollCall(vote, bill, table);
+  let match: MatchResult;
+  if (instrumentId.startsWith('US-')) {
+    const bill = instrumentBill(instrumentId);
+    if (!bill) return miss('table: not a bill id');
+    match = matchRollCall(vote, bill, table.filter((r) => !r.jurisdiction));
+  } else {
+    const bill = stateInstrumentBill(instrumentId);
+    if (!bill) return miss('table: not a bill id');
+    match = matchStateRollCall(vote, bill, jurisdictionFor(bill.state), table);
+  }
   if (match.kind === 'one') return match.roll;
   return miss(match.kind === 'none' ? 'table: no roll call' : `table: ${match.candidates.length} roll calls fit`);
 }

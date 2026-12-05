@@ -19,6 +19,7 @@ export type TableVoteRow = {
   position: 'yea' | 'nay' | 'present' | 'not_voting' | string;
   yea_count: number;
   nay_count: number;
+  jurisdiction?: string; // state rows only: legislative_sessions.jurisdiction (`washington`)
 };
 
 export type TableRollCall = {
@@ -31,6 +32,7 @@ export type TableRollCall = {
   yes: number;
   no: number;
   positions: Map<string, string>; // politician_id -> table position
+  jurisdiction?: string; // state roll calls only (stateTableVotes.ts); `congress` then holds the session's external_id
 };
 
 export type MatchResult = { kind: 'one'; roll: TableRollCall } | { kind: 'none' } | { kind: 'many'; candidates: string[] };
@@ -60,6 +62,7 @@ export function groupRollCalls(rows: TableVoteRow[]): TableRollCall[] {
         yes: r.yea_count,
         no: r.nay_count,
         positions: new Map(),
+        ...(r.jurisdiction ? { jurisdiction: r.jurisdiction } : {}),
       };
       byId.set(r.external_vote_id, roll);
     }
