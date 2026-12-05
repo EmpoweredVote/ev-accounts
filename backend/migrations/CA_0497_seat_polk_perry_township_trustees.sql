@@ -79,6 +79,9 @@
 --   ▶ Same PR removes the in|LOCAL_EXEC bucket from address-reachability-baseline.json. Apply before merging: the
 --   check runs on master push against live prod.
 
+-- ⚠ The incumbency gate (template blocks A/B) and the race-row UPDATE before block B were added after the apply; on prod
+-- the UPDATE ran as CA_0522. A re-run refuses at the pre-check either way.
+
 BEGIN;
 
 CREATE TEMP TABLE _ca0497_seat (office_id uuid, politician_id uuid, full_name text, office_title text,
@@ -132,6 +135,46 @@ BEGIN
   END IF;
 END $$;
 
+-- @incumbency-decision: gated — seats Leon Gordon (Perry trustee, from 2026-02-03) and Scott E Smith (Polk trustee, from
+-- 2023-01-01) and closes Smith's Polk board term at 2022-12-31. Smith's two 2026 Polk trustee race rows were stored
+-- false and the new trustee term makes them true: he is the sitting trustee (elected unopposed 2022), so the race rows
+-- were stale and are set true below, before block B. Gordon's Perry race rows sit on the race office a8c9cc56, not on
+-- 6dd8a7fd, so they are unchanged.
+
+-- Snapshot what the cached column says, and what office_terms says, for every race row belonging to
+-- a person this migration touches. `expected` is reconcile-incumbency.mjs's own SQL.
+--
+-- ⚠ KEEP THE `expected` EXPRESSION AND THE THREE WHERE CLAUSES CHARACTER-IDENTICAL TO THE SCRIPT
+-- (backend/scripts/reconcile-incumbency.mjs, computeIncumbencyDrift). If they drift apart, this
+-- passes while CI fails, which is worse than having no guard — you would then believe the question
+-- had been asked.
+CREATE TEMP TABLE incumbency_before ON COMMIT DROP AS
+SELECT rc.id              AS race_candidate_id,
+       rc.politician_id,
+       rc.is_incumbent    AS stored,
+       EXISTS (SELECT 1 FROM essentials.office_terms t
+                 JOIN essentials.offices o2 ON o2.id = t.office_id
+                WHERE t.politician_id = rc.politician_id
+                  AND (t.office_id = r.office_id
+                       OR (r.seats > 1 AND ro.chamber_id IS NOT NULL AND o2.chamber_id = ro.chamber_id))
+                  AND (t.term_start IS NULL OR t.term_start <= e.election_date)
+                  AND (t.term_end   IS NULL OR t.term_end   >= e.election_date)
+              )            AS expected
+  FROM essentials.race_candidates rc
+  JOIN essentials.races     r  ON r.id  = rc.race_id
+  JOIN essentials.offices   ro ON ro.id = r.office_id
+  JOIN essentials.elections e  ON e.id  = r.election_id
+ WHERE e.election_date >= CURRENT_DATE - INTERVAL '1 year'
+   AND rc.politician_id IS NOT NULL
+   AND rc.politician_id IN (SELECT politician_id FROM _ca0497_seat);
+
+-- 🔴 `o2` IS THE SCRIPT'S OWN ALIAS AND IT IS A TRAP. Never write `o2.politician_id` anywhere near
+-- this block. `check:occupancy` reads `o<digits>.politician_id` as the dropped essentials.offices
+-- column — that is the repo's offices alias convention — and CC_0394 turned the "static guards" job
+-- red on exactly that. Here `o2` is only ever read for `chamber_id`, which is safe. Rename it to
+-- something not starting with `o` if you need any other column off it.
+
+
 SELECT essentials.seat_officeholder(
   '6dd8a7fd-90a0-45c8-8fbc-d02e06ef103a', '7f3c23d7-3878-4735-9e2c-a805413a9c6b', DATE '2026-02-03',
   'CA_0497: Monroe County Democratic caucus 2026-01-31 filled the vacancy left by Dan Combs (died 2026-01-06, '
@@ -154,6 +197,87 @@ UPDATE essentials.office_terms
        source = source || ' | CA_0497: closed 2022-12-31; board member per SBOA B60429 (2022-11-09), Polk Township '
                        || 'Trustee from 2023 (Monroe County 2022 General Election results)'
  WHERE id = '82487f21-ec29-4f42-a003-b4ec1e3cded2' AND term_end IS NULL;
+
+-- Settle the incumbency drift the trustee term creates (see the decision line above). ⚠ Added after CA_0497 was applied,
+-- when CI's static guard asked for the gate; on prod this UPDATE ran as CA_0522 (same two rows), after master's
+-- check:incumbency went red on b35587d.
+UPDATE essentials.race_candidates SET is_incumbent = true
+ WHERE id IN ('159ce5eb-ac52-4036-8c1c-0fcb1b54a5c8', '9b88e2cb-b08f-46df-90b6-1dc306e5b330') AND is_incumbent = false;
+
+-- Incumbency delta gate (backend/migrations/_templates/office_terms_incumbency_guard.sql).
+DO $$
+DECLARE
+  v_planned  int;
+  v_scoped   int;
+  v_people   int;
+  v_created  int;
+  v_repaired int;
+  v_detail   text;
+BEGIN
+  SELECT count(*) INTO v_planned FROM _ca0497_seat;
+  SELECT count(DISTINCT politician_id), count(*) INTO v_people, v_scoped FROM incumbency_before;
+
+  -- 🔴 AN EMPTY SCOPE PASSES EVERYTHING BELOW VACUOUSLY, AND IT HAS TWO OPPOSITE CAUSES. Either
+  -- nobody you touched has run recently — the common, correct case — or your plan table is not the
+  -- one the scope subquery reads, in which case this gate is switched off and looks identical.
+  -- Counting the PLAN separately is what tells them apart: "4 planned, 0 with a race" is the first,
+  -- "0 planned" is the second. Reading `incumbency_before` alone cannot distinguish them, which is
+  -- how an earlier draft of this template reported a deliberately mis-pointed plan as fine.
+  IF v_planned = 0 THEN
+    RAISE EXCEPTION 'incumbency guard: the plan table is EMPTY, so this gate asserted nothing. '
+      'Point it at the politicians whose office_terms rows this migration writes.';
+  END IF;
+  RAISE NOTICE 'incumbency guard: % person/people planned, % with a race row in the last year (% row(s))',
+    v_planned, v_people, v_scoped;
+
+  WITH after_state AS (
+    SELECT rc.id              AS race_candidate_id,
+           rc.is_incumbent    AS stored,
+           EXISTS (SELECT 1 FROM essentials.office_terms t
+                     JOIN essentials.offices o2 ON o2.id = t.office_id
+                    WHERE t.politician_id = rc.politician_id
+                      AND (t.office_id = r.office_id
+                           OR (r.seats > 1 AND ro.chamber_id IS NOT NULL AND o2.chamber_id = ro.chamber_id))
+                      AND (t.term_start IS NULL OR t.term_start <= e.election_date)
+                      AND (t.term_end   IS NULL OR t.term_end   >= e.election_date)
+                  )            AS expected
+      FROM essentials.race_candidates rc
+      JOIN essentials.races     r  ON r.id  = rc.race_id
+      JOIN essentials.offices   ro ON ro.id = r.office_id
+      JOIN essentials.elections e  ON e.id  = r.election_id
+     WHERE rc.id IN (SELECT race_candidate_id FROM incumbency_before)
+  ),
+  cmp AS (
+    SELECT b.race_candidate_id,
+           b.politician_id,
+           a.stored,
+           a.expected,
+           (b.stored IS DISTINCT FROM b.expected) AS drifted_before,
+           (a.stored IS DISTINCT FROM a.expected) AS drifted_after
+      FROM incumbency_before b
+      JOIN after_state a USING (race_candidate_id)
+  )
+  SELECT count(*) FILTER (WHERE NOT c.drifted_before AND c.drifted_after),
+         count(*) FILTER (WHERE c.drifted_before AND NOT c.drifted_after),
+         string_agg(
+           format('    %s — race_candidate %s says is_incumbent=%s, office_terms now say %s',
+                  coalesce(p.full_name, '(unnamed)'), c.race_candidate_id, c.stored, c.expected),
+           E'\n' ORDER BY coalesce(p.full_name, ''))
+           FILTER (WHERE NOT c.drifted_before AND c.drifted_after)
+    INTO v_created, v_repaired, v_detail
+    FROM cmp c
+    LEFT JOIN essentials.politicians p ON p.id = c.politician_id;
+
+  IF v_repaired > 0 THEN
+    RAISE NOTICE 'incumbency guard: % race row(s) that drifted BEFORE this migration now agree with office_terms', v_repaired;
+  END IF;
+
+  IF v_created > 0 THEN
+    RAISE EXCEPTION E'incumbency guard: % race row(s) agreed with essentials.office_terms before this migration and contradict it now.\n%\n\nThis is what `check:incumbency` will say on the NEXT push to master, under somebody else''s name. Settle it here.\n  • Newcomer — the date is right and the race row is wrong. Set race_candidates.is_incumbent = false IN THIS MIGRATION.\n  • Re-elected — the race row is right and the DATE is wrong: you have written their latest term''s start as the start of their whole tenure. Leave term_start NULL, or write the real first term.\nThe two look identical from the predicate. Read the person. See CC_0396''s header for the worked split of seven such rows.',
+      v_created, coalesce(v_detail, '    (no detail)');
+  END IF;
+END $$;
+
 
 -- Post-verify.
 DO $$
