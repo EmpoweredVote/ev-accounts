@@ -318,3 +318,84 @@ describe('rule (i): LegiScan runs that loaded no state (ops.job_run_log job=legi
     expect(evaluate({ ...base })).toEqual([]);
   });
 });
+
+describe('rule (j): member-id health counts that rose (ops.job_run_log job=member-ids, ADR 0009 § 7)', () => {
+  const dec6 = new Date('2026-12-06T14:05:00Z');
+  const dec13 = new Date('2026-12-13T14:05:00Z');
+  // The counts as measured on prod 2026-12-05.
+  const standing: Record<string, number> = {
+    ids_on_two_people: 0,
+    people_two_ids_one_type: 1,
+    state_legislators_no_openstates: 138,
+    congress_no_bioguide: 0,
+    'name_rows:bioguide': 60,
+    'name_rows:legiscan': 247,
+    'name_rows:legistar': 5,
+    'name_rows:onboard': 9,
+    bioguide_column_differs: 0,
+  };
+  const examples = { people_two_ids_one_type: ['Mike Thompson (legiscan 21512, 24862)'] };
+  const run = (finishedAt: Date, counts: Record<string, number> | null, ex: Record<string, string[]> = examples) =>
+    ({ finishedAt, counts, examples: ex });
+  const last = run(dec6, standing);
+
+  it('is silent when every count is standing still (the known backlogs never alert)', () => {
+    expect(evaluate({ ...base, memberIdHealthRuns: [run(dec13, { ...standing }), last] })).toEqual([]);
+  });
+
+  it('is silent when counts fall', () => {
+    const fell = { ...standing, 'name_rows:legiscan': 4, state_legislators_no_openstates: 90 };
+    expect(evaluate({ ...base, memberIdHealthRuns: [run(dec13, fell), last] })).toEqual([]);
+  });
+
+  // One fixture per count: a rise of one in that count alone gives exactly one problem, naming it.
+  it.each([
+    ['ids_on_two_people', /outside ids held by two people .* rose from 0 to 1/],
+    ['people_two_ids_one_type', /people holding two ids of one type rose from 1 to 2/],
+    ['state_legislators_no_openstates', /sitting state legislators with no trusted Open States id rose from 138 to 139/],
+    ['congress_no_bioguide', /sitting members of Congress with no bioguide id rose from 0 to 1/],
+    ['name_rows:legiscan', /'legiscan' id rows made by name rose from 247 to 248/],
+    ['name_rows:bioguide', /'bioguide' id rows made by name rose from 60 to 61/],
+    ['bioguide_column_differs', /bioguide_id column differs from the id map rose from 0 to 1/],
+  ])('flags a rise in %s', (key, what) => {
+    const problems = evaluate({ ...base, memberIdHealthRuns: [run(dec13, { ...standing, [key]: standing[key] + 1 }), last] });
+    expect(problems).toHaveLength(1);
+    expect(problems[0].job).toBe('ev-jobs-legiscan (member-ids)');
+    expect(problems[0].what).toMatch(what);
+    expect(problems[0].what).toContain('between the runs of 2026-12-06T14:05:00.000Z and 2026-12-13T14:05:00.000Z');
+    expect(problems[0].since).toEqual(dec13);
+  });
+
+  it('names only the examples the earlier run did not list', () => {
+    const ex = { people_two_ids_one_type: ['Jane Roe (legiscan 1, 2)', 'Mike Thompson (legiscan 21512, 24862)'] };
+    const [p] = evaluate({ ...base, memberIdHealthRuns: [run(dec13, { ...standing, people_two_ids_one_type: 2 }, ex), last] });
+    expect(p.what).toMatch(/\(new: Jane Roe \(legiscan 1, 2\)\)$/);
+    expect(p.what).not.toContain('Mike Thompson');
+  });
+
+  it('treats a new name_rows type as a rise from 0', () => {
+    const [p, ...rest] = evaluate({ ...base, memberIdHealthRuns: [run(dec13, { ...standing, 'name_rows:openstates': 3 }), last] });
+    expect(rest).toEqual([]);
+    expect(p.what).toMatch(/'openstates' id rows made by name rose from 0 to 3/);
+  });
+
+  it('waits a week for the baseline of a count the earlier run did not have', () => {
+    const { bioguide_column_differs: _dropped, ...before } = standing;
+    expect(evaluate({ ...base, memberIdHealthRuns: [run(dec13, { ...standing, bioguide_column_differs: 5 }), run(dec6, before)] })).toEqual([]);
+  });
+
+  it('is silent with one run, no runs, or a run that logged no health', () => {
+    expect(evaluate({ ...base, memberIdHealthRuns: [run(dec13, { ...standing, ids_on_two_people: 4 })] })).toEqual([]);
+    expect(evaluate({ ...base, memberIdHealthRuns: [] })).toEqual([]);
+    expect(evaluate({ ...base, memberIdHealthRuns: [run(dec13, null), last] })).toEqual([]);
+    expect(evaluate({ ...base, memberIdHealthRuns: [run(dec13, { ...standing, ids_on_two_people: 4 }), run(dec6, null)] })).toEqual([]);
+  });
+
+  it('reports each risen count on its own line', () => {
+    const problems = evaluate({ ...base, memberIdHealthRuns: [run(dec13, { ...standing, ids_on_two_people: 1, congress_no_bioguide: 2 }), last] });
+    expect(problems.map((p) => p.what.split(' rose ')[0])).toEqual([
+      'sitting members of Congress with no bioguide id',
+      'outside ids held by two people (the unique index uq_leg_id_map_type_value should refuse this)',
+    ]);
+  });
+});

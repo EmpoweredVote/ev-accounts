@@ -42,7 +42,7 @@ import { runReachReportJob } from '../lib/reachReportJob.js';
 import { runElectionDetection } from '../trivia/cron/electionDetection.js';
 import { runPipelineCron } from '../trivia/cron/pipelineCron.js';
 import { runLegiscanRefresh } from '../lib/legiscan/refresh.js';
-import { syncMemberIds } from '../lib/memberIdSync.js';
+import { runMemberIdsJob } from '../lib/memberIdHealth.js';
 import { pool } from '../lib/db.js';
 import { runFederalBillsRefresh } from '../lib/federal/federalBillsRefresh.js';
 import { runFederalVotesRefresh } from '../lib/federal/federalVotesRefresh.js';
@@ -100,10 +100,9 @@ export const JOBS: Record<string, JobFn> = {
   // SC member ids), matched by SEAT from data.openstates.org (public, no key). Adds only; an id held by another
   // person is listed, never moved. FIRST step of ev-jobs-legiscan, so a new member's id lands the same week.
   // Fails when a state's Open States file cannot be read, so the gap shows in job health.
-  'member-ids': async () => {
-    const r = await syncMemberIds(pool, { apply: true });
-    if (r.blind.length) throw new Error(`member-ids: no Open States file read for ${r.blind.join(', ')}`);
-  },
+  // Then the id map's health check (ADR 0009 § 7), logged to ops.job_run_log with the sync's numbers; job-health rule
+  // (j) alerts on a rise from the week before. src/lib/memberIdHealth.ts.
+  'member-ids': () => runMemberIdsJob(pool),
   'legiscan': () => runLegiscanRefresh(),
   // Weekly federal bills and cosponsors for the Congress in session, from govinfo BILLSTATUS (public, no key,
   // ~60 MB). Until 2026-10-31 nothing loaded federal bills on a schedule. Creates the session row when a new

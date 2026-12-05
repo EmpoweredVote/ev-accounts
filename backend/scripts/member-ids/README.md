@@ -35,6 +35,17 @@ stored. A person may hold several ids of a type (an old and a new one); nothing 
 
 The sync never deletes and never moves an id from one person to another; a conflict is listed for a person to fix.
 
+## The weekly health check
+
+After each sync the `member-ids` job measures the map (`src/lib/memberIdHealth.ts`, ADR 0009 § 7) and logs the
+counts to `ops.job_run_log`: ids held by two people, people with two ids of one type (AZ SD WI VA KS MA MD id
+types exempt), sitting state legislators with no trusted Open States id, members of Congress with no bioguide id,
+`name` rows per id type, and `politicians.bioguide_id` values that differ from the map. job-health emails when any
+count is higher than the week before; a standing count never alerts.
+
+`npx tsx scripts/member-ids/id-health-control.ts` prints today's report and proves every count can move: it tampers
+temp copies of the map and of politicians, one change at a time, inside a transaction it always rolls back.
+
 ## LegiScan ids: paired by seat, and the 2026-12 re-check
 
 Since 2026-12 the LegiScan importer (`src/lib/legiscan/importer.ts`) never links a NEW LegiScan person by name alone.
