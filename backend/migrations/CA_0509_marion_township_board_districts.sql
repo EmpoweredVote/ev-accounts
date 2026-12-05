@@ -93,6 +93,10 @@
 -- AFTER APPLYING: this writes geofence_boundaries, so it bumps geofence_version (CC_0511). Warm the store:
 --   ADMIN_INGEST_TOKEN=unused npx tsx --env-file=.env -e "(async()=>{const {warmGeoOverlapPairs}=await import('./src/lib/geoOverlapWarm.ts'); console.log(await warmGeoOverlapPairs()); process.exit(0)})()"
 --
+-- APPLIED 2026-12-05 (Chris Andrews): NOTICE as above, council unchanged at 10 points, 12 profiles checked; warm-up
+-- swept 53, failed 0; council-label guard PASS (1281 LOCAL geo_ids, 0 with several labels, 0 listed);
+-- check:reachability at baseline (17 findings, nothing grew).
+--
 -- IDEMPOTENT: a second run fails the pre-check (the body hash has changed and no LOCAL rows are left on the townships).
 
 BEGIN;
