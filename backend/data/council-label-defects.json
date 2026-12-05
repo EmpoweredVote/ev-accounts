@@ -1,30 +1,5 @@
 {
-  "_comment": "Known defects for scripts/check-council-label-ambiguity.mjs: LOCAL geo_ids that carry more than one label, so the member city-council resolver picks one at random. Measured 2026-12-04 at 23. These are DEFECTS awaiting a fix, not acceptances. Each is keyed on geo_id AND a sha256 of its sorted label set, so a changed label set fires as CHANGED. The migration that fixes a case deletes its entry in the same PR. Never add an entry to make the gate pass: fix the load instead. Steps refer to the plan agreed 2026-12-04 (Chris Andrews). 2026-12-05: CA_0469-CA_0472 applied; 18 entries removed as fixed (Bellflower, El Monte, Inglewood, Palmdale, West Covina, Bloomington, 11 Monroe townships, Cambridge). Center, Warren and Ellettsville refreshed: CA_0470 moved their constable or clerk to LOCAL_EXEC, and what remains is their ward or board districts on one geo_id. CA_0498 (2026-12-05) moved Pasadena's 7 council seats onto the city's 2021 ward map (X0001); its entry is removed. CA_0499 (2026-12-05) put Downey's D1 and D3 seats on the city's 2022 map (X0001, until their 2028 election under the 2025 map) and deleted the office-less At-Large row; District 5 (city-wide until 2028) is the only label left on 0619766, and Downey's entry is removed. CA_0507 (2026-12-05) found Ellettsville's five ward seats are elected town-wide (every precinct votes every ward; the ward is a residency rule), so it put all five ward offices on one town-wide 'Ellettsville' row instead of loading a ward map; its entry is removed.",
+  "_comment": "Known defects for scripts/check-council-label-ambiguity.mjs: LOCAL geo_ids that carry more than one label, so the member city-council resolver picks one at random. Measured 2026-12-04 at 23. These are DEFECTS awaiting a fix, not acceptances. Each is keyed on geo_id AND a sha256 of its sorted label set, so a changed label set fires as CHANGED. The migration that fixes a case deletes its entry in the same PR. Never add an entry to make the gate pass: fix the load instead. Steps refer to the plan agreed 2026-12-04 (Chris Andrews). 2026-12-05: CA_0469-CA_0472 applied; 18 entries removed as fixed (Bellflower, El Monte, Inglewood, Palmdale, West Covina, Bloomington, 11 Monroe townships, Cambridge). Center, Warren and Ellettsville refreshed: CA_0470 moved their constable or clerk to LOCAL_EXEC, and what remains is their ward or board districts on one geo_id. CA_0498 (2026-12-05) moved Pasadena's 7 council seats onto the city's 2021 ward map (X0001); its entry is removed. CA_0499 (2026-12-05) put Downey's D1 and D3 seats on the city's 2022 map (X0001, until their 2028 election under the 2025 map) and deleted the office-less At-Large row; District 5 (city-wide until 2028) is the only label left on 0619766, and Downey's entry is removed. CA_0507 (2026-12-05) found Ellettsville's five ward seats are elected town-wide (every precinct votes every ward; the ward is a residency rule), so it put all five ward offices on one town-wide 'Ellettsville' row instead of loading a ward map; its entry is removed. CA_0509 (2026-12-05) put the Center and Warren township board seats on the city's board district map (X-IN-TWPB, ranked with the townships so the City-County Council stays the member's council); their entries are removed and the list is empty.",
   "_updated": "2026-12-05",
-  "defects": [
-    {
-      "geo_id": "1809711512",
-      "labels_sha256": "3563ea1b9c9db2f6a737f9a570f2cd63a6a234ea22f4f3beb5832dff8a1f609d",
-      "labels": [
-        "District 1",
-        "District 2",
-        "District 3",
-        "District 4",
-        "District 5"
-      ],
-      "fix": "Step 5: Center Township Board Districts 1-5 all sit on the township geo_id. Needs the board district map. The constable moved to LOCAL_EXEC in CA_0470; CA_0473 ranks the Indianapolis council above township boards."
-    },
-    {
-      "geo_id": "1809780144",
-      "labels_sha256": "3563ea1b9c9db2f6a737f9a570f2cd63a6a234ea22f4f3beb5832dff8a1f609d",
-      "labels": [
-        "District 1",
-        "District 2",
-        "District 3",
-        "District 4",
-        "District 5"
-      ],
-      "fix": "Step 5: Warren Township Board Districts 1-5 all sit on the township geo_id. Needs the board district map. The constable moved to LOCAL_EXEC in CA_0470; CA_0473 ranks the Indianapolis council above township boards."
-    }
-  ]
+  "defects": []
 }

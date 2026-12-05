@@ -149,36 +149,57 @@ async function detect(client) {
  *   1. NEW      a clean single-label geo_id gets a second label  -> must report it as NEW.
  *   2. CHANGED  a listed defect gets one more label              -> must report it as CHANGED,
  *               which proves the fingerprint, not just the geo_id, is what the list accepts.
+ *               With the list empty (CA_0509 fixed the last entry) there is no listed defect to
+ *               tamper, so the control makes one inside its transaction: a clean geo_id gets a first
+ *               extra label, that label set becomes a one-entry stand-in list, then the second extra
+ *               label must fire CHANGED against it.
  */
 async function selftest(pool) {
   const defects = loadDefects();
   const results = [];
 
+  const cleanVictim = async (client) =>
+    (
+      await client.query(
+        `SELECT geo_id, min(state) AS state FROM essentials.districts
+          WHERE district_type = 'LOCAL' AND geo_id IS NOT NULL AND NOT (geo_id = ANY($1))
+          GROUP BY geo_id HAVING count(DISTINCT label) = 1
+          ORDER BY geo_id LIMIT 1`,
+        [defects.map((d) => d.geo_id)],
+      )
+    ).rows[0];
+
   const tampers = [
     {
       name: 'NEW',
-      pickVictim: async (client) =>
-        (
-          await client.query(
-            `SELECT geo_id, min(state) AS state FROM essentials.districts
-              WHERE district_type = 'LOCAL' AND geo_id IS NOT NULL AND NOT (geo_id = ANY($1))
-              GROUP BY geo_id HAVING count(DISTINCT label) = 1
-              ORDER BY geo_id LIMIT 1`,
-            [defects.map((d) => d.geo_id)],
-          )
-        ).rows[0],
+      pickVictim: cleanVictim,
       fired: (cmp, geo) => cmp.fresh.some((f) => f.geo_id === geo),
     },
     {
       name: 'CHANGED',
       pickVictim: async (client) =>
-        (
-          await client.query(
-            `SELECT geo_id, min(state) AS state FROM essentials.districts
-              WHERE district_type = 'LOCAL' AND geo_id = $1 GROUP BY geo_id`,
-            [defects[0].geo_id],
-          )
-        ).rows[0],
+        defects.length === 0
+          ? cleanVictim(client)
+          : (
+              await client.query(
+                `SELECT geo_id, min(state) AS state FROM essentials.districts
+                  WHERE district_type = 'LOCAL' AND geo_id = $1 GROUP BY geo_id`,
+                [defects[0].geo_id],
+              )
+            ).rows[0],
+      // The list this tamper is judged against. Empty file: plant a first extra label and write the
+      // resulting label set down as a stand-in defect, so the second label is a CHANGE, not NEW.
+      listFor: async (client, victim) => {
+        if (defects.length > 0) return defects;
+        await client.query(
+          `INSERT INTO essentials.districts (label, district_type, state, geo_id)
+           VALUES ('SELFTEST first label', 'LOCAL', $2, $1)`,
+          [victim.geo_id, victim.state],
+        );
+        const labels = (await detect(client)).ambiguous.get(victim.geo_id);
+        if (!labels) throw new Error('SELFTEST CHANGED: the stand-in defect did not register as ambiguous.');
+        return [{ geo_id: victim.geo_id, labels_sha256: labelFingerprint(labels) }];
+      },
       fired: (cmp, geo) => cmp.changed.some((f) => f.geo_id === geo),
     },
   ];
@@ -190,7 +211,8 @@ async function selftest(pool) {
       const victim = await t.pickVictim(client);
       if (!victim) throw new Error(`SELFTEST ${t.name}: no victim geo_id found.`);
 
-      const before = compareToDefects((await detect(client)).ambiguous, defects);
+      const list = t.listFor ? await t.listFor(client, victim) : defects;
+      const before = compareToDefects((await detect(client)).ambiguous, list);
       if (t.fired(before, victim.geo_id)) {
         throw new Error(`SELFTEST ${t.name}: ${victim.geo_id} already fires, so this tamper would prove nothing.`);
       }
@@ -205,12 +227,15 @@ async function selftest(pool) {
       const present = await client.query('SELECT 1 FROM essentials.districts WHERE id = $1', [planted?.id]);
       if (present.rowCount !== 1) throw new Error(`SELFTEST ${t.name}: the tamper did not apply.`);
 
-      const after = compareToDefects((await detect(client)).ambiguous, defects);
-      results.push({ name: t.name, geo: victim.geo_id, red: t.fired(after, victim.geo_id) });
+      const after = compareToDefects((await detect(client)).ambiguous, list);
+      results.push({ name: t.name, geo: victim.geo_id, red: t.fired(after, victim.geo_id), standIn: list !== defects });
 
       await client.query('ROLLBACK');
-      const survivor = await client.query('SELECT 1 FROM essentials.districts WHERE id = $1', [planted.id]);
-      if (survivor.rowCount !== 0) throw new Error('SELFTEST: ROLLBACK did not remove the planted row.');
+      const survivor = await client.query(
+        `SELECT 1 FROM essentials.districts WHERE id = $1 OR (geo_id = $2 AND label LIKE 'SELFTEST %')`,
+        [planted.id, victim.geo_id],
+      );
+      if (survivor.rowCount !== 0) throw new Error('SELFTEST: ROLLBACK did not remove the planted row(s).');
     } finally {
       client.release();
     }
@@ -218,7 +243,10 @@ async function selftest(pool) {
 
   console.log('SELFTEST — each tamper planted, asserted present, then rolled back:\n');
   for (const r of results) {
-    console.log(`  ${r.red ? 'RED (correct)  ' : 'GREEN (BROKEN) '} ${r.name}: second label planted on geo_id ${r.geo}`);
+    console.log(
+      `  ${r.red ? 'RED (correct)  ' : 'GREEN (BROKEN) '} ${r.name}: second label planted on geo_id ${r.geo}` +
+        (r.standIn ? ' (against a stand-in defect: the list is empty)' : ''),
+    );
   }
   if (results.some((r) => !r.red)) {
     console.error('\nFAIL: a tamper stayed green. The gate is not watching what it claims to watch.');
