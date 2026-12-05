@@ -27,6 +27,7 @@
 --
 -- No office_terms write, so no incumbency-decision line is owed. Not a geofence write: no warm-up.
 -- APPLY, from backend/:  node scripts/apply-migration-file.mjs migrations/CA_0522_polk_trustee_smith_incumbent.sql
+-- APPLIED 2026-12-05 (Chris Andrews): both rows true; check:incumbency drift rows 2 -> 0; reachability at baseline.
 -- IDEMPOTENT: a second run finds both rows true and the pre-check refuses with "already applied".
 
 BEGIN;
