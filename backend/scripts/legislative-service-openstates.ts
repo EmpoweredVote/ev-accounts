@@ -26,7 +26,6 @@ import { join } from 'node:path';
 import { load as yamlLoad } from 'js-yaml';
 import { pool } from '../src/lib/db.js';
 import { execFileSync } from 'node:child_process';
-import { districtNumber } from './lib/termStartRules.js';
 import { learnChamberTypes, matchPerson, spansOf, type Entry, type OsPerson } from './lib/legislativeServiceMatch.js';
 
 const arg = (n: string) => { const i = process.argv.indexOf(n); return i > 0 ? process.argv[i + 1] : undefined; };
@@ -45,7 +44,10 @@ const jurisdiction = `ocd-jurisdiction/country:us/state:${state.toLowerCase()}/g
 
 const { rows } = await pool.query(
   `WITH seat AS (
-     SELECT o.id AS office_id, ch.name AS chamber, d.label AS district_label
+     SELECT o.id AS office_id, ch.name AS chamber,
+            -- Idaho keeps the House seat letter in the office title ("Representative, Seat A"), not in the district
+            -- label; Open States writes the district as "8A". Append it so the seat check can see the seat.
+            d.label || coalesce(substring(o.title from ',\\s*Seat\\s+([A-Z])$'), '') AS district_label
        FROM essentials.offices o JOIN essentials.chambers ch ON ch.id = o.chamber_id JOIN essentials.districts d ON d.id = o.district_id
       WHERE d.district_type IN ('STATE_UPPER', 'STATE_LOWER') AND upper(d.state) = $1),
    seated AS (
@@ -64,12 +66,22 @@ const { rows } = await pool.query(
      FROM (SELECT * FROM seated UNION ALL SELECT * FROM cand) x`, [state]);
 await pool.end();
 
+// Our district label -> the district as the YAML writes it: a number with any letter ("State House District 12A",
+// "State Legislative Subdistrict 1A"), or, for a named district (MA), the name without " District".
+// districtKey() then folds case and punctuation on both sides.
+const seatDistrict = (label: string): string | null => {
+  const m = /district\s+0*(\d+[a-z]?)\b/i.exec(label);  // "State House District 8A" (ID: label + the title's seat letter)
+  if (m) return m[1].toUpperCase();
+  const name = label.replace(/\s+district$/i, '').trim();
+  return name || null;
+};
+
 // One entry per person: a seated legislator who is also a candidate is matched by the seat first.
 const byPerson = new Map<string, Entry & { osIds: string[] }>();
 for (const r of rows) {
   const e = byPerson.get(r.politician_id) ?? { politician_id: r.politician_id, full_name: r.full_name, kinds: new Set<string>(), seats: [], osIds: r.os_ids ?? [] };
   e.kinds.add(r.kind);
-  if (r.kind === 'seated') e.seats.push({ chamber: r.chamber, district: districtNumber(r.district_label ?? '') });
+  if (r.kind === 'seated') e.seats.push({ chamber: r.chamber, district: seatDistrict(r.district_label ?? '') });
   byPerson.set(r.politician_id, e);
 }
 
@@ -78,6 +90,7 @@ const byId = new Map(people.map((p) => [p.id, p]));
 const learned = learnChamberTypes([...byPerson.values()].flatMap((e) => (e.osIds.length === 1 && byId.has(e.osIds[0]) ? e.seats.map((s) => ({ ...s, person: byId.get(e.osIds[0])! })) : [])));
 if (learned.conflicts.length) { console.error(`chamber types disagree in the YAML; refusing to guess:\n  ${learned.conflicts.join('\n  ')}`); process.exit(1); }
 console.log(`chambers (from the YAML): ${Object.entries(learned.map).map(([k, v]) => `${k} = ${v}`).join('; ')}`);
+for (const o of learned.outliers) console.log(`  chamber outlier: ${o}`);
 
 const proposals = [...byPerson.values()].map((e) => {
   const m = matchPerson(e, people, e.osIds, learned.map);

@@ -1,7 +1,7 @@
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
-import { planOpenStatesImport, sessionsBeforeLegiscan, statusFromActions, TABLES, type SessionPlan } from './billHistory.js';
+import { pgArray, planOpenStatesImport, sessionsBeforeLegiscan, statusFromActions, TABLES, type SessionPlan } from './billHistory.js';
 import { legiscanSessionsHandedToOpenStates, loadCrosswalk, parseCrosswalk } from './crosswalk.js';
 import { unescapeCopy } from './copyTsv.js';
 
@@ -62,6 +62,8 @@ describe('planOpenStatesImport (ADR 0010)', () => {
       votesSkipped: { not_held: 1, name_only: 1, two_people: 0, no_person_id: 1 },
       sponsorshipsSkipped: { not_held: 2, name_only: 0, two_people: 0, no_person_id: 0, organization: 1 },
       billsSeveralPrimaries: 0,
+      billsWithSubjects: 1,   // HB 1001
+      subjectRows: 3,         // NAMED ACTS, "RESOLUTIONS, HONORS", TAXES (" TAXES" is the same label once trimmed)
       matchedPeople: 2,
       unmatchedPeople: 2,     // X (no map row) and C (a name row only)
     });
@@ -101,7 +103,16 @@ describe('planOpenStatesImport (ADR 0010)', () => {
       rawStatus: 'Effective date 7/28/2019.', statusLabel: 'Signed',
       introducedAt: '2019-01-20', passedAt: '2019-03-01', signedAt: '2019-04-10',
       url: 'https://app.leg.wa.gov/billsummary?BillNumber=1001&Year=2019', sponsorId: 'pol-A', cosponsorIds: [],
+      subjects: ['NAMED ACTS', 'RESOLUTIONS, HONORS', 'TAXES'],
     });
+  });
+
+  it('reads Postgres array literals, quoted commas and escapes included', () => {
+    expect(pgArray('{reading-1,referral-committee}')).toEqual(['reading-1', 'referral-committee']);
+    expect(pgArray('{"RESOLUTIONS, HONORS",TAXES}')).toEqual(['RESOLUTIONS, HONORS', 'TAXES']);
+    expect(pgArray('{"SAY \\"HI\\"","A\\\\B",NULL,"NULL"}')).toEqual(['SAY "HI"', 'A\\B', 'NULL']);
+    expect(pgArray('{}')).toEqual([]);
+    expect(pgArray(null)).toEqual([]);
   });
 
   it('builds member vote rows with the roll call tally', async () => {

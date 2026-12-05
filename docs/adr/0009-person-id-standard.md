@@ -72,6 +72,15 @@ government has one primary id, and only links made by seat or by a trusted id ma
   reports. No frontend reads it, and the API does not return it.
   - Readers that attach votes or findings read **trusted** rows only, so the 60 `name` ids stop reaching them.
     That is the intended effect; each of those people needs a seat or crosswalk check before their record links.
+  - ✅ **Readers moved (2026-12-05, Task ID-2b).** Every reader now goes through `TRUSTED_BIOGUIDE_ROWS_SQL` or
+    `trustedBioguideSql()` in `backend/src/lib/memberIds.ts`. The federal Python loaders and
+    `congress-sponsorship-leads.mjs` carry a copy of the same text (they cannot import TypeScript);
+    `memberIds.test.ts` fails if a copy differs. `federal_bills_apply.py` no longer copies the column into the map.
+    Before the switch, `CA_0496` raised 48 of the 60 `name` rows: 36 because Wikidata lists, for the bioguide id,
+    the office we hold for the person (`manual`); 7 by a confirmed FEC candidate id that congress-legislators lists
+    for the bioguide id (`id_crosswalk`); 5 by the official page of the person's current office (`manual`). A
+    control that paired each person with the wrong id confirmed 0 of 60. **12 stay `name`**, listed in
+    `CA_0496`'s header; Bean and Peltola can be re-checked by seat once the 120th Congress roster is published.
   - **Until the column is dropped, a migration that sets a bioguide id writes the map row and the column in the
     same file.** The health check (§ 7, item 5) counts any difference.
   - The column is dropped in its own task, after the last reader has moved and one weekly health check shows

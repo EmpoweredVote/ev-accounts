@@ -12,6 +12,7 @@
 
 import 'dotenv/config';
 import { pool } from '../src/lib/db.js';
+import { trustedBioguideSql } from '../src/lib/memberIds.js';
 
 const OUT = process.argv[2] ?? 'fec-review.json';
 
@@ -75,7 +76,7 @@ async function main() {
     SELECT * FROM (
       SELECT DISTINCT ON (ps.id)
              ps.id AS source_id, ps.essentials_politician_id AS politician_id, p.full_name,
-             p.bioguide_id, ps.source_system, o.representing_state, c.name AS chamber,
+             ${trustedBioguideSql('p.id')} AS bioguide_id, ps.source_system, o.representing_state, c.name AS chamber,
              o.district_id, ps.notes
       FROM transparent_motivations.politician_sources ps
       JOIN essentials.politicians p ON p.id = ps.essentials_politician_id

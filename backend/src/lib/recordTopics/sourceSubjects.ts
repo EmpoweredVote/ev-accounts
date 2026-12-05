@@ -1,11 +1,12 @@
 /**
- * Source subjects (what LegiScan or the CRS said a bill is about) and the topic work queue.
+ * Source subjects (what LegiScan, the CRS or Open States said a bill is about) and the topic work queue.
  *
  * Loaders call these; they never call a model. The record-topics job drains the queue later
  * (design: docs/superpowers/specs/2026-11-29-record-topic-tags-design.md, migration CA_0440).
  */
 
-export type SubjectSource = 'legiscan' | 'crs_policy_area' | 'crs_subject';
+/** 'openstates': a state's own subject labels from the Open States dump (bill-history backfill, CA_0501). */
+export type SubjectSource = 'legiscan' | 'crs_policy_area' | 'crs_subject' | 'openstates';
 
 export interface SourceSubjectRow {
   billId: string;

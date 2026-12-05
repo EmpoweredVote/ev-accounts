@@ -22,8 +22,10 @@ for a in ('--state', '--slot', '--proposal', '--check', '--out'): ap.add_argumen
 ap.add_argument('--task', default='2.1, the tenure pilot')
 ap.add_argument('--offroster-note', default='Tennessee members take\n--   office on election day, and our seating predates the 2026-11-03 election.')
 ap.add_argument('--checked-on', default='2026-12-03')
+ap.add_argument('--verified', action='append', default=[], metavar='NAME=SOURCE',
+                help='a name-only match confirmed by hand: our full name, then the page that names this person in our seat')
 args = ap.parse_args()
-VERIFIED: dict[str, str] = {}
+VERIFIED: dict[str, str] = dict(v.split('=', 1) for v in args.verified)
 ACCEPT = ('OK', 'OK-MOVE', 'OK-EARLY', 'OK-EXACT', 'UNKNOWN')
 REJECT = ('OUTSIDE', 'WRONG-CHAMBER', 'UNCHECKED')
 q = lambda s: 'NULL' if s is None else "'" + str(s).replace("'", "''") + "'"
@@ -39,7 +41,9 @@ for p in prop['proposals']:
         else: off.append(f"{p['full_name']} (Open States ends every span, last on {max(x['service_end'] for x in p['spans'])}; {p['match']})")
         continue
     if 'unique' in (p['match'] or ''): assert p['full_name'] in VERIFIED, f"name-only match not verified: {p['full_name']}"
-    base = f"{p['source']} | proposal backend/{args.proposal} | checked against {c['page']} | {slot}"
+    base = f"{p['source']} | proposal backend/{args.proposal} | checked against {c['page']}"
+    if p['full_name'] in VERIFIED: base += f" | name match confirmed by hand: {VERIFIED[p['full_name']]}"
+    base += f" | {slot}"
     for s in c['spans']:
         assert s['start_precision'] != 'bad' and s['end_precision'] != 'bad'
         v, start, prec, note = s['verdict'], s['service_start'], s['start_precision'], ''

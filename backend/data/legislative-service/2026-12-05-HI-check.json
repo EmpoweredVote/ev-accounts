@@ -1,0 +1,2335 @@
+{
+ "proposal": "data/legislative-service/2026-12-05-HI-proposal.json",
+ "source": "who sits: the Hawaii State Legislature 2026 member lists (data.capitol.hawaii.gov/legislature/legislators.aspx?chamber=S|H), updated by the 2026 results of the State Office of Elections (elections.hawaii.gov/wp-content/results/2026 General|Primary/summary.txt) and confirmed against the Legislature's 34th Legislature (2027-2028) Leadership and Committee Assignments lists (data.capitol.hawaii.gov/docs/Senate_Leadership_Committee_Assignments.pdf, HouseLeadershipCommitteeAssignments.pdf); service: the per-year member lists 2011-2026 (same page, year selector), joined by member id and by surname + first given name (a member gets a new id in each chamber), and before 2011 the Legislature's House Yearbook and Senate Yearbook 1959-2014 (data.capitol.hawaii.gov/sessions/session2014/docs/HouseYearBook.pdf, SenateYearBook.pdf), matched by name",
+ "checked": 76,
+ "tally": {
+  "person ON-ROSTER": 66,
+  "span OK": 79,
+  "person INCOMPLETE": 17,
+  "person OFF-ROSTER": 10,
+  "person page-without-ranges": 1,
+  "span UNCHECKED": 1
+ },
+ "notes": [
+  "HI House 2014: the list shows no member for district(s) [8]; a member of that seat may lack 2014",
+  "HI member id 15 is listed under different names ['Cabanilla Arakawa, Rida', 'Cabanilla, Rida T.R.']",
+  "HI member id 43 is listed under different names ['Fukumoto Chang, Beth', 'Fukumoto, Beth']",
+  "HI House 45: Cheape, Lauren Kealohilani (2013, id 22) and Matsumoto, Lauren Kealohilani (2014, id 90) joined as one person (same seat, same given names)",
+  "HI House 14: 2026 list Cochran, Elle -> 2026 winner KIAKONA, Pa'ele (34th Legislature)",
+  "HI House 14 KIAKONA, Pa'ele: on no per-year list 2011-2026 (a new member, or an appointee the lists do not show yet); no ranges",
+  "HI House 18: 2026 list Gedeon, Joe -> 2026 winner WATARU, James (Jamie) (34th Legislature)",
+  "HI House 18 WATARU, James (Jamie): on no per-year list 2011-2026 (a new member, or an appointee the lists do not show yet); no ranges",
+  "HI House 21: 2026 list Sayama, Jackson D. -> 2026 winner TURBIN, Derek (34th Legislature)",
+  "HI House 21 TURBIN, Derek: on no per-year list 2011-2026 (a new member, or an appointee the lists do not show yet); no ranges",
+  "HI House 26: 2026 list Belatti, Della Au -> 2026 winner ROSS, Ian M.A. (34th Legislature)",
+  "HI House 26 ROSS, Ian M.A.: on no per-year list 2011-2026 (a new member, or an appointee the lists do not show yet); no ranges",
+  "HI House 32: 2026 list Shimizu, Garner M. -> 2026 winner AIU, Micah Pookela Kim (34th Legislature)",
+  "HI House 32 AIU, Micah Pookela Kim: service found by name on the per-year lists (another seat or chamber): [['Aiu, Micah P.K.']]",
+  "HI House 39: 2026 list Pierick, Elijah -> 2026 winner ROSENLEE, Corey (34th Legislature)",
+  "HI House 39 ROSENLEE, Corey: on no per-year list 2011-2026 (a new member, or an appointee the lists do not show yet); no ranges",
+  "HI House 8 TARNAS, David A.: lower years [[1995, 1998]] before 2011 from the Yearbooks, apart from the lists' lower years [[2019, 2026]]",
+  "HI Senate 1 Inouye, Lorraine R.: upper years [[1999, 2008]] before 2011 from the Yearbooks, apart from the lists' upper years [[2015, 2026]]",
+  "HI Senate 10: 2026 list Ihara, Jr., Les -> 2026 winner SAYAMA, Jackson D. (34th Legislature)",
+  "HI Senate 10 SAYAMA, Jackson D.: service found by name on the per-year lists (another seat or chamber): [['Sayama, Jackson D.']]",
+  "HI Senate 11 FUKUNAGA, Carol: lower years [[1979, 1982], [1987, 1992]] before 2011 from the Yearbooks, apart from the lists' lower years []",
+  "HI Senate 13: 2026 list Rhoads, Karl -> 2026 winner NAKAMATSU, Tricia Kwai Lin (34th Legislature)",
+  "HI Senate 13 NAKAMATSU, Tricia Kwai Lin: on no per-year list 2011-2026 (a new member, or an appointee the lists do not show yet); no ranges",
+  "HI ('kim', 'donna'): House years in the Senate Yearbook [[1983, 1986]] vs the House Yearbook [[1983, 1985]]; used both",
+  "HI Senate 14 KIM, Donna Mercado: lower years [[1983, 1986]] before 2011 from the Yearbooks, apart from the lists' lower years []",
+  "HI Senate 15 WAKAI, Glenn: lower years [[2003, 2010]] before 2011 from the Yearbooks, apart from the lists' lower years []",
+  "HI Senate 18 BASS, Danielle Maliekekai: on no per-year list 2011-2026 (a new member, or an appointee the lists do not show yet); no ranges",
+  "HI Senate 20: 2026 list Fevella, Kurt -> 2026 winner MCDERMOTT, Bob (34th Legislature)",
+  "HI Senate 20 MCDERMOTT, Bob: service found by name on the per-year lists (another seat or chamber): [['McDermott, Bob']]",
+  "HI Senate 20 MCDERMOTT, Bob: lower years [[1997, 2002]] before 2011 from the Yearbooks, apart from the lists' lower years [[2013, 2022]]",
+  "HI Senate 23: 2026 holder Awa, Brenton not on the 34th Legislature list and the seat was not on the 2026 ballot; no name (vacant?)"
+ ],
+ "people": {
+  "41d7e647-6454-4589-afcb-f244e4c7dc82": {
+   "full_name": "Joy A. San Buenaventura",
+   "seat": "upper-2",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=206&year=2026",
+   "page_name": "SAN BUENAVENTURA, Joy",
+   "page_ranges": {
+    "upper": [
+     [
+      2021,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2015,
+      2020
+     ]
+    ]
+   },
+   "page_raw": "won the 2026 general ((D) SAN BUENAVENTURA, Joy 10855 votes) and is on the 34th Legislature list || lists 2011-2026 ids ['118', '206'] names ['San Buenaventura, Joy A.']: lower [[2015, 2020]]; upper [[2021, 2026]]",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "2",
+     "service_start": "2020-11-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2015"
+   ],
+   "earliest_service": 2015
+  },
+  "537a5fba-d95a-4d48-baf9-8fafd9146d76": {
+   "full_name": "Lynn DeCoite",
+   "seat": "upper-7",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=161&year=2026",
+   "page_name": "DeCoite, Lynn",
+   "page_ranges": {
+    "upper": [
+     [
+      2021,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2015,
+      2021
+     ]
+    ]
+   },
+   "page_raw": "on the 2026 list, not on the 2026 ballot, and on the 34th Legislature list || lists 2011-2026 ids ['161', '33'] names ['DeCoite, Lynn']: lower [[2015, 2021]]; upper [[2021, 2026]]",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "7",
+     "service_start": "2021-06-17",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2015"
+   ],
+   "earliest_service": 2015
+  },
+  "e1a5bd37-00f4-4dc3-a89c-4bbdf64714d3": {
+   "full_name": "Stanley Chang",
+   "seat": "upper-9",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=157&year=2026",
+   "page_name": "CHANG, Stanley",
+   "page_ranges": {
+    "upper": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "won the 2026 general ((D) CHANG, Stanley 14461 votes) and is on the 34th Legislature list || lists 2011-2026 ids ['157'] names ['Chang, Stanley']: upper [[2017, 2026]]",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "9",
+     "service_start": "2016-11-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "88ca2dc9-8505-4d1f-bc5a-d458ed3b5c20": {
+   "full_name": "Carol Fukunaga",
+   "seat": "upper-11",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=168&year=2026",
+   "page_name": "FUKUNAGA, Carol",
+   "page_ranges": {
+    "upper": [
+     [
+      1993,
+      2012
+     ],
+     [
+      2023,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      1979,
+      1982
+     ],
+     [
+      1987,
+      1992
+     ]
+    ]
+   },
+   "page_raw": "won the 2026 primary (FUKUNAGA, Carol 8728 votes) and is on the 34th Legislature list || lists 2011-2026 ids ['168'] names ['Fukunaga, Carol']: upper [[2011, 2012], [2023, 2026]] || Yearbooks: 1979-1980: Fukunaga, Carol D 13 | 1981-1982: Fukunaga, Carol D 13 | 1987-1988: Fukunaga, Carol D 31 | 1989-1990: Fukunaga, Carol D 31 | 1991-1992: Fukunaga, Carol D 31 | Senate Yearbook: Fukunaga, Carol: Senate: 1993-2012; House: 1979-1982, 1987-1992",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "11",
+     "service_start": "2022-11-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "11",
+     "service_start": "2011-01-01",
+     "start_precision": "day",
+     "service_end": "2012-12-31",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "upper from 1993",
+    "lower from 1979"
+   ],
+   "earliest_service": 1979
+  },
+  "8964f235-03e8-4232-9e12-918c10f2a6ab": {
+   "full_name": "Rachele Lamosao",
+   "seat": "upper-19",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=270&year=2026",
+   "page_name": "LAMOSAO, Rachele F.",
+   "page_ranges": {
+    "upper": [
+     [
+      2026,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2023,
+      2025
+     ]
+    ]
+   },
+   "page_raw": "won the 2026 general ((D) LAMOSAO, Rachele F. 6720 votes) and is on the 34th Legislature list || lists 2011-2026 ids ['270'] names ['Lamosao, Rachele', 'Lamosao, Rachele F.']: lower [[2023, 2025]]; upper [[2026, 2026]]",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "19",
+     "service_start": "2025-12-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "36",
+     "service_start": "2022-11-08",
+     "start_precision": "day",
+     "service_end": "2024-11-05",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "36",
+     "service_start": "2024-11-05",
+     "start_precision": "day",
+     "service_end": "2025-12-03",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "65c3a270-d006-4455-8d7b-1da09d5442eb": {
+   "full_name": "Karl Rhoads",
+   "seat": "upper-13",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=201&year=2026",
+   "page_name": "NAKAMATSU, Tricia Kwai Lin",
+   "page_ranges": {},
+   "page_raw": "won the 2026 general ((D) NAKAMATSU, Tricia Kwai Lin 9795 votes) and is on the 34th Legislature list",
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "3069088c-2231-4614-a9f2-a76f3784b92a": {
+   "full_name": "Danielle M.M. Bass",
+   "seat": "upper-18",
+   "page": null,
+   "page_name": "BASS, Danielle Maliekekai",
+   "page_ranges": {},
+   "page_raw": "won the 2026 general ((D) BASS, Danielle Maliekekai 8795 votes) and is on the 34th Legislature list",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "18",
+     "service_start": "2026-08-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "UNCHECKED"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "93bf0012-973c-451b-be74-e54419a09991": {
+   "full_name": "Kurt Fevella",
+   "seat": "upper-20",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=166&year=2026",
+   "page_name": "MCDERMOTT, Bob",
+   "page_ranges": {
+    "lower": [
+     [
+      1997,
+      2002
+     ],
+     [
+      2013,
+      2022
+     ]
+    ]
+   },
+   "page_raw": "won the 2026 general ((R) MCDERMOTT, Bob 6523 votes) and is on the 34th Legislature list || lists 2011-2026 ids ['91'] names ['McDermott, Bob']: lower [[2013, 2022]] || Yearbooks: 1997-1998: McDermott, Bob R 32 | 1999-2000: McDermott, Bob R 32 | 2001-2002: McDermott, Bob R 32 | 2013-2014: McDermott, Bob R 40",
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "f5a2c01d-7cd4-4c03-ae45-33bdc2af8bf8": {
+   "full_name": "Brenton Awa",
+   "seat": "upper-23",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=225&year=2026",
+   "page_name": null,
+   "page_ranges": {},
+   "page_raw": null,
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "aa4fc7e7-e99f-4cde-a11c-d26ddf06dd5b": {
+   "full_name": "Lorraine R. Inouye",
+   "seat": "upper-1",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=181&year=2026",
+   "page_name": "Inouye, Lorraine R.",
+   "page_ranges": {
+    "upper": [
+     [
+      1999,
+      2008
+     ],
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "on the 2026 list, not on the 2026 ballot, and on the 34th Legislature list || lists 2011-2026 ids ['181'] names ['Inouye, Lorraine R.']: upper [[2015, 2026]] || Yearbooks: Senate Yearbook: Inouye, Lorraine R.: Senate: 1999-2008",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "1",
+     "service_start": "2022-11-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "1",
+     "service_start": "2014-12-01",
+     "start_precision": "day",
+     "service_end": "2022-11-07",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "upper from 1999"
+   ],
+   "earliest_service": 1999
+  },
+  "56062ee2-5d4e-4905-84fd-015f8a52e2f4": {
+   "full_name": "Les Ihara Jr.",
+   "seat": "upper-10",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=180&year=2026",
+   "page_name": "SAYAMA, Jackson D.",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "won the 2026 primary (SAYAMA, Jackson D. 6505 votes) and is on the 34th Legislature list || lists 2011-2026 ids ['120'] names ['Sayama, Jackson D.']: lower [[2021, 2026]]",
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "a415b1bc-0f91-4c0f-b726-cd3b6b7fb991": {
+   "full_name": "Ronald D. Kouchi",
+   "seat": "upper-8",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=192&year=2026",
+   "page_name": "KOUCHI, Ronald D.",
+   "page_ranges": {
+    "upper": [
+     [
+      2010,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "won the 2026 primary (KOUCHI, Ronald D. 10811 votes) and is on the 34th Legislature list || lists 2011-2026 ids ['192'] names ['Kouchi, Ronald D.']: upper [[2011, 2026]] || Yearbooks: Senate Yearbook: Kouchi, Ronald D.: Senate: 2010-2014",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "8",
+     "service_start": "2012-11-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "8",
+     "service_start": "2010-09-07",
+     "start_precision": "day",
+     "service_end": "2012-11-05",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2010
+  },
+  "288b6f32-227c-408c-a7ed-7c9ddc01ab7e": {
+   "full_name": "Mike Gabbard",
+   "seat": "upper-21",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=169&year=2026",
+   "page_name": "GABBARD, Mike",
+   "page_ranges": {
+    "upper": [
+     [
+      2007,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "won the 2026 primary (GABBARD, Mike 3651 votes) and is on the 34th Legislature list || lists 2011-2026 ids ['169'] names ['Gabbard, Mike']: upper [[2011, 2026]] || Yearbooks: Senate Yearbook: Gabbard, Mike: Senate: 2007-2014",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "21",
+     "service_start": "2022-11-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "21",
+     "service_start": "2006-11-07",
+     "start_precision": "day",
+     "service_end": "2012-11-05",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "21",
+     "service_start": "2012-11-06",
+     "start_precision": "day",
+     "service_end": "2022-11-07",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2007
+  },
+  "7c2b546e-fd31-41e1-aed2-74e6edb6952c": {
+   "full_name": "Angus L.K. McKelvey",
+   "seat": "upper-6",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=241&year=2026",
+   "page_name": "McKelvey, Angus L.K.",
+   "page_ranges": {
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2007,
+      2022
+     ]
+    ]
+   },
+   "page_raw": "on the 2026 list, not on the 2026 ballot, and on the 34th Legislature list || lists 2011-2026 ids ['241', '92'] names ['McKelvey, Angus L.K.']: lower [[2011, 2022]]; upper [[2023, 2026]] || Yearbooks: 2007-2008: McKelvey, Angus L.K. D 10 | 2009-2010: McKelvey, Angus L.K. D 10 | 2011-2012: McKelvey, Angus L.K. D 10 | 2013-2014: McKelvey, Angus L.K. D 10",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "6",
+     "service_start": "2022-11-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2007"
+   ],
+   "earliest_service": 2007
+  },
+  "225bc70a-1793-44ad-882d-a50f2f073114": {
+   "full_name": "Donna Mercado Kim",
+   "seat": "upper-14",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=189&year=2026",
+   "page_name": "KIM, Donna Mercado",
+   "page_ranges": {
+    "upper": [
+     [
+      2001,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      1983,
+      1986
+     ]
+    ]
+   },
+   "page_raw": "won the 2026 primary (KIM, Donna Mercado 3462 votes) and is on the 34th Legislature list || lists 2011-2026 ids ['189'] names ['Kim, Donna Mercado']: upper [[2011, 2026]] || Yearbooks: 1983-1984: Kim, Donna Mercado D 29 | 1985-1986: Kim, Donna Mercado (1985) D 40 | Senate Yearbook: Kim, Donna Mercado: Senate: 2001-2014; House: 1983-1986",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "14",
+     "service_start": "2002-11-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "14",
+     "service_start": "2000-11-07",
+     "start_precision": "day",
+     "service_end": "2002-11-04",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 1983"
+   ],
+   "earliest_service": 1983
+  },
+  "804ffc14-005b-4a15-92a1-6550554f1a89": {
+   "full_name": "Dru Mamo Kanuha",
+   "seat": "upper-3",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=184&year=2026",
+   "page_name": "Kanuha, Dru Mamo",
+   "page_ranges": {
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "on the 2026 list, not on the 2026 ballot, and on the 34th Legislature list || lists 2011-2026 ids ['184'] names ['Kanuha, Dru Mamo']: upper [[2019, 2026]]",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "3",
+     "service_start": "2018-11-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "4439ea32-1275-4cb2-9e0b-5a4d398a2d7a": {
+   "full_name": "Jarrett Keohokalole",
+   "seat": "upper-24",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=187&year=2026",
+   "page_name": "Keohokalole, Jarrett",
+   "page_ranges": {
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2015,
+      2018
+     ]
+    ]
+   },
+   "page_raw": "on the 2026 list, not on the 2026 ballot, and on the 34th Legislature list || lists 2011-2026 ids ['187', '75'] names ['Keohokalole, Jarrett']: lower [[2015, 2018]]; upper [[2019, 2026]]",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "24",
+     "service_start": "2018-11-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2015"
+   ],
+   "earliest_service": 2015
+  },
+  "3eb6db54-4e14-439c-ab30-21af44beb5e2": {
+   "full_name": "Sharon Y. Moriwaki",
+   "seat": "upper-12",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=198&year=2026",
+   "page_name": "Moriwaki, Sharon Y.",
+   "page_ranges": {
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "on the 2026 list, not on the 2026 ballot, and on the 34th Legislature list || lists 2011-2026 ids ['198'] names ['Moriwaki, Sharon Y.']: upper [[2019, 2026]]",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "12",
+     "service_start": "2018-11-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "791a81ed-751f-4b39-b1bb-5a324484e05f": {
+   "full_name": "Donovan M. Dela Cruz",
+   "seat": "upper-17",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=162&year=2026",
+   "page_name": "DELA CRUZ, Donovan",
+   "page_ranges": {
+    "upper": [
+     [
+      2011,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "won the 2026 primary (DELA CRUZ, Donovan 6461 votes) and is on the 34th Legislature list || lists 2011-2026 ids ['162'] names ['Dela Cruz, Donovan M.']: upper [[2011, 2026]] || Yearbooks: Senate Yearbook: Dela Cruz, Donovan M.: Senate: 2011-2014",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "17",
+     "service_start": "2022-11-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "upper from 2011"
+   ],
+   "earliest_service": 2011
+  },
+  "4f741260-981e-4629-b39e-eb846e02c81b": {
+   "full_name": "Glenn Wakai",
+   "seat": "upper-15",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=217&year=2026",
+   "page_name": "WAKAI, Glenn",
+   "page_ranges": {
+    "upper": [
+     [
+      2011,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2003,
+      2010
+     ]
+    ]
+   },
+   "page_raw": "won the 2026 primary (WAKAI, Glenn 4958 votes) and is on the 34th Legislature list || lists 2011-2026 ids ['217'] names ['Wakai, Glenn']: upper [[2011, 2026]] || Yearbooks: 2003-2004: Wakai, Glenn D 31 | 2005-2006: Wakai, Glenn D 31 | 2007-2008: Wakai, Glenn D 31 | 2009-2010: Wakai, Glenn D 31 | Senate Yearbook: Wakai, Glenn: Senate: 2011-2014; House: 2003-2010",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "15",
+     "service_start": "2011-01-19",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2003"
+   ],
+   "earliest_service": 2003
+  },
+  "027b4e6e-109e-40c2-87da-9970e0c05723": {
+   "full_name": "Troy N. Hashimoto",
+   "seat": "upper-5",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=293&year=2026",
+   "page_name": "HASHIMOTO, Troy N.",
+   "page_ranges": {
+    "upper": [
+     [
+      2024,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2018,
+      2023
+     ]
+    ]
+   },
+   "page_raw": "won the 2026 primary (HASHIMOTO, Troy N. 7822 votes) and is on the 34th Legislature list || lists 2011-2026 ids ['293', '56'] names ['Hashimoto, Troy N.']: lower [[2018, 2023]]; upper [[2024, 2026]]",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "5",
+     "service_start": "2023-11-20",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2018"
+   ],
+   "earliest_service": 2018
+  },
+  "7824026e-b669-4e39-9131-13e6c484b325": {
+   "full_name": "Herbert M. Richards III",
+   "seat": "upper-4",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=244&year=2026",
+   "page_name": "Richards, III, Herbert M. \"Tim\"",
+   "page_ranges": {
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "on the 2026 list, not on the 2026 ballot, and on the 34th Legislature list || lists 2011-2026 ids ['244'] names ['Richards, III, Herbert M. \"Tim\"']: upper [[2023, 2026]]",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "4",
+     "service_start": "2022-11-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "a03ccf65-4419-40f6-b968-2b232a435497": {
+   "full_name": "Chris Lee",
+   "seat": "upper-25",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=193&year=2026",
+   "page_name": "LEE, Chris",
+   "page_ranges": {
+    "upper": [
+     [
+      2021,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2009,
+      2020
+     ]
+    ]
+   },
+   "page_raw": "won the 2026 primary (LEE, Chris 9285 votes) and is on the 34th Legislature list || lists 2011-2026 ids ['193', '27'] names ['Lee, Chris']: lower [[2011, 2020]]; upper [[2021, 2026]] || Yearbooks: 2009-2010: Lee, Chris D 51 | 2011-2012: Lee, Chris D 51 | 2013-2014: Lee, Chris D 51",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "25",
+     "service_start": "2020-11-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2009"
+   ],
+   "earliest_service": 2009
+  },
+  "3dcc200d-6b83-4b68-aa44-0ad2bc1e8f73": {
+   "full_name": "Samantha M. DeCorte",
+   "seat": "upper-22",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=308&year=2026",
+   "page_name": "DeCorte, Samantha",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "on the 2026 list, not on the 2026 ballot, and on the 34th Legislature list || lists 2011-2026 ids ['308'] names ['DeCorte, Samantha']: upper [[2025, 2026]]",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "22",
+     "service_start": "2024-11-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "e9eecfc6-7643-44d9-8c40-4cb69c89e625": {
+   "full_name": "Brandon J.C. Elefante",
+   "seat": "upper-16",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=229&year=2026",
+   "page_name": "Elefante, Brandon J.C.",
+   "page_ranges": {
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "on the 2026 list, not on the 2026 ballot, and on the 34th Legislature list || lists 2011-2026 ids ['229'] names ['Elefante, Brandon J.C.']: upper [[2023, 2026]]",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "16",
+     "service_start": "2022-11-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "432ead14-0348-46d1-819a-b7ff327b15d8": {
+   "full_name": "David A. Tarnas",
+   "seat": "lower-8",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=135&year=2026",
+   "page_name": "TARNAS, David A.",
+   "page_ranges": {
+    "lower": [
+     [
+      1995,
+      1998
+     ],
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "won the 2026 general ((D) TARNAS, David A. 5332 votes) and is on the 34th Legislature list || lists 2011-2026 ids ['135'] names ['Tarnas, David A.']: lower [[2019, 2026]] || Yearbooks: 1995-1996: Tarnas, David A. D 6 | 1997-1998: Tarnas, David A. D 6",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "8",
+     "service_start": "2022-11-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 1995"
+   ],
+   "earliest_service": 1995
+  },
+  "d332475f-1eb5-431b-a41c-819e4a394cfb": {
+   "full_name": "Terez Amato",
+   "seat": "lower-11",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=250&year=2026",
+   "page_name": "AMATO, Terez (T.Amato)",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "won the 2026 general ((D) AMATO, Terez (T.Amato) 5813 votes) and is on the 34th Legislature list || lists 2011-2026 ids ['250'] names ['Amato, Terez']: lower [[2023, 2026]]",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "11",
+     "service_start": "2022-11-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "8a4be9c7-3441-4b55-9b49-773748761897": {
+   "full_name": "Mahina Poepoe",
+   "seat": "lower-13",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=284&year=2026",
+   "page_name": "POEPOE, Mahina",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "won the 2026 general ((D) POEPOE, Mahina 6101 votes) and is on the 34th Legislature list || lists 2011-2026 ids ['284'] names ['Poepoe, Mahina']: lower [[2023, 2026]]",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "13",
+     "service_start": "2022-11-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "4fcc8590-73db-44cb-b467-a649cce10699": {
+   "full_name": "Chris Todd",
+   "seat": "lower-3",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=137&year=2026",
+   "page_name": "TODD, Christopher L.T.",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "won the 2026 general ((D) TODD, Christopher L.T. 5370 votes) and is on the 34th Legislature list || lists 2011-2026 ids ['137'] names ['Todd, Chris']: lower [[2017, 2026]]",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "3",
+     "service_start": "2022-11-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2017"
+   ],
+   "earliest_service": 2017
+  },
+  "4b4071a9-15b2-4a5a-8c4f-24191d6ac8b8": {
+   "full_name": "Luke A. Evslin",
+   "seat": "lower-16",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=291&year=2026",
+   "page_name": "EVSLIN, Luke A.",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "won the 2026 general ((D) EVSLIN, Luke A. 5699 votes) and is on the 34th Legislature list || lists 2011-2026 ids ['291'] names ['Evslin, Luke A.']: lower [[2023, 2026]]",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "16",
+     "service_start": "2023-02-15",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "d74cb911-cfda-407d-aa2f-858738f6ad97": {
+   "full_name": "Ikaika Olds",
+   "seat": "lower-23",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=300&year=2026",
+   "page_name": "OLDS, Ikaika M.",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "won the 2026 general ((D) OLDS, Ikaika M. 4507 votes) and is on the 34th Legislature list || lists 2011-2026 ids ['300'] names ['Olds, Ikaika']: lower [[2025, 2026]]",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "23",
+     "service_start": "2024-11-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "7fb0c498-7788-4dd2-b56b-142ddc84c39f": {
+   "full_name": "Della Au Belatti",
+   "seat": "lower-26",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=7&year=2026",
+   "page_name": "ROSS, Ian M.A.",
+   "page_ranges": {},
+   "page_raw": "won the 2026 general ((D) ROSS, Ian M.A. 5248 votes) and is on the 34th Legislature list",
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "a5c32d0d-b04f-4c56-9bb0-35c043434dda": {
+   "full_name": "Ikaika Hussey",
+   "seat": "lower-29",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=302&year=2026",
+   "page_name": "HUSSEY, Ikaika",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "won the 2026 general ((D) HUSSEY, Ikaika 3073 votes) and is on the 34th Legislature list || lists 2011-2026 ids ['302'] names ['Hussey, Ikaika']: lower [[2025, 2026]]",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "29",
+     "service_start": "2024-11-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "546545ab-339e-42f5-be0c-c89d031e4ac4": {
+   "full_name": "Garner M. Shimizu",
+   "seat": "lower-32",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=306&year=2026",
+   "page_name": "AIU, Micah Pookela Kim",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2024
+     ]
+    ]
+   },
+   "page_raw": "won the 2026 general ((D) AIU, Micah Pookela Kim 3472 votes) and is on the 34th Legislature list || lists 2011-2026 ids ['248'] names ['Aiu, Micah P.K.']: lower [[2023, 2024]]",
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "ccabba98-24c1-437d-87fa-6cd61fc4be73": {
+   "full_name": "Cory M. Chun",
+   "seat": "lower-35",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=252&year=2026",
+   "page_name": "CHUN, Cory M.",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "won the 2026 primary (CHUN, Cory M. 2973 votes) and is on the 34th Legislature list || lists 2011-2026 ids ['252'] names ['Chun, Cory M.']: lower [[2023, 2026]]",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "35",
+     "service_start": "2022-11-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "5f5728b8-3d4f-45dd-a1c4-c669bd040ade": {
+   "full_name": "Darius K. Kila",
+   "seat": "lower-44",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=266&year=2026",
+   "page_name": "KILA, Darius K.",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "won the 2026 general ((D) KILA, Darius K. 3190 votes) and is on the 34th Legislature list || lists 2011-2026 ids ['266'] names ['Kila, Darius K.']: lower [[2023, 2026]]",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "44",
+     "service_start": "2022-11-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "aedca6b4-95c9-4fa7-b173-718decb205b4": {
+   "full_name": "Christopher L. Muraoka",
+   "seat": "lower-45",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=307&year=2026",
+   "page_name": "MURAOKA, Chris",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "won the 2026 general ((R) MURAOKA, Chris 2447 votes) and is on the 34th Legislature list || lists 2011-2026 ids ['307'] names ['Muraoka, Christopher L.']: lower [[2025, 2026]]",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "45",
+     "service_start": "2024-11-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "1f6efcdf-be32-42d5-82c9-cabd050085d1": {
+   "full_name": "Amy A. Perruso",
+   "seat": "lower-46",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=109&year=2026",
+   "page_name": "PERRUSO, Amy A.",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "won the 2026 general ((D) PERRUSO, Amy A. 4092 votes) and is on the 34th Legislature list || lists 2011-2026 ids ['109'] names ['Perruso, Amy A.']: lower [[2019, 2026]]",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "46",
+     "service_start": "2018-11-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "96b45c6f-0ac4-498c-8211-d87572d80eea": {
+   "full_name": "Sean Quinlan",
+   "seat": "lower-47",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=112&year=2026",
+   "page_name": "QUINLAN, Sean",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "won the 2026 general ((D) QUINLAN, Sean 3211 votes) and is on the 34th Legislature list || lists 2011-2026 ids ['112'] names ['Quinlan, Sean']: lower [[2017, 2026]]",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "47",
+     "service_start": "2016-11-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "0f02f669-b7ab-4d3b-9ab6-9005db22df9c": {
+   "full_name": "Lisa Kitagawa",
+   "seat": "lower-48",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=76&year=2026",
+   "page_name": "KITAGAWA, Lisa C.",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "won the 2026 primary (KITAGAWA, Lisa C. 4308 votes) and is on the 34th Legislature list || lists 2011-2026 ids ['76'] names ['Kitagawa, Lisa']: lower [[2019, 2026]]",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "48",
+     "service_start": "2018-11-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "77155ddd-5f31-4b53-b662-f16a4faa3e72": {
+   "full_name": "Shirley Ann Templo",
+   "seat": "lower-30",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=303&year=2026",
+   "page_name": "TEMPLO, Shirley Ann",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "won the 2026 general ((D) TEMPLO, Shirley Ann 2131 votes) and is on the 34th Legislature list || lists 2011-2026 ids ['303'] names ['Templo, Shirley Ann']: lower [[2025, 2026]]",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "30",
+     "service_start": "2024-11-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "6b3f7941-64e6-4ff8-a8f0-2fdffe66f584": {
+   "full_name": "Kim Coco Iwamoto",
+   "seat": "lower-25",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=301&year=2026",
+   "page_name": "IWAMOTO, Kim Coco",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "won the 2026 primary (IWAMOTO, Kim Coco 3757 votes) and is on the 34th Legislature list || lists 2011-2026 ids ['301'] names ['Iwamoto, Kim Coco']: lower [[2025, 2026]]",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "25",
+     "service_start": "2024-11-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "fba70db8-4bc3-47b5-bc70-d4c078936cda": {
+   "full_name": "Kyle T. Yamashita",
+   "seat": "lower-12",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=149&year=2026",
+   "page_name": "YAMASHITA, Kyle T.",
+   "page_ranges": {
+    "lower": [
+     [
+      2005,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "won the 2026 general ((D) YAMASHITA, Kyle T. 7065 votes) and is on the 34th Legislature list || lists 2011-2026 ids ['149'] names ['Yamashita, Kyle T.']: lower [[2011, 2026]] || Yearbooks: 2005-2006: Yamashita, Kyle D 12 | 2007-2008: Yamashita, Kyle D 12 | 2009-2010: Yamashita, Kyle D 12 | 2011-2012: Yamashita, Kyle T. D 12 | 2013-2014: Yamashita, Kyle T. D 12",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "12",
+     "service_start": "2004-11-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2005
+  },
+  "222c3689-ecac-47d8-9379-c3d329039147": {
+   "full_name": "Lauren Matsumoto",
+   "seat": "lower-38",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=90&year=2026",
+   "page_name": "CHEAPE MATSUMOTO, Lauren",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "won the 2026 primary (CHEAPE MATSUMOTO, Lauren 1289 votes) and is on the 34th Legislature list || lists 2011-2026 ids ['22', '90'] names ['Cheape, Lauren Kealohilani', 'Matsumoto, Lauren', 'Matsumoto, Lauren Kealohilani']: lower [[2013, 2026]] || Yearbooks: 2013-2014: Cheape, Lauren Kealohilani R 45",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "38",
+     "service_start": "2022-11-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "38",
+     "service_start": "2012-11-06",
+     "start_precision": "day",
+     "service_end": "2022-11-07",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "9c5c9e11-5718-4d6a-b063-d580a7b350b4": {
+   "full_name": "Andrew Takuya Garrett",
+   "seat": "lower-22",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=256&year=2026",
+   "page_name": "GARRETT, Andrew Takuya",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "won the 2026 primary (GARRETT, Andrew Takuya 4958 votes) and is on the 34th Legislature list || lists 2011-2026 ids ['256'] names ['Garrett, Andrew Takuya']: lower [[2023, 2026]]",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "22",
+     "service_start": "2022-11-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "a78d5716-4397-4a95-944d-f5e32d38f6dd": {
+   "full_name": "Nadine K. Nakamura",
+   "seat": "lower-15",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=100&year=2026",
+   "page_name": "NAKAMURA, Nadine K.",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "won the 2026 primary (NAKAMURA, Nadine K. 3476 votes) and is on the 34th Legislature list || lists 2011-2026 ids ['100'] names ['Nakamura, Nadine K.']: lower [[2017, 2026]]",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "15",
+     "service_start": "2022-11-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "15",
+     "service_start": "2016-11-09",
+     "start_precision": "day",
+     "service_end": "2022-11-07",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "3203e109-654e-43ae-a926-1ecdbfe6121a": {
+   "full_name": "M. Cov Ratcliffe",
+   "seat": "lower-28",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=311&year=2026",
+   "page_name": "RATCLIFFE, Michael (Cov)",
+   "page_ranges": {
+    "lower": [
+     [
+      2026,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "won the 2026 primary (RATCLIFFE, Michael (Cov) 732 votes) and is on the 34th Legislature list || lists 2011-2026 ids ['311'] names ['Ratcliffe, M. Cov']: lower [[2026, 2026]]",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "28",
+     "service_start": "2026-04-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2026
+  },
+  "547cc600-fa18-4f36-8864-3a1466fabb6c": {
+   "full_name": "Sue L. Keohokapu-Lee Loy",
+   "seat": "lower-2",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=298&year=2026",
+   "page_name": "KEOHOKAPU LEE LOY, Sue",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "won the 2026 general ((D) KEOHOKAPU LEE LOY, Sue 6548 votes) and is on the 34th Legislature list || lists 2011-2026 ids ['298'] names ['Keohokapu-Lee Loy, Sue L.']: lower [[2025, 2026]]",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "2",
+     "service_start": "2024-11-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "a6c915a4-1e1b-4bb7-ad25-49e04d941d43": {
+   "full_name": "Sam Satoru Kong",
+   "seat": "lower-33",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=78&year=2026",
+   "page_name": "KONG, Sam Satoru",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "won the 2026 primary (KONG, Sam Satoru 5089 votes) and is on the 34th Legislature list || lists 2011-2026 ids ['78'] names ['Kong, Sam Satoru']: lower [[2015, 2026]]",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "33",
+     "service_start": "2014-11-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "6ba300cc-69be-4d3d-9584-a4c03d50f5b1": {
+   "full_name": "Mike Lee",
+   "seat": "lower-50",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=305&year=2026",
+   "page_name": "LEE, Mike",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "won the 2026 general ((D) LEE, Mike 8355 votes) and is on the 34th Legislature list || lists 2011-2026 ids ['305'] names ['Lee, Mike']: lower [[2025, 2026]]",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "50",
+     "service_start": "2024-11-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "e7b158ad-e42f-4db7-89a3-511a5082c931": {
+   "full_name": "Jenna Takenouchi",
+   "seat": "lower-27",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=290&year=2026",
+   "page_name": "TAKENOUCHI, Jenna W.Y.C.",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "won the 2026 primary (TAKENOUCHI, Jenna W.Y.C. 5585 votes) and is on the 34th Legislature list || lists 2011-2026 ids ['290'] names ['Takenouchi, Jenna']: lower [[2023, 2026]]",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "27",
+     "service_start": "2022-11-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "84ee05d5-66a5-4845-98eb-01ccac66dd1c": {
+   "full_name": "Justin H. Woodson",
+   "seat": "lower-9",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=146&year=2026",
+   "page_name": "WOODSON, Justin H.",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "won the 2026 primary (WOODSON, Justin H. 3069 votes) and is on the 34th Legislature list || lists 2011-2026 ids ['146'] names ['Woodson, Justin H.']: lower [[2013, 2026]] || Yearbooks: 2013-2014: Woodson, Justin H. D 9",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "9",
+     "service_start": "2013-01-15",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "bd148989-091e-4def-9caa-04db1abf9357": {
+   "full_name": "Greggor Ilagan",
+   "seat": "lower-4",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=61&year=2026",
+   "page_name": "ILAGAN, Greggor",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "won the 2026 general ((D) ILAGAN, Greggor 5601 votes) and is on the 34th Legislature list || lists 2011-2026 ids ['61'] names ['Ilagan, Greggor']: lower [[2021, 2026]]",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "4",
+     "service_start": "2020-11-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "6c63d1b0-0871-499a-847d-68cbfcf6adbe": {
+   "full_name": "Trish La Chica",
+   "seat": "lower-37",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=292&year=2026",
+   "page_name": "LA CHICA, Trish",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "won the 2026 primary (LA CHICA, Trish 5043 votes) and is on the 34th Legislature list || lists 2011-2026 ids ['292'] names ['La Chica, Trish']: lower [[2023, 2026]]",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "37",
+     "service_start": "2023-02-15",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "9e10d8b8-99de-4e74-bae9-cb1f0463b2d2": {
+   "full_name": "Lisa Marten",
+   "seat": "lower-51",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=87&year=2026",
+   "page_name": "MARTEN, Lisa",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "won the 2026 primary (MARTEN, Lisa 3387 votes) and is on the 34th Legislature list || lists 2011-2026 ids ['87'] names ['Marten, Lisa']: lower [[2021, 2026]]",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "51",
+     "service_start": "2020-11-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "60a980b6-15ff-41be-9463-5b5605d17589": {
+   "full_name": "Dee Morikawa",
+   "seat": "lower-17",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=96&year=2026",
+   "page_name": "MORIKAWA, Daynette (Dee)",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "won the 2026 general ((D) MORIKAWA, Daynette (Dee) 5611 votes) and is on the 34th Legislature list || lists 2011-2026 ids ['96'] names ['Morikawa, Dee']: lower [[2011, 2026]] || Yearbooks: 2011-2012: Morikawa, Dee D 16 | 2013-2014: Morikawa, Dee D 16",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "17",
+     "service_start": "2022-11-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2011"
+   ],
+   "earliest_service": 2011
+  },
+  "55a85076-e640-4acb-9086-f741f3e46517": {
+   "full_name": "Daisy Hartsfield",
+   "seat": "lower-36",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=310&year=2026",
+   "page_name": "HARTSFIELD, Daisy Balais",
+   "page_ranges": {
+    "lower": [
+     [
+      2026,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "won the 2026 primary (HARTSFIELD, Daisy Balais 988 votes) and is on the 34th Legislature list || lists 2011-2026 ids ['310'] names ['Hartsfield, Daisy']: lower [[2026, 2026]]",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "36",
+     "service_start": "2026-01-21",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2026
+  },
+  "d0713764-a426-422d-81dd-9e46fdba7f11": {
+   "full_name": "Kanani Souza",
+   "seat": "lower-43",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=288&year=2026",
+   "page_name": "SOUZA, Kanani",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "won the 2026 general (SOUZA, Kanani 2591 votes) and is on the 34th Legislature list || lists 2011-2026 ids ['288'] names ['Souza, Kanani']: lower [[2023, 2026]]",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "43",
+     "service_start": "2022-11-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "4b55782c-dba8-46ac-b77f-2692a1c7bca1": {
+   "full_name": "David Alcos III",
+   "seat": "lower-41",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=249&year=2026",
+   "page_name": "ALCOS, David A., III",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "won the 2026 primary (ALCOS, David A., III 1217 votes) and is on the 34th Legislature list || lists 2011-2026 ids ['249'] names ['Alcos III, David']: lower [[2023, 2026]]",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "41",
+     "service_start": "2022-11-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "0f201793-d29a-41d8-8981-bc791a46efe8": {
+   "full_name": "Diamond Garcia",
+   "seat": "lower-42",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=255&year=2026",
+   "page_name": "GARCIA, Diamond",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "won the 2026 general ((R) GARCIA, Diamond 3002 votes) and is on the 34th Legislature list || lists 2011-2026 ids ['255'] names ['Garcia, Diamond']: lower [[2023, 2026]]",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "42",
+     "service_start": "2022-11-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "50d713a3-189a-4b95-9686-e8d217aca93a": {
+   "full_name": "Tina Nakada Grandinetti",
+   "seat": "lower-20",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=299&year=2026",
+   "page_name": "NAKADA GRANDINETTI, Tina",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "won the 2026 general ((D) NAKADA GRANDINETTI, Tina 6239 votes) and is on the 34th Legislature list || lists 2011-2026 ids ['299'] names ['Grandinetti, Tina Nakada']: lower [[2025, 2026]]",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "20",
+     "service_start": "2024-11-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "f8d0d623-f625-42e9-8ad1-6d30bfd7d07f": {
+   "full_name": "Nicole E. Lowen",
+   "seat": "lower-7",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=83&year=2026",
+   "page_name": "LOWEN, Nicole",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "won the 2026 primary (LOWEN, Nicole 2450 votes) and is on the 34th Legislature list || lists 2011-2026 ids ['83'] names ['Lowen, Nicole E.']: lower [[2013, 2026]] || Yearbooks: 2013-2014: Lowen, Nicole E. D 6",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "7",
+     "service_start": "2022-11-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2013"
+   ],
+   "earliest_service": 2013
+  },
+  "f951e14c-168e-42c9-a6ff-d18788a35eff": {
+   "full_name": "Mark J. Hashem",
+   "seat": "lower-19",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=55&year=2026",
+   "page_name": "HASHEM, Mark Jun",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "won the 2026 primary (HASHEM, Mark Jun 4161 votes) and is on the 34th Legislature list || lists 2011-2026 ids ['55'] names ['Hashem, Mark J.']: lower [[2011, 2026]] || Yearbooks: 2011-2012: Hashem, Mark J. D 18 | 2013-2014: Hashem, Mark J. D 18",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "19",
+     "service_start": "2022-11-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2011"
+   ],
+   "earliest_service": 2011
+  },
+  "6be0580e-77c1-450e-a273-6e16262e9f37": {
+   "full_name": "Matthias Kusch",
+   "seat": "lower-1",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=297&year=2026",
+   "page_name": "KUSCH, Matthias",
+   "page_ranges": {
+    "lower": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "won the 2026 primary (KUSCH, Matthias 3775 votes) and is on the 34th Legislature list || lists 2011-2026 ids ['297'] names ['Kusch, Matthias']: lower [[2024, 2026]]",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "1",
+     "service_start": "2024-11-27",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "1",
+     "service_start": "2024-09-12",
+     "start_precision": "day",
+     "service_end": "2024-11-05",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "c51836d8-c80c-45d1-b280-4d573c7855a4": {
+   "full_name": "Gregg Takayama",
+   "seat": "lower-34",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=130&year=2026",
+   "page_name": "TAKAYAMA, Gregg",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "won the 2026 general ((D) TAKAYAMA, Gregg 5462 votes) and is on the 34th Legislature list || lists 2011-2026 ids ['130'] names ['Takayama, Gregg']: lower [[2013, 2026]] || Yearbooks: 2013-2014: Takayama, Gregg D 34",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "34",
+     "service_start": "2013-01-16",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "eb82520d-6d14-4c25-8bf7-f3c804b3ed03": {
+   "full_name": "Kirstin Kahaloa",
+   "seat": "lower-6",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=264&year=2026",
+   "page_name": "KAHALOA, Kirstin",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "won the 2026 primary (KAHALOA, Kirstin 3368 votes) and is on the 34th Legislature list || lists 2011-2026 ids ['264'] names ['Kahaloa, Kirstin']: lower [[2023, 2026]]",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "6",
+     "service_start": "2022-11-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "d1d49b32-5e18-49ad-be8a-f83ed0bb9796": {
+   "full_name": "Joe Gedeon",
+   "seat": "lower-18",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=309&year=2026",
+   "page_name": "WATARU, James (Jamie)",
+   "page_ranges": {},
+   "page_raw": "won the 2026 general ((D) WATARU, James (Jamie) 5841 votes) and is on the 34th Legislature list",
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "d39cb33d-e229-41a8-8d4b-d55f98a1e000": {
+   "full_name": "Jackson D. Sayama",
+   "seat": "lower-21",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=120&year=2026",
+   "page_name": "TURBIN, Derek",
+   "page_ranges": {},
+   "page_raw": "won the 2026 primary (TURBIN, Derek 2638 votes) and is on the 34th Legislature list",
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "c502a335-c012-4bad-ae49-331dcac9ee70": {
+   "full_name": "Tyson K. Miyake",
+   "seat": "lower-10",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=294&year=2026",
+   "page_name": "MIYAKE, Tyson K.",
+   "page_ranges": {
+    "lower": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "won the 2026 general ((D) MIYAKE, Tyson K. 6877 votes) and is on the 34th Legislature list || lists 2011-2026 ids ['294'] names ['Miyake, Tyson K.']: lower [[2024, 2026]]",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "10",
+     "service_start": "2023-12-18",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "0f2082b3-f502-4a95-95b2-a23baceadf92": {
+   "full_name": "Elijah Pierick",
+   "seat": "lower-39",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=283&year=2026",
+   "page_name": "ROSENLEE, Corey",
+   "page_ranges": {},
+   "page_raw": "won the 2026 general ((D) ROSENLEE, Corey 4560 votes) and is on the 34th Legislature list",
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "64339380-b761-4bc8-b1f8-10838924a1d9": {
+   "full_name": "Elle Cochran",
+   "seat": "lower-14",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=253&year=2026",
+   "page_name": "KIAKONA, Pa'ele",
+   "page_ranges": {},
+   "page_raw": "won the 2026 general ((G) KIAKONA, Pa'ele 3025 votes) and is on the 34th Legislature list",
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "2af8b967-3963-4a61-b4e9-22d5cdb3b69e": {
+   "full_name": "Adrian K. Tam",
+   "seat": "lower-24",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=132&year=2026",
+   "page_name": "TAM, Adrian",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "won the 2026 primary (TAM, Adrian 3061 votes) and is on the 34th Legislature list || lists 2011-2026 ids ['132'] names ['Tam, Adrian K.']: lower [[2021, 2026]]",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "24",
+     "service_start": "2022-11-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "24",
+     "service_start": "2020-11-03",
+     "start_precision": "day",
+     "service_end": "2022-11-07",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "e63401fa-9641-4735-afcf-9d181bc98ca6": {
+   "full_name": "Jeanne Kapela",
+   "seat": "lower-5",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=71&year=2026",
+   "page_name": "KAPELA, Jeanne",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "won the 2026 general ((D) KAPELA, Jeanne 5675 votes) and is on the 34th Legislature list || lists 2011-2026 ids ['71'] names ['Kapela, Jeanne']: lower [[2021, 2026]]",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "5",
+     "service_start": "2020-11-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "71ec04bf-889c-4400-8860-cde16e70e324": {
+   "full_name": "Scot Z. Matayoshi",
+   "seat": "lower-49",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=89&year=2026",
+   "page_name": "MATAYOSHI, Scot",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "won the 2026 general ((D) MATAYOSHI, Scot 6316 votes) and is on the 34th Legislature list || lists 2011-2026 ids ['89'] names ['Matayoshi, Scot Z.']: lower [[2019, 2026]]",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "49",
+     "service_start": "2018-11-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "de100c80-d82f-4b90-a15a-0b832d4c1c34": {
+   "full_name": "Julie Reyes Oda",
+   "seat": "lower-40",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=304&year=2026",
+   "page_name": "REYES ODA, Julie",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "won the 2026 general ((R) REYES ODA, Julie 2919 votes) and is on the 34th Legislature list || lists 2011-2026 ids ['304'] names ['Reyes Oda, Julie']: lower [[2025, 2026]]",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "40",
+     "service_start": "2024-11-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "bcce79fe-627b-491f-add3-415b40f90469": {
+   "full_name": "Linda Ichiyama",
+   "seat": "lower-31",
+   "page": "https://data.capitol.hawaii.gov/legislature/memberpage.aspx?member=60&year=2026",
+   "page_name": "ICHIYAMA, Linda",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "won the 2026 general ((D) ICHIYAMA, Linda 4339 votes) and is on the 34th Legislature list || lists 2011-2026 ids ['60'] names ['Ichiyama, Linda']: lower [[2011, 2026]] || Yearbooks: 2011-2012: Ichiyama, Linda D 31 | 2013-2014: Ichiyama, Linda D 32",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "31",
+     "service_start": "2022-11-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "31",
+     "service_start": "2010-11-02",
+     "start_precision": "day",
+     "service_end": "2012-11-05",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "31",
+     "service_start": "2012-11-06",
+     "start_precision": "day",
+     "service_end": "2022-11-07",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  }
+ }
+}

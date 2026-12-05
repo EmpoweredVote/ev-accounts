@@ -23,6 +23,7 @@
  */
 import 'dotenv/config';
 import { pool } from '../src/lib/db.js';
+import { TRUSTED_BIOGUIDE_ROWS_SQL } from '../src/lib/memberIds.js';
 import { executeChanges, readOurFullRows, resolvePeople } from '../src/lib/leadershipDrift/execute.js';
 import { readAllSources } from '../src/lib/leadershipDrift/index.js';
 import { decidePeople, MAIN_SOURCES, planChanges } from '../src/lib/leadershipDrift/plan.js';
@@ -96,7 +97,7 @@ async function main() {
     const snapshot = JSON.stringify(before.map((r) => [r.id, r.politicianId, r.title, r.source]).sort());
     log(`ours before: ${before.length} current federal rows`);
     const idOf = async (bioguide: string) =>
-      (await client.query(`SELECT id FROM essentials.politicians WHERE bioguide_id = $1`, [bioguide])).rows[0].id as string;
+      (await client.query(`SELECT politician_id AS id FROM (${TRUSTED_BIOGUIDE_ROWS_SQL}) bm WHERE bm.bioguide = $1`, [bioguide])).rows[0].id as string;
     const hern = await idOf('H001082');
     const johnson = await idOf('J000299');
 

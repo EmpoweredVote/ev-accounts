@@ -32,6 +32,7 @@
 import 'dotenv/config';
 import { Pool, PoolClient } from 'pg';
 import { refreshSummaryAggForSource } from '../src/lib/campaignFinanceService.js';
+import { TRUSTED_BIOGUIDE_ROWS_SQL } from '../src/lib/memberIds.js';
 
 if (!process.env.DATABASE_URL) {
   console.error('ERROR: DATABASE_URL is not set');
@@ -89,7 +90,7 @@ async function scoreGroup(ids: string[]): Promise<PoliticianScore[]> {
         (p.party IS NOT NULL)::int +
         (p.party_short_name IS NOT NULL)::int +
         (p.slug IS NOT NULL)::int +
-        (p.bioguide_id IS NOT NULL)::int +
+        (EXISTS (SELECT 1 FROM (${TRUSTED_BIOGUIDE_ROWS_SQL}) bm WHERE bm.politician_id = p.id))::int +
         (p.external_id IS NOT NULL)::int +
         (p.external_global_id IS NOT NULL)::int +
         (p.photo_custom_url IS NOT NULL)::int +
