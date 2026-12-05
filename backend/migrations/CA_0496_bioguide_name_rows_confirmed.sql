@@ -47,7 +47,8 @@
 -- Dry run on prod 2026-12-05: INSERT 48 (list), UPDATE 48, gate OK, 12 bioguide rows still name-made, rolled back.
 --   Gate controls on tampered copies (each watched failing): one listed id changed (A000368 -> A000369) -> PRE
 --   failed naming A000369; the UPDATE made to skip A000368 -> POST failed naming A000368.
--- NOT APPLIED. Apply only on a yes from Chris Andrews: node scripts/apply-migration-file.mjs <this file>
+-- APPLIED 2026-12-05 on Chris Andrews's yes: INSERT 48, UPDATE 48. After: bioguide rows seat 541, manual 41,
+-- id_crosswalk 7, name 12.
 -- =============================================================================
 
 BEGIN;
