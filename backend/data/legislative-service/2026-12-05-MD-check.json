@@ -1,0 +1,6161 @@
+{
+ "proposal": "data/legislative-service/2026-12-05-MD-proposal.json",
+ "source": "who sits: the Maryland General Assembly member lists (mgaleg.maryland.gov/mgawebsite/Members/Index/house and /senate, the 2023-2027 term); service: each member's page (mgaleg.maryland.gov/mgawebsite/Members/Details/<code>, the \"Tenure\" paragraph, prose read sentence by sentence)",
+ "checked": 187,
+ "tally": {
+  "person ON-ROSTER": 187,
+  "span OK": 210,
+  "person INCOMPLETE": 35,
+  "span OUTSIDE": 17,
+  "span UNKNOWN": 4
+ },
+ "notes": [
+  "MD lower Jon S. Cardin: service with a gap {'lower': [[2003, 2015], [2019, 2026]]} - read by hand",
+  "MD lower Dana Stein: service with a gap {'lower': [[2002, 2003], [2007, 2026]]} - read by hand",
+  "MD David Fraser-Hidalgo: no chamber in 'Sworn in October 21, 2013'; read as lower (the sentence before)",
+  "MD Jason C. Buckel: no chamber in 'Member since 2015.'; read as lower (the sentence before)",
+  "MD lower Tiffany T. Alston: service with a gap {'lower': [[2011, 2012], [2023, 2026]]} - read by hand",
+  "MD Karen Toles: no chamber in 'Member of the Maryland General Assembly since January 12, 2022'; read as lower (the seat now)",
+  "MD lower Veronica Turner: service with a gap {'lower': [[2003, 2015], [2019, 2026]]} - read by hand",
+  "MD Jamila J. Woods: no chamber in 'Elected to the Maryland General Assembly in November 2022'; read as lower (the seat now)",
+  "MD Mark N. Fisher: no chamber in 'Representing District 27C, Calvert County, from January 14, 2015.'; read as lower (the sentence before)",
+  "MD William J. Wivell: no chamber in 'Sworn in March 16, 2015'; read as lower (the sentence before)",
+  "MD Nicholaus R. Kipke: no chamber in 'Representing District 31B, Anne Arundel County, beginning January 14, 2015.'; read as lower (the sentence before)",
+  "MD Susan K. McComas: no chamber in 'Representing District 34B, Harford County, beginning January 14, 2015.'; read as lower (the sentence before)",
+  "MD Kevin B. Hornberger: no chamber in 'Member since 2015.'; read as lower (the sentence before)",
+  "MD Steven J. Arentz: no chamber in 'Appointed November 8, 2013, and sworn in on November 19, 2013'; read as lower (the seat now)",
+  "MD Barrie S. Ciliberti: no chamber in 'Sworn in February 4, 2015'; read as lower (the sentence before)",
+  "MD lower Barrie S. Ciliberti: service with a gap {'lower': [[1995, 1999], [2015, 2026]]} - read by hand",
+  "MD Regina T. Boyce: no chamber in 'representing District 43A since January 11, 2023.'; read as lower (the sentence before)",
+  "MD April Rose: no chamber in 'Sworn in on March 16, 2015'; read as lower (the sentence before)",
+  "MD Robin L. Grammer, Jr.: no chamber in 'Member since 2015.'; read as lower (the sentence before)",
+  "MD Robert B. Long: no chamber in 'Member since 2015.'; read as lower (the sentence before)",
+  "MD Ric Metzgar: no chamber in 'Member since 2015.'; read as lower (the sentence before)",
+  "MD Lauren Arikan: no chamber in 'Representing District 7B, Harford County, since January 11, 2023.'; read as lower (the sentence before)",
+  "MD Craig J. Zucker: no chamber in 'Sworn in February 4, 2016'; read as upper (the sentence before)",
+  "MD upper C. Anthony Muse: service with a gap {'upper': [[2007, 2019], [2023, 2026]]} - read by hand",
+  "MD Stephen S. Hershey, Jr.: no chamber in 'Sworn in October 1, 2013'; read as upper (the sentence before)",
+  "MD Nancy J. King: no chamber in 'Sworn in on September 5, 2007.'; read as upper (the sentence before)",
+  "MD Bill Ferguson: office sentence not read: 'Elected President of the Maryland Senate, January 8, 2020.'",
+  "MD Justin Ready: end-of-service sentence not read: 'Resigned from the House of Delegates, February 2, 2015'"
+ ],
+ "people": {
+  "f88cd73d-1970-4da1-9bea-2142a25999a7": {
+   "full_name": "Mike McKay",
+   "seat": "upper-1",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/mckay02",
+   "page_name": "Mike McKay",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2023
+     ]
+    ],
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland Senate in 2022. Member of the Senate since January 11, 2023. Member of the Maryland House of Delegates, representing District 1C, 2015-2023.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "1",
+     "service_start": "2023-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2015"
+   ],
+   "earliest_service": 2015
+  },
+  "5127f8d8-ca40-40aa-8773-4c1abad66f41": {
+   "full_name": "Paul D. Corderman",
+   "seat": "upper-2",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/corderman02",
+   "page_name": "Paul D. Corderman",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2020
+     ]
+    ],
+    "upper": [
+     [
+      2020,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Member of the Maryland Senate since September 1, 2020. First elected to the Senate in November 2022. Member of the Maryland House of Delegates from December 20, 2017 to August 31, 2020.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "2",
+     "service_start": "2020-09-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2017"
+   ],
+   "earliest_service": 2017
+  },
+  "1f78b5e2-b192-4aae-8112-19338aaa891d": {
+   "full_name": "Karen Lewis Young",
+   "seat": "upper-3",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/young04",
+   "page_name": "Karen Lewis Young",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2023
+     ]
+    ],
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Elected to the Maryland Senate in November 2022. Member of the Senate since January 11, 2023. Member of the Maryland House of Delegates, representing District 3A, 2015-2023.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "3",
+     "service_start": "2023-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2015"
+   ],
+   "earliest_service": 2015
+  },
+  "4a5241b7-8737-4a58-adf2-c5335111d3c4": {
+   "full_name": "William G. Folden",
+   "seat": "upper-4",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/folden02",
+   "page_name": "William G. Folden",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2019
+     ]
+    ],
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Elected to the Senate in November 2022. Member of the Senate since January 11, 2023. Member of the Maryland House of Delegates, representing District 3B, 2015-2019",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "4",
+     "service_start": "2023-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2015"
+   ],
+   "earliest_service": 2015
+  },
+  "493c5d0c-1986-40d4-9fff-3a3bc3fe62e8": {
+   "full_name": "Justin Ready",
+   "seat": "upper-5",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/ready01",
+   "page_name": "Justin Ready",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2015
+     ]
+    ],
+    "upper": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland House of Delegates, 2010. Member of the House 2011-2015. Resigned from the House of Delegates, February 2, 2015. Appointed to the Senate and sworn in on February 2, 2015.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "5",
+     "service_start": "2015-02-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "5",
+     "service_start": "2011-01-12",
+     "start_precision": "day",
+     "service_end": "2015-02-02",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [
+    "lower from 2011"
+   ],
+   "earliest_service": 2011
+  },
+  "9f8d0005-c5ff-42f8-b158-cdb6e4eee872": {
+   "full_name": "Johnny Ray Salling",
+   "seat": "upper-6",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/salling01",
+   "page_name": "Johnny Ray Salling",
+   "page_ranges": {
+    "upper": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Senate in 2014. Member of the Senate since 2015.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "6",
+     "service_start": "2015-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "5927d5ab-2fd7-4454-bcc3-34e494821aac": {
+   "full_name": "J.B. Jennings",
+   "seat": "upper-7",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/jennings",
+   "page_name": "J.B. Jennings",
+   "page_ranges": {
+    "lower": [
+     [
+      2003,
+      2011
+     ]
+    ],
+    "upper": [
+     [
+      2011,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Senate in 2010. Member of the Senate since 2011. Member of the House of Delegates, 2003-2011",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "7",
+     "service_start": "2011-01-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "7",
+     "service_start": "2003-01-08",
+     "start_precision": "day",
+     "service_end": "2011-01-12",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [
+    "lower from 2003"
+   ],
+   "earliest_service": 2003
+  },
+  "2fbad601-c2da-4f99-b04f-d28ae30b80f7": {
+   "full_name": "Carl Jackson",
+   "seat": "upper-8",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/jackson04",
+   "page_name": "Carl Jackson",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2025
+     ]
+    ],
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Member of the Maryland Senate since February 5, 2025. Member of the Maryland House of Delegates 2019-2025.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "8",
+     "service_start": "2025-02-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2019"
+   ],
+   "earliest_service": 2019
+  },
+  "6da20195-1b0c-43f2-b1b3-7a3954326fe6": {
+   "full_name": "Katie Fry Hester",
+   "seat": "upper-9",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/hester01",
+   "page_name": "Katie Fry Hester",
+   "page_ranges": {
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland Senate in 2018. Member of the Senate since January 9, 2019.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "9",
+     "service_start": "2019-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "a16b94b0-dd22-40a9-af91-03295ea27986": {
+   "full_name": "Benjamin Brooks",
+   "seat": "upper-10",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/brooks02",
+   "page_name": "Benjamin Brooks",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2023
+     ]
+    ],
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Elected to the Maryland Senate in November 2022. Member of the Senate since January 11, 2023. Member of the Maryland House of Delegates, 2015-2023.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "10",
+     "service_start": "2023-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "10",
+     "service_start": "2015-01-14",
+     "start_precision": "day",
+     "service_end": "2023-01-10",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [
+    "lower from 2015"
+   ],
+   "earliest_service": 2015
+  },
+  "3089c813-f0a8-46af-9a7b-1699129037e9": {
+   "full_name": "Shelly Hettleman",
+   "seat": "upper-11",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/hettleman02",
+   "page_name": "Shelly Hettleman",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2020
+     ]
+    ],
+    "upper": [
+     [
+      2020,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Member of the Maryland Senate since February 3, 2020. Member of the Maryland House of Delegates 2015-2020.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "11",
+     "service_start": "2020-02-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "11",
+     "service_start": "2015-01-14",
+     "start_precision": "day",
+     "service_end": "2020-02-03",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [
+    "lower from 2015"
+   ],
+   "earliest_service": 2015
+  },
+  "fc23b939-0dfd-4968-ab19-fc1e7745e997": {
+   "full_name": "Clarence K. Lam",
+   "seat": "upper-12",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/lam02",
+   "page_name": "Clarence K. Lam",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2019
+     ]
+    ],
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland Senate in 2018. Member of the Senate since January 9, 2019. Member of the Maryland House of Delegates, 2015-2019.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "12",
+     "service_start": "2019-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2015"
+   ],
+   "earliest_service": 2015
+  },
+  "f0fafa0e-3dd9-4d50-bc5e-c96315f766d7": {
+   "full_name": "Guy Guzzone",
+   "seat": "upper-13",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/guzzone",
+   "page_name": "Guy Guzzone",
+   "page_ranges": {
+    "lower": [
+     [
+      2007,
+      2015
+     ]
+    ],
+    "upper": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland House of Delegates, 2006. Member of the House, 2007 - 2015. First elected to the Maryland Senate in 2014. Member of the Senate since 2015.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "13",
+     "service_start": "2015-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "13",
+     "service_start": "2007-01-10",
+     "start_precision": "day",
+     "service_end": "2015-01-14",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [
+    "lower from 2007"
+   ],
+   "earliest_service": 2007
+  },
+  "82145bc2-770a-421e-a2a1-0e79aae5b643": {
+   "full_name": "Craig J. Zucker",
+   "seat": "upper-14",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/zucker01",
+   "page_name": "Craig J. Zucker",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2016
+     ]
+    ],
+    "upper": [
+     [
+      2016,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Appointed to the Maryland Senate February 3, 2016. Sworn in February 4, 2016. Member of the Maryland House of Delegates 2011-2016.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "14",
+     "service_start": "2016-02-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "14",
+     "service_start": "2011-01-12",
+     "start_precision": "day",
+     "service_end": "2016-02-04",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [
+    "lower from 2011"
+   ],
+   "earliest_service": 2011
+  },
+  "d423151e-8477-470d-8f73-ba7d2092f714": {
+   "full_name": "Brian J. Feldman",
+   "seat": "upper-15",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/feldman",
+   "page_name": "Brian J. Feldman",
+   "page_ranges": {
+    "lower": [
+     [
+      2003,
+      2013
+     ]
+    ],
+    "upper": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Member of the Maryland Senate since September 17, 2013. Member of the Maryland House of Delegates, 2003-2013.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "15",
+     "service_start": "2013-09-17",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2003"
+   ],
+   "earliest_service": 2003
+  },
+  "c5d2cd24-170a-4f87-8fde-84216fe62806": {
+   "full_name": "Sara Love",
+   "seat": "upper-16",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/love02",
+   "page_name": "Sara Love",
+   "page_ranges": {
+    "upper": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Member of the Maryland Senate since June 13, 2024.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "16",
+     "service_start": "2024-06-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "e35d5990-55c7-42e2-94bc-27cb1c49b5f1": {
+   "full_name": "Cheryl C. Kagan",
+   "seat": "upper-17",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/kagan01",
+   "page_name": "Cheryl C. Kagan",
+   "page_ranges": {
+    "lower": [
+     [
+      1995,
+      2003
+     ]
+    ],
+    "upper": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Member of the House of Delegates January 11, 1995 to January 8, 2003, representing District 17, Montgomery County. First elected to the Maryland Senate in 2014. Member of the Senate since 2015.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "17",
+     "service_start": "2015-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "17",
+     "service_start": "1995-01-11",
+     "start_precision": "day",
+     "service_end": "2003-01-08",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [
+    "lower from 1995"
+   ],
+   "earliest_service": 1995
+  },
+  "da75c207-bb23-477e-b3c0-7c462394b570": {
+   "full_name": "Jeff Waldstreicher",
+   "seat": "upper-18",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/waldstreicher1",
+   "page_name": "Jeff Waldstreicher",
+   "page_ranges": {
+    "lower": [
+     [
+      2007,
+      2019
+     ]
+    ],
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland Senate in 2018. Member of the Senate since January 9, 2019. Member of the Maryland House of Delegates 2007-2019.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "18",
+     "service_start": "2019-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2007"
+   ],
+   "earliest_service": 2007
+  },
+  "7a2d1548-3268-4767-97a8-bb8b142d5a33": {
+   "full_name": "Benjamin F. Kramer",
+   "seat": "upper-19",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/kramer02",
+   "page_name": "Benjamin F. Kramer",
+   "page_ranges": {
+    "lower": [
+     [
+      2007,
+      2019
+     ]
+    ],
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland Senate in 2018. Member of the Senate since January 9, 2019. Member of the Maryland House of Delegates 2007-2019.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "19",
+     "service_start": "2019-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2007"
+   ],
+   "earliest_service": 2007
+  },
+  "b05ff6cb-1ea9-4904-8ecd-5d9aba5c61fc": {
+   "full_name": "William C. Smith, Jr.",
+   "seat": "upper-20",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/smith02",
+   "page_name": "William C. Smith, Jr.",
+   "page_ranges": {
+    "lower": [
+     [
+      2014,
+      2016
+     ]
+    ],
+    "upper": [
+     [
+      2016,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Member of the Maryland House of Delegates 2014-2016. Appointed to the Maryland Senate on December 13, 2016. Member of the Maryland Senate since December 21, 2016.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "20",
+     "service_start": "2016-12-21",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "20",
+     "service_start": "2015-01-14",
+     "start_precision": "day",
+     "service_end": "2016-12-20",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [
+    "lower from 2014"
+   ],
+   "earliest_service": 2014
+  },
+  "9c400214-f007-4a8d-92fe-5f5d23b3838e": {
+   "full_name": "Jim Rosapepe",
+   "seat": "upper-21",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/rosapepe",
+   "page_name": "Jim Rosapepe",
+   "page_ranges": {
+    "upper": [
+     [
+      2007,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Senate in 2006. Member of the Senate since 2007.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "21",
+     "service_start": "2007-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2007
+  },
+  "8c8b0896-dfd0-4d3c-8492-e594d93b78ca": {
+   "full_name": "Alonzo T. Washington",
+   "seat": "upper-22",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/washington02",
+   "page_name": "Alonzo T. Washington",
+   "page_ranges": {
+    "lower": [
+     [
+      2012,
+      2023
+     ]
+    ],
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Member of the Maryland House of Delegates December 19, 2012 to January 30, 2023. Member of the Maryland Senate since January 30, 2023",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "22",
+     "service_start": "2023-01-30",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "22",
+     "service_start": "2012-12-19",
+     "start_precision": "day",
+     "service_end": "2023-01-30",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [
+    "lower from 2012"
+   ],
+   "earliest_service": 2012
+  },
+  "9aef8bfb-8e0c-4f00-9898-c738abe4970c": {
+   "full_name": "Ron Watson",
+   "seat": "upper-23",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/watson04",
+   "page_name": "Ron Watson",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2021
+     ]
+    ],
+    "upper": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Member of the Senate since August 31, 2021. Member of the House of Delegates representing District 23B from January 9, 2019 to August 31, 2021.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "23",
+     "service_start": "2021-08-31",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2019"
+   ],
+   "earliest_service": 2019
+  },
+  "4a7dc8a6-2138-4472-8197-8b878034f029": {
+   "full_name": "Joanne C. Benson",
+   "seat": "upper-24",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/benson",
+   "page_name": "Joanne C. Benson",
+   "page_ranges": {
+    "lower": [
+     [
+      1991,
+      2011
+     ]
+    ],
+    "upper": [
+     [
+      2011,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Senate in 2010. Member of the Senate since 2011. Member of the Maryland House of Delegates, 1991-2011.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "24",
+     "service_start": "2011-01-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "24",
+     "service_start": "1991-01-09",
+     "start_precision": "day",
+     "service_end": "2011-01-11",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [
+    "lower from 1991"
+   ],
+   "earliest_service": 1991
+  },
+  "cf190bac-9369-4175-bd4b-8ba776697d9c": {
+   "full_name": "Nick Charles",
+   "seat": "upper-25",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/charles02",
+   "page_name": "Nick Charles",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2023
+     ]
+    ],
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Member of the Maryland Senate since December 5, 2023. Member of the Maryland House of Delegates 2019-2023.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "25",
+     "service_start": "2023-12-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "25",
+     "service_start": "2019-01-09",
+     "start_precision": "day",
+     "service_end": "2023-12-05",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [
+    "lower from 2019"
+   ],
+   "earliest_service": 2019
+  },
+  "47823046-7dea-4a4f-a11b-0c5890539891": {
+   "full_name": "C. Anthony Muse",
+   "seat": "upper-26",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/muse01",
+   "page_name": "C. Anthony Muse",
+   "page_ranges": {
+    "upper": [
+     [
+      2007,
+      2019
+     ],
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Elected to the Maryland Senate in November 2022. Member of the Senate since January 11, 2023. Member of the Senate 2007-2019.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "26",
+     "service_start": "2023-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "26",
+     "service_start": "2007-01-10",
+     "start_precision": "day",
+     "service_end": "2019-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "26",
+     "service_start": "1995-01-11",
+     "start_precision": "day",
+     "service_end": "1999-01-13",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2007
+  },
+  "8c6327bf-2eb4-4788-91f7-c5518ab5a3f1": {
+   "full_name": "Kevin M. Harris",
+   "seat": "upper-27",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/harris03",
+   "page_name": "Kevin M. Harris",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2025
+     ]
+    ],
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Member of the Maryland House of Delegates 2023-2025. Member of the Maryland Senate since December 9, 2025",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "27",
+     "service_start": "2025-12-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2023"
+   ],
+   "earliest_service": 2023
+  },
+  "4754dede-4a3b-4280-a8b1-7497530107f7": {
+   "full_name": "Arthur Ellis",
+   "seat": "upper-28",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/ellis01",
+   "page_name": "Arthur Ellis",
+   "page_ranges": {
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland Senate in 2018. Member of the Senate since January 9, 2019.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "28",
+     "service_start": "2019-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "0abc8345-1fbb-4994-b39c-c3c4f4eefc9f": {
+   "full_name": "Jack Bailey",
+   "seat": "upper-29",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/bailey01",
+   "page_name": "Jack Bailey",
+   "page_ranges": {
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland Senate in 2018. Member of the Senate since January 9, 2019.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "29",
+     "service_start": "2019-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "05c9b5b9-cb2b-4387-ab6b-350b69553fac": {
+   "full_name": "Shaneka Henson",
+   "seat": "upper-30",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/henson02",
+   "page_name": "Shaneka Henson",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2025
+     ]
+    ],
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Sworn into the Maryland Senate on January 8, 2025. Member of the Maryland House of Delegates May 16, 2019 to January 8, 2025.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "30",
+     "service_start": "2025-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "30",
+     "service_start": "2019-05-16",
+     "start_precision": "day",
+     "service_end": "2025-01-07",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [
+    "lower from 2019"
+   ],
+   "earliest_service": 2019
+  },
+  "4aa50ee7-aeed-48ae-96e7-142bd9ac731b": {
+   "full_name": "Bryan W. Simonaire",
+   "seat": "upper-31",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/simonaire",
+   "page_name": "Bryan W. Simonaire",
+   "page_ranges": {
+    "upper": [
+     [
+      2007,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Senate in 2006. Member of the Senate since 2007.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "31",
+     "service_start": "2007-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2007
+  },
+  "409ad653-a4fc-41d0-bb61-a933c5bc45c7": {
+   "full_name": "Pamela Beidle",
+   "seat": "upper-32",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/beidle01",
+   "page_name": "Pamela Beidle",
+   "page_ranges": {
+    "lower": [
+     [
+      2007,
+      2019
+     ]
+    ],
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland Senate in 2018. Member of the Senate since January 9, 2019. Member of the Maryland House of Delegates 2007-2019.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "32",
+     "service_start": "2019-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "32",
+     "service_start": "2007-01-10",
+     "start_precision": "day",
+     "service_end": "2019-01-08",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [
+    "lower from 2007"
+   ],
+   "earliest_service": 2007
+  },
+  "ff266ecf-9ea5-4282-b729-9830cc8abfa3": {
+   "full_name": "Dawn Gile",
+   "seat": "upper-33",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/gile01",
+   "page_name": "Dawn Gile",
+   "page_ranges": {
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Elected to the Maryland Senate in November 2022. Member of the Senate since January 11, 2023.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "33",
+     "service_start": "2023-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "18313901-28d8-464c-9368-2873577e9d44": {
+   "full_name": "Mary-Dulany James",
+   "seat": "upper-34",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/james01",
+   "page_name": "Mary-Dulany James",
+   "page_ranges": {
+    "lower": [
+     [
+      1999,
+      2015
+     ]
+    ],
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Elected to the Maryland Senate in November 2022. Member of the Senate since January 11, 2023. Member of the Maryland House of Delegates, 1999 to 2015 representing District 34A.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "34",
+     "service_start": "2023-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "34A",
+     "service_start": "2007-01-01",
+     "start_precision": "day",
+     "service_end": "2014-12-31",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 1999"
+   ],
+   "earliest_service": 1999
+  },
+  "e2ca1bfd-255d-417b-a9d7-424e6c10749d": {
+   "full_name": "Jason C. Gallion",
+   "seat": "upper-35",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/gallion01",
+   "page_name": "Jason C. Gallion",
+   "page_ranges": {
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland Senate in 2018. Member of the Senate since January 9, 2019.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "35",
+     "service_start": "2019-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "72287137-7faf-4570-8d9e-c6f8d162f4e0": {
+   "full_name": "Stephen S. Hershey, Jr.",
+   "seat": "upper-36",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/hershey",
+   "page_name": "Stephen S. Hershey, Jr.",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2013
+     ]
+    ],
+    "upper": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Appointed to the Maryland Senate September 18, 2013. Sworn in October 1, 2013. First elected to the Maryland Senate in 2014. First elected to the Maryland House of Delegates, 2010. Member of the House 2011-2013.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "36",
+     "service_start": "2013-10-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2011"
+   ],
+   "earliest_service": 2011
+  },
+  "34c94aa4-11b7-4594-9c3e-c506f10309f6": {
+   "full_name": "Johnny Mautz",
+   "seat": "upper-37",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/mautz02",
+   "page_name": "Johnny Mautz",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2023
+     ]
+    ],
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Elected to the Maryland Senate in November 2022. Member of the Senate since January 11, 2023. Member of the Maryland House of Delegates- 2015-2023.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "37",
+     "service_start": "2023-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2015"
+   ],
+   "earliest_service": 2015
+  },
+  "9b2fe9e6-21bf-4aee-b351-a841f3f382b9": {
+   "full_name": "Mary Beth Carozza",
+   "seat": "upper-38",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/carozza02",
+   "page_name": "Mary Beth Carozza",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2019
+     ]
+    ],
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland Senate in 2018. Member of the Senate since January 9, 2019. Member of the Maryland House of Delegates 2015-2019.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "38",
+     "service_start": "2019-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2015"
+   ],
+   "earliest_service": 2015
+  },
+  "81b8bae9-0b0f-43de-8079-c0b605e12cec": {
+   "full_name": "Nancy J. King",
+   "seat": "upper-39",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/king",
+   "page_name": "Nancy J. King",
+   "page_ranges": {
+    "upper": [
+     [
+      2007,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Member of the Senate since 2007. Sworn in on September 5, 2007.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "39",
+     "service_start": "2007-09-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2007
+  },
+  "04e1a744-acf5-4453-9172-7135b6bfce96": {
+   "full_name": "Antonio Hayes",
+   "seat": "upper-40",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/hayes02",
+   "page_name": "Antonio Hayes",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2018
+     ]
+    ],
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland Senate in 2018. Member of the Senate since January 9, 2019. Member of the Maryland House of Delegates, 2015-2018",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "40",
+     "service_start": "2019-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "40",
+     "service_start": "2015-01-14",
+     "start_precision": "day",
+     "service_end": "2019-01-08",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [
+    "lower from 2015"
+   ],
+   "earliest_service": 2015
+  },
+  "fb714c92-166f-4cc1-bb6b-19988a81cefe": {
+   "full_name": "Dalya Attar",
+   "seat": "upper-41",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/attar02",
+   "page_name": "Dalya Attar",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2025
+     ]
+    ],
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Member of the Maryland Senate since January 24, 2025. Member of the Maryland House of Delegates, 2019-2025.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "41",
+     "service_start": "2025-01-24",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "41",
+     "service_start": "2019-01-09",
+     "start_precision": "day",
+     "service_end": "2025-01-24",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [
+    "lower from 2019"
+   ],
+   "earliest_service": 2019
+  },
+  "fc06c2bb-db76-43fa-8e2e-91a4c34e57ae": {
+   "full_name": "Chris West",
+   "seat": "upper-42",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/west02",
+   "page_name": "Chris West",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2019
+     ]
+    ],
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland Senate in 2018. Member of the Senate since January 9, 2019. Member of the Maryland House of Delegates 2015-2019.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "42",
+     "service_start": "2019-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "42B",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2019-01-08",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "38404814-7be0-40e3-b044-062f98b2a5b0": {
+   "full_name": "Mary Washington",
+   "seat": "upper-43",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/washington01",
+   "page_name": "Mary Washington",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2019
+     ]
+    ],
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland Senate in 2018. Member of the Senate since January 9, 2019. Member of the House of Delegates 2011-2019.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "43",
+     "service_start": "2019-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2011"
+   ],
+   "earliest_service": 2011
+  },
+  "30f96c7e-7bf0-4270-bfbb-ee4c520a7344": {
+   "full_name": "Charles E. Sydnor, III",
+   "seat": "upper-44",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/sydnor02",
+   "page_name": "Charles E. Sydnor, III",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2020
+     ]
+    ],
+    "upper": [
+     [
+      2020,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Sworn into the Maryland Senate on January 8, 2020. Elected to the Maryland House of Delegates in 2014. Member of the House of Delegates 2015-2020.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "44",
+     "service_start": "2020-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "44B",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2019-01-08",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "54ea8c48-d8d0-43e2-83fe-2f91cac71fdd": {
+   "full_name": "Cory V. McCray",
+   "seat": "upper-45",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/mccray02",
+   "page_name": "Cory V. McCray",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2019
+     ]
+    ],
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland Senate in 2018. Member of the Senate since January 9, 2019. Member of the House of Delegates 2015-2019.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "45",
+     "service_start": "2019-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2015"
+   ],
+   "earliest_service": 2015
+  },
+  "6e3c30f5-52be-48b0-b5b4-383e5d745c57": {
+   "full_name": "Bill Ferguson",
+   "seat": "upper-46",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/ferguson",
+   "page_name": "Bill Ferguson",
+   "page_ranges": {
+    "upper": [
+     [
+      2011,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Senate in 2010. Member of the Senate since 2011. Elected President of the Maryland Senate, January 8, 2020.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "46",
+     "service_start": "2011-01-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  },
+  "9d191d69-084f-4941-bc0a-c59d336f032e": {
+   "full_name": "Malcolm Augustine",
+   "seat": "upper-47",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/augustine01",
+   "page_name": "Malcolm Augustine",
+   "page_ranges": {
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Senate in 2018. Member of the Senate since January 9, 2019.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "47",
+     "service_start": "2019-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "3817ad52-3f43-4bd3-8525-e7dcd0816153": {
+   "full_name": "Jim Hinebaugh, Jr.",
+   "seat": "lower-1A",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/hinebaugh01",
+   "page_name": "Jim Hinebaugh, Jr.",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Elected to the Maryland House of Delegates in November, 2022. Member of the House of Delegates since January 11, 2023.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "1A",
+     "service_start": "2023-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "5260bd6f-e70a-46f1-aa7d-49eaf22192cf": {
+   "full_name": "Jason C. Buckel",
+   "seat": "lower-1B",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/buckel01",
+   "page_name": "Jason C. Buckel",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland House of Delegates in 2014. Member since 2015.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "1B",
+     "service_start": "2015-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "d049cf3e-6577-4f8d-ba7e-768ac2b78d66": {
+   "full_name": "Terry L. Baker",
+   "seat": "lower-1C",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/baker04",
+   "page_name": "Terry L. Baker",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Elected to the Maryalnd House of Delegates in November 2022. Member of the House of Delegates since January 11, 2023",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "1C",
+     "service_start": "2023-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "cdf746c1-8311-416b-9ad3-2684a83b6992": {
+   "full_name": "William Valentine",
+   "seat": "lower-2A",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/valentine01",
+   "page_name": "William Valentine",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Elected to the Maryland House of Delegates in November 2022. Member of the House of Delegates since January 11, 2023.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "2A",
+     "service_start": "2023-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "df6fe96f-7795-4934-9acc-2b9f8f0aa8f7": {
+   "full_name": "William J. Wivell",
+   "seat": "lower-2A",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/wivell01",
+   "page_name": "William J. Wivell",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Appointed to the House of Delegates, March 13, 2015. Sworn in March 16, 2015. First elected to the Maryland House of Delegates in November 2018. Member of the House of Delegates since January 9, 2019.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "2A",
+     "service_start": "2015-03-16",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "18c6abb4-7b4b-4e21-a7fe-008e43d6f3e5": {
+   "full_name": "Matthew J. Schindler",
+   "seat": "lower-2B",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/schindler01",
+   "page_name": "Matthew J. Schindler",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Member of the Maryland House of Delegates since January 7, 2025.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "2B",
+     "service_start": "2025-01-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "dfb9ae21-4605-4c58-94e8-84b1eb1a30c1": {
+   "full_name": "Kris Fair",
+   "seat": "lower-3",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/fair01",
+   "page_name": "Kris Fair",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Elected to the Maryland House of Delegates in 2022. Member of the House of Delegates since January 11, 2023.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "3",
+     "service_start": "2023-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "c0abb4fa-be8d-4fbe-9b6d-6319a8ecd255": {
+   "full_name": "Kenneth Kerr",
+   "seat": "lower-3",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/kerr01",
+   "page_name": "Kenneth Kerr",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland House of Delegates in 2018. Member of the House since January 9, 2019.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "3",
+     "service_start": "2023-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "3B",
+     "service_start": "2019-01-09",
+     "start_precision": "day",
+     "service_end": "2023-01-10",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "5946ad0c-ddf5-4674-840e-6968105042cd": {
+   "full_name": "Karen Simpson",
+   "seat": "lower-3",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/simpson01",
+   "page_name": "Karen Simpson",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Elected to the Maryland House of Delegates in November 2022. Member of the House of Delegates since January 11, 2023.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "3",
+     "service_start": "2023-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "00a1eaeb-157c-42f8-a6e5-9a9d02decbe9": {
+   "full_name": "Barrie S. Ciliberti",
+   "seat": "lower-4",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/ciliberti01",
+   "page_name": "Barrie S. Ciliberti",
+   "page_ranges": {
+    "lower": [
+     [
+      1995,
+      1999
+     ],
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Member of the House of Delegates 1995 to 1999, representing District 39, Montgomery County. Appointed to the House of Delegates. Sworn in February 4, 2015. Elected to the House of Delegates in November 2018. Member of the House of Delegates since January 9, 2019.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "4",
+     "service_start": "2015-02-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "4",
+     "service_start": "1991-01-11",
+     "start_precision": "day",
+     "service_end": "1999-01-13",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 1995
+  },
+  "b389687f-817b-4fda-8770-a888029f4629": {
+   "full_name": "April Miller",
+   "seat": "lower-4",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/miller03",
+   "page_name": "April Miller",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Elected to the Maryland House of Delegates in November 2022. Member of the House of Delegates since January 11, 2023.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "4",
+     "service_start": "2023-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "ce2fc441-abd5-4d8f-9c56-114e31c4d43c": {
+   "full_name": "Jesse T. Pippy",
+   "seat": "lower-4",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/pippy01",
+   "page_name": "Jesse T. Pippy",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland House of Delegates in 2018. Member of the House since January 9, 2019.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "4",
+     "service_start": "2019-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "c12bb600-318a-4541-bcdd-8260f1ba172e": {
+   "full_name": "Christopher Eric Bouchat",
+   "seat": "lower-5",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/bouchat01",
+   "page_name": "Christopher Eric Bouchat",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Elected to the Maryland House of Delegates in November 2022. Member of the House of Delegates since January 11, 2023.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "5",
+     "service_start": "2023-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "5967c703-2583-466f-a438-c3ac182111d5": {
+   "full_name": "April Rose",
+   "seat": "lower-5",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/rose01",
+   "page_name": "April Rose",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Appointed to the Maryland House of Delegates on March 13, 2015. Sworn in on March 16, 2015. Elected to the Maryland House of Delegates in 2018. Member of the House of Delegates since January 9, 2019.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "5",
+     "service_start": "2015-03-16",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "6e5ac4b7-73fd-497d-a4e9-7d5124c3d904": {
+   "full_name": "Chris Tomlinson",
+   "seat": "lower-5",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/tomlinson01",
+   "page_name": "Chris Tomlinson",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Elected to the Maryland House of Delegates, November 2022. Member of the House of Delegates since January 11, 2023.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "5",
+     "service_start": "2023-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "0608cc7a-72ed-4d24-b966-3eee82075bf1": {
+   "full_name": "Robin L. Grammer, Jr.",
+   "seat": "lower-6",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/grammer01",
+   "page_name": "Robin L. Grammer, Jr.",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland House of Delegates in 2014. Member since 2015.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "6",
+     "service_start": "2015-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "eadb65c9-74b6-40c3-b9e7-159c5734c59f": {
+   "full_name": "Robert B. Long",
+   "seat": "lower-6",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/long01",
+   "page_name": "Robert B. Long",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland House of Delegates in 2014. Member since 2015.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "6",
+     "service_start": "2015-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "ba85b633-32cf-4617-923c-3a325f39894e": {
+   "full_name": "Ric Metzgar",
+   "seat": "lower-6",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/metzgar01",
+   "page_name": "Ric Metzgar",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland House of Delegates in 2014. Member since 2015.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "6",
+     "service_start": "2015-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "f5224e0c-0761-4ca7-a889-ed44517e2b91": {
+   "full_name": "Ryan Nawrocki",
+   "seat": "lower-7A",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/nawrocki01",
+   "page_name": "Ryan Nawrocki",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Elected to the Maryland House of Delegates, November 2022. Member of the House of Delegates since January 11, 2023.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "7A",
+     "service_start": "2023-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "0945acd2-cb51-49ad-a22f-6043d2e61520": {
+   "full_name": "Kathy Szeliga",
+   "seat": "lower-7A",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/szeliga",
+   "page_name": "Kathy Szeliga",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland House of Delegates, 2010. Member of the House since 2011.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "7A",
+     "service_start": "2023-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "7",
+     "service_start": "2011-01-12",
+     "start_precision": "day",
+     "service_end": "2023-01-10",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  },
+  "6a04e5b9-d532-4e80-bbca-6677a35620e5": {
+   "full_name": "Lauren Arikan",
+   "seat": "lower-7B",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/arikan01",
+   "page_name": "Lauren Arikan",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland House of Delegates in 2018. Member of the House since January 9, 2019, representing District 7, Baltimore and Harford Counties. Representing District 7B, Harford County, since January 11, 2023.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "7B",
+     "service_start": "2023-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "7",
+     "service_start": "2019-01-09",
+     "start_precision": "day",
+     "service_end": "2023-01-10",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "a1f58b34-76ee-43ce-b152-4843c42f4f79": {
+   "full_name": "Nick Allen",
+   "seat": "lower-8",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/allen01",
+   "page_name": "Nick Allen",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Elected to the Maryland House of Delegates, November 2022. Member of the House of Delegates since January 11, 2023.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "8",
+     "service_start": "2023-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "6d95657c-6c46-4aab-886f-f9688adc7b33": {
+   "full_name": "Harry Bhandari",
+   "seat": "lower-8",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/bhandari01",
+   "page_name": "Harry Bhandari",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland House of Delegates in 2018. Member of the House since January 9, 2019.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "8",
+     "service_start": "2019-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "5d17e3ea-9d63-4a96-8848-9e293ac05fdb": {
+   "full_name": "Kim Ross",
+   "seat": "lower-8",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/ross01",
+   "page_name": "Kim Ross",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Member of the Maryland House of Delegates since March 3, 2025.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "8",
+     "service_start": "2025-03-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "7ced90a8-39dc-447e-ba33-e3af4cd47473": {
+   "full_name": "Chao Wu",
+   "seat": "lower-9A",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/wu01",
+   "page_name": "Chao Wu",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Elected to the Maryland House of Delegates in November 2022. Member of the House of Delegates since January 11, 2023.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "9A",
+     "service_start": "2023-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "38b5030a-aa8b-4363-8b62-3ec384d22088": {
+   "full_name": "Natalie Ziegler",
+   "seat": "lower-9A",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/ziegler01",
+   "page_name": "Natalie Ziegler",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Elected to the Maryland House of Delegates in November 2022. Member of the House of Delegates since January 11, 2023.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "9A",
+     "service_start": "2023-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "a4b61b58-9006-4e58-952d-abeb2521cda0": {
+   "full_name": "Courtney Watson",
+   "seat": "lower-9B",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/watson02",
+   "page_name": "Courtney Watson",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland House of Delegates in 2018. Member of the House since January 9, 2019",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "9B",
+     "service_start": "2019-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "760cd4a7-235c-472f-a0ba-fb07098dfd57": {
+   "full_name": "Adrienne A. Jones",
+   "seat": "lower-10",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/jones",
+   "page_name": "Adrienne A. Jones",
+   "page_ranges": {
+    "lower": [
+     [
+      1997,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland House of Delegates, 1998. Member of the House since 1997: appointed October 15 and sworn in October 21, 1997.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "10",
+     "service_start": "1997-10-21",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 1997
+  },
+  "04eb4549-ad64-4ddc-ad53-8f90217f905f": {
+   "full_name": "N. Scott Phillips",
+   "seat": "lower-10",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/phillips02",
+   "page_name": "N. Scott Phillips",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Elected to the Maryland House of Delegates in November 2022. Member of the House of Delegates since January 11, 2023.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "10",
+     "service_start": "2023-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "d80816fc-da1d-48f4-95c9-467f8831933c": {
+   "full_name": "Jennifer White Holland",
+   "seat": "lower-10",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/white01",
+   "page_name": "Jennifer White Holland",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Elected to the Maryland House of Delegates in November 2022. Member of the House of Delegates since January 11, 2023.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "10",
+     "service_start": "2023-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "b5aee428-9b2e-4c87-9a5c-63d44f58e1d8": {
+   "full_name": "Cheryl E. Pasteur",
+   "seat": "lower-11A",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/pasteur01",
+   "page_name": "Cheryl E. Pasteur",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Elected to the Maryland House of Delegates in November 2022. Member of the House of Delegates since January 11, 2023.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "11A",
+     "service_start": "2023-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "631dac5c-fb86-41f5-a82d-5963164a9142": {
+   "full_name": "Jon S. Cardin",
+   "seat": "lower-11B",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/cardin01",
+   "page_name": "Jon S. Cardin",
+   "page_ranges": {
+    "lower": [
+     [
+      2003,
+      2015
+     ],
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Elected to the Maryland House of Delegates in 2018. Member of the House since January 9, 2019, representing District 11 to January 11, 2023, and representing District 11B since January 11, 2023. First elected to the Maryland House of Delegates in 2002. Member of the House 2003-2015 representing District 11.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "11B",
+     "service_start": "2023-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "11B",
+     "service_start": "2003-01-08",
+     "start_precision": "day",
+     "service_end": "2015-01-14",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "11",
+     "service_start": "2019-01-09",
+     "start_precision": "day",
+     "service_end": "2023-01-10",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2003
+  },
+  "e94337e1-4776-4058-87b4-32dfeb7732a0": {
+   "full_name": "Dana Stein",
+   "seat": "lower-11B",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/stein",
+   "page_name": "Dana Stein",
+   "page_ranges": {
+    "lower": [
+     [
+      2002,
+      2003
+     ],
+     [
+      2007,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Member of the House of Delegates June 25, 2002 to January 8, 2003. Elected to the House of Delegates, 2006. Member of the House since 2007.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "11B",
+     "service_start": "2023-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "11B",
+     "service_start": "2002-06-25",
+     "start_precision": "day",
+     "service_end": "2003-01-03",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "11",
+     "service_start": "2007-01-10",
+     "start_precision": "day",
+     "service_end": "2023-01-10",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2002
+  },
+  "fdb9f7d3-93db-4436-bd82-5d7fd853f05e": {
+   "full_name": "Jessica Feldmark",
+   "seat": "lower-12A",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/feldmark01",
+   "page_name": "Jessica Feldmark",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland House of Delegates in 2018. Member of the House since January 9, 2019.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "12A",
+     "service_start": "2023-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "12",
+     "service_start": "2019-01-09",
+     "start_precision": "day",
+     "service_end": "2023-01-10",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "f6a237a0-34ff-4a93-b05a-335ec38b6da3": {
+   "full_name": "Terri L. Hill",
+   "seat": "lower-12A",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/hill02",
+   "page_name": "Terri L. Hill",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland House of Delegates in 2014. Member of the House since 2015.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "12A",
+     "service_start": "2023-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "12",
+     "service_start": "2015-01-14",
+     "start_precision": "day",
+     "service_end": "2023-01-10",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "69cbeb94-6978-4f3f-b8b7-735f789c6d3c": {
+   "full_name": "Gary Simmons",
+   "seat": "lower-12B",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/simmons01",
+   "page_name": "Gary Simmons",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Elected to the Maryland House of Delegates in November 2022. Member of the House of Delegates since January 11, 2023.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "12B",
+     "service_start": "2023-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "589ed7af-602a-4ec9-8072-448b05446772": {
+   "full_name": "Pam Lanman Guzzone",
+   "seat": "lower-13",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/guzzone01",
+   "page_name": "Pam Lanman Guzzone",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Elected to the Maryland House of Delegates in November 2022. Member of the House of Delegates since January 11, 2023.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "13",
+     "service_start": "2023-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "c0ec0d09-db8f-49fe-b4b6-0221a59ab7ec": {
+   "full_name": "Gabriel M. Moreno",
+   "seat": "lower-13",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/moreno01",
+   "page_name": "Gabriel M. Moreno",
+   "page_ranges": {
+    "lower": [
+     [
+      2026,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Member of the Maryland House of Delegates since January 13, 2026.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "13",
+     "service_start": "2026-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2026
+  },
+  "f45e2178-2a05-4974-8af8-379662412060": {
+   "full_name": "Jen Terrasa",
+   "seat": "lower-13",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/terrasa01",
+   "page_name": "Jen Terrasa",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland House of Delegates in 2018. Member of the House since January 9, 2019.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "13",
+     "service_start": "2019-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "bfd0f15f-abb1-4d28-b1f4-e06875adce16": {
+   "full_name": "Anne R. Kaiser",
+   "seat": "lower-14",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/kaiser",
+   "page_name": "Anne R. Kaiser",
+   "page_ranges": {
+    "lower": [
+     [
+      2003,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland House of Delegates, 2002. Member of the House since 2003.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "14",
+     "service_start": "2003-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2003
+  },
+  "8abee534-5db0-4950-a2b9-d0d1e8088cc7": {
+   "full_name": "Bernice Mireku-North",
+   "seat": "lower-14",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/mireku01",
+   "page_name": "Bernice Mireku-North",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Appointed to the Maryland House of Delegates on January 6, 2023. Member of the House of Delegates since January 11, 2023.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "14",
+     "service_start": "2023-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "a11c027a-ef25-4a09-8df7-e9b7c60bea90": {
+   "full_name": "Pam Queen",
+   "seat": "lower-14",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/queen01",
+   "page_name": "Pam Queen",
+   "page_ranges": {
+    "lower": [
+     [
+      2016,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Appointed to the Maryland House of Delegates February 25, 2016. Member of the House since February 26, 2016. First elected to the House in 2018.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "14",
+     "service_start": "2016-02-26",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2016
+  },
+  "b80a680a-9f79-4d56-994b-00ce24ec7ef3": {
+   "full_name": "Linda Foley",
+   "seat": "lower-15",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/foley01",
+   "page_name": "Linda Foley",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Member of the Maryland House of Delegates since December 17, 2021. First elected to the House in November 2022.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "15",
+     "service_start": "2021-12-17",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "ab8aa19a-42c3-445e-9632-a5c7f05458ee": {
+   "full_name": "David Fraser-Hidalgo",
+   "seat": "lower-15",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/fraser01",
+   "page_name": "David Fraser-Hidalgo",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Appointed to the Maryland House of Delegates October 16, 2013. Sworn in October 21, 2013. First elected to the House in 2014.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "15",
+     "service_start": "2013-10-21",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "e00e72f9-6b53-46a7-a1e4-74ab7b91d68d": {
+   "full_name": "Lily Qi",
+   "seat": "lower-15",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/qi01",
+   "page_name": "Lily Qi",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland House of Delegates in 2018. Member of the House since January 9, 2019.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "15",
+     "service_start": "2019-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "e76d0654-b0c6-43dc-9159-e929e480d070": {
+   "full_name": "Marc Korman",
+   "seat": "lower-16",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/korman01",
+   "page_name": "Marc Korman",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the House of Delegates in 2014. Member of the House since 2015.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "16",
+     "service_start": "2015-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "4db476f3-bc84-484c-9440-666028942469": {
+   "full_name": "Sarah Wolek",
+   "seat": "lower-16",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/wolek01",
+   "page_name": "Sarah Wolek",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Member of the Maryland House of Delegates since April 3, 2023.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "16",
+     "service_start": "2023-04-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "36171e41-704b-4bf9-b300-755afe4ee06f": {
+   "full_name": "Teresa Woorman",
+   "seat": "lower-16",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/woorman01",
+   "page_name": "Teresa Woorman",
+   "page_ranges": {
+    "lower": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Member of the Maryland House of Delegates since August 12, 2024.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "16",
+     "service_start": "2024-08-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "70d58d4b-4203-4fc2-b36f-32e6231c4339": {
+   "full_name": "Julie Palakovich Carr",
+   "seat": "lower-17",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/palakovich01",
+   "page_name": "Julie Palakovich Carr",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland House of Delegates in 2018. Member of the House since January 9, 2019.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "17",
+     "service_start": "2019-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "203a0228-7a63-4a6a-b26d-fa45ba139472": {
+   "full_name": "Ryan Spiegel",
+   "seat": "lower-17",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/spiegel01",
+   "page_name": "Ryan Spiegel",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Member of the Maryland House of Delegates since July 6, 2023.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "17",
+     "service_start": "2023-07-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "458a60ba-a235-4b36-80bb-8b537375a4ff": {
+   "full_name": "Joe Vogel",
+   "seat": "lower-17",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/vogel01",
+   "page_name": "Joe Vogel",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Elected to the Maryland House of Delegates in November 2022. Member of the House of Delegates since January 11, 2023.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "17",
+     "service_start": "2023-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "bc703231-6af8-48c6-8ae6-4a93fc60b18f": {
+   "full_name": "Aaron M. Kaufman",
+   "seat": "lower-18",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/kaufman01",
+   "page_name": "Aaron M. Kaufman",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Elected to the Maryland House of Delegates in November 2022. Member of the House of Delegates since January 11, 2023.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "18",
+     "service_start": "2023-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "d1a30768-52e8-4a0d-badc-3e5f2f5792c7": {
+   "full_name": "Emily Shetty",
+   "seat": "lower-18",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/shetty01",
+   "page_name": "Emily Shetty",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland House of Delegates in 2018. Member of the House since January 9, 2019.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "18",
+     "service_start": "2019-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "c0bf0c64-6254-40a7-b810-8717977759dd": {
+   "full_name": "Jared Solomon",
+   "seat": "lower-18",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/solomon01",
+   "page_name": "Jared Solomon",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland House of Delegates in 2018. Member of the House since January 9, 2019.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "18",
+     "service_start": "2019-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "98d6a17e-59dc-4d11-a342-869603862f10": {
+   "full_name": "Charlotte Crutchfield",
+   "seat": "lower-19",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/crutchfield01",
+   "page_name": "Charlotte Crutchfield",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland House of Delegates in 2018. Member of the House since January 9, 2019.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "19",
+     "service_start": "2019-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "17c22fec-63a4-4f5d-8607-0c364ddffd71": {
+   "full_name": "Bonnie Cullison",
+   "seat": "lower-19",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/cullison",
+   "page_name": "Bonnie Cullison",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland House of Delegates, 2010. Member of the House since 2011.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "19",
+     "service_start": "2011-01-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  },
+  "ac558ee8-ecae-47b6-a25e-46307521b4af": {
+   "full_name": "Vaughn Stewart",
+   "seat": "lower-19",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/stewart01",
+   "page_name": "Vaughn Stewart",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland House of Delegates in 2018. Member of the House since January 9, 2019.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "19",
+     "service_start": "2019-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "9c5e1ac7-8a39-4c6e-8b20-0788a92f8607": {
+   "full_name": "Lorig Charkoudian",
+   "seat": "lower-20",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/charkoudian01",
+   "page_name": "Lorig Charkoudian",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland House of Delegates in 2018. Member of the House since January 9, 2019.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "20",
+     "service_start": "2019-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "96876928-53f8-4ed5-b2de-deab3a456d83": {
+   "full_name": "David Moon",
+   "seat": "lower-20",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/moon01",
+   "page_name": "David Moon",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the House of Delegates in 2014. Member of the House since 2015.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "20",
+     "service_start": "2015-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "cf68a5cd-f375-4296-8a87-1828d903baea": {
+   "full_name": "Jheanelle K. Wilkins",
+   "seat": "lower-20",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/wilkins01",
+   "page_name": "Jheanelle K. Wilkins",
+   "page_ranges": {
+    "lower": [
+     [
+      2016,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Appointed to the Maryland House of Delegates December 29, 2016. Member of the House since January 25, 2017. First elected to the Maryland House of Delegates in November 2018. Member of the House of Delegates since January 9, 2019",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "20",
+     "service_start": "2017-01-25",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2016"
+   ],
+   "earliest_service": 2016
+  },
+  "590b56b2-1473-4e86-ba96-0490e172f6ff": {
+   "full_name": "Ben Barnes",
+   "seat": "lower-21",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/barnes",
+   "page_name": "Ben Barnes",
+   "page_ranges": {
+    "lower": [
+     [
+      2007,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland House of Delegates, 2006. Member of the House since 2007.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "21",
+     "service_start": "2007-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2007
+  },
+  "251a2047-372b-480e-aa09-231f9a5edeca": {
+   "full_name": "Mary A. Lehman",
+   "seat": "lower-21",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/lehman01",
+   "page_name": "Mary A. Lehman",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland House of Delegates in 2018. Member of the House since January 9, 2019.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "21",
+     "service_start": "2019-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "00cd05cc-75de-4d9a-ab23-9f53441bc186": {
+   "full_name": "Joseline Pe\u00f1a-Melnyk",
+   "seat": "lower-21",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/pena",
+   "page_name": "Joseline A. Pe\u00f1a-Melnyk",
+   "page_ranges": {
+    "lower": [
+     [
+      2007,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland House of Delegates, 2006. Member of the House since 2007.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "21",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2007
+  },
+  "4436b432-a63f-4946-919a-f30c41f899e4": {
+   "full_name": "Anne Healey",
+   "seat": "lower-22",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/healey",
+   "page_name": "Anne Healey",
+   "page_ranges": {
+    "lower": [
+     [
+      1991,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland House of Delegates, 1990. Member of the House since 1991.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "22",
+     "service_start": "1991-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 1991
+  },
+  "d8eee978-cec3-492d-9867-9d40b2a50a9d": {
+   "full_name": "Ashanti Martinez",
+   "seat": "lower-22",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/martinez01",
+   "page_name": "Ashanti Martinez",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Member of the Maryland House of Delegates since February 24, 2023.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "22",
+     "service_start": "2023-02-24",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "5c24446e-c9d6-4dda-9703-e3c049798315": {
+   "full_name": "Nicole A. Williams",
+   "seat": "lower-22",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/williams01",
+   "page_name": "Nicole A. Williams",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Member of the House of Delegates since December 6, 2019. First elected to the House of Delegates in November 2022. Member of the House of Delegates since January 11, 2023.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "22",
+     "service_start": "2019-12-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "1da26040-98b4-4eb0-aa1f-3ec05b297a29": {
+   "full_name": "Adrian Boafo",
+   "seat": "lower-23",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/boafo01",
+   "page_name": "Adrian Boafo",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Elected to the Maryland House of Delegates in November 2022. Member of the House of Delegates since January 11, 2023.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "23",
+     "service_start": "2023-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "b8e331fa-d58e-479f-b076-8fda0b0604c5": {
+   "full_name": "Marvin E. Holmes, Jr.",
+   "seat": "lower-23",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/holmes",
+   "page_name": "Marvin E. Holmes, Jr.",
+   "page_ranges": {
+    "lower": [
+     [
+      2003,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland House of Delegates, 2002. Member of the House since 2003.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "23",
+     "service_start": "2023-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "23B",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-11",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2003
+  },
+  "9273ed81-2052-428a-b39d-849abeef270b": {
+   "full_name": "Kym Taylor",
+   "seat": "lower-23",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/taylor03",
+   "page_name": "Kym Taylor",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Elected to the Maryland House of Delegates in November 2022. Member of the House of Delegates since January 11, 2023.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "23",
+     "service_start": "2023-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "2e809682-2d95-480c-885e-d2174b811cfe": {
+   "full_name": "Tiffany T. Alston",
+   "seat": "lower-24",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/alston01",
+   "page_name": "Tiffany T. Alston",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2012
+     ],
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Elected to the Maryland House of Delegates in November 2022. Member of the House of Delegates since January 11, 2023 Member of the House of Delegates, 2011-2012.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "24",
+     "service_start": "2023-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "24",
+     "service_start": "2011-01-12",
+     "start_precision": "day",
+     "service_end": "2012-10-09",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  },
+  "8fab5ff7-603d-4ab0-a05c-a7070d187a48": {
+   "full_name": "Derrick Coley",
+   "seat": "lower-24",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/coley01",
+   "page_name": "Derrick Coley",
+   "page_ranges": {
+    "lower": [
+     [
+      2026,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Member of the Maryland House of Delegates since January 13, 2026.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "24",
+     "service_start": "2026-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2026
+  },
+  "d61a670a-7626-4464-93dc-c1e21d7b26da": {
+   "full_name": "Andrea Fletcher Harrison",
+   "seat": "lower-24",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/harrison01",
+   "page_name": "Andrea Fletcher Harrison",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland House of Delegates in 2018. Member of the House since January 9, 2019.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "24",
+     "service_start": "2019-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "338210ee-b9ab-4820-bfce-98f5354837af": {
+   "full_name": "Kent Roberson",
+   "seat": "lower-25",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/roberson01",
+   "page_name": "Kent Roberson",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Member of the Maryland House of Delegates since May 30, 2023.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "25",
+     "service_start": "2023-05-30",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "d5999df9-83b8-4870-a170-4d13f40473e2": {
+   "full_name": "Denise Roberts",
+   "seat": "lower-25",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/roberts01",
+   "page_name": "Denise Roberts",
+   "page_ranges": {
+    "lower": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Member of the Maryland House of Delegates since January 8, 2024.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "25",
+     "service_start": "2024-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "cd422f8c-913b-4280-987b-9383ead34e85": {
+   "full_name": "Karen Toles",
+   "seat": "lower-25",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/toles01",
+   "page_name": "Karen Toles",
+   "page_ranges": {
+    "lower": [
+     [
+      2022,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Member of the Maryland General Assembly since January 12, 2022. First elected to the House in November 2022.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "25",
+     "service_start": "2022-01-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2022
+  },
+  "7a76712a-38cd-41de-b260-cd0127284f16": {
+   "full_name": "Veronica Turner",
+   "seat": "lower-26",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/turner01",
+   "page_name": "Veronica Turner",
+   "page_ranges": {
+    "lower": [
+     [
+      2003,
+      2015
+     ],
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Elected to the Maryland House of Delegates in 2018. Member of the House since January 9, 2019. First elected to the Maryland House of Delegates, 2002. Member of the House 2003 to 2015.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "26",
+     "service_start": "2019-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2003"
+   ],
+   "earliest_service": 2003
+  },
+  "768ac1cf-a599-4ddb-943c-c985fafb2607": {
+   "full_name": "Kriselda Valderrama",
+   "seat": "lower-26",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/valderrama",
+   "page_name": "Kriselda Valderrama",
+   "page_ranges": {
+    "lower": [
+     [
+      2007,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland House of Delegates, 2006. Member of the House since 2007.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "26",
+     "service_start": "2007-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2007
+  },
+  "916afe40-4061-476f-9a54-b271b32778d2": {
+   "full_name": "Jamila J. Woods",
+   "seat": "lower-26",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/woods01",
+   "page_name": "Jamila J. Woods",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Elected to the Maryland General Assembly in November 2022. Member of the House of Delegates since January 11, 2023.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "26",
+     "service_start": "2023-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "0e238dbf-5b4e-4e95-8a94-e02d97a136f5": {
+   "full_name": "Darrell Odom",
+   "seat": "lower-27A",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/odom01",
+   "page_name": "Darrell Odom",
+   "page_ranges": {
+    "lower": [
+     [
+      2026,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Member of the Maryland House of Delegates since January 13, 2026.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "27A",
+     "service_start": "2026-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2026
+  },
+  "70f63959-f51d-4411-adc1-f1c429bbc397": {
+   "full_name": "Jeffrie E. Long, Jr.",
+   "seat": "lower-27B",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/long02",
+   "page_name": "Jeffrie E. Long, Jr.",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Elected to the Maryland House of Delegates in November 2022. Member of the House of Delegates since January 11, 2023.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "27B",
+     "service_start": "2023-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "71542618-59c8-4b06-a765-e3df60cca763": {
+   "full_name": "Mark N. Fisher",
+   "seat": "lower-27C",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/fisher",
+   "page_name": "Mark N. Fisher",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland House of Delegates, 2010. Member of the House January 12, 2011 to January 14, 2015, representing District 27B, Calvert County. Representing District 27C, Calvert County, from January 14, 2015.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "27C",
+     "service_start": "2015-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "27C",
+     "service_start": "2011-01-12",
+     "start_precision": "day",
+     "service_end": "2015-01-14",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  },
+  "1cc5a555-4b8a-4573-8525-9ad2c7c0bf46": {
+   "full_name": "Debra Davis",
+   "seat": "lower-28",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/davis02",
+   "page_name": "Debra Davis",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland House of Delegates in 2018. Member of the House since January 9, 2019.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "28",
+     "service_start": "2019-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "b9c61fea-fcb1-45cc-8e2c-e5b3046b7266": {
+   "full_name": "Edith J. Patterson",
+   "seat": "lower-28",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/patterson02",
+   "page_name": "Edith J. Patterson",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the House of Delegates in 2014. Member of the House since 2015.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "28",
+     "service_start": "2015-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "69870c10-cea2-43c2-8cf9-bfcaf0b82265": {
+   "full_name": "C. T. Wilson",
+   "seat": "lower-28",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/wilson",
+   "page_name": "C. T. Wilson",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland House of Delegates, 2010. Member of the House since 2011.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "28",
+     "service_start": "2011-01-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  },
+  "c4e4d811-1e14-45fe-9335-7521f1603856": {
+   "full_name": "Matthew Morgan",
+   "seat": "lower-29A",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/morgan02",
+   "page_name": "Matthew Morgan",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the House of Delegates in 2014. Member of the House since 2015.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "29A",
+     "service_start": "2015-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "898845f9-cb93-4162-b0ed-6842eacda5d6": {
+   "full_name": "Brian M. Crosby",
+   "seat": "lower-29B",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/crosby01",
+   "page_name": "Brian M. Crosby",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland House of Delegates in 2018. Member of the House since January 9, 2019.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "29B",
+     "service_start": "2019-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "7d79931f-101c-415b-a6a0-b7a919f70905": {
+   "full_name": "Todd B. Morgan",
+   "seat": "lower-29C",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/morgan03",
+   "page_name": "Todd B. Morgan",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Elected to the Maryland House of Delegates in November 2022. Member of the House of Delegates since January 11, 2023.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "29C",
+     "service_start": "2023-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "3f45bad5-b856-4d8e-b3d9-8c03623e030a": {
+   "full_name": "Dylan Behler",
+   "seat": "lower-30A",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/behler01",
+   "page_name": "Dylan Behler",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Member of the Maryland House of Delegates since February 6, 2025.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "30A",
+     "service_start": "2025-02-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "d8eabd9b-2aa8-40de-94ce-06ce6ef167cf": {
+   "full_name": "Dana Jones",
+   "seat": "lower-30A",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/jones01",
+   "page_name": "Dana Jones",
+   "page_ranges": {
+    "lower": [
+     [
+      2020,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Member of the Maryland House of Delegates since May 1, 2020. Elected to the House of Delegates in November 2022. Member of the House since January 11, 2023.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "30A",
+     "service_start": "2020-05-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2020
+  },
+  "2fe3f655-c28e-40c3-a2f9-48ea9eb8b498": {
+   "full_name": "Seth A. Howard",
+   "seat": "lower-30B",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/howard01",
+   "page_name": "Seth A. Howard",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the House of Delegates in 2014. Member of the House since 2015",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "30B",
+     "service_start": "2015-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "cfc704da-dd6c-40b0-97fa-0c5ece8d3976": {
+   "full_name": "Brian Chisholm",
+   "seat": "lower-31",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/chisholm01",
+   "page_name": "Brian Chisholm",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland House of Delegates in 2018. Member of the House since January 9, 2019.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "31",
+     "service_start": "2023-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "31B",
+     "service_start": "2019-01-09",
+     "start_precision": "day",
+     "service_end": "2023-01-10",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "0e0bdc53-b5a2-4292-aeb7-341a4c5bed08": {
+   "full_name": "Nicholaus R. Kipke",
+   "seat": "lower-31",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/kipke",
+   "page_name": "Nicholaus R. Kipke",
+   "page_ranges": {
+    "lower": [
+     [
+      2007,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland House of Delegates, 2006. Member of the House January 10, 2007 to January 14 2015, representing District 31, Anne Arundel County. Representing District 31B, Anne Arundel County, beginning January 14, 2015.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "31",
+     "service_start": "2023-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "31",
+     "service_start": "2007-01-10",
+     "start_precision": "day",
+     "service_end": "2015-01-14",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "31B",
+     "service_start": "2015-01-14",
+     "start_precision": "day",
+     "service_end": "2023-01-10",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2007
+  },
+  "13462ee2-0dd9-4f70-809f-a813c23951d4": {
+   "full_name": "LaToya Nkongolo",
+   "seat": "lower-31",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/nkongolo01",
+   "page_name": "LaToya Nkongolo",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Member of the Maryland House of Delegates since January 10, 2025.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "31",
+     "service_start": "2025-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "7d818044-a989-47e1-b6cf-d482ebad0600": {
+   "full_name": "J. Sandy Bartlett",
+   "seat": "lower-32",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/bartlett02",
+   "page_name": "J. Sandy Bartlett",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland House of Delegates in 2018. Member of the House since January 9, 2019.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "32",
+     "service_start": "2019-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "4a409af4-8568-42c3-bb72-7bb7500c96ce": {
+   "full_name": "Mark S. Chang",
+   "seat": "lower-32",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/chang01",
+   "page_name": "Mark S. Chang",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland House of Delegates in 2014. Member of the House since 2015.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "32",
+     "service_start": "2015-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "24980735-6a39-4e48-94b0-7318cac8dfde": {
+   "full_name": "Mike Rogers",
+   "seat": "lower-32",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/rogers01",
+   "page_name": "Mike Rogers",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland House of Delegates in 2018. Member of the House since January 9, 2019.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "32",
+     "service_start": "2019-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "ddfd43d3-023d-417e-9b68-af5a693e601e": {
+   "full_name": "Andrew C. Pruski",
+   "seat": "lower-33A",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/pruski01",
+   "page_name": "Andrew C. Pruski",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Elected to the Maryland House of Delegates November 2022. Member of the House of Delegates since January 11, 2023.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "33A",
+     "service_start": "2023-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "55d9d0b6-78a3-460b-97b9-87913ffc8e85": {
+   "full_name": "Stuart Michael Schmidt, Jr.",
+   "seat": "lower-33B",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/schmidt01",
+   "page_name": "Stuart Michael Schmidt, Jr.",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Elected to the Maryland House of Delegates in November 2022. Member of the House of Delegates since January 11, 2023",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "33B",
+     "service_start": "2023-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "b592e432-6411-48b3-bca3-d5596d0d81e9": {
+   "full_name": "Andre V. Johnson, Jr.",
+   "seat": "lower-34A",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/johnson02",
+   "page_name": "Andre V. Johnson, Jr.",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Elected to the Maryland House of Delegates in November 2022. Member of the House of Delegates since January 11, 2023.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "34A",
+     "service_start": "2023-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "dbb1c600-c87b-449c-bd3b-1c236287c00f": {
+   "full_name": "Steve Johnson",
+   "seat": "lower-34A",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/johnson01",
+   "page_name": "Steve Johnson",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland House of Delegates in 2018. Member of the House since January 9, 2019.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "34A",
+     "service_start": "2019-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "58d0ff82-631f-475f-889a-9a4ebb39fc07": {
+   "full_name": "Susan K. McComas",
+   "seat": "lower-34B",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/mccomas",
+   "page_name": "Susan K. McComas",
+   "page_ranges": {
+    "lower": [
+     [
+      2003,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland House of Delegates, 2002. Member of the House January 8, 2003 to January 14, 2015, representing District 35B, Harford County. Representing District 34B, Harford County, beginning January 14, 2015.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "34B",
+     "service_start": "2015-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "34B",
+     "service_start": "2003-01-08",
+     "start_precision": "day",
+     "service_end": "2015-01-14",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2003
+  },
+  "0c789b27-d50c-4822-95ff-409ecb7db08a": {
+   "full_name": "Mike Griffith",
+   "seat": "lower-35A",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/griffith02",
+   "page_name": "Mike Griffith",
+   "page_ranges": {
+    "lower": [
+     [
+      2020,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Member of the Maryland House of Delegates since January 7, 2020. First elected to the Maryland House of Delegates in November 2022. Member of the House of Delegates since January 11, 2023.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "35A",
+     "service_start": "2023-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "35B",
+     "service_start": "2020-01-07",
+     "start_precision": "day",
+     "service_end": "2023-01-10",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2020
+  },
+  "547841f2-3476-4e83-9344-0cac984d44e8": {
+   "full_name": "Teresa E. Reilly",
+   "seat": "lower-35A",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/reilly01",
+   "page_name": "Teresa E. Reilly",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland House of Delegates in 2014. Member of the House since 2015.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "35A",
+     "service_start": "2023-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "35B",
+     "service_start": "2019-01-09",
+     "start_precision": "day",
+     "service_end": "2023-01-11",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "35B",
+     "service_start": "2015-01-14",
+     "start_precision": "day",
+     "service_end": "2019-01-09",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "96a6d696-50fd-4393-a0f6-19e69dc15716": {
+   "full_name": "Kevin B. Hornberger",
+   "seat": "lower-35B",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/hornberger01",
+   "page_name": "Kevin B. Hornberger",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland House of Delegates in 2014. Member since 2015.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "35B",
+     "service_start": "2023-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "35B",
+     "service_start": "2015-01-14",
+     "start_precision": "day",
+     "service_end": "2023-01-10",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "fee8a413-a3a8-4568-ad9b-db00f94f5ac2": {
+   "full_name": "Steven J. Arentz",
+   "seat": "lower-36",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/arentz01",
+   "page_name": "Steven J. Arentz",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Appointed November 8, 2013, and sworn in on November 19, 2013",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "36",
+     "service_start": "2013-11-19",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "eca530ff-628d-417d-a3dc-b858dc7c2376": {
+   "full_name": "Jefferson L. Ghrist",
+   "seat": "lower-36",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/ghrist01",
+   "page_name": "Jefferson L. Ghrist",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the House of Delegates in 2014. Member of the House since 2015.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "36",
+     "service_start": "2015-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "8b43dd9c-26c3-48bb-ac60-d95f8a39349a": {
+   "full_name": "Jay A. Jacobs",
+   "seat": "lower-36",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/jacobs%20j",
+   "page_name": "Jay A. Jacobs",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland House of Delegates, 2010. Member of the House since 2011.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "36",
+     "service_start": "2011-01-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  },
+  "a1c2b55c-df7d-487c-ad90-7f7e2c2e6951": {
+   "full_name": "Sheree Sample-Hughes",
+   "seat": "lower-37A",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/sample01",
+   "page_name": "Sheree Sample-Hughes",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the House of Delegates in 2014. Member of the House since 2015.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "37A",
+     "service_start": "2015-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "1eada938-f28c-46b9-bd21-df241656cd2b": {
+   "full_name": "Christopher T. Adams",
+   "seat": "lower-37B",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/adams01",
+   "page_name": "Christopher T. Adams",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland House of Delegates in 2014. Member of the House since January 14, 2015.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "37B",
+     "service_start": "2015-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "fb1fe811-b340-42d3-88ee-97b5364117cd": {
+   "full_name": "Thomas S. Hutchinson",
+   "seat": "lower-37B",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/hutchinson01",
+   "page_name": "Thomas S. Hutchinson",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Elected to the Maryland House of Delegates in November 2022. Member of the House of Delegates since January 11, 2023.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "37B",
+     "service_start": "2023-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "d17104a7-8a35-4bcd-8879-76ceb997df6a": {
+   "full_name": "H. Kevin Anderson",
+   "seat": "lower-38A",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/anderson01",
+   "page_name": "H. Kevin Anderson",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Member of the Maryland House of Delegates since December 9, 2025.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "38A",
+     "service_start": "2025-12-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "bc7ee014-a452-4eaf-81e9-2f4c55d3eaea": {
+   "full_name": "Barry Beauchamp",
+   "seat": "lower-38B",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/beauchamp01",
+   "page_name": "Barry Beauchamp",
+   "page_ranges": {
+    "lower": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Member of the Maryland House of Delegates since September 10, 2024.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "38B",
+     "service_start": "2024-09-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "1ff2bb96-0e55-4893-8a4c-b675dfbb79f6": {
+   "full_name": "Wayne A. Hartman",
+   "seat": "lower-38C",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/hartman01",
+   "page_name": "Wayne A. Hartman",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland House of Delegates in 2018. Member of the House since January 9, 2019.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "38C",
+     "service_start": "2019-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "e1b53b61-d4f7-4d10-bdb3-2a8dcfb12820": {
+   "full_name": "Gabriel Acevero",
+   "seat": "lower-39",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/acevero01",
+   "page_name": "Gabriel Acevero",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland House of Delegates in 2018. Member of the House since January 9, 2019.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "39",
+     "service_start": "2019-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "2fa68ca4-00b5-4518-a692-d12447d7fec3": {
+   "full_name": "Lesley J. Lopez",
+   "seat": "lower-39",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/lopez01",
+   "page_name": "Lesley J. Lopez",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland House of Delegates in 2018. Member of the House since January 9, 2019.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "39",
+     "service_start": "2019-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "b7e2aa8f-a301-4004-81e9-d1f857c81075": {
+   "full_name": "Greg Wims",
+   "seat": "lower-39",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/wims01",
+   "page_name": "Greg Wims",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Member of the Maryland House of Delegates since May 2, 2023.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "39",
+     "service_start": "2023-05-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "62bed8b6-beb2-4c41-b234-dc6427bfc9c0": {
+   "full_name": "Marlon Amprey",
+   "seat": "lower-40",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/amprey01",
+   "page_name": "Marlon Amprey",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Member of the Maryland House of Delegates since January 13, 2021. First elected to the Maryland House of Delegates in November 2022. Member of the House of Delegates since January 11, 2023.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "40",
+     "service_start": "2021-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "94855fb3-0e08-45ac-8c67-ba668ef67c4b": {
+   "full_name": "Frank M. Conaway, Jr.",
+   "seat": "lower-40",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/conaway",
+   "page_name": "Frank M. Conaway, Jr.",
+   "page_ranges": {
+    "lower": [
+     [
+      2007,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland House of Delegates, 2006. Member of the House since 2007.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "40",
+     "service_start": "2007-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2007
+  },
+  "7217c1b4-6fae-447d-9566-f2513319fa94": {
+   "full_name": "Melissa Wells",
+   "seat": "lower-40",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/wells02",
+   "page_name": "Melissa Wells",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland House of Delegates in 2018. Member of the House since January 9, 2019.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "40",
+     "service_start": "2019-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "36eecaff-4677-441a-b36e-a323e87d9158": {
+   "full_name": "Samuel I. Rosenberg",
+   "seat": "lower-41",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/rosenberg",
+   "page_name": "Samuel I. Rosenberg",
+   "page_ranges": {
+    "lower": [
+     [
+      1983,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland House of Delegates, 1982. Member of the House since 1983.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "41",
+     "service_start": "1983-01-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 1983
+  },
+  "7e1dfb66-1eff-4c8d-b3fe-d39f990b99c4": {
+   "full_name": "Malcolm P. Ruff",
+   "seat": "lower-41",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/ruff01",
+   "page_name": "Malcolm P. Ruff",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Member of the Maryland House of Delegates since July 6, 2023.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "41",
+     "service_start": "2023-07-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "012af8f7-693a-4ddc-b0bc-953dae8d2bc2": {
+   "full_name": "Sean A. Stinnett",
+   "seat": "lower-41",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/stinnett01",
+   "page_name": "Sean A. Stinnett",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Member of the Maryland House of Delegates since March 3, 2025",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "41",
+     "service_start": "2025-03-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "bb180c23-b965-4bba-a2b9-73febd484d21": {
+   "full_name": "Michele Guyton",
+   "seat": "lower-42B",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/guyton01",
+   "page_name": "Michele Guyton",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland House of Delegates in 2018. Member of the House since January 9, 2019.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "42B",
+     "service_start": "2019-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "656a8bc9-348e-4ffc-819c-2f4611b3ddc8": {
+   "full_name": "Joshua J. Stonko",
+   "seat": "lower-42C",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/stonko01",
+   "page_name": "Joshua J. Stonko",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Elected to the Maryland House of Delegates in November 2022. Member of the House of Delegates since January 11, 2023.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "42C",
+     "service_start": "2023-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "027a2610-1160-4525-a5c1-469fe85d46e1": {
+   "full_name": "Regina T. Boyce",
+   "seat": "lower-43A",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/boyce01",
+   "page_name": "Regina T. Boyce",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland House of Delegates in 2018. Member of the House since January 9, 2019, representing District 43; representing District 43A since January 11, 2023.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "43A",
+     "service_start": "2023-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "43",
+     "service_start": "2019-01-09",
+     "start_precision": "day",
+     "service_end": "2023-01-10",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "03a161cf-1da8-4c34-9c08-d91bbf958987": {
+   "full_name": "Elizabeth Embry",
+   "seat": "lower-43A",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/embry01",
+   "page_name": "Elizabeth Embry",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Elected to the Maryland House of Delegates in November 2022. Member of the House of Delegates since January 11, 2023.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "43A",
+     "service_start": "2023-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "c017b328-4469-45c4-aa8a-7b9035c77e22": {
+   "full_name": "Catherine M. Forbes",
+   "seat": "lower-43B",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/forbes01",
+   "page_name": "Catherine M. Forbes",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Member of the House of Delegates since October 29, 2019, representing District 42A. First elected to the House in 2022, representing District 43B.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "43B",
+     "service_start": "2023-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "42A",
+     "service_start": "2019-10-29",
+     "start_precision": "day",
+     "service_end": "2023-01-10",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "22610d7f-eaca-4802-b486-0e48544e6e7d": {
+   "full_name": "Eric Ebersole",
+   "seat": "lower-44A",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/ebersole01",
+   "page_name": "Eric Ebersole",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland House of Delegates in 2014. Member of the House since 2015.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "44A",
+     "service_start": "2023-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "12",
+     "service_start": "2015-01-14",
+     "start_precision": "day",
+     "service_end": "2023-01-10",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "fcfa1844-032e-4dba-9ae0-c52b82447fa8": {
+   "full_name": "Aletheia McCaskill",
+   "seat": "lower-44B",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/mccaskill01",
+   "page_name": "Aletheia McCaskill",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Elected to the Maryland House of Delegates in November 2022. Member of the House of Delegates since January 11, 2023.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "44B",
+     "service_start": "2023-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "df1a05a1-2a70-4e40-a0c6-5b3f81632c7e": {
+   "full_name": "Sheila Ruth",
+   "seat": "lower-44B",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/ruth01",
+   "page_name": "Sheila Ruth",
+   "page_ranges": {
+    "lower": [
+     [
+      2020,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Member of the Maryland House of Delegates since January 31, 2020. First elected to the Maryland House of Delegates in November 2022. Member of the House of Delegates since January 11, 2023.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "44B",
+     "service_start": "2020-01-31",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2020
+  },
+  "01aaf4ba-c8ec-4a50-bd56-8d181d35e903": {
+   "full_name": "Jackie Addison",
+   "seat": "lower-45",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/addison01",
+   "page_name": "Jackie Addison",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Elected to the Maryland House of Delegates in November 2022. Member of the House of Delegates since January 11, 2023.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "45",
+     "service_start": "2023-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "848ac881-004b-436a-9a17-dfacbd33de5a": {
+   "full_name": "Stephanie Smith",
+   "seat": "lower-45",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/smith03",
+   "page_name": "Stephanie Smith",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland House of Delegates in 2018 Member of the House since January 9, 2019.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "45",
+     "service_start": "2019-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "92075c9b-6c7e-4763-981f-5a42a8afddf5": {
+   "full_name": "Caylin Young",
+   "seat": "lower-45",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/young05",
+   "page_name": "Caylin Young",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Elected to the Maryland House of Delegates in November 2022. Member of the House of Delegates since January 11, 2023.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "45",
+     "service_start": "2023-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "ad1aaa25-0ef6-4c88-9d78-d75aec7398c7": {
+   "full_name": "Luke Clippinger",
+   "seat": "lower-46",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/clippinger",
+   "page_name": "Luke Clippinger",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland House of Delegates, 2010. Member of the House since 2011.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "46",
+     "service_start": "2011-01-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  },
+  "bec4b395-bb4b-4740-ac1c-8e89f12608a2": {
+   "full_name": "Mark Edelson",
+   "seat": "lower-46",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/edelson01",
+   "page_name": "Mark Edelson",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Elected to the Maryland House of Delegates in November 2022. Member of the House since January 11, 2023.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "46",
+     "service_start": "2023-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "9285f590-79b5-48de-a1c0-a022629e6ebb": {
+   "full_name": "Robbyn Lewis",
+   "seat": "lower-46",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/lewis01",
+   "page_name": "Robbyn Lewis",
+   "page_ranges": {
+    "lower": [
+     [
+      2016,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Appointed to the Maryland House of Delegates, December 29, 2016. Member of the House since January 10, 2017. First elected to the Maryland House of Delegates in November 2018. Member of the House of Delegates since January 9, 2019.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "46",
+     "service_start": "2017-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2016"
+   ],
+   "earliest_service": 2016
+  },
+  "192e8ffb-e576-41f1-915a-dbc0c30d4769": {
+   "full_name": "Diana M. Fennell",
+   "seat": "lower-47A",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/fennell01",
+   "page_name": "Diana M. Fennell",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland House of Delegates in 2014. Member of the House since 2015.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "47A",
+     "service_start": "2015-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "69bf6043-4546-4804-ae04-311cff54a986": {
+   "full_name": "Julian Ivey",
+   "seat": "lower-47A",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/ivey01",
+   "page_name": "Julian Ivey",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland House of Delegates in 2018. Member of the House since January 9, 2019.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "47A",
+     "service_start": "2019-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "a92085b6-642a-4cf6-a73e-c985a6fd09fa": {
+   "full_name": "Deni Taveras",
+   "seat": "lower-47B",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/taveras01",
+   "page_name": "Deni Taveras",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Elected to the Maryland House of Delegates in November 2022. Member of the House of Delegates since Januaey 11, 2023.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "47B",
+     "service_start": "2023-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "2853f276-716f-48ec-a410-7bf54e543c1d": {
+   "full_name": "Alexander M. Harlan",
+   "seat": "lower-42A",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/harlan01",
+   "page_name": "Alexander M. Harlan",
+   "page_ranges": {
+    "lower": [
+     [
+      2026,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Member of the Maryland House of Delegates since August 3, 2026.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "42A",
+     "service_start": "2026-08-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2026
+  }
+ }
+}

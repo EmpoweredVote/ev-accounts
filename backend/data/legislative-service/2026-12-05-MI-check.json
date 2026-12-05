@@ -1,0 +1,5830 @@
+{
+ "proposal": "data/legislative-service/2026-12-05-MI-proposal.json",
+ "source": "the Michigan Legislature member lists by session (www.legislature.mi.gov/Legislature/Legislators?session=Y-Y+1, Legislative Service Bureau, 1989-1990 to the current session; the current session list, unstarred cards, for who sits now)",
+ "checked": 148,
+ "tally": {
+  "person ON-ROSTER": 148,
+  "span OK": 162,
+  "person INCOMPLETE": 33,
+  "span UNKNOWN": 53
+ },
+ "notes": [
+  "MI lower 102 Curtis VanderWall: service with a gap {'lower': [[2017, 2018], [2023, 2026]], 'upper': [[2019, 2022]]} - read by hand",
+  "MI lower 106 Cameron Cavitt: joined by name to 2023-2024 lower card 'Cam Cavitt'",
+  "MI lower 108 David Prestin: joined by name to 2023-2024 lower card 'Dave Prestin'",
+  "MI lower 57 Thomas Kuhn: joined by name to 2023-2024 lower card 'Tom Kuhn'",
+  "MI lower 93 Tim Kelly: service with a gap {'lower': [[2013, 2018], [2025, 2026]]} - read by hand",
+  "MI lower 93 Tim Kelly: years served with a break {'lower': [[2013, 2018], [2025, 2026]]} ['2013-2014 House 94 Tim Kelly', '2015-2016 House 94 Tim Kelly', '2017-2018 House 94 Tim Kelly', '2025-2026 House 93 Tim Kelly'] - a returning member or a namesake; read by hand",
+  "MI lower 95 Bill Schuette: 1995-1996 upper card(s) ['Bill Schuette'] not joined - a namesake: the Manual 2025-2026 p. 279 says Bill G. Schuette was born July 1995, \"House of Representatives, Elected November 2022 and 2024\" (the 1995-2002 senator is his father)",
+  "MI lower 95 Bill Schuette: 1997-1998 upper card(s) ['Bill Schuette'] not joined - a namesake: the Manual 2025-2026 p. 279 says Bill G. Schuette was born July 1995, \"House of Representatives, Elected November 2022 and 2024\" (the 1995-2002 senator is his father)",
+  "MI lower 95 Bill Schuette: 1999-2000 upper card(s) ['Bill Schuette'] not joined - a namesake: the Manual 2025-2026 p. 279 says Bill G. Schuette was born July 1995, \"House of Representatives, Elected November 2022 and 2024\" (the 1995-2002 senator is his father)",
+  "MI lower 95 Bill Schuette: 2001-2002 upper card(s) ['Bill Schuette'] not joined - a namesake: the Manual 2025-2026 p. 279 says Bill G. Schuette was born July 1995, \"House of Representatives, Elected November 2022 and 2024\" (the 1995-2002 senator is his father)",
+  "MI lower 97 Matt Bierlein: joined by name to 2023-2024 lower card 'Matthew Bierlein'",
+  "MI upper 10 Paul Wojno: years served with a break {'lower': [[1997, 2002]], 'upper': [[2019, 2026]]} ['1997-1998 House 28 Paul Wojno', '1999-2000 House * Paul Wojno', '2001-2002 House 28 Paul Wojno', '2019-2020 Senate 9 Paul Wojno', '2021-2022 Senate 9 Paul Wojno', '2023-2024 Senate 10 Paul Wojno', '2025-2026 Senate 10 Paul Wojno'] - a returning member or a namesake; read by hand",
+  "MI upper 15 Jeff Irwin: years served with a break {'lower': [[2011, 2016]], 'upper': [[2019, 2026]]} ['2011-2012 House 53 Jeff Irwin', '2013-2014 House 53 Jeff Irwin', '2015-2016 House 53 Jeff Irwin', '2019-2020 Senate 18 Jeff Irwin', '2021-2022 Senate 18 Jeff Irwin', '2023-2024 Senate 15 Jeff Irwin', '2025-2026 Senate 15 Jeff Irwin'] - a returning member or a namesake; read by hand",
+  "MI upper 19 Sean McCann: years served with a break {'lower': [[2011, 2014]], 'upper': [[2019, 2026]]} ['2011-2012 House 60 Sean McCann', '2013-2014 House 60 Sean McCann', '2019-2020 Senate 20 Sean McCann', '2021-2022 Senate 20 Sean McCann', '2023-2024 Senate 19 Sean McCann', '2025-2026 Senate 19 Sean McCann'] - a returning member or a namesake; read by hand",
+  "MI upper 20 Aric Nesbitt: years served with a break {'lower': [[2011, 2016]], 'upper': [[2019, 2026]]} ['2011-2012 House 80 Aric Nesbitt', '2013-2014 House 66 Aric Nesbitt', '2015-2016 House 66 Aric Nesbitt', '2019-2020 Senate 26 Aric Nesbitt', '2021-2022 Senate 26 Aric Nesbitt', '2023-2024 Senate 20 Aric Nesbitt', '2025-2026 Senate 20 Aric Nesbitt'] - a returning member or a namesake; read by hand",
+  "MI upper 24 Ruth A. Johnson: years served with a break {'lower': [[1999, 2004]], 'upper': [[2019, 2026]]} ['1999-2000 House * Ruth Johnson', '2001-2002 House 46 Ruth Johnson', '2003-2004 House 46 Ruth Johnson', '2019-2020 Senate 14 Ruth Johnson', '2021-2022 Senate 14 Ruth Johnson', '2023-2024 Senate 24 Ruth A. Johnson', '2025-2026 Senate 24 Ruth A. Johnson'] - a returning member or a namesake; read by hand",
+  "MI upper 26 Kevin Daley: years served with a break {'lower': [[2009, 2014]], 'upper': [[2019, 2026]]} ['2009-2010 House 82 Kevin Daley', '2011-2012 House 82 Kevin Daley', '2013-2014 House 82 Kevin Daley', '2019-2020 Senate 31 Kevin Daley', '2021-2022 Senate 31 Kevin Daley', '2023-2024 Senate 26 Kevin Daley', '2025-2026 Senate 26 Kevin Daley'] - a returning member or a namesake; read by hand",
+  "MI upper 27 John Cherry: 1989-1990 upper card(s) ['John D. Cherry Jr.'] not joined - a namesake: the Manual 2025-2026 p. 155 says John Cherry was born May 1985, \"House of Representatives, Elected November 2018 and 2020; State Senate, Elected November 2022\" (the 1989-2002 senator is John D. Cherry Jr.)",
+  "MI upper 27 John Cherry: 1991-1992 upper card(s) ['John D. Cherry, Jr.'] not joined - a namesake: the Manual 2025-2026 p. 155 says John Cherry was born May 1985, \"House of Representatives, Elected November 2018 and 2020; State Senate, Elected November 2022\" (the 1989-2002 senator is John D. Cherry Jr.)",
+  "MI upper 27 John Cherry: 1993-1994 upper card(s) ['John D. Cherry, Jr.'] not joined - a namesake: the Manual 2025-2026 p. 155 says John Cherry was born May 1985, \"House of Representatives, Elected November 2018 and 2020; State Senate, Elected November 2022\" (the 1989-2002 senator is John D. Cherry Jr.)",
+  "MI upper 27 John Cherry: 1995-1996 upper card(s) ['John Cherry Jr.'] not joined - a namesake: the Manual 2025-2026 p. 155 says John Cherry was born May 1985, \"House of Representatives, Elected November 2018 and 2020; State Senate, Elected November 2022\" (the 1989-2002 senator is John D. Cherry Jr.)",
+  "MI upper 27 John Cherry: 1997-1998 upper card(s) ['John Cherry Jr.'] not joined - a namesake: the Manual 2025-2026 p. 155 says John Cherry was born May 1985, \"House of Representatives, Elected November 2018 and 2020; State Senate, Elected November 2022\" (the 1989-2002 senator is John D. Cherry Jr.)",
+  "MI upper 27 John Cherry: 1999-2000 upper card(s) ['John Cherry Jr.'] not joined - a namesake: the Manual 2025-2026 p. 155 says John Cherry was born May 1985, \"House of Representatives, Elected November 2018 and 2020; State Senate, Elected November 2022\" (the 1989-2002 senator is John D. Cherry Jr.)",
+  "MI upper 27 John Cherry: 2001-2002 upper card(s) ['John Cherry Jr.'] not joined - a namesake: the Manual 2025-2026 p. 155 says John Cherry was born May 1985, \"House of Representatives, Elected November 2018 and 2020; State Senate, Elected November 2022\" (the 1989-2002 senator is John D. Cherry Jr.)",
+  "MI upper 28 Sam Singh: joined by name to 2013-2014 lower card 'Samir Singh'",
+  "MI upper 28 Sam Singh: joined by name to 2017-2018 lower card 'Samir Singh'",
+  "MI upper 28 Sam Singh: years served with a break {'lower': [[2013, 2018]], 'upper': [[2023, 2026]]} ['2013-2014 House 69 Samir Singh', '2015-2016 House 69 Sam Singh', '2017-2018 House 69 Samir Singh', '2023-2024 Senate 28 Sam Singh', '2025-2026 Senate 28 Sam Singh'] - a returning member or a namesake; read by hand",
+  "MI upper 32 Jon C. Bumstead: years served with a break {'lower': [[2011, 2016]], 'upper': [[2019, 2026]]} ['2011-2012 House 100 Jon Bumstead', '2013-2014 House 100 Jon Bumstead', '2015-2016 House 100 Jon Bumstead', '2019-2020 Senate 34 Jon Bumstead', '2021-2022 Senate 34 Jon Bumstead', '2023-2024 Senate 32 Jon C. Bumstead', '2025-2026 Senate 32 Jon C. Bumstead'] - a returning member or a namesake; read by hand",
+  "MI upper 33 Rick Outman: years served with a break {'lower': [[2011, 2016]], 'upper': [[2019, 2026]]} ['2011-2012 House 70 Rick Outman', '2013-2014 House 70 Rick Outman', '2015-2016 House 70 Rick Outman', '2019-2020 Senate 33 Rick Outman', '2021-2022 Senate 33 Rick Outman', '2023-2024 Senate 33 Rick Outman', '2025-2026 Senate 33 Rick Outman'] - a returning member or a namesake; read by hand",
+  "MI upper 38 Edward W. McBroom: joined by name to 2011-2012 lower card 'Ed McBroom'",
+  "MI upper 38 Edward W. McBroom: joined by name to 2013-2014 lower card 'Ed McBroom'",
+  "MI upper 38 Edward W. McBroom: joined by name to 2015-2016 lower card 'Ed McBroom'",
+  "MI upper 38 Edward W. McBroom: joined by name to 2019-2020 upper card 'Ed McBroom'",
+  "MI upper 38 Edward W. McBroom: joined by name to 2021-2022 upper card 'Ed McBroom'",
+  "MI upper 38 Edward W. McBroom: years served with a break {'lower': [[2011, 2016]], 'upper': [[2019, 2026]]} ['2011-2012 House 108 Ed McBroom', '2013-2014 House 108 Ed McBroom', '2015-2016 House 108 Ed McBroom', '2019-2020 Senate 38 Ed McBroom', '2021-2022 Senate 38 Ed McBroom', '2023-2024 Senate 38 Edward W. McBroom', '2025-2026 Senate 38 Edward W. McBroom'] - a returning member or a namesake; read by hand",
+  "MI upper 9 Michael Webber: years served with a break {'lower': [[2015, 2020]], 'upper': [[2023, 2026]]} ['2015-2016 House 45 Michael Webber', '2017-2018 House 45 Michael Webber', '2019-2020 House 45 Michael Webber', '2023-2024 Senate 9 Michael Webber', '2025-2026 Senate 9 Michael Webber'] - a returning member or a namesake; read by hand"
+ ],
+ "people": {
+  "e67dbe35-ecd4-4672-923b-289f9b8783d9": {
+   "full_name": "Chedrick Greene",
+   "seat": "upper-35",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Chedrick Greene",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2025-2026 Senate 35 Chedrick Greene"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "35",
+     "service_start": "2026-05-21",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "upper from 2025"
+   ],
+   "earliest_service": 2025
+  },
+  "732a5a3e-4571-45cf-9c6b-8e0bb5a9ecc9": {
+   "full_name": "Jim Runestad",
+   "seat": "upper-23",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Jim Runestad",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2018
+     ]
+    ],
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2015-2016 House 44 Jim Runestad",
+    "2017-2018 House 44 Jim Runestad",
+    "2019-2020 Senate 15 Jim Runestad",
+    "2021-2022 Senate 15 Jim Runestad",
+    "2023-2024 Senate 23 Jim Runestad",
+    "2025-2026 Senate 23 Jim Runestad"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "23",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2015",
+    "upper from 2019"
+   ],
+   "earliest_service": 2015
+  },
+  "be36fee6-f81b-4e61-953c-0e89f9718bb4": {
+   "full_name": "Joseph N. Bellino Jr.",
+   "seat": "upper-16",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Joseph N. Bellino Jr.",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2022
+     ]
+    ],
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2017-2018 House 17 Joseph Bellino",
+    "2019-2020 House 17 Joseph Bellino Jr.",
+    "2021-2022 House 17 Joseph Bellino Jr.",
+    "2023-2024 Senate 16 Joseph N. Bellino Jr.",
+    "2025-2026 Senate 16 Joseph N. Bellino Jr."
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "16",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "17",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "4aaae9d8-5f9c-4cc7-a72c-2d80c6254e32": {
+   "full_name": "Erika Geiss",
+   "seat": "upper-1",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Erika Geiss",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2018
+     ]
+    ],
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2015-2016 House 12 Erika Geiss",
+    "2017-2018 House 12 Erika Geiss",
+    "2019-2020 Senate 6 Erika Geiss",
+    "2021-2022 Senate 6 Erika Geiss",
+    "2023-2024 Senate 1 Erika Geiss",
+    "2025-2026 Senate 1 Erika Geiss"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "1",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2015",
+    "upper from 2019"
+   ],
+   "earliest_service": 2015
+  },
+  "3aa4dba3-51f6-4e54-b329-777472d34d4c": {
+   "full_name": "Ruth A. Johnson",
+   "seat": "upper-24",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Ruth A. Johnson",
+   "page_ranges": {
+    "lower": [
+     [
+      1999,
+      2004
+     ]
+    ],
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "1999-2000 House * Ruth Johnson",
+    "2001-2002 House 46 Ruth Johnson",
+    "2003-2004 House 46 Ruth Johnson",
+    "2019-2020 Senate 14 Ruth Johnson",
+    "2021-2022 Senate 14 Ruth Johnson",
+    "2023-2024 Senate 24 Ruth A. Johnson",
+    "2025-2026 Senate 24 Ruth A. Johnson"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "24",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "14",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [
+    "lower from 1999"
+   ],
+   "earliest_service": 1999
+  },
+  "374b46e8-fd31-481c-b086-0588770f6466": {
+   "full_name": "Sylvia A. Santana",
+   "seat": "upper-2",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Sylvia A. Santana",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2018
+     ]
+    ],
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2017-2018 House 9 Sylvia Santana",
+    "2019-2020 Senate 3 Sylvia Santana",
+    "2021-2022 Senate 3 Sylvia Santana",
+    "2023-2024 Senate 2 Sylvia A. Santana",
+    "2025-2026 Senate 2 Sylvia A. Santana"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "2",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2017",
+    "upper from 2019"
+   ],
+   "earliest_service": 2017
+  },
+  "e2ebfe4d-f326-453b-9725-ead8244839cb": {
+   "full_name": "Dan Lauwers",
+   "seat": "upper-25",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Dan Lauwers",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2018
+     ]
+    ],
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2013-2014 House 81 Dan Lauwers",
+    "2015-2016 House 81 Dan Lauwers",
+    "2017-2018 House 81 Dan Lauwers",
+    "2019-2020 Senate 25 Dan Lauwers",
+    "2021-2022 Senate 25 Dan Lauwers",
+    "2023-2024 Senate 25 Dan Lauwers",
+    "2025-2026 Senate 25 Dan Lauwers"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "25",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "81",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2018-12-31",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "1a9aea1b-b22e-444c-b71b-2edfbaadc62a": {
+   "full_name": "Stephanie Chang",
+   "seat": "upper-3",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Stephanie Chang",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2018
+     ]
+    ],
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2015-2016 House 6 Stephanie Chang",
+    "2017-2018 House 6 Stephanie Chang",
+    "2019-2020 Senate 1 Stephanie Chang",
+    "2021-2022 Senate 1 Stephanie Chang",
+    "2023-2024 Senate 3 Stephanie Chang",
+    "2025-2026 Senate 3 Stephanie Chang"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "3",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2015",
+    "upper from 2019"
+   ],
+   "earliest_service": 2015
+  },
+  "673bb91b-34fc-4ac8-8224-f83860bbbd77": {
+   "full_name": "Kevin Daley",
+   "seat": "upper-26",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Kevin Daley",
+   "page_ranges": {
+    "lower": [
+     [
+      2009,
+      2014
+     ]
+    ],
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2009-2010 House 82 Kevin Daley",
+    "2011-2012 House 82 Kevin Daley",
+    "2013-2014 House 82 Kevin Daley",
+    "2019-2020 Senate 31 Kevin Daley",
+    "2021-2022 Senate 31 Kevin Daley",
+    "2023-2024 Senate 26 Kevin Daley",
+    "2025-2026 Senate 26 Kevin Daley"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "26",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2009",
+    "upper from 2019"
+   ],
+   "earliest_service": 2009
+  },
+  "eda2337e-010a-4271-8898-91566d2c52ae": {
+   "full_name": "Darrin Camilleri",
+   "seat": "upper-4",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Darrin Camilleri",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2022
+     ]
+    ],
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2017-2018 House 23 Darrin Camilleri",
+    "2019-2020 House 23 Darrin Camilleri",
+    "2021-2022 House 23 Darrin Camilleri",
+    "2023-2024 Senate 4 Darrin Camilleri",
+    "2025-2026 Senate 4 Darrin Camilleri"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "4",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "23",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "9f12fc5f-4827-443d-95da-80c66ca11ebf": {
+   "full_name": "John Cherry",
+   "seat": "upper-27",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "John Cherry",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2022
+     ]
+    ],
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2019-2020 House 49 John Cherry",
+    "2021-2022 House 49 John Cherry",
+    "2023-2024 Senate 27 John Cherry",
+    "2025-2026 Senate 27 John Cherry"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "27",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "49",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "d0e04fa1-05ee-49e8-a0c6-0d6f77789735": {
+   "full_name": "Dayna Polehanki",
+   "seat": "upper-5",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Dayna Polehanki",
+   "page_ranges": {
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2019-2020 Senate 7 Dayna Polehanki",
+    "2021-2022 Senate 7 Dayna Polehanki",
+    "2023-2024 Senate 5 Dayna Polehanki",
+    "2025-2026 Senate 5 Dayna Polehanki"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "5",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "7",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2022-12-31",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "75af1cd9-5037-4ce6-b03a-9ba068f40afd": {
+   "full_name": "Sam Singh",
+   "seat": "upper-28",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Sam Singh",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2018
+     ]
+    ],
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2013-2014 House 69 Samir Singh",
+    "2015-2016 House 69 Sam Singh",
+    "2017-2018 House 69 Samir Singh",
+    "2023-2024 Senate 28 Sam Singh",
+    "2025-2026 Senate 28 Sam Singh"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "28",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "69",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2018-12-31",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "aec7ae44-e7a3-4e02-9d94-e7ba5a562b32": {
+   "full_name": "Mary Cavanagh",
+   "seat": "upper-6",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Mary Cavanagh",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2022
+     ]
+    ],
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2021-2022 House 10 Mary Cavanagh",
+    "2023-2024 Senate 6 Mary Cavanagh",
+    "2025-2026 Senate 6 Mary Cavanagh"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "6",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "10",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "9d538855-3510-40ab-a48f-328d9c9bdba4": {
+   "full_name": "Winnie Brinks",
+   "seat": "upper-29",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Winnie Brinks",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2018
+     ]
+    ],
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2013-2014 House 76 Winnie Brinks",
+    "2015-2016 House 76 Winnie Brinks",
+    "2017-2018 House 76 Winnie Brinks",
+    "2019-2020 Senate 29 Winnie Brinks",
+    "2021-2022 Senate 29 Winnie Brinks",
+    "2023-2024 Senate 29 Winnie Brinks",
+    "2025-2026 Senate 29 Winnie Brinks"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "29",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "76",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2018-12-31",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "bcda2b48-b064-42b5-a843-f6152b1f6456": {
+   "full_name": "Jeremy Moss",
+   "seat": "upper-7",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Jeremy Moss",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2018
+     ]
+    ],
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2015-2016 House 35 Jeremy Moss",
+    "2017-2018 House 35 Jeremy Moss",
+    "2019-2020 Senate 11 Jeremy Moss",
+    "2021-2022 Senate 11 Jeremy Moss",
+    "2023-2024 Senate 7 Jeremy Moss",
+    "2025-2026 Senate 7 Jeremy Moss"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "7",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2015",
+    "upper from 2019"
+   ],
+   "earliest_service": 2015
+  },
+  "3bdf2b9e-7512-4cc6-93f5-252078fae92c": {
+   "full_name": "Mallory McMorrow",
+   "seat": "upper-8",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Mallory McMorrow",
+   "page_ranges": {
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2019-2020 Senate 13 Mallory McMorrow",
+    "2021-2022 Senate 13 Mallory McMorrow",
+    "2023-2024 Senate 8 Mallory McMorrow",
+    "2025-2026 Senate 8 Mallory McMorrow"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "8",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "13",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "448abed5-8af3-4542-abe6-de8970883328": {
+   "full_name": "Michael Webber",
+   "seat": "upper-9",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Michael Webber",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2020
+     ]
+    ],
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2015-2016 House 45 Michael Webber",
+    "2017-2018 House 45 Michael Webber",
+    "2019-2020 House 45 Michael Webber",
+    "2023-2024 Senate 9 Michael Webber",
+    "2025-2026 Senate 9 Michael Webber"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "9",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2015"
+   ],
+   "earliest_service": 2015
+  },
+  "cd3fb5b4-bc71-42cf-ae59-232692882a82": {
+   "full_name": "Jonathan Lindsey",
+   "seat": "upper-17",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Jonathan Lindsey",
+   "page_ranges": {
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2023-2024 Senate 17 Jonathan Lindsey",
+    "2025-2026 Senate 17 Jonathan Lindsey"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "17",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "78590658-b6fb-4e96-9bd5-e341c634b2e0": {
+   "full_name": "Sean McCann",
+   "seat": "upper-19",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Sean McCann",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2014
+     ]
+    ],
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2011-2012 House 60 Sean McCann",
+    "2013-2014 House 60 Sean McCann",
+    "2019-2020 Senate 20 Sean McCann",
+    "2021-2022 Senate 20 Sean McCann",
+    "2023-2024 Senate 19 Sean McCann",
+    "2025-2026 Senate 19 Sean McCann"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "19",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2011",
+    "upper from 2019"
+   ],
+   "earliest_service": 2011
+  },
+  "868b57f4-dbfd-4405-be3a-460d721c2a68": {
+   "full_name": "Aric Nesbitt",
+   "seat": "upper-20",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Aric Nesbitt",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2016
+     ]
+    ],
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2011-2012 House 80 Aric Nesbitt",
+    "2013-2014 House 66 Aric Nesbitt",
+    "2015-2016 House 66 Aric Nesbitt",
+    "2019-2020 Senate 26 Aric Nesbitt",
+    "2021-2022 Senate 26 Aric Nesbitt",
+    "2023-2024 Senate 20 Aric Nesbitt",
+    "2025-2026 Senate 20 Aric Nesbitt"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "20",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2011",
+    "upper from 2019"
+   ],
+   "earliest_service": 2011
+  },
+  "d9736edf-11cc-4e09-8f84-41353ccff05d": {
+   "full_name": "Sarah Anthony",
+   "seat": "upper-21",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Sarah Anthony",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2022
+     ]
+    ],
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2017-2018 House 68 Sarah Anthony",
+    "2019-2020 House 68 Sarah Anthony",
+    "2021-2022 House 68 Sarah Anthony",
+    "2023-2024 Senate 21 Sarah Anthony",
+    "2025-2026 Senate 21 Sarah Anthony"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "21",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "68",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "22e06b6c-20a7-4289-ad07-984968ae34fe": {
+   "full_name": "Lana Theis",
+   "seat": "upper-22",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Lana Theis",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2018
+     ]
+    ],
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2015-2016 House 42 Lana Theis",
+    "2017-2018 House 42 Lana Theis",
+    "2019-2020 Senate 22 Lana Theis",
+    "2021-2022 Senate 22 Lana Theis",
+    "2023-2024 Senate 22 Lana Theis",
+    "2025-2026 Senate 22 Lana Theis"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "22",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "42",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2018-12-31",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "44808453-d7f5-48d9-abb9-6ce42ec7d1ed": {
+   "full_name": "Roger Hauck",
+   "seat": "upper-34",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Roger Hauck",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2022
+     ]
+    ],
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2017-2018 House 99 Roger Hauck",
+    "2019-2020 House 99 Roger Hauck",
+    "2021-2022 House 99 Roger Hauck",
+    "2023-2024 Senate 34 Roger Hauck",
+    "2025-2026 Senate 34 Roger Hauck"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "34",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "99",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "e118ad3d-4541-4710-bf50-f643f07f7921": {
+   "full_name": "Rick Outman",
+   "seat": "upper-33",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Rick Outman",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2016
+     ]
+    ],
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2011-2012 House 70 Rick Outman",
+    "2013-2014 House 70 Rick Outman",
+    "2015-2016 House 70 Rick Outman",
+    "2019-2020 Senate 33 Rick Outman",
+    "2021-2022 Senate 33 Rick Outman",
+    "2023-2024 Senate 33 Rick Outman",
+    "2025-2026 Senate 33 Rick Outman"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "33",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "70",
+     "service_start": "2011-01-01",
+     "start_precision": "day",
+     "service_end": "2016-12-31",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  },
+  "8cbcbae5-10d4-4d09-98fb-c321b5a98074": {
+   "full_name": "Paul Wojno",
+   "seat": "upper-10",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Paul Wojno",
+   "page_ranges": {
+    "lower": [
+     [
+      1997,
+      2002
+     ]
+    ],
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "1997-1998 House 28 Paul Wojno",
+    "1999-2000 House * Paul Wojno",
+    "2001-2002 House 28 Paul Wojno",
+    "2019-2020 Senate 9 Paul Wojno",
+    "2021-2022 Senate 9 Paul Wojno",
+    "2023-2024 Senate 10 Paul Wojno",
+    "2025-2026 Senate 10 Paul Wojno"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "10",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "9",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [
+    "lower from 1997"
+   ],
+   "earliest_service": 1997
+  },
+  "8a85a630-0c68-498e-8e8f-631451fb59b1": {
+   "full_name": "Roger Victory",
+   "seat": "upper-31",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Roger Victory",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2018
+     ]
+    ],
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2013-2014 House 88 Roger Victory",
+    "2015-2016 House 88 Roger Victory",
+    "2017-2018 House 88 Roger Victory",
+    "2019-2020 Senate 30 Roger Victory",
+    "2021-2022 Senate 30 Roger Victory",
+    "2023-2024 Senate 31 Roger Victory",
+    "2025-2026 Senate 31 Roger Victory"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "31",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2013",
+    "upper from 2019"
+   ],
+   "earliest_service": 2013
+  },
+  "cf6f5937-81d9-4962-af3a-b8c00518f677": {
+   "full_name": "Kevin Hertel",
+   "seat": "upper-12",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Kevin Hertel",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2022
+     ]
+    ],
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2017-2018 House 18 Kevin Hertel",
+    "2019-2020 House 18 Kevin Hertel",
+    "2021-2022 House 18 Kevin Hertel",
+    "2023-2024 Senate 12 Kevin Hertel",
+    "2025-2026 Senate 12 Kevin Hertel"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "12",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "18",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "263a3e60-33d9-40c8-8e2c-af8189584f31": {
+   "full_name": "Thomas A. Albert",
+   "seat": "upper-18",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Thomas A. Albert",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2022
+     ]
+    ],
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2017-2018 House 86 Thomas Albert",
+    "2019-2020 House 86 Thomas Albert",
+    "2021-2022 House 86 Thomas Albert",
+    "2023-2024 Senate 18 Thomas A. Albert",
+    "2025-2026 Senate 18 Thomas A. Albert"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "18",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "86",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "eb205f75-40bb-4026-bd2f-6dbd6e7fb1e0": {
+   "full_name": "Rosemary Bayer",
+   "seat": "upper-13",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Rosemary Bayer",
+   "page_ranges": {
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2019-2020 Senate 12 Rosemary Bayer",
+    "2021-2022 Senate 12 Rosemary Bayer",
+    "2023-2024 Senate 13 Rosemary Bayer",
+    "2025-2026 Senate 13 Rosemary Bayer"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "13",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "12",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "01b896ff-57bb-42df-b137-0301d7abf063": {
+   "full_name": "Mark E. Huizenga",
+   "seat": "upper-30",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Mark E. Huizenga",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2022
+     ]
+    ],
+    "upper": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2019-2020 House 74 Mark Huizenga",
+    "2021-2022 Senate 28 Mark Huizenga",
+    "2021-2022 House * Mark Huizenga",
+    "2023-2024 Senate 30 Mark E. Huizenga",
+    "2025-2026 Senate 30 Mark E. Huizenga"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "30",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "74",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2021-11-10",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    },
+    {
+     "chamber": "upper",
+     "district": "28",
+     "service_start": "2021-11-10",
+     "start_precision": "day",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "c210b8b7-1154-4b90-b9e5-cef2b70ec240": {
+   "full_name": "Jon C. Bumstead",
+   "seat": "upper-32",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Jon C. Bumstead",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2016
+     ]
+    ],
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2011-2012 House 100 Jon Bumstead",
+    "2013-2014 House 100 Jon Bumstead",
+    "2015-2016 House 100 Jon Bumstead",
+    "2019-2020 Senate 34 Jon Bumstead",
+    "2021-2022 Senate 34 Jon Bumstead",
+    "2023-2024 Senate 32 Jon C. Bumstead",
+    "2025-2026 Senate 32 Jon C. Bumstead"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "32",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2011",
+    "upper from 2019"
+   ],
+   "earliest_service": 2011
+  },
+  "d5663ee3-8182-4bba-89dd-ae57444ee7cc": {
+   "full_name": "Veronica Klinefelt",
+   "seat": "upper-11",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Veronica Klinefelt",
+   "page_ranges": {
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2023-2024 Senate 11 Veronica Klinefelt",
+    "2025-2026 Senate 11 Veronica Klinefelt"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "11",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "cde89f88-ac6f-429e-bc7d-e353de9bbeb5": {
+   "full_name": "Michele Hoitenga",
+   "seat": "upper-36",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Michele Hoitenga",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2022
+     ]
+    ],
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2017-2018 House 102 Michele Hoitenga",
+    "2019-2020 House 102 Michele Hoitenga",
+    "2021-2022 House 102 Michele Hoitenga",
+    "2023-2024 Senate 36 Michele Hoitenga",
+    "2025-2026 Senate 36 Michele Hoitenga"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "36",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2017"
+   ],
+   "earliest_service": 2017
+  },
+  "04b6a538-a78d-4e1a-b735-031e425ce81f": {
+   "full_name": "Sue Shink",
+   "seat": "upper-14",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Sue Shink",
+   "page_ranges": {
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2023-2024 Senate 14 Sue Shink",
+    "2025-2026 Senate 14 Sue Shink"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "14",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "462fbada-42af-4bf0-8562-cb618e8752d1": {
+   "full_name": "John Damoose",
+   "seat": "upper-37",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "John Damoose",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2022
+     ]
+    ],
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2021-2022 House 107 John Damoose",
+    "2023-2024 Senate 37 John Damoose",
+    "2025-2026 Senate 37 John Damoose"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "37",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "107",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "98fad2ca-67b6-444a-a9ee-21150f8c7441": {
+   "full_name": "Jeff Irwin",
+   "seat": "upper-15",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Jeff Irwin",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2016
+     ]
+    ],
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2011-2012 House 53 Jeff Irwin",
+    "2013-2014 House 53 Jeff Irwin",
+    "2015-2016 House 53 Jeff Irwin",
+    "2019-2020 Senate 18 Jeff Irwin",
+    "2021-2022 Senate 18 Jeff Irwin",
+    "2023-2024 Senate 15 Jeff Irwin",
+    "2025-2026 Senate 15 Jeff Irwin"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "15",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2011",
+    "upper from 2019"
+   ],
+   "earliest_service": 2011
+  },
+  "dfa7be6f-c195-4744-b044-25171abeb1fb": {
+   "full_name": "Edward W. McBroom",
+   "seat": "upper-38",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Edward W. McBroom",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2016
+     ]
+    ],
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2011-2012 House 108 Ed McBroom",
+    "2013-2014 House 108 Ed McBroom",
+    "2015-2016 House 108 Ed McBroom",
+    "2019-2020 Senate 38 Ed McBroom",
+    "2021-2022 Senate 38 Ed McBroom",
+    "2023-2024 Senate 38 Edward W. McBroom",
+    "2025-2026 Senate 38 Edward W. McBroom"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "38",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "108",
+     "service_start": "2011-01-01",
+     "start_precision": "day",
+     "service_end": "2016-12-31",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  },
+  "b4cfa0d6-7b42-4ab2-bf54-a7b29c2b6ce0": {
+   "full_name": "Ranjeev Puri",
+   "seat": "lower-24",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Ranjeev Puri",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2021-2022 House 21 Ranjeev Puri",
+    "2023-2024 House 24 Ranjeev Puri",
+    "2025-2026 House 24 Ranjeev Puri"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "24",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "21",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "b8caf237-f5cc-46ef-8aa0-5e0dd216fb41": {
+   "full_name": "Jimmie Wilson",
+   "seat": "lower-32",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Jimmie Wilson",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2023-2024 House 32 Jimmie Wilson Jr.",
+    "2025-2026 House 32 Jimmie Wilson"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "32",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "60a1cd0b-9c8b-4c64-beec-4c759732937a": {
+   "full_name": "Greg VanWoerkom",
+   "seat": "lower-88",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Greg VanWoerkom",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2019-2020 House 91 Greg VanWoerkom",
+    "2021-2022 House 91 Greg VanWoerkom",
+    "2023-2024 House 88 Greg VanWoerkom",
+    "2025-2026 House 88 Greg VanWoerkom"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "88",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "91",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2022-12-31",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "9becca59-8374-426b-94d9-26e43ea4ed45": {
+   "full_name": "Jasper Martus",
+   "seat": "lower-69",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Jasper Martus",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2023-2024 House 69 Jasper Martus",
+    "2025-2026 House 69 Jasper Martus"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "69",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "d82902f9-7f42-4267-9106-6c27c7f16400": {
+   "full_name": "Tullio Liberati",
+   "seat": "lower-2",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Tullio Liberati",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2021-2022 House 13 Tullio Liberati",
+    "2023-2024 House 2 Tullio Liberati",
+    "2025-2026 House 2 Tullio Liberati"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "2",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "13",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2022-12-31",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "687ef2ea-aecc-4140-8374-28d855a4cef1": {
+   "full_name": "William Bruck",
+   "seat": "lower-30",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "William Bruck",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2023-2024 House 30 William Bruck",
+    "2025-2026 House 30 William Bruck"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "30",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "5643823e-eaf1-4501-85a8-045c1dcbb013": {
+   "full_name": "Josh Schriver",
+   "seat": "lower-66",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Josh Schriver",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2023-2024 House 66 Josh Schriver",
+    "2025-2026 House 66 Josh Schriver"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "66",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "1504618a-aec4-499c-a200-5ab371c04b90": {
+   "full_name": "Erin Byrnes",
+   "seat": "lower-15",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Erin Byrnes",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2023-2024 House 15 Erin Byrnes",
+    "2025-2026 House 15 Erin Byrnes"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "15",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "e4a2328c-875a-467f-856c-1b7404cc1f6b": {
+   "full_name": "Stephanie Young",
+   "seat": "lower-16",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Stephanie Young",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2021-2022 House 8 Stephanie Young",
+    "2023-2024 House 16 Stephanie A. Young",
+    "2025-2026 House 16 Stephanie Young"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "16",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "8",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "ac927a07-e1b5-44af-8b41-bc148ae3232a": {
+   "full_name": "Laurie Pohutsky",
+   "seat": "lower-17",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Laurie Pohutsky",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2019-2020 House 19 Laurie Pohutsky",
+    "2021-2022 House 19 Laurie Pohutsky",
+    "2023-2024 House 17 Laurie Pohutsky",
+    "2025-2026 House 17 Laurie Pohutsky"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "17",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "19",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "e136cc8e-2866-4d10-b94d-c56d345da2cc": {
+   "full_name": "Jason Hoskins",
+   "seat": "lower-18",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Jason Hoskins",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2023-2024 House 18 Jason Hoskins",
+    "2025-2026 House 18 Jason Hoskins"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "18",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "f54d43d3-ac9d-4563-a13c-8723f11918ef": {
+   "full_name": "Samantha Steckloff",
+   "seat": "lower-19",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Samantha Steckloff",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2021-2022 House 37 Samantha Steckloff",
+    "2023-2024 House 19 Samantha Steckloff",
+    "2025-2026 House 19 Samantha Steckloff"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "19",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "37",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2022-12-31",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "596fb0ff-0904-4f95-978d-c2b00ec7e640": {
+   "full_name": "John Fitzgerald",
+   "seat": "lower-83",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "John Fitzgerald",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2023-2024 House 83 John Fitzgerald",
+    "2025-2026 House 83 John Fitzgerald"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "83",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "cad636cf-aaaa-4802-84d8-ef1e0e1e92e9": {
+   "full_name": "Gregory Markkanen",
+   "seat": "lower-110",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Gregory Markkanen",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2019-2020 House 110 Gregory Markkanen",
+    "2021-2022 House 110 Gregory Markkanen",
+    "2023-2024 House 110 Gregory Markkanen",
+    "2025-2026 House 110 Gregory Markkanen"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "110",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "27de0fdf-0563-4b96-8cfc-a8191ec946c8": {
+   "full_name": "Kelly Breen",
+   "seat": "lower-21",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Kelly Breen",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2021-2022 House 38 Kelly Breen",
+    "2023-2024 House 21 Kelly Breen",
+    "2025-2026 House 21 Kelly Breen"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "21",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "38",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "4fb912dc-b35c-42da-888a-f3e58cdbf97c": {
+   "full_name": "Jason Morgan",
+   "seat": "lower-23",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Jason Morgan",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2023-2024 House 23 Jason Morgan",
+    "2025-2026 House 23 Jason Morgan"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "23",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "d07d4647-e349-47b5-b751-0d6cc5a0e906": {
+   "full_name": "Rylee Linting",
+   "seat": "lower-27",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Rylee Linting",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2025-2026 House 27 Rylee Linting"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "27",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "124f362a-fc5f-4125-8d38-c12d2c2792f4": {
+   "full_name": "Jamie Thompson",
+   "seat": "lower-28",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Jamie Thompson",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2023-2024 House 28 Jamie Thompson",
+    "2025-2026 House 28 Jamie Thompson"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "28",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "ce3c8481-f5d1-4be7-b50a-5d111b515190": {
+   "full_name": "James DeSana",
+   "seat": "lower-29",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "James DeSana",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2023-2024 House 29 James DeSana",
+    "2025-2026 House 29 James DeSana"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "29",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "1bc51f76-9feb-4c23-9ee9-1293420c94f0": {
+   "full_name": "Morgan Foreman",
+   "seat": "lower-33",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Morgan Foreman",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2025-2026 House 33 Morgan Foreman"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "33",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "480ea00a-4cc4-4a4a-8117-607f7136c25e": {
+   "full_name": "Jennifer Wortz",
+   "seat": "lower-35",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Jennifer Wortz",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2025-2026 House 35 Jennifer Wortz"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "35",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "eb5bada0-58ea-4eaf-90f4-af16bee160f3": {
+   "full_name": "Steve Carra",
+   "seat": "lower-36",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Steve Carra",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2021-2022 House 59 Steve Carra",
+    "2023-2024 House 36 Steve Carra",
+    "2025-2026 House 36 Steve Carra"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "36",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "59",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2022-12-31",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "6f053ba4-3bcb-4742-92d0-f17094cfaf56": {
+   "full_name": "Joey Andrews",
+   "seat": "lower-38",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Joey Andrews",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2023-2024 House 38 Joey Andrews",
+    "2025-2026 House 38 Joey Andrews"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "38",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "598ae6bf-4b73-4106-bbf4-7323afa18ffa": {
+   "full_name": "Matt Longjohn",
+   "seat": "lower-40",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Matt Longjohn",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2025-2026 House 40 Matt Longjohn"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "40",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "0444c4ff-1fde-4be2-92d4-81f843ab8499": {
+   "full_name": "Matt Hall",
+   "seat": "lower-42",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Matt Hall",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2019-2020 House 63 Matt Hall",
+    "2021-2022 House 63 Matt Hall",
+    "2023-2024 House 42 Matt Hall",
+    "2025-2026 House 42 Matt Hall"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "42",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "63",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "47ceb291-6814-4358-be80-5415b076e993": {
+   "full_name": "Rachelle Smit",
+   "seat": "lower-43",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Rachelle Smit",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2023-2024 House 43 Rachelle Smit",
+    "2025-2026 House 43 Rachelle Smit"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "43",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "c22330c3-2a0a-4f1f-9fdf-53247c58a931": {
+   "full_name": "Steve Frisbie",
+   "seat": "lower-44",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Steve Frisbie",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2025-2026 House 44 Steve Frisbie"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "44",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "05fd6504-497c-4fb7-add2-b1d64bb1f733": {
+   "full_name": "Kathy Schmaltz",
+   "seat": "lower-46",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Kathy Schmaltz",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2023-2024 House 46 Kathy Schmaltz",
+    "2025-2026 House 46 Kathy Schmaltz"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "46",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "d7dda604-87e2-4613-8d13-3bf2c9f0e6fb": {
+   "full_name": "Cameron Cavitt",
+   "seat": "lower-106",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Cameron Cavitt",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2023-2024 House 106 Cam Cavitt",
+    "2025-2026 House 106 Cameron Cavitt"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "106",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "e1d81fad-f818-4b90-bb6d-1481175d5546": {
+   "full_name": "David Prestin",
+   "seat": "lower-108",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "David Prestin",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2023-2024 House 108 Dave Prestin",
+    "2025-2026 House 108 David Prestin"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "108",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "de537ca7-56a1-4cb3-a601-71de5f4e9929": {
+   "full_name": "Natalie Price",
+   "seat": "lower-6",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Natalie Price",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2023-2024 House 5 Natalie Price",
+    "2025-2026 House 6 Natalie Price"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "6",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "5",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": "2024-12-31",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "c681f4ce-5c7a-4684-8c9f-d0c5825e0f1d": {
+   "full_name": "Emily Dievendorf",
+   "seat": "lower-77",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Emily Dievendorf",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2023-2024 House 77 Emily Dievendorf",
+    "2025-2026 House 77 Emily Dievendorf"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "77",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "a6103bc3-22c1-4335-897f-8df409a3b6ca": {
+   "full_name": "Donavan McKinney",
+   "seat": "lower-11",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Donavan McKinney",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2023-2024 House 14 Donavan McKinney",
+    "2025-2026 House 11 Donavan McKinney"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "11",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "14",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": "2024-12-31",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "8b8f9f4a-fa69-4725-ba4d-f20f4090abe5": {
+   "full_name": "Peter Herzberg",
+   "seat": "lower-25",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Peter Herzberg",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2023-2024 House 25 Peter Herzberg",
+    "2025-2026 House 25 Peter Herzberg"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "25",
+     "service_start": "2024-04-30",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2023"
+   ],
+   "earliest_service": 2023
+  },
+  "b9e831c7-217d-4011-b069-d590a18f400a": {
+   "full_name": "Nancy Jenkins-Arno",
+   "seat": "lower-34",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Nancy Jenkins-Arno",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2025-2026 House 34 Nancy Jenkins-Arno"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "34",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "26f334da-cd5d-45e6-967f-4df39389e1e8": {
+   "full_name": "Pauline Wendzel",
+   "seat": "lower-39",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Pauline Wendzel",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2019-2020 House 79 Pauline Wendzel",
+    "2021-2022 House 79 Pauline Wendzel",
+    "2023-2024 House 39 Pauline Wendzel",
+    "2025-2026 House 39 Pauline Wendzel"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "39",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2019"
+   ],
+   "earliest_service": 2019
+  },
+  "c0be6d9e-5e15-4420-bf5e-3cfee27e762d": {
+   "full_name": "Julie Rogers",
+   "seat": "lower-41",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Julie Rogers",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2021-2022 House 60 Julie Rogers",
+    "2023-2024 House 41 Julie Rogers",
+    "2025-2026 House 41 Julie Rogers"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "41",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "60",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "ead3d0f1-4f21-478a-835e-d2118eb5b0c5": {
+   "full_name": "Brad Paquette",
+   "seat": "lower-37",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Brad Paquette",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2019-2020 House 78 Brad Paquette",
+    "2021-2022 House 78 Brad Paquette",
+    "2023-2024 House 37 Brad Paquette",
+    "2025-2026 House 37 Brad Paquette"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "37",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "78",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "9df57613-7ed6-4ba2-a48b-72a245db76f1": {
+   "full_name": "David Martin",
+   "seat": "lower-68",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "David Martin",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2021-2022 House 48 David Martin",
+    "2023-2024 House 68 David Martin",
+    "2025-2026 House 68 David Martin"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "68",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "48",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "8e9f0622-a662-4463-a391-4b1219f138d5": {
+   "full_name": "Karen Whitsett",
+   "seat": "lower-4",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Karen Whitsett",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2019-2020 House 9 Karen Whitsett",
+    "2021-2022 House 9 Karen Whitsett",
+    "2023-2024 House 4 Karen Whitsett",
+    "2025-2026 House 4 Karen Whitsett"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "4",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "9",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2022-12-31",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "0400359e-2de8-40c5-8405-4476bddf86dd": {
+   "full_name": "Brian BeGole",
+   "seat": "lower-71",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Brian BeGole",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2023-2024 House 71 Brian BeGole",
+    "2025-2026 House 71 Brian BeGole"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "71",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "991c43eb-49f2-483c-b48c-bb8905c792b7": {
+   "full_name": "Julie Brixie",
+   "seat": "lower-73",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Julie Brixie",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2019-2020 House 69 Julie Brixie",
+    "2021-2022 House 69 Julie Brixie",
+    "2023-2024 House 73 Julie Brixie",
+    "2025-2026 House 73 Julie Brixie"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "73",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "69",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2022-12-31",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "4cb53bd1-d40d-405f-b290-7a553cd846ea": {
+   "full_name": "Gina Johnsen",
+   "seat": "lower-78",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Gina Johnsen",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2023-2024 House 78 Gina Johnsen",
+    "2025-2026 House 78 Gina Johnsen"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "78",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "60ebba1a-d732-4c5b-a4a7-020ba279f631": {
+   "full_name": "Penelope Tsernoglou",
+   "seat": "lower-75",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Penelope Tsernoglou",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2023-2024 House 75 Penelope Tsernoglou",
+    "2025-2026 House 75 Penelope Tsernoglou"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "75",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "45f93a42-69fe-4e90-b54c-c48f4b2cc45e": {
+   "full_name": "Phil Skaggs",
+   "seat": "lower-80",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Phil Skaggs",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2023-2024 House 80 Phil Skaggs",
+    "2025-2026 House 80 Phil Skaggs"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "80",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "5beb91ab-f907-4446-951f-6762b7e288fd": {
+   "full_name": "Nancy DeBoer",
+   "seat": "lower-86",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Nancy DeBoer",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2023-2024 House 86 Nancy DeBoer",
+    "2025-2026 House 86 Nancy DeBoer"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "86",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "7430a166-679f-4c6d-8ab0-1694c816bd3d": {
+   "full_name": "Carol Glanville",
+   "seat": "lower-84",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Carol Glanville",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2021-2022 House 74 Carol Glanville",
+    "2023-2024 House 84 Carol Glanville",
+    "2025-2026 House 84 Carol Glanville"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "84",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "74",
+     "service_start": "2022-05-09",
+     "start_precision": "day",
+     "service_end": "2022-12-31",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2021"
+   ],
+   "earliest_service": 2021
+  },
+  "81db8d2b-97bb-49f4-8bf1-ab3bf11b5f08": {
+   "full_name": "Bill Schuette",
+   "seat": "lower-95",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Bill Schuette",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2023-2024 House 95 Bill Schuette",
+    "2025-2026 House 95 Bill Schuette"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "95",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "01a7df6b-b5ab-434d-9ce8-2e4c4a0e62d7": {
+   "full_name": "Mike Hoadley",
+   "seat": "lower-99",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Mike Hoadley",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2023-2024 House 99 Mike Hoadley",
+    "2025-2026 House 99 Mike Hoadley"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "99",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "b815edd6-4ec7-4aee-a7a7-66aeebc74053": {
+   "full_name": "Mike McFall",
+   "seat": "lower-14",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Mike McFall",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2023-2024 House 8 Mike McFall",
+    "2025-2026 House 14 Mike McFall"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "14",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "8",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": "2024-12-31",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "c0ba1bd4-09ad-43ff-b9b9-f825d47eb330": {
+   "full_name": "Jerry Neyer",
+   "seat": "lower-92",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Jerry Neyer",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2023-2024 House 92 Jerry Neyer",
+    "2025-2026 House 92 Jerry Neyer"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "92",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "be2bb2f0-27a4-4507-b1ee-8a4e2ee70e01": {
+   "full_name": "Noah Arbit",
+   "seat": "lower-20",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Noah Arbit",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2023-2024 House 20 Noah Arbit",
+    "2025-2026 House 20 Noah Arbit"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "20",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "02cbc0b6-0f8f-4af0-a698-7b95e4757750": {
+   "full_name": "Betsy Coffia",
+   "seat": "lower-103",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Betsy Coffia",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2023-2024 House 103 Betsy Coffia",
+    "2025-2026 House 103 Betsy Coffia"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "103",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "8dbec2f8-1ee0-44f6-8384-b96c4252d2b0": {
+   "full_name": "Kristian Grant",
+   "seat": "lower-82",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Kristian Grant",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2023-2024 House 82 Kristian Grant",
+    "2025-2026 House 82 Kristian Grant"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "82",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "0ddfaf89-b056-4909-97c2-c74d08ce508d": {
+   "full_name": "Veronica Paiz",
+   "seat": "lower-10",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Veronica Paiz",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2023-2024 House 11 Veronica Paiz",
+    "2025-2026 House 10 Veronica Paiz"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "10",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "11",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": "2024-12-31",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "44215a1e-cb8f-41ae-8953-596868c36007": {
+   "full_name": "Sarah Lightner",
+   "seat": "lower-45",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Sarah Lightner",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2019-2020 House 65 Sarah Lightner",
+    "2021-2022 House 65 Sarah Lightner",
+    "2023-2024 House 45 Sarah Lightner",
+    "2025-2026 House 45 Sarah Lightner"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "45",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "65",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2022-12-31",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "6948fdf1-6f1d-4a7c-bd94-5a8d3045a968": {
+   "full_name": "Mark Tisdel",
+   "seat": "lower-55",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Mark Tisdel",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2021-2022 House 45 Mark Tisdel",
+    "2023-2024 House 55 Mark Tisdel",
+    "2025-2026 House 55 Mark Tisdel"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "55",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "45",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2022-12-31",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "c87a164b-2d00-40df-82bd-cad513f82fae": {
+   "full_name": "Joseph Aragona",
+   "seat": "lower-60",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Joseph Aragona",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2023-2024 House 60 Joseph Aragona",
+    "2025-2026 House 60 Joseph Aragona"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "60",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "821c7ae3-42b8-4d45-b1ed-e2abda637d4d": {
+   "full_name": "Reggie Miller",
+   "seat": "lower-31",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Reggie Miller",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2023-2024 House 31 Reggie Miller",
+    "2025-2026 House 31 Reggie Miller"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "31",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "d5ac2998-5faa-4153-9c80-303090693ca4": {
+   "full_name": "Tonya Myers Phillips",
+   "seat": "lower-7",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Tonya Phillips",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2025-2026 House 7 Tonya Phillips"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "7",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "e144a205-5a4c-462c-bdda-0ecaddb294d7": {
+   "full_name": "Brenda Carter",
+   "seat": "lower-53",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Brenda Carter",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2019-2020 House 29 Brenda Carter",
+    "2021-2022 House 29 Brenda Carter",
+    "2023-2024 House 53 Brenda Carter",
+    "2025-2026 House 53 Brenda Carter"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "53",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "29",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2022-12-31",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "59459bc7-2037-41e7-bfe8-09aaf3736def": {
+   "full_name": "Ron Robinson",
+   "seat": "lower-58",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Ron Robinson",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2025-2026 House 58 Ron Robinson"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "58",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "31109cb0-da8c-4d1b-8370-8216eea8ecb0": {
+   "full_name": "Mike Mueller",
+   "seat": "lower-72",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Mike Mueller",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2019-2020 House 51 Mike Mueller",
+    "2021-2022 House 51 Mike Mueller",
+    "2023-2024 House 72 Mike Mueller",
+    "2025-2026 House 72 Mike Mueller"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "72",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2019"
+   ],
+   "earliest_service": 2019
+  },
+  "a7a31331-5804-4826-9565-a44422d5858e": {
+   "full_name": "Matt Koleszar",
+   "seat": "lower-22",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Matt Koleszar",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2019-2020 House 20 Matt Koleszar",
+    "2021-2022 House 20 Matt Koleszar",
+    "2023-2024 House 22 Matt Koleszar",
+    "2025-2026 House 22 Matt Koleszar"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "22",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "20",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "95cf3f0c-03a0-4031-be8b-24e7aaa611a2": {
+   "full_name": "Jennifer Conlin",
+   "seat": "lower-48",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Jennifer Conlin",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2023-2024 House 48 Jennifer Conlin",
+    "2025-2026 House 48 Jennifer Conlin"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "48",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "0e4703a3-26b9-4540-ab93-8465d3f3dcb9": {
+   "full_name": "Ann Bollin",
+   "seat": "lower-49",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Ann Bollin",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2019-2020 House 42 Ann Bollin",
+    "2021-2022 House 42 Ann Bollin",
+    "2023-2024 House 49 Ann Bollin",
+    "2025-2026 House 49 Ann Bollin"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "49",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "42",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2022-12-31",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "17589403-085b-47af-8f83-7a7cdc3888b0": {
+   "full_name": "Jason Woolford",
+   "seat": "lower-50",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Jason Woolford",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2025-2026 House 50 Jason Woolford"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "50",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "881e36c7-fb6a-4f67-b64c-1ed6a1182764": {
+   "full_name": "Matt Maddock",
+   "seat": "lower-51",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Matt Maddock",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2019-2020 House 44 Matt Maddock",
+    "2021-2022 House 44 Matt Maddock",
+    "2023-2024 House 51 Matt Maddock",
+    "2025-2026 House 51 Matt Maddock"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "51",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "44",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2022-12-31",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "8bd4e2e7-cf6d-4029-9eaa-b05aa2f753e5": {
+   "full_name": "Mike Harris",
+   "seat": "lower-52",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Mike Harris",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2021-2022 House 43 Mike Harris",
+    "2023-2024 House 52 Mike Harris",
+    "2025-2026 House 52 Mike Harris"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "52",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2021"
+   ],
+   "earliest_service": 2021
+  },
+  "786e6ab8-bfe6-453b-a361-503b6e8b0cb0": {
+   "full_name": "Donni Steele",
+   "seat": "lower-54",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Donni Steele",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2023-2024 House 54 Donni Steele",
+    "2025-2026 House 54 Donni Steele"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "54",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "716717bf-d530-4885-9390-c4d53d594e12": {
+   "full_name": "Sharon MacDonell",
+   "seat": "lower-56",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Sharon MacDonell",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2023-2024 House 56 Sharon MacDonell",
+    "2025-2026 House 56 Sharon MacDonell"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "56",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "ef8712ca-b9cc-4af4-9e95-8518ea0adc5a": {
+   "full_name": "Thomas Kuhn",
+   "seat": "lower-57",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Thomas Kuhn",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2023-2024 House 57 Tom Kuhn",
+    "2025-2026 House 57 Thomas Kuhn"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "57",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "00509f90-abfc-4d6f-9d7b-8bc4610a97ca": {
+   "full_name": "Douglas Wozniak",
+   "seat": "lower-59",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Douglas Wozniak",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ],
+    "upper": [
+     [
+      2021,
+      2022
+     ]
+    ]
+   },
+   "page_raw": [
+    "2019-2020 House 36 Douglas Wozniak",
+    "2021-2022 Senate 8 Douglas Wozniak",
+    "2021-2022 House * Douglas Wozniak",
+    "2023-2024 House 59 Douglas Wozniak",
+    "2025-2026 House 59 Douglas Wozniak"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "59",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "36",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2021-11-10",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    },
+    {
+     "chamber": "upper",
+     "district": "8",
+     "service_start": "2021-11-10",
+     "start_precision": "day",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "4803bc68-6764-4fe2-b38f-a2d17f50a458": {
+   "full_name": "Denise Mentzer",
+   "seat": "lower-61",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Denise Mentzer",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2023-2024 House 61 Denise Mentzer",
+    "2025-2026 House 61 Denise Mentzer"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "61",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "a637f366-80dc-4154-93ac-d161e2b18121": {
+   "full_name": "Jay DeBoyer",
+   "seat": "lower-63",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Jay DeBoyer",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2023-2024 House 63 Jay DeBoyer",
+    "2025-2026 House 63 Jay DeBoyer"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "63",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "e9ba608a-1459-4cd3-acae-72203b060d1a": {
+   "full_name": "Joseph Pavlov",
+   "seat": "lower-64",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Joseph Pavlov",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2025-2026 House 64 Joseph Pavlov"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "64",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "d7ba231a-248d-40d0-a322-a2ffcd26dc04": {
+   "full_name": "Jaime Greene",
+   "seat": "lower-65",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Jaime Greene",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2023-2024 House 65 Jaime Greene",
+    "2025-2026 House 65 Jaime Greene"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "65",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "68d580cc-e219-43d5-acce-c250140a3f0a": {
+   "full_name": "Tom Kunse",
+   "seat": "lower-100",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Tom Kunse",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2023-2024 House 100 Tom Kunse",
+    "2025-2026 House 100 Tom Kunse"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "100",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "8a6e0f99-acde-4ce1-a15a-cef54b7d8ad9": {
+   "full_name": "Phil Green",
+   "seat": "lower-67",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Phil Green",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2019-2020 House 84 Phil Green",
+    "2021-2022 House 84 Phil Green",
+    "2023-2024 House 67 Phil Green",
+    "2025-2026 House 67 Phil Green"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "67",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "84",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2022-12-31",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "cd587673-42ec-4cf6-ac1e-acad01f58892": {
+   "full_name": "Carrie Rheingans",
+   "seat": "lower-47",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Carrie Rheingans",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2023-2024 House 47 Carrie Rheingans",
+    "2025-2026 House 47 Carrie Rheingans"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "47",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "d5f1679e-888c-4cf4-8c6b-108390345e82": {
+   "full_name": "Joseph Fox",
+   "seat": "lower-101",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Joseph Fox",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2023-2024 House 101 Joseph Fox",
+    "2025-2026 House 101 Joseph Fox"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "101",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "e40b492e-dc22-4150-9c07-6966e01f41a6": {
+   "full_name": "Curtis VanderWall",
+   "seat": "lower-102",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Curtis VanderWall",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2018
+     ],
+     [
+      2023,
+      2026
+     ]
+    ],
+    "upper": [
+     [
+      2019,
+      2022
+     ]
+    ]
+   },
+   "page_raw": [
+    "2017-2018 House 101 Curtis VanderWall",
+    "2019-2020 Senate 35 Curtis VanderWall",
+    "2021-2022 Senate 35 Curtis VanderWall",
+    "2023-2024 House 102 Curtis VanderWall",
+    "2025-2026 House 102 Curtis VanderWall"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "102",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "101",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2018-12-31",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    },
+    {
+     "chamber": "upper",
+     "district": "35",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "c9f38529-d904-4519-abab-5c56d1201dd4": {
+   "full_name": "John Roth",
+   "seat": "lower-104",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "John Roth",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2021-2022 House 104 John Roth",
+    "2023-2024 House 104 John Roth",
+    "2025-2026 House 104 John Roth"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "104",
+     "service_start": "2021-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "c0f3c9fd-0aeb-4dc2-a715-ef9e2d6cc4a7": {
+   "full_name": "Ken Borton",
+   "seat": "lower-105",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Ken Borton",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2021-2022 House 105 Ken Borton",
+    "2023-2024 House 105 Ken Borton",
+    "2025-2026 House 105 Ken Borton"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "105",
+     "service_start": "2021-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "fd063b54-2889-4ab7-b496-de59e40c9bd4": {
+   "full_name": "Parker Fairbairn",
+   "seat": "lower-107",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Parker Fairbairn",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2025-2026 House 107 Parker Fairbairn"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "107",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "b322752f-c384-48f4-a2ad-c4759a5f4278": {
+   "full_name": "Karl Bohnak",
+   "seat": "lower-109",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Karl Bohnak",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2025-2026 House 109 Karl Bohnak"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "109",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "86106451-e701-496a-b182-468b76a8d3e1": {
+   "full_name": "Dylan Wegela",
+   "seat": "lower-26",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Dylan Wegela",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2023-2024 House 26 Dylan Wegela",
+    "2025-2026 House 26 Dylan Wegela"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "26",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "afb41984-f662-4560-84f0-75e59a55960f": {
+   "full_name": "Alicia St. Germaine",
+   "seat": "lower-62",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Alicia St. Germaine",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2023-2024 House 62 Alicia St. Germaine",
+    "2025-2026 House 62 Alicia St. Germaine"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "62",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "5baf0e48-0e1a-4af5-bc7f-49257063c2a3": {
+   "full_name": "Cynthia Neeley",
+   "seat": "lower-70",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Cynthia Neeley",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2019-2020 House 34 Cynthia Neeley",
+    "2021-2022 House 34 Cynthia Neeley",
+    "2023-2024 House 70 Cynthia Neeley",
+    "2025-2026 House 70 Cynthia Neeley"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "70",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "34",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2022-12-31",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "4c6510a9-13a1-4d35-89cf-0742e63c6f80": {
+   "full_name": "Kara Hope",
+   "seat": "lower-74",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Kara Hope",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2019-2020 House 67 Kara Hope",
+    "2021-2022 House 67 Kara Hope",
+    "2023-2024 House 74 Kara Hope",
+    "2025-2026 House 74 Kara Hope"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "74",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "67",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "288171b4-e6cc-4e18-8552-6296a316cae2": {
+   "full_name": "Angela Witwer",
+   "seat": "lower-76",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Angela Witwer",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2019-2020 House 71 Angela Witwer",
+    "2021-2022 House 71 Angela Witwer",
+    "2023-2024 House 76 Angela Witwer",
+    "2025-2026 House 76 Angela Witwer"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "76",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "71",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2022-12-31",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "4a80ac94-9af3-4313-bec5-a90b50a4e276": {
+   "full_name": "Angela Rigas",
+   "seat": "lower-79",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Angela Rigas",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2023-2024 House 79 Angela Rigas",
+    "2025-2026 House 79 Angela Rigas"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "79",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "00c70669-c63c-4513-bb6f-87716484764e": {
+   "full_name": "Stephen Wooden",
+   "seat": "lower-81",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Stephen Wooden",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2025-2026 House 81 Stephen Wooden"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "81",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "375d5ba4-ab2a-4f1c-9d66-8c2349f517bc": {
+   "full_name": "Bradley Slagh",
+   "seat": "lower-85",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Bradley Slagh",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2019-2020 House 90 Bradley Slagh",
+    "2021-2022 House 90 Bradley Slagh",
+    "2023-2024 House 85 Bradley Slagh",
+    "2025-2026 House 85 Bradley Slagh"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "85",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "90",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2022-12-31",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "cba4e1a1-d183-4a1e-93a4-80f075bd86bb": {
+   "full_name": "Will Snyder",
+   "seat": "lower-87",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Will Snyder",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2023-2024 House 87 Will Snyder",
+    "2025-2026 House 87 Will Snyder"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "87",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "72685d75-dea5-4df3-9875-ed4d5588948c": {
+   "full_name": "Luke Meerman",
+   "seat": "lower-89",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Luke Meerman",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2019-2020 House 88 Luke Meerman",
+    "2021-2022 House 88 Luke Meerman",
+    "2023-2024 House 89 Luke Meerman",
+    "2025-2026 House 89 Luke Meerman"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "89",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "88",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2022-12-31",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "4df9c587-c16b-4a88-8058-64b6ad5aaf67": {
+   "full_name": "Tyrone Carter",
+   "seat": "lower-1",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Tyrone Carter",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2019-2020 House 6 Tyrone Carter",
+    "2021-2022 House 6 Tyrone Carter",
+    "2023-2024 House 1 Tyrone Carter",
+    "2025-2026 House 1 Tyrone Carter"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "1",
+     "service_start": "2022-12-31",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "6",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": "2022-12-31",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "3e4f2786-88f1-4cd2-bcad-8c7e5fc3dd5d": {
+   "full_name": "Alabas Farhat",
+   "seat": "lower-3",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Alabas Farhat",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2023-2024 House 3 Alabas Farhat",
+    "2025-2026 House 3 Alabas Farhat"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "3",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "c5b078e8-2f19-4e15-a0ef-29a35d1ac6d3": {
+   "full_name": "Regina Weiss",
+   "seat": "lower-5",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Regina Weiss",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2021-2022 House 27 Regina Weiss",
+    "2023-2024 House 6 Regina Weiss",
+    "2025-2026 House 5 Regina Weiss"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "5",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "6",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": "2024-12-31",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "27",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "70ebc675-ff78-40bc-b5fd-b2d47ba27bcc": {
+   "full_name": "Helena Scott",
+   "seat": "lower-8",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Helena Scott",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2021-2022 House 7 Helena Scott",
+    "2023-2024 House 7 Helena Scott",
+    "2025-2026 House 8 Helena Scott"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "8",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "7",
+     "service_start": "2021-01-01",
+     "start_precision": "day",
+     "service_end": "2024-12-31",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "66a16423-ffc7-4feb-8fe8-b95f849b082d": {
+   "full_name": "Joseph Tate",
+   "seat": "lower-9",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Joseph Tate",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2019-2020 House 2 Joseph Tate",
+    "2021-2022 House 2 Joseph Tate",
+    "2023-2024 House 10 Joseph Tate",
+    "2025-2026 House 9 Joseph Tate"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "9",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "10",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": "2024-12-31",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "2",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2022-12-31",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "882bae87-162c-4a3e-a47a-cb8d21d2b13b": {
+   "full_name": "Bryan Posthumus",
+   "seat": "lower-90",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Bryan Posthumus",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2021-2022 House 73 Bryan Posthumus",
+    "2023-2024 House 90 Bryan Posthumus",
+    "2025-2026 House 90 Bryan Posthumus"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "90",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "73",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2022-12-31",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "2cf979ee-d18c-446d-addd-7e2233b390c1": {
+   "full_name": "Pat Outman",
+   "seat": "lower-91",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Pat Outman",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2021-2022 House 70 Pat Outman",
+    "2023-2024 House 91 Pat Outman",
+    "2025-2026 House 91 Pat Outman"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "91",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "70",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2022-12-31",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "e94fcd30-a72c-4d32-adbd-5d1de4ff993d": {
+   "full_name": "Tim Kelly",
+   "seat": "lower-93",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Tim Kelly",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2018
+     ],
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2013-2014 House 94 Tim Kelly",
+    "2015-2016 House 94 Tim Kelly",
+    "2017-2018 House 94 Tim Kelly",
+    "2025-2026 House 93 Tim Kelly"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "93",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "94",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2018-12-31",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "cd8587a0-718b-4e9d-b4e1-f409884fa59f": {
+   "full_name": "Amos O'Neal",
+   "seat": "lower-94",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Amos O'Neal",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2021-2022 House 95 Amos O'Neal",
+    "2023-2024 House 94 Amos O'Neal",
+    "2025-2026 House 94 Amos O'Neal"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "94",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "95",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "f266e021-f787-41b0-8755-09517d77b872": {
+   "full_name": "Timothy Beson",
+   "seat": "lower-96",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Timothy Beson",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2021-2022 House 96 Timothy Beson",
+    "2023-2024 House 96 Timothy Beson",
+    "2025-2026 House 96 Timothy Beson"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "96",
+     "service_start": "2021-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "d2895028-7f86-4070-9665-e3175eef2cd0": {
+   "full_name": "Matt Bierlein",
+   "seat": "lower-97",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Matt Bierlein",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2023-2024 House 97 Matthew Bierlein",
+    "2025-2026 House 97 Matt Bierlein"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "97",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "65472fdd-f8b6-4a9c-8bfd-ae5c8e38af5e": {
+   "full_name": "Gregory Alexander",
+   "seat": "lower-98",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Gregory Alexander",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2023-2024 House 98 Gregory Alexander",
+    "2025-2026 House 98 Gregory Alexander"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "98",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "94fc7339-e850-4213-befc-c940db8553e2": {
+   "full_name": "Kimberly Edwards",
+   "seat": "lower-12",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Kimberly Edwards",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2023-2024 House 12 Kimberly Edwards",
+    "2025-2026 House 12 Kimberly Edwards"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "12",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "4a199dea-8abf-4b9a-a780-f9036be31ab7": {
+   "full_name": "Mai Xiong",
+   "seat": "lower-13",
+   "page": "https://www.legislature.mi.gov/Legislature/Legislators?session=2025-2026 (seat) and ?session=1989-1990..2025-2026 (service)",
+   "page_name": "Mai Xiong",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2023-2024 House 13 Mai Xiong",
+    "2025-2026 House 13 Mai Xiong"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "13",
+     "service_start": "2024-04-30",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2023"
+   ],
+   "earliest_service": 2023
+  }
+ }
+}
