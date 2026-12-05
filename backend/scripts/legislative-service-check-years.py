@@ -66,6 +66,22 @@ ranges of years served in each chamber.
       after the election) and each member page's "Legislative Service" lines (Legislative Counsel Bureau).
   WI  docs.legis.wisconsin.gov: the 2025 member lists (who sits) and the Legislator Histories (biennia per chamber, from
       2013); before 2013, the Blue Book 2025-2026 biographies (Legislative Reference Bureau; election years, prose).
+  AK  akleg.gov BASIS (Alaska State Legislature): the 34th Legislature (2025-2026) member list (who sits; terms begin the
+      third Tuesday of January, AS 24.05.080) and each member page's "Legislative Service" block (years per chamber),
+      every year pair cross-checked against the member lists of every Legislature since the 1st (1959-1960).
+  ND  ndlegis.gov (Legislative Council): the 70th Legislative Assembly "Members by District" page (who sits; terms
+      begin Dec 1 after the election, Const. art. IV sec. 7, so ranges END on Nov 30, hi below) and each member's
+      biography (every Assembly session with its chamber, from the 55th, 1997); before 1997 the Council library's
+      "Dakota Lawmakers" (PDF), read only for members whose biography starts in 1997.
+  OR  OLIS (api.oregonlegislature.gov OData): the 2025-2026 interim legislator list, checked seat by seat against the
+      website member lists (who sits; terms begin the second Monday in January, Const. art. IV sec. 4); service from
+      2007: the OLIS legislator list of every session (a cycle's lists give both its years; a start year the lists miss
+      is read from that year's floor votes); before 2007: the Oregon State Archives "Oregon Legislators and Staff Guide"
+      PDFs (1985-2005), matched by surname and given name.
+  SD  sdlegislature.gov JSON API (Legislative Research Council): the 2026 session member list (who sits; terms begin the
+      first Monday of January, SDCL 3-1-2) and every session's list from 1997, joined by PersonId (and by name where the
+      API gave a returning member a new PersonId, confirmed by the historical record); before 1997 the historical
+      listing (api/Historical/AllFlatMembers, api/Historical/Member/<id>).
 
 A reader returns, per seat, one page dict, or a LIST of them for a multi-member district (one per member there now);
 the verdict code then takes the member whose name carries our surname.
@@ -82,10 +98,11 @@ chamber starts before anything we hold for it; informational: we understate, nev
 Bill-history task 2.2 (2026-12-05), after legislative-service-check-tn.py; batch 2 added MO, OH, PA, SC, TX;
 batch 3 added MD, ME, MI, MN (and MA);
 batch 4 added FL, GA, NC, VA, WI;
-batch 5 added CO, HI, ID, KS, NV, and a given-name test (same surname, another person = OFF-ROSTER).
+batch 5 added CO, HI, ID, KS, NV, and a given-name test (same surname, another person = OFF-ROSTER);
+batch 6 added AK, ND, OR, SD (ND ranges end Nov 30), and Mike / Michael to NICK (ND House 47, Motschenbacher).
 
-usage: python3 scripts/legislative-service-check-years.py <CO|FL|GA|HI|ID|KS|KY|MA|MD|ME|MI|MN|MO|MS|NC|NV|OH|PA|SC|TX|UT|VA|WI> <proposal.json> <cache dir> <out check.json>"""
-import datetime, urllib.parse, html, json, os, re, subprocess, sys, time
+usage: python3 scripts/legislative-service-check-years.py <AK|CO|FL|GA|HI|ID|KS|KY|MA|MD|ME|MI|MN|MO|MS|NC|ND|NV|OH|OR|PA|SC|SD|TX|UT|VA|WI> <proposal.json> <cache dir> <out check.json>"""
+import datetime, urllib.parse, html, json, os, re, subprocess, sys, time, unicodedata
 st, proposal, cache, outp = sys.argv[1].upper(), sys.argv[2], sys.argv[3], sys.argv[4]
 os.makedirs(cache, exist_ok=True)
 UA = 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36'
@@ -2637,6 +2654,498 @@ def pages_hi(prop):
         if left: notes.append(f'HI {CH[c][1]}: on the 34th Legislature list but not seated in any seat we read: {sorted(left)}')
     return pages
 
+FIRST_AK = 1  # the 1st Legislature (1959-1960); BASIS serves a member list for every Legislature since statehood
+AK_LEG = 34   # the 34th Legislature (2025-2026) sits until its successor's terms begin, 2027-01-19 (AS 24.05.080)
+AK_TITLE = {'Representative': 'lower', 'Senator': 'upper'}
+fold_ak = lambda s: ' '.join(re.sub(r'[^a-z ]', ' ', (s or '').lower().replace('-', ' ')).split())
+
+def pages_ak(prop):
+    # Who sits now (5 Dec 2026): Alaska Const. art. II, sec. 3: "Their terms begin on the fourth Monday of the January
+    # following election unless otherwise provided by law", and AS 24.05.080: "The term of each member of the legislature
+    # begins on the third Tuesday in January." So the members elected on 2026-11-03 take office on 2027-01-19, and the
+    # 34th Legislature (2025-2026) sits now.
+    # Source: the Alaska State Legislature's BASIS member information (www.akleg.gov/basis/mbr_info.asp?session=N), one
+    # list per Legislature since statehood (Legislature n = years 2n+1957, 2n+1958), with notes for members who resigned,
+    # died, took the oath mid-term or changed their name. Who sits: the 34th list's rows without a "Resigned", "Died" or
+    # "Name Changed" note, one per seat (House 1-40, Senate A-T). Service: each sitting member's BASIS page
+    # (www.akleg.gov/basis/Member/Detail/34?code=XXX), the "Legislative Service" block "1987-1990 Representative
+    # 1991-1992 Senator ...", read as written; every year pair there is cross-checked against the per-Legislature lists
+    # (the member's surname, in that chamber, in every Legislature of the pair), and every miss is a NOTE.
+    base = 'https://www.akleg.gov/basis'
+    row_re = re.compile(r'<td><nobr><a href="[^"]*">(Representative|Senator) ([^<]*?)\s*</nobr></a></td>\s*<TD align=center>\s*([^<]*?)\s*</TD><TD>[^<]*<TD>(?:<A href="/basis/Member/Detail/\d+\?code=([^#"]*)#tab7_3">Bills</a>)?</TD><TD>([^<]*)</TD>', re.S)
+    lists = {}
+    for n in range(FIRST_AK, AK_LEG + 1):
+        f = f'{cache}/ak-list-{n}.html'; fetch(f'{base}/mbr_info.asp?session={n}', f, 15000, 1.2)
+        src = open(f, errors='ignore').read()
+        rows = [(code, AK_TITLE[t], nm.strip(), d.strip(), note.strip()) for t, nm, d, code, note in row_re.findall(src)]
+        n_links = len(re.findall(r'<td><nobr><a href=', src))
+        if 'Name</th><th>District' not in src or len(rows) < 60 or len(rows) != n_links:
+            sys.exit(f'AK list {n}: {len(rows)} rows read of {n_links} member links; refusing to judge')
+        lists[n] = rows
+    sit = {}
+    for code, ch, nm, d, note in lists[AK_LEG]:
+        if re.search(r'Resigned|Died|Deceased|Name Changed', note, re.I): continue
+        if (ch, d) in sit: sys.exit(f'AK {AK_LEG}: two sitting members in {ch} {d}: {sit[(ch, d)][1]} and {nm}; refusing to judge')
+        sit[(ch, d)] = (code, nm, note)
+    want = {('lower', str(i)) for i in range(1, 41)} | {('upper', chr(c)) for c in range(ord('A'), ord('U'))}
+    if set(sit) != want: sys.exit(f'AK {AK_LEG}: sitting seats differ from House 1-40 / Senate A-T: missing {sorted(want - set(sit))}, extra {sorted(set(sit) - want)}')
+    for code, ch, nm, d, note in lists[AK_LEG]:
+        if note and not re.fullmatch(r'(Speaker|Senate President|(Majority|Minority) (Leader|Whip))\s*', note):
+            print(f'AK {AK_LEG} list note: {"House" if ch == "lower" else "Senate"} {d} {nm} [{code}]: {note}')
+    pages = {}
+    for ch, dist in sorted(seats_of(prop)):
+        if (ch, dist) not in sit: sys.exit(f'AK: proposal seat {ch} {dist} is not a seat of the {AK_LEG}th list; refusing to judge')
+        code, lnm, note = sit[(ch, dist)]
+        url = f'{base}/Member/Detail/{AK_LEG}?code={code}'
+        f = f'{cache}/ak-detail-{code}.html'; fetch(url, f, 25000, 1.2)
+        t = text(f)
+        m = re.search(r'Member Detail .+? (HOUSE|SENATE) (.+?) \d+(?:st|nd|rd|th)-\d+(?:st|nd|rd|th) Legislature \(\d{4} ?-\d{4}\) (Representative|Senator) ', t)
+        if not m: sys.exit(f'{url}: no member heading; refusing to judge')
+        name = re.sub(r'\b[A-Z]\.(?=[A-Z]{2})', '', m.group(2)).title()  # the heading glues an initial to the surname: 'GARRET G.NELSON'
+        if AK_TITLE[m.group(3)] != ch or (m.group(1) == 'SENATE') != (ch == 'upper'): notes.append(f'AK {ch} {dist} {name}: page title {m.group(1)}/{m.group(3)} on a {ch} seat')
+        if fold_ak(lnm.split('.')[-1]).split()[-1] not in fold_ak(name).split(): sys.exit(f'{url}: page names {name!r}, the {AK_LEG}th list {lnm!r}; refusing to judge')
+        dm = re.search(r' District: (\S+) ', t)
+        if not dm or dm.group(1) != dist: notes.append(f'AK {ch} {dist} {name}: page District {dm and dm.group(1)!r}')
+        sv = re.search(r' Legislative Service (.+?) Bio Committee Membership ', t)
+        ranges, raw = {}, sv and sv.group(1)
+        if not sv: notes.append(f'AK {ch} {dist} {name}: no Legislative Service block')
+        else:
+            pairs = re.findall(r'(\d{4})-(\d{4}) (Representative|Senator)\b', raw)
+            if len(pairs) != len(re.findall(r'\b\d{4}-\d{4}\b', raw)): notes.append(f'AK {ch} {dist} {name}: a year pair without a chamber: {raw!r}')
+            for a, b, ttl in pairs:
+                a, b, c = int(a), int(b), AK_TITLE[ttl]
+                if a < 1959 or b < a or b > NOW or (a - 1959) % 2 or (b - 1960) % 2: notes.append(f'AK {ch} {dist} {name}: odd year pair {a}-{b} {ttl}')
+                ranges.setdefault(c, []).append([a, b])
+                # cross-check: the member's surname in that chamber's rows of every Legislature the pair covers
+                sur = fold_ak(name).split()[-1]
+                for n in range((a - 1957) // 2, (b - 1958) // 2 + 1):
+                    if n not in lists: continue
+                    if not any(c2 == c and sur in fold_ak(nm2.split('.')[-1]).split() for _, c2, nm2, _, _ in lists[n]):
+                        notes.append(f'AK {ch} {dist} {name}: page says {ttl} {a}-{b}, but the list of Legislature {n} ({2 * n + 1957}-{2 * n + 1958}) has no {ttl} {sur.title()}')
+            # and the other way: a Legislature list naming the surname in a chamber the page does not give for those years
+            yrs = {c: {y for a, b in r for y in range(a, b + 1)} for c, r in ranges.items()}
+            for n, rows in lists.items():
+                for c2, nm2, d2 in [(c2, nm2, d2) for _, c2, nm2, d2, _ in rows if fold_ak(name).split()[-1] in fold_ak(nm2.split('.')[-1]).split()]:
+                    if 2 * n + 1957 not in yrs.get(c2, set()) and min((y for v in yrs.values() for y in v), default=9999) - 6 <= 2 * n + 1957 <= NOW:
+                        notes.append(f'AK {ch} {dist} {name}: the list of Legislature {n} ({2 * n + 1957}-{2 * n + 1958}) has {"Representative" if c2 == "lower" else "Senator"} {nm2} ({d2}), years the page does not give in that chamber (a namesake?)')
+        pages[(ch, dist)] = {'name': name, 'ranges': ranges, 'url': url, 'raw': raw}
+    # the roster compared with the proposal: every seat where the names differ
+    for p in prop['proposals']:
+        for s in p['spans']:
+            if not s['service_end'] and (s['chamber'], s['district']) in pages:
+                pn = pages[(s['chamber'], s['district'])]['name']
+                if fold_ak(p['full_name']).split()[-1] not in fold_ak(pn).split(): print(f'AK roster differs: {s["chamber"]} {s["district"]}: ours {p["full_name"]!r}, the Legislature {pn!r}')
+    return pages
+
+
+OR_API = 'https://api.oregonlegislature.gov/odata/odataservice.svc'
+# The Oregon State Archives "Oregon Legislators and Staff Guide", one PDF per session (records.sos.state.or.us record ids),
+# used for the years before OLIS's first session (2007).
+OR_GUIDES = [6785347, 6785348, 6785349, 6785350, 6785351, 6785352, 6785353, 6785354, 6785355, 6785356, 6785357,
+             6785358, 6785359, 6785360]
+FIRST_OR_OLIS = 2007
+
+def pages_or(prop):
+    # Who sits now (5 Dec 2026): Oregon Constitution art. IV, sec. 4(1): "The term of each Senator and Representative shall
+    # commence on the second Monday in January following his election" - the members elected on 2026-11-03 take office on
+    # 2027-01-11, so the 2025-2026 (83rd Legislative Assembly) members sit now. Read from OLIS (the Legislature's own
+    # Oregon Legislative Information System, api.oregonlegislature.gov OData): the Legislators list of the default
+    # session, 2025I1 (the 2025-2026 interim). That list keeps a member who left (Senate 26: Bonham and his appointed
+    # successor Drazan), so every seat is checked against the Legislature's website member lists
+    # (oregonlegislature.gov/senate/Pages/SenatorsAll.aspx, /house/Pages/RepresentativesAll.aspx), and where the interim
+    # list holds two people for one seat, the one the website names sits.
+    # Service: OLIS Legislators list of every session from 2007R1 (one row per seat, as the session ended or as now); a
+    # member on any list of a biennium (odd year B and B+1) is taken to have served B and B+1 (as the OH reader). A session
+    # list drops a member who left mid-session (House 26: Neron, who moved to the Senate in May 2025, is on no 2025 House
+    # list), so where a proposal span starts in a year (2007 on) that the lists leave out, OLIS floor votes
+    # (MeasureVotes, VoteName "Rep|Sen <code>") in that chamber in that year's sessions are read, and a vote adds the year.
+    # Before 2007: the Oregon State Archives (Secretary of State) "Oregon Legislators and Staff Guide", one PDF per
+    # session 1985-2005, House and Senate member tables; a member there is matched by surname + a given name that agrees.
+    # A regular session in odd year Y gives Y and Y+1; a special session in an even year gives that year.
+    def jget(url, f, min_bytes):
+        fetch(url, f, min_bytes, 1.2)
+        return json.load(open(f))['value']
+    gfold = lambda s: [w for w in re.sub(r'[^a-z ]', ' ', unicodedata.normalize('NFKD', (s or '').lower().replace('-', ' ')).encode('ascii', 'ignore').decode()).split() if w not in ('jr', 'sr', 'ii', 'iii', 'iv')]
+    nick = {'cindy': 'cynthia', 'jack': 'john', 'tom': 'thomas', 'jim': 'james', 'bob': 'robert', 'bill': 'william',
+            'dick': 'richard', 'peggy': 'margaret', 'ted': 'edward', 'chuck': 'charles', 'hank': 'henry', 'betsy': 'elizabeth'}
+    def gagree(a, b):
+        same = lambda x, y: x.startswith(y) or y.startswith(x) or (len(x) >= 3 and len(y) >= 3 and x[:3] == y[:3]) or nick.get(x) == y or nick.get(y) == x
+        return any(same(x, y) for x in gfold(a) for y in gfold(b))
+    def runs(ys):
+        out = []
+        for y in sorted(ys):
+            if out and y == out[-1][1] + 1: out[-1][1] = y
+            else: out.append([y, y])
+        return out
+    sess = json.load(open(cache + '/or-sessions.json'))['value'] if os.path.exists(cache + '/or-sessions.json') else None
+    if not sess: sess = jget(f'{OR_API}/LegislativeSessions?$format=json', f'{cache}/or-sessions.json', 5000)
+    keys = sorted(s['SessionKey'] for s in sess)
+    default = [s['SessionKey'] for s in sess if s['DefaultSession']]
+    if default != ['2025I1']: sys.exit(f'OR: default session is {default}, not 2025I1; refusing to judge')
+    lists = {}
+    for k in keys:
+        rows = jget(f"{OR_API}/LegislativeSessions('{k}')/Legislators?$format=json", f'{cache}/or-leg-{k}.json', 60)
+        if rows and len(rows) < 85: sys.exit(f'OR {k}: {len(rows)} legislators; refusing to judge')
+        if not rows: print(f'OR {k}: OLIS lists no legislators for this session (skipped)')
+        lists[k] = rows
+    if min(int(k[:4]) for k in keys if lists[k]) != FIRST_OR_OLIS: sys.exit('OR: OLIS first session moved; refusing to judge')
+    # the website lists (who sits now)
+    site = {}
+    for chn, page in (('S', 'senate/Pages/SenatorsAll.aspx'), ('H', 'house/Pages/RepresentativesAll.aspx')):
+        f = f'{cache}/or-{"senators" if chn == "S" else "reps"}.html'; fetch(f'https://www.oregonlegislature.gov/{page}', f, 150000, 1.2)
+        t = open(f, errors='ignore').read()
+        obj, _ = json.JSONDecoder().raw_decode(t[t.index('ListData = ') + len('ListData = '):])
+        for r in obj['Row']:
+            b = html.unescape(re.sub(r'<[^>]+>', ' ', r.get('Quick_x0020_Contact_x0020_Inform') or r.get('MemberContact') or '')).replace('\u200b', '')
+            m = re.search(r'District:\s*(\d+)', b)
+            if not m: sys.exit(f'OR website {chn}: no district for {r["URL.desc"]!r}; refusing to judge')
+            site.setdefault((chn, m.group(1)), []).append(re.sub(r'^(Senator|Representative)\s+', '', r['URL.desc'].replace('\u200b', '').strip()))
+        if len([1 for k in site if k[0] == chn]) != (30 if chn == 'S' else 60): sys.exit(f'OR website {chn}: not every seat listed; refusing to judge')
+    cur = {}
+    for x in lists['2025I1']: cur.setdefault((x['Chamber'], x['DistrictNumber']), []).append(x)
+    for seat, xs in sorted(cur.items()):
+        w = site.get(seat, [])
+        named = [x for x in xs if any(set(gfold(x['LastName'])) & set(gfold(n)) for n in w)]
+        if len(xs) > 1: print(f'OR {seat}: OLIS 2025I1 lists {[x["FirstName"] + " " + x["LastName"] for x in xs]}; the website names {w}')
+        if not named and len(xs) == 1:  # one member on both lists, spelled differently (S 27: website 'Braodman', OLIS 'Broadman')
+            notes.append(f'OR {"-".join(seat)}: OLIS 2025I1 {xs[0]["FirstName"]} {xs[0]["LastName"]} vs website {w}: surname spelled differently; OLIS taken')
+            named = xs
+        if len(named) != 1: notes.append(f'OR {seat}: OLIS 2025I1 {[x["FirstName"] + " " + x["LastName"] for x in xs]} vs website {w}; seat not judged'); cur[seat] = None
+        else:
+            cur[seat] = named[0]
+            if not gagree(named[0]['FirstName'], ' '.join(w)): notes.append(f'OR {seat}: OLIS {named[0]["FirstName"]} {named[0]["LastName"]} vs website {w}: given names differ')
+            elif len(xs) > 1: notes.append(f'OR {"-".join(seat)}: the 2025-2026 interim list also holds {[x["FirstName"] + " " + x["LastName"] for x in xs if x is not named[0]]} (left); the website names {w}')
+    # the State Archives guides
+    guide = []  # (year set, chamber, 'Surname, Given', record id)
+    for rid in OR_GUIDES:
+        url = f'https://records.sos.state.or.us/ORSOSWebDrawer/Record/{rid}/File/document'
+        f = f'{cache}/or-guide-{rid}.pdf'; fetch(url, f, 150000, 1.5)
+        tx = f'{cache}/or-guide-{rid}.txt'
+        subprocess.run(['pdftotext', '-layout', f, tx], check=True)
+        yrs, sec, col0, ent, cnt = None, None, 0, None, {}
+        def close():
+            if ent and sec and yrs: guide.append((yrs, sec, re.sub(r'\s+', ' ', ' '.join(ent)).strip(), rid)); cnt[(min(yrs), sec)] = cnt.get((min(yrs), sec), 0) + 1
+        for ln in open(tx, errors='ignore').read().split('\n'):
+            h = re.match(r'\s*(\d{4}) ((?:[A-Za-z]+ )*?)Sessions? \(', ln)
+            if h:
+                close(); ent = None; y = int(h.group(1))
+                yrs = {y, y + 1} if 'Regular' in h.group(2) and y % 2 else {y}; sec = None; continue
+            if ln.strip() in ('House', 'Senate') and not ln.startswith('   '):
+                close(); ent = None; sec = 'lower' if ln.strip() == 'House' else 'upper'; continue
+            if re.match(r'\s*Legislator\s+Residence', ln): col0 = ln.index('Legislator'); continue
+            if not sec or not ln.strip() or ln.startswith('More information'): continue
+            ind = len(ln) - len(ln.lstrip())
+            if ind > col0 + 3: continue
+            first = re.sub(r'^\d+\s*', '', re.split(r'\s{2,}', ln.strip())[0])
+            if re.search(r'\S\s{2,}\d{1,2}(?:\s{2,}|\s+[A-Z]{1,3}\s*$)', ln):
+                close(); ent = [first]
+            elif ent is not None and first and not first.isdigit():
+                ent.append(first)
+        close()
+        for (y, s), n in cnt.items():
+            if n < (55 if s == 'lower' else 28): sys.exit(f'OR guide {rid} {y} {s}: only {n} members read; refusing to judge')
+        print(f'OR guide {rid}: ' + ', '.join(f'{y} {s} {n}' for (y, s), n in sorted(cnt.items())))
+    if {min(g[0]) for g in guide} != {1985, 1987, 1989, 1990, 1991, 1992, 1993, 1995, 1996, 1997, 1999, 2001, 2002, 2003, 2005}:
+        sys.exit(f'OR guides: session years read {sorted({min(g[0]) for g in guide})}; refusing to judge')
+    pages = {}
+    chs = {'upper': 'S', 'lower': 'H'}
+    for ch, dist in sorted(seats_of(prop)):
+        url = f"{OR_API}/LegislativeSessions('2025I1')/Legislators"
+        me = cur.get((chs[ch], dist))
+        if not me:
+            pages[(ch, dist)] = {'name': None, 'ranges': {}, 'url': url, 'raw': None}; continue
+        name = f"{me['FirstName']} {me['LastName']}"
+        lnames = set(gfold(me['LastName']))
+        ys, raw, codes = {}, {}, {'upper': set(), 'lower': set()}
+        for k in keys:
+            for x in lists[k]:
+                if set(gfold(x['LastName'])) & lnames and gagree(x['FirstName'], me['FirstName']):
+                    c = 'upper' if x['Chamber'] == 'S' else 'lower'
+                    b = int(k[:4]) - (int(k[:4]) + 1) % 2
+                    ys.setdefault(c, set()).update({b, b + 1})
+                    raw.setdefault(c, []).append(k); codes[c].add(x['LegislatorCode'])
+                    lnames |= set(gfold(x['LastName']))
+        # the proposal spans for this seat's person, to find years the session lists leave out (OLIS years only)
+        mine = [p for p in prop['proposals'] if 'seated' in p['kinds'] and p['openstates_id'] and any(not s['service_end'] and (s['chamber'], s['district']) == (ch, dist) for s in p['spans'])]
+        for p in mine:
+            for s in p['spans']:
+                if not s['service_start']: continue
+                y = int(s['service_start'][:4]); c = s['chamber']
+                if y < FIRST_OR_OLIS or any(a - 1 <= y <= b for a, b in runs(ys.get(c, set()))): continue
+                pre = 'Sen' if c == 'upper' else 'Rep'
+                vn = sorted(codes[c] | {f'{pre} {x["LastName"]}' for k in keys for x in lists[k] if set(gfold(x['LastName'])) & lnames and gagree(x['FirstName'], me['FirstName'])} | {f'{pre} {me["LastName"]}'})
+                for k in [k for k in keys if int(k[:4]) == y]:
+                    for v in vn:
+                        q = urllib.parse.quote(f"SessionKey eq '{k}' and Chamber eq '{chs[c]}' and VoteName eq '{v}'")
+                        rows = jget(f'{OR_API}/MeasureVotes?$format=json&$top=1&$orderby=ActionDate&$filter={q}', f'{cache}/or-votes-{k}-{chs[c]}-{v.replace(" ", "_")}.json', 60)
+                        if rows:
+                            print(f'OR {ch} {dist} {name}: no {c} session list in {y}; floor vote "{v}" {rows[0]["ActionDate"]} {rows[0]["MeasurePrefix"]} {rows[0]["MeasureNumber"]} ({k}) adds {y}')
+                            ys.setdefault(c, set()).add(y); raw.setdefault(c, []).append(f'{k} vote {rows[0]["ActionDate"][:10]}')
+                            break
+                    else: continue
+                    break
+                else:
+                    if not any(a - 1 <= y <= b for a, b in runs(ys.get(c, set()))): print(f'OR {ch} {dist} {name}: no {c} list or floor vote in {y} (names tried {vn})')
+        # before 2007: the Archives guides. The guides give no birth date or middle name, so a guide run that ends more than
+        # a biennium before the person's first OLIS year may be a namesake (Senate 6: Cedric Hayden, House 1985-1996 and
+        # 2001-2002 in the guides, OLIS from 2015): it is not taken, and a NOTE says so (fail closed: we lose only years).
+        gl, gy = [], {}
+        for yrs, c, nm, rid in guide:
+            if min(yrs) >= FIRST_OR_OLIS: continue
+            sur, _, giv = nm.partition(',')
+            if set(gfold(sur)) & lnames and gagree(giv, me['FirstName']):
+                gy.setdefault(c, set()).update(yrs); gl.append(f'{min(yrs)} {"Senate" if c == "upper" else "House"} "{nm}"')
+        if gl:
+            o1 = min(min(v) for v in ys.values()) if ys else None
+            if o1 is None or max(max(v) for v in gy.values()) < o1 - 2:
+                notes.append(f'OR {ch} {dist} {name}: Archives guide entries {gl} end before {o1 - 2 if o1 else "-"}, apart from the OLIS years (from {o1}); possibly a namesake - not taken')
+            else:
+                for c, v in gy.items(): ys.setdefault(c, set()).update(v)
+                raw['guide'] = gl
+                if min(min(v) for v in gy.values()) == 1985: notes.append(f'OR {ch} {dist} {name}: in the 1985 guide (the earliest read); service may start earlier')
+            print(f'OR {ch} {dist} {name}: Archives guide entries: {gl}')
+        pages[(ch, dist)] = {'name': name, 'ranges': {c: runs(v) for c, v in ys.items() if v}, 'url': url,
+                             'raw': '; '.join(f'{c}: {" ".join(v)}' for c, v in raw.items())}
+    return pages
+
+
+FIRST_SD = 1997  # the earliest session sdlegislature.gov/api/Sessions lists (SessionId 45, the 72nd, 1997)
+SD_SEAT_YEAR = 2026  # who sits: the 2026 (101st) session list; terms begin "the first Monday of January succeeding
+                     # their election" (SDCL 3-1-2), so the members elected 2026-11-03 take their seats on 2027-01-04
+
+def pages_sd(prop):
+    # Who sits: the South Dakota Legislature's (Legislative Research Council) member list for the 2026 session,
+    # sdlegislature.gov/api/SessionMembers/Session/<id> (rows with an InactiveDate skipped). The API already marks the
+    # 2027 (102nd) session "CurrentSession", but SDCL 3-1-2 starts the new terms on the first Monday of January, so the
+    # 2027 list is read only to show which seats change in January.
+    # Service from FIRST_SD: the same API's member list for every session (regular and special) from 1997 to NOW, joined by
+    # the API's PersonId: a person on session Y's list sat in that chamber in year Y.
+    # Service before FIRST_SD: the Legislature's historical listing (sdlegislature.gov/api/Historical/AllFlatMembers, the
+    # "Historical Listing" page) matched by surname + given name, then that member's record
+    # (sdlegislature.gov/api/Historical/Member/<MemberId>, MemberServices: Body H|S, StartYear, EndYear). That record is
+    # not kept up to date for members still serving (Amber Arlint: House 2023-2024, though she sits in 2026), so for
+    # years from FIRST_SD on it is only compared with the session lists, and every disagreement is a NOTE.
+    api = 'https://sdlegislature.gov/api'
+    nk = lambda s: re.sub(r'[^a-z ]', ' ', html.unescape(s or '').replace('\xa0', ' ').lower().replace('-', ' ')).split()
+    def runs(ys):
+        out = []
+        for y in sorted(ys):
+            if out and y == out[-1][1] + 1: out[-1][1] = y
+            else: out.append([y, y])
+        return out
+    nick = {'mike': 'michael', 'liz': 'elizabeth', 'jim': 'james', 'tom': 'thomas', 'bob': 'robert', 'bill': 'william',
+            'dick': 'richard', 'chuck': 'charles', 'jack': 'john', 'ted': 'edward', 'peggy': 'margaret', 'hank': 'henry'}
+    def given_ok(a, b):  # some given name starts the other, or the two share three letters, or a nickname pairs them
+        return any(x.startswith(y) or y.startswith(x) or (len(x) >= 3 and len(y) >= 3 and x[:3] == y[:3])
+                   or nick.get(x) == y or nick.get(y) == x for x in nk(a) for y in nk(b))
+    f = f'{cache}/sd-sessions.json'; fetch(f'{api}/Sessions', f, 10000, 1.2)
+    sess = [s for s in json.load(open(f)) if int(s['Year'][:4]) <= NOW]
+    years = sorted({int(s['Year'][:4]) for s in sess})
+    if years[0] != FIRST_SD or years != list(range(FIRST_SD, NOW + 1)): sys.exit(f'SD: session years {years}, not {FIRST_SD}-{NOW}; refusing to judge')
+    person, lists = {}, {}
+    for s in sess:
+        f = f'{cache}/sd-sm-{s["SessionId"]}.json'; fetch(f'{api}/SessionMembers/Session/{s["SessionId"]}', f, 60000, 1.2)
+        rows = json.load(open(f)); lists[s['SessionId']] = rows
+        if sum(r['MemberType'] == 'S' for r in rows) < 35 or sum(r['MemberType'] == 'H' for r in rows) < 70:
+            sys.exit(f'SD session {s["Year"]}: {len(rows)} members, fewer than 35 S + 70 H; refusing to judge')
+        y = int(s['Year'][:4])
+        for r in rows:
+            p = person.setdefault(r['PersonId'], {'names': set(), 'svc': {}})
+            p['names'].add(r['Name']); p['svc'].setdefault('upper' if r['MemberType'] == 'S' else 'lower', set()).add(y)
+    by_name = {}
+    for k, p in person.items():
+        for n in p['names']: by_name.setdefault(n, set()).add(k)
+    for n, ks in by_name.items():
+        if len(ks) > 1: print(f'SD: the session lists give {n!r} several PersonIds {sorted(ks)} (their years: {[{c: runs(v) for c, v in person[k]["svc"].items()} for k in sorted(ks)]}); joined per member below')
+    seat_s = [s for s in sess if s['Year'] == str(SD_SEAT_YEAR)]
+    if len(seat_s) != 1: sys.exit(f'SD: no single {SD_SEAT_YEAR} regular session; refusing to judge')
+    sit = [r for r in lists[seat_s[0]['SessionId']] if not r['InactiveDate']]
+    left = [r for r in lists[seat_s[0]['SessionId']] if r['InactiveDate']]
+    for r in left: notes.append(f'SD {SD_SEAT_YEAR} list: {r["Name"]} ({r["MemberType"]} {r["District"]}) inactive from {r["InactiveDate"]}')
+    roster = {}
+    for r in sit: roster.setdefault(('upper' if r['MemberType'] == 'S' else 'lower', r['District'].lstrip('0')), []).append(r)
+    for (c, dd), rs in sorted(roster.items()):
+        want = 1 if c == 'upper' or dd[-1:] in ('A', 'B') else 2
+        if len(rs) != want: sys.exit(f'SD {c} {dd}: {len(rs)} members on the {SD_SEAT_YEAR} list, expected {want}; refusing to judge')
+    if len(roster) != 35 + 37: sys.exit(f'SD: {len(roster)} seats on the {SD_SEAT_YEAR} list; refusing to judge')
+    # the 2027 (102nd) list, for information: the seats that change on 2027-01-04
+    nxt = [s for s in json.load(open(f'{cache}/sd-sessions.json')) if s['Year'] == str(SD_SEAT_YEAR + 1)]
+    if nxt:
+        f = f'{cache}/sd-sm-{nxt[0]["SessionId"]}.json'; fetch(f'{api}/SessionMembers/Session/{nxt[0]["SessionId"]}', f, 60000, 1.2)
+        now_ids = {r['PersonId'] for r in sit}; new = [r for r in json.load(open(f)) if r['PersonId'] not in now_ids]
+        print(f'SD: the {SD_SEAT_YEAR + 1} list (terms from 2027-01-04) has {len(new)} people not sitting now: ' + ', '.join(f'{r["MemberType"]} {r["District"]} {r["Name"]}' for r in new))
+    # every seat we hold must be on the roster, and every roster seat must be one we hold
+    ours = {}
+    for p in prop['proposals']:
+        if 'seated' in p['kinds'] and p['openstates_id']:
+            for s in p['spans']:
+                if not s['service_end']: ours.setdefault((s['chamber'], s['district']), []).append(p['full_name'])
+    for k in sorted(set(roster) | set(ours)):
+        a = sorted(nk(n)[-1] for n in ours.get(k, [])); b = sorted(nk(r['LastName'])[-1] for r in roster.get(k, []))
+        if a != b: print(f'SD seat {k}: ours {ours.get(k)} vs the {SD_SEAT_YEAR} list {[r["Name"] for r in roster.get(k, [])]}')
+    # the historical listing, for service before FIRST_SD
+    f = f'{cache}/sd-hist-allflat.json'; fetch(f'{api}/Historical/AllFlatMembers', f, 1000000, 1.2)
+    flat = [m for m in json.load(open(f)) if m['MemberType'] == 'Statehood']
+    pages, n_pre, n_merged = {}, 0, 0
+    for (ch, dist) in sorted(seats_of(prop)):
+        out = []
+        for r in roster.get((ch, dist), []):
+            nm = f'{r["FirstName"]} {r["LastName"]}'.strip()
+            pp = person[r['PersonId']]; ys = {c: set(v) for c, v in pp['svc'].items()}
+            raw = [f'session lists {FIRST_SD}-{NOW}, PersonId {r["PersonId"]} {sorted(pp["names"])}: ' + '; '.join(f'{c} {runs(v)}' for c, v in sorted(ys.items()))]
+            sur = nk(r['LastName'])[-1]; mine = set().union(*ys.values())
+            # other PersonIds on the session lists with our surname and an agreeing given name: the API gives a member who
+            # returns after a gap a new PersonId (Liz May: 313 for 2013-2018, 18421 from 2021), so these may be the same person
+            same_name = lambda n: nk(n.split(',')[0])[-1:] == [sur] and given_ok(n.split(',', 1)[-1], r['FirstName'])
+            q = {k: p for k, p in person.items() if k != r['PersonId'] and any(same_name(n) for n in p['names'])}
+            for k, p in list(q.items()):
+                if set().union(*p['svc'].values()) & mine:
+                    notes.append(f'SD {ch} {dist} {nm}: PersonId {k} {sorted(p["names"])} sat in the same years; another person, not merged'); del q[k]
+            qys = set().union(mine, *[set().union(*p['svc'].values()) for p in q.values()])
+            cand = [m for m in flat if nk(m['LastName']) and nk(m['LastName'])[-1] == sur and given_ok(m['FirstName'], r['FirstName'])
+                    and any(m['StartYear'] <= y <= (m['EndYear'] or NOW) for y in qys)]
+            if len(cand) > 1: cand = [m for m in cand if any(m['StartYear'] <= y <= (m['EndYear'] or NOW) for y in mine)] or cand
+            hys = None
+            if len(cand) != 1:
+                notes.append(f'SD {ch} {dist} {nm}: {len(cand)} historical-listing entries match by name and years {[(m["MemberId"], m["Name"]) for m in cand]}; service before {FIRST_SD} unchecked')
+            else:
+                mid = cand[0]['MemberId']
+                f = f'{cache}/sd-hist-member-{mid}.json'; fetch(f'{api}/Historical/Member/{mid}', f, 300, 1.2)
+                hm = json.load(open(f))
+                if hm.get('MemberId') != mid or 'MemberServices' not in hm: sys.exit(f'SD historical member {mid}: unexpected record; refusing to judge')
+                hraw, hys = [], {}
+                for sv in hm['MemberServices']:
+                    hraw.append(f'{sv["Body"]} {sv["StartYear"]}-{sv["EndYear"] or ""}')
+                    if sv['Body'] not in ('H', 'S'): notes.append(f'SD {ch} {dist} {nm}: historical service {sv["StartYear"]}-{sv["EndYear"]} has body {sv["Body"]!r}; ignored'); continue
+                    hys.setdefault('upper' if sv['Body'] == 'S' else 'lower', set()).update(range(sv['StartYear'], (sv['EndYear'] or NOW) + 1))
+                hline = f'historical MemberId {mid} ({cand[0]["Name"].replace(chr(160), " ").strip()}): ' + ', '.join(hraw); raw.append(hline)
+            # merge another PersonId only when the historical record puts this member in that chamber in every one of its years
+            for k, p in q.items():
+                ok = hys is not None and all(y in hys.get(c, set()) for c, v in p['svc'].items() for y in v)
+                desc = f'PersonId {k} {sorted(p["names"])} ' + '; '.join(f'{c} {runs(v)}' for c, v in sorted(p['svc'].items()))
+                if ok:
+                    for c, v in p['svc'].items(): ys.setdefault(c, set()).update(v)
+                    raw.append('merged ' + desc); n_merged += 1
+                    print(f'SD {ch} {dist} {nm}: merged {desc} (same surname and given name, no shared year, inside the historical record)')
+                else: notes.append(f'SD {ch} {dist} {nm}: {desc} has our name but the historical record does not cover it; not merged')
+            lists_ys = {c: set(v) for c, v in ys.items()}
+            if hys is not None:
+                for c, v in hys.items():
+                    pre = {y for y in v if y < FIRST_SD}
+                    if pre: ys.setdefault(c, set()).update(pre); n_pre += 1
+                    extra = sorted(y for y in v if y >= FIRST_SD and y not in lists_ys.get(c, set()))
+                    if extra: notes.append(f'SD {ch} {dist} {nm}: the historical record has {c} years {runs(extra)} that the session lists do not (not used)')
+                for c, v in lists_ys.items():
+                    miss = sorted(y for y in v if y not in hys.get(c, set()) and y < max(hys.get(c, {0})))
+                    if miss: notes.append(f'SD {ch} {dist} {nm}: the session lists have {c} years {runs(miss)} that the historical record does not')
+                if FIRST_SD in set().union(*lists_ys.values()): print(f'SD {ch} {dist} {nm}: on the {FIRST_SD} list; {hline}')
+            out.append({'name': nm, 'ranges': {c: runs(v) for c, v in ys.items() if v},
+                        'url': f'https://sdlegislature.gov/Legislators/Profile/{r["SessionMemberId"]}/Detail', 'raw': ' || '.join(raw)})
+        if not out: notes.append(f'SD {ch} {dist}: nobody on the {SD_SEAT_YEAR} list')
+        pages[(ch, dist)] = out if len(out) > 1 else (out[0] if out else {'name': None, 'ranges': {}, 'url': None, 'raw': None})
+    print(f'SD: {n_pre} chamber records extended before {FIRST_SD} from the historical listing; {n_merged} PersonIds merged by name')
+    return pages
+
+ND_ASM = 70  # the Legislative Assembly sitting now: terms begin December 1 after the election (Const. art. IV, sec. 7), so the
+             # members elected 2026-11-03 took their seats on 2026-12-01; ndlegis.gov labels "2027-28 (70th) (Current)"
+ND_BIO_FROM = 1997  # biography pages list Assemblies from the 55th (1997) on; earlier service is read from Dakota Lawmakers
+
+def pages_nd(prop):
+    # Who sits now: the Legislative Council's 70th Assembly "Members by District" page
+    # (www.ndlegis.gov/assembly/70-2027/regular/members/members-by-district), one card per member: chamber, name, district
+    # ("District 4B"), and a link to the member's biography. The 70th is the Assembly in office since 2026-12-01 (Const.
+    # art. IV, sec. 7: "The terms of members of the legislative assembly begin on the first day of December following their
+    # election"); the site's own menu marks it "(Current)", its cards mark first-term members "NEW", and it differs from the
+    # 69th (2025) page in exactly the seats turned over in 2026.
+    # Service: each biography (www.ndlegis.gov/biography/<slug>) lists every Assembly session the member sat in, with the
+    # chamber: "69th Legislative Assembly - Regular Session (2025) Regular House of Representatives ... District 5". Assembly
+    # n's regular session meets in year Y = 2n + 1887 and its members serve Dec 1 of Y-1 to Nov 30 of Y+1 (hi below), so a
+    # member of Assembly n in a chamber gets [Y, Y+1] there (special sessions of the same Assembly add nothing). The set of
+    # years read is checked against the page's own "Assembly Sessions by Year" list.
+    # Before 1997 (the biographies start at the 55th Assembly): the Legislative Council library's "Dakota Lawmakers"
+    # (www.ndlegis.gov/sites/default/files/resource/library/dakota-lawmakers.pdf, every legislator since territorial days,
+    # "senate (1995-2002; 2007-"), read only for a member whose biography starts in 1997, matched by surname + a given name,
+    # and only for years before 1997. Other offices it lists (speaker, governor, Congress) are ignored.
+    import unicodedata
+    base = 'https://www.ndlegis.gov'
+    fold = lambda s: re.sub(r'[^a-z ]', ' ', unicodedata.normalize('NFKD', (s or '').lower().replace('-', ' ')).encode('ascii', 'ignore').decode())
+    rf = f'{cache}/nd-mbd-{ND_ASM}.html'
+    fetch(f'{base}/assembly/{ND_ASM}-{2 * ND_ASM + 1887}/regular/members/members-by-district', rf, 200000, 1.5)
+    t = open(rf, errors='ignore').read()
+    if f'{2 * ND_ASM + 1887}-{str(2 * ND_ASM + 1888)[2:]} ({ND_ASM}th) (Current)' not in t: sys.exit(f'ND: {rf} does not mark the {ND_ASM}th Assembly current')
+    cards = re.findall(r'<a href="/biography/([a-z0-9-]+)">.*?member-chamber">(Senator|Representative)</div>\s*<div class="strong member-name">([^<]+)</div>.*?<div class="district">\s*District (\w+)', t, re.S)
+    if len(cards) != 141: sys.exit(f'ND: {len(cards)} member cards on the roster, expected 141 (47 Senate + 94 House)')
+    dl = None
+    def dakota(name):  # pre-1997 ranges per chamber from Dakota Lawmakers, and the raw entry
+        nonlocal dl
+        if dl is None:
+            pf = f'{cache}/nd-dakota-lawmakers.pdf'
+            fetch(f'{base}/sites/default/files/resource/library/dakota-lawmakers.pdf', pf, 700000, 1.5)
+            dl = subprocess.run(['pdftotext', pf, '-'], capture_output=True, text=True, check=True).stdout
+            if 'DAKOTA LAWMAKERS' not in dl or 'Mathern, Tim' not in dl: sys.exit('ND: Dakota Lawmakers text not as expected')
+        sur = fold(name).split()[-1]
+        hits = []
+        # an entry: "Surname, Given ..." then "(birth- ) Town"; stream order can glue a name to the open range before it
+        # ("house (1999Porter, William H."), so the name is found anywhere, not only at a line start
+        for m in re.finditer(r'([A-Z][A-Za-z\'\- ]+), ([^\n(]+)\n\((?:\d{4})?-', dl):
+            giv = [w for w in fold(m.group(2)).split() if w not in ('jr', 'sr')]; ours = fold(name).split()[:-1]
+            # given_agrees is defined after the readers run; the same three-letter test, inline
+            if fold(m.group(1)).split()[-1:] != [sur] or not any(x[:3] == y[:3] or {x, y} == {'mike', 'michael'} for x in giv for y in ours): continue
+            end = re.search(r'\n[A-Z][A-Za-z\'\- ]+, [^\n(]+\n\( ?(?:\d{4})? ?-', dl[m.end():])
+            e = dl[m.start(): m.end() + (end.start() if end else 300)]
+            glued = re.search(r'\(\d{4}([A-Z][A-Za-z\'\- ]+, [^\n(]+\n\((?:\d{4})?-)', e[1:])  # "house (1997Welander, Alfred"
+            hits.append(e[: glued.start(1) + 1] if glued else e)
+        if len(hits) != 1: return None, f'{len(hits)} Dakota Lawmakers entries'
+        raw = re.sub(r'\s+', ' ', hits[0]).strip(); rg = {}
+        for cm in re.finditer(r'(?<![A-Za-z.-])(house|senate) \(([0-9;\- ]+)(\)?)', raw):
+            items = [x.strip() for x in cm.group(2).split(';') if x.strip()]
+            for k, it in enumerate(items):
+                y = re.fullmatch(r'(\d{4})(?:-(\d{2,4})?)?', it.replace(' ', ''))
+                if not y: return None, f'unreadable item {it!r}'
+                a = int(y.group(1))
+                if y.group(2): b = year2(y.group(1), y.group(2))
+                elif '-' in it or (k == len(items) - 1 and not cm.group(3)): b = NOW  # "2007-" or glued "2007pres." = open
+                else: b = a
+                if a < ND_BIO_FROM: rg.setdefault('lower' if cm.group(1) == 'house' else 'upper', []).append([a, min(b, ND_BIO_FROM - 1)])
+        return rg, raw
+    pages = {}
+    for slug, title, name, dist in cards:
+        ch = 'upper' if title == 'Senator' else 'lower'
+        url = f'{base}/biography/{slug}'; bf = f'{cache}/nd-bio-{slug}.html'
+        fetch(url, bf, 60000, 1.5)
+        b = text(bf)
+        if 'Assembly Sessions by Year' not in b: sys.exit(f'ND: {url} has no "Assembly Sessions by Year"')
+        hdr = re.search(r'Breadcrumb Home .+? (Senator|Representative) (.+?) Biography ', b)
+        if not hdr or hdr.group(1) != title: notes.append(f'ND {slug}: biography title {hdr and hdr.group(1)!r}, roster {title!r}')
+        listed = {int(y) for y in re.findall(r'\b(\d{4})\b', re.search(r'Assembly Sessions by Year ((?:\d{4} )+)', b).group(1))}
+        ranges, raw, seen = {}, [], set()
+        for m in re.finditer(r'(\d+)(?:st|nd|rd|th) Legislative Assembly - (?:Regular|Special) Session \(([^)]*)\) (?:Regular|Special Legislative Session(?:-\d)?) (Senate|House of Representatives) ', b):
+            n = int(m.group(1)); c = 'upper' if m.group(3) == 'Senate' else 'lower'; y = 2 * n + 1887
+            raw.append(m.group(0).strip())
+            if (n, c) in seen: continue
+            seen.add((n, c)); ranges.setdefault(c, []).append([y, y + 1])
+        if {y for (n, _) in seen for y in [2 * n + 1887]} != listed:
+            notes.append(f'ND {slug}: Assemblies read {sorted({2 * n + 1887 for n, _ in seen})} differ from the page list {sorted(listed)}; not judged')
+            ranges = {}
+        if (ND_ASM, ch) not in seen: notes.append(f'ND {slug}: biography has no {ND_ASM}th Assembly {ch} entry')
+        if ranges and min(a for r in ranges.values() for a, _ in r) <= ND_BIO_FROM:
+            rg, dr = dakota(name)
+            if rg is None: notes.append(f'ND {slug} ({name}): biography starts in {ND_BIO_FROM}; before it unread ({dr})')
+            else:
+                raw.append('Dakota Lawmakers: ' + dr)
+                for c, r in rg.items(): ranges.setdefault(c, []).extend(r)
+                print(f'ND pre-{ND_BIO_FROM} {name}: {dr!r} -> {rg}')
+        for c in ranges: ranges[c].sort()
+        pg = {'name': name.strip(), 'ranges': ranges, 'url': url, 'raw': ' | '.join(raw)}
+        key = (ch, dist)
+        if ch == 'lower' and not dist[-1].isalpha(): pages.setdefault(key, []).append(pg)  # two-member House district
+        elif key in pages: sys.exit(f'ND: two members on single seat {key}')
+        else: pages[key] = pg
+    for k, v in pages.items():
+        if isinstance(v, list) and len(v) != 2: notes.append(f'ND {k}: {len(v)} members on the roster, expected 2')
+    for k in sorted(seats_of(prop) - set(pages)): notes.append(f'ND {k}: a seat in our proposal not on the {ND_ASM}th roster')
+    return pages
+
 READER = {'KY': (pages_ky, 'the Kentucky General Assembly member profiles (legislature.ky.gov, "Service" line)'),
           'MS': (pages_ms, 'the Mississippi Legislature member gallery for the 2026 session (www.legislature.ms.gov/member) and member files (billstatus.ls.state.ms.us/members, LEG_EXP)'),
           'UT': (pages_ut, f'the Utah Legislature member list (le.utah.gov/data/legislators.json, "serviceStart") and rosters by year (le.utah.gov/asp/roster/roster.asp, {FIRST_UT} to {NOW})'),
@@ -2659,7 +3168,11 @@ READER = {'KY': (pages_ky, 'the Kentucky General Assembly member profiles (legis
           'ID': (pages_id, 'who sits: the Idaho Legislature House and Senate membership pages (legislature.idaho.gov/house/house-membership/ and /senate/senate-membership/, the term that began 2026-12-01); service: each member page (legislature.idaho.gov/legislators/<id>/, Profile: "Nth term" in the current chamber and "(Served N terms, House|Senate YYYY-YYYY)" for earlier stints, joined with the same lines in the 2026 Legislative Directory, legislature.idaho.gov/wp-content/uploads/sessioninfo/2026/directory/Legislative_Directory.pdf)'),
           'KS': (pages_ks, f'who sits: the Kansas Legislature member lists for the 2025-2026 biennium (www.kslegislature.gov/{KS_BIEN}/house/representatives/ and /senate/senators/); service: the "Terms" card on each member page (www.kslegislature.gov/{KS_BIEN}/legislators/<id>/, years per chamber); browser-captured, the site refuses curl behind a Cloudflare challenge; for a page with no Terms card, the {KS_PREV} lists'),
           'NV': (pages_nv, 'who sits: the Nevada Legislature current member lists (www.leg.state.nv.us/App/Legislator/A/Assembly/Current and /Senate/Current; checked equal to the 84th (2027) session lists, with the lists\' vacancy remarks); service: each member page (www.leg.state.nv.us/App/Legislator/A/Assembly|Senate/Current/<district>), the "Legislative Service" lines "Nevada Assembly, ..." / "Nevada Senate, ..." (Legislative Counsel Bureau)'),
-          'WI': (pages_wi, f'who sits: the Wisconsin Legislature member lists for the {WI_BIEN} biennium (docs.legis.wisconsin.gov/{WI_BIEN}/legislators/assembly and /senate); service from {FIRST_WI}: the Legislature\'s Legislator Histories (docs.legis.wisconsin.gov/legislators/N, every biennium per chamber and district); service before {FIRST_WI}: the Wisconsin Blue Book 2025-2026 (Legislative Reference Bureau), State legislators biographies, "Previous office" and "Current office" (docs.legis.wisconsin.gov/misc/lrb/blue_book/2025_2026/030_state_legislators.pdf; prose, every sentence printed)')}
+          'WI': (pages_wi, f'who sits: the Wisconsin Legislature member lists for the {WI_BIEN} biennium (docs.legis.wisconsin.gov/{WI_BIEN}/legislators/assembly and /senate); service from {FIRST_WI}: the Legislature\'s Legislator Histories (docs.legis.wisconsin.gov/legislators/N, every biennium per chamber and district); service before {FIRST_WI}: the Wisconsin Blue Book 2025-2026 (Legislative Reference Bureau), State legislators biographies, "Previous office" and "Current office" (docs.legis.wisconsin.gov/misc/lrb/blue_book/2025_2026/030_state_legislators.pdf; prose, every sentence printed)'),
+          'ND': (pages_nd, f'who sits: the North Dakota Legislative Council\'s Members by District page for the {ND_ASM}th Legislative Assembly (www.ndlegis.gov/assembly/{ND_ASM}-{2 * ND_ASM + 1887}/regular/members/members-by-district; in office since 2026-12-01, Const. art. IV, sec. 7); service: each member\'s biography (www.ndlegis.gov/biography/<slug>), every Legislative Assembly session with the chamber, from the 55th (1997); before 1997, the Legislative Council library\'s "Dakota Lawmakers" (www.ndlegis.gov/sites/default/files/resource/library/dakota-lawmakers.pdf, dated 6/15/26)'),
+          'AK': (pages_ak, f'the Alaska State Legislature\'s BASIS member information: who sits, the {AK_LEG}th Legislature (2025-2026) member list (www.akleg.gov/basis/mbr_info.asp?session={AK_LEG}; rows with a Resigned or Name Changed note skipped; terms begin the third Tuesday of January, AS 24.05.080); service: each member page\'s "Legislative Service" block (www.akleg.gov/basis/Member/Detail/{AK_LEG}?code=XXX), cross-checked against the member lists of every Legislature from the 1st (1959-1960)'),
+          'OR': (pages_or, f'who sits: the Oregon Legislature\'s OLIS legislator list for the 2025-2026 interim (api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions(\'2025I1\')/Legislators, the default session; terms begin the second Monday in January, Or. Const. art. IV, sec. 4), checked seat by seat against the Legislature\'s website member lists (www.oregonlegislature.gov/senate/Pages/SenatorsAll.aspx, /house/Pages/RepresentativesAll.aspx); service from {FIRST_OR_OLIS}: the OLIS Legislators list of every session (a member on a list in a biennium served both its years), with OLIS floor votes (MeasureVotes, by VoteName) for a year a list leaves out; service before {FIRST_OR_OLIS}: the Oregon State Archives (Secretary of State) Oregon Legislators and Staff Guide, one PDF per session 1985-2005 (records.sos.state.or.us/ORSOSWebDrawer/Record/<id>/File/document), matched by surname and given name'),
+          'SD': (pages_sd, f'who sits: the South Dakota Legislature (Legislative Research Council) member list for the {SD_SEAT_YEAR} session (sdlegislature.gov/api/SessionMembers/Session/71, 101st Legislature; terms begin the first Monday of January, SDCL 3-1-2); service from {FIRST_SD}: the same API\'s member list for every regular and special session {FIRST_SD}-{NOW} (sdlegislature.gov/api/Sessions, api/SessionMembers/Session/<id>), joined by PersonId; service before {FIRST_SD}: the Legislature\'s historical listing of legislators (sdlegislature.gov/api/Historical/AllFlatMembers, matched by name and years) and each member\'s historical record (sdlegislature.gov/api/Historical/Member/<MemberId>, MemberServices by body and years)')}
 d = json.load(open(proposal)); assert d['state'] == st, d['state']
 pages = READER[st][0](d)
 lo = (lambda a: f'{a - 1}-{UT_LO_MONTHS}') if st == 'UT' else (lambda a: f'{a - 1}-11-01')
@@ -2669,15 +3182,19 @@ lo = (lambda a: f'{a - 1}-{UT_LO_MONTHS}') if st == 'UT' else (lambda a: f'{a - 
 # FL: terms begin and end on general-election day (the 2024-2026 House term ran 11/06/24 - 11/03/26), so a range's
 # last year ends on Nov 1: with Dec 31 a span starting on election day passed in the outgoing chamber (planted control:
 # Tom Leek, House span moved to 2024-11-05, 2026-12-05).
+# ND: terms begin on Dec 1 after the election (Const. art. IV, sec. 7), so a term ends on Nov 30: with Dec 31 a span
+# starting on the Dec 1 a member moved chambers passed in the outgoing chamber (planted control: Jay Fisher, a House span
+# starting 2026-12-01, reads OK with Dec 31 and OUTSIDE with Nov 30, 2026-12-05).
 # HI: the same - a term begins and ends on general-election day (Const. art. III, sec. 4); control: a House span for
 # McKelvey starting 2022-11-08, the day he moved to the Senate, reads OK with Dec 31 and OUTSIDE with Nov 1 (2026-12-05).
-hi = (lambda b: f'{b}-11-30') if st == 'ME' else (lambda b: f'{b}-11-01') if st in ('FL', 'HI') else (lambda b: f'{b}-12-31')
+hi = (lambda b: f'{b}-11-30') if st in ('ME', 'ND') else (lambda b: f'{b}-11-01') if st in ('FL', 'HI') else (lambda b: f'{b}-12-31')
 import unicodedata  # fold accents to their base letter: 'Gámez' is 'gamez', not 'g mez' (TX, 2026-12-05)
 fold = lambda s: re.sub(r'[^a-z ]', ' ', unicodedata.normalize('NFKD', (s or '').lower().replace('-', ' ')).encode('ascii', 'ignore').decode())
 # Nicknames that share no first three letters with the name, as found in batches 1-4 (2026-12-05): MA Cindy Friedman,
-# ME Jack Ducharme, MN Tom Sexton and Jimmy Gordon, WI Bob Wirch and Bob Wittke.
+# ME Jack Ducharme, MN Tom Sexton and Jimmy Gordon, WI Bob Wirch and Bob Wittke;
+# batch 6: ND Mike Motschenbacher (the Legislature: Michael).
 NICK = {'cindy': 'cynthia', 'jack': 'john', 'tom': 'thomas', 'jimmy': 'james', 'jim': 'james', 'bob': 'robert',
-        'bill': 'william', 'dick': 'richard', 'peggy': 'margaret', 'ted': 'edward', 'chuck': 'charles', 'hank': 'henry'}
+        'bill': 'william', 'mike': 'michael', 'dick': 'richard', 'peggy': 'margaret', 'ted': 'edward', 'chuck': 'charles', 'hank': 'henry'}
 def given_agrees(ours, theirs, surname):
     # Some given name, initial or nickname in quotes on one side starts a word on the other ("Rob" / "Robert", "J." / "John"),
     # or the two share their first three letters (Dave / David, Patti / Patricia), or NICK pairs them. Name order does not

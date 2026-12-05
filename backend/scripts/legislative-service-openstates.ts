@@ -72,6 +72,10 @@ await pool.end();
 const seatDistrict = (label: string): string | null => {
   const m = /district\s+0*(\d+[a-z]?)\b/i.exec(label);  // "State House District 8A" (ID: label + the title's seat letter)
   if (m) return m[1].toUpperCase();
+  // Alaska's Senate districts are letters ("State Senate District A"); Open States writes "A". Without this the name
+  // fallback kept the whole label, and the seat check was blind for all 20 AK senators (2026-12-05, batch 6).
+  const letter = /district\s+([a-z])$/i.exec(label);
+  if (letter) return letter[1].toUpperCase();
   const name = label.replace(/\s+district$/i, '').trim();
   return name || null;
 };

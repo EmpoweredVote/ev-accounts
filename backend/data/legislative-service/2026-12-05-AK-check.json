@@ -1,0 +1,2477 @@
+{
+ "proposal": "data/legislative-service/2026-12-05-AK-proposal.json",
+ "source": "the Alaska State Legislature's BASIS member information: who sits, the 34th Legislature (2025-2026) member list (www.akleg.gov/basis/mbr_info.asp?session=34; rows with a Resigned or Name Changed note skipped; terms begin the third Tuesday of January, AS 24.05.080); service: each member page's \"Legislative Service\" block (www.akleg.gov/basis/Member/Detail/34?code=XXX), cross-checked against the member lists of every Legislature from the 1st (1959-1960)",
+ "checked": 60,
+ "tally": {
+  "person ON-ROSTER": 60,
+  "span OK": 90,
+  "span UNKNOWN": 5,
+  "person INCOMPLETE": 10,
+  "span OUTSIDE": 2
+ },
+ "notes": [
+  "AK lower 20 Andrew Gray: the list of Legislature 31 (2019-2020) has Senator Gray-Jackson (I), years the page does not give in that chamber (a namesake?)",
+  "AK lower 20 Andrew Gray: the list of Legislature 32 (2021-2022) has Senator Gray-Jackson (I), years the page does not give in that chamber (a namesake?)",
+  "AK lower 20 Andrew Gray: the list of Legislature 33 (2023-2024) has Senator Gray-Jackson (G), years the page does not give in that chamber (a namesake?)",
+  "AK lower 20 Andrew Gray: the list of Legislature 34 (2025-2026) has Senator Gray-Jackson (G), years the page does not give in that chamber (a namesake?)",
+  "AK lower 25 Delena Johnson: the list of Legislature 27 (2011-2012) has Representative Johnson (28), years the page does not give in that chamber (a namesake?)",
+  "AK lower 25 Delena Johnson: the list of Legislature 28 (2013-2014) has Representative Johnson (21), years the page does not give in that chamber (a namesake?)",
+  "AK lower 25 Delena Johnson: the list of Legislature 29 (2015-2016) has Representative Johnson (24), years the page does not give in that chamber (a namesake?)",
+  "AK lower 29 Garret Nelson: the list of Legislature 32 (2021-2022) has Representative Nelson (15), years the page does not give in that chamber (a namesake?)",
+  "AK lower 39 Neal Foster: the list of Legislature 23 (2003-2004) has Representative Foster (39), years the page does not give in that chamber (a namesake?)",
+  "AK lower 39 Neal Foster: the list of Legislature 24 (2005-2006) has Representative Foster (39), years the page does not give in that chamber (a namesake?)",
+  "AK lower 39 Neal Foster: the list of Legislature 25 (2007-2008) has Representative Foster (39), years the page does not give in that chamber (a namesake?)",
+  "AK lower 9 Ky Holland: the list of Legislature 32 (2021-2022) has Senator Holland (N), years the page does not give in that chamber (a namesake?)",
+  "AK upper C Gary Stevens: the list of Legislature 22 (2001-2002) has Senator Stevens (F), years the page does not give in that chamber (a namesake?)",
+  "AK upper G Elvi Gray-Jackson: the list of Legislature 31 (2019-2020) has Representative Jackson (13), years the page does not give in that chamber (a namesake?)",
+  "AK upper T Donald Olson: the list of Legislature 24 (2005-2006) has Representative Olson (33), years the page does not give in that chamber (a namesake?)",
+  "AK upper T Donald Olson: the list of Legislature 25 (2007-2008) has Representative Olson (33), years the page does not give in that chamber (a namesake?)",
+  "AK upper T Donald Olson: the list of Legislature 26 (2009-2010) has Representative Olson (33), years the page does not give in that chamber (a namesake?)",
+  "AK upper T Donald Olson: the list of Legislature 27 (2011-2012) has Representative Olson (33), years the page does not give in that chamber (a namesake?)",
+  "AK upper T Donald Olson: the list of Legislature 28 (2013-2014) has Representative Olson (29), years the page does not give in that chamber (a namesake?)",
+  "AK upper T Donald Olson: the list of Legislature 29 (2015-2016) has Representative Olson (30), years the page does not give in that chamber (a namesake?)"
+ ],
+ "people": {
+  "d81ff09d-cc47-4841-b701-87dc6864079e": {
+   "full_name": "Sarah Vance",
+   "seat": "lower-6",
+   "page": "https://www.akleg.gov/basis/Member/Detail/34?code=VAN",
+   "page_name": "Sarah Vance",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2024
+     ],
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "2019-2024 Representative 2025-2026 Representative",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "6",
+     "service_start": "2023-01-17",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "31",
+     "service_start": "2019-01-15",
+     "start_precision": "day",
+     "service_end": "2023-01-16",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "19b228c3-ab31-4fd2-add6-f2f6e595bd9c": {
+   "full_name": "Jubilee Underwood",
+   "seat": "lower-27",
+   "page": "https://www.akleg.gov/basis/Member/Detail/34?code=UND",
+   "page_name": "Jubilee Underwood",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "2025-2026 Representative",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "27",
+     "service_start": "2025-01-21",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "d6eb3372-8dde-4c75-89e6-e32d5a07da8d": {
+   "full_name": "Will Stapp",
+   "seat": "lower-32",
+   "page": "https://www.akleg.gov/basis/Member/Detail/34?code=SPP",
+   "page_name": "Will Stapp",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2024
+     ],
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "2023-2024 Representative 2025-2026 Representative",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "32",
+     "service_start": "2023-01-17",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "ddd64292-2266-4e89-a94c-b4061a912773": {
+   "full_name": "Louise Stutes",
+   "seat": "lower-5",
+   "page": "https://www.akleg.gov/basis/Member/Detail/34?code=STS",
+   "page_name": "Louise Stutes",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2016
+     ],
+     [
+      2017,
+      2020
+     ],
+     [
+      2021,
+      2022
+     ],
+     [
+      2023,
+      2024
+     ],
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "2015-2016 Representative 2017-2020 Representative House Majority Whip 2021-2022 Representative Speaker 2023-2024 Representative 2025-2026 Representative",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "5",
+     "service_start": "2023-01-17",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "32",
+     "service_start": "2016-11-09",
+     "start_precision": "day",
+     "service_end": "2023-01-16",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "32",
+     "service_start": "2015-01-20",
+     "start_precision": "day",
+     "service_end": "2016-11-09",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "512e4189-f66f-4307-a21c-cd50776e0459": {
+   "full_name": "Andi Story",
+   "seat": "lower-3",
+   "page": "https://www.akleg.gov/basis/Member/Detail/34?code=STO",
+   "page_name": "Andi Story",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2024
+     ],
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "2019-2024 Representative 2025-2026 Representative",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "3",
+     "service_start": "2023-01-17",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "34",
+     "service_start": "2019-01-15",
+     "start_precision": "day",
+     "service_end": "2023-01-16",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "33cacada-e2a7-4fb2-aabf-52990d2b6873": {
+   "full_name": "Frank Tomaszewski",
+   "seat": "lower-34",
+   "page": "https://www.akleg.gov/basis/Member/Detail/34?code=TMZ",
+   "page_name": "Frank Tomaszewski",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2024
+     ],
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "2023-2024 Representative 2025-2026 Representative",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "34",
+     "service_start": "2023-01-17",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "25171353-95f8-47a4-b936-9e2a327f8823": {
+   "full_name": "Steve St. Clair",
+   "seat": "lower-26",
+   "page": "https://www.akleg.gov/basis/Member/Detail/34?code=STC",
+   "page_name": "Steve St. Clair",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "2025-2026 Representative Oath Taken December 30, 2025",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "26",
+     "service_start": "2025-12-30",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "8ae6a72e-b593-40ea-8359-0b2448f49e1f": {
+   "full_name": "Rebecca Schwanke",
+   "seat": "lower-36",
+   "page": "https://www.akleg.gov/basis/Member/Detail/34?code=SCW",
+   "page_name": "Rebecca Schwanke",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "2025-2026 Representative",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "36",
+     "service_start": "2025-01-21",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "2974feb6-3a18-4336-a145-fcf8a03dab02": {
+   "full_name": "Calvin Schrage",
+   "seat": "lower-12",
+   "page": "https://www.akleg.gov/basis/Member/Detail/34?code=SCG",
+   "page_name": "Calvin Schrage",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2022
+     ],
+     [
+      2023,
+      2024
+     ],
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "2021-2022 Representative 2023-2024 Representative Minority Leader 2025-2026 Representative",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "12",
+     "service_start": "2023-01-17",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "25",
+     "service_start": "2021-01-11",
+     "start_precision": "day",
+     "service_end": "2023-01-16",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "4d7524ef-d58b-4573-a8a8-621655ba4267": {
+   "full_name": "Dan Saddler",
+   "seat": "lower-24",
+   "page": "https://www.akleg.gov/basis/Member/Detail/34?code=SAD",
+   "page_name": "Dan Saddler",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2018
+     ],
+     [
+      2023,
+      2024
+     ],
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "2011-2018 Representative 2023-2024 Representative Majority Leader 2025-2026 Representative",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "24",
+     "service_start": "2023-01-17",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "13",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2018-12-31",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  },
+  "ed3b1289-b6d7-4149-adaf-4b20d34e6980": {
+   "full_name": "Justin Ruffridge",
+   "seat": "lower-7",
+   "page": "https://www.akleg.gov/basis/Member/Detail/34?code=RUF",
+   "page_name": "Justin Ruffridge",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2024
+     ],
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "2023-2024 Representative 2025-2026 Representative",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "7",
+     "service_start": "2023-01-17",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "11b4e18b-2b7a-4662-8e09-87bef0f902f9": {
+   "full_name": "Mike Prax",
+   "seat": "lower-33",
+   "page": "https://www.akleg.gov/basis/Member/Detail/34?code=PRA",
+   "page_name": "Mike Prax",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2020
+     ],
+     [
+      2021,
+      2024
+     ],
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "2019-2020 Representative Oath Taken February 24, 2020 2021-2024 Representative 2025-2026 Representative",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "33",
+     "service_start": "2023-01-17",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "3",
+     "service_start": "2020-02-24",
+     "start_precision": "day",
+     "service_end": "2023-01-16",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2019"
+   ],
+   "earliest_service": 2019
+  },
+  "65aa1e0a-abe9-437f-ae46-bbe5352cc750": {
+   "full_name": "Garret Nelson",
+   "seat": "lower-29",
+   "page": "https://www.akleg.gov/basis/Member/Detail/34?code=NEG",
+   "page_name": "Garret Nelson",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "2025-2026 Representative Oath Taken December 30, 2025",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "29",
+     "service_start": "2025-12-30",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "857e5659-764b-46a0-a56a-1d5bf2b8b7bf": {
+   "full_name": "David Nelson",
+   "seat": "lower-18",
+   "page": "https://www.akleg.gov/basis/Member/Detail/34?code=NED",
+   "page_name": "David Nelson",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2022
+     ],
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "2021-2022 Representative 2025-2026 Representative",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "18",
+     "service_start": "2025-01-21",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "15",
+     "service_start": "2021-01-11",
+     "start_precision": "day",
+     "service_end": "2023-01-16",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "3ea2f85a-3591-4bc4-a859-d9884f9177ae": {
+   "full_name": "Elexie Moore",
+   "seat": "lower-28",
+   "page": "https://www.akleg.gov/basis/Member/Detail/34?code=MOO",
+   "page_name": "Elexie Moore",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "2025-2026 Representative",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "28",
+     "service_start": "2025-01-21",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "f7422c1b-06b9-4b5f-8dea-4f3bea0ae89f": {
+   "full_name": "Genevieve Mina",
+   "seat": "lower-19",
+   "page": "https://www.akleg.gov/basis/Member/Detail/34?code=MNA",
+   "page_name": "Genevieve Mina",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2024
+     ],
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "2023-2024 Representative 2025-2026 Representative",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "19",
+     "service_start": "2023-01-17",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "40aefc58-6079-428a-9398-0bf72ef9508e": {
+   "full_name": "Donna Mears",
+   "seat": "lower-21",
+   "page": "https://www.akleg.gov/basis/Member/Detail/34?code=MEA",
+   "page_name": "Donna Mears",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2024
+     ],
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "2023-2024 Representative 2025-2026 Representative",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "21",
+     "service_start": "2023-01-17",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "d29b4187-4c6a-4eea-b231-2d218efcb388": {
+   "full_name": "Kevin McCabe",
+   "seat": "lower-30",
+   "page": "https://www.akleg.gov/basis/Member/Detail/34?code=MCA",
+   "page_name": "Kevin Mccabe",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2024
+     ],
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "2021-2024 Representative 2025-2026 Representative",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "30",
+     "service_start": "2023-01-17",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "8",
+     "service_start": "2021-01-11",
+     "start_precision": "day",
+     "service_end": "2023-01-16",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "8c1d8efb-e919-4907-a9b0-3461d5d58771": {
+   "full_name": "Andy Josephson",
+   "seat": "lower-13",
+   "page": "https://www.akleg.gov/basis/Member/Detail/34?code=JOS",
+   "page_name": "Andy Josephson",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2024
+     ],
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "2013-2024 Representative 2025-2026 Representative",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "13",
+     "service_start": "2023-01-17",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "17",
+     "service_start": "2015-01-20",
+     "start_precision": "day",
+     "service_end": "2023-01-16",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "15",
+     "service_start": "2013-01-28",
+     "start_precision": "day",
+     "service_end": "2015-01-19",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "fdbedd39-bb3c-47ab-aa3e-f59a1e307af7": {
+   "full_name": "Nellie Unangiq Jimmie",
+   "seat": "lower-38",
+   "page": "https://www.akleg.gov/basis/Member/Detail/34?code=JIM",
+   "page_name": "Nellie Unangiq Jimmie",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "2025-2026 Representative",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "38",
+     "service_start": "2025-01-21",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "627dbb5c-59de-43ba-94d0-9072d5d24d09": {
+   "full_name": "Ky Holland",
+   "seat": "lower-9",
+   "page": "https://www.akleg.gov/basis/Member/Detail/34?code=HLA",
+   "page_name": "Ky Holland",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "2025-2026 Representative",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "9",
+     "service_start": "2025-01-21",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "7b648c29-24da-4777-b3bc-9057b9b6be34": {
+   "full_name": "Rebecca Himschoot",
+   "seat": "lower-2",
+   "page": "https://www.akleg.gov/basis/Member/Detail/34?code=HMS",
+   "page_name": "Rebecca Himschoot",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2024
+     ],
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "2023-2024 Representative 2025-2026 Representative",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "2",
+     "service_start": "2023-01-17",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "5053a3c5-d06d-4099-8bcb-309e695ae9db": {
+   "full_name": "Sara Hannan",
+   "seat": "lower-4",
+   "page": "https://www.akleg.gov/basis/Member/Detail/34?code=HNN",
+   "page_name": "Sara Hannan",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2024
+     ],
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "2019-2024 Representative 2025-2026 Representative",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "4",
+     "service_start": "2023-01-17",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "33",
+     "service_start": "2019-01-15",
+     "start_precision": "day",
+     "service_end": "2023-01-16",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "b0a53058-217a-4f1f-8996-4c98cc32fc01": {
+   "full_name": "Carolyn Hall",
+   "seat": "lower-16",
+   "page": "https://www.akleg.gov/basis/Member/Detail/34?code=HLL",
+   "page_name": "Carolyn Hall",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "2025-2026 Representative",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "16",
+     "service_start": "2025-01-21",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "c8076b3b-be49-4376-9cd1-bfc622e780b0": {
+   "full_name": "Andrew Gray",
+   "seat": "lower-20",
+   "page": "https://www.akleg.gov/basis/Member/Detail/34?code=GRY",
+   "page_name": "Andrew Gray",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2024
+     ],
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "2023-2024 Representative 2025-2026 Representative",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "20",
+     "service_start": "2023-01-17",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "e8871a0c-fd70-4ac6-8406-122e99118575": {
+   "full_name": "Alyse Galvin",
+   "seat": "lower-14",
+   "page": "https://www.akleg.gov/basis/Member/Detail/34?code=GAL",
+   "page_name": "Alyse Galvin",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2024
+     ],
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "2023-2024 Representative 2025-2026 Representative",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "14",
+     "service_start": "2023-01-17",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "9d2d1bee-ba19-4d68-811c-677280851310": {
+   "full_name": "Robyn Niayuq Frier",
+   "seat": "lower-40",
+   "page": "https://www.akleg.gov/basis/Member/Detail/34?code=FRB",
+   "page_name": "Robyn Niayuq Frier",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ],
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "2025-2026 Representative Name Changed October 15, 2025 2025-2026 Representative",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "40",
+     "service_start": "2025-01-21",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "f884c378-5f32-47cc-b846-09c46ef96b48": {
+   "full_name": "Neal Foster",
+   "seat": "lower-39",
+   "page": "https://www.akleg.gov/basis/Member/Detail/34?code=FON",
+   "page_name": "Neal Foster",
+   "page_ranges": {
+    "lower": [
+     [
+      2009,
+      2010
+     ],
+     [
+      2011,
+      2024
+     ],
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "2009-2010 Representative Oath taken November 16, 2009 2011-2024 Representative 2025-2026 Representative",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "39",
+     "service_start": "2023-01-17",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2009"
+   ],
+   "earliest_service": 2009
+  },
+  "5fbc565f-e46d-4b00-979e-5de86d88a650": {
+   "full_name": "Zack Fields",
+   "seat": "lower-17",
+   "page": "https://www.akleg.gov/basis/Member/Detail/34?code=FIE",
+   "page_name": "Zack Fields",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2024
+     ],
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "2019-2024 Representative 2025-2026 Representative",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "17",
+     "service_start": "2023-01-17",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "20",
+     "service_start": "2019-01-15",
+     "start_precision": "day",
+     "service_end": "2023-01-16",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "db928e4f-a0ae-4e02-8518-9849b152bea2": {
+   "full_name": "Bill Elam",
+   "seat": "lower-8",
+   "page": "https://www.akleg.gov/basis/Member/Detail/34?code=ELA",
+   "page_name": "Bill Elam",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "2025-2026 Representative",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "8",
+     "service_start": "2025-01-21",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "6271d360-d3ec-459e-b879-752facf6bda5": {
+   "full_name": "Ted Eischeid",
+   "seat": "lower-22",
+   "page": "https://www.akleg.gov/basis/Member/Detail/34?code=EIS",
+   "page_name": "Ted Eischeid",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "2025-2026 Representative",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "22",
+     "service_start": "2025-01-21",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "16456e33-2312-4663-98ba-25c6912e7897": {
+   "full_name": "Maxine Dibert",
+   "seat": "lower-31",
+   "page": "https://www.akleg.gov/basis/Member/Detail/34?code=DIB",
+   "page_name": "Maxine Dibert",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2024
+     ],
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "2023-2024 Representative 2025-2026 Representative",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "31",
+     "service_start": "2023-01-17",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "3481023c-5474-4c60-b2d5-6973e06d503d": {
+   "full_name": "Julie Coulombe",
+   "seat": "lower-11",
+   "page": "https://www.akleg.gov/basis/Member/Detail/34?code=COU",
+   "page_name": "Julie Coulombe",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2024
+     ],
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "2023-2024 Representative 2025-2026 Representative",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "11",
+     "service_start": "2023-01-17",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "12243ee2-afa4-4b4b-acc4-e61ab4352172": {
+   "full_name": "Mia Costello",
+   "seat": "lower-15",
+   "page": "https://www.akleg.gov/basis/Member/Detail/34?code=COS",
+   "page_name": "Mia Costello",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2014
+     ],
+     [
+      2025,
+      2026
+     ]
+    ],
+    "upper": [
+     [
+      2015,
+      2018
+     ],
+     [
+      2019,
+      2020
+     ],
+     [
+      2021,
+      2022
+     ]
+    ]
+   },
+   "page_raw": "2011-2014 Representative 2015-2018 Senator 2019-2020 Senator Majority Leader 1/15 - 7/8/19 2021-2022 Senator 2025-2026 Representative",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "15",
+     "service_start": "2025-01-21",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "K",
+     "service_start": "2015-01-20",
+     "start_precision": "day",
+     "service_end": "2023-01-16",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2011"
+   ],
+   "earliest_service": 2011
+  },
+  "51aba882-55c5-49d4-a9dc-ffddea8aec5e": {
+   "full_name": "Ashley Carrick",
+   "seat": "lower-35",
+   "page": "https://www.akleg.gov/basis/Member/Detail/34?code=CAI",
+   "page_name": "Ashley Carrick",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2024
+     ],
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "2023-2024 Representative 2025-2026 Representative",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "35",
+     "service_start": "2023-01-17",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "478ad3f6-3a22-440f-bd36-b3bb2c824ac7": {
+   "full_name": "Jeremy Bynum",
+   "seat": "lower-1",
+   "page": "https://www.akleg.gov/basis/Member/Detail/34?code=BYN",
+   "page_name": "Jeremy Bynum",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "2025-2026 Representative",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "1",
+     "service_start": "2025-01-21",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "a119af63-b3a4-4b36-a6c5-baab4e9c7d71": {
+   "full_name": "Jamie Allard",
+   "seat": "lower-23",
+   "page": "https://www.akleg.gov/basis/Member/Detail/34?code=ALR",
+   "page_name": "Jamie Allard",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "2023-2026 Representative",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "23",
+     "service_start": "2023-01-17",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "7ae96468-c38c-47f5-affb-ee98fb6380b3": {
+   "full_name": "DeLena Johnson",
+   "seat": "lower-25",
+   "page": "https://www.akleg.gov/basis/Member/Detail/34?code=JHS",
+   "page_name": "Delena Johnson",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2018
+     ],
+     [
+      2019,
+      2020
+     ],
+     [
+      2021,
+      2024
+     ],
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "2017-2018 Representative 2019-2020 Representative House Minority Whip 2021-2024 Representative 2025-2026 Representative Minority Leader",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "25",
+     "service_start": "2023-01-17",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "11",
+     "service_start": "2017-01-18",
+     "start_precision": "day",
+     "service_end": "2023-01-16",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "2e256cbd-8a38-4822-a9cf-647fe15d577e": {
+   "full_name": "Bryce Edgmon",
+   "seat": "lower-37",
+   "page": "https://www.akleg.gov/basis/Member/Detail/34?code=EDG",
+   "page_name": "Bryce Edgmon",
+   "page_ranges": {
+    "lower": [
+     [
+      2007,
+      2016
+     ],
+     [
+      2017,
+      2020
+     ],
+     [
+      2021,
+      2024
+     ],
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "2007-2016 Representative 2017-2020 Representative Speaker of the House 2021-2024 Representative 2025-2026 Representative Speaker",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "37",
+     "service_start": "2019-02-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2007"
+   ],
+   "earliest_service": 2007
+  },
+  "3e7b4f09-2611-4bf6-a808-53acc288dcea": {
+   "full_name": "Chuck Kopp",
+   "seat": "lower-10",
+   "page": "https://www.akleg.gov/basis/Member/Detail/34?code=KOP",
+   "page_name": "Chuck Kopp",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2020
+     ],
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "2017-2020 Representative 2025-2026 Representative Majority Leader",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "10",
+     "service_start": "2025-01-21",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "24",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2021-01-11",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "e8b14b1e-3d42-4f8f-a477-37b972accc4d": {
+   "full_name": "Robert Yundt",
+   "seat": "upper-N",
+   "page": "https://www.akleg.gov/basis/Member/Detail/34?code=YUN",
+   "page_name": "Robert Yundt",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "2025-2026 Senator",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "N",
+     "service_start": "2025-01-21",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "5cab7446-f6fd-4b61-8bad-408223cff5e1": {
+   "full_name": "Bill Wielechowski",
+   "seat": "upper-K",
+   "page": "https://www.akleg.gov/basis/Member/Detail/34?code=WIE",
+   "page_name": "Bill Wielechowski",
+   "page_ranges": {
+    "upper": [
+     [
+      2007,
+      2024
+     ],
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "2007-2024 Senator 2025-2026 Senator",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "K",
+     "service_start": "2023-01-17",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "H",
+     "service_start": "2015-01-20",
+     "start_precision": "day",
+     "service_end": "2023-01-16",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "G",
+     "service_start": "2013-01-28",
+     "start_precision": "day",
+     "service_end": "2015-01-19",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "J",
+     "service_start": "2007-01-16",
+     "start_precision": "day",
+     "service_end": "2013-01-27",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2007
+  },
+  "5c07b5fc-aa1a-430f-a0ed-d055819e7271": {
+   "full_name": "Loki Tobin",
+   "seat": "upper-I",
+   "page": "https://www.akleg.gov/basis/Member/Detail/34?code=TOB",
+   "page_name": "L\u00f6ki Tobin",
+   "page_ranges": {
+    "upper": [
+     [
+      2023,
+      2024
+     ],
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "2023-2024 Senator 2025-2026 Senator",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "I",
+     "service_start": "2023-01-17",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "6b007b07-ad59-4ce5-a6f4-a1a2bf86cec4": {
+   "full_name": "Cathy Tilton",
+   "seat": "upper-M",
+   "page": "https://www.akleg.gov/basis/Member/Detail/34?code=TTN",
+   "page_name": "Cathy Tilton",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2020
+     ],
+     [
+      2021,
+      2022
+     ],
+     [
+      2023,
+      2024
+     ],
+     [
+      2025,
+      2026
+     ]
+    ],
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "2015-2020 Representative 2021-2022 Representative Minority Leader 2023-2024 Representative Speaker 2025-2026 Representative Resigned November 29, 2025 2025-2026 Senator Appointed from House",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "M",
+     "service_start": "2025-11-29",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2015"
+   ],
+   "earliest_service": 2015
+  },
+  "c726cce1-dd18-41ab-8a30-e0b18801e80b": {
+   "full_name": "Bert Stedman",
+   "seat": "upper-A",
+   "page": "https://www.akleg.gov/basis/Member/Detail/34?code=SMN",
+   "page_name": "Bert Stedman",
+   "page_ranges": {
+    "upper": [
+     [
+      2003,
+      2004
+     ],
+     [
+      2005,
+      2024
+     ],
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "2003-2004 Senator Oath administered 11/20/03 2005-2024 Senator 2025-2026 Senator",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "A",
+     "service_start": "2023-01-16",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "R",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-11",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2003
+  },
+  "e29af4f6-42c6-43a5-b0b6-86b820a3ceab": {
+   "full_name": "George Rauscher",
+   "seat": "upper-O",
+   "page": "https://www.akleg.gov/basis/Member/Detail/34?code=RAC",
+   "page_name": "George Rauscher",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2024
+     ],
+     [
+      2025,
+      2026
+     ]
+    ],
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "2017-2024 Representative 2025-2026 Representative Resigned November 29, 2025 2025-2026 Senator Appointed from House",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "O",
+     "service_start": "2025-11-29",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2017"
+   ],
+   "earliest_service": 2017
+  },
+  "a5e1659e-93bc-4eb6-a9dc-ee9fcd564b7c": {
+   "full_name": "Donny Olson",
+   "seat": "upper-T",
+   "page": "https://www.akleg.gov/basis/Member/Detail/34?code=OLS",
+   "page_name": "Donald Olson",
+   "page_ranges": {
+    "upper": [
+     [
+      2001,
+      2024
+     ],
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "2001-2024 Senator 2025-2026 Senator",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "T",
+     "service_start": "2015-01-26",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "T",
+     "service_start": "2013-01-28",
+     "start_precision": "day",
+     "service_end": "2015-01-26",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "T",
+     "service_start": "2003-01-15",
+     "start_precision": "day",
+     "service_end": "2013-01-28",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "T",
+     "service_start": "2001-01-15",
+     "start_precision": "day",
+     "service_end": "2003-01-15",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2001
+  },
+  "c2ed7d31-45a7-46ed-a4a3-75635c1a951b": {
+   "full_name": "Robert Myers",
+   "seat": "upper-Q",
+   "page": "https://www.akleg.gov/basis/Member/Detail/34?code=MYE",
+   "page_name": "Robert Myers",
+   "page_ranges": {
+    "upper": [
+     [
+      2021,
+      2024
+     ],
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "2021-2024 Senator 2025-2026 Senator",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "Q",
+     "service_start": "2023-01-17",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "B",
+     "service_start": "2021-01-11",
+     "start_precision": "day",
+     "service_end": "2023-01-16",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "16e6538f-b0d8-48a1-8d17-030f05dc2f8a": {
+   "full_name": "Kelly Merrick",
+   "seat": "upper-L",
+   "page": "https://www.akleg.gov/basis/Member/Detail/34?code=MRR",
+   "page_name": "Kelly Merrick",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2022
+     ]
+    ],
+    "upper": [
+     [
+      2023,
+      2024
+     ],
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "2019-2022 Representative 2023-2024 Senator 2025-2026 Senator",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "L",
+     "service_start": "2023-01-17",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2019"
+   ],
+   "earliest_service": 2019
+  },
+  "21b2ea1b-70e8-451d-9adf-17092dd1e901": {
+   "full_name": "Jesse Kiehl",
+   "seat": "upper-B",
+   "page": "https://www.akleg.gov/basis/Member/Detail/34?code=KIE",
+   "page_name": "Jesse Kiehl",
+   "page_ranges": {
+    "upper": [
+     [
+      2019,
+      2024
+     ],
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "2019-2024 Senator 2025-2026 Senator",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "B",
+     "service_start": "2023-01-17",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "Q",
+     "service_start": "2019-01-15",
+     "start_precision": "day",
+     "service_end": "2023-01-16",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "1989fec6-ca6b-4b8d-9f46-21450ad18199": {
+   "full_name": "Scott Kawasaki",
+   "seat": "upper-P",
+   "page": "https://www.akleg.gov/basis/Member/Detail/34?code=KAW",
+   "page_name": "Scott Kawasaki",
+   "page_ranges": {
+    "lower": [
+     [
+      2007,
+      2018
+     ]
+    ],
+    "upper": [
+     [
+      2019,
+      2024
+     ],
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "2007-2018 Representative 2019-2024 Senator 2025-2026 Senator",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "P",
+     "service_start": "2023-01-17",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "A",
+     "service_start": "2019-01-15",
+     "start_precision": "day",
+     "service_end": "2023-01-16",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "1",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2018-12-31",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2007
+  },
+  "7e09ceed-6292-44cd-b998-9545d10c08ba": {
+   "full_name": "James Kaufman",
+   "seat": "upper-F",
+   "page": "https://www.akleg.gov/basis/Member/Detail/34?code=KAU",
+   "page_name": "James Kaufman",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2022
+     ]
+    ],
+    "upper": [
+     [
+      2023,
+      2024
+     ],
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "2021-2022 Representative 2023-2024 Senator 2025-2026 Senator",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "F",
+     "service_start": "2023-01-17",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2021"
+   ],
+   "earliest_service": 2021
+  },
+  "cb3b9273-5b9e-4b95-84c4-aa6e3dd527e0": {
+   "full_name": "Lyman Hoffman",
+   "seat": "upper-S",
+   "page": "https://www.akleg.gov/basis/Member/Detail/34?code=HOF",
+   "page_name": "Lyman Hoffman",
+   "page_ranges": {
+    "lower": [
+     [
+      1987,
+      1990
+     ],
+     [
+      1993,
+      1994
+     ]
+    ],
+    "upper": [
+     [
+      1991,
+      1992
+     ],
+     [
+      1995,
+      2018
+     ],
+     [
+      2019,
+      2020
+     ],
+     [
+      2021,
+      2024
+     ],
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "1987-1990 Representative 1991-1992 Senator 1993-1994 Representative 1995-2018 Senator 2019-2020 Senator Majority Leader Effective 7/9 2021-2024 Senator 2025-2026 Senator",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "S",
+     "service_start": "1995-01-16",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "S",
+     "service_start": "1991-01-21",
+     "start_precision": "day",
+     "service_end": "1993-01-18",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "S",
+     "service_start": "1993-01-18",
+     "start_precision": "day",
+     "service_end": "1995-01-16",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    },
+    {
+     "chamber": "upper",
+     "district": "S",
+     "service_start": "1987-01-19",
+     "start_precision": "day",
+     "service_end": "1991-01-21",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [
+    "lower from 1987"
+   ],
+   "earliest_service": 1987
+  },
+  "97b46cc4-60eb-48a6-bcb6-eb2cd158192d": {
+   "full_name": "Elvi Gray-Jackson",
+   "seat": "upper-G",
+   "page": "https://www.akleg.gov/basis/Member/Detail/34?code=GRA",
+   "page_name": "Elvi Gray-Jackson",
+   "page_ranges": {
+    "upper": [
+     [
+      2019,
+      2024
+     ],
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "2019-2024 Senator 2025-2026 Senator",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "G",
+     "service_start": "2023-01-17",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "I",
+     "service_start": "2019-01-15",
+     "start_precision": "day",
+     "service_end": "2023-01-16",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "19743573-83ec-4f50-ae2f-f6a5f4bbd3bb": {
+   "full_name": "Forrest Dunbar",
+   "seat": "upper-J",
+   "page": "https://www.akleg.gov/basis/Member/Detail/34?code=DNB",
+   "page_name": "Forrest Dunbar",
+   "page_ranges": {
+    "upper": [
+     [
+      2023,
+      2024
+     ],
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "2023-2024 Senator 2025-2026 Senator",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "J",
+     "service_start": "2023-01-17",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "cf942444-8781-434c-95c7-f2e8a59f607a": {
+   "full_name": "Matt Claman",
+   "seat": "upper-H",
+   "page": "https://www.akleg.gov/basis/Member/Detail/34?code=CLA",
+   "page_name": "Matt Claman",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2022
+     ]
+    ],
+    "upper": [
+     [
+      2023,
+      2024
+     ],
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "2015-2022 Representative 2023-2024 Senator 2025-2026 Senator",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "H",
+     "service_start": "2023-01-17",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "21",
+     "service_start": "2015-01-20",
+     "start_precision": "day",
+     "service_end": "2023-01-16",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "df0bfbcb-d898-40b7-9317-bc16a57f9409": {
+   "full_name": "Jesse Bjorkman",
+   "seat": "upper-D",
+   "page": "https://www.akleg.gov/basis/Member/Detail/34?code=BJK",
+   "page_name": "Jesse Bjorkman",
+   "page_ranges": {
+    "upper": [
+     [
+      2023,
+      2024
+     ],
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "2023-2024 Senator 2025-2026 Senator",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "D",
+     "service_start": "2023-01-17",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "3c2e1697-ac27-481e-8a73-76910492c4ee": {
+   "full_name": "Mike Cronk",
+   "seat": "upper-R",
+   "page": "https://www.akleg.gov/basis/Member/Detail/34?code=CRN",
+   "page_name": "Mike Cronk",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2024
+     ]
+    ],
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "2021-2024 Representative 2025-2026 Senator",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "R",
+     "service_start": "2025-01-21",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2021"
+   ],
+   "earliest_service": 2021
+  },
+  "814fd269-d150-4dfd-9098-027086a38a6b": {
+   "full_name": "Gary Stevens",
+   "seat": "upper-C",
+   "page": "https://www.akleg.gov/basis/Member/Detail/34?code=STG",
+   "page_name": "Gary Stevens",
+   "page_ranges": {
+    "lower": [
+     [
+      2001,
+      2002
+     ],
+     [
+      2003,
+      2004
+     ]
+    ],
+    "upper": [
+     [
+      2003,
+      2004
+     ],
+     [
+      2005,
+      2006
+     ],
+     [
+      2007,
+      2008
+     ],
+     [
+      2009,
+      2012
+     ],
+     [
+      2013,
+      2022
+     ],
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "2001-2002 Representative 2003-2004 Representative Resigned 2/20/03 2003-2004 Senator Oath administered 2/21/03 2005-2006 Senator Senate Majority Leader 2007-2008 Senator 2009-2012 Senator Senate President 2013-2022 Senator 2023-2026 Senator Senate President",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "C",
+     "service_start": "2023-01-17",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "P",
+     "service_start": "2015-01-26",
+     "start_precision": "day",
+     "service_end": "2023-01-16",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "36",
+     "service_start": "2003-01-21",
+     "start_precision": "day",
+     "service_end": "2003-02-19",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "R",
+     "service_start": "2003-02-19",
+     "start_precision": "day",
+     "service_end": "2015-01-26",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "6",
+     "service_start": "2001-01-08",
+     "start_precision": "day",
+     "service_end": "2003-01-20",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2001
+  },
+  "e533950e-ee4c-45fc-90b1-d66a93763b63": {
+   "full_name": "Cathy Giessel",
+   "seat": "upper-E",
+   "page": "https://www.akleg.gov/basis/Member/Detail/34?code=GIE",
+   "page_name": "Cathy Giessel",
+   "page_ranges": {
+    "upper": [
+     [
+      2011,
+      2018
+     ],
+     [
+      2019,
+      2020
+     ],
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "2011-2018 Senator 2019-2020 Senator Senate President 2023-2026 Senator Majority Leader",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "E",
+     "service_start": "2023-01-17",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "N",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2020-12-31",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  }
+ }
+}
