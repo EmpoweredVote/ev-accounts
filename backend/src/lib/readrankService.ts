@@ -440,6 +440,9 @@ export async function getPlayableRaces(
       WHERE fp.mtfcc = CASE
               WHEN d.mtfcc = 'G4110' THEN 'G4020'                              -- city  → county
               WHEN d.mtfcc LIKE 'X%' AND d.district_type = 'COUNTY' THEN 'G4020' -- county council → county
+              -- CA_0473 typed Indianapolis's City-County Council (X0062, Marion) LOCAL so members see it as their city
+              -- council; it still spans the whole county, Lawrence and Beech Grove included, so frame it by the county.
+              WHEN d.mtfcc = 'X0062' THEN 'G4020'
               WHEN d.mtfcc LIKE 'X%' THEN 'G4110'                             -- city ward → city
             END
         AND ST_Contains(fp.geometry, ST_PointOnSurface(cb.geometry))
