@@ -1,0 +1,5537 @@
+{
+ "proposal": "data/legislative-service/2026-12-05-MS-proposal.json",
+ "source": "the Mississippi Legislature member gallery for the 2026 session (www.legislature.ms.gov/member) and member files (billstatus.ls.state.ms.us/members, LEG_EXP)",
+ "checked": 174,
+ "tally": {
+  "person ON-ROSTER": 170,
+  "span OK": 175,
+  "person INCOMPLETE": 14,
+  "span OUTSIDE": 2,
+  "person OFF-ROSTER": 4,
+  "span UNKNOWN": 4,
+  "person page-without-ranges": 2,
+  "span UNCHECKED": 2
+ },
+ "notes": [
+  "MS house/hall.xml: stretch not read: 'Legislative Director and counsel for Congressman Trent Kelly.'",
+  "MS upper 33: gallery shows no member"
+ ],
+ "people": {
+  "98324cab-4c16-406e-b462-d2c34aa38fcf": {
+   "full_name": "Theresa Gillespie-Isom",
+   "seat": "upper-2",
+   "page": "http://billstatus.ls.state.ms.us/members/senate/gillespie_isom.xml",
+   "page_name": "Theresa Gillespie-Isom",
+   "page_ranges": {
+    "upper": [
+     [
+      2026,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2026-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "2",
+     "service_start": "2026-01-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2026
+  },
+  "8bd09319-824c-41d2-b6e6-849ffdd62d8d": {
+   "full_name": "Hob Bryan",
+   "seat": "upper-7",
+   "page": "http://billstatus.ls.state.ms.us/members/senate/bryan.xml",
+   "page_name": "Hob Bryan",
+   "page_ranges": {
+    "upper": [
+     [
+      1984,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "1984-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "7",
+     "service_start": "1984-01-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 1984
+  },
+  "f1c138fa-a424-47d5-a938-691c72efc943": {
+   "full_name": "Nicole Boyd",
+   "seat": "upper-9",
+   "page": "http://billstatus.ls.state.ms.us/members/senate/boyd.xml",
+   "page_name": "Nicole Boyd",
+   "page_ranges": {
+    "upper": [
+     [
+      2020,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2020-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "9",
+     "service_start": "2020-01-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2020
+  },
+  "0f3e06b4-a5a3-402d-b712-af1e7dd070d8": {
+   "full_name": "Reginald Jackson",
+   "seat": "upper-11",
+   "page": "http://billstatus.ls.state.ms.us/members/senate/jackson.xml",
+   "page_name": "Reginald Jackson",
+   "page_ranges": {
+    "upper": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2024-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "11",
+     "service_start": "2024-01-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "9343ebd1-1d85-486b-a71f-a9a9736c0650": {
+   "full_name": "Sarita Simmons",
+   "seat": "upper-13",
+   "page": "http://billstatus.ls.state.ms.us/members/senate/simmons_(13th).xml",
+   "page_name": "Sarita Simmons",
+   "page_ranges": {
+    "upper": [
+     [
+      2020,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2020-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "13",
+     "service_start": "2020-01-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2020
+  },
+  "32938210-da41-4024-8204-7e0e3c0fc130": {
+   "full_name": "Kamesha B. Mumford",
+   "seat": "upper-26",
+   "page": "http://billstatus.ls.state.ms.us/members/senate/mumford.xml",
+   "page_name": "Kamesha B. Mumford",
+   "page_ranges": {
+    "upper": [
+     [
+      2026,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2026-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "26",
+     "service_start": "2026-01-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2026
+  },
+  "22168b26-5b99-4d29-9e60-7b1bdfc79512": {
+   "full_name": "Andy Berry",
+   "seat": "upper-35",
+   "page": "http://billstatus.ls.state.ms.us/members/senate/berry.xml",
+   "page_name": "Andy Berry",
+   "page_ranges": {
+    "upper": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2024-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "35",
+     "service_start": "2024-01-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "ca01712f-4e00-46c2-9ff8-258d37dce586": {
+   "full_name": "Albert Butler",
+   "seat": "upper-37",
+   "page": "http://billstatus.ls.state.ms.us/members/senate/butler.xml",
+   "page_name": "Albert Butler",
+   "page_ranges": {
+    "upper": [
+     [
+      2010,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2010-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "37",
+     "service_start": "2024-01-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "upper from 2010"
+   ],
+   "earliest_service": 2010
+  },
+  "91620900-c038-451e-a704-5bd42e895248": {
+   "full_name": "Angela Burks Hill",
+   "seat": "upper-40",
+   "page": "http://billstatus.ls.state.ms.us/members/senate/hill.xml",
+   "page_name": "Angela Burks Hill",
+   "page_ranges": {
+    "upper": [
+     [
+      2012,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2012-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "40",
+     "service_start": "2012-01-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2012
+  },
+  "d7d2c4b0-024d-4315-91a2-5814e4a96642": {
+   "full_name": "Johnny L. DuPree",
+   "seat": "upper-45",
+   "page": "http://billstatus.ls.state.ms.us/members/senate/dupree.xml",
+   "page_name": "Johnny L. DuPree",
+   "page_ranges": {
+    "upper": [
+     [
+      2026,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2026-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "45",
+     "service_start": "2026-01-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2026
+  },
+  "e5c00545-cb86-4b46-b14b-7988b065cc75": {
+   "full_name": "Philman A. Ladner",
+   "seat": "upper-46",
+   "page": "http://billstatus.ls.state.ms.us/members/senate/ladner.xml",
+   "page_name": "Philman A. Ladner",
+   "page_ranges": {
+    "upper": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2024-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "46",
+     "service_start": "2024-01-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "3f899c1e-2da3-40cf-aca6-89a462a88eef": {
+   "full_name": "Jeremy England",
+   "seat": "upper-51",
+   "page": "http://billstatus.ls.state.ms.us/members/senate/england.xml",
+   "page_name": "Jeremy England",
+   "page_ranges": {
+    "upper": [
+     [
+      2020,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2020-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "51",
+     "service_start": "2020-01-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2020
+  },
+  "35347631-7879-4fb4-a26a-b208678b8637": {
+   "full_name": "Brice Wiggins",
+   "seat": "upper-52",
+   "page": "http://billstatus.ls.state.ms.us/members/senate/wiggins.xml",
+   "page_name": "Brice Wiggins",
+   "page_ranges": {
+    "upper": [
+     [
+      2012,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2012-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "52",
+     "service_start": "2012-01-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2012
+  },
+  "0aa972df-540a-4575-bd1f-57711ede5841": {
+   "full_name": "Don Hartness",
+   "seat": "upper-42",
+   "page": "http://billstatus.ls.state.ms.us/members/senate/hartness.xml",
+   "page_name": "Don Hartness",
+   "page_ranges": {
+    "upper": [
+     [
+      2026,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2026-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "42",
+     "service_start": "2026-01-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2026
+  },
+  "c65c40a7-bee9-4297-b385-f15478eb2060": {
+   "full_name": "Gary Brumfield",
+   "seat": "upper-38",
+   "page": "http://billstatus.ls.state.ms.us/members/senate/brumfield.xml",
+   "page_name": "Gary Brumfield",
+   "page_ranges": {
+    "upper": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2024-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "38",
+     "service_start": "2024-01-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "0aac1af3-7318-4a87-acc5-1043d870b7c6": {
+   "full_name": "Michael McLendon",
+   "seat": "upper-1",
+   "page": "http://billstatus.ls.state.ms.us/members/senate/mclendon.xml",
+   "page_name": "Michael McLendon",
+   "page_ranges": {
+    "upper": [
+     [
+      2020,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2020-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "1",
+     "service_start": "2020-01-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2020
+  },
+  "dc02b429-81fb-4618-a2ad-8df15eec1a37": {
+   "full_name": "Jason T Barrett",
+   "seat": "upper-39",
+   "page": "http://billstatus.ls.state.ms.us/members/senate/barrett.xml",
+   "page_name": "Jason T Barrett",
+   "page_ranges": {
+    "upper": [
+     [
+      2020,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2020-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "39",
+     "service_start": "2020-10-28",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2020
+  },
+  "7286e397-46d9-4fbc-b518-b25f898f5038": {
+   "full_name": "Joey Fillingane",
+   "seat": "upper-41",
+   "page": "http://billstatus.ls.state.ms.us/members/senate/fillingane.xml",
+   "page_name": "Joey Fillingane",
+   "page_ranges": {
+    "lower": [
+     [
+      2000,
+      2006
+     ]
+    ],
+    "upper": [
+     [
+      2007,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    " House: 2000-2006",
+    " Senate: 2007-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "41",
+     "service_start": "2006-12-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "41",
+     "service_start": "2000-01-04",
+     "start_precision": "day",
+     "service_end": "2006-12-06",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [
+    "lower from 2000"
+   ],
+   "earliest_service": 2000
+  },
+  "a9dad9dd-9977-48e8-9153-27de80d57979": {
+   "full_name": "Scott DeLano",
+   "seat": "upper-50",
+   "page": "http://billstatus.ls.state.ms.us/members/senate/delano.xml",
+   "page_name": "Scott DeLano",
+   "page_ranges": {
+    "upper": [
+     [
+      2020,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2010,
+      2019
+     ]
+    ]
+   },
+   "page_raw": [
+    "2020-present",
+    "House 2010-2019"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "50",
+     "service_start": "2020-01-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2010"
+   ],
+   "earliest_service": 2010
+  },
+  "f2439435-639f-4a4b-bc13-e15813d91985": {
+   "full_name": "Neil S. Whaley",
+   "seat": "upper-10",
+   "page": "http://billstatus.ls.state.ms.us/members/senate/whaley.xml",
+   "page_name": "Neil S. Whaley",
+   "page_ranges": {
+    "upper": [
+     [
+      2018,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2018-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "10",
+     "service_start": "2017-12-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2018
+  },
+  "bb101347-67b5-4758-8efc-e531237f9b9d": {
+   "full_name": "Sollie B. Norwood",
+   "seat": "upper-28",
+   "page": "http://billstatus.ls.state.ms.us/members/senate/norwood.xml",
+   "page_name": "Sollie B. Norwood",
+   "page_ranges": {
+    "upper": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2013-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "28",
+     "service_start": "2013-03-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "50f3fe33-f53a-46e0-9533-eca6533b11a5": {
+   "full_name": "Benjamin Suber",
+   "seat": "upper-8",
+   "page": "http://billstatus.ls.state.ms.us/members/senate/suber.xml",
+   "page_name": "Benjamin Suber",
+   "page_ranges": {
+    "upper": [
+     [
+      2020,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2020-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "8",
+     "service_start": "2020-01-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2020
+  },
+  "e14b8d73-d3b9-4d94-ae94-63857e9c4ecb": {
+   "full_name": "Bradford Blackmon",
+   "seat": "upper-21",
+   "page": "http://billstatus.ls.state.ms.us/members/senate/blackmon.xml",
+   "page_name": "Bradford Blackmon",
+   "page_ranges": {
+    "upper": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2024-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "21",
+     "service_start": "2024-01-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "e33fad93-d18b-47d3-9c4c-1fded8c01d01": {
+   "full_name": "Dennis DeBar, Jr.",
+   "seat": "upper-43",
+   "page": "http://billstatus.ls.state.ms.us/members/senate/debar.xml",
+   "page_name": "Dennis DeBar, Jr.",
+   "page_ranges": {
+    "lower": [
+     [
+      2012,
+      2015
+     ]
+    ],
+    "upper": [
+     [
+      2016,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House: 2012-2015",
+    "Senate: 2016-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "43",
+     "service_start": "2016-01-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "43",
+     "service_start": "2012-01-03",
+     "start_precision": "day",
+     "service_end": "2016-01-05",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [
+    "lower from 2012"
+   ],
+   "earliest_service": 2012
+  },
+  "63258275-01f9-4daf-b30f-0d1866f23540": {
+   "full_name": "Chad McMahan",
+   "seat": "upper-6",
+   "page": "http://billstatus.ls.state.ms.us/members/senate/mcmahan.xml",
+   "page_name": "Chad McMahan",
+   "page_ranges": {
+    "upper": [
+     [
+      2016,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2016-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "6",
+     "service_start": "2016-01-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2016
+  },
+  "97423aba-2a57-474a-a6b5-6a027b3ddfa5": {
+   "full_name": "Lydia Graves Chassaniol",
+   "seat": "upper-14",
+   "page": "http://billstatus.ls.state.ms.us/members/senate/chassaniol.xml",
+   "page_name": "Lydia Graves Chassaniol",
+   "page_ranges": {
+    "upper": [
+     [
+      2007,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2007-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "14",
+     "service_start": "2008-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "upper from 2007"
+   ],
+   "earliest_service": 2007
+  },
+  "e8f0c423-bcfa-4094-bbb3-3fe1c0a6dcd2": {
+   "full_name": "Brian Rhodes",
+   "seat": "upper-36",
+   "page": "http://billstatus.ls.state.ms.us/members/senate/rhodes.xml",
+   "page_name": "Brian Rhodes",
+   "page_ranges": {
+    "upper": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2024-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "36",
+     "service_start": "2024-01-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "72f2cd46-0f2b-446a-83cd-6c92e74c3723": {
+   "full_name": "Justin L. Pope",
+   "seat": "upper-24",
+   "page": "http://billstatus.ls.state.ms.us/members/senate/pope.xml",
+   "page_name": "Justin L. Pope",
+   "page_ranges": {
+    "upper": [
+     [
+      2026,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2026-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "24",
+     "service_start": "2026-01-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2026
+  },
+  "931ad6fa-6eb3-4214-bdad-702a9e7c3677": {
+   "full_name": "Joseph M. Seymour",
+   "seat": "upper-47",
+   "page": "http://billstatus.ls.state.ms.us/members/senate/seymour.xml",
+   "page_name": "Joseph M. Seymour",
+   "page_ranges": {
+    "upper": [
+     [
+      2016,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2016-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "47",
+     "service_start": "2016-01-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2016
+  },
+  "180e0b3c-89e3-4d06-80b0-35ac0674f764": {
+   "full_name": "Joel R. Carter, Jr.",
+   "seat": "upper-49",
+   "page": "http://billstatus.ls.state.ms.us/members/senate/carter.xml",
+   "page_name": "Joel R.Carter, Jr.",
+   "page_ranges": {
+    "upper": [
+     [
+      2018,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2018-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "49",
+     "service_start": "2018-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2018
+  },
+  "0c489313-568f-46ac-ad9e-b39bed86a2ef": {
+   "full_name": "Derrick T. Simmons",
+   "seat": "upper-12",
+   "page": "http://billstatus.ls.state.ms.us/members/senate/simmons_(12th).xml",
+   "page_name": "Derrick T. Simmons",
+   "page_ranges": {
+    "upper": [
+     [
+      2011,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2011-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "12",
+     "service_start": "2011-03-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  },
+  "ca3d63d6-17c9-48ce-bc9c-786c00638cab": {
+   "full_name": "Chris Johnson",
+   "seat": "upper-44",
+   "page": "http://billstatus.ls.state.ms.us/members/senate/johnson.xml",
+   "page_name": "Chris Johnson",
+   "page_ranges": {
+    "upper": [
+     [
+      2020,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2016,
+      2019
+     ]
+    ]
+   },
+   "page_raw": [
+    "2020-present",
+    "House 2016-2019"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "44",
+     "service_start": "2026-01-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "45",
+     "service_start": "2024-01-02",
+     "start_precision": "day",
+     "service_end": "2026-01-06",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "45",
+     "service_start": "2020-01-07",
+     "start_precision": "day",
+     "service_end": "2024-01-02",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "87",
+     "service_start": "2016-01-05",
+     "start_precision": "day",
+     "service_end": "2020-01-07",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2016
+  },
+  "a6991eac-bf81-4824-b807-27c127d30494": {
+   "full_name": "Charles Younger",
+   "seat": "upper-17",
+   "page": "http://billstatus.ls.state.ms.us/members/senate/younger.xml",
+   "page_name": "Charles Younger",
+   "page_ranges": {
+    "upper": [
+     [
+      2014,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2014-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "17",
+     "service_start": "2014-11-26",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2014
+  },
+  "ed6a1a25-7331-4f21-a3aa-f96d8c878846": {
+   "full_name": "Kathy L. Chism",
+   "seat": "upper-3",
+   "page": "http://billstatus.ls.state.ms.us/members/senate/chism.xml",
+   "page_name": "Kathy L. Chism",
+   "page_ranges": {
+    "upper": [
+     [
+      2020,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2020-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "3",
+     "service_start": "2020-01-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2020
+  },
+  "8bfff5cd-6347-485d-9be2-2de7b01265ed": {
+   "full_name": "Bart Williams",
+   "seat": "upper-15",
+   "page": "http://billstatus.ls.state.ms.us/members/senate/williams.xml",
+   "page_name": "Bart Williams",
+   "page_ranges": {
+    "upper": [
+     [
+      2020,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2020-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "15",
+     "service_start": "2020-10-28",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2020
+  },
+  "a29978d9-d876-4fb3-8f9a-4c3e3421a9e3": {
+   "full_name": "David Blount",
+   "seat": "upper-29",
+   "page": "http://billstatus.ls.state.ms.us/members/senate/blount.xml",
+   "page_name": "David Blount",
+   "page_ranges": {
+    "upper": [
+     [
+      2008,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2008-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "29",
+     "service_start": "2008-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2008
+  },
+  "2b283500-4614-47e5-8fa3-f5239c42ec46": {
+   "full_name": "Daniel H. Sparks",
+   "seat": "upper-5",
+   "page": "http://billstatus.ls.state.ms.us/members/senate/sparks.xml",
+   "page_name": "Daniel H. Sparks",
+   "page_ranges": {
+    "upper": [
+     [
+      2020,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2020-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "5",
+     "service_start": "2020-01-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2020
+  },
+  "caf8fe09-14b6-464c-8820-ae28029842ce": {
+   "full_name": "Rita Potts Parks",
+   "seat": "upper-4",
+   "page": "http://billstatus.ls.state.ms.us/members/senate/parks.xml",
+   "page_name": "Rita Potts Parks",
+   "page_ranges": {
+    "upper": [
+     [
+      2012,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2012-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "4",
+     "service_start": "2012-01-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2012
+  },
+  "11e71eea-acef-4f0a-b98b-c11ce17781ca": {
+   "full_name": "J. Walter Michel",
+   "seat": "upper-25",
+   "page": "http://billstatus.ls.state.ms.us/members/senate/michel.xml",
+   "page_name": "J. Walter Michel",
+   "page_ranges": {
+    "upper": [
+     [
+      2016,
+      2026
+     ],
+     [
+      1999,
+      2011
+     ]
+    ],
+    "lower": [
+     [
+      1992,
+      1992
+     ]
+    ]
+   },
+   "page_raw": [
+    "2016-present",
+    "Senate 1999-2011",
+    "House 1992"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "25",
+     "service_start": "2016-03-21",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "25",
+     "service_start": "2000-01-04",
+     "start_precision": "day",
+     "service_end": "2012-01-03",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "upper from 1999",
+    "lower from 1992"
+   ],
+   "earliest_service": 1992
+  },
+  "096a9329-ae1b-4f6f-81bd-b3e675eb782b": {
+   "full_name": "Hillman Terome Frazier",
+   "seat": "upper-27",
+   "page": "http://billstatus.ls.state.ms.us/members/senate/frazier.xml",
+   "page_name": "Hillman Terome Frazier",
+   "page_ranges": {
+    "lower": [
+     [
+      1980,
+      1993
+     ]
+    ],
+    "upper": [
+     [
+      1993,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House of Representatives 1980-1993",
+    "Senate 1993-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "27",
+     "service_start": "1993-12-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 1980"
+   ],
+   "earliest_service": 1980
+  },
+  "ed421efd-7aa5-464a-829a-235271b4121c": {
+   "full_name": "Joseph Thomas",
+   "seat": "upper-22",
+   "page": "http://billstatus.ls.state.ms.us/members/senate/thomas.xml",
+   "page_name": "Joseph Thomas",
+   "page_ranges": {
+    "upper": [
+     [
+      2020,
+      2026
+     ],
+     [
+      2004,
+      2008
+     ]
+    ]
+   },
+   "page_raw": [
+    "2020-present",
+    "Senate 2004-2008"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "22",
+     "service_start": "2020-01-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "upper from 2004"
+   ],
+   "earliest_service": 2004
+  },
+  "4907fd47-4912-43c6-a1ed-d95b9ad8d1e6": {
+   "full_name": "Tyler McCaughn",
+   "seat": "upper-31",
+   "page": "http://billstatus.ls.state.ms.us/members/senate/mccaughn.xml",
+   "page_name": "Tyler McCaughn",
+   "page_ranges": {
+    "upper": [
+     [
+      2020,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2020-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "31",
+     "service_start": "2020-01-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2020
+  },
+  "a295d7b7-b579-4fe0-bbdc-c65feb0db92b": {
+   "full_name": "Angela Turner Ford",
+   "seat": "upper-16",
+   "page": "http://billstatus.ls.state.ms.us/members/senate/turner-ford.xml",
+   "page_name": "Angela Turner Ford",
+   "page_ranges": {
+    "upper": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2013-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "16",
+     "service_start": "2013-01-23",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "9b326d1e-f19a-4fad-812a-26c411c36a89": {
+   "full_name": "Rod Hickman",
+   "seat": "upper-32",
+   "page": "http://billstatus.ls.state.ms.us/members/senate/hickman.xml",
+   "page_name": "Rod Hickman",
+   "page_ranges": {
+    "upper": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2021-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "32",
+     "service_start": "2021-12-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "8726184d-ec3b-4009-9572-e5785e6fbacb": {
+   "full_name": "Lane Taylor",
+   "seat": "upper-18",
+   "page": "http://billstatus.ls.state.ms.us/members/senate/taylor.xml",
+   "page_name": "Lane Taylor",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2025 - Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "18",
+     "service_start": "2025-04-29",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "f54fcea9-0805-4d0f-af21-9e41ed7a9457": {
+   "full_name": "Juan Barnett",
+   "seat": null,
+   "page": null,
+   "page_name": null,
+   "page_ranges": null,
+   "page_raw": null,
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "6dc6d0e9-e26e-4376-b15e-ea831745f065": {
+   "full_name": "Jeff Tate",
+   "seat": "upper-33",
+   "page": null,
+   "page_name": null,
+   "page_ranges": {},
+   "page_raw": [],
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "7885ac00-e4f5-41be-8102-5e4589bcede8": {
+   "full_name": "Josh Harkins",
+   "seat": "upper-20",
+   "page": "http://billstatus.ls.state.ms.us/members/senate/harkins.xml",
+   "page_name": "Josh Harkins",
+   "page_ranges": {
+    "upper": [
+     [
+      2012,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2012-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "20",
+     "service_start": "2012-01-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2012
+  },
+  "c126c0b3-02b3-49ed-85b6-1d5bc797c256": {
+   "full_name": "W. Briggs Hopson III",
+   "seat": "upper-23",
+   "page": "http://billstatus.ls.state.ms.us/members/senate/hopson.xml",
+   "page_name": "W. Briggs Hopson III",
+   "page_ranges": {
+    "upper": [
+     [
+      2008,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2008-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "23",
+     "service_start": "2008-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2008
+  },
+  "58152bef-1db9-4970-9e84-bb27d448cff5": {
+   "full_name": "Dean Kirby",
+   "seat": "upper-30",
+   "page": "http://billstatus.ls.state.ms.us/members/senate/kirby.xml",
+   "page_name": "Dean Kirby",
+   "page_ranges": {
+    "upper": [
+     [
+      1992,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "1992-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "30",
+     "service_start": "1992-01-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 1992
+  },
+  "bfb6c67e-9412-4505-9e1d-4d70862a4608": {
+   "full_name": "Mike Thompson",
+   "seat": "upper-48",
+   "page": "http://billstatus.ls.state.ms.us/members/senate/thompson.xml",
+   "page_name": "Mike Thompson",
+   "page_ranges": {
+    "upper": [
+     [
+      2020,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2020-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "48",
+     "service_start": "2020-01-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2020
+  },
+  "bae7c0e9-be71-42a8-853f-c140c65db37d": {
+   "full_name": "Kevin Blackwell",
+   "seat": "upper-19",
+   "page": "http://billstatus.ls.state.ms.us/members/senate/blackwell.xml",
+   "page_name": "Kevin Blackwell",
+   "page_ranges": {
+    "upper": [
+     [
+      2016,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2016-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "19",
+     "service_start": "2016-01-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2016
+  },
+  "d13f8eae-2cd3-4a41-ac3d-99885ce916f2": {
+   "full_name": "William Tracy Arnold",
+   "seat": "lower-3",
+   "page": "http://billstatus.ls.state.ms.us/members/house/arnold.xml",
+   "page_name": "William Tracy Arnold",
+   "page_ranges": {
+    "lower": [
+     [
+      2012,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2012-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "3",
+     "service_start": "2012-01-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2012
+  },
+  "666eddde-3516-4c6b-a53e-d9c0ca4cf39f": {
+   "full_name": "Steve Massengill",
+   "seat": "lower-13",
+   "page": "http://billstatus.ls.state.ms.us/members/house/massengill.xml",
+   "page_name": "Steve Massengill",
+   "page_ranges": {
+    "lower": [
+     [
+      2012,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2012-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "13",
+     "service_start": "2012-01-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2012
+  },
+  "823a4ceb-4772-4bb8-9bcf-d21406c97ccf": {
+   "full_name": "Perry Bailey",
+   "seat": "lower-23",
+   "page": "http://billstatus.ls.state.ms.us/members/house/bailey_(23rd).xml",
+   "page_name": "Perry Bailey",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2023-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "23",
+     "service_start": "2025-05-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "23",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2024-01-02",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "927ae4f4-a732-48c3-9373-843b610a80d3": {
+   "full_name": "Otha Williams",
+   "seat": "lower-26",
+   "page": "http://billstatus.ls.state.ms.us/members/house/williams.xml",
+   "page_name": "Otha Williams",
+   "page_ranges": {
+    "lower": [
+     [
+      2026,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2026-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "26",
+     "service_start": "2025-12-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2026
+  },
+  "a40b85b4-3566-4796-9b00-e6cb7f6c723f": {
+   "full_name": "Robert L. Sanders",
+   "seat": "lower-29",
+   "page": "http://billstatus.ls.state.ms.us/members/house/sanders.xml",
+   "page_name": "Robert L. Sanders",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2021-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "29",
+     "service_start": "2021-11-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "47b1976f-a26c-4148-bd75-905989c361ca": {
+   "full_name": "Joey Hood",
+   "seat": "lower-35",
+   "page": "http://billstatus.ls.state.ms.us/members/house/hood.xml",
+   "page_name": "Joey Hood",
+   "page_ranges": {
+    "lower": [
+     [
+      2012,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2012-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "35",
+     "service_start": "2012-01-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2012
+  },
+  "4e6f9927-5942-4677-b6ee-0656197f0891": {
+   "full_name": "Bryant W. Clark",
+   "seat": "lower-47",
+   "page": "http://billstatus.ls.state.ms.us/members/house/clark.xml",
+   "page_name": "Bryant W. Clark",
+   "page_ranges": {
+    "lower": [
+     [
+      2004,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2004-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "47",
+     "service_start": "2004-01-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2004
+  },
+  "9453cefa-6e62-4f83-a1e6-876a2bbc82ab": {
+   "full_name": "Jason White",
+   "seat": "lower-48",
+   "page": "http://billstatus.ls.state.ms.us/members/house/white.xml",
+   "page_name": "Jason White",
+   "page_ranges": {
+    "lower": [
+     [
+      2012,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2012-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "48",
+     "service_start": "2012-01-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2012
+  },
+  "2f97f84a-57e6-45e3-8258-b21e5daf63b1": {
+   "full_name": "Bill Kinkade",
+   "seat": "lower-52",
+   "page": "http://billstatus.ls.state.ms.us/members/house/kinkade.xml",
+   "page_name": "Bill Kinkade",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2013-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "52",
+     "service_start": "2013-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "e93f5c5b-0a28-4e2e-b4e5-903fa6669f7a": {
+   "full_name": "Vince Mangold",
+   "seat": "lower-53",
+   "page": "http://billstatus.ls.state.ms.us/members/house/mangold.xml",
+   "page_name": "Vince Mangold",
+   "page_ranges": {
+    "lower": [
+     [
+      2016,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2016-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "53",
+     "service_start": "2016-01-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2016
+  },
+  "a7032de5-1f94-41c8-be21-3ce37d836b68": {
+   "full_name": "Lawrence Blackmon",
+   "seat": "lower-57",
+   "page": "http://billstatus.ls.state.ms.us/members/house/blackmon.xml",
+   "page_name": "Lawrence Blackmon",
+   "page_ranges": {
+    "lower": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2024-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "57",
+     "service_start": "2024-01-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "4aab2f9c-67af-4eee-83c1-18daee15a784": {
+   "full_name": "Shanda Yates",
+   "seat": "lower-64",
+   "page": "http://billstatus.ls.state.ms.us/members/house/yates.xml",
+   "page_name": "Shanda Yates",
+   "page_ranges": {
+    "lower": [
+     [
+      2020,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2020-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "64",
+     "service_start": "2022-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "64",
+     "service_start": "2020-01-07",
+     "start_precision": "day",
+     "service_end": "2022-01-12",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2020
+  },
+  "33b6c812-0021-4a6f-914e-51a14bd68253": {
+   "full_name": "Christopher Bell",
+   "seat": "lower-65",
+   "page": "http://billstatus.ls.state.ms.us/members/house/bell_(65th).xml",
+   "page_name": "Christopher Bell",
+   "page_ranges": {
+    "lower": [
+     [
+      2016,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2016-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "65",
+     "service_start": "2016-01-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2016
+  },
+  "e84ffc43-28e5-4be4-b433-c632dde200cd": {
+   "full_name": "Earle S. Banks",
+   "seat": "lower-67",
+   "page": "http://billstatus.ls.state.ms.us/members/house/banks.xml",
+   "page_name": "Earle S. Banks",
+   "page_ranges": {
+    "lower": [
+     [
+      1993,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "1993-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "67",
+     "service_start": "1993-01-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 1993
+  },
+  "6f48d12a-06d5-41f7-ac6f-a2f8155c67cc": {
+   "full_name": "Bo Brown",
+   "seat": null,
+   "page": null,
+   "page_name": null,
+   "page_ranges": null,
+   "page_raw": null,
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "2de24bff-a762-4925-be4c-8a8e31f26137": {
+   "full_name": "Justis Gibbs",
+   "seat": "lower-72",
+   "page": "http://billstatus.ls.state.ms.us/members/house/gibbs_(72nd).xml",
+   "page_name": "Justis Gibbs",
+   "page_ranges": {
+    "lower": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2024-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "72",
+     "service_start": "2024-01-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "cf82154f-4d9e-4d75-84fa-dbf805a2f951": {
+   "full_name": "Celeste Hurst",
+   "seat": "lower-75",
+   "page": "http://billstatus.ls.state.ms.us/members/house/hurst.xml",
+   "page_name": "Celeste Hurst",
+   "page_ranges": {
+    "lower": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2024-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "75",
+     "service_start": "2024-01-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "4cb478af-72d2-4eb8-9f43-477a15b4c785": {
+   "full_name": "Randy Rushing",
+   "seat": "lower-78",
+   "page": "http://billstatus.ls.state.ms.us/members/house/rushing.xml",
+   "page_name": "Randy Rushing",
+   "page_ranges": {
+    "lower": [
+     [
+      2012,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2012-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "78",
+     "service_start": "2012-01-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2012
+  },
+  "ca021493-6238-4afc-97a4-c5ff0a1dac2b": {
+   "full_name": "Omeria Scott",
+   "seat": "lower-80",
+   "page": "http://billstatus.ls.state.ms.us/members/house/scott.xml",
+   "page_name": "Omeria Scott",
+   "page_ranges": {
+    "lower": [
+     [
+      1993,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "1993-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "80",
+     "service_start": "1993-01-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 1993
+  },
+  "1a4e78af-c07f-4db8-855d-b11da4a2e847": {
+   "full_name": "Gregory Elliott",
+   "seat": "lower-82",
+   "page": "http://billstatus.ls.state.ms.us/members/house/elliott.xml",
+   "page_name": "Gregory Elliott",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2025-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "82",
+     "service_start": "2025-05-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "22246dd9-5e63-4bd3-bf5b-43cff91e5468": {
+   "full_name": "Jeffery Harness",
+   "seat": "lower-85",
+   "page": "http://billstatus.ls.state.ms.us/members/house/harness.xml",
+   "page_name": "Jeffery Harness",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2019-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "85",
+     "service_start": "2018-12-21",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "0fa37961-9955-4d91-83d0-c1081ee5e863": {
+   "full_name": "Joseph Tubb",
+   "seat": "lower-87",
+   "page": "http://billstatus.ls.state.ms.us/members/house/tubb.xml",
+   "page_name": "Joseph Tubb",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2021-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "87",
+     "service_start": "2020-12-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "4145c456-e03a-41d0-9b82-a344046b1ea0": {
+   "full_name": "Becky Currie",
+   "seat": "lower-92",
+   "page": "http://billstatus.ls.state.ms.us/members/house/currie.xml",
+   "page_name": "Becky Currie",
+   "page_ranges": {
+    "lower": [
+     [
+      2008,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2008-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "92",
+     "service_start": "2008-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2008
+  },
+  "71a28a20-f6c4-4bd5-8738-aa5e39faf280": {
+   "full_name": "Robert L. Johnson III",
+   "seat": "lower-94",
+   "page": "http://billstatus.ls.state.ms.us/members/house/johnson.xml",
+   "page_name": "Robert L. Johnson III",
+   "page_ranges": {
+    "upper": [
+     [
+      1993,
+      2003
+     ]
+    ],
+    "lower": [
+     [
+      2004,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "Senate: 1993-2003",
+    "House of Representatives: 2004-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "94",
+     "service_start": "2004-01-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "upper from 1993"
+   ],
+   "earliest_service": 1993
+  },
+  "ef82287e-562d-4e6c-afe4-8a74e397bd68": {
+   "full_name": "Jay McKnight",
+   "seat": "lower-95",
+   "page": "http://billstatus.ls.state.ms.us/members/house/mcknight.xml",
+   "page_name": "Jay McKnight",
+   "page_ranges": {
+    "lower": [
+     [
+      2020,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2020-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "95",
+     "service_start": "2020-01-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2020
+  },
+  "55895709-49b6-4b8d-9abf-ebad72ea7227": {
+   "full_name": "Sam C. Mims, V",
+   "seat": "lower-97",
+   "page": "http://billstatus.ls.state.ms.us/members/house/mims.xml",
+   "page_name": "Sam C. Mims, V",
+   "page_ranges": {
+    "lower": [
+     [
+      2003,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2003-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "97",
+     "service_start": "2004-01-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2003"
+   ],
+   "earliest_service": 2003
+  },
+  "36acdd45-3a49-42a0-a4ef-3b8eee96c40b": {
+   "full_name": "Bill Pigott",
+   "seat": "lower-99",
+   "page": "http://billstatus.ls.state.ms.us/members/house/pigott.xml",
+   "page_name": "Bill Pigott",
+   "page_ranges": {
+    "lower": [
+     [
+      2008,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2008-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "99",
+     "service_start": "2008-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2008
+  },
+  "236aae9f-bd93-4877-924f-996a3bbb88f1": {
+   "full_name": "Kent McCarty",
+   "seat": "lower-101",
+   "page": "http://billstatus.ls.state.ms.us/members/house/mccarty.xml",
+   "page_name": "Kent McCarty",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2019-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "101",
+     "service_start": "2019-04-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "e87350ec-e3d3-44bd-b8f3-d63254dde652": {
+   "full_name": "Missy McGee",
+   "seat": "lower-102",
+   "page": "http://billstatus.ls.state.ms.us/members/house/mcgee.xml",
+   "page_name": "Missy McGee",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2017-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "102",
+     "service_start": "2017-10-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "b8c851f7-5908-41f7-ad06-fdbaa21c0e77": {
+   "full_name": "Percy W. Watson",
+   "seat": "lower-103",
+   "page": "http://billstatus.ls.state.ms.us/members/house/watson.xml",
+   "page_name": "Percy W. Watson",
+   "page_ranges": {
+    "lower": [
+     [
+      1980,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "1980-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "103",
+     "service_start": "1980-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 1980
+  },
+  "8c41b28c-e34d-4999-9097-43c7a4448edd": {
+   "full_name": "Larry Byrd",
+   "seat": "lower-104",
+   "page": "http://billstatus.ls.state.ms.us/members/house/byrd.xml",
+   "page_name": "Larry Byrd",
+   "page_ranges": {
+    "lower": [
+     [
+      2008,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2008-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "104",
+     "service_start": "2008-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2008
+  },
+  "cb697c27-5655-4ab1-b2b9-b3f977ae1f7c": {
+   "full_name": "Elliot Burch",
+   "seat": "lower-105",
+   "page": "http://billstatus.ls.state.ms.us/members/house/burch.xml",
+   "page_name": "Elliot Burch",
+   "page_ranges": {
+    "lower": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2024-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "105",
+     "service_start": "2024-01-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "e9da8d29-679d-4f33-9fd5-a0f023280e08": {
+   "full_name": "Jansen T. Owen",
+   "seat": "lower-106",
+   "page": "http://billstatus.ls.state.ms.us/members/house/owen.xml",
+   "page_name": "Jansen T. Owen",
+   "page_ranges": {
+    "lower": [
+     [
+      2020,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2020-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "106",
+     "service_start": "2020-01-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2020
+  },
+  "59f69437-7cfc-4d80-adf9-a86047aa444b": {
+   "full_name": "Manly Barton",
+   "seat": "lower-109",
+   "page": "http://billstatus.ls.state.ms.us/members/house/barton.xml",
+   "page_name": "Manly Barton",
+   "page_ranges": {
+    "lower": [
+     [
+      2012,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2012-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "109",
+     "service_start": "2012-01-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2012
+  },
+  "3822a315-a3af-44c6-b6fe-db575b4eb1d3": {
+   "full_name": "Jeramey Anderson",
+   "seat": "lower-110",
+   "page": "http://billstatus.ls.state.ms.us/members/house/anderson_(110th).xml",
+   "page_name": "Jeramey Anderson",
+   "page_ranges": {
+    "lower": [
+     [
+      2014,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2014-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "110",
+     "service_start": "2013-11-26",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2014
+  },
+  "6db88f21-9c29-49ea-aebc-e7ed293688c6": {
+   "full_name": "Henry Zuber III",
+   "seat": "lower-113",
+   "page": "http://billstatus.ls.state.ms.us/members/house/zuber.xml",
+   "page_name": "Henry Zuber III",
+   "page_ranges": {
+    "lower": [
+     [
+      2000,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2000-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "113",
+     "service_start": "2000-01-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2000
+  },
+  "949d1105-1e9a-4bd5-b0bd-2b7aba588d85": {
+   "full_name": "Jeffrey S. Guice",
+   "seat": "lower-114",
+   "page": "http://billstatus.ls.state.ms.us/members/house/guice.xml",
+   "page_name": "Jeffrey S. Guice",
+   "page_ranges": {
+    "lower": [
+     [
+      2008,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2008-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "114",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2008
+  },
+  "e4937159-e584-4980-9811-c36b9e12aa2c": {
+   "full_name": "Kevin Felsher",
+   "seat": "lower-117",
+   "page": "http://billstatus.ls.state.ms.us/members/house/felsher.xml",
+   "page_name": "Kevin Felsher",
+   "page_ranges": {
+    "lower": [
+     [
+      2020,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2020-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "117",
+     "service_start": "2020-01-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2020
+  },
+  "d84be8cc-fc8e-4695-bc24-7179ab6e71d4": {
+   "full_name": "Greg Haney",
+   "seat": "lower-118",
+   "page": "http://billstatus.ls.state.ms.us/members/house/haney.xml",
+   "page_name": "Greg Haney",
+   "page_ranges": {
+    "lower": [
+     [
+      2012,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2012-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "118",
+     "service_start": "2012-01-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2012
+  },
+  "f3242669-bdab-449d-8188-4209153c9fed": {
+   "full_name": "Richard Bennett",
+   "seat": "lower-120",
+   "page": "http://billstatus.ls.state.ms.us/members/house/bennett.xml",
+   "page_name": "Richard Bennett",
+   "page_ranges": {
+    "lower": [
+     [
+      2008,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2008-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "120",
+     "service_start": "2008-01-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2008
+  },
+  "772eab0f-fa37-43d4-a2cb-5057bb154b1d": {
+   "full_name": "Carolyn Crawford",
+   "seat": "lower-121",
+   "page": "http://billstatus.ls.state.ms.us/members/house/crawford.xml",
+   "page_name": "Carolyn Crawford",
+   "page_ranges": {
+    "lower": [
+     [
+      2012,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2012-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "121",
+     "service_start": "2012-01-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2012
+  },
+  "345eb894-5b14-49a3-b7f3-ed994e739431": {
+   "full_name": "Tracey T. Rosebud",
+   "seat": "lower-30",
+   "page": "http://billstatus.ls.state.ms.us/members/house/rosebud.xml",
+   "page_name": "Tracey T. Rosebud",
+   "page_ranges": {
+    "lower": [
+     [
+      2018,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2018-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "30",
+     "service_start": "2018-06-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2018
+  },
+  "0fc7e94e-8fa7-48d2-ac18-8cb61cbd947a": {
+   "full_name": "Clay Deweese",
+   "seat": "lower-12",
+   "page": "http://billstatus.ls.state.ms.us/members/house/deweese.xml",
+   "page_name": "Clay Deweese",
+   "page_ranges": {
+    "lower": [
+     [
+      2020,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2020-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "12",
+     "service_start": "2020-01-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2020
+  },
+  "acf0c9b6-6b8a-4979-a06a-bb4ea89fa9f6": {
+   "full_name": "Ken Morgan",
+   "seat": "lower-100",
+   "page": "http://billstatus.ls.state.ms.us/members/house/morgan.xml",
+   "page_name": "Ken Morgan",
+   "page_ranges": {
+    "lower": [
+     [
+      2007,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2007-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "100",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2007
+  },
+  "8f666d4a-8b9b-42bb-b0ec-a38c4afa2645": {
+   "full_name": "Brent Powell",
+   "seat": "lower-59",
+   "page": "http://billstatus.ls.state.ms.us/members/house/powell.xml",
+   "page_name": "Brent Powell",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2013-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "59",
+     "service_start": "2013-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "a795d4b4-ba57-4d28-9b27-9746d97e1c38": {
+   "full_name": "Grace Butler-Washington",
+   "seat": "lower-69",
+   "page": "http://billstatus.ls.state.ms.us/members/house/butler-washington.xml",
+   "page_name": "Grace Butler-Washington",
+   "page_ranges": {
+    "lower": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2024-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "69",
+     "service_start": "2024-01-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "7f122a70-7275-4ad3-a7be-e7199e07f075": {
+   "full_name": "Jim Estrada",
+   "seat": "lower-33",
+   "page": "http://billstatus.ls.state.ms.us/members/house/estrada.xml",
+   "page_name": "Jim Estrada",
+   "page_ranges": {
+    "lower": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2024-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "33",
+     "service_start": "2024-01-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "635a96da-cfe1-4236-bd22-7774f4f3f9fe": {
+   "full_name": "Angela Cockerham",
+   "seat": "lower-96",
+   "page": "http://billstatus.ls.state.ms.us/members/house/cockerham.xml",
+   "page_name": "Angela Cockerham",
+   "page_ranges": {
+    "lower": [
+     [
+      2005,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2005-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "96",
+     "service_start": "2020-01-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "96",
+     "service_start": "2005-11-22",
+     "start_precision": "day",
+     "service_end": "2020-01-06",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2005
+  },
+  "e38914a2-a76f-4271-a6eb-2ca4e717291b": {
+   "full_name": "Stephanie Foster",
+   "seat": "lower-63",
+   "page": "http://billstatus.ls.state.ms.us/members/house/foster.xml",
+   "page_name": "Stephanie Foster",
+   "page_ranges": {
+    "lower": [
+     [
+      2020,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2020-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "63",
+     "service_start": "2020-01-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2020
+  },
+  "5dbbb685-d893-4f6d-be15-41050ac9bf13": {
+   "full_name": "Stephen A. (Steve) Horne",
+   "seat": "lower-81",
+   "page": "http://billstatus.ls.state.ms.us/members/house/horne.xml",
+   "page_name": "Stephen A. (Steve) Horne",
+   "page_ranges": {
+    "lower": [
+     [
+      2004,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2004-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "81",
+     "service_start": "2004-01-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2004
+  },
+  "9b4b79f8-41e3-45d5-9008-b53c897feaf1": {
+   "full_name": "Daryl Porter",
+   "seat": "lower-98",
+   "page": "http://billstatus.ls.state.ms.us/members/house/porter.xml",
+   "page_name": "Daryl Porter",
+   "page_ranges": {
+    "lower": [
+     [
+      2020,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2020-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "98",
+     "service_start": "2020-01-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2020
+  },
+  "bc7f9fb9-25a2-4870-b399-43e870892747": {
+   "full_name": "Zakiya Summers",
+   "seat": "lower-68",
+   "page": "http://billstatus.ls.state.ms.us/members/house/summers.xml",
+   "page_name": "Zakiya Summers",
+   "page_ranges": {
+    "lower": [
+     [
+      2020,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2020-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "68",
+     "service_start": "2020-01-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2020
+  },
+  "7f2d5238-caa7-462d-bff2-dd9ec044f7ef": {
+   "full_name": "Shane Barnett",
+   "seat": "lower-86",
+   "page": "http://billstatus.ls.state.ms.us/members/house/barnett.xml",
+   "page_name": "Shane Barnett",
+   "page_ranges": {
+    "lower": [
+     [
+      2016,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2016-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "86",
+     "service_start": "2016-01-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2016
+  },
+  "faf5b74c-ea12-4d3d-957c-748892d8f8dc": {
+   "full_name": "Ronnie C. Crudup",
+   "seat": "lower-71",
+   "page": "http://billstatus.ls.state.ms.us/members/house/crudup.xml",
+   "page_name": "Ronnie C. Crudup",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2019-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "71",
+     "service_start": "2019-03-19",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "ba06a533-ca97-4278-b2ab-3bc442c54516": {
+   "full_name": "Jill Ford",
+   "seat": "lower-73",
+   "page": "http://billstatus.ls.state.ms.us/members/house/ford_(73rd).xml",
+   "page_name": "Jill Ford",
+   "page_ranges": {
+    "lower": [
+     [
+      2020,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2020-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "73",
+     "service_start": "2020-01-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2020
+  },
+  "c59a53b3-b18a-46ba-a206-4bd287d9dca1": {
+   "full_name": "Troy Smith",
+   "seat": "lower-84",
+   "page": "http://billstatus.ls.state.ms.us/members/house/smith.xml",
+   "page_name": "Troy Smith",
+   "page_ranges": {
+    "lower": [
+     [
+      2020,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2020-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "84",
+     "service_start": "2020-01-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2020
+  },
+  "7c04e895-d91b-46f8-918c-cdad2c2d835c": {
+   "full_name": "Donnie Scoggin",
+   "seat": "lower-89",
+   "page": "http://billstatus.ls.state.ms.us/members/house/scoggin.xml",
+   "page_name": "Donnie Scoggin",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2017-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "89",
+     "service_start": "2016-12-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "8edd77e0-2d02-4846-8a24-9e04b9d6ff0a": {
+   "full_name": "Bob Evans",
+   "seat": "lower-91",
+   "page": "http://billstatus.ls.state.ms.us/members/house/evans.xml",
+   "page_name": "Bob Evans",
+   "page_ranges": {
+    "lower": [
+     [
+      2008,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2008-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "91",
+     "service_start": "2008-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2008
+  },
+  "67753258-80d1-4dbf-8f00-519caccc21a9": {
+   "full_name": "Price Wallace",
+   "seat": null,
+   "page": null,
+   "page_name": null,
+   "page_ranges": null,
+   "page_raw": null,
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "b171f255-e532-437d-bafe-aa2fa6a0bfa9": {
+   "full_name": "John Read",
+   "seat": "lower-112",
+   "page": "http://billstatus.ls.state.ms.us/members/house/read.xml",
+   "page_name": "John Read",
+   "page_ranges": {
+    "lower": [
+     [
+      1993,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "1993-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "112",
+     "service_start": "1993-01-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 1993
+  },
+  "5f6030a2-5359-4b7c-a4c8-857f67bbad34": {
+   "full_name": "Kenji Holloway",
+   "seat": "lower-27",
+   "page": "http://billstatus.ls.state.ms.us/members/house/holloway_(27th).xml",
+   "page_name": "Kenji Holloway",
+   "page_ranges": {
+    "lower": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2024-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "27",
+     "service_start": "2024-01-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "03d344c6-b3c0-4b86-8a41-c73d8e06b1cc": {
+   "full_name": "Casey Eure",
+   "seat": "lower-116",
+   "page": "http://billstatus.ls.state.ms.us/members/house/eure.xml",
+   "page_name": "Casey Eure",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2011-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "116",
+     "service_start": "2011-02-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  },
+  "8b634048-d7a4-495c-bc90-14bfbac1152f": {
+   "full_name": "Cedric Burnett",
+   "seat": "lower-9",
+   "page": "http://billstatus.ls.state.ms.us/members/house/burnett.xml",
+   "page_name": "Cedric Burnett",
+   "page_ranges": {
+    "lower": [
+     [
+      2016,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2016-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "9",
+     "service_start": "2016-01-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2016
+  },
+  "071cfd9f-705c-4970-9242-7ea1536482ef": {
+   "full_name": "Jody Steverson",
+   "seat": "lower-4",
+   "page": "http://billstatus.ls.state.ms.us/members/house/steverson.xml",
+   "page_name": "Jody Steverson",
+   "page_ranges": {
+    "lower": [
+     [
+      2012,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2012-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "4",
+     "service_start": "2015-11-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "4",
+     "service_start": "2012-01-03",
+     "start_precision": "day",
+     "service_end": "2015-11-05",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2012
+  },
+  "c9b3b382-559c-4563-ae9e-6c4f37493bd9": {
+   "full_name": "Billy Adam Calvert",
+   "seat": "lower-83",
+   "page": "http://billstatus.ls.state.ms.us/members/house/calvert.xml",
+   "page_name": "Billy Adam Calvert",
+   "page_ranges": {
+    "lower": [
+     [
+      2020,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2020-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "83",
+     "service_start": "2020-01-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2020
+  },
+  "a3804c19-5fda-47da-a54e-97099990e0ac": {
+   "full_name": "Gregory Holloway",
+   "seat": "lower-76",
+   "page": "http://billstatus.ls.state.ms.us/members/house/holloway_(76th).xml",
+   "page_name": "Gregory Holloway",
+   "page_ranges": {
+    "lower": [
+     [
+      2000,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2000-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "76",
+     "service_start": "2000-01-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2000
+  },
+  "5895afe2-6f78-4fcc-b3c7-a5dbb509c7e7": {
+   "full_name": "Oscar Denton",
+   "seat": "lower-55",
+   "page": "http://billstatus.ls.state.ms.us/members/house/denton.xml",
+   "page_name": "Oscar Denton",
+   "page_ranges": {
+    "lower": [
+     [
+      2014,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2014-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "55",
+     "service_start": "2013-11-29",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2014
+  },
+  "73ca8784-a0be-42e5-9cc2-5134eaae58ee": {
+   "full_name": "Jimmy Fondren",
+   "seat": "lower-111",
+   "page": "http://billstatus.ls.state.ms.us/members/house/fondren.xml",
+   "page_name": "Jimmy Fondren",
+   "page_ranges": {
+    "lower": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2024-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "111",
+     "service_start": "2024-01-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "53f22bbd-e961-4bb3-9d66-4cc5ac75a1ef": {
+   "full_name": "Andy Boyd",
+   "seat": "lower-37",
+   "page": "http://billstatus.ls.state.ms.us/members/house/boyd_(37th).xml",
+   "page_name": "Andy Boyd",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2023-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "37",
+     "service_start": "2022-11-22",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "e62a3920-569e-409e-8512-38d49409eb24": {
+   "full_name": "Noah Sanford",
+   "seat": "lower-90",
+   "page": "http://billstatus.ls.state.ms.us/members/house/sanford.xml",
+   "page_name": "Noah Sanford",
+   "page_ranges": {
+    "lower": [
+     [
+      2016,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2016-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "90",
+     "service_start": "2016-01-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2016
+  },
+  "90163551-e8d4-420b-9b0a-bd4952556bed": {
+   "full_name": "Fred Shanks",
+   "seat": "lower-60",
+   "page": "http://billstatus.ls.state.ms.us/members/house/shanks.xml",
+   "page_name": "Fred Shanks",
+   "page_ranges": {
+    "lower": [
+     [
+      2018,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2018-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "60",
+     "service_start": "2018-03-19",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2018
+  },
+  "ef2c579d-aed4-4f13-81cf-2ed43d6bb389": {
+   "full_name": "Brent Anderson",
+   "seat": "lower-122",
+   "page": "http://billstatus.ls.state.ms.us/members/house/anderson_(122nd).xml",
+   "page_name": "Brent Anderson",
+   "page_ranges": {
+    "lower": [
+     [
+      2020,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2020-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "122",
+     "service_start": "2020-01-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2020
+  },
+  "3e9b6f7f-1cb8-49e9-b645-086390226f75": {
+   "full_name": "Jeffrey Hulum III",
+   "seat": "lower-119",
+   "page": "http://billstatus.ls.state.ms.us/members/house/hulum.xml",
+   "page_name": "Jeffrey Hulum III",
+   "page_ranges": {
+    "lower": [
+     [
+      2022,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2022-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "119",
+     "service_start": "2022-08-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2022
+  },
+  "392633ef-6e0f-4ae4-88d1-fba699d60787": {
+   "full_name": "Timaka James-Jones",
+   "seat": "lower-51",
+   "page": "http://billstatus.ls.state.ms.us/members/house/james-jones.xml",
+   "page_name": "Timaka James-Jones",
+   "page_ranges": {
+    "lower": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2024-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "51",
+     "service_start": "2024-01-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "cf4134dd-c671-4b7d-8ae1-c34aa6b2af8d": {
+   "full_name": "Steve Lott",
+   "seat": "lower-107",
+   "page": "http://billstatus.ls.state.ms.us/members/house/lott.xml",
+   "page_name": "Steve Lott",
+   "page_ranges": {
+    "lower": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2024-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "107",
+     "service_start": "2024-01-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "49a40bbc-ca78-4355-887a-71fced94a31d": {
+   "full_name": "Timmy Ladner",
+   "seat": "lower-93",
+   "page": "http://billstatus.ls.state.ms.us/members/house/ladner.xml",
+   "page_name": "Timmy Ladner",
+   "page_ranges": {
+    "lower": [
+     [
+      2012,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2012-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "93",
+     "service_start": "2012-01-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2012
+  },
+  "c3c0c8bd-35ee-4b13-ad2a-de86b19596bb": {
+   "full_name": "Shane Aguirre",
+   "seat": "lower-17",
+   "page": "http://billstatus.ls.state.ms.us/members/house/aguirre.xml",
+   "page_name": "Shane Aguirre",
+   "page_ranges": {
+    "lower": [
+     [
+      2016,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2016-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "17",
+     "service_start": "2016-01-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2016
+  },
+  "77d65924-61ed-4f15-8ae5-34000dcf8a45": {
+   "full_name": "Lee Yancey",
+   "seat": "lower-74",
+   "page": "http://billstatus.ls.state.ms.us/members/house/yancey.xml",
+   "page_name": "Lee Yancey",
+   "page_ranges": {
+    "lower": [
+     [
+      2020,
+      2026
+     ]
+    ],
+    "upper": [
+     [
+      2008,
+      2012
+     ]
+    ]
+   },
+   "page_raw": [
+    "2020-present",
+    "State Senate 2008-2012"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "74",
+     "service_start": "2020-01-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "upper from 2008"
+   ],
+   "earliest_service": 2008
+  },
+  "cea11a67-844a-4ca9-a49d-6718ab5aef9f": {
+   "full_name": "Zachary Grady",
+   "seat": "lower-115",
+   "page": "http://billstatus.ls.state.ms.us/members/house/grady.xml",
+   "page_name": "Zachary Grady",
+   "page_ranges": {
+    "lower": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2024-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "115",
+     "service_start": "2024-01-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "3c5da880-9994-469e-bdb0-079369b1c6c5": {
+   "full_name": "Charles Blackwell",
+   "seat": "lower-88",
+   "page": "http://billstatus.ls.state.ms.us/members/house/blackwell.xml",
+   "page_name": "Charles Blackwell",
+   "page_ranges": {
+    "lower": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2024-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "88",
+     "service_start": "2024-01-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "919a91b0-4e5e-45d7-8694-e9fe4db21f32": {
+   "full_name": "Stacey Hobgood-Wilkes",
+   "seat": "lower-108",
+   "page": "http://billstatus.ls.state.ms.us/members/house/hobgood-wilkes.xml",
+   "page_name": "Stacey Hobgood-Wilkes",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2017-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "108",
+     "service_start": "2017-08-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "527e4b81-1dcb-471f-808f-64dc35ebb577": {
+   "full_name": "Karl Gibbs",
+   "seat": "lower-36",
+   "page": "http://billstatus.ls.state.ms.us/members/house/gibbs_(36th).xml",
+   "page_name": "Karl Gibbs",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2013-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "36",
+     "service_start": "2013-04-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "3d5ab5da-28d1-4549-a070-7a2fb78481c5": {
+   "full_name": "Karl Oliver",
+   "seat": "lower-46",
+   "page": "http://billstatus.ls.state.ms.us/members/house/oliver.xml",
+   "page_name": "Karl Oliver",
+   "page_ranges": {
+    "lower": [
+     [
+      2016,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2016-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "46",
+     "service_start": "2016-01-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2016
+  },
+  "8ac69128-f1d9-44ee-8abb-da344684ab46": {
+   "full_name": "Kevin Ford",
+   "seat": "lower-54",
+   "page": "http://billstatus.ls.state.ms.us/members/house/ford_(54th).xml",
+   "page_name": "Kevin Ford",
+   "page_ranges": {
+    "lower": [
+     [
+      2018,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2018-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "54",
+     "service_start": "2017-12-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2018
+  },
+  "543e3146-044f-4f5b-a534-f89a6ec24b5c": {
+   "full_name": "Rob Roberson",
+   "seat": "lower-43",
+   "page": "http://billstatus.ls.state.ms.us/members/house/roberson.xml",
+   "page_name": "Rob Roberson",
+   "page_ranges": {
+    "lower": [
+     [
+      1998,
+      2003
+     ],
+     [
+      2016,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "1998-2003; 2016-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "43",
+     "service_start": "2016-01-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 1998"
+   ],
+   "earliest_service": 1998
+  },
+  "1073e575-88b8-4968-bdd4-ac34ea589fe6": {
+   "full_name": "Jonathan McMillan",
+   "seat": "lower-58",
+   "page": "http://billstatus.ls.state.ms.us/members/house/mcmillan.xml",
+   "page_name": "Jonathan McMillan",
+   "page_ranges": {
+    "lower": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2024-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "58",
+     "service_start": "2024-01-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "301f2d0d-d509-41a8-a5d4-6e3f4d5e1de3": {
+   "full_name": "Kabir Karriem",
+   "seat": "lower-41",
+   "page": "http://billstatus.ls.state.ms.us/members/house/karriem.xml",
+   "page_name": "Kabir Karriem",
+   "page_ranges": {
+    "lower": [
+     [
+      2016,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2016-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "41",
+     "service_start": "2016-01-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2016
+  },
+  "5562e557-fac4-42f5-bb86-ebb6b67309fb": {
+   "full_name": "Fabian Nelson",
+   "seat": "lower-66",
+   "page": "http://billstatus.ls.state.ms.us/members/house/nelson.xml",
+   "page_name": "Fabian Nelson",
+   "page_ranges": {
+    "lower": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2024-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "66",
+     "service_start": "2024-01-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "b5c37ddb-8ab3-4fd6-bc89-c2b662cf4533": {
+   "full_name": "Mark Tullos",
+   "seat": "lower-79",
+   "page": "http://billstatus.ls.state.ms.us/members/house/tullos.xml",
+   "page_name": "Mark Tullos",
+   "page_ranges": {
+    "lower": [
+     [
+      2016,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2016-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "79",
+     "service_start": "2016-01-20",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2016
+  },
+  "f4f2ecc3-eea3-4b57-90d2-5de0fbaf7881": {
+   "full_name": "Justin Crosby",
+   "seat": "lower-22",
+   "page": "http://billstatus.ls.state.ms.us/members/house/crosby.xml",
+   "page_name": "Justin Crosby",
+   "page_ranges": {
+    "lower": [
+     [
+      2026,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2026-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "22",
+     "service_start": "2026-01-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2026
+  },
+  "e1c11c96-0b03-4450-ac2e-c968f7e216a2": {
+   "full_name": "Carl L. Mickens",
+   "seat": "lower-42",
+   "page": "http://billstatus.ls.state.ms.us/members/house/mickens.xml",
+   "page_name": "Carl L. Mickens",
+   "page_ranges": {
+    "lower": [
+     [
+      2016,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2016-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "42",
+     "service_start": "2016-01-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2016
+  },
+  "f5ba161d-4c05-4c2f-8317-0f6b0daacabe": {
+   "full_name": "Lance Varner",
+   "seat": "lower-62",
+   "page": "http://billstatus.ls.state.ms.us/members/house/varner.xml",
+   "page_name": "Lance Varner",
+   "page_ranges": {
+    "lower": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2024-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "62",
+     "service_start": "2024-01-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "9df51997-a9f8-4472-a663-751c2edafd3f": {
+   "full_name": "C. Scott Bounds",
+   "seat": "lower-44",
+   "page": "http://billstatus.ls.state.ms.us/members/house/bounds.xml",
+   "page_name": "C. Scott Bounds",
+   "page_ranges": {
+    "lower": [
+     [
+      2004,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2004-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "44",
+     "service_start": "2010-05-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "44",
+     "service_start": "2004-01-06",
+     "start_precision": "day",
+     "service_end": "2010-05-10",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2004
+  },
+  "f3c9b7fa-e2c1-4398-9a9c-5ad377910bf7": {
+   "full_name": "Gene Newman",
+   "seat": "lower-61",
+   "page": "http://billstatus.ls.state.ms.us/members/house/newman.xml",
+   "page_name": "Gene Newman",
+   "page_ranges": {
+    "lower": [
+     [
+      2020,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2020-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "61",
+     "service_start": "2020-01-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2020
+  },
+  "8e19d0c3-66eb-4d88-97c7-581c54e1696e": {
+   "full_name": "John W. Hines, Sr.",
+   "seat": "lower-50",
+   "page": "http://billstatus.ls.state.ms.us/members/house/hines.xml",
+   "page_name": "John W. Hines, Sr.",
+   "page_ranges": {
+    "lower": [
+     [
+      2001,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2001-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "50",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2001
+  },
+  "9d189ec9-edd3-431b-803f-8de442101f33": {
+   "full_name": "Keith Jackson",
+   "seat": "lower-45",
+   "page": "http://billstatus.ls.state.ms.us/members/house/jackson_(45th).xml",
+   "page_name": "Keith Jackson",
+   "page_ranges": {
+    "lower": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2024-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "45",
+     "service_start": "2024-01-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "fb93afd6-0f53-478f-95e5-2fc020fd4604": {
+   "full_name": "Clay Mansell",
+   "seat": "lower-56",
+   "page": "http://billstatus.ls.state.ms.us/members/house/mansell.xml",
+   "page_name": "Clay Mansell",
+   "page_ranges": {},
+   "page_raw": [],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "56",
+     "service_start": "2024-01-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "UNCHECKED"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "8d6cbee6-4695-4bef-b490-e7f755b4878f": {
+   "full_name": "Rodney Hall",
+   "seat": "lower-20",
+   "page": "http://billstatus.ls.state.ms.us/members/house/hall.xml",
+   "page_name": "Rodney Hall",
+   "page_ranges": {},
+   "page_raw": [
+    "Legislative Director and counsel for Congressman Trent Kelly."
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "20",
+     "service_start": "2024-01-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "UNCHECKED"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "753d3064-0fa2-4bad-945e-23767e309f7d": {
+   "full_name": "Kimberly Remak",
+   "seat": "lower-7",
+   "page": "http://billstatus.ls.state.ms.us/members/house/remak.xml",
+   "page_name": "Kimberly Remak",
+   "page_ranges": {
+    "lower": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2024-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "7",
+     "service_start": "2024-01-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "c44fcac8-2083-4e81-bbd5-a5564dab985e": {
+   "full_name": "Randy P. Boyd",
+   "seat": "lower-19",
+   "page": "http://billstatus.ls.state.ms.us/members/house/boyd_(19th).xml",
+   "page_name": "Randy P. Boyd",
+   "page_ranges": {
+    "lower": [
+     [
+      2012,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2012-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "19",
+     "service_start": "2012-01-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2012
+  },
+  "12011210-a6ea-4b2f-8ac6-4c8a2fcd8804": {
+   "full_name": "W. I. Harris",
+   "seat": "lower-28",
+   "page": "http://billstatus.ls.state.ms.us/members/house/harris.xml",
+   "page_name": "W.I. Harris",
+   "page_ranges": {
+    "lower": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2024-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "28",
+     "service_start": "2024-01-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "5c06f60c-6f18-4bc7-9ed4-67b09e53f58f": {
+   "full_name": "Rickey Thompson",
+   "seat": "lower-16",
+   "page": "http://billstatus.ls.state.ms.us/members/house/thompson.xml",
+   "page_name": "Rickey Thompson",
+   "page_ranges": {
+    "lower": [
+     [
+      2020,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2020-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "16",
+     "service_start": "2020-01-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2020
+  },
+  "078aeae7-f65e-470c-8f0f-549d22b6403b": {
+   "full_name": "Beth Luther Waldo",
+   "seat": "lower-15",
+   "page": "http://billstatus.ls.state.ms.us/members/house/waldo.xml",
+   "page_name": "Beth Luther Waldo",
+   "page_ranges": {
+    "lower": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2024-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "15",
+     "service_start": "2024-01-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "389597ac-14c3-4c0e-99a4-ad64f395eb97": {
+   "full_name": "Lester Carpenter",
+   "seat": "lower-1",
+   "page": "http://billstatus.ls.state.ms.us/members/house/carpenter.xml",
+   "page_name": "Lester Carpenter",
+   "page_ranges": {
+    "lower": [
+     [
+      2008,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2008-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "1",
+     "service_start": "2008-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2008
+  },
+  "f6bd6cb8-b8ba-49b8-8dcf-1d02140c7589": {
+   "full_name": "Kevin Horan",
+   "seat": "lower-34",
+   "page": "http://billstatus.ls.state.ms.us/members/house/horan.xml",
+   "page_name": "Kevin Horan",
+   "page_ranges": {
+    "lower": [
+     [
+      2012,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2012-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "34",
+     "service_start": "2021-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "34",
+     "service_start": "2020-01-07",
+     "start_precision": "day",
+     "service_end": "2020-12-31",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2012"
+   ],
+   "earliest_service": 2012
+  },
+  "60e39e85-3da8-488c-841b-265d962db2e1": {
+   "full_name": "Justin Keen",
+   "seat": "lower-6",
+   "page": "http://billstatus.ls.state.ms.us/members/house/keen.xml",
+   "page_name": "Justin Keen",
+   "page_ranges": {
+    "lower": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2024-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "6",
+     "service_start": "2024-01-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "e6a8798c-157d-4334-b189-0ead18c6de5c": {
+   "full_name": "Jerry R. Turner",
+   "seat": "lower-18",
+   "page": "http://billstatus.ls.state.ms.us/members/house/turner.xml",
+   "page_name": "Jerry R. Turner",
+   "page_ranges": {
+    "lower": [
+     [
+      2004,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2004-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "18",
+     "service_start": "2004-01-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2004
+  },
+  "7de27577-b9ab-40b0-9f8c-08c7d9c1cd7c": {
+   "full_name": "Donnie Bell",
+   "seat": "lower-21",
+   "page": "http://billstatus.ls.state.ms.us/members/house/bell_(21st).xml",
+   "page_name": "Donnie Bell",
+   "page_ranges": {
+    "lower": [
+     [
+      2008,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2008-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "21",
+     "service_start": "2011-11-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "21",
+     "service_start": "2008-01-08",
+     "start_precision": "day",
+     "service_end": "2011-11-11",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2008
+  },
+  "91dd8353-d266-44c4-91d3-06c2d78364dc": {
+   "full_name": "Solomon C. Osborne",
+   "seat": "lower-32",
+   "page": "http://billstatus.ls.state.ms.us/members/house/osborne.xml",
+   "page_name": "Solomon C. Osborne",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2019-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "32",
+     "service_start": "2019-03-18",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "75a822d9-823f-48af-9c9c-8b93b59704ef": {
+   "full_name": "Josh Hawkins",
+   "seat": "lower-10",
+   "page": "http://billstatus.ls.state.ms.us/members/house/hawkins.xml",
+   "page_name": "Josh Hawkins",
+   "page_ranges": {
+    "lower": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2024-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "10",
+     "service_start": "2024-01-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "e45984ca-6b66-4a7c-bf4a-5feefc3b5188": {
+   "full_name": "Dana McLean",
+   "seat": "lower-39",
+   "page": "http://billstatus.ls.state.ms.us/members/house/mclean.xml",
+   "page_name": "Dana McLean",
+   "page_ranges": {
+    "lower": [
+     [
+      2020,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2020-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "39",
+     "service_start": "2020-01-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2020
+  },
+  "18a2b9da-bb0d-4d3f-9044-4c709c289262": {
+   "full_name": "Samuel Creekmore IV",
+   "seat": "lower-14",
+   "page": "http://billstatus.ls.state.ms.us/members/house/creekmore_iv.xml",
+   "page_name": "Samuel  Creekmore IV",
+   "page_ranges": {
+    "lower": [
+     [
+      2020,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2020-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "14",
+     "service_start": "2020-01-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2020
+  },
+  "89b0d270-c3ef-4ca7-8ad6-d8613aa0e2f0": {
+   "full_name": "Dan Eubanks",
+   "seat": "lower-25",
+   "page": "http://billstatus.ls.state.ms.us/members/house/eubanks.xml",
+   "page_name": "Dan Eubanks",
+   "page_ranges": {
+    "lower": [
+     [
+      2016,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2016-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "25",
+     "service_start": "2016-01-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2016
+  },
+  "f5bb724b-6601-4c2f-a7ba-e633be404ad1": {
+   "full_name": "Jeff Hale",
+   "seat": "lower-24",
+   "page": "http://billstatus.ls.state.ms.us/members/house/hale.xml",
+   "page_name": "Jeff Hale",
+   "page_ranges": {
+    "lower": [
+     [
+      2016,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2016-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "24",
+     "service_start": "2016-01-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2016
+  },
+  "ce615285-f70a-4c2e-8f71-d14b02669d52": {
+   "full_name": "Cheikh Taylor",
+   "seat": "lower-38",
+   "page": "http://billstatus.ls.state.ms.us/members/house/taylor.xml",
+   "page_name": "Cheikh Taylor",
+   "page_ranges": {
+    "lower": [
+     [
+      2018,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2018-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "38",
+     "service_start": "2017-12-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2018
+  },
+  "daf71bed-7e26-4611-9289-b26e15362a43": {
+   "full_name": "Lataisha Jackson",
+   "seat": "lower-11",
+   "page": "http://billstatus.ls.state.ms.us/members/house/jackson_(11th).xml",
+   "page_name": "Lataisha Jackson",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2013 - Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "11",
+     "service_start": "2013-04-26",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "f714e591-1316-4e6e-9d6b-c020dfc40660": {
+   "full_name": "John G. Faulkner",
+   "seat": "lower-5",
+   "page": "http://billstatus.ls.state.ms.us/members/house/faulkner.xml",
+   "page_name": "John G. Faulkner",
+   "page_ranges": {
+    "lower": [
+     [
+      2014,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2014-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "5",
+     "service_start": "2014-01-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2014
+  },
+  "4b936d24-0277-4ba8-a9d8-412bd2ca6194": {
+   "full_name": "Willie Bailey",
+   "seat": "lower-49",
+   "page": "http://billstatus.ls.state.ms.us/members/house/bailey_(49th).xml",
+   "page_name": "Willie Bailey",
+   "page_ranges": {
+    "lower": [
+     [
+      1995,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "1995-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "49",
+     "service_start": "1995-01-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 1995
+  },
+  "f75c8365-9570-4d56-878d-198bd53bc0cd": {
+   "full_name": "John Thomas \"Trey\" Lamar",
+   "seat": "lower-8",
+   "page": "http://billstatus.ls.state.ms.us/members/house/lamar.xml",
+   "page_name": "John Thomas \"Trey\" Lamar",
+   "page_ranges": {
+    "lower": [
+     [
+      2012,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2012-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "8",
+     "service_start": "2012-01-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2012
+  },
+  "a5019e8b-a8e2-47bf-b0dd-c6380c66bb8d": {
+   "full_name": "Hester Jackson McCray",
+   "seat": "lower-40",
+   "page": "http://billstatus.ls.state.ms.us/members/house/mccray.xml",
+   "page_name": "Hester Jackson McCray",
+   "page_ranges": {
+    "lower": [
+     [
+      2020,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2020-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "40",
+     "service_start": "2020-01-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2020
+  },
+  "d3cfd2b0-6454-43e6-b083-d874831a7a5f": {
+   "full_name": "Brad Mattox",
+   "seat": "lower-2",
+   "page": "http://billstatus.ls.state.ms.us/members/house/mattox.xml",
+   "page_name": "Brad Mattox",
+   "page_ranges": {
+    "lower": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2024-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "2",
+     "service_start": "2024-01-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "833e9282-24aa-4c09-bdb3-b1e75e52fa2c": {
+   "full_name": "Otis Anthony",
+   "seat": "lower-31",
+   "page": "http://billstatus.ls.state.ms.us/members/house/anthony.xml",
+   "page_name": "Otis Anthony",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "2019-present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "31",
+     "service_start": "2018-12-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  }
+ }
+}

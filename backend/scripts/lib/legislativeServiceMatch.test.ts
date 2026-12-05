@@ -53,6 +53,14 @@ describe('matchPerson — Open States id first, then seat + surname, then a uniq
     expect(m.os).toBeUndefined();
     expect(m.flags).toContain('id-surname-disagrees');
   });
+  it('treats a hyphen and a space in a two-part surname as the same (MS: Angela Turner Ford = Turner-Ford)', () => {
+    const tf = person('ocd-person/tf', 'Angela Turner-Ford', 'Turner-Ford', [{ type: 'upper', district: '16', start_date: '2013-01-08', jurisdiction: J }]);
+    const gi = person('ocd-person/gi', 'Theresa Gillespie Isom', 'Gillespie Isom', [{ type: 'lower', district: '3', start_date: '2024-01-02', jurisdiction: J }]);
+    expect(matchPerson(seated('p1', 'Angela Turner Ford', 'Tennessee Senate', '16'), [tf], ['ocd-person/tf'], types).os?.id).toBe('ocd-person/tf');
+    expect(matchPerson(seated('p2', 'Theresa Gillespie-Isom', 'Tennessee House of Representatives', '3'), [gi], ['ocd-person/gi'], types).os?.id).toBe('ocd-person/gi');
+    // Half of a two-part surname is still a disagreement.
+    expect(matchPerson(seated('p3', 'Angela Ford', 'Tennessee Senate', '16'), [tf], ['ocd-person/tf'], types).flags).toContain('id-surname-disagrees');
+  });
   it('refuses two different ids for one person', () => {
     const m = matchPerson(seated('p1', 'Ann Smith', 'Tennessee House of Representatives', '5'), people, ['ocd-person/smith', 'ocd-person/smith2'], types);
     expect(m.os).toBeUndefined();
@@ -81,6 +89,17 @@ describe('matchPerson — Open States id first, then seat + surname, then a uniq
 });
 
 describe('spansOf — dates exactly as the source gives them', () => {
+  it('treats an end date after today as not yet ended (UT: a sitting member whose term ends 2027-01-01)', () => {
+    const p = person('x', 'Nelson Abbott', 'Abbott', [
+      { type: 'lower', district: '57', start_date: '2023-01-01', end_date: '2027-01-01', jurisdiction: J },
+      { type: 'lower', district: '60', start_date: '2021-01-01', end_date: '2023-01-01', jurisdiction: J },
+    ]);
+    const { spans } = spansOf(p, J, '2026-12-05');
+    expect(spans[0]).toEqual({ chamber: 'lower', district: '57', service_start: '2023-01-01', start_precision: 'day', service_end: null, end_precision: null });
+    expect(spans[1].service_end).toBe('2023-01-01');
+    // An end date of today or earlier is a real end.
+    expect(spansOf(p, J, '2027-01-01').spans[0].service_end).toBe('2027-01-01');
+  });
   it('keeps an unknown start as unknown, never a guess', () => {
     const p = person('x', 'Raumesh Akbari', 'Akbari', [
       { type: 'upper', district: '29', start_date: '2018-11-06', jurisdiction: J },
