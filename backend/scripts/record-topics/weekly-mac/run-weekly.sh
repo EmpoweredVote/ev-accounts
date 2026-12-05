@@ -8,7 +8,10 @@ CK="$ROOT/checkout"
 LOG="$ROOT/weekly.log"
 export PATH="/opt/homebrew/bin:$HOME/.local/bin:/usr/bin:/bin:/usr/sbin:/sbin"
 export CLAUDE_CONFIG_DIR="$HOME/.claude-ev"
-MAX_BILLS="${MAX_BILLS:-20000}"
+# 100,000 (was 20,000): the bill-history backfill queues every old bill it loads (task 1.4, ~1 state a day,
+# up to ~100k bills a week). At ~18,900 bills an hour that is a run of up to ~5 h; the queue then drains each week,
+# inside job-health's 9-day queue-age alert.
+MAX_BILLS="${MAX_BILLS:-100000}"
 note() { echo "[weekly] $(date '+%F %T') $*" | tee -a "$LOG"; }
 alert() { osascript -e "display notification \"$1\" with title \"record-topics\"" >/dev/null 2>&1 || true; }
 
