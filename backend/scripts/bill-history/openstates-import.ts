@@ -1,16 +1,18 @@
 /**
- * openstates-import.ts — bill history from the Open States dump (ADR 0010). DRY RUN ONLY (Task 3.1).
+ * openstates-import.ts — bill history from the Open States dump (ADR 0010). Dry run (Task 3.1); --apply (Task 3.3).
  *
  *   npx tsx scripts/bill-history/openstates-import.ts --state WA --extract <dir> \
  *     [--sessions 2017-2018,2019-2020 | before-legiscan] [--dry-run] [--json <out.json>] [--crosscheck <dir>]
- *     [--include-held] [--emit <dir>]
+ *     [--include-held] [--emit <dir>] [--apply]
  *
  *   --extract     one state's extract of the monthly dump (scripts/stage5/openstates/extract.py writes
  *                 <work dir>/extracts/<YYYY-MM>/<st>/). Open States' own ids are read from it.
  *   --sessions    Open States session identifiers, comma-separated, or `before-legiscan` (the default):
  *                 the crosswalk's Open States sessions from 2017 that start before the first LegiScan one.
  *   --dry-run     the default. Prints, per session, what the load WOULD write. Writes nothing.
- *   --apply       refused in this task. Task 3.3 adds the writes.
+ *   --apply       write the planned sessions: one transaction per session, batched upserts on Open States ids only
+ *                 (src/lib/openstates/billHistoryWrite.ts). Then reads each session back by session_id and fails
+ *                 unless the stored counts equal the plan. Refused with --include-held. Adds nothing to bill_topic_queue.
  *   --json        also write the per-session counts and the unmatched people to a file.
  *   --include-held  plan a session the crosswalk gives to LegiScan instead of skipping it. Dry run only: for the
  *                 overlap check (Task 3.2, scripts/bill-history/overlap-check.ts), which compares it with our LegiScan rows.
@@ -18,8 +20,9 @@
  *   --crosscheck  a datasets-openstates folder (convert.py output): print its bill and roll-call counts
  *                 beside ours. Its numbers are made up and are never written (ADR 0009 § 5); counts only.
  *
- * Reads the database only for the session list of the state and the `openstates` rows of
- * essentials.legislative_politician_id_map (both small). Never reads party. Never calls LegiScan.
+ * Reads the database for the session list of the state and the `openstates` rows of
+ * essentials.legislative_politician_id_map (both small); with --apply, also each written session by session_id
+ * (idx_leg_bills_session, idx_leg_votes_session). Never reads party. Never calls LegiScan.
  */
 import 'dotenv/config';
 import fs from 'node:fs';
@@ -27,6 +30,7 @@ import path from 'node:path';
 import { pool } from '../../src/lib/db.js';
 import { loadCrosswalk } from '../../src/lib/openstates/crosswalk.js';
 import { planOpenStatesImport, type SessionPlan } from '../../src/lib/openstates/billHistory.js';
+import { writeSessionPlan } from '../../src/lib/openstates/billHistoryWrite.js';
 
 const argv = process.argv.slice(2);
 const arg = (n: string) => { const i = argv.indexOf(n); return i >= 0 ? argv[i + 1] : undefined; };
@@ -37,12 +41,12 @@ if (!state || !/^[A-Z]{2}$/.test(state) || !extract) {
   console.error('usage: --state XX --extract <extract dir> [--sessions <list|before-legiscan>] [--dry-run] [--json <file>] [--crosscheck <dir>]');
   process.exit(2);
 }
-if (argv.includes('--apply')) {
-  console.error('--apply is refused: Task 3.1 is a dry run only. The writes come with Task 3.3 (ADR 0010).');
+const apply = argv.includes('--apply');
+const includeHeld = argv.includes('--include-held');
+if (apply && includeHeld) {
+  console.error('--apply with --include-held is refused: a held session is only planned for the overlap check, never written.');
   process.exit(2);
 }
-
-const includeHeld = argv.includes('--include-held');
 const emitDir = arg('--emit');
 
 const sessions = sessionsArg === 'before-legiscan' ? 'before-legiscan' as const : sessionsArg.split(',').map((s) => s.trim()).filter(Boolean);
@@ -51,8 +55,9 @@ const query = async (sql: string, params: unknown[]) => pool.query(sql, params);
 let plans: SessionPlan[];
 try {
   plans = await planOpenStatesImport({ state, extractDir: path.resolve(extract), sessions, crosswalk: loadCrosswalk(), query, includeHeld });
-} finally {
+} catch (err) {
   await pool.end();
+  throw err;
 }
 
 /** convert.py's own counts for the same session, from <dir>/<ST>-*\/.openstates.json. */
@@ -70,7 +75,7 @@ function crosscheck(dir: string | undefined): Map<string, Record<string, number>
 const cc = crosscheck(arg('--crosscheck'));
 
 const n = (x: number) => x.toLocaleString('en-US');
-console.log(`Open States → bill tables, ${state}, DRY RUN (nothing written). Extract: ${path.resolve(extract)}`);
+console.log(`Open States → bill tables, ${state}, ${apply ? 'PLAN (written below)' : 'DRY RUN (nothing written)'}. Extract: ${path.resolve(extract)}`);
 for (const p of plans) {
   if (p.status === 'skip_held') {
     console.log(`\n${p.identifier}: SKIPPED, already held by LegiScan (${p.reason})`);
@@ -107,3 +112,58 @@ if (jsonOut) {
   })), null, 1));
   console.log(`\nwrote ${jsonOut}`);
 }
+
+/** Write each planned session in its own transaction, then read it back by session_id and compare with the plan. */
+async function applyPlans(): Promise<boolean> {
+  const dbBytes = async () => Number((await pool.query('SELECT pg_database_size(current_database()) AS b')).rows[0].b);
+  const before = await dbBytes();
+  let ok = true;
+  for (const p of plans.filter((x) => x.status === 'load')) {
+    const client = await pool.connect();
+    let sessionId: string;
+    try {
+      await client.query('BEGIN');
+      const t0 = Date.now();
+      const w = await writeSessionPlan((sql, params) => client.query(sql, params), p);
+      await client.query('COMMIT');
+      sessionId = w.sessionId;
+      console.log(`\nAPPLIED ${p.identifier} (session ${w.sessionId}) in ${((Date.now() - t0) / 1000).toFixed(0)} s: bills ${n(w.bills)} · sponsors ${n(w.sponsors)} · cosponsors inserted ${n(w.cosponsorsInserted)} · member votes ${n(w.votes)}`);
+    } catch (err) {
+      await client.query('ROLLBACK').catch(() => {});
+      console.error(`\nFAILED ${p.identifier}, rolled back: ${(err as Error).message}`);
+      ok = false;
+      client.release();
+      break;
+    }
+    client.release();
+    // Read back. Every read leads with session_id (bills, votes) or bill_id (cosponsors), ADR 0010 § 7.
+    const rb = (await pool.query(
+      `SELECT
+         (SELECT count(*) FROM essentials.legislative_bills WHERE session_id = $1) AS bills,
+         (SELECT count(*) FROM essentials.legislative_bills WHERE session_id = $1 AND sponsor_id IS NOT NULL) AS sponsors,
+         (SELECT count(*) FROM essentials.legislative_bill_cosponsors c
+            WHERE c.bill_id IN (SELECT id FROM essentials.legislative_bills WHERE session_id = $1)) AS cosponsors,
+         (SELECT count(*) FROM essentials.legislative_votes WHERE session_id = $1) AS votes,
+         (SELECT count(DISTINCT external_vote_id) FROM essentials.legislative_votes WHERE session_id = $1) AS roll_calls,
+         (SELECT count(*) FROM essentials.legislative_votes WHERE session_id = $1 AND source IS DISTINCT FROM 'openstates') AS votes_other_source,
+         (SELECT count(*) FROM essentials.legislative_bills WHERE session_id = $1 AND source IS DISTINCT FROM 'openstates') AS bills_other_source`,
+      [sessionId],
+    )).rows[0];
+    const c = p.counts;
+    const want = { bills: c.bills, sponsors: c.sponsors, cosponsors: c.cosponsors, votes: c.memberVotes, roll_calls: c.rollCalls, votes_other_source: 0, bills_other_source: 0 };
+    const diffs = Object.entries(want).filter(([k, v]) => Number(rb[k]) !== v).map(([k, v]) => `${k} stored ${rb[k]} planned ${v}`);
+    console.log(`  read back: ${Object.keys(want).map((k) => `${k} ${n(Number(rb[k]))}`).join(' · ')} → ${diffs.length ? 'MISMATCH: ' + diffs.join('; ') : 'equal to the plan'}`);
+    if (diffs.length) ok = false;
+  }
+  const after = await dbBytes();
+  console.log(`\ndatabase size: ${(before / 1e9).toFixed(3)} GB → ${(after / 1e9).toFixed(3)} GB (${after >= before ? '+' : ''}${((after - before) / 1e6).toFixed(0)} MB)`);
+  return ok;
+}
+
+let exitCode = 0;
+try {
+  if (apply) exitCode = (await applyPlans()) ? 0 : 1;
+} finally {
+  await pool.end();
+}
+process.exit(exitCode);

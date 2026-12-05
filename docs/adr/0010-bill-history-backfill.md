@@ -115,6 +115,12 @@ reader never has to choose between two copies of one bill or one vote.
      its header; the Open States importer then loads it. The crosswalk row is marked `openstates`.
   3. If Open States is clearly worse for that session (for example no member votes: MO, PR, MA before
      2025), the session stays LegiScan and the crosswalk row says why.
+  - 🔴 **A swap never loses data we hold** (Chris, 2026-12-05). "As well as LegiScan, or better" means
+    every LegiScan roll call and member vote of the session is also in what replaces it: in Open States,
+    or filled from the legislature's own site (`<st>-legislature`, § 4), or fixed upstream in Open
+    States. Until then the session stays LegiScan, even when Open States also holds rows LegiScan lacks.
+    WA 2023-24 is the first case: Open States lacks 3,463 committee votes and has no person id for 4
+    members' votes; it holds 87 floor votes and 7 members' votes LegiScan lacks (Task 3.2).
 - **The current session stays on LegiScan's weekly feed for now.** The Open States dump is monthly, so
   it lags the live session by up to a month. Whether to replace the weekly LegiScan job with an Open
   States feed is a separate decision; until it is made, the current session is LegiScan's and moves to

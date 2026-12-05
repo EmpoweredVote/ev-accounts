@@ -1,0 +1,126 @@
+/**
+ * billHistoryWrite.ts — write one planned Open States session to the bill tables (ADR 0010, Task 3.3).
+ *
+ * The plan comes from billHistory.ts. This file only writes it. The caller runs it inside one transaction per
+ * session, so a session is either loaded whole or not at all.
+ *
+ * Rules carried out here (ADR 0010 § 3 "Each importer changes only its own rows"):
+ *   - Every upsert conflicts only on the Open States ids, and every DO UPDATE carries
+ *     `WHERE <table>.source = 'openstates'`. A conflict with another source's row updates nothing and
+ *     returns nothing, and the writer then throws, so the transaction rolls back. It never overwrites a
+ *     LegiScan row.
+ *   - Writes go in batches (BILL_BATCH, VOTE_BATCH). One statement carries at most 65,535 values.
+ *   - Nothing is added to essentials.bill_topic_queue: whether old bills get topic tags is Task 1.4's decision.
+ */
+import type { SessionPlan } from './billHistory.js';
+
+type Query = (sql: string, params: unknown[]) => Promise<{ rows: Record<string, unknown>[]; rowCount?: number | null }>;
+
+export const BILL_BATCH = 1000; // 13 values a row
+export const COSPONSOR_BATCH = 5000; // 2 values a row
+export const VOTE_BATCH = 5000; // 10 values a row
+
+export interface WriteResult {
+  sessionId: string;
+  bills: number;
+  sponsors: number;
+  cosponsorsInserted: number;
+  votes: number;
+}
+
+const ph = (row: number, casts: string[]) => `(${casts.map((c, k) => `$${row * casts.length + k + 1}::${c}`).join(', ')})`;
+
+export async function writeSessionPlan(query: Query, plan: SessionPlan): Promise<WriteResult> {
+  if (plan.status !== 'load' || !plan.session) throw new Error(`${plan.identifier}: not a session to load`);
+  const s = plan.session;
+  if (s.source !== 'openstates' || !s.externalId.startsWith('openstates:')) throw new Error(`${plan.identifier}: not an Open States session row`);
+
+  // --- Session.
+  const ses = await query(
+    `INSERT INTO essentials.legislative_sessions (id, jurisdiction, name, external_id, start_date, end_date, is_current, source)
+     VALUES (gen_random_uuid(), $1, $2, $3, $4::timestamptz, $5::timestamptz, $6, 'openstates')
+     ON CONFLICT (external_id, jurisdiction) DO UPDATE SET
+       name = EXCLUDED.name, start_date = EXCLUDED.start_date, end_date = EXCLUDED.end_date, is_current = EXCLUDED.is_current
+     WHERE essentials.legislative_sessions.source = 'openstates'
+     RETURNING id`,
+    [s.jurisdiction, s.name, s.externalId, s.startDate, s.endDate, s.isCurrent],
+  );
+  if (ses.rows.length !== 1) throw new Error(`${plan.identifier}: session ${s.externalId} exists with another source; nothing written`);
+  const sessionId = String(ses.rows[0].id);
+
+  // --- Bills, with the primary sponsor. RETURNING gives the row id for cosponsors and votes.
+  const billIds = new Map<string, string>();
+  const BILL_CASTS = ['uuid', 'text', 'text', 'text', 'text', 'text', 'text', 'text', 'uuid', 'timestamptz', 'timestamptz', 'timestamptz', 'text'];
+  for (let i = 0; i < plan.bills.length; i += BILL_BATCH) {
+    const part = plan.bills.slice(i, i + BILL_BATCH);
+    const params: unknown[] = [];
+    for (const b of part) {
+      params.push(sessionId, b.externalId, s.jurisdiction, b.number, b.title, b.summary, b.rawStatus, b.statusLabel,
+        b.sponsorId, b.introducedAt, b.passedAt, b.signedAt, b.url);
+    }
+    const res = await query(
+      `INSERT INTO essentials.legislative_bills
+         (session_id, external_id, jurisdiction, number, title, summary, raw_status, status_label,
+          sponsor_id, introduced_at, passed_at, signed_at, url, source)
+       SELECT v.*, 'openstates' FROM (VALUES ${part.map((_, r) => ph(r, BILL_CASTS)).join(', ')})
+         AS v(session_id, external_id, jurisdiction, number, title, summary, raw_status, status_label,
+              sponsor_id, introduced_at, passed_at, signed_at, url)
+       ON CONFLICT (external_id, jurisdiction) DO UPDATE SET
+         session_id = EXCLUDED.session_id, number = EXCLUDED.number, title = EXCLUDED.title, summary = EXCLUDED.summary,
+         raw_status = EXCLUDED.raw_status, status_label = EXCLUDED.status_label, sponsor_id = EXCLUDED.sponsor_id,
+         introduced_at = EXCLUDED.introduced_at, passed_at = EXCLUDED.passed_at, signed_at = EXCLUDED.signed_at, url = EXCLUDED.url
+       WHERE essentials.legislative_bills.source = 'openstates'
+       RETURNING external_id, id`,
+      params,
+    );
+    for (const r of res.rows) billIds.set(String(r.external_id), String(r.id));
+    if (res.rows.length !== part.length) {
+      throw new Error(`${plan.identifier}: ${part.length - res.rows.length} bill(s) already held under another source; nothing written`);
+    }
+  }
+
+  // --- Cosponsors. The unique key is (bill_id, politician_id), on Open States bills only.
+  const coRows: Array<[string, string]> = [];
+  for (const b of plan.bills) for (const pid of b.cosponsorIds) coRows.push([billIds.get(b.externalId)!, pid]);
+  let cosponsorsInserted = 0;
+  for (let i = 0; i < coRows.length; i += COSPONSOR_BATCH) {
+    const part = coRows.slice(i, i + COSPONSOR_BATCH);
+    const res = await query(
+      `INSERT INTO essentials.legislative_bill_cosponsors (bill_id, politician_id)
+       SELECT v.bill_id, v.politician_id FROM (VALUES ${part.map((_, r) => ph(r, ['uuid', 'uuid'])).join(', ')}) AS v(bill_id, politician_id)
+       ON CONFLICT (bill_id, politician_id) DO NOTHING`,
+      part.flat(),
+    );
+    cosponsorsInserted += res.rowCount ?? 0;
+  }
+
+  // --- Member votes. Unique key idx_leg_vote (politician_id, bill_id, session_id, external_vote_id).
+  const VOTE_CASTS = ['uuid', 'uuid', 'uuid', 'text', 'text', 'text', 'timestamptz', 'text', 'bigint', 'bigint'];
+  let votes = 0;
+  for (let i = 0; i < plan.votes.length; i += VOTE_BATCH) {
+    const part = plan.votes.slice(i, i + VOTE_BATCH);
+    const params: unknown[] = [];
+    for (const v of part) {
+      const billId = billIds.get(v.billExternalId);
+      if (!billId) throw new Error(`${plan.identifier}: vote ${v.externalVoteId} names bill ${v.billExternalId}, which is not in the plan`);
+      params.push(v.politicianId, billId, sessionId, v.externalVoteId, v.voteQuestion, v.position, v.voteDate, v.result, v.yeaCount, v.nayCount);
+    }
+    const res = await query(
+      `INSERT INTO essentials.legislative_votes
+         (politician_id, bill_id, session_id, external_vote_id, vote_question, position, vote_date, result, yea_count, nay_count, source)
+       SELECT v.*, 'openstates' FROM (VALUES ${part.map((_, r) => ph(r, VOTE_CASTS)).join(', ')})
+         AS v(politician_id, bill_id, session_id, external_vote_id, vote_question, position, vote_date, result, yea_count, nay_count)
+       ON CONFLICT (politician_id, bill_id, session_id, external_vote_id) DO UPDATE SET
+         vote_question = EXCLUDED.vote_question, position = EXCLUDED.position, vote_date = EXCLUDED.vote_date,
+         result = EXCLUDED.result, yea_count = EXCLUDED.yea_count, nay_count = EXCLUDED.nay_count
+       WHERE essentials.legislative_votes.source = 'openstates'`,
+      params,
+    );
+    if ((res.rowCount ?? 0) !== part.length) {
+      throw new Error(`${plan.identifier}: ${part.length - (res.rowCount ?? 0)} vote row(s) already held under another source; nothing written`);
+    }
+    votes += part.length;
+  }
+
+  return { sessionId, bills: billIds.size, sponsors: plan.bills.filter((b) => b.sponsorId).length, cosponsorsInserted, votes };
+}
