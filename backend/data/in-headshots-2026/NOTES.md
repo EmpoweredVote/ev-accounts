@@ -667,8 +667,15 @@ images is a warranty disclaimer. ⚠ A regex for Greenwood's exact heading could
 city that words it differently, so the second pass looked for any sentence joining images to
 prohibition.
 
-▶ **Greenwood (7) and Jasper (4) reopen only on written permission.** They are the obvious first
-targets for a permission letter; the repo already has that pattern.
+🔴 **GREENWOOD (7) AND JASPER (4) ARE CLOSED. DO NOT PROPOSE WRITING TO THEM.** I ended the batch
+report by offering to draft a permission letter to both cities. Operator ruling 2026-12-05: *"No,
+let's not do that. I don't like sending letters, in general."* That is a standing preference about
+outbound contact, not a judgement about these two cities — the cost is not the drafting, it is the
+follow-up and the relationship it opens, and it is the operator's call to initiate, every time.
+
+So these eleven people are finished work, not a backlog. Nothing reopens them short of the operator
+asking. ⚠ Do not let a future licence refusal end with "we could ask" either — record the clause and
+what was searched, and stop there.
 
 ### Six more are blank on quality
 
