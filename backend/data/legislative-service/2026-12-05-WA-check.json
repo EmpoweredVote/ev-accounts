@@ -1,0 +1,4610 @@
+{
+ "proposal": "data/legislative-service/2026-12-05-WA-proposal.json",
+ "source": "the Washington Legislature member lists (wslwebservices.leg.wa.gov SponsorService GetSponsors, every biennium 1991-92 to 2025-26)",
+ "source_first_year": 1991,
+ "checked": 147,
+ "tally": {
+  "person ON-ROSTER": 147,
+  "span OK": 144,
+  "span OK-EARLY": 7,
+  "span OUTSIDE": 15,
+  "person INCOMPLETE": 32,
+  "span OK-MOVE": 3,
+  "span WRONG-CHAMBER": 1
+ },
+ "people": {
+  "f6c042e3-b785-4bf2-b385-65a34ff616e8": {
+   "full_name": "Claire Wilson",
+   "seat": "upper-30",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 29090)",
+   "page_name": "Claire Wilson",
+   "page_ranges": {
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "30",
+     "service_start": "2019-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "d3fad6d8-8022-4c66-b505-4e7a8fc816d7": {
+   "full_name": "Phil Fortunato",
+   "seat": "upper-31",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 3474)",
+   "page_name": "Phil Fortunato",
+   "page_ranges": {
+    "lower": [
+     [
+      1999,
+      2000
+     ]
+    ],
+    "upper": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "31",
+     "service_start": "2017-01-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK-EARLY"
+    },
+    {
+     "chamber": "upper",
+     "district": "31",
+     "service_start": "1999-01-11",
+     "start_precision": "day",
+     "service_end": "2001-01-08",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [
+    "lower from 1999-00"
+   ],
+   "earliest_service": 1999
+  },
+  "15808557-b30b-44cf-bad2-e627fa547e1a": {
+   "full_name": "Jesse Salomon",
+   "seat": "upper-32",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 29089)",
+   "page_name": "Jesse Salomon",
+   "page_ranges": {
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "32",
+     "service_start": "2019-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "7535e225-d3d0-40ca-ba9c-3890563c40a0": {
+   "full_name": "Tina Orwall",
+   "seat": "upper-33",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 14205)",
+   "page_name": "Tina Orwall",
+   "page_ranges": {
+    "lower": [
+     [
+      2009,
+      2024
+     ]
+    ],
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "33",
+     "service_start": "2024-12-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK-MOVE"
+    }
+   ],
+   "incomplete": [
+    "lower from 2009-10"
+   ],
+   "earliest_service": 2009
+  },
+  "5a36591c-66c5-4cb1-b99d-d7fc7fa93b25": {
+   "full_name": "Emily Alvarado",
+   "seat": "upper-34",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 34024)",
+   "page_name": "Emily Alvarado",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2024
+     ]
+    ],
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "34",
+     "service_start": "2025-01-21",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "34",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": "2025-01-21",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [
+    "lower from 2023-24"
+   ],
+   "earliest_service": 2023
+  },
+  "5ab349b4-f041-4637-af64-c4e6e4f54c3e": {
+   "full_name": "Drew MacEwen",
+   "seat": "upper-35",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 17221)",
+   "page_name": "Drew MacEwen",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2022
+     ]
+    ],
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "35",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "35",
+     "service_start": "2013-01-14",
+     "start_precision": "day",
+     "service_end": "2023-01-08",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [
+    "lower from 2013-14"
+   ],
+   "earliest_service": 2013
+  },
+  "4991ee01-0a35-454f-bdf6-bb2f34cf1c30": {
+   "full_name": "Noel Frame",
+   "seat": "upper-36",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 23902)",
+   "page_name": "Noel Frame",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2022
+     ]
+    ],
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "36",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2015-16"
+   ],
+   "earliest_service": 2015
+  },
+  "4218b4c2-d642-431e-a279-5aff5100379f": {
+   "full_name": "Rebecca Salda\u00f1a",
+   "seat": "upper-37",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 27290)",
+   "page_name": "Rebecca Salda\u00f1a",
+   "page_ranges": {
+    "upper": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "37",
+     "service_start": "2016-12-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK-EARLY"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "7ac92b63-d489-45d5-a85f-c0deac9d8508": {
+   "full_name": "June Robinson",
+   "seat": "upper-38",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 18265)",
+   "page_name": "June Robinson",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2018
+     ]
+    ],
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "38",
+     "service_start": "2020-05-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "38",
+     "service_start": "2013-12-16",
+     "start_precision": "day",
+     "service_end": "2020-05-13",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [
+    "lower from 2013-14"
+   ],
+   "earliest_service": 2013
+  },
+  "3db3f064-dd6e-4bca-9200-3d4395972253": {
+   "full_name": "Keith Wagoner",
+   "seat": "upper-39",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 28317)",
+   "page_name": "Keith Wagoner",
+   "page_ranges": {
+    "upper": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "39",
+     "service_start": "2018-01-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "207ff383-f26e-462b-a554-72472b52712a": {
+   "full_name": "Liz Lovelett",
+   "seat": "upper-40",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 29548)",
+   "page_name": "Liz Lovelett",
+   "page_ranges": {
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "40",
+     "service_start": "2019-02-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "1ff1e922-601b-45f3-a43d-2ef69220f54b": {
+   "full_name": "Lisa Wellman",
+   "seat": "upper-41",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 27211)",
+   "page_name": "Lisa Wellman",
+   "page_ranges": {
+    "upper": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "41",
+     "service_start": "2017-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "7902547a-e33b-4fff-8a77-5d4e76163f47": {
+   "full_name": "Sharon Shewmake",
+   "seat": "upper-42",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 29108)",
+   "page_name": "Sharon Shewmake",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2022
+     ]
+    ],
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "42",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2019-20"
+   ],
+   "earliest_service": 2019
+  },
+  "3ac881c7-2d11-42c1-9bc0-23f54770a64b": {
+   "full_name": "Jamie Pedersen",
+   "seat": "upper-43",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 12002)",
+   "page_name": "Jamie Pedersen",
+   "page_ranges": {
+    "lower": [
+     [
+      2007,
+      2012
+     ]
+    ],
+    "upper": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "43",
+     "service_start": "2013-12-16",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "43",
+     "service_start": "2007-01-08",
+     "start_precision": "day",
+     "service_end": "2013-12-16",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [
+    "lower from 2007-08"
+   ],
+   "earliest_service": 2007
+  },
+  "47ac1908-3715-4599-82f6-606aaf2d9fe6": {
+   "full_name": "John Lovick",
+   "seat": "upper-44",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 3476)",
+   "page_name": "John Lovick",
+   "page_ranges": {
+    "lower": [
+     [
+      1999,
+      2008
+     ],
+     [
+      2015,
+      2020
+     ]
+    ],
+    "upper": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "44",
+     "service_start": "2021-12-15",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "44",
+     "service_start": "2016-06-08",
+     "start_precision": "day",
+     "service_end": "2021-12-15",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [
+    "lower from 1999-00"
+   ],
+   "earliest_service": 1999
+  },
+  "78230dff-4e33-4d33-8c46-71f00db01858": {
+   "full_name": "Derek Stanford",
+   "seat": "upper-1",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 15809)",
+   "page_name": "Derek Stanford",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2018
+     ]
+    ],
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "1",
+     "service_start": "2019-07-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "1",
+     "service_start": "2011-01-10",
+     "start_precision": "day",
+     "service_end": "2019-07-01",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [
+    "lower from 2011-12"
+   ],
+   "earliest_service": 2011
+  },
+  "0097aee3-e409-44bc-ba20-121108c11ec7": {
+   "full_name": "Manka Dhingra",
+   "seat": "upper-45",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 28022)",
+   "page_name": "Manka Dhingra",
+   "page_ranges": {
+    "upper": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "45",
+     "service_start": "2017-11-29",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "d1e47ce6-4390-47e0-937e-3c710e81abbb": {
+   "full_name": "Javier Valdez",
+   "seat": "upper-46",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 27975)",
+   "page_name": "Javier Valdez",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2022
+     ]
+    ],
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "46",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "46",
+     "service_start": "2017-06-12",
+     "start_precision": "day",
+     "service_end": "2023-01-08",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [
+    "lower from 2017-18"
+   ],
+   "earliest_service": 2017
+  },
+  "6cc4c706-fa7a-486f-ac67-6cbdede4a607": {
+   "full_name": "Jim McCune",
+   "seat": "upper-2",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 2584)",
+   "page_name": "Jim McCune",
+   "page_ranges": {
+    "lower": [
+     [
+      1997,
+      1998
+     ],
+     [
+      2005,
+      2012
+     ]
+    ],
+    "upper": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "2",
+     "service_start": "2021-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "2",
+     "service_start": "2005-01-03",
+     "start_precision": "day",
+     "service_end": "2013-01-14",
+     "end_precision": "day",
+     "verdict": "OK-EARLY"
+    }
+   ],
+   "incomplete": [
+    "lower from 1997-98"
+   ],
+   "earliest_service": 1997
+  },
+  "4042de49-5bea-413c-aecd-9abbe742a9a2": {
+   "full_name": "Claudia Kauffman",
+   "seat": "upper-47",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 12073)",
+   "page_name": "Claudia Kauffman",
+   "page_ranges": {
+    "upper": [
+     [
+      2007,
+      2010
+     ],
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "47",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "47",
+     "service_start": "2007-01-08",
+     "start_precision": "day",
+     "service_end": "2011-01-10",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2007
+  },
+  "c3fccc57-8278-43c8-8e54-dc3c78e50bc9": {
+   "full_name": "Marcus Riccelli",
+   "seat": "upper-3",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 15706)",
+   "page_name": "Marcus Riccelli",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2024
+     ]
+    ],
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "3",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2013-14"
+   ],
+   "earliest_service": 2013
+  },
+  "2147a010-bd4e-445c-840a-8d5ad69573ca": {
+   "full_name": "Vandana Slatter",
+   "seat": "upper-48",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 27504)",
+   "page_name": "Vandana Slatter",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2024
+     ]
+    ],
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "48",
+     "service_start": "2025-01-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK-MOVE"
+    },
+    {
+     "chamber": "upper",
+     "district": "48",
+     "service_start": "2017-01-09",
+     "start_precision": "day",
+     "service_end": "2025-01-07",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [
+    "lower from 2017-18"
+   ],
+   "earliest_service": 2017
+  },
+  "0e935fed-534e-42b0-a5ad-74f4199ff6df": {
+   "full_name": "Leonard Christian",
+   "seat": "upper-4",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 18458)",
+   "page_name": "Leonard Christian",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2014
+     ],
+     [
+      2023,
+      2024
+     ]
+    ],
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "4",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2013-14"
+   ],
+   "earliest_service": 2013
+  },
+  "14332488-3986-4e86-abc2-666b7a3f2dd5": {
+   "full_name": "Annette Cleveland",
+   "seat": "upper-49",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 17294)",
+   "page_name": "Annette Cleveland",
+   "page_ranges": {
+    "upper": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "49",
+     "service_start": "2013-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "2ffd9e47-b0f1-428f-9164-01025dd34310": {
+   "full_name": "Victoria Hunt",
+   "seat": "upper-5",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 35410)",
+   "page_name": "Victoria Hunt",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "5",
+     "service_start": "2025-06-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "5",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": "2025-06-03",
+     "end_precision": "day",
+     "verdict": "WRONG-CHAMBER"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "d0350f2f-6463-452e-b97d-c18ea094e2ee": {
+   "full_name": "Jeff Holy",
+   "seat": "upper-6",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 17223)",
+   "page_name": "Jeff Holy",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2018
+     ]
+    ],
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "6",
+     "service_start": "2019-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2013-14"
+   ],
+   "earliest_service": 2013
+  },
+  "a88093ad-c483-49c1-ae1e-9f851cdb53fc": {
+   "full_name": "Shelly Short",
+   "seat": "upper-7",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 11952)",
+   "page_name": "Shelly Short",
+   "page_ranges": {
+    "lower": [
+     [
+      2009,
+      2016
+     ]
+    ],
+    "upper": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "7",
+     "service_start": "2017-02-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2009-10"
+   ],
+   "earliest_service": 2009
+  },
+  "7736eecd-7c77-4de7-b2e4-ba0bf1aac7ec": {
+   "full_name": "Matt Boehnke",
+   "seat": "upper-8",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 29094)",
+   "page_name": "Matt Boehnke",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2022
+     ]
+    ],
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "8",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2019-20"
+   ],
+   "earliest_service": 2019
+  },
+  "f893ae5d-6659-40cd-a874-e9351efcdb95": {
+   "full_name": "Mark Schoesler",
+   "seat": "upper-9",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 652)",
+   "page_name": "Mark Schoesler",
+   "page_ranges": {
+    "lower": [
+     [
+      1993,
+      2004
+     ]
+    ],
+    "upper": [
+     [
+      2005,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "9",
+     "service_start": "2005-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 1993-94"
+   ],
+   "earliest_service": 1993
+  },
+  "f183194f-814a-43c6-858e-11fc66ad5d41": {
+   "full_name": "Ron Muzzall",
+   "seat": "upper-10",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 29908)",
+   "page_name": "Ron Muzzall",
+   "page_ranges": {
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "10",
+     "service_start": "2019-10-18",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "219f7fc7-d02b-46a0-acad-dfc09814ed11": {
+   "full_name": "Bob Hasegawa",
+   "seat": "upper-11",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 10030)",
+   "page_name": "Bob Hasegawa",
+   "page_ranges": {
+    "lower": [
+     [
+      2005,
+      2012
+     ]
+    ],
+    "upper": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "11",
+     "service_start": "2013-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "11",
+     "service_start": "2005-01-10",
+     "start_precision": "day",
+     "service_end": "2013-01-14",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [
+    "lower from 2005-06"
+   ],
+   "earliest_service": 2005
+  },
+  "f3cd74bb-3bdb-4d55-a07d-5c14bda50926": {
+   "full_name": "Keith Goehner",
+   "seat": "upper-12",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 29096)",
+   "page_name": "Keith Goehner",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2024
+     ]
+    ],
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "12",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2019-20"
+   ],
+   "earliest_service": 2019
+  },
+  "b316dce9-ed2e-44f6-b974-bf639cacb816": {
+   "full_name": "Judy Warnick",
+   "seat": "upper-13",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 12084)",
+   "page_name": "Judy Warnick",
+   "page_ranges": {
+    "lower": [
+     [
+      2007,
+      2014
+     ]
+    ],
+    "upper": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "13",
+     "service_start": "2015-01-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "13",
+     "service_start": "2007-01-08",
+     "start_precision": "day",
+     "service_end": "2015-01-12",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [
+    "lower from 2007-08"
+   ],
+   "earliest_service": 2007
+  },
+  "fec68f5f-c9e1-4579-869a-7b4a78f7da90": {
+   "full_name": "Curtis King",
+   "seat": "upper-14",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 13199)",
+   "page_name": "Curtis King",
+   "page_ranges": {
+    "upper": [
+     [
+      2007,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "14",
+     "service_start": "2007-11-29",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2007
+  },
+  "624622d4-ce11-4fa3-9f0b-89c47559d1c6": {
+   "full_name": "Nikki Torres",
+   "seat": "upper-15",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 34047)",
+   "page_name": "Nikki Torres",
+   "page_ranges": {
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "15",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "4be6f4b9-2c9d-4cff-b75a-cdb0c322c2b3": {
+   "full_name": "Perry Dozier",
+   "seat": "upper-16",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 31535)",
+   "page_name": "Perry Dozier",
+   "page_ranges": {
+    "upper": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "16",
+     "service_start": "2021-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "c4e1312c-e746-483e-a3ec-f27bc40b6d26": {
+   "full_name": "Paul Harris",
+   "seat": "upper-17",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 15813)",
+   "page_name": "Paul Harris",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2024
+     ]
+    ],
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "17",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2011-12"
+   ],
+   "earliest_service": 2011
+  },
+  "f8feca06-c2bb-4ec8-ad85-0989559912e9": {
+   "full_name": "Adrian Cortes",
+   "seat": "upper-18",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 35473)",
+   "page_name": "Adrian Cortes",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "18",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "aadf55f0-a4b4-4a4a-acf0-bfce06815149": {
+   "full_name": "Jeff Wilson",
+   "seat": "upper-19",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 31537)",
+   "page_name": "Jeff Wilson",
+   "page_ranges": {
+    "upper": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "19",
+     "service_start": "2021-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "755f24a5-2330-4546-9679-d5f7fa94aaa9": {
+   "full_name": "John Braun",
+   "seat": "upper-20",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 17289)",
+   "page_name": "John Braun",
+   "page_ranges": {
+    "upper": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "20",
+     "service_start": "2013-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "eba44d6a-6602-4a90-bef0-44ab12db6109": {
+   "full_name": "Marko Liias",
+   "seat": "upper-21",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 13546)",
+   "page_name": "Marko Liias",
+   "page_ranges": {
+    "lower": [
+     [
+      2007,
+      2012
+     ]
+    ],
+    "upper": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "21",
+     "service_start": "2014-01-22",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2007-08"
+   ],
+   "earliest_service": 2007
+  },
+  "1e6d175b-1af0-444c-b373-e5d0a279d240": {
+   "full_name": "Jessica Bateman",
+   "seat": "upper-22",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 17117)",
+   "page_name": "Jessica Bateman",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2024
+     ]
+    ],
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "22",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2021-22"
+   ],
+   "earliest_service": 2021
+  },
+  "65cae041-2bf3-4d9f-a010-02d2f07b949c": {
+   "full_name": "Drew Hansen",
+   "seat": "upper-23",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 16499)",
+   "page_name": "Drew Hansen",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2022
+     ]
+    ],
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "23",
+     "service_start": "2023-09-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "23",
+     "service_start": "2011-09-01",
+     "start_precision": "day",
+     "service_end": "2023-09-06",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [
+    "lower from 2011-12"
+   ],
+   "earliest_service": 2011
+  },
+  "cf38d9ea-d72d-4a44-9d9c-efd9cd9c432f": {
+   "full_name": "Mike Chapman",
+   "seat": "upper-24",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 26176)",
+   "page_name": "Mike Chapman",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2024
+     ]
+    ],
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "24",
+     "service_start": "2024-12-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK-MOVE"
+    },
+    {
+     "chamber": "upper",
+     "district": "24",
+     "service_start": "2017-01-09",
+     "start_precision": "day",
+     "service_end": "2024-12-06",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [
+    "lower from 2017-18"
+   ],
+   "earliest_service": 2017
+  },
+  "d997402c-ee18-4544-b770-ac13a777b601": {
+   "full_name": "Chris Gildon",
+   "seat": "upper-25",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 29101)",
+   "page_name": "Chris Gildon",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2020
+     ]
+    ],
+    "upper": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "25",
+     "service_start": "2021-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2019-20"
+   ],
+   "earliest_service": 2019
+  },
+  "7e5f6613-ee3c-4ac3-b697-9e28c25b0bfe": {
+   "full_name": "Deborah Krishnadasan",
+   "seat": "upper-26",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 35470)",
+   "page_name": "Deborah Krishnadasan",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "26",
+     "service_start": "2024-12-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK-EARLY"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "c09a622c-ec49-40e9-87db-ead331f5ab9e": {
+   "full_name": "Yasmin Trudeau",
+   "seat": "upper-27",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 20732)",
+   "page_name": "Yasmin Trudeau",
+   "page_ranges": {
+    "upper": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "27",
+     "service_start": "2021-11-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "436194e1-479e-4066-8d99-f325fd6bb880": {
+   "full_name": "T'wina Nobles",
+   "seat": "upper-28",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 31536)",
+   "page_name": "T'wina Nobles",
+   "page_ranges": {
+    "upper": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "28",
+     "service_start": "2021-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "054dd953-bc6b-44de-8173-00efab5a9c04": {
+   "full_name": "Steve Conway",
+   "seat": "upper-29",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 972)",
+   "page_name": "Steve Conway",
+   "page_ranges": {
+    "lower": [
+     [
+      1993,
+      2010
+     ]
+    ],
+    "upper": [
+     [
+      2011,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "29",
+     "service_start": "2011-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "29",
+     "service_start": "1993-01-27",
+     "start_precision": "day",
+     "service_end": "2011-01-09",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [
+    "lower from 1993-94"
+   ],
+   "earliest_service": 1993
+  },
+  "721bf21e-7913-431b-9807-037561f18b82": {
+   "full_name": "Clyde Shavers",
+   "seat": "lower-10",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 34050)",
+   "page_name": "Clyde Shavers",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "10",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "e3e2c4be-bc12-43c3-9e86-4ba229d44346": {
+   "full_name": "Monica Jurado Stonier",
+   "seat": "lower-49",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 17279)",
+   "page_name": "Monica Jurado Stonier",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2014
+     ],
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "49",
+     "service_start": "2017-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2013-14"
+   ],
+   "earliest_service": 2013
+  },
+  "cf992e89-7b96-46f3-9999-58432c690fe4": {
+   "full_name": "Kristine Reeves",
+   "seat": "lower-30",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 27182)",
+   "page_name": "Kristine Reeves",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2020
+     ],
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "30",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "30",
+     "service_start": "2017-01-09",
+     "start_precision": "day",
+     "service_end": "2019-12-16",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "a327c238-cf63-4a27-83f7-cc85468f8742": {
+   "full_name": "April Connors",
+   "seat": "lower-8",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 34027)",
+   "page_name": "April Connors",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "8",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "d97bcc03-4c74-4c9d-9e0f-13ae551ed54c": {
+   "full_name": "Lillian Ortiz-Self",
+   "seat": "lower-21",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 18546)",
+   "page_name": "Lillian Ortiz-Self",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "21",
+     "service_start": "2014-01-21",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "463c9085-ff29-45f4-88b0-fe3be9693a36": {
+   "full_name": "Greg Nance",
+   "seat": "lower-23",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 34760)",
+   "page_name": "Greg Nance",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "23",
+     "service_start": "2023-09-19",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "fab8170e-a747-41de-ad39-769d8e0dd901": {
+   "full_name": "Gerry Pollet",
+   "seat": "lower-46",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 16596)",
+   "page_name": "Gerry Pollet",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "46",
+     "service_start": "2011-12-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  },
+  "f5c96c19-a962-4881-9520-a741cb0123e5": {
+   "full_name": "Deb Manjarrez",
+   "seat": "lower-14",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 35412)",
+   "page_name": "Deb Manjarrez",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "14",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "56d6dd6f-4959-4339-be78-e4b1d0083b08": {
+   "full_name": "Liz Berry",
+   "seat": "lower-36",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 31531)",
+   "page_name": "Liz Berry",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "36",
+     "service_start": "2021-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "0e37790d-e8e6-411d-aecb-3fddb8c53a61": {
+   "full_name": "Michael Keaton",
+   "seat": "lower-25",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 35411)",
+   "page_name": "Michael Keaton",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "25",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "43bb35d8-ef11-49cb-9bc7-f16e65cc6534": {
+   "full_name": "Cyndy Jacobsen",
+   "seat": "lower-25",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 31528)",
+   "page_name": "Cyndy Jacobsen",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "25",
+     "service_start": "2021-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "67b9aaf1-46eb-471f-8f31-dcf501a92933": {
+   "full_name": "Julia Reed",
+   "seat": "lower-36",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 34033)",
+   "page_name": "Julia Reed",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "36",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "81aeef04-3b51-40a1-8a89-013acf2f5ec4": {
+   "full_name": "Gloria Mendoza",
+   "seat": "lower-14",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 35414)",
+   "page_name": "Gloria Mendoza",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "14",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "ab474e84-9ab1-46b1-954b-f49f237498bb": {
+   "full_name": "Darya Farivar",
+   "seat": "lower-46",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 34030)",
+   "page_name": "Darya Farivar",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "46",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "78c2d2cf-5520-490b-a45f-348baad3c59e": {
+   "full_name": "Stephanie Barnard",
+   "seat": "lower-8",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 34025)",
+   "page_name": "Stephanie Barnard",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "8",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "6341053d-0580-4fbf-85ea-71ddb6b6f838": {
+   "full_name": "Strom Peterson",
+   "seat": "lower-21",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 20755)",
+   "page_name": "Strom Peterson",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "21",
+     "service_start": "2015-01-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "370f9462-ed1d-4a83-b244-8bb593038444": {
+   "full_name": "Tarra Simmons",
+   "seat": "lower-23",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 31527)",
+   "page_name": "Tarra Simmons",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "23",
+     "service_start": "2021-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "da15c353-3744-4dd3-a6ed-c4b6e89752e1": {
+   "full_name": "Jamila Taylor",
+   "seat": "lower-30",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 31530)",
+   "page_name": "Jamila Taylor",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "30",
+     "service_start": "2021-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "78726dd6-5ce2-40d4-9cf6-10fc6a840756": {
+   "full_name": "Dave Paul",
+   "seat": "lower-10",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 29095)",
+   "page_name": "Dave Paul",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "10",
+     "service_start": "2019-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "5617115e-78d5-4480-9534-aa337612a285": {
+   "full_name": "Sharon Wylie",
+   "seat": "lower-49",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 16462)",
+   "page_name": "Sharon Wylie",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "49",
+     "service_start": "2011-04-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "49",
+     "service_start": "1993-01-11",
+     "start_precision": "day",
+     "service_end": "1997-01-13",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  },
+  "30fdeba0-e9d3-414d-859f-2941140d8e80": {
+   "full_name": "Lisa Parshley",
+   "seat": "lower-22",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 35415)",
+   "page_name": "Lisa Parshley",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "22",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "0e5af9ca-165c-458c-8c65-a89aaf1a8d3e": {
+   "full_name": "Lauren Davis",
+   "seat": "lower-32",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 29104)",
+   "page_name": "Lauren Davis",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "32",
+     "service_start": "2019-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "7b992556-5e0d-488a-92f7-942ab56660c1": {
+   "full_name": "Mari Leavitt",
+   "seat": "lower-28",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 29102)",
+   "page_name": "Mari Leavitt",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "28",
+     "service_start": "2019-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "f68a7024-846d-4383-a34e-a21df06b2314": {
+   "full_name": "Adam Bernbaum",
+   "seat": "lower-24",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 34240)",
+   "page_name": "Adam Bernbaum",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "24",
+     "service_start": "2024-12-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK-EARLY"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "0401d7b9-9f0d-4b92-beed-02bcf2afc456": {
+   "full_name": "Suzanne Schmidt",
+   "seat": "lower-4",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 34035)",
+   "page_name": "Suzanne Schmidt",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "4",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "b918fb31-108f-49e7-b977-627ce667422d": {
+   "full_name": "Shelley Kloba",
+   "seat": "lower-1",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 26168)",
+   "page_name": "Shelley Kloba",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "1",
+     "service_start": "2017-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "c176280e-d886-4b59-b812-e220449ffff1": {
+   "full_name": "Debra Lekanoff",
+   "seat": "lower-40",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 29106)",
+   "page_name": "Debra Lekanoff",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "40",
+     "service_start": "2019-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "ae61e4af-16a8-44d6-933a-c4826882e103": {
+   "full_name": "Larry Springer",
+   "seat": "lower-45",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 10039)",
+   "page_name": "Larry Springer",
+   "page_ranges": {
+    "lower": [
+     [
+      2005,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "45",
+     "service_start": "2005-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2005
+  },
+  "ce184542-9397-469f-ba78-8c735bce20fa": {
+   "full_name": "Laurie Jinkins",
+   "seat": "lower-27",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 15817)",
+   "page_name": "Laurie Jinkins",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "27",
+     "service_start": "2011-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  },
+  "e3a93cc4-a4ee-4e4f-8a67-c9a0c5c66efb": {
+   "full_name": "Lisa Callan",
+   "seat": "lower-5",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 29092)",
+   "page_name": "Lisa Callan",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "5",
+     "service_start": "2019-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "d2a0229f-8825-4374-819e-29d8e4bc8e44": {
+   "full_name": "Dan Griffey",
+   "seat": "lower-35",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 20752)",
+   "page_name": "Dan Griffey",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "35",
+     "service_start": "2015-01-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "6f2a7dc4-888d-49a0-be12-a7600d976c87": {
+   "full_name": "Travis Couture",
+   "seat": "lower-35",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 34029)",
+   "page_name": "Travis Couture",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "35",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "2026df33-5726-4d18-8f17-1882e49893fa": {
+   "full_name": "Zach Hall",
+   "seat": "lower-5",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 27391)",
+   "page_name": "Zach Hall",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "5",
+     "service_start": "2025-06-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "de6d7929-66dd-4166-998a-479cfa264ce5": {
+   "full_name": "Roger Goodman",
+   "seat": "lower-45",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 11999)",
+   "page_name": "Roger Goodman",
+   "page_ranges": {
+    "lower": [
+     [
+      2007,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "45",
+     "service_start": "2007-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2007
+  },
+  "97b47446-b0ee-4a2c-b4fe-ec8a995356ea": {
+   "full_name": "Jake Fey",
+   "seat": "lower-27",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 17241)",
+   "page_name": "Jake Fey",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "27",
+     "service_start": "2013-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "41ef42e8-fe56-4f82-92e7-eefe85232cd2": {
+   "full_name": "Alex Ramel",
+   "seat": "lower-40",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 30127)",
+   "page_name": "Alex Ramel",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "40",
+     "service_start": "2020-01-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "f3daea18-1a32-486f-b8df-659d7c653c05": {
+   "full_name": "Davina Duerr",
+   "seat": "lower-1",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 29877)",
+   "page_name": "Davina Duerr",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "1",
+     "service_start": "2019-07-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "3efc8925-9612-4601-aed5-c05234a5e64d": {
+   "full_name": "Rob Chase",
+   "seat": "lower-4",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 31521)",
+   "page_name": "Rob Chase",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "4",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2021-22"
+   ],
+   "earliest_service": 2021
+  },
+  "0381ded1-ac26-4700-8188-6ff06621d1be": {
+   "full_name": "Steve Tharinger",
+   "seat": "lower-24",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 15816)",
+   "page_name": "Steve Tharinger",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "24",
+     "service_start": "2011-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  },
+  "45737b89-a83b-421f-9d6c-abc829c7eae0": {
+   "full_name": "Beth Doglio",
+   "seat": "lower-22",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 26175)",
+   "page_name": "Beth Doglio",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2020
+     ],
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "22",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "22",
+     "service_start": "2017-01-09",
+     "start_precision": "day",
+     "service_end": "2021-01-11",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "86e6a2bf-5216-4022-900c-621a8480f2e7": {
+   "full_name": "Cindy Ryu",
+   "seat": "lower-32",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 15736)",
+   "page_name": "Cindy Ryu",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "32",
+     "service_start": "2011-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  },
+  "55631a34-52aa-4806-9af6-1220fcf65ca5": {
+   "full_name": "Dan Bronoske",
+   "seat": "lower-28",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 31529)",
+   "page_name": "Dan Bronoske",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "28",
+     "service_start": "2021-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "2d50d3e5-aab0-4979-8ae1-5350d9f7a9dd": {
+   "full_name": "Joshua Penner",
+   "seat": "lower-31",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 35416)",
+   "page_name": "Joshua Penner",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "31",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "ec9da15f-7d79-42bc-a368-da3ab0855ddf": {
+   "full_name": "April Berg",
+   "seat": "lower-44",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 31534)",
+   "page_name": "April Berg",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "44",
+     "service_start": "2021-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "87a700d7-b217-4475-9366-53a4e04acb19": {
+   "full_name": "Mike Steele",
+   "seat": "lower-12",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 10546)",
+   "page_name": "Mike Steele",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "12",
+     "service_start": "2017-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "72f1981b-ff10-48dd-8c92-e6ea2c169902": {
+   "full_name": "Jeremie Dufault",
+   "seat": "lower-15",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 29098)",
+   "page_name": "Jeremie Dufault",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2022
+     ],
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "15",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "15",
+     "service_start": "2021-01-11",
+     "start_precision": "day",
+     "service_end": "2023-01-09",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "15",
+     "service_start": "2019-01-14",
+     "start_precision": "day",
+     "service_end": "2021-01-11",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "7a0da48f-2c29-463e-969a-52d06137cde9": {
+   "full_name": "Chipalo Street",
+   "seat": "lower-37",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 34036)",
+   "page_name": "Chipalo Street",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "37",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "a961a076-f7be-436f-881f-155a0e9e687c": {
+   "full_name": "Janice Zahn",
+   "seat": "lower-41",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 35736)",
+   "page_name": "Janice Zahn",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "41",
+     "service_start": "2025-01-22",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "7db875e2-7a94-4676-bfef-fd6aec93b7c7": {
+   "full_name": "Matt Marshall",
+   "seat": "lower-2",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 35413)",
+   "page_name": "Matt Marshall",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "2",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "f6a25fa8-ef58-4179-8660-bdb642336f68": {
+   "full_name": "Mark Klicker",
+   "seat": "lower-16",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 31524)",
+   "page_name": "Mark Klicker",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "16",
+     "service_start": "2021-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "0265efd8-29c9-46b4-b408-7da40b455257": {
+   "full_name": "Alicia Rule",
+   "seat": "lower-42",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 31533)",
+   "page_name": "Alicia Rule",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "42",
+     "service_start": "2021-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "62bd22ba-058e-4cf8-bd24-905ced2f727a": {
+   "full_name": "Joe Schmick",
+   "seat": "lower-9",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 13209)",
+   "page_name": "Joe Schmick",
+   "page_ranges": {
+    "lower": [
+     [
+      2007,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "9",
+     "service_start": "2007-11-26",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2007
+  },
+  "642ee2f7-b15b-47b5-b71b-d86670e85e4e": {
+   "full_name": "Ed Orcutt",
+   "seat": "lower-20",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 7635)",
+   "page_name": "Ed Orcutt",
+   "page_ranges": {
+    "lower": [
+     [
+      2001,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "20",
+     "service_start": "2013-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "20",
+     "service_start": "2002-01-04",
+     "start_precision": "day",
+     "service_end": "2013-01-14",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2001
+  },
+  "bcfed468-6b26-4e3c-a96d-fb39ce46fd13": {
+   "full_name": "Sam Low",
+   "seat": "lower-39",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 34031)",
+   "page_name": "Sam Low",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "39",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "be3c2a24-1576-4636-9374-18fc77a8513f": {
+   "full_name": "Amy Walen",
+   "seat": "lower-48",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 29109)",
+   "page_name": "Amy Walen",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "48",
+     "service_start": "2019-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "7a2907ff-b519-41c0-b9fb-9a664fa15750": {
+   "full_name": "David Stuebe",
+   "seat": "lower-17",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 35431)",
+   "page_name": "David Stuebe",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "17",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "e36107af-ea8f-4fca-a727-0e37ca2f6fd4": {
+   "full_name": "Mary Fosse",
+   "seat": "lower-38",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 31542)",
+   "page_name": "Mary Fosse",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "38",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "805fd55e-2e38-43b1-8b9d-a757af05f8e4": {
+   "full_name": "Julio Cortes",
+   "seat": "lower-38",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 34028)",
+   "page_name": "Julio Cortes",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "38",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "ecee999d-6aa9-420c-8da0-249ea31d4078": {
+   "full_name": "Kevin Waters",
+   "seat": "lower-17",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 34038)",
+   "page_name": "Kevin Waters",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "17",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "4b5055b4-2ed1-4894-acae-0e1465159564": {
+   "full_name": "Osman Salahuddin",
+   "seat": "lower-48",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 35655)",
+   "page_name": "Osman Salahuddin",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "48",
+     "service_start": "2025-01-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK-EARLY"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "dc5f89f6-be92-4e3d-960e-3959280765ad": {
+   "full_name": "Peter Abbarno",
+   "seat": "lower-20",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 31526)",
+   "page_name": "Peter Abbarno",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "20",
+     "service_start": "2021-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "e1538de2-4e22-44cc-a50f-02fe7e2e9f2e": {
+   "full_name": "Carolyn Eslick",
+   "seat": "lower-39",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 27988)",
+   "page_name": "Carolyn Eslick",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "39",
+     "service_start": "2017-09-20",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "bec74bbe-a581-402d-9de2-4a65354500ff": {
+   "full_name": "Mary Dye",
+   "seat": "lower-9",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 21490)",
+   "page_name": "Mary Dye",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "9",
+     "service_start": "2015-05-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "a2960d00-9348-4a98-82b9-2cf2320669b6": {
+   "full_name": "Skyler Rude",
+   "seat": "lower-16",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 20837)",
+   "page_name": "Skyler Rude",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "16",
+     "service_start": "2019-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "7ecc31aa-0482-4dcc-86f5-7c5918b7b7f9": {
+   "full_name": "Joe Timmons",
+   "seat": "lower-42",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 34037)",
+   "page_name": "Joe Timmons",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "42",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "1ea4763b-1a8a-4920-b4ef-55a5c35aa3d0": {
+   "full_name": "Andrew Barkis",
+   "seat": "lower-2",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 24075)",
+   "page_name": "Andrew Barkis",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "2",
+     "service_start": "2016-02-16",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "d5c6e6e4-c474-41fa-ab96-bd237c8ff4de": {
+   "full_name": "Sharon Tomiko Santos",
+   "seat": "lower-37",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 3483)",
+   "page_name": "Sharon Tomiko Santos",
+   "page_ranges": {
+    "lower": [
+     [
+      1999,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "37",
+     "service_start": "1999-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 1999
+  },
+  "1963d6e9-069b-4770-9489-59e36faaa2e1": {
+   "full_name": "My-Linh Thai",
+   "seat": "lower-41",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 29107)",
+   "page_name": "My-Linh Thai",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "41",
+     "service_start": "2019-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "4546a3b3-4544-43bf-bf0f-eb56871fa1a2": {
+   "full_name": "Chris Corry",
+   "seat": "lower-15",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 29097)",
+   "page_name": "Chris Corry",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "15",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2019-20"
+   ],
+   "earliest_service": 2019
+  },
+  "b676423d-10a2-451a-88a8-ac80f5117c6a": {
+   "full_name": "Brian Burnett",
+   "seat": "lower-12",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 35408)",
+   "page_name": "Brian Burnett",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "12",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "9c1035b7-3372-4129-bca3-751b788b0999": {
+   "full_name": "Drew Stokesbary",
+   "seat": "lower-31",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 20756)",
+   "page_name": "Drew Stokesbary",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "31",
+     "service_start": "2015-01-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "40ae39e3-8e86-46a5-b660-96b46a3e6c02": {
+   "full_name": "Brandy Donaghy",
+   "seat": "lower-44",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 33818)",
+   "page_name": "Brandy Donaghy",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "44",
+     "service_start": "2021-12-15",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "628a26a2-bcb9-4e87-a29f-ac5f6b381a37": {
+   "full_name": "Debra Entenman",
+   "seat": "lower-47",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 11403)",
+   "page_name": "Debra Entenman",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "47",
+     "service_start": "2019-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "945d0b44-3329-46b2-a39e-47f5fdddc6ed": {
+   "full_name": "Timm Ormsby",
+   "seat": "lower-3",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 9207)",
+   "page_name": "Timm Ormsby",
+   "page_ranges": {
+    "lower": [
+     [
+      2003,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "3",
+     "service_start": "2003-09-30",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2003
+  },
+  "b0ba6ded-89b3-49f4-9aab-8aefea840384": {
+   "full_name": "Alex Ybarra",
+   "seat": "lower-13",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 29318)",
+   "page_name": "Alex Ybarra",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "13",
+     "service_start": "2019-01-16",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "61b7b19c-1af2-4e6c-a33d-80c4d80d2cd4": {
+   "full_name": "John Ley",
+   "seat": "lower-18",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 35422)",
+   "page_name": "John Ley",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "18",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "1a53e3c7-3c47-450b-a04d-a2128288b868": {
+   "full_name": "Melanie Morgan",
+   "seat": "lower-29",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 29103)",
+   "page_name": "Melanie Morgan",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "29",
+     "service_start": "2019-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "20691f72-9abe-40ad-b361-eb804b212e29": {
+   "full_name": "Andrew Engell",
+   "seat": "lower-7",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 35409)",
+   "page_name": "Andrew Engell",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "7",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "f4f7acdf-1761-4cac-82e6-19bf8f6ea525": {
+   "full_name": "Steve Bergquist",
+   "seat": "lower-11",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 17227)",
+   "page_name": "Steve Bergquist",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "11",
+     "service_start": "2013-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "9f914ddb-ba7c-4b30-b756-fe7cd981f919": {
+   "full_name": "Joe Fitzgibbon",
+   "seat": "lower-34",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 13198)",
+   "page_name": "Joe Fitzgibbon",
+   "page_ranges": {
+    "lower": [
+     [
+      2009,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "34",
+     "service_start": "2010-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2009
+  },
+  "34ff9b7a-decc-4b21-8f6d-339957ab60bf": {
+   "full_name": "Shaun Scott",
+   "seat": "lower-43",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 35430)",
+   "page_name": "Shaun Scott",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "43",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "a9a04d0e-04a6-46c2-b8ce-cebfdd272b19": {
+   "full_name": "Jenny Graham",
+   "seat": "lower-6",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 29093)",
+   "page_name": "Jenny Graham",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "6",
+     "service_start": "2019-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "5204682b-10ec-452a-bd90-4be46a634258": {
+   "full_name": "Adison Richards",
+   "seat": "lower-26",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 20893)",
+   "page_name": "Adison Richards",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "26",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "0f598558-61ab-4010-a0fd-e7c54f688a1a": {
+   "full_name": "Jim Walsh",
+   "seat": "lower-19",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 27181)",
+   "page_name": "Jim Walsh",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "19",
+     "service_start": "2017-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "edc48d7e-4f91-4e59-af50-79f34df8b011": {
+   "full_name": "Mia Gregerson",
+   "seat": "lower-33",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 18264)",
+   "page_name": "Mia Gregerson",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "33",
+     "service_start": "2013-12-16",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "73ad3771-798c-4855-a467-7c6269bca5fc": {
+   "full_name": "Edwin Obras",
+   "seat": "lower-33",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 35464)",
+   "page_name": "Edwin Obras",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "33",
+     "service_start": "2024-12-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK-EARLY"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "7b5839a9-87c9-4789-bd4e-a85e24a90d6d": {
+   "full_name": "Michelle Valdez",
+   "seat": "lower-26",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 20760)",
+   "page_name": "Michelle Valdez",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "26",
+     "service_start": "2015-01-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "5f02b7a6-a6a3-408f-8e9b-ea678c75b92d": {
+   "full_name": "Joel McEntire",
+   "seat": "lower-19",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 31525)",
+   "page_name": "Joel McEntire",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "19",
+     "service_start": "2021-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "22d959a5-ec5f-4b92-98d3-85dc219c2c61": {
+   "full_name": "Nicole Macri",
+   "seat": "lower-43",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 26178)",
+   "page_name": "Nicole Macri",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "43",
+     "service_start": "2017-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "c88a915a-6613-4940-a12d-18a28b00935c": {
+   "full_name": "Brianna Thomas",
+   "seat": "lower-34",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 15410)",
+   "page_name": "Brianna Thomas",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "34",
+     "service_start": "2025-01-21",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "0a9d0edb-50ff-4e71-bb8d-a1a0390cdc55": {
+   "full_name": "Mike Volz",
+   "seat": "lower-6",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 26170)",
+   "page_name": "Mike Volz",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "6",
+     "service_start": "2017-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "447b684b-e885-42c9-9f32-7e6480cb5b98": {
+   "full_name": "David Hackney",
+   "seat": "lower-11",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 31523)",
+   "page_name": "David Hackney",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "11",
+     "service_start": "2021-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "ba7f7d85-62ba-440d-abff-70ce9af458e5": {
+   "full_name": "Hunter Abell",
+   "seat": "lower-7",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 35407)",
+   "page_name": "Hunter Abell",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "7",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "7dec5fff-ab9b-45a5-8acf-ab0feccb2771": {
+   "full_name": "Stephanie McClintock",
+   "seat": "lower-18",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 34032)",
+   "page_name": "Stephanie McClintock",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "18",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "363fe07c-171e-4044-b6f9-979662962027": {
+   "full_name": "Sharlett Mena",
+   "seat": "lower-29",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 27494)",
+   "page_name": "Sharlett Mena",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "29",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "165640fd-99e3-4e1e-bd73-8df36e4ac1d6": {
+   "full_name": "Natasha Hill",
+   "seat": "lower-3",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 35429)",
+   "page_name": "Natasha Hill",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "3",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "d4e6e041-dc18-4415-9201-1a9bd18dea8b": {
+   "full_name": "Tom Dent",
+   "seat": "lower-13",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 20761)",
+   "page_name": "Tom Dent",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "13",
+     "service_start": "2015-01-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "d8adabde-90dd-49e7-870c-1f2ae7c5e6d3": {
+   "full_name": "Chris Stearns",
+   "seat": "lower-47",
+   "page": "https://wslwebservices.leg.wa.gov/SponsorService.asmx/GetSponsors?biennium=2025-26 (member Id 34023)",
+   "page_name": "Chris Stearns",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "47",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  }
+ }
+}
