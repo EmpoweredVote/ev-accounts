@@ -32,7 +32,7 @@ BEGIN;
 -- Runs once: it refuses if MS already has rows.
 --
 -- ROLLBACK: delete from essentials.legislative_service where source like '%| CA_0478%';
--- STATUS: not applied.
+-- STATUS: APPLIED to prod 2026-12-05 (scripts/apply-migration-file.mjs); counts read back the same day.
 -- =============================================================================
 
 DO $$
