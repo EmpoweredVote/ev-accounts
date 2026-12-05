@@ -1,5 +1,5 @@
 {
-  "_comment": "Known defects for scripts/check-council-label-ambiguity.mjs: LOCAL geo_ids that carry more than one label, so the member city-council resolver picks one at random. Measured 2026-12-04 at 23. These are DEFECTS awaiting a fix, not acceptances. Each is keyed on geo_id AND a sha256 of its sorted label set, so a changed label set fires as CHANGED. The migration that fixes a case deletes its entry in the same PR. Never add an entry to make the gate pass: fix the load instead. Steps refer to the plan agreed 2026-12-04 (Chris Andrews). 2026-12-05: CA_0469-CA_0472 applied; 18 entries removed as fixed (Bellflower, El Monte, Inglewood, Palmdale, West Covina, Bloomington, 11 Monroe townships, Cambridge). Center, Warren and Ellettsville refreshed: CA_0470 moved their constable or clerk to LOCAL_EXEC, and what remains is their ward or board districts on one geo_id.",
+  "_comment": "Known defects for scripts/check-council-label-ambiguity.mjs: LOCAL geo_ids that carry more than one label, so the member city-council resolver picks one at random. Measured 2026-12-04 at 23. These are DEFECTS awaiting a fix, not acceptances. Each is keyed on geo_id AND a sha256 of its sorted label set, so a changed label set fires as CHANGED. The migration that fixes a case deletes its entry in the same PR. Never add an entry to make the gate pass: fix the load instead. Steps refer to the plan agreed 2026-12-04 (Chris Andrews). 2026-12-05: CA_0469-CA_0472 applied; 18 entries removed as fixed (Bellflower, El Monte, Inglewood, Palmdale, West Covina, Bloomington, 11 Monroe townships, Cambridge). Center, Warren and Ellettsville refreshed: CA_0470 moved their constable or clerk to LOCAL_EXEC, and what remains is their ward or board districts on one geo_id. CA_0498 (2026-12-05) moved Pasadena's 7 council seats onto the city's 2021 ward map (X0001); its entry is removed.",
   "_updated": "2026-12-05",
   "defects": [
     {
@@ -10,20 +10,6 @@
         "District 1",
         "District 3",
         "District 5"
-      ],
-      "fix": "Step 5: no ward map; load one, then move the seated offices onto it and delete the city-wide rows."
-    },
-    {
-      "geo_id": "0656000",
-      "labels_sha256": "a9b2e766d128a8c6ea230b739decd5e5f8e79a311cfb2a363c2dc814f1d557f2",
-      "labels": [
-        "District 1",
-        "District 2",
-        "District 3",
-        "District 4",
-        "District 5",
-        "District 6",
-        "District 7"
       ],
       "fix": "Step 5: no ward map; load one, then move the seated offices onto it and delete the city-wide rows."
     },
