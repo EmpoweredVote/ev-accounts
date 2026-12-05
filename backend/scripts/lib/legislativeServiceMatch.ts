@@ -29,6 +29,16 @@ const surnameAgrees = (fullName: string, p: OsPerson) =>
   [familyOf(p), ...(p.other_names ?? []).filter((o) => o.name.includes(',')).map((o) => o.name.split(',')[0])]
     .some((fam) => fam.trim() !== '' && surnameMatches(unhyphen(fullName), unhyphen(fam).replace(/\./g, '')));
 /**
+ * Is our surname (the last word of our name, suffixes dropped) one whole part of the record's two-or-more-part family
+ * name? "Beth Helfrich" for "Gardner Helfrich" (NC), "Bagnall" for "Bagnall Tudball" (MD) (2026-12-05). This alone is
+ * NOT agreement: matchPerson accepts it only for the id our map holds AND a record sitting in our seat.
+ */
+const surnamePartOf = (fullName: string, p: OsPerson) => {
+  const ours = fold(unhyphen(fullName)).replace(/[.,]/g, '').split(/\s+/).filter((w) => !/^(jr|sr|ii|iii|iv)$/.test(w));
+  const parts = fold(unhyphen(familyOf(p))).replace(/\./g, '').split(/\s+/).filter(Boolean);
+  return parts.length > 1 && ours.length > 1 && parts.includes(ours[ours.length - 1]);
+};
+/**
  * One spelling for a district, ours or the YAML's: case folded, leading zeros dropped, and a list of counties joined
  * the same way. MA names its districts: our "Norfolk-Plymouth-Bristol" is the YAML's "Norfolk, Plymouth and Bristol"
  * (2026-12-05, batch 3).
@@ -74,7 +84,8 @@ export interface Match { os?: OsPerson; method: string; flags: string[] }
 
 /**
  * 1. By the Open States person id our id map holds for this person (seat-matched by the weekly member-ids job). The
- *    record's surname must agree with ours (surnameAgrees; a hyphen counts as a space); if it does not, or the map holds two ids for one person, the id is
+ *    record's surname must agree with ours (surnameAgrees; a hyphen counts as a space), or ours must be one whole part of
+ *    its compound family name while the record sits in our seat (flagged `surname-part-of-compound`); if neither, or the map holds two ids for one person, the id is
  *    refused and NO fallback runs (a wrong id row is a defect to fix, not a reason to guess by name). An id the people
  *    data does not hold falls back to rules 2 and 3, flagged `openstates-id-not-in-people`. An id match whose person holds no open role in our seat is
  *    kept and flagged `id-seat-differs`.
@@ -88,9 +99,12 @@ export function matchPerson(e: Entry, people: OsPerson[], osIds: string[], chamb
   if (ids.length === 1) {
     const os = people.find((p) => p.id === ids[0]);
     if (!os) flags.push('openstates-id-not-in-people');
-    else if (!surnameAgrees(e.full_name, os)) return { method: '', flags: [...flags, 'id-surname-disagrees'] };
     else {
       const inSeat = e.seats.some((s) => openRoles(os).some((r) => r.type === chamberTypes[s.chamber] && districtKey(r.district) === districtKey(s.district)));
+      if (!surnameAgrees(e.full_name, os)) {
+        if (!(inSeat && surnamePartOf(e.full_name, os))) return { method: '', flags: [...flags, 'id-surname-disagrees'] };
+        flags.push('surname-part-of-compound');
+      }
       if (e.seats.length && !inSeat) flags.push('id-seat-differs');
       return { os, method: 'openstates id (id map)', flags };
     }
