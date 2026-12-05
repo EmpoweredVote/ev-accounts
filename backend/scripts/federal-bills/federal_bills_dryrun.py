@@ -14,6 +14,14 @@ import collections, json, os, re, subprocess, sys
 import xml.etree.ElementTree as ET
 from multiprocessing import Pool
 
+# Bioguide ids from the id map only (ADR 0009 § 1, § 4): politicians.bioguide_id is a copy being retired, and a
+# `name` row is a lead, never a link. Copied in each script because `python3 -I` cannot import a sibling file;
+# memberIds.test.ts checks every copy against TRUSTED_BIOGUIDE_ROWS_SQL.
+TRUSTED_BIOGUIDE_SQL = (
+    "select politician_id, id_value as bioguide from essentials.legislative_politician_id_map "
+    "where id_type = 'bioguide' and match_method in ('seat', 'id_crosswalk', 'manual')"
+)
+
 def run_psql(cmd, **kw):
     """subprocess.run for psql that never prints the command (it holds the DB password)."""
     try:
@@ -128,9 +136,7 @@ def main(bulk, out):
 
     # --- read-only DB lookups ---
     bg = {}
-    for pid, g in psql("select id, bioguide_id from essentials.politicians where bioguide_id is not null and bioguide_id <> ''"):
-        bg.setdefault(g, set()).add(pid)
-    for pid, g in psql("select politician_id, id_value from essentials.legislative_politician_id_map where id_type='bioguide'"):
+    for pid, g in psql(TRUSTED_BIOGUIDE_SQL):
         bg.setdefault(g, set()).add(pid)
     existing = psql("select external_id, substring(url from '/bill/(\\d+)/'), url from essentials.legislative_bills "
                     "where jurisdiction='federal' and source='congress'")

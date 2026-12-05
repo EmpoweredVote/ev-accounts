@@ -23,6 +23,30 @@ export const MN_SENATE_MEM = 'mn-senate-mem';
 
 export const TRUSTED_MATCH_METHODS = ['seat', 'id_crosswalk', 'manual'] as const;
 
+/** Congress's bioguide id (bioguide.congress.gov). ADR 0009 § 1: the map, not politicians.bioguide_id, is the
+ * record; the column is a copy being retired (Task ID-2b). */
+export const BIOGUIDE = 'bioguide';
+
+const TRUSTED_SQL_LIST = TRUSTED_MATCH_METHODS.map((m) => `'${m}'`).join(', ');
+
+/**
+ * SQL rows `(politician_id uuid, bioguide text)`, one per trusted bioguide row in the map. Use it as a
+ * subquery or CTE body. A `name` row is a lead, never a link (ADR 0009 § 4), so it is left out.
+ */
+export const TRUSTED_BIOGUIDE_ROWS_SQL =
+  `SELECT politician_id, id_value AS bioguide FROM essentials.legislative_politician_id_map
+    WHERE id_type = '${BIOGUIDE}' AND match_method IN (${TRUSTED_SQL_LIST})`;
+
+/**
+ * SQL scalar: the trusted bioguide id of the politician whose uuid is `pidExpr` (for example `p.id`), or
+ * NULL. Drop-in for a read of `p.bioguide_id`. One person holds at most one bioguide id; the weekly id
+ * health check counts anyone holding two of one type, and `min()` keeps a query from failing if one appears.
+ */
+export function trustedBioguideSql(pidExpr: string): string {
+  return `(SELECT min(bm.id_value) FROM essentials.legislative_politician_id_map bm
+            WHERE bm.politician_id = ${pidExpr} AND bm.id_type = '${BIOGUIDE}' AND bm.match_method IN (${TRUSTED_SQL_LIST}))`;
+}
+
 /** politician_id → id_type → id values (trusted rows only). */
 export type MemberIdsByPolitician = Map<string, Record<string, string[]>>;
 

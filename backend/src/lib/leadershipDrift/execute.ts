@@ -8,12 +8,13 @@
 import type { PoolClient } from 'pg';
 import { personKey, type OurFullRow, type PersonRecord, type PlannedInsert, type ResolvedChange } from './plan.js';
 import { namesMatch, nameTokens } from './rules.js';
+import { TRUSTED_BIOGUIDE_ROWS_SQL, trustedBioguideSql } from '../memberIds.js';
 
 type Q = Pick<PoolClient, 'query'>;
 
 export const OUR_FULL_ROWS_SQL = `
   SELECT l.id, l.politician_id, l.chamber, l.title, l.role_kind, l.public_title, l.source, l.start_date,
-         p.bioguide_id AS bioguide, coalesce(p.full_name, '(no politician row)') AS full_name
+         ${trustedBioguideSql('p.id')} AS bioguide, coalesce(p.full_name, '(no politician row)') AS full_name
     FROM essentials.legislative_leadership_roles l
     LEFT JOIN essentials.politicians p ON p.id = l.politician_id
    WHERE l.is_current = true AND l.chamber IN ('house', 'senate')
@@ -51,8 +52,9 @@ export async function resolvePeople(client: Q, inserts: Array<Pick<PlannedInsert
   const bioguides = [...new Set(inserts.map((i) => i.holder.bioguide).filter((b): b is string => !!b))];
   if (bioguides.length) {
     const { rows } = await client.query(
-      `SELECT p.bioguide_id, p.id, p.full_name, ${SEATED(HOUSE)} AS seated_house, ${SEATED(SENATE)} AS seated_senate
-         FROM essentials.politicians p WHERE p.bioguide_id = ANY($1::text[])`,
+      `SELECT bm.bioguide AS bioguide_id, p.id, p.full_name, ${SEATED(HOUSE)} AS seated_house, ${SEATED(SENATE)} AS seated_senate
+         FROM (${TRUSTED_BIOGUIDE_ROWS_SQL}) bm JOIN essentials.politicians p ON p.id = bm.politician_id
+        WHERE bm.bioguide = ANY($1::text[])`,
       [bioguides],
     );
     for (const b of bioguides) out.set(`bio:${b}`, { by: 'bioguide', matches: [] });
@@ -67,7 +69,7 @@ export async function resolvePeople(client: Q, inserts: Array<Pick<PlannedInsert
     if (!wanted.length) continue;
     // The chamber's seated members (about 435 or 100 rows), matched by name here, not in SQL (no unaccent in prod).
     const { rows } = await client.query(
-      `SELECT DISTINCT ON (p.id) p.id, p.full_name, p.bioguide_id
+      `SELECT DISTINCT ON (p.id) p.id, p.full_name, ${trustedBioguideSql('p.id')} AS bioguide_id
          FROM essentials.office_current_holder och
          JOIN essentials.offices o ON o.id = och.office_id
          JOIN essentials.chambers c ON c.id = o.chamber_id

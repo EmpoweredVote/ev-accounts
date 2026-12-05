@@ -1,12 +1,13 @@
 import 'dotenv/config';
 import { pool } from '../src/lib/db.js';
+import { trustedBioguideSql } from '../src/lib/memberIds.js';
 
 async function main() {
   // Check all fec sources
   const sources = await pool.query(`
     SELECT
       p.full_name,
-      p.bioguide_id,
+      ${trustedBioguideSql('p.id')} AS bioguide_id,
       c.name AS chamber,
       o.representing_state,
       ps.source_system,

@@ -18,6 +18,14 @@ import collections, datetime, glob, os, re, subprocess, sys, time
 import xml.etree.ElementTree as ET
 from concurrent.futures import ThreadPoolExecutor
 
+# Bioguide ids from the id map only (ADR 0009 § 1, § 4): politicians.bioguide_id is a copy being retired, and a
+# `name` row is a lead, never a link. Copied in each script because `python3 -I` cannot import a sibling file;
+# memberIds.test.ts checks every copy against TRUSTED_BIOGUIDE_ROWS_SQL.
+TRUSTED_BIOGUIDE_SQL = (
+    "select politician_id, id_value as bioguide from essentials.legislative_politician_id_map "
+    "where id_type = 'bioguide' and match_method in ('seat', 'id_crosswalk', 'manual')"
+)
+
 YEARS = range(2003, 2017)
 LEGIS = {'H R': 'HR', 'H RES': 'HRES', 'H J RES': 'HJRES', 'H CON RES': 'HCONRES',
          'S': 'S', 'S RES': 'SRES', 'S J RES': 'SJRES', 'S CON RES': 'SCONRES'}
@@ -115,9 +123,7 @@ def main():
         for year, got in ex.map(fetch_year, [(out, y) for y in YEARS]):
             print(f'{year}: {got} roll calls', flush=True)
     bg = collections.defaultdict(set)
-    for pid, g in psql("select id, bioguide_id from essentials.politicians where bioguide_id is not null and bioguide_id <> ''"):
-        bg[g].add(pid)
-    for pid, g in psql("select politician_id, id_value from essentials.legislative_politician_id_map where id_type='bioguide'"):
+    for pid, g in psql(TRUSTED_BIOGUIDE_SQL):
         bg[g].add(pid)
     have = {r[0] for r in psql("select distinct politician_id from essentials.legislative_votes where source='house-clerk'")}
     bg = {g: p for g, p in bg.items() if not (len(p) == 1 and next(iter(p)) in have)}
