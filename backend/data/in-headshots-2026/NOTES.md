@@ -297,3 +297,55 @@ page. Neither city publishes a photo policy and neither grants anything.
    their counties' own directories are the source that does not exist yet.
 4. The judicial tier (27) has never been swept; Indiana courts publish judge portraits.
 5. **County banners** — the second MadVoters deliverable, untouched.
+
+---
+
+# `CC_0597`, applied 2026-12-04: Juergen Voss (Warsaw) recropped
+
+The operator read the published crop as sitting too low in the frame. It did, and the amount is
+measurable. `ruler.mjs` (new, in this directory) draws a labelled 10% rule over named crops so one
+tile can be read against production without rebuilding a sheet:
+
+| crop | top of hair | eye line | chin | head height |
+| --- | --- | --- | --- | --- |
+| Voss as published | 20% | 48% | 78% | 58% |
+| Voss recropped | 15% | 43% | 73% | 58% |
+| Downing (live) | 10% | 33% | 57% | 46% |
+| Reynolds (live) | 8% | 32% | 55% | 46% |
+
+The recrop lifts the head 5 points and brings the headroom inside the band the live portraits sit
+in (11.7–15.9%). His shoulders appear instead of being cut at the tie knot.
+
+⚠ **His head still fills 58% of the frame against 46%, and that gap cannot be closed.** Warsaw's
+file is 1151×1535; a 4:5 crop at full width is 1151×1439, so the crop **already uses every pixel of
+width** and there is nothing beside him to zoom out into. The only correction available is sliding
+the window down, and the limit is `1535 − 1439 = 96` px. The recrop uses all 96. Anything further
+would mean inventing background the photographer never took.
+
+## 🔴 A REPLACEMENT NEEDS A NEW OBJECT NAME, NOT NEW BYTES
+
+Every object in `politician_photos` is stored with `Cache-Control: max-age=31536000`. Overwriting in
+place keeps the URL and lets the CDN serve the **old** picture for up to a year — which reads as
+"the fix did not work" and cannot be told apart from one that truly did not. `upload.mjs` already
+refuses an upsert for the neighbouring reason (it would silently replace a reviewed picture), so
+`upload-one.mjs` (new) uploads one crop under a name you choose and byte-verifies the public copy.
+The repoint is then a migration over the two places a face is read from.
+
+⚠ **The old object is left in storage.** A revert is `CC_0597`'s two UPDATEs with the URLs swapped,
+and the picture they name is still there to be served.
+
+## Controls
+
+Nine tampers, nine distinct gates, each asserted present before the run and each required to fail on
+its **own** gate by name (`tamper-cc0597.mjs`): P1 name, P1 custom-url, P1 origin, P2 licence, P3
+(empty the bystander pin, which would let V3 pass vacuously), V1 (drop the scalar UPDATE), V2 (drop
+the image-row UPDATE), V2 count (add a second image row instead of moving the one that exists), V3
+(move a bystander inside the transaction). 9 of 9 fired where they should, first run.
+
+## Verified live
+
+`essentials.empowered.vote/politician/ad06d2f7-…` renders
+`<img alt="Juergen Voss portrait">` serving `…-headshot-v2.jpg` at 600×750, loaded.
+Screenshot: `live-voss-recrop-2026-12-04.png`.
+⚠ The Warsaw address page does not show him — he holds District 1 and 102 S Buffalo St is not in it.
+Three Warsaw councillors still show initials there (Dobbins, Frush, Wilhite): batch 1 bound 4 of 7.
