@@ -1,0 +1,52 @@
+{
+ "proposal": "/private/tmp/claude-501/s/001845747919/scratchpad/sweep/MD-compound.json",
+ "source": "who sits: the Maryland General Assembly member lists (mgaleg.maryland.gov/mgawebsite/Members/Index/house and /senate, the 2023-2027 term); service: each member's page (mgaleg.maryland.gov/mgawebsite/Members/Details/<code>, the \"Tenure\" paragraph, prose read sentence by sentence)",
+ "checked": 1,
+ "tally": {
+  "person ON-ROSTER": 1,
+  "span OK": 2
+ },
+ "notes": [
+  "MD Heather Bagnall: no chamber in 'Representing District 33C since January 11, 2023.'; read as lower (the sentence before)"
+ ],
+ "people": {
+  "41749b94-11b8-4047-8421-95db0900d4b2": {
+   "full_name": "Heather Bagnall",
+   "seat": "lower-33C",
+   "page": "https://mgaleg.maryland.gov/mgawebsite/Members/Details/bagnall01",
+   "page_name": "Heather Bagnall",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "First elected to the Maryland House of Delegates in 2018. Member of the House since January 9, 2019, representing District 33. Representing District 33C since January 11, 2023.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "33C",
+     "service_start": "2023-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "33",
+     "service_start": "2019-01-09",
+     "start_precision": "day",
+     "service_end": "2023-01-10",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  }
+ }
+}
