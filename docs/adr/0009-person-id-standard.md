@@ -88,7 +88,25 @@ government has one primary id, and only links made by seat or by a trusted id ma
 - **FEC candidate ids are not person ids in this sense.** One person can run under several FEC ids (a
   House run, then a Senate run). They stay in `transparent_motivations.fec_candidate_ids` (`CA_0390`),
   which has its own review status (`needs_review` ids count for nothing). This decision does not move them.
-- `politicians.external_id` is outside this decision until Task ID-7 says what it holds.
+- **`politicians.external_id` is a legacy row key, not a person id, and stays out of the map**
+  (Task ID-7, measured 2026-12-05). The retired Go server's GORM model created it
+  (`Politician.ExternalID int gorm:"uniqueIndex"`); no migration here adds it. Of 10,951 set values:
+  - **10,457 negative** values are keys our seeding migrations mint by hand, one block per batch
+    (`-(state FIPS ‖ seq)`, `-(place GEOID ‖ seq)` and similar), used as the `ON CONFLICT` key. § 5
+    keeps made-up ids out of the map.
+  - **493 positive** values are retired vendor keys for a person **in one office**: BallotReady's
+    office-holder `databaseId` (`source = 'ballotready'`, 362) and Cicero's `OfficialID`
+    (`source = 'cicero'`, 105), plus 26 rows in the same ranges whose `source` was relabelled. Neither
+    vendor is a primary id at any level, and with both feeds retired no link can be re-checked by
+    seat or crosswalk, so they are not copied into the map.
+  - **One row holds `0`**, which the Go server used for "none".
+
+  The values are unique (three identical unique indexes). The public API still returns the column and
+  the partner CSV export ships it flagged `external_id_is_synthetic`; no vote, bill or research reader
+  joins on it. `chambers.external_id` and `districts.external_id` have the same history (positive =
+  BallotReady position id or Cicero chamber/district key). A column comment saying so is proposed in
+  the ID-7 note (`.planning/research/bill-history/politicians-external-id.md`, local planning folder);
+  it is not applied.
 
 ### 3. Secondary ids are linked through the primary id
 
