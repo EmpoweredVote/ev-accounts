@@ -37,7 +37,9 @@
 --   township board map under X0001 would replace the Indianapolis City-County Council (X0062, rank 2) as the member's
 --   council at every Center and Warren address. So the polygons get their own code, X-IN-TWPB, and this file re-creates the
 --   function with ONE added CASE arm: X-IN-TWPB ranks 3, where the G4040 township rows ranked. Nothing else in the body
---   changes (the pre-check refuses unless prosrc still hashes to the body this file was written from, md5 03a9f4190f7a…).
+--   changes (the pre-check refuses unless prosrc still hashes to the body this file was written from, md5 eb87d9e29466…:
+--   the CA_0500 body, which already leaves X-CA-SPD and X0024 out of the council slot; that pre-check caught CA_0500
+--   landing while this file was in dry-run, and the file was regenerated from the new body).
 --   Other readers, checked 2026-12-05: address search (districtQueries GEOFENCE_DISTRICT_JOIN) and race lookup
 --   (geoIdGuard) admit any other X layer for LOCAL through their X catch-all, so no code change or deploy is needed;
 --   readrankService frames race rows only, and these offices have none (a future board race would frame by city).
@@ -54,7 +56,7 @@
 --   UPDATE essentials.districts d SET geo_id = o.geo_id, mtfcc = o.mtfcc
 --     FROM json_populate_record(NULL::essentials.districts, '<one line below>') o WHERE d.id = o.id;
 --   DELETE FROM essentials.geofence_boundaries WHERE mtfcc = 'X-IN-TWPB';
---   and re-create the function without the X-IN-TWPB arm (the CA_0473 body).
+--   and re-create the function without the X-IN-TWPB arm (the CA_0500 body, applied 2026-12-05 minutes before this file).
 --   {"id":"1e2ab196-f845-4ee4-aa69-69130af3c9b1","external_id":279971,"ocd_id":"ocd-division/country:us/state:in/county:marion/place:center","label":"District 1","district_type":"LOCAL","district_id":"1","subtype":"District","state":"IN","city":"","num_officials":0,"valid_from":"","valid_to":"","last_update_date":"","mtfcc":"G4040","geo_id":"1809711512","is_judicial":false,"has_unknown_boundaries":true,"retention":false,"tiger_geoid":null,"government_id":null,"population":null,"population_source_year":null,"official_web_url":null,"census_unit_id":null,"representation_basis":"residency"}
 --   {"id":"174767a1-484b-4bd3-aa4f-25b6d61294d1","external_id":279972,"ocd_id":"ocd-division/country:us/state:in/county:marion/place:center","label":"District 2","district_type":"LOCAL","district_id":"2","subtype":"District","state":"IN","city":"","num_officials":0,"valid_from":"","valid_to":"","last_update_date":"","mtfcc":"G4040","geo_id":"1809711512","is_judicial":false,"has_unknown_boundaries":true,"retention":false,"tiger_geoid":null,"government_id":null,"population":null,"population_source_year":null,"official_web_url":null,"census_unit_id":null,"representation_basis":"residency"}
 --   {"id":"c8ff374d-0a64-42a4-adfb-527e7d11743a","external_id":279973,"ocd_id":"ocd-division/country:us/state:in/county:marion/place:center","label":"District 3","district_type":"LOCAL","district_id":"3","subtype":"District","state":"IN","city":"","num_officials":0,"valid_from":"","valid_to":"","last_update_date":"","mtfcc":"G4040","geo_id":"1809711512","is_judicial":false,"has_unknown_boundaries":true,"retention":false,"tiger_geoid":null,"government_id":null,"population":null,"population_source_year":null,"official_web_url":null,"census_unit_id":null,"representation_basis":"residency"}
@@ -138,7 +140,7 @@ SELECT md5(prosrc) h, proowner, proacl::text acl, prosecdef, proconfig::text cfg
 DO $$
 DECLARE n_ok int; n_new int; labels_c text[]; labels_w text[];
 BEGIN
-  IF (SELECT h FROM _ca0509_fn) IS DISTINCT FROM '03a9f4190f7a131b8e080ba9d262dd8a' THEN
+  IF (SELECT h FROM _ca0509_fn) IS DISTINCT FROM 'eb87d9e29466e2ae2f256cc813412d30' THEN
     RAISE EXCEPTION 'CA_0509: resolver body changed since this file was written (md5 %); re-read it', (SELECT h FROM _ca0509_fn);
   END IF;
   SELECT array_agg(label ORDER BY label) INTO labels_c FROM essentials.districts WHERE geo_id = '1809711512' AND district_type = 'LOCAL';
@@ -226,6 +228,9 @@ BEGIN
         gb.mtfcc LIKE 'X%'
         OR gb.mtfcc IN ('G4040', 'G4110', 'G4120')
       )
+      -- CA_0500: a special district (water, health, parks, community services) is a local body, never a city council.
+      -- Its layer carries LOCAL rows so that address search lists its board; it must not fill the council slot.
+      AND gb.mtfcc NOT IN ('X-CA-SPD', 'X0024')
     -- CA_0473: rank by what the body is, not only by which layer drew it. A ward map wins; then the city's own
     -- council; then a consolidated city-county council map (X0062, Indianapolis), which covers cities inside the
     -- county that keep their own council (Lawrence, Beech Grove); then township and CDP boards.
