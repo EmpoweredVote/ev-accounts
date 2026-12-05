@@ -3,6 +3,7 @@
  *
  *   npx tsx scripts/bill-history/openstates-import.ts --state WA --extract <dir> \
  *     [--sessions 2017-2018,2019-2020 | before-legiscan] [--dry-run] [--json <out.json>] [--crosscheck <dir>]
+ *     [--include-held] [--emit <dir>]
  *
  *   --extract     one state's extract of the monthly dump (scripts/stage5/openstates/extract.py writes
  *                 <work dir>/extracts/<YYYY-MM>/<st>/). Open States' own ids are read from it.
@@ -11,6 +12,9 @@
  *   --dry-run     the default. Prints, per session, what the load WOULD write. Writes nothing.
  *   --apply       refused in this task. Task 3.3 adds the writes.
  *   --json        also write the per-session counts and the unmatched people to a file.
+ *   --include-held  plan a session the crosswalk gives to LegiScan instead of skipping it. Dry run only: for the
+ *                 overlap check (Task 3.2, scripts/bill-history/overlap-check.ts), which compares it with our LegiScan rows.
+ *   --emit        write each planned session's rows to <dir>/<identifier>.bills.jsonl and .votes.jsonl (one row per line).
  *   --crosscheck  a datasets-openstates folder (convert.py output): print its bill and roll-call counts
  *                 beside ours. Its numbers are made up and are never written (ADR 0009 § 5); counts only.
  *
@@ -38,12 +42,15 @@ if (argv.includes('--apply')) {
   process.exit(2);
 }
 
+const includeHeld = argv.includes('--include-held');
+const emitDir = arg('--emit');
+
 const sessions = sessionsArg === 'before-legiscan' ? 'before-legiscan' as const : sessionsArg.split(',').map((s) => s.trim()).filter(Boolean);
 const query = async (sql: string, params: unknown[]) => pool.query(sql, params);
 
 let plans: SessionPlan[];
 try {
-  plans = await planOpenStatesImport({ state, extractDir: path.resolve(extract), sessions, crosswalk: loadCrosswalk(), query });
+  plans = await planOpenStatesImport({ state, extractDir: path.resolve(extract), sessions, crosswalk: loadCrosswalk(), query, includeHeld });
 } finally {
   await pool.end();
 }
@@ -81,6 +88,16 @@ for (const p of plans) {
   if (x) console.log(`  cross-check, convert.py folder: bills ${n(x.bills ?? 0)} · roll calls ${n(x.rollcalls ?? 0)} · member votes ${n(x.member_votes ?? 0)} (every voter, held or not)`);
   const top = p.unmatched.slice(0, 5).map((u) => `${u.name} (${u.reason}, ${u.votes} votes)`).join('; ');
   if (top) console.log(`  most-skipped unmatched: ${top}`);
+}
+
+if (emitDir) {
+  fs.mkdirSync(emitDir, { recursive: true });
+  for (const p of plans.filter((x) => x.status === 'load')) {
+    const base = path.join(emitDir, p.identifier);
+    fs.writeFileSync(`${base}.bills.jsonl`, p.bills.map((b) => JSON.stringify(b)).join('\n') + '\n');
+    fs.writeFileSync(`${base}.votes.jsonl`, p.votes.map((v) => JSON.stringify(v)).join('\n') + '\n');
+    console.log(`\nemitted ${base}.bills.jsonl (${n(p.bills.length)}) and .votes.jsonl (${n(p.votes.length)})`);
+  }
 }
 
 const jsonOut = arg('--json');

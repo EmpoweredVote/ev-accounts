@@ -36,7 +36,9 @@ export const TABLES = {
   billaction: ['bill_id', 'date', 'classification'],
   billsource: ['bill_id', 'url'],
   billsponsorship: ['bill_id', 'name', 'entity_type', 'primary', 'person_id'],
-  voteevent: ['id', 'motion_text', 'start_date', 'result', 'bill_id', 'legislative_session_id'],
+  voteevent: ['id', 'motion_text', 'start_date', 'result', 'bill_id', 'legislative_session_id', 'organization_id'],
+  /** Chambers only: a roll call's organization_id names its chamber (lower | upper). */
+  organization: ['id', 'classification'],
   votecount: ['vote_event_id', 'option', 'value'],
   personvote: ['vote_event_id', 'option', 'voter_name', 'voter_id'],
 } as const;
@@ -65,6 +67,10 @@ export interface BillPlan {
 export interface VotePlan {
   politicianId: string;
   billExternalId: string;
+  /** The bill's number as the dump prints it (e.g. `HB 1001`). Not stored; for the overlap check (Task 3.2). */
+  billNumber: string;
+  /** The roll call's chamber from its organization (`lower` | `upper`), or null. Not stored; for the overlap check. */
+  chamber: string | null;
   externalVoteId: string;
   voteQuestion: string;
   position: string;
@@ -139,6 +145,11 @@ export interface PlanOptions {
   sessions: string[] | 'before-legiscan';
   crosswalk: CrosswalkRow[];
   query: Query;
+  /**
+   * Plan a session the crosswalk gives to LegiScan instead of skipping it. For the overlap check only
+   * (Task 3.2): the plan is compared with the LegiScan rows we hold, never written.
+   */
+  includeHeld?: boolean;
 }
 
 const emptyCounts = (): SessionCounts => ({
@@ -214,11 +225,11 @@ export async function planOpenStatesImport(opts: PlanOptions): Promise<SessionPl
         `${dumpClass} ${ds.start_date}..${ds.end_date}. Fix the crosswalk row.`,
       );
     }
-    if (cw.heldBy === 'legiscan') {
+    if (cw.heldBy === 'legiscan' && !opts.includeHeld) {
       plans.push({ identifier, status: 'skip_held', reason: cw.note, bills: [], votes: [], counts: emptyCounts(), unmatched: [] });
       continue;
     }
-    if (cw.legiscanSessionId !== null && legiscanHeld.has(String(cw.legiscanSessionId))) {
+    if (cw.heldBy === 'openstates' && cw.legiscanSessionId !== null && legiscanHeld.has(String(cw.legiscanSessionId))) {
       throw new Error(
         `${state} ${identifier}: the crosswalk gives it to Open States, but the database still holds LegiScan session ` +
         `${cw.legiscanSessionId}. The swap migration (delete the LegiScan rows) comes first (ADR 0010 § 3).`,
@@ -285,7 +296,9 @@ export async function planOpenStatesImport(opts: PlanOptions): Promise<SessionPl
   }
 
   // --- Roll calls of the sessions to load.
-  interface EventWork { plan: SessionPlan; billId: string; motion: string; date: string | null; result: string; yes: number; no: number }
+  interface EventWork { plan: SessionPlan; billId: string; motion: string; date: string | null; result: string; chamber: string | null; yes: number; no: number }
+  const chambers = new Map<string, string>();
+  for await (const r of rows('organization')) if (r.classification === 'lower' || r.classification === 'upper') chambers.set(r.id!, r.classification);
   const events = new Map<string, EventWork>();
   for await (const r of rows('voteevent')) {
     const plan = loadBySessionUuid.get(r.legislative_session_id!);
@@ -293,7 +306,7 @@ export async function planOpenStatesImport(opts: PlanOptions): Promise<SessionPl
     const b = r.bill_id ? bills.get(r.bill_id) : undefined;
     if (!r.bill_id) { plan.counts.rollCallsNoBill++; continue; }
     if (!b || b.plan !== plan) { plan.counts.rollCallsOtherSession++; continue; }
-    events.set(r.id!, { plan, billId: r.bill_id, motion: r.motion_text || 'Vote', date: day(r.start_date), result: resultLabel(r.result), yes: 0, no: 0 });
+    events.set(r.id!, { plan, billId: r.bill_id, motion: r.motion_text || 'Vote', date: day(r.start_date), result: resultLabel(r.result), chamber: (r.organization_id && chambers.get(r.organization_id)) || null, yes: 0, no: 0 });
   }
   for await (const r of rows('votecount')) {
     const e = events.get(r.vote_event_id!);
@@ -378,7 +391,7 @@ export async function planOpenStatesImport(opts: PlanOptions): Promise<SessionPl
     seen.add(key);
     eventsWithRows.add(v.eventId);
     e.plan.votes.push({
-      politicianId: r.pid, billExternalId: e.billId, externalVoteId: v.eventId, voteQuestion: e.motion,
+      politicianId: r.pid, billExternalId: e.billId, billNumber: bills.get(e.billId)!.bill.number, chamber: e.chamber, externalVoteId: v.eventId, voteQuestion: e.motion,
       position: normalizeVoteCast(v.option), voteDate: e.date, result: e.result, yeaCount: e.yes, nayCount: e.no,
     });
     e.plan.counts.memberVotes++;

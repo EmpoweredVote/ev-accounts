@@ -107,9 +107,19 @@ describe('planOpenStatesImport (ADR 0010)', () => {
   it('builds member vote rows with the roll call tally', async () => {
     const votes = only(await plan(['2019-2020']), '2019-2020').votes;
     expect(votes).toEqual([
-      { politicianId: 'pol-A', billExternalId: 'ocd-bill/b1', externalVoteId: 'ocd-vote/v1', voteQuestion: '3rd Reading & Final Passage', position: 'yea', voteDate: '2019-03-01', result: 'passed', yeaCount: 3, nayCount: 1 },
-      { politicianId: 'pol-B', billExternalId: 'ocd-bill/b1', externalVoteId: 'ocd-vote/v1', voteQuestion: '3rd Reading & Final Passage', position: 'nay', voteDate: '2019-03-01', result: 'passed', yeaCount: 3, nayCount: 1 },
+      { politicianId: 'pol-A', billExternalId: 'ocd-bill/b1', billNumber: 'HB 1001', chamber: 'lower', externalVoteId: 'ocd-vote/v1', voteQuestion: '3rd Reading & Final Passage', position: 'yea', voteDate: '2019-03-01', result: 'passed', yeaCount: 3, nayCount: 1 },
+      { politicianId: 'pol-B', billExternalId: 'ocd-bill/b1', billNumber: 'HB 1001', chamber: 'lower', externalVoteId: 'ocd-vote/v1', voteQuestion: '3rd Reading & Final Passage', position: 'nay', voteDate: '2019-03-01', result: 'passed', yeaCount: 3, nayCount: 1 },
     ]);
+  });
+
+  it('includeHeld plans a LegiScan-held session for the overlap check instead of skipping it (Task 3.2)', async () => {
+    const plans = await planOpenStatesImport({
+      state: 'WA', extractDir: FIXTURE, sessions: ['2023-2024'], crosswalk: parseCrosswalk(CROSSWALK), query: fakeQuery().query, includeHeld: true,
+    });
+    const held = only(plans, '2023-2024');
+    expect(held.status).toBe('load');
+    expect(held.counts.rollCalls).toBe(1);
+    expect(held.votes.every((v) => v.chamber === 'lower' && v.billNumber.length > 0)).toBe(true);
   });
 
   it('never matches by name: a vote printed "Alpha" with no person id is not given to Alpha', async () => {
