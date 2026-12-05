@@ -51,6 +51,18 @@ How step 7 tells them apart: `legiscan-rollcalls.ts` marks a hit `openstates: tr
 `legiscan-evidence-lines.ts` reads the line from that page with the verifier's own fetch; `legiscan_merge.py`
 cross-checks the line's vote against the finding, as for a LegiScan line.
 
+## A voter Open States could not name
+
+A roll call can print a voter Open States did not tie to a person ("Emerson Levy" for the dump's "Em Levy", Maine's
+"Bridgeo, W.R."). `convert.py` keeps such a voter as a name-only record with a made-up id, and since task ID-5
+`link_check.py` never links it: `idmap.tsv` holds only ids the member-id map trusts. The link check lists it in
+`idmap-leads-<xx>.tsv` with its fix: the record's `override_key` (`<ST>:<session>:<chamber>:<printed name>`, written by
+`convert.py` from 2026-12-05; re-run it for older folders) and the member's Open States id. Check the name against the
+legislature's own roll call, add the pair to `name_overrides.json` with a `_<ST>_<why>` note, and re-run `convert.py`
+for the state. The votes then sit under the member's own Open States person, which the map already links by seat.
+Measured 2026-12-05 over 14 pilot states: 107 such records, about 4,500 of 7.3 million member votes (most: Ohio 1.3%,
+South Dakota 1.2%).
+
 ## A session whose roll calls the dump does not hold
 
 A dump can hold a session's bills and none of its roll calls. Utah's 2025 General Session is one: 959 bills and 0

@@ -46,6 +46,10 @@ government has one primary id, and only links made by seat or by a trusted id ma
 - **A copy of an id anywhere else is derived from the map and never edited by hand.** Today that means
   `politicians.bioguide_id` and the Stage 5 `idmap.tsv` files. Where the copy and the map disagree, the
   map is right and the copy is rebuilt. Task ID-5 builds `idmap.tsv` from the map only.
+  - ✅ Done 2026-12-05 (ID-5): `link_check.py --from-db --write` writes it from trusted rows and fails a line the map
+    does not hold. Name matches go to a leads file. A voter Open States could not name is recovered upstream, with a
+    checked entry in `convert.py`'s `name_overrides.json`, so its votes come back under an Open States id the map
+    already trusts. The map holds no name labels.
 - **One id names one person.** `CA_0401` (2026-11-19) made this a rule: the unique index
   `uq_leg_id_map_type_value` on `(id_type, id_value)`. A person may still hold many ids (an Open States id,
   a bioguide id, a LegiScan id …); the rule is per id, not per person.
