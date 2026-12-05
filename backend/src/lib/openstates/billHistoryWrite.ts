@@ -10,9 +10,13 @@
  *     returns nothing, and the writer then throws, so the transaction rolls back. It never overwrites a
  *     LegiScan row.
  *   - Writes go in batches (BILL_BATCH, VOTE_BATCH). One statement carries at most 65,535 values.
- *   - Nothing is added to essentials.bill_topic_queue: whether old bills get topic tags is Task 1.4's decision.
+ *   - Every bill written goes on essentials.bill_topic_queue (reason 'openstates-backfill'), in the same
+ *     transaction, and its subjects are stored in essentials.bill_source_subjects with source 'openstates'
+ *     (CA_0501). Task 1.4 (decision by Chris Andrews, 2026-12-05): every old bill gets subject tags. The
+ *     record-topics job skips a re-queued bill whose inputs are unchanged, so a re-run costs no model call.
  */
 import type { SessionPlan } from './billHistory.js';
+import { queueBills, syncSourceSubjects, type SourceSubjectRow } from '../recordTopics/sourceSubjects.js';
 
 type Query = (sql: string, params: unknown[]) => Promise<{ rows: Record<string, unknown>[]; rowCount?: number | null }>;
 
@@ -26,6 +30,42 @@ export interface WriteResult {
   sponsors: number;
   cosponsorsInserted: number;
   votes: number;
+  /** Subject rows inserted and removed (an unchanged re-run inserts and removes none). */
+  subjectsAdded: number;
+  subjectsRemoved: number;
+  /** Bills newly put on the topic queue (a bill already queued keeps its place and is not counted). */
+  queued: number;
+}
+
+/** The reason every Open States bill goes on the topic queue with (task 1.4). */
+export const QUEUE_REASON = 'openstates-backfill';
+
+/**
+ * Store the plan's subjects for its bills (source 'openstates' only) and put every bill on the topic queue.
+ * `billIds` maps each bill's Open States id to its row id; every plan bill must be in it. Batched by BILL_BATCH.
+ * Also used alone (openstates-import.ts --subjects-only) for sessions loaded before task 1.4.
+ */
+export async function writeSubjectsAndQueue(
+  query: Query, plan: SessionPlan, billIds: Map<string, string>,
+): Promise<{ subjectsAdded: number; subjectsRemoved: number; queued: number }> {
+  const db = { query: (text: string, params?: unknown[]) => query(text, params ?? []) };
+  let subjectsAdded = 0, subjectsRemoved = 0, queued = 0;
+  for (let i = 0; i < plan.bills.length; i += BILL_BATCH) {
+    const part = plan.bills.slice(i, i + BILL_BATCH);
+    const ids: string[] = [];
+    const rows: SourceSubjectRow[] = [];
+    for (const b of part) {
+      const id = billIds.get(b.externalId);
+      if (!id) throw new Error(`${plan.identifier}: bill ${b.externalId} has no row id; nothing written`);
+      ids.push(id);
+      for (const subject of b.subjects) rows.push({ billId: id, source: 'openstates', subject });
+    }
+    const sync = await syncSourceSubjects(db, ids, ['openstates'], rows);
+    subjectsAdded += sync.added;
+    subjectsRemoved += sync.removed;
+    queued += sync.queued + await queueBills(db, ids, QUEUE_REASON);
+  }
+  return { subjectsAdded, subjectsRemoved, queued };
 }
 
 const ph = (row: number, casts: string[]) => `(${casts.map((c, k) => `$${row * casts.length + k + 1}::${c}`).join(', ')})`;
@@ -122,5 +162,8 @@ export async function writeSessionPlan(query: Query, plan: SessionPlan): Promise
     votes += part.length;
   }
 
-  return { sessionId, bills: billIds.size, sponsors: plan.bills.filter((b) => b.sponsorId).length, cosponsorsInserted, votes };
+  // --- Subjects and the topic queue (task 1.4).
+  const sq = await writeSubjectsAndQueue(query, plan, billIds);
+
+  return { sessionId, bills: billIds.size, sponsors: plan.bills.filter((b) => b.sponsorId).length, cosponsorsInserted, votes, ...sq };
 }

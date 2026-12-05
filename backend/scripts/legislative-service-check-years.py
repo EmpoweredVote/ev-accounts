@@ -34,8 +34,22 @@ ranges of years served in each chamber.
       Joined by name (no person key); namesakes read by hand are in MI_NAMESAKE.
   MN  the Legislative Reference Library: "Current Legislators" (who sits) and each member's record, one block per
       Legislative Session with body, district and term of office (sessions after the current year skipped).
+  FL  the Legislature's per-term lists from 1998-2000: House rosters with service dates (joined by House MemberId) and
+      Senate lists (joined by Senate person id, with Elected/Resigned notes); the other chamber from each member's own
+      "Legislative Service" lines. Terms begin and end on general-election day: ranges END on Nov 1 (hi below).
+  GA  legis.ga.gov member lists per regular session from 2001-2002, joined by member id. The lists are rendered by
+      JavaScript from a token-gated service, so they are BROWSER-CAPTURED into cache/ga-list-*.json (and member pages
+      into cache/ga-member-*.json); the reader stops if one is missing. Before 2001: "Sworn In" date or biography PDF.
+  NC  who sits: the ncleg.gov member lists for the 2025-2026 session (cards marked Resigned/Deceased skipped); service:
+      the Principal Clerks' per-session lists on the NCGA document site (Senate "Seniority", House "Members Terms"), one
+      per session from 2001: a member named in session Y's list sat in that chamber in Y, Y+1. Starts before 2001 unchecked.
   TX  who sits: house.texas.gov/members and senate.texas.gov/members.php; service: the Legislative Reference Library's
       member search for the current Legislature (n convenes in 2n+1847), every stint per chamber.
+  VA  who sits: house.vga.virginia.gov/members (2026 House) and the Senate of Virginia directory; House years: the House
+      Clerk's history database DOME (history.house.virginia.gov, "service by session"); Senate years: each senator's
+      biography "Member of the Senate: ..." clause; a senator's House years from DOME by name, else the biography.
+  WI  docs.legis.wisconsin.gov: the 2025 member lists (who sits) and the Legislator Histories (biennia per chamber, from
+      2013); before 2013, the Blue Book 2025-2026 biographies (Legislative Reference Bureau; election years, prose).
 
 A reader returns, per seat, one page dict, or a LIST of them for a multi-member district (one per member there now);
 the verdict code then takes the member whose name carries our surname.
@@ -50,9 +64,10 @@ Verdicts, per proposal span (the TN rules, in years):
 and per person: OFF-ROSTER (the page for our seat names someone else), and INCOMPLETE (the page's earliest service in a
 chamber starts before anything we hold for it; informational: we understate, never overstate).
 Bill-history task 2.2 (2026-12-05), after legislative-service-check-tn.py; batch 2 added MO, OH, PA, SC, TX;
-batch 3 added MD, ME, MI, MN (and MA).
+batch 3 added MD, ME, MI, MN (and MA);
+batch 4 added FL, GA, NC, VA, WI.
 
-usage: python3 scripts/legislative-service-check-years.py <KY|MA|MD|ME|MI|MN|MO|MS|OH|PA|SC|TX|UT> <proposal.json> <cache dir> <out check.json>"""
+usage: python3 scripts/legislative-service-check-years.py <FL|GA|KY|MA|MD|ME|MI|MN|MO|MS|NC|OH|PA|SC|TX|UT|VA|WI> <proposal.json> <cache dir> <out check.json>"""
 import datetime, urllib.parse, html, json, os, re, subprocess, sys, time
 st, proposal, cache, outp = sys.argv[1].upper(), sys.argv[2], sys.argv[3], sys.argv[4]
 os.makedirs(cache, exist_ok=True)
@@ -1217,6 +1232,774 @@ def pages_ma(prop):
                              'url': f'https://malegislature.gov/Legislators/Profile/{urllib.parse.quote(code)} ; api/GeneralCourts/{{{FIRST_MA}..{cur_g}}}/LegislativeMembers', 'raw': raw}
     return pages
 
+GA_SESSIONS = {1: 2001, 11: 2003, 14: 2005, 18: 2007, 20: 2009, 21: 2011, 23: 2013, 24: 2015, 25: 2017, 27: 2019, 1029: 2021,
+               1031: 2023, 1033: 2025}  # legis.ga.gov regular-session ids -> first year (the session list's own labels)
+def pages_ga(prop):
+    # legis.ga.gov (Georgia General Assembly). The member lists are rendered by JavaScript from a token-gated data
+    # service, so they were captured from a browser on 2026-12-05: one file per chamber and regular session,
+    # cache/ga-list-<house|senate>-<session id>.json = {url, session (the page's own session label), session_id, rows:
+    # [{href '/members/<chamber>/<member id>?session=N', cells ['', name, party, district, city]}]}. A member who left
+    # during a session is listed with "(Until MM/DD/YYYY)"; the member id is one person across sessions and chambers.
+    # Who sits now: the 2025-2026 list (the current session; the 2027-2028 members-elect are not listed until January),
+    # rows without "(Until ...)", cross-checked with the 2026 Special Session list (id 1034).
+    # Service: a member listed in session Y has years [Y, Y+1] in that chamber (capped at NOW). A member who joined in
+    # the second year of a session (special election) therefore reads from Y: the lower bound is a session, not a date.
+    # Before 2001 (the first list held): for a member already in the 2001-2002 list, the member page's "Sworn In" date
+    # (cache/ga-member-<id>.json, browser-captured) when the page's session menu shows one chamber only, else the
+    # biography PDF (legis.ga.gov/api/document/docs/default-source/bios/..., prose: "elected to the Senate ... in 1992").
+    lists = {}
+    for c in ('house', 'senate'):
+        for sid in list(GA_SESSIONS) + [1034]:
+            f = f'{cache}/ga-list-{c}-{sid}.json'
+            if not os.path.exists(f): sys.exit(f'GA: {f} missing - capture it from https://www.legis.ga.gov/members/{c}?session={sid}; refusing to judge')
+            d = json.load(open(f))
+            lab = d.get('session') or ''
+            want = 'Special Session' if sid == 1034 else f'{GA_SESSIONS[sid]}-{GA_SESSIONS[sid] + 1} Regular Session'
+            if str(d.get('session_id')) != str(sid) or want not in lab: sys.exit(f'GA {f}: page shows session {d.get("session_id")} {lab!r}, not {want}; refusing to judge')
+            n = len(d['rows'])
+            if n < (180 if c == 'house' else 55): sys.exit(f'GA {f}: {n} rows - not a full chamber; refusing to judge')
+            rows = []
+            for r in d['rows']:
+                m = re.fullmatch(rf'/members/{c}/(\d+)\?session={sid}', r['href'])
+                if not m or len(r['cells']) < 4 or not re.fullmatch(r'\d+', r['cells'][3]): sys.exit(f'GA {f}: row not read {r}; refusing to judge')
+                nm = re.match(r'(.*?)\s*(\((.*)\))?$', r['cells'][1])
+                rows.append({'id': m.group(1), 'name': nm.group(1), 'mark': nm.group(3), 'district': r['cells'][3]})
+            lists[(c, sid)] = rows
+    years = {}  # member id -> chamber -> set of years
+    for (c, sid), rows in lists.items():
+        if sid == 1034: continue
+        ch = 'lower' if c == 'house' else 'upper'
+        for r in rows: years.setdefault(r['id'], {}).setdefault(ch, set()).update(range(GA_SESSIONS[sid], min(GA_SESSIONS[sid] + 1, NOW) + 1))
+    cur_s = max(GA_SESSIONS)
+    pages = {}
+    for ch, dist in sorted(seats_of(prop)):
+        c = 'house' if ch == 'lower' else 'senate'
+        url = f'https://www.legis.ga.gov/members/{c}?session={cur_s}'
+        sit = [r for r in lists[(c, cur_s)] if r['district'] == dist and not (r['mark'] or '').startswith('Until')]
+        if len(sit) != 1:
+            pages[(ch, dist)] = {'name': None, 'ranges': {}, 'url': url, 'raw': [(r['name'], r['mark']) for r in lists[(c, cur_s)] if r['district'] == dist]}
+            notes.append(f'GA {ch} {dist}: the {cur_s}-{cur_s + 1} list shows {pages[(ch, dist)]["raw"] or "no member"} - no single sitting member'); continue
+        r = sit[0]
+        if r['mark']: notes.append(f'GA {ch} {dist} {r["name"]}: listed with "({r["mark"]})" - kept as the member of record')
+        sp = [x for x in lists[(c, 1034)] if x['district'] == dist]
+        if [x['id'] for x in sp] != [r['id']]: notes.append(f'GA {ch} {dist}: 2026 Special Session list shows {[(x["name"], x["mark"]) for x in sp] or "no member"}, the {cur_s} list {r["name"]}')
+        ys = years.get(r['id'], {}); raw = []
+        for (cc, sid), rows in sorted(lists.items(), key=lambda kv: (kv[0][0], GA_SESSIONS.get(kv[0][1], 9999))):
+            if sid == 1034: continue
+            for x in rows:
+                if x['id'] == r['id']: raw.append(f'{GA_SESSIONS[sid]}-{GA_SESSIONS[sid] + 1} {cc} {x["district"]} {x["name"]}' + (f' ({x["mark"]})' if x['mark'] else ''))
+        ranges = {}
+        for cc, s in ys.items():
+            for y in sorted(s):
+                rr = ranges.setdefault(cc, [])
+                if rr and rr[-1][1] == y - 1: rr[-1][1] = y
+                else: rr.append([y, y])
+        first = min(GA_SESSIONS)
+        for cc, rr in ranges.items():
+            if rr[0][0] != GA_SESSIONS[first]: continue
+            mf = f'{cache}/ga-member-{r["id"]}.json'
+            if not os.path.exists(mf): notes.append(f'GA {ch} {dist} {r["name"]}: in the {GA_SESSIONS[first]} list (the first held), no member page captured - a {cc} span starting before {GA_SESSIONS[first]} reads OUTSIDE wrongly'); continue
+            mp = json.load(open(mf))
+            if r['name'].split()[-1] not in (mp.get('title') or ''): sys.exit(f'GA {mf}: page {mp.get("title")!r} is not {r["name"]}; refusing to judge')
+            chs = {s.split('|')[0].split(',')[1] for s in mp.get('sessions') or []}
+            sw = re.search(r'Sworn In:? (\w+ \d{1,2}, (\d{4}))', mp.get('sworn') or '')
+            if sw and len(chs) == 1 and chs == {'1' if cc == 'lower' else '2'}:
+                y0 = int(sw.group(2)); raw.append(f'member page: "{mp["sworn"]}"')
+                if y0 < rr[0][0]: rr[0][0] = y0; notes.append(f'GA {ch} {dist} {r["name"]}: {cc} start moved to {y0} from the member page "{mp["sworn"]}" (one chamber on the page; service assumed continuous to {GA_SESSIONS[first]})')
+                continue
+            bios = mp.get('bio') or []
+            if not bios: notes.append(f'GA {ch} {dist} {r["name"]}: in the {GA_SESSIONS[first]} list, no "Sworn In" and no biography - earlier {cc} years not read'); continue
+            bf = f'{cache}/ga-bio-{r["id"]}.pdf'; fetch(bios[0], bf, 20000, 1.5)
+            bt = re.sub(r'\s+', ' ', subprocess.run(['pdftotext', bf, '-'], capture_output=True, text=True, check=True).stdout)
+            if '%PDF' not in open(bf, 'rb').read(8).decode('latin-1') or r['name'].split()[-1] not in bt: sys.exit(f'GA {bf}: not a PDF biography of {r["name"]}; refusing to judge')
+            sents = [s for s in re.split(r'(?<=[.;])\s+', bt) if re.search(r'\b(House|Senate|General Assembly)\b', s) and re.search(r'\b(19|20)\d\d\b', s)]
+            hit = False
+            for s in sents:
+                m = re.search(r'elected to the (?:Georgia )?(?:State )?(House|Senate)\b[^.]*?\bin (\d{4})', s)
+                print(f'  GA bio sentence: {r["name"]}: {s!r} -> {m.groups() if m else "not read"}')
+                if m and (m.group(1) == 'Senate') == (cc == 'upper'):
+                    y0 = int(m.group(2)) + 1  # elected in November of year E: first year E+1 (range opens Nov 1 of E)
+                    if y0 < rr[0][0]: rr[0][0] = y0; hit = True; notes.append(f'GA {ch} {dist} {r["name"]}: {cc} start moved to {y0} from the biography sentence {s!r} (service assumed continuous)')
+            if not hit: notes.append(f'GA {ch} {dist} {r["name"]}: in the {GA_SESSIONS[first]} list; biography gave no earlier {cc} start ({len(sents)} sentence(s) read) - a span starting before {GA_SESSIONS[first]} reads OUTSIDE wrongly')
+            raw.append({'biography': bios[0], 'sentences': sents})
+        if any(len(rr) > 1 for rr in ranges.values()): notes.append(f'GA {ch} {dist} {r["name"]}: service with a gap {ranges}')
+        pages[(ch, dist)] = {'name': r['name'], 'ranges': ranges, 'url': url + f' (seat; member id {r["id"]}) and ?session={{{",".join(map(str, GA_SESSIONS))}}} (service)', 'raw': raw}
+    return pages
+
+FIRST_FL = 1998  # the earliest two-year term both chambers' sites serve (House LegislativeTermId 78 = 1998-2000; Senate /Senators/1998-2000)
+
+def pages_fl(prop):
+    # Florida legislators' terms begin on election day (Fla. Const. art. III s. 15(c)), and each two-year Legislature
+    # runs from one general election to the next: the 2026-2028 House roster dates every member "11/04/26 - 11/07/28" and
+    # flsenate.gov/Senators shows the "2026-2028 Senators" (President Boyd) - the November 2026 winners already sit.
+    # Who sits now AND service, from each chamber's own per-term member lists, FIRST_FL to the current term:
+    #   House: www.flhouse.gov/Sections/Representatives/representatives.aspx?LegislativeTermId=N (N 78 = 1998-2000, +1 per
+    #     term), one card per member with the House MemberId, district and service dates in that term ("11/06/24 -
+    #     11/03/26", a mid-term arrival or departure with its own date). A member is followed by MemberId.
+    #   Senate: www.flsenate.gov/Senators/Y-Y+2, one row per senator with the Senate person id in the link
+    #     (/Senators/Y-Y+2/S<district>/<id>; the current term's list has no id) and "Elected m/d/yyyy" / "Resigned ..." /
+    #     "Died in Office ..." for a mid-term change. A sitting senator's id comes from the "Florida Senate Service" links
+    #     on their page (www.flsenate.gov/Senators/2026-2028/S<d>), and the terms listed there must equal the terms found.
+    #   The other chamber (a senator's House years, a representative's Senate years): the member's own "Legislative
+    #     Service" lines (prose, every line printed: "House of Representatives, 2000-2008, 2010-2018"), checked against the
+    #     other chamber's lists by surname + given name; they must agree on the years or the chamber is not assigned (NOTE).
+    #   Before FIRST_FL: a member already listed in the 1998-2000 term gets an earlier start only from their own prose line.
+    # Years (FL convention): a stint from date s to date e is [s.year + (1 if s is in Nov/Dec else 0), e.year]; a term
+    # elected in November 2016 starts 2017, one that ended at the November 2024 election ends 2024 (the range ENDS on
+    # Nov 1 of its last year, hi below). A prose stint "A-B" is [A + 1, B]. A current stint ends max(NOW, its first year).
+    import unicodedata
+    tid = 78 + (NOW - FIRST_FL) // 2  # Dec 2026 -> 92 (2026-2028)
+    if NOW == 2026 and tid != 92: sys.exit('FL: term arithmetic broken')
+    cur_y = FIRST_FL + 2 * (tid - 78)
+    fy = lambda m, d, y: y + 1 if m >= 11 else y
+    def dt(s):  # '11/06/24' or '8/25/2026' -> (m, d, yyyy)
+        m, d, y = (int(x) for x in s.split('/')); return m, d, (y if y > 999 else (1900 + y if y >= 90 else 2000 + y))
+    words = lambda s: re.sub(r'[^a-z ]', ' ', unicodedata.normalize('NFKD', html.unescape(s or '').lower().replace('-', ' ').replace("'", '')).encode('ascii', 'ignore').decode()).split()
+    SUFFIX = ('jr', 'sr', 'ii', 'iii', 'iv', 'dr')
+    def key(listname):  # 'Brannan III, Robert Charles "Chuck"' -> ('brannan', ['robert', 'charles', 'chuck'])
+        last, _, given = html.unescape(listname).lstrip('* ').partition(',')
+        return ' '.join(w for w in words(last) if w not in SUFFIX), [w for w in words(given) if w not in SUFFIX]
+    def same(a, b):
+        (la, ga), (lb, gb) = key(a), key(b)
+        return la == lb and any(x.startswith(y) or y.startswith(x) for x in ga for y in gb if len(x) > 1 and len(y) > 1)
+    def merge(stints):
+        out = []
+        for a, b in sorted(stints):
+            if out and a <= out[-1][1] + 1: out[-1][1] = max(out[-1][1], b)
+            else: out.append([a, b])
+        return out
+    # --- House per-term rosters
+    house = {}  # term id -> [(member id, name, district, start, end)]
+    for t in range(78, tid + 1):
+        y = FIRST_FL + 2 * (t - 78)
+        f = f'{cache}/fl-house-term-{t}.html'
+        fetch(f'https://www.flhouse.gov/Sections/Representatives/representatives.aspx?LegislativeTermId={t}', f, 200000, 1.5)
+        x = open(f, errors='ignore').read()
+        sel = re.search(r'<option selected="selected"\s+value="(\d+)">\s*([^<]*?)\s*</option>', x)
+        if not sel or sel.group(1) != str(t) or not sel.group(2).startswith(f'{y} - {y + 2} ('): sys.exit(f'FL House term {t}: page is not the {y}-{y + 2} roster ({sel and sel.groups()})')
+        rows = re.findall(r'details\.aspx\?MemberId=(\d+)&LegislativeTermId=(\d+)".*?<h5>\s*(.*?)\s*</h5>.*?District:\s*(\d+)</span>.*?<p>\s*([\d/]+)\s*-\s*([\d/]*)\s*(?:<br\s*/?>\s*\([A-Za-z ]+\)\s*)?</p>', x, re.S)
+        if any(r[1] != str(t) for r in rows) or sorted({int(r[3]) for r in rows}) != list(range(1, 121)) or len(rows) != x.count('class="team-box"'):
+            sys.exit(f'FL House term {t}: {len(rows)} rows read of {x.count(chr(34) + "team-box")} cards, not districts 1-120; refusing to judge')
+        house[t] = [(m, html.unescape(re.sub(r'\s+', ' ', n)).strip(), d, a, b) for m, _, n, d, a, b in rows]
+    # --- Senate per-term lists
+    senate = {}  # first year -> [(senator id or None, name, district, annotation)]
+    for y in range(FIRST_FL, cur_y + 1, 2):
+        f = f'{cache}/fl-senate-{y}-{y + 2}.html'
+        fetch(f'https://www.flsenate.gov/Senators/{y}-{y + 2}', f, 60000, 1.5)
+        x = open(f, errors='ignore').read()
+        if f'{y}-{y + 2} Senators</h' not in x: sys.exit(f'FL Senate {y}-{y + 2}: page is not that term\'s list')
+        rows = []
+        for m in re.finditer(r'<th class="lefttext nowrap">\s*<a class="senatorLink" href="/Senators/(\d{4}-\d{4})/S(\d+)(?:/(\d+))?">.*?>([^<>]+)</a>(.*?)</th>\s*<td class="middle">(\d+)</td>', x, re.S):
+            if m.group(1) != f'{y}-{y + 2}' or m.group(2) != m.group(6): sys.exit(f'FL Senate {y}: row link {m.group(1)} S{m.group(2)} vs district {m.group(6)}')
+            rows.append((m.group(3), html.unescape(m.group(4)).strip(), m.group(6), html.unescape(re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', m.group(5)))).strip()))
+        if len(rows) != x.count('class="senatorLink"') or not set(range(1, 41)) <= {int(r[2]) for r in rows}:
+            sys.exit(f'FL Senate {y}: {len(rows)} rows of {x.count("senatorLink")} links, districts {sorted({int(r[2]) for r in rows})}; refusing to judge')
+        senate[y] = rows
+    annots = sorted({r[3] for rows in senate.values() for r in rows if r[3]})
+    print(f'FL Senate list annotations seen ({len(annots)}): {annots}')
+    def sen_stint(y, ann, who):
+        a, b = y + 1, y + 2
+        for kind, ds in re.findall(r'(Elected|Appointed|Sworn In|Resigned|Died in Office|Removed|Suspended)\s+(\d{1,2}/\d{1,2}/\d{4})', ann, re.I):
+            m, d, yy = dt(ds)
+            if kind.lower() in ('elected', 'appointed', 'sworn in'): a = fy(m, d, yy)
+            else: b = yy
+        if re.search(r'\b(Elected|Appointed|Resigned|Died|Removed|Suspended|Sworn)\b', ann, re.I) and not re.search(r'(Elected|Appointed|Sworn In|Resigned|Died in Office|Removed|Suspended)\s+\d', ann, re.I):
+            notes.append(f'FL Senate {y} {who}: annotation {ann!r} not read')
+        if y == cur_y: b = max(NOW, a)
+        return [a, b]
+    def house_stint(a, b):
+        m, d, yy = dt(a); s = fy(m, d, yy)
+        e = dt(b)[2] if b else NOW
+        return [s, max(NOW, s) if e > NOW else e]
+    # --- prose 'Legislative Service' lines -> {chamber: [[a, b]]}, every line printed
+    prose_n = {'lines': 0, 'none': []}
+    def prose(lines, tag):
+        out = {}
+        for ln in lines:
+            prose_n['lines'] += 1
+            MD = r'(?:[A-Z][a-z]+ \d{1,2}, )?'  # 'House of Representatives, 2022-September 1, 2025': the end's month and day are dropped
+            m = re.fullmatch(rf'(?:Florida )?(House of Representatives|Senate)\s*,?\s*((?:\d{{4}}\s*-\s*{MD}(?:\d{{4}}|present)\s*(?:,\s*|and\s*)?)+)\.?', ln.strip(), re.I)
+            got = []
+            if m:
+                c = 'upper' if m.group(1).lower() == 'senate' else 'lower'
+                for a, b in re.findall(rf'(\d{{4}})\s*-\s*{MD}(\d{{4}}|present)', m.group(2), re.I):
+                    got.append([int(a) + 1, NOW if b.lower() == 'present' else int(b)])
+                out.setdefault(c, []).extend(got)
+            print(f'FL prose {tag}: {ln!r} -> {(c, got) if m else "(not a service line)"}')
+        return {c: merge(v) for c, v in out.items()}
+    def elected_in(lines, chamber):  # 'Elected to the Senate in 2018, reelected subsequently' -> 2018
+        for ln in lines:
+            m = re.search(r'Elected to the (?:Florida )?(House of Representatives|Senate) in (\d{4})', ln, re.I)
+            if m and (m.group(1).lower() == 'senate') == (chamber == 'upper'): return int(m.group(2))
+        return None
+    def cross(c, pr, by_id, tag):  # the other chamber: the member's own prose and the other chamber's lists by name
+        found = {k: merge(v) for k, v in by_id.items()}
+        if len(found) > 1:
+            notes.append(f'FL {tag}: {len(found)} different people in the {c} lists carry this name {found}; {c} not assigned'); return None
+        roster = next(iter(found.values()), [])
+        if not pr and not roster: return None
+        if not pr: notes.append(f'FL {tag}: {c} years {roster} from the {c} lists by name (id {next(iter(found))}); no prose line'); return roster
+        if not roster: notes.append(f'FL {tag}: {c} years {pr} from the prose only; no one of this name in the {c} lists'); return pr
+        if len(pr) == len(roster) and all(p[1] == r[1] and (abs(p[0] - r[0]) <= 1 or (i == 0 and r[0] == FIRST_FL + 1 and p[0] < r[0])) for i, (p, r) in enumerate(zip(pr, roster))):
+            out = [list(r) for r in roster]
+            if roster[0][0] == FIRST_FL + 1 and pr[0][0] < out[0][0]: out[0][0] = pr[0][0]; notes.append(f'FL {tag}: {c} start moved to {pr[0][0]} from the prose line (lists start {FIRST_FL + 1})')
+            if out != pr: notes.append(f'FL {tag}: {c} prose {pr} and lists {roster} agree within a year; used {out}')
+            return out
+        notes.append(f'FL {tag}: {c} service disagrees - own prose {pr} vs the {c} lists by name {roster}; {c} not assigned')
+        return None
+    pages = {}
+    cur_house = {r[2]: r for r in house[tid]}
+    cur_senate = {}
+    for r in senate[cur_y]: cur_senate.setdefault(r[2], []).append(r)
+    for ch, dist in sorted(seats_of(prop)) + [('lower', str(d)) for d in range(1, 121) if ('lower', str(d)) not in seats_of(prop)] + [('upper', str(d)) for d in range(1, 41) if ('upper', str(d)) not in seats_of(prop)]:
+        if ch == 'lower':
+            r = cur_house.get(dist)
+            mid, nm = r[0], r[1]
+            url = f'https://www.flhouse.gov/Sections/Representatives/details.aspx?MemberId={mid}&LegislativeTermId={tid}'
+            f = f'{cache}/fl-house-member-{mid}.html'; fetch(url, f, 25000, 1.5)
+            x = open(f, errors='ignore').read()
+            if f'MemberId={mid}' not in x or key(nm)[0].split()[-1] not in words(text(f)): sys.exit(f'FL House {dist}: {url} is not {nm}\'s page')
+            if f'District: {dist} --' not in text(f): notes.append(f'FL House {dist} {nm}: member page does not say District {dist}')
+            blk = re.search(r'<h2>Legislative Service</h2>\s*</div>\s*<div class="mi-content text">(.*?)</div>', x, re.S)
+            lines = [html.unescape(re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', s))).strip() for s in re.split(r'<br\s*/?>', blk.group(1))] if blk else []
+            lines = [s for s in lines if s]
+            stints = {'lower': [house_stint(a, b) for t in house for m, _, _, a, b in house[t] if m == mid]}
+            other_roster = {}
+            for y in senate:
+                for i, n, _, ann in senate[y]:
+                    if y != cur_y and same(n, nm): other_roster.setdefault(i, []).append(sen_stint(y, ann, n))
+            own = 'lower'
+        else:
+            rs = cur_senate.get(dist, [])
+            if len(rs) != 1:
+                pages[(ch, dist)] = {'name': None, 'ranges': {}, 'url': f'https://www.flsenate.gov/Senators/{cur_y}-{cur_y + 2}', 'raw': rs}
+                notes.append(f'FL Senate {dist}: the {cur_y}-{cur_y + 2} list shows {rs or "no senator"}'); continue
+            _, nm, _, ann = rs[0]
+            if nm.strip().lower() == 'vacant':
+                pages[(ch, dist)] = {'name': None, 'ranges': {}, 'url': f'https://www.flsenate.gov/Senators/{cur_y}-{cur_y + 2}', 'raw': rs}
+                notes.append(f'FL Senate {dist}: VACANT on the {cur_y}-{cur_y + 2} list'); continue
+            url = f'https://www.flsenate.gov/Senators/{cur_y}-{cur_y + 2}/S{dist}'
+            f = f'{cache}/fl-senator-{cur_y}-S{dist}.html'; fetch(url, f, 40000, 1.5)
+            x = open(f, errors='ignore').read()
+            svc = re.search(r'Florida Senate Service</h3>(.*?)</ul>', x, re.S)
+            if not svc and f'<h2>{cur_y}-{cur_y + 2}</h2>' not in x: sys.exit(f'FL Senate {dist}: {url} is not a {cur_y}-{cur_y + 2} senator page')
+            if not svc: notes.append(f'FL Senate {dist} {nm}: no "Florida Senate Service" block (a first-term senator): only the {cur_y}-{cur_y + 2} term')
+            ids = set(re.findall(r'href="/Senators/\d{4}-\d{4}/S\d+/(\d+)"', svc.group(1))) if svc else set()
+            listed = set(re.findall(r'(\d{4})-\d{4}', re.sub(r'<[^>]+>', ' ', svc.group(1)))) if svc else {str(cur_y)}
+            if len(ids) > 1: sys.exit(f'FL Senate {dist}: service links carry several ids {ids}')
+            sid = ids.pop() if ids else None
+            found = [(y, n, a) for y in senate for i, n, _, a in senate[y] if sid and i == sid] + [(cur_y, nm, ann)]
+            if {str(y) for y, _, _ in found} != listed: notes.append(f'FL Senate {dist} {nm}: page lists terms {sorted(listed)} but the term lists hold {sorted({y for y, _, _ in found})}')
+            if any(not same(n, nm) for _, n, _ in found): notes.append(f'FL Senate {dist} {nm}: senator id {sid} is listed under other names {sorted({n for _, n, _ in found})}')
+            stints = {'upper': [sen_stint(y, a, nm) for y, n, a in found]}
+            blk = re.search(r'<h4>Legislative Service</h4>\s*<ul[^>]*>(.*?)</ul>', x, re.S)
+            lines = [html.unescape(re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', s))).strip() for s in re.findall(r'<li>(.*?)</li>', blk.group(1), re.S)] if blk else []
+            other_roster = {}
+            for t in house:
+                for m_, n, _, a, b in house[t]:
+                    if t != tid and same(n, nm): other_roster.setdefault(m_, []).append(house_stint(a, b))
+            own = 'upper'
+            m = re.search(r'<h2 class="senatorName">Senator (.+?)</h2>', x)
+            if not m or key(nm)[0].split()[-1] not in words(m.group(1)): notes.append(f'FL Senate {dist}: page heading {m and m.group(1)!r} vs list {nm!r}')
+        oth = 'upper' if own == 'lower' else 'lower'
+        if not lines: notes.append(f'FL {ch} {dist} {nm}: no Legislative Service lines on {url}'); prose_n['none'].append(f'{ch} {dist} {nm}')
+        pr = prose(lines, f'{ch} {dist} {nm}')
+        ranges = {own: merge(stints[own])}
+        # before FIRST_FL: only the member's own prose can move the start earlier
+        if ranges[own][0][0] == FIRST_FL + 1:
+            e = [a for a, _ in pr.get(own, []) if a <= FIRST_FL]
+            el = elected_in(lines, own)
+            if e: ranges[own][0][0] = min(e); notes.append(f'FL {ch} {dist} {nm}: {own} start moved to {min(e)} from the prose line')
+            elif el and el + 1 <= FIRST_FL: ranges[own][0][0] = el + 1; notes.append(f'FL {ch} {dist} {nm}: {own} start moved to {el + 1} from "Elected ... in {el}"')
+            else: notes.append(f'FL {ch} {dist} {nm}: listed in the {FIRST_FL}-{FIRST_FL + 2} term (the earliest held); prose gave no earlier start - a span before {FIRST_FL + 1} reads OUTSIDE wrongly')
+        el = elected_in(lines, own)
+        if el and ranges[own][0][0] > FIRST_FL + 1 and el + 1 != ranges[own][-1][0] and el + 1 != ranges[own][0][0]:
+            notes.append(f'FL {ch} {dist} {nm}: prose "Elected ... in {el}" vs the {own} lists {ranges[own]}')
+        if pr.get(own) and ranges[own][0][0] > FIRST_FL + 1:
+            pa = pr[own][0][0]
+            if pa < ranges[own][0][0]: notes.append(f'FL {ch} {dist} {nm}: own-chamber prose {pr[own]} starts before the lists {ranges[own]}')
+        o = cross(oth, pr.get(oth, []), other_roster, f'{ch} {dist} {nm}')
+        if o: ranges[oth] = o
+        if any(len(v) > 1 for v in ranges.values()): notes.append(f'FL {ch} {dist} {nm}: service with a gap {ranges}')
+        pages[(ch, dist)] = {'name': nm, 'ranges': ranges, 'url': url, 'raw': {'prose': lines, 'lists': stints}}
+    print(f'FL prose: {prose_n["lines"]} Legislative Service lines read; members with none: {len(prose_n["none"])} {prose_n["none"]}')
+    return pages
+
+FIRST_NC = 2001  # the earliest session folder on the NCGA document site (www.ncleg.gov/Documents/9 House, /10 Senate)
+
+def pages_nc(prop):
+    # Who sits now: the NCGA member lists for the 2025-2026 session (www.ncleg.gov/Members/MemberList/H and /S). A card
+    # marked "(Resigned m/d/yy)" or "(Deceased m/d/yy)" is a former member and is skipped; "(Appointed m/d/yy)" is kept.
+    # Cross-checked with the current-only directories (Members/MemberInfoReport/H|S), which drop former members.
+    # Years: the member pages give only a COUNT of terms ("Terms in Senate: 2+ ( 2 in House )"), so service comes from
+    # the Principal Clerks' per-session lists on the NCGA document site, one per session from FIRST_NC: the Senate
+    # "Seniority" list and the House "Members Terms" list ("terms served ... including YYYY"). A member named in the list
+    # for session Y sat in that chamber in Y-Y+1. Lists are the clerk's latest edition, so a member who left before it
+    # may be missing (ends only); one who joined after it shows from the next session (read OUTSIDE by hand). Names only
+    # are read from the PDFs (no values paired), matched by surname + a given name where one starts the other.
+    # The current session's range for the member's current chamber starts in the appointment year when the card gives one.
+    SUF = {'jr', 'sr', 'ii', 'iii', 'iv', 'md', 'phd'}
+    fw = lambda s: re.sub(r'[^a-z ]', ' ', html.unescape(s or '').lower().replace('-', ' ').replace("'", '').replace('.', ' ')).split()
+    def ourname(full):
+        w = [x for x in fw(full) if x not in SUF]
+        return w[-1], [x for x in w[:-1] if len(x) > 1]
+    # Given names the clerks print in full where we hold the short form (or the reverse); prefixes (Dan/Daniel) need none.
+    NICK = {'bill': 'william', 'will': 'william', 'bob': 'robert', 'bobby': 'robert', 'rob': 'robert', 'jim': 'james',
+            'jimmy': 'james', 'mike': 'michael', 'tom': 'thomas', 'rick': 'richard', 'dick': 'richard', 'ted': 'edward',
+            'ed': 'edward', 'chuck': 'charles', 'chaz': 'charles', 'joe': 'joseph', 'jack': 'john', 'larry': 'lawrence',
+            'pat': 'patricia', 'peggy': 'margaret', 'kathy': 'katherine', 'beth': 'elizabeth', 'liz': 'elizabeth'}
+    def chunk_name(c):  # one column chunk of a list line -> (surname, [given names]) or None
+        c = c.replace('\u201c', '"').replace('\u201d', '"')
+        nick = re.findall(r'"([^"]+)"', c) + [x for x in re.findall(r'\(([A-Za-z]+)\)', c) if x.lower() not in ('sen', 'rep')]
+        c = re.sub(r'\(.*?(\)|$)', ' ', c).replace('"', ' ').strip(' -')
+        c = re.sub(r',\s*(Jr|Sr|II|III|IV|MD)\.?\s*$', '', c, flags=re.I)
+        if ',' in c: last, _, first = c.partition(','); c = f'{first} {last}'
+        w = [x for x in fw(c) if x not in SUF]
+        if len(w) < 2: return None
+        return w[-1], [x for x in w[:-1] if len(x) > 1] + [x for n in nick for x in fw(n)]
+    def fits(our, theirs):
+        (s1, g1), (s2, g2) = our, theirs
+        g1 = set(g1) | {NICK[a] for a in g1 if a in NICK}; g2 = set(g2) | {NICK[b] for b in g2 if b in NICK}
+        return s1 == s2 and any(a.startswith(b) or b.startswith(a) for a in g1 for b in g2)
+
+    # who sits now
+    sitting, seen = {}, {}
+    for c in 'HS':
+        url = f'https://www.ncleg.gov/Members/MemberList/{c}'; f = f'{cache}/nc-list-{c}.html'; fetch(url, f, 100000, 1.5)
+        t = open(f, errors='ignore').read()
+        if '2025-2026 Session' not in t: sys.exit(f'NC {c} member list: not the 2025-2026 session; refusing to judge')
+        ch = 'lower' if c == 'H' else 'upper'
+        for card in re.split(r'member-col', t)[1:]:
+            m = re.search(rf'<p><a href="/Members/Biography/{c}/(\d+)">([^<]+)</a>', card)
+            if not m: continue
+            d = re.search(r'>District (\d+)</a>', card)
+            mark = re.search(r'color:#a01c1c">\((Resigned|Deceased|Appointed) (\d+)/(\d+)/(\d+)\)', card)
+            name = html.unescape(m.group(2)).strip()
+            seen.setdefault(ch, []).append((name, d and d.group(1), mark and mark.group(0)))
+            if mark and mark.group(1) != 'Appointed': continue
+            appt = 2000 + int(mark.group(4)) if mark else None
+            sitting.setdefault((ch, d.group(1) if d else None), []).append({'name': name, 'id': m.group(1), 'appointed': mark and f'{mark.group(2)}/{mark.group(3)}/{mark.group(4)}', 'appt_year': appt})
+        n = len({k for k in sitting if k[0] == ch})
+        if n != (120 if c == 'H' else 50): sys.exit(f'NC {c} member list: {n} seats with a sitting member - not a full chamber; refusing to judge')
+        url2 = f'https://www.ncleg.gov/Members/MemberInfoReport/{c}'; f2 = f'{cache}/nc-inforeport-{c}.html'; fetch(url2, f2, 50000, 1.5)
+        rep = fw(text(f2))
+        for (cc, dd), v in sitting.items():
+            if cc != ch: continue
+            for x in v:
+                s, g = ourname(x['name'])
+                if s not in rep: notes.append(f'NC {ch} {dd} {x["name"]}: on the member list but not in {url2}')
+        for name, dd, mark in seen[ch]:
+            if mark and 'Appointed' not in mark and ourname(name)[0] in rep: notes.append(f'NC {ch} {dd} {name} {mark}: former member, but the surname is in {url2} (read by hand)')
+    # per-session lists
+    rosters = {}  # (chamber, Y) -> [(surname, givens, raw chunk)]
+    for c, area, pick in (('S', 10, r'Seniority'), ('H', 9, r'Terms')):
+        ch = 'lower' if c == 'H' else 'upper'
+        f = f'{cache}/nc-docs-{area}.html'; fetch(f'https://www.ncleg.gov/Documents/{area}/', f, 30000, 1.5)
+        folders = {int(y): fid for fid, y in re.findall(rf"navigateToFolder\({area}, (\d+), '(\d{{4}})-\d{{4}} Session'\)", open(f, errors='ignore').read())}
+        for y in range(FIRST_NC, NOW + 1, 2):
+            if y not in folders: sys.exit(f'NC {c} documents: no {y} session folder; refusing to judge')
+            ff = f'{cache}/nc-docs-{area}-{folders[y]}.html'; fetch(f'https://www.ncleg.gov/Documents/{area}/{folders[y]}', ff, 30000, 1.5)
+            files = [(i, html.unescape(n)) for i, n in re.findall(r'ViewDocSiteFile/(\d+)"[^>]*><i[^>]*></i>([^<]+)', open(ff, errors='ignore').read()) if re.search(pick, html.unescape(n), re.I) and n.strip().lower().endswith('.pdf')]
+            if len(files) != 1: sys.exit(f'NC {c} {y}: {len(files)} "{pick}" lists in folder {folders[y]} ({files}); refusing to judge')
+            pf = f'{cache}/nc-terms-{c}{y}.pdf'; fetch(f'https://webservices.ncleg.gov/ViewDocSiteFile/{files[0][0]}', pf, 5000, 1.5)
+            if open(pf, 'rb').read(5) != b'%PDF-': sys.exit(f'NC {c} {y}: {pf} is not a PDF; refusing to judge')
+            t = subprocess.run(['pdftotext', '-layout', pf, '-'], capture_output=True, text=True).stdout
+            hdr = re.sub(r'\s+', ' ', t.upper())
+            if not (re.search(rf'\b({y}|{y + 1}) SESSION\b', hdr) if c == 'S' else f'INCLUDING {y}' in hdr):
+                sys.exit(f'NC {c} {y}: {files[0][1]} does not name the {y} session; refusing to judge')
+            rows = []
+            for line in t.splitlines():
+                for chunk in re.split(r'\s{2,}', line.strip()):
+                    nm = chunk_name(chunk)
+                    if nm: rows.append((nm[0], nm[1], chunk))
+            # Some House lists (2017, 2019) wrap a name over two lines ("Henry M." / "Michaux, Jr."): pdftotext's bounding
+            # boxes keep the two lines in one block, so a line that cannot end a name (one word, a trailing initial or
+            # comma) is joined with the next line of its own block. Lines are paired by block, never by stream order.
+            # A block of two or three lines is also read whole (in 2017 and 2019 each block is one name). A joined
+            # candidate that holds a shorter hit is dropped below, so a block of two names cannot add a namesake.
+            # House lists only: the Senate lists print one member per row (name, party, terms), with no wrapping.
+            bb = subprocess.run(['pdftotext', '-bbox-layout', pf, '-'], capture_output=True, text=True).stdout if c == 'H' else ''
+            for blk in re.findall(r'<block[^>]*>(.*?)</block>', bb, flags=re.S):
+                lines = [' '.join(html.unescape(w) for w in re.findall(r'<word[^>]*>([^<]*)</word>', ln)) for ln in re.findall(r'<line[^>]*>(.*?)</line>', blk, flags=re.S)]
+                if 2 <= len(lines) <= 3:  # a name wrapped whole ('Julie von' / 'Haefen', 'Donna' / 'McDowell' / 'White')
+                    joined = ' '.join(lines); nm = chunk_name(joined)
+                    if nm: rows.append((nm[0], nm[1], joined))
+                for i in range(len(lines) - 1):
+                    a = re.sub(r'\(.*?\)', '', lines[i]).strip()
+                    if len(a.split()) == 1 or re.search(r'(\b[A-Z]\.|,)$', a):
+                        joined = f'{lines[i]} {lines[i + 1]}'; nm = chunk_name(joined)
+                        if nm: rows.append((nm[0], nm[1], joined))
+            if len(rows) < (40 if c == 'S' else 100): sys.exit(f'NC {c} {y}: {len(rows)} name chunks read - not a full list; refusing to judge')
+            rosters[(ch, y)] = (rows, f'https://webservices.ncleg.gov/ViewDocSiteFile/{files[0][0]} ({files[0][1]})')
+
+    pages = {}
+    for ch, dist in sorted(seats_of(prop)):
+        cur = sitting.get((ch, dist), [])
+        listurl = f'https://www.ncleg.gov/Members/MemberList/{"H" if ch == "lower" else "S"} (district {dist})'
+        if len(cur) != 1:
+            pages[(ch, dist)] = {'name': None, 'ranges': {}, 'url': listurl, 'raw': cur}; notes.append(f'NC {ch} {dist}: member list shows {cur or "no sitting member"}'); continue
+        me = cur[0]; our = ourname(me['name']); ranges = {}; raw = {'member': me, 'sessions': {}}
+        for c2 in ('lower', 'upper'):
+            yrs = []
+            for y in range(FIRST_NC, NOW + 1, 2):
+                rows, src = rosters[(c2, y)]
+                hm = {}
+                for r in rows:
+                    if fits(our, (r[0], r[1])): hm.setdefault((r[0], tuple(r[1])), r[2])
+                hits = {h for h in hm.values() if not any(o != h and o in h for o in hm.values())}  # 'Name Phil Berger' holds 'Phil Berger'
+                if len(hits) > 1: notes.append(f'NC {ch} {dist} {me["name"]}: {c2} {y} list has {sorted(hits)}; session not used'); continue
+                if hits: yrs.append(y); raw['sessions'][f'{c2} {y}'] = hits.pop()
+            if c2 == ch and NOW - 1 - (NOW - 1 - FIRST_NC) % 2 not in yrs:
+                notes.append(f'NC {ch} {dist} {me["name"]}: not found by name in the current {c2} list (matcher); current session added from the member list')
+                yrs.append(NOW - 1 - (NOW - 1 - FIRST_NC) % 2)
+            for y in sorted(set(yrs)):
+                a, b = y, min(y + 1, NOW)
+                if c2 == ch and y == max(yrs) and me['appt_year'] and y <= me['appt_year'] <= b: a = me['appt_year']
+                r = ranges.setdefault(c2, [])
+                if r and r[-1][1] >= a - 1: r[-1][1] = max(r[-1][1], b)
+                else: r.append([a, b])
+        if any(a == FIRST_NC for rr in ranges.values() for a, _ in rr):
+            notes.append(f'NC {ch} {dist} {me["name"]}: in the {FIRST_NC} list, the earliest held; service before {FIRST_NC} is not covered - a span starting earlier reads OUTSIDE wrongly')
+        for c2, rr in ranges.items():
+            if len(rr) > 1: notes.append(f'NC {ch} {dist} {me["name"]}: {c2} service with a gap {rr} - read by hand')
+        pages[(ch, dist)] = {'name': me['name'], 'ranges': ranges, 'url': f'{listurl} ; Members/Biography/{"H" if ch == "lower" else "S"}/{me["id"]} ; Principal Clerk session lists {FIRST_NC}-{NOW}', 'raw': raw}
+    return pages
+
+def pages_va(prop):
+    # Who sits now: the House of Delegates member list (house.vga.virginia.gov/members, "Members of the 2026 Virginia
+    # House of Delegates": name, district, member code) and the Senate of Virginia directory
+    # (apps.senate.virginia.gov/Senator/index.php: name, district, member code). Both name 2026 special-election winners.
+    # House years: the House Clerk's Office history database DOME (history.house.virginia.gov). The 2026 session list
+    # (members?session=273) gives each 2026 delegate's DOME id and whether they still serve ("Present"); the member page
+    # (members/<id>) has a "service by session" table, one row per session with its district number. A session counts
+    # as its year(s) in the House (labels "2014", "1976-1977").
+    # Senate years: each senator's page, biography clause "Member of the Senate: 2016-2020, 2024-" (an open end = now).
+    # A senator's House years: DOME, found by name search (members?name=<surname>) and a given name; the biography clause
+    # "Member of the House: 2010-2016" is the fallback when DOME gives no single match, and is compared with DOME (NOTE).
+    # Matching is by surname + a given name where one starts the other; DOME ids are person keys after that.
+    import unicodedata
+    SUF = ('jr', 'sr', 'ii', 'iii', 'iv')
+    fo = lambda s: re.sub(r'[^a-z ]', ' ', unicodedata.normalize('NFKD', (s or '').lower().replace('-', ' ')).encode('ascii', 'ignore').decode())
+    toks = lambda s: [w for w in fo(s).split() if w not in SUF and len(w) > 1]
+    NICK = {'tom': 'thomas', 'mike': 'michael', 'bob': 'robert', 'rob': 'robert', 'bill': 'william', 'jim': 'james',
+            'joe': 'joseph', 'dave': 'david', 'dan': 'daniel', 'chris': 'christopher', 'josh': 'joshua', 'will': 'william',
+            'phil': 'phillip', 'sam': 'samuel', 'ted': 'edward', 'tim': 'timothy', 'tony': 'anthony', 'dick': 'richard', 'rick': 'richard'}
+    giv = lambda ws: {NICK.get(w, w) for w in ws}
+    fits = lambda sur, gv, dsur, dgv: toks(sur) == toks(dsur) and any(x.startswith(y) or y.startswith(x) for x in giv(toks(gv)) for y in giv(toks(dgv)))
+    cells = lambda r: [html.unescape(re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', re.sub(r'<br\s*/?>', '; ', c)))).strip() for c in re.findall(r'<td[^>]*>(.*?)</td>', r, flags=re.S)]
+    def dome_rows(f):  # a DOME member list: (id, given, surname, member from, last served)
+        out = []
+        for r in re.findall(r'<tr>(.*?)</tr>', open(f, errors='ignore').read(), flags=re.S):
+            m = re.search(r'href="/members/(\d+)"', r)
+            if m: c = cells(r); out.append((m.group(1), c[0], c[1], c[2], c[3]))
+        return out
+    def dome_service(did):  # years in the House, from the member page's service-by-session table
+        f = f'{cache}/va-dome-{did}.html'; url = f'https://history.house.virginia.gov/members/{did}'
+        fetch(url, f, 15000, 1.5)
+        t = open(f, errors='ignore').read()
+        i = t.find('service by session')
+        if i < 0: sys.exit(f'{url}: no "service by session" table - page changed; refusing to judge')
+        rows, years = [], set()
+        for r in re.findall(r'<tr>(.*?)</tr>', t[i:], flags=re.S):
+            c = cells(r)
+            if not c or not re.match(r'\d{4}', c[0]): continue
+            ys = [int(y) for y in re.findall(r'\d{4}', c[0])]
+            years.update(range(min(ys), max(ys) + 1))
+            rows.append((c[0], c[2] if len(c) > 2 else ''))
+        return url, rows, years
+    def member_from(years, mf, who):  # DOME's "Member From" (the House's start date) moves a start the session table lacks
+        # (members seated mid-term in 2014-2015 have no 2014/2015 session rows: Sullivan from September 12, 2014, Pillion
+        # from December 19, 2014; their first session row is 2016)
+        for seg in mf.split(';'):
+            m = re.search(r'\d{4}', seg)
+            if not m: notes.append(f'VA {who}: DOME "Member From" segment {seg.strip()!r} has no year; not used'); continue
+            y = int(m.group())
+            if y in years: continue
+            later = [z for z in years if z > y]
+            if not later: notes.append(f'VA {who}: DOME "Member From" {seg.strip()!r} is after every session row; not used'); continue
+            years.update(range(y, min(later)))
+            notes.append(f'VA {who}: DOME session rows start {min(later)}, "Member From" says {seg.strip()!r}: House years from {y}')
+        return years
+    def merge(ys):
+        rr = []
+        for y in sorted(ys):
+            if rr and rr[-1][1] == y - 1: rr[-1][1] = y
+            else: rr.append([y, y])
+        return rr
+    # who sits now
+    fh = f'{cache}/va-house-index.html'; fetch('https://house.vga.virginia.gov/members', fh, 200000, 1.5)
+    th = open(fh, errors='ignore').read()
+    if 'Members of the 2026 Virginia House of Delegates' not in th: sys.exit('VA House list: not the 2026 House; refusing to judge')
+    house = {}
+    for code, nm, di in re.findall(r'href="/members/(H\d+)">([^<]+)</a>\s*</h2>.*?District:</span>\s*(\d+)', th, flags=re.S):
+        sur, _, gv = html.unescape(nm).partition(',')
+        house[di] = (code, sur.strip(), gv.strip(), html.unescape(nm).strip())
+    if len(house) < 95: sys.exit(f'VA House list: {len(house)} delegates - not a full chamber; refusing to judge')
+    fs = f'{cache}/va-senate-index.html'; fetch('https://apps.senate.virginia.gov/Senator/index.php', fs, 150000, 1.5)
+    senate = {}
+    for code, nm, di in re.findall(r'memberpage\.php\?id=(S\d+)\s*">\s*([^<]+?)\s*</a>\s*</h5>\s*<span class="senator-chip">\s*District (\d+)', open(fs, errors='ignore').read()):
+        senate[di] = (code, html.unescape(nm).strip())
+    if len(senate) < 38: sys.exit(f'VA Senate list: {len(senate)} senators - not a full chamber; refusing to judge')
+    print(f'VA who sits: House list {len(house)} delegates (vacant: {[d for d in map(str, range(1, 101)) if d not in house]}), Senate list {len(senate)} senators (vacant: {[d for d in map(str, range(1, 41)) if d not in senate]})')
+    fd = f'{cache}/va-dome-2026.html'; fetch('https://history.house.virginia.gov/members?session=273&per_page=200', fd, 50000, 1.5)
+    if '<option value="273">2026' not in open(fd, errors='ignore').read(): sys.exit('DOME: session 273 is not 2026; refusing to judge')
+    d26 = dome_rows(fd)
+    present = [r for r in d26 if r[4] == 'Present']
+    if len(present) < 95: sys.exit(f'DOME 2026: {len(present)} members marked Present; refusing to judge')
+    print(f'VA DOME 2026 session: {len(d26)} rows, {len(present)} Present')
+    pages = {}
+    used = set()
+    for ch, dist in sorted(seats_of(prop)):
+        if ch == 'lower':
+            if dist not in house:
+                pages[(ch, dist)] = {'name': None, 'ranges': {}, 'url': fh, 'raw': None}; notes.append(f'VA lower {dist}: no delegate on the House list'); continue
+            code, sur, gv, nm = house[dist]
+            hits = [r for r in present if fits(sur, gv, r[2], r[1])]
+            if len(hits) != 1:
+                pages[(ch, dist)] = {'name': nm, 'ranges': {}, 'url': f'https://house.vga.virginia.gov/members/{code}', 'raw': hits}
+                notes.append(f'VA lower {dist} {nm}: {len(hits)} DOME 2026 Present rows fit {hits}; no ranges'); continue
+            did = hits[0][0]; used.add(did)
+            url, rows, years = dome_service(did)
+            years = member_from(years, hits[0][3], f'lower {dist} {nm}')
+            if not rows or rows[-1][1] != dist: notes.append(f'VA lower {dist} {nm}: DOME {did} newest session row {rows[-1] if rows else None} is not district {dist} - read by hand')
+            if any(not r[1] for r in rows): notes.append(f'VA lower {dist} {nm}: DOME {did} sessions without a district number: {[r[0] for r in rows if not r[1]]} (years still counted)')
+            ranges = {'lower': merge(years)} if years else {}
+            if len(ranges.get('lower', [])) > 1: notes.append(f'VA lower {dist} {nm}: House service with a gap {ranges["lower"]} (DOME {did})')
+            pages[(ch, dist)] = {'name': nm, 'ranges': ranges, 'url': url,
+                                 'raw': {'dome 2026 row': hits[0], 'sessions (label, district)': rows}}
+        else:
+            if dist not in senate:
+                pages[(ch, dist)] = {'name': None, 'ranges': {}, 'url': fs, 'raw': None}; notes.append(f'VA upper {dist}: no senator on the Senate list'); continue
+            code, nm = senate[dist]
+            url = f'https://apps.senate.virginia.gov/Senator/memberpage.php?id={code}'
+            f = f'{cache}/va-senate-{code}.html'; fetch(url, f, 30000, 1.5)
+            t = text(f)
+            if f'District {dist}' not in t: notes.append(f'VA upper {dist} {nm}: member page does not say District {dist} - read by hand')
+            b = re.search(r' Biography (.*?) District \d+ Description', t)
+            clauses = [c.strip() for c in re.split(r';', b.group(1)) if re.match(r'\s*Member of the (Senate|House)\s*:', c)] if b else []
+            ranges, bio_house, raw = {}, [], {'bio clauses': clauses}
+            for c in clauses:
+                cm = re.match(r'Member of the (Senate|House)\s*:\s*(.*)$', c)
+                body = cm.group(2)
+                segs = re.findall(r'(\d{4})\s*(?:([-–])\s*(\d{4})?)?', body)
+                if not segs or re.sub(r'[\d\s,\-–]', '', body): notes.append(f'VA upper {dist} {nm}: cannot read clause {c!r}'); continue
+                rr = [[int(a), int(z) if z else (NOW if dash else int(a))] for a, dash, z in segs]
+                if cm.group(1) == 'Senate': ranges.setdefault('upper', []).extend(rr)
+                else: bio_house.extend(rr)
+            if not clauses: notes.append(f'VA upper {dist} {nm}: no "Member of the Senate/House:" clause in the biography')
+            if 'upper' not in ranges: notes.append(f'VA upper {dist} {nm}: biography gives no Senate years')
+            gv, _, sur = nm.rpartition(' ')
+            if sur.lower().strip('.') in SUF: gv, _, sur = gv.rpartition(' ')
+            nf = f'{cache}/va-dome-name-{fo(sur).strip().replace(" ", "_")}.html'
+            fetch(f'https://history.house.virginia.gov/members?name={urllib.parse.quote(sur)}&per_page=100', nf, 25000, 1.5)
+            # a compound surname ("Williams Graves", "Carroll Foy"): DOME's surname is the end of the Senate's full name
+            T = toks(nm)
+            sfit = lambda r: (lambda S: len(S) > 0 and T[-len(S):] == S and any(x.startswith(y) or y.startswith(x) for x in giv(T[:-len(S)]) for y in giv(toks(r[1]))))(toks(r[2]))
+            dh = [r for r in dome_rows(nf) if sfit(r) and re.search(r'(19[5-9]\d|20\d\d)', r[4] + r[3])]
+            raw['dome name matches'] = dh; raw['bio house'] = bio_house
+            if len(dh) == 1:
+                durl, rows, years = dome_service(dh[0][0])
+                years = member_from(years, dh[0][3], f'upper {dist} {nm}')
+                ranges['lower'] = merge(years); raw['dome sessions (label, district)'] = rows; raw['dome url'] = durl
+                if merge(set(y for a, z in bio_house for y in range(a, z + 1))) != ranges['lower']:
+                    notes.append(f'VA upper {dist} {nm}: House years DOME {ranges["lower"]} vs biography {bio_house} (DOME {dh[0][0]} used)')
+            elif bio_house:
+                ranges['lower'] = bio_house
+                notes.append(f'VA upper {dist} {nm}: DOME name search gave {len(dh)} fitting members {dh}; biography House years {bio_house} used')
+            elif dh:
+                notes.append(f'VA upper {dist} {nm}: DOME name search gave {len(dh)} fitting members {dh} and the biography names no House service; no House years')
+            pages[(ch, dist)] = {'name': nm, 'ranges': ranges, 'url': url, 'raw': raw}
+    left = [r for r in present if r[0] not in used]
+    if left: notes.append(f'VA DOME 2026 Present rows not joined to a delegate seat we hold: {left}')
+    return pages
+
+FIRST_WI = 2013  # the earliest biennium docs.legis.wisconsin.gov/legislators/N holds ("limited to the 2013 biennium forward")
+WI_BIEN = (NOW - 1) // 2 * 2 + 1  # the current biennium starts in the odd year: 2025 = 2025-2026
+
+def pages_wi(prop):
+    # Who sits now: the Legislature's member lists for the current biennium (docs.legis.wisconsin.gov/2025/legislators/
+    # assembly and /senate, one card per district with the member's 2025 record id). No 2027 list exists yet
+    # (docs.legis.wisconsin.gov/2027/legislators/assembly answers "Page not found" on 2026-12-05): the members elected in
+    # November 2026 take office in January 2027, and the lists still show the 2025-2026 members.
+    # Service, 2013 on: the Legislature's "Legislator Histories" (docs.legis.wisconsin.gov/legislators, one page per person:
+    # "Representative X in 2023 Assembly District 45"), every biennium Y (odd) the person sat in, read as years [Y, Y+1].
+    # Every history page in the index is read, so (a) a seat's page is the one holding the member's 2025 record id, never a
+    # name match, and (b) anyone else with a 2025-biennium entry (a member who left during the term) is reported.
+    # Service before 2013: the Wisconsin Blue Book 2025-2026 (Legislative Reference Bureau), chapter "State legislators"
+    # (030_state_legislators.pdf), biographies, "Previous office:" and "Current office:" (prose, election years: "Elected to
+    # Assembly 2010-16" = elected Nov 2010..Nov 2016 = served 2011..2018; a Senate term is 4 years; "in April 2021 special
+    # election" = served from 2021). Blue Book years up to 2012 are added to the history years; Blue Book years from 2013
+    # are only compared with the history pages (a disagreement is a NOTE). Every Blue Book sentence read is printed.
+    # The PDF is read with pdftotext in stream order; each biography is bounded by its "Name, Assembly|Senate District N"
+    # heading (located by the party line under it) and paired with its seat by that heading; its Contact e-mail must carry
+    # the member's surname, and the Blue Book name must carry the roster surname.
+    fold1 = lambda s: re.sub(r'[^a-z ]', ' ', html.unescape(s or '').lower().replace('-', ' ').replace('’', '').replace("'", ''))
+    sur = lambda n: ([w for w in fold1(n).split() if w not in ('jr', 'sr', 'ii', 'iii', 'iv')] or [''])[-1]
+    # 1. who sits now
+    roster = {}
+    for ch, f0 in (('lower', 'assembly'), ('upper', 'senate')):
+        url = f'https://docs.legis.wisconsin.gov/{WI_BIEN}/legislators/{f0}'
+        f = f'{cache}/wi-{f0}-list.html'; fetch(url, f, 80000, 1.5)
+        x = open(f, errors='ignore').read()
+        for b in re.split(r'<div class="rounded (?:odd|even)"', x)[1:]:
+            m = re.search(r'id="district(\d+)"', b); n = re.search(r'<strong><a [^>]*>([^<]+)</a></strong>', b)
+            i = re.search(rf'href="/{WI_BIEN}/legislators/{f0}/(\d+)">Details', b)
+            if not (m and n and i): notes.append(f'WI {f0} list: card not read: {re.sub(r"<[^>]+>", " ", b)[:120]!r}'); continue
+            last, _, first = html.unescape(n.group(1)).partition(',')
+            roster.setdefault((ch, m.group(1)), []).append((f'{first.strip()} {last.strip()}', i.group(1), url))
+    nh = sum(1 for k in roster if k[0] == 'lower'); ns = sum(1 for k in roster if k[0] == 'upper')
+    if nh != 99 or ns != 33: sys.exit(f'WI {WI_BIEN} lists: {nh} Assembly / {ns} Senate districts - not a full legislature; refusing to judge')
+    # 2. the Legislator Histories, all of them
+    f = f'{cache}/wi-legislators-index.html'; fetch('https://docs.legis.wisconsin.gov/legislators', f, 25000, 1.5)
+    idx = re.findall(r'href="/legislators/(\d+)">([^<]+)<', open(f, errors='ignore').read())
+    if len(idx) < 300: sys.exit(f'WI legislator index: {len(idx)} people - not the full index; refusing to judge')
+    hist, by_rec, empty = {}, {}, []
+    for hid, hname in idx:
+        hf = f'{cache}/wi-hist-{hid}.html'; fetch(f'https://docs.legis.wisconsin.gov/legislators/{hid}', hf, 9000, 1.2)
+        hx = open(hf, errors='ignore').read()
+        if 'has been elected to over time' not in hx: sys.exit(f'WI legislators/{hid}: not a legislator history page; refusing to judge')
+        ents = re.findall(r'href="/document/legislator/(\d{4})/(\d+)">(Representative|Senator) ([^<]*?) in (\d{4}) (Assembly|Senate) District (\d+)</a>', hx)
+        if not ents: empty.append(f'{hid} {html.unescape(hname)}')
+        hist[hid] = (html.unescape(hname), ents)
+        for y, rid, t, nm, y2, body, dist in ents:
+            if y != y2 or (t == 'Senator') != (body == 'Senate'): notes.append(f'WI legislators/{hid}: entry not consistent: {(y, rid, t, nm, y2, body, dist)}')
+            by_rec.setdefault((y, rid), set()).add(hid)
+    if empty: notes.append(f'WI: {len(empty)} history pages list no biennium (service before {FIRST_WI} only, or not yet seated); none is a current member: {empty}')
+    cur_ids = {rid for v in roster.values() for _, rid, _ in v}
+    for hid, (hname, ents) in hist.items():  # a 2025-biennium entry for someone not on the current lists: left during the term
+        for y, rid, t, nm, y2, body, dist in ents:
+            if int(y) == WI_BIEN and rid not in cur_ids: notes.append(f'WI: {hname} (legislators/{hid}) has a {WI_BIEN} entry "{t} {nm} {body} District {dist}" but is not on the current lists - read by hand')
+    # 3. the Blue Book biographies
+    pf = f'{cache}/wi-bb-2025-030.pdf'
+    fetch('https://docs.legis.wisconsin.gov/misc/lrb/blue_book/2025_2026/030_state_legislators.pdf', pf, 10_000_000, 1.5)
+    tf = f'{cache}/wi-bb-2025-030.txt'
+    if not os.path.exists(tf): subprocess.run(['pdftotext', pf, tf], check=True)
+    L = [re.sub(r'[\x00-\x08\x0b-\x1f]', ' ', l).strip() for l in open(tf, errors='ignore').read().split('\n')]
+    heads = []
+    for i, l in enumerate(L):
+        if l in ('Republican', 'Democrat', 'Independent') and i >= 1:
+            prev = [j for j in range(i - 1, max(i - 6, -1), -1) if L[j]][:2]  # the 1-2 non-blank lines above
+            for k in (1, 2):
+                hd = ' '.join(L[j] for j in sorted(prev[:k]))
+                m = re.fullmatch(r'(.+?),? (Senate|Assembly) District (\d+)', hd)
+                if m: heads.append((min(prev[:k]), m)); break
+            else: notes.append(f'WI Blue Book: party line {i} without a heading: {L[i - 2:i]!r}')
+    bb = {}
+    for k, (i, m) in enumerate(heads):
+        j = heads[k + 1][0] if k + 1 < len(heads) else len(L)
+        b = re.sub(r'\s+', ' ', re.sub(r'Elected officials: Legislature \| \d+|\d+ \| Wisconsin Blue Book 2025–2026', ' ', ' '.join(L[i:j])))
+        pv = re.search(r'Previous office: (.*?)(?= Current office:| Contact:|$)', b)
+        cu = re.search(r'Current office: (.*?)(?= Committee assignments| Leadership positions| Additional appointments| Contact:|$)', b)
+        em = re.search(r'Contact: (\S+)@legis\.wisconsin\.gov', b)
+        bb.setdefault(('upper' if m.group(2) == 'Senate' else 'lower', m.group(3)), []).append(
+            {'name': m.group(1), 'prev': pv and pv.group(1).strip(), 'cur': cu and cu.group(1).strip(), 'email': em and em.group(1)})
+    if len(bb) != 132: notes.append(f'WI Blue Book: {len(bb)} seats with a biography (132 expected)')
+
+    def yexp(a, b):  # '2010', '16' -> 2016 ; '2005', '8' -> 2008
+        return int(a[:4 - len(b)] + b)
+    def bb_ranges(who, prev, cur, ch_now):
+        out, said, read = {}, [], 0
+        add = lambda c, a, z: out.setdefault(c, []).append([a, min(z, NOW)])
+        for part, txt in (('prev', prev), ('cur', cur)):
+            for sent in re.split(r'(?<=[.)])\s+(?=[A-Z])', txt or ''):
+                for cl in sent.rstrip('.').split(';'):
+                    cl = cl.strip()
+                    if not cl: continue
+                    s = re.sub(r'^(?:Elected|Reelected)(?: to)?(?: the)? ', '', cl)
+                    m = re.match(r'(Assembly|Senate)\b ?(.*)', s)
+                    if cl.startswith('Reelected'):
+                        said.append(f'{part}: {cl!r} -> continuation, not used'); continue
+                    if not m:
+                        said.append(f'{part}: {cl!r} -> another body, ignored'); continue
+                    c = 'upper' if m.group(1) == 'Senate' else 'lower'; T = 4 if c == 'upper' else 2; r = m.group(2).strip()
+                    g = None
+                    if part == 'cur' and c != ch_now: said.append(f'{part}: {cl!r} -> current office in the other chamber; not used'); continue
+                    if (g := re.fullmatch(r'since (?:November )?(\d{4})', r)) and part == 'cur': add(c, int(g.group(1)) + 1, NOW)
+                    elif g := re.fullmatch(r'in ([A-Z][a-z]+) (\d{4}) special election', r):
+                        y = int(g.group(2)); add(c, y, NOW if part == 'cur' else y)
+                        if part == 'prev': notes.append(f'WI {who}: previous-office special election {cl!r} read as the year {y} only')
+                    elif g := re.fullmatch(r'(\d{4})[–-] ?(\d{1,4})(?: \(resigned \d{1,2}/\d{1,2}/(\d{2})\))?', r):
+                        z = yexp(g.group(1), g.group(2)) + T
+                        if g.group(3): z = 2000 + int(g.group(3))
+                        add(c, int(g.group(1)) + 1, NOW if part == 'cur' else z)
+                    elif re.fullmatch(r'\d{4}(?:, \d{4})*', r):
+                        for y in map(int, r.split(', ')): add(c, y + 1, NOW if part == 'cur' else y + T)
+                    elif g := re.fullmatch(r'(?:[A-Z][a-z]+ )?(\d{4}) \(special election\)', r):
+                        y = int(g.group(1)); add(c, y, NOW if part == 'cur' else y)
+                        if part == 'prev': notes.append(f'WI {who}: previous-office special election {cl!r} read as the year {y} only')
+                    elif re.match(r'[A-Z][a-z]+ [A-Z]', r): said.append(f'{part}: {cl!r} -> a leadership title, not used'); continue
+                    else:
+                        said.append(f'{part}: {cl!r} -> NOT READ'); notes.append(f'WI {who}: Blue Book clause not read: {cl!r}'); continue
+                    read += 1; said.append(f'{part}: {cl!r} -> {c} {out[c][-1]}')
+        for c in out:
+            mm = []
+            for a, z in sorted(out[c]):
+                if mm and a <= mm[-1][1] + 1: mm[-1][1] = max(mm[-1][1], z)
+                else: mm.append([a, z])
+            out[c] = mm
+        return out, said, read
+
+    def years(rr): return {y for a, z in rr for y in range(a, z + 1)}
+    def spans(ys):
+        r = []
+        for y in sorted(ys):
+            if r and r[-1][1] == y - 1: r[-1][1] = y
+            else: r.append([y, y])
+        return r
+    pages, nothing = {}, []
+    for ch, dist in sorted(seats_of(prop)):
+        cur = roster.get((ch, dist), [])
+        if len(cur) != 1:
+            pages[(ch, dist)] = {'name': None, 'ranges': {}, 'url': None, 'raw': cur}; notes.append(f'WI {ch} {dist}: list shows {cur or "no member"}'); continue
+        name, rid, lurl = cur[0]
+        hids = sorted(by_rec.get((str(WI_BIEN), rid), set()))
+        if len(hids) != 1:
+            pages[(ch, dist)] = {'name': None, 'ranges': {}, 'url': lurl, 'raw': hids}
+            notes.append(f'WI {ch} {dist} {name}: {len(hids)} history pages hold the {WI_BIEN} record {rid}; not judged'); continue
+        hid = hids[0]; hname, ents = hist[hid]
+        mine = [e for e in ents if int(e[0]) == WI_BIEN and e[1] == rid]
+        if not mine or mine[0][5] != ('Senate' if ch == 'upper' else 'Assembly') or mine[0][6] != dist:
+            notes.append(f'WI {ch} {dist} {name}: history page {hid} gives {mine} for the {WI_BIEN} record; not judged'); name = None
+        hy = {}
+        for y, _, _, _, _, body, _ in ents:
+            if int(y) > NOW: continue
+            c = 'upper' if body == 'Senate' else 'lower'
+            hy.setdefault(c, set()).update({int(y), min(int(y) + 1, NOW)})
+        # the Blue Book biography for this seat
+        bs = bb.get((ch, dist), [])
+        bio = [x for x in bs if sur(x['name']) == sur(name or hname) or sur(name or hname) in fold1(x['name']).split()]
+        braw = None; bry = {}
+        if len(bio) != 1:
+            notes.append(f'WI {ch} {dist} {name}: Blue Book 2025-2026 biography for the seat: {[x["name"] for x in bs]}; pre-{FIRST_WI} years not read')
+        else:
+            x = bio[0]
+            if not x['email'] or sur(name) not in fold1(x['email']).replace(' ', ''):
+                notes.append(f'WI {ch} {dist} {name}: Blue Book Contact e-mail {x["email"]!r} lacks the surname - pairing read by hand')
+            bry, said, nread = bb_ranges(f'{ch} {dist} {name}', x['prev'], x['cur'], ch)
+            for s in said: print(f'  WI bio: {ch} {dist} {x["name"]}: {s}')
+            if not nread: nothing.append(f'{ch} {dist} {x["name"]}'); notes.append(f'WI {ch} {dist} {name}: Blue Book biography yields no legislative years')
+            braw = {'blue_book_name': x['name'], 'previous office': x['prev'], 'current office': x['cur'], 'blue book ranges': bry}
+            for c in set(bry) | set(hy):  # cross-check from FIRST_WI to the year the Blue Book was written (2025)
+                a = {y for y in years(bry.get(c, [])) if FIRST_WI <= y <= WI_BIEN}; b = {y for y in hy.get(c, set()) if FIRST_WI <= y <= WI_BIEN}
+                if a != b: notes.append(f'WI {ch} {dist} {name}: {c} {FIRST_WI}-{WI_BIEN}: Blue Book years {spans(a)} vs history pages {spans(b)} - read by hand')
+        ranges = {}
+        for c in set(hy) | set(bry):
+            ys = set(hy.get(c, set())) | {y for y in years(bry.get(c, [])) if y < FIRST_WI}
+            # a member who entered during a biennium (special election) is listed for the whole biennium: where the Blue
+            # Book's first year in the chamber is the second year of the first history biennium, start there
+            if hy.get(c) and bry.get(c) and min(ys) >= FIRST_WI and bry[c][0][0] == min(ys) + 1 and min(ys) % 2 == 1:
+                notes.append(f'WI {ch} {dist} {name}: {c} starts {bry[c][0][0]} (Blue Book), inside the history biennium {min(ys)}'); ys.discard(min(ys))
+            if ys: ranges[c] = spans(ys)
+        for c, r in ranges.items():
+            if r[0][0] == FIRST_WI and not any(y < FIRST_WI for y in years(bry.get(c, []))) and len(bio) != 1:
+                notes.append(f'WI {ch} {dist} {name}: {c} service reaches {FIRST_WI} (the first history biennium) and no Blue Book biography; may start earlier')
+        if any(len(r) > 1 for r in ranges.values()): notes.append(f'WI {ch} {dist} {name}: service with a gap {ranges} - read by hand')
+        pages[(ch, dist)] = {'name': name, 'ranges': ranges,
+                             'url': f'{lurl} ; https://docs.legis.wisconsin.gov/legislators/{hid} ; Blue Book 2025-2026 030_state_legislators.pdf',
+                             'raw': {'history': [f'{e[2]} {e[3]} in {e[0]} {e[5]} District {e[6]}' for e in ents], 'blue_book': braw}}
+    print(f'WI Blue Book: {len(nothing)} biographies gave no legislative years: {nothing}')
+    return pages
+
 READER = {'KY': (pages_ky, 'the Kentucky General Assembly member profiles (legislature.ky.gov, "Service" line)'),
           'MS': (pages_ms, 'the Mississippi Legislature member gallery for the 2026 session (www.legislature.ms.gov/member) and member files (billstatus.ls.state.ms.us/members, LEG_EXP)'),
           'UT': (pages_ut, f'the Utah Legislature member list (le.utah.gov/data/legislators.json, "serviceStart") and rosters by year (le.utah.gov/asp/roster/roster.asp, {FIRST_UT} to {NOW})'),
@@ -1229,14 +2012,22 @@ READER = {'KY': (pages_ky, 'the Kentucky General Assembly member profiles (legis
           'ME': (pages_me, 'who sits: the Maine House member list for the 133rd Legislature (legislature.maine.gov/house/house/MemberProfiles/List?legislature=133) and the 133rd Maine Senate index and district pages (legislature.maine.gov/senate/senators/9536, legislature.maine.gov/DistrictN); service: the "Legislative Service" Legislature numbers per chamber on each House member profile (house/MemberProfiles/Details/<id>) and Senate district page'),
           'MI': (pages_mi, f'the Michigan Legislature member lists by session (www.legislature.mi.gov/Legislature/Legislators?session=Y-Y+1, Legislative Service Bureau, {FIRST_MI}-{FIRST_MI + 1} to the current session; the current session list, unstarred cards, for who sits now)'),
           'MN': (pages_mn, 'who sits: the Minnesota Legislative Reference Library "Current Legislators" (www.lrl.mn.gov/legdb/current.aspx), each seat confirmed by a 94th-session block on the member record and cross-checked with house.mn.gov/members/list (2025 - 2026) and www.senate.mn/api/members; service: the LRL "Minnesota Legislators Past & Present" member records (www.lrl.mn.gov/legdb/fulldetail?id=N), one block per Legislative Session with body, district and term of office'),
-          'MA': (pages_ma, f'who sits: the Massachusetts Legislature current member lists (malegislature.gov/Legislators/Members/House and /Senate, 194th General Court); service: the Legislature\'s public API member lists and member records by General Court (malegislature.gov/api/GeneralCourts/NNN/LegislativeMembers[/code], GC {FIRST_MA} = 1993-94 to the current GC: Name, Branch), and for members sitting in GC {FIRST_MA} the profile biography (Legislators/Profile/code/Biography)')}
+          'MA': (pages_ma, f'who sits: the Massachusetts Legislature current member lists (malegislature.gov/Legislators/Members/House and /Senate, 194th General Court); service: the Legislature\'s public API member lists and member records by General Court (malegislature.gov/api/GeneralCourts/NNN/LegislativeMembers[/code], GC {FIRST_MA} = 1993-94 to the current GC: Name, Branch), and for members sitting in GC {FIRST_MA} the profile biography (Legislators/Profile/code/Biography)'),
+          'GA': (pages_ga, f'the Georgia General Assembly member lists by regular session (www.legis.ga.gov/members/house and /senate ?session=N, 2001-2002 to 2025-2026; browser-captured, the lists are rendered by JavaScript), joined by legis.ga.gov member id; who sits now: the 2025-2026 list without "(Until ...)" rows, cross-checked with the 2026 Special Session list; before 2001: the member page "Sworn In" date or the member biography PDF (legis.ga.gov/api/document/docs/default-source/bios/)'),
+          'FL': (pages_fl, f'the Florida Legislature\'s own per-term member lists, {FIRST_FL}-{FIRST_FL + 2} to the current term: House rosters with service dates (www.flhouse.gov/Sections/Representatives/representatives.aspx?LegislativeTermId=N, joined by House MemberId) and Senate lists (www.flsenate.gov/Senators/Y-Y+2, joined by Senate person id, with Elected/Resigned dates); who sits now from the 2026-2028 lists; the other chamber from each member\'s own "Legislative Service" lines (flhouse.gov details.aspx and flsenate.gov Senators/2026-2028/S<d>), checked against the other chamber\'s lists by name'),
+          'NC': (pages_nc, f'who sits: the North Carolina General Assembly member lists for the 2025-2026 session (www.ncleg.gov/Members/MemberList/H and /S; cards marked Resigned or Deceased skipped), cross-checked with Members/MemberInfoReport/H and /S; service: the House and Senate Principal Clerks\' per-session lists on the NCGA document site (www.ncleg.gov/Documents/9 and /10, one folder per session {FIRST_NC}-{NOW}: the Senate "Seniority" list and the House "Members Terms" list, webservices.ncleg.gov/ViewDocSiteFile/N), a member named in session Y\'s list served Y-Y+1'),
+          'VA': (pages_va, 'who sits: the Virginia House of Delegates member list (house.vga.virginia.gov/members, 2026 House) and the Senate of Virginia directory (apps.senate.virginia.gov/Senator/index.php); House years: the House Clerk\'s Office history database DOME (history.house.virginia.gov/members?session=273 for the 2026 session, members/<id> "service by session" table); Senate years: each senator\'s page (apps.senate.virginia.gov/Senator/memberpage.php?id=S..., biography "Member of the Senate: ..."), a senator\'s House years from DOME (name search) or else the biography "Member of the House: ..."'),
+          'WI': (pages_wi, f'who sits: the Wisconsin Legislature member lists for the {WI_BIEN} biennium (docs.legis.wisconsin.gov/{WI_BIEN}/legislators/assembly and /senate); service from {FIRST_WI}: the Legislature\'s Legislator Histories (docs.legis.wisconsin.gov/legislators/N, every biennium per chamber and district); service before {FIRST_WI}: the Wisconsin Blue Book 2025-2026 (Legislative Reference Bureau), State legislators biographies, "Previous office" and "Current office" (docs.legis.wisconsin.gov/misc/lrb/blue_book/2025_2026/030_state_legislators.pdf; prose, every sentence printed)')}
 d = json.load(open(proposal)); assert d['state'] == st, d['state']
 pages = READER[st][0](d)
 lo = (lambda a: f'{a - 1}-{UT_LO_MONTHS}') if st == 'UT' else (lambda a: f'{a - 1}-11-01')
 # ME: Legislature n sits in early December of its first year and ends when the next sits, so its last year ends before
 # December: with Dec 31 a span starting at the next swearing-in passed in the outgoing chamber (Faircloth: House 116th,
 # Senate 117th; Open States' House span 1994-12-07..1996-12-03 was judged OK, 2026-12-05).
-hi = (lambda b: f'{b}-11-30') if st == 'ME' else (lambda b: f'{b}-12-31')
+# FL: terms begin and end on general-election day (the 2024-2026 House term ran 11/06/24 - 11/03/26), so a range's
+# last year ends on Nov 1: with Dec 31 a span starting on election day passed in the outgoing chamber (planted control:
+# Tom Leek, House span moved to 2024-11-05, 2026-12-05).
+hi = (lambda b: f'{b}-11-30') if st == 'ME' else (lambda b: f'{b}-11-01') if st == 'FL' else (lambda b: f'{b}-12-31')
 import unicodedata  # fold accents to their base letter: 'Gámez' is 'gamez', not 'g mez' (TX, 2026-12-05)
 fold = lambda s: re.sub(r'[^a-z ]', ' ', unicodedata.normalize('NFKD', (s or '').lower().replace('-', ' ')).encode('ascii', 'ignore').decode())
 out, tally = {}, {}
