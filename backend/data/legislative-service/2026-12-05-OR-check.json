@@ -1,0 +1,2969 @@
+{
+ "proposal": "data/legislative-service/2026-12-05-OR-proposal.json",
+ "source": "who sits: the Oregon Legislature's OLIS legislator list for the 2025-2026 interim (api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators, the default session; terms begin the second Monday in January, Or. Const. art. IV, sec. 4), checked seat by seat against the Legislature's website member lists (www.oregonlegislature.gov/senate/Pages/SenatorsAll.aspx, /house/Pages/RepresentativesAll.aspx); service from 2007: the OLIS Legislators list of every session (a member on a list in a biennium served both its years), with OLIS floor votes (MeasureVotes, by VoteName) for a year a list leaves out; service before 2007: the Oregon State Archives (Secretary of State) Oregon Legislators and Staff Guide, one PDF per session 1985-2005 (records.sos.state.or.us/ORSOSWebDrawer/Record/<id>/File/document), matched by surname and given name",
+ "checked": 90,
+ "tally": {
+  "person ON-ROSTER": 90,
+  "span OK": 102,
+  "span UNKNOWN": 6,
+  "person INCOMPLETE": 25
+ },
+ "notes": [
+  "OR S-26: the 2025-2026 interim list also holds ['Daniel Bonham'] (left); the website names ['Christine Drazan']",
+  "OR S-27: OLIS 2025I1 Anthony Broadman vs website ['Anthony Braodman']: surname spelled differently; OLIS taken",
+  "OR lower 21 Kevin Mannix: Archives guide entries ['1989 House \"Mannix, Kevin\"', '1990 House \"Mannix, Kevin\"', '1991 House \"Mannix, Kevin Leese\"', '1992 House \"Mannix, Kevin L.\"', '1993 House \"Mannix, Kevin\"', '1995 House \"Mannix, Kevin\"', '1995 House \"Mannix, Kevin\"', '1996 House \"Mannix, Kevin\"', '1999 House \"Mannix, Kevin\"'] end before 2021, apart from the OLIS years (from 2023); possibly a namesake - not taken",
+  "OR upper 6 Cedric Hayden: Archives guide entries ['1985 House \"Hayden, Cedric\"', '1987 House \"Hayden, Cedric\"', '1989 House \"Hayden, Cedric\"', '1990 House \"Hayden, Cedric\"', '1991 House \"Hayden, Cedric\"', '1992 House \"Hayden, Cedric\"', '1993 House \"Hayden, Cedric\"', '1995 House \"Hayden, Cedric\"', '1995 House \"Hayden, Cedric\"', '1996 House \"Hayden, Cedric\"', '2001 House \"Hayden, Cedric\"', '2002 House \"Hayden, Cedric\"'] end before 2013, apart from the OLIS years (from 2015); possibly a namesake - not taken",
+  "OR upper 9 Fred Girod: Archives guide entries ['1993 House \"Girod, Fred\"'] end before 2005, apart from the OLIS years (from 2007); possibly a namesake - not taken"
+ ],
+ "people": {
+  "13ce589f-756e-4968-881f-c8cc95dae404": {
+   "full_name": "Noah Robinson",
+   "seat": "upper-2",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Noah Robinson",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "upper: 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "2",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "21b454d4-e6a5-48fe-9bd1-0da84f2a1a39": {
+   "full_name": "Jeff Golden",
+   "seat": "upper-3",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Jeff Golden",
+   "page_ranges": {
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "upper: 2019I1 2019R1 2020R1 2020S1 2020S2 2020S3 2021I1 2021R1 2021S1 2021S2 2022R1 2023I1 2023R1 2024R1 2024S1 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "3",
+     "service_start": "2019-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "b6f5cd9e-a9d2-44ff-9027-0d931765f378": {
+   "full_name": "Floyd Prozanski",
+   "seat": "upper-4",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Floyd Prozanski",
+   "page_ranges": {
+    "upper": [
+     [
+      2005,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      1995,
+      2000
+     ],
+     [
+      2003,
+      2004
+     ]
+    ]
+   },
+   "page_raw": "upper: 2007I1 2007R1 2008S1 2009I1 2009R1 2010S1 2011I1 2011R1 2012R1 2012S1 2013I1 2013R1 2013S1 2014R1 2015I1 2015R1 2016R1 2017I1 2017R1 2018R1 2018S1 2019I1 2019R1 2020R1 2020S1 2020S2 2020S3 2021I1 2021R1 2021S1 2021S2 2022R1 2023I1 2023R1 2024R1 2024S1 2025I1 2025R1 2025S1 2026R1; guide: 1995 House \"Prozanski, Floyd\" 1995 House \"Prozanski, Floyd\" 1996 House \"Prozanski, Floyd\" 1997 House \"Prozanski, Floyd\" 1999 House \"Prozanski, Floyd Eugene, Lane\" 2003 House \"Prozanski, Floyd\" 2005 Senate \"Prozanski, Floyd\"",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "4",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [
+    "lower from 1995"
+   ],
+   "earliest_service": 1995
+  },
+  "d9803822-6bf8-437d-aa4b-d7e6b4a67b7c": {
+   "full_name": "Dick Anderson",
+   "seat": "upper-5",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Dick Anderson",
+   "page_ranges": {
+    "upper": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "upper: 2021I1 2021R1 2021S1 2021S2 2022R1 2023I1 2023R1 2024R1 2024S1 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "5",
+     "service_start": "2021-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "d3dedaa7-bda5-4e3d-af18-6214719d6e1e": {
+   "full_name": "Cedric Hayden",
+   "seat": "upper-6",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Cedric Hayden",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2022
+     ]
+    ],
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2015I1 2015R1 2016R1 2017I1 2017R1 2018R1 2018S1 2019I1 2019R1 2020R1 2020S1 2020S2 2020S3 2021I1 2021R1 2021S1 2021S2 2022R1; upper: 2023I1 2023R1 2024R1 2024S1 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "6",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "7",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-09",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "bef7b04c-a2ba-4daf-9359-ae1ae0e38e9e": {
+   "full_name": "James I. Manning Jr.",
+   "seat": "upper-7",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "James Manning Jr.",
+   "page_ranges": {
+    "upper": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "upper: 2015I1 2017I1 2017R1 2018R1 2018S1 2019I1 2019R1 2020R1 2020S1 2020S2 2020S3 2021I1 2021R1 2021S1 2021S2 2022R1 2023I1 2023R1 2024R1 2024S1 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "7",
+     "service_start": "2016-12-15",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "upper from 2015"
+   ],
+   "earliest_service": 2015
+  },
+  "1ca1abf1-9523-499c-b644-0b32c61257c6": {
+   "full_name": "Sara Gelser Blouin",
+   "seat": "upper-8",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Sara Gelser Blouin",
+   "page_ranges": {
+    "lower": [
+     [
+      2007,
+      2014
+     ]
+    ],
+    "upper": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2007I1 2007R1 2008S1 2009I1 2009R1 2010S1 2011I1 2011R1 2012R1 2012S1 2013I1 2013R1 2013S1 2014R1; upper: 2015I1 2015R1 2016R1 2017I1 2017R1 2018R1 2018S1 2019I1 2019R1 2020R1 2020S1 2020S2 2020S3 2021I1 2021R1 2021S1 2021S2 2022R1 2023I1 2023R1 2024R1 2024S1 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "8",
+     "service_start": "2015-01-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2007"
+   ],
+   "earliest_service": 2007
+  },
+  "6b107b84-afbe-4141-8951-bafb65543dda": {
+   "full_name": "Fred Girod",
+   "seat": "upper-9",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Fred Girod",
+   "page_ranges": {
+    "upper": [
+     [
+      2007,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2007,
+      2008
+     ]
+    ]
+   },
+   "page_raw": "upper: 2007I1 2008S1 2009I1 2009R1 2010S1 2011I1 2011R1 2012R1 2012S1 2013I1 2013R1 2013S1 2014R1 2015I1 2015R1 2016R1 2017I1 2017R1 2018R1 2018S1 2019I1 2019R1 2020R1 2020S1 2020S2 2020S3 2021I1 2021R1 2021S1 2021S2 2022R1 2023I1 2023R1 2024R1 2024S1 2025I1 2025R1 2025S1 2026R1; lower: 2007R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "9",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [
+    "lower from 2007"
+   ],
+   "earliest_service": 2007
+  },
+  "631cc414-8793-42ec-b883-594ed7f0b249": {
+   "full_name": "Deb Patterson",
+   "seat": "upper-10",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Deb Patterson",
+   "page_ranges": {
+    "upper": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "upper: 2021I1 2021R1 2021S1 2021S2 2022R1 2023I1 2023R1 2024R1 2024S1 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "10",
+     "service_start": "2021-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "b548a0f7-5086-4124-a510-49ef8f60f515": {
+   "full_name": "Kim Thatcher",
+   "seat": "upper-11",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Kim Thatcher",
+   "page_ranges": {
+    "lower": [
+     [
+      2005,
+      2014
+     ]
+    ],
+    "upper": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2007I1 2007R1 2008S1 2009I1 2009R1 2010S1 2011I1 2011R1 2012R1 2012S1 2013I1 2013R1 2013S1 2014R1; upper: 2015I1 2015R1 2016R1 2017I1 2017R1 2018R1 2018S1 2019I1 2019R1 2020R1 2020S1 2020S2 2020S3 2021I1 2021R1 2021S1 2021S2 2022R1 2023I1 2023R1 2024R1 2024S1 2025I1 2025R1 2025S1 2026R1; guide: 2005 House \"Thatcher, Kim\"",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "11",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "13",
+     "service_start": "2015-01-12",
+     "start_precision": "day",
+     "service_end": "2023-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "25",
+     "service_start": "2005-01-10",
+     "start_precision": "day",
+     "service_end": "2015-01-11",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2005
+  },
+  "0c228d44-a876-4371-bdfd-13fdfd8ea9b6": {
+   "full_name": "Bruce Starr",
+   "seat": "upper-12",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Bruce Starr",
+   "page_ranges": {
+    "upper": [
+     [
+      2003,
+      2014
+     ],
+     [
+      2025,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      1999,
+      2002
+     ]
+    ]
+   },
+   "page_raw": "upper: 2007I1 2007R1 2008S1 2009I1 2009R1 2010S1 2011I1 2011R1 2012R1 2012S1 2013I1 2013R1 2013S1 2014R1 2025I1 2025R1 2025S1 2026R1; guide: 1999 House \"Starr, Bruce\" 2001 House \"Starr, Bruce\" 2002 House \"Starr, Bruce\" 2003 Senate \"Starr, Bruce\" 2005 Senate \"Starr, Bruce\"",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "12",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "15",
+     "service_start": "2011-01-01",
+     "start_precision": "day",
+     "service_end": "2014-12-31",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "upper from 2003",
+    "lower from 1999"
+   ],
+   "earliest_service": 1999
+  },
+  "dcdc002c-8fd6-415a-a30a-8fc70c83d9ff": {
+   "full_name": "Courtney Neron Misslin",
+   "seat": "upper-13",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Courtney Neron Misslin",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2025
+     ]
+    ],
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2019I1 2019R1 2020R1 2020S1 2020S2 2020S3 2021I1 2021R1 2021S1 2021S2 2022R1 2023I1 2023R1 2024R1 2024S1 2025R1 vote 2025-01-13; upper: 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "13",
+     "service_start": "2025-05-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "26",
+     "service_start": "2019-01-14",
+     "start_precision": "day",
+     "service_end": "2021-01-11",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "26",
+     "service_start": "2021-01-11",
+     "start_precision": "day",
+     "service_end": "2023-01-09",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "26",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": "2025-01-13",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "26",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": "2025-05-09",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "529ea93b-c234-4df5-ae22-6ba32d0ae9a4": {
+   "full_name": "Kate Lieber",
+   "seat": "upper-14",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Kate Lieber",
+   "page_ranges": {
+    "upper": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "upper: 2021I1 2021R1 2021S1 2021S2 2022R1 2023I1 2023R1 2024R1 2024S1 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "14",
+     "service_start": "2021-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "fa9d50e7-7e9b-4eed-b105-bf8277b51f95": {
+   "full_name": "Janeen Sollman",
+   "seat": "upper-15",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Janeen Sollman",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2022
+     ]
+    ],
+    "upper": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2017I1 2017R1 2018R1 2018S1 2019I1 2019R1 2020R1 2020S1 2020S2 2020S3 2021R1 2021S1 2021S2; upper: 2021I1 2022R1 2023I1 2023R1 2024R1 2024S1 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "15",
+     "service_start": "2022-01-21",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2017",
+    "upper from 2021"
+   ],
+   "earliest_service": 2017
+  },
+  "d34df5c8-9534-4472-814d-971adff16f50": {
+   "full_name": "Suzanne Weber",
+   "seat": "upper-16",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Suzanne Weber",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2022
+     ]
+    ],
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2021I1 2021R1 2021S1 2021S2 2022R1; upper: 2023I1 2023R1 2024R1 2024S1 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "16",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2021"
+   ],
+   "earliest_service": 2021
+  },
+  "d910cf6e-7d70-4b0c-b883-2fe2dcb185b6": {
+   "full_name": "Lisa Reynolds",
+   "seat": "upper-17",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Lisa Reynolds",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2024
+     ]
+    ],
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2021I1 2021R1 2021S1 2021S2 2022R1 2023R1 2024R1; upper: 2023I1 2024S1 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "17",
+     "service_start": "2024-12-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2021",
+    "upper from 2023"
+   ],
+   "earliest_service": 2021
+  },
+  "95300e6e-ea4e-47f9-8a24-5f6f762d5c73": {
+   "full_name": "Wlnsvey Campos",
+   "seat": "upper-18",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Wlnsvey Campos",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2022
+     ]
+    ],
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2021I1 2021R1 2021S1 2021S2 2022R1; upper: 2023I1 2023R1 2024R1 2024S1 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "18",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2021"
+   ],
+   "earliest_service": 2021
+  },
+  "ae7e8d67-e8a4-49a7-bb5c-715c99168374": {
+   "full_name": "David Brock Smith",
+   "seat": "upper-1",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "David Brock Smith",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2022
+     ]
+    ],
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2017I1 2017R1 2018R1 2018S1 2019I1 2019R1 2020R1 2020S1 2020S2 2020S3 2021I1 2021R1 2021S1 2021S2 2022R1; upper: 2023I1 2023R1 2024R1 2024S1 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "1",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2017"
+   ],
+   "earliest_service": 2017
+  },
+  "14faa864-de9f-497f-a78a-db41f42ee5e0": {
+   "full_name": "Rob Wagner",
+   "seat": "upper-19",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Rob Wagner",
+   "page_ranges": {
+    "upper": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "upper: 2017I1 2018R1 2018S1 2019I1 2019R1 2020R1 2020S1 2020S2 2020S3 2021I1 2021R1 2021S1 2021S2 2022R1 2023I1 2023R1 2024R1 2024S1 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "19",
+     "service_start": "2018-01-31",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "upper from 2017"
+   ],
+   "earliest_service": 2017
+  },
+  "be46ed6d-363e-46f4-89d4-c95d9af67db1": {
+   "full_name": "Mark Meek",
+   "seat": "upper-20",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Mark Meek",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2022
+     ]
+    ],
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2017I1 2017R1 2018R1 2018S1 2019I1 2019R1 2020R1 2020S1 2020S2 2020S3 2021I1 2021R1 2021S1 2021S2 2022R1; upper: 2023I1 2023R1 2024R1 2024S1 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "20",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2017"
+   ],
+   "earliest_service": 2017
+  },
+  "4b4702e0-3b88-4fd0-aa17-aa379be0dbac": {
+   "full_name": "Kathleen Taylor",
+   "seat": "upper-21",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Kathleen Taylor",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2016
+     ]
+    ],
+    "upper": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2015I1 2015R1 2016R1; upper: 2017I1 2017R1 2018R1 2018S1 2019I1 2019R1 2020R1 2020S1 2020S2 2020S3 2021I1 2021R1 2021S1 2021S2 2022R1 2023I1 2023R1 2024R1 2024S1 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "21",
+     "service_start": "2017-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "41",
+     "service_start": "2015-01-01",
+     "start_precision": "day",
+     "service_end": "2016-12-31",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "ae4b1163-e9a7-4529-a8f2-5610f6c93cbd": {
+   "full_name": "Lew Frederick",
+   "seat": "upper-22",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Lew Frederick",
+   "page_ranges": {
+    "lower": [
+     [
+      2009,
+      2016
+     ]
+    ],
+    "upper": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2009I1 2010S1 2011I1 2011R1 2012R1 2012S1 2013I1 2013R1 2013S1 2014R1 2015I1 2015R1 2016R1; upper: 2017I1 2017R1 2018R1 2018S1 2019I1 2019R1 2020R1 2020S1 2020S2 2020S3 2021I1 2021R1 2021S1 2021S2 2022R1 2023I1 2023R1 2024R1 2024S1 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "22",
+     "service_start": "2017-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "43",
+     "service_start": "2011-01-01",
+     "start_precision": "day",
+     "service_end": "2016-12-31",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2009"
+   ],
+   "earliest_service": 2009
+  },
+  "80ed3ab4-f7f6-4738-a9b7-49e6f52ad61e": {
+   "full_name": "Khanh Pham",
+   "seat": "upper-23",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Khanh Pham",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2024
+     ]
+    ],
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2021I1 2021R1 2021S1 2021S2 2022R1 2023I1 2023R1 2024R1 2024S1; upper: 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "23",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2021"
+   ],
+   "earliest_service": 2021
+  },
+  "a703adb5-1086-471b-ba8b-2dbeddd8102b": {
+   "full_name": "Kayse Jama",
+   "seat": "upper-24",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Kayse Jama",
+   "page_ranges": {
+    "upper": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "upper: 2021I1 2021R1 2021S1 2021S2 2022R1 2023I1 2023R1 2024R1 2024S1 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "24",
+     "service_start": "2021-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "22a1e980-4f15-435d-a0c4-1a08202d6bb5": {
+   "full_name": "Chris Gorsek",
+   "seat": "upper-25",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Chris Gorsek",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2020
+     ]
+    ],
+    "upper": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2013I1 2013R1 2013S1 2014R1 2015I1 2015R1 2016R1 2017I1 2017R1 2018R1 2018S1 2019I1 2019R1 2020R1 2020S1 2020S2 2020S3; upper: 2021I1 2021R1 2021S1 2021S2 2022R1 2023I1 2023R1 2024R1 2024S1 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "25",
+     "service_start": "2021-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2013"
+   ],
+   "earliest_service": 2013
+  },
+  "402a00be-71c3-4584-b29f-bf493365bffb": {
+   "full_name": "Christine Drazan",
+   "seat": "upper-26",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Christine Drazan",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2022
+     ],
+     [
+      2025,
+      2026
+     ]
+    ],
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2019I1 2019R1 2020R1 2020S1 2020S2 2020S3 2021R1 2021S1 2021S2 2025R1 2025S1; upper: 2025I1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "26",
+     "service_start": "2025-10-23",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "51",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": "2025-10-23",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "39",
+     "service_start": "2019-01-14",
+     "start_precision": "day",
+     "service_end": "2022-01-31",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "3af0dfad-d1a1-4c91-a859-6f17c5e238b9": {
+   "full_name": "Anthony Broadman",
+   "seat": "upper-27",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Anthony Broadman",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "upper: 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "27",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "50eab431-7b51-4a56-acaa-61af3509c298": {
+   "full_name": "Diane Linthicum",
+   "seat": "upper-28",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Diane Linthicum",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "upper: 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "28",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "86d23630-36ff-48a7-b2ac-6071a0cabd64": {
+   "full_name": "Todd Nash",
+   "seat": "upper-29",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Todd Nash",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "upper: 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "29",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "252a2adf-68a5-4b5a-9024-d5635e2fbd88": {
+   "full_name": "Mike McLane",
+   "seat": "upper-30",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Mike McLane",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2020
+     ]
+    ],
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2011I1 2011R1 2012R1 2012S1 2013I1 2013R1 2013S1 2014R1 2015I1 2015R1 2016R1 2017I1 2017R1 2018R1 2018S1 2019R1; upper: 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "30",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "55",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2019-07-01",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  },
+  "0e3b9216-cfb9-411f-b80e-684ccaae593f": {
+   "full_name": "Court Boice",
+   "seat": "lower-1",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Court Boice",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2023I1 2023R1 2024R1 2024S1 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "1",
+     "service_start": "2023-02-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "558e9c8c-5e52-4685-9e24-1367810f8030": {
+   "full_name": "Virgle Osborne",
+   "seat": "lower-2",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Virgle Osborne",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2023I1 2023R1 2024R1 2024S1 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "2",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "f74bb46f-4e4a-47c0-a3d7-285e57cf8d4d": {
+   "full_name": "Dwayne Yunker",
+   "seat": "lower-3",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Dwayne Yunker",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2023I1 2024R1 2024S1 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "3",
+     "service_start": "2023-12-27",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "35d2729c-b754-4fad-b124-10ee437a116f": {
+   "full_name": "Alek Skarlatos",
+   "seat": "lower-4",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Alek Skarlatos",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "4",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "03af5908-a069-4ab7-91db-2f388a885bf9": {
+   "full_name": "Pam Marsh",
+   "seat": "lower-5",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Pam Marsh",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2017I1 2017R1 2018R1 2018S1 2019I1 2019R1 2020R1 2020S1 2020S2 2020S3 2021I1 2021R1 2021S1 2021S2 2022R1 2023I1 2023R1 2024R1 2024S1 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "5",
+     "service_start": "2017-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "3778353d-cbc9-43cf-866a-a7c01397503a": {
+   "full_name": "Kim Wallan",
+   "seat": "lower-6",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Kim Wallan",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2019I1 2019R1 2020R1 2020S1 2020S2 2020S3 2021I1 2021R1 2021S1 2021S2 2022R1 2023I1 2023R1 2024R1 2024S1 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "6",
+     "service_start": "2019-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "f2b4e1d0-9603-42fd-b2b7-fefd7905ec3d": {
+   "full_name": "John Lively",
+   "seat": "lower-7",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "John Lively",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2013I1 2013R1 2013S1 2014R1 2015I1 2015R1 2016R1 2017I1 2017R1 2018R1 2018S1 2019I1 2019R1 2020R1 2020S1 2020S2 2020S3 2021I1 2021R1 2021S1 2021S2 2022R1 2023I1 2023R1 2024R1 2024S1 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "7",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "12",
+     "service_start": "2013-01-14",
+     "start_precision": "day",
+     "service_end": "2023-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "763d9c0d-e1a4-4ddd-b919-b1a70d1f99ac": {
+   "full_name": "Lisa Fragala",
+   "seat": "lower-8",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Lisa Fragala",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "8",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "d5386673-4244-44ca-8e54-e1af61803f6e": {
+   "full_name": "Boomer Wright",
+   "seat": "lower-9",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Boomer Wright",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2021I1 2021R1 2021S1 2021S2 2022R1 2023I1 2023R1 2024R1 2024S1 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "9",
+     "service_start": "2021-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "00ddecfd-648a-4118-82e6-a60327068b32": {
+   "full_name": "David Gomberg",
+   "seat": "lower-10",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "David Gomberg",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2013I1 2013R1 2013S1 2014R1 2015I1 2015R1 2016R1 2017I1 2017R1 2018R1 2018S1 2019I1 2019R1 2020R1 2020S1 2020S2 2020S3 2021I1 2021R1 2021S1 2021S2 2022R1 2023I1 2023R1 2024R1 2024S1 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "10",
+     "service_start": "2013-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "c854f51f-0ab0-4b46-9397-596501e3ee67": {
+   "full_name": "Jami Cate",
+   "seat": "lower-11",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Jami Cate",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2021I1 2021R1 2021S1 2021S2 2022R1 2023I1 2023R1 2024R1 2024S1 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "11",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "17",
+     "service_start": "2021-01-11",
+     "start_precision": "day",
+     "service_end": "2023-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "f3fb09eb-adb0-4543-b6a2-32f90003569b": {
+   "full_name": "Darin Harbick",
+   "seat": "lower-12",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Darin Harbick",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "12",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "ca404c61-11af-43d9-9563-07dde3f7b8e7": {
+   "full_name": "Nancy Nathanson",
+   "seat": "lower-13",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Nancy Nathanson",
+   "page_ranges": {
+    "lower": [
+     [
+      2007,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2007I1 2007R1 2008S1 2009I1 2009R1 2010S1 2011I1 2011R1 2012R1 2012S1 2013I1 2013R1 2013S1 2014R1 2015I1 2015R1 2016R1 2017I1 2017R1 2018R1 2018S1 2019I1 2019R1 2020R1 2020S1 2020S2 2020S3 2021I1 2021R1 2021S1 2021S2 2022R1 2023I1 2023R1 2024R1 2024S1 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "13",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2007
+  },
+  "24398310-8e0c-487e-a11c-253e3060f77c": {
+   "full_name": "Julie Fahey",
+   "seat": "lower-14",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Julie Fahey",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2017I1 2017R1 2018R1 2018S1 2019I1 2019R1 2020R1 2020S1 2020S2 2020S3 2021I1 2021R1 2021S1 2021S2 2022R1 2023I1 2023R1 2024R1 2024S1 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "14",
+     "service_start": "2017-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "4919fd6a-c250-47b2-a37d-37b1eec8c63d": {
+   "full_name": "Shelly Boshart Davis",
+   "seat": "lower-15",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Shelly Boshart Davis",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2019I1 2019R1 2020R1 2020S1 2020S2 2020S3 2021I1 2021R1 2021S1 2021S2 2022R1 2023I1 2023R1 2024R1 2024S1 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "15",
+     "service_start": "2019-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "2a116530-8d06-41b5-b965-50d943eae8c2": {
+   "full_name": "Sarah Finger McDonald",
+   "seat": "lower-16",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Sarah McDonald",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "16",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "ea9746ba-9fd2-4622-b781-b3ed35d18d17": {
+   "full_name": "Ed Diehl",
+   "seat": "lower-17",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Ed Diehl",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2023I1 2023R1 2024R1 2024S1 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "17",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "aa57168d-58b8-4f70-a937-09fdaf18b325": {
+   "full_name": "Rick Lewis",
+   "seat": "lower-18",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Rick Lewis",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2017I1 2017R1 2018R1 2018S1 2019I1 2019R1 2020R1 2020S1 2020S2 2020S3 2021I1 2021R1 2021S1 2021S2 2022R1 2023I1 2023R1 2024R1 2024S1 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "18",
+     "service_start": "2017-02-22",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "5b81e68c-3ec3-4c81-9f1b-010db86da9c0": {
+   "full_name": "Tom Andersen",
+   "seat": "lower-19",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Tom Andersen",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2023I1 2023R1 2024R1 2024S1 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "19",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "e5c0549e-4454-4cea-b7dc-67eb17d28b49": {
+   "full_name": "Paul Evans",
+   "seat": "lower-20",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Paul Evans",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2015I1 2015R1 2016R1 2017I1 2017R1 2018R1 2018S1 2019I1 2019R1 2020R1 2020S1 2020S2 2020S3 2021I1 2021R1 2021S1 2021S2 2022R1 2023I1 2023R1 2024R1 2024S1 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "20",
+     "service_start": "2015-01-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "2edbb7a5-a798-4088-8939-7b44b51e682c": {
+   "full_name": "Kevin Mannix",
+   "seat": "lower-21",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Kevin Mannix",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2023I1 2023R1 2024R1 2024S1 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "21",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "7360da53-a6df-42d9-89b4-fff76af23de6": {
+   "full_name": "Lesly Mu\u00f1oz",
+   "seat": "lower-22",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Lesly Mu\u00f1oz",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "22",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "0cd6ccff-e02d-4cbe-a1df-381226292840": {
+   "full_name": "Anna Scharf",
+   "seat": "lower-23",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Anna Scharf",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2021I1 2021S1 2021S2 2022R1 2023I1 2023R1 2024R1 2024S1 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "23",
+     "service_start": "2021-07-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "7bba19f8-0a1f-4ee2-852f-63bb38ffef6e": {
+   "full_name": "Lucetta Elmer",
+   "seat": "lower-24",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Lucetta Elmer",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2023I1 2023R1 2024R1 2024S1 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "24",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "5e29b685-1f2e-4963-83a8-a7bde5b5250e": {
+   "full_name": "Ben Bowman",
+   "seat": "lower-25",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Ben Bowman",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2023I1 2023R1 2024R1 2024S1 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "25",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "0d5a4aeb-121f-461c-b379-a8a00c3b1ba1": {
+   "full_name": "Sue Rieke Smith",
+   "seat": "lower-26",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Sue Rieke Smith",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "26",
+     "service_start": "2025-06-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "40ecc3a4-ca59-48c4-8b17-634cc385bc9a": {
+   "full_name": "Ken Helm",
+   "seat": "lower-27",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Ken Helm",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2015I1 2015R1 2016R1 2017I1 2017R1 2018R1 2018S1 2019I1 2019R1 2020R1 2020S1 2020S2 2020S3 2021I1 2021R1 2021S1 2021S2 2022R1 2023I1 2023R1 2024R1 2024S1 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "27",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "34",
+     "service_start": "2015-01-12",
+     "start_precision": "day",
+     "service_end": "2023-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "c5640f05-239a-47fd-97f3-e284859c1cc9": {
+   "full_name": "Dacia Grayber",
+   "seat": "lower-28",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Dacia Grayber",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2021I1 2021R1 2021S1 2021S2 2022R1 2023I1 2023R1 2024R1 2024S1 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "28",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2021"
+   ],
+   "earliest_service": 2021
+  },
+  "3fbaa80c-be2d-411f-a3ab-95add9ae6c84": {
+   "full_name": "Susan McLain",
+   "seat": "lower-29",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Susan McLain",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2015I1 2015R1 2016R1 2017I1 2017R1 2018R1 2018S1 2019I1 2019R1 2020R1 2020S1 2020S2 2020S3 2021I1 2021R1 2021S1 2021S2 2022R1 2023I1 2023R1 2024R1 2024S1 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "29",
+     "service_start": "2015-01-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "f2bc3bbf-0d29-4ad9-b675-9c53cf081969": {
+   "full_name": "Nathan Sosa",
+   "seat": "lower-30",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Nathan Sosa",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2021I1 2022R1 2023I1 2023R1 2024R1 2024S1 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "30",
+     "service_start": "2022-02-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2021"
+   ],
+   "earliest_service": 2021
+  },
+  "eab1011b-0cf3-4538-8842-292e7ab22291": {
+   "full_name": "Darcey Edwards",
+   "seat": "lower-31",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Darcey Edwards",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "31",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "cd8e1e6b-bd17-44e0-a8a3-deffc2f5982e": {
+   "full_name": "Cyrus Javadi",
+   "seat": "lower-32",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Cyrus Javadi",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2023I1 2023R1 2024R1 2024S1 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "32",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "2b9da845-9fab-406f-97c3-1afe895c254b": {
+   "full_name": "Shannon Isadore",
+   "seat": "lower-33",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Shannon Isadore",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2023I1 2024S1 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "33",
+     "service_start": "2024-09-27",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2023"
+   ],
+   "earliest_service": 2023
+  },
+  "bcc608a3-abf0-4a30-9c4b-0721dcf04be5": {
+   "full_name": "Mari Watanabe",
+   "seat": "lower-34",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Mari Watanabe",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "34",
+     "service_start": "2025-01-19",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "62decede-7149-40a1-a68a-16e2d3eb62a6": {
+   "full_name": "Farrah Chaichi",
+   "seat": "lower-35",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Farrah Chaichi",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2023I1 2023R1 2024R1 2024S1 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "35",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "2e668344-f025-489a-b870-1803269c11fc": {
+   "full_name": "Hai Pham",
+   "seat": "lower-36",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Hai Pham",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2023I1 2023R1 2024R1 2024S1 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "36",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "b5d3a442-3229-412a-8da4-e8eb8b9fdb3a": {
+   "full_name": "Jules Walters",
+   "seat": "lower-37",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Jules Walters",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2023I1 2023R1 2024R1 2024S1 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "37",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "73519742-09c3-4204-871b-076ff1397a14": {
+   "full_name": "Daniel Nguy\u1ec5n",
+   "seat": "lower-38",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Daniel Nguyen",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2023I1 2023R1 2024R1 2024S1 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "38",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "0bffa985-c83b-41c3-8901-19b7dac86cd7": {
+   "full_name": "April Dobson",
+   "seat": "lower-39",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "April Dobson",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "39",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "14896652-e36b-4823-afb0-e92e3338929c": {
+   "full_name": "Annessa Hartman",
+   "seat": "lower-40",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Annessa Hartman",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2023I1 2023R1 2024R1 2024S1 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "40",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "36db8c55-4b20-408c-bd99-b8488d0ef344": {
+   "full_name": "Mark Gamba",
+   "seat": "lower-41",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Mark Gamba",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2023I1 2023R1 2024R1 2024S1 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "41",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "c5c49832-aa2d-477e-b44e-d6059a98d426": {
+   "full_name": "Rob Nosse",
+   "seat": "lower-42",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Rob Nosse",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2013I1 2015I1 2015R1 2016R1 2017I1 2017R1 2018R1 2018S1 2019I1 2019R1 2020R1 2020S1 2020S2 2020S3 2021I1 2021R1 2021S1 2021S2 2022R1 2023I1 2023R1 2024R1 2024S1 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "42",
+     "service_start": "2014-07-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2013"
+   ],
+   "earliest_service": 2013
+  },
+  "051b4e9a-6966-45b3-9b65-e23ad4672364": {
+   "full_name": "Tawna D. Sanchez",
+   "seat": "lower-43",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Tawna Sanchez",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2017I1 2017R1 2018R1 2018S1 2019I1 2019R1 2020R1 2020S1 2020S2 2020S3 2021I1 2021R1 2021S1 2021S2 2022R1 2023I1 2023R1 2024R1 2024S1 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "43",
+     "service_start": "2017-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "0f7439ad-5832-42e9-a1c5-75f1720e14d3": {
+   "full_name": "Travis Nelson",
+   "seat": "lower-44",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Travis Nelson",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2021I1 2022R1 2023I1 2023R1 2024R1 2024S1 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "44",
+     "service_start": "2022-02-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2021"
+   ],
+   "earliest_service": 2021
+  },
+  "9ada0539-e66c-444f-b220-86a8138b5277": {
+   "full_name": "Th\u1ee7y Tr\u1ea7n",
+   "seat": "lower-45",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Thuy Tran",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2023I1 2023R1 2024R1 2024S1 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "45",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "d3371858-924e-4f76-b756-f2d7bb3c9b8d": {
+   "full_name": "Willy Chotzen",
+   "seat": "lower-46",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Willy Chotzen",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "46",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "a5a3918c-3e24-44fa-9573-440436a05b04": {
+   "full_name": "Andrea Valderrama",
+   "seat": "lower-47",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Andrea Valderrama",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2021I1 2021R1 2021S1 2021S2 2022R1 2023I1 2023R1 2024R1 2024S1 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "47",
+     "service_start": "2021-04-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "e0b21a1d-8c55-4aa9-a58a-d6b69db9f716": {
+   "full_name": "Lamar Wise",
+   "seat": "lower-48",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Lamar Wise",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2025I1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "48",
+     "service_start": "2025-11-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "37247ac1-5444-4fdd-b58e-123b5db4d0fe": {
+   "full_name": "Zach Hudson",
+   "seat": "lower-49",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Zach Hudson",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2021I1 2021R1 2021S1 2021S2 2022R1 2023I1 2023R1 2024R1 2024S1 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "49",
+     "service_start": "2021-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "5e5e267a-808e-4a57-9f80-7c3e47fcb5f6": {
+   "full_name": "Ricki Ruiz",
+   "seat": "lower-50",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Ricki Ruiz",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2021I1 2021R1 2021S1 2021S2 2022R1 2023I1 2023R1 2024R1 2024S1 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "50",
+     "service_start": "2021-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "ce386a55-7cc5-4006-89db-97e06e0e0279": {
+   "full_name": "Matt Bunch",
+   "seat": "lower-51",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Matt Bunch",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2025I1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "51",
+     "service_start": "2025-11-17",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "701f0236-5ca7-4bfa-ab71-8c22bcc5ff8c": {
+   "full_name": "Jeff Helfrich",
+   "seat": "lower-52",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Jeffrey Helfrich",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2018
+     ],
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2017I1 2018R1 2018S1 2023I1 2023R1 2024R1 2024S1 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "52",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "52",
+     "service_start": "2017-01-09",
+     "start_precision": "day",
+     "service_end": "2019-01-13",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "f1d2cfe6-5e70-42f3-a010-bb58ec6a5d86": {
+   "full_name": "Emerson Levy",
+   "seat": "lower-53",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Emerson Levy",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2023I1 2023R1 2024R1 2024S1 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "53",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "bbc19752-8675-48ef-87fb-480e3f8bf3f6": {
+   "full_name": "Jason Kropf",
+   "seat": "lower-54",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Jason Kropf",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2021I1 2021R1 2021S1 2021S2 2022R1 2023I1 2023R1 2024R1 2024S1 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "54",
+     "service_start": "2021-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "3c7c9b46-a054-41a7-8752-f0d8706f754d": {
+   "full_name": "E. Werner Reschke",
+   "seat": "lower-55",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "E. Werner Reschke",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2017I1 2017R1 2018R1 2018S1 2019I1 2019R1 2020R1 2020S1 2020S2 2020S3 2021I1 2021R1 2021S1 2021S2 2022R1 2023I1 2023R1 2024R1 2024S1 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "55",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "56",
+     "service_start": "2017-01-09",
+     "start_precision": "day",
+     "service_end": "2023-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "9f9b60c1-483c-4a8e-8221-145098204ced": {
+   "full_name": "Emily McIntire",
+   "seat": "lower-56",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Emily McIntire",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2023I1 2023R1 2024R1 2024S1 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "56",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "81cda574-d820-4ac3-b7fe-0ac3d2638c28": {
+   "full_name": "Gregory Smith",
+   "seat": "lower-57",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Gregory Smith",
+   "page_ranges": {
+    "lower": [
+     [
+      2001,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2007I1 2007R1 2008S1 2009I1 2009R1 2010S1 2011I1 2011R1 2012R1 2012S1 2013I1 2013R1 2013S1 2014R1 2015I1 2015R1 2016R1 2017I1 2017R1 2018R1 2018S1 2019I1 2019R1 2020R1 2020S1 2020S2 2020S3 2021I1 2021R1 2021S1 2021S2 2022R1 2023I1 2023R1 2024R1 2024S1 2025I1 2025R1 2025S1 2026R1; guide: 2001 House \"Smith, Greg\" 2002 House \"Smith, Greg\" 2003 House \"Smith, Greg\" 2005 House \"Smith, Greg\"",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "57",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2001
+  },
+  "05152597-fd40-49bb-bcd3-9e21945ae8b0": {
+   "full_name": "Bobby Levy",
+   "seat": "lower-58",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Bobby Levy",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2021I1 2021R1 2021S1 2021S2 2022R1 2023I1 2023R1 2024R1 2024S1 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "58",
+     "service_start": "2021-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "7f460988-c9a6-4452-a872-441e7c4ac071": {
+   "full_name": "Vikki Breese-Iverson",
+   "seat": "lower-59",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Vikki Breese-Iverson",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2019I1 2020R1 2020S1 2020S2 2020S3 2021I1 2021R1 2021S1 2021S2 2022R1 2023I1 2023R1 2024R1 2024S1 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "59",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2019"
+   ],
+   "earliest_service": 2019
+  },
+  "ca7c06f8-d4cf-4bec-947f-fb39a00e2cb1": {
+   "full_name": "Mark Owens",
+   "seat": "lower-60",
+   "page": "https://api.oregonlegislature.gov/odata/odataservice.svc/LegislativeSessions('2025I1')/Legislators",
+   "page_name": "Mark Owens",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "lower: 2019I1 2020R1 2020S1 2020S2 2020S3 2021I1 2021R1 2021S1 2021S2 2022R1 2023I1 2023R1 2024R1 2024S1 2025I1 2025R1 2025S1 2026R1",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "60",
+     "service_start": "2020-01-30",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2019"
+   ],
+   "earliest_service": 2019
+  }
+ }
+}
