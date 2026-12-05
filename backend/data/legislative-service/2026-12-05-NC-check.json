@@ -1,0 +1,7709 @@
+{
+ "proposal": "data/legislative-service/2026-12-05-NC-proposal.json",
+ "source": "who sits: the North Carolina General Assembly member lists for the 2025-2026 session (www.ncleg.gov/Members/MemberList/H and /S; cards marked Resigned or Deceased skipped), cross-checked with Members/MemberInfoReport/H and /S; service: the House and Senate Principal Clerks' per-session lists on the NCGA document site (www.ncleg.gov/Documents/9 and /10, one folder per session 2001-2026: the Senate \"Seniority\" list and the House \"Members Terms\" list, webservices.ncleg.gov/ViewDocSiteFile/N), a member named in session Y's list served Y-Y+1",
+ "checked": 169,
+ "tally": {
+  "person ON-ROSTER": 168,
+  "span OK": 206,
+  "person INCOMPLETE": 19,
+  "span UNKNOWN": 6,
+  "span OUTSIDE": 1,
+  "span WRONG-CHAMBER": 1,
+  "person OFF-ROSTER": 1
+ },
+ "notes": [
+  "NC lower 40 Joe John color:#a01c1c\">(Deceased 1/20/25): former member, but the surname is in https://www.ncleg.gov/Members/MemberInfoReport/H (read by hand)",
+  "NC lower 47 Jarrod Lowery color:#a01c1c\">(Resigned 10/7/25): former member, but the surname is in https://www.ncleg.gov/Members/MemberInfoReport/H (read by hand)",
+  "NC upper 34 Paul Newton color:#a01c1c\">(Resigned 3/26/25): former member, but the surname is in https://www.ncleg.gov/Members/MemberInfoReport/S (read by hand)",
+  "NC lower 105 Tricia Ann Cotham: lower service with a gap [[2007, 2016], [2023, 2026]] - read by hand",
+  "NC lower 116 Brian Turner: lower service with a gap [[2015, 2022], [2025, 2026]] - read by hand",
+  "NC lower 23 Shelly Willingham: in the 2001 list, the earliest held; service before 2001 is not covered - a span starting earlier reads OUTSIDE wrongly",
+  "NC lower 23 Shelly Willingham: lower service with a gap [[2001, 2002], [2015, 2026]] - read by hand",
+  "NC lower 51 John Sauls: lower service with a gap [[2003, 2006], [2017, 2026]] - read by hand",
+  "NC lower 62 John M. Blust: in the 2001 list, the earliest held; service before 2001 is not covered - a span starting earlier reads OUTSIDE wrongly",
+  "NC lower 62 John M. Blust: lower service with a gap [[2001, 2018], [2023, 2026]] - read by hand",
+  "NC lower 63 Stephen M. Ross: lower service with a gap [[2013, 2020], [2023, 2026]] - read by hand",
+  "NC lower 77 Julia C. Howard: in the 2001 list, the earliest held; service before 2001 is not covered - a span starting earlier reads OUTSIDE wrongly",
+  "NC lower 80 Sam Watford: lower service with a gap [[2015, 2018], [2021, 2026]] - read by hand",
+  "NC lower 89 Mitchell S. Setzer: in the 2001 list, the earliest held; service before 2001 is not covered - a span starting earlier reads OUTSIDE wrongly",
+  "NC upper 14 Dan Blue: in the 2001 list, the earliest held; service before 2001 is not covered - a span starting earlier reads OUTSIDE wrongly",
+  "NC upper 14 Dan Blue: lower service with a gap [[2001, 2002], [2005, 2008]] - read by hand",
+  "NC upper 26 Phil Berger: in the 2001 list, the earliest held; service before 2001 is not covered - a span starting earlier reads OUTSIDE wrongly",
+  "NC upper 4 Buck Newton: upper service with a gap [[2011, 2016], [2023, 2026]] - read by hand",
+  "NC upper 45 Mark Hollo: lower service with a gap [[2005, 2006], [2011, 2014]] - read by hand",
+  "NC upper 48 Timothy D. Moffitt: lower service with a gap [[2011, 2014], [2019, 2022]] - read by hand",
+  "NC upper 7 Michael V. Lee: upper service with a gap [[2013, 2018], [2021, 2026]] - read by hand"
+ ],
+ "people": {
+  "8cad6813-2d2a-4c22-b5f5-70f7f5f63812": {
+   "full_name": "Shelly Willingham",
+   "seat": "lower-23",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 23) ; Members/Biography/H/700 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Shelly Willingham",
+   "page_ranges": {
+    "lower": [
+     [
+      2001,
+      2002
+     ],
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Shelly Willingham",
+     "id": "700",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2001": "Shelly Willingham",
+     "lower 2015": "Shelly Willingham",
+     "lower 2017": "Shelly Willingham",
+     "lower 2019": "Shelly Willingham",
+     "lower 2021": "Shelly Willingham",
+     "lower 2023": "Shelly Willingham",
+     "lower 2025": "Shelly Willingham"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "23",
+     "service_start": "2015-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "70",
+     "service_start": "2002-01-28",
+     "start_precision": "day",
+     "service_end": "2003-01-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2001"
+   ],
+   "earliest_service": 2001
+  },
+  "d0bcb2c4-3653-4b57-b8f1-c5688e40b54d": {
+   "full_name": "Jordan Lopez",
+   "seat": "lower-112",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 112) ; Members/Biography/H/835 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Jordan Lopez",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Jordan Lopez",
+     "id": "835",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2025": "Jordan Lopez"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "112",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "0778fcb0-b9e2-4377-b6f7-39443494c084": {
+   "full_name": "Hugh Blackwell",
+   "seat": "lower-86",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 86) ; Members/Biography/H/580 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Hugh Blackwell",
+   "page_ranges": {
+    "lower": [
+     [
+      2009,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Hugh Blackwell",
+     "id": "580",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2009": "Hugh Blackwell",
+     "lower 2011": "Hugh Blackwell",
+     "lower 2013": "Hugh Blackwell",
+     "lower 2015": "Hugh Blackwell",
+     "lower 2017": "Hugh Blackwell",
+     "lower 2019": "Hugh Blackwell",
+     "lower 2021": "Hugh Blackwell",
+     "lower 2023": "Hugh Blackwell",
+     "lower 2025": "Hugh Blackwell"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "86",
+     "service_start": "2009-01-28",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2009
+  },
+  "bce52b1d-a3cb-4463-a13a-da42fd216f75": {
+   "full_name": "Amos L. Quick, III",
+   "seat": "lower-58",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 58) ; Members/Biography/H/725 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Amos L. Quick, III",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Amos L. Quick, III",
+     "id": "725",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2017": "Amos L. Quick,",
+     "lower 2019": "Amos L. Quick,",
+     "lower 2021": "Amos L. Quick, III",
+     "lower 2023": "Amos L. Quick, III",
+     "lower 2025": "Amos L. Quick, III"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "58",
+     "service_start": "2017-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "316e2004-e309-4e6b-a6cb-8a37932448cf": {
+   "full_name": "Dan Kiger",
+   "seat": "lower-90",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 90) ; Members/Biography/H/1004 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Dan Kiger",
+   "page_ranges": {
+    "lower": [
+     [
+      2026,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Dan Kiger",
+     "id": "1004",
+     "appointed": "6/23/26",
+     "appt_year": 2026
+    },
+    "sessions": {
+     "lower 2025": "Dan Kiger"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "90",
+     "service_start": "2026-06-23",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2026
+  },
+  "4dc31304-0384-4469-82ca-a5ab43251e29": {
+   "full_name": "Bill Ward",
+   "seat": "lower-5",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 5) ; Members/Biography/H/816 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Bill Ward",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Bill Ward",
+     "id": "816",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2023": "Bill Ward",
+     "lower 2025": "Bill Ward"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "5",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "ab1cff7a-cfe8-411c-b832-0071fa9cf983": {
+   "full_name": "Robert T. Reives, II",
+   "seat": "lower-54",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 54) ; Members/Biography/H/684 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Robert T. Reives, II",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Robert T. Reives, II",
+     "id": "684",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2013": "Robert T. Reives, II",
+     "lower 2015": "Robert T. Reives, II",
+     "lower 2017": "Robert T. Reives, II",
+     "lower 2019": "Robert T. Reives, II",
+     "lower 2021": "Robert T. Reives, II",
+     "lower 2023": "Robert T. Reives, II",
+     "lower 2025": "Robert T. Reives, II"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "54",
+     "service_start": "2014-01-29",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2013"
+   ],
+   "earliest_service": 2013
+  },
+  "482c5910-70ae-43d7-8eb8-d0c417073337": {
+   "full_name": "Phil Shepard",
+   "seat": "lower-15",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 15) ; Members/Biography/H/628 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Phil Shepard",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Phil Shepard",
+     "id": "628",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2011": "Phil Shepard",
+     "lower 2013": "Phil Shepard",
+     "lower 2015": "Phil Shepard",
+     "lower 2017": "Phil Shepard",
+     "lower 2019": "Phil Shepard",
+     "lower 2021": "Phil Shepard",
+     "lower 2023": "Phil Shepard",
+     "lower 2025": "Phil Shepard"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "15",
+     "service_start": "2011-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  },
+  "f3fe0e26-7d27-4cd1-89c0-d5479e6f2460": {
+   "full_name": "Lindsey Prather",
+   "seat": "lower-115",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 115) ; Members/Biography/H/809 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Lindsey Prather",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Lindsey Prather",
+     "id": "809",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2023": "Lindsey Prather",
+     "lower 2025": "Lindsey Prather"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "115",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "6fd3274c-cfe3-49eb-a967-801612721185": {
+   "full_name": "Amanda P. Cook",
+   "seat": "lower-60",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 60) ; Members/Biography/H/1002 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Amanda P. Cook",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Amanda P. Cook",
+     "id": "1002",
+     "appointed": "11/18/25",
+     "appt_year": 2025
+    },
+    "sessions": {
+     "lower 2025": "Amanda P. Cook"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "60",
+     "service_start": "2025-11-18",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "c9210730-9236-4ab1-9602-e8c9866e4f59": {
+   "full_name": "Todd Carver",
+   "seat": "lower-95",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 95) ; Members/Biography/H/842 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Todd Carver",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Todd Carver",
+     "id": "842",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2025": "Todd Carver"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "95",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "3d4368ce-8d60-4ae2-8000-ebed288c078c": {
+   "full_name": "Brian Turner",
+   "seat": "lower-116",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 116) ; Members/Biography/H/696 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Brian Turner",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2022
+     ],
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Brian Turner",
+     "id": "696",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2015": "Brian Turner",
+     "lower 2017": "Brian Turner",
+     "lower 2019": "Brian Turner",
+     "lower 2021": "Brian Turner",
+     "lower 2025": "Brian Turner"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "116",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "116",
+     "service_start": "2015-01-01",
+     "start_precision": "day",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "f17c2322-69b4-4b9a-bcea-e5ea4ace8649": {
+   "full_name": "Charles W. Miller",
+   "seat": "lower-19",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 19) ; Members/Biography/H/778 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Charles W. Miller",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Charles W. Miller",
+     "id": "778",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2021": "Charles W. Miller",
+     "lower 2023": "Charles W. Miller",
+     "lower 2025": "Charles W. Miller"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "19",
+     "service_start": "2021-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "91c8abbc-8c76-42f2-8607-47ee476a0a8e": {
+   "full_name": "Erin Par\u00e9",
+   "seat": "lower-37",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 37) ; Members/Biography/H/770 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Erin Par\u00e9",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Erin Par\u00e9",
+     "id": "770",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2021": "Erin Par\u00e9",
+     "lower 2023": "Erin Par\u00e9",
+     "lower 2025": "Erin Par\u00e9"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "37",
+     "service_start": "2021-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "1226d0f0-140a-4827-b492-0926d34a8468": {
+   "full_name": "Kelly E. Hastings",
+   "seat": "lower-110",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 110) ; Members/Biography/H/618 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Kelly E. Hastings",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Kelly E. Hastings",
+     "id": "618",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2011": "Kelly E. Hastings",
+     "lower 2013": "Kelly E. Hastings",
+     "lower 2015": "Kelly E. Hastings",
+     "lower 2017": "Kelly E. Hastings",
+     "lower 2019": "Kelly E. Hastings",
+     "lower 2021": "Kelly E. Hastings",
+     "lower 2023": "Kelly E. Hastings",
+     "lower 2025": "Kelly E. Hastings"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "110",
+     "service_start": "2011-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  },
+  "cd3b506c-acf1-48b5-8b56-a43c79ac83e7": {
+   "full_name": "Carolyn G. Logan",
+   "seat": "lower-101",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 101) ; Members/Biography/H/750 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Carolyn G. Logan",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Carolyn G. Logan",
+     "id": "750",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2019": "Carolyn G. Logan",
+     "lower 2021": "Carolyn G. Logan",
+     "lower 2023": "Carolyn G. Logan",
+     "lower 2025": "Carolyn G. Logan"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "101",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "14f2a4e8-cb03-4704-a208-1d7e9ad2ce45": {
+   "full_name": "Jay Adams",
+   "seat": "lower-96",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 96) ; Members/Biography/H/697 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Jay Adams",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Jay Adams",
+     "id": "697",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2015": "Jay Adams",
+     "lower 2017": "Jay Adams",
+     "lower 2019": "Jay Adams",
+     "lower 2021": "Jay Adams",
+     "lower 2023": "Jay Adams",
+     "lower 2025": "Jay Adams"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "96",
+     "service_start": "2015-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "6728cd29-6abe-448b-8772-ff04693883bb": {
+   "full_name": "Joseph Pike",
+   "seat": "lower-6",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 6) ; Members/Biography/H/808 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Joseph Pike",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Joseph Pike",
+     "id": "808",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2023": "Joseph Pike",
+     "lower 2025": "Joseph Pike"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "6",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "45274204-828d-4292-8466-36f9681f99ec": {
+   "full_name": "Donny Lambeth",
+   "seat": "lower-75",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 75) ; Members/Biography/H/646 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Donny Lambeth",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Donny Lambeth",
+     "id": "646",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2013": "Donny Lambeth",
+     "lower 2015": "Donny Lambeth",
+     "lower 2017": "Donny Lambeth",
+     "lower 2019": "Donny Lambeth",
+     "lower 2021": "Donny Lambeth",
+     "lower 2023": "Donny Lambeth",
+     "lower 2025": "Donny Lambeth"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "75",
+     "service_start": "2013-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "22d8609a-82af-4155-97f5-63297aaf4190": {
+   "full_name": "Jeffrey C. McNeely",
+   "seat": "lower-84",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 84) ; Members/Biography/H/761 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Jeffrey C. McNeely",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Jeffrey C. McNeely",
+     "id": "761",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2019": "Jeffrey C. McNeely",
+     "lower 2021": "Jeffrey C. McNeely",
+     "lower 2023": "Jeffrey C. McNeely",
+     "lower 2025": "Jeffrey C. McNeely"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "84",
+     "service_start": "2019-07-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "3abe0871-1d44-42bb-a5ab-37013852beae": {
+   "full_name": "Diane Wheatley",
+   "seat": "lower-43",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 43) ; Members/Biography/H/785 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Diane Wheatley",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Diane Wheatley",
+     "id": "785",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2021": "Diane Wheatley",
+     "lower 2023": "Diane Wheatley",
+     "lower 2025": "Diane Wheatley"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "43",
+     "service_start": "2021-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "d62b489b-2280-41d4-b06c-16cde06b5610": {
+   "full_name": "Allen Chesser",
+   "seat": "lower-25",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 25) ; Members/Biography/H/799 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Allen Chesser",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Allen Chesser",
+     "id": "799",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2023": "Allen Chesser",
+     "lower 2025": "Allen Chesser"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "25",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "480f2e8c-103b-429b-92d3-04d5ae70b96d": {
+   "full_name": "Timothy Reeder, MD",
+   "seat": "lower-9",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 9) ; Members/Biography/H/811 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Timothy Reeder, MD",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Timothy Reeder, MD",
+     "id": "811",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2023": "Timothy Reeder, MD",
+     "lower 2025": "Timothy Reeder, MD"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "9",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "87705a07-011d-4a10-9b21-f51fdda6e130": {
+   "full_name": "Laura Budd",
+   "seat": "lower-103",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 103) ; Members/Biography/H/796 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Laura Budd",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Laura Budd",
+     "id": "796",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2023": "Laura Budd",
+     "lower 2025": "Laura Budd"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "103",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "a9df6d55-ce14-4159-9094-bb781f750577": {
+   "full_name": "Sam Watford",
+   "seat": "lower-80",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 80) ; Members/Biography/H/687 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Sam Watford",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2018
+     ],
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Sam Watford",
+     "id": "687",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2015": "Sam Watford",
+     "lower 2017": "Sam Watford",
+     "lower 2021": "Sam Watford",
+     "lower 2023": "Sam Watford",
+     "lower 2025": "Sam Watford"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "80",
+     "service_start": "2021-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "80",
+     "service_start": "2015-01-01",
+     "start_precision": "day",
+     "service_end": "2018-12-31",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "dc26ba4b-40b8-4d2f-a628-7c261269bfc9": {
+   "full_name": "Keith Kidwell",
+   "seat": "lower-79",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 79) ; Members/Biography/H/749 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Keith Kidwell",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Keith Kidwell",
+     "id": "749",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2019": "Keith Kidwell",
+     "lower 2021": "Keith Kidwell",
+     "lower 2023": "Keith Kidwell",
+     "lower 2025": "Keith Kidwell"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "79",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "c8f242c3-d4f6-4260-b585-6b6cf141409e": {
+   "full_name": "Ted Davis, Jr.",
+   "seat": "lower-20",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 20) ; Members/Biography/H/637 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Ted Davis, Jr.",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Ted Davis, Jr.",
+     "id": "637",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2011": "Ted Davis, Jr.",
+     "lower 2013": "Ted Davis, Jr.",
+     "lower 2015": "Ted Davis, Jr.",
+     "lower 2017": "Ted Davis, Jr.",
+     "lower 2019": "Ted Davis, Jr.",
+     "lower 2021": "Ted Davis, Jr.",
+     "lower 2023": "Ted Davis, Jr.",
+     "lower 2025": "Ted Davis, Jr."
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "20",
+     "service_start": "2021-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "19",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2020-12-31",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  },
+  "c9f7f972-85f8-44f0-a2c6-0b05c8af9d96": {
+   "full_name": "Tracy Clark",
+   "seat": "lower-57",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 57) ; Members/Biography/H/822 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Tracy Clark",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Tracy Clark",
+     "id": "822",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2023": "Tracy Clark",
+     "lower 2025": "Tracy Clark"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "57",
+     "service_start": "2024-08-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2023"
+   ],
+   "earliest_service": 2023
+  },
+  "24aa0b9f-356a-45af-a24d-8f66f53bf6ca": {
+   "full_name": "Aisha O. Dew",
+   "seat": "lower-107",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 107) ; Members/Biography/H/836 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Aisha O. Dew",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Aisha O. Dew",
+     "id": "836",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2025": "Aisha O. Dew"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "107",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "2118ad9a-0cb2-4f07-b600-cdb8e86e96c5": {
+   "full_name": "Anna Ferguson",
+   "seat": "lower-119",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 119) ; Members/Biography/H/1003 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Anna Ferguson",
+   "page_ranges": {
+    "lower": [
+     [
+      2026,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Anna Ferguson",
+     "id": "1003",
+     "appointed": "4/16/26",
+     "appt_year": 2026
+    },
+    "sessions": {
+     "lower 2025": "Anna Ferguson"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "119",
+     "service_start": "2026-04-16",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2026
+  },
+  "f14b8140-1fea-4378-b218-47caeeb06968": {
+   "full_name": "Garland E. Pierce",
+   "seat": "lower-48",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 48) ; Members/Biography/H/497 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Garland E. Pierce",
+   "page_ranges": {
+    "lower": [
+     [
+      2005,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Garland E. Pierce",
+     "id": "497",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2005": "Garland E. Pierce",
+     "lower 2007": "Garland E. Pierce",
+     "lower 2009": "Garland E. Pierce",
+     "lower 2011": "Garland E. Pierce",
+     "lower 2013": "Garland E. Pierce",
+     "lower 2015": "Garland E. Pierce",
+     "lower 2017": "Garland E. Pierce",
+     "lower 2019": "Garland E. Pierce",
+     "lower 2021": "Garland E. Pierce",
+     "lower 2023": "Garland E. Pierce",
+     "lower 2025": "Garland E. Pierce"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "48",
+     "service_start": "2005-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2005
+  },
+  "650f9783-8295-4947-bd8a-0c1cbf3b4c16": {
+   "full_name": "Eric Ager",
+   "seat": "lower-114",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 114) ; Members/Biography/H/819 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Eric Ager",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Eric Ager",
+     "id": "819",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2023": "Eric Ager",
+     "lower 2025": "Eric Ager"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "114",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "85c6928b-ba33-479d-b0da-11f94d4e4579": {
+   "full_name": "Tricia Ann Cotham",
+   "seat": "lower-105",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 105) ; Members/Biography/H/817 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Tricia Ann Cotham",
+   "page_ranges": {
+    "lower": [
+     [
+      2007,
+      2016
+     ],
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Tricia Ann Cotham",
+     "id": "817",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2007": "Tricia Ann Cotham***",
+     "lower 2009": "Tricia Ann Cotham",
+     "lower 2011": "Tricia Ann Cotham",
+     "lower 2013": "Tricia Ann Cotham",
+     "lower 2015": "Tricia Ann Cotham",
+     "lower 2023": "Tricia Ann Cotham",
+     "lower 2025": "Tricia Ann Cotham"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "105",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "112",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": "2025-01-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "100",
+     "service_start": "2007-01-01",
+     "start_precision": "day",
+     "service_end": "2016-12-31",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2007
+  },
+  "f3b4b50e-279d-4f47-b7f6-743432f50b00": {
+   "full_name": "Gloristine Brown",
+   "seat": "lower-8",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 8) ; Members/Biography/H/794 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Gloristine Brown",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Gloristine Brown",
+     "id": "794",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2023": "Gloristine Brown",
+     "lower 2025": "Gloristine Brown"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "8",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "ba70a3c1-6533-41d7-94e1-78da5935c3f6": {
+   "full_name": "Brenden H. Jones",
+   "seat": "lower-46",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 46) ; Members/Biography/H/723 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Brenden H. Jones",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Brenden H. Jones",
+     "id": "723",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2017": "Brenden H. Jones",
+     "lower 2019": "Brenden H. Jones",
+     "lower 2021": "Brenden H. Jones",
+     "lower 2023": "Brenden H. Jones",
+     "lower 2025": "Brenden H. Jones"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "46",
+     "service_start": "2017-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "92c1a1d9-644f-4691-85d9-4c26da5a7aa8": {
+   "full_name": "Cody Huneycutt",
+   "seat": "lower-67",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 67) ; Members/Biography/H/833 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Cody Huneycutt",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Cody Huneycutt",
+     "id": "833",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2025": "Cody Huneycutt"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "67",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "933d399d-b0d2-42eb-94a2-d0a073ea179f": {
+   "full_name": "Sarah Crawford",
+   "seat": "lower-66",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 66) ; Members/Biography/H/800 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Sarah Crawford",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ],
+    "upper": [
+     [
+      2021,
+      2022
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Sarah Crawford",
+     "id": "800",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2023": "Sarah Crawford",
+     "lower 2025": "Sarah Crawford",
+     "upper 2021": "Sarah Crawford"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "66",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "18",
+     "service_start": "2021-01-01",
+     "start_precision": "day",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "86a423ca-a4e5-4890-8b9b-a9392ff051a5": {
+   "full_name": "Jake Johnson",
+   "seat": "lower-113",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 113) ; Members/Biography/H/762 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Jake Johnson",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Jake Johnson",
+     "id": "762",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2019": "Jake Johnson",
+     "lower 2021": "Jake Johnson",
+     "lower 2023": "Jake Johnson",
+     "lower 2025": "Jake Johnson"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "113",
+     "service_start": "2019-08-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "fae071c4-b3a6-49c7-af1d-87e3ebe7667b": {
+   "full_name": "Donna McDowell White",
+   "seat": "lower-26",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 26) ; Members/Biography/H/728 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Donna McDowell White",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Donna McDowell White",
+     "id": "728",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2017": "McDowell White",
+     "lower 2019": "McDowell White",
+     "lower 2021": "Donna McDowell White",
+     "lower 2023": "Donna McDowell White",
+     "lower 2025": "Donna McDowell White"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "26",
+     "service_start": "2017-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "05a8fe10-5b46-493d-b9af-44162b2de2eb": {
+   "full_name": "Ya Liu",
+   "seat": "lower-21",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 21) ; Members/Biography/H/806 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Ya Liu",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Ya Liu",
+     "id": "806",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2023": "Ya Liu",
+     "lower 2025": "Ya Liu"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "21",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "09f4fffb-c5e4-4ff3-bdf9-655723c8a194": {
+   "full_name": "William D. Brisson",
+   "seat": "lower-22",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 22) ; Members/Biography/H/558 ; Principal Clerk session lists 2001-2026",
+   "page_name": "William D. Brisson",
+   "page_ranges": {
+    "lower": [
+     [
+      2007,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "William D. Brisson",
+     "id": "558",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2007": "William Brisson",
+     "lower 2009": "William Brisson",
+     "lower 2011": "William D. Brisson",
+     "lower 2013": "William D. Brisson",
+     "lower 2015": "William D. Brisson",
+     "lower 2017": "William D. Brisson",
+     "lower 2019": "William D. Brisson",
+     "lower 2021": "William D. Brisson",
+     "lower 2023": "William D. Brisson",
+     "lower 2025": "William D. Brisson"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "22",
+     "service_start": "2007-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2007
+  },
+  "b5a36d1a-7d48-45ec-8052-57d16b265379": {
+   "full_name": "Jeff Zenger",
+   "seat": "lower-74",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 74) ; Members/Biography/H/775 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Jeff Zenger",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Jeff Zenger",
+     "id": "775",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2021": "Jeff Zenger",
+     "lower 2023": "Jeff Zenger",
+     "lower 2025": "Jeff Zenger"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "74",
+     "service_start": "2021-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "cd91941f-44d7-4250-9f09-e6979d805de4": {
+   "full_name": "Terry M. Brown Jr.",
+   "seat": "lower-92",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 92) ; Members/Biography/H/783 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Terry M. Brown Jr.",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Terry M. Brown Jr.",
+     "id": "783",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2021": "Terry M. Brown, Jr.",
+     "lower 2023": "Terry M. Brown, Jr.",
+     "lower 2025": "Terry M. Brown Jr."
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "92",
+     "service_start": "2021-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "81f31ead-9f94-4cdf-a00e-a7402a1d2b1d": {
+   "full_name": "Matthew Winslow",
+   "seat": "lower-7",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 7) ; Members/Biography/H/776 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Matthew Winslow",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Matthew Winslow",
+     "id": "776",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2021": "Matthew Winslow",
+     "lower 2023": "Matthew Winslow",
+     "lower 2025": "Matthew Winslow"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "7",
+     "service_start": "2021-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "ecb7641d-37ff-47ab-a54f-f53bef20aa61": {
+   "full_name": "Brian Echevarria",
+   "seat": "lower-82",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 82) ; Members/Biography/H/828 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Brian Echevarria",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Brian Echevarria",
+     "id": "828",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2025": "Brian Echevarria"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "82",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "0eff4a03-65bf-42d8-bb07-6ad1ab8dae97": {
+   "full_name": "Abe Jones",
+   "seat": "lower-38",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 38) ; Members/Biography/H/780 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Abe Jones",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Abe Jones",
+     "id": "780",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2021": "Abe Jones",
+     "lower 2023": "Abe Jones",
+     "lower 2025": "Abe Jones"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "38",
+     "service_start": "2021-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "bc074749-7bf4-42ca-8eab-6fffc1e20729": {
+   "full_name": "Cynthia Ball",
+   "seat": "lower-49",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 49) ; Members/Biography/H/711 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Cynthia Ball",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Cynthia Ball",
+     "id": "711",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2017": "Cynthia Ball",
+     "lower 2019": "Cynthia Ball",
+     "lower 2021": "Cynthia Ball",
+     "lower 2023": "Cynthia Ball",
+     "lower 2025": "Cynthia Ball"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "49",
+     "service_start": "2017-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "62e8a3ab-caa7-44a2-adf0-7c503411f11a": {
+   "full_name": "Jerry \"Alan\" Branson",
+   "seat": "lower-59",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 59) ; Members/Biography/H/821 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Jerry \"Alan\" Branson",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Jerry \"Alan\" Branson",
+     "id": "821",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2023": "Jerry \"Alan\" Branson",
+     "lower 2025": "Jerry \"Alan\" Branson"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "59",
+     "service_start": "2024-04-24",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2023"
+   ],
+   "earliest_service": 2023
+  },
+  "458a6894-caf8-4705-8956-a01bac3dee5c": {
+   "full_name": "Tim Longest",
+   "seat": "lower-34",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 34) ; Members/Biography/H/818 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Tim Longest",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Tim Longest",
+     "id": "818",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2023": "Tim Longest",
+     "lower 2025": "Tim Longest"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "34",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "c250d372-dc47-49d7-9594-c43075e648e2": {
+   "full_name": "Amber M. Baker",
+   "seat": "lower-72",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 72) ; Members/Biography/H/782 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Amber M. Baker",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Amber M. Baker",
+     "id": "782",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2021": "Amber M. Baker",
+     "lower 2023": "Amber M. Baker",
+     "lower 2025": "Amber M. Baker"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "72",
+     "service_start": "2021-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "ceb5b1cb-144a-44b9-945f-e40225264428": {
+   "full_name": "Zack Hawkins",
+   "seat": "lower-31",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 31) ; Members/Biography/H/742 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Zack Hawkins",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Zack Hawkins",
+     "id": "742",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2019": "Zack Hawkins",
+     "lower 2021": "Zack Hawkins",
+     "lower 2023": "Zack Hawkins",
+     "lower 2025": "Zack Hawkins"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "31",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "f6a9e3a7-cf2c-40e5-97b9-3af9b65b838f": {
+   "full_name": "Mark Brody",
+   "seat": "lower-55",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 55) ; Members/Biography/H/663 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Mark Brody",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Mark Brody",
+     "id": "663",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2013": "Mark Brody",
+     "lower 2015": "Mark Brody",
+     "lower 2017": "Mark Brody",
+     "lower 2019": "Mark Brody",
+     "lower 2021": "Mark Brody",
+     "lower 2023": "Mark Brody",
+     "lower 2025": "Mark Brody"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "55",
+     "service_start": "2013-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "72f01515-2705-4344-ac01-a3e8ceadd8de": {
+   "full_name": "Allen Buansi",
+   "seat": "lower-56",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 56) ; Members/Biography/H/790 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Allen Buansi",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Allen Buansi",
+     "id": "790",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2021": "Allen Buansi",
+     "lower 2023": "Allen Buansi",
+     "lower 2025": "Allen Buansi"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "56",
+     "service_start": "2022-06-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2021"
+   ],
+   "earliest_service": 2021
+  },
+  "4f7eefdf-d9ba-405e-ba9f-4bff28113da6": {
+   "full_name": "Steve Tyson",
+   "seat": "lower-3",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 3) ; Members/Biography/H/774 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Steve Tyson",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Steve Tyson",
+     "id": "774",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2021": "Steve Tyson",
+     "lower 2023": "Steve Tyson",
+     "lower 2025": "Steve Tyson"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "3",
+     "service_start": "2021-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "67b46e18-cec0-4851-9535-92d1e8d58f65": {
+   "full_name": "Maria Cervania",
+   "seat": "lower-41",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 41) ; Members/Biography/H/798 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Maria Cervania",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Maria Cervania",
+     "id": "798",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2023": "Maria Cervania",
+     "lower 2025": "Maria Cervania"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "41",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "15e962d0-c1d9-48d8-9929-631732f5fe2e": {
+   "full_name": "Ren\u00e9e A. Price",
+   "seat": "lower-50",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 50) ; Members/Biography/H/810 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Ren\u00e9e A. Price",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Ren\u00e9e A. Price",
+     "id": "810",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2023": "Ren\u00e9e A. Price",
+     "lower 2025": "Ren\u00e9e A. Price"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "50",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "0a8a5b5a-6d0c-4ead-a788-68a21ee736f9": {
+   "full_name": "Howard Penny, Jr.",
+   "seat": "lower-53",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 53) ; Members/Biography/H/768 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Howard Penny, Jr.",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Howard Penny, Jr.",
+     "id": "768",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2019": "Howard Penny, Jr.",
+     "lower 2021": "Howard Penny, Jr.",
+     "lower 2023": "Howard Penny, Jr.",
+     "lower 2025": "Howard Penny, Jr."
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "53",
+     "service_start": "2020-09-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2019"
+   ],
+   "earliest_service": 2019
+  },
+  "86298b71-b7f6-4629-a0fe-ff0b964fb2f0": {
+   "full_name": "Edward C. Goodwin",
+   "seat": "lower-1",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 1) ; Members/Biography/H/744 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Edward C. Goodwin",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Edward C. Goodwin",
+     "id": "744",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2019": "Edward C. Goodwin",
+     "lower 2021": "Edward C. Goodwin",
+     "lower 2023": "Edward C. Goodwin",
+     "lower 2025": "Edward C. Goodwin"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "1",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "ef41385c-71a1-4e92-810a-1c607c8806a1": {
+   "full_name": "Karl E. Gillespie",
+   "seat": "lower-120",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 120) ; Members/Biography/H/771 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Karl E. Gillespie",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Karl E. Gillespie",
+     "id": "771",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2021": "Karl E. Gillespie",
+     "lower 2023": "Karl E. Gillespie",
+     "lower 2025": "Karl E. Gillespie"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "120",
+     "service_start": "2021-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "607091ec-f6d3-470f-bf2b-06160885f249": {
+   "full_name": "Mary Belk",
+   "seat": "lower-88",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 88) ; Members/Biography/H/713 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Mary Belk",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Mary Belk",
+     "id": "713",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2017": "Mary Belk",
+     "lower 2019": "Mary Belk",
+     "lower 2021": "Mary Belk",
+     "lower 2023": "Mary Belk",
+     "lower 2025": "Mary Belk"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "88",
+     "service_start": "2017-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "c44ca883-5b63-480a-bd64-3b06be167c1a": {
+   "full_name": "Mike Schietzelt",
+   "seat": "lower-35",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 35) ; Members/Biography/H/840 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Mike Schietzelt",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Mike Schietzelt",
+     "id": "840",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2025": "Mike Schietzelt"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "35",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "c45a9aa3-7873-47c3-921d-96029b40c258": {
+   "full_name": "John L. Lowery",
+   "seat": "lower-47",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 47) ; Members/Biography/H/1001 ; Principal Clerk session lists 2001-2026",
+   "page_name": "John L. Lowery",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "John L. Lowery",
+     "id": "1001",
+     "appointed": "10/13/25",
+     "appt_year": 2025
+    },
+    "sessions": {
+     "lower 2025": "John L. Lowery"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "47",
+     "service_start": "2025-10-17",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "6b358d6c-19c8-4c31-8ff4-56d6938f2795": {
+   "full_name": "Bryan Cohn",
+   "seat": "lower-32",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 32) ; Members/Biography/H/827 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Bryan Cohn",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Bryan Cohn",
+     "id": "827",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2025": "Bryan Cohn"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "32",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "2219ec2a-f45f-43e9-863c-0265b420d1ac": {
+   "full_name": "Dudley Greene",
+   "seat": "lower-85",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 85) ; Members/Biography/H/777 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Dudley Greene",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Dudley Greene",
+     "id": "777",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2021": "Dudley Greene",
+     "lower 2023": "Dudley Greene",
+     "lower 2025": "Dudley Greene"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "85",
+     "service_start": "2021-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "8f61386d-d6f8-4bee-92a9-ae0e21dc96b2": {
+   "full_name": "Becky Carney",
+   "seat": "lower-102",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 102) ; Members/Biography/H/322 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Becky Carney",
+   "page_ranges": {
+    "lower": [
+     [
+      2003,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Becky Carney",
+     "id": "322",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2003": "Becky Carney",
+     "lower 2005": "Becky Carney",
+     "lower 2007": "Becky Carney",
+     "lower 2009": "Becky Carney",
+     "lower 2011": "Becky Carney",
+     "lower 2013": "Becky Carney",
+     "lower 2015": "Becky Carney",
+     "lower 2017": "Becky Carney",
+     "lower 2019": "Becky Carney",
+     "lower 2021": "Becky Carney",
+     "lower 2023": "Becky Carney",
+     "lower 2025": "Becky Carney"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "102",
+     "service_start": "2003-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2003
+  },
+  "3ab20c62-4e80-49f7-a11d-b95363e687d1": {
+   "full_name": "B. Ray Jeffers",
+   "seat": "lower-2",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 2) ; Members/Biography/H/805 ; Principal Clerk session lists 2001-2026",
+   "page_name": "B. Ray Jeffers",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "B. Ray Jeffers",
+     "id": "805",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2023": "B. Ray Jeffers",
+     "lower 2025": "B. Ray Jeffers"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "2",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "0c2a4e1c-9bb5-4a09-b644-67371bd9dbe2": {
+   "full_name": "Julia C. Howard",
+   "seat": "lower-77",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 77) ; Members/Biography/H/53 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Julia C. Howard",
+   "page_ranges": {
+    "lower": [
+     [
+      2001,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Julia C. Howard",
+     "id": "53",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2001": "Julia C. Howard",
+     "lower 2003": "Julia C. Howard",
+     "lower 2005": "Julia C. Howard",
+     "lower 2007": "Julia C. Howard",
+     "lower 2009": "Julia C. Howard",
+     "lower 2011": "Julia C. Howard",
+     "lower 2013": "Julia C. Howard",
+     "lower 2015": "Julia C. Howard",
+     "lower 2017": "Julia C. Howard",
+     "lower 2019": "Julia C. Howard",
+     "lower 2021": "Julia C. Howard",
+     "lower 2023": "Julia C. Howard",
+     "lower 2025": "Julia C. Howard"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "77",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "79",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2018-12-31",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2001
+  },
+  "8549a721-b4de-4848-98ac-108d0a6d063c": {
+   "full_name": "Mark Pless",
+   "seat": "lower-118",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 118) ; Members/Biography/H/773 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Mark Pless",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Mark Pless",
+     "id": "773",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2021": "Mark Pless",
+     "lower 2023": "Mark Pless",
+     "lower 2025": "Mark Pless"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "118",
+     "service_start": "2021-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "50460952-dd8a-4d81-aa0f-77986ded987e": {
+   "full_name": "Monika Johnson-Hostler",
+   "seat": "lower-33",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 33) ; Members/Biography/H/834 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Monika Johnson-Hostler",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Monika Johnson-Hostler",
+     "id": "834",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2025": "Monika Johnson-Hostler"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "33",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "724dbd0e-5834-4622-8302-bf76c3762d9c": {
+   "full_name": "Jennifer Balkcom",
+   "seat": "lower-117",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 117) ; Members/Biography/H/820 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Jennifer Balkcom",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Jennifer Balkcom",
+     "id": "820",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2023": "Jennifer Balkcom",
+     "lower 2025": "Jennifer Balkcom"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "117",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "23cb2fee-97e9-4448-ae4a-0837a3676ab3": {
+   "full_name": "Wyatt Gable",
+   "seat": "lower-14",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 14) ; Members/Biography/H/837 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Wyatt Gable",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Wyatt Gable",
+     "id": "837",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2025": "Wyatt Gable"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "14",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "3b82d9c2-7d70-45c1-a4c2-bcb4bfe0e565": {
+   "full_name": "David Willis",
+   "seat": "lower-68",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 68) ; Members/Biography/H/779 ; Principal Clerk session lists 2001-2026",
+   "page_name": "David Willis",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "David Willis",
+     "id": "779",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2021": "David Willis",
+     "lower 2023": "David Willis",
+     "lower 2025": "David Willis"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "68",
+     "service_start": "2021-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "0a63e6fe-e977-4166-8c7f-18017c725b2e": {
+   "full_name": "Mike Colvin",
+   "seat": "lower-42",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 42) ; Members/Biography/H/831 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Mike Colvin",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Mike Colvin",
+     "id": "831",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2025": "Mike Colvin"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "42",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "3f90c6a1-21b8-4e28-a94f-db3b584af143": {
+   "full_name": "Harry Warren",
+   "seat": "lower-76",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 76) ; Members/Biography/H/630 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Harry Warren",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Harry Warren",
+     "id": "630",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2011": "Harry Warren",
+     "lower 2013": "Harry Warren",
+     "lower 2015": "Harry Warren",
+     "lower 2017": "Harry Warren",
+     "lower 2019": "Harry Warren",
+     "lower 2021": "Harry Warren",
+     "lower 2023": "Harry Warren",
+     "lower 2025": "Harry Warren"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "76",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "77",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2018-12-31",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  },
+  "20ff7834-43e1-4306-9163-4f6cc5598bd9": {
+   "full_name": "Carson Smith",
+   "seat": "lower-16",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 16) ; Members/Biography/H/755 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Carson Smith",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Carson Smith",
+     "id": "755",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2019": "Carson Smith",
+     "lower 2021": "Carson Smith",
+     "lower 2023": "Carson Smith",
+     "lower 2025": "Carson Smith"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "16",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "80f87b0c-a8ec-4a9f-a542-42a16596d285": {
+   "full_name": "Mitchell S. Setzer",
+   "seat": "lower-89",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 89) ; Members/Biography/H/149 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Mitchell S. Setzer",
+   "page_ranges": {
+    "lower": [
+     [
+      2001,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Mitchell S. Setzer",
+     "id": "149",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2001": "Mitchell S. Setzer",
+     "lower 2003": "Mitchell S. Setzer",
+     "lower 2005": "Mitchell S. Setzer",
+     "lower 2007": "Mitchell S. Setzer",
+     "lower 2009": "Mitchell S. Setzer",
+     "lower 2011": "Mitchell S. Setzer",
+     "lower 2013": "Mitchell S. Setzer",
+     "lower 2015": "Mitchell S. Setzer",
+     "lower 2017": "Mitchell S. Setzer",
+     "lower 2019": "Mitchell S. Setzer",
+     "lower 2021": "Mitchell S. Setzer",
+     "lower 2023": "Mitchell S. Setzer",
+     "lower 2025": "Mitchell S. Setzer"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "89",
+     "service_start": "2003-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "43",
+     "service_start": "1999-01-01",
+     "start_precision": "day",
+     "service_end": "2003-01-01",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2001
+  },
+  "6677282e-b4fa-4d2c-ba8e-d29f9eeb2c79": {
+   "full_name": "Allison A. Dahle",
+   "seat": "lower-11",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 11) ; Members/Biography/H/740 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Allison A. Dahle",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Allison A. Dahle",
+     "id": "740",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2019": "Allison A. Dahle",
+     "lower 2021": "Allison A. Dahle",
+     "lower 2023": "Allison A. Dahle",
+     "lower 2025": "Allison A. Dahle"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "11",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "14024874-9a06-40c7-9a3e-8a38901139ac": {
+   "full_name": "Rodney D. Pierce",
+   "seat": "lower-27",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 27) ; Members/Biography/H/838 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Rodney D. Pierce",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Rodney D. Pierce",
+     "id": "838",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2025": "Rodney D. Pierce"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "27",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "9c8fccf3-b44e-450b-9c40-de61c959d769": {
+   "full_name": "Larry W. Potts",
+   "seat": "lower-81",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 81) ; Members/Biography/H/724 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Larry W. Potts",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Larry W. Potts",
+     "id": "724",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2017": "Larry W. Potts",
+     "lower 2019": "Larry W. Potts",
+     "lower 2021": "Larry W. Potts",
+     "lower 2023": "Larry W. Potts",
+     "lower 2025": "Larry W. Potts"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "81",
+     "service_start": "2017-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "4055cd1a-d090-4816-bd87-a8e8fd33ea47": {
+   "full_name": "Celeste C. Cairns",
+   "seat": "lower-13",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 13) ; Members/Biography/H/797 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Celeste C. Cairns",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Celeste C. Cairns",
+     "id": "797",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2023": "Celeste C. Cairns",
+     "lower 2025": "Celeste C. Cairns"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "13",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "70fc35c1-0929-4bae-be8d-6f4d3db98c61": {
+   "full_name": "Grant L. Campbell, MD",
+   "seat": "lower-83",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 83) ; Members/Biography/H/830 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Grant L. Campbell, MD",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Grant L. Campbell, MD",
+     "id": "830",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2025": "Grant L. Campbell, MD"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "83",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "5ff1a6f7-5a1e-4a2d-ba20-13a005101d4a": {
+   "full_name": "Blair Eddins",
+   "seat": "lower-94",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 94) ; Members/Biography/H/825 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Blair Eddins",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Blair Eddins",
+     "id": "825",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2023": "Blair Eddins",
+     "lower 2025": "Blair Eddins"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "94",
+     "service_start": "2024-10-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2023"
+   ],
+   "earliest_service": 2023
+  },
+  "e1c90a85-67db-4a9a-baf0-135cb2aa9d89": {
+   "full_name": "Pricey Harrison",
+   "seat": "lower-61",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 61) ; Members/Biography/H/504 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Pricey Harrison",
+   "page_ranges": {
+    "lower": [
+     [
+      2005,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Pricey Harrison",
+     "id": "504",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2005": "Pricey Harrison",
+     "lower 2007": "Pricey Harrison",
+     "lower 2009": "Pricey Harrison",
+     "lower 2011": "Pricey Harrison",
+     "lower 2013": "Pricey Harrison",
+     "lower 2015": "Pricey Harrison",
+     "lower 2017": "Pricey Harrison",
+     "lower 2019": "Pricey Harrison",
+     "lower 2021": "Pricey Harrison",
+     "lower 2023": "Pricey Harrison",
+     "lower 2025": "Pricey Harrison"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "61",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "57",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2018-12-31",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2005
+  },
+  "faa95b98-4d86-4134-ac92-4f191e69d0b6": {
+   "full_name": "John R. Bell, IV",
+   "seat": "lower-10",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 10) ; Members/Biography/H/661 ; Principal Clerk session lists 2001-2026",
+   "page_name": "John R. Bell, IV",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "John R. Bell, IV",
+     "id": "661",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2013": "John R. Bell, IV",
+     "lower 2015": "John R. Bell, IV",
+     "lower 2017": "John R. Bell, IV",
+     "lower 2019": "John R. Bell, IV",
+     "lower 2021": "John R. Bell, IV",
+     "lower 2023": "John R. Bell, IV",
+     "lower 2025": "John R. Bell, IV"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "10",
+     "service_start": "2013-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "7ab29e3d-5acf-4f42-b7ad-8b64297b0cf4": {
+   "full_name": "Paul Scott",
+   "seat": "lower-111",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 111) ; Members/Biography/H/841 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Paul Scott",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Paul Scott",
+     "id": "841",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2025": "Paul Scott"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "111",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "79a8f85e-c217-48d5-9909-1e9248cadd39": {
+   "full_name": "Marcia Morey",
+   "seat": "lower-30",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 30) ; Members/Biography/H/732 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Marcia Morey",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Marcia Morey",
+     "id": "732",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2017": "Marcia Morey",
+     "lower 2019": "Marcia Morey",
+     "lower 2021": "Marcia Morey",
+     "lower 2023": "Marcia Morey",
+     "lower 2025": "Marcia Morey"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "30",
+     "service_start": "2017-04-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "17c741bd-42b9-4d9a-8cb0-c4d4505b5df1": {
+   "full_name": "Dean Arp",
+   "seat": "lower-69",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 69) ; Members/Biography/H/640 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Dean Arp",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Dean Arp",
+     "id": "640",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2013": "Dean Arp",
+     "lower 2015": "Dean Arp",
+     "lower 2017": "Dean Arp",
+     "lower 2019": "Dean Arp",
+     "lower 2021": "Dean Arp",
+     "lower 2023": "Dean Arp",
+     "lower 2025": "Dean Arp"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "69",
+     "service_start": "2013-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "c1f3ab20-5e39-4e21-adfe-048067a888e1": {
+   "full_name": "John A. Torbett",
+   "seat": "lower-108",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 108) ; Members/Biography/H/606 ; Principal Clerk session lists 2001-2026",
+   "page_name": "John A. Torbett",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "John A. Torbett",
+     "id": "606",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2011": "John A. Torbett",
+     "lower 2013": "John A. Torbett",
+     "lower 2015": "John A. Torbett",
+     "lower 2017": "John A. Torbett",
+     "lower 2019": "John A. Torbett",
+     "lower 2021": "John A. Torbett",
+     "lower 2023": "John A. Torbett",
+     "lower 2025": "John A. Torbett"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "108",
+     "service_start": "2011-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  },
+  "8bb786e1-3e47-4ec6-9ffd-5b7138a81460": {
+   "full_name": "Jimmy Dixon",
+   "seat": "lower-4",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 4) ; Members/Biography/H/613 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Jimmy Dixon",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Jimmy Dixon",
+     "id": "613",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2011": "Jimmy Dixon",
+     "lower 2013": "Jimmy Dixon",
+     "lower 2015": "Jimmy Dixon",
+     "lower 2017": "Jimmy Dixon",
+     "lower 2019": "Jimmy Dixon",
+     "lower 2021": "Jimmy Dixon",
+     "lower 2023": "Jimmy Dixon",
+     "lower 2025": "Jimmy Dixon"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "4",
+     "service_start": "2011-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  },
+  "e81ce3e4-8b6c-4c57-82c1-733ecd1ba931": {
+   "full_name": "Brandon Lofton",
+   "seat": "lower-104",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 104) ; Members/Biography/H/751 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Brandon Lofton",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Brandon Lofton",
+     "id": "751",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2019": "Brandon Lofton",
+     "lower 2021": "Brandon Lofton",
+     "lower 2023": "Brandon Lofton",
+     "lower 2025": "Brandon Lofton"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "104",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "6975d96d-d06f-4a47-80f4-de665c56f216": {
+   "full_name": "Neal Jackson",
+   "seat": "lower-78",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 78) ; Members/Biography/H/804 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Neal Jackson",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Neal Jackson",
+     "id": "804",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2023": "Neal Jackson",
+     "lower 2025": "Neal Jackson"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "78",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "60b7bab9-9e46-4cf4-9d9e-8e6592331e64": {
+   "full_name": "Charles Smith",
+   "seat": "lower-44",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 44) ; Members/Biography/H/813 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Charles Smith",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Charles Smith",
+     "id": "813",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2023": "Charles Smith",
+     "lower 2025": "Charles Smith"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "44",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "90bf1d2e-db4c-4579-a485-55263c734cac": {
+   "full_name": "Dennis Riddell",
+   "seat": "lower-64",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 64) ; Members/Biography/H/665 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Dennis Riddell",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Dennis Riddell",
+     "id": "665",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2013": "Dennis Riddell",
+     "lower 2015": "Dennis Riddell",
+     "lower 2017": "Dennis Riddell",
+     "lower 2019": "Dennis Riddell",
+     "lower 2021": "Dennis Riddell",
+     "lower 2023": "Dennis Riddell",
+     "lower 2025": "Dennis Riddell"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "64",
+     "service_start": "2013-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "27e79e89-a6cc-4cca-a85e-fe82ee8c0e8f": {
+   "full_name": "Brian Biggs",
+   "seat": "lower-70",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 70) ; Members/Biography/H/793 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Brian Biggs",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Brian Biggs",
+     "id": "793",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2023": "Brian Biggs",
+     "lower 2025": "Brian Biggs"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "70",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "66a20edb-0795-46a5-ad96-d8ced5cf65ed": {
+   "full_name": "Julia Greenfield",
+   "seat": "lower-100",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 100) ; Members/Biography/H/829 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Julia Greenfield",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Julia Greenfield",
+     "id": "829",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2025": "Julia Greenfield"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "100",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "999ed538-c119-4bd3-b8ee-f1927fbc3aaa": {
+   "full_name": "Donnie Loftis",
+   "seat": "lower-109",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 109) ; Members/Biography/H/788 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Donnie Loftis",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Donnie Loftis",
+     "id": "788",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2021": "Donnie Loftis",
+     "lower 2023": "Donnie Loftis",
+     "lower 2025": "Donnie Loftis"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "109",
+     "service_start": "2021-10-27",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "6e03226c-d8ca-43db-84d3-9aee183fac6b": {
+   "full_name": "Kanika Brown",
+   "seat": "lower-71",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 71) ; Members/Biography/H/795 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Kanika Brown",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Kanika Brown",
+     "id": "795",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2023": "Kanika Brown",
+     "lower 2025": "Kanika Brown"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "71",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "1d6a1f6d-9270-431b-a70f-3de0fce579b4": {
+   "full_name": "Larry C. Strickland",
+   "seat": "lower-28",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 28) ; Members/Biography/H/727 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Larry C. Strickland",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Larry C. Strickland",
+     "id": "727",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2017": "Larry C. Strickland",
+     "lower 2019": "Larry C. Strickland",
+     "lower 2021": "Larry C. Strickland",
+     "lower 2023": "Larry C. Strickland",
+     "lower 2025": "Larry C. Strickland"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "28",
+     "service_start": "2017-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "a16b4745-7388-4818-abf4-ee50d4d4c520": {
+   "full_name": "Ben T. Moss, Jr.",
+   "seat": "lower-52",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 52) ; Members/Biography/H/784 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Ben T. Moss, Jr.",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Ben T. Moss, Jr.",
+     "id": "784",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2021": "Ben T. Moss, Jr.",
+     "lower 2023": "Ben T. Moss, Jr.",
+     "lower 2025": "Ben T. Moss, Jr."
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "52",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "66",
+     "service_start": "2021-01-01",
+     "start_precision": "day",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "9a74561d-7bd2-42b7-83d1-810475545297": {
+   "full_name": "Carla D. Cunningham",
+   "seat": "lower-106",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 106) ; Members/Biography/H/642 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Carla D. Cunningham",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Carla D. Cunningham",
+     "id": "642",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2013": "Carla D. Cunningham",
+     "lower 2015": "Carla D. Cunningham",
+     "lower 2017": "Carla D. Cunningham",
+     "lower 2019": "Carla D. Cunningham",
+     "lower 2021": "Carla D. Cunningham",
+     "lower 2023": "Carla D. Cunningham",
+     "lower 2025": "Carla D. Cunningham"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "106",
+     "service_start": "2013-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "c7a28684-7476-44a0-a446-9a77116be4b4": {
+   "full_name": "Heather H. Rhyne",
+   "seat": "lower-97",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 97) ; Members/Biography/H/823 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Heather H. Rhyne",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Heather H. Rhyne",
+     "id": "823",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2023": "Heather H. Rhyne",
+     "lower 2025": "Heather H. Rhyne"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "97",
+     "service_start": "2024-08-19",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2023"
+   ],
+   "earliest_service": 2023
+  },
+  "33e1a3a2-4472-4bcf-869b-1c4e0838029f": {
+   "full_name": "Deb Butler",
+   "seat": "lower-18",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 18) ; Members/Biography/H/730 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Deb Butler",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Deb Butler",
+     "id": "730",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2017": "Deb Butler",
+     "lower 2019": "Deb Butler",
+     "lower 2021": "Deb Butler",
+     "lower 2023": "Deb Butler",
+     "lower 2025": "Deb Butler"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "18",
+     "service_start": "2017-02-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "112fe50f-2717-4ba5-9170-9725b25aa289": {
+   "full_name": "Stephen M. Ross",
+   "seat": "lower-63",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 63) ; Members/Biography/H/812 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Stephen M. Ross",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2020
+     ],
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Stephen M. Ross",
+     "id": "812",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2013": "Stephen M. Ross",
+     "lower 2015": "Stephen M. Ross",
+     "lower 2017": "Stephen M. Ross",
+     "lower 2019": "Stephen M. Ross",
+     "lower 2023": "Stephen M. Ross",
+     "lower 2025": "Stephen M. Ross"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "63",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "63",
+     "service_start": "2013-01-01",
+     "start_precision": "day",
+     "service_end": "2020-12-31",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "e72ad020-c534-4730-8119-e77948e96c46": {
+   "full_name": "James Roberson",
+   "seat": "lower-39",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 39) ; Members/Biography/H/786 ; Principal Clerk session lists 2001-2026",
+   "page_name": "James Roberson",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "James Roberson",
+     "id": "786",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2021": "James Roberson",
+     "lower 2023": "James Roberson",
+     "lower 2025": "James Roberson"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "39",
+     "service_start": "2021-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "e4af46e2-165a-444a-a671-d7517c621632": {
+   "full_name": "Julie von Haefen",
+   "seat": "lower-36",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 36) ; Members/Biography/H/758 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Julie von Haefen",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Julie von Haefen",
+     "id": "758",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2019": "Julie von Haefen",
+     "lower 2021": "Julie von Haefen",
+     "lower 2023": "Julie von Haefen",
+     "lower 2025": "Julie von Haefen"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "36",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "b4f9a7d0-1185-4496-bf36-c63fd880a974": {
+   "full_name": "Phil Rubin",
+   "seat": "lower-40",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 40) ; Members/Biography/H/844 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Phil Rubin",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Phil Rubin",
+     "id": "844",
+     "appointed": "1/29/25",
+     "appt_year": 2025
+    },
+    "sessions": {
+     "lower 2025": "Phil Rubin"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "40",
+     "service_start": "2025-01-29",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "d81df43f-1f30-4c79-92ce-c61be7150a6e": {
+   "full_name": "John M. Blust",
+   "seat": "lower-62",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 62) ; Members/Biography/H/234 ; Principal Clerk session lists 2001-2026",
+   "page_name": "John M. Blust",
+   "page_ranges": {
+    "lower": [
+     [
+      2001,
+      2018
+     ],
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "John M. Blust",
+     "id": "234",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2001": "John M. Blust (1 Sen.)",
+     "lower 2003": "John M. Blust (1 Sen.)",
+     "lower 2005": "John M. Blust (1 Sen.)",
+     "lower 2007": "John M. Blust (1 Sen.)",
+     "lower 2009": "John M. Blust (1 Sen.)",
+     "lower 2011": "John M. Blust (1 Sen.)",
+     "lower 2013": "John M. Blust (1 Sen.)",
+     "lower 2015": "John M. Blust (1 Sen)",
+     "lower 2017": "John M. Blust",
+     "lower 2023": "John M. Blust",
+     "lower 2025": "John M. Blust"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "62",
+     "service_start": "2024-09-18",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "62",
+     "service_start": "2003-01-01",
+     "start_precision": "day",
+     "service_end": "2018-12-31",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "32",
+     "service_start": "1996-05-09",
+     "start_precision": "day",
+     "service_end": "1998-12-31",
+     "end_precision": "day",
+     "verdict": "WRONG-CHAMBER"
+    },
+    {
+     "chamber": "lower",
+     "district": "27",
+     "service_start": "2001-01-01",
+     "start_precision": "day",
+     "service_end": "2002-12-31",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2001
+  },
+  "3f7603aa-e71f-47be-8297-b13adc02b117": {
+   "full_name": "Vernetta Alston",
+   "seat": "lower-29",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 29) ; Members/Biography/H/765 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Vernetta Alston",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Vernetta Alston",
+     "id": "765",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2019": "Vernetta Alston",
+     "lower 2021": "Vernetta Alston",
+     "lower 2023": "Vernetta Alston",
+     "lower 2025": "Vernetta Alston"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "29",
+     "service_start": "2020-04-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2019"
+   ],
+   "earliest_service": 2019
+  },
+  "5ac53516-876e-40d9-89da-0d604020b831": {
+   "full_name": "Dante Pittman",
+   "seat": "lower-24",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 24) ; Members/Biography/H/839 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Dante Pittman",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Dante Pittman",
+     "id": "839",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2025": "Dante Pittman"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "24",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "1fb3d25a-eb3d-48b1-8090-03b2cbbf100a": {
+   "full_name": "Destin Hall",
+   "seat": "lower-87",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 87) ; Members/Biography/H/719 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Destin Hall",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Destin Hall",
+     "id": "719",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2017": "Destin Hall",
+     "lower 2019": "Destin Hall",
+     "lower 2021": "Destin Hall",
+     "lower 2023": "Destin Hall",
+     "lower 2025": "Destin Hall"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "87",
+     "service_start": "2017-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "e25c3c66-7b9c-498b-8ff4-bfd5c0354863": {
+   "full_name": "Nasif Majeed",
+   "seat": "lower-99",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 99) ; Members/Biography/H/752 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Nasif Majeed",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Nasif Majeed",
+     "id": "752",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2019": "Nasif Majeed",
+     "lower 2021": "Nasif Majeed",
+     "lower 2023": "Nasif Majeed",
+     "lower 2025": "Nasif Majeed"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "99",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "7d476b66-eb47-4dcc-9dc0-d4733a8aa60b": {
+   "full_name": "John Sauls",
+   "seat": "lower-51",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 51) ; Members/Biography/H/393 ; Principal Clerk session lists 2001-2026",
+   "page_name": "John Sauls",
+   "page_ranges": {
+    "lower": [
+     [
+      2003,
+      2006
+     ],
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "John Sauls",
+     "id": "393",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2003": "John I. Sauls",
+     "lower 2005": "John Sauls",
+     "lower 2017": "John Sauls",
+     "lower 2019": "John Sauls",
+     "lower 2021": "John Sauls",
+     "lower 2023": "John Sauls",
+     "lower 2025": "John Sauls"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "51",
+     "service_start": "2017-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2003"
+   ],
+   "earliest_service": 2003
+  },
+  "1ea857c4-5010-49bf-81f7-37d8f70f6537": {
+   "full_name": "Frances Jackson, PhD",
+   "seat": "lower-45",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 45) ; Members/Biography/H/803 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Frances Jackson, PhD",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Frances Jackson, PhD",
+     "id": "803",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2023": "Frances Jackson, PhD",
+     "lower 2025": "Frances Jackson, PhD"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "45",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "ba95ecc9-d652-4397-b19d-a1841cbceb65": {
+   "full_name": "Jonathan L. Almond",
+   "seat": "lower-73",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 73) ; Members/Biography/H/843 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Jonathan L. Almond",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Jonathan L. Almond",
+     "id": "843",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2025": "Jonathan L. Almond"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "73",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "1bfc4374-fc2c-42f2-9131-e46503d3f18c": {
+   "full_name": "Frank Iler",
+   "seat": "lower-17",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 17) ; Members/Biography/H/598 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Frank Iler",
+   "page_ranges": {
+    "lower": [
+     [
+      2009,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Frank Iler",
+     "id": "598",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2009": "Frank Iler****",
+     "lower 2011": "Frank Iler",
+     "lower 2013": "Frank Iler",
+     "lower 2015": "Frank Iler",
+     "lower 2017": "Frank Iler",
+     "lower 2019": "Frank Iler",
+     "lower 2021": "Frank Iler",
+     "lower 2023": "Frank Iler",
+     "lower 2025": "Frank Iler"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "17",
+     "service_start": "2009-06-18",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2009
+  },
+  "e784bdf3-bf62-41c7-bdae-0a62f9da2456": {
+   "full_name": "Kyle Hall",
+   "seat": "lower-91",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 91) ; Members/Biography/H/704 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Kyle Hall",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Kyle Hall",
+     "id": "704",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2015": "Kyle Hall",
+     "lower 2017": "Kyle Hall",
+     "lower 2019": "Kyle Hall",
+     "lower 2021": "Kyle Hall",
+     "lower 2023": "Kyle Hall",
+     "lower 2025": "Kyle Hall"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "91",
+     "service_start": "2015-11-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "5905abfb-ae5d-4b90-abab-965cb511d1d7": {
+   "full_name": "Chris Humphrey",
+   "seat": "lower-12",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 12) ; Members/Biography/H/747 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Chris Humphrey",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Chris Humphrey",
+     "id": "747",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2019": "Chris Humphrey",
+     "lower 2021": "Chris Humphrey",
+     "lower 2023": "Chris Humphrey",
+     "lower 2025": "Chris Humphrey"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "12",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "8ea3659e-e18e-4141-9b20-a514f112a756": {
+   "full_name": "Ray Pickett",
+   "seat": "lower-93",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 93) ; Members/Biography/H/772 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Ray Pickett",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Ray Pickett",
+     "id": "772",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2021": "Ray Pickett",
+     "lower 2023": "Ray Pickett",
+     "lower 2025": "Ray Pickett"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "93",
+     "service_start": "2021-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "c58d68a1-3d5e-464f-9497-c192ecd62a72": {
+   "full_name": "A. Reece Pyrtle, Jr.",
+   "seat": "lower-65",
+   "page": "https://www.ncleg.gov/Members/MemberList/H (district 65) ; Members/Biography/H/787 ; Principal Clerk session lists 2001-2026",
+   "page_name": "A. Reece Pyrtle, Jr.",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "A. Reece Pyrtle, Jr.",
+     "id": "787",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2021": "A. Reece Pyrtle, Jr.",
+     "lower 2023": "A. Reece Pyrtle, Jr.",
+     "lower 2025": "A. Reece Pyrtle, Jr."
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "65",
+     "service_start": "2021-08-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "49835316-b888-4589-b8b1-7de05637f7c6": {
+   "full_name": "Steve Jarvis",
+   "seat": "upper-30",
+   "page": "https://www.ncleg.gov/Members/MemberList/S (district 30) ; Members/Biography/S/430 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Steve Jarvis",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2020
+     ]
+    ],
+    "upper": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Steve Jarvis",
+     "id": "430",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2019": "Steve Jarvis",
+     "upper 2021": "Steve Jarvis",
+     "upper 2023": "Steve Jarvis",
+     "upper 2025": "Steve Jarvis"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "30",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "80",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": "2021-01-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "29",
+     "service_start": "2021-01-01",
+     "start_precision": "day",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "358ad74d-dab2-42f9-94ad-38ad1f40dd31": {
+   "full_name": "Dana Jones",
+   "seat": "upper-31",
+   "page": "https://www.ncleg.gov/Members/MemberList/S (district 31) ; Members/Biography/S/449 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Dana Jones",
+   "page_ranges": {
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Dana Jones",
+     "id": "449",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "upper 2023": "Dana Jones (appointed 11/25/24)",
+     "upper 2025": "Dana Jones"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "31",
+     "service_start": "2024-11-29",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "upper from 2023"
+   ],
+   "earliest_service": 2023
+  },
+  "46520610-990c-42d0-8596-88362edb33de": {
+   "full_name": "Paul A. Lowe, Jr.",
+   "seat": "upper-32",
+   "page": "https://www.ncleg.gov/Members/MemberList/S (district 32) ; Members/Biography/S/394 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Paul A. Lowe, Jr.",
+   "page_ranges": {
+    "upper": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Paul A. Lowe, Jr.",
+     "id": "394",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "upper 2015": "Paul A. Lowe, Jr.",
+     "upper 2017": "Paul A. Lowe, Jr.",
+     "upper 2019": "Paul A. Lowe, Jr.",
+     "upper 2021": "Paul A. Lowe, Jr.",
+     "upper 2023": "Paul A. Lowe, Jr.",
+     "upper 2025": "Paul A. Lowe, Jr."
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "32",
+     "service_start": "2015-01-30",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "f5eb1cba-9d92-4f35-962b-e791867ad489": {
+   "full_name": "Carl Ford",
+   "seat": "upper-33",
+   "page": "https://www.ncleg.gov/Members/MemberList/S (district 33) ; Members/Biography/S/410 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Carl Ford",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2018
+     ]
+    ],
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Carl Ford",
+     "id": "410",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2013": "Carl Ford",
+     "lower 2015": "Carl Ford",
+     "lower 2017": "Carl Ford",
+     "upper 2019": "Carl Ford",
+     "upper 2021": "Carl Ford",
+     "upper 2023": "Carl Ford",
+     "upper 2025": "Carl Ford"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "33",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "76",
+     "service_start": "2013-01-01",
+     "start_precision": "day",
+     "service_end": "2019-01-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "b482116f-3f2a-447d-a0f0-a125bbd1a01f": {
+   "full_name": "Chris Measmer",
+   "seat": "upper-34",
+   "page": "https://www.ncleg.gov/Members/MemberList/S (district 34) ; Members/Biography/S/455 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Chris Measmer",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Chris Measmer",
+     "id": "455",
+     "appointed": "4/8/25",
+     "appt_year": 2025
+    },
+    "sessions": {
+     "upper 2025": "Chris Measmer (appointed 4/8/25)"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "34",
+     "service_start": "2025-04-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "7ade3a89-979e-4cb6-9fe2-bd2b1da5cc30": {
+   "full_name": "Todd Johnson",
+   "seat": "upper-35",
+   "page": "https://www.ncleg.gov/Members/MemberList/S (district 35) ; Members/Biography/S/406 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Todd Johnson",
+   "page_ranges": {
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Todd Johnson",
+     "id": "406",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "upper 2019": "Todd Johnson",
+     "upper 2021": "Todd Johnson",
+     "upper 2023": "Todd Johnson",
+     "upper 2025": "Todd Johnson"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "35",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "f4e2a7fc-4d92-42ac-aa45-694d28cab21d": {
+   "full_name": "Eddie D. Settle",
+   "seat": "upper-36",
+   "page": "https://www.ncleg.gov/Members/MemberList/S (district 36) ; Members/Biography/S/446 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Eddie D. Settle",
+   "page_ranges": {
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Eddie D. Settle",
+     "id": "446",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "upper 2023": "Eddie D. Settle",
+     "upper 2025": "Eddie D. Settle"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "36",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "981c5d04-fbc8-4642-b145-f72fcdd2dc40": {
+   "full_name": "Vickie Sawyer",
+   "seat": "upper-37",
+   "page": "https://www.ncleg.gov/Members/MemberList/S (district 37) ; Members/Biography/S/405 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Vickie Sawyer",
+   "page_ranges": {
+    "upper": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Vickie Sawyer",
+     "id": "405",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "upper 2017": "Vickie Sawyer",
+     "upper 2019": "Vickie Sawyer",
+     "upper 2021": "Vickie Sawyer",
+     "upper 2023": "Vickie Sawyer",
+     "upper 2025": "Vickie Sawyer"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "37",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "34",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "44",
+     "service_start": "2018-08-02",
+     "start_precision": "day",
+     "service_end": "2019-01-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "upper from 2017"
+   ],
+   "earliest_service": 2017
+  },
+  "2f1ccb1c-4c03-4213-b4be-759ff2cad119": {
+   "full_name": "Mujtaba A. Mohammed",
+   "seat": "upper-38",
+   "page": "https://www.ncleg.gov/Members/MemberList/S (district 38) ; Members/Biography/S/417 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Mujtaba A. Mohammed",
+   "page_ranges": {
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Mujtaba A. Mohammed",
+     "id": "417",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "upper 2019": "Mujtaba A. Mohammed",
+     "upper 2021": "Mujtaba A. Mohammed",
+     "upper 2023": "Mujtaba A. Mohammed",
+     "upper 2025": "Mujtaba A. Mohammed"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "38",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "e91f21c8-43b5-4e33-a3eb-a8206817df78": {
+   "full_name": "DeAndrea Salvador",
+   "seat": "upper-39",
+   "page": "https://www.ncleg.gov/Members/MemberList/S (district 39) ; Members/Biography/S/431 ; Principal Clerk session lists 2001-2026",
+   "page_name": "DeAndrea Salvador",
+   "page_ranges": {
+    "upper": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "DeAndrea Salvador",
+     "id": "431",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "upper 2021": "DeAndrea Salvador",
+     "upper 2023": "DeAndrea Salvador",
+     "upper 2025": "DeAndrea Salvador"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "39",
+     "service_start": "2021-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "121954e0-f205-45f5-b3c8-14199ed1fc9f": {
+   "full_name": "Joyce Waddell",
+   "seat": "upper-40",
+   "page": "https://www.ncleg.gov/Members/MemberList/S (district 40) ; Members/Biography/S/393 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Joyce Waddell",
+   "page_ranges": {
+    "upper": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Joyce Waddell",
+     "id": "393",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "upper 2015": "Joyce Waddell",
+     "upper 2017": "Joyce Waddell",
+     "upper 2019": "Joyce Waddell",
+     "upper 2021": "Joyce Waddell",
+     "upper 2023": "Joyce Waddell",
+     "upper 2025": "Joyce Waddell"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "40",
+     "service_start": "2015-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "5080c1c2-b9ec-4d98-a066-cc8d11e58be5": {
+   "full_name": "Caleb Theodros",
+   "seat": "upper-41",
+   "page": "https://www.ncleg.gov/Members/MemberList/S (district 41) ; Members/Biography/S/451 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Caleb Theodros",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Caleb Theodros",
+     "id": "451",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "upper 2025": "Caleb Theodros"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "41",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "8d19be64-ab26-4b43-b046-3dac10be5f32": {
+   "full_name": "Woodson Bradley",
+   "seat": "upper-42",
+   "page": "https://www.ncleg.gov/Members/MemberList/S (district 42) ; Members/Biography/S/454 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Woodson Bradley",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Woodson Bradley",
+     "id": "454",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "upper 2025": "Woodson Bradley"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "42",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "a7bf31bd-e2b4-481f-b93b-2f0d4838f2f0": {
+   "full_name": "Brad Overcash",
+   "seat": "upper-43",
+   "page": "https://www.ncleg.gov/Members/MemberList/S (district 43) ; Members/Biography/S/444 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Brad Overcash",
+   "page_ranges": {
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Brad Overcash",
+     "id": "444",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "upper 2023": "Brad Overcash",
+     "upper 2025": "Brad Overcash"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "43",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "4d443bbf-b850-494c-bc37-760a660de4a1": {
+   "full_name": "W. Ted Alexander",
+   "seat": "upper-44",
+   "page": "https://www.ncleg.gov/Members/MemberList/S (district 44) ; Members/Biography/S/416 ; Principal Clerk session lists 2001-2026",
+   "page_name": "W. Ted Alexander",
+   "page_ranges": {
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "W. Ted Alexander",
+     "id": "416",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "upper 2019": "Ted Alexander",
+     "upper 2021": "W. Ted Alexander",
+     "upper 2023": "W. Ted Alexander",
+     "upper 2025": "W. Ted Alexander"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "44",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "d62af528-f02c-4da3-abdf-d302404c6ec5": {
+   "full_name": "Bobby Hanig",
+   "seat": null,
+   "page": null,
+   "page_name": null,
+   "page_ranges": null,
+   "page_raw": null,
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "f95cf200-1d23-4dc3-b966-09a259d077c3": {
+   "full_name": "Mark Hollo",
+   "seat": "upper-45",
+   "page": "https://www.ncleg.gov/Members/MemberList/S (district 45) ; Members/Biography/S/450 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Mark Hollo",
+   "page_ranges": {
+    "lower": [
+     [
+      2005,
+      2006
+     ],
+     [
+      2011,
+      2014
+     ]
+    ],
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Mark Hollo",
+     "id": "450",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2005": "Mark W. Hollo",
+     "lower 2011": "Mark W. Hollo",
+     "lower 2013": "Mark W. Hollo",
+     "upper 2025": "Mark Hollo"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "45",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "73",
+     "service_start": "2013-01-01",
+     "start_precision": "day",
+     "service_end": "2014-12-31",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "88",
+     "service_start": "2011-01-01",
+     "start_precision": "day",
+     "service_end": "2012-12-31",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2005"
+   ],
+   "earliest_service": 2005
+  },
+  "9a67fdf3-9ace-484f-9751-f2aee243c8f8": {
+   "full_name": "Norman W. Sanderson",
+   "seat": "upper-2",
+   "page": "https://www.ncleg.gov/Members/MemberList/S (district 2) ; Members/Biography/S/375 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Norman W. Sanderson",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2012
+     ]
+    ],
+    "upper": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Norman W. Sanderson",
+     "id": "375",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2011": "Norman W. Sanderson",
+     "upper 2013": "Sanderson, Norman W.",
+     "upper 2015": "Norman W. Sanderson",
+     "upper 2017": "Norman W. Sanderson",
+     "upper 2019": "Norman W. Sanderson",
+     "upper 2021": "Norman W. Sanderson",
+     "upper 2023": "Norman W. Sanderson",
+     "upper 2025": "Norman W. Sanderson"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "2",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "1",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": "2025-01-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "2",
+     "service_start": "2013-01-01",
+     "start_precision": "day",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "3",
+     "service_start": "2011-01-01",
+     "start_precision": "day",
+     "service_end": "2013-01-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  },
+  "d438e910-c84f-497b-a22d-fa625748dd6e": {
+   "full_name": "Warren Daniel",
+   "seat": "upper-46",
+   "page": "https://www.ncleg.gov/Members/MemberList/S (district 46) ; Members/Biography/S/295 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Warren Daniel",
+   "page_ranges": {
+    "upper": [
+     [
+      2011,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Warren Daniel",
+     "id": "295",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "upper 2011": "Daniel, Warren T.",
+     "upper 2013": "Daniel, Warren T",
+     "upper 2015": "Warren Daniel",
+     "upper 2017": "Warren Daniel",
+     "upper 2019": "Warren Daniel",
+     "upper 2021": "Warren Daniel",
+     "upper 2023": "Warren Daniel",
+     "upper 2025": "Warren Daniel"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "46",
+     "service_start": "2013-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "46",
+     "service_start": "2011-01-01",
+     "start_precision": "day",
+     "service_end": "2013-01-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  },
+  "6085fe64-28cc-473d-a69f-d5905abb8aa3": {
+   "full_name": "Ralph Hise",
+   "seat": "upper-47",
+   "page": "https://www.ncleg.gov/Members/MemberList/S (district 47) ; Members/Biography/S/298 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Ralph Hise",
+   "page_ranges": {
+    "upper": [
+     [
+      2011,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Ralph Hise",
+     "id": "298",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "upper 2011": "Hise, Ralph E.",
+     "upper 2013": "Hise, Ralph E",
+     "upper 2015": "Ralph Hise",
+     "upper 2017": "Ralph Hise",
+     "upper 2019": "Ralph Hise",
+     "upper 2021": "Ralph Hise",
+     "upper 2023": "Ralph Hise",
+     "upper 2025": "Ralph Hise"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "47",
+     "service_start": "2011-01-26",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  },
+  "93624490-3233-4b71-8ad4-f57416a8fddd": {
+   "full_name": "Bob Brinson",
+   "seat": "upper-3",
+   "page": "https://www.ncleg.gov/Members/MemberList/S (district 3) ; Members/Biography/S/448 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Bob Brinson",
+   "page_ranges": {
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Bob Brinson",
+     "id": "448",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "upper 2023": "Bob Brinson (appointed 7/30/24)",
+     "upper 2025": "Bob Brinson"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "3",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "2",
+     "service_start": "2024-08-09",
+     "start_precision": "day",
+     "service_end": "2025-01-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "upper from 2023"
+   ],
+   "earliest_service": 2023
+  },
+  "9ce52d3c-b1d6-4ff5-9054-33aa14bc441e": {
+   "full_name": "Buck Newton",
+   "seat": "upper-4",
+   "page": "https://www.ncleg.gov/Members/MemberList/S (district 4) ; Members/Biography/S/443 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Buck Newton",
+   "page_ranges": {
+    "upper": [
+     [
+      2011,
+      2016
+     ],
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Buck Newton",
+     "id": "443",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "upper 2011": "Newton, E.S. \u201cBuck\u201d",
+     "upper 2013": "Newton, E.S. \u201cBuck\u201d",
+     "upper 2015": "E. S. (Buck) Newton",
+     "upper 2023": "E.S. (Buck) Newton",
+     "upper 2025": "Buck Newton"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "4",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "11",
+     "service_start": "2011-01-05",
+     "start_precision": "day",
+     "service_end": "2016-12-31",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  },
+  "f4300980-c1dc-41a1-9fcc-72c28818fc87": {
+   "full_name": "Timothy D. Moffitt",
+   "seat": "upper-48",
+   "page": "https://www.ncleg.gov/Members/MemberList/S (district 48) ; Members/Biography/S/438 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Timothy D. Moffitt",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2014
+     ],
+     [
+      2019,
+      2022
+     ]
+    ],
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Timothy D. Moffitt",
+     "id": "438",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2011": "Tim D. Moffitt",
+     "lower 2013": "Tim D. Moffitt",
+     "lower 2019": "Timothy D. Moffitt",
+     "lower 2021": "Timothy D. Moffitt",
+     "upper 2023": "Timothy D. Moffitt",
+     "upper 2025": "Timothy D. Moffitt"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "48",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "116",
+     "service_start": "2011-01-01",
+     "start_precision": "day",
+     "service_end": "2014-12-31",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "117",
+     "service_start": "2020-10-12",
+     "start_precision": "day",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  },
+  "6e3a4532-a633-458c-9252-d585e4f4789f": {
+   "full_name": "Kandie D. Smith",
+   "seat": "upper-5",
+   "page": "https://www.ncleg.gov/Members/MemberList/S (district 5) ; Members/Biography/S/447 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Kandie D. Smith",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2022
+     ]
+    ],
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Kandie D. Smith",
+     "id": "447",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2019": "Kandie D. Smith",
+     "lower 2021": "Kandie D. Smith",
+     "upper 2023": "Kandie D. Smith",
+     "upper 2025": "Kandie D. Smith"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "5",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "8",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "5205c14a-a599-4f5f-abfd-505fe7e2ef07": {
+   "full_name": "Julie Mayfield",
+   "seat": "upper-49",
+   "page": "https://www.ncleg.gov/Members/MemberList/S (district 49) ; Members/Biography/S/432 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Julie Mayfield",
+   "page_ranges": {
+    "upper": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Julie Mayfield",
+     "id": "432",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "upper 2021": "Julie Mayfield",
+     "upper 2023": "Julie Mayfield",
+     "upper 2025": "Julie Mayfield"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "49",
+     "service_start": "2021-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "cd691bd1-b27e-4363-a7de-fb7e0e1c7258": {
+   "full_name": "Michael A. Lazzara",
+   "seat": "upper-6",
+   "page": "https://www.ncleg.gov/Members/MemberList/S (district 6) ; Members/Biography/S/426 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Michael A. Lazzara",
+   "page_ranges": {
+    "upper": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Michael A. Lazzara",
+     "id": "426",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "upper 2021": "Michael A. Lazzara",
+     "upper 2023": "Michael A. Lazzara",
+     "upper 2025": "Michael A. Lazzara"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "6",
+     "service_start": "2021-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "24a2410f-8e5f-4295-9c74-a29139bbab89": {
+   "full_name": "Michael V. Lee",
+   "seat": "upper-7",
+   "page": "https://www.ncleg.gov/Members/MemberList/S (district 7) ; Members/Biography/S/387 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Michael V. Lee",
+   "page_ranges": {
+    "upper": [
+     [
+      2013,
+      2018
+     ],
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Michael V. Lee",
+     "id": "387",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "upper 2013": "Lee, Michael V.",
+     "upper 2015": "Michael V. Lee",
+     "upper 2017": "Michael V. Lee",
+     "upper 2021": "Michael V. Lee",
+     "upper 2023": "Michael V. Lee",
+     "upper 2025": "Michael V. Lee"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "7",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "9",
+     "service_start": "2014-08-18",
+     "start_precision": "day",
+     "service_end": "2019-01-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "9",
+     "service_start": "2021-01-01",
+     "start_precision": "day",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "upper from 2013"
+   ],
+   "earliest_service": 2013
+  },
+  "676ff9f7-40ab-4db5-ba75-5a09d1eb6cd8": {
+   "full_name": "Bill Rabon",
+   "seat": "upper-8",
+   "page": "https://www.ncleg.gov/Members/MemberList/S (district 8) ; Members/Biography/S/303 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Bill Rabon",
+   "page_ranges": {
+    "upper": [
+     [
+      2011,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Bill Rabon",
+     "id": "303",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "upper 2011": "Rabon, William P.",
+     "upper 2013": "Rabon, William P.",
+     "upper 2015": "Bill Rabon",
+     "upper 2017": "Bill Rabon",
+     "upper 2019": "Bill Rabon",
+     "upper 2021": "Bill Rabon",
+     "upper 2023": "Bill Rabon",
+     "upper 2025": "Bill Rabon"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "8",
+     "service_start": "2011-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  },
+  "651f6eca-22c8-4698-8631-5209194d404f": {
+   "full_name": "Brent Jackson",
+   "seat": "upper-9",
+   "page": "https://www.ncleg.gov/Members/MemberList/S (district 9) ; Members/Biography/S/281 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Brent Jackson",
+   "page_ranges": {
+    "upper": [
+     [
+      2011,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Brent Jackson",
+     "id": "281",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "upper 2011": "Jackson, Brent",
+     "upper 2013": "Jackson, Brent",
+     "upper 2015": "Brent Jackson",
+     "upper 2017": "Brent Jackson",
+     "upper 2019": "Brent Jackson",
+     "upper 2021": "Brent Jackson",
+     "upper 2023": "Brent Jackson",
+     "upper 2025": "Brent Jackson"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "9",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "10",
+     "service_start": "2011-01-01",
+     "start_precision": "day",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  },
+  "06b89994-4cdf-47d1-9a68-effbd3fd5c14": {
+   "full_name": "Kevin Corbin",
+   "seat": "upper-50",
+   "page": "https://www.ncleg.gov/Members/MemberList/S (district 50) ; Members/Biography/S/433 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Kevin Corbin",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2020
+     ]
+    ],
+    "upper": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Kevin Corbin",
+     "id": "433",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2017": "Kevin Corbin",
+     "lower 2019": "Kevin Corbin",
+     "upper 2021": "Kevin Corbin",
+     "upper 2023": "Kevin Corbin",
+     "upper 2025": "Kevin Corbin"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "50",
+     "service_start": "2021-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "120",
+     "service_start": "2017-01-01",
+     "start_precision": "day",
+     "service_end": "2020-12-31",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "270f0efe-6241-44d7-b404-b9af5d3846a7": {
+   "full_name": "Benton G. Sawrey",
+   "seat": "upper-10",
+   "page": "https://www.ncleg.gov/Members/MemberList/S (district 10) ; Members/Biography/S/445 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Benton G. Sawrey",
+   "page_ranges": {
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Benton G. Sawrey",
+     "id": "445",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "upper 2023": "Benton Sawrey",
+     "upper 2025": "Benton G. Sawrey"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "10",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "52981a2d-ceb8-4ade-b44c-9f24ce0cbe4f": {
+   "full_name": "Lisa S. Barnes",
+   "seat": "upper-11",
+   "page": "https://www.ncleg.gov/Members/MemberList/S (district 11) ; Members/Biography/S/427 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Lisa S. Barnes",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2020
+     ]
+    ],
+    "upper": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Lisa S. Barnes",
+     "id": "427",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2019": "Lisa Stone Barnes",
+     "upper 2021": "Lisa S. Barnes",
+     "upper 2023": "Lisa S. Barnes",
+     "upper 2025": "Lisa S. Barnes"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "11",
+     "service_start": "2021-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "7",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2021-01-01",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "aeb541b1-d125-4e17-89f3-220915da9da3": {
+   "full_name": "Jim Burgin",
+   "seat": "upper-12",
+   "page": "https://www.ncleg.gov/Members/MemberList/S (district 12) ; Members/Biography/S/412 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Jim Burgin",
+   "page_ranges": {
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Jim Burgin",
+     "id": "412",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "upper 2019": "Jim Burgin",
+     "upper 2021": "Jim Burgin",
+     "upper 2023": "Jim Burgin",
+     "upper 2025": "Jim Burgin"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "12",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "92bd7516-5718-4613-a0a1-5a6f42fa40eb": {
+   "full_name": "Lisa Grafstein",
+   "seat": "upper-13",
+   "page": "https://www.ncleg.gov/Members/MemberList/S (district 13) ; Members/Biography/S/439 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Lisa Grafstein",
+   "page_ranges": {
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Lisa Grafstein",
+     "id": "439",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "upper 2023": "Lisa Grafstein",
+     "upper 2025": "Lisa Grafstein"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "13",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "ddcfb962-5d5e-449a-9979-81c10cf4d318": {
+   "full_name": "Dan Blue",
+   "seat": "upper-14",
+   "page": "https://www.ncleg.gov/Members/MemberList/S (district 14) ; Members/Biography/S/268 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Dan Blue",
+   "page_ranges": {
+    "lower": [
+     [
+      2001,
+      2002
+     ],
+     [
+      2005,
+      2008
+     ]
+    ],
+    "upper": [
+     [
+      2009,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Dan Blue",
+     "id": "268",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2001": "Daniel T. Blue, Jr.",
+     "lower 2005": "*Dan Blue",
+     "lower 2007": "Dan Blue",
+     "upper 2009": "Blue, Daniel T., Jr.",
+     "upper 2011": "Blue, Daniel T. \u201cDan\u201d",
+     "upper 2013": "Blue, Daniel T",
+     "upper 2015": "Dan Blue",
+     "upper 2017": "Dan Blue",
+     "upper 2019": "Dan Blue",
+     "upper 2021": "Dan Blue",
+     "upper 2023": "Dan Blue",
+     "upper 2025": "Dan Blue"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "14",
+     "service_start": "2009-05-19",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2001"
+   ],
+   "earliest_service": 2001
+  },
+  "8a528e10-77a3-4bb0-894c-a9f0131f0e77": {
+   "full_name": "Jay J. Chaudhuri",
+   "seat": "upper-15",
+   "page": "https://www.ncleg.gov/Members/MemberList/S (district 15) ; Members/Biography/S/395 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Jay J. Chaudhuri",
+   "page_ranges": {
+    "upper": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Jay J. Chaudhuri",
+     "id": "395",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "upper 2015": "Jay J. Chaudhuri",
+     "upper 2017": "Jay J. Chaudhuri",
+     "upper 2019": "Jay J. Chaudhuri",
+     "upper 2021": "Jay J. Chaudhuri",
+     "upper 2023": "Jay J. Chaudhuri",
+     "upper 2025": "Jay J. Chaudhuri"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "15",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "16",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2018-12-31",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "23d0447a-ffed-4a56-93f8-af39f4cc692f": {
+   "full_name": "Gale Adcock",
+   "seat": "upper-16",
+   "page": "https://www.ncleg.gov/Members/MemberList/S (district 16) ; Members/Biography/S/436 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Gale Adcock",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2022
+     ]
+    ],
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Gale Adcock",
+     "id": "436",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2015": "Gale Adcock",
+     "lower 2017": "Gale Adcock",
+     "lower 2019": "Gale Adcock",
+     "lower 2021": "Gale Adcock, FNP",
+     "upper 2023": "Gale Adcock",
+     "upper 2025": "Gale Adcock"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "16",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "41",
+     "service_start": "2015-01-01",
+     "start_precision": "day",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "a543c55f-7c5b-4ebf-8a1a-4554c2bf5045": {
+   "full_name": "Sydney Batch",
+   "seat": "upper-17",
+   "page": "https://www.ncleg.gov/Members/MemberList/S (district 17) ; Members/Biography/S/434 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Sydney Batch",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2020
+     ]
+    ],
+    "upper": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Sydney Batch",
+     "id": "434",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "lower 2019": "Sydney Batch",
+     "upper 2021": "Sydney Batch (appointed 1/11/21)",
+     "upper 2023": "Sydney Batch",
+     "upper 2025": "Sydney Batch"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "17",
+     "service_start": "2021-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "37",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": "2021-01-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "f36f34e0-2a5e-4a26-9e44-0f377c445a23": {
+   "full_name": "Haseeb Fatmi",
+   "seat": "upper-18",
+   "page": "https://www.ncleg.gov/Members/MemberList/S (district 18) ; Members/Biography/S/1002 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Haseeb Fatmi",
+   "page_ranges": {
+    "upper": [
+     [
+      2026,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Haseeb Fatmi",
+     "id": "1002",
+     "appointed": "5/21/26",
+     "appt_year": 2026
+    },
+    "sessions": {
+     "upper 2025": "Haseeb Fatmi (appointed 5/21/26)"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "18",
+     "service_start": "2026-05-21",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2026
+  },
+  "d30ac1dc-c292-4397-8708-8e3432a58e69": {
+   "full_name": "Val Applewhite",
+   "seat": "upper-19",
+   "page": "https://www.ncleg.gov/Members/MemberList/S (district 19) ; Members/Biography/S/440 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Val Applewhite",
+   "page_ranges": {
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Val Applewhite",
+     "id": "440",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "upper 2023": "Val Applewhite",
+     "upper 2025": "Val Applewhite"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "19",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "a6dddad9-48af-4f40-9fff-c482eec44c90": {
+   "full_name": "Natalie S. Murdock",
+   "seat": "upper-20",
+   "page": "https://www.ncleg.gov/Members/MemberList/S (district 20) ; Members/Biography/S/422 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Natalie S. Murdock",
+   "page_ranges": {
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Natalie S. Murdock",
+     "id": "422",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "upper 2019": "Natalie S. Murdock (appointed 4/1/20)",
+     "upper 2021": "Natalie S. Murdock",
+     "upper 2023": "Natalie S. Murdock",
+     "upper 2025": "Natalie S. Murdock"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "20",
+     "service_start": "2020-04-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "upper from 2019"
+   ],
+   "earliest_service": 2019
+  },
+  "ead4cc35-a0e8-46bd-a885-73dc6c4a85ee": {
+   "full_name": "Tom McInnis",
+   "seat": "upper-21",
+   "page": "https://www.ncleg.gov/Members/MemberList/S (district 21) ; Members/Biography/S/389 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Tom McInnis",
+   "page_ranges": {
+    "upper": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Tom McInnis",
+     "id": "389",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "upper 2015": "Tom McInnis",
+     "upper 2017": "Tom McInnis",
+     "upper 2019": "Tom McInnis",
+     "upper 2021": "Tom McInnis",
+     "upper 2023": "Tom McInnis",
+     "upper 2025": "Tom McInnis"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "21",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "25",
+     "service_start": "2015-01-01",
+     "start_precision": "day",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "11554908-83ca-4923-9252-49a0716bf21e": {
+   "full_name": "Sophia Chitlik",
+   "seat": "upper-22",
+   "page": "https://www.ncleg.gov/Members/MemberList/S (district 22) ; Members/Biography/S/452 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Sophia Chitlik",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Sophia Chitlik",
+     "id": "452",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "upper 2025": "Sophia Chitlik"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "22",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "81fc1250-b2d5-4573-8947-99b37acb6e37": {
+   "full_name": "Jonah Garson",
+   "seat": "upper-23",
+   "page": "https://www.ncleg.gov/Members/MemberList/S (district 23) ; Members/Biography/S/1001 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Jonah Garson",
+   "page_ranges": {
+    "upper": [
+     [
+      2026,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Jonah Garson",
+     "id": "1001",
+     "appointed": "4/10/26",
+     "appt_year": 2026
+    },
+    "sessions": {
+     "upper 2025": "Jonah Garson (appointed 4/10/26)"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "23",
+     "service_start": "2026-04-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2026
+  },
+  "2268d89f-1c59-4aad-9384-306522605ee6": {
+   "full_name": "Danny Earl Britt, Jr.",
+   "seat": "upper-24",
+   "page": "https://www.ncleg.gov/Members/MemberList/S (district 24) ; Members/Biography/S/399 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Danny Earl Britt, Jr.",
+   "page_ranges": {
+    "upper": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Danny Earl Britt, Jr.",
+     "id": "399",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "upper 2017": "Danny Earl Britt, Jr.",
+     "upper 2019": "Danny Earl Britt, Jr.",
+     "upper 2021": "Danny Earl Britt, Jr.",
+     "upper 2023": "Danny Earl Britt, Jr.",
+     "upper 2025": "Danny Earl Britt, Jr."
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "24",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "13",
+     "service_start": "2017-01-01",
+     "start_precision": "day",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "5839a24e-4ce7-4ae4-b60b-07b4cd6525dc": {
+   "full_name": "Amy S. Galey",
+   "seat": "upper-25",
+   "page": "https://www.ncleg.gov/Members/MemberList/S (district 25) ; Members/Biography/S/429 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Amy S. Galey",
+   "page_ranges": {
+    "upper": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Amy S. Galey",
+     "id": "429",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "upper 2021": "Amy S. Galey",
+     "upper 2023": "Amy S. Galey",
+     "upper 2025": "Amy S. Galey"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "25",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "24",
+     "service_start": "2021-01-01",
+     "start_precision": "day",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "cf3e8aed-2c52-4df1-8a70-35be43fc0c96": {
+   "full_name": "Phil Berger",
+   "seat": "upper-26",
+   "page": "https://www.ncleg.gov/Members/MemberList/S (district 26) ; Members/Biography/S/64 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Phil Berger",
+   "page_ranges": {
+    "upper": [
+     [
+      2001,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Phil Berger",
+     "id": "64",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "upper 2001": "Berger, Philip E.",
+     "upper 2003": "Berger, Philip E.",
+     "upper 2005": "Berger, Philip E.",
+     "upper 2007": "Berger, Philip E.",
+     "upper 2009": "Berger, Philip E.",
+     "upper 2011": "Berger, Philip E.\u201cPhil\u201d",
+     "upper 2013": "Berger, Philip E",
+     "upper 2015": "Phil Berger",
+     "upper 2017": "Phil Berger",
+     "upper 2019": "Phil Berger",
+     "upper 2021": "Phil Berger",
+     "upper 2023": "Phil Berger",
+     "upper 2025": "Phil Berger"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "26",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "30",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "26",
+     "service_start": "2003-01-01",
+     "start_precision": "day",
+     "service_end": "2019-01-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "upper from 2001"
+   ],
+   "earliest_service": 2001
+  },
+  "4d19496f-08eb-49bb-8ccd-5698db9530ab": {
+   "full_name": "Michael Garrett",
+   "seat": "upper-27",
+   "page": "https://www.ncleg.gov/Members/MemberList/S (district 27) ; Members/Biography/S/414 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Michael Garrett",
+   "page_ranges": {
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Michael Garrett",
+     "id": "414",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "upper 2019": "Michael Garrett",
+     "upper 2021": "Michael Garrett",
+     "upper 2023": "Michael Garrett",
+     "upper 2025": "Michael Garrett"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "27",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "f138d19b-55e1-4f3b-8a44-2802e546435a": {
+   "full_name": "Gladys A. Robinson",
+   "seat": "upper-28",
+   "page": "https://www.ncleg.gov/Members/MemberList/S (district 28) ; Members/Biography/S/364 ; Principal Clerk session lists 2001-2026",
+   "page_name": "Gladys A. Robinson",
+   "page_ranges": {
+    "upper": [
+     [
+      2011,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "Gladys A. Robinson",
+     "id": "364",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "upper 2011": "Robinson, Gladys A.",
+     "upper 2013": "Robinson, Gladys A.",
+     "upper 2015": "Gladys A. Robinson",
+     "upper 2017": "Gladys A. Robinson",
+     "upper 2019": "Gladys A. Robinson",
+     "upper 2021": "Gladys A. Robinson",
+     "upper 2023": "Gladys A. Robinson",
+     "upper 2025": "Gladys A. Robinson"
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "28",
+     "service_start": "2011-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  },
+  "5068b8f5-fcb9-4412-877e-e65809e1ddc3": {
+   "full_name": "David W. Craven, Jr.",
+   "seat": "upper-29",
+   "page": "https://www.ncleg.gov/Members/MemberList/S (district 29) ; Members/Biography/S/423 ; Principal Clerk session lists 2001-2026",
+   "page_name": "David W. Craven, Jr.",
+   "page_ranges": {
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "member": {
+     "name": "David W. Craven, Jr.",
+     "id": "423",
+     "appointed": null,
+     "appt_year": null
+    },
+    "sessions": {
+     "upper 2019": "David W. Craven, Jr. (appointed 7/17/20)",
+     "upper 2021": "David W. Craven, Jr.",
+     "upper 2023": "David W. Craven, Jr.",
+     "upper 2025": "David W. Craven, Jr."
+    }
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "29",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "26",
+     "service_start": "2020-07-17",
+     "start_precision": "day",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "upper from 2019"
+   ],
+   "earliest_service": 2019
+  }
+ }
+}

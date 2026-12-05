@@ -1,0 +1,9731 @@
+{
+ "proposal": "data/legislative-service/2026-12-05-VA-proposal.json",
+ "source": "who sits: the Virginia House of Delegates member list (house.vga.virginia.gov/members, 2026 House) and the Senate of Virginia directory (apps.senate.virginia.gov/Senator/index.php); House years: the House Clerk's Office history database DOME (history.house.virginia.gov/members?session=273 for the 2026 session, members/<id> \"service by session\" table); Senate years: each senator's page (apps.senate.virginia.gov/Senator/memberpage.php?id=S..., biography \"Member of the Senate: ...\"), a senator's House years from DOME (name search) or else the biography \"Member of the House: ...\"",
+ "checked": 139,
+ "tally": {
+  "person ON-ROSTER": 139,
+  "span OK": 212,
+  "span UNKNOWN": 6,
+  "person INCOMPLETE": 14,
+  "span OUTSIDE": 1
+ },
+ "notes": [
+  "VA lower 1 Hope, Patrick A.: DOME 8714 sessions without a district number: ['2014', '2015'] (years still counted)",
+  "VA lower 100 Bloxom, Robert S., Jr.: DOME 8662 sessions without a district number: ['2014', '2015'] (years still counted)",
+  "VA lower 13 Simon, Marcus B.: DOME 8657 sessions without a district number: ['2014', '2015'] (years still counted)",
+  "VA lower 14 Watts, Vivian E.: DOME 8694 sessions without a district number: ['2014', '2015'] (years still counted)",
+  "VA lower 14 Watts, Vivian E.: House service with a gap [[1982, 1985], [1996, 2026]] (DOME 8694)",
+  "VA lower 22 Guzman, Elizabeth R.: House service with a gap [[2018, 2023], [2026, 2026]] (DOME 9960)",
+  "VA lower 24 Torian, Luke E.: DOME 8678 sessions without a district number: ['2014', '2015'] (years still counted)",
+  "VA lower 3 Lopez, Alfonso H.: DOME 8687 sessions without a district number: ['2014', '2015'] (years still counted)",
+  "VA lower 34 Wilt, Tony O.: DOME 8675 sessions without a district number: ['2014', '2015'] (years still counted)",
+  "VA lower 37 Austin, Terry L.: DOME 8642 sessions without a district number: ['2014', '2015'] (years still counted)",
+  "VA lower 38 Rasoul, Sam: DOME 8691 sessions without a district number: ['2014', '2015'] (years still counted)",
+  "VA lower 4 Herring, Charniele L.: DOME 8726 sessions without a district number: ['2014', '2015'] (years still counted)",
+  "VA lower 43 Morefield, James W. (Will): DOME 8728 sessions without a district number: ['2014', '2015'] (years still counted)",
+  "VA lower 44 O'Quinn, Israel D.: DOME 8673 sessions without a district number: ['2014', '2015'] (years still counted)",
+  "VA lower 45 Kilgore, Terry G.: DOME 8718 sessions without a district number: ['2014', '2015'] (years still counted)",
+  "VA lower 5 McPike, R. Kirk: DOME \"Member From\" segment 'February 18' has no year; not used",
+  "VA lower 50 Wright, Thomas C., Jr.: DOME 8647 sessions without a district number: ['2014', '2015'] (years still counted)",
+  "VA lower 59 Fowler, Hyland F., Jr.: DOME 8676 sessions without a district number: ['2014', '2015'] (years still counted)",
+  "VA lower 6 Sullivan, Richard C. (Rip), Jr.: DOME session rows start 2016, \"Member From\" says 'September 12, 2014': House years from 2014",
+  "VA lower 61 Webert, Michael J.: DOME 8712 sessions without a district number: ['2014', '2015'] (years still counted)",
+  "VA lower 65 Cole, Joshua G.: House service with a gap [[2020, 2021], [2024, 2026]] (DOME 9984)",
+  "VA lower 68 Hodges, M. Keith: DOME 8696 sessions without a district number: ['2014', '2015'] (years still counted)",
+  "VA lower 72 Ware, R. Lee: DOME 8677 sessions without a district number: ['2014', '2015'] (years still counted)",
+  "VA lower 78 Carr, Betsy B.: DOME 8722 sessions without a district number: ['2014', '2015'] (years still counted)",
+  "VA lower 81 McQuinn, Delores L.: DOME 8638 sessions without a district number: ['2014', '2015'] (years still counted)",
+  "VA lower 84 Clark, Nadarius E.: House service with a gap [[2022, 2022], [2024, 2026]] (DOME 10004)",
+  "VA lower 87 Ward, Jeion A.: DOME 8682 sessions without a district number: ['2014', '2015'] (years still counted)",
+  "VA lower 90 Leftwich, James A. (Jay), Jr.: DOME 8651 sessions without a district number: ['2014', '2015'] (years still counted)",
+  "VA lower 95 Askew, Alex Q.: House service with a gap [[2020, 2021], [2024, 2026]] (DOME 9987)",
+  "VA upper 13 Lashrecse D. Aird: House years DOME [[2016, 2021]] vs biography [[2016, 2022]] (DOME 8709 used)",
+  "VA upper 14 Lamont Bagby: DOME session rows start 2016, \"Member From\" says 'July 23, 2015': House years from 2015",
+  "VA upper 16 Schuyler T. VanValkenburg: House years DOME [[2018, 2023]] vs biography [[2018, 2024]] (DOME 9947 used)",
+  "VA upper 17 Emily M. Jordan: DOME name search gave 0 fitting members []; biography House years [[2018, 2024]] used",
+  "VA upper 20 Bill DeSteph: House years DOME [[2014, 2015]] vs biography [[2014, 2016]] (DOME 8742 used)",
+  "VA upper 21 Angelia Williams Graves: House years DOME [[2021, 2023]] vs biography [[2021, 2024]] (DOME 9990 used)",
+  "VA upper 26 Ryan T. McDougle: House years DOME [[2002, 2005]] vs biography [[2002, 2006]] (DOME 9636 used)",
+  "VA upper 27 Tara A. Durant: House years DOME [[2022, 2023]] vs biography [[2022, 2024]] (DOME 9999 used)",
+  "VA upper 3 Christopher T. Head: House years DOME [[2012, 2023]] vs biography [[2012, 2024]] (DOME 8698 used)",
+  "VA upper 30 Danica A. Roem: House years DOME [[2018, 2023]] vs biography [[2018, 2024]] (DOME 9967 used)",
+  "VA upper 32 Kannan Srinivasan: House years DOME [[2024, 2024]] vs biography [[2024, 2025]] (DOME 10036 used)",
+  "VA upper 34 Scott A. Surovell: House years DOME [[2010, 2015]] vs biography [[2010, 2016]] (DOME 8748 used)",
+  "VA upper 35 David W. Marsden: House years DOME [[2006, 2009]] vs biography [[2006, 2010]] (DOME 8938 used)",
+  "VA upper 6 Todd E. Pillion: DOME session rows start 2016, \"Member From\" says 'December 19, 2014': House years from 2014",
+  "VA upper 6 Todd E. Pillion: House years DOME [[2014, 2019]] vs biography [[2014, 2020]] (DOME 8664 used)"
+ ],
+ "people": {
+  "cc91c3d5-18fa-478f-bb04-32d1d30dbcaf": {
+   "full_name": "Timmy French",
+   "seat": "upper-1",
+   "page": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S121",
+   "page_name": "Timmy French",
+   "page_ranges": {
+    "upper": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "bio clauses": [
+     "Member of the Senate: 2024-"
+    ],
+    "dome name matches": [],
+    "bio house": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "1",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "b7e9d159-b766-445c-b95f-9797b57247d9": {
+   "full_name": "Mark D. Obenshain",
+   "seat": "upper-2",
+   "page": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S68",
+   "page_name": "Mark D. Obenshain",
+   "page_ranges": {
+    "upper": [
+     [
+      2004,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "bio clauses": [
+     "Member of the Senate: 2004-"
+    ],
+    "dome name matches": [],
+    "bio house": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "2",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "26",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2004
+  },
+  "7eba070e-c4ed-404b-8a74-01794b2bd9ed": {
+   "full_name": "Christopher T. Head",
+   "seat": "upper-3",
+   "page": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S122",
+   "page_name": "Christopher T. Head",
+   "page_ranges": {
+    "upper": [
+     [
+      2024,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2012,
+      2023
+     ]
+    ]
+   },
+   "page_raw": {
+    "bio clauses": [
+     "Member of the House: 2012-2024",
+     "Member of the Senate: 2024-"
+    ],
+    "dome name matches": [
+     [
+      "8698",
+      "Christopher T.",
+      "Head",
+      "2012",
+      "2023"
+     ]
+    ],
+    "bio house": [
+     [
+      2012,
+      2024
+     ]
+    ],
+    "dome sessions (label, district)": [
+     [
+      "2012",
+      "17"
+     ],
+     [
+      "2013",
+      "17"
+     ],
+     [
+      "2014",
+      ""
+     ],
+     [
+      "2015",
+      ""
+     ],
+     [
+      "2016",
+      "17"
+     ],
+     [
+      "2017",
+      "17"
+     ],
+     [
+      "2018",
+      "17"
+     ],
+     [
+      "2019",
+      "17"
+     ],
+     [
+      "2020",
+      "17"
+     ],
+     [
+      "2021",
+      "17"
+     ],
+     [
+      "2022",
+      "17"
+     ],
+     [
+      "2023",
+      "17"
+     ]
+    ],
+    "dome url": "https://history.house.virginia.gov/members/8698"
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "3",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "17",
+     "service_start": "2012-01-11",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2012
+  },
+  "8ed24df0-2a89-45d2-a236-1fe339b2a11c": {
+   "full_name": "David R. Suetterlein",
+   "seat": "upper-4",
+   "page": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S101",
+   "page_name": "David R. Suetterlein",
+   "page_ranges": {
+    "upper": [
+     [
+      2016,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "bio clauses": [
+     "Member of the Senate: 2016-"
+    ],
+    "dome name matches": [],
+    "bio house": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "4",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "19",
+     "service_start": "2016-01-13",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2016
+  },
+  "cd200e06-d726-4a12-b2e8-0295700d185e": {
+   "full_name": "T. Travis Hackworth",
+   "seat": "upper-5",
+   "page": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S112",
+   "page_name": "T. Travis Hackworth",
+   "page_ranges": {
+    "upper": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "bio clauses": [
+     "Member of the Senate: 2021-"
+    ],
+    "dome name matches": [],
+    "bio house": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "5",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "38",
+     "service_start": "2021-04-02",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "eb7293ae-8a9d-4ae4-8deb-a32aa43e2c99": {
+   "full_name": "Todd E. Pillion",
+   "seat": "upper-6",
+   "page": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S111",
+   "page_name": "Todd E. Pillion",
+   "page_ranges": {
+    "upper": [
+     [
+      2020,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2014,
+      2019
+     ]
+    ]
+   },
+   "page_raw": {
+    "bio clauses": [
+     "Member of the House: 2014-2020",
+     "Member of the Senate: 2020-"
+    ],
+    "dome name matches": [
+     [
+      "8664",
+      "Todd Edward",
+      "Pillion",
+      "December 19, 2014",
+      "2019"
+     ]
+    ],
+    "bio house": [
+     [
+      2014,
+      2020
+     ]
+    ],
+    "dome sessions (label, district)": [
+     [
+      "2016",
+      "4"
+     ],
+     [
+      "2017",
+      "4"
+     ],
+     [
+      "2018",
+      "4"
+     ],
+     [
+      "2019",
+      "4"
+     ]
+    ],
+    "dome url": "https://history.house.virginia.gov/members/8664"
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "6",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "4",
+     "service_start": "2014-12-19",
+     "start_precision": "day",
+     "service_end": "2020-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "40",
+     "service_start": "2020-01-08",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2014
+  },
+  "1722c95b-7aed-430e-81a3-488cdf610afc": {
+   "full_name": "William M. Stanley, Jr.",
+   "seat": "upper-7",
+   "page": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S82",
+   "page_name": "William M. Stanley Jr.",
+   "page_ranges": {
+    "upper": [
+     [
+      2011,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "bio clauses": [
+     "Member of the Senate: 2011-"
+    ],
+    "dome name matches": [],
+    "bio house": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "7",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "20",
+     "service_start": "2012-01-11",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "upper from 2011"
+   ],
+   "earliest_service": 2011
+  },
+  "ed60a0c7-252c-443f-98ff-5926bf9a58a3": {
+   "full_name": "Mark J. Peake",
+   "seat": "upper-8",
+   "page": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S105",
+   "page_name": "Mark J. Peake",
+   "page_ranges": {
+    "upper": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "bio clauses": [
+     "Member of the Senate: 2017-"
+    ],
+    "dome name matches": [],
+    "bio house": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "8",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "22",
+     "service_start": "2017-01-13",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "dcb3db81-0b8c-46ea-acdb-1d83d5c82c72": {
+   "full_name": "Tammy Brankley Mulchi",
+   "seat": "upper-9",
+   "page": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S131",
+   "page_name": "Tammy Brankley Mulchi",
+   "page_ranges": {
+    "upper": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "bio clauses": [
+     "Member of the Senate: 2024-"
+    ],
+    "dome name matches": [],
+    "bio house": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "9",
+     "service_start": "2024-01-17",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "19c4b37d-4552-495c-a18b-d339585e684b": {
+   "full_name": "Luther H. Cifers, III",
+   "seat": "upper-10",
+   "page": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S132",
+   "page_name": "Luther H. Cifers III",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "bio clauses": [
+     "Member of the Senate: 2025-"
+    ],
+    "dome name matches": [],
+    "bio house": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "10",
+     "service_start": "2025-01-15",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "66fe0d73-731e-45b9-8db4-21e3ce9eb9fd": {
+   "full_name": "R. Creigh Deeds",
+   "seat": "upper-11",
+   "page": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S62",
+   "page_name": "R. Creigh Deeds",
+   "page_ranges": {
+    "upper": [
+     [
+      2001,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      1992,
+      2001
+     ]
+    ]
+   },
+   "page_raw": {
+    "bio clauses": [
+     "Member of the House: 1992-2001",
+     "Member of the Senate: 2001-"
+    ],
+    "dome name matches": [
+     [
+      "9641",
+      "Robert Creigh",
+      "Deeds",
+      "1992",
+      "December 21, 2001"
+     ]
+    ],
+    "bio house": [
+     [
+      1992,
+      2001
+     ]
+    ],
+    "dome sessions (label, district)": [
+     [
+      "1992",
+      "18"
+     ],
+     [
+      "1993",
+      "18"
+     ],
+     [
+      "1994",
+      "18"
+     ],
+     [
+      "1995",
+      "18"
+     ],
+     [
+      "1996",
+      "18"
+     ],
+     [
+      "1997",
+      "18"
+     ],
+     [
+      "1998",
+      "18"
+     ],
+     [
+      "1999",
+      "18"
+     ],
+     [
+      "2000",
+      "18"
+     ],
+     [
+      "2001",
+      "18"
+     ]
+    ],
+    "dome url": "https://history.house.virginia.gov/members/9641"
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "11",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "25",
+     "service_start": "2001-12-27",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 1992"
+   ],
+   "earliest_service": 1992
+  },
+  "405de162-8de9-4aef-af9a-c323c04da698": {
+   "full_name": "Glen H. Sturtevant, Jr.",
+   "seat": "upper-12",
+   "page": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S99",
+   "page_name": "Glen H. Sturtevant Jr.",
+   "page_ranges": {
+    "upper": [
+     [
+      2016,
+      2020
+     ],
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "bio clauses": [
+     "Member of the Senate: 2016-2020, 2024-"
+    ],
+    "dome name matches": [],
+    "bio house": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "12",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "upper from 2016"
+   ],
+   "earliest_service": 2016
+  },
+  "731049dd-0a5b-44fb-a778-b637dded0a5b": {
+   "full_name": "Lashrecse D. Aird",
+   "seat": "upper-13",
+   "page": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S115",
+   "page_name": "Lashrecse D. Aird",
+   "page_ranges": {
+    "upper": [
+     [
+      2024,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2016,
+      2021
+     ]
+    ]
+   },
+   "page_raw": {
+    "bio clauses": [
+     "Member of the House: 2016\u20132022",
+     "Member of the Senate: 2024-"
+    ],
+    "dome name matches": [
+     [
+      "8709",
+      "Lashrecse D.",
+      "Aird",
+      "2016",
+      "2021"
+     ]
+    ],
+    "bio house": [
+     [
+      2016,
+      2022
+     ]
+    ],
+    "dome sessions (label, district)": [
+     [
+      "2016",
+      "63"
+     ],
+     [
+      "2017",
+      "63"
+     ],
+     [
+      "2018",
+      "63"
+     ],
+     [
+      "2019",
+      "63"
+     ],
+     [
+      "2020",
+      "63"
+     ],
+     [
+      "2021",
+      "63"
+     ]
+    ],
+    "dome url": "https://history.house.virginia.gov/members/8709"
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "13",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2016"
+   ],
+   "earliest_service": 2016
+  },
+  "52daeb4d-205d-426a-80a4-40e00b7ee9c0": {
+   "full_name": "Lamont Bagby",
+   "seat": "upper-14",
+   "page": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S114",
+   "page_name": "Lamont Bagby",
+   "page_ranges": {
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2015,
+      2023
+     ]
+    ]
+   },
+   "page_raw": {
+    "bio clauses": [
+     "Member of the House: 2015-2023",
+     "Member of the Senate: 2023-"
+    ],
+    "dome name matches": [
+     [
+      "8643",
+      "Lamont",
+      "Bagby",
+      "July 23, 2015",
+      "April 11, 2023"
+     ]
+    ],
+    "bio house": [
+     [
+      2015,
+      2023
+     ]
+    ],
+    "dome sessions (label, district)": [
+     [
+      "2016",
+      "74"
+     ],
+     [
+      "2017",
+      "74"
+     ],
+     [
+      "2018",
+      "74"
+     ],
+     [
+      "2019",
+      "74"
+     ],
+     [
+      "2020",
+      "74"
+     ],
+     [
+      "2021",
+      "74"
+     ],
+     [
+      "2022",
+      "74"
+     ],
+     [
+      "2023",
+      "74"
+     ]
+    ],
+    "dome url": "https://history.house.virginia.gov/members/8643"
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "14",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "74",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [
+    "upper from 2023"
+   ],
+   "earliest_service": 2015
+  },
+  "e529eee5-ecec-4719-8b50-47ab9d31bc4d": {
+   "full_name": "Michael J. Jones",
+   "seat": "upper-15",
+   "page": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S134",
+   "page_name": "Michael J. Jones",
+   "page_ranges": {
+    "upper": [
+     [
+      2026,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "bio clauses": [
+     "Member of the House: 2024-2026",
+     "Member of the Senate: 2026-"
+    ],
+    "dome name matches": [
+     [
+      "10018",
+      "Michael J.",
+      "Jones",
+      "January 10, 2024",
+      "January 17, 2026"
+     ]
+    ],
+    "bio house": [
+     [
+      2024,
+      2026
+     ]
+    ],
+    "dome sessions (label, district)": [
+     [
+      "2024",
+      "77"
+     ],
+     [
+      "2025",
+      "77"
+     ],
+     [
+      "2026",
+      "77"
+     ]
+    ],
+    "dome url": "https://history.house.virginia.gov/members/10018"
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "15",
+     "service_start": "2026-01-17",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "77",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": "2025-12-09",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "38b9461f-2f5b-45d8-ae99-626c75ae305d": {
+   "full_name": "Schuyler T. VanValkenburg",
+   "seat": "upper-16",
+   "page": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S129",
+   "page_name": "Schuyler T. VanValkenburg",
+   "page_ranges": {
+    "upper": [
+     [
+      2024,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2018,
+      2023
+     ]
+    ]
+   },
+   "page_raw": {
+    "bio clauses": [
+     "Member of the House: 2018-2024",
+     "Member of the Senate: 2024-"
+    ],
+    "dome name matches": [
+     [
+      "9947",
+      "Schuyler T.",
+      "VanValkenburg",
+      "2018",
+      "2023"
+     ]
+    ],
+    "bio house": [
+     [
+      2018,
+      2024
+     ]
+    ],
+    "dome sessions (label, district)": [
+     [
+      "2018",
+      "72"
+     ],
+     [
+      "2019",
+      "72"
+     ],
+     [
+      "2020",
+      "72"
+     ],
+     [
+      "2021",
+      "72"
+     ],
+     [
+      "2022",
+      "72"
+     ],
+     [
+      "2023",
+      "72"
+     ]
+    ],
+    "dome url": "https://history.house.virginia.gov/members/9947"
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "16",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "72",
+     "service_start": "2018-01-10",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2018
+  },
+  "a6774628-e5fd-423e-822a-32c2d59f09af": {
+   "full_name": "Emily M. Jordan",
+   "seat": "upper-17",
+   "page": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S116",
+   "page_name": "Emily M. Jordan",
+   "page_ranges": {
+    "upper": [
+     [
+      2024,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2018,
+      2024
+     ]
+    ]
+   },
+   "page_raw": {
+    "bio clauses": [
+     "Member of the House: 2018\u20132024",
+     "Member of the Senate: 2024-"
+    ],
+    "dome name matches": [],
+    "bio house": [
+     [
+      2018,
+      2024
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "17",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "64",
+     "service_start": "2018-01-10",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2018
+  },
+  "0efec835-12f2-472b-b7a0-7a166ed937a1": {
+   "full_name": "L. Louise Lucas",
+   "seat": "upper-18",
+   "page": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S19",
+   "page_name": "L. Louise Lucas",
+   "page_ranges": {
+    "upper": [
+     [
+      1992,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "bio clauses": [
+     "Member of the Senate: 1992-"
+    ],
+    "dome name matches": [],
+    "bio house": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "18",
+     "service_start": "1992-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 1992
+  },
+  "7b7540c8-f62f-4edd-a49a-19a3f883ebd8": {
+   "full_name": "Christie New Craig",
+   "seat": "upper-19",
+   "page": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S118",
+   "page_name": "Christie New Craig",
+   "page_ranges": {
+    "upper": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "bio clauses": [
+     "Member of the Senate: 2024-"
+    ],
+    "dome name matches": [],
+    "bio house": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "19",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "ec4a7239-4681-4284-b77d-9c2d5c5473dd": {
+   "full_name": "Bill DeSteph",
+   "seat": "upper-20",
+   "page": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S96",
+   "page_name": "Bill DeSteph",
+   "page_ranges": {
+    "upper": [
+     [
+      2016,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2014,
+      2015
+     ]
+    ]
+   },
+   "page_raw": {
+    "bio clauses": [
+     "Member of the House: 2014-2016",
+     "Member of the Senate: 2016-"
+    ],
+    "dome name matches": [
+     [
+      "8742",
+      "William Robert",
+      "DeSteph",
+      "2014",
+      "2015"
+     ]
+    ],
+    "bio house": [
+     [
+      2014,
+      2016
+     ]
+    ],
+    "dome sessions (label, district)": [
+     [
+      "2014",
+      ""
+     ],
+     [
+      "2015",
+      ""
+     ]
+    ],
+    "dome url": "https://history.house.virginia.gov/members/8742"
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "20",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "8",
+     "service_start": "2016-01-13",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2014"
+   ],
+   "earliest_service": 2014
+  },
+  "b65454d1-6707-4d4e-be3e-27121afc8388": {
+   "full_name": "Angelia Williams Graves",
+   "seat": "upper-21",
+   "page": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S130",
+   "page_name": "Angelia Williams Graves",
+   "page_ranges": {
+    "upper": [
+     [
+      2024,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2021,
+      2023
+     ]
+    ]
+   },
+   "page_raw": {
+    "bio clauses": [
+     "Member of the House: 2021-2024",
+     "Member of the Senate: 2024-"
+    ],
+    "dome name matches": [
+     [
+      "9990",
+      "Angelia",
+      "Williams Graves",
+      "January 11, 2021",
+      "2023"
+     ]
+    ],
+    "bio house": [
+     [
+      2021,
+      2024
+     ]
+    ],
+    "dome sessions (label, district)": [
+     [
+      "2021",
+      "90"
+     ],
+     [
+      "2022",
+      "90"
+     ],
+     [
+      "2023",
+      "90"
+     ]
+    ],
+    "dome url": "https://history.house.virginia.gov/members/9990"
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "21",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "90",
+     "service_start": "2021-01-11",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "51547ab6-fee3-42c6-8418-f6fe7b67ee93": {
+   "full_name": "Aaron R. Rouse",
+   "seat": "upper-22",
+   "page": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S113",
+   "page_name": "Aaron R. Rouse",
+   "page_ranges": {
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "bio clauses": [
+     "Member of the Senate: 2023-"
+    ],
+    "dome name matches": [],
+    "bio house": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "22",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "7",
+     "service_start": "2023-01-18",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "090feb66-a051-4624-8174-bf8b6272994d": {
+   "full_name": "Mamie E. Locke",
+   "seat": "upper-23",
+   "page": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S67",
+   "page_name": "Mamie E. Locke",
+   "page_ranges": {
+    "upper": [
+     [
+      2004,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "bio clauses": [
+     "Member of the Senate: 2004-"
+    ],
+    "dome name matches": [],
+    "bio house": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "23",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "2",
+     "service_start": "2004-01-14",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2004
+  },
+  "f890829a-87e9-4f2e-ae33-ce8b98bf5105": {
+   "full_name": "J.D. \"Danny\" Diggs",
+   "seat": "upper-24",
+   "page": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S119",
+   "page_name": "J.D. \"Danny\" Diggs",
+   "page_ranges": {
+    "upper": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "bio clauses": [
+     "Member of the Senate: 2024-"
+    ],
+    "dome name matches": [],
+    "bio house": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "24",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "7377cc55-0db6-4b15-8c4c-b1ad79137d25": {
+   "full_name": "Richard H. Stuart",
+   "seat": "upper-25",
+   "page": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S78",
+   "page_name": "Richard H. Stuart",
+   "page_ranges": {
+    "upper": [
+     [
+      2008,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "bio clauses": [
+     "Member of the Senate: 2008-"
+    ],
+    "dome name matches": [],
+    "bio house": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "25",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "28",
+     "service_start": "2008-01-09",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2008
+  },
+  "ceba2c53-8da5-4ef9-9e1b-57fdfba98f50": {
+   "full_name": "Ryan T. McDougle",
+   "seat": "upper-26",
+   "page": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S69",
+   "page_name": "Ryan T. McDougle",
+   "page_ranges": {
+    "upper": [
+     [
+      2006,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2002,
+      2005
+     ]
+    ]
+   },
+   "page_raw": {
+    "bio clauses": [
+     "Member of the House: 2002-2006",
+     "Member of the Senate: 2006-"
+    ],
+    "dome name matches": [
+     [
+      "9636",
+      "Ryan Todd",
+      "McDougle",
+      "2002",
+      "January 2006"
+     ]
+    ],
+    "bio house": [
+     [
+      2002,
+      2006
+     ]
+    ],
+    "dome sessions (label, district)": [
+     [
+      "2002",
+      "97"
+     ],
+     [
+      "2003",
+      "97"
+     ],
+     [
+      "2004",
+      "97"
+     ],
+     [
+      "2005",
+      "97"
+     ]
+    ],
+    "dome url": "https://history.house.virginia.gov/members/9636"
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "26",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "4",
+     "service_start": "2006-01-11",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2002"
+   ],
+   "earliest_service": 2002
+  },
+  "70d45f9c-aef9-4cd7-be4c-5ae568e94f94": {
+   "full_name": "Tara A. Durant",
+   "seat": "upper-27",
+   "page": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S120",
+   "page_name": "Tara A. Durant",
+   "page_ranges": {
+    "upper": [
+     [
+      2024,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2022,
+      2023
+     ]
+    ]
+   },
+   "page_raw": {
+    "bio clauses": [
+     "Member of the House: 2022\u20132024",
+     "Member of the Senate: 2024-"
+    ],
+    "dome name matches": [
+     [
+      "9999",
+      "Tara A.",
+      "Durant",
+      "2022",
+      "2023"
+     ]
+    ],
+    "bio house": [
+     [
+      2022,
+      2024
+     ]
+    ],
+    "dome sessions (label, district)": [
+     [
+      "2022",
+      "28"
+     ],
+     [
+      "2023",
+      "28"
+     ]
+    ],
+    "dome url": "https://history.house.virginia.gov/members/9999"
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "27",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "28",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2022
+  },
+  "eedc8e98-44ea-4dd0-9fc1-c83492e0d379": {
+   "full_name": "Bryce E. Reeves",
+   "seat": "upper-28",
+   "page": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S88",
+   "page_name": "Bryce E. Reeves",
+   "page_ranges": {
+    "upper": [
+     [
+      2012,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "bio clauses": [
+     "Member of the Senate: 2012-"
+    ],
+    "dome name matches": [],
+    "bio house": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "28",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "17",
+     "service_start": "2012-01-11",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2012
+  },
+  "230412ca-7207-41f8-9eb0-99486f54826d": {
+   "full_name": "Jeremy S. McPike",
+   "seat": "upper-29",
+   "page": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S98",
+   "page_name": "Jeremy S. McPike",
+   "page_ranges": {
+    "upper": [
+     [
+      2016,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "bio clauses": [
+     "Member of the Senate: 2016-"
+    ],
+    "dome name matches": [],
+    "bio house": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "29",
+     "service_start": "2016-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2016
+  },
+  "2d726661-e210-42f3-8454-3cf2d3ecf811": {
+   "full_name": "Danica A. Roem",
+   "seat": "upper-30",
+   "page": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S126",
+   "page_name": "Danica A. Roem",
+   "page_ranges": {
+    "upper": [
+     [
+      2024,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2018,
+      2023
+     ]
+    ]
+   },
+   "page_raw": {
+    "bio clauses": [
+     "Member of the House: 2018\u20132024",
+     "Member of the Senate: 2024-"
+    ],
+    "dome name matches": [
+     [
+      "9967",
+      "Danica A.",
+      "Roem",
+      "2018",
+      "2023"
+     ]
+    ],
+    "bio house": [
+     [
+      2018,
+      2024
+     ]
+    ],
+    "dome sessions (label, district)": [
+     [
+      "2018",
+      "13"
+     ],
+     [
+      "2019",
+      "13"
+     ],
+     [
+      "2020",
+      "13"
+     ],
+     [
+      "2021",
+      "13"
+     ],
+     [
+      "2022",
+      "13"
+     ],
+     [
+      "2023",
+      "13"
+     ]
+    ],
+    "dome url": "https://history.house.virginia.gov/members/9967"
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "30",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "13",
+     "service_start": "2018-01-10",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2018
+  },
+  "20a863f3-f3ca-4af8-9927-9e0d1dc14ce1": {
+   "full_name": "Russet W. Perry",
+   "seat": "upper-31",
+   "page": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S125",
+   "page_name": "Russet W. Perry",
+   "page_ranges": {
+    "upper": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "bio clauses": [
+     "Member of the Senate: 2024-"
+    ],
+    "dome name matches": [],
+    "bio house": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "31",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "fabb0172-fe30-488b-b391-262499beb9ce": {
+   "full_name": "Kannan Srinivasan",
+   "seat": "upper-32",
+   "page": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S133",
+   "page_name": "Kannan Srinivasan",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2024,
+      2024
+     ]
+    ]
+   },
+   "page_raw": {
+    "bio clauses": [
+     "Member of the House: 2024-2025",
+     "Member of the Senate: 2025-"
+    ],
+    "dome name matches": [
+     [
+      "10036",
+      "Kannan",
+      "Srinivasan",
+      "January 10, 2024",
+      "January 7, 2025"
+     ]
+    ],
+    "bio house": [
+     [
+      2024,
+      2025
+     ]
+    ],
+    "dome sessions (label, district)": [
+     [
+      "2024",
+      "26"
+     ]
+    ],
+    "dome url": "https://history.house.virginia.gov/members/10036"
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "32",
+     "service_start": "2025-01-15",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "26",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": "2025-01-07",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "b3c03be3-ae7a-4393-a99b-80b63fea74d0": {
+   "full_name": "Jennifer D. Carroll Foy",
+   "seat": "upper-33",
+   "page": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S117",
+   "page_name": "Jennifer D. Carroll Foy",
+   "page_ranges": {
+    "upper": [
+     [
+      2024,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2018,
+      2020
+     ]
+    ]
+   },
+   "page_raw": {
+    "bio clauses": [
+     "Member of the House: 2018\u20132020",
+     "Member of the Senate: 2024-"
+    ],
+    "dome name matches": [
+     [
+      "9965",
+      "Jennifer D.",
+      "Carroll Foy",
+      "2018",
+      "- December 12, 2020"
+     ]
+    ],
+    "bio house": [
+     [
+      2018,
+      2020
+     ]
+    ],
+    "dome sessions (label, district)": [
+     [
+      "2018",
+      "2"
+     ],
+     [
+      "2019",
+      "2"
+     ],
+     [
+      "2020",
+      "2"
+     ]
+    ],
+    "dome url": "https://history.house.virginia.gov/members/9965"
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "33",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2018"
+   ],
+   "earliest_service": 2018
+  },
+  "f3ffde61-ca65-4028-8552-2d4e9a9c6055": {
+   "full_name": "Scott A. Surovell",
+   "seat": "upper-34",
+   "page": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S100",
+   "page_name": "Scott A. Surovell",
+   "page_ranges": {
+    "upper": [
+     [
+      2016,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2010,
+      2015
+     ]
+    ]
+   },
+   "page_raw": {
+    "bio clauses": [
+     "Member of the House: 2010-2016",
+     "Member of the Senate: 2016-"
+    ],
+    "dome name matches": [
+     [
+      "8748",
+      "Scott A.",
+      "Surovell",
+      "2010",
+      "2015"
+     ]
+    ],
+    "bio house": [
+     [
+      2010,
+      2016
+     ]
+    ],
+    "dome sessions (label, district)": [
+     [
+      "2010",
+      "44"
+     ],
+     [
+      "2011",
+      "44"
+     ],
+     [
+      "2012",
+      "44"
+     ],
+     [
+      "2013",
+      "44"
+     ],
+     [
+      "2014",
+      ""
+     ],
+     [
+      "2015",
+      ""
+     ]
+    ],
+    "dome url": "https://history.house.virginia.gov/members/8748"
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "34",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "36",
+     "service_start": "2016-01-13",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2010"
+   ],
+   "earliest_service": 2010
+  },
+  "8db8b2e3-9160-4c14-9b47-707a7a27e4ab": {
+   "full_name": "David W. Marsden",
+   "seat": "upper-35",
+   "page": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S80",
+   "page_name": "David W. Marsden",
+   "page_ranges": {
+    "upper": [
+     [
+      2010,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2006,
+      2009
+     ]
+    ]
+   },
+   "page_raw": {
+    "bio clauses": [
+     "Member of the House: 2006-2010",
+     "Member of the Senate: 2010-"
+    ],
+    "dome name matches": [
+     [
+      "8938",
+      "David William",
+      "Marsden",
+      "2006",
+      "2009"
+     ]
+    ],
+    "bio house": [
+     [
+      2006,
+      2010
+     ]
+    ],
+    "dome sessions (label, district)": [
+     [
+      "2006",
+      "41"
+     ],
+     [
+      "2007",
+      "41"
+     ],
+     [
+      "2008",
+      "41"
+     ],
+     [
+      "2009",
+      "41"
+     ]
+    ],
+    "dome url": "https://history.house.virginia.gov/members/8938"
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "35",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "37",
+     "service_start": "2010-01-13",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2006"
+   ],
+   "earliest_service": 2006
+  },
+  "522d03a0-6fe8-4f48-b68a-cc4e12eba21b": {
+   "full_name": "Stella G. Pekarsky",
+   "seat": "upper-36",
+   "page": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S124",
+   "page_name": "Stella G. Pekarsky",
+   "page_ranges": {
+    "upper": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "bio clauses": [
+     "Member of the Senate: 2024-"
+    ],
+    "dome name matches": [],
+    "bio house": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "36",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "74ea1eb3-d4db-4dbe-882a-88ccecade1e5": {
+   "full_name": "Saddam Azlan Salim",
+   "seat": "upper-37",
+   "page": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S127",
+   "page_name": "Saddam Azlan Salim",
+   "page_ranges": {
+    "upper": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "bio clauses": [
+     "Member of the Senate: 2024-"
+    ],
+    "dome name matches": [],
+    "bio house": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "37",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "b4f19462-f23f-4061-831d-ec4544b5678f": {
+   "full_name": "Jennifer B. Boysko",
+   "seat": "upper-38",
+   "page": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S106",
+   "page_name": "Jennifer B. Boysko",
+   "page_ranges": {
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2016,
+      2019
+     ]
+    ]
+   },
+   "page_raw": {
+    "bio clauses": [
+     "Member of the House: 2016-2019",
+     "Member of the Senate: 2019-"
+    ],
+    "dome name matches": [
+     [
+      "8644",
+      "Jennifer B.",
+      "Boysko",
+      "2016",
+      "January 11, 2019"
+     ]
+    ],
+    "bio house": [
+     [
+      2016,
+      2019
+     ]
+    ],
+    "dome sessions (label, district)": [
+     [
+      "2016",
+      "86"
+     ],
+     [
+      "2017",
+      "86"
+     ],
+     [
+      "2018",
+      "86"
+     ],
+     [
+      "2019",
+      "86"
+     ]
+    ],
+    "dome url": "https://history.house.virginia.gov/members/8644"
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "38",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "86",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2019-01-08",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    },
+    {
+     "chamber": "upper",
+     "district": "33",
+     "service_start": "2019-01-14",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2016
+  },
+  "612b8663-46c6-4f34-887d-0dadd06dd194": {
+   "full_name": "Elizabeth B. Bennett-Parker",
+   "seat": "upper-39",
+   "page": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S135",
+   "page_name": "Elizabeth Bennett-Parker",
+   "page_ranges": {
+    "upper": [
+     [
+      2026,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2022,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "bio clauses": [
+     "Member of the House: 2022-2026",
+     "Member of the Senate: 2026-"
+    ],
+    "dome name matches": [
+     [
+      "9993",
+      "Elizabeth B.",
+      "Bennett-Parker",
+      "2022",
+      "- February 18, 2026"
+     ]
+    ],
+    "bio house": [
+     [
+      2022,
+      2026
+     ]
+    ],
+    "dome sessions (label, district)": [
+     [
+      "2022",
+      "45"
+     ],
+     [
+      "2023",
+      "45"
+     ],
+     [
+      "2024",
+      "5"
+     ],
+     [
+      "2025",
+      "5"
+     ],
+     [
+      "2026",
+      "5"
+     ]
+    ],
+    "dome url": "https://history.house.virginia.gov/members/9993"
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "39",
+     "service_start": "2026-02-18",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "5",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": "2026-02-18",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "45",
+     "service_start": "2022-01-12",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2022
+  },
+  "3efead48-af98-401f-b01e-00ca9590cc3f": {
+   "full_name": "Barbara A. Favola",
+   "seat": "upper-40",
+   "page": "https://apps.senate.virginia.gov/Senator/memberpage.php?id=S86",
+   "page_name": "Barbara A. Favola",
+   "page_ranges": {
+    "upper": [
+     [
+      2012,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "bio clauses": [
+     "Member of the Senate: 2012-"
+    ],
+    "dome name matches": [],
+    "bio house": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "40",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "31",
+     "service_start": "2011-01-11",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2012
+  },
+  "af6e165b-4668-449b-97a5-6b25c01c572a": {
+   "full_name": "Patrick A. Hope",
+   "seat": "lower-1",
+   "page": "https://history.house.virginia.gov/members/8714",
+   "page_name": "Hope, Patrick A.",
+   "page_ranges": {
+    "lower": [
+     [
+      2010,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "8714",
+     "Patrick A.",
+     "Hope",
+     "2010",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2010",
+      "47"
+     ],
+     [
+      "2011",
+      "47"
+     ],
+     [
+      "2012",
+      "47"
+     ],
+     [
+      "2013",
+      "47"
+     ],
+     [
+      "2014",
+      ""
+     ],
+     [
+      "2015",
+      ""
+     ],
+     [
+      "2016",
+      "47"
+     ],
+     [
+      "2017",
+      "47"
+     ],
+     [
+      "2018",
+      "47"
+     ],
+     [
+      "2019",
+      "47"
+     ],
+     [
+      "2020",
+      "47"
+     ],
+     [
+      "2021",
+      "47"
+     ],
+     [
+      "2022",
+      "47"
+     ],
+     [
+      "2023",
+      "47"
+     ],
+     [
+      "2024",
+      "1"
+     ],
+     [
+      "2025",
+      "1"
+     ],
+     [
+      "2026",
+      "1"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "1",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "47",
+     "service_start": "2010-01-13",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2010
+  },
+  "8461412e-6413-4f44-ae5e-b7c8e7f736a5": {
+   "full_name": "Adele Y. McClure",
+   "seat": "lower-2",
+   "page": "https://history.house.virginia.gov/members/10026",
+   "page_name": "McClure, Adele Y.",
+   "page_ranges": {
+    "lower": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "10026",
+     "Adele Y.",
+     "McClure",
+     "January 10, 2024",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2024",
+      "2"
+     ],
+     [
+      "2025",
+      "2"
+     ],
+     [
+      "2026",
+      "2"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "2",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "5b7f3c42-b1a2-4dbc-870b-7f1a96a7f4ba": {
+   "full_name": "Alfonso H. Lopez",
+   "seat": "lower-3",
+   "page": "https://history.house.virginia.gov/members/8687",
+   "page_name": "Lopez, Alfonso H.",
+   "page_ranges": {
+    "lower": [
+     [
+      2012,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "8687",
+     "Alfonso H.",
+     "Lopez",
+     "2012",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2012",
+      "49"
+     ],
+     [
+      "2013",
+      "49"
+     ],
+     [
+      "2014",
+      ""
+     ],
+     [
+      "2015",
+      ""
+     ],
+     [
+      "2016",
+      "49"
+     ],
+     [
+      "2017",
+      "49"
+     ],
+     [
+      "2018",
+      "49"
+     ],
+     [
+      "2019",
+      "49"
+     ],
+     [
+      "2020",
+      "49"
+     ],
+     [
+      "2021",
+      "49"
+     ],
+     [
+      "2022",
+      "49"
+     ],
+     [
+      "2023",
+      "49"
+     ],
+     [
+      "2024",
+      "3"
+     ],
+     [
+      "2025",
+      "3"
+     ],
+     [
+      "2026",
+      "3"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "3",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "49",
+     "service_start": "2012-01-11",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2012
+  },
+  "51f5dd85-abb6-4f50-bcb9-e5e6b82376b7": {
+   "full_name": "Charniele L. Herring",
+   "seat": "lower-4",
+   "page": "https://history.house.virginia.gov/members/8726",
+   "page_name": "Herring, Charniele L.",
+   "page_ranges": {
+    "lower": [
+     [
+      2009,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "8726",
+     "Charniele L.",
+     "Herring",
+     "January 26, 2009",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2009",
+      "46"
+     ],
+     [
+      "2010",
+      "46"
+     ],
+     [
+      "2011",
+      "46"
+     ],
+     [
+      "2012",
+      "46"
+     ],
+     [
+      "2013",
+      "46"
+     ],
+     [
+      "2014",
+      ""
+     ],
+     [
+      "2015",
+      ""
+     ],
+     [
+      "2016",
+      "46"
+     ],
+     [
+      "2017",
+      "46"
+     ],
+     [
+      "2018",
+      "46"
+     ],
+     [
+      "2019",
+      "46"
+     ],
+     [
+      "2020",
+      "46"
+     ],
+     [
+      "2021",
+      "46"
+     ],
+     [
+      "2022",
+      "46"
+     ],
+     [
+      "2023",
+      "46"
+     ],
+     [
+      "2024",
+      "4"
+     ],
+     [
+      "2025",
+      "4"
+     ],
+     [
+      "2026",
+      "4"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "4",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "46",
+     "service_start": "2009-01-26",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2009
+  },
+  "b85d17af-a823-413c-b79c-aa4e7cfab730": {
+   "full_name": "R. Kirk McPike",
+   "seat": "lower-5",
+   "page": "https://history.house.virginia.gov/members/10054",
+   "page_name": "McPike, R. Kirk",
+   "page_ranges": {
+    "lower": [
+     [
+      2026,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "10054",
+     "R. Kirk",
+     "McPike",
+     "February 18",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2026",
+      "5"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "5",
+     "service_start": "2026-02-18",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2026
+  },
+  "1964984f-1751-4ac7-ae94-69e50b0c2968": {
+   "full_name": "Richard C. Sullivan, Jr.",
+   "seat": "lower-6",
+   "page": "https://history.house.virginia.gov/members/8713",
+   "page_name": "Sullivan, Richard C. (Rip), Jr.",
+   "page_ranges": {
+    "lower": [
+     [
+      2014,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "8713",
+     "Richard C.",
+     "Sullivan Jr.",
+     "September 12, 2014",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2016",
+      "48"
+     ],
+     [
+      "2017",
+      "48"
+     ],
+     [
+      "2018",
+      "48"
+     ],
+     [
+      "2019",
+      "48"
+     ],
+     [
+      "2020",
+      "48"
+     ],
+     [
+      "2021",
+      "48"
+     ],
+     [
+      "2022",
+      "48"
+     ],
+     [
+      "2023",
+      "48"
+     ],
+     [
+      "2024",
+      "6"
+     ],
+     [
+      "2025",
+      "6"
+     ],
+     [
+      "2026",
+      "6"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "6",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "48",
+     "service_start": "2014-09-12",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2014
+  },
+  "c0baa6ca-b02d-4bbe-8d90-5f36d31cba1e": {
+   "full_name": "Karen Keys-Gamarra",
+   "seat": "lower-7",
+   "page": "https://history.house.virginia.gov/members/10034",
+   "page_name": "Keys-Gamarra, Karen",
+   "page_ranges": {
+    "lower": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "10034",
+     "Karen",
+     "Keys-Gamarra",
+     "January 10, 2024",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2024",
+      "7"
+     ],
+     [
+      "2025",
+      "7"
+     ],
+     [
+      "2026",
+      "7"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "7",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "98023fc8-d83b-43ba-b7e1-5bd132122bbe": {
+   "full_name": "Irene Shin",
+   "seat": "lower-8",
+   "page": "https://history.house.virginia.gov/members/10010",
+   "page_name": "Shin, Irene",
+   "page_ranges": {
+    "lower": [
+     [
+      2022,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "10010",
+     "Irene",
+     "Shin",
+     "2022",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2022",
+      "86"
+     ],
+     [
+      "2023",
+      "86"
+     ],
+     [
+      "2024",
+      "8"
+     ],
+     [
+      "2025",
+      "8"
+     ],
+     [
+      "2026",
+      "8"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "8",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "86",
+     "service_start": "2022-01-12",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2022
+  },
+  "b17426e3-d363-44fd-a2b7-a04f54f6d7cb": {
+   "full_name": "Karrie K. Delaney",
+   "seat": "lower-9",
+   "page": "https://history.house.virginia.gov/members/9959",
+   "page_name": "Delaney, Karrie K.",
+   "page_ranges": {
+    "lower": [
+     [
+      2018,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "9959",
+     "Karrie K.",
+     "Delaney",
+     "2018",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2018",
+      "67"
+     ],
+     [
+      "2019",
+      "67"
+     ],
+     [
+      "2020",
+      "67"
+     ],
+     [
+      "2021",
+      "67"
+     ],
+     [
+      "2022",
+      "67"
+     ],
+     [
+      "2023",
+      "67"
+     ],
+     [
+      "2024",
+      "9"
+     ],
+     [
+      "2025",
+      "9"
+     ],
+     [
+      "2026",
+      "9"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "9",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "67",
+     "service_start": "2018-01-10",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2018
+  },
+  "090cebbd-19b5-41ed-9c9a-5f537cdb5470": {
+   "full_name": "Dan Helmer",
+   "seat": "lower-10",
+   "page": "https://history.house.virginia.gov/members/9988",
+   "page_name": "Helmer, Dan",
+   "page_ranges": {
+    "lower": [
+     [
+      2020,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "9988",
+     "Dan",
+     "Helmer",
+     "2020",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2020",
+      "40"
+     ],
+     [
+      "2021",
+      "40"
+     ],
+     [
+      "2022",
+      "40"
+     ],
+     [
+      "2023",
+      "40"
+     ],
+     [
+      "2024",
+      "10"
+     ],
+     [
+      "2025",
+      "10"
+     ],
+     [
+      "2026",
+      "10"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "10",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "40",
+     "service_start": "2020-01-08",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2020
+  },
+  "1a1d7fb4-8bf0-4aaf-8a1d-7a4ccc00e5f0": {
+   "full_name": "Gretchen M. Bulova",
+   "seat": "lower-11",
+   "page": "https://history.house.virginia.gov/members/10057",
+   "page_name": "Bulova, Gretchen M.",
+   "page_ranges": {
+    "lower": [
+     [
+      2026,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "10057",
+     "Gretchen M.",
+     "Bulova",
+     "January 19, 2026",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2026",
+      "11"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "11",
+     "service_start": "2026-01-19",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2026
+  },
+  "4a5090f7-8d76-40c1-b2f4-c2ed038e6687": {
+   "full_name": "Holly M. Seibold",
+   "seat": "lower-12",
+   "page": "https://history.house.virginia.gov/members/10011",
+   "page_name": "Seibold, Holly M.",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "10011",
+     "Holly M.",
+     "Seibold",
+     "2023",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2023",
+      "35"
+     ],
+     [
+      "2024",
+      "12"
+     ],
+     [
+      "2025",
+      "12"
+     ],
+     [
+      "2026",
+      "12"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "12",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2023"
+   ],
+   "earliest_service": 2023
+  },
+  "c490eece-71f4-4051-975d-8fa5ed5f652b": {
+   "full_name": "Marcus B. Simon",
+   "seat": "lower-13",
+   "page": "https://history.house.virginia.gov/members/8657",
+   "page_name": "Simon, Marcus B.",
+   "page_ranges": {
+    "lower": [
+     [
+      2014,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "8657",
+     "Marcus B.",
+     "Simon",
+     "2014",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2014",
+      ""
+     ],
+     [
+      "2015",
+      ""
+     ],
+     [
+      "2016",
+      "53"
+     ],
+     [
+      "2017",
+      "53"
+     ],
+     [
+      "2018",
+      "53"
+     ],
+     [
+      "2019",
+      "53"
+     ],
+     [
+      "2020",
+      "53"
+     ],
+     [
+      "2021",
+      "53"
+     ],
+     [
+      "2022",
+      "53"
+     ],
+     [
+      "2023",
+      "53"
+     ],
+     [
+      "2024",
+      "13"
+     ],
+     [
+      "2025",
+      "13"
+     ],
+     [
+      "2026",
+      "13"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "13",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "53",
+     "service_start": "2014-01-08",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2014
+  },
+  "b6e0f927-9ce6-41ba-b1b7-43c8c4ae2264": {
+   "full_name": "Vivian E. Watts",
+   "seat": "lower-14",
+   "page": "https://history.house.virginia.gov/members/8694",
+   "page_name": "Watts, Vivian E.",
+   "page_ranges": {
+    "lower": [
+     [
+      1982,
+      1985
+     ],
+     [
+      1996,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "8694",
+     "Vivian E.",
+     "Watts",
+     "1982-85; 1996",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "1982",
+      "51"
+     ],
+     [
+      "1983",
+      "39"
+     ],
+     [
+      "1984",
+      "39"
+     ],
+     [
+      "1985",
+      "39"
+     ],
+     [
+      "1996",
+      "39"
+     ],
+     [
+      "1997",
+      "39"
+     ],
+     [
+      "1998",
+      "39"
+     ],
+     [
+      "1999",
+      "39"
+     ],
+     [
+      "2000",
+      "39"
+     ],
+     [
+      "2001",
+      "39"
+     ],
+     [
+      "2002",
+      "39"
+     ],
+     [
+      "2003",
+      "39"
+     ],
+     [
+      "2004",
+      "39"
+     ],
+     [
+      "2005",
+      "39"
+     ],
+     [
+      "2006",
+      "39"
+     ],
+     [
+      "2007",
+      "39"
+     ],
+     [
+      "2008",
+      "39"
+     ],
+     [
+      "2009",
+      "39"
+     ],
+     [
+      "2010",
+      "39"
+     ],
+     [
+      "2011",
+      "39"
+     ],
+     [
+      "2012",
+      "39"
+     ],
+     [
+      "2013",
+      "39"
+     ],
+     [
+      "2014",
+      ""
+     ],
+     [
+      "2015",
+      ""
+     ],
+     [
+      "2016",
+      "39"
+     ],
+     [
+      "2017",
+      "39"
+     ],
+     [
+      "2018",
+      "39"
+     ],
+     [
+      "2019",
+      "39"
+     ],
+     [
+      "2020",
+      "39"
+     ],
+     [
+      "2021",
+      "39"
+     ],
+     [
+      "2022",
+      "39"
+     ],
+     [
+      "2023",
+      "39"
+     ],
+     [
+      "2024",
+      "14"
+     ],
+     [
+      "2025",
+      "14"
+     ],
+     [
+      "2026",
+      "14"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "14",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "39",
+     "service_start": "1996-01-10",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 1982"
+   ],
+   "earliest_service": 1982
+  },
+  "a1a470c9-1b16-4e98-999c-4106422cc52c": {
+   "full_name": "Laura Jane Cohen",
+   "seat": "lower-15",
+   "page": "https://history.house.virginia.gov/members/10024",
+   "page_name": "Cohen, Laura Jane",
+   "page_ranges": {
+    "lower": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "10024",
+     "Laura Jane",
+     "Cohen",
+     "January 10, 2024",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2024",
+      "15"
+     ],
+     [
+      "2025",
+      "15"
+     ],
+     [
+      "2026",
+      "15"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "15",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "cd70f416-c844-41db-9ff4-c528e04a72be": {
+   "full_name": "Paul E. Krizek",
+   "seat": "lower-16",
+   "page": "https://history.house.virginia.gov/members/8686",
+   "page_name": "Krizek, Paul E.",
+   "page_ranges": {
+    "lower": [
+     [
+      2016,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "8686",
+     "Paul E.",
+     "Krizek",
+     "2016",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2016",
+      "44"
+     ],
+     [
+      "2017",
+      "44"
+     ],
+     [
+      "2018",
+      "44"
+     ],
+     [
+      "2019",
+      "44"
+     ],
+     [
+      "2020",
+      "44"
+     ],
+     [
+      "2021",
+      "44"
+     ],
+     [
+      "2022",
+      "44"
+     ],
+     [
+      "2023",
+      "44"
+     ],
+     [
+      "2024",
+      "16"
+     ],
+     [
+      "2025",
+      "16"
+     ],
+     [
+      "2026",
+      "16"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "16",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "44",
+     "service_start": "2016-01-13",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2016
+  },
+  "d701fee4-4d0a-44e8-9639-e8696c304b41": {
+   "full_name": "Garrett McGuire",
+   "seat": "lower-17",
+   "page": "https://history.house.virginia.gov/members/10063",
+   "page_name": "McGuire, Garrett",
+   "page_ranges": {
+    "lower": [
+     [
+      2026,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "10063",
+     "Garrett",
+     "McGuire",
+     "January 21, 2026",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2026",
+      "17"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "17",
+     "service_start": "2026-01-21",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2026
+  },
+  "f224a300-8b54-4b57-b988-5c340667f99b": {
+   "full_name": "Kathy KL Tran",
+   "seat": "lower-18",
+   "page": "https://history.house.virginia.gov/members/9956",
+   "page_name": "Tran, Kathy KL",
+   "page_ranges": {
+    "lower": [
+     [
+      2018,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "9956",
+     "Kathy KL",
+     "Tran",
+     "2018",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2018",
+      "42"
+     ],
+     [
+      "2019",
+      "42"
+     ],
+     [
+      "2020",
+      "42"
+     ],
+     [
+      "2021",
+      "42"
+     ],
+     [
+      "2022",
+      "42"
+     ],
+     [
+      "2023",
+      "42"
+     ],
+     [
+      "2024",
+      "18"
+     ],
+     [
+      "2025",
+      "18"
+     ],
+     [
+      "2026",
+      "18"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "18",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "42",
+     "service_start": "2018-01-10",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2018
+  },
+  "c01e3771-7930-479e-b1a0-710d58424660": {
+   "full_name": "Rozia A. Henson, Jr.",
+   "seat": "lower-19",
+   "page": "https://history.house.virginia.gov/members/10041",
+   "page_name": "Henson, Rozia A., Jr.",
+   "page_ranges": {
+    "lower": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "10041",
+     "Rozia A.",
+     "Henson Jr.",
+     "January 10, 2024",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2024",
+      "19"
+     ],
+     [
+      "2025",
+      "19"
+     ],
+     [
+      "2026",
+      "19"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "19",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "c566a41d-28e7-45cb-9eea-c9501878f2a7": {
+   "full_name": "Josh Thomas",
+   "seat": "lower-21",
+   "page": "https://history.house.virginia.gov/members/10022",
+   "page_name": "Thomas, Josh",
+   "page_ranges": {
+    "lower": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "10022",
+     "Josh",
+     "Thomas",
+     "January 10, 2024",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2024",
+      "21"
+     ],
+     [
+      "2025",
+      "21"
+     ],
+     [
+      "2026",
+      "21"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "21",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "cea4db8b-acb5-4ebb-be09-e731d4412249": {
+   "full_name": "Elizabeth R. Guzman",
+   "seat": "lower-22",
+   "page": "https://history.house.virginia.gov/members/9960",
+   "page_name": "Guzman, Elizabeth R.",
+   "page_ranges": {
+    "lower": [
+     [
+      2018,
+      2023
+     ],
+     [
+      2026,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "9960",
+     "Elizabeth R.",
+     "Guzman",
+     "2018-2023; January 14, 2026",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2018",
+      "31"
+     ],
+     [
+      "2019",
+      "31"
+     ],
+     [
+      "2020",
+      "31"
+     ],
+     [
+      "2021",
+      "31"
+     ],
+     [
+      "2022",
+      "31"
+     ],
+     [
+      "2023",
+      "31"
+     ],
+     [
+      "2026",
+      "22"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "22",
+     "service_start": "2026-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "31",
+     "service_start": "2018-01-10",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2018
+  },
+  "eaf0ce8c-b937-469f-b3a6-f9b1599610b4": {
+   "full_name": "Margaret Angela Franklin",
+   "seat": "lower-23",
+   "page": "https://history.house.virginia.gov/members/10060",
+   "page_name": "Franklin, Margaret Angela",
+   "page_ranges": {
+    "lower": [
+     [
+      2026,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "10060",
+     "Margaret Angela",
+     "Franklin",
+     "January 19, 2026",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2026",
+      "23"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "23",
+     "service_start": "2026-01-19",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2026
+  },
+  "87aa078a-ab94-4b17-86fc-6301d47a5824": {
+   "full_name": "Luke E. Torian",
+   "seat": "lower-24",
+   "page": "https://history.house.virginia.gov/members/8678",
+   "page_name": "Torian, Luke E.",
+   "page_ranges": {
+    "lower": [
+     [
+      2010,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "8678",
+     "Luke E.",
+     "Torian",
+     "2010",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2010",
+      "52"
+     ],
+     [
+      "2011",
+      "52"
+     ],
+     [
+      "2012",
+      "52"
+     ],
+     [
+      "2013",
+      "52"
+     ],
+     [
+      "2014",
+      ""
+     ],
+     [
+      "2015",
+      ""
+     ],
+     [
+      "2016",
+      "52"
+     ],
+     [
+      "2017",
+      "52"
+     ],
+     [
+      "2018",
+      "52"
+     ],
+     [
+      "2019",
+      "52"
+     ],
+     [
+      "2020",
+      "52"
+     ],
+     [
+      "2021",
+      "52"
+     ],
+     [
+      "2022",
+      "52"
+     ],
+     [
+      "2023",
+      "52"
+     ],
+     [
+      "2024",
+      "24"
+     ],
+     [
+      "2025",
+      "24"
+     ],
+     [
+      "2026",
+      "24"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "24",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "52",
+     "service_start": "2010-01-13",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2010
+  },
+  "77ce6e63-7379-4c8a-9038-5c708510d6cc": {
+   "full_name": "Briana D. Sewell",
+   "seat": "lower-25",
+   "page": "https://history.house.virginia.gov/members/10007",
+   "page_name": "Sewell, Briana D.",
+   "page_ranges": {
+    "lower": [
+     [
+      2022,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "10007",
+     "Briana D.",
+     "Sewell",
+     "2022",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2022",
+      "51"
+     ],
+     [
+      "2023",
+      "51"
+     ],
+     [
+      "2024",
+      "25"
+     ],
+     [
+      "2025",
+      "25"
+     ],
+     [
+      "2026",
+      "25"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "25",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "51",
+     "service_start": "2022-01-12",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2022
+  },
+  "c85b90a2-e81b-41a8-a74a-90d03018a443": {
+   "full_name": "JJ Singh",
+   "seat": "lower-26",
+   "page": "https://history.house.virginia.gov/members/10050",
+   "page_name": "Singh, JJ",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "10050",
+     "JJ",
+     "Singh",
+     "January 13, 2025",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2025",
+      "26"
+     ],
+     [
+      "2026",
+      "26"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "26",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "b8856cc7-d711-436d-96b3-f0cbd352350a": {
+   "full_name": "Atoosa R. Reaser",
+   "seat": "lower-27",
+   "page": "https://history.house.virginia.gov/members/10029",
+   "page_name": "Reaser, Atoosa R.",
+   "page_ranges": {
+    "lower": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "10029",
+     "Atoosa R.",
+     "Reaser",
+     "January 10, 2024",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2024",
+      "27"
+     ],
+     [
+      "2025",
+      "27"
+     ],
+     [
+      "2026",
+      "27"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "27",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "5061959c-b625-4b7a-b17f-a1291c50d001": {
+   "full_name": "David A. Reid",
+   "seat": "lower-28",
+   "page": "https://history.house.virginia.gov/members/9961",
+   "page_name": "Reid, David A.",
+   "page_ranges": {
+    "lower": [
+     [
+      2018,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "9961",
+     "David A.",
+     "Reid",
+     "2018",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2018",
+      "32"
+     ],
+     [
+      "2019",
+      "32"
+     ],
+     [
+      "2020",
+      "32"
+     ],
+     [
+      "2021",
+      "32"
+     ],
+     [
+      "2022",
+      "32"
+     ],
+     [
+      "2023",
+      "32"
+     ],
+     [
+      "2024",
+      "28"
+     ],
+     [
+      "2025",
+      "28"
+     ],
+     [
+      "2026",
+      "28"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "28",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "32",
+     "service_start": "2018-01-10",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2018
+  },
+  "b754aca0-a0b6-43fc-a1f0-ecdc84a41d75": {
+   "full_name": "Fernando J. Martinez",
+   "seat": "lower-29",
+   "page": "https://history.house.virginia.gov/members/10028",
+   "page_name": "Martinez, Fernando J.",
+   "page_ranges": {
+    "lower": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "10028",
+     "Fernando J.",
+     "Martinez",
+     "January 10, 2024",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2024",
+      "29"
+     ],
+     [
+      "2025",
+      "29"
+     ],
+     [
+      "2026",
+      "29"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "29",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "9ec8ec01-2b15-42ae-8a52-cc77930be151": {
+   "full_name": "John C McAuliff",
+   "seat": "lower-30",
+   "page": "https://history.house.virginia.gov/members/10071",
+   "page_name": "McAuliff, John C",
+   "page_ranges": {
+    "lower": [
+     [
+      2026,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "10071",
+     "John C",
+     "McAuliff",
+     "January 14, 2026",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2026",
+      "30"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "30",
+     "service_start": "2026-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2026
+  },
+  "11b44fd4-cbc4-415e-b567-c63f657fceab": {
+   "full_name": "Delores Oates",
+   "seat": "lower-31",
+   "page": "https://history.house.virginia.gov/members/10031",
+   "page_name": "Oates, Delores",
+   "page_ranges": {
+    "lower": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "10031",
+     "Delores",
+     "Oates",
+     "January 10, 2024",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2024",
+      "31"
+     ],
+     [
+      "2025",
+      "31"
+     ],
+     [
+      "2026",
+      "31"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "31",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "c5490995-b962-4b20-ab8d-56ba1ba8d54b": {
+   "full_name": "William D. Wiley",
+   "seat": "lower-32",
+   "page": "https://history.house.virginia.gov/members/9992",
+   "page_name": "Wiley, William D. (Bill)",
+   "page_ranges": {
+    "lower": [
+     [
+      2020,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "9992",
+     "William D.",
+     "Wiley",
+     "November 19, 2020",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2020",
+      "29"
+     ],
+     [
+      "2021",
+      "29"
+     ],
+     [
+      "2022",
+      "29"
+     ],
+     [
+      "2023",
+      "29"
+     ],
+     [
+      "2024",
+      "32"
+     ],
+     [
+      "2025",
+      "32"
+     ],
+     [
+      "2026",
+      "32"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "32",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "29",
+     "service_start": "2020-11-19",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2020
+  },
+  "e345c9d6-4e28-4416-86de-24ab84c803f9": {
+   "full_name": "Justin L. Pence",
+   "seat": "lower-33",
+   "page": "https://history.house.virginia.gov/members/10061",
+   "page_name": "Pence, Justin L.",
+   "page_ranges": {
+    "lower": [
+     [
+      2026,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "10061",
+     "Justin L.",
+     "Pence",
+     "January 14, 2026",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2026",
+      "33"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "33",
+     "service_start": "2026-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2026
+  },
+  "742d2c42-b277-4859-9269-1abc55affbe2": {
+   "full_name": "Tony O. Wilt",
+   "seat": "lower-34",
+   "page": "https://history.house.virginia.gov/members/8675",
+   "page_name": "Wilt, Tony O.",
+   "page_ranges": {
+    "lower": [
+     [
+      2010,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "8675",
+     "Tony O.",
+     "Wilt",
+     "June 24, 2010",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2010",
+      "26"
+     ],
+     [
+      "2011",
+      "26"
+     ],
+     [
+      "2012",
+      "26"
+     ],
+     [
+      "2013",
+      "26"
+     ],
+     [
+      "2014",
+      ""
+     ],
+     [
+      "2015",
+      ""
+     ],
+     [
+      "2016",
+      "26"
+     ],
+     [
+      "2017",
+      "26"
+     ],
+     [
+      "2018",
+      "26"
+     ],
+     [
+      "2019",
+      "26"
+     ],
+     [
+      "2020",
+      "26"
+     ],
+     [
+      "2021",
+      "26"
+     ],
+     [
+      "2022",
+      "26"
+     ],
+     [
+      "2023",
+      "26"
+     ],
+     [
+      "2024",
+      "34"
+     ],
+     [
+      "2025",
+      "34"
+     ],
+     [
+      "2026",
+      "34"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "34",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "26",
+     "service_start": "2010-06-24",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2010
+  },
+  "f3908370-f489-4a77-96f3-b19bf983618e": {
+   "full_name": "Chris Runion",
+   "seat": "lower-35",
+   "page": "https://history.house.virginia.gov/members/9971",
+   "page_name": "Runion, Chris",
+   "page_ranges": {
+    "lower": [
+     [
+      2020,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "9971",
+     "Chris",
+     "Runion",
+     "2020",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2020",
+      "25"
+     ],
+     [
+      "2021",
+      "25"
+     ],
+     [
+      "2022",
+      "25"
+     ],
+     [
+      "2023",
+      "25"
+     ],
+     [
+      "2024",
+      "35"
+     ],
+     [
+      "2025",
+      "35"
+     ],
+     [
+      "2026",
+      "35"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "35",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "25",
+     "service_start": "2020-01-08",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2020
+  },
+  "94a1f084-689c-4774-8d36-fff2212af94d": {
+   "full_name": "Ellen H. McLaughlin",
+   "seat": "lower-36",
+   "page": "https://history.house.virginia.gov/members/10012",
+   "page_name": "McLaughlin, Ellen H.",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "10012",
+     "Ellen H.",
+     "McLaughlin",
+     "2023",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2023",
+      "24"
+     ],
+     [
+      "2024",
+      "36"
+     ],
+     [
+      "2025",
+      "36"
+     ],
+     [
+      "2026",
+      "36"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "36",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2023"
+   ],
+   "earliest_service": 2023
+  },
+  "3049ed75-9743-42f4-8c9e-037a41f9bdc3": {
+   "full_name": "Terry L. Austin",
+   "seat": "lower-37",
+   "page": "https://history.house.virginia.gov/members/8642",
+   "page_name": "Austin, Terry L.",
+   "page_ranges": {
+    "lower": [
+     [
+      2014,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "8642",
+     "Terry L.",
+     "Austin",
+     "2014",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2014",
+      ""
+     ],
+     [
+      "2015",
+      ""
+     ],
+     [
+      "2016",
+      "19"
+     ],
+     [
+      "2017",
+      "19"
+     ],
+     [
+      "2018",
+      "19"
+     ],
+     [
+      "2019",
+      "19"
+     ],
+     [
+      "2020",
+      "19"
+     ],
+     [
+      "2021",
+      "19"
+     ],
+     [
+      "2022",
+      "19"
+     ],
+     [
+      "2023",
+      "19"
+     ],
+     [
+      "2024",
+      "37"
+     ],
+     [
+      "2025",
+      "37"
+     ],
+     [
+      "2026",
+      "37"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "37",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "19",
+     "service_start": "2014-01-08",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2014
+  },
+  "307597bd-3a05-41ad-a991-a7325ece5b5f": {
+   "full_name": "Sam Rasoul",
+   "seat": "lower-38",
+   "page": "https://history.house.virginia.gov/members/8691",
+   "page_name": "Rasoul, Sam",
+   "page_ranges": {
+    "lower": [
+     [
+      2014,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "8691",
+     "Sam",
+     "Rasoul",
+     "2014",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2014",
+      ""
+     ],
+     [
+      "2015",
+      ""
+     ],
+     [
+      "2016",
+      "11"
+     ],
+     [
+      "2017",
+      "11"
+     ],
+     [
+      "2018",
+      "11"
+     ],
+     [
+      "2019",
+      "11"
+     ],
+     [
+      "2020",
+      "11"
+     ],
+     [
+      "2021",
+      "11"
+     ],
+     [
+      "2022",
+      "11"
+     ],
+     [
+      "2023",
+      "11"
+     ],
+     [
+      "2024",
+      "38"
+     ],
+     [
+      "2025",
+      "38"
+     ],
+     [
+      "2026",
+      "38"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "38",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "11",
+     "service_start": "2014-01-08",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2014
+  },
+  "7b11e4bb-330b-4fb6-999e-b72974f3549c": {
+   "full_name": "Will P. Davis",
+   "seat": "lower-39",
+   "page": "https://history.house.virginia.gov/members/10017",
+   "page_name": "Davis, Will P.",
+   "page_ranges": {
+    "lower": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "10017",
+     "Will P.",
+     "Davis",
+     "January 10, 2024",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2024",
+      "39"
+     ],
+     [
+      "2025",
+      "39"
+     ],
+     [
+      "2026",
+      "39"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "39",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "61e69826-c7d3-492b-a319-d2a34a33f92e": {
+   "full_name": "Joseph P. McNamara",
+   "seat": "lower-40",
+   "page": "https://history.house.virginia.gov/members/9957",
+   "page_name": "McNamara, Joseph P.",
+   "page_ranges": {
+    "lower": [
+     [
+      2018,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "9957",
+     "Joseph P.",
+     "McNamara",
+     "November 26, 2018",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2018",
+      "8"
+     ],
+     [
+      "2019",
+      "8"
+     ],
+     [
+      "2020",
+      "8"
+     ],
+     [
+      "2021",
+      "8"
+     ],
+     [
+      "2022",
+      "8"
+     ],
+     [
+      "2023",
+      "8"
+     ],
+     [
+      "2024",
+      "40"
+     ],
+     [
+      "2025",
+      "40"
+     ],
+     [
+      "2026",
+      "40"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "40",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "8",
+     "service_start": "2018-11-26",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2018
+  },
+  "f4257ee4-57c8-47dd-81ed-4abfa71a2e24": {
+   "full_name": "Lily V. Franklin",
+   "seat": "lower-41",
+   "page": "https://history.house.virginia.gov/members/10062",
+   "page_name": "Franklin, Lily V.",
+   "page_ranges": {
+    "lower": [
+     [
+      2026,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "10062",
+     "Lily V.",
+     "Franklin",
+     "January 14, 2026",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2026",
+      "41"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "41",
+     "service_start": "2026-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2026
+  },
+  "03b1536c-8724-4e7e-a9ae-e07dcd07aba5": {
+   "full_name": "Jason S. Ballard",
+   "seat": "lower-42",
+   "page": "https://history.house.virginia.gov/members/10003",
+   "page_name": "Ballard, Jason S.",
+   "page_ranges": {
+    "lower": [
+     [
+      2022,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "10003",
+     "Jason S.",
+     "Ballard",
+     "2022",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2022",
+      "12"
+     ],
+     [
+      "2023",
+      "12"
+     ],
+     [
+      "2024",
+      "42"
+     ],
+     [
+      "2025",
+      "42"
+     ],
+     [
+      "2026",
+      "42"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "42",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "12",
+     "service_start": "2022-01-12",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2022
+  },
+  "df51bc00-8a69-4bd0-9418-e61a3cfe248b": {
+   "full_name": "James W. Morefield",
+   "seat": "lower-43",
+   "page": "https://history.house.virginia.gov/members/8728",
+   "page_name": "Morefield, James W. (Will)",
+   "page_ranges": {
+    "lower": [
+     [
+      2010,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "8728",
+     "James W.",
+     "Morefield",
+     "2010",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2010",
+      "3"
+     ],
+     [
+      "2011",
+      "3"
+     ],
+     [
+      "2012",
+      "3"
+     ],
+     [
+      "2013",
+      "3"
+     ],
+     [
+      "2014",
+      ""
+     ],
+     [
+      "2015",
+      ""
+     ],
+     [
+      "2016",
+      "3"
+     ],
+     [
+      "2017",
+      "3"
+     ],
+     [
+      "2018",
+      "3"
+     ],
+     [
+      "2019",
+      "3"
+     ],
+     [
+      "2020",
+      "3"
+     ],
+     [
+      "2021",
+      "3"
+     ],
+     [
+      "2022",
+      "3"
+     ],
+     [
+      "2023",
+      "3"
+     ],
+     [
+      "2024",
+      "43"
+     ],
+     [
+      "2025",
+      "43"
+     ],
+     [
+      "2026",
+      "43"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "43",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "3",
+     "service_start": "2010-01-13",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2010
+  },
+  "36673ec0-1045-4a98-8074-12d6deed5cc8": {
+   "full_name": "Israel D. O'Quinn",
+   "seat": "lower-44",
+   "page": "https://history.house.virginia.gov/members/8673",
+   "page_name": "O'Quinn, Israel D.",
+   "page_ranges": {
+    "lower": [
+     [
+      2012,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "8673",
+     "Israel D.",
+     "O'Quinn",
+     "2012",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2012",
+      "5"
+     ],
+     [
+      "2013",
+      "5"
+     ],
+     [
+      "2014",
+      ""
+     ],
+     [
+      "2015",
+      ""
+     ],
+     [
+      "2016",
+      "5"
+     ],
+     [
+      "2017",
+      "5"
+     ],
+     [
+      "2018",
+      "5"
+     ],
+     [
+      "2019",
+      "5"
+     ],
+     [
+      "2020",
+      "5"
+     ],
+     [
+      "2021",
+      "5"
+     ],
+     [
+      "2022",
+      "5"
+     ],
+     [
+      "2023",
+      "5"
+     ],
+     [
+      "2024",
+      "44"
+     ],
+     [
+      "2025",
+      "44"
+     ],
+     [
+      "2026",
+      "44"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "44",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "5",
+     "service_start": "2012-01-11",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2012
+  },
+  "84257075-047c-46d3-ab7b-ed0e0ae0dd56": {
+   "full_name": "Terry G. Kilgore",
+   "seat": "lower-45",
+   "page": "https://history.house.virginia.gov/members/8718",
+   "page_name": "Kilgore, Terry G.",
+   "page_ranges": {
+    "lower": [
+     [
+      1994,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "8718",
+     "Terry G.",
+     "Kilgore",
+     "1994",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "1994",
+      "1"
+     ],
+     [
+      "1995",
+      "1"
+     ],
+     [
+      "1996",
+      "1"
+     ],
+     [
+      "1997",
+      "1"
+     ],
+     [
+      "1998",
+      "1"
+     ],
+     [
+      "1999",
+      "1"
+     ],
+     [
+      "2000",
+      "1"
+     ],
+     [
+      "2001",
+      "1"
+     ],
+     [
+      "2002",
+      "1"
+     ],
+     [
+      "2003",
+      "1"
+     ],
+     [
+      "2004",
+      "1"
+     ],
+     [
+      "2005",
+      "1"
+     ],
+     [
+      "2006",
+      "1"
+     ],
+     [
+      "2007",
+      "1"
+     ],
+     [
+      "2008",
+      "1"
+     ],
+     [
+      "2009",
+      "1"
+     ],
+     [
+      "2010",
+      "1"
+     ],
+     [
+      "2011",
+      "1"
+     ],
+     [
+      "2012",
+      "1"
+     ],
+     [
+      "2013",
+      "1"
+     ],
+     [
+      "2014",
+      ""
+     ],
+     [
+      "2015",
+      ""
+     ],
+     [
+      "2016",
+      "1"
+     ],
+     [
+      "2017",
+      "1"
+     ],
+     [
+      "2018",
+      "1"
+     ],
+     [
+      "2019",
+      "1"
+     ],
+     [
+      "2020",
+      "1"
+     ],
+     [
+      "2021",
+      "1"
+     ],
+     [
+      "2022",
+      "1"
+     ],
+     [
+      "2023",
+      "1"
+     ],
+     [
+      "2024",
+      "45"
+     ],
+     [
+      "2025",
+      "45"
+     ],
+     [
+      "2026",
+      "45"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "45",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "1",
+     "service_start": "1994-01-12",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 1994
+  },
+  "3b10a611-77d2-48e2-bf45-40b7bdacdd51": {
+   "full_name": "Mitchell Cornett",
+   "seat": "lower-46",
+   "page": "https://history.house.virginia.gov/members/10072",
+   "page_name": "Cornett, Mitchell",
+   "page_ranges": {
+    "lower": [
+     [
+      2026,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "10072",
+     "Mitchell",
+     "Cornett",
+     "January 14, 2026",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2026",
+      "46"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "46",
+     "service_start": "2026-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2026
+  },
+  "38cb6796-1539-48ac-92e6-00068aa5e339": {
+   "full_name": "Wren M. Williams",
+   "seat": "lower-47",
+   "page": "https://history.house.virginia.gov/members/9996",
+   "page_name": "Williams, Wren M.",
+   "page_ranges": {
+    "lower": [
+     [
+      2022,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "9996",
+     "Wren M.",
+     "Williams",
+     "2022",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2022",
+      "9"
+     ],
+     [
+      "2023",
+      "9"
+     ],
+     [
+      "2024",
+      "47"
+     ],
+     [
+      "2025",
+      "47"
+     ],
+     [
+      "2026",
+      "47"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "47",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "9",
+     "service_start": "2022-01-12",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2022
+  },
+  "7da511ee-1e98-4620-8852-a0f32dd45078": {
+   "full_name": "Eric J. Phillips",
+   "seat": "lower-48",
+   "page": "https://history.house.virginia.gov/members/10046",
+   "page_name": "Phillips, Eric J.",
+   "page_ranges": {
+    "lower": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "10046",
+     "Eric J.",
+     "Phillips",
+     "January 10, 2024",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2024",
+      "48"
+     ],
+     [
+      "2025",
+      "48"
+     ],
+     [
+      "2026",
+      "48"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "48",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "4b4e3a27-dbf6-4984-a8a8-eeda9f972612": {
+   "full_name": "Madison Whittle",
+   "seat": "lower-49",
+   "page": "https://history.house.virginia.gov/members/10059",
+   "page_name": "Whittle, Madison",
+   "page_ranges": {
+    "lower": [
+     [
+      2026,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "10059",
+     "Madison",
+     "Whittle",
+     "January 14, 2026",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2026",
+      "49"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "49",
+     "service_start": "2026-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2026
+  },
+  "ff50eaf3-0f12-455e-85b2-bc37f1e542db": {
+   "full_name": "Thomas C. Wright, Jr.",
+   "seat": "lower-50",
+   "page": "https://history.house.virginia.gov/members/8647",
+   "page_name": "Wright, Thomas C., Jr.",
+   "page_ranges": {
+    "lower": [
+     [
+      2001,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "8647",
+     "Thomas C.",
+     "Wright Jr.",
+     "January 3, 2001",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2001",
+      "61"
+     ],
+     [
+      "2002",
+      "61"
+     ],
+     [
+      "2003",
+      "61"
+     ],
+     [
+      "2004",
+      "61"
+     ],
+     [
+      "2005",
+      "61"
+     ],
+     [
+      "2006",
+      "61"
+     ],
+     [
+      "2007",
+      "61"
+     ],
+     [
+      "2008",
+      "61"
+     ],
+     [
+      "2009",
+      "61"
+     ],
+     [
+      "2010",
+      "61"
+     ],
+     [
+      "2011",
+      "61"
+     ],
+     [
+      "2012",
+      "61"
+     ],
+     [
+      "2013",
+      "61"
+     ],
+     [
+      "2014",
+      ""
+     ],
+     [
+      "2015",
+      ""
+     ],
+     [
+      "2016",
+      "61"
+     ],
+     [
+      "2017",
+      "61"
+     ],
+     [
+      "2018",
+      "61"
+     ],
+     [
+      "2019",
+      "61"
+     ],
+     [
+      "2020",
+      "61"
+     ],
+     [
+      "2021",
+      "61"
+     ],
+     [
+      "2022",
+      "61"
+     ],
+     [
+      "2023",
+      "61"
+     ],
+     [
+      "2024",
+      "50"
+     ],
+     [
+      "2025",
+      "50"
+     ],
+     [
+      "2026",
+      "50"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "50",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "61",
+     "service_start": "2001-01-03",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2001
+  },
+  "e5da439f-17bd-4337-ade5-eb7e5c9d48d4": {
+   "full_name": "Eric Zehr",
+   "seat": "lower-51",
+   "page": "https://history.house.virginia.gov/members/10020",
+   "page_name": "Zehr, Eric",
+   "page_ranges": {
+    "lower": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "10020",
+     "Eric",
+     "Zehr",
+     "January 10, 2024",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2024",
+      "51"
+     ],
+     [
+      "2025",
+      "51"
+     ],
+     [
+      "2026",
+      "51"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "51",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "f830ca33-179a-4981-8b89-0b02155e374b": {
+   "full_name": "Wendell S. Walker",
+   "seat": "lower-52",
+   "page": "https://history.house.virginia.gov/members/9981",
+   "page_name": "Walker, Wendell S.",
+   "page_ranges": {
+    "lower": [
+     [
+      2020,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "9981",
+     "Wendell S.",
+     "Walker",
+     "2020",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2020",
+      "23"
+     ],
+     [
+      "2021",
+      "23"
+     ],
+     [
+      "2022",
+      "23"
+     ],
+     [
+      "2023",
+      "23"
+     ],
+     [
+      "2024",
+      "52"
+     ],
+     [
+      "2025",
+      "52"
+     ],
+     [
+      "2026",
+      "52"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "52",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "23",
+     "service_start": "2020-01-08",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2020
+  },
+  "8123c0d7-aaf6-4abe-bb8d-5d835463f733": {
+   "full_name": "Timothy P. Griffin",
+   "seat": "lower-53",
+   "page": "https://history.house.virginia.gov/members/10044",
+   "page_name": "Griffin, Timothy P.",
+   "page_ranges": {
+    "lower": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "10044",
+     "Timothy P.",
+     "Griffin",
+     "January 10, 2024",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2024",
+      "53"
+     ],
+     [
+      "2025",
+      "53"
+     ],
+     [
+      "2026",
+      "53"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "53",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "13a9c6b7-d781-415b-b44f-3f8ca06aa763": {
+   "full_name": "Katrina E. Callsen",
+   "seat": "lower-54",
+   "page": "https://history.house.virginia.gov/members/10033",
+   "page_name": "Callsen, Katrina E.",
+   "page_ranges": {
+    "lower": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "10033",
+     "Katrina E.",
+     "Callsen",
+     "January 10, 2024",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2024",
+      "54"
+     ],
+     [
+      "2025",
+      "54"
+     ],
+     [
+      "2026",
+      "54"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "54",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "80b9fe48-9f8c-4585-91ab-4d0ed1bc2229": {
+   "full_name": "Amy J. Laufer",
+   "seat": "lower-55",
+   "page": "https://history.house.virginia.gov/members/10040",
+   "page_name": "Laufer, Amy J.",
+   "page_ranges": {
+    "lower": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "10040",
+     "Amy J.",
+     "Laufer",
+     "January 10, 2024",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2024",
+      "55"
+     ],
+     [
+      "2025",
+      "55"
+     ],
+     [
+      "2026",
+      "55"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "55",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "e8228875-8fed-4f62-8184-22c5bb0093e1": {
+   "full_name": "Thomas A. Garrett, Jr.",
+   "seat": "lower-56",
+   "page": "https://history.house.virginia.gov/members/10043",
+   "page_name": "Garrett, Thomas A., Jr.",
+   "page_ranges": {
+    "lower": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "10043",
+     "Thomas A.",
+     "Garrett Jr.",
+     "January 10, 2024",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2024",
+      "56"
+     ],
+     [
+      "2025",
+      "56"
+     ],
+     [
+      "2026",
+      "56"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "56",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "191ee4e1-1514-4567-8fd4-8308e3b88bb0": {
+   "full_name": "May Nivar",
+   "seat": "lower-57",
+   "page": "https://history.house.virginia.gov/members/10052",
+   "page_name": "Nivar, May",
+   "page_ranges": {
+    "lower": [
+     [
+      2026,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "10052",
+     "May",
+     "Nivar",
+     "January 14, 2026",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2026",
+      "57"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "57",
+     "service_start": "2026-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2026
+  },
+  "e39d94c7-99d5-4c1d-b8d9-11736637b1eb": {
+   "full_name": "Rodney T. Willett",
+   "seat": "lower-58",
+   "page": "https://history.house.virginia.gov/members/9972",
+   "page_name": "Willett, Rodney T.",
+   "page_ranges": {
+    "lower": [
+     [
+      2020,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "9972",
+     "Rodney T.",
+     "Willett",
+     "2020",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2020",
+      "73"
+     ],
+     [
+      "2021",
+      "73"
+     ],
+     [
+      "2022",
+      "73"
+     ],
+     [
+      "2023",
+      "73"
+     ],
+     [
+      "2024",
+      "58"
+     ],
+     [
+      "2025",
+      "58"
+     ],
+     [
+      "2026",
+      "58"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "58",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "73",
+     "service_start": "2020-01-08",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2020
+  },
+  "7639d181-586e-40a4-8d95-204c56ede118": {
+   "full_name": "Hyland F. Fowler, Jr.",
+   "seat": "lower-59",
+   "page": "https://history.house.virginia.gov/members/8676",
+   "page_name": "Fowler, Hyland F., Jr.",
+   "page_ranges": {
+    "lower": [
+     [
+      2014,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "8676",
+     "Hyland F.",
+     "Fowler Jr.",
+     "2014",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2014",
+      ""
+     ],
+     [
+      "2015",
+      ""
+     ],
+     [
+      "2016",
+      "55"
+     ],
+     [
+      "2017",
+      "55"
+     ],
+     [
+      "2018",
+      "55"
+     ],
+     [
+      "2019",
+      "55"
+     ],
+     [
+      "2020",
+      "55"
+     ],
+     [
+      "2021",
+      "55"
+     ],
+     [
+      "2022",
+      "55"
+     ],
+     [
+      "2023",
+      "55"
+     ],
+     [
+      "2024",
+      "59"
+     ],
+     [
+      "2025",
+      "59"
+     ],
+     [
+      "2026",
+      "59"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "59",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "55",
+     "service_start": "2014-01-08",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2014
+  },
+  "d918e6be-5933-4b24-aada-84cbc461c207": {
+   "full_name": "Scott A. Wyatt",
+   "seat": "lower-60",
+   "page": "https://history.house.virginia.gov/members/9983",
+   "page_name": "Wyatt, Scott A.",
+   "page_ranges": {
+    "lower": [
+     [
+      2020,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "9983",
+     "Scott A.",
+     "Wyatt",
+     "2020",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2020",
+      "97"
+     ],
+     [
+      "2021",
+      "97"
+     ],
+     [
+      "2022",
+      "97"
+     ],
+     [
+      "2023",
+      "97"
+     ],
+     [
+      "2024",
+      "60"
+     ],
+     [
+      "2025",
+      "60"
+     ],
+     [
+      "2026",
+      "60"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "60",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "97",
+     "service_start": "2020-01-08",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2020
+  },
+  "28714014-4c7e-427e-8190-fcc21875377a": {
+   "full_name": "Michael J. Webert",
+   "seat": "lower-61",
+   "page": "https://history.house.virginia.gov/members/8712",
+   "page_name": "Webert, Michael J.",
+   "page_ranges": {
+    "lower": [
+     [
+      2012,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "8712",
+     "Michael J.",
+     "Webert",
+     "2012",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2012",
+      "18"
+     ],
+     [
+      "2013",
+      "18"
+     ],
+     [
+      "2014",
+      ""
+     ],
+     [
+      "2015",
+      ""
+     ],
+     [
+      "2016",
+      "18"
+     ],
+     [
+      "2017",
+      "18"
+     ],
+     [
+      "2018",
+      "18"
+     ],
+     [
+      "2019",
+      "18"
+     ],
+     [
+      "2020",
+      "18"
+     ],
+     [
+      "2021",
+      "18"
+     ],
+     [
+      "2022",
+      "18"
+     ],
+     [
+      "2023",
+      "18"
+     ],
+     [
+      "2024",
+      "61"
+     ],
+     [
+      "2025",
+      "61"
+     ],
+     [
+      "2026",
+      "61"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "61",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "18",
+     "service_start": "2012-01-11",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2012
+  },
+  "11074d6c-4c9c-4b9e-9606-42eae7a6537c": {
+   "full_name": "Karen Fleming Hamilton",
+   "seat": "lower-62",
+   "page": "https://history.house.virginia.gov/members/10066",
+   "page_name": "Hamilton, Karen Fleming",
+   "page_ranges": {
+    "lower": [
+     [
+      2026,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "10066",
+     "Karen Fleming",
+     "Hamilton",
+     "January 14, 2026",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2026",
+      "62"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "62",
+     "service_start": "2026-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2026
+  },
+  "597a4057-4ccc-43f6-bf97-bcc701d7e637": {
+   "full_name": "Phillip A. Scott",
+   "seat": "lower-63",
+   "page": "https://history.house.virginia.gov/members/10008",
+   "page_name": "Scott, Phillip A.",
+   "page_ranges": {
+    "lower": [
+     [
+      2022,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "10008",
+     "Phillip A.",
+     "Scott",
+     "2022",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2022",
+      "88"
+     ],
+     [
+      "2023",
+      "88"
+     ],
+     [
+      "2024",
+      "63"
+     ],
+     [
+      "2025",
+      "63"
+     ],
+     [
+      "2026",
+      "63"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "63",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "88",
+     "service_start": "2022-01-12",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2022
+  },
+  "ac78bc55-8fe9-4efb-a0ea-179842b6c44e": {
+   "full_name": "Stacey A. Carroll",
+   "seat": "lower-64",
+   "page": "https://history.house.virginia.gov/members/10064",
+   "page_name": "Carroll, Stacey A.",
+   "page_ranges": {
+    "lower": [
+     [
+      2026,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "10064",
+     "Stacey A.",
+     "Carroll",
+     "January 14, 2026",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2026",
+      "64"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "64",
+     "service_start": "2026-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2026
+  },
+  "e2542ec1-213a-403b-bcda-e956a9384dcb": {
+   "full_name": "Joshua G. Cole",
+   "seat": "lower-65",
+   "page": "https://history.house.virginia.gov/members/9984",
+   "page_name": "Cole, Joshua G.",
+   "page_ranges": {
+    "lower": [
+     [
+      2020,
+      2021
+     ],
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "9984",
+     "Joshua G.",
+     "Cole",
+     "2020-2021; 2024",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2020",
+      "28"
+     ],
+     [
+      "2021",
+      "28"
+     ],
+     [
+      "2024",
+      "65"
+     ],
+     [
+      "2025",
+      "65"
+     ],
+     [
+      "2026",
+      "65"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "65",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "28",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2021-12-31",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2020
+  },
+  "dcc9683b-f463-490f-aa9a-8b2ff2f7d6bb": {
+   "full_name": "Nicole Cole",
+   "seat": "lower-66",
+   "page": "https://history.house.virginia.gov/members/10067",
+   "page_name": "Cole, Nicole",
+   "page_ranges": {
+    "lower": [
+     [
+      2026,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "10067",
+     "Nicole",
+     "Cole",
+     "January 14, 2026",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2026",
+      "66"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "66",
+     "service_start": "2026-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2026
+  },
+  "982ad606-8fc5-4d99-9275-c24b09c65c0c": {
+   "full_name": "Hillary Pugh Kent",
+   "seat": "lower-67",
+   "page": "https://history.house.virginia.gov/members/10042",
+   "page_name": "Kent, Hillary Pugh",
+   "page_ranges": {
+    "lower": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "10042",
+     "Hillary Pugh",
+     "Kent",
+     "January 10, 2024",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2024",
+      "67"
+     ],
+     [
+      "2025",
+      "67"
+     ],
+     [
+      "2026",
+      "67"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "67",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "95cdc29b-18d1-45e1-84c3-ba601f5bec40": {
+   "full_name": "M. Keith Hodges",
+   "seat": "lower-68",
+   "page": "https://history.house.virginia.gov/members/8696",
+   "page_name": "Hodges, M. Keith",
+   "page_ranges": {
+    "lower": [
+     [
+      2012,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "8696",
+     "M. Keith",
+     "Hodges",
+     "2012",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2012",
+      "98"
+     ],
+     [
+      "2013",
+      "98"
+     ],
+     [
+      "2014",
+      ""
+     ],
+     [
+      "2015",
+      ""
+     ],
+     [
+      "2016",
+      "98"
+     ],
+     [
+      "2017",
+      "98"
+     ],
+     [
+      "2018",
+      "98"
+     ],
+     [
+      "2019",
+      "98"
+     ],
+     [
+      "2020",
+      "98"
+     ],
+     [
+      "2021",
+      "98"
+     ],
+     [
+      "2022",
+      "98"
+     ],
+     [
+      "2023",
+      "98"
+     ],
+     [
+      "2024",
+      "68"
+     ],
+     [
+      "2025",
+      "68"
+     ],
+     [
+      "2026",
+      "68"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "68",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "98",
+     "service_start": "2012-01-11",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2012
+  },
+  "aefff366-6345-45fc-b52d-0e4ceb64d121": {
+   "full_name": "Mark C. Downey",
+   "seat": "lower-69",
+   "page": "https://history.house.virginia.gov/members/10068",
+   "page_name": "Downey, Mark C.",
+   "page_ranges": {
+    "lower": [
+     [
+      2026,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "10068",
+     "Mark C.",
+     "Downey",
+     "January 14, 2026",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2026",
+      "69"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "69",
+     "service_start": "2026-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2026
+  },
+  "c25726d9-566e-4283-b35c-c608b921599f": {
+   "full_name": "Shelly A. Simonds",
+   "seat": "lower-70",
+   "page": "https://history.house.virginia.gov/members/9974",
+   "page_name": "Simonds, Shelly A.",
+   "page_ranges": {
+    "lower": [
+     [
+      2020,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "9974",
+     "Shelly A.",
+     "Simonds",
+     "2020",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2020",
+      "94"
+     ],
+     [
+      "2021",
+      "94"
+     ],
+     [
+      "2022",
+      "94"
+     ],
+     [
+      "2023",
+      "94"
+     ],
+     [
+      "2024",
+      "70"
+     ],
+     [
+      "2025",
+      "70"
+     ],
+     [
+      "2026",
+      "70"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "70",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "94",
+     "service_start": "2020-01-08",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2020
+  },
+  "a0dfdf20-b736-4a1c-84c1-194a6625358e": {
+   "full_name": "Jessica L. Anderson",
+   "seat": "lower-71",
+   "page": "https://history.house.virginia.gov/members/10051",
+   "page_name": "Anderson, Jessica L.",
+   "page_ranges": {
+    "lower": [
+     [
+      2026,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "10051",
+     "Jessica L.",
+     "Anderson",
+     "January 14, 2026",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2026",
+      "71"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "71",
+     "service_start": "2026-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2026
+  },
+  "af619400-b4b0-48f4-ba87-69a5ddd53301": {
+   "full_name": "R. Lee Ware",
+   "seat": "lower-72",
+   "page": "https://history.house.virginia.gov/members/8677",
+   "page_name": "Ware, R. Lee",
+   "page_ranges": {
+    "lower": [
+     [
+      1998,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "8677",
+     "R. Lee",
+     "Ware",
+     "January 16, 1998",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "1998",
+      "65"
+     ],
+     [
+      "1999",
+      "65"
+     ],
+     [
+      "2000",
+      "65"
+     ],
+     [
+      "2001",
+      "65"
+     ],
+     [
+      "2002",
+      "65"
+     ],
+     [
+      "2003",
+      "65"
+     ],
+     [
+      "2004",
+      "65"
+     ],
+     [
+      "2005",
+      "65"
+     ],
+     [
+      "2006",
+      "65"
+     ],
+     [
+      "2007",
+      "65"
+     ],
+     [
+      "2008",
+      "65"
+     ],
+     [
+      "2009",
+      "65"
+     ],
+     [
+      "2010",
+      "65"
+     ],
+     [
+      "2011",
+      "65"
+     ],
+     [
+      "2012",
+      "65"
+     ],
+     [
+      "2013",
+      "65"
+     ],
+     [
+      "2014",
+      ""
+     ],
+     [
+      "2015",
+      ""
+     ],
+     [
+      "2016",
+      "65"
+     ],
+     [
+      "2017",
+      "65"
+     ],
+     [
+      "2018",
+      "65"
+     ],
+     [
+      "2019",
+      "65"
+     ],
+     [
+      "2020",
+      "65"
+     ],
+     [
+      "2021",
+      "65"
+     ],
+     [
+      "2022",
+      "65"
+     ],
+     [
+      "2023",
+      "65"
+     ],
+     [
+      "2024",
+      "72"
+     ],
+     [
+      "2025",
+      "72"
+     ],
+     [
+      "2026",
+      "72"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "72",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "65",
+     "service_start": "1998-01-16",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 1998
+  },
+  "92067acf-38bb-45cd-8897-b0694a75028a": {
+   "full_name": "Leslie Chambers Mehta",
+   "seat": "lower-73",
+   "page": "https://history.house.virginia.gov/members/10053",
+   "page_name": "Mehta, Leslie Chambers",
+   "page_ranges": {
+    "lower": [
+     [
+      2026,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "10053",
+     "Leslie Chambers",
+     "Mehta",
+     "January 14, 2026",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2026",
+      "73"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "73",
+     "service_start": "2026-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2026
+  },
+  "c7f94731-2162-4fb7-803a-a2ff7443a9a1": {
+   "full_name": "Mike A. Cherry",
+   "seat": "lower-74",
+   "page": "https://history.house.virginia.gov/members/9994",
+   "page_name": "Cherry, Mike A.",
+   "page_ranges": {
+    "lower": [
+     [
+      2022,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "9994",
+     "Mike A.",
+     "Cherry",
+     "2022",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2022",
+      "66"
+     ],
+     [
+      "2023",
+      "66"
+     ],
+     [
+      "2024",
+      "74"
+     ],
+     [
+      "2025",
+      "74"
+     ],
+     [
+      "2026",
+      "74"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "74",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "66",
+     "service_start": "2022-01-12",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2022
+  },
+  "56001e27-1129-4e5c-88da-7a1cc18e83b0": {
+   "full_name": "Lindsey Dougherty",
+   "seat": "lower-75",
+   "page": "https://history.house.virginia.gov/members/10069",
+   "page_name": "Dougherty, Lindsey",
+   "page_ranges": {
+    "lower": [
+     [
+      2026,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "10069",
+     "Lindsey",
+     "Dougherty",
+     "January 14, 2026",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2026",
+      "75"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "75",
+     "service_start": "2026-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2026
+  },
+  "08284136-be31-4d86-bf77-73c900026ade": {
+   "full_name": "Debra D. Gardner",
+   "seat": "lower-76",
+   "page": "https://history.house.virginia.gov/members/10016",
+   "page_name": "Gardner, Debra D.",
+   "page_ranges": {
+    "lower": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "10016",
+     "Debra D.",
+     "Gardner",
+     "January 10, 2024",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2024",
+      "76"
+     ],
+     [
+      "2025",
+      "76"
+     ],
+     [
+      "2026",
+      "76"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "76",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "bf2a6480-5ac9-421c-b14d-710b86fc89c1": {
+   "full_name": "Charles H. Schmidt, Jr.",
+   "seat": "lower-77",
+   "page": "https://history.house.virginia.gov/members/10065",
+   "page_name": "Schmidt, Charles H., Jr.",
+   "page_ranges": {
+    "lower": [
+     [
+      2026,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "10065",
+     "Charles H.",
+     "Schmidt Jr.",
+     "January 17, 2026",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2026",
+      "77"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "77",
+     "service_start": "2026-01-17",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2026
+  },
+  "a1e1e5e6-661e-4bea-b29a-06eeb2dcba14": {
+   "full_name": "Betsy B. Carr",
+   "seat": "lower-78",
+   "page": "https://history.house.virginia.gov/members/8722",
+   "page_name": "Carr, Betsy B.",
+   "page_ranges": {
+    "lower": [
+     [
+      2010,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "8722",
+     "Betsy B.",
+     "Carr",
+     "2010",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2010",
+      "69"
+     ],
+     [
+      "2011",
+      "69"
+     ],
+     [
+      "2012",
+      "69"
+     ],
+     [
+      "2013",
+      "69"
+     ],
+     [
+      "2014",
+      ""
+     ],
+     [
+      "2015",
+      ""
+     ],
+     [
+      "2016",
+      "69"
+     ],
+     [
+      "2017",
+      "69"
+     ],
+     [
+      "2018",
+      "69"
+     ],
+     [
+      "2019",
+      "69"
+     ],
+     [
+      "2020",
+      "69"
+     ],
+     [
+      "2021",
+      "69"
+     ],
+     [
+      "2022",
+      "69"
+     ],
+     [
+      "2023",
+      "69"
+     ],
+     [
+      "2024",
+      "78"
+     ],
+     [
+      "2025",
+      "78"
+     ],
+     [
+      "2026",
+      "78"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "78",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "69",
+     "service_start": "2010-01-03",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2010
+  },
+  "f9d4ebeb-9dc9-40d4-8318-da7042c42f48": {
+   "full_name": "Rae C. Cousins",
+   "seat": "lower-79",
+   "page": "https://history.house.virginia.gov/members/10015",
+   "page_name": "Cousins, Rae C.",
+   "page_ranges": {
+    "lower": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "10015",
+     "Rae C.",
+     "Cousins",
+     "January 10, 2024",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2024",
+      "79"
+     ],
+     [
+      "2025",
+      "79"
+     ],
+     [
+      "2026",
+      "79"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "79",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "26f9a670-60df-4826-8d48-d48629341718": {
+   "full_name": "Destiny L. LeVere Bolling",
+   "seat": "lower-80",
+   "page": "https://history.house.virginia.gov/members/10038",
+   "page_name": "LeVere Bolling, Destiny L.",
+   "page_ranges": {
+    "lower": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "10038",
+     "Destiny L.",
+     "LeVere Bolling",
+     "January 10, 2024",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2024",
+      "80"
+     ],
+     [
+      "2025",
+      "80"
+     ],
+     [
+      "2026",
+      "80"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "80",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "980c9e90-4249-4a48-a777-5f37dd4d52b1": {
+   "full_name": "Delores L. McQuinn",
+   "seat": "lower-81",
+   "page": "https://history.house.virginia.gov/members/8638",
+   "page_name": "McQuinn, Delores L.",
+   "page_ranges": {
+    "lower": [
+     [
+      2009,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "8638",
+     "Delores L.",
+     "McQuinn",
+     "January 14, 2009",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2009",
+      "70"
+     ],
+     [
+      "2010",
+      "70"
+     ],
+     [
+      "2011",
+      "70"
+     ],
+     [
+      "2012",
+      "70"
+     ],
+     [
+      "2013",
+      "70"
+     ],
+     [
+      "2014",
+      ""
+     ],
+     [
+      "2015",
+      ""
+     ],
+     [
+      "2016",
+      "70"
+     ],
+     [
+      "2017",
+      "70"
+     ],
+     [
+      "2018",
+      "70"
+     ],
+     [
+      "2019",
+      "70"
+     ],
+     [
+      "2020",
+      "70"
+     ],
+     [
+      "2021",
+      "70"
+     ],
+     [
+      "2022",
+      "70"
+     ],
+     [
+      "2023",
+      "70"
+     ],
+     [
+      "2024",
+      "81"
+     ],
+     [
+      "2025",
+      "81"
+     ],
+     [
+      "2026",
+      "81"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "81",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "70",
+     "service_start": "2009-01-08",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2009
+  },
+  "107f5361-ddf4-4b26-a638-f5582430a0a5": {
+   "full_name": "Kimberly Pope Adams",
+   "seat": "lower-82",
+   "page": "https://history.house.virginia.gov/members/10056",
+   "page_name": "Pope Adams, Kimberly",
+   "page_ranges": {
+    "lower": [
+     [
+      2026,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "10056",
+     "Kimberly",
+     "Pope Adams",
+     "January 14, 2026",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2026",
+      "82"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "82",
+     "service_start": "2026-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2026
+  },
+  "2c5f6685-d9f0-4134-a296-1ec2ee473a7c": {
+   "full_name": "Howard Otto Wachsmann, Jr.",
+   "seat": "lower-83",
+   "page": "https://history.house.virginia.gov/members/10006",
+   "page_name": "Wachsmann, Howard Otto, Jr.",
+   "page_ranges": {
+    "lower": [
+     [
+      2022,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "10006",
+     "Howard Otto",
+     "Wachsmann Jr.",
+     "2022",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2022",
+      "75"
+     ],
+     [
+      "2023",
+      "75"
+     ],
+     [
+      "2024",
+      "83"
+     ],
+     [
+      "2025",
+      "83"
+     ],
+     [
+      "2026",
+      "83"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "83",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "75",
+     "service_start": "2022-01-12",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2022
+  },
+  "213b64d3-ee2f-4021-8eb4-39f36b79e036": {
+   "full_name": "Nadarius E. Clark",
+   "seat": "lower-84",
+   "page": "https://history.house.virginia.gov/members/10004",
+   "page_name": "Clark, Nadarius E.",
+   "page_ranges": {
+    "lower": [
+     [
+      2022,
+      2022
+     ],
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "10004",
+     "Nadarius E.",
+     "Clark",
+     "2022 - March 17, 2023; January 10, 2024",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2022",
+      "79"
+     ],
+     [
+      "2024",
+      "84"
+     ],
+     [
+      "2025",
+      "84"
+     ],
+     [
+      "2026",
+      "84"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "84",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "79",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2022
+  },
+  "0bac7849-1edb-46b4-b139-dcc759c0d626": {
+   "full_name": "Marcia S. Price",
+   "seat": "lower-85",
+   "page": "https://history.house.virginia.gov/members/8674",
+   "page_name": "Price, Marcia S. (Cia)",
+   "page_ranges": {
+    "lower": [
+     [
+      2016,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "8674",
+     "Marcia S.",
+     "Price",
+     "2016",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2016",
+      "95"
+     ],
+     [
+      "2017",
+      "95"
+     ],
+     [
+      "2018",
+      "95"
+     ],
+     [
+      "2019",
+      "95"
+     ],
+     [
+      "2020",
+      "95"
+     ],
+     [
+      "2021",
+      "95"
+     ],
+     [
+      "2022",
+      "95"
+     ],
+     [
+      "2023",
+      "95"
+     ],
+     [
+      "2024",
+      "85"
+     ],
+     [
+      "2025",
+      "85"
+     ],
+     [
+      "2026",
+      "85"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "85",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "95",
+     "service_start": "2016-01-13",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2016
+  },
+  "02431c17-8c47-401b-ba36-efb3a1a331a9": {
+   "full_name": "Virgil Gene Thornton, Sr.",
+   "seat": "lower-86",
+   "page": "https://history.house.virginia.gov/members/10055",
+   "page_name": "Thornton, Virgil Gene, Sr.",
+   "page_ranges": {
+    "lower": [
+     [
+      2026,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "10055",
+     "Virgil Gene",
+     "Thornton Sr.",
+     "January 14, 2026",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2026",
+      "86"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "86",
+     "service_start": "2026-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2026
+  },
+  "c1e6a404-33c1-4a0d-9ff8-6e01890024c8": {
+   "full_name": "Jeion A. Ward",
+   "seat": "lower-87",
+   "page": "https://history.house.virginia.gov/members/8682",
+   "page_name": "Ward, Jeion A.",
+   "page_ranges": {
+    "lower": [
+     [
+      2004,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "8682",
+     "Jeion A.",
+     "Ward",
+     "2004",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2004",
+      "92"
+     ],
+     [
+      "2005",
+      "92"
+     ],
+     [
+      "2006",
+      "92"
+     ],
+     [
+      "2007",
+      "92"
+     ],
+     [
+      "2008",
+      "92"
+     ],
+     [
+      "2009",
+      "92"
+     ],
+     [
+      "2010",
+      "92"
+     ],
+     [
+      "2011",
+      "92"
+     ],
+     [
+      "2012",
+      "92"
+     ],
+     [
+      "2013",
+      "92"
+     ],
+     [
+      "2014",
+      ""
+     ],
+     [
+      "2015",
+      ""
+     ],
+     [
+      "2016",
+      "92"
+     ],
+     [
+      "2017",
+      "92"
+     ],
+     [
+      "2018",
+      "92"
+     ],
+     [
+      "2019",
+      "92"
+     ],
+     [
+      "2020",
+      "92"
+     ],
+     [
+      "2021",
+      "92"
+     ],
+     [
+      "2022",
+      "92"
+     ],
+     [
+      "2023",
+      "92"
+     ],
+     [
+      "2024",
+      "87"
+     ],
+     [
+      "2025",
+      "87"
+     ],
+     [
+      "2026",
+      "87"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "87",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "92",
+     "service_start": "2004-01-14",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2004
+  },
+  "407ffdf5-dc46-4081-b883-1cda1cfbbaa0": {
+   "full_name": "Don Scott",
+   "seat": "lower-88",
+   "page": "https://history.house.virginia.gov/members/9977",
+   "page_name": "Scott, Don",
+   "page_ranges": {
+    "lower": [
+     [
+      2020,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "9977",
+     "Don",
+     "Scott",
+     "2020",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2020",
+      "80"
+     ],
+     [
+      "2021",
+      "80"
+     ],
+     [
+      "2022",
+      "80"
+     ],
+     [
+      "2023",
+      "80"
+     ],
+     [
+      "2024",
+      "88"
+     ],
+     [
+      "2025",
+      "88"
+     ],
+     [
+      "2026",
+      "88"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "88",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "80",
+     "service_start": "2020-01-08",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2020
+  },
+  "a7128ce9-6e6d-40ef-9f54-b7dc2e51ad3c": {
+   "full_name": "Karen Robins Carnegie",
+   "seat": "lower-89",
+   "page": "https://history.house.virginia.gov/members/10070",
+   "page_name": "Carnegie, Karen Robins",
+   "page_ranges": {
+    "lower": [
+     [
+      2026,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "10070",
+     "Karen Robins",
+     "Carnegie",
+     "January 14, 2026",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2026",
+      "89"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "89",
+     "service_start": "2026-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2026
+  },
+  "01f1abf8-84c8-4cbc-8ff7-4d900bc6c3a6": {
+   "full_name": "James A. Leftwich, Jr.",
+   "seat": "lower-90",
+   "page": "https://history.house.virginia.gov/members/8651",
+   "page_name": "Leftwich, James A. (Jay), Jr.",
+   "page_ranges": {
+    "lower": [
+     [
+      2014,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "8651",
+     "James A.",
+     "Leftwich Jr.",
+     "2014",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2014",
+      ""
+     ],
+     [
+      "2015",
+      ""
+     ],
+     [
+      "2016",
+      "78"
+     ],
+     [
+      "2017",
+      "78"
+     ],
+     [
+      "2018",
+      "78"
+     ],
+     [
+      "2019",
+      "78"
+     ],
+     [
+      "2020",
+      "78"
+     ],
+     [
+      "2021",
+      "78"
+     ],
+     [
+      "2022",
+      "78"
+     ],
+     [
+      "2023",
+      "78"
+     ],
+     [
+      "2024",
+      "90"
+     ],
+     [
+      "2025",
+      "90"
+     ],
+     [
+      "2026",
+      "90"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "90",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "78",
+     "service_start": "2014-01-08",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2014
+  },
+  "52c621b5-2795-47cf-a7eb-8a815b3790d2": {
+   "full_name": "C. E. Hayes, Jr.",
+   "seat": "lower-91",
+   "page": "https://history.house.virginia.gov/members/8701",
+   "page_name": "Hayes, C. E. (Cliff), Jr.",
+   "page_ranges": {
+    "lower": [
+     [
+      2016,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "8701",
+     "C. E. (Cliff)",
+     "Hayes Jr.",
+     "November 22, 2016",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2016",
+      "77"
+     ],
+     [
+      "2017",
+      "77"
+     ],
+     [
+      "2018",
+      "77"
+     ],
+     [
+      "2019",
+      "77"
+     ],
+     [
+      "2020",
+      "77"
+     ],
+     [
+      "2021",
+      "77"
+     ],
+     [
+      "2022",
+      "77"
+     ],
+     [
+      "2023",
+      "77"
+     ],
+     [
+      "2024",
+      "91"
+     ],
+     [
+      "2025",
+      "91"
+     ],
+     [
+      "2026",
+      "91"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "91",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "77",
+     "service_start": "2016-11-22",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2016
+  },
+  "fe47cdc4-c16b-446c-b674-82fdc074370d": {
+   "full_name": "Bonita G. Anthony",
+   "seat": "lower-92",
+   "page": "https://history.house.virginia.gov/members/10045",
+   "page_name": "Anthony, Bonita G.",
+   "page_ranges": {
+    "lower": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "10045",
+     "Bonita G.",
+     "Anthony",
+     "January 10, 2024",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2024",
+      "92"
+     ],
+     [
+      "2025",
+      "92"
+     ],
+     [
+      "2026",
+      "92"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "92",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "57517048-31a9-4974-bb5a-f82c3563a514": {
+   "full_name": "Jackie Hope Glass",
+   "seat": "lower-93",
+   "page": "https://history.house.virginia.gov/members/9998",
+   "page_name": "Glass, Jackie Hope",
+   "page_ranges": {
+    "lower": [
+     [
+      2022,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "9998",
+     "Jackie Hope",
+     "Glass",
+     "January 12, 2022",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2022",
+      "89"
+     ],
+     [
+      "2023",
+      "89"
+     ],
+     [
+      "2024",
+      "93"
+     ],
+     [
+      "2025",
+      "93"
+     ],
+     [
+      "2026",
+      "93"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "93",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "89",
+     "service_start": "2022-01-12",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2022
+  },
+  "e9cd8a4e-9e2b-4962-be21-7a2f68a650ba": {
+   "full_name": "Phil M. Hernandez",
+   "seat": "lower-94",
+   "page": "https://history.house.virginia.gov/members/10027",
+   "page_name": "Hernandez, Phil M.",
+   "page_ranges": {
+    "lower": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "10027",
+     "Phil M.",
+     "Hernandez",
+     "January 10, 2024",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2024",
+      "94"
+     ],
+     [
+      "2025",
+      "94"
+     ],
+     [
+      "2026",
+      "94"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "94",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "9e843c9d-bd2e-431f-969f-63372d0274ca": {
+   "full_name": "Alex Q. Askew",
+   "seat": "lower-95",
+   "page": "https://history.house.virginia.gov/members/9987",
+   "page_name": "Askew, Alex Q.",
+   "page_ranges": {
+    "lower": [
+     [
+      2020,
+      2021
+     ],
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "9987",
+     "Alex Q.",
+     "Askew",
+     "January 8, 2020 \u2013 January 12, 2022; January 10, 2024",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2020",
+      "85"
+     ],
+     [
+      "2021",
+      "85"
+     ],
+     [
+      "2024",
+      "95"
+     ],
+     [
+      "2025",
+      "95"
+     ],
+     [
+      "2026",
+      "95"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "95",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2020"
+   ],
+   "earliest_service": 2020
+  },
+  "e65fba41-a46c-407c-86b3-810f1c8ecf38": {
+   "full_name": "Kelly K. Convirs-Fowler",
+   "seat": "lower-96",
+   "page": "https://history.house.virginia.gov/members/9955",
+   "page_name": "Convirs-Fowler, Kelly K.",
+   "page_ranges": {
+    "lower": [
+     [
+      2018,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "9955",
+     "Kelly K.",
+     "Convirs-Fowler",
+     "2018",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2018",
+      "21"
+     ],
+     [
+      "2019",
+      "21"
+     ],
+     [
+      "2020",
+      "21"
+     ],
+     [
+      "2021",
+      "21"
+     ],
+     [
+      "2022",
+      "21"
+     ],
+     [
+      "2023",
+      "21"
+     ],
+     [
+      "2024",
+      "96"
+     ],
+     [
+      "2025",
+      "96"
+     ],
+     [
+      "2026",
+      "96"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "96",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "21",
+     "service_start": "2018-01-10",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2018
+  },
+  "c0117cd0-b340-4652-996c-5f7e5ba3d3c0": {
+   "full_name": "Michael Feggans",
+   "seat": "lower-97",
+   "page": "https://history.house.virginia.gov/members/10025",
+   "page_name": "Feggans, Michael",
+   "page_ranges": {
+    "lower": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "10025",
+     "Michael",
+     "Feggans",
+     "January 10, 2024",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2024",
+      "97"
+     ],
+     [
+      "2025",
+      "97"
+     ],
+     [
+      "2026",
+      "97"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "97",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "bf40d5f0-e1d6-4582-b319-46f4b7e0a541": {
+   "full_name": "Andrew Rice",
+   "seat": "lower-98",
+   "page": "https://history.house.virginia.gov/members/10058",
+   "page_name": "Rice, Andrew",
+   "page_ranges": {
+    "lower": [
+     [
+      2026,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "10058",
+     "Andrew",
+     "Rice",
+     "March 17, 2026",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2026",
+      "98"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "98",
+     "service_start": "2026-03-17",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2026
+  },
+  "4eac03a8-a742-4dd9-8cdb-4f466df2fd24": {
+   "full_name": "Anne Ferrell H. Tata",
+   "seat": "lower-99",
+   "page": "https://history.house.virginia.gov/members/9997",
+   "page_name": "Tata, Anne Ferrell H.",
+   "page_ranges": {
+    "lower": [
+     [
+      2022,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "9997",
+     "Anne Ferrell H.",
+     "Tata",
+     "2022",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2022",
+      "82"
+     ],
+     [
+      "2023",
+      "82"
+     ],
+     [
+      "2024",
+      "99"
+     ],
+     [
+      "2025",
+      "99"
+     ],
+     [
+      "2026",
+      "99"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "99",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "82",
+     "service_start": "2022-01-12",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2022
+  },
+  "573ef077-c62f-45d3-9a5c-189d1c5308bf": {
+   "full_name": "Robert S. Bloxom, Jr.",
+   "seat": "lower-100",
+   "page": "https://history.house.virginia.gov/members/8662",
+   "page_name": "Bloxom, Robert S., Jr.",
+   "page_ranges": {
+    "lower": [
+     [
+      2014,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "dome 2026 row": [
+     "8662",
+     "Robert S.",
+     "Bloxom Jr.",
+     "February 26, 2014",
+     "Present"
+    ],
+    "sessions (label, district)": [
+     [
+      "2014",
+      ""
+     ],
+     [
+      "2015",
+      ""
+     ],
+     [
+      "2016",
+      "100"
+     ],
+     [
+      "2017",
+      "100"
+     ],
+     [
+      "2018",
+      "100"
+     ],
+     [
+      "2019",
+      "100"
+     ],
+     [
+      "2020",
+      "100"
+     ],
+     [
+      "2021",
+      "100"
+     ],
+     [
+      "2022",
+      "100"
+     ],
+     [
+      "2023",
+      "100"
+     ],
+     [
+      "2024",
+      "100"
+     ],
+     [
+      "2025",
+      "100"
+     ],
+     [
+      "2026",
+      "100"
+     ]
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "100",
+     "service_start": "2014-02-26",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2014
+  }
+ }
+}
