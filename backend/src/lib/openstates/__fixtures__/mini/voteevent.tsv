@@ -1,4 +1,4 @@
 created_at	id	identifier	motion_text	motion_classification	start_date	result	bill_id	bill_action_id	legislative_session_id	organization_id
-.	ocd-vote/v1		3rd Reading & Final Passage	{}	2019-03-01	pass	ocd-bill/b1	\N	sess-1	o
-.	ocd-vote/v2		Final Passage	{}	2023-02-01	pass	ocd-bill/b3	\N	sess-2	o
-.	ocd-vote/v3		Motion to adjourn	{}	2019-03-02	pass	\N	\N	sess-1	o
+.	ocd-vote/v1		3rd Reading & Final Passage	{}	2019-03-01	pass	ocd-bill/b1	\N	sess-1	ocd-organization/house
+.	ocd-vote/v2		Final Passage	{}	2023-02-01	pass	ocd-bill/b3	\N	sess-2	ocd-organization/house
+.	ocd-vote/v3		Motion to adjourn	{}	2019-03-02	pass	\N	\N	sess-1	ocd-organization/house
