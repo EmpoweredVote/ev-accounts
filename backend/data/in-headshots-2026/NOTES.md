@@ -349,3 +349,63 @@ the image-row UPDATE), V2 count (add a second image row instead of moving the on
 Screenshot: `live-voss-recrop-2026-12-04.png`.
 ⚠ The Warsaw address page does not show him — he holds District 1 and 102 S Buffalo St is not in it.
 Three Warsaw councillors still show initials there (Dobbins, Frush, Wilhite): batch 1 bound 4 of 7.
+
+---
+
+# Batch 3 scope, measured live on 2026-12-05
+
+🔴 **`measure-gap.mjs` (new) replaces the hand-made gap file.** The roster every harvest tool scores a
+page against was `local-live-gap-2026-12-04.json`, produced by an ad-hoc query that was never
+committed — so it could not be re-run or checked. It is stale by construction (it still listed all 48
+people batches 1 and 2 had already given faces), it holds the LOCAL tier only, and its `place` is
+blank for all 47 township officers, so a township cannot be harvested by name at all.
+
+```
+node data/in-headshots-2026/measure-gap.mjs        # from backend/
+```
+
+**Indiana, rendering no face, 2026-12-05: 1,611.**
+
+| tier | people |
+| --- | --- |
+| COUNTY | 1,335 |
+| LOCAL | 228 |
+| JUDICIAL | 27 |
+| LOCAL_EXEC | 8 |
+| SCHOOL | 8 |
+| STATE_LOWER | 3 |
+| STATE_EXEC | 2 |
+
+## The LOCAL seam, by place
+
+| 11 each | Terre Haute · Kokomo · Michigan City · Lawrence · Jeffersonville · New Albany · Greenwood · Mishawaka |
+| --- | --- |
+| 10 each | Muncie · Evansville |
+| 9 each | Goshen · Jasper · Beech Grove · Greensburg · New Haven · Westfield |
+| 8 | Bluffton |
+| **5** | **Warsaw** |
+| 3 each | Elkhart · and nine Monroe/Morgan County townships |
+| 2 each | Carmel · Hammond · Lafayette · South Bend · Gary · Ellettsville · four more townships |
+
+⚠ **Kokomo, Lawrence, Goshen and New Albany are on this list and publish no portraits.** They were
+probed in batch 2 and the finding stands: Kokomo names 10 of its 11 and all sixteen of its images are
+chrome; Lawrence names 11 of 11 and carries one group photograph. 🔴 **Do not re-probe them on a name
+count.** The count is what made them look harvestable the first time.
+
+## 🔴 Warsaw is NOT finished — five, not three
+
+Batch 1 took 4 of Warsaw's 9 from `warsaw.in.gov/Directory.aspx` on binding mode 1. Five are still
+faceless, and the three visible on an address page were only the three whose seats that address
+happens to hold:
+
+| | |
+| --- | --- |
+| Cindy A. Dobbins | Council Member, At Large |
+| Jack Wilhite | Council Member, At Large |
+| Michael Klondaris | Council Member, District 3 |
+| William G. Frush | Council Member, District 4 |
+| Diane L. Quance | Council Member, District 5 |
+
+▶ Re-read the Warsaw directory before assuming they have no portrait: mode 1 binds on
+`alt="Profile picture of <name>"`, so a councillor whose entry carries no photograph produces no
+candidate at all, and that is indistinguishable in the harvest output from a page we failed to read.
