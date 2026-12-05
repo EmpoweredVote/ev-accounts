@@ -97,6 +97,9 @@
 -- AFTER APPLYING: this writes geofence_boundaries, so it bumps geofence_version (CC_0511). Warm the store:
 --   ADMIN_INGEST_TOKEN=unused npx tsx --env-file=.env -e "(async()=>{const {warmGeoOverlapPairs}=await import('./src/lib/geoOverlapWarm.ts'); console.log(await warmGeoOverlapPairs()); process.exit(0)})()"
 --
+-- APPLIED 2026-12-05 (Chris Andrews): NOTICE as above, 12 profiles checked; warm-up swept 53, failed 0; guard PASS (3 multi-label
+-- geo_ids, all listed).
+--
 -- IDEMPOTENT: a second run finds no 'District 1' row on 0619766 and the pre-check refuses with "already applied".
 
 BEGIN;
