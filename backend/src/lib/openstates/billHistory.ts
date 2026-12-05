@@ -31,7 +31,7 @@ type Query = (sql: string, params: unknown[]) => Promise<{ rows: Record<string, 
 /** Every table and column the planner reads. The people tables are absent on purpose: party lives there. */
 export const TABLES = {
   legislativesession: ['id', 'identifier', 'name', 'classification', 'start_date', 'end_date', 'active'],
-  bill: ['id', 'identifier', 'title', 'legislative_session_id', 'first_action_date', 'latest_passage_date', 'latest_action_description'],
+  bill: ['id', 'identifier', 'title', 'subject', 'legislative_session_id', 'first_action_date', 'latest_passage_date', 'latest_action_description'],
   billabstract: ['bill_id', 'abstract'],
   billaction: ['bill_id', 'date', 'classification'],
   billsource: ['bill_id', 'url'],
@@ -62,6 +62,9 @@ export interface BillPlan {
   url: string | null;
   sponsorId: string | null;
   cosponsorIds: string[];
+  /** The state's own subject labels (opencivicdata_bill.subject), cleaned and de-duplicated. Stored in
+   *  essentials.bill_source_subjects with source 'openstates' as model input for the record-topics job (task 1.4). */
+  subjects: string[];
 }
 
 export interface VotePlan {
@@ -100,6 +103,9 @@ export interface SessionCounts {
   sponsorshipsSkipped: Record<SkipReason | 'organization', number>;
   /** Bills with more than one primary person sponsor: sponsor_id left null, all of them become cosponsors. */
   billsSeveralPrimaries: number;
+  /** Bills with at least one subject, and subject rows planned (one per bill and distinct subject). */
+  billsWithSubjects: number;
+  subjectRows: number;
   /** Distinct people with at least one row planned. */
   matchedPeople: number;
   /** Distinct Open States person ids with at least one row skipped (not counting rows with no id). */
@@ -156,7 +162,7 @@ const emptyCounts = (): SessionCounts => ({
   bills: 0, sponsors: 0, cosponsors: 0, rollCalls: 0, rollCallsNoHeldVoter: 0, memberVotes: 0, rollCallsNoBill: 0, rollCallsOtherSession: 0,
   votesSkipped: { not_held: 0, name_only: 0, two_people: 0, no_person_id: 0 },
   sponsorshipsSkipped: { not_held: 0, name_only: 0, two_people: 0, no_person_id: 0, organization: 0 },
-  billsSeveralPrimaries: 0, matchedPeople: 0, unmatchedPeople: 0,
+  billsSeveralPrimaries: 0, billsWithSubjects: 0, subjectRows: 0, matchedPeople: 0, unmatchedPeople: 0,
 });
 
 /** The sessions `before-legiscan` means: Open States rows from FIRST_YEAR that start before the first LegiScan-held one. */
@@ -183,10 +189,35 @@ export function statusFromActions(classes: Set<string>, passed: boolean): string
   return 'Introduced';
 }
 
-/** `{reading-1,referral-committee}` → ['reading-1', 'referral-committee']. */
-function pgArray(v: string | null): string[] {
+/**
+ * A one-dimensional Postgres text array literal → its elements. `{reading-1,referral-committee}` →
+ * ['reading-1', 'referral-committee']; `{"RESOLUTIONS, HONORS",TAXES}` → ['RESOLUTIONS, HONORS', 'TAXES'].
+ * Quoted elements may hold commas, braces and backslash escapes (`\"`, `\\`). An unquoted NULL is dropped.
+ */
+export function pgArray(v: string | null): string[] {
   if (!v || v === '{}') return [];
-  return v.replace(/^\{|\}$/g, '').split(',').map((s) => s.replace(/^"|"$/g, '')).filter(Boolean);
+  const body = v.replace(/^\{/, '').replace(/\}$/, '');
+  const out: string[] = [];
+  let i = 0;
+  while (i < body.length) {
+    let el = '';
+    let quoted = false;
+    if (body[i] === '"') {
+      quoted = true;
+      i++;
+      while (i < body.length && body[i] !== '"') {
+        if (body[i] === '\\' && i + 1 < body.length) i++;
+        el += body[i++];
+      }
+      i++; // closing quote
+    } else {
+      while (i < body.length && body[i] !== ',') el += body[i++];
+    }
+    if (body[i] === ',') i++;
+    if (!quoted && el === 'NULL') continue;
+    if (el) out.push(el);
+  }
+  return out;
 }
 
 const resultLabel = (r: string | null) => (r === 'pass' ? 'passed' : r === 'fail' ? 'failed' : r ?? '');
@@ -269,6 +300,7 @@ export async function planOpenStatesImport(opts: PlanOptions): Promise<SessionPl
         rawStatus: r.latest_action_description, statusLabel: 'Introduced',
         introducedAt: day(r.first_action_date), passedAt: day(r.latest_passage_date), signedAt: null,
         url: null, sponsorId: null, cosponsorIds: [],
+        subjects: [...new Set(pgArray(r.subject).map((x) => x.replace(/\s+/g, ' ').trim()).filter(Boolean))],
       },
     });
   }
@@ -372,6 +404,8 @@ export async function planOpenStatesImport(opts: PlanOptions): Promise<SessionPl
     plan.counts.bills++;
     if (bill.sponsorId) plan.counts.sponsors++;
     plan.counts.cosponsors += bill.cosponsorIds.length;
+    if (bill.subjects.length) plan.counts.billsWithSubjects++;
+    plan.counts.subjectRows += bill.subjects.length;
   }
 
   // --- Member votes. One row per (politician, bill, session, roll call): the votes table's unique key.
