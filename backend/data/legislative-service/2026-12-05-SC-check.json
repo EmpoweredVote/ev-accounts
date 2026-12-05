@@ -1,0 +1,7354 @@
+{
+ "proposal": "data/legislative-service/2026-12-05-SC-proposal.json",
+ "source": "the South Carolina Legislature member lists for the newest session (www.scstatehouse.gov/member.php?chamber=H|S, session 127) and member pages (member.php?code=..., the \"Sponsored Bills in the House/Senate\" session lists and \"Service In Public Office\")",
+ "checked": 170,
+ "tally": {
+  "person OFF-ROSTER": 19,
+  "person ON-ROSTER": 151,
+  "span OK": 127,
+  "person INCOMPLETE": 20,
+  "span UNKNOWN": 32,
+  "span OUTSIDE": 2
+ },
+ "notes": [
+  "SC William R. \"Bill\" Whitmire: service line for another body ignored: 'Walhalla City Council'",
+  "SC William R. \"Bill\" Whitmire: service line for another body ignored: 'Mayor Pro Tempore, 1998 - 1999'",
+  "SC William R. \"Bill\" Whitmire: service line for another body ignored: 'Mayor of Walhalla, 2000 - 2002'",
+  "SC Kevin Hardee: service line for another body ignored: 'Horry County Council, 2001 - 2008'",
+  "SC Tiffany R. Spann-Wilder: service line not read (sessions stand): 'Elected in Special Election, April 2, 2024, to fulfill the unexpired term of Deon Tedder, resigned'",
+  "SC lower 109 Tiffany R. Spann-Wilder: sessions in lower [[2023, 2026]] but no service line for it",
+  "SC Wendell G. Gilliard: service line for another body ignored: 'Charleston City Council, 1997 - 2008'",
+  "SC Wendell G. Gilliard: service line for another body ignored: 'Former Mayor Pro Tempore'",
+  "SC Leonidas E. \"Leon\" Stavrinakis: service line for another body ignored: 'County Council, 1999 - 2006'",
+  "SC Leonidas E. \"Leon\" Stavrinakis: service line for another body ignored: 'Chairman, Charleston County Council, 2005 - 2006'",
+  "SC Wm. J. Newton: service line for another body ignored: 'Beaufort County Council, 1999 - 2012, Chairman, 2003 - 2012'",
+  "SC T. Alan Morgan, Jr.: service line not read (sessions stand): 'Elected in Special Election May 24, 2022, to fulfill the unexpired term of Tommy M. Stringer, resigned'",
+  "SC lower 18 T. Alan Morgan, Jr.: sessions in lower [[2021, 2026]] but no service line for it",
+  "SC Patrick B. Haddon: service line not read (sessions stand): 'Elected in Special Election Aug. 20, 2019 to fulfill the unexpired term of Dwight A. Loftis, resigned'",
+  "SC lower 19 Patrick B. Haddon: sessions in lower [[2019, 2026]] but no service line for it",
+  "SC Chandra E. Dillard: service line for another body ignored: 'Greenville City Council, 1999 - 2008'",
+  "SC John C. King: service line for another body ignored: 'Chester City Council, 1999'",
+  "SC John C. King: service line for another body ignored: 'Chester County Council, 2000 - 2006'",
+  "SC Timothy A. \"Tim\" McGinnis: service line for another body ignored: \"Horry County Public School's Citizens Advisory Board, 2017 - Present\"",
+  "SC Terry Alexander: service line for another body ignored: 'Florence County Council, 1990-06, District Number 3'",
+  "SC G. Murrell Smith, Jr.: service line not read (sessions stand): 'Elected Speaker, Apr. 28, 2022; assuming office May 12, 2022'",
+  "SC G. Murrell Smith, Jr.: service line not read (sessions stand): 'Prev. served in House 2001-22'",
+  "SC lower 67 G. Murrell Smith, Jr.: sessions in lower [[2001, 2026]] but no service line for it",
+  "SC Chris Wooten: service line not read (sessions stand): 'Elected in Special Election May 1, 2018 to fulfill unexpired term of Rick Quinn, resigned'",
+  "SC lower 69 Chris Wooten: sessions in lower [[2017, 2026]] but no service line for it",
+  "SC William \"Bill\" Clyburn: service line for another body ignored: 'Aiken City Councilman, 1973 - 1981'",
+  "SC William \"Bill\" Clyburn: service line for another body ignored: 'Aiken County Councilman, 1981- 1986'",
+  "SC Melissa Lackey Oremus: service line not read (sessions stand): 'Elected in Special Election, Oct. 1, 2019 to fulfill the unexpired term of Ronnie A. Young, deceased'",
+  "SC lower 84 Melissa Lackey Oremus: sessions in lower [[2019, 2026]] but no service line for it",
+  "SC lower 93 Jerry N. Govan, Jr.: sessions with a gap {'lower': [110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 126, 127]} - read by hand",
+  "SC Robby Robbins: service line not read (sessions stand): 'Elected in Special Election May 17, 2022, to fulfill the unexpired term of Mandy W. Kimmons, resigned'",
+  "SC lower 97 Robby Robbins: sessions in lower [[2021, 2026]] but no service line for it",
+  "SC Thomas C. Alexander: service line for another body ignored: 'Walhalla City Council, 1982 - 1985, Mayor Pro Tempore'",
+  "SC upper 1 Thomas C. Alexander: service line upper 1994-2026 starts the year before its first upper session; start moved to 1994",
+  "SC upper 12 Lee Bright: sessions with a gap {'upper': [118, 119, 120, 121, 126, 127]} - read by hand",
+  "SC Lee Bright: service line for another body ignored: 'District Six School Board, 1999 - 2003'",
+  "SC Shane R. Martin: service line for another body ignored: 'Board of Trustees, Spartanburg County School District Six, 2005'",
+  "SC Harvey S. Peeler, Jr.: service line for another body ignored: 'Cherokee County Council, 1977 - 1980'",
+  "SC Ronnie W. Cromer: service line for another body ignored: 'Prosperity Town Council, 1973 - 1980'",
+  "SC Tameika Isaac Devine: service line not read (sessions stand): 'Elected in Special Election Jan. 2, 2024, to fulfill the unexpired term of John L. Scott, Jr., deceased'",
+  "SC upper 19 Tameika Isaac Devine: sessions in upper [[2023, 2026]] but no service line for it",
+  "SC upper 2 Rex F. Rice: sessions in upper [[2017, 2026]] but no service line for it",
+  "SC Darrell Jackson: service line for another body ignored: 'Richland County School Board, District One, 1990 - 1992'",
+  "SC upper 26 Russell L. Ott: sessions in upper [[2025, 2026]] but no service line for it",
+  "SC Richard J. Cash: service line not read (sessions stand): 'Elected in Special Election, May 30, 2017 to fulfill the unexpired term of Kevin L. Bryant, assumed Office of Lt. Governor'",
+  "SC upper 3 Richard J. Cash: sessions in upper [[2017, 2026]] but no service line for it",
+  "SC Mike Reichenbach: service line not read (sessions stand): 'Elected in Special Election, March 29, 2022, to fulfill the unexpired term of Hugh K. Leatherman, Sr., deceased.'",
+  "SC upper 31 Mike Reichenbach: sessions in upper [[2021, 2026]] but no service line for it",
+  "SC upper 32 Ronnie A. Sabb: sessions in upper [[2015, 2026]] but no service line for it",
+  "SC upper 34 Stephen L. Goldfinch: sessions in upper [[2017, 2026]] but no service line for it",
+  "SC upper 41 Matthew W. \"Matt\" Leber: sessions in upper [[2025, 2026]] but no service line for it",
+  "SC Margie Bright Matthews: service line not read (sessions stand): 'Elected in Special Election October 20, 2015 to fulfill the unexpired term of Clementa C. Pinckney, deceased'",
+  "SC upper 45 Margie Bright Matthews: sessions in upper [[2015, 2026]] but no service line for it",
+  "SC upper 6 Jason Elliott: sessions in upper [[2025, 2026]] but no service line for it"
+ ],
+ "people": {
+  "1262cf37-df1d-49d4-b2c6-a6a1dde6b459": {
+   "full_name": "Donald Ryan McCabe, Jr.",
+   "seat": "lower-96",
+   "page": "https://www.scstatehouse.gov/member.php?code=0733735708",
+   "page_name": "Hunter N. Hackett",
+   "page_ranges": {
+    "lower": [
+     [
+      2027,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "46458a0f-0491-4a4f-a693-c9504d253072": {
+   "full_name": "Sarita L. Edgerton",
+   "seat": "lower-34",
+   "page": "https://www.scstatehouse.gov/member.php?code=0522159029",
+   "page_name": "Sarita L. Edgerton",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      126,
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "34",
+     "service_start": "2024-11-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "b88e514c-9200-4a73-a81b-074cf5e8cec7": {
+   "full_name": "Shannon S. Erickson",
+   "seat": "lower-124",
+   "page": "https://www.scstatehouse.gov/member.php?code=0539772663",
+   "page_name": "Shannon S. Erickson",
+   "page_ranges": {
+    "lower": [
+     [
+      2007,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "House of Representatives, October 23, 2007 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "124",
+     "service_start": "2007-10-23",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2007
+  },
+  "e39ed0b0-9e95-4e0a-99c3-8545b15207aa": {
+   "full_name": "Heather Ammons Crawford",
+   "seat": "lower-68",
+   "page": "https://www.scstatehouse.gov/member.php?code=0428977222",
+   "page_name": "Heather Ammons Crawford",
+   "page_ranges": {
+    "lower": [
+     [
+      2012,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "House of Representatives, July 24, 2012 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "68",
+     "service_start": "2012-08-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2012
+  },
+  "342d26f8-84a1-4744-ac62-f54faf7a6d52": {
+   "full_name": "Kambrell H. Garvin",
+   "seat": "lower-77",
+   "page": "https://www.scstatehouse.gov/member.php?code=0657954467",
+   "page_name": "Kambrell H. Garvin",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "77",
+     "service_start": "2018-11-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "ff5aa24f-c1da-4bad-93ad-34c7b9275b9b": {
+   "full_name": "Jackie R. Terribile",
+   "seat": "lower-66",
+   "page": "https://www.scstatehouse.gov/member.php?code=0772727181",
+   "page_name": "Heather Hart",
+   "page_ranges": {
+    "lower": [
+     [
+      2027,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "b9e2feb4-a97d-4f91-b446-cc89f74d32cc": {
+   "full_name": "Tiffany R. Spann-Wilder",
+   "seat": "lower-109",
+   "page": "https://www.scstatehouse.gov/member.php?code=1742897519",
+   "page_name": "Tiffany R. Spann-Wilder",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      125,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "Elected in Special Election, April 2, 2024, to fulfill the unexpired term of Deon Tedder, resigned"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "109",
+     "service_start": "2024-04-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2023"
+   ],
+   "earliest_service": 2023
+  },
+  "188bfed7-3646-4ab1-be79-48810f11c28b": {
+   "full_name": "Mark N. Willis",
+   "seat": "lower-16",
+   "page": "https://www.scstatehouse.gov/member.php?code=1942613404",
+   "page_name": "Mark N. Willis",
+   "page_ranges": {
+    "lower": [
+     [
+      2009,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "House of Representatives, 2009 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "16",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2009
+  },
+  "71486dd0-1208-4e3f-a0c7-9447de5165eb": {
+   "full_name": "William \"Bill\" Hager",
+   "seat": "lower-122",
+   "page": "https://www.scstatehouse.gov/member.php?code=1940340676",
+   "page_name": "Korey L. Williams",
+   "page_ranges": {
+    "lower": [
+     [
+      2027,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "85584b63-dcb8-469a-ace1-2198fa415c66": {
+   "full_name": "Thomas Beach",
+   "seat": "lower-10",
+   "page": "https://www.scstatehouse.gov/member.php?code=0129545439",
+   "page_name": "Thomas E. Beach",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      125,
+      126,
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "10",
+     "service_start": "2022-11-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "86c752f5-e382-4910-b566-247fd2d49cfd": {
+   "full_name": "David Vaughan",
+   "seat": "lower-27",
+   "page": "https://www.scstatehouse.gov/member.php?code=1865908867",
+   "page_name": "David Vaughan",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      125,
+      126,
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "27",
+     "service_start": "2022-11-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "8e6b2bf9-ed38-4c84-b207-6a01374c2153": {
+   "full_name": "T. Alan Morgan, Jr.",
+   "seat": "lower-18",
+   "page": "https://www.scstatehouse.gov/member.php?code=1374999835",
+   "page_name": "T. Alan Morgan, Jr.",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "Elected in Special Election May 24, 2022, to fulfill the unexpired term of Tommy M. Stringer, resigned"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "18",
+     "service_start": "2022-06-15",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2021"
+   ],
+   "earliest_service": 2021
+  },
+  "632234ec-2b47-47f4-9070-c0d7d00e139a": {
+   "full_name": "David R. Hiott",
+   "seat": "lower-4",
+   "page": "https://www.scstatehouse.gov/member.php?code=0415056768",
+   "page_name": "Clay C. Counts",
+   "page_ranges": {
+    "lower": [
+     [
+      2027,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "85f86ddc-0a6e-4284-acc6-e30a9ecc035e": {
+   "full_name": "Brandon L. Cox",
+   "seat": "lower-92",
+   "page": "https://www.scstatehouse.gov/member.php?code=1893181592",
+   "page_name": "Byron D. Walters",
+   "page_ranges": {
+    "lower": [
+     [
+      2027,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "10ddc799-0b1c-4654-ae11-a33a3e5ea381": {
+   "full_name": "Brandon Guffey",
+   "seat": "lower-48",
+   "page": "https://www.scstatehouse.gov/member.php?code=0730681731",
+   "page_name": "Brandon E. Guffey",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      125,
+      126,
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "48",
+     "service_start": "2022-11-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "935148fa-5a89-4b41-a99d-1b150c6b4c1c": {
+   "full_name": "Wallace H. \"Jay\" Jordan, Jr.",
+   "seat": "lower-63",
+   "page": "https://www.scstatehouse.gov/member.php?code=0957954431",
+   "page_name": "Wallace H. \"Jay\" Jordan, Jr.",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "House of Representatives, April 14, 2015 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "63",
+     "service_start": "2015-04-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "033391af-de42-42bd-9961-7414218f605e": {
+   "full_name": "Nathan Ballentine",
+   "seat": "lower-71",
+   "page": "https://www.scstatehouse.gov/member.php?code=0102272715",
+   "page_name": "Nathan Ballentine",
+   "page_ranges": {
+    "lower": [
+     [
+      2005,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "House of Representatives 2005 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "71",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2005
+  },
+  "ca14a873-19d8-4b30-ab60-807f07d5d2ba": {
+   "full_name": "Phillip Bowers",
+   "seat": "lower-3",
+   "page": "https://www.scstatehouse.gov/member.php?code=0169318162",
+   "page_name": "Phillip Bowers",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      126,
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "3",
+     "service_start": "2024-11-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "ea86ef62-abd1-4533-898c-ea71f7cdb851": {
+   "full_name": "Carla M. Schuessler",
+   "seat": "lower-61",
+   "page": "https://www.scstatehouse.gov/member.php?code=1635227077",
+   "page_name": "Carla M. Schuessler",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      125,
+      126,
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "61",
+     "service_start": "2022-11-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "20d88dba-40b9-4512-bdd1-92e2c9bf529a": {
+   "full_name": "Robby Robbins",
+   "seat": "lower-97",
+   "page": "https://www.scstatehouse.gov/member.php?code=1565340722",
+   "page_name": "Robby Robbins",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "Elected in Special Election May 17, 2022, to fulfill the unexpired term of Mandy W. Kimmons, resigned"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "97",
+     "service_start": "2022-05-17",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2021"
+   ],
+   "earliest_service": 2021
+  },
+  "d0e8c1b7-c4a9-4765-9d86-2363a1ac8b64": {
+   "full_name": "Paula Rawl Calhoon",
+   "seat": "lower-87",
+   "page": "https://www.scstatehouse.gov/member.php?code=0293181783",
+   "page_name": "Paula Rawl Calhoon",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "87",
+     "service_start": "2018-11-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "5a642c1c-8754-49c5-ac1c-eff925a6cc43": {
+   "full_name": "Jermaine L. Johnson, Sr.",
+   "seat": "lower-52",
+   "page": "https://www.scstatehouse.gov/member.php?code=1811647510",
+   "page_name": "Malcolm Taylor",
+   "page_ranges": {
+    "lower": [
+     [
+      2027,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "3de2059e-1fcd-43e2-8aa5-28684315d81c": {
+   "full_name": "David Martin",
+   "seat": "lower-26",
+   "page": "https://www.scstatehouse.gov/member.php?code=1157954407",
+   "page_name": "David Martin",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      126,
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "26",
+     "service_start": "2024-11-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "bb936fe5-127e-4270-9217-7785eb69846b": {
+   "full_name": "Christopher R. \"Chris\" Hart",
+   "seat": "lower-73",
+   "page": "https://www.scstatehouse.gov/member.php?code=0770454453",
+   "page_name": "Christopher R. \"Chris\" Hart",
+   "page_ranges": {
+    "lower": [
+     [
+      2007,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "House of Representatives, 2007 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "73",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2007
+  },
+  "4888bb90-0094-4286-84dd-d62575dea648": {
+   "full_name": "William \"Bill\" Clyburn",
+   "seat": "lower-82",
+   "page": "https://www.scstatehouse.gov/member.php?code=0363636320",
+   "page_name": "William \"Bill\" Clyburn",
+   "page_ranges": {
+    "lower": [
+     [
+      1995,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "Aiken City Councilman, 1973 - 1981",
+     "Aiken County Councilman, 1981- 1986",
+     "House of Representatives, 1995 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "82",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 1995
+  },
+  "0dad40ff-06f3-445d-a2fa-6b25fe16f017": {
+   "full_name": "Fawn M. Pedalino",
+   "seat": "lower-64",
+   "page": "https://www.scstatehouse.gov/member.php?code=0472585170",
+   "page_name": "Michele Demery",
+   "page_ranges": {
+    "lower": [
+     [
+      2027,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "e088e45a-3d09-4a5d-a679-22377414fef5": {
+   "full_name": "Leon Howard",
+   "seat": "lower-76",
+   "page": "https://www.scstatehouse.gov/member.php?code=0879545349",
+   "page_name": "Leon Howard",
+   "page_ranges": {
+    "lower": [
+     [
+      1995,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "House of Representatives, 1995 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "76",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 1995
+  },
+  "77a40e10-de4c-4511-a01a-d322efd296a9": {
+   "full_name": "William R. \"Bill\" Whitmire",
+   "seat": "lower-1",
+   "page": "https://www.scstatehouse.gov/member.php?code=1914204316",
+   "page_name": "William R. \"Bill\" Whitmire",
+   "page_ranges": {
+    "lower": [
+     [
+      2003,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "Walhalla City Council",
+     "Mayor Pro Tempore, 1998 - 1999",
+     "Mayor of Walhalla, 2000 - 2002",
+     "House of Representatives, 2003 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "1",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2003
+  },
+  "0cfb167c-8558-4502-86d3-2246d116a5b3": {
+   "full_name": "Elizabeth \"Spencer\" Wetmore",
+   "seat": "lower-115",
+   "page": "https://www.scstatehouse.gov/member.php?code=1856817960",
+   "page_name": "Nick Uricchio",
+   "page_ranges": {
+    "lower": [
+     [
+      2027,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "dc568bc3-6336-4600-96bf-37335506d317": {
+   "full_name": "Greg Ford",
+   "seat": "lower-98",
+   "page": "https://www.scstatehouse.gov/member.php?code=1427272557",
+   "page_name": "Sonja Ogletree Satani",
+   "page_ranges": {
+    "lower": [
+     [
+      2027,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "1eb77657-f241-417f-9106-01757c8e9514": {
+   "full_name": "Stephen D. Frank",
+   "seat": "lower-20",
+   "page": "https://www.scstatehouse.gov/member.php?code=0614772654",
+   "page_name": "Stephen D. Frank",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      126,
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "20",
+     "service_start": "2024-11-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "7cb47354-4cde-43c3-b4f4-e7f7b172b8b7": {
+   "full_name": "Jackie E. \"Coach\" Hayes",
+   "seat": "lower-55",
+   "page": "https://www.scstatehouse.gov/member.php?code=0802272631",
+   "page_name": "Jackie E. \"Coach\" Hayes",
+   "page_ranges": {
+    "lower": [
+     [
+      1999,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "House of Representatives, 1999 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "55",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 1999
+  },
+  "6cc38710-9b03-446a-86e8-3d72e7cf54d1": {
+   "full_name": "Harriet A. Holman",
+   "seat": "lower-102",
+   "page": "https://www.scstatehouse.gov/member.php?code=0006818182",
+   "page_name": "Sidney M. \"Montez\" Aiken",
+   "page_ranges": {
+    "lower": [
+     [
+      2027,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "a63d516b-228a-441f-bf4a-7f8bf468f168": {
+   "full_name": "Michael F. Rivers, Sr.",
+   "seat": "lower-121",
+   "page": "https://www.scstatehouse.gov/member.php?code=0467329489",
+   "page_name": "Shannon N. DeLoach",
+   "page_ranges": {
+    "lower": [
+     [
+      2027,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "b807f795-ec62-43f7-a442-208d05a37e2a": {
+   "full_name": "Thomas F. \"Tom\" Hartnett, Jr.",
+   "seat": "lower-110",
+   "page": "https://www.scstatehouse.gov/member.php?code=0774999907",
+   "page_name": "Thomas F. \"Tom\" Hartnett, Jr.",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      125,
+      126,
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "110",
+     "service_start": "2022-11-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "e3449327-3875-4654-8670-b1db689916d2": {
+   "full_name": "Lucas Atkinson",
+   "seat": "lower-57",
+   "page": "https://www.scstatehouse.gov/member.php?code=0590340838",
+   "page_name": "Cynthia O. Ford",
+   "page_ranges": {
+    "lower": [
+     [
+      2027,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "110c964b-854d-467c-9b2b-f80218906afd": {
+   "full_name": "Chandra E. Dillard",
+   "seat": "lower-23",
+   "page": "https://www.scstatehouse.gov/member.php?code=0479545397",
+   "page_name": "Chandra E. Dillard",
+   "page_ranges": {
+    "lower": [
+     [
+      2009,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "Greenville City Council, 1999 - 2008",
+     "House of Representatives, 2009 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "23",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2009
+  },
+  "1e00d1f1-7d7d-4e9e-9482-15caeec92ff8": {
+   "full_name": "Josiah Magnuson",
+   "seat": "lower-38",
+   "page": "https://www.scstatehouse.gov/member.php?code=1130965774",
+   "page_name": "Josiah Magnuson",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "House of Representatives, 2017 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "38",
+     "service_start": "2016-11-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "7c84ff1e-030c-46bb-966e-70210c32fc50": {
+   "full_name": "Terry Alexander",
+   "seat": "lower-59",
+   "page": "https://www.scstatehouse.gov/member.php?code=0011363635",
+   "page_name": "Terry Alexander",
+   "page_ranges": {
+    "lower": [
+     [
+      2007,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "Florence County Council, 1990-06, District Number 3",
+     "House of Representatives, 2007 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "59",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2007
+  },
+  "0d763950-b313-4da8-ac38-fc48ac4e2c1e": {
+   "full_name": "Neal A. Collins",
+   "seat": "lower-5",
+   "page": "https://www.scstatehouse.gov/member.php?code=0388636317",
+   "page_name": "Neal A. Collins",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "House of Representatives, 2015 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "5",
+     "service_start": "2014-11-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "75dffc0a-f084-4dfb-a2a7-6c81094bb0c2": {
+   "full_name": "Wendell G. Gilliard",
+   "seat": "lower-111",
+   "page": "https://www.scstatehouse.gov/member.php?code=0675568101",
+   "page_name": "Wendell G. Gilliard",
+   "page_ranges": {
+    "lower": [
+     [
+      2009,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "Charleston City Council, 1997 - 2008",
+     "Former Mayor Pro Tempore",
+     "House of Representatives, 2009 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "111",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2009
+  },
+  "d39a02da-6059-4a5d-add1-412c6bb9c35b": {
+   "full_name": "Jeffrey E. \"Jeff\" Johnson",
+   "seat": "lower-58",
+   "page": "https://www.scstatehouse.gov/member.php?code=0938636251",
+   "page_name": "Jeffrey E. \"Jeff\" Johnson",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "House of Representatives, 2015 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "58",
+     "service_start": "2014-11-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "0d8165ca-3f62-481a-8ba0-ded42e235481": {
+   "full_name": "Leonidas E. \"Leon\" Stavrinakis",
+   "seat": "lower-119",
+   "page": "https://www.scstatehouse.gov/member.php?code=1747727063",
+   "page_name": "Leonidas E. \"Leon\" Stavrinakis",
+   "page_ranges": {
+    "lower": [
+     [
+      2007,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "County Council, 1999 - 2006",
+     "Chairman, Charleston County Council, 2005 - 2006",
+     "House of Representatives, 2007 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "119",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2007
+  },
+  "8fb20bf7-3e8c-4d94-8a64-94222f34420f": {
+   "full_name": "JA Moore",
+   "seat": "lower-15",
+   "page": "https://www.scstatehouse.gov/member.php?code=1356818019",
+   "page_name": "JA Moore",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "15",
+     "service_start": "2018-11-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "fdef0c7a-452d-4d7b-a1a9-d4865de379ff": {
+   "full_name": "Robert T. Reese",
+   "seat": "lower-70",
+   "page": "https://www.scstatehouse.gov/member.php?code=1527840726",
+   "page_name": "Robert T. Reese",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      126,
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "70",
+     "service_start": "2024-11-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "bbc6dd3c-a033-4b69-b791-ab596aad06fe": {
+   "full_name": "Kevin Hardee",
+   "seat": "lower-105",
+   "page": "https://www.scstatehouse.gov/member.php?code=0743749911",
+   "page_name": "Kevin Hardee",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "Horry County Council, 2001 - 2008",
+     "House of Representatives, 2013 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "105",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "98739c83-a9de-4e97-a402-91f9b145723f": {
+   "full_name": "G. Murrell Smith, Jr.",
+   "seat": "lower-67",
+   "page": "https://www.scstatehouse.gov/member.php?code=1703408887",
+   "page_name": "G. Murrell Smith, Jr.",
+   "page_ranges": {
+    "lower": [
+     [
+      2001,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126
+     ]
+    },
+    "service": [
+     "Elected Speaker, Apr. 28, 2022; assuming office May 12, 2022",
+     "Prev. served in House 2001-22"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "67",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2001
+  },
+  "9018e39f-758d-4123-97a8-d777d613bf58": {
+   "full_name": "Joseph S. \"Joe\" White",
+   "seat": "lower-40",
+   "page": "https://www.scstatehouse.gov/member.php?code=1912499771",
+   "page_name": "Joseph S. \"Joe\" White",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      125,
+      126,
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "40",
+     "service_start": "2022-11-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "b2f9dfe8-d121-417d-a132-6b3f038e5c4f": {
+   "full_name": "Charles V. Hartz",
+   "seat": "lower-81",
+   "page": "https://www.scstatehouse.gov/member.php?code=0776136271",
+   "page_name": "Charles V. Hartz",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      126,
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "81",
+     "service_start": "2024-11-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "7918c662-fd76-4590-9bb7-cee84b82c7c1": {
+   "full_name": "Roger K. Kirby",
+   "seat": "lower-101",
+   "page": "https://www.scstatehouse.gov/member.php?code=1006818061",
+   "page_name": "Roger K. Kirby",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "House of Representatives, 2015 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "101",
+     "service_start": "2022-11-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "61",
+     "service_start": "2014-11-10",
+     "start_precision": "day",
+     "service_end": "2022-11-13",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "ce66d36d-d959-40cc-8b2b-565bb57f63bf": {
+   "full_name": "William M. \"Bill\" Hixon",
+   "seat": "lower-83",
+   "page": "https://www.scstatehouse.gov/member.php?code=0849715808",
+   "page_name": "William M. \"Bill\" Hixon",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "House of Representatives, 2011 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "83",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  },
+  "38320b01-ac0e-4c0a-aceb-bbceae965294": {
+   "full_name": "Leon D. \"Doug\" Gilliam",
+   "seat": "lower-42",
+   "page": "https://www.scstatehouse.gov/member.php?code=0675426055",
+   "page_name": "Leon D. \"Doug\" Gilliam",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "42",
+     "service_start": "2018-11-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "4d44310a-fe6d-4ded-94fc-e1cd603bb406": {
+   "full_name": "Gary S. Brewer, Jr.",
+   "seat": "lower-114",
+   "page": "https://www.scstatehouse.gov/member.php?code=0192045432",
+   "page_name": "Gary S. Brewer, Jr.",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      125,
+      126,
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "114",
+     "service_start": "2022-11-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "a9dce034-6c7f-4d91-a4b2-9eeb615e27d5": {
+   "full_name": "Jason Luck",
+   "seat": "lower-54",
+   "page": "https://www.scstatehouse.gov/member.php?code=1126420320",
+   "page_name": "Jason Luck",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      126,
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "54",
+     "service_start": "2024-11-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "4f8e9b8f-87c7-4767-8902-6df646a6525d": {
+   "full_name": "Luke S. Rankin",
+   "seat": "lower-14",
+   "page": "https://www.scstatehouse.gov/member.php?code=1680113435",
+   "page_name": "Richard L. \"Rick\" Shealy",
+   "page_ranges": {
+    "lower": [
+     [
+      2027,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "86f2e748-cfef-4824-8246-0a920c4ac953": {
+   "full_name": "Gil Gatch",
+   "seat": "lower-94",
+   "page": "https://www.scstatehouse.gov/member.php?code=0658522648",
+   "page_name": "Gil Gatch",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "94",
+     "service_start": "2020-11-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "6fb5d7ac-0902-49af-9f1e-504e56d8e606": {
+   "full_name": "Seth Rose",
+   "seat": "lower-72",
+   "page": "https://www.scstatehouse.gov/member.php?code=1584090719",
+   "page_name": "Seth Rose",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "72",
+     "service_start": "2018-11-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "8f3a9f16-8c37-4b1b-aedb-f6dc094b5834": {
+   "full_name": "Micajah P. \"Micah\" Caskey IV",
+   "seat": "lower-89",
+   "page": "https://www.scstatehouse.gov/member.php?code=1128693047",
+   "page_name": "Joseph \"Joe\" Madge",
+   "page_ranges": {
+    "lower": [
+     [
+      2027,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "dc3172d7-10cd-44d7-8853-3af6ae272675": {
+   "full_name": "Annie E. McDaniel",
+   "seat": "lower-41",
+   "page": "https://www.scstatehouse.gov/member.php?code=1221590763",
+   "page_name": "Annie E. McDaniel",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "41",
+     "service_start": "2018-11-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "ae5e3801-17c7-4e4a-8ed8-1edbfeef0569": {
+   "full_name": "Dianne Mitchell",
+   "seat": "lower-21",
+   "page": "https://www.scstatehouse.gov/member.php?code=1344175976",
+   "page_name": "Dianne Mitchell",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      126,
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "21",
+     "service_start": "2026-01-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2025"
+   ],
+   "earliest_service": 2025
+  },
+  "55ef311d-6efd-40c9-8a32-d261624bf5a3": {
+   "full_name": "Steven Wayne Long",
+   "seat": "lower-37",
+   "page": "https://www.scstatehouse.gov/member.php?code=1120454411",
+   "page_name": "Steven Wayne Long",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "House of Representatives, 2017 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "37",
+     "service_start": "2016-11-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "1b4c7515-6071-4765-b10a-7501dc64aa2c": {
+   "full_name": "Donald G. \"Don\" Chapman",
+   "seat": "lower-8",
+   "page": "https://www.scstatehouse.gov/member.php?code=0347727231",
+   "page_name": "Donald G. \"Don\" Chapman",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      125,
+      126,
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "8",
+     "service_start": "2022-11-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "2d60bcbc-1551-439b-9808-3f683ce720e4": {
+   "full_name": "Kathy Landing",
+   "seat": "lower-80",
+   "page": "https://www.scstatehouse.gov/member.php?code=1066477145",
+   "page_name": "Kathy D. Landing",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      125,
+      126,
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "80",
+     "service_start": "2022-11-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "94306fd5-ad6d-40b6-bfbb-9d71efc9845c": {
+   "full_name": "Jeff Bradley",
+   "seat": "lower-123",
+   "page": "https://www.scstatehouse.gov/member.php?code=0171590889",
+   "page_name": "Jeff Bradley",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "House of Representatives, 2015 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "123",
+     "service_start": "2014-11-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "d5be69fc-1b26-4a39-bd4d-bf2e96de37f6": {
+   "full_name": "Lee Hewitt",
+   "seat": "lower-108",
+   "page": "https://www.scstatehouse.gov/member.php?code=0834658991",
+   "page_name": "Lee Hewitt",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "House of Representatives, 2017 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "108",
+     "service_start": "2016-11-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "98b47d1a-9510-4dbc-a653-f411248b172f": {
+   "full_name": "William G. \"Bill\" Herbkersman",
+   "seat": "lower-118",
+   "page": "https://www.scstatehouse.gov/member.php?code=0832954446",
+   "page_name": "William G. \"Bill\" Herbkersman",
+   "page_ranges": {
+    "lower": [
+     [
+      2003,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "House of Representatives, 2003 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "118",
+     "service_start": "2002-11-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2003
+  },
+  "9fb23100-4058-4452-b55c-c01fc08d4cc1": {
+   "full_name": "Phillip D. Lowe",
+   "seat": "lower-60",
+   "page": "https://www.scstatehouse.gov/member.php?code=1125568047",
+   "page_name": "Phillip D. Lowe",
+   "page_ranges": {
+    "lower": [
+     [
+      2007,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "House of Representatives, 2007 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "60",
+     "service_start": "2006-11-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2007
+  },
+  "ae8ce442-9649-4914-afe9-4355533a72fe": {
+   "full_name": "Hamilton R. Grant",
+   "seat": "lower-79",
+   "page": "https://www.scstatehouse.gov/member.php?code=0705681734",
+   "page_name": "Hamilton R. Grant",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      126,
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "79",
+     "service_start": "2024-11-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "b8380b5b-602c-45b0-91aa-7084aa9db31d": {
+   "full_name": "William H. Bailey",
+   "seat": "lower-104",
+   "page": "https://www.scstatehouse.gov/member.php?code=0088636353",
+   "page_name": "William H. Bailey",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "104",
+     "service_start": "2018-11-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "e05b7a6c-49d7-4030-917c-5449883587ba": {
+   "full_name": "Mike M. Neese",
+   "seat": "lower-44",
+   "page": "https://www.scstatehouse.gov/member.php?code=1403977105",
+   "page_name": "Mike M. Neese",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      125,
+      126,
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "44",
+     "service_start": "2022-11-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "b6df0ccc-bb11-4e10-8304-e4bcb6a185ff": {
+   "full_name": "Adam L. Duncan",
+   "seat": "lower-2",
+   "page": "https://www.scstatehouse.gov/member.php?code=0502272667",
+   "page_name": "Adam L. Duncan",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      126,
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "2",
+     "service_start": "2024-11-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "f933e7a7-00b1-40eb-af8f-549d0f84166b": {
+   "full_name": "Wm. Weston J. Newton",
+   "seat": "lower-120",
+   "page": "https://www.scstatehouse.gov/member.php?code=1418749830",
+   "page_name": "Wm. J. Newton",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "Beaufort County Council, 1999 - 2012, Chairman, 2003 - 2012",
+     "House of Representatives, 2013 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "120",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "ca9f32d0-baf9-4930-9b25-25522aa2a735": {
+   "full_name": "Sylleste H. Davis",
+   "seat": "lower-100",
+   "page": "https://www.scstatehouse.gov/member.php?code=0456249946",
+   "page_name": "Sylleste H. Davis",
+   "page_ranges": {
+    "lower": [
+     [
+      2016,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "House of Representatives, June 8, 2016 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "100",
+     "service_start": "2016-06-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2016
+  },
+  "807d4af9-8270-4139-9d4f-715aa2906036": {
+   "full_name": "Patrick B. Haddon",
+   "seat": "lower-19",
+   "page": "https://www.scstatehouse.gov/member.php?code=0733806731",
+   "page_name": "Patrick B. Haddon",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "Elected in Special Election Aug. 20, 2019 to fulfill the unexpired term of Dwight A. Loftis, resigned"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "19",
+     "service_start": "2020-01-15",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2019"
+   ],
+   "earliest_service": 2019
+  },
+  "c2cb23a8-554b-4f36-8773-65c41e90fbb0": {
+   "full_name": "April Cromer",
+   "seat": "lower-6",
+   "page": "https://www.scstatehouse.gov/member.php?code=0434090857",
+   "page_name": "April Cromer",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      125,
+      126,
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "6",
+     "service_start": "2022-11-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "4942d29e-e39a-45f9-ae0b-53c9b7144fcd": {
+   "full_name": "John Gregory \"Jay\" Kilmartin",
+   "seat": "lower-85",
+   "page": "https://www.scstatehouse.gov/member.php?code=0993323745",
+   "page_name": "John Gregory \"Jay\" Kilmartin",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      125,
+      126,
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "85",
+     "service_start": "2022-11-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "bab16ec4-346a-45ed-a7fb-63be00b6d772": {
+   "full_name": "Timothy A. \"Tim\" McGinnis",
+   "seat": "lower-56",
+   "page": "https://www.scstatehouse.gov/member.php?code=1256818031",
+   "page_name": "Timothy A. \"Tim\" McGinnis",
+   "page_ranges": {
+    "lower": [
+     [
+      2018,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "Horry County Public School's Citizens Advisory Board, 2017 - Present",
+     "House of Representatives, January 2, 2018 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "56",
+     "service_start": "2018-01-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2018
+  },
+  "0d92d6df-be01-4963-ac36-781b2c90c4a0": {
+   "full_name": "Heather Bauer",
+   "seat": "lower-75",
+   "page": "https://www.scstatehouse.gov/member.php?code=0125568167",
+   "page_name": "Heather Bauer",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      125,
+      126,
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "75",
+     "service_start": "2022-11-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "84d21998-9b90-441c-ac06-db3c189bc558": {
+   "full_name": "W. Scott Montgomery IV",
+   "seat": "lower-32",
+   "page": "https://www.scstatehouse.gov/member.php?code=1351704384",
+   "page_name": "W. Scott Montgomery IV",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      126,
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "32",
+     "service_start": "2024-11-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "448fb670-6f2d-42fc-9b9e-bb1ad2c97e87": {
+   "full_name": "Thomas Duval \"Val\" Guest, Jr.",
+   "seat": "lower-106",
+   "page": "https://www.scstatehouse.gov/member.php?code=0730113549",
+   "page_name": "Thomas Duval \"Val\" Guest, Jr.",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      125,
+      126,
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "106",
+     "service_start": "2022-11-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "772fbe5f-6b2c-4919-9b57-75c66beecf7c": {
+   "full_name": "Rosalyn D. Henderson-Myers, Ph.D.",
+   "seat": "lower-31",
+   "page": "https://www.scstatehouse.gov/member.php?code=0824999901",
+   "page_name": "Rosalyn D. Henderson-Myers Ph.D.",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "House of Representatives, Sept. 26, 2017 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "31",
+     "service_start": "2017-09-26",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "538f388c-dd4a-4764-bfc0-1af171cbdb55": {
+   "full_name": "Joseph M. \"Joe\" Bustos",
+   "seat": "lower-112",
+   "page": "https://www.scstatehouse.gov/member.php?code=0278409057",
+   "page_name": "Joseph M. \"Joe\" Bustos",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "112",
+     "service_start": "2020-11-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "11483511-6da8-4980-825d-9ecfa3da0074": {
+   "full_name": "Lonnie Hosey",
+   "seat": "lower-91",
+   "page": "https://www.scstatehouse.gov/member.php?code=0874999895",
+   "page_name": "Lonnie Hosey",
+   "page_ranges": {
+    "lower": [
+     [
+      1999,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "House of Representatives, June 1, 1999 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "91",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 1999
+  },
+  "c4552314-d8dd-4de1-bfc1-a1e601799115": {
+   "full_name": "Thomas E. \"Tommy\" Pope",
+   "seat": "lower-47",
+   "page": "https://www.scstatehouse.gov/member.php?code=1484090731",
+   "page_name": "Thomas E. \"Tommy\" Pope",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126
+     ]
+    },
+    "service": [
+     "House of Representatives, 2011 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "47",
+     "service_start": "2010-11-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  },
+  "71830da6-b1a2-495f-b976-86ac8ebdcc26": {
+   "full_name": "James E. Teeple",
+   "seat": "lower-116",
+   "page": "https://www.scstatehouse.gov/member.php?code=0811789675",
+   "page_name": "Clay Middleton",
+   "page_ranges": {
+    "lower": [
+     [
+      2027,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "805dd108-b51b-43ce-9ecf-b766b5348c5d": {
+   "full_name": "Chris Wooten",
+   "seat": "lower-69",
+   "page": "https://www.scstatehouse.gov/member.php?code=1978408854",
+   "page_name": "Chris Wooten",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "Elected in Special Election May 1, 2018 to fulfill unexpired term of Rick Quinn, resigned"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "69",
+     "service_start": "2018-05-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2017"
+   ],
+   "earliest_service": 2017
+  },
+  "bd747eab-2e4d-4249-94d7-b63d7026a6b0": {
+   "full_name": "J. Todd Rutherford",
+   "seat": "lower-74",
+   "page": "https://www.scstatehouse.gov/member.php?code=1614772534",
+   "page_name": "J. Todd Rutherford",
+   "page_ranges": {
+    "lower": [
+     [
+      1999,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126
+     ]
+    },
+    "service": [
+     "House of Representatives, 1999 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "74",
+     "service_start": "1998-12-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 1999
+  },
+  "faa9a73c-e06c-45ef-8961-3c407f6025e1": {
+   "full_name": "Bill Taylor",
+   "seat": "lower-86",
+   "page": "https://www.scstatehouse.gov/member.php?code=1443696560",
+   "page_name": "Tommy Paradise",
+   "page_ranges": {
+    "lower": [
+     [
+      2027,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "f406d8b4-8acb-4578-a3a5-a667abc21e05": {
+   "full_name": "William C. \"Chris\" Huff",
+   "seat": "lower-28",
+   "page": "https://www.scstatehouse.gov/member.php?code=0893181711",
+   "page_name": "William C. \"Chris\" Huff",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      126,
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "28",
+     "service_start": "2024-11-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "c212f227-131a-42cb-a002-0cf6a217c6a8": {
+   "full_name": "Jordan S. Pace",
+   "seat": "lower-117",
+   "page": "https://www.scstatehouse.gov/member.php?code=1433984204",
+   "page_name": "Jordan S. Pace",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      125,
+      126,
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "117",
+     "service_start": "2022-11-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "6d82fc53-6d3f-44c7-9cd2-6d7688e2256b": {
+   "full_name": "Heath Sessions",
+   "seat": "lower-46",
+   "page": "https://www.scstatehouse.gov/member.php?code=1649715712",
+   "page_name": "Heath Sessions",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      125,
+      126,
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "46",
+     "service_start": "2022-11-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "2a49749e-cace-490c-91d7-6733354da3fc": {
+   "full_name": "M. Brian Lawson",
+   "seat": "lower-30",
+   "page": "https://www.scstatehouse.gov/member.php?code=1067613508",
+   "page_name": "M. Brian Lawson",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      125,
+      126,
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "30",
+     "service_start": "2022-11-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "995c78dc-a4e3-42d9-9121-7b3e8fa77fe8": {
+   "full_name": "Bruce W. Bannister",
+   "seat": "lower-24",
+   "page": "https://www.scstatehouse.gov/member.php?code=0103409079",
+   "page_name": "Bruce W. Bannister",
+   "page_ranges": {
+    "lower": [
+     [
+      2005,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "House of Representatives, October 4, 2005 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "24",
+     "service_start": "2005-10-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2005
+  },
+  "acfa8a3e-3c42-49d4-a0cb-e4fbb332ae69": {
+   "full_name": "Travis A. Moore",
+   "seat": "lower-33",
+   "page": "https://www.scstatehouse.gov/member.php?code=1365908927",
+   "page_name": "Travis A. Moore",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "33",
+     "service_start": "2020-11-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "db324b15-8d33-4f13-9e4e-9a7d6a4a4613": {
+   "full_name": "Dennis C. Moss",
+   "seat": "lower-29",
+   "page": "https://www.scstatehouse.gov/member.php?code=1379545289",
+   "page_name": "Dennis C. Moss",
+   "page_ranges": {
+    "lower": [
+     [
+      2007,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "House of Representatives, 2007 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "29",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2007
+  },
+  "b93e2904-22c6-404c-b3d6-9070c06197bf": {
+   "full_name": "Justin T. Bamberg",
+   "seat": "lower-90",
+   "page": "https://www.scstatehouse.gov/member.php?code=0102840897",
+   "page_name": "Justin T. Bamberg",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "House of Representatives, 2015 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "90",
+     "service_start": "2014-11-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "2b08cfac-febe-4b5b-891f-61f4aa33e75c": {
+   "full_name": "J. David Weeks",
+   "seat": "lower-51",
+   "page": "https://www.scstatehouse.gov/member.php?code=1898863409",
+   "page_name": "J. David Weeks",
+   "page_ranges": {
+    "lower": [
+     [
+      2001,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "House of Representatives, 2001 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "51",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2001
+  },
+  "ea004ebc-1fe1-43bd-a1ae-2950a37bdbbd": {
+   "full_name": "Melissa Lackey Oremus",
+   "seat": "lower-84",
+   "page": "https://www.scstatehouse.gov/member.php?code=1432386192",
+   "page_name": "Melissa Lackey Oremus",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "Elected in Special Election, Oct. 1, 2019 to fulfill the unexpired term of Ronnie A. Young, deceased"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "84",
+     "service_start": "2019-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "1646f5cd-b151-494a-8a3b-dc862a31eb08": {
+   "full_name": "Cally R. \"Cal\" Forrest, Jr.",
+   "seat": "lower-39",
+   "page": "https://www.scstatehouse.gov/member.php?code=0608238564",
+   "page_name": "Cally R. \"Cal\" Forrest, Jr.",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "House of Representatives, 2017 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "39",
+     "service_start": "2016-11-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "9e65a60c-4016-44f5-a830-c8562f08a7ac": {
+   "full_name": "James Mikell \"Mike\" Burns",
+   "seat": "lower-17",
+   "page": "https://www.scstatehouse.gov/member.php?code=0257954515",
+   "page_name": "James Mikell \"Mike\" Burns",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "House of Representatives, March 12, 2013 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "17",
+     "service_start": "2013-03-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "20d9dc55-6065-43ec-9291-1aee110e1e7a": {
+   "full_name": "Cody T. Mitchell",
+   "seat": "lower-65",
+   "page": "https://www.scstatehouse.gov/member.php?code=1344033930",
+   "page_name": "Cody T. Mitchell",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      125,
+      126,
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "65",
+     "service_start": "2022-11-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "34ddcd29-275f-40e4-b248-6c61845ca24a": {
+   "full_name": "Thomas Lee Gilreath",
+   "seat": "lower-7",
+   "page": "https://www.scstatehouse.gov/member.php?code=0675852192",
+   "page_name": "Thomas Lee Gilreath",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      126,
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "7",
+     "service_start": "2024-11-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "a33d895f-c389-49e5-8eb7-7c374d258eab": {
+   "full_name": "John T. Lastinger, Jr.",
+   "seat": "lower-88",
+   "page": "https://www.scstatehouse.gov/member.php?code=1066761236",
+   "page_name": "John T. Lastinger, Jr.",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      126,
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "88",
+     "service_start": "2026-01-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2025"
+   ],
+   "earliest_service": 2025
+  },
+  "ddc35ab7-2f30-4a26-8fdd-92778435636f": {
+   "full_name": "Carl L. Anderson",
+   "seat": "lower-103",
+   "page": "https://www.scstatehouse.gov/member.php?code=0021590907",
+   "page_name": "Carl L. Anderson",
+   "page_ranges": {
+    "lower": [
+     [
+      2005,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "House of Representatives, 2005 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "103",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2005
+  },
+  "0d332476-eddf-4e77-9293-673a398629d5": {
+   "full_name": "Richard Blake Sanders",
+   "seat": "lower-9",
+   "page": "https://www.scstatehouse.gov/member.php?code=1624999805",
+   "page_name": "Richard Blake Sanders",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      126,
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "9",
+     "service_start": "2024-11-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "5b8a0353-929b-4fcd-8228-0b4eaf42d149": {
+   "full_name": "Robert Q. Williams",
+   "seat": "lower-62",
+   "page": "https://www.scstatehouse.gov/member.php?code=1942045222",
+   "page_name": "Robert Q. Williams",
+   "page_ranges": {
+    "lower": [
+     [
+      2007,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "House of Representatives, 2007 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "62",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2007
+  },
+  "8e9e041c-331f-40cd-ac7f-5afe80ca5066": {
+   "full_name": "T. Case Brittain, Jr.",
+   "seat": "lower-107",
+   "page": "https://www.scstatehouse.gov/member.php?code=0202272703",
+   "page_name": "T. Case Brittain, Jr.",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "107",
+     "service_start": "2020-11-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "c570b0e9-5c8b-4c44-aa97-afa5fd4126b5": {
+   "full_name": "Robert J. \"Rob\" Harris",
+   "seat": "lower-36",
+   "page": "https://www.scstatehouse.gov/member.php?code=0764772636",
+   "page_name": "Robert J. \"Rob\" Harris",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      125,
+      126,
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "36",
+     "service_start": "2022-11-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "896bfe46-0d7e-48ba-86c1-60f39bc9234d": {
+   "full_name": "Gilda Cobb-Hunter",
+   "seat": "lower-95",
+   "page": "https://www.scstatehouse.gov/member.php?code=0372727228",
+   "page_name": "Gilda Cobb-Hunter",
+   "page_ranges": {
+    "lower": [
+     [
+      1992,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "House of Representatives, January 28, 1992 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "95",
+     "service_start": "2022-11-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "66",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2022-11-14",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 1992
+  },
+  "cc45c293-1987-44dc-b660-47abade8a5b4": {
+   "full_name": "Brandon Newton",
+   "seat": "lower-45",
+   "page": "https://www.scstatehouse.gov/member.php?code=1418607785",
+   "page_name": "Brandon Newton",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "House of Representatives, 2017 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "45",
+     "service_start": "2016-11-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "7e726b81-f400-44bb-98e1-7a63a9248b3b": {
+   "full_name": "John R. McCravy III",
+   "seat": "lower-13",
+   "page": "https://www.scstatehouse.gov/member.php?code=1217045309",
+   "page_name": "John R. McCravy III",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "House of Representatives, 2017 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "13",
+     "service_start": "2016-11-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "a95bca6c-c444-4a7c-8cf8-9bb55af52e14": {
+   "full_name": "Thomas R. \"Randy\" Ligon",
+   "seat": "lower-43",
+   "page": "https://www.scstatehouse.gov/member.php?code=1087499870",
+   "page_name": "Thomas R. \"Randy\" Ligon",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "43",
+     "service_start": "2018-11-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "55fa23b3-d0fd-4fd7-b9da-6272b6cb62a3": {
+   "full_name": "Daniel Gibson",
+   "seat": "lower-12",
+   "page": "https://www.scstatehouse.gov/member.php?code=0244034062",
+   "page_name": "Jumelle T Brooks",
+   "page_ranges": {
+    "lower": [
+     [
+      2027,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "061942d6-9e19-4e92-a642-dce008b3d3b8": {
+   "full_name": "Keishan M. Scott",
+   "seat": "lower-50",
+   "page": "https://www.scstatehouse.gov/member.php?code=1645738439",
+   "page_name": "Keishan M. Scott",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      126,
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "50",
+     "service_start": "2025-06-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "381865b2-0b41-4456-a45b-bc649898b338": {
+   "full_name": "Paul B. Wickensimer",
+   "seat": "lower-22",
+   "page": "https://www.scstatehouse.gov/member.php?code=1914630453",
+   "page_name": "Paul B. Wickensimer",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      126,
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "22",
+     "service_start": "2024-11-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "7e803da0-9570-4d7d-bb5b-21de6ebbe8df": {
+   "full_name": "Marvin \"Mark\" Smith",
+   "seat": "lower-99",
+   "page": "https://www.scstatehouse.gov/member.php?code=0230113609",
+   "page_name": "Jarrod K. Brooks",
+   "page_ranges": {
+    "lower": [
+     [
+      2027,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "4ece3bc1-8352-49a3-9a91-0199d0b57289": {
+   "full_name": "Jerry N. Govan, Jr.",
+   "seat": "lower-93",
+   "page": "https://www.scstatehouse.gov/member.php?code=0702272643",
+   "page_name": "Jerry N. Govan, Jr.",
+   "page_ranges": {
+    "lower": [
+     [
+      1993,
+      2022
+     ],
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "House of Representatives, 1993 - 2022"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "93",
+     "service_start": "2024-11-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "95",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2022-11-14",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 1993
+  },
+  "f6f96623-dba1-482c-9d1f-4c623b09f33a": {
+   "full_name": "Richard L. \"Richie\" Yow",
+   "seat": "lower-53",
+   "page": "https://www.scstatehouse.gov/member.php?code=1998863577",
+   "page_name": "Richard L. \"Richie\" Yow",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "House of Representatives, 2015 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "53",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "ea8dd677-e991-4d35-9fc9-f309b77c9159": {
+   "full_name": "John Richard C. King",
+   "seat": "lower-49",
+   "page": "https://www.scstatehouse.gov/member.php?code=1002272607",
+   "page_name": "John C. King",
+   "page_ranges": {
+    "lower": [
+     [
+      2009,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "Chester City Council, 1999",
+     "Chester County Council, 2000 - 2006",
+     "House of Representatives, 2009 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "49",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2009
+  },
+  "66db47fb-d7bd-4fdf-88d7-f6c97da3f5af": {
+   "full_name": "Wendell K. Jones",
+   "seat": "lower-25",
+   "page": "https://www.scstatehouse.gov/member.php?code=0953408977",
+   "page_name": "Wendell K. Jones",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      125,
+      126,
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "25",
+     "service_start": "2022-11-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "f9382b7f-1725-4271-a613-c999299b27d4": {
+   "full_name": "Beth E. Bernstein",
+   "seat": "lower-78",
+   "page": "https://www.scstatehouse.gov/member.php?code=0141477256",
+   "page_name": "Beth E. Bernstein",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "House of Representatives, 2013 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "78",
+     "service_start": "2012-11-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "b9ddf44a-0dbd-4672-8684-cd3f67e7d2e9": {
+   "full_name": "Courtney S. Waters",
+   "seat": "lower-113",
+   "page": "https://www.scstatehouse.gov/member.php?code=1896590682",
+   "page_name": "Courtney S. Waters",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      126,
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "113",
+     "service_start": "2025-04-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "381f33f9-cfe6-469e-a7cb-c87f076dfce6": {
+   "full_name": "Craig A. Gagnon",
+   "seat": "lower-11",
+   "page": "https://www.scstatehouse.gov/member.php?code=0632954470",
+   "page_name": "Craig A. Gagnon",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "House of Representatives, 2013 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "11",
+     "service_start": "2012-11-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "b79701a8-542e-4090-b752-d2e79fb92cd4": {
+   "full_name": "William M. \"Bill\" Chumley",
+   "seat": "lower-35",
+   "page": "https://www.scstatehouse.gov/member.php?code=0351704504",
+   "page_name": "William M. \"Bill\" Chumley",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "lower": [
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "House of Representatives, 2011 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "35",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  },
+  "24cb1132-a76c-4c90-904e-9e4565df8104": {
+   "full_name": "Jason Elliott",
+   "seat": "upper-6",
+   "page": "https://www.scstatehouse.gov/member.php?code=0529545391",
+   "page_name": "Jason Elliott",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2017,
+      2024
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "upper": [
+      126,
+      127
+     ],
+     "lower": [
+      122,
+      123,
+      124,
+      125
+     ]
+    },
+    "service": [
+     "House of Representatives, 2017 - 2024"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "6",
+     "service_start": "2024-11-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "22",
+     "service_start": "2016-11-14",
+     "start_precision": "day",
+     "service_end": "2024-11-10",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "35a1cb9d-22b9-4024-a804-b870d8caa994": {
+   "full_name": "Allen Blackmon",
+   "seat": "upper-27",
+   "page": "https://www.scstatehouse.gov/member.php?code=0143749983",
+   "page_name": "Allen Blackmon",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "upper": [
+      126,
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "27",
+     "service_start": "2024-11-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "d44571e6-4925-432c-8e95-92cf11ad1de8": {
+   "full_name": "Michael W. Gambrell",
+   "seat": "upper-4",
+   "page": "https://www.scstatehouse.gov/member.php?code=0635227197",
+   "page_name": "Michael W. Gambrell",
+   "page_ranges": {
+    "upper": [
+     [
+      2016,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2007,
+      2016
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "upper": [
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ],
+     "lower": [
+      117,
+      118,
+      119,
+      120,
+      121
+     ]
+    },
+    "service": [
+     "House of Representatives, 2007 - May 24, 2016",
+     "Senate, May 24, 2016 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "4",
+     "service_start": "2016-05-24",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2007"
+   ],
+   "earliest_service": 2007
+  },
+  "59e8ad1f-d1f1-4287-8132-379233189488": {
+   "full_name": "A. Shane Massey",
+   "seat": "upper-25",
+   "page": "https://www.scstatehouse.gov/member.php?code=1185227131",
+   "page_name": "A. Shane Massey",
+   "page_ranges": {
+    "upper": [
+     [
+      2007,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "upper": [
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126
+     ]
+    },
+    "service": [
+     "Senate, November 6, 2007 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "25",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2007
+  },
+  "5ebdf748-e14d-47c1-9b88-f22fa0ecd6c4": {
+   "full_name": "Josh Kimbrell",
+   "seat": "upper-11",
+   "page": "https://www.scstatehouse.gov/member.php?code=0993465790",
+   "page_name": "Josh Kimbrell",
+   "page_ranges": {
+    "upper": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "upper": [
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "11",
+     "service_start": "2020-11-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "da3991e4-5ae6-4792-8c14-4e5679a1bf92": {
+   "full_name": "Tom Young, Jr.",
+   "seat": "upper-24",
+   "page": "https://www.scstatehouse.gov/member.php?code=1996590730",
+   "page_name": "Tom R. Young, Jr.",
+   "page_ranges": {
+    "upper": [
+     [
+      2013,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2009,
+      2012
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "upper": [
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ],
+     "lower": [
+      118,
+      119
+     ]
+    },
+    "service": [
+     "House of Representatives, 2009 - 2012",
+     "Senate, 2013 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "24",
+     "service_start": "2012-11-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2009"
+   ],
+   "earliest_service": 2009
+  },
+  "8d7080bb-c405-4285-b04d-e7a94a63440a": {
+   "full_name": "Billy Garrett",
+   "seat": "upper-10",
+   "page": "https://www.scstatehouse.gov/member.php?code=0638636287",
+   "page_name": "Billy Garrett",
+   "page_ranges": {
+    "upper": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "upper": [
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "10",
+     "service_start": "2020-11-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "4c07dfea-0219-410e-a1f8-baf079c012d4": {
+   "full_name": "Wes Climer",
+   "seat": "upper-15",
+   "page": "https://www.scstatehouse.gov/member.php?code=0230113610",
+   "page_name": "James Burns",
+   "page_ranges": {
+    "upper": [
+     [
+      2027,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "upper": [
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "4b92412d-e472-4a41-a4d9-085ff1a6b22e": {
+   "full_name": "George E. \"Chip\" Campsen III",
+   "seat": "upper-43",
+   "page": "https://www.scstatehouse.gov/member.php?code=0302272691",
+   "page_name": "George E. \"Chip\" Campsen III",
+   "page_ranges": {
+    "upper": [
+     [
+      2005,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      1997,
+      2002
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "upper": [
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ],
+     "lower": [
+      112,
+      113,
+      114
+     ]
+    },
+    "service": [
+     "House of Representatives, 1997 - 2002",
+     "Senate, 2005 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "43",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [
+    "lower from 1997"
+   ],
+   "earliest_service": 1997
+  },
+  "f1dfe9df-aa28-4533-b964-be09be0bc581": {
+   "full_name": "Richard J. Cash",
+   "seat": "upper-3",
+   "page": "https://www.scstatehouse.gov/member.php?code=0328409052",
+   "page_name": "Richard J. Cash",
+   "page_ranges": {
+    "upper": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "upper": [
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "Elected in Special Election, May 30, 2017 to fulfill the unexpired term of Kevin L. Bryant, assumed Office of Lt. Governor"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "3",
+     "service_start": "2017-06-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "954d9212-5c81-450e-8e37-1551f26f8fd7": {
+   "full_name": "Luke A. Rankin",
+   "seat": "upper-33",
+   "page": "https://www.scstatehouse.gov/member.php?code=1511363455",
+   "page_name": "Luke A. Rankin",
+   "page_ranges": {
+    "upper": [
+     [
+      1993,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "upper": [
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "Senate, 1993 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "33",
+     "service_start": "1992-11-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 1993
+  },
+  "1b4513ef-bf9a-4d0d-974e-fe227be4c6c0": {
+   "full_name": "Sean M. Bennett",
+   "seat": "upper-38",
+   "page": "https://www.scstatehouse.gov/member.php?code=0141193165",
+   "page_name": "Sean M. Bennett",
+   "page_ranges": {
+    "upper": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "upper": [
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "Senate 2013 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "38",
+     "service_start": "2012-11-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "df189eb9-02e7-4230-ae9a-8e2c17b2c26d": {
+   "full_name": "Mike Reichenbach",
+   "seat": "upper-31",
+   "page": "https://www.scstatehouse.gov/member.php?code=1528408908",
+   "page_name": "Mike Reichenbach",
+   "page_ranges": {
+    "upper": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "upper": [
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "Elected in Special Election, March 29, 2022, to fulfill the unexpired term of Hugh K. Leatherman, Sr., deceased."
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "31",
+     "service_start": "2022-04-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "upper from 2021"
+   ],
+   "earliest_service": 2021
+  },
+  "9c00f954-b79c-4324-9ef4-3a50b2aae213": {
+   "full_name": "Brad Hutto",
+   "seat": "upper-40",
+   "page": "https://www.scstatehouse.gov/member.php?code=0912499891",
+   "page_name": "Brad Hutto",
+   "page_ranges": {
+    "upper": [
+     [
+      1996,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "upper": [
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126
+     ]
+    },
+    "service": [
+     "Senate, April 30, 1996 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "40",
+     "service_start": "1996-04-30",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 1996
+  },
+  "5ce564de-e0db-4c59-ba47-44641b081044": {
+   "full_name": "Russell L. Ott",
+   "seat": "upper-26",
+   "page": "https://www.scstatehouse.gov/member.php?code=1433096420",
+   "page_name": "Russell L. Ott",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2013,
+      2024
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "upper": [
+      126,
+      127
+     ],
+     "lower": [
+      120,
+      121,
+      122,
+      123,
+      124,
+      125
+     ]
+    },
+    "service": [
+     "House of Representatives, October 29, 2013 - 2024"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "26",
+     "service_start": "2024-11-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "93",
+     "service_start": "2013-10-29",
+     "start_precision": "day",
+     "service_end": "2024-11-10",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "015b7c9e-9bc5-40d9-92ed-21d10725bbb3": {
+   "full_name": "Overture Walker",
+   "seat": "upper-22",
+   "page": "https://www.scstatehouse.gov/member.php?code=1889772501",
+   "page_name": "Overture Walker",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "upper": [
+      126,
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "22",
+     "service_start": "2024-11-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "17a63642-5855-489f-8bd6-caae4a7ebbea": {
+   "full_name": "JD Chaplin",
+   "seat": "upper-29",
+   "page": "https://www.scstatehouse.gov/member.php?code=0346590868",
+   "page_name": "JD Chaplin",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "upper": [
+      126,
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "29",
+     "service_start": "2024-11-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "6d10b3d2-940f-45ef-af02-07252a3ce185": {
+   "full_name": "Thomas D. \"Tom\" Corbin",
+   "seat": "upper-5",
+   "page": "https://www.scstatehouse.gov/member.php?code=0402272679",
+   "page_name": "Thomas D. \"Tom\" Corbin",
+   "page_ranges": {
+    "upper": [
+     [
+      2013,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2011,
+      2012
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "upper": [
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ],
+     "lower": [
+      119
+     ]
+    },
+    "service": [
+     "House of Representatives, 2011-2012",
+     "Senate, 2013 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "5",
+     "service_start": "2012-11-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "5",
+     "service_start": "2010-11-08",
+     "start_precision": "day",
+     "service_end": "2012-11-11",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [
+    "lower from 2011"
+   ],
+   "earliest_service": 2011
+  },
+  "2cc3735b-b144-440a-9cb0-17797ee05e00": {
+   "full_name": "Everett Stubbs",
+   "seat": "upper-17",
+   "page": "https://www.scstatehouse.gov/member.php?code=1780681605",
+   "page_name": "Everett Stubbs",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "upper": [
+      126,
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "17",
+     "service_start": "2024-11-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "d1e8cb4c-78be-425b-b11d-b9dab6e8225d": {
+   "full_name": "Ross Turner",
+   "seat": "upper-8",
+   "page": "https://www.scstatehouse.gov/member.php?code=1847727051",
+   "page_name": "Ross Turner",
+   "page_ranges": {
+    "upper": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "upper": [
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "Senate, 2013 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "8",
+     "service_start": "2012-11-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "2368c66a-d4d7-40b0-9857-5ec7223fbb88": {
+   "full_name": "Stephen L. Goldfinch",
+   "seat": "upper-34",
+   "page": "https://www.scstatehouse.gov/member.php?code=0682386282",
+   "page_name": "Stephen L. Goldfinch",
+   "page_ranges": {
+    "upper": [
+     [
+      2017,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2013,
+      2016
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "upper": [
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ],
+     "lower": [
+      120,
+      121
+     ]
+    },
+    "service": [
+     "House of Representatives, 2013 - 2016"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "34",
+     "service_start": "2016-11-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2013"
+   ],
+   "earliest_service": 2013
+  },
+  "5bce0637-5cac-4623-ac38-acd152261621": {
+   "full_name": "Kent M. Williams",
+   "seat": "upper-30",
+   "page": "https://www.scstatehouse.gov/member.php?code=1938636131",
+   "page_name": "Kent M. Williams",
+   "page_ranges": {
+    "upper": [
+     [
+      2005,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "upper": [
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "Senate, 2005 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "30",
+     "service_start": "2004-11-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2005
+  },
+  "5595cf84-1d51-4126-8c3a-acfdfd5730e9": {
+   "full_name": "Jeff Zell",
+   "seat": "upper-36",
+   "page": "https://www.scstatehouse.gov/member.php?code=1999431789",
+   "page_name": "Jeff Zell",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "upper": [
+      126,
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "36",
+     "service_start": "2024-11-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "56bd35c2-e142-4bbf-b376-70a0222acba5": {
+   "full_name": "Ronnie W. Cromer",
+   "seat": "upper-18",
+   "page": "https://www.scstatehouse.gov/member.php?code=0438636311",
+   "page_name": "Ronnie W. Cromer",
+   "page_ranges": {
+    "upper": [
+     [
+      2003,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "upper": [
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "Prosperity Town Council, 1973 - 1980",
+     "Senate, April 15, 2003 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "18",
+     "service_start": "2003-04-15",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2003
+  },
+  "d587a64f-3b40-421c-9963-9c934f961443": {
+   "full_name": "Rex F. Rice",
+   "seat": "upper-2",
+   "page": "https://www.scstatehouse.gov/member.php?code=1547727087",
+   "page_name": "Rex F. Rice",
+   "page_ranges": {
+    "upper": [
+     [
+      2017,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      1995,
+      2010
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "upper": [
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ],
+     "lower": [
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118
+     ]
+    },
+    "service": [
+     "House of Representatives, 1995 - 2010"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "2",
+     "service_start": "2016-11-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 1995"
+   ],
+   "earliest_service": 1995
+  },
+  "7211e547-bf02-4c10-b1e4-e6d9382d2419": {
+   "full_name": "Karl B. Allen",
+   "seat": "upper-7",
+   "page": "https://www.scstatehouse.gov/member.php?code=0015340908",
+   "page_name": "Karl B. Allen",
+   "page_ranges": {
+    "upper": [
+     [
+      2013,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2001,
+      2012
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "upper": [
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ],
+     "lower": [
+      114,
+      115,
+      116,
+      117,
+      118,
+      119
+     ]
+    },
+    "service": [
+     "House of Representatives, 2001 - 2012",
+     "Senate 2013 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "7",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [
+    "lower from 2001"
+   ],
+   "earliest_service": 2001
+  },
+  "3ec52251-b87c-4264-b1f7-e4d348e2756a": {
+   "full_name": "Daniel B. \"Danny\" Verdin III",
+   "seat": "upper-9",
+   "page": "https://www.scstatehouse.gov/member.php?code=1874999775",
+   "page_name": "Daniel B. \"Danny\" Verdin III",
+   "page_ranges": {
+    "upper": [
+     [
+      2001,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "upper": [
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "Senate, 2001 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "9",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2001
+  },
+  "6735162c-0e40-41c8-8a6a-a1c330f5f646": {
+   "full_name": "Ed Sutton",
+   "seat": "upper-20",
+   "page": "https://www.scstatehouse.gov/member.php?code=1782954332",
+   "page_name": "Ed Sutton",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "upper": [
+      126,
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "20",
+     "service_start": "2024-11-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "1b78e67d-6d5c-4347-9f11-01c3d78d79d8": {
+   "full_name": "Matthew W. \"Matt\" Leber",
+   "seat": "upper-41",
+   "page": "https://www.scstatehouse.gov/member.php?code=1074431690",
+   "page_name": "Matthew W. \"Matt\" Leber",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2023,
+      2024
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "upper": [
+      126,
+      127
+     ],
+     "lower": [
+      125
+     ]
+    },
+    "service": [
+     "House of Representatives, 2023 - 2024"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "41",
+     "service_start": "2024-11-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "116",
+     "service_start": "2022-11-14",
+     "start_precision": "day",
+     "service_end": "2024-11-10",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "c881e2aa-4a03-46f9-b769-24aab81fad65": {
+   "full_name": "Tom Davis",
+   "seat": "upper-46",
+   "page": "https://www.scstatehouse.gov/member.php?code=0456818127",
+   "page_name": "Tom C. \"Tom\" Davis",
+   "page_ranges": {
+    "upper": [
+     [
+      2009,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "upper": [
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "Senate, 2009 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "46",
+     "service_start": "2009-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2009
+  },
+  "0cd44d98-8ccd-4f4f-93d6-e993ff6ba720": {
+   "full_name": "Shane R. Martin",
+   "seat": "upper-13",
+   "page": "https://www.scstatehouse.gov/member.php?code=1179545313",
+   "page_name": "Shane R. Martin",
+   "page_ranges": {
+    "upper": [
+     [
+      2009,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "upper": [
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "Board of Trustees, Spartanburg County School District Six, 2005",
+     "Senate, 2009 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "13",
+     "service_start": "2008-11-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2009
+  },
+  "d29a15a3-d8b1-4aae-9485-38eef5b4e0a1": {
+   "full_name": "Margie Bright Matthews",
+   "seat": "upper-45",
+   "page": "https://www.scstatehouse.gov/member.php?code=0194318159",
+   "page_name": "Margie Bright Matthews",
+   "page_ranges": {
+    "upper": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "upper": [
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "Elected in Special Election October 20, 2015 to fulfill the unexpired term of Clementa C. Pinckney, deceased"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "45",
+     "service_start": "2015-10-27",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "d33b8da6-60b3-480a-964f-1d3315fac434": {
+   "full_name": "Brian Adams",
+   "seat": "upper-44",
+   "page": "https://www.scstatehouse.gov/member.php?code=0002272727",
+   "page_name": "Brian Adams",
+   "page_ranges": {
+    "upper": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "upper": [
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "44",
+     "service_start": "2020-11-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "be4fa70c-3094-4720-a275-6fedb146d049": {
+   "full_name": "Lee Bright",
+   "seat": "upper-12",
+   "page": "https://www.scstatehouse.gov/member.php?code=0193181795",
+   "page_name": "Lee Bright",
+   "page_ranges": {
+    "upper": [
+     [
+      2009,
+      2016
+     ],
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "upper": [
+      118,
+      119,
+      120,
+      121,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "District Six School Board, 1999 - 2003",
+     "Senate, 2009 - 2016"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "12",
+     "service_start": "2026-01-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "12",
+     "service_start": "2011-01-01",
+     "start_precision": "day",
+     "service_end": "2016-12-31",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "upper from 2009"
+   ],
+   "earliest_service": 2009
+  },
+  "6da277b4-ff35-4147-8f46-cadbc595ea45": {
+   "full_name": "Thomas C. Alexander",
+   "seat": "upper-1",
+   "page": "https://www.scstatehouse.gov/member.php?code=0013636362",
+   "page_name": "Thomas C. Alexander",
+   "page_ranges": {
+    "upper": [
+     [
+      1994,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      1987,
+      1994
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "upper": [
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126
+     ],
+     "lower": [
+      107,
+      108,
+      109,
+      110
+     ]
+    },
+    "service": [
+     "Walhalla City Council, 1982 - 1985, Mayor Pro Tempore",
+     "House of Representatives, 1987 - 1994",
+     "Senate, October 11, 1994 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "1",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [
+    "lower from 1987"
+   ],
+   "earliest_service": 1987
+  },
+  "d246fc16-b401-44f8-a21b-76458cd71580": {
+   "full_name": "Ronnie A. Sabb",
+   "seat": "upper-32",
+   "page": "https://www.scstatehouse.gov/member.php?code=1617045261",
+   "page_name": "Ronnie A. Sabb",
+   "page_ranges": {
+    "upper": [
+     [
+      2015,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2011,
+      2014
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "upper": [
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ],
+     "lower": [
+      119,
+      120
+     ]
+    },
+    "service": [
+     "House of Representatives, 2011 - 2014"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "32",
+     "service_start": "2014-11-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "32",
+     "service_start": "2010-11-08",
+     "start_precision": "day",
+     "service_end": "2014-11-09",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [
+    "lower from 2011"
+   ],
+   "earliest_service": 2011
+  },
+  "d2b10a07-4f58-47b2-b8bb-4f31c94a99ed": {
+   "full_name": "Tameika Isaac Devine",
+   "seat": "upper-19",
+   "page": "https://www.scstatehouse.gov/member.php?code=0477840852",
+   "page_name": "Tameika Isaac Devine",
+   "page_ranges": {
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "upper": [
+      125,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "Elected in Special Election Jan. 2, 2024, to fulfill the unexpired term of John L. Scott, Jr., deceased"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "19",
+     "service_start": "2024-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "upper from 2023"
+   ],
+   "earliest_service": 2023
+  },
+  "308cba89-7a88-43a3-b0cf-3e57edec254a": {
+   "full_name": "Greg Hembree",
+   "seat": "upper-28",
+   "page": "https://www.scstatehouse.gov/member.php?code=0819318084",
+   "page_name": "Greg Hembree",
+   "page_ranges": {
+    "upper": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "upper": [
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "Senate, 2013 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "28",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "735c3fda-cf6f-4487-8bf2-c8cf91c58160": {
+   "full_name": "Tom Fernandez",
+   "seat": "upper-39",
+   "page": "https://www.scstatehouse.gov/member.php?code=0574999931",
+   "page_name": "Tom Fernandez",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "upper": [
+      126,
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "39",
+     "service_start": "2024-11-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "a4a6857a-c952-48f7-91bc-85c108dead56": {
+   "full_name": "Harvey S. Peeler, Jr.",
+   "seat": "upper-14",
+   "page": "https://www.scstatehouse.gov/member.php?code=1454545280",
+   "page_name": "Harvey S. Peeler, Jr.",
+   "page_ranges": {
+    "upper": [
+     [
+      1981,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "upper": [
+      104,
+      105,
+      106,
+      107,
+      108,
+      109,
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "Cherokee County Council, 1977 - 1980",
+     "Senate, 1981 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "14",
+     "service_start": "1980-11-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 1981
+  },
+  "dda3dce4-f827-4f69-ba0b-c60cc71864d6": {
+   "full_name": "Carlisle Kennedy",
+   "seat": "upper-23",
+   "page": "https://www.scstatehouse.gov/member.php?code=0984090791",
+   "page_name": "Carlisle Kennedy",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "upper": [
+      126,
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "23",
+     "service_start": "2024-11-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "9f2780f0-597d-4eda-ab82-0b49f4e96829": {
+   "full_name": "Darrell Jackson",
+   "seat": "upper-21",
+   "page": "https://www.scstatehouse.gov/member.php?code=0920454435",
+   "page_name": "Darrell Jackson",
+   "page_ranges": {
+    "upper": [
+     [
+      1993,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "upper": [
+      110,
+      111,
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "Richland County School Board, District One, 1990 - 1992",
+     "Senate, 1993 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "21",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 1993
+  },
+  "40db0551-43ab-406c-ac4c-8a87dd08bdfc": {
+   "full_name": "Jeffrey R. Graham",
+   "seat": "upper-35",
+   "page": "https://www.scstatehouse.gov/member.php?code=0703124916",
+   "page_name": "Jeffrey R. Graham",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "upper": [
+      126,
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "35",
+     "service_start": "2024-11-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "11854628-5f72-4f3f-b6ae-c959ce6a5061": {
+   "full_name": "Michael Johnson",
+   "seat": "upper-16",
+   "page": "https://www.scstatehouse.gov/member.php?code=0949431704",
+   "page_name": "Michael Johnson",
+   "page_ranges": {
+    "upper": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "upper": [
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "16",
+     "service_start": "2020-11-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "a5c02924-84fc-40b5-88db-d6f2a13e9aac": {
+   "full_name": "Lawrence K. \"Larry\" Grooms",
+   "seat": "upper-37",
+   "page": "https://www.scstatehouse.gov/member.php?code=0729545367",
+   "page_name": "Lawrence K. \"Larry\" Grooms",
+   "page_ranges": {
+    "upper": [
+     [
+      1997,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "upper": [
+      112,
+      113,
+      114,
+      115,
+      116,
+      117,
+      118,
+      119,
+      120,
+      121,
+      122,
+      123,
+      124,
+      125,
+      126,
+      127
+     ]
+    },
+    "service": [
+     "Senate, November 4, 1997 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "37",
+     "service_start": "1997-11-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 1997
+  },
+  "60aaaf10-d41e-4c05-8cf0-3aab818d8929": {
+   "full_name": "Deon T. Tedder",
+   "seat": "upper-42",
+   "page": "https://www.scstatehouse.gov/member.php?code=1811931601",
+   "page_name": "Deon T. Tedder",
+   "page_ranges": {
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2021,
+      2024
+     ]
+    ]
+   },
+   "page_raw": {
+    "sessions": {
+     "upper": [
+      125,
+      126,
+      127
+     ],
+     "lower": [
+      124,
+      125
+     ]
+    },
+    "service": [
+     "House of Representatives, 2021 - 2023",
+     "Senate, 2023 - Present"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "42",
+     "service_start": "2024-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "109",
+     "service_start": "2020-11-09",
+     "start_precision": "day",
+     "service_end": "2024-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "upper from 2023"
+   ],
+   "earliest_service": 2021
+  }
+ }
+}
