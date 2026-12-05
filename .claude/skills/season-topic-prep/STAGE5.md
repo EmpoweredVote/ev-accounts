@@ -123,6 +123,15 @@ name: `yea` → yea, `nay` → nay, `present` → abstain, `not_voting` → no f
 is a disagreement. A census vote the table cannot match (a 2013 Senate amendment, two roll calls that fit) keeps its
 hand list and is listed as "not matched". The table read takes about 5 minutes for the federal roster.
 
+**`--table-states wa` (with `--from-table`; state votes held in the table).** The same path for the named states:
+a census roll call on a `WA-` bill pairs with one table roll call of that state (same bill, date, totals within one;
+`ESHB 1426` pairs with `HB 1426`), and the cross-check is the same. Name only the states you are running: each one
+reads its sessions by `session_id` (WA: 5 sessions, ~36k member votes, ~75 MB of disk, ~6 s). Expect a "hand only"
+list, not a disagreement, for votes the table does not hold: former legislators now in other offices (Open States
+sessions load sitting members only, ADR 0010), members whose Open States vote has no person id, and sitting members
+with no LegiScan link in a LegiScan session. Those keep their hand finding. WA gun-policy, 2026-12-05: 117 roll calls
+paired, 0 not matched, 0 disagree, 32 findings added, 371 hand only (14 people, all of those three kinds).
+
 ### 3. Search, one unit at a time
 
 Order: **federal** as one batch; then **states one at a time**, the first two or three chosen to differ on the topic

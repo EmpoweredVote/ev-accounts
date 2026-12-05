@@ -276,3 +276,76 @@ describe('parseGatesTsv', () => {
     expect(parseGatesTsv(text)).toEqual([{ instrument_id: 'US-HR-22-2025', vote_date: '2025-04-10', body: 'US House', motion: 'final passage (On Passage)', gate: '' }]);
   });
 });
+
+describe('prefillFindings with the state votes table', () => {
+  const ID = 'WA-ESHB-1426-2021';
+  const WA = new Set(['WA']);
+  const waRoster: RosterRow[] = ['pid-a', 'pid-b', 'pid-unmatched-by-name'].map((politician_id) => ({
+    politician_id, full_name: politician_id, office_id: `o-${politician_id}`, level: 'state', state: 'WA', scope: 'sitting', leaving: 'no', race_ids: [],
+  }));
+  const wa = (members: Instrument['votes'][number]['members'], id = ID): Instrument => ({
+    id, scope: 'state:wa', title: 'Teachers, continuing education', urls: [`https://app.leg.wa.gov/${id}`], version: 'enrolled', single_subject: [],
+    votes: [{ date: '2021-03-01', body: 'WA House', motion: '3rd Reading & Final Passage', kind: 'roll-call', yes: 74, no: 24, members }],
+    provenance: { fetched_by: 'collector', fetched_at: '2026-10-20T00:00:00Z', method: 'webfetch' },
+  });
+  const inst = wa([
+    { name: 'Aye', politician_id: 'pid-a', vote: 'yea' },
+    { name: 'Bee', politician_id: 'pid-b', vote: 'nay' },
+    { name: 'Unplaced', vote: 'yea' },
+  ]);
+  const gates: GateRow[] = [{ instrument_id: ID, vote_date: '2021-03-01', body: 'WA House', motion: '3rd Reading & Final Passage', gate: '' }];
+  const subjects = { [ID]: ['teacher training'] };
+  const roll = (external_vote_id: string, positions: Record<string, string>, over: Partial<TableRollCall> = {}): TableRollCall => ({
+    external_vote_id, bill_number: 'HB 1426', congress: 'openstates:2021-2022', date: '2021-03-01', question: '3rd Reading & Final Passage',
+    rc: null, yes: 74, no: 24, positions: new Map(Object.entries(positions)), jurisdiction: 'washington', ...over,
+  });
+  const rollA = roll('ocd-vote/aaa', { 'pid-a': 'yea', 'pid-b': 'nay', 'pid-unmatched-by-name': 'yea', 'pid-left-office': 'yea' });
+
+  it('pairs a WA- census roll call with one table roll call and takes positions by politician id', () => {
+    const r = prefillFindings([inst], gates, waRoster, 'gun-policy', subjects, [rollA], WA);
+    expect(r.findings.find((p) => p.politician_id === 'pid-unmatched-by-name')?.findings[0].act).toBe('yea');
+    expect(r.findings.find((p) => p.politician_id === 'pid-a')?.findings[0].note).toMatch(/legislative_votes \(ocd-vote\/aaa\)/);
+    expect(r.crosscheck).toMatchObject({ matched: 1, tableOnly: 1, disagree: [], handOnly: [], unmatchedRollCalls: [] });
+    expect(r.unmatched).toEqual([expect.objectContaining({ name: 'Unplaced' })]);
+  });
+  it('pairs the LegiScan spelling of the bill too', () => {
+    const r = prefillFindings([inst], gates, waRoster, 'gun-policy', subjects, [roll('legiscan-1', { 'pid-a': 'yea' }, { bill_number: 'HB1426', congress: '2037' })], WA);
+    expect(r.crosscheck.matched).toBe(1);
+  });
+  it('reports a hand-list vote the table contradicts', () => {
+    const r = prefillFindings([inst], gates, waRoster, 'gun-policy', subjects, [roll('ocd-vote/aaa', { 'pid-a': 'nay', 'pid-b': 'nay' })], WA);
+    expect(r.crosscheck.disagree).toEqual([expect.objectContaining({ politician_id: 'pid-a', hand: 'yea', table: 'nay' })]);
+  });
+  it('keeps the hand finding of a roster member the table does not hold, and lists it', () => {
+    const r = prefillFindings([inst], gates, waRoster, 'gun-policy', subjects, [roll('ocd-vote/aaa', { 'pid-a': 'yea' })], WA);
+    expect(r.findings.find((p) => p.politician_id === 'pid-b')?.findings[0].act).toBe('nay');
+    expect(r.crosscheck.handOnly).toEqual([expect.objectContaining({ politician_id: 'pid-b', hand: 'nay' })]);
+  });
+  it('two candidate roll calls: none picked, the hand list is used, and the vote is listed', () => {
+    const r = prefillFindings([inst], gates, waRoster, 'gun-policy', subjects, [rollA, roll('ocd-vote/bbb', { 'pid-a': 'nay' }, { yes: 75 })], WA);
+    expect(r.crosscheck.unmatchedRollCalls).toEqual([expect.objectContaining({ instrument_id: ID, reason: 'table: 2 roll calls fit' })]);
+    expect(r.crosscheck.matched).toBe(0);
+    expect(r.findings.map((p) => p.politician_id).sort()).toEqual(['pid-a', 'pid-b']);
+    expect(r.findings[0].findings[0].note).not.toMatch(/legislative_votes/);
+  });
+  it('falls back to the hand list, and says why, when no table roll call matches', () => {
+    const r = prefillFindings([inst], gates, waRoster, 'gun-policy', subjects, [roll('ocd-vote/aaa', {}, { date: '2021-03-02' })], WA);
+    expect(r.crosscheck.unmatchedRollCalls[0].reason).toBe('table: no roll call');
+    expect(r.findings.length).toBe(2);
+  });
+  it('never pairs with another state\'s roll call or a federal one', () => {
+    const r = prefillFindings([inst], gates, waRoster, 'gun-policy', subjects,
+      [roll('or-1', { 'pid-a': 'yea' }, { jurisdiction: 'oregon' }), roll('fed-1', { 'pid-a': 'yea' }, { jurisdiction: undefined })], WA);
+    expect(r.crosscheck.unmatchedRollCalls[0].reason).toBe('table: no roll call');
+  });
+  it('leaves a state not named in tableStates on the hand path, unlisted', () => {
+    const r = prefillFindings([inst], gates, waRoster, 'gun-policy', subjects, [rollA]);
+    expect(r.crosscheck).toEqual({ disagree: [], handOnly: [], tableOnly: 0, matched: 0, unmatchedRollCalls: [] });
+    expect(r.findings.find((p) => p.politician_id === 'pid-a')?.findings[0].note).not.toMatch(/legislative_votes/);
+  });
+  it('gives the same finding as the hand path when both agree, plus the table note', () => {
+    const t = prefillFindings([inst], gates, waRoster, 'gun-policy', subjects, [rollA], WA).findings.find((p) => p.politician_id === 'pid-b')!;
+    const h = prefillFindings([inst], gates, waRoster, 'gun-policy', subjects).findings.find((p) => p.politician_id === 'pid-b')!;
+    expect(t.findings[0]).toEqual({ ...h.findings[0], note: `${h.findings[0].note} positions from essentials.legislative_votes (ocd-vote/aaa).` });
+  });
+});
