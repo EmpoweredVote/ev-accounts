@@ -8,7 +8,10 @@ import fs from 'node:fs';
 import { fetchPage, images } from './probe.mjs';
 
 const cand = JSON.parse(fs.readFileSync(process.argv[2] ?? 'city-candidates.json', 'utf8'));
-const gap = JSON.parse(fs.readFileSync('local-live-gap-2026-12-04.json', 'utf8'));
+// 🔴 The NEWEST gap file, never a pinned one — see find-roster.mjs. Refresh with measure-gap.mjs.
+const GAP_FILE = fs.readdirSync('.').filter(f => /^local-live-gap-.*\.json$/.test(f)).sort().pop();
+if (!GAP_FILE) { console.error('no local-live-gap-*.json here — run measure-gap.mjs first'); process.exit(2); }
+const gap = JSON.parse(fs.readFileSync(GAP_FILE, 'utf8'));
 
 const out = {};
 for (const [place, urls] of Object.entries(cand)) {
