@@ -1,0 +1,33 @@
+// Test every candidate roster URL in city-candidates.json and report, per city, which page NAMES
+// the most of our own faceless officials. Run from this directory: node test-candidates.mjs
+//
+// 🔴 The verdict is named-person membership, never HTTP 200 and never an image count: a city home
+//    page answers 200 and carries thirty images. Every row is printed, hit or miss, so a candidate
+//    that failed for a network reason cannot read as "this city has no roster".
+import fs from 'node:fs';
+import { fetchPage, images } from './probe.mjs';
+
+const cand = JSON.parse(fs.readFileSync(process.argv[2] ?? 'city-candidates.json', 'utf8'));
+const gap = JSON.parse(fs.readFileSync('local-live-gap-2026-12-04.json', 'utf8'));
+
+const out = {};
+for (const [place, urls] of Object.entries(cand)) {
+  if (place.startsWith('_')) continue;
+  const people = gap.filter(r => (r.place ?? '') === place);
+  console.log(`\n== ${place} (${people.length} faceless)`);
+  if (!people.length) { console.log('   nobody on record — skipped'); continue; }
+  const rows = [];
+  for (const url of urls) {
+    let page;
+    try { page = await fetchPage(url); }
+    catch (e) { console.log(`   ERR  ${url}  ${e.message}`); rows.push({ url, error: e.message }); continue; }
+    const text = page.body.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ');
+    const imgs = images(page.body, page.url);
+    const hit = people.filter(p => text.includes(p.full_name) || imgs.some(i => i.alt.includes(p.full_name)));
+    rows.push({ url, final: page.url, status: page.status, bytes: page.bytes, imgs: imgs.length, named: hit.length });
+    console.log(`   ${page.status} ${String(page.bytes).padStart(7)}B imgs ${String(imgs.length).padStart(3)} names ${String(hit.length).padStart(2)}/${people.length}  ${url}`);
+  }
+  out[place] = rows;
+}
+fs.writeFileSync((process.argv[3] ?? 'candidate-probe-2026-12-04.json'), JSON.stringify(out, null, 1));
+console.log('\nwrote candidate-probe-2026-12-04.json');

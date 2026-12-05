@@ -1,0 +1,55 @@
+{
+  "_what": "Second pass. The first pass's misses, re-aimed: real URLs found by search where one was found, and otherwise the platform patterns the hits revealed (CivicPlus /<id>/City-Council and Directory.aspx, Revize /departments/<x>/index.php, WordPress /departments/<x>/).",
+  "Lafayette": [
+    "https://lafayette.in.gov/646/City-Council",
+    "https://lafayette.in.gov/Directory.aspx?DID=50"
+  ],
+  "Elkhart": [
+    "https://www.cityofelkhartin.gov/city-council/",
+    "https://www.cityofelkhartin.gov/departments/mayors-office/about-mayor-roberson/"
+  ],
+  "Terre Haute": [
+    "https://www.terrehaute.in.gov/departments/city-council",
+    "https://www.terrehaute.in.gov/government/city-council/city-council-members"
+  ],
+  "Mishawaka": [
+    "https://mishawaka.in.gov/departments/common-council/",
+    "https://mishawaka.in.gov/common_council/"
+  ],
+  "Muncie": [
+    "https://www.cityofmuncie.com/department/index.php?structureid=29",
+    "https://www.cityofmuncie.com/departments/index.php"
+  ],
+  "Westfield": [
+    "https://www.westfield.in.gov/city-council",
+    "https://www.westfield.in.gov/departments/city-council"
+  ],
+  "Warsaw": [
+    "https://www.warsaw.in.gov/157/Common-Council",
+    "https://www.warsaw.in.gov/Directory.aspx"
+  ],
+  "Beech Grove": [
+    "https://www.beechgrove.com/government/common-council",
+    "https://www.beechgrove.com/common-council"
+  ],
+  "New Haven": [
+    "https://www.newhaven.in.gov/departments/city_council/index.php",
+    "https://www.newhaven.in.gov/government/city_council/index.php"
+  ],
+  "Bluffton": [
+    "https://www.blufftonindiana.net/government/common-council",
+    "https://www.blufftonindiana.net/city-government/common-council"
+  ],
+  "Michigan City": [
+    "https://emichigancity.com/government/common-council/",
+    "https://emichigancity.com/common-council-members/"
+  ],
+  "Evansville": [
+    "https://www.evansvillegov.org/city/department/index.php?structureid=112",
+    "https://www.evansvillegov.org/city/topic/index.php?topicid=252&structureid=112"
+  ],
+  "Greenwood": [
+    "https://www.greenwood.in.gov/department/division.php?structureid=22",
+    "https://www.greenwood.in.gov/department/board.php?structureid=22"
+  ]
+}

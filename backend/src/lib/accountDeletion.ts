@@ -10,6 +10,12 @@
  *      erase and the WorkOS delete cannot be undone, so they must not run for an account step 4 would refuse.
  *   2. Erase the public name: id_vault.erase_account_pseudonym (CA_0462). 🔴 It must run BEFORE step 4: the vault
  *      link that finds the name cascades away with the account row, after which the name cannot be found.
+ *   2b. Erase civic-spaces' own copy: id_vault.erase_civic_spaces_member (CA_0464) removes the member's
+ *      civic_spaces.connected_profiles row (which holds the public name), their slice memberships, their friendships,
+ *      follows and blocks on either side, and the notifications addressed to them. Their posts and replies stay and
+ *      civic-spaces shows the author as "Deleted member". civic_spaces keys on user_id as text with no foreign key,
+ *      so step 4's cascade never reaches it. It runs after step 2 so that a civic-spaces visit in between cannot
+ *      write the name back (the assign route needs the name, and it is gone).
  *   3. Delete the WorkOS user (found by external_id = our account id). 404 = already gone. When no user carries the
  *      external_id but step 1 found a real address, a WorkOS user with that address is deleted only if it is the
  *      single match and is unlinked or linked to this account (see workosDeleteByExternalId).
@@ -17,7 +23,8 @@
  *   5. Send the confirmation email. Skipped for no address or a placeholder, and for an admin removal
  *      (`notify: false`); a failed send does not fail the deletion.
  *
- * Every step can be run again: the erase returns false when there is no name, WorkOS answers 'absent'. So a run
+ * Every step can be run again: the erase returns false when there is no name, the civic-spaces erase removes nothing
+ * the second time, WorkOS answers 'absent'. So a run
  * that failed part-way is finished by running it again. A failure in steps 1b–4 throws an error whose `code` is
  * BLOCKER_CHECK_FAILED, ACCOUNT_DELETE_BLOCKED, ERASE_FAILED, WORKOS_FAILED or ACCOUNT_DELETE_FAILED (NOT_FOUND when
  * Supabase has no such user). It is logged
@@ -196,6 +203,13 @@ export async function deleteAccountCompletely(
     nameErased = rows[0]?.erased === true;
   } catch (err) {
     throw stepFailed('erase_name', 'ERASE_FAILED', err);
+  }
+
+  // 2b. civic-spaces' copy of the name, memberships and links. A failure stops here; a second run finishes it.
+  try {
+    await deps.db.query('SELECT id_vault.erase_civic_spaces_member($1::uuid) AS removed', [userId]);
+  } catch (err) {
+    throw stepFailed('erase_civic_spaces', 'ERASE_FAILED', err);
   }
 
   // 3. The WorkOS user.

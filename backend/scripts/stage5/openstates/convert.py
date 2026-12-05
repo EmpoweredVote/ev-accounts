@@ -19,7 +19,9 @@ id_registry.json beside this file, so they stay the same on every re-run and eve
     session_id 900001+, bill_id / roll_call_id / doc_id 90000001+, people_id 9000001+.
 A person who also appears in a local LegiScan people file for the same state (matched by the
 legislature's member photo number, else by first+last name and chamber) keeps the real LegiScan
-people_id instead.
+people_id instead. .openstates.json records, per people_id, how it was found (people_id_found_by:
+photo | name | unknown | made_up); only "photo" is a trusted link. None of these numbers may enter
+the database (ADR 0009 section 5; the database refuses the made-up ranges, CA_0480).
 
 What is different from a real LegiScan dataset (also written to .openstates.json):
   - doc_id values are ours: LegiScan's getBillText cannot fetch them. Download texts[].state_link
@@ -888,23 +890,52 @@ for f in glob.glob(os.path.join(a.legiscan_root, f"{ST}-*", "*", "*", "people", 
         ls_name[(norm(p["last_name"]), norm(fn), "S" if p.get("role") == "Sen" else "H")].add(p["people_id"])
 
 
-def people_id_for(pid, ch):
-    key = f"person:{pid}"
-    if key in REG.get("people", {}):
-        return REG["people"][key]
-    p = persons[pid]
+# How a person's people_id was found, written per person to .openstates.json (ADR 0009 section 5, Task ID-4):
+#   photo    a real LegiScan id, matched by the legislature's member photo number (the only trusted kind)
+#   name     a real LegiScan id, matched by first + last name and chamber (a lead, not a link)
+#   unknown  a real LegiScan id bridged by an older run that did not record how, and that this run cannot
+#            reproduce from the LegiScan people files it can see (a lead)
+#   made_up  our own number (9000001+): no LegiScan id at all
+# A research tool or loader must refuse every kind but "photo". The database refuses the made-up ranges
+# outright (CA_0480).
+TRUSTED_HOW = {"photo"}
+
+
+def bridge_lookup(p, ch):
+    """(LegiScan people_id, 'photo' | 'name') from the local LegiScan people files, or (None, None)."""
     m = PHOTO.search(p["image"] or "")
     lsid = ls_photo.get(m.group(1)) if m else None
-    if not lsid:
-        c = ls_name.get((norm(p["family_name"]), norm(p["given_name"]), "S" if ch == "S" else "H"), set())
-        lsid = next(iter(c)) if len(c) == 1 else None
+    if lsid:
+        return lsid, "photo"
+    c = ls_name.get((norm(p["family_name"]), norm(p["given_name"]), "S" if ch == "S" else "H"), set())
+    return (next(iter(c)), "name") if len(c) == 1 else (None, None)
+
+
+def people_id_for(pid, ch):
+    """(people_id, how it was found): see TRUSTED_HOW above."""
+    key = f"person:{pid}"
+    p = persons[pid]
+    if key in REG.get("people", {}):
+        got = REG["people"][key]
+        # the LegiScan root can hold folders this script wrote (CO-9001xx sits in datasets/), so a "bridged" id
+        # can itself be one of ours: the number decides
+        if key not in REG.get("people_bridged", {}) or got >= START["people"]:
+            return got, "made_up"
+        how = REG.get("people_bridged_by", {}).get(key)
+        if not how:
+            # bridged by a run before 2026-12-05, which kept no method: re-derive it, and say so when we cannot
+            lsid, h = bridge_lookup(p, ch)
+            how = h if lsid == got else "unknown"
+        return got, how
+    lsid, how = bridge_lookup(p, ch)
     if lsid:
         REG.setdefault("people", {})[key] = lsid
         if lsid >= START["people"] and "people" in TOP:
             TOP["people"] = max(TOP["people"], lsid)
         REG.setdefault("people_bridged", {})[key] = lsid
-        return lsid
-    return rid("people", key)
+        REG.setdefault("people_bridged_by", {})[key] = how
+        return lsid, (how if lsid < START["people"] else "made_up")
+    return rid("people", key), "made_up"
 
 
 
@@ -919,13 +950,15 @@ def person_json(pid, sess, ch_hint):
     party, party_id = "", "0"  # no Stage 5 tool reads a party, so none is written
     first = p["given_name"] or (p["name"].split()[0] if p["name"] else "")
     last = p["family_name"] or (p["name"].split()[-1] if p["name"] else "")
-    return {"people_id": people_id_for(pid, ch), "person_hash": "", "party_id": party_id, "state_id": 0, "party": party,
+    people_id, how = people_id_for(pid, ch)
+    return {"people_id": people_id, "person_hash": "", "party_id": party_id, "state_id": 0, "party": party,
             "role_id": 2 if ch == "S" else 1, "role": "Sen" if ch == "S" else "Rep", "name": p["name"],
             "first_name": first, "middle_name": "", "last_name": last, "suffix": "", "nickname": "",
             "district": dist, "ftm_eid": 0, "votesmart_id": 0, "opensecrets_id": "", "knowwho_pid": 0,
             "ballotpedia": "", "bioguide_id": "", "committee_sponsor": 0, "committee_id": 0, "state_federal": 0,
             "bio": {"social": {"image": p["image"] or ""}},
-            "_openstates": {"person_id": pid, "image": p["image"] or "", "email": p.get("email") or ""}}
+            "_openstates": {"person_id": pid, "image": p["image"] or "", "email": p.get("email") or "",
+                            "people_id_found_by": how}}
 
 
 def name_only_json(name, ch, key):
@@ -935,7 +968,7 @@ def name_only_json(name, ch, key):
             "first_name": "", "middle_name": "", "last_name": parts[0] if parts else name, "suffix": "", "nickname": "",
             "district": "", "ftm_eid": 0, "votesmart_id": 0, "opensecrets_id": "", "knowwho_pid": 0, "ballotpedia": "",
             "bioguide_id": "", "committee_sponsor": 0, "committee_id": 0, "state_federal": 0,
-            "_openstates": {"person_id": None, "name_only": True}}
+            "_openstates": {"person_id": None, "name_only": True, "people_id_found_by": "made_up"}}
 
 
 # ---------------- mapping helpers ----------------
@@ -1265,10 +1298,15 @@ for sid, bids in sorted(by_sess.items(), key=lambda kv: sessions[kv[0]]["identif
         json.dump({"person": pj}, open(os.path.join(base, "people", f"{pid_}.json"), "w"), ensure_ascii=False)
     stats["people"] = len(people_out)
     stats["people_with_legiscan_id"] = sum(1 for p in people_out if p < START["people"])
+    found_by = {str(k): pj["_openstates"]["people_id_found_by"] for k, pj in sorted(people_out.items())}
+    for how in found_by.values():
+        stats[f"people_id_found_by_{how}"] += 1
     marker = {"source": "Open States monthly dump (public domain)", "dump": meta["dump"], "extracted_at": meta["extracted_at"],
               "converted_at": now, "state": ST, "openstates_session": ident, "session_id": lsid, "synthetic_ids": True,
               "counts": dict(stats, **DUPES[sid], **({"bills_from_the_legislature_history_only": RECORD_ONLY_BILLS[sid]} if RECORD_ONLY_BILLS[sid] else {})),
               "name_only_voters_unmatched": dict(name_only),
+              # one entry per people_id in this folder; only "photo" is a trusted LegiScan link (see TRUSTED_HOW)
+              "people_id_found_by": found_by,
               "rollcalls_from_legislature": ({"count": SUPP_SESSIONS[sid]["added"], "bills": sorted(SUPP_SESSIONS[sid]["bills"]),
                                               "source": SUPP_SESSIONS[sid]["source"],
                                               "note": "The dump holds no roll call for these; each was read from the legislature's own page. "
@@ -1276,7 +1314,9 @@ for sid, bids in sorted(by_sess.items(), key=lambda kv: sessions[kv[0]]["identif
                                              if sid in SUPP_SESSIONS else None),
               "labels_bridged_from_other_sessions": {f"{CH_NAME.get(c, c)}: {n}": persons[p]["name"] for (s_, c, n), p in sorted(BRIDGED.items()) if s_ == ident},
               "warnings": ["Not a LegiScan dataset. doc_id values cannot be used with LegiScan getBillText; fetch texts[].state_link.",
-                           "people_id below 9000001 are real LegiScan ids (bridged); others are ours.",
+                           "people_id below 9000001 are real LegiScan ids (bridged); others are ours. people_id_found_by says how "
+                           "each was found: only 'photo' is a trusted link; 'name' and 'unknown' are leads; 'made_up' is no LegiScan id. "
+                           "Never store any of these numbers in the database (ADR 0009 section 5).",
                            "Vote mark 'other' is shown as NV; check absent/excused against the state's journal if it matters.",
                            "Committee votes may be missing."]}
     json.dump(marker, open(os.path.join(root, ".openstates.json"), "w"), indent=1, ensure_ascii=False)

@@ -1,0 +1,15 @@
+{
+  "_what": "Cities that publish NO roster of portraits, only a page per official. The key is the page URL, the value is the person it is about, as we hold their name. harvest-cities.mjs binds one of these only when the page SLUG and the image FILENAME both carry the whole name — two independent carriers — and the page holds exactly one such image.",
+  "_south_bend": "Links read from southbendin.gov/official/ rendered in a browser on 2026-12-04; the server HTML carries none of them. Heidi Beidinger (District 4) has no page on that index, and /official/city-clerk/ is a page about the OFFICE, so its slug carries no name and the rule refuses it.",
+  "South Bend": {
+    "https://southbendin.gov/official/mayor-james-mueller/": "James Mueller",
+    "https://southbendin.gov/official/canneth-lee/": "Canneth Lee",
+    "https://southbendin.gov/official/ophelia-gooden-rodgers/": "Ophelia Gooden-Rodgers",
+    "https://southbendin.gov/official/sharon-mcbride/": "Sharon McBride",
+    "https://southbendin.gov/official/sherry-bolden-simpson/": "Sherry Bolden-Simpson",
+    "https://southbendin.gov/official/sheila-niezgodski/": "Sheila Niezgodski",
+    "https://southbendin.gov/official/dr-oliver-davis/": "Oliver Davis",
+    "https://southbendin.gov/official/karen-white/": "Karen White",
+    "https://southbendin.gov/official/rachel-tomas-morgan/": "Rachel Tomas Morgan"
+  }
+}

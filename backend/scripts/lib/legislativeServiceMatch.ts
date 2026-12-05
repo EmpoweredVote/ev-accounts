@@ -15,8 +15,11 @@ export interface Span { chamber: Chamber; district: string; service_start: strin
 
 const fold = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().trim();
 const familyOf = (p: OsPerson) => p.family_name ?? p.name.split(' ').pop()!;
+// "Turner Ford" and "Turner-Ford" are one surname (MS, 2026-12-05: three members refused over the hyphen alone).
+const unhyphen = (s: string) => s.replace(/-/g, ' ');
 const isLeg = (r: OsRole) => r.type === 'upper' || r.type === 'lower';
-const openRoles = (p: OsPerson) => (p.roles ?? []).filter((r) => isLeg(r) && !r.end_date);
+const today = () => new Date().toISOString().slice(0, 10);
+const openRoles = (p: OsPerson) => (p.roles ?? []).filter((r) => isLeg(r) && (!r.end_date || r.end_date > today()));
 
 /**
  * Our chamber names → upper/lower, read from the YAML rather than a hard-coded map: each member matched by Open States
@@ -44,7 +47,7 @@ export interface Match { os?: OsPerson; method: string; flags: string[] }
 
 /**
  * 1. By the Open States person id our id map holds for this person (seat-matched by the weekly member-ids job). The
- *    record's family name must agree with ours; if it does not, or the map holds two ids for one person, the id is
+ *    record's family name must agree with ours (a hyphen counts as a space); if it does not, or the map holds two ids for one person, the id is
  *    refused and NO fallback runs (a wrong id row is a defect to fix, not a reason to guess by name). An id the people
  *    data does not hold falls back to rules 2 and 3, flagged `openstates-id-not-in-people`. An id match whose person holds no open role in our seat is
  *    kept and flagged `id-seat-differs`.
@@ -58,7 +61,7 @@ export function matchPerson(e: Entry, people: OsPerson[], osIds: string[], chamb
   if (ids.length === 1) {
     const os = people.find((p) => p.id === ids[0]);
     if (!os) flags.push('openstates-id-not-in-people');
-    else if (!surnameMatches(e.full_name, familyOf(os))) return { method: '', flags: [...flags, 'id-surname-disagrees'] };
+    else if (!surnameMatches(unhyphen(e.full_name), unhyphen(familyOf(os)))) return { method: '', flags: [...flags, 'id-surname-disagrees'] };
     else {
       const inSeat = e.seats.some((s) => openRoles(os).some((r) => r.type === chamberTypes[s.chamber] && String(r.district) === s.district));
       if (e.seats.length && !inSeat) flags.push('id-seat-differs');
@@ -97,14 +100,18 @@ function overlap(a: Span, b: Span): boolean {
 }
 
 /**
- * Every upper/lower role in the state becomes one span, dates exactly as the source gives them. Dropped and flagged:
+ * Every upper/lower role in the state becomes one span, dates exactly as the source gives them (an end after `today`
+ * is not yet an end: the span is open). Dropped and flagged:
  * a span that ends before it starts (`source-span-inverted`); and every CLOSED span that overlaps another span by more
  * than a day (`source-spans-overlap-<n>`) — nobody sits twice at once, so one of the two is wrong and we cannot tell
  * which. The open span is never dropped: our own seat corroborates it.
  */
-export function spansOf(os: OsPerson, jurisdiction: string): { spans: Span[]; flags: string[] } {
+export function spansOf(os: OsPerson, jurisdiction: string, today = new Date().toISOString().slice(0, 10)): { spans: Span[]; flags: string[] } {
   const flags: string[] = [];
-  const all: Span[] = (os.roles ?? []).filter((r) => isLeg(r) && (!r.jurisdiction || r.jurisdiction === jurisdiction)).map((r) => {
+  // An end date after today is a scheduled end, not a fact yet (UT gives sitting members their term's last day): the
+  // member still serves, so the span is open. Our seat and the legislature's roster check that.
+  const ended = (r: OsRole) => !!r.end_date && asDate(r.end_date)! <= today;
+  const all: Span[] = (os.roles ?? []).filter((r) => isLeg(r) && (!r.jurisdiction || r.jurisdiction === jurisdiction)).map((r) => ({ ...r, end_date: ended(r) ? r.end_date : undefined })).map((r) => {
     const sp = precisionOf(r.start_date), ep = r.end_date ? precisionOf(r.end_date) : null;
     if (sp === 'bad' || ep === 'bad') flags.push('unparsed-date');
     return { chamber: r.type as Chamber, district: String(r.district ?? ''), service_start: asDate(r.start_date), start_precision: sp, service_end: asDate(r.end_date), end_precision: ep };

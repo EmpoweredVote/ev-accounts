@@ -123,6 +123,13 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
 - **Date and source:** J1, 2026-10-20, Chris Andrews (`.planning/research/s3-prep-voting-rights/stage1/rulings.md`).
 - **Scope:** every topic.
 
+### Exposure — a gold-row person drawn into the test set
+- **Ruling:** a person with a gold row on the topic (`inform.stance_gold_labels`) who is drawn into the Stage 1 set
+  stays in it with status `exposed`, and their items are scored apart from T1 and T3, as an exposed instrument's
+  are. The draw pools are never filtered for exposure before the draw; exposure is marked after it.
+- **Date and source:** J2, 2026-12-04, Chris Andrews (`.planning/research/s3-prep-abortion/stage1/rulings.md`).
+- **Scope:** every Stage 1.
+
 ## Census and test-set rulings
 
 ### Census
@@ -182,6 +189,14 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
 - **Date and source:** census Q1, 2026-12-03, Chris Andrews (`.planning/research/s3-prep-climate-change/stage0/census.md`).
 - **Scope:** every census.
 
+### Census — a coverage mandate on every insurer is a second subject; a separate vote on one provision may count
+- **Ruling:** a part that makes every insurer (or a public health plan) cover a service, such as contraception, is
+  `healthcare` evidence and makes the bill multi-subject while `healthcare` is served. A separate recorded vote on
+  one of the bill's on-topic provisions (an amendment vote) may still count as its own record, once its text is read.
+- **Date and source:** census Q3, 2026-12-04, Chris Andrews (`.planning/research/s3-prep-abortion/stage0/census.md`;
+  SC S.474 §5, §11).
+- **Scope:** every census.
+
 ### Census — burning or moving fossil fuel is not producing it
 - **Ruling:** a part on fossil-fuel power plants or gas utilities (coal-plant retirement or operating limits, a bar on
   new fossil generating plants, gas pipeline siting, gas-utility planning) is not `fossil-fuels` evidence: that
@@ -209,6 +224,14 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
   for that record. Roll calls on bills that died after one chamber or were vetoed stay in.
 - **Date and source:** voting-rights Stage 1, J2–J5, J7, J9, J10, 2026-10-20/21, Chris Andrews
   (`.planning/research/s3-prep-voting-rights/stage1/rulings.md`).
+- **Scope:** every Stage 1.
+
+### Stage 1 sampling — draw pools hold roster people only
+- **Ruling:** a Stage 1 draw pool holds only voters on the roster the census matched against. A voter the census
+  linked by ID who is not on that roster (now in another office, out of office, or an id missing from
+  `essentials.politicians`) cannot be drawn, and stays counted in the census.
+- **Date and source:** J1, 2026-12-04, Chris Andrews (`.planning/research/s3-prep-abortion/stage1/rulings.md`;
+  15 such voters on the abortion census).
 - **Scope:** every Stage 1.
 
 ## Process rulings
