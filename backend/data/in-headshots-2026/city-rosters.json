@@ -20,5 +20,29 @@
   "Lafayette": [
     "https://www.lafayette.in.gov/646/City-Council"
   ],
-  "_lafayette": "Probed 2026-12-04. The council page labels each portrait with the SURNAME alone and puts the whole name at the FRONT of the text beside it — binding mode 3. No mayor or clerk page was found: the homepage does not contain the word \"Mayor\" at all (its navigation is built in the browser), and /160/Mayors-Office and /157/City-Clerk both answer 404. Tony Roswarski and Cindy Murray are therefore still unsourced."
+  "_lafayette": "Probed 2026-12-04. The council page labels each portrait with the SURNAME alone and puts the whole name at the FRONT of the text beside it — binding mode 3. No mayor or clerk page was found: the homepage does not contain the word \"Mayor\" at all (its navigation is built in the browser), and /160/Mayors-Office and /157/City-Clerk both answer 404. Tony Roswarski and Cindy Murray are therefore still unsourced.",
+  "_batch3": "Added 2026-12-04 for batch 3. Every page below was probed with find-roster.mjs and its alt text read by eye: each publishes portraits whose alt attribute NAMES the person (binding mode 1). Cities that NAME their council but picture nobody are in NOTES.md and deliberately absent: Terre Haute, Evansville, Jeffersonville, Muncie, Beech Grove.",
+  "Greenwood": [
+    "https://www.greenwood.in.gov/council/"
+  ],
+  "Mishawaka": [
+    "https://www.mishawaka.in.gov/government/elected-appointed-officials/common-council/"
+  ],
+  "Westfield": [
+    "https://westfieldin.gov/Directory.aspx?DID=7"
+  ],
+  "New Haven": [
+    "https://www.newhaven.in.gov/Directory.aspx?did=22"
+  ],
+  "Jasper": [
+    "https://www.jasperindiana.gov/council/"
+  ],
+  "Greensburg": [
+    "https://www.cityofgreensburg.com/government/city-council/"
+  ],
+  "Bluffton": [
+    "https://www.blufftonindiana.net/197/Common-Council"
+  ],
+  "_near_misses": "Two portraits will NOT bind, and that is the alt rule working: Jasper spells Kevin Manley's portrait alt \"Kevin Manly\", and Greensburg spells Jamie Cain's \"Jaime Cain\". A near miss is not a binding — a surname-or-fuzzy rule was measured in in-county-deep-dive and most of its hits were other people. Both are sourceable by hand from the page if the operator wants them.",
+  "_michigan_city": "Michigan City publishes ONE PAGE PER WARD (/government/boards-commissions/city-council/fifth-ward/), each with a single portrait. Mode 2 refuses it: that mode needs the page slug to carry the person's whole name, and a ward slug names a seat. It needs a fourth binding rule and is NOT listed here."
 }
