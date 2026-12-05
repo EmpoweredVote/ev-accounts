@@ -1,0 +1,172 @@
+-- CA_0497 — Monroe County IN: seat the Perry Township Trustee (Leon Gordon) and the Polk Township Trustee
+-- (Scott E Smith). Created 2026-12-05 with Chris Andrews. Steward slot CA_0497, claim county:18105.
+-- Council-label plan, handoff 3 (follow-up to CA_0471 / #1810).
+--
+-- WHY
+--   address-reachability-baseline.json carries DEAD_GEOGRAPHY in|LOCAL_EXEC 2, measured on prod 2026-12-05 as exactly
+--   'Monroe County: Perry Township Trustee' [1810559112] and 'Monroe County: Polk Township Trustee' [1810560984]:
+--   a polygon, an office, and nobody resolved. Both seats are in fact held.
+--
+-- SOURCES (each document opened, not summarised by a fetch tool)
+--   Perry — Leon Gordon, from 2026-02-03, appointed:
+--     - Perry Township board minutes, 2026-01-06 (in.gov/townships/perry53/meeting-minutes/...-tuesday-november-6-2025,
+--       the page is titled January 6, 2026): trustee Dan Combs "passed away this morning". Our term for Combs already
+--       ends 2026-01-06, how_ended 'died' (migration 1824); this file does not touch it.
+--     - The B Square Bulletin, "Gordon sworn in as Perry Township trustee after caucus pick, transition starts"
+--       (2026-02-04): Democratic caucus chose Gordon Saturday 2026-01-31; oath administered Tuesday 2026-02-03 at
+--       Bloomington city hall (photo dated Feb. 3, 2026). term_start = the oath, not the caucus.
+--     - Who sits today: https://www.in.gov/townships/perry53/about ("The current Trustee is Leon Gordon") and the
+--       Monroe County township directory https://www.in.gov/counties/monroe/community-services/township-trustee-and-fire-department
+--       (both retrieved 2026-12-05). Board minutes of 2026-02-12 list Gordon as present.
+--     - The seat was empty 2026-01-07 .. 2026-02-02. Left as a gap between terms, not a vacancy row: vacate_office
+--       finds no open term to close and would only set is_vacant, which this seat must not carry.
+--   Polk — Scott E Smith, from 2023-01-01, elected:
+--     - Monroe County 2022 General Election cumulative results (unofficial, run 2022-11-09, page 10; rendered and read
+--       as an image because the scan's OCR reads "SCOTIE SMITH"): POLK TOWNSHIP TRUSTEE, SCOTT E SMITH, REP, 79 votes,
+--       unopposed.
+--     - State Board of Accounts report B60429 (Polk Township 2018-2021, communicated 2022-11-09): Christopher Spiek,
+--       Trustee; Scott Smith, Township Board member. So Smith was not trustee before the 2023 term.
+--     - Who sits today: the Monroe County township directory above lists Scott Smith as Polk trustee.
+--     - start_precision 'year': township trustee terms begin January 1 after the general election, but I did not open
+--       the statute, so the day is not claimed.
+--   Namesakes: production has three other 'Scott Smith' rows (Texas place council, Grant County IN council, Washington
+--   County IN coroner). The pre-check pins the expected id AND name; 4e663791 is the Polk row (2026 Polk trustee
+--   candidate, and today seated on the Polk Township Board).
+--
+-- WHICH OFFICE ROWS
+--   Every Monroe township carries a seated 'Monroe County: X Township Trustee' office and a race-only 'X Township
+--   Trustee' office on the same district (CA_0471's design; address search shows only seated rows). Perry: Gordon goes
+--   on the seated row 6dd8a7fd (it holds Combs's closed term). Polk has no seated row, only the race office 11be4cdb that
+--   CA_0471 moved onto the trustee district; Smith goes there. The 11 pairs are left as they are (Chris, 2026-12-05).
+--
+-- MEASURED 2026-12-05, before
+--   - Neither office has a current holder; 6dd8a7fd has one term (Combs, ends 2026-01-06); 11be4cdb has none;
+--     Gordon holds no term; both politicians is_active; both offices is_vacant = false, vacant_since NULL.
+--   - Occupancy drift (offices_missing_terms) total/flagged/unflagged = 276 / 38 / 238. 11be4cdb is one of the 238
+--     unflagged (the Perry race office a8c9cc56 is another, and stays). Seating Smith takes unflagged 238 -> 237: a
+--     seat that was unflagged and unseated, the one way that number may fall.
+--
+-- WHAT
+--   1. seat_officeholder(6dd8a7fd, Gordon, 2026-02-03, how_started 'appointed').
+--   2. seat_officeholder(11be4cdb, Smith, 2023-01-01, 'elected', precision 'year').
+--   3. is_vacant = false, vacant_since = NULL on both (already so; written because seat_officeholder never clears it).
+--
+-- OLD VALUES. office_terms: no row changes; two rows are inserted (reverse: DELETE the two terms whose source starts
+--   'CA_0497'). offices (both before and after): is_vacant false, vacant_since NULL.
+--   Untouched, recorded for the reader: Combs {"id":"f12f0e40-67a0-4afb-9298-84176ff5f0a2","term_end":"2026-01-06",
+--   "how_ended":"died"}; Smith's board term {"id":"82487f21-ec29-4f42-a003-b4ec1e3cded2","office_id":
+--   "920d7d40-82a0-4e1c-b101-541e33e0cb44","term_start":null,"term_end":null}.
+--
+-- GATE
+--   Pre: expected ids carry the expected names and are active; neither office is held; 6dd8a7fd's only term is Combs's,
+--   closed 2026-01-06; 11be4cdb has no term; Gordon has no term. A second run refuses with "already applied".
+--   Post: the view resolves Gordon on 6dd8a7fd and Smith on 11be4cdb; Combs's term unchanged; nobody holds Perry on
+--   2026-01-20 (the gap); both offices is_vacant = false; drift unflagged falls by exactly 1 and flagged does not move;
+--   both trustee districts carry an ACTIVE holder (the DEAD_GEOGRAPHY predicate of check-address-reachability.mjs).
+--   Tamper controls, one change each, each watched failing on its own gate (see the PR).
+--   ▶ Same PR removes the in|LOCAL_EXEC bucket from address-reachability-baseline.json. Apply before merging: the
+--   check runs on master push against live prod.
+
+BEGIN;
+
+CREATE TEMP TABLE _ca0497_seat (office_id uuid, politician_id uuid, full_name text, office_title text,
+                                district_id uuid, term_start date) ON COMMIT DROP;
+INSERT INTO _ca0497_seat VALUES
+  ('6dd8a7fd-90a0-45c8-8fbc-d02e06ef103a', '7f3c23d7-3878-4735-9e2c-a805413a9c6b', 'Leon Gordon',
+   'Monroe County: Perry Township Trustee', '6ba4b786-fdfe-4ae1-9222-c593ad9bbd46', DATE '2026-02-03'),
+  ('11be4cdb-141e-4675-a78e-8fecf45d9416', '4e663791-4b3a-4df3-8cd1-aff5a133d100', 'Scott E Smith',
+   'Polk Township Trustee', '84ef813c-a2be-4aaf-b100-b5d8d6d97cfb', DATE '2023-01-01');
+
+CREATE TEMP TABLE _ca0497_drift_before ON COMMIT DROP AS
+SELECT count(*) FILTER (WHERE o.is_vacant) AS flagged, count(*) FILTER (WHERE NOT o.is_vacant) AS unflagged
+  FROM essentials.offices_missing_terms m JOIN essentials.offices o ON o.id = m.office_id;
+
+-- Pre-check.
+DO $$
+DECLARE n_held int; n_match int; n_terms_polk int; n_terms_gordon int; n_perry int; n_combs int;
+BEGIN
+  SELECT count(och.politician_id) INTO n_held
+    FROM essentials.office_current_holder och WHERE och.office_id IN (SELECT office_id FROM _ca0497_seat);
+  IF EXISTS (SELECT 1 FROM essentials.office_terms t JOIN _ca0497_seat s
+                ON s.office_id = t.office_id AND s.politician_id = t.politician_id AND s.term_start = t.term_start) THEN
+    RAISE EXCEPTION 'CA_0497: a trustee term already exists; already applied?';
+  END IF;
+  IF n_held <> 0 THEN RAISE EXCEPTION 'CA_0497: % of the 2 offices already have a current holder', n_held; END IF;
+
+  SELECT count(*) INTO n_match
+    FROM _ca0497_seat s
+    JOIN essentials.politicians p ON p.id = s.politician_id AND p.full_name = s.full_name AND p.is_active
+    JOIN essentials.offices o ON o.id = s.office_id AND o.title = s.office_title AND o.district_id = s.district_id;
+  IF n_match <> 2 THEN RAISE EXCEPTION 'CA_0497: only % of 2 rows match the expected person, name, office and district', n_match; END IF;
+
+  SELECT count(*) INTO n_terms_polk FROM essentials.office_terms WHERE office_id = '11be4cdb-141e-4675-a78e-8fecf45d9416';
+  SELECT count(*) INTO n_terms_gordon FROM essentials.office_terms WHERE politician_id = '7f3c23d7-3878-4735-9e2c-a805413a9c6b';
+  SELECT count(*), count(*) FILTER (WHERE id = 'f12f0e40-67a0-4afb-9298-84176ff5f0a2' AND term_end = DATE '2026-01-06'
+                                      AND politician_id = 'a70ff00f-d6a6-4053-9cd5-72dd75638ff5')
+    INTO n_perry, n_combs
+    FROM essentials.office_terms WHERE office_id = '6dd8a7fd-90a0-45c8-8fbc-d02e06ef103a';
+  IF n_terms_polk <> 0 OR n_terms_gordon <> 0 OR n_perry <> 1 OR n_combs <> 1 THEN
+    RAISE EXCEPTION 'CA_0497: unexpected terms: Polk office %, Gordon %, Perry office % (Combs closed 2026-01-06: %)',
+      n_terms_polk, n_terms_gordon, n_perry, n_combs;
+  END IF;
+END $$;
+
+SELECT essentials.seat_officeholder(
+  '6dd8a7fd-90a0-45c8-8fbc-d02e06ef103a', '7f3c23d7-3878-4735-9e2c-a805413a9c6b', DATE '2026-02-03',
+  'CA_0497: Monroe County Democratic caucus 2026-01-31 filled the vacancy left by Dan Combs (died 2026-01-06, '
+  || 'Perry Township board minutes 2026-01-06); oath 2026-02-03 (The B Square Bulletin, 2026-02-04). Current per '
+  || 'https://www.in.gov/townships/perry53/about and the Monroe County township directory, retrieved 2026-12-05.',
+  p_how_started => 'appointed');
+
+SELECT essentials.seat_officeholder(
+  '11be4cdb-141e-4675-a78e-8fecf45d9416', '4e663791-4b3a-4df3-8cd1-aff5a133d100', DATE '2023-01-01',
+  'CA_0497: elected unopposed 2022-11-08 (Monroe County 2022 General Election cumulative results, p.10: Polk Township '
+  || 'Trustee, Scott E Smith, REP); term from January 1 after the election, year precision. Current per '
+  || 'https://www.in.gov/counties/monroe/community-services/township-trustee-and-fire-department, retrieved 2026-12-05.',
+  p_how_started => 'elected', p_start_precision => 'year');
+
+UPDATE essentials.offices SET is_vacant = false, vacant_since = NULL
+ WHERE id IN (SELECT office_id FROM _ca0497_seat);
+
+-- Post-verify.
+DO $$
+DECLARE n_seated int; n_combs int; n_gap int; n_flag int; f0 int; u0 int; f1 int; u1 int; n_dead int;
+BEGIN
+  SELECT count(*) INTO n_seated
+    FROM _ca0497_seat s JOIN essentials.office_current_holder och
+      ON och.office_id = s.office_id AND och.politician_id = s.politician_id;
+  IF n_seated <> 2 THEN RAISE EXCEPTION 'CA_0497: only % of 2 trustees resolve as current holder', n_seated; END IF;
+
+  SELECT count(*) INTO n_combs FROM essentials.office_terms
+   WHERE id = 'f12f0e40-67a0-4afb-9298-84176ff5f0a2' AND term_end = DATE '2026-01-06' AND how_ended = 'died'
+     AND politician_id = 'a70ff00f-d6a6-4053-9cd5-72dd75638ff5';
+  IF n_combs <> 1 THEN RAISE EXCEPTION 'CA_0497: Dan Combs''s closed term changed'; END IF;
+
+  SELECT count(*) INTO n_gap FROM essentials.office_terms
+   WHERE office_id = '6dd8a7fd-90a0-45c8-8fbc-d02e06ef103a' AND politician_id IS NOT NULL
+     AND (term_start IS NULL OR term_start <= DATE '2026-01-20') AND (term_end IS NULL OR term_end >= DATE '2026-01-20');
+  IF n_gap <> 0 THEN RAISE EXCEPTION 'CA_0497: % holder(s) resolve on Perry during the vacancy (2026-01-20)', n_gap; END IF;
+
+  SELECT count(*) INTO n_flag FROM essentials.offices
+   WHERE id IN (SELECT office_id FROM _ca0497_seat) AND (is_vacant OR vacant_since IS NOT NULL);
+  IF n_flag <> 0 THEN RAISE EXCEPTION 'CA_0497: % office(s) still flagged vacant', n_flag; END IF;
+
+  SELECT flagged, unflagged INTO f0, u0 FROM _ca0497_drift_before;
+  SELECT count(*) FILTER (WHERE o.is_vacant), count(*) FILTER (WHERE NOT o.is_vacant) INTO f1, u1
+    FROM essentials.offices_missing_terms m JOIN essentials.offices o ON o.id = m.office_id;
+  IF u1 <> u0 - 1 OR f1 <> f0 THEN
+    RAISE EXCEPTION 'CA_0497: drift moved flagged % -> %, unflagged % -> % (expected flagged unchanged, unflagged -1)', f0, f1, u0, u1;
+  END IF;
+
+  -- check-address-reachability.mjs DEAD_GEOGRAPHY: offices, no ACTIVE holder, no vacant office.
+  SELECT count(*) INTO n_dead FROM (SELECT DISTINCT district_id FROM _ca0497_seat) s
+   WHERE NOT EXISTS (SELECT 1 FROM essentials.offices o
+                       JOIN essentials.office_current_holder och ON och.office_id = o.id
+                       JOIN essentials.politicians p ON p.id = och.politician_id AND p.is_active
+                      WHERE o.district_id = s.district_id);
+  IF n_dead <> 0 THEN RAISE EXCEPTION 'CA_0497: % of 2 trustee districts still have no active holder', n_dead; END IF;
+
+  RAISE NOTICE 'CA_0497: Gordon (Perry) and Smith (Polk) seated; drift unflagged % -> %', u0, u1;
+END $$;
+
+COMMIT;
