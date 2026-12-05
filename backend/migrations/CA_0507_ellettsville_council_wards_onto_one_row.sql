@@ -67,6 +67,9 @@
 --   node scripts/apply-migration-file.mjs migrations/CA_0507_ellettsville_council_wards_onto_one_row.sql
 --   No geofence row is written, so geofence_version does not move and no warm-up is owed.
 --
+-- APPLIED 2026-12-05 (Chris Andrews): NOTICE as above, 12 profiles checked; council-label guard PASS (2 multi-label
+-- geo_ids, both listed); check:reachability DEAD_GEOGRAPHY 8 -> 6 (in|LOCAL and fl|LOCAL removed from the baseline).
+--
 -- IDEMPOTENT: a second run finds 'Ellettsville' as the only label and the pre-check refuses with "already applied".
 
 BEGIN;
