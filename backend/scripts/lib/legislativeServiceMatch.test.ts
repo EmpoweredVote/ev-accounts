@@ -88,8 +88,27 @@ describe('matchPerson — Open States id first, then seat + surname, then a uniq
     const gi = person('ocd-person/gi', 'Theresa Gillespie Isom', 'Gillespie Isom', [{ type: 'lower', district: '3', start_date: '2024-01-02', jurisdiction: J }]);
     expect(matchPerson(seated('p1', 'Angela Turner Ford', 'Tennessee Senate', '16'), [tf], ['ocd-person/tf'], types).os?.id).toBe('ocd-person/tf');
     expect(matchPerson(seated('p2', 'Theresa Gillespie-Isom', 'Tennessee House of Representatives', '3'), [gi], ['ocd-person/gi'], types).os?.id).toBe('ocd-person/gi');
-    // Half of a two-part surname is still a disagreement.
-    expect(matchPerson(seated('p3', 'Angela Ford', 'Tennessee Senate', '16'), [tf], ['ocd-person/tf'], types).flags).toContain('id-surname-disagrees');
+    // Half of a two-part surname is a disagreement unless the record also sits in our seat (next test).
+    expect(matchPerson(seated('p3', 'Angela Ford', 'Tennessee Senate', '17'), [tf], ['ocd-person/tf'], types).flags).toContain('id-surname-disagrees');
+  });
+  it('accepts half of a compound family name only with our id AND the record in our seat (NC Gardner Helfrich, MD Bagnall Tudball)', () => {
+    const gh = person('ocd-person/gh', 'Beth Gardner Helfrich', 'Gardner Helfrich', [{ type: 'lower', district: '98', start_date: '2025-01-01', jurisdiction: J }]);
+    const ok = matchPerson(seated('p1', 'Beth Helfrich', 'Tennessee House of Representatives', '98'), [gh], ['ocd-person/gh'], types);
+    expect(ok.os?.id).toBe('ocd-person/gh');
+    expect(ok.flags).toContain('surname-part-of-compound');
+    // The other half also counts (a paternal surname kept alone).
+    expect(matchPerson(seated('p2', 'Beth Gardner', 'Tennessee House of Representatives', '98'), [gh], ['ocd-person/gh'], types).os?.id).toBe('ocd-person/gh');
+    // Not in our seat: refused, no fallback.
+    const off = matchPerson(seated('p3', 'Beth Helfrich', 'Tennessee House of Representatives', '99'), [gh], ['ocd-person/gh'], types);
+    expect(off.os).toBeUndefined();
+    expect(off.flags).toContain('id-surname-disagrees');
+    // A word inside the surname is not a part of it ("Helf" is not "Helfrich"), and a one-word family name has no parts.
+    expect(matchPerson(seated('p4', 'Beth Helf', 'Tennessee House of Representatives', '98'), [gh], ['ocd-person/gh'], types).flags).toContain('id-surname-disagrees');
+    // Without an id in our map, the seat alone does not accept half a surname.
+    expect(matchPerson(seated('p5', 'Beth Helfrich', 'Tennessee House of Representatives', '98'), [gh], [], types).os).toBeUndefined();
+    // Same in the Senate with a hyphenated record (Turner-Ford, seat 16).
+    const tf = person('ocd-person/tf', 'Angela Turner-Ford', 'Turner-Ford', [{ type: 'upper', district: '16', start_date: '2013-01-08', jurisdiction: J }]);
+    expect(matchPerson(seated('p6', 'Angela Ford', 'Tennessee Senate', '16'), [tf], ['ocd-person/tf'], types).flags).toContain('surname-part-of-compound');
   });
   it('treats a Unicode hyphen (U+2010) as a hyphen (OH: Lawson‐Rowe in the YAML)', () => {
     const lr = person('ocd-person/lr', 'Meredith Lawson‐Rowe', 'Lawson‐Rowe', [{ type: 'lower', district: '5', start_date: '2025-01-01', jurisdiction: J }]);
