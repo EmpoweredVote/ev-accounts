@@ -26,8 +26,17 @@
 //   3. no image may be bound to two people, and no person to two images — that is the off-by-one
 //      class, and a count of matches cannot see it;
 //   4. at least one city must yield a match, or the extractor is broken rather than the pages empty.
+//
+// 🔴 A PAGE BUILT IN THE BROWSER IS A DIFFERENT SOURCE, AND THE EVIDENCE MUST SAY SO. A roster URL
+//    in city-rosters.json or city-person-pages.json may be written `render:https://…`, which fetches
+//    it through a real browser (render.mjs) instead of over plain HTTP. It is opt-in per URL, never
+//    automatic here: this file writes matches.json, which is the evidence behind a migration, and
+//    "which bytes did a reviewer see" is part of the licence question. Every candidate carries
+//    `via: 'static' | 'rendered'`, and a rendered page whose DOM turned out IDENTICAL to its static
+//    HTML is reported — that URL did not need a browser and the prefix should come off.
 import fs from 'node:fs';
 import { fetchPage, images } from './probe.mjs';
+import { renderPage, renderLine, closeRenderer } from './render.mjs';
 
 // THE SECOND BINDING MODE: a page about ONE person.
 // Some cities (South Bend) publish no roster of portraits at all — each official has their own
@@ -68,11 +77,29 @@ const matchesOn = (alt, fullName) => norm(alt).toLowerCase().includes(norm(fullN
 const splitName = s => norm(s).toLowerCase().split(/[^a-zÀ-ɏ]+/i)
   .filter(w => w.length > 2 && !/^(jr|sr|iii|iv|dr|the|and|for)$/.test(w));
 
+// `render:https://…` means "fetch this one through a browser". The prefix is stripped everywhere
+// the URL is stored or tested, so a slug test and a matches.json row still hold the real address.
+const isRendered = u => u.startsWith('render:');
+const realUrl = u => u.replace(/^render:/, '');
+const via = u => (isRendered(u) ? 'rendered' : 'static');
+
 const pages = new Map();
+let renderedPages = 0, renderedPointless = 0;
 async function getImages(url) {
   if (!pages.has(url)) {
-    const page = await fetchPage(url);
-    if (page.status !== 200) console.log(`  ⚠ ${page.status} on ${url}`);
+    const u = realUrl(url);
+    let page;
+    if (isRendered(url)) {
+      page = await renderPage(u);
+      renderedPages++;
+      console.log(`  ▶ ${renderLine(page)}`);
+      // 🔴 A browser that changed nothing is not a success — it is a prefix that should come off.
+      if (!page.render.changed) { renderedPointless++; console.log(`  ⚠ ${u} renders to the same page it serves — drop the render: prefix`); }
+      if (!page.render.settled) console.log(`  🔴 ${u} was STILL CHANGING when the cap hit — this body is a snapshot of a page mid-build`);
+    } else {
+      page = await fetchPage(u);
+    }
+    if (page.status !== 200) console.log(`  ⚠ ${page.status} on ${u}`);
     pages.set(url, { page, imgs: images(page.body, page.url) });
   }
   return pages.get(url);
@@ -107,7 +134,7 @@ for (const place of places) {
         got.set(p.politician_id, {
           field: 'alt-fullname', score: 3, text: norm(img.alt),
           src: img.src, srcset: '', link: '', w: 0, h: 0,
-          page: url, near: norm(img.after || img.before), alt: norm(img.alt),
+          page: realUrl(url), via: via(url), near: norm(img.after || img.before), alt: norm(img.alt),
         });
       }
       // CONTROL 1: a person from another Indiana city must not match this page's alt text.
@@ -164,7 +191,7 @@ for (const place of places) {
           field: 'alt-surname-text-front', score: 3,
           text: `alt is their surname ("${norm(img.alt)}") and the text beside the image STARTS with their whole name`,
           src: img.src, srcset: '', link: '', w: 0, h: 0,
-          page: url, near: norm(img.after).slice(0, 120), alt: norm(img.alt),
+          page: realUrl(url), via: via(url), near: norm(img.after).slice(0, 120), alt: norm(img.alt),
         });
       }
       // 🔴 CONTROL 5 — THE PROPERTY THE FRONT-OF-TEXT TEST DEPENDS ON. The alt test above already
@@ -214,7 +241,7 @@ for (const place of places) {
       const p = mine.find(x => x.full_name === who);
       if (!p) { console.log(`  ⚠ ${who} is not among ${place}'s faceless people — skipped`); continue; }
       if (got.has(p.politician_id)) continue;
-      const slug = decodeURIComponent(url).toLowerCase();
+      const slug = decodeURIComponent(realUrl(url)).toLowerCase();
       const parts = norm(p.full_name).replace(/[.,]/g, ' ').split(/\s+/)
         .filter(w => w.length > 2 && !/^(jr|sr|iii|ii|iv|dr)$/i.test(w)).map(w => w.toLowerCase());
       if (!parts.every(w => slug.includes(w))) {
@@ -235,7 +262,7 @@ for (const place of places) {
           ? `the page slug and the filename both name them: ${slug.split('/').filter(Boolean).pop()} + ${img.src.split('/').pop().split('?')[0]}`
           : `the page is about them (${slug.split('/').filter(Boolean).pop()}) and carries one image of its own; the filename names nobody`,
         src: img.src, srcset: '', link: '', w: 0, h: 0,
-        page: url, near: norm(img.after || img.before), alt: norm(img.alt),
+        page: realUrl(url), via: via(url), near: norm(img.after || img.before), alt: norm(img.alt),
       });
     }
   }
@@ -265,8 +292,12 @@ if (controlLooseContains > 1) {
 }
 console.log(`CONTROL 6  surname matched but the whole name was not at the FRONT of the text: ${controlSurnameNotFront} refusal(s) — each one printed above`);
 
+await closeRenderer();
+console.log(`CONTROL 7  pages read through a browser: ${renderedPages}` +
+  (renderedPointless ? ` — 🔴 ${renderedPointless} of them rendered to the same page they serve; drop the render: prefix` : ''));
+
 if (fs.existsSync(OUT_DIR + '/matches.json')) throw new Error('REFUSING: ' + OUT_DIR + '/matches.json already exists — give this batch its own directory');
 fs.mkdirSync(OUT_DIR, { recursive: true });
 fs.writeFileSync(OUT_DIR + '/matches.json', JSON.stringify(out, null, 1));
-fs.writeFileSync(OUT_DIR + '/harvest-report.json', JSON.stringify({ report, controlCrossCity, controlNonsense }, null, 1));
+fs.writeFileSync(OUT_DIR + '/harvest-report.json', JSON.stringify({ report, controlCrossCity, controlNonsense, renderedPages, renderedPointless }, null, 1));
 console.log(`\n${totalBound} of ${out.length} people have a portrait candidate; wrote ${OUT_DIR}/matches.json`);

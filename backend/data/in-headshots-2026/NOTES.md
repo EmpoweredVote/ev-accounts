@@ -409,3 +409,85 @@ happens to hold:
 ▶ Re-read the Warsaw directory before assuming they have no portrait: mode 1 binds on
 `alt="Profile picture of <name>"`, so a councillor whose entry carries no photograph produces no
 candidate at all, and that is indistinguishable in the harvest output from a page we failed to read.
+
+---
+
+## The rendered-DOM step, added 2026-12-04
+
+### What it is
+
+`render.mjs` fetches a roster page **as a browser sees it** and returns the same shape
+`probe.mjs`'s `fetchPage` returns, so `images()`, the three binding rules and every gate in
+`harvest-cities.mjs` work on it unchanged.
+
+No npm dependency. It drives Chrome (or Edge) over the DevTools protocol with Node's built-in
+`WebSocket`, in its own throwaway profile. 🔴 Playwright's browsers on this machine belong to an
+MCP server shared with other sessions; launching into that profile would be running code out of a
+workspace this session does not own.
+
+| tool | what it does now |
+| --- | --- |
+| `find-roster.mjs` | escalates to the browser when the static page names **0 of ours**, prints BOTH rows |
+| `test-candidates.mjs` | same escalation; each row carries `via: 'static' \| 'rendered'`. `--no-render` turns it off |
+| `harvest-cities.mjs` | **opt-in per URL**: write `render:https://…` in `city-rosters.json`. Never automatic |
+
+### 🔴 The failure this step is most likely to have is silent
+
+If the renderer returns the pre-render shell — because it gave up before the page's own JavaScript
+ran — the answer is "no roster here", the same answer the static fetch already gave, and nothing
+errors. So every render is measured against the static fetch of the **same URL** and the delta is
+carried in `page.render`:
+
+- `changed: false` is **not** "this city has no roster". It is "rendering is not the answer here".
+- `settled: false` is **not a result at all** — the DOM was still changing when the cap hit. Raise
+  `--wait` and run it again.
+- ⚠ `changed: true` is **necessary, not sufficient**. Every page on `evansvillegov.org` renders
+  `+5 images and ~5,000 characters` — all of it a Google Translate language list. The verdict stays
+  named-person membership.
+
+### The two defects the controls found before any city was probed
+
+1. **A two-tick stability test settles on the shell**, because an empty page is perfectly stable.
+   The `late` fixture appends its roster 1.2 s after `load`; the first rule returned at 615 ms and
+   reported no roster. Replaced with a quiet window (2 s with no change) and a floor (2.5 s).
+   ⚠ Any window is a bet. A page that fills after the window is still a false negative — which is
+   why `changed:false` is reported and never concluded.
+2. **Raw bytes cannot answer "did rendering add anything".** The parser rewrites the markup it was
+   given — quoting bare attributes, inserting `<html>`/`<head>`/`<body>` — so the `plain` fixture's
+   613 served bytes became 1,100 rendered bytes with identical content, and the byte test called
+   that a change. Now compared on **visible text and image count**.
+
+### Controls
+
+- `node render.mjs --controls` — **8 of 8**, offline, on a local fixture server. Three fixtures,
+  each isolating one property, each watched failing first with the knob that catches it turned off:
+  `shell` (roster exists only after JS), `late` (roster appended 1.2 s after `load`), `plain`
+  (roster already in the HTML — `changed` must be **false**; this is the arm that makes
+  "RENDERING ADDED NOTHING" believable when a real city prints it).
+- `node control-render-equivalence.mjs` — **6 of 6**, needs the network. Runs the **real**
+  `harvest-cities.mjs` twice over Westfield, once static and once with `render:`, and diffs the
+  person→image pairs. A browser normalises markup, runs lazy-loaders and swaps `data-src` into
+  `src`; any of those would quietly change WHICH face is bound to WHICH person, and a count of
+  bindings cannot see it. Gate 0 refuses a subject that binds nothing statically — two empty sets
+  are identical and prove nothing.
+
+### 🔴 What the rendered step did NOT do: it rescued none of the four cities
+
+Evansville, Westfield, New Haven and Jeffersonville were recorded as "JS-driven, the static
+pipeline cannot see them". **That was wrong, and the browser is what proved it wrong.** Every one
+of them was a **wrong URL**, not a client-rendered page:
+
+| city | what was actually the matter | the real page | result |
+| --- | --- | --- | --- |
+| Westfield | the documented path 404s **with an 82 KB body** | `westfieldin.gov/Directory.aspx?DID=7` | **7 `alt="Profile picture of <name>"`, 6 of our 9 — mode 1** |
+| New Haven | CivicPlus numbered path never found | `newhaven.in.gov/Directory.aspx?did=22` | **names 9 of 9, 8 in alt — mode 1** |
+| Evansville | probed `structureid=15` and the staff directory; the roster is a *topic* under 16 | `evansvillegov.org/city/topic/index.php?topicid=749&structureid=16` | names 8 of 10, **all 7 images are chrome** |
+| Jeffersonville | the fetch failed once and was recorded as blocked | `cityofjeff.net/city-council/` | names 10 of 11, 5 images, **one group photograph, no portraits** |
+
+⚠ **A 404 with a full-sized body is the shape that cost the most time here** — Terre Haute (115 KB)
+and Westfield (82 KB) both answer 404 with a complete-looking page. Neither a status check nor a
+byte count separates it from a roster; only named-person membership does.
+
+The renderer is still worth having: it is what let each of those four be *ruled out* as a rendering
+problem in one run instead of being argued about, and the next CivicPlus-free city that really does
+build its roster client-side will need it. But it added **no new portraits** on 2026-12-04.
