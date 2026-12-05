@@ -1,0 +1,1966 @@
+{
+ "proposal": "data/legislative-service/2026-12-05-NV-proposal.json",
+ "source": "who sits: the Nevada Legislature current member lists (www.leg.state.nv.us/App/Legislator/A/Assembly/Current and /Senate/Current; checked equal to the 84th (2027) session lists, with the lists' vacancy remarks); service: each member page (www.leg.state.nv.us/App/Legislator/A/Assembly|Senate/Current/<district>), the \"Legislative Service\" lines \"Nevada Assembly, ...\" / \"Nevada Senate, ...\" (Legislative Counsel Bureau)",
+ "checked": 62,
+ "tally": {
+  "person ON-ROSTER": 61,
+  "span OK": 64,
+  "person INCOMPLETE": 12,
+  "person OFF-ROSTER": 1,
+  "span OUTSIDE": 3
+ },
+ "notes": [
+  "NV Assembly 3: vacant; the Current list says: \"Clark (Part) \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 Assemblymember Selena Torres-Fossett resigned from the Assembly on November 16th, 2026.\"",
+  "NV Senate 6: vacant; the Current list says: \"Clark (Part) \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 \u00a0 Senator Nicole Cannizzaro resigned from the Senate on November 20th, 2026.\"",
+  "NV Senate 6: the member page says the seat is vacant"
+ ],
+ "people": {
+  "fa2f4a8c-2dba-4985-84c5-e0efda8a314a": {
+   "full_name": "Michelee \"Shelly\" Cruz-Crawford",
+   "seat": "upper-1",
+   "page": "https://www.leg.state.nv.us/App/Legislator/A/Senate/Current/1",
+   "page_name": "Michelee \"Shelly\" Cruz-Crawford",
+   "page_ranges": {
+    "upper": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Nevada Senate, 2024\u2013Present",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "1",
+     "service_start": "2024-11-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "b89ab6fe-ec36-4c03-a8ff-f1ef1afe1f8a": {
+   "full_name": "Edgar Flores",
+   "seat": "upper-2",
+   "page": "https://www.leg.state.nv.us/App/Legislator/A/Senate/Current/2",
+   "page_name": "Edgar Flores",
+   "page_ranges": {
+    "upper": [
+     [
+      2022,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2015,
+      2021
+     ]
+    ]
+   },
+   "page_raw": "Nevada Senate, 2022\u2013Present; Nevada Assembly, 2015\u20132021",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "2",
+     "service_start": "2022-11-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2015"
+   ],
+   "earliest_service": 2015
+  },
+  "3885166f-532a-4bf2-a04c-9c846768f5eb": {
+   "full_name": "Rochelle T. Nguyen",
+   "seat": "upper-3",
+   "page": "https://www.leg.state.nv.us/App/Legislator/A/Senate/Current/3",
+   "page_name": "Rochelle T. Nguyen",
+   "page_ranges": {
+    "upper": [
+     [
+      2022,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2018,
+      2022
+     ]
+    ]
+   },
+   "page_raw": "Nevada Senate, 2022\u2013Present; Nevada Assembly, 2018\u20132022",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "3",
+     "service_start": "2022-12-21",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2018"
+   ],
+   "earliest_service": 2018
+  },
+  "2cd0491f-c9f3-4841-86a8-0c1076b0d81a": {
+   "full_name": "Dina Neal",
+   "seat": "upper-4",
+   "page": "https://www.leg.state.nv.us/App/Legislator/A/Senate/Current/4",
+   "page_name": "Dina Neal",
+   "page_ranges": {
+    "upper": [
+     [
+      2020,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2011,
+      2020
+     ]
+    ]
+   },
+   "page_raw": "Nevada Senate, 2020\u2013Present; Nevada Assembly, 2011\u20132020",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "4",
+     "service_start": "2020-11-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2011"
+   ],
+   "earliest_service": 2011
+  },
+  "a7679d83-5a48-470e-9df2-4d1d7c18a391": {
+   "full_name": "Carrie Ann Buck",
+   "seat": "upper-5",
+   "page": "https://www.leg.state.nv.us/App/Legislator/A/Senate/Current/5",
+   "page_name": "Carrie Ann Buck",
+   "page_ranges": {
+    "upper": [
+     [
+      2020,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Nevada Senate, 2020\u2013Present",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "5",
+     "service_start": "2020-11-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2020
+  },
+  "94b171c0-e3b1-4c15-bc6c-27035a0dc831": {
+   "full_name": "Nicole J. Cannizzaro",
+   "seat": "upper-6",
+   "page": "https://www.leg.state.nv.us/App/Legislator/A/Senate/Current/6",
+   "page_name": null,
+   "page_ranges": {},
+   "page_raw": null,
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "40367549-65f3-449e-add5-ce67abc516b5": {
+   "full_name": "Roberta Lange",
+   "seat": "upper-7",
+   "page": "https://www.leg.state.nv.us/App/Legislator/A/Senate/Current/7",
+   "page_name": "Roberta Lange",
+   "page_ranges": {
+    "upper": [
+     [
+      2020,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Nevada Senate, 2020\u2013Present",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "7",
+     "service_start": "2020-11-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2020
+  },
+  "44c59b6c-de01-4c1b-b696-a57ad3947dba": {
+   "full_name": "Marilyn Dondero Loop",
+   "seat": "upper-8",
+   "page": "https://www.leg.state.nv.us/App/Legislator/A/Senate/Current/8",
+   "page_name": "Marilyn Dondero Loop",
+   "page_ranges": {
+    "upper": [
+     [
+      2018,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2008,
+      2014
+     ]
+    ]
+   },
+   "page_raw": "Nevada Senate, 2018\u2013Present; Nevada Assembly, 2008\u20132014",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "8",
+     "service_start": "2018-11-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2008"
+   ],
+   "earliest_service": 2008
+  },
+  "8d28af6f-1007-48f6-beb9-f81e33d6fd81": {
+   "full_name": "Melanie Scheible",
+   "seat": "upper-9",
+   "page": "https://www.leg.state.nv.us/App/Legislator/A/Senate/Current/9",
+   "page_name": "Melanie Scheible",
+   "page_ranges": {
+    "upper": [
+     [
+      2018,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Nevada Senate, 2018\u2013Present",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "9",
+     "service_start": "2018-11-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2018
+  },
+  "7b4022ca-9722-4947-a369-ee0e528b1af9": {
+   "full_name": "Fabian Do\u00f1ate",
+   "seat": "upper-10",
+   "page": "https://www.leg.state.nv.us/App/Legislator/A/Senate/Current/10",
+   "page_name": "Fabian Do\u00f1ate",
+   "page_ranges": {
+    "upper": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Nevada Senate, 2021\u2013Present",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "10",
+     "service_start": "2021-02-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "3df50c30-f39c-4cd9-a188-c9082a67daa9": {
+   "full_name": "Lori Rogich",
+   "seat": "upper-11",
+   "page": "https://www.leg.state.nv.us/App/Legislator/A/Senate/Current/11",
+   "page_name": "Lori Rogich",
+   "page_ranges": {
+    "upper": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Nevada Senate, 2024\u2013Present",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "11",
+     "service_start": "2024-11-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "0e6e4089-78fe-4090-a5d9-0541c3ec45c8": {
+   "full_name": "Julie Pazina",
+   "seat": "upper-12",
+   "page": "https://www.leg.state.nv.us/App/Legislator/A/Senate/Current/12",
+   "page_name": "Julie Pazina",
+   "page_ranges": {
+    "upper": [
+     [
+      2022,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Nevada Senate, 2022\u2013Present",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "12",
+     "service_start": "2022-11-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2022
+  },
+  "0e80946b-8f57-43b7-af44-3c1c8469a51c": {
+   "full_name": "Skip Daly",
+   "seat": "upper-13",
+   "page": "https://www.leg.state.nv.us/App/Legislator/A/Senate/Current/13",
+   "page_name": "Skip Daly",
+   "page_ranges": {
+    "upper": [
+     [
+      2022,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2011,
+      2014
+     ],
+     [
+      2017,
+      2019
+     ]
+    ]
+   },
+   "page_raw": "Nevada Senate, 2022\u2013Present; Nevada Assembly, 2011\u20132014 and 2017\u20132019",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "13",
+     "service_start": "2022-11-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "13",
+     "service_start": "2016-11-09",
+     "start_precision": "day",
+     "service_end": "2020-11-03",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    },
+    {
+     "chamber": "upper",
+     "district": "13",
+     "service_start": "2010-11-03",
+     "start_precision": "day",
+     "service_end": "2014-11-04",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [
+    "lower from 2011"
+   ],
+   "earliest_service": 2011
+  },
+  "d7d372d1-e08e-4760-97bd-9edce9ffda05": {
+   "full_name": "Ira Hansen",
+   "seat": "upper-14",
+   "page": "https://www.leg.state.nv.us/App/Legislator/A/Senate/Current/14",
+   "page_name": "Ira Hansen",
+   "page_ranges": {
+    "upper": [
+     [
+      2018,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2011,
+      2017
+     ]
+    ]
+   },
+   "page_raw": "Nevada Senate, 2018\u2013Present; Nevada Assembly, 2011\u20132017",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "14",
+     "service_start": "2018-11-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2011"
+   ],
+   "earliest_service": 2011
+  },
+  "49ac6935-2444-4ce9-8e84-545c6f6209f0": {
+   "full_name": "Angela D. Taylor",
+   "seat": "upper-15",
+   "page": "https://www.leg.state.nv.us/App/Legislator/A/Senate/Current/15",
+   "page_name": "Angela D. Taylor",
+   "page_ranges": {
+    "upper": [
+     [
+      2024,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2022,
+      2024
+     ]
+    ]
+   },
+   "page_raw": "Nevada Senate, 2024\u2013Present; Nevada Assembly, 2022\u20132024",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "15",
+     "service_start": "2024-11-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2022"
+   ],
+   "earliest_service": 2022
+  },
+  "c68dd099-1804-45bf-a1da-2cffba356e78": {
+   "full_name": "Lisa Krasner",
+   "seat": "upper-16",
+   "page": "https://www.leg.state.nv.us/App/Legislator/A/Senate/Current/16",
+   "page_name": "Lisa Krasner",
+   "page_ranges": {
+    "upper": [
+     [
+      2022,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2017,
+      2022
+     ]
+    ]
+   },
+   "page_raw": "Nevada Senate, 2022\u2013Present; Nevada Assembly, 2017\u20132022",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "16",
+     "service_start": "2022-11-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2017"
+   ],
+   "earliest_service": 2017
+  },
+  "c177ae7c-9da4-4ae4-9704-3fc9004427f2": {
+   "full_name": "Robin L. Titus",
+   "seat": "upper-17",
+   "page": "https://www.leg.state.nv.us/App/Legislator/A/Senate/Current/17",
+   "page_name": "Robin L. Titus",
+   "page_ranges": {
+    "upper": [
+     [
+      2022,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2015,
+      2021
+     ]
+    ]
+   },
+   "page_raw": "Nevada Senate, 2022\u2013Present; Nevada Assembly, 2015\u20132021",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "17",
+     "service_start": "2022-11-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2015"
+   ],
+   "earliest_service": 2015
+  },
+  "129ebeb5-0bb7-489d-998c-53bea72fb1ba": {
+   "full_name": "John C. Steinbeck",
+   "seat": "upper-18",
+   "page": "https://www.leg.state.nv.us/App/Legislator/A/Senate/Current/18",
+   "page_name": "John C. Steinbeck",
+   "page_ranges": {
+    "upper": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Nevada Senate, 2024\u2013Present",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "18",
+     "service_start": "2024-11-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "778791c2-f947-42db-81e9-ba3bc1ff931f": {
+   "full_name": "John Ellison",
+   "seat": "upper-19",
+   "page": "https://www.leg.state.nv.us/App/Legislator/A/Senate/Current/19",
+   "page_name": "John Ellison",
+   "page_ranges": {
+    "upper": [
+     [
+      2024,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2010,
+      2022
+     ]
+    ]
+   },
+   "page_raw": "Nevada Senate, 2024\u2013Present; Nevada Assembly, 2010\u20132022",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "19",
+     "service_start": "2024-11-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2010"
+   ],
+   "earliest_service": 2010
+  },
+  "6cffc86c-7d40-4fd9-8690-51d6d33ff1e4": {
+   "full_name": "Danielle Gallant",
+   "seat": "upper-20",
+   "page": "https://www.leg.state.nv.us/App/Legislator/A/Senate/Current/20",
+   "page_name": "Danielle Gallant",
+   "page_ranges": {
+    "upper": [
+     [
+      2026,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2023,
+      2025
+     ]
+    ]
+   },
+   "page_raw": "Nevada Senate, 2026\u2013Present; Nevada Assembly, 2023\u20132025",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "20",
+     "service_start": "2026-11-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2023"
+   ],
+   "earliest_service": 2023
+  },
+  "3a17cd52-2112-453f-9fbe-0799235072a6": {
+   "full_name": "James Ohrenschall",
+   "seat": "upper-21",
+   "page": "https://www.leg.state.nv.us/App/Legislator/A/Senate/Current/21",
+   "page_name": "James Ohrenschall",
+   "page_ranges": {
+    "upper": [
+     [
+      2018,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2007,
+      2017
+     ]
+    ]
+   },
+   "page_raw": "Nevada Senate, 2018\u2013Present; Nevada Assembly, 2007\u20132017",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "21",
+     "service_start": "2018-11-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2007"
+   ],
+   "earliest_service": 2007
+  },
+  "e7945f1f-901f-42c6-aa26-24df1d75ec07": {
+   "full_name": "Alexis Elizabeth Esparza",
+   "seat": "lower-1",
+   "page": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/1",
+   "page_name": "Alexis E. Esparza",
+   "page_ranges": {
+    "lower": [
+     [
+      2027,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "Nevada Assembly, 2027",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "1",
+     "service_start": "2026-11-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2027
+  },
+  "1ef65d9d-663b-4e0c-b2f6-99080588aef7": {
+   "full_name": "Kamilah Bywaters",
+   "seat": "lower-2",
+   "page": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/2",
+   "page_name": "Kamilah A.. Bywaters",
+   "page_ranges": {
+    "lower": [
+     [
+      2027,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "Nevada Assembly, 2027",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "2",
+     "service_start": "2026-11-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2027
+  },
+  "cf10bc97-9e95-4999-ae4b-150efd546516": {
+   "full_name": "Eileen Eady",
+   "seat": "lower-4",
+   "page": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/4",
+   "page_name": "Eileen Eady",
+   "page_ranges": {
+    "lower": [
+     [
+      2027,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "Nevada Assembly, 2027",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "4",
+     "service_start": "2026-11-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2027
+  },
+  "bc0a9215-e2dc-46a2-b325-80d90281847d": {
+   "full_name": "Brittney M. Miller",
+   "seat": "lower-5",
+   "page": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/5",
+   "page_name": "Brittney M. Miller",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "Nevada Assembly, 2017-2027",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "5",
+     "service_start": "2016-11-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "b61f2aa3-62c2-41fb-a8e9-a0589a8ee005": {
+   "full_name": "Jovan A. Jackson",
+   "seat": "lower-6",
+   "page": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/6",
+   "page_name": "Jovan A. Jackson",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "Nevada Assembly, 2025-2027",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "6",
+     "service_start": "2024-11-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "7fa43c49-867d-4469-b338-970fb2121217": {
+   "full_name": "Cameron Miller",
+   "seat": "lower-7",
+   "page": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/7",
+   "page_name": "C.H. Miller",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2023
+     ],
+     [
+      2027,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "Nevada Assembly, 2021-2023 and 2027",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "7",
+     "service_start": "2026-11-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "7",
+     "service_start": "2020-11-04",
+     "start_precision": "day",
+     "service_end": "2023-10-30",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "d2c7f3e5-d0c9-40d1-8527-49f2e41e015b": {
+   "full_name": "Duy Nguyen",
+   "seat": "lower-8",
+   "page": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/8",
+   "page_name": "Duy Nguyen",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "Nevada Assembly, 2023-2027",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "8",
+     "service_start": "2022-11-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "d7fc5a2d-7512-4db8-ae39-6dfc5e540244": {
+   "full_name": "Ryan Hampton",
+   "seat": "lower-9",
+   "page": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/9",
+   "page_name": "Ryan Hampton",
+   "page_ranges": {
+    "lower": [
+     [
+      2027,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "Nevada Assembly, 2027",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "9",
+     "service_start": "2026-11-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2027
+  },
+  "aa172507-de77-4525-a765-220237c1a9be": {
+   "full_name": "Venise Karris",
+   "seat": "lower-10",
+   "page": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/10",
+   "page_name": "Venise Karris",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "Nevada Assembly, 2025-2027",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "10",
+     "service_start": "2024-11-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "1a9f683e-4ead-49fe-b6b3-30d6379738d4": {
+   "full_name": "Cinthia Zerme\u00f1o Moore",
+   "seat": "lower-11",
+   "page": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/11",
+   "page_name": "Cinthia Zerme\u00f1o Moore",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "Nevada Assembly, 2025-2027",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "11",
+     "service_start": "2024-11-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "32278145-a538-4cb7-8a2e-d0a571e2b0b5": {
+   "full_name": "Max E. Carter II",
+   "seat": "lower-12",
+   "page": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/12",
+   "page_name": "Max E. Carter, II",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "Nevada Assembly, 2023-2027",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "12",
+     "service_start": "2022-11-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "23d205ae-9a2c-4ff9-a669-8e9e96818ec2": {
+   "full_name": "Daniel Andrews",
+   "seat": "lower-13",
+   "page": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/13",
+   "page_name": "Daniel J. Andrews",
+   "page_ranges": {
+    "lower": [
+     [
+      2027,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "Nevada Assembly, 2027",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "13",
+     "service_start": "2026-11-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2027
+  },
+  "80bf7387-2917-464f-a9e1-58d136fa2b0b": {
+   "full_name": "Erica Mosca",
+   "seat": "lower-14",
+   "page": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/14",
+   "page_name": "Erica V. Mosca",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "Nevada Assembly, 2023-2027",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "14",
+     "service_start": "2022-11-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "40d42063-72d1-49e3-a927-3766c5d3364a": {
+   "full_name": "Miguel D\u00e1vila",
+   "seat": "lower-15",
+   "page": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/15",
+   "page_name": "Miguel D\u00e1vila",
+   "page_ranges": {
+    "lower": [
+     [
+      2027,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "Nevada Assembly, 2027",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "15",
+     "service_start": "2026-11-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2027
+  },
+  "4e31c709-96b4-4938-b01f-d8ba4ff474c8": {
+   "full_name": "Cecelia Gonz\u00e1lez",
+   "seat": "lower-16",
+   "page": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/16",
+   "page_name": "Cecelia Gonz\u00e1lez",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "Nevada Assembly, 2021-2027",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "16",
+     "service_start": "2020-11-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "f59700c8-d453-425a-b3f9-f1189d87a976": {
+   "full_name": "Linda F. Hunt",
+   "seat": "lower-17",
+   "page": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/17",
+   "page_name": "Linda F. Hunt",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "Nevada Assembly, 2025-2027",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "17",
+     "service_start": "2024-11-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "c7fe9357-446f-4998-816a-dbfdd8b319ef": {
+   "full_name": "Venicia Considine",
+   "seat": "lower-18",
+   "page": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/18",
+   "page_name": "Venicia Considine",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "Nevada Assembly, 2021-2027",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "18",
+     "service_start": "2020-11-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "11602abe-4866-483f-bcf6-1473de7d4e7d": {
+   "full_name": "Jason Patchett",
+   "seat": "lower-19",
+   "page": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/19",
+   "page_name": "Jason B.. Patchett",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "Nevada Assembly, 2025-2027",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "19",
+     "service_start": "2025-11-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "90572ea8-acf1-4896-8b3d-8efdbd26ad58": {
+   "full_name": "David Orentlicher",
+   "seat": "lower-20",
+   "page": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/20",
+   "page_name": "David Orentlicher",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "Nevada Assembly, 2021-2027",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "20",
+     "service_start": "2020-11-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "20",
+     "service_start": "2002-11-06",
+     "start_precision": "day",
+     "service_end": "2008-11-05",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "10957d22-c1ca-4a44-bddb-5bd606b12b76": {
+   "full_name": "Elaine H. Marzola",
+   "seat": "lower-21",
+   "page": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/21",
+   "page_name": "Elaine H. Marzola",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "Nevada Assembly, 2021-2027",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "21",
+     "service_start": "2020-11-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "c7a1f3e2-5b84-4d96-a0e7-3f81d2c6b459": {
+   "full_name": "Shenea Booth",
+   "seat": "lower-22",
+   "page": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/22",
+   "page_name": "Shenea Booth",
+   "page_ranges": {
+    "lower": [
+     [
+      2027,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "Nevada Assembly, 2027",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "22",
+     "service_start": "2026-11-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2027
+  },
+  "35bff896-c959-4b6d-b886-d052655db8ea": {
+   "full_name": "Denise Daniels Fanning",
+   "seat": "lower-23",
+   "page": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/23",
+   "page_name": "Denise Daniels Fanning",
+   "page_ranges": {
+    "lower": [
+     [
+      2027,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "Nevada Assembly, 2027",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "23",
+     "service_start": "2026-11-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2027
+  },
+  "0181ed7a-410b-4dfe-b0ea-411ffd0f5720": {
+   "full_name": "Erica P. Roth",
+   "seat": "lower-24",
+   "page": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/24",
+   "page_name": "Erica P. Roth",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "Nevada Assembly, 2025-2027",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "24",
+     "service_start": "2024-11-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "086ad172-94bb-4460-8984-4f5b7fa4d2a5": {
+   "full_name": "Selena La Rue Hatch",
+   "seat": "lower-25",
+   "page": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/25",
+   "page_name": "Selena La Rue Hatch",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "Nevada Assembly, 2023-2027",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "25",
+     "service_start": "2022-11-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "b1499860-79d4-43b3-878c-def5f28037d8": {
+   "full_name": "Rich DeLong",
+   "seat": "lower-26",
+   "page": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/26",
+   "page_name": "Rich DeLong",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "Nevada Assembly, 2023-2027",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "26",
+     "service_start": "2022-11-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "74f07f06-747c-4e6a-adf3-68133bd2ccbc": {
+   "full_name": "Heather Goulding",
+   "seat": "lower-27",
+   "page": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/27",
+   "page_name": "Heather Goulding",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "Nevada Assembly, 2025-2027",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "27",
+     "service_start": "2024-11-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "3af59cfd-8cd6-4fc3-8c8c-82b07a10af69": {
+   "full_name": "Reuben D'Silva",
+   "seat": "lower-28",
+   "page": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/28",
+   "page_name": "Reuben D'Silva",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "Nevada Assembly, 2023-2027",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "28",
+     "service_start": "2022-11-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "0192e29f-f555-4537-9d6f-7a38c56aa3dd": {
+   "full_name": "Alex J. Pereszlenyi",
+   "seat": "lower-29",
+   "page": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/29",
+   "page_name": "Alex J. Pereszlenyi",
+   "page_ranges": {
+    "lower": [
+     [
+      2027,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "Nevada Assembly, 2027",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "29",
+     "service_start": "2026-11-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2027
+  },
+  "4e6d26a0-747c-4ccd-8f83-384732c0f34a": {
+   "full_name": "Natha C. Anderson",
+   "seat": "lower-30",
+   "page": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/30",
+   "page_name": "Natha C. Anderson",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "Nevada Assembly, 2021-2027",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "30",
+     "service_start": "2020-11-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "7c364920-62ba-4ae8-b982-739656b58f51": {
+   "full_name": "Jill Dickman",
+   "seat": "lower-31",
+   "page": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/31",
+   "page_name": "Jill Dickman",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2016
+     ],
+     [
+      2021,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "Nevada Assembly, 2015-2016 and 2021-2027",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "31",
+     "service_start": "2020-11-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "31",
+     "service_start": "2014-11-05",
+     "start_precision": "day",
+     "service_end": "2016-11-09",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "ed5a5666-f5de-4b3e-aac9-34dca26eeb38": {
+   "full_name": "Alexis M. Hansen",
+   "seat": "lower-32",
+   "page": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/32",
+   "page_name": "Alexis M. Hansen",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "Nevada Assembly, 2019-2027",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "32",
+     "service_start": "2018-11-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "9dc6edd9-7406-476c-82b7-bee3f2865bcc": {
+   "full_name": "Bert K. Gurr",
+   "seat": "lower-33",
+   "page": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/33",
+   "page_name": "Bert K. Gurr",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "Nevada Assembly, 2023-2027",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "33",
+     "service_start": "2022-11-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "55db18bd-c4ed-487a-a5cf-6b672e5376b5": {
+   "full_name": "Hanadi Nadeem",
+   "seat": "lower-34",
+   "page": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/34",
+   "page_name": "Hanadi Nadeem",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "Nevada Assembly, 2025-2027",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "34",
+     "service_start": "2024-11-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "b8b63078-c451-4956-8c73-6eed933d1358": {
+   "full_name": "Joe Spica",
+   "seat": "lower-35",
+   "page": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/35",
+   "page_name": "Joe Spica",
+   "page_ranges": {
+    "lower": [
+     [
+      2027,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "Nevada Assembly, 2027",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "35",
+     "service_start": "2026-11-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2027
+  },
+  "1172767a-6b61-44e7-a372-8455711046bc": {
+   "full_name": "Gregory T. Hafen II",
+   "seat": "lower-36",
+   "page": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/36",
+   "page_name": "Gregory T. Hafen, II",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "Nevada Assembly, 2019-2027",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "36",
+     "service_start": "2018-12-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "06693066-c852-424f-b3f5-925edee51743": {
+   "full_name": "Shea M. Backus",
+   "seat": "lower-37",
+   "page": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/37",
+   "page_name": "Shea M. Backus",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2019
+     ],
+     [
+      2023,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "Nevada Assembly, 2019 and 2023-2027",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "37",
+     "service_start": "2022-11-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "37",
+     "service_start": "2018-11-07",
+     "start_precision": "day",
+     "service_end": "2020-11-03",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "36cba838-66a0-497c-a0c9-56f6f917f6c7": {
+   "full_name": "Gregory S. Koenig",
+   "seat": "lower-38",
+   "page": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/38",
+   "page_name": "Gregory S. Koenig",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "Nevada Assembly, 2023-2027",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "38",
+     "service_start": "2022-11-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "5d544706-96b9-4eb6-8a45-1294d909f113": {
+   "full_name": "Blayne Osborn",
+   "seat": "lower-39",
+   "page": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/39",
+   "page_name": "Blayne Osborn",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "Nevada Assembly, 2025-2027",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "39",
+     "service_start": "2025-11-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "37fbc68b-ec78-47cb-8a57-cf748ee08401": {
+   "full_name": "Julie A. Butler",
+   "seat": "lower-40",
+   "page": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/40",
+   "page_name": "Julie Butler",
+   "page_ranges": {
+    "lower": [
+     [
+      2027,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "Nevada Assembly, 2027",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "40",
+     "service_start": "2026-11-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2027
+  },
+  "d6515b86-0c09-4dfe-af25-fd2d7885ad6e": {
+   "full_name": "Vinny Spotleson",
+   "seat": "lower-41",
+   "page": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/41",
+   "page_name": "Vinny Spotleson",
+   "page_ranges": {
+    "lower": [
+     [
+      2027,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "Nevada Assembly, 2027",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "41",
+     "service_start": "2026-11-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2027
+  },
+  "190de314-e976-4df7-bad9-b3cdc0f2d887": {
+   "full_name": "Tracy Brown-May",
+   "seat": "lower-42",
+   "page": "https://www.leg.state.nv.us/App/Legislator/A/Assembly/Current/42",
+   "page_name": "Tracy Brown-May",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "Nevada Assembly, 2021-2027",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "42",
+     "service_start": "2021-02-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  }
+ }
+}
