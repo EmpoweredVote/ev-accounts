@@ -99,14 +99,13 @@ government has one primary id, and only links made by seat or by a trusted id ma
     (`source = 'cicero'`, 105), plus 26 rows in the same ranges whose `source` was relabelled. Neither
     vendor is a primary id at any level, and with both feeds retired no link can be re-checked by
     seat or crosswalk, so they are not copied into the map.
-  - **One row holds `0`**, which the Go server used for "none".
+  - **One row held `0`**, which the Go server used for "none". `CA_0493` set it to NULL.
 
-  The values are unique (three identical unique indexes). The public API still returns the column and
+  The values are unique (one unique constraint since `CA_0494` dropped two identical copies). The public API still returns the column and
   the partner CSV export ships it flagged `external_id_is_synthetic`; no vote, bill or research reader
   joins on it. `chambers.external_id` and `districts.external_id` have the same history (positive =
-  BallotReady position id or Cicero chamber/district key). A column comment saying so is proposed in
-  the ID-7 note (`.planning/research/bill-history/politicians-external-id.md`, local planning folder);
-  it is not applied.
+  BallotReady position id or Cicero chamber/district key). `CA_0493` (applied 2026-12-05) writes this
+  into a comment on each of the three columns.
 
 ### 3. Secondary ids are linked through the primary id
 
