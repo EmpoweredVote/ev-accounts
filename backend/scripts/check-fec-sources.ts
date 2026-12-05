@@ -1,12 +1,13 @@
 import 'dotenv/config';
 import { pool } from '../src/lib/db.js';
+import { trustedBioguideSql } from '../src/lib/memberIds.js';
 
 async function main() {
   // Check all fec sources
   const sources = await pool.query(`
     SELECT
       p.full_name,
-      p.bioguide_id,
+      ${trustedBioguideSql('p.id')} AS bioguide_id,
       c.name AS chamber,
       o.representing_state,
       ps.source_system,
@@ -15,7 +16,8 @@ async function main() {
       ps.notes
     FROM transparent_motivations.politician_sources ps
     JOIN essentials.politicians p ON p.id = ps.essentials_politician_id
-    JOIN essentials.offices o ON o.politician_id = p.id
+    JOIN essentials.office_current_holder och ON och.politician_id = p.id
+    JOIN essentials.offices o ON o.id = och.office_id
     JOIN essentials.chambers c ON c.id = o.chamber_id
     WHERE ps.source_system LIKE 'fec%'
       AND p.is_active = true
@@ -53,7 +55,8 @@ async function main() {
   const total = await pool.query(`
     SELECT COUNT(DISTINCT p.id) as cnt
     FROM essentials.politicians p
-    JOIN essentials.offices o ON o.politician_id = p.id
+    JOIN essentials.office_current_holder och ON och.politician_id = p.id
+    JOIN essentials.offices o ON o.id = och.office_id
     JOIN essentials.chambers c ON c.id = o.chamber_id
     WHERE p.is_active = true
       AND p.is_vacant = false

@@ -20,6 +20,14 @@ Party is never stored. Members with no politician row stay unlinked.
 """
 import os, subprocess, sys, json
 
+# Bioguide ids from the id map only (ADR 0009 § 1, § 4): politicians.bioguide_id is a copy being retired, and a
+# `name` row is a lead, never a link. Copied in each script because `python3 -I` cannot import a sibling file;
+# memberIds.test.ts checks every copy against TRUSTED_BIOGUIDE_ROWS_SQL.
+TRUSTED_BIOGUIDE_SQL = (
+    "select politician_id, id_value as bioguide from essentials.legislative_politician_id_map "
+    "where id_type = 'bioguide' and match_method in ('seat', 'id_crosswalk', 'manual')"
+)
+
 def run_psql(cmd, **kw):
     """subprocess.run for psql that never prints the command (it holds the DB password)."""
     try:
@@ -119,11 +127,8 @@ delete from essentials.legislative_bills where id in (select id from old_rows wh
 
 -- bioguide -> politician, only when unambiguous
 create temp table bg on commit drop as
-select bioguide, min(pid::text)::uuid as pid from (
-  select bioguide_id as bioguide, id as pid from essentials.politicians where bioguide_id is not null and bioguide_id <> ''
-  union
-  select id_value, politician_id from essentials.legislative_politician_id_map where id_type='bioguide') x
-group by bioguide having count(distinct pid) = 1;
+select bioguide, min(politician_id::text)::uuid as pid from ({TRUSTED_BIOGUIDE_SQL}) x
+group by bioguide having count(distinct politician_id) = 1;
 
 insert into essentials.legislative_bills
   (session_id, external_id, jurisdiction, number, title, summary, raw_status, status_label, sponsor_id,
@@ -143,11 +148,6 @@ join bg on bg.bioguide=c.bioguide
 on conflict do nothing;
 
 -- id map: bioguide ids we hold on politicians but not yet in the map
-insert into essentials.legislative_politician_id_map (politician_id, id_type, id_value, verified_at, source)
-select bg.pid, 'bioguide', bg.bioguide, now(), 'congress-bulk'
-from bg
-where exists (select 1 from essentials.politicians p where p.id=bg.pid and p.bioguide_id=bg.bioguide)
-on conflict do nothing;
 
 \echo '== results (inside the transaction)'
 select 'federal bills' as what, count(*) from essentials.legislative_bills where jurisdiction='federal'
@@ -178,7 +178,7 @@ def main():
     os.makedirs(bk, exist_ok=True)
     nb, nc = write_tsv(out)
     with open(os.path.join(out, 'apply.sql'), 'w') as f:
-        f.write(SQL.format(bk=bk, out=out, commit='true' if commit else 'false'))
+        f.write(SQL.format(TRUSTED_BIOGUIDE_SQL=TRUSTED_BIOGUIDE_SQL, bk=bk, out=out, commit='true' if commit else 'false'))
     print(f'wrote {out}/apply.sql, {nb} bills, {nc} cosponsor links (before matching)')
     if commit or rehearse:
         run_psql(['psql', os.environ['DATABASE_URL'], '-X', '-f', os.path.join(out, 'apply.sql')])

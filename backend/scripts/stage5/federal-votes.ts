@@ -50,6 +50,7 @@ import { houseRollCallIsFor, houseRollCallLineFor, parseRollCallLine } from '../
 import { InstrumentSchema, type Instrument, type Vote } from '../lib/sourceStore.js';
 import { instrumentBill } from '../lib/federalTableVotes.js';
 import { readTableRollCalls } from '../lib/federalTableRead.js';
+import { TRUSTED_BIOGUIDE_ROWS_SQL } from '../../src/lib/memberIds.js';
 import { findStoreVote, markActs, pageDecisions, planCitations, voteKey, type NeedsEntry, type PageAct, type SeatedVote, type Unmapped } from './federalVotesPlan.js';
 import { readCsv } from './lib.js';
 
@@ -132,7 +133,9 @@ if (ids.length) {
       try {
         await client.query("SET LOCAL statement_timeout = '20s'");
         const res = await client.query(
-          'SELECT id::text AS id, bioguide_id FROM essentials.politicians WHERE id = ANY($1::uuid[]) AND bioguide_id IS NOT NULL',
+          // Trusted id-map rows only (ADR 0009 § 4): a name-matched bioguide id never carries a federal record.
+          `SELECT bm.politician_id::text AS id, bm.bioguide AS bioguide_id FROM (${TRUSTED_BIOGUIDE_ROWS_SQL}) bm
+            WHERE bm.politician_id = ANY($1::uuid[])`,
           [ids],
         );
         for (const x of res.rows) bioguide.set(x.id, x.bioguide_id);

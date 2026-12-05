@@ -24,6 +24,7 @@
  */
 
 import { pool } from './db.js';
+import { trustedBioguideSql } from './memberIds.js';
 import { createSource } from './campaignFinanceService.js';
 import { acquireFecSlot } from './fecRateLimiter.js';
 import { currentFecCycle, fecCycleOf } from './fecCycle.js';
@@ -385,7 +386,7 @@ export async function getUnmatchedFederalPoliticians(): Promise<UnmatchedPolitic
     `SELECT DISTINCT ON (p.id)
        p.id,
        p.full_name,
-       p.bioguide_id,
+       ${trustedBioguideSql('p.id')} AS bioguide_id,
        c.name AS chamber_name,
        o.representing_state,
        (seat.via_race OR COALESCE(o.title, '') ILIKE 'Candidate for%') AS is_candidate,
