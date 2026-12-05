@@ -1,5 +1,5 @@
 -- CA_0497 — Monroe County IN: seat the Perry Township Trustee (Leon Gordon) and the Polk Township Trustee
--- (Scott E Smith). Created 2026-12-05 with Chris Andrews. Steward slot CA_0497, claim county:18105.
+-- (Scott E Smith); close Smith's Polk Township Board term at 2022-12-31. Created 2026-12-05 with Chris Andrews. Steward slot CA_0497, claim county:18105.
 -- Council-label plan, handoff 3 (follow-up to CA_0471 / #1810).
 --
 -- WHY
@@ -50,19 +50,31 @@
 --   1. seat_officeholder(6dd8a7fd, Gordon, 2026-02-03, how_started 'appointed').
 --   2. seat_officeholder(11be4cdb, Smith, 2023-01-01, 'elected', precision 'year').
 --   3. is_vacant = false, vacant_since = NULL on both (already so; written because seat_officeholder never clears it).
+--   4. Close Smith's Polk Township Board term (office 920d7d40) at 2022-12-31, how_ended 'unknown'. B60429 shows him on
+--      the board in November 2022; from 2023-01-01 he is trustee, and a trustee is not a board member. No source says
+--      how the board seat ended, hence 'unknown'. The county directory still lists him on the board too: stale there.
+--      Who has held that board seat since 2023 is NOT sourced: the office is left with no holder and is NOT flagged
+--      vacant (not proven vacant). Polk's board keeps two seated members (Vic Streiff, Warren Kilmer), so the
+--      district still resolves. Its term row stays, so occupancy drift does not move for it.
 --
--- OLD VALUES. office_terms: no row changes; two rows are inserted (reverse: DELETE the two terms whose source starts
---   'CA_0497'). offices (both before and after): is_vacant false, vacant_since NULL.
+-- OLD VALUES. Two office_terms rows are inserted (reverse: DELETE the two terms whose source starts 'CA_0497').
+--   One row changes, Smith's board term; reverse with UPDATE ... SET term_end = NULL, how_ended = NULL, source = <old>:
+--   {"id":"82487f21-ec29-4f42-a003-b4ec1e3cded2","office_id":"920d7d40-82a0-4e1c-b101-541e33e0cb44",
+--    "politician_id":"4e663791-4b3a-4df3-8cd1-aff5a133d100","term_start":null,"term_end":null,"start_precision":"unknown",
+--    "how_started":null,"how_ended":null,"source":"backfill from essentials.offices.politician_id (ADR 0002 phase 2, migration 1459)"}
+--   offices (both trustee offices, before and after): is_vacant false, vacant_since NULL.
 --   Untouched, recorded for the reader: Combs {"id":"f12f0e40-67a0-4afb-9298-84176ff5f0a2","term_end":"2026-01-06",
---   "how_ended":"died"}; Smith's board term {"id":"82487f21-ec29-4f42-a003-b4ec1e3cded2","office_id":
---   "920d7d40-82a0-4e1c-b101-541e33e0cb44","term_start":null,"term_end":null}.
+--   "how_ended":"died"}.
 --
 -- GATE
 --   Pre: expected ids carry the expected names and are active; neither office is held; 6dd8a7fd's only term is Combs's,
---   closed 2026-01-06; 11be4cdb has no term; Gordon has no term. A second run refuses with "already applied".
+--   closed 2026-01-06; 11be4cdb has no term; Gordon has no term; Smith's board term is open, undated, on the Polk
+--   board office, and is that office's only term. A second run refuses with "already applied".
 --   Post: the view resolves Gordon on 6dd8a7fd and Smith on 11be4cdb; Combs's term unchanged; nobody holds Perry on
 --   2026-01-20 (the gap); both offices is_vacant = false; drift unflagged falls by exactly 1 and flagged does not move;
---   both trustee districts carry an ACTIVE holder (the DEAD_GEOGRAPHY predicate of check-address-reachability.mjs).
+--   both trustee districts carry an ACTIVE holder (the DEAD_GEOGRAPHY predicate of check-address-reachability.mjs);
+--   Smith's board term ends 2022-12-31 and he holds no Polk board seat today; the Polk board district still has 2
+--   active holders and its board office is not flagged vacant.
 --   Tamper controls, one change each, each watched failing on its own gate (see the PR).
 --   ▶ Same PR removes the in|LOCAL_EXEC bucket from address-reachability-baseline.json. Apply before merging: the
 --   check runs on master push against live prod.
@@ -109,6 +121,15 @@ BEGIN
     RAISE EXCEPTION 'CA_0497: unexpected terms: Polk office %, Gordon %, Perry office % (Combs closed 2026-01-06: %)',
       n_terms_polk, n_terms_gordon, n_perry, n_combs;
   END IF;
+
+  IF (SELECT count(*) FROM essentials.office_terms t JOIN essentials.offices o ON o.id = t.office_id
+       WHERE t.office_id = '920d7d40-82a0-4e1c-b101-541e33e0cb44') <> 1
+     OR NOT EXISTS (SELECT 1 FROM essentials.office_terms t JOIN essentials.offices o ON o.id = t.office_id
+                     WHERE t.id = '82487f21-ec29-4f42-a003-b4ec1e3cded2' AND t.office_id = '920d7d40-82a0-4e1c-b101-541e33e0cb44'
+                       AND t.politician_id = '4e663791-4b3a-4df3-8cd1-aff5a133d100' AND o.title = 'Monroe County: Polk Township Board'
+                       AND t.term_start IS NULL AND t.term_end IS NULL) THEN
+    RAISE EXCEPTION 'CA_0497: Smith''s Polk board term is not the single open, undated term on office 920d7d40';
+  END IF;
 END $$;
 
 SELECT essentials.seat_officeholder(
@@ -127,6 +148,12 @@ SELECT essentials.seat_officeholder(
 
 UPDATE essentials.offices SET is_vacant = false, vacant_since = NULL
  WHERE id IN (SELECT office_id FROM _ca0497_seat);
+
+UPDATE essentials.office_terms
+   SET term_end = DATE '2022-12-31', how_ended = 'unknown',
+       source = source || ' | CA_0497: closed 2022-12-31; board member per SBOA B60429 (2022-11-09), Polk Township '
+                       || 'Trustee from 2023 (Monroe County 2022 General Election results)'
+ WHERE id = '82487f21-ec29-4f42-a003-b4ec1e3cded2' AND term_end IS NULL;
 
 -- Post-verify.
 DO $$
@@ -166,7 +193,23 @@ BEGIN
                       WHERE o.district_id = s.district_id);
   IF n_dead <> 0 THEN RAISE EXCEPTION 'CA_0497: % of 2 trustee districts still have no active holder', n_dead; END IF;
 
-  RAISE NOTICE 'CA_0497: Gordon (Perry) and Smith (Polk) seated; drift unflagged % -> %', u0, u1;
+  IF NOT EXISTS (SELECT 1 FROM essentials.office_terms WHERE id = '82487f21-ec29-4f42-a003-b4ec1e3cded2'
+                   AND term_end = DATE '2022-12-31' AND how_ended = 'unknown') THEN
+    RAISE EXCEPTION 'CA_0497: Smith''s Polk board term is not closed at 2022-12-31';
+  END IF;
+  IF EXISTS (SELECT 1 FROM essentials.office_current_holder och JOIN essentials.offices o ON o.id = och.office_id
+              WHERE och.politician_id = '4e663791-4b3a-4df3-8cd1-aff5a133d100' AND o.title ILIKE '%Township Board%') THEN
+    RAISE EXCEPTION 'CA_0497: Smith still resolves as a Polk board member';
+  END IF;
+  IF (SELECT count(DISTINCT och.politician_id) FROM essentials.offices o
+        JOIN essentials.office_current_holder och ON och.office_id = o.id
+        JOIN essentials.politicians p ON p.id = och.politician_id AND p.is_active
+       WHERE o.district_id = (SELECT district_id FROM essentials.offices WHERE id = '920d7d40-82a0-4e1c-b101-541e33e0cb44')) <> 2
+     OR (SELECT is_vacant FROM essentials.offices WHERE id = '920d7d40-82a0-4e1c-b101-541e33e0cb44') THEN
+    RAISE EXCEPTION 'CA_0497: Polk board district does not keep exactly 2 active holders with its seat unflagged';
+  END IF;
+
+  RAISE NOTICE 'CA_0497: Gordon (Perry) and Smith (Polk) seated, Smith''s board term closed; drift unflagged % -> %', u0, u1;
 END $$;
 
 COMMIT;
