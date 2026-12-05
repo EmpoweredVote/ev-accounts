@@ -9,5 +9,5 @@ state	openstates_identifier	classification	start_year	end_year	legiscan_session_
 WA	2017-2018	primary	2017	2018	none	openstates	we hold no LegiScan WA session before 2023-2024; LegiScan's own id for it is not looked up (backfill work never calls the LegiScan API)
 WA	2019-2020	primary	2019	2020	none	openstates	we hold no LegiScan WA session before 2023-2024; LegiScan's own id for it is not looked up (backfill work never calls the LegiScan API)
 WA	2021-2022	primary	2021	2022	none	openstates	we hold no LegiScan WA session before 2023-2024; LegiScan's own id for it is not looked up (backfill work never calls the LegiScan API)
-WA	2023-2024	primary	2023	2024	2037	legiscan	held by LegiScan (2023-2024 Washington Regular Session); moves to Open States after the overlap check (Task 3.2)
+WA	2023-2024	primary	2023	2024	2037	legiscan	held by LegiScan (2023-2024 Washington Regular Session). Stays LegiScan: a swap would lose 3,463 committee votes and 4 members' votes (Hansen, Alvarado, Chapman, Slatter) that Open States lacks; no swap may lose data (ADR 0010 § 3, ruling 2026-12-05; overlap check Task 3.2)
 WA	2025-2026	primary	2025	2026	2166	legiscan	current session: stays on the weekly LegiScan feed (ADR 0010 § 3)
