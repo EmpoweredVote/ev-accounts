@@ -82,7 +82,9 @@
 -- APPLY (geometry-heavy; do not paste through MCP), from backend/:
 --   node scripts/apply-migration-file.mjs migrations/CA_0498_pasadena_council_districts_onto_ward_map.sql
 -- AFTER APPLYING: this writes geofence_boundaries, so it bumps geofence_version (CC_0511). Warm the store:
---   npx tsx -e "const {warmGeoOverlapPairs}=await import('./src/lib/geoOverlapWarm.ts'); console.log(await warmGeoOverlapPairs())"
+--   ADMIN_INGEST_TOKEN=unused npx tsx --env-file=.env -e "(async()=>{const {warmGeoOverlapPairs}=await import('./src/lib/geoOverlapWarm.ts'); console.log(await warmGeoOverlapPairs()); process.exit(0)})()"
+--   (the CC_0519 one-liner fails: tsx -e compiles to CJS, so top-level await is refused, and the env schema wants the token).
+-- APPLIED 2026-12-05 by Chris Andrews's session; warmed straight after: version 34, 53 seeds computed, 0 failed.
 --
 -- IDEMPOTENT: a second run finds no LOCAL rows on 0656000 and the pre-check refuses with "already applied".
 
