@@ -20,6 +20,8 @@ BEGIN;
 -- Grants and RLS: unchanged (CA_0440 set them on this table).
 -- Rollback: delete the 'openstates' rows, then restore the old CHECK above.
 -- Idempotent: drops and re-adds the constraint by name.
+-- APPLIED to prod 2026-12-05 with scripts/apply-migration-file.mjs (dry run clean first). Read back: the CHECK names
+--   all four sources; row counts per source unchanged (crs_policy_area 174,207 · crs_subject 886,604 · legiscan 289,783).
 
 ALTER TABLE essentials.bill_source_subjects DROP CONSTRAINT IF EXISTS bill_source_subjects_source_check;
 ALTER TABLE essentials.bill_source_subjects
