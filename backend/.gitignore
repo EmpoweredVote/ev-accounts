@@ -20,4 +20,13 @@ data/seed-mn-counties-2026/_*
 __pycache__/
 *.py[cod]
 .pytest_cache/
-data/county-banners/
+# data/county-banners/ holds two kinds of thing and only one is disposable: ~60 MB of Commons
+# sweep output, which any machine can rebuild, and the OPERATOR'S DECISIONS, which nothing can.
+# 🔴 A WHOLE-DIRECTORY IGNORE HID THE SECOND INSIDE THE FIRST. Nebraska's 73 county decisions sat
+# in exactly one reachable place for sixteen days and were reported as work that had never been
+# done. Ignore the bulk BY NAME, the way every other data/ rule here does (`seed-*/_*`), and let
+# anything that is not plainly machine output be tracked by default.
+#   <geoid>.json  — one county's swept candidate list, rebuilt by `banners:candidates`
+#   img/          — the candidate frames, re-fetchable from Commons
+data/county-banners/**/img/
+data/county-banners/*/[0-9][0-9][0-9][0-9][0-9].json
