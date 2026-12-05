@@ -44,7 +44,10 @@ const jurisdiction = `ocd-jurisdiction/country:us/state:${state.toLowerCase()}/g
 
 const { rows } = await pool.query(
   `WITH seat AS (
-     SELECT o.id AS office_id, ch.name AS chamber, d.label AS district_label
+     SELECT o.id AS office_id, ch.name AS chamber,
+            -- Idaho keeps the House seat letter in the office title ("Representative, Seat A"), not in the district
+            -- label; Open States writes the district as "8A". Append it so the seat check can see the seat.
+            d.label || coalesce(substring(o.title from ',\\s*Seat\\s+([A-Z])$'), '') AS district_label
        FROM essentials.offices o JOIN essentials.chambers ch ON ch.id = o.chamber_id JOIN essentials.districts d ON d.id = o.district_id
       WHERE d.district_type IN ('STATE_UPPER', 'STATE_LOWER') AND upper(d.state) = $1),
    seated AS (
@@ -67,7 +70,7 @@ await pool.end();
 // "State Legislative Subdistrict 1A"), or, for a named district (MA), the name without " District".
 // districtKey() then folds case and punctuation on both sides.
 const seatDistrict = (label: string): string | null => {
-  const m = /district\s+0*(\d+[a-z]?)\b/i.exec(label);
+  const m = /district\s+0*(\d+[a-z]?)\b/i.exec(label);  // "State House District 8A" (ID: label + the title's seat letter)
   if (m) return m[1].toUpperCase();
   const name = label.replace(/\s+district$/i, '').trim();
   return name || null;
