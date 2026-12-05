@@ -61,6 +61,25 @@ describe('matchPerson — Open States id first, then seat + surname, then a uniq
     // Half of a two-part surname is still a disagreement.
     expect(matchPerson(seated('p3', 'Angela Ford', 'Tennessee Senate', '16'), [tf], ['ocd-person/tf'], types).flags).toContain('id-surname-disagrees');
   });
+  it('treats a Unicode hyphen (U+2010) as a hyphen (OH: Lawson‐Rowe in the YAML)', () => {
+    const lr = person('ocd-person/lr', 'Meredith Lawson‐Rowe', 'Lawson‐Rowe', [{ type: 'lower', district: '5', start_date: '2025-01-01', jurisdiction: J }]);
+    expect(matchPerson(seated('p1', 'Meredith R. Lawson-Rowe', 'Tennessee House of Representatives', '5'), [lr], ['ocd-person/lr'], types).os?.id).toBe('ocd-person/lr');
+  });
+  it('accepts a surname the record itself lists in a "Last, First" other name (MO Van Schoiack, TX Ramos, TX Fairly)', () => {
+    const withOther = (p: OsPerson, names: string[]): OsPerson => ({ ...p, other_names: names.map((name) => ({ name })) });
+    const vs = withOther(person('ocd-person/vs', 'Dean VanSchoiack', 'VanSchoiack', [{ type: 'lower', district: '9', start_date: '2021-01-06', jurisdiction: J }]), ['Van Schoiack, Dean', 'Dean Van Schoiack']);
+    const rr = withOther(person('ocd-person/rr', 'Ana-Maria Rodriguez Ramos', 'Rodriguez Ramos', [{ type: 'lower', district: '102', start_date: '2019-01-08', jurisdiction: J }]), ['Ramos, Ana-Maria']);
+    const cf = withOther(person('ocd-person/cf', 'Caroline Dunmoyer', 'Dunmoyer', [{ type: 'lower', district: '87', start_date: '2025-01-14', jurisdiction: J }]), ['Fairly, Caroline', 'Caroline Fairly']);
+    expect(matchPerson(seated('p1', 'Dean Van Schoiack', 'Tennessee House of Representatives', '9'), [vs], ['ocd-person/vs'], types).os?.id).toBe('ocd-person/vs');
+    expect(matchPerson(seated('p2', 'Ana-Maria Ramos', 'Tennessee House of Representatives', '102'), [rr], ['ocd-person/rr'], types).os?.id).toBe('ocd-person/rr');
+    // No id in our map: the seat, with the surname from the record's other names.
+    const m = matchPerson(seated('p3', 'Caroline Fairly', 'Tennessee House of Representatives', '87'), [cf], [], types);
+    expect(m.os?.id).toBe('ocd-person/cf');
+    expect(m.method).toBe('seat lower 87 + surname');
+    // A "First Last" other name is not read as a surname source; only the explicit "Last, First" form is.
+    const firstLast = withOther(person('ocd-person/fl', 'Caroline Dunmoyer', 'Dunmoyer', [{ type: 'lower', district: '87', start_date: '2025-01-14', jurisdiction: J }]), ['Caroline Fairly']);
+    expect(matchPerson(seated('p4', 'Caroline Fairly', 'Tennessee House of Representatives', '87'), [firstLast], ['ocd-person/fl'], types).flags).toContain('id-surname-disagrees');
+  });
   it('refuses two different ids for one person', () => {
     const m = matchPerson(seated('p1', 'Ann Smith', 'Tennessee House of Representatives', '5'), people, ['ocd-person/smith', 'ocd-person/smith2'], types);
     expect(m.os).toBeUndefined();

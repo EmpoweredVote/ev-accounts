@@ -16,7 +16,16 @@ export interface Span { chamber: Chamber; district: string; service_start: strin
 const fold = (s: string) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().trim();
 const familyOf = (p: OsPerson) => p.family_name ?? p.name.split(' ').pop()!;
 // "Turner Ford" and "Turner-Ford" are one surname (MS, 2026-12-05: three members refused over the hyphen alone).
-const unhyphen = (s: string) => s.replace(/-/g, ' ');
+// OH's YAML spells Lawson-Rowe with U+2010; any Unicode hyphen or dash counts as a hyphen (2026-12-05).
+const unhyphen = (s: string) => s.replace(/[-\u2010-\u2015]/g, ' ');
+/**
+ * Does our name carry this record's surname? Its family name, or a surname the record itself states in a "Last, First"
+ * other name ("Van Schoiack, Dean" for family VanSchoiack; "Ramos, Ana-Maria" for Rodriguez Ramos; "Fairly, Caroline"
+ * for Dunmoyer, her other surname). A "First Last" other name is not read: which words are the surname is a guess.
+ */
+const surnameAgrees = (fullName: string, p: OsPerson) =>
+  [familyOf(p), ...(p.other_names ?? []).filter((o) => o.name.includes(',')).map((o) => o.name.split(',')[0])]
+    .some((fam) => fam.trim() !== '' && surnameMatches(unhyphen(fullName), unhyphen(fam)));
 const isLeg = (r: OsRole) => r.type === 'upper' || r.type === 'lower';
 const today = () => new Date().toISOString().slice(0, 10);
 const openRoles = (p: OsPerson) => (p.roles ?? []).filter((r) => isLeg(r) && (!r.end_date || r.end_date > today()));
@@ -47,7 +56,7 @@ export interface Match { os?: OsPerson; method: string; flags: string[] }
 
 /**
  * 1. By the Open States person id our id map holds for this person (seat-matched by the weekly member-ids job). The
- *    record's family name must agree with ours (a hyphen counts as a space); if it does not, or the map holds two ids for one person, the id is
+ *    record's surname must agree with ours (surnameAgrees; a hyphen counts as a space); if it does not, or the map holds two ids for one person, the id is
  *    refused and NO fallback runs (a wrong id row is a defect to fix, not a reason to guess by name). An id the people
  *    data does not hold falls back to rules 2 and 3, flagged `openstates-id-not-in-people`. An id match whose person holds no open role in our seat is
  *    kept and flagged `id-seat-differs`.
@@ -61,7 +70,7 @@ export function matchPerson(e: Entry, people: OsPerson[], osIds: string[], chamb
   if (ids.length === 1) {
     const os = people.find((p) => p.id === ids[0]);
     if (!os) flags.push('openstates-id-not-in-people');
-    else if (!surnameMatches(unhyphen(e.full_name), unhyphen(familyOf(os)))) return { method: '', flags: [...flags, 'id-surname-disagrees'] };
+    else if (!surnameAgrees(e.full_name, os)) return { method: '', flags: [...flags, 'id-surname-disagrees'] };
     else {
       const inSeat = e.seats.some((s) => openRoles(os).some((r) => r.type === chamberTypes[s.chamber] && String(r.district) === s.district));
       if (e.seats.length && !inSeat) flags.push('id-seat-differs');
@@ -71,7 +80,7 @@ export function matchPerson(e: Entry, people: OsPerson[], osIds: string[], chamb
   for (const s of e.seats) {
     const type = chamberTypes[s.chamber];
     if (!s.district || !type) continue;
-    const hit = people.filter((p) => openRoles(p).some((r) => r.type === type && String(r.district) === s.district) && surnameMatches(e.full_name, familyOf(p)));
+    const hit = people.filter((p) => openRoles(p).some((r) => r.type === type && String(r.district) === s.district) && surnameAgrees(e.full_name, p));
     if (hit.length === 1) return { os: hit[0], method: `seat ${type} ${s.district} + surname`, flags };
   }
   // Name match: our surname must be the person's family name AT THE END of our name (suffixes dropped), and our first

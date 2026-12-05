@@ -1,0 +1,6060 @@
+{
+ "proposal": "data/legislative-service/2026-12-05-TX-proposal.json",
+ "source": "who sits: the Texas House and Senate member lists (house.texas.gov/members, senate.texas.gov/members.php); service: the Texas Legislative Reference Library, \"Texas Legislators: Past & Present\" (lrl.texas.gov/legeLeaders/members/membersearch.cfm, 89th Legislature, per-chamber years and legislatures)",
+ "checked": 180,
+ "tally": {
+  "person ON-ROSTER": 177,
+  "span OK": 205,
+  "span OUTSIDE": 7,
+  "person INCOMPLETE": 10,
+  "person OFF-ROSTER": 3
+ },
+ "notes": [
+  "TX vacant seats on the chambers' lists 2026: [('lower', '1'), ('lower', '93'), ('lower', '98'), ('upper', '22')]",
+  "TX lower 129 Dennis Paul: future stint not served yet, ignored: S 2027 - 2027 (90th - 89th)",
+  "TX lower 9 Trent Ashby: future stint not served yet, ignored: S 2027 - 2027 (90th - 89th)",
+  "TX lower 96 David Cook: future stint not served yet, ignored: S 2027 - 2027 (90th - 89th)",
+  "TX lower 98: the chamber lists the seat as vacant (LRL members whose stint reaches 2026: ['Giovanni Capriglione'])"
+ ],
+ "people": {
+  "7e85ff40-5ad8-4374-81a9-c18e60fad8b0": {
+   "full_name": "Bryan Hughes",
+   "seat": "upper-1",
+   "page": "https://senate.texas.gov/members.php and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5544",
+   "page_name": "Bryan Hughes",
+   "page_ranges": {
+    "upper": [
+     [
+      2017,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2003,
+      2016
+     ]
+    ]
+   },
+   "page_raw": [
+    "S 2017 - 2027 (85th - 89th)",
+    "H 2003 - 2017 (78th - 84th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "1",
+     "service_start": "2017-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "5",
+     "service_start": "2003-01-14",
+     "start_precision": "day",
+     "service_end": "2017-01-09",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2003
+  },
+  "452cad0a-57e0-48fd-893a-4101fc41cd48": {
+   "full_name": "Bob Hall",
+   "seat": "upper-2",
+   "page": "https://senate.texas.gov/members.php and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5763",
+   "page_name": "Bob Hall",
+   "page_ranges": {
+    "upper": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "S 2015 - 2027 (84th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "2",
+     "service_start": "2015-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "1ea8b603-7f4d-40e5-b8c7-0ba19af17717": {
+   "full_name": "Robert Nichols",
+   "seat": "upper-3",
+   "page": "https://senate.texas.gov/members.php and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5631",
+   "page_name": "Robert Nichols",
+   "page_ranges": {
+    "upper": [
+     [
+      2007,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "S 2007 - 2027 (80th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "3",
+     "service_start": "2007-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2007
+  },
+  "ea7694f7-b2bb-4b53-8248-bae698545f24": {
+   "full_name": "Charles Schwertner",
+   "seat": "upper-5",
+   "page": "https://senate.texas.gov/members.php and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5685",
+   "page_name": "Charles Schwertner",
+   "page_ranges": {
+    "upper": [
+     [
+      2013,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2011,
+      2012
+     ]
+    ]
+   },
+   "page_raw": [
+    "S 2013 - 2027 (83rd - 89th)",
+    "H 2011 - 2013 (82nd)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "5",
+     "service_start": "2013-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "5",
+     "service_start": "2011-01-11",
+     "start_precision": "day",
+     "service_end": "2013-01-08",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [
+    "lower from 2011"
+   ],
+   "earliest_service": 2011
+  },
+  "6ed2b57e-4930-4099-8567-d5a6bf7b999f": {
+   "full_name": "Carol Alvarado",
+   "seat": "upper-6",
+   "page": "https://senate.texas.gov/members.php and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5670",
+   "page_name": "Carol Alvarado",
+   "page_ranges": {
+    "upper": [
+     [
+      2018,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2009,
+      2018
+     ]
+    ]
+   },
+   "page_raw": [
+    "S 2018 - 2029 (85th - 90th)",
+    "H 2009 - 2018 (81st - 85th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "6",
+     "service_start": "2018-12-21",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "145",
+     "service_start": "2009-01-13",
+     "start_precision": "day",
+     "service_end": "2018-12-21",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2009
+  },
+  "f7f56e38-194a-4cc5-8883-cba2a61a2a62": {
+   "full_name": "Paul Bettencourt",
+   "seat": "upper-7",
+   "page": "https://senate.texas.gov/members.php and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5764",
+   "page_name": "Paul Bettencourt",
+   "page_ranges": {
+    "upper": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "S 2015 - 2029 (84th - 90th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "7",
+     "service_start": "2015-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "46e0161a-6512-471a-8f75-945f78f721a0": {
+   "full_name": "Angela Paxton",
+   "seat": "upper-8",
+   "page": "https://senate.texas.gov/members.php and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5847",
+   "page_name": "Angela Paxton",
+   "page_ranges": {
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "S 2019 - 2029 (86th - 90th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "8",
+     "service_start": "2019-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "490693bc-abac-4bcb-ab2d-5127c08952af": {
+   "full_name": "Taylor Rehmet",
+   "seat": "upper-9",
+   "page": "https://senate.texas.gov/members.php and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5941",
+   "page_name": "Taylor Rehmet",
+   "page_ranges": {
+    "upper": [
+     [
+      2026,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "S 2026 - 2027 (89th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "9",
+     "service_start": "2026-02-19",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2026
+  },
+  "457620ac-d32b-434f-ad00-d860a5615e6d": {
+   "full_name": "Phil King",
+   "seat": "upper-10",
+   "page": "https://senate.texas.gov/members.php and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=192",
+   "page_name": "Phil King",
+   "page_ranges": {
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      1999,
+      2022
+     ]
+    ]
+   },
+   "page_raw": [
+    "S 2023 - 2029 (88th - 90th)",
+    "H 1999 - 2023 (76th - 87th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "10",
+     "service_start": "2023-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "61",
+     "service_start": "1999-01-12",
+     "start_precision": "day",
+     "service_end": "2023-01-10",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 1999
+  },
+  "92169386-c7ca-4edb-8446-56b565ad8c02": {
+   "full_name": "Mayes Middleton",
+   "seat": "upper-11",
+   "page": "https://senate.texas.gov/members.php and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5826",
+   "page_name": "Mayes Middleton",
+   "page_ranges": {
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2019,
+      2022
+     ]
+    ]
+   },
+   "page_raw": [
+    "S 2023 - 2027 (88th - 89th)",
+    "H 2019 - 2023 (86th - 87th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "11",
+     "service_start": "2023-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "23",
+     "service_start": "2019-01-08",
+     "start_precision": "day",
+     "service_end": "2023-01-10",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "540628fb-afea-4803-ab8e-abea3d4e603c": {
+   "full_name": "Tan Parker",
+   "seat": "upper-12",
+   "page": "https://senate.texas.gov/members.php and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5630",
+   "page_name": "Tan Parker",
+   "page_ranges": {
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2007,
+      2022
+     ]
+    ]
+   },
+   "page_raw": [
+    "S 2023 - 2029 (88th - 90th)",
+    "H 2007 - 2023 (80th - 87th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "12",
+     "service_start": "2023-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "63",
+     "service_start": "2007-01-09",
+     "start_precision": "day",
+     "service_end": "2023-01-10",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2007
+  },
+  "67a35228-1353-4044-90b2-cd8fcf48de7b": {
+   "full_name": "Borris Miles",
+   "seat": "upper-13",
+   "page": "https://senate.texas.gov/members.php and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5632",
+   "page_name": "Borris Miles",
+   "page_ranges": {
+    "upper": [
+     [
+      2017,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2007,
+      2008
+     ],
+     [
+      2011,
+      2016
+     ]
+    ]
+   },
+   "page_raw": [
+    "S 2017 - 2027 (85th - 89th)",
+    "H 2011 - 2017 (82nd - 84th)",
+    "H 2007 - 2009 (80th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "13",
+     "service_start": "2017-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "146",
+     "service_start": "2011-01-11",
+     "start_precision": "day",
+     "service_end": "2017-01-10",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2007"
+   ],
+   "earliest_service": 2007
+  },
+  "2775a1c4-d7e5-45ce-9633-f1ad137c546a": {
+   "full_name": "Sarah Eckhardt",
+   "seat": "upper-14",
+   "page": "https://senate.texas.gov/members.php and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5858",
+   "page_name": "Sarah Eckhardt",
+   "page_ranges": {
+    "upper": [
+     [
+      2020,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "S 2020 - 2029 (86th - 90th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "14",
+     "service_start": "2020-07-31",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2020
+  },
+  "e9ae7dbc-e266-4d10-ad47-4cd63efc5d0d": {
+   "full_name": "Molly Cook",
+   "seat": "upper-15",
+   "page": "https://senate.texas.gov/members.php and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5907",
+   "page_name": "Molly Cook",
+   "page_ranges": {
+    "upper": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "S 2024 - 2029 (88th - 90th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "15",
+     "service_start": "2024-05-16",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "7d100649-77bc-4dd1-8845-d379ca466fa2": {
+   "full_name": "Nathan Johnson",
+   "seat": "upper-16",
+   "page": "https://senate.texas.gov/members.php and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5842",
+   "page_name": "Nathan Johnson",
+   "page_ranges": {
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "S 2019 - 2029 (86th - 90th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "16",
+     "service_start": "2019-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "0ad0ceaa-2aa7-477b-bafb-03e927fe81ff": {
+   "full_name": "Joan Huffman",
+   "seat": "upper-17",
+   "page": "https://senate.texas.gov/members.php and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5673",
+   "page_name": "Joan Huffman",
+   "page_ranges": {
+    "upper": [
+     [
+      2008,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "S 2008 - 2029 (80th - 90th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "17",
+     "service_start": "2008-12-29",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2008
+  },
+  "2db78ab9-242e-46cd-ba95-5c504a2c8892": {
+   "full_name": "Lois Kolkhorst",
+   "seat": "upper-18",
+   "page": "https://senate.texas.gov/members.php and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=195",
+   "page_name": "Lois Kolkhorst",
+   "page_ranges": {
+    "upper": [
+     [
+      2014,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2001,
+      2014
+     ]
+    ]
+   },
+   "page_raw": [
+    "S 2014 - 2027 (83rd - 89th)",
+    "H 2001 - 2014 (77th - 83rd)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "18",
+     "service_start": "2014-12-22",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "18",
+     "service_start": "2001-01-09",
+     "start_precision": "day",
+     "service_end": "2014-12-21",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [
+    "lower from 2001"
+   ],
+   "earliest_service": 2001
+  },
+  "3aee54f8-89eb-425d-b850-19fff9f2c8ea": {
+   "full_name": "Roland Gutierrez",
+   "seat": "upper-19",
+   "page": "https://senate.texas.gov/members.php and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5651",
+   "page_name": "Roland Gutierrez",
+   "page_ranges": {
+    "upper": [
+     [
+      2021,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2008,
+      2020
+     ]
+    ]
+   },
+   "page_raw": [
+    "S 2021 - 2027 (87th - 89th)",
+    "H 2008 - 2021 (80th - 86th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "19",
+     "service_start": "2021-01-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "119",
+     "service_start": "2008-05-14",
+     "start_precision": "day",
+     "service_end": "2021-01-12",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2008
+  },
+  "6153ca04-6c12-4a04-b58b-5a6db1e92861": {
+   "full_name": "Juan \"Chuy\" Hinojosa",
+   "seat": "upper-20",
+   "page": "https://senate.texas.gov/members.php and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=179",
+   "page_name": "Juan \"Chuy\" Hinojosa",
+   "page_ranges": {
+    "upper": [
+     [
+      2003,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      1981,
+      1990
+     ],
+     [
+      1997,
+      2002
+     ]
+    ]
+   },
+   "page_raw": [
+    "S 2003 - 2029 (78th - 90th)",
+    "H 1997 - 2003 (75th - 77th)",
+    "H 1981 - 1991 (67th - 71st)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "20",
+     "service_start": "2003-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "20",
+     "service_start": "1997-01-14",
+     "start_precision": "day",
+     "service_end": "2003-01-13",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    },
+    {
+     "chamber": "upper",
+     "district": "20",
+     "service_start": "1983-01-11",
+     "start_precision": "day",
+     "service_end": "1991-01-08",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    },
+    {
+     "chamber": "upper",
+     "district": "20",
+     "service_start": "1981-01-13",
+     "start_precision": "day",
+     "service_end": "1983-01-10",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [
+    "lower from 1981"
+   ],
+   "earliest_service": 1981
+  },
+  "1d0b1e50-5bd7-46f6-b9a9-6ca7cdfcebe6": {
+   "full_name": "Judith Zaffirini",
+   "seat": "upper-21",
+   "page": "https://senate.texas.gov/members.php and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=43",
+   "page_name": "Judith Zaffirini",
+   "page_ranges": {
+    "upper": [
+     [
+      1987,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "S 1987 - 2027 (70th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "21",
+     "service_start": "1987-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 1987
+  },
+  "1ff93be4-a2d0-432b-af59-ef6ace1eb77b": {
+   "full_name": "Royce West",
+   "seat": "upper-23",
+   "page": "https://senate.texas.gov/members.php and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=45",
+   "page_name": "Royce West",
+   "page_ranges": {
+    "upper": [
+     [
+      1993,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "S 1993 - 2029 (73rd - 90th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "23",
+     "service_start": "1993-01-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 1993
+  },
+  "29fcdf7e-e3e2-4463-b461-ffd7a34a8754": {
+   "full_name": "Pete Flores",
+   "seat": "upper-24",
+   "page": "https://senate.texas.gov/members.php and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5822",
+   "page_name": "Pete Flores",
+   "page_ranges": {
+    "upper": [
+     [
+      2018,
+      2020
+     ],
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "S 2023 - 2027 (88th - 89th)",
+    "S 2018 - 2021 (85th - 86th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "24",
+     "service_start": "2023-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "24",
+     "service_start": "2018-09-12",
+     "start_precision": "day",
+     "service_end": "2021-01-11",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2018
+  },
+  "02e74087-5a81-474b-9771-62451239007a": {
+   "full_name": "Donna Campbell",
+   "seat": "upper-25",
+   "page": "https://senate.texas.gov/members.php and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5720",
+   "page_name": "Donna Campbell",
+   "page_ranges": {
+    "upper": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "S 2013 - 2029 (83rd - 90th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "25",
+     "service_start": "2013-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "ada67d5b-b7d5-4ab9-a751-59355715c3e1": {
+   "full_name": "Jos\u00e9 Men\u00e9ndez",
+   "seat": "upper-26",
+   "page": "https://senate.texas.gov/members.php and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=210",
+   "page_name": "Jos\u00e9 Men\u00e9ndez",
+   "page_ranges": {
+    "upper": [
+     [
+      2015,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2001,
+      2015
+     ]
+    ]
+   },
+   "page_raw": [
+    "S 2015 - 2027 (84th - 89th)",
+    "H 2001 - 2015 (77th - 84th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "26",
+     "service_start": "2015-03-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "26",
+     "service_start": "2001-01-09",
+     "start_precision": "day",
+     "service_end": "2015-03-03",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [
+    "lower from 2001"
+   ],
+   "earliest_service": 2001
+  },
+  "0c6c482a-feba-45bc-821b-02769a810063": {
+   "full_name": "Adam Hinojosa",
+   "seat": "upper-27",
+   "page": "https://senate.texas.gov/members.php and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5910",
+   "page_name": "Adam Hinojosa",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "S 2025 - 2029 (89th - 90th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "27",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "eb7ef2a7-d0bb-475e-b2de-d96e6931932c": {
+   "full_name": "Charles Perry",
+   "seat": "upper-28",
+   "page": "https://senate.texas.gov/members.php and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5705",
+   "page_name": "Charles Perry",
+   "page_ranges": {
+    "upper": [
+     [
+      2014,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2011,
+      2014
+     ]
+    ]
+   },
+   "page_raw": [
+    "S 2014 - 2027 (83rd - 89th)",
+    "H 2011 - 2014 (82nd - 83rd)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "28",
+     "service_start": "2014-09-30",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "28",
+     "service_start": "2011-01-11",
+     "start_precision": "day",
+     "service_end": "2014-09-30",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [
+    "lower from 2011"
+   ],
+   "earliest_service": 2011
+  },
+  "32608fd7-5038-4474-bfa9-7392b5e0eb80": {
+   "full_name": "C\u00e9sar Blanco",
+   "seat": "upper-29",
+   "page": "https://senate.texas.gov/members.php and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5776",
+   "page_name": "C\u00e9sar Blanco",
+   "page_ranges": {
+    "upper": [
+     [
+      2021,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2015,
+      2020
+     ]
+    ]
+   },
+   "page_raw": [
+    "S 2021 - 2029 (87th - 90th)",
+    "H 2015 - 2021 (84th - 86th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "29",
+     "service_start": "2021-01-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "76",
+     "service_start": "2015-01-13",
+     "start_precision": "day",
+     "service_end": "2021-01-12",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "cde048d1-a399-46b1-8ceb-2954f2b968c0": {
+   "full_name": "Brent Hagenbuch",
+   "seat": "upper-30",
+   "page": "https://senate.texas.gov/members.php and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5920",
+   "page_name": "Brent Hagenbuch",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "S 2025 - 2029 (89th - 90th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "30",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "183d6ca3-be06-4d4f-a727-103687f80e69": {
+   "full_name": "Kevin Sparks",
+   "seat": "upper-31",
+   "page": "https://senate.texas.gov/members.php and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5902",
+   "page_name": "Kevin Sparks",
+   "page_ranges": {
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "S 2023 - 2027 (88th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "31",
+     "service_start": "2023-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "0f8b9952-c966-415a-bb5a-35a95430e80b": {
+   "full_name": "Gary VanDeaver",
+   "seat": null,
+   "page": null,
+   "page_name": null,
+   "page_ranges": null,
+   "page_raw": null,
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "03bd0a2b-4693-477d-90e9-4bc7c10f5978": {
+   "full_name": "Brent Money",
+   "seat": "lower-2",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5926",
+   "page_name": "Brent Money",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2025 - 2027 (89th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "2",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "015a74ba-4e2b-4c79-b9bd-271ea9b7230c": {
+   "full_name": "Cecil Bell Jr.",
+   "seat": "lower-3",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5724",
+   "page_name": "Cecil Bell Jr.",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2013 - 2027 (83rd - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "3",
+     "service_start": "2013-01-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "b5f2f8c9-13ab-4e15-82dd-dbecb6466084": {
+   "full_name": "Keith Bell",
+   "seat": "lower-4",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5823",
+   "page_name": "Keith Bell",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2019 - 2027 (86th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "4",
+     "service_start": "2019-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "cb331eaa-fe08-4692-b92c-c3d303a426aa": {
+   "full_name": "Cole Hefner",
+   "seat": "lower-5",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5813",
+   "page_name": "Cole Hefner",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2017 - 2027 (85th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "5",
+     "service_start": "2017-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "687ba2dd-c179-4ac6-abb2-3a5ac7ed43bb": {
+   "full_name": "Daniel Alders",
+   "seat": "lower-6",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5927",
+   "page_name": "Daniel Alders",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2025 - 2027 (89th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "6",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "b10ab09a-0945-4ee7-a78c-a25288a6f136": {
+   "full_name": "Jay Dean",
+   "seat": "lower-7",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5818",
+   "page_name": "Jay Dean",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2017 - 2027 (85th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "7",
+     "service_start": "2017-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "c6dcdb47-9bbd-4c9b-9169-77e6082f17b1": {
+   "full_name": "Cody Harris",
+   "seat": "lower-8",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5825",
+   "page_name": "Cody Harris",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2019 - 2027 (86th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "8",
+     "service_start": "2019-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "754cf14b-7282-46cb-a2d8-5aee3639f003": {
+   "full_name": "Trent Ashby",
+   "seat": "lower-9",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5737",
+   "page_name": "Trent Ashby",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "S 2027 - 2027 (90th - 89th)",
+    "H 2013 - 2027 (83rd - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "9",
+     "service_start": "2023-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "57",
+     "service_start": "2013-01-08",
+     "start_precision": "day",
+     "service_end": "2023-01-10",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "1df6d2a2-8b75-43a9-9a05-b8caa9a65894": {
+   "full_name": "Brian Harrison",
+   "seat": "lower-10",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5875",
+   "page_name": "Brian Harrison",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2021 - 2027 (87th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "10",
+     "service_start": "2021-10-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "e1b7592e-6f9a-411a-96c3-19f1ccc23435": {
+   "full_name": "Joanne Shofner",
+   "seat": "lower-11",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5928",
+   "page_name": "Joanne Shofner",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2025 - 2027 (89th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "11",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "81932e53-b3f3-436a-90bb-61df43447953": {
+   "full_name": "Trey Wharton",
+   "seat": "lower-12",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5929",
+   "page_name": "Trey Wharton",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2025 - 2027 (89th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "12",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "9ced80ef-935e-47a3-ab6c-92f31e31e5e8": {
+   "full_name": "Angelia Orr",
+   "seat": "lower-13",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5880",
+   "page_name": "Angelia Orr",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2023 - 2027 (88th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "13",
+     "service_start": "2023-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "933d4df6-d2ac-4d2c-82b9-a7676bf2c269": {
+   "full_name": "Paul Dyson",
+   "seat": "lower-14",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5930",
+   "page_name": "Paul Dyson",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2025 - 2027 (89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "14",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "579a5a6f-c12e-4f01-af74-ec30f6bfbafe": {
+   "full_name": "Steve Toth",
+   "seat": "lower-15",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5729",
+   "page_name": "Steve Toth",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2014
+     ],
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2019 - 2027 (86th - 89th)",
+    "H 2013 - 2015 (83rd)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "15",
+     "service_start": "2019-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2013"
+   ],
+   "earliest_service": 2013
+  },
+  "9ce81b97-6e02-4bdb-b9dc-e2592d4ce87c": {
+   "full_name": "Will Metcalf",
+   "seat": "lower-16",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5789",
+   "page_name": "Will Metcalf",
+   "page_ranges": {
+    "lower": [
+     [
+      2014,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2014 - 2027 (83rd - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "16",
+     "service_start": "2015-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2014"
+   ],
+   "earliest_service": 2014
+  },
+  "002f4446-75be-4860-935e-3cb65ce296fb": {
+   "full_name": "Stan Gerdes",
+   "seat": "lower-17",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5897",
+   "page_name": "Stan Gerdes",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2023 - 2027 (88th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "17",
+     "service_start": "2023-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "b36348f0-135f-4ea4-983d-70775f71e03e": {
+   "full_name": "Janis Holt",
+   "seat": "lower-18",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5931",
+   "page_name": "Janis Holt",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2025 - 2027 (89th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "18",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "c27708ad-8718-4b73-99c4-c3161c130462": {
+   "full_name": "Ellen Troxclair",
+   "seat": "lower-19",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5881",
+   "page_name": "Ellen Troxclair",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2023 - 2027 (88th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "19",
+     "service_start": "2023-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "56b91150-194f-4699-ba31-e944443eacae": {
+   "full_name": "Terry Wilson",
+   "seat": "lower-20",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5811",
+   "page_name": "Terry M. Wilson",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2017 - 2027 (85th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "20",
+     "service_start": "2017-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "9974fbb8-10d1-452c-ae8e-a853dd3f7d37": {
+   "full_name": "Dade Phelan",
+   "seat": "lower-21",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5770",
+   "page_name": "Dade Phelan",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2015 - 2027 (84th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "21",
+     "service_start": "2015-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "6d13d033-f970-4356-8cce-73d81f342dc8": {
+   "full_name": "Christian Manuel",
+   "seat": "lower-22",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5882",
+   "page_name": "Christian Manuel",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2023 - 2027 (88th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "22",
+     "service_start": "2023-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "edbedc04-f48d-48b9-b229-1f10db22b4f6": {
+   "full_name": "Terri Leo-Wilson",
+   "seat": "lower-23",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5903",
+   "page_name": "Terri Leo Wilson",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2023 - 2027 (88th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "23",
+     "service_start": "2023-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "afdc1bdd-8975-4d9f-9071-ab5065450ea9": {
+   "full_name": "Greg Bonnen",
+   "seat": "lower-24",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5731",
+   "page_name": "Greg Bonnen",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2013 - 2027 (83rd - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "24",
+     "service_start": "2013-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "2f3450e1-7b1c-4ca0-ae62-581bbc2cf606": {
+   "full_name": "Cody Vasut",
+   "seat": "lower-25",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5872",
+   "page_name": "Cody Vasut",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2021 - 2027 (87th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "25",
+     "service_start": "2021-01-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "c0019789-2464-47bf-81a5-73fc2867a6c7": {
+   "full_name": "Matt Morgan",
+   "seat": "lower-26",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5932",
+   "page_name": "Matt Morgan",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2025 - 2027 (89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "26",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "2f16bdad-8486-48c7-94f2-cbe7ea6853c9": {
+   "full_name": "Ron Reynolds",
+   "seat": "lower-27",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5686",
+   "page_name": "Ron Reynolds",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2011 - 2027 (82nd - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "27",
+     "service_start": "2011-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  },
+  "1769fdb6-9c60-4c99-b08d-55cbe95bcedd": {
+   "full_name": "Gary Gates",
+   "seat": "lower-28",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5856",
+   "page_name": "Gary Gates",
+   "page_ranges": {
+    "lower": [
+     [
+      2020,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2020 - 2027 (86th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "28",
+     "service_start": "2020-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2020
+  },
+  "f6e50487-d839-479d-8efd-9937a09f9ab4": {
+   "full_name": "Jeffrey Barry",
+   "seat": "lower-29",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5933",
+   "page_name": "Jeff Barry",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2025 - 2027 (89th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "29",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "3c083452-8494-4c47-b6e8-327dc24584c7": {
+   "full_name": "AJ Louderback",
+   "seat": "lower-30",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5934",
+   "page_name": "AJ Louderback",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2025 - 2027 (89th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "30",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "b6ea3b73-5664-462f-bc99-6c377418c34f": {
+   "full_name": "Ryan Guillen",
+   "seat": "lower-31",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5552",
+   "page_name": "Ryan Guillen",
+   "page_ranges": {
+    "lower": [
+     [
+      2003,
+      2022
+     ],
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2023 - 2027 (88th - 89th)",
+    "H 2003 - 2023 (78th - 87th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "31",
+     "service_start": "2003-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2003
+  },
+  "d66fb5fd-7b56-47a5-9762-e29b7403bb39": {
+   "full_name": "Todd Hunter",
+   "seat": "lower-32",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=158",
+   "page_name": "Todd  Hunter",
+   "page_ranges": {
+    "lower": [
+     [
+      1989,
+      1996
+     ],
+     [
+      2009,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2009 - 2027 (81st - 89th)",
+    "H 1989 - 1997 (71st - 74th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "32",
+     "service_start": "2009-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "32",
+     "service_start": "1993-01-12",
+     "start_precision": "day",
+     "service_end": "1997-01-14",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "32",
+     "service_start": "1989-01-10",
+     "start_precision": "day",
+     "service_end": "1993-01-11",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 1989
+  },
+  "2d902ae4-2c04-4ecc-b9a4-55dccc848c70": {
+   "full_name": "Katrina Pierson",
+   "seat": "lower-33",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5935",
+   "page_name": "Katrina Pierson",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2025 - 2027 (89th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "33",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "1d0242ba-f594-4764-b071-22cc86a7cc30": {
+   "full_name": "Denise Villalobos",
+   "seat": "lower-34",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5936",
+   "page_name": "Denise Villalobos",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2025 - 2027 (89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "34",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "2d3e3416-fb12-455b-9010-4185010fb3aa": {
+   "full_name": "Oscar Longoria",
+   "seat": "lower-35",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5735",
+   "page_name": "Oscar Longoria",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2013 - 2027 (83rd - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "35",
+     "service_start": "2013-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "65bdba41-859d-41ba-bb25-65e8ba50f5ad": {
+   "full_name": "Sergio Munoz",
+   "seat": "lower-36",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5691",
+   "page_name": "Sergio Mu\u00f1oz Jr.",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2011 - 2027 (82nd - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "36",
+     "service_start": "2011-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  },
+  "df2b0dba-63d7-4f18-b713-7cc0594ec61d": {
+   "full_name": "Janie Lopez",
+   "seat": "lower-37",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5883",
+   "page_name": "Janie Lopez",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2023 - 2027 (88th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "37",
+     "service_start": "2023-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "112dd21d-c4ea-4299-91a4-46508b74fdca": {
+   "full_name": "Erin Gamez",
+   "seat": "lower-38",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5876",
+   "page_name": "Erin G\u00e1mez",
+   "page_ranges": {
+    "lower": [
+     [
+      2022,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2022 - 2027 (87th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "38",
+     "service_start": "2022-03-15",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2022
+  },
+  "d9486e4a-490a-4d87-a495-655cce9700e2": {
+   "full_name": "Armando Martinez",
+   "seat": "lower-39",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5601",
+   "page_name": "Armando \"Mando\" Martinez",
+   "page_ranges": {
+    "lower": [
+     [
+      2005,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2005 - 2027 (79th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "39",
+     "service_start": "2005-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2005
+  },
+  "02691090-c16c-4216-ac3b-1caa89a618a8": {
+   "full_name": "Terry Canales",
+   "seat": "lower-40",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5736",
+   "page_name": "Terry Canales",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2013 - 2027 (83rd - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "40",
+     "service_start": "2013-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "6577418b-49cc-4a03-a194-97020e0e8c9a": {
+   "full_name": "Robert Guerra",
+   "seat": "lower-41",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5719",
+   "page_name": "R.D. \"Bobby\" Guerra",
+   "page_ranges": {
+    "lower": [
+     [
+      2012,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2012 - 2027 (82nd - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "41",
+     "service_start": "2012-09-25",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2012
+  },
+  "76fb2373-43c5-4f18-9e0f-18da31e0f863": {
+   "full_name": "Richard Raymond",
+   "seat": "lower-42",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=228",
+   "page_name": "Richard Pe\u00f1a Raymond",
+   "page_ranges": {
+    "lower": [
+     [
+      1993,
+      1998
+     ],
+     [
+      2001,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2001 - 2027 (77th - 89th)",
+    "H 1993 - 1999 (73rd - 75th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "42",
+     "service_start": "2021-01-24",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 1993"
+   ],
+   "earliest_service": 1993
+  },
+  "e0a0c582-de13-4999-88fd-859a4dfba6c2": {
+   "full_name": "Jose Manuel Lozano",
+   "seat": "lower-43",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5692",
+   "page_name": "J. M. Lozano",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2012
+     ],
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2013 - 2027 (83rd - 89th)",
+    "H 2011 - 2013 (82nd)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "43",
+     "service_start": "2012-03-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "43",
+     "service_start": "2011-01-11",
+     "start_precision": "day",
+     "service_end": "2012-03-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  },
+  "c4e1ab3e-27b2-4531-987e-11958d0c23c4": {
+   "full_name": "Alan Schoolcraft",
+   "seat": "lower-44",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=396",
+   "page_name": "Alan Schoolcraft",
+   "page_ranges": {
+    "lower": [
+     [
+      1981,
+      1992
+     ],
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2025 - 2027 (89th - 89th)",
+    "H 1981 - 1993 (67th - 72nd)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "44",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 1981"
+   ],
+   "earliest_service": 1981
+  },
+  "17648ed7-5a6a-4ac1-b49e-0d3eaf08417e": {
+   "full_name": "Erin Zwiener",
+   "seat": "lower-45",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5828",
+   "page_name": "Erin Zwiener",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2019 - 2027 (86th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "45",
+     "service_start": "2019-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "712486e7-0730-4c6c-866e-2b8ce458d1bb": {
+   "full_name": "Sheryl Cole",
+   "seat": "lower-46",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5829",
+   "page_name": "Sheryl Cole",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2019 - 2027 (86th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "46",
+     "service_start": "2019-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "f39b0865-c923-428a-b940-09138c09e4e8": {
+   "full_name": "Vikki Goodwin",
+   "seat": "lower-47",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5830",
+   "page_name": "Vikki Goodwin",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2019 - 2027 (86th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "47",
+     "service_start": "2019-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "92dbc7a4-34e5-4da3-8d75-133752cb7268": {
+   "full_name": "Donna Howard",
+   "seat": "lower-48",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5618",
+   "page_name": "Donna Howard",
+   "page_ranges": {
+    "lower": [
+     [
+      2006,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2006 - 2027 (79th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "48",
+     "service_start": "2006-03-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2006
+  },
+  "bc67255e-e79d-4328-9775-a7ac7cd1efce": {
+   "full_name": "Gina Hinojosa",
+   "seat": "lower-49",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5799",
+   "page_name": "Gina Hinojosa",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2017 - 2027 (85th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "49",
+     "service_start": "2017-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "e31c865b-e378-4c02-b6d5-3f3fc1393791": {
+   "full_name": "James Talarico",
+   "seat": "lower-50",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5831",
+   "page_name": "James Talarico",
+   "page_ranges": {
+    "lower": [
+     [
+      2018,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2018 - 2027 (85th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "50",
+     "service_start": "2023-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "52",
+     "service_start": "2018-11-20",
+     "start_precision": "day",
+     "service_end": "2023-01-10",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2018
+  },
+  "6af34442-997a-4b8d-8c19-3ae65519fa38": {
+   "full_name": "Lulu Flores",
+   "seat": "lower-51",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5884",
+   "page_name": "Lulu Flores",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2023 - 2027 (88th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "51",
+     "service_start": "2023-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "9c6b89e7-f71a-4bf7-9a32-d611afe28cb8": {
+   "full_name": "Caroline Harris Davila",
+   "seat": "lower-52",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5885",
+   "page_name": "Caroline  Harris Davila",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2023 - 2027 (88th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "52",
+     "service_start": "2023-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "8925add1-8c61-4d2d-92e8-4314df644187": {
+   "full_name": "Wesley Virdell",
+   "seat": "lower-53",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5937",
+   "page_name": "Wes Virdell",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2025 - 2027 (89th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "53",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "d701afd5-c15c-48c4-8f16-54aa142a6769": {
+   "full_name": "Brad Buckley",
+   "seat": "lower-54",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5832",
+   "page_name": "Brad Buckley",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2019 - 2027 (86th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "54",
+     "service_start": "2019-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "82968d14-f39b-401d-821c-89825a9811ac": {
+   "full_name": "Hillary Hickland",
+   "seat": "lower-55",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5938",
+   "page_name": "Hillary Hickland",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2025 - 2027 (89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "55",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "0fa291b4-7f6b-4004-8bb9-19a11b75ab26": {
+   "full_name": "Pat Curry",
+   "seat": "lower-56",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5939",
+   "page_name": "Pat Curry",
+   "page_ranges": {
+    "lower": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2024 - 2027 (88th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "56",
+     "service_start": "2024-11-18",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "099c7880-e909-4874-a257-cc8ca54ca7bd": {
+   "full_name": "Richard Hayes",
+   "seat": "lower-57",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5886",
+   "page_name": "Richard Hayes",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2023 - 2027 (88th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "57",
+     "service_start": "2023-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "d9dbb8f1-c49a-4a95-8a53-8aaf34809ffe": {
+   "full_name": "Helen Kerwin",
+   "seat": "lower-58",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5940",
+   "page_name": "Helen Kerwin",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2025 - 2027 (89th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "58",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "ac161830-6b8a-479d-8ef4-c0eb3d93df83": {
+   "full_name": "Shelby Slawson",
+   "seat": "lower-59",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5859",
+   "page_name": "Shelby Slawson",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2021 - 2027 (87th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "59",
+     "service_start": "2021-01-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "ecf2b5c5-8686-4160-8f7d-a0090e5c4a47": {
+   "full_name": "Mike Olcott",
+   "seat": "lower-60",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5908",
+   "page_name": "Mike Olcott",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2025 - 2027 (89th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "60",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "f7ff0e3b-1d14-4563-8119-7919a5a9cd14": {
+   "full_name": "Keresa Richardson",
+   "seat": "lower-61",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5909",
+   "page_name": "Keresa Richardson",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2025 - 2027 (89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "61",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "9a8cf4be-0543-4cc1-99ea-be5f19cb3402": {
+   "full_name": "Shelley Luther",
+   "seat": "lower-62",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5911",
+   "page_name": "Shelley Luther",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2025 - 2027 (89th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "62",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "586b4b4d-26f1-449c-90ba-55d4aec48066": {
+   "full_name": "Ben Bumgarner",
+   "seat": "lower-63",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5888",
+   "page_name": "Benjamin Bumgarner",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2023 - 2027 (88th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "63",
+     "service_start": "2023-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "b266c38d-9763-48d4-bcba-7b44adf79ab9": {
+   "full_name": "Andy Hopper",
+   "seat": "lower-64",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5912",
+   "page_name": "Andy Hopper",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2025 - 2027 (89th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "64",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "6c1e1764-f093-44e2-9ec0-90b61457fd45": {
+   "full_name": "Mitch Little",
+   "seat": "lower-65",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5913",
+   "page_name": "Mitch  Little",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2025 - 2027 (89th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "65",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "cd989183-0892-4b7c-8c5e-9ee1560a4caf": {
+   "full_name": "Matt Shaheen",
+   "seat": "lower-66",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5775",
+   "page_name": "Matt Shaheen",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2015 - 2027 (84th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "66",
+     "service_start": "2015-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "c4ea9acb-af11-46ea-9e5c-4f9c3fed7207": {
+   "full_name": "Jeff Leach",
+   "seat": "lower-67",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5722",
+   "page_name": "Jeff Leach",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2013 - 2027 (83rd - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "67",
+     "service_start": "2013-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "2c5de636-b661-4b8f-8863-f10aa25e54ce": {
+   "full_name": "David Spiller",
+   "seat": "lower-68",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5874",
+   "page_name": "David Spiller",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2021 - 2027 (87th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "68",
+     "service_start": "2021-03-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "3b3da471-8c67-4ea5-bb5f-fa1b2c0ce095": {
+   "full_name": "James Frank",
+   "seat": "lower-69",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5739",
+   "page_name": "James Frank",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2013 - 2027 (83rd - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "69",
+     "service_start": "2013-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "00184c56-6581-4815-b30a-2e47aca9ee14": {
+   "full_name": "Mihaela Plesa",
+   "seat": "lower-70",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5890",
+   "page_name": "Mihaela Plesa",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2023 - 2027 (88th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "70",
+     "service_start": "2023-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "47cdb7af-9fff-487a-a6d1-23c66d21a414": {
+   "full_name": "Stan Lambert",
+   "seat": "lower-71",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5802",
+   "page_name": "Stan Lambert",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2017 - 2027 (85th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "71",
+     "service_start": "2017-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "b01f30e9-0c17-4d59-af5f-a90c176b133d": {
+   "full_name": "Drew Darby",
+   "seat": "lower-72",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5642",
+   "page_name": "Drew Darby",
+   "page_ranges": {
+    "lower": [
+     [
+      2007,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2007 - 2027 (80th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "72",
+     "service_start": "2007-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2007
+  },
+  "42370d1a-2ffd-480b-a24f-b2a39405c929": {
+   "full_name": "Carrie Isaac",
+   "seat": "lower-73",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5891",
+   "page_name": "Carrie Isaac",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2023 - 2027 (88th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "73",
+     "service_start": "2023-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "155a62d8-9e8e-4231-94dc-823b9f15b30b": {
+   "full_name": "Eddie Morales",
+   "seat": "lower-74",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5863",
+   "page_name": "Eddie Morales",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2021 - 2027 (87th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "74",
+     "service_start": "2021-01-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "619ad301-d993-40b3-94fe-0eb956932dae": {
+   "full_name": "Mary Gonzalez",
+   "seat": "lower-75",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5742",
+   "page_name": "Mary E. Gonz\u00e1lez",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2013 - 2027 (83rd - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "75",
+     "service_start": "2013-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "96a7a21f-87c1-4a3c-b7ee-4caa30d8ff09": {
+   "full_name": "Suleman Lalani",
+   "seat": "lower-76",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5892",
+   "page_name": "Suleman Lalani",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2023 - 2027 (88th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "76",
+     "service_start": "2023-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "6bdea3fd-5a3f-4d43-a0cc-9f4c7373c269": {
+   "full_name": "Vincent Perez",
+   "seat": "lower-77",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5914",
+   "page_name": "Vincent Perez",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2025 - 2027 (89th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "77",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "819c3c06-c958-4e98-bc60-da91e3fb5c24": {
+   "full_name": "Joe Moody",
+   "seat": "lower-78",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5660",
+   "page_name": "Joe Moody",
+   "page_ranges": {
+    "lower": [
+     [
+      2009,
+      2010
+     ],
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2013 - 2027 (83rd - 89th)",
+    "H 2009 - 2011 (81st)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "78",
+     "service_start": "2013-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "78",
+     "service_start": "2009-01-13",
+     "start_precision": "day",
+     "service_end": "2011-01-11",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2009
+  },
+  "d45bbf56-7e43-4932-b536-fd73173eb295": {
+   "full_name": "Claudia Ordaz",
+   "seat": "lower-79",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5861",
+   "page_name": "Claudia Ordaz",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2021 - 2027 (87th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "79",
+     "service_start": "2023-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "76",
+     "service_start": "2021-01-12",
+     "start_precision": "day",
+     "service_end": "2023-01-10",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "481d7dae-0a6f-4e54-917c-72a2c6be6731": {
+   "full_name": "Don McLaughlin",
+   "seat": "lower-80",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5915",
+   "page_name": "Don McLaughlin",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2025 - 2027 (89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "80",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "90d94c32-12a1-433a-8ab4-418cd2f05c01": {
+   "full_name": "Brooks Landgraf",
+   "seat": "lower-81",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5777",
+   "page_name": "Brooks Landgraf",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2015 - 2027 (84th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "81",
+     "service_start": "2015-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "44d86767-7041-4ce9-9d03-ce23dd663c95": {
+   "full_name": "Tom Craddick",
+   "seat": "lower-82",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=109",
+   "page_name": "Tom Craddick",
+   "page_ranges": {
+    "lower": [
+     [
+      1969,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 1969 - 2027 (61st - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "82",
+     "service_start": "1993-01-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "82",
+     "service_start": "1973-01-09",
+     "start_precision": "day",
+     "service_end": "1983-01-11",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "82",
+     "service_start": "1983-01-11",
+     "start_precision": "day",
+     "service_end": "1993-01-12",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "82",
+     "service_start": "1969-01-14",
+     "start_precision": "day",
+     "service_end": "1973-01-09",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 1969
+  },
+  "30063951-196d-4eea-a8da-4ac1702bd867": {
+   "full_name": "Dustin Burrows",
+   "seat": "lower-83",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5778",
+   "page_name": "Dustin Burrows",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2015 - 2027 (84th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "83",
+     "service_start": "2015-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "21d1e18c-f192-4a1a-9dc0-36bd873a3daa": {
+   "full_name": "Carl Tepper",
+   "seat": "lower-84",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5879",
+   "page_name": "Carl H. Tepper",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2023 - 2027 (88th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "84",
+     "service_start": "2023-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "c41d17c7-ca70-4c7c-85d4-8e85e4288742": {
+   "full_name": "Stan Kitzman",
+   "seat": "lower-85",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5893",
+   "page_name": "Stan Kitzman",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2023 - 2027 (88th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "85",
+     "service_start": "2023-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "edad1d9c-b40b-407c-bdcc-af34e3f37413": {
+   "full_name": "John Smithee",
+   "seat": "lower-86",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=238",
+   "page_name": "John T. Smithee",
+   "page_ranges": {
+    "lower": [
+     [
+      1985,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 1985 - 2027 (69th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "86",
+     "service_start": "1985-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 1985
+  },
+  "0dc7e2da-505d-42b6-af05-a2105ce81379": {
+   "full_name": "Caroline Fairly",
+   "seat": "lower-87",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5916",
+   "page_name": "Caroline Fairly",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2025 - 2027 (89th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "87",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "7ee40e9b-00d6-45ca-870f-d7a1e4f5dc9e": {
+   "full_name": "Ken King",
+   "seat": "lower-88",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5744",
+   "page_name": "Ken King",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2013 - 2027 (83rd - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "88",
+     "service_start": "2013-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "a5753840-c2db-4069-a1ae-453bb6526ac8": {
+   "full_name": "Candy Noble",
+   "seat": "lower-89",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5835",
+   "page_name": "Candy Noble",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2019 - 2027 (86th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "89",
+     "service_start": "2019-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "ff0ce995-51b0-42fd-ae1a-458062b0ce1f": {
+   "full_name": "Ramon Romero Jr.",
+   "seat": "lower-90",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5779",
+   "page_name": "Ramon Romero Jr.",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2015 - 2027 (84th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "90",
+     "service_start": "2015-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "382d9814-389e-4205-b48c-67f3b9f7b332": {
+   "full_name": "David Lowe",
+   "seat": "lower-91",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5917",
+   "page_name": "David Lowe",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2025 - 2027 (89th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "91",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "32cd74d7-cd2a-4420-8e96-7f34c253dba6": {
+   "full_name": "Salman Bhojani",
+   "seat": "lower-92",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5894",
+   "page_name": "Salman  Bhojani",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2023 - 2027 (88th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "92",
+     "service_start": "2023-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "14694bb4-489f-4223-9961-d899b51146a7": {
+   "full_name": "Nate Schatzline",
+   "seat": null,
+   "page": null,
+   "page_name": null,
+   "page_ranges": null,
+   "page_raw": null,
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "054a67f5-74b5-469b-bba2-0722834bac12": {
+   "full_name": "Tony Tinderholt",
+   "seat": "lower-94",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5780",
+   "page_name": "Tony Tinderholt",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2015 - 2027 (84th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "94",
+     "service_start": "2015-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "41e2f865-d56b-4999-9232-57473dea13ee": {
+   "full_name": "Nicole Collier",
+   "seat": "lower-95",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5748",
+   "page_name": "Nicole Collier",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2013 - 2027 (83rd - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "95",
+     "service_start": "2013-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "5249613b-40df-4458-830d-cdbb121961dc": {
+   "full_name": "David Cook",
+   "seat": "lower-96",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5865",
+   "page_name": "David Cook",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "S 2027 - 2027 (90th - 89th)",
+    "H 2021 - 2027 (87th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "96",
+     "service_start": "2021-01-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "f920022b-4aa0-47ae-a5ae-c2edf3e17044": {
+   "full_name": "John McQueeney",
+   "seat": "lower-97",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5918",
+   "page_name": "John McQueeney",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2025 - 2027 (89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "97",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "b652c0bb-1dc5-4043-8a2e-9e12ea034dc8": {
+   "full_name": "Giovanni Capriglione",
+   "seat": "lower-98",
+   "page": "https://house.texas.gov/members",
+   "page_name": null,
+   "page_ranges": {},
+   "page_raw": [
+    "Giovanni Capriglione"
+   ],
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "01d02684-5189-4b52-9d38-e7827b4d6b42": {
+   "full_name": "Charlie Geren",
+   "seat": "lower-99",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=176",
+   "page_name": "Charlie Geren",
+   "page_ranges": {
+    "lower": [
+     [
+      2001,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2001 - 2027 (77th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "99",
+     "service_start": "2003-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "99",
+     "service_start": "2001-01-09",
+     "start_precision": "day",
+     "service_end": "2003-01-14",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2001
+  },
+  "e8058f2b-c68a-474b-b9fe-df4d2d22545b": {
+   "full_name": "Venton Jones",
+   "seat": "lower-100",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5896",
+   "page_name": "Venton Jones",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2023 - 2027 (88th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "100",
+     "service_start": "2023-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "625ec7a8-10b3-446d-a935-a8bee51e72fd": {
+   "full_name": "Chris Turner",
+   "seat": "lower-101",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5662",
+   "page_name": "Chris Turner",
+   "page_ranges": {
+    "lower": [
+     [
+      2009,
+      2010
+     ],
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2013 - 2027 (83rd - 89th)",
+    "H 2009 - 2011 (81st)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "101",
+     "service_start": "2013-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "101",
+     "service_start": "2009-01-13",
+     "start_precision": "day",
+     "service_end": "2011-01-11",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2009
+  },
+  "bd563960-3aa8-4d4d-94cb-62b6c2ae0656": {
+   "full_name": "Ana-Maria Ramos",
+   "seat": "lower-102",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5836",
+   "page_name": "Ana-Mar\u00eda  Rodr\u00edguez Ramos",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2019 - 2027 (86th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "102",
+     "service_start": "2019-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "217dbd01-bbb3-45ef-afc3-a1a94a937583": {
+   "full_name": "Rafael Anchia",
+   "seat": "lower-103",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5608",
+   "page_name": "Rafael Anch\u00eda",
+   "page_ranges": {
+    "lower": [
+     [
+      2005,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2005 - 2027 (79th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "103",
+     "service_start": "2005-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2005
+  },
+  "e36f4bc1-4896-48cb-8ae7-39e1f742ace3": {
+   "full_name": "Jessica Gonzalez",
+   "seat": "lower-104",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5837",
+   "page_name": "Jessica Gonz\u00e1lez",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2019 - 2027 (86th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "104",
+     "service_start": "2019-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "b9cb31c9-15e0-405d-a8a0-d64850bf0955": {
+   "full_name": "Terry Meza",
+   "seat": "lower-105",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5838",
+   "page_name": "Terry Meza",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2019 - 2027 (86th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "105",
+     "service_start": "2019-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "4f6da77d-f516-4873-b705-3adeb23c1ffb": {
+   "full_name": "Jared Patterson",
+   "seat": "lower-106",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5839",
+   "page_name": "Jared Patterson",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2019 - 2027 (86th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "106",
+     "service_start": "2019-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "08e96b22-0cdc-48bb-b94a-ef4c54491f98": {
+   "full_name": "Linda Garcia",
+   "seat": "lower-107",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5919",
+   "page_name": "Linda Garcia",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2025 - 2027 (89th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "107",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "1c90dfec-8203-4c1c-9158-48b775862109": {
+   "full_name": "Morgan Meyer",
+   "seat": "lower-108",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5782",
+   "page_name": "Morgan Meyer",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2015 - 2027 (84th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "108",
+     "service_start": "2015-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "37be7b0c-64a5-426d-be36-3272ffc9675b": {
+   "full_name": "Aicha Davis",
+   "seat": "lower-109",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5921",
+   "page_name": "Aicha Davis",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2025 - 2027 (89th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "109",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "43567dd1-db59-40af-928e-03708237eb98": {
+   "full_name": "Toni Rose",
+   "seat": "lower-110",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5752",
+   "page_name": "Toni Rose",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2013 - 2027 (83rd - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "110",
+     "service_start": "2013-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "9634d62c-f6b1-45da-918e-33c9969cf6c9": {
+   "full_name": "Yvonne Davis",
+   "seat": "lower-111",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=116",
+   "page_name": "Yvonne Davis",
+   "page_ranges": {
+    "lower": [
+     [
+      1993,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 1993 - 2027 (73rd - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "111",
+     "service_start": "1993-01-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 1993
+  },
+  "560e4b06-f145-4f5f-adcf-515d5ae0b61b": {
+   "full_name": "Angie Button",
+   "seat": "lower-112",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5666",
+   "page_name": "Angie Chen Button",
+   "page_ranges": {
+    "lower": [
+     [
+      2009,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2009 - 2027 (81st - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "112",
+     "service_start": "2009-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2009
+  },
+  "f4286f1f-dda7-4fe4-9473-455772f40fae": {
+   "full_name": "Rhetta Bowers",
+   "seat": "lower-113",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5841",
+   "page_name": "Rhetta Andrews Bowers",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2019 - 2027 (86th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "113",
+     "service_start": "2019-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "70920806-a146-4dc3-8cc7-4566f9caf903": {
+   "full_name": "John Bryant",
+   "seat": "lower-114",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=499",
+   "page_name": "John Bryant",
+   "page_ranges": {
+    "lower": [
+     [
+      1974,
+      1982
+     ],
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2023 - 2027 (88th - 89th)",
+    "H 1974 - 1983 (63rd - 67th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "114",
+     "service_start": "2023-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "114",
+     "service_start": "1974-01-29",
+     "start_precision": "day",
+     "service_end": "1983-01-11",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 1974
+  },
+  "dd4cb2d3-41c7-498d-8a0c-94f988deb0eb": {
+   "full_name": "Cassandra Garcia Hernandez",
+   "seat": "lower-115",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5922",
+   "page_name": "Cassandra Garcia Hernandez",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2025 - 2027 (89th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "115",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "d4eb0cfb-f7e4-4d07-b44b-a046e06108e5": {
+   "full_name": "Trey Martinez Fischer",
+   "seat": "lower-116",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=205",
+   "page_name": "Trey Martinez Fischer",
+   "page_ranges": {
+    "lower": [
+     [
+      2001,
+      2016
+     ],
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2019 - 2027 (86th - 89th)",
+    "H 2001 - 2017 (77th - 84th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "116",
+     "service_start": "2019-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "116",
+     "service_start": "2001-01-09",
+     "start_precision": "day",
+     "service_end": "2017-01-09",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2001
+  },
+  "fd716f6e-aa75-4829-ae39-43e31516b3a5": {
+   "full_name": "Philip Cortez",
+   "seat": "lower-117",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5755",
+   "page_name": "Philip Cortez",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2014
+     ],
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2017 - 2027 (85th - 89th)",
+    "H 2013 - 2015 (83rd)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "117",
+     "service_start": "2017-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "117",
+     "service_start": "2013-01-08",
+     "start_precision": "day",
+     "service_end": "2015-01-13",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "4001a833-a971-45ec-a625-cdb206d3c2ed": {
+   "full_name": "John Lujan",
+   "seat": "lower-118",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5794",
+   "page_name": "John Lujan",
+   "page_ranges": {
+    "lower": [
+     [
+      2016,
+      2016
+     ],
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2021 - 2027 (87th - 89th)",
+    "H 2016 - 2017 (84th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "118",
+     "service_start": "2021-11-16",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "118",
+     "service_start": "2016-02-09",
+     "start_precision": "day",
+     "service_end": "2017-01-09",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2016
+  },
+  "c1914284-9aee-44f4-8b7f-a833d8f392e7": {
+   "full_name": "Elizabeth Campos",
+   "seat": "lower-119",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5866",
+   "page_name": "Elizabeth \"Liz\" Campos",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2021 - 2027 (87th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "119",
+     "service_start": "2021-01-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "1a94bee0-7418-4b75-ba17-f3cf97d888aa": {
+   "full_name": "Barbara Gervin-Hawkins",
+   "seat": "lower-120",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5806",
+   "page_name": "Barbara  Gervin-Hawkins",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2017 - 2027 (85th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "120",
+     "service_start": "2017-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "786ac925-59d3-40e3-a9ce-b63a54f4caf4": {
+   "full_name": "Marc LaHood",
+   "seat": "lower-121",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5923",
+   "page_name": "Marc LaHood",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2025 - 2027 (89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "121",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "207cb8e4-14f2-49e1-8786-9533dc9b9d31": {
+   "full_name": "Mark Dorazio",
+   "seat": "lower-122",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5898",
+   "page_name": "Mark Dorazio",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2023 - 2027 (88th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "122",
+     "service_start": "2023-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "3a310d29-093f-417b-a23f-885aa3658b12": {
+   "full_name": "Diego Bernal",
+   "seat": "lower-123",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5790",
+   "page_name": "Diego M. Bernal",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2015 - 2027 (84th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "123",
+     "service_start": "2015-03-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "2824037c-8574-41f6-9fc9-a1342d32250b": {
+   "full_name": "Josey Garcia",
+   "seat": "lower-124",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5899",
+   "page_name": "Josey Garcia",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2023 - 2027 (88th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "124",
+     "service_start": "2023-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "a436b52d-8801-4588-b676-bd101bb2bdeb": {
+   "full_name": "Ray Lopez",
+   "seat": "lower-125",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5854",
+   "page_name": "Ray Lopez",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2019 - 2027 (86th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "125",
+     "service_start": "2019-03-21",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "47101bc2-46a8-4412-b2b6-2347697ba2fe": {
+   "full_name": "Sam Harless",
+   "seat": "lower-126",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5848",
+   "page_name": "Sam Harless",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2019 - 2027 (86th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "126",
+     "service_start": "2019-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "032bb339-c63b-4510-93e5-25e72c4f9632": {
+   "full_name": "Charles Cunningham",
+   "seat": "lower-127",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5900",
+   "page_name": "Charles Cunningham",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2023 - 2027 (88th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "127",
+     "service_start": "2023-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "9d6eae75-9400-46bf-a2f1-34de55db3d49": {
+   "full_name": "Briscoe Cain",
+   "seat": "lower-128",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5808",
+   "page_name": "Briscoe Cain",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2017 - 2027 (85th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "128",
+     "service_start": "2017-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "a80b2deb-e005-4115-b5c0-2a050fa6a1ec": {
+   "full_name": "Dennis Paul",
+   "seat": "lower-129",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5785",
+   "page_name": "Dennis Paul",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "S 2027 - 2027 (90th - 89th)",
+    "H 2015 - 2027 (84th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "129",
+     "service_start": "2015-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "8d339a48-dabd-424c-ac3c-e1e128b68bf8": {
+   "full_name": "Tom Oliverson",
+   "seat": "lower-130",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5812",
+   "page_name": "Tom Oliverson",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2017 - 2027 (85th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "130",
+     "service_start": "2017-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "4750d905-2ccc-4eaf-9a69-f5f20ef8b18f": {
+   "full_name": "Alma Allen",
+   "seat": "lower-131",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5611",
+   "page_name": "Alma A. Allen",
+   "page_ranges": {
+    "lower": [
+     [
+      2005,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2005 - 2027 (79th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "131",
+     "service_start": "2005-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2005
+  },
+  "83004c0d-69f2-4b8f-9089-1c5d1fd296cd": {
+   "full_name": "Mike Schofield",
+   "seat": "lower-132",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5786",
+   "page_name": "Mike Schofield",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2018
+     ],
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2021 - 2027 (87th - 89th)",
+    "H 2015 - 2019 (84th - 85th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "132",
+     "service_start": "2021-01-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "132",
+     "service_start": "2015-01-13",
+     "start_precision": "day",
+     "service_end": "2019-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "6121f45c-3508-43a7-a36e-871901303d73": {
+   "full_name": "Mano DeAyala",
+   "seat": "lower-133",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5901",
+   "page_name": "Mano DeAyala",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2023 - 2027 (88th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "133",
+     "service_start": "2023-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "136fc01b-f061-4e30-9aa7-d5735e0a4659": {
+   "full_name": "Ann Johnson",
+   "seat": "lower-134",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5867",
+   "page_name": "Ann Johnson",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2021 - 2027 (87th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "134",
+     "service_start": "2021-01-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "f5f63005-94a6-4170-b120-a421ea5a8f3b": {
+   "full_name": "Jon Rosenthal",
+   "seat": "lower-135",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5850",
+   "page_name": "Jon E. Rosenthal",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2019 - 2027 (86th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "135",
+     "service_start": "2019-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "2be64a58-ae2c-4eee-b80d-6e673ef774bd": {
+   "full_name": "John Bucy III",
+   "seat": "lower-136",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5851",
+   "page_name": "John H. Bucy lll",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2019 - 2027 (86th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "136",
+     "service_start": "2019-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "5b64f3b4-1ec1-4247-9ff3-9e7043be21d6": {
+   "full_name": "Gene Wu",
+   "seat": "lower-137",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5759",
+   "page_name": "Gene Wu",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2013 - 2027 (83rd - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "137",
+     "service_start": "2013-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "02288122-6afb-46c4-ae9f-a712152b1a73": {
+   "full_name": "Lacey Hull",
+   "seat": "lower-138",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5868",
+   "page_name": "Lacey Hull",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2021 - 2027 (87th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "138",
+     "service_start": "2021-01-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "60e2bada-4104-47af-b4d7-93662e401543": {
+   "full_name": "Charlene Ward Johnson",
+   "seat": "lower-139",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5924",
+   "page_name": "Charlene  Ward Johnson",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2025 - 2027 (89th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "139",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "c456d802-e836-4208-8d18-33402c807429": {
+   "full_name": "Armando Walle",
+   "seat": "lower-140",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5671",
+   "page_name": "Armando Walle",
+   "page_ranges": {
+    "lower": [
+     [
+      2009,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2009 - 2027 (81st - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "140",
+     "service_start": "2009-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2009
+  },
+  "c783e709-2cef-460e-af1e-8b4f8e8339b0": {
+   "full_name": "Senfronia Thompson",
+   "seat": "lower-141",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=243",
+   "page_name": "Senfronia Thompson",
+   "page_ranges": {
+    "lower": [
+     [
+      1973,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 1973 - 2027 (63rd - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "141",
+     "service_start": "1983-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "141",
+     "service_start": "1973-01-09",
+     "start_precision": "day",
+     "service_end": "1983-01-11",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 1973
+  },
+  "9c972a56-0084-483d-a4f2-8b42a823e58a": {
+   "full_name": "Harold Dutton Jr.",
+   "seat": "lower-142",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=123",
+   "page_name": "Harold V. Dutton Jr.",
+   "page_ranges": {
+    "lower": [
+     [
+      1985,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 1985 - 2027 (69th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "142",
+     "service_start": "1985-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 1985
+  },
+  "f6570c10-effb-41e1-b559-ef9ca41a2bf1": {
+   "full_name": "Ana Hernandez",
+   "seat": "lower-143",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5616",
+   "page_name": "Ana Hernandez",
+   "page_ranges": {
+    "lower": [
+     [
+      2005,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2005 - 2027 (79th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "143",
+     "service_start": "2005-12-20",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2005
+  },
+  "50d759c2-05cc-4769-a1d9-69b282745d0d": {
+   "full_name": "Mary Ann Perez",
+   "seat": "lower-144",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5758",
+   "page_name": "Mary Ann Perez",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2014
+     ],
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2017 - 2027 (85th - 89th)",
+    "H 2013 - 2015 (83rd)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "144",
+     "service_start": "2017-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "144",
+     "service_start": "2013-01-08",
+     "start_precision": "day",
+     "service_end": "2015-01-13",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "b5e9a6f8-e768-402e-aff5-77dc22e68115": {
+   "full_name": "Christina Morales",
+   "seat": "lower-145",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5853",
+   "page_name": "Christina Morales",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2019 - 2027 (86th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "145",
+     "service_start": "2019-03-18",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "d62f0017-3d27-43f0-8908-781f3c9e5050": {
+   "full_name": "Lauren Ashley Simmons",
+   "seat": "lower-146",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5925",
+   "page_name": "Lauren Ashley Simmons",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2025 - 2027 (89th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "146",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "67a194b0-2584-48c6-a431-7abb70c96288": {
+   "full_name": "Jolanda Jones",
+   "seat": "lower-147",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5877",
+   "page_name": "Jolanda \"Jo\" Jones",
+   "page_ranges": {
+    "lower": [
+     [
+      2022,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2022 - 2027 (87th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "147",
+     "service_start": "2022-05-18",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2022
+  },
+  "81d931a9-5906-4ff4-9ac8-15b49c4ae38a": {
+   "full_name": "Penny Morales Shaw",
+   "seat": "lower-148",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5869",
+   "page_name": "Penny Morales Shaw",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2021 - 2027 (87th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "148",
+     "service_start": "2021-01-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "25183d7a-9300-4065-8d42-941ae826ca91": {
+   "full_name": "Hubert Vo",
+   "seat": "lower-149",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5596",
+   "page_name": "Hubert Vo",
+   "page_ranges": {
+    "lower": [
+     [
+      2005,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2005 - 2027 (79th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "149",
+     "service_start": "2005-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2005
+  },
+  "7c2c52a2-4047-4090-bc88-e543aaaeba50": {
+   "full_name": "Valoree Swanson",
+   "seat": "lower-150",
+   "page": "https://house.texas.gov/members and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5810",
+   "page_name": "Valoree Swanson",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "H 2017 - 2027 (85th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "150",
+     "service_start": "2017-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "26cd0763-4c9f-4b70-857a-af27e206787e": {
+   "full_name": "Brett Ligon",
+   "seat": "upper-4",
+   "page": "https://senate.texas.gov/members.php and https://lrl.texas.gov/legeLeaders/members/memberDisplay.cfm?memberID=5942",
+   "page_name": "Brett Ligon",
+   "page_ranges": {
+    "upper": [
+     [
+      2026,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "S 2026 - 2027 (89th - 89th)"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "4",
+     "service_start": "2026-05-19",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2026
+  }
+ }
+}
