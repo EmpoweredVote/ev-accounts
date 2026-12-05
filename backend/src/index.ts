@@ -5,6 +5,9 @@ import helmet from 'helmet';
 import cors from 'cors';
 import cookieParser from 'cookie-parser';
 import healthRouter from './routes/health.js';
+import geoRouter from './routes/geo.js';
+import { startGeoDatabase } from './lib/geoIp.js';
+import { flushReach, startReachCounter } from './lib/reachCounter.js';
 import authRouter from './routes/auth.js';
 import signupRedesignRouter from './routes/signupRedesign.js';
 import accountRouter from './routes/account.js';
@@ -155,6 +158,7 @@ app.use(express.json());
 
 // Routes
 app.use('/api/health', healthRouter);
+app.use('/api/geo', geoRouter); // ev-cto 0043: coarse visitor location for analytics, looked up locally
 // Emails an alert on any 5xx under these two paths (at most one email an hour). See lib/signupAlerts.ts.
 app.use('/api/auth', signupErrorWatch(signupAlerts), authRouter);
 app.use('/api/signup', signupErrorWatch(signupAlerts), signupRedesignRouter);
@@ -359,6 +363,12 @@ if (env.NODE_ENV !== 'test' && !isLambda) {
         console.info(`[server] environment: ${env.NODE_ENV}`);
       });
 
+      // ev-cto 0043: load the DB-IP City Lite file for GET /api/geo. Fire-and-forget after the listener is
+      // up; until it loads (or if the download fails) /api/geo answers nulls. Refreshes every 30 days.
+      startGeoDatabase();
+      // ev-cto 0043 option B (CA_0465): write /api/geo reach totals every 5 minutes. Totals only.
+      startReachCounter(enginePool);
+
       // Warm the state overlap store, OUTSIDE the role branch so both roles get it.
       // Off unless GEO_OVERLAP_WARM_ON_BOOT is set: a boot that waits on PostGIS is a
       // boot that can fail to come up, and four deploys have already gone out green
@@ -401,7 +411,10 @@ if (env.NODE_ENV !== 'test' && !isLambda) {
       // Without this, the pg pool and cron job keep the event loop alive and
       // Render marks deploys as "Timed Out" after the grace period.
       process.once('SIGTERM', () => {
-        server.close(() => process.exit(0));
+        // Write the last few minutes of reach totals first (CA_0465), but never wait more than 5 s for them.
+        server.close(() => {
+          void Promise.race([flushReach(enginePool), new Promise((r) => setTimeout(r, 5000))]).finally(() => process.exit(0));
+        });
         // The new instance is already live and opening sessions under the same ev_api role
         // cap (15). Hand back the ones this instance is not using; see sessionPoolerPool.ts.
         void Promise.allSettled([enginePool.releaseIdleSessions(), triviaPool.releaseIdleSessions()]);

@@ -1,22 +1,23 @@
 {
   "id": "UT-HB-136-2019",
   "scope": "state:ut",
-  "title": "HB 136 (Abortion Amendments) (2019 General Session) — Reported as an 18-week limit (statutes affected 76-7-301, 76-7-302, 76-7-313, 76-7-314); bill text NOT read",
+  "title": "HB 136 (Abortion Amendments) (2019 General Session), Laws 2019 ch. 208 — abortion prohibited after 18 weeks gestational age except for the viability-stage exceptions (life, serious bodily impairment, lethal defect or severe brain abnormality, reported rape or incest)",
   "urls": [
+    "https://le.utah.gov/~2019/bills/hbillenr/HB0136.pdf",
     "https://le.utah.gov/~2019/bills/static/HB0136.html"
   ],
   "version": "enrolled",
-  "operative_text": "all: text not read",
+  "operative_text": "76-7-302.5 (enacted): Notwithstanding any other provision of this part, a person may not perform or attempt to perform an abortion after the unborn child reaches 18 weeks gestational age unless the abortion is permissible for a reason described in Subsection 76-7-302(3)(b).\n76-7-302(3) (as amended): An abortion may be performed in this state only under the following circumstances: (a) the unborn child is not viable; or (b) the unborn child is viable, if: (i) the abortion is necessary to avert: (A) the death of the woman on whom the abortion is performed; or (B) a serious risk of substantial and irreversible impairment of a major bodily function of the woman on whom the abortion is performed; (ii) two physicians who practice maternal fetal medicine concur, in writing, in the patient's medical record that the fetus: (A) has a defect that is uniformly diagnosable and uniformly lethal; or (B) has a severe brain abnormality that is uniformly diagnosable; or (iii) (A) the woman is pregnant as a result of: (I) rape ...; (II) rape of a child ...; or (III) incest ...; and (B) before the abortion is performed, the physician who performs the abortion: (I) verifies that the incident described in Subsection (3)(b)(iii)(A) has been reported to law enforcement; and (II) complies with the requirements of Section 62A-4a-403.\n76-7-314(3): A violation of Section 76-7-302.5 or 76-7-314.5 is a felony of the second degree.\nOther parts: 76-7-301 definitions (gestational age; severe brain abnormality); 76-7-313 physician reports to the Department of Health (whether older than 18 weeks, and the reason). All are abortion rules; no part on another subject.\nNote: the enrolled PDF marks new words by underline, which text extraction drops; the quotes give the law as it reads after enactment (bracketed deletions removed). Whether the (3)(b)(ii)-(iii) exceptions were new in 2019 was not checked.",
   "sponsors": [
     {
-      "name": "Rep. Acton, Cheryl K.",
-      "role": "co",
-      "version": "official page"
+      "name": "Cheryl K. Acton",
+      "role": "prime",
+      "version": "enrolled copy: \"Chief Sponsor: Cheryl K. Acton\""
     },
     {
-      "name": "Sen. Henderson, Deidre M.",
+      "name": "Deidre M. Henderson",
       "role": "co",
-      "version": "official page"
+      "version": "enrolled copy: \"Senate Sponsor: Deidre M. Henderson\""
     },
     {
       "name": "Albrecht, C.",
@@ -154,8 +155,16 @@
       "version": "official page"
     }
   ],
-  "single_subject": [],
-  "higher_law_duty": "text not read",
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "higher_law_duty": "none cited",
   "votes": [
     {
       "date": "2019-02-26",
@@ -378,8 +387,8 @@
     }
   ],
   "provenance": {
-    "fetched_by": "collector-D.json (source-collector subagents, abortion Stage 0, 2026-12-04)",
-    "fetched_at": "2026-12-04T16:58:37.613Z",
-    "method": "webfetch"
+    "fetched_by": "abortion census supplement 1 (Chris Andrews session, 2026-12-04)",
+    "fetched_at": "2026-12-04T20:14:48.987Z",
+    "method": "curl"
   }
 }

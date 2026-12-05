@@ -11,6 +11,8 @@ import { readStoredJurisdiction, toJurisdictionResponse, locationNeedsConfirmati
 import { saveBasicJurisdiction } from '../lib/basicJurisdictionService.js';
 import { isUserAdmin } from '../lib/adminService.js';
 import { getAccountMe } from '../lib/accountMeService.js';
+import { checkSelfDeletion, deleteAccountCompletely, getSelfDeletionStatus } from '../lib/accountDeletion.js';
+import { evSessionCookieOptions, EV_SESSION_COOKIE, WOS_SESSION_COOKIE, WOS_PENDING_COOKIE } from '../lib/sessionCookies.js';
 
 // All DB reads use requestDb(req.accessToken) — RLS enforced for Supabase
 // sessions; service-role + explicit userId scoping for WorkOS sessions during
@@ -611,6 +613,90 @@ router.post('/set-location', requireAuth, requireInform, async (req, res: Respon
     console.error('[POST /api/account/set-location] saving districts failed');
     res.status(500).json({ code: 'INTERNAL_ERROR', message: 'An unexpected error occurred' });
   }
+});
+
+// ---------------------------------------------------------------------------
+// GET /api/account/me/delete-check
+// What the delete dialog asks for, decided here so the dialog and POST /me/delete apply one rule.
+// 200 { hasPublicName: boolean, staff: boolean, blocked: boolean }
+//   hasPublicName: the account has a public name in the vault (id_vault.names_for_accounts), so the dialog says it is
+//   erased and held for 90 days. (/account/me always shows a display name, so the client cannot tell.)
+//   staff: the POST would answer 403 STAFF_ACCOUNT. blocked: it would answer 409 ACCOUNT_DELETE_BLOCKED.
+// 🔴 Never returns the name, the email or the blocking table names.
+// ---------------------------------------------------------------------------
+
+router.get('/me/delete-check', requireAuth, async (req, res: Response) => {
+  const authReq = req as AuthenticatedRequest;
+  try {
+    const status = await getSelfDeletionStatus(authReq.userId);
+    res.status(200).json({ hasPublicName: status.hasPublicName, staff: status.staff, blocked: status.blocked });
+  } catch {
+    console.error('[GET /api/account/me/delete-check] check failed');
+    res.status(500).json({ code: 'INTERNAL_ERROR', message: 'An unexpected error occurred' });
+  }
+});
+
+// ---------------------------------------------------------------------------
+// POST /api/account/me/delete
+// A member deletes their own account, at once (decision 2026-12-04: no grace period).
+// Body: { confirm: string } — "delete my account" (CONFIRM_PHRASE; case and extra spaces ignored), for every member.
+// 403 STAFF_ACCOUNT: an account with any user_roles row (revoked too) or an admin_users row is removed by an admin.
+// 400 CONFIRM_MISMATCH: the typed confirmation does not match. Nothing is touched.
+// 409 ACCOUNT_DELETE_BLOCKED: a record still points at the account (see id_vault.account_delete_blockers, CA_0462).
+//   Nothing was erased. The table names stay in the server log; the member is asked to write to us.
+// 200 { deleted: true, emailSent }: name erased, WorkOS user and account deleted; session cookies cleared as on
+//   logout. emailSent is false when no confirmation email went out (no address, a placeholder, or a failed send).
+// 500 { code }: the step that failed (BLOCKER_CHECK_FAILED | ERASE_FAILED | WORKOS_FAILED | ACCOUNT_DELETE_FAILED).
+//   Trying again finishes it.
+// ---------------------------------------------------------------------------
+
+router.post('/me/delete', requireAuth, async (req, res: Response) => {
+  const authReq = req as AuthenticatedRequest;
+  const confirm = typeof req.body?.confirm === 'string' ? req.body.confirm : '';
+
+  let check: Awaited<ReturnType<typeof checkSelfDeletion>>;
+  try {
+    check = await checkSelfDeletion(authReq.userId, confirm);
+  } catch {
+    console.error('[POST /api/account/me/delete] confirmation check failed');
+    res.status(500).json({ code: 'INTERNAL_ERROR', message: 'An unexpected error occurred' });
+    return;
+  }
+  if (check === 'STAFF_ACCOUNT') {
+    res.status(403).json({ code: 'STAFF_ACCOUNT', message: 'Staff accounts are deleted by an admin.' });
+    return;
+  }
+  if (check === 'CONFIRM_MISMATCH') {
+    res.status(400).json({ code: 'CONFIRM_MISMATCH', message: 'That does not match.' });
+    return;
+  }
+
+  let emailSent: boolean;
+  try {
+    ({ emailSent } = await deleteAccountCompletely(authReq.userId));
+  } catch (err) {
+    // The deletion module has logged the step and status. Never log the error: it can carry a name or an address.
+    const code = (err as { code?: string }).code;
+    if (code === 'ACCOUNT_DELETE_BLOCKED') {
+      res.status(409).json({
+        code: 'ACCOUNT_DELETE_BLOCKED',
+        message: "Your account can't be deleted from this page. Write to info@empowered.vote and we will delete it for you.",
+      });
+      return;
+    }
+    const known = ['BLOCKER_CHECK_FAILED', 'ERASE_FAILED', 'WORKOS_FAILED', 'ACCOUNT_DELETE_FAILED'];
+    res.status(500).json({
+      code: code && known.includes(code) ? code : 'INTERNAL_ERROR',
+      message: 'Your account was not fully deleted. Please try again.',
+    });
+    return;
+  }
+
+  // Same cookies and options as POST /api/auth/logout.
+  res.clearCookie(EV_SESSION_COOKIE, evSessionCookieOptions());
+  res.clearCookie(WOS_SESSION_COOKIE, evSessionCookieOptions());
+  res.clearCookie(WOS_PENDING_COOKIE, evSessionCookieOptions());
+  res.status(200).json({ deleted: true, emailSent });
 });
 
 export default router;
