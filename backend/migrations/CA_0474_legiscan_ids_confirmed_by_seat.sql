@@ -42,7 +42,10 @@
 -- Dry run on prod 2026-12-05: INSERT 3841 (list), UPDATE 3841, gate OK, 252 legiscan rows still name-made, rolled
 --   back. Gate controls on tampered copies: one listed id changed -> PRE failed; one row skipped by the UPDATE ->
 --   POST failed.
--- APPLIED: not yet.
+-- APPLIED: 2026-12-05 on production (apply-migration-file.mjs), on a yes from Chris Andrews. UPDATE 3841, gate OK,
+--   252 legiscan rows still name-made. The 5 California conflicts were then repaired the same day with
+--   repair-legiscan-person.ts --apply (45,842 votes, 406 sponsorships, 956 cosponsor rows moved; the 5 senators' ids
+--   and the 5 Assembly members' own ids now 'manual'); a re-run of the check gives California 104/104 confirmed.
 -- =============================================================================
 
 BEGIN;
