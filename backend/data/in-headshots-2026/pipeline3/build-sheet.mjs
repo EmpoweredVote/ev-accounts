@@ -151,10 +151,13 @@ const html = `<!DOCTYPE html>
   <h1>Indiana city headshots — batch 3</h1>
   <p><strong>${cards.length} portraits, from ${Object.keys(byPlace).length} Indiana cities’ own websites.</strong> Every picture below is the
      600×750 crop that would be published, not the source file. Nothing has been written to the database.</p>
-  <p><strong>Revised ${new Date().toISOString().slice(0, 10)} after review.</strong> Six portraits that did not meet the
-     quality bar were taken out and are listed under <b>Declined</b> below, with what was searched before each refusal;
-     their cities publish nothing larger, so those people stay blank. One crop (Bryant Dabney, Michigan City) cut the
-     forehead and has been re-framed from his 1700×2560 original — that was a framing fault, not a source fault.</p>
+  <p><strong>Applied to production on ${new Date().toISOString().slice(0, 10)} as <code>CC_0598</code>.</strong> These
+     ${cards.length} are live. ${declined.length} more were taken out and are listed under <b>Declined</b> below, for two
+     different reasons: ${declined.filter(d => /LICENCE/.test(d.why)).length} on <b>licence</b> — Greenwood and Jasper
+     publish a Terms of Use that prohibits reuse of images of people, so those cities are out entirely and their files
+     were deleted from storage as well — and ${declined.filter(d => !/LICENCE/.test(d.why)).length} on <b>quality</b>,
+     where the city publishes nothing larger than a thumbnail. One crop (Bryant Dabney, Michigan City) cut the forehead
+     and was re-framed from his 1700×2560 original; that was a framing fault, not a source fault.</p>
   <p>Nothing here is bound by position on the page, by filename or by size. Each card says, under <b>bound by</b>,
      which evidence put that face with that name — read it before you approve the face.
      ${cards.filter(c => c.field === 'alt-fullname').length} of the ${cards.length} rest on the image’s own
@@ -173,9 +176,13 @@ ${Object.keys(byPlace).sort().map(place => `
   <div class="grid">${byPlace[place].map(cardHtml).join('')}</div>`).join('')}
 
   <h2>Declined <span>— ${declined.length} portraits the city publishes that we are NOT using</span></h2>
-  <p class="note">These are not failures to find a photo. Each of these people has a portrait on their city’s own
-     site; it is too small to carry our 600×750 frame, and the city publishes nothing larger. Each line says what
-     was searched before the refusal, so the hunt is not repeated. They stay blank until a better source exists.</p>
+  <p class="note">These are not failures to find a photo. Every one of these people has a portrait on their city’s
+     own site. <b>${declined.filter(d => /LICENCE/.test(d.why)).length} are refused on licence:</b> Greenwood and
+     Jasper publish a Terms of Use §7.2 that prohibits reuse of images of people, which is an answer about this exact
+     use rather than a boilerplate footer — those cities are out entirely, and their uploaded files were deleted from
+     public storage, not merely left unwired. <b>The rest are refused on quality:</b> the source is too small to carry
+     a 600×750 frame and the city publishes nothing larger. Each line records what was searched, so the hunt is not
+     repeated. All stay blank.</p>
   <ul class="declined">${declined.map(d => `<li><b>${esc(d.name)}</b> — ${esc(d.place)}, ${esc(d.title)}
      <span class="dim">· source ${d.w}×${d.h}, which our frame would enlarge ×${d.up}</span><br>
      <span class="why">${esc(d.why)}</span></li>`).join('')}</ul>

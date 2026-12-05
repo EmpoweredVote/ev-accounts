@@ -620,3 +620,85 @@ does not hold them, and they have no crop, so no city grid holds them — withou
 own, six people would simply stop appearing and the sheet would read as if their cities had never
 published a face. The opposite is true: the city published one and we refused it. Each `why`
 records **what was searched**, so the next run of this pipeline does not spend the hunt again.
+
+
+## Batch 3 — `CC_0598`, applied to production 2026-12-05
+
+**35 portraits across seven cities: Bluffton 6, Greensburg 6, Lafayette 2, Michigan City 6,
+Mishawaka 4, New Haven 5, Westfield 6.** Licence `unknown` on all 35, both photo columns written,
+2,354 other Indiana officeholders unchanged.
+
+The operator approved 46 on quality. **Eleven of those 46 never reached production, and the reason
+is the finding of this batch.**
+
+### 🔴🔴 "All rights reserved" is not an answer. A clause about images of people is.
+
+Reading each city's copyright page to record the licence — the step that makes `unknown` a read
+result rather than a default — turned up something no earlier batch had hit. **Greenwood and Jasper
+publish a Terms of Use §7.2, "Use Of Images":**
+
+> "Images of people or places displayed on the Site are either the property of, or used with
+> permission by, &lt;host&gt;. The use of these images by you, or anyone else authorized by you, is
+> **prohibited** unless specifically permitted by these Terms of Use."
+
+I put it to the operator with a recommendation to write all 46 anyway, reasoning that we record
+`unknown` either way and that "all rights reserved" reserves the same rights. **That reasoning was
+wrong and the operator rejected it in one line:** *"If Greenwood and Jasper don't allow reuse of
+images, why would we use them?"*
+
+🔴 **The distinction that matters is not how strong the reservation is, it is whether the publisher
+considered THIS use.** A boilerplate footer is silence about reuse of a councillor's portrait. A
+clause that names images of people and says *prohibited* is an answer to the question we are asking.
+Flattening the two into "everything is copyrighted anyway" is how a licence check becomes a
+formality. Seven of the nine cities in this batch are the first kind and shipped; two are the second
+kind and are out entirely, with 11 people.
+
+🔴 **Declining the database rows is not enough — delete the files.** `politician_photos` is a PUBLIC
+bucket, so uploading already published those eleven portraits at a guessable URL. Hosting a public
+copy IS the use the cities refuse. All eleven objects were deleted and **each delete was verified by
+re-fetching the public URL** (now HTTP 400); a 200 from the storage API is not evidence an object is
+gone. `pipeline3/unupload.mjs` is the counterpart to `upload.mjs` and does this.
+
+**Nothing already live had to be unwound, and that was checked rather than assumed.** No city in
+`CC_0595` or `CC_0596` carries a clause of that kind: Carmel's "Copyright Notices" body is a
+CivicPlus widget shell with no readable policy, Warsaw's and Lafayette's say only "All rights
+reserved", Elkhart and Hammond 404 on all three policy paths, and South Bend's single mention of
+images is a warranty disclaimer. ⚠ A regex for Greenwood's exact heading could not have cleared a
+city that words it differently, so the second pass looked for any sentence joining images to
+prohibition.
+
+▶ **Greenwood (7) and Jasper (4) reopen only on written permission.** They are the obvious first
+targets for a permission letter; the repo already has that pattern.
+
+### Six more are blank on quality
+
+New Haven's Amelia Gascoigne, Craig Dellinger, Steve McMichael and Matt Newbauer, plus Jasper's
+John Schroeder and Nancy Eckerle — the Jasper two now moot inside the licence refusal. The hunt
+behind each is recorded in `decisions.json` and on the contact sheet, so it is not spent again.
+
+### The header guard earned its place
+
+`gen-city-migration.mjs` emits batch 1's prose and warns to rewrite it. The rewrite is spliced **by
+line index, never by regex replace** (`$'` in a replacement duplicates the rest of the file,
+silently), and then asserted: the old prose gone, the new prose present, one `BEGIN` and one
+`COMMIT`, and **no other batch's city named on a line that does not also carry that batch's slot**.
+That last assertion fired on my own cross-reference to the live cities above, which is exactly what
+it is for — a bare city name in this prose poisons the `LIKE`-on-header recovery query that finds
+which migration wrote a city's rows. Rewritten one city per line with its slot, it passes.
+
+### Verified live, not just in the API
+
+`essentials.empowered.vote/politician/<id>` was loaded in a browser. Tony Roswarski renders
+`<img alt="Tony Roswarski portrait">` serving his own `…-headshot.jpg` at **600×750, complete** —
+the only mode-4 binding in production. Bryant Dabney renders the same, forehead whole, which was the
+point of the re-frame. Screenshot: `evidence/live-dabney-batch3-2026-12-05.png`. One person from each of the
+seven cities was then loaded from storage in the page context: all seven **600×750, loaded**.
+
+### Running total
+
+| | |
+| --- | --- |
+| `CC_0595` batch 1 | 30 across 4 cities |
+| `CC_0596` batch 2 | 18 across 2 cities |
+| `CC_0598` batch 3 | **35 across 7 cities** |
+| **Indiana city portraits live** | **83** |
