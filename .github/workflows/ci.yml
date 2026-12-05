@@ -709,6 +709,16 @@ jobs:
         env:
           DATABASE_URL: ${{ secrets.DATABASE_URL }}
 
+      # Rides this job for the same reasons as the step above. A LOCAL geo_id with several labels
+      # makes the member city-council resolver pick one at random (found 2026-12-04, 23 cases, each
+      # written down with its fix in data/council-label-defects.json). Fires on a NEW case or a
+      # CHANGED label set; a fixed case is reported, never failed. Skips without DATABASE_URL.
+      - name: Check no city-council district carries several labels
+        if: ${{ !cancelled() }}
+        run: npm run check:council-labels
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+
       # Rides this job for the same three reasons as the step above: same live DB, same non-PR
       # trigger, same `npm ci` already paid for. `if: ${{ !cancelled() }}` so an earlier failure
       # does not hide a false sentence on a voter-facing page.
