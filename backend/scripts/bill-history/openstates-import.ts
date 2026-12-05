@@ -22,6 +22,11 @@
  *   --include-held  plan a session the crosswalk gives to LegiScan instead of skipping it. Dry run only: for the
  *                 overlap check (Task 3.2, scripts/bill-history/overlap-check.ts), which compares it with our LegiScan rows.
  *   --emit        write each planned session's rows to <dir>/<identifier>.bills.jsonl and .votes.jsonl (one row per line).
+ *   --only-people politician ids (uuid, comma-separated): plan the whole session as usual, but write only these people's
+ *                 member votes and cosponsorships (bills are still upserted, which sets their primary sponsor). For people
+ *                 whose trusted Open States id was added after the session was loaded (task 3.5: a record follows the
+ *                 official). The read-back still compares the session's totals with the FULL plan, so it passes only
+ *                 when the stored rows plus these people's rows make the whole session.
  *   --crosscheck  a datasets-openstates folder (convert.py output): print its bill and roll-call counts
  *                 beside ours. Its numbers are made up and are never written (ADR 0009 § 5); counts only.
  *
@@ -59,6 +64,11 @@ if (apply && subjectsOnly) {
   process.exit(2);
 }
 const emitDir = arg('--emit');
+const onlyPeople = arg('--only-people') ? new Set(arg('--only-people')!.split(',').map((x) => x.trim()).filter(Boolean)) : null;
+if (onlyPeople && (includeHeld || emitDir)) {
+  console.error('--only-people is for writing a load; it is refused with --include-held and --emit.');
+  process.exit(2);
+}
 
 const sessions = sessionsArg === 'before-legiscan' ? 'before-legiscan' as const : sessionsArg.split(',').map((s) => s.trim()).filter(Boolean);
 const query = async (sql: string, params: unknown[]) => pool.query(sql, params);
@@ -84,6 +94,18 @@ function crosscheck(dir: string | undefined): Map<string, Record<string, number>
   return out;
 }
 const cc = crosscheck(arg('--crosscheck'));
+
+// --only-people: keep the full plan's counts (the read-back target), write only the named people's rows.
+if (onlyPeople) {
+  for (const p of plans) {
+    p.votes = p.votes.filter((v) => onlyPeople.has(v.politicianId));
+    for (const b of p.bills) b.cosponsorIds = b.cosponsorIds.filter((id) => onlyPeople.has(id));
+    const per = new Map<string, number>();
+    for (const v of p.votes) per.set(v.politicianId, (per.get(v.politicianId) ?? 0) + 1);
+    const sponsored = p.bills.filter((b) => b.sponsorId && onlyPeople.has(b.sponsorId)).length;
+    console.log(`--only-people ${p.identifier}: writing ${p.votes.length} member votes (${[...onlyPeople].map((id) => `${id.slice(0, 8)} ${per.get(id) ?? 0}`).join(', ')}), ${p.bills.reduce((a, b) => a + b.cosponsorIds.length, 0)} cosponsorships, ${sponsored} bills they sponsor`);
+  }
+}
 
 const n = (x: number) => x.toLocaleString('en-US');
 console.log(`Open States → bill tables, ${state}, ${apply ? 'PLAN (written below)' : subjectsOnly ? 'PLAN (subjects and queue written below)' : 'DRY RUN (nothing written)'}. Extract: ${path.resolve(extract)}`);

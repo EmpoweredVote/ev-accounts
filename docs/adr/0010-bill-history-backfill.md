@@ -11,6 +11,11 @@ status: accepted
 > The Open States importer (Task 3.1), the WA overlap check (3.2), the loads (3.3, 4.x) and the
 > legislature roll calls (5.x) carry it out; none of them is built yet. Schema facts below were read from
 > the production catalog on 2026-12-04. Re-read before relying on one.
+>
+> **Amended 2026-12-05 (Chris Andrews, Task 3.5): a record follows the official.** A former legislator who
+> still holds an elected office we track, at any level, gets their legislative votes and sponsorships
+> loaded, through a trusted id like anyone else (§ 5). "Former members we do not hold" below now means
+> people with no politician row we track in office.
 
 # Bill history from Open States: where it lives and how it meets LegiScan
 
@@ -158,6 +163,14 @@ reader never has to choose between two copies of one bill or one vote.
   (`backend/src/lib/memberIds.ts`). The weekly `member-ids` step fills the map. ADR 0009 is the rule.
 - **Never by name.** The surname matching inside `convert.py` is for the disk folders only. The
   database importer does not use it.
+- **A record follows the official** (Chris, 2026-12-05). A former legislator who now holds another
+  elected office we track (a statewide office, Congress, a county or city seat) is held: give them a
+  trusted `openstates` id and, for a LegiScan session, a trusted `legiscan` id, and load their rows. A
+  seat match is impossible for them (they no longer hold the seat), so the id is `manual`: its `source`
+  names an official page that states the legislative service, read on a date (ADR 0009). A name match is
+  only a lead: in WA, 3 of 13 name matches were other people. First done for WA in `CA_0495` (Hobbs,
+  Kuderer, Rolfes, Pellicciotti, Randall, Baumgartner), loaded with `openstates-import.ts --only-people`
+  and `legiscan-member-fill.ts`.
 - **A person we do not hold is skipped** (Chris, 2026-12-04). No vote or cosponsor row is written for
   them, with or without a printed name. This includes:
   - a former member with no politician row;
@@ -226,6 +239,6 @@ filters on. On 2026-12-04 those are:
   They do not need to know which source a row came from, except to show it.
 - A sitting member's history is only as complete as the id map. A member with no trusted `openstates`
   id has no backfilled record until the map is fixed.
-- Former members' votes are absent, so a roll call's stored rows are not its full tally. The tally
+- Votes of former members who hold no office we track are absent, so a roll call's stored rows are not its full tally. The tally
   lives in `yea_count` and `nay_count`, not in a count of rows.
 - Subject tags for the old bills are Task 1.4's decision, not this one.
