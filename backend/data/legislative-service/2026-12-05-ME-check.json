@@ -1,0 +1,4101 @@
+{
+ "proposal": "data/legislative-service/2026-12-05-ME-proposal.json",
+ "source": "who sits: the Maine House member list for the 133rd Legislature (legislature.maine.gov/house/house/MemberProfiles/List?legislature=133) and the 133rd Maine Senate index and district pages (legislature.maine.gov/senate/senators/9536, legislature.maine.gov/DistrictN); service: the \"Legislative Service\" Legislature numbers per chamber on each House member profile (house/MemberProfiles/Details/<id>) and Senate district page",
+ "checked": 133,
+ "tally": {
+  "person OFF-ROSTER": 27,
+  "person ON-ROSTER": 106,
+  "span OK": 131,
+  "person INCOMPLETE": 42,
+  "span OUTSIDE": 3,
+  "span UNKNOWN": 1
+ },
+ "notes": [
+  "ME House list 133: 155 rows; rows outside districts 1-151 (tribal / other, not used): {\"Mi'kmaq Nation\": [('3194', 'Anthony Bouchard', 'Tribal Representative')], 'Passamaquoddy Tribe': [('1193', 'Rena Newell', 'State Representative')], 'Houlton Band of Maliseet Indians': [('3140', 'Brian Reynolds', 'Tribal Representative')], '5004': [('3193', 'Jim Sappier', 'Tribal Representative')]}",
+  "ME lower 1 Austin Theriault: service with a gap {'lower': [[2023, 2024], [2027, 2027]]} - read by hand",
+  "ME lower 10 William Tuell: service with a gap {'lower': [[2015, 2022], [2025, 2027]]} - read by hand",
+  "ME lower 105 Anne Graham: service with a gap {'lower': [[2011, 2014], [2023, 2027]]} - read by hand",
+  "ME lower 117 Matt Moonen: service with a gap {'lower': [[2013, 2020], [2023, 2027]]} - read by hand",
+  "ME lower 126 Drew Gattine: service with a gap {'lower': [[2013, 2020], [2023, 2027]]} - read by hand",
+  "ME lower 132 Ryan Fecteau: service with a gap {'lower': [[2015, 2022], [2025, 2027]]} - read by hand",
+  "ME lower 136 John Eder: service with a gap {'lower': [[2003, 2006], [2025, 2027]]} - read by hand",
+  "ME lower 140 Wayne Parry: service with a gap {'lower': [[2011, 2018], [2021, 2027]]} - read by hand",
+  "ME lower 19 Richard Campbell: service with a gap {'lower': [[1993, 2000], [2013, 2020], [2023, 2027]]} - read by hand",
+  "ME lower 23 Victoria Kornfield: service with a gap {'lower': [[2013, 2020], [2027, 2027]]} - read by hand",
+  "ME lower 24 Sean Faircloth: service with a gap {'lower': [[1993, 1994], [2003, 2008], [2025, 2027]], 'upper': [[1995, 1996]]} - read by hand",
+  "ME lower 26 James Dill: service with a gap {'lower': [[2011, 2014], [2023, 2027]], 'upper': [[2015, 2022]]} - read by hand",
+  "ME lower 33 Kenneth Fredette: service with a gap {'lower': [[2011, 2018], [2025, 2027]]} - read by hand",
+  "ME lower 56 Randall Greenwood: service with a gap {'lower': [[2015, 2016], [2021, 2027]]} - read by hand",
+  "ME lower 69 Dean Cray: service with a gap {'lower': [[2007, 2014], [2023, 2027]]} - read by hand",
+  "ME lower 72 Doug Thomas: service with a gap {'lower': [[1979, 1982], [2005, 2014], [2027, 2027]]} - read by hand",
+  "ME lower 92 Stephen Wood: service with a gap {'lower': [[2011, 2018], [2023, 2027]]} - read by hand",
+  "ME lower 97 Dale Crafts: service with a gap {'lower': [[2009, 2016], [2027, 2027]]} - read by hand",
+  "ME lower Passamaquoddy Tribe Rena Newell: service with a gap {'lower': [[2019, 2022], [2027, 2027]]} - read by hand",
+  "ME Senate 29: page names no sitting senator for the district (None)"
+ ],
+ "people": {
+  "3a5abb5e-e742-4d99-94e9-5330c32f7cf4": {
+   "full_name": "Lucien Daigle",
+   "seat": "lower-1",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1453",
+   "page_name": "Austin Theriault",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2024
+     ],
+     [
+      2027,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 131, 133",
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "9a76f4d8-61d0-4a4b-a5d2-cff71b608f05": {
+   "full_name": "Trey L. Stewart",
+   "seat": "upper-2",
+   "page": "https://legislature.maine.gov/District2",
+   "page_name": "Trey Stewart",
+   "page_ranges": {
+    "upper": [
+     [
+      2021,
+      2027
+     ]
+    ],
+    "lower": [
+     [
+      2017,
+      2020
+     ]
+    ]
+   },
+   "page_raw": "Senate 130-133; House 128-129.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "2",
+     "service_start": "2020-12-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2017"
+   ],
+   "earliest_service": 2017
+  },
+  "e7dc0018-503f-447c-8a67-7486baf6c06f": {
+   "full_name": "Joel R. Stetkis",
+   "seat": null,
+   "page": null,
+   "page_name": null,
+   "page_ranges": null,
+   "page_raw": null,
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "84f4f54e-6b77-4094-b6bd-d2304b919160": {
+   "full_name": "Chad Perkins",
+   "seat": "lower-31",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3147",
+   "page_name": "Andrew Torbett",
+   "page_ranges": {
+    "lower": [
+     [
+      2027,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 133",
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "80747346-be87-4d1b-9bf6-9ee80356ba7f": {
+   "full_name": "Elizabeth Caruso",
+   "seat": "lower-72",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/404",
+   "page_name": "Doug Thomas",
+   "page_ranges": {
+    "lower": [
+     [
+      1979,
+      1982
+     ],
+     [
+      2005,
+      2014
+     ],
+     [
+      2027,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 109, 110, 122, 123, 124, 125, 126, 133",
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "993299cd-a7b5-4246-a8f2-57e6eb7df1b9": {
+   "full_name": "Billy Bob Faulkingham",
+   "seat": "lower-12",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3145",
+   "page_name": "Thomas Hart",
+   "page_ranges": {
+    "lower": [
+     [
+      2027,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 133",
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "1c14da77-9b45-478c-85b5-9b2f5dad1481": {
+   "full_name": "Nicole C. Grohoski",
+   "seat": "upper-7",
+   "page": "https://legislature.maine.gov/District7",
+   "page_name": "Nicole Grohoski",
+   "page_ranges": {
+    "upper": [
+     [
+      2021,
+      2027
+     ]
+    ],
+    "lower": [
+     [
+      2019,
+      2022
+     ]
+    ]
+   },
+   "page_raw": "Senate 130-133; House 129-130.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "7",
+     "service_start": "2022-07-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "upper from 2021",
+    "lower from 2019"
+   ],
+   "earliest_service": 2019
+  },
+  "653b504d-e5fd-4bc5-ab86-fc2b8129caf5": {
+   "full_name": "Mike Tipping",
+   "seat": "upper-8",
+   "page": "https://legislature.maine.gov/District8",
+   "page_name": "Mike Tipping",
+   "page_ranges": {
+    "upper": [
+     [
+      2023,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "Senate 131-133.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "8",
+     "service_start": "2022-12-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "74eb8c85-b789-4767-bdd1-206009b7cd11": {
+   "full_name": "Amy Roeder",
+   "seat": "lower-23",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/97",
+   "page_name": "Victoria Kornfield",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2020
+     ],
+     [
+      2027,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 126, 127, 128, 129, 133",
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "f6fef6fa-30e2-4dac-9bf6-9b0250b24bd3": {
+   "full_name": "David Haggan",
+   "seat": "upper-10",
+   "page": "https://legislature.maine.gov/District10",
+   "page_name": "David Haggan",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2027
+     ]
+    ],
+    "lower": [
+     [
+      2017,
+      2024
+     ]
+    ]
+   },
+   "page_raw": "Senate 132- 133; House 128-131.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "10",
+     "service_start": "2024-12-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2017"
+   ],
+   "earliest_service": 2017
+  },
+  "ff20c338-594f-4f9b-b667-08c29dc735b8": {
+   "full_name": "Chip Curry",
+   "seat": "upper-11",
+   "page": "https://legislature.maine.gov/District11",
+   "page_name": "Chip Curry",
+   "page_ranges": {
+    "upper": [
+     [
+      2021,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "Senate 130-133.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "11",
+     "service_start": "2020-12-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "0bd82de2-6f06-4775-a716-cfa6568671ef": {
+   "full_name": "Ann Matlack",
+   "seat": "lower-43",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3151",
+   "page_name": "Rhiannon Hampson",
+   "page_ranges": {
+    "lower": [
+     [
+      2027,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 133",
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "ceace463-1299-4c49-b5aa-e73af2534e0a": {
+   "full_name": "Cameron D. Reny",
+   "seat": "upper-13",
+   "page": "https://legislature.maine.gov/District13",
+   "page_name": "Cameron Reny",
+   "page_ranges": {
+    "upper": [
+     [
+      2023,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "Senate 131-133.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "13",
+     "service_start": "2022-12-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "838be693-3b76-413d-a37a-f1da2f3f1286": {
+   "full_name": "Craig V. Hickman",
+   "seat": "upper-14",
+   "page": "https://legislature.maine.gov/District14",
+   "page_name": "Craig Hickman",
+   "page_ranges": {
+    "upper": [
+     [
+      2021,
+      2027
+     ]
+    ],
+    "lower": [
+     [
+      2013,
+      2020
+     ]
+    ]
+   },
+   "page_raw": "Senate 130-133; House 126-129.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "14",
+     "service_start": "2021-03-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "14",
+     "service_start": "2012-12-05",
+     "start_precision": "day",
+     "service_end": "2020-12-01",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [
+    "lower from 2013"
+   ],
+   "earliest_service": 2013
+  },
+  "b43d9033-090f-4fea-9000-7f7360dbd0e6": {
+   "full_name": "Richard Mason",
+   "seat": "lower-97",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/199",
+   "page_name": "Dale Crafts",
+   "page_ranges": {
+    "lower": [
+     [
+      2009,
+      2016
+     ],
+     [
+      2027,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 124, 125, 126, 127, 133",
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "e73bd689-240f-492a-bf01-f7be307367f8": {
+   "full_name": "Rick Bennett",
+   "seat": "upper-18",
+   "page": "https://legislature.maine.gov/District18",
+   "page_name": "Elizabeth D. Bosworth",
+   "page_ranges": {
+    "upper": [
+     [
+      2027,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "Senate 133.",
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "90e18f37-3ae3-4466-8f56-1f1bcecdac7d": {
+   "full_name": "Joseph Martin",
+   "seat": "upper-19",
+   "page": "https://legislature.maine.gov/District19",
+   "page_name": "Joseph Martin",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "Senate 132-133.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "19",
+     "service_start": "2024-12-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "496cc607-2296-4a7c-b2a0-0d56210805fd": {
+   "full_name": "Kimberly Pomerleau",
+   "seat": "lower-85",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3163",
+   "page_name": "Adrienne Volpe",
+   "page_ranges": {
+    "lower": [
+     [
+      2027,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 133",
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "0ed25b30-633f-45f5-99f1-a32009b134f5": {
+   "full_name": "Matthea E. L. Daughtry",
+   "seat": "upper-23",
+   "page": "https://legislature.maine.gov/District23",
+   "page_name": "Mattie Daughtry",
+   "page_ranges": {
+    "upper": [
+     [
+      2021,
+      2027
+     ]
+    ],
+    "lower": [
+     [
+      2013,
+      2020
+     ]
+    ]
+   },
+   "page_raw": "Senate 130-133; House 126-129.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "23",
+     "service_start": "2022-12-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "upper from 2021",
+    "lower from 2013"
+   ],
+   "earliest_service": 2013
+  },
+  "71522fd3-94ba-442a-b52e-50b5f77adfcd": {
+   "full_name": "Denise Tepler",
+   "seat": "upper-24",
+   "page": "https://legislature.maine.gov/District24",
+   "page_name": "Denise Tepler",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2027
+     ]
+    ],
+    "lower": [
+     [
+      2015,
+      2022
+     ]
+    ]
+   },
+   "page_raw": "Senate 132-133; House 127-130.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "24",
+     "service_start": "2024-12-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2015"
+   ],
+   "earliest_service": 2015
+  },
+  "69fece92-eade-468e-bf34-82bbac5b3da9": {
+   "full_name": "Teresa S. Pierce",
+   "seat": "upper-25",
+   "page": "https://legislature.maine.gov/District25",
+   "page_name": "Teresa Pierce",
+   "page_ranges": {
+    "upper": [
+     [
+      2023,
+      2027
+     ]
+    ],
+    "lower": [
+     [
+      2015,
+      2022
+     ]
+    ]
+   },
+   "page_raw": "Senate 131-133; House 127-130.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "25",
+     "service_start": "2022-12-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2015"
+   ],
+   "earliest_service": 2015
+  },
+  "b8bac865-38a9-45f7-8641-ebdedf416f30": {
+   "full_name": "Timothy E. Nangle",
+   "seat": "upper-26",
+   "page": "https://legislature.maine.gov/District26",
+   "page_name": "Tim Nangle",
+   "page_ranges": {
+    "upper": [
+     [
+      2023,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "Senate 131-133.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "26",
+     "service_start": "2022-12-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "4eda22f0-a6db-485b-9d76-e76cf7a9a716": {
+   "full_name": "Jill C. Duson",
+   "seat": "upper-27",
+   "page": "https://legislature.maine.gov/District27",
+   "page_name": "Jill Duson",
+   "page_ranges": {
+    "upper": [
+     [
+      2023,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "Senate 131-133.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "27",
+     "service_start": "2022-12-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "ab357826-a155-4d8a-872f-de865129a256": {
+   "full_name": "Rachel Talbot Ross",
+   "seat": "upper-28",
+   "page": "https://legislature.maine.gov/District28",
+   "page_name": "Rachel Talbot Ross",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2027
+     ]
+    ],
+    "lower": [
+     [
+      2017,
+      2024
+     ]
+    ]
+   },
+   "page_raw": "Senate 132-133; House 128-131.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "28",
+     "service_start": "2024-12-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2017"
+   ],
+   "earliest_service": 2017
+  },
+  "0b0e2f33-d54b-486b-abe8-70c30b7c33eb": {
+   "full_name": "Anne M. Carney",
+   "seat": "upper-29",
+   "page": "https://legislature.maine.gov/District29",
+   "page_name": null,
+   "page_ranges": {},
+   "page_raw": "Document Search Vacant Senate District 29 : In Cumberland County: Cape Elizabeth; South Portland; and part of Scarborough. Mailing Address:\u00a0 3 State House Station, Augusta, Maine 04333 State House :\u00a0 ",
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "24e1ccb6-7ac1-4d98-a35f-d73c347dd906": {
+   "full_name": "Sophia Warren",
+   "seat": "lower-124",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3181",
+   "page_name": "Eric Nathanson",
+   "page_ranges": {
+    "lower": [
+     [
+      2027,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 133",
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "514dc276-d1a3-4ca2-9ee0-743684cd4bc9": {
+   "full_name": "Donna Bailey",
+   "seat": "upper-31",
+   "page": "https://legislature.maine.gov/District31",
+   "page_name": "Donna Bailey",
+   "page_ranges": {
+    "upper": [
+     [
+      2021,
+      2027
+     ]
+    ],
+    "lower": [
+     [
+      2017,
+      2020
+     ]
+    ]
+   },
+   "page_raw": "Senate 130-133; House 128-129.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "31",
+     "service_start": "2020-12-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2017"
+   ],
+   "earliest_service": 2017
+  },
+  "d03913a3-a9d8-44f8-a8af-e07786e1ef2e": {
+   "full_name": "Henry L. Ingwersen",
+   "seat": "upper-32",
+   "page": "https://legislature.maine.gov/District32",
+   "page_name": "Henry Ingwersen",
+   "page_ranges": {
+    "upper": [
+     [
+      2023,
+      2027
+     ]
+    ],
+    "lower": [
+     [
+      2019,
+      2020
+     ]
+    ]
+   },
+   "page_raw": "Senate 131-133; House 129.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "32",
+     "service_start": "2022-12-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "32",
+     "service_start": "2018-12-05",
+     "start_precision": "day",
+     "service_end": "2020-12-01",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [
+    "lower from 2019"
+   ],
+   "earliest_service": 2019
+  },
+  "4248ed15-3a23-47e7-a24d-6235379b8e43": {
+   "full_name": "Matt A. Harrington",
+   "seat": "upper-33",
+   "page": "https://legislature.maine.gov/District33",
+   "page_name": "Matt Harrington",
+   "page_ranges": {
+    "upper": [
+     [
+      2023,
+      2027
+     ]
+    ],
+    "lower": [
+     [
+      2015,
+      2022
+     ]
+    ]
+   },
+   "page_raw": "Senate 131-133; House 127-130.",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "33",
+     "service_start": "2022-12-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2015"
+   ],
+   "earliest_service": 2015
+  },
+  "18b11787-c861-4996-aba5-3b863ea33b1d": {
+   "full_name": "Daniel Sayre",
+   "seat": "lower-135",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3183",
+   "page_name": "Lisa Pratt",
+   "page_ranges": {
+    "lower": [
+     [
+      2027,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 133",
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "ee8f52bc-ad53-4abf-b136-3898ead3e41b": {
+   "full_name": "Michele Meyer",
+   "seat": "lower-150",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3192",
+   "page_name": "Alexandros Orestis",
+   "page_ranges": {
+    "lower": [
+     [
+      2027,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 133",
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "8d66667b-aa90-43b0-95e6-74a17aa43271": {
+   "full_name": "Austin Theriault",
+   "seat": null,
+   "page": null,
+   "page_name": null,
+   "page_ranges": null,
+   "page_raw": null,
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "a3ea95d3-cc5c-4867-a6b3-6004d5bd437a": {
+   "full_name": "Roger Albert",
+   "seat": "lower-2",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1454",
+   "page_name": "Roger Albert",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 131, 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "2",
+     "service_start": "2022-12-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "4fcdb98d-b61f-499d-8d19-8f9462c907dd": {
+   "full_name": "Susan Bernard",
+   "seat": "upper-1",
+   "page": "https://legislature.maine.gov/District1",
+   "page_name": "Lucien J.B. Daigle",
+   "page_ranges": {
+    "upper": [
+     [
+      2027,
+      2027
+     ]
+    ],
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Senate 133; House 132.",
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "176c355c-b056-4131-8767-6805592af0d0": {
+   "full_name": "Timothy Guerrette",
+   "seat": "lower-4",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1456",
+   "page_name": "Timothy Guerrette",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 131, 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "4",
+     "service_start": "2022-12-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "c31211fb-24d8-4698-b2f1-e6a26b562b35": {
+   "full_name": "Donald Ardell",
+   "seat": "lower-6",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1457",
+   "page_name": "Donald Ardell",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 131, 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "6",
+     "service_start": "2022-12-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "7560948b-f1f1-422c-be0c-f92865c100f9": {
+   "full_name": "Tracy Quint",
+   "seat": "lower-8",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1443",
+   "page_name": "Tracy Quint",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 130, 131, 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "8",
+     "service_start": "2022-12-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2021"
+   ],
+   "earliest_service": 2021
+  },
+  "825c6de9-e46d-44ec-9093-fea10f93f60f": {
+   "full_name": "Arthur Mingo",
+   "seat": "lower-9",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3107",
+   "page_name": "Arthur Mingo",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "9",
+     "service_start": "2024-12-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "e6155a4a-4fcf-4195-85c1-509f5d4c016d": {
+   "full_name": "William Tuell",
+   "seat": "lower-10",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/49",
+   "page_name": "William Tuell",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2022
+     ],
+     [
+      2025,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 127, 128, 129, 130, 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "10",
+     "service_start": "2024-12-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "10",
+     "service_start": "2014-12-03",
+     "start_precision": "day",
+     "service_end": "2022-12-06",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "8eaadc47-e2ed-475e-bf29-6235039b4a60": {
+   "full_name": "Tiffany Strout",
+   "seat": "lower-11",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1459",
+   "page_name": "Tiffany Strout",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 131, 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "11",
+     "service_start": "2022-12-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "6ca03396-08d7-43ff-a101-f5a1aec11e3e": {
+   "full_name": "Russell White",
+   "seat": "lower-13",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3108",
+   "page_name": "Russell White",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "13",
+     "service_start": "2024-12-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "047962c6-216a-4ff6-b63e-04c900fb8af9": {
+   "full_name": "Gary Friedmann",
+   "seat": "lower-14",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3109",
+   "page_name": "Gary Friedmann",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "14",
+     "service_start": "2024-12-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "1f171f1f-14e4-47ef-b715-0d676e815568": {
+   "full_name": "Holly Eaton",
+   "seat": "lower-15",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1461",
+   "page_name": "Holly Eaton",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 131, 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "15",
+     "service_start": "2022-12-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "1037ec72-4bfe-4d5c-87b8-4eb2fa7d998b": {
+   "full_name": "Nina Milliken",
+   "seat": "lower-16",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1462",
+   "page_name": "Nina Milliken",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 131, 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "16",
+     "service_start": "2022-12-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "a5c70691-3834-48f8-aeca-79b95c131884": {
+   "full_name": "Steven Bishop",
+   "seat": "lower-17",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3110",
+   "page_name": "Steven Bishop",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "17",
+     "service_start": "2024-12-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "084e79da-0515-491e-99cd-a663d1f85819": {
+   "full_name": "Mathew McIntyre",
+   "seat": "lower-18",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3111",
+   "page_name": "Mathew McIntyre",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "18",
+     "service_start": "2024-12-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "1f6fb9ae-a29b-4174-baf3-1116371c4955": {
+   "full_name": "Richard Campbell",
+   "seat": "lower-19",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/21",
+   "page_name": "Richard Campbell",
+   "page_ranges": {
+    "lower": [
+     [
+      1993,
+      2000
+     ],
+     [
+      2013,
+      2020
+     ],
+     [
+      2023,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 116, 117, 118, 119, 126, 127, 128, 129, 131, 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "19",
+     "service_start": "2022-12-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "130",
+     "service_start": "2018-12-05",
+     "start_precision": "day",
+     "service_end": "2020-12-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "130",
+     "service_start": "2016-12-07",
+     "start_precision": "day",
+     "service_end": "2018-12-04",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "130",
+     "service_start": "2014-12-03",
+     "start_precision": "day",
+     "service_end": "2016-12-06",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "40",
+     "service_start": "2012-12-05",
+     "start_precision": "day",
+     "service_end": "2014-12-02",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "116",
+     "service_start": "1998-12-02",
+     "start_precision": "day",
+     "service_end": "2000-12-05",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "116",
+     "service_start": "1996-12-04",
+     "start_precision": "day",
+     "service_end": "1998-12-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "116",
+     "service_start": "1994-12-07",
+     "start_precision": "day",
+     "service_end": "1996-12-03",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 1993"
+   ],
+   "earliest_service": 1993
+  },
+  "59df0b0d-f559-4e37-8f3a-1f8ae5b09485": {
+   "full_name": "Dani O'Halloran",
+   "seat": "lower-20",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3112",
+   "page_name": "Dani O'Halloran",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "20",
+     "service_start": "2024-12-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "c9d094fe-1054-4804-bd24-f2cd6ceb748d": {
+   "full_name": "Ambureen Rana",
+   "seat": "lower-21",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1464",
+   "page_name": "Ambureen Rana",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 131, 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "21",
+     "service_start": "2022-12-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "e6bd2fa6-6e8c-46e2-b13d-59f340a1a38f": {
+   "full_name": "Laura Supica",
+   "seat": "lower-22",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1438",
+   "page_name": "Laura Supica",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 130, 131, 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "22",
+     "service_start": "2022-12-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2021"
+   ],
+   "earliest_service": 2021
+  },
+  "9c446f79-a394-4d25-85a6-31304ae1ec58": {
+   "full_name": "Sean Faircloth",
+   "seat": "lower-24",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/430",
+   "page_name": "Sean Faircloth",
+   "page_ranges": {
+    "lower": [
+     [
+      1993,
+      1994
+     ],
+     [
+      2003,
+      2008
+     ],
+     [
+      2025,
+      2027
+     ]
+    ],
+    "upper": [
+     [
+      1995,
+      1996
+     ]
+    ]
+   },
+   "page_raw": "House: 116, 121, 122, 123, 132, 133; Senate: 117",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "24",
+     "service_start": "2025-02-25",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "24",
+     "service_start": "1994-12-07",
+     "start_precision": "day",
+     "service_end": "1996-12-03",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    },
+    {
+     "chamber": "lower",
+     "district": "24",
+     "service_start": "2004-12-01",
+     "start_precision": "day",
+     "service_end": "2008-12-02",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 1993",
+    "upper from 1995"
+   ],
+   "earliest_service": 1993
+  },
+  "dc70f61b-e541-4947-b09a-af8f983929a9": {
+   "full_name": "Laurie Osher",
+   "seat": "lower-25",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1436",
+   "page_name": "Laurie Osher",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 130, 131, 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "25",
+     "service_start": "2022-12-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2021"
+   ],
+   "earliest_service": 2021
+  },
+  "c0b96558-d6b2-4029-b680-40c5cc815688": {
+   "full_name": "James Dill",
+   "seat": "lower-26",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/253",
+   "page_name": "James Dill",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2014
+     ],
+     [
+      2023,
+      2027
+     ]
+    ],
+    "upper": [
+     [
+      2015,
+      2022
+     ]
+    ]
+   },
+   "page_raw": "House: 125, 126, 131, 132, 133; Senate: 127, 128, 129, 130",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "26",
+     "service_start": "2022-12-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "5",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2022-12-07",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [
+    "lower from 2011"
+   ],
+   "earliest_service": 2011
+  },
+  "4d943425-994b-4761-a3a8-b77f69f6b4bf": {
+   "full_name": "Irene Gifford",
+   "seat": "lower-28",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1465",
+   "page_name": "Irene Gifford",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 131, 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "28",
+     "service_start": "2022-12-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "cfa073a3-70af-4552-ae30-7c3236137cf0": {
+   "full_name": "James White",
+   "seat": "lower-30",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1466",
+   "page_name": "James White",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 131, 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "30",
+     "service_start": "2022-12-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "2c454f77-c706-491c-87d5-0796b59371d4": {
+   "full_name": "Kenneth Fredette",
+   "seat": "lower-33",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/65",
+   "page_name": "Kenneth Fredette",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2018
+     ],
+     [
+      2025,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 125, 126, 127, 128, 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "33",
+     "service_start": "2024-12-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "33",
+     "service_start": "2014-12-03",
+     "start_precision": "day",
+     "service_end": "2016-12-06",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "33",
+     "service_start": "2016-12-07",
+     "start_precision": "day",
+     "service_end": "2018-12-04",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "33",
+     "service_start": "2010-12-01",
+     "start_precision": "day",
+     "service_end": "2014-12-02",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  },
+  "d435e628-4145-41c3-9dc4-4ff2b91b9acf": {
+   "full_name": "Stacey K. Guerin",
+   "seat": "upper-4",
+   "page": "https://legislature.maine.gov/District4",
+   "page_name": "Chad R. Perkins",
+   "page_ranges": {
+    "upper": [
+     [
+      2027,
+      2027
+     ]
+    ],
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Senate 133; House\u00a0131-132.",
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "ecb8eddd-c6e2-4e90-a239-d98f4d7e0542": {
+   "full_name": "James Thorne",
+   "seat": "lower-35",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1431",
+   "page_name": "James Thorne",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 130, 131, 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "35",
+     "service_start": "2022-12-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2021"
+   ],
+   "earliest_service": 2021
+  },
+  "1c64f6b9-cd4e-4482-9208-4d8fa74ad9e2": {
+   "full_name": "Kimberly Haggan",
+   "seat": "lower-36",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3113",
+   "page_name": "Kimberly Haggan",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "36",
+     "service_start": "2024-12-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "cce50333-2b4e-48f0-987c-7d1b579ee691": {
+   "full_name": "Reagan Paul",
+   "seat": "lower-37",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1496",
+   "page_name": "Reagan Paul",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 131, 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "37",
+     "service_start": "2022-12-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "ee45697c-6dc7-4789-bfe0-c97a34835e6e": {
+   "full_name": "Benjamin Hymes",
+   "seat": "lower-38",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1497",
+   "page_name": "Benjamin Hymes",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 131, 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "38",
+     "service_start": "2022-12-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "bf3d8a5d-f5a6-4bfa-b144-513898d12ed5": {
+   "full_name": "D. Michael Ray",
+   "seat": "lower-40",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3114",
+   "page_name": "Michael Ray",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "40",
+     "service_start": "2024-12-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "73f801b5-b71b-4f01-9043-9dc2638049ff": {
+   "full_name": "Valli Geiger",
+   "seat": "lower-42",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1430",
+   "page_name": "Valli Geiger",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 130, 131, 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "42",
+     "service_start": "2022-12-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2021"
+   ],
+   "earliest_service": 2021
+  },
+  "7e72cc0f-8d0f-45af-aa9e-fde2b816942f": {
+   "full_name": "Clinton E. Collamore",
+   "seat": null,
+   "page": null,
+   "page_name": null,
+   "page_ranges": null,
+   "page_raw": null,
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "2d5859a0-18ba-42d2-b272-fb9acd9890a1": {
+   "full_name": "Wayne Farrin",
+   "seat": "lower-47",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3115",
+   "page_name": "Wayne Farrin",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "47",
+     "service_start": "2024-12-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "0316ee2f-fe0c-4122-a95a-2f43f55ce260": {
+   "full_name": "David Sinclair",
+   "seat": "lower-50",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1508",
+   "page_name": "David Sinclair",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 131, 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "50",
+     "service_start": "2023-11-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "c08c1cf6-c505-4490-a1a3-be7945b8f2f2": {
+   "full_name": "Rafael Macias",
+   "seat": "lower-51",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3116",
+   "page_name": "Rafael Macias",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "51",
+     "service_start": "2024-12-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "8b288fec-b935-40b3-a7b1-ecb65d184b51": {
+   "full_name": "Sally Cluchey",
+   "seat": "lower-52",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1501",
+   "page_name": "Sally Cluchey",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 131, 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "52",
+     "service_start": "2022-12-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "8b1dca67-2cfa-456f-81b0-27cab1690388": {
+   "full_name": "Michael Lemelin",
+   "seat": "lower-53",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1428",
+   "page_name": "Michael Lemelin",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 130, 131, 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "53",
+     "service_start": "2022-12-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2021"
+   ],
+   "earliest_service": 2021
+  },
+  "54600569-46e8-4830-88c1-c86cabed4488": {
+   "full_name": "Karen Montell",
+   "seat": "lower-54",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1502",
+   "page_name": "Karen Montell",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 131, 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "54",
+     "service_start": "2022-12-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "85a1ae07-3743-4192-b516-b04f6035440a": {
+   "full_name": "Randall Greenwood",
+   "seat": "lower-56",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/208",
+   "page_name": "Randall Greenwood",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2016
+     ],
+     [
+      2021,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 127, 130, 131, 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "56",
+     "service_start": "2022-12-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2015"
+   ],
+   "earliest_service": 2015
+  },
+  "0c1b5005-e1e5-4ba1-9e85-ce858371cd6e": {
+   "full_name": "Tavis Hasenfus",
+   "seat": "lower-57",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1427",
+   "page_name": "Tavis Hasenfus",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 130, 131, 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "57",
+     "service_start": "2022-12-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2021"
+   ],
+   "earliest_service": 2021
+  },
+  "7e3b308c-05e2-4109-91c0-cae55bba4534": {
+   "full_name": "Sharon Frost",
+   "seat": "lower-58",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3117",
+   "page_name": "Sharon Frost",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "58",
+     "service_start": "2024-12-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "6ad1021e-5f98-4215-a879-a9b76a57b9e3": {
+   "full_name": "William Bridgeo",
+   "seat": "lower-60",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1504",
+   "page_name": "William Bridgeo",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 131, 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "60",
+     "service_start": "2022-12-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "ac47488f-8044-4f39-a33e-0e3ff1c450fb": {
+   "full_name": "Alicia Collins",
+   "seat": "lower-61",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3119",
+   "page_name": "Alicia Collins",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "61",
+     "service_start": "2024-12-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "05b465cb-f538-4a17-bb47-a12e4409b62b": {
+   "full_name": "Katrina Smith",
+   "seat": "lower-62",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1505",
+   "page_name": "Katrina Smith",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 131, 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "62",
+     "service_start": "2022-12-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "a793b036-460a-4752-961f-53d460f8130a": {
+   "full_name": "Paul Flynn",
+   "seat": "lower-63",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3120",
+   "page_name": "Paul Flynn",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "63",
+     "service_start": "2024-12-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "21f45688-4e19-42bb-b1c0-e17b5dba2d3a": {
+   "full_name": "Flavia DeBrito",
+   "seat": "lower-64",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3121",
+   "page_name": "Flavia DeBrito",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "64",
+     "service_start": "2024-12-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "ad28f54e-0639-4005-ade9-3be3b90c3d39": {
+   "full_name": "Cassie Julia",
+   "seat": "lower-65",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3122",
+   "page_name": "Cassie Julia",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "65",
+     "service_start": "2024-12-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "0fca3aac-7fca-4542-a305-b6293f8d39b0": {
+   "full_name": "Michael D. Perkins",
+   "seat": null,
+   "page": null,
+   "page_name": null,
+   "page_ranges": null,
+   "page_raw": null,
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "ee2ff8c8-d9b6-46a3-a13e-d97b9fdc8cab": {
+   "full_name": "Amanda Collamore",
+   "seat": "lower-68",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1432",
+   "page_name": "Amanda Collamore",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 130, 131, 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "68",
+     "service_start": "2022-12-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2021"
+   ],
+   "earliest_service": 2021
+  },
+  "fe465340-16b2-43c4-8d0a-d748b201f3d5": {
+   "full_name": "Dean Cray",
+   "seat": "lower-69",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/249",
+   "page_name": "Dean Cray",
+   "page_ranges": {
+    "lower": [
+     [
+      2007,
+      2014
+     ],
+     [
+      2023,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 123, 124, 125, 126, 131, 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "69",
+     "service_start": "2022-12-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "28",
+     "service_start": "2011-01-01",
+     "start_precision": "day",
+     "service_end": "2014-12-31",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2007"
+   ],
+   "earliest_service": 2007
+  },
+  "f4c74fad-1aa0-46d3-98ea-f377f4e639ba": {
+   "full_name": "Jennifer Poirier",
+   "seat": "lower-70",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1433",
+   "page_name": "Jennifer Poirier",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 130, 131, 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "70",
+     "service_start": "2022-12-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2021"
+   ],
+   "earliest_service": 2021
+  },
+  "dc6a829a-5501-4f63-9d34-fa5210b80fc2": {
+   "full_name": "John Ducharme",
+   "seat": "lower-71",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1434",
+   "page_name": "Jack Ducharme",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 130, 131, 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "71",
+     "service_start": "2022-12-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2021"
+   ],
+   "earliest_service": 2021
+  },
+  "a849392b-633f-478c-85ca-307cb3afe5ba": {
+   "full_name": "Douglas Andrew Thomas",
+   "seat": null,
+   "page": null,
+   "page_name": null,
+   "page_ranges": null,
+   "page_raw": null,
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "78c675a3-137e-4d9c-bf85-38bdf7f45c51": {
+   "full_name": "Michael Soboleski",
+   "seat": "lower-73",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1482",
+   "page_name": "Michael Soboleski",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 131, 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "73",
+     "service_start": "2022-12-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "81db75c5-8c48-40f3-8cb1-7220def31e72": {
+   "full_name": "Russell J. Black",
+   "seat": "upper-5",
+   "page": "https://legislature.maine.gov/District5",
+   "page_name": "Elizabeth M. Caruso",
+   "page_ranges": {
+    "upper": [
+     [
+      2027,
+      2027
+     ]
+    ],
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Senate 133; House 132.",
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "a49b7aee-f0d5-4211-811d-129ed685f22b": {
+   "full_name": "H. Scott Landry",
+   "seat": null,
+   "page": null,
+   "page_name": null,
+   "page_ranges": null,
+   "page_raw": null,
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "7a9ebcbf-d2fa-4ca0-a133-178fb0d6fce1": {
+   "full_name": "Sheila Lyman",
+   "seat": "lower-76",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1424",
+   "page_name": "Sheila Lyman",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 130, 131, 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "76",
+     "service_start": "2022-12-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2021"
+   ],
+   "earliest_service": 2021
+  },
+  "b08821e4-7a92-498c-97f2-13138777e8ae": {
+   "full_name": "Tammy Schmersal-Burgess",
+   "seat": "lower-77",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1483",
+   "page_name": "Tammy Schmersal-Burgess",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 131, 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "77",
+     "service_start": "2022-12-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "a37ec3f9-faa6-4c06-8856-92fa618a28ad": {
+   "full_name": "Rachel Henderson",
+   "seat": "lower-78",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1484",
+   "page_name": "Rachel Henderson",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 131, 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "78",
+     "service_start": "2022-12-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "6f9a255b-0f39-4907-8b96-682a59b91f39": {
+   "full_name": "Michael Lance",
+   "seat": "lower-79",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3125",
+   "page_name": "Michael Lance",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "79",
+     "service_start": "2024-12-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "96e540d3-cf64-412e-8a09-bf28f6689d15": {
+   "full_name": "Mark Walker",
+   "seat": "lower-84",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1487",
+   "page_name": "Mark Walker",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 131, 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "84",
+     "service_start": "2022-12-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "775d8ed7-0f01-43e0-b7c3-cd7b7f80f9c2": {
+   "full_name": "Rolf Olsen",
+   "seat": "lower-86",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3164",
+   "page_name": "Abigail Geer",
+   "page_ranges": {
+    "lower": [
+     [
+      2027,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 133",
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "14f6c68b-af34-495e-9179-9c767dd9f222": {
+   "full_name": "David Boyer",
+   "seat": "lower-87",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1489",
+   "page_name": "David Boyer",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 131, 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "87",
+     "service_start": "2022-12-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "5200d94b-cca2-4927-89bf-48c2c4f527fd": {
+   "full_name": "Adam Lee",
+   "seat": "lower-89",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1491",
+   "page_name": "Adam Lee",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 131, 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "89",
+     "service_start": "2022-12-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "f6c4c795-fac0-4b57-8b6e-0ae57515f941": {
+   "full_name": "Jeffrey L. Timberlake",
+   "seat": "upper-17",
+   "page": "https://legislature.maine.gov/District17",
+   "page_name": "Rick G. Mason",
+   "page_ranges": {
+    "upper": [
+     [
+      2027,
+      2027
+     ]
+    ],
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "Senate 133; House 128-132.",
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "2640d53c-bcdc-4335-a4a8-04442babe033": {
+   "full_name": "Stephen Wood",
+   "seat": "lower-92",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/40",
+   "page_name": "Stephen Wood",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2018
+     ],
+     [
+      2023,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 125, 126, 127, 128, 131, 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "92",
+     "service_start": "2022-12-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "92",
+     "service_start": "2010-12-01",
+     "start_precision": "day",
+     "service_end": "2014-12-02",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "92",
+     "service_start": "2014-12-03",
+     "start_precision": "day",
+     "service_end": "2018-12-04",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  },
+  "0e4492df-b9b8-429c-8a1e-1ab909042d7d": {
+   "full_name": "Julia McCabe",
+   "seat": "lower-93",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3130",
+   "page_name": "Julia McCabe",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "93",
+     "service_start": "2024-12-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "9664affa-96b6-461f-976e-6cdf077cbf11": {
+   "full_name": "Scott Harriman",
+   "seat": "lower-94",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3141",
+   "page_name": "Scott Harriman",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "94",
+     "service_start": "2026-02-25",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2025"
+   ],
+   "earliest_service": 2025
+  },
+  "1e8bac4b-6d4d-4425-8628-bdfdddf46058": {
+   "full_name": "Michel Lajoie",
+   "seat": "lower-96",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3168",
+   "page_name": "Kerryl Clement",
+   "page_ranges": {
+    "lower": [
+     [
+      2027,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 133",
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "88a73bc2-4e39-4e64-b11b-943e73f25501": {
+   "full_name": "Dale John Crafts",
+   "seat": null,
+   "page": null,
+   "page_name": null,
+   "page_ranges": null,
+   "page_raw": null,
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "8b0fe853-b289-40ad-95ba-dc1ea25e1c34": {
+   "full_name": "Kilton Webb",
+   "seat": "lower-98",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3131",
+   "page_name": "Kilton Webb",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "98",
+     "service_start": "2024-12-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "d2c740be-74fc-4ab6-bca7-af9d6e7c7463": {
+   "full_name": "Cheryl Golek",
+   "seat": "lower-99",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1494",
+   "page_name": "Cheryl Golek",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 131, 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "99",
+     "service_start": "2022-12-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "fb5600ed-e81a-4e9d-b3e2-9d57237349ad": {
+   "full_name": "Daniel Ankeles",
+   "seat": "lower-100",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1495",
+   "page_name": "Daniel Ankeles",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 131, 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "100",
+     "service_start": "2022-12-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "a82316c1-dc9f-4ed7-9f3c-3866ed4ebe6f": {
+   "full_name": "Poppy Arford",
+   "seat": "lower-101",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1421",
+   "page_name": "Poppy Arford",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 130, 131, 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "101",
+     "service_start": "2022-12-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2021"
+   ],
+   "earliest_service": 2021
+  },
+  "0593d23d-88b2-4aa8-81e4-f974a7d9c793": {
+   "full_name": "Anne Graham",
+   "seat": "lower-105",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/259",
+   "page_name": "Anne Graham",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2014
+     ],
+     [
+      2023,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 125, 126, 131, 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "105",
+     "service_start": "2022-12-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "105",
+     "service_start": "2010-12-01",
+     "start_precision": "day",
+     "service_end": "2014-12-02",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  },
+  "0cf86dbe-b7be-4cf1-977b-97a98fc60fa9": {
+   "full_name": "Parnell Terry",
+   "seat": "lower-108",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3133",
+   "page_name": "Parnell Terry",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "108",
+     "service_start": "2024-12-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "1507e55f-fdce-4c66-8629-327444850fe7": {
+   "full_name": "Christina Mitchell",
+   "seat": "lower-110",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3135",
+   "page_name": "Christina Mitchell",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "110",
+     "service_start": "2024-12-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "403fb454-25fd-4c9f-9657-975715511b57": {
+   "full_name": "Amy Kuhn",
+   "seat": "lower-111",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1474",
+   "page_name": "Amy Kuhn",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 131, 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "111",
+     "service_start": "2022-12-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "6794d63a-05d5-4bcc-99fc-f4f860529d16": {
+   "full_name": "Grayson Lookner",
+   "seat": "lower-113",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1416",
+   "page_name": "Grayson Lookner",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 130, 131, 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "113",
+     "service_start": "2022-12-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2021"
+   ],
+   "earliest_service": 2021
+  },
+  "8d45a199-5054-417f-b9a9-3874e113c5f4": {
+   "full_name": "Samuel Zager",
+   "seat": "lower-116",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1418",
+   "page_name": "Samuel Zager",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 130, 131, 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "116",
+     "service_start": "2022-12-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2021"
+   ],
+   "earliest_service": 2021
+  },
+  "0705d7cf-7e28-4543-9852-298bcafe4e66": {
+   "full_name": "Matt Moonen",
+   "seat": "lower-117",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/118",
+   "page_name": "Matt Moonen",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2020
+     ],
+     [
+      2023,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 126, 127, 128, 129, 131, 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "117",
+     "service_start": "2022-12-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "117",
+     "service_start": "2012-12-05",
+     "start_precision": "day",
+     "service_end": "2014-12-02",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "117",
+     "service_start": "2014-12-03",
+     "start_precision": "day",
+     "service_end": "2020-12-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "8a68b1f1-52d6-442d-ba75-77885f30de58": {
+   "full_name": "Yusuf Yusuf",
+   "seat": "lower-118",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3137",
+   "page_name": "Yusuf Yusuf",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "118",
+     "service_start": "2024-12-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "6e1fd819-cbf6-4f93-9917-220ad3294902": {
+   "full_name": "Matthew Beck",
+   "seat": "lower-122",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1509",
+   "page_name": "Matthew Beck",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 131, 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "122",
+     "service_start": "2024-03-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2023"
+   ],
+   "earliest_service": 2023
+  },
+  "d3f89474-72f0-4a7a-a803-c32a865cec3a": {
+   "full_name": "Michelle Boyer",
+   "seat": "lower-123",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3138",
+   "page_name": "Michelle Boyer",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "123",
+     "service_start": "2024-12-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "5d1feb93-3532-4e63-a175-5502fbcddae1": {
+   "full_name": "Kelly Murphy",
+   "seat": "lower-125",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1477",
+   "page_name": "Kelly Murphy",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 131, 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "125",
+     "service_start": "2022-12-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "f7303b7d-0e06-4037-b9a4-9c7d12f37d6e": {
+   "full_name": "Drew Gattine",
+   "seat": "lower-126",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/68",
+   "page_name": "Drew Gattine",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2020
+     ],
+     [
+      2023,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 126, 127, 128, 129, 131, 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "126",
+     "service_start": "2022-12-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "34",
+     "service_start": "2012-12-05",
+     "start_precision": "day",
+     "service_end": "2020-12-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "835e9c91-f373-4c9d-af75-6a5dd68539ec": {
+   "full_name": "Morgan Rielly",
+   "seat": "lower-127",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1414",
+   "page_name": "Morgan Rielly",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 130, 131, 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "127",
+     "service_start": "2022-12-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2021"
+   ],
+   "earliest_service": 2021
+  },
+  "d921e2be-d1e4-456a-915c-a4b3780dd633": {
+   "full_name": "Suzanne Salisbury",
+   "seat": "lower-128",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1415",
+   "page_name": "Suzanne Salisbury",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 130, 131, 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "128",
+     "service_start": "2022-12-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2021"
+   ],
+   "earliest_service": 2021
+  },
+  "453e9798-bbe1-45f3-9898-4cd13d91fc61": {
+   "full_name": "Marshall Archer",
+   "seat": "lower-129",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3139",
+   "page_name": "Marshall Archer",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "129",
+     "service_start": "2024-12-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "a44d3934-0db6-4fe4-9ba1-316098279e38": {
+   "full_name": "Lynn Copeland",
+   "seat": "lower-130",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1410",
+   "page_name": "Lynn Copeland",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 130, 131, 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "130",
+     "service_start": "2022-12-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2021"
+   ],
+   "earliest_service": 2021
+  },
+  "5b45bee6-4cdd-4800-83db-66e4e5b74c1d": {
+   "full_name": "Ryan Fecteau",
+   "seat": "lower-132",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/63",
+   "page_name": "Ryan Fecteau",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2022
+     ],
+     [
+      2025,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 127, 128, 129, 130, 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "132",
+     "service_start": "2024-12-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "11",
+     "service_start": "2014-12-03",
+     "start_precision": "day",
+     "service_end": "2022-12-06",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "6465949e-7832-40cb-962f-839ebecf32ce": {
+   "full_name": "Marc Malon",
+   "seat": "lower-133",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1478",
+   "page_name": "Marc Malon",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 131, 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "133",
+     "service_start": "2022-12-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "6793f0eb-ddaa-4c72-ac99-70876295279a": {
+   "full_name": "Traci Gere",
+   "seat": "lower-134",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1408",
+   "page_name": "Traci Gere",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 130, 131, 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "134",
+     "service_start": "2022-12-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2021"
+   ],
+   "earliest_service": 2021
+  },
+  "289e568d-a9e5-4e9d-9626-3b11891cd12b": {
+   "full_name": "John Eder",
+   "seat": "lower-136",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/490",
+   "page_name": "John Eder",
+   "page_ranges": {
+    "lower": [
+     [
+      2003,
+      2006
+     ],
+     [
+      2025,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 121, 122, 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "136",
+     "service_start": "2024-12-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2003"
+   ],
+   "earliest_service": 2003
+  },
+  "6a008bbb-a2dd-4128-87cf-f2fe0278738b": {
+   "full_name": "Wayne Parry",
+   "seat": "lower-140",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/124",
+   "page_name": "Wayne Parry",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2018
+     ],
+     [
+      2021,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 125, 126, 127, 128, 130, 131, 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "140",
+     "service_start": "2022-12-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "10",
+     "service_start": "2020-12-02",
+     "start_precision": "day",
+     "service_end": "2022-12-06",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "10",
+     "service_start": "2016-12-07",
+     "start_precision": "day",
+     "service_end": "2018-12-04",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "10",
+     "service_start": "2014-12-03",
+     "start_precision": "day",
+     "service_end": "2016-12-06",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "140",
+     "service_start": "2012-12-05",
+     "start_precision": "day",
+     "service_end": "2014-12-02",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "140",
+     "service_start": "2010-12-01",
+     "start_precision": "day",
+     "service_end": "2012-12-04",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  },
+  "a54704f7-023d-4351-80b5-9cfb397dfcf6": {
+   "full_name": "Walter Runte",
+   "seat": "lower-146",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1470",
+   "page_name": "Walter Runte",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 131, 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "146",
+     "service_start": "2022-12-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "0199d6a7-271e-40b1-aad0-2cf262c7046b": {
+   "full_name": "Holly Sargent",
+   "seat": "lower-147",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1471",
+   "page_name": "Holly Sargent",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 131, 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "147",
+     "service_start": "2022-12-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "7ebe7923-3a6a-464e-9646-4e688459f614": {
+   "full_name": "Kristi Mathieson",
+   "seat": "lower-151",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1406",
+   "page_name": "Kristi Mathieson",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 130, 131, 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "151",
+     "service_start": "2022-12-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2021"
+   ],
+   "earliest_service": 2021
+  },
+  "53d513a4-0725-433f-bc7c-9c1929b6d4d7": {
+   "full_name": "Nancy J. Theriault",
+   "seat": "lower-29",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3142",
+   "page_name": "Nancy Theriault",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "29",
+     "service_start": "2026-07-15",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2025"
+   ],
+   "earliest_service": 2025
+  },
+  "28304298-2b10-4d22-abd0-31cf69849270": {
+   "full_name": "Brian Reynolds",
+   "seat": "lower-Houlton Band of Maliseet Indians",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/3140",
+   "page_name": "Brian Reynolds",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 132, 133",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "Houlton Band of Maliseet Indians",
+     "service_start": "2025-05-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "ed5db0ed-0341-4036-836e-de3788aa3098": {
+   "full_name": "Aaron M. Dana",
+   "seat": "lower-Passamaquoddy Tribe",
+   "page": "https://legislature.maine.gov/house/house/MemberProfiles/Details/1193",
+   "page_name": "Rena Newell",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2022
+     ],
+     [
+      2027,
+      2027
+     ]
+    ]
+   },
+   "page_raw": "House: 129, 130, 133",
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  }
+ }
+}

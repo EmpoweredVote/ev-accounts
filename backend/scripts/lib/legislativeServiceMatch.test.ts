@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { learnChamberTypes, matchPerson, spansOf, type OsPerson, type Entry } from './legislativeServiceMatch.js';
+import { districtKey, learnChamberTypes, matchPerson, spansOf, type OsPerson, type Entry } from './legislativeServiceMatch.js';
 
 const J = 'ocd-jurisdiction/country:us/state:tn/government';
 const person = (id: string, name: string, family: string, roles: OsPerson['roles'], given?: string): OsPerson =>
@@ -34,6 +34,31 @@ describe('learnChamberTypes — our chamber names mapped to upper/lower by the Y
     expect(r.map).toEqual({});
     expect(r.conflicts[0]).toMatch(/Senate.*upper.*lower|Senate.*lower.*upper/);
   });
+  it('lets a 90% majority of at least 10 votes decide, and reports the stray vote (ME, 2026-12-05)', () => {
+    const senators = Array.from({ length: 9 }, (_, i) => person(`ocd-person/s${i}`, `Sen ${i}`, `S${i}`, [{ type: 'upper', district: String(i + 10), jurisdiction: J }]));
+    const r = learnChamberTypes([
+      ...senators.map((p, i) => ({ chamber: 'Maine Senate', district: String(i + 10), person: p })),
+      { chamber: 'Maine Senate', district: '5', person: smith },
+    ]);
+    expect(r.map).toEqual({ 'Maine Senate': 'upper' });
+    expect(r.conflicts).toEqual([]);
+    expect(r.outliers).toEqual(['Maine Senate = upper (9 of 10); stray: Ann Smith (lower 5)']);
+    // 8 of 9 is a majority but too few votes: still a conflict.
+    const few = learnChamberTypes([
+      ...senators.slice(0, 8).map((p, i) => ({ chamber: 'Maine Senate', district: String(i + 10), person: p })),
+      { chamber: 'Maine Senate', district: '5', person: smith },
+    ]);
+    expect(few.map).toEqual({});
+    expect(few.conflicts).toHaveLength(1);
+  });
+  it('compares districts by one spelling: MA county lists, letters and leading zeros', () => {
+    expect(districtKey('Norfolk-Plymouth-Bristol')).toBe(districtKey('Norfolk, Plymouth and Bristol'));
+    expect(districtKey('Barnstable-Dukes-Nantucket')).toBe(districtKey('Barnstable, Dukes and Nantucket'));
+    expect(districtKey('12A')).toBe(districtKey('12a'));
+    expect(districtKey('05')).toBe('5');
+    expect(districtKey('1')).not.toBe(districtKey('10'));
+    expect(districtKey('1st Barnstable')).not.toBe(districtKey('2nd Barnstable'));
+  });
   it('ignores a member whose open roles do not include the seat district (no vote, no guess)', () => {
     const r = learnChamberTypes([{ chamber: 'Senate', district: '99', person: white }]);
     expect(r.map).toEqual({});
@@ -47,6 +72,11 @@ describe('matchPerson — Open States id first, then seat + surname, then a uniq
     expect(m.os?.id).toBe('ocd-person/white');
     expect(m.method).toBe('openstates id (id map)');
     expect(m.flags).toEqual([]);
+  });
+  it('reads a family name with a period ("St. Germaine", MI 2026-12-05)', () => {
+    const stg = person('ocd-person/stg', 'Alicia St. Germaine', 'St. Germaine', [{ type: 'lower', district: '62', start_date: '2025-01-01', jurisdiction: J }]);
+    const m = matchPerson(seated('p1', 'Alicia St. Germaine', 'Tennessee House of Representatives', '62'), [stg], ['ocd-person/stg'], types);
+    expect(m.os?.id).toBe('ocd-person/stg');
   });
   it('refuses an id whose person has a different surname, and does not fall back to a name match', () => {
     const m = matchPerson(seated('p1', 'Dawn White', 'Tennessee Senate', '13'), people, ['ocd-person/smith'], types);

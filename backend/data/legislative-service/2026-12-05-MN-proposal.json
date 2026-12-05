@@ -1,0 +1,5121 @@
+{
+  "state": "MN",
+  "openstates_commit": "dc7154ac",
+  "generated_at": "2026-12-05T16:53:24.638Z",
+  "proposals": [
+    {
+      "politician_id": "14b8fcd1-1981-4bbf-b766-287c664133f5",
+      "full_name": "Katie Jones",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/12252e69-5ffb-459b-a84e-333af1219f94",
+      "openstates_name": "Katie Jones",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "61A",
+          "service_start": "2025-01-14",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/12252e69-5ffb-459b-a84e-333af1219f94 (openstates id (id map))"
+    },
+    {
+      "politician_id": "6fb577f3-ac0b-4faa-9685-d4a0485e4860",
+      "full_name": "Alice Mann",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/c5f2a744-0a3e-481f-9224-e4d5a58b9c9d",
+      "openstates_name": "Alice Mann",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "upper",
+          "district": "50",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/c5f2a744-0a3e-481f-9224-e4d5a58b9c9d (openstates id (id map))"
+    },
+    {
+      "politician_id": "37a6b346-470d-4f30-843f-7b5e9a20edaa",
+      "full_name": "Walter Hudson",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/0b721953-c642-4b33-b203-5eb3f3da210b",
+      "openstates_name": "Walter Hudson",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "30A",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/0b721953-c642-4b33-b203-5eb3f3da210b (openstates id (id map))"
+    },
+    {
+      "politician_id": "4269e293-60c0-4348-adca-7a2dbc98dd18",
+      "full_name": "Kristin Bahner",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/ad111cf3-f5f9-4e94-a087-dc39ce1fb136",
+      "openstates_name": "Kristin Bahner",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "37B",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "lower",
+          "district": "34B",
+          "service_start": "2019-01-08",
+          "start_precision": "day",
+          "service_end": "2023-01-03",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/ad111cf3-f5f9-4e94-a087-dc39ce1fb136 (openstates id (id map))"
+    },
+    {
+      "politician_id": "144b7c0e-354b-4d1f-be2f-73b04e8a0072",
+      "full_name": "Spencer Igo",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/2e342c55-f56d-4895-9dd2-ef1271f784c0",
+      "openstates_name": "Spencer Igo",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "7A",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "lower",
+          "district": "5B",
+          "service_start": "2021-01-05",
+          "start_precision": "day",
+          "service_end": "2023-01-03",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/2e342c55-f56d-4895-9dd2-ef1271f784c0 (openstates id (id map))"
+    },
+    {
+      "politician_id": "f5763e3f-da57-4213-a7b9-1f07267ab35b",
+      "full_name": "Clare Oumou Verbeten",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/9afffc3e-2fd8-404c-beeb-5bf3e17397ce",
+      "openstates_name": "Clare Oumou Verbeten",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "upper",
+          "district": "66",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/9afffc3e-2fd8-404c-beeb-5bf3e17397ce (openstates id (id map))"
+    },
+    {
+      "politician_id": "f1b6bd58-d35f-4fff-be59-6130af3e3bc7",
+      "full_name": "Anquam Mahamoud",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/8c85da58-235b-4769-be5f-dcf5b7c66c75",
+      "openstates_name": "Anquam Mahamoud",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "62B",
+          "service_start": "2025-01-14",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/8c85da58-235b-4769-be5f-dcf5b7c66c75 (openstates id (id map))"
+    },
+    {
+      "politician_id": "afd02cc7-9c13-4345-b3b4-7a507c062414",
+      "full_name": "Mohamud Noor",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/591ea10b-1362-434e-90be-2db0877a0e9c",
+      "openstates_name": "Mohamud Noor",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "60B",
+          "service_start": "2019-01-08",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/591ea10b-1362-434e-90be-2db0877a0e9c (openstates id (id map))"
+    },
+    {
+      "politician_id": "9e9ae384-03ef-4f76-831b-3ccc266509a4",
+      "full_name": "Jamie Long",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/b6ea5e13-3aad-438c-bed0-749a9bff80c3",
+      "openstates_name": "Jamie Long",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "61B",
+          "service_start": "2019-01-08",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/b6ea5e13-3aad-438c-bed0-749a9bff80c3 (openstates id (id map))"
+    },
+    {
+      "politician_id": "b697907e-c2ac-40d5-805d-c6a06d88943b",
+      "full_name": "Steve Drazkowski",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/a947d529-ab68-4ae8-b1e8-7ff012dde193",
+      "openstates_name": "Steve Drazkowski",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "upper",
+          "district": "20",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "lower",
+          "district": "21B",
+          "service_start": null,
+          "start_precision": "unknown",
+          "service_end": "2023-01-03",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/a947d529-ab68-4ae8-b1e8-7ff012dde193 (openstates id (id map))"
+    },
+    {
+      "politician_id": "56c6c6c9-2bf8-4841-aa25-9244586e88eb",
+      "full_name": "Ann M. Johnson Stewart",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/4749e0fb-4f41-46e3-a8b4-19fdbbbde113",
+      "openstates_name": "Ann Johnson Stewart",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "upper",
+          "district": "45",
+          "service_start": "2024-11-25",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "upper",
+          "district": "44",
+          "service_start": "2021-01-05",
+          "start_precision": "day",
+          "service_end": "2023-01-03",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/4749e0fb-4f41-46e3-a8b4-19fdbbbde113 (openstates id (id map))"
+    },
+    {
+      "politician_id": "463cdab3-b3bd-4aa9-b834-bf573f4f34bf",
+      "full_name": "Shane Mekeland",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/204ac87d-7f04-4b49-adc4-658faec7d413",
+      "openstates_name": "Shane Mekeland",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "27A",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "lower",
+          "district": "15B",
+          "service_start": "2019-01-08",
+          "start_precision": "day",
+          "service_end": "2023-01-03",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/204ac87d-7f04-4b49-adc4-658faec7d413 (openstates id (id map))"
+    },
+    {
+      "politician_id": "79ee7fa2-44fb-4681-a7ed-450e74388425",
+      "full_name": "Jessica Hanson",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/5099a61c-2d2a-41d0-a03d-ccbbb0edbf15",
+      "openstates_name": "Jess Hanson",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "55A",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "lower",
+          "district": "56A",
+          "service_start": "2021-01-05",
+          "start_precision": "day",
+          "service_end": "2023-01-02",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/5099a61c-2d2a-41d0-a03d-ccbbb0edbf15 (openstates id (id map))"
+    },
+    {
+      "politician_id": "8d5c67e1-1443-477c-bfbf-317dbababa2f",
+      "full_name": "Bobbie Harder",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/fe6a11bc-199d-467e-9447-3999c8250490",
+      "openstates_name": "Bobbie Harder",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "17B",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/fe6a11bc-199d-467e-9447-3999c8250490 (openstates id (id map))"
+    },
+    {
+      "politician_id": "95a65bb4-a540-4f52-8104-11a5bd7abb68",
+      "full_name": "Natalie Zeleznikar",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/1b1055a8-959c-452c-a2a8-106a4ccef20d",
+      "openstates_name": "Natalie Zeleznikar",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "3B",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/1b1055a8-959c-452c-a2a8-106a4ccef20d (openstates id (id map))"
+    },
+    {
+      "politician_id": "738daece-ad27-449f-8fad-8d614e296f63",
+      "full_name": "Liz Boldon",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/26ed75ae-3230-4e92-82a3-486bd76e1893",
+      "openstates_name": "Liz Boldon",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "upper",
+          "district": "25",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "lower",
+          "district": "25B",
+          "service_start": "2021-01-05",
+          "start_precision": "day",
+          "service_end": "2023-01-03",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/26ed75ae-3230-4e92-82a3-486bd76e1893 (openstates id (id map))"
+    },
+    {
+      "politician_id": "1c30fb24-6bda-46ca-94fe-df0579d7ca4d",
+      "full_name": "Leigh Finke",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/afff2a0a-1b2d-480e-a90d-8609842f0927",
+      "openstates_name": "Leigh Finke",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "66A",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/afff2a0a-1b2d-480e-a90d-8609842f0927 (openstates id (id map))"
+    },
+    {
+      "politician_id": "7beab3d6-e4f9-401d-9859-de2ced5089f2",
+      "full_name": "Jeff Backer",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/edcf7ea6-b735-46b3-9d50-fa189cda6e8d",
+      "openstates_name": "Jeff Backer",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "9A",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "lower",
+          "district": "12A",
+          "service_start": null,
+          "start_precision": "unknown",
+          "service_end": "2023-01-02",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/edcf7ea6-b735-46b3-9d50-fa189cda6e8d (openstates id (id map))"
+    },
+    {
+      "politician_id": "a9303183-ae2a-4c1b-9777-587bb356f488",
+      "full_name": "Emma Greenman",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/f38e8115-610c-4e22-b9cb-80bd96311410",
+      "openstates_name": "Emma Greenman",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "63B",
+          "service_start": "2021-01-05",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/f38e8115-610c-4e22-b9cb-80bd96311410 (openstates id (id map))"
+    },
+    {
+      "politician_id": "a146f476-d15d-40e5-948a-40724c920ca4",
+      "full_name": "Tim O'Driscoll",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/015d0cf4-9742-4050-8084-a62be4107f2e",
+      "openstates_name": "Tim O'Driscoll",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "13B",
+          "service_start": "2013-01-08",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/015d0cf4-9742-4050-8084-a62be4107f2e (openstates id (id map))"
+    },
+    {
+      "politician_id": "70ad1a5d-f216-415e-a307-f31c83785abb",
+      "full_name": "Dave Baker",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/c0275aeb-e2ff-44c7-b4ab-cae4bf495d84",
+      "openstates_name": "Dave Baker",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "16B",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "lower",
+          "district": "17B",
+          "service_start": null,
+          "start_precision": "unknown",
+          "service_end": "2023-01-03",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/c0275aeb-e2ff-44c7-b4ab-cae4bf495d84 (openstates id (id map))"
+    },
+    {
+      "politician_id": "50ce958b-8215-41c2-afa0-cb993d31d2fd",
+      "full_name": "Joe McDonald",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/6292245e-1db4-4a8e-ba2a-a036e7b68044",
+      "openstates_name": "Joe McDonald",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "29A",
+          "service_start": "2013-01-08",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/6292245e-1db4-4a8e-ba2a-a036e7b68044 (openstates id (id map))"
+    },
+    {
+      "politician_id": "b1f2628a-6264-4849-a14f-0f708fef5394",
+      "full_name": "Julia E. Coleman",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/62a79a93-6117-4f36-87ef-f4058c34142a",
+      "openstates_name": "Julia Coleman",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "upper",
+          "district": "48",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "upper",
+          "district": "47",
+          "service_start": "2021-01-05",
+          "start_precision": "day",
+          "service_end": "2023-01-03",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/62a79a93-6117-4f36-87ef-f4058c34142a (openstates id (id map))"
+    },
+    {
+      "politician_id": "27d3b46b-befc-4169-9bf0-f87e09d47d8b",
+      "full_name": "Athena Hollins",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/9f56bc31-f522-4e29-af62-cdc616babc88",
+      "openstates_name": "Athena Hollins",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "66B",
+          "service_start": "2021-01-05",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/9f56bc31-f522-4e29-af62-cdc616babc88 (openstates id (id map))"
+    },
+    {
+      "politician_id": "8d46d88e-ad1e-4a88-81c2-782da83d77f1",
+      "full_name": "Paul Anderson",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/ab35dde5-226a-4427-9344-c74d8291a75f",
+      "openstates_name": "Paul Anderson",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "12A",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "lower",
+          "district": "12B",
+          "service_start": null,
+          "start_precision": "unknown",
+          "service_end": "2023-01-03",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/ab35dde5-226a-4427-9344-c74d8291a75f (openstates id (id map))"
+    },
+    {
+      "politician_id": "ace1dba6-9927-4224-9e45-6aef5b6b75d6",
+      "full_name": "Mike Freiberg",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/4815983e-d0b9-4ebc-855f-bb9eac8aa5ae",
+      "openstates_name": "Mike Freiberg",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "43B",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "lower",
+          "district": "45B",
+          "service_start": null,
+          "start_precision": "unknown",
+          "service_end": "2023-01-02",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/4815983e-d0b9-4ebc-855f-bb9eac8aa5ae (openstates id (id map))"
+    },
+    {
+      "politician_id": "f9f2c3e6-ae73-4844-91c2-c472d74c3aa9",
+      "full_name": "Erin P. Murphy",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/81828030-d1b8-4641-8692-8148fca58b28",
+      "openstates_name": "Erin Murphy",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "upper",
+          "district": "64",
+          "service_start": "2021-01-05",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "lower",
+          "district": "64A",
+          "service_start": null,
+          "start_precision": "unknown",
+          "service_end": "2019-01-07",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/81828030-d1b8-4641-8692-8148fca58b28 (openstates id (id map))"
+    },
+    {
+      "politician_id": "b4a9f522-73e5-4816-8206-973ebfb897c0",
+      "full_name": "Erica Schwartz",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/e62d342c-ae38-4607-88d7-3a7f3f7e248b",
+      "openstates_name": "Erica Schwartz",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "18A",
+          "service_start": "2025-01-14",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/e62d342c-ae38-4607-88d7-3a7f3f7e248b (openstates id (id map))"
+    },
+    {
+      "politician_id": "bbdde0a7-f79e-4b77-8e96-92d77beb603b",
+      "full_name": "Bill Lieske",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/05fb3c26-0704-49c8-8eb6-8c624b752434",
+      "openstates_name": "Bill Lieske",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "upper",
+          "district": "58",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/05fb3c26-0704-49c8-8eb6-8c624b752434 (openstates id (id map))"
+    },
+    {
+      "politician_id": "c35bd7ef-eafe-47be-b21b-928f579fbf73",
+      "full_name": "Judy Seeberger",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/4ca681ca-58ab-4d75-b7ef-8d255f858d62",
+      "openstates_name": "Judy Seeberger",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "upper",
+          "district": "41",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/4ca681ca-58ab-4d75-b7ef-8d255f858d62 (openstates id (id map))"
+    },
+    {
+      "politician_id": "feb4315d-60f4-49c5-a57b-0a65432a2868",
+      "full_name": "Susan Pha",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/bd086574-4116-4b0a-ad6b-7c0352293f06",
+      "openstates_name": "Susan Pha",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "upper",
+          "district": "38",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/bd086574-4116-4b0a-ad6b-7c0352293f06 (openstates id (id map))"
+    },
+    {
+      "politician_id": "15843ab1-33c5-480d-b4b4-c98935e9d880",
+      "full_name": "Peggy Scott",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/75f1b339-bd9f-4f7c-820b-75812553bde0",
+      "openstates_name": "Peggy Scott",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "31B",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "lower",
+          "district": "35B",
+          "service_start": null,
+          "start_precision": "unknown",
+          "service_end": "2023-01-03",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/75f1b339-bd9f-4f7c-820b-75812553bde0 (openstates id (id map))"
+    },
+    {
+      "politician_id": "51a9e676-8adb-4682-b121-aed21a58e66f",
+      "full_name": "Bonnie S. Westlin",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/7536b66f-54fe-436e-ba03-83291c3c8d12",
+      "openstates_name": "Bonnie Westlin",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "upper",
+          "district": "42",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/7536b66f-54fe-436e-ba03-83291c3c8d12 (openstates id (id map))"
+    },
+    {
+      "politician_id": "6af8f82e-dbee-4ad2-b3ff-7b9e694b849c",
+      "full_name": "Liz Reyer",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/e57307af-8e06-4c44-997d-a2cad2cdb231",
+      "openstates_name": "Liz Reyer",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "52A",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "lower",
+          "district": "51B",
+          "service_start": "2021-01-03",
+          "start_precision": "day",
+          "service_end": "2023-01-03",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/e57307af-8e06-4c44-997d-a2cad2cdb231 (openstates id (id map))"
+    },
+    {
+      "politician_id": "df29702a-88ca-45a4-b3b9-1a5eb4509ac7",
+      "full_name": "Julie Greene",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/15f0a29b-674a-4146-8a93-019c9a3f305e",
+      "openstates_name": "Julie Greene",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "50A",
+          "service_start": "2025-01-14",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/15f0a29b-674a-4146-8a93-019c9a3f305e (openstates id (id map))"
+    },
+    {
+      "politician_id": "7a84bd40-30d3-4a27-9d54-b8262783f1da",
+      "full_name": "Pam Altendorf",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/26c19220-1368-4453-81c9-3b0c395e3949",
+      "openstates_name": "Pam Altendorf",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "20A",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/26c19220-1368-4453-81c9-3b0c395e3949 (openstates id (id map))"
+    },
+    {
+      "politician_id": "56a81dd0-5e0e-446f-8835-65d643520b72",
+      "full_name": "Kristi Pursell",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/ed73b309-bb2f-4805-a33b-a3fb760e6664",
+      "openstates_name": "Kristi Pursell",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "58A",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/ed73b309-bb2f-4805-a33b-a3fb760e6664 (openstates id (id map))"
+    },
+    {
+      "politician_id": "edc6c327-bd08-4993-af0b-98397d232e6d",
+      "full_name": "Ron Kresha",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/3059daef-810c-4917-b6fa-c059312f97bf",
+      "openstates_name": "Ron Kresha",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "10A",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "lower",
+          "district": "9B",
+          "service_start": null,
+          "start_precision": "unknown",
+          "service_end": "2023-01-03",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/3059daef-810c-4917-b6fa-c059312f97bf (openstates id (id map))"
+    },
+    {
+      "politician_id": "73b22a9e-e9f8-4419-8f64-7c0ed9806da3",
+      "full_name": "Tina Liebling",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/ed6e8851-f7a8-41af-b2b6-570bd2004587",
+      "openstates_name": "Tina Liebling",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "24B",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "lower",
+          "district": "26A",
+          "service_start": null,
+          "start_precision": "unknown",
+          "service_end": "2023-01-03",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/ed6e8851-f7a8-41af-b2b6-570bd2004587 (openstates id (id map))"
+    },
+    {
+      "politician_id": "0318e417-787a-49d0-9bdf-1b8a27b00998",
+      "full_name": "Aaron Repinski",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/e783687f-ea0d-480a-a1ff-3072f491fb44",
+      "openstates_name": "Ripper Repinski",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "26A",
+          "service_start": "2025-01-14",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/e783687f-ea0d-480a-a1ff-3072f491fb44 (openstates id (id map))"
+    },
+    {
+      "politician_id": "78a28a3b-98d0-46a6-bdf2-1d8b961fa6ed",
+      "full_name": "Jeff Witte",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/72c6929c-a329-4613-99a0-5e339f5a045f",
+      "openstates_name": "Jeff Witte",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "57B",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/72c6929c-a329-4613-99a0-5e339f5a045f (openstates id (id map))"
+    },
+    {
+      "politician_id": "e49ed577-d00e-402f-bf80-5546baae414f",
+      "full_name": "Lisa Demuth",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/7b7b8d46-05d4-4285-b728-abcad1a430d5",
+      "openstates_name": "Lisa Demuth",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "13A",
+          "service_start": "2019-01-08",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/7b7b8d46-05d4-4285-b728-abcad1a430d5 (openstates id (id map))"
+    },
+    {
+      "politician_id": "131b330a-cbc2-477e-a94b-3eeec70418a5",
+      "full_name": "Brion Curran",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/372ff500-488c-4bf6-9557-6b5824c6e193",
+      "openstates_name": "Brion Curran",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "36B",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/372ff500-488c-4bf6-9557-6b5824c6e193 (openstates id (id map))"
+    },
+    {
+      "politician_id": "c9c55e16-d9fa-4c5a-b95e-b0e53cada2a5",
+      "full_name": "Nolan West",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/171224fc-8a8d-4516-aa87-a2f5bcf1ea46",
+      "openstates_name": "Nolan West",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "32A",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "lower",
+          "district": "37B",
+          "service_start": null,
+          "start_precision": "unknown",
+          "service_end": "2023-01-02",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/171224fc-8a8d-4516-aa87-a2f5bcf1ea46 (openstates id (id map))"
+    },
+    {
+      "politician_id": "940b9e75-ae5d-458e-a888-6d7096e7df54",
+      "full_name": "Samakab Hussein",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/1ff5f689-18c9-4d74-970f-c289f915dc6a",
+      "openstates_name": "Samakab Hussein",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "65A",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/1ff5f689-18c9-4d74-970f-c289f915dc6a (openstates id (id map))"
+    },
+    {
+      "politician_id": "bef03b5f-8da7-46b6-b609-433ffb993f10",
+      "full_name": "Dan Wolgamott",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/57755948-5912-49c5-b8b7-65c110ae44d9",
+      "openstates_name": "Dan Wolgamott",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "14B",
+          "service_start": "2019-01-08",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/57755948-5912-49c5-b8b7-65c110ae44d9 (openstates id (id map))"
+    },
+    {
+      "politician_id": "906a4784-59a9-4882-8a2e-a390f3032b72",
+      "full_name": "Jordan Rasmusson",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/4c3116e2-98db-4367-b543-a12220c9b12f",
+      "openstates_name": "Jordan Rasmusson",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "upper",
+          "district": "9",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "lower",
+          "district": "8A",
+          "service_start": "2021-01-05",
+          "start_precision": "day",
+          "service_end": "2023-01-03",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/4c3116e2-98db-4367-b543-a12220c9b12f (openstates id (id map))"
+    },
+    {
+      "politician_id": "d12d13ea-dbb8-4871-b35e-f37e2385db9a",
+      "full_name": "Bernie Perryman",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/354e366b-b9b5-46b4-b9ce-f3d96f508ceb",
+      "openstates_name": "Bernie Perryman",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "14A",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/354e366b-b9b5-46b4-b9ce-f3d96f508ceb (openstates id (id map))"
+    },
+    {
+      "politician_id": "01a09876-9713-4c34-b4a4-03b57c8b1535",
+      "full_name": "Bianca Virnig",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/971431ad-1fdb-49e5-9cf0-57cfff1645a8",
+      "openstates_name": "Bianca Virnig",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "52B",
+          "service_start": "2024-01-12",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/971431ad-1fdb-49e5-9cf0-57cfff1645a8 (openstates id (id map))"
+    },
+    {
+      "politician_id": "562d1707-a74e-4ede-b8c7-8deaf9a90c0c",
+      "full_name": "Ben Bakeberg",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/f8d52f8b-1b8c-454d-87be-42edd3100511",
+      "openstates_name": "Ben Bakeberg",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "54B",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/f8d52f8b-1b8c-454d-87be-42edd3100511 (openstates id (id map))"
+    },
+    {
+      "politician_id": "461ec505-bdae-4b92-af7d-7d2cabf65b20",
+      "full_name": "Larry Kraft",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/a4451923-cc1b-4d5d-9c14-5c50062335a2",
+      "openstates_name": "Larry Kraft",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "46A",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/a4451923-cc1b-4d5d-9c14-5c50062335a2 (openstates id (id map))"
+    },
+    {
+      "politician_id": "e62ff25c-2d0a-4fc3-b235-ff33eacf43d4",
+      "full_name": "Gene Dornink",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/d3857eb4-0ec5-4406-840a-e338aad6a238",
+      "openstates_name": "Gene Dornink",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "upper",
+          "district": "23",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "upper",
+          "district": "27",
+          "service_start": "2021-01-05",
+          "start_precision": "day",
+          "service_end": "2023-01-02",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/d3857eb4-0ec5-4406-840a-e338aad6a238 (openstates id (id map))"
+    },
+    {
+      "politician_id": "556de586-e176-4e68-90de-1eabb24a5b4d",
+      "full_name": "Fue Lee",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/d8da71a7-c99b-4510-8abc-2d8e78db3fff",
+      "openstates_name": "Fue Lee",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "59A",
+          "service_start": "2017-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/d8da71a7-c99b-4510-8abc-2d8e78db3fff (openstates id (id map))"
+    },
+    {
+      "politician_id": "1ab9c3b6-63b4-4afe-bd4a-aa1f7b057646",
+      "full_name": "Ron Latz",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/834a2c10-beb0-454e-8e08-619309d8a08a",
+      "openstates_name": "Ron Latz",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "upper",
+          "district": "46",
+          "service_start": "2007-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/834a2c10-beb0-454e-8e08-619309d8a08a (openstates id (id map))"
+    },
+    {
+      "politician_id": "394260b2-ddfe-4c6d-91dc-544d7fef9fe8",
+      "full_name": "Chris Swedzinski",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/d9abe93e-6eba-4658-a0cd-68610585606b",
+      "openstates_name": "Chris Swedzinski",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "15A",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "lower",
+          "district": "16A",
+          "service_start": null,
+          "start_precision": "unknown",
+          "service_end": "2023-01-03",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/d9abe93e-6eba-4658-a0cd-68610585606b (openstates id (id map))"
+    },
+    {
+      "politician_id": "96bbf0ae-f4b0-4a93-836a-c1ae576de868",
+      "full_name": "Dawn Gillman",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/f4047f6d-971d-41be-bbce-e15dac5829ae",
+      "openstates_name": "Dawn Gillman",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "17A",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/f4047f6d-971d-41be-bbce-e15dac5829ae (openstates id (id map))"
+    },
+    {
+      "politician_id": "fb704747-1d31-4a6d-9ce5-c1f7185fb018",
+      "full_name": "Matt Bliss",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/cbab855f-4a47-4afd-b74a-468a4545b82b",
+      "openstates_name": "Matt Bliss",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "2B",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "lower",
+          "district": "5A",
+          "service_start": null,
+          "start_precision": "unknown",
+          "service_end": "2019-01-07",
+          "end_precision": "day"
+        },
+        {
+          "chamber": "lower",
+          "district": "5A",
+          "service_start": "2021-01-05",
+          "start_precision": "day",
+          "service_end": "2023-01-03",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/cbab855f-4a47-4afd-b74a-468a4545b82b (openstates id (id map))"
+    },
+    {
+      "politician_id": "8f781313-476b-48a0-b80c-c57a683b7db8",
+      "full_name": "Duane Quam",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/6652aa40-32c5-4430-bbf6-707a0b8a1f56",
+      "openstates_name": "Duane Quam",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "24A",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "lower",
+          "district": "25A",
+          "service_start": null,
+          "start_precision": "unknown",
+          "service_end": "2023-01-02",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/6652aa40-32c5-4430-bbf6-707a0b8a1f56 (openstates id (id map))"
+    },
+    {
+      "politician_id": "4f779833-0eb9-4b14-b2a9-1e541f548849",
+      "full_name": "Ned Carroll",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/764db471-e56d-4ef0-9df8-4e7a164c3b7e",
+      "openstates_name": "Ned Carroll",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "42A",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/764db471-e56d-4ef0-9df8-4e7a164c3b7e (openstates id (id map))"
+    },
+    {
+      "politician_id": "ac902e73-18b8-48dd-9409-657e8bb85af0",
+      "full_name": "Kelly Moller",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/3eb5eb9d-cd17-4a48-ac4c-4f7a7b8e133e",
+      "openstates_name": "Kelly Moller",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "40A",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "lower",
+          "district": "42A",
+          "service_start": "2019-01-08",
+          "start_precision": "day",
+          "service_end": "2023-01-02",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/3eb5eb9d-cd17-4a48-ac4c-4f7a7b8e133e (openstates id (id map))"
+    },
+    {
+      "politician_id": "2c007652-490b-4f11-9c16-e8b31de632bb",
+      "full_name": "Bryan Lawrence",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/b135d3fd-c3cd-4bb5-a0b8-eefef669aada",
+      "openstates_name": "Bryan Lawrence",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "27B",
+          "service_start": "2024-04-02",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/b135d3fd-c3cd-4bb5-a0b8-eefef669aada (openstates id (id map))"
+    },
+    {
+      "politician_id": "a9f089f1-c5a5-4cf6-908b-b9898a078fe7",
+      "full_name": "Erin K. Maye Quade",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/5233b98b-0b6d-47c9-9fc0-9218a592f8d8",
+      "openstates_name": "Erin Maye Quade",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "upper",
+          "district": "56",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/5233b98b-0b6d-47c9-9fc0-9218a592f8d8 (openstates id (id map))"
+    },
+    {
+      "politician_id": "bfde1ba1-0aab-416e-884d-708bb14ee500",
+      "full_name": "Jim Carlson",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/ac087885-bab6-4fbf-b88a-daf71262c8b6",
+      "openstates_name": "Jim Carlson",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "upper",
+          "district": "52",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "upper",
+          "district": "51",
+          "service_start": null,
+          "start_precision": "unknown",
+          "service_end": "2023-01-03",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/ac087885-bab6-4fbf-b88a-daf71262c8b6 (openstates id (id map))"
+    },
+    {
+      "politician_id": "81033847-4e48-4080-a0c5-8daf154a4761",
+      "full_name": "Aisha Gomez",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/09493dc0-a224-4cf6-a859-1384ffeda8a0",
+      "openstates_name": "Aisha Gomez",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "62A",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "lower",
+          "district": "62B",
+          "service_start": "2019-01-08",
+          "start_precision": "day",
+          "service_end": "2023-01-02",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/09493dc0-a224-4cf6-a859-1384ffeda8a0 (openstates id (id map))"
+    },
+    {
+      "politician_id": "6162018b-568b-4739-8130-cde253fbb31b",
+      "full_name": "Jim Abeler",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/fc189dd9-b597-4744-86d3-ac315b93a3f3",
+      "openstates_name": "Jim Abeler",
+      "match": "openstates id (id map)",
+      "flags": [
+        "source-spans-overlap-1"
+      ],
+      "spans": [
+        {
+          "chamber": "upper",
+          "district": "35",
+          "service_start": "2016-02-22",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "lower",
+          "district": "48B",
+          "service_start": "2009-01-01",
+          "start_precision": "day",
+          "service_end": "2012-12-31",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/fc189dd9-b597-4744-86d3-ac315b93a3f3 (openstates id (id map))"
+    },
+    {
+      "politician_id": "4d08487a-cfb1-47d9-b61a-8fb20968b662",
+      "full_name": "Heather Keeler",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/3ace0851-830e-42a1-8390-27c1142f2367",
+      "openstates_name": "Heather Keeler",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "4A",
+          "service_start": "2021-01-05",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/3ace0851-830e-42a1-8390-27c1142f2367 (openstates id (id map))"
+    },
+    {
+      "politician_id": "51834ca0-6073-4d6c-863e-adf4264bdede",
+      "full_name": "Pete Johnson",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/fb643600-2577-4561-a902-6f158a5c40e4",
+      "openstates_name": "Pete Johnson",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "8A",
+          "service_start": "2025-01-14",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/fb643600-2577-4561-a902-6f158a5c40e4 (openstates id (id map))"
+    },
+    {
+      "politician_id": "bb07b87a-b92b-426d-af32-9d505ff3bb7a",
+      "full_name": "Mary K. Kunesh",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/2795e0ed-3a02-4afc-8836-f5c3c067139c",
+      "openstates_name": "Mary Kunesh",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "upper",
+          "district": "39",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "lower",
+          "district": "41B",
+          "service_start": null,
+          "start_precision": "unknown",
+          "service_end": "2021-01-05",
+          "end_precision": "day"
+        },
+        {
+          "chamber": "upper",
+          "district": "41",
+          "service_start": "2021-01-05",
+          "start_precision": "day",
+          "service_end": "2023-01-03",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/2795e0ed-3a02-4afc-8836-f5c3c067139c (openstates id (id map))"
+    },
+    {
+      "politician_id": "32422c01-9158-4264-b2b9-b021e3438cce",
+      "full_name": "Robert Bierman",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/f2b7f80c-abb4-4204-839f-eb9a4de6dbab",
+      "openstates_name": "Robert Bierman",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "56A",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "lower",
+          "district": "57A",
+          "service_start": "2019-01-08",
+          "start_precision": "day",
+          "service_end": "2023-01-02",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/f2b7f80c-abb4-4204-839f-eb9a4de6dbab (openstates id (id map))"
+    },
+    {
+      "politician_id": "ae296dbc-36aa-444f-89e3-1b1c6b734447",
+      "full_name": "Jim Joy",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/0897d40e-d8b4-4b1e-b0cf-e0ae4e9685f2",
+      "openstates_name": "Jim Joy",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "4B",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/0897d40e-d8b4-4b1e-b0cf-e0ae4e9685f2 (openstates id (id map))"
+    },
+    {
+      "politician_id": "f1f2ffaf-c9fb-4555-adf8-6c9c8114d9f3",
+      "full_name": "Patty Acomb",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/b393cb61-cb71-4cd0-8132-6e21c2a7202d",
+      "openstates_name": "Patty Acomb",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "45B",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "lower",
+          "district": "44B",
+          "service_start": "2019-01-08",
+          "start_precision": "day",
+          "service_end": "2023-01-03",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/b393cb61-cb71-4cd0-8132-6e21c2a7202d (openstates id (id map))"
+    },
+    {
+      "politician_id": "4aba3726-4227-4e5b-8498-8a05ff6119b0",
+      "full_name": "Steve Green",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/9d8b9b67-e74b-4e7f-92d5-52e3c0907f1d",
+      "openstates_name": "Steve Green",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "upper",
+          "district": "2",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "lower",
+          "district": "2B",
+          "service_start": null,
+          "start_precision": "unknown",
+          "service_end": "2023-01-03",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/9d8b9b67-e74b-4e7f-92d5-52e3c0907f1d (openstates id (id map))"
+    },
+    {
+      "politician_id": "4ea59d05-8372-4646-8780-3b388b9bc98a",
+      "full_name": "Heather Gustafson",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/9411a121-c47d-431a-b407-88ff5c891c5f",
+      "openstates_name": "Heather Gustafson",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "upper",
+          "district": "36",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/9411a121-c47d-431a-b407-88ff5c891c5f (openstates id (id map))"
+    },
+    {
+      "politician_id": "32a1f6b7-ced6-4417-8074-cb37faca7659",
+      "full_name": "Ben Davis",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/f5597924-50c0-4bfc-bd63-3d3b814274f8",
+      "openstates_name": "Ben Davis",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "6A",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/f5597924-50c0-4bfc-bd63-3d3b814274f8 (openstates id (id map))"
+    },
+    {
+      "politician_id": "171be6a9-0b10-4156-a2ce-e92da70f3b7f",
+      "full_name": "Elliott Engen",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/f27e2742-5c0f-4dba-a37f-76592f91f6f0",
+      "openstates_name": "Elliott Engen",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "36A",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/f27e2742-5c0f-4dba-a37f-76592f91f6f0 (openstates id (id map))"
+    },
+    {
+      "politician_id": "89f1c6e1-4cb6-4aa4-99d7-2260729fee28",
+      "full_name": "Greg Davids",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/5bf21441-27fe-4f78-8fc1-83ca3ee5700d",
+      "openstates_name": "Greg Davids",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "26B",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "lower",
+          "district": "28B",
+          "service_start": null,
+          "start_precision": "unknown",
+          "service_end": "2023-01-03",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/5bf21441-27fe-4f78-8fc1-83ca3ee5700d (openstates id (id map))"
+    },
+    {
+      "politician_id": "8a0c78b2-fdf2-4906-8245-a3d8d303879e",
+      "full_name": "Shelley Buck",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/0b860ed2-515a-4212-81ab-cc27b5e16223",
+      "openstates_name": "Shelley Buck",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "47A",
+          "service_start": "2026-02-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/0b860ed2-515a-4212-81ab-cc27b5e16223 (openstates id (id map))"
+    },
+    {
+      "politician_id": "007efefd-7680-44b7-9f07-813340f52366",
+      "full_name": "Rick Hansen",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/c41944c1-d89b-4c3f-a76f-d5c58d0a507f",
+      "openstates_name": "Rick Hansen",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "53B",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "lower",
+          "district": "52A",
+          "service_start": null,
+          "start_precision": "unknown",
+          "service_end": "2023-01-03",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/c41944c1-d89b-4c3f-a76f-d5c58d0a507f (openstates id (id map))"
+    },
+    {
+      "politician_id": "9e2e19df-eca0-4b74-8d0b-6ef205f5431c",
+      "full_name": "Melissa H. Wiklund",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/d2fb6801-379e-481c-9313-2ac099d3a775",
+      "openstates_name": "Melissa Wiklund",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "upper",
+          "district": "51",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "upper",
+          "district": "50",
+          "service_start": null,
+          "start_precision": "unknown",
+          "service_end": "2023-01-03",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/d2fb6801-379e-481c-9313-2ac099d3a775 (openstates id (id map))"
+    },
+    {
+      "politician_id": "22d35adf-72f2-4b26-b151-579f53c8f2c8",
+      "full_name": "D. Scott Dibble",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/4dc8ff31-159a-457a-9551-a897d222f87e",
+      "openstates_name": "Scott Dibble",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "upper",
+          "district": "61",
+          "service_start": "2013-01-08",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/4dc8ff31-159a-457a-9551-a897d222f87e (openstates id (id map))"
+    },
+    {
+      "politician_id": "bd87858e-f045-4b4d-aa3c-cbcfe3613066",
+      "full_name": "Amanda H. Hemmingsen-Jaeger",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/8300aa36-f818-4ae8-ad31-f9373e396e08",
+      "openstates_name": "Amanda Hemmingsen-Jaeger",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "upper",
+          "district": "47",
+          "service_start": "2025-11-18",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "lower",
+          "district": "47A",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": "2025-11-18",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/8300aa36-f818-4ae8-ad31-f9373e396e08 (openstates id (id map))"
+    },
+    {
+      "politician_id": "15788263-ad8f-4233-ac48-c9de61d2b55e",
+      "full_name": "Carla J. Nelson",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/69ac712d-4de2-448a-8b84-ef07b4c4e423",
+      "openstates_name": "Carla Nelson",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "upper",
+          "district": "24",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "upper",
+          "district": "26",
+          "service_start": null,
+          "start_precision": "unknown",
+          "service_end": "2023-01-02",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/69ac712d-4de2-448a-8b84-ef07b4c4e423 (openstates id (id map))"
+    },
+    {
+      "politician_id": "05c8fc85-08b2-4f30-a6a3-65169ca9675d",
+      "full_name": "Samantha Sencer-Mura",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/74dec7df-a9b9-48aa-9fae-bbe45990f4f5",
+      "openstates_name": "Samantha Sencer-Mura",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "63A",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/74dec7df-a9b9-48aa-9fae-bbe45990f4f5 (openstates id (id map))"
+    },
+    {
+      "politician_id": "285c226e-a195-4d7e-993b-d54b6712e65b",
+      "full_name": "Esther Agbaje",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/b140f0d2-f803-4118-9c6c-72aa322ec3bb",
+      "openstates_name": "Esther Agbaje",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "59B",
+          "service_start": "2021-01-05",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/b140f0d2-f803-4118-9c6c-72aa322ec3bb (openstates id (id map))"
+    },
+    {
+      "politician_id": "aa1104a3-2bf0-4fa5-81e4-00b3c95f649f",
+      "full_name": "Calvin K. Bahr",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/57b9021d-f5b7-4f80-a82d-a93ca9a123d0",
+      "openstates_name": "Cal Bahr",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "upper",
+          "district": "31",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "lower",
+          "district": "31B",
+          "service_start": null,
+          "start_precision": "unknown",
+          "service_end": "2023-01-03",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/57b9021d-f5b7-4f80-a82d-a93ca9a123d0 (openstates id (id map))"
+    },
+    {
+      "politician_id": "3b0dc78e-e73a-47e7-b45a-73b880a1ab7c",
+      "full_name": "Erin Koegel",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/0d6f7edf-eae0-441d-8089-84472ce1f36f",
+      "openstates_name": "Erin Koegel",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "39A",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "lower",
+          "district": "37A",
+          "service_start": null,
+          "start_precision": "unknown",
+          "service_end": "2023-01-02",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/0d6f7edf-eae0-441d-8089-84472ce1f36f (openstates id (id map))"
+    },
+    {
+      "politician_id": "099c5cb6-2221-4228-a3a8-0f5955d89112",
+      "full_name": "Zach Duckworth",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/acacede0-a09a-45b9-8990-646dfa5bd59a",
+      "openstates_name": "Zach Duckworth",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "upper",
+          "district": "57",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "upper",
+          "district": "58",
+          "service_start": "2021-01-05",
+          "start_precision": "day",
+          "service_end": "2023-01-03",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/acacede0-a09a-45b9-8990-646dfa5bd59a (openstates id (id map))"
+    },
+    {
+      "politician_id": "a89ba4b9-a684-40a6-b5ec-db0876a65b8d",
+      "full_name": "Kaela Berg",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/1912cdc1-267c-4d36-acec-08896502658e",
+      "openstates_name": "Kaela Berg",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "55B",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "lower",
+          "district": "56B",
+          "service_start": "2021-01-05",
+          "start_precision": "day",
+          "service_end": "2023-01-03",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/1912cdc1-267c-4d36-acec-08896502658e (openstates id (id map))"
+    },
+    {
+      "politician_id": "fbbc53e2-d3c8-4fbc-9df5-28cec3be9f41",
+      "full_name": "Paul Novotny",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/3e0eb8aa-b66c-4b30-9a0e-f1326c6f0589",
+      "openstates_name": "Paul Novotny",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "30B",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "lower",
+          "district": "30A",
+          "service_start": "2020-02-11",
+          "start_precision": "day",
+          "service_end": "2023-01-03",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/3e0eb8aa-b66c-4b30-9a0e-f1326c6f0589 (openstates id (id map))"
+    },
+    {
+      "politician_id": "fe0742ae-e32f-4900-ad95-0c7d3cc796ea",
+      "full_name": "Keri Heintzeman",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/4d922135-f178-4e50-8439-ebbf47cf025c",
+      "openstates_name": "Keri Heintzeman",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "upper",
+          "district": "6",
+          "service_start": "2025-05-06",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/4d922135-f178-4e50-8439-ebbf47cf025c (openstates id (id map))"
+    },
+    {
+      "politician_id": "c93d7f91-5e6d-4e41-a0ac-303c019c4b99",
+      "full_name": "Patricia Mueller",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/71df2690-6a54-4452-960a-54a5b6540bc7",
+      "openstates_name": "Patty Mueller",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "23B",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "lower",
+          "district": "27B",
+          "service_start": "2021-01-05",
+          "start_precision": "day",
+          "service_end": "2023-01-02",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/71df2690-6a54-4452-960a-54a5b6540bc7 (openstates id (id map))"
+    },
+    {
+      "politician_id": "fd5b1256-82d8-4553-86e5-eed68f85a2e4",
+      "full_name": "Tom Dippel",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/05de7bba-70ee-4848-b0ec-d67354b6073a",
+      "openstates_name": "Tom Dippel",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "41B",
+          "service_start": "2025-01-14",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/05de7bba-70ee-4848-b0ec-d67354b6073a (openstates id (id map))"
+    },
+    {
+      "politician_id": "777c5284-663b-40b3-a86c-a557c8653339",
+      "full_name": "Omar Fateh",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/04eeaa61-ee3c-4e36-88f2-b415660175eb",
+      "openstates_name": "Omar Fateh",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "upper",
+          "district": "62",
+          "service_start": "2021-01-05",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/04eeaa61-ee3c-4e36-88f2-b415660175eb (openstates id (id map))"
+    },
+    {
+      "politician_id": "df16a6e7-95e5-4c40-b81e-690dfc7d3aeb",
+      "full_name": "Paul Torkelson",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/380875c6-dc4c-4062-8c2d-f5b80dd64c4c",
+      "openstates_name": "Paul Torkelson",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "15B",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "lower",
+          "district": "16B",
+          "service_start": null,
+          "start_precision": "unknown",
+          "service_end": "2023-01-02",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/380875c6-dc4c-4062-8c2d-f5b80dd64c4c (openstates id (id map))"
+    },
+    {
+      "politician_id": "393a864c-e1a1-4940-810c-e26322c5679e",
+      "full_name": "Josiah Hill",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/4558fb30-435a-4fde-acdd-bdcc82c7da45",
+      "openstates_name": "Josiah Hill",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "33B",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/4558fb30-435a-4fde-acdd-bdcc82c7da45 (openstates id (id map))"
+    },
+    {
+      "politician_id": "a653e944-5dbf-4a40-bf03-02868ee902e7",
+      "full_name": "Harry Niska",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/371f41ef-a432-4880-950b-f3ac4b17d02f",
+      "openstates_name": "Harry Niska",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "31A",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/371f41ef-a432-4880-950b-f3ac4b17d02f (openstates id (id map))"
+    },
+    {
+      "politician_id": "58f8cad2-0a73-43ac-83d6-fcc21a047b51",
+      "full_name": "Luke Frederick",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/b0d93fc5-2efc-4908-aceb-7b2fc208b34d",
+      "openstates_name": "Luke Frederick",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "18B",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "lower",
+          "district": "19B",
+          "service_start": "2021-01-05",
+          "start_precision": "day",
+          "service_end": "2023-01-03",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/b0d93fc5-2efc-4908-aceb-7b2fc208b34d (openstates id (id map))"
+    },
+    {
+      "politician_id": "3e6dbcc6-a36c-46a5-a045-c55e294aa3f1",
+      "full_name": "Foung Hawj",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/5644f3f8-6394-4ab6-9619-7ab6702b37ea",
+      "openstates_name": "Foung Hawj",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "upper",
+          "district": "67",
+          "service_start": "2013-01-08",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/5644f3f8-6394-4ab6-9619-7ab6702b37ea (openstates id (id map))"
+    },
+    {
+      "politician_id": "512c4ad3-271c-4108-bad5-e59a724fbc2a",
+      "full_name": "Wayne Johnson",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/0926949b-8d9e-4fc0-b860-7662f46afdc6",
+      "openstates_name": "Wayne Johnson",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "41A",
+          "service_start": "2025-01-14",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/0926949b-8d9e-4fc0-b860-7662f46afdc6 (openstates id (id map))"
+    },
+    {
+      "politician_id": "3295d8e3-953f-4312-b660-a08b5ba8d862",
+      "full_name": "Ann H. Rest",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/ec588921-873b-4335-8fa1-2e3485008d3e",
+      "openstates_name": "Ann Rest",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "upper",
+          "district": "43",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "upper",
+          "district": "45",
+          "service_start": null,
+          "start_precision": "unknown",
+          "service_end": "2023-01-03",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/ec588921-873b-4335-8fa1-2e3485008d3e (openstates id (id map))"
+    },
+    {
+      "politician_id": "66a77b36-2947-47c1-8801-13a4f2f6e078",
+      "full_name": "John A. Hoffman",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/b31cb55a-94ea-4f44-a4b9-8003b32c749a",
+      "openstates_name": "John Hoffman",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "upper",
+          "district": "34",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "upper",
+          "district": "36",
+          "service_start": null,
+          "start_precision": "unknown",
+          "service_end": "2023-01-03",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/b31cb55a-94ea-4f44-a4b9-8003b32c749a (openstates id (id map))"
+    },
+    {
+      "politician_id": "7f7c4959-18a0-4dd3-901e-8d59aece0337",
+      "full_name": "Cedrick Frazier",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/31bf14e3-fcde-4b2f-b2c4-1dd47b9a260b",
+      "openstates_name": "Cedrick Frazier",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "43A",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "lower",
+          "district": "45A",
+          "service_start": "2021-01-05",
+          "start_precision": "day",
+          "service_end": "2023-01-02",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/31bf14e3-fcde-4b2f-b2c4-1dd47b9a260b (openstates id (id map))"
+    },
+    {
+      "politician_id": "e3311ba8-aeed-497c-b61c-4487f7a22383",
+      "full_name": "Carlie Kotyza-Witthuhn",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/bfa93ce5-99ed-4840-9d49-c3531a6e7742",
+      "openstates_name": "Carlie Kotyza-Witthuhn",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "49B",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "lower",
+          "district": "48B",
+          "service_start": "2019-01-08",
+          "start_precision": "day",
+          "service_end": "2023-01-02",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/bfa93ce5-99ed-4840-9d49-c3531a6e7742 (openstates id (id map))"
+    },
+    {
+      "politician_id": "3da2f389-a20f-4b21-a20c-dbe6880f074b",
+      "full_name": "Patti Anderson",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/4bab18ef-55dc-44bf-adfe-8dbdf9488a09",
+      "openstates_name": "Patti Anderson",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "33A",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/4bab18ef-55dc-44bf-adfe-8dbdf9488a09 (openstates id (id map))"
+    },
+    {
+      "politician_id": "d5e54444-041b-4eeb-8043-b691d3a3edfb",
+      "full_name": "Liz Lee",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/f9dbe591-5c2d-4a25-836a-ae05863b40ff",
+      "openstates_name": "Liz Lee",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "67A",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/f9dbe591-5c2d-4a25-836a-ae05863b40ff (openstates id (id map))"
+    },
+    {
+      "politician_id": "b6759469-327d-46fe-9064-0c1ec40bec63",
+      "full_name": "Liish Kozlowski",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/5604b347-d9b5-40b6-844d-8bc5246283d3",
+      "openstates_name": "Liish Kozlowski",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "8B",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/5604b347-d9b5-40b6-844d-8bc5246283d3 (openstates id (id map))"
+    },
+    {
+      "politician_id": "f409650c-fed4-467a-9ecd-000de3c99487",
+      "full_name": "Lucy Rehm",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/75e19dbb-1f4b-4ace-b87e-201e445d25b4",
+      "openstates_name": "Lucy Rehm",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "48B",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/75e19dbb-1f4b-4ace-b87e-201e445d25b4 (openstates id (id map))"
+    },
+    {
+      "politician_id": "a6159eb9-ec8c-42a4-951a-b27e41a936bd",
+      "full_name": "Isaac Schultz",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/a916d408-21ae-4eee-a2d7-c8019478f521",
+      "openstates_name": "Isaac Schultz",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "10B",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/a916d408-21ae-4eee-a2d7-c8019478f521 (openstates id (id map))"
+    },
+    {
+      "politician_id": "63a54046-caa9-4a19-a824-590c9305de0d",
+      "full_name": "Paul J. Utke",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/fde08265-b73e-4a4b-ba87-d90d71319640",
+      "openstates_name": "Paul Utke",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "upper",
+          "district": "5",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "upper",
+          "district": "2",
+          "service_start": null,
+          "start_precision": "unknown",
+          "service_end": "2023-01-03",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/fde08265-b73e-4a4b-ba87-d90d71319640 (openstates id (id map))"
+    },
+    {
+      "politician_id": "842fbe6e-2018-4250-b024-5ce57aa278b7",
+      "full_name": "Aric Putnam",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/20c89480-8cde-4106-8b3d-54183371960a",
+      "openstates_name": "Aric Putnam",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "upper",
+          "district": "14",
+          "service_start": "2021-01-05",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/20c89480-8cde-4106-8b3d-54183371960a (openstates id (id map))"
+    },
+    {
+      "politician_id": "d6ec0d2d-21d1-4eda-933c-c7eb593389dc",
+      "full_name": "John Burkel",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/c86f501e-0b47-4e57-8f5a-d7d0be2392af",
+      "openstates_name": "John Burkel",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "1A",
+          "service_start": "2021-01-05",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/c86f501e-0b47-4e57-8f5a-d7d0be2392af (openstates id (id map))"
+    },
+    {
+      "politician_id": "927f1587-2180-4d0f-9238-2360dac34959",
+      "full_name": "Michael W. Holmstrom",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/564bbace-b157-416d-ae59-81cd8a1fbaf8",
+      "openstates_name": "Mike Holmstrom",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "upper",
+          "district": "29",
+          "service_start": "2025-11-25",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/564bbace-b157-416d-ae59-81cd8a1fbaf8 (openstates id (id map))"
+    },
+    {
+      "politician_id": "a3656b66-f796-4b26-a29e-2b9d7c1c064e",
+      "full_name": "Jennifer A. McEwen",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/8d0a69ec-1301-4df5-9676-86720555ea7c",
+      "openstates_name": "Jen McEwen",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "upper",
+          "district": "8",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "upper",
+          "district": "7",
+          "service_start": "2021-01-05",
+          "start_precision": "day",
+          "service_end": "2023-01-03",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/8d0a69ec-1301-4df5-9676-86720555ea7c (openstates id (id map))"
+    },
+    {
+      "politician_id": "28b95309-d367-4c50-988b-38c851950cbc",
+      "full_name": "Jeff Dotseth",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/f6aa30f5-2e66-44ae-8de0-352c64ddafe8",
+      "openstates_name": "Jeff Dotseth",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "11A",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/f6aa30f5-2e66-44ae-8de0-352c64ddafe8 (openstates id (id map))"
+    },
+    {
+      "politician_id": "9ce10008-2f7b-42e0-b480-468bc4f1e182",
+      "full_name": "David Gottfried",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/0d187b4d-c15c-487e-9602-541bd7dd948a",
+      "openstates_name": "David Gottfried",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "40B",
+          "service_start": "2025-03-17",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/0d187b4d-c15c-487e-9602-541bd7dd948a (openstates id (id map))"
+    },
+    {
+      "politician_id": "ad0a254b-0082-41da-8eef-3567066d2bbf",
+      "full_name": "Jon Koznick",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/8c4ed90f-f243-43f1-b205-0edd374777d8",
+      "openstates_name": "Jon Koznick",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "57A",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "lower",
+          "district": "58A",
+          "service_start": null,
+          "start_precision": "unknown",
+          "service_end": "2023-01-03",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/8c4ed90f-f243-43f1-b205-0edd374777d8 (openstates id (id map))"
+    },
+    {
+      "politician_id": "acbe5b83-4bc5-49c0-8f9a-40716b912d3a",
+      "full_name": "Grant Hauschild",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/6a13cdd4-3646-4fe9-a2a3-5f1399c2c146",
+      "openstates_name": "Grant Hauschild",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "upper",
+          "district": "3",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/6a13cdd4-3646-4fe9-a2a3-5f1399c2c146 (openstates id (id map))"
+    },
+    {
+      "politician_id": "47534fbb-c532-4d3d-8e03-46695ca83f01",
+      "full_name": "Gary H. Dahms",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/d1b377a1-8caa-4e37-999b-83ef8a1bf92c",
+      "openstates_name": "Gary Dahms",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "upper",
+          "district": "15",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "upper",
+          "district": "16",
+          "service_start": null,
+          "start_precision": "unknown",
+          "service_end": "2023-01-03",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/d1b377a1-8caa-4e37-999b-83ef8a1bf92c (openstates id (id map))"
+    },
+    {
+      "politician_id": "7f870a88-85e4-4021-969b-c417709f01f0",
+      "full_name": "Warren Limmer",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/dc676c57-0779-4d0e-9ba4-a07d7034dfa1",
+      "openstates_name": "Warren Limmer",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "upper",
+          "district": "37",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "upper",
+          "district": "34",
+          "service_start": null,
+          "start_precision": "unknown",
+          "service_end": "2023-01-03",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/dc676c57-0779-4d0e-9ba4-a07d7034dfa1 (openstates id (id map))"
+    },
+    {
+      "politician_id": "ba34c6bc-b9cf-4097-aa83-fdc191a3622c",
+      "full_name": "Samantha Vang",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/3f73ba2f-f038-47ff-b721-27118592b691",
+      "openstates_name": "Samantha Vang",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "38B",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "lower",
+          "district": "40B",
+          "service_start": "2019-01-08",
+          "start_precision": "day",
+          "service_end": "2023-01-02",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/3f73ba2f-f038-47ff-b721-27118592b691 (openstates id (id map))"
+    },
+    {
+      "politician_id": "a592683c-1ced-48a0-8a91-a2ad0a63aa39",
+      "full_name": "Keith Allen",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/939c0bab-e76d-443f-b46b-7f98d05036e2",
+      "openstates_name": "Keith Allen",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "19A",
+          "service_start": "2025-01-14",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/939c0bab-e76d-443f-b46b-7f98d05036e2 (openstates id (id map))"
+    },
+    {
+      "politician_id": "eb65cea1-51ae-487f-840f-b70b2c1126f9",
+      "full_name": "Mike Wiener",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/4c34f3d9-8890-4145-8a96-92ab23f046c0",
+      "openstates_name": "Mike Wiener",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "5B",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/4c34f3d9-8890-4145-8a96-92ab23f046c0 (openstates id (id map))"
+    },
+    {
+      "politician_id": "98eef5a7-e6f2-48da-a2c7-288fa694476f",
+      "full_name": "Andrew R. Lang",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/3e1cd4f3-2c37-4531-b2cb-ca875c82d773",
+      "openstates_name": "Andrew Lang",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "upper",
+          "district": "16",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "upper",
+          "district": "17",
+          "service_start": null,
+          "start_precision": "unknown",
+          "service_end": "2023-01-02",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/3e1cd4f3-2c37-4531-b2cb-ca875c82d773 (openstates id (id map))"
+    },
+    {
+      "politician_id": "ff1fbc23-7d83-4b4e-93ca-22a58b60e481",
+      "full_name": "John Huot",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/5d8ac115-4a2b-4f0f-b70a-c1df26184891",
+      "openstates_name": "John Huot",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "56B",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "lower",
+          "district": "57B",
+          "service_start": "2019-01-08",
+          "start_precision": "day",
+          "service_end": "2023-01-03",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/5d8ac115-4a2b-4f0f-b70a-c1df26184891 (openstates id (id map))"
+    },
+    {
+      "politician_id": "0bfc2626-fbf0-44cc-bd0d-ffcd10b12d44",
+      "full_name": "Josh Heintzeman",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/18549c8f-0d80-4c2f-bdcc-f3762c3acb19",
+      "openstates_name": "Josh Heintzeman",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "6B",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "lower",
+          "district": "10A",
+          "service_start": null,
+          "start_precision": "unknown",
+          "service_end": "2023-01-02",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/18549c8f-0d80-4c2f-bdcc-f3762c3acb19 (openstates id (id map))"
+    },
+    {
+      "politician_id": "3a7411c9-55d4-4eb6-bae0-5f5f6206c517",
+      "full_name": "Doron Clark",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/2c27d592-c50b-45ae-b62a-ff657c828a5c",
+      "openstates_name": "Doron Clark",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "upper",
+          "district": "60",
+          "service_start": "2025-02-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/2c27d592-c50b-45ae-b62a-ff657c828a5c (openstates id (id map))"
+    },
+    {
+      "politician_id": "24e523eb-c8b0-4b30-915b-6982c1d1a3cb",
+      "full_name": "Bobby Joe Champion",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/c7436be4-472a-4d5e-82f5-f46359395d3a",
+      "openstates_name": "Bobby Joe Champion",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "upper",
+          "district": "59",
+          "service_start": "2013-01-08",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/c7436be4-472a-4d5e-82f5-f46359395d3a (openstates id (id map))"
+    },
+    {
+      "politician_id": "476f550b-5c67-4d65-b7d6-d834360503d7",
+      "full_name": "Bill Weber",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/f839da78-1e9c-4e4b-b1d7-d203970ec6b2",
+      "openstates_name": "Bill Weber",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "upper",
+          "district": "21",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "upper",
+          "district": "22",
+          "service_start": null,
+          "start_precision": "unknown",
+          "service_end": "2023-01-03",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/f839da78-1e9c-4e4b-b1d7-d203970ec6b2 (openstates id (id map))"
+    },
+    {
+      "politician_id": "7c525707-de26-453c-9d7b-166ab5dcf9e5",
+      "full_name": "Steve Elkins",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/b867618c-7a49-4cb3-94ac-b5836ae8dedf",
+      "openstates_name": "Steve Elkins",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "50B",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "lower",
+          "district": "49B",
+          "service_start": "2019-01-08",
+          "start_precision": "day",
+          "service_end": "2023-01-03",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/b867618c-7a49-4cb3-94ac-b5836ae8dedf (openstates id (id map))"
+    },
+    {
+      "politician_id": "4e973b77-a492-4033-8067-7c38ceefa22c",
+      "full_name": "Meg Luger-Nikolai",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/8164812a-be9a-44e0-bf42-741cb4a01e2c",
+      "openstates_name": "Meg Luger-Nikolai",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "64A",
+          "service_start": "2026-02-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/8164812a-be9a-44e0-bf42-741cb4a01e2c (openstates id (id map))"
+    },
+    {
+      "politician_id": "a41019c1-8548-4465-bbd6-f23688ed38dd",
+      "full_name": "Rich Draheim",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/f9fb7c65-e0ab-484c-8517-b20267cc3f07",
+      "openstates_name": "Rich Draheim",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "upper",
+          "district": "22",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "upper",
+          "district": "20",
+          "service_start": null,
+          "start_precision": "unknown",
+          "service_end": "2023-01-03",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/f9fb7c65-e0ab-484c-8517-b20267cc3f07 (openstates id (id map))"
+    },
+    {
+      "politician_id": "c1baaa36-8965-4775-a453-d3e39089aa16",
+      "full_name": "Steven Jacob",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/3c90edec-1bce-4197-8e1c-cc840102c7a9",
+      "openstates_name": "Steve Jacob",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "20B",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/3c90edec-1bce-4197-8e1c-cc840102c7a9 (openstates id (id map))"
+    },
+    {
+      "politician_id": "338af9c7-7d7f-4450-830f-1a098a8cb080",
+      "full_name": "Marj Fogelman",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/9837607c-b08b-4742-ad5f-3e8f72f8b7b4",
+      "openstates_name": "Marj Fogelman",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "21B",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/9837607c-b08b-4742-ad5f-3e8f72f8b7b4 (openstates id (id map))"
+    },
+    {
+      "politician_id": "7f7ac8a6-a126-4eb6-bf68-b10aa124de60",
+      "full_name": "Mark W. Koran",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/f20a4255-6c65-4091-a0f5-aea70f133cdb",
+      "openstates_name": "Mark Koran",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "upper",
+          "district": "28",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "upper",
+          "district": "32",
+          "service_start": null,
+          "start_precision": "unknown",
+          "service_end": "2023-01-03",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/f20a4255-6c65-4091-a0f5-aea70f133cdb (openstates id (id map))"
+    },
+    {
+      "politician_id": "65c57cac-84ad-4ac1-9b4b-db5db92f1dfc",
+      "full_name": "Bjorn Olson",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/ad3245d1-b310-4d50-8290-e642d078f661",
+      "openstates_name": "Bjorn Olson",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "22A",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "lower",
+          "district": "23A",
+          "service_start": "2021-01-05",
+          "start_precision": "day",
+          "service_end": "2023-01-02",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/ad3245d1-b310-4d50-8290-e642d078f661 (openstates id (id map))"
+    },
+    {
+      "politician_id": "961a4084-a4a5-4a8e-ae85-3d647870689b",
+      "full_name": "Terry Stier",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/9e7eca64-ff97-48f2-8887-916e50d917cd",
+      "openstates_name": "Terry Stier",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "22B",
+          "service_start": "2025-01-14",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/9e7eca64-ff97-48f2-8887-916e50d917cd (openstates id (id map))"
+    },
+    {
+      "politician_id": "e19f88ea-5ebe-4333-810e-d8d5d9ccaf9a",
+      "full_name": "Matt Norris",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/662f07d4-7dd5-4549-bded-c8b5a200e054",
+      "openstates_name": "Matt Norris",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "32B",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/662f07d4-7dd5-4549-bded-c8b5a200e054 (openstates id (id map))"
+    },
+    {
+      "politician_id": "959d8534-6a9a-41e7-af1c-b3d9e2e0499c",
+      "full_name": "John R. Jasinski",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/f6b649e0-5359-4d22-8ff0-6ca017bc5e23",
+      "openstates_name": "John Jasinski",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "upper",
+          "district": "19",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "upper",
+          "district": "24",
+          "service_start": null,
+          "start_precision": "unknown",
+          "service_end": "2023-01-03",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/f6b649e0-5359-4d22-8ff0-6ca017bc5e23 (openstates id (id map))"
+    },
+    {
+      "politician_id": "c63adb8a-5321-4ef1-be53-c915f81308aa",
+      "full_name": "Kim Hicks",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/6902f219-7571-4bf1-a0af-ffa9eae2c23f",
+      "openstates_name": "Kim Hicks",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "25A",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/6902f219-7571-4bf1-a0af-ffa9eae2c23f (openstates id (id map))"
+    },
+    {
+      "politician_id": "7d365578-3cfd-444b-80fa-bd6927b3b72c",
+      "full_name": "Cheryl Youakim",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/ec1171fd-3b90-4137-b01d-041f905c642d",
+      "openstates_name": "Cheryl Youakim",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "46B",
+          "service_start": "2015-01-06",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/ec1171fd-3b90-4137-b01d-041f905c642d (openstates id (id map))"
+    },
+    {
+      "politician_id": "36ac7eb0-5bb1-4fa6-b0e9-bc984a73fdb8",
+      "full_name": "Jay Xiong",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/8892bfba-9b17-4378-8c85-f2d73d2b88ac",
+      "openstates_name": "Jay Xiong",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "67B",
+          "service_start": "2019-01-08",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/8892bfba-9b17-4378-8c85-f2d73d2b88ac (openstates id (id map))"
+    },
+    {
+      "politician_id": "e9e8dab5-3add-4eb0-874f-7c7652fad785",
+      "full_name": "Jason Rarick",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/f15c0d42-4380-4f9b-b66d-14ffe61e1a40",
+      "openstates_name": "Jason Rarick",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "upper",
+          "district": "11",
+          "service_start": "2019-02-13",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "lower",
+          "district": "11B",
+          "service_start": null,
+          "start_precision": "unknown",
+          "service_end": "2019-02-12",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/f15c0d42-4380-4f9b-b66d-14ffe61e1a40 (openstates id (id map))"
+    },
+    {
+      "politician_id": "31699ccd-426b-4708-9a1d-bdaced1a56dc",
+      "full_name": "Leon Lillie",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/00240593-7a31-4725-8c31-c723115732bb",
+      "openstates_name": "Leon Lillie",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "44B",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "lower",
+          "district": "43B",
+          "service_start": null,
+          "start_precision": "unknown",
+          "service_end": "2023-01-03",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/00240593-7a31-4725-8c31-c723115732bb (openstates id (id map))"
+    },
+    {
+      "politician_id": "b96b430e-5ba7-42cc-825f-38e2dbceb466",
+      "full_name": "Mary Franson",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/1b284763-8577-49ab-b641-f4f079196646",
+      "openstates_name": "Mary Franson",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "12B",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "lower",
+          "district": "8B",
+          "service_start": null,
+          "start_precision": "unknown",
+          "service_end": "2023-01-03",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/1b284763-8577-49ab-b641-f4f079196646 (openstates id (id map))"
+    },
+    {
+      "politician_id": "fa8d5cfb-5feb-4112-b68b-f1c2de963dc3",
+      "full_name": "Eric Pratt",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/f520232e-1086-4353-b904-9ff7a89ba5e8",
+      "openstates_name": "Eric Pratt",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "upper",
+          "district": "54",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "upper",
+          "district": "55",
+          "service_start": null,
+          "start_precision": "unknown",
+          "service_end": "2023-01-02",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/f520232e-1086-4353-b904-9ff7a89ba5e8 (openstates id (id map))"
+    },
+    {
+      "politician_id": "c9ea7750-8bd5-4db0-8ea9-40076eec7646",
+      "full_name": "Jim Nash",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/d7012c12-e223-4409-823b-ba3e55be6677",
+      "openstates_name": "Jim Nash",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "48A",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "lower",
+          "district": "47A",
+          "service_start": null,
+          "start_precision": "unknown",
+          "service_end": "2023-01-03",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/d7012c12-e223-4409-823b-ba3e55be6677 (openstates id (id map))"
+    },
+    {
+      "politician_id": "b7093e4c-c73f-4acc-af87-274ff68c8431",
+      "full_name": "Max Rymer",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/afca05de-e5ff-4b1c-b38c-444f37b92687",
+      "openstates_name": "Max Rymer",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "28B",
+          "service_start": "2025-01-14",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/afca05de-e5ff-4b1c-b38c-444f37b92687 (openstates id (id map))"
+    },
+    {
+      "politician_id": "df44f106-1cb2-4c27-b792-af147ae3aa4d",
+      "full_name": "Sandra L. Pappas",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/0b83a916-567b-4d36-843f-17d8f5e13b8d",
+      "openstates_name": "Sandy Pappas",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "upper",
+          "district": "65",
+          "service_start": null,
+          "start_precision": "unknown",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/0b83a916-567b-4d36-843f-17d8f5e13b8d (openstates id (id map))"
+    },
+    {
+      "politician_id": "b94e5477-4c6c-48d4-8232-60631494cc27",
+      "full_name": "Bidal Duran",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/8a84172a-6b96-4b28-a9ab-bf11625528a3",
+      "openstates_name": "Bidal Duran",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "2A",
+          "service_start": "2025-01-14",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/8a84172a-6b96-4b28-a9ab-bf11625528a3 (openstates id (id map))"
+    },
+    {
+      "politician_id": "82898b0f-ca2b-4b4e-8ca7-c60bbd2ea47f",
+      "full_name": "Xp Lee",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/622e5358-869c-4d25-b6ed-e5425ca56caa",
+      "openstates_name": "Xp Lee",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "34B",
+          "service_start": "2025-09-26",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/622e5358-869c-4d25-b6ed-e5425ca56caa (openstates id (id map))"
+    },
+    {
+      "politician_id": "e6333290-8189-415a-af13-7cfc594ca86b",
+      "full_name": "Peter Fischer",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/929dc6f7-63f4-4a9d-ba24-6ab8c5964acf",
+      "openstates_name": "Peter Fischer",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "44A",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "lower",
+          "district": "43A",
+          "service_start": null,
+          "start_precision": "unknown",
+          "service_end": "2023-01-03",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/929dc6f7-63f4-4a9d-ba24-6ab8c5964acf (openstates id (id map))"
+    },
+    {
+      "politician_id": "f3440eb0-e3cc-4968-8ef5-2b670d88aadc",
+      "full_name": "Jeff R. Howe",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/971dbd16-363f-4151-a75c-306746aec18e",
+      "openstates_name": "Jeff Howe",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "upper",
+          "district": "13",
+          "service_start": "2018-12-11",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "lower",
+          "district": "13A",
+          "service_start": null,
+          "start_precision": "unknown",
+          "service_end": "2018-12-11",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/971dbd16-363f-4151-a75c-306746aec18e (openstates id (id map))"
+    },
+    {
+      "politician_id": "a04547cf-8928-4638-9fe4-bef286cfba0f",
+      "full_name": "Zack Stephenson",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/ed5f1cc0-ff12-461e-9016-0ef27f180430",
+      "openstates_name": "Zack Stephenson",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "35A",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "lower",
+          "district": "36A",
+          "service_start": "2019-01-08",
+          "start_precision": "day",
+          "service_end": "2023-01-02",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/ed5f1cc0-ff12-461e-9016-0ef27f180430 (openstates id (id map))"
+    },
+    {
+      "politician_id": "08a8570b-9a9a-4cf7-bfd2-2d55a24136cb",
+      "full_name": "Lindsey Port",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/39814623-d268-47a1-8dcd-78e3ae1a33cf",
+      "openstates_name": "Lindsey Port",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "upper",
+          "district": "55",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "upper",
+          "district": "56",
+          "service_start": "2021-01-05",
+          "start_precision": "day",
+          "service_end": "2023-01-03",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/39814623-d268-47a1-8dcd-78e3ae1a33cf (openstates id (id map))"
+    },
+    {
+      "politician_id": "0a48874e-3d5a-4160-9481-a67cb23cfafc",
+      "full_name": "Kristin Robbins",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/d32d0b31-20af-4068-a5bd-42fd0a072ded",
+      "openstates_name": "Kristin Robbins",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "37A",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "lower",
+          "district": "34A",
+          "service_start": "2019-01-08",
+          "start_precision": "day",
+          "service_end": "2023-01-02",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/d32d0b31-20af-4068-a5bd-42fd0a072ded (openstates id (id map))"
+    },
+    {
+      "politician_id": "a3618859-16e1-4bd8-9fc8-cbad342443b4",
+      "full_name": "Nathan Wesenberg",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/7eaf40ec-f926-4992-8962-65b90846ef80",
+      "openstates_name": "Nathan Wesenberg",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "upper",
+          "district": "10",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/7eaf40ec-f926-4992-8962-65b90846ef80 (openstates id (id map))"
+    },
+    {
+      "politician_id": "ca967473-dabb-4bfa-9019-63cc6b1bd2e5",
+      "full_name": "Tom Murphy",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/a798a6be-e28f-447c-b9ce-ffd7bf9a0ed4",
+      "openstates_name": "Tom Murphy",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "9B",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/a798a6be-e28f-447c-b9ce-ffd7bf9a0ed4 (openstates id (id map))"
+    },
+    {
+      "politician_id": "bd04bd63-5a7b-44ba-a34f-a293b51de5b9",
+      "full_name": "Nathan Nelson",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/172cb289-beec-4bc1-8627-f027f2cd3769",
+      "openstates_name": "Nathan Nelson",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "11B",
+          "service_start": "2019-03-27",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/172cb289-beec-4bc1-8627-f027f2cd3769 (openstates id (id map))"
+    },
+    {
+      "politician_id": "5c71d118-2442-4b4b-9504-7fb042541efb",
+      "full_name": "Huldah Momanyi-Hiltsley",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/05831ea3-3480-4a57-a5ea-a1844a554301",
+      "openstates_name": "Huldah Hiltsley",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "38A",
+          "service_start": "2025-01-14",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/05831ea3-3480-4a57-a5ea-a1844a554301 (openstates id (id map))"
+    },
+    {
+      "politician_id": "d78d2570-7fca-4a5d-86c1-5f0996e3fdd4",
+      "full_name": "Jeremy R. Miller",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/f0824aef-4692-46c8-bafa-f19a01a9d716",
+      "openstates_name": "Jeremy Miller",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "upper",
+          "district": "26",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "upper",
+          "district": "28",
+          "service_start": null,
+          "start_precision": "unknown",
+          "service_end": "2023-01-02",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/f0824aef-4692-46c8-bafa-f19a01a9d716 (openstates id (id map))"
+    },
+    {
+      "politician_id": "9918a503-86e6-403c-9c9b-0f2cd5ee0408",
+      "full_name": "Kari Rehrauer",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/ecea4720-d4e0-4c21-a4dd-76cdb54023d2",
+      "openstates_name": "Kari Rehrauer",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "35B",
+          "service_start": "2025-01-14",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/ecea4720-d4e0-4c21-a4dd-76cdb54023d2 (openstates id (id map))"
+    },
+    {
+      "politician_id": "7c84dfd1-eb0b-47fa-9fd4-373591ce662d",
+      "full_name": "Mary Frances Clardy",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/1acddc90-d32a-4495-a769-27f8b57193b7",
+      "openstates_name": "Mary Clardy",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "53A",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/1acddc90-d32a-4495-a769-27f8b57193b7 (openstates id (id map))"
+    },
+    {
+      "politician_id": "688aed9e-1232-44c8-a321-d4e79e312789",
+      "full_name": "Steve Gander",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/23bda6c1-1fa1-4d42-9b6c-8c76d1d91227",
+      "openstates_name": "Steve Gander",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "1B",
+          "service_start": "2025-01-14",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/23bda6c1-1fa1-4d42-9b6c-8c76d1d91227 (openstates id (id map))"
+    },
+    {
+      "politician_id": "545069b3-7f84-4480-a36b-761f5c6cc415",
+      "full_name": "Torrey N. Westrom",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/1c19414e-994b-46d4-8971-432ed482ca39",
+      "openstates_name": "Torrey Westrom",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "upper",
+          "district": "12",
+          "service_start": "2013-01-08",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/1c19414e-994b-46d4-8971-432ed482ca39 (openstates id (id map))"
+    },
+    {
+      "politician_id": "4a810646-c2f7-4702-a2ed-263fc3d0f4ed",
+      "full_name": "Andrew Myers",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/bba68b5b-90ac-4465-bdd2-fdf23c33b87a",
+      "openstates_name": "Andrew Myers",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "45A",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/bba68b5b-90ac-4465-bdd2-fdf23c33b87a (openstates id (id map))"
+    },
+    {
+      "politician_id": "9c835ab1-0d18-463f-a6ad-5991e1281523",
+      "full_name": "Glenn H. Gruenhagen",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/7a52595e-fa21-4e21-88d6-b03e4d9f1f77",
+      "openstates_name": "Glenn Gruenhagen",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "upper",
+          "district": "17",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "lower",
+          "district": "18B",
+          "service_start": null,
+          "start_precision": "unknown",
+          "service_end": "2023-01-03",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/7a52595e-fa21-4e21-88d6-b03e4d9f1f77 (openstates id (id map))"
+    },
+    {
+      "politician_id": "63dd49ad-2466-4256-a71c-ad2477dfbe6d",
+      "full_name": "Roger Skraba",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/e7b3aed7-aa50-4c4b-bd53-eacc60e53ba8",
+      "openstates_name": "Roger Skraba",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "3A",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/e7b3aed7-aa50-4c4b-bd53-eacc60e53ba8 (openstates id (id map))"
+    },
+    {
+      "politician_id": "aecee77e-b104-43a1-a907-fc44287dfd06",
+      "full_name": "Marion Rarick",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/0682bc6b-e4f2-427a-917b-96fbc49bb741",
+      "openstates_name": "Marion Rarick",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "29B",
+          "service_start": "2013-01-08",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/0682bc6b-e4f2-427a-917b-96fbc49bb741 (openstates id (id map))"
+    },
+    {
+      "politician_id": "1b23f52f-50da-48bf-877b-e1182a1e7679",
+      "full_name": "Sydney Jordan",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/e60bb3ff-5164-4d6d-9029-d2e3d2ac69a0",
+      "openstates_name": "Sydney Jordan",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "60A",
+          "service_start": "2020-02-11",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/e60bb3ff-5164-4d6d-9029-d2e3d2ac69a0 (openstates id (id map))"
+    },
+    {
+      "politician_id": "8ace4090-cdf6-4a6f-bcee-7aac68c51890",
+      "full_name": "Zaynab Mohamed",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/332e30b5-dc8d-4074-9c16-6e2a6255d135",
+      "openstates_name": "Zaynab Mohamed",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "upper",
+          "district": "63",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/332e30b5-dc8d-4074-9c16-6e2a6255d135 (openstates id (id map))"
+    },
+    {
+      "politician_id": "e86085c5-e044-49f1-a862-01d35da5f7f9",
+      "full_name": "Peggy Bennett",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/16c8390c-93c6-403e-83d4-5ff1a81fe4aa",
+      "openstates_name": "Peggy Bennett",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "23A",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "lower",
+          "district": "27A",
+          "service_start": null,
+          "start_precision": "unknown",
+          "service_end": "2023-01-02",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/16c8390c-93c6-403e-83d4-5ff1a81fe4aa (openstates id (id map))"
+    },
+    {
+      "politician_id": "376e49a2-a73e-4748-b7c4-9195cbfa2ec5",
+      "full_name": "Ethan Cha",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/d0e94ca0-b600-4567-88ee-34a861ca38aa",
+      "openstates_name": "Ethan Cha",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "47B",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/d0e94ca0-b600-4567-88ee-34a861ca38aa (openstates id (id map))"
+    },
+    {
+      "politician_id": "71bbd8ad-1ea0-4755-8d14-81739e898a70",
+      "full_name": "Alex Falconer",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/1a50d8e6-64c4-4c8f-87ee-dedde17c1c2c",
+      "openstates_name": "Alex Falconer",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "49A",
+          "service_start": "2025-01-14",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/1a50d8e6-64c4-4c8f-87ee-dedde17c1c2c (openstates id (id map))"
+    },
+    {
+      "politician_id": "8ae767e1-a3bc-406d-a191-5fb5133ec190",
+      "full_name": "Dave Pinto",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/a8c6c773-371b-4df9-a57a-5d2565c7b876",
+      "openstates_name": "Dave Pinto",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "64B",
+          "service_start": "2015-01-06",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/a8c6c773-371b-4df9-a57a-5d2565c7b876 (openstates id (id map))"
+    },
+    {
+      "politician_id": "c2d7c018-141c-4c34-a605-e8b1f53acdee",
+      "full_name": "Nick A. Frentz",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/55a02119-b43d-4b39-a19b-07411c5ec7c9",
+      "openstates_name": "Nick Frentz",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "upper",
+          "district": "18",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "upper",
+          "district": "19",
+          "service_start": null,
+          "start_precision": "unknown",
+          "service_end": "2023-01-03",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/55a02119-b43d-4b39-a19b-07411c5ec7c9 (openstates id (id map))"
+    },
+    {
+      "politician_id": "641bf895-0822-4ed2-9423-24b1a3fada2a",
+      "full_name": "Sandra Feist",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/94c52434-9616-43bd-863b-9481943dedb1",
+      "openstates_name": "Sandra Feist",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "39B",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "lower",
+          "district": "41B",
+          "service_start": "2021-01-05",
+          "start_precision": "day",
+          "service_end": "2023-01-03",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/94c52434-9616-43bd-863b-9481943dedb1 (openstates id (id map))"
+    },
+    {
+      "politician_id": "3757d377-1cc0-45f0-8b6f-e1f988c6fea2",
+      "full_name": "Andy Smith",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/41cf59c9-a2c3-442d-85f1-7d6ec8de1a97",
+      "openstates_name": "Andy Smith",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "25B",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/41cf59c9-a2c3-442d-85f1-7d6ec8de1a97 (openstates id (id map))"
+    },
+    {
+      "politician_id": "a40d131f-8e2e-4185-a52f-0d8cdfd03fe9",
+      "full_name": "Cal Warwas",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/0fcdf023-48a4-4f62-92d0-0be6715bf229",
+      "openstates_name": "Cal Warwas",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "7B",
+          "service_start": "2025-01-14",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/0fcdf023-48a4-4f62-92d0-0be6715bf229 (openstates id (id map))"
+    },
+    {
+      "politician_id": "3386966b-b6fe-4ffb-8796-e755be9b44ab",
+      "full_name": "Nathan Coulter",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/63b26a4d-ae7c-4267-89ab-dfa4a1f341ad",
+      "openstates_name": "Nathan Coulter",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "51B",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/63b26a4d-ae7c-4267-89ab-dfa4a1f341ad (openstates id (id map))"
+    },
+    {
+      "politician_id": "830820d7-c5a5-4dec-ba83-f8a785a2fb41",
+      "full_name": "Eric Lucero",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/a9040c8f-56d4-4ad9-83f5-e6f1216e7a5e",
+      "openstates_name": "Eric Lucero",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "upper",
+          "district": "30",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "lower",
+          "district": "30B",
+          "service_start": null,
+          "start_precision": "unknown",
+          "service_end": "2023-01-03",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/a9040c8f-56d4-4ad9-83f5-e6f1216e7a5e (openstates id (id map))"
+    },
+    {
+      "politician_id": "7845f8df-cc58-49fa-a87c-6483d6cdcf47",
+      "full_name": "Steve A. Cwodzinski",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/e67843ce-752d-4cc0-abb9-4a45b8b8fdca",
+      "openstates_name": "Steve Cwodzinski",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "upper",
+          "district": "49",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "upper",
+          "district": "48",
+          "service_start": null,
+          "start_precision": "unknown",
+          "service_end": "2023-01-03",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/e67843ce-752d-4cc0-abb9-4a45b8b8fdca (openstates id (id map))"
+    },
+    {
+      "politician_id": "521f60ba-6749-4022-b9dc-1474fa63c890",
+      "full_name": "Mark T. Johnson",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/de9b28f6-a2a8-4edd-98cb-2b3ff2e6382c",
+      "openstates_name": "Mark Johnson",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "upper",
+          "district": "1",
+          "service_start": "2017-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/de9b28f6-a2a8-4edd-98cb-2b3ff2e6382c (openstates id (id map))"
+    },
+    {
+      "politician_id": "cdcc38fe-555e-456f-9511-85f4cf7283e3",
+      "full_name": "Brad Tabke",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/05f634e6-f8d3-4983-9604-dfc8dddc574e",
+      "openstates_name": "Brad Tabke",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "54A",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/05f634e6-f8d3-4983-9604-dfc8dddc574e (openstates id (id map))"
+    },
+    {
+      "politician_id": "f05556a2-a3e8-4f98-9b62-9d169dec312d",
+      "full_name": "Michael E. Kreun",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/3a76623e-d295-4c58-be60-fd37a285a39b",
+      "openstates_name": "Michael Kreun",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "upper",
+          "district": "32",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/3a76623e-d295-4c58-be60-fd37a285a39b (openstates id (id map))"
+    },
+    {
+      "politician_id": "9faaf97e-a076-4914-aefd-574e5cc48944",
+      "full_name": "Drew Roach",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/7eb10c5c-1b6e-4ee2-9dac-589e3db32f49",
+      "openstates_name": "Drew Roach",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "58B",
+          "service_start": "2025-01-14",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/7eb10c5c-1b6e-4ee2-9dac-589e3db32f49 (openstates id (id map))"
+    },
+    {
+      "politician_id": "2b1b89f8-5692-4acf-b437-e8f1ae677b13",
+      "full_name": "María Isa Pérez-Vega",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/d1c094c0-6184-49e4-a18a-d5b900caca1b",
+      "openstates_name": "María Isa Pérez-Vega",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "65B",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/d1c094c0-6184-49e4-a18a-d5b900caca1b (openstates id (id map))"
+    },
+    {
+      "politician_id": "4d2fbac3-d8d9-4bb4-96a9-bbaf0b864206",
+      "full_name": "Danny Nadeau",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/04242ba4-8fb4-4306-98d2-cae358d8e532",
+      "openstates_name": "Danny Nadeau",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "34A",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/04242ba4-8fb4-4306-98d2-cae358d8e532 (openstates id (id map))"
+    },
+    {
+      "politician_id": "d0ed90a5-39e0-479b-b450-b57edda4e539",
+      "full_name": "Krista Knudsen",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/d9b75b0d-6065-4efc-81e2-03084dee070a",
+      "openstates_name": "Krista Knudsen",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "5A",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/d9b75b0d-6065-4efc-81e2-03084dee070a (openstates id (id map))"
+    },
+    {
+      "politician_id": "9b75b466-a210-4ac7-9997-da2a77b0b9b7",
+      "full_name": "Scott Van Binsbergen",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/18e1e0aa-a224-4772-b4d1-11c7a9ed510f",
+      "openstates_name": "Scott Van Binsbergen",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "16A",
+          "service_start": "2025-01-14",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/18e1e0aa-a224-4772-b4d1-11c7a9ed510f (openstates id (id map))"
+    },
+    {
+      "politician_id": "c0e174a4-b9c8-42d7-9bd3-937f642ae1d3",
+      "full_name": "Tom Sexton",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/2989633c-a60b-4337-972d-49941a4db1b6",
+      "openstates_name": "Tom Sexton",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "19B",
+          "service_start": "2025-01-14",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/2989633c-a60b-4337-972d-49941a4db1b6 (openstates id (id map))"
+    },
+    {
+      "politician_id": "a855b6e4-1ce3-44f1-ade3-de2bf2b95c9c",
+      "full_name": "Robert J. Kupec",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/b8c303a5-0a73-4a26-8071-be5a9dcf113a",
+      "openstates_name": "Rob Kupec",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "upper",
+          "district": "4",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/b8c303a5-0a73-4a26-8071-be5a9dcf113a (openstates id (id map))"
+    },
+    {
+      "politician_id": "a571aa51-078a-4fd7-b54a-360249d443ac",
+      "full_name": "Robert D. Farnsworth",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/9cdb9977-9923-4124-ae93-c45e28f1f51c",
+      "openstates_name": "Rob Farnsworth",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "upper",
+          "district": "7",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/9cdb9977-9923-4124-ae93-c45e28f1f51c (openstates id (id map))"
+    },
+    {
+      "politician_id": "2744a53f-1558-41c3-8c3c-c6e71c70b682",
+      "full_name": "John Marty",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/4acf27d9-edd4-4f04-97c7-164390a5664b",
+      "openstates_name": "John Marty",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "upper",
+          "district": "40",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "upper",
+          "district": "66",
+          "service_start": null,
+          "start_precision": "unknown",
+          "service_end": "2023-01-03",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/4acf27d9-edd4-4f04-97c7-164390a5664b (openstates id (id map))"
+    },
+    {
+      "politician_id": "302feb80-0c30-4b42-b107-dae60b15fb4f",
+      "full_name": "Karin Housley",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/dde8cf7d-52c2-48e5-bf65-f0fe2477713c",
+      "openstates_name": "Karin Housley",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "upper",
+          "district": "33",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "upper",
+          "district": "39",
+          "service_start": null,
+          "start_precision": "unknown",
+          "service_end": "2023-01-02",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/dde8cf7d-52c2-48e5-bf65-f0fe2477713c (openstates id (id map))"
+    },
+    {
+      "politician_id": "34b532b9-de36-4647-82f1-6bc17ed0d627",
+      "full_name": "Ginny Klevorn",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/2cb0f6d7-006d-4f7a-a1a3-218eff6016aa",
+      "openstates_name": "Ginny Klevorn",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "42B",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "lower",
+          "district": "44A",
+          "service_start": "2019-01-08",
+          "start_precision": "day",
+          "service_end": "2023-01-03",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/2cb0f6d7-006d-4f7a-a1a3-218eff6016aa (openstates id (id map))"
+    },
+    {
+      "politician_id": "c5aac466-971e-4b44-ac6e-91c4cbfa39d7",
+      "full_name": "Tou Xiong",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/5d9e1da5-ecf9-45d9-b104-7d1238032aff",
+      "openstates_name": "Tou Xiong",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "upper",
+          "district": "44",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "lower",
+          "district": "53A",
+          "service_start": "2019-01-08",
+          "start_precision": "day",
+          "service_end": "2023-01-03",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/5d9e1da5-ecf9-45d9-b104-7d1238032aff (openstates id (id map))"
+    },
+    {
+      "politician_id": "e6082f4d-56fd-4fc7-b29a-2da8ad703979",
+      "full_name": "Michael Howard",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/8910b3db-698e-4019-b976-0ee19ecb8ca0",
+      "openstates_name": "Mike Howard",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "51A",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "lower",
+          "district": "50A",
+          "service_start": "2019-01-08",
+          "start_precision": "day",
+          "service_end": "2023-01-03",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/8910b3db-698e-4019-b976-0ee19ecb8ca0 (openstates id (id map))"
+    },
+    {
+      "politician_id": "e0a3294a-692e-434d-b54b-c44b957b669d",
+      "full_name": "Jimmy Gordon",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/a2fed609-2172-4740-b9f3-f00a6da4716d",
+      "openstates_name": "Jimmy Gordon",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "lower",
+          "district": "28A",
+          "service_start": "2025-01-14",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/a2fed609-2172-4740-b9f3-f00a6da4716d (openstates id (id map))"
+    },
+    {
+      "politician_id": "5e86fb53-a6eb-4b35-82de-79706a66dc1a",
+      "full_name": "Matt D. Klein",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/a4b21c2d-d3fe-41dc-9614-0ff80878850c",
+      "openstates_name": "Matt Klein",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "upper",
+          "district": "53",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "upper",
+          "district": "52",
+          "service_start": null,
+          "start_precision": "unknown",
+          "service_end": "2023-01-03",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/a4b21c2d-d3fe-41dc-9614-0ff80878850c (openstates id (id map))"
+    },
+    {
+      "politician_id": "99080178-3c14-40f0-be57-c922f870bef9",
+      "full_name": "Andrew Mathews",
+      "kinds": [
+        "seated"
+      ],
+      "openstates_id": "ocd-person/aabdca28-85ec-41e4-be90-726acaaa0cff",
+      "openstates_name": "Andrew Mathews",
+      "match": "openstates id (id map)",
+      "flags": [],
+      "spans": [
+        {
+          "chamber": "upper",
+          "district": "27",
+          "service_start": "2023-01-03",
+          "start_precision": "day",
+          "service_end": null,
+          "end_precision": null
+        },
+        {
+          "chamber": "upper",
+          "district": "15",
+          "service_start": null,
+          "start_precision": "unknown",
+          "service_end": "2023-01-03",
+          "end_precision": "day"
+        }
+      ],
+      "source": "OpenStates people @dc7154ac ocd-person/aabdca28-85ec-41e4-be90-726acaaa0cff (openstates id (id map))"
+    }
+  ]
+}
