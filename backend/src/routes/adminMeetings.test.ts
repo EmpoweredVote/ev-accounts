@@ -40,11 +40,15 @@ vi.mock('../lib/adminService.js', () => ({ logAdminAction: mockLogAdminAction })
 // Mutable middleware impls so a test can simulate 401/403.
 let authImpl = (req: any, _res: any, next: any) => { req.userId = 'admin-1'; next(); };
 let adminImpl = (_req: any, _res: any, next: any) => next();
+let reviewerImpl = (_req: any, _res: any, next: any) => next();
 vi.mock('../middleware/auth.js', () => ({
   requireAuth: (req: any, res: any, next: any) => authImpl(req, res, next),
 }));
 vi.mock('../middleware/requireAdmin.js', () => ({
   requireAdmin: (req: any, res: any, next: any) => adminImpl(req, res, next),
+}));
+vi.mock('../middleware/requireMeetingReviewer.js', () => ({
+  requireMeetingReviewer: (req: any, res: any, next: any) => reviewerImpl(req, res, next),
 }));
 
 import adminMeetingsRouter from './adminMeetings.js';
@@ -57,6 +61,7 @@ beforeEach(() => {
   vi.clearAllMocks();
   authImpl = (req: any, _res: any, next: any) => { req.userId = 'admin-1'; next(); };
   adminImpl = (_req: any, _res: any, next: any) => next();
+  reviewerImpl = (_req: any, _res: any, next: any) => next();
 });
 
 describe('GET /api/admin/meetings', () => {
@@ -89,8 +94,9 @@ describe('GET /api/admin/meetings', () => {
     expect(mockGetMeetings).not.toHaveBeenCalled();
   });
 
-  it('returns 403 when authenticated but not an admin', async () => {
-    adminImpl = (_req: any, res: any) => res.status(403).json({ error: 'Admin access required' });
+  it('returns 403 when authenticated but neither admin nor meeting reviewer', async () => {
+    reviewerImpl = (_req: any, res: any) =>
+      res.status(403).json({ error: 'Meeting reviewer access required' });
     const res = await request(app).get('/api/admin/meetings');
     expect(res.status).toBe(403);
     expect(mockGetMeetings).not.toHaveBeenCalled();
@@ -171,6 +177,39 @@ describe('PATCH /api/admin/meetings/:id', () => {
       .patch(`/api/admin/meetings/${MEETING_ID}`)
       .send({ status: 'published' });
     expect(res.status).toBe(404);
+    expect(mockUpdateMeeting).not.toHaveBeenCalled();
+  });
+});
+
+describe('Meeting Reviewer (not an admin)', () => {
+  beforeEach(() => {
+    adminImpl = (_req: any, res: any) => res.status(403).json({ error: 'Admin access required' });
+    reviewerImpl = (_req: any, _res: any, next: any) => next();
+  });
+
+  it('can list the review queue', async () => {
+    mockGetMeetings.mockResolvedValueOnce([]);
+    mockGetSpeakerCountsByMeeting.mockResolvedValueOnce({});
+    const res = await request(app).get('/api/admin/meetings?status=draft');
+    expect(res.status).toBe(200);
+  });
+
+  it('can read a meeting, its transcript, summary and votes', async () => {
+    mockGetMeetingById.mockResolvedValueOnce({ id: MEETING_ID, status: 'draft' });
+    mockGetTranscriptByMeetingId.mockResolvedValueOnce({ segments: [], page: 1 });
+    mockGetSummaryByMeetingId.mockResolvedValueOnce({ summary: 'x' });
+    mockGetVotesByMeetingId.mockResolvedValueOnce([]);
+    for (const path of ['', '/transcript', '/summary', '/votes']) {
+      const res = await request(app).get(`/api/admin/meetings/${MEETING_ID}${path}`);
+      expect(res.status, path).toBe(200);
+    }
+  });
+
+  it('cannot change meeting status (PATCH stays admin-only)', async () => {
+    const res = await request(app)
+      .patch(`/api/admin/meetings/${MEETING_ID}`)
+      .send({ status: 'published' });
+    expect(res.status).toBe(403);
     expect(mockUpdateMeeting).not.toHaveBeenCalled();
   });
 });

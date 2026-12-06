@@ -236,6 +236,9 @@ export const DISTRICT_JOINS = `
  *
  * KEEP IN STEP WITH MTFCC_DISTRICT_TYPE_GUARD in src/lib/geoIdGuard.ts.
  */
+// 🔴 The X-layer arms below are copied by connect.local_districts_at_point (CA_0530, CA_0532), the signed-in
+// member page's location lookup. Change an X arm here and the member page stops showing what address search shows:
+// change that function in the same PR (CA_0532's gate 2 is the parity check to copy).
 export const GEOFENCE_DISTRICT_JOIN = `
     FROM essentials.geofence_boundaries gb
     JOIN essentials.districts d ON d.geo_id = gb.geo_id

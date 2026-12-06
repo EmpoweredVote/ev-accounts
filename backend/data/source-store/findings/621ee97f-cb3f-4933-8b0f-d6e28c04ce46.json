@@ -28,6 +28,57 @@
       "found": 0,
       "at": "2026-11-15T21:12:01.753Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "mail-ballot ID",
+        "proof of citizenship to register or vote",
+        "no-ID fallback",
+        "election integrity laws",
+        "voter-roll checks"
+      ],
+      "places": [
+        "confirmed in scope: candidate for Utah House District 27 on the 2026 general-election ballot (https://www.sltrib.com/news/politics/2026/10/12/anthony-loubet-faces-liz-oates/)",
+        "On the Record (0 meetings)",
+        "campaign site https://www.lizforutah.com (home page read; nothing on the subject; /issues returns not found)",
+        "BallotReady profile https://www.ballotready.org/people/liz-oates (issue stances cover disability services, environment, healthcare, housing; nothing on the subject)",
+        "Salt Lake Tribune candidate Q&A https://www.sltrib.com/news/politics/2026/10/12/anthony-loubet-faces-liz-oates/ (nothing on the subject; mentions redistricting and citizen initiatives only)",
+        "Ballotpedia: nothing on the subject (not a legislator; no sponsorships or votes)",
+        "web search on name plus voter ID, mail ballot, election integrity, citizenship: nothing on the subject",
+        "not reviewed: https://www.facebook.com/lizforutah",
+        "not reviewed: https://www.instagram.com/lizforutah"
+      ],
+      "found": 0,
+      "at": "2026-11-23T21:47:46.301Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "mail-ballot ID",
+        "proof of citizenship to register or vote",
+        "election integrity",
+        "non-citizen voting"
+      ],
+      "places": [
+        "On the Record (0 appearances, no meetings)",
+        "https://www.lizforutah.com/ (campaign site, read: a one-page site with a bio, sign-up form and donate link; nothing on the subject)",
+        "https://www.ballotready.org/people/liz-oates (candidate profile read: issues are disability services, healthcare, housing, environment; nothing on the subject)",
+        "https://ivoterguide.com/candidate/95019/race/33759/election/1486 (voter guide read: she left the voter ID question unanswered)",
+        "https://www.sltrib.com/news/politics/2026/10/12/anthony-loubet-faces-liz-oates/ (news Q&A read: confirms she is on the 2026 ballot for House District 27; nothing on the subject)",
+        "not reviewed: https://ballotpedia.org/Liz_Oates (fetch returned empty page)",
+        "legislature record: she is a challenger, not a sitting member, so no votes or sponsorships",
+        "one news search on her name plus voter ID, proof of citizenship, election integrity: nothing naming her",
+        "not reviewed: https://www.facebook.com/lizforutah (social page, not fetchable)"
+      ],
+      "found": 0,
+      "at": "2026-11-24T16:21:23.777Z",
+      "by": "source-collector"
     }
   ]
 }

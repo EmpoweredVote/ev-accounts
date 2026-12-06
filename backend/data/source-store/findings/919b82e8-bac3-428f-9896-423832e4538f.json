@@ -26,6 +26,29 @@
       "found": 0,
       "at": "2026-11-15T21:12:54.205Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "mail-ballot ID",
+        "proof of citizenship to register or vote",
+        "non-citizen voting",
+        "election integrity"
+      ],
+      "places": [
+        "On the Record (0 appearances for this person)",
+        "official State Treasurer page https://treasurer.utah.gov/about/state-treasurer-marlo-oaks (read; nothing on the subject)",
+        "campaign site https://marlooaks.com (fetched; no election or voter text found)",
+        "blocked: https://ballotpedia.org/Marlo_Oaks (403 on direct fetch; search snippet only shows office history, with a term ending 2029, so no 2026 ballot needed)",
+        "web search: name plus voter ID / election integrity / citizenship (nothing on the subject)",
+        "web search: name plus op-ed, newsletter, questionnaire, non-citizen voting (nothing on the subject)",
+        "legislature bill pages: not applicable, the office is statewide executive, not a legislator, with no bill sponsorships"
+      ],
+      "found": 0,
+      "at": "2026-11-24T16:18:38.355Z",
+      "by": "source-collector"
     }
   ]
 }

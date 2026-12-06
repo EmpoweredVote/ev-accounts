@@ -42,12 +42,39 @@ import type { CountyBox } from './locate.js';
  * would throw away the civic photographs this lane exists to find.
  */
 const AERIAL_SURVEY_TILE = /^File:M \d{6,8} /i;
-const ORBITAL_PHOTOGRAPH = /^File:ISS\d+-E-\d+/i;
+/**
+ * NASA astronaut photography of Earth, matched by its MISSION-FRAME numbering.
+ *
+ * 🔴🔴 ISS IS NOT THE ONLY PROGRAMME, AND THIS PATTERN USED TO KNOW ONLY ABOUT ISS. The reasoning
+ * above is right and the example above is real, but the pattern was written to that ONE example.
+ * Shuttle (`STS122-E-9476 - View of Earth.jpg`) and Skylab (`SL2-13-220 - View of Earth.jpg`)
+ * frames are the same photograph, from the same place, with the same NASA title and the same
+ * nadir geotag — and they sailed straight through.
+ *
+ * Measured on Nebraska, 2026-12-05: 12 frames sitting in 11 counties' shortlists, FIVE of them at
+ * option 0, and the ONLY option in Arthur and Logan. Those two counties were one click away from
+ * a banner showing the Great Plains from orbit. In Nuckolls it outranked the photograph the
+ * operator had already chosen.
+ *
+ * ⚠ EVERY BRANCH REQUIRES DIGITS after the programme letters, so `ISS Museum exhibit,
+ * Indianapolis.jpg` is still a place photograph. There is a test, and it is the point of the test.
+ */
+const ORBITAL_PHOTOGRAPH = /^File:(?:ISS|STS|SL|AS)\d+-(?:E-)?\d+(?:-\d+)?/i;
+/**
+ * NASA's own title for these frames, as a second net.
+ *
+ * The list above names the programmes we have MET. This catches the next one — Artemis, or a
+ * mission nobody here has thought of — on the day it first appears, without waiting for another
+ * county to be reviewed with the Earth as its banner. Still an exclusion by publisher: this is
+ * NASA's caption convention, not a guess at subject matter.
+ */
+const VIEW_OF_EARTH = / - View of Earth\.\w+$/i;
 /** Not photographs: vector art, documents, and the multi-hundred-megabyte survey rasters. */
 const NOT_A_PHOTOGRAPH = /\.(svg|pdf|tif|tiff|xcf|djvu)$/i;
 
 export function isPlacePhotograph(title: string): boolean {
-  return !AERIAL_SURVEY_TILE.test(title) && !ORBITAL_PHOTOGRAPH.test(title) && !NOT_A_PHOTOGRAPH.test(title);
+  return !AERIAL_SURVEY_TILE.test(title) && !ORBITAL_PHOTOGRAPH.test(title)
+    && !VIEW_OF_EARTH.test(title) && !NOT_A_PHOTOGRAPH.test(title);
 }
 
 /**

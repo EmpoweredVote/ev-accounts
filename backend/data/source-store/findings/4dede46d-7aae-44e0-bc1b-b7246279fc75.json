@@ -270,6 +270,100 @@
           "sha256": "bfa22c6da1b64f4da5e61fbe84d7eaa5df9caa24c39f98535162f56a6285db91"
         }
       }
+    },
+    {
+      "id": "ff6cd860a881f4498ef9d3abce7a99933ab1d4fbdae2d3ef728ab34ddf92c16b",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2026/bills/static/HB0209.html",
+      "date": "2026-03-05",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-209-2026",
+      "act": "nay",
+      "motion": "House House/ concurs with Senate amendment",
+      "gate_by_topic": {
+        "voting-rights": "none"
+      },
+      "note": "UT House, House House/ concurs with Senate amendment, 2026-03-05: nay (tally 51–16); census gate: none.",
+      "subjects": [
+        "document proving U.S. citizenship needed to vote a full ballot",
+        "federal-only ballot for voters without citizenship proof",
+        "provisional ballot cured by citizenship proof before canvass",
+        "list of accepted citizenship documents"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Utah) (voting-rights Stage 5, Utah); operative text read by a Sonnet fill agent from the official Utah text (Enrolled; official copy, https://le.utah.gov/Session/2026/bills/enrolled/HB0209.pdf (Open States text id 90116550))",
+        "fetched_at": "2026-11-23T21:02:13.284147Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/UT-HB-209-2026.enrolled.pdf",
+          "sha256": "82b43e99b504cb6ba0c80ba56a1087925a3a183c65652cf41701652170592603"
+        }
+      }
+    },
+    {
+      "id": "df7296a8e9580826f93f0f28f3cf5e2f3e4cf80d27742588fecccbf6614053ec",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2026/bills/static/HB0479.html",
+      "date": "2026-03-02",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-479-2026",
+      "act": "nay",
+      "motion": "House House/ passed 3rd reading",
+      "gate_by_topic": {
+        "voting-rights": "none"
+      },
+      "note": "UT House, House House/ passed 3rd reading, 2026-03-02: nay (tally 42–30); census gate: none.",
+      "subjects": [
+        "valid voter identification list narrowed (utility bill, bank statement removed)",
+        "ID shown to return a mail ballot at a drop box",
+        "provisional ballot and ID cure deadline of noon before canvass"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Utah) (voting-rights Stage 5, Utah); operative text read by a Sonnet fill agent from the official Utah text (Comm Sub; official copy, https://le.utah.gov/Session/2026/bills/introduced/HB0479S03.pdf (Open States text id 90115695))",
+        "fetched_at": "2026-11-23T21:02:13.284147Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/UT-HB-479-2026.comm-sub.pdf",
+          "sha256": "4dff6c330541910800b743485deabbb0ba2e6044545f480271fd599739f5ca29"
+        }
+      }
+    },
+    {
+      "id": "9d60155915e45694c003210feea4f6ce6aaae4862ee25f9abadeb386de237bab",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2026/bills/static/SB0194.html",
+      "date": "2026-03-06",
+      "date_precision": "day",
+      "instrument_id": "UT-SB-194-2026",
+      "act": "nay",
+      "motion": "House House/ passed 3rd reading",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "UT House, House House/ passed 3rd reading, 2026-03-06: nay (tally 63–7); census gate: multi-subject.",
+      "subjects": [
+        "utility and bank statements struck from the two-document ID list",
+        "last four digits of an ID number on the mail-ballot envelope, plus signature check",
+        "copy of ID in the return envelope for voters not yet identified"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Utah) (voting-rights Stage 5, Utah); operative text read by a Sonnet fill agent from the official Utah text (Enrolled; official copy, https://le.utah.gov/Session/2026/bills/enrolled/SB0194.pdf (Open States text id 90116285))",
+        "fetched_at": "2026-11-23T21:02:13.284147Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/UT-SB-194-2026.enrolled.pdf",
+          "sha256": "315e29e1198c6e579e9a45c2a40fb5128b3bd8457dec9e2cb79432b9c6a1e156"
+        }
+      }
     }
   ],
   "searches": [
@@ -295,6 +389,31 @@
       ],
       "found": 0,
       "at": "2026-11-15T21:11:25.620Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "mail-ballot ID",
+        "proof of citizenship to register or vote",
+        "non-citizen voting",
+        "election integrity laws"
+      ],
+      "places": [
+        "On the Record (0 appearances)",
+        "https://vote.utah.gov/2026-candidate-filings/ (confirms John Arthur filed for State House District 41; general election Nov 3, 2026)",
+        "https://www.sltrib.com/news/politics/2026/10/12/john-arthur-faces-darren-croft/ (candidate Q&A: no voter ID, mail-ballot or citizenship answer; covers other topics)",
+        "https://www.utahhousedemocrats.utleg.gov/john-arthur (caucus member page, a site-builder page; read, nothing on the subject)",
+        "blocked: https://ballotpedia.org/John_Arthur_(Utah)",
+        "not reviewed: https://house.utleg.gov/john-arthur/ (404)",
+        "web searches on name plus voter ID, mail ballot, HB 209, HB 479: nothing quoting him on the subject",
+        "no personal campaign site found; not reviewed",
+        "le.utah.gov floor debate is audio only; not transcribed"
+      ],
+      "found": 0,
+      "at": "2026-11-23T21:52:36.235Z",
       "by": "source-collector"
     }
   ]

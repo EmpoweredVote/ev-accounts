@@ -349,3 +349,363 @@ the image-row UPDATE), V2 count (add a second image row instead of moving the on
 Screenshot: `live-voss-recrop-2026-12-04.png`.
 ⚠ The Warsaw address page does not show him — he holds District 1 and 102 S Buffalo St is not in it.
 Three Warsaw councillors still show initials there (Dobbins, Frush, Wilhite): batch 1 bound 4 of 7.
+
+---
+
+# Batch 3 scope, measured live on 2026-12-05
+
+🔴 **`measure-gap.mjs` (new) replaces the hand-made gap file.** The roster every harvest tool scores a
+page against was `local-live-gap-2026-12-04.json`, produced by an ad-hoc query that was never
+committed — so it could not be re-run or checked. It is stale by construction (it still listed all 48
+people batches 1 and 2 had already given faces), it holds the LOCAL tier only, and its `place` is
+blank for all 47 township officers, so a township cannot be harvested by name at all.
+
+```
+node data/in-headshots-2026/measure-gap.mjs        # from backend/
+```
+
+**Indiana, rendering no face, 2026-12-05: 1,611.**
+
+| tier | people |
+| --- | --- |
+| COUNTY | 1,335 |
+| LOCAL | 228 |
+| JUDICIAL | 27 |
+| LOCAL_EXEC | 8 |
+| SCHOOL | 8 |
+| STATE_LOWER | 3 |
+| STATE_EXEC | 2 |
+
+## The LOCAL seam, by place
+
+| 11 each | Terre Haute · Kokomo · Michigan City · Lawrence · Jeffersonville · New Albany · Greenwood · Mishawaka |
+| --- | --- |
+| 10 each | Muncie · Evansville |
+| 9 each | Goshen · Jasper · Beech Grove · Greensburg · New Haven · Westfield |
+| 8 | Bluffton |
+| **5** | **Warsaw** |
+| 3 each | Elkhart · and nine Monroe/Morgan County townships |
+| 2 each | Carmel · Hammond · Lafayette · South Bend · Gary · Ellettsville · four more townships |
+
+⚠ **Kokomo, Lawrence, Goshen and New Albany are on this list and publish no portraits.** They were
+probed in batch 2 and the finding stands: Kokomo names 10 of its 11 and all sixteen of its images are
+chrome; Lawrence names 11 of 11 and carries one group photograph. 🔴 **Do not re-probe them on a name
+count.** The count is what made them look harvestable the first time.
+
+## 🔴 Warsaw is NOT finished — five, not three
+
+Batch 1 took 4 of Warsaw's 9 from `warsaw.in.gov/Directory.aspx` on binding mode 1. Five are still
+faceless, and the three visible on an address page were only the three whose seats that address
+happens to hold:
+
+| | |
+| --- | --- |
+| Cindy A. Dobbins | Council Member, At Large |
+| Jack Wilhite | Council Member, At Large |
+| Michael Klondaris | Council Member, District 3 |
+| William G. Frush | Council Member, District 4 |
+| Diane L. Quance | Council Member, District 5 |
+
+▶ Re-read the Warsaw directory before assuming they have no portrait: mode 1 binds on
+`alt="Profile picture of <name>"`, so a councillor whose entry carries no photograph produces no
+candidate at all, and that is indistinguishable in the harvest output from a page we failed to read.
+
+---
+
+## The rendered-DOM step, added 2026-12-04
+
+### What it is
+
+`render.mjs` fetches a roster page **as a browser sees it** and returns the same shape
+`probe.mjs`'s `fetchPage` returns, so `images()`, the three binding rules and every gate in
+`harvest-cities.mjs` work on it unchanged.
+
+No npm dependency. It drives Chrome (or Edge) over the DevTools protocol with Node's built-in
+`WebSocket`, in its own throwaway profile. 🔴 Playwright's browsers on this machine belong to an
+MCP server shared with other sessions; launching into that profile would be running code out of a
+workspace this session does not own.
+
+| tool | what it does now |
+| --- | --- |
+| `find-roster.mjs` | escalates to the browser when the static page names **0 of ours**, prints BOTH rows |
+| `test-candidates.mjs` | same escalation; each row carries `via: 'static' \| 'rendered'`. `--no-render` turns it off |
+| `harvest-cities.mjs` | **opt-in per URL**: write `render:https://…` in `city-rosters.json`. Never automatic |
+
+### 🔴 The failure this step is most likely to have is silent
+
+If the renderer returns the pre-render shell — because it gave up before the page's own JavaScript
+ran — the answer is "no roster here", the same answer the static fetch already gave, and nothing
+errors. So every render is measured against the static fetch of the **same URL** and the delta is
+carried in `page.render`:
+
+- `changed: false` is **not** "this city has no roster". It is "rendering is not the answer here".
+- `settled: false` is **not a result at all** — the DOM was still changing when the cap hit. Raise
+  `--wait` and run it again.
+- ⚠ `changed: true` is **necessary, not sufficient**. Every page on `evansvillegov.org` renders
+  `+5 images and ~5,000 characters` — all of it a Google Translate language list. The verdict stays
+  named-person membership.
+
+### The two defects the controls found before any city was probed
+
+1. **A two-tick stability test settles on the shell**, because an empty page is perfectly stable.
+   The `late` fixture appends its roster 1.2 s after `load`; the first rule returned at 615 ms and
+   reported no roster. Replaced with a quiet window (2 s with no change) and a floor (2.5 s).
+   ⚠ Any window is a bet. A page that fills after the window is still a false negative — which is
+   why `changed:false` is reported and never concluded.
+2. **Raw bytes cannot answer "did rendering add anything".** The parser rewrites the markup it was
+   given — quoting bare attributes, inserting `<html>`/`<head>`/`<body>` — so the `plain` fixture's
+   613 served bytes became 1,100 rendered bytes with identical content, and the byte test called
+   that a change. Now compared on **visible text and image count**.
+
+### Controls
+
+- `node render.mjs --controls` — **8 of 8**, offline, on a local fixture server. Three fixtures,
+  each isolating one property, each watched failing first with the knob that catches it turned off:
+  `shell` (roster exists only after JS), `late` (roster appended 1.2 s after `load`), `plain`
+  (roster already in the HTML — `changed` must be **false**; this is the arm that makes
+  "RENDERING ADDED NOTHING" believable when a real city prints it).
+- `node control-render-equivalence.mjs` — **6 of 6**, needs the network. Runs the **real**
+  `harvest-cities.mjs` twice over Westfield, once static and once with `render:`, and diffs the
+  person→image pairs. A browser normalises markup, runs lazy-loaders and swaps `data-src` into
+  `src`; any of those would quietly change WHICH face is bound to WHICH person, and a count of
+  bindings cannot see it. Gate 0 refuses a subject that binds nothing statically — two empty sets
+  are identical and prove nothing.
+
+### 🔴 What the rendered step did NOT do: it rescued none of the four cities
+
+Evansville, Westfield, New Haven and Jeffersonville were recorded as "JS-driven, the static
+pipeline cannot see them". **That was wrong, and the browser is what proved it wrong.** Every one
+of them was a **wrong URL**, not a client-rendered page:
+
+| city | what was actually the matter | the real page | result |
+| --- | --- | --- | --- |
+| Westfield | the documented path 404s **with an 82 KB body** | `westfieldin.gov/Directory.aspx?DID=7` | **7 `alt="Profile picture of <name>"`, 6 of our 9 — mode 1** |
+| New Haven | CivicPlus numbered path never found | `newhaven.in.gov/Directory.aspx?did=22` | **names 9 of 9, 8 in alt — mode 1** |
+| Evansville | probed `structureid=15` and the staff directory; the roster is a *topic* under 16 | `evansvillegov.org/city/topic/index.php?topicid=749&structureid=16` | names 8 of 10, **all 7 images are chrome** |
+| Jeffersonville | the fetch failed once and was recorded as blocked | `cityofjeff.net/city-council/` | names 10 of 11, 5 images, **one group photograph, no portraits** |
+
+⚠ **A 404 with a full-sized body is the shape that cost the most time here** — Terre Haute (115 KB)
+and Westfield (82 KB) both answer 404 with a complete-looking page. Neither a status check nor a
+byte count separates it from a roster; only named-person membership does.
+
+The renderer is still worth having: it is what let each of those four be *ruled out* as a rendering
+problem in one run instead of being argued about, and the next CivicPlus-free city that really does
+build its roster client-side will need it. But it added **no new portraits** on 2026-12-04.
+
+## The fourth binding rule, added 2026-12-04
+
+**What it binds.** A page about an **OFFICE**, not about a person. Lafayette publishes its mayor's
+portrait at `/3797/About-the-Mayors-Office` and labels it `alt="Mayor - portrait - 073026 resize
+small"`. Mode 1 refuses that — the alt names the seat. Mode 2 refuses it — that mode needs the page
+slug to carry the whole name, and this slug names the seat too. So the city published Tony
+Roswarski's face and we could not take it.
+
+**Why this mode is different in kind from the other three.** Modes 1–3 bind when two things the
+*city* published agree. Mode 4 binds when one thing the city published (this page is about the
+Mayor) agrees with one thing *we* hold (our records seat this person as Mayor). If our occupancy
+row is stale, the rule binds a face to the wrong person and nothing on the page contradicts it.
+`office_current_holder` is mostly candidates and LEFT JOINs from `offices`, so that is not a
+hypothetical. The mode therefore carries three gates, all of which must pass:
+
+| gate | what it refuses |
+| --- | --- |
+| our records put **exactly one** faceless person in that titled seat | Michigan City has three `Council Member, At Large` — there is no way to pick, so nobody is picked |
+| the page's **own text names that person** | a mayor's-office page that never writes "Roswarski" is a page about somebody else, or our row is stale. This is the only carrier that is not our own data |
+| **exactly one image** on the page appears on no other page of this city | site chrome and logos repeat; a portrait does not. With fewer than two pages read for a city, nothing can be shown to be chrome and the mode refuses — fail closed |
+
+Every mode-4 binding carries `verify: 'face'`. The alt still names a seat; the sole claim that these
+pixels show this man is the page they sit on.
+
+**The control, and the defect it found in itself.** `fixture-office-seat.mjs` serves four office
+pages over real HTTP on 127.0.0.1 and runs the unchanged harvest against them — one arm per gate,
+plus a clean arm. 10 of 10 checks pass. Each gate was then tampered, one at a time, and watched
+failing:
+
+- seat uniqueness `!== 1` → `< 1`: ARM 2 went red, CONTROL 8 counted 2 bound.
+- the page-names-the-person test disabled: ARM 3 went red.
+- the chrome filter `onPages.get(src) === 1` → always true: **nothing went red.**
+
+🔴 That third result is the finding. ARM 4's page had been written with the usual two chrome images,
+so `own.length !== 1` refused it whatever the chrome filter did — the arm was green for the wrong
+reason and tested nothing. Rewritten to carry **one image and no other**, the same tamper turns ARM 1
+and ARM 4 red together. A control can fail correctly, for the wrong property; this one was passing
+correctly, for the wrong property, which is harder to see.
+
+**Michigan City did not need this rule, and the earlier note saying it did was wrong.** Re-probed
+2026-12-04: the ward pages that carry a portrait label it with the councillor's own name —
+`alt="Tracie Tillman"`, `alt="Gregory Coulter"` — so mode 1 binds them and always could have. The
+at-large page carries three named portraits, and the mayor and clerk pages one each. What was
+missing was the URLs, not a rule. Four of the six wards publish no portrait at all, which is the
+page's answer. Two cautions worth carrying forward: the council pages answer on `emichigancity.com`
+while the mayor and clerk answer on `michigancityin.gov`, and `/government/mayors-office/` on the
+first host is **a 404 with a 338 KB body**.
+
+**Mode 4's customer list is one person.** It was built for two cities and one of them turned out not
+to need it. That is worth stating plainly: the rule earns its place on Roswarski alone, and the cost
+of it is a binding whose second carrier is our own database.
+
+
+## Batch 3 review, 2026-12-05 — six declined, one re-framed
+
+The operator read the batch-3 contact sheet and named seven portraits that miss the quality bar:
+John Schroeder and Nancy Eckerle (Jasper), Bryant Dabney (Michigan City), and Amelia Gascoigne,
+Craig Dellinger, Steve McMichael and Matt Newbauer (New Haven). The instruction was to find a
+better source or leave the person blank. **Six are now blank and one is re-framed.**
+
+### The one that was never a source problem
+
+Bryant Dabney's upload is **1700x2560** and there is nothing wrong with it. His crop began at
+y=364, which is 14.2% of the source height, while his hair-top is at 7.8% — the window started
+**6.4% of the source below his hairline**, so it cut his forehead. `ax` was 0.5 while his face
+centres on 0.41, so he was off-centre as well. Re-measured on a 760px render under a 2% ruler
+(hair-top 0.078, chin 0.360, centre x 0.410) and recomputed, never judged:
+
+    ch   = (chin - hairtop) / 0.45 * H = 1604      zoom = min(H, W/0.8) / ch = 1.325
+    top  = hairtop * H - 0.10 * ch     = 39        ay   = (top + ch/2) / H   = 0.3286
+
+The new crop puts his hair-top on the 10% line and his chin on the 55% line, checked against a
+crop already live from `CC_0595`. 🔴 **Read a "bad crop" report as a question about the source
+first.** Five of the seven complaints were about resolution and one was about geometry, and they
+need opposite work.
+
+### Jasper: a bigger file that is not a better file
+
+`jasperindiana.gov` serves **three** renditions of one upload: `_t` 40x50, `_o` 120x150 and
+**`_m` 256x320**. So `_o` is not the original despite the suffix, and `_m` is 4.5x its pixels.
+That looked like the answer.
+
+🔴 **It was not, and the measurement said it was.** Mean |Laplacian| on `_m` scored **12.87**
+against **3.80** for the same file enlarged by us and **15.38** for a real capture taken down to
+the same size — a clear "this is real detail". It is not. `_m` is the 120x150 file enlarged by the
+CMS **with sharpening**, and sharpening is exactly what that measure rewards; the negative control
+was a plain bilinear upscale, which is the soft kind, so the control could not see the failure it
+was built for. Rendered at 400px the two sit side by side and `_m` is visibly worse: grain across
+the background and skin, JPEG blocking in the suit, haloes on every strong edge, and not one extra
+hair or eyelash.
+
+**A sharpness metric cannot tell detail from sharpening. Look at the two pictures.** The same trap
+as the chrome-filter arm above, in a different coat: a number that moves for the wrong reason.
+
+Phil Mundy (not flagged) sits on the identical 120x150 upload and would get the identical answer.
+
+### New Haven: swept, and the city really has nothing larger
+
+Not just the directory page — **all 305 pages in `newhaven.in.gov`'s own sitemap, 551 distinct
+images**, every `<img>` collected with its alt text and every portrait-named one measured. The
+largest file of any of the four is 130x150. Two things the sweep found that a single page could
+not:
+
+- 🔴 The **Mayor's Office page `/577`** carries a *different* file of Steve McMichael,
+  `documentID=1620`, not the directory's `383`. It is **also 130x140**. A second file is not a
+  second size, and without the sweep the obvious next guess ("the directory serves a thumbnail")
+  would have been wrong in a way that looks right.
+- The **2025 Annual Report** (`DocumentCenter/View/3055`, 28 pages) carries no portrait of any of
+  the four: its large images are artwork spreads, event photographs and page furniture.
+
+Angie Hamrick's 1254x1254 is the single exception in that city and is already in use.
+Jeff Turner, Terry Werling and Mike Mowery (not flagged) sit on the same 130x140/130x150 files.
+
+### What this leaves
+
+| | |
+| --- | --- |
+| Accepted and cropped | **46** across 9 cities |
+| Declined — city publishes nothing larger | **6** (2 Jasper, 4 New Haven) |
+| Re-framed from its own original | **1** (Dabney) |
+| No portrait published at all | 32 |
+
+🔴 **A declined person is written into `decisions.json` as `{ok:false, why}` and shown on the
+contact sheet under "Declined", never deleted.** They have a candidate, so the "found nothing" list
+does not hold them, and they have no crop, so no city grid holds them — without a section of their
+own, six people would simply stop appearing and the sheet would read as if their cities had never
+published a face. The opposite is true: the city published one and we refused it. Each `why`
+records **what was searched**, so the next run of this pipeline does not spend the hunt again.
+
+
+## Batch 3 — `CC_0598`, applied to production 2026-12-05
+
+**35 portraits across seven cities: Bluffton 6, Greensburg 6, Lafayette 2, Michigan City 6,
+Mishawaka 4, New Haven 5, Westfield 6.** Licence `unknown` on all 35, both photo columns written,
+2,354 other Indiana officeholders unchanged.
+
+The operator approved 46 on quality. **Eleven of those 46 never reached production, and the reason
+is the finding of this batch.**
+
+### 🔴🔴 "All rights reserved" is not an answer. A clause about images of people is.
+
+Reading each city's copyright page to record the licence — the step that makes `unknown` a read
+result rather than a default — turned up something no earlier batch had hit. **Greenwood and Jasper
+publish a Terms of Use §7.2, "Use Of Images":**
+
+> "Images of people or places displayed on the Site are either the property of, or used with
+> permission by, &lt;host&gt;. The use of these images by you, or anyone else authorized by you, is
+> **prohibited** unless specifically permitted by these Terms of Use."
+
+I put it to the operator with a recommendation to write all 46 anyway, reasoning that we record
+`unknown` either way and that "all rights reserved" reserves the same rights. **That reasoning was
+wrong and the operator rejected it in one line:** *"If Greenwood and Jasper don't allow reuse of
+images, why would we use them?"*
+
+🔴 **The distinction that matters is not how strong the reservation is, it is whether the publisher
+considered THIS use.** A boilerplate footer is silence about reuse of a councillor's portrait. A
+clause that names images of people and says *prohibited* is an answer to the question we are asking.
+Flattening the two into "everything is copyrighted anyway" is how a licence check becomes a
+formality. Seven of the nine cities in this batch are the first kind and shipped; two are the second
+kind and are out entirely, with 11 people.
+
+🔴 **Declining the database rows is not enough — delete the files.** `politician_photos` is a PUBLIC
+bucket, so uploading already published those eleven portraits at a guessable URL. Hosting a public
+copy IS the use the cities refuse. All eleven objects were deleted and **each delete was verified by
+re-fetching the public URL** (now HTTP 400); a 200 from the storage API is not evidence an object is
+gone. `pipeline3/unupload.mjs` is the counterpart to `upload.mjs` and does this.
+
+**Nothing already live had to be unwound, and that was checked rather than assumed.** No city in
+`CC_0595` or `CC_0596` carries a clause of that kind: Carmel's "Copyright Notices" body is a
+CivicPlus widget shell with no readable policy, Warsaw's and Lafayette's say only "All rights
+reserved", Elkhart and Hammond 404 on all three policy paths, and South Bend's single mention of
+images is a warranty disclaimer. ⚠ A regex for Greenwood's exact heading could not have cleared a
+city that words it differently, so the second pass looked for any sentence joining images to
+prohibition.
+
+🔴 **GREENWOOD (7) AND JASPER (4) ARE CLOSED. DO NOT PROPOSE WRITING TO THEM.** I ended the batch
+report by offering to draft a permission letter to both cities. Operator ruling 2026-12-05: *"No,
+let's not do that. I don't like sending letters, in general."* That is a standing preference about
+outbound contact, not a judgement about these two cities — the cost is not the drafting, it is the
+follow-up and the relationship it opens, and it is the operator's call to initiate, every time.
+
+So these eleven people are finished work, not a backlog. Nothing reopens them short of the operator
+asking. ⚠ Do not let a future licence refusal end with "we could ask" either — record the clause and
+what was searched, and stop there.
+
+### Six more are blank on quality
+
+New Haven's Amelia Gascoigne, Craig Dellinger, Steve McMichael and Matt Newbauer, plus Jasper's
+John Schroeder and Nancy Eckerle — the Jasper two now moot inside the licence refusal. The hunt
+behind each is recorded in `decisions.json` and on the contact sheet, so it is not spent again.
+
+### The header guard earned its place
+
+`gen-city-migration.mjs` emits batch 1's prose and warns to rewrite it. The rewrite is spliced **by
+line index, never by regex replace** (`$'` in a replacement duplicates the rest of the file,
+silently), and then asserted: the old prose gone, the new prose present, one `BEGIN` and one
+`COMMIT`, and **no other batch's city named on a line that does not also carry that batch's slot**.
+That last assertion fired on my own cross-reference to the live cities above, which is exactly what
+it is for — a bare city name in this prose poisons the `LIKE`-on-header recovery query that finds
+which migration wrote a city's rows. Rewritten one city per line with its slot, it passes.
+
+### Verified live, not just in the API
+
+`essentials.empowered.vote/politician/<id>` was loaded in a browser. Tony Roswarski renders
+`<img alt="Tony Roswarski portrait">` serving his own `…-headshot.jpg` at **600×750, complete** —
+the only mode-4 binding in production. Bryant Dabney renders the same, forehead whole, which was the
+point of the re-frame. Screenshot: `evidence/live-dabney-batch3-2026-12-05.png`. One person from each of the
+seven cities was then loaded from storage in the page context: all seven **600×750, loaded**.
+
+### Running total
+
+| | |
+| --- | --- |
+| `CC_0595` batch 1 | 30 across 4 cities |
+| `CC_0596` batch 2 | 18 across 2 cities |
+| `CC_0598` batch 3 | **35 across 7 cities** |
+| **Indiana city portraits live** | **83** |

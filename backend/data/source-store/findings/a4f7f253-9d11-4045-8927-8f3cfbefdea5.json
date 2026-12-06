@@ -25,6 +25,54 @@
       "found": 0,
       "at": "2026-11-15T21:13:57.760Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "mail-ballot ID",
+        "proof of citizenship to register or vote",
+        "election integrity",
+        "non-citizen voting"
+      ],
+      "places": [
+        "identity: a voter-guide profile page shows Matt Hymas holds a Utah State Board of Education seat (District 10) to January 2029, so he is not on the 2026 ballot and holds no office with a role in election law: https://www.ballotready.org/people/matt-hymas",
+        "On the Record (0 appearances)",
+        "blocked: https://ballotpedia.org/Matt_Hymas (returned no readable text)",
+        "nothing on the subject: https://schools.utah.gov/board/utahstateboard/matthymas (no readable text matching the subject)",
+        "nothing on the subject: three web searches on his name plus voter ID, proof of citizenship, mail ballot and election integrity (no result named him)",
+        "nothing on the subject: https://house.utleg.gov/?p=15436 (House election integrity page, does not name him)",
+        "not reviewed: no campaign site found"
+      ],
+      "found": 0,
+      "at": "2026-11-23T21:49:08.801Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "mail-ballot ID",
+        "proof of citizenship to register or vote",
+        "election integrity",
+        "voter-roll checks"
+      ],
+      "places": [
+        "On the Record (0 appearances for this person)",
+        "iVoterGuide profile for the 2024 State Board of Education District 10 race (https://ivoterguide.com/candidate/86724/race/20355/election/1233): shows this person in that race; the photo-ID question is marked did not answer; nothing on the subject",
+        "blocked: https://ballotpedia.org/Matt_Hymas (fetch returned empty page)",
+        "blocked: https://le.utah.gov/house2/detail.jsp?i=HYMAS (404; the legislature's lists show no legislator of this name)",
+        "the House caucus site https://house.utleg.gov/?p=15436: no mention of this person",
+        "web searches on name plus voter ID, mail ballot, citizenship, election integrity: nothing by or quoting this person; search results describe them as a State Board of Education District 10 member (term to January 2029), not a legislator",
+        "not reviewed: campaign site (no address found by search, none guessed)",
+        "not reviewed: https://www.ballotready.org/people/matt-hymas",
+        "not reviewed: https://sltrib.com/news/education/2024/10/16/utah-school-board-district-10"
+      ],
+      "found": 0,
+      "at": "2026-11-24T16:22:40.765Z",
+      "by": "source-collector"
     }
   ]
 }

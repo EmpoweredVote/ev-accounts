@@ -919,6 +919,98 @@
         "fetched_at": "2026-11-15T21:16:32.820Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "504c38bf313c49467dbccc5faf45db168f85f6661092777a36b512744658c49c",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2025/bills/static/HB0445.html",
+      "date": "2025-02-26",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-445-2025",
+      "act": "yea",
+      "motion": "House House/ passed 3rd reading",
+      "gate_by_topic": {
+        "voting-rights": "none"
+      },
+      "note": "UT House, House House/ passed 3rd reading, 2025-02-26: yea (tally 57–14); census gate: none.",
+      "subjects": [
+        "5 p.m. Monday cure deadline for a voter without ID who cast a provisional ballot at the polls"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Utah) (voting-rights Stage 5, Utah); operative text read by a Sonnet fill agent from the official Utah text (Comm Sub; official copy, https://le.utah.gov/Session/2025/bills/introduced/HB0445S02.pdf (Open States text id 90107367))",
+        "fetched_at": "2026-11-23T21:02:13.284147Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/UT-HB-445-2025.comm-sub.pdf",
+          "sha256": "da86fc3ddecb03954103c52c02d5e83f2fcd0a3a391e3fc3b6c07c06a43ca236"
+        }
+      }
+    },
+    {
+      "id": "71da668d7475e06d12503c186607d066be7edf18214f95e1fe102b02d4e6accc",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2026/bills/static/HB0209.html",
+      "date": "2026-03-05",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-209-2026",
+      "act": "yea",
+      "motion": "House House/ concurs with Senate amendment",
+      "gate_by_topic": {
+        "voting-rights": "none"
+      },
+      "note": "UT House, House House/ concurs with Senate amendment, 2026-03-05: yea (tally 51–16); census gate: none.",
+      "subjects": [
+        "document proving U.S. citizenship needed to vote a full ballot",
+        "federal-only ballot for voters without citizenship proof",
+        "provisional ballot cured by citizenship proof before canvass",
+        "list of accepted citizenship documents"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Utah) (voting-rights Stage 5, Utah); operative text read by a Sonnet fill agent from the official Utah text (Enrolled; official copy, https://le.utah.gov/Session/2026/bills/enrolled/HB0209.pdf (Open States text id 90116550))",
+        "fetched_at": "2026-11-23T21:02:13.284147Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/UT-HB-209-2026.enrolled.pdf",
+          "sha256": "82b43e99b504cb6ba0c80ba56a1087925a3a183c65652cf41701652170592603"
+        }
+      }
+    },
+    {
+      "id": "cab089c90fe48ba23459dc6e33a92894d5206766fe59b945d64a23c5b663e0d3",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2026/bills/static/SB0194.html",
+      "date": "2026-03-06",
+      "date_precision": "day",
+      "instrument_id": "UT-SB-194-2026",
+      "act": "yea",
+      "motion": "House House/ passed 3rd reading",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "UT House, House House/ passed 3rd reading, 2026-03-06: yea (tally 63–7); census gate: multi-subject.",
+      "subjects": [
+        "utility and bank statements struck from the two-document ID list",
+        "last four digits of an ID number on the mail-ballot envelope, plus signature check",
+        "copy of ID in the return envelope for voters not yet identified"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Utah) (voting-rights Stage 5, Utah); operative text read by a Sonnet fill agent from the official Utah text (Enrolled; official copy, https://le.utah.gov/Session/2026/bills/enrolled/SB0194.pdf (Open States text id 90116285))",
+        "fetched_at": "2026-11-23T21:02:13.284147Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/UT-SB-194-2026.enrolled.pdf",
+          "sha256": "315e29e1198c6e579e9a45c2a40fb5128b3bd8457dec9e2cb79432b9c6a1e156"
+        }
+      }
     }
   ],
   "searches": [
@@ -947,6 +1039,59 @@
       ],
       "found": 1,
       "at": "2026-11-15T21:16:32.820Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "mail-ballot ID",
+        "proof of citizenship to register or vote",
+        "voter-roll checks",
+        "election integrity laws in general"
+      ],
+      "places": [
+        "in scope: sitting House District 15 member, on the 2026 general-election ballot per the Salt Lake Tribune voter guide https://www.sltrib.com/news/politics/2026/10/12/ariel-defay-faces-anne-berbert/",
+        "On the Record (0 appearances, 0 meetings)",
+        "official House member page https://house.utleg.gov/rep/DEFAYA/ (returned no readable text; nothing on the subject)",
+        "campaign site https://www.arieldefay.com/ (no page returned)",
+        "Salt Lake Tribune voter guide Q&A: read; its questions cover corruption, affordability, water and two constitutional amendments, nothing on voter ID or citizenship",
+        "House caucus election integrity page https://house.utleg.gov/?p=15436 (a chamber-wide summary, not her own words; names no member)",
+        "Ballotpedia https://ballotpedia.org/Ariel_Defay (fetch returned no text; search summary only)",
+        "WeVote profile https://wevoteproject.com/officials/ariel-defay (bio only; nothing on the subject)",
+        "two web searches (name plus voter ID, mail ballot, citizenship, bill numbers): no news story quotes her on the subject",
+        "Vote Smart https://justfacts.votesmart.org/candidate/biography/214281 (not reviewed; listed in search only)",
+        "le.utah.gov floor debate: audio only, not reviewed"
+      ],
+      "found": 0,
+      "at": "2026-11-23T21:50:33.040Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "mail-ballot ID",
+        "proof of citizenship to register or vote",
+        "election integrity",
+        "voter-roll checks"
+      ],
+      "places": [
+        "On the Record (0 appearances, 0 candidates by name)",
+        "https://www.sltrib.com/news/politics/2026/10/12/ariel-defay-faces-anne-berbert/ (read: confirms she is the incumbent on the 2026 District 15 general-election ballot; nothing on the subject, no quotes)",
+        "https://house.utleg.gov/rep/DEFAYA (official member page, fetched; page text was only site scaffolding, nothing on the subject)",
+        "campaign site: address not found in search results or the news story; not guessed",
+        "blocked: https://ballotpedia.org/Ariel_Defay (returned a challenge page, no content)",
+        "blocked: https://justfacts.votesmart.org/candidate/biography/214281 (403)",
+        "https://en.wikipedia.org/wiki/Ariel_Defay (fetched; nothing on the subject)",
+        "two web searches on name plus voter ID, mail ballot, proof of citizenship, H.B. 209, H.B. 300: no quote from her and no sponsorship on the subject found",
+        "not reviewed: news stories on 2026 Utah election bills (yahoo.com copies); snippets did not name her",
+        "not reviewed: https://progressreport.betterutah.org/legislators/rep-ariel-defay"
+      ],
+      "found": 0,
+      "at": "2026-11-24T16:22:01.742Z",
       "by": "source-collector"
     }
   ]

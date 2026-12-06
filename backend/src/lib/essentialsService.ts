@@ -2335,9 +2335,13 @@ export async function getRepresentativesByJurisdiction(
 // ---------------------------------------------------------------------------
 // getLocalOfficialsByUserId
 //
-// Returns politicians for LOCAL and LOCAL_EXEC district types by calling
-// the connect.resolve_user_local_officials RPC, which decrypts the user's
-// stored coordinates and performs a live PostGIS ST_Covers lookup.
+// Returns the politicians for the districts the connect.resolve_user_local_officials RPC finds at
+// the user's stored point (it decrypts the coordinates and runs a live PostGIS ST_Covers lookup):
+// city and ward seats (LOCAL, LOCAL_EXEC) and, since CA_0530 and CA_0532, every district drawn on
+// an X layer that address search shows: county and judicial districts (supervisors, county council
+// districts, appellate districts), school trustee areas and state boards. The RPC decides which (geo_id, district_type) pairs apply; this function asks for
+// exactly those pairs and adds no type filter of its own -- one used to drop every COUNTY and
+// JUDICIAL row.
 //
 // Called from GET /api/essentials/representatives/me (Path 1) to supplement
 // the pre-computed geo_id lookup, which does not cover LOCAL/LOCAL_EXEC
@@ -2345,7 +2349,7 @@ export async function getRepresentativesByJurisdiction(
 // ---------------------------------------------------------------------------
 
 export async function getLocalOfficialsByUserId(userId: string): Promise<PoliticianFlatRecord[]> {
-  // Step 1: resolve LOCAL/LOCAL_EXEC geo_ids for this user via PostGIS RPC
+  // Step 1: resolve the (geo_id, district_type) pairs at this user's point via the PostGIS RPC
   const rpcResult = await pool.query<{ geo_id: string; district_type: string }>(
     `SELECT * FROM connect.resolve_user_local_officials($1)`,
     [userId]
@@ -2354,6 +2358,7 @@ export async function getLocalOfficialsByUserId(userId: string): Promise<Politic
   if (rpcResult.rows.length === 0) return [];
 
   const geoIds = rpcResult.rows.map((r) => r.geo_id);
+  const districtTypes = rpcResult.rows.map((r) => r.district_type);
 
   // Step 2: fetch politicians for those geo_ids. The COLUMN LIST and JOIN CHAIN are
   // now shared with every other district lookup (districtQueries.ts) — they were
@@ -2371,14 +2376,13 @@ export async function getLocalOfficialsByUserId(userId: string): Promise<Politic
     SELECT ${SELECT_FIELDS}
     FROM essentials.districts d
     ${JOINS}
-    WHERE d.district_type IN ('LOCAL', 'LOCAL_EXEC')
-      AND d.geo_id = ANY($1::text[])
+    WHERE (d.geo_id, d.district_type) IN (SELECT * FROM unnest($1::text[], $2::text[]))
       AND (p.is_active = true OR o.is_vacant = true)
       AND COALESCE(o.title, '') NOT ILIKE 'Candidate for%'
     ORDER BY ${OFFICE_DEDUP_KEY}
   `;
 
-  const result = await pool.query(queryText, [geoIds]);
+  const result = await pool.query(queryText, [geoIds, districtTypes]);
 
   const politicians: PoliticianFlatRecord[] = (result.rows as Record<string, unknown>[]).map((row) => ({
     id: (row.id as string | null) ?? null,

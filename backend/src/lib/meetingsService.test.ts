@@ -63,7 +63,7 @@ const baseRow = {
   timezone: null,
 };
 
-beforeEach(() => mockQuery.mockReset());
+beforeEach(() => { mockQuery.mockReset(); });
 
 describe('getMeetings (list payload)', () => {
   it('omits the full summary JSONB but keeps the first-sentence summaryPreview', async () => {
@@ -515,5 +515,56 @@ describe('getSummaryByMeetingId topic tags follow the published seasons', () => 
       .find((q) => q.includes('meetings.meeting_topics'))!;
     expect(tagSql).toContain(`ON ct.topic_key = mt.topic_key AND ${topicAskedByPublishedSeason('ct.id')}`);
     expect(tagSql.replace(/--[^\n]*/g, '')).not.toMatch(/is_live/);
+  });
+});
+
+describe('getSummaryByMeetingId speaker tags', () => {
+  const tagged = {
+    executive_summary: '[[SPEAKER_01]] opened; [[SPEAKER_07]] objected.',
+    key_decisions: ['[[SPEAKER_01]] moved to defer'],
+    highlights: ['[[SPEAKER_01]] said yes'],
+    sections: [{ section_type: 'discussion', title: '[[SPEAKER_01]] on rezoning', content: '[[SPEAKER_01]] argued. [[SPEAKER_99]] replied.' }],
+  };
+
+  it('resolves sections content, titles, executive summary and decisions; null name -> Unidentified', async () => {
+    mockQuery.mockImplementation(async (sql: string) => {
+      if (sql.includes('FROM meetings.speakers')) {
+        expect(sql).toContain('label');
+        expect(sql).toContain('display_name');
+        return { rows: [
+          { meeting_id: 'm1', label: 'SPEAKER_01', display_name: 'Jane Doe' },
+          { meeting_id: 'm1', label: 'SPEAKER_07', display_name: null },
+        ] };
+      }
+      if (sql.includes('meetings.meeting_topics')) return { rows: [] };
+      return { rows: [{ summary: tagged }] };
+    });
+    const out = (await getSummaryByMeetingId('m1'))!;
+    expect(out.executiveSummary).toBe('Jane Doe opened; Unidentified speaker objected.');
+    expect(out.keyDecisions).toEqual(['Jane Doe moved to defer']);
+    expect(out.sections[0].title).toBe('Jane Doe on rezoning');
+    expect(out.sections[0].content).toBe('Jane Doe argued. Unidentified speaker replied.');
+  });
+
+  it('tagless summary is untouched and loads no speakers', async () => {
+    mockQuery.mockReset();
+    mockQuery
+      .mockResolvedValueOnce({ rows: [{ summary: fullSummary }] })
+      .mockResolvedValueOnce({ rows: [] });
+    const out = (await getSummaryByMeetingId('m1'))!;
+    expect(out.sections[0].content).toBe('long content...');
+    expect(mockQuery.mock.calls.some((c) => (c[0] as string).includes('meetings.speakers'))).toBe(false);
+  });
+});
+
+describe('meeting payloads resolve speaker tags too', () => {
+  it('getMeetings resolves summaryPreview for a tagged summary', async () => {
+    mockQuery.mockReset();
+    mockQuery.mockImplementation(async (sql: string) => {
+      if (sql.includes('FROM meetings.speakers')) return { rows: [{ meeting_id: 'm1', label: 'SPEAKER_01', display_name: 'Jane Doe' }] };
+      return { rows: [{ ...baseRow, summary: { executive_summary: '[[SPEAKER_01]] opened the session. More.' } }] };
+    });
+    const [m] = await getMeetings();
+    expect(m.summaryPreview).toBe('Jane Doe opened the session.');
   });
 });
