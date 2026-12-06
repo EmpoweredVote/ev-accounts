@@ -7,6 +7,7 @@
 --
 -- Slot CA_0541 reserved via `npm run steward --prefix backend -- slot CA` (author: Chris Andrews).
 -- No migration runner exists; this file records SQL applied by hand (pure DML).
+-- ✅ APPLIED to prod 2026-12-06 (approval: Chris Andrews) with scripts/apply-migration-file.mjs; every guard passed.
 --
 -- ─── PRIOR VALUES (recorded because this migration overwrites them) ─────────────────────────
 --   term 42012338-7da5-4c91-bf90-5415c6fc6d36  Isaac E. Barrón (59c8b352-1ffb-44fc-89c2-68627ade8a8c)

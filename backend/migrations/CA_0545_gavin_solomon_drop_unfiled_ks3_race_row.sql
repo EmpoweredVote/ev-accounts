@@ -7,6 +7,7 @@
 --
 -- Slot CA_0545 reserved via `npm run steward --prefix backend -- slot CA` (author: Chris Andrews).
 -- No migration runner exists; this file records SQL applied by hand (pure DML).
+-- ✅ APPLIED to prod 2026-12-06 (approval: Chris Andrews) with scripts/apply-migration-file.mjs; every guard passed.
 --
 -- ─── SOURCE ───────────────────────────────────────────────────────────────────────────────
 -- Kansas Secretary of State, Candidate Lists (sos.ks.gov/elections/elections_upcoming_candidate.aspx),

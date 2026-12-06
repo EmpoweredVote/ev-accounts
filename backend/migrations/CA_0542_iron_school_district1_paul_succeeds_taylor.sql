@@ -8,6 +8,7 @@
 --
 -- Slot CA_0542 reserved via `npm run steward --prefix backend -- slot CA` (author: Chris Andrews).
 -- No migration runner exists; this file records SQL applied by hand (pure DML).
+-- ✅ APPLIED to prod 2026-12-06 (approval: Chris Andrews) with scripts/apply-migration-file.mjs; every guard passed.
 --
 -- ─── PRIOR VALUES (recorded because this migration overwrites them) ─────────────────────────
 --   term 5995f6e1-6e9a-4678-a487-ec84801c7281  John Taylor (c7490e09-0985-4e97-9a30-71afd6b8867c)

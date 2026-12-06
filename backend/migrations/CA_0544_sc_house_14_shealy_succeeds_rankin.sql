@@ -7,6 +7,7 @@
 --
 -- Slot CA_0544 reserved via `npm run steward --prefix backend -- slot CA` (author: Chris Andrews).
 -- No migration runner exists; this file records SQL applied by hand (pure DML).
+-- ✅ APPLIED to prod 2026-12-06 (approval: Chris Andrews) with scripts/apply-migration-file.mjs; every guard passed.
 --
 -- ─── PRIOR VALUES (recorded because this migration overwrites them) ─────────────────────────
 --   term 9d09343b-8476-4795-b676-ef2a5aeae8f5  Luke S. Rankin (4f8e9b8f-87c7-4767-8902-6df646a6525d)

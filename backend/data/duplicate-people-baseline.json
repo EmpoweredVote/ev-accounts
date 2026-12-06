@@ -122,16 +122,6 @@
       "verdict": "different_people",
       "note": "Different people, 2026-11-29 (CC_0549 review). Knox County council D2 (CC_0544) and Vigo County commissioner D3 (CC_0547): two county offices in two counties, each requiring residence in its county."
     },
-    "1635074f-3b7b-4d8c-a12d-e99367f99561|db1917eb-521c-4f77-ae01-42596fde5ca0": {
-      "names": "Gavin Solomon ~ Gavin Solomon",
-      "state": "ks",
-      "why": [
-        "NAME_STATE"
-      ],
-      "split": false,
-      "verdict": "unreviewed",
-      "note": "Not decided, 2026-12-05. 1635074f holds FEC H6CA27348, which no longer resolves on the FEC API; db1917eb is a KS-3 2026 candidate taken from Wikipedia. FEC lists 408 House candidate records named \"SOLOMON, GAVIN\" across many states, the sampled ones all at 401 E 34th Street, New York NY (a serial filer), and none in Kansas for 2026. Missing: an official Kansas filing that ties the KS-3 candidate to either FEC record. | 2026-12-06: Kansas SoS candidate lists (sos.ks.gov/elections/elections_upcoming_candidate.aspx, \"2026 Primary\" 379 rows and \"2026 General\" 363 rows) contain no \"Solomon\" in any office; KS-3 lists only Davids, Preu, Jenkins, LaPorte (primary) and Davids, Jenkins, Hohe (general). The KS-3 race row on db1917eb rested on Wikipedia (\"Gavin Solomon, businessman from New York\", withdrawn). CA_0545 removes that race row and retires db1917eb, which holds nothing else; once applied this pair drops out of the check."
-    },
     "1b4fb2a8-5a93-58b1-9768-7a9c2067606d|d401fa15-bb26-518c-a319-183098dba658": {
       "names": "Mike Watkins ~ Mike Watkins",
       "state": "in",
