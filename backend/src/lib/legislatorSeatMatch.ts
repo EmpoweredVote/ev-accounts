@@ -63,7 +63,7 @@ export function seatKey(s: string): string {
 
 /** Words after a name that are not part of it: "Jr.", "V", "MD", "Ph.D.". */
 const NOT_A_NAME = new Set(['jr', 'sr', 'ii', 'iii', 'iv', 'v', 'md', 'phd', 'dds', 'esq', 'dvm', 'rn', 'do']);
-const nameWords = (s: string): string[] =>
+export const nameWords = (s: string): string[] =>
   fold(s).replace(/\bph\.?\s*d\b/g, 'phd').replace(/[^a-z ]+/g, ' ').split(/\s+/).filter((w) => w && !NOT_A_NAME.has(w));
 
 /**

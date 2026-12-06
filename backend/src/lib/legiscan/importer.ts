@@ -429,7 +429,8 @@ export async function buildLegislatorBridge(
 
     candidates ??= await loadSeatCandidates(stateCode);
     const r = pairLegiscanPerson(
-      { role: String(person.role ?? ''), district: String(person.district ?? ''), name: String(person.name ?? '') },
+      { role: String(person.role ?? ''), district: String(person.district ?? ''), name: String(person.name ?? ''),
+        first_name: String(person.first_name ?? ''), nickname: String(person.nickname ?? '') },
       candidates, familyAgrees,
     );
     if (!r.ok) {

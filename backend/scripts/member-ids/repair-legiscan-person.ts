@@ -3,7 +3,12 @@
  * everything the importer credited through it: votes, primary sponsorships and cosponsorships.
  *
  *   npx tsx scripts/member-ids/repair-legiscan-person.ts --state CA --ds <dataset root> \
- *       --move <legiscan people_id>=<right politician_id> [--move …] [--apply]
+ *       --move <legiscan people_id>=<right politician_id> [--move …] [--remove <legiscan people_id> …] [--apply]
+ *
+ * --remove is for an id that belongs to someone we do not hold at all (2026-12-06: Jarrod Lowery's id on NC Rep.
+ * John L. Lowery, Nathan Manning's on OH Gayle Manning, both made by the seat rule before it checked given names).
+ * The id's row is deleted, the votes on its roll calls leave the wrong person, its primary sponsorships go back to
+ * no sponsor (what the importer leaves for a sponsor it cannot link), and cosponsor rows go as in step 4.
  *
  * WHY. The state importer (src/lib/legiscan/importer.ts) bridges a LegiScan person to us by name, and
  * every vote, sponsorship and cosponsorship of that person follows the bridge. A wrong bridge puts one
@@ -65,12 +70,16 @@ function readDatasets(ds: string, st: string, ids: Set<number>, sessions: Set<st
 async function main(): Promise<number> {
   const st = flag(process.argv, '--state')?.toUpperCase();
   const ds = flag(process.argv, '--ds');
-  const moves = flags(process.argv, '--move').map((m) => {
+  const moves: { ls: string; to: string | null }[] = flags(process.argv, '--move').map((m) => {
     const [ls, to] = m.split('=');
     if (!/^\d+$/.test(ls ?? '') || !/^[0-9a-f-]{36}$/i.test(to ?? '')) throw new Error(`--move ${m}: expected <legiscan id>=<politician uuid>`);
     return { ls, to };
   });
-  if (!st || !ds || !moves.length) throw new Error('usage: repair-legiscan-person.ts --state XX --ds <root> --move <id>=<uuid> [--move …] [--apply]');
+  for (const ls of flags(process.argv, '--remove')) {
+    if (!/^\d+$/.test(ls)) throw new Error(`--remove ${ls}: expected a LegiScan people id`);
+    moves.push({ ls, to: null });
+  }
+  if (!st || !ds || !moves.length) throw new Error('usage: repair-legiscan-person.ts --state XX --ds <root> (--move <id>=<uuid> | --remove <id>) … [--apply]');
   const apply = hasFlag(process.argv, '--apply');
 
   const pool = new pg.Pool({ connectionString: process.env.DATABASE_URL, max: 1 });
@@ -90,14 +99,18 @@ async function main(): Promise<number> {
       const { rows: held } = await c.query(
         `SELECT m.id, m.politician_id::text AS pid, p.full_name FROM essentials.legislative_politician_id_map m
            JOIN essentials.politicians p ON p.id = m.politician_id WHERE m.id_type = 'legiscan' AND m.id_value = $1`, [ls]);
-      const { rows: [toRow] } = await c.query(`SELECT full_name FROM essentials.politicians WHERE id = $1`, [to]);
+      const toRow = to ? (await c.query(`SELECT full_name FROM essentials.politicians WHERE id = $1`, [to])).rows[0] : { full_name: '(removed: not a person we hold)' };
       if (!toRow) throw new Error(`${ls}: politician ${to} does not exist`);
       if (held[0]?.pid === to) { console.log(`${ls} ${e.name}: already on ${toRow.full_name}`); continue; }
       const from = held[0]?.pid;
       console.log(`${ls} ${e.name}: ${held[0]?.full_name ?? '(no row)'} -> ${toRow.full_name}`);
       console.log(`   datasets: ${e.votes.size} roll calls, ${e.sponsor.size} primary sponsorships, ${e.cosponsor.size} cosponsorships`);
 
-      if (held.length) {
+      if (!to) {
+        if (!held.length) { console.log('   no row holds this id; nothing to remove'); continue; }
+        console.log(`   removing id-map row ${held[0].id} (was on ${held[0].pid} ${held[0].full_name})`);
+        await c.query(`DELETE FROM essentials.legislative_politician_id_map WHERE id = $1`, [held[0].id]);
+      } else if (held.length) {
         await c.query(
           `UPDATE essentials.legislative_politician_id_map
               SET politician_id = $2, match_method = 'manual', verified_at = now(),
@@ -121,6 +134,23 @@ async function main(): Promise<number> {
       // which vote it is cannot be told, so it stays and is reported.
       const shared = [...e.votes].filter((v) => ownVotes.has(v));
       const votes = [...e.votes].filter((v) => !ownVotes.has(v));
+      if (!to) {
+        const rm = await c.query(
+          `DELETE FROM essentials.legislative_votes
+            WHERE politician_id = $1 AND external_vote_id = ANY($2::text[]) AND session_id = ANY($3::uuid[])`,
+          [from, votes, [...sessionIds.values()]]);
+        const sp0 = await c.query(
+          `UPDATE essentials.legislative_bills SET sponsor_id = NULL
+            WHERE sponsor_id = $1 AND external_id = ANY($2::text[]) AND session_id = ANY($3::uuid[])`,
+          [from, [...e.sponsor], [...sessionIds.values()]]);
+        const del0 = await c.query(
+          `DELETE FROM essentials.legislative_bill_cosponsors x USING essentials.legislative_bills b
+            WHERE b.id = x.bill_id AND x.politician_id = $1 AND b.external_id = ANY($2::text[])`,
+          [from, [...e.cosponsor].filter((b) => !keep.has(b))]);
+        console.log(`   removed from ${held[0].full_name}: ${rm.rowCount} votes, ${sp0.rowCount} sponsorships (now none), ${del0.rowCount} cosponsor rows`
+          + `${shared.length ? `; ${shared.length} roll call(s) both ids voted on LEFT as they are (check by hand)` : ''}`);
+        continue;
+      }
       const dup = await c.query(
         `DELETE FROM essentials.legislative_votes f USING essentials.legislative_votes t
           WHERE f.politician_id = $1 AND t.politician_id = $2 AND f.external_vote_id = ANY($3::text[])
