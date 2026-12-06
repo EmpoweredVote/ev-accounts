@@ -1,4 +1,27 @@
-* text=auto
+# 🔴 eol=lf ON THE CATCH-ALL, NOT A LIST OF EXTENSIONS.
+#
+# git already STORES every text file here with LF; CRLF only ever appeared at checkout, from
+# `core.autocrlf=true` meeting a file this list did not name. So this line changes no committed
+# byte and no file's sha256 — only what lands in a Windows working tree.
+#
+# It is a catch-all because the per-extension list below silently missed .py, .txt, .html, .csv,
+# .tsv, .jsonl, .xml, .yaml — and .tsx, .mts and .cjs, which LOOK covered by `*.ts` and are not.
+# Measured on Windows 2026-12-05: 205 CRLF fixture files made 5 test FILES and 13 of 17 tests
+# fail, every one of them green on Linux CI. A regex matching a bare \n matches nothing against
+# CRLF, so a guard reports the very defect it exists to catch and a dev learns to ignore its red.
+# Enumerating extensions is what produced that gap; naming them one more time would only move it.
+#
+# Nothing in this repo wants CRLF: there are no .bat or .cmd files, and PowerShell reads LF.
+# The explicit lines below are now redundant. They are kept as documentation of intent.
+#
+# ⚠ AFTER PULLING THIS, REFRESH YOUR WORKING TREE or your checkout keeps its CRLF.
+# 🔴🔴 `reset --hard` DESTROYS UNCOMMITTED WORK. Commit or stash FIRST — this is run by people
+# on Windows with live branches, which is exactly who has work in progress.
+#     git status                       # expect nothing you still want
+#     git stash -u                     # or commit
+#     git rm --cached -r . && git reset --hard
+#     git stash pop                    # if you stashed
+* text=auto eol=lf
 *.sql text eol=lf
 *.ts text eol=lf
 *.js text eol=lf
