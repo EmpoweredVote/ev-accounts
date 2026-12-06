@@ -303,8 +303,9 @@ npx tsx scripts/bill-history/legislature-import.ts --state UT --session 2025S1 -
 - A roll call the holder has is compared, never written; one it lacks is written as `<st>-legislature` votes on the
   holder's bill. Any difference stops the session until the official page settles it
   (`backend/data/bill-history/legislature-settled.tsv`).
-- Accepted label links: `override` (`name_overrides.json`), `dump_link`, `roster` with a membership seating the
-  person in that chamber; never when two labels give one person. A `labels.json` written for other supplement or
+- Accepted label links: `override` (`name_overrides.json`), `dump_link`, `roster`, and a `bridge` the roster rule
+  confirms (Chris, 2026-12-06), each with a membership seating the person in that chamber; never when two labels give
+  one person (`--strict-kinds` refuses bridges). A `labels.json` written for other supplement or
   override bytes is refused: re-run `--labels-only` after any override or fetch.
 - Controls (dry run only): `--control-swap "<url>::<Yea label>::<Nay label>"` trades two members' votes with the tally
   unchanged, and must stop the gate; `--control-refuse-label "<chamber>|<label>"` must move that label's votes into

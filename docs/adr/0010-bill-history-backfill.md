@@ -224,8 +224,11 @@ The reader (`fetch-legislature-rollcalls.ts`) writes a supplement per session; t
 - **People never link by name.** `convert.py --labels-only` writes, beside each supplement, how each printed label
   is linked to an Open States person, with the supplement's and `name_overrides.json`'s sha256 (a stale file is
   refused). The loader accepts only: a hand-checked override; Open States' own link of the label in that session
-  (`dump_link`); the roster rule (family name and initial fit exactly one roster member). `dump_link` and roster
-  links also need a membership seating the person in that chamber during the session. No label is accepted when
+  (`dump_link`); the roster rule (family name and initial fit exactly one roster member); and (Chris, 2026-12-06) a
+  `bridge`, Open States' link of the same label in the sessions either side, only when the roster rule on its own
+  names the same person (Utah 2025: the dump holds no votes, so every label is a bridge; 101 of 104 also pass the
+  roster rule, the other 3 are overrides). `dump_link`, roster and bridge links also need a membership seating the
+  person in that chamber during the session. No label is accepted when
   another label of the session and chamber gives the same person. Then the Open States id goes through a trusted
   `openstates` row of the id map (§ 5). Every other label is skipped and counted.
 - ⚠ **The gate is not the person check.** Both sides reach a politician by different ids, so a wrong link shows
@@ -248,7 +251,8 @@ The reader (`fetch-legislature-rollcalls.ts`) writes a supplement per session; t
 - **Never by name.** The surname matching inside `convert.py` is for the disk folders only. The
   database importers do not use it, with one bounded exception (task 5.b, § 4 "Loading a legislature's roll
   calls"): a legislature's printed label may reach an Open States person through a hand-checked override, Open
-  States' own link, or the roster rule with a seating membership and no other label giving that person. From the
+  States' own link, the roster rule, or a bridge the roster rule confirms, each with a seating membership and no
+  other label giving that person. From the
   Open States id on, the trusted id map is the only link, as for every other row.
 - **A record follows the official** (Chris, 2026-12-05). A former legislator who now holds another
   elected office we track (a statewide office, Congress, a county or city seat) is held: give them a

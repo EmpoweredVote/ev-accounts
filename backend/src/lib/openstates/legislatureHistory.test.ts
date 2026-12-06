@@ -52,12 +52,14 @@ describe('acceptLabel (accepted kinds, Chris 2026-12-05)', () => {
     expect(acceptLabel(label({ label: 'Moran', person_id: 'p', shared_person: ['Moran M.'] }))).toEqual({ ok: false, reason: 'shared_person' });
     expect(acceptLabel(label({ label: 'X', person_id: 'p', kind: 'override', shared_person: ['Y'] }))).toEqual({ ok: false, reason: 'shared_person' });
   });
-  it('refuses bridge, ms_rule and full_name; a bridge passes only when ruled AND seated AND the roster agrees', () => {
+  it('a bridge passes only when seated AND the roster agrees (Chris 2026-12-06); ms_rule and full_name never', () => {
     const bridge = label({ label: 'Acton, C.K.', person_id: 'p', kind: 'bridge' });
-    expect(acceptLabel(bridge)).toEqual({ ok: false, reason: 'kind_bridge' });
-    expect(acceptLabel(bridge, { acceptBridgeConfirmed: true })).toEqual({ ok: true, how: 'bridge_roster_agree' });
-    expect(acceptLabel({ ...bridge, roster_agrees: false }, { acceptBridgeConfirmed: true })).toEqual({ ok: false, reason: 'kind_bridge' });
-    expect(acceptLabel({ ...bridge, seated: null }, { acceptBridgeConfirmed: true })).toEqual({ ok: false, reason: 'kind_bridge' });
+    expect(acceptLabel(bridge)).toEqual({ ok: true, how: 'bridge_roster_agree' });
+    expect(acceptLabel(bridge, { strictKinds: true })).toEqual({ ok: false, reason: 'kind_bridge' });
+    expect(acceptLabel({ ...bridge, roster_agrees: false })).toEqual({ ok: false, reason: 'kind_bridge' });
+    expect(acceptLabel({ ...bridge, roster_agrees: null })).toEqual({ ok: false, reason: 'kind_bridge' });
+    expect(acceptLabel({ ...bridge, seated: null })).toEqual({ ok: false, reason: 'kind_bridge' });
+    expect(acceptLabel({ ...bridge, seated: false })).toEqual({ ok: false, reason: 'kind_bridge' });
     expect(acceptLabel(label({ label: 'A', person_id: 'p', kind: 'ms_rule' }))).toEqual({ ok: false, reason: 'kind_ms_rule' });
     expect(acceptLabel(label({ label: 'A', person_id: 'p', kind: 'full_name' }))).toEqual({ ok: false, reason: 'kind_full_name' });
     expect(acceptLabel(label({ label: 'A', person_id: null, kind: null }))).toEqual({ ok: false, reason: 'no_link' });

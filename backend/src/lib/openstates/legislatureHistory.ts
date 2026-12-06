@@ -113,16 +113,16 @@ export type LabelVerdict = { ok: true; how: 'override' | 'dump_link' | 'roster' 
  * Accepted kinds (Chris, 2026-12-05): a hand-checked override; Open States' own link of this label in this session
  * (dump_link); the roster rule. A dump_link or roster link also needs a membership seating the person in this
  * chamber during the session. No label is accepted when another label of the session and chamber gives the same
- * person. `acceptBridgeConfirmed` (proposed 2026-12-06, off until ruled): a bridge whose person is seated and is also
- * the roster rule's own answer.
+ * person. And (Chris, 2026-12-06) a bridge whose person is seated in the chamber and is also the roster rule's own
+ * answer: two independent links agree. `strictKinds` turns that off (the 2026-12-05 rule alone).
  */
-export function acceptLabel(row: LabelRow, opts: { acceptBridgeConfirmed?: boolean } = {}): LabelVerdict {
+export function acceptLabel(row: LabelRow, opts: { strictKinds?: boolean } = {}): LabelVerdict {
   if (!row.person_id || !row.kind) return { ok: false, reason: 'no_link' };
   if (row.shared_person.length) return { ok: false, reason: 'shared_person' };
   if (row.kind === 'override') return { ok: true, how: 'override' };
   if (row.kind === 'dump_link' || row.kind === 'roster') return row.seated === true ? { ok: true, how: row.kind } : { ok: false, reason: 'not_seated' };
   if (row.kind === 'bridge') {
-    if (opts.acceptBridgeConfirmed && row.seated === true && row.roster_agrees === true) return { ok: true, how: 'bridge_roster_agree' };
+    if (!opts.strictKinds && row.seated === true && row.roster_agrees === true) return { ok: true, how: 'bridge_roster_agree' };
     return { ok: false, reason: 'kind_bridge' };
   }
   return { ok: false, reason: row.kind === 'ms_rule' ? 'kind_ms_rule' : 'kind_full_name' };
@@ -180,7 +180,7 @@ export interface LegislaturePlanInput {
   holderBills: HolderBill[];
   holderVotes: HolderVote[];
   settled: SettledRow[];
-  acceptBridgeConfirmed?: boolean;
+  strictKinds?: boolean;
 }
 
 export interface FillVote {
@@ -242,7 +242,7 @@ export function planLegislatureSession(input: LegislaturePlanInput): Legislature
   const refusedList: LegislaturePlan['labels']['refusedList'] = [];
   for (const r of labels.labels) {
     const k = `${r.chamber}|${r.label}`;
-    const v = acceptLabel(r, { acceptBridgeConfirmed: input.acceptBridgeConfirmed });
+    const v = acceptLabel(r, { strictKinds: input.strictKinds });
     verdict.set(k, v);
     labelRow.set(k, r);
     if (v.ok) accepted[v.how] = (accepted[v.how] ?? 0) + 1;

@@ -4,14 +4,14 @@
  * Dry run by default. Never calls LegiScan.
  *
  *   npx tsx scripts/bill-history/legislature-import.ts --state UT --session 2025S1 --work <openstates work dir> \
- *     [--holder-emit <dir>] [--settled <file>] [--accept-bridge-confirmed] [--json <out.json>] [--apply]
+ *     [--holder-emit <dir>] [--settled <file>] [--strict-kinds] [--json <out.json>] [--apply]
  *
  *   --work        the folder holding supplements/<ST>/ and name_overrides.json (…/legiscan-cache/openstates).
  *   --holder-emit read the holder's rows from an importer's --emit folder (openstates-import.ts or
  *                 legiscan-disk-import.ts), for a session not loaded yet: the gate runs, nothing can be written.
  *   --settled     the settled file (default data/bill-history/legislature-settled.tsv).
- *   --accept-bridge-confirmed  also accept a `bridge` label whose person is seated and is the roster rule's own
- *                 answer (proposed 2026-12-06; use only after Chris rules on it).
+ *   --strict-kinds  refuse every `bridge` label (the 2026-12-05 rule alone). By default a bridge whose person is
+ *                 seated and is also the roster rule's own answer is accepted (Chris, 2026-12-06).
  *   --apply       one transaction: write the fill, read it back BEFORE COMMIT (a mismatch rolls back), read it again
  *                 after. Refused when the gate does not pass.
  *   Controls (dry run only): --control-flip "<roll call url>::<label>" turns that member's Yea into Nay (or Nay into
@@ -51,7 +51,7 @@ const controlRefuse = arg('--control-refuse-label');
 const controlSwap = arg('--control-swap');
 const settledFile = arg('--settled') ?? path.resolve(HERE, '../../data/bill-history/legislature-settled.tsv');
 if (!state || !/^[A-Z]{2}$/.test(state) || !identifier || !work) {
-  console.error('usage: --state XX --session <openstates identifier> --work <dir> [--holder-emit <dir>] [--settled <file>] [--accept-bridge-confirmed] [--json <file>] [--apply]');
+  console.error('usage: --state XX --session <openstates identifier> --work <dir> [--holder-emit <dir>] [--settled <file>] [--strict-kinds] [--json <file>] [--apply]');
   process.exit(2);
 }
 if (apply && (controlFlip || controlRefuse || controlSwap || holderEmit)) {
@@ -162,7 +162,7 @@ async function main(): Promise<number> {
   const noChamber = new Set(holderVotes.filter((v) => !v.externalVoteId.startsWith(`${source}:`) && v.chamber === null).map((v) => v.externalVoteId)).size;
 
   const settled = fs.existsSync(settledFile) ? parseSettled(fs.readFileSync(settledFile, 'utf8')) : [];
-  const plan = planLegislatureSession({ source, supplement, labels, people, holderBills, holderVotes, settled, acceptBridgeConfirmed: argv.includes('--accept-bridge-confirmed') });
+  const plan = planLegislatureSession({ source, supplement, labels, people, holderBills, holderVotes, settled, strictKinds: argv.includes('--strict-kinds') });
   report(plan, supplement.fetched_at, noChamber);
 
   const jsonOut = arg('--json');
