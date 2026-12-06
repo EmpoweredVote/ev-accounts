@@ -68,6 +68,9 @@ const NICKNAME_GROUPS: Array<[string, string]> = [
   // gun-policy federal, 2026-12-02: LegiScan prints Sen. Bernie Sanders as "Bernard Sanders" (people_id 9434) on the
   // 2013 S. 649 amendment roll calls (e.g. roll call 267231).
   ['bernie', 'bernard'],
+  // task 35, 2026-12-06: LegiScan prints PA Sen. Judith L. Schwank as "Judy" (people_id 13010) and PA Sen. Judy Ward
+  // as "Judith" (17529); found by the given-name check (legiscanSeatCheck.givenAgrees) over every link on disk.
+  ['judy', 'judith'],
 ];
 
 const NICKNAME_MAP: Map<string, Set<string>> = (() => {
