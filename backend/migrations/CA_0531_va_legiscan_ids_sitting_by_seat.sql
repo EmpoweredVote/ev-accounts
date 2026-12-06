@@ -1,6 +1,9 @@
 -- CA_0531_va_legiscan_ids_sitting_by_seat.sql
 -- Author: Chris Andrews (CA_ namespace). Slot reserved from the steward allocator 2026-12-06.
--- NOT YET APPLIED. Dry run: node scripts/dry-run-migration.mjs migrations/CA_0531_va_legiscan_ids_sitting_by_seat.sql
+-- APPLIED to prod 2026-12-06 on Chris's yes (apply-migration-file.mjs; gate passed: 108 rows). Guards watched failing first:
+-- an id held by someone else (Rasoul's 16093 on Rouse) and a second id on Garrett without his exemption each failed PRE.
+-- Loads then applied: legiscan-member-fill.ts --from-disk 2149 (votes 0 -> 257,162 for 94 people; cosponsor rows
+-- offered 8,588; sponsors filled 2,366; read back by session_id 257,162). 2237 to follow (planned 346,203 votes).
 --
 -- =============================================================================
 -- CA_0531: trusted LegiScan ids for 108 sitting Virginia legislators, paired by seat
