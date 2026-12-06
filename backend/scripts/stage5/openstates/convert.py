@@ -43,6 +43,8 @@ ap.add_argument("--work", default=None, help="folder holding id_registry.json an
 ap.add_argument("--out", default=None)
 ap.add_argument("--legiscan-root", default=None)
 ap.add_argument("--sessions", default="")
+ap.add_argument("--labels-only", action="store_true",
+                help="write supplements/<ST>/<session>.labels.json (how each printed voter label is linked, for the database loader, task 5.b) and stop: no dataset folder and no id registry is written")
 a = ap.parse_args()
 X = os.path.abspath(a.extract)
 # <work>/extracts/<YYYY-MM>/<st>: the work folder is three levels up from the extract
@@ -830,20 +832,35 @@ def ms_resolve(sid, ch, name):
 
 
 def resolve(sid, ch, name):
+    return resolve_kind(sid, ch, name)[0]
+
+
+def resolve_kind(sid, ch, name):
+    """resolve(), and HOW the person was found (task 5.b: the database loader accepts only some kinds; ADR 0010 § 4):
+    override (name_overrides.json, hand-checked) · ms_rule (ms_resolve: full names against the roster) · dump_link
+    (Open States itself linked this label to one person in this session and chamber) · bridge (the label was linked in
+    other sessions) · roster (family name + initial fit exactly one roster member) · full_name (the whole name is one
+    roster member's). Returns (person id or None, kind or None)."""
     o = OVR.get(f"{ST}:{sessions[sid]['identifier']}:{ch}:{name}")
     if o:
-        return o
+        return o, "override"
     if RULES.get("ms_full_names"):
         p = ms_resolve(sid, ch, name)
         if p:
-            return p
+            return p, "ms_rule"
     c = learned.get((sid, ch, name))
     if c and len(c) == 1 and seated_in(next(iter(c)), sid, ch) is not False:
-        return next(iter(c))
+        return next(iter(c)), "dump_link"
     b = bridge(sid, ch, name)
     if b and seated_in(b, sid, ch) is not False:
         BRIDGED[(sessions[sid]["identifier"], ch, name)] = b
-        return b
+        return b, "bridge"
+    return roster_kind(sid, ch, name)
+
+
+def roster_kind(sid, ch, name):
+    """The last two rules of resolve_kind alone: family name + initial among the session's roster, then the whole name.
+    Also called by --labels-only on its own, to say whether the roster agrees with a bridged or Open States link."""
     name = SPEAKER.sub("", name or "")
     m = re.match(r"\s*([A-Za-z])\.\s*(\S.*?)\s*$", name)          # "C. Wilson"
     # MA Senate: "Barrett, Michael J.", "Creem, Cynthia Stone" (surname, then a given name written out). Read before the
@@ -860,7 +877,7 @@ def resolve(sid, ch, name):
              or re.match(r"\s*([^,]+?)\s*,\s*([A-Za-z])[^,]*$", name)          # UT: "Acton, C.K." / "Adams, J. Stuart"
              or re.match(r"\s*([^,]+?)\s*(?:,\s*([A-Za-z]+)\.?)?\s*$", name))  # "Wilson" / "Wilson, C."
         if not m:
-            return None
+            return None, None
         sur, ini = norm(m.group(1)), norm(m.group(2) or "")
     for ros in (roster, roster_sp):
         cand = [p for p in ros.get((sid, ch), []) if p in persons and norm(persons[p]["family_name"] or persons[p]["name"].split()[-1]) == sur
@@ -870,15 +887,15 @@ def resolve(sid, ch, name):
             # Rep. Mark White), which puts both namesakes in the roster. A membership in this chamber settles it.
             seated = [p for p in cand if seated_in(p, sid, ch)]
             if len(seated) == 1:
-                return seated[0]
+                return seated[0], "roster"
             cand = [p for p in cand if seated_in(p, sid, ch) is not False]
         if len(cand) == 1:
-            return cand[0]
+            return cand[0], "roster"
         if len(cand) > 1:
             break
     # full-name form ("Jane Doe")
     cand = [p for p in roster.get((sid, ch), []) if p in persons and norm(persons[p]["name"]) == norm(name)]
-    return cand[0] if len(cand) == 1 else None
+    return (cand[0], "full_name") if len(cand) == 1 else (None, None)
 
 
 # ---------------- LegiScan people bridge (read-only) ----------------
@@ -1048,6 +1065,62 @@ def bnum(ident):
         # House number four, as the legislature prints them: SB26-004, HB26-1097)
         n = re.sub(r"^([HS][A-Z]*?)(?:\d{2}B?-)?(\d+)$", lambda m: m.group(1) + m.group(2).zfill(4 if m.group(1)[0] == "H" else 3), n)
     return n
+
+
+# ---------------- labels for the database loader (task 5.b) ----------------
+# The database never links a vote by name (ADR 0010 § 5). For roll calls read from the legislature's own site, the
+# loader (scripts/bill-history/legislature-import.ts) takes each printed label's person from this file, and accepts
+# only some kinds of link (override, dump_link, roster with a membership seating the person in that chamber that
+# session), and only when no other label of the session and chamber gives the same person (shared_person).
+def sha256_of(path):
+    return hashlib.sha256(open(path, "rb").read()).hexdigest() if os.path.exists(path) else None
+
+
+if a.labels_only:
+    written = 0
+    for f in sorted(glob.glob(os.path.join(WORK, "supplements", ST, "*.json"))):
+        if f.endswith(".labels.json"):
+            continue
+        sp = json.load(open(f))
+        if sp.get("state", "").upper() != ST or sp.get("session") not in sess_by_ident:
+            continue
+        sid = sess_by_ident[sp["session"]]
+        if want and sp["session"] not in want:
+            continue
+        uses = collections.Counter()
+        for ident, rcs in sp.get("bills", {}).items():
+            for rc in rcs:
+                for k, names in rc["groups"].items():
+                    for name in names:
+                        uses[(rc["chamber"], name)] += 1
+        rows_out = []
+        for (ch, name), nvotes in sorted(uses.items()):
+            pid, kind = resolve_kind(sid, ch, name)
+            rpid, _ = roster_kind(sid, ch, name)
+            rows_out.append({"chamber": ch, "label": name, "person_id": pid,
+                             "person_name": persons[pid]["name"] if pid in persons else None,
+                             "kind": kind, "seated": seated_in(pid, sid, ch) if pid in persons else None,
+                             "roster_agrees": (rpid == pid) if pid else None, "roster_person_id": rpid,
+                             "override_key": f"{ST}:{sp['session']}:{ch}:{name}", "votes": nvotes})
+        by_person = collections.defaultdict(list)
+        for r in rows_out:
+            if r["person_id"]:
+                by_person[(r["chamber"], r["person_id"])].append(r["label"])
+        for r in rows_out:
+            others = [l for l in by_person.get((r["chamber"], r["person_id"]), []) if l != r["label"]]
+            r["shared_person"] = others
+        out = f[:-len(".json")] + ".labels.json"
+        json.dump({"state": ST, "session": sp["session"],
+                   "supplement_sha256": sha256_of(f), "name_overrides_sha256": sha256_of(OVR_PATH),
+                   "extract": os.path.relpath(X, WORK), "extract_meta": meta,
+                   "written_at": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),
+                   "kinds": dict(collections.Counter(str(r["kind"]) for r in rows_out)),
+                   "labels": rows_out}, open(out, "w"), indent=1, ensure_ascii=False)
+        written += 1
+        print(f"{out}: {len(rows_out)} labels, kinds " + ", ".join(f"{k} {v}" for k, v in sorted(collections.Counter(str(r['kind']) for r in rows_out).items()))
+              + f"; shared person {sum(1 for r in rows_out if r['shared_person'])}", flush=True)
+    print(f"--labels-only: {written} labels file(s) written; no dataset folder or registry written", flush=True)
+    sys.exit(0)
 
 
 # ---------------- build ----------------

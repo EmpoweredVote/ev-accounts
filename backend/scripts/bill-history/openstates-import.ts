@@ -177,9 +177,10 @@ async function applyPlans(): Promise<boolean> {
          (SELECT count(*) FROM essentials.legislative_bills WHERE session_id = $1 AND sponsor_id IS NOT NULL) AS sponsors,
          (SELECT count(*) FROM essentials.legislative_bill_cosponsors c
             WHERE c.bill_id IN (SELECT id FROM essentials.legislative_bills WHERE session_id = $1)) AS cosponsors,
-         (SELECT count(*) FROM essentials.legislative_votes WHERE session_id = $1) AS votes,
-         (SELECT count(DISTINCT external_vote_id) FROM essentials.legislative_votes WHERE session_id = $1) AS roll_calls,
-         (SELECT count(*) FROM essentials.legislative_votes WHERE session_id = $1 AND source IS DISTINCT FROM 'openstates') AS votes_other_source,
+         (SELECT count(*) FROM essentials.legislative_votes WHERE session_id = $1 AND source = 'openstates') AS votes,
+         (SELECT count(DISTINCT external_vote_id) FROM essentials.legislative_votes WHERE session_id = $1 AND source = 'openstates') AS roll_calls,
+         -- A legislature's own roll calls fill an Open States session (task 5.b, legislature-import.ts checks them); any other source is wrong here.
+         (SELECT count(*) FROM essentials.legislative_votes WHERE session_id = $1 AND source IS DISTINCT FROM 'openstates' AND coalesce(source, '') NOT LIKE '__-legislature') AS votes_other_source,
          (SELECT count(*) FROM essentials.legislative_bills WHERE session_id = $1 AND source IS DISTINCT FROM 'openstates') AS bills_other_source`,
       [sessionId],
     )).rows[0];

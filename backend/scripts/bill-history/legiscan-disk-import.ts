@@ -181,9 +181,10 @@ async function applyPlans(plans: SessionPlan[]): Promise<boolean> {
          SELECT (SELECT count(*) FROM b) AS bills,
                 (SELECT count(*) FROM b WHERE sponsor_id IS NOT NULL) AS sponsors,
                 (SELECT count(*) FROM essentials.legislative_bill_cosponsors c WHERE c.bill_id IN (SELECT id FROM b)) AS cosponsors,
-                (SELECT count(*) FROM essentials.legislative_votes WHERE session_id = $1) AS votes,
-                (SELECT count(DISTINCT external_vote_id) FROM essentials.legislative_votes WHERE session_id = $1) AS roll_calls,
-                (SELECT count(*) FROM essentials.legislative_votes WHERE session_id = $1 AND source IS DISTINCT FROM 'legiscan') AS votes_other_source,
+                (SELECT count(*) FROM essentials.legislative_votes WHERE session_id = $1 AND source = 'legiscan') AS votes,
+                (SELECT count(DISTINCT external_vote_id) FROM essentials.legislative_votes WHERE session_id = $1 AND source = 'legiscan') AS roll_calls,
+                -- A legislature's own roll calls fill a LegiScan session (task 5.b, legislature-import.ts checks them); any other source is wrong here.
+                (SELECT count(*) FROM essentials.legislative_votes WHERE session_id = $1 AND source IS DISTINCT FROM 'legiscan' AND coalesce(source, '') NOT LIKE '__-legislature') AS votes_other_source,
                 (SELECT count(*) FROM b WHERE source IS DISTINCT FROM 'legiscan') AS bills_other_source,
                 (SELECT count(*) FROM essentials.bill_source_subjects s WHERE s.source = 'legiscan' AND s.bill_id IN (SELECT id FROM b)) AS subjects,
                 (SELECT count(*) FROM b WHERE NOT EXISTS (SELECT 1 FROM essentials.bill_topic_queue q WHERE q.bill_id = b.id)

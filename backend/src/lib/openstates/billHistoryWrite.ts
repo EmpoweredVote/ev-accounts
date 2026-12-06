@@ -185,3 +185,58 @@ export async function writeSessionPlan(query: Query, plan: SessionPlan): Promise
 
   return { sessionId, bills: billIds.size, sponsors: plan.bills.filter((b) => b.sponsorId).length, cosponsorsInserted, votes, ...sq };
 }
+
+/** A legislature's own source value (ADR 0010 § 4): `<st>-legislature`, the lowercase state code. */
+export const LEGISLATURE_SOURCE = /^[a-z]{2}-legislature$/;
+
+export interface LegislatureVoteRow {
+  politicianId: string;
+  billId: string;
+  externalVoteId: string;
+  voteQuestion: string;
+  position: string;
+  voteDate: string | null;
+  result: string;
+  yeaCount: number;
+  nayCount: number;
+}
+
+/**
+ * Write a legislature's roll calls (Task 5.b) into a session another source holds: member votes only, on the holder's
+ * bills. Never a session, a bill or a cosponsor row. The caller runs it inside the session's transaction.
+ * The upsert conflicts on the table's unique key, whose external_vote_id is `<source>:…`, and its DO UPDATE carries
+ * `WHERE source = '<source>'`: a row of any other source is never changed, and a conflict with one makes the writer
+ * throw. Rows go in politician_id order (fewer index pages touched, ADR 0010 § 7).
+ */
+export async function writeLegislatureVotes(query: Query, sessionId: string, source: string, rows: LegislatureVoteRow[]): Promise<number> {
+  // SRC is checked against a fixed pattern before it is placed in the SQL below.
+  if (!LEGISLATURE_SOURCE.test(source)) throw new Error(`source ${source} is not <st>-legislature`);
+  const SRC = source;
+  for (const r of rows) {
+    if (!r.externalVoteId.startsWith(`${SRC}:`)) throw new Error(`vote ${r.externalVoteId} is not a ${SRC} id; nothing written`);
+  }
+  const sorted = [...rows].sort((a, b) => a.politicianId.localeCompare(b.politicianId) || a.externalVoteId.localeCompare(b.externalVoteId));
+  const VOTE_CASTS = ['uuid', 'uuid', 'uuid', 'text', 'text', 'text', 'timestamptz', 'text', 'bigint', 'bigint'];
+  let written = 0;
+  for (let i = 0; i < sorted.length; i += VOTE_BATCH) {
+    const part = sorted.slice(i, i + VOTE_BATCH);
+    const params: unknown[] = [];
+    for (const v of part) params.push(v.politicianId, v.billId, sessionId, v.externalVoteId, v.voteQuestion, v.position, v.voteDate, v.result, v.yeaCount, v.nayCount);
+    const res = await query(
+      `INSERT INTO essentials.legislative_votes
+         (politician_id, bill_id, session_id, external_vote_id, vote_question, position, vote_date, result, yea_count, nay_count, source)
+       SELECT v.*, '${SRC}' FROM (VALUES ${part.map((_, r) => ph(r, VOTE_CASTS)).join(', ')})
+         AS v(politician_id, bill_id, session_id, external_vote_id, vote_question, position, vote_date, result, yea_count, nay_count)
+       ON CONFLICT (politician_id, bill_id, session_id, external_vote_id) DO UPDATE SET
+         vote_question = EXCLUDED.vote_question, position = EXCLUDED.position, vote_date = EXCLUDED.vote_date,
+         result = EXCLUDED.result, yea_count = EXCLUDED.yea_count, nay_count = EXCLUDED.nay_count
+       WHERE essentials.legislative_votes.source = '${SRC}'`,
+      params,
+    );
+    if ((res.rowCount ?? 0) !== part.length) {
+      throw new Error(`${part.length - (res.rowCount ?? 0)} vote row(s) already held under another source; nothing written`);
+    }
+    written += part.length;
+  }
+  return written;
+}
