@@ -50,6 +50,7 @@ import { homedir } from 'node:os';
 import { join } from 'node:path';
 import { createInterface } from 'node:readline';
 import { Readable } from 'node:stream';
+import { fileURLToPath } from 'node:url';
 import { pipeline } from 'node:stream/promises';
 import { pathToFileURL } from 'node:url';
 
@@ -535,7 +536,7 @@ export function loadReviewed(path: string): Map<string, Bucket> {
   }
   return m;
 }
-const REVIEWED = loadReviewed(new URL('./reviewed-committees.json', import.meta.url).pathname);
+const REVIEWED = loadReviewed(fileURLToPath(new URL('./reviewed-committees.json', import.meta.url)));
 
 /** Registered name -> bucket, keeping only names whose committees all classify the same way. */
 export function namesToBuckets(rows: CmRow[]): Map<string, Bucket> {
