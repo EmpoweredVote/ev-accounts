@@ -87,7 +87,13 @@
 --   * Seats checked by hand on the Legislature's pages: House 89 (ohiohouse.gov/members/caleb-stidham: "Representative
 --     Caleb Stidham - District 89"), House 66 (ohiohouse.gov/members/sean-m-hutson: "Representative Sean M. Hutson -
 --     District 66"), Senate 13 (ohiosenate.gov/senators: the District 13 card reads "Vacant").
---   * Each gate has its own rolled-back control that fails on its own message: see the PR.
+--   * 23 controls, each a rolled-back dry run with one tamper, each failing on its own gate's message: P1 (plan count;
+--     an office title), P2 (Swearingen's recorded start; a term planted on House 66), P3 (an active namesake; another
+--     term for Swearingen), P4 (a House seat emptied; a Senate seat emptied), P5 (an OH term from 2026-10-01; Senate 13's
+--     date moved), the incumbency guard (plan emptied; a race row moved onto House 89 for Swearingen on 2026-11-03), V1
+--     (Stidham's start), V2 (Swearingen's how_ended), V3 (Hutson's precision), V4 (House count; Senate count; one person
+--     in two seats), V5 (Swearingen seated elsewhere), V6 (drift; House 66's vacancy date left), V7 (a new person's
+--     name), V8 (Senate 13 changed). Tool: .planning/research/bill-history/2-9/oh/controls_oh.py.
 
 BEGIN;
 
