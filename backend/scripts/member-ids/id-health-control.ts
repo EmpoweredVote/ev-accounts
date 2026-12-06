@@ -5,7 +5,7 @@
  *   npx tsx scripts/member-ids/id-health-control.ts
  *
  * Everything runs in ONE transaction that is always rolled back. The tampers touch only TEMP copies of the id map
- * and of politicians (id, full_name, bioguide_id); the real tables are only read.
+ * and of politicians (id, full_name); the real tables are only read.
  *
  *   1. Measures the real tables and prints the report.
  *   2. Measures the temp copies and requires the same counts (the copies are faithful), and requires the state
@@ -82,7 +82,6 @@ const TAMPERS: Tamper[] = [
     delta: { state_legislators_no_openstates: 1 },
   },
   {
-    // The column still holds the id, so "column differs from the map" moves with it: that is the right answer.
     name: "a sitting senator's bioguide id removed from the map",
     sql: `DELETE FROM idh_map WHERE id_type = 'bioguide' AND match_method = 'seat' AND politician_id = (
             SELECT m.politician_id FROM idh_map m
@@ -92,19 +91,13 @@ const TAMPERS: Tamper[] = [
              WHERE d.district_type = 'NATIONAL_UPPER' AND o.title NOT ILIKE 'Candidate for%'
                AND m.id_type = 'bioguide' AND m.match_method = 'seat'
              ORDER BY m.politician_id LIMIT 1)`,
-    delta: { congress_no_bioguide: 1, bioguide_column_differs: 1 },
+    delta: { congress_no_bioguide: 1 },
   },
   {
     name: 'one trusted LegiScan row marked as made by name',
     sql: `UPDATE idh_map SET match_method = 'name' WHERE id = (
             SELECT id FROM idh_map WHERE id_type = 'legiscan' AND match_method = 'id_crosswalk' ORDER BY id LIMIT 1)`,
     delta: { 'name_rows:legiscan': 1 },
-  },
-  {
-    name: "a politician's bioguide_id column changed so it no longer matches the map",
-    sql: `UPDATE idh_pol SET bioguide_id = 'X000000' WHERE id = (
-            SELECT politician_id FROM idh_map WHERE id_type = 'bioguide' AND match_method = 'seat' ORDER BY politician_id LIMIT 1)`,
-    delta: { bioguide_column_differs: 1 },
   },
 ];
 
@@ -133,7 +126,7 @@ async function main(): Promise<number> {
     for (const line of formatMemberIdHealth(real)) console.log(`  ${line}`);
 
     await client.query(`CREATE TEMP TABLE idh_map ON COMMIT DROP AS SELECT * FROM essentials.legislative_politician_id_map`);
-    await client.query(`CREATE TEMP TABLE idh_pol ON COMMIT DROP AS SELECT id, full_name, bioguide_id FROM essentials.politicians`);
+    await client.query(`CREATE TEMP TABLE idh_pol ON COMMIT DROP AS SELECT id, full_name FROM essentials.politicians`);
     // The real tables have these indexes; without them the copies' lookups run once per politician unindexed.
     await client.query(`CREATE INDEX ON idh_map (politician_id, id_type)`);
     await client.query(`CREATE INDEX ON idh_pol (id)`);
