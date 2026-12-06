@@ -1,0 +1,3541 @@
+{
+ "proposal": "data/legislative-service/2026-12-05-SD-proposal.json",
+ "source": "who sits: the South Dakota Legislature (Legislative Research Council) member list for the 2026 session (sdlegislature.gov/api/SessionMembers/Session/71, 101st Legislature; terms begin the first Monday of January, SDCL 3-1-2); service from 1997: the same API's member list for every regular and special session 1997-2026 (sdlegislature.gov/api/Sessions, api/SessionMembers/Session/<id>), joined by PersonId; service before 1997: the Legislature's historical listing of legislators (sdlegislature.gov/api/Historical/AllFlatMembers, matched by name and years) and each member's historical record (sdlegislature.gov/api/Historical/Member/<MemberId>, MemberServices by body and years)",
+ "checked": 105,
+ "tally": {
+  "person ON-ROSTER": 105,
+  "span OK": 120,
+  "span OUTSIDE": 12,
+  "person INCOMPLETE": 27
+ },
+ "notes": [
+  "SD lower 12 Greg Jamison: historical service 2021-2024 has body None; ignored",
+  "SD lower 12 Greg Jamison: the session lists have lower years [[2021, 2024]] that the historical record does not",
+  "SD lower 22 Lana Greenfield: PersonId 217 ['Greenfield, Brock L.'] sat in the same years; another person, not merged",
+  "SD lower 33 Phil Jensen: PersonId 340 ['Jensen, Alex P.'] sat in the same years; another person, not merged",
+  "SD upper 15 Jamie Smith: PersonId 383 ['Smith, V. J.'] sat in the same years; another person, not merged",
+  "SD upper 32 Helene Duhamel: the historical record has upper years [[2019, 2019]] that the session lists do not (not used)"
+ ],
+ "people": {
+  "e04535db-3dc2-4ae0-ae11-bafad642b2ee": {
+   "full_name": "Joy A. Hohn",
+   "seat": "upper-9",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4762/Detail",
+   "page_name": "Joy Hohn",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 23322 ['Hohn, Joy A.']: upper [[2025, 2026]] || historical MemberId 4029 (Hohn, Joy): S 2025-",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "9",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "fe1e34c7-cbd0-48c6-9c97-07adf1783178": {
+   "full_name": "Greg Blanc",
+   "seat": "upper-35",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4739/Detail",
+   "page_name": "Greg Blanc",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 23310 ['Blanc, Greg']: upper [[2025, 2026]] || historical MemberId 4027 (Blanc, Greg): S 2025-",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "35",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "466d2321-f7b1-440c-8a79-a1db264a4051": {
+   "full_name": "Ernie Otten",
+   "seat": "upper-6",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4798/Detail",
+   "page_name": "Ernie Otten",
+   "page_ranges": {
+    "upper": [
+     [
+      2013,
+      2020
+     ],
+     [
+      2025,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2021,
+      2024
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 283 ['Otten, Ernie']: lower [[2021, 2024]]; upper [[2013, 2020], [2025, 2026]] || historical MemberId 3862 (Otten, Ernie E.): S 2013-2020, H 2021-2024",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "6",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "6",
+     "service_start": "2021-01-12",
+     "start_precision": "day",
+     "service_end": "2025-01-13",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [
+    "upper from 2013",
+    "lower from 2021"
+   ],
+   "earliest_service": 2013
+  },
+  "3bd6b5be-33a9-4951-8472-2dcc6ed005ce": {
+   "full_name": "Larry P. Zikmund",
+   "seat": "upper-14",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4835/Detail",
+   "page_name": "Larry Zikmund",
+   "page_ranges": {
+    "upper": [
+     [
+      2021,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2015,
+      2020
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 342 ['Zikmund, Larry P.']: lower [[2015, 2020]]; upper [[2021, 2026]] || historical MemberId 3898 (Zikmund, Larry P.): H 2015-2020, S 2021-2024",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "14",
+     "service_start": "2021-01-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2015"
+   ],
+   "earliest_service": 2015
+  },
+  "4034d40e-6795-4413-b976-79ead3d3d7d1": {
+   "full_name": "Sam S. Marty",
+   "seat": "upper-28",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4784/Detail",
+   "page_name": "Sam Marty",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2015,
+      2022
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 336 ['Marty, Sam']: lower [[2015, 2022]]; upper [[2025, 2026]] || historical MemberId 3895 (Marty, Sam S.): H 2015-2022, S 2025-",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "28",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2015"
+   ],
+   "earliest_service": 2015
+  },
+  "58f81fda-dad1-40e1-b0ca-73e5be22f8e5": {
+   "full_name": "Arch Beal",
+   "seat": "upper-12",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4738/Detail",
+   "page_name": "Arch Beal",
+   "page_ranges": {
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2015,
+      2022
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 341 ['Beal, Arch']: lower [[2015, 2022]]; upper [[2023, 2026]] || historical MemberId 3899 (Beal, Arch E.): H 2015-2022, S 2023-",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "12",
+     "service_start": "2023-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "12",
+     "service_start": "2015-01-13",
+     "start_precision": "day",
+     "service_end": "2023-01-09",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [
+    "lower from 2015"
+   ],
+   "earliest_service": 2015
+  },
+  "5e84e518-91b9-41de-ae3b-370c1799462a": {
+   "full_name": "Sydney Davis",
+   "seat": "upper-17",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4743/Detail",
+   "page_name": "Sydney Davis",
+   "page_ranges": {
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2021,
+      2022
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 18402 ['Davis, Sydney']: lower [[2021, 2022]]; upper [[2023, 2026]] || historical MemberId 3986 (Davis, Sydney): H 2021-2022, S 2023-2024",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "17",
+     "service_start": "2023-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "17",
+     "service_start": "2021-01-12",
+     "start_precision": "day",
+     "service_end": "2023-01-09",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [
+    "lower from 2021"
+   ],
+   "earliest_service": 2021
+  },
+  "cc98e1a9-f3b0-4fd3-a31d-9edebb9ba318": {
+   "full_name": "Sue Peterson",
+   "seat": "upper-13",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4802/Detail",
+   "page_name": "Sue Peterson",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2017,
+      2024
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 362 ['Peterson, Sue']: lower [[2017, 2024]]; upper [[2025, 2026]] || historical MemberId 3934 (Peterson, Sue K.): H 2017-2022, S 2025-",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "13",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "13",
+     "service_start": "2017-01-10",
+     "start_precision": "day",
+     "service_end": "2025-01-13",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [
+    "lower from 2017"
+   ],
+   "earliest_service": 2017
+  },
+  "65305604-d0ae-4cf9-8e6e-ad26d6982b28": {
+   "full_name": "Carl Perry",
+   "seat": "upper-3",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4800/Detail",
+   "page_name": "Carl Perry",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2019,
+      2024
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 388 ['Perry, Carl']: lower [[2019, 2024]]; upper [[2025, 2026]] || historical MemberId 3942 (Perry, Carl E.): H 2019-2024, S 2025-",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "3",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "3",
+     "service_start": "2019-01-08",
+     "start_precision": "day",
+     "service_end": "2025-01-13",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [
+    "lower from 2019"
+   ],
+   "earliest_service": 2019
+  },
+  "270e2fd2-45bf-4325-ab38-9c9343a89b9e": {
+   "full_name": "Jamie Smith",
+   "seat": "upper-15",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4821/Detail",
+   "page_name": "Jamie Smith",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2017,
+      2022
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 364 ['Smith, Jamie']: lower [[2017, 2022]]; upper [[2025, 2026]] || historical MemberId 3935 (Smith, Jamie R.): H 2017-2022, S 2025-",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "15",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2017"
+   ],
+   "earliest_service": 2017
+  },
+  "92de0efc-b843-49f5-bcb1-ed841e032acf": {
+   "full_name": "Liz Larson",
+   "seat": "upper-10",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4781/Detail",
+   "page_name": "Liz Larson",
+   "page_ranges": {
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 21047 ['Larson, Liz']: upper [[2023, 2026]] || historical MemberId 4006 (Larson, Liz): S 2023-2024",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "10",
+     "service_start": "2023-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "4fa51dc0-c787-4671-a13a-d90d48edbee8": {
+   "full_name": "John Carley",
+   "seat": "upper-29",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4740/Detail",
+   "page_name": "John Carley",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 23298 ['Carley, John']: upper [[2025, 2026]] || historical MemberId 4028 (Carley, John): S 2025-",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "29",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "45dd32fc-49a2-4811-a331-1a07023adfc0": {
+   "full_name": "Glen Vilhauer",
+   "seat": "upper-5",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4827/Detail",
+   "page_name": "Glen Vilhauer",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 23309 ['Vilhauer, Glen']: upper [[2025, 2026]] || historical MemberId 4033 (Vilhauer, Glen): S 2025-",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "5",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "15cf4d93-2a79-48be-b9d6-5f9545c3cb32": {
+   "full_name": "Stephanie Sauder",
+   "seat": "upper-4",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4815/Detail",
+   "page_name": "Stephanie Sauder",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2023,
+      2024
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 21037 ['Sauder, Stephanie']: lower [[2023, 2024]]; upper [[2025, 2026]] || historical MemberId 4016 (Sauder, Stephanie): H 2023-2024, S 2025-",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "4",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "4",
+     "service_start": "2023-01-10",
+     "start_precision": "day",
+     "service_end": "2025-01-13",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [
+    "lower from 2023"
+   ],
+   "earliest_service": 2023
+  },
+  "19103966-3827-4234-8cb4-afdacb4569e7": {
+   "full_name": "Tom Pischke",
+   "seat": "upper-25",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4803/Detail",
+   "page_name": "Tom Pischke",
+   "page_ranges": {
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2017,
+      2022
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 368 ['Pischke, Tom']: lower [[2017, 2022]]; upper [[2023, 2026]] || historical MemberId 3921 (Pischke, Tom C.): H 2017-2022, S 2023-",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "25",
+     "service_start": "2023-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "25",
+     "service_start": "2017-01-10",
+     "start_precision": "day",
+     "service_end": "2023-01-09",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [
+    "lower from 2017"
+   ],
+   "earliest_service": 2017
+  },
+  "567014f7-69e4-45e2-93b0-53eea4e592fc": {
+   "full_name": "Red Dawn Foster",
+   "seat": "upper-27",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4751/Detail",
+   "page_name": "Red Dawn Foster",
+   "page_ranges": {
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 385 ['Foster, Red Dawn']: upper [[2019, 2026]] || historical MemberId 3962 (Foster, Red Dawn): S 2019-",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "27",
+     "service_start": "2019-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "386debb7-ed7f-4ca0-a695-5fdbfd3b7049": {
+   "full_name": "Chris Karr",
+   "seat": "upper-11",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4773/Detail",
+   "page_name": "Chris Karr",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2017,
+      2024
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 375 ['Karr, Chris']: lower [[2017, 2024]]; upper [[2025, 2026]] || historical MemberId 3929 (Karr, Chris G.): H 2017-2024, S 2025-",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "11",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "11",
+     "service_start": "2017-01-10",
+     "start_precision": "day",
+     "service_end": "2025-01-13",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [
+    "lower from 2017"
+   ],
+   "earliest_service": 2017
+  },
+  "fc4ae9e6-70ce-4f5c-b061-f0a49b401a6e": {
+   "full_name": "Brandon Wipf",
+   "seat": "upper-22",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4837/Detail",
+   "page_name": "Brandon Wipf",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 24673 ['Wipf, Brandon']: upper [[2025, 2026]] || historical MemberId 4059 (Wipf, Brandon): S 2025-2026",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "22",
+     "service_start": "2025-07-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "9c63a1c3-fdb6-4c6d-b085-66dfa3d32873": {
+   "full_name": "Randy Deibert",
+   "seat": "upper-31",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4745/Detail",
+   "page_name": "Randy Deibert",
+   "page_ranges": {
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 21030 ['Deibert, Randy']: upper [[2023, 2026]] || historical MemberId 3995 (Deibert, Randy): S 2023-",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "31",
+     "service_start": "2023-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "1325f88c-f1d1-40d5-acc6-4292d983a672": {
+   "full_name": "Kevin D. Jensen",
+   "seat": "upper-16",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4769/Detail",
+   "page_name": "Kevin Jensen",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2017,
+      2024
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 365 ['Jensen, Kevin D.']: lower [[2017, 2024]]; upper [[2025, 2026]] || historical MemberId 3925 (Jensen, Kevin D.): H 2017-2024, S 2025-",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "16",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "16",
+     "service_start": "2017-01-10",
+     "start_precision": "day",
+     "service_end": "2025-01-13",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [
+    "lower from 2017"
+   ],
+   "earliest_service": 2017
+  },
+  "cc12ccca-92ba-4428-affe-6c87cdd9b16a": {
+   "full_name": "Helene Duhamel",
+   "seat": "upper-32",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4748/Detail",
+   "page_name": "Helene Duhamel",
+   "page_ranges": {
+    "upper": [
+     [
+      2020,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 15172 ['Duhamel, Helene']: upper [[2020, 2026]] || historical MemberId 3966 (Duhamel, Helene): S 2019-2024",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "32",
+     "service_start": "2019-12-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2020
+  },
+  "9c757796-c722-418f-a0dc-f0e1eac74fee": {
+   "full_name": "Lauren Nelson",
+   "seat": "upper-18",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4794/Detail",
+   "page_name": "Lauren Nelson",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 23301 ['Nelson, Lauren']: upper [[2025, 2026]] || historical MemberId 4032 (Nelson, Lauren): S 2025-",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "18",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "6979c638-2800-48f4-9263-dd6f04726842": {
+   "full_name": "Taffy Howard",
+   "seat": "upper-34",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4763/Detail",
+   "page_name": "Taffy Howard",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2017,
+      2022
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 373 ['Howard, Taffy']: lower [[2017, 2022]]; upper [[2025, 2026]] || historical MemberId 3924 (Howard, Taffy D.): H 2017-2022, S 2025-",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "34",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2017"
+   ],
+   "earliest_service": 2017
+  },
+  "6621b866-c78f-4d9f-bed5-68cced246bcf": {
+   "full_name": "Tamara R. Grove",
+   "seat": "upper-26",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4756/Detail",
+   "page_name": "Tamara Grove",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 23317 ['Grove, Tamara R.']: upper [[2025, 2026]] || historical MemberId 4036 (Grove, Tamara R): S 2025-",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "26",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "a5b13975-9d87-4808-9fff-7b94647fb53c": {
+   "full_name": "Curt Voight",
+   "seat": "upper-33",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4828/Detail",
+   "page_name": "Curt Voight",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 23306 ['Voight, Curt']: upper [[2025, 2026]] || historical MemberId 4034 (Voight, Curt): S 2025-",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "33",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "3e7cce6f-c393-4d3b-be27-f13e079fa502": {
+   "full_name": "Paul R. Miskimins",
+   "seat": "upper-20",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4788/Detail",
+   "page_name": "Paul Miskimins",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2019,
+      2022
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 396 ['Miskimins, Paul R.']: lower [[2019, 2022]]; upper [[2025, 2026]] || historical MemberId 3961 (Miskimins, Paul R.): H 2019-2022, S 2025-",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "20",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2019"
+   ],
+   "earliest_service": 2019
+  },
+  "bfaca94d-1566-46c4-b672-44f815a82142": {
+   "full_name": "Mark Lapka",
+   "seat": "upper-23",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4780/Detail",
+   "page_name": "Mark Lapka",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 23302 ['Lapka, Mark']: upper [[2025, 2026]] || historical MemberId 4031 (Lapka, Mark): S 2025-",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "23",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "328e4124-f3b6-45ae-ad40-e34271c666a0": {
+   "full_name": "Mykala Voita",
+   "seat": "upper-21",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4829/Detail",
+   "page_name": "Mykala Voita",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 23303 ['Voita, Mykala']: upper [[2025, 2026]] || historical MemberId 4035 (Voita, Mykala): S 2025-",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "21",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "4562b7d7-32df-49a9-b038-e606c881a645": {
+   "full_name": "Amber Hulse",
+   "seat": "upper-30",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4765/Detail",
+   "page_name": "Amber Hulse",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 23305 ['Hulse, Amber']: upper [[2025, 2026]] || historical MemberId 4030 (Hulse, Amber): S 2025-",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "30",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "e08d2bf2-a03e-406d-9d36-223d296fe020": {
+   "full_name": "Jim Mehlhaff",
+   "seat": "upper-24",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4787/Detail",
+   "page_name": "Jim Mehlhaff",
+   "page_ranges": {
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 21042 ['Mehlhaff, Jim']: upper [[2023, 2026]] || historical MemberId 4009 (Mehlhaff, Jim): S 2023-",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "24",
+     "service_start": "2023-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "460b98e7-1199-4420-8805-f17a91479dd3": {
+   "full_name": "Michael H. Rohl",
+   "seat": "upper-1",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4814/Detail",
+   "page_name": "Michael Rohl",
+   "page_ranges": {
+    "upper": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 18420 ['Rohl, Michael H.']: upper [[2021, 2026]] || historical MemberId 3978 (Rohl, Michael H.): S 2021-2024",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "1",
+     "service_start": "2021-01-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "b10d0b4c-93f6-4ea5-a7ca-00aab065a2b8": {
+   "full_name": "Steve Kolbeck",
+   "seat": "upper-2",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4777/Detail",
+   "page_name": "Steve Kolbeck",
+   "page_ranges": {
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 21035 ['Kolbeck, Steve']: upper [[2023, 2026]] || historical MemberId 4002 (Kolbeck, Steve): S 2023-2024",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "2",
+     "service_start": "2023-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "20d569c0-435f-4f24-b22a-f0479f863605": {
+   "full_name": "Tim S. Reed",
+   "seat": "upper-7",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4807/Detail",
+   "page_name": "Tim Reed",
+   "page_ranges": {
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2017,
+      2022
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 358 ['Reed, Tim S.']: lower [[2017, 2022]]; upper [[2023, 2026]] || historical MemberId 3918 (Reed, Tim S.): H 2017-2022, S 2023-2024",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "7",
+     "service_start": "2023-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "7",
+     "service_start": "2017-01-10",
+     "start_precision": "day",
+     "service_end": "2023-01-09",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [
+    "lower from 2017"
+   ],
+   "earliest_service": 2017
+  },
+  "2027f9ec-fdeb-4b7f-a1d4-31b596c0a81d": {
+   "full_name": "Casey Crabtree",
+   "seat": "upper-8",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4741/Detail",
+   "page_name": "Casey Crabtree",
+   "page_ranges": {
+    "upper": [
+     [
+      2020,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 16379 ['Crabtree, Casey']: upper [[2020, 2026]] || historical MemberId 3970 (Crabtree, Casey): S 2020-2024",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "8",
+     "service_start": "2020-07-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2020
+  },
+  "e80c2c4a-3f78-4cdd-901f-58abe4bf7fda": {
+   "full_name": "Kyle Schoenfish",
+   "seat": "upper-19",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4817/Detail",
+   "page_name": "Kyle Schoenfish",
+   "page_ranges": {
+    "upper": [
+     [
+      2020,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2013,
+      2019
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 306 ['Schoenfish, Kyle']: lower [[2013, 2019]]; upper [[2020, 2026]] || historical MemberId 3853 (Schoenfish, Kyle R.): H 2013-2019, S 2020-2024",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "19",
+     "service_start": "2020-01-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "19",
+     "service_start": "2013-01-11",
+     "start_precision": "day",
+     "service_end": "2020-01-06",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [
+    "lower from 2013"
+   ],
+   "earliest_service": 2013
+  },
+  "56997ab9-f6ec-4f18-b2d2-1cbef66398e4": {
+   "full_name": "Eric Emery",
+   "seat": "lower-26A",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4749/Detail",
+   "page_name": "Eric Emery",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 21051 ['Emery, Eric']: lower [[2023, 2026]] || historical MemberId 3998 (Emery, Eric E.): H 2023-",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "26A",
+     "service_start": "2023-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "5432c021-1820-47f8-9a05-beb82d1351bf": {
+   "full_name": "Rebecca Reimer",
+   "seat": "lower-26B",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4809/Detail",
+   "page_name": "Rebecca Reimer",
+   "page_ranges": {
+    "lower": [
+     [
+      2018,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 380 ['Reimer, Rebecca']: lower [[2018, 2026]] || historical MemberId 3939 (Reimer, Rebecca L.): H 2018-2026, S 2027-",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "26B",
+     "service_start": "2018-08-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2018
+  },
+  "3fad3b88-7e48-4cce-ae7c-8b79de50ee0f": {
+   "full_name": "Jana Hunt",
+   "seat": "lower-28A",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4766/Detail",
+   "page_name": "Jana Hunt",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 23319 ['Hunt, Jana']: lower [[2025, 2026]] || historical MemberId 4041 (Hunt, Jana): H 2025-",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "28A",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "a946db72-9cf8-4fae-8abd-f81a58c750fc": {
+   "full_name": "Travis Ismay",
+   "seat": "lower-28B",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4767/Detail",
+   "page_name": "Travis Ismay",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 23324 ['Ismay, Travis']: lower [[2025, 2026]] || historical MemberId 4042 (Ismay, Travis): H 2025-",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "28B",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "43eb752a-102c-4be2-a4c6-ed63d0505cec": {
+   "full_name": "Kent Roe",
+   "seat": "lower-4",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4813/Detail",
+   "page_name": "Kent Roe",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 23314 ['Roe, Kent']: lower [[2025, 2026]] || historical MemberId 4051 (Roe, Kent): H 2025-",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "4",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "62eee7ac-4406-46b4-9927-d5e92cb12027": {
+   "full_name": "Dylan C. Jordan",
+   "seat": "lower-4",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4771/Detail",
+   "page_name": "Dylan Jordan",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 23315 ['Jordan, Dylan C.']: lower [[2025, 2026]] || historical MemberId 4043 (Jordan, Dylan C): H 2025-",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "4",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "2cb67be6-dc31-452a-9f2b-51ce84a28e31": {
+   "full_name": "Peri Pourier",
+   "seat": "lower-27",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4804/Detail",
+   "page_name": "Peri Pourier",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 398 ['Pourier, Peri']: lower [[2019, 2026]] || historical MemberId 3955 (Pourier, Peri R.): H 2019-2024",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "27",
+     "service_start": "2019-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "083abaa4-eed0-4dd0-9143-924f73f1925a": {
+   "full_name": "Liz M. May",
+   "seat": "lower-27",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4786/Detail",
+   "page_name": "Liz May",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2018
+     ],
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 18421 ['May, Liz M.']: lower [[2021, 2026]] || historical MemberId 3872 (May, Elizabeth (Liz)): H 2013-2018, H 2021-2024 || merged PersonId 313 ['May, Elizabeth'] lower [[2013, 2018]]",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "27",
+     "service_start": "2021-01-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "27",
+     "service_start": "2013-01-11",
+     "start_precision": "day",
+     "service_end": "2019-01-07",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "681707fe-8745-42c6-9ee4-5b70bff02061": {
+   "full_name": "Tesa Schwans",
+   "seat": "lower-9",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4818/Detail",
+   "page_name": "Tesa Schwans",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 23318 ['Schwans, Tesa']: lower [[2025, 2026]] || historical MemberId 4052 (Schwans, Tesa): H 2025-",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "9",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "f05f4a91-c897-4a55-8fce-664b2a5bea4a": {
+   "full_name": "Bethany Soye",
+   "seat": "lower-9",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4822/Detail",
+   "page_name": "Bethany Soye",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 18411 ['Soye, Bethany']: lower [[2021, 2026]] || historical MemberId 3987 (Soye, Bethany): H 2021-",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "9",
+     "service_start": "2021-01-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "2bce9fe5-2b9f-45dc-8c3d-0571144876ae": {
+   "full_name": "Chris Kassin",
+   "seat": "lower-17",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4774/Detail",
+   "page_name": "Chris Kassin",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 21044 ['Kassin, Chris']: lower [[2023, 2026]] || historical MemberId 4001 (Kassin, Chris): H 2023-2024",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "17",
+     "service_start": "2023-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "d156d3a7-6383-4926-8628-713e805c5d42": {
+   "full_name": "William Shorma",
+   "seat": "lower-17",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4819/Detail",
+   "page_name": "William Shorma",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ],
+    "upper": [
+     [
+      2015,
+      2016
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 344 ['Shorma, William']: lower [[2023, 2026]]; upper [[2015, 2016]] || historical MemberId 3904 (Shorma, William J.): S 2015-2016, H 2023-2024",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "17",
+     "service_start": "2023-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "upper from 2015"
+   ],
+   "earliest_service": 2015
+  },
+  "1d55919c-7451-495a-81b3-1f29921a6abe": {
+   "full_name": "Lana J. Greenfield",
+   "seat": "lower-22",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4755/Detail",
+   "page_name": "Lana Greenfield",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2022
+     ],
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 327 ['Greenfield, Lana J.']: lower [[2015, 2022], [2025, 2026]] || historical MemberId 3888 (Greenfield, Lana J.): H 2015-2022, H 2025-",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "22",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "2",
+     "service_start": "2015-01-13",
+     "start_precision": "day",
+     "service_end": "2023-01-09",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "9d5f9a77-cff3-4c99-95e1-f70f528d58df": {
+   "full_name": "Kevin Van Diepen",
+   "seat": "lower-22",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4825/Detail",
+   "page_name": "Kevin Van Diepen",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 23304 ['Van Diepen, Kevin']: lower [[2025, 2026]] || historical MemberId 4053 (Van Diepen, Kevin): H 2025-",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "22",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "2b617d9e-0db8-41b8-bbbb-c2b779e2271b": {
+   "full_name": "Trish Ladner",
+   "seat": "lower-30",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4779/Detail",
+   "page_name": "Trish Ladner",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 18417 ['Ladner, Trish']: lower [[2021, 2026]] || historical MemberId 3977 (Ladner, Trish): H 2021-2024",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "30",
+     "service_start": "2021-01-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "2dfc4c6b-452b-48a5-bc92-cf1f29908e5b": {
+   "full_name": "Tim Goodwin",
+   "seat": "lower-30",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4753/Detail",
+   "page_name": "Tim Goodwin",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2022
+     ],
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 371 ['Goodwin, Tim']: lower [[2017, 2022], [2025, 2026]] || historical MemberId 3910 (Goodwin, Tim R.): H 2017-2022, H 2025-",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "30",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2017"
+   ],
+   "earliest_service": 2017
+  },
+  "0a70f3f7-f4fe-4a96-b563-924762287714": {
+   "full_name": "Jeff Bathke",
+   "seat": "lower-20",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4736/Detail",
+   "page_name": "Jeff Bathke",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 23295 ['Bathke, Jeff']: lower [[2025, 2026]] || historical MemberId 4038 (Bathke, Jeff): H 2025-",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "20",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "2a9a6091-c497-47f1-bb05-5340749085af": {
+   "full_name": "Kaley Nolz",
+   "seat": "lower-20",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4795/Detail",
+   "page_name": "Kaley Nolz",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 23296 ['Nolz, Kaley']: lower [[2025, 2026]] || historical MemberId 4048 (Nolz, Kaley): H 2025-",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "20",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "1254f42b-3ff8-4ebe-becd-4e8db17207b6": {
+   "full_name": "Roger DeGroot",
+   "seat": "lower-7",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4744/Detail",
+   "page_name": "Roger DeGroot",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 21031 ['DeGroot, Roger']: lower [[2023, 2026]] || historical MemberId 3994 (DeGroot, Roger): H 2023-2024",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "7",
+     "service_start": "2023-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "e5f6b71d-1a5d-4a54-af9c-baf90b0bbcb8": {
+   "full_name": "Mellissa Heermann",
+   "seat": "lower-7",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4760/Detail",
+   "page_name": "Mellissa Heermann",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 21032 ['Heermann, Mellissa']: lower [[2023, 2026]] || historical MemberId 3999 (Heermann, Mellisa): H 2023-2024",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "7",
+     "service_start": "2023-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "06b990f8-dc71-4ab6-bcab-fe407ecab565": {
+   "full_name": "Drew Peterson",
+   "seat": "lower-19",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4801/Detail",
+   "page_name": "Drew Peterson",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 21022 ['Peterson, Drew']: lower [[2023, 2026]] || historical MemberId 4013 (Peterson, Drew): H 2023-",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "19",
+     "service_start": "2023-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "5a97fda6-28f3-48f1-b69b-1739ff8ed841": {
+   "full_name": "Jessica Bahmuller",
+   "seat": "lower-19",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4735/Detail",
+   "page_name": "Jessica Bahmuller",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 21023 ['Bahmuller, Jessica']: lower [[2023, 2026]] || historical MemberId 3992 (Bahmuller, Jessica): H 2023-",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "19",
+     "service_start": "2023-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "d2e6de1d-9319-46e5-a97e-333e94ccca15": {
+   "full_name": "Karla J. Lems",
+   "seat": "lower-16",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4782/Detail",
+   "page_name": "Karla Lems",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 21025 ['Lems, Karla J.']: lower [[2023, 2026]] || historical MemberId 4007 (Lems, Karla J.): H 2023-2024",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "16",
+     "service_start": "2023-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "39a2ddba-3f0f-4a0f-bf6b-3e1108b7a976": {
+   "full_name": "John Shubeck",
+   "seat": "lower-16",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4947/Detail",
+   "page_name": "John Shubeck",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 24759 ['Shubeck, John']: lower [[2025, 2026]] || historical MemberId 4057 (Shubeck, John): H 2025-2026",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "16",
+     "service_start": "2025-09-17",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "2112cab0-4ef4-47b1-bfae-27260e001619": {
+   "full_name": "Kadyn Wittman",
+   "seat": "lower-15",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4834/Detail",
+   "page_name": "Kadyn Wittman",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 21043 ['Wittman, Kadyn']: lower [[2023, 2026]] || historical MemberId 4022 (Wittman, Kadyn): H 2023-",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "15",
+     "service_start": "2023-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "61265798-4416-46cf-8031-2677fa81c20b": {
+   "full_name": "Erik Muckey",
+   "seat": "lower-15",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4791/Detail",
+   "page_name": "Erik Muckey",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 23320 ['Muckey, Erik']: lower [[2025, 2026]] || historical MemberId 4047 (Muckey, Erik): H 2025-",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "15",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "0ecc467e-0207-4b66-ba70-4276e276553c": {
+   "full_name": "Terri Jorgenson",
+   "seat": "lower-29",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4772/Detail",
+   "page_name": "Terri Jorgenson",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 23311 ['Jorgenson, Terri']: lower [[2025, 2026]] || historical MemberId 4044 (Jorgenson, Terri): H 2025-",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "29",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "23bd785c-f2f8-4df4-8045-71420a34ad67": {
+   "full_name": "Kathy Rice",
+   "seat": "lower-29",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4811/Detail",
+   "page_name": "Kathy Rice",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 23312 ['Rice, Kathy']: lower [[2025, 2026]] || historical MemberId 4049 (Rice, Kathy): H 2025-",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "29",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "dd859f6d-b084-4510-a67e-71224cee0de0": {
+   "full_name": "Nick Fosness",
+   "seat": "lower-1",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4839/Detail",
+   "page_name": "Nick Fosness",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 24697 ['Fosness, Nick']: lower [[2025, 2026]] || historical MemberId 4058 (Fosness, Nick): H 2025-2026",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "1",
+     "service_start": "2025-08-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "405844d0-9473-4495-996b-cc5db475c617": {
+   "full_name": "Logan Manhart",
+   "seat": "lower-1",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4783/Detail",
+   "page_name": "Logan Manhart",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 23292 ['Manhart, Logan']: lower [[2025, 2026]] || historical MemberId 4046 (Manhart, Logan): H 2025-",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "1",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "76c1003d-23ee-45f3-bf1c-a3436f6e852f": {
+   "full_name": "Heather Baxter",
+   "seat": "lower-34",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4737/Detail",
+   "page_name": "Heather Baxter",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 23321 ['Baxter, Heather']: lower [[2025, 2026]] || historical MemberId 4039 (Baxter, Heather): H 2025-",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "34",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "c9ebe16c-80f1-40a3-82c2-ed3ccf2e3471": {
+   "full_name": "Mike Derby",
+   "seat": "lower-34",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4746/Detail",
+   "page_name": "Mike Derby",
+   "page_ranges": {
+    "lower": [
+     [
+      1997,
+      2002
+     ],
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 18409 ['Derby, Mike']: lower [[2021, 2026]] || historical MemberId 2814 (Derby, Michael P.): H 1997-2002, H 2021-2024 || merged PersonId 16431 ['Derby, Michael'] lower [[1997, 2002]]",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "34",
+     "service_start": "2021-01-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 1997"
+   ],
+   "earliest_service": 1997
+  },
+  "ed3f6553-a15d-4ab0-98a1-c1d1a96f2789": {
+   "full_name": "Tim Czmowski",
+   "seat": "lower-6",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4742/Detail",
+   "page_name": "Tim Czmowski",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 24354 ['Czmowski, Tim']: lower [[2025, 2026]] || historical MemberId 4055 (Czmowski, Tim): H 2025-2026",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "6",
+     "service_start": "2025-02-18",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "9aaa2b94-43e9-4cee-a876-4e8b319349f8": {
+   "full_name": "Aaron Aylward",
+   "seat": "lower-6",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4734/Detail",
+   "page_name": "Aaron Aylward",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 18405 ['Aylward, Aaron']: lower [[2021, 2026]] || historical MemberId 3972 (Aylward, Aaron): H 2021-2024",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "6",
+     "service_start": "2021-01-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "dc950fc0-2665-4474-a8eb-c06504c8bc4f": {
+   "full_name": "Julie Auch",
+   "seat": "lower-18",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4733/Detail",
+   "page_name": "Julie Auch",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 21027 ['Auch, Julie']: lower [[2023, 2026]] || historical MemberId 3990 (Auch, Julie K.): H 2023-2024",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "18",
+     "service_start": "2023-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "6c040c7b-81b4-4c06-879d-aaf918db2f90": {
+   "full_name": "Mike Stevens",
+   "seat": "lower-18",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4823/Detail",
+   "page_name": "Mike Stevens",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2018
+     ],
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 305 ['Stevens, Mike']: lower [[2013, 2018], [2021, 2026]] || historical MemberId 3874 (Stevens, Mike D.): H 2013-2018, H 2021-2024",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "18",
+     "service_start": "2021-01-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "18",
+     "service_start": "2013-01-11",
+     "start_precision": "day",
+     "service_end": "2019-01-07",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "0f39be61-4c8b-4f8e-8898-a5af1a84e79a": {
+   "full_name": "Tony Randolph",
+   "seat": "lower-35",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4805/Detail",
+   "page_name": "Tony Randolph",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 403 ['Randolph, Tony']: lower [[2019, 2026]] || historical MemberId 3949 (Randolph, Tony E.): H 2019-2024",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "35",
+     "service_start": "2019-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "e1d160b4-80c5-4d2d-8ed3-48bcdc4885c6": {
+   "full_name": "Tina L. Mulally",
+   "seat": "lower-35",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4792/Detail",
+   "page_name": "Tina Mulally",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 402 ['Mulally, Tina L.']: lower [[2019, 2026]] || historical MemberId 3947 (Mulally, Tina L.): H 2019-2024",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "35",
+     "service_start": "2019-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "12448b5c-a615-43e6-a2b5-a34aba39f572": {
+   "full_name": "Brandei Schaefbauer",
+   "seat": "lower-3",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4816/Detail",
+   "page_name": "Brandei Schaefbauer",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 21026 ['Schaefbauer, Brandei']: lower [[2023, 2026]] || historical MemberId 4017 (Schaefbauer, Brandei): H 2023-",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "3",
+     "service_start": "2023-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "7c5e90ca-bd95-4d2e-a2da-e31d5a5c1f67": {
+   "full_name": "Al Novstrup",
+   "seat": "lower-3",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4796/Detail",
+   "page_name": "Al Novstrup",
+   "page_ranges": {
+    "lower": [
+     [
+      2003,
+      2008
+     ],
+     [
+      2015,
+      2016
+     ],
+     [
+      2025,
+      2026
+     ]
+    ],
+    "upper": [
+     [
+      2009,
+      2014
+     ],
+     [
+      2017,
+      2024
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 216 ['Novstrup, Al']: lower [[2003, 2008], [2015, 2016], [2025, 2026]]; upper [[2009, 2014], [2017, 2024]] || historical MemberId 3724 (Novstrup, Allan (Al) Ray): H 2003-2008, S 2009-2014, H 2015-2016, S 2017-2024, H 2025-",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "3",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "3",
+     "service_start": "2023-01-10",
+     "start_precision": "day",
+     "service_end": "2025-01-14",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "3",
+     "service_start": "2021-01-12",
+     "start_precision": "day",
+     "service_end": "2023-01-10",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "3",
+     "service_start": "2019-01-08",
+     "start_precision": "day",
+     "service_end": "2021-01-12",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "3",
+     "service_start": "2017-01-10",
+     "start_precision": "day",
+     "service_end": "2019-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "3",
+     "service_start": "2015-01-13",
+     "start_precision": "day",
+     "service_end": "2017-01-10",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "3",
+     "service_start": "2013-01-08",
+     "start_precision": "day",
+     "service_end": "2015-01-13",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "3",
+     "service_start": "2011-01-11",
+     "start_precision": "day",
+     "service_end": "2013-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "3",
+     "service_start": "2009-01-13",
+     "start_precision": "day",
+     "service_end": "2011-01-11",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2003"
+   ],
+   "earliest_service": 2003
+  },
+  "c1d91b99-d727-4110-9792-c31f475d81e2": {
+   "full_name": "Marty Overweg",
+   "seat": "lower-21",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4799/Detail",
+   "page_name": "Marty Overweg",
+   "page_ranges": {
+    "lower": [
+     [
+      2020,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 15230 ['Overweg, Marty']: lower [[2020, 2026]] || historical MemberId 3968 (Overweg, Marty): H 2020-",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "21",
+     "service_start": "2023-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "19",
+     "service_start": "2020-01-06",
+     "start_precision": "day",
+     "service_end": "2023-01-09",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2020
+  },
+  "69d20ab4-17a4-4a6f-8a85-15b9eb07bdb8": {
+   "full_name": "Jim Halverson",
+   "seat": "lower-21",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4757/Detail",
+   "page_name": "Jim Halverson",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 23313 ['Halverson, Jim']: lower [[2025, 2026]] || historical MemberId 4025 (Halverson, Jim): H 2025-",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "21",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "85e164a2-7744-4005-9282-456f3827df65": {
+   "full_name": "Spencer Gosch",
+   "seat": "lower-23",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4754/Detail",
+   "page_name": "Spencer Gosch",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2022
+     ],
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 350 ['Gosch, Spencer']: lower [[2017, 2022], [2025, 2026]] || historical MemberId 3915 (Gosch, Spencer R.): H 2017-2022, H 2025-",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "23",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2017"
+   ],
+   "earliest_service": 2017
+  },
+  "55b13d36-8c75-46d8-88f7-930f8542d305": {
+   "full_name": "Scott Moore",
+   "seat": "lower-23",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4789/Detail",
+   "page_name": "Scott Moore",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 21050 ['Moore, Scott']: lower [[2023, 2026]] || historical MemberId 4010 (Moore, Scott): H 2023-2024",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "23",
+     "service_start": "2023-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "5b8aed98-d7e6-47d4-b9db-5e8dc5922c11": {
+   "full_name": "Steve Duffy",
+   "seat": "lower-32",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4747/Detail",
+   "page_name": "Steve Duffy",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 21049 ['Duffy, Steve']: lower [[2023, 2026]] || historical MemberId 3997 (Duffy, Steve): H 2023-2024",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "32",
+     "service_start": "2023-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "286085dd-ac85-4b22-bbb5-3fd23eeb3645": {
+   "full_name": "Nicole Uhre-Balk",
+   "seat": "lower-32",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4824/Detail",
+   "page_name": "Nicole Uhre-Balk",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 23299 ['Uhre-Balk, Nicole']: lower [[2025, 2026]] || historical MemberId 4024 (Uhre-Balk, Nicole): H 2025-",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "32",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "1babfc4d-bbd5-44f9-ac8f-48f256c66ae7": {
+   "full_name": "Erin Healy",
+   "seat": "lower-10",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4759/Detail",
+   "page_name": "Erin Healy",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 393 ['Healy, Erin']: lower [[2019, 2026]] || historical MemberId 3956 (Healy, Erin K.): H 2019-",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "10",
+     "service_start": "2023-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "14",
+     "service_start": "2019-01-08",
+     "start_precision": "day",
+     "service_end": "2023-01-09",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "36f88610-2d75-4604-8c05-ef7870657239": {
+   "full_name": "Bobbi L. Andera",
+   "seat": "lower-10",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4731/Detail",
+   "page_name": "Bobbi Andera",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 23316 ['Andera, Bobbi L.']: lower [[2025, 2026]] || historical MemberId 4037 (Andera, Bobbi L): H 2025-",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "10",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "a84ab96c-ab1d-4020-af32-02bc5a7a7a0c": {
+   "full_name": "Jack R. Kolbeck",
+   "seat": "lower-13",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4776/Detail",
+   "page_name": "Jack Kolbeck",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ],
+    "upper": [
+     [
+      2017,
+      2024
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 363 ['Kolbeck, Jack R.']: lower [[2025, 2026]]; upper [[2017, 2024]] || historical MemberId 3917 (Kolbeck, Jack R.): S 2017-2024, H 2025-2026",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "13",
+     "service_start": "2025-02-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "13",
+     "service_start": "2017-01-10",
+     "start_precision": "day",
+     "service_end": "2025-01-13",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "9557fa4e-9922-4537-86a9-517e1f88f0ee": {
+   "full_name": "John Hughes",
+   "seat": "lower-13",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4764/Detail",
+   "page_name": "John Hughes",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 23297 ['Hughes, John']: lower [[2025, 2026]] || historical MemberId 4026 (Hughes, John R.): H 2025-",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "13",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "9fda0982-9faa-42fc-971b-6bd44ddab894": {
+   "full_name": "Taylor Rehfeldt",
+   "seat": "lower-14",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4808/Detail",
+   "page_name": "Taylor Rehfeldt",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 18416 ['Rehfeldt, Taylor']: lower [[2021, 2026]] || historical MemberId 3988 (Rehfeldt, Taylor): H 2021-2024",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "14",
+     "service_start": "2021-01-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "027a721c-02ce-48ac-9bd6-32f72e16dbb0": {
+   "full_name": "Tony Kayser",
+   "seat": "lower-14",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4775/Detail",
+   "page_name": "Tony Kayser",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 23323 ['Kayser, Tony']: lower [[2025, 2026]] || historical MemberId 4045 (Kayser, Tony): H 2025-",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "14",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "19d99ac3-ad49-4ad8-9659-ac4d0a28c725": {
+   "full_name": "Jon Hansen",
+   "seat": "lower-25",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4758/Detail",
+   "page_name": "Jon Hansen",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2013
+     ],
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 280 ['Hansen, Jon']: lower [[2011, 2013], [2019, 2026]] || historical MemberId 3837 (Hansen, Jon D.): H 2011-2013, H 2019-",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "25",
+     "service_start": "2019-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2011"
+   ],
+   "earliest_service": 2011
+  },
+  "63b5257d-b627-4316-acb8-5818c98f4bdc": {
+   "full_name": "Leslie J. Heinemann",
+   "seat": "lower-25",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4761/Detail",
+   "page_name": "Leslie Heinemann",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2018
+     ],
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 23300 ['Heinemann, Leslie J.']: lower [[2025, 2026]] || historical MemberId 3857 (Heinemann, Leslie J.): H 2013-2018, H 2025- || merged PersonId 293 ['Heinemann, Leslie J.'] lower [[2013, 2018]]",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "25",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2013"
+   ],
+   "earliest_service": 2013
+  },
+  "003ecd80-7d79-4f73-8e47-29a506f7a407": {
+   "full_name": "Will Mortenson",
+   "seat": "lower-24",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4790/Detail",
+   "page_name": "Will Mortenson",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 18407 ['Mortenson, Will']: lower [[2021, 2026]] || historical MemberId 3971 (Mortenson, Will): H 2021-2024",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "24",
+     "service_start": "2021-01-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "770743ba-b029-439a-9dc4-0cad030003a6": {
+   "full_name": "Mike Weisgram",
+   "seat": "lower-24",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4832/Detail",
+   "page_name": "Mike Weisgram",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 18408 ['Weisgram, Mike']: lower [[2021, 2026]] || historical MemberId 3982 (Weisgram, Mike): H 2021-2024",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "24",
+     "service_start": "2021-01-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "831308dd-ee45-4f6a-8be3-1b20d744618f": {
+   "full_name": "Greg Jamison",
+   "seat": "lower-12",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4768/Detail",
+   "page_name": "Greg Jamison",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2018
+     ],
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 361 ['Jamison, Greg']: lower [[2017, 2018], [2021, 2026]] || historical MemberId 3928 (Jamison, Greg): H 2017-2018, None 2021-2024, H 2025-",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "12",
+     "service_start": "2021-01-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "12",
+     "service_start": "2017-01-10",
+     "start_precision": "day",
+     "service_end": "2019-01-07",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "28d373b9-2422-41bc-a165-3fc98fd2f18f": {
+   "full_name": "Amber Arlint",
+   "seat": "lower-12",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4732/Detail",
+   "page_name": "Amber Arlint",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 21038 ['Arlint, Amber']: lower [[2023, 2026]] || historical MemberId 3989 (Arlint, Amber): H 2023-2024",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "12",
+     "service_start": "2023-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "4987fb3a-bbc3-4af1-b612-f5dc67ff617a": {
+   "full_name": "Keri K. Weems",
+   "seat": "lower-11",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4831/Detail",
+   "page_name": "Keri Weems",
+   "page_ranges": {
+    "lower": [
+     [
+      2003,
+      2008
+     ],
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 118 ['Weems, Keri K.']: lower [[2003, 2008], [2025, 2026]] || historical MemberId 3736 (Weems, Keri K.): H 2003-2008, H 2025-",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "11",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2003"
+   ],
+   "earliest_service": 2003
+  },
+  "d7c1771b-9c9b-47b0-ad2f-9fd3c488b365": {
+   "full_name": "Brian Mulder",
+   "seat": "lower-11",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4793/Detail",
+   "page_name": "Brian Mulder",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 21029 ['Mulder, Brian']: lower [[2023, 2026]] || historical MemberId 4011 (Mulder, Brian): H 2023-2024",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "11",
+     "service_start": "2023-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "771cc3de-6bc2-480e-b892-6d439cdc5966": {
+   "full_name": "Josephine Garcia",
+   "seat": "lower-5",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4752/Detail",
+   "page_name": "Josephine Garcia",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 23308 ['Garcia, Josephine']: lower [[2025, 2026]] || historical MemberId 4040 (Garcia, Josephine): H 2025-",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "5",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "ad8fc790-8a00-4ef8-bcd5-f6e707c89f2c": {
+   "full_name": "Matt Roby",
+   "seat": "lower-5",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4812/Detail",
+   "page_name": "Matt Roby",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 23307 ['Roby, Matt']: lower [[2025, 2026]] || historical MemberId 4050 (Roby, Matt): H 2025-",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "5",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "16c1d6f9-655d-45f9-9a02-5cf65e89b750": {
+   "full_name": "Curt Massie",
+   "seat": "lower-33",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4785/Detail",
+   "page_name": "Curt Massie",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 21033 ['Massie, Curt']: lower [[2023, 2026]] || historical MemberId 4008 (Massie, Curt): H 2023-2024",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "33",
+     "service_start": "2023-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "fdaf2abe-71aa-45f0-b13f-5a29651dc993": {
+   "full_name": "Phil Jensen",
+   "seat": "lower-33",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4770/Detail",
+   "page_name": "Phil Jensen",
+   "page_ranges": {
+    "lower": [
+     [
+      2009,
+      2012
+     ],
+     [
+      2021,
+      2026
+     ]
+    ],
+    "upper": [
+     [
+      2013,
+      2020
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 257 ['Jensen, Phil']: lower [[2009, 2012], [2021, 2026]]; upper [[2013, 2020]] || historical MemberId 3797 (Jensen, Phillip M.): H 2009-2012, S 2013-2020, H 2021-",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "33",
+     "service_start": "2021-01-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "33",
+     "service_start": "2013-01-08",
+     "start_precision": "day",
+     "service_end": "2021-01-11",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [
+    "lower from 2009",
+    "upper from 2013"
+   ],
+   "earliest_service": 2009
+  },
+  "f9963ac0-d88a-4cd1-9f5e-d092a31ddeb9": {
+   "full_name": "Tim Walburg",
+   "seat": "lower-8",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4830/Detail",
+   "page_name": "Tim Walburg",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 23294 ['Walburg, Tim']: lower [[2025, 2026]] || historical MemberId 4054 (Walburg, Tim): H 2025-",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "8",
+     "service_start": "2025-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "018f9754-9550-4609-a488-7d52b4817f23": {
+   "full_name": "Tim Reisch",
+   "seat": "lower-8",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4810/Detail",
+   "page_name": "Tim Reisch",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 21040 ['Reisch, Tim']: lower [[2023, 2026]] || historical MemberId 4015 (Reisch, Tim): H 2023-2024",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "8",
+     "service_start": "2023-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "5c7b92d4-5ac2-49e8-a192-84f85092c0ca": {
+   "full_name": "John Sjaarda",
+   "seat": "lower-2",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4820/Detail",
+   "page_name": "John Sjaarda",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 21021 ['Sjaarda, John']: lower [[2023, 2026]] || historical MemberId 4018 (Sjaarda, John): H 2023-2024",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "2",
+     "service_start": "2023-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "a90e0e88-5914-457e-8a13-129edec2ee0d": {
+   "full_name": "David Kull",
+   "seat": "lower-2",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4778/Detail",
+   "page_name": "David Kull",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 21020 ['Kull, David']: lower [[2023, 2026]] || historical MemberId 4005 (Kull, David): H 2023-2024",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "2",
+     "service_start": "2023-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "79c9c9f5-8689-4dd4-9394-107bffd22445": {
+   "full_name": "Mary J. Fitzgerald",
+   "seat": "lower-31",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4750/Detail",
+   "page_name": "Mary Fitzgerald",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 18404 ['Fitzgerald, Mary J.']: lower [[2021, 2026]] || historical MemberId 3975 (Fitzgerald, Mary J.): H 2021-2024",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "31",
+     "service_start": "2021-01-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "0862eaa3-1c47-43a0-9398-b108369687a7": {
+   "full_name": "Scott Odenbach",
+   "seat": "lower-31",
+   "page": "https://sdlegislature.gov/Legislators/Profile/4797/Detail",
+   "page_name": "Scott Odenbach",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": "session lists 1997-2026, PersonId 18403 ['Odenbach, Scott']: lower [[2021, 2026]] || historical MemberId 3985 (Odenbach, Scott): H 2021-",
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "31",
+     "service_start": "2021-01-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  }
+ }
+}

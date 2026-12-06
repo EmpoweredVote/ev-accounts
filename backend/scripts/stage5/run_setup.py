@@ -16,7 +16,9 @@ edited. Each of those is now one shared tool, and this runs them in order. A ste
                the scoped roster. Hints for the state, when it needs any: <stage5>/<xx>/scope-hints.json.
   2 scan       openstates/coverage.py (when the profile names the extracts) -> scan_bills.py.
                STOPS for the core set, which is picked by hand from contested floor votes: core-bills-<xx>.json.
-  3 link       link_check.py --add. STOPS while a member, or a second record of a linked member, has no line. It runs
+  3 link       link_check.py --from-db --write: idmap.tsv is rebuilt from the member-id map (trusted rows only); name
+               matches go to idmap-leads-<xx>.tsv. STOPS while a member has no link, or a lead about a linked member's record
+               has no decision. It runs
                BEFORE the sponsor cover: a sponsorship reaches a person only through that line (Nevada: two bills
                never reached the cover; Oregon replayed with the lines in place lists 13 bills' sponsors more fully).
   4 sponsors   sponsor_cover.py --candidates -> the triage prompt (stage5_prompts.py triage) -> one Opus agent ->
@@ -182,14 +184,15 @@ class Run:
 
     def s3(self):
         none = f'{self.M}/no-legiscan-record.tsv'
-        rc, out = self.sh(f'{self.py}/link_check.py --state {self.XX} --roster {self.roster} --ds {self.L}/ds --idmap {self.L}/idmap.tsv --add'
+        rc, out = self.sh(f'{self.py}/link_check.py --state {self.XX} --roster {self.roster} --ds {self.L}/ds --idmap {self.L}/idmap.tsv --from-db --write'
                           + (f' --no-record {none}' if os.path.exists(none) else ''), ok=(0, 1, 2))
         line = next((l for l in out.splitlines() if l.startswith('link check')), self.last(out))
         if rc:
-            raise Stop(10, f'{line}\nSomeone has no line, or a linked member has another record with none (exit {rc}): read {self.dir}/step-3.log, add each line to '
-                           f'{self.L}/idmap.tsv by hand (name AND chamber), list a member with no record in {none}, then resume with --from 3.')
-        added = len(re.findall(r'(?m)^  .*<-  ', out))
-        return f'{line}; {added} line(s) added or named: check each on name and chamber'
+            raise Stop(10, f'{line}\nSomeone has no link, or a lead about a linked member has no decision (exit {rc}): read {self.dir}/step-3.log and '
+                           f'{self.L}/idmap-leads-{self.xx}.tsv. Check each lead against the legislature\'s own list, then add the id to the map in a migration '
+                           f'(or a name override for convert.py), or write why not in its decision column; list a member with no record in {none}; '
+                           f'then resume with --from 3. Never edit idmap.tsv by hand: the next run rewrites it.')
+        return f'{line}; idmap.tsv rebuilt from the map'
 
     def s5(self):
         rc, out = self.sh(f'{self.py}/bill_skeletons.py --stage5 {self.S} --state {self.xx} --topic {self.topic}')

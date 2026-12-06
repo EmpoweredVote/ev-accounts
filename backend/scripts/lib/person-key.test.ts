@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { personKeys, surname, firstToken, findPairs, isSplit } from './person-key.mjs';
+import { personKeys, surname, firstToken, findPairs, isSplit, rowState } from './person-key.mjs';
 
 const shares = (a: Parameters<typeof personKeys>[0], b: Parameters<typeof personKeys>[0]) =>
   personKeys(a).some((k) => personKeys(b).includes(k));
@@ -102,5 +102,40 @@ describe('findPairs', () => {
       ({ id, first_name: 'Ann', last_name: 'Lee', st: 'ca', fec: [] as string[], seated: false, answers: 0, ...extra });
     const p = findPairs([noCands('a', { seated: true }), noCands('b', { answers: 2 })]).get('a|b')!;
     expect(isSplit(p)).toBe(true);
+  });
+});
+
+/**
+ * A row's state is the state the duplicate-people gate compares it in. It came only from a current seat
+ * or a race row, so it went blank on the day a term ended — and a blank matches every state. That made
+ * two false alarms on master: Jeffrey Adams (#1674, 2026-11-30) and Kathy Hogan ~ Kate Hogan (#1845,
+ * 2026-12-06). The third fallback is the state of the person's most recent ENDED office term.
+ */
+describe('rowState — where a row is compared', () => {
+  it('prefers the current seat, then the newest race, then the newest ended term; lower case', () => {
+    expect(rowState({ seat_st: 'IN', cand_st: 'oh', past_st: 'ky' })).toBe('in');
+    expect(rowState({ seat_st: null, cand_st: 'OH', past_st: 'ky' })).toBe('oh');
+    expect(rowState({ seat_st: null, cand_st: null, past_st: 'ND' })).toBe('nd');
+    expect(rowState({ seat_st: '', cand_st: '', past_st: '' })).toBe('');
+    expect(rowState({ seat_st: null, cand_st: null, past_st: null })).toBe('');
+  });
+
+  const raw = (id: string, first_name: string, last_name: string, seat_st: string | null, cand_st: string | null, past_st: string | null) => {
+    const r = { id, first_name, last_name, seat_st, cand_st, past_st, fec: [] as string[], seated: !!seat_st, answers: 0 };
+    return { ...r, st: rowState(r) };
+  };
+
+  it('a term that just ended keeps its state: the Kathy Hogan (ND, term closed) ~ Kate Hogan (MA) shape does NOT pair', () => {
+    const kathy = raw('a', 'Kathy', 'Hogan', null, null, 'ND');
+    const kate = raw('b', 'Kate', 'Hogan', 'MA', null, null);
+    // Tamper check: the names must meet, or "no pair" would prove nothing about state.
+    expect(personKeys(kathy).some((k) => personKeys(kate).includes(k))).toBe(true);
+    expect([...findPairs([kathy, kate]).keys()]).toEqual([]);
+  });
+  it('an ended term in the SAME state as a same-named row still pairs', () => {
+    expect([...findPairs([raw('a', 'Kathy', 'Hogan', null, null, 'ND'), raw('b', 'Kate', 'Hogan', 'ND', null, null)]).keys()]).toEqual(['a|b']);
+  });
+  it('a row with no seat, no race and no past term still pairs on name alone', () => {
+    expect([...findPairs([raw('a', 'Kathy', 'Hogan', null, null, null), raw('b', 'Kate', 'Hogan', 'MA', null, null)]).keys()]).toEqual(['a|b']);
   });
 });

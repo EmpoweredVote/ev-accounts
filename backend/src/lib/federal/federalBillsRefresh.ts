@@ -29,6 +29,7 @@ import {
   type FederalBill, type FederalBillType,
 } from './billStatus.js';
 import { LightZip } from './lightZip.js';
+import { TRUSTED_BIOGUIDE_ROWS_SQL } from '../memberIds.js';
 import { syncSourceSubjects, queueBills, type SourceSubjectRow } from '../recordTopics/sourceSubjects.js';
 
 const log = (msg: string) => console.info(`[federal-bills] ${msg}`);
@@ -62,15 +63,14 @@ export interface FederalBillsResult {
 export const zipUrl = (congress: number, type: FederalBillType) =>
   `https://www.govinfo.gov/bulkdata/BILLSTATUS/${congress}/${type.toLowerCase()}/BILLSTATUS-${congress}-${type.toLowerCase()}.zip`;
 
-/** bioguide id -> politician id, only where the id belongs to exactly one politician. */
+/**
+ * bioguide id -> politician id, from trusted rows of the id map only (ADR 0009 § 4: a `name` row never
+ * attaches a vote or a sponsorship), and only where the id belongs to exactly one politician.
+ */
 export async function loadBioguideMap(): Promise<Map<string, string>> {
   const { rows } = await pool.query(
-    `SELECT bioguide, (array_agg(DISTINCT pid))[1] AS pid FROM (
-       SELECT bioguide_id AS bioguide, id AS pid FROM essentials.politicians
-         WHERE bioguide_id IS NOT NULL AND bioguide_id <> ''
-       UNION
-       SELECT id_value, politician_id FROM essentials.legislative_politician_id_map WHERE id_type = 'bioguide'
-     ) x GROUP BY bioguide HAVING count(DISTINCT pid) = 1`,
+    `SELECT bioguide, (array_agg(DISTINCT politician_id))[1] AS pid FROM (${TRUSTED_BIOGUIDE_ROWS_SQL}) x
+      GROUP BY bioguide HAVING count(DISTINCT politician_id) = 1`,
   );
   return new Map(rows.map((r) => [r.bioguide as string, r.pid as string]));
 }

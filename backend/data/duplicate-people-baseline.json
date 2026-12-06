@@ -1,6 +1,6 @@
 {
   "_comment": "Reviewed pairs for check-duplicate-people.mjs. The gate fails on any pair NOT listed here. Set verdict to different_people (quiet for ever) or same_person (needs a merge migration) and add a note naming the source you checked. \"unreviewed\" is the backlog and should only shrink. split = the seated row holds nothing while the same-named unseated row holds the compass answers or the candidacies (voter-visible harm).",
-  "_updated": "2026-12-01",
+  "_updated": "2026-12-06",
   "pairs": {
     "00482c08-b86e-4a7c-b5b8-27c9038f8fb5|f4f88028-b420-4279-be23-47de511ef541": {
       "names": "Cynthia Hernandez ~ Cynthia Hernandez",
@@ -571,16 +571,6 @@
       "split": false,
       "verdict": "unreviewed"
     },
-    "7d67c63d-e895-4f2e-96f9-67939e065f01|89dd7f76-8efa-55e7-830b-b9b2a14662e0": {
-      "names": "Jeffrey Adams ~ Jeff Adams",
-      "state": "in",
-      "why": [
-        "NAME_STATE"
-      ],
-      "split": true,
-      "verdict": "different_people",
-      "note": "Different people, 2026-11-30. 7d67c63d is Jeffrey Adams, Maine House District 144 (Acton and Lebanon) — legislature.maine.gov member profile 1469, Jeffrey.Adams@legislature.maine.gov, page last updated 2026-10-22; his term_end is 2026-11-30, which is why he holds no current seat. 89dd7f76 is Jeff Adams, Sheriff of Union County, Indiana — in.gov/counties/union/departments/sheriff reads \"Sheriff Jeff Adams\" (the row was created 2026-11-28 by CC_0545). Different states, bodies and offices. ⚠ THE PAIR FIRED BECAUSE THE MAINE ROW HAS NO STATE, NOT BECAUSE TWO STATES MATCHED: st is coalesce(seat.st, cand.st, ''), the seat lateral reads office_current_holder, and Jeffrey Adams left that view the day his term ended; findPairs treats an empty state as matching every state (!a.st || !b.st || a.st === b.st). ▶ Expect more of these as the 2026 handovers close terms — an outgoing officeholder with no 2026 candidacy becomes stateless on the day, and then matches any same-named person anywhere."
-    },
     "7e182df3-32e1-47df-a855-bbb60941bdb9|e06d325b-1a12-4ff9-a87e-18a73c2c233a": {
       "names": "Jose M Rios ~ Jose M. Rios",
       "state": "ca",
@@ -602,7 +592,7 @@
     },
     "81917154-ced7-5743-8d63-f2ecfb15c29d|e54f6ad7-900d-46eb-bdd6-19d0028b176b": {
       "names": "Gina Almanza-Ramirez ~ Gina Ramirez",
-      "state": null,
+      "state": "ca",
       "why": [
         "NAME_STATE"
       ],

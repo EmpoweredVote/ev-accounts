@@ -12,6 +12,10 @@
  * One failing state does not stop the others. The job throws at the end if any state had
  * errors, so Render marks the run failed. ev-cto decision 0031.
  *
+ * A LegiScan session the session crosswalk (backend/data/bill-history/session-crosswalk.tsv) marks
+ * `openstates` is never loaded: it has moved to Open States, and loading it would re-create the rows the
+ * swap migration deleted (ADR 0010 § 3).
+ *
  * Every scheduled run (not a dry run, not a LEGISCAN_STATES pick) writes one row to ops.job_run_log
  * (job = 'legiscan', CA_0446) before it returns or throws: how many states it set out to load, how
  * many finished without an error, and which failed. The bill tables change only when a dataset
@@ -23,6 +27,7 @@ import { pool } from '../db.js';
 import { MONTHLY_QUERY_CAP, readQueriesThisMonth, useProductionShare } from './client.js';
 import { STATE_NAMES, type SessionLabel } from './helpers.js';
 import { emptyResult, importState, statesWithLegislators } from './importer.js';
+import { legiscanSessionsHandedToOpenStates, loadCrosswalk } from '../openstates/crosswalk.js';
 
 const truthy = (v: string | undefined) => !!v && !['0', 'false', 'no', ''].includes(v.toLowerCase());
 
@@ -35,6 +40,10 @@ export async function runLegiscanRefresh(): Promise<ReturnType<typeof emptyResul
   const force = truthy(process.env.LEGISCAN_FORCE);
   const sessions = (process.env.LEGISCAN_SESSIONS ?? 'current,previous')
     .split(',').map((s) => s.trim()).filter(Boolean) as SessionLabel[];
+
+  // Sessions that moved to Open States are never loaded again (ADR 0010 § 3). A crosswalk that will not
+  // parse stops the run before any state: loading without it could re-create rows a swap deleted.
+  const handedToOpenStates = legiscanSessionsHandedToOpenStates(loadCrosswalk());
 
   const states = process.env.LEGISCAN_STATES
     ? process.env.LEGISCAN_STATES.split(',').map((s) => s.trim().toUpperCase()).filter(Boolean)
@@ -49,7 +58,7 @@ export async function runLegiscanRefresh(): Promise<ReturnType<typeof emptyResul
 
   for (const state of states) {
     try {
-      const r = await importState(apiKey, state, { dryRun, force, sessions });
+      const r = await importState(apiKey, state, { dryRun, force, sessions, handedToOpenStates });
       total.bridgeRows += r.bridgeRows; total.bills += r.bills; total.votes += r.votes;
       total.cosponsors += r.cosponsors; total.committees += r.committees;
       total.sessionsSkipped += r.sessionsSkipped;

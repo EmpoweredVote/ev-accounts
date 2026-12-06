@@ -58,6 +58,7 @@
 
 import { load as yamlLoad } from 'js-yaml';
 import { pool } from './db.js';
+import { trustedBioguideSql } from './memberIds.js';
 import { fecGetJson } from './fecGetJson.js';
 
 // ---------------------------------------------------------------------------
@@ -221,7 +222,7 @@ async function getFederalPoliticiansFromDb(opts: {
     FROM (
       SELECT DISTINCT ON (p.id)
         p.id,
-        p.bioguide_id,
+        ${trustedBioguideSql('p.id')} AS bioguide_id,
         p.full_name,
         p.finance_summary,
         -- a confirmed FEC link made or re-checked in the last 14 days: a new person for the job

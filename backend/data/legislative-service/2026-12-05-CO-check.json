@@ -1,0 +1,4393 @@
+{
+ "proposal": "data/legislative-service/2026-12-05-CO-proposal.json",
+ "source": "who sits: the Colorado General Assembly legislator list for the 2026 Regular Session (leg.colorado.gov/legislators?sess=2026a, 75th General Assembly; rows marked resigned skipped); years of membership: the same site's per-session legislator lists (2016 to 2026, legislators?sess=YYYYa; these print each person's current title, so years only); the current chamber's start: the Legislative Council Staff 2026 House and Senate term-limit lists (content.leg.colorado.gov/publications/house-term-limits and /senate-term-limits, \"Date Sworn In\" and footnotes); the chamber of earlier years: the Rep./Sen. title on the member's bill sponsorships for that session (leg.colorado.gov/legislators/<slug>, filtered by session)",
+ "checked": 99,
+ "tally": {
+  "person ON-ROSTER": 99,
+  "span OK": 114,
+  "span UNKNOWN": 17,
+  "person INCOMPLETE": 3
+ },
+ "notes": [
+  "CO Cutter, Lisa: lower 2019-2022 from one session's sponsorship title (2019); the other years showed none",
+  "CO Danielson, Jessie: on the first session list served (2016); service may start earlier",
+  "CO lower 32 Gonzalez, Maria: not on the 2026 term-limit list for this seat (Rutinel, Manny); no sworn-in date, not assigned",
+  "CO Jodeh, Iman: lower 2021-2024 from one session's sponsorship title (2023); the other years showed none",
+  "CO Kipp, Cathy: lower 2019-2024 from one session's sponsorship title (2023); the other years showed none"
+ ],
+ "people": {
+  "94d0f144-3df8-4948-896c-960efebeeb66": {
+   "full_name": "Lisa Frizell",
+   "seat": "upper-2",
+   "page": "https://leg.colorado.gov/legislators/lisa-frizell ; https://content.leg.colorado.gov/sites/default/files/2026-senate-term-limits-updated-0326-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Frizell, Lisa",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2023,
+      2024
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "term_limits": "Frizell, Lisa                          2          2028            01/08/25",
+    "runs": [
+     "2023: ['Rep'] x2 (bill-number years ['23'])",
+     "2024: ['Rep'] x5 (bill-number years ['24'])"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "2",
+     "service_start": "2025-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "45",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": "2025-01-06",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "3b8ff5f8-582a-4044-9a19-dc63b6d6a7ab": {
+   "full_name": "Mark Baisley",
+   "seat": "upper-4",
+   "page": "https://leg.colorado.gov/legislators/mark-baisley ; https://content.leg.colorado.gov/sites/default/files/2026-senate-term-limits-updated-0326-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Baisley, Mark",
+   "page_ranges": {
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2019,
+      2022
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "term_limits": "Baisley, Mark                          4          2026            01/09/23",
+    "runs": [
+     "2019: ['Rep'] x2 (bill-number years ['19'])",
+     "2022: ['Rep'] x1 (bill-number years ['22'])"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "4",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "39",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-09",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "8baa123c-c7c7-4cc7-b888-e26dfc47e587": {
+   "full_name": "Janice Rich",
+   "seat": "upper-7",
+   "page": "https://leg.colorado.gov/legislators/janice-rich ; https://content.leg.colorado.gov/sites/default/files/2026-senate-term-limits-updated-0326-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Rich, Janice",
+   "page_ranges": {
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2019,
+      2022
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "term_limits": "Rich, Janice                           7          2026            01/09/23",
+    "runs": [
+     "2019: ['Rep'] x3 (bill-number years ['19'])",
+     "2022: ['Rep'] x5 (bill-number years ['22'])"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "7",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "55",
+     "service_start": "2019-01-04",
+     "start_precision": "day",
+     "service_end": "2023-01-10",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "e60e7cad-4248-4408-844e-c8e5eeee0ae5": {
+   "full_name": "Lynda Zamora Wilson",
+   "seat": "upper-9",
+   "page": "https://leg.colorado.gov/legislators/lynda-zamora-wilson ; https://content.leg.colorado.gov/sites/default/files/2026-senate-term-limits-updated-0326-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Zamora Wilson, Lynda",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2025,
+     2026
+    ],
+    "term_limits": "Zamora Wilson, Lynda                   9          2026            07/08/25",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "9",
+     "service_start": "2025-07-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "92fbd4c0-34a6-4561-8916-fb56f5096ad0": {
+   "full_name": "Tony Exum",
+   "seat": "upper-11",
+   "page": "https://leg.colorado.gov/legislators/tony-exum ; https://content.leg.colorado.gov/sites/default/files/2026-senate-term-limits-updated-0326-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Exum, Tony",
+   "page_ranges": {
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2017,
+      2022
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "term_limits": "Exum, Tony                            11          2026            01/09/23",
+    "runs": [
+     "2017: ['Rep'] x10 (bill-number years ['17'])",
+     "2022: ['Rep'] x1 (bill-number years ['22'])"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "11",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2017"
+   ],
+   "earliest_service": 2017
+  },
+  "1225a351-4a5d-4e31-82ac-20ab08b3f7eb": {
+   "full_name": "Scott Bright",
+   "seat": "upper-13",
+   "page": "https://leg.colorado.gov/legislators/scott-bright ; https://content.leg.colorado.gov/sites/default/files/2026-senate-term-limits-updated-0326-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Bright, Scott",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2025,
+     2026
+    ],
+    "term_limits": "Bright, Scott                         13          2028            01/08/25",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "13",
+     "service_start": "2025-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "68ace22a-559e-4397-b66a-1785f3a35d7e": {
+   "full_name": "Judy Amabile",
+   "seat": "upper-18",
+   "page": "https://leg.colorado.gov/legislators/judy-amabile ; https://content.leg.colorado.gov/sites/default/files/2026-senate-term-limits-updated-0326-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Amabile, Judy",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2021,
+      2024
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "term_limits": "Amabile, Judy                         18          2028            01/08/25",
+    "runs": [
+     "2021: [] x0 (bill-number years ['21'])",
+     "2022: ['Rep'] x2 (bill-number years ['22'])",
+     "2024: [] x0 (bill-number years ['24'])",
+     "2023: ['Rep'] x1 (bill-number years ['23'])"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "18",
+     "service_start": "2025-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "49",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": "2025-01-06",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "13",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-09",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "1b919f48-974f-4cd4-a264-a4498b8abfbc": {
+   "full_name": "Lisa Cutter",
+   "seat": "upper-20",
+   "page": "https://leg.colorado.gov/legislators/lisa-cutter ; https://content.leg.colorado.gov/sites/default/files/2026-senate-term-limits-updated-0326-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Cutter, Lisa",
+   "page_ranges": {
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2019,
+      2022
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "term_limits": "Cutter, Lisa                          20          2026            01/09/23",
+    "runs": [
+     "2019: ['Rep'] x2 (bill-number years ['19'])",
+     "2022: [] x0 (bill-number years ['22'])",
+     "2021: [] x0 (bill-number years ['21'])",
+     "2020: [] x0 (bill-number years ['20'])"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "20",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "25",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-09",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "db690948-f370-448f-862b-e45768d92723": {
+   "full_name": "Barbara Kirkmeyer",
+   "seat": "upper-23",
+   "page": "https://leg.colorado.gov/legislators/barbara-kirkmeyer ; https://content.leg.colorado.gov/sites/default/files/2026-senate-term-limits-updated-0326-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Kirkmeyer, Barbara",
+   "page_ranges": {
+    "upper": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "term_limits": "Kirkmeyer, Barbara                    23          2028            01/13/21",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "23",
+     "service_start": "2021-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "cb0906d5-b6d5-495c-9af0-335a8ad72920": {
+   "full_name": "Jeff Bridges",
+   "seat": "upper-26",
+   "page": "https://leg.colorado.gov/legislators/jeff-bridges ; https://content.leg.colorado.gov/sites/default/files/2026-senate-term-limits-updated-0326-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Bridges, Jeff",
+   "page_ranges": {
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2017,
+      2018
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "term_limits": "Bridges, Jeff                         26          2028            01/14/19",
+    "runs": [
+     "2017: ['Rep'] x13 (bill-number years ['17'])",
+     "2018: ['Rep'] x2 (bill-number years ['18'])"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "26",
+     "service_start": "2019-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "3",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2019-01-14",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "0b23c3d0-9e80-4643-b7ce-8726f8a07e7e": {
+   "full_name": "Tom Sullivan",
+   "seat": "upper-27",
+   "page": "https://leg.colorado.gov/legislators/tom-sullivan ; https://content.leg.colorado.gov/sites/default/files/2026-senate-term-limits-updated-0326-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Sullivan, Tom",
+   "page_ranges": {
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2019,
+      2022
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "term_limits": "Sullivan, Tom                         27          2026            01/09/23",
+    "runs": [
+     "2019: [] x0 (bill-number years ['19'])",
+     "2020: ['Rep'] x1 (bill-number years ['20'])",
+     "2022: [] x0 (bill-number years ['22'])",
+     "2021: ['Rep'] x1 (bill-number years ['21'])"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "27",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2019"
+   ],
+   "earliest_service": 2019
+  },
+  "543138e3-02f3-4926-bdf6-0cd126f63c2b": {
+   "full_name": "Rod Pelton",
+   "seat": "upper-35",
+   "page": "https://leg.colorado.gov/legislators/rod-pelton ; https://content.leg.colorado.gov/sites/default/files/2026-senate-term-limits-updated-0326-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Pelton, Rod",
+   "page_ranges": {
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2019,
+      2022
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "term_limits": "Pelton, Rod                           35          2026            01/09/23",
+    "runs": [
+     "2019: ['Rep'] x3 (bill-number years ['19'])",
+     "2022: ['Rep'] x4 (bill-number years ['22'])"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "35",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "65",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-09",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "5cb788f7-1a84-41e6-92e6-e87efa753496": {
+   "full_name": "William Lindstedt",
+   "seat": "upper-25",
+   "page": "https://leg.colorado.gov/legislators/william-lindstedt ; https://content.leg.colorado.gov/sites/default/files/2026-senate-term-limits-updated-0326-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Lindstedt, William",
+   "page_ranges": {
+    "upper": [
+     [
+      2026,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2023,
+      2025
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "term_limits": "Lindstedt, William                    25          2026            01/05/26",
+    "runs": [
+     "2023: ['Rep'] x1 (bill-number years ['23'])",
+     "2025: ['Rep'] x2 (bill-number years ['25'])"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "25",
+     "service_start": "2025-12-30",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "33",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": "2025-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "33",
+     "service_start": "2025-01-08",
+     "start_precision": "day",
+     "service_end": "2025-12-30",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "3361640c-3a6e-462b-a34f-245bfde116e6": {
+   "full_name": "Byron Pelton",
+   "seat": "upper-1",
+   "page": "https://leg.colorado.gov/legislators/byron-pelton ; https://content.leg.colorado.gov/sites/default/files/2026-senate-term-limits-updated-0326-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Pelton, Byron",
+   "page_ranges": {
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "term_limits": "Pelton, Byron                          1          2026            01/09/23",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "1",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "ca912826-ca11-4023-9450-e50e5e9b293f": {
+   "full_name": "Larry Liston",
+   "seat": "upper-10",
+   "page": "https://leg.colorado.gov/legislators/larry-liston ; https://content.leg.colorado.gov/sites/default/files/2026-senate-term-limits-updated-0326-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Liston, Larry",
+   "page_ranges": {
+    "upper": [
+     [
+      2021,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2017,
+      2020
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "term_limits": "Liston, Larry                         10          2028            01/13/21",
+    "runs": [
+     "2017: ['Rep'] x11 (bill-number years ['17'])",
+     "2020: [] x0 (bill-number years ['20'])",
+     "2019: ['Rep'] x2 (bill-number years ['19'])"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "10",
+     "service_start": "2021-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "16",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2020-12-31",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "1b91349f-6a61-406e-ba75-27eedc9eb851": {
+   "full_name": "Mike Weissman",
+   "seat": "upper-28",
+   "page": "https://leg.colorado.gov/legislators/mike-weissman ; https://content.leg.colorado.gov/sites/default/files/2026-senate-term-limits-updated-0326-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Weissman, Mike",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2017,
+      2024
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "term_limits": "Weissman, Mike                        28          2028            01/08/25",
+    "runs": [
+     "2017: ['Rep'] x13 (bill-number years ['17'])",
+     "2024: ['Rep'] x1 (bill-number years ['24'])"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "28",
+     "service_start": "2025-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "36",
+     "service_start": "2017-01-11",
+     "start_precision": "day",
+     "service_end": "2025-01-06",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "e76a8f3b-27c3-4ee4-8f92-b3e5436ff3f6": {
+   "full_name": "Julie Gonzales",
+   "seat": "upper-34",
+   "page": "https://leg.colorado.gov/legislators/julie-gonzales ; https://content.leg.colorado.gov/sites/default/files/2026-senate-term-limits-updated-0326-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Gonzales, Julie",
+   "page_ranges": {
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "term_limits": "Gonzales, Julie                       34          2026            01/04/19",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "34",
+     "service_start": "2019-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "e703958a-9cdb-4eba-92b4-ee63267cf17a": {
+   "full_name": "Dylan Roberts",
+   "seat": "upper-8",
+   "page": "https://leg.colorado.gov/legislators/dylan-roberts ; https://content.leg.colorado.gov/sites/default/files/2026-senate-term-limits-updated-0326-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Roberts, Dylan",
+   "page_ranges": {
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2017,
+      2022
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "term_limits": "Roberts, Dylan                         8          2026            01/09/23",
+    "runs": [
+     "2017: [] x0 (bill-number years [])",
+     "2018: [] x0 (bill-number years ['18'])",
+     "2019: ['Rep'] x2 (bill-number years ['19'])",
+     "2022: ['Rep'] x6 (bill-number years ['22'])"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "8",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "26",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-09",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "c2311cb5-2ff0-4dcb-83a3-4b3be15a39fa": {
+   "full_name": "Robert Rodriguez",
+   "seat": "upper-32",
+   "page": "https://leg.colorado.gov/legislators/robert-rodriguez ; https://content.leg.colorado.gov/sites/default/files/2026-senate-term-limits-updated-0326-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Rodriguez, Robert",
+   "page_ranges": {
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "term_limits": "Rodriguez, Robert                     32          2026            01/04/19",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "32",
+     "service_start": "2019-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "224ba744-e39d-47f1-879f-064cd024e709": {
+   "full_name": "Lindsey Daugherty",
+   "seat": "upper-19",
+   "page": "https://leg.colorado.gov/legislators/lindsey-daugherty ; https://content.leg.colorado.gov/sites/default/files/2026-senate-term-limits-updated-0326-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Daugherty, Lindsey",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2021,
+      2024
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "term_limits": "Daugherty, Lindsey                    19          2028            01/08/25",
+    "runs": [
+     "2021: ['Rep'] x1 (bill-number years ['21'])",
+     "2024: [] x0 (bill-number years ['24'])",
+     "2023: ['Rep'] x3 (bill-number years ['23'])"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "19",
+     "service_start": "2025-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "24",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": "2025-01-06",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "29",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-09",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "6f1746bc-f4f2-413b-b82b-c7cd8efacb8d": {
+   "full_name": "Adrienne Benavidez",
+   "seat": "upper-21",
+   "page": "https://leg.colorado.gov/legislators/adrienne-benavidez ; https://content.leg.colorado.gov/sites/default/files/2026-senate-term-limits-updated-0326-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Benavidez, Adrienne",
+   "page_ranges": {
+    "upper": [
+     [
+      2026,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2017,
+      2022
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2026
+    ],
+    "term_limits": "Benavidez, Adrienne                   21          2026            03/02/26",
+    "runs": [
+     "2017: ['Rep'] x8 (bill-number years ['17'])",
+     "2022: ['Rep'] x1 (bill-number years ['22'])"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "21",
+     "service_start": "2026-03-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "32",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-05",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "796e99ba-29f5-4f30-9e0e-a36b6f05e78a": {
+   "full_name": "Cleave Simpson",
+   "seat": "upper-6",
+   "page": "https://leg.colorado.gov/legislators/cleave-simpson ; https://content.leg.colorado.gov/sites/default/files/2026-senate-term-limits-updated-0326-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Simpson, Cleave",
+   "page_ranges": {
+    "upper": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "term_limits": "Simpson, Cleave                        6          2028            01/13/21",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "6",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "35",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-08",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "11efc6cc-462d-4c40-b511-863fbfbf55e7": {
+   "full_name": "Iman Jodeh",
+   "seat": "upper-29",
+   "page": "https://leg.colorado.gov/legislators/iman-jodeh ; https://content.leg.colorado.gov/sites/default/files/2026-senate-term-limits-updated-0326-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Jodeh, Iman",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2021,
+      2024
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "term_limits": "Jodeh, Iman                           29          2026            01/10/25",
+    "runs": [
+     "2021: [] x0 (bill-number years ['21'])",
+     "2022: [] x0 (bill-number years ['22'])",
+     "2023: ['Rep'] x1 (bill-number years ['23'])",
+     "2024: [] x0 (bill-number years ['24'])"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "29",
+     "service_start": "2025-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "41",
+     "service_start": "2021-01-13",
+     "start_precision": "day",
+     "service_end": "2025-01-09",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "b87be611-7566-4118-a72d-bc637a628ac8": {
+   "full_name": "Cathy Kipp",
+   "seat": "upper-14",
+   "page": "https://leg.colorado.gov/legislators/cathy-kipp ; https://content.leg.colorado.gov/sites/default/files/2026-senate-term-limits-updated-0326-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Kipp, Cathy",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2019,
+      2024
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "term_limits": "Kipp, Cathy                           14          2028            01/08/25",
+    "runs": [
+     "2019: [] x0 (bill-number years ['19'])",
+     "2020: [] x0 (bill-number years ['20'])",
+     "2021: [] x0 (bill-number years ['21'])",
+     "2022: [] x0 (bill-number years ['22'])",
+     "2023: ['Rep'] x2 (bill-number years ['23'])",
+     "2024: [] x0 (bill-number years ['24'])"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "14",
+     "service_start": "2025-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "52",
+     "service_start": "2019-01-07",
+     "start_precision": "day",
+     "service_end": "2025-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "2f777001-a339-40d3-9f6d-caab27f73d84": {
+   "full_name": "James Coleman",
+   "seat": "upper-33",
+   "page": "https://leg.colorado.gov/legislators/james-coleman ; https://content.leg.colorado.gov/sites/default/files/2026-senate-term-limits-updated-0326-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Coleman, James",
+   "page_ranges": {
+    "upper": [
+     [
+      2021,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2017,
+      2020
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "term_limits": "Coleman, James                        33          2028            01/13/21",
+    "runs": [
+     "2017: ['Rep'] x11 (bill-number years ['17'])",
+     "2020: ['Rep'] x1 (bill-number years ['20'])"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "33",
+     "service_start": "2021-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "7",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2020-12-31",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "d360fe6c-9512-4d2f-9d44-4dd9f15c5ac0": {
+   "full_name": "Nick Hinrichsen",
+   "seat": "upper-3",
+   "page": "https://leg.colorado.gov/legislators/nick-hinrichsen ; https://content.leg.colorado.gov/sites/default/files/2026-senate-term-limits-updated-0326-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Hinrichsen, Nick",
+   "page_ranges": {
+    "upper": [
+     [
+      2022,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "term_limits": "Hinrichsen, Nick                       3          2026            02/28/22",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "3",
+     "service_start": "2022-02-28",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2022
+  },
+  "53a5e3ec-bf14-443e-ab86-2fa78398f24d": {
+   "full_name": "Kyle Mullica",
+   "seat": "upper-24",
+   "page": "https://leg.colorado.gov/legislators/kyle-mullica ; https://content.leg.colorado.gov/sites/default/files/2026-senate-term-limits-updated-0326-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Mullica, Kyle",
+   "page_ranges": {
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2019,
+      2022
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "term_limits": "Mullica, Kyle                         24          2026            01/09/23",
+    "runs": [
+     "2019: ['Rep'] x2 (bill-number years ['19'])",
+     "2022: ['Rep'] x3 (bill-number years ['22'])"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "24",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "34",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-09",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "6379d38c-3553-4ca3-87da-918efdcf73f2": {
+   "full_name": "Marc Snyder",
+   "seat": "upper-12",
+   "page": "https://leg.colorado.gov/legislators/marc-snyder ; https://content.leg.colorado.gov/sites/default/files/2026-senate-term-limits-updated-0326-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Snyder, Marc",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2019,
+      2024
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "term_limits": "Snyder, Marc                          12          2028            01/08/25",
+    "runs": [
+     "2019: ['Rep'] x1 (bill-number years ['19'])",
+     "2024: ['Rep'] x2 (bill-number years ['24'])"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "12",
+     "service_start": "2025-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "18",
+     "service_start": "2019-01-09",
+     "start_precision": "day",
+     "service_end": "2025-01-06",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "cb06dcb6-8913-45d4-8ed5-a799db3e4b8b": {
+   "full_name": "Katie Wallace",
+   "seat": "upper-17",
+   "page": "https://leg.colorado.gov/legislators/katie-wallace ; https://content.leg.colorado.gov/sites/default/files/2026-senate-term-limits-updated-0326-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Wallace, Katie",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2025,
+     2026
+    ],
+    "term_limits": "Wallace, Katie                        17          2026            03/21/25",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "17",
+     "service_start": "2025-03-21",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "29d28463-fe93-4d79-8fb4-f9757ef61b78": {
+   "full_name": "Janice Marchman",
+   "seat": "upper-15",
+   "page": "https://leg.colorado.gov/legislators/janice-marchman ; https://content.leg.colorado.gov/sites/default/files/2026-senate-term-limits-updated-0326-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Marchman, Janice",
+   "page_ranges": {
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "term_limits": "Marchman, Janice                      15          2026            01/09/23",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "15",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "4e0f0ef0-e603-48f9-a803-be51827550fa": {
+   "full_name": "Marc Catlin",
+   "seat": "upper-5",
+   "page": "https://leg.colorado.gov/legislators/marc-catlin ; https://content.leg.colorado.gov/sites/default/files/2026-senate-term-limits-updated-0326-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Catlin, Marc",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2017,
+      2024
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "term_limits": "Catlin, Marc                           5          2028            01/08/25",
+    "runs": [
+     "2017: ['Rep'] x5 (bill-number years ['17'])",
+     "2024: ['Rep'] x8 (bill-number years ['24'])"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "5",
+     "service_start": "2025-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "58",
+     "service_start": "2017-01-11",
+     "start_precision": "day",
+     "service_end": "2025-01-06",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "b71acb35-2426-41c2-9d22-f224d752cf6e": {
+   "full_name": "Jessie Danielson",
+   "seat": "upper-22",
+   "page": "https://leg.colorado.gov/legislators/jessie-danielson ; https://content.leg.colorado.gov/sites/default/files/2026-senate-term-limits-updated-0326-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Danielson, Jessie",
+   "page_ranges": {
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2016,
+      2018
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "term_limits": "Danielson, Jessie                     22          2026            01/04/19",
+    "runs": [
+     "2016: [] x0 (bill-number years ['16'])",
+     "2017: ['Rep'] x19 (bill-number years ['17'])",
+     "2018: ['Rep'] x1 (bill-number years ['18'])"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "22",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "24",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2018-12-31",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    },
+    {
+     "chamber": "upper",
+     "district": "20",
+     "service_start": "2019-01-04",
+     "start_precision": "day",
+     "service_end": "2023-01-08",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2016
+  },
+  "095c8f61-74ff-4d0d-9dce-90605642c05c": {
+   "full_name": "Matt Ball",
+   "seat": "upper-31",
+   "page": "https://leg.colorado.gov/legislators/matt-ball ; https://content.leg.colorado.gov/sites/default/files/2026-senate-term-limits-updated-0326-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Ball, Matt",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2025,
+     2026
+    ],
+    "term_limits": "Ball, Matt                            31          2026            01/10/25",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "31",
+     "service_start": "2025-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "234f8392-fd93-4bcc-a749-fc61c58b4821": {
+   "full_name": "Chris Kolker",
+   "seat": "upper-16",
+   "page": "https://leg.colorado.gov/legislators/chris-kolker ; https://content.leg.colorado.gov/sites/default/files/2026-senate-term-limits-updated-0326-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Kolker, Chris",
+   "page_ranges": {
+    "upper": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "term_limits": "Kolker, Chris                         16          2028            01/13/21",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "16",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "27",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-09",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "4c6a37de-4ea9-4fbe-9999-2036c70fc6bd": {
+   "full_name": "John Carson",
+   "seat": "upper-30",
+   "page": "https://leg.colorado.gov/legislators/john-carson ; https://content.leg.colorado.gov/sites/default/files/2026-senate-term-limits-updated-0326-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Carson, John",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2025,
+     2026
+    ],
+    "term_limits": "Carson, John                          30          2026            01/10/25",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "30",
+     "service_start": "2025-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "13d8b2a8-1009-494f-bdd2-6fe761c2cdf2": {
+   "full_name": "Dusty Johnson",
+   "seat": "lower-63",
+   "page": "https://leg.colorado.gov/legislators/dusty-johnson ; https://content.leg.colorado.gov/sites/default/files/2026-house-term-limits-updated-0204-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Johnson, Dusty",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2025,
+     2026
+    ],
+    "term_limits": "Johnson, Dusty          63         01/08/25",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "63",
+     "service_start": "2025-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "a1308e7a-c741-458a-a248-ff713b4db951": {
+   "full_name": "Rebecca Keltie",
+   "seat": "lower-16",
+   "page": "https://leg.colorado.gov/legislators/rebecca-keltie ; https://content.leg.colorado.gov/sites/default/files/2026-house-term-limits-updated-0204-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Keltie, Rebecca",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2025,
+     2026
+    ],
+    "term_limits": "Keltie, Rebecca         16         01/08/25",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "16",
+     "service_start": "2025-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "eb5f359e-57d4-414a-ad61-65e74f10bbec": {
+   "full_name": "Eliza Hamrick",
+   "seat": "lower-61",
+   "page": "https://leg.colorado.gov/legislators/eliza-hamrick ; https://content.leg.colorado.gov/sites/default/files/2026-house-term-limits-updated-0204-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Hamrick, Eliza",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "term_limits": "Hamrick, Eliza          61         01/09/23",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "61",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "fce3e44f-6874-43fe-a6e8-cb51302fb639": {
+   "full_name": "Anthony Hartsook",
+   "seat": "lower-44",
+   "page": "https://leg.colorado.gov/legislators/anthony-hartsook ; https://content.leg.colorado.gov/sites/default/files/2026-house-term-limits-updated-0204-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Hartsook, Anthony",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "term_limits": "Hartsook, Anthony       44         01/09/23",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "44",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "3a9a5dd8-e833-47da-9928-e42cda32ff5d": {
+   "full_name": "Sean Camacho",
+   "seat": "lower-6",
+   "page": "https://leg.colorado.gov/legislators/sean-camacho ; https://content.leg.colorado.gov/sites/default/files/2026-house-term-limits-updated-0204-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Camacho, Sean",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2025,
+     2026
+    ],
+    "term_limits": "Camacho, Sean           6          01/08/25",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "6",
+     "service_start": "2025-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "3ff3874d-aeb8-4b12-afa3-216f39631b83": {
+   "full_name": "Carlos Barron",
+   "seat": "lower-48",
+   "page": "https://leg.colorado.gov/legislators/carlos-barron ; https://content.leg.colorado.gov/sites/default/files/2026-house-term-limits-updated-0204-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Barron, Carlos",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2025,
+     2026
+    ],
+    "term_limits": "Barron, Carlos          48         01/08/25",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "48",
+     "service_start": "2025-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "dc70d9b7-b5ac-46fc-be23-c88c6aaaf040": {
+   "full_name": "Mandy Lindsay",
+   "seat": "lower-42",
+   "page": "https://leg.colorado.gov/legislators/mandy-lindsay ; https://content.leg.colorado.gov/sites/default/files/2026-house-term-limits-updated-0204-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Lindsay, Mandy",
+   "page_ranges": {
+    "lower": [
+     [
+      2022,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "term_limits": "Lindsay, Mandy          42         01/18/22",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "42",
+     "service_start": "2022-01-18",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2022
+  },
+  "6ab6c9fe-e616-4f46-9039-bcf8c94bf163": {
+   "full_name": "Lindsay Gilchrist",
+   "seat": "lower-8",
+   "page": "https://leg.colorado.gov/legislators/lindsay-gilchrist ; https://content.leg.colorado.gov/sites/default/files/2026-house-term-limits-updated-0204-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Gilchrist, Lindsay",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2025,
+     2026
+    ],
+    "term_limits": "Gilchrist, Lindsay      8          01/08/25",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "8",
+     "service_start": "2025-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "7fdee80c-ac04-457f-902e-94c34c32287d": {
+   "full_name": "Lori Garcia Sander",
+   "seat": "lower-65",
+   "page": "https://leg.colorado.gov/legislators/lori-garcia-sander ; https://content.leg.colorado.gov/sites/default/files/2026-house-term-limits-updated-0204-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Garcia Sander, Lori",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2025,
+     2026
+    ],
+    "term_limits": "Garcia Sander, Lori     65         01/08/25",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "65",
+     "service_start": "2025-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "d221a252-f3f9-44d5-93ba-2d26771efd66": {
+   "full_name": "Chris Richardson",
+   "seat": "lower-56",
+   "page": "https://leg.colorado.gov/legislators/chris-richardson ; https://content.leg.colorado.gov/sites/default/files/2026-house-term-limits-updated-0204-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Richardson, Chris",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2025,
+     2026
+    ],
+    "term_limits": "Richardson, Chris               56          01/08/25",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "56",
+     "service_start": "2025-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "acd89047-1178-4313-a5b8-66f2e6d27892": {
+   "full_name": "Julie McCluskie",
+   "seat": "lower-13",
+   "page": "https://leg.colorado.gov/legislators/julie-mccluskie ; https://content.leg.colorado.gov/sites/default/files/2026-house-term-limits-updated-0204-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "McCluskie, Julie",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "term_limits": "McCluskie, Julie        13         01/04/19",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "13",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "61",
+     "service_start": "2019-01-04",
+     "start_precision": "day",
+     "service_end": "2023-01-10",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "8d69d69e-204f-4319-93c6-6b5b3377fbbb": {
+   "full_name": "Emily Sirota",
+   "seat": "lower-9",
+   "page": "https://leg.colorado.gov/legislators/emily-sirota ; https://content.leg.colorado.gov/sites/default/files/2026-house-term-limits-updated-0204-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Sirota, Emily",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "term_limits": "Sirota, Emily                   9           01/04/19",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "9",
+     "service_start": "2019-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "0c8bcc3e-c867-4324-b9c2-c9f5909ffe48": {
+   "full_name": "Naquetta Ricks",
+   "seat": "lower-40",
+   "page": "https://leg.colorado.gov/legislators/naquetta-ricks ; https://content.leg.colorado.gov/sites/default/files/2026-house-term-limits-updated-0204-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Ricks, Naquetta",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "term_limits": "Ricks, Naquetta                 40          01/13/21",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "40",
+     "service_start": "2021-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "9fe467f7-7ec7-4498-954b-5666eb94af78": {
+   "full_name": "Alex Valdez",
+   "seat": "lower-5",
+   "page": "https://leg.colorado.gov/legislators/alex-valdez ; https://content.leg.colorado.gov/sites/default/files/2026-house-term-limits-updated-0204-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Valdez, Alex",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "term_limits": "Valdez, Alex                    5           01/04/19",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "5",
+     "service_start": "2019-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "2c1bb7f8-8c4d-4fa2-8661-48427de0b08b": {
+   "full_name": "Jacque Phillips",
+   "seat": "lower-31",
+   "page": "https://leg.colorado.gov/legislators/jacque-phillips ; https://content.leg.colorado.gov/sites/default/files/2026-house-term-limits-updated-0204-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Phillips, Jacque",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2025,
+     2026
+    ],
+    "term_limits": "Phillips, Jacque                31          01/08/25",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "31",
+     "service_start": "2025-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "0ddcf519-13c5-43df-9016-6aec6ec76292": {
+   "full_name": "Lesley Smith",
+   "seat": "lower-49",
+   "page": "https://leg.colorado.gov/legislators/lesley-smith ; https://content.leg.colorado.gov/sites/default/files/2026-house-term-limits-updated-0204-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Smith, Lesley",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2025,
+     2026
+    ],
+    "term_limits": "Smith, Lesley                   49          01/08/25",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "49",
+     "service_start": "2025-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "e6ff0305-e3a8-4cd3-bd4c-2941fc094c78": {
+   "full_name": "Ken DeGraaf",
+   "seat": "lower-22",
+   "page": "https://leg.colorado.gov/legislators/ken-degraaf ; https://content.leg.colorado.gov/sites/default/files/2026-house-term-limits-updated-0204-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "DeGraaf, Ken",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "term_limits": "DeGraaf, Ken            22         01/09/23",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "22",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "2f0cf2a3-d80a-40cb-b89a-3c4a61f4f777": {
+   "full_name": "Jarvis Caldwell",
+   "seat": "lower-20",
+   "page": "https://leg.colorado.gov/legislators/jarvis-caldwell ; https://content.leg.colorado.gov/sites/default/files/2026-house-term-limits-updated-0204-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Caldwell, Jarvis",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2025,
+     2026
+    ],
+    "term_limits": "Caldwell, Jarvis        20         01/08/25",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "20",
+     "service_start": "2025-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "6ff7dd8f-8a90-4dd6-ba45-a6b1acb667ab": {
+   "full_name": "Jennifer Bacon",
+   "seat": "lower-7",
+   "page": "https://leg.colorado.gov/legislators/jennifer-bacon ; https://content.leg.colorado.gov/sites/default/files/2026-house-term-limits-updated-0204-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Bacon, Jennifer",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "term_limits": "Bacon, Jennifer         7          01/13/21",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "7",
+     "service_start": "2021-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "535a0955-6ec1-4bb5-ab6c-767a2e963dd0": {
+   "full_name": "Javier Mabrey",
+   "seat": "lower-1",
+   "page": "https://leg.colorado.gov/legislators/javier-mabrey ; https://content.leg.colorado.gov/sites/default/files/2026-house-term-limits-updated-0204-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Mabrey, Javier",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "term_limits": "Mabrey, Javier          1          01/09/23",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "1",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "deca15e4-8ac4-432e-a4ba-58f2172e8427": {
+   "full_name": "Katie Stewart",
+   "seat": "lower-59",
+   "page": "https://leg.colorado.gov/legislators/katie-stewart ; https://content.leg.colorado.gov/sites/default/files/2026-house-term-limits-updated-0204-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Stewart, Katie",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2025,
+     2026
+    ],
+    "term_limits": "Stewart, Katie                  59          01/08/25",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "59",
+     "service_start": "2025-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "0785b476-0c22-44cc-a2c1-5fbfabc5ca9f": {
+   "full_name": "Elizabeth Velasco",
+   "seat": "lower-57",
+   "page": "https://leg.colorado.gov/legislators/elizabeth-velasco ; https://content.leg.colorado.gov/sites/default/files/2026-house-term-limits-updated-0204-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Velasco, Elizabeth",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "term_limits": "Velasco, Elizabeth              57          01/09/23",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "57",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "d4f2c1b9-311a-4c40-aaa1-a8a05a251442": {
+   "full_name": "Kyle Brown",
+   "seat": "lower-12",
+   "page": "https://leg.colorado.gov/legislators/kyle-brown ; https://content.leg.colorado.gov/sites/default/files/2026-house-term-limits-updated-0204-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Brown, Kyle",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "term_limits": "Brown, Kyle             12         02/01/23",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "12",
+     "service_start": "2023-02-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "1e4cf254-2b56-4680-8f0b-9556912e9a35": {
+   "full_name": "Scott Bottoms",
+   "seat": "lower-15",
+   "page": "https://leg.colorado.gov/legislators/scott-bottoms ; https://content.leg.colorado.gov/sites/default/files/2026-house-term-limits-updated-0204-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Bottoms, Scott",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "term_limits": "Bottoms, Scott          15         01/09/23",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "15",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "41d27190-5ca3-4e7a-8ca8-3b20ac1fd77a": {
+   "full_name": "Lorena Garcia",
+   "seat": "lower-35",
+   "page": "https://leg.colorado.gov/legislators/lorena-garcia ; https://content.leg.colorado.gov/sites/default/files/2026-house-term-limits-updated-0204-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Garcia, Lorena",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "term_limits": "Garcia, Lorena          35         01/09/23",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "35",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "b1f40865-4532-4eac-a2cb-4197d4d31320": {
+   "full_name": "Bob Marshall",
+   "seat": "lower-43",
+   "page": "https://leg.colorado.gov/legislators/bob-marshall ; https://content.leg.colorado.gov/sites/default/files/2026-house-term-limits-updated-0204-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Marshall, Bob",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "term_limits": "Marshall, Bob           43         01/09/23",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "43",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "045c7af5-55b4-424a-8479-52630aea1e3a": {
+   "full_name": "Sheila Lieder",
+   "seat": "lower-28",
+   "page": "https://leg.colorado.gov/legislators/sheila-lieder ; https://content.leg.colorado.gov/sites/default/files/2026-house-term-limits-updated-0204-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Lieder, Sheila",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "term_limits": "Lieder, Sheila          28         01/09/23",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "28",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "5907beec-b298-40ac-8223-866780689feb": {
+   "full_name": "Brianna Titone",
+   "seat": "lower-27",
+   "page": "https://leg.colorado.gov/legislators/brianna-titone ; https://content.leg.colorado.gov/sites/default/files/2026-house-term-limits-updated-0204-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Titone, Brianna",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "term_limits": "Titone, Brianna                 27          01/04/19",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "27",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "ce0e82d0-0c90-4069-a98c-408f31a3d967": {
+   "full_name": "Larry Don Suckla",
+   "seat": "lower-58",
+   "page": "https://leg.colorado.gov/legislators/larry-don-suckla ; https://content.leg.colorado.gov/sites/default/files/2026-house-term-limits-updated-0204-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Suckla, Larry Don",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2025,
+     2026
+    ],
+    "term_limits": "Suckla, Larry Don               58          01/08/25",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "58",
+     "service_start": "2025-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "5716b3f8-e459-485d-9096-f916ee469ece": {
+   "full_name": "Monica Duran",
+   "seat": "lower-23",
+   "page": "https://leg.colorado.gov/legislators/monica-duran ; https://content.leg.colorado.gov/sites/default/files/2026-house-term-limits-updated-0204-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Duran, Monica",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "term_limits": "Duran, Monica           23         01/04/19",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "23",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "24",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-09",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "65f35ff6-c184-4601-9330-81a6bf510826": {
+   "full_name": "Yara Zokaie",
+   "seat": "lower-52",
+   "page": "https://leg.colorado.gov/legislators/yara-zokaie ; https://content.leg.colorado.gov/sites/default/files/2026-house-term-limits-updated-0204-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Zokaie, Yara",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2025,
+     2026
+    ],
+    "term_limits": "Zokaie, Yara                    52          01/08/25",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "52",
+     "service_start": "2025-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "d975975b-7b99-469b-b837-7b352f9ba219": {
+   "full_name": "Kenny Nguyen",
+   "seat": "lower-33",
+   "page": "https://leg.colorado.gov/legislators/kenny-nguyen ; https://content.leg.colorado.gov/sites/default/files/2026-house-term-limits-updated-0204-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Nguyen, Kenny",
+   "page_ranges": {
+    "lower": [
+     [
+      2026,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2026
+    ],
+    "term_limits": "Nguyen, Kenny                   33          01/14/26",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "33",
+     "service_start": "2026-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2026
+  },
+  "ceaeed12-53d1-4341-9ffc-22e426014de8": {
+   "full_name": "Steven Woodrow",
+   "seat": "lower-2",
+   "page": "https://leg.colorado.gov/legislators/steven-woodrow ; https://content.leg.colorado.gov/sites/default/files/2026-house-term-limits-updated-0204-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Woodrow, Steven",
+   "page_ranges": {
+    "lower": [
+     [
+      2020,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "term_limits": "Woodrow, Steven                 2           02/07/20",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "2",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2020"
+   ],
+   "earliest_service": 2020
+  },
+  "6b42e678-389a-480e-8973-4f8a3a1eaf0c": {
+   "full_name": "Rick Taggart",
+   "seat": "lower-55",
+   "page": "https://leg.colorado.gov/legislators/rick-taggart ; https://content.leg.colorado.gov/sites/default/files/2026-house-term-limits-updated-0204-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Taggart, Rick",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "term_limits": "Taggart, Rick                   55          01/09/23",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "55",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "58cd31de-211c-41aa-906b-17f1e28f7451": {
+   "full_name": "Brandi Bradley",
+   "seat": "lower-39",
+   "page": "https://leg.colorado.gov/legislators/brandi-bradley ; https://content.leg.colorado.gov/sites/default/files/2026-house-term-limits-updated-0204-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Bradley, Brandi",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "term_limits": "Bradley, Brandi         39         01/09/23",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "39",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "f5bdea18-a2ad-45de-a396-7b05b1a55fef": {
+   "full_name": "Ryan Gonzalez",
+   "seat": "lower-50",
+   "page": "https://leg.colorado.gov/legislators/ryan-gonzalez ; https://content.leg.colorado.gov/sites/default/files/2026-house-term-limits-updated-0204-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Gonzalez, Ryan",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2025,
+     2026
+    ],
+    "term_limits": "Gonzalez, Ryan          50         01/08/25",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "50",
+     "service_start": "2025-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "97378744-ae64-41ca-9fe2-c857d602e2c5": {
+   "full_name": "Ron Weinberg",
+   "seat": "lower-51",
+   "page": "https://leg.colorado.gov/legislators/ron-weinberg ; https://content.leg.colorado.gov/sites/default/files/2026-house-term-limits-updated-0204-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Weinberg, Ron",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "term_limits": "Weinberg, Ron                   51          01/09/23",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "51",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "a6528ae0-54fa-4d1c-af06-bc8b68300d2d": {
+   "full_name": "Mary Bradfield",
+   "seat": "lower-21",
+   "page": "https://leg.colorado.gov/legislators/mary-bradfield ; https://content.leg.colorado.gov/sites/default/files/2026-house-term-limits-updated-0204-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Bradfield, Mary",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "term_limits": "Bradfield, Mary         21         01/13/21",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "21",
+     "service_start": "2021-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "fe0959d1-42cb-49cf-b1aa-ac9bc690a242": {
+   "full_name": "Andrew Boesenecker",
+   "seat": "lower-53",
+   "page": "https://leg.colorado.gov/legislators/andrew-boesenecker ; https://content.leg.colorado.gov/sites/default/files/2026-house-term-limits-updated-0204-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Boesenecker, Andrew",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "term_limits": "Boesenecker, Andrew     53         04/28/21",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "53",
+     "service_start": "2021-04-28",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "be725434-8449-4938-a04b-1d6e41c06631": {
+   "full_name": "Junie Joseph",
+   "seat": "lower-10",
+   "page": "https://leg.colorado.gov/legislators/junie-joseph ; https://content.leg.colorado.gov/sites/default/files/2026-house-term-limits-updated-0204-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Joseph, Junie",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "term_limits": "Joseph, Junie           10         01/09/23",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "10",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "02fe9806-9a5c-41d0-8462-2923ada58846": {
+   "full_name": "Matt Soper",
+   "seat": "lower-54",
+   "page": "https://leg.colorado.gov/legislators/matt-soper ; https://content.leg.colorado.gov/sites/default/files/2026-house-term-limits-updated-0204-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Soper, Matt",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "term_limits": "Soper, Matt                     54          01/04/19",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "54",
+     "service_start": "2019-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "133422c4-9aae-4369-a639-db6d7664d088": {
+   "full_name": "Stephanie Luck",
+   "seat": "lower-60",
+   "page": "https://leg.colorado.gov/legislators/stephanie-luck ; https://content.leg.colorado.gov/sites/default/files/2026-house-term-limits-updated-0204-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Luck, Stephanie",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "term_limits": "Luck, Stephanie         60         01/13/21",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "60",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "47",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-09",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "68426deb-c760-41c7-8f5e-1ce0e5e27c3a": {
+   "full_name": "Lisa Feret",
+   "seat": "lower-24",
+   "page": "https://leg.colorado.gov/legislators/lisa-feret ; https://content.leg.colorado.gov/sites/default/files/2026-house-term-limits-updated-0204-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Feret, Lisa",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2025,
+     2026
+    ],
+    "term_limits": "Feret, Lisa             24         01/08/25",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "24",
+     "service_start": "2025-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "766f0b68-5069-4573-b3cf-7e1b18747a7e": {
+   "full_name": "Gretchen Rydin",
+   "seat": "lower-38",
+   "page": "https://leg.colorado.gov/legislators/gretchen-rydin ; https://content.leg.colorado.gov/sites/default/files/2026-house-term-limits-updated-0204-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Rydin, Gretchen",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2025,
+     2026
+    ],
+    "term_limits": "Rydin, Gretchen                 38          01/08/25",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "38",
+     "service_start": "2025-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "ac21fdd1-1242-4dda-9372-8a565fa711ef": {
+   "full_name": "Matthew Martinez",
+   "seat": "lower-62",
+   "page": "https://leg.colorado.gov/legislators/matthew-martinez ; https://content.leg.colorado.gov/sites/default/files/2026-house-term-limits-updated-0204-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Martinez, Matthew",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "term_limits": "Martinez, Matthew       62         01/09/23",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "62",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "2ea31dcf-55f2-4a7c-a257-8a2674e0dcf5": {
+   "full_name": "Tammy Story",
+   "seat": "lower-25",
+   "page": "https://leg.colorado.gov/legislators/tammy-story ; https://content.leg.colorado.gov/sites/default/files/2026-house-term-limits-updated-0204-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Story, Tammy",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ],
+    "upper": [
+     [
+      2019,
+      2022
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "term_limits": "Story, Tammy                    25          01/09/23",
+    "runs": [
+     "2019: ['Sen'] x1 (bill-number years ['19'])",
+     "2022: ['Sen'] x1 (bill-number years ['22'])"
+    ]
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "25",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "16",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-09",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "f73d1c83-cc4a-4078-a20c-9b5df20f694f": {
+   "full_name": "Tisha Mauro",
+   "seat": "lower-46",
+   "page": "https://leg.colorado.gov/legislators/tisha-mauro ; https://content.leg.colorado.gov/sites/default/files/2026-house-term-limits-updated-0204-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Mauro, Tisha",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "term_limits": "Mauro, Tisha            46         01/09/23",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "46",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "0552b36d-3602-4637-bcaf-540382d0a2da": {
+   "full_name": "Lori Goldstein",
+   "seat": "lower-29",
+   "page": "https://leg.colorado.gov/legislators/lori-goldstein ; https://content.leg.colorado.gov/sites/default/files/2026-house-term-limits-updated-0204-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Goldstein, Lori",
+   "page_ranges": {
+    "lower": [
+     [
+      2026,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2026
+    ],
+    "term_limits": "Goldstein, Lori         29         01/14/26",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "29",
+     "service_start": "2026-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2026
+  },
+  "a6e85962-165f-40f4-82b5-fb0e77be7af0": {
+   "full_name": "Michael Carter",
+   "seat": "lower-36",
+   "page": "https://leg.colorado.gov/legislators/michael-carter ; https://content.leg.colorado.gov/sites/default/files/2026-house-term-limits-updated-0204-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Carter, Michael",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2025,
+     2026
+    ],
+    "term_limits": "Carter, Michael         36         01/08/25",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "36",
+     "service_start": "2025-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "d9471641-6386-41f1-8376-da48d4ec8bfc": {
+   "full_name": "Meghan Lukens",
+   "seat": "lower-26",
+   "page": "https://leg.colorado.gov/legislators/meghan-lukens ; https://content.leg.colorado.gov/sites/default/files/2026-house-term-limits-updated-0204-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Lukens, Meghan",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "term_limits": "Lukens, Meghan          26         01/09/23",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "26",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "4874ecfb-3fda-42de-a88d-4702f26ac653": {
+   "full_name": "Cecelia Espenoza",
+   "seat": "lower-4",
+   "page": "https://leg.colorado.gov/legislators/cecelia-espenoza ; https://content.leg.colorado.gov/sites/default/files/2026-house-term-limits-updated-0204-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Espenoza, Cecelia",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2025,
+     2026
+    ],
+    "term_limits": "Espenoza, Cecelia       4          01/08/25",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "4",
+     "service_start": "2025-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "0ce5ceef-fe31-4a31-94ae-223edab2fdc7": {
+   "full_name": "Max Brooks",
+   "seat": "lower-45",
+   "page": "https://leg.colorado.gov/legislators/max-brooks ; https://content.leg.colorado.gov/sites/default/files/2026-house-term-limits-updated-0204-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Brooks, Max",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2025,
+     2026
+    ],
+    "term_limits": "Brooks, Max             45         01/08/25",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "45",
+     "service_start": "2025-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "8b032c7b-415f-4a7d-90fe-6b4017092c67": {
+   "full_name": "Amy Paschal",
+   "seat": "lower-18",
+   "page": "https://leg.colorado.gov/legislators/amy-paschal ; https://content.leg.colorado.gov/sites/default/files/2026-house-term-limits-updated-0204-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Paschal, Amy",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2025,
+     2026
+    ],
+    "term_limits": "Paschal, Amy                    18          01/08/25",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "18",
+     "service_start": "2025-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "99f4b766-84c0-4ccc-b150-57a954bc9c0b": {
+   "full_name": "Jenny Willford",
+   "seat": "lower-34",
+   "page": "https://leg.colorado.gov/legislators/jenny-willford ; https://content.leg.colorado.gov/sites/default/files/2026-house-term-limits-updated-0204-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Willford, Jenny",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "term_limits": "Willford, Jenny                 34          01/09/23",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "34",
+     "service_start": "2025-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "34",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": "2025-01-06",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "96c797fd-2601-43d2-9b1a-18510da6e219": {
+   "full_name": "Dan Woog",
+   "seat": "lower-19",
+   "page": "https://leg.colorado.gov/legislators/dan-woog ; https://content.leg.colorado.gov/sites/default/files/2026-house-term-limits-updated-0204-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Woog, Dan",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2022
+     ],
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2021,
+     2022,
+     2025,
+     2026
+    ],
+    "term_limits": "Woog, Dan                       19          01/08/25",
+    "footnote": "Rep. Woog served previously in the House of Representatives (2021- 2022)",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "19",
+     "service_start": "2025-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "63",
+     "service_start": "2021-01-13",
+     "start_precision": "day",
+     "service_end": "2023-01-09",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "9e827b6b-01db-4d98-8142-92f73e03f120": {
+   "full_name": "Ty Winter",
+   "seat": "lower-47",
+   "page": "https://leg.colorado.gov/legislators/ty-winter ; https://content.leg.colorado.gov/sites/default/files/2026-house-term-limits-updated-0204-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Winter, Ty",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "term_limits": "Winter, Ty                      47          01/09/23",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "47",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "09938d3a-c60f-4096-a217-4efdc3a604b1": {
+   "full_name": "Ava Flanell",
+   "seat": "lower-14",
+   "page": "https://leg.colorado.gov/legislators/ava-flanell ; https://content.leg.colorado.gov/sites/default/files/2026-house-term-limits-updated-0204-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Flanell, Ava",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2025,
+     2026
+    ],
+    "term_limits": "Flanell, Ava            14         10/29/25",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "14",
+     "service_start": "2025-10-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "e7508d9b-664c-49f7-9be0-f728546f7793": {
+   "full_name": "Jamie Jackson",
+   "seat": "lower-41",
+   "page": "https://leg.colorado.gov/legislators/jamie-jackson ; https://content.leg.colorado.gov/sites/default/files/2026-house-term-limits-updated-0204-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Jackson, Jamie",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2025,
+     2026
+    ],
+    "term_limits": "Jackson, Jamie          41         01/27/25",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "41",
+     "service_start": "2025-01-27",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "fdc82b87-9965-423a-9f4a-4c6d211336ad": {
+   "full_name": "Karen McCormick",
+   "seat": "lower-11",
+   "page": "https://leg.colorado.gov/legislators/karen-mccormick ; https://content.leg.colorado.gov/sites/default/files/2026-house-term-limits-updated-0204-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "McCormick, Karen",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "term_limits": "McCormick, Karen        11         01/13/21",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "11",
+     "service_start": "2021-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "50a9c77a-3089-4ea6-b3f8-021b5a204e37": {
+   "full_name": "Regina English",
+   "seat": "lower-17",
+   "page": "https://leg.colorado.gov/legislators/regina-english ; https://content.leg.colorado.gov/sites/default/files/2026-house-term-limits-updated-0204-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "English, Regina",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "term_limits": "English, Regina         17         01/09/23",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "17",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "6928a419-9c7b-42a8-b54e-7dc2d07cb62b": {
+   "full_name": "Rebekah Stewart",
+   "seat": "lower-30",
+   "page": "https://leg.colorado.gov/legislators/rebekah-stewart ; https://content.leg.colorado.gov/sites/default/files/2026-house-term-limits-updated-0204-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Stewart, Rebekah",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2025,
+     2026
+    ],
+    "term_limits": "Stewart, Rebekah                30          01/08/25",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "30",
+     "service_start": "2025-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "1c6b87fa-ab17-4d33-beef-d95a07b60c7a": {
+   "full_name": "Chad Clifford",
+   "seat": "lower-37",
+   "page": "https://leg.colorado.gov/legislators/chad-clifford ; https://content.leg.colorado.gov/sites/default/files/2026-house-term-limits-updated-0204-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Clifford, Chad",
+   "page_ranges": {
+    "lower": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2024,
+     2025,
+     2026
+    ],
+    "term_limits": "Clifford, Chad          37         01/10/24",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "37",
+     "service_start": "2024-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "65cb2e7e-8f1e-44a2-8b22-0708fb53f31d": {
+   "full_name": "Scott Slaugh",
+   "seat": "lower-64",
+   "page": "https://leg.colorado.gov/legislators/scott-slaugh ; https://content.leg.colorado.gov/sites/default/files/2026-house-term-limits-updated-0204-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Slaugh, Scott",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2025,
+     2026
+    ],
+    "term_limits": "Slaugh, Scott                   64          09/23/25",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "64",
+     "service_start": "2025-09-23",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "5dc20430-557a-44a1-8bf2-661e3378bdcf": {
+   "full_name": "Meg Froelich",
+   "seat": "lower-3",
+   "page": "https://leg.colorado.gov/legislators/meg-froelich ; https://content.leg.colorado.gov/sites/default/files/2026-house-term-limits-updated-0204-accessible.pdf ; legislators?sess=YYYYa",
+   "page_name": "Froelich, Meg",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": {
+    "session_lists": [
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025,
+     2026
+    ],
+    "term_limits": "Froelich, Meg           3          01/14/19",
+    "runs": []
+   },
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "3",
+     "service_start": "2019-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  }
+ }
+}

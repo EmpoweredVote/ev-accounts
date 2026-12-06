@@ -14,6 +14,8 @@
  *     having done nothing.
  *   - The weekly record-topics run on the operator's Mac (rule (g)): it leaves no mark of its own, so a queue whose
  *     oldest bill is over 9 days old is the sign it stopped.
+ *   - The id map (rule (j), ADR 0009 § 7): the weekly member-ids step logs health counts; a rise from the week
+ *     before is a problem (src/lib/memberIdHealth.ts).
  *   - pg_cron (Supabase Cron): Supabase has no built-in alert, so this is the only
  *     watcher. Read through ops.pg_cron_health() / ops.http_trigger_health() (CA_0332),
  *     because ev_api cannot read the cron schema.
@@ -39,6 +41,7 @@ import {
   type FecCoverageRow,
   type HttpRow,
   type LegiscanRunRow,
+  type MemberIdHealthRun,
   type PgCronRow,
   type Problem,
   type ProofRow,
@@ -107,6 +110,12 @@ const RENDER_PROOFS: Array<{ job: string; maxAgeMinutes: number; sql: string }> 
     job: 'ev-jobs-legiscan',
     maxAgeMinutes: 9 * DAYS,
     sql: `SELECT max(finished_at) AS newest FROM ops.job_run_log WHERE job = 'legiscan'`,
+  },
+  {
+    // The member-ids step of the same cron (runs first) logs its own row with the id map's health counts (rule (j)).
+    job: 'ev-jobs-legiscan (member-ids)',
+    maxAgeMinutes: 9 * DAYS,
+    sql: `SELECT max(finished_at) AS newest FROM ops.job_run_log WHERE job = 'member-ids'`,
   },
   {
     job: 'ev-jobs-la-county-netfile',
@@ -240,10 +249,21 @@ export async function runJobHealthCheck(): Promise<JobHealthResult> {
     failedStates: Array.isArray(r.metrics.failed_states) ? (r.metrics.failed_states as string[]) : [],
   }));
 
+  // Rule (j): the two newest member-ids runs, through the same index.
+  const memberIdHealthRuns: MemberIdHealthRun[] = (
+    await pool.query<{ finished_at: Date; metrics: { health?: { counts?: Record<string, number>; examples?: Record<string, string[]> } | null } }>(
+      `SELECT finished_at, metrics FROM ops.job_run_log WHERE job = 'member-ids' ORDER BY finished_at DESC LIMIT 2`,
+    )
+  ).rows.map((r) => ({
+    finishedAt: r.finished_at,
+    counts: r.metrics.health?.counts ?? null,
+    examples: r.metrics.health?.examples ?? {},
+  }));
+
   const resendKey = await probeResendKey();
   if (resendKey.state === 'unknown') console.warn(`[job-health] could not tell whether Resend accepts the key: ${resendKey.detail}`);
 
-  const problems = evaluate({ now, pgCron, proofs, http, stranded, fecCoverage, plausibility, queue, resendKey, legiscanRuns, staleOverrideMinutes });
+  const problems = evaluate({ now, pgCron, proofs, http, stranded, fecCoverage, plausibility, queue, resendKey, legiscanRuns, memberIdHealthRuns, staleOverrideMinutes });
   const lines = problems.map((p) => formatProblemLine(p, now));
   console.info(
     `[job-health] checked ${pgCron.length} pg_cron jobs, ${proofs.length} Render proofs` +

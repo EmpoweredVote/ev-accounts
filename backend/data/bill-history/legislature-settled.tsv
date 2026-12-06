@@ -1,0 +1,9 @@
+# Settled differences between a legislature roll call read from its own site (supplement, `<st>-legislature`) and the
+# session holder's copy of it (bill-history task 5.b; ADR 0010 § 4, amendment 2026-12-05 "the two-source gate").
+# legislature-import.ts stops a session on any difference until a row here records the official page's value, read
+# by hand. A row whose official_value is the supplement's lets the session go on (the holder is wrong: a LegiScan
+# value goes into legiscan-corrections.tsv when the session is loaded from disk). A row whose official_value is the
+# holder's means our reader is wrong: the session stays stopped until the reader is fixed. Every row must be used.
+# roll_call: the supplement roll call's address (without the `<st>-legislature:` prefix). kind: member | presence.
+# Values are yea | nay | did_not_vote | missing.
+state	session	roll_call	politician_id	kind	supplement_value	holder_value	official_value	official_url	read_on	note

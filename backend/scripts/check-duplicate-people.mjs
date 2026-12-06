@@ -12,8 +12,11 @@
  * WHAT IT PROPOSES (it never merges and never decides):
  *   NAME_STATE  two active rows whose name keys meet (scripts/lib/person-key.mjs: initials, suffixes,
  *               accents and nicknames folded) and whose state is the same. A row's state is its seat's
- *               state, else the state of its newest active race row. A row with no state at all is
- *               paired on name alone — it has nowhere else to be compared.
+ *               state, else the state of its newest race row, else the state of its most recent ENDED
+ *               office term (lib/person-key.mjs rowState). The last fallback stops an outgoing official
+ *               going blank — and so matching every state — on the day the term ends (Jeffrey Adams
+ *               #1674, Kathy Hogan #1845). A row with no seat, race or term is paired on name alone —
+ *               it has nowhere else to be compared.
  *   SHARED_FEC  two active rows holding politician_sources links with one (source_system, external_id).
  *               An FEC candidate ID is one person, so this is the strongest signal; a name need not match.
  *
@@ -28,10 +31,14 @@
  *
  * 🔴 POSITIVE CONTROL. Before reporting, the run plants a synthetic pair shaped like the real Klein pair
  * (nickname + initial in last_name + same state) and one sharing an FEC id, and refuses to give a
- * verdict unless both are found. A detector that came back blind would otherwise print "0 new pairs".
+ * verdict unless both are found. It also plants the state fallbacks: a past-term-only row must NOT pair
+ * across states, and a fully stateless row MUST still pair. A detector that came back blind would
+ * otherwise print "0 new pairs".
  *
  * WHAT IT CANNOT SEE: a surname spelled two ways ("Barragán" / "Baragán"), a married-name change, a
- * pair where one row has no state and a different given name. It reads active rows only: two inactive
+ * pair where one row has no state and a different given name. A person who moved state between an
+ * ended term and nothing since is compared in the OLD state, so a same-named row in the new state is
+ * not proposed. It reads active rows only: two inactive
  * rows cannot hide anyone.
  *
  * Needs a live DB, so like check:stance-sources it runs on master pushes and on a schedule, and skips
@@ -47,7 +54,7 @@ import { readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { Pool } from 'pg';
-import { findPairs, isSplit } from './lib/person-key.mjs';
+import { findPairs, isSplit, rowState } from './lib/person-key.mjs';
 
 const HERE = path.dirname(fileURLToPath(import.meta.url));
 const BASELINE = path.join(HERE, '..', 'data', 'duplicate-people-baseline.json');
@@ -59,7 +66,9 @@ const VERDICTS = new Set(['unreviewed', 'different_people', 'same_person']);
 
 const QUERY = `
   SELECT p.id::text, p.full_name, p.first_name, p.last_name, p.preferred_name, p.alternate_names,
-         lower(coalesce(seat.st, cand.st, '')) AS st,
+         -- The row's state is resolved in JS (rowState) from these three, so the unit tests and the
+         -- positive control below exercise the same precedence the gate uses.
+         seat.st AS seat_st, cand.st AS cand_st, past.st AS past_st,
          seat.st IS NOT NULL                   AS seated,
          (SELECT count(*)::int FROM inform.politician_answers a WHERE a.politician_id = p.id) AS answers,
          -- Candidacies count as "this row holds what we know about the person" just as answers do.
@@ -89,18 +98,41 @@ const QUERY = `
        WHERE rc.politician_id = p.id
        ORDER BY e.election_date DESC LIMIT 1
     ) cand ON true
+    -- 🔴 THE STATE OF THE MOST RECENT ENDED TERM, so a row does not go blank — and match every state —
+    -- on the day its term ends (Jeffrey Adams #1674, Kathy Hogan #1845). Same district/representing_state
+    -- rule as the seat lateral, and LIMIT 1 for the same fan-out reason. office_terms is ~30k rows and
+    -- this is one office_terms_politician_idx lookup per row (EXPLAIN, 2026-12-06). A FUTURE term is
+    -- deliberately not read: it becomes the seat on its start date, so its blank fixes itself.
+    LEFT JOIN LATERAL (
+      SELECT coalesce(nullif(d.state, ''), o.representing_state) AS st
+        FROM essentials.office_terms ot
+        JOIN essentials.offices o ON o.id = ot.office_id
+        LEFT JOIN essentials.districts d ON d.id = o.district_id
+       WHERE ot.politician_id = p.id AND ot.term_end < CURRENT_DATE
+       ORDER BY ot.term_end DESC, o.title LIMIT 1
+    ) past ON true
    WHERE p.is_active`;
 
-/** Plant a Klein-shaped name pair and an FEC-shaped pair; the run is blind unless both come back. */
+/**
+ * Plant a Klein-shaped name pair and an FEC-shaped pair; the run is blind unless both come back.
+ * Then the state fallbacks, planted as RAW rows and resolved through rowState exactly as real rows are:
+ * a past-term-only row (state ZW) beside a same-named seated row (ZV) must NOT pair — the Hogan shape —
+ * and a row with no seat, race or term beside the same name MUST still pair on name alone.
+ */
 function positiveControl(rows) {
   const ctl = [
-    { id: '~ctl-a', first_name: 'Matthew', last_name: 'Q. Zzcontrol', st: 'zz', fec: [] },
-    { id: '~ctl-b', first_name: 'Matt', last_name: 'Zzcontrol', st: 'zz', fec: [] },
-    { id: '~ctl-c', first_name: 'Ann', last_name: 'Zzone', st: 'zy', fec: ['fec_house:H0ZZ00000'] },
-    { id: '~ctl-d', first_name: 'Bea', last_name: 'Zztwo', st: 'zx', fec: ['fec_house:H0ZZ00000'] },
-  ];
+    { id: '~ctl-a', first_name: 'Matthew', last_name: 'Q. Zzcontrol', seat_st: 'ZZ', fec: [] },
+    { id: '~ctl-b', first_name: 'Matt', last_name: 'Zzcontrol', seat_st: 'ZZ', fec: [] },
+    { id: '~ctl-c', first_name: 'Ann', last_name: 'Zzone', seat_st: 'ZY', fec: ['fec_house:H0ZZ00000'] },
+    { id: '~ctl-d', first_name: 'Bea', last_name: 'Zztwo', seat_st: 'ZX', fec: ['fec_house:H0ZZ00000'] },
+    { id: '~ctl-e', first_name: 'Kathy', last_name: 'Zzpast', past_st: 'ZW', fec: [] },
+    { id: '~ctl-f', first_name: 'Kate', last_name: 'Zzpast', seat_st: 'ZV', fec: [] },
+    { id: '~ctl-g', first_name: 'Kathy', last_name: 'Zznone', fec: [] },
+    { id: '~ctl-h', first_name: 'Kate', last_name: 'Zznone', seat_st: 'ZV', fec: [] },
+  ].map((r) => ({ ...r, st: rowState(r) }));
   const got = findPairs([...rows, ...ctl]);
-  return got.get('~ctl-a|~ctl-b')?.why.has('NAME_STATE') && got.get('~ctl-c|~ctl-d')?.why.has('SHARED_FEC');
+  return got.get('~ctl-a|~ctl-b')?.why.has('NAME_STATE') && got.get('~ctl-c|~ctl-d')?.why.has('SHARED_FEC')
+    && !got.has('~ctl-e|~ctl-f') && got.get('~ctl-g|~ctl-h')?.why.has('NAME_STATE');
 }
 
 function describe(p) {
@@ -141,6 +173,7 @@ function describe(p) {
     await client.query('BEGIN');
     await client.query("SET LOCAL statement_timeout = '180s'");
     ({ rows } = await client.query(QUERY));
+    for (const r of rows) r.st = rowState(r);
     await client.query('COMMIT');
   } catch (err) {
     await client.query('ROLLBACK').catch(() => {});

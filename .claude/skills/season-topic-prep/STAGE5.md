@@ -123,6 +123,15 @@ name: `yea` → yea, `nay` → nay, `present` → abstain, `not_voting` → no f
 is a disagreement. A census vote the table cannot match (a 2013 Senate amendment, two roll calls that fit) keeps its
 hand list and is listed as "not matched". The table read takes about 5 minutes for the federal roster.
 
+**`--table-states wa` (with `--from-table`; state votes held in the table).** The same path for the named states:
+a census roll call on a `WA-` bill pairs with one table roll call of that state (same bill, date, totals within one;
+`ESHB 1426` pairs with `HB 1426`), and the cross-check is the same. Name only the states you are running: each one
+reads its sessions by `session_id` (WA: 5 sessions, ~36k member votes, ~75 MB of disk, ~6 s). Expect a "hand only"
+list, not a disagreement, for votes the table does not hold: former legislators now in other offices (Open States
+sessions load sitting members only, ADR 0010), members whose Open States vote has no person id, and sitting members
+with no LegiScan link in a LegiScan session. Those keep their hand finding. WA gun-policy, 2026-12-05: 117 roll calls
+paired, 0 not matched, 0 disagree, 32 findings added, 371 hand only (14 people, all of those three kinds).
+
 ### 3. Search, one unit at a time
 
 Order: **federal** as one batch; then **states one at a time**, the first two or three chosen to differ on the topic
@@ -156,9 +165,11 @@ python3 -I scripts/stage5/sponsor_cover.py <bills.json> --state XX --roster <ros
 The keyword scan is wide (Georgia: 164 such bills). One Opus agent triages the titles with
 [templates/stage5-sponsor-triage-prompt.md](templates/stage5-sponsor-triage-prompt.md); then the same command with
 `--triage <triage.json> --write <new core.json>` keeps only the "fill" bills. It refuses while any candidate is
-untriaged. Add the name matches it prints to `idmap.tsv` once checked. 🔴 Then run `link_check.py --state XX --roster <scoped roster> --ds <ds root>
---idmap <idmap.tsv> --add` and go on only at exit 0: sponsor cover links only the people who sponsored a candidate
-bill, and a legislator with no `idmap.tsv` line has no votes on file while nothing errors (Kentucky 2026-11-14: six
+untriaged. The name matches it prints are leads, not lines. 🔴 Then run `link_check.py --state XX --roster <scoped roster> --ds <ds root>
+--idmap <idmap.tsv> --from-db --write` and go on only at exit 0. It rebuilds the state's `idmap.tsv` lines from the
+member-id map (trusted rows only; never edit the file by hand) and writes name matches to `idmap-leads-xx.tsv` with the
+fix for each: a `manual` map row in a migration, or a name override for `convert.py`. Sponsor cover links only the
+people who sponsored a candidate bill, and a legislator with no `idmap.tsv` line has no votes on file while nothing errors (Kentucky 2026-11-14: six
 sitting members, among them a former surname and a "Casey" for "Cassie"; two were written as blanks that their own
 record would have seated).
 

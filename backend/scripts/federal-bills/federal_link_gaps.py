@@ -19,6 +19,14 @@ only new members) and federal_votes_legiscan.py --congress N --refresh for new r
 """
 import json, os, subprocess, sys
 
+# Bioguide ids from the id map only (ADR 0009 § 1, § 4): politicians.bioguide_id is a copy being retired, and a
+# `name` row is a lead, never a link. Copied in each script because `python3 -I` cannot import a sibling file;
+# memberIds.test.ts checks every copy against TRUSTED_BIOGUIDE_ROWS_SQL.
+TRUSTED_BIOGUIDE_SQL = (
+    "select politician_id, id_value as bioguide from essentials.legislative_politician_id_map "
+    "where id_type = 'bioguide' and match_method in ('seat', 'id_crosswalk', 'manual')"
+)
+
 
 def run_psql(cmd, **kw):
     """subprocess.run for psql that never prints the command (it holds the DB password)."""
@@ -65,12 +73,13 @@ def main():
                                 'district': m.get('district'),
                                 'chamber': 'Senate' if 'senate' in (now.get('chamber') or '').lower() else 'House'}
     have = {}
-    for pid, bio in psql("select id, bioguide_id from essentials.politicians where bioguide_id is not null and bioguide_id <> ''"):
+    for pid, bio in psql(TRUSTED_BIOGUIDE_SQL):
         have.setdefault(bio, []).append(pid)
     holders = psql(
-        "select p.id, p.full_name, c.name, coalesce(p.bioguide_id,'') from essentials.office_terms t "
+        f"select p.id, p.full_name, c.name, coalesce(tb.bioguide,'') from essentials.office_terms t "
         "join essentials.offices o on o.id=t.office_id join essentials.chambers c on c.id=o.chamber_id "
         "join essentials.governments g on g.id=c.government_id join essentials.politicians p on p.id=t.politician_id "
+        f"left join ({TRUSTED_BIOGUIDE_SQL}) tb on tb.politician_id=p.id "
         "where g.type='NATIONAL' and c.name in ('U.S. House of Representatives','U.S. Senate') "
         "and (t.term_end is null or t.term_end > now()) order by c.name, p.full_name")
     a = [m for b, m in sorted(off.items()) if b not in have]

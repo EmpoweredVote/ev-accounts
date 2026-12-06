@@ -709,6 +709,28 @@ jobs:
         env:
           DATABASE_URL: ${{ secrets.DATABASE_URL }}
 
+      # Rides this job for the same reasons as the step above. A LOCAL geo_id with several labels
+      # makes the member city-council resolver pick one at random (found 2026-12-04, 23 cases, each
+      # written down with its fix in data/council-label-defects.json). Fires on a NEW case or a
+      # CHANGED label set; a fixed case is reported, never failed. Skips without DATABASE_URL.
+      - name: Check no city-council district carries several labels
+        if: ${{ !cancelled() }}
+        run: npm run check:council-labels
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+
+      # Rides this job for the same reasons as the step above. The member city-council resolver ranks every X
+      # layer as a city ward map unless connect.council_layer_roles says otherwise (CA_0525). Four times a layer
+      # that is not a council (special districts, township boards, a consolidated council) was handled by writing
+      # its code into the function, and each defect shipped first. Fires on a LOCAL X layer with no table row
+      # (NEW), a written-down defect whose rows changed (CHANGED), and a layer code written into the resolver
+      # (HARDCODED). Defects: data/council-layer-role-defects.json. Skips without DATABASE_URL.
+      - name: Check every X layer with LOCAL rows says whether it is a council
+        if: ${{ !cancelled() }}
+        run: npm run check:council-layer-roles
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+
       # Rides this job for the same three reasons as the step above: same live DB, same non-PR
       # trigger, same `npm ci` already paid for. `if: ${{ !cancelled() }}` so an earlier failure
       # does not hide a false sentence on a voter-facing page.

@@ -1,6 +1,9 @@
 /**
  * federal-bioguide-backfill — match every sitting member of Congress in essentials to congress.gov's
- * current-member list, to fill politicians.bioguide_id (the federal vote loader matches members by it).
+ * current-member list, to fill the id map's bioguide rows (essentials.legislative_politician_id_map,
+ * id_type 'bioguide'; the federal loaders match members by its trusted rows). ADR 0009 § 1: the map is the
+ * record. Until politicians.bioguide_id is dropped (Task ID-2b), a migration that sets an id writes the map row
+ * (match_method 'seat') and the column in the same file.
  *
  *   ADMIN_INGEST_TOKEN=placeholder npx tsx --env-file=.env scripts/federal-bioguide-backfill.ts --out <dir> [--congress 119]
  *
@@ -48,7 +51,9 @@ const fipsByName = new Map(ALL_STATES.map((s) => [bare(s.name), s.fips]));
 
 // ── Our side: sitting House and Senate incumbents, one row per held seat ───────────────────────
 const { rows } = await pool.query(`
-  SELECT p.id::text AS politician_id, p.full_name, p.last_name, nullif(p.bioguide_id, '') AS bioguide_id,
+  SELECT p.id::text AS politician_id, p.full_name, p.last_name,
+         (SELECT min(m.id_value) FROM essentials.legislative_politician_id_map m
+           WHERE m.politician_id = p.id AND m.id_type = 'bioguide') AS bioguide_id,
          d.district_type, d.geo_id, d.state
     FROM essentials.office_current_holder och
     JOIN essentials.offices o     ON o.id = och.office_id
@@ -61,8 +66,9 @@ const holders: OurHolder[] = rows.map((r) => ({
   seat: r.district_type === 'NATIONAL_LOWER' ? String(r.geo_id) : (USPS_TO_FIPS[String(r.state).toUpperCase()] ?? String(r.state)),
 }));
 const owners = new Map<string, string[]>();
-for (const r of (await pool.query(`SELECT id::text, bioguide_id FROM essentials.politicians WHERE coalesce(bioguide_id, '') <> ''`)).rows) {
-  owners.set(r.bioguide_id, [...(owners.get(r.bioguide_id) ?? []), r.id]);
+// Every map row, trusted or not: an id held by anyone (even as a name-matched lead) is taken.
+for (const r of (await pool.query(`SELECT politician_id::text AS id, id_value FROM essentials.legislative_politician_id_map WHERE id_type = 'bioguide'`)).rows) {
+  owners.set(r.id_value, [...(owners.get(r.id_value) ?? []), r.id]);
 }
 await pool.end();
 

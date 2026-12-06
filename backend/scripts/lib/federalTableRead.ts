@@ -7,6 +7,7 @@
  */
 import type { Pool } from 'pg';
 import { groupRollCalls, type TableRollCall, type TableVoteRow } from './federalTableVotes.js';
+import { TRUSTED_BIOGUIDE_ROWS_SQL } from '../../src/lib/memberIds.js';
 
 const SQL = `SELECT v.politician_id::text AS politician_id, v.external_vote_id, b.number AS bill_number,
        s.external_id AS congress, to_char(v.vote_date AT TIME ZONE 'UTC', 'YYYY-MM-DD') AS vote_date,
@@ -29,7 +30,7 @@ export async function keepBioguideIds(pool: Pool, pids: string[]): Promise<strin
     try {
       await client.query("SET LOCAL statement_timeout = '20s'");
       const res = await client.query(
-        'SELECT id::text AS id FROM essentials.politicians WHERE id = ANY($1::uuid[]) AND bioguide_id IS NOT NULL',
+        `SELECT DISTINCT bm.politician_id::text AS id FROM (${TRUSTED_BIOGUIDE_ROWS_SQL}) bm WHERE bm.politician_id = ANY($1::uuid[])`,
         [pids],
       );
       const keep = new Set<string>(res.rows.map((r) => r.id));

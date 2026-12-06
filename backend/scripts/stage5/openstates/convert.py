@@ -19,7 +19,9 @@ id_registry.json beside this file, so they stay the same on every re-run and eve
     session_id 900001+, bill_id / roll_call_id / doc_id 90000001+, people_id 9000001+.
 A person who also appears in a local LegiScan people file for the same state (matched by the
 legislature's member photo number, else by first+last name and chamber) keeps the real LegiScan
-people_id instead.
+people_id instead. .openstates.json records, per people_id, how it was found (people_id_found_by:
+photo | name | unknown | made_up); only "photo" is a trusted link. None of these numbers may enter
+the database (ADR 0009 section 5; the database refuses the made-up ranges, CA_0480).
 
 What is different from a real LegiScan dataset (also written to .openstates.json):
   - doc_id values are ours: LegiScan's getBillText cannot fetch them. Download texts[].state_link
@@ -41,6 +43,8 @@ ap.add_argument("--work", default=None, help="folder holding id_registry.json an
 ap.add_argument("--out", default=None)
 ap.add_argument("--legiscan-root", default=None)
 ap.add_argument("--sessions", default="")
+ap.add_argument("--labels-only", action="store_true",
+                help="write supplements/<ST>/<session>.labels.json (how each printed voter label is linked, for the database loader, task 5.b) and stop: no dataset folder and no id registry is written")
 a = ap.parse_args()
 X = os.path.abspath(a.extract)
 # <work>/extracts/<YYYY-MM>/<st>: the work folder is three levels up from the extract
@@ -828,30 +832,52 @@ def ms_resolve(sid, ch, name):
 
 
 def resolve(sid, ch, name):
+    return resolve_kind(sid, ch, name)[0]
+
+
+def resolve_kind(sid, ch, name):
+    """resolve(), and HOW the person was found (task 5.b: the database loader accepts only some kinds; ADR 0010 § 4):
+    override (name_overrides.json, hand-checked) · ms_rule (ms_resolve: full names against the roster) · dump_link
+    (Open States itself linked this label to one person in this session and chamber) · bridge (the label was linked in
+    other sessions) · roster (family name + initial fit exactly one roster member) · full_name (the whole name is one
+    roster member's). Returns (person id or None, kind or None)."""
     o = OVR.get(f"{ST}:{sessions[sid]['identifier']}:{ch}:{name}")
     if o:
-        return o
+        return o, "override"
     if RULES.get("ms_full_names"):
         p = ms_resolve(sid, ch, name)
         if p:
-            return p
+            return p, "ms_rule"
     c = learned.get((sid, ch, name))
     if c and len(c) == 1 and seated_in(next(iter(c)), sid, ch) is not False:
-        return next(iter(c))
+        return next(iter(c)), "dump_link"
     b = bridge(sid, ch, name)
     if b and seated_in(b, sid, ch) is not False:
         BRIDGED[(sessions[sid]["identifier"], ch, name)] = b
-        return b
+        return b, "bridge"
+    return roster_kind(sid, ch, name)
+
+
+def roster_kind(sid, ch, name):
+    """The last two rules of resolve_kind alone: family name + initial among the session's roster, then the whole name.
+    Also called by --labels-only on its own, to say whether the roster agrees with a bridged or Open States link."""
     name = SPEAKER.sub("", name or "")
     m = re.match(r"\s*([A-Za-z])\.\s*(\S.*?)\s*$", name)          # "C. Wilson"
+    # MA Senate: "Barrett, Michael J.", "Creem, Cynthia Stone" (surname, then a given name written out). Read before the
+    # TN form below, which would take "Barrett, Michael" for the surname of "J." and match no one. With no middle name
+    # ("Collins, Nick") it reads as the UT form does; with one, it linked no person here before. Only the given name's
+    # initial is checked, as for UT.
+    mc = None if m else re.match(r"\s*([^,]+?)\s*,\s*([A-Za-z][A-Za-z'\-]+)(?:\s+[^,]*)?\s*$", name)
     if m:
         sur, ini = norm(m.group(2)), norm(m.group(1))
+    elif mc:
+        sur, ini = norm(mc.group(1)), norm(mc.group(2))[:1]
     else:
         m = (re.match(r"\s*(\S.*?)\s+([A-Za-z])\.?\s*$", name)       # TN: "White M." / "Sexton J"
              or re.match(r"\s*([^,]+?)\s*,\s*([A-Za-z])[^,]*$", name)          # UT: "Acton, C.K." / "Adams, J. Stuart"
              or re.match(r"\s*([^,]+?)\s*(?:,\s*([A-Za-z]+)\.?)?\s*$", name))  # "Wilson" / "Wilson, C."
         if not m:
-            return None
+            return None, None
         sur, ini = norm(m.group(1)), norm(m.group(2) or "")
     for ros in (roster, roster_sp):
         cand = [p for p in ros.get((sid, ch), []) if p in persons and norm(persons[p]["family_name"] or persons[p]["name"].split()[-1]) == sur
@@ -861,15 +887,15 @@ def resolve(sid, ch, name):
             # Rep. Mark White), which puts both namesakes in the roster. A membership in this chamber settles it.
             seated = [p for p in cand if seated_in(p, sid, ch)]
             if len(seated) == 1:
-                return seated[0]
+                return seated[0], "roster"
             cand = [p for p in cand if seated_in(p, sid, ch) is not False]
         if len(cand) == 1:
-            return cand[0]
+            return cand[0], "roster"
         if len(cand) > 1:
             break
     # full-name form ("Jane Doe")
     cand = [p for p in roster.get((sid, ch), []) if p in persons and norm(persons[p]["name"]) == norm(name)]
-    return cand[0] if len(cand) == 1 else None
+    return (cand[0], "full_name") if len(cand) == 1 else (None, None)
 
 
 # ---------------- LegiScan people bridge (read-only) ----------------
@@ -888,23 +914,52 @@ for f in glob.glob(os.path.join(a.legiscan_root, f"{ST}-*", "*", "*", "people", 
         ls_name[(norm(p["last_name"]), norm(fn), "S" if p.get("role") == "Sen" else "H")].add(p["people_id"])
 
 
-def people_id_for(pid, ch):
-    key = f"person:{pid}"
-    if key in REG.get("people", {}):
-        return REG["people"][key]
-    p = persons[pid]
+# How a person's people_id was found, written per person to .openstates.json (ADR 0009 section 5, Task ID-4):
+#   photo    a real LegiScan id, matched by the legislature's member photo number (the only trusted kind)
+#   name     a real LegiScan id, matched by first + last name and chamber (a lead, not a link)
+#   unknown  a real LegiScan id bridged by an older run that did not record how, and that this run cannot
+#            reproduce from the LegiScan people files it can see (a lead)
+#   made_up  our own number (9000001+): no LegiScan id at all
+# A research tool or loader must refuse every kind but "photo". The database refuses the made-up ranges
+# outright (CA_0480).
+TRUSTED_HOW = {"photo"}
+
+
+def bridge_lookup(p, ch):
+    """(LegiScan people_id, 'photo' | 'name') from the local LegiScan people files, or (None, None)."""
     m = PHOTO.search(p["image"] or "")
     lsid = ls_photo.get(m.group(1)) if m else None
-    if not lsid:
-        c = ls_name.get((norm(p["family_name"]), norm(p["given_name"]), "S" if ch == "S" else "H"), set())
-        lsid = next(iter(c)) if len(c) == 1 else None
+    if lsid:
+        return lsid, "photo"
+    c = ls_name.get((norm(p["family_name"]), norm(p["given_name"]), "S" if ch == "S" else "H"), set())
+    return (next(iter(c)), "name") if len(c) == 1 else (None, None)
+
+
+def people_id_for(pid, ch):
+    """(people_id, how it was found): see TRUSTED_HOW above."""
+    key = f"person:{pid}"
+    p = persons[pid]
+    if key in REG.get("people", {}):
+        got = REG["people"][key]
+        # the LegiScan root can hold folders this script wrote (CO-9001xx sits in datasets/), so a "bridged" id
+        # can itself be one of ours: the number decides
+        if key not in REG.get("people_bridged", {}) or got >= START["people"]:
+            return got, "made_up"
+        how = REG.get("people_bridged_by", {}).get(key)
+        if not how:
+            # bridged by a run before 2026-12-05, which kept no method: re-derive it, and say so when we cannot
+            lsid, h = bridge_lookup(p, ch)
+            how = h if lsid == got else "unknown"
+        return got, how
+    lsid, how = bridge_lookup(p, ch)
     if lsid:
         REG.setdefault("people", {})[key] = lsid
         if lsid >= START["people"] and "people" in TOP:
             TOP["people"] = max(TOP["people"], lsid)
         REG.setdefault("people_bridged", {})[key] = lsid
-        return lsid
-    return rid("people", key)
+        REG.setdefault("people_bridged_by", {})[key] = how
+        return lsid, (how if lsid < START["people"] else "made_up")
+    return rid("people", key), "made_up"
 
 
 
@@ -919,13 +974,15 @@ def person_json(pid, sess, ch_hint):
     party, party_id = "", "0"  # no Stage 5 tool reads a party, so none is written
     first = p["given_name"] or (p["name"].split()[0] if p["name"] else "")
     last = p["family_name"] or (p["name"].split()[-1] if p["name"] else "")
-    return {"people_id": people_id_for(pid, ch), "person_hash": "", "party_id": party_id, "state_id": 0, "party": party,
+    people_id, how = people_id_for(pid, ch)
+    return {"people_id": people_id, "person_hash": "", "party_id": party_id, "state_id": 0, "party": party,
             "role_id": 2 if ch == "S" else 1, "role": "Sen" if ch == "S" else "Rep", "name": p["name"],
             "first_name": first, "middle_name": "", "last_name": last, "suffix": "", "nickname": "",
             "district": dist, "ftm_eid": 0, "votesmart_id": 0, "opensecrets_id": "", "knowwho_pid": 0,
             "ballotpedia": "", "bioguide_id": "", "committee_sponsor": 0, "committee_id": 0, "state_federal": 0,
             "bio": {"social": {"image": p["image"] or ""}},
-            "_openstates": {"person_id": pid, "image": p["image"] or "", "email": p.get("email") or ""}}
+            "_openstates": {"person_id": pid, "image": p["image"] or "", "email": p.get("email") or "",
+                            "people_id_found_by": how}}
 
 
 def name_only_json(name, ch, key):
@@ -935,7 +992,8 @@ def name_only_json(name, ch, key):
             "first_name": "", "middle_name": "", "last_name": parts[0] if parts else name, "suffix": "", "nickname": "",
             "district": "", "ftm_eid": 0, "votesmart_id": 0, "opensecrets_id": "", "knowwho_pid": 0, "ballotpedia": "",
             "bioguide_id": "", "committee_sponsor": 0, "committee_id": 0, "state_federal": 0,
-            "_openstates": {"person_id": None, "name_only": True}}
+            "_openstates": {"person_id": None, "name_only": True, "people_id_found_by": "made_up",
+                            "override_key": key[len("name:"):]}}   # the name_overrides.json key that would name this voter
 
 
 # ---------------- mapping helpers ----------------
@@ -1007,6 +1065,62 @@ def bnum(ident):
         # House number four, as the legislature prints them: SB26-004, HB26-1097)
         n = re.sub(r"^([HS][A-Z]*?)(?:\d{2}B?-)?(\d+)$", lambda m: m.group(1) + m.group(2).zfill(4 if m.group(1)[0] == "H" else 3), n)
     return n
+
+
+# ---------------- labels for the database loader (task 5.b) ----------------
+# The database never links a vote by name (ADR 0010 § 5). For roll calls read from the legislature's own site, the
+# loader (scripts/bill-history/legislature-import.ts) takes each printed label's person from this file, and accepts
+# only some kinds of link (override, dump_link, roster with a membership seating the person in that chamber that
+# session), and only when no other label of the session and chamber gives the same person (shared_person).
+def sha256_of(path):
+    return hashlib.sha256(open(path, "rb").read()).hexdigest() if os.path.exists(path) else None
+
+
+if a.labels_only:
+    written = 0
+    for f in sorted(glob.glob(os.path.join(WORK, "supplements", ST, "*.json"))):
+        if f.endswith(".labels.json"):
+            continue
+        sp = json.load(open(f))
+        if sp.get("state", "").upper() != ST or sp.get("session") not in sess_by_ident:
+            continue
+        sid = sess_by_ident[sp["session"]]
+        if want and sp["session"] not in want:
+            continue
+        uses = collections.Counter()
+        for ident, rcs in sp.get("bills", {}).items():
+            for rc in rcs:
+                for k, names in rc["groups"].items():
+                    for name in names:
+                        uses[(rc["chamber"], name)] += 1
+        rows_out = []
+        for (ch, name), nvotes in sorted(uses.items()):
+            pid, kind = resolve_kind(sid, ch, name)
+            rpid, _ = roster_kind(sid, ch, name)
+            rows_out.append({"chamber": ch, "label": name, "person_id": pid,
+                             "person_name": persons[pid]["name"] if pid in persons else None,
+                             "kind": kind, "seated": seated_in(pid, sid, ch) if pid in persons else None,
+                             "roster_agrees": (rpid == pid) if pid else None, "roster_person_id": rpid,
+                             "override_key": f"{ST}:{sp['session']}:{ch}:{name}", "votes": nvotes})
+        by_person = collections.defaultdict(list)
+        for r in rows_out:
+            if r["person_id"]:
+                by_person[(r["chamber"], r["person_id"])].append(r["label"])
+        for r in rows_out:
+            others = [l for l in by_person.get((r["chamber"], r["person_id"]), []) if l != r["label"]]
+            r["shared_person"] = others
+        out = f[:-len(".json")] + ".labels.json"
+        json.dump({"state": ST, "session": sp["session"],
+                   "supplement_sha256": sha256_of(f), "name_overrides_sha256": sha256_of(OVR_PATH),
+                   "extract": os.path.relpath(X, WORK), "extract_meta": meta,
+                   "written_at": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),
+                   "kinds": dict(collections.Counter(str(r["kind"]) for r in rows_out)),
+                   "labels": rows_out}, open(out, "w"), indent=1, ensure_ascii=False)
+        written += 1
+        print(f"{out}: {len(rows_out)} labels, kinds " + ", ".join(f"{k} {v}" for k, v in sorted(collections.Counter(str(r['kind']) for r in rows_out).items()))
+              + f"; shared person {sum(1 for r in rows_out if r['shared_person'])}", flush=True)
+    print(f"--labels-only: {written} labels file(s) written; no dataset folder or registry written", flush=True)
+    sys.exit(0)
 
 
 # ---------------- build ----------------
@@ -1265,10 +1379,15 @@ for sid, bids in sorted(by_sess.items(), key=lambda kv: sessions[kv[0]]["identif
         json.dump({"person": pj}, open(os.path.join(base, "people", f"{pid_}.json"), "w"), ensure_ascii=False)
     stats["people"] = len(people_out)
     stats["people_with_legiscan_id"] = sum(1 for p in people_out if p < START["people"])
+    found_by = {str(k): pj["_openstates"]["people_id_found_by"] for k, pj in sorted(people_out.items())}
+    for how in found_by.values():
+        stats[f"people_id_found_by_{how}"] += 1
     marker = {"source": "Open States monthly dump (public domain)", "dump": meta["dump"], "extracted_at": meta["extracted_at"],
               "converted_at": now, "state": ST, "openstates_session": ident, "session_id": lsid, "synthetic_ids": True,
               "counts": dict(stats, **DUPES[sid], **({"bills_from_the_legislature_history_only": RECORD_ONLY_BILLS[sid]} if RECORD_ONLY_BILLS[sid] else {})),
               "name_only_voters_unmatched": dict(name_only),
+              # one entry per people_id in this folder; only "photo" is a trusted LegiScan link (see TRUSTED_HOW)
+              "people_id_found_by": found_by,
               "rollcalls_from_legislature": ({"count": SUPP_SESSIONS[sid]["added"], "bills": sorted(SUPP_SESSIONS[sid]["bills"]),
                                               "source": SUPP_SESSIONS[sid]["source"],
                                               "note": "The dump holds no roll call for these; each was read from the legislature's own page. "
@@ -1276,7 +1395,9 @@ for sid, bids in sorted(by_sess.items(), key=lambda kv: sessions[kv[0]]["identif
                                              if sid in SUPP_SESSIONS else None),
               "labels_bridged_from_other_sessions": {f"{CH_NAME.get(c, c)}: {n}": persons[p]["name"] for (s_, c, n), p in sorted(BRIDGED.items()) if s_ == ident},
               "warnings": ["Not a LegiScan dataset. doc_id values cannot be used with LegiScan getBillText; fetch texts[].state_link.",
-                           "people_id below 9000001 are real LegiScan ids (bridged); others are ours.",
+                           "people_id below 9000001 are real LegiScan ids (bridged); others are ours. people_id_found_by says how "
+                           "each was found: only 'photo' is a trusted link; 'name' and 'unknown' are leads; 'made_up' is no LegiScan id. "
+                           "Never store any of these numbers in the database (ADR 0009 section 5).",
                            "Vote mark 'other' is shown as NV; check absent/excused against the state's journal if it matters.",
                            "Committee votes may be missing."]}
     json.dump(marker, open(os.path.join(root, ".openstates.json"), "w"), indent=1, ensure_ascii=False)

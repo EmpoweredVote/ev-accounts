@@ -2,7 +2,8 @@
  * topic-stage5-prefill.ts — Stage 5 step 2: findings from roll calls already in the source store (no database).
  *
  *   npm run topic:stage5-prefill --prefix backend -- --topic <key> --research <abs topic folder>
- *        --subjects <abs json> [--store <abs store root>] [--dry-run] [--from-table] [--units state:mo,federal]
+ *        --subjects <abs json> [--store <abs store root>] [--dry-run] [--from-table [--table-states wa,mn]]
+ *        [--units state:mo,federal]
  *
  * Reads `<research>/stage0/gates.tsv` (the votes the census reviewed) and `<research>/stage5/roster.tsv`, and
  * the store's instruments. `--subjects` maps each instrument id to its subject tags in plain words
@@ -13,6 +14,9 @@
  * `--from-table` also reads the roster's federal roll calls from essentials.legislative_votes (read only), takes
  * findings from the table, and checks the hand lists against it. It always writes `prefill/table-crosscheck.json`
  * (unless `--dry-run`); on any disagreement it prints each one, writes no findings and exits 1.
+ * `--table-states wa,mn` (with `--from-table`) does the same for those states' roll calls: each state's sessions are
+ * read by session_id, only for sessions holding a census bill (stateTableRead.ts). Other states keep the hand path.
+ * Name only the states the run is for: a state's read covers every census bill of that state in every session held.
  * `--units` writes findings only for roster people in those units (`federal`, `state:xx`, `<level>:xx`). Without it
  * every roster person with a vote on file is merged again, which rewrote other states' files in WI, AZ and GA, each
  * reverted by hand (process-efficiency review 2026-11-12, change 7).
@@ -27,6 +31,9 @@ import { parseRosterTsv } from './lib/stage5Roster.js';
 import { parseGatesTsv, prefillFindings } from './lib/stage5Prefill.js';
 import { instrumentBill, type TableRollCall } from './lib/federalTableVotes.js';
 import { keepBioguideIds, readTableRollCalls } from './lib/federalTableRead.js';
+import { stateInstrumentBill, type StateBill } from './lib/stateTableVotes.js';
+import { readStateRollCalls } from './lib/stateTableRead.js';
+import { STATE_NAMES } from '../src/lib/legiscan/helpers.js';
 
 const here = dirname(fileURLToPath(import.meta.url));
 const flag = (name: string) => readFlag(process.argv, name);
@@ -58,24 +65,37 @@ async function main(): Promise<number> {
     .map((f) => InstrumentSchema.parse(JSON.parse(readFileSync(f, 'utf8'))))
     .filter((i) => wanted.has(i.id));
 
+  const tableStates = new Set((flag('--table-states') ?? '').split(',').map((x) => x.trim().toUpperCase()).filter(Boolean));
+  if (tableStates.size && !fromTable) throw new Error('--table-states needs --from-table');
+  for (const st of tableStates) if (!STATE_NAMES[st] || st === 'US') throw new Error(`--table-states: not a state code: ${st}`);
   let table: TableRollCall[] | undefined;
   if (fromTable) {
+    table = [];
     const bills = [...new Map(instruments.map((i) => instrumentBill(i.id)).filter((b) => b !== null).map((b) => [`${b.congress}|${b.bill_number}`, b])).values()];
-    if (bills.length === 0) {
-      console.log('table: no US- instruments in gates.tsv, so the table read is skipped');
-    } else {
+    const stateBills = instruments.map((i) => stateInstrumentBill(i.id)).filter((b): b is StateBill => b !== null && tableStates.has(b.state));
+    if (bills.length === 0) console.log('table: no US- instruments in gates.tsv, so the federal read is skipped');
+    if (tableStates.size && stateBills.length === 0) console.log(`table: no census bills of ${[...tableStates].join(', ')} in the store, so the state read is skipped`);
+    if (bills.length || stateBills.length) {
       const { pool } = await import('../src/lib/db.js');
       try {
-        const rosterIds = [...new Set(roster.map((r) => r.politician_id))];
-        const pids = await keepBioguideIds(pool, rosterIds);
-        console.log(`table: ${pids.length} of ${rosterIds.length} roster ids have a bioguide id; reading those`);
-        table = await readTableRollCalls(pool, pids, bills);
+        if (bills.length) {
+          const rosterIds = [...new Set(roster.map((r) => r.politician_id))];
+          const pids = await keepBioguideIds(pool, rosterIds);
+          console.log(`table: ${pids.length} of ${rosterIds.length} roster ids have a bioguide id; reading those`);
+          table.push(...(await readTableRollCalls(pool, pids, bills)));
+        }
+        if (stateBills.length) {
+          const rolls = await readStateRollCalls(pool, stateBills, (l) =>
+            console.log(`table: ${l.state} session ${l.session}: ${l.bills} census bills, ${l.rows} member votes read`));
+          console.log(`table: ${rolls.length} state roll calls on ${stateBills.length} census bills`);
+          table.push(...rolls);
+        }
       } finally {
         await pool.end();
       }
     }
   }
-  const all = prefillFindings(instruments, gates, roster, topic, subjects, table);
+  const all = prefillFindings(instruments, gates, roster, topic, subjects, table, tableStates);
   const { unmatched, skipped, crosscheck } = all;
   const unitsFlag = flag('--units');
   const units = unitsFlag ? new Set(unitsFlag.split(',').map((u) => u.trim().toLowerCase()).filter(Boolean)) : null;
