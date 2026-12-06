@@ -3,7 +3,8 @@ import { mkdirSync, mkdtempSync, readFileSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { californiaBillIdOf, pubinfoBody, nvBillUrlFromList, nvFollow, nvListUrl, nvReadVotes, alsoVotes, buildRollCall, CO_FLOOR_ACTION, CO_MOTION_ACTION, INDEX, ndAssembly, mnLegislature, mnResolverUrl, mnVoteFromResolver, KS_MOTION_ACTION, mdVoteFromProceedings, sdIntroducedText, sdNamedOnText, sdRecordSponsors, sdSameMember, sdSessionMembers, sdSponsorsOnText, type IndexedVote, meFollow, meHouseListUrl, meListDay, meRecordFiles, meHousePdfs, meHouseRows, meListMotionIsOnTheBill, meReadVotes, meSenateBlockedRows, meSenateRows, hiReadBillPage, hiYear } from './fetch-legislature-rollcalls.js';
+import { californiaBillIdOf, pubinfoBody, nvBillUrlFromList, nvFollow, nvListUrl, nvReadVotes, alsoVotes, buildRollCall, CO_FLOOR_ACTION, CO_MOTION_ACTION, INDEX, ndAssembly, mnLegislature, mnResolverUrl, mnVoteFromResolver, KS_MOTION_ACTION, mdVoteFromProceedings, sdIntroducedText, sdNamedOnText, sdRecordSponsors, sdSameMember, sdSessionMembers, sdSponsorsOnText, type IndexedVote, meFollow, meHouseListUrl, meListDay, meRecordFiles, meHousePdfs, meHouseRows, meListMotionIsOnTheBill, meReadVotes, meSenateBlockedRows, meSenateRows, hiReadBillPage, hiYear, maCourt, maFollow, maHistoryUrl, maReadHistory } from './fetch-legislature-rollcalls.js';
+import { maItemsBody } from '../../../src/lib/maRollCallEvidence.js';
 import { ME_SENATE_LISTS } from '../../../src/lib/maineLegislatureMembers.js';
 
 // The saved Utah House page: roll call 100 of the 2025 General Session, HB 237, 71 yeas, 0 nays, 4 absent.
@@ -1095,5 +1096,107 @@ describe('the legislature\'s own vote list — Hawaii', () => {
     expect(() => hiReadBillPage(B22, '2026', 'HB 1688')).toThrow(/is of 2022, not 2026/);
     expect(() => hiReadBillPage(edit(B22, 'Representative(s) McDermott, Ward voting no (2)', 'Representative(s) McDermott, Ward voting no (3)'), '2022 Regular Session', 'HB 1688'))
       .toThrow(/a count that is not the members named/);
+  });
+});
+
+describe('the legislature\'s own vote list — Massachusetts', () => {
+  const fxMa = (name: string) => readFileSync(fileURLToPath(new URL(`../../../src/lib/__fixtures__/ma/${name}`, import.meta.url)), 'utf8');
+  const H4517_1 = fxMa('history-190-H4517-p1.html');
+  const H4517_2 = fxMa('history-190-H4517-p2.html');
+  const H4670 = fxMa('history-190-H4670-p1.html');
+  const S9 = fxMa('history-192-S9-p1.html');
+  const RC = 'https://malegislature.gov/RollCall/';
+  // the PDFs as the fetch keeps them: positioned text with widths (maItemsBody)
+  const pdf = (name: string) => maItemsBody(JSON.parse(fxMa(`${name}.json`)));
+
+  it('names the history of a bill of a General Court, page by page, and asks page 2 on as the page\'s script does', () => {
+    expect(INDEX.MA.billUrl('190th', 'H 4670')).toBe('https://malegislature.gov/Bills/190/H4670/BillHistory?pageNumber=1');
+    expect(maHistoryUrl('192nd', 'S 9', 2)).toBe('https://malegislature.gov/Bills/192/S9/BillHistory?pageNumber=2');
+    expect(INDEX.MA.billUrl('190', 'H 4670')).toBeNull();
+    expect(INDEX.MA.billUrl('190nd', 'H 4670')).toBeNull();
+    expect(INDEX.MA.billUrl('190th', 'HD 4266')).toBeNull();
+    expect(maCourt('191st')).toBe('191');
+    expect(INDEX.MA.xhr!('https://malegislature.gov/Bills/190/H4517/BillHistory?pageNumber=2')).toBe(true);
+    expect(INDEX.MA.xhr!(`${RC}190/HouseRollCall389.pdf`)).toBe(false);
+    expect(maFollow(H4517_1, '190th', 'H 4517')).toEqual(['https://malegislature.gov/Bills/190/H4517/BillHistory?pageNumber=2']);
+    expect(maFollow(H4670, '190th', 'H 4670')).toEqual([]);
+  });
+
+  it('reads every roll call on both pages of H.4517 (2018), each cited on its PDF with its day', () => {
+    const bi = maReadHistory(H4517_1, '190th', 'H 4517', [H4517_2]);
+    expect(bi.floor.map((v) => [v.url.replace(RC, ''), v.tally, v.date])).toEqual([
+      ['190/HouseRollCall352.pdf', [42, 111, -1], '2018-05-23'],
+      ['190/HouseRollCall354.pdf', [34, 119, -1], '2018-05-23'],
+      ['190/HouseRollCall355.pdf', [36, 118, -1], '2018-05-23'],
+      ['190/HouseRollCall356.pdf', [40, 113, -1], '2018-05-23'],
+      ['190/HouseRollCall357.pdf', [36, 116, -1], '2018-05-23'],
+      ['190/HouseRollCall358.pdf', [35, 118, -1], '2018-05-23'],
+      ['190/HouseRollCall359.pdf', [139, 14, -1], '2018-05-23'],
+    ]);
+    expect(bi.floor[0].motion).toBe('Amendment 6 rejected');
+    expect(bi.floor[6].motion).toBe('Passed to be engrossed');
+    // page 1 alone: the tool knows it has not read the whole history
+    expect(() => maReadHistory(H4517_1, '190th', 'H 4517')).toThrow(/read 25 of the 39 actions/);
+  });
+
+  it('reads a Senate row\'s link and its two tally forms, and a 2021 House row\'s link', () => {
+    const h = maReadHistory(H4670, '190th', 'H 4670');
+    expect(h.floor.map((v) => [v.url.replace(RC, ''), v.tally])).toEqual([
+      ['190/HouseRollCall389.pdf', [132, 15, -1]], ['190/SenateRollCall435.pdf', [36, 1, -1]], ['190/HouseRollCall390.pdf', [133, 15, -1]],
+    ]);
+    const s = maReadHistory(S9, '192nd', 'S 9');
+    expect(s.floor.map((v) => [v.url.replace(RC, ''), v.tally])).toContainEqual(['192/SenateRollCall19.pdf', [39, 1, -1]]);
+    expect(s.floor.map((v) => v.url.replace(RC, ''))).toContain('192/HouseRollCall15.pdf');
+    const flipped = H4670.replace('(Yeas 36 to Nays 1)', '(36 Yeas to 1 Nays)');
+    expect(flipped).not.toBe(H4670);
+    expect(maReadHistory(flipped, '190th', 'H 4670').floor[1].tally).toEqual([36, 1, -1]);
+  });
+
+  it('stops on another bill\'s history, a vote row of a form it does not know, and a link that is not the row\'s own', () => {
+    expect(() => maReadHistory(H4670, '190th', 'H 4517')).toThrow(/history is of H.4670, not H 4517/);
+    const odd = H4670.replace('(See YEA and NAY in Supplement, No. 390)', '(See the YEA and NAY list)');
+    expect(odd).not.toBe(H4670);
+    expect(() => maReadHistory(odd, '190th', 'H 4670')).toThrow(/form the tool cannot read/);
+    const wrongLink = S9.replace("href='/RollCall/192/HouseRollCall15.pdf'", "href='/RollCall/192/HouseRollCall16.pdf'");
+    expect(wrongLink).not.toBe(S9);
+    expect(() => maReadHistory(wrongLink, '192nd', 'S 9')).toThrow(/not its own/);
+    const otherCourt = H4670.replace("href='/RollCall/190/SenateRollCall435.pdf'", "href='/RollCall/191/SenateRollCall435.pdf'");
+    expect(otherCourt).not.toBe(H4670);
+    expect(() => maReadHistory(otherCourt, '190th', 'H 4670')).toThrow(/not its own/);
+  });
+
+  it('builds a House roll call from its PDF: the history\'s tally may differ by no more than the members recorded after the vote', () => {
+    const [v389] = maReadHistory(H4670, '190th', 'H 4670').floor;
+    const rc = buildRollCall('H 4670', v389, pdf('HouseRollCall-190-389'), '190th');
+    expect('refused' in rc).toBe(false);
+    if ('refused' in rc) return;
+    // the history types 132 yeas; the PDF lists 133, two of them marked "*" (Holmes, Matias)
+    expect([rc.chamber, rc.date, rc.yea, rc.nay, rc.absent, rc.passed, rc.history_tally, rc.after_vote]).toEqual(['H', '2018-06-28', 133, 15, 5, 1, [132, 15], ['Holmes', 'Matias']]);
+    expect(rc.groups.Yea).toContain('Mr. Speaker');
+    expect(rc.groups.Yea).toContain('Moran M.');
+    // more than the late votes apart: refused
+    expect(buildRollCall('H 4670', { ...v389, tally: [130, 15, -1] }, pdf('HouseRollCall-190-389'))).toEqual({ refused: expect.stringMatching(/not the history's 130-15 \(2 recorded after the vote\)/) });
+    // roll call 355: 118 nays in the history, 117 on the PDF, 5 nays marked "*"
+    const v355 = maReadHistory(H4517_1, '190th', 'H 4517', [H4517_2]).floor[2];
+    const r355 = buildRollCall('H 4517', v355, pdf('HouseRollCall-190-355'));
+    expect('refused' in r355 ? r355.refused : [r355.yea, r355.nay, r355.passed]).toEqual([36, 117, 0]);
+  });
+
+  it('refuses a PDF of another bill, another number or another day', () => {
+    const [v389] = maReadHistory(H4670, '190th', 'H 4670').floor;
+    expect(buildRollCall('H 4517', v389, pdf('HouseRollCall-190-389'))).toEqual({ refused: 'the page is for H.4670, not H 4517' });
+    expect(buildRollCall('H 4670', { ...v389, url: `${RC}190/HouseRollCall390.pdf` }, pdf('HouseRollCall-190-389'))).toEqual({ refused: 'the PDF is roll call 389, not 390' });
+    expect(buildRollCall('H 4670', { ...v389, date: '2018-06-27' }, pdf('HouseRollCall-190-389'))).toEqual({ refused: 'the PDF is dated 2018-06-28, the history 2018-06-27' });
+    expect(buildRollCall('H 4670', v389, 'not kept as items')).toEqual({ refused: 'the PDF was not kept as positioned text' });
+  });
+
+  it('builds a Senate roll call, dated by the history, whose tally must be the history\'s', () => {
+    const v435 = maReadHistory(H4670, '190th', 'H 4670').floor[1];
+    const rc = buildRollCall('H 4670', v435, pdf('SenateRollCall-190-435'), '190th');
+    if ('refused' in rc) throw new Error(rc.refused);
+    expect([rc.chamber, rc.date, rc.yea, rc.nay, rc.absent, rc.passed, rc.history_tally]).toEqual(['S', '2018-06-28', 36, 1, 1, 1, undefined]);
+    expect(rc.groups.Nay).toEqual(['Tran, Dean A.']);
+    expect(buildRollCall('H 4670', { ...v435, tally: [35, 1, -1] }, pdf('SenateRollCall-190-435'))).toEqual({ refused: "the page's tally 36-1-1 is not the history's 35-1" });
+    expect(buildRollCall('H 4670', { ...v435, date: undefined }, pdf('SenateRollCall-190-435'))).toEqual({ refused: 'no day: the PDF prints none and the history gave none' });
   });
 });

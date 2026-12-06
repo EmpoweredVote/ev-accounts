@@ -4,6 +4,7 @@ import { fileURLToPath } from 'node:url';
 import {
   readMaRollCall, renderMaRollCall, parseMaRollCallRender, parseMaRollCallUrl, isMaRollCallUrl, ordinal,
   formatMaRollCallLine, parseMaRollCallLine, verifyMaRollCallLine, maRollCallLinesFor, maLabelFits, labelSurname,
+  parseMaVoteUrl, readMaSenateRollCall, maItemsBody, maItemsOf,
 } from './maRollCallEvidence.js';
 import type { PdfTextItem } from './pdfText.js';
 import { namesParty } from './partyLabels.js';
@@ -161,5 +162,81 @@ describe('maRollCallLinesFor', () => {
     ]);
     expect(maRollCallLinesFor(URL_135, rc135(), 'Nobody', 'Ann Nobody')).toEqual([]);
     expect(maRollCallLinesFor(URL_389, rc135(), 'Kilcoyne', 'Meghan Kilcoyne')).toEqual([]);
+  });
+});
+
+// Positioned text of two public Senate roll calls, extracted with extractPdfItems from
+// https://malegislature.gov/RollCall/190/SenateRollCall435.pdf and …/192/SenateRollCall19.pdf.
+describe('parseMaVoteUrl (both chambers, for the bill-history fetch)', () => {
+  it('reads the General Court, the chamber and the roll number', () => {
+    expect(parseMaVoteUrl('https://malegislature.gov/RollCall/190/SenateRollCall435.pdf')).toEqual({ court: '190', chamber: 'Senate', rollNum: 435 });
+    expect(parseMaVoteUrl(URL_389)).toEqual({ court: '190', chamber: 'House', rollNum: 389 });
+  });
+  it('refuses other documents, schemes and hosts, and leaves the verifier\'s House-only test as it was', () => {
+    expect(parseMaVoteUrl('http://malegislature.gov/RollCall/190/SenateRollCall435.pdf')).toBeNull();
+    expect(parseMaVoteUrl('https://malegislature.gov/Bills/190/H4670')).toBeNull();
+    expect(parseMaVoteUrl('https://www.malegislature.gov/RollCall/190/SenateRollCall435.pdf')).toBeNull();
+    expect(isMaRollCallUrl('https://malegislature.gov/RollCall/190/SenateRollCall435.pdf')).toBe(false);
+  });
+});
+
+describe('maItemsBody', () => {
+  it('keeps every run with its place and width, and reads back to the same roll call', () => {
+    const items = fx('HouseRollCall-190-389');
+    const back = maItemsOf(maItemsBody(items))!;
+    expect(back.length).toBe(items.filter((i) => i.str.trim()).length);
+    expect(readMaRollCall(back, '190')).toEqual(readMaRollCall(items, '190'));
+  });
+  it('refuses a body that is not one', () => {
+    expect(maItemsOf('%PDF-ITEMS\n1\t1\t1\tY')).toBeNull();
+    expect(maItemsOf(`${maItemsBody(fx('HouseRollCall-190-389'))}\nnot a run`)).toBeNull();
+  });
+});
+
+describe('readMaSenateRollCall', () => {
+  it('reads 2018 roll call 435 (H.4670): 36 yeas, 1 nay, 1 absent, a suffix dropped', () => {
+    const r = readMaSenateRollCall(fx('SenateRollCall-190-435'), '190')!;
+    expect(r).not.toBeNull();
+    expect([r.rollNum, r.court, r.bill, r.question]).toEqual([435, '190', 'H.4670', 'Question on acceptance of conference committee report']);
+    expect([r.groups.Yea.length, r.groups.Nay.length, r.groups['Absent or not voting'].length]).toEqual([36, 1, 1]);
+    expect(r.groups.Nay).toEqual(['Tran, Dean A.']);
+    expect(r.groups['Absent or not voting']).toEqual(['Cyr, Julian']);
+    expect(r.groups.Yea).toContain('Humason, Donald F.');
+    expect(r.groups.Yea).toContain('Welch, James T.');
+    expect(r.groups.Yea).toContain("O'Connor Ives, Kathleen");
+  });
+
+  it('reads 2021 roll call 19 (S.9), which prints no absent group', () => {
+    const r = readMaSenateRollCall(fx('SenateRollCall-192-19'), '192')!;
+    expect([r.rollNum, r.bill, r.groups.Yea.length, r.groups.Nay.length, r.groups['Absent or not voting'].length]).toEqual([19, 'S.9', 39, 1, 0]);
+    expect(r.question).toBe('Question on adoption of amendment recommended by the Governor');
+  });
+
+  it('reads 2018 roll call 413, whose empty group prints its count on the heading\'s line ("NAYS − 0.")', () => {
+    const items = fx('SenateRollCall-190-413');
+    expect(items.some((i) => /^NAYS\s*−\s*0\.$/.test(i.str.trim()))).toBe(true);
+    const r = readMaSenateRollCall(items, '190')!;
+    expect([r.rollNum, r.bill, r.groups.Yea.length, r.groups.Nay.length, r.groups['Absent or not voting'].length]).toEqual([413, 'H.4539', 38, 0, 0]);
+    // a member after a heading that counts none: refused
+    const last = items.reduce((a, b) => (b.y < a.y ? b : a));
+    expect(readMaSenateRollCall([...items, { ...last, y: last.y - 15, x: 144.6, str: 'Tran, Dean A.' }], '190')).toBeNull();
+  });
+
+  it('refuses a count that is not the members listed, an unknown heading, and a member with no comma', () => {
+    const items = fx('SenateRollCall-190-435');
+    const tamper = (from: string, to: string) => {
+      const t = items.map((i) => (i.str === from ? { ...i, str: to } : i));
+      expect(t.some((i) => i.str === to)).toBe(true); // the tamper applied
+      return readMaSenateRollCall(t, '190');
+    };
+    expect(tamper('− 36.', '− 35.')).toBeNull();
+    expect(tamper('NAYS.', 'PAIRED.')).toBeNull();
+    expect(tamper('Tran, Dean A.', 'Tran Dean')).toBeNull();
+    // a group whose count is missing
+    const noCount = items.filter((i) => i.str !== '− 1.' || i.y > 360);
+    expect(items.length - noCount.length).toBe(1);
+    expect(readMaSenateRollCall(noCount, '190')).toBeNull();
+    // a House PDF is not a Senate one
+    expect(readMaSenateRollCall(fx('HouseRollCall-190-389'), '190')).toBeNull();
   });
 });

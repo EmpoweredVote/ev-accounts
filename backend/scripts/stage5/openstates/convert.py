@@ -846,8 +846,15 @@ def resolve(sid, ch, name):
         return b
     name = SPEAKER.sub("", name or "")
     m = re.match(r"\s*([A-Za-z])\.\s*(\S.*?)\s*$", name)          # "C. Wilson"
+    # MA Senate: "Barrett, Michael J.", "Creem, Cynthia Stone" (surname, then a given name written out). Read before the
+    # TN form below, which would take "Barrett, Michael" for the surname of "J." and match no one. With no middle name
+    # ("Collins, Nick") it reads as the UT form does; with one, it linked no person here before. Only the given name's
+    # initial is checked, as for UT.
+    mc = None if m else re.match(r"\s*([^,]+?)\s*,\s*([A-Za-z][A-Za-z'\-]+)(?:\s+[^,]*)?\s*$", name)
     if m:
         sur, ini = norm(m.group(2)), norm(m.group(1))
+    elif mc:
+        sur, ini = norm(mc.group(1)), norm(mc.group(2))[:1]
     else:
         m = (re.match(r"\s*(\S.*?)\s+([A-Za-z])\.?\s*$", name)       # TN: "White M." / "Sexton J"
              or re.match(r"\s*([^,]+?)\s*,\s*([A-Za-z])[^,]*$", name)          # UT: "Acton, C.K." / "Adams, J. Stuart"
