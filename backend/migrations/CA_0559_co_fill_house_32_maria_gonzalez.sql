@@ -66,6 +66,9 @@
 --   is not in that view, and this file leaves all three numbers unchanged. V6 compares with the values read inside this
 --   transaction before any write, not with these numbers.
 --
+-- STATUS: APPLIED to production 2026-12-06 (apply-migration-file.mjs, after merging master: GA's CA_0561 had moved drift
+--   to 265 / 30 / 235; the apply read 265 / 30 / 235 -> 265 / 30 / 235). Re-read of the Legislature after: 100/100 seats match.
+--
 -- ROLLBACK: delete the 1 term and the 1 politician whose source ends 'CA_0559'; on office 5285c397-... set
 --   is_vacant true, vacant_since 2026-09-05.
 --
