@@ -144,9 +144,20 @@
 --
 -- CONTROLS
 --   * Seat counts: Senate 50 and House 203 held before and after; 253 distinct people after (nobody in two seats).
---   * Three seats checked by hand on the Legislature's pages: (to fill)
+--   * Three seats checked by hand on the Legislature's pages: H200 Christopher M. Johnson
+--     (house/members/bio/2088: "Representative-elect House District 200"; our Chris Rabb leaves), H195 Sierra McNeil
+--     (bio/2073: "Representative-elect House District 195"), S36 Tom Jones (senate/members/bio/1957: "Senator-elect Senate
+--     District 36", the mover).
 --   * Drift (offices_missing_terms): unchanged (no PA legislative office is in it before or after).
---   * Controls: (to fill)
+--   * 18 controls, each a rolled-back dry run with one tamper, each failing on its own gate's message: P1 (an office title),
+--     P2 (Dukes's recorded start), P3 (an unplanned active namesake; the mover given another open term), P4 (a Senate seat
+--     emptied), P5 (a PA seat already holding a term from 2026-12-02), V1, V2 (Farry's how_ended), V3 (a new term's
+--     precision), V4 (someone in two seats), V5 (an outgoing member re-seated; the mover given a second seat), V6 (drift;
+--     a vacancy flag), V7, V8 (a third term for the mover; Rabb's U.S. House start moved), and the incumbency guard (Rabb's
+--     race row flipped after the snapshot). Not reached on their own: P1's plan-row count, P4's House half and V4's
+--     held-seat count (same shapes as the halves that are).
+--   * The incumbency guard's scope holds 1 race row: Chris Rabb, U.S. Representative District 3, 2026-11-03 PA general,
+--     is_incumbent false. This file does not touch that office.
 
 BEGIN;
 
