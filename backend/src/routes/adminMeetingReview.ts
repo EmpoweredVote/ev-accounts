@@ -421,6 +421,12 @@ router.post('/:id/review/merge', ...guard, async (req: Request, res: Response): 
     let result: { movedSegments: number };
     try {
       await client.query('BEGIN');
+      // Record the merge (applyMerge marks it applied) so an on-the-record re-publish can replay it.
+      await client.query(
+        `INSERT INTO meetings.pending_merges (meeting_id, source_label, target_label, similarity, verdict, proposed_by)
+         VALUES ($1, $2, $3, $4, $5, $6)`,
+        [id, m.source, m.target, m.similarity, m.verdict, actor]
+      );
       result = await applyMerge(client, id, m.source, m.target);
       await client.query('COMMIT');
     } catch (err) {

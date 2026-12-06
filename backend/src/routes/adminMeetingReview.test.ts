@@ -445,6 +445,18 @@ describe('merge', () => {
     expect(mockLog).toHaveBeenCalledWith('rev-1', 'meeting_review_merge_applied', null, expect.objectContaining({ source: 'A', target: 'B' }));
   });
 
+  it('admin merge records itself in pending_merges inside the transaction, before applying', async () => {
+    mockIsAdmin.mockResolvedValue(true);
+    const order: string[] = [];
+    mockClient.query.mockImplementation(async (sql: string) => { order.push(sql.trim().split(/\s+/).slice(0, 3).join(' ')); return { rows: [] }; });
+    mockApplyMerge.mockImplementation(async () => { order.push('applyMerge'); return { movedSegments: 7 }; });
+    const res = await request(app).post(`${base}/merge`).send({ source: 'A', target: 'B' });
+    expect(res.status).toBe(200);
+    expect(order).toEqual(['BEGIN', 'INSERT INTO meetings.pending_merges', 'applyMerge', 'COMMIT']);
+    const insert = mockClient.query.mock.calls.find((c: any[]) => /INSERT INTO meetings\.pending_merges/.test(c[0]))!;
+    expect(insert[1]).toEqual([MID, 'A', 'B', expect.any(Number), 'match', 'rev-1']);
+  });
+
   it('admin merge still returns 200 when the audit log write fails after COMMIT', async () => {
     mockIsAdmin.mockResolvedValue(true);
     mockLog.mockRejectedValue(new Error('log down'));

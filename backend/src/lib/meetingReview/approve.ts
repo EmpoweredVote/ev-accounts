@@ -40,7 +40,9 @@ export async function approveMeeting(meetingId: string, opts: ApproveOptions): P
     let status = meetingRows[0].status;
     const verdict = meetingRows[0].processing_metadata?.gate_verdict ?? null;
 
-    // 1. Pending merges, oldest first. A source label that no longer exists is marked applied and skipped.
+    // 1. Pending merges, oldest first. A merge whose labels no longer exist (or are already one) is
+    // skipped and its row deleted: applied rows are replayed by an on-the-record re-publish, so a row
+    // must only be marked applied when the merge really happened.
     const { rows: merges } = await client.query<{ id: string; source_label: string; target_label: string }>(
       `SELECT id, source_label, target_label FROM meetings.pending_merges
         WHERE meeting_id = $1 AND applied_at IS NULL ORDER BY proposed_at FOR UPDATE`,
@@ -68,7 +70,7 @@ export async function approveMeeting(meetingId: string, opts: ApproveOptions): P
       }
       if (!usable) {
         skippedMerges.push(m.source_label);
-        await client.query(`UPDATE meetings.pending_merges SET applied_at = now() WHERE id = $1`, [m.id]);
+        await client.query(`DELETE FROM meetings.pending_merges WHERE id = $1`, [m.id]);
         continue;
       }
       await applyMerge(client, meetingId, source, target);

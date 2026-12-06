@@ -51,6 +51,9 @@ const client = {
     if (/UPDATE meetings\.pending_merges/.test(q)) {
       const m = merges.find((x) => x.id === p[0]); if (m) m.applied_at = 'now'; return { rows: [] };
     }
+    if (/DELETE FROM meetings\.pending_merges/.test(q)) {
+      merges = merges.filter((x) => x.id !== p[0]); return { rows: [] };
+    }
     if (/FROM meetings\.speaker_reviews/.test(q) && /speaker_status IS NOT NULL/.test(q)) {
       return { rows: reviews.filter((r) => r.speaker_status).map((r) => ({ label: r.label })) };
     }
@@ -184,7 +187,8 @@ describe('approveMeeting', () => {
     expect(mockApplyMerge).toHaveBeenCalledTimes(1);
     expect(mockApplyMerge).toHaveBeenCalledWith(client, MID, 'B', 'A');
     expect(r).toMatchObject({ ok: true, mergesApplied: 1, skippedMerges: ['GONE'] });
-    expect(merges.find((m) => m.id === 'm2')!.applied_at).toBe('now');
+    // A skipped merge is deleted, not marked applied: applied rows are replayed by a Mac re-publish.
+    expect(merges.find((m) => m.id === 'm2')).toBeUndefined();
     // merges run before any review write
     const firstMerge = calls.findIndex((c) => c === 'SELECT meetings.pending_merges');
     const firstWrite = calls.findIndex((c) => c === 'UPDATE meetings.speakers');
@@ -207,7 +211,7 @@ describe('approveMeeting', () => {
     expect(r).toMatchObject({ ok: true, mergesApplied: 2, skippedMerges: [] });
   });
 
-  it('opposite pair: A->B applied, B->A skipped and marked applied, approval succeeds', async () => {
+  it('opposite pair: A->B applied, B->A skipped and removed, approval succeeds', async () => {
     speakers = [spk('A'), spk('B')];
     merges = [
       { id: 'm1', source_label: 'A', target_label: 'B', applied_at: null },
@@ -220,7 +224,7 @@ describe('approveMeeting', () => {
     const r = await approveMeeting(MID, opts);
     expect(mockApplyMerge).toHaveBeenCalledTimes(1);
     expect(r).toMatchObject({ ok: true, mergesApplied: 1, skippedMerges: ['B'] });
-    expect(merges[1].applied_at).toBe('now');
+    expect(merges.map((m) => m.id)).toEqual(['m1']);
   });
 
   it('a merge whose target is missing is skipped, not fatal', async () => {
