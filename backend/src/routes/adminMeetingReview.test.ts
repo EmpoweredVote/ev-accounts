@@ -297,6 +297,31 @@ describe('mutations', () => {
     expect((await request(app).post(`${base}/speakers/SPEAKER_00/mark`).send({ status: null })).status).toBe(200);
   });
 
+  it('mark with a status clears every identity field; mark null leaves identity untouched', async () => {
+    for (const status of ['unidentified', 'non_speaker']) {
+      mockPropose.mockClear();
+      const res = await request(app).post(`${base}/speakers/SPEAKER_00/mark`).send({ status });
+      expect(res.status).toBe(200);
+      expect(mockPropose.mock.calls[0][2]).toEqual({
+        speakerStatus: status, displayName: null, politicianId: null, politicianSlug: null, localSlug: null,
+      });
+    }
+    mockPropose.mockClear();
+    await request(app).post(`${base}/speakers/SPEAKER_00/mark`).send({ status: null });
+    expect(mockPropose.mock.calls[0][2]).toEqual({ speakerStatus: null });
+  });
+
+  it('seeds a placeholder-named speaker as marked with no identity', async () => {
+    for (const [name, status] of [['Unidentified Speaker', 'unidentified'], ['  non-speaker ', 'non_speaker']]) {
+      mockPropose.mockClear();
+      speakers = [spk('SPEAKER_00', { display_name: name, politician_id: POL, politician_slug: 'x', local_slug: 'y' })];
+      await request(app).post(`${base}/speakers/SPEAKER_00/learn`).send({ learn: false });
+      expect(mockPropose.mock.calls[0][4]).toEqual({
+        displayName: null, politicianId: null, politicianSlug: null, localSlug: null, speakerStatus: status,
+      });
+    }
+  });
+
   it('learn requires a boolean', async () => {
     expect((await request(app).post(`${base}/speakers/SPEAKER_00/learn`).send({ learn: 'yes' })).status).toBe(422);
   });
@@ -418,6 +443,17 @@ describe('merge', () => {
     expect(mockClient.release).toHaveBeenCalled();
     expect(mockAddMerge).not.toHaveBeenCalled();
     expect(mockLog).toHaveBeenCalledWith('rev-1', 'meeting_review_merge_applied', null, expect.objectContaining({ source: 'A', target: 'B' }));
+  });
+
+  it('admin merge still returns 200 when the audit log write fails after COMMIT', async () => {
+    mockIsAdmin.mockResolvedValue(true);
+    mockLog.mockRejectedValue(new Error('log down'));
+    const errSpy = vi.spyOn(console, 'error').mockImplementation(() => {});
+    const res = await request(app).post(`${base}/merge`).send({ source: 'A', target: 'B' });
+    expect(errSpy).toHaveBeenCalled();
+    errSpy.mockRestore();
+    expect(res.status).toBe(200);
+    expect(res.body).toEqual({ movedSegments: 7 });
   });
 
   it('admin merge rolls back and returns 500 when apply throws', async () => {

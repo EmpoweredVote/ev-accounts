@@ -203,8 +203,22 @@ router.get('/:id/review', ...guard, async (req: Request, res: Response): Promise
   }
 });
 
-/** The speaker's current identity, used to seed a review row on its first proposal. */
+/** Pipeline placeholder names (on-the-record normalize_identity) and the speaker_status each one means. */
+const PLACEHOLDER_STATUS: Record<string, 'unidentified' | 'non_speaker'> = {
+  'unidentified speaker': 'unidentified',
+  'non-speaker': 'non_speaker',
+};
+
+/** A marked speaker (unidentified / non_speaker) carries no identity: name and every link are null. */
+const MARKED_IDENTITY = { displayName: null, politicianId: null, politicianSlug: null, localSlug: null } as const;
+
+/**
+ * The speaker's current identity, used to seed a review row on its first proposal. Mirrors the
+ * backfill's normalize_identity: a placeholder name seeds the matching speaker_status, no identity.
+ */
 function seedOf(r: Partial<SpeakerRow>): ReviewPatch {
+  const placeholder = PLACEHOLDER_STATUS[(r.display_name ?? '').trim().toLowerCase()];
+  if (placeholder) return { ...MARKED_IDENTITY, speakerStatus: placeholder };
   return {
     displayName: r.display_name ?? null,
     politicianId: r.politician_id ?? null,
@@ -296,7 +310,8 @@ speakerRoute('mark', 'mark', (req) => {
   if (status !== null && status !== 'unidentified' && status !== 'non_speaker') {
     return { error: "status must be 'unidentified', 'non_speaker' or null" };
   }
-  return { speakerStatus: status };
+  // Marking clears the identity; un-marking (null) leaves whatever identity the row has.
+  return status === null ? { speakerStatus: null } : { ...MARKED_IDENTITY, speakerStatus: status };
 });
 
 speakerRoute('learn', 'learn', (req) => {
@@ -414,7 +429,12 @@ router.post('/:id/review/merge', ...guard, async (req: Request, res: Response): 
     } finally {
       client.release();
     }
-    await logAdminAction(actor, 'meeting_review_merge_applied', null, details);
+    try {
+      await logAdminAction(actor, 'meeting_review_merge_applied', null, details);
+    } catch (logErr) {
+      // The merge is already committed; a failed audit write must not turn it into an error.
+      console.error('[POST /admin/meetings/:id/review/merge] audit log failed:', logErr);
+    }
     res.status(200).json(result);
   } catch (err) {
     serverError(res, 'POST /admin/meetings/:id/review/merge', err);
