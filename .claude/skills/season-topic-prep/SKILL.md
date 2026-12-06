@@ -1,6 +1,6 @@
 ---
 name: season-topic-prep
-description: "Prepare one compass topic for the next season, from audit to an applied Season revision: measure the seat rate, classify every blank, pick the Source or Wording path, run Stages 0–4 (census with gate pre-screen, frozen test set, blind drafts, seatability test with the adversarial check, revision package), save every source to the shared store, and post each stage's status to the topic's Monday Story; then Stage 5, code everyone the topic applies to with an early check on the rungs. Triggers on: 'prep a topic', 'season prep', 'topic prep', 'topic audit', 'seat rate', 'Stage 0a', 'Stage 0', 'Stage 1', 'Stage 2', 'Stage 3', 'Stage 4', 'Stage 0–4', 'Stage 5', 'code everyone'."
+description: "Prepare one compass topic for the next season, from audit to an applied Season revision: measure the seat rate, classify every blank, pick the Source or Wording path, run Stages 0–4 (census with gate pre-screen, frozen test set, blind drafts, seatability test with the adversarial check, revision package), save every source to the shared store, and post each stage's status to the topic's Monday Story; then Stage 5, code everyone the topic applies to with an early check on the rungs. For local topics, Stage L first checks each city council's inventory through eight gates. Triggers on: 'prep a topic', 'season prep', 'topic prep', 'topic audit', 'seat rate', 'Stage 0a', 'Stage 0', 'Stage 1', 'Stage 2', 'Stage 3', 'Stage 4', 'Stage 0–4', 'Stage 5', 'code everyone', 'Stage L', 'local inventory'."
 argument-hint: "<topic_key> [stage]"
 ---
 
@@ -67,7 +67,7 @@ stage starts, never before, and do not work a stage from this card alone.
 
 Read [reference/settings-and-commands.md](reference/settings-and-commands.md) at the first stage of each session:
 the settings file, the research folder, the source store, migration slots, the command table (`npm run
-topic:seat-rate`, `topic:ladder-lint`, `topic:blindness-check`, `source-store`, `db:ro`, `census:identity`, `scripts/census-votes.py`) and the
+topic:seat-rate`, `topic:ladder-lint`, `topic:blindness-check`, `source-store`, `db:ro`, `census:identity`, `scripts/census-votes.py`, the `local:` Stage L tools) and the
 `gates.tsv` columns.
 
 **`rows.tsv` columns** (tab-separated, this header exactly): `politician_id`, `office_id`, `level`, `value`,
@@ -89,6 +89,18 @@ longer asks is `none` (ruling, RULINGS.md "Off-question records"). `gate` is emp
 | 1 frozen test set; 2 blind drafts | [reference/stage1-2-test-set-and-drafts.md](reference/stage1-2-test-set-and-drafts.md) | judgment calls; each open question |
 | 3 seatability test and adversarial check | [reference/stage3-seatability.md](reference/stage3-seatability.md) | each ruling and dispute |
 | End of every stage: Monday step, then tracker step | [reference/monday-and-tracker.md](reference/monday-and-tracker.md) | — |
+
+## Local topics (city councils and mayors)
+
+- Each city first passes Stage L, the local inventory, once: follow [LOCAL.md](LOCAL.md). The local rulings
+  LR1–LR9 are in [RULINGS.md](RULINGS.md) "Local rulings".
+- 🔴 Stage 0 refuses a city without a passing, non-stale trust file:
+  `npm run local:trust --prefix backend -- --check --city <abs dir> --topics <abs topics.json> --codebook <abs docs/codebook/local-inventory-tagging.md>`
+  must exit 0.
+- The census for a local topic comes from `npm run local:census`, over the trusted cities only (LOCAL.md "How
+  Stage L feeds Stages 0–5").
+- 🔴 The tagging codebook (`docs/codebook/local-inventory-tagging.md`) and the `local-inventory/` research folder
+  go on every drafter's forbidden list.
 
 ## Stage 4 — revision package and apply
 

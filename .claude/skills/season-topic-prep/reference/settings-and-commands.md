@@ -43,6 +43,16 @@
 | Identity check (roll-call names to roster people) | `npm run census:identity --prefix backend -- --rollcalls <abs json> --sessions <abs json> --roster <abs tsv> --out <abs json>` |
 | Census votes from the datasets on disk (run from `backend/`) | `python3 -I scripts/census-votes.py sessions --ds <root> --state XX` · `find --ds <root> --state XX --year YYYY --bill <n>` · `link --ds <root> --picks <abs tsv> --idmap <tsv> [--idmap …] --out <abs json>` · `xcheck --linked <abs json> --official <abs json> … --roster <abs tsv> --out <abs json> [--tamper]` |
 | Member ids held in the database, for a roster (run from `backend/`) | `npx tsx scripts/member-ids/export-member-ids.ts --roster <abs tsv with politician_id> --out <abs tsv>` |
+| Local inventory: shape check (G1 with `--strict`) | `npm run local:validate --prefix backend -- --topics <abs json> [--strict --roster <abs roster.json> --store <abs city>/store-staging] <abs file>...` |
+| Local inventory: known votes (G3) | `npm run local:known --prefix backend -- --known <abs known-votes.json> --roster <abs roster.json> --store <abs city>/store-staging <abs file>...` |
+| Local inventory: planted faults (G4) | `npm run local:plant --prefix backend -- --file <abs> --roster <abs> --known <abs> --topics <abs> --store <abs city>/store-staging [--with <abs deep.json>]` |
+| Local inventory: preregistration (before any draw) | `npm run local:sample --prefix backend -- prereg --city place:<geoid> --seed <fresh random string> --codebook <abs docs/codebook/local-inventory-tagging.md> --out <abs city dir>` |
+| Local inventory: seeded draws (G5b, G7, pass 1 of G8) | `npm run local:sample --prefix backend -- draw --prereg <abs> --prereg-sha <abs> --full <abs> [--deep <abs>] --out <abs dir>` |
+| Local inventory: pass-2 worklist (after `hidden.json`) | `npm run local:sample --prefix backend -- worklist2 --draw <abs> --full <abs> [--deep <abs>] --hidden <abs hidden.json> --out <abs dir>` |
+| Local inventory: second-reader figures (G8) | `npm run local:agreement --prefix backend -- --first <abs> [--first <abs>] --draw <abs> --pass1 <abs> --pass2 <abs> --hidden <abs hidden.json> [--disagreements <abs md>] [--resolved <abs>] [--hidden-rulings <abs>] --out <abs md>` |
+| Local inventory: trust file, write / check | `npm run local:trust --prefix backend -- write --city <abs dir> --topics <abs> --codebook <abs docs/codebook/local-inventory-tagging.md> --transcript-pass1 <abs jsonl> --transcript-pass2 <abs jsonl> --rulings LR1,…,LR9` / `… -- --check --city <abs dir> --topics <abs> --codebook <abs>` |
+| Local inventory: city × topic table | `npm run local:rollup --prefix backend -- --topics <abs json> --out <abs md> [--roster <abs roster.json>]... [--confirmations <abs>]... <abs file>...` |
+| Local census (trusted cities only) | `npm run local:census --prefix backend -- --topic <key> --city <abs dir>... --duties <abs json> --topics <abs topics.json> --codebook <abs tagging codebook> --out <abs dir>` |
 
 The data sources a census reads (datasets, ID maps, state APIs), with what each gives and when it was last tested,
 are in [stage0-census.md](stage0-census.md#data-sources-for-votes-and-names).
