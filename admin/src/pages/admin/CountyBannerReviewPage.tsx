@@ -78,7 +78,7 @@ function CropPreview({ c, anchor, focus }: { c: CandidateRow; anchor: number; fo
         />
       </div>
       </div>
-      <p className="text-xs text-gray-500">
+      <p className="text-xs text-gray-500 dark:text-gray-400">
         Full asset 1700×540 · desktop band {Math.round((band.h / ASSET_H) * 1000) / 10}% ·
         mobile shows {Math.round((mobile.h / ASSET_H) * 1000) / 10}%
       </p>
@@ -129,14 +129,14 @@ function CountyCard({ row, onSaved }: { row: CountyReviewRow; onSaved: (r: Count
     <section className="border border-gray-200 dark:border-gray-700 rounded-lg p-4 space-y-3">
       <header className="flex items-baseline justify-between gap-4">
         <h2 className="font-semibold">
-          {row.countyName} <span className="text-xs text-gray-500">{row.geoid}</span>
+          {row.countyName} <span className="text-xs text-gray-500 dark:text-gray-400">{row.geoid}</span>
         </h2>
-        <span className={`text-xs ${save.kind === 'failed' ? 'text-ev-red font-semibold' : 'text-gray-500'}`}>
+        <span className={`text-xs ${save.kind === 'failed' ? 'text-red-700 dark:text-ev-red font-semibold' : 'text-gray-500 dark:text-gray-400'}`}>
           {saveStampText(save)}
         </span>
       </header>
 
-      <p className="text-xs text-gray-500">
+      <p className="text-xs text-gray-500 dark:text-gray-400">
         {row.geometryCandidates} placed by coordinates · {row.captionCandidates} placed by caption
         {' '}· {row.filesSwept} files swept
       </p>
@@ -167,7 +167,7 @@ function CountyCard({ row, onSaved }: { row: CountyReviewRow; onSaved: (r: Count
                       onError={() => setFailedFrames((s) => new Set(s).add(c.frameUrl))}
                     />
                   ) : (
-                    <span className="block w-full h-full grid place-items-center bg-red-50 text-ev-red text-[10px] p-1">
+                    <span className="block w-full h-full grid place-items-center bg-red-50 text-red-800 text-[10px] p-1">
                       {state === 'missing' ? 'no frame was stored' : 'frame failed to load'}
                     </span>
                   )}
@@ -189,7 +189,7 @@ function CountyCard({ row, onSaved }: { row: CountyReviewRow; onSaved: (r: Count
                 <input type="range" min={0} max={1} step={0.01} value={focusY}
                        onChange={(e) => setFocusY(Number(e.target.value))} className="w-full" />
               </label>
-              <p className="text-xs text-gray-500">
+              <p className="text-xs text-gray-500 dark:text-gray-400">
                 {creditLine(chosen.author)} · {chosen.licence} ·{' '}
                 <a href={chosen.sourcePageUrl} target="_blank" rel="noreferrer" className="text-ev-teal dark:text-ev-teal-light underline">
                   file page
@@ -232,7 +232,7 @@ function CountyCard({ row, onSaved }: { row: CountyReviewRow; onSaved: (r: Count
         >
           Needs another look (ships blank)
         </button>
-        {blocker && <span className="text-xs text-gray-500">{blocker}</span>}
+        {blocker && <span className="text-xs text-gray-500 dark:text-gray-400">{blocker}</span>}
       </div>
     </section>
   );
@@ -272,9 +272,16 @@ export function CountyBannerReviewPage() {
   const line = useMemo(() => savingLineText(health), [health]);
 
   return (
-    <div className="p-6 space-y-4">
+    // 🔴 THE PAGE SETS ITS OWN TEXT COLOUR, AND THAT IS NOT DECORATION. Nothing in this app
+    // gives <body> one, so any element that does not name a colour inherits the browser
+    // default BLACK — which is 1.04:1 against the layout's dark background (gray-950,
+    // #030712). Measured 2026-12-06: the county name, the h1 and both slider labels were
+    // invisible in dark mode while every styled element beside them looked correct. An
+    // earlier pass fixed only the links and buttons the operator pointed at; the colourless
+    // elements between them were the same single defect and survived it.
+    <div className="p-6 space-y-4 text-gray-900 dark:text-gray-100">
       <h1 className="text-xl font-semibold">County banners</h1>
-      <p className={`text-sm ${health && !health.writable ? 'text-ev-red font-semibold' : 'text-gray-500'}`}>
+      <p className={`text-sm ${health && !health.writable ? 'text-red-700 dark:text-ev-red font-semibold' : 'text-gray-500 dark:text-gray-400'}`}>
         {line}
       </p>
 
@@ -296,7 +303,7 @@ export function CountyBannerReviewPage() {
               className={`px-3 py-1 text-sm rounded border text-gray-700 hover:bg-gray-50 dark:text-gray-200 dark:hover:bg-gray-800 ${state === s.stateUsps ? 'border-ev-red' : 'border-gray-300 dark:border-gray-600'}`}
             >
               {s.stateUsps}
-              <span className="text-xs text-gray-500">
+              <span className="text-xs text-gray-500 dark:text-gray-400">
                 {' '}{s.keep}/{s.counties} kept · {s.pending} to do
               </span>
             </button>
@@ -307,7 +314,7 @@ export function CountyBannerReviewPage() {
       {!readError && rows && rows.map((r) => (
         <CountyCard key={r.geoid} row={r} onSaved={onSaved} />
       ))}
-      {!readError && state && rows === null && <p className="text-sm text-gray-500">Loading {state}…</p>}
+      {!readError && state && rows === null && <p className="text-sm text-gray-500 dark:text-gray-400">Loading {state}…</p>}
     </div>
   );
 }
