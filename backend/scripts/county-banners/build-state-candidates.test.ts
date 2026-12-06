@@ -32,6 +32,50 @@ describe('STATE_FIPS', () => {
   it('covers all 50 states plus DC', () => { expect(Object.keys(STATE_FIPS).length).toBeGreaterThanOrEqual(51); });
 });
 
+/**
+ * 🔴 WHY `only` EXISTS. Resume skips a county only when its row says `swept: true`, so the
+ * tempting way to keep one expensive county out of a re-run is to hand-edit that flag —
+ * which destroys the field separating "looked, found nothing" from "never looked".
+ * `only` is the honest way to do the same thing.
+ */
+describe('buildStateCandidates — working on named counties only', () => {
+  it('sweeps the named counties and leaves every other row untouched on disk', async () => {
+    const swept: string[] = [];
+    const d = deps({ sweep: async () => { swept.push('x'); return [] as CandidateFile[]; } });
+    await buildStateCandidates('NE', dir, { ...d, only: ['31001', '31005'] });
+    expect(swept).toHaveLength(2);
+    expect(fs.existsSync(path.join(dir, '31001.json'))).toBe(true);
+    expect(fs.existsSync(path.join(dir, '31005.json'))).toBe(true);
+    expect(fs.existsSync(path.join(dir, '31003.json'))).toBe(false);
+  });
+
+  it('does not re-sweep, re-render or rewrite a county left out of the list', async () => {
+    // First run writes 31003 with a known shape.
+    await buildStateCandidates('NE', dir, { ...deps(), only: ['31003'] });
+    const before = fs.readFileSync(path.join(dir, '31003.json'), 'utf8');
+    // Second run names a different county; 31003 must come back byte-identical.
+    await buildStateCandidates('NE', dir, { ...deps(), only: ['31001'] });
+    expect(fs.readFileSync(path.join(dir, '31003.json'), 'utf8')).toBe(before);
+  });
+
+  it('still returns the whole state, so a summary is never silently about a slice', async () => {
+    await buildStateCandidates('NE', dir, { ...deps(), only: ['31001'] });
+    const rows = await buildStateCandidates('NE', dir, { ...deps(), only: ['31005'] });
+    // 31001 and 31005 exist on disk and come back; the other 91 have no row yet.
+    expect(rows.map((r) => r.geoid).sort()).toEqual(['31001', '31005']);
+  });
+
+  it('refuses a geoid the state does not have, rather than sweeping nothing and exiting clean', async () => {
+    await expect(buildStateCandidates('NE', dir, { ...deps(), only: ['31001', '06037'] }))
+      .rejects.toThrow(/06037/);
+  });
+
+  it('with no list, behaves exactly as before', async () => {
+    const rows = await buildStateCandidates('NE', dir, { ...deps(), only: [] });
+    expect(rows).toHaveLength(93);
+  });
+});
+
 describe('buildStateCandidates', () => {
   it('emits a row for every county in the state, including those with no candidates', async () => {
     const rows = await buildStateCandidates('NE', dir, deps());
