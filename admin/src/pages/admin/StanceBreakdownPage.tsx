@@ -313,7 +313,7 @@ export function StanceBreakdownPage() {
       aria-pressed={cohort === value}
       className={`px-3 py-1.5 text-sm font-medium ${
         cohort === value
-          ? 'bg-ev-blue text-white'
+          ? 'bg-ev-blue-strong text-white'
           : 'bg-white text-gray-600 hover:bg-gray-50 dark:bg-gray-800 dark:text-gray-300 dark:hover:bg-gray-700'
       }`}
     >
@@ -387,7 +387,7 @@ export function StanceBreakdownPage() {
             <button
               type="button"
               onClick={toggleAll}
-              className="text-sm text-ev-blue hover:underline"
+              className="text-sm text-blue-700 dark:text-blue-400 hover:underline"
             >
               {allVisibleExpanded ? 'Collapse all' : 'Expand all'}
             </button>

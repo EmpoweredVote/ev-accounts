@@ -301,7 +301,7 @@ export function TopicRevisionReviewPage() {
               type="button"
               disabled={busy}
               onClick={() => act(() => apiFetch(`/compass/revisions/${detail.id}/approve`, { method: 'POST' }), 'Approved.')}
-              className="rounded bg-ev-red px-4 py-2 font-semibold text-white transition-colors hover:opacity-90 disabled:opacity-50"
+              className="rounded bg-ev-red px-4 py-2 font-semibold text-ev-black transition-colors hover:opacity-90 disabled:opacity-50"
             >
               Approve
             </button>
@@ -328,7 +328,7 @@ export function TopicRevisionReviewPage() {
                 true
               )
             }
-            className="rounded bg-ev-red px-4 py-2 font-semibold text-white transition-colors hover:opacity-90 disabled:opacity-50"
+            className="rounded bg-ev-red px-4 py-2 font-semibold text-ev-black transition-colors hover:opacity-90 disabled:opacity-50"
           >
             Publish
           </button>

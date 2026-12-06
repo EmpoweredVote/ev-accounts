@@ -12,7 +12,49 @@
   --color-ev-connect-section: #7DD4E8; /* Connect section background */
   --color-ev-black: #1c1c1c;
   /* v2.0 Civic Account Experience */
-  --color-ev-blue: #3B82F6;       /* v2.0 primary CTA / focus ring */
+  /* 🔴 AN ACCENT, NOT A TEXT COLOUR. #3B82F6 as text is 3.34–3.68:1 on this app's light
+     surfaces and 3.99:1 on a dark gray-800 chip — it fails AA in both themes depending on
+     what it sits on. Nothing uses `text-ev-blue` any more (links take
+     `text-blue-700 dark:text-blue-400`, which clears 4.5:1 on page, card AND chip in both
+     themes). Keep this for dots, progress bars, borders and focus rings, where the lighter
+     value is what is wanted and no contrast rule for text applies. */
+  --color-ev-blue: #3B82F6;       /* v2.0 accent: dots, bars, borders, focus ring */
+
+  /* 🔴 THE SOLID BUTTON WEIGHT FOR ev-blue, NOT A SECOND BRAND COLOUR. White on #3B82F6 is
+     3.68:1 and fails AA; on this it is 5.25:1. Use it ONLY as a background behind white
+     text. It is a separate token rather than a redefinition of --color-ev-blue because the
+     two jobs want different values: a button needs a dark enough field for white text, and
+     an accent dot wants the brighter blue. */
+  --color-ev-blue-strong: #155dfc;
+}
+
+/* 🔴🔴 THE DEFAULT TEXT COLOUR. THIS APP HAD NONE, AND DARK IS THE DEFAULT THEME.
+   Without this rule, any element that names no `text-*` colour inherits the browser
+   default — BLACK — and the pages render on gray-950 (#030712) or #141414. Measured
+   2026-12-06: 1.04:1. Three pages shipped that way, and theme-init.js makes dark the
+   default unless the person has chosen light, so it was the ORDINARY experience and not
+   an edge case. Fixed page by page twice (#1861, #1864) before being fixed here, which
+   is where it belonged: a page should not have to remember.
+
+   ⚠ Tailwind's preflight gives form controls `color: inherit`, so this also decides the
+   colour of text the operator TYPES. On the Read & Rank search box that was 1.43:1 — you
+   could not read your own query.
+
+   🔴 This is INHERITED, so every `text-*` utility still wins: a utility is declared on the
+   element, and an inherited value never beats a declared one, whatever the specificity.
+   Verified in a real browser, both themes, against the built stylesheet — not assumed.
+
+   🔴 ONE SHAPE COULD BREAK UNDER THIS: a LIGHT background with no `dark:` counterpart
+   whose text names no colour. It reads today on inherited black and would vanish on
+   inherited light. Measured across 71 files and 2,497 class strings before this landed:
+   ZERO exist. The control was watched firing — the shape was planted into a copy of a
+   real file and found — before the zero was believed. ▶ If you add such an element, give
+   it its own colour. */
+body {
+  color: var(--color-gray-900);
+}
+.dark body {
+  color: var(--color-gray-100);
 }
 
 /* Auth pages: subtle brand-tinted background wash (see AuthShell.tsx) */

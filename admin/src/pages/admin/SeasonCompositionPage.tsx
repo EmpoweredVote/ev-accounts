@@ -340,7 +340,7 @@ function ConfirmDialog({ open, title, body, confirmLabel, danger, busy, error, o
             <button
               onClick={onConfirm}
               disabled={busy}
-              className={`rounded px-4 py-2 text-sm font-semibold text-white transition-colors hover:opacity-90 disabled:opacity-50 ${danger ? 'bg-ev-red' : 'bg-ev-teal'}`}
+              className={`rounded px-4 py-2 text-sm font-semibold transition-colors hover:opacity-90 disabled:opacity-50 ${danger ? 'bg-ev-red text-ev-black' : 'bg-ev-teal text-white'}`}
             >
               {busy ? 'Working…' : confirmLabel}
             </button>
@@ -410,7 +410,7 @@ function CreateDraftModal({ open, nextNumber, busy, error, onCreate, onClose }: 
             <button
               onClick={() => onCreate(name, note, carry)}
               disabled={busy || !name.trim() || !note.trim()}
-              className="rounded bg-ev-red px-4 py-2 text-sm font-semibold text-white transition-colors hover:opacity-90 disabled:opacity-50"
+              className="rounded bg-ev-red px-4 py-2 text-sm font-semibold text-ev-black transition-colors hover:opacity-90 disabled:opacity-50"
             >
               {busy ? 'Creating…' : 'Create draft'}
             </button>
@@ -838,7 +838,7 @@ export function SeasonCompositionPage() {
                 <button
                   onClick={() => setConfirm({ kind: 'open-season' })}
                   disabled={busy}
-                  className="rounded bg-ev-red px-3 py-1.5 text-sm font-semibold text-white hover:opacity-90 disabled:opacity-50"
+                  className="rounded bg-ev-red px-3 py-1.5 text-sm font-semibold text-ev-black hover:opacity-90 disabled:opacity-50"
                 >
                   Open season…
                 </button>
@@ -859,7 +859,7 @@ export function SeasonCompositionPage() {
               <button
                 onClick={() => { void openCreateModal(); }}
                 disabled={busy}
-                className="mt-3 rounded bg-ev-red px-3 py-1.5 text-sm font-semibold text-white hover:opacity-90 disabled:opacity-50"
+                className="mt-3 rounded bg-ev-red px-3 py-1.5 text-sm font-semibold text-ev-black hover:opacity-90 disabled:opacity-50"
               >
                 Start a new season draft
               </button>

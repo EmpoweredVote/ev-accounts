@@ -515,7 +515,7 @@ function EvidenceCard({
             href={item.deepLink!}
             target="_blank"
             rel="noopener noreferrer"
-            className="text-xs text-ev-blue hover:underline"
+            className="text-xs text-blue-700 dark:text-blue-400 hover:underline"
           >
             View source ↗
           </a>
@@ -616,7 +616,7 @@ function EvidenceCard({
             <button
               onClick={() => onRehome(rehomeTopicId || null, rehomeIssue)}
               disabled={saving || rehomeIssue.trim() === ''}
-              className="px-3 py-1.5 rounded bg-ev-blue hover:bg-ev-blue/90 disabled:opacity-40 text-white text-xs font-medium transition-colors"
+              className="px-3 py-1.5 rounded bg-ev-blue-strong hover:bg-ev-blue-strong/90 disabled:opacity-40 text-white text-xs font-medium transition-colors"
             >
               {saving ? 'Moving…' : 'Confirm re-home'}
             </button>

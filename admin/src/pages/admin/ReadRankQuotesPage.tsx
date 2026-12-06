@@ -331,7 +331,7 @@ export function ReadRankQuotesPage() {
                                 </div>
                                 <div className="flex gap-2 pt-1">
                                   <button
-                                    className="text-xs px-3 py-1 rounded bg-ev-blue text-white hover:bg-ev-blue/90 disabled:opacity-50"
+                                    className="text-xs px-3 py-1 rounded bg-ev-blue-strong text-white hover:bg-ev-blue-strong/90 disabled:opacity-50"
                                     disabled={savingId === q.id || editForm.quoteText.trim() === ''}
                                     onClick={() => saveEdit(q.id)}
                                   >
@@ -361,12 +361,12 @@ export function ReadRankQuotesPage() {
                                 )}
                                 <div className="flex items-center gap-3 mt-1">
                                   {q.sourceUrl && (
-                                    <a className="text-xs text-ev-blue hover:underline" href={q.sourceUrl} target="_blank" rel="noreferrer">
+                                    <a className="text-xs text-blue-700 dark:text-blue-400 hover:underline" href={q.sourceUrl} target="_blank" rel="noreferrer">
                                       {q.sourceName ?? q.sourceUrl}
                                     </a>
                                   )}
                                   <button
-                                    className="text-xs text-ev-blue hover:underline disabled:opacity-50 ml-auto"
+                                    className="text-xs text-blue-700 dark:text-blue-400 hover:underline disabled:opacity-50 ml-auto"
                                     disabled={savingId === q.id}
                                     onClick={() => startEdit(q)}
                                   >
