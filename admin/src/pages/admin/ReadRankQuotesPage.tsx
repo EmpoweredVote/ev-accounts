@@ -196,7 +196,7 @@ export function ReadRankQuotesPage() {
       </div>
 
       {loadingList && <p className="text-gray-500 dark:text-gray-400">Loading…</p>}
-      {listError && <p className="text-ev-red mb-4">{listError}</p>}
+      {listError && <p className="text-red-700 dark:text-ev-red mb-4">{listError}</p>}
 
       {!loadingList && filtered.length === 0 && !listError && (
         <p className="text-gray-500 dark:text-gray-400">No politicians found.</p>
@@ -243,7 +243,7 @@ export function ReadRankQuotesPage() {
             {expandedId === p.id && (
               <div className="mt-1 ml-4 pl-4 border-l-2 border-gray-200 dark:border-gray-700">
                 {loadingTopics && <p className="py-3 text-sm text-gray-500 dark:text-gray-400">Loading quotes…</p>}
-                {topicsError && <p className="py-2 text-sm text-ev-red">{topicsError}</p>}
+                {topicsError && <p className="py-2 text-sm text-red-700 dark:text-ev-red">{topicsError}</p>}
                 {topics && topics.length === 0 && (
                   <p className="py-3 text-sm text-gray-500 dark:text-gray-400">No quotes for this politician.</p>
                 )}
@@ -373,7 +373,7 @@ export function ReadRankQuotesPage() {
                                     Edit
                                   </button>
                                   <button
-                                    className="text-xs text-ev-red hover:underline disabled:opacity-50"
+                                    className="text-xs text-red-700 dark:text-ev-red hover:underline disabled:opacity-50"
                                     disabled={savingId === q.id}
                                     onClick={() => remove(q.id)}
                                   >
