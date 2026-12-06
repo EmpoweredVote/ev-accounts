@@ -414,7 +414,7 @@ export function AccountDetailPage() {
             {' \u00b7 '}
             <span className="text-blue-500 font-medium">Blue: {account.connected_profile.gem_balance_blue}</span>
             {' \u00b7 '}
-            <span className="text-ev-red font-medium">Red: {account.connected_profile.gem_balance_red}</span>
+            <span className="text-red-700 dark:text-ev-red font-medium">Red: {account.connected_profile.gem_balance_red}</span>
           </p>
         )}
       </div>
@@ -444,7 +444,7 @@ export function AccountDetailPage() {
               {/* Status badges (view and edit mode) */}
               <div className="flex gap-2 flex-wrap mb-1">
                 {account.connected_profile.verification_rating >= 90 && (
-                  <span className="px-2 py-0.5 rounded text-xs font-medium bg-ev-red/10 text-ev-red border border-ev-red/20">
+                  <span className="px-2 py-0.5 rounded text-xs font-medium bg-ev-red/10 text-red-700 dark:text-ev-red border border-ev-red/20">
                     Red Gems unlocked
                   </span>
                 )}
@@ -917,7 +917,7 @@ export function AccountDetailPage() {
               <p className="text-xs text-gray-500 dark:text-gray-400 mb-1">
                 Level {account.connected_profile.current_level} &rarr; base cap {getInviteCapForLevel(account.connected_profile.current_level)}
                 {account.connected_profile.invite_cap_override != null && (
-                  <span className="ml-2 text-ev-red font-medium">
+                  <span className="ml-2 text-red-700 dark:text-ev-red font-medium">
                     Override: {account.connected_profile.invite_cap_override === -1 ? 'Unlimited' : account.connected_profile.invite_cap_override}
                   </span>
                 )}
@@ -945,7 +945,7 @@ export function AccountDetailPage() {
               </button>
             </div>
             {inviteCapMsg && (
-              <p className={`text-xs font-medium ${inviteCapMsg.includes('Failed') ? 'text-ev-red' : 'text-ev-teal'}`}>
+              <p className={`text-xs font-medium ${inviteCapMsg.includes('Failed') ? 'text-red-700 dark:text-ev-red' : 'text-ev-teal'}`}>
                 {inviteCapMsg}
               </p>
             )}

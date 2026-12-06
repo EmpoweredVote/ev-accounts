@@ -179,7 +179,7 @@ export function ReviewQueuePage() {
             onClick={() => setSearchParams(params)}
             className={`px-4 py-2 text-sm font-medium border-b-2 -mb-px transition-colors ${
               tab === key
-                ? 'border-ev-red text-ev-red'
+                ? 'border-ev-red text-red-700 dark:text-ev-red'
                 : 'border-transparent text-gray-500 hover:text-gray-900 dark:hover:text-white'
             }`}
           >

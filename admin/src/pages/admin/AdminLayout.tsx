@@ -74,7 +74,7 @@ export function AdminLayout() {
               className={({ isActive }) =>
                 `block px-3 py-2 rounded-md text-sm font-medium transition-colors ${
                   isActive
-                    ? 'bg-red-50 text-ev-red dark:bg-ev-red/10'
+                    ? 'bg-red-50 text-red-700 dark:bg-ev-red/10 dark:text-ev-red'
                     : 'text-gray-600 hover:bg-gray-100 hover:text-gray-900 dark:text-gray-400 dark:hover:bg-gray-800 dark:hover:text-white'
                 }`
               }

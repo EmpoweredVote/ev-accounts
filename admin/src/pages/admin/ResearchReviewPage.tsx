@@ -349,7 +349,7 @@ export function ResearchReviewPage() {
                   >
                     <span className="shrink-0 w-4 text-right">{rung.value}</span>
                     <span>{rung.text}</span>
-                    {isProposed && <span className="ml-auto shrink-0 text-xs text-ev-red">proposed</span>}
+                    {isProposed && <span className="ml-auto shrink-0 text-xs text-red-700 dark:text-ev-red">proposed</span>}
                   </li>
                 );
               })}
