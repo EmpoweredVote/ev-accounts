@@ -27,8 +27,10 @@
  * operator's subscription, in batches of RECORD_TOPICS_BATCH bills, default 20; see cliCall.ts) ·
  * RECORD_TOPICS_JURISDICTIONS (LIKE patterns, comma-separated).
  * ⚠ The model is billed to the Claude SUBSCRIPTION, not the API (ruling 2026-11-29): the scheduled run on Render sets
- * RECORD_TOPICS_MAX_MODEL_CALLS=0 and only does the federal subject map; model work runs on a logged-in machine
- * with scripts/record-topics/run.ts and RECORD_TOPICS_CALLER=cli.
+ * RECORD_TOPICS_MAX_MODEL_CALLS=0, so it tags nothing: since the ruling of 2026-12-01 no bill is tagged from
+ * record_subject_map in subjects mode, and every queued bill waits for the model. Model work runs on the operator's
+ * Mac every Sunday (scripts/record-topics/weekly-mac/, run-until.sh, RECORD_TOPICS_CALLER=cli and
+ * RECORD_TOPICS_MODEL_PUBLISH=1). job-health rule (g) flags a queue older than 9 days.
  */
 import Anthropic from '@anthropic-ai/sdk';
 import { pool } from '../db.js';
@@ -394,8 +396,11 @@ export async function runRecordTopics(opts: RunOptions = {}): Promise<RecordTopi
     log(`page done: ${res.seen} seen, ${res.bySubjectMap} subject-map, ${res.byModel} model, ${res.unchanged} unchanged, ${res.left} left`);
   }
 
-  log(`${dryRun ? 'DRY RUN, nothing written. ' : ''}vocabulary ${vocab}; seen ${res.seen}; subject-map ${res.bySubjectMap}; model ${res.byModel} `
-    + `(${publishModel ? 'published' : 'held'}); unchanged ${res.unchanged}; ceremonial ${res.ceremonial}; `
+  // With no model this run (the Render run), say so: "model 0 (held)" read as if bills had been coded and held back.
+  const modelNote = canModel ? `model ${res.byModel} (${publishModel ? 'published' : 'held'})`
+    : 'model off this run (queued bills wait for the weekly Mac run)';
+  log(`${dryRun ? 'DRY RUN, nothing written. ' : ''}vocabulary ${vocab}; seen ${res.seen}; subject-map ${res.bySubjectMap}; ${modelNote}`
+    + `; unchanged ${res.unchanged}; ceremonial ${res.ceremonial}; `
     + `with tags ${res.withTags}; no topic ${res.noTopic}; left in queue ${res.left}; model errors ${res.modelErrors}`);
   // Fail loudly (job health sees it) when the model was tried and nothing came back.
   if (res.modelErrors > 0 && res.byModel === 0 && !res.usageLimit) {
