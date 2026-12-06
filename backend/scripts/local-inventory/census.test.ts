@@ -174,7 +174,7 @@ describe('buildCensus gates and records', () => {
     const r = buildCensus({ topic: T, cities: [entry(city([rec('big', { members, split: false, tally: '12-0' })]))], duties: {} });
     expect(r.gates[0].gate).toBe('');
     expect(r.records).toHaveLength(12);
-    // The LR1 hold pending Chris Cantrell's confirmation: under 10% No among Yes+No is flagged on every row.
+    // Under 10% No among Yes+No is still flagged on every row, for reporting (LR1 confirmed 2026-12-06).
     expect(r.records.every((x) => x.under_10pct_no === true)).toBe(true);
   });
   it('a higher-law duty gates the item and yields no record', () => {

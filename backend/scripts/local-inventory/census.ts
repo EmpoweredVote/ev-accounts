@@ -9,7 +9,7 @@
  * Reads the trusted cities' `record` items on one topic and writes:
  *   gates.tsv    one row per on-topic record, with the gate (LR1, LR4) that applies to it;
  *   records.tsv  one row per member who voted yes or no on an ungated `policy` record (LR2), with the city
- *                scope, the roster name and seat, and under_10pct_no (under 10% No among Yes+No: the LR1 hold);
+ *                scope, the roster name and seat, and under_10pct_no (under 10% No among Yes+No; reported only, LR1 confirmed 2026-12-06);
  *   patterns.tsv per-member patterns from `project` records (LR3), confirmed ones only.
  * A city that is not trusted, or whose files changed since they were trusted, is refused and adds nothing.
  * Spec: docs/superpowers/specs/2026-11-24-local-inventory-gates-design.md ("How Stage L feeds Stages 0-5").
@@ -65,7 +65,7 @@ export interface CensusRecord {
   member: string;
   seat: string;
   vote: 'yes' | 'no';
-  /** True when the vote had under 10% No among Yes+No (the LR1 hold pending confirmation). */
+  /** True when the vote had under 10% No among Yes+No (reported only: LR1 was confirmed 2026-12-06, so it holds nothing back). */
   under_10pct_no: boolean;
 }
 
@@ -180,7 +180,7 @@ export function buildCensus(input: CensusInput): Census {
       const duty = input.duties[it.id] === true;
       const cv = confirmedVotes(it, c.conf, roster);
       let gate = cv.confirmed ? '' : 'unconfirmed-roll-call';
-      if (gate === '') gate = gateForVote(asVote(it, kind), { ownMotion, higherLawDuty: duty, multiSubject: false, cityCouncil: true }) ?? '';
+      if (gate === '') gate = gateForVote(asVote(it, kind), { ownMotion, higherLawDuty: duty, multiSubject: false, localBody: true }) ?? '';
       const notes: string[] = [];
       if (it.item_kind === 'step') notes.push('step — never a record');
       else if (it.item_kind === 'statement') notes.push('statement — sponsors only (LR5)');
