@@ -19,6 +19,7 @@ import { GeocodingError, geocodeAddress } from '../lib/geocodingService.js';
 import { pool } from '../lib/db.js';
 import { adminRpc } from '../lib/supabase.js';
 import { resolvedDistrictCount } from '../lib/jurisdictionPayload.js';
+import { mergeMemberOfficials } from '../lib/mergeMemberOfficials.js';
 import { topicAskedByPublishedSeason } from '../lib/seasonService.js';
 
 /**
@@ -616,8 +617,11 @@ router.get('/representatives/me', requireAuth, async (req: Request, res: Respons
           congressional:   null,
           state_senate:    null,
           state_house:     null,
-          county:          null,
-          school_district: null,
+          // The TIGER cache holds no county layer and no school row (SCHOOL_UNIFIED has no districts),
+          // so these two come from the stored jurisdiction, as on Path 1. Passing null here dropped the
+          // sheriff, the DA, the county judges and the school board for every member on Path 0 (CA_0530).
+          county:          j?.county_geo_id ?? null,
+          school_district: j?.school_district_geo_id ?? null,
         };
         for (const r of geoRows) {
           const field = typeToField[r.district_type];
@@ -630,9 +634,7 @@ router.get('/representatives/me', requireAuth, async (req: Request, res: Respons
             getLocalOfficialsByUserId(userId),
           ]);
 
-          const seenIds = new Set(politicians.map((p) => p.id));
-          const uniqueLocals = localOfficials.filter((p) => !seenIds.has(p.id));
-          const merged = [...politicians, ...uniqueLocals];
+          const merged = mergeMemberOfficials(politicians, localOfficials);
 
           const dataStatus = merged.length === 0 ? 'no-geofence-data' : 'fresh';
           res.setHeader('X-Data-Status', dataStatus);
@@ -670,10 +672,8 @@ router.get('/representatives/me', requireAuth, async (req: Request, res: Respons
         getLocalOfficialsByUserId(userId),
       ]);
 
-      // Merge local officials, deduplicating by politician ID
-      const seenIds = new Set(politicians.map((p) => p.id));
-      const uniqueLocals = localOfficials.filter((p) => !seenIds.has(p.id));
-      const merged = [...politicians, ...uniqueLocals];
+      // A person in both lists is shown once; a vacant seat is kept per office (see the helper).
+      const merged = mergeMemberOfficials(politicians, localOfficials);
 
       const dataStatus = merged.length === 0 ? 'no-geofence-data' : 'fresh';
       res.setHeader('X-Data-Status', dataStatus);
@@ -742,9 +742,7 @@ router.get('/representatives/me', requireAuth, async (req: Request, res: Respons
             getLocalOfficialsByUserId(userId),
           ]);
 
-          const seenIds = new Set(politicians.map((p) => p.id));
-          const uniqueLocals = localOfficials.filter((p) => !seenIds.has(p.id));
-          const merged = [...politicians, ...uniqueLocals];
+          const merged = mergeMemberOfficials(politicians, localOfficials);
 
           const dataStatus = merged.length === 0 ? 'no-geofence-data' : 'fresh';
           res.setHeader('X-Data-Status', dataStatus);
