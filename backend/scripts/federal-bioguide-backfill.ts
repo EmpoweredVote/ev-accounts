@@ -2,8 +2,8 @@
  * federal-bioguide-backfill — match every sitting member of Congress in essentials to congress.gov's
  * current-member list, to fill the id map's bioguide rows (essentials.legislative_politician_id_map,
  * id_type 'bioguide'; the federal loaders match members by its trusted rows). ADR 0009 § 1: the map is the
- * record. Until politicians.bioguide_id is dropped (Task ID-2b), a migration that sets an id writes the map row
- * (match_method 'seat') and the column in the same file.
+ * record, and its only home since CA_0550 dropped politicians.bioguide_id: a migration that sets an id writes the
+ * map row (match_method 'seat').
  *
  *   ADMIN_INGEST_TOKEN=placeholder npx tsx --env-file=.env scripts/federal-bioguide-backfill.ts --out <dir> [--congress 119]
  *
