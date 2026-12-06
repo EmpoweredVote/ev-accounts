@@ -333,7 +333,7 @@ export function StanceBreakdownPage() {
         both cohorts.
       </p>
 
-      {error && <p className="mb-4 text-ev-red">{error}</p>}
+      {error && <p className="mb-4 text-red-700 dark:text-ev-red">{error}</p>}
       {!report && !error && <p className="text-gray-600 dark:text-gray-300">Loading…</p>}
 
       {report && (

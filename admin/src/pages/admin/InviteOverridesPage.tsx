@@ -84,7 +84,7 @@ export function InviteOverridesPage() {
                   <td className="px-4 py-3 text-sm text-gray-600 dark:text-gray-300">{row.email}</td>
                   <td className="px-4 py-3 text-sm text-gray-900 dark:text-white">{row.current_level}</td>
                   <td className="px-4 py-3 text-sm text-gray-600 dark:text-gray-300">{row.level_cap}</td>
-                  <td className="px-4 py-3 text-sm font-medium text-ev-red">{formatOverride(row.invite_cap_override)}</td>
+                  <td className="px-4 py-3 text-sm font-medium text-red-700 dark:text-ev-red">{formatOverride(row.invite_cap_override)}</td>
                   <td className="px-4 py-3 text-sm font-semibold text-gray-900 dark:text-white">{formatCap(row.effective_cap)}</td>
                 </tr>
               ))
