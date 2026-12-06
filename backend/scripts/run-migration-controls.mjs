@@ -81,13 +81,14 @@
  *    suite refuses to report — correctly. Keep the spec as the record of what was run, not as a
  *    regression test.
  */
+import { fileURLToPath } from 'node:url';
 import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 
-const HERE = path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1'));
+const HERE = path.dirname(fileURLToPath(new URL(import.meta.url)));
 const REHEARSE = path.join(HERE, 'rehearse-migration-chain.mjs');
 
 const argv = process.argv.slice(2);

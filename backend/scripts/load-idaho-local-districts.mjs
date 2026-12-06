@@ -35,6 +35,7 @@
  *   node scripts/load-idaho-local-districts.mjs --dry-run
  *   node scripts/load-idaho-local-districts.mjs
  */
+import { fileURLToPath } from 'node:url';
 import fs from 'node:fs';
 import path from 'node:path';
 import pg from 'pg';
@@ -42,7 +43,7 @@ import pg from 'pg';
 const ARGV = process.argv.slice(2);
 const DRY = ARGV.includes('--dry-run');
 const STATE_FIPS = '16';
-const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1')), '..');
+const ROOT = path.resolve(path.dirname(fileURLToPath(new URL(import.meta.url))), '..');
 
 const LAYERS = [
   {

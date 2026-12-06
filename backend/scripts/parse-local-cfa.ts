@@ -36,6 +36,7 @@
  *   pdftoppm — from poppler; install with: winget install poppler
  */
 
+import { fileURLToPath } from 'node:url';
 import 'dotenv/config';
 import * as fs from 'fs';
 import * as path from 'path';
@@ -855,9 +856,10 @@ async function main(): Promise<void> {
   // Resolve script dir (tsx doesn't set __dirname reliably on Windows)
   let scriptDir: string;
   try {
-    const u = new URL(import.meta.url);
-    const p = u.pathname.replace(/^\/([A-Z]:)/, '$1');
-    scriptDir = path.dirname(p);
+    // ⚠ Was `u.pathname.replace(/^\/([A-Z]:)/, '$1')`, which is the hand-rolled version of
+    // fileURLToPath — and an incomplete one: `[A-Z]` misses a lowercase drive letter, which
+    // file URLs do carry. fileURLToPath is the API that already handles every platform.
+    scriptDir = path.dirname(fileURLToPath(import.meta.url));
   } catch {
     scriptDir = process.cwd();
   }

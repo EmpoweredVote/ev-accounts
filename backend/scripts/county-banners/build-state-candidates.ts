@@ -22,7 +22,9 @@ import fs from 'node:fs';
 import path from 'node:path';
 import type { CandidateFile, CountyCandidates } from './types.js';
 import { listCounties, listPlacesInCounty, countyBoundingBox, attachCoordinates, assignToCounties, type QueryFn, type AssignResult, type CountyBox } from './locate.js';
-import { geosearchCounty, type GeosearchOptions } from './geosearch.js';
+// ⚠ `isPlacePhotograph` now screens TWO lanes, so its home in geosearch.ts reads narrower than
+// it is. It is a question about the KIND of file, not about where the file came from.
+import { geosearchCounty, isPlacePhotograph, type GeosearchOptions } from './geosearch.js';
 import { confirmByCaption, type PlaceNames, type CaptionResult } from './caption.js';
 import { sweepCategories, countyCategoryRoots, placeCategoryRoots, type SweepOptions } from './sweep.js';
 import { filterCandidates } from './filter.js';
@@ -281,7 +283,18 @@ export async function buildStateCandidates(stateUsps: string, outDir: string, de
       if (row.candidates.length < PAGE_SIZE && placed.unlocated.length > 0) {
         const { places, placeListAvailable } =
           await listPlacesInCounty(stateFips, county.geoid, deps.query);
-        const { kept: captionEligible } = filterCandidates(placed.unlocated);
+        // 🔴 SCREEN THE KIND OF FILE FIRST. `filterCandidates` tests size, licence and author —
+        // it does not ask whether the thing is a photograph of a place, and the caption lane
+        // never asked either. A county FLAG or a locator MAP passes every one of those tests and
+        // carries a caption that names the county perfectly, so it is the EASIEST thing for this
+        // lane to admit rather than the hardest. Measured on Nebraska 2026-12-05, before this
+        // line existed: `Flag of Cherry.svg` (31031) and `Map of Nebraska highlighting the
+        // Scottsbluff Micropolitan Statistical Area.svg` (31157) both qualified.
+        // The geometry lane has been screened since it was written (geosearch.ts); this lane was
+        // reading the same corpus without it.
+        const { kept: captionEligible } = filterCandidates(
+          placed.unlocated.filter((f) => isPlacePhotograph(f.title)),
+        );
         for (const f of rankCandidates(captionEligible)) {
           if (row.candidates.length >= PAGE_SIZE) break;
           const names: PlaceNames = {

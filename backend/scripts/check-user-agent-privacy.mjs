@@ -15,10 +15,11 @@
  *
  *   node backend/scripts/check-user-agent-privacy.mjs
  */
+import { fileURLToPath } from 'node:url';
 import fs from 'node:fs';
 import path from 'node:path';
 
-const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1')));
+const ROOT = path.resolve(path.dirname(fileURLToPath(new URL(import.meta.url))));
 const EXTS = new Set(['.py', '.mjs', '.js', '.ts', '.mts', '.cjs']);
 const EMAIL = /[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}/;
 
@@ -47,7 +48,7 @@ function* walk(dir) {
 
 const offences = [];
 for (const file of walk(ROOT)) {
-  if (path.basename(file) === path.basename(new URL(import.meta.url).pathname)) continue;
+  if (path.basename(file) === path.basename(fileURLToPath(new URL(import.meta.url)))) continue;
   const lines = fs.readFileSync(file, 'utf8').split('\n');
   lines.forEach((line, i) => {
     if (!UA_LINE.test(line)) return;

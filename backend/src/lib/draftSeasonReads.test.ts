@@ -1,3 +1,4 @@
+import { fileURLToPath } from 'node:url';
 import { describe, it, expect, vi } from 'vitest';
 import { readFileSync, readdirSync } from 'node:fs';
 import { join, relative, sep } from 'node:path';
@@ -32,7 +33,7 @@ import { SEASON_IS_PUBLISHED } from './seasonService.js';
 // that every job bills a one-minute minimum on ~494 runs a month, and this rides
 // inside the `backend` job that already runs.
 
-const SRC = new URL('..', import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1');
+const SRC = fileURLToPath(new URL('..', import.meta.url));
 
 function sourceFiles(root: string): string[] {
   return readdirSync(root, { recursive: true, encoding: 'utf8' })

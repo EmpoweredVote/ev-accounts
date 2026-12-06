@@ -1,0 +1,8 @@
+# Rendered DOM dumps from `node render.mjs <url> --save <slug>`.
+# Scratch, not evidence: each is ~80 KB of a third party's page chrome, regenerable in one command,
+# and the DOM a browser builds differs run to run (ad slots, carousels, lazy-loaders). `raw/` IS
+# tracked, because those bytes are the source files behind portraits that shipped — a rendered dump
+# only backs a portrait if it is the page a candidate in matches.json came from, and then it belongs
+# in the batch's own pipeline directory beside matches.json, not here.
+rendered/
+.render-check/
