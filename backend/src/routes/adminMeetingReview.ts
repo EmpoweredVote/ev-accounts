@@ -11,9 +11,11 @@ import { requireMeetingReviewer, isAdminUser } from '../middleware/requireMeetin
 import { pool } from '../lib/db.js';
 import { logAdminAction } from '../lib/adminService.js';
 import { readReviewJson, signedAudioUrl } from '../lib/meetingReview/reviewFiles.js';
+import { applyMerge, mergeVerdict, voiceSimilarity } from '../lib/meetingReview/merge.js';
 import {
   listReviews,
   listPendingMerges,
+  addPendingMerge,
   proposeChange,
   type ReviewPatch,
   type SpeakerReview,
@@ -337,6 +339,82 @@ router.post('/:id/review/accept-suggestions', ...guard, async (req: Request, res
     res.status(200).json({ accepted });
   } catch (err) {
     serverError(res, 'POST /admin/meetings/:id/review/accept-suggestions', err);
+  }
+});
+
+/** Validates meeting id, source and target labels and measures voice similarity; sends 4xx itself and returns null on failure. */
+async function resolveMerge(
+  id: string,
+  source: unknown,
+  target: unknown,
+  res: Response
+): Promise<{ source: string; target: string; similarity: number | null; verdict: ReturnType<typeof mergeVerdict> } | null> {
+  if (!UUID_REGEX.test(id)) { fail(res, 422, 'INVALID_ID', 'Invalid UUID format'); return null; }
+  if (typeof source !== 'string' || typeof target !== 'string' || !source || !target) {
+    fail(res, 422, 'VALIDATION_ERROR', 'source and target are required'); return null;
+  }
+  if (source === target) { fail(res, 422, 'VALIDATION_ERROR', 'Cannot merge a speaker into itself'); return null; }
+  const { rows } = await pool.query<{ label: string }>(
+    `SELECT label FROM meetings.speakers WHERE meeting_id = $1 AND label = ANY($2)`,
+    [id, [source, target]]
+  );
+  if (rows.length < 2) { fail(res, 404, 'NOT_FOUND', 'Unknown speaker label'); return null; }
+  const emb = await readReviewJson<Record<string, number[]>>(id, 'embeddings.json');
+  const similarity = emb ? voiceSimilarity(emb, source, target) : null;
+  return { source, target, similarity, verdict: mergeVerdict(similarity) };
+}
+
+router.get('/:id/review/merge-check', ...guard, async (req: Request, res: Response): Promise<void> => {
+  try {
+    const m = await resolveMerge(req.params.id as string, req.query.source, req.query.target, res);
+    if (!m) return;
+    res.status(200).json({ similarity: m.similarity, verdict: m.verdict, blocked: m.verdict === 'mismatch' });
+  } catch (err) {
+    serverError(res, 'GET /admin/meetings/:id/review/merge-check', err);
+  }
+});
+
+// Reviewers record a pending merge; admins apply it at once. A voice mismatch needs confirmMismatch for both,
+// and confirmMismatch never lets a reviewer apply anything.
+router.post('/:id/review/merge', ...guard, async (req: Request, res: Response): Promise<void> => {
+  const id = req.params.id as string;
+  try {
+    const m = await resolveMerge(id, req.body?.source, req.body?.target, res);
+    if (!m) return;
+    const confirmMismatch = req.body?.confirmMismatch === true;
+    if (m.verdict === 'mismatch' && !confirmMismatch) {
+      return fail(res, 409, 'VOICE_MISMATCH', 'These voices look like different people. Confirm to merge anyway.');
+    }
+    const actor = actorId(req);
+    const details = {
+      meetingId: id, source: m.source, target: m.target,
+      similarity: m.similarity, verdict: m.verdict, confirmMismatch,
+    };
+    if (!(await isAdminUser(actor))) {
+      const pending = await addPendingMerge({
+        meetingId: id, sourceLabel: m.source, targetLabel: m.target,
+        similarity: m.similarity, verdict: m.verdict, proposedBy: actor,
+      });
+      await logAdminAction(actor, 'meeting_review_merge_proposed', null, details);
+      res.status(202).json(pending);
+      return;
+    }
+    const client = await pool.connect();
+    let result: { movedSegments: number };
+    try {
+      await client.query('BEGIN');
+      result = await applyMerge(client, id, m.source, m.target);
+      await client.query('COMMIT');
+    } catch (err) {
+      await client.query('ROLLBACK').catch(() => undefined);
+      throw err;
+    } finally {
+      client.release();
+    }
+    await logAdminAction(actor, 'meeting_review_merge_applied', null, details);
+    res.status(200).json(result);
+  } catch (err) {
+    serverError(res, 'POST /admin/meetings/:id/review/merge', err);
   }
 });
 

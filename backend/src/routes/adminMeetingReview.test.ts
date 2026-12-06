@@ -5,7 +5,7 @@ import request from 'supertest';
 const MID = '11111111-1111-1111-1111-111111111111';
 const POL = '22222222-2222-2222-2222-222222222222';
 
-const { mockQuery, mockReadJson, mockSignedUrl, mockListReviews, mockPropose, mockListMerges, mockLog, mockIsAdmin } =
+const { mockQuery, mockReadJson, mockSignedUrl, mockListReviews, mockPropose, mockListMerges, mockLog, mockIsAdmin, mockAddMerge, mockApplyMerge, mockConnect, mockClient } =
   vi.hoisted(() => ({
     mockQuery: vi.fn(),
     mockReadJson: vi.fn(),
@@ -15,9 +15,13 @@ const { mockQuery, mockReadJson, mockSignedUrl, mockListReviews, mockPropose, mo
     mockListMerges: vi.fn(),
     mockLog: vi.fn(),
     mockIsAdmin: vi.fn(),
+    mockAddMerge: vi.fn(),
+    mockApplyMerge: vi.fn(),
+    mockConnect: vi.fn(),
+    mockClient: { query: vi.fn(), release: vi.fn() },
   }));
 
-vi.mock('../lib/db.js', () => ({ pool: { query: mockQuery } }));
+vi.mock('../lib/db.js', () => ({ pool: { query: mockQuery, connect: mockConnect } }));
 vi.mock('../lib/meetingReview/reviewFiles.js', () => ({
   readReviewJson: mockReadJson,
   signedAudioUrl: mockSignedUrl,
@@ -26,6 +30,11 @@ vi.mock('../lib/meetingReview/reviewStore.js', () => ({
   listReviews: mockListReviews,
   proposeChange: mockPropose,
   listPendingMerges: mockListMerges,
+  addPendingMerge: mockAddMerge,
+}));
+vi.mock('../lib/meetingReview/merge.js', async (orig) => ({
+  ...(await orig<typeof import('../lib/meetingReview/merge.js')>()),
+  applyMerge: mockApplyMerge,
 }));
 vi.mock('../lib/adminService.js', () => ({ logAdminAction: mockLog }));
 
@@ -69,6 +78,7 @@ function sqlRouter(sql: string, params: unknown[] = []) {
     return { rows: localPeople.filter((p) => list.includes(p.slug)) };
   }
   if (/FROM meetings\.speakers/.test(sql)) {
+    if (/label = ANY/.test(sql)) return { rows: speakers.filter((s) => (params[1] as string[]).includes(s.label)) };
     if (/label = \$2/.test(sql)) return { rows: speakers.filter((s) => s.label === params[1]) };
     return { rows: speakers };
   }
@@ -98,6 +108,10 @@ beforeEach(() => {
   mockListReviews.mockResolvedValue([]);
   mockListMerges.mockResolvedValue([]);
   mockIsAdmin.mockResolvedValue(false);
+  mockConnect.mockResolvedValue(mockClient);
+  mockClient.query.mockResolvedValue({ rows: [] });
+  mockApplyMerge.mockResolvedValue({ movedSegments: 7 });
+  mockAddMerge.mockImplementation(async (m: any) => ({ id: 'pm1', appliedAt: null, ...m }));
   mockPropose.mockImplementation(async (_m: string, label: string, patch: any) => fakeReview(label, patch));
 });
 
@@ -320,5 +334,114 @@ describe('mutations', () => {
       expect(res.status, path).toBe(200);
       expect(mockLog).toHaveBeenCalledWith('rev-1', action, null, expect.objectContaining({ meetingId: MID, label: 'SPEAKER_00' }));
     }
+  });
+});
+
+describe('merge', () => {
+  const base = `/api/admin/meetings/${MID}/review`;
+  beforeEach(() => {
+    speakers = [spk('A'), spk('B')];
+    // A and B near-identical; A and C opposite -> mismatch.
+    mockReadJson.mockImplementation(async (_id: string, name: string) =>
+      name === 'embeddings.json' ? { A: [1, 0], B: [1, 0.1], C: [-1, 0] } : null);
+  });
+
+  it('merge-check returns similarity, verdict, blocked', async () => {
+    const ok = await request(app).get(`${base}/merge-check?source=A&target=B`);
+    expect(ok.status).toBe(200);
+    expect(ok.body).toMatchObject({ verdict: 'match', blocked: false });
+    expect(ok.body.similarity).toBeGreaterThan(0.9);
+    speakers = [spk('A'), spk('C')];
+    const bad = await request(app).get(`${base}/merge-check?source=A&target=C`);
+    expect(bad.body).toMatchObject({ verdict: 'mismatch', blocked: true });
+  });
+
+  it('merge-check with no embeddings is unknown and not blocked', async () => {
+    mockReadJson.mockResolvedValue(null);
+    const res = await request(app).get(`${base}/merge-check?source=A&target=B`);
+    expect(res.body).toEqual({ similarity: null, verdict: 'unknown', blocked: false });
+  });
+
+  it('merge-check rejects missing params, same label and unknown labels', async () => {
+    expect((await request(app).get(`${base}/merge-check?source=A`)).status).toBe(422);
+    expect((await request(app).get(`${base}/merge-check?source=A&target=A`)).status).toBe(422);
+    expect((await request(app).get(`${base}/merge-check?source=A&target=Z`)).status).toBe(404);
+  });
+
+  it('reviewer merge stores pending, does not touch segments', async () => {
+    const res = await request(app).post(`${base}/merge`).send({ source: 'A', target: 'B' });
+    expect(res.status).toBe(202);
+    expect(mockAddMerge).toHaveBeenCalledWith(expect.objectContaining({
+      meetingId: MID, sourceLabel: 'A', targetLabel: 'B', verdict: 'match', proposedBy: 'rev-1',
+    }));
+    expect(mockApplyMerge).not.toHaveBeenCalled();
+    expect(mockConnect).not.toHaveBeenCalled();
+    expect(mockLog).toHaveBeenCalledWith('rev-1', 'meeting_review_merge_proposed', null, expect.objectContaining({
+      source: 'A', target: 'B', verdict: 'match', confirmMismatch: false,
+    }));
+  });
+
+  it('admin merge applies', async () => {
+    mockIsAdmin.mockResolvedValue(true);
+    const res = await request(app).post(`${base}/merge`).send({ source: 'A', target: 'B' });
+    expect(res.status).toBe(200);
+    expect(res.body).toEqual({ movedSegments: 7 });
+    expect(mockApplyMerge).toHaveBeenCalledWith(mockClient, MID, 'A', 'B');
+    const sqls = mockClient.query.mock.calls.map((c: any[]) => c[0]);
+    expect(sqls[0]).toBe('BEGIN');
+    expect(sqls).toContain('COMMIT');
+    expect(mockClient.release).toHaveBeenCalled();
+    expect(mockAddMerge).not.toHaveBeenCalled();
+    expect(mockLog).toHaveBeenCalledWith('rev-1', 'meeting_review_merge_applied', null, expect.objectContaining({ source: 'A', target: 'B' }));
+  });
+
+  it('admin merge rolls back and returns 500 when apply throws', async () => {
+    mockIsAdmin.mockResolvedValue(true);
+    mockApplyMerge.mockRejectedValue(new Error('storage down'));
+    const errSpy = vi.spyOn(console, 'error').mockImplementation(() => {});
+    const res = await request(app).post(`${base}/merge`).send({ source: 'A', target: 'B' });
+    errSpy.mockRestore();
+    expect(res.status).toBe(500);
+    const sqls = mockClient.query.mock.calls.map((c: any[]) => c[0]);
+    expect(sqls).toContain('ROLLBACK');
+    expect(sqls).not.toContain('COMMIT');
+    expect(mockClient.release).toHaveBeenCalled();
+  });
+
+  it('mismatch without confirm -> 409 for reviewer and admin', async () => {
+    speakers = [spk('A'), spk('C')];
+    for (const admin of [false, true]) {
+      mockIsAdmin.mockResolvedValue(admin);
+      const res = await request(app).post(`${base}/merge`).send({ source: 'A', target: 'C' });
+      expect(res.status).toBe(409);
+      expect(res.body.code).toBe('VOICE_MISMATCH');
+    }
+    expect(mockAddMerge).not.toHaveBeenCalled();
+    expect(mockApplyMerge).not.toHaveBeenCalled();
+  });
+
+  it('reviewer cannot bypass via confirmMismatch to apply', async () => {
+    speakers = [spk('A'), spk('C')];
+    const res = await request(app).post(`${base}/merge`).send({ source: 'A', target: 'C', confirmMismatch: true });
+    expect(res.status).toBe(202);
+    expect(mockApplyMerge).not.toHaveBeenCalled();
+    expect(mockAddMerge).toHaveBeenCalledWith(expect.objectContaining({ verdict: 'mismatch' }));
+  });
+
+  it('admin with confirmMismatch applies a mismatch', async () => {
+    speakers = [spk('A'), spk('C')];
+    mockIsAdmin.mockResolvedValue(true);
+    const res = await request(app).post(`${base}/merge`).send({ source: 'A', target: 'C', confirmMismatch: true });
+    expect(res.status).toBe(200);
+    expect(mockApplyMerge).toHaveBeenCalled();
+  });
+
+  it('validates body and labels; non-reviewer 403', async () => {
+    expect((await request(app).post(`${base}/merge`).send({ source: 'A' })).status).toBe(422);
+    expect((await request(app).post(`${base}/merge`).send({ source: 'A', target: 'A' })).status).toBe(422);
+    expect((await request(app).post(`${base}/merge`).send({ source: 'A', target: 'Z' })).status).toBe(404);
+    reviewerImpl = (_r: any, res: any) => res.status(403).json({});
+    expect((await request(app).post(`${base}/merge`).send({ source: 'A', target: 'B' })).status).toBe(403);
+    expect((await request(app).get(`${base}/merge-check?source=A&target=B`)).status).toBe(403);
   });
 });
