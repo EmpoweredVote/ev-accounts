@@ -1,6 +1,28 @@
 {
   "politician_id": "3a407ec7-e4e8-442a-b533-7a072086fbc9",
-  "findings": [],
+  "findings": [
+    {
+      "id": "600c700cade39af9b46017acf2dbe72923a8734c747746c1788f77d030837d8b",
+      "kind": "own-words",
+      "url": "https://www.yes2jesshd44.com/more-priorities",
+      "date": "2026-11-23",
+      "date_precision": "year",
+      "passage": "the existing universal vote-by-mail system works in Utah! It seems fundamentally wrong to make it harder to vote.",
+      "note": "Campaign site priorities page, under the heading 'Voting access and election integrity'. Speaks of the vote-by-mail system and making voting harder; names no ID or citizenship requirement. Page date not shown.",
+      "subjects": [
+        "voting access and election integrity in general",
+        "universal vote-by-mail"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-11-23T21:48:40.686Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -24,6 +46,30 @@
       ],
       "found": 0,
       "at": "2026-11-15T21:11:23.976Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "mail-ballot ID",
+        "proof of citizenship to register or vote",
+        "voting access and election integrity in general"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "campaign site https://www.yes2jesshd44.com/ (home, about, more-priorities pages read)",
+        "ivoterguide candidate page: voter ID questionnaire item left unanswered",
+        "BallotReady candidate page (read via fetch tool; same wording as campaign site)",
+        "Ballotpedia: not reviewed: https://ballotpedia.org/Jess_Birtcher (fetch returned empty)",
+        "news search on name plus subject words: nothing on voter ID or citizenship",
+        "Salt Lake Tribune candidate story: not reviewed: https://www.sltrib.com/news/politics/2026/10/12/jordan-teuscher-faces-jesse/ (no readable text)",
+        "Salt Lake Tribune Nov 3 results page: confirms she was on the 2026 general-election ballot for House District 44",
+        "legislative record: not a sitting legislator, no bill pages"
+      ],
+      "found": 1,
+      "at": "2026-11-23T21:48:40.686Z",
       "by": "source-collector"
     }
   ]

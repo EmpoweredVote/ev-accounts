@@ -27,6 +27,56 @@
       "found": 0,
       "at": "2026-11-15T21:14:42.079Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "mail-ballot ID",
+        "proof of citizenship to register or vote",
+        "election integrity",
+        "non-citizen voting"
+      ],
+      "places": [
+        "On the Record (0 appearances, 0 name candidates)",
+        "https://en.wikipedia.org/wiki/Grant_Pace: confirms Grant Pace was appointed to Utah House District 60 on May 5, 2026, after the 2026 session, so he did not vote on the 2026 bills; nothing on the subject",
+        "https://house.utleg.gov/?p=15436: House election-security page; does not name Pace; nothing from him on the subject",
+        "https://house.utleg.gov/?s=Pace: site search returned no Pace pages with subject content",
+        "not reviewed: https://le.utah.gov/house2/detail.jsp?i=PACEG (page returned no readable text)",
+        "blocked: https://ballotpedia.org/Utah_House_of_Representatives_elections,_2026 (fetch returned no text; a search snippet lists him among District 60 candidates, so general-election ballot status is unconfirmed by a page I read)",
+        "blocked: https://ballotpedia.org/Grant_Pace (no text returned)",
+        "web search x3 on his name plus voter ID, mail ballot, proof of citizenship: no quote or statement from him on the subject",
+        "his own campaign site and personal pages: not found in search; no own page read"
+      ],
+      "found": 0,
+      "at": "2026-11-23T21:54:39.103Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "mail-ballot ID",
+        "proof of citizenship to register or vote",
+        "election integrity",
+        "non-citizen voting"
+      ],
+      "places": [
+        "On the Record (0 appearances for this person)",
+        "campaign site https://www.grantpaceforutah.com/ (read; names him the nominee for House District 60; issues text covers spending and fraud and waste only; nothing on the subject)",
+        "official member page https://house.utleg.gov/rep/PACEG/ (page is a script-built template with no readable text; nothing on the subject)",
+        "https://www.ballotready.org/people/grant-pace (lists him as holding the District 60 seat and a candidate on the 2026 general ballot; issue summaries on education, housing, transport, taxes; nothing on the subject)",
+        "https://en.wikipedia.org/wiki/Grant_Pace (appointed to District 60 in May 2026)",
+        "blocked: https://ballotpedia.org/Grant_Pace (server error)",
+        "4 web searches for his name with voter ID, mail ballot, citizenship and election integrity words: no news story quoting him on the subject",
+        "no newsletter, op-ed or candidate questionnaire found with his words on the subject",
+        "not reviewed: https://www.facebook.com/grantpaceforutah/"
+      ],
+      "found": 0,
+      "at": "2026-11-24T16:23:48.932Z",
+      "by": "source-collector"
     }
   ]
 }

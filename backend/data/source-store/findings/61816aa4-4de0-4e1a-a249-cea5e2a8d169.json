@@ -1837,6 +1837,161 @@
           "sha256": "10e67fa240541e3a2129ea42e896085448ef7d9db61d1c43c183e1fc8d27968d"
         }
       }
+    },
+    {
+      "id": "71da668d7475e06d12503c186607d066be7edf18214f95e1fe102b02d4e6accc",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2026/bills/static/HB0209.html",
+      "date": "2026-03-05",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-209-2026",
+      "act": "yea",
+      "motion": "House House/ concurs with Senate amendment",
+      "gate_by_topic": {
+        "voting-rights": "none"
+      },
+      "note": "UT House, House House/ concurs with Senate amendment, 2026-03-05: yea (tally 51–16); census gate: none.",
+      "subjects": [
+        "document proving U.S. citizenship needed to vote a full ballot",
+        "federal-only ballot for voters without citizenship proof",
+        "provisional ballot cured by citizenship proof before canvass",
+        "list of accepted citizenship documents"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Utah) (voting-rights Stage 5, Utah); operative text read by a Sonnet fill agent from the official Utah text (Enrolled; official copy, https://le.utah.gov/Session/2026/bills/enrolled/HB0209.pdf (Open States text id 90116550))",
+        "fetched_at": "2026-11-23T21:02:13.284147Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/UT-HB-209-2026.enrolled.pdf",
+          "sha256": "82b43e99b504cb6ba0c80ba56a1087925a3a183c65652cf41701652170592603"
+        }
+      }
+    },
+    {
+      "id": "cd2cfb9a28fbcde4f41fd8ce942e2aa5110382e4ea28c3c565b53d82a8eb9e5f",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2022/bills/static/HB0313.html",
+      "date": "2022-03-03",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-313-2022",
+      "act": "yea",
+      "motion": "House concurs with Senate amendment",
+      "gate_by_topic": {
+        "voting-rights": "none"
+      },
+      "note": "UT House, House concurs with Senate amendment, 2022-03-03: yea (tally 56–14); census gate: none.",
+      "subjects": [
+        "ID required before voting from a voter who gave none at registration",
+        "copy of ID in the mail-ballot return envelope when required"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Utah) (voting-rights Stage 5, Utah); operative text read by a Sonnet fill agent from the official Utah text (Enrolled; official copy, https://le.utah.gov/~2022/bills/hbillenr/HB0313.pdf (Open States text id 90099385))",
+        "fetched_at": "2026-11-23T21:02:13.284147Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/UT-HB-313-2022.enrolled.pdf",
+          "sha256": "575ade73c9ee1ef2705e2a21ec49aa257e825bdbc7edfe3932cfbcb43425d32a"
+        }
+      }
+    },
+    {
+      "id": "15aa1d9c55418ff49d6092fb32405b3d316a36596d9799a311b0472695210e14",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2020/bills/static/HB0036.html",
+      "date": "2020-02-11",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-36-2020",
+      "act": "yea",
+      "motion": "House concurs with Senate amendment",
+      "gate_by_topic": {
+        "voting-rights": "near-unanimous"
+      },
+      "note": "UT House, House concurs with Senate amendment, 2020-02-11: yea (tally 73–0); census gate: near-unanimous.",
+      "subjects": [
+        "list of accepted voter IDs (photo, tribal, or two non-photo documents)",
+        "show ID at the polling place, else provisional ballot cured by the Monday after",
+        "copy of ID with a returned mail ballot for a voter required to show ID"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Utah) (voting-rights Stage 5, Utah); operative text read by a Sonnet fill agent from the official Utah text (Enrolled; official copy, https://le.utah.gov/~2020/bills/hbillenr/HB0036.pdf (Open States text id 90095660))",
+        "fetched_at": "2026-11-23T21:02:13.284147Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/UT-HB-36-2020.enrolled.pdf",
+          "sha256": "4418f5785add34d0b166c6a44572e59b9ad1a1cec31529e1a5bad1ee34df17bd"
+        }
+      }
+    },
+    {
+      "id": "86e44612f4c7147fa6edfb615b2549829c60dc37e2bf54cb2a6ab671883332ac",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2026/bills/static/HB0479.html",
+      "date": "2026-03-02",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-479-2026",
+      "act": "yea",
+      "motion": "House House/ passed 3rd reading",
+      "gate_by_topic": {
+        "voting-rights": "none"
+      },
+      "note": "UT House, House House/ passed 3rd reading, 2026-03-02: yea (tally 42–30); census gate: none.",
+      "subjects": [
+        "valid voter identification list narrowed (utility bill, bank statement removed)",
+        "ID shown to return a mail ballot at a drop box",
+        "provisional ballot and ID cure deadline of noon before canvass"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Utah) (voting-rights Stage 5, Utah); operative text read by a Sonnet fill agent from the official Utah text (Comm Sub; official copy, https://le.utah.gov/Session/2026/bills/introduced/HB0479S03.pdf (Open States text id 90115695))",
+        "fetched_at": "2026-11-23T21:02:13.284147Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/UT-HB-479-2026.comm-sub.pdf",
+          "sha256": "4dff6c330541910800b743485deabbb0ba2e6044545f480271fd599739f5ca29"
+        }
+      }
+    },
+    {
+      "id": "cab089c90fe48ba23459dc6e33a92894d5206766fe59b945d64a23c5b663e0d3",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2026/bills/static/SB0194.html",
+      "date": "2026-03-06",
+      "date_precision": "day",
+      "instrument_id": "UT-SB-194-2026",
+      "act": "yea",
+      "motion": "House House/ passed 3rd reading",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "UT House, House House/ passed 3rd reading, 2026-03-06: yea (tally 63–7); census gate: multi-subject.",
+      "subjects": [
+        "utility and bank statements struck from the two-document ID list",
+        "last four digits of an ID number on the mail-ballot envelope, plus signature check",
+        "copy of ID in the return envelope for voters not yet identified"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Utah) (voting-rights Stage 5, Utah); operative text read by a Sonnet fill agent from the official Utah text (Enrolled; official copy, https://le.utah.gov/Session/2026/bills/enrolled/SB0194.pdf (Open States text id 90116285))",
+        "fetched_at": "2026-11-23T21:02:13.284147Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/UT-SB-194-2026.enrolled.pdf",
+          "sha256": "315e29e1198c6e579e9a45c2a40fb5128b3bd8457dec9e2cb79432b9c6a1e156"
+        }
+      }
     }
   ],
   "searches": [
@@ -1863,6 +2018,55 @@
       ],
       "found": 0,
       "at": "2026-11-15T21:14:44.401Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "mail-ballot ID",
+        "proof of citizenship to register or vote",
+        "non-citizen voting",
+        "election integrity laws"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "https://www.sltrib.com/news/politics/2026/10/12/val-l-peterson-faces-natassja/ (a news page; title confirms he is in the 2026 House District 56 general-election race; nothing on the subject)",
+        "blocked: https://house.utleg.gov/members/val-l-peterson/ (404)",
+        "blocked: https://le.utah.gov/legislator/Val_Peterson (no text returned)",
+        "blocked: https://ballotpedia.org/Val_Peterson (no text returned to curl or fetch)",
+        "blocked: https://ballotpedia.org/Utah_House_of_Representatives_elections,_2026 (no text returned)",
+        "not reviewed: https://www.yahoo.com/news/articles/utah-election-reforms-collision-course-040001930.html (no text returned)",
+        "not reviewed: https://www.standard.net/news/2026/feb/28/utah-lawmakers-again-weigh-whether-to-require-in-person-id-for-by-mail-ballots/ (no text returned)",
+        "two web searches on his name plus voter ID, mail ballot, citizenship: no quote of him on the subject found; no campaign site found"
+      ],
+      "found": 0,
+      "at": "2026-11-23T21:53:38.151Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "mail-ballot ID",
+        "proof of citizenship to vote or register",
+        "election integrity",
+        "voter-roll checks"
+      ],
+      "places": [
+        "On the Record (0 appearances, 0 candidates by name)",
+        "official member page https://house.utleg.gov/rep/PETERVL/ (fetched; page text has no statements on the subject)",
+        "campaign site: none found; BallotReady lists only the member page and a professional-networking profile, and the Salt Lake Tribune guide links none",
+        "https://www.ballotready.org/people/val-l-peterson (confirms 2026 general-election candidacy, District 56; nothing on the subject)",
+        "https://www.sltrib.com/news/politics/2026/10/12/val-l-peterson-faces-natassja/ (candidate guide: he did not respond to the questionnaire; nothing on the subject)",
+        "blocked: https://ballotpedia.org/Val_Peterson (server error on fetch; search snippet only)",
+        "web searches on his name plus voter ID, mail ballot, citizenship, election integrity: no quote from him found",
+        "nothing on the subject: newsletter, op-eds, press releases (none found)"
+      ],
+      "found": 0,
+      "at": "2026-11-24T16:21:09.024Z",
       "by": "source-collector"
     }
   ]

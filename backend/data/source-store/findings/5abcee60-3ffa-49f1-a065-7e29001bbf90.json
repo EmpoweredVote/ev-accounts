@@ -1,6 +1,90 @@
 {
   "politician_id": "5abcee60-3ffa-49f1-a065-7e29001bbf90",
-  "findings": [],
+  "findings": [
+    {
+      "id": "f1bccc0ffe72b26bd4ab3b7bba277e862be9d1ca29d172aba853b1cfe70c3ad4",
+      "kind": "own-words",
+      "url": "https://www.votefinch.com/on-the-issues",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "But this common-sense system is under attack. There are real efforts to roll back mail-in voting, create unnecessary hurdles, and spread baseless doubts about our elections. These actions are designed to make it harder for regular people to vote, and I will not let that happen.",
+      "note": "Campaign issues page, 'Protecting Mail In Voting' section. Does not name ID or citizenship rules; speaks of hurdles to mail voting and doubts about elections in general.",
+      "subjects": [
+        "mail-in voting access",
+        "election integrity laws in general"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-11-23T21:47:50.744Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a459b9707ef84486d1d851304474dbc8922e1a9781bfd3e6beab50d4b485b4d9",
+      "kind": "own-words",
+      "url": "https://www.votefinch.com/on-the-issues",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "As your representative, I will always defend Utah's successful mail-in voting system. I will fight against any legislation that makes it harder to vote, and I will work tirelessly to ensure every eligible Utahn can exercise their right to vote without roadblocks.",
+      "note": "Campaign issues page pledge on mail voting and legislation that makes voting harder; no specific bill or ID rule named.",
+      "subjects": [
+        "mail-in voting access",
+        "election integrity laws in general"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-11-23T21:47:50.744Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3d761de8b51dbf8adf1b477822c788d3b169dbb1ea2872ba284baacd6866b98c",
+      "kind": "own-words",
+      "url": "https://www.votefinch.com/",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Utah's election system is a model for the rest of the country. Our secure, convenient vote-by-mail system saves taxpayer money, makes it easier for working families to cast their ballot, and protects the integrity of every vote.",
+      "note": "Campaign home page, 'Protecting your vote' section, on Utah's vote-by-mail system. No ID or citizenship wording.",
+      "subjects": [
+        "mail-in voting access",
+        "election integrity laws in general"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-11-23T21:47:50.744Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ec49cca9c26e6cd8bbb4a7cf0abc741c06c9c25deba812315ae3b22ebccee447",
+      "kind": "own-words",
+      "url": "https://www.sltrib.com/news/politics/2026/10/12/matt-macpherson-faces-michael/",
+      "date": "2026-10-12",
+      "date_precision": "day",
+      "passage": "They see politicians packing the courts, threatening judges with impeachment, and making it harder to vote by mail.",
+      "note": "Answer in the Salt Lake Tribune candidate questionnaire (answers listed under his name); says legislators are making mail voting harder, without naming a bill or ID rule.",
+      "subjects": [
+        "mail-in voting access"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-11-23T21:47:50.744Z",
+        "method": "webfetch"
+      }
+    }
+  ],
   "searches": [
     {
       "topic_key": "gun-policy",
@@ -26,6 +110,31 @@
       ],
       "found": 0,
       "at": "2026-11-15T21:11:48.702Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "mail-ballot ID",
+        "proof of citizenship to register or vote",
+        "mail-in voting access",
+        "election integrity laws"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "campaign site home page https://www.votefinch.com/ (read)",
+        "campaign site issues page https://www.votefinch.com/on-the-issues (read; no ID or citizenship wording, mail-in voting section saved)",
+        "Salt Lake Tribune voter guide questionnaire https://www.sltrib.com/news/politics/2026/10/12/matt-macpherson-faces-michael/ (read; on the 2026 ballot for House District 26 confirmed by state filing list and this page)",
+        "https://ivoterguide.com/candidate/95017/race/33758/election/1486 (profile only, nothing on the subject)",
+        "https://www.ballotready.org/people/michael-e-finch (profile only, nothing on the subject)",
+        "Ballotpedia: not reviewed, candidate page did not load by guessed address",
+        "web search for name plus mail ballot / voter ID words: no further own-words sources found",
+        "legislative bill pages: not applicable, candidate has not served in the Legislature"
+      ],
+      "found": 4,
+      "at": "2026-11-23T21:47:50.744Z",
       "by": "source-collector"
     }
   ]
