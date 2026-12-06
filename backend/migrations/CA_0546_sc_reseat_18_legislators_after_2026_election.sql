@@ -107,6 +107,9 @@
 --   lower-122  term 71c2fceb-8444-4927-b7ed-01c42b15e04f  William "Bill" Hager           term_start NULL (unknown)
 --   upper-15   term 696b0fd0-c0d3-4752-8ddd-0d06380c835a  Wes Climer                     term_start NULL (unknown)
 --
+-- STATUS: APPLIED to prod 2026-12-06 (scripts/apply-migration-file.mjs, on Chris Andrews's yes); every gate passed.
+--   Post-apply re-read of both live rosters: 170/170 seats match the Legislature (House 31 by hand: "Ph.D." only).
+--
 -- ROLLBACK: delete the 18 terms whose source ends 'CA_0546' and the 18 politicians whose source ends 'CA_0546'; on the 18
 --   closed terms set term_end NULL, how_ended NULL and strip the ' | closed CA_0546: ...' suffix from source.
 --
