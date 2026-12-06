@@ -79,6 +79,9 @@
 --   Senate 13 stays flagged and termless; House 66 was already off the list. V5 compares with the values read inside
 --   this transaction before any write, not with these numbers.
 --
+-- STATUS: APPLIED to prod 2026-12-06 (scripts/apply-migration-file.mjs). Read back the same day: Senate 13 vacant since
+--   2026-08-03, no term; House 66 holds Ray 2023-01-01..2026-09-14 and Hutson from 2026-09-30; drift 264 / 29 / 235.
+--
 -- ROLLBACK: delete the office_terms row and the politician row whose source ends 'CA_0564' (term first); on office
 --   d98b176d-... set vacant_since 2026-08-04.
 --
