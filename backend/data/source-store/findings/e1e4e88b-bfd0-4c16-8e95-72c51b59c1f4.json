@@ -1289,7 +1289,117 @@
           "sha256": "10e67fa240541e3a2129ea42e896085448ef7d9db61d1c43c183e1fc8d27968d"
         }
       }
+    },
+    {
+      "id": "71da668d7475e06d12503c186607d066be7edf18214f95e1fe102b02d4e6accc",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2026/bills/static/HB0209.html",
+      "date": "2026-03-05",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-209-2026",
+      "act": "yea",
+      "motion": "House House/ concurs with Senate amendment",
+      "gate_by_topic": {
+        "voting-rights": "none"
+      },
+      "note": "UT House, House House/ concurs with Senate amendment, 2026-03-05: yea (tally 51–16); census gate: none.",
+      "subjects": [
+        "document proving U.S. citizenship needed to vote a full ballot",
+        "federal-only ballot for voters without citizenship proof",
+        "provisional ballot cured by citizenship proof before canvass",
+        "list of accepted citizenship documents"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Utah) (voting-rights Stage 5, Utah); operative text read by a Sonnet fill agent from the official Utah text (Enrolled; official copy, https://le.utah.gov/Session/2026/bills/enrolled/HB0209.pdf (Open States text id 90116550))",
+        "fetched_at": "2026-11-23T21:02:13.284147Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/UT-HB-209-2026.enrolled.pdf",
+          "sha256": "82b43e99b504cb6ba0c80ba56a1087925a3a183c65652cf41701652170592603"
+        }
+      }
+    },
+    {
+      "id": "86e44612f4c7147fa6edfb615b2549829c60dc37e2bf54cb2a6ab671883332ac",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2026/bills/static/HB0479.html",
+      "date": "2026-03-02",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-479-2026",
+      "act": "yea",
+      "motion": "House House/ passed 3rd reading",
+      "gate_by_topic": {
+        "voting-rights": "none"
+      },
+      "note": "UT House, House House/ passed 3rd reading, 2026-03-02: yea (tally 42–30); census gate: none.",
+      "subjects": [
+        "valid voter identification list narrowed (utility bill, bank statement removed)",
+        "ID shown to return a mail ballot at a drop box",
+        "provisional ballot and ID cure deadline of noon before canvass"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Utah) (voting-rights Stage 5, Utah); operative text read by a Sonnet fill agent from the official Utah text (Comm Sub; official copy, https://le.utah.gov/Session/2026/bills/introduced/HB0479S03.pdf (Open States text id 90115695))",
+        "fetched_at": "2026-11-23T21:02:13.284147Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/UT-HB-479-2026.comm-sub.pdf",
+          "sha256": "4dff6c330541910800b743485deabbb0ba2e6044545f480271fd599739f5ca29"
+        }
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "mail-ballot ID",
+        "proof of citizenship to register or vote",
+        "election integrity"
+      ],
+      "places": [
+        "In scope: a Salt Lake Tribune 2026 voter guide (https://www.sltrib.com/news/politics/2026/10/12/dave-calder-faces-katy-hall-2026/) names her as the incumbent in House District 11 on the November 3, 2026 ballot",
+        "On the Record (0 appearances)",
+        "https://house.utleg.gov/?p=15436 (House election integrity page): does not mention her",
+        "https://ballotpedia.org/Katy_Hall: fetched, nothing on the subject",
+        "the Salt Lake Tribune voter guide page: nothing on the subject in her answers",
+        "two web searches on her name plus voter ID, mail ballot and citizenship: no own words found",
+        "not reviewed: her own official or campaign page (none found in searches)"
+      ],
+      "found": 0,
+      "at": "2026-11-23T21:50:01.221Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "mail-ballot ID",
+        "proof of citizenship to register or vote",
+        "election integrity",
+        "non-citizen voting"
+      ],
+      "places": [
+        "On the Record (0 appearances, 0 unlinked candidates)",
+        "official member page https://house.utleg.gov/rep/HALLK (read; no statements on the subject)",
+        "campaign site: none found by search; only a campaign email and a social page were listed, not reviewed",
+        "blocked: https://ballotpedia.org/Katy_Hall",
+        "https://www.sltrib.com/news/politics/2026/10/12/dave-calder-faces-katy-hall-2026/ (confirms she is on the 2026 general-election ballot for House District 11; her questionnaire answers cover transparency, housing, water, health care, amendments A and B; nothing on the subject)",
+        "https://www.standard.net/news/government/2023/feb/06/rep-katy-hall-says-shes-delivering-on-vow-to-be-common-sense-conservative (a 2023 profile; covers ranked-choice voting, nothing on ID or citizenship)",
+        "web search on her name plus voter ID, proof of citizenship, mail ballot, election integrity: no result names her",
+        "https://house.utleg.gov/?p=15436 (caucus page, already read per brief)"
+      ],
+      "found": 0,
+      "at": "2026-11-24T16:23:33.072Z",
+      "by": "source-collector"
+    }
+  ]
 }

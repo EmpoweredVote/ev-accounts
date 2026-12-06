@@ -48,6 +48,9 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
 - **Date and source:** 2026-10-15, codebook 0.6, V4.1 "Small bodies" (direction agreed by Chris Andrews; wording
   not yet ruled).
 - **Scope:** every topic. 0.6 rows go to review until a small gold round on board votes covers them.
+- **Local bodies (LR1, 2026-11-24; widened and confirmed 2026-12-06):** the same test now applies to every local
+  body (city, town, county, township, school board and any other body below the state), whatever its size; the
+  tally does not gate it and a unanimous vote counts. See "Local rulings", LR1.
 
 ### Single-subject test
 - **Ruling:** a bill is `multi-subject` when any operative part would be evidence for a different compass topic of
@@ -70,6 +73,8 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
   homelessness Stage 0a call 1, 2026-10-20 (`.planning/todos/2026-10-20-s3-pilot-homelessness-plan.md`).
   All Chris Andrews.
 - **Scope:** every topic. Each topic's annex lists, per state, the standing duties boards carry out.
+- **Local bodies (LR1, 2026-11-24; widened and confirmed 2026-12-06):** this gate applies to a local body of any
+  size, not only to bodies of 10 or fewer. See "Local rulings", LR1.
 
 ### Gating
 - **Ruling:** on a body of **10 or fewer voting members**, a vote taken on a consent agenda or en bloc, or not on
@@ -83,6 +88,10 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
   "Rulings, 2026-10-19"); T1 over affirmative records, 2026-10-08
   (`docs/superpowers/specs/2026-10-07-season3-ladder-evaluation.md`).
 - **Scope:** every Season 3 topic.
+- **Local bodies (LR1, 2026-11-24; widened and confirmed 2026-12-06):** a local body of any size is gated as a body
+  of 10 or fewer: a vote taken on a consent agenda or en bloc, or not on the body's own motion, never seats (gate
+  `consent`), nor does a provision that carries out a higher-law duty (gate `higher-law-duty`); the 10%-No rule
+  does not apply. See "Local rulings", LR1.
 
 ### A blank spoke is correct; pause and keep votes
 - **Ruling:** a blank spoke is a correct result, not a failure to fix. A vote to pause, keep or restore something,
@@ -306,6 +315,10 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
 - **Date and source:** 2026-10-22, Chris Andrews, Stage 5 ruling 1
   (`docs/superpowers/specs/2026-10-22-season-topic-prep-stage5-code-everyone-design.md` §5).
 - **Scope:** every topic with local officials in scope.
+- **Narrowed by LR1 (2026-11-24):** this ruling now applies only where the city holds **no lever** on the topic
+  (`compass_topic_roles.evidence_basis = own-words`). Where the city holds a lever, a `policy` record that passes LR1
+  and LR4 can seat, subject to every existing gate (single-subject, higher-law duty, operative text read, adversarial
+  check). See "Local rulings", LR1.
 
 ### Shown quotes need no human hold
 - **Ruling:** a person's own words shown to voters as "own words, not on the scale" go live without human review,
@@ -584,6 +597,178 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
   2015-06-04, "Came from the Senate, PASSED TO BE ENGROSSED AS AMENDED"); the reader is `meConcurQuestion` in
   `backend/src/lib/stateRollCallEvidence.ts`.
 - **Scope:** every topic; written for Maine's Legislative Record, the only reader that reads a concur so far.
+
+## Local rulings
+
+Rulings for city councils and mayors, used by Stage L ([LOCAL.md](LOCAL.md)) and by Stages 0–5 on a local topic.
+LR1–LR6 were each asked and answered singly; LR7–LR9 were proposed in one message and accepted with the design
+("Yes, write it"). The design records all nine:
+`docs/superpowers/specs/2026-11-24-local-inventory-gates-design.md`, "Local rulings". LR10–LR16 came later
+(2026-11-25 and 2026-11-26) and are recorded in the tagging codebook 1.1 to 1.7.
+
+### LR1 — one vote rule for every local body
+- **Ruling:** one vote rule for every local body, whatever its size: city, town and village councils, county
+  boards and councils, school boards, township boards and any other elected body below the state. The codebook's
+  "Small bodies" test applies to all of them: a named vote counts if it was the body's own action item (not
+  consent, not en bloc) and the provision is the body's own choice (not a duty a higher law imposes). The tally
+  does not gate it; a unanimous vote counts. It replaces the 10%-No rule for local bodies of 11 or more.
+- **Date and source:** 2026-11-24, Chris Andrews, `docs/superpowers/specs/2026-11-24-local-inventory-gates-design.md`
+  ("Local rulings"), for city councils. Codebook V4.1 "Small bodies", as a clarification of 0.6 (Chris Andrews,
+  2026-11-26).
+- **Confirmed and widened 2026-12-06:** Chris Cantrell confirmed it (stance programme standard §4.12, where the
+  10% rule lives: `2026-09-23-stance-program-design.md`), agreeing with Chris Andrews that local and county votes
+  can be unanimous. Chris Andrews then ruled the scope: every local body below the state, of any size. The hold
+  on local seats resting on a vote with under 10% No is lifted. The version stays 0.6: no gold row was ever
+  rejected as `near-unanimous` at any level (read-only check, 2026-12-06), so no recorded result changes.
+- **Scope:** every local body and its executive (mayor, county executive), on topics where that government holds a
+  lever. State legislatures, Congress and statewide bodies keep "Small-body rule" and "Gating" above.
+- **Narrows:** "Local records support own words, never seat alone" (Stage 5 rulings) now applies only where the city
+  holds **no lever** on the topic (`compass_topic_roles.evidence_basis = own-words`). Where the city holds a lever, a
+  `policy` record that passes LR1 and LR4 can seat, subject to every existing gate (single-subject, higher-law duty,
+  operative text read, adversarial check).
+
+### LR2 — `item_kind` decides how a vote counts, not whether
+- **Ruling:** `item_kind` decides how a vote counts, not whether. `policy`: one vote is a record. `project`: counts
+  only inside a pattern (LR3). `step`: never counts (as §4.13, a study directive is not a chair). `statement`: see
+  LR5. `item_kind` is set from the full text, never from a title.
+- **Date and source:** 2026-11-24, Chris Andrews, `docs/superpowers/specs/2026-11-24-local-inventory-gates-design.md`.
+- **Scope:** city councils and mayors, on topics where the city holds a lever.
+
+### LR3 — a pattern shows a side only
+- **Ruling:** a pattern is a record type that shows a side only. It is one member's Yes/No votes across `project`
+  items on one topic. It needs **at least 5** votes the member cast (absences do not count toward the 5), and it
+  always prints its count ("14 of 15 Yes"). It never picks a rung alone. It can seat only together with evidence
+  that names the rung: the member's own words or a `policy` record. Every vote in a pattern must itself pass LR1 and
+  LR4 and be a confirmed (not worked-out) vote. The 5 was set before looking at how many members it leaves in.
+- **Date and source:** 2026-11-24, Chris Andrews, `docs/superpowers/specs/2026-11-24-local-inventory-gates-design.md`.
+- **Scope:** city councils and mayors, on topics where the city holds a lever.
+
+### LR4 — consent and en bloc votes never count
+- **Ruling:** a consent-agenda or en bloc vote never counts, even with a recorded roll call. An item pulled off the
+  consent agenda and voted on separately counts. A consent item stays in the inventory as a lead.
+- **Date and source:** 2026-11-24, Chris Andrews, `docs/superpowers/specs/2026-11-24-local-inventory-gates-design.md`.
+- **Scope:** city councils and mayors, on topics where the city holds a lever.
+
+### LR5 — a statement resolution is own words for its sponsors only
+- **Ruling:** a statement resolution is own words for its sponsors and co-sponsors only. For a member who only
+  voted, the Yes or No shows a side and may support other evidence. A sponsor's seat on it is an own-words seat and
+  keeps the `statement-evidence` hold until the topic's blind check passes.
+- **Date and source:** 2026-11-24, Chris Andrews, `docs/superpowers/specs/2026-11-24-local-inventory-gates-design.md`.
+- **Scope:** city councils and mayors, on topics where the city holds a lever.
+
+### LR6 — the annual budget adoption is tagged `none`
+- **Ruling:** the vote to adopt the annual budget is tagged `none`, subject worded "annual budget adoption" in every
+  city. Counted under their own topic when voted separately: a budget amendment with its own vote, a standalone
+  spending ordinance, and the tax-rate or levy ordinance (`taxes`). A member's own words explaining a budget vote
+  stay usable as own words on that topic.
+- **Clarified 2026-11-25 (Chris Andrews, LR12):** LR6 covers every annual budget the council adopts or reviews as a
+  whole, an agency's (a utility's, a transit corporation's) as well as the city's. A separate vote on one funding
+  choice counts, tagged by what it funds.
+- **Date and source:** 2026-11-24, Chris Andrews, `docs/superpowers/specs/2026-11-24-local-inventory-gates-design.md`.
+- **Scope:** city councils and mayors, on topics where the city holds a lever.
+
+### LR7 — a No vote shows a side only
+- **Ruling:** a No vote shows a side only. This is the standing rule (`nay-only`), restated for local.
+- **Date and source:** 2026-11-24, Chris Andrews, `docs/superpowers/specs/2026-11-24-local-inventory-gates-design.md`;
+  proposed with LR8 and LR9 in one message and accepted with the design ("Yes, write it").
+- **Scope:** city councils and mayors, on topics where the city holds a lever.
+
+### LR8 — a mayor's record
+- **Ruling:** a mayor's record is a signature, a veto, a proposed ordinance or budget, or an executive order. A
+  signature on an ordinance the council passed unanimously shows a side only.
+- **Date and source:** 2026-11-24, Chris Andrews, `docs/superpowers/specs/2026-11-24-local-inventory-gates-design.md`;
+  proposed with LR7 and LR9 in one message and accepted with the design ("Yes, write it").
+- **Scope:** city councils and mayors, on topics where the city holds a lever.
+
+### LR9 — a plan commission vote is a lead
+- **Ruling:** a council member's vote on the plan commission is a lead, not a record. Their council vote on the same
+  item is the record.
+- **Date and source:** 2026-11-24, Chris Andrews, `docs/superpowers/specs/2026-11-24-local-inventory-gates-design.md`;
+  proposed with LR7 and LR8 in one message and accepted with the design ("Yes, write it").
+- **Scope:** city councils and mayors, on topics where the city holds a lever.
+
+### LR10 — procedural votes, motion entries and unread amendments
+- **Ruling:** three tagging rules. (1) A procedural vote (a motion to introduce, read by title, refer, send to second
+  reading, postpone, continue or table) takes its item's topic, passed or failed, with `item_kind` `step`, so it
+  never counts (LR2); an item on no topic gives `none`. (2) Every motion with a recorded roll call or a printed tally
+  is its own inventory entry, procedural ones included; a voice vote with no tally and no named votes stays in the
+  notes of its item. (3) An amendment or condition whose own text was not read takes its parent's topic as a lead,
+  with `text not read: <reason>`, never `none`; once read, it is tagged from its own text.
+- **Date and source:** 2026-11-25, Chris Andrews, after Bloomington's run 1 failed G5(b) and G7 on this gap. Recorded
+  in the tagging codebook 1.1 (`docs/codebook/local-inventory-tagging.md`, sections 3–5, cases 6.9 and 6.10).
+- **Scope:** city councils and mayors; the Stage L inventory and its second readers.
+
+### LR11 — five topic-edge rulings
+- **Ruling:** five tagging rules. (1) An annexation ordinance, or an annexation's fiscal-plan resolution, is on
+  `growth-and-development`; the fiscal plan is a `step`. (2) Creating, merging, restructuring or renaming a board or
+  commission is `none`, unless the instrument itself changes a rule the topic asks about. (3) An amendment or
+  condition to an on-topic item keeps the parent's topic, read or unread, unless its own text only corrects a name,
+  a title or a number; a condition on one rezoning is part of that decision. (4) A meeting motion that names one item
+  (suspend the rules, allow a presentation, limit or extend debate, call the question, discuss, move it on the
+  agenda) takes that item's topic as a `step`; a motion about the meeting as a whole is `none`. (5) Tag by what the
+  text changes, not its title ("corrections" that change a housing rule are `residential-zoning`), and rules on who
+  may receive a city-controlled business permit or incentive are `economic-development`.
+- **Date and source:** 2026-11-25, Chris Andrews, after Bloomington's run 2 under codebook 1.1 failed G7 and G8.
+  Recorded in the tagging codebook 1.2 (`docs/codebook/local-inventory-tagging.md`, section 3, cases 6.11–6.16).
+- **Scope:** city councils and mayors; the Stage L inventory and its second readers.
+
+### LR12 — five more topic-edge rulings
+- **Ruling:** five tagging rules. (1) An agency's whole annual budget (a utility's, a transit corporation's) is
+  `none`, like the city's (LR6): what a council chooses to fund is a lever, but a whole budget is too broad to say
+  which choice a member backed; a separate vote on one funding choice counts, tagged by what it funds. (2) Creating,
+  enlarging or removing a conservation or historic district over a residential area is `residential-zoning`.
+  (3) Removing or correcting parcels in an economic development or tax-increment area, with no change to what it
+  funds or supports, is `none`, with no size test; creating or enlarging one, approving its plan or pledging its
+  revenue is `economic-development`. (4) A zoning-code change with an affordability mechanism (incentives, bonuses
+  for affordable units, payment in lieu) is `housing`, not `residential-zoning`. (5) A statement for or against a
+  project because of its environmental effect is `local-environment`.
+- **Date and source:** 2026-11-25, Chris Andrews, after Bloomington's run 3 under codebook 1.2 failed G8 same-topic
+  (23 of 27). Recorded in the tagging codebook 1.3 (`docs/codebook/local-inventory-tagging.md`, sections 3 and 5,
+  cases 6.17–6.21).
+- **Scope:** city councils and mayors; the Stage L inventory and its second readers.
+
+### LR13 — relief procedures, conditions on another topic, and the affordability tie-break
+- **Ruling:** three tagging rules. (1) A zoning-code change that only alters how relief or an approval is granted
+  (what staff may approve by minor modification, who hears a variance, notice or filing steps) is `none`, adjacent
+  `residential-zoning`: it changes procedure, not what may be built. (2) A condition whose own text acts on another
+  topic takes that topic, not the parent's (the existing rule, now with a worked case). (3) `housing` needs a
+  mechanism that makes or keeps units affordable (an incentive or bonus tied to affordable units, a subsidy, a
+  payment in lieu, an affordability requirement); a text that only permits a kind of building or use is
+  `residential-zoning`.
+- **Date and source:** 2026-11-25, Chris Andrews, after Bloomington's run 6 under codebook 1.3 failed G8 same-topic
+  (25 of 28). Recorded in the tagging codebook 1.4 (`docs/codebook/local-inventory-tagging.md`, section 3, cases
+  6.22–6.24).
+- **Scope:** city councils and mayors; the Stage L inventory and its second readers.
+
+### LR14 — a trade licence is a business-permit rule (for now)
+- **Ruling:** a licence the city requires of one trade (the Bloomington towing-licence ordinance) is tagged
+  `economic-development`, under the business-permit rule. Ruled "for now": the rule is broad and may be narrowed when
+  `economic-development` is vetted.
+- **Date and source:** 2026-11-26, Chris Andrews. Two hidden-sample readers had put the ordinance on
+  `economic-development`; the first reader and one second reader had said `none`. Recorded in the tagging codebook
+  1.5 (`docs/codebook/local-inventory-tagging.md`, section 3, case 6.25).
+- **Scope:** city councils; the Stage L inventory. Bloomington was trusted under 1.4 with the towing family tagged
+  `none`; its file takes this ruling at its next run, before `economic-development` is vetted there.
+
+### LR15 — a rezoning out of residential zoning is on `residential-zoning`
+- **Ruling:** a rezoning of one site is tagged `residential-zoning` when either its current or its proposed zoning
+  is residential. Taking land out of residential zoning counts, like adding housing. A rezoning between two
+  non-residential districts is `none`.
+- **Date and source:** 2026-11-26, Chris Andrews ("yes, as recommended"). Charlotte's practice reading, run before
+  pre-registering: the first reader had tagged six such petitions `residential-zoning` and the practice reader `none`.
+  Recorded in the tagging codebook 1.6 (`docs/codebook/local-inventory-tagging.md`, section 3, case 6.26).
+- **Scope:** city councils; the Stage L inventory. The same message ruled two Charlotte run choices: the window ends
+  2026-09-21, where the clerk's posted minutes end (eight later meetings are a top-up owed); and an agenda item with
+  no motion and no vote (a briefing, a report) is tagged `none`.
+
+### LR16 — adding a parcel to an existing lease is a routine property transaction
+- **Ruling:** an amendment that adds a parcel to an existing lease of city land (Charlotte's stadium lease) is tagged
+  `none`, as a routine property transaction, adjacent `economic-development`. A new lease, subsidy or incentive deal
+  for a business stays `economic-development`.
+- **Date and source:** 2026-11-26, Chris Andrews ("Yes, fix and run"). In Charlotte's first counted run the pass-2
+  reader put two motions to defer the amendment on `economic-development`; the first reader and the hidden-text
+  checker had said `none`. Recorded in the tagging codebook 1.7 (case 6.27).
+- **Scope:** city councils; the Stage L inventory.
 
 ## Topic-scoped readings
 

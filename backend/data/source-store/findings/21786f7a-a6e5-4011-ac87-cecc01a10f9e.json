@@ -1017,6 +1017,98 @@
           "sha256": "bfa22c6da1b64f4da5e61fbe84d7eaa5df9caa24c39f98535162f56a6285db91"
         }
       }
+    },
+    {
+      "id": "069a62a2d7121c40b0d583458051c9984cbbf5211b36e42822fa1077ae8004c3",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2025/bills/static/HB0300.html",
+      "date": "2025-03-06",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-300-2025",
+      "act": "nay",
+      "motion": "Senate Senate/ passed 2nd & 3rd readings/ suspension",
+      "gate_by_topic": {
+        "voting-rights": "none"
+      },
+      "note": "UT Senate, Senate Senate/ passed 2nd & 3rd readings/ suspension, 2025-03-06: nay (tally 19–10); census gate: none.",
+      "subjects": [
+        "mail-ballot ID"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Utah) (voting-rights Stage 5, Utah); operative text read by a Sonnet fill agent from the official Utah text (Enrolled; official copy, https://le.utah.gov/Session/2025/bills/enrolled/HB0300.pdf (Open States text id 90105548))",
+        "fetched_at": "2026-11-23T21:02:13.284147Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/UT-HB-300-2025.enrolled.pdf",
+          "sha256": "0aef45527c0079d75da25b6aae142919a56f0d8c59e99c0dac050d665ec9aa52"
+        }
+      }
+    },
+    {
+      "id": "3c12ffb5ea1ae296d176d3ed80f4611b64292c9ce9a6a6c65b5745b9f34cc3b6",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2026/bills/static/HB0209.html",
+      "date": "2026-03-04",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-209-2026",
+      "act": "nay",
+      "motion": "Senate Senate/ passed 2nd & 3rd readings/ suspension",
+      "gate_by_topic": {
+        "voting-rights": "none"
+      },
+      "note": "UT Senate, Senate Senate/ passed 2nd & 3rd readings/ suspension, 2026-03-04: nay (tally 17–8); census gate: none.",
+      "subjects": [
+        "document proving U.S. citizenship needed to vote a full ballot",
+        "federal-only ballot for voters without citizenship proof",
+        "provisional ballot cured by citizenship proof before canvass",
+        "list of accepted citizenship documents"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Utah) (voting-rights Stage 5, Utah); operative text read by a Sonnet fill agent from the official Utah text (Enrolled; official copy, https://le.utah.gov/Session/2026/bills/enrolled/HB0209.pdf (Open States text id 90116550))",
+        "fetched_at": "2026-11-23T21:02:13.284147Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/UT-HB-209-2026.enrolled.pdf",
+          "sha256": "82b43e99b504cb6ba0c80ba56a1087925a3a183c65652cf41701652170592603"
+        }
+      }
+    },
+    {
+      "id": "bf904b52245cc12da5741de2ecd57db2e84c0d2e6c62d49f98b22aaf2e698e31",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2026/bills/static/SB0194.html",
+      "date": "2026-03-06",
+      "date_precision": "day",
+      "instrument_id": "UT-SB-194-2026",
+      "act": "nay",
+      "motion": "Senate Senate/ concurs with House amendment",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "UT Senate, Senate Senate/ concurs with House amendment, 2026-03-06: nay (tally 20–7); census gate: multi-subject.",
+      "subjects": [
+        "utility and bank statements struck from the two-document ID list",
+        "last four digits of an ID number on the mail-ballot envelope, plus signature check",
+        "copy of ID in the return envelope for voters not yet identified"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Utah) (voting-rights Stage 5, Utah); operative text read by a Sonnet fill agent from the official Utah text (Enrolled; official copy, https://le.utah.gov/Session/2026/bills/enrolled/SB0194.pdf (Open States text id 90116285))",
+        "fetched_at": "2026-11-23T21:02:13.284147Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/UT-SB-194-2026.enrolled.pdf",
+          "sha256": "315e29e1198c6e579e9a45c2a40fb5128b3bd8457dec9e2cb79432b9c6a1e156"
+        }
+      }
     }
   ],
   "searches": [
@@ -1042,6 +1134,31 @@
       ],
       "found": 0,
       "at": "2026-11-15T21:10:49.700Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "mail-ballot ID",
+        "proof of citizenship to register or vote",
+        "election integrity laws",
+        "non-citizen voting"
+      ],
+      "places": [
+        "On the Record (0 appearances, no meeting files)",
+        "the Senate minority caucus page for Sen. Plumb (read, nothing on the subject)",
+        "a Salt Lake Tribune 2026 voter guide for Senate District 9 (read; confirms she is the incumbent in the Nov. 3, 2026 race; nothing on the subject)",
+        "the Senate official bio PDF (read, nothing on the subject)",
+        "blocked: https://ballotpedia.org/Jennifer_Plumb",
+        "blocked: https://senate.utah.gov/senators/plumb (404)",
+        "web searches on her name with voter ID, mail ballot, HB 300, HB 209, SB 194 (no quote of her on the subject found)",
+        "not reviewed: le.utah.gov floor debate audio",
+        "not reviewed: campaign site (not found in search results)"
+      ],
+      "found": 0,
+      "at": "2026-11-24T16:19:09.033Z",
       "by": "source-collector"
     }
   ]

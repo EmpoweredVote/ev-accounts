@@ -1,13 +1,16 @@
 /**
  * adminMeetings.ts — /api/admin/meetings/* handlers for the Project-2 review panel.
  *
- * requireAuth + requireAdmin gate the whole router. Reads use the meetings
+ * Reads (GET) are gated per route by requireAuth + requireMeetingReviewer so a
+ * Meeting Reviewer can load the review queue and page; the status PATCH stays
+ * requireAuth + requireAdmin. Reads use the meetings
  * service with { includeAllStatuses: true } so drafts are visible here (and only
  * here). The status PATCH is logged via logAdminAction (ADMN-05).
  */
 import { Router, type Request, type Response } from 'express';
 import { requireAuth, type AuthenticatedRequest } from '../middleware/auth.js';
 import { requireAdmin } from '../middleware/requireAdmin.js';
+import { requireMeetingReviewer } from '../middleware/requireMeetingReviewer.js';
 import {
   getMeetings,
   getMeetingById,
@@ -29,10 +32,11 @@ function actorId(req: Request): string {
 }
 
 const router = Router();
-router.use(requireAuth, requireAdmin);
+const reviewerOnly = [requireAuth, requireMeetingReviewer];
+const adminOnly = [requireAuth, requireAdmin];
 
 // GET /api/admin/meetings?status=draft — the review queue.
-router.get('/', async (req: Request, res: Response): Promise<void> => {
+router.get('/', ...reviewerOnly, async (req: Request, res: Response): Promise<void> => {
   const status = typeof req.query.status === 'string' ? req.query.status : 'draft';
   try {
     const meetings = await getMeetings({ status }, VIEW);
@@ -51,7 +55,7 @@ router.get('/', async (req: Request, res: Response): Promise<void> => {
 });
 
 // GET /api/admin/meetings/:id/transcript?page=N — registered before /:id.
-router.get('/:id/transcript', async (req: Request, res: Response): Promise<void> => {
+router.get('/:id/transcript', ...reviewerOnly, async (req: Request, res: Response): Promise<void> => {
   const id = req.params.id as string;
   if (!UUID_REGEX.test(id)) {
     res.status(422).json({ code: 'INVALID_ID', message: 'Invalid UUID format' });
@@ -67,7 +71,7 @@ router.get('/:id/transcript', async (req: Request, res: Response): Promise<void>
 });
 
 // GET /api/admin/meetings/:id/summary
-router.get('/:id/summary', async (req: Request, res: Response): Promise<void> => {
+router.get('/:id/summary', ...reviewerOnly, async (req: Request, res: Response): Promise<void> => {
   const id = req.params.id as string;
   if (!UUID_REGEX.test(id)) {
     res.status(422).json({ code: 'INVALID_ID', message: 'Invalid UUID format' });
@@ -84,7 +88,7 @@ router.get('/:id/summary', async (req: Request, res: Response): Promise<void> =>
 });
 
 // GET /api/admin/meetings/:id/votes
-router.get('/:id/votes', async (req: Request, res: Response): Promise<void> => {
+router.get('/:id/votes', ...reviewerOnly, async (req: Request, res: Response): Promise<void> => {
   const id = req.params.id as string;
   if (!UUID_REGEX.test(id)) {
     res.status(422).json({ code: 'INVALID_ID', message: 'Invalid UUID format' });
@@ -99,7 +103,7 @@ router.get('/:id/votes', async (req: Request, res: Response): Promise<void> => {
 });
 
 // GET /api/admin/meetings/:id — meeting detail (+ speakers).
-router.get('/:id', async (req: Request, res: Response): Promise<void> => {
+router.get('/:id', ...reviewerOnly, async (req: Request, res: Response): Promise<void> => {
   const id = req.params.id as string;
   if (!UUID_REGEX.test(id)) {
     res.status(422).json({ code: 'INVALID_ID', message: 'Invalid UUID format' });
@@ -116,7 +120,7 @@ router.get('/:id', async (req: Request, res: Response): Promise<void> => {
 });
 
 // PATCH /api/admin/meetings/:id — promote (published) / archive (archived) / back to draft.
-router.patch('/:id', async (req: Request, res: Response): Promise<void> => {
+router.patch('/:id', ...adminOnly, async (req: Request, res: Response): Promise<void> => {
   const id = req.params.id as string;
   if (!UUID_REGEX.test(id)) {
     res.status(422).json({ code: 'INVALID_ID', message: 'Invalid UUID format' });

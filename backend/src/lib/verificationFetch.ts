@@ -29,6 +29,7 @@
  * is a thin batch wrapper; close() remains for callers but is now a no-op.
  */
 
+import iconv from 'iconv-lite';
 import { Readability } from '@mozilla/readability';
 import { parseHTML } from 'linkedom';
 import { fetchCongressPageText } from './adapters/congressAdapter.js';
@@ -916,5 +917,20 @@ export function decodeHtmlBytes(buf: Uint8Array, contentType: string): string {
   const head = new TextDecoder('latin1').decode(buf.subarray(0, 4096));
   const fromMeta = /<meta[^>]*charset\s*=\s*["']?([A-Za-z0-9._:-]+)/i.exec(head)?.[1];
   const label = (fromHeader ?? fromMeta ?? 'utf-8').toLowerCase();
-  try { return new TextDecoder(label).decode(buf); } catch { return new TextDecoder('utf-8').decode(buf); }
+  // 🔴 iconv-lite, NOT TextDecoder. `new TextDecoder('windows-1252')` is only as correct as the
+  // ICU the Node build happens to carry, and it is NOT correct everywhere. Measured on Windows
+  // Node v24.13.0 / ICU 77.1, 2026-12-05: byte 0x96 decodes to U+0096, a C1 control character,
+  // where the WHATWG Encoding Standard says U+2013 EN DASH. windows-1252 was silently being
+  // treated as latin1.
+  //
+  // That is not a test problem. Real pages served as windows-1252 are what this fetcher reads,
+  // and the damage lands inside citations: a statute cited as `15–711` becomes `15<control>711`,
+  // which then fails to match, fails to dedupe, and reads as a page that does not say what it
+  // plainly says. It was invisible only because CI's Node decodes it correctly, so the same code
+  // was right on one machine and wrong on another.
+  //
+  // iconv-lite is already a declared dependency and decodes per the standard on every platform.
+  // (whatwg-encoding is also correct, but it is only here transitively via cheerio.)
+  if (!iconv.encodingExists(label)) return iconv.decode(Buffer.from(buf), 'utf-8');
+  return iconv.decode(Buffer.from(buf), label);
 }

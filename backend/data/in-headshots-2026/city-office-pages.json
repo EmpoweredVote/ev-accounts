@@ -1,0 +1,8 @@
+{
+  "_what": "MODE 4 — a page about an OFFICE that holds exactly one portrait. The key is the page URL; the value is the office title EXACTLY as the gap file spells it. The person is NEVER written here: harvest-cities.mjs resolves the seat through our own occupancy record, which is the point of the rule and also its weakness. Read the mode-4 block in harvest-cities.mjs before adding a line.",
+  "_lafayette": "Probed 2026-12-04. /3797/About-the-Mayors-Office carries exactly one portrait and its alt is \"Mayor - portrait - 073026 resize small\" — it names the OFFICE, not the man. Mode 1 refuses it (the alt is not his name), mode 2 refuses it (the slug names a seat). The page's own text does say \"Roswarski\", which is the second carrier mode 4 requires.",
+  "Lafayette": {
+    "https://www.lafayette.in.gov/3797/About-the-Mayors-Office": "Mayor"
+  },
+  "_michigan_city": "NOT HERE, and the earlier note in city-rosters.json that said it needed this rule was WRONG. Re-probed 2026-12-04: the ward pages that carry a portrait label it with the councillor's own name — alt=\"Tracie Tillman\", alt=\"Gregory Coulter\" — so mode 1 binds them, and the at-large, mayor and clerk pages likewise. Four of the six wards publish no portrait at all, which is the page's answer and not a missing rule. Its URLs are in city-rosters.json."
+}

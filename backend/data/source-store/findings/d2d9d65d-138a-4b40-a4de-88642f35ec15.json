@@ -543,7 +543,199 @@
           "sha256": "bfa22c6da1b64f4da5e61fbe84d7eaa5df9caa24c39f98535162f56a6285db91"
         }
       }
+    },
+    {
+      "id": "504c38bf313c49467dbccc5faf45db168f85f6661092777a36b512744658c49c",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2025/bills/static/HB0445.html",
+      "date": "2025-02-26",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-445-2025",
+      "act": "yea",
+      "motion": "House House/ passed 3rd reading",
+      "gate_by_topic": {
+        "voting-rights": "none"
+      },
+      "note": "UT House, House House/ passed 3rd reading, 2025-02-26: yea (tally 57–14); census gate: none.",
+      "subjects": [
+        "5 p.m. Monday cure deadline for a voter without ID who cast a provisional ballot at the polls"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Utah) (voting-rights Stage 5, Utah); operative text read by a Sonnet fill agent from the official Utah text (Comm Sub; official copy, https://le.utah.gov/Session/2025/bills/introduced/HB0445S02.pdf (Open States text id 90107367))",
+        "fetched_at": "2026-11-23T21:02:13.284147Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/UT-HB-445-2025.comm-sub.pdf",
+          "sha256": "da86fc3ddecb03954103c52c02d5e83f2fcd0a3a391e3fc3b6c07c06a43ca236"
+        }
+      }
+    },
+    {
+      "id": "71da668d7475e06d12503c186607d066be7edf18214f95e1fe102b02d4e6accc",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2026/bills/static/HB0209.html",
+      "date": "2026-03-05",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-209-2026",
+      "act": "yea",
+      "motion": "House House/ concurs with Senate amendment",
+      "gate_by_topic": {
+        "voting-rights": "none"
+      },
+      "note": "UT House, House House/ concurs with Senate amendment, 2026-03-05: yea (tally 51–16); census gate: none.",
+      "subjects": [
+        "document proving U.S. citizenship needed to vote a full ballot",
+        "federal-only ballot for voters without citizenship proof",
+        "provisional ballot cured by citizenship proof before canvass",
+        "list of accepted citizenship documents"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Utah) (voting-rights Stage 5, Utah); operative text read by a Sonnet fill agent from the official Utah text (Enrolled; official copy, https://le.utah.gov/Session/2026/bills/enrolled/HB0209.pdf (Open States text id 90116550))",
+        "fetched_at": "2026-11-23T21:02:13.284147Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/UT-HB-209-2026.enrolled.pdf",
+          "sha256": "82b43e99b504cb6ba0c80ba56a1087925a3a183c65652cf41701652170592603"
+        }
+      }
+    },
+    {
+      "id": "df7296a8e9580826f93f0f28f3cf5e2f3e4cf80d27742588fecccbf6614053ec",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2026/bills/static/HB0479.html",
+      "date": "2026-03-02",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-479-2026",
+      "act": "nay",
+      "motion": "House House/ passed 3rd reading",
+      "gate_by_topic": {
+        "voting-rights": "none"
+      },
+      "note": "UT House, House House/ passed 3rd reading, 2026-03-02: nay (tally 42–30); census gate: none.",
+      "subjects": [
+        "valid voter identification list narrowed (utility bill, bank statement removed)",
+        "ID shown to return a mail ballot at a drop box",
+        "provisional ballot and ID cure deadline of noon before canvass"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Utah) (voting-rights Stage 5, Utah); operative text read by a Sonnet fill agent from the official Utah text (Comm Sub; official copy, https://le.utah.gov/Session/2026/bills/introduced/HB0479S03.pdf (Open States text id 90115695))",
+        "fetched_at": "2026-11-23T21:02:13.284147Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/UT-HB-479-2026.comm-sub.pdf",
+          "sha256": "4dff6c330541910800b743485deabbb0ba2e6044545f480271fd599739f5ca29"
+        }
+      }
+    },
+    {
+      "id": "cab089c90fe48ba23459dc6e33a92894d5206766fe59b945d64a23c5b663e0d3",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2026/bills/static/SB0194.html",
+      "date": "2026-03-06",
+      "date_precision": "day",
+      "instrument_id": "UT-SB-194-2026",
+      "act": "yea",
+      "motion": "House House/ passed 3rd reading",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "UT House, House House/ passed 3rd reading, 2026-03-06: yea (tally 63–7); census gate: multi-subject.",
+      "subjects": [
+        "utility and bank statements struck from the two-document ID list",
+        "last four digits of an ID number on the mail-ballot envelope, plus signature check",
+        "copy of ID in the return envelope for voters not yet identified"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Utah) (voting-rights Stage 5, Utah); operative text read by a Sonnet fill agent from the official Utah text (Enrolled; official copy, https://le.utah.gov/Session/2026/bills/enrolled/SB0194.pdf (Open States text id 90116285))",
+        "fetched_at": "2026-11-23T21:02:13.284147Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/UT-SB-194-2026.enrolled.pdf",
+          "sha256": "315e29e1198c6e579e9a45c2a40fb5128b3bd8457dec9e2cb79432b9c6a1e156"
+        }
+      }
+    },
+    {
+      "id": "7018c65493132648290e59fdd9b5ddb085938536df5bc810f598a1713d1cd376",
+      "kind": "own-words",
+      "url": "https://app.indigov.com/pub/outreach/51ec4444-b791-482a-aa32-76737362210f",
+      "date": "2025-02",
+      "date_precision": "month",
+      "passage": "Beginning in 2026, voters will include the last four digits of their state ID when voting by mail or drop box.  It’s a simple step that helps protect election integrity.  By 2028, voters will need to opt in to continue receiving their ballots in the mail. We’ll send reminders, and you can easily opt in online, in person, or by mail. You will renew your vote by mail status every eight years, when you renew your driver’s license or ID.  If you don’t have a state ID, you can get a free photo ID to ensure everyone can easily participate.  If you prefer voting in person, you’ll just need to bring a photo ID starting in 2028.",
+      "note": "Her constituent newsletter from the last week of the 2025 session describes H.B. 300 (Substitute 2): last four digits of a state ID on mail and drop-box ballots, opt-in for mail ballots, a free photo ID for those without one, and photo ID for in-person voting from 2028. Date is approximate (week before session end).",
+      "subjects": [
+        "mail-ballot ID",
+        "voter ID at the polls",
+        "free state ID",
+        "election integrity laws"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-11-23T21:52:56.176Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "98f490558c9c69a7510e30dc5c505e192d6d7645922aef2454c1c6252ddea44e",
+      "kind": "own-words",
+      "url": "https://app.indigov.com/pub/outreach/51ec4444-b791-482a-aa32-76737362210f",
+      "date": "2025-02",
+      "date_precision": "month",
+      "passage": "This week the House passed laws to enhance election integrity, support families and reduce burdensome regulations.",
+      "note": "Same newsletter; she frames the House's election bills that week as strengthening election integrity.",
+      "subjects": [
+        "election integrity laws"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-11-23T21:52:56.176Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "mail-ballot ID",
+        "free state ID",
+        "proof of citizenship to vote",
+        "election integrity laws"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "the House member page https://house.utleg.gov/rep/miller-tracy/ (page loads its content by script; nothing readable on the subject)",
+        "https://ballotpedia.org/Tracy_Miller (read; Utah House District 45, term through 2027-01-01, on the 2026 ballot; nothing on the subject in her words)",
+        "https://www.sltrib.com/news/politics/2026/10/12/tracy-miller-faces-rod-moser-2026/ (voter guide confirming the 2026 general-election race in House District 45)",
+        "her constituent newsletter on the outreach platform (read, saved)",
+        "the House caucus election-security page https://house.utleg.gov/?p=15436 (caucus page, not her words; nothing attributed to her)",
+        "news searches on her name plus voter ID, proof of citizenship, mail ballot: no direct quotes found",
+        "no separate campaign site found",
+        "not reviewed: Vote Smart and Utah Debate Commission questionnaires"
+      ],
+      "found": 2,
+      "at": "2026-11-23T21:52:56.176Z",
+      "by": "source-collector"
+    }
+  ]
 }

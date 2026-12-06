@@ -234,6 +234,15 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
     process.stderr.write('usage: banners:import <STATE> <dir>\n');
     process.exit(2);
   }
+  // 🔴 LOAD .env BEFORE ANYTHING READS process.env. Without this the CLI saw no environment at
+  // all: it died on `SUPABASE_URL is not set` inside ensureBucket, which reads as a missing
+  // secret rather than as "this entry point never loaded the file". DATABASE_URL was equally
+  // absent and would have failed next. Its sibling `cli.ts` has had `import 'dotenv/config'`
+  // since it was written; this file was the one that did not, so `banners:import` could never
+  // run from .env. Measured 2026-12-05, importing Nebraska.
+  // ⚠ Loaded HERE, inside the CLI guard, and not at module top level: import-state.test.ts
+  // imports this module, and a top-level load would pull the real .env into the test run.
+  await import('dotenv/config');
   const { Pool } = await import('pg');
   const pool = new Pool({ connectionString: process.env.DATABASE_URL });
   const query: QueryFn = async (sql, params) => (await pool.query(sql, params as unknown[])).rows;

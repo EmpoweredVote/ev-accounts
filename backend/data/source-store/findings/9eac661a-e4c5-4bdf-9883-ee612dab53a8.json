@@ -72,6 +72,28 @@
       "found": 2,
       "at": "2026-11-15T21:13:04.871Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "mail-ballot ID",
+        "proof of citizenship to register or vote",
+        "voter-roll citizenship checks",
+        "election integrity"
+      ],
+      "places": [
+        "On the Record (0 appearances; no meetings on file)",
+        "the State Auditor's official page https://auditor.utah.gov/about-us/meet-auditor-tina-cannon (read; her biography, nothing on the subject; she is the sitting State Auditor, sworn in January 2025, not a legislator, so there are no bill sponsorships to check)",
+        "blocked: https://ballotpedia.org/Tina_Cannon_(Utah) (returned an empty page to the fetch tool and to curl)",
+        "news searches on her name plus voter ID, mail ballot, proof of citizenship and election integrity (nothing on the subject; only her office's presentation on signature verification, which is not about ID)",
+        "not reviewed: https://utahpolicy.com/?p=74700 (a news story on her office's signature-gathering audit presentation; not about identity or citizenship proof)",
+        "not reviewed: a separate campaign site (none found; her 2024 campaign site was not located)"
+      ],
+      "found": 0,
+      "at": "2026-11-24T16:18:52.454Z",
+      "by": "source-collector"
     }
   ]
 }

@@ -3,6 +3,7 @@ import { classify, nameKey, verdictOf, parseFiling, namesToBuckets, normName, co
 import { mkdtempSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
+import { fileURLToPath } from 'node:url';
 
 describe('classify', () => {
   it('reads FEC committee codes into the ruled buckets', () => {
@@ -147,7 +148,7 @@ describe('reviewed committees', () => {
     expect(committeeKindAt(m, 'C9', 2024, reviewed)).toBe('other_pac');
   });
   it('the shipped list loads and holds the conduit and the nonprofits', () => {
-    const r = loadReviewed(new URL('./reviewed-committees.json', import.meta.url).pathname);
+    const r = loadReviewed(fileURLToPath(new URL('./reviewed-committees.json', import.meta.url)));
     expect(r.get('C00468314')).toBe('other_pac'); // Democracy Engine, earmark conduit
     expect(r.get('C00545202')).toBe('other_pac'); // Center for Freethought Equality
   });
