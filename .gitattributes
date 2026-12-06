@@ -14,8 +14,13 @@
 # Nothing in this repo wants CRLF: there are no .bat or .cmd files, and PowerShell reads LF.
 # The explicit lines below are now redundant. They are kept as documentation of intent.
 #
-# ⚠ AFTER PULLING THIS, REFRESH YOUR WORKING TREE or your checkout keeps its CRLF:
+# ⚠ AFTER PULLING THIS, REFRESH YOUR WORKING TREE or your checkout keeps its CRLF.
+# 🔴🔴 `reset --hard` DESTROYS UNCOMMITTED WORK. Commit or stash FIRST — this is run by people
+# on Windows with live branches, which is exactly who has work in progress.
+#     git status                       # expect nothing you still want
+#     git stash -u                     # or commit
 #     git rm --cached -r . && git reset --hard
+#     git stash pop                    # if you stashed
 * text=auto eol=lf
 *.sql text eol=lf
 *.ts text eol=lf
