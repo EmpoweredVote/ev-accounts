@@ -152,6 +152,12 @@ export const MTFCC_DISTRICT_TYPE_GUARD = `(
     -- same-geo_id LOCAL_EXEC seat and surface the wrong official.
     OR (gp.mtfcc = 'G4020' AND lower(d.state) = 'pr' AND d.district_type = 'LOCAL_EXEC')
     OR (gp.mtfcc = 'G4040' AND d.district_type IN ('LOCAL','LOCAL_EXEC'))
+    -- MS ONLY: Mississippi's county subdivisions ARE the county's supervisor districts (Miss. Const.
+    -- art. 6 s 170; CC_0322), so the seats elected on one are COUNTY (CA_0548, Hinds County). SCOPED TO
+    -- MS deliberately, same argument as DC and PR above: elsewhere a county subdivision is a town or
+    -- township. Keep in step with GEOFENCE_DISTRICT_JOIN in districtQueries.ts and with
+    -- connect.local_districts_at_point (CA_0547).
+    OR (gp.mtfcc = 'G4040' AND lower(d.state) = 'ms' AND d.district_type = 'COUNTY')
     OR (gp.mtfcc IN ('G4110','G4120') AND d.district_type IN ('LOCAL','LOCAL_EXEC'))
     OR (gp.mtfcc IN ('G5400','G5410','G5420') AND d.district_type = 'SCHOOL')
     OR (gp.mtfcc = 'X0001' AND d.district_type IN ('LOCAL','COUNTY'))
