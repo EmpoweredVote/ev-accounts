@@ -146,3 +146,100 @@ describe('ConfirmationsSchema', () => {
     expect(ConfirmationsSchema.safeParse({ confirmations: [{ item_id: 'a', store_path: 's', date: '2026-01-01', members: [] }] }).success).toBe(false);
   });
 });
+
+describe('confirmedVotes, attendance-closure rows (Yes names not printed; ruling Q1, 2026-12-06)', () => {
+  // Minutes that print who attended, the tally, and only the minority's names.
+  const ATT = 'Ann Alpha District 1 Bob Beta District 2 Cy Gamma (absent) District 3 Di Delta District 4';
+  const closureItem = (): InventoryItem => {
+    const it = item();
+    it.members = [
+      { name: 'Ann Alpha', vote: 'yes', derived: true },
+      { name: 'Bob Beta', vote: 'no' },
+      { name: 'Cy Gamma', vote: 'absent' },
+      { name: 'Di Delta', vote: 'yes', derived: true },
+    ];
+    return it;
+  };
+  type Row = Confirmations['confirmations'][number];
+  const row = (id: string, over: Partial<Row> = {}): Confirmations => ({
+    confirmations: [{
+      item_id: id, minutes_url: 'https://example.gov/m', store_path: 'store/m.txt', date: '2026-06-10',
+      quote: 'The motion received a roll call vote of Ayes: 2, Nays: 1 (Beta), Abstain: 0.',
+      basis: 'attendance-closure',
+      attendance: { quote: ATT, present: ['Ann Alpha', 'Bob Beta', 'Di Delta'], absent: ['Cy Gamma'] },
+      tally: { yes: 2, no: 1, abstain: 0 },
+      members: [
+        { name: 'Ann Alpha', vote: 'yes' }, { name: 'Bob Beta', vote: 'no' },
+        { name: 'Cy Gamma', vote: 'absent' }, { name: 'Di Delta', vote: 'yes' },
+      ],
+      ...over,
+    }],
+  });
+
+  it('confirms when present minus the named minority equals the printed Ayes', () => {
+    const it = closureItem();
+    expect(confirmedVotes(it, row(it.id))).toEqual({ confirmed: true, mismatch: [] });
+  });
+  it('refuses when the Ayes do not close (a present member unaccounted for by the tally)', () => {
+    const it = closureItem();
+    const r = confirmedVotes(it, row(it.id, { tally: { yes: 1, no: 1, abstain: 0 } }));
+    expect(r.confirmed).toBe(false);
+    expect(r.mismatch.join(' ')).toMatch(/2 yes but the minutes print Ayes: 1/);
+  });
+  it('refuses a No the tally line does not name', () => {
+    const it = closureItem();
+    const r = confirmedVotes(it, row(it.id, { quote: 'The motion received a roll call vote of Ayes: 2, Nays: 1, Abstain: 0.' }));
+    expect(r.confirmed).toBe(false);
+    expect(r.mismatch.join(' ')).toMatch(/Bob Beta is no but the tally line does not name them/);
+  });
+  it('refuses a Yes for a member the attendance list does not show present', () => {
+    const it = closureItem();
+    const r = confirmedVotes(it, row(it.id, { attendance: { quote: ATT, present: ['Ann Alpha', 'Bob Beta'], absent: ['Cy Gamma', 'Di Delta'] } }));
+    expect(r.confirmed).toBe(false);
+    expect(r.mismatch.join(' ')).toMatch(/Di Delta is yes but the attendance list does not show them present/);
+  });
+  it('refuses an attendance name the attendance quote does not hold', () => {
+    const it = closureItem();
+    const r = confirmedVotes(it, row(it.id, { attendance: { quote: 'Ann Alpha Bob Beta Cy Gamma (absent)', present: ['Ann Alpha', 'Bob Beta', 'Di Delta'], absent: ['Cy Gamma'] } }));
+    expect(r.confirmed).toBe(false);
+    expect(r.mismatch.join(' ')).toMatch(/attendance quote does not hold Di Delta/);
+  });
+  it('refuses an attendance member left out of the row', () => {
+    const it = closureItem();
+    const c = row(it.id);
+    c.confirmations[0].members = c.confirmations[0].members.filter((m) => m.name !== 'Cy Gamma');
+    const r = confirmedVotes(it, c);
+    expect(r.confirmed).toBe(false);
+    expect(r.mismatch.join(' ')).toMatch(/Cy Gamma is on the attendance list but has no vote in the row/);
+  });
+  it('a member out of the room is absent only when another official record names it', () => {
+    const it = closureItem();
+    it.members = [
+      { name: 'Ann Alpha', vote: 'yes', derived: true },
+      { name: 'Bob Beta', vote: 'no' },
+      { name: 'Cy Gamma', vote: 'absent' },
+      { name: 'Di Delta', vote: 'absent' },
+    ];
+    const members = [
+      { name: 'Ann Alpha', vote: 'yes' as const }, { name: 'Bob Beta', vote: 'no' as const },
+      { name: 'Cy Gamma', vote: 'absent' as const }, { name: 'Di Delta', vote: 'absent' as const },
+    ];
+    const tally = { yes: 1, no: 1, abstain: 0 };
+    const without = confirmedVotes(it, row(it.id, { members, tally }));
+    expect(without.confirmed).toBe(false);
+    expect(without.mismatch.join(' ')).toMatch(/Di Delta is absent but the attendance list shows them present/);
+    const withRecord = confirmedVotes(it, row(it.id, { members, tally, left_room: [{ name: 'Di Delta', store_path: 'store/ord.txt', quote: 'Passed (Delta out of the room)' }] }));
+    expect(withRecord).toEqual({ confirmed: true, mismatch: [] });
+  });
+  it('a closure row with no tally or no attendance is refused', () => {
+    const it = closureItem();
+    const c = row(it.id);
+    delete c.confirmations[0].tally;
+    expect(confirmedVotes(it, c).mismatch.join(' ')).toMatch(/needs the printed tally and the attendance list/);
+  });
+  it('the closure still has to agree with the inventory', () => {
+    const it = closureItem();
+    it.members[0].vote = 'no';
+    expect(confirmedVotes(it, row(it.id)).confirmed).toBe(false);
+  });
+});

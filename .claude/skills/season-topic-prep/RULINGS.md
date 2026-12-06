@@ -770,6 +770,26 @@ LR1–LR6 were each asked and answered singly; LR7–LR9 were proposed in one me
   checker had said `none`. Recorded in the tagging codebook 1.7 (case 6.27).
 - **Scope:** city councils; the Stage L inventory.
 
+### LR17 — minutes that print only the tally can confirm a worked-out vote by closure
+- **Ruling:** where the official minutes print who attended, the tally and the minority's names but not the Yes
+  names, a worked-out Yes vote is confirmed when the members the minutes show present, minus those the tally line
+  names as No or abstaining, equal the printed Ayes exactly. A member shown present but missing from the vote counts
+  as absent only when an official record names them out of the room (the tally line, or the signed instrument's
+  "out of the room"). The confirmation row says so (`basis: "attendance-closure"`, with the attendance lines and the
+  tally), and `local:trust --check` refuses it unless the closure is exact.
+- **Date and source:** 2026-12-06, Chris Andrews, housing Stage 0 census Q1
+  (`.planning/research/s3-prep-housing/stage0/census.md`). Bloomington's minutes print votes this way, so none of
+  its worked-out votes could be confirmed before.
+- **Scope:** every local body; the census, the test set, patterns and seats.
+
+### LR18 — adopting a HUD Consolidated Plan or Annual Action Plan is a higher-law duty
+- **Ruling:** a council vote adopting the city's HUD Consolidated Plan or Annual Action Plan carries out a federal
+  condition for the city's entitlement grants and works like a whole budget, so it is gated `higher-law-duty`
+  (list it in `duties.json`). A separate vote on one use of those funds is judged on its own.
+- **Date and source:** 2026-12-06, Chris Andrews, housing Stage 0 census Q2 (Charlotte FY2027 Annual Action Plan;
+  `.planning/research/s3-prep-housing/stage0/census.md`).
+- **Scope:** every local body and every topic.
+
 ## Topic-scoped readings
 
 These change how a general rule reads for **one topic only**. They are not general. Do not apply them to another

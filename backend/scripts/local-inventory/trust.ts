@@ -631,6 +631,14 @@ function confirmationProblems(read: (rel: string) => Buffer | null, readStore: S
     for (const c of conf.confirmations) {
       const it = items.get(c.item_id);
       for (const p of storeProblems(readStore, c.store_path, { quote: c.quote, title: it?.title ?? '', names: c.members.map((m) => m.name) })) out.push(`confirmations.json ${c.item_id}: store_path ${c.store_path}: ${p}`);
+      // An attendance-closure row (ruling Q1, 2026-12-06) rests on two more texts: the attendance lines in the same
+      // minutes, and each official record that names a member out of the room.
+      if (c.attendance) {
+        for (const p of storeProblems(readStore, c.store_path, { quote: c.attendance.quote, title: it?.title ?? '', names: [...c.attendance.present, ...c.attendance.absent] })) out.push(`confirmations.json ${c.item_id}: attendance quote, store_path ${c.store_path}: ${p}`);
+      }
+      for (const l of c.left_room ?? []) {
+        for (const p of storeProblems(readStore, l.store_path, { quote: l.quote, title: it?.title ?? '', names: [l.name] })) out.push(`confirmations.json ${c.item_id}: left_room ${l.name}, store_path ${l.store_path}: ${p}`);
+      }
       if (!it) out.push(`confirmation mismatch: ${c.item_id} is in confirmations.json but not in the inventory`);
       else for (const m of confirmedVotes(it, conf, roster).mismatch) out.push(`confirmation mismatch: ${m}`);
     }
