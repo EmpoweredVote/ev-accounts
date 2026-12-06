@@ -2337,9 +2337,9 @@ export async function getRepresentativesByJurisdiction(
 //
 // Returns the politicians for the districts the connect.resolve_user_local_officials RPC finds at
 // the user's stored point (it decrypts the coordinates and runs a live PostGIS ST_Covers lookup):
-// city and ward seats (LOCAL, LOCAL_EXEC) and, since CA_0530, county and judicial districts drawn
-// on X layers (supervisors, county council districts, appellate districts) that address search
-// already showed. The RPC decides which (geo_id, district_type) pairs apply; this function asks for
+// city and ward seats (LOCAL, LOCAL_EXEC) and, since CA_0530 and CA_0532, every district drawn on
+// an X layer that address search shows: county and judicial districts (supervisors, county council
+// districts, appellate districts), school trustee areas and state boards. The RPC decides which (geo_id, district_type) pairs apply; this function asks for
 // exactly those pairs and adds no type filter of its own -- one used to drop every COUNTY and
 // JUDICIAL row.
 //
