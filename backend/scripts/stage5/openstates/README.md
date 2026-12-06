@@ -63,6 +63,12 @@ for the state. The votes then sit under the member's own Open States person, whi
 Measured 2026-12-05 over 14 pilot states: 107 such records, about 4,500 of 7.3 million member votes (most: Ohio 1.3%,
 South Dakota 1.2%).
 
+A voter printed with a title ("Representative Bert Anderson", North Dakota) or a middle initial the dump's name lacks
+("Paul J. Thomas" for "Paul Thomas") is read without it by `convert.py`, against the session's roster of that chamber,
+and only when one member fits (task ID-8, 2026-12-06). `link_check.py` also makes a lead of a name-only label that fits
+one member by family name and the start of the given name ("Jensen (Kevin)", Hawaii's bare "NAKAMURA"), and of a line
+the old `idmap.tsv` held that the map does not take over; a lead stays in the file until its record is linked.
+
 ## A session whose roll calls the dump does not hold
 
 A dump can hold a session's bills and none of its roll calls. Utah's 2025 General Session is one: 959 bills and 0

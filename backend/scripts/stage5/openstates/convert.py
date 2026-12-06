@@ -739,6 +739,9 @@ OVR = {k: v for k, v in (json.load(open(OVR_PATH)) if os.path.exists(OVR_PATH) e
 
 BRIDGED = {}
 SPEAKER = re.compile(r"^\s*(?:mr\.?|madame?|madam)\s+speaker\s+", re.I)   # TN: "Mr. Speaker McNally"
+# ND 2026-12-06: nine roll calls of the dump print the voter with a title ("Representative Bert Anderson", 261 votes) and
+# no person id; read without it, the name is one roster member's. Only a title followed by a name is taken off.
+VOTER_TITLE = re.compile(r"^\s*(?:representative|senator|assemblyman|assemblywoman|assemblymember|delegate|rep\.|sen\.)\s+(?=\S)", re.I)
 
 
 def seated_in(pid, sid, ch):
@@ -861,7 +864,7 @@ def resolve_kind(sid, ch, name):
 def roster_kind(sid, ch, name):
     """The last two rules of resolve_kind alone: family name + initial among the session's roster, then the whole name.
     Also called by --labels-only on its own, to say whether the roster agrees with a bridged or Open States link."""
-    name = SPEAKER.sub("", name or "")
+    name = VOTER_TITLE.sub("", SPEAKER.sub("", name or ""))
     m = re.match(r"\s*([A-Za-z])\.\s*(\S.*?)\s*$", name)          # "C. Wilson"
     # MA Senate: "Barrett, Michael J.", "Creem, Cynthia Stone" (surname, then a given name written out). Read before the
     # TN form below, which would take "Barrett, Michael" for the surname of "J." and match no one. With no middle name
@@ -893,8 +896,12 @@ def roster_kind(sid, ch, name):
             return cand[0], "roster"
         if len(cand) > 1:
             break
-    # full-name form ("Jane Doe")
+    # full-name form ("Jane Doe"); a middle initial either side is left out (ND: "Paul J. Thomas" for Open States'
+    # "Paul Thomas"), and the name must still be one roster member's alone
+    no_initials = lambda n: norm(" ".join(w for w in (n or "").split() if not re.fullmatch(r"[A-Za-z]\.?", w)))
     cand = [p for p in roster.get((sid, ch), []) if p in persons and norm(persons[p]["name"]) == norm(name)]
+    if not cand:
+        cand = [p for p in roster.get((sid, ch), []) if p in persons and no_initials(persons[p]["name"]) == no_initials(name)]
     return (cand[0], "full_name") if len(cand) == 1 else (None, None)
 
 
