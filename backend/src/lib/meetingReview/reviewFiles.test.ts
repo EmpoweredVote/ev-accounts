@@ -36,6 +36,11 @@ describe('readReviewJson', () => {
     expect(await readReviewJson(ID, 'quality.json')).toEqual({ a: 1 });
   });
 
+  it('parses embeddings.json containing bare NaN/Infinity as null', async () => {
+    mockDownload.mockResolvedValueOnce({ data: new Blob(['{"A": [NaN, 0.5], "B": [-Infinity, Infinity, -1.5]}']), error: null });
+    expect(await readReviewJson(ID, 'embeddings.json')).toEqual({ A: [null, 0.5], B: [null, null, -1.5] });
+  });
+
   it('throws on other storage errors', async () => {
     mockDownload.mockResolvedValueOnce({ data: null, error: { message: 'boom', statusCode: '500' } });
     await expect(readReviewJson(ID, 'quality.json')).rejects.toThrow('boom');

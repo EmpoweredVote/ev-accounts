@@ -31,7 +31,10 @@ export async function readReviewJson<T>(meetingId: string, name: ReviewFileName)
     throw new Error(`reviewFiles: read ${name} failed: ${error.message}`);
   }
   if (!data) return null;
-  return JSON.parse(await data.text()) as T;
+  const text = await data.text();
+  // Python's json.dump writes bare NaN/Infinity into embeddings.json (labels and numbers only);
+  // standard JSON.parse rejects them, so turn them into null first.
+  return JSON.parse(name === 'embeddings.json' ? text.replace(/-?\b(?:NaN|Infinity)\b/g, 'null') : text) as T;
 }
 
 export async function writeReviewJson(meetingId: string, name: ReviewFileName, data: unknown): Promise<void> {

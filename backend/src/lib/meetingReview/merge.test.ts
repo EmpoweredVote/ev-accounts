@@ -16,6 +16,9 @@ describe('voiceSimilarity', () => {
   it('similarity null on NaN vector', () => {
     expect(voiceSimilarity({ a: [NaN, 1], b: [1, 1] }, 'a', 'b')).toBeNull();
   });
+  it('similarity null on null element (NaN stored as null)', () => {
+    expect(voiceSimilarity({ a: [null, 1], b: [1, 1] }, 'a', 'b')).toBeNull();
+  });
   it('similarity null on zero vector', () => {
     expect(voiceSimilarity({ a: [0, 0], b: [1, 1] }, 'a', 'b')).toBeNull();
   });
@@ -50,6 +53,10 @@ describe('combineEmbeddings', () => {
     const out = combineEmbeddings({ s: [0, 1] }, { s: 5 }, 's', 't');
     expect(out.t).toEqual([0, 1]);
     expect(out.s).toBeUndefined();
+  });
+  it('length mismatch or null element keeps the target unchanged', () => {
+    expect(combineEmbeddings({ t: [1, 0], s: [0, 1, 1] }, { t: 1, s: 1 }, 's', 't')).toEqual({ t: [1, 0] });
+    expect(combineEmbeddings({ t: [1, 0], s: [null, 1] }, { t: 1, s: 1 }, 's', 't')).toEqual({ t: [1, 0] });
   });
   it('drops source when only target exists, and does not mutate input', () => {
     const input = { t: [1, 0] };
@@ -98,6 +105,7 @@ describe('applyMerge', () => {
     const emb = mockWrite.mock.calls.find((c) => c[1] === 'embeddings.json')![2];
     expect(emb.T[0]).toBeCloseTo(0.75);
     expect(emb.S).toBeUndefined();
+    expect(mockWrite.mock.calls.map((c) => c[1])).toEqual(['diarization.json', 'embeddings.json']);
     expect(mockWrite.mock.calls.find((c) => c[1] === 'diarization.json')![2]).toEqual([
       { speaker_label: 'T' }, { speaker_label: 'T' },
     ]);

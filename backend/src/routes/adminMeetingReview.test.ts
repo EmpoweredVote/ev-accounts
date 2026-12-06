@@ -362,6 +362,14 @@ describe('merge', () => {
     expect(res.body).toEqual({ similarity: null, verdict: 'unknown', blocked: false });
   });
 
+  it('merge-check on an embeddings file with null (former NaN) vectors is unknown, 200', async () => {
+    mockReadJson.mockImplementation(async (_id: string, name: string) =>
+      name === 'embeddings.json' ? { A: [null, 0.5], B: [1, 1] } : null);
+    const res = await request(app).get(`${base}/merge-check?source=A&target=B`);
+    expect(res.status).toBe(200);
+    expect(res.body).toEqual({ similarity: null, verdict: 'unknown', blocked: false });
+  });
+
   it('merge-check rejects missing params, same label and unknown labels', async () => {
     expect((await request(app).get(`${base}/merge-check?source=A`)).status).toBe(422);
     expect((await request(app).get(`${base}/merge-check?source=A&target=A`)).status).toBe(422);

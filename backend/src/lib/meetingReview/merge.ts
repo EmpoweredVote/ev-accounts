@@ -13,18 +13,21 @@ export const MERGE_SIM_MISMATCH = 0.42; // at or below: different people
 export const MERGE_SIM_CONFIDENT = 0.6; // at or above: same person
 
 export type MergeVerdict = 'unknown' | 'mismatch' | 'uncertain' | 'match';
-type Embeddings = Record<string, number[]>;
+type Embeddings = Record<string, Array<number | null>>;
+
+/** True when every element is a finite number (null, NaN and Infinity make a vector unmeasurable). */
+const isFiniteVector = (v: unknown): v is number[] =>
+  Array.isArray(v) && v.every((x) => typeof x === 'number' && Number.isFinite(x));
 
 /** Cosine similarity of two labels' voice vectors; null when unmeasurable (missing, NaN, zero-norm, shape mismatch). */
 export function voiceSimilarity(emb: Embeddings, a: string, b: string): number | null {
   const va = emb?.[a];
   const vb = emb?.[b];
-  if (!Array.isArray(va) || !Array.isArray(vb) || va.length !== vb.length) return null;
+  if (!isFiniteVector(va) || !isFiniteVector(vb) || va.length !== vb.length) return null;
   let dot = 0, na = 0, nb = 0;
   for (let i = 0; i < va.length; i++) {
-    const x = Number(va[i]);
-    const y = Number(vb[i]);
-    if (Number.isNaN(x) || Number.isNaN(y)) return null;
+    const x = va[i];
+    const y = vb[i];
     dot += x * y;
     na += x * x;
     nb += y * y;
@@ -47,6 +50,11 @@ export function combineEmbeddings(emb: Embeddings, speech: Record<string, number
   const src = emb[source];
   const tgt = emb[target];
   if (src && tgt) {
+    // Unmeasurable pair (length mismatch or non-finite element): keep the target unchanged, never write NaN.
+    if (!isFiniteVector(src) || !isFiniteVector(tgt) || src.length !== tgt.length) {
+      delete out[source];
+      return out;
+    }
     const wSrc = speech[source] ?? 0;
     const wTgt = speech[target] ?? 0;
     const total = wSrc + wTgt;
@@ -100,6 +108,7 @@ export async function applyMerge(
     [tgt.id, meetingId, src.id]
   );
 
+  // (meetings.speakers has no needs_review column, so merge_speakers' needs_review reset is omitted.)
   // The target adopts the source's name when it has none (as merge_speakers does).
   let name = tgt.display_name;
   if (!name && src.display_name) {
@@ -127,7 +136,7 @@ export async function applyMerge(
     readReviewJson<Embeddings>(meetingId, 'embeddings.json'),
     readReviewJson<Array<{ speaker_label?: string }>>(meetingId, 'diarization.json'),
   ]);
-  if (emb) await writeReviewJson(meetingId, 'embeddings.json', combineEmbeddings(emb, speech, source, target));
+  // diarization.json first: its relabel is safely re-runnable, embeddings.json is not.
   if (diar) {
     await writeReviewJson(
       meetingId,
@@ -135,5 +144,6 @@ export async function applyMerge(
       diar.map((s) => (s.speaker_label === source ? { ...s, speaker_label: target } : s))
     );
   }
+  if (emb) await writeReviewJson(meetingId, 'embeddings.json', combineEmbeddings(emb, speech, source, target));
   return { movedSegments: moved.rowCount ?? 0 };
 }
