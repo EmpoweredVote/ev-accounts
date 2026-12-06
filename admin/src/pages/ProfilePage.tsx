@@ -401,7 +401,7 @@ function CivicSpacesTile({
               </button>
             </div>
             {locationSuccess && <p className="text-[11px] text-green-400">Updated!</p>}
-            {locationError && <p className="text-[11px] text-ev-red">{locationError}</p>}
+            {locationError && <p className="text-[11px] text-red-700 dark:text-ev-red">{locationError}</p>}
           </form>
         )}
       </div>
@@ -1021,7 +1021,7 @@ export default function ProfilePage() {
                       </button>
                     </div>
                     {locationSuccess && <p className="text-xs text-green-400 mt-1.5">Updated!</p>}
-                    {locationError && <p className="text-xs text-ev-red mt-1.5">{locationError}</p>}
+                    {locationError && <p className="text-xs text-red-700 dark:text-ev-red mt-1.5">{locationError}</p>}
                   </form>
                 </div>
               )}

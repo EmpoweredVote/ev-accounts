@@ -530,7 +530,7 @@ function EvidenceCard({
         ))}
       </div>
 
-      {error && <p className="mt-2 text-xs text-ev-red">{error}</p>}
+      {error && <p className="mt-2 text-xs text-red-700 dark:text-ev-red">{error}</p>}
 
       {mode === 'idle' && (
         <div className="mt-3 flex gap-2">
