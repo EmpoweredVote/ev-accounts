@@ -30,14 +30,14 @@ describe('runMemberIdsJob', () => {
   it('logs one ok row with the sync numbers and the health counts', async () => {
     sync.mockResolvedValue(syncResult());
     const { pool, inserts } = fakePool((sql) =>
-      sql.includes('information_schema') ? { rows: [{}] } : sql.includes("match_method = 'name'") ? { rows: [{ id_type: 'legiscan', n: 247 }] } : { rows: [] });
+      sql.includes("match_method = 'name'") ? { rows: [{ id_type: 'legiscan', n: 247 }] } : { rows: [] });
     await runMemberIdsJob(pool as never);
     expect(inserts).toHaveLength(1);
     expect(inserts[0].ok).toBe(true);
     expect(inserts[0].metrics).toMatchObject({ new_rows: 2, confirmed: 1, conflicts: 1, blind: [], health_error: null });
     expect((inserts[0].metrics.health as { counts: Record<string, number> }).counts).toEqual({
       ids_on_two_people: 0, people_two_ids_one_type: 0, state_legislators_no_openstates: 0, congress_no_bioguide: 0,
-      'name_rows:legiscan': 247, bioguide_column_differs: 0,
+      'name_rows:legiscan': 247,
     });
   });
 
@@ -60,10 +60,13 @@ describe('runMemberIdsJob', () => {
 });
 
 describe('measureMemberIdHealth', () => {
-  it('leaves out the bioguide column check once the column is gone (task ID-2b)', async () => {
-    const { pool } = fakePool();
+  it('has no bioguide column check: the column is gone (CA_0550)', async () => {
+    const seen: string[] = [];
+    const { pool } = fakePool((sql) => { seen.push(sql); return sql.includes('information_schema') ? { rows: [{}] } : { rows: [] }; });
     const h = await measureMemberIdHealth(pool as never);
     expect(h.counts).not.toHaveProperty('bioguide_column_differs');
+    expect(seen.length).toBeGreaterThan(0);
+    expect(seen.filter((q) => q.includes('bioguide_id'))).toEqual([]);
   });
 
   it('refuses a table name that is not a plain identifier', async () => {

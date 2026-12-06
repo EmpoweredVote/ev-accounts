@@ -19,8 +19,7 @@
  *   congress_no_bioguide           sitting members of Congress (not the 'Candidate for …' placeholder seats, not DC's
  *                                  shadow senators) with no bioguide id of any match method.
  *   name_rows:<id_type>            rows made by name, per id type. Nothing treats them as links (memberIds.ts).
- *   bioguide_column_differs        politicians whose politicians.bioguide_id disagrees with the map, in either
- *                                  direction. Left out once the column is dropped (task ID-2b).
+ *   (bioguide_column_differs, which compared politicians.bioguide_id with the map, went with the column: CA_0550.)
  *
  * Every query reads the id map (~10k rows), politicians (~91k) and the current-holder views; none touches a table on
  * the never-aggregate list.
@@ -49,7 +48,7 @@ export interface MemberIdHealth {
 export interface MemberIdHealthTables {
   /** Default essentials.legislative_politician_id_map. The control passes a temp copy it can tamper. */
   map?: string;
-  /** Default essentials.politicians. Needs id, full_name, bioguide_id. */
+  /** Default essentials.politicians. Needs id, full_name. */
   politicians?: string;
 }
 
@@ -109,28 +108,6 @@ export async function measureMemberIdHealth(db: Db, tables: MemberIdHealthTables
     `SELECT id_type, count(*)::int AS n FROM ${map} WHERE match_method = 'name' GROUP BY id_type ORDER BY id_type`);
   for (const r of byName) counts[`name_rows:${r.id_type}`] = r.n;
 
-  const [schema, table] = pol.includes('.') ? pol.split('.') : [null, pol];
-  const { rows: col } = await db.query(
-    `SELECT 1 FROM information_schema.columns
-      WHERE column_name = 'bioguide_id' AND table_name = $2 AND ($1::text IS NULL OR table_schema = $1)`,
-    [schema, table]);
-  if (col.length) {
-    // Joins, not a correlated lookup per politician: one pass over each table.
-    await listed('bioguide_column_differs', `
-      WITH mb AS (
-        SELECT politician_id, array_agg(id_value ORDER BY id_value) AS vals
-          FROM ${map} WHERE id_type = 'bioguide' GROUP BY politician_id
-      ), side AS (
-        SELECT p.id, p.full_name, nullif(btrim(p.bioguide_id), '') AS col, mb.vals
-          FROM ${pol} p LEFT JOIN mb ON mb.politician_id = p.id
-         WHERE nullif(btrim(p.bioguide_id), '') IS NOT NULL OR mb.politician_id IS NOT NULL
-      )
-      SELECT coalesce(full_name, id::text) || ' (column ' || coalesce(col, 'empty') ||
-             ', map ' || coalesce(array_to_string(vals, ', '), 'none') || ')' AS label
-        FROM side
-       WHERE vals IS NULL OR col IS NULL OR vals <> ARRAY[col]
-       ORDER BY 1`);
-  }
   return { counts, examples };
 }
 
