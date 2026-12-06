@@ -36,20 +36,20 @@ describe('gateForVote', () => {
   });
 });
 
-describe('gateForVote cityCouncil option (LR1)', () => {
+describe('gateForVote localBody option (LR1)', () => {
   const twelve = (o: Partial<Vote>) => v({ yes: 12, no: 0, body_size: 12, ...o });
-  it('default behaviour for a non-city body of 12 is unchanged: 12-0 is near-unanimous', () => {
+  it('default behaviour for a non-local body of 12 is unchanged: 12-0 is near-unanimous', () => {
     expect(gateForVote(twelve({}), base)).toBe('near-unanimous');
-    expect(gateForVote(twelve({}), { ...base, cityCouncil: false })).toBe('near-unanimous');
+    expect(gateForVote(twelve({}), { ...base, localBody: false })).toBe('near-unanimous');
   });
-  it('a 12-member city council, 12-0, own action item: not gated', () => {
-    expect(gateForVote(twelve({}), { ...base, cityCouncil: true })).toBeNull();
+  it('a 12-member local body (city council, county board, school board), 12-0, own action item: not gated', () => {
+    expect(gateForVote(twelve({}), { ...base, localBody: true })).toBeNull();
   });
-  it('a 12-member city council on consent is gated as consent', () => {
-    expect(gateForVote(twelve({ kind: 'consent' }), { ...base, cityCouncil: true })).toBe('consent');
+  it('a 12-member local body on consent is gated as consent', () => {
+    expect(gateForVote(twelve({ kind: 'consent' }), { ...base, localBody: true })).toBe('consent');
   });
-  it('a 12-member city council carrying out a higher-law duty is gated', () => {
-    expect(gateForVote(twelve({}), { ...base, higherLawDuty: true, cityCouncil: true })).toBe('higher-law-duty');
+  it('a 12-member local body carrying out a higher-law duty is gated', () => {
+    expect(gateForVote(twelve({}), { ...base, higherLawDuty: true, localBody: true })).toBe('higher-law-duty');
   });
 });
 

@@ -628,8 +628,9 @@ cast). `--duties` is the file described under "The shared files".
 | 4 | Unchanged. |
 | 5 | Pre-fill local officials from the trusted inventories. A sponsor's statement-resolution seat (LR5) and any own-words seat keep the hold until the topic's blind check passes. Every row to review, as now. |
 
-🔴 Until Chris Cantrell confirms LR1, no local seat that rests on a vote with under 10% No is written.
-`records.tsv` marks every such row `under_10pct_no = true`, so the hold can be applied downstream.
+LR1 was confirmed by Chris Cantrell on 2026-12-06 and covers every local body, so a unanimous vote on the body's
+own item can seat. `records.tsv` still marks each row with under 10% No (`under_10pct_no = true`), for reporting
+only; it no longer holds anything back.
 
 ## Monday step (end of Stage L for a city)
 
