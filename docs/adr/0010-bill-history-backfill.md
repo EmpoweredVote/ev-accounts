@@ -21,6 +21,11 @@ status: accepted
 > dataset already saved on disk holds clearly more than Open States for a closed session (Indiana 2017–2023: 2–15
 > times the roll calls), that session is loaded from the dataset folder, not from Open States. See § 3,
 > "Sessions loaded from LegiScan datasets on disk".
+>
+> **Amended 2026-12-05 (Chris Andrews, task 5.b): a legislature's own roll calls fill a session, behind a two-source
+> gate.** `<st>-legislature` never holds a session or writes a bill; it fills only the roll calls the session's
+> holder lacks. Every load is gated by a second source, chosen in a ruled order, and any disagreement stops that
+> session until the legislature's own page settles it. See § 4, "Loading a legislature's roll calls".
 
 # Bill history from Open States: where it lives and how it meets LegiScan
 
@@ -179,12 +184,58 @@ reader never has to choose between two copies of one bill or one vote.
 | Value | Written on | Meaning |
 |---|---|---|
 | `openstates` | sessions, bills, votes | loaded from the Open States bulk dump |
-| `<st>-legislature` (`wa-legislature`, `ut-legislature`) | votes; sessions and bills only if Open States lacks them | read from the legislature's own site (Task 5.x), for roll calls Open States lacks |
+| `<st>-legislature` (`wa-legislature`, `ut-legislature`) | votes only | read from the legislature's own site (Task 5.x), for roll calls the session's holder lacks (Task 5.b) |
 
 - `<st>` is the lowercase two-letter state code, the same form as the state member id types in
   ADR 0009 (`mn-lrl`, `ga-member`).
-- A `<st>-legislature` roll call on a bill Open States holds attaches to the `openstates` bill. Its
-  `external_vote_id` is the legislature's own vote id or address, prefixed `<st>-legislature:`.
+- A `<st>-legislature` roll call attaches to the bill of the source that holds the session. Its
+  `external_vote_id` is the legislature's own vote address, prefixed `<st>-legislature:`.
+
+### Loading a legislature's roll calls (amended 2026-12-05, task 5.b)
+
+The reader (`fetch-legislature-rollcalls.ts`) writes a supplement per session; the loader is
+`scripts/bill-history/legislature-import.ts` (`src/lib/openstates/legislatureHistory.ts`).
+
+- **A legislature never holds a session.** Each session has one holder in `session-crosswalk.tsv` (`openstates` or
+  `legiscan`), loaded first by its own importer. Each supplement roll call is paired with the holder's roll calls
+  (bill, date, chamber, tally: `rollCallPairing.ts`, the overlap check's passes). A paired roll call is compared and
+  never written; the holder's row stays the stored row. A roll call the holder lacks is written as
+  `<st>-legislature` votes on the holder's bill: a **fill**. No session row, bill or cosponsor is ever written, and a
+  supplement bill the holder does not have exactly once is refused and listed. This keeps "one copy of each roll
+  call" (§ 3) while letting the official record add what the holder lacks.
+- **The gate (Chris, 2026-12-05): every load is checked against a second source, and any disagreement stops that
+  session's load** until the legislature's own page settles it. It stops on: a member voting differently on a paired
+  roll call; a member one side lists and the other lacks when both sides know that person; a pair found only by
+  "totals differ"; a fill within 3 days of an unpaired holder roll call of the same bill and chamber (a possible
+  second copy). A settled value is recorded in `backend/data/bill-history/legislature-settled.tsv` (roll call,
+  member, both values, the official value, the page, the date read). The official value being the supplement's lets
+  the session go on (a LegiScan value loaded from disk is then corrected in `legiscan-corrections.tsv`); its being the
+  holder's means our reader is wrong, and the session stays stopped until the reader is fixed. An unused settled row
+  stops the gate too.
+- **The second source, in this order (Chris, 2026-12-05):** (1) the state's own structured data, read by machine
+  (Utah's per-bill data file, South Dakota's `/api/`, California's PUBINFO, Mississippi's history XML); (2) the
+  state's own pages or PDFs, through our readers; (3) LegiScan only where neither exists, each disagreement settled
+  on the official page by hand. In practice: Utah's data file holds tallies only, so its member-level check is the
+  holder's LegiScan rows; Massachusetts publishes no member votes in structured form, so its member-level check is
+  the LegiScan dataset on disk. Both official documents of each roll call (the bill's vote list and the roll call's
+  own page) must already agree on the tally before the reader keeps it (Task 5.x).
+- **A roll call no second source holds at member level** loads when the two official documents agree on its tally,
+  and the run lists it (Chris, 2026-12-05).
+- **People never link by name.** `convert.py --labels-only` writes, beside each supplement, how each printed label
+  is linked to an Open States person, with the supplement's and `name_overrides.json`'s sha256 (a stale file is
+  refused). The loader accepts only: a hand-checked override; Open States' own link of the label in that session
+  (`dump_link`); the roster rule (family name and initial fit exactly one roster member). `dump_link` and roster
+  links also need a membership seating the person in that chamber during the session. No label is accepted when
+  another label of the session and chamber gives the same person. Then the Open States id goes through a trusted
+  `openstates` row of the id map (§ 5). Every other label is skipped and counted.
+- ⚠ **The gate is not the person check.** Both sides reach a politician by different ids, so a wrong link shows
+  whenever the two people ever voted differently on a paired roll call, but not between two members who voted
+  alike every time. The run reports, per label, whether a wrong link could have shown.
+- Re-runs upsert on the table's unique key, and the writer's `DO UPDATE` carries `WHERE source =
+  '<st>-legislature'`. `--apply` writes one session in one transaction and reads it back before COMMIT and after:
+  `<st>-legislature` rows and roll calls equal the plan, every other source's rows and the session's bills are
+  unchanged, and no `<st>-legislature` row of the session is outside the plan (such a row is refused, not deleted).
+  The holder importers' read-backs count their own rows and accept a legislature's fill beside them.
 - The values already in use stay as they are: `legiscan`, `house-clerk`, `voteview` and others. No
   CHECK constraint lists the values. Code that filters by source names the values it reads.
 
@@ -195,7 +246,10 @@ reader never has to choose between two copies of one bill or one vote.
   `match_method`** (`seat`, `id_crosswalk`, `manual`), read through `loadMemberIds()`
   (`backend/src/lib/memberIds.ts`). The weekly `member-ids` step fills the map. ADR 0009 is the rule.
 - **Never by name.** The surname matching inside `convert.py` is for the disk folders only. The
-  database importer does not use it.
+  database importers do not use it, with one bounded exception (task 5.b, § 4 "Loading a legislature's roll
+  calls"): a legislature's printed label may reach an Open States person through a hand-checked override, Open
+  States' own link, or the roster rule with a seating membership and no other label giving that person. From the
+  Open States id on, the trusted id map is the only link, as for every other row.
 - **A record follows the official** (Chris, 2026-12-05). A former legislator who now holds another
   elected office we track (a statewide office, Congress, a county or city seat) is held: give them a
   trusted `openstates` id and, for a LegiScan session, a trusted `legiscan` id, and load their rows. A

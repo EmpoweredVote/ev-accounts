@@ -40,6 +40,7 @@ import { loadCrosswalk } from '../../src/lib/openstates/crosswalk.js';
 import { jurisdictionFor } from '../../src/lib/legiscan/helpers.js';
 import { billKey as sharedBillKey } from '../../src/lib/legiscanSeatCheck.js';
 import type { BillPlan, VotePlan } from '../../src/lib/openstates/billHistory.js';
+import { coarse, groupRollCalls as group, pairRollCalls, type Chamber, type PairPass, type RollCall } from '../../src/lib/openstates/rollCallPairing.js';
 
 const argv = process.argv.slice(2);
 const arg = (n: string) => { const i = argv.indexOf(n); return i >= 0 ? argv[i + 1] : undefined; };
@@ -103,7 +104,6 @@ if (lsEmit) {
 // Shared key: drops spaces and punctuation and a number's leading zeros (LegiScan writes IN Senate bills "SB0465",
 // Open States "SB 465"; measured on IN 2025, where the old space-only key left 781 bills unpaired).
 const billKey = sharedBillKey;
-type Chamber = 'lower' | 'upper' | null;
 const lsDataset = arg('--legiscan-dataset');
 function lsChamber(externalVoteId: string, question: string): { chamber: Chamber; from: 'dataset' | 'question' | 'none' } {
   const id = externalVoteId.replace(/^legiscan-/, '');
@@ -120,16 +120,6 @@ function lsChamber(externalVoteId: string, question: string): { chamber: Chamber
   return { chamber: null, from: 'none' };
 }
 
-interface RollCall { id: string; bill: string; date: string | null; chamber: Chamber; yea: number; nay: number; question: string; votes: Map<string, string> }
-function group<T>(rows: T[], id: (r: T) => string, make: (r: T) => Omit<RollCall, 'votes'>, pid: (r: T) => string, pos: (r: T) => string) {
-  const out = new Map<string, RollCall>();
-  for (const r of rows) {
-    let rc = out.get(id(r));
-    if (!rc) { rc = { ...make(r), votes: new Map() }; out.set(id(r), rc); }
-    rc.votes.set(pid(r), pos(r));
-  }
-  return out;
-}
 const chamberFrom = { dataset: 0, question: 0, none: 0 };
 const lsRc = group(lsVotes, (r) => r.external_vote_id, (r) => {
   const c = lsChamber(r.external_vote_id, r.vote_question);
@@ -143,47 +133,14 @@ const osRc = group(osVotes, (r) => r.externalVoteId, (r) => ({
 
 const osNoChamber = [...osRc.values()].filter((r) => r.chamber === null).length;
 console.log(`Open States roll calls with no chamber: ${osNoChamber} of ${osRc.size}${noChamber ? ' (--no-chamber: pairing ignores the chamber)' : ''}`);
-const ch = (r: RollCall) => (noChamber ? '*' : r.chamber);
 
-// --- Pairing.
-const coarse = (p: string) => (p === 'yea' || p === 'nay' ? p : 'did_not_vote');
-const disagreements = (a: RollCall, b: RollCall) => {
-  let n = 0;
-  for (const [pid, p] of a.votes) { const q = b.votes.get(pid); if (q !== undefined && coarse(p) !== coarse(q)) n++; }
-  return n;
-};
-interface Pair { os: RollCall; ls: RollCall; pass: 'exact' | 'date_differs' | 'totals_differ'; collision: boolean }
-const pairs: Pair[] = [];
-const freeOs = new Set(osRc.keys());
-const freeLs = new Set(lsRc.keys());
-let collisionGroups = 0;
-function pairPass(pass: Pair['pass'], key: (r: RollCall) => string | null, near?: (o: RollCall, l: RollCall) => boolean) {
-  const byKey = new Map<string, { os: RollCall[]; ls: RollCall[] }>();
-  const add = (r: RollCall, side: 'os' | 'ls') => {
-    const k = key(r); if (k === null) return;
-    const g = byKey.get(k) ?? { os: [], ls: [] }; g[side].push(r); byKey.set(k, g);
-  };
-  for (const id of freeOs) add(osRc.get(id)!, 'os');
-  for (const id of freeLs) add(lsRc.get(id)!, 'ls');
-  for (const g of byKey.values()) {
-    if (!g.os.length || !g.ls.length) continue;
-    const collision = g.os.length > 1 || g.ls.length > 1;
-    if (collision && pass === 'exact') collisionGroups++;
-    // Every candidate pair, fewest disagreements first; ties by id so the result does not depend on file order.
-    const cands: Array<{ o: RollCall; l: RollCall; d: number }> = [];
-    for (const o of g.os) for (const l of g.ls) if (!near || near(o, l)) cands.push({ o, l, d: disagreements(o, l) });
-    cands.sort((a, b) => a.d - b.d || a.o.id.localeCompare(b.o.id) || a.l.id.localeCompare(b.l.id));
-    for (const c of cands) {
-      if (!freeOs.has(c.o.id) || !freeLs.has(c.l.id)) continue;
-      freeOs.delete(c.o.id); freeLs.delete(c.l.id);
-      pairs.push({ os: c.o, ls: c.l, pass, collision });
-    }
-  }
-}
-const days = (a: string | null, b: string | null) => (a && b ? Math.abs(Date.parse(a) - Date.parse(b)) / 86_400_000 : Infinity);
-pairPass('exact', (r) => (r.date && ch(r) ? `${r.bill}|${r.date}|${ch(r)}|${r.yea}|${r.nay}` : null));
-pairPass('date_differs', (r) => (ch(r) ? `${r.bill}|${ch(r)}|${r.yea}|${r.nay}` : null), (o, l) => days(o.date, l.date) <= 3);
-pairPass('totals_differ', (r) => (r.date && ch(r) ? `${r.bill}|${r.date}|${ch(r)}` : null));
+// --- Pairing (src/lib/openstates/rollCallPairing.ts; the legislature loader's gate pairs the same way).
+interface Pair { os: RollCall; ls: RollCall; pass: PairPass; collision: boolean }
+const pairing = pairRollCalls(osRc, lsRc, { ignoreChamber: noChamber });
+const pairs: Pair[] = pairing.pairs.map((p) => ({ os: p.a, ls: p.b, pass: p.pass, collision: p.collision }));
+const freeOs = pairing.freeA;
+const freeLs = pairing.freeB;
+const collisionGroups = pairing.collisionGroups;
 
 // --- Member votes on paired roll calls.
 interface Disagreement { politicianId: string; bill: string; date: string | null; chamber: Chamber; osVote: string; lsVote: string; osRollCall: string; lsRollCall: string; pass: Pair['pass'] }

@@ -288,6 +288,31 @@ the bills under `rollcalls_from_legislature`.
 - A new state is one entry in `INDEX` in that file (where a bill's vote list is, and how to read it) on top of the
   page reader below.
 
+## Loading a supplement into the database (task 5.b)
+
+The supplements feed the disk folders above and, separately, the database (ADR 0010 § 4, "Loading a legislature's
+roll calls"). The database never links a vote by a printed name, so first export how each label is linked:
+
+```bash
+python3 -I scripts/stage5/openstates/convert.py $W/extracts/<YYYY-MM>/ut --labels-only   # writes supplements/UT/<session>.labels.json; no folder, no registry
+npx tsx scripts/bill-history/legislature-import.ts --state UT --session 2025S1 --work $W [--holder-emit <dir>] [--apply]
+```
+
+- The session's holder (crosswalk `held_by`) must be loaded first by its own importer; `--holder-emit` reads an
+  importer's `--emit` folder instead, for a dry run before that load.
+- A roll call the holder has is compared, never written; one it lacks is written as `<st>-legislature` votes on the
+  holder's bill. Any difference stops the session until the official page settles it
+  (`backend/data/bill-history/legislature-settled.tsv`).
+- Accepted label links: `override` (`name_overrides.json`), `dump_link`, `roster` with a membership seating the
+  person in that chamber; never when two labels give one person. A `labels.json` written for other supplement or
+  override bytes is refused: re-run `--labels-only` after any override or fetch.
+- Controls (dry run only): `--control-swap "<url>::<Yea label>::<Nay label>"` trades two members' votes with the tally
+  unchanged, and must stop the gate; `--control-refuse-label "<chamber>|<label>"` must move that label's votes into
+  the skipped count.
+- First runs (2026-12-06): MA 190th, 10 of 12 roll calls paired with LegiScan `MA-1413`, 629 member votes compared,
+  0 differ, 2 fill (166 votes); UT 2025, all 1,957 floor roll calls paired with LegiScan 2137, 45,636 compared, 0
+  differ, nothing to fill; UT 2025S1, no holder roll calls, 36 fill.
+
 ## A new state needs two things
 
 1. **A reader for its roll-call page**: one entry in `FORMATS` in `src/lib/stateRollCallEvidence.ts` (the address
