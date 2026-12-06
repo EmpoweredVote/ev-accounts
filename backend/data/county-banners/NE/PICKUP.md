@@ -6,6 +6,82 @@ fresh shortlists and report how many still point at a photograph that exists.**
 Nothing downstream is worth starting until that number is known. This step writes nothing to
 production and needs no decisions from the operator.
 
+✅ **DONE 2026-12-05 — the number is 7 survive / 19 moved / 47 gone, and NO photograph has
+vanished. Read the next section before re-running anything.** The method below is kept because
+the next state will need it.
+
+---
+
+## ✅ THE MEASUREMENT IS DONE — 2026-12-05
+
+Fresh sweep: **93 counties, 93 swept, 91 with at least one candidate, 0 category errors, none
+unswept.** Rejections: `too_small` 470, `author_absent` 6, no licence failures.
+
+| Bucket | Count |
+| --- | --- |
+| 1 Survives (same position) | **7** |
+| 2 Moved (present, new position) | **19** |
+| 3 Gone (no longer a candidate) | **47** |
+
+73 of 73 accounted for.
+
+🟢🟢 **NO SAVED CROP IS INVALID. Not one of the 73 picks names a photograph that has vanished.**
+The Allen County failure this file warns about did NOT happen in Nebraska. Bucket 3 splits:
+
+- **45 — still in the swept corpus, merely outranked off the shortlist.** Every one of them now
+  offers exactly 5 candidates, the cap: the coordinate lane added material and pushed the
+  operator's pick below the line. The file, its licence and its author are all still in
+  `allCandidates`. 🔴 **This is a BETTER shortlist, not a loss** — and the old pick is still
+  there to re-select if the operator wants it back.
+- **2 — not returned by this sweep at all: Douglas (31055) and Lancaster (31109).** 🔴 **BOTH
+  FILES STILL EXIST ON COMMONS** — asked the API 2026-12-05: pageids 52912846 and 190289246,
+  3872x2592 and 4032x3024, neither `missing`. These are the two largest corpora swept (1,089 and
+  887 files), so this is a RECALL limit, not loss. ⚠ Do not record them as deleted.
+
+**The 45 (`*` = round2):** 31001 Adams · 31003 Antelope · 31013 Box Butte · 31015 Boyd · 31019
+Buffalo · 31021 Burt · 31025 Cass · 31027 Cedar · 31031 Cherry · 31033 Cheyenne · 31035 Clay ·
+31039 Cuming · 31041 Custer* · 31045 Dawes · 31047 Dawson · 31049 Deuel · 31053 Dodge · 31059
+Fillmore · 31067 Gage · 31069 Garden · 31079 Hall · 31083 Harlan* · 31089 Holt · 31093 Howard ·
+31095 Jefferson · 31097 Johnson · 31099 Kearney · 31101 Keith · 31105 Kimball · 31107 Knox ·
+31119 Madison · 31121 Merrick · 31127 Nemaha · 31135 Perkins · 31151 Saline · 31153 Sarpy ·
+31155 Saunders* · 31157 Scotts Bluff · 31159 Seward · 31165 Sioux · 31171 Thomas · 31173
+Thurston · 31177 Washington · 31181 Webster · 31185 York
+
+**Survives (7):** Boone · Butler · Franklin · Greeley* · Hitchcock · Keya Paha · Wheeler
+
+**Moved (19):** Banner #0→#1 · Brown #0→#1 · Dundy #0→#2 · Frontier* #1→#2 · Furnas #0→#4 ·
+Garfield #1→#0 · Lincoln #4→#1 · Morrill #3→#0 · Nance #0→#1 · Nuckolls #0→#1 · Phelps #0→#1 ·
+Platte #2→#1 · Polk #0→#2 · Red Willow #2→#4 · Richardson #0→#1 · Rock #1→#0 · Sherman #1→#0 ·
+Thayer #0→#1 · Valley #1→#2
+
+### 🔴🔴 THE TRAP THAT CAUGHT THIS SESSION: THE `File:` PREFIX
+
+**The sweep stores `File:X.jpg`; the decisions store bare `X.jpg`. A raw `===` comparison reports
+ALL 73 PICKS GONE** — a uniform, alarming, entirely manufactured finding. Normalise with
+`t.replace(/^File:/,'').replace(/_/g,' ').trim()` before comparing. Underscores were measured and
+contribute **nothing** (0 extra matches); normalising them anyway is harmless.
+
+⚠🔴 **A POSITIVE CONTROL PASSED ANYWAY**, because every fixture lacked the prefix on BOTH sides —
+uniform in the one property the detector depended on. It only caught the defect once two fixtures
+were added that VARY the prefix: a prefixed candidate that must MATCH a bare decision, and a
+genuinely absent title in a prefixed corpus that must STAY gone, so normalising cannot over-match.
+**Independent cross-check: survives + moved = 26 = the count of prefix-only matches.**
+
+### Also settled on 2026-12-05, so nobody re-derives it
+
+- 🟢 **The artifact IS readable from the Lincoln account now** that it is shared to the org, so
+  the decisions file's `_reaching_it_again` warning no longer bites. Read it with `db_list`.
+- ✅ **The transcription is faithful: 438 fields (6 × 73), ZERO differences**, and no row missing
+  in either direction. The decisions file's own note says its check covered only three slices and
+  46 of 73 rows; that is now CLOSED. 🔴 **A field-by-field loop CANNOT see a dropped row** — only
+  the geoid set check can. Run both; they are complementary, not redundant.
+- 🔴 **`author` arrives as RAW HTML** (`<a ...>David Wilson</a>`, and one `redlink` anchor). The
+  credit line is load-bearing and must parse to `title | author | licence`, so it needs stripping
+  before anything is uploaded.
+- ✅ The sweep did not touch the decisions file, as promised: git reports it unmodified.
+
+**Next step is unchanged: import, then the operator re-decides the 47.**
+
 ---
 
 ## Why this file exists
@@ -45,8 +121,11 @@ name; this file and the decisions file are not.
 - ✅ **It will not clobber the decisions.** `buildStateCandidates` only `mkdir`s `img/` and writes
   `<geoid>.json` atomically via a temp file and rename. It never clears `outDir`. Verified
   2026-12-05 by reading it, before anyone ran it.
-- It is **resumable** and skips a county already swept at the current `PIPELINE_VERSION`. There is
-  no prior NE sweep on this machine, so expect a full 93-county run and real network time.
+- It is **resumable** and skips a county already swept at the current `PIPELINE_VERSION`.
+  🔴 **NE IS NOW FULLY SWEPT ON THIS MACHINE (all 93, 2026-12-05, `PIPELINE_VERSION` 2), so a
+  re-run is a NO-OP that exits 0 and prints "93 swept" without touching the network.** That is a
+  green run that did nothing — exactly the shape the rules warn about. To force a genuine
+  re-sweep, delete the `<geoid>.json` files first. The original run took ~50 minutes.
 - 🔴 **Read the numbers it prints, not its exit code.** Its own comment says so: `counties`,
   `swept`, `with at least one candidate`, `rejected`, `unswept`. A green exit is not evidence it
   did anything.
