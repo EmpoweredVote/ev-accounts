@@ -15,6 +15,35 @@
   --color-ev-blue: #3B82F6;       /* v2.0 primary CTA / focus ring */
 }
 
+/* 🔴🔴 THE DEFAULT TEXT COLOUR. THIS APP HAD NONE, AND DARK IS THE DEFAULT THEME.
+   Without this rule, any element that names no `text-*` colour inherits the browser
+   default — BLACK — and the pages render on gray-950 (#030712) or #141414. Measured
+   2026-12-06: 1.04:1. Three pages shipped that way, and theme-init.js makes dark the
+   default unless the person has chosen light, so it was the ORDINARY experience and not
+   an edge case. Fixed page by page twice (#1861, #1864) before being fixed here, which
+   is where it belonged: a page should not have to remember.
+
+   ⚠ Tailwind's preflight gives form controls `color: inherit`, so this also decides the
+   colour of text the operator TYPES. On the Read & Rank search box that was 1.43:1 — you
+   could not read your own query.
+
+   🔴 This is INHERITED, so every `text-*` utility still wins: a utility is declared on the
+   element, and an inherited value never beats a declared one, whatever the specificity.
+   Verified in a real browser, both themes, against the built stylesheet — not assumed.
+
+   🔴 ONE SHAPE COULD BREAK UNDER THIS: a LIGHT background with no `dark:` counterpart
+   whose text names no colour. It reads today on inherited black and would vanish on
+   inherited light. Measured across 71 files and 2,497 class strings before this landed:
+   ZERO exist. The control was watched firing — the shape was planted into a copy of a
+   real file and found — before the zero was believed. ▶ If you add such an element, give
+   it its own colour. */
+body {
+  color: var(--color-gray-900);
+}
+.dark body {
+  color: var(--color-gray-100);
+}
+
 /* Auth pages: subtle brand-tinted background wash (see AuthShell.tsx) */
 .auth-bg {
   background:
