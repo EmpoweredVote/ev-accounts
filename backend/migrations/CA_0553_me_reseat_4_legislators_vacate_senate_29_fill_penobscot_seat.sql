@@ -104,14 +104,13 @@
 --     (house/MemberProfiles/Details/3168: "House District 96", "House: 133"; our Michel Lajoie leaves), the Penobscot seat
 --     (Details/3193: "Non-Voting Tribal Member - Penobscot Nation", "Jim Sappier", "House: 133"). And S29 (District29:
 --     "Vacant Senate District 29").
---   * 20 controls, each a rolled-back dry run with one tamper (asserted present before the run), each failing on its own
---     gate's message: P1 (an office title; the Penobscot vacant_since), P2 (Dana's recorded start), P3 (an active namesake
---     on the guard's key), P4 (a Senate seat emptied; a tribal seat emptied), P5 (a Maine seat already holding a term from
+--   * 24 controls, each a rolled-back dry run with one tamper (asserted present before the run), each failing on its own
+--     gate's message: P1 (the plan's row count; an office title; the Penobscot vacant_since), P2 (Dana's recorded start), P3 (an active namesake
+--     on the guard's key), P4 (a Senate seat emptied; a House district seat emptied; a tribal seat emptied), P5 (a Maine seat already holding a term from
 --     2026-12-02), V1 (Geer's new term removed; someone seated in Senate 29), V2 (Dana's how_ended), V3 (a new term's
---     precision; an extra term on the Penobscot seat), V4 (a Senate seat emptied after; someone in two seats), V5 (an
+--     precision; an extra term on the Penobscot seat), V4 (a Senate seat, a House district seat and a tribal seat each emptied after; someone in two seats), V5 (an
 --     outgoing member re-seated), V6 (drift; Senate 29's vacant_since), V7 (a new person's name), V8 (the Penobscot note),
---     and the incumbency guard (Carney's race row flipped after the snapshot). Not reached on their own: P1's plan-row
---     count, P4's and V4's House-district halves and V4's tribal half (same shapes as the halves that are).
+--     and the incumbency guard (Carney's race row flipped after the snapshot).
 --   * The incumbency guard's scope holds 3 race rows (2026-11-03: Carney S29 and Olsen H86, incumbent; Bennett for Governor; the incoming members'
 --     race rows carry no politician_id). This file changes none of them.
 
