@@ -766,8 +766,8 @@ export default function ProfilePage() {
                 onClick={() => setExplainerOpen(true)}
                 className={`border text-xs font-semibold px-3 py-1 rounded-full flex-shrink-0 mb-px cursor-pointer transition-colors ${
                   profile.tier === 'empowered'
-                    ? 'border-ev-red/40 text-ev-red hover:bg-ev-red/10'
-                    : 'border-ev-blue/40 text-ev-blue dark:border-ev-blue/30 dark:text-ev-blue/80 hover:bg-ev-blue/10'
+                    ? 'border-ev-red/40 text-red-700 dark:text-ev-red hover:bg-ev-red/10'
+                    : 'border-ev-blue/40 text-blue-700 dark:border-ev-blue/30 dark:text-blue-400 hover:bg-ev-blue/10'
                 }`}
                 aria-label="Learn about account tiers"
               >

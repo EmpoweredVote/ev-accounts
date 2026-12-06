@@ -361,12 +361,12 @@ export function ReadRankQuotesPage() {
                                 )}
                                 <div className="flex items-center gap-3 mt-1">
                                   {q.sourceUrl && (
-                                    <a className="text-xs text-ev-blue hover:underline" href={q.sourceUrl} target="_blank" rel="noreferrer">
+                                    <a className="text-xs text-blue-700 dark:text-blue-400 hover:underline" href={q.sourceUrl} target="_blank" rel="noreferrer">
                                       {q.sourceName ?? q.sourceUrl}
                                     </a>
                                   )}
                                   <button
-                                    className="text-xs text-ev-blue hover:underline disabled:opacity-50 ml-auto"
+                                    className="text-xs text-blue-700 dark:text-blue-400 hover:underline disabled:opacity-50 ml-auto"
                                     disabled={savingId === q.id}
                                     onClick={() => startEdit(q)}
                                   >
