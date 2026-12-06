@@ -77,6 +77,14 @@ Moved here from the root `CLAUDE.md` (2026-11-12). The officeholder occupancy ru
     admits. `X0003` → `STATE_BOARD_EDUCATION` is **not state-scoped**, so any state's K-12 board
     can use it as-is. ⚠ **`geofence_boundaries.mtfcc` is `varchar(10)`** — a longer layer name
     fails only at INSERT time, after every other gate has passed.
+  - 🔴 **AN `X…` LAYER THAT CARRIES `LOCAL` ROWS NEEDS A ROW IN `connect.council_layer_roles`**
+    (`CA_0525`): `council`, `council_below_city`, `township_board` or `not_council`. The member
+    "City Council" resolver ranks an unclassified X layer first, as a city ward map, so a water
+    district or a county commission typed `LOCAL` becomes a member's city council. ▶ Add the row
+    in the load's migration; **never write the layer code into the resolver** (four layers were
+    handled that way before, and each defect shipped first). A county body belongs on `COUNTY`,
+    like every county commission map we hold. `check:council-layer-roles` fails CI (master and
+    daily) on an unclassified layer or a layer code in the function.
   - 🔴🔴 **TWO BODIES CAN SHARE ONE CUSTOM LAYER INSIDE ONE STATE, SO SCOPE EVERY QUERY BY THE
     `geo_id` PREFIX AS WELL.** Nebraska's Public Service Commission and its Board of Regents are
     **both** `(X-ST-BOARD, STATE_BOARD)` in state `31`. Louisiana's commission and Colorado's

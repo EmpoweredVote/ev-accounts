@@ -1,0 +1,24 @@
+{
+  "_comment": "Known defects for scripts/check-council-layer-roles.mjs: X boundary layers whose LOCAL rows are NOT a city council, left unclassified in connect.council_layer_roles until a fix decides what each is. Measured 2026-12-05 by CA_0525 (Chris Andrews). These are DEFECTS awaiting a fix, not acceptances: each takes a member's 'City Council' slot today. Each is keyed on mtfcc AND a sha256 of its sorted (geo_id, label) LOCAL rows, so a changed layer fires as CHANGED. The migration that fixes a case deletes its entry in the same PR. Never add an entry to make the gate pass: classify the layer instead. Every other county commission map in the database is district_type COUNTY, so the likely fix for all three is to retype their rows COUNTY (then the layer leaves the council pick by itself), which needs the same reader check CA_0500 did for a retype; marking the layer not_council is the narrower alternative.",
+  "_updated": "2026-12-05",
+  "defects": [
+    {
+      "mtfcc": "X0066",
+      "rows_sha256": "0b071605c0c1e35ba823fc9e303836d52b046115dbe0be8249be9db150121e33",
+      "what": "Wayne County Commission (MI), 15 districts, e.g. wayne-county-mi-commission-district-1",
+      "seen": "2026-12-05: fills the council slot at 10 of its 15 district points, 5 of them inside a city"
+    },
+    {
+      "mtfcc": "X0069",
+      "rows_sha256": "410d57c1990d8aa0e26387b5d4dc24f43ed7788b4e27e871e4dad03e5cf63732",
+      "what": "Fayette County magisterial districts (KY), 3 districts, e.g. fayette-county-ky-magisterial-district-1; offices under 'Fayette County Elected Officials'",
+      "seen": "2026-12-05: beats the Lexington-Fayette Urban County Council (X0068) at all 12 of that council's district points, on geo_id order alone (both rank first)"
+    },
+    {
+      "mtfcc": "X0074",
+      "rows_sha256": "646d0b8e5fcea2a4ff424b4b41a4ef9a6540dfc34437eaf11741d9874ea62cf1",
+      "what": "Harrison County supervisor districts (MS), 5 districts, e.g. harrison-ms-supervisor-district-1; supervisors, constables, election commission, justice court",
+      "seen": "2026-12-05: fills the council slot at 5 of its 5 district points, 1 of them inside a city"
+    }
+  ]
+}
