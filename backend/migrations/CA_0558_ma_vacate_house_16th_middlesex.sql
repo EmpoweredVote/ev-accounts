@@ -1,5 +1,5 @@
 -- CA_0558 — Massachusetts: vacate House 16th Middlesex, which our seating still shows held by Rodney M. Elliott.
--- He resigned effective 2026-08-01; the Legislature lists the seat "Vacant". No successor sits until the 195th General
+-- He resigned effective 2026-08-01 (his last day); the Legislature lists the seat "Vacant". No successor sits until the 195th General
 -- Court: the 2026-11-03 winner, Lorena G. Betts, is already recorded from 2027-01-06 (CC_0482) and is left as is.
 --
 -- Task 2.9 of the bill-history build-out (.planning/todos/2026-12-05-bill-history-26-p2-9-reseat-stale-legislators.md).
@@ -27,8 +27,9 @@
 --   2026-08-08, web.archive.org/web/20260808102407/…, because malegislature.gov's journal pages returned HTTP 500 or
 --   timed out that day), "Resignation of Representative Elliott of Lowell": "Please accept this letter as my formal
 --   resignation from my position as a Member of the House of Representatives, effective August 1, 2026."
---   Read as: the resignation takes effect on 2026-08-01, so that is the first day he is not a member. term_end
---   2026-07-31 'resigned', vacant_since 2026-08-01.
+--   Read as his LAST DAY SERVED, by Chris's ruling (2026-12-06), the same reading as TX (CA_0551) and OH (CA_0556):
+--   term_end 2026-08-01 'resigned', vacant_since 2026-08-02. (The other reading, first day out, would give
+--   2026-07-31 / 2026-08-01; the letter itself does not settle it.)
 --   Sources that differ: Open States ends his role 2026-08-12 (the date CA_0488 quotes); Wikipedia's infobox gives
 --   "January 4, 2023 – August 1, 2026". The Legislature's date is used; Open States' date has no source of its own
 --   that we could find, and Wikipedia's agrees with the letter to the day (it does not say whether Aug 1 was served).
@@ -57,8 +58,8 @@
 --   term e3f305c1-2a8c-4d29-8313-b1f9550192f7, Rodney M. Elliott (751464b8-069c-4a7e-b21b-06d36c338060):
 --     term_start NULL, start_precision 'unknown', how_started NULL, term_end 2027-01-05, how_ended 'term_expired',
 --     source 'backfill from essentials.offices.politician_id (ADR 0002 phase 2, migration 1459)'.
---   vacate_office() sets term_end 2026-07-31 and how_ended 'resigned', appends ' | vacated: <plan source>' (ending
---   'CA_0558'), and sets is_vacant true, vacant_since 2026-08-01.
+--   vacate_office() sets term_end 2026-08-01 and how_ended 'resigned', appends ' | vacated: <plan source>' (ending
+--   'CA_0558'), and sets is_vacant true, vacant_since 2026-08-02.
 --
 -- ROLLBACK: on term e3f305c1-… set term_end '2027-01-05', how_ended 'term_expired' and strip the ' | vacated: …CA_0558'
 --   suffix from source; on office d58c7412-… set is_vacant false, vacant_since NULL.
@@ -80,9 +81,9 @@ INSERT INTO _ca_0558_plan VALUES
   ('lower-16th-middlesex', 'd58c7412-efc9-45f1-bc9f-ffb2b1f463e4'::uuid, 'STATE_LOWER', '16th Middlesex District',
    'Representative, 16th Middlesex District',
    'e3f305c1-2a8c-4d29-8313-b1f9550192f7'::uuid, '751464b8-069c-4a7e-b21b-06d36c338060'::uuid, 'Rodney M. Elliott',
-   DATE '2027-01-05', DATE '2026-08-01', 'resigned',
+   DATE '2027-01-05', DATE '2026-08-02', 'resigned',
    'a33998d3-b981-428a-a206-83617ffb7d98'::uuid, '550b73be-a04f-436e-8822-d4e37cd16dda'::uuid, DATE '2027-01-06',
-   'Journal of the House (Massachusetts), Thursday, July 9, 2026, p. 2, malegislature.gov/Journal/House/194/hj07092026.pdf (Internet Archive copy 20260808102407, read 2026-12-06), "Resignation of Representative Elliott of Lowell": "my formal resignation from my position as a Member of the House of Representatives, effective August 1, 2026." Last day 2026-07-31. The Legislature''s member list (194th General Court, read 2026-12-06) shows 16th Middlesex "Vacant". Open States ends him 2026-08-12; the Legislature''s date is used. CA_0558');
+   'Journal of the House (Massachusetts), Thursday, July 9, 2026, p. 2, malegislature.gov/Journal/House/194/hj07092026.pdf (Internet Archive copy 20260808102407, read 2026-12-06), "Resignation of Representative Elliott of Lowell": "my formal resignation from my position as a Member of the House of Representatives, effective August 1, 2026." Read as his last day served (2026-08-01; Chris''s ruling, as TX CA_0551 and OH CA_0556). The Legislature''s member list (194th General Court, read 2026-12-06) shows 16th Middlesex "Vacant". Open States ends him 2026-08-12; the Legislature''s date is used. CA_0558');
 
 CREATE TEMP TABLE _ca_0558_drift ON COMMIT DROP AS
 SELECT count(*) total, count(*) FILTER (WHERE o.is_vacant) flagged, count(*) FILTER (WHERE NOT o.is_vacant) unflagged
@@ -133,7 +134,7 @@ END $$;
 CREATE TEMP TABLE _ca_0558_people ON COMMIT DROP AS
 SELECT old_pid AS politician_id FROM _ca_0558_plan;
 
--- @incumbency-decision: gated — closes 1 MA House term (Rodney M. Elliott, last day 2026-07-31; was recorded as running to 2027-01-05) and opens none; the guard checks every race row of his in the last year (none on 2026-12-06)
+-- @incumbency-decision: gated — closes 1 MA House term (Rodney M. Elliott, last day 2026-08-01; was recorded as running to 2027-01-05) and opens none; the guard checks every race row of his in the last year (none on 2026-12-06)
 CREATE TEMP TABLE incumbency_before ON COMMIT DROP AS
 SELECT rc.id              AS race_candidate_id,
        rc.politician_id,
@@ -280,7 +281,7 @@ BEGIN
      AND nt.term_end IS NULL AND nt.how_ended IS NULL;
   IF n <> 1 THEN RAISE EXCEPTION 'CA_0558 V6: the 2027 winner''s term on the seat changed'; END IF;
 
-  RAISE NOTICE 'CA_0558: MA House 16th Middlesex vacated from 2026-08-01; Senate 40/40 + House 157/160 held; drift unchanged at % / % / %', dr.total, dr.flagged, dr.unflagged;
+  RAISE NOTICE 'CA_0558: MA House 16th Middlesex vacated from 2026-08-02; Senate 40/40 + House 157/160 held; drift unchanged at % / % / %', dr.total, dr.flagged, dr.unflagged;
 END $$;
 
 COMMIT;
