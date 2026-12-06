@@ -1,6 +1,10 @@
 import { describe, it, expect, vi } from 'vitest';
 
 const rpc = vi.hoisted(() => vi.fn());
+// The email helper loads env.js; admin code now uses it for real addresses (R4).
+// adminService.deleteAccount goes through accountDeletion.js, which loads env.js; not exercised here.
+vi.mock('./accountDeletion.js', () => ({ deleteAccountCompletely: vi.fn() }));
+vi.mock('./accountEmail.js', () => ({ withShownEmails: async (r: unknown[]) => r }));
 vi.mock('./supabase.js', () => ({ adminRpc: rpc, supabaseAdmin: {} }));
 vi.mock('./db.js', () => ({ pool: { query: vi.fn() } }));
 

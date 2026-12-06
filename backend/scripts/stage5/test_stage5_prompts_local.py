@@ -60,3 +60,35 @@ def test_local_person_line_does_not_call_them_a_state_official(tmp_path):
 def test_empty_local_subjects_fall_back(tmp_path):
     build(tmp_path, []); text = brief(tmp_path, 'L1')
     for x in STATE: assert x in text
+
+
+# Federal executive-branch people (cabinet, VP) have no state in the roster; the gun-policy federal run wrote
+# "sitting member of Congress from , " for them (federal-06-finish). Rows shaped like the real roster's
+# J.D. Vance (office "Vice President") and Scott Bessent (office blank).
+EXEC = [['V1', 'Jay Vee', 'o4', 'federal', '', 'sitting', 'unknown', '', 'Vice President'],
+        ['B1', 'Bea Blank', 'o5', 'federal', '', 'sitting', 'unknown', '', '']]
+
+
+def person_line(text, name): return text.split(name + ' — ', 1)[1].split('\n', 1)[0]
+
+
+def add_exec(tmp):
+    with open(tmp / 'roster.tsv', 'a', newline='') as f: csv.writer(f, delimiter='\t').writerows(EXEC)
+
+
+def test_executive_person_line_uses_the_office(tmp_path):
+    build(tmp_path, LOCAL); add_exec(tmp_path)
+    line = person_line(brief(tmp_path, 'V1'), 'Jay Vee')
+    assert line.startswith('Vice President (politician_id V1)'), line
+    assert 'Congress' not in line and ', ' not in line.split('(politician_id')[0]
+
+
+def test_executive_person_without_an_office_is_not_called_a_member_of_congress(tmp_path):
+    build(tmp_path, LOCAL); add_exec(tmp_path)
+    line = person_line(brief(tmp_path, 'B1'), 'Bea Blank')
+    assert line.startswith('sitting federal executive-branch official (politician_id B1)'), line
+
+
+def test_member_of_congress_line_is_unchanged(tmp_path):
+    build(tmp_path, LOCAL)
+    assert person_line(brief(tmp_path, 'F1'), 'Fay Fed').startswith('sitting member of Congress from Utah, UT (politician_id F1)')

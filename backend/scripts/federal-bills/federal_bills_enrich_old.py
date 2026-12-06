@@ -1,6 +1,9 @@
 #!/usr/bin/env python3 -I
-"""Fill in title, summary, topic tags and sponsor for the federal bills from the
+"""Fill in title, summary and sponsor for the federal bills from the
 102nd-107th Congress (no govinfo bulk files exist for them) using api.congress.gov.
+
+NOTE (CA_0456): legislative_bills.topic_tags is dropped. CRS policy areas and subjects now live only in
+essentials.bill_source_subjects, written by src/lib/federal/federalBillsRefresh.ts. The fetched tags are no longer stored.
 
   federal_bills_enrich_old.py <out_dir>             fetch from the API, write files only
   federal_bills_enrich_old.py <out_dir> --rehearse  also run the UPDATE, then ROLL BACK
@@ -11,6 +14,14 @@ Needs DATABASE_URL and CONGRESS_GOV_API_KEY. Reads the DB with SELECTs only unti
 Fetch results are cached in <out_dir>/old_enriched.ndjson, so a rerun resumes.
 """
 import json, os, re, subprocess, sys, time
+
+# Bioguide ids from the id map only (ADR 0009 § 1, § 4): politicians.bioguide_id is a copy being retired, and a
+# `name` row is a lead, never a link. Copied in each script because `python3 -I` cannot import a sibling file;
+# memberIds.test.ts checks every copy against TRUSTED_BIOGUIDE_ROWS_SQL.
+TRUSTED_BIOGUIDE_SQL = (
+    "select politician_id, id_value as bioguide from essentials.legislative_politician_id_map "
+    "where id_type = 'bioguide' and match_method in ('seat', 'id_crosswalk', 'manual')"
+)
 
 def run_psql(cmd, **kw):
     """subprocess.run for psql that never prints the command (it holds the DB password)."""
@@ -101,16 +112,11 @@ BEGIN;
 create temp table stg_old (external_id text, title text, summary text, tags text, sponsor_bioguide text) on commit drop;
 \copy stg_old from '{out}/stg_old.tsv'
 create temp table bg on commit drop as
-select bioguide, min(pid::text)::uuid as pid from (
-  select bioguide_id as bioguide, id as pid from essentials.politicians where bioguide_id is not null and bioguide_id <> ''
-  union
-  select id_value, politician_id from essentials.legislative_politician_id_map where id_type='bioguide') x
-group by bioguide having count(distinct pid) = 1;
+select bioguide, min(politician_id::text)::uuid as pid from ({TRUSTED_BIOGUIDE_SQL}) x
+group by bioguide having count(distinct politician_id) = 1;
 update essentials.legislative_bills b
 set title = coalesce(nullif(b.title, ''), s.title),
     summary = coalesce(nullif(b.summary, ''), s.summary),
-    topic_tags = case when b.topic_tags is null or cardinality(b.topic_tags) = 0
-                      then string_to_array(s.tags, E'\x1f') else b.topic_tags end,
     sponsor_id = coalesce(b.sponsor_id, bg.pid)
 from stg_old s left join bg on bg.bioguide = s.sponsor_bioguide
 where b.external_id = s.external_id and b.jurisdiction = 'federal';
@@ -142,7 +148,7 @@ def main():
                                                 SEP.join(r['tags']), r['sponsor_bioguide']]) + '\n')
     commit = '--commit' in sys.argv
     with open(os.path.join(out, 'enrich_old.sql'), 'w') as f:
-        f.write(SQL.format(out=out, commit='true' if commit else 'false'))
+        f.write(SQL.format(TRUSTED_BIOGUIDE_SQL=TRUSTED_BIOGUIDE_SQL, out=out, commit='true' if commit else 'false'))
     if commit or '--rehearse' in sys.argv:
         run_psql(['psql', os.environ['DATABASE_URL'], '-X', '-f', os.path.join(out, 'enrich_old.sql')])
     else:

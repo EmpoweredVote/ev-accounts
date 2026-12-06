@@ -60,6 +60,79 @@
           "sha256": "8bef72b68eed3532c14b9f1484540cb7ac5bef9aa475e648b00dc9950ceb877b"
         }
       }
+    },
+    {
+      "id": "56e71e05e11686719506b80c1eb9bfdb425a0897bc30184348916a55dd8a992c",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/94/2026/0/HF/5045?body=House",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-5045-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-HF-5045-2025 (Open States sponsor list): HF5045 (2025-2026 Regular): Photo ID required to register to vote and to vote, SAVE Minnesota Act established, proof of citizenship to vote required, voter identification card created, provisional ballots established, driver's license requirements modified, and money appropriated..",
+      "subjects": [
+        "photo ID to vote at the polls and to register on election day",
+        "proof of citizenship (passport, REAL ID, birth certificate) to register and vote",
+        "provisional ballot with 7-day cure or sworn affidavit if no documents",
+        "voter identification card (free state card)"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0), 2026-04-20; official copy, https://www.revisor.mn.gov/bills/94/2026/0/HF/5045/versions/0/ (Open States text id 90380714))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-HF-5045-2025.v0.html",
+          "sha256": "544972baa6036c5562942ce99f4d7bb9c7d3d420f9cad081c70e30600b0cb5e6"
+        }
+      }
+    },
+    {
+      "id": "64e8460ca3eecb8a99c3e1f0a698b6833679820cdcb72dcce517effbb4848e96",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15628/51595",
+      "date": "2026-02-20",
+      "date_precision": "day",
+      "passage": "In light of these findings, expect renewed focus on election integrity and increased scrutiny of how the Minnesota Secretary of State's Office is managing — or failing to adequately manage — the maintenance and cleanup of the state’s voter rolls.",
+      "note": "From his House legislative update. He cites a review of Hennepin County voting records that reportedly found discrepancies and possible duplicate registrations, and says voter-roll upkeep will get more scrutiny. No ID or citizenship-proof requirement is named.",
+      "subjects": [
+        "voter-roll maintenance",
+        "election integrity"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:52:18.005Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4a253e78dc4bc94acb88f3c45c40b9794e73cf2535e54194c6fc048f0e1b9233",
+      "kind": "record",
+      "url": "https://www.mnsenaterepublicans.com/wp-content/uploads/2026/03/2026-0304-SAVE-Act-Letter.pdf",
+      "date": "2026-02-27",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "Co-signed letter to U.S. Senate Majority Leader urging passage of the SAVE Act",
+      "note": "He is listed as a signer (Minnesota House District 41B) on a letter urging the U.S. Senate to pass the SAVE Act, which requires verifiable proof of citizenship to vote. The letter also calls the bill an election integrity reform.",
+      "subjects": [
+        "proof of citizenship to register",
+        "SAVE Act",
+        "non-citizen voting"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:52:18.005Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -87,6 +160,31 @@
       ],
       "found": 0,
       "at": "2026-11-19T22:30:15.233Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "proof of citizenship to register (SAVE Act)",
+        "mail-ballot ID",
+        "voter-roll maintenance",
+        "election integrity laws in general",
+        "non-citizen voting"
+      ],
+      "places": [
+        "On the Record (0 appearances for this person)",
+        "official House member page and legislative updates (https://www.house.mn.gov/members/profile/news/15628/51595 and https://www.house.mn.gov/members/profile/news/15628/49970 read; the 2026 update has an election section)",
+        "sponsor list: covered by bulk bill data",
+        "blocked: https://ballotpedia.org/Tom_Dippel (fetch returned an empty page)",
+        "web search on name plus voter ID, proof of citizenship, SAVE Act, mail ballot (two searches; one letter found)",
+        "nothing on the subject: House news pages other than the two updates read",
+        "not reviewed: campaign site (none located in searches)",
+        "not reviewed: other URL-pattern pages, news interviews, questionnaires"
+      ],
+      "found": 2,
+      "at": "2026-12-03T23:52:18.005Z",
       "by": "source-collector"
     }
   ]

@@ -12,6 +12,8 @@
  */
 
 import { Router } from 'express';
+import { isSignupRedesignEnabled } from '../lib/signupRedesign.js';
+import { inviteToConnect } from '../lib/connectInvite.js';
 import { z } from 'zod';
 import { requireAuth } from '../middleware/auth.js';
 import { requireAdmin } from '../middleware/requireAdmin.js';
@@ -466,6 +468,20 @@ router.post('/accounts/:userId/promote', async (req, res) => {
     }
 
     const adminId = actorId(req);
+
+    // Sign-up redesign ON: a Connect account needs a public name and a sealed name and address that only the member
+    // can give, so the admin sends a Connect invite locked to this account (CA_0460) and the member finishes it.
+    // The old direct promotion below would create a Connect profile with neither.
+    if (isSignupRedesignEnabled()) {
+      const r = await inviteToConnect(adminId, userId);
+      await logAdminAction(adminId, 'invite_to_connect', userId, {
+        note: parsed.data.note ?? null,
+        email_sent: r.emailSent,
+        reused: r.reused,
+      });
+      res.json({ ok: true, status: 'invited', email_sent: r.emailSent, expires_at: r.expiresAt, reused: r.reused });
+      return;
+    }
 
     // Resolve admin email server-side via supabaseAdmin.auth.admin.getUserById
     // (delegated to adminService to avoid supabaseAdmin in routes — architecture rule).
@@ -1260,9 +1276,13 @@ router.get('/cron-log', async (req, res) => {
 
 /**
  * DELETE /api/admin/accounts/:userId
- * Hard-deletes a user from auth.users, which cascades to all child records.
+ * Deletes the account completely through lib/accountDeletion.ts: erases the public name, removes the WorkOS user,
+ * hard-deletes auth.users (cascades to all child records). Sends no email (notify: false): the confirmation's copy
+ * is for a member's own deletion.
  * Cannot be used to delete your own account (returns 400).
- * Returns 404 if user does not exist.
+ * Returns 409 ACCOUNT_DELETE_BLOCKED, naming the tables, when rows still point at the account under a NO ACTION or
+ * RESTRICT key (nothing is erased); 404 if user does not exist; 500 { code } naming the failed step otherwise.
+ * Running it again finishes a deletion that failed part-way.
  */
 router.delete('/accounts/:userId', async (req, res) => {
   try {
@@ -1280,7 +1300,23 @@ router.delete('/accounts/:userId', async (req, res) => {
       res.status(404).json({ error: 'User not found' });
       return;
     }
-    console.error('[admin/delete-account] error:', err);
+    if (e.code === 'ACCOUNT_DELETE_BLOCKED') {
+      // Table names only (never row contents): an admin needs them to clear or reassign the rows first.
+      const tables = (err as { tables?: string[] }).tables ?? [];
+      res.status(409).json({
+        error: `Account not deleted: rows in ${tables.join(', ')} still point at it. Clear or reassign them first. Nothing was erased.`,
+        code: 'ACCOUNT_DELETE_BLOCKED',
+        tables,
+      });
+      return;
+    }
+    // The deletion module has already logged the step and status; never log the error itself (it can carry names).
+    const known = ['BLOCKER_CHECK_FAILED', 'ERASE_FAILED', 'WORKOS_FAILED', 'ACCOUNT_DELETE_FAILED'];
+    if (e.code && known.includes(e.code)) {
+      res.status(500).json({ error: 'Account deletion did not finish. Run it again.', code: e.code });
+      return;
+    }
+    console.error('[admin/delete-account] unexpected error', { code: e.code ?? 'unknown' });
     res.status(500).json({ error: 'Internal server error' });
   }
 });

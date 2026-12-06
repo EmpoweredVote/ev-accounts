@@ -1,0 +1,33 @@
+{
+  "read_at": "2026-11-30T07:53Z",
+  "source": {
+    "name": "California Secretary of State, Estimated Unprocessed Ballots for the November 3, 2026, General Election",
+    "url": "https://electionresults.sos.ca.gov/unprocessed-ballots-status",
+    "as_of_printed_on_the_page": "11/29/2026 5:00 p.m.",
+    "how_it_was_read": "Opened in a real browser. The host is behind an Incapsula WAF that answers a plain curl with HTTP 200 and a JavaScript challenge body, so a status code or a byte count would have read as success over a page with no table in it.",
+    "positive_control": "The 'Estimated Total Ballots Remaining' column discriminates: 8 of 58 counties are non-zero (Plumas 2, Riverside 100, San Luis Obispo 2879, Santa Clara 300, Santa Cruz 282, Shasta 1612, Tuolumne 2, Yolo 24; statewide 5201), 45 counties are not yet COMPLETED, and 46 carry ballots left to cure (statewide 42,318). A zero in the two rows below is therefore a measurement, not a blind read."
+  },
+  "counties": {
+    "Los Angeles": {
+      "fips": "06037",
+      "cumulative_processed_ballots": 3183958,
+      "processed_since_last_report": 238,
+      "estimated_total_ballots_remaining": 0,
+      "ballots_left_to_cure": 0,
+      "last_report": "2026-11-27T12:37:00-08:00",
+      "next_results_expected": "COMPLETED",
+      "corroboration": "LA RR/CC's own GetCounterData carries TimeStamp 11/27/2026 12:33:31 PM — the same final count, four minutes before the report the state recorded. Two independent publishers agree that 2026-11-27 is Los Angeles's last count."
+    },
+    "San Bernardino": {
+      "fips": "06071",
+      "cumulative_processed_ballots": 635144,
+      "processed_since_last_report": 594,
+      "estimated_total_ballots_remaining": 0,
+      "ballots_left_to_cure": 0,
+      "last_report": "2026-11-25T18:04:00-08:00",
+      "next_results_expected": "COMPLETED",
+      "corroboration": "NONE, and this matters. The county's own results page still reads 'Final Unofficial Election Night Results, Summary Report #5' and its bytes differ from the 2026-11-08 copy only in a header. The state says San Bernardino has finished; the county's own page has not said so since election night. Wrightwood CSD is the only contest here that depends on it."
+    }
+  },
+  "what_this_changes": "On 2026-11-08 the bound was an apportioned share of a published 131,000 outstanding Los Angeles ballots, multiplied by three. Both counties now publish zero remaining and zero to cure, so no further ballot can be added to any of these contests and the arithmetic bound is zero. A margin of one vote is therefore decided on the count — which is why this file does not call anything on it. See NOTES.md."
+}

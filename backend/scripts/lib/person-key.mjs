@@ -95,6 +95,21 @@ export function personKeys({ first_name, last_name, preferred_name, alternate_na
   return [...keys];
 }
 
+/**
+ * The state a row is compared in: its current seat's state, else its newest race's, else the state of
+ * its most recent ENDED office term. Lower case; '' when it has none of the three.
+ *
+ * The third fallback exists because a blank state pairs with every state (findPairs, below). Until
+ * 2026-12-06 a row's state came only from a current seat or a race, so it went blank on the day its term
+ * ended, and the gate paired the outgoing official with every same-named person in the country:
+ * Jeffrey Adams (#1674, 2026-11-30) and Kathy Hogan (ND) ~ Kate Hogan (MA) (#1845, 2026-12-06). Each
+ * 2026 handover (Nov 30 legislatures, Dec 31 Indiana counties, January elsewhere) would have made more.
+ * A row with no seat, no race and no term at all still comes back '' and still pairs on name alone.
+ */
+export function rowState(r) {
+  return String(r.seat_st || r.cand_st || r.past_st || '').toLowerCase();
+}
+
 /** Pairs, keyed "<smaller id>|<larger id>", with every reason that proposed them. */
 export function findPairs(rows) {
   const pairs = new Map();

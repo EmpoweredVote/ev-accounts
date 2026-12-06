@@ -1,6 +1,7 @@
 import { Routes, Route, Navigate } from 'react-router';
 import { useEffect } from 'react';
 import { AdminGuard } from './components/AdminGuard';
+import { DeletedNotice } from './pages/profile/DeleteAccount';
 import { AuthGuard } from './components/AuthGuard';
 import { AdminLayout } from './pages/admin/AdminLayout';
 import { AdminDashboard } from './pages/admin/AdminDashboard';
@@ -38,73 +39,20 @@ import ForgotPassword from './pages/ForgotPassword';
 import ResetPassword from './pages/ResetPassword';
 import PrivacyPage from './pages/PrivacyPage';
 import ProfilePage from './pages/ProfilePage';
-import { useAuthStore } from './store/authStore';
-import { apiFetch } from './lib/api';
-import { workosEnabled, hasWorkosSession, refreshWorkosToken, embeddedAuthEnabled } from './lib/workosAuth';
+import { bootstrapAuth } from './lib/session';
+import { signupRedesignEnabled } from './lib/signupFlag';
+import SignupRoute from './pages/signup/SignupRoute';
+import InformFlow from './pages/signup/InformFlow';
+import ConnectFlow from './pages/signup/ConnectFlow';
+import PreviewIndex from './pages/signup/PreviewIndex';
 
 function App() {
-  const { setAuth, clearAuth, setLoading, accessToken } = useAuthStore();
-
+  // Restore the sign-in from the session cookie. The token is held in memory
+  // only (security audit F6-04); see lib/session.ts. Only a 401 from the
+  // session check signs the visitor out — a server or network failure does not.
   useEffect(() => {
-    const hydrateFromMe = (fallbackToken: string) =>
-      apiFetch<{
-        id: string;
-        email: string;
-        is_admin: boolean;
-        tier: string;
-        completed_onboarding: boolean;
-      }>('/account/me').then((me) => {
-        // Use the store's current token — apiFetch may have refreshed it since
-        // the caller read its token.
-        const currentToken = useAuthStore.getState().accessToken ?? fallbackToken;
-        setAuth(currentToken, {
-          id: me.id ?? '',
-          email: me.email ?? '',
-          isAdmin: me.is_admin ?? false,
-          tier: (me.tier as 'inform' | 'connected' | 'empowered') ?? 'inform',
-          completedOnboarding: me.completed_onboarding ?? false,
-        });
-      });
-
-    const token = sessionStorage.getItem('admin_token');
-    if (token) {
-      useAuthStore.setState({ accessToken: token });
-      hydrateFromMe(token).catch(() => {
-        sessionStorage.removeItem('admin_token');
-        clearAuth();
-      });
-    } else if (embeddedAuthEnabled) {
-      // Cookie-backed WorkOS session restore: a new tab or hard reload has no
-      // sessionStorage token. hydrateFromMe starts with no Authorization
-      // header, so apiFetch('/account/me') 401s and its own refresh path
-      // pulls a token from GET /api/auth/session (Task 6), which reads the
-      // httpOnly ev_wos_session cookie. No SDK, no localStorage hint.
-      hydrateFromMe('').catch(() => { clearAuth(); });
-    } else if (workosEnabled && hasWorkosSession()) {
-      // WorkOS session restore (decision 0002 transition): a new tab or hard
-      // reload has no sessionStorage token — ask the AuthKit SDK before
-      // treating the visitor as logged out.
-      refreshWorkosToken()
-        .then((workosToken) => {
-          if (!workosToken) {
-            clearAuth();
-            return;
-          }
-          useAuthStore.setState({ accessToken: workosToken });
-          return hydrateFromMe(workosToken);
-        })
-        .catch(() => clearAuth());
-    } else {
-      setLoading(false);
-    }
-  // eslint-disable-next-line react-hooks/exhaustive-deps
+    void bootstrapAuth();
   }, []);
-
-  useEffect(() => {
-    if (accessToken) {
-      sessionStorage.setItem('admin_token', accessToken);
-    }
-  }, [accessToken]);
 
   return (
     <Routes>
@@ -112,11 +60,15 @@ function App() {
       {/* Break-glass: classic Supabase form, always shown, unadvertised.
           Slated for removal once Supabase Auth sign-ins are disabled (0002). */}
       <Route path="/login/classic" element={<Login allowClassic />} />
-      <Route path="/signup" element={<Signup />} />
-      <Route path="/signup/inform" element={<InformSignup />} />
+      {/* Sign-up redesign (flag VITE_SIGNUP_REDESIGN, off by default): flag off = the two old pages, unchanged. */}
+      <Route path="/signup" element={signupRedesignEnabled ? <SignupRoute /> : <Signup />} />
+      <Route path="/signup/inform" element={signupRedesignEnabled ? <InformFlow /> : <InformSignup />} />
+      {import.meta.env.DEV && signupRedesignEnabled && <Route path="/signup/preview" element={<PreviewIndex />} />}
+      <Route path="/signup/connect" element={signupRedesignEnabled ? <ConnectFlow /> : <Navigate to="/login" replace />} />
       <Route path="/email-confirmed" element={<EmailConfirmed />} />
       <Route path="/forgot-password" element={<ForgotPassword />} />
       <Route path="/reset-password" element={<ResetPassword />} />
+      <Route path="/account-deleted" element={<DeletedNotice />} />
       <Route path="/privacy" element={<PrivacyPage />} />
 
       {/* Authenticated (any tier) */}

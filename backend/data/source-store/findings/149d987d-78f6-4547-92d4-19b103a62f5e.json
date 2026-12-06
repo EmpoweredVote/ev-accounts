@@ -254,7 +254,98 @@
           "sha256": "d35362313d852ff9cc41c95f1bfcebc775eed59c7d0a3977d15ff07c13559e45"
         }
       }
+    },
+    {
+      "id": "1cefd1a9b88ff6064f1a80002e9e56cb2f25c2197986bda369a7e2bebbfa5e0e",
+      "kind": "own-words",
+      "url": "https://pou.house.gov/media/press-releases/congresswoman-pou-and-senator-whitehouse-introduce-crime-gun-tracing-act",
+      "date": "2025-11-20",
+      "date_precision": "day",
+      "passage": "Because of a decades-old law imposed at the behest of the NRA, the ATF is literally banned from using computers to trace firearms used in crimes.",
+      "note": "Quote in her official press release on introducing the Crime Gun Tracing Modernization Act; she says ATF should be allowed to search gun records electronically and criticises the current restriction. Date is the introduction date per bill listing.",
+      "subjects": [
+        "crime gun tracing",
+        "federal agency gun rules"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:25:43.478Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "e431b69853848d8fe1ad00a73b4e3ed49a2bd1ef01a064485fd8f8b378a0b330",
+      "kind": "own-words",
+      "url": "https://pou.house.gov/media/newsletters/my-new-crime-gun-tracing-bill",
+      "date": "2025-12-08",
+      "date_precision": "month",
+      "passage": "My Crime Gun Tracing Modernization Act fixes this outdated system in a clear and responsible way.",
+      "note": "Her newsletter describes her bill: ATF may electronically search records it already holds, only for criminal and national security investigations, no searches for personal identifying information, and dealers may voluntarily provide electronic records.",
+      "subjects": [
+        "crime gun tracing",
+        "federal agency gun rules"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:25:43.478Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "80489ba0905015be50ca3608fb429cbc68e66e13034875a3c4e435e8f5bbdd17",
+      "kind": "record",
+      "url": "https://www.govinfo.gov/app/details/BILLS-119hr6223ih",
+      "date": "2025-11-20",
+      "date_precision": "day",
+      "instrument_id": "US-HR-6223-2025",
+      "act": "sponsor",
+      "note": "She introduced H.R. 6223, Crime Gun Tracing Modernization Act of 2025, letting ATF electronically search crime-gun sales records it already holds.",
+      "subjects": [
+        "crime gun tracing"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:25:43.478Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "crime gun tracing",
+        "check every gun buyer",
+        "ban on assault-style guns",
+        "ghost guns",
+        "safe storage",
+        "carry permits",
+        "general gun safety statements"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "official site issues page (no gun section)",
+        "official site press release and newsletter on gun tracing bill",
+        "https://www.govinfo.gov/app/details/BILLS-119hr6223ih (bill listed via search, not fetched)",
+        "congress.gov not fetched; bill number taken from search and official release",
+        "one news search on name plus gun words",
+        "gun-safety group endorsement page (a lead only, not own words)",
+        "not reviewed: Ballotpedia",
+        "not reviewed: campaign site https://nelliepouforneNewJersey.com"
+      ],
+      "found": 3,
+      "at": "2026-12-03T00:25:43.478Z",
+      "by": "source-collector"
+    }
+  ]
 }

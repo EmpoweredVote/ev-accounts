@@ -262,7 +262,169 @@
           "sha256": "f15b3cf3ee2d60f0c64b48503e215866088f0e3d6f66ecd6d92baace599e776e"
         }
       }
+    },
+    {
+      "id": "6dd23835e34e4d0ed1dc3fc2e37e3ee58b26093220daa46d4aee14620b9262be",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF0173&ssn=0&y=2021",
+      "date": "2021-05-03",
+      "date_precision": "day",
+      "instrument_id": "MN-SF-173-2021",
+      "act": "yea",
+      "motion": "Senate Third reading Passed",
+      "gate_by_topic": {
+        "voting-rights": "none"
+      },
+      "note": "MN Senate, Senate Third reading Passed, 2021-05-03: yea (tally 34–32); census gate: none.",
+      "subjects": [
+        "photo ID required to vote in person and to register on election day",
+        "proof of identity and residence with absentee ballots",
+        "free voter identification card",
+        "provisional ballot with seven-day cure or sworn affidavit"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 3), 2021-05-03; official copy, https://www.revisor.mn.gov/bills/92/2021/0/SF/173/versions/3/ (Open States text id 90357275))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-SF-173-2021.v3.html",
+          "sha256": "02e3dc440c28c7b2a2e545052844344f035695cf98363081e9b2f70462839239"
+        }
+      }
+    },
+    {
+      "id": "9271d170155081228e3dcd2680f55a9caf379317824ef3dafe8fd9cc59c16412",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF3398&ssn=0&y=2022",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-3398-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-SF-3398-2021 (Open States sponsor list): SF3398 (2021-2022 Regular): Minnesota Elections Integrity Act.",
+      "subjects": [
+        "photo ID with address required to vote at the polls and to register on election day",
+        "new state voter identification card",
+        "provisional ballot for a voter without ID, cured within 7 days by showing ID or a sworn affidavit"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0), 2022-02-21; official copy, https://www.revisor.mn.gov/bills/92/2022/0/SF/3398/versions/0/ (Open States text id 90358970))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-SF-3398-2021.v0.html",
+          "sha256": "14e9e5db3c2357724058abc279b891a668b4b5baa38b8750ac16eabbf181bc4c"
+        }
+      }
+    },
+    {
+      "id": "617bf753e8c424459685f735d54bbba3a24e6718216634d8befdcacbebc6d34f",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF0515&ssn=0&y=2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-515-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-SF-515-2023 (Open States sponsor list): SF515 (2023-2024 Regular): Photo ID requirement to register to vote establishment.",
+      "subjects": [
+        "photo ID with proof of residence to vote at the polls and with absentee ballots",
+        "photo ID to register on election day (vouching removed)",
+        "new voter identification card",
+        "provisional ballot or sworn affidavit if no ID"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0), 2023-01-19; official copy, https://www.revisor.mn.gov/bills/93/2023/0/SF/515/versions/0/ (Open States text id 90368053))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-SF-515-2023.v0.html",
+          "sha256": "d6dbfbf7ce4890570169ccd5cde6694ce49e131264c2710ba4111090c6e645a3"
+        }
+      }
+    },
+    {
+      "id": "4f947da51384b54db90064b15a9f9d1944e808f0d66e7ec510ae475f81c00ae8",
+      "kind": "own-words",
+      "url": "https://mnsenaterepublicans.com/?p=31196",
+      "date": "2021-05-04",
+      "date_precision": "day",
+      "passage": "“Voter ID is a common-sense way to increase credibility, security, and integrity in our election process,” said Monday. “It is overwhelmingly popular across the state because it is so easily accessible. I believe we need to make these changes in order to protect the rights of all legal voters.”",
+      "note": "Quote in a Senate caucus release issued after the Senate passed a voter ID bill (SF 173). Name missing from the page text before 'said Monday'; release is titled as about Senator Dornink. The release also describes the bill: ID for in-person, absentee and mail voting, a free ID card, provisional ballot, and a sworn affidavit fallback.",
+      "subjects": [
+        "voter ID at the polls",
+        "mail-ballot ID",
+        "free state ID",
+        "provisional ballot and affidavit for voters without ID"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:55:59.205Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "df11a4259e58544f3aa3b4d8cbc1f8ed3951f29e3c74321b3301073c81115caa",
+      "kind": "own-words",
+      "url": "https://mnsenaterepublicans.com/?p=37903",
+      "date": "2023-02-23",
+      "date_precision": "day",
+      "passage": "There is another Democrat bill working its way through committee that seeks to tie automatic voter registration to a driver’s license application. When this proposal is combined with the Driver’s Licenses for All legislation, Minnesota’s elections will be significantly compromised.",
+      "note": "Statement issued in his name by the Senate caucus on the Driver's Licenses for All bill; he raises worry that licenses of non-citizens look the same as other licenses and could be linked to automatic voter registration.",
+      "subjects": [
+        "non-citizen voting",
+        "driver's license and voter registration link",
+        "election integrity"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:55:59.205Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "voter ID with absentee and mail ballots",
+        "provisional ballot and affidavit for voters without ID",
+        "free state ID",
+        "proof of citizenship to register",
+        "non-citizen voting",
+        "driver's license and voter registration link",
+        "election integrity"
+      ],
+      "places": [
+        "On the Record (0 appearances found)",
+        "the Senate caucus site (two releases read)",
+        "https://www.senate.mn/members/member_bio.html?mem_id=1210 (opened, but it was another member's page; his own member page not located)",
+        "blocked: https://ballotpedia.org/Gene_Dornink",
+        "https://ivoterguide.com/candidate/55007/race/12102/election/981 (page names him as a candidate for Senate District 23; nothing on the subject in the readable text)",
+        "news search on name plus subject words (two searches; only the caucus releases were his own words)",
+        "sponsor list: covered by bulk bill data",
+        "not reviewed: campaign site (not located)"
+      ],
+      "found": 2,
+      "at": "2026-12-03T23:55:59.205Z",
+      "by": "source-collector"
+    }
+  ]
 }

@@ -1,0 +1,70 @@
+{
+  "id": "ME-LD-1761-2017",
+  "scope": "state:me",
+  "title": "LD1761 (128th Legislature (2017-2018)): An Act Regarding The Prohibition On The Possession Of A Firearm On School Property",
+  "urls": [
+    "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=1761&snum=128",
+    "https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=HP1215&item=1&snum=128"
+  ],
+  "version": "as-filed",
+  "sponsors": [
+    {
+      "name": "MARTIN",
+      "role": "prime",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Patrick W. Corey",
+      "role": "co",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Jim Dill",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "c0b96558-d6b2-4029-b680-40c5cc815688"
+    },
+    {
+      "name": "Troy Jackson",
+      "role": "co",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Thomas B. Saviello",
+      "role": "co",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Stephen S. Stanley",
+      "role": "co",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Jeff Timberlake",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "f6c4c795-fac0-4b57-8b6e-0ae57515f941"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "Open States bulk data (Maine) (gun-policy Stage 5, Maine); operative text read by a Sonnet fill agent from the official Maine text (Introduced, official copy, https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=HP1215&item=1&snum=128; sha256 e456146b6b0b084af94d05e6cd8e80af5474e14eb8622c38f344450a64113ca1)",
+    "fetched_at": "2026-12-01T20:53:42.175823Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/ME-LD-1761-2017.introduced.pdf",
+      "sha256": "e456146b6b0b084af94d05e6cd8e80af5474e14eb8622c38f344450a64113ca1"
+    },
+    "note": "Introduced LD 1761 as printed (128th Legislature). No recorded votes; no committee amendment text saved."
+  },
+  "operative_text": "Sec. 1 (20-A MRSA §6552, sub-§2, ¶D): D. The prohibition on the possession of a firearm does not apply to a person who possesses a firearm in a motor vehicle as long as the following conditions are met: (1) The person is dropping off or picking up a student and remains in the vehicle; and (2) In accordance with the federal Gun-Free School Zones Act of 1990, the firearm is not loaded and is in either a locked container or a locked firearms rack on the motor vehicle."
+}

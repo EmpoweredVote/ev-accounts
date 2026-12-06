@@ -57,6 +57,12 @@ import pg from 'pg';
 import { SITTING_SENATOR_SQL } from './lib/office-tiers.mjs';
 import { TOPIC_PATTERNS, matchTopics } from './lib/topic-lead-patterns.mjs';
 
+// ADR 0009 § 4: bioguide ids come from trusted rows of the id map, never from politicians.bioguide_id
+// (a copy being retired) and never from a name-matched row. Same text as TRUSTED_BIOGUIDE_ROWS_SQL in
+// src/lib/memberIds.ts; this file runs under plain node and cannot import TypeScript.
+const TRUSTED_BIOGUIDE_ROWS_SQL = `SELECT politician_id, id_value AS bioguide FROM essentials.legislative_politician_id_map
+  WHERE id_type = 'bioguide' AND match_method IN ('seat', 'id_crosswalk', 'manual')`;
+
 const args = process.argv.slice(2);
 const flag = (n) => { const h = args.find((a) => a.startsWith(`--${n}=`)); return h ? h.slice(n.length + 3) : null; };
 const cohort = flag('cohort');
@@ -181,19 +187,21 @@ try {
   let people;
   if (bioguide) {
     const { rows } = await pool.query(
-      'SELECT id, full_name, bioguide_id FROM essentials.politicians WHERE bioguide_id = $1', [bioguide]);
+      `SELECT p.id, p.full_name, bm.bioguide AS bioguide_id
+         FROM (${TRUSTED_BIOGUIDE_ROWS_SQL}) bm JOIN essentials.politicians p ON p.id = bm.politician_id
+        WHERE bm.bioguide = $1`, [bioguide]);
     if (!rows.length) { console.error(`leads: no politician with bioguide_id ${bioguide}`); process.exit(1); }
     people = rows;
   } else if (cohort === 'senate') {
     const { rows } = await pool.query(`
-      SELECT DISTINCT p.id, p.full_name, p.bioguide_id
+      SELECT DISTINCT p.id, p.full_name, bm.bioguide AS bioguide_id
         FROM essentials.politicians p
+        JOIN (${TRUSTED_BIOGUIDE_ROWS_SQL}) bm ON bm.politician_id = p.id
         LEFT JOIN essentials.office_current_holder h ON h.politician_id = p.id
         LEFT JOIN essentials.offices  o ON o.id = COALESCE(p.office_id, h.office_id)
         LEFT JOIN essentials.districts d ON d.id = o.district_id
        WHERE p.is_active AND NOT COALESCE(p.is_vacant, false)
          AND ${SITTING_SENATOR_SQL}
-         AND p.bioguide_id IS NOT NULL
        ORDER BY p.full_name`);
     people = rows;
   } else {

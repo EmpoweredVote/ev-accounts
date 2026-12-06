@@ -224,6 +224,274 @@
         "fetched_at": "2026-11-19T22:32:17.588Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "6dd23835e34e4d0ed1dc3fc2e37e3ee58b26093220daa46d4aee14620b9262be",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF0173&ssn=0&y=2021",
+      "date": "2021-05-03",
+      "date_precision": "day",
+      "instrument_id": "MN-SF-173-2021",
+      "act": "yea",
+      "motion": "Senate Third reading Passed",
+      "gate_by_topic": {
+        "voting-rights": "none"
+      },
+      "note": "MN Senate, Senate Third reading Passed, 2021-05-03: yea (tally 34–32); census gate: none.",
+      "subjects": [
+        "photo ID required to vote in person and to register on election day",
+        "proof of identity and residence with absentee ballots",
+        "free voter identification card",
+        "provisional ballot with seven-day cure or sworn affidavit"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 3), 2021-05-03; official copy, https://www.revisor.mn.gov/bills/92/2021/0/SF/173/versions/3/ (Open States text id 90357275))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-SF-173-2021.v3.html",
+          "sha256": "02e3dc440c28c7b2a2e545052844344f035695cf98363081e9b2f70462839239"
+        }
+      }
+    },
+    {
+      "id": "196e808ca1e8227463ef441d84764b02600d5c966c7a754fd2e1a8fc0acbe68d",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF1064&ssn=0&y=2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-1064-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of MN-SF-1064-2023 (Open States sponsor list): SF1064 (2023-2024 Regular): People who register on election day requirement to cast provisional ballots.",
+      "subjects": [
+        "no proof-of-residence document for election day registration",
+        "provisional ballot for everyone who registers on election day",
+        "sworn statement in place of vouching or documents",
+        "challenged ballot for voters with a flagged registration"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0), 2023-01-31; official copy, https://www.revisor.mn.gov/bills/93/2023/0/SF/1064/versions/0/ (Open States text id 90367118))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-SF-1064-2023.v0.html",
+          "sha256": "e5ad72cca20dfaa132d1c68e472eaf63210ab90cd93b2efb7148c02e8520686c"
+        }
+      }
+    },
+    {
+      "id": "7c108851c9f01818d2a8d2fa87ed4e4d366e03e6252bf6be5ca9939acd714ce1",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF2896&ssn=0&y=2022",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-2896-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-SF-2896-2021 (Open States sponsor list): SF2896 (2021-2022 Regular): Minnesota Elections Integrity Act.",
+      "subjects": [
+        "photo ID and proof of residence to vote at the polls and by mail",
+        "voter identification card for people without a license",
+        "provisional ballot cured within seven days by documents or affidavit"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0), 2022-02-03; official copy, https://www.revisor.mn.gov/bills/92/2022/0/SF/2896/versions/0/ (Open States text id 90358297))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-SF-2896-2021.v0.html",
+          "sha256": "37f5de739755615450f280ecf8510da259bc55cb4ebf793db712dc9c186dcf73"
+        }
+      }
+    },
+    {
+      "id": "7c5969a5351496ccade02339ce4fb53896d9f223c5f2e6c1771276292d057eba",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF3420&ssn=0&y=2022",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-3420-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of MN-SF-3420-2021 (Open States sponsor list): SF3420 (2021-2022 Regular): Photo ID requirement to register to vote and to vote; voter identification card creation.",
+      "subjects": [
+        "photo ID with address required to vote at the polls and to register on election day",
+        "new state voter identification card",
+        "provisional ballot for a voter without ID, cured within 7 days by showing ID or a sworn affidavit"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0), 2022-02-23; official copy, https://www.revisor.mn.gov/bills/92/2022/0/SF/3420/versions/0/ (Open States text id 90365320))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-SF-3420-2021.v0.html",
+          "sha256": "f7ee1958187499e253aec0ef35fdd3396811dd1efff0c8acc59ffdbf707c04af"
+        }
+      }
+    },
+    {
+      "id": "a9323fae5e5e76045bba8c748fff011fde9befc9dbc33e96b11846f28a55fcae",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF3537&ssn=0&y=2022",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-3537-2021",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of MN-SF-3537-2021 (Open States sponsor list): SF3537 (2021-2022 Regular): Provisional ballots requirements for people who register on election day and voters with a challenged registration status.",
+      "subjects": [
+        "provisional ballot for every election-day registrant",
+        "no proof-of-residence documents or vouching to register on election day",
+        "challenged-registration voters cast a ballot and show proof of eligibility within 7 days"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0), 2022-02-24; official copy, https://www.revisor.mn.gov/bills/92/2022/0/SF/3537/versions/0/ (Open States text id 90358042))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-SF-3537-2021.v0.html",
+          "sha256": "03b1a3d02adc23d0b6e41689527ad7ca64d5441804ac96f63925460c06efc3e8"
+        }
+      }
+    },
+    {
+      "id": "75e18b79bc60352744156c4a7f05a8b53985035c7a8ea736c02dd2a897c8d8fb",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF3571&ssn=0&y=2020",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-3571-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-SF-3571-2019 (Open States sponsor list): SF3571 (2019-2020 Regular): Voter registration photo ID requirement; voter identification card creation; provisional ballot establishment; reporting and appropriation.",
+      "subjects": [
+        "photo ID required to vote at the polls and to register on election day",
+        "photo ID or sworn affidavit for absentee voters",
+        "provisional ballot for a voter without ID",
+        "free state voter identification card"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 2); official copy, https://www.revisor.mn.gov/bills/91/2020/0/SF/3571/versions/2/ (Open States text id 90343462))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-SF-3571-2019.v2.html",
+          "sha256": "45193d1122f1f0e62ed0a72e3fca3b917ab885c1275fd3e51d73c1632a73fb66"
+        }
+      }
+    },
+    {
+      "id": "cd8f24c3fff60e3a4f2c20faa7228d592e1a96e0431f4a78c8624b698eb51713",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF0630&ssn=0&y=2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-630-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of MN-SF-630-2023 (Open States sponsor list): SF630 (2023-2024 Regular): Photo ID requirement to register to vote and to vote.",
+      "subjects": [
+        "photo ID to vote at the polls and by mail",
+        "new state voter identification card",
+        "provisional ballot or affidavit for a voter without ID",
+        "vouching removed for election day registration"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0), 2023-01-20; official copy, https://www.revisor.mn.gov/bills/93/2023/0/SF/630/versions/0/ (Open States text id 90368013))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-SF-630-2023.v0.html",
+          "sha256": "3ff51d0bfdcb76465d5d110cfa3c88292cb470f4a60b76f1d49deeabd8143f15"
+        }
+      }
+    },
+    {
+      "id": "d42932e42d23cd88fcdec905affeaccb79efd9a83e2a29071b5c3fd0e5a2e199",
+      "kind": "own-words",
+      "url": "https://www.mnsenaterepublicans.com/jasinski-minnesota-senate-approves-widely-popular-voter-id-requirement/",
+      "date": "2021-05-03",
+      "date_precision": "day",
+      "passage": "“Requiring photo identification to vote is one of the easiest, most sensible changes we can make to restore faith and trust in our election process,” said Senator John Jasinski (R-Faribault). “This is exactly why it is so widely popular -- despite the fear-mongering, folks know that it will not harm or disenfranchise anyone. It is common-sense, plain and simple.”",
+      "note": "Statement in a caucus release on Senate passage of the photo ID bill (in person, absentee, mail); he says photo ID is sensible, restores trust and will not disenfranchise anyone. The release also describes the free voter ID card, provisional ballot and sworn affidavit fallback.",
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID for absentee and mail voting",
+        "provisional ballot and affidavit for voters without ID"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:57:40.080Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "6bacb2d3d2dd1ebe1d5c4f0c89209a39264eb46d5a57fe362f527bde957dbb28",
+      "kind": "own-words",
+      "url": "https://www.mnsenaterepublicans.com/jasinski-video-documenting-ballot-harvesting-in-minneapolis-is-alarming/",
+      "date": "2020-09-28",
+      "date_precision": "day",
+      "passage": "“The video is alarming. We have heard stories about ballot harvesting, but this appears to be pretty clear and irrefutable evidence. The only question that remains is at what scale is it taking place. As a member of the Senate’s State Government and Elections Committee, I am committed to getting to the bottom of this so our elections are conducted fairly and without fraud.",
+      "note": "Statement on a video about absentee ballot collection in Minneapolis; calls for investigations. Related election-integrity material, not about ID itself.",
+      "subjects": [
+        "ballot harvesting and absentee ballots",
+        "election integrity"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:57:40.080Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "732339e694f4f7f1c7e7d2dc71ad3ba6103433d2b3b4899776c8d5194b5d2b58",
+      "kind": "own-words",
+      "url": "https://www.mnsenaterepublicans.com/wp-content/uploads/2026/03/2026-0304-SAVE-Act-Letter.pdf",
+      "date": "2026-02-27",
+      "date_precision": "day",
+      "passage": "The SAVE Act addresses a fundamental democratic principle: only eligible U.S. citizens should vote in our elections. By mandating verifiable proof of citizenship, it would strengthen electoral integrity, enhance public confidence, and help prevent fraud or any potential noncitizen participation through a uniform national standard.",
+      "note": "Joint letter to the U.S. Senate majority leader urging passage of the SAVE Act; he is one of the state legislators who signed it with his name and district. Statement issued jointly, not his alone.",
+      "subjects": [
+        "proof of citizenship to vote",
+        "SAVE Act",
+        "non-citizen voting"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:57:40.080Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -250,6 +518,34 @@
       ],
       "found": 2,
       "at": "2026-11-19T22:32:17.588Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID for absentee and mail voting",
+        "voter ID card and provisional ballot or affidavit for voters without ID",
+        "proof of citizenship (SAVE Act)",
+        "ballot harvesting and election integrity"
+      ],
+      "places": [
+        "In scope: won the Aug 11 2026 primary for Senate District 19 and is the general-election nominee (https://www.kttc.com/2026/08/12/minnesota-senate-district-19-republican-primary-claimed-by-john-jasinski/)",
+        "On the Record (0 meetings)",
+        "sponsor list: covered by bulk bill data",
+        "the Senate caucus member page and its news search for his name plus voter ID (read; two releases saved)",
+        "the Senate caucus 2026 SAVE Act letter (read; signed by him)",
+        "the official Senate member page: not reviewed: https://www.mnsenate.gov/members/index.php?ls=&mem_id=1091 (no content naming him)",
+        "blocked: https://ballotpedia.org/John_Jasinski",
+        "blocked: https://picso101.sci.pitt.edu/CivicWatch/who/4809362352?topic=2",
+        "not reviewed: https://twitter.com/senatorjasinski",
+        "not reviewed: https://facebook.com/SenatorJohnJasinski",
+        "news searches on his name plus voter ID, photo ID, SAVE Act (leads only)",
+        "SF 5050 (2026 photo ID bill) author list: he is not listed"
+      ],
+      "found": 3,
+      "at": "2026-12-03T23:57:40.080Z",
       "by": "source-collector"
     }
   ]

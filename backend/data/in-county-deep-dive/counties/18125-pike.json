@@ -1,0 +1,160 @@
+{
+  "fips": "18125",
+  "county": "Pike",
+  "read": "2026-11-28",
+  "website": "https://www.pikecounty.in.gov",
+  "sources": {
+    "commissioners": "pikecounty.in.gov/government/county_commissioners/index.php: \"Members:\" \"Jeff Nelson District 1 12/31/2028\", \"Mark Flint, President District 12/31/2026\" (district number missing on the page; Flint won District 2 in 2022), \"Ryan Coleman District 3 12/31/2028\"",
+    "council": "pikecounty.in.gov/government/county_council/index.php: \"Councilmen:\" \"Jon Craig-President\", \"Greg Willis-Vice President\", \"Max Elliott\", \"Randy Harris\", \"Jeff Harting\", \"Eric Smith\", \"Travis Troutman\" (no districts printed; each takes the district they won)",
+    "office": "the office's own page, pikecounty.in.gov/elected_official_offices/<office>/index.php, which names the officeholder",
+    "contact": "pikecounty.in.gov/government/contact_us.php (staff directory): \"Treasurer Susan Brittain Treasurer's Office\", \"Surveyor Rich Williams Pike County Drainage Board\", \"Auditor Judith Gumbel Auditor's Office\"",
+    "sheriff": "pikecountysheriffsoffice.com (linked as \"Sheriff\" from pikecounty.in.gov; rendered in headless Chrome): \"Sheriff Jason McKinney\"",
+    "coroners_board": "NOT NAMED on any county page read 2026-11-28; seated because the seat's 2024 winner is named by the State Coroners Training Board directory (in.gov/ctb/coroners-directory): \"Pike | Nicholas | Henson | P.O. Box 274\"",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"83rd Judicial Circuit ( Pike County) / Prosecutor: Darrin E. McDonald\""
+  },
+  "seats": [
+    {
+      "kind": "commissioner",
+      "district": "1",
+      "holder": "Jeff Nelson",
+      "src": "commissioners"
+    },
+    {
+      "kind": "commissioner",
+      "district": "2",
+      "holder": "Mark Flint",
+      "src": "commissioners"
+    },
+    {
+      "kind": "commissioner",
+      "district": "3",
+      "holder": "Ryan Coleman",
+      "src": "commissioners"
+    },
+    {
+      "kind": "council",
+      "district": "1",
+      "holder": "Randy Harris",
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "2",
+      "holder": "Jon Craig",
+      "alt": [
+        "Jon W Craig"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "3",
+      "holder": "Max Elliott",
+      "alt": [
+        "Max D Elliott"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "4",
+      "holder": "Travis Troutman",
+      "alt": [
+        "Travis C Troutman"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Eric Smith",
+      "alt": [
+        "Eric J Smith"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Jeff Harting",
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Greg Willis",
+      "alt": [
+        "Greg K Willis"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "assessor",
+      "holder": "Mike Goodpaster",
+      "src": "office",
+      "quote": "assessor/index.php: \"Mike Goodpaster\"; \"Pike County Assessor Mike Goodpaster is encouraging property owners ...\""
+    },
+    {
+      "kind": "auditor",
+      "holder": "Judith Gumbel",
+      "alt": [
+        "Judith Kinman Wood Gumbel"
+      ],
+      "src": "office",
+      "quote": "auditor/index.php: \"Judith Gumbel - Auditor\""
+    },
+    {
+      "kind": "clerk",
+      "holder": "Alan Evans",
+      "src": "office",
+      "quote": "clerk/index.php: \"Alan Evans\""
+    },
+    {
+      "kind": "coroner",
+      "holder": "Nicholas Henson",
+      "alt": [
+        "Nicholas H Henson"
+      ],
+      "src": "coroners_board"
+    },
+    {
+      "kind": "recorder",
+      "holder": "Misty Coleman",
+      "src": "office",
+      "quote": "recorder/index.php: \"Misty Coleman\""
+    },
+    {
+      "kind": "sheriff",
+      "holder": "Jason McKinney",
+      "alt": [
+        "Jason K Mckinney"
+      ],
+      "src": "sheriff"
+    },
+    {
+      "kind": "surveyor",
+      "holder": "Rich Williams",
+      "src": "contact"
+    },
+    {
+      "kind": "treasurer",
+      "holder": "Susan Brittain",
+      "alt": [
+        "Susan (Wheeler) Brittain"
+      ],
+      "src": "contact"
+    },
+    {
+      "kind": "prosecutor",
+      "holder": "Darrin E. McDonald",
+      "src": "prosecutor"
+    }
+  ],
+  "namesakes": [
+    {
+      "name": "Max B. Elliott",
+      "id": "8328c9ef-c1ac-4e35-9d0b-e40a84fc50b8",
+      "why": "Davis County UT surveyor"
+    }
+  ]
+}

@@ -1725,7 +1725,100 @@ convenes on the third Tuesday in January, well after, so the two events are plai
 
 ---
 
-## CO — Colorado · 18 offices · ✅ sourced 2026-11-22 (5 bodies, 2 dates)
+## CO — Colorado · 19 offices · ✅✅ APPLIED 2026-11-25 (`CC_0516` / `CC_0517` / `CC_0518`) — **two dates, four instruments, and five corrections to this section**
+
+### 🔴🔴 FIVE CORRECTIONS TO THIS SECTION, MADE WHEN THE WAVE WAS BUILT (2026-11-25)
+
+Every one of them was found by **reading the instruments this section cites**, and the first three
+are invisible to every count, digest and view in the database.
+
+1. 🔴🔴 **NINETEEN OFFICES, NOT EIGHTEEN, AND THE NINETEENTH IS THE LIEUTENANT GOVERNOR.** This
+   section said *"⚠ Only four executives are pending and that is correct — Colorado's Lieutenant
+   Governor runs on the Governor's ticket (Art. IV, § 3), so it is the ticket case, not a gap."*
+   **The ticket fact is right and the conclusion is wrong.** We hold a `Colorado Lieutenant
+   Governor` office row, a 2026-11-03 race row on it, and **seven candidates, every one of whom
+   carries `result IS NULL`** — not `advanced`, blank. The pending set is four because a RESULT is
+   missing, not because the office has no contest. ▶ Art. IV § 1(1) names the Lieutenant Governor
+   **in the same sentence** as the other four and gives it the same commencement, so `CC_0516`
+   **dates** it and `CC_0518` does not seat it — Arizona's Corporation Commission shape.
+   ⚠ And the ticket pairing is not in our data either: both races hold seven candidates and
+   `external_id` is NULL on all fourteen, so **equal counts are not a pairing**. Art. IV § 3 makes
+   the winner knowable in law and our schema cannot express it.
+   🔴 **This is the FOURTH form of the Lieutenant-Governor hole in this pass and the most
+   complete** — Arizona has a winner and no office row, Maryland an office row and no race at all,
+   Colorado the office, the race, the candidates and no result.
+2. 🔴🔴 **THE STATE BOARD OF EDUCATION'S TERMS ARE IN C.R.S. § 22-2-105(1), NOT § 22-2-104(1).**
+   § 22-2-104 is *"Offices and positions - nature"* — which departmental positions are exempt from
+   the state personnel system — and contains **no date of any kind**. Every word quoted below is in
+   § 22-2-105(1), verbatim, including all five anchors. 🔴 The quote was right and the section
+   number was not, and **the day it produces is unaffected**, so nothing mechanical could see it.
+   Third state running to supply an instance, after Nebraska and Texas.
+3. 🔴🔴 **THE 2026 BOARD OF EDUCATION COHORT IS THREE SEATS AND WE HOLD TWO. DISTRICT 3 WAS ON THE
+   BALLOT AND HAS NO RACE ROW OF ANY YEAR.** Proved three independent ways: § 22-2-105(1)'s own
+   arithmetic (the 1984 election set Districts 1 **and 3** on six-year terms commencing the second
+   Tuesday in January 1985, and 1985 + 6n reaches 2027); **Colo. Const. Art. XII § 11** ("The term
+   of office of any officer **elected to fill a vacancy** shall terminate at the **expiration of
+   the term during which the vacancy occurred**" — Sherri Wright won the November 2024 election
+   for the remainder of Stephen Varela's term); and the **Colorado Department of Education's own
+   news release of 8 January 2025**, which states that her *"term of office runs through January
+   2027"* while giving the other three new members "through January 2031". ▶ So Sherri Wright will
+   be left holding District 3 on our pages past the expiry of her own term — New Mexico's Public
+   Education Commission District 7 shape. **The fix is the result, not a closure.**
+4. 🔴 **THE CLOSURE ARGUMENT FOR § 2-2-303.5 IS RIGHT FOR A REASON THIS SECTION DOES NOT GIVE.**
+   It said *"subsection (3) requires action during a regular session"*. **(3) says no such thing** —
+   it names no time limit at all. It is **(4)**'s opening words, *"in the event the general assembly
+   does not act **during the regular session** pursuant to subsection (3)"*, that confine it; and
+   (4) was never reachable in this cycle because the assembly **did** act under (3).
+   🟢🟢 **And there is a stronger fact than either closure argument, because it bounds the error
+   instead of arguing about it: (3) and (4) both confine any designated day to "on or after January
+   1 but prior to" the second Wednesday** — for 2027, **[2027-01-01 .. 2027-01-12]**. No lawful
+   designation, past or future, can put this term outside a twelve-day window. `CC_0516`'s
+   assertion 3a is that gate, and control **C4** is the only thing that reaches it.
+5. 🔴 **"Idaho's Ada County is scheduled for [2027-01-11] too" IS FALSE** (the claim is in
+   `PICKUP.md`'s handoff and in this file's neighbours). Measured 2026-11-25: that square carries
+   **193 `office_swearing_in` rows from exactly two states**, Oregon and Washington. Idaho's only
+   forward-dated rows are its seven state executives on 2027-01-04 and three federal seats on
+   2027-01-03; **no Idaho office carries any row on 2027-01-11**. The conclusion (the square is
+   crowded) is right and one of its three reasons is not.
+
+### 🟢🟢 AND FOUR THINGS THIS SECTION DID NOT HAVE
+
+- **The resolution carries its own positive control, and this section used one cell of it.** The
+  attached Joint Rule 22B deadline schedule prints **28 (ordinal day, weekday, calendar date)
+  triples**. Computed from a 1st day of Monday 2027-01-11, **all 28 agree**; computed from the
+  statutory default of Wednesday 2027-01-13, **0 of 28 agree**. A transcription error in the
+  convening date would need twenty-eight consistent companions. The control is **entirely inside
+  the document**, which is what makes it worth having for a `published` basis.
+- **The designation mechanism was confirmed in two more cycles, from documents of the same kind.**
+  **HJR18-1021** designates *"FRIDAY, JANUARY 4, 2019"* and our `office_terms` carries 6 terms on
+  2019-01-04; **HJR22-1025** designates *"MONDAY, JANUARY 9, 2023"* and we carry 37 on 2023-01-09.
+  🟢🟢 **2019 is the cycle that does the work, because it is a FRIDAY** — no ordinal-weekday rule
+  in the Monday/Tuesday/Wednesday family can produce one, so 2019 alone refutes every weekday
+  rival at once. See the rival scoreboard in `REGISTER.md` § CO.
+- **A fourth document explains *why* the day moves in a gubernatorial year**, which this section
+  asserted without a source: **HJR23-1001** sets a Joint Session for *"Monday, January 9, 2023 …
+  upon completion of organizational procedures, for the purpose of canvassing the votes for certain
+  officials"* — Art. IV § 3's canvass, on the convening day itself. ▶ Hence the legislature convenes
+  **before** the executives take office, in all three gubernatorial cycles (4 days apart in 2019,
+  1 in 2023, 1 in 2027).
+- 🟢🟢 **§ 23-20-103 POINTS AT C.R.S. § 24-12-101, AND THAT SETTLES THE OATH QUESTION FOR THE WHOLE
+  STATE IN ONE INSTRUMENT** — a pointer this section never followed. § 24-12-101 requires an oath
+  *"BEFORE the person enters upon the discharge"* of the office and filed *"before the person
+  enters upon the public office or position"*; **Colo. Const. Art. XII § 8** says the same
+  constitutionally. ▶ **The oath is a precondition to the term, not its start** — and because both
+  are general, they answer the question for the one body (the Regents) whose own statute names no
+  commencement at all. ⚠ Art. XII § 10 ("refusal to qualify - vacancy") is the clause most likely
+  to be misread as a qualification-start rule: it makes the office vacant, it does not date a term.
+- 🔴 **The Regents' flagged weakness was SWEPT and the sweep came back EMPTY, which is itself the
+  finding.** New Mexico's equivalent was repaired by a general constitutional commencement clause;
+  **Colorado has none.** All 29 articles were scanned and the constitution holds exactly **two**
+  term-commencement provisions — Art. IV § 1(1) and Art. V § 7. So the Regents' day rests on the
+  1973 transitional provision alone. 🟢 But § 23-20-102(2)'s three cohorts **reconcile with the
+  body's own roster on all nine seats**, so that body has **no results gap**: 2002 + 6n reaches
+  2020, Districts 2, 6 and 7 ran 2021–2027, and those are exactly the three we hold.
+- 🟢 **The constitution prints each article exactly once** — 29 headings, 29 distinct numerals.
+  Connecticut's document carried ARTICLE FOURTH twice with the superseded copy first and the cycle
+  arithmetic passed on both, so the check is cheap and its absence is invisible.
 
 🔴🔴 **COLORADO'S LEGISLATURE IS THE FIRST BODY IN THIS PASS WHOSE DATE COMES FROM A `published`
 SOURCE RATHER THAN A STATUTE — AND THE STATUTORY DEFAULT WOULD HAVE BEEN TWO DAYS WRONG.**
@@ -1735,7 +1828,8 @@ SOURCE RATHER THAN A STATUTE — AND THE STATUTORY DEFAULT WOULD HAVE BEEN TWO D
 | House of Representatives | 6 | **2027-01-11** (Mon) | Art. V, § 7 + **HJR26-1031** | `published` |
 | Senate | 3 | **2027-01-11** (Mon) | Art. V, § 7 + **HJR26-1031** | `published` |
 | Governor · Secretary of State · Treasurer · Attorney General | 4 | **2027-01-12** (Tue) | Art. IV, § 1(1) | `statute` |
-| State Board of Education | 2 | **2027-01-12** (Tue) | C.R.S. § 22-2-104(1) | `statute` |
+| **Lieutenant Governor** — DATED, NOT SEATED | 1 | **2027-01-12** (Tue) | Art. IV, § 1(1) — the same sentence | `statute` |
+| State Board of Education | 2 | **2027-01-12** (Tue) | C.R.S. **§ 22-2-105(1)** (NOT § 22-2-104) | `statute` |
 | Board of Regents, University of Colorado | 3 | **2027-01-12** (Tue) | C.R.S. § 23-20-105(2) — ⚠ weaker, see below | `statute` |
 
 ### 🔴 The legislature: the term begins on CONVENING, and the convening date is designated
@@ -1802,13 +1896,22 @@ Anchor-plus-cycle, the Arizona shape: 1967 + 4n reaches 2027. Second Tuesday of 
 **2027-01-12**. 🟢 **Control:** our one dated Colorado executive row starts **2019-01-08**, the
 second Tuesday of January 2019.
 
-⚠ **Only four executives are pending and that is correct** — Colorado's Lieutenant Governor runs
-on the Governor's ticket (Art. IV, § 3), so it is the ticket case, not a gap.
+🔴🔴 ~~**Only four executives are pending and that is correct** — Colorado's Lieutenant Governor
+runs on the Governor's ticket (Art. IV, § 3), so it is the ticket case, not a gap.~~
+**CORRECTED 2026-11-25 — see correction 1 at the top of this section.** The ticket fact is right
+and the conclusion is wrong: we hold a Lieutenant Governor office row, a 2026 race row on it and
+**seven candidates with no recorded result**, so the pending set is four because a RESULT is
+missing. **Art. IV § 1(1) names the Lieutenant Governor in the same sentence as the other four**
+and gives it the same commencement, so `CC_0516` dates it and nothing seats it.
+⚠ Art. IV § 3's own words make the answer knowable in law and not in our data: the Governor and
+Lieutenant Governor are *"chosen jointly by the casting by each voter of a **single vote applicable
+to both offices**"*, so the winner is determined entirely by the Governor's result — but **no column
+records the ticket pairing**, and equal candidate counts are not one.
 
 ### The two boards
 
 **State Board of Education** — Art. IX, § 1 leaves the terms to be "by law prescribed", and
-**C.R.S. § 22-2-104(1)** prescribes them, anchoring every cohort on the same day:
+**C.R.S. § 22-2-105(1)** prescribes them, anchoring every cohort on the same day — 🔴 **this section first cited § 22-2-104(1), which is "Offices and positions - nature" and holds no date; see correction 2 above**:
 
 > … all such terms **commencing on the second Tuesday in January 1983** … **the second Tuesday in
 > January 1985** … **the second Tuesday in January 1987** … a six-year term **commencing on the
@@ -1859,26 +1962,101 @@ while the question "is it an oath?" still answers no.
 
 ### Carried into the row
 
-| field | legislature | executives + both boards |
-|---|---|---|
-| `election_date` | 2026-11-03 | 2026-11-03 |
-| `swearing_in_date` | **2027-01-11** | **2027-01-12** |
-| `window_end_date` | NULL (the date is fixed, not a window) | NULL |
-| `basis` | **`published`** | `statute` |
-| `rule_id` | `co-hjr26-1031-convening` | `co-second-tuesday-january` |
+⚠ **FOUR `rule_id`s, NOT THE TWO THIS SECTION FIRST PLANNED.** The five Art. IV § 1(1) officers
+share one, because the clause names all five in one sentence. The two boards reach the same day by
+**different statutes** and are kept apart, which is Connecticut's warning against a later reader
+merging clauses that merely agree — and it matters most for the Regents, whose instrument is a
+1973 transitional provision and is the weakest citation in the state.
+
+| field | legislature (9) | executives + Lt Gov (5) | Board of Education (2) | Regents (3) |
+|---|---|---|---|---|
+| `election_date` | 2026-11-03 | 2026-11-03 | 2026-11-03 | 2026-11-03 |
+| `swearing_in_date` | **2027-01-11** | **2027-01-12** | **2027-01-12** | **2027-01-12** |
+| `window_end_date` | NULL (the date is fixed, not a window) | NULL | NULL | NULL |
+| `basis` | **`published`** | `statute` | `statute` | `statute` |
+| `rule_id` | `co-hjr26-1031-convening` | `co-const-art4-s1-second-tuesday-january` | `co-crs-22-2-105-second-tuesday-january` | `co-crs-23-20-105-second-tuesday-january` |
+
+### ✅✅ APPLIED 2026-11-25 — and what the live read path shows
+
+`CC_0516` dated **19** offices, `CC_0517` seated **9** on 2027-01-11 and `CC_0518` seated **9** on
+2027-01-12. Verified after the apply: `office_pending_winner` **0** for Colorado's state tier ·
+`office_next_term` **9 + 9** · the unflagged drift baseline **still 238** · each seating file
+recovers its own 9 by slot · Jared Polis's 2019-01-08 survived its own closure · **four live
+addresses through `api.empowered.vote`** (237 office rows scanned, 30 with an incoming holder).
+
+🟢🟢 **THE THREE-LINK CHAIN RENDERS ON ONE PAGE, BY NAME.** At 200 E Colfax Ave, Denver: the
+Governor shows **Jared Polis → Phil Weiser on 2027-01-12**, the Attorney General **Phil Weiser →
+Jena Griswold**, and the Secretary of State **Jena Griswold → Amanda Gonzalez**. Weiser appears as
+the incoming Governor *and* the sitting Attorney General on the same page, which is what makes the
+chain visible to a voter.
+
+🟢 **The two dates render distinctly** — 107 N Nevada Ave, Colorado Springs shows State Senate
+District 11 and State House District 18 on **2027-01-11** beside the executives on **2027-01-12**.
+
+🟢🟢 **BOTH BOARDS' STAGGER RENDERS BY ITS NEGATIVES, WHICH IS THE MOST VALUABLE PART OF THE PROBE.**
+Boulder (CD 2) shows **Callie Rennison → Edie Hooton** while Boulder's own Board of Education
+District 2 shows **no incoming**; Lakewood (CD 7) shows **Nolbert Chavez → Nolbert Chavez** and
+**Karla Esser → Karla Esser**; Colorado Springs (CD 5) shows **Ken Montera → no incoming**; and the
+**At-Large Regent and At-Large Board member show no incoming at all four addresses**. A sibling
+expansion would have put an incoming holder on every seat.
+
+🔴 **And the Lieutenant Governor shows `Dianne Primavera → NO INCOMING` at all four addresses** —
+dated and unseated, confirmed on the live read path rather than only in the database.
 
 ---
 
-## TX — Texas · 14 offices · ✅ sourced 2026-11-22 (2 dates, and the split is statutory)
+## TX — Texas · 14 offices · ✅✅ APPLIED 2026-11-25 (`CC_0513` / `CC_0514` / `CC_0515`) — **two dates, THREE instruments, and four corrections to this section**
 
 🔴 **Texas has a single statute that dates almost every elected state officer — and it names, in
 its own words, the four it does not reach.** That exclusion list is the whole of Texas's
 complexity.
 
+> ### 🔴🔴 FOUR CORRECTIONS, MADE 2026-11-25 WHEN THIS SECTION WAS RE-READ BEFORE WRITING
+>
+> **The answer — two dates, 2027-01-01 and 2027-01-19 — was right. Four of the reasons were not,
+> and the reasons are what gets reused.** This is PICKUP's standing instruction ("when its answer
+> is right, check its *reasons* separately") paying for itself a fourth time, after New Mexico,
+> Nebraska and Connecticut.
+>
+> 1. 🔴🔴 **"Eleven" was TWELVE.** The prose below said eleven offices take 2027-01-01; the table
+>    above it says 5 + 7, and production says **12**. A file written from the prose would have
+>    dated eleven and `CC_0514`'s P4 would have refused the twelfth seat **after** writing eleven
+>    terms. Control **C6** plants the wrong number and watches `CC_0513`'s P1 go red.
+> 2. 🔴🔴 **Art. IV § 4 does NOT date the Lieutenant Governor, and this section cited it for
+>    both.** Its heading is *INSTALLATION OF GOVERNOR* and its sentence names only "The Governor
+>    elected at the general election in 1974, and thereafter" — the Lieutenant Governor appears
+>    nowhere in it, and § 601.003(c) excludes that office too. **Art. IV § 16(a)** — *"continue in
+>    office for the same time"* — is the only instrument, corroborated by **Art. IV § 3a** (a
+>    Lieutenant-Governor-elect who succeeds to the Governorship "forfeits the office of Lieutenant
+>    Governor" at the canvass, which is only possible if it is his then) and settled by the 2023
+>    House Journal, which inaugurated both officers at **one joint session**. 🔴 **The date is
+>    right either way, so no count, digest or view could ever see this** — the Washington defect.
+>    The two offices now carry different `rule_id`s.
+> 3. 🔴 **The Board of Education citation was § 7.103, which is ELIGIBILITY FOR MEMBERSHIP and
+>    names no date.** The quoted sentence is **§ 7.104(a) (TERMS)**. The quote was accurate and
+>    the section number was not.
+> 4. ⚠ **"The identical byte count is the tell" is not reliable on this host.** Re-measured
+>    2026-11-25: four of five chapter URLs came back **byte-identical (md5
+>    `efea928e141b80aab41ab6d59381c80a`)** while `curl` reported **two different sizes** for them —
+>    gzip, not content. ▶ **The md5 of the decompressed body is the tell.** The shell is now
+>    ~28 KB rather than the 250,874 bytes recorded here, and **every path returns it with HTTP
+>    200**, including invented ones like `/Docs/GV/word/GV.601.doc` — a soft 404 on everything, so
+>    URL probing cannot distinguish a real document from a wrong guess. Sending the full browser
+>    header set changed nothing: the content is rendered client-side, not gated, so this is the
+>    case Playwright is actually for.
+>
+> 🟢 **And two things this section did not claim, both of which strengthen it:** § 601.003 carries
+> **no escape hatch**, and neither does any of the ten sections of ch. 601 — the only
+> "unless / except as / otherwise provided" phrases in the chapter are in § 601.008 and § 601.009
+> and neither touches a commencement (the scan's pattern fired **twice**, so that is a real
+> negative). And **§ 7.104(a) closes an arithmetic no date source could**: the board holds 15
+> seats, the statute puts **seven** on this odd year's boundary, and exactly 7 of our 15 Board
+> rows were pending.
+
 | body | offices | start date | authority |
 |---|---|---|---|
 | Attorney General · Comptroller · Land Commissioner · Agriculture Commissioner · Railroad Commissioner | 5 | **2027-01-01** (Fri) | Tex. Gov't Code § 601.003(a) |
-| State Board of Education (Districts 2, 5, 6, 7, 9, 13, 14) | 7 | **2027-01-01** (Fri) | § 601.003(a), corroborated by Tex. Educ. Code § 7.103 |
+| State Board of Education (Districts 2, 5, 6, 7, 9, 13, 14) | 7 | **2027-01-01** (Fri) | § 601.003(a), corroborated by Tex. Educ. Code **§ 7.104(a)** |
 | **Governor · Lieutenant Governor** | 2 | **2027-01-19** (Tue) | Tex. Const. Art. IV, § 4 + Gov't Code § 301.001 |
 
 ### The general rule, and the exclusion that creates the second date
@@ -1892,7 +2070,7 @@ complexity.
 > **(c) This section does not apply to the office of governor, lieutenant governor, state senator,
 > or state representative.**
 
-So eleven of Texas's fourteen pending offices are dated **2027-01-01** by one sentence, and the
+So **twelve** of Texas's fourteen pending offices are dated **2027-01-01** by one sentence, and the
 exclusion in (c) is exactly what sends the Governor and Lieutenant Governor somewhere else.
 
 ⚠ **Tex. Const. Art. IV, § 23 is the clause a per-office search finds, and it does not answer the
@@ -1902,7 +2080,8 @@ large … shall each hold office for the term of four years."* Length, not comme
 supplies the day.
 
 🟢 **The State Board of Education's own statute uses the same boundary**, which is why it is dated
-with the five executives rather than separately: **Tex. Educ. Code § 7.103** — *"members of the
+with the five executives rather than separately: **Tex. Educ. Code § 7.104(a)** (⚠ **not § 7.103**,
+which is *Eligibility for Membership* and names no date — corrected 2026-11-25) — *"members of the
 board serve staggered terms of four years with the terms of eight members **expiring on January 1**
 of one odd-numbered year and the terms of seven members expiring on January 1 of the next
 odd-numbered year."* ⚠ That is an *expiry*, so it corroborates § 601.003 rather than replacing it.
@@ -1935,6 +2114,33 @@ needed in the cycles checked. If the 2027 installation slips, the published inau
 supersedes this and `basis` becomes `published`. ▶ **Re-check the two against the inauguration
 before seating them**; the other twelve need no such check.
 
+> 🟢 **DONE 2026-11-25, AND THE ANSWER IS THAT NOTHING PUBLISHED IS INDEPENDENT YET.** Press
+> accounts carry 2027-01-19 — FOX 7 Austin, read in a browser: *"Hinojosa will officially take
+> office at noon on Tuesday, Jan. 19, 2027 … the state's governor is installed on the third Tuesday
+> in January"* — but that page **names its own source as "the Texas Constitution and previous
+> reporting"**. It is the same clause re-read by somebody else, restated through the tautology
+> below, so it is **not corroboration**; counting it would be CLAUDE.md's *the one Oregon date in
+> our own data looks like corroboration and is not*, one step further out. An **inaugural committee
+> was announced 2026-11-24** and no official date publication was found. ▶ `basis` stays `statute`
+> for all 14, and the corroboration remains the two completed cycles: **2015-01-20 in our own
+> `office_terms`** and **2023-01-17 in the House Journal**.
+>
+> 🔴🔴 **AND "THE THIRD TUESDAY IN JANUARY" IS NOT A RIVAL READING — IT IS THIS CLAUSE RESTATED.**
+> The second Tuesday always falls on the 8th–14th, so the first Tuesday after it always falls on
+> the 15th–21st, which is always the third Tuesday. **Proved identical across all 39 odd years
+> 1975–2051.** Press accounts state the rule both ways and both are right. ▶ **A file must not list
+> the third Tuesday among the rules its data refuses** — the identity cannot be separated by any
+> year, so no control, cycle or in-data row can bear on it. `CC_0513`'s assertion 3c asserts the
+> identity instead, and control **C5** is the only thing that would ever move it.
+>
+> **The four rivals that ARE separable, and where they die:** the convening day itself
+> (2027-01-12), the first Monday (**2027-01-04 — 241 live rows**: Wisconsin, Arizona, California,
+> Idaho), the third Monday (**2027-01-18 — 13 live rows: ALABAMA**) and the first Tuesday
+> (2027-01-05). **All four miss Greg Abbott's 2015-01-20**, which is Texas's only dated state
+> term — one row, four rivals, zero survivors, a better result than Connecticut got from its one
+> row. 🔴 Two of the four are live days in other states, so a Monday misreading puts the Texas
+> Governor inside Alabama's cluster rather than producing an absurd date.
+
 ### The source
 
 `https://statutes.capitol.texas.gov/Docs/CN/htm/CN.4.htm` and `…/CN.3.htm` for the constitution,
@@ -1966,13 +2172,19 @@ Oregon's Governor is not.**
 
 ### Carried into the row
 
-| field | the twelve | Governor + Lt. Governor |
-|---|---|---|
-| `election_date` | 2026-11-03 | 2026-11-03 |
-| `swearing_in_date` | **2027-01-01** | **2027-01-19** |
-| `window_end_date` | NULL | NULL |
-| `basis` | `statute` | `statute` |
-| `rule_id` | `tx-govt-code-601-003-january-1` | `tx-const-art4-s4-installation` |
+| field | the twelve | Governor | Lieutenant Governor |
+|---|---|---|---|
+| `election_date` | 2026-11-03 | 2026-11-03 | 2026-11-03 |
+| `swearing_in_date` | **2027-01-01** | **2027-01-19** | **2027-01-19** |
+| `window_end_date` | NULL | NULL | NULL |
+| `basis` | `statute` | `statute` | `statute` |
+| `rule_id` | `tx-govt-code-601-003-january-1` | `tx-const-art4-s4-installation` | `tx-const-art4-s16a-same-time-as-governor` |
+
+🔴 **THREE `rule_id`s, not two** (corrected 2026-11-25 — correction 2 above). The Governor and the
+Lieutenant Governor share a calendar day and reach it by **different instruments**, so they are
+kept apart: a `rule_id` is what a later delta gate groups by, and Connecticut's warning is that two
+clauses which agree must not be merged by a later reader. ▶ **A delta gate on 2027-01-19 must name
+BOTH Texas rules.**
 
 ### 🔴🔴 Texas elected its entire House and half its Senate and we hold no result for any of it
 

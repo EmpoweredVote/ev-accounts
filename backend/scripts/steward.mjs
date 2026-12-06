@@ -209,8 +209,17 @@ async function cmdWho() {
           ? `  ⏳ EXPIRES IN ${humanAge(new Date(c.expires_at).getTime() - Date.now())} — extend it` : "";
         console.log(`  ${c.scope.padEnd(18)} ${(c.label ?? "").padEnd(22)} ${c.holder}  ${c.machine}  expires ${when}Z${soon}`);
       }
-      for (const s of mine) {
-        console.log(`  reserved ${pad(s.namespace, s.num)}  ${s.purpose}`);
+      // 🔴 `--brief` (the SessionStart hook) prints the reservations as a COUNT, not a list. The
+      //    hook's output enters every session's context, and past ~10 KB the harness keeps only
+      //    the first 2 KB of it — measured 2026-12-02: 59 reservation lines filled that preview,
+      //    so the branch-drift report below, the part a session must act on, never reached the
+      //    model. Run `steward who` by hand for the full list.
+      if (has("--brief")) {
+        if (mine.length) console.log(`  (${mine.length} reserved slot(s) — run \`steward who\` to list them)`);
+      } else {
+        for (const s of mine) {
+          console.log(`  reserved ${pad(s.namespace, s.num)}  ${s.purpose}`);
+        }
       }
       for (const t of trees) {
         // Age, not just a clock time: "seen 3h ago" judges itself, where "seen 09:12Z" needs the

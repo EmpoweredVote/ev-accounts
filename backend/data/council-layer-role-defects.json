@@ -1,0 +1,5 @@
+{
+  "_comment": "Known defects for scripts/check-council-layer-roles.mjs: X boundary layers whose LOCAL rows are NOT a city council, left unclassified in connect.council_layer_roles until a fix decides what each is. Measured 2026-12-05 by CA_0525 (Chris Andrews). These are DEFECTS awaiting a fix, not acceptances: each takes a member's 'City Council' slot today. Each is keyed on mtfcc AND a sha256 of its sorted (geo_id, label) LOCAL rows, so a changed layer fires as CHANGED. The migration that fixes a case deletes its entry in the same PR. Never add an entry to make the gate pass: classify the layer instead. Every other county commission map in the database is district_type COUNTY, so the likely fix for all three is to retype their rows COUNTY (then the layer leaves the council pick by itself), which needs the same reader check CA_0500 did for a retype; marking the layer not_council is the narrower alternative. 2026-12-06: all three fixed by CA_0539 (retyped COUNTY; the layers no longer carry LOCAL rows).",
+  "_updated": "2026-12-06",
+  "defects": []
+}

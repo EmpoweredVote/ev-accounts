@@ -1,0 +1,66 @@
+{
+  "id": "MN-HF-211-2021",
+  "scope": "state:mn",
+  "title": "HF211 (2021-2022 Regular): Voters required to provide picture ID before receiving a ballot, voter ID cards issuance provided at no charge, notice required, and provisional balloting procedure established.",
+  "urls": [
+    "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0211&ssn=0&y=2021",
+    "https://www.revisor.mn.gov/bills/text.php?number=HF211&version=0&session=ls92&session_year=2021&session_number=0&format=pdf"
+  ],
+  "version": "as-filed",
+  "sponsors": [
+    {
+      "name": "Steve Drazkowski",
+      "role": "prime",
+      "version": "Open States sponsor list",
+      "politician_id": "b697907e-c2ac-40d5-805d-c6a06d88943b"
+    },
+    {
+      "name": "Jeremy Munson",
+      "role": "co",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Erik Mortensen",
+      "role": "co",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Tim Miller",
+      "role": "co",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Eric Lucero",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "830820d7-c5a5-4dec-ba83-f8a785a2fb41"
+    },
+    {
+      "name": "Cal Bahr",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "aa1104a3-2bf0-4fa5-81e4-00b3c95f649f"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0), 2021-01-21; official copy, https://www.revisor.mn.gov/bills/92/2021/0/HF/211/versions/0/ (Open States text id 90355504))",
+    "fetched_at": "2026-12-03T22:39:35.181474Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-HF-211-2021.v0.html",
+      "sha256": "a2f9d648b8fa54da12e4992e9b84bd6a5c3d9726e7d07c98f0eabeabda1241bd"
+    },
+    "note": "Revisor version 0 (as introduced) dated 2021-01-21. Introduced only (Revisor version 0); the data shows no floor vote, so no passage vote is on this text. Amendments after the version read are not in it. Quote shows the law after the bill: Section 6 strikes the old list of election day proof-of-residence methods (driver's license, student ID list, student fee statement with picture ID, and vouching by a registered voter or residential facility employee) and replaces it with section 200.035, so vouching is no longer a way to register on election day. Section 204C.10 subd. 2 lists the photo ID documents (same list as 200.035 in substance) and is not quoted in full. The quote of section 200.035 stops after item (2); items (3) to (5) add a license receipt with a photo ID, a battered-women's shelter resident's earlier photo ID with a facility certification, and a student's out-of-address license with a certified housing list or student fee statement. Same text as MN-HF-21-S6-2020 (differs only in a dash in the card legend); effective July 1, 2021 per Section 12."
+  },
+  "operative_text": "Section 4 (new Minn. Stat. 200.035): The following are sufficient proof of identity and residence for purposes of election day voter registration under section 201.061, subdivision 3, and for determining whether to count a provisional ballot under section 204C.135, subdivision 2: (1) a current, valid driver's license, state identification card, or voter identification card issued to the voter by the Department of Public Safety that contains the voter's current address of residence in the precinct; (2) an identification card issued to the voter by the tribal government of a tribe recognized by the Bureau of Indian Affairs that contains a photograph of the voter, the voter's current address of residence in the precinct, and any other items of data required to be contained on a Minnesota identification card, as provided in section 171.07, subdivision 3, paragraphs (a) and (b);\nSection 6 (Minn. Stat. 201.061, subd. 3): (a) An individual who is eligible to vote may register on election day by appearing in person at the polling place for the precinct in which the individual maintains residence, by completing a registration application, making an oath in the form prescribed by the secretary of state and providing proof of identity and residence. An individual may prove identity and residence for purposes of registering by presenting documentation as permitted by section 200.035.\nSection 9 (Minn. Stat. 204C.10, subd. 1(c)): (c) Before the applicant signs the roster or voter signature certificate, a judge must: (1) require the voter to present a photo identification document, as described in subdivision 2; and (2) confirm the applicant's name, address, and date of birth. A voter who cannot produce sufficient identification as required by subdivision 2 may not sign the polling place roster, but may cast a provisional ballot as provided in section 204C.135.\nSection 11 (new Minn. Stat. 204C.135, subd. 2(a)): (a) A voter who casts a provisional ballot in the polling place may personally appear before the county auditor or municipal clerk no later than seven calendar days following the election to prove that the voter's provisional ballot should be counted. The county auditor or municipal clerk must count a provisional ballot in the final certified results from the precinct if: (1) the statewide voter registration system indicates that the voter is eligible to vote or, if challenged, the voter presents evidence of the voter's eligibility to vote; and (2) the voter presents proof of identity and residence in the precinct in the manner permitted by section 200.035."
+}

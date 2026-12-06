@@ -675,7 +675,143 @@
           "sha256": "48025e9979ffdf83e7daa159e434a6d29442a94479e58ff240b10cf17df3f0fb"
         }
       }
+    },
+    {
+      "id": "009475dec0f2b10b4aa3a4108a455a25377cdd11b60819c75fbd6af7f401c451",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/94/2025/0/SF/2232?body=Senate",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-2232-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-SF-2232-2025 (Open States sponsor list): SF2232 (2025-2026 Regular): Various election administration provisions modifications.",
+      "subjects": [
+        "both ID number and SSN last four required on online absentee application"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0), 2025-03-05; official copy, https://www.revisor.mn.gov/bills/94/2025/0/SF/2232/versions/0/ (Open States text id 90387552))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-SF-2232-2025.v0.html",
+          "sha256": "c8a429b549b9d8b3a463092339f9b417119e3296d175795c60542bc05ce962b5"
+        }
+      }
+    },
+    {
+      "id": "e71e351642c08f30d8f87e943f32cb97ef74c69cae9cd449406f04f22f8c0854",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/94/2025/0/SF/2384?body=Senate",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-2384-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of MN-SF-2384-2025 (Open States sponsor list): SF2384 (2025-2026 Regular): Election administration provisions modification.",
+      "subjects": [
+        "proof of employment required for facility employee who vouches",
+        "student proof of residence allowed in the 18 days before election day"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 2), 2025-04-01; official copy, https://www.revisor.mn.gov/bills/94/2025/0/SF/2384/versions/2/ (Open States text id 90381083))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-SF-2384-2025.v2.html",
+          "sha256": "8f69858e7227a6ef1c133d75cb16b47713654b289b05b5f01cfcd64540b8f1a8"
+        }
+      }
+    },
+    {
+      "id": "9b4a9c0dd46c8f8620eae79e68ea9466c9c00c9e5fc73d015ed2c0cf459adcb0",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF3818&ssn=0&y=2024",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-3818-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of MN-SF-3818-2023 (Open States sponsor list): SF3818 (2023-2024 Regular): Various provisions modification related to election administration.",
+      "subjects": [
+        "student ID card struck from election day residence proofs",
+        "student may use driver's license, state ID or tribal ID with college housing list"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 1), 2024-03-04; official copy, https://www.revisor.mn.gov/bills/93/2024/0/SF/3818/versions/1/ (Open States text id 90375484))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-SF-3818-2023.v1.html",
+          "sha256": "33cc0e431841e354ed0342162b8282cf338bcd118218c4397e6c9d39cf8999f3"
+        }
+      }
+    },
+    {
+      "id": "f6c3dcd8a528bc2b379ee16dcf78106d79d1e647c29949b562ecd083e60c87e6",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF4432&ssn=0&y=2024",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-4432-2023",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of MN-SF-4432-2023 (Open States sponsor list): SF4432 (2023-2024 Regular): Local election and certain absentee voting provisions modifications.",
+      "subjects": [
+        "ID number required for online absentee applications in more elections"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 1), 2024-03-07; official copy, https://www.revisor.mn.gov/bills/93/2024/0/SF/4432/versions/1/ (Open States text id 90376975))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-SF-4432-2023.v1.html",
+          "sha256": "5c8e6c9ff089ba7f85d4856c821505518b900180ab2d0299311f44e2cc09d1e7"
+        }
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID",
+        "no-ID voter options",
+        "mail-ballot ID",
+        "proof of citizenship to register or vote",
+        "SAVE Act",
+        "election integrity",
+        "non-citizen voting",
+        "voter-roll checks"
+      ],
+      "places": [
+        "On the Record (0 appearances, 0 candidates)",
+        "the Senate member page https://www.senate.mn/members/member_bio.html?leg_id=15585 (confirms Senator Bonnie S. Westlin, district 42; no issue content on the subject)",
+        "Minnesota Legislative Reference Library legislator record https://www.lrl.mn.gov/legdb/fulldetail?id=15585 (nothing on the subject)",
+        "Wikipedia https://en.wikipedia.org/wiki/Bonnie_Westlin (confirms district 42 senator since 2023; nothing on the subject)",
+        "blocked: https://ballotpedia.org/Bonnie_Westlin (403 to curl; fetch tool returned an empty page)",
+        "web search: name plus voter ID, photo ID, proof of citizenship, SAVE Act (no statement by her on the subject found; results were other legislators' bills and Senate elections committee bill logs listing her on unrelated election bills)",
+        "web search: name plus 2026 district 42 campaign (a voter-guide listing shows her as a 2026 general-election candidate; no campaign site found)",
+        "no personal campaign site found; not reviewed: https://ivoterguide.com/candidate/56764/race/12112/election/801",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-03T23:54:34.179Z",
+      "by": "source-collector"
+    }
+  ]
 }

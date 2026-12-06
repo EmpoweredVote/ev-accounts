@@ -532,7 +532,62 @@
           "sha256": "649df6ef2a54a3031e1a606626a4f43ea179b8757d64426f5536b494b1059930"
         }
       }
+    },
+    {
+      "id": "48bc066e17fef9b729ea9545ecf02bd34081ee5e23c319eeee029b4f92d1ebb4",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/94/2025/0/HF/2474?body=House",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-2474-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-HF-2474-2025 (Open States sponsor list): HF2474 (2025-2026 Regular): Absentee voting provisions modified..",
+      "subjects": [
+        "driver's license or ID number and Social Security last four required for online absentee application"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 1), 2025-03-26; official copy, https://www.revisor.mn.gov/bills/94/2025/0/HF/2474/versions/1/ (Open States text id 90383660))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-HF-2474-2025.v1.html",
+          "sha256": "bc8b418d9d38b97bcf5a1543aa71c9abd6d581828198cef4a4ac012273ba4674"
+        }
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "no-ID voter fallback",
+        "mail-ballot ID",
+        "proof of citizenship to register or vote",
+        "SAVE Act",
+        "election integrity",
+        "non-citizen voting",
+        "voter-roll checks"
+      ],
+      "places": [
+        "On the Record (0 appearances, no meetings)",
+        "official House member page https://www.house.mn.gov/members/membersR.asp?id=Rep_Kari_Rehrauer (confirms Rep., District 35B; nothing on the subject)",
+        "official House legislative updates (10 newsletters read, e.g. https://www.house.mn.gov/members/profile/news/15640/41689): nothing on the subject",
+        "campaign site https://kariformn.com/ (home page only shows endorsements; nothing on the subject)",
+        "blocked: https://ballotpedia.org/Kari_Rehrauer (403)",
+        "iVoterGuide https://ivoterguide.com/candidate/71163/race/12176/election/1249 (lists the 2026 general race for District 35B; the photo-ID survey item is marked as not answered, so nothing to save)",
+        "web searches on name plus voter ID, proof of citizenship, election integrity: nothing naming her on the subject",
+        "sponsor list: covered by bulk bill data",
+        "House and Senate floor votes: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-03T23:45:39.895Z",
+      "by": "source-collector"
+    }
+  ]
 }

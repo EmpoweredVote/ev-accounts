@@ -1,0 +1,5543 @@
+{
+ "proposal": "data/legislative-service/2026-12-05-KS-proposal.json",
+ "source": "who sits: the Kansas Legislature member lists for the 2025-2026 biennium (www.kslegislature.gov/b2025_26/house/representatives/ and /senate/senators/); service: the \"Terms\" card on each member page (www.kslegislature.gov/b2025_26/legislators/<id>/, years per chamber); browser-captured, the site refuses curl behind a Cloudflare challenge; for a page with no Terms card, the b2023_24 lists",
+ "checked": 165,
+ "tally": {
+  "person ON-ROSTER": 164,
+  "span OK": 174,
+  "person INCOMPLETE": 37,
+  "person OFF-ROSTER": 1,
+  "span UNKNOWN": 2,
+  "person page-without-ranges": 2,
+  "span UNCHECKED": 2
+ },
+ "notes": [
+  "KS lower 124 Marty Long: service with a gap {'lower': [[2019, 2022], [2024, 2026]]} - read by hand",
+  "KS lower 14 Charlotte Esau: service with a gap {'lower': [[2019, 2022], [2025, 2026]]} - read by hand",
+  "KS lower 18 Cindy Neighbor: service with a gap {'lower': [[2003, 2004], [2007, 2010], [2017, 2026]]} - read by hand",
+  "KS lower 56 Virgil Weigel: service with a gap {'lower': [[2013, 2014], [2017, 2026]]} - read by hand",
+  "KS lower 7: the b2025_26 list shows no member (vacant)",
+  "KS lower 70 Greg Wilson: no Terms card; lower 2025-2026 from the biennium lists only",
+  "KS lower 75 Will Carpenter: service with a gap {'lower': [[2013, 2016], [2019, 2026]]} - read by hand",
+  "KS lower 83 Henry Helgerson: service with a gap {'lower': [[1983, 2000], [2016, 2026]], 'upper': [[2003, 2004]]} - read by hand",
+  "KS lower 85 Steve Brunk: service with a gap {'lower': [[2003, 2016], [2025, 2026]]} - read by hand",
+  "KS lower 86 Abi Boatman: no Terms card; lower 2025-2026 from the biennium lists only",
+  "KS lower 90 Steve Huebert: service with a gap {'lower': [[2001, 2022], [2025, 2026]]} - read by hand",
+  "KS lower 95 Tom Sawyer: service with a gap {'lower': [[1987, 1998], [2003, 2009], [2013, 2026]]} - read by hand",
+  "KS upper 10 Mike Thompson: no Terms card; also on the b2023_24 list, earlier service unknown - not judged",
+  "KS upper 13 Tim Shallenburger: no Terms card; also on the b2023_24 list, earlier service unknown - not judged",
+  "KS upper 40 Rick Billinger: service with a gap {'lower': [[2011, 2012], [2015, 2016]], 'upper': [[2017, 2026]]} - read by hand"
+ ],
+ "people": {
+  "6dcbb19f-6676-4e07-8f60-4f8dc701c478": {
+   "full_name": "Rick James",
+   "seat": "lower-4",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_james_ricky_1/",
+   "page_name": "Rick James",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2025\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "4",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "e1e4194d-8700-46e0-892a-e91297229667": {
+   "full_name": "Fred Gardner",
+   "seat": "lower-9",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_gardner_fred_1/",
+   "page_name": "Fred Gardner",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2023\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "9",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "8fb42a08-43ab-4b31-ad82-dc7e22eec334": {
+   "full_name": "Kyle Hoffman",
+   "seat": "lower-116",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_hoffman_kyle_1/",
+   "page_name": "Kyle Hoffman",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2011\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "116",
+     "service_start": "2011-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  },
+  "e3707368-d75c-43a5-9e24-8512ceee116b": {
+   "full_name": "Sean Tarwater",
+   "seat": "lower-27",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_tarwater_sean_1/",
+   "page_name": "Sean Tarwater",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2017\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "27",
+     "service_start": "2017-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "cb54c621-e405-4edc-bc59-4507c9b9db5e": {
+   "full_name": "Sherri Brantley",
+   "seat": "lower-112",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_brantley_sherri_1/",
+   "page_name": "Sherri Brantley",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2025\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "112",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "ace3dd58-7e76-4c68-95a1-9c35a3cb8f22": {
+   "full_name": "Kristey Williams",
+   "seat": "lower-77",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_williams_kristey_1/",
+   "page_name": "Kristey Williams",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2015\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "77",
+     "service_start": "2015-01-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "76fcb03e-f2e9-4b03-ba20-9a6a557c255e": {
+   "full_name": "Emil Bergquist",
+   "seat": "lower-91",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_bergquist_emil_1/",
+   "page_name": "Emil Bergquist",
+   "page_ranges": {
+    "lower": [
+     [
+      2018,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2018\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "91",
+     "service_start": "2018-01-23",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2018
+  },
+  "ae67318d-987d-41ab-a747-f4093bbc86d6": {
+   "full_name": "KC Ohaebosim",
+   "seat": "lower-89",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_ohaebosim_kc_1/",
+   "page_name": "KC Ohaebosim",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2017\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "89",
+     "service_start": "2017-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "569c48e5-451d-4fa6-8cb4-c2d9a8816d8e": {
+   "full_name": "Ford Carr",
+   "seat": "lower-84",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_carr_ford_1/",
+   "page_name": "Ford Carr",
+   "page_ranges": {
+    "lower": [
+     [
+      2022,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2022\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "84",
+     "service_start": "2022-09-30",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2022
+  },
+  "a0fe7f21-cb5d-4907-abbe-9117f65bd37c": {
+   "full_name": "Rick Wilborn",
+   "seat": "lower-73",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_wilborn_rick_1/",
+   "page_name": "Rick Wilborn",
+   "page_ranges": {
+    "upper": [
+     [
+      2015,
+      2024
+     ]
+    ],
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "Senate 2015\u20132024",
+    "House 2025\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "73",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "upper from 2015"
+   ],
+   "earliest_service": 2015
+  },
+  "4f6b780e-f256-4b99-9580-70a883ba3e74": {
+   "full_name": "Steven K. Howe",
+   "seat": "lower-71",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_howe_steven_1/",
+   "page_name": "Steven K. Howe",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2021\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "71",
+     "service_start": "2021-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "a1bc4810-248d-421d-b219-4277c519f817": {
+   "full_name": "Nathan Butler",
+   "seat": "lower-68",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_butler_nathan_1/",
+   "page_name": "Nathan Butler",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2023\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "68",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "d4fc9978-6e7f-4ad6-a4b1-e89a4eea2a01": {
+   "full_name": "Blake Carpenter",
+   "seat": "lower-81",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_carpenter_blake_1/",
+   "page_name": "Blake Carpenter",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2015\u20132022",
+    "House 2022\u2013Present",
+    "House 2023\u20132024",
+    "House 2025\u20132026"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "81",
+     "service_start": "2022-05-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2015"
+   ],
+   "earliest_service": 2015
+  },
+  "752b020f-2e3d-4217-9117-104eb597675a": {
+   "full_name": "Tom Kessler",
+   "seat": "lower-96",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_kessler_tom_1/",
+   "page_name": "Tom Kessler",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2021\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "96",
+     "service_start": "2021-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "26a1f781-668f-44dd-8036-d649a3e0ce7f": {
+   "full_name": "Abi Boatman",
+   "seat": "lower-86",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_boatman_abi_1/",
+   "page_name": "Abi Boatman",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "no Terms card; on the b2025_26 lower list, not on the b2023_24 lists"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "86",
+     "service_start": "2026-01-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2025"
+   ],
+   "earliest_service": 2025
+  },
+  "b62b9a56-ad1c-4d3c-82f7-207ad930e7b5": {
+   "full_name": "Cyndi Howerton",
+   "seat": "lower-98",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_howerton_cyndi_1/",
+   "page_name": "Cyndi Howerton",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2021\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "98",
+     "service_start": "2021-08-24",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "6ba7ae1c-e0ae-4c18-bae8-1748d0a7176f": {
+   "full_name": "Allen Reavis",
+   "seat": "lower-63",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_reavis_allen_1/",
+   "page_name": "Allen Reavis",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2025\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "63",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "670b0cb5-065e-40b6-879a-5a419b9765f6": {
+   "full_name": "Carolyn Caiharr",
+   "seat": "lower-33",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_caiharr_carolyn_1/",
+   "page_name": "Carolyn Caiharr",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2025\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "33",
+     "service_start": "2025-09-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "6d901bda-3067-4178-bf55-c501b9d6ae96": {
+   "full_name": "Clarke Sanders",
+   "seat": "lower-69",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_sanders_clarke_1/",
+   "page_name": "Clarke Sanders",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2021\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "69",
+     "service_start": "2021-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "3f819c2a-01fe-4a67-97e7-cc6867085701": {
+   "full_name": "Rebecca Schmoe",
+   "seat": "lower-59",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_schmoe_rebecca_1/",
+   "page_name": "Rebecca Schmoe",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2023\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "59",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "b845903b-348f-46c8-a8ee-79db36be24ca": {
+   "full_name": "Daniel Hawkins",
+   "seat": "lower-100",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_hawkins_daniel_1/",
+   "page_name": "Daniel Hawkins",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2013\u2013Present",
+    "House 2023\u20132024",
+    "House 2025\u20132026"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "100",
+     "service_start": "2013-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "7a368b44-ae66-4441-9b5b-3086a7951f55": {
+   "full_name": "Sydney Carlin",
+   "seat": "lower-66",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_carlin_sydney_1/",
+   "page_name": "Sydney Carlin",
+   "page_ranges": {
+    "lower": [
+     [
+      2003,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2003\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "66",
+     "service_start": "2003-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2003
+  },
+  "6a80843f-5adf-407e-8f18-7540768c621c": {
+   "full_name": "Timothy Johnson",
+   "seat": "lower-38",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_johnson_timothy_1/",
+   "page_name": "Timothy Johnson",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2021\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "38",
+     "service_start": "2021-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "7c1dcd01-e0df-4e88-a931-80fa00cf60e2": {
+   "full_name": "Doug Blex",
+   "seat": "lower-12",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_blex_doug_1/",
+   "page_name": "Doug Blex",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2017\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "12",
+     "service_start": "2017-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "b10e0ef0-5d02-421e-89b5-d1e1b25965fd": {
+   "full_name": "Laura Williams",
+   "seat": "lower-30",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_williams_laura_1/",
+   "page_name": "Laura Williams",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2023\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "30",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "f06e0b09-7c2c-4382-b657-48b8ef101ff8": {
+   "full_name": "Shannon Francis",
+   "seat": "lower-125",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_francis_shannon_1/",
+   "page_name": "Shannon Francis",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2015\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "125",
+     "service_start": "2015-01-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "4f738c88-b6c5-4cda-afa1-ccc7cc0ec6ff": {
+   "full_name": "Bob Lewis",
+   "seat": "lower-123",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_lewis_bob_1/",
+   "page_name": "Bob Lewis",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2023\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "123",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "dca6d32e-2e25-4310-a5ae-9c0b2fe87f9a": {
+   "full_name": "Mike Storm",
+   "seat": "lower-121",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_storm_mike_1/",
+   "page_name": "Mike Storm",
+   "page_ranges": {
+    "lower": [
+     [
+      2026,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2026\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "121",
+     "service_start": "2026-03-16",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2026
+  },
+  "56fec962-f671-4283-9be3-bad08618df4c": {
+   "full_name": "Adam Smith",
+   "seat": "lower-120",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_smith_adam_1/",
+   "page_name": "Adam Smith",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2017\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "120",
+     "service_start": "2017-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "fad9ca9f-1714-481a-9778-8125835d1fad": {
+   "full_name": "Jim Minnix",
+   "seat": "lower-118",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_minnix_jim_1/",
+   "page_name": "Jim Minnix",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2021\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "118",
+     "service_start": "2021-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "1bb7a2eb-431b-4872-b906-655d6d432951": {
+   "full_name": "Adam Turk",
+   "seat": "lower-117",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_turk_adam_1/",
+   "page_name": "Adam Turk",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2023\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "117",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "1f3435f1-1fa1-41a5-9b26-7d5415427ec5": {
+   "full_name": "Kevin Schwertfeger",
+   "seat": "lower-114",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_schwertfeger_kevin_1/",
+   "page_name": "Kevin Schwertfeger",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2025\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "114",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "7d976b8c-44c2-4b57-a5f1-382f0fd46144": {
+   "full_name": "Brett Fairchild",
+   "seat": "lower-113",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_fairchild_brett_1/",
+   "page_name": "Brett Fairchild",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2021\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "113",
+     "service_start": "2021-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "34d865b0-05e2-4b4e-864d-73463be2cc6f": {
+   "full_name": "Ken Rahjes",
+   "seat": "lower-110",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_rahjes_ken_1/",
+   "page_name": "Ken Rahjes",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2015\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "110",
+     "service_start": "2016-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2015"
+   ],
+   "earliest_service": 2015
+  },
+  "693b23e7-b091-4bb1-8e0d-8d7ea13999df": {
+   "full_name": "Troy Waymaster",
+   "seat": "lower-109",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_waymaster_troy_1/",
+   "page_name": "Troy Waymaster",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2013\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "109",
+     "service_start": "2013-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "78469549-d3eb-4a54-9cf5-edafd02f5352": {
+   "full_name": "Lisa M. Moser",
+   "seat": "lower-106",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_moser_lisa_1/",
+   "page_name": "Lisa M. Moser",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2021\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "106",
+     "service_start": "2021-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "76a037e6-634b-42c9-968a-4b1443581536": {
+   "full_name": "Jill Ward",
+   "seat": "lower-105",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_ward_jill_1/",
+   "page_name": "Jill Ward",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2025\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "105",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "6cb364a2-393e-4d67-adcf-39a2b50422c1": {
+   "full_name": "Paul Waggoner",
+   "seat": "lower-104",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_waggoner_paul_1/",
+   "page_name": "Paul Waggoner",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2019\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "104",
+     "service_start": "2019-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "bc1353f7-4f1b-4856-a0f2-bc15763cb0f5": {
+   "full_name": "Angela Martinez",
+   "seat": "lower-103",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_martinez_angela_1/",
+   "page_name": "Angela Martinez",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2023\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "103",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "41edf656-0ff5-4a8c-9f10-073f0c671b95": {
+   "full_name": "Kyler Sweely",
+   "seat": "lower-102",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_sweely_kyler_1/",
+   "page_name": "Kyler Sweely",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2025\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "102",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "9463ccfd-d744-4b53-9ae7-115f7b80c235": {
+   "full_name": "Joe Seiwert",
+   "seat": "lower-101",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_seiwert_joe_1/",
+   "page_name": "Joe Seiwert",
+   "page_ranges": {
+    "lower": [
+     [
+      2009,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2009\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "101",
+     "service_start": "2009-01-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2009
+  },
+  "0b0d34d9-b64e-4faa-80d6-66ed66badc3e": {
+   "full_name": "Susan Humphries",
+   "seat": "lower-99",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_humphries_susan_1/",
+   "page_name": "Susan Humphries",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2017\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "99",
+     "service_start": "2017-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "1f4b53c4-2896-4d5b-b6b4-8e331f01f7a1": {
+   "full_name": "Nick Hoheisel",
+   "seat": "lower-97",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_hoheisel_nick_1/",
+   "page_name": "Nick Hoheisel",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2019\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "97",
+     "service_start": "2019-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "9af6009d-d9e1-46dc-97be-5469914682bc": {
+   "full_name": "Tom Sawyer",
+   "seat": "lower-95",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_sawyer_tom_1/",
+   "page_name": "Tom Sawyer",
+   "page_ranges": {
+    "lower": [
+     [
+      1987,
+      1998
+     ],
+     [
+      2003,
+      2009
+     ],
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 1987\u20131992",
+    "House 1991\u20131992",
+    "House 1993\u20131998",
+    "House 2003\u20132009",
+    "House 2013\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "95",
+     "service_start": "2013-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 1987"
+   ],
+   "earliest_service": 1987
+  },
+  "b0301ede-bf20-44db-885e-49c680c58acb": {
+   "full_name": "Leo Delperdang",
+   "seat": "lower-94",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_delperdang_leo_1/",
+   "page_name": "Leo Delperdang",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2017\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "94",
+     "service_start": "2017-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "e71d0fdf-2f5e-44d7-9316-cc22d20eee9a": {
+   "full_name": "John Carmichael",
+   "seat": "lower-92",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_carmichael_john_1/",
+   "page_name": "John Carmichael",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2013\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "92",
+     "service_start": "2013-10-16",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "92cc2dfc-18db-44d0-a20e-032cc625e2c7": {
+   "full_name": "Susan Estes",
+   "seat": "lower-87",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_estes_susan_2/",
+   "page_name": "Susan Estes",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2021\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "87",
+     "service_start": "2021-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "2e6208be-4c53-4f0d-af31-810d01e80dac": {
+   "full_name": "Steve Brunk",
+   "seat": "lower-85",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_brunk_steve_1/",
+   "page_name": "Steve Brunk",
+   "page_ranges": {
+    "lower": [
+     [
+      2003,
+      2016
+     ],
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2003\u20132016",
+    "House 2025\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "85",
+     "service_start": "2025-06-24",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "85",
+     "service_start": "2011-01-01",
+     "start_precision": "day",
+     "service_end": "2016-12-31",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2003"
+   ],
+   "earliest_service": 2003
+  },
+  "f7f926ec-2b4b-4176-8166-5ba45f288249": {
+   "full_name": "Leah Howell",
+   "seat": "lower-82",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_howell_leah_1/",
+   "page_name": "Leah Howell",
+   "page_ranges": {
+    "lower": [
+     [
+      2022,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2022\u20132022",
+    "House 2023\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "82",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2022"
+   ],
+   "earliest_service": 2022
+  },
+  "30e28c33-4b4f-4342-9289-70c993ea8e6a": {
+   "full_name": "Bill Rhiley",
+   "seat": "lower-80",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_rhiley_bill_1/",
+   "page_name": "Bill Rhiley",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2019\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "80",
+     "service_start": "2019-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "82d9a512-10b6-455b-9816-40f0d3cc493d": {
+   "full_name": "Robyn R. Essex",
+   "seat": "lower-78",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_essex_robyn_1/",
+   "page_name": "Robyn R. Essex",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2023\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "78",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "095fc51e-47f5-4a19-acf9-dee12cb9c1d2": {
+   "full_name": "Will Carpenter",
+   "seat": "lower-75",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_carpenter_will_1/",
+   "page_name": "Will Carpenter",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2016
+     ],
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2013\u20132016",
+    "House 2019\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "75",
+     "service_start": "2019-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2013"
+   ],
+   "earliest_service": 2013
+  },
+  "a5c95fb2-6410-451c-bc75-eba28f209d77": {
+   "full_name": "Avery Anderson",
+   "seat": "lower-72",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_anderson_avery_1/",
+   "page_name": "Avery Anderson",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2021\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "72",
+     "service_start": "2021-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "d0d0004c-1b30-4762-a04b-e0253c1abe8d": {
+   "full_name": "Greg Wilson",
+   "seat": "lower-70",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_wilson_greg_1/",
+   "page_name": "Greg Wilson",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "no Terms card; on the b2025_26 lower list, not on the b2023_24 lists"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "70",
+     "service_start": "2025-08-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "f6bb3c40-f5d5-40da-8841-81fd984d41d0": {
+   "full_name": "Angelina Roeser",
+   "seat": "lower-67",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_roeser_angelina_1/",
+   "page_name": "Angelina Roeser",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2025\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "67",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "88aee8d0-d9b6-48db-b63f-3b0a70aedb13": {
+   "full_name": "Shawn Chauncey",
+   "seat": "lower-65",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_chauncey_shawn_1/",
+   "page_name": "Shawn Chauncey",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2025\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "65",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "9bfb7eab-a015-4403-90a9-88b71c70b868": {
+   "full_name": "Lewis \"Bill\" Bloom",
+   "seat": "lower-64",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_bloom_lewis_1/",
+   "page_name": "Lewis \"Bill\" Bloom",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2023\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "64",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "7a0a1a2a-9e13-48ae-a35f-170bbba6abce": {
+   "full_name": "John Alcala",
+   "seat": "lower-57",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_alcala_john_1/",
+   "page_name": "John Alcala",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2013\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "57",
+     "service_start": "2013-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "5979bf2d-63de-444b-abd2-c06d74d5d039": {
+   "full_name": "Kirk Haskins",
+   "seat": "lower-53",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_haskins_kirk_1/",
+   "page_name": "Kirk Haskins",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2023\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "53",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "a319ac33-fa54-4f6a-ab8a-d27d1ad3dcb0": {
+   "full_name": "Jesse Borjon",
+   "seat": "lower-52",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_borjon_jesse_1/",
+   "page_name": "Jesse Borjon",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2021\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "52",
+     "service_start": "2021-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "6824efe6-78ef-4d12-861e-879a25e52aff": {
+   "full_name": "Dan Osman",
+   "seat": "lower-48",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_osman_dan_1/",
+   "page_name": "Dan Osman",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2021\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "48",
+     "service_start": "2021-08-02",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "2ec65ad5-97a3-4c35-9bab-4bc5573458fb": {
+   "full_name": "Ronald Ellis",
+   "seat": "lower-47",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_ellis_ronald_1/",
+   "page_name": "Ronald Ellis",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2017\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "47",
+     "service_start": "2017-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "bd6ad738-0b55-4953-8491-c9fb4f2ede7f": {
+   "full_name": "Brooklynne Mosley",
+   "seat": "lower-46",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_mosley_brooklynne_1/",
+   "page_name": "Brooklynne Mosley",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2025\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "46",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "a2bc88e4-e298-4613-b004-a1febc728d2a": {
+   "full_name": "Wanda Brownlee Paige",
+   "seat": "lower-35",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_paige_wanda_1/",
+   "page_name": "Wanda Brownlee Paige",
+   "page_ranges": {
+    "lower": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2024\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "35",
+     "service_start": "2024-10-04",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "78383cca-e6d4-41da-8353-4236d4654f7a": {
+   "full_name": "Heather Meyer",
+   "seat": "lower-29",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_meyer_heather_1/",
+   "page_name": "Heather Meyer",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2021\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "29",
+     "service_start": "2021-09-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "2c73cf7f-55e4-4274-a4d4-592eba11d24b": {
+   "full_name": "Chip VanHouden",
+   "seat": "lower-26",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_vanhouden_charles_1/",
+   "page_name": "Chip VanHouden",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2025\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "26",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "4d661dbb-a3a5-4c1e-a19f-3846f7075ffc": {
+   "full_name": "Susan Ruiz",
+   "seat": "lower-23",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_ruiz_susan_1/",
+   "page_name": "Susan Ruiz",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2019\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "23",
+     "service_start": "2019-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "ba5c1fd3-d2c7-4805-b43f-81bd2f216c64": {
+   "full_name": "Linda Featherston",
+   "seat": "lower-16",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_featherston_linda_1/",
+   "page_name": "Linda Featherston",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2021\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "16",
+     "service_start": "2021-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "63641ee2-bc1e-4579-bfcf-afb25331d0b3": {
+   "full_name": "Duane Droge",
+   "seat": "lower-13",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_droge_duane_1/",
+   "page_name": "Duane Droge",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2023\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "13",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "8bf1f206-956d-47cc-a176-de68aa17aff4": {
+   "full_name": "Chris Croft",
+   "seat": "lower-8",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_croft_chris_1/",
+   "page_name": "Chris Croft",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2019\u2013Present",
+    "House 2023\u20132024",
+    "House 2025\u20132026"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "8",
+     "service_start": "2019-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "360e258e-0b0d-463d-98fb-78b4b2dca77f": {
+   "full_name": "Chuck Smith",
+   "seat": "lower-3",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_smith_charles_1/",
+   "page_name": "Chuck Smith",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2015\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "3",
+     "service_start": "2021-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2015"
+   ],
+   "earliest_service": 2015
+  },
+  "85de587e-4d69-4bd3-98c5-1e6ee3d85469": {
+   "full_name": "Louis Ruiz",
+   "seat": "lower-31",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_ruiz_louis_1/",
+   "page_name": "Louis Ruiz",
+   "page_ranges": {
+    "lower": [
+     [
+      2005,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2005\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "31",
+     "service_start": "2013-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2005"
+   ],
+   "earliest_service": 2005
+  },
+  "33107df0-ad59-4e41-abf1-d420c0354788": {
+   "full_name": "Kenneth Collins",
+   "seat": "lower-2",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_collins_kenneth_1/",
+   "page_name": "Kenneth Collins",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2019\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "2",
+     "service_start": "2019-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "6de74427-6b97-41e5-9c24-429ee91717a1": {
+   "full_name": "David Buehler",
+   "seat": "lower-40",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_buehler_david_1/",
+   "page_name": "David Buehler",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2023\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "40",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "49664d82-2e01-4c12-9d12-b8359550b55e": {
+   "full_name": "Nikki McDonald",
+   "seat": "lower-49",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_mcdonald_nikki_1/",
+   "page_name": "Nikki McDonald",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2023\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "49",
+     "service_start": "2023-12-20",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "eddd68f1-74f7-4b17-bdf6-67ed5136769f": {
+   "full_name": "Courtney Sappington",
+   "seat": "lower-5",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_sappington_courtney_1/",
+   "page_name": "Courtney Sappington",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2025\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "5",
+     "service_start": "2025-10-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "8313ed33-61bb-473e-91d7-46f113aaee2d": {
+   "full_name": "Ron Bryce",
+   "seat": "lower-11",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_bryce_ron_1/",
+   "page_name": "Ron Bryce",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2023\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "11",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "938dfac8-41f2-4a09-b063-dde007d9511d": {
+   "full_name": "Jarrod Ousley",
+   "seat": "lower-24",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_ousley_jarrod_1/",
+   "page_name": "Jarrod Ousley",
+   "page_ranges": {
+    "lower": [
+     [
+      2014,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2014\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "24",
+     "service_start": "2015-01-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2014"
+   ],
+   "earliest_service": 2014
+  },
+  "a1e5940a-e17c-41d3-830a-1fd8d6b030a0": {
+   "full_name": "Rui Xu",
+   "seat": "lower-25",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_xu_rui_1/",
+   "page_name": "Rui Xu",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2019\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "25",
+     "service_start": "2019-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "3cbf1073-64c3-4a05-94b0-df7b2664de87": {
+   "full_name": "Charlotte Esau",
+   "seat": "lower-14",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_esau_charlotte_1/",
+   "page_name": "Charlotte Esau",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2022
+     ],
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2019\u20132022",
+    "House 2025\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "14",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "14",
+     "service_start": "2021-01-11",
+     "start_precision": "day",
+     "service_end": "2023-01-09",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "14",
+     "service_start": "2019-01-14",
+     "start_precision": "day",
+     "service_end": "2021-01-11",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "ee8154c4-8c62-4d87-99c3-eeb049b606db": {
+   "full_name": "Angela Stiens",
+   "seat": "lower-39",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_stiens_angela_1/",
+   "page_name": "Angela Stiens",
+   "page_ranges": {
+    "lower": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2024\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "39",
+     "service_start": "2024-03-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2024
+  },
+  "7793cb8f-ef39-438c-b397-f79fcb870605": {
+   "full_name": "Suzanne Wikle",
+   "seat": "lower-10",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_wikle_suzanne_1/",
+   "page_name": "Suzanne Wikle",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2025\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "10",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "b92814b1-e73e-4ab2-b102-a6b3519b9553": {
+   "full_name": "Pam Curtis",
+   "seat": "lower-32",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_curtis_pam_1/",
+   "page_name": "Pam Curtis",
+   "page_ranges": {
+    "lower": [
+     [
+      2014,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2014\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "32",
+     "service_start": "2014-03-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2014
+  },
+  "b31c8743-df30-4583-96f4-5f52564a1f13": {
+   "full_name": "Jerry Stogsdill",
+   "seat": "lower-21",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_stogsdill_jerry_1/",
+   "page_name": "Jerry Stogsdill",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2017\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "21",
+     "service_start": "2017-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "1e4711b2-7db5-4624-a3bf-ea63470582cc": {
+   "full_name": "Cindy Neighbor",
+   "seat": "lower-18",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_neighbor_cindy_1/",
+   "page_name": "Cindy Neighbor",
+   "page_ranges": {
+    "lower": [
+     [
+      2003,
+      2004
+     ],
+     [
+      2007,
+      2010
+     ],
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2003\u20132004",
+    "House 2007\u20132010",
+    "House 2017\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "18",
+     "service_start": "2017-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2003"
+   ],
+   "earliest_service": 2003
+  },
+  "bc34794c-b758-4237-a9d2-2d9f09bdf910": {
+   "full_name": "Samantha Poetter Parshall",
+   "seat": "lower-6",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_poetter_samantha_1/",
+   "page_name": "Samantha Poetter Parshall",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2021\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "6",
+     "service_start": "2021-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "5fe7d85f-5b8c-4582-82e6-eaee1f3aa015": {
+   "full_name": "Valdenia Winn",
+   "seat": "lower-34",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_winn_valdenia_1/",
+   "page_name": "Valdenia Winn",
+   "page_ranges": {
+    "lower": [
+     [
+      2001,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2001\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "34",
+     "service_start": "2001-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2001
+  },
+  "52ca8bd5-4dce-4f3c-b3e7-05527ae9704b": {
+   "full_name": "Dale Helwig",
+   "seat": "lower-1",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_helwig_dale_1/",
+   "page_name": "Dale Helwig",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2025\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "1",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "f2e759ee-bd6a-4eb3-b032-b114820b6741": {
+   "full_name": "Lauren Bohi",
+   "seat": "lower-15",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_bohi_lauren_1/",
+   "page_name": "Lauren Bohi",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2025\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "15",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "e147a4b4-6611-44fc-9a40-f4c8916a44ed": {
+   "full_name": "Carl Turner",
+   "seat": "lower-28",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_turner_carl_1/",
+   "page_name": "Carl Turner",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2021\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "28",
+     "service_start": "2021-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "4e794e5d-ab7d-4012-9369-f1f3f04e4dca": {
+   "full_name": "Stephanie Sawyer Clayton",
+   "seat": "lower-19",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_clayton_stephanie_1/",
+   "page_name": "Stephanie Sawyer Clayton",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2013\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "19",
+     "service_start": "2018-12-19",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2013"
+   ],
+   "earliest_service": 2013
+  },
+  "723b9496-b508-4c04-a43a-46be581afe45": {
+   "full_name": "Dan Goddard",
+   "seat": "lower-7",
+   "page": null,
+   "page_name": null,
+   "page_ranges": {},
+   "page_raw": [],
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "478616c6-f030-49d4-a4e8-8439332e8c7b": {
+   "full_name": "Mari-Lynn Poskin",
+   "seat": "lower-20",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_poskin_mari_lynn_1/",
+   "page_name": "Mari-Lynn Poskin",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2021\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "20",
+     "service_start": "2021-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "e6f1e2ea-772a-48af-91eb-5641315c09d5": {
+   "full_name": "Virgil Weigel",
+   "seat": "lower-56",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_weigel_virgil_1/",
+   "page_name": "Virgil Weigel",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2014
+     ],
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2013\u20132014",
+    "House 2017\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "56",
+     "service_start": "2017-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2013"
+   ],
+   "earliest_service": 2013
+  },
+  "6c605597-f89a-4802-acc1-3eef54e697f7": {
+   "full_name": "Mike Amyx",
+   "seat": "lower-45",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_amyx_mike_1/",
+   "page_name": "Mike Amyx",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2019\u2013Present",
+    "House 2025\u20132026"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "45",
+     "service_start": "2019-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "4a3ee13d-5a97-4deb-8608-1dfa8b9e9633": {
+   "full_name": "Kyle McNorton",
+   "seat": "lower-50",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_mcnorton_kyle_1/",
+   "page_name": "Kyle McNorton",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2023\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "50",
+     "service_start": "2023-10-24",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "8cd9c7b3-0e54-4ebb-ae9c-047fc212411c": {
+   "full_name": "Francis Awerkamp",
+   "seat": "lower-61",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_awerkamp_francis_1/",
+   "page_name": "Francis Awerkamp",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2017\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "61",
+     "service_start": "2017-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "a0dd259b-8b9b-41ad-b918-56a287d68dc0": {
+   "full_name": "Barbara Ballard",
+   "seat": "lower-44",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_ballard_barbara_1/",
+   "page_name": "Barbara Ballard",
+   "page_ranges": {
+    "lower": [
+     [
+      1993,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 1993\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "44",
+     "service_start": "1993-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 1993
+  },
+  "ba0a86f8-fb8d-4394-9004-8614ee70d014": {
+   "full_name": "Sean Willcott",
+   "seat": "lower-62",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_willcott_sean_1/",
+   "page_name": "Sean Willcott",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2025\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "62",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "3a699f1f-8a5c-4479-80b0-703ed31a0ef5": {
+   "full_name": "Lance W. Neelly",
+   "seat": "lower-42",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_neelly_lance_1/",
+   "page_name": "Lance W. Neelly",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2021\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "42",
+     "service_start": "2021-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "03975cd5-5738-4acf-a758-b65975978b20": {
+   "full_name": "Lindsay Vaughn",
+   "seat": "lower-22",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_vaughn_lindsay_1/",
+   "page_name": "Lindsay Vaughn",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2021\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "22",
+     "service_start": "2021-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "055c8fa3-ca93-4916-a657-059e3f0e48b7": {
+   "full_name": "Webster T. Roth",
+   "seat": "lower-79",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_roth_webster_1/",
+   "page_name": "Webster T. Roth",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2023\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "79",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "17be86d2-303c-4a63-b821-05fd6416c58b": {
+   "full_name": "Pat Proctor",
+   "seat": "lower-41",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_proctor_pat_1/",
+   "page_name": "Pat Proctor",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2021\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "41",
+     "service_start": "2021-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "bf79cc4f-2cee-4c3c-b785-9336257188b7": {
+   "full_name": "Alexis Simmons",
+   "seat": "lower-58",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_simmons_alexis_1/",
+   "page_name": "Alexis Simmons",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2025\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "58",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "1d1755a0-552c-4c75-b492-dd71c371f6b8": {
+   "full_name": "Bill Sutton",
+   "seat": "lower-43",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_sutton_william_1/",
+   "page_name": "Bill Sutton",
+   "page_ranges": {
+    "lower": [
+     [
+      2012,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2012\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "43",
+     "service_start": "2013-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2012"
+   ],
+   "earliest_service": 2012
+  },
+  "a0a12f3a-f8be-483f-9050-0488d3572963": {
+   "full_name": "Ken Corbet",
+   "seat": "lower-54",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_corbet_ken_1/",
+   "page_name": "Ken Corbet",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2013\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "54",
+     "service_start": "2013-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2013
+  },
+  "cf17b2bc-2ba4-43e4-aa30-282f7d6ac90f": {
+   "full_name": "Lynn Melton",
+   "seat": "lower-36",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_melton_lynn_1/",
+   "page_name": "Lynn Melton",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2023\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "36",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "45dfa64a-651b-4665-8081-94ec2d260d4e": {
+   "full_name": "Brandon Woodard",
+   "seat": "lower-108",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_woodard_brandon_1/",
+   "page_name": "Brandon Woodard",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2019\u2013Present",
+    "House 2025\u20132026"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "108",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2019"
+   ],
+   "earliest_service": 2019
+  },
+  "3effb4e5-abca-4c7a-ba3f-26d19781e185": {
+   "full_name": "Marty Long",
+   "seat": "lower-124",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_long_martin_1/",
+   "page_name": "Marty Long",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2022
+     ],
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2019\u20132022",
+    "House 2024\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "124",
+     "service_start": "2024-08-21",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "124",
+     "service_start": "2021-01-11",
+     "start_precision": "day",
+     "service_end": "2023-01-09",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "124",
+     "service_start": "2019-01-14",
+     "start_precision": "day",
+     "service_end": "2021-01-11",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "08a1baaf-bde2-4655-9661-6b4fcd7411c8": {
+   "full_name": "Sandy Pickert",
+   "seat": "lower-88",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_pickert_sandy_1/",
+   "page_name": "Sandy Pickert",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2023\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "88",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "926b70b4-a6a0-4d50-98fe-e9369533998e": {
+   "full_name": "Gary White",
+   "seat": "lower-115",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_white_gary_1/",
+   "page_name": "Gary White",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2023\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "115",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "69c1ab29-3bb9-4db8-bb4b-c894a02b83bc": {
+   "full_name": "Mike King",
+   "seat": "lower-74",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_king_mike_1/",
+   "page_name": "Mike King",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2025\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "74",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "16fb2fc1-51f4-4d27-9cd2-89794538b214": {
+   "full_name": "Jo Ella Hoye",
+   "seat": "lower-17",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_hoye_jo_ella_1/",
+   "page_name": "Jo Ella Hoye",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2021\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "17",
+     "service_start": "2021-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "97a8b160-4fe4-49a4-8001-c373e2377875": {
+   "full_name": "Brian Bergkamp",
+   "seat": "lower-93",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_bergkamp_brian_1/",
+   "page_name": "Brian Bergkamp",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2021\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "93",
+     "service_start": "2021-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "1fce7843-bad1-4f9b-8a2e-bae15e3f71a4": {
+   "full_name": "Dawn Wolf",
+   "seat": "lower-107",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_wolf_dawn_1/",
+   "page_name": "Dawn Wolf",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2025\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "107",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "51c329eb-bc4c-47f7-82e6-6d91635b7e77": {
+   "full_name": "Megan Steele",
+   "seat": "lower-51",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_steele_megan_1/",
+   "page_name": "Megan Steele",
+   "page_ranges": {
+    "lower": [
+     [
+      2024,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2024\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "51",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2024"
+   ],
+   "earliest_service": 2024
+  },
+  "eaebfaa6-06a2-4f4d-9492-4fbc5363181e": {
+   "full_name": "Jason W. Goetz",
+   "seat": "lower-119",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_goetz_jason_1/",
+   "page_name": "Jason W. Goetz",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2023\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "119",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "5011e734-7802-49f7-86bd-e15d3755016d": {
+   "full_name": "Lon Pishny",
+   "seat": "lower-122",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_pishny_lon_1/",
+   "page_name": "Lon Pishny",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2025\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "122",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "4a8b3094-f44c-4463-95de-aa8659698ebb": {
+   "full_name": "Mark Schreiber",
+   "seat": "lower-60",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_schreiber_mark_1/",
+   "page_name": "Mark Schreiber",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2017\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "60",
+     "service_start": "2017-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "29727362-0f44-46ce-ac25-4b10a2bfd132": {
+   "full_name": "Steve Huebert",
+   "seat": "lower-90",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_huebert_steve_1/",
+   "page_name": "Steve Huebert",
+   "page_ranges": {
+    "lower": [
+     [
+      2001,
+      2022
+     ],
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2001\u20132022",
+    "House 2025\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "90",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2001"
+   ],
+   "earliest_service": 2001
+  },
+  "f1509da6-d506-44bc-ae4e-e574c6b0b751": {
+   "full_name": "Melissa Oropeza",
+   "seat": "lower-37",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_oropeza_melissa_1/",
+   "page_name": "Melissa Oropeza",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2023\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "37",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "165d4d98-1cc1-4095-aad0-a703057eefb9": {
+   "full_name": "Barb Wasinger",
+   "seat": "lower-111",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_wasinger_barbara_1/",
+   "page_name": "Barb Wasinger",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2019\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "111",
+     "service_start": "2019-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "f0d79372-9d74-48f4-b9c2-d9e27d700e39": {
+   "full_name": "Tobias Schlingensiepen",
+   "seat": "lower-55",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_schlingensiepen_tobias_1/",
+   "page_name": "Tobias Schlingensiepen",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2023\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "55",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "73e1a3e1-56e5-44be-a272-ef8b0375fa99": {
+   "full_name": "Bradley Barrett",
+   "seat": "lower-76",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_barrett_bradley_1/",
+   "page_name": "Bradley Barrett",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2025\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "76",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "babc9749-78b9-427d-9951-76fa790b9aff": {
+   "full_name": "Henry Helgerson",
+   "seat": "lower-83",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/rep_helgerson_henry_1/",
+   "page_name": "Henry Helgerson",
+   "page_ranges": {
+    "lower": [
+     [
+      1983,
+      2000
+     ],
+     [
+      2016,
+      2026
+     ]
+    ],
+    "upper": [
+     [
+      2003,
+      2004
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 1983\u20132000",
+    "Senate 2003\u20132004",
+    "House 2016\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "83",
+     "service_start": "2016-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 1983",
+    "upper from 2003"
+   ],
+   "earliest_service": 1983
+  },
+  "b21b5e5e-3359-4692-a60d-47d459bbb198": {
+   "full_name": "Patrick Schmidt",
+   "seat": "upper-19",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/sen_schmidt_patrick_1/",
+   "page_name": "Patrick Schmidt",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "Senate 2025\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "19",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "9b8af594-0a67-4f8e-8709-ff87826c595b": {
+   "full_name": "Renee Erickson",
+   "seat": "upper-30",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/sen_erickson_renee_1/",
+   "page_name": "Renee Erickson",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2020
+     ]
+    ],
+    "upper": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2019\u20132020",
+    "Senate 2021\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "30",
+     "service_start": "2021-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "87",
+     "service_start": "2019-01-14",
+     "start_precision": "day",
+     "service_end": "2020-12-31",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "e4dd17de-34aa-49b7-a49a-f232dd48dc04": {
+   "full_name": "Adam Thomas",
+   "seat": "upper-23",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/sen_thomas_adam_1/",
+   "page_name": "Adam Thomas",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2024
+     ]
+    ],
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2019\u20132024",
+    "Senate 2025\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "23",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2019"
+   ],
+   "earliest_service": 2019
+  },
+  "f4c40416-ec82-443a-917a-9c3b7d5dd031": {
+   "full_name": "Tory Marie Blew",
+   "seat": "upper-33",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/sen_blew_marie_1/",
+   "page_name": "Tory Marie Blew",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2024
+     ]
+    ],
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2017\u20132024",
+    "Senate 2025\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "33",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2017"
+   ],
+   "earliest_service": 2017
+  },
+  "570188d5-2128-4bf4-8ef7-bfb473627651": {
+   "full_name": "Kenny Titus",
+   "seat": "upper-18",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/sen_titus_kenny_1/",
+   "page_name": "Kenny Titus",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2024
+     ]
+    ],
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2023\u20132024",
+    "Senate 2025\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "18",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2023"
+   ],
+   "earliest_service": 2023
+  },
+  "70fee34d-09c5-44b6-b0b3-cce6956eb091": {
+   "full_name": "Larry Alley",
+   "seat": "upper-32",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/sen_alley_larry_1/",
+   "page_name": "Larry Alley",
+   "page_ranges": {
+    "upper": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "Senate 2017\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "32",
+     "service_start": "2017-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "7dbc13d8-f39d-4783-9f84-83fb31053a8c": {
+   "full_name": "Ty Masterson",
+   "seat": "upper-16",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/sen_masterson_ty_1/",
+   "page_name": "Ty Masterson",
+   "page_ranges": {
+    "lower": [
+     [
+      2005,
+      2008
+     ]
+    ],
+    "upper": [
+     [
+      2009,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2005\u20132008",
+    "Senate 2009\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "16",
+     "service_start": "2009-01-12",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2005"
+   ],
+   "earliest_service": 2005
+  },
+  "d227b3b9-1777-4fda-a6f6-5635b93b5213": {
+   "full_name": "Stephen Owens",
+   "seat": "upper-31",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/sen_owens_stephen_1/",
+   "page_name": "Stephen Owens",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2024
+     ]
+    ],
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2019\u20132024",
+    "Senate 2025\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "31",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2019"
+   ],
+   "earliest_service": 2019
+  },
+  "2a761b93-6046-4256-b352-3726e5773c84": {
+   "full_name": "Brad Starnes",
+   "seat": "upper-22",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/sen_starnes_brad_1/",
+   "page_name": "Brad Starnes",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "Senate 2025\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "22",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "2f3bb3df-ead0-49ab-ad85-c6f302ecd9e5": {
+   "full_name": "Joseph Claeys",
+   "seat": "upper-27",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/sen_claeys_joseph_1/",
+   "page_name": "Joseph Claeys",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "Senate 2025\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "27",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "77093f5b-db63-4bcc-8c4f-d2f6f2fd954c": {
+   "full_name": "Silas Miller",
+   "seat": "upper-25",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/sen_miller_silas_1/",
+   "page_name": "Silas Miller",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2025
+     ]
+    ],
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2023\u20132025",
+    "Senate 2025\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "25",
+     "service_start": "2025-12-22",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "86",
+     "service_start": "2023-01-09",
+     "start_precision": "day",
+     "service_end": "2025-12-22",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "96b267e5-6626-4805-9455-cb0c0fed660c": {
+   "full_name": "David Haley",
+   "seat": "upper-4",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/sen_haley_david_1/",
+   "page_name": "David Haley",
+   "page_ranges": {
+    "lower": [
+     [
+      1995,
+      2000
+     ]
+    ],
+    "upper": [
+     [
+      2001,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 1995\u20132000",
+    "Senate 2001\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "4",
+     "service_start": "2001-01-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 1995"
+   ],
+   "earliest_service": 1995
+  },
+  "a844fade-27fd-4f94-be12-15c6e396feca": {
+   "full_name": "Jeff Klemp",
+   "seat": "upper-5",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/sen_klemp_jeff_1/",
+   "page_name": "Jeff Klemp",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "Senate 2025\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "5",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "43f0d95e-3e44-4912-a9a4-06610423ecb9": {
+   "full_name": "Virgil Peck",
+   "seat": "upper-15",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/sen_peck_virgil_1/",
+   "page_name": "Virgil Peck",
+   "page_ranges": {
+    "lower": [
+     [
+      2005,
+      2016
+     ]
+    ],
+    "upper": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2005\u20132016",
+    "Senate 2021\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "15",
+     "service_start": "2021-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "11",
+     "service_start": "2005-01-10",
+     "start_precision": "day",
+     "service_end": "2013-01-10",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "12",
+     "service_start": "2013-01-10",
+     "start_precision": "day",
+     "service_end": "2017-01-07",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2005
+  },
+  "62f99336-290b-4402-8601-10f47096a99f": {
+   "full_name": "Rick Kloos",
+   "seat": "upper-3",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/sen_kloos_rick_1/",
+   "page_name": "Rick Kloos",
+   "page_ranges": {
+    "upper": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "Senate 2021\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "3",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "upper from 2021"
+   ],
+   "earliest_service": 2021
+  },
+  "5e84262c-cb8f-40c6-b514-ae974095148a": {
+   "full_name": "Mike Argabright",
+   "seat": "upper-17",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/sen_argabright_mike_1/",
+   "page_name": "Mike Argabright",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "Senate 2025\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "17",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "b4dfb975-9672-4f85-be5c-9726bcfd5321": {
+   "full_name": "Caryn Tyson",
+   "seat": "upper-12",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/sen_tyson_caryn_1/",
+   "page_name": "Caryn Tyson",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2012
+     ]
+    ],
+    "upper": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2011\u20132012",
+    "Senate 2013\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "12",
+     "service_start": "2013-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2011"
+   ],
+   "earliest_service": 2011
+  },
+  "6462a37a-1df6-48a5-9b0f-6887136b79b4": {
+   "full_name": "Scott Hill",
+   "seat": "upper-24",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/sen_hill_scott_1/",
+   "page_name": "Scott Hill",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2025
+     ]
+    ],
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2023\u20132025",
+    "Senate 2025\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "24",
+     "service_start": "2025-06-26",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2023"
+   ],
+   "earliest_service": 2023
+  },
+  "48d821c9-86ef-4d9d-978f-17bb59ac7fd3": {
+   "full_name": "Ethan Corson",
+   "seat": "upper-7",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/sen_corson_ethan_1/",
+   "page_name": "Ethan Corson",
+   "page_ranges": {
+    "upper": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "Senate 2021\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "7",
+     "service_start": "2021-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "6b936f0a-379f-44aa-a56e-7d2b0ab45375": {
+   "full_name": "Marci Francisco",
+   "seat": "upper-2",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/sen_francisco_marci_1/",
+   "page_name": "Marci Francisco",
+   "page_ranges": {
+    "upper": [
+     [
+      2005,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "Senate 2005\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "2",
+     "service_start": "2005-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2005
+  },
+  "c2678188-96b3-4f27-a566-ac0719cbfbd6": {
+   "full_name": "Elaine Bowers",
+   "seat": "upper-36",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/sen_bowers_elaine_1/",
+   "page_name": "Elaine Bowers",
+   "page_ranges": {
+    "lower": [
+     [
+      2007,
+      2012
+     ]
+    ],
+    "upper": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2007\u20132012",
+    "Senate 2013\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "36",
+     "service_start": "2013-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2007"
+   ],
+   "earliest_service": 2007
+  },
+  "ce0f0c4a-1f30-4ce5-8903-79ea8175448f": {
+   "full_name": "Michael Fagg",
+   "seat": "upper-14",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/sen_fagg_michael_1/",
+   "page_name": "Michael Fagg",
+   "page_ranges": {
+    "upper": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "Senate 2021\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "14",
+     "service_start": "2021-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "4b6f1d1b-4409-47ab-93e8-de41ab75cd15": {
+   "full_name": "Oletha Faust Goudeau",
+   "seat": "upper-29",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/sen_faust_goudeau_oletha_1/",
+   "page_name": "Oletha Faust Goudeau",
+   "page_ranges": {
+    "lower": [
+     [
+      2003,
+      2008
+     ]
+    ],
+    "upper": [
+     [
+      2009,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2003\u20132008",
+    "Senate 2009\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "29",
+     "service_start": "2009-01-03",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2003"
+   ],
+   "earliest_service": 2003
+  },
+  "d9feea6c-c864-4f8c-b3bb-32f0ca0354d1": {
+   "full_name": "Pat Pettey",
+   "seat": "upper-6",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/sen_pettey_pat_1/",
+   "page_name": "Pat Pettey",
+   "page_ranges": {
+    "lower": [
+     [
+      1993,
+      1996
+     ]
+    ],
+    "upper": [
+     [
+      2013,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 1993\u20131996",
+    "Senate 2013\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "6",
+     "service_start": "2013-01-14",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 1993"
+   ],
+   "earliest_service": 1993
+  },
+  "c73dc9ff-e265-4fff-9dfd-9344fce280b6": {
+   "full_name": "Dinah Sykes",
+   "seat": "upper-21",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/sen_sykes_dinah_1/",
+   "page_name": "Dinah Sykes",
+   "page_ranges": {
+    "upper": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "Senate 2017\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "21",
+     "service_start": "2018-12-19",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "upper from 2017"
+   ],
+   "earliest_service": 2017
+  },
+  "e80123eb-87f0-4e90-a661-29da53de972a": {
+   "full_name": "Cindy Holscher",
+   "seat": "upper-8",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/sen_holscher_cindy_1/",
+   "page_name": "Cindy Holscher",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2020
+     ]
+    ],
+    "upper": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2017\u20132020",
+    "Senate 2021\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "8",
+     "service_start": "2021-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "16",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2021-01-11",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "dba54421-8b98-488f-8fa1-abdf98b817be": {
+   "full_name": "Michael Murphy",
+   "seat": "upper-34",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/sen_murphy_michael_1/",
+   "page_name": "Michael Murphy",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2024
+     ]
+    ],
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2021\u20132024",
+    "Senate 2025\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "34",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2021"
+   ],
+   "earliest_service": 2021
+  },
+  "bfb81ef8-521f-4592-9bce-6ae00d7ce3d5": {
+   "full_name": "Mike Petersen",
+   "seat": "upper-28",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/sen_petersen_mike_1/",
+   "page_name": "Mike Petersen",
+   "page_ranges": {
+    "upper": [
+     [
+      2005,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "Senate 2005\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "28",
+     "service_start": "2005-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2005
+  },
+  "910b8c6d-520a-47c6-beea-514d8cec99e1": {
+   "full_name": "Mike Thompson",
+   "seat": "upper-10",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/sen_thompson_mike_1/",
+   "page_name": "Mike Thompson",
+   "page_ranges": {},
+   "page_raw": [],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "10",
+     "service_start": "2020-01-21",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "UNCHECKED"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "4e224c44-0038-4134-9aac-838633a30081": {
+   "full_name": "William Clifford",
+   "seat": "upper-39",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/sen_clifford_william_1/",
+   "page_name": "William Clifford",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2024
+     ]
+    ],
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2021\u20132024",
+    "Senate 2025\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "39",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2021"
+   ],
+   "earliest_service": 2021
+  },
+  "fc3f5697-3c04-4cf9-ba5f-8334d55dbf51": {
+   "full_name": "Craig Bowser",
+   "seat": "upper-1",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/sen_bowser_craig_1/",
+   "page_name": "Craig Bowser",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "Senate 2025\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "1",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "510b29fa-3b1e-4bc0-aaf1-27b86cd2c63d": {
+   "full_name": "Ronald Ryckman",
+   "seat": "upper-38",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/sen_ryckman_ronald_1/",
+   "page_name": "Ronald Ryckman",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2016
+     ]
+    ],
+    "upper": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2011\u20132016",
+    "Senate 2021\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "38",
+     "service_start": "2021-03-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2011"
+   ],
+   "earliest_service": 2011
+  },
+  "e5ba53ba-52c0-4897-85f5-7874c744d20a": {
+   "full_name": "Rick Billinger",
+   "seat": "upper-40",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/sen_billinger_rick_1/",
+   "page_name": "Rick Billinger",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2012
+     ],
+     [
+      2015,
+      2016
+     ]
+    ],
+    "upper": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2011\u20132012",
+    "House 2015\u20132016",
+    "Senate 2017\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "40",
+     "service_start": "2017-01-09",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "121",
+     "service_start": "2011-01-01",
+     "start_precision": "day",
+     "service_end": "2012-12-31",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "120",
+     "service_start": "2015-01-01",
+     "start_precision": "day",
+     "service_end": "2016-12-31",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  },
+  "8b2d8ac2-e52e-4c3f-bf54-bfd46dc4522c": {
+   "full_name": "Doug Shane",
+   "seat": "upper-37",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/sen_shane_doug_1/",
+   "page_name": "Doug Shane",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "Senate 2025\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "37",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "b50beba3-3b1f-4ca3-ae00-655e13db5d88": {
+   "full_name": "TJ Rose",
+   "seat": "upper-35",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/sen_rose_tj_1/",
+   "page_name": "TJ Rose",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "Senate 2025\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "35",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "7bc58cd2-82f7-4e18-8bef-2d2ca5b70195": {
+   "full_name": "Chase Blasi",
+   "seat": "upper-26",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/sen_blasi_chase_1/",
+   "page_name": "Chase Blasi",
+   "page_ranges": {
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "Senate 2023\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "26",
+     "service_start": "2025-01-13",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "upper from 2023"
+   ],
+   "earliest_service": 2023
+  },
+  "63bb815a-0d2c-451b-9f5b-1987dcb942ef": {
+   "full_name": "Brenda Dietrich",
+   "seat": "upper-20",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/sen_dietrich_brenda_1/",
+   "page_name": "Brenda Dietrich",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2020
+     ]
+    ],
+    "upper": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2017\u20132020",
+    "Senate 2021\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "20",
+     "service_start": "2021-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "52",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2021-01-11",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "60e2a56d-f4b6-441a-a8a7-ee1a6e8d745e": {
+   "full_name": "Tim Shallenburger",
+   "seat": "upper-13",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/sen_shallenburger_tim_1/",
+   "page_name": "Tim Shallenburger",
+   "page_ranges": {},
+   "page_raw": [],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "13",
+     "service_start": "2023-01-23",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "UNCHECKED"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "c8e9bf01-f0f1-4b48-b11a-d3207a0ea6d3": {
+   "full_name": "Kellie Warren",
+   "seat": "upper-11",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/sen_warren_kellie_1/",
+   "page_name": "Kellie Warren",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2020
+     ]
+    ],
+    "upper": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "House 2019\u20132020",
+    "Senate 2021\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "11",
+     "service_start": "2021-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "28",
+     "service_start": "2019-01-14",
+     "start_precision": "day",
+     "service_end": "2021-01-11",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "b55b5360-a6fe-4f4a-bf5d-153f37b10315": {
+   "full_name": "Beverly Gossage",
+   "seat": "upper-9",
+   "page": "https://www.kslegislature.gov/b2025_26/legislators/sen_gossage_beverly_1/",
+   "page_name": "Beverly Gossage",
+   "page_ranges": {
+    "upper": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "Senate 2021\u2013Present"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "9",
+     "service_start": "2021-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  }
+ }
+}

@@ -487,7 +487,168 @@
           "sha256": "1b5fa602ff0b9e46ef3dded5023ccb3f194e4995d37cde77bd24940564534d85"
         }
       }
+    },
+    {
+      "id": "acb6283b7a5931dc11a52b8806e02c6455c8fb78b60fc41afc9e379ea46b91ef",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF0173&ssn=0&y=2021",
+      "date": "2021-05-03",
+      "date_precision": "day",
+      "instrument_id": "MN-SF-173-2021",
+      "act": "nay",
+      "motion": "Senate Third reading Passed",
+      "gate_by_topic": {
+        "voting-rights": "none"
+      },
+      "note": "MN Senate, Senate Third reading Passed, 2021-05-03: nay (tally 34–32); census gate: none.",
+      "subjects": [
+        "photo ID required to vote in person and to register on election day",
+        "proof of identity and residence with absentee ballots",
+        "free voter identification card",
+        "provisional ballot with seven-day cure or sworn affidavit"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 3), 2021-05-03; official copy, https://www.revisor.mn.gov/bills/92/2021/0/SF/173/versions/3/ (Open States text id 90357275))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-SF-173-2021.v3.html",
+          "sha256": "02e3dc440c28c7b2a2e545052844344f035695cf98363081e9b2f70462839239"
+        }
+      }
+    },
+    {
+      "id": "e628624be0e392478602e88a89dca9e3c30ef9405494919cd2e12e3382680122",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF1066&ssn=0&y=2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-1066-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-SF-1066-2021 (Open States sponsor list): SF1066 (2021-2022 Regular): Voter registration and access improvement; voter intimidation prohibition; campaign finance system modernization; secret spending transparency and disclosure; redistricting fair principles creation; political contribution refund and campaign public subsidy programs repeal; appropriation.",
+      "subjects": [
+        "more documents accepted as proof of residence on election day",
+        "photo ID plus a bill or lease accepted as proof of residence",
+        "student ID accepted as proof of residence"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0), 2021-02-15; official copy, https://www.revisor.mn.gov/bills/92/2021/0/SF/1066/versions/0/ (Open States text id 90357549))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-SF-1066-2021.v0.html",
+          "sha256": "566ef484f2b1e3588c5f33e6876dbe12a17a3a75e4ee6366e0e2af318a6461c7"
+        }
+      }
+    },
+    {
+      "id": "6d566f614492a440c0f946a3f18281d2864904e999e43046aaf9e72a968923d0",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF1856&ssn=0&y=2017",
+      "date": "2017",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-1856-2017",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of MN-SF-1856-2017 (Open States sponsor list): SF1856 (2017-2018 Regular): Driver's licenses and Minnesota identification cards requirements modification; driving card issuance authorization; election judges notification and training requirement.",
+      "subjects": [
+        "driving card not accepted for voter registration",
+        "election judges trained to refuse marked IDs"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0); official copy, https://www.revisor.mn.gov/bills/90/2017/0/SF/1856/versions/0/ (Open States text id 90340581))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-SF-1856-2017.v0.html",
+          "sha256": "0826c7e71ceeba2f2ee03f38b21caeb67f5de10a3ffdc918b68f4029b0b60f78"
+        }
+      }
+    },
+    {
+      "id": "dcdc2448b880415c27254ab34066c4b16f3be154a12b8f5887f14c9e8c531a40",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF2734&ssn=0&y=2019",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-2734-2019",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of MN-SF-2734-2019 (Open States sponsor list): SF2734 (2019-2020 Regular): Noncompliant driver's license (consular identification) or state identification card requirements and provisions modifications and appropriation.",
+      "subjects": [
+        "license marked \"not for voting\" not accepted as proof of residence for election-day registration",
+        "election judges told not to accept marked licenses"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0); official copy, https://www.revisor.mn.gov/bills/91/2019/0/SF/2734/versions/0/ (Open States text id 90343539))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-SF-2734-2019.v0.html",
+          "sha256": "cf0adb01a3181535afff4d5d6f4739409892df0c0f6034ace87b19c92e6367fa"
+        }
+      }
+    },
+    {
+      "id": "8f5be2de50813b75e0176707675fc50fbe0718e5bc2d9a7e1e1948a0e26cc661",
+      "kind": "own-words",
+      "url": "https://alphanews.org/?p=24432",
+      "date": "2021-05-03",
+      "date_precision": "day",
+      "passage": "Sen. Scott Dibble, DFL-Minneapolis, said Monday that voter ID laws have proven “time and time again” to “deprive voters of their rights.”",
+      "note": "News story from Alpha News (published 2021-05-04) on the Senate floor debate over SF 173; it paraphrases him and directly quotes only the phrases 'time and time again' and 'deprive voters of their rights'. Not a full direct quote of a sentence by him.",
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID requirement"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:54:45.593Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID",
+        "proof of citizenship",
+        "mail-ballot ID",
+        "election integrity"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "campaign site https://www.scottdibble.com/ and https://www.scottdibble.com/meet-scott (read; nothing on the subject)",
+        "blocked: https://ballotpedia.org/Scott_Dibble (403)",
+        "web search: confirmed running for re-election in 2026, Senate District 61 (BallotReady listing, search result only)",
+        "news search on name plus voter ID words: one news story quoting him (2021)",
+        "https://www.mprnews.org/story/2021/05/03/senate-republicans-pass-voter-id-bill (nothing quoting him)",
+        "https://www.mprnews.org/story/2011/03/16/senate-should-students-need-photo-ids-to-vote (nothing quoting him)",
+        "https://www.mprnews.org/story/2011/04/28/voter-id-bill (nothing quoting him)",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 1,
+      "at": "2026-12-03T23:54:45.593Z",
+      "by": "source-collector"
+    }
+  ]
 }

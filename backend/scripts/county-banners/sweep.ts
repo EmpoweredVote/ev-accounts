@@ -42,6 +42,33 @@ export function countyCategoryRoots(countyName: string, stateName: string, seatN
   return roots;
 }
 
+/**
+ * 🔴🔴 A PLACE INSIDE A COUNTY IS NOT RELIABLY A SUBCATEGORY OF IT, AND THE SHORTFALL IS SILENT.
+ * `countyCategoryRoots` has always accepted a county seat, and build-state-candidates passed
+ * null, on the reasoning that the seat is reached through the county category's subcategories.
+ *
+ * 🔴 MEASURED 2026-12-02 against Commons. Of Allen County, Indiana's seven incorporated places,
+ * NOT ONE is a subcategory of Category:Allen County, Indiana:
+ *     Category:Fort Wayne, Indiana      95 files   not a subcategory
+ *     Category:New Haven, Indiana        6 files   not a subcategory
+ *     Category:Huntertown, Indiana       6 files   not a subcategory
+ *     ... and four more
+ * The whole county sweep returned 128 files. Fort Wayne alone holds 95 nobody had looked at —
+ * Indiana's second city, and the county came back with TWO usable candidates.
+ *
+ * ⚠ AND IT IS TRUE IN SOME COUNTIES AND FALSE IN OTHERS, which is worse than being wrong
+ * everywhere: Pike's and Pulaski's places ARE subcategories, so the same run proves the
+ * assumption both right and wrong and nothing says which county got which.
+ *
+ * ▶ Our own G4110 place polygons already answer "which places are in this county" — the caption
+ * lane has used them since 2026-11-20. This asks them one stage earlier, for recall instead of
+ * for confirmation. Geometry remains the arbiter of membership: a wider sweep cannot admit an
+ * out-of-county photograph, it can only stop us missing an in-county one.
+ */
+export function placeCategoryRoots(places: string[], stateName: string): string[] {
+  return [...new Set(places)].filter((p) => p.trim() !== '').map((p) => `Category:${p}, ${stateName}`);
+}
+
 async function subcategories(cat: string, depth: number, api: ApiFn, seen: Set<string>, onError?: SweepOptions['onError']): Promise<void> {
   if (seen.has(cat) || depth < 0) return;
   seen.add(cat);
@@ -52,6 +79,59 @@ async function subcategories(cat: string, depth: number, api: ApiFn, seen: Set<s
   } catch (e) {
     onError?.(cat, e);
   }
+}
+
+/**
+ * 🔴🔴 CONTINUE ON THE GENERATOR ONLY. MediaWiki's `continue` object MIXES the continuations of
+ * every module in one query, and `prop=imageinfo` contributes its own — `iistart`, which asks for
+ * the next OLD REVISION of a file that has been re-uploaded. Feeding that back returns the same
+ * revision with the same token, for ever: one request per iteration, every one HTTP 200 in
+ * milliseconds, nothing written, nothing logged, no deadline tripped.
+ *
+ * 🔴 MEASURED 2026-12-02, Category:Samuel J. Vining (reached from Randolph County, Indiana):
+ *     page 1  1 file  continue={"iistart":"2012-12-12T03:53:59Z","continue":"||"}
+ *     page 2  1 file  continue={"iistart":"2012-12-12T03:53:59Z","continue":"||"}   <- IDENTICAL
+ * Randolph County never finished on any sweep of Indiana.
+ *
+ * ⚠ IT IS INDISTINGUISHABLE FROM A SLOW COUNTY FROM OUTSIDE, and the per-request deadline added
+ * on 2026-12-01 cannot see it, because nothing here is slow — the loop is. ONE re-uploaded file
+ * anywhere in a county's categories wedges that county, so this is national, not an Indiana quirk.
+ *
+ * ▶ No `gcmcontinue` means the CATEGORY is exhausted, whatever other modules still want.
+ */
+function generatorContinue(cont: Record<string, string> | undefined): Record<string, string> | null {
+  const next = cont?.gcmcontinue;
+  if (!next) return null;
+  return { gcmcontinue: next, continue: cont?.continue ?? 'gcmcontinue||' };
+}
+
+/** Longest real Commons Artist value measured over Indiana's 289 shortlisted files: 280 chars. */
+const ARTIST_MAX = 2000;
+
+/**
+ * 🔴 THE CAP WAS CUTTING THE MARKUP, AND THE NAME LIVES AFTER THE MARKUP. Commons' Artist field is
+ * HTML, and this read `.slice(0, 120)` on it, so an anchor longer than 120 characters was severed
+ * mid-tag and the person's name went with it.
+ *
+ * 🔴 MEASURED 2026-12-02 over Indiana's 289 shortlisted files: 67 hit the cap. 41 lost the credit
+ * line ENTIRELY, and the other 26 produced a PARTIAL name that reads as a whole one —
+ * "William Alden from Louisvi", "Warren LeMay from Cullowhe", "Ben Schumin from Montgomer".
+ * The second half is the dangerous half: these are CC BY and CC BY-SA files, where the credit IS
+ * the licence condition, and a truncated attribution looks exactly like a complete one.
+ *
+ * ⚠ AND THE DATABASE CHECK CANNOT SEE IT. county_banner_candidates_credited tests
+ * `btrim(author) <> ''`, which a severed `<a href="...` passes — so the gate that exists to stop
+ * an uncreditable banner is satisfied by the markup alone.
+ *
+ * Keep the value verbatim, because it is the evidence; and if it ever exceeds a bound seven times
+ * the longest yet seen, degrade to the READABLE credit rather than to a broken tag. plainText caps
+ * the TEXT, which can only shorten a name, never destroy it — the order this file already uses for
+ * captions, three lines below.
+ */
+function artistField(v: string | undefined): string | null {
+  const raw = str(v);
+  if (!raw) return null;
+  return raw.length <= ARTIST_MAX ? raw : plainText(raw);
 }
 
 async function filesIn(cat: string, api: ApiFn): Promise<CandidateFile[]> {
@@ -70,7 +150,7 @@ async function filesIn(cat: string, api: ApiFn): Promise<CandidateFile[]> {
         width: ii.width ?? 0,
         height: ii.height ?? 0,
         licence: str(md.LicenseShortName?.value),
-        author: str(md.Artist?.value)?.slice(0, 120) ?? null,
+        author: artistField(md.Artist?.value),
         date: str(md.DateTimeOriginal?.value)?.slice(0, 40) ?? null,
         sourceCategory: cat,
         lat: null,
@@ -82,8 +162,9 @@ async function filesIn(cat: string, api: ApiFn): Promise<CandidateFile[]> {
         creditUrl: firstUrl(md.Credit?.value),
       });
     }
-    if (!d.continue) return out;
-    cont = d.continue;
+    const next = generatorContinue(d.continue);
+    if (!next) return out;
+    cont = next;
   }
 }
 

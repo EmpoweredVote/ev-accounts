@@ -1,0 +1,35 @@
+{
+ "fetched_at": "2026-12-04T01:50:46.573Z",
+ "url": "https://www.indy.gov/api/v1/indy_find_proposals?year=2026&councillor=Mulholland",
+ "data": [
+  {
+   "error": null,
+   "code": 0,
+   "id": 19758,
+   "status": "Special Resolution",
+   "digest": "regards effluent discharge from the City of Lebanon LEAP Innovation ...",
+   "committee_name": "Committee of the Whole",
+   "initiator": "Councilors Boots and Evans",
+   "ordinance_number": 0,
+   "proposal_number": 402,
+   "proposal_type": "Special Resolution",
+   "action_list": [],
+   "document_list": [
+    {
+     "error": null,
+     "code": 0,
+     "id": 19758,
+     "name": "PROP26-402",
+     "type": 1,
+     "last_modified": "2026-12-01T12:27:23",
+     "content_type": "application/pdf",
+     "has_content": false,
+     "content_description": "PDF Document",
+     "content_link": "/api/v1/indy_proposal_document?id=19758&name=PROP26-402&type=1&content_type=application%2Fpdf"
+    }
+   ],
+   "introduced": "2026-12-07",
+   "sponsors": "Councilor Nielsen\nCouncilor Delaney\nCouncilor Boots\nCouncilor Mascari\nCouncilor Barth\nCouncilor Brown\nCouncilor Evans\nCouncilor Lewis\nCouncilor Mulholland"
+  }
+ ]
+}

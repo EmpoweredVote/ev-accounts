@@ -174,3 +174,228 @@ describe('evaluate — FEC burst coverage (watchlist #102)', () => {
     expect(evaluate({ ...base, fecCoverage: { window_start, sources: 1000, covered: at - 1 } })).toHaveLength(1);
   });
 });
+
+describe('evaluate — run plausibility (ops.job_run_log, CA_0446)', () => {
+  const finishedAt = new Date('2026-11-30T13:31:00Z');
+  const row = (value: number | null, over = {}) => ({
+    job: 'ev-jobs-leadership-drift', metric: 'current federal leadership rows', min: 20, max: 40, finishedAt, value, ...over,
+  });
+
+  it('is silent on a healthy run (27 rows, 2026-11-29)', () => {
+    expect(evaluate({ ...base, plausibility: [row(27)] })).toEqual([]);
+  });
+
+  it.each([[0], [19], [41], [400]])('flags a run that read %i rows', (n) => {
+    const [p, ...rest] = evaluate({ ...base, plausibility: [row(n)] });
+    expect(rest).toEqual([]);
+    expect(p.job).toBe('ev-jobs-leadership-drift');
+    expect(p.what).toBe(`the last run (2026-11-30T13:31:00.000Z) read ${n} current federal leadership rows; a healthy run reads 20-40`);
+    expect(p.since).toEqual(finishedAt);
+  });
+
+  it('draws the line at both ends inclusively', () => {
+    expect(evaluate({ ...base, plausibility: [row(20), row(40)] })).toEqual([]);
+  });
+
+  it('flags a run that logged no count at all', () => {
+    expect(evaluate({ ...base, plausibility: [row(null)] })[0].what).toMatch(/read no count of current federal/);
+  });
+
+  it('leaves a job that never logged a run to the proof-of-run rule', () => {
+    expect(evaluate({ ...base, plausibility: [row(null, { finishedAt: null })] })).toEqual([]);
+  });
+
+  it('the proof-of-run rule reports 8 days without a run', () => {
+    const [p] = evaluate({ ...base, proofs: [{ job: 'ev-jobs-leadership-drift', newest: ago(8 * 1440 + 1), maxAgeMinutes: 8 * 1440 }] });
+    expect(p.what).toMatch(/no proof it ran since/);
+    expect(evaluate({ ...base, proofs: [{ job: 'ev-jobs-leadership-drift', newest: ago(7 * 1440), maxAgeMinutes: 8 * 1440 }] })).toEqual([]);
+  });
+});
+
+describe('evaluate — bills waiting for the weekly Mac run (essentials.bill_topic_queue)', () => {
+  const queue = (count: number, ageMinutes: number | null) => ({ count, oldestQueuedAt: ageMinutes === null ? null : ago(ageMinutes) });
+
+  it('is silent on an empty queue', () => {
+    expect(evaluate({ ...base, queue: queue(0, null) })).toEqual([]);
+  });
+
+  it('is silent when the queue holds only this week\'s bills', () => {
+    expect(evaluate({ ...base, queue: queue(1200, 8 * 1440) })).toEqual([]);
+  });
+
+  it('flags a queue whose oldest bill has waited more than 9 days', () => {
+    const [p, ...rest] = evaluate({ ...base, queue: queue(1200, 9 * 1440 + 1) });
+    expect(rest).toEqual([]);
+    expect(p.job).toBe('record-topics (weekly Mac run)');
+    expect(p.what).toBe('1200 bills have waited in the queue since 2026-10-17T12:59:00.000Z; the Sunday run on the Mac has not coded them');
+    expect(p.since).toEqual(ago(9 * 1440 + 1));
+  });
+
+  it('says "1 bill" for one bill', () => {
+    expect(evaluate({ ...base, queue: queue(1, 10 * 1440) })[0].what).toMatch(/^1 bill has waited/);
+  });
+
+  it('draws the line at exactly 9 days', () => {
+    expect(evaluate({ ...base, queue: queue(5, 9 * 1440) })).toEqual([]);
+  });
+
+  it('does not run when the caller passes no queue reading', () => {
+    expect(evaluate({ ...base })).toEqual([]);
+  });
+
+  it('the test override tightens the threshold, but an empty queue stays silent', () => {
+    expect(evaluate({ ...base, queue: queue(3, 90), staleOverrideMinutes: 60 })).toHaveLength(1);
+    expect(evaluate({ ...base, queue: queue(0, null), staleOverrideMinutes: 60 })).toEqual([]);
+  });
+});
+
+describe('rule (h): the Resend key (watchlist #110)', () => {
+  it('a rejected key is a problem that names the cost', () => {
+    const problems = evaluate({ ...base, resendKey: { state: 'rejected', detail: 'HTTP 400 validation_error: API key is invalid' } });
+    expect(problems).toHaveLength(1);
+    expect(problems[0].job).toBe('Resend email key (RESEND_API_KEY)');
+    expect(problems[0].what).toContain('HTTP 400 validation_error: API key is invalid');
+    expect(problems[0].what).toContain('password resets');
+  });
+
+  it('an unset key is a problem', () => {
+    const problems = evaluate({ ...base, resendKey: { state: 'unset', detail: 'RESEND_API_KEY is not set' } });
+    expect(problems).toHaveLength(1);
+    expect(problems[0].what).toContain('not set');
+  });
+
+  it.each(['ok', 'unknown'] as const)('%s is not a problem', (state) => {
+    expect(evaluate({ ...base, resendKey: { state, detail: 'x' } })).toEqual([]);
+  });
+
+  it('no probe result (older callers) is not a problem', () => {
+    expect(evaluate({ ...base, resendKey: null })).toEqual([]);
+  });
+});
+
+describe('rule (i): LegiScan runs that loaded no state (ops.job_run_log job=legiscan)', () => {
+  const ALL = ['AK', 'AZ', 'CA', 'CO', 'FL', 'GA', 'HI', 'ID', 'IN', 'KS', 'KY', 'MA', 'MD', 'ME', 'MI', 'MN', 'MO', 'MS',
+    'NC', 'ND', 'NV', 'OH', 'OR', 'PA', 'SC', 'SD', 'TN', 'TX', 'UT', 'VA', 'WA', 'WI'];
+  const nov22 = new Date('2026-11-22T14:20:00Z');
+  const nov29 = new Date('2026-11-29T14:20:00Z');
+  // A week where every state errored: the shape of 2026-11-22 and 2026-11-29 (LegiScan's monthly cap was spent).
+  const failed = (finishedAt: Date) => ({ finishedAt, ok: false, states: 32, loaded: 0, failedStates: ALL });
+  // An off-season week: every session unchanged, so nothing is written, and that is a success.
+  const unchanged = (finishedAt: Date) => ({ finishedAt, ok: true, states: 32, loaded: 32, failedStates: [] });
+
+  it('flags two runs in a row that loaded no state (2026-11-22 and 2026-11-29)', () => {
+    const [p, ...rest] = evaluate({ ...base, legiscanRuns: [failed(nov29), failed(nov22)] });
+    expect(rest).toEqual([]);
+    expect(p.job).toBe('ev-jobs-legiscan');
+    expect(p.what).toBe(
+      'the last 2 runs (2026-11-22T14:20:00.000Z, 2026-11-29T14:20:00.000Z) loaded no state: ' +
+        'the newest failed in 32 of 32 states; no state bills or votes are being written',
+    );
+    expect(p.since).toEqual(nov22);
+  });
+
+  it('is silent on two all-unchanged off-season weeks', () => {
+    expect(evaluate({ ...base, legiscanRuns: [unchanged(nov29), unchanged(nov22)] })).toEqual([]);
+  });
+
+  it('is silent on one empty week after a good one (Render\'s failure email covers a single run)', () => {
+    expect(evaluate({ ...base, legiscanRuns: [failed(nov29), unchanged(nov22)] })).toEqual([]);
+  });
+
+  it('is silent when one state fails two weeks running but the rest load', () => {
+    const partial = (finishedAt: Date) => ({ finishedAt, ok: false, states: 32, loaded: 31, failedStates: ['PA'] });
+    expect(evaluate({ ...base, legiscanRuns: [partial(nov29), partial(nov22)] })).toEqual([]);
+  });
+
+  it('counts a run stopped early by the query budget as empty when no state loaded', () => {
+    const stopped = (finishedAt: Date) => ({ finishedAt, ok: false, states: 32, loaded: 0, failedStates: ['AK'] });
+    expect(evaluate({ ...base, legiscanRuns: [stopped(nov29), stopped(nov22)] })[0].what).toMatch(/failed in 1 of 32 states/);
+  });
+
+  it('needs two logged runs; one, none, or no reading is silent', () => {
+    expect(evaluate({ ...base, legiscanRuns: [failed(nov29)] })).toEqual([]);
+    expect(evaluate({ ...base, legiscanRuns: [] })).toEqual([]);
+    expect(evaluate({ ...base })).toEqual([]);
+  });
+});
+
+describe('rule (j): member-id health counts that rose (ops.job_run_log job=member-ids, ADR 0009 § 7)', () => {
+  const dec6 = new Date('2026-12-06T14:05:00Z');
+  const dec13 = new Date('2026-12-13T14:05:00Z');
+  // The counts as measured on prod 2026-12-05.
+  const standing: Record<string, number> = {
+    ids_on_two_people: 0,
+    people_two_ids_one_type: 1,
+    state_legislators_no_openstates: 138,
+    congress_no_bioguide: 0,
+    'name_rows:bioguide': 60,
+    'name_rows:legiscan': 247,
+    'name_rows:legistar': 5,
+    'name_rows:onboard': 9,
+    bioguide_column_differs: 0,
+  };
+  const examples = { people_two_ids_one_type: ['Mike Thompson (legiscan 21512, 24862)'] };
+  const run = (finishedAt: Date, counts: Record<string, number> | null, ex: Record<string, string[]> = examples) =>
+    ({ finishedAt, counts, examples: ex });
+  const last = run(dec6, standing);
+
+  it('is silent when every count is standing still (the known backlogs never alert)', () => {
+    expect(evaluate({ ...base, memberIdHealthRuns: [run(dec13, { ...standing }), last] })).toEqual([]);
+  });
+
+  it('is silent when counts fall', () => {
+    const fell = { ...standing, 'name_rows:legiscan': 4, state_legislators_no_openstates: 90 };
+    expect(evaluate({ ...base, memberIdHealthRuns: [run(dec13, fell), last] })).toEqual([]);
+  });
+
+  // One fixture per count: a rise of one in that count alone gives exactly one problem, naming it.
+  it.each([
+    ['ids_on_two_people', /outside ids held by two people .* rose from 0 to 1/],
+    ['people_two_ids_one_type', /people holding two ids of one type rose from 1 to 2/],
+    ['state_legislators_no_openstates', /sitting state legislators with no trusted Open States id rose from 138 to 139/],
+    ['congress_no_bioguide', /sitting members of Congress with no bioguide id rose from 0 to 1/],
+    ['name_rows:legiscan', /'legiscan' id rows made by name rose from 247 to 248/],
+    ['name_rows:bioguide', /'bioguide' id rows made by name rose from 60 to 61/],
+    ['bioguide_column_differs', /bioguide_id column differs from the id map rose from 0 to 1/],
+  ])('flags a rise in %s', (key, what) => {
+    const problems = evaluate({ ...base, memberIdHealthRuns: [run(dec13, { ...standing, [key]: standing[key] + 1 }), last] });
+    expect(problems).toHaveLength(1);
+    expect(problems[0].job).toBe('ev-jobs-legiscan (member-ids)');
+    expect(problems[0].what).toMatch(what);
+    expect(problems[0].what).toContain('between the runs of 2026-12-06T14:05:00.000Z and 2026-12-13T14:05:00.000Z');
+    expect(problems[0].since).toEqual(dec13);
+  });
+
+  it('names only the examples the earlier run did not list', () => {
+    const ex = { people_two_ids_one_type: ['Jane Roe (legiscan 1, 2)', 'Mike Thompson (legiscan 21512, 24862)'] };
+    const [p] = evaluate({ ...base, memberIdHealthRuns: [run(dec13, { ...standing, people_two_ids_one_type: 2 }, ex), last] });
+    expect(p.what).toMatch(/\(new: Jane Roe \(legiscan 1, 2\)\)$/);
+    expect(p.what).not.toContain('Mike Thompson');
+  });
+
+  it('treats a new name_rows type as a rise from 0', () => {
+    const [p, ...rest] = evaluate({ ...base, memberIdHealthRuns: [run(dec13, { ...standing, 'name_rows:openstates': 3 }), last] });
+    expect(rest).toEqual([]);
+    expect(p.what).toMatch(/'openstates' id rows made by name rose from 0 to 3/);
+  });
+
+  it('waits a week for the baseline of a count the earlier run did not have', () => {
+    const { bioguide_column_differs: _dropped, ...before } = standing;
+    expect(evaluate({ ...base, memberIdHealthRuns: [run(dec13, { ...standing, bioguide_column_differs: 5 }), run(dec6, before)] })).toEqual([]);
+  });
+
+  it('is silent with one run, no runs, or a run that logged no health', () => {
+    expect(evaluate({ ...base, memberIdHealthRuns: [run(dec13, { ...standing, ids_on_two_people: 4 })] })).toEqual([]);
+    expect(evaluate({ ...base, memberIdHealthRuns: [] })).toEqual([]);
+    expect(evaluate({ ...base, memberIdHealthRuns: [run(dec13, null), last] })).toEqual([]);
+    expect(evaluate({ ...base, memberIdHealthRuns: [run(dec13, { ...standing, ids_on_two_people: 4 }), run(dec6, null)] })).toEqual([]);
+  });
+
+  it('reports each risen count on its own line', () => {
+    const problems = evaluate({ ...base, memberIdHealthRuns: [run(dec13, { ...standing, ids_on_two_people: 1, congress_no_bioguide: 2 }), last] });
+    expect(problems.map((p) => p.what.split(' rose ')[0])).toEqual([
+      'sitting members of Congress with no bioguide id',
+      'outside ids held by two people (the unique index uq_leg_id_map_type_value should refuse this)',
+    ]);
+  });
+});

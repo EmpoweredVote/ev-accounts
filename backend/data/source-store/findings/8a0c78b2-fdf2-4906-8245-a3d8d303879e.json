@@ -176,5 +176,33 @@
       }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "no-ID fallback (affidavit, provisional ballot, free ID)",
+        "mail-ballot ID",
+        "proof of citizenship to register or vote",
+        "election integrity and voter-roll checks",
+        "non-citizen voting"
+      ],
+      "places": [
+        "On the Record (0 appearances, also searched by name)",
+        "official House member page https://www.house.mn.gov/members/profile/15655 (read; confirms sitting member for District 47A since the February 2026 special election; nothing on the subject)",
+        "official House news list https://www.house.mn.gov/members/profile/news/15655 (read; nothing on the subject)",
+        "campaign site: none found in search; nothing on the subject in search results",
+        "blocked: https://ballotpedia.org/Shelley_Buck (empty page returned)",
+        "https://en.wikipedia.org/wiki/Shelley_Buck (lead only; confirms identity; nothing on the subject)",
+        "web search: name plus voter ID, photo ID, proof of citizenship, mail ballot, election integrity (nothing on the subject)",
+        "web search: campaign issues (priorities named were affordability, environment, gun safety; nothing on the subject)",
+        "sponsor list: covered by bulk bill data",
+        "not reviewed: 2026 general-election ballot listing (not fetched; she is the sitting member)"
+      ],
+      "found": 0,
+      "at": "2026-12-03T23:51:32.841Z",
+      "by": "source-collector"
+    }
+  ]
 }

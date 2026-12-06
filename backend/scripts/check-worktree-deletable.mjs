@@ -28,7 +28,7 @@ import { existsSync, writeFileSync, rmSync, readFileSync } from "node:fs";
 import path from "node:path";
 
 import {
-  parsePorcelain, verdictFor, isOurEnv, mainWorktreeRoot, canCompareEnv,
+  parsePorcelain, verdictFor, isOurEnv, mainWorktreeRoot, canCompareEnv, isDefaultBranch,
 } from "./lib/worktree-safety.mjs";
 
 const target = process.argv[2];
@@ -271,7 +271,14 @@ console.log(`  tracked, uncommitted edits: ${modified.length} file(s)`);
 if (v.safe) {
   console.log("\nSAFE TO DELETE. Nothing here exists only here.");
   console.log(`  git worktree remove --force ${wt}   # --force is for node_modules/.env, checked above`);
-  if (branch) {
+  if (branch && isDefaultBranch(branch, MAIN)) {
+    // 🔴🔴 NEVER OFFER TO DELETE THE DEFAULT BRANCH. This block used to print
+    //    `git branch -d master` and `git push origin --delete master` for a worktree that
+    //    happened to hold it (2026-12-03, /c/ev-accounts-claudemd). The four checks above were
+    //    right and say nothing about what the branch IS, so the refusal belongs here.
+    console.log(`  (the branch stays: ${branch} is this repository's default — remove the worktree only)`);
+    console.log("  git remote prune origin   # drops any stale origin/ refs left by merges");
+  } else if (branch) {
     // `git branch -d` refuses a squash-merged branch — its tip is not an ancestor, which is the
     // very thing this check now looks past. Advising -d there sends people into an error they
     // resolve with -D anyway, having lost the reason it was safe. Say -D, and say why.
@@ -280,7 +287,15 @@ if (v.safe) {
       ? "   # -D because the tip is not an ancestor; the content check above is why that is safe"
       : "";
     console.log(`  git branch ${flag} ${branch}${note}`);
-    console.log(`  git push origin --delete ${branch}   # optional — this repo keeps merged branches`);
+    // 🔴 THE REMOTE BRANCH IS USUALLY ALREADY GONE, AND THIS LINE USED TO SAY THE OPPOSITE.
+    // It read "optional — this repo keeps merged branches". The repo has "Automatically delete
+    // head branches" ON (deleteBranchOnMerge), so GitHub removes the head branch the moment the
+    // PR merges. Measured 2026-12-03: the head branches of the ten most recently merged PRs were
+    // ALL absent from origin, while seven stale origin/* refs were still sitting in this clone.
+    // So what is actually owed after a merge is pruning the dead pointer, not deleting a branch,
+    // and the delete is the exception — a branch merged outside a PR, or one never pushed at all.
+    console.log(`  git remote prune origin   # the branch is auto-deleted on merge; this drops the stale origin/ ref`);
+    console.log(`  git push origin --delete ${branch}   # only if it is STILL there: git ls-remote --heads origin ${branch}`);
   }
   process.exit(0);
 }

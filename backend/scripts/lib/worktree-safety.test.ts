@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import {
-  verdictFor, IGNORABLE, parsePorcelain, isOurEnv, mainWorktreeRoot, canCompareEnv,
+  verdictFor, IGNORABLE, parsePorcelain, isOurEnv, mainWorktreeRoot, canCompareEnv, isDefaultBranch,
 } from './worktree-safety.mjs';
 
 // §9 rule 4: "Verify before deleting a worktree or branch: untracked-and-ignored count is zero,
@@ -119,6 +119,42 @@ describe('verdictFor', () => {
     expect(v.blockers).toHaveLength(5);
   });
 
+  // 🔴 A CACHE IS NOT UNIQUE CONTENT, AND REFUSING ONE COSTS A BYTE-COMPARISON EVERY TIME.
+  //    Measured 2026-12-03 on `/c/ev-accounts-fishers`, a merged, content-identical worktree: the
+  //    check refused it over `backend/.cache/face_detection_yunet_2023mar.onnx` and
+  //    `backend/scripts/lib/__pycache__/headshot_image.cpython-314.pyc`, so clearing it by hand
+  //    meant sha256-ing a model against the main checkout. Both rebuild themselves:
+  //    `model_path()` in `scripts/lib/headshot_image.py` DOWNLOADS the model on demand and
+  //    verifies it against a sha256 pinned in that same file, so a regenerated copy is
+  //    byte-identical BY CONSTRUCTION — a stronger guarantee than node_modules has, where the
+  //    lockfile pins a version and not the bytes — and Python recompiles a .pyc from tracked
+  //    source. Refusing them taught people to reach for --force, which is the opposite of what
+  //    this check is for.
+  it('ignores a downloaded model cache, which the code refetches and sha256-verifies', () => {
+    const v = verdictFor({ ...ok, untracked: ['backend/.cache/face_detection_yunet_2023mar.onnx'] });
+    expect(v.safe).toBe(true);
+    expect(v.ignored).toEqual(['backend/.cache/face_detection_yunet_2023mar.onnx']);
+  });
+
+  it('ignores __pycache__ and the .pyc files Python rebuilds from tracked source', () => {
+    const v = verdictFor({ ...ok, untracked: [
+      'backend/scripts/lib/__pycache__/headshot_image.cpython-314.pyc',
+      'backend/scripts/lib/headshot_image.pyc',
+    ] });
+    expect(v.safe).toBe(true);
+    expect(v.ignored).toHaveLength(2);
+  });
+
+  // ⚠ THE CARVE-OUT IS THE DOT, AND THE SEPARATOR. `.cache` is the conventional name for
+  //    content a tool rebuilds; a directory merely called `cache` may be anything, and a file
+  //    whose name STARTS with `.cache` is a different file. This is the `.envrc` lesson one
+  //    rule down: a prefix match would quietly widen the carve-out past what was argued for.
+  it('does NOT ignore a plain cache directory, or a name that merely starts with .cache', () => {
+    const v = verdictFor({ ...ok, untracked: ['backend/data/cache/pages.json', 'backend/.cacherc'] });
+    expect(v.safe).toBe(false);
+    const b = v.blockers.find((x) => x.kind === 'unique-files');
+    expect(b!.files).toEqual(['backend/data/cache/pages.json', 'backend/.cacherc']);
+  });
   it('exposes what counts as ignorable so the caller can print it', () => {
     expect(IGNORABLE.some((r) => r.test('node_modules/foo/bar'))).toBe(true);
     expect(IGNORABLE.some((r) => r.test('backend/.env'))).toBe(true);
@@ -140,6 +176,49 @@ describe('verdictFor', () => {
 //    It blocked as "unique-files: these exist nowhere else", which misdescribes the risk: the
 //    file IS in git, it is the EDIT that exists nowhere else. Different fact, different fix.
 
+// 🔴🔴 THE ADVICE BLOCK PRINTS `git push origin --delete <branch>`, AND ON A WORKTREE THAT
+//    HOLDS THE DEFAULT BRANCH THAT COMMAND DELETES THE DEFAULT BRANCH ON THE REMOTE. Measured
+//    2026-12-03 on `/c/ev-accounts-claudemd`, which held `master`: the check cleared it and then
+//    advised `git branch -d master` and `git push origin --delete master`. The verdict was
+//    correct — nothing in that worktree existed only there — and the advice that followed it was
+//    not survivable. The branch delete is recoverable from the reflog; the remote one is not,
+//    and it takes the repository's default branch with it.
+//
+// ▶ A VERDICT ABOUT A WORKTREE IS NOT A VERDICT ABOUT ITS BRANCH. The four checks ask whether
+//    this DIRECTORY holds anything unique. Nothing in them asks what the branch IS, so the
+//    advice has to.
+describe('isDefaultBranch', () => {
+  it('recognises the branch the remote calls default', () => {
+    expect(isDefaultBranch('master', 'origin/master')).toBe(true);
+    expect(isDefaultBranch('main', 'origin/main')).toBe(true);
+  });
+
+  it('leaves an ordinary branch alone, so its delete advice still prints', () => {
+    expect(isDefaultBranch('feat/place-names', 'origin/master')).toBe(false);
+    expect(isDefaultBranch('master-notes', 'origin/master')).toBe(false);
+    expect(isDefaultBranch('not/master', 'origin/master')).toBe(false);
+  });
+
+  // ⚠ A DEFAULT BRANCH MAY CONTAIN A SLASH, so the remote prefix is stripped exactly — never by
+  //    taking the last path segment, which would read `release/2.0` as `2.0` and protect the
+  //    wrong name while leaving the real default exposed.
+  it('handles a default branch whose name contains a slash', () => {
+    expect(isDefaultBranch('release/2.0', 'origin/release/2.0')).toBe(true);
+    expect(isDefaultBranch('2.0', 'origin/release/2.0')).toBe(false);
+  });
+
+  // 🔴 ABSENT IS NOT PERMISSION, the same rule the verdict uses. If the default cannot be
+  //    named, nothing can be shown to differ from it, so the branch is treated as protected.
+  it('protects rather than permits when the default cannot be resolved', () => {
+    expect(isDefaultBranch('master', '')).toBe(true);
+    expect(isDefaultBranch('master', null)).toBe(true);
+    expect(isDefaultBranch('master', undefined)).toBe(true);
+  });
+
+  it('is not fooled by a branch literally named like the remote ref', () => {
+    expect(isDefaultBranch('origin/master', 'origin/master')).toBe(false);
+  });
+});
 describe('parsePorcelain', () => {
   it('keeps the first path intact when the first line is a tracked modification', () => {
     const out = ' M backend/data/harvest.json\n?? backend/data/_scratch.png\n';

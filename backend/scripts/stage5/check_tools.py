@@ -2,7 +2,7 @@
 a tool is run as a subprocess, the way a batch runs it.
 python3 -I scripts/stage5/check_tools.py [--tools <dir>]   (default: this folder; point it at a tampered copy to watch
 a check fail). Exit 1 when any check fails. Needs no database, network or node_modules."""
-import csv, glob, hashlib, json, os, re, shutil, subprocess, sys, tempfile, traceback
+import csv, glob, hashlib, json, os, re, shlex, shutil, subprocess, sys, tempfile, traceback
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 TOOLS = sys.argv[sys.argv.index('--tools') + 1] if '--tools' in sys.argv else HERE
@@ -44,6 +44,12 @@ def batch(tmp, people, research, evidence=None, ncols=2):
 
 CHECKS = []
 def check(f): CHECKS.append(f); return f
+LEG_BRANCH = {'STAGE5_TEST_BRANCH': 'stage5-tp-zz'}   # leg.py's branch check reads this instead of git (a test runs in any checkout)
+
+
+def fake_gh(bin_):
+    """A `gh` that lists no open pull requests, so a leg test never asks GitHub."""
+    open(f'{bin_}/gh', 'w').write('#!/bin/sh\necho "[]"\n'); os.chmod(f'{bin_}/gh', 0o755)
 
 
 @check
@@ -216,6 +222,73 @@ def oregon_sponsorship_is_cited_on_the_introduced_text_and_initials_decide(t):
 
 
 @check
+def maine_record_vote_is_cited_on_the_record(t):
+    """Maine before the 128th (me-02-held, 2026-12-01): no dataset holds a 2015 roll call, so legiscan-rollcalls.ts reads
+    the day's Legislative Record (me-record-votes.ts) and marks the hit `record: true` with the Record's address as
+    state_link. plan gives each vote page its date (the lookup picks the day's file by it); pairs cites the Record, never
+    a legiscan.com page, and a record hit with no address goes to unmapped.json."""
+    B = batch(f'{t}/b', [('Ann Able', 'a')], [{'full_name': 'Ann Able', 'topic_key': 'tp', 'evidence_type': 'record', 'urls': ['https://off.gov/ld652', 'https://off.gov/ld9']}], ncols=2)
+    os.makedirs(f'{t}/f')
+    v = lambda u, ins, d, tal: {'kind': 'record', 'url': u, 'act': 'yea', 'instrument_id': ins, 'chamber': 'H', 'date': d, 'note': f'tally {tal}', 'motion': 'Concur'}
+    json.dump({'findings': [v('https://off.gov/ld652', 'XX-HB-652-2015', '2015-06-04', '87-60'), v('https://off.gov/ld9', 'XX-HB-9-2015', '2015-06-05', '80-60')]}, open(f'{t}/f/a.json', 'w'))
+    run('state_legiscan.py', 'plan', B, f'{t}/f', '--state', 'XX', '--host', 'off.gov')
+    pages = json.load(open(f'{B}/legiscan/vote-pages.json'))
+    assert sorted(p.get('date') for p in pages) == ['2015-06-04', '2015-06-05'], pages
+    rec = 'https://lldc.mainelegislature.org/Open/LegRec/127/House/LegRec_2015-06-04_HD_pH0622-0638.pdf#RC152-LD652'
+    h = lambda rc, d, link: {'roll_call_id': rc, 'date': d, 'desc': 'Concur with the Senate: Passed to be Engrossed as Amended', 'bill_url': '', 'record': True, 'special': 0, 'state_link': link}
+    json.dump([{'url': 'XX-HB-652-2015|H|2015-06-04|87-60', 'hits': [h(152, '2015-06-04', rec)]},
+               {'url': 'XX-HB-9-2015|H|2015-06-05|80-60', 'hits': [h(7, '2015-06-05', '')]}], open(f'{B}/legiscan/rollcall-hits.json', 'w'))
+    run('state_legiscan.py', 'pairs', B, f'{t}/f', '--state', 'XX', '--host', 'off.gov', '--topic', 'tp')
+    got = [r['source_url'] for r in read_csv(f'{B}/legiscan/pairs.csv')]
+    assert got == [rec], got
+    un = json.load(open(f'{B}/legiscan/unmapped.json'))
+    assert [u[2] for u in un] == ['XX-HB-9-2015'] and 'Legislative Record' in un[0][3], un
+
+
+@check
+def maine_sponsorship_is_cited_on_the_bill_as_printed(t):
+    """Maine (runner, 2026-12-01, me-01): the bill page (display_ps.asp) names no sponsor, so a sponsorship on a
+    converted bill is cited on the bill as printed (getPDF.asp item=1), never a later item the dump also types
+    "Introduced". The line runs from "Legislative Document No." through the sponsor list; a person whose family name
+    the list does not print as a whole word gets no line (Ann Fecteau: "FECTEAUX" is not "FECTEAU")."""
+    people = [('Tavis Hasenfus', 'a'), ('David Boyer', 'b'), ('Craig V. Hickman', 'c'), ('Ann Fecteau', 'd')]
+    page = 'https://legislature.maine.gov/legis/bills/display_ps.asp?LD=1103&snum=131'
+    tx = 'https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=HP0698&item=1&snum=131'
+    t2 = tx.replace('item=1', 'item=2')
+    B = batch(f'{t}/b', people, [{'full_name': n, 'topic_key': 'tp', 'evidence_type': 'record', 'urls': [page]} for n, _ in people])
+    os.makedirs(f'{t}/f')
+    for n, p in people:
+        json.dump({'findings': [{'kind': 'record', 'url': page, 'act': 'sponsor', 'instrument_id': 'ME-LD-1103-2023'}]}, open(f'{t}/f/{p}.json', 'w'))
+    d = f'{t}/ds/ME-1/ME/131st/bill'; os.makedirs(d); open(f'{t}/ds/ME-1/.openstates.json', 'w').write('{}')
+    json.dump({'bill': {'bill_number': 'LD1103', 'state_link': page, 'session': {'year_start': 2023, 'year_end': 2024, 'special': 0},
+                        'texts': [{'type': 'Introduced', 'state_link': t2}, {'type': 'Introduced', 'state_link': tx}]}}, open(f'{d}/LD1103.json', 'w'))
+    os.makedirs(f'{B}/pages')
+    open(f'{B}/pages/{hashlib.sha1(t2.encode()).hexdigest()}.txt', 'w').write('COMMITTEE AMENDMENT to H.P. 698, L.D. 1103 HASENFUS FECTEAU')
+    open(f'{B}/pages/{hashlib.sha1(tx.encode()).hexdigest()}.txt', 'w').write(
+        '131st MAINE LEGISLATURE FIRST REGULAR SESSION-2023 Legislative Document No. 1103 H.P. 698 House of Representatives, '
+        'March 9, 2023 An Act to Allow Persons Who Lawfully Use or Possess Cannabis to Own or Possess Firearms or Ammunition '
+        'Reference to the Committee on Criminal Justice and Public Safety suggested and ordered printed. ROBERT B. HUNT Clerk '
+        'Presented by Representative BOYER of Poland. Cosponsored by Representatives: EATON of Deer Isle, FECTEAUX of Biddeford, '
+        'HASENFUS of Readfield, Senator: HICKMAN of Kennebec. Printed on recycled paper 1 Be it enacted by the People')
+    env = {'LEGISCAN_DATASETS': f'{t}/ds'}
+    run('state_legiscan.py', 'plan', B, f'{t}/f', '--state', 'ME', '--host', 'legislature.maine.gov', env=env)
+    json.dump([], open(f'{B}/legiscan/rollcall-hits.json', 'w'))
+    run('state_legiscan.py', 'pairs', B, f'{t}/f', '--state', 'ME', '--host', 'legislature.maine.gov', '--topic', 'tp', env=env)
+    lines = read_csv(f'{B}/legiscan/sponsor-text-lines.csv')
+    got = sorted((r['full_name'], r['source_url']) for r in lines)
+    assert sorted(set(got)) == [('Craig V. Hickman', tx), ('David Boyer', tx), ('Tavis Hasenfus', tx)], got
+    sn = [r['snippet'] for r in lines if r['full_name'] == 'Tavis Hasenfus']
+    assert len(sn) == 2, sn  # the heading line (for the gate) and one that starts near the name (for the verifier)
+    assert sn[0].startswith('Legislative Document No. 1103 H.P. 698') and sn[0].endswith('Senator: HICKMAN of Kennebec.'), sn
+    assert sn[1].startswith('Isle, FECTEAUX of Biddeford, HASENFUS of Readfield'), sn  # 4 words before the name
+    page = open(f'{B}/pages/{hashlib.sha1(tx.encode()).hexdigest()}.txt').read()
+    assert all(x in page for r in lines for x in [r['snippet']]), 'every line is the text own words'
+    no = json.load(open(f'{B}/legiscan/sponsor-text-no-line.json'))
+    assert [x[0] for x in no] == ['Ann Fecteau'], no
+    assert json.load(open(f'{B}/legiscan/sponsor-own-page.json')) == [], 'no Maine sponsorship is left on display_ps.asp'
+
+
+@check
 def legiscan_is_read_from_the_datasets_on_disk_by_default(t):
     """The recipe and the write script set LEGISCAN_DATASETS themselves when the state has datasets on disk; the live
     API only on LEGISCAN_LIVE=1 / "legiscan_live". Step 7 says which was read and the newest roll call on disk, stops
@@ -323,6 +396,17 @@ def respell_ids_bill_numbers(t):
     got = {t['removed']: t['now'] for t in json.load(open(f'{B}/overrides.json'))['trims']}
     assert got == {'XX-HB-12-2025': 'HB 12 (2025)', 'XX-HB-5-SP1-2020': 'HB 5 (2020 Special Session I)', 'XX-SB-3-AMDT-H1-2024': 'SB 3 (2024)'}, got
 
+
+
+@check
+def respell_ids_federal_as_congress_prints(t):
+    # 2026-12-02: "HR 1674" and "HJRES 44" are read by neither the stance gate nor the ingest check (federal-06-finish).
+    B = batch(t, [('Ann A', 'a')], [{'full_name': 'Ann A', 'topic_key': 't', 'evidence_type': 'record',
+                                     'reasoning': 'Voted for US-HR-1674-2025, US-S-65-2025, US-HJRES-44-2023 and US-SJRES-20-2023.'}])
+    run('respell_ids.py', B, '--state', 'US')
+    got = {t['removed']: t['now'] for t in json.load(open(f'{B}/overrides.json'))['trims']}
+    assert got == {'US-HR-1674-2025': 'H.R. 1674 (2025)', 'US-S-65-2025': 'S. 65 (2025)', 'US-HJRES-44-2023': 'H.J.Res. 44 (2023)',
+                   'US-SJRES-20-2023': 'S.J.Res. 20 (2023)'}, got
 
 @check
 def setup_batch_sets_aside_the_rest_of_the_unit(t):
@@ -484,6 +568,81 @@ def desk_start_picks_the_state_and_the_step_and_close_gathers_the_report(t):
 
 
 @check
+def desk_runs_in_a_terminal_with_the_size_guard(t):
+    """Ruling 2026-12-03: the desk runs only in a terminal, started from the lines `desk.py slim` prints, with the size
+    guard (warn at 150,000, end the turn at 200,000) wired by --settings on that line alone. --safe-mode switches every
+    hook off, so a line that keeps it has no guard. `desk.py start` in the desktop app stops and points at `slim`."""
+    os.makedirs(t); json.dump({'topic_key': 'tp', 'stage5': f'{t}/s5', 'label': 'l', 'research': f'{t}/r/'}, open(f'{t}/p.json', 'w'))
+    for f in ('q.md', 'n.md'): open(f'{t}/{f}', 'w').write('x')
+    out = run('desk.py', 'slim', '--profile', f'{t}/p.json', '--queue', f'{t}/q.md', '--next', f'{t}/n.md', '--name', 'desk-x').stdout
+    line = next(l for l in out.splitlines() if ' claude ' in l); a = shlex.split(line.split('&& ', 1)[1])
+    assert '--safe-mode' not in a and a[a.index('--setting-sources') + 1] == '', a
+    hooks = json.loads(a[a.index('--settings') + 1])['hooks']['PostToolUse'][0]['hooks'][0]['command']
+    assert hooks.endswith('/desk-x/backend/scripts/research-cost/context_cap_hook.py'), hooks
+    assert os.path.exists(os.path.join(HERE, '..', 'research-cost', 'context_cap_hook.py')), 'the hook the line names is in this checkout'
+    p = run('desk.py', 'start', '--profile', f'{t}/p.json', ok=False, env={'CLAUDE_CODE_ENTRYPOINT': 'claude-desktop'})
+    assert p.returncode == 2 and 'runs in a terminal' in p.stdout and 'desk.py slim' in p.stdout, p.stdout + p.stderr
+
+
+@check
+def desk_start_finds_a_reader_proved_under_another_topic(t):
+    """Voting-rights Maine, 2026-12-03: a reader is per state, not per topic. Maine's was proved under gun-policy, so
+    `desk.py start` sent voting-rights to a reader session for want of a voting-rights READER-PROVED.md. The proof
+    of any topic counts; the topic's own is read first."""
+    os.makedirs(t); sys.path.insert(0, TOOLS)
+    import importlib; dk = importlib.import_module('desk'); importlib.reload(dk)
+    sys.path.remove(TOOLS)
+    A, B = f'{t}/s3-prep-a/stage5', f'{t}/s3-prep-b/stage5'
+    for d in (f'{A}/me', f'{B}/me', f'{B}/xx'): os.makedirs(d)
+    assert dk.reader_proof(B, 'me') == '', 'no proof anywhere is no proof'
+    open(f'{A}/me/READER-PROVED.md', 'w').write('proved\n')
+    assert dk.reader_proof(B, 'me') == f'{A}/me/READER-PROVED.md', 'another topic\'s proof counts'
+    assert dk.reader_proof(B, 'mn') == '', 'another state\'s proof never counts'
+    open(f'{B}/me/READER-PROVED.md', 'w').write('proved\n')
+    assert dk.reader_proof(B, 'me') == f'{B}/me/READER-PROVED.md', 'the topic\'s own proof first'
+    src = open(os.path.join(TOOLS, 'desk.py')).read(); body = src[src.index('def start():'):src.index('def own_transcript')]
+    assert "'proved': bool(proof)" in body and 'reader_proof(S, xx)' in body, 'start() decides with reader_proof'
+
+
+@check
+def stage5_init_links_the_queue_where_next_md_reads_it(t):
+    """Voting-rights, 2026-12-03: stage5_init.py wrote the queue to the topic's stage5/STATE-QUEUE.md, while NEXT.md
+    reads process-efficiency-2026-11/STATE-QUEUE-<topic>.md and stops when it is missing. The set-up links the one to
+    the other, so there is one queue at both paths. It never replaces a file already there."""
+    os.makedirs(t); sys.path.insert(0, TOOLS)
+    import importlib; si = importlib.import_module('stage5_init'); importlib.reload(si)
+    sys.path.remove(TOOLS)
+    S, H = f'{t}/s3-prep-tp/stage5', f'{t}/process-efficiency-2026-11'; os.makedirs(S); os.makedirs(H)
+    link = f'{H}/STATE-QUEUE-tp.md'
+    assert 'no STATE-QUEUE.md' in si.link_queue(S, 'tp', H, dry=False) and not os.path.lexists(link), 'no queue, no link'
+    open(f'{S}/STATE-QUEUE.md', 'w').write('| q |\n')
+    assert 'would link' in si.link_queue(S, 'tp', H, dry=True) and not os.path.lexists(link), '--print writes nothing'
+    assert 'linked' in si.link_queue(S, 'tp', H, dry=False)
+    assert os.path.islink(link) and os.readlink(link) == f'{S}/STATE-QUEUE.md' and open(link).read() == '| q |\n'
+    assert si.link_queue(S, 'tp', H, dry=False) == '', 'a second run says nothing'
+    os.remove(link); open(link, 'w').write('hand-made\n')
+    assert si.link_queue(S, 'tp', H, dry=False) == '' and open(link).read() == 'hand-made\n', 'never over a file already there'
+
+
+@check
+def desk_start_refuses_a_topic_whose_lists_are_not_on_master(t):
+    """Voting-rights Minnesota, 2026-12-03: the bill-scan keyword list sat on an unmerged branch, so leg A stopped to
+    patch scan_bills.py. `desk.py start` checks origin/master for each of the topic's lists before it takes a lease."""
+    os.makedirs(t); sys.path.insert(0, TOOLS)
+    import importlib; dk = importlib.import_module('desk'); importlib.reload(dk)
+    sys.path.remove(TOOLS)
+    scan = open(os.path.join(HERE, 'scan_bills.py')).read()
+    assert dk.missing_lists('gun-policy', lambda p: (0, scan)) == [], 'a topic with its list'
+    gap = dk.missing_lists('no-such-topic', lambda p: (0, scan)); assert len(gap) == 1 and 'TOPICS["no-such-topic"]' in gap[0], gap
+    assert dk.missing_lists('gun-policy', lambda p: (128, '')), 'a file git cannot show is a gap, never a pass'
+    assert dk.missing_lists('gun-policy', lambda p: (0, scan.replace('TOPICS["gun-policy"]', 'TOPICS["gun-polic"]'))), 'one letter off is a gap'
+    for path, key, _ in dk.LISTS: assert os.path.exists(os.path.join(HERE, '..', '..', '..', path)), f'{path} is not in this checkout'
+    # where the check sits: after the step is decided, before the lease
+    src = open(os.path.join(TOOLS, 'desk.py')).read(); body = src[src.index('def start():'):src.index('def own_transcript')]
+    assert body.index('missing_lists(') < body.index('-- claim state:'), 'the check runs before the lease is taken'
+
+
+@check
 def desk_write_runs_the_write_stop_as_one_command_and_only_on_a_yes(t):
     """Four states, 2026-11-21: the desk spent 18 to 24 steps on the write stop, finding the commands, the editor id and
     the file names again each time. `desk.py write` is the stop as one step. It writes the database, so: no yes, no
@@ -550,8 +709,8 @@ def leg_takes_the_runners_words_and_prints_what_it_stopped_on(t):
     answer file, resume). The leg runner prints the question it stopped on, and --say files the runner's words and
     resumes in one command. The words are filed exactly as given."""
     os.makedirs(t); P, S = topic_folder(t, control_groups=['1:7']); C, bin_ = f'{t}/stub', f'{t}/bin'; os.makedirs(C); os.makedirs(bin_)
-    open(f'{bin_}/claude', 'w').write(FAKE_CLAUDE); os.chmod(f'{bin_}/claude', 0o755)
-    env = dict(os.environ, STUB_DIR=C, PATH=bin_ + os.pathsep + os.environ['PATH']); env.pop('STAGE5_NO_DB_WRITE', None)
+    open(f'{bin_}/claude', 'w').write(FAKE_CLAUDE); os.chmod(f'{bin_}/claude', 0o755); fake_gh(bin_)
+    env = dict(os.environ, STUB_DIR=C, PATH=bin_ + os.pathsep + os.environ['PATH'], **LEG_BRANCH); env.pop('STAGE5_NO_DB_WRITE', None)
     D = f'{S}/zz/desk'; os.makedirs(D)
     def leg(reply, *a):
         open(f'{C}/reply.txt', 'w').write(reply)
@@ -867,6 +1026,8 @@ def bill_table_reads_a_yea_to_kill_the_bill_as_a_vote_against_it(t):
                    ('ACC MIN OUGHT NOT TO PASS REP', False), ('Enactment', False), ('', False)]:
         assert _against.against_the_bill(m) is way, m
     assert _against.act_words({'act': 'yea', 'against_bill': True}) == 'yea (a vote against the bill)' and _against.act_words({'act': 'nay'}) == 'nay'
+    # a Nay on a motion to kill the bill is a vote FOR it (Maine 2026-12-01: the briefs printed it "against", 117 people)
+    assert _against.act_words({'act': 'nay', 'against_bill': True}) == 'nay (a vote for the bill)', _against.act_words({'act': 'nay', 'against_bill': True})
 
 
 @check
@@ -1321,6 +1482,39 @@ def close_state_measures_whole_sessions_waits_and_refuses_to_replace_hand_work(t
     assert run('close_state.py', *args, '--session', f'{t}/proj/main/none.jsonl', ok=False).returncode != 0
 
 
+
+@check
+def run_state_reads_one_person_one_wave_and_one_tracker_line(t):
+    """Token-cost spec 2026-12-03, 6.3: a fifth of the main sessions' calls were inline Python reading one person's
+    files, a wave's results or the tracker. `run_state.py --person / --wave / --line` print each in at most 40 lines."""
+    os.makedirs(t); P, S = topic_folder(t, control_groups=['1:7'])
+    rs = lambda *a: run('run_state.py', '--profile', P, '--state', 'zz', *a).stdout
+    os.makedirs(f'{S}/codes'); os.makedirs(f'{S}/zz/find'); B = f'{S}/write/zz-01'; os.makedirs(B)
+    json.dump({'politician_id': 'a', 'outcome': 'seated', 'value': '4', 'coded_by': 'stage5-coder', 'coded_at': '2026-12-01', 'finding_ids': ['f1', 'f2'], 'reasoning': 'Yea on HB 1.'}, open(f'{S}/codes/a.json', 'w'))
+    json.dump({'politician_id': 'a', 'searched': {}, 'findings': [{'kind': 'record', 'url': 'https://x.gov/hb1', 'date': '2025'}, {'kind': 'own-words', 'url': 'https://x.gov/n', 'date': '2026'}]}, open(f'{S}/zz/find/a.json', 'w'))
+    open(f'{B}/research.csv', 'w').write('full_name,value,blank_reason,source_url_1,source_url_2\nPerson A,4,,https://x.gov/hb1,\nPerson D,,no-stance,,\n')
+    open(f'{B}/evidence.csv', 'w').write('full_name,source_url,snippet\nPerson A,https://x.gov/hb1,s1\nPerson A,https://x.gov/hb1,s2\n')
+    json.dump([{'full_name': 'Person A', 'action': 'review', 'value': 4, 'verified_sources': ['u'], 'failed_urls': []}], open(f'{B}/publish-report.json', 'w'))
+    open(f'{B}/held.txt', 'w').write('d\n')
+    out = rs('--person', 'a')
+    assert 'PERSON Person A (a)' in out and 'second-pass code: seated 4, by stage5-coder' in out and '2 finding(s): Yea on HB 1.' in out, out
+    assert 'search file: 2 finding(s) (record 1, own-words 1)' in out and 'https://x.gov/hb1' in out and 'record code: none' in out, out
+    assert 'batch zz-01: research value 4, 1 source(s), 2 evidence row(s); verifier review value 4, 1 verified, 0 failed URL(s)' in out, out
+    out = rs('--person', 'person d'); assert 'PERSON Person D (d)' in out and 'batch zz-01: held research value -' in out and '(no-stance)' in out, out
+    assert 'give the id' in rs('--person', 'person') and 'no one' in rs('--person', 'nobody'), 'several matches or none: say so'
+    W = f'{t}/wave'; os.makedirs(W)
+    for i in range(45): json.dump({'is_error': False, 'num_turns': 3, 'result': f'done\nwrote {i}'}, open(f'{W}/ok{i:02}.result.json', 'w'))
+    json.dump({'is_error': True, 'num_turns': 1, 'result': 'hit the fetch cap'}, open(f'{W}/zz-bad.result.json', 'w')); open(f'{W}/zz-bad.err', 'w').write('Error: cap\n')
+    open(f'{W}/zz-nojson.result.json', 'w').write('not json'); open(f'{W}/zz-nojson.err', 'w').write('')
+    out = rs('--wave', W).splitlines()
+    assert out[0].endswith('47 agent(s), 45 ok, 2 failed') and out[1].startswith('  FAIL zz-bad') and 'stderr: Error: cap' in out[1] and out[2].startswith('  FAIL zz-nojson'), out[:3]
+    assert len(out) <= 41 and out[-1].strip().startswith('…'), (len(out), out[-1])
+    assert 'ok00: turns 3: wrote 0' in '\n'.join(out), 'the last line of each reply'
+    open(f'{S}/PROGRESS.md', 'w').write('# x\n\nRead 2026-12-04T00:40Z from the draft season.\n\n| state | status |\n|---|---|\n| YY | done |\n| ZZ | part | 1 of 4 |\n')
+    out = rs('--line'); assert out.splitlines()[0].startswith('REPORT zz') and '| ZZ | part | 1 of 4 |' in out and 'Read 2026-12-04T00:40Z' in out and '| YY' not in out, out
+    os.remove(f'{S}/PROGRESS.md'); assert 'no row for ZZ' in rs('--line')
+    for a in (('--person', 'a'), ('--wave', W), ('--line',)): assert len(rs(*a).splitlines()) <= 41, a
+
 def topic_folder(t, **over):
     """A made-up topic's stage5 folder with a config, rulings, a roster of four and one stored bill. Returns (profile path, stage5)."""
     P = profile(t, topic_name='made-up topic', search={'subjects': ['widget limits;', 'widget permits.'], 'words': ['widget', 'gadget'],
@@ -1429,7 +1623,7 @@ def run_state_chains_the_steps_and_stops_only_where_a_person_is_needed(t):
         for f in os.listdir(C):
             if f.startswith(('exit ', 'say ')): os.remove(f'{C}/{f}')
     p, calls = go()
-    want = ['roster_sync.py', 'bill_table.py check', 'record-script.ts plan', 'coder-inputs.ts', 'stage5_prompts.py coder-jobs', 'wave.py', 'split-codes.ts', 'split-codes.ts', 'record-script.ts adopt',
+    want = ['roster_sync.py', 'bill_table.py brief', 'bill_table.py check', 'record-script.ts plan', 'coder-inputs.ts', 'stage5_prompts.py coder-jobs', 'wave.py', 'split-codes.ts', 'split-codes.ts', 'record-script.ts adopt',
             'search_list.py plan', 'stage5_prompts.py search-briefs', 'wave.py', 'topic:stage5-find', 'search_list.py recode',
             'stage5_prompts.py search-briefs', 'wave.py', 'topic:stage5-find', 'search_list.py recode',
             'coder-inputs.ts', 'stage5_prompts.py coder-jobs', 'wave.py', 'split-codes.ts', 'search_list.py adopt', 'search_effect.py',
@@ -1493,8 +1687,9 @@ def run_state_chains_the_steps_and_stops_only_where_a_person_is_needed(t):
     p, calls = go('--round', 'Bad Name'); assert p.returncode == 2 and not calls
     p, calls = go('--round', 'sb9', '--print'); assert not calls and not os.path.isdir(f'{S}/zz/rounds/sb9'), '--print runs nothing'
     json.dump({**json.load(open(P)), 'control_groups': [], 'record_script': False}, open(f'{t}/noskip.json', 'w'))
-    r = subprocess.run([sys.executable, '-I', f'{tools}/run_state.py', '--profile', f'{t}/noskip.json', '--state', 'zz'], capture_output=True, text=True, env=env)
-    assert r.returncode != 0 and 'no skip rule' in r.stderr, 'a topic with no skip rule is refused, not run with another topic\'s rule'
+    r = subprocess.run([sys.executable, '-I', f'{tools}/run_state.py', '--profile', f'{t}/noskip.json', '--state', 'zz', '--print'], capture_output=True, text=True, env=env)
+    assert r.returncode == 0 and '# step 1: search' in r.stdout and not re.search(r'record-script|search_list|--skip-rungs|--control-group', r.stdout), \
+        'a topic with no skip rule searches everyone and codes once; it is never run with another topic\'s rule'
 
 
 def leg_profile(wt, xx='zz', **over):
@@ -1613,11 +1808,77 @@ print(json.dumps({'session_id': sid, 'result': reply, 'num_turns': turns}))
 
 
 @check
+def leg_job_runs_federal_rounds_and_finishes_as_slim_legs(t):
+    """Ruling 2026-12-03: every Stage 5 run is slim. Federal, re-code rounds and finishes had no leg, so they ran in
+    desktop sessions at about three times the cost a step. `leg.py job --card …` runs any card through the same chain."""
+    os.makedirs(t); P, S = topic_folder(t, control_groups=['1:7']); C, bin_ = f'{t}/stub', f'{t}/bin'; os.makedirs(C); os.makedirs(bin_)
+    open(f'{bin_}/claude', 'w').write(FAKE_CLAUDE); os.chmod(f'{bin_}/claude', 0o755); fake_gh(bin_)
+    env = dict(os.environ, STUB_DIR=C, PATH=bin_ + os.pathsep + os.environ['PATH'], **LEG_BRANCH); env.pop('STAGE5_NO_DB_WRITE', None)
+    def job(reply, *a):
+        open(f'{C}/reply.txt', 'w').write(reply)
+        for f in ('call.json', 'calls.jsonl', 'n.txt'):
+            if os.path.exists(f'{C}/{f}'): os.remove(f'{C}/{f}')
+        p = subprocess.run([sys.executable, '-I', os.path.join(TOOLS, 'leg.py'), 'job', '--profile', P, *a], capture_output=True, text=True, env=env)
+        return p, (json.load(open(f'{C}/call.json')) if os.path.exists(f'{C}/call.json') else None)
+    p, c = job('Set-up done.\n\nDONE federal', '--card', 'federal', '--unit', 'federal')
+    assert p.returncode == 0 and p.stdout.strip() == 'DONE federal', (p.returncode, p.stdout, p.stderr[-400:])
+    a = c['argv']; card = open(f'{S}/us/CARD-federal.md').read()
+    assert c['no_write'] == '1' and '--safe-mode' in a and a[a.index('--model') + 1] == 'opus', 'a job is a slim leg: no writes, Opus, safe mode'
+    assert '# Job card — federal' in a[1] and 'You are running this card as a slim session' in a[1] and f'{S}/us/desk/QUESTION-federal-<n>.md' in a[1] and '{{' not in a[1]
+    assert f'--profile {P} --unit federal' in card and '{{' not in card, card
+    st = json.load(open(f'{S}/us/desk/leg-federal.json')); assert st['last'] == 'DONE federal' and st['leg'] == 'federal', st
+    p, c = job('DONE federal', '--card', 'federal', '--unit', 'federal'); assert p.returncode != 0 and c is None and 'already DONE' in p.stderr, 'a finished job is not run twice'
+    p, c = job('DONE x', '--card', 'federal', '--state', 'zz'); assert p.returncode != 0 and c is None, 'federal goes with --unit federal'
+    p, c = job('DONE x', '--card', 'round', '--state', 'zz'); assert p.returncode != 0 and c is None and '--name' in p.stderr, 'a round needs a name'
+    open(f'{t}/ids.txt', 'w').write('p1\n'); open(f'{t}/why.txt', 'w').write('a ruling\n')
+    p, c = job(f'STOP question {S}/zz/desk/QUESTION-round-sb1-1.md', '--card', 'round', '--state', 'zz', '--name', 'sb1', '--ids', f'{t}/ids.txt', '--why', f'{t}/why.txt')
+    assert p.returncode == 10, (p.stdout, p.stderr[-300:])
+    card = open(f'{S}/zz/CARD-round-sb1.md').read(); assert f'--state zz --round sb1 --ids {t}/ids.txt --why {t}/why.txt' in card and 'DONE round-sb1' in card, card
+    p, c = job('DONE finish', '--card', 'finish', '--state', 'zz'); assert p.returncode == 0 and f'{S}/batches/zz-ids.txt' in open(f'{S}/zz/CARD-finish.md').read()
+    open(f'{t}/mine.md', 'w').write('# my card {{NOPE}}\n')
+    p, c = job('DONE mine', '--card', f'{t}/mine.md', '--state', 'zz'); assert p.returncode != 0 and c is None and 'unfilled slot' in p.stderr, 'an unfilled slot starts nothing'
+    open(f'{t}/mine.md', 'w').write('# my card for {{xx}}\n')
+    p, c = job('DONE mine', '--card', f'{t}/mine.md', '--state', 'zz'); assert p.returncode == 0 and '# my card for zz' in c['argv'][1], 'a card file of your own'
+    T = os.path.normpath(os.path.join(HERE, '..', '..', '..', '.claude', 'skills', 'season-topic-prep', 'templates'))
+    for j in ('federal', 'round', 'finish'):
+        x = open(f'{T}/stage5-job-{j}.md').read()
+        for word in ('gun', 'firearm', 'voter', 'rung 5'): assert word not in x, f'stage5-job-{j}.md names {word!r}'
+
+
+@check
+def leg_starts_only_on_a_branch_of_its_own_and_lists_the_running_session(t):
+    """Minnesota 2026-12-03: leg A committed 256 files on a spec branch with an open pull request, and its close-out
+    measured the desk's transcript (the newest in the folder) instead of its own. A leg refuses master, main, a detached
+    HEAD and a branch with another open pull request; `leg.py sessions` adds the running session (STAGE5_LEG_SESSION)."""
+    os.makedirs(t); sys.path.insert(0, TOOLS)
+    import importlib; lg = importlib.import_module('leg'); importlib.reload(lg)
+    sys.path.remove(TOOLS)
+    none, other, own = (lambda w, b: []), (lambda w, b: [(1743, b)]), (lambda w, b: [(1745, b)])
+    for b in ('', 'master', 'main'): assert 'REFUSED' in lg.branch_refusal(t, 'mn', b, none), b
+    assert 'REFUSED' in lg.branch_refusal(t, 'mn', 'docs/s3-research-token-cost', other), 'another open pull request'
+    assert lg.branch_refusal(t, 'mn', 'feat/stage5-voting-rights-mn', own) == '', "the state's own pull request"
+    assert lg.branch_refusal(t, 'mn', 'desk-voting-rights-1203', none) == '', 'a branch of its own with no pull request'
+    assert lg.branch_refusal(t, 'mn', 'admin-fix', other) and lg.branch_refusal(t, 'mn', 'mnemonic', other), 'a state code inside a word is not the state'
+    assert lg.branch_refusal(t, 'mn', 'desk-x', lambda w, b: None) == '', 'GitHub not reachable: warn and go on'
+    P, S = topic_folder(t + '/tf', control_groups=['1:7']); home = f'{t}/home'; os.makedirs(f'{home}/.claude/projects/p'); D = f'{S}/zz/desk'; os.makedirs(D)
+    for sid in ('s1', 's2', 'live'): open(f'{home}/.claude/projects/p/{sid}.jsonl', 'w').write('{}\n')
+    json.dump({'session_id': 's2', 'sessions': ['s1', 's2']}, open(f'{D}/leg-A.json', 'w'))
+    env = {k: v for k, v in os.environ.items() if not k.startswith('STAGE5_')}; env['HOME'] = home
+    ls = lambda **e: subprocess.run([sys.executable, '-I', os.path.join(TOOLS, 'leg.py'), 'sessions', '--profile', P, '--state', 'zz'], capture_output=True, text=True, env={**env, **e}).stdout.split()
+    got = [os.path.basename(x) for x in ls()[1::2]]; assert got == ['s1.jsonl', 's2.jsonl'], got
+    got = [os.path.basename(x) for x in ls(STAGE5_LEG_SESSION='live')[1::2]]; assert got == ['s1.jsonl', 's2.jsonl', 'live.jsonl'], got
+    got = [os.path.basename(x) for x in ls(STAGE5_LEG_SESSION='s2')[1::2]]; assert got == ['s1.jsonl', 's2.jsonl'], 'listed once'
+    T = os.path.normpath(os.path.join(HERE, '..', '..', '..', '.claude', 'skills', 'season-topic-prep', 'templates'))
+    for c in ('stage5-card-A.md', 'stage5-card-B.md'):
+        x = open(f'{T}/{c}').read(); assert 'leg.py sessions' in x and "this session's .jsonl" not in x, f'{c} still asks the leg to name its own transcript'
+
+
+@check
 def leg_starts_a_slim_session_that_cannot_write_and_turns_its_last_line_into_a_stop(t):
     """A leg is the card plus the slim rules, started slim with the no-write flag; only a listed last line counts."""
     os.makedirs(t); P, S = topic_folder(t, control_groups=['1:7']); C, bin_ = f'{t}/stub', f'{t}/bin'; os.makedirs(C); os.makedirs(bin_)
-    open(f'{bin_}/claude', 'w').write(FAKE_CLAUDE); os.chmod(f'{bin_}/claude', 0o755)
-    env = dict(os.environ, STUB_DIR=C, PATH=bin_ + os.pathsep + os.environ['PATH']); env.pop('STAGE5_NO_DB_WRITE', None)
+    open(f'{bin_}/claude', 'w').write(FAKE_CLAUDE); os.chmod(f'{bin_}/claude', 0o755); fake_gh(bin_)
+    env = dict(os.environ, STUB_DIR=C, PATH=bin_ + os.pathsep + os.environ['PATH'], **LEG_BRANCH); env.pop('STAGE5_NO_DB_WRITE', None)
     T = os.path.normpath(os.path.join(HERE, '..', '..', '..', '.claude', 'skills', 'season-topic-prep', 'templates'))
     rules = open(f'{T}/stage5-slim-rules.md').read(); deskT = open(f'{T}/stage5-card-desk.md').read()
     for word in ('gun', 'firearm', 'voter', 'rung 5', '1,2,3'): assert word not in rules and word not in deskT, f'a slim-session template names {word!r}'
@@ -1664,10 +1925,10 @@ def leg_starts_a_slim_session_that_cannot_write_and_turns_its_last_line_into_a_s
 def leg_hands_over_to_a_fresh_session_past_the_size_cap(t):
     """A leg is a chain of sessions: `leg.py log` reports the session's size from its transcript, and a hand-over starts a fresh session."""
     os.makedirs(t); P, S = topic_folder(t, control_groups=['1:7']); C, bin_, home = f'{t}/stub', f'{t}/bin', f'{t}/home'; os.makedirs(C); os.makedirs(bin_)
-    open(f'{bin_}/claude', 'w').write(FAKE_CLAUDE); os.chmod(f'{bin_}/claude', 0o755); os.makedirs(f'{home}/.claude/projects/p')
+    open(f'{bin_}/claude', 'w').write(FAKE_CLAUDE); os.chmod(f'{bin_}/claude', 0o755); fake_gh(bin_); os.makedirs(f'{home}/.claude/projects/p')
     env = dict(os.environ, STUB_DIR=C, HOME=home, PATH=bin_ + os.pathsep + os.environ['PATH'])
     for k in [k for k in env if k.startswith('STAGE5_')]: env.pop(k)
-    D = f'{S}/zz/desk'; LEG = os.path.join(TOOLS, 'leg.py')
+    env.update(LEG_BRANCH); D = f'{S}/zz/desk'; LEG = os.path.join(TOOLS, 'leg.py')
     def transcript(sid, *sizes):   # one assistant step per size: new input, cache read and cache write all count
         with open(f'{home}/.claude/projects/p/{sid}.jsonl', 'w') as fh:
             fh.write(json.dumps({'type': 'user', 'message': {'content': 'go'}}) + '\n')
@@ -1754,137 +2015,180 @@ def wave_starts_agents_slim_and_only_with_named_tools(t):
     assert '--safe-mode' not in run('wave.py', f'{t}/jobs.tsv', '--out', f'{t}/o', '--print', '--full').stdout
 
 
+def _ds(t, persons, year=2026):
+    """One XX dataset folder; persons: (people_id, dict of person fields)."""
+    d = f'{t}/ds/XX-1/2025/s'; os.makedirs(f'{d}/bill', exist_ok=True); os.makedirs(f'{d}/people', exist_ok=True)
+    json.dump({'bill': {'session': {'year_end': year}}}, open(f'{d}/bill/1.json', 'w'))
+    for i, p in persons: json.dump({'person': {'people_id': i, 'role': 'Rep', 'district': '', **p}}, open(f'{d}/people/{i}.json', 'w'))
+
+
+def _ids(t, rows):
+    open(f'{t}/ids.tsv', 'w').write('politician_id\tid_type\tid_value\tmatch_method\n' + ''.join('\t'.join(r) + '\n' for r in rows))
+
+
+def _lc(t, *extra):
+    return run('link_check.py', '--state', 'xx', '--roster', f'{t}/roster.tsv', '--ds', f'{t}/ds', '--idmap', f'{t}/idmap.tsv',
+               '--member-ids', f'{t}/ids.tsv', *extra, ok=False)
+
+
+def _lines(t): return sorted(tuple(l.split('\t')[:2]) for l in open(f'{t}/idmap.tsv').read().splitlines() if l.strip() and not l.startswith('#'))
+def _leads(t): return list(csv.DictReader(open(f'{t}/idmap-leads-xx.tsv'), delimiter='\t'))
+
+
 @check
 def link_check_stops_on_a_legislator_with_no_vote_link(t):
-    """Kentucky 2026-11-14: six sitting members had no idmap line, so their votes were never read, and nothing said so."""
-    os.makedirs(f'{t}/ds/XX-1/2025/s/bill'); os.makedirs(f'{t}/ds/XX-1/2025/s/people')
-    json.dump({'bill': {'session': {'year_end': 2026}}}, open(f'{t}/ds/XX-1/2025/s/bill/1.json', 'w'))
-    for i, first, last, name in ((7, 'Ann', 'Able', 'Ann Able'), (8, 'Deanna', 'Frazier', 'Deanna Frazier'), (9, 'Amy', 'Mays Bell', 'Amy Mays Bell')):
-        json.dump({'person': {'people_id': i, 'first_name': first, 'last_name': last, 'name': name, 'role': 'Rep', 'district': f'HD-{i}'}}, open(f'{t}/ds/XX-1/2025/s/people/{i}.json', 'w'))
+    """Kentucky 2026-11-14: six sitting members had no idmap line, so their votes were never read, and nothing said so.
+    ID-5: the lines come from the map's trusted rows only; a name match is a lead, never a line."""
+    _ds(t, [(7, {'first_name': 'Ann', 'last_name': 'Able', 'name': 'Ann Able', 'district': 'HD-7'}),
+            (8, {'first_name': 'Deanna', 'last_name': 'Frazier', 'name': 'Deanna Frazier', 'district': 'HD-8'}),
+            (9, {'first_name': 'Amy', 'last_name': 'Mays Bell', 'name': 'Amy Mays Bell', 'district': 'HD-9'})])
     rows = [('pa', 'Ann Able', 'sitting', 'Representative'), ('pg', 'Deanna Gordon', 'both', 'Senator'), ('pb', 'Amy Mays Bell', 'sitting', 'Representative'),
             ('pc', 'Cal Runner', 'candidate', 'Representative'), ('pv', 'Gia Gov', 'sitting', 'Governor')]
     def roster(rs): open(f'{t}/roster.tsv', 'w').write('politician_id\tfull_name\tscope\toffice\n' + ''.join('\t'.join(r) + '\n' for r in rs))
-    def idmap(lines): open(f'{t}/idmap.tsv', 'w').write(''.join(f'{a}\t{b}\n' for a, b in lines))
-    def go(*extra): return run('link_check.py', '--state', 'xx', '--roster', f'{t}/roster.tsv', '--ds', f'{t}/ds', '--idmap', f'{t}/idmap.tsv', *extra, ok=False)
-    roster(rows); idmap([(7, 'pa'), (8, 'pg'), (9, 'pb')])
-    p = go(); assert p.returncode == 0 and '3 legislator(s)' in p.stdout and '0 NOT linked' in p.stdout, p.stdout + p.stderr   # the candidate and the governor are not asked for
-    idmap([(7, 'pa'), (9, 'pb')])
-    p = go(); assert p.returncode == 1 and '- Deanna Gordon (Senator)' in p.stdout and 'Deanna Frazier' in p.stdout, 'a changed surname is named beside the unlinked LegiScan person'
-    idmap([(7, 'pa'), (9, 'pb'), (8, 'someone-else')])
-    assert go().returncode == 1, 'a line that points at another id links nobody here'
-    idmap([(7, 'pa'), (9, 'pb'), (77, 'pg')])
-    assert go().returncode == 1, 'a line whose LegiScan person is not in the datasets links nobody'
+    roster(rows)
+    _ids(t, [('pa', 'legiscan', '7', 'seat'), ('pg', 'legiscan', '8', 'id_crosswalk'), ('pb', 'legiscan', '9', 'manual')])
+    p = _lc(t, '--write'); assert p.returncode == 0 and '3 legislator(s)' in p.stdout and '0 NOT linked' in p.stdout, p.stdout + p.stderr   # the candidate and the governor are not asked for
+    assert _lines(t) == [('7', 'pa'), ('8', 'pg'), ('9', 'pb')] and open(f'{t}/idmap.tsv').readline().startswith('# generated by link_check.py --write for XX ')
+    assert _lc(t).returncode == 0, 'the file just written is the map'
+    _ids(t, [('pa', 'legiscan', '7', 'seat'), ('pb', 'legiscan', '9', 'manual')])
+    p = _lc(t, '--write'); assert p.returncode == 1 and '- Deanna Gordon (Senator)' in p.stdout and 'Deanna Frazier' in p.stdout, 'a changed surname is named beside the unlinked person'
+    assert _lines(t) == [('7', 'pa'), ('9', 'pb')], 'a rewrite drops the line the map no longer holds'
+    _ids(t, [('pa', 'legiscan', '7', 'seat'), ('pb', 'legiscan', '9', 'manual'), ('pg', 'legiscan', '8', 'name')])
+    assert _lc(t, '--write').returncode == 1 and ('8', 'pg') not in _lines(t), 'a name-matched map row is not trusted'
+    _ids(t, [('pa', 'legiscan', '7', 'seat'), ('pb', 'legiscan', '9', 'manual'), ('pg', 'legiscan', '77', 'seat')])
+    assert _lc(t, '--write').returncode == 1, 'a map id whose person is not in the datasets links nobody'
     open(f'{t}/none.tsv', 'w').write('pg\tseated 2026-10-01, after the newest dataset\n')
-    p = go('--no-record', f'{t}/none.tsv'); assert p.returncode == 0 and 'excused: Deanna Gordon' in p.stdout
-    open(f'{t}/none.tsv', 'w').write('pg\n'); assert go('--no-record', f'{t}/none.tsv').returncode == 2, 'an excuse needs a reason'
-    idmap([(8, 'pg')])
-    p = go(); assert p.returncode == 1 and p.stdout.count('name match, not yet in idmap') == 2, 'a name match alone is not a link'
-    p = go('--add'); assert p.returncode == 0 and 'added 2 line(s)' in p.stdout, p.stdout
-    assert open(f'{t}/idmap.tsv').read().count('link_check name match') == 2 and go().returncode == 0   # 9: LegiScan's last_name is "Mays Bell"
-    roster([r[:3] + ('',) for r in rows]); assert go().returncode == 2, 'no office column filled: no verdict, never a pass'
-    roster(rows); os.rename(f'{t}/ds/XX-1', f'{t}/ds/YY-1'); assert go().returncode == 2, 'no LegiScan people read: no verdict'
+    p = _lc(t, '--write', '--no-record', f'{t}/none.tsv'); assert p.returncode == 0 and 'excused: Deanna Gordon' in p.stdout, p.stdout
+    open(f'{t}/none.tsv', 'w').write('pg\n'); assert _lc(t, '--no-record', f'{t}/none.tsv').returncode == 2, 'an excuse needs a reason'
+    _ids(t, [('pg', 'legiscan', '8', 'seat')])
+    p = _lc(t, '--write'); assert p.returncode == 1 and _lines(t) == [('8', 'pg')], 'a name match alone is never a line'
+    got = sorted((r['people_id'], r['politician_id']) for r in _leads(t) if r['kind'].startswith('name match'))
+    assert got == [('7', 'pa'), ('9', 'pb')], (got, p.stdout)   # 9: LegiScan's last_name is "Mays Bell"
+    assert all('map row: ' in r['fix'] and ' legiscan ' in r['fix'] for r in _leads(t)), _leads(t)
+    assert _lc(t, '--add').returncode == 2, '--add is refused, never quietly ignored'
+    assert run('link_check.py', '--state', 'xx', '--roster', f'{t}/roster.tsv', '--ds', f'{t}/ds', '--idmap', f'{t}/idmap.tsv', ok=False).returncode == 2, 'no member ids: no verdict'
+    roster([r[:3] + ('',) for r in rows]); assert _lc(t).returncode == 2, 'no office column filled: no verdict, never a pass'
+    roster(rows); os.rename(f'{t}/ds/XX-1', f'{t}/ds/YY-1'); assert _lc(t).returncode == 2, 'no dataset people read: no verdict'
+
+
+@check
+def link_check_fails_a_line_the_map_does_not_hold(t):
+    """ID-5: idmap.tsv is a copy of the map. A line added by hand, a line pointing at another person, a refusal line, a
+    file with no header and a trusted link the file lacks each fail, and the message names the line. Lines of another
+    state's records are not this state's to judge, and a rewrite keeps them."""
+    _ds(t, [(7, {'first_name': 'Ann', 'last_name': 'Able', 'name': 'Ann Able'}), (8, {'first_name': 'Bo', 'last_name': 'Best', 'name': 'Bo Best'}),
+            (9, {'first_name': 'Cy', 'last_name': 'Cole', 'name': 'Cy Cole'})])
+    open(f'{t}/roster.tsv', 'w').write('politician_id\tfull_name\tscope\toffice\npa\tAnn Able\tsitting\tRepresentative\n'
+                                       'pb\tBo Best\tsitting\tRepresentative\npc\tCy Cole\tsitting\tRepresentative\n')
+    _ids(t, [('pa', 'legiscan', '7', 'seat'), ('pb', 'legiscan', '8', 'seat')])
+    open(f'{t}/none.tsv', 'w').write('pc\tnot in the map yet\n')
+    open(f'{t}/idmap.tsv', 'w').write('500\tp-other-state\t# another state\'s line\n')
+    assert _lc(t, '--write', '--no-record', f'{t}/none.tsv').returncode == 0
+    gen = open(f'{t}/idmap.tsv').read(); assert gen.startswith('500\tp-other-state\t'), 'another state\'s line is kept'
+    assert _lc(t, '--no-record', f'{t}/none.tsv').returncode == 0, 'the generated file passes'
+    def tamper(text, *want):
+        open(f'{t}/idmap.tsv', 'w').write(text); assert open(f'{t}/idmap.tsv').read() == text, 'the tamper is in place'
+        p = _lc(t, '--no-record', f'{t}/none.tsv'); assert p.returncode == 1, (text, p.stdout)
+        for w in want: assert w in p.stdout, (w, p.stdout)
+    tamper(gen + '9\tpc\t# Cy Cole (checked by hand)\n', 'line 5 is not a trusted map link (the map holds no trusted id for that record): 9\tpc')
+    tamper(gen.replace('8\tpb', '8\tpc'), 'line 4 is not a trusted map link (the map links it to pb)')
+    tamper(gen + '9\t-\t# refused: a namesake\n', 'line 5 is not a trusted map link')
+    tamper(''.join(l for l in gen.splitlines(True) if not l.startswith('7\t')), '1 trusted map link(s) are missing from the file (first: 7 -> pa)')
+    tamper(''.join(l for l in gen.splitlines(True) if not l.startswith('# generated')), 'holds no XX section written from the map')
+    open(f'{t}/idmap.tsv', 'w').write(gen.replace('# Ann Able', '# a comment edited by hand'))
+    assert _lc(t, '--no-record', f'{t}/none.tsv').returncode == 0, 'a line is its two ids; the comment after them is not read'
 
 
 @check
 def link_check_wants_every_record_of_a_linked_member(t):
-    """Nevada 2026-11-21: 18 members had a line for one LegiScan record and none for the record that held their 2019
-    sponsorships. The check passed, because one line links a member, and the sponsorships were never on file."""
-    os.makedirs(f'{t}/ds/XX-1/2025/s/bill'); os.makedirs(f'{t}/ds/XX-1/2025/s/people')
-    json.dump({'bill': {'session': {'year_end': 2026}}}, open(f'{t}/ds/XX-1/2025/s/bill/1.json', 'w'))
-    for i, first, last, role in ((7, 'Ann', 'Able', 'Rep'), (17, 'Ann', 'Able', 'Rep'), (18, 'Ann', 'Able', 'Sen'), (8, 'Bo', 'Best', 'Sen')):
-        json.dump({'person': {'people_id': i, 'first_name': first, 'last_name': last, 'name': f'{first} {last}', 'role': role, 'district': f'D-{i}'}}, open(f'{t}/ds/XX-1/2025/s/people/{i}.json', 'w'))
-    # a record made from a sponsor list: a title in the name, no given name, no district, the bill's chamber as its role
-    json.dump({'person': {'people_id': 19, 'first_name': '', 'last_name': 'Senator', 'name': 'Senator Bo Best', 'role': 'Rep', 'district': ''}}, open(f'{t}/ds/XX-1/2025/s/people/19.json', 'w'))
+    """Nevada 2026-11-21: 18 members had a line for one record and none for the record that held their 2019
+    sponsorships. The check passed, because one line links a member, and the sponsorships were never on file.
+    ID-5: each such record is a lead, and the check fails until each lead has a decision, which survives a re-run."""
+    _ds(t, [(i, {'first_name': f, 'last_name': l, 'name': f'{f} {l}', 'role': r, 'district': f'D-{i}'})
+            for i, f, l, r in ((7, 'Ann', 'Able', 'Rep'), (17, 'Ann', 'Able', 'Rep'), (18, 'Ann', 'Able', 'Sen'), (8, 'Bo', 'Best', 'Sen'))]
+           # a record made from a sponsor list: a title in the name, no given name, no district, the bill's chamber as its role
+           + [(19, {'first_name': '', 'last_name': 'Senator', 'name': 'Senator Bo Best', 'role': 'Rep', 'district': ''})])
     open(f'{t}/roster.tsv', 'w').write('politician_id\tfull_name\tscope\toffice\npa\tAnn Able\tsitting\tRepresentative\npb\tBo T. Best Jr.\tsitting\tSenator\n')
-    def idmap(lines): open(f'{t}/idmap.tsv', 'w').write(''.join(f'{a}\t{b}\n' for a, b in lines))
-    def go(*extra): return run('link_check.py', '--state', 'xx', '--roster', f'{t}/roster.tsv', '--ds', f'{t}/ds', '--idmap', f'{t}/idmap.tsv', *extra, ok=False)
-    idmap([(7, 'pa'), (8, 'pb')])
-    p = go(); assert p.returncode == 1 and '0 NOT linked' in p.stdout and '3 other record(s)' in p.stdout, p.stdout + p.stderr
+    _ids(t, [('pa', 'legiscan', '7', 'seat'), ('pb', 'legiscan', '8', 'seat')])
+    p = _lc(t, '--write'); assert p.returncode == 1 and '0 NOT linked' in p.stdout and '3 record(s) of a linked member' in p.stdout, p.stdout + p.stderr
     assert '17\tAnn Able' in p.stdout and '18\tAnn Able' in p.stdout and '19\tSenator Bo Best' in p.stdout
-    p = go('--add'); assert p.returncode == 1 and 'added 2 other record' in p.stdout and '18\tAnn Able' in p.stdout, p.stdout   # the other chamber's record is a person's call
-    m = open(f'{t}/idmap.tsv').read(); assert '17\tpa\t' in m and '19\tpb\t' in m and '18\t' not in m
-    open(f'{t}/idmap.tsv', 'a').write('18\t-\t# refused: a namesake who sat in the other chamber\n')
-    p = go(); assert p.returncode == 0 and 'other record(s)' not in p.stdout, p.stdout
+    assert _lines(t) == [('7', 'pa'), ('8', 'pb')], 'a lead never becomes a line'
+    L = {r['people_id']: r for r in _leads(t)}
+    assert sorted(L) == ['17', '18', '19'] and 'another chamber' in L['18']['kind'] and 'another chamber' not in L['17']['kind'], L
+    rows = _leads(t)
+    for r in rows: r['decision'] = 'refused: a namesake who sat in the other chamber' if r['people_id'] == '18' else 'map row in CA_9999'
+    with open(f'{t}/idmap-leads-xx.tsv', 'w', newline='') as fh:
+        w = csv.DictWriter(fh, fieldnames=list(rows[0]), delimiter='\t', lineterminator='\n'); w.writeheader(); w.writerows(rows)
+    p = _lc(t); assert p.returncode == 0 and 'NOT on file' not in p.stdout, p.stdout
+    assert {r['people_id']: r['decision'] for r in _leads(t)}['18'].startswith('refused'), 'a decision survives the rewrite'
 
 
 @check
-def link_check_pairs_by_database_member_id_and_never_overwrites(t):
-    """CA_0402: an Open States person matched to the seat links by id, whatever the names say; a disagreeing idmap line is a CONFLICT."""
-    os.makedirs(f'{t}/ds/XX-1/2025/s/bill'); os.makedirs(f'{t}/ds/XX-1/2025/s/people')
-    json.dump({'bill': {'session': {'year_end': 2026}}}, open(f'{t}/ds/XX-1/2025/s/bill/1.json', 'w'))
+def link_check_pairs_by_database_member_id_and_never_by_name(t):
+    """CA_0402: an Open States person matched to the seat links by id, whatever the names say. A name-matched map row
+    links nobody. Two trusted rows naming two people for one record are a CONFLICT, and neither is written."""
+    os_ = lambda first, last, osid: {'first_name': first, 'last_name': last, 'name': f'{first} {last}', 'district': 'HD-1', '_openstates': {'person_id': osid}}
     # Open States calls her "Cassie Chambers": no name rule would pair her with "Cassie Chambers Armstrong" … but her id does.
-    for i, first, last, osid in ((9000001, 'Cassie', 'Chambers', 'ocd-person/aaa'), (9000002, 'Bo', 'Kim', 'ocd-person/bbb')):
-        json.dump({'person': {'people_id': i, 'first_name': first, 'last_name': last, 'name': f'{first} {last}', 'role': 'Rep',
-                              'district': 'HD-1', '_openstates': {'person_id': osid}}}, open(f'{t}/ds/XX-1/2025/s/people/{i}.json', 'w'))
+    _ds(t, [(9000001, os_('Cassie', 'Chambers', 'ocd-person/aaa')), (9000002, os_('Bo', 'Kim', 'ocd-person/bbb')),
+            (500, os_('Di', 'Diaz', 'ocd-person/ddd'))])
     open(f'{t}/roster.tsv', 'w').write('politician_id\tfull_name\tscope\toffice\npa\tCassie Chambers Armstrong\tsitting\tRepresentative\n'
-                                       'pb\tBo Kim\tsitting\tRepresentative\n')
-    ids = 'politician_id\tid_type\tid_value\tmatch_method\n'
-    def go(*extra): return run('link_check.py', '--state', 'xx', '--roster', f'{t}/roster.tsv', '--ds', f'{t}/ds', '--idmap', f'{t}/idmap.tsv',
-                               '--member-ids', f'{t}/ids.tsv', *extra, ok=False)
-    open(f'{t}/ids.tsv', 'w').write(ids + 'pa\topenstates\tocd-person/aaa\tseat\npb\topenstates\tocd-person/bbb\tname\n')
-    open(f'{t}/idmap.tsv', 'w').write('')
-    p = go('--add'); assert 'Cassie Chambers Armstrong  <-  9000001' in p.stdout and 'by Open States id' in p.stdout, p.stdout
-    db = [l for l in open(f'{t}/idmap.tsv').read().splitlines() if 'link_check database id' in l]
-    assert len(db) == 1 and db[0].startswith('9000001\tpa\t'), 'only the seat-matched Open States id links; a name-matched one does not'
-    open(f'{t}/idmap.tsv', 'w').write('9000001\tsomeone-else\n9000002\tpb\n')
-    p = go(); assert p.returncode == 1 and 'CONFLICT: idmap has 9000001' in p.stdout, p.stdout
-    assert open(f'{t}/idmap.tsv').read() == '9000001\tsomeone-else\n9000002\tpb\n', 'a conflict changes nothing'
+                                       'pb\tBo Kim\tsitting\tRepresentative\npd\tDi Diaz\tsitting\tRepresentative\npe\tEd Else\tsitting\tRepresentative\n')
+    _ids(t, [('pa', 'openstates', 'ocd-person/aaa', 'seat'), ('pb', 'openstates', 'ocd-person/bbb', 'name'),
+             ('pd', 'openstates', 'ocd-person/ddd', 'seat'), ('pe', 'legiscan', '500', 'seat')])
+    p = _lc(t, '--write')
+    assert _lines(t) == [('9000001', 'pa')], (_lines(t), p.stdout)
+    assert 'CONFLICT: record 500' in p.stdout and p.returncode == 1, p.stdout
+    L = {r['people_id']: r for r in _leads(t)}
+    assert L['9000002']['politician_id'] == 'pb' and 'map row: pb openstates ocd-person/bbb manual' in L['9000002']['fix'], L
 
 
 @check
-def link_check_links_a_converter_made_record_of_a_member_already_linked(t):
+def link_check_leads_a_converter_made_record_to_a_name_override(t):
     """Oregon 2026-11-20: the record names Rep. Emerson Levy in full; the dump holds her as "Em Levy". The converter could not
-    tie the two, so it made a name-only record for her in each session (four ids, ten record votes). She was linked by her
-    Open States id, so the name rule skipped every other record of hers, and the link check said nothing: her votes made no
-    finding. A name-only record whose whole name is one roster member's links to that member; one that fits no one, or a
-    dump label such as "Rep Levy", does not."""
-    d = f'{t}/ds/XX-1/2025/s'; os.makedirs(f'{d}/bill'); os.makedirs(f'{d}/people')
-    json.dump({'bill': {'session': {'year_end': 2026}}}, open(f'{d}/bill/1.json', 'w'))
-    def person(i, name, osid=None, name_only=False):
-        json.dump({'person': {'people_id': i, 'first_name': '' if name_only else name.split()[0], 'last_name': name.split()[0] if name_only else name.split()[-1],
-                              'name': name, 'role': 'Rep', 'district': '', '_openstates': {'person_id': osid, **({'name_only': True} if name_only else {})}}},
-                  open(f'{d}/people/{i}.json', 'w'))
-    person(9000001, 'Em Levy', 'ocd-person/aaa'); person(9000002, 'Bobby Levy', 'ocd-person/bbb')
-    person(9000003, 'Emerson Levy', name_only=True); person(9000004, 'Emerson Levy', name_only=True)
-    person(9000005, 'Rep Levy', name_only=True); person(9000006, 'Pat Nobody', name_only=True)
-    # California 2026-11-20: the record prints "Alexandra Macedo", the dump "Ali Macedo", the roster "Alexandra M. Macedo":
-    # a middle initial the record leaves out still names her; another given name does not
-    person(9000007, 'Ali Macedo', 'ocd-person/ccc'); person(9000008, 'Alexandra Macedo', name_only=True); person(9000009, 'Alexander Macedo', name_only=True)
+    tie the two, so it made a name-only record for her in each session. ID-5: such a record is never a line; it is a lead
+    whose fix is a name override for convert.py (the record's own key -> the member's Open States id), so the votes come
+    back under her Open States person, which the map links by seat. One that fits no one, or a dump label such as
+    "Rep Levy", is not a lead."""
+    def person(name, osid=None, key=None):
+        return {'first_name': '' if not osid else name.split()[0], 'last_name': name.split()[-1] if osid else name.split()[0], 'name': name,
+                '_openstates': {'person_id': osid, **({} if osid else {'name_only': True}), **({'override_key': key} if key else {})}}
+    _ds(t, [(9000001, person('Em Levy', 'ocd-person/aaa')), (9000002, person('Bobby Levy', 'ocd-person/bbb')),
+            (9000003, person('Emerson Levy', key='XX:2025:H:Emerson Levy')), (9000004, person('Emerson Levy')),
+            (9000005, person('Rep Levy')), (9000006, person('Pat Nobody')),
+            # California 2026-11-20: the record prints "Alexandra Macedo", the dump "Ali Macedo", the roster "Alexandra M. Macedo":
+            # a middle initial the record leaves out still names her; another given name does not
+            (9000007, person('Ali Macedo', 'ocd-person/ccc')), (9000008, person('Alexandra Macedo')), (9000009, person('Alexander Macedo'))])
     open(f'{t}/roster.tsv', 'w').write('politician_id\tfull_name\tscope\toffice\npe\tEmerson Levy\tsitting\tRepresentative\n'
                                        'pb\tBobby Levy\tsitting\tRepresentative\npm\tAlexandra M. Macedo\tsitting\tRepresentative\n')
-    open(f'{t}/ids.tsv', 'w').write('politician_id\tid_type\tid_value\tmatch_method\npe\topenstates\tocd-person/aaa\tseat\npb\topenstates\tocd-person/bbb\tseat\n'
-                                    'pm\topenstates\tocd-person/ccc\tseat\n')
-    open(f'{t}/idmap.tsv', 'w').write('')
-    p = run('link_check.py', '--state', 'xx', '--roster', f'{t}/roster.tsv', '--ds', f'{t}/ds', '--idmap', f'{t}/idmap.tsv', '--member-ids', f'{t}/ids.tsv', '--add', ok=False)
-    got = sorted(tuple(l.split('\t')[:2]) for l in open(f'{t}/idmap.tsv').read().splitlines() if l.strip())
-    assert got == [('9000001', 'pe'), ('9000002', 'pb'), ('9000003', 'pe'), ('9000004', 'pe'), ('9000007', 'pm'), ('9000008', 'pm')], (got, p.stdout)
-    assert '3 name-only record(s)' in p.stdout, p.stdout
+    _ids(t, [('pe', 'openstates', 'ocd-person/aaa', 'seat'), ('pb', 'openstates', 'ocd-person/bbb', 'seat'), ('pm', 'openstates', 'ocd-person/ccc', 'seat')])
+    p = _lc(t, '--write')
+    assert _lines(t) == [('9000001', 'pe'), ('9000002', 'pb'), ('9000007', 'pm')], (_lines(t), p.stdout)
+    L = {r['people_id']: r for r in _leads(t)}
+    assert sorted(L) == ['9000003', '9000004', '9000008'] and p.returncode == 1, (L, p.stdout)
+    assert 'name override: "XX:2025:H:Emerson Levy": "ocd-person/aaa"' in L['9000003']['fix'], L['9000003']
+    assert 're-run convert.py to print the key' in L['9000004']['fix'] and '"ocd-person/aaa"' in L['9000004']['fix'], L['9000004']
 
 
 @check
-def link_check_links_a_record_label_of_family_name_and_initials(t):
+def link_check_leads_a_record_label_of_family_name_and_initials(t):
     """Maine 2026-11-20: the House record prints "Bridgeo, W.R." and "Ray, D.M."; the dump says "Bill Bridgeo", so the
-    converter kept the record's label as a name-only record, and 18 such records (every vote of 14 members on the
-    record) were linked to no one. A label of that shape links to the one roster member of its chamber whose family
-    name it is and whose first given name starts with its first initial. Two members who fit, an initial that does
-    not, a member of the other chamber, and a record that is not name-only all stay unlinked."""
-    d = f'{t}/ds/XX-1/2025/s'; os.makedirs(f'{d}/bill'); os.makedirs(f'{d}/people')
-    json.dump({'bill': {'session': {'year_end': 2026}}}, open(f'{d}/bill/1.json', 'w'))
-    def person(i, name, role='Rep', name_only=True):
-        json.dump({'person': {'people_id': i, 'first_name': '', 'last_name': name.split(',')[0], 'name': name, 'role': role,
-                              'district': '', '_openstates': {'person_id': None, **({'name_only': True} if name_only else {})}}},
-                  open(f'{d}/people/{i}.json', 'w'))
-    person(9000001, 'Bridgeo, W.R.'); person(9000002, 'Ray, D.M.'); person(9000003, 'Smith, J.')
-    person(9000004, 'Bridgeo, X.'); person(9000005, 'Talbot Ross, R.'); person(9000006, 'Ray, D.M.', role='Sen')
-    person(9000007, 'Ray, D.M.', name_only=False)
+    converter kept the record's label as a name-only record. A label of that shape is a lead for the one roster member of
+    its chamber whose family name it is and whose first given name starts with its first initial. Two members who fit,
+    an initial that does not, a member of the other chamber, and a record that is not name-only are not leads."""
+    def person(name, role='Rep', name_only=True):
+        return {'first_name': '', 'last_name': name.split(',')[0], 'name': name, 'role': role, '_openstates': {'person_id': None, **({'name_only': True} if name_only else {})}}
+    _ds(t, [(9000001, person('Bridgeo, W.R.')), (9000002, person('Ray, D.M.')), (9000003, person('Smith, J.')),
+            (9000004, person('Bridgeo, X.')), (9000005, person('Talbot Ross, R.')), (9000006, person('Ray, D.M.', role='Sen')),
+            (9000007, person('Ray, D.M.', name_only=False))])
     open(f'{t}/roster.tsv', 'w').write('politician_id\tfull_name\tscope\toffice\n'
         'pb\tWilliam Bridgeo\tsitting\tRepresentative\npr\tD. Michael Ray\tsitting\tRepresentative\n'
         'pj\tJohn Smith\tsitting\tRepresentative\npk\tJane Smith\tsitting\tRepresentative\n'
         'pt\tRachel Talbot Ross\tsitting\tRepresentative\n')
-    open(f'{t}/idmap.tsv', 'w').write('')
-    p = run('link_check.py', '--state', 'xx', '--roster', f'{t}/roster.tsv', '--ds', f'{t}/ds', '--idmap', f'{t}/idmap.tsv', '--add', ok=False)
-    got = sorted(tuple(l.split('\t')[:2]) for l in open(f'{t}/idmap.tsv').read().splitlines() if 'record label' in l)
+    _ids(t, [('pb', 'openstates', 'ocd-person/not-in-these-datasets', 'seat')])
+    p = _lc(t, '--write')
+    got = sorted((r['people_id'], r['politician_id']) for r in _leads(t) if r['kind'].startswith('record label'))
     assert got == [('9000001', 'pb'), ('9000002', 'pr'), ('9000005', 'pt')], (got, p.stdout)
+    assert _lines(t) == [], 'a label is never a line'
 
 
 @check
@@ -3139,6 +3443,242 @@ def openstates_convert_rewrites_hawaii_addresses_to_the_cited_page_and_the_data_
               'https://www.capitol.hawaii.gov/legislature/legislators.aspx?chamber=H',
               'https://www.capitol.hawaii.gov/session/measure_indiv.aspx?billtype=SB&billnumber=2793'):
         assert hi(u) == u, (u, hi(u))
+
+@check
+def bill_table_brief_lists_amendments_rosters_and_a_bill_with_no_file(t):
+    """`brief` is the one-line-per-bill view a session reads instead of paging bill texts. Each fact it prints is planted
+    and asserted: the amendment header the text prints, a pdf-only version, a vote with no roster, no vote, a flag."""
+    os.makedirs(f'{t}/store/instruments/state-xx'); os.makedirs(f'{t}/texts')
+    inst = {'XX-HB-1-2025': {'title': 'HB1 (1st): An Act To Ban Things', 'operative_text': 'Sec. 1. A thing is banned.',
+                             'votes': [{'kind': 'roll-call', 'members': [{'name': 'A B', 'vote': 'yea'}]}, {'kind': 'roll-call', 'yes': 5, 'no': 4}]},
+            'XX-HB-2-2025': {'title': 'HB2 (1st): An Act To Allow Things', 'operative_text': 'Sec. 1. A thing is allowed.',
+                             'votes': [{'kind': 'roll-call', 'yes': 5, 'no': 4}]},
+            'XX-HB-3-2025': {'title': 'HB3 (1st): An Act On Fees', 'operative_text': 'Sec. 1. Fees.'}}
+    for b, d in inst.items(): json.dump(d, open(f'{t}/store/instruments/state-xx/{b}.json', 'w'))
+    open(f'{t}/texts/XX-HB-1-2025.introduced.txt', 'w').write('##### x | Committee Amendment C-A H-659 | official copy\nSec. 1. A thing is banned.\n')
+    open(f'{t}/texts/XX-HB-1-2025.ca-a.pdf', 'w').write('%PDF')
+    table = {'topic_key': 'tp', 'bills': {'XX-HB-1-2025': {'rung': 4, 'deciding_words': 'banned', 'why': '', 'flag': ''},
+                                          'XX-HB-2-2025': {'rung': None, 'why': 'x', 'flag': 'is it a ban?'},
+                                          'XX-HB-3-2025': {'rung': None, 'why': 'x', 'flag': ''}}}
+    json.dump(table, open(f'{t}/t.json', 'w'))
+    p = run('bill_table.py', 'brief', f'{t}/t.json', '--store', f'{t}/store', '--texts', f'{t}/texts')
+    row = {l.split('|')[1].strip(): l for l in p.stdout.splitlines() if l.startswith('| XX-')}
+    assert 'Committee amendment C-A H-659' in row['XX-HB-1-2025'] and 'ca-a (pdf only)' in row['XX-HB-1-2025'] and '1 with a roster' in row['XX-HB-1-2025'], p.stdout
+    assert 'NO ROSTER' in row['XX-HB-2-2025'] and 'FLAG' in row['XX-HB-2-2025'] and '| none |' in row['XX-HB-3-2025'], p.stdout
+    assert 'An Act To Ban Things' in row['XX-HB-1-2025'] and 'HB1 (1st)' not in row['XX-HB-1-2025'], p.stdout
+    assert '3 bills, 1 flagged' in p.stdout, p.stdout
+    table['bills']['XX-HB-9-2025'] = {'rung': None, 'why': 'x', 'flag': ''}; json.dump(table, open(f'{t}/t.json', 'w'))
+    q = run('bill_table.py', 'brief', f'{t}/t.json', '--store', f'{t}/store', '--texts', f'{t}/texts', ok=False)
+    assert q.returncode == 2 and 'NO INSTRUMENT FILE' in q.stdout, q.stdout
+
+
+@check
+def legiscan_line_the_datasets_do_not_hold_stops_before_the_verifier(t):
+    """federal-07-held (2026-12-02): the datasets on disk began with the 115th Congress, and 19 senators cited a 2013
+    roll call (S.Amdt. 711, roll call 267231). With LEGISCAN_DATASETS set the verifier failed each such line without
+    saying why, and each row rested on its side pages. Step 7's check and the start of step 12 now stop on a cited
+    LegiScan roll call or bill page the datasets do not hold, and name its session; the live API (the runner's yes)
+    reads it, so no stop then."""
+    S = f'{t}/stage5'; ds = f'{S}/legiscan/ds'; d = f'{ds}/XX-1/XX/s1'
+    os.makedirs(f'{d}/bill'); os.makedirs(f'{d}/vote'); os.makedirs(f'{S}/codes')
+    json.dump({'bill': {'bill_number': 'SB1', 'session': {'year_start': 2017, 'year_end': 2018, 'special': 0}}}, open(f'{d}/bill/SB1.json', 'w'))
+    json.dump({'roll_call': {'roll_call_id': 566955, 'date': '2017-03-01'}}, open(f'{d}/vote/566955.json', 'w'))
+    B = f'{t}/b'; os.makedirs(f'{B}/legiscan')
+    rec = {'stage5': S, 'topic': 'tp', 'unit': 'federal', 'level': 'federal', 'state': 'XX', 'roster': f'{t}/r.tsv', 'codes': f'{S}/codes',
+           'saved_root': t, 'votes': 'legiscan-plan'}
+    put = lambda f, x: json.dump(x, open(f'{B}/{f}', 'w'))
+    put('recipe.json', rec); put('legiscan/crosscheck.json', []); put('legiscan/unmapped.json', []); put('legiscan/no-line.json', [])
+    line = lambda sess, rc, day: f'LegiScan XX {sess} SB649, roll call {rc} (Senate, {day}, "On the Amendment"): Ann Able voted Yea.'
+    ok_rows = [{'full_name': 'Ann Able', 'topic_key': 'tp', 'source_url': 'https://legiscan.com/XX/rollcall/SB1/id/566955', 'snippet': line('115th Congress', 566955, '2017-03-01'), 'snippet_index': '1'},
+               {'full_name': 'Ann Able', 'topic_key': 'tp', 'source_url': 'https://legiscan.com/XX/bill/SB1/2017', 'snippet': 'LegiScan XX 115th Congress SB1: Ann Able is listed as a cosponsor.', 'snippet_index': '1'},
+               {'full_name': 'Ann Able', 'topic_key': 'tp', 'source_url': 'https://www.senate.gov/x', 'snippet': 'roll call 267231', 'snippet_index': '1'}]
+    gap = {'full_name': 'Ann Able', 'topic_key': 'tp', 'source_url': 'https://legiscan.com/XX/rollcall/SB649/id/267231', 'snippet': line('113th Congress', 267231, '2013-04-17'), 'snippet_index': '1'}
+    old_bill = {'full_name': 'Ann Able', 'topic_key': 'tp', 'source_url': 'https://legiscan.com/XX/bill/SB649/2013', 'snippet': 'LegiScan XX 113th Congress SB649: Ann Able is listed as a cosponsor.', 'snippet_index': '1'}
+    cols = ['full_name', 'topic_key', 'source_url', 'snippet', 'snippet_index']
+    # control: every cited LegiScan line is on disk (and a non-LegiScan page naming the roll call is not read): no stop
+    write_csv(f'{B}/evidence.csv', ok_rows, cols)
+    p = run('run_recipe.py', B, '--check-only', '7', ok=False)
+    assert p.returncode == 0 and 'datasets on disk, 0 API calls' in p.stdout, (p.returncode, p.stdout)
+    for extra, want in (([gap], ['267231', '113th Congress', '2013-04-17']), ([old_bill], ['legiscan.com/XX/bill/SB649/2013', '113th Congress'])):
+        write_csv(f'{B}/evidence.csv', ok_rows + extra, cols)
+        p = run('run_recipe.py', B, '--check-only', '7', ok=False)
+        assert p.returncode == 10 and 'the datasets on disk do not hold' in p.stdout and all(w in p.stdout for w in want), (p.returncode, p.stdout)
+        assert '2017-2018' in p.stdout and '"legiscan_live": true' in p.stdout, p.stdout
+    # the runner allowed the live API: it reads that line, no stop
+    assert run('run_recipe.py', B, '--check-only', '7', env={'LEGISCAN_LIVE': '1'}).returncode == 0
+    # step 12 stops BEFORE the verifier runs (a fake npx would record that it ran)
+    write_csv(f'{B}/evidence.csv', ok_rows + [gap], cols)
+    os.makedirs(f'{t}/bin'); open(f'{t}/bin/npx', 'w').write(f'#!/bin/sh\ntouch {t}/ran\n'); os.chmod(f'{t}/bin/npx', 0o755)
+    p = run('run_recipe.py', B, '--from', '12', '--to', '12', ok=False, env={'PATH': f'{t}/bin:' + os.environ['PATH']})
+    assert p.returncode == 10 and '267231' in p.stdout and not os.path.exists(f'{t}/ran'), (p.returncode, p.stdout)
+
+
+@check
+def run_state_until_by_name_stops_there_and_status_reports_from_the_files(t):
+    """`--until plan` prints steps 1 and 2 and no more; an unknown step is refused; `--status` counts what is on disk."""
+    S = f'{t}/stage5'; os.makedirs(f'{S}/batches'); os.makedirs(f'{S}/record-codes'); os.makedirs(f'{S}/search-plan-xx')
+    open(f'{S}/batches/xx-ids.txt', 'w').write('p1\np2\np3\n')
+    for p in ('p1', 'p2'): open(f'{S}/record-codes/{p}.json', 'w').write('{}')
+    open(f'{S}/search-plan-xx/search.tsv', 'w').write('id\np3\n'); open(f'{S}/search-plan-xx/recode-ids.txt', 'w').write('p3\n')
+    json.dump({'bills': {'B1': {'rung': 3, 'flag': 'open?'}, 'B2': {'rung': 4, 'flag': ''}}}, open(f'{S}/bill-table-xx.json', 'w'))
+    prof = f'{t}/profile.json'
+    json.dump({'topic_key': 'tp', 'label': 'tp', 'research': t, 'stage5': S, 'control_groups': ['5,2:5']}, open(prof, 'w'))
+    a = run('run_state.py', '--profile', prof, '--state', 'xx', '--print', '--until', 'plan')
+    assert '# step 1: record' in a.stdout and '# step 2: plan' in a.stdout and '# step 3' not in a.stdout, a.stdout
+    assert run('run_state.py', '--profile', prof, '--state', 'xx', '--print', '--until', 'bogus', ok=False).returncode != 0
+    st = run('run_state.py', '--profile', prof, '--state', 'xx', '--status').stdout
+    assert '3 people in scope; record codes 2, second-pass codes 0' in st and 'search 1' in st and 'second pass 1' in st and '1 open flag(s)' in st, st
+
+
+
+ROSTER_COLS = ['politician_id', 'full_name', 'office_id', 'level', 'state', 'scope', 'leaving', 'race_ids', 'office']
+
+
+@check
+def federal_setup_lists_who_is_left_splits_them_by_the_store_and_lists_their_bills(t):
+    """The federal set-up the gun-policy finish did by hand (2026-12-02): the federal roster minus everyone with a
+    Season 3 outcome; the rest split by what the source store holds (a record not yet searched, nothing, a search
+    already logged); and every US bill in their findings on the topic, refusing one the store does not hold."""
+    os.makedirs(t)
+    rows = [['A', 'Ann Able', 'o1', 'federal', 'AK', 'sitting', '', '', 'Senator'], ['B', 'Bo Bee', 'o2', 'federal', '', 'sitting', '', '', 'Vice President'],
+            ['C', 'Cy Cee', 'o3', 'federal', 'AL', 'sitting', '', '', 'Candidate for U.S. Senate — Alabama'], ['D', 'Di Done', 'o4', 'federal', 'AZ', 'sitting', '', '', 'Representative'],
+            ['E', 'Ed Ess', 'o5', 'state', 'AK', 'sitting', '', '', 'State Senator']]
+    with open(f'{t}/roster.tsv', 'w', newline='') as fh:
+        w = csv.writer(fh, delimiter='\t'); w.writerow(ROSTER_COLS); w.writerows(rows)
+    # db:ro --json output, npm's banner included
+    open(f'{t}/done.json', 'w').write('\n> x@0.1.0 db:ro\n> tsx scripts/db-ro.ts\n\n' + json.dumps([{'politician_id': 'D', 'outcome': 'seated', 'researched_on': '2026-11-01'}]))
+    r = run('federal_setup.py', 'remaining', '--roster', f'{t}/roster.tsv', '--done', f'{t}/done.json', '--out-roster', f'{t}/us-roster.tsv', '--out-ids', f'{t}/us-ids.txt')
+    assert open(f'{t}/us-ids.txt').read().split() == ['A', 'B', 'C'], open(f'{t}/us-ids.txt').read()
+    assert [x['politician_id'] for x in csv.DictReader(open(f'{t}/us-roster.tsv'), delimiter='\t')] == ['A', 'B', 'C']
+    assert 'congress 1' in r.stdout and 'executive 1' in r.stdout and 'candidate office 1' in r.stdout and 'already done 1' in r.stdout, r.stdout
+    st = f'{t}/store'; os.makedirs(f'{st}/findings'); os.makedirs(f'{st}/instruments/federal')
+    rec = lambda i, topic='gun-policy': {'kind': 'record', 'instrument_id': i, 'topic_keys': [topic], 'act': 'yea'}
+    json.dump({'findings': [rec('US-HR-8-2021'), rec('US-S-9-2025'), rec('US-HR-1-2025', 'voting-rights')], 'searches': []}, open(f'{st}/findings/A.json', 'w'))
+    json.dump({'findings': [rec('US-HR-8-2021')], 'searches': [{'topic_key': 'gun-policy', 'season': 3, 'at': '2026-11-01T00:00:00Z'}]}, open(f'{st}/findings/C.json', 'w'))
+    run('federal_setup.py', 'split', '--ids', f'{t}/us-ids.txt', '--topic', 'gun-policy', '--season', '3', '--store', st, '--out', f'{t}/split')
+    got = {n: open(f'{t}/split/{n}-ids.txt').read().split() for n in ('record', 'norecord', 'searched')}
+    assert got == {'record': ['A'], 'norecord': ['B'], 'searched': ['C']}, got
+    json.dump({'id': 'US-HR-8-2021'}, open(f'{st}/instruments/federal/US-HR-8-2021.json', 'w'))
+    p = run('federal_setup.py', 'bills', '--ids', f'{t}/us-ids.txt', '--topic', 'gun-policy', '--store', st, '--out', f'{t}/bills.json', ok=False)
+    assert p.returncode == 2 and 'US-S-9-2025' in p.stdout + p.stderr and not os.path.exists(f'{t}/bills.json'), (p.returncode, p.stdout, p.stderr)
+    json.dump({'id': 'US-S-9-2025'}, open(f'{st}/instruments/federal/US-S-9-2025.json', 'w'))
+    run('federal_setup.py', 'bills', '--ids', f'{t}/us-ids.txt', '--topic', 'gun-policy', '--store', st, '--out', f'{t}/bills.json')
+    assert json.load(open(f'{t}/bills.json')) == ['US-HR-8-2021', 'US-S-9-2025'], 'the topic only, each bill once, sorted'
+
+
+def stage5_dir(t, groups, record_script=True):
+    S = f'{t}/stage5'; os.makedirs(f'{S}/batches', exist_ok=True)
+    prof = f'{t}/profile.json'
+    json.dump({'topic_key': 'tp', 'label': 'tp', 'research': t, 'stage5': S, 'control_groups': groups, 'record_script': record_script, 'sides': '1,2/3,4,5',
+               'search': {'subjects': ['a;'], 'words': ['w'], 'subject_examples': ['e']}}, open(prof, 'w'))
+    return S, prof
+
+
+@check
+def stage5_prompts_bill_table_reads_the_federal_store_and_federal_rulings_for_us(t):
+    """`--state us` is the federal unit: its bills are in instruments/federal, and its rulings are the {federal} ones."""
+    S, prof = stage5_dir(t, [], record_script=False)
+    json.dump({'topic_key': 'tp', 'codebook': 'v1', 'ladder_text': 'Question: "Q?"\n1. a\n2. b\n'}, open(f'{S}/coder-config.json', 'w'))
+    open(f'{S}/coder-rulings.md', 'w').write('## Every unit {all}\n- all rule\n\n## Congress {federal}\n- federal rule\n\n## Ohio {state:oh}\n- ohio rule\n')
+    wt = f'{t}/wt'; os.makedirs(f'{wt}/backend/data/source-store/instruments/federal'); tpl = f'{wt}/.claude/skills/season-topic-prep/templates'; os.makedirs(tpl)
+    shutil.copy(os.path.join(TOOLS, '..', '..', '..', '.claude', 'skills', 'season-topic-prep', 'templates', 'stage5-bill-table-prompt.md'), tpl)
+    json.dump({'id': 'US-HR-8-2021'}, open(f'{wt}/backend/data/source-store/instruments/federal/US-HR-8-2021.json', 'w'))
+    json.dump(['US-HR-8-2021'], open(f'{t}/bills.json', 'w'))
+    run('stage5_prompts.py', 'bill-table', '--profile', prof, '--state', 'us', '--state-name', 'the U.S. Congress', '--bills', f'{t}/bills.json', '--parts', '1', '--worktree', wt)
+    text = open(f'{S}/waves/us-billtable/part0.md').read()
+    assert 'instruments/federal' in text and 'state-us' not in text, 'the federal store'
+    assert 'federal rule' in text and 'all rule' in text and 'ohio rule' not in text, text
+
+
+@check
+def run_setup_federal_unit_prints_the_federal_set_up(t):
+    """`run_setup.py --unit federal`: roster minus the done (read-only), the store split, the bill list, the bill table."""
+    S, prof = stage5_dir(t, ['5,2:5'])
+    out = run('run_setup.py', '--profile', prof, '--unit', 'federal', '--print').stdout
+    for want in ('# step 1: roster', 'topic:stage5-roster', 'db:ro', 'federal_setup.py remaining', f'--out-ids {S}/batches/us-ids.txt', 'roster_sync.py',
+                 '# step 2: split', 'federal_setup.py split', '# step 3: bills', 'federal_setup.py bills',
+                 '# step 4: table', 'stage5_prompts.py bill-table', '--state us', '"the U.S. Congress"', 'bill_table.py check'):
+        assert want in out, (want, out)
+    for gone in ('scan_bills.py', 'link_check.py', 'sponsor_cover.py', 'state-us'): assert gone not in out, (gone, out)
+    assert run('run_setup.py', '--profile', prof, '--unit', 'federal', '--state', 'oh', '--print', ok=False).returncode != 0, '--unit federal or --state, not both'
+
+
+@check
+def run_state_federal_unit_runs_the_record_first_steps_with_the_federal_unit(t):
+    """`run_state.py --unit federal`: the same seven steps, for the unit `federal` and the folder name `us`."""
+    S, prof = stage5_dir(t, ['5,2:5'])
+    out = run('run_state.py', '--profile', prof, '--unit', 'federal', '--print').stdout
+    assert out.count('--unit federal') >= 3 and 'state:us' not in out, out
+    for want in (f'--ids {S}/batches/us-ids.txt', f'{S}/bill-table-us.json', 'search-briefs', '--state us', 'search_effect.py', '--units federal', '# step 7: check'):
+        assert want in out, (want, out)
+    st = run('run_state.py', '--profile', prof, '--unit', 'federal', '--status').stdout
+    assert st.startswith('REPORT us (tp)'), st
+
+
+@check
+def run_state_searches_everyone_then_codes_once_when_the_topic_has_no_control_groups(t):
+    """voting-rights has no control groups and no record script: no skip rule is approved, so every person is searched
+    and then coded once from all their findings (STAGE5.md sections 3 and 4). Until 2026-12-02 run_state.py refused
+    such a topic, at every level."""
+    S, prof = stage5_dir(t, [], record_script=False)
+    for unit in (['--state', 'xx'], ['--unit', 'federal']):
+        xx = 'xx' if unit[0] == '--state' else 'us'
+        out = run('run_state.py', '--profile', prof, *unit, '--print').stdout
+        assert '# step 1: search' in out and '# step 2: code' in out and '# step 3: check' in out and '# step 4' not in out, out
+        for gone in ('record-script', 'search_list.py', '--record-only', 'search_effect.py', '--bill-table'): assert gone not in out, (gone, out)
+        b = out.split('# step 2')[0]; c = out.split('# step 2')[1].split('# step 3')[0]
+        assert f'search-briefs' in b and f'--ids {S}/batches/{xx}-ids.txt' in b and 'stage5-find' in b and ' import ' in b, b
+        assert 'coder-inputs.ts' in c and f'--ids {S}/batches/{xx}-ids.txt' in c and f'--out {S}/code-briefs' in c and f'--codes {S}/codes' in c, c
+    open(f'{S}/bill-table-xx.json', 'w').write('{}')
+    assert f'--bill-table {S}/bill-table-xx.json' in run('run_state.py', '--profile', prof, '--state', 'xx', '--print').stdout, 'a table on disk is passed'
+    u = run('run_state.py', '--profile', prof, '--state', 'xx', '--print', '--until', 'code').stdout
+    assert '# step 2: code' in u and '# step 3' not in u, u
+    assert run('run_state.py', '--profile', prof, '--state', 'xx', '--print', '--until', 'record', ok=False).returncode != 0, 'no record step in this flow'
+    open(f'{t}/ids.txt', 'w').write('p1\n')
+    r = run('run_state.py', '--profile', prof, '--state', 'xx', '--print', '--round', 'r1', '--ids', f'{t}/ids.txt').stdout
+    assert 'coder-inputs.ts' in r and '--record-only' not in r and f'--codes {S}/codes' in r, r
+
+
+@check
+def search_everyone_skips_people_already_searched_for_the_topic_this_season(t):
+    """The first full federal finish (2026-12-02) found 11 people with a search logged for the topic but no outcome yet;
+    the search-everyone flow briefed them again. A search counts only for this topic AND this season: another topic's
+    search, a Season 2 search, or a search whose words merely name the topic does not."""
+    st = f'{t}/store/findings'; os.makedirs(st)
+    srch = lambda topic, season, subjects=(): {'topic_key': topic, 'season': season, 'subjects': list(subjects), 'places': [], 'found': 0, 'at': '2026-11-01T00:00:00Z', 'by': 'x'}
+    json.dump({'findings': [], 'searches': [srch('tp', 3)]}, open(f'{st}/A.json', 'w'))                       # searched: skip
+    json.dump({'findings': [], 'searches': [srch('tp', 2)]}, open(f'{st}/B.json', 'w'))                       # last season: search
+    json.dump({'findings': [], 'searches': [srch('other', 3, ['tp laws'])]}, open(f'{st}/C.json', 'w'))      # another topic naming it: search
+    json.dump({'findings': [{'kind': 'record', 'topic_keys': ['tp']}], 'searches': []}, open(f'{st}/D.json', 'w'))  # a record, no search: search
+    # F: only an identity check (subjects only roll calls / sponsor lists, sourceStore.ts searchedFor): search
+    json.dump({'findings': [{'kind': 'record', 'topic_keys': ['tp']}], 'searches': [srch('tp', 3, ['roll calls', 'sponsor lists'])]}, open(f'{st}/F.json', 'w'))
+    # G: an identity check and a real search: skip
+    json.dump({'findings': [], 'searches': [srch('tp', 3, ['roll calls']), srch('tp', 3, ['voter ID'])]}, open(f'{st}/G.json', 'w'))
+    open(f'{t}/ids.txt', 'w').write('A\nB\nC\nD\nE\nF\nG\n')                                          # E: no store file: search
+    r = run('searched.py', '--ids', f'{t}/ids.txt', '--topic', 'tp', '--season', '3', '--store', f'{t}/store', '--out', f'{t}/to-search.txt')
+    assert open(f'{t}/to-search.txt').read().split() == ['B', 'C', 'D', 'E', 'F'], open(f'{t}/to-search.txt').read()
+    assert 'already searched 2' in r.stdout and 'to search 5' in r.stdout, r.stdout
+    # the federal set-up's split reads a search the same way
+    run('federal_setup.py', 'split', '--ids', f'{t}/ids.txt', '--topic', 'tp', '--season', '3', '--store', f'{t}/store', '--out', f'{t}/split')
+    got = {n: open(f'{t}/split/{n}-ids.txt').read().split() for n in ('record', 'norecord', 'searched')}
+    assert got == {'record': ['D', 'F'], 'norecord': ['B', 'C', 'E'], 'searched': ['A', 'G']}, got
+    # run_state's search step briefs only the people left
+    S, prof = stage5_dir(f'{t}/rs', [], record_script=False)
+    json.dump({'topic_key': 'tp', 'season': 3, 'codebook': 'v1', 'ladder_text': 'Question: "Q?"\n1. a\n'}, open(f'{S}/coder-config.json', 'w'))
+    out = run('run_state.py', '--profile', prof, '--state', 'xx', '--print').stdout
+    b = out.split('# step 2')[0]; c = out.split('# step 2')[1]
+    assert f'searched.py --ids {S}/batches/xx-ids.txt --topic tp --season 3' in b and f'--out {S}/xx/search-ids.txt' in b, b
+    assert f'search-briefs' in b and f'--ids {S}/xx/search-ids.txt' in b, b
+    assert f'--ids {S}/batches/xx-ids.txt' in c, 'everyone is still coded'
+
+
+
+@check
+def next_step_self_test_passes(t):
+    """next_step.py's positive control (a fake topic folder walks every stage; each stage file removed alone must be
+    reported) runs with the other checks, so a change to desk.py's picker or a stage file name that breaks it shows here."""
+    r = run('next_step.py', '--self-test', ok=False)
+    assert r.returncode == 0 and 'all checks pass' in r.stdout, r.stdout + r.stderr
 
 fails = 0
 with tempfile.TemporaryDirectory() as root:

@@ -1,0 +1,70 @@
+{
+ "fetched_at": "2026-12-04T01:52:18.945Z",
+ "url": "https://www.indy.gov/api/v1/indy_find_proposals?year=2026&councillor=Masquelier",
+ "data": [
+  {
+   "error": null,
+   "code": 0,
+   "id": 19668,
+   "status": "Cancelled Business",
+   "digest": "authorizes a speed limit reduction to 25 miles per hour in an area ...",
+   "committee_name": "Public Works Committee",
+   "initiator": "Department of Public Works",
+   "ordinance_number": 71,
+   "proposal_number": 311,
+   "proposal_type": "General Ordinance",
+   "action_list": [
+    {
+     "action_date": "2026-11-02",
+     "action_description": "Adopted 24-0",
+     "action_type": "Council"
+    }
+   ],
+   "document_list": [
+    {
+     "error": null,
+     "code": 0,
+     "id": 19668,
+     "name": "PROP26-311",
+     "type": 1,
+     "last_modified": "2026-10-05T07:56:04",
+     "content_type": "application/pdf",
+     "has_content": true,
+     "content_description": "PDF Document",
+     "content_link": "/api/v1/indy_proposal_document?id=19668&name=PROP26-311&type=1&content_type=application%2Fpdf"
+    }
+   ],
+   "introduced": "2026-10-05",
+   "sponsors": "Councilor Evans\nCouncilor Masquelier"
+  },
+  {
+   "error": null,
+   "code": 0,
+   "id": 19705,
+   "status": "Final Adoption",
+   "digest": "approves a payment in lieu of taxes (PILOT) as provided in IC ...",
+   "committee_name": "Metropolitan and Economic Development Committee",
+   "initiator": "Department of Metropolitan Development",
+   "ordinance_number": 0,
+   "proposal_number": 349,
+   "proposal_type": "Special Ordinance",
+   "action_list": [],
+   "document_list": [
+    {
+     "error": null,
+     "code": 0,
+     "id": 19705,
+     "name": "PROP26-349",
+     "type": 1,
+     "last_modified": "2026-10-27T15:18:20",
+     "content_type": "application/pdf",
+     "has_content": true,
+     "content_description": "PDF Document",
+     "content_link": "/api/v1/indy_proposal_document?id=19705&name=PROP26-349&type=1&content_type=application%2Fpdf"
+    }
+   ],
+   "introduced": "2026-11-02",
+   "sponsors": "Councilor Masquelier"
+  }
+ ]
+}

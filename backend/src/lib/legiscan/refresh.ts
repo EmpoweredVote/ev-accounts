@@ -11,21 +11,39 @@
  *
  * One failing state does not stop the others. The job throws at the end if any state had
  * errors, so Render marks the run failed. ev-cto decision 0031.
+ *
+ * A LegiScan session the session crosswalk (backend/data/bill-history/session-crosswalk.tsv) marks
+ * `openstates` is never loaded: it has moved to Open States, and loading it would re-create the rows the
+ * swap migration deleted (ADR 0010 § 3).
+ *
+ * Every scheduled run (not a dry run, not a LEGISCAN_STATES pick) writes one row to ops.job_run_log
+ * (job = 'legiscan', CA_0446) before it returns or throws: how many states it set out to load, how
+ * many finished without an error, and which failed. The bill tables change only when a dataset
+ * changed, so they cannot tell a quiet off-season week from a dead one; this row can. job-health
+ * reads it: no row in 9 days, or two runs in a row that loaded no state (rule (i)), is an alert.
+ * On 2026-11-22 and 2026-11-29 every state failed and only Render's failure email said so.
  */
-import { MONTHLY_QUERY_CAP, readQueriesThisMonth } from './client.js';
+import { pool } from '../db.js';
+import { MONTHLY_QUERY_CAP, readQueriesThisMonth, useProductionShare } from './client.js';
 import { STATE_NAMES, type SessionLabel } from './helpers.js';
 import { emptyResult, importState, statesWithLegislators } from './importer.js';
+import { legiscanSessionsHandedToOpenStates, loadCrosswalk } from '../openstates/crosswalk.js';
 
 const truthy = (v: string | undefined) => !!v && !['0', 'false', 'no', ''].includes(v.toLowerCase());
 
 export async function runLegiscanRefresh(): Promise<ReturnType<typeof emptyResult>> {
   const apiKey = process.env.LEGISCAN_API_KEY;
   if (!apiKey) throw new Error('LEGISCAN_API_KEY is not set');
+  useProductionShare(); // the weekly job, not research (CA_0459)
 
   const dryRun = truthy(process.env.LEGISCAN_DRY_RUN);
   const force = truthy(process.env.LEGISCAN_FORCE);
   const sessions = (process.env.LEGISCAN_SESSIONS ?? 'current,previous')
     .split(',').map((s) => s.trim()).filter(Boolean) as SessionLabel[];
+
+  // Sessions that moved to Open States are never loaded again (ADR 0010 § 3). A crosswalk that will not
+  // parse stops the run before any state: loading without it could re-create rows a swap deleted.
+  const handedToOpenStates = legiscanSessionsHandedToOpenStates(loadCrosswalk());
 
   const states = process.env.LEGISCAN_STATES
     ? process.env.LEGISCAN_STATES.split(',').map((s) => s.trim().toUpperCase()).filter(Boolean)
@@ -36,16 +54,19 @@ export async function runLegiscanRefresh(): Promise<ReturnType<typeof emptyResul
   console.info(`[legiscan] ${states.length} states${dryRun ? ' (dry run)' : ''}: ${states.join(' ')}`);
   const total = emptyResult();
   const failed: string[] = [];
+  let loaded = 0;
 
   for (const state of states) {
     try {
-      const r = await importState(apiKey, state, { dryRun, force, sessions });
+      const r = await importState(apiKey, state, { dryRun, force, sessions, handedToOpenStates });
       total.bridgeRows += r.bridgeRows; total.bills += r.bills; total.votes += r.votes;
       total.cosponsors += r.cosponsors; total.committees += r.committees;
       total.sessionsSkipped += r.sessionsSkipped;
       if (r.errors.length) {
         failed.push(state);
         console.error(`[legiscan] ${state}: ${r.errors.length} errors, first: ${r.errors.slice(0, 3).join(' | ')}`);
+      } else {
+        loaded++;
       }
     } catch (err) {
       failed.push(state);
@@ -54,7 +75,17 @@ export async function runLegiscanRefresh(): Promise<ReturnType<typeof emptyResul
     }
   }
 
-  const used = await readQueriesThisMonth();
+  const used = await readQueriesThisMonth().catch((err) => {
+    console.error(`[legiscan] could not read the query counter: ${(err as Error).message}`);
+    return null;
+  });
+  if (!dryRun && !process.env.LEGISCAN_STATES) {
+    await recordRun(failed.length === 0, {
+      states: states.length, loaded, failed_states: failed,
+      sessions_unchanged: total.sessionsSkipped, bills: total.bills, votes: total.votes,
+      queries_this_month: used,
+    });
+  }
   console.info(
     `[legiscan] done: ${total.bills} bills, ${total.votes} vote rows, ${total.cosponsors} cosponsors, ` +
     `${total.sessionsSkipped} sessions unchanged. Queries this month: ${used}/${MONTHLY_QUERY_CAP}. ` +
@@ -62,4 +93,13 @@ export async function runLegiscanRefresh(): Promise<ReturnType<typeof emptyResul
   );
   if (failed.length) throw new Error(`legiscan refresh had problems in: ${failed.join(', ')}`);
   return total;
+}
+
+/** One row per run for job-health. A failed write is logged, never thrown: it must not hide the run's own result. */
+async function recordRun(ok: boolean, metrics: Record<string, unknown>): Promise<void> {
+  try {
+    await pool.query(`INSERT INTO ops.job_run_log (job, ok, metrics) VALUES ('legiscan', $1, $2::jsonb)`, [ok, JSON.stringify(metrics)]);
+  } catch (err) {
+    console.error(`[legiscan] could not write ops.job_run_log: ${(err as Error).message}`);
+  }
 }

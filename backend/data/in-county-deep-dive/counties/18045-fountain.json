@@ -1,0 +1,162 @@
+{
+  "fips": "18045",
+  "county": "Fountain",
+  "read": "2026-11-28",
+  "website": "https://www.fountaincounty.net",
+  "sources": {
+    "commissioners": "fountaincounty.net/1231/Commissioners: \"Aaron Fruits President/Commissioner\", \"KW Rice Vice President\", \"Tim Shumaker Secretary/County Commissioner - District 3\" (only Shumaker's district is stated; the others are the districts they won)",
+    "council": "fountaincounty.net/1236/County-Council: \"Kelly Carlson President\", \"Jeff Fishero Vice President\", \"Jim McKee Member\", \"Todd Hegg Member\", \"Denise Crowder Member\", \"Jeff Carver Member\", \"Dudley Cruea Member\" (no districts on the page; districts are the ones each won)",
+    "directory": "fountaincounty.net/m/directory/employee?eid=N (staff directory, name | title | department): eid=28 \"Amber Roarks | Assessor | Assessor\", eid=35 \"Patty Smith | Fountain County Clerk | Clerk / Clerk of Courts\", eid=42 \"Kim Johnson | Auditor | Auditor\", eid=32 \"Kayla Holt | Coroner | Coroner\", eid=37 \"Nikki Allen | Recorder | Recorder\", eid=46 \"Tiffany Wells | Treasurer | Treasurer\"",
+    "office": "the office's own page on fountaincounty.net (/1271/Sheriff, /1247/Treasurer), which names the officeholder",
+    "plan": "fountaincounty.net/1256/Plan-Commission member list: \"Open, County Surveyor (Elected) Term Expires: N/A\"",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"61st Judicial Circuit ( Fountain County) / Prosecutor: Daniel L. Askren\""
+  },
+  "seats": [
+    {
+      "kind": "commissioner",
+      "district": "1",
+      "holder": "Aaron Fruits",
+      "src": "commissioners"
+    },
+    {
+      "kind": "commissioner",
+      "district": "2",
+      "holder": "KW Rice",
+      "alt": [
+        "Kenneth KW Rice"
+      ],
+      "src": "commissioners"
+    },
+    {
+      "kind": "commissioner",
+      "district": "3",
+      "holder": "Tim Shumaker",
+      "alt": [
+        "TIMOTHY A. SHUMAKER"
+      ],
+      "src": "commissioners"
+    },
+    {
+      "kind": "council",
+      "district": "1",
+      "holder": "Jeff Fishero",
+      "alt": [
+        "JEFFREY L. FISHERO",
+        "Jeffrey L Fishero"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "2",
+      "holder": "Dudley Cruea",
+      "how": "appointed",
+      "src": "council",
+      "quote": "the council page lists \"Dudley Cruea Member\" and no longer lists Dale A. White, the 2022 District 2 winner (no reason given). The page gives no districts: District 2 is inferred because Cruea is the only member not elected in 2022/2024 and he won District 2 on 2026-11-03"
+    },
+    {
+      "kind": "council",
+      "district": "3",
+      "holder": "Denise Crowder",
+      "alt": [
+        "DENISE A. CROWDER"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "4",
+      "holder": "Jim McKee",
+      "alt": [
+        "JAMES S MCKEE"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Jeff Carver",
+      "alt": [
+        "Jeffrey C Carver"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Kelly Carlson",
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Todd Hegg",
+      "src": "council"
+    },
+    {
+      "kind": "assessor",
+      "holder": "Amber Roarks",
+      "how": "appointed",
+      "src": "directory",
+      "quote": "directory eid=28: \"Amber Roarks | Assessor | Assessor\" (the department's only other staff are a data-entry clerk and GIS coordinator); the 2022 winner, Melissa M. Griffin, is in no directory entry (no reason given). Roarks also won the seat 2026-11-03. Reviewer: the title could in principle be a staff 'assessor' — no page says 'County Assessor' outright"
+    },
+    {
+      "kind": "auditor",
+      "holder": "Kim Johnson",
+      "src": "directory"
+    },
+    {
+      "kind": "clerk",
+      "holder": "Patty Smith",
+      "alt": [
+        "PATRICIA M. (PATTY) SMITH"
+      ],
+      "src": "directory"
+    },
+    {
+      "kind": "coroner",
+      "holder": "Kayla Holt",
+      "alt": [
+        "Kayla A Holt"
+      ],
+      "src": "directory"
+    },
+    {
+      "kind": "recorder",
+      "holder": "Nikki Allen",
+      "alt": [
+        "NICOLE M. (Nikki) ALLEN"
+      ],
+      "src": "directory"
+    },
+    {
+      "kind": "sheriff",
+      "holder": "Terry R. Holt",
+      "alt": [
+        "TERRY R. HOLT"
+      ],
+      "src": "office",
+      "quote": "/1271/Sheriff: \"Sheriff Terry R. Holt\""
+    },
+    {
+      "kind": "treasurer",
+      "holder": "Tiffany Wells",
+      "alt": [
+        "Tiffany Grubb-Wells"
+      ],
+      "src": "office",
+      "quote": "/1247/Treasurer: \"Tiffany Wells Treasurer\""
+    },
+    {
+      "kind": "prosecutor",
+      "holder": "Daniel L. Askren",
+      "src": "prosecutor"
+    }
+  ],
+  "omit": [
+    {
+      "kind": "surveyor",
+      "why": "the Plan Commission roster lists the elected County Surveyor seat as \"Open\" (nobody won it in 2022 or 2024; minutes cite Deckard Engineering acting as surveyor). Nikki Allen, now the recorder, won it 2026-11-03: create the office and seat her from 2027-01-01 in January"
+    }
+  ]
+}

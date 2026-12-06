@@ -1,0 +1,52 @@
+{
+  "politician_id": "2c2b5fe6-2638-4a04-9eef-70148759590f",
+  "findings": [
+    {
+      "id": "83ee544b3b8b7882dc7bc8e7178391843dad0b56c96089ad0fcbe91871b688e4",
+      "kind": "own-words",
+      "url": "https://www.trentformaine.com",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "I generally prefer to stay out of the spotlight and do some gardening, go to the gun range, or take care of the chickens I finally got.",
+      "note": "Campaign site 'About' text. He mentions going to the gun range as a personal pastime. No policy position stated.",
+      "subjects": [
+        "general statement on guns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-01T22:31:19.403Z",
+        "method": "webfetch"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "general statement on guns",
+        "gun rights",
+        "ban on assault-style guns",
+        "check every gun buyer",
+        "carry a gun without a permit",
+        "red-flag orders"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "campaign site https://www.trentformaine.com (read: one page with about and issues text; one passing mention of gun range, no policy)",
+        "blocked: https://ballotpedia.org/Trent_Vellella",
+        "blocked: https://www.maine.gov/housedems/",
+        "Maine AFL-CIO candidate profile (identifies him as the District 49 House candidate; nothing on the subject)",
+        "two web searches on name plus firearms words (nothing on him)",
+        "sponsor list: covered by bulk bill data",
+        "not reviewed: Press Herald voter guide page for him (404 at guessed address)"
+      ],
+      "found": 1,
+      "at": "2026-12-01T22:31:19.403Z",
+      "by": "source-collector"
+    }
+  ]
+}

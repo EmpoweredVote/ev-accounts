@@ -8,8 +8,20 @@ import request from 'supertest';
 // in transitively and — without these mocks — supabase.js's env.js validation calls
 // process.exit(1) in a test environment with no real Supabase/DB env vars configured.
 // Mocking db.js/supabase.js here follows the essentialsService.test.ts convention.
+// The email helper loads env.js; admin code now uses it for real addresses (R4).
+vi.mock('../lib/accountEmail.js', () => ({ withShownEmails: async (r: unknown[]) => r, resolveShownEmail: async () => '', findAccountIdByEmail: async () => null, getAccountEmail: async () => null }));
 vi.mock('../lib/db.js', () => ({ pool: { query: vi.fn() } }));
-vi.mock('../lib/supabase.js', () => ({ supabaseAdmin: {}, adminRpc: vi.fn() }));
+// supabaseAdmin.from().insert() answers the audit-log write in the account-deletion tests below.
+vi.mock('../lib/supabase.js', () => ({
+  supabaseAdmin: { from: () => ({ insert: async () => ({ error: null }) }) },
+  adminRpc: vi.fn(),
+}));
+// Account deletion (decision 2026-12-04): the admin route goes through the one deletion module.
+const { mockDeleteAccountCompletely } = vi.hoisted(() => ({ mockDeleteAccountCompletely: vi.fn() }));
+vi.mock('../lib/accountDeletion.js', () => ({ deleteAccountCompletely: mockDeleteAccountCompletely }));
+// The promote route's sign-up-redesign branch (admin.promoteInvite.test.ts) imports these; both load env.js.
+vi.mock('../lib/signupRedesign.js', () => ({ isSignupRedesignEnabled: () => false }));
+vi.mock('../lib/connectInvite.js', () => ({ inviteToConnect: vi.fn() }));
 
 vi.mock('../middleware/auth.js', () => ({
   requireAuth: (_req: unknown, _res: unknown, next: () => void) => next(),
@@ -430,5 +442,67 @@ describe('the audit log must not undo a save (review I10)', () => {
       .send({ status: 'keep', chosenTitle: 'File:A.jpg', verticalAnchor: 0.35, focus: '50% 30%', captionSighted: false });
     expect(res.status).toBe(200);
     expect(res.body.focus).toBe('50% 30%');
+  });
+});
+
+describe('DELETE /api/admin/accounts/:userId — one deletion module (decision 2026-12-04)', () => {
+  // The shared app's requireAuth mock sets no user id; this one does, so SELF_DELETE can be tested.
+  const asAdmin = express();
+  asAdmin.use(express.json());
+  asAdmin.use((req, _res, next) => { (req as unknown as { userId: string }).userId = 'admin-1'; next(); });
+  asAdmin.use('/api/admin', adminRouter);
+
+  beforeEach(() => {
+    mockDeleteAccountCompletely.mockReset();
+    mockDeleteAccountCompletely.mockResolvedValue({ nameErased: true, workosDeleted: true, emailSent: true });
+  });
+
+  it('admin delete calls deleteAccountCompletely with the target id', async () => {
+    const res = await request(asAdmin).delete('/api/admin/accounts/member-9');
+    expect(res.status).toBe(200);
+    expect(mockDeleteAccountCompletely).toHaveBeenCalledTimes(1);
+    expect(mockDeleteAccountCompletely.mock.calls[0][0]).toBe('member-9');
+    // An admin removal sends no "deleted, as you asked" email.
+    expect(mockDeleteAccountCompletely.mock.calls[0][2]).toEqual({ notify: false });
+  });
+
+  it('self-delete still 400, and nothing is deleted', async () => {
+    const res = await request(asAdmin).delete('/api/admin/accounts/admin-1');
+    expect(res.status).toBe(400);
+    expect(mockDeleteAccountCompletely).not.toHaveBeenCalled();
+  });
+
+  it('a user Supabase does not know still 404', async () => {
+    mockDeleteAccountCompletely.mockRejectedValueOnce(Object.assign(new Error('x'), { code: 'NOT_FOUND' }));
+    const res = await request(asAdmin).delete('/api/admin/accounts/nobody');
+    expect(res.status).toBe(404);
+  });
+
+  it('a blocked deletion → 409 naming the tables that hold rows', async () => {
+    mockDeleteAccountCompletely.mockRejectedValueOnce(Object.assign(new Error('x'), {
+      code: 'ACCOUNT_DELETE_BLOCKED', tables: ['inform.politician_answers', 'public.role_audit_log'],
+    }));
+    const res = await request(asAdmin).delete('/api/admin/accounts/member-9');
+    expect(res.status).toBe(409);
+    expect(res.body.code).toBe('ACCOUNT_DELETE_BLOCKED');
+    expect(res.body.error).toContain('inform.politician_answers');
+    expect(res.body.error).toContain('public.role_audit_log');
+    expect(res.body.tables).toEqual(['inform.politician_answers', 'public.role_audit_log']);
+  });
+
+  it('a failed blocker check → 500 BLOCKER_CHECK_FAILED', async () => {
+    mockDeleteAccountCompletely.mockRejectedValueOnce(Object.assign(new Error('x'), { code: 'BLOCKER_CHECK_FAILED' }));
+    vi.spyOn(console, 'error').mockImplementation(() => undefined);
+    const res = await request(asAdmin).delete('/api/admin/accounts/member-9');
+    expect(res.status).toBe(500);
+    expect(res.body.code).toBe('BLOCKER_CHECK_FAILED');
+  });
+
+  it('a failed step → 500 with its code', async () => {
+    mockDeleteAccountCompletely.mockRejectedValueOnce(Object.assign(new Error('x'), { code: 'ERASE_FAILED' }));
+    vi.spyOn(console, 'error').mockImplementation(() => undefined);
+    const res = await request(asAdmin).delete('/api/admin/accounts/member-9');
+    expect(res.status).toBe(500);
+    expect(res.body.code).toBe('ERASE_FAILED');
   });
 });

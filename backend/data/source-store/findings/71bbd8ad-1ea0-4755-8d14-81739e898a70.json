@@ -203,7 +203,60 @@
           "sha256": "95185f4a5c7c37da887508b555479b8b28775fc3efccb7d836ea8274dfa43927"
         }
       }
+    },
+    {
+      "id": "40fb9abfeab8f6ac1c6ee3ff31c3246ee2b67f2533469b545b7807e089ceccf3",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/94/2025/0/HF/1212?body=House",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-1212-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of MN-HF-1212-2025 (Open States sponsor list): HF1212 (2025-2026 Regular): Secretary of state required to amend rules to recognize a medical bill as proof of residence on election day, and rulemaking authorized..",
+      "subjects": [
+        "medical bill accepted as proof of residence on election day"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0), 2025-02-19; official copy, https://www.revisor.mn.gov/bills/94/2025/0/HF/1212/versions/0/ (Open States text id 90381459))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-HF-1212-2025.v0.html",
+          "sha256": "88a02e4e88f0291e751c28bbdb7ea9ee82564b1d1eb393add15c0d3305a16fbe"
+        }
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "no-ID voter fallback",
+        "mail-ballot ID",
+        "proof of citizenship to register or vote",
+        "voter-roll checks",
+        "election integrity laws"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "official House member page https://www.house.mn.gov/49A (read: confirms member of House district 49A, 2nd term; nothing on the subject)",
+        "official House news list https://www.house.mn.gov/members/profile/news/15630 (read; newsletters from 2025-2026 reviewed by title, four opened: nothing on the subject; the 2026-06-25 update only thanks the Secretary of State for a voter education event)",
+        "blocked: https://ballotpedia.org/Alex_Falconer",
+        "Wikipedia page https://en.wikipedia.org/wiki/Alex_Falconer_(American_politician) (nothing on the subject; lists only 2024 races, so 2026 ballot status not confirmed from it)",
+        "two news searches on name plus voter ID words (nothing tying him to the subject)",
+        "sponsor list: covered by bulk bill data",
+        "not reviewed: campaign site (none found)",
+        "not reviewed: 2026 election result or ballot listing (not found in searches)"
+      ],
+      "found": 0,
+      "at": "2026-12-03T23:40:11.520Z",
+      "by": "source-collector"
+    }
+  ]
 }

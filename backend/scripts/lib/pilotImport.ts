@@ -19,7 +19,7 @@
  */
 import { createHash } from 'node:crypto';
 import { existsSync, readFileSync, statSync } from 'node:fs';
-import { basename, dirname, join, relative, resolve } from 'node:path';
+import { basename, dirname, join, relative, resolve, sep } from 'node:path';
 import {
   DeadEndSchema, InstrumentIdSchema, InstrumentSchema, JurisdictionSchema, PersonSourcesSchema,
   type DeadEnd, type Instrument, type Jurisdiction, type PersonSources, type Provenance, type Vote,
@@ -100,10 +100,23 @@ function methodFromNote(note: unknown): Provenance['method'] {
   return 'unrecorded';
 }
 
+/**
+ * 🔴 A STORED PATH MUST NOT RECORD WHICH MACHINE WROTE IT. `path.relative` returns OS-native
+ * separators, and this value is persisted into `backend/data/source-store/` and COMMITTED. So a
+ * Windows runner would commit `equity-stage1\raw\vb\040825M.pdf` where a Mac runner commits
+ * `equity-stage1/raw/vb/040825M.pdf` — the same file, recorded two different ways, churning the
+ * diff and breaking any consumer that compares or looks up the string.
+ *
+ * Measured 2026-12-05: 0 of 10,536 committed store files carry a backslash path, so this has
+ * never fired — every import so far ran on macOS. It is latent, not historic, and the test that
+ * catches it has been failing on Windows the whole time.
+ */
+const toPosix = (p: string): string => p.split(sep).join('/');
+
 function provenance(label: string, file: string, method: Provenance['method'] = 'unrecorded', savedCopy?: string): Provenance {
   const p: Provenance = { fetched_by: `pilot-import (${label})`, fetched_at: mtimeIso(file), method };
   if (savedCopy && existsSync(savedCopy)) {
-    p.saved_copy = { path: relative(ctxRoot, resolve(savedCopy)), sha256: sha256File(savedCopy) };
+    p.saved_copy = { path: toPosix(relative(ctxRoot, resolve(savedCopy))), sha256: sha256File(savedCopy) };
   }
   return p;
 }

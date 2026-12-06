@@ -25,6 +25,14 @@ roll calls keep a null bill_id. Party is never stored.
 """
 import base64, collections, glob, json, os, re, subprocess, sys, zipfile
 
+# Bioguide ids from the id map only (ADR 0009 § 1, § 4): politicians.bioguide_id is a copy being retired, and a
+# `name` row is a lead, never a link. Copied in each script because `python3 -I` cannot import a sibling file;
+# memberIds.test.ts checks every copy against TRUSTED_BIOGUIDE_ROWS_SQL.
+TRUSTED_BIOGUIDE_SQL = (
+    "select politician_id, id_value as bioguide from essentials.legislative_politician_id_map "
+    "where id_type = 'bioguide' and match_method in ('seat', 'id_crosswalk', 'manual')"
+)
+
 def run_psql(cmd, **kw):
     """subprocess.run for psql that never prints the command (it holds the DB password)."""
     try:
@@ -94,13 +102,13 @@ ROLLBACK;
 
 def refresh(out, congress):
     """Download LegiScan's latest US dataset for one Congress into <out>/fresh/US-<session_id>/."""
-    key = os.environ['LEGISCAN_API_KEY']
-    def api(**q):
-        url = 'https://api.legiscan.com/?key=' + key + ''.join(f'&{k}={v}' for k, v in q.items())
-        r = subprocess.run(['curl', '-s', '--compressed', '-m', '600', url], capture_output=True, text=True)
-        return json.loads(r.stdout)
+    # Counted, research share (CA_0459): every LegiScan call goes through scripts/lib/legiscan_counted.py.
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'lib'))
+    from legiscan_counted import query
+    def api(op, **q):
+        return query(op, **q)
     sess = None
-    for d in api(op='getDatasetList', state='US').get('datasetlist', []):
+    for d in api('getDatasetList', state='US').get('datasetlist', []):
         m = re.match(r'(\d+)\w+ Congress', d.get('session_name', ''))
         if m and int(m.group(1)) == congress:
             sess = d
@@ -108,9 +116,7 @@ def refresh(out, congress):
         sys.exit(f'no LegiScan dataset for the {congress}th Congress')
     dest = os.path.join(out, 'fresh', f"US-{sess['session_id']}")
     os.makedirs(dest, exist_ok=True)
-    body = api(op='getDataset', id=sess['session_id'], access_key=sess['access_key'])
-    if body.get('status') != 'OK':
-        sys.exit('LegiScan getDataset failed')
+    body = api('getDataset', id=sess['session_id'], access_key=sess['access_key'])
     zpath = os.path.join(out, 'fresh', 'dataset.zip')
     open(zpath, 'wb').write(base64.b64decode(body['dataset']['zip']))
     with zipfile.ZipFile(zpath) as z:
@@ -130,9 +136,7 @@ def main():
         ds = refresh(out, congress)
     # member -> politician
     bg = collections.defaultdict(set)
-    for pid, g in psql("select id, bioguide_id from essentials.politicians where bioguide_id is not null and bioguide_id <> ''"):
-        bg[g].add(pid)
-    for pid, g in psql("select politician_id, id_value from essentials.legislative_politician_id_map where id_type='bioguide'"):
+    for pid, g in psql(TRUSTED_BIOGUIDE_SQL):
         bg[g].add(pid)
     lg = collections.defaultdict(set)
     for pid, v in psql("select politician_id, id_value from essentials.legislative_politician_id_map where id_type='legiscan'"):

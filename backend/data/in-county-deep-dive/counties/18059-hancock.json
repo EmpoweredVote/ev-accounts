@@ -1,0 +1,35 @@
+{
+  "fips": "18059", "county": "Hancock", "read": "2026-11-28", "website": "https://www.hancockin.gov",
+  "sources": {
+    "commissioners": "hancockin.gov/m/directory/department?did=41: \"Gary McDaniel District 2 Commissioner, President\", \"Bill Spalding District 3 Commissioner\", \"Jeannine Gray District 1 Commissioner, Vice-President\"",
+    "council": "hancockin.gov/m/directory/department?did=42: \"Scott Wooldridge District 4, President\", \"Keely Butrum At Large\", \"Kent Fisk At Large\", \"Robin Lowder At Large, Vice-President\", \"Mary Noe District 2\", \"James Shelby District 3\", \"Clark Smith District 1\"",
+    "directory": "hancockin.gov/m/directory/department?did=N (staff directory, name then title): did=7 \"Debra A. Carnes Assessor\", did=9 \"Mary P. Bowmer Auditor\", did=8 \"Lisa M. Lofgreen Clerk\", did=39 \"Rudolph Nylund III County Coroner\", did=32 \"Marcia Moore County Recorder\", did=38 \"Chad Coughenour Surveyor\", did=40 \"Jane L. Klemme Treasurer\"",
+    "sheriff": "hancockin.gov/411/Sheriff: \"Sheriff Brad Burkhart would like to welcome you to the Sheriff's Office website for Hancock County Indiana.\"",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"18th Judicial Circuit ( Hancock County) / Prosecutor: Brent E. Eaton\""
+  },
+  "seats": [
+    { "kind": "commissioner", "district": "1", "holder": "Jeannine Gray", "src": "commissioners" },
+    { "kind": "commissioner", "district": "2", "holder": "Gary McDaniel", "alt": ["Gary Mcdaniel"], "src": "commissioners" },
+    { "kind": "commissioner", "district": "3", "holder": "Bill Spalding", "src": "commissioners" },
+    { "kind": "council", "district": "1", "holder": "Clark Smith", "how": "appointed", "src": "council",
+      "quote": "council directory: \"Clark Smith District 1\"; the 2022 winner, Jeannine Gray, was elected commissioner District 1 in 2024 (commissioners directory: \"Jeannine Gray District 1 Commissioner\"). Smith also won the seat 2026-11-03" },
+    { "kind": "council", "district": "2", "holder": "Mary Noe", "alt": ["Mary A Noe"], "src": "council" },
+    { "kind": "council", "district": "3", "holder": "James Shelby", "alt": ["Jim Shelby"], "src": "council" },
+    { "kind": "council", "district": "4", "holder": "Scott Wooldridge", "alt": ["J Scott Wooldridge", "J. Scott Wooldridge"], "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Kent Fisk", "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Robin Lowder", "alt": ["Robin D Lowder"], "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Keely Butrum", "how": "appointed", "src": "council",
+      "quote": "council directory: \"Keely Butrum At Large\"; the 2024 at-large winner John D Jessup is not listed (the page does not say why he left)" },
+    { "kind": "assessor", "holder": "Debra A. Carnes", "alt": ["Debra A Carnes"], "how": "appointed", "src": "directory",
+      "quote": "did=7 (Assessor): \"Debra A. Carnes Assessor\"; the 2022 winner was Katie Molinder (no reason given). Carnes was elected auditor in 2022 and won assessor 2026-11-03" },
+    { "kind": "auditor", "holder": "Mary P. Bowmer", "how": "appointed", "src": "directory",
+      "quote": "did=9 (Auditor): \"Mary P. Bowmer Auditor\"; the 2022 winner, Debra A Carnes, is now listed as Assessor (did=7). Bowmer also won the seat 2026-11-03" },
+    { "kind": "clerk", "holder": "Lisa M. Lofgreen", "alt": ["Lisa Eberhardt Lofgreen"], "src": "directory" },
+    { "kind": "coroner", "holder": "Rudolph Nylund III", "alt": ["Rudolph A Nylund III", "Rudy Nylund"], "src": "directory" },
+    { "kind": "recorder", "holder": "Marcia Moore", "alt": ["Marcia R Moore"], "src": "directory" },
+    { "kind": "sheriff", "holder": "Brad Burkhart", "src": "sheriff" },
+    { "kind": "surveyor", "holder": "Chad Coughenour", "alt": ["Chad E Coughenour"], "src": "directory" },
+    { "kind": "treasurer", "holder": "Jane L. Klemme", "alt": ["Jane Klemme"], "src": "directory" },
+    { "kind": "prosecutor", "holder": "Brent E. Eaton", "alt": ["Brent E Eaton"], "src": "prosecutor" }
+  ]
+}

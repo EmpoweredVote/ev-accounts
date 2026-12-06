@@ -4,6 +4,10 @@ export async function sendEmail(opts: {
   to: string | string[];
   subject: string;
   html: string;
+  /** Plain-text version of the same words, for readers that do not show HTML. */
+  text?: string;
+  /** Where a reply goes. The sender stays noreply@, which cannot receive mail. */
+  replyTo?: string;
 }): Promise<boolean> {
   if (!RESEND_API_KEY) {
     console.warn('[emailService] RESEND_API_KEY not set — skipping email:', opts.subject);
@@ -22,6 +26,8 @@ export async function sendEmail(opts: {
         to: opts.to,
         subject: opts.subject,
         html: opts.html,
+        ...(opts.text !== undefined ? { text: opts.text } : {}),
+        ...(opts.replyTo !== undefined ? { reply_to: opts.replyTo } : {}),
       }),
     });
 

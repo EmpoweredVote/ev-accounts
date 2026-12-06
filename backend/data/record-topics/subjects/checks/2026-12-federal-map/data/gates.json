@@ -1,0 +1,47 @@
+{
+ "as drafted": {
+  "tags_kept": 1394,
+  "right": 632,
+  "precision": 0.453,
+  "weighted_precision": 0.496,
+  "share_of_right_tags_kept": 1.0,
+  "bills_keeping_a_subject": 1.0,
+  "bills_all_kept_right": 0.207
+ },
+ "two or more terms agree": {
+  "tags_kept": 235,
+  "right": 174,
+  "precision": 0.74,
+  "weighted_precision": 0.712,
+  "share_of_right_tags_kept": 0.275,
+  "bills_keeping_a_subject": 0.381,
+  "bills_all_kept_right": 0.275
+ },
+ "matches the policy area": {
+  "tags_kept": 714,
+  "right": 410,
+  "precision": 0.574,
+  "weighted_precision": 0.612,
+  "share_of_right_tags_kept": 0.649,
+  "bills_keeping_a_subject": 0.824,
+  "bills_all_kept_right": 0.372
+ },
+ "two or more terms, or matches the policy area": {
+  "tags_kept": 777,
+  "right": 445,
+  "precision": 0.573,
+  "weighted_precision": 0.587,
+  "share_of_right_tags_kept": 0.704,
+  "bills_keeping_a_subject": 0.852,
+  "bills_all_kept_right": 0.368
+ },
+ "two or more terms, and matches the policy area": {
+  "tags_kept": 172,
+  "right": 139,
+  "precision": 0.808,
+  "weighted_precision": 0.769,
+  "share_of_right_tags_kept": 0.22,
+  "bills_keeping_a_subject": 0.307,
+  "bills_all_kept_right": 0.247
+ }
+}

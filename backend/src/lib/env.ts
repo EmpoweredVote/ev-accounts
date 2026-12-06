@@ -21,6 +21,12 @@ const envSchema = z.object({
   // with no other job. Rotating it only changes tokens issued from then on --
   // computeRaceMatch matches on quote_id and never reads the token.
   READRANK_TOKEN_SECRET: z.string().min(1),
+  // ANALYTICS_ID_SECRET: HMAC secret for the id the apps pass to PostHog identify() (ev-cto
+  // P10-02, decided 2026-12-04; see lib/analyticsId.ts). An independent random secret with
+  // no other job -- never point it at an API key or reuse READRANK_TOKEN_SECRET. Optional so
+  // the API boots without it: absent = /api/account/me returns analytics_id: null and the apps
+  // send no identify at all. Rotating it re-keys every signed-in person in PostHog.
+  ANALYTICS_ID_SECRET: z.string().optional(),
   DATABASE_URL: z.string().min(1),
   // CIVIC_SPACES_DATABASE_URL: connection string for the folded Civic Spaces slice-assignment
   // module (engine consolidation — ev-cto decision 0018). It authenticates as a DEDICATED,
@@ -127,6 +133,11 @@ const envSchema = z.object({
   // the UI AuthKit-only, new signups could not sign in; with this true and the
   // UI classic-only, they could not either.
   AUTHKIT_PRIMARY: z.enum(['true', 'false']).default('false'),
+  // SIGNUP_REDESIGN: the ONE flag for the redesigned sign-up flow (Inform + Connect,
+  // D1-D39). Default 'false' = every /api/signup/* route (except /config) answers 404 and
+  // POST /api/auth/signup behaves exactly as before. Pair with VITE_SIGNUP_REDESIGN in admin/
+  // and app/. Do not flip in production until the Phase 6 go-live checklist is done.
+  SIGNUP_REDESIGN: z.enum(['true', 'false']).default('false'),
   // EV_ROLE selects what THIS process does (job/API split — ev-cto decision 0002 /
   // hosting-decision-followup step 5). The always-on jobs used to run in the login API
   // process; that mix blocks a second API copy and caused the 2026-07-22 P1.
@@ -141,6 +152,22 @@ const envSchema = z.object({
     (v) => (typeof v === 'string' && v.trim() === '' ? undefined : v),
     z.enum(['api', 'worker']).optional()
   ),
+  // GEO_OVERLAP_STORE_ENABLED: the kill switch for the durable overlap store
+  // (CC_0511). ABSENT = ON — the store is the normal read path. Set it to '0' or
+  // 'false' and resolveOverlappingGeoPairs goes straight back to computing, with
+  // Redis still in front. It exists because the design's named failure mode is a
+  // WRONG ANSWER NOBODY CAN SEE: if a stored answer is ever suspected, the
+  // operator needs to stop reading it without applying or reverting a migration.
+  // Turning it off costs latency, never correctness.
+  // ⚠ IT IS READ ONCE AT MODULE LOAD, SO CHANGING IT NEEDS A RESTART — on Render,
+  // that means a redeploy. It is not a live switch; it is a switch that does not
+  // need a database change.
+  GEO_OVERLAP_STORE_ENABLED: z.string().optional(),
+  // GEO_OVERLAP_WARM_ON_BOOT: ABSENT = OFF. Set to '1' or 'true' and the API
+  // warms the 53 state seeds once, after it is already listening, failures
+  // swallowed. Off by default because a boot that waits on PostGIS is a boot that
+  // can fail to come up, and four deploys have gone out green and failed to start.
+  GEO_OVERLAP_WARM_ON_BOOT: z.string().optional(),
   // Identity vault (ev-cto decision 0022). PUBLIC key only — safe to hold.
   // Absent = vault disabled: name/address keep today's storage. Set after the
   // offline key ceremony (Phase B) to switch writes to the sealed vault.

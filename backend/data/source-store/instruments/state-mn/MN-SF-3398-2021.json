@@ -1,0 +1,50 @@
+{
+  "id": "MN-SF-3398-2021",
+  "scope": "state:mn",
+  "title": "SF3398 (2021-2022 Regular): Minnesota Elections Integrity Act",
+  "urls": [
+    "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF3398&ssn=0&y=2022",
+    "https://www.revisor.mn.gov/bills/text.php?number=SF3398&version=0&session=ls92&session_year=2022&session_number=0&format=pdf"
+  ],
+  "version": "as-filed",
+  "sponsors": [
+    {
+      "name": "Carrie Ruud",
+      "role": "prime",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Gene Dornink",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "e62ff25c-2d0a-4fc3-b235-ff33eacf43d4"
+    },
+    {
+      "name": "Paul Utke",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "63a54046-caa9-4a19-a824-590c9305de0d"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0), 2022-02-21; official copy, https://www.revisor.mn.gov/bills/92/2022/0/SF/3398/versions/0/ (Open States text id 90358970))",
+    "fetched_at": "2026-12-03T22:39:35.181474Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-SF-3398-2021.v0.html",
+      "sha256": "14e9e5db3c2357724058abc279b891a668b4b5baa38b8750ac16eabbf181bc4c"
+    },
+    "note": "Revisor version 0, 2022-02-21 (introduced). No floor votes in the data; amendments after it are not in it. Broad: voter ID is Article 2 (42 sections) of 4 articles; other parts are driver's license/birth-record fees for the voter ID card, absentee-voting rules (no pay per ballot collected, ID of agents and assistants, 203B.04 subd. 1 application ID numbers adding voter ID card number), a ban on private funding of election offices, criminal penalties, a public education campaign, and appropriations. Also: absentee application and the eligibility certificate (203B.07 subd. 3) add voter ID card number, and the witness must confirm the voter showed proof of identity and residence or signed an affidavit (203B.08 subd. 1(c)). Struck: the old 201.061 subd. 3 proof-of-residence list including vouching by a registered voter or facility employee, student ID routes, and the tribal-ID paragraph (tribal ID moves into 200.035(a)(3)). Article 2 is effective June 1, 2023 unless stated (voter ID card sections June 1, 2022). The quote of 200.035(a) is items (1)-(3) only; items (4)-(7) (not quoted) are a receipt for a new license, a photo ID plus a bill or other document showing address, a student's photo ID plus a student fee statement, and a facility resident's photo ID plus a certification signed by the facility administrator, plus (3398 only) a longer list of address documents under item (5)."
+  },
+  "operative_text": "Article 2, Section 13 (new Minn. Stat. 200.035): (a) The following are sufficient proof of identity and residence for purposes of election day voter registration under section 201.061, subdivision 3; absentee voting under sections 203B.04, 203B.07, and 203B.08; photo identification requirements under section 204C.10; and for determining whether to count a provisional ballot under section 204C.135, subdivision 2: (1) a current driver's license, state identification card, or voter identification card issued to the voter by the Department of Public Safety that contains the voter's photograph and current address of residence in the precinct; (2) a valid United States military identification card issued to the voter by the Department of Defense that contains the voter's photograph and current address of residence in the precinct; (3) an identification card issued to the voter by the tribal government of a tribe recognized by the Bureau of Indian Affairs that contains a photograph of the voter, the voter's current address of residence in the precinct, and any other items of data required to be contained on a Minnesota identification card, as provided in section 171.07, subdivision 3, paragraphs (a) and (b);\nArticle 2, Section 13 (new Minn. Stat. 200.035): (b) The documents specified in paragraph (a) are the only documents that may be accepted to prove identity and residence. Identification issued by counties, home rule charter or statutory cities, towns, or school districts are not acceptable to prove identity or residence unless explicitly authorized by paragraph (a).\nArticle 2, Section 15 (Minn. Stat. 201.061, subd. 3): An individual may prove identity and residence for purposes of registering by presenting documentation as permitted by section 200.035.\nArticle 2, Section 26 (Minn. Stat. 204C.10, para. (c)): (c) Before the applicant signs the roster or voter signature certificate, a judge must (1) require the voter to present proof of identity and residence as described in section 200.035; and (2) confirm the applicant's name, address, and date of birth. An applicant who does not present proof of identity and residence as required by section 200.035 must not sign the polling place roster or a voter signature certificate, but must be allowed to cast a provisional ballot as provided in section 204C.135.\nArticle 2, Section 27 (new Minn. Stat. 204C.135, subd. 1): (a) A voter who is unable to provide proper proof of identity and residence as required by section 204C.10 is entitled to cast a provisional ballot in the manner provided by this section.\nArticle 2, Section 27 (new Minn. Stat. 204C.135, subd. 2): (a) A voter who casts a provisional ballot in the polling place may personally appear before the county auditor or municipal clerk no later than seven calendar days following the election to prove that the voter's provisional ballot should be counted. (b) The county auditor or municipal clerk must accept a provisional ballot if: (1) the statewide voter registration system indicates that the voter is eligible to vote or, if challenged, the county auditor or municipal clerk does not, based upon available records and any documentation presented by the voter, conclude that the voter is ineligible; (2) the voter presents proof of identity and residence in the precinct in the manner permitted by section 200.035 or executes an affidavit described in paragraph (c); and (3) the data on the identity and residence document presented by the voter matches the data provided by the voter on the provisional ballot envelope. (c) A voter that attempted to procure proof of identity and residence to satisfy the requirements of section 200.035 but was unable to do so, may execute a sworn affidavit, under the penalty of perjury, that states: (1) the voter is the same voter who cast the provisional ballot; (2) the voter is eligible to vote, has not voted previously in the same election, and meets the criteria for registering to vote in the precinct where the voter cast the provisional ballot; (3) the voter attempted to procure proof of identity and residence but was unable to do so, and provide an explanation of the reason that the voter was unable to procure the necessary proof; and (4) that the information on the affidavit is true and accurate. The affidavit must be signed in the presence of the county auditor or municipal clerk."
+}

@@ -1,0 +1,39 @@
+{
+  "id": "ME-LD-999-2021",
+  "scope": "state:me",
+  "title": "LD999 (130th Legislature (2021-2022)): An Act Regarding Background Checks For The Sale Of Firearms",
+  "urls": [
+    "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=999&snum=130",
+    "https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=HP0737&item=1&snum=130"
+  ],
+  "version": "as-filed",
+  "sponsors": [
+    {
+      "name": "Rachel Talbot Ross",
+      "role": "prime",
+      "version": "Open States sponsor list",
+      "politician_id": "ab357826-a155-4d8a-872f-de865129a256"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "Open States bulk data (Maine) (gun-policy Stage 5, Maine); operative text read by a Sonnet fill agent from the official Maine text (Introduced, official copy, https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=HP0737&item=1&snum=130; sha256 b5bc263be07a9c749f2332dbc8c56a98a3799d0bf2112ba177b3759bd02cd067)",
+    "fetched_at": "2026-12-01T20:53:42.175823Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/ME-LD-999-2021.introduced.pdf",
+      "sha256": "b5bc263be07a9c749f2332dbc8c56a98a3799d0bf2112ba177b3759bd02cd067"
+    },
+    "note": "Introduced text (LD 999, as printed). No votes recorded in the file; no committee amendment text saved. Sub-§§2-3 (scope and exemptions) are not quoted."
+  },
+  "operative_text": "Sec. 1 (15 MRSA §394, sub-§1): 1. Requirement. If neither the seller nor buyer in a transaction involving the transfer or sale of a firearm, as defined in Title 17-A, section 2, subsection 12-A, is a federally licensed firearms dealer, referred to in this section as \"the dealer,\" the transaction must be facilitated by such a dealer. The dealer shall perform a background check of the buyer in the same manner as if the dealer were the seller of the firearm that is the subject of the transaction. If the background check reveals that the buyer is prohibited from purchasing a firearm, the dealer shall notify the seller of that fact. The dealer may charge a reasonable fee for serving as the facilitator.\nSec. 1 (15 MRSA §394, sub-§4): 4. Violations. A person who knowingly transfers or sells a firearm in violation of this section commits: A. For a transfer or sale of one or more firearms that is the transferor's or seller's first violation of this section, a civil violation for which a fine of not more than $1,000 may be imposed; and B. For a transfer or sale of one or more firearms when at the time of the offense the transferor or seller has one or more convictions for a violation of this section or a comparable conviction under the laws of another jurisdiction, a Class D crime."
+}

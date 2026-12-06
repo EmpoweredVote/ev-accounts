@@ -1,0 +1,55 @@
+{
+  "politician_id": "c788d228-1757-4069-bca4-6a9586819dc8",
+  "findings": [
+    {
+      "id": "dcfa157fb154e1525722a0a29025ffbfa3780fa4180e9ee7a99197b753b9d4e9",
+      "kind": "own-words",
+      "url": "https://giffords.org/press-release/2026/09/giffords-pac-endorses-lieutenant-governor-peggy-flanagan-for-u-s-senate/",
+      "date": "2026-09-30",
+      "date_precision": "day",
+      "passage": "We need to love our kids more than we love our guns — and that starts with banning assault weapons and high-capacity magazines. Every child deserves to grow up safe, and every parent deserves to know their child will come home — I'm proud to stand with Gabby and the GIFFORDS PAC in that fight.",
+      "note": "Her statement in a gun-safety group's endorsement release, calling for banning assault weapons and high-capacity magazines.",
+      "subjects": [
+        "ban on assault-style guns",
+        "ban on large-capacity magazines"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-02T21:53:19.602Z",
+        "method": "webfetch"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "ban on assault-style guns",
+        "large-capacity magazines",
+        "check every gun buyer",
+        "red-flag orders",
+        "safe storage",
+        "Second Amendment and gun safety laws",
+        "carry permits"
+      ],
+      "places": [
+        "status check: won the 11 Aug 2026 primary and is on the November ballot (https://www.npr.org/2026/08/11/nx-s1-5927473/2026-minnesota-senate-primary-election-peggy-flanagan)",
+        "On the Record (0 meetings, extract returned no appearances)",
+        "campaign site https://www.peggyflanagan.com/ (home page read, no gun text found; /issues and /issues/gun-safety returned 404)",
+        "blocked: https://ballotpedia.org/Peggy_Flanagan",
+        "gun-safety group endorsement page https://giffords.org/candidates/peggy-flanagan-2/ (text is the group's own wording about her, not saved)",
+        "gun-safety group endorsement press release (saved, contains her statement)",
+        "not reviewed: https://ontheissues.org/Domestic/Peggy_Flanagan_Gun_Control.htm (lead only)",
+        "not reviewed: Minnesota legislature bill pages for her House sponsorships (not searched)",
+        "web search on her name plus gun safety words (one search); no other news fetched"
+      ],
+      "found": 1,
+      "at": "2026-12-02T21:53:19.602Z",
+      "by": "source-collector"
+    }
+  ]
+}

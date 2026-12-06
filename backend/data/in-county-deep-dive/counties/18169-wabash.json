@@ -1,0 +1,38 @@
+{
+  "fips": "18169",
+  "county": "Wabash",
+  "read": "2026-11-28",
+  "website": "https://www.in.gov/counties/wabash/",
+  "sources": {
+    "commissioners": "in.gov/counties/wabash/departments/commissioners: \"Jeff D. Dawes / District 2 Commissioner 2019-2026\", \"Tyler Niccum, Chairman / District 3 Commissioner 2025-2028\", \"Cheryl Ross / District 1 Commissioner 2025-2028\"",
+    "council": "in.gov/counties/wabash/departments/council: \"Kyle Bowman, Chairman / District 4 - Term 2015-2026\", \"Matthew Mize, Vice - Chairman / District 1 - Term 2015-2026\", \"Sam Hann / District 3 - Term 2021-2026\", \"Rhett Mast / District 2 - Caucus Term 2026-2026\", \"David Terflinger / At Large -Term 2025-2028\", \"Matthew Dillon / At Large - Term 2015-2028\", \"Nick Kopkey / At Large - Term 2022-2028\"",
+    "office": "the office's own page under in.gov/counties/wabash/departments/, which names the officeholder",
+    "phone_directory": "in.gov/counties/wabash/files/legal-notices/County Phone Directory - October 27 2026.pdf (dated 10/27/2026): \"Assessor 1229 County Assessor – Laci Stuber\", \"Clerk 1230 Clerk of Courts - Cheryl Evenson\", \"Auditor 1222 County Auditor – Shelly Baucco\"",
+    "sheriff": "wcsd.us (Wabash County Sheriff's Department): \"Sheriff Ryan Baker\"",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"27th Judicial Circuit ( Wabash County) / Prosecutor: William C. Hartley, Jr.\""
+  },
+  "seats": [
+    { "kind": "commissioner", "district": "1", "holder": "Cheryl Ross", "src": "commissioners" },
+    { "kind": "commissioner", "district": "2", "holder": "Jeff D. Dawes", "alt": ["Jeff Dawes"], "src": "commissioners" },
+    { "kind": "commissioner", "district": "3", "holder": "Tyler Niccum", "alt": ["Tyler J Niccum"], "src": "commissioners" },
+    { "kind": "council", "district": "1", "holder": "Matthew Mize", "alt": ["Matthew J Mize"], "src": "council" },
+    { "kind": "council", "district": "2", "holder": "Rhett Mast", "how": "appointed", "src": "council",
+      "quote": "the council page lists \"Rhett Mast / District 2 - Caucus Term 2026-2026\"; Barbara Pearson won the seat in 2022, so he came in by party caucus (reason and date not stated); he won the seat 2026-11-03" },
+    { "kind": "council", "district": "3", "holder": "Sam Hann", "src": "council" },
+    { "kind": "council", "district": "4", "holder": "Kyle Bowman", "alt": ["Kyle M Bowman"], "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Matthew Dillon", "alt": ["Matt Dillon"], "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Nick Kopkey", "alt": ["Nicholas Jay Kopkey"], "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "David Terflinger", "alt": ["David W Terflinger"], "src": "council" },
+    { "kind": "auditor", "holder": "Shelly Baucco", "src": "office", "quote": "departments/auditor: \"Shelly Baucco\"" },
+    { "kind": "clerk", "holder": "Cheryl Evenson", "how": "appointed", "src": "phone_directory",
+      "quote": "County Phone Directory dated 10/27/2026: \"Clerk 1230 Clerk of Courts - Cheryl Evenson\"; Lori Draper won the seat in 2022, so Evenson came in by party caucus (reason and date not stated; the clerk's office page names no one); she won the seat 2026-11-03" },
+    { "kind": "recorder", "holder": "Eric Rish", "src": "office", "quote": "departments/recorder: \"Eric Rish, Recorder\"" },
+    { "kind": "treasurer", "holder": "Brenda K Hegel", "alt": ["Brenda Hegel"], "src": "office", "quote": "departments/treasurer: \"Brenda K Hegel\"" },
+    { "kind": "sheriff", "holder": "Ryan Baker", "alt": ["RYAN BAKER"], "src": "sheriff" },
+    { "kind": "coroner", "holder": "Ken Brown", "src": "office", "quote": "departments/coroner: \"Ken Brown, Wabash County Coroner\"" },
+    { "kind": "surveyor", "holder": "Cheri Slee", "src": "office", "quote": "departments/surveyor: \"Cheri Slee\"" },
+    { "kind": "assessor", "holder": "Laci Stuber", "how": "appointed", "src": "phone_directory",
+      "quote": "County Phone Directory dated 10/27/2026: \"Assessor 1229 County Assessor – Laci Stuber\"; Kelly Schenkel won the seat in 2022, so Stuber came in by party caucus (reason and date not stated; the assessor's office page names no one); she won the seat 2026-11-03" },
+    { "kind": "prosecutor", "holder": "William C. Hartley, Jr.", "src": "prosecutor" }
+  ]
+}

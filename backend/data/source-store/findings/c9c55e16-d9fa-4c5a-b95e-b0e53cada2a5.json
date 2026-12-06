@@ -434,6 +434,35 @@
           "sha256": "81f3cafb9c69525da556b390a24222db68b853ca9620f00571ead302b34134cf"
         }
       }
+    },
+    {
+      "id": "99d7ad74355ef2a821a8f58a3dc2e0d83b86f355b2d8d9b369c54d5f4f035836",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF4790&ssn=0&y=2022",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-4790-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-HF-4790-2021 (Open States sponsor list): HF4790 (2021-2022 Regular): Elections; various provisions modified including voter ID card, provisional ballots, absentee voting, and election expenses; criminal penalties increased; report required; and money appropriated..",
+      "subjects": [
+        "photo ID to vote at the polls and by mail",
+        "closed list of accepted ID and residence documents",
+        "free voter identification card with citizenship proof",
+        "provisional ballot and affidavit for voter without ID"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0), 2022-04-08; official copy, https://www.revisor.mn.gov/bills/92/2022/0/HF/4790/versions/0/ (Open States text id 90365210))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-HF-4790-2021.v0.html",
+          "sha256": "fc3225c70018e9be93a86155c3ee8bf062ba8227b6a52c1f9dda9099e92408ca"
+        }
+      }
     }
   ],
   "searches": [
@@ -463,6 +492,35 @@
       ],
       "found": 0,
       "at": "2026-11-19T22:32:02.175Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID amendment",
+        "proof of citizenship to register",
+        "SAVE Act",
+        "mail-ballot ID",
+        "non-citizen voting",
+        "voter-roll checks",
+        "election integrity"
+      ],
+      "places": [
+        "On the Record (0 appearances for this person, no meeting files)",
+        "official House member page https://www.house.mn.gov/32a (read; recent news items are on other topics)",
+        "official House news archive https://www.house.mn.gov/members/profile/news/15476 (read the list of about 100 titles; none names voting or elections; opened the legislative updates of 2026-02-26 and several others: nothing on the subject)",
+        "campaign site https://www.nolanwest.com and https://nolanwest.com/goals/ (read; roads, energy, taxes, child care; nothing on the subject)",
+        "BallotReady profile https://www.ballotready.org/people/nolan-west (confirms a 2026 general-election candidacy for House 32A; issue stances cover energy, roads, taxes only)",
+        "Wikipedia https://en.wikipedia.org/wiki/Nolan_West (office confirmation only)",
+        "blocked: https://ballotpedia.org/Nolan_West (403)",
+        "three web searches on name plus voter ID, photo ID, SAVE Act, proof of citizenship, election integrity, mail ballot, non-citizen voting: no statement or bill by this person found; a search hit for a photo-ID amendment update was on another member's page (Rep. Bennett), and a second hit with the same wording was on the page of a former member (Rep. Drazkowski), so neither was saved",
+        "sponsor list: covered by bulk bill data",
+        "not reviewed: most individual 'Legislative update' pages on the official news archive (titles read, a sample opened)"
+      ],
+      "found": 0,
+      "at": "2026-12-03T23:49:51.004Z",
       "by": "source-collector"
     }
   ]

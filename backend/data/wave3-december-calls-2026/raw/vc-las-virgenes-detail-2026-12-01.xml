@@ -1,0 +1,72 @@
+<!-- Focused extract: Ventura County Clarity DETAIL report (reports/detailxml.zip -> detail.xml, 23 MB).
+     Source: https://results.enr.clarityelections.com/CA/Ventura/127362/387479/reports/detailxml.zip
+     Version 387479 taken from current_ver.txt, NOT the 345435 the county page links.
+     Retrieved 2026-12-01. Kept here: the report header and the Las Virgenes Unified contest,
+     bounded by the document own <Contest>...</Contest> element. -->
+<?xml version="1.0"?>
+<!--Election result snapshot imported from Tabulation System
+-->
+<ElectionResult>
+    <Timestamp>11/25/2026 5:52:17 PM PST</Timestamp>
+    <ElectionName>November 3, 2026 General Election</ElectionName>
+    <ElectionDate>11/3/2026</ElectionDate>
+    <Region>Ventura</Region>
+    <VoterTurnout totalVoters="525136" ballotsCast="331698" voterTurnout="63.16">
+        <Precincts>
+            <Precinct name="0002000" totalVoters="1" ballotsCast="1" voterTurnout="100.00" percentReporting="4" />
+            <Precinct name="0002001" totalVoters="24" ballotsCast="21" voterTurnout="87.50" percentReporting="4" />
+            <Precinct name="0002002" totalVoters="0" ballotsCast="0" voterTurnout="0.00" percentReporting="4" />
+            <Precinct name="0002003" totalVoters="4" ballotsCast="3" voterTurnout="75.00" percentReporting="4" />
+            <Precinct name="0002004" totalVoters="0" ballotsCast="1" voterTurnout="0.00" percentReporting="4" />
+            <Precinct name="0003000" totalVoters="309" ballotsCast="192" voterTurnout="62.14" percentReporting="4" />
+            <Precinct name="0003001" totalVoters="8" ballotsCast="4" voterTurnout="50.00" percent
+<Contest key="43" text="Las Virgenes Unified School District" voteFor="3" isQuestion="false" precinctsReporting="2" precinctsReported="2">
+        <VoteType name="Undervotes" votes="1475">
+            <Precinct name="0026000" votes="765" />
+            <Precinct name="0026001" votes="710" />
+        </VoteType>
+        <VoteType name="Overvotes" votes="0">
+            <Precinct name="0026000" votes="0" />
+            <Precinct name="0026001" votes="0" />
+        </VoteType>
+        <Choice key="86" text="ANGELA CUTBILL" totalVotes="450">
+            <VoteType name="In Person" votes="40">
+                <Precinct name="0026000" votes="29" />
+                <Precinct name="0026001" votes="11" />
+            </VoteType>
+            <VoteType name="Vote By Mail" votes="410">
+                <Precinct name="0026000" votes="206" />
+                <Precinct name="0026001" votes="204" />
+            </VoteType>
+        </Choice>
+        <Choice key="88" text="DALLAS LAWRENCE" totalVotes="386">
+            <VoteType name="In Person" votes="41">
+                <Precinct name="0026000" votes="29" />
+                <Precinct name="0026001" votes="12" />
+            </VoteType>
+            <VoteType name="Vote By Mail" votes="345">
+                <Precinct name="0026000" votes="172" />
+                <Precinct name="0026001" votes="173" />
+            </VoteType>
+        </Choice>
+        <Choice key="89" text="CORAL EDWARDSEN" totalVotes="346">
+            <VoteType name="In Person" votes="41">
+                <Precinct name="0026000" votes="28" />
+                <Precinct name="0026001" votes="13" />
+            </VoteType>
+            <VoteType name="Vote By Mail" votes="305">
+                <Precinct name="0026000" votes="160" />
+                <Precinct name="0026001" votes="145" />
+            </VoteType>
+        </Choice>
+        <Choice key="87" text="SANDRA POPE" totalVotes="331">
+            <VoteType name="In Person" votes="22">
+                <Precinct name="0026000" votes="14" />
+                <Precinct name="0026001" votes="8" />
+            </VoteType>
+            <VoteType name="Vote By Mail" votes="309">
+                <Precinct name="0026000" votes="160" />
+                <Precinct name="0026001" votes="149" />
+            </VoteType>
+        </Choice>
+    </Contest>

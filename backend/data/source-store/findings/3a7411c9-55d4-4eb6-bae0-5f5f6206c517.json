@@ -232,5 +232,32 @@
       }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "voters with no ID",
+        "mail-ballot ID",
+        "proof of citizenship to register or vote",
+        "election integrity",
+        "voter-roll checks"
+      ],
+      "places": [
+        "On the Record (0 meetings found)",
+        "https://www.doronforsenate.org/about (read: names him as Senate District 60 candidate; mentions only get-out-the-vote work and transport to polls, nothing on ID rules)",
+        "https://www.doronforsenate.org/priorities (read: nothing on the subject)",
+        "https://www.doronforsenate.org/ (read: nothing on the subject)",
+        "https://www.lrl.mn.gov/legdb/fulldetail?ID=15649 (read: confirms sitting Senate District 60 member, listed as elected November 3, 2026 for the 2027-2031 term)",
+        "blocked: https://ballotpedia.org/Doron_Clark (403)",
+        "web news search on name plus subject words: nothing on the subject",
+        "sponsor list: covered by bulk bill data",
+        "not reviewed: https://www.mnsenate.gov/members/member_bio.html?mem_id=15649 (redirected, not fetched)"
+      ],
+      "found": 0,
+      "at": "2026-12-03T23:54:55.158Z",
+      "by": "source-collector"
+    }
+  ]
 }

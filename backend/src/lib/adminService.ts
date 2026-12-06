@@ -15,6 +15,8 @@
  * logAdminAction() writes to public.admin_audit_log via supabaseAdmin.
  */
 
+import { withShownEmails, findStoredAccountByEmail } from './accountEmail.js';
+import { deleteAccountCompletely } from './accountDeletion.js';
 import { supabaseAdmin, adminRpc } from './supabase.js';
 import { pool } from './db.js';
 import { executeDemotion } from './empowerService.js';
@@ -82,6 +84,11 @@ export async function logAdminAction(
  *   - connected: has connect.connected_profiles row but no active empowered_profiles
  *   - inform:    no connect.connected_profiles row
  */
+/** A whole email address (something@domain.tld), not a fragment such as "gmail" or "@example". */
+function looksLikeEmail(text: string): boolean {
+  return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(text.trim());
+}
+
 export async function listAccounts(
   params: AccountListParams
 ): Promise<{ accounts: unknown[]; total: number; page: number; pages: number }> {
@@ -96,10 +103,36 @@ export async function listAccounts(
 
   if (error) throw new Error(error.message);
 
-  const result = data as { accounts: unknown[]; total: number; page: number; pages: number };
+  const result = data as { accounts: Array<{ id?: unknown; email?: unknown }>; total: number; page: number; pages: number };
+  let accounts = result.accounts ?? [];
+  let total = result.total ?? 0;
+
+  // New sign-ups keep only a placeholder email in Supabase, so the search above cannot find them by their real
+  // address. When the search is an email address, ask WorkOS (exact match) for the account id, read that account's
+  // Supabase address (the placeholder) and run the same search with it, so the tier and standing filters still
+  // apply. At most one account is added, on page 1 only, so paging stays consistent.
+  if (page === 1 && search && looksLikeEmail(search)) {
+    const found = await findStoredAccountByEmail(search);
+    if (found && !accounts.some((a) => a.id === found.id)) {
+      const extra = await adminRpc('admin_list_accounts', {
+        p_search: found.storedEmail,
+        p_tier: tier ?? null,
+        p_standing: standing ?? null,
+        p_page: 1,
+      });
+      if (extra.error) throw new Error(extra.error.message);
+      const hit = ((extra.data as typeof result | null)?.accounts ?? []).find((a) => a.id === found.id);
+      if (hit) {
+        accounts = [hit, ...accounts];
+        total += 1;
+      }
+    }
+  }
+
   return {
-    accounts: result.accounts ?? [],
-    total: result.total ?? 0,
+    // New sign-ups keep a placeholder in Supabase; show the real address from WorkOS (R4).
+    accounts: await withShownEmails(accounts),
+    total,
     page: result.page ?? page,
     pages: result.pages ?? 1,
   };
@@ -126,6 +159,8 @@ export async function getAccountDetail(userId: string): Promise<Record<string, u
   }
 
   const result = (data ?? {}) as Record<string, unknown>;
+  // New sign-ups keep a placeholder in Supabase; show the real address from WorkOS (R4).
+  result.email = (await withShownEmails([{ id: userId, email: result.email }]))[0]!.email;
 
   // Enrich roles with scope columns from getUserRoles (get_user_roles RPC returns
   // feature_scope, jurisdiction_geoid, and resource_id which may be absent from
@@ -1121,12 +1156,13 @@ export async function listAccessRequests(): Promise<
 // ---------------------------------------------------------------------------
 
 /**
- * Hard-delete a user account via Supabase auth admin API.
- * Deleting from auth.users cascades to public.users, which cascades to all
- * child records (connected_profiles, xp_transactions, etc.).
+ * Delete a user account completely (decision 2026-12-04): erase the public name, remove the WorkOS user, delete
+ * the auth.users row (which cascades to public.users and its child records). No confirmation email is sent. All of
+ * that is in accountDeletion.ts, shared with the member's own deletion route.
  *
- * Throws with code 'NOT_FOUND' if the user does not exist.
- * Throws with code 'SELF_DELETE' if admin tries to delete their own account.
+ * Throws with code 'SELF_DELETE' if admin tries to delete their own account (nothing is touched).
+ * Throws with code 'NOT_FOUND' if Supabase has no such user.
+ * Otherwise throws with code ERASE_FAILED | WORKOS_FAILED | ACCOUNT_DELETE_FAILED (see accountDeletion.ts).
  */
 export async function deleteAccount(
   adminId: string,
@@ -1136,15 +1172,6 @@ export async function deleteAccount(
     throw Object.assign(new Error('Cannot delete your own account'), { code: 'SELF_DELETE' });
   }
 
-  const { error } = await supabaseAdmin.auth.admin.deleteUser(targetUserId);
-
-  if (error) {
-    if (
-      error.message.toLowerCase().includes('not found') ||
-      error.message.toLowerCase().includes('user not found')
-    ) {
-      throw Object.assign(new Error('User not found'), { code: 'NOT_FOUND' });
-    }
-    throw new Error(error.message);
-  }
+  // No confirmation email: its copy ("deleted, as you asked") is for a member's own deletion.
+  await deleteAccountCompletely(targetUserId, undefined, { notify: false });
 }

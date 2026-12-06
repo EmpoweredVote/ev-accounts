@@ -465,7 +465,197 @@
           "sha256": "dca3210bd2f7ee025a58c0522f74fadf5d44ceea48a0b5d237c96e7febfd134d"
         }
       }
+    },
+    {
+      "id": "03d6a8e172ef71b978b9d61e926952a0997afd1b8c2700206ec5bfe6aaafee0c",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF1487&ssn=0&y=2019",
+      "date": "2019-05-02",
+      "date_precision": "day",
+      "instrument_id": "MN-HF-1487-2019",
+      "act": "yea",
+      "motion": "House Bill was passed",
+      "gate_by_topic": {
+        "voting-rights": "near-unanimous"
+      },
+      "note": "MN House, House Bill was passed, 2019-05-02: yea (tally 121–6); census gate: near-unanimous.",
+      "subjects": [
+        "driver's license, ID or last-four-SSN number on registration application",
+        "what makes a registration application deficient"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 1); official copy, https://www.revisor.mn.gov/bills/91/2019/0/HF/1487/versions/sce/1/ (Open States text id 90346728))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-HF-1487-2019.v1.html",
+          "sha256": "9c3c36d634a560746fe1ba9d2499e9316ab22f26768888f1284c3ff61634c169"
+        }
+      }
+    },
+    {
+      "id": "829ce34f730a29a10882d3c8b0740aef71ce2536a3616885bd7514c8c0b8d9c6",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF1500&ssn=0&y=2019",
+      "date": "2019-04-05",
+      "date_precision": "day",
+      "instrument_id": "MN-HF-1500-2019",
+      "act": "yea",
+      "motion": "House Bill was passed as amended",
+      "gate_by_topic": {
+        "voting-rights": "none"
+      },
+      "note": "MN House, House Bill was passed as amended, 2019-04-05: yea (tally 74–52); census gate: none.",
+      "subjects": [
+        "noncompliant driver's license not accepted as proof of residence to register on election day"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 2); official copy, https://www.revisor.mn.gov/bills/91/2019/0/HF/1500/versions/div/2/ (Open States text id 90346536))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-HF-1500-2019.v2.html",
+          "sha256": "683adbf1016c8eb279e11f26cff6edf8de2d154204fd461ba4c70999320c56fc"
+        }
+      }
+    },
+    {
+      "id": "b8509544cea0a1c6cd6ebe65e2e2c679d6cf69ba089ab23223173bba1c6bb189",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF1500&ssn=0&y=2019",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-1500-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-HF-1500-2019 (Open States sponsor list): HF1500 (2019-2020 Regular): Noncompliant driver's license or Minnesota identification card requirements modified and related changes made, including eligibility, proof of lawful presence, primary and secondary documentation, voter registration, and data practices; technical changes made; and money appropriated..",
+      "subjects": [
+        "noncompliant driver's license not accepted as proof of residence to register on election day"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 2); official copy, https://www.revisor.mn.gov/bills/91/2019/0/HF/1500/versions/div/2/ (Open States text id 90346536))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-HF-1500-2019.v2.html",
+          "sha256": "683adbf1016c8eb279e11f26cff6edf8de2d154204fd461ba4c70999320c56fc"
+        }
+      }
+    },
+    {
+      "id": "3bc8864283d690755996b44807229d414cf3a33bec2ea42b30c3c06b600270e0",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF2304&ssn=0&y=2019",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-2304-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-HF-2304-2019 (Open States sponsor list): HF2304 (2019-2020 Regular): Municipal identification cards governed..",
+      "subjects": [
+        "city-issued photo ID accepted as proof of identity and residence"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0); official copy, https://www.revisor.mn.gov/bills/91/2019/0/HF/2304/versions/0/ (Open States text id 90353859))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-HF-2304-2019.v0.html",
+          "sha256": "c42cd6f44e2b9b836308857e4ed86964dd40faa8b2396ff862e1036a2a1e562e"
+        }
+      }
+    },
+    {
+      "id": "48bc066e17fef9b729ea9545ecf02bd34081ee5e23c319eeee029b4f92d1ebb4",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/94/2025/0/HF/2474?body=House",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-2474-2025",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-HF-2474-2025 (Open States sponsor list): HF2474 (2025-2026 Regular): Absentee voting provisions modified..",
+      "subjects": [
+        "driver's license or ID number and Social Security last four required for online absentee application"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 1), 2025-03-26; official copy, https://www.revisor.mn.gov/bills/94/2025/0/HF/2474/versions/1/ (Open States text id 90383660))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-HF-2474-2025.v1.html",
+          "sha256": "bc8b418d9d38b97bcf5a1543aa71c9abd6d581828198cef4a4ac012273ba4674"
+        }
+      }
+    },
+    {
+      "id": "654c92c119a16611b01ceabf72bcb7c6abca55194b150afad4b19c2d360a0f71",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF2735&ssn=0&y=2019",
+      "date": "2019",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-2735-2019",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-HF-2735-2019 (Open States sponsor list): HF2735 (2019-2020 Regular): Noncompliant driver's license or Minnesota identification card requirements modified and related changes made including eligibility, proof of lawful presence, primary and secondary documentation, discrimination, voter registration, and data practices; technical changes made; and money appropriated..",
+      "subjects": [
+        "noncompliant driver's license or ID card not accepted as proof of residence for election-day registration"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0); official copy, https://www.revisor.mn.gov/bills/91/2019/0/HF/2735/versions/0/ (Open States text id 90345762))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-HF-2735-2019.v0.html",
+          "sha256": "b10c78dcbb443bfe5ea9c07ded3ffc52df3fb5d56741c23ae0c588cc3f0b1d4c"
+        }
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "no-ID voters",
+        "mail-ballot ID",
+        "proof of citizenship to register or vote",
+        "SAVE Act",
+        "election integrity laws"
+      ],
+      "places": [
+        "On the Record (0 appearances, 0 candidates)",
+        "official House member page https://www.house.mn.gov/members/profile/15531 (confirms Rep. Aisha Gomez, 62A) - nothing on the subject",
+        "official House newsletter https://www.house.mn.gov/members/profile/news/15531/40315 - nothing on the subject (a Real ID flight-travel note only)",
+        "official House newsletter https://www.house.mn.gov/members/profile/news/15531/41714 - nothing on the subject",
+        "campaign site https://www.aishagomez.com - nothing on the subject",
+        "blocked: https://ballotpedia.org/Aisha_Gomez (403)",
+        "blocked: https://www.house.mn.gov/members/profile/15B (HTTP 500)",
+        "two web searches on her name plus subject words - nothing on the subject from her",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-03T23:39:58.731Z",
+      "by": "source-collector"
+    }
+  ]
 }

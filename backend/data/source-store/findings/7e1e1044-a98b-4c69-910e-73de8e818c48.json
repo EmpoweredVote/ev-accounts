@@ -137,7 +137,90 @@
           "sha256": "0eaaa7cc5526464d22459d097de221fb72ed82b50625475b2294e52829e78e63"
         }
       }
+    },
+    {
+      "id": "46fb528bd9c0bb7d7fa2c1c6e32e90b54518fd074bb78a821b4ea927bd00491e",
+      "kind": "own-words",
+      "url": "https://www.kelly.senate.gov/?p=84933",
+      "date": "2025-12-12",
+      "date_precision": "day",
+      "passage": "“As a gun owner, a combat veteran, and the husband of a gun violence survivor, I know how important strong gun laws are to keeping Americans safe,” said Kelly. “If someone hasn’t passed a background check, they shouldn’t be able to buy a gun just because the clock ran out. Closing this loophole is about protecting communities and the rights of responsible gun owners while making sure criminals and domestic abusers don’t slip through the cracks.”",
+      "note": "Statement in a Senate release on a bill requiring a completed background check before a licensed-dealer sale, ending the sale after the check time limit runs out.",
+      "subjects": [
+        "check every gun buyer"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:46:34.507Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ab8a3b0ce5abdf9184b3020bbd12f174da52bb618fb2c105f26d614037152767",
+      "kind": "own-words",
+      "url": "https://www.kelly.senate.gov/newsroom/press-releases/kelly-introduces-legislation-to-save-lives-protect-communities-from-gun-violence",
+      "date": "2025-04-10",
+      "date_precision": "day",
+      "passage": "“As a gun owner and a combat veteran, but also the husband of a gun violence survivor, I know firsthand the damage these weapons can cause when they end up in the wrong hands,” said Kelly. “We can protect the rights of responsible gun owners and take action to keep the most lethal firearms out of the hands of dangerous people. We’ve seen the consequences of inaction, let’s not wait for the next tragedy to do something about it.”",
+      "note": "Statement in a Senate release introducing the GOSAFE Act, which regulates semi-automatic firearms by their mechanism and is described as preserving the right to own a firearm.",
+      "subjects": [
+        "ban on assault-style guns",
+        "gun rights and safety laws in general"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:46:34.507Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c47d7ffeb15f5cafbc8187d241b2a15fdee4f8ce60ce392ed97a5b0e6f6c1454",
+      "kind": "own-words",
+      "url": "https://www.kelly.senate.gov/newsroom/press-releases/kelly-statement-on-shooting-in-uvalde-texas",
+      "date": "2022-05-24",
+      "date_precision": "day",
+      "passage": "There are commonsense reforms we can pass to reduce gun violence that align with our rights and traditions and are supported by Americans across the political spectrum.",
+      "note": "Statement after the Uvalde school shooting calling for gun violence reforms in general terms.",
+      "subjects": [
+        "gun rights and safety laws in general"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:46:34.507Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "check every gun buyer",
+        "ban on assault-style guns and large magazines",
+        "gun rights and safety laws in general"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "official Senate site: press releases on gun bills and statements (3 read)",
+        "one web search on name plus gun words",
+        "not reviewed: https://www.congress.gov",
+        "not reviewed: https://ballotpedia.org/Mark_Kelly",
+        "not reviewed: https://www.ontheissues.org/Domestic/Mark_Kelly_Gun_Control.htm",
+        "not reviewed: carry permits, red flag orders, ghost guns, suppressor rules (no page fetched)"
+      ],
+      "found": 3,
+      "at": "2026-12-03T00:46:34.507Z",
+      "by": "source-collector"
+    }
+  ]
 }

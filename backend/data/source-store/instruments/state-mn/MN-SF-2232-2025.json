@@ -1,0 +1,57 @@
+{
+  "id": "MN-SF-2232-2025",
+  "scope": "state:mn",
+  "title": "SF2232 (2025-2026 Regular): Various election administration provisions modifications",
+  "urls": [
+    "https://www.revisor.mn.gov/bills/94/2025/0/SF/2232?body=Senate",
+    "https://www.revisor.mn.gov/bills/94/2025/0/SF/2232/versions/0/"
+  ],
+  "version": "as-filed",
+  "sponsors": [
+    {
+      "name": "Mark Koran",
+      "role": "prime",
+      "version": "Open States sponsor list",
+      "politician_id": "7f7ac8a6-a126-4eb6-bf68-b10aa124de60"
+    },
+    {
+      "name": "Jim Carlson",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "bfde1ba1-0aab-416e-884d-708bb14ee500"
+    },
+    {
+      "name": "Andrew Mathews",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "99080178-3c14-40f0-be57-c922f870bef9"
+    },
+    {
+      "name": "Bonnie Westlin",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "51a9e676-8adb-4682-b121-aed21a58e66f"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0), 2025-03-05; official copy, https://www.revisor.mn.gov/bills/94/2025/0/SF/2232/versions/0/ (Open States text id 90387552))",
+    "fetched_at": "2026-12-03T22:39:35.181474Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-SF-2232-2025.v0.html",
+      "sha256": "c8a429b549b9d8b3a463092339f9b417119e3296d175795c60542bc05ce962b5"
+    },
+    "note": "Revisor version 0 as introduced 2025-03-05; no votes. Broad: absentee deadlines (seven days), notices on nongovernment absentee applications, filing periods, ballot board timelines, electronic rosters; ID is Section 2 of 19. Struck: 'or' between the three numbers (the old list was any one of driver's license number, state ID number, or SSN last four). Paragraph (d) (paper application accepted with any one number or a statement of having none) is unchanged."
+  },
+  "operative_text": "Section 2 (Minn. Stat. 203B.04, subd. 1): Notwithstanding paragraph (d), the secretary of state must require applicants using the website to submit the applicant's email address and the applicant's: (1) verifiable Minnesota driver's license number or Minnesota state identification card number; and (2) the last four digits of the applicant's Social Security number.\nSection 2 (Minn. Stat. 203B.04, subd. 1): If an applicant does not possess both types of documents, the applicant must include the number for one type of document and must affirmatively certify that the applicant does not possess the other type of documentation."
+}

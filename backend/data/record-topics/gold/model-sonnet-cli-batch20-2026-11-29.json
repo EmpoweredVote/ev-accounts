@@ -1,0 +1,4820 @@
+{
+  "coded": "2026-11-30",
+  "model": "claude-sonnet-5-5",
+  "codebook": "2026-11-29-v1",
+  "codebook_hash": "dbe1cdba5b446e52",
+  "answers": {
+    "7f583507-16e3-4175-9869-23047dc1c086": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "04df6be13ed1c3689781dc360b8d3059"
+    },
+    "c154a5b2-3662-4cde-9f3c-dca5aaf98e54": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Environment and Climate Policy"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "1bc8f1e8-9ca9-425a-8da1-38d8b476a60c"
+        ]
+      },
+      "input_hash": "bf34e78f5a85fc552fe6a7eeb280d175"
+    },
+    "e3b38cd0-36ce-4aff-bd5b-b973dca12f18": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "voting-rights",
+          "campaign-finance"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "d1792200-1d3b-4955-a0b7-0e6980d7a7b2",
+          "92730f69-ae57-401c-8ad1-2d07834a895d"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "14690dece53f1b09ed42806e5a4b75d3"
+    },
+    "1d0d33a2-db72-43c2-a51a-2e1889a8c681": {
+      "answer": {
+        "ceremonial": true,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": true,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "8ccc49d9ae249602ff30242422d50a9e"
+    },
+    "5fc0bc5c-c02f-42a4-a342-55888755393a": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "transportation-priorities"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "ba59337e-30e2-4aba-a39a-426b3366eb27"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "8acb019cce77b7415dc654f093aca886"
+    },
+    "7844223c-5aeb-4e86-a237-edd42e22bfca": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Public Safety and Law Enforcement"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "699a14d1-fc6d-48ac-b3dc-492f3f59ec6c"
+        ]
+      },
+      "input_hash": "9fa6311bbf9cd5baf3e0b5c0ab04fd48"
+    },
+    "628f5a66-dfec-4950-85cc-84192af6aab1": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "a34c85fe160866990d1f6ad0ecb59813"
+    },
+    "b5665912-0abc-4583-8200-161ad6067c39": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "redistricting"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "48cc9585-ec22-4f53-8d42-6839828dd36f"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "df86f80923a571b639b98f9a09e54a75"
+    },
+    "60f8c9bf-69ae-46b6-b439-611940e0e7a0": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "education-school-budget"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "49f0b171-2ddf-4e68-887f-0ba78a2562f1"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "c86441cd04e67a1c827caf6d6e8f50b5"
+    },
+    "350e0da5-4f4e-4d79-a510-7741024dc566": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "08c7590410e834917c0222c25e309330"
+    },
+    "8b1e0a8e-10c5-4b7a-8790-4d64489f8a01": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Education and Schools"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "c7f4a1e8-3b96-4d52-8a07-51e2c9d6b430"
+        ]
+      },
+      "input_hash": "6b704190ce0354b14f90162274dc657a"
+    },
+    "c2e47f88-5c5a-430f-acf7-d37980f9d65c": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "public-safety-approach"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "e9ebefcd-c496-45e8-b816-a79f8442ba85"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "fa51aecba48e19e0743c1cd8c0cf96d7"
+    },
+    "5bf30fa0-214d-4c5c-b838-f35c3b8cff7a": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "public-safety-approach"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "e9ebefcd-c496-45e8-b816-a79f8442ba85"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "d514ab745ddfc47b15e2389efcfe093d"
+    },
+    "7709b573-f398-4570-89dc-429e032df0fe": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Environment and Climate Policy"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "1bc8f1e8-9ca9-425a-8da1-38d8b476a60c"
+        ]
+      },
+      "input_hash": "2cd0bed03049845b1b01f0dc45c08d9f"
+    },
+    "d9c6eca6-c01b-409a-bf76-d2ca39b10fbc": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "border-security"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "407614a8-ba2c-4145-8224-233655e6ac3f"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "cfbea22e1fb6cc55f5a36309f36cd291"
+    },
+    "543d721b-8ccf-4b64-b9b0-8e60ea461efe": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "public-safety-approach"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "e9ebefcd-c496-45e8-b816-a79f8442ba85"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "cc88206c16ea28b4851edf63df73c1e7"
+    },
+    "158824de-6128-46eb-a482-47ca6b772e60": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "a34c85fe160866990d1f6ad0ecb59813"
+    },
+    "f2eafca8-bebb-4ed2-8a90-bb31b78c2141": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "medicare/aid"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "cab61e8a-64fe-4bbd-bc08-fe9914d0091b"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "760ecacadf703414f0c1772641c394bd"
+    },
+    "82ffd960-946a-416e-a49a-ccddb0c76c80": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Economic Policy and Labor"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "e167477a-d3b6-43ea-8348-d451946bfdda"
+        ]
+      },
+      "input_hash": "d0926de850bd204fea0a34c20445ab0c"
+    },
+    "e111b022-65a7-4092-a3e6-e714af9110f0": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "e1c53371a253e372271cc1cdd9cbc54d"
+    },
+    "037194c0-6e95-403e-83e6-d2cf1f23cf5b": {
+      "answer": {
+        "ceremonial": true,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": true,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "70979cde1bdb4cc0184673c856f16754"
+    },
+    "28e30d99-1e1f-4011-8abf-cb4a0cd4d532": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Foreign Policy and National Security"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "f41cef76-e438-4a0a-a9f3-13beba247f73"
+        ]
+      },
+      "input_hash": "cd43e70aee507f3d0f8d48e1969459a9"
+    },
+    "62b6bd61-26e1-49fa-af95-dee914538ac4": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "b3b50629a7e4844cec3e7a005f990feb"
+    },
+    "7c0f6ab8-7a49-4d9e-b265-7a4aaff456c3": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "f1980b605764b76f52c13070e0beca58"
+    },
+    "3203b88c-1e2c-4a63-a4c7-b9892385dfe6": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Public Safety and Law Enforcement"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "699a14d1-fc6d-48ac-b3dc-492f3f59ec6c"
+        ]
+      },
+      "input_hash": "57638d943529ff8acaee4a651516d41a"
+    },
+    "e5bedcea-00f4-4395-9538-892f6f09201b": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Public Safety and Law Enforcement"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "699a14d1-fc6d-48ac-b3dc-492f3f59ec6c"
+        ]
+      },
+      "input_hash": "7e5f1723bdd5bf2844b5033be597dd23"
+    },
+    "966f3e4c-a154-4432-b75b-9c3505123038": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "bc0e2a94a3d4c98a333eeed64b2a5500"
+    },
+    "f39d912a-e213-443a-9122-d532b40ac04d": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Environment and Climate Policy"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "1bc8f1e8-9ca9-425a-8da1-38d8b476a60c"
+        ]
+      },
+      "input_hash": "379e8e73165030e1ec9955e1cdd56701"
+    },
+    "69e15960-6ed3-4ae5-923e-e4bb734d19f5": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Education and Schools"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "c7f4a1e8-3b96-4d52-8a07-51e2c9d6b430"
+        ]
+      },
+      "input_hash": "ebbcaa1eef2178fcad12b5c2da959697"
+    },
+    "d7c606b8-9222-4e4a-911e-98713cfde375": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "transportation-priorities",
+          "growth-and-development"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "ba59337e-30e2-4aba-a39a-426b3366eb27",
+          "fb25c1ac-91cc-49bf-8afc-c7fa22ef45e4"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "45a598cfcd4a8b394c8ad18ec9ecd235"
+    },
+    "d6895faa-fea8-4533-abaa-ee4e7635caf9": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Healthcare and Social Safety Nets"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "b670be8a-ff95-4d89-9a1d-14d1fb2b5b5b"
+        ]
+      },
+      "input_hash": "d0f481b15f6e80822997c7c0aaefa090"
+    },
+    "4c8b3aac-cd86-4ff8-97c8-8370b023d94d": {
+      "answer": {
+        "ceremonial": true,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": true,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "4f411e444044cbe43e282d6d41ae70ec"
+    },
+    "e7288783-59b5-4493-a6a0-e567326551f5": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "1ca872f055d0bd68ec2b0959dc4bb976"
+    },
+    "2eb5b29c-561f-4f90-8fab-676a36fa3ba9": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "public-safety-approach",
+          "taxes"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "e9ebefcd-c496-45e8-b816-a79f8442ba85",
+          "f7e5678d-dadd-4556-a2fc-446e24642ceb"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "c7250c1f6e23eb82eb2af0efad377ed5"
+    },
+    "317315fe-a65b-401c-8375-5bd8b7714281": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Healthcare and Social Safety Nets",
+          "Public Safety and Law Enforcement"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "b670be8a-ff95-4d89-9a1d-14d1fb2b5b5b",
+          "699a14d1-fc6d-48ac-b3dc-492f3f59ec6c"
+        ]
+      },
+      "input_hash": "4f0c98578297fe050a9925736d77dd20"
+    },
+    "462b969b-1b3a-48dc-bb72-71bd8d9c497c": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Healthcare and Social Safety Nets"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "b670be8a-ff95-4d89-9a1d-14d1fb2b5b5b"
+        ]
+      },
+      "input_hash": "ca2b90ae40de698f4ba53951b7fefc61"
+    },
+    "19e4fe20-8d00-4443-8b00-9b7bd9bfb2b1": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Economic Policy and Labor"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "e167477a-d3b6-43ea-8348-d451946bfdda"
+        ]
+      },
+      "input_hash": "3435f55824c58c790a73298bc00ecfc7"
+    },
+    "e1850f34-fcab-487b-9373-069d14e3fccb": {
+      "answer": {
+        "ceremonial": true,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": true,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "3946e3dcd4faa09a4f5d8e30f309adc3"
+    },
+    "918f9a08-3837-4503-9e35-9f80cf512783": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "medicare/aid"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "cab61e8a-64fe-4bbd-bc08-fe9914d0091b"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "9ad4439182011dd2a958e8286220ca0d"
+    },
+    "932c703e-105d-4afb-893f-5a61d9492cdc": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "gun-policy"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "56125933-b82a-46c5-847b-b2e9a146b89f"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "d37ec63214aa1198b9db09918a52c43e"
+    },
+    "0a752339-8e4c-43f1-a0eb-1f04bedc97f9": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "taxes"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "f7e5678d-dadd-4556-a2fc-446e24642ceb"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "1449782d40b5f47d65925abffd60f9b6"
+    },
+    "cf71a2de-9cba-4a19-87f0-7907f733b2a7": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Economic Policy and Labor"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "e167477a-d3b6-43ea-8348-d451946bfdda"
+        ]
+      },
+      "input_hash": "83a808a41d00aacb7585705f35a5a160"
+    },
+    "2517873e-0197-4351-b6f4-8e498b7aa6e0": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Healthcare and Social Safety Nets"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "b670be8a-ff95-4d89-9a1d-14d1fb2b5b5b"
+        ]
+      },
+      "input_hash": "10b8651fbb9debfeb63241543cffd9fe"
+    },
+    "266cb5e5-75a8-4a31-93e6-2672c2d394f6": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Healthcare and Social Safety Nets"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "b670be8a-ff95-4d89-9a1d-14d1fb2b5b5b"
+        ]
+      },
+      "input_hash": "09e9c15787f7aa4099b5c3721664a8b7"
+    },
+    "436a1997-1b41-40e9-8dd0-5ce8bd9d1848": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "2f2455534376986fa34ba0605bd09df2"
+    },
+    "011e1ed1-4ba8-4ee2-9995-0137c1fbb224": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "b33af7a6e3afc9df0014d465c39a92c7"
+    },
+    "4748e6f9-d360-4bdd-aa1f-e55a0e749921": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "taxes"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "f7e5678d-dadd-4556-a2fc-446e24642ceb"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "fbaa33056043711788d9fdf62b1946dd"
+    },
+    "4454c71a-15e5-4290-b7e2-73934fc3c0f8": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "2876b19b779877bc52ef715c7fbfe561"
+    },
+    "2b80f6ef-207a-4040-b840-59d4c99d2072": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "campaign-finance"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "92730f69-ae57-401c-8ad1-2d07834a895d"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "151693bcd3544b96743de4370b3f5b59"
+    },
+    "dbef2e60-5195-4b03-8cfa-335b656be1ef": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Judicial & Legal"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "e5d26154-d308-48a9-9a25-21d41d19a44f"
+        ]
+      },
+      "input_hash": "a3bae9d2a72af8607e5eb6240865e64b"
+    },
+    "76f39558-6872-4830-8db2-46a6c75e427b": {
+      "answer": {
+        "ceremonial": true,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": true,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "ad55c5fa446801a4d0efe70b6e0c7d53"
+    },
+    "c4081c03-9fdb-4acc-a5d9-e8023747c078": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Technology, Data, and Innovation",
+          "Public Safety and Law Enforcement"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "b15168c7-19bb-44a2-b462-4e75b2d9cf8c",
+          "699a14d1-fc6d-48ac-b3dc-492f3f59ec6c"
+        ]
+      },
+      "input_hash": "e39fae0332c511d696530af287c2ea11"
+    },
+    "b75717b3-791d-4152-b4b6-f0cbfe7128b7": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "growth-and-development"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "fb25c1ac-91cc-49bf-8afc-c7fa22ef45e4"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "67e522936965c03bfecc6a4f6413c9d3"
+    },
+    "71700668-8c3e-40b6-aadf-e65df0431a6e": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "gun-policy",
+          "judicial-criminal-justice"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "56125933-b82a-46c5-847b-b2e9a146b89f",
+          "9db07b16-1076-4b7d-ad89-ebe7b51f4336"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "1c56ccb1f3c7de1b834f7c640ce4a05b"
+    },
+    "a614ee2d-f20f-40f8-a9e7-12861037aa88": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "climate-change"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "f1e44d66-5d27-4b51-b54f-b7ace86f6a3c"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "1b43cfcfae9e546fd1d8bad353bbecc4"
+    },
+    "2fd3aee7-4729-499e-8494-557137ef86d2": {
+      "answer": {
+        "ceremonial": true,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": true,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "883ac884e68c729040974c36b86b464c"
+    },
+    "8062aff3-75a3-41f5-866e-32e61b5433d2": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Education and Schools"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "c7f4a1e8-3b96-4d52-8a07-51e2c9d6b430"
+        ]
+      },
+      "input_hash": "6add1a3a83812ecfa404b2f6f4f80e58"
+    },
+    "d343db71-9fbe-4d38-baa9-a0c43cd1a92d": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "78c5e33abea3dc38d91f9296c43508d1"
+    },
+    "482f0abf-db98-49d7-9a83-500c9e3b4815": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Healthcare and Social Safety Nets"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "b670be8a-ff95-4d89-9a1d-14d1fb2b5b5b"
+        ]
+      },
+      "input_hash": "f8e71d0a344c88b7ab0630225e283cba"
+    },
+    "363e42a6-7380-490b-9611-35678af17a2c": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "education-school-budget"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "49f0b171-2ddf-4e68-887f-0ba78a2562f1"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "0a7ef80d6afcb87056ced319b0c243e6"
+    },
+    "78920062-fee3-42f8-ad58-a4a2804ef640": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "27d6ae38888d02272fd207c93beead2e"
+    },
+    "8442294f-c68f-4485-aad0-5f8c59fd1da0": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "taxes"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "f7e5678d-dadd-4556-a2fc-446e24642ceb"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "744fa0d561c0057eca2fba03725bde3a"
+    },
+    "425b424c-da17-4a6e-8618-b617f7370250": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Economic Policy and Labor"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "e167477a-d3b6-43ea-8348-d451946bfdda"
+        ]
+      },
+      "input_hash": "cd3afa5090ef0459d56d79236983e7cd"
+    },
+    "12cfbe4f-9fbc-42de-9c58-8923a0951850": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "abortion"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "af2fdfd6-02c4-49df-b09c-cf8536f4773f"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "faa12129c8b507b679c00f399df8c574"
+    },
+    "f7f6d574-0643-4373-bcc0-43d4088b81ea": {
+      "answer": {
+        "ceremonial": true,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": true,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "9a3110d9cc2478631c81edc7f5ab9add"
+    },
+    "7f51a8bb-103e-479e-9a28-3818e432f437": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Healthcare and Social Safety Nets"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "b670be8a-ff95-4d89-9a1d-14d1fb2b5b5b"
+        ]
+      },
+      "input_hash": "43b88d8bf0ce04d45de0c718535d23ec"
+    },
+    "a7c8323d-200a-41f5-b6e7-3a516cabc995": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Environment and Climate Policy"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "1bc8f1e8-9ca9-425a-8da1-38d8b476a60c"
+        ]
+      },
+      "input_hash": "a48edb985febb9555dd3c4b8e32d82af"
+    },
+    "74f40b4b-a51b-486f-951e-7fbab11087d9": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "economic-development"
+        ],
+        "categories": [
+          "Technology, Data, and Innovation"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "eb3d1247-0de1-4b7f-baec-7259861efd53"
+        ],
+        "categoryIds": [
+          "b15168c7-19bb-44a2-b462-4e75b2d9cf8c"
+        ]
+      },
+      "input_hash": "e592d9e0179b2733e7de8a7f1e3b0b9c"
+    },
+    "f5823466-6ae1-47bf-a98f-d04c795b7bfa": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "taxes"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "f7e5678d-dadd-4556-a2fc-446e24642ceb"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "862552926245b5bb9cbf065afdaa1cfa"
+    },
+    "aafbe3f9-97bf-4d9c-b6ab-9d874084a892": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Judicial & Legal",
+          "Public Safety and Law Enforcement"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "e5d26154-d308-48a9-9a25-21d41d19a44f",
+          "699a14d1-fc6d-48ac-b3dc-492f3f59ec6c"
+        ]
+      },
+      "input_hash": "2bdc85de145c919a7549545e6705a020"
+    },
+    "252ae392-b3af-4600-95b4-f13d8bb6ed3a": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "economic-development"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "eb3d1247-0de1-4b7f-baec-7259861efd53"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "7b3847ea5e0623f46cae1fea59275774"
+    },
+    "d1ca364e-955c-49f7-a13f-9144e3327c45": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Foreign Policy and National Security"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "f41cef76-e438-4a0a-a9f3-13beba247f73"
+        ]
+      },
+      "input_hash": "c841cbd26b247349435aa0c85e303cd5"
+    },
+    "f28a2a49-a889-418b-a760-0ef80050bb08": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "9d7675f8a4c47eb5e9cdad3ca94428b9"
+    },
+    "86b98630-c75d-42e5-9cec-447320eb9ada": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "b9e3a5d93ad449a1747a5ab23dbfa999"
+    },
+    "e8b62089-2192-4536-b47f-668df052aad9": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "housing"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "669cac97-66a6-4087-b036-936fbe62efb3"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "532d48000b005dba3730134bde8c3a1c"
+    },
+    "923d833b-a2f8-49b0-8453-b8b2a3d5afe5": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Economic Policy and Labor"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "e167477a-d3b6-43ea-8348-d451946bfdda"
+        ]
+      },
+      "input_hash": "704ce93ee6a5b3ff55c3f0e119cc8f34"
+    },
+    "48ce09db-bba6-480a-86e8-5a25dfa13171": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Healthcare and Social Safety Nets"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "b670be8a-ff95-4d89-9a1d-14d1fb2b5b5b"
+        ]
+      },
+      "input_hash": "30e6d8f7518787b621c2c64f2bde980d"
+    },
+    "76dd5044-47a2-45cb-bb0d-9345923ddd78": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Public Safety and Law Enforcement"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "699a14d1-fc6d-48ac-b3dc-492f3f59ec6c"
+        ]
+      },
+      "input_hash": "adf7140caa85f198e6e117ed01baf56a"
+    },
+    "8218ca5c-5932-4158-9599-2926d08f56bc": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "gun-policy"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "56125933-b82a-46c5-847b-b2e9a146b89f"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "f21c8c88d7d5d8611267556b72a9d4c3"
+    },
+    "6dd02a54-d721-46fc-9005-0459d5595eed": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "residential-zoning"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "d4f18138-a2e0-4110-b925-7387d9d0d16d"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "acefb0af0f570d58e7e7c74801577370"
+    },
+    "7aab919b-de85-425b-bea3-b838eb928f05": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "32d4230507cd1d6f1526b9a61c092677"
+    },
+    "6386c26a-e998-4cc5-8dea-dc7b81b4e304": {
+      "answer": {
+        "ceremonial": true,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": true,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "c281ed21ae5d1b98198b118c16564a99"
+    },
+    "6c8fe834-5cf2-4c96-b1a8-2c5ced1d7a7f": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Public Safety and Law Enforcement",
+          "Technology, Data, and Innovation"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "699a14d1-fc6d-48ac-b3dc-492f3f59ec6c",
+          "b15168c7-19bb-44a2-b462-4e75b2d9cf8c"
+        ]
+      },
+      "input_hash": "f59368bb80236f42167057db37163e9a"
+    },
+    "97a902ad-d1c3-4ca8-982d-5b266a1ef1dc": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "cb6dfd6caf3ff52b2c054d24482bd874"
+    },
+    "81531be8-6cc9-4c1c-b469-c96be8e3caf4": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "9ed85c3cb49431ddfdb4c7a34decac39"
+    },
+    "8c379f80-e103-440c-a33a-c24d6015b172": {
+      "answer": {
+        "ceremonial": true,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": true,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "25738f6cd780220593cd6a18f092e5fd"
+    },
+    "4c1bdfe7-579f-4d82-ac86-5345a7c5e85c": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "4ac627b874341793df8a74f5c476d650"
+    },
+    "4aa12ee8-04ae-47c3-9244-8b681d8ad193": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "religious-freedom"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "6b9ba6d9-1001-43f5-b073-4d37130696fd"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "b3706da2999dc78a0c0e03e7ae3f6dd7"
+    },
+    "8a5bbbb5-aa9f-4564-b9a6-032428c39829": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "taxes"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "f7e5678d-dadd-4556-a2fc-446e24642ceb"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "f17ea1d08286988ddc0c9ee91bbde0ab"
+    },
+    "f441fa41-c0ec-48b4-97ed-314917878991": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Economic Policy and Labor"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "e167477a-d3b6-43ea-8348-d451946bfdda"
+        ]
+      },
+      "input_hash": "1c65451724f6cb3a38347de2cb79a65e"
+    },
+    "667c45d1-5995-4a95-9dbd-deaae7b573a0": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Public Safety and Law Enforcement"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "699a14d1-fc6d-48ac-b3dc-492f3f59ec6c"
+        ]
+      },
+      "input_hash": "c087dd2b3a484c35d0e33438036811e5"
+    },
+    "d3b149b0-2f4f-410d-b770-a6dd92e07d26": {
+      "answer": {
+        "ceremonial": true,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": true,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "29c63b61f687871b3c9279a8edd1bf31"
+    },
+    "e9c003c5-ed0c-405f-953f-376f59ea9666": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Foreign Policy and National Security"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "f41cef76-e438-4a0a-a9f3-13beba247f73"
+        ]
+      },
+      "input_hash": "c383177ae2538c93d1ced24cb828af6d"
+    },
+    "2d5fea1f-8049-46d8-96ba-04fa9cde030f": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Governance, Democracy, and Institutional Reform"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "6e958103-8877-4421-9279-39e96e00e6f9"
+        ]
+      },
+      "input_hash": "ebe0145fce4659f4da7a7619ff7a7909"
+    },
+    "6786918c-f84a-42c1-92db-08085b8c3284": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "border-security"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "407614a8-ba2c-4145-8224-233655e6ac3f"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "e775e4ccdf2dc3d47a936bc2e6380ecb"
+    },
+    "d344b5b3-49f2-4148-8b97-fb078d9977ce": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "taxes"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "f7e5678d-dadd-4556-a2fc-446e24642ceb"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "63f2e64c5f6e516ee3452811e654d6b2"
+    },
+    "fcb1539c-1c1f-489b-92d1-e4fe9b6c25dd": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Public Safety and Law Enforcement"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "699a14d1-fc6d-48ac-b3dc-492f3f59ec6c"
+        ]
+      },
+      "input_hash": "0316b1cd7bcf7312399e8612ea8cb9fb"
+    },
+    "b8676aaa-92d4-4457-927f-3627b309ab24": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "e0a9e3f7918be4c382173d6bdc9bef4c"
+    },
+    "1e76ee6e-4514-46df-bb86-fe0f9da268b0": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "judicial-access-to-justice"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "9d45acaf-1ba4-4cb8-95e1-5ed985223b91"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "ea7a10bc50fb41ed2ca7ada59af69aa7"
+    },
+    "4a1cd0e2-336e-4904-b9fd-3c0f45ce5a71": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "residential-zoning"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "d4f18138-a2e0-4110-b925-7387d9d0d16d"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "25e59d853e83eeadf8ed58af4d9fda21"
+    },
+    "c56644ba-6a64-435c-bf9e-9d25c3f70e8a": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "residential-zoning"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "d4f18138-a2e0-4110-b925-7387d9d0d16d"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "5e3d57e09615820df26a4d90a1943b6d"
+    },
+    "960b80ba-c0e2-41f0-845e-581a1a0b9311": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "03ea03c9396e0b8a2bfef2f35a2f531b"
+    },
+    "21ed36d4-f81f-4a19-a0a9-290416bc726d": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Education and Schools"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "c7f4a1e8-3b96-4d52-8a07-51e2c9d6b430"
+        ]
+      },
+      "input_hash": "126c84735c35754246d1441e59c980d5"
+    },
+    "28b8a968-6c80-4423-9d5f-1a4b92b37705": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Environment and Climate Policy"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "1bc8f1e8-9ca9-425a-8da1-38d8b476a60c"
+        ]
+      },
+      "input_hash": "6948fe6c9e23e087c6d78755d2663725"
+    },
+    "86752909-a939-4417-aee0-ac5d39ab7017": {
+      "answer": {
+        "ceremonial": true,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": true,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "c4f0b7f934d5e4f35ffd27eaf19ceacb"
+    },
+    "ef91f517-9f48-4bbe-84f1-fbe57c587d1c": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Education and Schools"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "c7f4a1e8-3b96-4d52-8a07-51e2c9d6b430"
+        ]
+      },
+      "input_hash": "fa389a1017a730e152a869a924273d97"
+    },
+    "355d8985-f42b-4a73-b323-9f09ff286a4d": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "healthcare"
+        ],
+        "categories": [
+          "Foreign Policy and National Security"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "e8dad4a8-eb93-4931-91f5-d8fb5d7dd529"
+        ],
+        "categoryIds": [
+          "f41cef76-e438-4a0a-a9f3-13beba247f73"
+        ]
+      },
+      "input_hash": "e4adc610919b3f2bb34c4988693cf875"
+    },
+    "0c6c0950-d9d6-4cee-bf54-0c6ae186e4ab": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "judicial-criminal-justice"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "9db07b16-1076-4b7d-ad89-ebe7b51f4336"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "2fb09351b8e248348d2902ac1af12b98"
+    },
+    "e24d641f-9f00-445c-86b3-047c069aa29c": {
+      "answer": {
+        "ceremonial": true,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": true,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "02b44eb342762252178439ed45cdaa4e"
+    },
+    "c0476e4e-c6c8-4f00-b27a-624d6168648e": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "school-vouchers"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "00b95a6a-75db-4521-b523-3326bba938de"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "99c1217335692fec0d38b8c64448eb42"
+    },
+    "ccac144f-e296-4f88-835a-557d22865ce2": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Environment and Climate Policy"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "1bc8f1e8-9ca9-425a-8da1-38d8b476a60c"
+        ]
+      },
+      "input_hash": "24acf5a91f1247e19b954ad28a9d0d7d"
+    },
+    "26158943-6b06-45fa-a14c-8247171c94f2": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Economic Policy and Labor"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "e167477a-d3b6-43ea-8348-d451946bfdda"
+        ]
+      },
+      "input_hash": "50498f0af165331ad1b44cf9deaf1882"
+    },
+    "f4883359-5256-456a-815a-b2899e5b9790": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Public Safety and Law Enforcement"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "699a14d1-fc6d-48ac-b3dc-492f3f59ec6c"
+        ]
+      },
+      "input_hash": "564a263cfaf6572c3e0eabbd0beef8c3"
+    },
+    "3b212b9b-f198-446c-8f78-f916d76fa908": {
+      "answer": {
+        "ceremonial": true,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": true,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "55af6de0f8702d55dc5f22d81969b3eb"
+    },
+    "1e459324-2476-4c8d-84ff-3c5950a37885": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Governance, Democracy, and Institutional Reform"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "6e958103-8877-4421-9279-39e96e00e6f9"
+        ]
+      },
+      "input_hash": "57f74d6de8269dcc22994dac72b259b3"
+    },
+    "36214fba-a1f3-4032-bf4c-d592ba7f495b": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Education and Schools"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "c7f4a1e8-3b96-4d52-8a07-51e2c9d6b430"
+        ]
+      },
+      "input_hash": "92dfabfc2f99479a6f4ec976b12d3347"
+    },
+    "34ca16d6-d938-45ef-b6d0-86cb142040aa": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "fossil-fuels",
+          "taxes"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "a22215c3-6693-4bc2-b248-01aebba14570",
+          "f7e5678d-dadd-4556-a2fc-446e24642ceb"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "f5a5a32701be9a9933d4f50504879439"
+    },
+    "0b380849-3608-4307-9708-e9ab7790530a": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Education and Schools"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "c7f4a1e8-3b96-4d52-8a07-51e2c9d6b430"
+        ]
+      },
+      "input_hash": "1b11abe796bab9491dd9d8ba20a68ddb"
+    },
+    "9ea5b3b5-105e-479a-88ee-f60bffe52f50": {
+      "answer": {
+        "ceremonial": true,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": true,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "7ec865cae078b42c8177b3bed5b25575"
+    },
+    "433cd1f8-8049-428f-92df-46c49f7019b7": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Healthcare and Social Safety Nets"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "b670be8a-ff95-4d89-9a1d-14d1fb2b5b5b"
+        ]
+      },
+      "input_hash": "64a49138f99559438c33e1e5f2331621"
+    },
+    "94dc2cbf-3b82-4147-98cb-96d757fb45b2": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "city-sanitation"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "7687de4f-4d0b-462a-b803-bdfb23b16b42"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "e5144bdc7a606ef4c2a0cf82068f73ef"
+    },
+    "8974fbc0-c74d-40fb-9a44-6c139ffdcc26": {
+      "answer": {
+        "ceremonial": true,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": true,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "62a4f46da56c1bd9810de0f6764854f3"
+    },
+    "bbee15a3-f896-4095-aa7b-154d9b2bbaa0": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "8111c99f436b58d5c3ab47ee5f694ca9"
+    },
+    "4ebc26c5-0448-4d1f-a8f5-10b46f33e050": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Judicial & Legal"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "e5d26154-d308-48a9-9a25-21d41d19a44f"
+        ]
+      },
+      "input_hash": "b0a48d30f012e804f2f52c8ac070a755"
+    },
+    "4d48bfa3-23fd-42c0-910a-43ad84a485ac": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Environment and Climate Policy"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "1bc8f1e8-9ca9-425a-8da1-38d8b476a60c"
+        ]
+      },
+      "input_hash": "d7b77bb75ddd418b6b6613d2dfced116"
+    },
+    "a4189f67-3522-4006-9052-f8219668b256": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "education-school-budget"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "49f0b171-2ddf-4e68-887f-0ba78a2562f1"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "ddbb99dcf4edbd291ab9c34b195ea1bf"
+    },
+    "9775ec0f-3051-432a-815d-c6b75d76f6c9": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "a182e436d98c576e5b25ee315a4025fc"
+    },
+    "8dda47ea-ee43-443b-b479-7f4632631da1": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Healthcare and Social Safety Nets"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "b670be8a-ff95-4d89-9a1d-14d1fb2b5b5b"
+        ]
+      },
+      "input_hash": "1210c788e083303922e81cf828d9f5a3"
+    },
+    "6a878e54-8bec-4c17-a23c-7755824f8a40": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "a34c85fe160866990d1f6ad0ecb59813"
+    },
+    "b9aae151-db27-4d21-871e-33932898709a": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "324fe70d9136c856f30d77e7ae7fb8c6"
+    },
+    "e999e93d-9ae3-4125-bb5c-ab80ebaef953": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "public-safety-approach"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "e9ebefcd-c496-45e8-b816-a79f8442ba85"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "bc2a35b1cdfb1910df0d96a6e5758111"
+    },
+    "613bc219-43c3-40cc-97b5-9bc614c2dec4": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "a34c85fe160866990d1f6ad0ecb59813"
+    },
+    "e749b483-fafd-46d3-bc76-91e6ec1d65e0": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "cannabis-policy"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "2d893b95-9365-48f3-b7d6-1d0db8216518"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "1cd87b719b0ee712959bc0dc155ad710"
+    },
+    "ed8def90-599b-4272-a0ef-0aab2e3b884f": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Public Safety and Law Enforcement"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "699a14d1-fc6d-48ac-b3dc-492f3f59ec6c"
+        ]
+      },
+      "input_hash": "401df427aac2043b4a51c8c64bc45342"
+    },
+    "a081c1a5-23da-4215-9407-d5d23285a134": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Environment and Climate Policy"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "1bc8f1e8-9ca9-425a-8da1-38d8b476a60c"
+        ]
+      },
+      "input_hash": "f6ef51b53cb0d63bfaa3258e403ecf78"
+    },
+    "c3f1dd0e-b04e-411e-8b79-55597d5cd717": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Public Safety and Law Enforcement"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "699a14d1-fc6d-48ac-b3dc-492f3f59ec6c"
+        ]
+      },
+      "input_hash": "cf89f04b1ca01d570d89d1f6ef594457"
+    },
+    "041dffd4-0781-4725-ad0d-49524f73d432": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "taxes"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "f7e5678d-dadd-4556-a2fc-446e24642ceb"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "3a769df5db63b2992650b65e311563c6"
+    },
+    "6d27f7ea-48e4-4ef7-a047-3508b7c3622b": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "3df5444fc5d4689da54052d787bbc889"
+    },
+    "aa2471dd-726b-4f3f-9ae9-d320f864d72c": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "climate-change",
+          "transportation-priorities"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "f1e44d66-5d27-4b51-b54f-b7ace86f6a3c",
+          "ba59337e-30e2-4aba-a39a-426b3366eb27"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "cc5c393f958088d9fa21ff37afa28946"
+    },
+    "4da6fb71-059d-4b1c-aa70-2e426c32c9b4": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Public Safety and Law Enforcement"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "699a14d1-fc6d-48ac-b3dc-492f3f59ec6c"
+        ]
+      },
+      "input_hash": "716d0796745f871f5725b5a98120117b"
+    },
+    "790432de-cd07-45fb-ab1f-4c3504211bb0": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "growth-and-development"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "fb25c1ac-91cc-49bf-8afc-c7fa22ef45e4"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "19c7ccaa105e46e7ba9d5bafe771ae08"
+    },
+    "db2cab1b-ef47-438b-8c58-4ae134c94c99": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "61f75907b51135ba2b5467c9101f326d"
+    },
+    "61058789-23bd-4b7d-a360-31edee66c054": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Education and Schools"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "c7f4a1e8-3b96-4d52-8a07-51e2c9d6b430"
+        ]
+      },
+      "input_hash": "a66b79bf4130df26b76d6c850c827ed3"
+    },
+    "6623f8c6-0a7d-481f-9779-1435425157ac": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "healthcare",
+          "civil-rights"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "e8dad4a8-eb93-4931-91f5-d8fb5d7dd529",
+          "0bc588c6-39e1-4084-b5de-cac909b8b762"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "ae417eb1354c7753cd38f5ed5a272f91"
+    },
+    "df310b3f-e807-400e-8f50-3cc33ffe804c": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "civil-rights"
+        ],
+        "categories": [
+          "Technology, Data, and Innovation"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "0bc588c6-39e1-4084-b5de-cac909b8b762"
+        ],
+        "categoryIds": [
+          "b15168c7-19bb-44a2-b462-4e75b2d9cf8c"
+        ]
+      },
+      "input_hash": "71f647c56cc02eaff42ad70d5c131156"
+    },
+    "8322d8b7-5e3f-4e53-847b-b82aa094cf53": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Healthcare and Social Safety Nets"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "b670be8a-ff95-4d89-9a1d-14d1fb2b5b5b"
+        ]
+      },
+      "input_hash": "f7a90318b5809b33b844bfb02e2ec6ca"
+    },
+    "e3a830e1-67eb-42c5-9bc4-4a5c9cc80a24": {
+      "answer": {
+        "ceremonial": true,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": true,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "1faac83931dc4fbb6bec6c2ef2a4b797"
+    },
+    "7a50e234-6419-4f43-9d37-b0873b989566": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "gun-policy"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "56125933-b82a-46c5-847b-b2e9a146b89f"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "4bacb24e67dc7db642d663bae9526e2b"
+    },
+    "9121d942-9b06-4e33-a737-7a9cd83843ad": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Education and Schools",
+          "Healthcare and Social Safety Nets"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "c7f4a1e8-3b96-4d52-8a07-51e2c9d6b430",
+          "b670be8a-ff95-4d89-9a1d-14d1fb2b5b5b"
+        ]
+      },
+      "input_hash": "efcc016ea876b06f84714290df97109b"
+    },
+    "50e01bd7-48c6-4d40-90e3-0fc5674493e9": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Environment and Climate Policy"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "1bc8f1e8-9ca9-425a-8da1-38d8b476a60c"
+        ]
+      },
+      "input_hash": "b55263b99de53148b4575c1181de5c70"
+    },
+    "d3bc5232-f1f5-4292-b7fc-491cb615befb": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Governance, Democracy, and Institutional Reform"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "6e958103-8877-4421-9279-39e96e00e6f9"
+        ]
+      },
+      "input_hash": "627468ea1c368a5f80a3a90fc619c0dd"
+    },
+    "9b3f693c-d630-4c80-a7f1-c67c970c797e": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Public Safety and Law Enforcement"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "699a14d1-fc6d-48ac-b3dc-492f3f59ec6c"
+        ]
+      },
+      "input_hash": "d1fbed614c0df925e8b5317bc557b3e1"
+    },
+    "e03c5859-e6ff-4f98-9739-bc833048bf30": {
+      "answer": {
+        "ceremonial": true,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": true,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "4b7687e9ae23dea3f37e2011913bff16"
+    },
+    "2ce3725c-d966-493d-9075-5b91842d26ef": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "tariffs"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "683c8084-2281-4920-a07c-18439b2dd413"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "d13148363175b7c5e338476dc5e60b37"
+    },
+    "efc33b5a-a5fc-414a-8d95-a3cf821d7007": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "climate-change"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "f1e44d66-5d27-4b51-b54f-b7ace86f6a3c"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "8587206301faec2e4bf9ba7e232a604f"
+    },
+    "cf4fc256-ba3c-42cd-b463-889f49cc2ead": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Healthcare and Social Safety Nets"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "b670be8a-ff95-4d89-9a1d-14d1fb2b5b5b"
+        ]
+      },
+      "input_hash": "9f8a17935c74563a771ba4a887dedce3"
+    },
+    "94c4bc79-6df6-497a-91b6-b254083faf58": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "climate-change"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "f1e44d66-5d27-4b51-b54f-b7ace86f6a3c"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "09da9ec432729ce1383ee567a3a42576"
+    },
+    "f977286c-67b2-4d15-9cf0-9db56b67d2a0": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "tariffs"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "683c8084-2281-4920-a07c-18439b2dd413"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "5487427b25e065ba7ec144a4d3cb8fed"
+    },
+    "c2f3c92f-3441-467d-a21e-6fbc89e7dbde": {
+      "answer": {
+        "ceremonial": true,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": true,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "fdd81b316266980057bd6cab1d7f8238"
+    },
+    "6d6a7bec-10fc-4b4c-8ed1-439a202fe34b": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "gun-policy",
+          "judicial-criminal-justice"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "56125933-b82a-46c5-847b-b2e9a146b89f",
+          "9db07b16-1076-4b7d-ad89-ebe7b51f4336"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "1c56ccb1f3c7de1b834f7c640ce4a05b"
+    },
+    "4cb58e60-d8a4-4b5d-8977-5201d6cd7d12": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "local-environment"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "1935979c-b290-42e4-baa5-8cb0138b4ffa"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "b617f86343f8e71583eb97719027f4b3"
+    },
+    "209fd1b3-68c0-48f0-bf3f-22ea6b928564": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "housing"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "669cac97-66a6-4087-b036-936fbe62efb3"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "4fc65eadc2db4f34d89e84fed5a2fb17"
+    },
+    "feb13857-6e33-480f-8e19-fa12125583c8": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "growth-and-development"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "fb25c1ac-91cc-49bf-8afc-c7fa22ef45e4"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "8dfdd13340f76ea056d1ec7ceb8a1ddd"
+    },
+    "c7cf68c7-49db-4bb5-be4e-4632e811540e": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "gun-policy"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "56125933-b82a-46c5-847b-b2e9a146b89f"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "f852675f0fba16790d058818646ac126"
+    },
+    "0c73e04d-848f-4638-8563-a49676bff4c6": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Economic Policy and Labor"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "e167477a-d3b6-43ea-8348-d451946bfdda"
+        ]
+      },
+      "input_hash": "9a1345a014209c723c052c7429739fc0"
+    },
+    "c81c4991-59c2-4d58-ba4b-fc49d0956a00": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "042a0716604f8525d8cec9d522d2f10c"
+    },
+    "b334961d-e5e4-4140-bb1a-073820dc221f": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "a34c85fe160866990d1f6ad0ecb59813"
+    },
+    "209153d6-8b27-43a2-9bca-112a91cd69b7": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Technology, Data, and Innovation"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "b15168c7-19bb-44a2-b462-4e75b2d9cf8c"
+        ]
+      },
+      "input_hash": "9bd487474a011a7eb187e4a8d3a857ff"
+    },
+    "71c212fa-726a-49e2-bab7-702630a8afc1": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "973ddbbccd9a88ba8a2e0bb908a59657"
+    },
+    "e72839b5-9fe2-44cb-886a-4b535c69d097": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Education and Schools",
+          "Technology, Data, and Innovation"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "c7f4a1e8-3b96-4d52-8a07-51e2c9d6b430",
+          "b15168c7-19bb-44a2-b462-4e75b2d9cf8c"
+        ]
+      },
+      "input_hash": "adf0e70636a5eb52aa179e8a010c91dd"
+    },
+    "28df9784-50df-475f-a076-d66e018344e6": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "climate-change"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "f1e44d66-5d27-4b51-b54f-b7ace86f6a3c"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "0af9e3521248730e49ca58fb877e1d55"
+    },
+    "96866677-bfec-42f8-a97c-d2e4d852e429": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "education-curriculum"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "6c43fdec-d084-415d-a15d-d78f48d4fb34"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "5fc8e234b726d876a5de52971880fb00"
+    },
+    "a02d3ec9-6f91-407c-adcb-cc26f2cbc58f": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "tariffs"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "683c8084-2281-4920-a07c-18439b2dd413"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "36b3b414442749584cc9fb94753e2792"
+    },
+    "4dfe1fa4-be0c-4472-a3b3-d90d0d93a4eb": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Education and Schools"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "c7f4a1e8-3b96-4d52-8a07-51e2c9d6b430"
+        ]
+      },
+      "input_hash": "665262d5d4eaf4868174a69d9d070430"
+    },
+    "7fa8f1f2-dc74-46aa-a8a5-9a78f7f1c831": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "a34c85fe160866990d1f6ad0ecb59813"
+    },
+    "77b060e2-35df-434e-9e8f-0fdfb10cd22f": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "housing"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "669cac97-66a6-4087-b036-936fbe62efb3"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "d52b808b84a7ffefa0534eee5f04430e"
+    },
+    "35917768-ba3d-4e7a-b1c4-744ba1777085": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Public Safety and Law Enforcement"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "699a14d1-fc6d-48ac-b3dc-492f3f59ec6c"
+        ]
+      },
+      "input_hash": "0e6898729af6cc6cb6f6adeaaa09fe13"
+    },
+    "286344cc-1101-4fee-b541-e3d983bf62db": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Public Safety and Law Enforcement"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "699a14d1-fc6d-48ac-b3dc-492f3f59ec6c"
+        ]
+      },
+      "input_hash": "f10f81fcd359396d7cf15ae79555f92f"
+    },
+    "381b7ad1-f4e0-4bdb-9749-d17a79760fb5": {
+      "answer": {
+        "ceremonial": true,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": true,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "4962bbbb4a0ba70adb36a87aad285b6c"
+    },
+    "f26af219-9951-4c8a-9a77-6f34e96d3838": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Education and Schools"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "c7f4a1e8-3b96-4d52-8a07-51e2c9d6b430"
+        ]
+      },
+      "input_hash": "9a7753822dda1292371ea586db0b963a"
+    },
+    "e665a942-8532-4576-a473-f7bcd63e6521": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "5698875243a15fcc7901f1c52b164904"
+    },
+    "e2f151ef-9a0e-4e82-b983-f20a6b6c8784": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "abortion"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "af2fdfd6-02c4-49df-b09c-cf8536f4773f"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "5925510702e0704c462d635e65d2fcc9"
+    },
+    "0ac31b2e-ee2e-4837-b333-f0b5d7ac2959": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "judicial-criminal-justice"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "9db07b16-1076-4b7d-ad89-ebe7b51f4336"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "5fad9397d2152619b2ef0dd8cc26ceb7"
+    },
+    "80da3a6c-4785-4561-807f-996fc04d1e7e": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Governance, Democracy, and Institutional Reform"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "6e958103-8877-4421-9279-39e96e00e6f9"
+        ]
+      },
+      "input_hash": "f7c4b82031c8a073f0ccc41c87f74f75"
+    },
+    "ba7c9fff-78c7-4347-a794-514f699f35f4": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "climate-change",
+          "taxes"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "f1e44d66-5d27-4b51-b54f-b7ace86f6a3c",
+          "f7e5678d-dadd-4556-a2fc-446e24642ceb"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "fb0cd2a76be95373e2135ce333a6dbb3"
+    },
+    "abbd7bbb-9e9a-4df2-8c83-53e95c42cdc6": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "f6b94326d0746245c563f4742b71faac"
+    },
+    "c3eaffda-61b4-4bcd-8997-54f49c63fee4": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Environment and Climate Policy"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "1bc8f1e8-9ca9-425a-8da1-38d8b476a60c"
+        ]
+      },
+      "input_hash": "1c39c02cd548e40a6bf9356dfac8bd60"
+    },
+    "e86954a2-4188-4a78-a250-692c14e22326": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Environment and Climate Policy"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "1bc8f1e8-9ca9-425a-8da1-38d8b476a60c"
+        ]
+      },
+      "input_hash": "f3d21b438547d3560d2c42d70c7d0f83"
+    },
+    "b761d4a2-8a3b-4d4e-849d-43ec03b47c7f": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Environment and Climate Policy"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "1bc8f1e8-9ca9-425a-8da1-38d8b476a60c"
+        ]
+      },
+      "input_hash": "08b9651858ad0a86539e4c4083d21c99"
+    },
+    "ab69abff-a179-4880-950d-ec711270115a": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "2876b19b779877bc52ef715c7fbfe561"
+    },
+    "adfc059c-7564-4ad3-b1a8-78e4ce7088e8": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "residential-zoning"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "d4f18138-a2e0-4110-b925-7387d9d0d16d"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "ce36292e2c39dcfb5b877be7418a9e8d"
+    },
+    "6c55d746-ee9d-4c59-bc7a-34f5693cadd4": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Public Safety and Law Enforcement"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "699a14d1-fc6d-48ac-b3dc-492f3f59ec6c"
+        ]
+      },
+      "input_hash": "9118f2e87666f4a3deadfb506bf5d5e0"
+    },
+    "f9af1108-5406-4655-9c15-0c2b1012486b": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Judicial & Legal"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "e5d26154-d308-48a9-9a25-21d41d19a44f"
+        ]
+      },
+      "input_hash": "5e9000b2db5a42ba0bc7c83a92261fcf"
+    },
+    "61e08d1c-fefd-44e3-b229-e5727a4b9d99": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "education-school-budget"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "49f0b171-2ddf-4e68-887f-0ba78a2562f1"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "ddc832e32f27bc734c04e6d6160c1382"
+    },
+    "42e4ff1b-b42e-4023-b257-0a10b5869adc": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "fa5a3a941e3968680bf47381968f26ab"
+    },
+    "89cfb5ca-692e-43d1-a8ee-d94c3e7971c7": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Environment and Climate Policy"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "1bc8f1e8-9ca9-425a-8da1-38d8b476a60c"
+        ]
+      },
+      "input_hash": "a5ea0981aa97eb6630e567616bb9b774"
+    },
+    "f333de05-7647-41a1-89cb-9b375711c0a5": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "education-curriculum"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "6c43fdec-d084-415d-a15d-d78f48d4fb34"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "c23148f1b79e6d443e5bf594c3e1af43"
+    },
+    "c0f27468-e339-427f-8909-2bd60c228f44": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Environment and Climate Policy"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "1bc8f1e8-9ca9-425a-8da1-38d8b476a60c"
+        ]
+      },
+      "input_hash": "0fad3907fa5c63083185c889a5f0d4b8"
+    },
+    "e13364d5-5bc7-4b02-9263-3f1a2f5fdbae": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Judicial & Legal"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "e5d26154-d308-48a9-9a25-21d41d19a44f"
+        ]
+      },
+      "input_hash": "71a4315967f51a43ca21ebeb376ceb63"
+    },
+    "9be5e323-5ee9-4fff-a09c-0d6f55205fa4": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Public Safety and Law Enforcement"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "699a14d1-fc6d-48ac-b3dc-492f3f59ec6c"
+        ]
+      },
+      "input_hash": "016357d89e555340ea1e957335f5fe27"
+    },
+    "143eb028-5bec-44b8-aaa4-dce92c45ad58": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "831f244c419f039495c4edd09334e486"
+    },
+    "2712886d-e29e-4a91-b3ce-fc5d52dd5c75": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "civil-rights"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "0bc588c6-39e1-4084-b5de-cac909b8b762"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "006953a310855f46bfe83de9bb9df907"
+    },
+    "0c74465e-7c93-450e-bb7f-4644e8d232f6": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Environment and Climate Policy"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "1bc8f1e8-9ca9-425a-8da1-38d8b476a60c"
+        ]
+      },
+      "input_hash": "f0baaa5bbf931f7db954a9abfcd311ee"
+    },
+    "8a47491e-d5cf-4b81-8487-acacc78af1de": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Environment and Climate Policy"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "1bc8f1e8-9ca9-425a-8da1-38d8b476a60c"
+        ]
+      },
+      "input_hash": "8a5af5d05f60097905b3e2250eb7d843"
+    },
+    "dc23a7fd-0b17-4e34-8e0a-c7bf34aad3e5": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Foreign Policy and National Security"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "f41cef76-e438-4a0a-a9f3-13beba247f73"
+        ]
+      },
+      "input_hash": "d7bcf1ba19efe433e919cafc584cb024"
+    },
+    "842c6d7f-fa55-45b2-a942-31b6b37dfd26": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "local-immigration"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "b9ccee94-ad96-4f10-b655-889d8e5abe92"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "094d92b88edcc8bd31873097f7355244"
+    },
+    "6a9d00cb-b8d0-48c0-9abd-de1b04b6ec48": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Judicial & Legal"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "e5d26154-d308-48a9-9a25-21d41d19a44f"
+        ]
+      },
+      "input_hash": "8530efbd368fc887d820189758c96ec1"
+    },
+    "078e2eb1-d437-4568-a45b-e035bd73286c": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "climate-change"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "f1e44d66-5d27-4b51-b54f-b7ace86f6a3c"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "2f0e596392cc423331e291b8bd0526d3"
+    },
+    "250ccb25-8766-4875-a775-1757d6dc8b8f": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Healthcare and Social Safety Nets"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "b670be8a-ff95-4d89-9a1d-14d1fb2b5b5b"
+        ]
+      },
+      "input_hash": "96aba3e3776bc6fdab6cc7c7b273c4ea"
+    },
+    "3bb6c859-00da-4a7d-a342-ebef17f8f786": {
+      "answer": {
+        "ceremonial": true,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": true,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "c3d7a8771921d028af171d8640c6053a"
+    },
+    "b3bb490d-6c46-41f3-9b62-1e6c9dd5ec4e": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "c5379dec52ebba09900e048133f9ef4c"
+    },
+    "9e830463-7863-491f-8bf1-69df9df52802": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Governance, Democracy, and Institutional Reform"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "6e958103-8877-4421-9279-39e96e00e6f9"
+        ]
+      },
+      "input_hash": "0a9b2a3a2a136873aa74b8db4c5e55d4"
+    },
+    "0c4ce45b-0d35-491f-af3b-7ea2044f9eda": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Economic Policy and Labor"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "e167477a-d3b6-43ea-8348-d451946bfdda"
+        ]
+      },
+      "input_hash": "4269871d3a9d8ed03781240d3460800c"
+    },
+    "cee5df4d-e6ca-46e5-8700-0c775a85939c": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "2876b19b779877bc52ef715c7fbfe561"
+    },
+    "1ef00ea3-e5bf-45b1-832e-22b5c146f2bc": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Technology, Data, and Innovation"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "b15168c7-19bb-44a2-b462-4e75b2d9cf8c"
+        ]
+      },
+      "input_hash": "9552f789ca13da9b6dfffbad1d569d75"
+    },
+    "08bf447c-e289-46cd-9561-64160ba9889d": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "economic-development"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "eb3d1247-0de1-4b7f-baec-7259861efd53"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "93b74dd73a0f2e53fd5629ad6d1ed5d1"
+    },
+    "d923a5b2-2b99-4db7-93ac-da16ccee6134": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Healthcare and Social Safety Nets"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "b670be8a-ff95-4d89-9a1d-14d1fb2b5b5b"
+        ]
+      },
+      "input_hash": "0ecd5b41c3c2dc8c788312ec3015b0a2"
+    },
+    "8a4c4932-6003-47df-9e29-3f3ca84619b7": {
+      "answer": {
+        "ceremonial": true,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": true,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "ddba5afff77920fe64f7f0ade48871df"
+    },
+    "93bd18ab-7e1e-4a5c-a3cf-73a9a1cc2b40": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "2876b19b779877bc52ef715c7fbfe561"
+    },
+    "530b44d7-5364-4a42-841c-2a4ea9bb6467": {
+      "answer": {
+        "ceremonial": true,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": true,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "71899002d03b2d3d9f8a03fb22c4f287"
+    },
+    "be88fec1-cae9-4312-993d-48fe91fc9856": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "cf90cccc39e6b1fa5edbff7a11fc1891"
+    },
+    "5b186e04-69ed-4aae-8d02-797716d800ce": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "0e67650809eaf6b636a1878ef512aad4"
+    },
+    "7ced134c-44f7-4681-a0db-381747a9203b": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "education-school-budget"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "49f0b171-2ddf-4e68-887f-0ba78a2562f1"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "74b334ffd8a513582fba19b9fbff4f04"
+    },
+    "3877d874-f623-422c-b075-ac020e75bc09": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "campaign-finance"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "92730f69-ae57-401c-8ad1-2d07834a895d"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "a50498959ab82e6458d5972459c695ea"
+    },
+    "7479fba4-46bd-4bf1-8cda-220e3ed3dd5d": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "897437074559282c01be3022496322fa"
+    },
+    "4ebb4ea1-da70-4e23-a821-9524b9e425c8": {
+      "answer": {
+        "ceremonial": true,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": true,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "0ffb398e4998f76fd2f1c5a6a0f60914"
+    },
+    "f93c7695-afe6-4770-89e0-e113854da9fa": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Healthcare and Social Safety Nets"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "b670be8a-ff95-4d89-9a1d-14d1fb2b5b5b"
+        ]
+      },
+      "input_hash": "0bbf9b2f20b5c56e26576c7f1c0e1631"
+    },
+    "14579572-53f9-46ad-b8b5-963b7ca7d7bc": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Economic Policy and Labor"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "e167477a-d3b6-43ea-8348-d451946bfdda"
+        ]
+      },
+      "input_hash": "b5073b5f8407f3f04252c9becbb5a4ad"
+    },
+    "b6bd0f74-0630-4ccf-8d46-a220750d4768": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "fossil-fuels",
+          "taxes"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "a22215c3-6693-4bc2-b248-01aebba14570",
+          "f7e5678d-dadd-4556-a2fc-446e24642ceb"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "3eb94f2c1166bd5a1113a9d891545e36"
+    },
+    "15db5614-8409-484f-82ae-01d34dfa634e": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Healthcare and Social Safety Nets",
+          "Foreign Policy and National Security"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "b670be8a-ff95-4d89-9a1d-14d1fb2b5b5b",
+          "f41cef76-e438-4a0a-a9f3-13beba247f73"
+        ]
+      },
+      "input_hash": "480069e20550fa91237837efbc318481"
+    },
+    "9c31026f-7ba1-46cc-ae41-7ed405fba405": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Environment and Climate Policy"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "1bc8f1e8-9ca9-425a-8da1-38d8b476a60c"
+        ]
+      },
+      "input_hash": "8a595850c29de9151513828ac25ee532"
+    },
+    "9dad52b4-f164-42bb-b929-85e243c88cc8": {
+      "answer": {
+        "ceremonial": true,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": true,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "35359cf022ac0754f151cedfc71dcb32"
+    },
+    "4e53d448-63f4-471f-b04d-8140799fe5c8": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "c4f31f72971f75bb9320552c446318ac"
+    },
+    "2690c78c-6e1e-4534-9b33-33d4cfd1c625": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "city-sanitation"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "7687de4f-4d0b-462a-b803-bdfb23b16b42"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "e21a19ad4c557aaad4c516a26a6a0ed1"
+    },
+    "3c503363-b189-45eb-8ff4-1095793e179b": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "transportation-priorities"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "ba59337e-30e2-4aba-a39a-426b3366eb27"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "9c78c08bd50ec0babd0666a0afe68317"
+    },
+    "2b6042e9-2261-454b-be65-fe4a594f74a0": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "city-sanitation"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "7687de4f-4d0b-462a-b803-bdfb23b16b42"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "5609000abaa55865c65ce519a74272a5"
+    },
+    "0483dbb0-4f1b-4597-a6f9-b73f63c2e375": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "economic-development",
+          "climate-change"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "eb3d1247-0de1-4b7f-baec-7259861efd53",
+          "f1e44d66-5d27-4b51-b54f-b7ace86f6a3c"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "39427c761691993a1f0e7170a133ed68"
+    },
+    "cfe32753-3c61-4859-b223-6dc072cd18c5": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "rent-regulation"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "c308e8e8-caac-44f5-ab04-dbfecf40bbe2"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "e3acb05e928e5e4aff98cd1dc4245798"
+    },
+    "64e9a3b6-414e-44df-a024-aa7193d9beeb": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "judicial-criminal-justice"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "9db07b16-1076-4b7d-ad89-ebe7b51f4336"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "66e68171d95d93d33555ed128052327b"
+    },
+    "576b5897-26e9-4432-a80f-582a3068c1bc": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "education-ai"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "61269f44-9c7f-4b27-818a-3508009f6ae2"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "e067cf1942ee3b9e33b28199b6c2c069"
+    },
+    "27645b9a-7b9f-4d87-b01f-72dee3b6f963": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "taxes"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "f7e5678d-dadd-4556-a2fc-446e24642ceb"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "f53dff69153888ec6621d3fe5bafd841"
+    },
+    "dcbe0f1e-2591-418b-98e1-5ba47629e9c5": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Judicial & Legal"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "e5d26154-d308-48a9-9a25-21d41d19a44f"
+        ]
+      },
+      "input_hash": "7d1e808c9c3fda50d9b87f58b7ed605e"
+    },
+    "2f544090-1687-4737-a453-86ed942a805b": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "civil-rights"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "0bc588c6-39e1-4084-b5de-cac909b8b762"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "520c76afbc82fd761945debc9ed6a7c1"
+    },
+    "d7eecb20-80b4-4c9a-8c50-9891dd9f66f6": {
+      "answer": {
+        "ceremonial": true,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": true,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "d1e8ef36c3483217e52dcc625ffe2776"
+    },
+    "50aa2e0b-015b-494a-9081-e2164e1e1187": {
+      "answer": {
+        "ceremonial": true,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": true,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "e33fe85aedd36b204e7a844d95ba4aab"
+    },
+    "9de154c6-520b-416b-862e-1fd72aafed5d": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Civil Rights and Social Policy"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "eff63c93-dab4-498b-9868-28742caa0132"
+        ]
+      },
+      "input_hash": "1753dbdbf2ddc565d818a764c066088a"
+    },
+    "279dbed1-f807-4c6f-8ed7-e511034f9bb6": {
+      "answer": {
+        "ceremonial": true,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": true,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "e389cacbfb2e060b873b86a21be81312"
+    },
+    "69da4409-3e2e-4f65-8095-236b43745ac8": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "543a6b08c3cb0b22d53458ddbd8e0b31"
+    },
+    "0cf9e7f7-c05d-4bc8-83bb-b815f6ad1dcc": {
+      "answer": {
+        "ceremonial": true,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": true,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "150a679de08b0c1783b286d43ac9f2b8"
+    },
+    "2fbafa1c-3fc8-4d14-a0c6-257ad41d23bd": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "medicare/aid"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "cab61e8a-64fe-4bbd-bc08-fe9914d0091b"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "7fff8ede2ad347ee33556dac5bf298a1"
+    },
+    "cddeba75-7a27-4ae7-8acd-a324d463a8f4": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Healthcare and Social Safety Nets"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "b670be8a-ff95-4d89-9a1d-14d1fb2b5b5b"
+        ]
+      },
+      "input_hash": "e60b85141faf0049465e9631bc66154d"
+    },
+    "12737dff-2124-4dbb-9915-6a717b1fe4ee": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Environment and Climate Policy"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "1bc8f1e8-9ca9-425a-8da1-38d8b476a60c"
+        ]
+      },
+      "input_hash": "2b4c323f3ca1ece07d28620a63024f8a"
+    },
+    "ed05e2cf-0b16-419a-b320-638e9d85c788": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Foreign Policy and National Security"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "f41cef76-e438-4a0a-a9f3-13beba247f73"
+        ]
+      },
+      "input_hash": "297302a9b951d9b057340bd9c7473278"
+    },
+    "94525364-a49f-4529-9036-a88ffb95a84e": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Governance, Democracy, and Institutional Reform"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "6e958103-8877-4421-9279-39e96e00e6f9"
+        ]
+      },
+      "input_hash": "413191c538f36195bb5cd3ab3f7d6696"
+    },
+    "ff2a86eb-b542-4e20-83e7-2f03b97df309": {
+      "answer": {
+        "ceremonial": true,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": true,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "c078c00779332bc0d250768e035d0fea"
+    },
+    "0be4be0a-c1e4-4ec9-846a-213b3bda09ef": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Foreign Policy and National Security"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "f41cef76-e438-4a0a-a9f3-13beba247f73"
+        ]
+      },
+      "input_hash": "0505ec79df7232a052f5876f047c3355"
+    },
+    "793f844d-f01a-400c-aa62-f1b5d001fabd": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Economic Policy and Labor"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "e167477a-d3b6-43ea-8348-d451946bfdda"
+        ]
+      },
+      "input_hash": "ab1b3598c6a2c30bc1ef84b12d85e443"
+    },
+    "bcc90462-333c-4493-9a4e-e8c2927e2a17": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "climate-change"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "f1e44d66-5d27-4b51-b54f-b7ace86f6a3c"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "1ab8016e45b78e8afbd03ce8f9236e51"
+    },
+    "10affe10-d89b-4014-a259-25403988d0c0": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "a34c85fe160866990d1f6ad0ecb59813"
+    },
+    "27a779fc-92a0-4ee4-ac78-a679e819311f": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Healthcare and Social Safety Nets"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "b670be8a-ff95-4d89-9a1d-14d1fb2b5b5b"
+        ]
+      },
+      "input_hash": "9572fcb75db707a5717d58bcdad88f13"
+    },
+    "e4c20865-9e0e-4120-a407-c25eccb6f46f": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "transportation-priorities"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "ba59337e-30e2-4aba-a39a-426b3366eb27"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "f63b8cbc40afa58c40455141bdf1c469"
+    },
+    "b2174374-a39c-4b4a-b1f6-05619999f170": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "a34c85fe160866990d1f6ad0ecb59813"
+    },
+    "f0c89756-deb0-4b15-8bc7-f56b76c85394": {
+      "answer": {
+        "ceremonial": true,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": true,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "32dc06ff08ca8da51405388f4ffa11ec"
+    },
+    "a503cac2-cd3d-46da-89c8-b9bf74004783": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "transportation-priorities",
+          "climate-change"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "ba59337e-30e2-4aba-a39a-426b3366eb27",
+          "f1e44d66-5d27-4b51-b54f-b7ace86f6a3c"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "e6b3cef0243bb70c20054a8440230064"
+    },
+    "aa2d33de-7fc8-4b82-b2a8-7e514f8beae7": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Governance, Democracy, and Institutional Reform"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "6e958103-8877-4421-9279-39e96e00e6f9"
+        ]
+      },
+      "input_hash": "ed2a737800dc1ce7d91906f2935ebede"
+    },
+    "72fb6d36-155e-4c5e-af9c-a57432bf0fae": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "2c4e616caed9830b0ff52f1cbef2fb13"
+    },
+    "cc8fb8e9-2f3b-4806-b93a-88b13460ecaf": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "climate-change"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "f1e44d66-5d27-4b51-b54f-b7ace86f6a3c"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "e2ab6afccaaf17839da1e4fa9e7c77e8"
+    },
+    "e75d5f87-6e5a-470b-a827-ba439aff05f3": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "4c63f1c1d2bacd67ac2b64441a5b6078"
+    },
+    "93e5f092-dfa5-4b05-b6fc-ec56994f38e0": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "economic-development"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "eb3d1247-0de1-4b7f-baec-7259861efd53"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "489041bc964390f1a8c27ee9bc68cf1a"
+    },
+    "04dc1be2-1b56-4686-8548-15b7fc2f40ed": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Environment and Climate Policy"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "1bc8f1e8-9ca9-425a-8da1-38d8b476a60c"
+        ]
+      },
+      "input_hash": "e340849fec48affd7c67f61b22fd4280"
+    },
+    "f5c58e9f-f235-41b5-a985-461b84b88f12": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "tariffs"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "683c8084-2281-4920-a07c-18439b2dd413"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "d328fc8f00c83e9bd8a32c591e9e4e60"
+    },
+    "9e2f300b-9a28-42be-84fa-a7c29a9db56c": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "judicial-transparency"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "6674d87e-999d-433a-aab7-3f626f59fd5f"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "cfae213543c0593a23cf4cbce62af805"
+    },
+    "34779434-2cb3-4e47-a812-ac8bc563280c": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Public Safety and Law Enforcement"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "699a14d1-fc6d-48ac-b3dc-492f3f59ec6c"
+        ]
+      },
+      "input_hash": "29d304c47b9b99d2b2d054ae4f532918"
+    },
+    "570a4bea-9a47-4289-87c4-9cd5e73f245b": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "tariffs"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "683c8084-2281-4920-a07c-18439b2dd413"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "f298f5cb0959c39aabdb4f0c5fcd4004"
+    },
+    "021b24e0-b54f-4291-857d-cffd0b4a81d6": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Healthcare and Social Safety Nets"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "b670be8a-ff95-4d89-9a1d-14d1fb2b5b5b"
+        ]
+      },
+      "input_hash": "c7ca45ead426700971b759e813627e57"
+    },
+    "c0017e51-076f-4922-b8c1-33b215b47e83": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Foreign Policy and National Security"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "f41cef76-e438-4a0a-a9f3-13beba247f73"
+        ]
+      },
+      "input_hash": "001bf592282ffc0470d09ec965a88819"
+    },
+    "29ed0d5d-da13-44ab-8ac8-0fe88b89bcc3": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "taxes"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "f7e5678d-dadd-4556-a2fc-446e24642ceb"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "67449ef9503ca285dbe9485dbe350374"
+    },
+    "e97376de-e771-41dc-b56e-8ff6b3334244": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "fossil-fuels"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "a22215c3-6693-4bc2-b248-01aebba14570"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "4157ac5078417814e7d653bcff59781a"
+    },
+    "69abeedf-3343-46ee-b04a-a6c9aa85cc82": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "f76305364f6c83bbd4577f12855cc77b"
+    },
+    "5c6e11d9-7b58-43b9-8ede-265d9a33bbf3": {
+      "answer": {
+        "ceremonial": true,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": true,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "1f33b0a60b10f9c4d9ba04c4b270a924"
+    },
+    "53c023e5-7e43-4880-80e0-c6e213f19d51": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "transportation-priorities"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "ba59337e-30e2-4aba-a39a-426b3366eb27"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "2f9fb3408b96ce2d08c2233a2f338fe0"
+    },
+    "685c203c-5f35-468b-b211-a556d9564140": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Economic Policy and Labor"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "e167477a-d3b6-43ea-8348-d451946bfdda"
+        ]
+      },
+      "input_hash": "ff8a85e5a8d9fe4b6a37e4442fb13519"
+    },
+    "5708e53d-7e4a-4244-a1eb-d0a3be4dba63": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "a496c19f8ce9b7aa8202eaef9021db3d"
+    },
+    "94d6395c-04d8-4533-b880-3e01f326ed4d": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Judicial & Legal"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "e5d26154-d308-48a9-9a25-21d41d19a44f"
+        ]
+      },
+      "input_hash": "d0e603b90a0cb897c137eda156aacc1a"
+    },
+    "c12101f1-1eac-4265-a9be-efd021eb73de": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Education and Schools"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "c7f4a1e8-3b96-4d52-8a07-51e2c9d6b430"
+        ]
+      },
+      "input_hash": "6fcd1fe30a751f1bf95d1056192bb55d"
+    },
+    "d84ffd2d-2663-4535-abfa-c9cb4a8adf12": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Environment and Climate Policy"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "1bc8f1e8-9ca9-425a-8da1-38d8b476a60c"
+        ]
+      },
+      "input_hash": "826f7248e1e12b6280d861487ef49ef0"
+    },
+    "39fc30f7-d903-40b0-abad-973522fa3e73": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "transportation-priorities"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "ba59337e-30e2-4aba-a39a-426b3366eb27"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "1f80a8f4893866eeabc03d2d4a763871"
+    },
+    "39a24169-ca1f-428f-a150-b18cd73ff5ac": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "da7301bbfef87f235c4b2611320d0c21"
+    },
+    "ecde6059-2187-4fad-8d18-f2fcde582466": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Governance, Democracy, and Institutional Reform"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "6e958103-8877-4421-9279-39e96e00e6f9"
+        ]
+      },
+      "input_hash": "a096ec820de7c2582395995bef12f2db"
+    },
+    "6e733acf-bbe9-4999-8abb-13a5b829523b": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Technology, Data, and Innovation"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "b15168c7-19bb-44a2-b462-4e75b2d9cf8c"
+        ]
+      },
+      "input_hash": "85ab05b59442e9e6fcebc9e348b473f7"
+    },
+    "58ffd8c8-b1ca-47cd-9a8b-4de7afa23858": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "economic-development",
+          "housing"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "eb3d1247-0de1-4b7f-baec-7259861efd53",
+          "669cac97-66a6-4087-b036-936fbe62efb3"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "bc2018be5f11780a5ef3c6bbd90e04f2"
+    },
+    "c3466745-d513-4de6-9c1e-1c44c5043ead": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Public Safety and Law Enforcement"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "699a14d1-fc6d-48ac-b3dc-492f3f59ec6c"
+        ]
+      },
+      "input_hash": "e9cc4f8f17b5de4bd9c0584723d1ebc1"
+    },
+    "82d59353-7bb6-4698-a582-21e2ff8042e7": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": []
+      },
+      "input_hash": "8d240e1db8bafd47c158db8fe3cd006c"
+    },
+    "9993cdfc-b9ad-48c0-b246-d022e77fe8f3": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Education and Schools"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "c7f4a1e8-3b96-4d52-8a07-51e2c9d6b430"
+        ]
+      },
+      "input_hash": "10630806bf24e4340e2780986339a86c"
+    },
+    "1451f8ba-adc9-4858-ac7e-be2c7105c0fc": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "residential-zoning"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "d4f18138-a2e0-4110-b925-7387d9d0d16d"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "2752086103bcef317541b29826ec5d65"
+    },
+    "0960e9e9-383c-4787-a2a1-f821b7746e54": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [],
+        "categories": [
+          "Foreign Policy and National Security"
+        ]
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [],
+        "categoryIds": [
+          "f41cef76-e438-4a0a-a9f3-13beba247f73"
+        ]
+      },
+      "input_hash": "aefac6f124ae2e7009d1adbd7e0077e5"
+    },
+    "267c06a1-84ce-4766-9617-8df153551297": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "taxes"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "f7e5678d-dadd-4556-a2fc-446e24642ceb"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "354047454a97a35aae5d0c0bbae70a97"
+    },
+    "b6b31031-c850-4ef5-9d8f-af9ee56800c4": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "gun-policy"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "56125933-b82a-46c5-847b-b2e9a146b89f"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "46b0083095af884a355726fbd5702fdd"
+    },
+    "1c00e5db-f01a-4b7c-9ea3-5b118b4f6156": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "taxes"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "f7e5678d-dadd-4556-a2fc-446e24642ceb"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "7b4fe3a72d9bb5f1df0d23d5366d31a2"
+    },
+    "657ddef6-7ce2-4e8b-b920-fe84b518a696": {
+      "answer": {
+        "ceremonial": false,
+        "topics": [
+          "public-safety-approach"
+        ],
+        "categories": []
+      },
+      "tags": {
+        "ceremonial": false,
+        "topicIds": [
+          "e9ebefcd-c496-45e8-b816-a79f8442ba85"
+        ],
+        "categoryIds": []
+      },
+      "input_hash": "508a7235fe17dc71724eb9edf510c248"
+    }
+  }
+}

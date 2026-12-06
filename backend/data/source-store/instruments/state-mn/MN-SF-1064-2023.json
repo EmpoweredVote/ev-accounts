@@ -1,0 +1,39 @@
+{
+  "id": "MN-SF-1064-2023",
+  "scope": "state:mn",
+  "title": "SF1064 (2023-2024 Regular): People who register on election day requirement to cast provisional ballots",
+  "urls": [
+    "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF1064&ssn=0&y=2023",
+    "https://www.revisor.mn.gov/bills/text.php?number=SF1064&version=0&session=ls93&session_year=2023&session_number=0&format=pdf"
+  ],
+  "version": "as-filed",
+  "sponsors": [
+    {
+      "name": "John Jasinski",
+      "role": "prime",
+      "version": "Open States sponsor list",
+      "politician_id": "959d8534-6a9a-41e7-af1c-b3d9e2e0499c"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0), 2023-01-31; official copy, https://www.revisor.mn.gov/bills/93/2023/0/SF/1064/versions/0/ (Open States text id 90367118))",
+    "fetched_at": "2026-12-03T22:39:35.181474Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-SF-1064-2023.v0.html",
+      "sha256": "e5ad72cca20dfaa132d1c68e472eaf63210ab90cd93b2efb7148c02e8520686c"
+    },
+    "note": "Revisor version 0 (as introduced), dated 2023-01-31. No passage vote is recorded in the data (votes list empty); the version read is the introduced bill, and no later amendments are in it. Struck from current law: the whole list of proofs of residence in 201.061, subd. 3 (driver's license or state ID, other approved ID, student ID or fee statement with picture ID, and vouching), the tribal ID rule, the proof-of-residence step for absentee registration (203B.04, subd. 4) and the witness's proof-of-residence statement on the absentee certificate (203B.07, subd. 3), and the challenged-voter oath (204C.12). Only a voter whose status is flagged as challenged in the voter registration system (not every voter) must prove eligibility, and only a 'verification-challenged' voter must appear within seven days with proof of eligibility; the bill does not list which documents count. Also in the bill: public lists of challenged and provisional ballots, canvass dates, a public awareness campaign. Effective January 1, 2024."
+  },
+  "operative_text": "Section 3 (Minn. Stat. 201.061, subd. 3): (a) An individual who is eligible to vote may register on election day by appearing in person at the polling place for the precinct in which the individual maintains residence and completing a voter registration application. For purposes of registration under this subdivision, the voter registration application must be printed on or affixed to a provisional ballot envelope and contain the information required by section 201.071, subdivision 1. The application may be completed using an electronic roster and then printed and affixed to the provisional ballot envelope. An individual who registers on election day is entitled to cast a provisional ballot pursuant to section 204C.135.\nSection 10 (Minn. Stat. 203B.04, subd. 4): An eligible voter who is not registered to vote but who is otherwise eligible to vote by absentee ballot may register by submitting a completed voter registration application with the absentee ballot. If the absentee ballot and voter registration application are returned by mail, the voter registration must be placed into the return envelope along with the signature envelope.\nSection 18 (new Minn. Stat. 204C.135, subd. 1): (a) A voter who registered on election day pursuant to section 201.061, subdivision 3, is entitled to cast a provisional ballot.\nSection 18 (new Minn. Stat. 204C.135, subd. 1): (b) A voter seeking to cast a provisional ballot must sign a provisional ballot roster or a provisional voter signature certificate and complete a voter registration application. The voter registration application may be completed by an electronic roster and affixed to the provisional ballot envelope. The voter must also swear or affirm in writing that the voter is eligible to vote, has not voted previously in the same election, and meets the criteria for registering to vote in the precinct in which the voter appears.\nSection 18 (new Minn. Stat. 204C.135, subd. 2): If the applicant is registered to vote and the voter's status is not challenged in the statewide voter registration system, that voter's provisional ballot envelope must be accepted. The election judges must mark the provisional ballot envelope \"Accepted\" and initial or sign the envelope below the word \"Accepted.\" If the applicant is not registered to vote, the provisional ballot envelope must be rejected.\nSection 19 (new Minn. Stat. 204C.136, subd. 2): The voter must provide proof of eligibility to vote in the precinct where the voter cast the verification-challenged ballot. Two or more election judges that are affiliated with different major political parties must review the voter's proof of eligibility. If more than two election judges are reviewing eligibility, the party balance requirements of section 204B.19, subdivision 5, apply. All election judges reviewing eligibility must have a major political party affiliation. The election judges must accept a challenged ballot if the voter is able to provide satisfactory proof of the voter's eligibility."
+}

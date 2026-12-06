@@ -2,6 +2,7 @@ import { Dialog, DialogPanel } from '@headlessui/react';
 import { Link } from 'react-router';
 import { useState } from 'react';
 import { apiFetch } from '../lib/api';
+import { signupRedesignEnabled } from '../lib/signupFlag';
 
 interface ConnectedExplainerModalProps {
   open: boolean;
@@ -252,7 +253,7 @@ export default function ConnectedExplainerModal({ open, onClose, tier = 'inform'
                     </li>
                   </ul>
                   <Link
-                    to="/signup"
+                    to={signupRedesignEnabled ? '/signup/connect' : '/signup'}
                     onClick={handleClose}
                     className="block w-full text-center py-3 bg-ev-teal hover:bg-ev-teal/90 text-white font-semibold rounded-xl text-sm transition-colors"
                   >

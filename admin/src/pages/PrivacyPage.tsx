@@ -18,7 +18,7 @@ export default function PrivacyPage() {
         {/* Title */}
         <div>
           <h2 className="text-xl font-semibold text-gray-900 dark:text-white">Privacy Policy</h2>
-          <p className="mt-1 text-sm text-gray-500 dark:text-gray-400">Effective date: March 24, 2026</p>
+          <p className="mt-1 text-sm text-gray-500 dark:text-gray-400">Effective date: December 4, 2026</p>
           <p className="mt-3 text-sm text-gray-700 dark:text-gray-300 leading-relaxed">
             Empowered Vote operates civic engagement tools including Empowered Accounts
             (login.empowered.vote), CompassV2, Essentials, Validation Quests, and related
@@ -32,9 +32,14 @@ export default function PrivacyPage() {
           <h2 className="text-xl font-semibold text-gray-900 dark:text-white">1. Information We Collect</h2>
           <ul className="text-sm text-gray-700 dark:text-gray-300 leading-relaxed list-disc list-inside space-y-1">
             <li>
-              <span className="font-medium">Account information</span> — email address and legal name
-              provided at registration. Legal name is used for identity accountability within the
-              platform and is never displayed publicly.
+              <span className="font-medium">Account information</span> — email address, legal name,
+              and home address provided at registration. Legal name is used for identity
+              accountability within the platform and is never displayed publicly. Your legal name
+              and home address are encrypted before they are stored.
+            </li>
+            <li>
+              <span className="font-medium">Public name</span> — the name other members see. It is
+              separate from your legal name.
             </li>
             <li>
               <span className="font-medium">Usage data</span> — pages visited, features used, and
@@ -81,10 +86,21 @@ export default function PrivacyPage() {
               <span className="font-medium">Supabase</span> — database and authentication
               infrastructure hosted on AWS. Data is stored in the United States.
             </li>
+            <li>
+              <span className="font-medium">WorkOS</span> — sign-in and email verification. Holds
+              your email address and password.
+            </li>
+            <li>
+              <span className="font-medium">Resend</span> — sends our emails to your address.
+            </li>
+            <li>
+              <span className="font-medium">PostHog</span> — product analytics on some Empowered
+              Vote apps (pages visited and features used). When you are signed in, these apps send
+              PostHog your account ID. They do not send your email address.
+            </li>
           </ul>
           <p className="text-sm text-gray-700 dark:text-gray-300 leading-relaxed">
-            We do not share data with advertising networks, data brokers, or third-party analytics
-            services.
+            We do not share data with advertising networks or data brokers.
           </p>
         </div>
 
@@ -158,6 +174,7 @@ export default function PrivacyPage() {
               </Link>
               .
             </li>
+            <li>Delete your account yourself, at any time, from your profile page.</li>
             <li>
               Request a copy of your data, correction of inaccurate data, or deletion of your account
               by emailing{' '}
@@ -183,10 +200,17 @@ export default function PrivacyPage() {
         <div className="space-y-2">
           <h2 className="text-xl font-semibold text-gray-900 dark:text-white">6. Data Retention</h2>
           <p className="text-sm text-gray-700 dark:text-gray-300 leading-relaxed">
-            Your account data is retained for as long as your account is active. If you request
-            account deletion, we will remove your personal data within 30 days, except where
-            retention is required by law or necessary to resolve disputes. Aggregated, anonymized
+            Your account data is retained for as long as your account is active. When you delete
+            your account from your profile page, the deletion happens at once. If you ask us by email
+            to delete it instead, we will do so within 30 days. In both cases we may keep data where
+            the law requires it or where it is needed to resolve a dispute. Aggregated, anonymized
             data may be retained indefinitely.
+          </p>
+          <p className="text-sm text-gray-700 dark:text-gray-300 leading-relaxed">
+            Deletion cannot be undone. We erase your public name, sign-in details and private details. To stop anyone
+            taking your public name, we keep a scrambled code made from it for 90 days. The code
+            cannot be turned back into the name. Debate records you took part in stay, shown as
+            &quot;Deleted member&quot;.
           </p>
         </div>
 

@@ -26,6 +26,7 @@ import {
   type MeetingViewerOptions,
 } from './meetingVisibility.js';
 import { topicAskedByPublishedSeason } from './seasonService.js';
+import { containsSpeakerTag, resolveSpeakerTagsDeep } from './meetingReview/speakerTags.js';
 
 // ---------------------------------------------------------------------------
 // Types
@@ -240,6 +241,39 @@ export function firstSentence(text: string | null | undefined): string | null {
   return match ? match[0] : trimmed;
 }
 
+// ---------------------------------------------------------------------------
+// Speaker tags: summaries say [[SPEAKER_03]]; we fill in the current name.
+// ---------------------------------------------------------------------------
+
+/**
+ * Resolves speaker tags in the summary JSON of each row. One batched speakers
+ * query, and only when some summary actually has a tag, so tagless summaries
+ * (all stored ones today) come back untouched with no extra query.
+ */
+async function resolveRowSummaries<T extends { id: string; summary: unknown | null }>(
+  rows: T[]
+): Promise<T[]> {
+  const tagged = rows.filter((r) => containsSpeakerTag(r.summary));
+  if (tagged.length === 0) return rows;
+  const { rows: speakerRows } = await pool.query<{
+    meeting_id: string; label: string; display_name: string | null;
+  }>(
+    `SELECT meeting_id, label, display_name FROM meetings.speakers WHERE meeting_id = ANY($1::uuid[])`,
+    [tagged.map((r) => r.id)]
+  );
+  const namesByMeeting = new Map<string, Record<string, string | null>>();
+  for (const sp of speakerRows) {
+    const names = namesByMeeting.get(sp.meeting_id) ?? {};
+    names[sp.label] = sp.display_name;
+    namesByMeeting.set(sp.meeting_id, names);
+  }
+  return rows.map((r) =>
+    containsSpeakerTag(r.summary)
+      ? { ...r, summary: resolveSpeakerTagsDeep(r.summary, namesByMeeting.get(r.id) ?? {}) }
+      : r
+  );
+}
+
 function mapMeeting(row: MeetingRow): Meeting {
   return {
     id: row.id,
@@ -404,7 +438,7 @@ export async function getMeetings(
     params
   );
 
-  return rows.map(mapMeetingListItem);
+  return (await resolveRowSummaries(rows)).map(mapMeetingListItem);
 }
 
 /** Scheduled (agenda-published) meetings from today forward, soonest first. */
@@ -418,7 +452,7 @@ export async function getUpcomingMeetings(): Promise<MeetingListItem[]> {
      WHERE status = 'scheduled' AND date >= CURRENT_DATE
      ORDER BY date ASC, starts_at ASC NULLS LAST`
   );
-  return rows.map(mapMeetingListItem);
+  return (await resolveRowSummaries(rows)).map(mapMeetingListItem);
 }
 
 export async function getMeetingById(
@@ -434,7 +468,8 @@ export async function getMeetingById(
 
   if (meetingRows.length === 0) return null;
 
-  const meeting = mapMeeting(meetingRows[0]);
+  const [resolvedRow] = await resolveRowSummaries([meetingRows[0]]);
+  const meeting = mapMeeting(resolvedRow);
 
   const { rows: speakerRows } = await pool.query<SpeakerRow>(
     `SELECT sp.id, sp.meeting_id, sp.label, sp.display_name, sp.confidence, sp.id_method,
@@ -505,7 +540,11 @@ export async function getSummaryByMeetingId(
 
   // summary JSONB shape (written by publish.py): { executive_summary,
   // key_decisions[], sections[], model, generated_at }
-  const s = rows[0].summary as {
+  // Fill in speaker tags with current names before anything is mapped.
+  const [{ summary: resolvedSummary }] = await resolveRowSummaries([
+    { id: meetingId, summary: rows[0].summary },
+  ]);
+  const s = resolvedSummary as {
     executive_summary?: string;
     key_decisions?: string[];
     sections?: Array<{
@@ -693,7 +732,9 @@ export async function updateMeeting(
     params
   );
 
-  return rows.length > 0 ? mapMeeting(rows[0]) : null;
+  if (rows.length === 0) return null;
+  const [resolvedRow] = await resolveRowSummaries([rows[0]]);
+  return mapMeeting(resolvedRow);
 }
 
 export async function getMeetingEntityState(

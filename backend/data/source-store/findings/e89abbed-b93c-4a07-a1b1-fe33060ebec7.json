@@ -82,7 +82,76 @@
           "sha256": "0eaaa7cc5526464d22459d097de221fb72ed82b50625475b2294e52829e78e63"
         }
       }
+    },
+    {
+      "id": "07414ccbcb51d31ca041982bef78dd5ad6d31b41d6e151de82566b90cddcdb2e",
+      "kind": "own-words",
+      "url": "https://www.fetterman.senate.gov/press-releases/fetterman-co-sponsors-four-bills-in-first-week-in-senate/",
+      "date": "2023-01-12",
+      "date_precision": "month",
+      "passage": "I was proud to hit the ground running in D.C. and co-sponsor these vital pieces of legislation. These bills all deliver on promises I made during our campaign, to combat gun violence, expand health care services, improve wages, and increase voting rights and representation for people across the country,",
+      "note": "Statement in a Senate office release on his first cosponsorships, which included a bill to ban assault weapons and high-capacity magazines. Exact day not confirmed; early January 2023.",
+      "subjects": [
+        "ban on assault-style guns",
+        "large-capacity magazines",
+        "gun safety laws in general"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:47:12.629Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3e2a722b9af95cd8c04681a3eb26287c3c23773268a029259394a5f8966bd6aa",
+      "kind": "own-words",
+      "url": "https://www.commondreams.org/news/2022/07/05/fetterman-calls-assault-weapons-ban-after-july-4th-parade-massacre",
+      "date": "2022-07-05",
+      "date_precision": "day",
+      "passage": "Democrats in the Senate need to scrap the filibuster and immediately pass common-sense reform.",
+      "note": "Statement quoted in a news story (Common Dreams) after July 4 2022 shootings, when he was a Senate candidate; the story reports he backed a federal ban on assault weapons and high-capacity magazines. Calls for ending the filibuster to pass gun reform.",
+      "subjects": [
+        "ban on assault-style guns",
+        "large-capacity magazines",
+        "ending the filibuster for gun laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:47:12.629Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "ban on assault-style guns",
+        "large-capacity magazines",
+        "check every gun buyer",
+        "ending the filibuster for gun laws",
+        "gun safety laws in general"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "official Senate site press release on first-week cosponsorships (read)",
+        "one web search on name plus gun words",
+        "https://www.inquirer.com/politics/election/pennsylvania-senate-candidates-forum-gun-violence-philadelphia-20220411.html (read, only reporter's summary found, no usable direct quote)",
+        "not reviewed: https://www.fetterman.senate.gov issue pages and site search",
+        "not reviewed: congress.gov",
+        "not reviewed: Ballotpedia",
+        "not reviewed: ontheissues.org"
+      ],
+      "found": 2,
+      "at": "2026-12-03T00:47:12.629Z",
+      "by": "source-collector"
+    }
+  ]
 }

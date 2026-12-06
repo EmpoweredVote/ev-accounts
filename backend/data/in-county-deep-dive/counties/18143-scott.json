@@ -1,0 +1,35 @@
+{
+  "fips": "18143",
+  "county": "Scott",
+  "read": "2026-11-28",
+  "website": "https://www.scottcounty.in.gov",
+  "sources": {
+    "commissioners": "scottcounty.in.gov/257/County-Commissioners: \"Randy Julian, Vice President (District 1 Commissioner)\", \"Adam Bomar, (District 2 Commissioner)\", \"Greg Prince, President (District 3 Commissioner)\"",
+    "council": "scottcounty.in.gov/262/County-Council: \"Jonathan White, Vice President (District 1)\", \"John Miller, Member (District 2)\", \"John Collins, Member (District 3)\", \"J R Ward, President (District 4)\", \"John Lizenby, Member (At Large)\", \"James Richey, Member (At Large)\", \"Justin Cheatham, Member (At Large)\"",
+    "office": "the office's own page on scottcounty.in.gov (/221/Assessor, /227/Auditor, /199/Clerks-Office, /270/Recorder, /288/Surveyor, /289/Treasurer), which names the officeholder",
+    "directory": "scottcounty.in.gov/directory.aspx (staff directory): \"Bryton Richey | Coroner | Coroner\". NOTE: the same directory's County Council and commissioner entries are stale (it still lists earlier at-large members and a District 2 commissioner), so it is used only for the coroner, whose entry matches the 2024 winner",
+    "sheriff": "scottcountysheriff.org (linked as \"Sheriff\" from scottcounty.in.gov/229/Public-Safety): \"Sheriff Jerry Goodin\"",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"6th Judicial Circuit ( Scott County) / Prosecutor: Chris A. Owens\""
+  },
+  "seats": [
+    { "kind": "commissioner", "district": "1", "holder": "Randy Julian", "src": "commissioners" },
+    { "kind": "commissioner", "district": "2", "holder": "Adam Bomar", "src": "commissioners" },
+    { "kind": "commissioner", "district": "3", "holder": "Greg Prince", "alt": ["Greg A. Prince"], "src": "commissioners" },
+    { "kind": "council", "district": "1", "holder": "Jonathan White", "alt": ["Jonathan L. White"], "src": "council" },
+    { "kind": "council", "district": "2", "holder": "John Miller", "alt": ["John Miller Jr.", "John M Miller, Jr."], "src": "council" },
+    { "kind": "council", "district": "3", "holder": "John Collins", "alt": ["John M. Collins"], "src": "council" },
+    { "kind": "council", "district": "4", "holder": "J R Ward", "alt": ["James (J.R.) Ward"], "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "John Lizenby", "alt": ["John C Lizenby"], "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "James Richey", "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Justin Cheatham", "src": "council" },
+    { "kind": "assessor", "holder": "Diana Cozart", "src": "office", "quote": "/221/Assessor: \"Diana Cozart is currently serving as Scott County Assessor.\"" },
+    { "kind": "auditor", "holder": "Jennifer Rode Hamelman", "src": "office", "quote": "/227/Auditor: \"Jennifer Rode Hamelman\"" },
+    { "kind": "clerk", "holder": "Michelle Shelton", "src": "office", "quote": "/199/Clerks-Office: \"Michelle Shelton\"" },
+    { "kind": "coroner", "holder": "Bryton Richey", "src": "directory" },
+    { "kind": "recorder", "holder": "Sarah Helton", "alt": ["Sarah M Helton"], "src": "office", "quote": "/270/Recorder: \"Sarah Helton\"" },
+    { "kind": "sheriff", "holder": "Jerry Goodin", "alt": ["Jerry D. Goodin"], "src": "sheriff" },
+    { "kind": "surveyor", "holder": "Mark Gardner", "alt": ["Mark A Gardner"], "src": "office", "quote": "/288/Surveyor: \"Mark Gardner\"" },
+    { "kind": "treasurer", "holder": "Ryan Gabbard", "src": "office", "quote": "/289/Treasurer: \"Ryan Gabbard\"" },
+    { "kind": "prosecutor", "holder": "Chris A. Owens", "src": "prosecutor" }
+  ]
+}

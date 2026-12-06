@@ -587,7 +587,7 @@ describe('fix wave: each defect the whole-branch review found is caught', () => 
   it('prereg.sha256 exactly as `shasum -a 256` writes it passes G7 and G8', () => {
     buildCity();
     put('prereg.sha256', execFileSync('shasum', ['-a', '256', join(dir, 'prereg.json')], { encoding: 'utf8' }));
-    expect(readFileSync(join(dir, 'prereg.sha256'), 'utf8')).toMatch(/^[0-9a-f]{64}  \//);
+    expect(readFileSync(join(dir, 'prereg.sha256'), 'utf8')).toMatch(/^[0-9a-f]{64} {2}\//);
     expect(failed(run())).toEqual([]);
   });
   it('G1: a record whose saved text does not exist, with a made-up quote, fails (and G4, whose clean file fails)', () => {
@@ -880,7 +880,7 @@ describe('fix wave 3: the two copies of an item are one item', () => {
   });
   it('G1: a deep copy whose date differs fails, naming the field', () => {
     const { full } = buildCity();
-    deepOf(full, (it) => { it.date = '2026-06-11'; it.id = it.id; });
+    deepOf(full, (it) => { it.date = '2026-06-11'; });
     expect(run()[0].detail).toMatch(/differ in date/);
   });
   it('G6 reads every copy: an on-topic lead whose full copy has no "text not read:" reason fails, though the deep copy has one', () => {

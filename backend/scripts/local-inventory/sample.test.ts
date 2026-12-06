@@ -427,7 +427,7 @@ describe('runDraw', () => {
   it('accepts the hash file exactly as `shasum -a 256` writes it (<hash>  <path>)', () => {
     const s = setup();
     writeFileSync(s.shaPath, execFileSync('shasum', ['-a', '256', s.preregPath], { encoding: 'utf8' }));
-    expect(readFileSync(s.shaPath, 'utf8')).toMatch(/^[0-9a-f]{64}  \//);
+    expect(readFileSync(s.shaPath, 'utf8')).toMatch(/^[0-9a-f]{64} {2}\//);
     expect(runDraw({ prereg: s.preregPath, preregSha: s.shaPath, full: s.fullPath, out: s.out })).toBe(0);
   });
   it('refuses with exit 1 on a hash mismatch and writes nothing', () => {

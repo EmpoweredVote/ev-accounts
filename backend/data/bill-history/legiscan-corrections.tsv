@@ -1,0 +1,86 @@
+# LegiScan corrections: values in LegiScan dataset folders that the official roll call contradicts (bill-history task 4.IN-b).
+# legiscan-disk-import.ts --corrections applies them to the plan before writing; every row must still match its dataset
+# (a member row's legiscan_vote must be what the dataset says), or the load is refused. ADR 0010 § 3, "Sessions loaded
+# from LegiScan datasets on disk".
+# How these were found (2026-12-05): overlap-check.ts compared LegiScan with Open States for IN 2017-2023; every member
+# was then compared on all 34 roll calls where the two differ (40 member differences). Each roll call was read from the
+# official iga.in.gov PDF as a page image (not extracted text), on 2026-12-05. In all 40 the official roll call agrees
+# with Open States, not LegiScan; all 34 official tallies equal Open States' tallies. All 34 are House roll calls.
+# kind: member (one member's position) | tally (the roll call's official yea and nay counts, written on every stored row).
+# official_vote uses LegiScan's own labels (Yea, Nay, Absent = the journal's Excused, NV = Not Voting); official_label is
+# the journal's word.
+kind	legiscan_session_id	roll_call_id	bill	date	people_id	member	legiscan_vote	official_vote	official_label	official_yea	official_nay	official_url
+member	1408	578318	HB1382	2017-02-07	10574	Robert Heaton	NV	Yea	Yea			https://iga.in.gov/pdf-documents/120/2017/house/bills/HB1382/rollcalls/HB1382.74_H.pdf
+member	1408	578572	HB1592	2017-02-07	5514	Edward Clere	Yea	Nay	Nay			https://iga.in.gov/pdf-documents/120/2017/house/bills/HB1592/rollcalls/HB1592.81_H.pdf
+member	1408	590329	HB1421	2017-02-22	5553	Ryan Dvorak	NV	Yea	Yea			https://iga.in.gov/pdf-documents/120/2017/house/bills/HB1421/rollcalls/HB1421.199_H.pdf
+member	1408	591013	HB1145	2017-02-23	10575	Kevin Mahan	Yea	Absent	Excused			https://iga.in.gov/pdf-documents/120/2017/house/bills/HB1145/rollcalls/HB1145.205_H.pdf
+member	1408	606786	SB152	2017-03-20	14191	Dan Forestal	Yea	Nay	Nay			https://iga.in.gov/pdf-documents/120/2017/senate/bills/SB0152/rollcalls/SB0152.263_H.pdf
+member	1408	606786	SB152	2017-03-20	14442	Justin Moed	Yea	Nay	Nay			https://iga.in.gov/pdf-documents/120/2017/senate/bills/SB0152/rollcalls/SB0152.263_H.pdf
+member	1408	612968	SB442	2017-03-28	5492	Vernon Smith	Yea	Nay	Nay			https://iga.in.gov/pdf-documents/120/2017/senate/bills/SB0442/rollcalls/SB0442.324_H.pdf
+member	1408	612968	SB442	2017-03-28	14442	Justin Moed	Nay	Yea	Yea			https://iga.in.gov/pdf-documents/120/2017/senate/bills/SB0442/rollcalls/SB0442.324_H.pdf
+member	1408	613390	SB312	2017-03-28	18547	Ryan Hatfield	Yea	Nay	Nay			https://iga.in.gov/pdf-documents/120/2017/senate/bills/SB0312/rollcalls/SB0312.339_H.pdf
+member	1408	620810	SB558	2017-04-06	14762	Martin Carbaugh	Yea	Nay	Nay			https://iga.in.gov/pdf-documents/120/2017/senate/bills/SB0558/rollcalls/SB0558.421_H.pdf
+member	1526	686735	HB1130	2018-01-22	5499	Terri Jo Austin	Yea	Nay	Nay			https://iga.in.gov/pdf-documents/120/2018/house/bills/HB1130/rollcalls/HB1130.31_H.pdf
+member	1526	691591	HB1398	2018-01-31	5499	Terri Jo Austin	Yea	Nay	Nay			https://iga.in.gov/pdf-documents/120/2018/house/bills/HB1398/rollcalls/HB1398.112_H.pdf
+member	1526	691591	HB1398	2018-01-31	16703	Melanie Wright	Yea	Nay	Nay			https://iga.in.gov/pdf-documents/120/2018/house/bills/HB1398/rollcalls/HB1398.112_H.pdf
+member	1526	692325	HB1315	2018-02-01	14440	Karlee Macer	Yea	Nay	Nay			https://iga.in.gov/pdf-documents/120/2018/house/bills/HB1315/rollcalls/HB1315.138_H.pdf
+member	1526	704871	SB1	2018-02-20	14442	Justin Moed	Absent	Yea	Yea			https://iga.in.gov/pdf-documents/120/2018/senate/bills/SB0001/rollcalls/SB0001.187_H.pdf
+member	1526	705846	SB44	2018-02-20	16703	Melanie Wright	Nay	Yea	Yea			https://iga.in.gov/pdf-documents/120/2018/senate/bills/SB0044/rollcalls/SB0044.191_H.pdf
+member	1526	711318	SB164	2018-02-27	5566	Gregory Porter	Yea	Nay	Nay			https://iga.in.gov/pdf-documents/120/2018/senate/bills/SB0164/rollcalls/SB0164.231_H.pdf
+member	1526	711347	SB369	2018-02-27	14440	Karlee Macer	Yea	Nay	Nay			https://iga.in.gov/pdf-documents/120/2018/senate/bills/SB0369/rollcalls/SB0369.247_H.pdf
+member	1526	711922	SB65	2018-02-28	5528	Terry Goodin	Nay	Yea	Yea			https://iga.in.gov/pdf-documents/120/2018/senate/bills/SB0065/rollcalls/SB0065.266_H.pdf
+member	1526	713649	SB436	2018-03-01	14191	Dan Forestal	Nay	Yea	Yea			https://iga.in.gov/pdf-documents/120/2018/senate/bills/SB0436/rollcalls/SB0436.295_H.pdf
+member	1526	713649	SB436	2018-03-01	18547	Ryan Hatfield	Nay	Yea	Yea			https://iga.in.gov/pdf-documents/120/2018/senate/bills/SB0436/rollcalls/SB0436.295_H.pdf
+member	1526	713949	SB380	2018-03-01	5482	Scott Pelath	Yea	Nay	Nay			https://iga.in.gov/pdf-documents/120/2018/senate/bills/SB0380/rollcalls/SB0380.289_H.pdf
+member	1526	715664	SB269	2018-03-05	5499	Terri Jo Austin	NV	Yea	Yea			https://iga.in.gov/pdf-documents/120/2018/senate/bills/SB0269/rollcalls/SB0269.309_H.pdf
+member	1719	902074	HB1007	2020-01-13	20011	Carolyn Jackson	Yea	Nay	Nay			https://iga.in.gov/pdf-documents/121/2020/house/bills/HB1007/rollcalls/HB1007.18_H.pdf
+member	1719	908050	HB1132	2020-01-28	16538	Christopher Judy	Yea	Nay	Nay			https://iga.in.gov/pdf-documents/121/2020/house/bills/HB1132/rollcalls/HB1132.85_H.pdf
+member	1719	908097	HB1243	2020-01-28	20205	Chris Campbell	Nay	Yea	Yea			https://iga.in.gov/pdf-documents/121/2020/house/bills/HB1243/rollcalls/HB1243.97_H.pdf
+member	1719	908097	HB1243	2020-01-28	20488	Rita Fleming	NV	Yea	Yea			https://iga.in.gov/pdf-documents/121/2020/house/bills/HB1243/rollcalls/HB1243.97_H.pdf
+member	1719	927017	SB246	2020-02-18	5576	Bruce Borders	Yea	Nay	Nay			https://iga.in.gov/pdf-documents/121/2020/senate/bills/SB0246/rollcalls/SB0246.188_H.pdf
+member	1719	939653	SB398	2020-03-02	18543	Carey Hamilton	Nay	Yea	Yea			https://iga.in.gov/pdf-documents/121/2020/senate/bills/SB0398/rollcalls/SB0398.240_H.pdf
+member	1719	939653	SB398	2020-03-02	20199	Chris Chyung	Yea	Nay	Nay			https://iga.in.gov/pdf-documents/121/2020/senate/bills/SB0398/rollcalls/SB0398.240_H.pdf
+member	1719	940871	SB409	2020-03-03	20199	Chris Chyung	Yea	Nay	Nay			https://iga.in.gov/pdf-documents/121/2020/senate/bills/SB0409/rollcalls/SB0409.297_H.pdf
+member	1719	941067	SB178	2020-03-03	20205	Chris Campbell	Nay	Yea	Yea			https://iga.in.gov/pdf-documents/121/2020/senate/bills/SB0178/rollcalls/SB0178.285_H.pdf
+member	1719	941128	SB267	2020-03-03	20011	Carolyn Jackson	NV	Yea	Yea			https://iga.in.gov/pdf-documents/121/2020/senate/bills/SB0267/rollcalls/SB0267.281_H.pdf
+member	1719	941227	SB365	2020-03-03	14442	Justin Moed	Yea	Nay	Nay			https://iga.in.gov/pdf-documents/121/2020/senate/bills/SB0365/rollcalls/SB0365.293_H.pdf
+member	1802	1007536	HB1348	2021-02-17	5508	Sheila Klinker	Absent	Yea	Yea			https://iga.in.gov/pdf-documents/122/2021/house/bills/HB1348/rollcalls/HB1348.146_H.pdf
+member	1802	1011118	HB1527	2021-02-22	5543	Cherrish Pryor	Nay	Yea	Yea			https://iga.in.gov/pdf-documents/122/2021/house/bills/HB1527/rollcalls/HB1527.207_H.pdf
+member	1802	1045415	SB263	2021-04-06	14447	Ben Smaltz	NV	Yea	Yea			https://iga.in.gov/pdf-documents/122/2021/senate/bills/SB0263/rollcalls/SB0263.367_H.pdf
+member	1802	1051735	SB353	2021-04-13	18543	Carey Hamilton	NV	Nay	Nay			https://iga.in.gov/pdf-documents/122/2021/senate/bills/SB0353/rollcalls/SB0353.433_H.pdf
+member	1955	1129361	HB1043	2022-01-27	10577	Heath VanNatter	NV	Yea	Yea			https://iga.in.gov/pdf-documents/122/2022/house/bills/HB1043/rollcalls/HB1043.136_H.pdf
+member	2021	1258606	HB1407	2023-02-22	14442	Justin Moed	Absent	Nay	Nay			https://iga.in.gov/pdf-documents/123/2023/house/bills/HB1407/rollcalls/HB1407.199_H.pdf
+tally	1408	578318	HB1382	2017-02-07						77	20	https://iga.in.gov/pdf-documents/120/2017/house/bills/HB1382/rollcalls/HB1382.74_H.pdf
+tally	1408	578572	HB1592	2017-02-07						77	20	https://iga.in.gov/pdf-documents/120/2017/house/bills/HB1592/rollcalls/HB1592.81_H.pdf
+tally	1408	590329	HB1421	2017-02-22						91	1	https://iga.in.gov/pdf-documents/120/2017/house/bills/HB1421/rollcalls/HB1421.199_H.pdf
+tally	1408	591013	HB1145	2017-02-23						94	0	https://iga.in.gov/pdf-documents/120/2017/house/bills/HB1145/rollcalls/HB1145.205_H.pdf
+tally	1408	606786	SB152	2017-03-20						92	2	https://iga.in.gov/pdf-documents/120/2017/senate/bills/SB0152/rollcalls/SB0152.263_H.pdf
+tally	1408	612968	SB442	2017-03-28						88	7	https://iga.in.gov/pdf-documents/120/2017/senate/bills/SB0442/rollcalls/SB0442.324_H.pdf
+tally	1408	613390	SB312	2017-03-28						79	12	https://iga.in.gov/pdf-documents/120/2017/senate/bills/SB0312/rollcalls/SB0312.339_H.pdf
+tally	1408	620810	SB558	2017-04-06						77	20	https://iga.in.gov/pdf-documents/120/2017/senate/bills/SB0558/rollcalls/SB0558.421_H.pdf
+tally	1526	686735	HB1130	2018-01-22						93	2	https://iga.in.gov/pdf-documents/120/2018/house/bills/HB1130/rollcalls/HB1130.31_H.pdf
+tally	1526	691591	HB1398	2018-01-31						86	5	https://iga.in.gov/pdf-documents/120/2018/house/bills/HB1398/rollcalls/HB1398.112_H.pdf
+tally	1526	692325	HB1315	2018-02-01						64	27	https://iga.in.gov/pdf-documents/120/2018/house/bills/HB1315/rollcalls/HB1315.138_H.pdf
+tally	1526	704871	SB1	2018-02-20						83	10	https://iga.in.gov/pdf-documents/120/2018/senate/bills/SB0001/rollcalls/SB0001.187_H.pdf
+tally	1526	705846	SB44	2018-02-20						79	13	https://iga.in.gov/pdf-documents/120/2018/senate/bills/SB0044/rollcalls/SB0044.191_H.pdf
+tally	1526	711318	SB164	2018-02-27						83	13	https://iga.in.gov/pdf-documents/120/2018/senate/bills/SB0164/rollcalls/SB0164.231_H.pdf
+tally	1526	711347	SB369	2018-02-27						66	29	https://iga.in.gov/pdf-documents/120/2018/senate/bills/SB0369/rollcalls/SB0369.247_H.pdf
+tally	1526	711922	SB65	2018-02-28						70	26	https://iga.in.gov/pdf-documents/120/2018/senate/bills/SB0065/rollcalls/SB0065.266_H.pdf
+tally	1526	713649	SB436	2018-03-01						72	24	https://iga.in.gov/pdf-documents/120/2018/senate/bills/SB0436/rollcalls/SB0436.295_H.pdf
+tally	1526	713949	SB380	2018-03-01						87	7	https://iga.in.gov/pdf-documents/120/2018/senate/bills/SB0380/rollcalls/SB0380.289_H.pdf
+tally	1526	715664	SB269	2018-03-05						92	1	https://iga.in.gov/pdf-documents/120/2018/senate/bills/SB0269/rollcalls/SB0269.309_H.pdf
+tally	1719	902074	HB1007	2020-01-13						76	22	https://iga.in.gov/pdf-documents/121/2020/house/bills/HB1007/rollcalls/HB1007.18_H.pdf
+tally	1719	908050	HB1132	2020-01-28						96	2	https://iga.in.gov/pdf-documents/121/2020/house/bills/HB1132/rollcalls/HB1132.85_H.pdf
+tally	1719	908097	HB1243	2020-01-28						96	2	https://iga.in.gov/pdf-documents/121/2020/house/bills/HB1243/rollcalls/HB1243.97_H.pdf
+tally	1719	927017	SB246	2020-02-18						95	2	https://iga.in.gov/pdf-documents/121/2020/senate/bills/SB0246/rollcalls/SB0246.188_H.pdf
+tally	1719	939653	SB398	2020-03-02						80	8	https://iga.in.gov/pdf-documents/121/2020/senate/bills/SB0398/rollcalls/SB0398.240_H.pdf
+tally	1719	940871	SB409	2020-03-03						89	4	https://iga.in.gov/pdf-documents/121/2020/senate/bills/SB0409/rollcalls/SB0409.297_H.pdf
+tally	1719	941067	SB178	2020-03-03						83	13	https://iga.in.gov/pdf-documents/121/2020/senate/bills/SB0178/rollcalls/SB0178.285_H.pdf
+tally	1719	941128	SB267	2020-03-03						84	0	https://iga.in.gov/pdf-documents/121/2020/senate/bills/SB0267/rollcalls/SB0267.281_H.pdf
+tally	1719	941227	SB365	2020-03-03						63	31	https://iga.in.gov/pdf-documents/121/2020/senate/bills/SB0365/rollcalls/SB0365.293_H.pdf
+tally	1802	1007536	HB1348	2021-02-17						86	3	https://iga.in.gov/pdf-documents/122/2021/house/bills/HB1348/rollcalls/HB1348.146_H.pdf
+tally	1802	1011118	HB1527	2021-02-22						63	33	https://iga.in.gov/pdf-documents/122/2021/house/bills/HB1527/rollcalls/HB1527.207_H.pdf
+tally	1802	1045415	SB263	2021-04-06						74	20	https://iga.in.gov/pdf-documents/122/2021/senate/bills/SB0263/rollcalls/SB0263.367_H.pdf
+tally	1802	1051735	SB353	2021-04-13						71	23	https://iga.in.gov/pdf-documents/122/2021/senate/bills/SB0353/rollcalls/SB0353.433_H.pdf
+tally	1955	1129361	HB1043	2022-01-27						72	20	https://iga.in.gov/pdf-documents/122/2022/house/bills/HB1043/rollcalls/HB1043.136_H.pdf
+tally	2021	1258606	HB1407	2023-02-22						58	34	https://iga.in.gov/pdf-documents/123/2023/house/bills/HB1407/rollcalls/HB1407.199_H.pdf

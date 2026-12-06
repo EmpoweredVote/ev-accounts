@@ -21,13 +21,16 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import type { CandidateFile, CountyCandidates } from './types.js';
-import { listCounties, listPlacesInCounty, attachCoordinates, assignToCounties, type QueryFn, type AssignResult } from './locate.js';
+import { listCounties, listPlacesInCounty, countyBoundingBox, attachCoordinates, assignToCounties, type QueryFn, type AssignResult, type CountyBox } from './locate.js';
+// ⚠ `isPlacePhotograph` now screens TWO lanes, so its home in geosearch.ts reads narrower than
+// it is. It is a question about the KIND of file, not about where the file came from.
+import { geosearchCounty, isPlacePhotograph, type GeosearchOptions } from './geosearch.js';
 import { confirmByCaption, type PlaceNames, type CaptionResult } from './caption.js';
-import { sweepCategories, countyCategoryRoots, type SweepOptions } from './sweep.js';
+import { sweepCategories, countyCategoryRoots, placeCategoryRoots, type SweepOptions } from './sweep.js';
 import { filterCandidates } from './filter.js';
 import { rankCandidates, PAGE_SIZE } from './rank.js';
 import { renderSourceFrame } from './render.js';
-import { USER_AGENT } from './commonsClient.js';
+import { USER_AGENT, fetchWithDeadline } from './commonsClient.js';
 
 /** USPS -> the 2-digit FIPS `geofence_boundaries.state` actually holds. */
 export const STATE_FIPS: Record<string, string> = {
@@ -76,6 +79,8 @@ export interface BuildDeps {
   assign?: (files: CandidateFile[], stateFips: string, query: QueryFn) => Promise<AssignResult>;
   /** Download and write the review frame. Injected in tests; defaults to a real fetch. */
   render?: (file: CandidateFile, outPath: string) => Promise<unknown>;
+  /** Ask Commons what is geotagged inside the county's box. Injected in tests. */
+  geosearch?: (box: CountyBox, opts?: GeosearchOptions) => Promise<CandidateFile[]>;
   /** Read a confirming page's text for the caption lane. Injected in tests. */
   fetchText?: (url: string) => Promise<string>;
 }
@@ -102,6 +107,19 @@ export interface CountyFile extends CountyCandidates {
   otherCounty: number;
   unlocated: number;
   outside: number;
+  /**
+   * 🔴 WHICH RECALL LANES PRODUCED THIS ROW. The lanes were added at different times and
+   * PIPELINE_VERSION was deliberately NOT bumped when the coordinate lane landed (2026-12-02),
+   * because re-sweeping a county can push a photograph the operator already chose off its
+   * shortlist. So Indiana holds counties swept by one lane beside counties swept by three, and
+   * without this field nothing in the data says which — a county with two candidates would read
+   * as a county with little to offer rather than as a county nobody has finished searching.
+   */
+  lanes: string[];
+  /** Bounding-box cells the coordinate lane asked Commons about. 0 means it did not run. */
+  geosearchCells: number;
+  /** Place photographs the coordinate lane returned, after survey and orbital imagery. */
+  geosearchKept: number;
 }
 
 /** 'Category:Bombay Hook, Delaware' -> 'Bombay Hook'. Recall only, never evidence on its own. */
@@ -111,14 +129,19 @@ function leafOf(category: string): string {
 
 /** Read a page as text, for CONFIRMING a place name we already hold. Never for sourcing one. */
 async function fetchText(url: string): Promise<string> {
-  const res = await fetch(url, { headers: { 'User-Agent': USER_AGENT } });
+  const res = await fetchWithDeadline(url, { headers: { 'User-Agent': USER_AGENT } });
   if (!res.ok) throw new Error(`HTTP ${res.status}`);
   return (await res.text()).slice(0, 200_000);
 }
 
 /** Fetch the file and write its full, uncropped review frame. */
 async function defaultRender(file: CandidateFile, outPath: string): Promise<unknown> {
-  const res = await fetch(file.url, { headers: { 'User-Agent': USER_AGENT } });
+  // 🔴 THE LIKELIEST HANG OF THE THREE: this downloads a full-size Commons original, often
+  // tens of megabytes, and before the deadline was added a single stalled connection here
+  // wedged the entire state sweep with no error, no log line and no exit.
+  // A LONGER deadline than the API calls get — a 40MB original over a slow hop is legitimate
+  // work, and killing it too eagerly would throw away candidates rather than hangs.
+  const res = await fetchWithDeadline(file.url, { headers: { 'User-Agent': USER_AGENT } }, 90_000);
   if (!res.ok) throw new Error(`fetch ${file.title}: HTTP ${res.status}`);
   return renderSourceFrame(Buffer.from(await res.arrayBuffer()), outPath);
 }
@@ -151,6 +174,7 @@ export async function buildStateCandidates(stateUsps: string, outDir: string, de
   const attach = deps.attach ?? ((f: CandidateFile[]) => attachCoordinates(f));
   const assign = deps.assign ?? assignToCounties;
   const render = deps.render ?? defaultRender;
+  const geosearch = deps.geosearch ?? geosearchCounty;
 
   const imgDir = path.join(outDir, 'img');
   fs.mkdirSync(imgDir, { recursive: true });
@@ -173,23 +197,67 @@ export async function buildStateCandidates(stateUsps: string, outDir: string, de
       allCandidates: [], unlocatedFiles: [], pipelineVersion: PIPELINE_VERSION,
       filesSwept: 0, categoriesFound: 0, categoryErrors: 0,
       otherCounty: 0, unlocated: 0, outside: 0,
+      lanes: [], geosearchCells: 0, geosearchKept: 0,
     };
+
+    // 🔴 A STALL MUST NAME ITSELF. This loop used to print nothing per county, and the CLI
+    // prints only a summary after every county is done — so a sweep that stopped mid-state was
+    // indistinguishable from one doing slow work, for as long as you cared to wait. Measured on
+    // Indiana 2026-12-01: 38 minutes of silence, twice, with the process healthy, a live
+    // connection to Wikimedia and ~5% CPU. Three separate hypotheses were argued from that
+    // silence and two were wrong, because there was nothing to read.
+    // ⚠ Timing EACH PHASE, not just the county: "Newton took 28 minutes" does not say which of
+    // the category walk, the geometry join, the caption lane or the image download took them.
+    const t0 = Date.now();
+    const since = () => `${((Date.now() - t0) / 1000).toFixed(1)}s`;
+    const phase = (msg: string) => process.stderr.write(`  · ${county.geoid} ${since()} ${msg}\n`);
+    process.stderr.write(`→ ${county.geoid} ${county.name}\n`);
 
     try {
       const errored: string[] = [];
-      // No county-seat source exists yet, so the seat is null and the seat's photographs
-      // are reached through the county category's subcategories instead.
-      const swept = await sweep(countyCategoryRoots(county.name, stateName, null), {
+      // The county's own places are swept as roots in their own right, because they are not
+      // reliably subcategories of the county -- see placeCategoryRoots. `seatName` stays null:
+      // the seat is one of these places, so naming it separately would add nothing.
+      const { places: sweepPlaces } = await listPlacesInCounty(stateFips, county.geoid, deps.query);
+      const roots = [...countyCategoryRoots(county.name, stateName, null), ...placeCategoryRoots(sweepPlaces, stateName)];
+      phase(`walking ${roots.length} category root(s), ${sweepPlaces.length} of them places`);
+      const swept = await sweep(roots, {
         onError: (cat, e) => {
           errored.push(cat);
           process.stderr.write(`  ! ${county.geoid} ${cat}: ${(e as Error).message}\n`);
         },
         onStats: (s) => { row.categoriesFound = s.categories; },
       });
+      row.lanes = ['category', ...(sweepPlaces.length ? ['places'] : [])];
+
+      // Stage 1b: ask Commons by COORDINATE. A photograph nobody filed under the county is
+      // invisible to the category walk however good it is -- see geosearch.ts for the measurement.
+      // Geometry still arbitrates: these files go through assignToCounties like any others.
+      const box = await countyBoundingBox(stateFips, county.geoid, deps.query);
+      let geo: CandidateFile[] = [];
+      if (box) {
+        phase('coordinate search');
+        geo = await geosearch(box, {
+          onError: (cell, e) => {
+            errored.push(`geosearch ${cell}`);
+            process.stderr.write(`  ! ${county.geoid} geosearch ${cell}: ${(e as Error).message}
+`);
+          },
+          onStats: (s) => { row.geosearchCells = s.cells; row.geosearchKept = s.kept; },
+        });
+        row.lanes.push('geosearch');
+      }
+      // 🔴 A county with no box was NOT searched by coordinate, and `lanes` says so rather than
+      // leaving the row indistinguishable from one the lane found nothing in.
+      const seenTitles = new Set(swept.map((f) => f.title));
+      for (const f of geo) if (!seenTitles.has(f.title)) { seenTitles.add(f.title); swept.push(f); }
+
       row.filesSwept = swept.length;
       row.categoryErrors = errored.length;
 
+      phase(`swept ${swept.length} file(s) in ${row.categoriesFound} categor(ies); attaching coordinates`);
       const withCoords = await attach(swept);
+      phase('assigning to counties by geometry');
       const placed = await assign(withCoords, stateFips, deps.query);
       const mine = placed.located.get(county.geoid) ?? [];
       // Located in the state but in some other county. Counted, so the accounting
@@ -211,10 +279,22 @@ export async function buildStateCandidates(stateUsps: string, outDir: string, de
       // 🔴 RUN ONLY WHEN THE GEOMETRY LANE LEFT ROOM. Coordinates are the stronger claim and
       // the two are never summed; the caption lane fills the remaining option slots, it does
       // not compete for them.
+      phase(`geometry gave ${row.candidates.length} of ${PAGE_SIZE}; ${placed.unlocated.length} unlocated file(s)`);
       if (row.candidates.length < PAGE_SIZE && placed.unlocated.length > 0) {
         const { places, placeListAvailable } =
           await listPlacesInCounty(stateFips, county.geoid, deps.query);
-        const { kept: captionEligible } = filterCandidates(placed.unlocated);
+        // 🔴 SCREEN THE KIND OF FILE FIRST. `filterCandidates` tests size, licence and author —
+        // it does not ask whether the thing is a photograph of a place, and the caption lane
+        // never asked either. A county FLAG or a locator MAP passes every one of those tests and
+        // carries a caption that names the county perfectly, so it is the EASIEST thing for this
+        // lane to admit rather than the hardest. Measured on Nebraska 2026-12-05, before this
+        // line existed: `Flag of Cherry.svg` (31031) and `Map of Nebraska highlighting the
+        // Scottsbluff Micropolitan Statistical Area.svg` (31157) both qualified.
+        // The geometry lane has been screened since it was written (geosearch.ts); this lane was
+        // reading the same corpus without it.
+        const { kept: captionEligible } = filterCandidates(
+          placed.unlocated.filter((f) => isPlacePhotograph(f.title)),
+        );
         for (const f of rankCandidates(captionEligible)) {
           if (row.candidates.length >= PAGE_SIZE) break;
           const names: PlaceNames = {
@@ -236,6 +316,7 @@ export async function buildStateCandidates(stateUsps: string, outDir: string, de
       }
 
       // Render only what the operator will actually see.
+      phase(`rendering ${row.candidates.length} frame(s)`);
       for (let i = 0; i < row.candidates.length; i++) {
         const out = path.join(imgDir, `${county.geoid}-${i}.jpg`);
         try {

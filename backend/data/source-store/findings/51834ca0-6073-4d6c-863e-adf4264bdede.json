@@ -285,5 +285,32 @@
       }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "no-ID voters",
+        "mail-ballot ID",
+        "proof of citizenship to register",
+        "voter-roll checks",
+        "non-citizen voting",
+        "election integrity laws"
+      ],
+      "places": [
+        "On the Record (0 appearances for this person; name search with no city returned none)",
+        "official House member page https://www.house.mn.gov/members/profile/15636 (confirms Rep. Pete Johnson, District 8A, elected 2024; news list has nothing on the subject)",
+        "eight of the member's newsletters on house.mn.gov (news ids 41527, 41589, 41663, 41726, 41291, 39911, 39956, 39998): nothing on the subject; election mentions are about House control and special elections only",
+        "https://ivoterguide.com/candidate/85815/race/34382/election/1498 (2026 general-election candidate page; the voter ID question is shown as not answered by the candidate)",
+        "blocked: https://ballotpedia.org/Pete_Johnson (403)",
+        "two web searches on name plus subject words: nothing attributable to this person",
+        "sponsor list: covered by bulk bill data",
+        "not reviewed: a separate campaign site (none found in search results)"
+      ],
+      "found": 0,
+      "at": "2026-12-03T23:50:26.691Z",
+      "by": "source-collector"
+    }
+  ]
 }

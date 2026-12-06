@@ -1,0 +1,5286 @@
+{
+ "proposal": "data/legislative-service/2026-12-05-OH-proposal.json",
+ "source": "the Ohio General Assembly Legislative Information System member lists by General Assembly (search-prod.lis.state.oh.us/api/v2/general_assembly_NNN/legislators/, GA 122 = 1997-98 to the current GA), cross-checked with ohiohouse.gov/members/directory and ohiosenate.gov/senators",
+ "checked": 130,
+ "tally": {
+  "person ON-ROSTER": 129,
+  "span OK": 163,
+  "span OUTSIDE": 1,
+  "span UNKNOWN": 32,
+  "person INCOMPLETE": 22,
+  "person OFF-ROSTER": 1
+ },
+ "notes": [
+  "OH lower 17 Michael D. Dovilla (id=3023): joined by name under another member_id: ['GA129 House 18 Mike Dovilla id=1606', 'GA130 House 07 Mike Dovilla id=1606', 'GA131 House 7 Michael D. Dovilla id=1606'] - same person or a namesake; read by hand if a verdict rests on it",
+  "OH lower 17 Michael D. Dovilla: service with a gap {'lower': [[2011, 2016], [2025, 2026]]} - read by hand",
+  "OH lower 25 Cecil Thomas (id=2984): joined by name under another member_id: ['GA131 Senate 9 Cecil Thomas id=2801', 'GA132 Senate 9 Cecil Thomas id=2801', 'GA133 Senate 9 Cecil Thomas id=2801', 'GA134 Senate 9 Cecil Thomas id=2801'] - same person or a namesake; read by hand if a verdict rests on it",
+  "OH lower 48 Scott Oelslager (id=2897): joined by name under another member_id: ['GA122 Senate 29 Scott Oelslager id=9', 'GA123 Senate 29 Scott Oelslager id=9', 'GA124 Senate 29 Scott Oelslager id=9', 'GA125 House 51 Scott Oelslager id=9', 'GA126 House 51 Scott Oelslager id=9', 'GA127 House 51 Scott Oelslager id=9', 'GA128 House 51 Scott Oelslager id=9', 'GA129 Senate 29 Scott Oelslager id=1641', 'GA130 Senate 29 Scott Oelslager id=1641', 'GA131 Senate 29 Scott Oelslager id=1641', 'GA132 Senate 29 Scott Oelslager id=1641'] - same person or a namesake; read by hand if a verdict rests on it",
+  "OH lower 48 Scott Oelslager: service with a gap {'upper': [[1997, 2002], [2011, 2018]], 'lower': [[2003, 2010], [2019, 2026]]} - read by hand",
+  "OH lower 48 Scott Oelslager: sat in GA 122, the earliest list held; service before 1997 is not covered - a span starting earlier reads OUTSIDE wrongly",
+  "OH lower 52 Gayle Manning (id=2900): joined by name under another member_id: ['GA129 Senate 13 Gayle Manning id=1635', 'GA130 Senate 13 Gayle Manning id=1635', 'GA131 Senate 13 Gayle Manning id=1635', 'GA132 Senate 13 Gayle Manning id=1635'] - same person or a namesake; read by hand if a verdict rests on it",
+  "OH lower 57 Jamie Callender (id=2903): joined by name under another member_id: ['GA122 House 70 Jamie Callender id=91', 'GA123 House 70 Jamie Callender id=91', 'GA124 House 70 Jamie Callender id=91', 'GA125 House 62 Jamie Callender id=91'] - same person or a namesake; read by hand if a verdict rests on it",
+  "OH lower 57 Jamie Callender: service with a gap {'lower': [[1997, 2004], [2019, 2026]]} - read by hand",
+  "OH lower 57 Jamie Callender: sat in GA 122, the earliest list held; service before 1997 is not covered - a span starting earlier reads OUTSIDE wrongly",
+  "OH lower 62 Jean Schmidt (id=2950): joined by name under another member_id: ['GA124 House 71 Jean Schmidt id=562', 'GA125 House 66 Jean Schmidt id=562'] - same person or a namesake; read by hand if a verdict rests on it",
+  "OH lower 62 Jean Schmidt: service with a gap {'lower': [[2001, 2004], [2021, 2026]]} - read by hand",
+  "OH lower 78 Matt Huffman (id=3039): joined by name under another member_id: ['GA127 House 04 Matt Huffman id=701', 'GA128 House 04 Matt Huffman id=701', 'GA129 House 04 Matt Huffman id=701', 'GA130 House 04 Matt Huffman id=701', 'GA132 Senate 12 Matt Huffman id=2864', 'GA133 Senate 12 Matt Huffman id=2864', 'GA134 Senate 12 Matt Huffman id=2864', 'GA135 Senate 12 Matt Huffman id=2864'] - same person or a namesake; read by hand if a verdict rests on it",
+  "OH lower 78 Matt Huffman: service with a gap {'lower': [[2007, 2014], [2025, 2026]], 'upper': [[2017, 2024]]} - read by hand",
+  "OH lower 81 James M. Hoops (id=2875): joined by name under another member_id: ['GA123 House 83 Jim Hoops id=3142', 'GA124 House 83 Jim Hoops id=3142', 'GA125 House 75 Jim Hoops id=3142', 'GA126 House 75 Jim Hoops id=3142'] - same person or a namesake; read by hand if a verdict rests on it",
+  "OH lower 81 James M. Hoops: service with a gap {'lower': [[1999, 2006], [2017, 2026]]} - read by hand",
+  "OH lower 91 Bob Peterson (id=3001): joined by name under another member_id: ['GA129 House 85 Bob Peterson id=1623', 'GA129 Senate 17 Bob Peterson id=2062', 'GA130 Senate 17 Bob Peterson id=2062', 'GA131 Senate 17 Bob Peterson id=2062', 'GA132 Senate 17 Bob Peterson id=2062', 'GA133 Senate 17 Bob Peterson id=2062', 'GA134 Senate 17 Bob Peterson id=2062'] - same person or a namesake; read by hand if a verdict rests on it",
+  "OH lower 91 Bob Peterson: service with a gap {'lower': [[2011, 2012], [2023, 2026]], 'upper': [[2011, 2022]]} - read by hand",
+  "OH upper 1 Rob McColley (id=2874): joined by name under another member_id: ['GA131 House 81 Robert McColley id=2825', 'GA132 House 81 Robert McColley id=2825'] - same person or a namesake; read by hand if a verdict rests on it",
+  "OH upper 10 Kyle Koehler (id=3045): joined by name under another member_id: ['GA131 House 79 J. Kyle Koehler id=2823', 'GA132 House 79 J. Kyle Koehler id=2823', 'GA133 House 79 J. Kyle Koehler id=2823', 'GA134 House 79 J. Kyle Koehler id=2823'] - same person or a namesake; read by hand if a verdict rests on it",
+  "OH upper 11 Paula Hicks-Hudson (id=2972): joined by name under another member_id: ['GA133 House 44 Paula Hicks-Hudson id=2895', 'GA134 House 44 Paula Hicks-Hudson id=2895'] - same person or a namesake; read by hand if a verdict rests on it",
+  "OH upper 12 Susan Manchester (id=3046): joined by name under another member_id: ['GA133 House 84 Susan Manchester id=2908', 'GA134 House 84 Susan Manchester id=2908', 'GA135 House 78 Susan Manchester id=2908'] - same person or a namesake; read by hand if a verdict rests on it",
+  "OH upper 14 Terry Johnson (id=2932): joined by name under another member_id: ['GA129 House 89 Terry Johnson id=1626', 'GA130 House 90 Terry Johnson id=1626', 'GA131 House 90 Terry Johnson id=1626', 'GA132 House 90 Terry Johnson id=1626'] - same person or a namesake; read by hand if a verdict rests on it",
+  "OH upper 15 Hearcel F. Craig (id=2917): joined by name under another member_id: ['GA131 House 26 Hearcel F. Craig id=2809', 'GA132 House 26 Hearcel F. Craig id=2809'] - same person or a namesake; read by hand if a verdict rests on it",
+  "OH upper 16 Beth Liston (id=3047): joined by name under another member_id: ['GA133 House 21 Beth Liston id=2887', 'GA134 House 21 Beth Liston id=2887', 'GA135 House 8 Beth Liston id=2887'] - same person or a namesake; read by hand if a verdict rests on it",
+  "OH upper 17 Shane Wilkin (id=3004): joined by name under another member_id: ['GA132 House 91 Shane Wilkin id=2877', 'GA133 House 91 Shane Wilkin id=2877', 'GA134 House 91 Shane Wilkin id=2877'] - same person or a namesake; read by hand if a verdict rests on it",
+  "OH upper 19 Andrew O. Brenner (id=2918): joined by name under another member_id: ['GA129 House 02 Andrew Brenner id=1601', 'GA130 House 67 Andrew Brenner id=1601', 'GA131 House 67 Andrew Brenner id=1601', 'GA132 House 67 Andrew Brenner id=1601'] - same person or a namesake; read by hand if a verdict rests on it",
+  "OH upper 2 Theresa Gavarone (id=2925): joined by name under another member_id: ['GA131 House 3 Theresa Gavarone id=2838', 'GA132 House 3 Theresa Gavarone id=2838', 'GA132 House 3 Theresa Gavarone id=2838', 'GA133 House 3 Theresa Gavarone id=2838'] - same person or a namesake; read by hand if a verdict rests on it",
+  "OH upper 20 Tim Schaffer (id=2927): joined by name under another member_id: ['GA124 House 6 Tim Schaffer id=531', 'GA125 House 5 Tim Schaffer id=531', 'GA126 House 5 Tim Schaffer id=531', 'GA127 Senate 31 Tim Schaffer id=531', 'GA128 Senate 31 Tim Schaffer id=531', 'GA129 Senate 31 Tim Schaffer id=531', 'GA130 Senate 31 Tim Schaffer id=531', 'GA131 House 77 Tim Schaffer id=2832', 'GA132 House 77 Tim Schaffer id=2832', 'GA133 House 77 Tim Schaffer id=2832'] - same person or a namesake; read by hand if a verdict rests on it",
+  "OH upper 20 Tim Schaffer: service with a gap {'lower': [[2001, 2006], [2015, 2020]], 'upper': [[2007, 2014], [2019, 2026]]} - read by hand",
+  "OH upper 21 Kent Smith (id=3005): joined by name under another member_id: ['GA131 House 8 Kent Smith id=2804', 'GA132 House 8 Kent Smith id=2804', 'GA133 House 8 Kent Smith id=2804', 'GA134 House 8 Kent Smith id=2804'] - same person or a namesake; read by hand if a verdict rests on it",
+  "OH upper 22 Mark Romanchuk (id=2963): joined by name under another member_id: ['GA130 House 02 Mark Romanchuk id=2500', 'GA131 House 2 Mark J. Romanchuk id=2500', 'GA132 House 2 Mark J. Romanchuk id=2500', 'GA133 House 2 Mark J. Romanchuk id=2500'] - same person or a namesake; read by hand if a verdict rests on it",
+  "OH upper 23 Nickie J. Antonio (id=2919): joined by name under another member_id: ['GA129 House 13 Nickie Antonio id=1604', 'GA130 House 13 Nickie Antonio id=1604', 'GA131 House 13 Nickie J. Antonio id=1604', 'GA132 House 13 Nickie J. Antonio id=1604'] - same person or a namesake; read by hand if a verdict rests on it",
+  "OH upper 24 Thomas F. Patton (id=3048): joined by name under another member_id: ['GA125 House 18 Tom Patton id=620', 'GA126 House 18 Tom Patton id=620', 'GA127 House 18 Thomas Patton id=620', 'GA127 Senate  Tom Patton id=1131', 'GA128 Senate 24 Tom Patton id=1131', 'GA129 Senate 24 Tom Patton id=1131', 'GA130 Senate 24 Tom Patton id=1131', 'GA131 Senate 24 Tom Patton id=1131', 'GA132 House 7 Thomas F. Patton id=2843', 'GA133 House 7 Thomas F. Patton id=2843', 'GA134 House 7 Thomas F. Patton id=2843', 'GA135 House 17 Thomas F. Patton id=2843'] - same person or a namesake; read by hand if a verdict rests on it",
+  "OH upper 24 Thomas F. Patton: service with a gap {'lower': [[2003, 2008], [2017, 2024]], 'upper': [[2007, 2016], [2025, 2026]]} - read by hand",
+  "OH upper 26 Bill Reineke (id=2964): joined by name under another member_id: ['GA131 House 88 Bill Reineke id=2827', 'GA132 House 88 Bill Reineke id=2827', 'GA133 House 88 Bill Reineke id=2827'] - same person or a namesake; read by hand if a verdict rests on it",
+  "OH upper 27 Kristina D. Roegner (id=2920): joined by name under another member_id: ['GA129 House 42 Kristina Roegner id=1612', 'GA130 House 37 Kristina Roegner id=1612', 'GA131 House 37 Kristina Roegner id=1612', 'GA132 House 37 Kristina Roegner id=1612'] - same person or a namesake; read by hand if a verdict rests on it",
+  "OH upper 28 Casey Weinstein (id=3049): joined by name under another member_id: ['GA133 House 37 Casey Weinstein id=2892', 'GA134 House 37 Casey Weinstein id=2892', 'GA135 House 34 Casey Weinstein id=2892'] - same person or a namesake; read by hand if a verdict rests on it",
+  "OH upper 31 Al Landis (id=3007): joined by name under another member_id: ['GA129 House 96 Al Landis id=1630', 'GA130 House 98 Al Landis id=1630', 'GA131 House 98 Al Landis id=1630', 'GA132 House 98 Al Landis id=1630'] - same person or a namesake; read by hand if a verdict rests on it",
+  "OH upper 33 Al Cutrona (id=3015): joined by name under another member_id: ['GA133 House 59 Al Cutrona id=2937', 'GA134 House 59 Al Cutrona id=2937', 'GA135 House 58 Al Cutrona id=2937'] - same person or a namesake; read by hand if a verdict rests on it",
+  "OH upper 4 George F. Lang (id=2960): joined by name under another member_id: ['GA132 House 52 George F. Lang id=2873', 'GA133 House 52 George F. Lang id=2873'] - same person or a namesake; read by hand if a verdict rests on it",
+  "OH upper 5 Stephen A. Huffman (id=2914): joined by name under another member_id: ['GA131 House 80 Stephen A. Huffman id=2824', 'GA132 House 80 Stephen A. Huffman id=2824'] - same person or a namesake; read by hand if a verdict rests on it",
+  "OH upper 6 Willis E. Blackshear, Jr. (id=3044): joined by name under another member_id: ['GA134 House 39 Willis E. Blackshear, Jr. id=2942', 'GA135 House 38 Willis E. Blackshear, Jr. id=2942'] - same person or a namesake; read by hand if a verdict rests on it",
+  "OH upper 8 Louis W. Blessing, III (id=2933): joined by name under another member_id: ['GA122 Senate 8 Lou Blessing id=69', 'GA123 Senate 8 Lou Blessing id=69', 'GA124 Senate 8 Lou Blessing id=69', 'GA125 Senate 8 Lou Blessing id=69', 'GA126 House 29 Lou Blessing id=69', 'GA127 House 29 Louis Blessing id=69', 'GA128 House 29 Louis Blessing id=69', 'GA129 House 29 Louis Blessing id=69', 'GA130 House 29 Louis Blessing id=2506', 'GA131 House 29 Louis W. Blessing III id=2506', 'GA132 House 29 Louis W. Blessing III id=2506', 'GA133 House 29 Louis W. Blessing III id=2506'] - same person or a namesake; read by hand if a verdict rests on it",
+  "OH upper 8 Louis W. Blessing, III: service with a gap {'upper': [[1997, 2004], [2019, 2026]], 'lower': [[2005, 2020]]} - read by hand",
+  "OH upper 8 Louis W. Blessing, III: sat in GA 122, the earliest list held; service before 1997 is not covered - a span starting earlier reads OUTSIDE wrongly",
+  "OH upper 9 Catherine D. Ingram (id=3003): joined by name under another member_id: ['GA132 House 32 Catherine D. Ingram id=2851', 'GA133 House 32 Catherine D. Ingram id=2851', 'GA134 House 32 Catherine D. Ingram id=2851'] - same person or a namesake; read by hand if a verdict rests on it"
+ ],
+ "people": {
+  "5857d445-b4b8-44fc-b63b-7d917bd30d05": {
+   "full_name": "Levi Dean",
+   "seat": "lower-71",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_dean_levi_1)",
+   "page_name": "Levi Dean",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA136 House 71 Levi Dean id=3036"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "71",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "43f9a2bc-7efe-4947-a430-38181893ee9a": {
+   "full_name": "Ismail Mohamed",
+   "seat": "lower-3",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_mohamed_ismail_1)",
+   "page_name": "Ismail Mohamed",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA135 House 3 Ismail Mohamed id=2974",
+    "GA136 House 3 Ismail Mohamed id=2974"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "3",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "750b696e-7c32-4f8a-bb0f-7d8e317a4a17": {
+   "full_name": "Latyna M. Humphrey",
+   "seat": "lower-2",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_humphrey_latyna_1)",
+   "page_name": "Latyna M. Humphrey",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA134 House 26 Latyna M. Humphrey id=2967",
+    "GA135 House 2 Latyna M. Humphrey id=2967",
+    "GA136 House 2 Latyna M. Humphrey id=2967"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "2",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "26",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "OUTSIDE"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "c05edc3f-2467-4771-8a87-0d6c75bd6554": {
+   "full_name": "Marilyn John",
+   "seat": "lower-76",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_john_marilyn_1)",
+   "page_name": "Marilyn John",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA134 House 2 Marilyn S. John id=2938",
+    "GA135 House 76 Marilyn S. John id=2938",
+    "GA136 House 76 Marilyn John id=2938"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "76",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "2",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "6d4d7a53-c7a6-4cbd-8ed4-5a373d4bd916": {
+   "full_name": "Tim Barhorst",
+   "seat": "lower-85",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_barhorst_tim_1)",
+   "page_name": "Tim Barhorst",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA135 House 85 Tim Barhorst id=3000",
+    "GA136 House 85 Tim Barhorst id=3000"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "85",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "9efe40f7-225a-411d-b9d2-3344dc35a7b5": {
+   "full_name": "Juanita O. Brent",
+   "seat": "lower-18",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_brent_juanita_1)",
+   "page_name": "Juanita O. Brent",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA133 House 12 Juanita O. Brent id=2883",
+    "GA134 House 12 Juanita O. Brent id=2883",
+    "GA135 House 22 Juanita O. Brent id=2883",
+    "GA136 House 18 Juanita O. Brent id=2883"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "18",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "22",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": "2025-01-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "12",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "2dada1a9-5e23-49d9-a08b-6b1cdbe9edef": {
+   "full_name": "Steve Demetriou",
+   "seat": "lower-35",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_demetriou_steve_1)",
+   "page_name": "Steve Demetriou",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA135 House 35 Steve Demetriou id=2986",
+    "GA136 House 35 Steve Demetriou id=2986"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "35",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "cd927b66-84c3-4378-a91e-130b22439a9d": {
+   "full_name": "Dani Isaacsohn",
+   "seat": "lower-24",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_isaacsohn_dani_1)",
+   "page_name": "Dani Isaacsohn",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA135 House 24 Dani Isaacsohn id=2983",
+    "GA136 House 24 Dani Isaacsohn id=2983"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "24",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "a5e3c8d3-f6e5-49e3-adad-bca807b80a32": {
+   "full_name": "Chris Glassburn",
+   "seat": "lower-15",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_glassburn_chris_1)",
+   "page_name": "Chris Glassburn",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA136 House 15 Chris Glassburn id=3022"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "15",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "dba42b9c-10a8-4c4c-9c44-8e02c1ce9eab": {
+   "full_name": "Phillip M. Robinson, Jr.",
+   "seat": "lower-19",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_robinson_phil_1)",
+   "page_name": "Phillip M. Robinson, Jr.",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA133 House 6 Phillip M. Robinson, Jr. id=2881",
+    "GA134 House 6 Phillip M. Robinson, Jr. id=2881",
+    "GA135 House 19 Phillip M. Robinson, Jr. id=2881",
+    "GA136 House 19 Phillip M. Robinson, Jr. id=2881"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "19",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "6",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "752f6d55-68b9-4a33-8950-0a38dd6502b9": {
+   "full_name": "Kevin D. Miller",
+   "seat": "lower-69",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_miller_kevin_1)",
+   "page_name": "Kevin D. Miller",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA134 House 72 Kevin D. Miller id=2966",
+    "GA135 House 69 Kevin D. Miller id=2966",
+    "GA136 House 69 Kevin D. Miller id=2966"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "69",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "72",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "da607bda-5e16-4ed9-998d-3c65dc09e651": {
+   "full_name": "Eric Synenberg",
+   "seat": "lower-21",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_synenberg_eric_1)",
+   "page_name": "Eric Synenberg",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA136 House 21 Eric Synenberg id=3024"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "21",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "fd22b985-97df-447f-b532-937b3a9cbd64": {
+   "full_name": "Lauren McNally",
+   "seat": "lower-58",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_mcnally_lauren_1)",
+   "page_name": "Lauren McNally",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA135 House 59 Lauren McNally id=2991",
+    "GA136 House 58 Lauren McNally id=2991"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "58",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "59",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": "2025-01-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "e8335c03-107d-453c-9a52-b7a964d0674c": {
+   "full_name": "Thaddeus J. Claggett",
+   "seat": "lower-68",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_claggett_thaddeus_1)",
+   "page_name": "Thaddeus J. Claggett",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA135 House 68 Thaddeus J. Claggett id=2995",
+    "GA136 House 68 Thaddeus J. Claggett id=2995"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "68",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "88e8aa9b-048a-4c59-9742-ba763a554751": {
+   "full_name": "Michele Grim",
+   "seat": "lower-43",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_grim_michele_1)",
+   "page_name": "Michele Grim",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA135 House 43 Michele Grim id=2988",
+    "GA136 House 43 Michele Grim id=2988"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "43",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "8233f792-c319-4ec6-88e9-5d50d42d47ef": {
+   "full_name": "Kellie Deeter",
+   "seat": "lower-54",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_deeter_kellie_1)",
+   "page_name": "Kellie Deeter",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA136 House 54 Kellie Deeter id=3033"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "54",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "290e839c-6b85-4540-8809-45b26ea5b9a3": {
+   "full_name": "Mike Odioso",
+   "seat": "lower-30",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_odioso_mike_1)",
+   "page_name": "Mike Odioso",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA136 House 30 Mike Odioso id=3026"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "30",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "490686f4-3f50-4d88-b9a6-e3ed9becd942": {
+   "full_name": "Karen Brownlee",
+   "seat": "lower-28",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_brownlee_karen_1)",
+   "page_name": "Karen Brownlee",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA136 House 28 Karen Brownlee id=3025"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "28",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "e390a3f6-5739-4b4e-a2e4-cc74bb4caba6": {
+   "full_name": "Brian Stewart",
+   "seat": "lower-12",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_stewart_brian_1)",
+   "page_name": "Brian Stewart",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA134 House 78 Brian Stewart id=2955",
+    "GA135 House 12 Brian Stewart id=2955",
+    "GA136 House 12 Brian Stewart id=2955"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "12",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "78",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "e5fa7b8f-b859-48b3-ba5e-272d1fd11bc5": {
+   "full_name": "Jennifer Gross",
+   "seat": "lower-45",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_gross_jennifer_1)",
+   "page_name": "Jennifer Gross",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA134 House 52 Jennifer Gross id=2946",
+    "GA135 House 45 Jennifer Gross id=2946",
+    "GA136 House 45 Jennifer Gross id=2946"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "45",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "52",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "ea437055-f638-419b-8349-87645f960cd5": {
+   "full_name": "Roy Klopfenstein",
+   "seat": "lower-82",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_klopfenstein_roy_1)",
+   "page_name": "Roy Klopfenstein",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA135 House 82 Roy Klopfenstein id=2998",
+    "GA136 House 82 Roy Klopfenstein id=2998"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "82",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "19ce7a7f-bf17-45c8-893a-c83bec81a914": {
+   "full_name": "Melanie Miller",
+   "seat": "lower-67",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_miller_melanie_1)",
+   "page_name": "Melanie Miller",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA135 House 67 Melanie Miller id=2994",
+    "GA136 House 67 Melanie Miller id=2994"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "67",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "336bb23b-d85c-4a15-a388-c5b00bd94ec7": {
+   "full_name": "Cindy Abrams",
+   "seat": "lower-29",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_abrams_cindy_1)",
+   "page_name": "Cindy Abrams",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA133 House 29 Cindy Abrams id=2934",
+    "GA134 House 29 Cindy Abrams id=2934",
+    "GA135 House 29 Cindy Abrams id=2934",
+    "GA136 House 29 Cindy Abrams id=2934"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "29",
+     "service_start": "2019-10-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "8215a745-c232-45e5-8e29-990a97029c02": {
+   "full_name": "Veronica R. Sims",
+   "seat": "lower-33",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_sims_veronica_1)",
+   "page_name": "Veronica R. Sims",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA135 House 33 Veronica R. Sims id=3012",
+    "GA136 House 33 Veronica R. Sims id=3012"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "33",
+     "service_start": "2024-02-07",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2023"
+   ],
+   "earliest_service": 2023
+  },
+  "9d5de12f-be76-46c2-a30d-a75803ea1cce": {
+   "full_name": "Angela N. King",
+   "seat": "lower-84",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_king_angela_1)",
+   "page_name": "Angela N. King",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA135 House 84 Angela N. King id=2999",
+    "GA136 House 84 Angela N. King id=2999"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "84",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "1d04f3a2-df2a-4f90-859a-4088d181979c": {
+   "full_name": "Adam Mathews",
+   "seat": "lower-56",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_mathews_adam_1)",
+   "page_name": "Adam Mathews",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA135 House 56 Adam Mathews id=2990",
+    "GA136 House 56 Adam Mathews id=2990"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "56",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "77bfba70-b754-4ff4-8441-fc1070aa72d2": {
+   "full_name": "Ashley Bryant Bailey",
+   "seat": "lower-26",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_bailey_ashley_1)",
+   "page_name": "Ashley Bryant Bailey",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA136 House 26 Ashley Bryant Bailey id=3052"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "26",
+     "service_start": "2025-10-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "430705a2-4154-4a4b-b82f-3e7447242463": {
+   "full_name": "Adam C. Bird",
+   "seat": "lower-63",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_bird_adam_1)",
+   "page_name": "Adam C. Bird",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA134 House 66 Adam C. Bird id=2951",
+    "GA135 House 63 Adam C. Bird id=2951",
+    "GA136 House 63 Adam C. Bird id=2951"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "63",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "66",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "599b96f6-d29c-4464-9fde-2e53c4ab0391": {
+   "full_name": "Derrick Hall",
+   "seat": "lower-34",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_hall_derrick_1)",
+   "page_name": "Derrick Hall",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA136 House 34 Derrick Hall id=3027"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "34",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "fad76358-3b86-4337-9f43-76446e6c2c2f": {
+   "full_name": "Brian Lampton",
+   "seat": "lower-70",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_lampton_brian_1)",
+   "page_name": "Brian Lampton",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA134 House 73 Brian E. Lampton id=2953",
+    "GA135 House 70 Brian E. Lampton id=2953",
+    "GA136 House 70 Brian Lampton id=2953"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "70",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "73",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "3b2518c3-0795-426e-9368-8ea1a421be3a": {
+   "full_name": "Rodney Creech",
+   "seat": "lower-40",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_creech_rodney_1)",
+   "page_name": "Rodney Creech",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA134 House 43 Rodney Creech id=2945",
+    "GA135 House 40 Rodney Creech id=2945",
+    "GA136 House 40 Rodney Creech id=2945"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "40",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "43",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "0721ded2-5f8e-4ffe-804b-cde00f52be7d": {
+   "full_name": "Kevin Ritter",
+   "seat": "lower-94",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_ritter_kevin_1)",
+   "page_name": "Kevin Ritter",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA136 House 94 Kevin Ritter id=3042"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "94",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "9365619f-867c-4758-98ca-c1ca4eb06028": {
+   "full_name": "Meredith Craig",
+   "seat": "lower-77",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_craig_meredith_1)",
+   "page_name": "Meredith Craig",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA136 House 77 Meredith Craig id=3038"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "77",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "beddbf6e-98f1-4172-9b17-40331a2c16f0": {
+   "full_name": "Justin Pizzulli",
+   "seat": "lower-90",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_pizzulli_justin_1)",
+   "page_name": "Justin Pizzulli",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA135 House 90 Justin Pizzulli id=3008",
+    "GA136 House 90 Justin Pizzulli id=3008"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "90",
+     "service_start": "2023-05-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "71cc6ae5-713f-42ae-8a0d-b37b85605f3e": {
+   "full_name": "Daniel P. Troy",
+   "seat": "lower-23",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_troy_daniel_1)",
+   "page_name": "Daniel P. Troy",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA134 House 60 Daniel P. Troy id=2948",
+    "GA135 House 23 Daniel P. Troy id=2948",
+    "GA136 House 23 Daniel P. Troy id=2948"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "23",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "60",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "80b114d4-7be5-4733-99f2-0487b33de7a7": {
+   "full_name": "Beryl Brown Piccolantonio",
+   "seat": "lower-4",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_piccolantonio_beryl_1)",
+   "page_name": "Beryl Brown Piccolantonio",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA135 House 4 Beryl Piccolantonio id=3011",
+    "GA136 House 4 Beryl Brown Piccolantonio id=3011"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "4",
+     "service_start": "2024-01-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2023"
+   ],
+   "earliest_service": 2023
+  },
+  "9af4d9ab-0280-43dc-8c6f-6e235d750567": {
+   "full_name": "Erika White",
+   "seat": "lower-41",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_white_erika_1)",
+   "page_name": "Erika White",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA136 House 41 Erika White id=3029"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "41",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "d110c8bd-5280-4fe0-b406-4c06192dc239": {
+   "full_name": "Nick Santucci",
+   "seat": "lower-64",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_santucci_nick_1)",
+   "page_name": "Nick Santucci",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA135 House 64 Nick Santucci id=2993",
+    "GA136 House 64 Nick Santucci id=2993"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "64",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "a0732be3-6345-4a83-9191-fd3f6498fdb7": {
+   "full_name": "Joseph A. Miller, III",
+   "seat": "lower-53",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_miller_joe_1)",
+   "page_name": "Joseph A. Miller, III",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA133 House 56 Joseph A. Miller III id=2901",
+    "GA134 House 56 Joseph A. Miller III id=2901",
+    "GA135 House 53 Joseph A. Miller, III id=2901",
+    "GA136 House 53 Joseph A. Miller, III id=2901"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "53",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "56",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "4a83940c-1474-4f2b-883b-710756185053": {
+   "full_name": "Mark Johnson",
+   "seat": "lower-92",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_johnson_mark_1)",
+   "page_name": "Mark Johnson",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA134 House 92 Mark Johnson id=2957",
+    "GA135 House 92 Mark Johnson id=2957",
+    "GA136 House 92 Mark Johnson id=2957"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "92",
+     "service_start": "2021-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "bb44824f-1279-47d0-99c2-97a682a33641": {
+   "full_name": "Jodi Salvo",
+   "seat": "lower-51",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_salvo_jodi_1)",
+   "page_name": "Jodi Salvo",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA136 House 51 Jodi Salvo id=3032"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "51",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "105ff597-0fa1-4e2f-a257-5ae45724a143": {
+   "full_name": "Jean Schmidt",
+   "seat": "lower-62",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_schmidt_jean_1)",
+   "page_name": "Jean Schmidt",
+   "page_ranges": {
+    "lower": [
+     [
+      2001,
+      2004
+     ],
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA124 House 71 Jean Schmidt id=562",
+    "GA125 House 66 Jean Schmidt id=562",
+    "GA134 House 65 Jean Schmidt id=2950",
+    "GA135 House 62 Jean Schmidt id=2950",
+    "GA136 House 62 Jean Schmidt id=2950"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "62",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "65",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2001
+  },
+  "cec84191-a2d3-4e40-a084-e4bc5b335a33": {
+   "full_name": "Monica Robb Blasdel",
+   "seat": "lower-79",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_robb_blasdel_monica_1)",
+   "page_name": "Monica Robb Blasdel",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA135 House 79 Monica Robb Blasdel id=2997",
+    "GA136 House 79 Monica Robb Blasdel id=2997"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "79",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "c1a35253-87e3-4756-b01c-6f9558050354": {
+   "full_name": "David Thomas",
+   "seat": "lower-65",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_thomas_david_1)",
+   "page_name": "David Thomas",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA136 House 65 David Thomas id=3035"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "65",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "0bc48d95-452b-4d97-b17e-ca54a8e20f47": {
+   "full_name": "Bernard Willis",
+   "seat": "lower-74",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_willis_bernard_1)",
+   "page_name": "Bernard Willis",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA135 House 74 Bernard Willis id=2996",
+    "GA136 House 74 Bernard Willis id=2996"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "74",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "ad5feb09-ff28-4d68-b209-78bb0d796ddf": {
+   "full_name": "Jim Thomas",
+   "seat": "lower-49",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_thomas_jim_1)",
+   "page_name": "Jim Thomas",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA135 House 49 Jim Thomas id=2989",
+    "GA136 House 49 Jim Thomas id=2989"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "49",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "e2166389-c111-4304-b1d5-5106c097fcc8": {
+   "full_name": "Diane Mullins",
+   "seat": "lower-47",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_mullins_diane_1)",
+   "page_name": "Diane Mullins",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA136 House 47 Diane Mullins id=3030"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "47",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "24cde6cf-8ba0-49e2-96f7-ca808702a72a": {
+   "full_name": "Jack K. Daniels",
+   "seat": "lower-32",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_daniels_jack_1)",
+   "page_name": "Jack K. Daniels",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA135 House 32 Jack K. Daniels id=3013",
+    "GA136 House 32 Jack K. Daniels id=3013"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "32",
+     "service_start": "2024-04-24",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2023"
+   ],
+   "earliest_service": 2023
+  },
+  "60622e97-7855-4099-ac59-d93b75cb7707": {
+   "full_name": "Christine Cockley",
+   "seat": "lower-6",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_cockley_christine_1)",
+   "page_name": "Christine Cockley",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA136 House 6 Christine Cockley id=3018"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "6",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "e3a15886-3141-4bfe-98fe-dc1d7e8d097e": {
+   "full_name": "Darnell T. Brewer",
+   "seat": "lower-22",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_brewer_darnell_1)",
+   "page_name": "Darnell T. Brewer",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA135 House 18 Darnell T. Brewer id=2981",
+    "GA136 House 22 Darnell T. Brewer id=2981"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "22",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "18",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": "2025-01-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "f3bd9945-466a-496b-ab9a-ce3ef3864c45": {
+   "full_name": "Bride Rose Sweeney",
+   "seat": "lower-16",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_sweeney_bride_rose_1)",
+   "page_name": "Bride Rose Sweeney",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA132 House 14 Bride Rose Sweeney id=2879",
+    "GA133 House 14 Bride Rose Sweeney id=2879",
+    "GA134 House 14 Bride Rose Sweeney id=2879",
+    "GA135 House 16 Bride Rose Sweeney id=2879",
+    "GA136 House 16 Bride Rose Sweeney id=2879"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "16",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "14",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2017"
+   ],
+   "earliest_service": 2017
+  },
+  "a5c71a58-4c95-4859-8526-79707d6cb5fb": {
+   "full_name": "Bob Peterson",
+   "seat": "lower-91",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_peterson_bob_1)",
+   "page_name": "Bob Peterson",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2012
+     ],
+     [
+      2023,
+      2026
+     ]
+    ],
+    "upper": [
+     [
+      2011,
+      2022
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA129 House 85 Bob Peterson id=1623",
+    "GA129 Senate 17 Bob Peterson id=2062",
+    "GA130 Senate 17 Bob Peterson id=2062",
+    "GA131 Senate 17 Bob Peterson id=2062",
+    "GA132 Senate 17 Bob Peterson id=2062",
+    "GA133 Senate 17 Bob Peterson id=2062",
+    "GA134 Senate 17 Bob Peterson id=2062",
+    "GA135 House 91 Bob Peterson id=3001",
+    "GA136 House 91 Bob Peterson id=3001"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "91",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "17",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [
+    "lower from 2011"
+   ],
+   "earliest_service": 2011
+  },
+  "ea8bd7a5-1e95-4ffd-aa18-5012a4ee5094": {
+   "full_name": "Michelle Teska",
+   "seat": "lower-55",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_teska_michelle_1)",
+   "page_name": "Michelle Teska",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA136 House 55 Michelle Teska id=3034"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "55",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "b12ef9a8-8f4d-46f9-9fba-ac42c9027dc2": {
+   "full_name": "Sarah Fowler Arthur",
+   "seat": "lower-99",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_arthur_sarah_1)",
+   "page_name": "Sarah Fowler Arthur",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA134 House 99 Sarah Fowler Arthur id=2959",
+    "GA135 House 99 Sarah Fowler Arthur id=2959",
+    "GA136 House 99 Sarah Fowler Arthur id=2959"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "99",
+     "service_start": "2021-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "32945ffa-246b-4074-bc3b-f26a38188fd0": {
+   "full_name": "Haraz N. Ghanbari",
+   "seat": "lower-75",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_ghanbari_haraz_1)",
+   "page_name": "Haraz N. Ghanbari",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA133 House 3 Haraz N. Ghanbari id=2926",
+    "GA134 House 3 Haraz N. Ghanbari id=2926",
+    "GA135 House 75 Haraz N. Ghanbari id=2926",
+    "GA136 House 75 Haraz N. Ghanbari id=2926"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "75",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "3",
+     "service_start": "2019-03-27",
+     "start_precision": "day",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "646f54af-59f5-4406-997b-36222d75c2cd": {
+   "full_name": "Crystal Lett",
+   "seat": "lower-11",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_lett_crystal_1)",
+   "page_name": "Crystal Lett",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA136 House 11 Crystal Lett id=3020"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "11",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "8f4fdb3f-1034-4ef9-997c-1f71e420c9d6": {
+   "full_name": "Mark Sigrist",
+   "seat": "lower-10",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_sigrist_mark_1)",
+   "page_name": "Mark Sigrist",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA136 House 10 Mark Sigrist id=3019"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "10",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "f75088d4-3dde-4162-8f84-ff92c6da9ef1": {
+   "full_name": "Matthew Kishman",
+   "seat": "lower-50",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_kishman_matthew_1)",
+   "page_name": "Matthew Kishman",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA136 House 50 Matthew Kishman id=3031"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "50",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "d8cb58f4-27cf-4609-a57d-62f441dc9d8e": {
+   "full_name": "Ty D. Mathews",
+   "seat": "lower-83",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_mathews_ty_1)",
+   "page_name": "Ty D. Mathews",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA136 House 83 Ty D. Mathews id=3041"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "83",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "8435eda6-cd1c-4e41-9dc9-bffbc76fc70b": {
+   "full_name": "Tristan Rader",
+   "seat": "lower-13",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_rader_tristan_1)",
+   "page_name": "Tristan Rader",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA136 House 13 Tristan Rader id=3021"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "13",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "e6ed11d7-adef-48b3-9d1a-64e7fb4dd83f": {
+   "full_name": "Elgin Rogers, Jr.",
+   "seat": "lower-42",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_rogers_elgin_1)",
+   "page_name": "Elgin Rogers, Jr.",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA134 House 44 Elgin Rogers, Jr. id=2973",
+    "GA135 House 44 Elgin Rogers, Jr. id=2973",
+    "GA136 House 42 Elgin Rogers, Jr. id=2973"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "42",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "44",
+     "service_start": "2022-11-16",
+     "start_precision": "day",
+     "service_end": "2025-01-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2021"
+   ],
+   "earliest_service": 2021
+  },
+  "f4afc4b5-70de-49e6-9e48-768a9e3dc1ff": {
+   "full_name": "Phil Plummer",
+   "seat": "lower-39",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_plummer_phil_1)",
+   "page_name": "Phil Plummer",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA133 House 40 Phil Plummer id=2894",
+    "GA134 House 40 Phil Plummer id=2894",
+    "GA135 House 39 Phil Plummer id=2894",
+    "GA136 House 39 Phil Plummer id=2894"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "39",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "40",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "282898d9-afd2-4857-9dfe-618aad40e51f": {
+   "full_name": "Beth Lear",
+   "seat": "lower-61",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_lear_beth_1)",
+   "page_name": "Beth Lear",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA135 House 61 Beth Lear id=2992",
+    "GA136 House 61 Beth Lear id=2992"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "61",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "cd7b7bec-2510-4837-b0c2-7c034d4261c7": {
+   "full_name": "Rachel B. Baker",
+   "seat": "lower-27",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_baker_rachel_1)",
+   "page_name": "Rachel B. Baker",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA135 House 27 Rachel B. Baker id=2985",
+    "GA136 House 27 Rachel B. Baker id=2985"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "27",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "5261b1f9-be1a-4c11-90d0-72d2d92ba4ed": {
+   "full_name": "Matt Huffman",
+   "seat": "lower-78",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_huffman_matt_1)",
+   "page_name": "Matt Huffman",
+   "page_ranges": {
+    "lower": [
+     [
+      2007,
+      2014
+     ],
+     [
+      2025,
+      2026
+     ]
+    ],
+    "upper": [
+     [
+      2017,
+      2024
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA127 House 04 Matt Huffman id=701",
+    "GA128 House 04 Matt Huffman id=701",
+    "GA129 House 04 Matt Huffman id=701",
+    "GA130 House 04 Matt Huffman id=701",
+    "GA132 Senate 12 Matt Huffman id=2864",
+    "GA133 Senate 12 Matt Huffman id=2864",
+    "GA134 Senate 12 Matt Huffman id=2864",
+    "GA135 Senate 12 Matt Huffman id=2864",
+    "GA136 House 78 Matt Huffman id=3039"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "78",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "12",
+     "service_start": "2017-01-01",
+     "start_precision": "day",
+     "service_end": "2025-01-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "4",
+     "service_start": "2011-01-01",
+     "start_precision": "day",
+     "service_end": "2014-12-31",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2007"
+   ],
+   "earliest_service": 2007
+  },
+  "5bd68556-99b6-475b-8349-bf6c5d7f0a3d": {
+   "full_name": "Bill Roemer",
+   "seat": "lower-31",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_roemer_bill_1)",
+   "page_name": "Bill Roemer",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA133 House 38 Bill Roemer id=2893",
+    "GA134 House 38 Bill Roemer id=2893",
+    "GA135 House 31 Bill Roemer id=2893",
+    "GA136 House 31 Bill Roemer id=2893"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "31",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "38",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "d285a16d-746a-4192-8846-0a1a4a3d23d5": {
+   "full_name": "Scott Oelslager",
+   "seat": "lower-48",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_oelslager_scott_1)",
+   "page_name": "Scott Oelslager",
+   "page_ranges": {
+    "upper": [
+     [
+      1997,
+      2002
+     ],
+     [
+      2011,
+      2018
+     ]
+    ],
+    "lower": [
+     [
+      2003,
+      2010
+     ],
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA122 Senate 29 Scott Oelslager id=9",
+    "GA123 Senate 29 Scott Oelslager id=9",
+    "GA124 Senate 29 Scott Oelslager id=9",
+    "GA125 House 51 Scott Oelslager id=9",
+    "GA126 House 51 Scott Oelslager id=9",
+    "GA127 House 51 Scott Oelslager id=9",
+    "GA128 House 51 Scott Oelslager id=9",
+    "GA129 Senate 29 Scott Oelslager id=1641",
+    "GA130 Senate 29 Scott Oelslager id=1641",
+    "GA131 Senate 29 Scott Oelslager id=1641",
+    "GA132 Senate 29 Scott Oelslager id=1641",
+    "GA133 House 48 Scott Oelslager id=2897",
+    "GA134 House 48 Scott Oelslager id=2897",
+    "GA135 House 48 Scott Oelslager id=2897",
+    "GA136 House 48 Scott Oelslager id=2897"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "48",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "29",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2018-12-31",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [
+    "lower from 2003"
+   ],
+   "earliest_service": 1997
+  },
+  "1156f0aa-7f15-459d-8d28-76e6269896bf": {
+   "full_name": "Andrea White",
+   "seat": "lower-36",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_white_andrea_1)",
+   "page_name": "Andrea White",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA134 House 41 Andrea White id=2943",
+    "GA135 House 36 Andrea White id=2943",
+    "GA136 House 36 Andrea White id=2943"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "36",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "41",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "fe0681af-fa31-4c17-a8de-55f227df1e8f": {
+   "full_name": "Thomas Hall",
+   "seat": "lower-46",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_hall_thomas_1)",
+   "page_name": "Thomas Hall",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA134 House 53 Thomas Hall id=2947",
+    "GA135 House 46 Thomas Hall id=2947",
+    "GA136 House 46 Thomas Hall id=2947"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "46",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "53",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2022-12-31",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "4b597749-c4b8-4cea-a55b-6553bcd2da06": {
+   "full_name": "Tracy M. Richardson",
+   "seat": "lower-86",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_richardson_tracy_1)",
+   "page_name": "Tracy M. Richardson",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA133 House 86 Tracy M. Richardson id=2909",
+    "GA134 House 86 Tracy M. Richardson id=2909",
+    "GA135 House 86 Tracy M. Richardson id=2909",
+    "GA136 House 86 Tracy M. Richardson id=2909"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "86",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "14a66742-984a-4e8d-8b00-ed6a60987743": {
+   "full_name": "Ty Moore",
+   "seat": "lower-95",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_moore_ty_1)",
+   "page_name": "Ty Moore",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA136 House 95 Ty Moore id=3051"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "95",
+     "service_start": "2025-06-18",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "032c981a-13dd-4d31-8e2e-4b9dcfa0e38a": {
+   "full_name": "Terrence Upchurch",
+   "seat": "lower-20",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_upchurch_terrence_1)",
+   "page_name": "Terrence Upchurch",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA133 House 10 Terrence Upchurch id=2882",
+    "GA134 House 10 Terrence Upchurch id=2882",
+    "GA135 House 20 Terrence Upchurch id=2882",
+    "GA136 House 20 Terrence Upchurch id=2882"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "20",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "10",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "23306c61-416e-449f-960e-0fa8a207e3c2": {
+   "full_name": "James M. Hoops",
+   "seat": "lower-81",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_hoops_james_1)",
+   "page_name": "James M. Hoops",
+   "page_ranges": {
+    "lower": [
+     [
+      1999,
+      2006
+     ],
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA123 House 83 Jim Hoops id=3142",
+    "GA124 House 83 Jim Hoops id=3142",
+    "GA125 House 75 Jim Hoops id=3142",
+    "GA126 House 75 Jim Hoops id=3142",
+    "GA132 House 81 James M. Hoops id=2875",
+    "GA133 House 81 James M. Hoops id=2875",
+    "GA134 House 81 James M. Hoops id=2875",
+    "GA135 House 81 James M. Hoops id=2875",
+    "GA136 House 81 James M. Hoops id=2875"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "81",
+     "service_start": "2018-01-17",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 1999"
+   ],
+   "earliest_service": 1999
+  },
+  "99038428-f04f-4fba-afd9-d27babb708c7": {
+   "full_name": "Josh Williams",
+   "seat": "lower-44",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_williams_josh_1)",
+   "page_name": "Josh Williams",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA135 House 41 Josh Williams id=2987",
+    "GA136 House 44 Josh Williams id=2987"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "44",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "41",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": "2025-01-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "988070bf-ad60-45ab-abb3-940a32ee927b": {
+   "full_name": "Tex Fischer",
+   "seat": "lower-59",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_fischer_tex_1)",
+   "page_name": "Tex Fischer",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA135 House 58 Tex Fischer id=3016",
+    "GA136 House 59 Tex Fischer id=3016"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "59",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "58",
+     "service_start": "2024-06-27",
+     "start_precision": "day",
+     "service_end": "2025-01-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2023"
+   ],
+   "earliest_service": 2023
+  },
+  "3b1ba6ad-6ecd-4922-bf48-a2342ddf5601": {
+   "full_name": "Jamie Callender",
+   "seat": "lower-57",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_callender_jamie_1)",
+   "page_name": "Jamie Callender",
+   "page_ranges": {
+    "lower": [
+     [
+      1997,
+      2004
+     ],
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA122 House 70 Jamie Callender id=91",
+    "GA123 House 70 Jamie Callender id=91",
+    "GA124 House 70 Jamie Callender id=91",
+    "GA125 House 62 Jamie Callender id=91",
+    "GA133 House 61 Jamie Callender id=2903",
+    "GA134 House 61 Jamie Callender id=2903",
+    "GA135 House 57 Jamie Callender id=2903",
+    "GA136 House 57 Jamie Callender id=2903"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "57",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "61",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 1997"
+   ],
+   "earliest_service": 1997
+  },
+  "1c8e4951-791e-4b76-b16f-d4e0a1c6de22": {
+   "full_name": "Adam Holmes",
+   "seat": "lower-97",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_holmes_adam_1)",
+   "page_name": "Adam Holmes",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA133 House 97 Adam Holmes id=2924",
+    "GA134 House 97 Adam Holmes id=2924",
+    "GA135 House 97 Adam Holmes id=2924",
+    "GA136 House 97 Adam Holmes id=2924"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "97",
+     "service_start": "2019-02-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "02656871-02da-4743-8dc0-57198298a805": {
+   "full_name": "D. J. Swearingen",
+   "seat": null,
+   "page": null,
+   "page_name": null,
+   "page_ranges": null,
+   "page_raw": null,
+   "person": "OFF-ROSTER",
+   "spans": [],
+   "incomplete": [],
+   "earliest_service": null
+  },
+  "fc3e367c-5558-466d-86f7-684866c2e903": {
+   "full_name": "C. Allison Russo",
+   "seat": "lower-7",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_russo_allison_1)",
+   "page_name": "C. Allison Russo",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA133 House 24 C. Allison Russo id=2888",
+    "GA134 House 24 C. Allison Russo id=2888",
+    "GA135 House 7 C. Allison Russo id=2888",
+    "GA136 House 7 C. Allison Russo id=2888"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "7",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "24",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "406d6382-88ff-48af-8ef0-fc43ab965941": {
+   "full_name": "Heidi Workman",
+   "seat": "lower-72",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_workman_heidi_1)",
+   "page_name": "Heidi Workman",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA136 House 72 Heidi Workman id=3037"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "72",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "7b3798cd-8ba9-4f10-9bbd-4b4f0d37d21d": {
+   "full_name": "Michael D. Dovilla",
+   "seat": "lower-17",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_dovilla_mike_1)",
+   "page_name": "Michael D. Dovilla",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2016
+     ],
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA129 House 18 Mike Dovilla id=1606",
+    "GA130 House 07 Mike Dovilla id=1606",
+    "GA131 House 7 Michael D. Dovilla id=1606",
+    "GA136 House 17 Michael D. Dovilla id=3023"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "17",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "7",
+     "service_start": "2013-01-01",
+     "start_precision": "day",
+     "service_end": "2016-12-31",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "18",
+     "service_start": "2011-01-01",
+     "start_precision": "day",
+     "service_end": "2012-12-31",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  },
+  "cea18cfb-b214-4147-9b21-1852ec6ffcb5": {
+   "full_name": "Ron Ferguson",
+   "seat": "lower-96",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_ferguson_ron_1)",
+   "page_name": "Ron Ferguson",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA134 House 96 Ron Ferguson id=2958",
+    "GA135 House 96 Ron Ferguson id=2958",
+    "GA136 House 96 Ron Ferguson id=2958"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "96",
+     "service_start": "2021-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "9d4f858b-8703-4806-b064-d0c4a7e54110": {
+   "full_name": "Munira Abdullahi",
+   "seat": "lower-9",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_abdullahi_munira_1)",
+   "page_name": "Munira Abdullahi",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA135 House 9 Munira Abdullahi id=2976",
+    "GA136 House 9 Munira Abdullahi id=2976"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "9",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "ff52e094-2546-43b1-b6eb-fde2973d00e6": {
+   "full_name": "Brian Lorenz",
+   "seat": "lower-60",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_lorenz_brian_1)",
+   "page_name": "Brian Lorenz",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA135 House 60 Brian Lorenz id=3009",
+    "GA136 House 60 Brian Lorenz id=3009"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "60",
+     "service_start": "2023-05-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "f85225e0-9e36-4f9f-91dc-50f9cc3d8201": {
+   "full_name": "Tom Young",
+   "seat": "lower-37",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_young_tom_1)",
+   "page_name": "Tom Young",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA134 House 42 Tom Young id=2944",
+    "GA135 House 37 Tom Young id=2944",
+    "GA136 House 37 Tom Young id=2944"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "37",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "42",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "8ed17ce6-9f9d-4819-b609-a063ed7b700b": {
+   "full_name": "Jason Stephens",
+   "seat": "lower-93",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_stephens_jason_1)",
+   "page_name": "Jason Stephens",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA133 House 93 Jason Stephens id=2935",
+    "GA134 House 93 Jason Stephens id=2935",
+    "GA135 House 93 Jason Stephens id=2935",
+    "GA136 House 93 Jason Stephens id=2935"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "93",
+     "service_start": "2019-10-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "6dbba394-a182-493f-bda9-bdaf9cbb439d": {
+   "full_name": "Gayle Manning",
+   "seat": "lower-52",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_manning_gayle_1)",
+   "page_name": "Gayle Manning",
+   "page_ranges": {
+    "upper": [
+     [
+      2011,
+      2018
+     ]
+    ],
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA129 Senate 13 Gayle Manning id=1635",
+    "GA130 Senate 13 Gayle Manning id=1635",
+    "GA131 Senate 13 Gayle Manning id=1635",
+    "GA132 Senate 13 Gayle Manning id=1635",
+    "GA133 House 55 Gayle Manning id=2900",
+    "GA134 House 55 Gayle Manning id=2900",
+    "GA135 House 52 Gayle Manning id=2900",
+    "GA136 House 52 Gayle Manning id=2900"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "52",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "13",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2018-12-31",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    },
+    {
+     "chamber": "lower",
+     "district": "55",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  },
+  "e7cc8a61-0a5c-405b-9ac9-24d81d9c416e": {
+   "full_name": "Johnathan Newman",
+   "seat": "lower-80",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_newman_johnathan_1)",
+   "page_name": "Johnathan Newman",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA136 House 80 Johnathan Newman id=3040"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "80",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "3bcde814-f8ca-4ade-89d4-f661aa48b3b6": {
+   "full_name": "Dontavius L. Jarrells",
+   "seat": "lower-1",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_jarrells_dontavius_1)",
+   "page_name": "Dontavius L. Jarrells",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA134 House 25 Dontavius L. Jarrells id=2940",
+    "GA135 House 1 Dontavius L. Jarrells id=2940",
+    "GA136 House 1 Dontavius L. Jarrells id=2940"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "1",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "25",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "b424ad5b-4b36-4f9a-b884-a00c355dd88c": {
+   "full_name": "Anita Somani",
+   "seat": "lower-8",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_somani_anita_1)",
+   "page_name": "Anita Somani",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA135 House 11 Anita Somani id=2978",
+    "GA136 House 8 Anita Somani id=2978"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "8",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "11",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": "2025-01-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "63858f7f-b890-4e2c-bdc3-2ad4870ee6b5": {
+   "full_name": "Desiree Tims",
+   "seat": "lower-38",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_tims_desiree_1)",
+   "page_name": "Desiree Tims",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA136 House 38 Desiree Tims id=3028"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "38",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "1d27e808-28db-4429-87f1-6588886de59f": {
+   "full_name": "Mark Hiner",
+   "seat": "lower-98",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_hiner_mark_1)",
+   "page_name": "Mark Hiner",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA136 House 98 Mark Hiner id=3043"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "98",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "1fe75280-5b41-44a9-b531-22a0807204eb": {
+   "full_name": "Sean P. Brennan",
+   "seat": "lower-14",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_brennan_sean_1)",
+   "page_name": "Sean P. Brennan",
+   "page_ranges": {
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA135 House 14 Sean P. Brennan id=2979",
+    "GA136 House 14 Sean P. Brennan id=2979"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "14",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "4ff0f9fe-1320-449b-be74-b5a6575d7124": {
+   "full_name": "Meredith R. Lawson-Rowe",
+   "seat": "lower-5",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_lawson_rowe_meredith_1)",
+   "page_name": "Meredith R. Lawson-Rowe",
+   "page_ranges": {
+    "lower": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA136 House 5 Meredith R. Lawson-Rowe id=3017"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "5",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "f64a32db-34ba-44e2-93ce-4d3ee1f7112f": {
+   "full_name": "Gary Click",
+   "seat": "lower-88",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_click_gary_1)",
+   "page_name": "Gary Click",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA134 House 88 Gary Click id=2956",
+    "GA135 House 88 Gary Click id=2956",
+    "GA136 House 88 Gary Click id=2956"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "88",
+     "service_start": "2021-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "504c6d15-f84b-4ac6-ba61-64311b63bdfa": {
+   "full_name": "Riordan T. McClain",
+   "seat": "lower-87",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_mcclain_riordan_1)",
+   "page_name": "Riordan T. McClain",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA132 House 87 Riordan T. McClain id=2876",
+    "GA133 House 87 Riordan T. McClain id=2876",
+    "GA134 House 87 Riordan T. McClain id=2876",
+    "GA135 House 87 Riordan T. McClain id=2876",
+    "GA136 House 87 Riordan T. McClain id=2876"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "87",
+     "service_start": "2018-01-17",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2017"
+   ],
+   "earliest_service": 2017
+  },
+  "7eb434dc-21a2-4fd9-a12e-f9002238fa0a": {
+   "full_name": "Cecil Thomas",
+   "seat": "lower-25",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_thomas_cecil_1)",
+   "page_name": "Cecil Thomas",
+   "page_ranges": {
+    "upper": [
+     [
+      2015,
+      2022
+     ]
+    ],
+    "lower": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA131 Senate 9 Cecil Thomas id=2801",
+    "GA132 Senate 9 Cecil Thomas id=2801",
+    "GA133 Senate 9 Cecil Thomas id=2801",
+    "GA134 Senate 9 Cecil Thomas id=2801",
+    "GA135 House 25 Cecil Thomas id=2984",
+    "GA136 House 25 Cecil Thomas id=2984"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "25",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "upper",
+     "district": "9",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "7d9906f9-46c2-411f-b505-5132b5f1685b": {
+   "full_name": "Jeff LaRe",
+   "seat": "lower-73",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (rep_lare_jeff_1)",
+   "page_name": "Jeff LaRe",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA133 House 77 Jeff LaRe id=2928",
+    "GA134 House 77 Jeff LaRe id=2928",
+    "GA135 House 73 Jeff LaRe id=2928",
+    "GA136 House 73 Jeff LaRe id=2928"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "73",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "77",
+     "service_start": "2019-05-22",
+     "start_precision": "day",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "9594003d-6ce8-4fe3-bd99-4e36a02f2afc": {
+   "full_name": "Steve Wilson",
+   "seat": "upper-7",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (sen_wilson_steve_1)",
+   "page_name": "Steve Wilson",
+   "page_ranges": {
+    "upper": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA132 Senate 7 Steve Wilson id=2870",
+    "GA133 Senate 7 Steve Wilson id=2870",
+    "GA134 Senate 7 Steve Wilson id=2870",
+    "GA135 Senate 7 Steve Wilson id=2870",
+    "GA136 Senate 7 Steve Wilson id=2870"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "7",
+     "service_start": "2017-01-25",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "0c411727-37d3-4183-bb69-b1296718e743": {
+   "full_name": "Rob McColley",
+   "seat": "upper-1",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (sen_mccolley_robert_1)",
+   "page_name": "Rob McColley",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2018
+     ]
+    ],
+    "upper": [
+     [
+      2017,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA131 House 81 Robert McColley id=2825",
+    "GA132 House 81 Robert McColley id=2825 (left)",
+    "GA132 Senate 1 Rob McColley id=2874",
+    "GA133 Senate 1 Rob McColley id=2874",
+    "GA134 Senate 1 Rob McColley id=2874",
+    "GA135 Senate 1 Rob McColley id=2874",
+    "GA136 Senate 1 Rob McColley id=2874"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "1",
+     "service_start": "2017-12-05",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2015"
+   ],
+   "earliest_service": 2015
+  },
+  "c55e0d6a-ead9-4e04-9b2c-7bbf611bc56d": {
+   "full_name": "Terry Johnson",
+   "seat": "upper-14",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (sen_johnson_terry_1)",
+   "page_name": "Terry Johnson",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2018
+     ]
+    ],
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA129 House 89 Terry Johnson id=1626",
+    "GA130 House 90 Terry Johnson id=1626",
+    "GA131 House 90 Terry Johnson id=1626",
+    "GA132 House 90 Terry Johnson id=1626",
+    "GA133 Senate 14 Terry Johnson id=2932",
+    "GA134 Senate 14 Terry Johnson id=2932",
+    "GA135 Senate 14 Terry Johnson id=2932",
+    "GA136 Senate 14 Terry Johnson id=2932"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "14",
+     "service_start": "2019-09-18",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "90",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2018-12-31",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  },
+  "1fa6c657-b1c7-44e6-9bf4-b655bdaabf89": {
+   "full_name": "Kyle Koehler",
+   "seat": "upper-10",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (sen_koehler_kyle_1)",
+   "page_name": "Kyle Koehler",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2022
+     ]
+    ],
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA131 House 79 J. Kyle Koehler id=2823",
+    "GA132 House 79 J. Kyle Koehler id=2823",
+    "GA133 House 79 J. Kyle Koehler id=2823",
+    "GA134 House 79 J. Kyle Koehler id=2823",
+    "GA136 Senate 10 Kyle Koehler id=3045"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "10",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2015"
+   ],
+   "earliest_service": 2015
+  },
+  "f1adb301-026e-455c-8c0e-a378b48734cf": {
+   "full_name": "Michele Reynolds",
+   "seat": "upper-3",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (sen_reynolds_michele_1)",
+   "page_name": "Michele Reynolds",
+   "page_ranges": {
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA135 Senate 3 Michele Reynolds id=3002",
+    "GA136 Senate 3 Michele Reynolds id=3002"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "3",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "c57d9ba7-f911-4419-ad4d-1a6b6c3f5352": {
+   "full_name": "Shane Wilkin",
+   "seat": "upper-17",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (sen_wilkin_shane_1)",
+   "page_name": "Shane Wilkin",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2022
+     ]
+    ],
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA132 House 91 Shane Wilkin id=2877",
+    "GA133 House 91 Shane Wilkin id=2877",
+    "GA134 House 91 Shane Wilkin id=2877",
+    "GA135 Senate 17 Shane Wilkin id=3004",
+    "GA136 Senate 17 Shane Wilkin id=3004"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "17",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "91",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "b6354968-a682-4206-a07f-2a688857c155": {
+   "full_name": "Al Landis",
+   "seat": "upper-31",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (sen_landis_al_1)",
+   "page_name": "Al Landis",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2018
+     ]
+    ],
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA129 House 96 Al Landis id=1630",
+    "GA130 House 98 Al Landis id=1630",
+    "GA131 House 98 Al Landis id=1630",
+    "GA132 House 98 Al Landis id=1630",
+    "GA135 Senate 31 Al Landis id=3007",
+    "GA136 Senate 31 Al Landis id=3007"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "31",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2011"
+   ],
+   "earliest_service": 2011
+  },
+  "322bb72d-873c-41ff-b8bf-f0ec126490f7": {
+   "full_name": "Willis E. Blackshear, Jr.",
+   "seat": "upper-6",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (sen_blackshear_willis_1)",
+   "page_name": "Willis E. Blackshear, Jr.",
+   "page_ranges": {
+    "lower": [
+     [
+      2021,
+      2024
+     ]
+    ],
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA134 House 39 Willis E. Blackshear, Jr. id=2942",
+    "GA135 House 38 Willis E. Blackshear, Jr. id=2942",
+    "GA136 Senate 6 Willis E. Blackshear, Jr. id=3044"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "6",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "38",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": "2025-01-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "39",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "b7281ad1-da29-4838-92d8-25f09a135c7c": {
+   "full_name": "Jerry C. Cirino",
+   "seat": "upper-18",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (sen_cirino_jerry_1)",
+   "page_name": "Jerry C. Cirino",
+   "page_ranges": {
+    "upper": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA134 Senate 18 Jerry C. Cirino id=2962",
+    "GA135 Senate 18 Jerry C. Cirino id=2962",
+    "GA136 Senate 18 Jerry C. Cirino id=2962"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "18",
+     "service_start": "2021-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "e2237324-de7c-40e0-ab79-8f86fcdaa4cb": {
+   "full_name": "Kristina D. Roegner",
+   "seat": "upper-27",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (sen_roegner_kristina_1)",
+   "page_name": "Kristina D. Roegner",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2018
+     ]
+    ],
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA129 House 42 Kristina Roegner id=1612",
+    "GA130 House 37 Kristina Roegner id=1612",
+    "GA131 House 37 Kristina Roegner id=1612",
+    "GA132 House 37 Kristina Roegner id=1612",
+    "GA133 Senate 27 Kristina D. Roegner id=2920",
+    "GA134 Senate 27 Kristina D. Roegner id=2920",
+    "GA135 Senate 27 Kristina D. Roegner id=2920",
+    "GA136 Senate 27 Kristina D. Roegner id=2920"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "27",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "37",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2018-12-31",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  },
+  "9d3f190d-3f98-4163-9900-0889b88438ea": {
+   "full_name": "George F. Lang",
+   "seat": "upper-4",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (sen_lang_george_1)",
+   "page_name": "George F. Lang",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2020
+     ]
+    ],
+    "upper": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA132 House 52 George F. Lang id=2873",
+    "GA133 House 52 George F. Lang id=2873",
+    "GA134 Senate 4 George F. Lang id=2960",
+    "GA135 Senate 4 George F. Lang id=2960",
+    "GA136 Senate 4 George F. Lang id=2960"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "4",
+     "service_start": "2021-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "52",
+     "service_start": "2017-09-13",
+     "start_precision": "day",
+     "service_end": "2020-12-31",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "b39f0fd8-64b8-425b-a7f6-3748b8a518d0": {
+   "full_name": "Al Cutrona",
+   "seat": "upper-33",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (sen_cutrona_al_1)",
+   "page_name": "Al Cutrona",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2024
+     ]
+    ],
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA133 House 59 Al Cutrona id=2937",
+    "GA134 House 59 Al Cutrona id=2937",
+    "GA135 House 58 Al Cutrona id=2937 (left)",
+    "GA135 Senate 33 Al Cutrona id=3015",
+    "GA136 Senate 33 Al Cutrona id=3015"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "33",
+     "service_start": "2024-06-26",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "58",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": "2024-06-13",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "59",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [
+    "upper from 2023"
+   ],
+   "earliest_service": 2019
+  },
+  "1cc02d38-1d90-4870-a50b-85ea4ea41a27": {
+   "full_name": "Bill Reineke",
+   "seat": "upper-26",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (sen_reineke_bill_1)",
+   "page_name": "Bill Reineke",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2020
+     ]
+    ],
+    "upper": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA131 House 88 Bill Reineke id=2827",
+    "GA132 House 88 Bill Reineke id=2827",
+    "GA133 House 88 Bill Reineke id=2827",
+    "GA134 Senate 26 Bill Reineke id=2964",
+    "GA135 Senate 26 Bill Reineke id=2964",
+    "GA136 Senate 26 Bill Reineke id=2964"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "26",
+     "service_start": "2021-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "88",
+     "service_start": "2015-01-01",
+     "start_precision": "day",
+     "service_end": "2020-12-31",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "cae3594b-8480-4c78-bfc1-8a4fc9212282": {
+   "full_name": "Sandra O'Brien",
+   "seat": "upper-32",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (sen_obrien_sandra_1)",
+   "page_name": "Sandra O'Brien",
+   "page_ranges": {
+    "upper": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA134 Senate 32 Sandra O'Brien id=2965",
+    "GA135 Senate 32 Sandra O'Brien id=2965",
+    "GA136 Senate 32 Sandra O'Brien id=2965"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "32",
+     "service_start": "2021-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2021
+  },
+  "76a979da-1c4c-4c99-9fbd-bebefeb4cc06": {
+   "full_name": "Nickie J. Antonio",
+   "seat": "upper-23",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (sen_antonio_nickie_1)",
+   "page_name": "Nickie J. Antonio",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2018
+     ]
+    ],
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA129 House 13 Nickie Antonio id=1604",
+    "GA130 House 13 Nickie Antonio id=1604",
+    "GA131 House 13 Nickie J. Antonio id=1604",
+    "GA132 House 13 Nickie J. Antonio id=1604",
+    "GA133 Senate 23 Nickie J. Antonio id=2919",
+    "GA134 Senate 23 Nickie J. Antonio id=2919",
+    "GA135 Senate 23 Nickie J. Antonio id=2919",
+    "GA136 Senate 23 Nickie J. Antonio id=2919"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "23",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "13",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2018-12-31",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  },
+  "118cb065-7a2e-4b3d-a2a4-47a7b71687a0": {
+   "full_name": "Theresa Gavarone",
+   "seat": "upper-2",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (sen_gavarone_theresa_1)",
+   "page_name": "Theresa Gavarone",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2020
+     ]
+    ],
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA131 House 3 Theresa Gavarone id=2838",
+    "GA132 House 3 Theresa Gavarone id=2838",
+    "GA132 House 3 Theresa Gavarone id=2838",
+    "GA133 House 3 Theresa Gavarone id=2838 (left)",
+    "GA133 Senate 2 Theresa Gavarone id=2925",
+    "GA134 Senate 2 Theresa Gavarone id=2925",
+    "GA135 Senate 2 Theresa Gavarone id=2925",
+    "GA136 Senate 2 Theresa Gavarone id=2925"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "2",
+     "service_start": "2019-02-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "3",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2019-02-06",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "2e4c7eaa-47e5-4c6f-aed0-be4107ddcfb8": {
+   "full_name": "Casey Weinstein",
+   "seat": "upper-28",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (sen_weinstein_casey_1)",
+   "page_name": "Casey Weinstein",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2024
+     ]
+    ],
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA133 House 37 Casey Weinstein id=2892",
+    "GA134 House 37 Casey Weinstein id=2892",
+    "GA135 House 34 Casey Weinstein id=2892",
+    "GA136 Senate 28 Casey Weinstein id=3049"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "28",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "34",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": "2025-01-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "37",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "12b61432-0f20-4de7-afcc-8f24fa95f3c3": {
+   "full_name": "Susan Manchester",
+   "seat": "upper-12",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (sen_manchester_susan_1)",
+   "page_name": "Susan Manchester",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2024
+     ]
+    ],
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA133 House 84 Susan Manchester id=2908",
+    "GA134 House 84 Susan Manchester id=2908",
+    "GA135 House 78 Susan Manchester id=2908",
+    "GA136 Senate 12 Susan Manchester id=3046"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "12",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "78",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": "2025-01-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "84",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "06746cb2-001a-4dc4-8c39-c1595d58b0de": {
+   "full_name": "Jane M. Timken",
+   "seat": "upper-29",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (sen_timken_jane_1)",
+   "page_name": "Jane M. Timken",
+   "page_ranges": {
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA136 Senate 29 Jane M. Timken id=3050"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "29",
+     "service_start": "2025-01-29",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2025
+  },
+  "e5023158-e69b-4dec-944d-11701ac8d910": {
+   "full_name": "Tim Schaffer",
+   "seat": "upper-20",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (sen_schaffer_tim_1)",
+   "page_name": "Tim Schaffer",
+   "page_ranges": {
+    "lower": [
+     [
+      2001,
+      2006
+     ],
+     [
+      2015,
+      2020
+     ]
+    ],
+    "upper": [
+     [
+      2007,
+      2014
+     ],
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA124 House 6 Tim Schaffer id=531",
+    "GA125 House 5 Tim Schaffer id=531",
+    "GA126 House 5 Tim Schaffer id=531",
+    "GA127 Senate 31 Tim Schaffer id=531",
+    "GA128 Senate 31 Tim Schaffer id=531",
+    "GA129 Senate 31 Tim Schaffer id=531",
+    "GA130 Senate 31 Tim Schaffer id=531",
+    "GA131 House 77 Tim Schaffer id=2832",
+    "GA132 House 77 Tim Schaffer id=2832",
+    "GA133 House 77 Tim Schaffer id=2832 (left)",
+    "GA133 Senate 20 Tim Schaffer id=2927",
+    "GA134 Senate 20 Tim Schaffer id=2927",
+    "GA135 Senate 20 Tim Schaffer id=2927",
+    "GA136 Senate 20 Tim Schaffer id=2927"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "20",
+     "service_start": "2019-05-08",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "77",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2019-05-08",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [
+    "upper from 2007"
+   ],
+   "earliest_service": 2001
+  },
+  "f9fce068-9763-4bf8-9355-d4aeb9077439": {
+   "full_name": "Mark Romanchuk",
+   "seat": "upper-22",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (sen_romanchuk_mark_1)",
+   "page_name": "Mark Romanchuk",
+   "page_ranges": {
+    "lower": [
+     [
+      2013,
+      2020
+     ]
+    ],
+    "upper": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA130 House 02 Mark Romanchuk id=2500",
+    "GA131 House 2 Mark J. Romanchuk id=2500",
+    "GA132 House 2 Mark J. Romanchuk id=2500",
+    "GA133 House 2 Mark J. Romanchuk id=2500",
+    "GA134 Senate 22 Mark Romanchuk id=2963",
+    "GA135 Senate 22 Mark Romanchuk id=2963",
+    "GA136 Senate 22 Mark Romanchuk id=2963"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "22",
+     "service_start": "2021-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2013"
+   ],
+   "earliest_service": 2013
+  },
+  "a73f25c8-f81e-4790-8359-1e4f87bb1b47": {
+   "full_name": "Thomas F. Patton",
+   "seat": "upper-24",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (sen_patton_thomas_1)",
+   "page_name": "Thomas F. Patton",
+   "page_ranges": {
+    "lower": [
+     [
+      2003,
+      2008
+     ],
+     [
+      2017,
+      2024
+     ]
+    ],
+    "upper": [
+     [
+      2007,
+      2016
+     ],
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA125 House 18 Tom Patton id=620",
+    "GA126 House 18 Tom Patton id=620",
+    "GA127 House 18 Thomas Patton id=620",
+    "GA127 Senate  Tom Patton id=1131",
+    "GA128 Senate 24 Tom Patton id=1131",
+    "GA129 Senate 24 Tom Patton id=1131",
+    "GA130 Senate 24 Tom Patton id=1131",
+    "GA131 Senate 24 Tom Patton id=1131",
+    "GA132 House 7 Thomas F. Patton id=2843",
+    "GA133 House 7 Thomas F. Patton id=2843",
+    "GA134 House 7 Thomas F. Patton id=2843",
+    "GA135 House 17 Thomas F. Patton id=2843",
+    "GA136 Senate 24 Thomas F. Patton id=3048"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "24",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "17",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": "2025-01-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "7",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [
+    "upper from 2007"
+   ],
+   "earliest_service": 2003
+  },
+  "9706e0bb-66ae-48aa-bd7c-7d73da0118eb": {
+   "full_name": "Beth Liston",
+   "seat": "upper-16",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (sen_liston_beth_1)",
+   "page_name": "Beth Liston",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2024
+     ]
+    ],
+    "upper": [
+     [
+      2025,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA133 House 21 Beth Liston id=2887",
+    "GA134 House 21 Beth Liston id=2887",
+    "GA135 House 8 Beth Liston id=2887",
+    "GA136 Senate 16 Beth Liston id=3047"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "16",
+     "service_start": "2025-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "8",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": "2025-01-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "21",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2019
+  },
+  "05d33654-b85a-4e2f-921c-b823ee7a1c8d": {
+   "full_name": "Hearcel F. Craig",
+   "seat": "upper-15",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (sen_craig_hearcel_1)",
+   "page_name": "Hearcel F. Craig",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2018
+     ]
+    ],
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA131 House 26 Hearcel F. Craig id=2809",
+    "GA132 House 26 Hearcel F. Craig id=2809",
+    "GA133 Senate 15 Hearcel F. Craig id=2917",
+    "GA134 Senate 15 Hearcel F. Craig id=2917",
+    "GA135 Senate 15 Hearcel F. Craig id=2917",
+    "GA136 Senate 15 Hearcel F. Craig id=2917"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "15",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "26",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2018-12-31",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "ed114b22-4c6b-4fe3-8672-5bc3bc32a129": {
+   "full_name": "Kent Smith",
+   "seat": "upper-21",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (sen_smith_kent_1)",
+   "page_name": "Kent Smith",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2022
+     ]
+    ],
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA131 House 8 Kent Smith id=2804",
+    "GA132 House 8 Kent Smith id=2804",
+    "GA133 House 8 Kent Smith id=2804",
+    "GA134 House 8 Kent Smith id=2804",
+    "GA135 Senate 21 Kent Smith id=3005",
+    "GA136 Senate 21 Kent Smith id=3005"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "21",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "8",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  },
+  "ade41ff2-eb0c-4778-a3e7-67eb4710aee0": {
+   "full_name": "William P. DeMora",
+   "seat": "upper-25",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (sen_demora_william_1)",
+   "page_name": "William P. DeMora",
+   "page_ranges": {
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA135 Senate 25 William P. DeMora id=3006",
+    "GA136 Senate 25 William P. DeMora id=3006"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "25",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "9ddfcf41-53c8-4f06-8384-bfaa201fa4dd": {
+   "full_name": "Brian M. Chavez",
+   "seat": "upper-30",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (sen_chavez_brian_1)",
+   "page_name": "Brian M. Chavez",
+   "page_ranges": {
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA135 Senate 30 Brian M. Chavez id=3010",
+    "GA136 Senate 30 Brian M. Chavez id=3010"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "30",
+     "service_start": "2023-12-06",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2023
+  },
+  "a6589da4-5d03-4d41-b0e0-f138e14d2dfb": {
+   "full_name": "Louis W. Blessing, III",
+   "seat": "upper-8",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (sen_blessing_louis_1)",
+   "page_name": "Louis W. Blessing, III",
+   "page_ranges": {
+    "upper": [
+     [
+      1997,
+      2004
+     ],
+     [
+      2019,
+      2026
+     ]
+    ],
+    "lower": [
+     [
+      2005,
+      2020
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA122 Senate 8 Lou Blessing id=69",
+    "GA123 Senate 8 Lou Blessing id=69",
+    "GA124 Senate 8 Lou Blessing id=69",
+    "GA125 Senate 8 Lou Blessing id=69",
+    "GA126 House 29 Lou Blessing id=69",
+    "GA127 House 29 Louis Blessing id=69",
+    "GA128 House 29 Louis Blessing id=69",
+    "GA129 House 29 Louis Blessing id=69",
+    "GA130 House 29 Louis Blessing id=2506",
+    "GA131 House 29 Louis W. Blessing III id=2506",
+    "GA132 House 29 Louis W. Blessing III id=2506",
+    "GA133 House 29 Louis W. Blessing III id=2506 (left)",
+    "GA133 Senate 8 Louis W. Blessing, III id=2933",
+    "GA134 Senate 8 Louis W. Blessing, III id=2933",
+    "GA135 Senate 8 Louis W. Blessing, III id=2933",
+    "GA136 Senate 8 Louis W. Blessing, III id=2933"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "8",
+     "service_start": "2019-10-10",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "29",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2019-10-09",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [
+    "upper from 1997"
+   ],
+   "earliest_service": 1997
+  },
+  "88d523e9-6e21-42f0-bc31-d01c4bb1f3b1": {
+   "full_name": "Catherine D. Ingram",
+   "seat": "upper-9",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (sen_ingram_catherine_1)",
+   "page_name": "Catherine D. Ingram",
+   "page_ranges": {
+    "lower": [
+     [
+      2017,
+      2022
+     ]
+    ],
+    "upper": [
+     [
+      2023,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA132 House 32 Catherine D. Ingram id=2851",
+    "GA133 House 32 Catherine D. Ingram id=2851",
+    "GA134 House 32 Catherine D. Ingram id=2851",
+    "GA135 Senate 9 Catherine D. Ingram id=3003",
+    "GA136 Senate 9 Catherine D. Ingram id=3003"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "9",
+     "service_start": "2023-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "32",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2023-01-01",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2017
+  },
+  "8a208c28-1273-4e27-93d4-c2c0bb5a1dbc": {
+   "full_name": "Paula Hicks-Hudson",
+   "seat": "upper-11",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (sen_hicks_hudson_paula_1)",
+   "page_name": "Paula Hicks-Hudson",
+   "page_ranges": {
+    "lower": [
+     [
+      2019,
+      2022
+     ]
+    ],
+    "upper": [
+     [
+      2021,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA133 House 44 Paula Hicks-Hudson id=2895",
+    "GA134 House 44 Paula Hicks-Hudson id=2895 (left)",
+    "GA134 Senate 11 Paula Hicks-Hudson id=2972",
+    "GA135 Senate 11 Paula Hicks-Hudson id=2972",
+    "GA136 Senate 11 Paula Hicks-Hudson id=2972"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "11",
+     "service_start": "2022-11-16",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    }
+   ],
+   "incomplete": [
+    "lower from 2019",
+    "upper from 2021"
+   ],
+   "earliest_service": 2019
+  },
+  "6defae87-5c64-41d9-88d8-08faa78d6a43": {
+   "full_name": "Andrew O. Brenner",
+   "seat": "upper-19",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (sen_brenner_andrew_1)",
+   "page_name": "Andrew O. Brenner",
+   "page_ranges": {
+    "lower": [
+     [
+      2011,
+      2018
+     ]
+    ],
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA129 House 02 Andrew Brenner id=1601",
+    "GA130 House 67 Andrew Brenner id=1601",
+    "GA131 House 67 Andrew Brenner id=1601",
+    "GA132 House 67 Andrew Brenner id=1601",
+    "GA133 Senate 19 Andrew O. Brenner id=2918",
+    "GA134 Senate 19 Andrew O. Brenner id=2918",
+    "GA135 Senate 19 Andrew O. Brenner id=2918",
+    "GA136 Senate 19 Andrew O. Brenner id=2918"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "19",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "67",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2018-12-31",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2011
+  },
+  "255e97b2-9f45-4d6e-8a6c-e009280ffd0b": {
+   "full_name": "Stephen A. Huffman",
+   "seat": "upper-5",
+   "page": "https://search-prod.lis.state.oh.us/api/v2/general_assembly_{122..136}/legislators/ (sen_huffman_stephen_1)",
+   "page_name": "Stephen A. Huffman",
+   "page_ranges": {
+    "lower": [
+     [
+      2015,
+      2018
+     ]
+    ],
+    "upper": [
+     [
+      2019,
+      2026
+     ]
+    ]
+   },
+   "page_raw": [
+    "GA131 House 80 Stephen A. Huffman id=2824",
+    "GA132 House 80 Stephen A. Huffman id=2824",
+    "GA133 Senate 5 Stephen A. Huffman id=2914",
+    "GA134 Senate 5 Stephen A. Huffman id=2914",
+    "GA135 Senate 5 Stephen A. Huffman id=2914",
+    "GA136 Senate 5 Stephen A. Huffman id=2914"
+   ],
+   "person": "ON-ROSTER",
+   "spans": [
+    {
+     "chamber": "upper",
+     "district": "5",
+     "service_start": "2019-01-01",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null,
+     "verdict": "OK"
+    },
+    {
+     "chamber": "lower",
+     "district": "80",
+     "service_start": null,
+     "start_precision": "unknown",
+     "service_end": "2018-12-31",
+     "end_precision": "day",
+     "verdict": "UNKNOWN"
+    }
+   ],
+   "incomplete": [],
+   "earliest_service": 2015
+  }
+ }
+}

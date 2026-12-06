@@ -1,0 +1,35 @@
+{
+  "fips": "18033",
+  "county": "Dekalb",
+  "read": "2026-11-28",
+  "website": "https://www.dekalbcounty.in.gov",
+  "sources": {
+    "commissioners": "dekalbcounty.in.gov/185/County-Commissioners: \"Members Terry Yarde, Vice President / Kellen Dooley, Vice President / Jim Miller, President\" (the directory, /m/directory/department?did=10, lists the same three). Neither page gives districts",
+    "council": "dekalbcounty.in.gov/m/directory/department?did=11 (County Council): \"David Yarde President (at large)\", \"William VanWye VP (District 2)\", \"Bob Krafft At large\", \"Chris Krafft District 1\", \"Richard Ring District 4\", \"Amy Prosser At large\", \"Amy Demske District 3\"",
+    "office": "the office's staff directory page, dekalbcounty.in.gov/m/directory/department?did=N, which names the officeholder with the office title",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"75th Judicial Circuit ( DeKalb County) / Prosecutor: Neal R. Blythe\""
+  },
+  "seats": [
+    { "kind": "commissioner", "district": "Central", "holder": "Kellen Dooley", "alt": ["Kellen R Dooley"], "src": "commissioners" },
+    { "kind": "commissioner", "district": "East", "holder": "Jim Miller", "alt": ["James (Jim) Miller", "James Miller"], "src": "commissioners" },
+    { "kind": "commissioner", "district": "West", "holder": "Terry Yarde", "how": "appointed", "src": "commissioners",
+      "quote": "the commissioners page lists \"Terry Yarde, Vice President\" with Dooley (Central, 2024) and Miller (East, 2024), so he holds the third seat, West; the 2022 West winner was William (Bill) Hartman, who is named on no county page read. Yarde also won the West seat on 2026-11-03. No page states why Hartman left or when Yarde took the seat" },
+    { "kind": "council", "district": "1", "holder": "Chris Krafft", "how": "appointed", "src": "council",
+      "quote": "the council directory reads \"Chris Krafft District 1\"; the 2022 winner was Rick Collins, who is named on no county page read. Krafft also won the seat on 2026-11-03. No page states why Collins left or when Krafft took the seat" },
+    { "kind": "council", "district": "2", "holder": "William VanWye", "alt": ["William (Bill) VanWye", "Bill VanWye"], "src": "council" },
+    { "kind": "council", "district": "3", "holder": "Amy Demske", "src": "council" },
+    { "kind": "council", "district": "4", "holder": "Richard Ring", "alt": ["Richard (Rick) Ring", "Rick Ring"], "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "David Yarde", "alt": ["Dave Yarde"], "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Bob Krafft", "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Amy Prosser", "src": "council" },
+    { "kind": "assessor", "holder": "Sheila Stonebraker", "alt": ["Sheila J Stonebraker"], "src": "office", "quote": "did=12: \"Sheila Stonebraker Assessor\"" },
+    { "kind": "auditor", "holder": "Susan Sleeper", "src": "office", "quote": "did=24: \"Susan Sleeper County Auditor\"" },
+    { "kind": "clerk", "holder": "Dana Hedrick", "alt": ["Dana E Hedrick"], "src": "office", "quote": "did=32: \"Dana Hedrick Clerk of Courts\"" },
+    { "kind": "coroner", "holder": "Jennie Short", "alt": ["Jeannine (Jennie) Short", "Jeannine Short"], "src": "office", "quote": "did=20: \"Jennie Short Coroner\"" },
+    { "kind": "recorder", "holder": "Leta Hullinger", "src": "office", "quote": "did=36: \"Leta Hullinger Recorder\"" },
+    { "kind": "sheriff", "holder": "Brady Thomas", "alt": ["Brady N Thomas"], "src": "office", "quote": "did=31: \"Brady Thomas Sheriff\"" },
+    { "kind": "surveyor", "holder": "Glenn Crawford", "alt": ["Glenn M Crawford"], "src": "office", "quote": "did=7: \"Glenn Crawford Surveyor\"" },
+    { "kind": "treasurer", "holder": "Joni Humbarger", "src": "office", "quote": "did=19: \"Joni Humbarger Treasurer\"" },
+    { "kind": "prosecutor", "holder": "Neal R. Blythe", "src": "prosecutor" }
+  ]
+}

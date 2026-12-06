@@ -71,10 +71,38 @@ on:
   # `readrank-question-unit`) also
   # run on a schedule: their
   # data drifts on its own — terms start and end, boundary loads land, research passes write rows —
-  # with no commit to trigger anything. 13:00 UTC = ~06:00 US/Pacific, after the 06:00 UTC FEC ingest
-  # window.
+  # with no commit to trigger anything. 13:00 UTC is chosen to sit after the 06:00 UTC FEC ingest
+  # window and before the 16:00 UTC cal-access ingest, so the checks read a settled day.
+  #
+  # 🔴 :37 AND NOT :00 — GITHUB FIRES SCHEDULED RUNS LATE, AND THE TOP OF THE HOUR IS THE WORST SLOT.
+  # Scheduled workflows are best-effort: GitHub's own guidance is to avoid the start of an hour,
+  # because that is when every cron in the world fires at once. MEASURED 2026-11-25 over the 117
+  # scheduled runs since 2026-07-31, lateness against the 13:00 due time:
+  #
+  #     2026-08   n=31   mean +2.2h   best +0.6h
+  #     2026-09   n=30   mean +4.4h   best +2.9h
+  #     2026-10   n=31   mean +5.3h   best +3.3h
+  #     2026-11   n=24   mean +7.7h   best +5.0h   ← not one run within an hour of due
+  #
+  # ⚠ READ THE TIME IN THIS CRON AS "WHICH DAY", NOT "WHICH HOUR". At the November figures a run due
+  # 13:00 lands between 18:00 and 01:00 UTC — roughly 10:00–17:00 US/Pacific, NOT the ~06:00 the
+  # previous version of this comment implied. Anyone reasoning about ordering against the Render
+  # crons from the number above alone will be wrong by most of a working day.
+  #
+  # WHAT WAS RULED OUT, so nobody re-derives it: the cron expression has not changed since
+  # 2026-07-30; `createdAt == startedAt` on every run, so GitHub is CREATING the run late rather
+  # than queueing it, which excludes concurrency limits and spending caps (those delay a job's
+  # START); the `concurrency` group below is keyed on `github.event_name`, so a push cannot cancel
+  # a scheduled run. It is load-sensitive — across the same 117 runs, weekends average +3.6h
+  # against weekdays' +5.1h.
+  #
+  # ⚠ CADENCE IS NOT THE PROBLEM AND IS NOT WHAT THIS CHANGES: 117 scheduled days since
+  # 2026-07-31, 117 covered, none missed and none doubled. Moving off the hour cannot make
+  # scheduled runs punctual — they are best-effort by contract — it only stops us standing in the
+  # most contended minute of the day. If the monthly figures above keep climbing ~1.5h, runs slip
+  # past 24h and `check:lens-durability`'s 7-day window is the first thing to re-examine.
   schedule:
-    - cron: '0 13 * * *'
+    - cron: '37 13 * * *'
   workflow_dispatch:
 
 # One run per event per ref; a newer push cancels the run it supersedes.
@@ -225,6 +253,33 @@ jobs:
       # ⚠ A TEST OUTSIDE CI IS NOT A TEST, AND IT LOOKS EXACTLY LIKE ONE. There is nothing in a
       # green run that says which files it chose, which is why this went unnoticed. If you narrow
       # this filter again, say what it excludes and why — as the line above does.
+      #
+      # 🔴 2026-12-02: WIDENED AGAIN, TO `test/`, AND backend/test/ HAD BEEN OUTSIDE THIS JOB SINCE
+      # IT WAS WRITTEN. `lint` was `eslint src scripts` and missed it too. Three assertions in that
+      # directory had been red on master for months and nothing reported it: two demanded a
+      # `public.` prefix that 02a357891 deliberately dropped on 2026-09-11 (ev-cto 0006), and one
+      # demanded `district_type = 'STATE_BOARD'` for X0003 after 1537655c0 reclassified it to
+      # STATE_BOARD_EDUCATION on 2026-08-31 — production holds 49 X0003 rows, all of them
+      # STATE_BOARD_EDUCATION and none STATE_BOARD. In every case the SOURCE was right and the
+      # TEST was stale, and each of those commits said it had updated the tests: they updated the
+      # ones this job runs. A test outside CI does not just fail to catch a regression, it rots.
+      #
+      # 🔴 THE TRAILING SLASH IN `test/` IS LOAD-BEARING. These positionals are substring filters
+      # on the file PATH, so a bare `test` matches every `*.test.ts` in the repo: measured here, it
+      # selected all 462 files, including the ../tests/** integration suite this job deliberately
+      # excludes. `test/` selects exactly the 7 in backend/test/, because `tests/` does not contain
+      # `test/`. Verified with `vitest list`: 0 integration files, 6 of the 7 (see below).
+      #
+      # 🔴 THE SECOND EXCLUSION IS THE SAME REASON AS THE FIRST: `treasury-3level.test.ts` throws
+      # `DATABASE_URL is not set` in a beforeAll, so the file collapses before a test runs. Its 5
+      # tests are skipped even where it does load. It belongs with the ../tests/** suite.
+      #
+      # Measured on widening: 425 files/7,009 tests -> 431 files/7,058 tests, and the failing-file
+      # list was diffed before and after — identical, so the 6 new files add no failures. Controls:
+      # a planted failing test in test/arcgis-sources-coverage.test.ts (a file the widening did not
+      # otherwise touch) took this step from 9 red files to 10; a planted `require()` in
+      # test/essentialsService-finance-summary.test.ts took `npm run lint` to exit 1; and dropping
+      # the treasury exclusion put that file back in the red list, so it is doing work.
       - name: Unit tests
         run: npm run test:unit
 
@@ -362,6 +417,33 @@ jobs:
       # downstream. That is the master-only-gate rule in CLAUDE.md, and this is the half that can run
       # on a PR: it reads TEXT, needs no database, and asks whether the author measured — not what the
       # measurement says. Dependency-free and carries the same `if:` as its four siblings.
+      # --- nightly freshness -----------------------------------------------------------------------
+      # 🔴 THE ONLY CHECK HERE THAT WATCHES THIS WORKFLOW RATHER THAN THE CODE, AND IT HAS TO LIVE ON
+      # THIS TRIGGER. Every live-DB tripwire in this file — lens durability, duplicate people,
+      # coverage honesty, rls coverage and the rest — runs ONLY on the schedule. If the schedule
+      # stops, not one of them goes red: they stop running, and a tripwire that is not running reads
+      # exactly like a tripwire with nothing to report. A freshness check placed on the schedule
+      # would die with the thing it watches, so it rides push + PR instead, where the schedule
+      # cannot take it down. Measured 2026-11-25: 60 pushes to master in six days, median gap 1.0h,
+      # worst 18.9h.
+      #
+      # 💰 ZERO ADDED MINUTES, which is the only reason it is allowed to run this often. This job
+      # already runs on every push and PR and finishes inside the one-minute minimum it already
+      # pays. Its own job would have cost ~300 billed minutes a month — the trade the lens-durability
+      # comment already refuses. It qualifies for this job on the stated terms: dependency-free
+      # (`fetch`, no `npm ci`) and carrying the same `if:`.
+      #
+      # ⚠ Gated behind `needs.changes` with the rest of this job, so docs-only pushes pause the
+      # heartbeat; harmless against a 40h threshold. Degrades GREEN if the API is unreachable, per
+      # `migration reservations`' precedent for forks, and says so loudly rather than silently.
+      # Threshold and measurements: scripts/check-nightly-freshness.mjs.
+      - name: nightly freshness
+        if: ${{ !cancelled() }}
+        working-directory: backend
+        run: node scripts/check-nightly-freshness.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
       - name: office-terms incumbency guards
         if: ${{ !cancelled() }}
         run: node backend/scripts/check-office-terms-incumbency-guards.mjs
@@ -389,6 +471,15 @@ jobs:
         run: node backend/scripts/check-office-occupancy.mjs
         env:
           BASE_REF: ${{ github.event_name == 'pull_request' && format('origin/{0}', github.base_ref) || '' }}
+
+      # --- undated office terms -------------------------------------------------------------------
+      # Most seated officeholders have no term_start, so `term_start <= <date>` silently drops them.
+      # Self-test first (plants good and bad lines), then the whole-repo scan. Dependency-free.
+      - name: term_start filter drops undated terms
+        if: ${{ !cancelled() }}
+        run: |
+          node backend/scripts/check-term-start-filter.mjs --selftest
+          node backend/scripts/check-term-start-filter.mjs
 
       # --- postgis spatial_ref_sys guard (ev-cto decision 0006) ------------------------------------
       # PostGIS sits in `public`, which we cannot change (the extension is owned by supabase_admin), so
@@ -615,6 +706,28 @@ jobs:
       - name: Check bodies hold the seats they claim, and districts hold offices
         if: ${{ !cancelled() }}
         run: npm run check:body-completeness
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+
+      # Rides this job for the same reasons as the step above. A LOCAL geo_id with several labels
+      # makes the member city-council resolver pick one at random (found 2026-12-04, 23 cases, each
+      # written down with its fix in data/council-label-defects.json). Fires on a NEW case or a
+      # CHANGED label set; a fixed case is reported, never failed. Skips without DATABASE_URL.
+      - name: Check no city-council district carries several labels
+        if: ${{ !cancelled() }}
+        run: npm run check:council-labels
+        env:
+          DATABASE_URL: ${{ secrets.DATABASE_URL }}
+
+      # Rides this job for the same reasons as the step above. The member city-council resolver ranks every X
+      # layer as a city ward map unless connect.council_layer_roles says otherwise (CA_0525). Four times a layer
+      # that is not a council (special districts, township boards, a consolidated council) was handled by writing
+      # its code into the function, and each defect shipped first. Fires on a LOCAL X layer with no table row
+      # (NEW), a written-down defect whose rows changed (CHANGED), and a layer code written into the resolver
+      # (HARDCODED). Defects: data/council-layer-role-defects.json. Skips without DATABASE_URL.
+      - name: Check every X layer with LOCAL rows says whether it is a council
+        if: ${{ !cancelled() }}
+        run: npm run check:council-layer-roles
         env:
           DATABASE_URL: ${{ secrets.DATABASE_URL }}
 
@@ -1812,7 +1925,7 @@ jobs:
   # still runs when you think it does — this check will not tell you.
   frontends:
     # /admin (the deployed auth app) and /app had no CI at all, so a dependency bump there
-    # was never built before merge. Build both, and run admin's unit tests.
+    # was never built before merge. Build both, and run their unit tests.
     name: frontend build (${{ matrix.dir }})
     runs-on: ubuntu-latest
     needs: changes
@@ -1840,7 +1953,6 @@ jobs:
         run: npm run build
 
       - name: Unit tests
-        if: matrix.dir == 'admin'
         run: npm test
 
   ci-ok:

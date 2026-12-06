@@ -47,6 +47,16 @@ function world(draftFiles: Record<string, unknown>) {
 const lines = (p: string) => (existsSync(p) ? readFileSync(p, 'utf8').split('\n').filter(Boolean).map((l) => JSON.parse(l)) : []);
 
 describe('assemble', () => {
+  it('refuses a bill described with no stored text, and accepts it once the bill has a reading (Ruling 8)', () => {
+    const d = draft(1, ['Voted for a bill to ban bump stocks.'], [[fid(1)]]);
+    const w = world({ '1.json': [d] });
+    w.run();
+    expect(lines(join(w.batchDir, 'lint-refused.jsonl'))[0].problems.join(' ')).toMatch(/describes PA-HB-1-2024, but no text of that bill is stored/);
+    writeFileSync(join(w.batchDir, '..', '..', 'subjects.json'), JSON.stringify({ 'PA-HB-1-2024': ['bans bump stocks'] }));
+    w.run();
+    expect(lines(join(w.batchDir, 'lint-refused.jsonl'))).toEqual([]);
+  });
+
   it('a clean draft gets a summary and a checker file; a linted-out draft gets neither', () => {
     const bad = draft(2, ['Voted for a bill.', 'Voted with the Republican caucus.'], [[fid(1)], [fid(2)]]);
     const { batchDir, run } = world({ '1.json': [draft(1), bad] });
@@ -62,16 +72,19 @@ describe('assemble', () => {
     expect(refused[0].politician_id).toBe(pid(2));
     expect(refused[0].problems.join(' ')).toMatch(/party/);
     const checkers = readdirSync(join(batchDir, 'checker'));
-    expect(checkers).toEqual([`${pid(1)}.md`]);
+    expect(checkers.sort()).toEqual([`${pid(1)}.2.md`, `${pid(1)}.md`]);
     expect(readFileSync(join(batchDir, 'checker', `${pid(1)}.md`), 'utf8')).toContain(s[0].sha256);
   });
 
-  it('each checker file names the absolute path its Claude checker writes to', () => {
+  it('writes two checker files per person, each naming its own absolute output path', () => {
     const { batchDir, run } = world({ '1.json': [draft(1)] });
     run();
-    const md = readFileSync(join(batchDir, 'checker', `${pid(1)}.md`), 'utf8');
-    expect(md).toContain(join(resolve(batchDir), 'claude-checks', `${pid(1)}.json`));
-    expect(md).not.toMatch(/\{\{/);
+    const md1 = readFileSync(join(batchDir, 'checker', `${pid(1)}.md`), 'utf8');
+    const md2 = readFileSync(join(batchDir, 'checker', `${pid(1)}.2.md`), 'utf8');
+    expect(md1).toContain(join(resolve(batchDir), 'claude-checks', `${pid(1)}.1.json`));
+    expect(md2).toContain(join(resolve(batchDir), 'claude-checks', `${pid(1)}.2.json`));
+    expect(md1).not.toMatch(/\{\{/);
+    expect(md1.replace(`${pid(1)}.1.json`, 'X')).toBe(md2.replace(`${pid(1)}.2.json`, 'X'));
   });
 
   it('refuses an unknown person and invalid JSON without crashing, and accepts a single-object file', () => {

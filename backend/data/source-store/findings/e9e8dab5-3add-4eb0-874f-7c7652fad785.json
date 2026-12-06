@@ -316,7 +316,183 @@
           "sha256": "f15b3cf3ee2d60f0c64b48503e215866088f0e3d6f66ecd6d92baace599e776e"
         }
       }
+    },
+    {
+      "id": "6dd23835e34e4d0ed1dc3fc2e37e3ee58b26093220daa46d4aee14620b9262be",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF0173&ssn=0&y=2021",
+      "date": "2021-05-03",
+      "date_precision": "day",
+      "instrument_id": "MN-SF-173-2021",
+      "act": "yea",
+      "motion": "Senate Third reading Passed",
+      "gate_by_topic": {
+        "voting-rights": "none"
+      },
+      "note": "MN Senate, Senate Third reading Passed, 2021-05-03: yea (tally 34–32); census gate: none.",
+      "subjects": [
+        "photo ID required to vote in person and to register on election day",
+        "proof of identity and residence with absentee ballots",
+        "free voter identification card",
+        "provisional ballot with seven-day cure or sworn affidavit"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 3), 2021-05-03; official copy, https://www.revisor.mn.gov/bills/92/2021/0/SF/173/versions/3/ (Open States text id 90357275))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-SF-173-2021.v3.html",
+          "sha256": "02e3dc440c28c7b2a2e545052844344f035695cf98363081e9b2f70462839239"
+        }
+      }
+    },
+    {
+      "id": "b90b19d2ae8b6201cc58b9e28de4b68fb795b9ec6114107ed6d3eca043acce56",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF0545&ssn=0&y=2023",
+      "date": "2023",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-545-2023",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-SF-545-2023 (Open States sponsor list): SF545 (2023-2024 Regular): Photo ID requirement to register to vote and to vote.",
+      "subjects": [
+        "photo ID with proof of residence to vote at the polls and with absentee ballots",
+        "photo ID to register on election day (vouching removed)",
+        "new voter identification card",
+        "provisional ballot or sworn affidavit if no ID"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0), 2023-01-19; official copy, https://www.revisor.mn.gov/bills/93/2023/0/SF/545/versions/0/ (Open States text id 90368091))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-SF-545-2023.v0.html",
+          "sha256": "9f87379ea101a51682ef5807a5fbfd1423ecde8f430dc24d1d342d25bc1063b0"
+        }
+      }
+    },
+    {
+      "id": "b7c4f97c97023b8913aef71149a487d2337f8192ff07ccd5a5a44e59a49b9be4",
+      "kind": "own-words",
+      "url": "https://mnsenaterepublicans.com/?p=23684",
+      "date": "2020-03-03",
+      "date_precision": "day",
+      "passage": "“Voting laws are necessary for the strength of our elections, but we aren’t even upholding what few we already have,” said Senator Jason Rarick (R- Pine City).  “Voter ID legislation will remedy that, as it is simply a way to verify that an individual at the polls is voting legally.  This bill would have no negative effect on anyone who wants to exercise their rights as a citizen.",
+      "note": "Caucus release quoting him on a photo ID bill (Newman bill) that passed a Senate committee; he describes voter ID as a way to verify voters at the polls.",
+      "subjects": [
+        "voter ID at the polls",
+        "election integrity laws in general"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:56:16.669Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "5b578e6dec24574a8fa7ec13f6e1ed0b34d8244b41e687a223c9138e223de842",
+      "kind": "own-words",
+      "url": "https://mnsenaterepublicans.com/?p=31153",
+      "date": "2021-05-03",
+      "date_precision": "day",
+      "passage": "We should constantly be challenging ourselves to increase the integrity of our elections and weeding out fraudulent or errant votes cast by an ineligible voter. This legislation allows us an opportunity to do so while ensuring that everyone who is eligible to vote or wants to vote can do so without interruption.",
+      "note": "Release issued in his name after the Senate passed a photo ID bill covering in-person, absentee and mail voting, with a free ID card.",
+      "subjects": [
+        "voter ID at the polls",
+        "mail-ballot ID",
+        "free state ID",
+        "election integrity laws in general"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:56:16.669Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "24b182bae126395b918aeeaebfb77381dcb6081f45f7604f86f7cf84b8a99b90",
+      "kind": "own-words",
+      "url": "https://mnsenaterepublicans.com/?p=31153",
+      "date": "2021-05-03",
+      "date_precision": "day",
+      "passage": "The bill guarantees that not a single legal voter would be disenfranchised by the new requirement. Individuals unable to provide valid proof of identity or residence would be able to cast a provisional ballot, affording the voter a period to prove their identity. If a voter then exhausts all options and is still unable to provide documentation, that voter would be allowed to sign an affidavit under penalty of perjury affirming they are a legal voter and would then have their ballot counted.",
+      "note": "Same release in his name describing the fallback for voters without ID: provisional ballot, then a sworn affidavit.",
+      "subjects": [
+        "provisional ballot and affidavit for voters without ID",
+        "voter ID at the polls"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:56:16.669Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4f71d6721ab1e5e0721675be7aff67c17fd45d8f4db3ae9c8e7aa26ce0ebdc35",
+      "kind": "own-words",
+      "url": "https://mnsenaterepublicans.com/?p=38104",
+      "date": "2023-02-24",
+      "date_precision": "day",
+      "passage": "Currently, same-day registration requires that a potential voter show their ID to register. Even though these folks are not legally permitted to do so, there is nothing in the bill that will stop this from happening.",
+      "note": "Opinion piece in his name opposing the 2023 driver's license for all bill; he raises concern that licenses issued to people here illegally could be used to register to vote.",
+      "subjects": [
+        "non-citizen voting",
+        "same-day registration ID",
+        "election integrity laws in general"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:56:16.669Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "free state ID",
+        "provisional ballot and affidavit for voters without ID",
+        "ID for absentee and mail ballots",
+        "proof of citizenship to register",
+        "non-citizen voting",
+        "same-day registration ID"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "https://mnsenaterepublicans.com/?p=23684",
+        "https://mnsenaterepublicans.com/?p=31153",
+        "https://mnsenaterepublicans.com/?p=38104",
+        "web search: name plus voter ID words (one search)",
+        "blocked: https://ballotpedia.org/Jason_Rarick (403)",
+        "not found: https://www.senate.mn/members/member_bio.html?mem_id=1138 (404)",
+        "https://www.revisor.mn.gov/bills/94/2025/0/SF/1166 (bill page, authorship not read; sponsor list: covered by bulk bill data)",
+        "no personal campaign site or newsletter located in the allowance"
+      ],
+      "found": 4,
+      "at": "2026-12-03T23:56:16.669Z",
+      "by": "source-collector"
+    }
+  ]
 }

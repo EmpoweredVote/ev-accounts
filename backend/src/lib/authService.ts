@@ -129,3 +129,33 @@ export async function getRequestAuthUser(accessToken: string, userId: string) {
   const { data, error } = await supabaseAdmin.auth.getUser(accessToken);
   return { user: data?.user ?? null, error };
 }
+
+/**
+ * The address Supabase holds for a user (may be a placeholder for new sign-ups, D1.2), or null. Lives here
+ * because supabaseAdmin is only permitted in this file's set (architecture test).
+ */
+export async function getSupabaseEmailById(userId: string): Promise<string | null> {
+  try {
+    const { data } = await supabaseAdmin.auth.admin.getUserById(userId);
+    return data?.user?.email ?? null;
+  } catch (err) {
+    console.error('[authService] getSupabaseEmailById failed:', err);
+    return null;
+  }
+}
+
+/**
+ * Hard-delete a user from auth.users (cascades to public.users and its child rows). Used by accountDeletion.ts,
+ * which must run its earlier steps first. Lives here because supabaseAdmin is only permitted in this file's set
+ * (architecture test). Throws with code 'NOT_FOUND' when Supabase has no such user; any other error is thrown with
+ * the HTTP status only, never the message.
+ */
+export async function deleteSupabaseAuthUser(userId: string): Promise<void> {
+  const { error } = await supabaseAdmin.auth.admin.deleteUser(userId);
+  if (!error) return;
+  if (error.message.toLowerCase().includes('not found')) {
+    throw Object.assign(new Error('User not found'), { code: 'NOT_FOUND' });
+  }
+  const status = (error as { status?: number }).status;
+  throw Object.assign(new Error(`Supabase deleteUser failed (status ${status ?? 'unknown'})`), { status });
+}

@@ -76,9 +76,10 @@ a check that proved blind):
   `roster.tsv` by hand. Detail: STAGE5 §1.
 - **2 scan.** Pick the core set from contested floor votes by hand (`{{S}}/legiscan/core-bills-{{xx}}.json`). Detail:
   STAGE5 §3a.
-- **3 link.** 🔴 A legislator with no `idmap.tsv` line has **no votes on file**, and nothing else says so. Add each
-  line the step names by hand, on name **and chamber**; refuse a match from another state, and a namesake's record
-  with `<people_id>\t-\t# refused: <why>`. A member seated after the newest dataset goes in
+- **3 link.** 🔴 A legislator with no `idmap.tsv` line has **no votes on file**, and nothing else says so. The file is
+  rebuilt from the member-id map; never edit it. Check each lead in `{{S}}/legiscan/idmap-leads-{{xx}}.tsv` on name
+  **and chamber** against the legislature's own list. Fix it with a `manual` map row (a migration) or a name override
+  for `convert.py`, or write why not in its `decision` column (`refused: a namesake …`). A member seated after the newest dataset goes in
   `{{S}}/{{xx}}/no-legiscan-record.tsv` (`<politician_id>\t<reason>`), and on the stop 1 sheet.
 - **4 sponsors.** Read the "re-file trim" line. A note for the triage agent about this state's titles goes in
   `{{S}}/{{xx}}/triage-note.md` before the step. Stubs go to stop 1.
@@ -124,7 +125,8 @@ set `verified` to today, and run `python3 -I scripts/stage5/legislature.py check
 only: no topic, no rung, no person. Commit it with the store files, by pathspec. Then close out:
 
 ```bash
-python3 -I scripts/stage5/close_state.py --profile {{PROFILE}} --state {{xx}} --session <this session's .jsonl> --leg A
+python3 -I scripts/stage5/close_state.py --profile {{PROFILE}} --state {{xx}} --leg A \
+  $(python3 -I scripts/stage5/leg.py sessions --profile {{PROFILE}} --state {{xx}})
 ```
 
 ## HANDOVER-A.md — ten parts, one page
@@ -135,7 +137,7 @@ python3 -I scripts/stage5/close_state.py --profile {{PROFILE}} --state {{xx}} --
 3. Roster: counts by scope, people leaving, close races, the two files of step A1.
 4. Bills, with counts: scanned, core, sponsor candidates, triage fill / stub / skip, re-file trim, final core,
    texts filled and missing.
-5. Name fixes: each `idmap.tsv` line added, and each match refused.
+5. Name fixes: each lead fixed (map row or name override) and each refused, from `idmap-leads-{{xx}}.tsv`.
 6. Bill table: path, `check` result, flagged, settled by earlier rulings, the runner's answers word for word with
    the date, every `per_vote` entry, the stub list and the answer to it.
 7. Legislature quirks: "see `{{LEG_PATH}}`", plus only what is new or changed since it was verified, and the result

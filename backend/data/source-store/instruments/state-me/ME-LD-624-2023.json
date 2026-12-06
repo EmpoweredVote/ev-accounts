@@ -1,0 +1,84 @@
+{
+  "id": "ME-LD-624-2023",
+  "scope": "state:me",
+  "title": "LD624 (131st Legislature (2023-2024)): An Act To Prohibit Government Officials From Maintaining Records Related To Firearms Owners",
+  "urls": [
+    "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=624&snum=131",
+    "https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=HP0401&item=1&snum=131"
+  ],
+  "version": "as-filed",
+  "sponsors": [
+    {
+      "name": "Donald Ardell",
+      "role": "prime",
+      "version": "Open States sponsor list",
+      "politician_id": "c31211fb-24d8-4698-b2f1-e6a26b562b35"
+    },
+    {
+      "name": "Mark Babin",
+      "role": "co",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Mark Blier",
+      "role": "co",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "David Boyer",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "14f6c68b-af34-495e-9179-9c767dd9f222"
+    },
+    {
+      "name": "Rachel Henderson",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "a37ec3f9-faa6-4c06-8856-92fa618a28ad"
+    },
+    {
+      "name": "Josh Morris",
+      "role": "co",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Chad Perkins",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "84f4f54e-6b77-4094-b6bd-d2304b919160"
+    },
+    {
+      "name": "Trey Stewart",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "9a76f4d8-61d0-4a4b-a5d2-cff71b608f05"
+    },
+    {
+      "name": "Jim White",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "cfa073a3-70af-4552-ae30-7c3236137cf0"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "Open States bulk data (Maine) (gun-policy Stage 5, Maine); operative text read by a Sonnet fill agent from the official Maine text (Introduced, official copy, https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=HP0401&item=1&snum=131; sha256 8f599c8f82e4c7dcb3a7e7c0905238e157d7cc498c5e74f21c0bb8aa8f9956f3)",
+    "fetched_at": "2026-12-01T20:53:42.175823Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/ME-LD-624-2023.introduced.pdf",
+      "sha256": "8f599c8f82e4c7dcb3a7e7c0905238e157d7cc498c5e74f21c0bb8aa8f9956f3"
+    },
+    "note": "Introduced text only; no votes recorded."
+  },
+  "operative_text": "Sec. 1 (25 MRSA §2014): Notwithstanding any other provision of law to the contrary, a government agency of this State or a political subdivision of this State may not keep or cause to be kept a comprehensive registry, record or database of privately owned firearms and the owners of those firearms within its jurisdiction that contains sufficient information to establish a connection between any individual and any firearm, including, but not limited to, information regarding the name and address of an individual and information regarding the make, model, caliber or serial number of a firearm."
+}

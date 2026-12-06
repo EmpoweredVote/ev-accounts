@@ -1,0 +1,45 @@
+{
+  "id": "MN-SF-2697-2025",
+  "scope": "state:mn",
+  "title": "SF2697 (2025-2026 Regular): Certain voting provisions modification",
+  "urls": [
+    "https://www.revisor.mn.gov/bills/94/2025/0/SF/2697?body=Senate",
+    "https://www.revisor.mn.gov/bills/94/2025/0/SF/2697/versions/0/"
+  ],
+  "version": "as-filed",
+  "sponsors": [
+    {
+      "name": "Mark Koran",
+      "role": "prime",
+      "version": "Open States sponsor list",
+      "politician_id": "7f7ac8a6-a126-4eb6-bf68-b10aa124de60"
+    },
+    {
+      "name": "Eric Lucero",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "830820d7-c5a5-4dec-ba83-f8a785a2fb41"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0), 2025-03-17; official copy, https://www.revisor.mn.gov/bills/94/2025/0/SF/2697/versions/0/ (Open States text id 90379357))",
+    "fetched_at": "2026-12-03T22:39:35.181474Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-SF-2697-2025.v0.html",
+      "sha256": "b6e7d994205dbc55a973c716f64c43dea38767a3213d2699ecb90995bd7cf454"
+    },
+    "note": "Revisor version 0, dated 2025-03-17 (introduced). No floor votes in the data. Broad election-administration bill (27 sections): the vouching change is Section 2 of 27; others cover candidate filing (a candidate's residence must be sworn by two residents, Section 8 / Minn. Stat. 204B.06, subd. 1b, which also names the 201.061 documents the candidate must show to the filing officer, not a voter rule), voter-list reports, election judges, polling places, ballots, postelection review and criminal penalties. The accepted-document list for election-day registration (driver's license or ID card, any document approved by the secretary of state, student fee statement with picture ID, vouching, tribal ID) is kept unchanged apart from lettering. The first quoted sentence amends clause (4); the paragraph letters (b) to (d) are the bill's new lettering."
+  },
+  "operative_text": "Section 2 (Minn. Stat. 201.061, subd. 3, paragraph (a), clause (4)): An election judge may not sign a proof of residence oath vouching for any individual who appears in the precinct where the election judge is working.\nSection 2 (Minn. Stat. 201.061, subd. 3, paragraph (b)): The secretary of state shall provide a form for election judges to use in recording the number and identity of individuals for whom a voter signs proof-of-residence oaths on election day.\nSection 2 (Minn. Stat. 201.061, subd. 3, paragraph (c)): The form must be maintained as required by section 204B.40 and is public information.\nSection 2 (Minn. Stat. 201.061, subd. 3, paragraph (d)): The secretary of state must publish guidance for residential facilities and residential facility employees on the vouching process and the requirements of this paragraph."
+}

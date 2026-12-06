@@ -1,0 +1,118 @@
+{
+  "politician_id": "90d2bd3f-818e-4c40-8987-854142ff31c8",
+  "findings": [
+    {
+      "id": "67fdf004c55a5c5e48221fbbced2b1c8fa5784f5fe4ab34ab51b3778f48335d1",
+      "kind": "own-words",
+      "url": "https://www.pbs.org/newshour/politics/hegseth-says-he-will-allow-troops-to-take-personal-weapons-onto-military-bases",
+      "date": "2026-04-02",
+      "date_precision": "day",
+      "passage": "\"Effectively, our bases across the country were gun-free zones,\" Hegseth said. \"Unless you're training or unless you are a military policeman, you couldn't carry, you couldn't bring your own firearm for your own personal protection onto post.\"",
+      "note": "Quoted in an AP story carried by PBS. He describes the earlier base rules as making bases gun-free zones, while announcing a memo letting troops carry personal firearms on base.",
+      "subjects": [
+        "carry a gun on military bases",
+        "gun-free zones"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-02T21:52:08.414Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "0710e534c4c2a380b9c178b2bdcb591e414b80f4353fecd27ba2faac8053f4f4",
+      "kind": "own-words",
+      "url": "https://www.foxnews.com/politics/pete-hegseth-signs-memo-opening-door-troops-carry-personal-firearms-bases",
+      "date": "2026-04-02",
+      "date_precision": "day",
+      "passage": "\"Again, the presumption is service members will be able to have their Second Amendment right on post,\" he said. \"Not all enemies are foreign, nor are they all outside our borders. Some are domestic. Confirming your God-given right to self-protection is what I'm signing into action today, and I'm proud to do so.\"",
+      "note": "Quoted in a Fox News story. He ties the base-carry memo to the Second Amendment and a right to self-protection.",
+      "subjects": [
+        "carry a gun on military bases",
+        "Second Amendment rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-02T21:52:08.414Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3768bcedc55d1665d6c80b63edc587141ccd023fa2ea8dfeba84ceecdf2c5755",
+      "kind": "record",
+      "url": "https://www.foxnews.com/politics/pete-hegseth-signs-memo-opening-door-troops-carry-personal-firearms-bases",
+      "date": "2026-04-02",
+      "date_precision": "day",
+      "act": "signed",
+      "motion": "Defense Department memo directing base commanders to allow requests to carry privately owned firearms, presumed necessary for personal protection",
+      "note": "He signed a memo directing installation commanders to allow troops to request to carry privately owned firearms on base, with a presumption the request is for personal protection. Per news reports, denials must be in writing and firearms must still be registered. The news report is the source; the official memo page was blocked.",
+      "subjects": [
+        "carry a gun on military bases",
+        "carry permits"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-02T21:52:08.414Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f421848ebc6b58b5dba0a5d74a614d10d1f0524100703cb8cead9151df771793",
+      "kind": "own-words",
+      "url": "https://www.thedailybeast.com/pentagon-pete-hegseth-takes-time-out-of-trumps-war-to-address-nra/",
+      "date": "2026-04-20",
+      "date_precision": "day",
+      "passage": "Hegseth assured concerned gun owners \"those dark days are over.\"",
+      "note": "A news story's summary line quoting a short phrase from his video message to NRA members; the story also quotes him confirming members' \"God-given rights\" to bear arms. The full text is paywalled, so only these phrases were read.",
+      "subjects": [
+        "Second Amendment rights",
+        "general statement on gun rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-02T21:52:08.414Z",
+        "method": "webfetch"
+      }
+    }
+  ],
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "carry a gun on military bases",
+        "Second Amendment rights",
+        "gun-free zones",
+        "troops carrying personal firearms",
+        "assault-style weapons",
+        "background checks",
+        "red flag orders",
+        "carry permits"
+      ],
+      "places": [
+        "On the Record (0 appearances)",
+        "blocked: https://www.war.gov/News/Releases/ (403; no own-page reviewed)",
+        "blocked: https://www.aflcmc.af.mil/NEWS/Article/4451297/hegseth-authorizes-off-duty-service-members-to-carry-private-firearms-on-instal/ (access denied)",
+        "not reviewed: https://ballotpedia.org/Pete_Hegseth (returned a placeholder response, no page text read)",
+        "news search: Hegseth plus Second Amendment and base carry (AP via PBS, Fox News, Daily Beast read)",
+        "congress.gov: not applicable, he is an executive-branch official with no sponsorships",
+        "nothing on the subject for bans on firearm types, background checks, red-flag orders, ghost guns, pistol-brace rule, permitless carry, or National Firearms Act repeal"
+      ],
+      "found": 4,
+      "at": "2026-12-02T21:52:08.414Z",
+      "by": "source-collector"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "id": "ME-LD-1011-2023",
+  "scope": "state:me",
+  "title": "LD1011 (131st Legislature (2023-2024)): An Act Requiring The Reporting Of Stolen Firearms",
+  "urls": [
+    "https://legislature.maine.gov/legis/bills/display_ps.asp?LD=1011&snum=131",
+    "https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=HP0647&item=1&snum=131"
+  ],
+  "version": "as-filed",
+  "sponsors": [
+    {
+      "name": "Vicki Doudera",
+      "role": "prime",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Anne Carney",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "0b0e2f33-d54b-486b-abe8-70c30b7c33eb"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "Open States bulk data (Maine) (gun-policy Stage 5, Maine); operative text read by a Sonnet fill agent from the official Maine text (Introduced, official copy, https://www.mainelegislature.org/legis/bills/getPDF.asp?paper=HP0647&item=1&snum=131; sha256 0661300d69af738f85930d440741a4a4fbec41bf25ec4f605c257b8958ec51d5)",
+    "fetched_at": "2026-12-01T20:53:42.175823Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-gun-policy/stage5/legiscan/texts/ME-LD-1011-2023.introduced.pdf",
+      "sha256": "0661300d69af738f85930d440741a4a4fbec41bf25ec4f605c257b8958ec51d5"
+    },
+    "note": "Introduced bill (LD 1011, H.P. 647, March 7, 2023). No votes are recorded in the file."
+  },
+  "operative_text": "Sec. 1 (15 MRSA §455-B, sub-§1): 1. Requirement. The owner of a firearm shall report the loss or theft of the firearm to a local law enforcement agency in the jurisdiction in which the loss or theft occurred within 72 hours of the time the owner knew or reasonably should have known that the firearm had been lost or stolen. This subsection does not apply for the loss or theft of an antique firearm, as defined in 18 United States Code, Section 921(a)(16) as in effect on June 25, 2022.\nSec. 1 (15 MRSA §455-B, sub-§2): 2. Civil penalties. The following penalties apply to violations of this section. A. A person who violates subsection 1 commits a civil violation for which a fine of not less than $100 and not more than $500 may be adjudged. B. A person who violates subsection 1 after having been adjudicated as having committed 2 or more civil violations or for engaging in substantially similar conduct to that contained in this subsection in another jurisdiction within the previous 10-year period commits a Class E crime."
+}

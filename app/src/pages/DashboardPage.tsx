@@ -647,9 +647,9 @@ export default function DashboardPage() {
           </p>
           <div className="grid grid-cols-2 gap-3">
             {FEATURES.map((f) => {
-              const featureUrl = accessToken
-                ? `${f.baseUrl}#access_token=${accessToken}`
-                : f.baseUrl;
+              // A plain link: the app restores sign-in from the shared
+              // cookie (audit F6-05).
+              const featureUrl = f.baseUrl;
               return (
               <a
                 key={f.name}

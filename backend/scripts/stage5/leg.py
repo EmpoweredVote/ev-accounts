@@ -3,6 +3,9 @@
 
 usage: python3 -I scripts/stage5/leg.py A|B --profile <topic-profile.json> --state xx --state-name <Name>
                                         [--answer <file> | --say "<the runner's words>"] [--worktree <dir>] [--cap N] [--print]
+       python3 -I scripts/stage5/leg.py job --card federal|round|finish|<card.md> --profile <topic-profile.json>
+                                        (--state xx | --unit federal) [--name <round name>] [--ids <file>] [--why <file>]
+                                        [--batch <name>] [--answer <file> | --say "<words>"] [--worktree <dir>] [--cap N] [--print]
        python3 -I scripts/stage5/leg.py sessions --profile <topic-profile.json> --state xx
        python3 -I scripts/stage5/leg.py log "<one line>"        (run by the slim session itself)
 
@@ -24,7 +27,21 @@ needs the runner, then ends with one last line, which this tool turns into its e
 message. --say "<words>" does the same from the command line: it files the words, exactly as given, as the next
 `ANSWER-<leg>-<n>.md` and resumes (one desk step, not two). On `STOP question` and `STOP write` the file the leg named
 is printed above the last line, so the desk does not spend a step opening it. The session id and every run are kept in <stage5>/<xx>/desk/leg-<leg>.json.
-`sessions` prints `--session <transcript>` for every session of every leg on file, for close_state.py.
+`sessions` prints `--session <transcript>` for every session of every leg on file, for close_state.py, and, inside a
+leg, the running session too (its id is in STAGE5_LEG_SESSION; leg-<leg>.json gets it only when it ends). Never guess
+a transcript by date: the newest one in the project folder can be another session's (Minnesota 2026-12-03, 6.44M
+units read from the desk's own).
+
+🔴 A leg commits on the branch its worktree holds (Minnesota 2026-12-03: 256 files on a spec branch with an open pull
+request). So a leg (A, B or a job) starts only on a branch of its own: never master, main or a detached HEAD, and never a branch
+with an open pull request, unless that pull request is the state's own (its branch names the state).
+
+`job` (ruling 2026-12-03: every Stage 5 run is slim) runs any other run the same way, under the same rules, cap,
+hand-over and STOP lines: `--card federal` (run_setup and run_state with --unit federal, to the write preview),
+`round` (run_state --round <--name>, with --ids/--why, to the preview), `finish` (late bills, held people, their
+batch), or a card file of your own. The card is templates/stage5-job-<card>.md with its slots filled, saved as
+<stage5>/<xx>/CARD-<job>.md (xx = us for federal); the job's name (federal, round-<name>, finish, or the file's
+name) takes the place of A or B in every file name and in its DONE line.
 
 The size cap (2026-11-14). A slim session starts small but nothing clears it, so every step re-reads all the steps
 before it: Tennessee's leg A grew from 14,000 to 322,000 tokens over 159 steps, leg B to 233,000 over 152. So a leg
@@ -45,13 +62,15 @@ desk session, on the runner's yes. That guard covers those tools only; see noWri
 import datetime, glob, json, os, re, subprocess, sys, uuid, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir
 from _args import opt, positional
+from _login import claude_env
 from session_card import load_profile
 import stage5_usage as U
 
-USAGE = 'leg.py A|B --profile <json> --state xx --state-name <Name> [--answer <file> | --say "<the runner\'s words>"] [--worktree <dir>] [--cap N] [--print]   |   leg.py sessions --profile <json> --state xx   |   leg.py log "<line>"'
+USAGE = 'leg.py A|B --profile <json> --state xx --state-name <Name> [--answer <file> | --say "<the runner\'s words>"] [--worktree <dir>] [--cap N] [--print]   |   leg.py job --card federal|round|finish|<card.md> --profile <json> (--state xx | --unit federal) [--name <round>] [--ids <file>] [--why <file>] [--batch <name>] [...]   |   leg.py sessions --profile <json> --state xx   |   leg.py log "<line>"'
 HERE = os.path.dirname(os.path.abspath(__file__))
 TOOLS = 'Bash,Read,Write,Edit,WebFetch,WebSearch'
-LAST = re.compile(r'^(DONE [AB]|STOP (question|write|approve|blocked|handover) .+)$')
+JOBS = ('federal', 'round', 'finish')
+LAST = re.compile(r'^(DONE [A-Za-z0-9][A-Za-z0-9-]*|STOP (question|write|approve|blocked|handover) .+)$')
 CODES = {'DONE': 0, 'question': 10, 'write': 11, 'approve': 11, 'blocked': 12, 'handover': 13}
 ROOTS = ['~/.claude/projects', '~/.claude-ev/projects']
 CAP, MIN_TURNS, MAX_HANDOVERS = 100000, 8, 12
@@ -89,6 +108,59 @@ def log_line():
     return 0
 
 
+def job_name(job, xx):
+    """The job's name: it stands where A or B stands in every file name and in its DONE line."""
+    rnd = opt('--name') or ''
+    if job == 'round' and not re.fullmatch(r'[a-z0-9][a-z0-9-]*', rnd): raise SystemExit('--card round needs --name <round name> (lower case, a new name each round)')
+    if job == 'federal' and xx != 'us': raise SystemExit('--card federal goes with --unit federal')
+    name = {'federal': 'federal', 'finish': 'finish', 'round': f'round-{rnd}'}.get(job) or re.sub(r'[^a-z0-9-]+', '-', os.path.splitext(os.path.basename(job))[0].lower()).strip('-')
+    if not name or name in ('a', 'b'): raise SystemExit(f'a job needs a name other than A or B (got {job!r})')
+    return name
+
+
+def job_card(job, name, prof, xx, wt, out):
+    """Fill a job card's slots and save it at `out`. Exit, writing nothing, when a slot stays unfilled."""
+    S = prof['stage5'].rstrip('/'); rnd = opt('--name') or ''
+    src = os.path.join(wt, '.claude', 'skills', 'season-topic-prep', 'templates', f'stage5-job-{job}.md') if job in JOBS else os.path.abspath(job)
+    if not os.path.exists(src): raise SystemExit(f'no card at {src}')
+    ids, why = (os.path.abspath(opt(k)) if opt(k) else '' for k in ('--ids', '--why'))
+    for f in (ids, why):
+        if f and not os.path.exists(f): raise SystemExit(f'{f} does not exist')
+    slots = {'PROFILE': os.path.abspath(opt('--profile')), 'S': S, 'xx': xx, 'UNIT': '--unit federal' if xx == 'us' else f'--state {xx}',
+             'DESK': f'{S}/{xx}/desk', 'JOB': name, 'ROUND': rnd, 'IDS': f' --ids {ids}' if ids else '', 'WHY': f' --why {why}' if why else '',
+             'BATCH': opt('--batch') or f'{xx}-01', 'BACKEND': os.path.join(wt, 'backend'), 'TOPIC': prof['topic_key']}
+    text = open(src).read()
+    for k, v in slots.items(): text = text.replace('{{' + k + '}}', v)
+    if '{{' in text: raise SystemExit(f'unfilled slot in {src}: {re.search(r"{{[^}]*}}", text).group(0)}. Nothing started.')
+    os.makedirs(os.path.dirname(out), exist_ok=True); open(out, 'w').write(text)
+
+
+def git_branch(wt):
+    if os.environ.get('STAGE5_TEST_BRANCH'): return os.environ['STAGE5_TEST_BRANCH']   # check_tools.py only
+    r = subprocess.run(['git', '-C', wt, 'branch', '--show-current'], capture_output=True, text=True)
+    return r.stdout.strip() if r.returncode == 0 else ''
+
+
+def open_prs(wt, branch):
+    """Open pull requests from this branch, as [(number, head)]; None when `gh` cannot say."""
+    r = subprocess.run(['gh', 'pr', 'list', '--head', branch, '--state', 'open', '--json', 'number,headRefName'], cwd=wt, capture_output=True, text=True)
+    if r.returncode: return None
+    try: return [(p['number'], p['headRefName']) for p in json.loads(r.stdout or '[]')]
+    except ValueError: return None
+
+
+def branch_refusal(wt, xx, branch, prs_of):
+    """Why a leg must not start on this worktree's branch, or ''. A leg commits on whatever branch it is on."""
+    fix = f'Give the leg a branch of its own: git -C {wt} switch -c stage5-<topic>-{xx} (or a fresh worktree on one).'
+    if branch in ('', 'master', 'main'): return f'REFUSED: the worktree is on {branch or "a detached HEAD"}, and a leg commits there. {fix}'
+    prs = prs_of(wt, branch)
+    if prs is None: print(f'⚠ could not ask GitHub whether {branch} has an open pull request; going on.', file=sys.stderr); return ''
+    mine = re.search(rf'(^|[-_/]){re.escape(xx)}([-_/]|$)', branch)
+    if prs and not mine:
+        return f"REFUSED: {branch} has an open pull request (#{prs[0][0]}) that is not this state's, and a leg commits on it. {fix}"
+    return ''
+
+
 def last_line(text):
     """(exit code, line) from a leg's reply: the last non-empty line must be one of the lines the rules list."""
     lines = [l.strip().strip('`') for l in (text or '').strip().splitlines() if l.strip().strip('`')]
@@ -101,22 +173,34 @@ def main():
     if len(sys.argv) > 1 and sys.argv[1] == 'log': return log_line()
     leg = positional(1, USAGE)[0]
     prof = load_profile(os.path.abspath(opt('--profile', required=True, usage=USAGE)))
-    xx = opt('--state', required=True, usage=USAGE).lower(); S = prof['stage5'].rstrip('/'); desk = f'{S}/{xx}/desk'
+    unit = opt('--unit') if leg == 'job' else None
+    if unit not in (None, 'federal'): raise SystemExit(f'--unit is "federal" (a state is --state xx), not {unit!r}')
+    if unit and opt('--state'): raise SystemExit('give --unit federal or --state xx, not both')
+    xx = 'us' if unit else opt('--state', required=True, usage=USAGE).lower(); S = prof['stage5'].rstrip('/'); desk = f'{S}/{xx}/desk'
     if leg == 'sessions':
-        out = []
+        ids = []
         for L in 'AB':
             f = f'{desk}/leg-{L}.json'
             if not os.path.exists(f): continue
-            st = json.load(open(f))
-            for sid in st.get('sessions') or [st['session_id']]:
-                p = U.find_session(sid, ROOTS)
-                if not p: raise SystemExit(f'leg {L}: no transcript on this machine for session {sid}')
-                out += ['--session', p]
+            st = json.load(open(f)); ids += [(L, s) for s in st.get('sessions') or [st['session_id']]]
+        live = os.environ.get('STAGE5_LEG_SESSION')   # the running leg session: on file only once it ends
+        if live and live not in [s for _, s in ids]: ids.append(('this', live))
+        out = []
+        for L, sid in ids:
+            p = U.find_session(sid, ROOTS)
+            if not p: raise SystemExit(f'leg {L}: no transcript on this machine for session {sid}')
+            out += ['--session', p]
         if not out: raise SystemExit(f'no leg on file in {desk}')
         print(' '.join(out)); return 0
-    leg = leg.upper()
-    if leg not in ('A', 'B'): raise SystemExit(USAGE)
     wt = os.path.abspath(opt('--worktree') or os.path.join(HERE, '..', '..', '..'))
+    job = opt('--card', required=True, usage=USAGE) if leg == 'job' else None
+    if job: leg = job_name(job, xx)
+    else:
+        leg = leg.upper()
+        if leg not in ('A', 'B'): raise SystemExit(USAGE)
+    if '--print' not in sys.argv:
+        why = branch_refusal(wt, xx, git_branch(wt), open_prs)
+        if why: raise SystemExit(why)
     state_file = f'{desk}/leg-{leg}.json'; state = json.load(open(state_file)) if os.path.exists(state_file) else None
     answer = opt('--answer'); cap = int(opt('--cap') or prof.get('slim_cap') or CAP); card = f'{S}/{xx}/CARD-{leg}.md'
     say = opt('--say')
@@ -166,6 +250,8 @@ def main():
         if state and state.get('last', '').startswith('DONE'): raise SystemExit(f'leg {leg} is already DONE for {xx} ({state_file}). Remove that file to run it again.')
         if state: raise SystemExit(f'leg {leg} was already started for {xx} and stopped with "{state.get("last")}". Resume it with --answer <file>.')
         os.makedirs(desk, exist_ok=True)
+        if job: job_card(job, leg, prof, xx, wt, card); cmd, sid = fresh(opening())
+    if not answer and not job:
         name = opt('--state-name', required=True, usage=USAGE)
         r = subprocess.run([sys.executable, '-I', os.path.join(HERE, 'session_card.py'), leg, '--profile', os.path.abspath(opt('--profile')), '--state', xx,
                             '--state-name', name, '--worktree', wt, '--out', card], capture_output=True, text=True)
@@ -175,7 +261,7 @@ def main():
         print(' '.join(c if len(c) < 200 else f'<{len(c):,} characters: the card and the slim rules>' for c in cmd)); return 0
     handovers = 0
     while True:
-        env = dict(os.environ, STAGE5_NO_DB_WRITE='1', STAGE5_LEG_SESSION=sid, STAGE5_LEG_CAP=str(cap), STAGE5_LEG_LOG=f'{desk}/LOG-{leg}.md')
+        env = claude_env(dict(os.environ, STAGE5_NO_DB_WRITE='1', STAGE5_LEG_SESSION=sid, STAGE5_LEG_CAP=str(cap), STAGE5_LEG_LOG=f'{desk}/LOG-{leg}.md'))
         started = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds'); t0 = time.monotonic()
         p = subprocess.run(cmd, cwd=os.path.join(wt, 'backend'), capture_output=True, text=True, env=env)
         try: res = json.loads(p.stdout)

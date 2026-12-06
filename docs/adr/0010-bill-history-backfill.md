@@ -1,0 +1,335 @@
+---
+status: accepted
+---
+
+> **Decided 2026-12-04.** Placement and the former-member rule were decided by Chris Andrews on
+> 2026-12-04 (Task 1.2, `.planning/research/bill-history/backfill-size.md`, local planning folder).
+> Chris also ruled on 2026-12-04 that **Open States is the preferred source because it is open source**;
+> § 3 follows from that. (The task brief had said the opposite: LegiScan rows never overwritten.)
+> The rest was written as Task 1.3 of the bill-history build-out
+> (`.planning/todos/2026-12-03-bill-history-00-INDEX.md`) and is accepted when this file merges.
+> The Open States importer (Task 3.1), the WA overlap check (3.2), the loads (3.3, 4.x) and the
+> legislature roll calls (5.x) carry it out; none of them is built yet. Schema facts below were read from
+> the production catalog on 2026-12-04. Re-read before relying on one.
+>
+> **Amended 2026-12-05 (Chris Andrews, Task 3.5): a record follows the official.** A former legislator who
+> still holds an elected office we track, at any level, gets their legislative votes and sponsorships
+> loaded, through a trusted id like anyone else (§ 5). "Former members we do not hold" below now means
+> people with no politician row we track in office.
+>
+> **Amended 2026-12-05 (Chris Andrews, task 4.IN-b): LegiScan from disk where it holds more.** Where a LegiScan
+> dataset already saved on disk holds clearly more than Open States for a closed session (Indiana 2017–2023: 2–15
+> times the roll calls), that session is loaded from the dataset folder, not from Open States. See § 3,
+> "Sessions loaded from LegiScan datasets on disk".
+>
+> **Amended 2026-12-05 (Chris Andrews, task 5.b): a legislature's own roll calls fill a session, behind a two-source
+> gate.** `<st>-legislature` never holds a session or writes a bill; it fills only the roll calls the session's
+> holder lacks. Every load is gated by a second source, chosen in a ruled order, and any disagreement stops that
+> session until the legislature's own page settles it. See § 4, "Loading a legislature's roll calls".
+
+# Bill history from Open States: where it lives and how it meets LegiScan
+
+Season 3 research needs each sitting state legislator's record for as long as they have served. The
+database holds only the two LegiScan sessions per state that the weekly job loads (about 2023–2026, 32
+states). The rest of the history comes from the free Open States bulk dump.
+
+Two sources now describe the same bills. They name them differently, they number sessions differently,
+and they sometimes disagree. This record says where the history goes, how a bill from one source is
+recognised in the other, which source wins, and how votes reach the right person.
+
+We decided: **the history goes into the existing tables with `source = 'openstates'`; a session belongs
+to exactly one source; Open States is the preferred source and LegiScan fills only what it lacks;
+the two never mix inside one session; votes and sponsors attach only through a trusted
+Open States person id; former members we do not hold are not stored; party is never read.**
+
+## 1. Where history lives
+
+- The same production tables: `essentials.legislative_sessions`, `legislative_bills`,
+  `legislative_bill_cosponsors`, `legislative_votes`.
+- Window: every Open States session from **2017** that starts before the first session LegiScan holds
+  for that state. For the 14 annual-session states (AZ CO FL HI ID IN KY MD MS MO OR SD UT VA) that
+  includes 2023–24. The sessions LegiScan holds then move to Open States state by state (§ 3).
+  Going back further is a per-state decision for Task 2.8's target list, not a change
+  to this record.
+- Every bill in a loaded session is stored. Votes and cosponsorships are stored only for people we hold
+  (§ 5).
+- Expected size: about **4.4 GB** (464k bills, 669k cosponsor rows, 7.95M member votes). The database
+  was 39.9 GB on 2026-12-04, against a 50 GB guide for Small compute.
+
+Rejected: a separate history schema (same disk cost, and every reader must know two places), and files
+only (the local disk is 98% full, one machine only, and the database never holds the record).
+
+## 2. Ids and the cross-source key
+
+### Ids each source writes
+
+| Table | Column | LegiScan writes | Open States writes |
+|---|---|---|---|
+| `legislative_sessions` | `external_id` | the LegiScan session id, bare (`2037`) | **`openstates:<identifier>`** (`openstates:2017-2018`, `openstates:2019s1`) |
+| `legislative_bills` | `external_id` | `legiscan-<bill_id>` | the Open States bill id, `ocd-bill/<uuid>` |
+| `legislative_votes` | `external_vote_id` | `legiscan-<roll_call_id>` | the Open States vote id, `ocd-vote/<uuid>` |
+| all three | `jurisdiction` | lowercase state name (`washington`) | the same |
+
+The session prefix is required. Both unique keys are `(external_id, jurisdiction)`, and LegiScan session
+ids are four-digit numbers that look like years (California 2023–24 is `2016`). A bare Open States
+identifier `2016` would collide with it.
+
+Never the made-up numbers from `convert.py` (ADR 0009 § 5).
+
+### Recognising one bill in both sources
+
+LegiScan and Open States give the same bill different ids, so the unique key cannot see a duplicate.
+**The cross-source key is: state + matched session + normalised bill number.**
+
+- **Normalised bill number:** upper case; remove spaces, dots and hyphens; split into the letter prefix
+  and the number; drop leading zeros from the number. `HB 1234`, `HB1234` and `H.B. 1234` all become
+  `HB|1234`. LegiScan writes some states with padded numbers (Florida `S0580`), which becomes `S|580`.
+- **Prefix spellings differ between sources in some states** (for example `S` against `SB`). A
+  per-state alias list lives in the importer's code. An alias enters it only when the overlap check
+  for that state (§ 3) shows the pairs it creates are one-to-one. It is never guessed.
+- The key is computed in code, after reading one session's bills by `session_id` (§ 7). No column or
+  expression index holds it.
+
+### Matching sessions
+
+The two sources split sessions differently, and our LegiScan session rows hold no dates: only a name of
+the form `2023-2024 Washington Regular Session` and the LegiScan id.
+
+- **Sessions are matched in a reviewed file, not at run time.** `backend/data/bill-history/session-crosswalk.tsv`
+  holds one row per Open States session the backfill touches: state, Open States identifier, its
+  classification (primary or special), start and end year, the LegiScan session id it matches (or
+  `none`), and which source holds the session in the database (`openstates` or `legiscan`, with a note
+  saying why when it is `legiscan`).
+- A row is matched when the state, the start and end years, and the primary/special class agree. A
+  special session also needs the same ordinal (first, second …) or the same dates. Anything else is
+  `none` with a note.
+- Each state's load PR adds its rows to the file. The importer refuses a session that has no row.
+- Special sessions are sessions in their own right. They are never folded into the regular session of
+  the same year.
+
+## 3. Precedence
+
+**Open States is the preferred source** (Chris, 2026-12-04). It is open source: its data and code are
+public, anyone can check or correct them, and it carries no query cap. LegiScan is a closed service
+capped at 10,000 queries a month, shared with production, and its links to people were made by name
+(ADR 0009). ADR 0009 already makes the Open States person id the primary id for state legislators.
+
+**A session belongs to exactly one source.** Rows of two sources never mix inside one session, so a
+reader never has to choose between two copies of one bill or one vote.
+
+- **Sessions LegiScan does not hold** (everything before 2023, and 2023–24 in the annual-session
+  states): Open States, from the start.
+- **Sessions LegiScan holds today (about 2023–2026):** they move to Open States one state at a time.
+  For each state:
+  1. The overlap check (Task 3.2 for WA, then once per state) compares the two sources for that
+     session and writes a report: bills matched, bills in only one source, and for matched bills each
+     member vote that differs (same person, same bill, same date, different position). Differences are
+     logged and counted, never resolved by picking a value row by row.
+  2. If the check shows Open States holds the session as well as LegiScan does, or better, one
+     migration deletes that session's LegiScan bills, votes and cosponsors and records their counts in
+     its header; the Open States importer then loads it. The crosswalk row is marked `openstates`.
+  3. If Open States is clearly worse for that session (for example no member votes: MO, PR, MA before
+     2025), the session stays LegiScan and the crosswalk row says why.
+  - 🔴 **A swap never loses data we hold** (Chris, 2026-12-05). "As well as LegiScan, or better" means
+    every LegiScan roll call and member vote of the session is also in what replaces it: in Open States,
+    or filled from the legislature's own site (`<st>-legislature`, § 4), or fixed upstream in Open
+    States. Until then the session stays LegiScan, even when Open States also holds rows LegiScan lacks.
+    WA 2023-24 is the first case: Open States lacks 3,463 committee votes and has no person id for 4
+    members' votes; it holds 87 floor votes and 7 members' votes LegiScan lacks (Task 3.2).
+- **Sessions loaded from LegiScan datasets on disk** (amendment 2026-12-05, task 4.IN-b). Research saved real
+  LegiScan dataset ZIPs, unzipped, under `.planning/research/legiscan-cache/datasets/<ST>-<session_id>/`. Where
+  one holds clearly more than Open States for a closed session, the session is LegiScan's, from that folder:
+  - `scripts/bill-history/legiscan-disk-import.ts` loads it. **No LegiScan API call and no counted query.** It
+    refuses a folder whose LegiScan `hash.md5` differs from the saved dataset list, a made-up session id, a
+    session with no crosswalk row held by `legiscan`, and a session the weekly job owns (it has a
+    `legiscan_dataset_state` row). It never writes that table, so the weekly job never sees these sessions; the
+    weekly job only ever picks a state's two newest regular sessions anyway.
+  - Rows are the weekly importer's rows (`source = 'legiscan'`, `legiscan-<bill_id>`, `legiscan-<roll_call_id>`,
+    bare session id), written by the same writer as Open States (one transaction per session, read back before
+    COMMIT). No committees: the weekly importer's committee upsert would move current committees onto the old
+    session.
+  - People attach only through a trusted `legiscan` row already in the id map. The loader never pairs or writes
+    ids; it lists the people it skipped and whether our seat history could pair them. That list is a lead for a
+    reviewed migration, never a link: in Indiana it offered two namesakes (a father matched to the son, and to
+    the daughter, who hold his old seat now), refused in `CA_0524`.
+  - Before a load, the session is compared with Open States (`overlap-check.ts --legiscan-emit`), and every
+    disagreement is settled on the official roll call (Chris, 2026-12-05: check them all before loading). Indiana
+    2017–2023: 2,639 roll calls in both, 71,978 member votes compared, 20 disagree; comparing every member on the
+    34 roll calls where the sources differ found 40. All 34 official House roll calls, read as page images,
+    agree with Open States in all 40, not LegiScan (as 4 of 4 did on Indiana 2025).
+  - A value the official roll call contradicts is corrected from it, never from the other source:
+    `backend/data/bill-history/legiscan-corrections.tsv` lists each one (roll call, member, LegiScan's value, the
+    official value and tally, the official PDF). The loader applies it with `--corrections` and refuses a row
+    that no longer matches its dataset or matches nothing. The rows keep `source = 'legiscan'`.
+  - ⚠ The check reaches only roll calls both sources hold. In Indiana 2017–2023, 1.3% of paired roll calls
+    (34 of 2,639) carried a LegiScan error, all in the House; most LegiScan roll calls have no Open States
+    twin and are unchecked.
+- **The current session stays on LegiScan's weekly feed for now.** The Open States dump is monthly, so
+  it lags the live session by up to a month. Whether to replace the weekly LegiScan job with an Open
+  States feed is a separate decision; until it is made, the current session is LegiScan's and moves to
+  Open States after it closes, by the steps above.
+- **The LegiScan importer never loads a session the crosswalk marks `openstates`.** Task 3.1 adds that
+  check to `src/lib/legiscan/refresh.ts`, so the weekly job cannot re-create rows the swap deleted.
+- **Each importer changes only its own rows.** Upserts conflict only on the importer's own ids, and
+  every `DO UPDATE` carries `WHERE <table>.source = '<its source>'`. A swap is done by a migration,
+  never by one importer overwriting the other's rows.
+- **Disk IO of a swap.** Deleting a session's LegiScan votes reads them by `session_id`
+  (`idx_leg_votes_session`). One state's two sessions at a time, with a size and IO check after each
+  (§ 7).
+- Cosponsor rows have no `source` column. They take their source from their bill. Each importer writes
+  cosponsors only on its own bills, so the bill is a reliable record of where a cosponsor row came from.
+
+## 4. The `source` values
+
+| Value | Written on | Meaning |
+|---|---|---|
+| `openstates` | sessions, bills, votes | loaded from the Open States bulk dump |
+| `<st>-legislature` (`wa-legislature`, `ut-legislature`) | votes only | read from the legislature's own site (Task 5.x), for roll calls the session's holder lacks (Task 5.b) |
+
+- `<st>` is the lowercase two-letter state code, the same form as the state member id types in
+  ADR 0009 (`mn-lrl`, `ga-member`).
+- A `<st>-legislature` roll call attaches to the bill of the source that holds the session. Its
+  `external_vote_id` is the legislature's own vote address, prefixed `<st>-legislature:`.
+
+### Loading a legislature's roll calls (amended 2026-12-05, task 5.b)
+
+The reader (`fetch-legislature-rollcalls.ts`) writes a supplement per session; the loader is
+`scripts/bill-history/legislature-import.ts` (`src/lib/openstates/legislatureHistory.ts`).
+
+- **A legislature never holds a session.** Each session has one holder in `session-crosswalk.tsv` (`openstates` or
+  `legiscan`), loaded first by its own importer. Each supplement roll call is paired with the holder's roll calls
+  (bill, date, chamber, tally: `rollCallPairing.ts`, the overlap check's passes). A paired roll call is compared and
+  never written; the holder's row stays the stored row. A roll call the holder lacks is written as
+  `<st>-legislature` votes on the holder's bill: a **fill**. No session row, bill or cosponsor is ever written, and a
+  supplement bill the holder does not have exactly once is refused and listed. This keeps "one copy of each roll
+  call" (§ 3) while letting the official record add what the holder lacks.
+- **The gate (Chris, 2026-12-05): every load is checked against a second source, and any disagreement stops that
+  session's load** until the legislature's own page settles it. It stops on: a member voting differently on a paired
+  roll call; a member one side lists and the other lacks when both sides know that person; a pair found only by
+  "totals differ"; a fill within 3 days of an unpaired holder roll call of the same bill and chamber (a possible
+  second copy). A settled value is recorded in `backend/data/bill-history/legislature-settled.tsv` (roll call,
+  member, both values, the official value, the page, the date read). The official value being the supplement's lets
+  the session go on (a LegiScan value loaded from disk is then corrected in `legiscan-corrections.tsv`); its being the
+  holder's means our reader is wrong, and the session stays stopped until the reader is fixed. An unused settled row
+  stops the gate too.
+- **The second source, in this order (Chris, 2026-12-05):** (1) the state's own structured data, read by machine
+  (Utah's per-bill data file, South Dakota's `/api/`, California's PUBINFO, Mississippi's history XML); (2) the
+  state's own pages or PDFs, through our readers; (3) LegiScan only where neither exists, each disagreement settled
+  on the official page by hand. In practice: Utah's data file holds tallies only, so its member-level check is the
+  holder's LegiScan rows; Massachusetts publishes no member votes in structured form, so its member-level check is
+  the LegiScan dataset on disk. Both official documents of each roll call (the bill's vote list and the roll call's
+  own page) must already agree on the tally before the reader keeps it (Task 5.x).
+- **A roll call no second source holds at member level** loads when the two official documents agree on its tally,
+  and the run lists it (Chris, 2026-12-05).
+- **People never link by name.** `convert.py --labels-only` writes, beside each supplement, how each printed label
+  is linked to an Open States person, with the supplement's and `name_overrides.json`'s sha256 (a stale file is
+  refused). The loader accepts only: a hand-checked override; Open States' own link of the label in that session
+  (`dump_link`); the roster rule (family name and initial fit exactly one roster member); and (Chris, 2026-12-06) a
+  `bridge`, Open States' link of the same label in the sessions either side, only when the roster rule on its own
+  names the same person (Utah 2025: the dump holds no votes, so every label is a bridge; 101 of 104 also pass the
+  roster rule, the other 3 are overrides). `dump_link`, roster and bridge links also need a membership seating the
+  person in that chamber during the session. No label is accepted when
+  another label of the session and chamber gives the same person. Then the Open States id goes through a trusted
+  `openstates` row of the id map (§ 5). Every other label is skipped and counted.
+- ⚠ **The gate is not the person check.** Both sides reach a politician by different ids, so a wrong link shows
+  whenever the two people ever voted differently on a paired roll call, but not between two members who voted
+  alike every time. The run reports, per label, whether a wrong link could have shown.
+- Re-runs upsert on the table's unique key, and the writer's `DO UPDATE` carries `WHERE source =
+  '<st>-legislature'`. `--apply` writes one session in one transaction and reads it back before COMMIT and after:
+  `<st>-legislature` rows and roll calls equal the plan, every other source's rows and the session's bills are
+  unchanged, and no `<st>-legislature` row of the session is outside the plan (such a row is refused, not deleted).
+  The holder importers' read-backs count their own rows and accept a legislature's fill beside them.
+- The values already in use stay as they are: `legiscan`, `house-clerk`, `voteview` and others. No
+  CHECK constraint lists the values. Code that filters by source names the values it reads.
+
+## 5. Member matching
+
+- Votes, the primary sponsor (`legislative_bills.sponsor_id`) and cosponsors attach to a politician
+  **only through an `openstates` row in `essentials.legislative_politician_id_map` with a trusted
+  `match_method`** (`seat`, `id_crosswalk`, `manual`), read through `loadMemberIds()`
+  (`backend/src/lib/memberIds.ts`). The weekly `member-ids` step fills the map. ADR 0009 is the rule.
+- **Never by name.** The surname matching inside `convert.py` is for the disk folders only. The
+  database importers do not use it, with one bounded exception (task 5.b, § 4 "Loading a legislature's roll
+  calls"): a legislature's printed label may reach an Open States person through a hand-checked override, Open
+  States' own link, the roster rule, or a bridge the roster rule confirms, each with a seating membership and no
+  other label giving that person. From the
+  Open States id on, the trusted id map is the only link, as for every other row.
+- **A record follows the official** (Chris, 2026-12-05). A former legislator who now holds another
+  elected office we track (a statewide office, Congress, a county or city seat) is held: give them a
+  trusted `openstates` id and, for a LegiScan session, a trusted `legiscan` id, and load their rows. A
+  seat match is impossible for them (they no longer hold the seat), so the id is `manual`: its `source`
+  names an official page that states the legislative service, read on a date (ADR 0009). A name match is
+  only a lead: in WA, 3 of 13 name matches were other people. First done for WA in `CA_0495` (Hobbs,
+  Kuderer, Rolfes, Pellicciotti, Randall, Baumgartner), loaded with `openstates-import.ts --only-people`
+  and `legiscan-member-fill.ts`.
+- **A person we do not hold is skipped** (Chris, 2026-12-04). No vote or cosponsor row is written for
+  them, with or without a printed name. This includes:
+  - a former member with no politician row;
+  - a person whose Open States id is only in a `name` row of the map;
+  - a vote Open States left without a person id (about 5.2M member votes from 2009 on).
+
+  The bill itself is still stored. A primary sponsor we do not hold leaves `sponsor_id` null.
+- Skipping is safe to undo. The dump keeps every person id. If a politician row and a trusted id are
+  added later, re-running the importer for that session adds their rows, because every write is an
+  upsert on the source's own ids.
+- Each run reports, per session, how many votes and sponsorships it skipped and why. A count that rises
+  for a sitting member is a gap in the id map, and Task ID-6's health check is where it gets fixed.
+- A reason not to store rows without a politician, beyond size: `legislative_votes` is unique on
+  `(politician_id, bill_id, session_id, external_vote_id)`. Postgres treats each null as distinct, so a
+  null-politician row would never conflict, and a re-run would duplicate it.
+
+## 6. Party
+
+The importer never reads or stores party. Open States carries party on people and memberships; the
+importer does not select those columns, and no table this record touches has a party column. This is
+the antipartisan rule.
+
+## 7. Disk IO
+
+`legislative_votes` is on the "never aggregate" list, and the backfill grows it by about 69%. Any job or
+script that reads these tables after the backfill reads by an index that **leads** with the column it
+filters on. On 2026-12-04 those are:
+
+| Table | Read by | Index |
+|---|---|---|
+| `legislative_votes` | `politician_id` | `idx_leg_vote` |
+| | `session_id` | `idx_leg_votes_session` |
+| | `roll_call_id` | `idx_leg_votes_roll_call_id` |
+| `legislative_bills` | `(external_id, jurisdiction)` | `uq_leg_bills_ext_juris` |
+| | `sponsor_id` | `idx_leg_bills_sponsor_introduced` |
+| | **`session_id`** | **none yet: Task 3.1 adds it** |
+| `legislative_bill_cosponsors` | `bill_id` | `uq_leg_bill_cosponsors` |
+| | `politician_id` | `idx_leg_bill_cosponsors_politician` |
+| `legislative_sessions` | `(external_id, jurisdiction)` | `uq_legislative_sessions_external_jurisdiction` |
+
+- A filter on `source` alone has no index and reads the whole table. Combine it with `session_id` or
+  `politician_id`.
+- The importer reads one session at a time. The overlap check reads each source's rows of one session
+  by `session_id`.
+- Row counts and sizes come from the catalog (`reltuples`, `pg_total_relation_size`), never from
+  `count(*)`.
+- `EXPLAIN` (never `ANALYZE`) before any new read on these tables. After adding a job that reads them,
+  run it once and check `extensions.pg_stat_statements`.
+- Before the first load, drop the two duplicate indexes: `idx_cosponsor` (same as
+  `uq_leg_bill_cosponsors`) and `idx_bill_ext` (same as `uq_leg_bills_ext_juris`). Together they hold
+  about 150 MB.
+- Load one state at a time, with a size check after each. If the database passes 45 GB before the
+  backfill ends, move to Medium compute rather than cut history.
+
+## Consequences
+
+- Task 3.1 builds the importer to these rules, with a migration that adds the `legislative_bills
+  (session_id)` index and drops the two duplicates, starts `session-crosswalk.tsv` with WA, and makes
+  the LegiScan refresh skip sessions the crosswalk marks `openstates`.
+- Moving the 2023–2026 LegiScan sessions to Open States adds per-state swap work (check, delete, load)
+  to the Phase 4 template. The swap roughly replaces rows rather than adding them, so it changes the
+  4.4 GB estimate little; the index churn from the delete is reclaimed by autovacuum, not returned to disk.
+- A later decision may replace the weekly LegiScan job with an Open States feed. That would end the
+  LegiScan query cap problem; this record does not decide it.
+- Readers that show a member's record (Stage 5 from Task 3.4, profiles) see both sources in one place.
+  They do not need to know which source a row came from, except to show it.
+- A sitting member's history is only as complete as the id map. A member with no trusted `openstates`
+  id has no backfilled record until the map is fixed.
+- Votes of former members who hold no office we track are absent, so a roll call's stored rows are not its full tally. The tally
+  lives in `yea_count` and `nay_count`, not in a count of rows.
+- Subject tags for the old bills are Task 1.4's decision, not this one.

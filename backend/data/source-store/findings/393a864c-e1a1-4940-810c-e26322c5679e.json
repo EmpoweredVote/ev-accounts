@@ -376,7 +376,55 @@
           "sha256": "649df6ef2a54a3031e1a606626a4f43ea179b8757d64426f5536b494b1059930"
         }
       }
+    },
+    {
+      "id": "21a84a87147a212b3b5cd4e1e04c0b46643acdf320338af001a38740aa468d18",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15611/39324",
+      "date": "2024-04",
+      "date_precision": "month",
+      "passage": "A Elections policy bill, which focuses on improved voter access and election transparency. It targets policy areas where the state can improve voter turnout and ensure that voters can push back on voting restrictions.",
+      "note": "From his own legislative newsletter, describing an elections policy bill the House passed in 2024. It speaks of voter access, turnout and pushing back on voting restrictions; it does not mention ID or citizenship proof.",
+      "subjects": [
+        "election laws in general",
+        "voter access and turnout"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:45:30.771Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "no-ID voters",
+        "mail-ballot ID",
+        "proof of citizenship to register",
+        "SAVE Act",
+        "election integrity laws in general",
+        "voter access"
+      ],
+      "places": [
+        "On the Record (0 appearances for this person, no unlinked name matches)",
+        "official House member page https://www.house.mn.gov/members/Profile/15611 and its newsletter items (2024 to 2026): only one touches elections, nothing on ID or citizenship proof",
+        "campaign site: none found by search (guessed addresses did not resolve)",
+        "blocked: https://ballotpedia.org/Josiah_Hill (403)",
+        "web news searches on name plus voter ID, photo ID, proof of citizenship, SAVE Act, election integrity: nothing naming him on the subject",
+        "https://ivoterguide.com/candidate/56766/race/12172/election/1249 (lead only: his answer to the photo-ID item is shown as unanswered)",
+        "sponsor list: covered by bulk bill data",
+        "status check: sitting member of House district 33B, term running to January 2027; 2026 general result not found"
+      ],
+      "found": 1,
+      "at": "2026-12-03T23:45:30.771Z",
+      "by": "source-collector"
+    }
+  ]
 }

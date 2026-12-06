@@ -232,6 +232,88 @@
         "fetched_at": "2026-11-19T22:31:30.325Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "acb6283b7a5931dc11a52b8806e02c6455c8fb78b60fc41afc9e379ea46b91ef",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF0173&ssn=0&y=2021",
+      "date": "2021-05-03",
+      "date_precision": "day",
+      "instrument_id": "MN-SF-173-2021",
+      "act": "nay",
+      "motion": "Senate Third reading Passed",
+      "gate_by_topic": {
+        "voting-rights": "none"
+      },
+      "note": "MN Senate, Senate Third reading Passed, 2021-05-03: nay (tally 34–32); census gate: none.",
+      "subjects": [
+        "photo ID required to vote in person and to register on election day",
+        "proof of identity and residence with absentee ballots",
+        "free voter identification card",
+        "provisional ballot with seven-day cure or sworn affidavit"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 3), 2021-05-03; official copy, https://www.revisor.mn.gov/bills/92/2021/0/SF/173/versions/3/ (Open States text id 90357275))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-SF-173-2021.v3.html",
+          "sha256": "02e3dc440c28c7b2a2e545052844344f035695cf98363081e9b2f70462839239"
+        }
+      }
+    },
+    {
+      "id": "2017e4462fae6ef08fc66903155e66b45f788cd48bfd82d95eb1af56752245c3",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF1064&ssn=0&y=2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-1064-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-SF-1064-2021 (Open States sponsor list): SF1064 (2021-2022 Regular): Voter registration and access improvement; voter intimidation prohibition; campaign finance system modernization; secret spending transparency and disclosure; redistricting fair principles creation; political contribution refund and campaign public subsidy programs repeal; appropriation.",
+      "subjects": [
+        "more documents accepted as proof of residence for election day registration",
+        "photo ID plus a bill or lease accepted as proof of residence",
+        "student photo ID accepted with a college housing list",
+        "proof-of-residence statement dropped from the absentee envelope"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0), 2021-02-15; official copy, https://www.revisor.mn.gov/bills/92/2021/0/SF/1064/versions/0/ (Open States text id 90358441))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-SF-1064-2021.v0.html",
+          "sha256": "9bb74a9d356bba6fc41bae9b1abe24561fae2400c63ae36baebc6d60ce521932"
+        }
+      }
+    },
+    {
+      "id": "39cb49e4e1d5daaea3e01375c90b5194b30b806b373f6474855862ff9d59ea2d",
+      "kind": "own-words",
+      "url": "https://www.mprnews.org/story/2021/05/03/senate-republicans-pass-voter-id-bill",
+      "date": "2021-05-03",
+      "date_precision": "day",
+      "passage": "“This bill makes it harder for Minnesotans to vote,” Frentz said. “We should not do things that make it harder to vote. People want to vote.”",
+      "note": "Quoted by MPR News in a story on the Senate floor debate over the photo-ID-to-vote bill; he spoke against it, citing hardship for disabled and elderly voters.",
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID requirement burden on voters"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:59:03.233Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -259,6 +341,32 @@
       ],
       "found": 1,
       "at": "2026-11-19T22:31:30.325Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "voters with no ID",
+        "ID with mail or absentee ballot",
+        "proof of citizenship to register or vote",
+        "non-citizen voting",
+        "election integrity laws"
+      ],
+      "places": [
+        "On the Record (0 appearances for this person)",
+        "official Senate member page https://www.mnsenate.gov/members/member_bio.html?mem_id=1224 (read; confirms Senator Nick A. Frentz, District 18, elected 2016, re-elected 2020, 2022, 2026; nothing on the subject)",
+        "https://www.ballotready.org/people/nick-frentz-c0bf1a94-c004-488a-984b-7c4447f62d90 (shows him as a candidate on the 2026 general-election ballot for Senate District 18)",
+        "https://ivoterguide.com/candidate/50471/race/34325/election/1498 (voter-guide questionnaire; the photo-ID item is marked unanswered)",
+        "blocked: https://ballotpedia.org/Nick_Frentz",
+        "campaign site: none found",
+        "news search on name plus voter ID, proof of citizenship, election integrity, absentee ballot (one 2021 floor-remarks story found)",
+        "sponsor list: covered by bulk bill data",
+        "not reviewed: Revisor bill pages and journals (skipped per brief, covered by bulk bill data)"
+      ],
+      "found": 1,
+      "at": "2026-12-03T23:59:03.233Z",
       "by": "source-collector"
     }
   ]

@@ -1,6 +1,8 @@
 # Standing rulebook — season topic prep
 
 Rulings that apply across topics. Read this file before every stage. A ruling here is applied, not re-argued.
+Read the parts your stage needs, not the whole file: SKILL.md "Before every stage" lists them, and a Stage 5
+coder's brief lists its own.
 The codebook (`docs/codebook/stance-and-quote-codebook.md`) still governs: where this file and the codebook
 disagree, the codebook wins and this file is fixed.
 
@@ -129,6 +131,13 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
 - **Date and source:** J1, 2026-10-20, Chris Andrews (`.planning/research/s3-prep-voting-rights/stage1/rulings.md`).
 - **Scope:** every topic.
 
+### Exposure — a gold-row person drawn into the test set
+- **Ruling:** a person with a gold row on the topic (`inform.stance_gold_labels`) who is drawn into the Stage 1 set
+  stays in it with status `exposed`, and their items are scored apart from T1 and T3, as an exposed instrument's
+  are. The draw pools are never filtered for exposure before the draw; exposure is marked after it.
+- **Date and source:** J2, 2026-12-04, Chris Andrews (`.planning/research/s3-prep-abortion/stage1/rulings.md`).
+- **Scope:** every Stage 1.
+
 ## Census and test-set rulings
 
 ### Census
@@ -150,6 +159,16 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
   2024 Senate).
 - **Scope:** every census.
 
+### Census — votes come from data first
+- **Ruling:** a census takes each roll call and its voters' ids from data we already hold (the LegiScan and Open
+  States datasets on disk, the Stage 5 ID maps, the state and federal APIs) before any collector fetches a vote.
+  Collectors read the operative text, and the official record for each roll call, which every ID link is
+  cross-checked against (a positive-controlled check; the official tally wins where the two differ). Only a law
+  with no roll call in the data goes by printed names and official member lists.
+- **Date and source:** "Method — hybrid census", 2026-12-04, Chris Andrews
+  (`.planning/research/s3-prep-abortion/stage0/census.md` § 1 and § Rulings).
+- **Scope:** every census.
+
 ### Census — private funding of election offices
 - **Ruling:** a ban on private funding of election offices is not campaign-finance evidence. It does not make a
   bill multi-subject while `campaign-finance` is served.
@@ -167,6 +186,32 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
 - **Ruling:** a penalty for breaking the bill's own rule is part of that rule and is not a second subject. A separate
   sentence change for another crime makes the bill multi-subject while `judicial-criminal-justice` is served.
 - **Date and source:** census Q1, 2026-10-29, Chris Andrews (`.planning/research/s3-prep-gun-policy/stage0/census.md`).
+- **Scope:** every census.
+
+### Census — a tax break that serves only the bill's own subject is not a second subject
+- **Ruling:** a tax preference limited to the bill's own on-topic object (a property-tax exemption for community
+  solar, a sales-tax preference for clean-energy equipment, a property-tax floor for nuclear plants) is not `taxes`
+  evidence. The `taxes` question asks how government balances total taxes against spending; a narrow preference that
+  only serves another topic's object is that topic's funding mechanism. The bill stays single-subject. A general rate
+  change, or a tax change for another subject, still makes it multi-subject while `taxes` is served.
+- **Date and source:** census Q1, 2026-12-03, Chris Andrews (`.planning/research/s3-prep-climate-change/stage0/census.md`).
+- **Scope:** every census.
+
+### Census — a coverage mandate on every insurer is a second subject; a separate vote on one provision may count
+- **Ruling:** a part that makes every insurer (or a public health plan) cover a service, such as contraception, is
+  `healthcare` evidence and makes the bill multi-subject while `healthcare` is served. A separate recorded vote on
+  one of the bill's on-topic provisions (an amendment vote) may still count as its own record, once its text is read.
+- **Date and source:** census Q3, 2026-12-04, Chris Andrews (`.planning/research/s3-prep-abortion/stage0/census.md`;
+  SC S.474 §5, §11).
+- **Scope:** every census.
+
+### Census — burning or moving fossil fuel is not producing it
+- **Ruling:** a part on fossil-fuel power plants or gas utilities (coal-plant retirement or operating limits, a bar on
+  new fossil generating plants, gas pipeline siting, gas-utility planning) is not `fossil-fuels` evidence: that
+  question is about production (drilling, leasing, output). It does not make a bill multi-subject while
+  `fossil-fuels` is served. A production part (leasing, drilling permits, output) still does.
+- **Date and source:** census Q2, 2026-12-03, Chris Andrews (`.planning/research/s3-prep-climate-change/stage0/census.md`);
+  rules the fossil-fuels annex line "Use, transport and export … are not production → `adjacent`" at the same time.
 - **Scope:** every census.
 
 ### Stage 1 sampling
@@ -189,7 +234,26 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
   (`.planning/research/s3-prep-voting-rights/stage1/rulings.md`).
 - **Scope:** every Stage 1.
 
+### Stage 1 sampling — draw pools hold roster people only
+- **Ruling:** a Stage 1 draw pool holds only voters on the roster the census matched against. A voter the census
+  linked by ID who is not on that roster (now in another office, out of office, or an id missing from
+  `essentials.politicians`) cannot be drawn, and stays counted in the census.
+- **Date and source:** J1, 2026-12-04, Chris Andrews (`.planning/research/s3-prep-abortion/stage1/rulings.md`;
+  15 such voters on the abortion census).
+- **Scope:** every Stage 1.
+
 ## Process rulings
+
+### Stage 5 runs only as slim sessions
+- **Ruling:** every Stage 5 run (Sessions A and B, federal, re-code rounds, finishes) runs as `leg.py` slim sessions;
+  a desktop-app session never runs `run_setup.py`, `run_state.py` or `run_recipe.py`. The desk runs in a terminal,
+  started from the lines `desk.py slim` prints, with the size guard (`research-cost/context_cap_hook.py`: warn at
+  150,000 tokens, end the turn at 200,000) wired by `--settings` on that line only, never `.claude/settings.json`.
+  The app stays the place for tool fixes and reviews. Replaces "may run as slim sessions" (runner, 2026-11-13); takes
+  effect once the two pilot faults are fixed (a leg's own state branch; `close_state.py` reading `leg-A.json`).
+- **Date and source:** 2026-12-03, Chris Andrews, on
+  `docs/superpowers/specs/2026-12-03-stage5-token-cost-design.md` §9 (a desktop step cost about three slim steps).
+- **Scope:** Stage 5, every topic.
 
 ### Revisions are applied without expert review
 - **Ruling:** T4 (blind operator labels) is replaced by the adversarial check. Revisions are applied once every
@@ -361,6 +425,18 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
   (`.planning/research/s3-prep-gun-policy/stage5/write/nc-01-close/PREVIEW.md`).
 - **Scope:** every topic.
 
+### A refresh of an unchanged value is not sent back to review
+- **Ruling:** when a re-code keeps a person's stance value but changes the reasoning, sources or evidence, the write
+  batch refreshes that row (`refresh` in `verify-stance-research.ts`) without a new review row. The batch's own yes
+  (PREVIEW.md, step 13) covers the new wording. The value is never written. The old reasoning, sources and evidence go
+  to `<batch>/refresh-undo-<batch>.jsonl` before any write. A row that holds a written position summary
+  (`summary_sha256` set, Stage 7b) and a pair with a pending review row are left alone.
+- **Date and source:** 2026-12-01, Chris Andrews ("we should allow rewrites of evidence or summaries even if the
+  stance itself did not change"; option A chosen over B, a `reasoning-refresh` review row), after the gun-policy
+  re-code of 13 stale codes (`.planning/research/s3-prep-gun-policy/stage5/recode-stale-2026-12-01.md`). Built in
+  PR #1698; first used on batch `mn-03-stale`.
+- **Scope:** every topic.
+
 ### OnTheIssues and Wikipedia are never sources
 - **Ruling:** OnTheIssues and Wikipedia are finding aids only: use them to find a primary source, then cite that.
   Neither is cited as stance evidence, and neither is listed as an "examined" old source on a blank row. An answer
@@ -421,6 +497,9 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
   through OpenCode, and any failed sentence holds the summary. The runner retires the second opinion: "Just until we
   feel confident with the level of quality and accuracy we're getting." The batch's agreement rate is how the runner
   judges that.
+  - **Amended 2026-12-01:** the GPT and Gemini checks are replaced by a second Claude check. The runner: "do two
+    claude checks instead". Every summary needs two independent Claude checks on its exact text, both passing; any
+    failed sentence still holds it. The batch prints how often the two Claude checks agree.
 - **Ruling 4, one sentence is enough:** a summary is one to five sentences (the lint floor was two). The runner said
   one piece of evidence is often enough, so a person with one supported finding gets a one-sentence summary rather
   than none.
@@ -482,8 +561,41 @@ a co-sponsorship seats a chair by itself (design spec §3.1 proposed a second so
     other time"); a different act ("funding their own" for "accepting a grant"); a bill said to set standards it
     only requires others to meet; a qualifier dropped from a person's own words; an added word of size or degree
     ("large").
+  - **Amended 2026-12-01 (voting rights, Utah answer key): a requirement stated bigger than the text is a real error.**
+    "Requires ID numbers on mail ballot envelopes" for a bill that asks for "the last four digits" of an ID is a fail:
+    how much a voter must give is part of what the bill does. Runner: "Yes, an error". Say "the last four digits of
+    an ID number". Leaving out an alternative (a photocopy for a voter with no state ID) is still fine under Ruling 7.
+  - **Amended 2026-12-01: what a bill does needs the bill text.** A bill described only from a finding's note, with no
+    bill text stored, is a real error, even when the note is probably right. Runner: "No, needs bill text". Cite a
+    bill whose text is stored, or say only how the person voted or what they said.
+  - **Amended 2026-12-01 (gun policy, Oregon batch `or-01`): explaining a legal term the text does not define is a
+    real error.** OR HB 2005 (2023) bans an "undetectable firearm"; "a bill to ban guns that metal detectors cannot
+    find" adds a definition the stored text does not show. The checks split on it (10 disagreements and 3 fails of
+    78), and 24 of 78 drafts used the phrase, because the writer template gave it as its example. Runner: "Error,
+    rewrite 12". Say "undetectable guns". The writer template's example and rule now say so. This is not the
+    plain-name reading: a plain name says the same thing in everyday words; an explanation adds what the thing is.
 - **Date and source:** 2026-11-22, Chris Andrews, in conversation, on the answer keys in
   `.planning/research/s3-prep-gun-policy/stage5/summaries/consistency-test/key/` and `…/trial-nv/key.html`.
+- **Ruling 9, a doesn't-fit summary gets its own blank rows:** the summary design assumed Stage 5 gives every
+  `doesnt-fit` person a `value = 0` answer and a `politician_context` row. It does not: in Season 3 gun-policy, 72 of
+  828 had them on 2026-12-01 (each made when a review row for a person with an older answer was approved); 756 had
+  neither, so their checked summaries had nowhere to go. The summary write now creates both rows for such a person,
+  with the summary and its `summary_sha256`, when the database records the same `doesnt-fit` outcome for the season
+  and the person has no answer for the topic in any season. A person with an older answer still goes through the
+  review queue, and a seated person with no row is still refused: a summary never creates a seat. Runner: "Yes, plan
+  that fix".
+- **Date and source:** 2026-12-01, Chris Andrews, in conversation after round 5 (`sample-04`), when 6 of its 29
+  passed summaries were refused for having no context row.
+
+### A vote to concur in the other chamber's passage is a vote on the bill
+- **Ruling:** a floor vote "to Concur" counts as a vote on the bill only when the record says what it concurs in is
+  the other chamber's passage to be engrossed (as amended or not). A concurrence in anything else (an indefinite
+  postponement, a report, an amendment, a referral) stays a motion and gets no line. A record that does not say what
+  came from the other chamber, or says it twice, is refused.
+- **Date and source:** 2026-12-01, Chris Andrews, gun-policy Maine me-02-held (LD 652, House roll call 152 of
+  2015-06-04, "Came from the Senate, PASSED TO BE ENGROSSED AS AMENDED"); the reader is `meConcurQuestion` in
+  `backend/src/lib/stateRollCallEvidence.ts`.
+- **Scope:** every topic; written for Maine's Legislative Record, the only reader that reads a concur so far.
 
 ## Local rulings
 

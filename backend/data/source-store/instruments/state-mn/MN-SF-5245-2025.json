@@ -1,0 +1,40 @@
+{
+  "id": "MN-SF-5245-2025",
+  "scope": "state:mn",
+  "title": "SF5245 (2025-2026 Regular): Voter registration compliance with federal law requirement provisions, secretary of state allocation of money to counties to assist them with compliance with federal requirements provision and appropriation",
+  "urls": [
+    "https://www.revisor.mn.gov/bills/94/2026/0/SF/5245?body=Senate",
+    "https://www.revisor.mn.gov/bills/94/2026/0/SF/5245/versions/0/"
+  ],
+  "version": "as-filed",
+  "sponsors": [
+    {
+      "name": "Mark Koran",
+      "role": "prime",
+      "version": "Open States sponsor list",
+      "politician_id": "7f7ac8a6-a126-4eb6-bf68-b10aa124de60"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0), 2026-04-28; official copy, https://www.revisor.mn.gov/bills/94/2026/0/SF/5245/versions/0/ (Open States text id 90380729))",
+    "fetched_at": "2026-12-03T22:39:35.181474Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-SF-5245-2025.v0.html",
+      "sha256": "7e7e93786fa34bf73213fe15e03e4584d385b4c15c1f2802992b57ccc23756f8"
+    },
+    "note": "Version 0 (as introduced, 2026-04-28) read; no passage vote in the data. The citizenship-documentation duty is conditional ('if applicable') and depends on federal law. Section 2 has the secretary of state ensure compliance with federal election requirements and report by January 15, 2027; Section 3 appropriates $5,000,000 in fiscal year 2027 for county compliance grants; neither changes what a voter must show. The existing 201.071 subd. 1 text (driver's license number or last four digits of Social Security number on the form) is unchanged."
+  },
+  "operative_text": "Section 1 (Minn. Stat. 201.071, subd. 1): The form of the voter registration application and the certification of voter eligibility must be as provided in this subdivision and must additionally include any requirements of federal law including, if applicable, a requirement that the voter provide documentation of the voter's citizenship. The final form must be approved by the secretary of state.",
+  "higher_law_duty": "The added words tie the form to 'any requirements of federal law including, if applicable, a requirement that the voter provide documentation of the voter's citizenship'; the bill names no specific federal statute."
+}

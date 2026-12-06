@@ -662,7 +662,7 @@ export function readCodebook(path: string): Codebook {
   try {
     return parseCodebook(readFileSync(path, 'utf8'));
   } catch (e) {
-    throw new Error(`${path}: ${(e as Error).message}`);
+    throw new Error(`${path}: ${(e as Error).message}`, { cause: e });
   }
 }
 

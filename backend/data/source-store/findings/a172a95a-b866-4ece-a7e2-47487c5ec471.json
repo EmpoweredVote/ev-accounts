@@ -807,7 +807,138 @@
           "sha256": "bcd485e80695e42b52f42c9df04da75f089355a904f09ca097f8bd31d058a56d"
         }
       }
+    },
+    {
+      "id": "6760806dc9d0238e708cec42345573ea8a5fa34d99fa2dea36314209c2d2187e",
+      "kind": "own-words",
+      "url": "https://bishop.house.gov/legislative-work/2nd-amendment-rights",
+      "date": "2022-06-08",
+      "date_precision": "year",
+      "passage": "The Second Amendment to the United States Constitution, which Congressman Bishop strongly supports, is appropriately subject to reasonable, commonsense measures, including background checks to limit access by those whose mental health or criminal history demonstrates a lack of requisite responsibility.",
+      "note": "Issue page on his official site (undated; written in the third person in his name) says the Second Amendment allows reasonable measures such as background checks, and lists support for under-21 checks, penalties for straw purchases and trafficking, domestic-violence bans, safe storage rules and a ban on high-capacity magazines.",
+      "subjects": [
+        "general statement on the Second Amendment",
+        "check every gun buyer",
+        "large-capacity magazines",
+        "minimum age to buy"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:27:35.614Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "a12b4a543ef3927ae4e80d7a1e30bfa1817a273c2061f6afb2e43fe73059b8f1",
+      "kind": "own-words",
+      "url": "https://bishop.house.gov/media-center/press-releases/bishop-statement-on-the-bipartisan-background-checks-act-of-2019",
+      "date": "2019-02-27",
+      "date_precision": "day",
+      "passage": "Today, I voted to ensure that all gun sales are subject to a background check, so that individuals who are a danger to themselves and others are no longer able to legally purchase a gun. This commonsense, bipartisan legislation requires all gun sellers – including private vendors, online sellers, and sellers at gun shows – to conduct background checks on potential buyers.",
+      "note": "Press release statement on H.R. 8 (2019): backs a background check on every sale, including private and online sales and gun shows.",
+      "subjects": [
+        "check every gun buyer",
+        "private sales background checks"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:27:35.614Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "708bddbcae30b906d55481eb7d0c0f99d461271dba43feb561c11990554c80b0",
+      "kind": "own-words",
+      "url": "https://bishop.house.gov/media-center/press-releases/bishop-supports-background-checks-for-firearm-purchase",
+      "date": "2021-03-11",
+      "date_precision": "day",
+      "passage": "As a longtime supporter of the 2nd Amendment, I fully support the need for background checks to buy a firearm.",
+      "note": "Statement after House passage of H.R. 8 and H.R. 1446 (2021), supporting background checks to buy a gun.",
+      "subjects": [
+        "check every gun buyer"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:27:35.614Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "effce759f3b993e6941855bbf8c6a6a18c6c99751506c7bbcb5d3eef4ae33d26",
+      "kind": "own-words",
+      "url": "https://bishop.house.gov/media-center/press-releases/congressman-bishop-supports-bill-to-make-it-harder-for-dangerous-people-to-get-guns-and-prevent-gun-violence",
+      "date": "2022-06-08",
+      "date_precision": "day",
+      "passage": "It makes little sense that an 18-year-old in Texas can legally purchase a rifle like an AR-15 but is prohibited under federal law from buying a handgun from a licensed dealer until he reaches the age of 21.",
+      "note": "Statement on H.R. 7910 and H.R. 2377 (extreme risk protection orders) after the Uvalde shooting; questions the gap in minimum ages for buying rifles versus handguns.",
+      "subjects": [
+        "minimum age to buy",
+        "red-flag orders",
+        "general statement on the Second Amendment"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:27:35.614Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "43589061c48f5e47f65dd5b9e9468979e78fc48ea52f03d9a28eb73f2660d98b",
+      "kind": "own-words",
+      "url": "https://bishop.house.gov/media-center/press-releases/congressman-bishop-supports-assault-weapons-ban",
+      "date": "2022-07-29",
+      "date_precision": "day",
+      "passage": "\"Semi-automatic assault weapons have no place on our nation's streets,\" said Congressman Bishop.",
+      "note": "Press release on his vote for the bill banning sale, manufacture, transfer or possession of semi-automatic assault weapons; he notes the lack of a feral-hog exception.",
+      "subjects": [
+        "ban on assault-style guns",
+        "large-capacity magazines"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:27:35.614Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "check every gun buyer",
+        "ban on assault-style guns",
+        "large-capacity magazines",
+        "minimum age to buy",
+        "red-flag orders",
+        "general statement on the Second Amendment"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "official site bishop.house.gov (home page and 2nd Amendment Rights issue page and four press releases read)",
+        "web search on name plus gun words",
+        "not reviewed: https://ballotpedia.org/Sanford_Bishop (fetch returned empty page)",
+        "congress.gov sponsorships: not separately reviewed; votes and cosponsorships already on file",
+        "nothing on the subject: no campaign site found; 2026 ballot status not confirmed from a page"
+      ],
+      "found": 5,
+      "at": "2026-12-03T00:27:35.614Z",
+      "by": "source-collector"
+    }
+  ]
 }

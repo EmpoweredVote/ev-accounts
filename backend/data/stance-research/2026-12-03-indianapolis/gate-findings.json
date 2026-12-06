@@ -1,0 +1,33 @@
+{
+  "findings": [
+    {
+      "full_name": "Joe Hogsett",
+      "topic_key": "homelessness-response",
+      "check_id": "statement-needs-review",
+      "severity": "medium",
+      "what": "statement evidence (the person's own words) goes to human review"
+    },
+    {
+      "full_name": "Joe Hogsett",
+      "topic_key": "public-safety-approach",
+      "check_id": "statement-needs-review",
+      "severity": "medium",
+      "what": "statement evidence (the person's own words) goes to human review"
+    },
+    {
+      "full_name": "Ryan Mears",
+      "topic_key": "cannabis-policy",
+      "check_id": "statement-needs-review",
+      "severity": "medium",
+      "what": "statement evidence (the person's own words) goes to human review"
+    }
+  ],
+  "summary": {
+    "rows": 2040,
+    "high": 0,
+    "medium": 3,
+    "by_check": {
+      "statement-needs-review": 3
+    }
+  }
+}

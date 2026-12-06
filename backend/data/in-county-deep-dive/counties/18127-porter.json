@@ -1,0 +1,151 @@
+{
+  "fips": "18127",
+  "county": "Porter",
+  "read": "2026-11-28",
+  "website": "https://www.portercountyin.gov",
+  "sources": {
+    "commissioners": "portercountyin.gov/directory.aspx?did=20 (Commissioners' Office): \"Ed Morales / Commissioner - District 1 (South)\", \"Barb Regnitz / Commissioner - District 2 (Center)\", \"Jim Biggs / Commissioner - District 3 (North)\"",
+    "council": "portercountyin.gov/directory.aspx?did=23 (County Council): \"Red Stone / District 1 Council Member\", \"Jeremy Rivas / District 2 Council Member\", \"Greg Simms / District 3 Council Member\", \"Andy Vasquez / District 4 Council Member and Council President\", \"Michelle Harris / At-Large\", \"Andy Bozak / At-Large\", \"Mike Brickner / At-Large\"",
+    "directory": "portercountyin.gov/directory.aspx (staff directory), which names each officeholder under the office",
+    "sheriff": "portercountysheriff.com/commandStaff (rendered in a browser): \"Jeffrey A. Balon / Sheriff\"",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor (67th Judicial Circuit, Porter County) and the county directory: \"Gary S. Germann\"",
+    "regnitz": "the SAME person as the existing politician row 2670f716 (her 2026 race for U.S. Representative, Indiana District 1): ballotpedia.org/Barb_Regnitz, \"In 2022 Barb was elected Porter County Commissioner\""
+  },
+  "seats": [
+    {
+      "kind": "commissioner",
+      "district": "1",
+      "holder": "Ed Morales",
+      "alt": [
+        "Edward K. Morales"
+      ],
+      "src": "commissioners"
+    },
+    {
+      "kind": "commissioner",
+      "district": "2",
+      "holder": "Barb Regnitz",
+      "src": "commissioners",
+      "existing_id": "2670f716-cfe7-4083-bf36-20843b3474cc",
+      "note": "reuses the existing row; see sources.regnitz"
+    },
+    {
+      "kind": "commissioner",
+      "district": "3",
+      "holder": "Jim Biggs",
+      "src": "commissioners"
+    },
+    {
+      "kind": "council",
+      "district": "1",
+      "holder": "Ronald \"Red\" Stone",
+      "alt": [
+        "Red Stone",
+        "Ronald (Red) Stone"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "2",
+      "holder": "Jeremy Rivas",
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "3",
+      "holder": "Greg Simms",
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "4",
+      "holder": "Andy Vasquez",
+      "how": "appointed",
+      "src": "council",
+      "quote": "the county directory lists \"Andy Vasquez / District 4 Council Member and Council President\"; Michael \"Mike\" Jessen won the seat in 2022, so Vasquez came in by party caucus (date not found)"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Andy Bozak",
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Michelle Harris",
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Mike Brickner",
+      "src": "council"
+    },
+    {
+      "kind": "assessor",
+      "holder": "Sue Neff",
+      "alt": [
+        "Suzette Neff",
+        "Sue (Suzette) Neff"
+      ],
+      "src": "directory"
+    },
+    {
+      "kind": "auditor",
+      "holder": "Karen Martin",
+      "src": "directory"
+    },
+    {
+      "kind": "clerk",
+      "holder": "Jessica A. Bailey",
+      "alt": [
+        "Jessica Bailey"
+      ],
+      "src": "directory",
+      "existing_id": "fcddc6fe-4ae7-4c22-970d-8022f59b4905",
+      "note": "the SAME person as the existing row fcddc6fe (2026 Indiana Comptroller winner; baileyforindiana.com: \"As Porter County Clerk, she has spent two terms\"). CC_0538 created a duplicate; CC_0546 merged it into this row"
+    },
+    {
+      "kind": "coroner",
+      "holder": "Cyndi Dykes",
+      "src": "directory"
+    },
+    {
+      "kind": "recorder",
+      "holder": "Chuck Harris",
+      "src": "directory"
+    },
+    {
+      "kind": "surveyor",
+      "holder": "Kevin D. Breitzke",
+      "alt": [
+        "Kevin Breitzke"
+      ],
+      "src": "directory"
+    },
+    {
+      "kind": "treasurer",
+      "holder": "Jimmy Albarran",
+      "alt": [
+        "Jim Albarran",
+        "Jimmy (Jim) Albarran"
+      ],
+      "src": "directory"
+    },
+    {
+      "kind": "sheriff",
+      "holder": "Jeffrey A. Balon",
+      "alt": [
+        "Jeff Balon"
+      ],
+      "src": "sheriff"
+    },
+    {
+      "kind": "prosecutor",
+      "holder": "Gary S. Germann",
+      "src": "prosecutor"
+    }
+  ]
+}

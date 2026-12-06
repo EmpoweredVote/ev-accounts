@@ -655,7 +655,81 @@
           "sha256": "79a554e25fd13bf370bf96dfb5b4aa262ca292ac77a78448ed9987c904539975"
         }
       }
+    },
+    {
+      "id": "e01760a1f08b2a6957090ede3bceffc065f9ebf9ca24d116444fb7a0e36c7d7a",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/94/2025/0/HF/2600?body=House",
+      "date": "2025",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-2600-2025",
+      "act": "sponsor",
+      "motion": "prime sponsor, Open States sponsor list",
+      "note": "prime sponsor of MN-HF-2600-2025 (Open States sponsor list): HF2600 (2025-2026 Regular): Voter registration provisions modified for individuals in jail, secretary of state required to make grants to sheriffs, and money appropriated..",
+      "subjects": [
+        "jail intake-form address accepted as proof of residence"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0), 2025-03-20; official copy, https://www.revisor.mn.gov/bills/94/2025/0/HF/2600/versions/0/ (Open States text id 90389707))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-HF-2600-2025.v0.html",
+          "sha256": "5012306d4c0da143cefe16894a7863fb0c7fff99c99ec622b0e5ebfc63ccd005"
+        }
+      }
+    },
+    {
+      "id": "d65a52f9c7479976789d7a44f37a2ebae0557f2e87c61ee405b192a957981735",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/15573/41743",
+      "date": "2026-10-06",
+      "date_precision": "day",
+      "passage": "We commend the county for its work to ensure the safety, security, and integrity of our elections administration amid attempts at the federal level to undermine them,” the group stated.  “Minnesota elections are safe and secure. Everyone deserves the opportunity to participate in our shared democracy.",
+      "note": "Joint statement issued by Rep. Hussein and Rep. Pérez-Vega after a briefing from Ramsey County on its election operations and preparation for a state justice department's anticipated observation of voters. Speaks generally of election security; no mention of ID or citizenship proof.",
+      "subjects": [
+        "election integrity in general",
+        "election security"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:50:36.515Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "no-ID voters",
+        "mail-ballot ID",
+        "proof of citizenship to register",
+        "election integrity and election security",
+        "voter-roll checks",
+        "non-citizen voting"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "the member's official House page (https://www.house.mn.gov/members/profile/15573): confirms Rep. Samakab Hussein, District 65A, sitting",
+        "the member's official press-release list (https://www.house.mn.gov/members/press.asp?memid=15573&party=1): one release on election security; the rest nothing on the subject",
+        "campaign site: not found in search",
+        "blocked: https://ballotpedia.org/Samakab_Hussein (403)",
+        "one web search on name plus voter ID: nothing on voter ID, photo ID, SAVE Act or proof of citizenship",
+        "sponsor list: covered by bulk bill data",
+        "not reviewed: other news searches and questionnaires"
+      ],
+      "found": 1,
+      "at": "2026-12-03T23:50:36.515Z",
+      "by": "source-collector"
+    }
+  ]
 }

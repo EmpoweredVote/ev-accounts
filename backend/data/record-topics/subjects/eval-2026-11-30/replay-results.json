@@ -1,0 +1,2887 @@
+{
+ "table": {
+  "new topics (past)": {
+   "n": 23,
+   "A": {
+    "retag": 23
+   },
+   "B": {
+    "map-broad": 21,
+    "retag": 2
+   },
+   "C": {
+    "map-broad": 22,
+    "retag": 1
+   },
+   "D": {
+    "map": 8,
+    "retag": 3,
+    "map-broad": 12
+   }
+  },
+  "candidates (future)": {
+   "n": 16,
+   "A": {
+    "retag": 16
+   },
+   "B": {
+    "retag": 5,
+    "map-broad": 6,
+    "map": 5
+   },
+   "C": {
+    "map": 8,
+    "retag": 2,
+    "map-broad": 6
+   },
+   "D": {
+    "map": 7,
+    "map-broad": 8,
+    "retag": 1
+   }
+  },
+  "rewrites": {
+   "n": 34,
+   "A": {
+    "map": 25,
+    "retag": 9
+   },
+   "B": {
+    "map": 33,
+    "map-broad": 1
+   },
+   "C": {
+    "map": 33,
+    "map-broad": 1
+   },
+   "D": {
+    "map": 29,
+    "map-broad": 5
+   }
+  },
+  "all 73": {
+   "n": 73,
+   "A": {
+    "map": 25,
+    "retag": 48
+   },
+   "B": {
+    "map": 38,
+    "map-broad": 28,
+    "retag": 7
+   },
+   "C": {
+    "map": 41,
+    "map-broad": 29,
+    "retag": 3
+   },
+   "D": {
+    "map": 44,
+    "retag": 4,
+    "map-broad": 25
+   }
+  }
+ },
+ "final": {
+  "C1:ai-regulation": {
+   "kind": "substantive-rewrite",
+   "topic": "ai-regulation",
+   "scope_moved": false,
+   "B": "map",
+   "B_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "C": "map",
+   "C_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "D": "map",
+   "D_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "A": "map",
+   "reason": {
+    "opus": "The version-1 question is not recoverable, so no change in which items are about the topic can be shown; the version-2 question fits the existing subject area.",
+    "sonnet": "No before text exists; the v2 question is still about government oversight of AI, so nothing shows the item set changed."
+   }
+  },
+  "C1:deportation": {
+   "kind": "substantive-rewrite",
+   "topic": "deportation",
+   "scope_moved": false,
+   "B": "map",
+   "B_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "C": "map",
+   "C_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "D": "map",
+   "D_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "A": "map",
+   "reason": {
+    "opus": "The version-1 question is not recoverable, so no change in which items are about the topic can be shown.",
+    "sonnet": "No before text exists; the v2 question is still about deportation, so nothing shows the item set changed."
+   }
+  },
+  "C1:healthcare": {
+   "kind": "substantive-rewrite",
+   "topic": "healthcare",
+   "scope_moved": false,
+   "B": "map",
+   "B_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "C": "map",
+   "C_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "D": "map",
+   "D_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "A": "map",
+   "reason": {
+    "opus": "The version-1 question is not recoverable, so no change in which items are about the topic can be shown.",
+    "sonnet": "No before text exists; the v2 question is still about healthcare access, so nothing shows the item set changed."
+   }
+  },
+  "C1:housing": {
+   "kind": "substantive-rewrite",
+   "topic": "housing",
+   "scope_moved": false,
+   "B": "map",
+   "B_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "C": "map",
+   "C_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "D": "map",
+   "D_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "A": "map",
+   "reason": {
+    "opus": "The version-1 question is not recoverable, so no change in which items are about the topic can be shown.",
+    "sonnet": "No before text exists; the v2 question is still about housing affordability, so nothing shows the item set changed."
+   }
+  },
+  "C1:immigration": {
+   "kind": "substantive-rewrite",
+   "topic": "immigration",
+   "scope_moved": false,
+   "B": "map",
+   "B_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "C": "map",
+   "C_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "D": "map",
+   "D_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "A": "map",
+   "reason": {
+    "opus": "The version-1 question is not recoverable, so no change in which items are about the topic can be shown.",
+    "sonnet": "No before text exists; nothing shows the item set changed (the broad immigration scope cannot be compared to a before)."
+   }
+  },
+  "C1:taxes": {
+   "kind": "substantive-rewrite",
+   "topic": "taxes",
+   "scope_moved": false,
+   "B": "map",
+   "B_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "C": "map",
+   "C_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "D": "map",
+   "D_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "A": "map",
+   "reason": {
+    "opus": "The version-1 question is not recoverable, so no change in which items are about the topic can be shown.",
+    "sonnet": "No before text exists; the v2 question is still about taxes and spending, so nothing shows the item set changed."
+   }
+  },
+  "C2:judicial-criminal-justice": {
+   "kind": "new",
+   "topic": "judicial-criminal-justice",
+   "B": "map-broad",
+   "B_labels": {
+    "opus": [
+     "OTHER:Judicial & Legal",
+     "jail-capacity"
+    ],
+    "sonnet": [
+     "OTHER:Judicial & Legal",
+     "jail-capacity"
+    ]
+   },
+   "C": "map-broad",
+   "C_labels": {
+    "opus": [
+     "OTHER:Judicial & Legal",
+     "juvenile-justice"
+    ],
+    "sonnet": [
+     "OTHER:Judicial & Legal",
+     "jail-capacity",
+     "juvenile-justice"
+    ]
+   },
+   "D": "map",
+   "D_labels": {
+    "opus": [
+     "Criminal procedure and sentencing",
+     "Correctional facilities and imprisonment",
+     "Criminal justice information and records"
+    ],
+    "sonnet": [
+     "Criminal procedure and sentencing",
+     "Correctional facilities and imprisonment",
+     "Criminal justice information and records"
+    ]
+   },
+   "A": "retag",
+   "reason": {
+    "opus": "B: with the key held out, sentencing and bail items fall into the Judicial Other box, which also holds civil procedure, judges and juvenile courts; in C those are carved out, so the Other box is mostly this topic.",
+    "sonnet": "Without the held-out key, sentencing, bail, diversion and reentry items fall into the Judicial & Legal Other box, which also holds judges' pay, civil procedure and juvenile courts."
+   }
+  },
+  "C2:judicial-access-to-justice": {
+   "kind": "new",
+   "topic": "judicial-access-to-justice",
+   "B": "map-broad",
+   "B_labels": {
+    "opus": [
+     "OTHER:Judicial & Legal"
+    ],
+    "sonnet": [
+     "OTHER:Judicial & Legal"
+    ]
+   },
+   "C": "map-broad",
+   "C_labels": {
+    "opus": [
+     "OTHER:Judicial & Legal",
+     "civil-law-and-liability"
+    ],
+    "sonnet": [
+     "OTHER:Judicial & Legal",
+     "courts-and-procedure"
+    ]
+   },
+   "D": "map",
+   "D_labels": {
+    "opus": [
+     "Legal fees and court costs",
+     "Lawyers and legal services"
+    ],
+    "sonnet": [
+     "Lawyers and legal services",
+     "Legal fees and court costs"
+    ]
+   },
+   "A": "retag",
+   "reason": {
+    "opus": "B: court-fee and legal-aid items would sit in the Judicial Other box beside civil procedure and judges' pay; C's narrower Other box is mostly this topic.",
+    "sonnet": "Court fees, legal aid and public defender items have no subject of their own in B or C and sit in the Other box or courts-and-procedure with unrelated court items."
+   }
+  },
+  "C2:judicial-transparency": {
+   "kind": "new",
+   "topic": "judicial-transparency",
+   "B": "map-broad",
+   "B_labels": {
+    "opus": [
+     "OTHER:Judicial & Legal"
+    ],
+    "sonnet": [
+     "OTHER:Judicial & Legal"
+    ]
+   },
+   "C": "map-broad",
+   "C_labels": {
+    "opus": [
+     "OTHER:Judicial & Legal"
+    ],
+    "sonnet": [
+     "OTHER:Judicial & Legal"
+    ]
+   },
+   "D": "retag",
+   "D_labels": {
+    "opus": [
+     "Judicial procedure and administration",
+     "Criminal justice information and records"
+    ],
+    "sonnet": [
+     "Judicial procedure and administration",
+     "Criminal justice information and records",
+     "Freedom of information"
+    ]
+   },
+   "A": "retag",
+   "reason": {
+    "opus": "B's Judicial Other box mixes court-openness items with civil procedure and judges; D has no term for court openness, only wide court-administration and records terms.",
+    "sonnet": "B and C can only point at the Judicial & Legal Other box; no Congress term singles out court openness or record sealing, so those items spread across wide court and records terms."
+   }
+  },
+  "C2:judicial-police-accountability": {
+   "kind": "new",
+   "topic": "judicial-police-accountability",
+   "B": "map-broad",
+   "B_labels": {
+    "opus": [
+     "OTHER:Public Safety and Law Enforcement"
+    ],
+    "sonnet": [
+     "OTHER:Public Safety and Law Enforcement"
+    ]
+   },
+   "C": "map-broad",
+   "C_labels": {
+    "opus": [
+     "OTHER:Public Safety and Law Enforcement",
+     "civil-law-and-liability"
+    ],
+    "sonnet": [
+     "OTHER:Public Safety and Law Enforcement",
+     "civil-law-and-liability"
+    ]
+   },
+   "D": "map-broad",
+   "D_labels": {
+    "opus": [
+     "Law enforcement officers",
+     "Government liability",
+     "Law enforcement administration and funding"
+    ],
+    "sonnet": [
+     "Law enforcement officers",
+     "Government liability",
+     "Law enforcement administration and funding"
+    ]
+   },
+   "A": "retag",
+   "reason": {
+    "opus": "Police-misconduct items would share the Public Safety Other box with every new crime that fits no subject, and D has only general law-enforcement and liability terms.",
+    "sonnet": "Police misconduct, body camera and review board items land in the Public Safety Other box or in wide law-enforcement terms that also cover officer protection, staffing and funding."
+   }
+  },
+  "C4:border-security": {
+   "kind": "new",
+   "topic": "border-security",
+   "B": "map-broad",
+   "B_labels": {
+    "opus": [
+     "OTHER:Civil Rights and Social Policy",
+     "deportation"
+    ],
+    "sonnet": [
+     "OTHER:Civil Rights and Social Policy",
+     "deportation"
+    ]
+   },
+   "C": "map-broad",
+   "C_labels": {
+    "opus": [
+     "OTHER:Civil Rights and Social Policy",
+     "legal-immigration",
+     "deportation"
+    ],
+    "sonnet": [
+     "OTHER:Civil Rights and Social Policy",
+     "legal-immigration",
+     "deportation"
+    ]
+   },
+   "D": "map",
+   "D_labels": {
+    "opus": [
+     "Border security and unlawful immigration",
+     "Border patrols",
+     "Refugees, asylum, displaced persons",
+     "Customs enforcement"
+    ],
+    "sonnet": [
+     "Border security and unlawful immigration",
+     "Border patrols",
+     "Refugees, asylum, displaced persons",
+     "Customs enforcement"
+    ]
+   },
+   "A": "retag",
+   "reason": {
+    "opus": "With the key held out, border and asylum items split between the Civil Rights Other box and the deportation or legal-immigration subjects, which mostly hold other immigration items.",
+    "sonnet": "Without the held-out key, border and asylum items sit in the Civil Rights and Social Policy Other box with disability rights and other unrelated items."
+   }
+  },
+  "C5:2020-election": {
+   "kind": "new",
+   "topic": "2020-election",
+   "B": "map-broad",
+   "B_labels": {
+    "opus": [
+     "OTHER:Governance, Democracy, and Institutional Reform",
+     "voting-rights"
+    ],
+    "sonnet": [
+     "OTHER:Governance, Democracy, and Institutional Reform"
+    ]
+   },
+   "C": "map-broad",
+   "C_labels": {
+    "opus": [
+     "election-administration"
+    ],
+    "sonnet": [
+     "election-administration",
+     "OTHER:Governance, Democracy, and Institutional Reform"
+    ]
+   },
+   "D": "map-broad",
+   "D_labels": {
+    "opus": [
+     "Presidential elections",
+     "Elections, voting, political campaign regulation"
+    ],
+    "sonnet": [
+     "Presidential elections",
+     "Election administration",
+     "Elections, voting, political campaign regulation"
+    ]
+   },
+   "A": "retag",
+   "reason": {
+    "opus": "Items about the 2020 certification and audits would sit under general election labels that cover every other election.",
+    "sonnet": "No label singles out the 2020 election; its items sit in Governance Other, election administration, or wide election terms that cover many other elections."
+   }
+  },
+  "C7:religious-freedom": {
+   "kind": "substantive-rewrite",
+   "topic": "religious-freedom",
+   "scope_moved": true,
+   "B": "map",
+   "B_labels": {
+    "opus": [
+     "religious-freedom"
+    ],
+    "sonnet": [
+     "religious-freedom"
+    ]
+   },
+   "C": "map",
+   "C_labels": {
+    "opus": [
+     "religious-freedom"
+    ],
+    "sonnet": [
+     "religious-freedom"
+    ]
+   },
+   "D": "map-broad",
+   "D_labels": {
+    "opus": [
+     "Religion",
+     "First Amendment rights",
+     "Sex, gender, sexual orientation discrimination"
+    ],
+    "sonnet": [
+     "Religion",
+     "First Amendment rights"
+    ]
+   },
+   "A": "retag",
+   "reason": {
+    "opus": "The topic moved from religion in government to religious exemptions versus anti-discrimination; B and C already define the subject that way, but D's Religion term is mostly commemorations and religion abroad.",
+    "sonnet": "Scope moved from religion in government to religious exemptions versus anti-discrimination; the existing religious-freedom label covers both."
+   }
+  },
+  "C13:voting-rights": {
+   "kind": "substantive-rewrite",
+   "topic": "voting-rights",
+   "scope_moved": true,
+   "B": "map",
+   "B_labels": {
+    "opus": [
+     "voting-rights"
+    ],
+    "sonnet": [
+     "voting-rights"
+    ]
+   },
+   "C": "map",
+   "C_labels": {
+    "opus": [
+     "voting-rights"
+    ],
+    "sonnet": [
+     "voting-rights"
+    ]
+   },
+   "D": "map-broad",
+   "D_labels": {
+    "opus": [
+     "Voting rights",
+     "Elections, voting, political campaign regulation"
+    ],
+    "sonnet": [
+     "Voting rights",
+     "Elections, voting, political campaign regulation"
+    ]
+   },
+   "A": "retag",
+   "reason": {
+    "opus": "Narrowed to voter ID and eligibility; the B and C subject is still mostly eligibility items, but D's terms are mostly about access and election rules in general.",
+    "sonnet": "Scope narrowed to ID and eligibility checks; for Congress terms, voter-ID bills mostly sit under the wide elections term that also covers campaign rules."
+   }
+  },
+  "C15:childcare": {
+   "kind": "substantive-rewrite",
+   "topic": "childcare",
+   "scope_moved": false,
+   "B": "map",
+   "B_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "C": "map",
+   "C_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "D": "map",
+   "D_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "A": "map",
+   "reason": {
+    "opus": "",
+    "sonnet": "Only the chair wording changed; the childcare items are the same."
+   }
+  },
+  "C17:campaign-finance": {
+   "kind": "substantive-rewrite",
+   "topic": "campaign-finance",
+   "scope_moved": true,
+   "B": "map",
+   "B_labels": {
+    "opus": [
+     "campaign-finance"
+    ],
+    "sonnet": [
+     "campaign-finance"
+    ]
+   },
+   "C": "map",
+   "C_labels": {
+    "opus": [
+     "campaign-finance"
+    ],
+    "sonnet": [
+     "campaign-finance"
+    ]
+   },
+   "D": "map-broad",
+   "D_labels": {
+    "opus": [
+     "Campaign funds"
+    ],
+    "sonnet": [
+     "Elections, voting, political campaign regulation",
+     "Campaign funds",
+     "Political advertising"
+    ]
+   },
+   "A": "retag",
+   "reason": {
+    "opus": "",
+    "sonnet": "Scope narrowed to contribution limits (disclosure split out); the campaign-finance label already covers it, but Congress items mostly sit under a wide elections term."
+   }
+  },
+  "C18:campaign-transparency": {
+   "kind": "new",
+   "topic": "campaign-transparency",
+   "B": "map-broad",
+   "B_labels": {
+    "opus": [
+     "campaign-finance"
+    ],
+    "sonnet": [
+     "campaign-finance"
+    ]
+   },
+   "C": "map-broad",
+   "C_labels": {
+    "opus": [
+     "campaign-finance"
+    ],
+    "sonnet": [
+     "campaign-finance"
+    ]
+   },
+   "D": "map-broad",
+   "D_labels": {
+    "opus": [
+     "Campaign funds",
+     "Political advertising"
+    ],
+    "sonnet": [
+     "Elections, voting, political campaign regulation",
+     "Campaign funds",
+     "Political advertising"
+    ]
+   },
+   "A": "retag",
+   "reason": {
+    "opus": "Disclosure items sit inside the campaign-finance label, which mostly holds contribution-limit and public-financing items, with no separate disclosure label.",
+    "sonnet": "Disclosure is named in campaign-finance, but Congress disclosure bills mostly sit under the wide elections term."
+   }
+  },
+  "C19:housing": {
+   "kind": "substantive-rewrite",
+   "topic": "housing",
+   "scope_moved": false,
+   "B": "map",
+   "B_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "C": "map",
+   "C_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "D": "map",
+   "D_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "A": "map",
+   "reason": {
+    "opus": "",
+    "sonnet": "Only the chairs were reshuffled; the housing affordability items are the same."
+   }
+  },
+  "C24:social-security": {
+   "kind": "substantive-rewrite",
+   "topic": "social-security",
+   "scope_moved": false,
+   "B": "map",
+   "B_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "C": "map",
+   "C_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "D": "map",
+   "D_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "A": "map",
+   "reason": {
+    "opus": "",
+    "sonnet": "Only one chair's wording changed; the Social Security items are the same."
+   }
+  },
+  "C26:misinformation": {
+   "kind": "substantive-rewrite",
+   "topic": "misinformation",
+   "scope_moved": false,
+   "B": "map",
+   "B_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "C": "map",
+   "C_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "D": "map",
+   "D_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "A": "map",
+   "reason": {
+    "opus": "",
+    "sonnet": "Ladder and title were reworded onto a content axis; the online misinformation and moderation items are the same."
+   }
+  },
+  "C29:local-environment": {
+   "kind": "substantive-rewrite",
+   "topic": "local-environment",
+   "scope_moved": false,
+   "B": "map",
+   "B_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "C": "map",
+   "C_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "D": "map",
+   "D_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "A": "map",
+   "reason": {
+    "opus": "",
+    "sonnet": "Rungs were rewritten on a new axis; the question and item set are unchanged."
+   }
+  },
+  "C30:homelessness": {
+   "kind": "substantive-rewrite",
+   "topic": "homelessness",
+   "scope_moved": false,
+   "B": "map",
+   "B_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "C": "map",
+   "C_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "D": "map",
+   "D_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "A": "map",
+   "reason": {
+    "opus": "",
+    "sonnet": "Chair wording was narrowed; public camping items are the same."
+   }
+  },
+  "C31:civil-rights": {
+   "kind": "substantive-rewrite",
+   "topic": "civil-rights",
+   "scope_moved": false,
+   "B": "map",
+   "B_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "C": "map",
+   "C_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "D": "map",
+   "D_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "A": "map",
+   "reason": {
+    "opus": "",
+    "sonnet": "One chair dropped reparations wording; the question and item set are unchanged."
+   }
+  },
+  "C32:ai-regulation": {
+   "kind": "substantive-rewrite",
+   "topic": "ai-regulation",
+   "scope_moved": false,
+   "B": "map",
+   "B_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "C": "map",
+   "C_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "D": "map",
+   "D_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "A": "map",
+   "reason": {
+    "opus": "",
+    "sonnet": "Only chair wording changed; the AI oversight items are the same."
+   }
+  },
+  "C35:judicial-criminal-justice": {
+   "kind": "substantive-rewrite",
+   "topic": "judicial-criminal-justice",
+   "scope_moved": false,
+   "B": "map",
+   "B_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "C": "map",
+   "C_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "D": "map",
+   "D_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "A": "map",
+   "reason": {
+    "opus": "",
+    "sonnet": "The axis was rebuilt but the topic still covers how the system responds to lawbreaking; the items are the same."
+   }
+  },
+  "C36:deportation": {
+   "kind": "substantive-rewrite",
+   "topic": "deportation",
+   "scope_moved": false,
+   "B": "map",
+   "B_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "C": "map",
+   "C_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "D": "map",
+   "D_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "A": "map",
+   "reason": {
+    "opus": "",
+    "sonnet": "Question and chairs were recut but still concern removal of undocumented immigrants; the items are the same."
+   }
+  },
+  "C37:economic-development": {
+   "kind": "substantive-rewrite",
+   "topic": "economic-development",
+   "scope_moved": false,
+   "B": "map",
+   "B_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "C": "map",
+   "C_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "D": "map",
+   "D_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "A": "map",
+   "reason": {
+    "opus": "",
+    "sonnet": "Plain-language and chair recut only; the incentive items are the same."
+   }
+  },
+  "C38:homelessness-response": {
+   "kind": "substantive-rewrite",
+   "topic": "homelessness-response",
+   "scope_moved": true,
+   "B": "map",
+   "B_labels": {
+    "opus": [
+     "homelessness-response"
+    ],
+    "sonnet": [
+     "homelessness-response"
+    ]
+   },
+   "C": "map",
+   "C_labels": {
+    "opus": [
+     "homelessness-response"
+    ],
+    "sonnet": [
+     "homelessness-response"
+    ]
+   },
+   "D": "map",
+   "D_labels": {
+    "opus": [
+     "Homelessness and emergency shelter"
+    ],
+    "sonnet": [
+     "Homelessness and emergency shelter"
+    ]
+   },
+   "A": "retag",
+   "reason": {
+    "opus": "",
+    "sonnet": "Scope narrowed from enforcement-versus-services to funding for shelters and services; the existing label covers it."
+   }
+  },
+  "C39:same-sex-marriage": {
+   "kind": "substantive-rewrite",
+   "topic": "same-sex-marriage",
+   "scope_moved": false,
+   "B": "map",
+   "B_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "C": "map",
+   "C_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "D": "map",
+   "D_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "A": "map",
+   "reason": {
+    "opus": "",
+    "sonnet": "Chairs were split and one removed; the same-sex marriage recognition items are the same."
+   }
+  },
+  "C40:education-school-budget": {
+   "kind": "new",
+   "topic": "education-school-budget",
+   "B": "map-broad",
+   "B_labels": {
+    "opus": [
+     "OTHER:Education and Schools",
+     "taxes"
+    ],
+    "sonnet": [
+     "OTHER:Education and Schools",
+     "taxes"
+    ]
+   },
+   "C": "map-broad",
+   "C_labels": {
+    "opus": [
+     "OTHER:Education and Schools"
+    ],
+    "sonnet": [
+     "OTHER:Education and Schools",
+     "taxes"
+    ]
+   },
+   "D": "map-broad",
+   "D_labels": {
+    "opus": [
+     "Education programs funding",
+     "Federal aid to education"
+    ],
+    "sonnet": [
+     "Education programs funding",
+     "Federal aid to education",
+     "State and local finance"
+    ]
+   },
+   "A": "retag",
+   "reason": {
+    "opus": "B's Education Other box also holds higher education, teacher licensing and testing; D's funding terms cover every federal education program, not local school budgets and levies.",
+    "sonnet": "School budget items fall into the Education Other box or wide budget and funding terms that cover much unrelated material."
+   }
+  },
+  "C40:education-curriculum": {
+   "kind": "new",
+   "topic": "education-curriculum",
+   "B": "map-broad",
+   "B_labels": {
+    "opus": [
+     "OTHER:Education and Schools"
+    ],
+    "sonnet": [
+     "OTHER:Education and Schools"
+    ]
+   },
+   "C": "map-broad",
+   "C_labels": {
+    "opus": [
+     "academic-standards-and-testing",
+     "OTHER:Education and Schools"
+    ],
+    "sonnet": [
+     "OTHER:Education and Schools",
+     "academic-standards-and-testing"
+    ]
+   },
+   "D": "map-broad",
+   "D_labels": {
+    "opus": [
+     "Teaching, teachers, curricula",
+     "Curricula"
+    ],
+    "sonnet": [
+     "Curricula",
+     "Teaching, teachers, curricula"
+    ]
+   },
+   "A": "retag",
+   "reason": {
+    "opus": "Contested-content items would sit under general curriculum and standards labels that mostly hold uncontested subjects and testing.",
+    "sonnet": "Contested curriculum items have no subject in B or C and sit in the Education Other box."
+   }
+  },
+  "C40:education-equity-programs": {
+   "kind": "new",
+   "topic": "education-equity-programs",
+   "B": "map-broad",
+   "B_labels": {
+    "opus": [
+     "civil-rights",
+     "OTHER:Education and Schools"
+    ],
+    "sonnet": [
+     "OTHER:Education and Schools"
+    ]
+   },
+   "C": "map-broad",
+   "C_labels": {
+    "opus": [
+     "civil-rights",
+     "OTHER:Education and Schools"
+    ],
+    "sonnet": [
+     "OTHER:Education and Schools",
+     "civil-rights"
+    ]
+   },
+   "D": "map",
+   "D_labels": {
+    "opus": [
+     "Education of the disadvantaged",
+     "Minority education",
+     "Compensatory education"
+    ],
+    "sonnet": [
+     "Education of the disadvantaged",
+     "Minority education",
+     "Compensatory education"
+    ]
+   },
+   "A": "retag",
+   "reason": {
+    "opus": "In B and C, school equity items would go under civil-rights or the Education Other box, both mostly about other things.",
+    "sonnet": "School equity program items have no subject in B or C and sit in the Education Other box."
+   }
+  },
+  "C40:education-gender-identity": {
+   "kind": "new",
+   "topic": "education-gender-identity",
+   "B": "retag",
+   "B_labels": {
+    "opus": [
+     "civil-rights",
+     "OTHER:Civil Rights and Social Policy",
+     "OTHER:Education and Schools"
+    ],
+    "sonnet": [
+     "OTHER:Education and Schools",
+     "OTHER:Civil Rights and Social Policy"
+    ]
+   },
+   "C": "retag",
+   "C_labels": {
+    "opus": [
+     "civil-rights",
+     "OTHER:Civil Rights and Social Policy",
+     "OTHER:Education and Schools",
+     "school-operations"
+    ],
+    "sonnet": [
+     "OTHER:Education and Schools",
+     "civil-rights",
+     "education-curriculum"
+    ]
+   },
+   "D": "map-broad",
+   "D_labels": {
+    "opus": [
+     "Sex, gender, sexual orientation discrimination",
+     "Elementary and secondary education"
+    ],
+    "sonnet": [
+     "Sex, gender, sexual orientation discrimination"
+    ]
+   },
+   "A": "retag",
+   "reason": {
+    "opus": "With the key held out, pronoun and parental-notice items scatter across several wide civil-rights and education labels, with nothing to separate them from unrelated items.",
+    "sonnet": "Names, pronouns and parental notice items have no own label; they spread over two Other boxes, or a Congress term mostly about other discrimination."
+   }
+  },
+  "C40:education-library-books": {
+   "kind": "new",
+   "topic": "education-library-books",
+   "B": "map-broad",
+   "B_labels": {
+    "opus": [
+     "OTHER:Education and Schools"
+    ],
+    "sonnet": [
+     "OTHER:Education and Schools"
+    ]
+   },
+   "C": "map-broad",
+   "C_labels": {
+    "opus": [
+     "OTHER:Education and Schools",
+     "speech-and-assembly"
+    ],
+    "sonnet": [
+     "OTHER:Education and Schools"
+    ]
+   },
+   "D": "map-broad",
+   "D_labels": {
+    "opus": [
+     "Libraries and archives",
+     "Books and print media"
+    ],
+    "sonnet": [
+     "Libraries and archives",
+     "Books and print media"
+    ]
+   },
+   "A": "retag",
+   "reason": {
+    "opus": "Book-challenge items, especially for public libraries, would sit in the Education Other box or speech labels alongside unrelated items.",
+    "sonnet": "Library book items have no subject in B or C and sit in the Education Other box."
+   }
+  },
+  "C40:education-school-police": {
+   "kind": "new",
+   "topic": "education-school-police",
+   "B": "map-broad",
+   "B_labels": {
+    "opus": [
+     "public-safety-approach",
+     "OTHER:Education and Schools"
+    ],
+    "sonnet": [
+     "OTHER:Education and Schools",
+     "public-safety-approach"
+    ]
+   },
+   "C": "map-broad",
+   "C_labels": {
+    "opus": [
+     "school-operations",
+     "public-safety-approach"
+    ],
+    "sonnet": [
+     "OTHER:Education and Schools",
+     "public-safety-approach"
+    ]
+   },
+   "D": "retag",
+   "D_labels": {
+    "opus": [
+     "Law enforcement officers",
+     "School administration",
+     "Crime prevention"
+    ],
+    "sonnet": [
+     "Law enforcement officers",
+     "School administration",
+     "Elementary and secondary education"
+    ]
+   },
+   "A": "retag",
+   "reason": {
+    "opus": "School-police items would sit under general police-funding or school-operations labels that mostly cover other things.",
+    "sonnet": "School police items sit in the Education Other box or general police budget labels; no Congress term singles out police in schools."
+   }
+  },
+  "C40:education-charter-authorization": {
+   "kind": "new",
+   "topic": "education-charter-authorization",
+   "B": "map-broad",
+   "B_labels": {
+    "opus": [
+     "OTHER:Education and Schools",
+     "school-vouchers"
+    ],
+    "sonnet": [
+     "OTHER:Education and Schools"
+    ]
+   },
+   "C": "map-broad",
+   "C_labels": {
+    "opus": [
+     "OTHER:Education and Schools"
+    ],
+    "sonnet": [
+     "OTHER:Education and Schools"
+    ]
+   },
+   "D": "retag",
+   "D_labels": {
+    "opus": [
+     "Elementary and secondary education",
+     "School administration"
+    ],
+    "sonnet": [
+     "Elementary and secondary education",
+     "Education programs funding"
+    ]
+   },
+   "A": "retag",
+   "reason": {
+    "opus": "B's Education Other box also holds higher education, teacher licensing and testing; D has no charter-school term.",
+    "sonnet": "Charter school items have no own subject in B or C; no Congress term names charter schools, so they spread across wide K-12 terms."
+   }
+  },
+  "C40:education-ai": {
+   "kind": "new",
+   "topic": "education-ai",
+   "B": "map-broad",
+   "B_labels": {
+    "opus": [
+     "ai-regulation",
+     "OTHER:Education and Schools"
+    ],
+    "sonnet": [
+     "ai-regulation",
+     "OTHER:Education and Schools"
+    ]
+   },
+   "C": "map-broad",
+   "C_labels": {
+    "opus": [
+     "ai-regulation",
+     "OTHER:Education and Schools"
+    ],
+    "sonnet": [
+     "ai-regulation",
+     "OTHER:Education and Schools"
+    ]
+   },
+   "D": "map-broad",
+   "D_labels": {
+    "opus": [
+     "Educational technology and distance education",
+     "Advanced technology and technological innovations"
+    ],
+    "sonnet": [
+     "Educational technology and distance education",
+     "Computers and information technology"
+    ]
+   },
+   "A": "retag",
+   "reason": {
+    "opus": "Classroom-AI items would sit under the general AI label or the Education Other box, both mostly about other things.",
+    "sonnet": "AI in schools items sit under general AI rules or the Education Other box, or a Congress edtech term mostly about distance learning."
+   }
+  },
+  "C41:growth-and-development": {
+   "kind": "substantive-rewrite",
+   "topic": "growth-and-development",
+   "scope_moved": false,
+   "B": "map",
+   "B_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "C": "map",
+   "C_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "D": "map",
+   "D_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "A": "map",
+   "reason": {
+    "opus": "Chairs reworded and re-cut; the same items are about the topic.",
+    "sonnet": "Same items, only the chairs were reworded."
+   }
+  },
+  "C42:judicial-transparency": {
+   "kind": "substantive-rewrite",
+   "topic": "judicial-transparency",
+   "scope_moved": false,
+   "B": "map",
+   "B_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "C": "map",
+   "C_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "D": "map",
+   "D_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "A": "map",
+   "reason": {
+    "opus": "Chairs re-cut along a different axis over the same court-openness items.",
+    "sonnet": "Same items, chairs re-cut on a different axis."
+   }
+  },
+  "C44:judicial-police-accountability": {
+   "kind": "substantive-rewrite",
+   "topic": "judicial-police-accountability",
+   "scope_moved": false,
+   "B": "map",
+   "B_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "C": "map",
+   "C_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "D": "map",
+   "D_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "A": "map",
+   "reason": {
+    "opus": "Rewording of chair orientation; the misconduct-oversight items are unchanged.",
+    "sonnet": "Same misconduct items; only the orientation of the question changed."
+   }
+  },
+  "C46:judicial-access-to-justice": {
+   "kind": "substantive-rewrite",
+   "topic": "judicial-access-to-justice",
+   "scope_moved": true,
+   "B": "map",
+   "B_labels": {
+    "opus": [
+     "judicial-access-to-justice"
+    ],
+    "sonnet": []
+   },
+   "C": "map",
+   "C_labels": {
+    "opus": [
+     "judicial-access-to-justice"
+    ],
+    "sonnet": []
+   },
+   "D": "map",
+   "D_labels": {
+    "opus": [
+     "Legal fees and court costs",
+     "Lawyers and legal services"
+    ],
+    "sonnet": []
+   },
+   "A": "retag",
+   "reason": {
+    "opus": "Scope moved from litigation policy (who may sue) to access to the courts (fees, legal aid), which all three vocabularies already name.",
+    "sonnet": "Same court-access items, reframed axis."
+   }
+  },
+  "C47:cannabis-policy": {
+   "kind": "new",
+   "topic": "cannabis-policy",
+   "B": "map-broad",
+   "B_labels": {
+    "opus": [
+     "OTHER:Public Safety and Law Enforcement"
+    ],
+    "sonnet": [
+     "OTHER:Public Safety and Law Enforcement"
+    ]
+   },
+   "C": "map-broad",
+   "C_labels": {
+    "opus": [
+     "drug-enforcement",
+     "OTHER:Public Safety and Law Enforcement"
+    ],
+    "sonnet": [
+     "OTHER:Public Safety and Law Enforcement",
+     "drug-enforcement"
+    ]
+   },
+   "D": "map-broad",
+   "D_labels": {
+    "opus": [
+     "Drug, alcohol, tobacco use",
+     "Drug trafficking and controlled substances",
+     "Drugs"
+    ],
+    "sonnet": [
+     "Drug, alcohol, tobacco use",
+     "Drugs"
+    ]
+   },
+   "A": "retag",
+   "reason": {
+    "opus": "With cannabis-policy held out, cannabis items fall under general drug or public-safety labels that mostly cover other drugs and crimes, and D has no marijuana term.",
+    "sonnet": "With cannabis-policy removed, cannabis items fall under an Other box or wide drug terms shared with other drug items."
+   }
+  },
+  "C48:israel-military-aid": {
+   "kind": "new",
+   "topic": "israel-military-aid",
+   "B": "map-broad",
+   "B_labels": {
+    "opus": [
+     "OTHER:Foreign Policy and National Security"
+    ],
+    "sonnet": [
+     "OTHER:Foreign Policy and National Security"
+    ]
+   },
+   "C": "map-broad",
+   "C_labels": {
+    "opus": [
+     "diplomacy-and-foreign-aid"
+    ],
+    "sonnet": [
+     "diplomacy-and-foreign-aid",
+     "OTHER:Foreign Policy and National Security"
+    ]
+   },
+   "D": "map",
+   "D_labels": {
+    "opus": [
+     "Israel",
+     "Military assistance, sales, and agreements",
+     "Arab-Israeli relations"
+    ],
+    "sonnet": [
+     "Israel",
+     "Military assistance, sales, and agreements"
+    ]
+   },
+   "A": "retag",
+   "reason": {
+    "opus": "B and C leave only the Foreign Policy Other box or general foreign aid, where Israel items are a small share; D's Israel term combined with military assistance singles them out.",
+    "sonnet": "Without the Israel key, B and C leave aid items in a wide foreign-policy label; D has an Israel term."
+   }
+  },
+  "C49:military-intervention": {
+   "kind": "new",
+   "topic": "military-intervention",
+   "B": "map-broad",
+   "B_labels": {
+    "opus": [
+     "OTHER:Foreign Policy and National Security"
+    ],
+    "sonnet": [
+     "OTHER:Foreign Policy and National Security"
+    ]
+   },
+   "C": "map-broad",
+   "C_labels": {
+    "opus": [
+     "OTHER:Foreign Policy and National Security"
+    ],
+    "sonnet": [
+     "OTHER:Foreign Policy and National Security"
+    ]
+   },
+   "D": "map",
+   "D_labels": {
+    "opus": [
+     "Conflicts and wars",
+     "War and emergency powers",
+     "Armed forces abroad",
+     "Military operations and strategy",
+     "Congress and military policy"
+    ],
+    "sonnet": [
+     "War and emergency powers",
+     "Armed forces abroad",
+     "Military operations and strategy",
+     "Conflicts and wars"
+    ]
+   },
+   "A": "retag",
+   "reason": {
+    "opus": "With military-intervention held out, B and C have only the Foreign Policy Other box, which mostly holds other matters; D has specific war-powers and conflict terms.",
+    "sonnet": "War-powers and force items would sit in the foreign-policy Other box in B and C."
+   }
+  },
+  "C50:defense-spending": {
+   "kind": "new",
+   "topic": "defense-spending",
+   "B": "map-broad",
+   "B_labels": {
+    "opus": [
+     "OTHER:Foreign Policy and National Security"
+    ],
+    "sonnet": [
+     "OTHER:Foreign Policy and National Security",
+     "taxes"
+    ]
+   },
+   "C": "map-broad",
+   "C_labels": {
+    "opus": [
+     "OTHER:Foreign Policy and National Security",
+     "military-personnel"
+    ],
+    "sonnet": [
+     "OTHER:Foreign Policy and National Security",
+     "military-personnel"
+    ]
+   },
+   "D": "map",
+   "D_labels": {
+    "opus": [
+     "Defense spending",
+     "Defense budgets",
+     "Department of Defense",
+     "Military procurement, research, weapons development"
+    ],
+    "sonnet": [
+     "Defense spending",
+     "Defense budgets",
+     "Military procurement, research, weapons development"
+    ]
+   },
+   "A": "retag",
+   "reason": {
+    "opus": "Without defense-spending, B and C put military budgets in the Foreign Policy Other box or personnel, mostly about other things; D names defense spending directly.",
+    "sonnet": "Without the defense-spending key, military budget items land in an Other box or a general budget label."
+   }
+  },
+  "C51:minimum-wage": {
+   "kind": "new",
+   "topic": "minimum-wage",
+   "B": "map-broad",
+   "B_labels": {
+    "opus": [
+     "OTHER:Economic Policy and Labor"
+    ],
+    "sonnet": [
+     "OTHER:Economic Policy and Labor"
+    ]
+   },
+   "C": "map-broad",
+   "C_labels": {
+    "opus": [
+     "workplace-standards"
+    ],
+    "sonnet": [
+     "workplace-standards",
+     "OTHER:Economic Policy and Labor"
+    ]
+   },
+   "D": "map-broad",
+   "D_labels": {
+    "opus": [
+     "Wages and earnings",
+     "Labor standards"
+    ],
+    "sonnet": [
+     "Wages and earnings",
+     "Labor standards"
+    ]
+   },
+   "A": "retag",
+   "reason": {
+    "opus": "Without minimum-wage, wage-floor items sit under broad labor labels (Economic Other, workplace rules, wages) dominated by other work issues.",
+    "sonnet": "Wage-floor items share labels with many other labor items once minimum-wage is removed."
+   }
+  },
+  "C52:gun-policy": {
+   "kind": "new",
+   "topic": "gun-policy",
+   "B": "map-broad",
+   "B_labels": {
+    "opus": [
+     "OTHER:Public Safety and Law Enforcement"
+    ],
+    "sonnet": [
+     "OTHER:Public Safety and Law Enforcement"
+    ]
+   },
+   "C": "map-broad",
+   "C_labels": {
+    "opus": [
+     "OTHER:Public Safety and Law Enforcement"
+    ],
+    "sonnet": [
+     "OTHER:Public Safety and Law Enforcement"
+    ]
+   },
+   "D": "map",
+   "D_labels": {
+    "opus": [
+     "Firearms and explosives",
+     "Firearms",
+     "Ammunition"
+    ],
+    "sonnet": [
+     "Firearms and explosives",
+     "Firearms",
+     "Ammunition"
+    ]
+   },
+   "A": "retag",
+   "reason": {
+    "opus": "Without gun-policy, B and C leave only the Public Safety Other box, which mostly holds other crimes; D has firearms terms.",
+    "sonnet": "Without gun-policy, firearm items fall into the Public Safety Other box in B and C."
+   }
+  },
+  "C53:ranked-choice-voting": {
+   "kind": "new",
+   "topic": "ranked-choice-voting",
+   "B": "map-broad",
+   "B_labels": {
+    "opus": [
+     "OTHER:Governance, Democracy, and Institutional Reform"
+    ],
+    "sonnet": [
+     "OTHER:Governance, Democracy, and Institutional Reform"
+    ]
+   },
+   "C": "map-broad",
+   "C_labels": {
+    "opus": [
+     "election-administration"
+    ],
+    "sonnet": [
+     "election-administration",
+     "OTHER:Governance, Democracy, and Institutional Reform"
+    ]
+   },
+   "D": "map-broad",
+   "D_labels": {
+    "opus": [
+     "Elections, voting, political campaign regulation",
+     "Election administration"
+    ],
+    "sonnet": [
+     "Elections, voting, political campaign regulation",
+     "Election administration"
+    ]
+   },
+   "A": "retag",
+   "reason": {
+    "opus": "Without ranked-choice-voting, voting-method items fall into general election-administration or governance labels where they are a small share.",
+    "sonnet": "Voting-method items only reach wide election labels; D is mostly federal and has few such items."
+   }
+  },
+  "C54:school-vouchers": {
+   "kind": "substantive-rewrite",
+   "topic": "school-vouchers",
+   "scope_moved": false,
+   "B": "map",
+   "B_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "C": "map",
+   "C_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "D": "map",
+   "D_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "A": "map",
+   "reason": {
+    "opus": "Funding clauses removed from chairs; the voucher items are unchanged.",
+    "sonnet": "Same voucher items; the axis wording changed."
+   }
+  },
+  "C55:climate-change": {
+   "kind": "substantive-rewrite",
+   "topic": "climate-change",
+   "scope_moved": true,
+   "B": "map",
+   "B_labels": {
+    "opus": [
+     "climate-change"
+    ],
+    "sonnet": [
+     "climate-change"
+    ]
+   },
+   "C": "map",
+   "C_labels": {
+    "opus": [
+     "climate-change"
+    ],
+    "sonnet": [
+     "climate-change"
+    ]
+   },
+   "D": "map",
+   "D_labels": {
+    "opus": [
+     "Alternative and renewable resources",
+     "Alternative energy sources",
+     "Energy efficiency and conservation",
+     "Climate change and greenhouse gases",
+     "Hybrid, electric, and advanced technology vehicles"
+    ],
+    "sonnet": [
+     "Climate change and greenhouse gases",
+     "Alternative and renewable resources",
+     "Energy efficiency and conservation"
+    ]
+   },
+   "A": "retag",
+   "reason": {
+    "opus": "Scope narrowed to clean energy, which every vocabulary's clean-energy labels already describe.",
+    "sonnet": "Scope narrowed to clean energy, which the existing climate-change label already describes."
+   }
+  },
+  "C55:fossil-fuels": {
+   "kind": "substantive-rewrite",
+   "topic": "fossil-fuels",
+   "scope_moved": true,
+   "B": "map",
+   "B_labels": {
+    "opus": [],
+    "sonnet": [
+     "fossil-fuels"
+    ]
+   },
+   "C": "map",
+   "C_labels": {
+    "opus": [],
+    "sonnet": [
+     "fossil-fuels"
+    ]
+   },
+   "D": "map",
+   "D_labels": {
+    "opus": [],
+    "sonnet": [
+     "Oil and gas",
+     "Coal",
+     "Pipelines",
+     "Motor fuels"
+    ]
+   },
+   "A": "retag",
+   "reason": {
+    "opus": "Fossil Fuels keeps the same oil, gas and coal items; only the climate topic's scope moved.",
+    "sonnet": "Fossil items are cleanly covered by the existing fossil-fuels label."
+   }
+  },
+  "C58:surveillance-technology": {
+   "kind": "new",
+   "topic": "surveillance-technology",
+   "B": "retag",
+   "B_labels": {
+    "opus": [
+     "public-safety-approach",
+     "ai-regulation",
+     "OTHER:Technology, Data, and Innovation"
+    ],
+    "sonnet": [
+     "OTHER:Technology, Data, and Innovation",
+     "ai-regulation",
+     "OTHER:Public Safety and Law Enforcement"
+    ]
+   },
+   "C": "map-broad",
+   "C_labels": {
+    "opus": [
+     "intelligence-and-surveillance",
+     "data-privacy"
+    ],
+    "sonnet": [
+     "intelligence-and-surveillance",
+     "data-privacy"
+    ]
+   },
+   "D": "map-broad",
+   "D_labels": {
+    "opus": [
+     "Intelligence activities, surveillance, classified information",
+     "Right of privacy",
+     "Law enforcement administration and funding"
+    ],
+    "sonnet": [
+     "Intelligence activities, surveillance, classified information",
+     "Right of privacy",
+     "Data collection, sharing, protection"
+    ]
+   },
+   "A": "retag",
+   "reason": {
+    "opus": "B scatters police-surveillance items across police funding, AI and Technology Other with no way to separate them; C and D have a government-surveillance label, but it mostly holds federal intelligence items.",
+    "sonnet": "B has only Other boxes for police surveillance; D is a federal vocabulary and describes local police items only loosely."
+   }
+  },
+  "C59:education-library-books": {
+   "kind": "substantive-rewrite",
+   "topic": "education-library-books",
+   "scope_moved": false,
+   "B": "map",
+   "B_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "C": "map",
+   "C_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "D": "map",
+   "D_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "A": "map",
+   "reason": {
+    "opus": "Rungs re-cut; the book-challenge items are unchanged.",
+    "sonnet": "Same book-challenge items; rungs re-cut."
+   }
+  },
+  "C61:education-equity-programs": {
+   "kind": "substantive-rewrite",
+   "topic": "education-equity-programs",
+   "scope_moved": true,
+   "B": "map",
+   "B_labels": {
+    "opus": [
+     "education-equity-programs"
+    ],
+    "sonnet": [
+     "education-equity-programs"
+    ]
+   },
+   "C": "map",
+   "C_labels": {
+    "opus": [
+     "education-equity-programs"
+    ],
+    "sonnet": [
+     "education-equity-programs"
+    ]
+   },
+   "D": "map-broad",
+   "D_labels": {
+    "opus": [
+     "Minority education",
+     "Racial and ethnic relations",
+     "Elementary and secondary education"
+    ],
+    "sonnet": [
+     "Education of the disadvantaged",
+     "Minority education"
+    ]
+   },
+   "A": "retag",
+   "reason": {
+    "opus": "Scope narrowed from achievement gaps to equity offices, plans and training, which B and C name; D's terms for these mostly state and school items mainly cover other minority-education and race matters.",
+    "sonnet": "Scope narrowed to equity programs; D terms are wider than the topic."
+   }
+  },
+  "C62:education-school-police": {
+   "kind": "substantive-rewrite",
+   "topic": "education-school-police",
+   "scope_moved": false,
+   "B": "map",
+   "B_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "C": "map",
+   "C_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "D": "map",
+   "D_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "A": "map",
+   "reason": {
+    "opus": "Rungs reordered by presence; the school-police items are unchanged.",
+    "sonnet": "Same school-police items; rung ordering changed."
+   }
+  },
+  "C63:voting-rights": {
+   "kind": "substantive-rewrite",
+   "topic": "voting-rights",
+   "scope_moved": true,
+   "B": "map-broad",
+   "B_labels": {
+    "opus": [
+     "voting-rights"
+    ],
+    "sonnet": [
+     "voting-rights"
+    ]
+   },
+   "C": "map-broad",
+   "C_labels": {
+    "opus": [
+     "voting-rights"
+    ],
+    "sonnet": [
+     "voting-rights"
+    ]
+   },
+   "D": "map-broad",
+   "D_labels": {
+    "opus": [
+     "Voting rights",
+     "Elections, voting, political campaign regulation"
+    ],
+    "sonnet": [
+     "Voting rights",
+     "Elections, voting, political campaign regulation"
+    ]
+   },
+   "A": "retag",
+   "reason": {
+    "opus": "Scope narrowed to ID and proof of citizenship, but the voting-rights labels also hold mail voting, early voting, registration access and felon voting.",
+    "sonnet": "Registration was added, and voting-rights already covers registration."
+   }
+  },
+  "C64:gun-policy": {
+   "kind": "substantive-rewrite",
+   "topic": "gun-policy",
+   "scope_moved": false,
+   "B": "map",
+   "B_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "C": "map",
+   "C_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "D": "map",
+   "D_labels": {
+    "opus": [],
+    "sonnet": []
+   },
+   "A": "map",
+   "reason": {
+    "opus": "Rungs reworded; the firearms items are unchanged.",
+    "sonnet": "Same firearm items; rungs re-cut."
+   }
+  },
+  "F1": {
+   "kind": "candidate",
+   "topic": "Legal immigration levels / 'legal front door'",
+   "B": "retag",
+   "B_labels": {
+    "opus": [
+     "border-security",
+     "deportation",
+     "OTHER:Civil Rights and Social Policy"
+    ],
+    "sonnet": [
+     "OTHER:Civil Rights and Social Policy"
+    ]
+   },
+   "C": "map",
+   "C_labels": {
+    "opus": [
+     "legal-immigration"
+    ],
+    "sonnet": [
+     "legal-immigration"
+    ]
+   },
+   "D": "map",
+   "D_labels": {
+    "opus": [
+     "Immigration status and procedures",
+     "Visas and passports",
+     "Admission of nonimmigrants",
+     "Citizenship and naturalization",
+     "Refugees, asylum, displaced persons"
+    ],
+    "sonnet": [
+     "Immigration status and procedures",
+     "Visas and passports",
+     "Admission of nonimmigrants",
+     "Citizenship and naturalization"
+    ]
+   },
+   "A": "retag",
+   "reason": {
+    "opus": "B has no legal-immigration subject, so visa and admission items scatter across border, deportation and Civil Rights Other with no way to separate them.",
+    "sonnet": "B has no legal-immigration label, so items sit in the Civil Rights Other box."
+   }
+  },
+  "F2": {
+   "kind": "candidate",
+   "topic": "Immigrant benefits / services",
+   "B": "retag",
+   "B_labels": {
+    "opus": [
+     "healthcare",
+     "medicare/aid",
+     "OTHER:Healthcare and Social Safety Nets"
+    ],
+    "sonnet": []
+   },
+   "C": "retag",
+   "C_labels": {
+    "opus": [
+     "food-assistance",
+     "medicare/aid",
+     "welfare-and-cash-assistance",
+     "legal-immigration"
+    ],
+    "sonnet": []
+   },
+   "D": "map",
+   "D_labels": {
+    "opus": [
+     "Immigrant health and welfare"
+    ],
+    "sonnet": [
+     "Immigrant health and welfare",
+     "Immigrants"
+    ]
+   },
+   "A": "retag",
+   "reason": {
+    "opus": "B and C tag benefit items by the benefit, not by immigrant eligibility, so immigrant-benefit items are mixed into general safety-net labels; D has a specific immigrant health and welfare term.",
+    "sonnet": "In B and C, immigrant benefit items are spread over healthcare, food and welfare labels with no way to isolate the immigrant ones."
+   }
+  },
+  "F3": {
+   "kind": "candidate",
+   "topic": "Family-based vs skills-based immigration composition",
+   "B": "retag",
+   "B_labels": {
+    "opus": [
+     "border-security",
+     "deportation",
+     "OTHER:Civil Rights and Social Policy"
+    ],
+    "sonnet": [
+     "OTHER:Civil Rights and Social Policy"
+    ]
+   },
+   "C": "map-broad",
+   "C_labels": {
+    "opus": [
+     "legal-immigration"
+    ],
+    "sonnet": [
+     "legal-immigration"
+    ]
+   },
+   "D": "map-broad",
+   "D_labels": {
+    "opus": [
+     "Admission of nonimmigrants",
+     "Foreign labor",
+     "Alien labor",
+     "Immigration status and procedures"
+    ],
+    "sonnet": [
+     "Immigration status and procedures",
+     "Admission of nonimmigrants",
+     "Foreign labor"
+    ]
+   },
+   "A": "retag",
+   "reason": {
+    "opus": "B has no legal-immigration subject; C and D catch visa items but those labels also hold refugees, naturalization and status matters not about family-versus-skills composition.",
+    "sonnet": "B has no legal-immigration label, so items sit in an Other box."
+   }
+  },
+  "F4": {
+   "kind": "candidate",
+   "topic": "Drug policy (harder drugs)",
+   "B": "map-broad",
+   "B_labels": {
+    "opus": [
+     "OTHER:Public Safety and Law Enforcement",
+     "OTHER:Healthcare and Social Safety Nets"
+    ],
+    "sonnet": [
+     "OTHER:Public Safety and Law Enforcement",
+     "OTHER:Healthcare and Social Safety Nets"
+    ]
+   },
+   "C": "map",
+   "C_labels": {
+    "opus": [
+     "drug-enforcement",
+     "mental-health-and-addiction"
+    ],
+    "sonnet": [
+     "drug-enforcement",
+     "mental-health-and-addiction"
+    ]
+   },
+   "D": "map",
+   "D_labels": {
+    "opus": [
+     "Drug trafficking and controlled substances",
+     "Drug abuse",
+     "Drug abuse treatment",
+     "Drug law enforcement",
+     "Drug abuse prevention"
+    ],
+    "sonnet": [
+     "Drug trafficking and controlled substances",
+     "Drug abuse",
+     "Drug abuse treatment",
+     "Drug law enforcement"
+    ]
+   },
+   "A": "retag",
+   "reason": {
+    "opus": "B only has the Public Safety and Health Other boxes, which mostly hold other matters.",
+    "sonnet": "B has no drug label, so items sit in two Other boxes."
+   }
+  },
+  "F5": {
+   "kind": "candidate",
+   "topic": "Iran strike question",
+   "B": "map-broad",
+   "B_labels": {
+    "opus": [
+     "military-intervention"
+    ],
+    "sonnet": [
+     "military-intervention"
+    ]
+   },
+   "C": "map-broad",
+   "C_labels": {
+    "opus": [
+     "military-intervention"
+    ],
+    "sonnet": [
+     "military-intervention"
+    ]
+   },
+   "D": "map",
+   "D_labels": {
+    "opus": [
+     "Iran",
+     "War and emergency powers",
+     "Conflicts and wars"
+    ],
+    "sonnet": [
+     "War and emergency powers",
+     "Armed forces abroad",
+     "Iran"
+    ]
+   },
+   "A": "retag",
+   "reason": {
+    "opus": "B and C reach Iran-strike items only through military-intervention, which mostly covers other conflicts; D can intersect Iran with war terms.",
+    "sonnet": "Absorbed by military-intervention, which exists."
+   }
+  },
+  "F6": {
+   "kind": "candidate",
+   "topic": "Global force posture (separate from budget)",
+   "B": "map",
+   "B_labels": {
+    "opus": [
+     "military-intervention"
+    ],
+    "sonnet": [
+     "military-intervention",
+     "defense-spending"
+    ]
+   },
+   "C": "map",
+   "C_labels": {
+    "opus": [
+     "military-intervention",
+     "military-personnel"
+    ],
+    "sonnet": [
+     "military-intervention",
+     "defense-spending"
+    ]
+   },
+   "D": "map",
+   "D_labels": {
+    "opus": [
+     "Armed forces abroad",
+     "Military operations and strategy",
+     "Military facilities and property",
+     "Alliances",
+     "Collective security"
+    ],
+    "sonnet": [
+     "Armed forces abroad",
+     "Military operations and strategy",
+     "Military command and structure"
+    ]
+   },
+   "A": "retag",
+   "reason": {
+    "opus": "",
+    "sonnet": "Posture items fit existing military labels."
+   }
+  },
+  "F7": {
+   "kind": "candidate",
+   "topic": "education-discipline",
+   "B": "map-broad",
+   "B_labels": {
+    "opus": [
+     "education-equity-programs",
+     "OTHER:Education and Schools"
+    ],
+    "sonnet": [
+     "OTHER:Education and Schools",
+     "education-equity-programs"
+    ]
+   },
+   "C": "map-broad",
+   "C_labels": {
+    "opus": [
+     "school-operations",
+     "education-equity-programs"
+    ],
+    "sonnet": [
+     "school-operations",
+     "education-equity-programs"
+    ]
+   },
+   "D": "map-broad",
+   "D_labels": {
+    "opus": [
+     "Elementary and secondary education",
+     "School administration"
+    ],
+    "sonnet": [
+     "School administration",
+     "Education of the disadvantaged"
+    ]
+   },
+   "A": "retag",
+   "reason": {
+    "opus": "No vocabulary has a discipline subject; discipline items sit in broad school labels that mostly cover other matters.",
+    "sonnet": "No label names school discipline; items sit in an Other box or labels covering much else."
+   }
+  },
+  "F8": {
+   "kind": "candidate",
+   "topic": "education-teacher-pay",
+   "B": "map-broad",
+   "B_labels": {
+    "opus": [
+     "education-school-budget"
+    ],
+    "sonnet": [
+     "education-school-budget"
+    ]
+   },
+   "C": "map-broad",
+   "C_labels": {
+    "opus": [
+     "education-school-budget"
+    ],
+    "sonnet": [
+     "education-school-budget"
+    ]
+   },
+   "D": "map-broad",
+   "D_labels": {
+    "opus": [
+     "Teaching, teachers, curricula",
+     "Wages and earnings"
+    ],
+    "sonnet": [
+     "Teaching, teachers, curricula",
+     "Education programs funding"
+    ]
+   },
+   "A": "retag",
+   "reason": {
+    "opus": "Teacher pay sits inside school-budget or broad teacher/wage labels that mostly cover other funding and staffing items.",
+    "sonnet": "D terms on teachers and education funding cover much besides pay."
+   }
+  },
+  "F9": {
+   "kind": "candidate",
+   "topic": "education-school-closures",
+   "B": "map-broad",
+   "B_labels": {
+    "opus": [
+     "education-school-budget",
+     "OTHER:Education and Schools"
+    ],
+    "sonnet": [
+     "OTHER:Education and Schools"
+    ]
+   },
+   "C": "map-broad",
+   "C_labels": {
+    "opus": [
+     "school-operations"
+    ],
+    "sonnet": [
+     "school-operations"
+    ]
+   },
+   "D": "map-broad",
+   "D_labels": {
+    "opus": [
+     "Educational facilities and institutions",
+     "School administration"
+    ],
+    "sonnet": [
+     "Educational facilities and institutions",
+     "School administration"
+    ]
+   },
+   "A": "retag",
+   "reason": {
+    "opus": "No vocabulary has a school-closure subject; closures sit in broad facility, operations or budget labels.",
+    "sonnet": "Closures have no dedicated label; they sit under wide school-operations or Other labels."
+   }
+  },
+  "F12": {
+   "kind": "candidate",
+   "topic": "Ballot access ladder",
+   "B": "map",
+   "B_labels": {
+    "opus": [
+     "voting-rights"
+    ],
+    "sonnet": [
+     "voting-rights"
+    ]
+   },
+   "C": "map",
+   "C_labels": {
+    "opus": [
+     "voting-rights",
+     "election-administration"
+    ],
+    "sonnet": [
+     "voting-rights",
+     "election-administration"
+    ]
+   },
+   "D": "map-broad",
+   "D_labels": {
+    "opus": [
+     "Elections, voting, political campaign regulation",
+     "Voting rights",
+     "Election administration"
+    ],
+    "sonnet": [
+     "Voting rights",
+     "Election administration"
+    ]
+   },
+   "A": "retag",
+   "reason": {
+    "opus": "D's election terms for these mostly state items also cover campaign regulation and other election matters.",
+    "sonnet": "Early voting, mail access and registration are named in voting-rights."
+   }
+  },
+  "F13": {
+   "kind": "candidate",
+   "topic": "Local elections topic (county clerks)",
+   "B": "map-broad",
+   "B_labels": {
+    "opus": [
+     "voting-rights",
+     "OTHER:Governance, Democracy, and Institutional Reform"
+    ],
+    "sonnet": [
+     "voting-rights",
+     "OTHER:Governance, Democracy, and Institutional Reform"
+    ]
+   },
+   "C": "map",
+   "C_labels": {
+    "opus": [
+     "election-administration",
+     "voting-rights"
+    ],
+    "sonnet": [
+     "election-administration",
+     "voting-rights"
+    ]
+   },
+   "D": "map-broad",
+   "D_labels": {
+    "opus": [
+     "Election administration",
+     "Elections, voting, political campaign regulation"
+    ],
+    "sonnet": [
+     "Election administration",
+     "Elections, voting, political campaign regulation"
+    ]
+   },
+   "A": "retag",
+   "reason": {
+    "opus": "B puts election administration in the Governance Other box, which mostly holds other matters; D's terms are federal and broad for county-clerk items.",
+    "sonnet": "B puts election administration in an Other box; D is a federal vocabulary and fits county items loosely."
+   }
+  },
+  "F14": {
+   "kind": "candidate",
+   "topic": "tenant-protections (local)",
+   "B": "map",
+   "B_labels": {
+    "opus": [
+     "rent-regulation"
+    ],
+    "sonnet": [
+     "rent-regulation"
+    ]
+   },
+   "C": "map",
+   "C_labels": {
+    "opus": [
+     "rent-regulation",
+     "code-enforcement"
+    ],
+    "sonnet": [
+     "rent-regulation",
+     "code-enforcement"
+    ]
+   },
+   "D": "map",
+   "D_labels": {
+    "opus": [
+     "Landlord and tenant"
+    ],
+    "sonnet": [
+     "Landlord and tenant"
+    ]
+   },
+   "A": "retag",
+   "reason": {
+    "opus": "",
+    "sonnet": "Tenant protections and landlord duties are named in rent-regulation."
+   }
+  },
+  "F15": {
+   "kind": "candidate",
+   "topic": "Medicaid-only state ladder",
+   "B": "map",
+   "B_labels": {
+    "opus": [
+     "medicare/aid"
+    ],
+    "sonnet": [
+     "medicare/aid"
+    ]
+   },
+   "C": "map",
+   "C_labels": {
+    "opus": [
+     "medicare/aid"
+    ],
+    "sonnet": [
+     "medicare/aid"
+    ]
+   },
+   "D": "map",
+   "D_labels": {
+    "opus": [
+     "Medicaid"
+    ],
+    "sonnet": [
+     "Medicaid"
+    ]
+   },
+   "A": "retag",
+   "reason": {
+    "opus": "",
+    "sonnet": "Medicaid is covered directly."
+   }
+  },
+  "F16": {
+   "kind": "candidate",
+   "topic": "Climate adaptation / resilience",
+   "B": "retag",
+   "B_labels": {
+    "opus": [
+     "OTHER:Environment and Climate Policy",
+     "OTHER:Public Safety and Law Enforcement"
+    ],
+    "sonnet": [
+     "OTHER:Environment and Climate Policy",
+     "climate-change"
+    ]
+   },
+   "C": "map-broad",
+   "C_labels": {
+    "opus": [
+     "water",
+     "emergency-management"
+    ],
+    "sonnet": [
+     "water",
+     "emergency-management",
+     "climate-change"
+    ]
+   },
+   "D": "map-broad",
+   "D_labels": {
+    "opus": [
+     "Floods and storm protection",
+     "Coastal zone",
+     "Water quality",
+     "Climate change and greenhouse gases"
+    ],
+    "sonnet": [
+     "Floods and storm protection",
+     "Coastal zone",
+     "Water quality",
+     "Natural disasters"
+    ]
+   },
+   "A": "retag",
+   "reason": {
+    "opus": "Adaptation items scatter across Other boxes in B; C and D have water, flood and coastal labels that mostly cover non-resilience matters.",
+    "sonnet": "Resilience items span water, disaster and climate labels that also hold much unrelated material."
+   }
+  },
+  "F17": {
+   "kind": "candidate",
+   "topic": "Short-Term Rental Regulation",
+   "B": "retag",
+   "B_labels": {
+    "opus": [
+     "residential-zoning",
+     "rent-regulation",
+     "OTHER:Economic Policy and Labor"
+    ],
+    "sonnet": [
+     "OTHER:Economic Policy and Labor",
+     "residential-zoning"
+    ]
+   },
+   "C": "retag",
+   "C_labels": {
+    "opus": [
+     "business-licensing",
+     "residential-zoning",
+     "code-enforcement"
+    ],
+    "sonnet": [
+     "business-licensing",
+     "residential-zoning",
+     "code-enforcement"
+    ]
+   },
+   "D": "retag",
+   "D_labels": {
+    "opus": [
+     "Travel and tourism",
+     "Real estate business"
+    ],
+    "sonnet": [
+     "Travel and tourism",
+     "Licensing and registrations",
+     "Real estate business"
+    ]
+   },
+   "A": "retag",
+   "reason": {
+    "opus": "No vocabulary has a short-term-rental subject; these local items spread across zoning, licensing and business labels that cover much unrelated material.",
+    "sonnet": "No label names short-term rentals; items sit under licensing, zoning or Other labels, and D is federal."
+   }
+  },
+  "F18": {
+   "kind": "candidate",
+   "topic": "Parental notification draft A1 v2 (education-gender-identity)",
+   "B": "map",
+   "B_labels": {
+    "opus": [
+     "education-gender-identity"
+    ],
+    "sonnet": [
+     "education-gender-identity"
+    ]
+   },
+   "C": "map",
+   "C_labels": {
+    "opus": [
+     "education-gender-identity"
+    ],
+    "sonnet": [
+     "education-gender-identity"
+    ]
+   },
+   "D": "map-broad",
+   "D_labels": {
+    "opus": [
+     "Sex, gender, sexual orientation discrimination",
+     "Elementary and secondary education",
+     "Families"
+    ],
+    "sonnet": [
+     "Sex, gender, sexual orientation discrimination",
+     "Elementary and secondary education"
+    ]
+   },
+   "A": "retag",
+   "reason": {
+    "opus": "D has no student gender-identity term; the nearest terms mostly cover other discrimination and schooling items.",
+    "sonnet": "D has no school gender-identity term; its labels are wider."
+   }
+  }
+ },
+ "disagreements": [
+  [
+   "C2:judicial-criminal-justice",
+   "C",
+   "map",
+   "map-broad"
+  ],
+  [
+   "C2:judicial-access-to-justice",
+   "C",
+   "map",
+   "map-broad"
+  ],
+  [
+   "C2:judicial-transparency",
+   "C",
+   "map",
+   "map-broad"
+  ],
+  [
+   "C2:judicial-transparency",
+   "D",
+   "map-broad",
+   "retag"
+  ],
+  [
+   "C7:religious-freedom",
+   "D",
+   "map-broad",
+   "map"
+  ],
+  [
+   "C17:campaign-finance",
+   "D",
+   "map",
+   "map-broad"
+  ],
+  [
+   "C18:campaign-transparency",
+   "B",
+   "map-broad",
+   "map"
+  ],
+  [
+   "C18:campaign-transparency",
+   "C",
+   "map-broad",
+   "map"
+  ],
+  [
+   "C40:education-school-budget",
+   "C",
+   "map",
+   "map-broad"
+  ],
+  [
+   "C40:education-curriculum",
+   "D",
+   "map-broad",
+   "map"
+  ],
+  [
+   "C40:education-gender-identity",
+   "B",
+   "retag",
+   "map-broad"
+  ],
+  [
+   "C40:education-gender-identity",
+   "C",
+   "retag",
+   "map-broad"
+  ],
+  [
+   "C40:education-library-books",
+   "D",
+   "map-broad",
+   "map"
+  ],
+  [
+   "C40:education-school-police",
+   "D",
+   "map-broad",
+   "retag"
+  ],
+  [
+   "C40:education-charter-authorization",
+   "C",
+   "map",
+   "map-broad"
+  ],
+  [
+   "C40:education-charter-authorization",
+   "D",
+   "map-broad",
+   "retag"
+  ],
+  [
+   "C58:surveillance-technology",
+   "B",
+   "retag",
+   "map-broad"
+  ],
+  [
+   "C58:surveillance-technology",
+   "C",
+   "map-broad",
+   "map"
+  ],
+  [
+   "C63:voting-rights",
+   "B",
+   "map-broad",
+   "map"
+  ],
+  [
+   "C63:voting-rights",
+   "C",
+   "map-broad",
+   "map"
+  ],
+  [
+   "C63:voting-rights",
+   "D",
+   "map-broad",
+   "map"
+  ],
+  [
+   "F1",
+   "B",
+   "retag",
+   "map-broad"
+  ],
+  [
+   "F3",
+   "B",
+   "retag",
+   "map-broad"
+  ],
+  [
+   "F3",
+   "C",
+   "map-broad",
+   "map"
+  ],
+  [
+   "F3",
+   "D",
+   "map-broad",
+   "map"
+  ],
+  [
+   "F5",
+   "B",
+   "map-broad",
+   "map"
+  ],
+  [
+   "F5",
+   "C",
+   "map-broad",
+   "map"
+  ],
+  [
+   "F8",
+   "B",
+   "map-broad",
+   "map"
+  ],
+  [
+   "F8",
+   "C",
+   "map-broad",
+   "map"
+  ],
+  [
+   "F12",
+   "D",
+   "map-broad",
+   "map"
+  ],
+  [
+   "F16",
+   "B",
+   "retag",
+   "map-broad"
+  ],
+  [
+   "F17",
+   "B",
+   "retag",
+   "map-broad"
+  ],
+  [
+   "F17",
+   "C",
+   "retag",
+   "map-broad"
+  ],
+  [
+   "F17",
+   "D",
+   "retag",
+   "map-broad"
+  ]
+ ]
+}

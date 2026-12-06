@@ -1,0 +1,97 @@
+{
+  "id": "MN-HF-1586-2017",
+  "scope": "state:mn",
+  "title": "HF1586 (2017-2018 Regular): Practice of challenges due to guardianship, incompetence, felony conviction, and noncitizenship consolidated; secretary of state required to update voter status in the statewide voter registration system; notice of a change in voter status required; process to contest a change in voter status provided; provisions ballot system established; and conforming changes made.",
+  "urls": [
+    "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF1586&ssn=0&y=2017",
+    "https://www.revisor.mn.gov/bills/text.php?number=HF1586&version=0&session=ls90&session_year=2017&session_number=0"
+  ],
+  "version": "as-filed",
+  "sponsors": [
+    {
+      "name": "Duane Quam",
+      "role": "prime",
+      "version": "Open States sponsor list",
+      "politician_id": "8f781313-476b-48a0-b80c-c57a683b7db8"
+    },
+    {
+      "name": "John Poston",
+      "role": "co",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Cindy Pugh",
+      "role": "co",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Bob Dettmer",
+      "role": "co",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Josh Heintzeman",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "0bfc2626-fbf0-44cc-bd0d-ffcd10b12d44"
+    },
+    {
+      "name": "Jerry Hertaus",
+      "role": "co",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Anna Wills",
+      "role": "co",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Jim Newberger",
+      "role": "co",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Steve Drazkowski",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "b697907e-c2ac-40d5-805d-c6a06d88943b"
+    },
+    {
+      "name": "Linda Runbeck",
+      "role": "co",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Kathy Lohmer",
+      "role": "co",
+      "version": "Open States sponsor list"
+    },
+    {
+      "name": "Glenn Gruenhagen",
+      "role": "co",
+      "version": "Open States sponsor list",
+      "politician_id": "9c835ab1-0d18-463f-a6ad-5991e1281523"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0); official copy, https://www.revisor.mn.gov/bills/90/2017/0/HF/1586/versions/0/ (Open States text id 90339317))",
+    "fetched_at": "2026-12-03T22:39:35.181474Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-HF-1586-2017.v0.html",
+      "sha256": "f037e542a75029125c671b4e6b71df2e0a4f35fe992c22c092de4c32d1b6fc32"
+    },
+    "note": "Revisor version 0 (introduced); the file shows no date. No floor vote recorded. Broad: mostly voter-list maintenance (reports on guardianship, incompetence, felony and noncitizen records; secretary of state updates voter status; notice and a process to contest a change; repeals of 201.15, 201.155, 201.157, 201.158); the provisional-ballot part is Sections 8, 10 and 11 of the bill. Sec. 10 keeps the existing oath-and-vote path for a challenged individual whose answers do not show ineligibility and adds a provisional ballot only where the answers show ineligibility."
+  },
+  "operative_text": "Section 8 (Minn. Stat. 204C.10, para. (c)): Before the applicant signs the roster or voter signature certificate, an election judge must confirm the applicant's name, address, and date of birth. A voter whose registration status is listed as challenged must not be allowed to sign the polling place roster or sign a voter signature certificate unless the challenge is resolved as provided in section 204C.12. A voter with a challenged status must be allowed to cast a provisional ballot as provided in section 204C.135.\nSection 10 (Minn. Stat. 204C.12, subd. 3): If the answers to the questions show that the individual is not eligible to vote in that precinct and the challenge is not withdrawn, the individual must not be allowed to sign the polling place roster or voter signature certificate, but must be allowed to cast a provisional ballot as provided in section 204C.135.\nSection 11 (new Minn. Stat. 204C.135, subd. 1): A voter seeking to cast a provisional ballot must sign a provisional ballot roster or a provisional voter signature certificate, and complete a provisional ballot envelope. The envelope must contain a space for the voter to list the voter's name, address of residence, date of birth, voter identification number, and any other information prescribed by the secretary of state. The voter must also swear or affirm, in writing, that the voter is eligible to vote, has not voted previously in the same election, and meets the criteria for registering to vote in the precinct in which the voter appears.\nSection 11 (new Minn. Stat. 204C.135, subd. 2): No later than seven calendar days following the election, a voter who casts a provisional ballot in the polling place may personally appear before the county auditor or municipal clerk to prove that the voter's provisional ballot should be counted. The county auditor or municipal clerk must count a provisional ballot in the final certified results from the precinct if: (1) the statewide voter registration system indicates that the voter is eligible to vote or, if challenged, the voter presents evidence of the voter's eligibility to vote; and (2) the voter presents proof of residence in the precinct in the manner permitted by section 201.061, subdivision 3. (b) If a voter does not appear before the county auditor or municipal clerk within seven calendar days following the election or otherwise does not satisfy the requirements of paragraph (a), or if the data listed on the items of identification presented by the voter does not match the data submitted by the voter on the provisional ballot envelope, the voter's provisional ballot must not be counted."
+}

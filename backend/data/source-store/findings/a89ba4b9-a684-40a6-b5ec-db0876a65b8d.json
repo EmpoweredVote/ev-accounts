@@ -707,7 +707,55 @@
           "sha256": "bda79f8ca46dedd6830d4cec11d3dff4d39bffc54150d0d1b6bf46c34ffaad40"
         }
       }
+    },
+    {
+      "id": "fc8121a21ee6e2fd80d5ed90a52c25356b9dafd5ba754d20ba77e4bbe42d35e7",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF1902&ssn=0&y=2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-1902-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-HF-1902-2021 (Open States sponsor list): HF1902 (2021-2022 Regular): Elections; various provisions modified relating to voter registration, early voting, sample ballots, election judge requirements, deceptive practices, and campaign finance; reports required; and money appropriated..",
+      "subjects": [
+        "more documents accepted as proof of residence to register on election day",
+        "photo ID plus a bill, lease or student fee statement accepted",
+        "student photo ID on a college housing list accepted"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0), 2021-03-04; official copy, https://www.revisor.mn.gov/bills/92/2021/0/HF/1902/versions/0/ (Open States text id 90357373))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-HF-1902-2021.v0.html",
+          "sha256": "c0f370e34f18c25cb899c078680313ef00a35e5077136c251337e75e93b26221"
+        }
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "proof of citizenship to register"
+      ],
+      "places": [
+        "status: lost the 2026-08-11 primary",
+        "lost the 2026-08-11 primary (2nd Congressional District race, third place; she is not on the general-election ballot): https://www.fox9.com/news/minnesota-primary-election-results-cd-2-2026",
+        "On the Record (0 meetings)",
+        "Wikipedia page confirming the House seat and the congressional run: https://en.wikipedia.org/wiki/Kaela_Berg",
+        "sponsor list: covered by bulk bill data",
+        "not reviewed: official site, campaign site, news searches on the subject (stopped after the primary loss, as the brief directs)"
+      ],
+      "found": 0,
+      "at": "2026-12-03T23:45:14.727Z",
+      "by": "source-collector"
+    }
+  ]
 }

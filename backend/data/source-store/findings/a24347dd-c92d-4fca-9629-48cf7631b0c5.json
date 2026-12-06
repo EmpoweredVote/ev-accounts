@@ -429,7 +429,77 @@
           "sha256": "1f42e6e5f01a0732fbeebe8720c0185c496b2252d387bb7618d35ce849fdfce3"
         }
       }
+    },
+    {
+      "id": "61d58404b1bdac651a73ca5d561ba83ba7bfb6aeb5e7e3662fcba850cd574613",
+      "kind": "own-words",
+      "url": "https://opb.org/article/2022/10/24/opb-questions-marie-gluesenkamp-perez-southwest-washington-us-house-3rd-district-election",
+      "date": "2022-10-24",
+      "date_precision": "day",
+      "passage": "I am also a gun owner myself, as is everyone I know who lives around me. Guns are a part of life in rural America, and I support the 2nd Amendment. That doesn’t mean we can’t take commonsense actions that don’t infringe on the rights of responsible gun owners. I support raising the age to purchase an assault weapon from 18 to 21. The bipartisan gun law that passed Congress earlier this summer, which was designed to keep guns out of the hands of dangerous or mentally ill people, was a good model. I support a better system of background checks, and I’ll strive to work across the aisle to find common ground and make progress on reducing gun violence.",
+      "note": "Answer to a public broadcaster's candidate questionnaire: says she owns guns, supports the 2nd Amendment, backs raising the purchase age for assault-style weapons to 21, cites the 2022 bipartisan gun law as a model, and supports better background checks.",
+      "subjects": [
+        "Second Amendment general statement",
+        "minimum age to buy assault-style guns",
+        "check every gun buyer",
+        "background checks"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:27:41.721Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "eba3edcc790c4cfbfbb8b79c0ffe22525b0a3fa89e3671c1ae0c456d9714a4c0",
+      "kind": "own-words",
+      "url": "https://www.breitbart.com/clips/2023/03/31/dem-rep-gluesenkamp-perez-assault-weapons-a-constitutional-right-there-are-places-where-the-sheriff-wont-be-there-for-an-hour",
+      "date": "2023-03-30",
+      "date_precision": "day",
+      "passage": "No, no. I don’t. Because there’s a constitutional right to it. And so, if we can build a national consensus that a constitutional — that’s a different question than should Congress — who, by and large, by the way is — there are a lot of members from rural districts. There are not that many members who actually live in the rural parts of their rural districts. And so, it really — it is different living in places where the sheriff is not going to be there for an hour.",
+      "note": "Quoted by an online news outlet from a podcast interview, answering whether she supports an assault weapons ban; she says no, citing a constitutional right and rural conditions.",
+      "subjects": [
+        "ban on assault-style guns",
+        "Second Amendment general statement"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:27:41.721Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "check every gun buyer",
+        "ban on assault-style guns",
+        "minimum age to buy a gun",
+        "Second Amendment general statement",
+        "gun owner"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "https://gluesenkampperez.house.gov/ (member site home page, read; nothing on the subject on the page itself)",
+        "https://gluesenkampperez.house.gov/posts/gluesenkamp-perez-joins-local-law-enforcement-to-honor-national-police-week (member site release read; mentions a bill for retired federal officers buying service firearms, no usable date so not saved)",
+        "one news search on name plus gun subject words",
+        "https://opb.org/article/2022/10/24/opb-questions-marie-gluesenkamp-perez-southwest-washington-us-house-3rd-district-election (candidate questionnaire, read)",
+        "https://www.breitbart.com/clips/2023/03/31/dem-rep-gluesenkamp-perez-assault-weapons-a-constitutional-right-there-are-places-where-the-sheriff-wont-be-there-for-an-hour (news clip quoting podcast, read)",
+        "not reviewed: congress.gov bill pages",
+        "not reviewed: Ballotpedia",
+        "not reviewed: campaign site"
+      ],
+      "found": 2,
+      "at": "2026-12-03T00:27:41.721Z",
+      "by": "source-collector"
+    }
+  ]
 }

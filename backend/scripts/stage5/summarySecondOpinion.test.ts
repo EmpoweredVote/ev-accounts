@@ -137,7 +137,21 @@ describe('nothing local reaches an outside model', () => {
     expect(prepareOutsidePrompt(`See ${BATCH}/y`, [BATCH])).toEqual({ why: 'local path in prompt' });
   });
 
-  it('runOpencode sends the stripped text, and sends nothing for a prompt with a local path', () => {
+  // 🔴 POSIX ONLY, AND DELIBERATELY NOT FIXED. The stub below is a `#!/bin/sh` script named
+  // `opencode` with no extension, made executable with chmod. Windows honours neither shebangs
+  // nor extensionless executables, so the stub never runs and the capture file never appears.
+  //
+  // ⚠ THE OBVIOUS FIX WOULD MAKE THE PRODUCT WORSE. Measured 2026-12-05: a `.cmd` stub is
+  // unreachable from `spawnSync` unless `runOpencode` passes `shell: true`, and Node raises
+  // DEP0190 on that — "arguments are not escaped, only concatenated". Adding shell-injection
+  // surface to the one function whose whole purpose is to keep local data from leaving is a bad
+  // trade for a green tick on a laptop.
+  //
+  // What is NOT lost by skipping: the security property itself — that a prompt holding a local
+  // path is refused — is asserted directly by 'refuses a prompt that still holds the home or
+  // batch path' above, which runs everywhere. This test adds the integration leg, and CI runs
+  // Linux, so that leg is still covered on every PR.
+  it.skipIf(process.platform === 'win32')('runOpencode sends the stripped text, and sends nothing for a prompt with a local path', () => {
     const d = mkdtempSync(join(tmpdir(), 'fake-oc-'));
     const cap = join(d, 'captured.md');
     writeFileSync(join(d, 'opencode'), `#!/bin/sh\nwhile [ $# -gt 0 ]; do if [ "$1" = "-f" ]; then cp "$2" "${cap}"; fi; shift; done\n`);

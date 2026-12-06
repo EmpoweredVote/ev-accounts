@@ -12,26 +12,41 @@
  *     ev-jobs-* service inherits it). This check adds proof-of-run staleness on top, for
  *     the failure Render cannot see: a job that stopped being scheduled, or that exits 0
  *     having done nothing.
+ *   - The weekly record-topics run on the operator's Mac (rule (g)): it leaves no mark of its own, so a queue whose
+ *     oldest bill is over 9 days old is the sign it stopped.
+ *   - The id map (rule (j), ADR 0009 § 7): the weekly member-ids step logs health counts; a rise from the week
+ *     before is a problem (src/lib/memberIdHealth.ts).
  *   - pg_cron (Supabase Cron): Supabase has no built-in alert, so this is the only
  *     watcher. Read through ops.pg_cron_health() / ops.http_trigger_health() (CA_0332),
  *     because ev_api cannot read the cron schema.
  *
- * The check is itself scheduled by pg_cron (job `ev-job-health`), so its own run history
- * sits in cron.job_run_details — and a stall of it trips rule (b) for everyone else's
- * next look. Proof-of-run signals come from the manifest in docs/JOB-API-SPLIT.md; keep
- * RENDER_PROOFS in step with it.
+ *   - The Resend key (rule (h), ev-cto watchlist #110): this alarm sends through Resend, so a
+ *     revoked key would silence it along with every other email. The check runs as the
+ *     Render cron `ev-jobs-job-health`, not pg_cron: when the alert email cannot be sent,
+ *     runJobHealthCheck throws, the run exits 1, and Render's own failure email (sent by
+ *     Render, not Resend) reaches the admins. A pg_cron-triggered run had no such path —
+ *     a throw became an HTTP 500 that only this check reads.
+ *
+ * Proof-of-run signals come from the manifest in docs/JOB-API-SPLIT.md; keep RENDER_PROOFS in
+ * step with it.
  */
 import { pool } from './db.js';
 import { sendEmail } from './emailService.js';
 import { BURST_WINDOW_START_SQL } from './fecBurstResume.js';
+import { probeResendKey } from './resendKeyCheck.js';
 import {
   evaluate,
+  LEGISCAN_EMPTY_RUNS,
   formatProblemLine,
   type FecCoverageRow,
   type HttpRow,
+  type LegiscanRunRow,
+  type MemberIdHealthRun,
   type PgCronRow,
   type Problem,
   type ProofRow,
+  type QueueRow,
+  type RunPlausibilityRow,
   type StrandedRow,
 } from './jobHealthRules.js';
 
@@ -41,10 +56,8 @@ const DAYS = 24 * HOURS;
 /**
  * Render cron jobs and the durable write that proves each one ran.
  *
- * Deliberately NOT here — Render's own failure email is their only watcher:
+ * Deliberately NOT here — Render's own failure email is its only watcher:
  *  - ev-jobs-trivia-election-detection: writes nothing on a day with zero races.
- *  - ev-jobs-legiscan: writes only when a state's dataset changed; out of session that
- *    can be weeks, so a staleness rule would cry wolf.
  */
 const RENDER_PROOFS: Array<{ job: string; maxAgeMinutes: number; sql: string }> = [
   {
@@ -85,6 +98,26 @@ const RENDER_PROOFS: Array<{ job: string; maxAgeMinutes: number; sql: string }> 
           WHERE source_system LIKE 'indiana_zip_etag_%'`,
   },
   {
+    // Writes its table only when leadership changes, so each finished run logs a row instead (CA_0446). It runs at
+    // least every Monday (leadershipDrift/schedule.ts), so 8 days without a row means it stopped.
+    job: 'ev-jobs-leadership-drift',
+    maxAgeMinutes: 8 * DAYS,
+    sql: `SELECT max(finished_at) AS newest FROM ops.job_run_log WHERE job = 'leadership-drift'`,
+  },
+  {
+    // The bill tables change only when a state's dataset changed, so each scheduled run logs a row instead (rule (i)
+    // reads the same rows). Weekly, Sundays 14:00 UTC: 9 days is one missed run plus two days.
+    job: 'ev-jobs-legiscan',
+    maxAgeMinutes: 9 * DAYS,
+    sql: `SELECT max(finished_at) AS newest FROM ops.job_run_log WHERE job = 'legiscan'`,
+  },
+  {
+    // The member-ids step of the same cron (runs first) logs its own row with the id map's health counts (rule (j)).
+    job: 'ev-jobs-legiscan (member-ids)',
+    maxAgeMinutes: 9 * DAYS,
+    sql: `SELECT max(finished_at) AS newest FROM ops.job_run_log WHERE job = 'member-ids'`,
+  },
+  {
     job: 'ev-jobs-la-county-netfile',
     maxAgeMinutes: 40 * DAYS,
     sql: `SELECT max(completed_at) AS newest FROM transparent_motivations.ingestion_runs
@@ -95,6 +128,35 @@ const RENDER_PROOFS: Array<{ job: string; maxAgeMinutes: number; sql: string }> 
     maxAgeMinutes: 40 * DAYS,
     sql: `SELECT max(completed_at) AS newest FROM transparent_motivations.ingestion_runs
           WHERE adapter_name = 'ocpf' AND status = 'completed'`,
+  },
+];
+
+/**
+ * What the newest logged run of a job read, against the range a healthy run reads (rule (f)). Reads one row per job
+ * through the (job, finished_at) index of ops.job_run_log.
+ */
+const RUN_PLAUSIBILITY: Array<{ job: string; metric: string; min: number; max: number; sql: string }> = [
+  {
+    // 27 current federal leadership rows on 2026-11-29 (CA_0444). Far fewer means a broken read of our table; far more
+    // means rows were added without old ones being ended.
+    job: 'ev-jobs-leadership-drift',
+    metric: 'current federal leadership rows',
+    min: 20,
+    max: 40,
+    sql: `SELECT finished_at, (metrics->>'ours_rows')::int AS value FROM ops.job_run_log
+          WHERE job = 'leadership-drift' ORDER BY finished_at DESC LIMIT 1`,
+  },
+  {
+    // The local bodies' officer rows (leadershipDrift/localBodies.ts): LA County Chair and Chair Pro Tem, Bloomington
+    // President, Vice President and Parliamentarian. Exactly 5: the job only ever ends one row as it inserts its
+    // successor, so any other count means a broken read or a hand edit. Read from the newest run that logged it, so
+    // runs from before the local half existed (2026-11-30) are not read as a count of none.
+    job: 'ev-jobs-leadership-drift',
+    metric: 'current local board officer rows',
+    min: 5,
+    max: 5,
+    sql: `SELECT finished_at, (metrics->>'local_rows')::int AS value FROM ops.job_run_log
+          WHERE job = 'leadership-drift' AND metrics ? 'local_rows' ORDER BY finished_at DESC LIMIT 1`,
   },
 ];
 
@@ -159,12 +221,55 @@ export async function runJobHealthCheck(): Promise<JobHealthResult> {
 
   const fecCoverage = (await pool.query<FecCoverageRow>(FEC_COVERAGE_SQL)).rows[0] ?? null;
 
-  const problems = evaluate({ now, pgCron, proofs, http, stranded, fecCoverage, staleOverrideMinutes });
+  const plausibility: RunPlausibilityRow[] = [];
+  for (const p of RUN_PLAUSIBILITY) {
+    const row = (await pool.query<{ finished_at: Date; value: number | null }>(p.sql)).rows[0];
+    plausibility.push({ job: p.job, metric: p.metric, min: p.min, max: p.max, finishedAt: row?.finished_at ?? null, value: row?.value ?? null });
+  }
+
+  // Bills waiting for the weekly Mac run. The queue is small (empty after each run); no index on queued_at needed.
+  const queueRow = (
+    await pool.query<{ count: number; oldest_queued_at: Date | null }>(
+      `SELECT count(*)::int AS count, min(queued_at) AS oldest_queued_at FROM essentials.bill_topic_queue`,
+    )
+  ).rows[0];
+  const queue: QueueRow = { count: queueRow?.count ?? 0, oldestQueuedAt: queueRow?.oldest_queued_at ?? null };
+
+  // Rule (i): the newest ev-jobs-legiscan runs, through the (job, finished_at) index.
+  const legiscanRuns: LegiscanRunRow[] = (
+    await pool.query<{ finished_at: Date; ok: boolean; metrics: Record<string, unknown> }>(
+      `SELECT finished_at, ok, metrics FROM ops.job_run_log WHERE job = 'legiscan'
+       ORDER BY finished_at DESC LIMIT ${LEGISCAN_EMPTY_RUNS}`,
+    )
+  ).rows.map((r) => ({
+    finishedAt: r.finished_at,
+    ok: r.ok,
+    states: Number(r.metrics.states ?? 0),
+    loaded: Number(r.metrics.loaded ?? 0),
+    failedStates: Array.isArray(r.metrics.failed_states) ? (r.metrics.failed_states as string[]) : [],
+  }));
+
+  // Rule (j): the two newest member-ids runs, through the same index.
+  const memberIdHealthRuns: MemberIdHealthRun[] = (
+    await pool.query<{ finished_at: Date; metrics: { health?: { counts?: Record<string, number>; examples?: Record<string, string[]> } | null } }>(
+      `SELECT finished_at, metrics FROM ops.job_run_log WHERE job = 'member-ids' ORDER BY finished_at DESC LIMIT 2`,
+    )
+  ).rows.map((r) => ({
+    finishedAt: r.finished_at,
+    counts: r.metrics.health?.counts ?? null,
+    examples: r.metrics.health?.examples ?? {},
+  }));
+
+  const resendKey = await probeResendKey();
+  if (resendKey.state === 'unknown') console.warn(`[job-health] could not tell whether Resend accepts the key: ${resendKey.detail}`);
+
+  const problems = evaluate({ now, pgCron, proofs, http, stranded, fecCoverage, plausibility, queue, resendKey, legiscanRuns, memberIdHealthRuns, staleOverrideMinutes });
   const lines = problems.map((p) => formatProblemLine(p, now));
   console.info(
     `[job-health] checked ${pgCron.length} pg_cron jobs, ${proofs.length} Render proofs` +
       (fecCoverage ? `, FEC coverage ${fecCoverage.covered}/${fecCoverage.sources}` : '') +
       `${staleOverrideMinutes !== undefined ? ` (TEST: stale after ${staleOverrideMinutes}m)` : ''}` +
+      `, Resend key ${resendKey.state}` +
       ` — ${problems.length} problem(s)`,
   );
   for (const line of lines) console.warn(`[job-health] ${line}`);
@@ -182,7 +287,10 @@ export async function runJobHealthCheck(): Promise<JobHealthResult> {
     `${staleOverrideMinutes !== undefined ? '[TEST] ' : ''}` +
     `Scheduled jobs: ${problems.length} problem${problems.length === 1 ? '' : 's'}`;
   const sent = await sendEmail({ to, subject, html: renderEmail(lines, now, staleOverrideMinutes) });
-  if (!sent) throw new Error(`[job-health] ${problems.length} problem(s) found but the alert email was not sent`);
+  // The lines go into the error too: when the email cannot be sent, the Render run log is the only copy.
+  if (!sent) {
+    throw new Error(`[job-health] ${problems.length} problem(s) found but the alert email was not sent:\n${lines.join('\n')}`);
+  }
   console.info(`[job-health] alert emailed to ${to.join(', ')}`);
   return { problems, lines, emailed: true };
 }

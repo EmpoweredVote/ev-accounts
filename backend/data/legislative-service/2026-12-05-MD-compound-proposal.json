@@ -1,0 +1,40 @@
+{
+ "state": "MD",
+ "openstates_commit": "dc7154ac",
+ "generated_at": "2026-12-05T22:22:07.112Z",
+ "proposals": [
+  {
+   "politician_id": "41749b94-11b8-4047-8421-95db0900d4b2",
+   "full_name": "Heather Bagnall",
+   "kinds": [
+    "candidate",
+    "seated"
+   ],
+   "openstates_id": "ocd-person/396e14a6-1903-4a12-ad7b-aefae5263b0c",
+   "openstates_name": "Heather Bagnall Tudball",
+   "match": "openstates id (id map)",
+   "flags": [
+    "surname-part-of-compound"
+   ],
+   "spans": [
+    {
+     "chamber": "lower",
+     "district": "33C",
+     "service_start": "2023-01-11",
+     "start_precision": "day",
+     "service_end": null,
+     "end_precision": null
+    },
+    {
+     "chamber": "lower",
+     "district": "33",
+     "service_start": "2019-01-09",
+     "start_precision": "day",
+     "service_end": "2023-01-10",
+     "end_precision": "day"
+    }
+   ],
+   "source": "OpenStates people @dc7154ac ocd-person/396e14a6-1903-4a12-ad7b-aefae5263b0c (openstates id (id map))"
+  }
+ ]
+}

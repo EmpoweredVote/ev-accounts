@@ -44,6 +44,132 @@
         "fetched_at": "2026-10-27T14:15:00.386Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "1284c62b65eb44672a39fd2c9348d0be396fe417ae0105ba95a30ca6b87f999e",
+      "kind": "own-words",
+      "url": "https://www.governor.nd.gov/news/burgum-statement-president-bidens-executive-action-guns",
+      "date": "2021-04-08",
+      "date_precision": "day",
+      "passage": "We stand united with our congressional delegation in opposition to President Biden’s executive actions threatening the Second Amendment rights of North Dakotans. Our state has a culture of deep respect for firearm safety and a rich heritage of hunting, and we strongly support gun rights for law-abiding citizens.",
+      "note": "Statement issued in his name as governor, opposing federal executive actions on guns and voicing support for gun rights of law-abiding citizens.",
+      "subjects": [
+        "general statement on gun rights",
+        "federal gun rules"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-02T21:51:32.474Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "7ef13be9204edd96b75ec7be7082ab89d2b59568764862453f9d45eb39a34548",
+      "kind": "own-words",
+      "url": "https://www.governor.nd.gov/news/burgum-designates-north-dakota-second-amendment-sanctuary-state-signs-bills-protecting-gun",
+      "date": "2021-04-26",
+      "date_precision": "day",
+      "passage": "Both the U.S. Constitution and North Dakota Constitution recognize our citizens’ inalienable right to keep and bear arms, and designating North Dakota as a Second Amendment Sanctuary State sends a strong message to Congress and the White House that we will firmly resist any attempts to infringe on those rights.",
+      "note": "Quoted in a governor's office release on signing a proclamation naming North Dakota a Second Amendment sanctuary state.",
+      "subjects": [
+        "general statement on gun rights",
+        "state resistance to federal gun laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-02T21:51:32.474Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "9bd844170b40f0108bde8b397f7dcabd68fe1b4d29751804e0097feb27ada183",
+      "kind": "record",
+      "url": "https://www.governor.nd.gov/news/burgum-designates-north-dakota-second-amendment-sanctuary-state-signs-bills-protecting-gun",
+      "date": "2021-04-26",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1383-2021",
+      "act": "signed",
+      "note": "As governor he signed HB 1383, which bars state agencies from enforcing federal gun laws described as infringing the Second Amendment. Release dated by the state's news listing; the ceremonial signing is the event described.",
+      "subjects": [
+        "state refusal to enforce federal gun laws"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-02T21:51:32.474Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "1e07a0a782ef302146824cb75d047a7f52f94bfe878d2920c6f9af583a0eb6f2",
+      "kind": "record",
+      "url": "https://www.governor.nd.gov/news/burgum-designates-north-dakota-second-amendment-sanctuary-state-signs-bills-protecting-gun",
+      "date": "2021-04-26",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1293-2021",
+      "act": "signed",
+      "note": "As governor he signed HB 1293, which the release says expands constitutional (permitless) carry and hunting rights.",
+      "subjects": [
+        "carry a gun without a permit"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-02T21:51:32.474Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "08281e8cec615cc3fa908fba77c25cf6bf26e6dcb9223735638f229cd08d6137",
+      "kind": "record",
+      "url": "https://www.governor.nd.gov/news/burgum-designates-north-dakota-second-amendment-sanctuary-state-signs-bills-protecting-gun",
+      "date": "2021-04-26",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1396-2021",
+      "act": "signed",
+      "note": "As governor he signed HB 1396, which protects firearm and ammunition makers from suits for damages caused by a third party.",
+      "subjects": [
+        "lawsuits against gun makers"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-02T21:51:32.474Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "ef966eedc88272bec31160538a7f3f3b66a3bbd5911de2e8698b93be4c126ae9",
+      "kind": "record",
+      "url": "https://www.governor.nd.gov/news/burgum-designates-north-dakota-second-amendment-sanctuary-state-signs-bills-protecting-gun",
+      "date": "2021-04-26",
+      "date_precision": "day",
+      "instrument_id": "ND-HB-1450-2021",
+      "act": "signed",
+      "note": "As governor he signed HB 1450, which lets more residents qualify for a Class 1 concealed carry license.",
+      "subjects": [
+        "carry permits"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-02T21:51:32.474Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -90,6 +216,28 @@
       "found": 2,
       "at": "2026-10-27T14:15:00.386Z",
       "by": "source-collector-rerun"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun rights and the Second Amendment",
+        "carry a gun without a permit",
+        "federal gun laws and state enforcement",
+        "firearm industry lawsuits",
+        "where guns are allowed"
+      ],
+      "places": [
+        "On the Record (0 appearances)",
+        "North Dakota governor's office news pages (two releases read, former office)",
+        "web search on name plus Second Amendment and guns",
+        "not reviewed: https://ballotpedia.org/Doug_Burgum (page came back empty)",
+        "not reviewed: https://www.doi.gov (Interior Department site, nothing on the subject searched)",
+        "nothing on the subject: Interior Department role has no gun legislation sponsorships; congress.gov not applicable (not a legislator)"
+      ],
+      "found": 6,
+      "at": "2026-12-02T21:51:32.474Z",
+      "by": "source-collector"
     }
   ]
 }

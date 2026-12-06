@@ -2,14 +2,26 @@
 needed (three-state review 2026-11-13, change 4). It does for session B's steps B1 to B8 what run_recipe.py does for
 the write: in three states these were about 60 single commands, each one a full-price step of the main session.
 
-usage: python3 -I scripts/stage5/run_state.py --profile <topic-profile.json> --state xx [--from N] [--to N] [--print]
+usage: python3 -I scripts/stage5/run_state.py --profile <topic-profile.json> --state xx [--from N] [--to N | --until <step>] [--print]
                                               [--worktree <dir>] [--tools <dir>]
+       python3 -I scripts/stage5/run_state.py --profile <topic-profile.json> --state xx --status
+       python3 -I scripts/stage5/run_state.py --profile <topic-profile.json> --state xx --person <id or name> | --wave <dir> | --line
        python3 -I scripts/stage5/run_state.py --profile <topic-profile.json> --state xx --round <name> [--ids <file>] [--why <file>]
+       (--unit federal in place of --state xx, everywhere: Congress, folder name `us`, set up by run_setup.py --unit federal)
 
 Run it in the background from a worktree's `backend/` whose `.env` is linked. It wakes the session once per stop.
 Everything about the topic comes from the profile: the topic key, the ladder's sides, whether the record pass by script
-is approved, and the skip rule's control groups. A topic with no control groups is refused here: with no skip rule
-the flow is "search everyone, then code once" (STAGE5.md sections 3 and 4), which this tool does not run.
+is approved, and the skip rule's control groups. With control groups it runs the record-first flow below. With none,
+no skip rule is approved, and it runs "search everyone, then code once" (STAGE5.md sections 3 and 4):
+
+  1 search   searched.py drops anyone the store already logs a search for (this topic, this season) →
+             search briefs for the rest (<stage5>/<xx>/search-ids.txt) → Sonnet wave → import from <stage5>/<xx>/find
+  2 code     coder-inputs on everyone (with the bill table when one is on disk) → Opus wave → split-codes into codes/
+  3 check    as step 7 below
+A round (--round) in that flow codes from all findings into codes/. Until 2026-12-02 such a topic was refused
+here, at every level, and the federal unit too: the first full federal finish ran each step by hand.
+
+The record-first flow:
 
   1 record   [script: record-script plan] → coder-inputs --record-only → Opus wave → split-codes → [record-script adopt]
   2 plan     search_list.py plan with the profile's control groups
@@ -28,6 +40,16 @@ Each step's full output is in <stage5>/<xx>/run/step-<n>.log; <stage5>/<xx>/run/
 A step is never skipped because its files exist: `--from` is the only way to resume. Waves skip agents already done.
 The state's own search note, if any, is <stage5>/<xx>/search-note.md (added to every search brief).
 
+`--until <step>` is `--to` by name (record, plan, search, recode, code, adopt, check) or number. Every stop, and every
+finished run, prints a SHORT report (people, codes, search plan, open flags, early check, what the session decides next);
+`--status` prints it without running anything. Three more reads, each at most 40 lines, for what desk and main
+sessions did by hand with inline Python (token-cost spec 2026-12-03, 6.3: 21% of their calls): `--person <id or
+name>` (roster row, record and second-pass codes, search file, and each written batch's rows, held/moved lists and
+verifier verdict), `--wave <dir>` (one line per agent: ok or failed, turns, last line; failures first) and `--line`
+(the state's row of <stage5>/PROGRESS.md, the tracker table `progress.ts` writes, with the scope counts). Step 1 also writes the bill brief (`bill_table.py brief`, one line per
+bill) to <stage5>/<xx>/bill-brief.md: read that, never the bill texts, to see which bills matter.
+Run card: .claude/skills/season-topic-prep/STAGE5-RUN-CARD.md.
+
 `--round <name>` codes some people AGAIN, as one command (2026-11-14): a send-back round (no --ids: everyone named in
 an unanswered `<batch>.sendback.md` of this state, each with the code check's reasons) or a re-code after a ruling
 (--ids <file>, with --why <file> for one or two sentences the coders should know). It builds a brief that holds ONLY
@@ -39,13 +61,14 @@ batches. Why: in Tennessee a send-back coder was pointed at the whole batch's br
 (three such coders cost 0.89M units), and each round was about six hand-built commands in the main session.
 Exit 10 when the round itself sends a code back: run another round, under a new name.
 """
-import csv, datetime, glob, json, os, re, shutil, subprocess, sys, time
+import collections as C, csv, datetime, glob, json, os, re, shutil, subprocess, sys, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))  # -I drops the script dir
 from _args import opt
 from session_card import control_args, load_profile, skip_rungs
 
-USAGE = ('run_state.py --profile <topic-profile.json> --state xx [--from N] [--to N] [--print] [--worktree <dir>] [--tools <dir>]\n'
-         '       run_state.py --profile <topic-profile.json> --state xx --round <name> [--ids <file>] [--why <file>] [--print]')
+USAGE = ('run_state.py --profile <topic-profile.json> --state xx | --unit federal [--from N] [--to N | --until <step>] [--status] [--print] [--worktree <dir>] [--tools <dir>]\n'
+         '       run_state.py --profile <topic-profile.json> --state xx --round <name> [--ids <file>] [--why <file>] [--print]\n'
+         '       run_state.py --profile <topic-profile.json> --state xx --person <id or name> | --wave <dir> | --line')
 PID = r'[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}'
 
 
@@ -62,6 +85,7 @@ def sent_back(path):
     return out
 HERE = os.path.dirname(os.path.abspath(__file__))
 NAMES = {1: 'record', 2: 'plan', 3: 'search', 4: 'recode', 5: 'code', 6: 'adopt', 7: 'check'}
+SEARCH_ALL = {1: 'search', 2: 'code', 3: 'check'}
 
 
 class Stop(Exception):
@@ -72,10 +96,14 @@ class Run:
     def __init__(self):
         self.path = os.path.abspath(opt('--profile', required=True, usage=USAGE))
         self.prof = load_profile(self.path)
-        self.xx = opt('--state', required=True, usage=USAGE).lower()
-        if not self.prof['control_groups']:
-            raise SystemExit('this topic\'s profile names no control groups, so no skip rule is approved for it: search everyone, '
-                             'then code once (STAGE5.md sections 3 and 4). run_state.py runs the record-first flow only.')
+        unit = opt('--unit')
+        if unit not in (None, 'federal'): raise SystemExit(f'--unit is "federal" (a state is --state xx), not {unit!r}')
+        if unit and opt('--state'): raise SystemExit('give --unit federal or --state xx, not both')
+        self.xx = 'us' if unit else opt('--state', required=True, usage=USAGE).lower()
+        self.unit = 'federal' if unit else f'state:{self.xx}'
+        # no control groups: no skip rule is approved, so search everyone, then code once
+        self.search_all = not self.prof['control_groups']
+        self.names, self.f = (SEARCH_ALL, 'a') if self.search_all else (NAMES, 's')
         self.S = self.prof['stage5'].rstrip('/'); self.topic = self.prof['topic_key']
         self.wt = os.path.abspath(opt('--worktree') or os.path.join(HERE, '..', '..', '..'))
         self.backend = os.path.join(self.wt, 'backend'); self.tools = os.path.abspath(opt('--tools') or HERE)
@@ -83,8 +111,9 @@ class Run:
         self.dir = f'{self.S}/{self.xx}/run'
         self.py = f'python3 -I {self.tools}'
         self.common = (f'--config {self.S}/coder-config.json --rulings {self.S}/coder-rulings.md --roster {self.S}/roster.tsv '
-                       f'--unit state:{self.xx}')
-        self.table = f'--bill-table {self.S}/bill-table-{self.xx}.json'
+                       f'--unit {self.unit}')
+        tb = f'{self.S}/bill-table-{self.xx}.json'
+        self.table = f'--bill-table {tb}' if not self.search_all or os.path.exists(tb) else ''
         self.add = f'--add-dir {os.path.dirname(self.prof["research"].rstrip("/"))} --add-dir {self.wt}'
 
     def sh(self, cmd, ok=(0,)):
@@ -119,6 +148,90 @@ class Run:
 
     def ids(self, path): return open(path).read().split() if os.path.exists(path) else []
 
+    def rows(self, path):
+        try: return max(0, sum(1 for _ in open(path)) - 1)
+        except OSError: return None
+
+    def report(self, code=None, at=None):
+        """The short report: counts read from the files, then what the session decides next. Reads only."""
+        S, xx = self.S, self.xx; P = f'{S}/search-plan-{xx}'; who = self.ids(f'{S}/batches/{xx}-ids.txt')
+        have = lambda d: sum(1 for p in who if os.path.exists(f'{S}/{d}/{p}.json'))
+        flags = None
+        try: flags = sum(1 for r in json.load(open(f'{S}/bill-table-{xx}.json'))['bills'].values() if (r.get('flag') or '').strip())
+        except (OSError, ValueError, KeyError): pass
+        n = lambda v: '-' if v is None else str(v)
+        early = f'{S}/early-check-{xx}1.md'
+        L = [f'REPORT {xx} ({self.topic}): {len(who)} people in scope; record codes {have("record-codes")}, second-pass codes {have("codes")}',
+             f'  search plan: search {n(self.rows(P + "/search.tsv"))}, keep {n(self.rows(P + "/keep.tsv"))}, skipped {n(self.rows(P + "/skipped.tsv"))}, '
+             f'second pass {len(self.ids(P + "/recode-ids.txt"))}, searched again {len(self.ids(P + "/research-again-ids.txt"))}',
+             f'  bill table: {n(flags)} open flag(s); brief {S}/{xx}/bill-brief.md' + ('' if os.path.exists(f'{S}/{xx}/bill-brief.md') else ' (not written yet)'),
+             f'  early check: {early if os.path.exists(early) else "not run"}; logs {self.dir}/step-<n>.log']
+        need = {4: 'JUDGMENT: the runner rules (standing check, changed control, or the early check bar); show both codes or the split, ask one question.',
+                10: 'JUDGMENT: work for the session (codes sent back, or search files refused): run the named round or fix the files, then resume.',
+                2: 'MECHANICAL FAILURE: a command failed; read the step log, fix the cause, resume with --from.', 0: None}.get(code)
+        if need: L.append('  next: ' + need + (f' (stopped at step {at})' if at else ''))
+        elif code == 0: L.append('  next: nothing here is waiting on judgment. Bills the searchers named with no stored bill (card B7), then run_recipe.py.')
+        return '\n'.join(L)
+
+    # --- reads (no step, no model, at most 40 lines each) --------------------------------------------------------------
+    def person(self, who):
+        S, xx = self.S, self.xx
+        roster = f'{S}/batches/{xx}-roster.tsv' if os.path.exists(f'{S}/batches/{xx}-roster.tsv') else f'{S}/roster.tsv'
+        rows = list(csv.DictReader(open(roster), delimiter='\t')) if os.path.exists(roster) else []
+        hit = [r for r in rows if r.get('politician_id') == who] or [r for r in rows if who.casefold() in (r.get('full_name') or '').casefold()]
+        if not hit: return f'PERSON {who}: no one on {roster}'
+        if len(hit) > 1: return '\n'.join([f'PERSON {who}: {len(hit)} people match; give the id'] + [f"  {r['politician_id']}  {r.get('full_name')}  {r.get('office', '')}" for r in hit[:10]])
+        r = hit[0]; pid, name = r['politician_id'], r.get('full_name', '')
+        L = [f"PERSON {name} ({pid}): {r.get('office', '')}, scope {r.get('scope', '?')}, leaving {r.get('leaving', '?')}"]
+        for label, d in (('record code', 'record-codes'), ('second-pass code', 'codes')):
+            f = f'{S}/{d}/{pid}.json'
+            if not os.path.exists(f): L.append(f'  {label}: none'); continue
+            c = json.load(open(f)); ids = c.get('finding_ids') or []
+            L.append(f"  {label}: {c.get('outcome')}{' ' + str(c['value']) if c.get('value') not in (None, '') else ''}, by {c.get('coded_by', '?')} {c.get('coded_at', '')}, "
+                     f"{len(ids) if isinstance(ids, list) else ids} finding(s): {(c.get('reasoning') or '')[:160]}")
+        f = f'{S}/{xx}/find/{pid}.json'
+        if os.path.exists(f):
+            d = json.load(open(f)); fs = d.get('findings') or []; kinds = C.Counter(x.get('kind', '?') for x in fs)
+            L.append(f"  search file: {len(fs)} finding(s) ({', '.join(f'{k} {n}' for k, n in kinds.most_common()) or 'none'})")
+            L += [f"    {x.get('kind', '?')} {x.get('date', '')} {x.get('url', '')[:110]}" for x in fs[:5]]
+        else: L.append(f'  search file: none ({f})')
+        for B in sorted(glob.glob(f'{S}/write/{xx}-*')):
+            if not os.path.isdir(B): continue
+            lists = [n for n in ('held', 'moved') if pid in self.ids(f'{B}/{n}.txt')]
+            res = [x for x in self.csv_rows(f'{B}/research.csv') if x.get('full_name') == name]
+            ev = sum(1 for x in self.csv_rows(f'{B}/evidence.csv') if x.get('full_name') == name)
+            pub = [x for x in (json.load(open(f'{B}/publish-report.json')) if os.path.exists(f'{B}/publish-report.json') else []) if x.get('full_name') == name]
+            if not (lists or res or pub): continue
+            line = f'  batch {os.path.basename(B)}:' + (f" {' and '.join(lists)}" if lists else '')
+            for x in res[:1]: line += f" research value {x.get('value') or '-'}{' (' + x['blank_reason'] + ')' if x.get('blank_reason') else ''}, {sum(1 for k, v in x.items() if k.startswith('source_url_') and v)} source(s), {ev} evidence row(s)"
+            for x in pub[:1]: line += f"; verifier {x.get('action')} value {x.get('value')}, {len(x.get('verified_sources') or [])} verified, {len(x.get('failed_urls') or [])} failed URL(s)"
+            L.append(line)
+        return '\n'.join(L[:40])
+
+    def csv_rows(self, path):
+        return list(csv.DictReader(open(path))) if os.path.exists(path) else []
+
+    def wave_report(self, d):
+        if not os.path.isdir(d): return f'WAVE {d}: no such folder'
+        rows = []
+        for f in sorted(glob.glob(f'{d}/*.result.json')):
+            name = os.path.basename(f)[:-len('.result.json')]; err = f'{d}/{name}.err'
+            try: r = json.load(open(f)); ok = r.get('is_error') is False; last = ((r.get('result') or '').strip().splitlines() or [''])[-1][:110]; turns = r.get('num_turns', '?')
+            except (OSError, ValueError): ok, last, turns = False, 'no JSON result', '?'
+            e = (open(err).read().strip().splitlines() or [''])[0][:110] if os.path.exists(err) else ''
+            rows.append((ok, f"  {'ok  ' if ok else 'FAIL'} {name}: turns {turns}: {last}" + (f' | stderr: {e}' if e and not ok else '')))
+        bad = [l for ok, l in rows if not ok]; good = [l for ok, l in rows if ok]
+        head = f'WAVE {d}: {len(rows)} agent(s), {len(good)} ok, {len(bad)} failed'
+        shown = (bad + good)[:39]
+        return '\n'.join([head] + shown + ([f'  … {len(rows) - len(shown)} more ok'] if len(rows) > len(shown) else []))
+
+    def line(self):
+        f = f'{self.S}/PROGRESS.md'; text = open(f).read() if os.path.exists(f) else ''
+        row = next((l for l in text.splitlines() if l.startswith(f'| {self.xx.upper()} |')), None)
+        when = next((l for l in text.splitlines() if l.startswith('Read ')), '').split(' from ')[0]
+        top = self.report().splitlines()[0]
+        return f"{top}\n  tracker ({f}{', ' + when if when else ''}): " + (' '.join(row.split()) if row else f'no row for {self.xx.upper()} (run progress.ts, or desk.py start, to refresh it)')
+
     # --- the steps -----------------------------------------------------------------------------------------------
     def s1(self):
         S, xx, B = self.S, self.xx, f'{self.S}/record-briefs-{self.xx}'; name = f'{xx}-rec'; who = f'{S}/batches/{xx}-ids.txt'
@@ -126,6 +239,9 @@ class Run:
         # the state's own. Utah 2026-11-15: a stale shared file stopped this step twice and left one person unwritten.
         self.sh(f'{self.py}/roster_sync.py --shared {S}/roster.tsv --batch {S}/batches/{xx}-roster.tsv --ids {who} --write')
         # Ohio 2026-11-16: one row still quoted a text the store no longer held, and 80 people went to Opus for it.
+        # the one-line-per-bill view (title, text length, amendment headers, roll-call roster): read this, not the bill texts
+        if not self.dry: os.makedirs(f'{S}/{xx}', exist_ok=True)
+        self.sh(f'{self.py}/bill_table.py brief {S}/bill-table-{xx}.json --out {S}/{xx}/bill-brief.md', ok=(0, 2))
         if self.prof['record_script']:
             rc, out = self.sh(f'{self.py}/bill_table.py check {S}/bill-table-{xx}.json', ok=(0, 2))
             if rc: raise Stop(2, 'the bill table does not pass its check, so the record script would refuse its own text for everyone on those '
@@ -161,7 +277,7 @@ class Run:
         refused = re.findall(r'(?im)^.*\brefused\b.*[0-9a-f]{8}-[0-9a-f]{4}-.*$', out)
         if refused:
             raise Stop(10, f'the import refused {len(refused)} search file(s): fix each file or brief the person again, import {S}/{xx}/find{tail} again, '
-                           f'then resume with --from 4. First: {refused[0].strip()[:160]}')
+                           f'then resume with --from {self.step + 1}. First: {refused[0].strip()[:160]}')
 
     def s3(self): self.search(f'{self.S}/search-plan-{self.xx}/search.tsv', 1); return 'searched and imported'
 
@@ -190,7 +306,7 @@ class Run:
     def s6(self):
         S, xx = self.S, self.xx; P = f'{S}/search-plan-{xx}'
         rc, out = self.sh(f'{self.py}/search_list.py adopt --record-codes {S}/record-codes --codes {S}/codes --out {P}', ok=(0, 4))
-        self.sh(f'{self.py}/search_effect.py --roster {S}/roster.tsv --unit state:{xx} --ids {S}/batches/{xx}-ids.txt --record-codes {S}/record-codes '
+        self.sh(f'{self.py}/search_effect.py --roster {S}/roster.tsv --unit {self.unit} --ids {S}/batches/{xx}-ids.txt --record-codes {S}/record-codes '
                 f'--codes {S}/codes --plan {P} --json {S}/search-effect-{xx}.json')
         if rc == 4:
             raise Stop(4, f'a control person changed: {P}/reopened.tsv lists the skipped people of the group that failed. Search and code them '
@@ -200,9 +316,9 @@ class Run:
     def s7(self):
         S, xx = self.S, self.xx; notes = f'{S}/{xx}/notes-{xx}.jsonl'; themes = f'{S}/{xx}/themes-{xx}.json'; W = f'{S}/waves/{xx}-theme'
         report = (f'npm run topic:stage5-report --prefix {self.backend} -- --topic {self.topic} --research {self.prof["research"].rstrip("/")} '
-                  f'--units state:{xx} --notes-out {notes} --out {S}/early-check-{xx}1.md --early')
+                  f'--units {self.unit} --notes-out {notes} --out {S}/early-check-{xx}1.md --early')
         rc, _ = self.sh(report, ok=(0, 3, 4))
-        if rc == 3: raise Stop(10, f'some codes failed their check: read {self.dir}/step-7.log, send them back to a coder, then --from 7')
+        if rc == 3: raise Stop(10, f'some codes failed their check: read {self.dir}/step-{self.step}.log, send them back to a coder, then --from {self.step}')
         self.sh(f'npm run topic:stage5-theme-prompt --prefix {self.backend} -- --topic {self.topic} --season draft --notes {notes} --out {W}/theme-prompt.md')
         if not self.dry:
             with open(f'{W}/theme-prompt.md', 'a') as fh: fh.write(f'\n\nThe notes are in `{notes}`. Write the result to `{themes}`.\n')
@@ -215,6 +331,31 @@ class Run:
         return 'early check passed: ' + f'{S}/early-check-{xx}1.md'
 
 
+    # --- search everyone, then code once (a topic with no control groups) ------------------------------------------
+    def season(self):
+        """The draft season's number, from coder-config.json (a placeholder under --print when it is not written yet)."""
+        cfg = f'{self.S}/coder-config.json'
+        if os.path.exists(cfg) and json.load(open(cfg)).get('season'): return json.load(open(cfg))['season']
+        if self.dry: return '<season from coder-config.json>'
+        raise Stop(2, f'{cfg} is missing or has no "season": the season number comes from it')
+
+    def a1(self):
+        S, xx = self.S, self.xx; left = f'{S}/{xx}/search-ids.txt'
+        # everyone is coded at step 2, but a person already searched for this topic this season is not searched again
+        _, out = self.sh(f'{self.py}/searched.py --ids {S}/batches/{xx}-ids.txt --topic {self.topic} --season {self.season()} '
+                         f'--store {self.backend}/data/source-store --out {left}')
+        if not self.dry and not self.ids(left): return 'everyone was already searched: ' + out.strip()
+        self.search(left, 1); return 'searched and imported; ' + (out.strip().split(' (')[0] if out else '')
+
+    def a2(self):
+        S, xx = self.S, self.xx; who = f'{S}/batches/{xx}-ids.txt'
+        self.sh(f'npx tsx scripts/stage5/coder-inputs.ts {self.common} --ids {who} --name {xx} --out {S}/code-briefs --coded-dir {S}/coded {self.table}'.rstrip())
+        self.sh(f'{self.py}/stage5_prompts.py coder-jobs --briefs {S}/code-briefs --name {xx} --wave {S}/waves/{xx}-code')
+        self.wave('code'); self.split(f'{S}/coded', f'{S}/code-briefs', xx, f'{S}/codes')
+        return 'codes in ' + f'{S}/codes'
+
+    def a3(self): return self.s7()
+
     # --- a round: some people coded again ----------------------------------------------------------------------
     def round(self, name, ids_file, why_file):
         S, xx = self.S, self.xx; self.step = f'round-{name}'; R = f'{S}/{xx}/rounds/{name}'; keep = f'{S}/{xx}/codes-before-{name}'
@@ -222,7 +363,7 @@ class Run:
         if os.path.isdir(R) and not self.dry: raise Stop(2, f'round "{name}" was already run for {xx} ({R}): give the next round a new name')
         second = set(self.ids(f'{S}/search-plan-{xx}/recode-ids.txt')); why = {}; files = []; groups = {True: [], False: []}  # True = record-only
         if ids_file:
-            for p in dict.fromkeys(self.ids(ids_file)): groups[p not in second].append(p)
+            for p in dict.fromkeys(self.ids(ids_file)): groups[p not in second and not self.search_all].append(p)
         else:
             for rec, pat in ((True, f'{S}/record-coded/{xx}-rec-*.sendback.md'), (False, f'{S}/coded/{xx}-*.sendback.md'),
                              (True, f'{S}/{xx}/rounds/*/coded-rec/*.sendback.md'), (False, f'{S}/{xx}/rounds/*/coded/*.sendback.md')):
@@ -247,7 +388,7 @@ class Run:
                         if os.path.exists(f'{d}/{p}.json'):
                             os.makedirs(f'{keep}/{os.path.basename(d)}', exist_ok=True); shutil.copyfile(f'{d}/{p}.json', f'{keep}/{os.path.basename(d)}/{p}.json')
             self.sh(f'npx tsx scripts/stage5/coder-inputs.ts {self.common} --ids {ids} --name {n} --out {briefs} --coded-dir {coded}'
-                    + (' --record-only' if rec else '') + f' {self.table}')
+                    + (' --record-only' if rec else '') + (f' {self.table}' if self.table else ''))
             for b in sorted(glob.glob(f'{briefs}/{n}-*.ids.txt')):
                 mine = self.ids(b); lines = [f'- `{p}`: ' + '; '.join(dict.fromkeys(why[p])) for p in mine if why.get(p)]
                 with open(b[:-len('.ids.txt')] + '.md', 'a') as fh:
@@ -271,25 +412,33 @@ class Run:
 
 
 def main():
-    r = Run(); first, last = int(opt('--from', '1')), int(opt('--to', '7'))
+    r = Run(); first = int(opt('--from', '1')); NAMES = r.names; top = max(NAMES)
+    until = opt('--until') or opt('--to', str(top)); names = {v: k for k, v in NAMES.items()}
+    if until in names: until = names[until]
+    if not str(until).isdigit(): raise SystemExit(f'--until is a step number 1-{top} or one of: {", ".join(NAMES.values())}')
+    last = int(until)
+    if '--status' in sys.argv: print(r.report()); return 0
+    if opt('--person'): print(r.person(opt('--person'))); return 0
+    if opt('--wave'): print(r.wave_report(os.path.abspath(opt('--wave')))); return 0
+    if '--line' in sys.argv: print(r.line()); return 0
     if opt('--round'):
         if not r.dry: os.makedirs(r.dir, exist_ok=True)
         try: print(r.round(opt('--round'), opt('--ids'), opt('--why'))); return 0
         except Stop as e: print(f'STOP in round {opt("--round")}, exit {e.code}:\n{e.msg}'); return e.code
-    if not (1 <= first <= last <= 7): raise SystemExit(USAGE)
+    if not (1 <= first <= last <= top): raise SystemExit(USAGE)
     if not r.dry: os.makedirs(r.dir, exist_ok=True); os.makedirs(f'{r.S}/waves/{r.xx}-theme', exist_ok=True)
     log_path = f'{r.dir}/log.json'; log = json.load(open(log_path)) if os.path.exists(log_path) else {}
     for n in range(first, last + 1):
         r.step = n
         if r.dry: print(f'# step {n}: {NAMES[n]}')
         elif os.path.exists(f'{r.dir}/step-{n}.log'): os.replace(f'{r.dir}/step-{n}.log', f'{r.dir}/step-{n}.log.prev')
-        try: summary = getattr(r, f's{n}')()
+        try: summary = getattr(r, f'{r.f}{n}')()
         except Stop as e:
-            print(f'STOP at step {n} ({NAMES[n]}), exit {e.code}:\n{e.msg}'); return e.code
+            print(f'STOP at step {n} ({NAMES[n]}), exit {e.code}:\n{e.msg}'); print(r.report(e.code, n)); return e.code
         if not r.dry:
             log[str(n)] = datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds'); json.dump(log, open(log_path, 'w'), indent=1)
             print(f'step {n} {NAMES[n]}: {summary}')
-    if not r.dry and last == 7: print('Next: bills the searchers named with no stored bill (card step B7), then the write recipe (run_recipe.py).')
+    if not r.dry: print(r.report(0 if last == top else None))
     return 0
 
 

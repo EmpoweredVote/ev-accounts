@@ -4,6 +4,7 @@
  * No database, no env, no email: it turns already-fetched rows into a list of problems,
  * so the rules can be unit-tested without secrets (CI's unit step runs without them).
  */
+import type { ResendKeyResult } from './resendKeyCheck.js';
 
 export interface Problem {
   /** The job as a person would look it up: pg_cron jobname or Render cron service name. */
@@ -46,6 +47,86 @@ export interface StrandedRow {
   adapter_name: string;
   runs: number;
   oldest_start: Date;
+}
+
+/**
+ * A number the newest run of a job recorded (ops.job_run_log, CA_0446), with the range a healthy run reads. A run that
+ * "succeeded" while reading far too few or too many rows is the shape of a broken read, not of a quiet week.
+ */
+export interface RunPlausibilityRow {
+  job: string;
+  /** When the newest logged run finished; null when the job has never logged one (rule (c) reports that). */
+  finishedAt: Date | null;
+  /** What was counted, as a person would say it. */
+  metric: string;
+  value: number | null;
+  min: number;
+  max: number;
+}
+
+/**
+ * Bills waiting in essentials.bill_topic_queue for the weekly record-topics run on the operator's Mac. The Render job
+ * never codes them (RECORD_TOPICS_MAX_MODEL_CALLS=0), so a Mac that stopped running shows up only as a queue that
+ * stops draining.
+ */
+export interface QueueRow {
+  count: number;
+  /** queued_at of the oldest waiting bill; null when the queue is empty. */
+  oldestQueuedAt: Date | null;
+}
+
+/**
+ * The Mac run is weekly (Sundays 18:00 local), so a bill queued by the Sunday 14:00 UTC loaders is coded within hours.
+ * 9 days = one missed run plus two days of slack.
+ */
+export const QUEUE_MAX_AGE_MINUTES = 9 * 24 * 60;
+
+/**
+ * One weekly run of ev-jobs-legiscan, from its ops.job_run_log row (job = 'legiscan'). The job writes to the bill
+ * tables only when a state's dataset changed, so an off-season week leaves no trace there; this row is written every
+ * run. `loaded` counts states that finished with no error, whether their sessions changed or were unchanged.
+ */
+export interface LegiscanRunRow {
+  finishedAt: Date;
+  ok: boolean;
+  /** States the run set out to load. */
+  states: number;
+  /** States that finished without an error (loaded, or every session unchanged). */
+  loaded: number;
+  failedStates: string[];
+}
+
+/**
+ * Rule (i) fires when this many runs in a row loaded no state. One failed run already reaches a person through
+ * Render's failure email; on 2026-11-22 and 2026-11-29 that email was the only signal, every state failed both weeks
+ * (LegiScan's monthly query cap was spent), and nobody saw it. A second empty week is the alarm.
+ */
+export const LEGISCAN_EMPTY_RUNS = 2;
+
+/**
+ * One weekly run of the `member-ids` step (ev-jobs-legiscan), from its ops.job_run_log row (job = 'member-ids'):
+ * the id map's health counts after the seat sync (src/lib/memberIdHealth.ts, ADR 0009 § 7). Null counts: the run
+ * logged no health (the check failed; the run's own failure already reached Render's email).
+ */
+export interface MemberIdHealthRun {
+  finishedAt: Date;
+  counts: Record<string, number> | null;
+  examples: Record<string, string[]>;
+}
+
+/** What each member-id health count is, as a person would say it. `name_rows:<type>` is built from the type. */
+export const MEMBER_ID_HEALTH_LABELS: Record<string, string> = {
+  ids_on_two_people: 'outside ids held by two people (the unique index uq_leg_id_map_type_value should refuse this)',
+  people_two_ids_one_type: 'people holding two ids of one type',
+  state_legislators_no_openstates: 'sitting state legislators with no trusted Open States id',
+  congress_no_bioguide: 'sitting members of Congress with no bioguide id',
+  bioguide_column_differs: 'politicians whose bioguide_id column differs from the id map',
+};
+
+export function memberIdHealthLabel(key: string): string {
+  const t = /^name_rows:(.+)$/.exec(key)?.[1];
+  if (t) return `'${t}' id rows made by name`;
+  return MEMBER_ID_HEALTH_LABELS[key] ?? key;
 }
 
 /** How many sources the last complete FEC burst window covered (see FEC_COVERAGE_MIN_SHARE). */
@@ -128,6 +209,13 @@ export function evaluate(input: {
   http: HttpRow[];
   stranded: StrandedRow[];
   fecCoverage?: FecCoverageRow | null;
+  plausibility?: RunPlausibilityRow[];
+  queue?: QueueRow | null;
+  resendKey?: ResendKeyResult | null;
+  /** The newest ev-jobs-legiscan runs, newest first (rule (i)). */
+  legiscanRuns?: LegiscanRunRow[];
+  /** The two newest member-ids runs, newest first (rule (j)). */
+  memberIdHealthRuns?: MemberIdHealthRun[];
   staleOverrideMinutes?: number;
 }): Problem[] {
   const { now, staleOverrideMinutes } = input;
@@ -196,6 +284,88 @@ export function evaluate(input: {
         `(${Math.round((100 * cov.covered) / cov.sources)}%, below ${Math.round(100 * FEC_COVERAGE_MIN_SHARE)}%)`,
       since: cov.window_start,
     });
+  }
+
+  // (f) The newest logged run read an implausible number of rows.
+  for (const r of input.plausibility ?? []) {
+    if (!r.finishedAt) continue; // never logged: rule (c) already says so
+    if (r.value === null || !(r.value >= r.min && r.value <= r.max)) {
+      problems.push({
+        job: r.job,
+        what:
+          `the last run (${r.finishedAt.toISOString()}) read ${r.value ?? 'no count of'} ${r.metric}; ` +
+          `a healthy run reads ${r.min}-${r.max}`,
+        since: r.finishedAt,
+      });
+    }
+  }
+
+  // (g) Bills left waiting for the weekly Mac run (record-topics). An empty queue is healthy.
+  const q = input.queue;
+  if (q && q.count > 0 && q.oldestQueuedAt && ageMin(q.oldestQueuedAt) > (staleOverrideMinutes ?? QUEUE_MAX_AGE_MINUTES)) {
+    problems.push({
+      job: 'record-topics (weekly Mac run)',
+      what:
+        `${q.count} bill${q.count === 1 ? ' has' : 's have'} waited in the queue since ${q.oldestQueuedAt.toISOString()}; ` +
+        `the Sunday run on the Mac has not coded ${q.count === 1 ? 'it' : 'them'}`,
+      since: q.oldestQueuedAt,
+    });
+  }
+
+  // (h) Resend refuses our key (ev-cto watchlist #110). Every email the API sends fails with it, and so does this
+  // alarm's own email: runJobHealthCheck then throws, the Render cron exits 1, and Render's failure email (sent by
+  // Render, not Resend) is what reaches a person. `unknown` (a 5xx, a 429, a network error) is not alarmed on.
+  const rk = input.resendKey;
+  if (rk && (rk.state === 'rejected' || rk.state === 'unset')) {
+    problems.push({
+      job: 'Resend email key (RESEND_API_KEY)',
+      what:
+        (rk.state === 'unset' ? 'RESEND_API_KEY is not set on this job' : `Resend refused the key (${rk.detail})`) +
+        '; password resets, admin notices and this alarm cannot be emailed. Resend revokes a key it finds in public ' +
+        'and emails its admins: check the Resend API Keys page, make a new key, and set it on ev-accounts-api and ' +
+        'the ev-jobs-shared group',
+      since: null,
+    });
+  }
+
+  // (i) LegiScan ran but loaded no state, LEGISCAN_EMPTY_RUNS weeks in a row. An all-unchanged off-season week counts
+  // every state as loaded, so it never fires; nor does one state failing while the rest load (Render's email covers it).
+  const lr = (input.legiscanRuns ?? []).slice(0, LEGISCAN_EMPTY_RUNS);
+  if (lr.length === LEGISCAN_EMPTY_RUNS && lr.every((r) => r.loaded === 0)) {
+    const [newest] = lr;
+    const oldest = lr[lr.length - 1];
+    problems.push({
+      job: 'ev-jobs-legiscan',
+      what:
+        `the last ${lr.length} runs (${[...lr].reverse().map((r) => r.finishedAt.toISOString()).join(', ')}) loaded no state: ` +
+        `the newest failed in ${newest.failedStates.length} of ${newest.states} states; no state bills or votes are being written`,
+      since: oldest.finishedAt,
+    });
+  }
+
+  // (j) A member-id health count rose since the week before (ADR 0009 § 7). Standing counts are known backlogs and
+  // never alert. A count the earlier run did not have is compared with 0 only when that run had the same family of
+  // counts (a new `name_rows:<type>` is a rise from 0); a count added to the check later waits a week for its baseline.
+  const [newestIds, previousIds] = input.memberIdHealthRuns ?? [];
+  if (newestIds?.counts && previousIds?.counts) {
+    const before = previousIds.counts;
+    const families = new Set(Object.keys(before).map((k) => k.split(':')[0]));
+    for (const key of Object.keys(newestIds.counts).sort()) {
+      const cur = newestIds.counts[key];
+      const family = key.includes(':') ? key.split(':')[0] : null;
+      const was = key in before ? before[key] : family !== null && families.has(family) ? 0 : null;
+      if (was === null || !(cur > was)) continue;
+      const seen = new Set(previousIds.examples[key] ?? []);
+      const fresh = (newestIds.examples[key] ?? []).filter((e) => !seen.has(e)).slice(0, 5);
+      problems.push({
+        job: 'ev-jobs-legiscan (member-ids)',
+        what:
+          `${memberIdHealthLabel(key)} rose from ${was} to ${cur} between the runs of ` +
+          `${previousIds.finishedAt.toISOString()} and ${newestIds.finishedAt.toISOString()}` +
+          (fresh.length ? ` (new: ${fresh.join('; ')})` : ''),
+        since: newestIds.finishedAt,
+      });
+    }
   }
 
   // HTTP triggers that pg_cron recorded as 'succeeded' but the API refused or never answered.

@@ -621,6 +621,16 @@ export async function getResearchReviewWithLadder(
 }
 
 /**
+ * A blank's context reasoning: it says it is a blank, the season, the reason and when the research was done
+ * (spec 2026-10-07 §3.6). One format for approval (resolveResearchReview) and refresh (scripts/lib/stanceRefresh.ts),
+ * which compares two of these ignoring the date.
+ */
+export function blankContextReasoning(seasonNumber: number | string, blankReason: string, researchedAt: string | Date, reasoning: string): string {
+  const researched = new Date(researchedAt).toISOString().slice(0, 10);
+  return `Blank in Season ${seasonNumber} (${blankReason}) — researched on ${researched}. ${reasoning}`;
+}
+
+/**
  * Write one stance (answer + its public "why") into the OPEN season. The only stance write path
  * for research: verify-stance-research --apply and the review queue both call this.
  * Answer and context are written together on purpose — reasoning must never lag the value.
@@ -888,8 +898,7 @@ export async function resolveResearchReview(
           ? `SELECT number FROM inform.seasons WHERE id = $1::uuid AND status = 'draft'`
           : `SELECT number FROM inform.seasons WHERE status = 'open'`,
         draftSeasonId ? [draftSeasonId] : []);
-      const researched = new Date(row.createdAt).toISOString().slice(0, 10);
-      contextReasoning = `Blank in Season ${open[0]?.number ?? '?'} (${blankReason}) — researched on ${researched}. ${finalReasoning}`;
+      contextReasoning = blankContextReasoning(open[0]?.number ?? '?', blankReason as string, row.createdAt, finalReasoning);
     }
 
     // Season-aware write (answer + context together); see writeVerifiedStance. An UPSERT: an open-season

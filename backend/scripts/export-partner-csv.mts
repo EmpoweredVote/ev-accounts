@@ -14,6 +14,7 @@
 import { writeFileSync, mkdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { pool } from '../src/lib/db.js';
+import { trustedBioguideSql } from '../src/lib/memberIds.js';
 
 // ---------------------------------------------------------------- args
 
@@ -128,7 +129,7 @@ const Q_POLITICIANS = `
          pol.id                                   AS politician_id,
          pol.external_id,
          (pol.external_id < 0)                    AS external_id_is_synthetic,
-         nullif(btrim(pol.bioguide_id), '')       AS bioguide_id,
+         ${trustedBioguideSql('pol.id')} AS bioguide_id,
          pol.full_name,
          pol.first_name,
          pol.last_name,

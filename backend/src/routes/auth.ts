@@ -1,7 +1,9 @@
 import { Router } from 'express';
 import rateLimit from 'express-rate-limit';
 import { createSharedRateLimitStore } from '../lib/rateLimitStore.js';
+import { isSignupRedesignEnabled } from '../lib/signupRedesign.js';
 import { z } from 'zod';
+import { isAuthApiError, isAuthRetryableFetchError } from '@supabase/supabase-js';
 import { signUpWithEmail, signInWithEmail, signOutUser, recordLogout } from '../lib/authService.js';
 import { requireAuth, verifyWorkosAccessToken, type AuthenticatedRequest } from '../middleware/auth.js';
 import { classifyToken } from '../lib/tokenIdentity.js';
@@ -21,6 +23,7 @@ import {
   confirmWorkosPasswordReset,
 } from '../lib/workosAuthService.js';
 import { isVaultEnabled, upsertSeal } from '../lib/idVault.js';
+import { evSessionCookieOptions, WOS_SESSION_COOKIE, WOS_PENDING_COOKIE } from '../lib/sessionCookies.js';
 
 const router = Router();
 
@@ -38,19 +41,7 @@ export async function resolveSignupLegalName(userId: string, legalName: string):
   return legalName;
 }
 
-/** Shared cookie options — used for both set and clear to ensure domain/path match */
-function evSessionCookieOptions() {
-  return {
-    httpOnly: true,
-    secure: env.NODE_ENV === 'production',
-    sameSite: 'lax' as const,
-    domain: env.COOKIE_DOMAIN ? env.COOKIE_DOMAIN : undefined,
-    path: '/',
-  };
-}
-
-const WOS_SESSION_COOKIE = 'ev_wos_session';
-const WOS_PENDING_COOKIE = 'ev_wos_pending';
+// Cookie names and options live in lib/sessionCookies.ts (routes/account.ts clears the same cookies).
 
 // The pending token is single-use and short-lived; hold it server-side in an
 // httpOnly cookie so it never touches browser JS (posture: no auth material in
@@ -123,6 +114,18 @@ const signUpBodySchema = z.object({
 });
 
 /**
+ * Sign-up body when the redesign flag is on (D2, D31): email and password only. No display name (Inform users
+ * have no visible name), and no invite_code / legal_name: a Connect account is made by POST /api/signup/finish
+ * after the email is verified. `.strict()` rejects those fields instead of ignoring them.
+ */
+const signUpBodySchemaRedesign = z.object({
+  email: z.string().email(),
+  password: z.string().min(8),
+  defer_verification_email: z.boolean().optional(),
+  guest_state: signUpBodySchema.shape.guest_state,
+}).strict();
+
+/**
  * POST /api/auth/signup
  *
  * Two credential paths, selected by env.AUTHKIT_PRIMARY (decision 0002):
@@ -145,7 +148,9 @@ const signUpBodySchema = z.object({
  * when a new auth user is created.
  */
 router.post('/signup', authLimiter, async (req: Request, res: Response): Promise<void> => {
-  const parsed = signUpBodySchema.safeParse(req.body);
+  // Flag off: today's schema and behaviour, untouched. Flag on: email + password only (see above).
+  const redesign = isSignupRedesignEnabled();
+  const parsed = redesign ? signUpBodySchemaRedesign.safeParse(req.body) : signUpBodySchema.safeParse(req.body);
   if (!parsed.success) {
     const firstIssue = parsed.error.issues[0];
     res.status(422).json({
@@ -155,7 +160,10 @@ router.post('/signup', authLimiter, async (req: Request, res: Response): Promise
     return;
   }
 
-  const { email, password, display_name, guest_state, legal_name, invite_code } = parsed.data;
+  const { email, password, guest_state } = parsed.data;
+  const { display_name, legal_name, invite_code } = parsed.data as {
+    display_name?: string; legal_name?: string; invite_code?: string;
+  };
 
   // Phase 24: Pre-validate invite code BEFORE creating the auth user.
   // If the code is absent or invalid, bail out early — this prevents orphaned
@@ -297,7 +305,8 @@ router.post('/signup', authLimiter, async (req: Request, res: Response): Promise
   // we ONLY do this UPDATE when no invite_code is present (Inform path).
   // Non-fatal: if the UPDATE fails, the user is already created — they can update
   // display_name from the profile page later. We log and continue.
-  if (!invite_code) {
+  // With the redesign flag on, an Inform sign-up stores NO display name at all (D2): there is none to store.
+  if (!invite_code && !redesign) {
     try {
       await pool.query(
         `UPDATE public.users
@@ -570,6 +579,7 @@ router.post('/workos/verify-email', authLimiter, async (req: Request, res: Respo
  *
  * Returns 200 with { access_token, refresh_token } on success.
  * Returns 401 with no body if cookie is missing or token is invalid.
+ * Returns 503 { code: 'REFRESH_UNAVAILABLE' } on a transient failure, cookie kept.
  */
 router.get('/session', async (req: Request, res: Response): Promise<void> => {
   // WorkOS session takes precedence — a headless login stores its refresh token
@@ -614,6 +624,15 @@ router.get('/session', async (req: Request, res: Response): Promise<void> => {
       refresh_token: refreshToken,
     });
 
+    if (error && !isTerminalSupabaseRefreshError(error)) {
+      // Transient: GoTrue unreachable, 5xx, 429, or a non-JSON body from a proxy.
+      // Same contract as the WorkOS branch above — keep the cookie and answer 503
+      // so every app keeps the visitor signed in and retries on its next poll.
+      console.error('[auth/session] refreshSession transient error:', error.message);
+      res.status(503).json({ code: 'REFRESH_UNAVAILABLE' });
+      return;
+    }
+
     if (error || !data.session) {
       // Cookie present but token invalid/expired/revoked -- clear the stale cookie
       res.clearCookie('ev_session', evSessionCookieOptions());
@@ -634,15 +653,33 @@ router.get('/session', async (req: Request, res: Response): Promise<void> => {
       refresh_token: data.session.refresh_token,
     });
   } catch (err) {
-    // refreshSession can throw (transient Supabase Auth error, or a malformed
-    // cookie value) rather than returning { error }. Without this guard the
-    // request became an unhandled 500 on the auth path; treat it like an
-    // invalid session -- clear the stale cookie and return 401.
+    // refreshSession can throw rather than return { error } (a timeout, an
+    // abort, an unexpected fetch failure). Without this guard the request became
+    // an unhandled 500 on the auth path. Only a 4xx from GoTrue means the token
+    // itself is bad; anything else is transient and must not sign the visitor out.
     console.error('[auth/session] refreshSession threw:', err);
-    res.clearCookie('ev_session', evSessionCookieOptions());
-    res.status(401).end();
+    if (isTerminalSupabaseRefreshError(err)) {
+      res.clearCookie('ev_session', evSessionCookieOptions());
+      res.status(401).end();
+      return;
+    }
+    res.status(503).json({ code: 'REFRESH_UNAVAILABLE' });
   }
 });
+
+/**
+ * True only when GoTrue itself answered that the refresh token is unusable
+ * (400 refresh_token_not_found / already_used, 403 session_not_found, ...).
+ * Network failures, timeouts, 5xx (AuthRetryableFetchError), 429 and non-JSON
+ * bodies (AuthUnknownError — a proxy page, not GoTrue) are transient: every EV
+ * app reads 401 as "signed out", so answering 401 for those signs visitors out
+ * of every app on a passing Supabase hiccup (audit F6-04 follow-up).
+ */
+function isTerminalSupabaseRefreshError(err: unknown): boolean {
+  if (isAuthRetryableFetchError(err)) return false;
+  if (!isAuthApiError(err)) return false;
+  return err.status >= 400 && err.status < 500 && err.status !== 429;
+}
 
 /**
  * POST /api/auth/logout

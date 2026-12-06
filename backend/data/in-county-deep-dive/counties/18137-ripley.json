@@ -1,0 +1,33 @@
+{
+  "fips": "18137",
+  "county": "Ripley",
+  "read": "2026-11-28",
+  "website": "https://ripleycounty.in.gov",
+  "sources": {
+    "commissioners": "ripleycounty.in.gov/commissioners/: \"Mark Horstman, President District 1 ... Term Began: January 1, 2023 Term Expires: December 31, 2026\", \"Jeff Volz District 2 ... Term Began: January 1, 2025 Term Expires: December 31, 2028\", \"Roger Gullion District 3\"",
+    "council": "ripleycounty.in.gov/council/: \"Ronald J. Decker, President District 1\", \"Stan Wiedeman District 2\", \"Diane Macek District 3\", \"David Tebbing District 4\" (each \"Term Expires: December 31, 2026\"), \"Stephanie Back At Large\", \"Andrew Decker At Large\", \"Peggy A. Ehlers At Large\" (\"Term Expires: December 31, 2028\")",
+    "office": "the office's own page, ripleycounty.in.gov/<office>/, which names the officeholder",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"80th Judicial Circuit ( Ripley County) / Prosecutor: Richard J. Hertel\""
+  },
+  "seats": [
+    { "kind": "commissioner", "district": "1", "holder": "Mark Horstman", "alt": ["Mark A Horstman"], "src": "commissioners" },
+    { "kind": "commissioner", "district": "2", "holder": "Jeff Volz", "alt": ["Jeffrey J Volz"], "src": "commissioners" },
+    { "kind": "commissioner", "district": "3", "holder": "Roger Gullion", "src": "commissioners" },
+    { "kind": "council", "district": "1", "holder": "Ronald J. Decker", "alt": ["Ronald J Decker", "Ronald Decker"], "src": "council" },
+    { "kind": "council", "district": "2", "holder": "Stan Wiedeman", "src": "council" },
+    { "kind": "council", "district": "3", "holder": "Diane Macek", "src": "council" },
+    { "kind": "council", "district": "4", "holder": "David Tebbing", "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Stephanie Back", "alt": ["Stephanie M. Back"], "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Andrew Decker", "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Peggy A. Ehlers", "alt": ["Peggy Ann Ehlers"], "src": "council" },
+    { "kind": "assessor", "holder": "Shawna Bushhorn", "alt": ["Shawna F Bushhorn"], "src": "office", "quote": "/assessor/: \"Shawna Bushhorn\"" },
+    { "kind": "auditor", "holder": "Amy Copeland", "alt": ["Amy R Copeland"], "src": "office", "quote": "/auditor/: \"Amy Copeland\"" },
+    { "kind": "clerk", "holder": "Liz Baumgartner", "src": "office", "quote": "/clerk/: \"Liz Baumgartner\"" },
+    { "kind": "coroner", "holder": "Jason Bailey", "src": "office", "quote": "/coroner/: \"Jason Bailey\"" },
+    { "kind": "recorder", "holder": "Monica Hansen", "alt": ["Monica L Hansen"], "src": "office", "quote": "/recorder/: \"Monica Hansen\"" },
+    { "kind": "sheriff", "holder": "Rob Bradley", "src": "office", "quote": "/sheriff/: \"Rob Bradley\"" },
+    { "kind": "surveyor", "holder": "Jeff French", "alt": ["Jeffrey P French"], "src": "office", "quote": "/surveyor/: \"I am your Ripley County Surveyor, Jeff French.\"" },
+    { "kind": "treasurer", "holder": "Lisa Vestal", "src": "office", "quote": "/treasurer/: \"Lisa Vestal\"" },
+    { "kind": "prosecutor", "holder": "Richard J. Hertel", "alt": ["Richard J. (Ric) Hertel"], "src": "prosecutor" }
+  ]
+}

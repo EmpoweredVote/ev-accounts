@@ -1,0 +1,10 @@
+PASS 2 (after CC_0548). Two new kinds of starting page for the same crawler: each county's prosecutor's own website,
+taken from IPAC's statewide list (in.gov/ipac/find-your-prosecutor, read 2026-11-29; 74 counties), and outside sheriff
+sites followed one link deeper. The matcher was also tightened: everyone in a county now counts as "someone else" in the
+ambiguity tests, not only people still without a photo. That removed six wrong offers (one was Clinton's brewer.jpg,
+byte-identical to Jordan Brewer's CC_0548 portrait, offered for Kevin Myers), and a re-check found none of CC_0548's
+264 portraits contradicted by the tighter rules.
+ONE HAND-ADDED MATCH: Carroll County Sheriff Tony Liggett. The image's only label is its file name (Liggett-0006-2x3
+copy.jpg) on cacoshrf.com/deputies; the page roster reads "Sheriff Tony Liggett, Chief Deputy Tobe Leazenby, ..." and
+lists no other Liggett. A surname-only rule was measured over every sheriff page first and rejected: of 11 surname
+hits, most were other people (Sheila Sturgis, Jennifer Lampert, deputy Carey Coney, auditor Kristinia Hammack).

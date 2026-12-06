@@ -24,6 +24,12 @@
  *     review or scored value=null still means the person was researched (C118: a research
  *     timestamp with zero answers is legitimate).
  *
+ *   REFRESH (2026-12-01): a row whose value the target season already holds, but whose stored reasoning, sources or
+ *     evidence differ, is `refresh` (scripts/lib/stanceRefresh.ts). The dry run writes <dir>/refresh-preview.md;
+ *     --apply rewrites the context row and its evidence in one transaction per pair, never the value, after writing
+ *     the old content to <dir>/refresh-undo-<batch>.jsonl. A row holding a written position summary or a pending
+ *     review row is left `unchanged` and says why. Not queued for review: the batch's yes covers the new wording.
+ *
  *   REVIEW-ALL IS THE DEFAULT. Without --auto-push, a row that passes every check
  *     goes to the review queue with reason `review-all-mode` instead of being
  *     written (ruling 2026-09-22, "nothing auto-publishes"). Until a chair-fit
@@ -66,6 +72,7 @@
  */
 import 'dotenv/config';
 import { readFileSync, existsSync, writeFileSync, rmSync } from 'node:fs';
+import { randomUUID } from 'node:crypto';
 import { join, basename } from 'node:path';
 import type { PoolClient } from 'pg';
 import { pool } from '../src/lib/db.js';
@@ -100,6 +107,7 @@ import {
   reviewOptionalColumns,
   writeVerifiedStance,
   ladderMatches,
+  blankContextReasoning,
 } from '../src/lib/researchEvidenceService.js';
 import {
   OPEN_SEASON_ANSWER_SQL, ANSWERS_IN_SEASON_SQL, DISPLAYED_VALUES_SQL, servedRevisionLateral,
@@ -107,7 +115,8 @@ import {
 import {
   resolveSeasonTarget, seasonSpecFromArgv, assertBundleSeason, SeasonTargetError, type SeasonTarget,
 } from './lib/seasonTarget.js';
-import { decidePublish, type Decision } from './lib/stancePublishPolicy.js';
+import { decidePublish, type Decision, type StoredContextState } from './lib/stancePublishPolicy.js';
+import { planRefresh, applyRefresh, type RefreshPlan, type StoredEvidence } from './lib/stanceRefresh.js';
 import { GATE_CHECK_IDS, checkBlankExaminedFallback, type GateFinding } from './lib/stanceGate.js';
 import { buildLedgerFile, politicianIdsInBatch, type LedgerRow } from './lib/writtenLedger.js';
 import { refuseWriteInSlimSession } from './lib/noWriteGuard.js';
@@ -604,6 +613,48 @@ for (const row of [...pushable, ...needsReResearch].filter((r) => isBlankRow(r.s
 }
 await fetchSession.close();
 
+// ---------------------------------------------------------------- refresh: same value, new content (runner 2026-12-01)
+// For a pair whose target-season value already equals the proposed one, read the stored context row, its evidence and
+// any pending review row, and plan what a refresh would rewrite (scripts/lib/stanceRefresh.ts). decidePublish turns a
+// non-empty plan into `refresh`, unless a written position summary (summary_sha256 set) or a pending review owns it.
+const refreshPlans = new Map<VerifiedRow, RefreshPlan>();
+const storedState = new Map<VerifiedRow, StoredContextState>();
+{
+  const reviewCols = await reviewOptionalColumns();
+  const today = new Date().toISOString();
+  for (const row of pushable) {
+    const pid = idByName.get(row.stance.full_name) ?? null;
+    const tid = topicIdByKey.get(normTopic(row.stance.topic_key)) ?? null;
+    if (!pid || !tid || existing.get(`${pid} ${tid}`) !== row.stance.value) continue;
+    const { rows: ctx } = await pool.query<{ reasoning: string | null; sources: string[] | null; summary_sha256: string | null }>(
+      `SELECT reasoning, sources, summary_sha256 FROM inform.politician_context
+        WHERE politician_id = $1 AND topic_id = $2 AND season_id = $3`, [pid, tid, openSeasonId]);
+    if (ctx.length === 0) continue; // nothing stored: a refresh never creates a row
+    const { rows: ev } = await pool.query<StoredEvidence>(
+      `SELECT id::text AS id, source_url, snippet_index, snippet, batch_id, verified_at::text AS verified_at,
+              source_date::text AS source_date, source_date_precision
+         FROM inform.politician_context_evidence
+        WHERE politician_id = $1 AND topic_id = $2 AND season_id = $3 ORDER BY source_url, snippet_index`,
+      [pid, tid, openSeasonId]);
+    const scoped = reviewCols.has('season_id');
+    const { rows: pend } = await pool.query(
+      `SELECT 1 FROM inform.stance_research_review
+        WHERE status = 'pending' AND politician_id = $1 AND topic_id = $2 ${scoped ? 'AND season_id = $3' : ''} LIMIT 1`,
+      scoped ? [pid, tid, openSeasonId] : [pid, tid]);
+    const reasoning = isBlankRow(row.stance)
+      ? blankContextReasoning(season.number, row.stance.blank_reason as string, today, row.stance.reasoning)
+      : row.stance.reasoning;
+    const plan = planRefresh({ ...ctx[0], evidence: ev }, {
+      reasoning,
+      sources: row.verifiedSources.map((s) => s.url),
+      evidence: buildEvidenceRowsForInsert({ row, politicianId: pid, topicId: tid, batchId: BATCH_ID })
+        .map((e) => ({ source_url: e.source_url, snippet_index: e.snippet_index, snippet: e.snippet })),
+    });
+    refreshPlans.set(row, plan);
+    storedState.set(row, { changed: plan.changed, summaryWritten: ctx[0].summary_sha256 !== null, pendingReview: pend.length > 0 });
+  }
+}
+
 type Decided = { row: VerifiedRow; pid: string | null; tid: string | null; decision: Decision };
 const decided: Decided[] = [...pushable, ...needsReResearch].map((row) => {
   const pid = idByName.get(row.stance.full_name) ?? null;
@@ -620,6 +671,7 @@ const decided: Decided[] = [...pushable, ...needsReResearch].map((row) => {
     displayedValue: shown === undefined ? null : shown.value,
     autoPushEnabled: AUTO_PUSH,
     humanSavedSourceCount: humanSavedCount.get(row) ?? 0,
+    storedContext: storedState.get(row) ?? null,
   });
   return { row, pid, tid, decision };
 });
@@ -627,7 +679,7 @@ const fallbackFindingFor = (d: Decided): string | undefined =>
   (gateByKey.get(stanceKey(d.row.stance.full_name, d.row.stance.topic_key)) ?? [])
     .find((f) => f.check_id === 'blank-unexamined-fallback')?.what;
 const bucket = (a: Decision['action']) => decided.filter((d) => d.decision.action === a);
-const reasonsOf = (d: Decided): string[] => ('reasons' in d.decision ? [...d.decision.reasons] : []);
+const reasonsOf = (d: Decided): string[] => ('reasons' in d.decision ? [...(d.decision.reasons ?? [])] : []);
 
 // Review rows and below-threshold rows go to the human queue. Gate-high rows are NOT written:
 // the research itself is defective — send those pairs back to the researcher and re-run.
@@ -639,6 +691,37 @@ const queuedSet = new Set(queued);
 // there. Say so, in the console and in publish-report.json, instead of implying it is queued.
 const notInAdminQueue = queued.filter((d) => !d.pid);
 
+function refreshSummary(p: RefreshPlan) {
+  return {
+    changed: p.changed,
+    sources_added: p.sources.filter((u) => !p.oldSources.includes(u)),
+    sources_removed: p.oldSources.filter((u) => !p.sources.includes(u)),
+    evidence_added: p.add.map((e) => `${e.source_url} #${e.snippet_index}`),
+    evidence_rewritten: p.change.map((e) => `${e.source_url} #${e.snippet_index}`),
+    evidence_removed: p.remove.map((e) => `${e.source_url} #${e.snippet_index}`),
+    human_verified_kept: p.keptHuman.map((e) => e.source_url),
+  };
+}
+// refresh-preview.md: old and new reasoning side by side, for the batch's PREVIEW.md and the runner's yes.
+{
+  const rows = decided.filter((d) => refreshPlans.get(d.row)?.changed.length);
+  const md = ['# Refresh preview', '', `Batch \`${BATCH_ID}\`. Rows whose stored value equals the proposed one but whose reasoning, `
+    + 'sources or evidence differ. `refresh` rows are rewritten on `--apply` (the value never changes); `unchanged` rows '
+    + 'are left alone for the reason given.', ''];
+  for (const d of rows) {
+    const p = refreshPlans.get(d.row) as RefreshPlan;
+    const r = refreshSummary(p);
+    md.push(`## ${d.row.stance.full_name} — value ${d.row.stance.value} — ${d.decision.action.toUpperCase()}`
+      + (reasonsOf(d).length ? ` [${reasonsOf(d).join(', ')}]` : ''), '',
+    `Changed: ${p.changed.join(', ')}`, '',
+    '**Old reasoning**', '', '> ' + (p.oldReasoning ?? '(none)'), '', '**New reasoning**', '', '> ' + p.reasoning, '');
+    for (const [k, v] of Object.entries(r)) if (k !== 'changed' && v.length) md.push(`- ${k.replace(/_/g, ' ')}: ${v.join('; ')}`);
+    md.push('');
+  }
+  if (rows.length) writeFileSync(join(DIR, 'refresh-preview.md'), md.join('\n'));
+  else if (existsSync(join(DIR, 'refresh-preview.md'))) rmSync(join(DIR, 'refresh-preview.md'));
+}
+
 writeFileSync(join(DIR, 'publish-report.json'), JSON.stringify(decided.map((d) => ({
   full_name: d.row.stance.full_name, topic_key: d.row.stance.topic_key, value: d.row.stance.value,
   ...(isBlankRow(d.row.stance) ? { blank_reason: d.row.stance.blank_reason } : {}),
@@ -649,6 +732,8 @@ writeFileSync(join(DIR, 'publish-report.json'), JSON.stringify(decided.map((d) =
   // Only on rows that go to inform.stance_research_review: true = a `pending` row the admin
   // review queue lists; false = saved as unresolved_politician, which that queue does not list.
   ...(queuedSet.has(d) ? { admin_queue_visible: Boolean(d.pid) } : {}),
+  ...(d.decision.action === 'refresh' || (d.decision.action === 'unchanged' && refreshPlans.get(d.row)?.changed.length)
+    ? { refresh: refreshSummary(refreshPlans.get(d.row) as RefreshPlan) } : {}),
 })), null, 2));
 
 console.log(`\n=== verify-stance-research — batch "${BATCH_ID}" (threshold ${THRESHOLD}) ===`);
@@ -659,7 +744,7 @@ console.log(`stance rows: ${allStances.length} (${stanceRows.length} scored, of 
   + `${nullRows.length} value=null skipped) | evidence rows: ${evidenceRows.length}`
   + (fallbackFindings ? ` | blank-unexamined-fallback: ${fallbackFindings}` : ''));
 console.log(`AUTO-PUSH: ${bucket('auto-push').length}  UNCHANGED: ${bucket('unchanged').length}  REVIEW: ${bucket('review').length}  `
-  + `RE-RESEARCH: ${bucket('re-research').length}  OUT-OF-SCOPE: ${bucket('out-of-scope').length}`);
+  + `RE-RESEARCH: ${bucket('re-research').length}  OUT-OF-SCOPE: ${bucket('out-of-scope').length}  REFRESH: ${bucket('refresh').length}`);
 if (bucket('out-of-scope').length) {
   // C43/D3: recorded, not re-queued — a scope finding is closed research, not a defect to re-research.
   console.log('\n--- OUT OF SCOPE — the office does not hold this question; recorded, not sent back to research ---');
@@ -669,7 +754,19 @@ for (const d of decided) {
   const s = d.row.stance;
   console.log(`  ${d.decision.action.toUpperCase().padEnd(11)} ${s.full_name}\t${s.topic_key}\tvalue=${s.value}\tverified=${d.row.verifiedSources.length}`
     + (reasonsOf(d).length ? `\t[${reasonsOf(d).join(', ')}]` : '')
-    + (d.decision.action === 're-research' ? `\texclude-urls=${failedUrls(d.row).join(',') || '(none)'}` : ''));
+    + (d.decision.action === 're-research' ? `\texclude-urls=${failedUrls(d.row).join(',') || '(none)'}` : '')
+    + (d.decision.action === 'refresh' ? `\tchanged=${d.decision.changed.join(',')}` : ''));
+}
+if (refreshPlans.size) {
+  const differing = decided.filter((d) => refreshPlans.get(d.row)?.changed.length);
+  console.log(`\n--- REFRESH — same value, new content: ${bucket('refresh').length} to rewrite, `
+    + `${differing.length - bucket('refresh').length} left alone (summary-written / pending-review); see refresh-preview.md ---`);
+  for (const d of differing) {
+    const r = refreshSummary(refreshPlans.get(d.row) as RefreshPlan);
+    console.log(`  ${d.decision.action.toUpperCase().padEnd(9)} ${d.row.stance.full_name}\tvalue=${d.row.stance.value}\t`
+      + `changed=${r.changed.join(',')}\tevidence +${r.evidence_added.length} ~${r.evidence_rewritten.length} -${r.evidence_removed.length}`
+      + `\tsources +${r.sources_added.length} -${r.sources_removed.length}` + (reasonsOf(d).length ? `\t[${reasonsOf(d).join(', ')}]` : ''));
+  }
 }
 if (nullRows.length) {
   console.log('\n--- value=null (skipped; not pushed, not queued) ---');
@@ -702,6 +799,9 @@ if (!APPLY) {
   let reviewed = 0;
   let leftDecided = 0;
   let superseded = 0;
+  let refreshed = 0;
+  let refreshInserted = 0;
+  let refreshAttempted = 0;
   const errors: string[] = [];
   // Requirement 1: written-<batch>.json in audit-chair-evidence's shape, for the rows THIS run
   // wrote (auto-push only — a queued row is a proposal, not yet a chair; export-written-ledger.ts
@@ -765,6 +865,36 @@ if (!APPLY) {
       await c?.query('ROLLBACK').catch(() => undefined);
       errors.push(`PUSH ${row.stance.full_name}/${row.stance.topic_key}: ${e.message}`
         + (c ? ' — rolled back, nothing written for this row' : ' — could not open a connection, nothing written for this row'));
+    } finally {
+      c?.release();
+    }
+  }
+
+  // Refresh (stanceRefresh.ts): rewrite the context row and evidence of a same-value pair, one transaction each; the
+  // old reasoning, sources and evidence go to refresh-undo-<batch>.jsonl first. The value is never written. Not
+  // queued for review: the person's approval of the value stands, and this batch's yes covers the new wording.
+  const runId = randomUUID();
+  const undoPath = join(DIR, `refresh-undo-${BATCH_ID}.jsonl`);
+  for (const d of bucket('refresh')) {
+    const { row, pid, tid } = d;
+    const plan = refreshPlans.get(row);
+    if (!pid || !tid || !plan) { errors.push(`REFRESH ${row.stance.full_name}/${row.stance.topic_key}: no plan — skipped`); continue; }
+    let c: PoolClient | undefined;
+    try {
+      c = await pool.connect();
+      const r = await applyRefresh(c, {
+        politicianId: pid, topicId: tid, seasonId: openSeasonId, value: row.stance.value as number, plan,
+        editorId: EDITOR_ID as string, batchId: BATCH_ID, undoPath, runId,
+      });
+      refreshed++; refreshInserted += r.inserted; refreshAttempted += r.attempted;
+      // A refreshed chair's evidence changed: audit-chair-evidence --check reads it like a write. A blank has no chair.
+      if ((row.stance.value as number) > 0) {
+        writtenLedgerRows.push({ politician_id: pid, topic_id: tid, chair_after: row.stance.value as number, season_id: openSeasonId });
+      }
+      console.log(`  REFRESHED ${row.stance.full_name}/${row.stance.topic_key} value=${row.stance.value} (${plan.changed.join(', ')}; `
+        + `snippets inserted ${r.inserted} of ${r.attempted}, rewritten ${plan.change.length}, removed ${plan.remove.length})`);
+    } catch (e: any) {
+      errors.push(`REFRESH ${row.stance.full_name}/${row.stance.topic_key}: ${e.message}`);
     } finally {
       c?.release();
     }
@@ -841,6 +971,7 @@ if (!APPLY) {
 
   console.log(
     `\nSUMMARY: pushed=${pushed} (snippets inserted=${snippetsInserted} of ${snippetsAttempted} attempted) `
+    + `refreshed=${refreshed} (snippets inserted=${refreshInserted} of ${refreshAttempted}) `
     + `superseded(queue rows this push answered)=${superseded} `
     + `reviewed=${reviewed} left-alone(already decided)=${leftDecided} not-in-admin-queue=${notInAdminQueue.length} `
     + `stamped=${NAMED_SEASON ? 0 : batchPoliticianIds.length} errors=${errors.length}`,

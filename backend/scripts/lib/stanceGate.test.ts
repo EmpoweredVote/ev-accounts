@@ -1,6 +1,6 @@
 import { describe, it, expect } from 'vitest';
 import { checkStanceRow, checkBatch, toStanceRows, PARTY_NAMES, PARTY_NOUNS_ANY_CASE, GATE_CHECK_IDS,
-  checkBlankExaminedFallback, canonicalUrl,
+  checkBlankExaminedFallback, canonicalUrl, extractInstrumentIdentifiers, canonicalizeInstrumentId,
   type ResearchRow, type BundleTopic, type BundlePolitician } from './stanceGate.js';
 
 const SNIP = 'Representative Jane Doe voted yes on HB 1001 in 2025 because she believes every '
@@ -402,6 +402,30 @@ describe('instrument-not-cited: federal spellings (2026-10-07)', () => {
   });
 });
 
+describe('federal bills written without dots (2026-12-02)', () => {
+  // The record script's first federal run wrote "HR 1674 (2025)" and "HJRES 44 (2023)": 273 rows failed
+  // record-no-instrument in gun-policy federal-06-finish, and "HJRES 44" was also read as a bare "HJRES".
+  it('reads each as one identifier, never a bare HJRES or SJRES', () => {
+    expect(extractInstrumentIdentifiers('HJRES 44 (2023)')).toEqual(['HJRES 44']);
+    expect(extractInstrumentIdentifiers('SJRES 20 (2023)')).toEqual(['SJRES 20']);
+    expect(extractInstrumentIdentifiers('HR 8 (2023)')).toEqual(['HR 8']);
+  });
+  it('folds the dotted and undotted spellings together', () => {
+    for (const [a, b] of [['HJRES 44', 'H.J.Res. 44'], ['SJRES 20', 'S.J.Res. 20'], ['HR 8', 'H.R. 8'], ['HJRES 44', 'H. J. RES. 44']])
+      expect(canonicalizeInstrumentId(a), a).toBe(canonicalizeInstrumentId(b));
+  });
+  it('still reads Michigan\'s letter-named HJR B', () => expect(extractInstrumentIdentifiers('MI HJR B (2025)')).toEqual(['HJR B']));
+  it('passes a record row that names its bill either way', () => {
+    for (const r of ['Sponsored HR 1674 (2025).', 'Sponsored H.R. 1674 (2025).', 'Sponsored HJRES 44 (2023).', 'Sponsored H.J.Res. 44 (2023).', 'Sponsored SJRES 20 (2023).'])
+      expect(ids({ ...good, reasoning: r }), r).not.toContain('record-no-instrument');
+  });
+  it('matches the Clerk\'s "H. J. RES. 44" to a reasoning\'s "HJRES 44", and still flags HJRES 45', () => {
+    const j = [{ ...ev[0], snippet: 'Roll Call 102 | Bill Number: H. J. RES. 44 | 118th Congress Vote Question: On Passage' }];
+    expect(ids({ ...good, reasoning: 'Voted Yea on HJRES 44 (2023).' }, { evidence: j })).not.toContain('instrument-not-cited');
+    expect(ids({ ...good, reasoning: 'Voted Yea on HJRES 45 (2023).' }, { evidence: j })).toContain('instrument-not-cited');
+  });
+});
+
 describe('instrument-not-cited: Michigan spellings (2026-10-30)', () => {
   const snip = (t: string) => [{ ...ev[0], snippet: `${t} Michigan Legislature Skip to content Michigan Compiled Laws Complete Through PA 114 of 2026 bill documents sponsors history` }];
   it('reads the official "Senate Bill 303 of 2021" heading as SB 303', () =>
@@ -463,6 +487,14 @@ describe('instrument-not-cited: Nevada text headings (2026-11-21)', () => {
   });
   it('still tells SB 647 from "SENATE BILL 6476"', () =>
     expect(ids({ ...good, reasoning: 'Co-sponsored SB 647 (2017).' }, { evidence: snip('SENATE BILL 6476 State of Washington') })).toContain('instrument-not-cited'));
+});
+
+describe('instrument-not-cited: Maine text headings (2026-12-01)', () => {
+  const snip = (t: string) => [{ ...ev[0], snippet: `${t} H.P. 698 House of Representatives, March 9, 2023 Presented by Representative BOYER of Poland.` }];
+  it('reads "Legislative Document No. 1103" as LD 1103', () =>
+    expect(ids({ ...good, reasoning: 'Co-sponsored LD 1103 (2023).' }, { evidence: snip('Legislative Document No. 1103') })).not.toContain('instrument-not-cited'));
+  it('still tells LD 110 from "Legislative Document No. 1103"', () =>
+    expect(ids({ ...good, reasoning: 'Co-sponsored LD 110 (2023).' }, { evidence: snip('Legislative Document No. 1103') })).toContain('instrument-not-cited'));
 });
 
 describe('instrument-not-cited: Ohio bill headings (2026-11-06)', () => {

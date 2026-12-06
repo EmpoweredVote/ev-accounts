@@ -1,0 +1,179 @@
+{
+  "fips": "18001",
+  "county": "Adams",
+  "read": "2026-11-28",
+  "website": "https://www.co.adams.in.us",
+  "sources": {
+    "commissioners": "co.adams.in.us/m/directory/department?did=10 (Board of Commissioners): \"Doug Bauman District 3 Commissioner\", \"Steve Bailey District 2 Commissioner\", \"Stan Stoppenhagen District 1 Commissioner\"",
+    "council": "co.adams.in.us/177/County-Council: \"Council Members Fred Velez, 1st District / Lennie Corral, 2nd District / Cory Sprunger, 3rd District / Robert Rhoades, 4th District / Jim Voglewede, At Large / John Summers, At Large / Dennis Bluhm, At Large\"",
+    "office": "the office's staff directory page, co.adams.in.us/m/directory/department?did=N, which names the officeholder with the office title",
+    "eolist": "co.adams.in.us/DocumentCenter/View/47669/Elected-Officials-to-Date (PDF headed \"2025 CURRENT ELECTED OFFICIALS\", linked from /401/Elected-Officials-List in the 2026-04-17 archive.org copy; fetched live 2026-11-28): \"CORONER Monica L Fennig ... mfennig@adamscounty.in.gov\"; \"COUNCILMAN: DISTRICT 2 Leonard Corral ... lcorral@adamscounty.in.gov\"",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"26th Judicial Circuit ( Adams County) / Prosecutor: Jeremy W. Brown\""
+  },
+  "seats": [
+    {
+      "kind": "commissioner",
+      "district": "1",
+      "holder": "Stan Stoppenhagen",
+      "alt": [
+        "Stan A Stoppenhagen"
+      ],
+      "src": "commissioners"
+    },
+    {
+      "kind": "commissioner",
+      "district": "2",
+      "holder": "Steve Bailey",
+      "alt": [
+        "Steven R Bailey",
+        "Steven R. Bailey"
+      ],
+      "src": "commissioners"
+    },
+    {
+      "kind": "commissioner",
+      "district": "3",
+      "holder": "Doug Bauman",
+      "alt": [
+        "Douglas L. Bauman"
+      ],
+      "src": "commissioners"
+    },
+    {
+      "kind": "council",
+      "district": "1",
+      "holder": "Fred Velez",
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "2",
+      "holder": "Lennie Corral",
+      "alt": [
+        "Leonard Corral",
+        "Leonard Corral, Jr."
+      ],
+      "how": "appointed",
+      "src": "council",
+      "quote": "the council page reads \"Lennie Corral, 2nd District\" and the county's 2025 elected-officials PDF reads \"DISTRICT 2 Leonard Corral\"; the 2022 winner was Rex M Moore. Corral also won the seat on 2026-11-03. No page states why Moore left or when Corral took the seat"
+    },
+    {
+      "kind": "council",
+      "district": "3",
+      "holder": "Cory Sprunger",
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "4",
+      "holder": "Robert Rhoades",
+      "alt": [
+        "Robert E (Bob) Rhoades",
+        "Bob Rhoades"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Jim Voglewede",
+      "alt": [
+        "James J Voglewede"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "John Summers",
+      "alt": [
+        "John P. Summers"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Dennis Bluhm",
+      "alt": [
+        "Dennis C. Bluhm"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "assessor",
+      "holder": "Mary Beery",
+      "alt": [
+        "Mary B Beery"
+      ],
+      "src": "office",
+      "quote": "did=5: \"Mary Beery Assessor\""
+    },
+    {
+      "kind": "auditor",
+      "holder": "Tony Mellencamp",
+      "alt": [
+        "Tony L. Mellencamp"
+      ],
+      "src": "office",
+      "quote": "did=6: \"Tony Mellencamp Auditor\""
+    },
+    {
+      "kind": "clerk",
+      "holder": "Shelly Brite",
+      "alt": [
+        "Shelly M Brite",
+        "Shelly M. Brite"
+      ],
+      "src": "office",
+      "quote": "did=9: \"Shelly Brite Clerk\""
+    },
+    {
+      "kind": "coroner",
+      "holder": "Monica L Fennig",
+      "alt": [
+        "Monica Fennig"
+      ],
+      "src": "eolist",
+      "quote": "the coroner has no page or directory entry on the county site; the county's \"2025 CURRENT ELECTED OFFICIALS\" PDF reads \"CORONER Monica L Fennig\" with the office email mfennig@adamscounty.in.gov"
+    },
+    {
+      "kind": "recorder",
+      "holder": "Tom Krueckeberg",
+      "alt": [
+        "Thomas R Krueckeberg"
+      ],
+      "src": "office",
+      "quote": "did=18: \"Tom Krueckeberg Recorder\""
+    },
+    {
+      "kind": "sheriff",
+      "holder": "Dan Mawhorr",
+      "src": "office",
+      "quote": "did=19: \"Dan Mawhorr Sheriff\""
+    },
+    {
+      "kind": "surveyor",
+      "holder": "Mike Werling",
+      "src": "office",
+      "quote": "did=21: \"Mike Werling Surveyor\""
+    },
+    {
+      "kind": "treasurer",
+      "holder": "Ed Dyer",
+      "alt": [
+        "Edgar B. Ed Dyer",
+        "Edgar B Dyer"
+      ],
+      "src": "office",
+      "quote": "did=22: \"Ed Dyer Treasurer\""
+    },
+    {
+      "kind": "prosecutor",
+      "holder": "Jeremy W. Brown",
+      "src": "prosecutor",
+      "incoming_same_person": false,
+      "incoming_note": "different first names (Jeremy W. Brown, Julie-Marie Brown): different people"
+    }
+  ]
+}

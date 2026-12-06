@@ -33,17 +33,22 @@ import { refreshContributionTotals } from '../lib/contributionTotals.js';
 import { runNetfileIngestWithSummaries, runLocalFinanceSummaries } from '../lib/localFinanceSummary.js';
 import { runDistrictStalenessCheck } from '../lib/districtStalenessService.js';
 import { reapStaleIngestionRuns } from '../lib/reapStaleIngestionRuns.js';
+import { warmGeoOverlapPairs } from '../lib/geoOverlapWarm.js';
+import { runLocalRecordJob } from '../lib/localRecord/refresh.js';
 import { runConsensusPass } from '../vq/jobs/consensusBatchJob.js';
 import { runRotationPass } from '../vq/services/questRotation.js';
 import { runExpirationSweep } from '../trivia/cron/expirationSweep.js';
+import { runReachReportJob } from '../lib/reachReportJob.js';
 import { runElectionDetection } from '../trivia/cron/electionDetection.js';
 import { runPipelineCron } from '../trivia/cron/pipelineCron.js';
 import { runLegiscanRefresh } from '../lib/legiscan/refresh.js';
-import { syncMemberIds } from '../lib/memberIdSync.js';
+import { runMemberIdsJob } from '../lib/memberIdHealth.js';
 import { pool } from '../lib/db.js';
 import { runFederalBillsRefresh } from '../lib/federal/federalBillsRefresh.js';
 import { runFederalVotesRefresh } from '../lib/federal/federalVotesRefresh.js';
 import { runJobHealthCheck } from '../lib/jobHealth.js';
+import { runRecordTopics } from '../lib/recordTopics/job.js';
+import { runLeadershipDriftJob } from '../lib/leadershipDrift/index.js';
 
 export type JobFn = () => Promise<unknown>;
 
@@ -95,10 +100,9 @@ export const JOBS: Record<string, JobFn> = {
   // SC member ids), matched by SEAT from data.openstates.org (public, no key). Adds only; an id held by another
   // person is listed, never moved. FIRST step of ev-jobs-legiscan, so a new member's id lands the same week.
   // Fails when a state's Open States file cannot be read, so the gap shows in job health.
-  'member-ids': async () => {
-    const r = await syncMemberIds(pool, { apply: true });
-    if (r.blind.length) throw new Error(`member-ids: no Open States file read for ${r.blind.join(', ')}`);
-  },
+  // Then the id map's health check (ADR 0009 § 7), logged to ops.job_run_log with the sync's numbers; job-health rule
+  // (j) alerts on a rise from the week before. src/lib/memberIdHealth.ts.
+  'member-ids': () => runMemberIdsJob(pool),
   'legiscan': () => runLegiscanRefresh(),
   // Weekly federal bills and cosponsors for the Congress in session, from govinfo BILLSTATUS (public, no key,
   // ~60 MB). Until 2026-10-31 nothing loaded federal bills on a schedule. Creates the session row when a new
@@ -108,6 +112,17 @@ export const JOBS: Record<string, JobFn> = {
   // (member, roll call) pairs not stored yet, for members we hold a bioguide id for. Needs LEGISCAN_API_KEY.
   // About 3 queries a run, none when the dataset is unchanged. FEDERAL_VOTES_DRY_RUN=1 writes nothing.
   'federal-votes': () => runFederalVotesRefresh(),
+  // Weekly Bloomington Common Council votes, read from the city's Memorandum and Minutes files and checked four ways
+  // before anything is confirmed. A city runs only when `enabled` in data/local-record/cities.json. Fails (non-zero
+  // exit) when a NEW exception is logged, so job health shows it. LOCAL_RECORD_DRY_RUN=1 rolls every city back.
+  'local-record': () => runLocalRecordJob(),
+  // Topic tags for bills, votes and council items (CA_0440, design docs/superpowers/specs/2026-11-29-record-topic-tags-
+  // design.md). Drains essentials.bill_topic_queue, which legiscan, federal-bills and local-record fill. Every bill,
+  // federal included since 2026-12-01, is coded by the AI model against the subject list. The model runs on the
+  // subscription from a logged-in machine (scripts/record-topics/run.ts); this Render step runs with
+  // RECORD_TOPICS_MAX_MODEL_CALLS=0, so it leaves bills queued for that run. LAST step of ev-jobs-legiscan, after
+  // local-record. RECORD_TOPICS_DRY_RUN=1 writes nothing.
+  'record-topics': () => runRecordTopics(),
   // Never had an in-process cron: until 2026-09-23 it ran only from the admin endpoint.
   // Heavy (1.58 GB ZIP held in memory while it is parsed), so it runs as its own process.
   'cal-access': () => runAdapterForAll('cal_access'),
@@ -116,6 +131,16 @@ export const JOBS: Record<string, JobFn> = {
   'indiana': () => runAdapterForAll('indiana'),
   'district-staleness': () => runDistrictStalenessCheck(),
   'reap-stale-ingestion-runs': () => reapStaleIngestionRuns(),
+  // Stores every state's overlap answer before a member asks for it, then deletes the
+  // rows that answer a superseded question (CC_0511). It exists because the durable
+  // store removes the hourly recompute but not the COLD one, and a cold state costs
+  // 3.3 s even warm — Civic Spaces reported 7,199 ms at app boot. 53 seeds a run.
+  // Proof of run is one log line carrying all five numbers:
+  //   [geo-overlap-warm] mtfcc=G4000 version=… fingerprint=… seeds=53 computed=…
+  //   alreadyCurrent=… swept=… in …ms
+  // computed=0 with alreadyCurrent=53 is a HEALTHY run, not a no-op: it means nothing
+  // moved. computed=53 means the geofence version or the resolver's SQL changed.
+  'geo-overlap-warm': () => warmGeoOverlapPairs(),
   // Validation Quests (folded in) — no Lambda handler existed, so these are new entries.
   'vq-consensus': () => runConsensusPass(),
   'vq-rotation': () => runRotationPass(),
@@ -125,8 +150,19 @@ export const JOBS: Record<string, JobFn> = {
   'trivia-pipeline': () => runPipelineCron(),
   // The alarm for all of the above (ev-cto task 2026-09-14): reads pg_cron run history and
   // each Render job's proof-of-run, emails JOB_HEALTH_ALERT_TO (else ADMIN_EMAIL) once when anything failed or went
-  // stale, and is silent on a healthy day. Daily via Supabase Cron job `ev-job-health`.
+  // stale, and is silent on a healthy day. Daily via Render cron `ev-jobs-job-health` (was Supabase Cron `ev-job-health`, CA_0457).
   'job-health': () => runJobHealthCheck(),
+  // Keeps essentials.legislative_leadership_roles naming who holds each congressional leadership role. Started
+  // daily; runs on Mondays, Jan 1-21 of odd years and two weeks after a general election (leadershipDrift/schedule.ts).
+  // Compares it with congress-legislators, senate.gov, house.gov, clerk.house.gov and the leaders' office sites; writes
+  // a change only when it is settled (rules in src/lib/leadershipDrift/plan.ts), ending the old row, never deleting;
+  // holds and mails everything else to JOB_HEALTH_ALERT_TO (else ADMIN_EMAIL), and mails every write. Commits only
+  // with LEADERSHIP_DRIFT_APPLY=1; otherwise a dry run. Logs each run to ops.job_run_log. Render ev-jobs-leadership-drift.
+  'leadership-drift': () => runLeadershipDriftJob(),
+  // Monthly funder reach report (ev-cto decision 0043): members by county and visits by place for the month that
+  // just ended, emailed (exact counts, internal) to JOB_HEALTH_ALERT_TO (else ADMIN_EMAIL). Fails if not sent.
+  // REACH_REPORT_MONTH=YYYY-MM for a manual run. Render cron ev-jobs-reach-report, 1st of the month.
+  'reach-report': () => runReachReportJob(),
 };
 
 /** Sorted job names, for help text and tests. */

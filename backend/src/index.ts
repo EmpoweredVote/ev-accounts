@@ -5,7 +5,11 @@ import helmet from 'helmet';
 import cors from 'cors';
 import cookieParser from 'cookie-parser';
 import healthRouter from './routes/health.js';
+import geoRouter from './routes/geo.js';
+import { startGeoDatabase } from './lib/geoIp.js';
+import { flushReach, startReachCounter } from './lib/reachCounter.js';
 import authRouter from './routes/auth.js';
+import signupRedesignRouter from './routes/signupRedesign.js';
 import accountRouter from './routes/account.js';
 import invitesRouter from './routes/invites.js';
 import connectRouter from './routes/connect.js';
@@ -54,6 +58,7 @@ import { requireAdminToken } from './middleware/adminTokenAuth.js';
 import { requireAuth } from './middleware/auth.js';
 import { requireAdmin } from './middleware/requireAdmin.js';
 import meetingsRouter from './routes/meetings.js';
+import adminMeetingReviewRouter from './routes/adminMeetingReview.js';
 import adminMeetingsRouter from './routes/adminMeetings.js';
 import agendaItemsRouter from './routes/agendaItems.js';
 import peopleRouter from './routes/people.js';
@@ -91,6 +96,7 @@ import { startCampaignFinanceCron } from './cron/campaignFinanceCron.js';
 import { startDistrictStalenessCron } from './cron/districtStaleness.js';
 import { startReapStaleRunsCron } from './cron/reapStaleRuns.js';
 import { reapStaleIngestionRuns } from './lib/reapStaleIngestionRuns.js';
+import { warmGeoOverlapPairs } from './lib/geoOverlapWarm.js';
 import { startDiscoverySweepCron } from './cron/discoverySweep.js';
 import { campaignFinanceInit } from './lib/campaignFinanceService.js';
 import { startSqsWorker } from './lib/campaignFinanceScheduler.js';
@@ -99,11 +105,14 @@ import { maybeResumeFecBurstOnBoot } from './lib/fecBurstResume.js';
 import { pool as enginePool } from './lib/db.js';
 import { pool as triviaPool } from './trivia/config/database.js';
 import robotsRouter from './routes/robots.js';
+import { trustProxy } from './lib/trustProxy.js';
+import { signupAlerts, signupErrorWatch } from './lib/signupAlerts.js';
 
 const app = express();
 
-// Trust Render's proxy so express-rate-limit can read X-Forwarded-For correctly
-app.set('trust proxy', 1);
+// req.ip must be the VISITOR: trust Render's proxy (hop 0) and Cloudflare's edges, nothing else. `1` gave the
+// Cloudflare edge, so every per-IP rate limit restarted its count (go-live finding, 2026-12-04). See trustProxy.ts.
+app.set('trust proxy', trustProxy);
 
 app.use(helmet());
 
@@ -150,7 +159,10 @@ app.use(express.json());
 
 // Routes
 app.use('/api/health', healthRouter);
-app.use('/api/auth', authRouter);
+app.use('/api/geo', geoRouter); // ev-cto 0043: coarse visitor location for analytics, looked up locally
+// Emails an alert on any 5xx under these two paths (at most one email an hour). See lib/signupAlerts.ts.
+app.use('/api/auth', signupErrorWatch(signupAlerts), authRouter);
+app.use('/api/signup', signupErrorWatch(signupAlerts), signupRedesignRouter);
 app.use('/api/account/profile', profileRouter);
 app.use('/api/account', accountRouter);
 app.use('/api/invites', invitesRouter);
@@ -181,6 +193,7 @@ app.use('/api/social', socialRouter);
 app.use('/api/admin/seasons', seasonsAdminRouter);
 // Project-2 House-floor review panel (authenticated). Mounted before the bare
 // /api/admin routers so the specific prefix is not shadowed.
+app.use('/api/admin/meetings', adminMeetingReviewRouter);
 app.use('/api/admin/meetings', adminMeetingsRouter);
 // JWT-gated staging review endpoints for the browser admin UI (STAG-06).
 // Auth is applied per-route inside stagingQueueAdmin.ts (not at mount) so that
@@ -352,6 +365,24 @@ if (env.NODE_ENV !== 'test' && !isLambda) {
         console.info(`[server] environment: ${env.NODE_ENV}`);
       });
 
+      // ev-cto 0043: load the DB-IP City Lite file for GET /api/geo. Fire-and-forget after the listener is
+      // up; until it loads (or if the download fails) /api/geo answers nulls. Refreshes every 30 days.
+      startGeoDatabase();
+      // ev-cto 0043 option B (CA_0465): write /api/geo reach totals every 5 minutes. Totals only.
+      startReachCounter(enginePool);
+
+      // Warm the state overlap store, OUTSIDE the role branch so both roles get it.
+      // Off unless GEO_OVERLAP_WARM_ON_BOOT is set: a boot that waits on PostGIS is a
+      // boot that can fail to come up, and four deploys have already gone out green
+      // and failed to start. So this is fire-and-forget, after the listener is up, and
+      // non-fatal — exactly like the stale-run reap below. A near no-op once warm
+      // (three queries, no geometry), which is what makes it safe on every instance.
+      if (/^(1|true)$/i.test(env.GEO_OVERLAP_WARM_ON_BOOT ?? '')) {
+        void warmGeoOverlapPairs().catch((e) =>
+          console.warn('[startup] geo-overlap warm failed — continuing anyway:', e)
+        );
+      }
+
       if (role === 'api') {
         // Requests only. The always-on jobs run from their own entry points now
         // (src/jobs/run.ts, EV_ROLE=worker) — not in the process that serves logins.
@@ -382,7 +413,10 @@ if (env.NODE_ENV !== 'test' && !isLambda) {
       // Without this, the pg pool and cron job keep the event loop alive and
       // Render marks deploys as "Timed Out" after the grace period.
       process.once('SIGTERM', () => {
-        server.close(() => process.exit(0));
+        // Write the last few minutes of reach totals first (CA_0465), but never wait more than 5 s for them.
+        server.close(() => {
+          void Promise.race([flushReach(enginePool), new Promise((r) => setTimeout(r, 5000))]).finally(() => process.exit(0));
+        });
         // The new instance is already live and opening sessions under the same ev_api role
         // cap (15). Hand back the ones this instance is not using; see sessionPoolerPool.ts.
         void Promise.allSettled([enginePool.releaseIdleSessions(), triviaPool.releaseIdleSessions()]);

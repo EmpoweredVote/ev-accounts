@@ -135,6 +135,114 @@
           "sha256": "c82aca6905adcd127cdd348aeb836f78df29b15bd4beb177a62784466d0c8670"
         }
       }
+    },
+    {
+      "id": "952b48838ae3a5cb2ff331af70c51fd8617e1748fe092dfa7173276a5de2efea",
+      "kind": "own-words",
+      "url": "https://fuller.house.gov/media/press-releases/congressman-fuller-votes-to-block-financial-surveillance-of-lawful-gun-owners",
+      "date": "2026-07-15",
+      "date_precision": "day",
+      "passage": "The government has no business building a list of who buys a firearm and who buys ammunition. That is a backdoor gun registry, and every gun owner in Northwest Georgia should be free of it. As the District Attorney for the Lookout Mountain Judicial Circuit, I spent my career protecting law-abiding citizens, not tracking them,",
+      "note": "Quote in his own press release on the House vote for the Protecting Privacy in Purchases Act, which bars card networks from giving gun retailers a special merchant code. He calls tracking of gun and ammunition purchases a backdoor registry.",
+      "subjects": [
+        "gun registry",
+        "tracking gun buyers' purchases",
+        "gun rights general statement"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:27:15.677Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "181179bc5355e992ba798ffd731fcea443caf0ecd3acffca1cf4ecdae26c999f",
+      "kind": "own-words",
+      "url": "https://fuller.house.gov/media/press-releases/a-look-into-congressman-fuller-s-legislative-portfolio",
+      "date": "2026-06-04",
+      "date_precision": "day",
+      "passage": "From the moment he joined Congress, Representative Fuller has supported legislation addressing key constituent priorities, including job creation, border security, energy policy, fiscal responsibility, support for law enforcement, standing strong for the Second Amendment, the protection of individual liberties, and President Trump's agenda.",
+      "note": "Statement in a release issued from his office listing standing strong for the Second Amendment among the priorities he has legislated on.",
+      "subjects": [
+        "Second Amendment general statement"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:27:15.677Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "216ba39941cbe58ee69a68b66973e76ec7ca69e908885d48368cf52ab78eb0a6",
+      "kind": "record",
+      "url": "https://fuller.house.gov/media/press-releases/a-look-into-congressman-fuller-s-legislative-portfolio",
+      "date": "2026-06-04",
+      "date_precision": "day",
+      "instrument_id": "US-HR-9009-2026",
+      "act": "sponsor",
+      "motion": "cosponsor, H.R. 9009 Firearm Freedom Act of 2026",
+      "note": "His office lists this bill among legislation he co-sponsored. The release gives only the title; the bill text was not read.",
+      "subjects": [
+        "gun bill cosponsored"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:27:15.677Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "c7b067cf09ff49b9075df7635bf64478276a78b02f898fe16e2a6b772bebe848",
+      "kind": "record",
+      "url": "https://fuller.house.gov/media/press-releases/a-look-into-congressman-fuller-s-legislative-portfolio",
+      "date": "2026-06-04",
+      "date_precision": "day",
+      "instrument_id": "US-HR-7678-2026",
+      "act": "sponsor",
+      "motion": "cosponsor, H.R. 7678 Gun Owner Registration Information Protection Act",
+      "note": "His office lists this bill among legislation he co-sponsored. The release gives only the title; the bill text was not read.",
+      "subjects": [
+        "gun registry",
+        "gun bill cosponsored"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:27:15.677Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "824e220b20a9f16f985b7e5821429ef1c115a9b75357030b79dd5369a4e6332e",
+      "kind": "record",
+      "url": "https://www.thetruthaboutguns.com/georgia-suppressor-law-nfa-ruling/",
+      "date": "2026-09-02",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "co-signed letter of eight Georgia House members to the state Attorney General on suppressors after the federal ruling on National Firearms Act registration",
+      "note": "A gun-news blog dated 2026-09-07 reports that Fuller was among eight Georgia House members who signed a Sept. 2 letter asking the state Attorney General for guidance on state law after a federal court ruling against NFA registration and transfer requirements. The letter says the ambiguity has deterred Georgians from exercising their Second Amendment rights.",
+      "subjects": [
+        "repeal of National Firearms Act rules on suppressors"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:27:15.677Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -165,6 +273,32 @@
       ],
       "found": 2,
       "at": "2026-10-22T21:35:13.213Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun registry and tracking of gun buyers",
+        "repeal of National Firearms Act rules on suppressors",
+        "general Second Amendment statements",
+        "gun bills cosponsored",
+        "bans on a type of firearm",
+        "background checks",
+        "red-flag orders",
+        "carry permits"
+      ],
+      "places": [
+        "On the Record (0 meetings; extract script found no appearances)",
+        "official House site fuller.house.gov: press release on the payment-code vote, the legislative portfolio release; issues page had nothing on guns; a site search page returned nothing usable",
+        "Ballotpedia: not reviewed: https://ballotpedia.org/Clay_Fuller",
+        "congress.gov: not reviewed: https://www.congress.gov (bill pages for H.R. 9009 and H.R. 7678 not fetched; cosponsorship taken from the member's own portfolio release)",
+        "news search: one story on the Georgia delegation letter to the state Attorney General on suppressors (a gun-news blog, which names him as a co-signer; the letter itself was not reached)",
+        "nothing found on assault-style weapon bans, background checks, red-flag orders, ghost guns, pistol-brace rule, or carry permits",
+        "scope: sitting U.S. Representative for GA-14 per his House site; his own site's ballot status was not separately checked"
+      ],
+      "found": 5,
+      "at": "2026-12-03T00:27:15.677Z",
       "by": "source-collector"
     }
   ]

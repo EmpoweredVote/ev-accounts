@@ -36,12 +36,14 @@ import { decodeHtmlBytes, EMPOWERED_VOTE_UA } from '../../../src/lib/verificatio
 import { fetchWithHostTrust } from '../../../src/lib/adapters/hostTrust.js';
 import { isPubinfoDoc, readPubinfoDoc } from '../../../src/lib/adapters/caPubinfo.js';
 import { ME_SENATE_LISTS } from '../../../src/lib/maineLegislatureMembers.js';
+import { maItemsBody, maItemsOf, ordinal as maOrdinal, parseMaVoteUrl, readMaRollCall, readMaSenateRollCall } from '../../../src/lib/maRollCallEvidence.js';
 import { extractPdfItems, extractPdfText, looksLikePdfBytes } from '../../../src/lib/pdfText.js';
 import { caBillDoc, californiaBillDoc, californiaBillId, californiaVoteUrl, caQuestionIsOnTheBill, explainCaliforniaVote, parseCaliforniaVoteUrl, explainMaineVote, maineRecordVoteUrl, meQuestionIsRead, parseMaineVoteUrl, oregonBillActionsUrl, oregonVoteUrl, orQuestionIsOnTheBill, orTally, OR_SESSIONS, nevadaVoteListUrl, nevadaVoteUrl, NV_SESSIONS, nvVoteList, explainNevadaVote, parseNevadaVoteUrl, explainOregonVote, parseOregonVoteUrl, coBillTag, explainColoradoVote, explainNorthDakotaVote, parseNorthDakotaVoteUrl, explainMinnesotaVote, parseMinnesotaVoteUrl, explainKansasVote, parseColoradoVoteUrl, explainMarylandVote, explainMississippiVote, isStateRollCallUrl, KS_ARCHIVE, KS_CURRENT, ksQuestionIsOnTheBill, MD_PAGE_YEARS, parseKansasVoteUrl, parseMarylandVoteUrl, msQuestionIsOnTheBill, parseMississippiVoteUrl, pdfBodyFor, readStateRollCallRecord, sdQuestionIsOnTheBill, SD_SESSIONS, stateRollCallDocs, stateRollCallMinGapMs, statePostbackOf, hawaiiBillPageUrl, hawaiiStatusRows, hawaiiPageBill, hawaiiFloorLine, hawaiiRowHasVote, hawaiiVoteUrl, explainHawaiiVote, parseHawaiiVoteUrl, type StateRollCall } from '../../../src/lib/stateRollCallEvidence.js';
 
 /** One floor roll call as a bill's vote list gives it. */
 /** tally: null when the vote list prints none (Mississippi): the reader's own checks of the printed totals stand alone. */
-export interface IndexedVote { url: string; motion: string; tally: [number, number, number] | null }
+/** date: the day the vote list prints for it (Massachusetts: the Senate's PDF prints none), as yyyy-mm-dd. */
+export interface IndexedVote { url: string; motion: string; tally: [number, number, number] | null; date?: string }
 /** motion: votes on a motion, not on the bill (Ohio motion_...: "Informally passed"), counted and not read. */
 /**
  * viaIndex: floor votes whose file the vote list does not link, each with the page that does (Maryland 2013: the bill
@@ -75,6 +77,11 @@ interface StateIndex {
   voteFromIndex?: (_body: string, _session: string, _bill: string, _v: IndexedVoteVia) => string;
   /** An address whose redirect is the answer (Minnesota's House page resolver): kept as "LOCATION <address>", not followed. */
   manualRedirect?: (_url: string) => boolean;
+  /**
+   * An address the site serves only to its own page script (Massachusetts: page 2 of a bill's history, which a plain GET
+   * answers with page 1): asked with the header that script sends, X-Requested-With: XMLHttpRequest.
+   */
+  xhr?: (_url: string) => boolean;
 }
 
 // ── Maine ─────────────────────────────────────────────────────────────────────────────────────────────────
@@ -386,9 +393,16 @@ function utSession(session: string): string | null {
   if (/^\d{4}$/.test(session)) return `${session}GS`; // Open States calls the General Session by its year
   return /^\d{4}S\d{1,2}$/.test(session) ? session : null;
 }
+/**
+ * The site's file name for a bill: its letters, then its number padded so the two make six characters (HB0237,
+ * HR0001, HCR001, SJR012, and a special session's HB1001 and HJR101). Every one of the 5,497 bill addresses of 2021 on
+ * in the 2026-11 Open States dump fits this; padding to four digits gave HCR0001 and HJR0101, which answer 404.
+ */
 function utBill(bill: string): string | null {
   const m = UT_BILL.exec(bill.trim());
-  return m ? `${[m[1], m[2], m[3]].filter(Boolean).join('').toUpperCase()}${m[4].padStart(4, '0')}` : null;
+  if (!m) return null;
+  const letters = [m[1], m[2], m[3]].filter(Boolean).join('').toUpperCase();
+  return `${letters}${m[4].padStart(6 - letters.length, '0')}`;
 }
 
 const OH_BILL = /^([HS])\.?\s*(B|R|J\.?\s*R|C\.?\s*R)\.?\s*0*([1-9]\d{0,3})$/i;
@@ -661,10 +675,10 @@ const MN_ORDINAL_SESSION = ['1st', '2nd', '3rd', '4th', '5th', '6th', '7th', '8t
  * the other chamber's. Any other row with a tally stops the tool.
  */
 export const MN_FLOOR_ACTION: Record<'Senate' | 'House', RegExp> = {
-  Senate: /^(?:Third reading(?: Passed| Failed| as amended)?|Senate adopted (?:CC|conference committee) report and repassed bill|Repassed(?: the bill)?|Bill was repassed(?: as amended(?: by Conference)?)?|Veto overridden?|Repassed, the objections of the Governor notwithstanding)$/i,
-  House: /^(?:Bill was (?:passed|repassed|not passed)(?: as amended(?: by Conference| by Senate)?)?|Bill was (?:passed|repassed), the objections of the Governor notwithstanding)$/i,
+  Senate: /^(?:Third reading(?: Passed(?: as amended)?| Failed(?: to pass)?| as amended)?|Senate adopted (?:CC|conference committee) report and repassed bill|Repassed(?: the bill)?|Bill was repassed(?: as amended(?: by Conference)?)?|Veto overridden?|Repassed, the objections of the Governor notwithstanding)$/i,
+  House: /^(?:Bill was (?:passed|repassed|not passed)(?: as amended(?: by Conference| by (?:the )?Senate)?)?|Bill was (?:passed|repassed), the objections of the Governor notwithstanding)$/i,
 };
-export const MN_MOTION_ACTION = /^(?:Motion\b|Point of order\b|Amendment\b|Amended\b|Call of the (?:House|Senate)\b|Appeal\b|Ruling\b|Rule \d|Question divided\b|Senate concurred?\b|House concurred?\b|Concurred?\b|Laid on table\b|Lay on table\b|Taken from table\b|Reconsider\b|Speaker\b|Chair\b|Special Order: Amended\b|Final passage\b.*\bmotion\b)/i;
+export const MN_MOTION_ACTION = /^(?:Motion\b|Committee report\b|Point of order\b|Amendment\b|Amended\b|Call of the (?:House|Senate)\b|Appeal\b|Ruling\b|Rule \d|Question divided\b|Senate concurred?\b|House concurred?\b|Concurred?\b|Laid on table\b|Lay on table\b|Taken from table\b|Reconsider\b|Speaker\b|Chair\b|Special Order: Amended\b|Final passage\b.*\bmotion\b)/i;
 const MN_CC_ADOPTED = /^Senate adopted (?:CC|conference committee) report and repassed bill$/i;
 export const MN_OTHER_CHAMBER: Record<'Senate' | 'House', RegExp> = { Senate: /^House\b/i, House: /^Senate\b/i };
 
@@ -827,7 +841,155 @@ export function hiReadBillPage(body: string, session: string, bill: string): Bil
   return out;
 }
 
+
+// ── Massachusetts ─────────────────────────────────────────────────────────────────────────────────────
+// malegislature.gov (read 2026-12-05; robots.txt is "User-agent: * / Disallow:" with no Crawl-delay). A bill's history lists
+// every roll call on it, 25 actions a page. A House row prints the tally and the roll number, from 2021 with a link to
+// the PDF ("- 144 YEAS to 14 NAYS (See YEA and NAY No. 2)"), before that without one ("(See YEA and NAY in Supplement,
+// No. 389)"); the PDF is /RollCall/<GC>/HouseRollCall<n>.pdf either way. A Senate row links its PDF ("-see Roll Call #435
+// (Yeas 36 to Nays 1)", or "(8 Yeas to 32 Nays)"). Page 2 on is served only to the page's own script (the xhr rule).
+const MA_SITE = 'https://malegislature.gov';
+const MA_BILL = /^([HS])\s*\.?\s*0*([1-9]\d{0,4})$/i;
+export const MA_PAGE_SIZE = 25;
+
+/** "190th" -> "190": the Open States session of a General Court, as the site numbers it. */
+export function maCourt(session: string): string | null {
+  const m = /^(1[89]\d)(?:st|nd|rd|th)$/.exec(session.trim());
+  return m && maOrdinal(m[1]) === session.trim() ? m[1] : null;
+}
+
+export function maHistoryUrl(session: string, bill: string, page = 1): string | null {
+  const court = maCourt(session);
+  const b = MA_BILL.exec(bill.trim());
+  return court && b ? `${MA_SITE}/Bills/${court}/${b[1].toUpperCase()}${b[2]}/BillHistory?pageNumber=${page}` : null;
+}
+
+const MA_SUMMARY = /Displaying\s+(?:(\d+)\s+to\s+(\d+)\s+of\s+)?(\d+)\s+actions? for Bill ([HS])\.(\d+)/;
+const maText = (h: string): string => h.replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&#39;|&#x27;/g, "'").replace(/&quot;/g, '"').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
+
+/** One page of the history: its first and last action and the total, after checking it is the bill asked for. */
+function maSummary(body: string, bill: string): { from: number; to: number; total: number } {
+  const m = MA_SUMMARY.exec(body);
+  if (!m) throw new Error(`Massachusetts: the page is not a bill's history (no "Displaying ... actions for Bill")`);
+  const want = MA_BILL.exec(bill.trim());
+  if (!want || m[4] !== want[1].toUpperCase() || m[5] !== want[2]) throw new Error(`Massachusetts: the history is of ${m[4]}.${m[5]}, not ${bill}`);
+  const total = Number(m[3]);
+  return m[1] ? { from: Number(m[1]), to: Number(m[2]), total } : { from: total ? 1 : 0, to: total, total };
+}
+
+/** The history's pages after the first (the bill page fetches each as its script does). */
+export function maFollow(first: string, session: string, bill: string): string[] {
+  const { total } = maSummary(first, bill);
+  const pages = Math.ceil(total / MA_PAGE_SIZE);
+  return Array.from({ length: Math.max(0, pages - 1) }, (_, i) => maHistoryUrl(session, bill, i + 2)!);
+}
+
+const MA_HOUSE_ROW = /^(.*?)\s*-\s*(\d+)\s+YEAS\s+to\s+(\d+)\s+NAYS\s*\(\s*See YEA and NAY (?:in Supplement, )?No\.\s*(\d+)\s*\)$/i;
+const MA_SENATE_ROW = /^(.*?)\s*-+\s*see\s+Roll Call #\s*(\d+)\s*\((?:Yeas\s+(\d+)\s+to\s+Nays\s+(\d+)|(\d+)\s+Yeas\s+to\s+(\d+)\s+Nays)\)$/i;
+/** Any sign that a row reports a recorded vote: such a row is read, or the fetch stops. */
+const MA_VOTE_SIGN = /\bYEAS?\b|\bNAYS?\b|Roll Call|RollCall/i;
+
+/**
+ * Every roll call a bill's history lists (all its pages), each cited on its PDF with the day the history prints. The
+ * tally is the history's (yeas, nays; it prints no absent count). Throws when a page is not this bill's history, a page
+ * holds fewer or more rows than its summary says, or a row reports a vote in a form the tool does not know.
+ */
+export function maReadHistory(first: string, session: string, bill: string, more: string[] = []): BillIndex {
+  const court = maCourt(session);
+  if (!court) throw new Error(`Massachusetts: ${session} is not a General Court the tool can name`);
+  const floor: IndexedVote[] = [];
+  let rowsSeen = 0, total = -1;
+  for (const page of [first, ...more]) {
+    const sum = maSummary(page, bill);
+    if (total >= 0 && sum.total !== total) throw new Error(`Massachusetts: the history of ${bill} changed its length between pages`);
+    total = sum.total;
+    const rows = [...page.matchAll(/<tr>\s*<td>([^<]*)<\/td>\s*<td>([^<]*)<\/td>\s*<td>([\s\S]*?)<\/td>\s*<\/tr>/g)];
+    if (rows.length !== sum.to - sum.from + 1) throw new Error(`Massachusetts: page ${sum.from}-${sum.to} of ${bill}'s history holds ${rows.length} rows`);
+    rowsSeen += rows.length;
+    for (const [, dateCell, branchCell, actionCell] of rows) {
+      const text = maText(actionCell);
+      const links = [...actionCell.matchAll(/href='\/RollCall\/(\d{3})\/(House|Senate)RollCall(\d+)\.pdf'/g)];
+      if (!MA_VOTE_SIGN.test(text) && !links.length) continue;
+      const d = /^(\d{1,2})\/(\d{1,2})\/(\d{4})$/.exec(dateCell.trim());
+      if (!d) throw new Error(`Massachusetts: a row of ${bill}'s history with no date: ${dateCell}`);
+      const date = `${d[3]}-${d[1].padStart(2, '0')}-${d[2].padStart(2, '0')}`;
+      const branch = branchCell.trim();
+      const h = MA_HOUSE_ROW.exec(text);
+      const sn = MA_SENATE_ROW.exec(text);
+      let chamber: 'House' | 'Senate', n: number, motion: string, tally: [number, number, number];
+      if (h && branch === 'House') {
+        chamber = 'House'; n = Number(h[4]); motion = h[1]; tally = [Number(h[2]), Number(h[3]), -1];
+      } else if (sn && branch === 'Senate') {
+        chamber = 'Senate'; n = Number(sn[2]); motion = sn[1];
+        tally = sn[3] !== undefined ? [Number(sn[3]), Number(sn[4]), -1] : [Number(sn[5]), Number(sn[6]), -1];
+      } else {
+        throw new Error(`Massachusetts: a ${branch} row of ${bill}'s history reports a vote in a form the tool cannot read: ${text}`);
+      }
+      // a link, where the row has one, must be this chamber's PDF of this General Court and this number
+      if (links.length > 1 || (links[0] && (links[0][1] !== court || links[0][2] !== chamber || Number(links[0][3]) !== n)))
+        throw new Error(`Massachusetts: a row of ${bill}'s history links a roll call that is not its own: ${text}`);
+      if (chamber === 'Senate' && !links.length) throw new Error(`Massachusetts: a Senate row of ${bill}'s history links no PDF: ${text}`);
+      const url = `${MA_SITE}/RollCall/${court}/${chamber}RollCall${n}.pdf`;
+      if (!floor.some((v) => v.url === url)) floor.push({ url, motion: motion.replace(/\s*-\s*$/, '').trim(), tally, date });
+    }
+  }
+  if (rowsSeen !== total) throw new Error(`Massachusetts: read ${rowsSeen} of the ${total} actions of ${bill}'s history`);
+  return { floor, committee: 0, voice: 0 };
+}
+
+/**
+ * One Massachusetts roll call for the supplement, read from its PDF (maRollCallEvidence.ts): the House's grid of marks and
+ * surnames, or the Senate's lists of full names. The PDF must name the bill and the roll number the history gave, and a
+ * House PDF the day it gave. The history's typed tally is not always the PDF's: it may count, or leave out, the members
+ * the PDF marks "*" (recorded after the vote) — 190th roll call 389: the history prints 132 yeas, the PDF 133 with 2
+ * marked "*"; roll call 355: 118 nays against the PDF's 117. So each of yeas and nays may differ from the history's by no
+ * more than the members marked "*" in that group; the Senate marks none, so its tally must be the history's. The PDF's own
+ * printed counts are checked against its lists by the readers. Members not voting and present are one group here.
+ */
+export function buildMaRollCall(bill: string, v: IndexedVote, body: string): SupplementRollCall | { refused: string } {
+  const ref = parseMaVoteUrl(v.url);
+  if (!ref) return { refused: 'not a Massachusetts roll-call PDF' };
+  const items = maItemsOf(body);
+  if (!items) return { refused: 'the PDF was not kept as positioned text' };
+  let rc: { rollNum: number; bill: string; question: string; date: string; groups: SupplementRollCall['groups']; after: string[] } | null = null;
+  if (ref.chamber === 'House') {
+    const r = readMaRollCall(items, ref.court);
+    if (r) rc = { rollNum: r.rollNum, bill: r.bill, question: r.question, date: r.date, after: r.afterVote,
+      groups: { Yea: r.groups.Yea, Nay: r.groups.Nay, 'Absent or not voting': [...r.groups['Not Voting'], ...r.groups.Present] } };
+  } else {
+    const r = readMaSenateRollCall(items, ref.court);
+    if (r) rc = { rollNum: r.rollNum, bill: r.bill, question: r.question, date: '', after: [], groups: r.groups };
+  }
+  if (!rc) return { refused: 'the page did not read as a roll call' };
+  if (rc.rollNum !== ref.rollNum) return { refused: `the PDF is roll call ${rc.rollNum}, not ${ref.rollNum}` };
+  if (norm(rc.bill) !== norm(bill)) return { refused: `the page is for ${rc.bill}, not ${bill}` };
+  if (rc.date && v.date && rc.date !== v.date) return { refused: `the PDF is dated ${rc.date}, the history ${v.date}` };
+  const date = rc.date || v.date || '';
+  if (!date) return { refused: 'no day: the PDF prints none and the history gave none' };
+  const got: [number, number, number] = [rc.groups.Yea.length, rc.groups.Nay.length, rc.groups['Absent or not voting'].length];
+  const lateIn = (g: 'Yea' | 'Nay'): number => rc!.after.filter((l) => rc!.groups[g].includes(l)).length;
+  if (v.tally && (Math.abs(got[0] - v.tally[0]) > lateIn('Yea') || Math.abs(got[1] - v.tally[1]) > lateIn('Nay')))
+    return { refused: `the page's tally ${got.join('-')} is not the history's ${v.tally[0]}-${v.tally[1]}${rc.after.length ? ` (${rc.after.length} recorded after the vote)` : ''}` };
+  const failed = /\b(fail(ed|s)?|defeated|rejected|refuse[sd]?)\b/i.test(v.motion);
+  const passed = /\b(pass(ed|es)?|adopt(ed|s)?|concurs?|accepted|enacted|approved)\b/i.test(v.motion) && !failed ? 1 : failed ? 0 : got[0] > got[1] ? 1 : 0;
+  return {
+    url: v.url, date, motion: v.motion, question: rc.question, chamber: ref.chamber === 'House' ? 'H' : 'S',
+    yea: got[0], nay: got[1], absent: got[2], passed, groups: rc.groups,
+    ...(rc.after.length ? { after_vote: rc.after } : {}),
+    ...(v.tally && (got[0] !== v.tally[0] || got[1] !== v.tally[1]) ? { history_tally: [v.tally[0], v.tally[1]] as [number, number] } : {}),
+  };
+}
+
 export const INDEX: Record<string, StateIndex> = {
+  // malegislature.gov: each bill's history, all its pages (see the Massachusetts section above). Every roll call it lists
+  // is read from its PDF; the history lists no committee or voice vote.
+  MA: {
+    minGapMs: 1_000, // robots.txt states no Crawl-delay: one a second is ours
+    billUrl: (session, bill) => maHistoryUrl(session, bill),
+    xhr: (url) => /^https:\/\/malegislature\.gov\/Bills\/\d{3}\/[HS]\d+\/BillHistory\?pageNumber=\d+$/.test(url),
+    follow: maFollow,
+    read: maReadHistory,
+  },
   // data.capitol.hawaii.gov (read 2026-11-21; robots.txt allows every agent, disallows only *.axd, states no Crawl-delay).
   // www.capitol.hawaii.gov answers bots 403 (Cloudflare); the runner allowed the data host and ruled that votes are cited
   // on www (2026-11-21). The bill's status page lists every floor vote; each is read from that page and the year's member
@@ -1347,6 +1509,10 @@ export interface SupplementRollCall {
   yea: number; nay: number; absent: number; passed: 0 | 1; groups: StateRollCall['groups'];
   /** Maine: members printed by surname whom the member list or roster did not name, kept as printed (they give no line). */
   unnamed?: { label: string; why: string }[];
+  /** Massachusetts: the members the House PDF marks "*" (recorded after the vote); they are in their groups. */
+  after_vote?: string[];
+  /** Massachusetts: the history's typed yeas and nays, when they are not the PDF's (see buildMaRollCall). */
+  history_tally?: [number, number];
 }
 
 const norm = (b: string): string => b.replace(/[\s.]+/g, '').replace(/^([A-Z]+)0+(?=\d)/i, '$1').toUpperCase();
@@ -1356,6 +1522,9 @@ const norm = (b: string): string => b.replace(/[\s.]+/g, '').replace(/^([A-Z]+)0
  * one ("passed", "failed"), else whether the yeas outnumber the nays.
  */
 export function buildRollCall(bill: string, v: IndexedVote, docs: string | string[], session?: string): SupplementRollCall | { refused: string } {
+  // Massachusetts is read here, not through stateRollCallEvidence.ts: the verifier's own House lane (maRollCallEvidence.ts,
+  // maLegislatureAdapter.ts) already owns those addresses, and registering them there would change what it reads
+  if (parseMaVoteUrl(v.url)) return buildMaRollCall(bill, v, Array.isArray(docs) ? docs[0] : docs);
   if (!isStateRollCallUrl(v.url)) return { refused: 'no reader knows this address' };
   const r = readStateRollCallRecord(Array.isArray(docs) ? docs : [docs], v.url);
   if (!r) {
@@ -1443,7 +1612,7 @@ async function main(): Promise<void> {
 
   let last = -Infinity;
   let asked = 0;
-  /** A paced GET, kept on disk. A 429 or 503 is waited out twice, then it is an error: nothing is guessed. */
+  /** A paced GET, kept on disk. A 429 or any 5xx is waited out twice, then it is an error: nothing is guessed. */
   async function get(url: string, gap: number): Promise<string> {
     // California: a file on this machine (caPubinfo.ts), never a request
     if (isPubinfoDoc(url)) return pubinfoBody(url);
@@ -1473,7 +1642,7 @@ async function main(): Promise<void> {
       let res: Response;
       try {
         res = manual ? await headOverHttp1(url) : await fetchWithHostTrust(url, {
-          headers: { 'user-agent': EMPOWERED_VOTE_UA, ...(form ? { 'content-type': 'application/x-www-form-urlencoded' } : {}) },
+          headers: { 'user-agent': EMPOWERED_VOTE_UA, ...(form ? { 'content-type': 'application/x-www-form-urlencoded' } : {}), ...(idx.xhr?.(url) ? { 'x-requested-with': 'XMLHttpRequest' } : {}) },
           ...(form ? { method: 'POST', body: form.toString() } : {}), signal: AbortSignal.timeout(60_000),
         });
       } catch (e) {
@@ -1482,7 +1651,9 @@ async function main(): Promise<void> {
         if (attempt < 2) { console.error(`  ${why} for ${url}; again in 30 s`); await new Promise((r) => setTimeout(r, 30_000)); continue; }
         throw new Error(`${why} for ${url}`, { cause: e });
       }
-      if ((res.status === 429 || res.status === 503) && attempt < 2) { await new Promise((r) => setTimeout(r, 30_000)); continue; }
+      // le.utah.gov answered a 502 and, hours later, a 500 at its crawl delay (2026-12-04), and served each page a moment
+      // later: a server error is the server's, not the page's, so it is waited out like a 429
+      if ((res.status === 429 || res.status >= 500) && attempt < 2) { await new Promise((r) => setTimeout(r, 30_000)); continue; }
       if (manual) {
         const loc = res.headers.get('location');
         if (res.status < 300 || res.status > 399 || !loc) throw new Error(`HTTP ${res.status} and no redirect for ${url}`);
@@ -1492,7 +1663,9 @@ async function main(): Promise<void> {
       const bytes = new Uint8Array(await res.arrayBuffer());
       // a PDF (Mississippi's and Maryland's votes) is kept as the verifier's reader reads it (pdfBodyFor); anything else by
       // the page's declared charset, as the verifier reads it
-      return looksLikePdfBytes(bytes) ? pdfBodyFor(url, await extractPdfItems(bytes)) : decodeHtmlBytes(bytes, res.headers.get('content-type') ?? '');
+      // Massachusetts' votes keep each run's width too: the House reader joins a label's words by it (maItemsBody)
+      if (looksLikePdfBytes(bytes)) return parseMaVoteUrl(url) ? maItemsBody(await extractPdfItems(bytes)) : pdfBodyFor(url, await extractPdfItems(bytes));
+      return decodeHtmlBytes(bytes, res.headers.get('content-type') ?? '');
     }
   }
 

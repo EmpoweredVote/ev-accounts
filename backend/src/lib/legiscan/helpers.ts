@@ -65,6 +65,9 @@ const NICKNAME_GROUPS: Array<[string, string]> = [
   ['lucy', 'lucille'], ['kim', 'kimberly'], ['pete', 'peter'], ['patti', 'patricia'],
   // gun-policy NV, 2026-11-19: the Legislature's own vote pages (NELIS) print Sen. Angela D. Taylor as "Taylor, Angie".
   ['angie', 'angela'],
+  // gun-policy federal, 2026-12-02: LegiScan prints Sen. Bernie Sanders as "Bernard Sanders" (people_id 9434) on the
+  // 2013 S. 649 amendment roll calls (e.g. roll call 267231).
+  ['bernie', 'bernard'],
 ];
 
 const NICKNAME_MAP: Map<string, Set<string>> = (() => {

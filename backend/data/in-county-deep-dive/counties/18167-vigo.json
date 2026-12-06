@@ -1,0 +1,178 @@
+{
+  "fips": "18167",
+  "county": "Vigo",
+  "read": "2026-11-28",
+  "website": "https://www.vigocounty.in.gov",
+  "sources": {
+    "commissioners": "vigocounty.in.gov/egov/apps/staff/directory.egov?structureid=4: \"Clinkenbeard, Mark / County Commissioner\", \"Morris, Mike / County Commissioner\", \"Switzer, Chris / County Commissioner\"; vigocounty.in.gov/commissioners also lists \"Mike Morris / Chris Switzer / Mark Clinkenbeard\" (no districts on either page; districts from the 2022/2024 winners)",
+    "council": "vigocounty.in.gov/department/division.php?structureid=77 (Council Members and Duties): \"Steve Ellis, 2026 President, At Large\", \"Vicki Weger, Pro Tem, District 3\", \"David Thompson, District 1\", \"Nancy Allsup, District 2\", \"Randall (Randy) Gentry, District 4\", \"Brad Anderson, At Large\", \"Brenda Wilson, At Large\"",
+    "office": "the office's own page, vigocounty.in.gov/department/index.php?structureid=<n>, which names the officeholder",
+    "directory": "vigocounty.in.gov/egov/apps/staff/directory.egov (Name / Title / Department): \"Gardner, Kevin / Vigo County Assessor / Assessor\", \"Thompson, Josie / Treasurer / Treasurer\"",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"43rd Judicial Circuit ( Vigo County) / Prosecutor: Terry R. Modesitt\""
+  },
+  "seats": [
+    {
+      "kind": "commissioner",
+      "district": "1",
+      "holder": "Mark Clinkenbeard",
+      "alt": [
+        "MARK A. CLINKENBEARD"
+      ],
+      "src": "commissioners"
+    },
+    {
+      "kind": "commissioner",
+      "district": "2",
+      "holder": "Chris Switzer",
+      "alt": [
+        "CHRIS SWITZER"
+      ],
+      "src": "commissioners"
+    },
+    {
+      "kind": "commissioner",
+      "district": "3",
+      "holder": "Mike Morris",
+      "alt": [
+        "MIKE MORRIS"
+      ],
+      "src": "commissioners"
+    },
+    {
+      "kind": "council",
+      "district": "1",
+      "holder": "David Thompson",
+      "alt": [
+        "David M. Thompson"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "2",
+      "holder": "Nancy Allsup",
+      "alt": [
+        "Nancy S Allsup"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "3",
+      "holder": "Vicki Weger",
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "4",
+      "holder": "Randall (Randy) Gentry",
+      "alt": [
+        "Randy Gentry",
+        "Randall Gentry"
+      ],
+      "how": "appointed",
+      "src": "council",
+      "quote": "the council page lists \"Randall (Randy) Gentry, District 4\" and the staff directory lists \"Gentry, Randall (Randy)\" under County Council; Travis L Norris won District 4 in 2022 and is now the coroner (structureid=5: \"The Vigo County Coroner is Travis Norris\"), so Gentry came in by party caucus (date not stated); D. Mark Minnick won the seat 2026-11-03"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Steve Ellis",
+      "alt": [
+        "STEVE (TOP GUNS) ELLIS"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Brad Anderson",
+      "alt": [
+        "BRAD A ANDERSON"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Brenda Wilson",
+      "src": "council"
+    },
+    {
+      "kind": "auditor",
+      "holder": "Larry T Hutchings II",
+      "alt": [
+        "LARRY T. HUTCHINGS II",
+        "Larry Hutchings"
+      ],
+      "src": "office",
+      "quote": "structureid=2: \"The current Vigo County Auditor is Larry T Hutchings II.\""
+    },
+    {
+      "kind": "recorder",
+      "holder": "Diana Winsted-Smith",
+      "src": "office",
+      "quote": "structureid=10 (Recorder): \"Diana Winsted-Smith\""
+    },
+    {
+      "kind": "treasurer",
+      "holder": "Josie Thompson",
+      "alt": [
+        "JOSIE SWALLS-THOMPSON"
+      ],
+      "src": "directory",
+      "quote": "directory.egov?structureid=13: \"Thompson, Josie / Treasurer / Treasurer\""
+    },
+    {
+      "kind": "coroner",
+      "holder": "Travis Norris",
+      "alt": [
+        "TRAVIS NORRIS"
+      ],
+      "src": "office",
+      "quote": "structureid=5: \"The Vigo County Coroner is Travis Norris\""
+    },
+    {
+      "kind": "surveyor",
+      "holder": "Bruce W. Allen Jr.",
+      "alt": [
+        "Bruce W Allen Jr."
+      ],
+      "src": "office",
+      "quote": "structureid=12: \"The office of Vigo County Surveyor is elected every four years with Bruce W. Allen Jr. currently holding that position.\""
+    },
+    {
+      "kind": "assessor",
+      "holder": "Kevin Gardner",
+      "src": "directory",
+      "quote": "directory.egov?structureid=1: \"Gardner, Kevin / Vigo County Assessor / Assessor\""
+    },
+    {
+      "kind": "prosecutor",
+      "holder": "Terry R. Modesitt",
+      "src": "prosecutor"
+    }
+  ],
+  "omit": [
+    {
+      "kind": "clerk",
+      "why": "No county page names the clerk: the clerk's office page (structureid=3), its division pages (49-66), the Elections and Voter Registration pages, and the staff directory (structureid=3 returns 'No Staff Found') were all read. The Indiana courts directory (in.gov/dA/73fb234765/court-directory.pdf) names \"Vigo County / Clerk's Office / Elizabeth Stiverson, Clerk, Pro Tem\" — not LEANNA MOORE, the 2024 winner — so rule 8 does not apply and the holder is unclear."
+    },
+    {
+      "kind": "sheriff",
+      "why": "No county page names the sheriff: the Sheriff's Office page (structureid=11) has an unsigned 'Message from the Sheriff', the staff directory lists only two deputies, and the sheriff's own site (sheriff.vigocounty.in.gov) timed out to page-text and returned nothing to Chrome. The Indiana Sheriffs' Association list (indianasheriffs.org/resources/find-your-sheriff-office/, read in Chrome) names \"Vigo County / Sheriff Derek Fell\" — the 2026 winner, not John Plasse, the 2022 winner — so rule 8 does not apply."
+    }
+  ],
+  "namesakes": [
+    {
+      "name": "Mike Morris",
+      "id": "12a26953-cf65-5cca-acd3-7c73c20ad4e4",
+      "why": "Knox County IN council District 2 (CC_0544); one person cannot hold office in two counties"
+    },
+    {
+      "name": "David K. Thompson",
+      "id": "04b58fa6-8ec8-4d2b-8582-ae70dbbdab22",
+      "why": "Burlington WI alderman"
+    }
+  ]
+}

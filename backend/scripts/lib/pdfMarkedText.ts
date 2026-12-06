@@ -288,7 +288,10 @@ export async function pdfGeometry(data: Uint8Array): Promise<PageGeometry[]> {
     OPS.fill, OPS.eoFill, OPS.fillStroke, OPS.eoFillStroke, OPS.closeFillStroke, OPS.closeEOFillStroke,
   ]);
   // pdfjs may transfer (detach) the buffer it is given; hand it a copy.
-  const doc = await getDocument({ data: new Uint8Array(data), verbosity: 0, isEvalSupported: false }).promise;
+  // Keep the loading task: pdf.js 6 removed PDFDocumentProxy.destroy(), and the task's destroy()
+  // (present in pdf.js 5 and 6) is what tears the document and its worker down.
+  const loadingTask = getDocument({ data: new Uint8Array(data), verbosity: 0, isEvalSupported: false });
+  const doc = await loadingTask.promise;
   const pages: PageGeometry[] = [];
   try {
     for (let p = 1; p <= doc.numPages; p++) {
@@ -365,7 +368,7 @@ export async function pdfGeometry(data: Uint8Array): Promise<PageGeometry[]> {
       page.cleanup();
     }
   } finally {
-    await doc.destroy();
+    await loadingTask.destroy();
   }
   return pages;
 }

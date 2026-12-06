@@ -12,8 +12,9 @@
  *                       code_sha256 } per clean draft (cites: one id list per sentence; code_*: the code file the
  *                       summary is checked against, which summary-write re-reads before a write)
  *   lint-refused.jsonl  { politician_id, topic_key, file, problems } per draft that is bad, unknown, or unreadable
- *   checker/<politician_id>.md  one checker prompt per summary; it names claude-checks/<politician_id>.json as the
- *                       Claude checker's output. Files are named by person, never by position, so a rewrite changes
+ *   checker/<politician_id>.md and checker/<politician_id>.2.md  two checker prompts per summary, one per Claude
+ *                       check; they differ only in the output they name (claude-checks/<politician_id>.1.json and
+ *                       .2.json), and summary-write needs both to pass. Files are named by person, never by position, so a rewrite changes
  *                       only that person's files. checker/ is rebuilt each run; claude-checks/ is never touched.
  * Exit 0 always; it prints the counts. A bad draft never stops the run.
  */
@@ -63,6 +64,10 @@ export function assemble(o: { profile: Profile; batch: string; store?: string })
   const refuse = (file: string, d: { politician_id?: unknown; topic_key?: unknown } | null, problems: string[]) =>
     refused.push({ politician_id: typeof d?.politician_id === 'string' ? d.politician_id : null, topic_key: typeof d?.topic_key === 'string' ? d.topic_key : null, file, problems });
 
+  // Ruling 8 (2026-12-01): a bill may be described only from its stored text or its reading in subjects.json.
+  const index = existsSync(join(store, 'instruments')) ? instrumentIndex(store) : new Map<string, string>();
+  const subjects = readBillSubjects(profile.stage5);
+  const hasBillText = (id: string) => !!subjects.get(id)?.length || !!instrumentTexts(store, index, [id]).get(id)?.operative_text?.trim();
   const clean = new Map<string, { draft: SummaryDraft; text: string; sources: string[]; sha256: string; cites: string[][]; sentences: string[]; findings: Finding[]; code: CodeRecord }>();
   const rewritten = new Set<string>();
   const replaced: string[] = [];
@@ -97,7 +102,7 @@ export function assemble(o: { profile: Profile; batch: string; store?: string })
       if (!code.success) { refuse(file, draft, ['code file unreadable: does not match the code schema']); continue; }
       const codeRecord = readCodeRecord(codePath);
       if ('error' in codeRecord) { refuse(file, draft, [`code file unreadable: ${codeRecord.error}`]); continue; }
-      const problems = lintSummary(draft, { findings, code: code.data, sides: profile.sides ?? '' });
+      const problems = lintSummary(draft, { findings, code: code.data, sides: profile.sides ?? '', hasBillText });
       if (problems.length) { refuse(file, draft, problems); continue; }
       const built = buildSummary(draft, findings);
       if (rewrite && clean.has(draft.politician_id)) replaced.push(draft.politician_id);
@@ -108,10 +113,8 @@ export function assemble(o: { profile: Profile; batch: string; store?: string })
   // Render the checker prompts; a summary whose prompt cannot be built is refused, never half-written.
   const ids = [...clean.keys()].sort();
   // The checker sees each bill's title and capped text, as the writer did; without them every bill description reads as unsupported.
-  const index = existsSync(join(store, 'instruments')) ? instrumentIndex(store) : new Map<string, string>();
-  const subjects = readBillSubjects(profile.stage5);
   const lines: string[] = [];
-  const prompts: { id: string; text: string }[] = [];
+  const prompts: { file: string; text: string }[] = [];
   for (const id of ids) {
     const c = clean.get(id)!;
     const person = people.get(id)!;
@@ -120,7 +123,10 @@ export function assemble(o: { profile: Profile; batch: string; store?: string })
     const titles = new Map([...got].map(([k, v]) => [k, v.title]));
     const texts = new Map([...got].map(([k, v]) => [k, billTextWithReading(v.operative_text, subjects.get(k))]));
     try {
-      prompts.push({ id, text: checkerPrompt(summary, c.findings, { outcome: person.outcome, ...(person.value != null ? { value: person.value } : {}) }, profile.sides, { personName: person.name, topicName: profile.topic_name, outFile: join(resolve(dir), 'claude-checks', `${id}.json`), titles, texts }) });
+      // Two independent Claude checks per summary (summary-write REQUIRED): checker/<id>.md writes <id>.1.json and
+      // checker/<id>.2.md writes <id>.2.json. The two prompts differ only in that path.
+      const two = [1, 2].map((k) => ({ file: k === 1 ? `${id}.md` : `${id}.${k}.md`, text: checkerPrompt(summary, c.findings, { outcome: person.outcome, ...(person.value != null ? { value: person.value } : {}) }, profile.sides, { personName: person.name, topicName: profile.topic_name, outFile: join(resolve(dir), 'claude-checks', `${id}.${k}.json`), titles, texts }) }));
+      prompts.push(...two);
     } catch (e) { refuse('(assembly)', c.draft, [`could not build the checker prompt: ${(e as Error).message}`]); continue; }
     lines.push(JSON.stringify({ ...summary, ...c.code }));
   }
@@ -128,10 +134,10 @@ export function assemble(o: { profile: Profile; batch: string; store?: string })
   const checkerDir = join(dir, 'checker');
   rmSync(checkerDir, { recursive: true, force: true });
   mkdirSync(checkerDir, { recursive: true });
-  for (const p of prompts) writeFileSync(join(checkerDir, `${p.id}.md`), p.text);
+  for (const p of prompts) writeFileSync(join(checkerDir, p.file), p.text);
   writeFileSync(join(dir, 'summaries.jsonl'), lines.map((l) => `${l}\n`).join(''));
   writeFileSync(join(dir, 'lint-refused.jsonl'), refused.map((r) => `${JSON.stringify(r)}\n`).join(''));
-  return { drafted, lintedOut: refused.length, toCheck: prompts.length, replaced };
+  return { drafted, lintedOut: refused.length, toCheck: lines.length, replaced };
 }
 
 export function main(argv: string[]): void {

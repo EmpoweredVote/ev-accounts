@@ -1040,6 +1040,43 @@ function resolveColumn(record: Record<string, unknown>, candidates: string[]): s
 
 const NAMELSAD_CANDIDATES = ['NAMELSAD', 'NAMELSAD20', 'NAMELSAD10', 'NAMELSAD_1'];
 const GEOID_CANDIDATES = ['GEOID', 'GEOID20', 'GEOID10'];
+const NAME_CANDIDATES = ['NAME', 'NAME20', 'NAME10'];
+
+/**
+ * Which TIGER field becomes `essentials.geofence_boundaries.name` for this layer.
+ *
+ * 🔴 THE PLACE LAYER READS `NAME`; EVERY OTHER LAYER READS `NAMELSAD`.
+ *
+ * TIGER ships both for every place — `NAME` "Tucson", `NAMELSAD` "Tucson city" — and
+ * this loader took NAMELSAD, so the suffix reached the voter. Measured against
+ * production 2026-12-02: 13,038 of 13,604 G4110 rows carried it, every state except
+ * Indiana, whose 566 rows were loaded from NAME and are the working reference for
+ * this change.
+ *
+ * ▶ READING THE CENSUS'S OWN UNSUFFIXED FIELD IS NOT THE SAME AS STRIPPING A SUFFIX,
+ * and the difference is not academic. A trailing-token regex over NAMELSAD disagrees
+ * with TIGER `NAME` on 15 of those rows, and one is **Carson City, Nevada** — LSAD 00,
+ * whose NAMELSAD *is* "Carson City", which the regex turns into "Carson". Nevada is a
+ * place-loaded state, so that would have shipped. The rest are Alaska's three "city and
+ * borough" rows, Utah's five "metro township" rows and the consolidated governments.
+ * ⚠ And 25 Indiana places are legitimately named "Michigan City", "Oakland City",
+ * "Tell City", "Lake Village" — the class a shape predicate eventually mangles.
+ *
+ * ⚠ COUNTY KEEPS NAMELSAD DELIBERATELY. "Marion County" is the right name for a county,
+ * and `slugifyName()` strips the "County" token when it derives that layer's OCD-ID.
+ * Place has `ocd_id` NULL, so nothing downstream of this change derives a slug from it.
+ */
+export function resolveLayerName(layer: string, props: Record<string, unknown>): string {
+  const preferred = layer === 'place' ? NAME_CANDIDATES : NAMELSAD_CANDIDATES;
+  const fallback = layer === 'place' ? NAMELSAD_CANDIDATES : NAME_CANDIDATES;
+  try {
+    return String(props[resolveColumn(props, preferred)] ?? '');
+  } catch {
+    // unsd ships only NAME, not NAMELSAD (per 130-01 audit §"unsd layer"); a place
+    // record with no NAME has never been seen, but falling back beats writing ''.
+    return String(props[resolveColumn(props, fallback)] ?? '');
+  }
+}
 
 // ─── Layer dispatch table (ARCHITECTURE.md §2.1 + D-07) ──────────────────────
 //
@@ -4679,16 +4716,9 @@ async function processLayer(
         geo_id = String(props[geoidKey] ?? '');
       }
 
-      // Resolve name.
-      let name: string;
-      try {
-        const namelsadKey = resolveColumn(props, NAMELSAD_CANDIDATES);
-        name = String(props[namelsadKey] ?? '');
-      } catch {
-        // unsd ships only NAME, not NAMELSAD (per 130-01 audit §"unsd layer")
-        const nameKey = resolveColumn(props, ['NAME', 'NAME20', 'NAME10']);
-        name = String(props[nameKey] ?? '');
-      }
+      // Resolve name. place -> TIGER NAME; every other layer -> NAMELSAD. See
+      // resolveLayerName's header for why that is a field choice, not a suffix strip.
+      const name: string = resolveLayerName(layer, props as Record<string, unknown>);
 
       // Derive ocd_id per layer.
       let ocd_id: string | null = null;
@@ -5406,6 +5436,37 @@ async function main(): Promise<void> {
   if (grandTotals.inserted_boundary > 0) {
     const outcome = await refreshChildCountyMapping();
     for (const line of refreshNotice(outcome, grandTotals.inserted_boundary)) console.log(line);
+
+    // Every inserted boundary bumped essentials.geofence_version (CC_0511), so every
+    // stored overlap answer is now superseded — correctly, but that means the next
+    // visitor to ANY state pays the cold recompute, 3.3 s for California, until
+    // something warms it again.
+    //
+    // 🔴 THIS IS THE ONLY MECHANISM THAT CAN RUN HERE. Neither a loader script nor a
+    // migration can invoke a Render cron job, so without this call the 53 states sit
+    // cold for up to a whole schedule interval after exactly the event that cooled
+    // them. The warm job is importable precisely so this line can exist.
+    //
+    // Non-fatal: a load that succeeded must not report failure because the warm-up
+    // did. The dry-run path never reaches here (`inserted_boundary` stays 0).
+    try {
+      const { warmGeoOverlapPairs } = await import('../src/lib/geoOverlapWarm.js');
+      const warm = await warmGeoOverlapPairs();
+      console.log(
+        `[load-state-tiger] geo-overlap warm: version=${warm.version} computed=${warm.computed} ` +
+          `alreadyCurrent=${warm.alreadyCurrent} swept=${warm.swept}`,
+      );
+    } catch (err) {
+      console.warn('[load-state-tiger] geo-overlap warm failed — the load itself is fine:', err);
+    } finally {
+      // That import opened the shared pool. Close it, or this script never exits.
+      try {
+        const { pool } = await import('../src/lib/db.js');
+        await pool.end();
+      } catch {
+        /* nothing to close */
+      }
+    }
   }
 }
 

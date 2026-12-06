@@ -264,7 +264,225 @@
           "sha256": "e1b57da14c66b69450474dd74602e51e6eaa281fe86b97b13a919f685dccd77a"
         }
       }
+    },
+    {
+      "id": "e332ffed0bcd421126e6fe5551f1335ecb7a7ffb9d9b8a7cc9a34bf87ae53d6e",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF1518&ssn=0&y=2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-1518-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-HF-1518-2021 (Open States sponsor list): HF1518 (2021-2022 Regular): Absentee voting compensation methods prohibited, identification of individuals acting as absentee voter agent required, identification of individuals assisting a voter in a polling place required, voter registration and absentee voting activities prohibited, and criminal penalties increased..",
+      "subjects": [
+        "provisional ballot for a challenged voter",
+        "proof of residence within seven days to count a provisional ballot"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0), 2021-02-25; official copy, https://www.revisor.mn.gov/bills/92/2021/0/HF/1518/versions/0/ (Open States text id 90358792))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-HF-1518-2021.v0.html",
+          "sha256": "f9221b675be7415c39083680d8c0a770d18db01d1665be7937692505c959eb41"
+        }
+      }
+    },
+    {
+      "id": "1750ca59d3b3728185c0ce2e267ef2aaa72e9e88bb8c25784ae608da2757ba89",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF1965&ssn=0&y=2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-1965-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-HF-1965-2021 (Open States sponsor list): HF1965 (2021-2022 Regular): Voters registered on election day required to cast provisional ballots, and conforming changes made..",
+      "subjects": [
+        "no proof of residence document to register on election day",
+        "election day registrants vote a provisional ballot",
+        "vouching and student documents no longer used"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0), 2021-03-08; official copy, https://www.revisor.mn.gov/bills/92/2021/0/HF/1965/versions/0/ (Open States text id 90365099))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-HF-1965-2021.v0.html",
+          "sha256": "150dbc6ac954b2788cfed8b66d7bab3927adf58d807d85f95824870e7208017a"
+        }
+      }
+    },
+    {
+      "id": "4ebb9ba52f7d2cae0e10ae5a10ee75af582fc02dcff2047b7e19f56898792051",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF2732&ssn=0&y=2022",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-2732-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-HF-2732-2021 (Open States sponsor list): HF2732 (2021-2022 Regular): Voter ID required to register and vote, absentee ballot provisions modified, and money appropriated..",
+      "subjects": [
+        "photo ID to vote at the polls and by mail",
+        "photo ID plus proof of residence to register on election day",
+        "provisional ballot for a voter without ID",
+        "free voter identification card"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0), 2022-01-24; official copy, https://www.revisor.mn.gov/bills/92/2022/0/HF/2732/versions/0/ (Open States text id 90361317))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-HF-2732-2021.v0.html",
+          "sha256": "70c77b2fdda576be770f4dd11abf70a3b131b732607ffea643db7d8fe29fec77"
+        }
+      }
+    },
+    {
+      "id": "bf342e0ceac44664e85aa866e61cf14be5781ff10caa11badb0c2b59a5e4a23d",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF0293&ssn=0&y=2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-293-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-HF-293-2021 (Open States sponsor list): HF293 (2021-2022 Regular): Photo ID required to register to vote and to vote, voter ID card created, provisional ballots established, reports required, and money appropriated..",
+      "subjects": [
+        "photo ID to vote at the polls and by mail",
+        "photo ID plus proof of residence to register on election day",
+        "provisional ballot for a voter without ID",
+        "free voter identification card"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0), 2021-01-25; official copy, https://www.revisor.mn.gov/bills/92/2021/0/HF/293/versions/0/ (Open States text id 90365445))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-HF-293-2021.v0.html",
+          "sha256": "82918ab44c54cb1ce7e1633a7295799c3b4f6d117215bd306c01362572d5d910"
+        }
+      }
+    },
+    {
+      "id": "08774830deea8e48626039c91682cdc5969b4532fe5366a0a1e8c2473e807868",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF3097&ssn=0&y=2022",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MN-HF-3097-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-HF-3097-2021 (Open States sponsor list): HF3097 (2021-2022 Regular): Voters registered on election day required to cast provisional ballots, and conforming changes made..",
+      "subjects": [
+        "proof of residence struck for election-day registration",
+        "provisional ballot for every election-day registrant",
+        "vouching and document list removed"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0), 2022-02-03; official copy, https://www.revisor.mn.gov/bills/92/2022/0/HF/3097/versions/0/ (Open States text id 90363771))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-HF-3097-2021.v0.html",
+          "sha256": "c43d881ec4065c9b6e395f30bd8ac864939b60a993000da9f36da74f5d577efc"
+        }
+      }
+    },
+    {
+      "id": "3bcf5460fbddb3b51fca6e5ddde2566489d3677bf7f46c4a4bee977d88e6dabc",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF0173&ssn=0&y=2021",
+      "date": "2021",
+      "date_precision": "year",
+      "instrument_id": "MN-SF-173-2021",
+      "act": "sponsor",
+      "motion": "co sponsor, Open States sponsor list",
+      "note": "co sponsor of MN-SF-173-2021 (Open States sponsor list): SF173 (2021-2022 Regular): Election voter registration photo ID requirement; voter identification care creation; provisional ballots establishment; appropriations.",
+      "subjects": [
+        "photo ID required to vote in person and to register on election day",
+        "proof of identity and residence with absentee ballots",
+        "free voter identification card",
+        "provisional ballot with seven-day cure or sworn affidavit"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 3), 2021-05-03; official copy, https://www.revisor.mn.gov/bills/92/2021/0/SF/173/versions/3/ (Open States text id 90357275))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-SF-173-2021.v3.html",
+          "sha256": "02e3dc440c28c7b2a2e545052844344f035695cf98363081e9b2f70462839239"
+        }
+      }
+    },
+    {
+      "id": "cb3482d0d953b5beacfb99cb6b499667883cd4330d0110492543153ef4be042c",
+      "kind": "own-words",
+      "url": "https://www.house.mn.gov/members/profile/news/10123/49391",
+      "date": "2024-04-10",
+      "date_precision": "day",
+      "passage": "“This is just a recipe for voter fraud,” Davids said. “To think that all you need to do is claim you live in the gray house near Maple Street and they’ll hand you a ballot.”",
+      "note": "In a House member release, Davids objects to a provision in the 2024 elections bill letting a registrant describe where they live rather than give an address. The release also says the bill fails to add safeguards that will prevent illegal immigrants from voting in Minnesota's elections.",
+      "subjects": [
+        "voter registration address requirement",
+        "non-citizen voting",
+        "election integrity laws in general"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:43:26.890Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "proof of citizenship to register or vote",
+        "mail-ballot ID",
+        "non-citizen voting",
+        "election integrity laws in general",
+        "voter registration address requirement"
+      ],
+      "places": [
+        "On the Record (0 appearances, no meeting files)",
+        "official House member page https://www.house.mn.gov/members/profile/10123 (sitting Representative, District 26B)",
+        "official House news list for the member, all 2018-2026 releases scanned by title; 2026 releases read for voting words, nothing on the subject",
+        "campaign site: not found by search, not reviewed",
+        "blocked: https://ballotpedia.org/Greg_Davids (403)",
+        "news search on name plus subject words: nothing from the member beyond the House release saved here",
+        "sponsor list: covered by bulk bill data",
+        "no Davids-specific voter ID or proof-of-citizenship statement found in two web searches"
+      ],
+      "found": 1,
+      "at": "2026-12-03T23:43:26.890Z",
+      "by": "source-collector"
+    }
+  ]
 }

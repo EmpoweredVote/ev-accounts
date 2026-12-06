@@ -1,0 +1,84 @@
+/**
+ * crosswalk.ts — the reviewed session crosswalk, backend/data/bill-history/session-crosswalk.tsv.
+ *
+ * ADR 0010 § 2 "Matching sessions" and § 3: one row per Open States session the backfill touches, saying
+ * which LegiScan session it matches (or none) and which source holds it in the database. Two readers:
+ *   - the Open States importer refuses a session with no row, and skips one held by LegiScan;
+ *   - the weekly LegiScan refresh skips every LegiScan session a row marks `openstates`, so it cannot
+ *     re-create rows a swap deleted.
+ * The file is parsed strictly: a malformed row throws, because a silently dropped row would let either
+ * importer write into a session that belongs to the other.
+ */
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const HERE = path.dirname(fileURLToPath(import.meta.url));
+/** src/lib/openstates → backend/data/bill-history (also right from dist/lib/openstates). */
+export const CROSSWALK_PATH = path.resolve(HERE, '../../../data/bill-history/session-crosswalk.tsv');
+
+export type HeldBy = 'openstates' | 'legiscan';
+
+export interface CrosswalkRow {
+  state: string;
+  identifier: string;
+  classification: 'primary' | 'special';
+  startYear: number;
+  endYear: number;
+  /** The LegiScan session id this session matches, or null for `none`. */
+  legiscanSessionId: number | null;
+  heldBy: HeldBy;
+  note: string;
+}
+
+const HEADER = ['state', 'openstates_identifier', 'classification', 'start_year', 'end_year', 'legiscan_session_id', 'held_by', 'note'];
+
+export function parseCrosswalk(text: string): CrosswalkRow[] {
+  const lines = text.split('\n').map((l) => l.replace(/\r$/, '')).filter((l) => l.trim() && !l.startsWith('#'));
+  if (!lines.length) throw new Error('session crosswalk: empty');
+  const header = lines[0].split('\t');
+  if (header.join('\t') !== HEADER.join('\t')) {
+    throw new Error(`session crosswalk: header must be ${HEADER.join(' | ')}; got ${header.join(' | ')}`);
+  }
+  const rows: CrosswalkRow[] = [];
+  const seen = new Set<string>();
+  const seenLegiscan = new Map<number, string>();
+  for (const [i, line] of lines.slice(1).entries()) {
+    const where = `session crosswalk row ${i + 2}`;
+    const f = line.split('\t');
+    if (f.length !== HEADER.length) throw new Error(`${where}: ${f.length} fields, expected ${HEADER.length}`);
+    const [state, identifier, cls, sy, ey, ls, heldBy, note] = f.map((x) => x.trim());
+    if (!/^[A-Z]{2}$/.test(state)) throw new Error(`${where}: state "${state}" is not a USPS code`);
+    if (!identifier) throw new Error(`${where}: empty openstates_identifier`);
+    if (cls !== 'primary' && cls !== 'special') throw new Error(`${where}: classification "${cls}" is not primary|special`);
+    if (!/^\d{4}$/.test(sy) || !/^\d{4}$/.test(ey) || Number(ey) < Number(sy)) throw new Error(`${where}: bad years ${sy}-${ey}`);
+    if (ls !== 'none' && !/^\d+$/.test(ls)) throw new Error(`${where}: legiscan_session_id "${ls}" is not a number or none`);
+    if (heldBy !== 'openstates' && heldBy !== 'legiscan') throw new Error(`${where}: held_by "${heldBy}" is not openstates|legiscan`);
+    if (heldBy === 'legiscan' && ls === 'none') throw new Error(`${where}: held_by legiscan needs the LegiScan session id`);
+    if (heldBy === 'legiscan' && !note) throw new Error(`${where}: held_by legiscan needs a note saying why`);
+    const key = `${state}|${identifier}`;
+    if (seen.has(key)) throw new Error(`${where}: ${state} ${identifier} listed twice`);
+    seen.add(key);
+    const legiscanSessionId = ls === 'none' ? null : Number(ls);
+    if (legiscanSessionId !== null) {
+      if (seenLegiscan.has(legiscanSessionId)) {
+        throw new Error(`${where}: LegiScan session ${legiscanSessionId} already matched to ${seenLegiscan.get(legiscanSessionId)}`);
+      }
+      seenLegiscan.set(legiscanSessionId, key);
+    }
+    rows.push({
+      state, identifier, classification: cls, startYear: Number(sy), endYear: Number(ey),
+      legiscanSessionId, heldBy, note,
+    });
+  }
+  return rows;
+}
+
+export function loadCrosswalk(file = CROSSWALK_PATH): CrosswalkRow[] {
+  return parseCrosswalk(fs.readFileSync(file, 'utf8'));
+}
+
+/** LegiScan session ids whose session has moved to Open States: the weekly LegiScan refresh must not load them. */
+export function legiscanSessionsHandedToOpenStates(rows: CrosswalkRow[]): Set<number> {
+  return new Set(rows.filter((r) => r.heldBy === 'openstates' && r.legiscanSessionId !== null).map((r) => r.legiscanSessionId!));
+}

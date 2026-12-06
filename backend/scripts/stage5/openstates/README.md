@@ -51,6 +51,18 @@ How step 7 tells them apart: `legiscan-rollcalls.ts` marks a hit `openstates: tr
 `legiscan-evidence-lines.ts` reads the line from that page with the verifier's own fetch; `legiscan_merge.py`
 cross-checks the line's vote against the finding, as for a LegiScan line.
 
+## A voter Open States could not name
+
+A roll call can print a voter Open States did not tie to a person ("Emerson Levy" for the dump's "Em Levy", Maine's
+"Bridgeo, W.R."). `convert.py` keeps such a voter as a name-only record with a made-up id, and since task ID-5
+`link_check.py` never links it: `idmap.tsv` holds only ids the member-id map trusts. The link check lists it in
+`idmap-leads-<xx>.tsv` with its fix: the record's `override_key` (`<ST>:<session>:<chamber>:<printed name>`, written by
+`convert.py` from 2026-12-05; re-run it for older folders) and the member's Open States id. Check the name against the
+legislature's own roll call, add the pair to `name_overrides.json` with a `_<ST>_<why>` note, and re-run `convert.py`
+for the state. The votes then sit under the member's own Open States person, which the map already links by seat.
+Measured 2026-12-05 over 14 pilot states: 107 such records, about 4,500 of 7.3 million member votes (most: Ohio 1.3%,
+South Dakota 1.2%).
+
 ## A session whose roll calls the dump does not hold
 
 A dump can hold a session's bills and none of its roll calls. Utah's 2025 General Session is one: 959 bills and 0
@@ -88,7 +100,7 @@ the bills under `rollcalls_from_legislature`.
 - 🔴 **Run `convert.py` for the whole state**, not `--sessions`: a session with no linked voter of its own gets its
   links from the sessions either side.
 - Committee and voice votes are counted in the supplement's `checked` block and not read.
-- Every request waits the site's crawl delay (Utah: 10 seconds; Ohio, South Dakota, Mississippi, Maryland, Kansas, Colorado, North Dakota, Minnesota, Nevada, Oregon and Maine state none, and the tool waits 1 second; California reads files on this machine and does not wait),
+- Every request waits the site's crawl delay (Utah: 10 seconds; Ohio, South Dakota, Mississippi, Maryland, Kansas, Colorado, North Dakota, Minnesota, Nevada, Oregon, Maine and Massachusetts state none, and the tool waits 1 second; California reads files on this machine and does not wait),
   and bodies are kept in `supplements/<ST>/raw/`.
 - Ohio: once a bill's record is read, the record IS the bill's floor votes. `convert.py` adds the votes the dump
   misses and drops a dump floor vote of that bill that is not on the record (counted in `.openstates.json` as
@@ -211,6 +223,14 @@ the bills under `rollcalls_from_legislature`.
   reads the two columns by position, and requires the roll call to be printed once, after the address's LD, with each
   group equal to the counts the tally and the closing sentence print. A day the listing holds no file of, or two, is
   reported as not read.
+  **The 127th (2014-2016)** is read only from the Record: no dump, dataset or roll-call PDF holds it. Its rosters come
+  from the certified member list the Record prints on the day the Legislature convened (2014-12-03), read by position
+  (`readCertifiedEntry`, `RECORD_READS` for a scan misread; a later-seated member or a changed name is kept as printed
+  with no line). Its House page header has no "JOURNAL AND". Step 7 looks a vote before the 128th up in the day's
+  Record (`me-record-votes.ts`); the hit carries `record: true` and the Record's address. 🔴 A House vote **"to
+  Concur"** is read as on the bill only when the Record says the other chamber's action was PASSED TO BE ENGROSSED
+  (as amended or not): it is labelled "Concur with the Senate: Passed to be Engrossed"; every other concur stays a
+  motion (runner, 2026-12-01, LD 652 roll call 152).
 - 🔴 Oregon: **no dump vote is placed** either (`record_is_the_floor`). The dump's floor votes agree with the record
   (0 of 1,320 member votes differ), but each points at the bill's Overview page, which holds every vote of the bill, so
   none can be cited as one vote. The Legislature publishes an Open Data Service (OData, no key, no robots.txt) whose
@@ -244,9 +264,55 @@ the bills under `rollcalls_from_legislature`.
   counted and skipped, and committee votes are counted. PUBINFO prints AYE, NOE and ABS: the line words ABS "had no vote
   recorded", never Yes or No. Each member row prints a label (the member list's `author_name`, "Gabriel", "Jeff
   Gonzalez"); the member list gives the full name. A label the list does not hold once is kept as printed and gives no line.
+- Massachusetts (2026-12-05): the 2026-11 dump holds **no roll call for the 190th to 193rd General Courts** (2017-2024);
+  the 194th's are kept as they are (no `SRC_RULES` entry: nothing replaces a dump vote). The fetch reads the bill's
+  history (`/Bills/<GC>/<H|S><n>/BillHistory?pageNumber=<p>`, 25 actions a page; page 2 on is served only with the
+  page script's `X-Requested-With: XMLHttpRequest` header, the `xhr` rule) and every roll call it lists, from its PDF:
+  `/RollCall/<GC>/HouseRollCall<n>.pdf` (a grid of marks and surnames, read by the verifier's own House reader,
+  `readMaRollCall`) or `SenateRollCall<n>.pdf` (full names under YEAS., NAYS., ABSENT OR NOT VOTING., each group
+  closed by its printed count; `readMaSenateRollCall`; an empty group prints "NAYS − 0."). A House history row before
+  2021 prints no link ("(See YEA and NAY in Supplement, No. 389)"). The PDFs are kept as positioned text with widths
+  (`maItemsBody`). 🔴 **The history's typed tally is not always the PDF's**: it may count, or leave out, members the
+  House PDF marks "*" (recorded after the vote) — 389: history 132 yeas, PDF 133 with 2 marked; 355: history 118 nays,
+  PDF 117. Each of yeas and nays may differ by no more than the "*" members of that group (kept as `after_vote`, the
+  history's numbers as `history_tally`); the Senate marks none, so its tally must be the history's. The Senate PDF
+  prints no date: the history's day is used. These readers are NOT registered in `stateRollCallEvidence.ts`: the
+  verifier's House lane (`maRollCallEvidence.ts`, `maLegislatureAdapter.ts`) owns those addresses, and no verifier line
+  exists yet for a Senate PDF. Names: "Mr. Speaker" is no one by name — hand-checked override per General Court in
+  `name_overrides.json` (190th: DeLeo, House Journal 2017-01-04); the Senate prints "O'Connor Ives, Kathleen" where Open
+  States stores family name "Ives" (override). `convert.py` reads a "Surname, Given M." label (MA Senate; also Utah's
+  sponsors) before the TN form, which had taken "Barrett, Michael" for a surname. First run: gun-policy 190th H 4517,
+  H 4539, H 4670 (12 roll calls, 1,491 member votes, all linked); 10 of the 12 agree member for member with LegiScan's
+  copy (1,185 votes), and 389 and 390, which LegiScan lacks, agree with a `pdftotext` read of the PDF.
 - A later dump that does hold the session is safe: a roll call whose page the dump already has is not added twice.
 - A new state is one entry in `INDEX` in that file (where a bill's vote list is, and how to read it) on top of the
   page reader below.
+
+## Loading a supplement into the database (task 5.b)
+
+The supplements feed the disk folders above and, separately, the database (ADR 0010 § 4, "Loading a legislature's
+roll calls"). The database never links a vote by a printed name, so first export how each label is linked:
+
+```bash
+python3 -I scripts/stage5/openstates/convert.py $W/extracts/<YYYY-MM>/ut --labels-only   # writes supplements/UT/<session>.labels.json; no folder, no registry
+npx tsx scripts/bill-history/legislature-import.ts --state UT --session 2025S1 --work $W [--holder-emit <dir>] [--apply]
+```
+
+- The session's holder (crosswalk `held_by`) must be loaded first by its own importer; `--holder-emit` reads an
+  importer's `--emit` folder instead, for a dry run before that load.
+- A roll call the holder has is compared, never written; one it lacks is written as `<st>-legislature` votes on the
+  holder's bill. Any difference stops the session until the official page settles it
+  (`backend/data/bill-history/legislature-settled.tsv`).
+- Accepted label links: `override` (`name_overrides.json`), `dump_link`, `roster`, and a `bridge` the roster rule
+  confirms (Chris, 2026-12-06), each with a membership seating the person in that chamber; never when two labels give
+  one person (`--strict-kinds` refuses bridges). A `labels.json` written for other supplement or
+  override bytes is refused: re-run `--labels-only` after any override or fetch.
+- Controls (dry run only): `--control-swap "<url>::<Yea label>::<Nay label>"` trades two members' votes with the tally
+  unchanged, and must stop the gate; `--control-refuse-label "<chamber>|<label>"` must move that label's votes into
+  the skipped count.
+- First runs (2026-12-06): MA 190th, 10 of 12 roll calls paired with LegiScan `MA-1413`, 629 member votes compared,
+  0 differ, 2 fill (166 votes); UT 2025, all 1,957 floor roll calls paired with LegiScan 2137, 45,636 compared, 0
+  differ, nothing to fill; UT 2025S1, no holder roll calls, 36 fill.
 
 ## A new state needs two things
 
@@ -299,7 +365,9 @@ roll-call pages.
 - `extract.py`: the dump -> one TSV per table for one state. Reads only.
 - `coverage.py`: sessions of an extract that hold bills and no roll calls. Reads only.
 - `convert.py`: the TSVs -> dataset folders. `--work`, `--out`, `--legiscan-root` (read only, to keep a person's real
-  LegiScan `people_id` when the state also has LegiScan datasets), `--sessions`.
+  LegiScan `people_id` when the state also has LegiScan datasets), `--sessions`. Each folder's `.openstates.json`
+  has `people_id_found_by` (`photo` | `name` | `unknown` | `made_up` per `people_id`); only `photo` is a trusted
+  LegiScan link. None of these numbers may be stored in the database, which refuses the made-up ranges (`CA_0480`).
 - `ca_pubinfo.py`: California's PUBINFO download -> a local copy, kept current, indexed by bill (`sync`, `daily`, `index`, `votes`).
 - `verify.py`: compare a converted session with a real LegiScan dataset of the same session, where one exists.
 
@@ -319,7 +387,7 @@ roll-call pages.
 | Nevada | 79th to 83rd session (2017-2025, regular sessions; the scan found no special-session bill) | 76 floor roll calls of a 78-bill dry batch, 0 refused; 39 (2019, 2021) have no dump copy; of 37 with one, 1 settled by the tally; 0 tally and 0 of 1,134 member-vote differences (13 dump labels read only after repairing "OâNeill"); see `backend/data/legislatures/nv.json` (2026-11-19) |
 | Oregon | 2017R1 to 2026R1 (regular sessions; the scan found no special-session bill); 2015 SB 941 read live only | 33 floor roll calls of a 184-bill dry batch, 0 refused, 15 votes on a motion skipped; 3 have no dump copy; of 30 with one, 6 settled by the question or the tally; 0 tally and 0 of 1,320 member-vote differences (5 members the dump names otherwise: a short given name or a former name); see `backend/data/legislatures/or.json` (2026-11-20) |
 | California | 2015-2016 to 2025-2026 (regular sessions; the scan found no special-session bill) | 890 floor roll calls of a 577-bill dry batch, read from the PUBINFO copy on this machine, 0 refused, 0 network requests; 21 (all 2017-2018) have no dump copy; of 869 with one, 7 settled among same-moment votes by the exact member votes; 0 tally and 0 of 53,359 member-vote differences; "No vote recorded" counted from the member rows (the summary's abstain figure differs on 357 of 43,971 floor votes); see `backend/data/legislatures/ca.json` (2026-11-20) |
-| Maine | House and Senate, 128th to 132nd Legislature (2017-2026); the 128th Senate, most of the 130th's and the 128th House past roll call 476 read from the Legislative Record (lldc.mainelegislature.org) | 101 floor roll calls of a 130-bill dry batch (House 5, 6, 10, 14, 22 for the 128th to 132nd; Senate 6, 17 and 21 for the 129th, 131st and 132nd), Majority report votes counted as on the bill; 5 refused by the PDF (4 motions, 1 with no tally); 21 of 3,169 member votes of the 128th-130th House kept as printed (a surname two seated members share); 99 with a dump copy; 6 of 9,819 member votes differ, all paired senators (the dump counts a pair as the way each would have voted), and 2 tallies differ by those pairs; a separate 130th sample read 5 Senate roll calls (2026-11-21). The 128th and 130th read again with the Record (2026-11-22): 32 floor roll calls, up from 15, 0 refused; all 17 votes not read before now read (128th House 3, Senate 3; 130th Senate 11); all 32 with a dump copy, 0 tally and 0 of 3,194 member-vote differences; 13 dump labels placed nowhere (the two 128th Pierces; one Record misprint, "GUREIN"); see `backend/data/legislatures/me.json` (2026-11-22) |
+| Maine | House and Senate, 127th to 132nd Legislature (2015-2026), the 127th from the Legislative Record only; the 128th Senate, most of the 130th's and the 128th House past roll call 476 read from the Legislative Record (lldc.mainelegislature.org) | 101 floor roll calls of a 130-bill dry batch (House 5, 6, 10, 14, 22 for the 128th to 132nd; Senate 6, 17 and 21 for the 129th, 131st and 132nd), Majority report votes counted as on the bill; 5 refused by the PDF (4 motions, 1 with no tally); 21 of 3,169 member votes of the 128th-130th House kept as printed (a surname two seated members share); 99 with a dump copy; 6 of 9,819 member votes differ, all paired senators (the dump counts a pair as the way each would have voted), and 2 tallies differ by those pairs; a separate 130th sample read 5 Senate roll calls (2026-11-21). The 128th and 130th read again with the Record (2026-11-22): 32 floor roll calls, up from 15, 0 refused; all 17 votes not read before now read (128th House 3, Senate 3; 130th Senate 11); all 32 with a dump copy, 0 tally and 0 of 3,194 member-vote differences; 13 dump labels placed nowhere (the two 128th Pierces; one Record misprint, "GUREIN"); see `backend/data/legislatures/me.json` (2026-11-22). The 127th (2026-12-01): House roll call 152 and Senate roll call 372 on LD 652 read, every member named but three House labels the certified list does not hold as printed (Beck, Beebe-Center, Monaghan) |
 | Mississippi | 2018 to 2026 (2017 holds no bills; 20171E only resolutions) | 67 floor roll calls of a 289-bill dry batch, all with a dump copy: 2 dump tallies short by one vote (the name before a total that runs over a line), 8 member votes missing from the dump, 0 of 5,975 member-vote differences; 5,919 of 5,983 record votes linked to a person (four members Open States does not hold); see `backend/data/legislatures/ms.json` (2026-11-17) |
 
 Washington's own sites refuse our reader (`robots.txt`), so Washington has no roll-call reader here and keeps its

@@ -35,9 +35,32 @@
  * 🔴 EVERY FUNCTION HERE IS PURE. The runner owns git, the filesystem and the printing.
  */
 
-/** Untracked paths that are, by their nature, not unique content. */
+/**
+ * Untracked paths that are, by their nature, not unique content.
+ *
+ * 🔴 EACH ENTRY MUST NAME THE MECHANISM THAT REBUILDS IT, not merely look disposable.
+ *    `node_modules` is rebuilt from the lockfile. `.cache` holds what a tool fetches on demand:
+ *    `model_path()` in `scripts/lib/headshot_image.py` downloads the YuNet model and checks it
+ *    against a sha256 pinned in that same file, so a regenerated copy is byte-identical BY
+ *    CONSTRUCTION — a stronger guarantee than the lockfile gives, which pins a version and not
+ *    the bytes. `__pycache__` and `.pyc` are compiled by the interpreter from tracked `.py`
+ *    source. `.env` is the one conditional entry — see `isOurEnv` below.
+ *
+ * ⚠ ADDING A LINE HERE WIDENS WHAT CAN BE DELETED, SILENTLY. Before adding one, say what
+ *    regenerates the file and what regenerating costs. If the answer is "a person", it does not
+ *    belong here.
+ *
+ * The `.cache`, `__pycache__` and `.pyc` entries were added 2026-12-03, after the check refused
+ * a merged, content-identical `/c/ev-accounts-fishers` over a 228K model file and one `.pyc`.
+ * Clearing that by hand meant sha256-ing the model against the main checkout, and every worktree
+ * that has run the headshot tooling would have paid the same toll. ▶ A check that refuses for
+ * a reason nobody can act on is the one that teaches people to reach for --force.
+ */
 export const IGNORABLE = [
   /(^|\/)node_modules(\/|$)/,
+  /(^|\/)\.cache(\/|$)/,
+  /(^|\/)__pycache__(\/|$)/,
+  /\.pyc$/,
   /(^|\/)\.env$/,
 ];
 
@@ -61,6 +84,37 @@ const IN_NODE_MODULES = /(^|\/)node_modules(\/|$)/;
  *    rule wins. This narrows only the conditional half: `node_modules/x/.env` stays ignorable
  *    unconditionally, `backend/.env` still has to be compared.
  */
+/**
+ * Is `branch` the branch the remote calls default, named by `mainRef` (e.g. "origin/master")?
+ *
+ * 🔴🔴 THIS EXISTS BECAUSE THE ADVICE BLOCK ONCE OFFERED TO DELETE THE DEFAULT BRANCH ON
+ *    THE REMOTE. On 2026-12-03 the check cleared `/c/ev-accounts-claudemd`, which held
+ *    `master`, and then printed `git branch -d master` and `git push origin --delete master`.
+ *    The verdict was right — nothing in that directory existed only there — and the advice
+ *    after it was not survivable. A local branch delete is recoverable from the reflog; the
+ *    remote one takes the repository default with it and is not.
+ *
+ * ▶ A VERDICT ABOUT A WORKTREE IS NOT A VERDICT ABOUT ITS BRANCH. The four checks ask only
+ *    whether this DIRECTORY holds unique content. None of them asks what the branch IS, so
+ *    nothing upstream of the advice can catch this — the advice has to ask for itself.
+ *
+ * ⚠ THE PREFIX IS STRIPPED EXACTLY, NOT BY TAKING THE LAST SEGMENT. A default branch may
+ *    contain a slash: `origin/release/2.0` names `release/2.0`, and a last-segment split would
+ *    protect `2.0` while leaving the real default exposed — a guard that is worse than none,
+ *    because it reads as present.
+ *
+ * 🔴 ABSENT IS NOT PERMISSION, as everywhere else in this file. With no resolvable default,
+ *    nothing can be shown to DIFFER from it, so the branch is treated as protected.
+ */
+export function isDefaultBranch(branch, mainRef) {
+  const b = String(branch ?? "");
+  if (!b) return true;
+  const ref = String(mainRef ?? "");
+  if (!ref) return true;
+  const prefix = "origin/";
+  const name = ref.startsWith(prefix) ? ref.slice(prefix.length) : ref;
+  return b === name;
+}
 export function isOurEnv(p) {
   const norm = String(p ?? "").replace(/\\/g, "/");
   return /(^|\/)\.env$/.test(norm) && !IN_NODE_MODULES.test(norm);

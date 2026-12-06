@@ -1,0 +1,170 @@
+{
+  "fips": "18165",
+  "county": "Vermillion",
+  "read": "2026-11-28",
+  "website": "https://www.vermilliongov.us",
+  "sources": {
+    "commissioners": "vermilliongov.us/commissioners/: \"Commissioner Districts / District 1: Misty Hess, Vice-President / District 2: Bill Peebles / District 3 : RJ Dunavan , President\"; vermilliongov.us/auditor/ also lists \"Commissioners / RJ Dunavan (President) / Misty Hess (Vice President) / William (Bill) Peebles\"",
+    "council": "vermilliongov.us/council/: \"Council District 1 Rick Weir\", \"Council District 2 Neil Costello\", \"Council District 3 Tammie Brown\", \"Council District 4 Jeff Bose\", \"Council At-Large Kelly Summerville\", \"Council At-Lar g e Brenda J. Furry (Vice-President)\", \"Council At-Large Ashley James (President)\"",
+    "office": "the office's own page on vermilliongov.us, which names the officeholder",
+    "coroners_board": "NOT NAMED on any county page read 2026-11-28 (no page in wp-sitemap-posts-page-1.xml (119 pages) or wp-sitemap-posts-post-1.xml (32 posts) mentions a coroner; the site search for \"coroner\" returns nothing); seated because the seat's 2024 winner is named by the State Coroners Training Board directory (in.gov/ctb/coroners-directory): \"Vermillion / Todd / Young / 1417 S. 6th Street / Clinton / 47842 / 812-841-5327 / todd.young@vermillioncounty.gov\"",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"47th Judicial Circuit ( Vermillion County) / Prosecutor: Bruce D. Aukerman\""
+  },
+  "seats": [
+    {
+      "kind": "commissioner",
+      "district": "1",
+      "holder": "Misty Hess",
+      "alt": [
+        "Misty Lee Hess"
+      ],
+      "src": "commissioners"
+    },
+    {
+      "kind": "commissioner",
+      "district": "2",
+      "holder": "Bill Peebles",
+      "alt": [
+        "William (Bill) Peebles"
+      ],
+      "how": "appointed",
+      "src": "commissioners",
+      "quote": "the commissioners page lists \"District 2: Bill Peebles\"; Tim R. Yocum won the seat in 2022, so Peebles came in by party caucus (reason and date not stated); Ron Shepard won the seat 2026-11-03"
+    },
+    {
+      "kind": "commissioner",
+      "district": "3",
+      "holder": "RJ Dunavan",
+      "src": "commissioners"
+    },
+    {
+      "kind": "council",
+      "district": "1",
+      "holder": "Rick Weir",
+      "alt": [
+        "Rick O. Weir"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "2",
+      "holder": "Neil Costello",
+      "alt": [
+        "Neil David Costello"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "3",
+      "holder": "Tammie Brown",
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "4",
+      "holder": "Jeff Bose",
+      "alt": [
+        "Jeffrey Lee Bose"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Ashley James",
+      "alt": [
+        "Ashley Ave James"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Kelly Summerville",
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Brenda J. Furry",
+      "alt": [
+        "Brenda Furry"
+      ],
+      "how": "appointed",
+      "src": "council",
+      "quote": "the council page lists \"Council At-Lar g e Brenda J. Furry (Vice-President)\" and the auditor page lists \"Brenda Furry (Vice-President)\" under Council; Florinda A Pruitt won this At Large seat in 2024 and is now the recorder (recorder page: \"Your Recorder is Florinda Pruitt\"), so Furry came in by party caucus (date not stated)"
+    },
+    {
+      "kind": "auditor",
+      "holder": "Ron Dunavan",
+      "src": "office",
+      "quote": "vermilliongov.us/auditor/: \"Auditor: Ron Dunavan auditor1@vermillioncounty.in.gov\""
+    },
+    {
+      "kind": "clerk",
+      "holder": "Tami Corado Lowry",
+      "src": "office",
+      "quote": "vermilliongov.us/circuit-court-clerk/: \"Clerk: Tami Corado Lowry\""
+    },
+    {
+      "kind": "recorder",
+      "holder": "Florinda Pruitt",
+      "alt": [
+        "Florinda A Pruitt"
+      ],
+      "how": "appointed",
+      "src": "office",
+      "quote": "vermilliongov.us/recorder/: \"Your Recorder is Florinda Pruitt and her First Deputy is Stephanie Pugh.\"; Jennifer Peebles won the seat in 2022 and is now the treasurer (she won the treasurer seat in 2024), so Pruitt came in by party caucus (date not stated); Amy L Griffin won the seat 2026-11-03"
+    },
+    {
+      "kind": "treasurer",
+      "holder": "Jennifer Umbarger-Peebles",
+      "alt": [
+        "Jennifer Umbarger Peebles"
+      ],
+      "src": "office",
+      "quote": "vermilliongov.us/treasurer/: \"Treasurers Office / Jennifer Umbarger-Peebles / Vermillion Co. Treasurer\""
+    },
+    {
+      "kind": "sheriff",
+      "holder": "Mike Holtkamp",
+      "src": "office",
+      "quote": "vermilliongov.us/sheriff/: \"Your Sheriff, Mike Holtkamp\""
+    },
+    {
+      "kind": "coroner",
+      "holder": "Todd Young",
+      "src": "coroners_board"
+    },
+    {
+      "kind": "surveyor",
+      "holder": "Ronald A. Mack",
+      "alt": [
+        "Ronald A Mack",
+        "Ronald Mack"
+      ],
+      "src": "office",
+      "quote": "vermilliongov.us/departments/5827-2/: \"Vermillion County Surveyor Ronald Mack\""
+    },
+    {
+      "kind": "assessor",
+      "holder": "Paige Kilgore",
+      "src": "office",
+      "quote": "vermilliongov.us/assessor/: \"Assessor : Paige Kilgore Level III Certified Indiana Assessor/Appraiser\""
+    },
+    {
+      "kind": "prosecutor",
+      "holder": "Bruce D. Aukerman",
+      "src": "prosecutor"
+    }
+  ],
+  "namesakes": [
+    {
+      "name": "Todd Young",
+      "id": "102b239c-0a3d-44b9-ae32-88d8179197e2",
+      "why": "U.S. Senator for Indiana, not the Vermillion County coroner"
+    }
+  ]
+}

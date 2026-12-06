@@ -21,6 +21,13 @@ The card holds the commands in order with real paths, the runner stops, the hard
 it names the section of this file to open for each step. Why: a session that reads this file, the skill file, the
 runbook and the tools README carries about 31,000 tokens on every later step (three-state review, 2026-11-13).
 
+**A new topic:** set it up with [STAGE5-NEW-TOPIC.md](STAGE5-NEW-TOPIC.md) (`stage5_init.py`). `next_step.py --topic <key>`
+says which step any topic needs next.
+
+**Run card:** [STAGE5-RUN-CARD.md](STAGE5-RUN-CARD.md) is the one page with every command, stop point and what to do at it.
+Read it instead of the tools' code. `run_state.py --status` shows where a state stands; `bill_table.py brief` shows which
+bills matter, so no session pages bill texts.
+
 Everything about the topic comes from its **profile**, `<stage5>/topic-profile.json`
 ([templates/stage5-topic-profile.example.json](templates/stage5-topic-profile.example.json)). 🔴 A new topic starts
 with `"control_groups": []` and `"record_script": false`: search everyone and let Opus code everyone, until that
@@ -35,8 +42,8 @@ open) is in its legislature profile, `backend/data/legislatures/<xx>.json` (`leg
 shared by every topic: the cards print it, and it fills the write recipe and the per-state notes. Session A writes
 or refreshes it at hand-over. 🔴 It holds facts about the legislature only: never a topic, a rung, a ruling or a person.
 
-**Slim sessions (runner's decision, 2026-11-13).** Sessions A and B may run as slim sessions, started and resumed
-by a small desk session: `session_card.py desk` writes the desk's card, and `leg.py` starts each leg (tools README,
+**Slim sessions (ruling 2026-12-03, RULINGS.md "Stage 5 runs only as slim sessions").** Every Stage 5 run is a slim
+session, never a desktop one, started and resumed by a small desk session that runs in a terminal (`desk.py slim`): `session_card.py desk` writes the desk's card, and `leg.py` starts each leg (tools README,
 "slim"). A slim session cannot ask the runner anything, so it ends with a question file and the desk passes the
 answer back, word for word. 🔴 A slim session never writes the database: the write tools refuse it, and the desk
 runs the batch write and the approval, each on the runner's own yes for that batch.
@@ -44,7 +51,7 @@ A leg is a chain of slim sessions (2026-11-14): each adds its log lines with `le
 session's size, and past the cap (100,000 tokens, or the profile's `slim_cap`) it writes a hand-over note and a
 fresh session carries on. Tennessee's two legs reached 322,000 and 233,000 tokens with no cap.
 
-Each session ends with `close_state.py` (tools README), as its last act.
+Each session ends with `close_state.py` (tools README), then the Season 3 tracker step (SKILL.md, "Tracker step"), as its last acts.
 
 ## Hard rules
 
@@ -116,6 +123,15 @@ name: `yea` → yea, `nay` → nay, `present` → abstain, `not_voting` → no f
 is a disagreement. A census vote the table cannot match (a 2013 Senate amendment, two roll calls that fit) keeps its
 hand list and is listed as "not matched". The table read takes about 5 minutes for the federal roster.
 
+**`--table-states wa` (with `--from-table`; state votes held in the table).** The same path for the named states:
+a census roll call on a `WA-` bill pairs with one table roll call of that state (same bill, date, totals within one;
+`ESHB 1426` pairs with `HB 1426`), and the cross-check is the same. Name only the states you are running: each one
+reads its sessions by `session_id` (WA: 5 sessions, ~36k member votes, ~75 MB of disk, ~6 s). Expect a "hand only"
+list, not a disagreement, for votes the table does not hold: former legislators now in other offices (Open States
+sessions load sitting members only, ADR 0010), members whose Open States vote has no person id, and sitting members
+with no LegiScan link in a LegiScan session. Those keep their hand finding. WA gun-policy, 2026-12-05: 117 roll calls
+paired, 0 not matched, 0 disagree, 32 findings added, 371 hand only (14 people, all of those three kinds).
+
 ### 3. Search, one unit at a time
 
 Order: **federal** as one batch; then **states one at a time**, the first two or three chosen to differ on the topic
@@ -149,9 +165,11 @@ python3 -I scripts/stage5/sponsor_cover.py <bills.json> --state XX --roster <ros
 The keyword scan is wide (Georgia: 164 such bills). One Opus agent triages the titles with
 [templates/stage5-sponsor-triage-prompt.md](templates/stage5-sponsor-triage-prompt.md); then the same command with
 `--triage <triage.json> --write <new core.json>` keeps only the "fill" bills. It refuses while any candidate is
-untriaged. Add the name matches it prints to `idmap.tsv` once checked. 🔴 Then run `link_check.py --state XX --roster <scoped roster> --ds <ds root>
---idmap <idmap.tsv> --add` and go on only at exit 0: sponsor cover links only the people who sponsored a candidate
-bill, and a legislator with no `idmap.tsv` line has no votes on file while nothing errors (Kentucky 2026-11-14: six
+untriaged. The name matches it prints are leads, not lines. 🔴 Then run `link_check.py --state XX --roster <scoped roster> --ds <ds root>
+--idmap <idmap.tsv> --from-db --write` and go on only at exit 0. It rebuilds the state's `idmap.tsv` lines from the
+member-id map (trusted rows only; never edit the file by hand) and writes name matches to `idmap-leads-xx.tsv` with the
+fix for each: a `manual` map row in a migration, or a name override for `convert.py`. Sponsor cover links only the
+people who sponsored a candidate bill, and a legislator with no `idmap.tsv` line has no votes on file while nothing errors (Kentucky 2026-11-14: six
 sitting members, among them a former surname and a "Casey" for "Cassie"; two were written as blanks that their own
 record would have seated).
 
@@ -662,8 +680,19 @@ fail. An own-words seat that names no bill is flagged; that is expected, and it 
 ADMIN_INGEST_TOKEN=placeholder npx tsx --env-file=.env scripts/verify-stance-research.ts --dir <batch> --season draft --threshold 1 --batch-id <batch>
 ```
 
-Read the counts (review, unchanged, re-research) and `publish-report.json`. Every seat needs at least one verified
-source. A blank whose old answer has no verified source is queued but cannot be approved: name those in the
+Read the counts (review, unchanged, re-research, refresh) and `publish-report.json`. Every seat needs at least one verified
+source.
+
+**Refresh (2026-12-01).** A person whose value the draft season already holds (after a re-code that kept the seat or
+the blank) is `refresh`, not `unchanged`, when the stored reasoning, sources or evidence differ from this batch's. The
+runner: "we should allow rewrites of evidence or summaries even if the stance itself did not change". `--apply`
+rewrites the context row's reasoning and sources and makes its evidence match the new verified snippets; 🔴 it never
+writes the value. Read `refresh-preview.md` (old and new reasoning, per person) and put the refresh count in the
+preview. A refresh is **not** queued for review: the value a person approved stands, and this batch's yes covers the
+new wording. It is left alone (`unchanged`, with the reason) for a row that holds a written position summary
+(`summary-written`; section 7b owns it) and for a pair with a pending review row (`pending-review`). A blank with no
+stored row stays `unchanged`: a refresh never creates a row. The old content goes to `refresh-undo-<batch>.jsonl`
+before the write. Worked example: `s3-prep-gun-policy/stage5/write/mn-03-stale/refresh-dry-run/`. A blank whose old answer has no verified source is queued but cannot be approved: name those in the
 preview. A host whose certificate chain is incomplete needs `NODE_EXTRA_CA_CERTS` (Ohio,
 `write/federal-merrin/`).
 
@@ -681,7 +710,7 @@ Write nothing until the runner says yes **for this batch**.
    those people would stay live. Running it again for the same people replaces their outcome and their passages.
    It refuses any season but the draft one.
 2. `verify-stance-research.ts` with the step 12 flags plus `--apply --editor-id <editor uuid>`. It queues every row
-   for review (review-all).
+   for review (review-all), and rewrites each `refresh` row in place (step 12), with its undo file.
 3. Read back (`readback.ts --topic <key> <batch>/pids-write.txt --batch-id <batch>`): outcomes by type, passages, and review rows by status must
    match the preview.
 4. Add the counts to `PREVIEW.md` under "WRITTEN", and a line to the topic's hand-over log.
@@ -717,20 +746,20 @@ leaves files in `<stage5>/summaries/<batch>/`.
 | 1 | Inputs | `summary-inputs.ts --profile … --batch <name> [--state xx\|federal] [--people id,id] [--max-findings 25]` | `writer/<n>.md` (about 10 people each), `people.json`, an empty `drafts/` |
 | 2 | Writers | one fresh subagent per `writer/<n>.md`, most capable model, reads that file only (template `templates/stage5-summary-writer.md`) | `drafts/<n>.json` |
 | 3 | Assemble | `summary-assemble.ts --profile … --batch <name>` | `summaries.jsonl` (with the code each summary is checked against), `lint-refused.jsonl`, `checker/<politician_id>.md` |
-| 4 | Claude checkers | one fresh subagent per `checker/<politician_id>.md` (template `templates/stage5-summary-checker.md`), never the writer; each file names the absolute path the subagent writes its JSON to | `claude-checks/<politician_id>.json` (a missing `checker` and `at` are filled by `summary-write.ts`) |
-| 5 | Second opinion | `summary-second-opinion.ts --profile … --batch <name> [--models a,b] [--timeout 180] [--retry-unusable]` | lines appended to `checks.jsonl` |
-| 6 | Write, dry run | `summary-write.ts --profile … --batch <name>` | `PREVIEW.md`, `held.md`; prints the all-pass rate and each outside model's agreement with Claude |
+| 4 | Two Claude checks | one fresh subagent per file in `checker/` (template `templates/stage5-summary-checker.md`), never the writer: each person has `<politician_id>.md` and `<politician_id>.2.md`, identical but for the absolute path each names for its JSON. Run the two in separate subagents, so neither sees the other's verdict | `claude-checks/<politician_id>.1.json` and `.2.json` (a missing `checker` is filled from the file name, a missing `at` from its time) |
+| 5 | (retired) Second opinion | `summary-second-opinion.ts` is no longer a step (runner, 2026-12-01). Old `checks.jsonl` lines are still read | — |
+| 6 | Write, dry run | `summary-write.ts --profile … --batch <name>` | `PREVIEW.md`, `held.md`; prints the all-pass rate and how often the two Claude checks agree |
 | 7 | 🛑 The runner's yes for this batch (the batch stop) | show `PREVIEW.md` and `held.md` | nothing |
-| 8 | Write | `summary-write.ts --profile … --batch <name> --apply --yes "<the runner's words>"` | `old-context.jsonl`, `write-log.jsonl` |
+| 7b | Check the database | `summary-write.ts --profile … --batch <name> --check-db --editor-id <uuid>` | nothing; prints who would be updated, who would get blank rows, and who is refused, then rolls back |
+| 8 | Write | `summary-write.ts --profile … --batch <name> --apply --yes "<the runner's words>" --editor-id <uuid>` | `old-context.jsonl`, `created-rows.jsonl`, `write-log.jsonl` |
 
 - **Step 3** sends a draft that fails the lint (a missing citation, an unknown finding id, a rung word, a party
   word) to `lint-refused.jsonl`. It never reaches a checker. A refused person, or one a checker failed, may be
   rewritten once: put the new draft in `drafts/rewrite-<anything>.json` and run step 3 again. A clean rewrite
   replaces that person's earlier draft (step 3 prints each replacement); a second rewrite for one person is refused.
   A second failure leaves the person with today's display. Files are named by `politician_id`, so a rewrite changes
-  only that person's `checker/` file and sha256; run the step 4 checker for that person alone (it overwrites only
-  their own `claude-checks/` file) and step 5 again for the batch, which checks only the new text.
-- **Step 4**: run the Claude checkers before step 5. Step 5 checks every summary in `summaries.jsonl`, including ones a Claude checker failed.
+  only that person's `checker/` file and sha256; run both step 4 checkers for that person alone (they overwrite only
+  that person's two `claude-checks/` files).
 - **What the checker prompt holds** (`checkerPrompt()` in `summary-inputs.ts`). Each sentence is followed by the findings
   its markers cite and each bill's stored text, so the checker does not match lists by finding id. Above them is a block
   of facts read by code: per marker, whether the findings are votes or sponsorships and whether every one is gated; and
@@ -763,6 +792,26 @@ leaves files in `<stage5>/summaries/<batch>/`.
   says "co-sponsored" of a bill whose cited findings show only a vote, or "voted" of one with only a sponsorship. It
   refuses only clear cases; a part that makes two separate claims is left to the checker. Over the 163 distinct drafts
   of the first gun-policy batches it refused 2 people's drafts, both real errors, and no sound one.
+- **A bill named only by its subject, and a gated vote called a position, are checked by the lint**
+  (`gateAndSubjectProblems` in `stage5Summary.ts`, 2026-12-01). Step 3 refuses a part that cites a vote or sponsorship
+  and names the bill only as "a bill relating to firearms", "a gun bill" or the like, where nothing after it says what
+  the bill does; and a part whose every cited record is a gated vote that calls it support, backing or a position
+  ("in support of", "her support", "backed a bill"). Words about the other voters ("a bill nearly all senators
+  supported", "passed without opposition") pass. Over the 233 distinct gun-policy drafts so far it refused 7, every one
+  a real subject-only description from before Ruling 6; the gated-vote rule refused none (its tests plant the cases).
+- **A bill with no stored text may not be described** (`billTextProblems`, Ruling 8 amended 2026-12-01). Step 3
+  refuses a part that cites a vote or sponsorship on a bill with neither stored text nor a reading in `subjects.json`
+  and says what the bill does ("a bill to …", "which …", "voted to …"); naming it ("voted for SB 9") is fine. Measured
+  2026-12-01: 4 of 133 voting-rights drafts and 9 of 233 gun-policy drafts, every one describing such a bill, including
+  two that passed both checks in round 5 (7377cc55, e6ed11d7). Not covered: a bill described in a sentence that cites
+  only the person's own words, from the finding's note (Otterstrom, Cox's SAVE Act line); a word test for that refused
+  context the checkers rightly passed and still missed two of three known cases, so the checker keeps it.
+- **Disagreements go to the runner** (2026-12-01). When one Claude check passes a summary and the other fails it, and no
+  other check failed, the verdict is `review`, not `failed`. `summary-write.ts` writes `review.md`: each disputed
+  sentence with both checkers' reasons, and the line to add. The runner rules by adding a line to `rulings.jsonl`
+  (`politician_id`, `text_sha256`, `decision` pass or fail, `reason`, `at`) and running the dry run again. A ruling
+  counts only for that exact text and only on a `review` row; any fail ruling wins; it never turns a summary both
+  checks failed into a pass. On round 5 of the gun-policy sample the two checks agreed on 30 of 33.
 - **Bill text is shown up to 6,000 characters** (`BILL_TEXT_CAP`). The earlier 1,500 cut 100 of the 163 cited bills,
   and a true claim could then not be shown from the text. With the full text the checker caught four errors it had
   been missing some of the time, in every one of 3 runs.
@@ -777,32 +826,51 @@ leaves files in `<stage5>/summaries/<batch>/`.
   4.3 to 8.0, 4.7 and 11.3 (of 13, 14 and 14); what still fails is what the runner ruled a real error, chiefly one bill
   described as banning unserialized guns when it covers frames and receivers. On the 34 earlier summaries passes went
   from 17.0 to 22.7 a run, and every error in the agreed key that was caught before is still caught.
-- **Step 5** uses `opencode-go/gpt-6-luna` and `opencode-go/gemini-4-argon` (the profile key
-  `second_opinion_models`). It runs locked down: a deny-all OpenCode config in an empty temp folder, and an
+- **Step 5 (retired 2026-12-01)** used `opencode-go/gpt-6-luna` and `opencode-go/gemini-4-argon`; kept for the record (the profile key
+  `second_opinion_models`). It ran locked down: a deny-all OpenCode config in an empty temp folder, and an
   environment with secrets stripped. Never pass `--auto`. It appends to `checks.jsonl` and **skips every
   (person, sha256, model) already there**, so re-running it for the whole batch is safe: it sends only text that has no
   check yet (a rewrite has a new sha256), and never a second check on the same text. It refuses to send a
   `checker/<politician_id>.md` whose embedded sha256 or person is not that person's row in `summaries.jsonl`: it
   prints `REFUSED` and records nothing (re-run step 3). To redo failed calls, run it with `--retry-unusable`: it
   re-runs just the calls that got no usable reply, never a judgement.
-- **The verdict** (`summary-write.ts`): the Claude check, the GPT check and the Gemini check must all be present.
+- **The verdict** (`summary-write.ts`): two Claude checks on the same text must be present, with different `checker`
+  names (two files that name the same checker count once), and both must pass (runner, 2026-12-01: "do two claude
+  checks instead"; it replaced the GPT and Gemini checks of Ruling 3). One check misses a different subset of real
+  errors each run (consistency test, 2026-11-22), so two independent runs catch more than one.
   **Any failed sentence from any checker holds the summary.** A Claude fail makes it `failed`; a checker error
   counts as a fail, and so does a check that skips a sentence (every check must give a verdict on every sentence;
   "claude check skipped sentence k"). Held and failed summaries are not shown, and `held.md` names every failing
   sentence and each checker's reason.
+- **Codes made before their evidence was complete** (`stale-codes.ts --profile … [--records-only]`, 2026-12-01). Each
+  code now records `seen_finding_ids`: every on-topic finding in the store when it was made (`finalizeCode`). The
+  script lists codes whose person has gained findings since, in `<stage5>/stale-codes.md`; re-code those people
+  (`split-codes.ts --replace`) before writing their summaries. An older code has no list, so only a finding fetched
+  after `coded_at` counts for it, which misses one saved later with an older fetch time. First run on gun policy: 13
+  of 4,522 codes, 12 of them Minnesota sponsorships saved about 20 minutes after that state was coded.
+- **A refresh never overwrites a summary** (2026-12-01). Section 7's refresh (step 12) rewrites `politician_context`
+  reasoning only where `summary_sha256` is NULL; a row holding a written summary is reported `summary-written` and left
+  alone. A refresh before a summary is fine: the summary write later replaces the code reasoning, as it does today.
 - **The seat it was checked against.** Step 3 records each summary's code (outcome, seat value, and a sha256 of the
   code file). The write re-reads `codes/<politician_id>.json` and holds the row ("code changed since check") if any of
   the three differs. After a re-code, run steps 3-6 again for that person.
 - **The dry run is the default.** Without `--apply` it writes no row. With `--apply --yes` it writes the draft season
-  only, in one transaction, as an `UPDATE` of an existing `politician_context` row (it never creates a seat or a
-  blank). The old reasoning and sources go to `old-context.jsonl` first. It refuses a summary whose text no longer
+  only, in one transaction, as an `UPDATE` of an existing `politician_context` row. The old reasoning and sources go
+  to `old-context.jsonl` first. It never creates a seat. For a `doesnt-fit` person with no row (Ruling 9) it creates
+  the blank answer (`value = 0`) and the context row, but only when the database records that same outcome for the
+  season and the person has no answer for the topic in any season (otherwise: the review queue). That needs
+  `--editor-id` (the editor uuid `approve-batch.ts` uses), and each pair goes to `created-rows.jsonl` first, with the run's `run_id`. A run
+  that rolls back leaves its lines there, so an undo deletes only rows whose `run_id` is also in `write-log.jsonl`
+  (written after the commit). `--check-db` runs the same transaction and rolls it back; run it and show the runner the counts
+  before asking for the yes. It refuses a summary whose text no longer
   matches its sha256, an off-topic row, and a duplicated row.
 - 🔴 **Apply needs the `summary_sha256` column.** Its migration is applied on its own, with the runner's yes, before
   any `--apply`. Without it the write fails; do not work around it.
-- **Agreement.** Each batch prints, and `PREVIEW.md` shows, two things. The **all-pass rate**: summaries with all three
-  checks present and passing. And, **per outside model (GPT, Gemini), its verdict agreement with Claude**: of the
-  summaries both checked, how many got the same summary-level pass or fail. The second is what the runner reads to
-  decide when to retire the second opinion (RULINGS.md): it shows how often an outside model disagrees with Claude.
+- **Agreement.** Each batch prints, and `PREVIEW.md` shows, two things. The **all-pass rate**: summaries with both
+  Claude checks present and passing. And **how often the two Claude checks agree**: of the summaries with both, how
+  many got the same summary-level pass or fail. A disagreement is the checker reading one text two ways; a falling
+  agreement rate is the first sign the checker prompt or a new topic needs looking at. (Old GPT or Gemini lines in
+  `checks.jsonl` still print their agreement with Claude.)
 
 🛑 **First-run stop, once per topic (gun-policy first).** Before the first write for a topic, show the runner **20
 passed summaries with their references**. Draw them so anyone can repeat the draw: write a seed (any short text) to

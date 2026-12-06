@@ -1,0 +1,26 @@
+{
+  "findings": [
+    {
+      "full_name": "Matt Pierce",
+      "topic_key": "economic-development",
+      "check_id": "statement-needs-review",
+      "severity": "medium",
+      "what": "statement evidence (the person's own words) goes to human review"
+    },
+    {
+      "full_name": "Mike Bohacek",
+      "topic_key": "cannabis-policy",
+      "check_id": "statement-needs-review",
+      "severity": "medium",
+      "what": "statement evidence (the person's own words) goes to human review"
+    }
+  ],
+  "summary": {
+    "rows": 141,
+    "high": 0,
+    "medium": 2,
+    "by_check": {
+      "statement-needs-review": 2
+    }
+  }
+}

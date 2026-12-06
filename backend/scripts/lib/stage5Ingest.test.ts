@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { checkAtIngest, finalizeCode, labelsIn, rungTextsFromLadder, storeIdToken, strangeBills, personBills, unsourcedQuotes, type CodeHeader } from './stage5Ingest.js';
+import { checkAtIngest, finalizeCode, unseenFindings, labelsIn, rungTextsFromLadder, storeIdToken, strangeBills, personBills, unsourcedQuotes, type CodeHeader } from './stage5Ingest.js';
 import type { PersonFindings } from './sourceStore.js';
 
 const PID = '11111111-1111-4111-8111-111111111111';
@@ -32,6 +32,10 @@ describe('finalizeCode', () => {
     expect(c.coded_at).toBe('2026-11-12T10:00:00.000Z');
     expect(c.coded_by).toBe('stage5-coder');
     expect(finalizeCode({ politician_id: PID, outcome: 'seated', value: 5, reasoning: 'x', finding_ids: [words.id] }, header, pf, new Date()).evidence_basis).toBe('own-words');
+  });
+  it('records every on-topic finding on file at coding time, whatever the coder sends', () => {
+    const c = finalizeCode({ politician_id: PID, outcome: 'no-stance', reasoning: 'x', seen_finding_ids: ['z'] }, header, pf, new Date());
+    expect(c.seen_finding_ids).toEqual([vote.id, words.id].sort());
   });
   it('leaves evidence_basis out of a no-stance code', () => {
     const c = finalizeCode({ politician_id: PID, outcome: 'no-stance', reasoning: 'searched', evidence_basis: 'record' }, header, pf, new Date());
@@ -108,7 +112,42 @@ describe('helpers', () => {
     expect(strangeBills('HB 3594, H. 3594, H 3594, SB 109 and S. 109', sc)).toEqual([]);
     expect(strangeBills('HB 3096 and SB 110', sc)).toEqual(['HB 3096', 'SB 110']);
   });
+  it('reads a federal bill a coder writes without dots (2026-12-02)', () => {
+    // federal-06-finish: "HJRES 44 (2023)" was read as the bare token "HJRES" and the code was sent back.
+    const us = { ids: new Set(['US-HJRES-44-2023', 'US-SJRES-20-2023', 'US-HR-8-2023']), tokens: new Set(['hjres44', 'sjres20', 'hr8']) };
+    expect(storeIdToken('US-HJRES-44-2023')).toBe('hjres44');
+    expect(strangeBills('Sponsored HJRES 44 (2023).', us)).toEqual([]);
+    expect(strangeBills('Voted Yes on SJRES 20 (2023).', us)).toEqual([]);
+    expect(strangeBills('Voted Yes on HR 8 (2023).', us)).toEqual([]);
+    expect(strangeBills('Sponsored H.J.Res. 44 (2023), S.J.Res. 20 and H.R. 8.', us)).toEqual([]);
+  });
+  it('still reports a federal bill the person does not hold', () => {
+    const us = { ids: new Set(['US-HJRES-44-2023']), tokens: new Set(['hjres44']) };
+    expect(strangeBills('Sponsored HJRES 99 (2023).', us)).toEqual(['HJRES 99']);
+    expect(strangeBills('Voted Yes on SJRES 21.', us)).toEqual(['SJRES 21']);
+  });
   it('ignores quotes under four words and quotes of the ladder', () => {
     expect(unsourcedQuotes('a "ghost gun" and "honoring carry permits from other states"', [], rungTextsFromLadder(ladder))).toEqual([]);
+  });
+});
+
+describe('unseenFindings', () => {
+  const code = (extra: Record<string, unknown>) => ({ ...finalizeCode({ politician_id: PID, outcome: 'seated', value: 5, reasoning: 'x', finding_ids: [vote.id] }, header, pf, new Date('2026-11-12T10:00:00Z')), ...extra });
+  const late = { ...words, id: 'd'.repeat(64), provenance: { ...prov, fetched_at: '2026-11-20T00:00:00Z' } };
+  const early = { ...words, id: 'e'.repeat(64) };
+  const now: PersonFindings = { ...pf, findings: [...pf.findings, late, early, { ...otherTopic, id: 'f'.repeat(64), provenance: late.provenance }] };
+  it('with a seen list: every on-topic finding not on it, whatever its date', () => {
+    const r = unseenFindings(code({}), now, 'gun-policy');
+    expect(r.method).toBe('seen-list');
+    expect(r.findings.map((f) => f.id).sort()).toEqual([late.id, early.id].sort());
+  });
+  it('without one (older codes): on-topic findings fetched after coded_at', () => {
+    const { seen_finding_ids: _s, ...old } = code({});
+    const r = unseenFindings(old as never, now, 'gun-policy');
+    expect(r.method).toBe('fetched-after');
+    expect(r.findings.map((f) => f.id)).toEqual([late.id]);
+  });
+  it('finds nothing when the store has not changed', () => {
+    expect(unseenFindings(code({}), pf, 'gun-policy').findings).toEqual([]);
   });
 });

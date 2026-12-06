@@ -166,6 +166,8 @@ export function finalizeCode(entry: Record<string, unknown>, header: CodeHeader,
   delete code.evidence_basis;
   // Only `record-script.ts adopt` sets this, after the standing check; nothing a coder or a script writes carries it in.
   delete code.script_check;
+  delete code.seen_finding_ids;
+  if (pf) code.seen_finding_ids = pf.findings.filter((f) => f.topic_keys.includes(header.topic_key)).map((f) => f.id).sort();
   if (pf && (code.outcome === 'seated' || code.outcome === 'doesnt-fit')) {
     const byId = new Map(pf.findings.map((f) => [f.id, f]));
     const cited = (code.finding_ids as string[]).map((id) => byId.get(id)).filter((f): f is Finding => !!f && f.topic_keys.includes(header.topic_key));
@@ -207,4 +209,19 @@ export function rungTextsFromLadder(ladder: string): string[] {
     if (q) out.push(q[1]);
   }
   return out;
+}
+
+/**
+ * On-topic findings the coder could not have seen. With `seen_finding_ids` (codes made from 2026-12-01): every on-topic
+ * finding not on that list. Without it (older codes): on-topic findings whose `provenance.fetched_at` is after
+ * `coded_at`; this misses a finding saved to the store later with an older fetch time, so it is the weaker check.
+ */
+export function unseenFindings(code: Stage5Code, pf: PersonFindings, topicKey: string): { method: 'seen-list' | 'fetched-after'; findings: Finding[] } {
+  const onTopic = pf.findings.filter((f) => f.topic_keys.includes(topicKey));
+  if (code.seen_finding_ids) {
+    const seen = new Set(code.seen_finding_ids);
+    return { method: 'seen-list', findings: onTopic.filter((f) => !seen.has(f.id)) };
+  }
+  const at = Date.parse(code.coded_at);
+  return { method: 'fetched-after', findings: onTopic.filter((f) => Date.parse(f.provenance.fetched_at) > at) };
 }

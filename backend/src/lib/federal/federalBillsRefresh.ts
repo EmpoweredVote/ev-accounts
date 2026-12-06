@@ -29,6 +29,8 @@ import {
   type FederalBill, type FederalBillType,
 } from './billStatus.js';
 import { LightZip } from './lightZip.js';
+import { TRUSTED_BIOGUIDE_ROWS_SQL } from '../memberIds.js';
+import { syncSourceSubjects, queueBills, type SourceSubjectRow } from '../recordTopics/sourceSubjects.js';
 
 const log = (msg: string) => console.info(`[federal-bills] ${msg}`);
 const truthy = (v: string | undefined) => !!v && !['0', 'false', 'no', ''].includes(v.toLowerCase());
@@ -61,15 +63,14 @@ export interface FederalBillsResult {
 export const zipUrl = (congress: number, type: FederalBillType) =>
   `https://www.govinfo.gov/bulkdata/BILLSTATUS/${congress}/${type.toLowerCase()}/BILLSTATUS-${congress}-${type.toLowerCase()}.zip`;
 
-/** bioguide id -> politician id, only where the id belongs to exactly one politician. */
+/**
+ * bioguide id -> politician id, from trusted rows of the id map only (ADR 0009 § 4: a `name` row never
+ * attaches a vote or a sponsorship), and only where the id belongs to exactly one politician.
+ */
 export async function loadBioguideMap(): Promise<Map<string, string>> {
   const { rows } = await pool.query(
-    `SELECT bioguide, (array_agg(DISTINCT pid))[1] AS pid FROM (
-       SELECT bioguide_id AS bioguide, id AS pid FROM essentials.politicians
-         WHERE bioguide_id IS NOT NULL AND bioguide_id <> ''
-       UNION
-       SELECT id_value, politician_id FROM essentials.legislative_politician_id_map WHERE id_type = 'bioguide'
-     ) x GROUP BY bioguide HAVING count(DISTINCT pid) = 1`,
+    `SELECT bioguide, (array_agg(DISTINCT politician_id))[1] AS pid FROM (${TRUSTED_BIOGUIDE_ROWS_SQL}) x
+      GROUP BY bioguide HAVING count(DISTINCT politician_id) = 1`,
   );
   return new Map(rows.map((r) => [r.bioguide as string, r.pid as string]));
 }
@@ -96,27 +97,25 @@ export async function ensureSession(congress: number, dryRun: boolean): Promise<
 const UPSERT_BILLS = `
   INSERT INTO essentials.legislative_bills AS b
     (id, session_id, external_id, jurisdiction, number, title, summary, raw_status, status_label,
-     sponsor_id, introduced_at, passed_at, signed_at, topic_tags, url, source)
+     sponsor_id, introduced_at, passed_at, signed_at, url, source)
   SELECT gen_random_uuid(), $2::uuid, r.external_id, 'federal', r.number, r.title, r.summary, r.raw_status,
-         r.status_label, r.sponsor_id, r.introduced_at, r.passed_at, r.signed_at,
-         CASE WHEN jsonb_typeof(r.topic_tags) = 'array' AND jsonb_array_length(r.topic_tags) > 0
-              THEN ARRAY(SELECT jsonb_array_elements_text(r.topic_tags)) END, r.url, 'congress'
+         r.status_label, r.sponsor_id, r.introduced_at, r.passed_at, r.signed_at, r.url, 'congress'
   FROM jsonb_to_recordset($1::jsonb) AS r(
          external_id text, number text, title text, summary text, raw_status text, status_label text,
-         sponsor_id uuid, introduced_at date, passed_at date, signed_at date, topic_tags jsonb, url text)
+         sponsor_id uuid, introduced_at date, passed_at date, signed_at date, url text)
   ON CONFLICT (external_id, jurisdiction) DO UPDATE SET
     session_id = EXCLUDED.session_id, number = EXCLUDED.number, title = EXCLUDED.title,
     summary = EXCLUDED.summary, raw_status = EXCLUDED.raw_status, status_label = EXCLUDED.status_label,
     sponsor_id = COALESCE(EXCLUDED.sponsor_id, b.sponsor_id), introduced_at = EXCLUDED.introduced_at,
-    passed_at = EXCLUDED.passed_at, signed_at = EXCLUDED.signed_at, topic_tags = EXCLUDED.topic_tags,
+    passed_at = EXCLUDED.passed_at, signed_at = EXCLUDED.signed_at,
     url = EXCLUDED.url
   WHERE (b.session_id, b.number, b.title, b.summary, b.raw_status, b.status_label, b.sponsor_id,
-         b.introduced_at, b.passed_at, b.signed_at, b.topic_tags, b.url)
+         b.introduced_at, b.passed_at, b.signed_at, b.url)
         IS DISTINCT FROM
         (EXCLUDED.session_id, EXCLUDED.number, EXCLUDED.title, EXCLUDED.summary, EXCLUDED.raw_status,
          EXCLUDED.status_label, COALESCE(EXCLUDED.sponsor_id, b.sponsor_id), EXCLUDED.introduced_at,
-         EXCLUDED.passed_at, EXCLUDED.signed_at, EXCLUDED.topic_tags, EXCLUDED.url)
-  RETURNING (xmax = 0) AS inserted`;
+         EXCLUDED.passed_at, EXCLUDED.signed_at, EXCLUDED.url)
+  RETURNING b.id, (xmax = 0) AS inserted`;
 
 const SYNC_COSPONSORS = `
   WITH want AS (
@@ -139,7 +138,7 @@ const toRow = (b: FederalBill, bioguides: Map<string, string>) => ({
   external_id: b.externalId, number: b.number, title: b.title || null, summary: b.summary || null,
   raw_status: b.rawStatus || null,
   status_label: b.statusLabel, sponsor_id: bioguides.get(b.sponsorBioguide) ?? null,
-  introduced_at: b.introducedAt, passed_at: b.passedAt, signed_at: b.signedAt, topic_tags: b.topicTags, url: b.url,
+  introduced_at: b.introducedAt, passed_at: b.passedAt, signed_at: b.signedAt, url: b.url,
 });
 
 async function inTransaction<T>(fn: (c: PoolClient) => Promise<T>, rollback = false): Promise<T> {
@@ -190,6 +189,18 @@ export async function writeBatch(
     const sync = await client.query(SYNC_COSPONSORS, [JSON.stringify(want), [...idOf.values()]]);
     res.cosponsorsAdded += sync.rows[0].added;
     res.cosponsorsRemoved += sync.rows[0].removed;
+
+    // Record topics (CA_0440): the CRS policy area and subjects, kept in line like the cosponsors.
+    // A changed subject set queues the bill; a new bill is queued whatever it carries.
+    const subjectRows: SourceSubjectRow[] = [];
+    for (const b of batch) {
+      const billId = idOf.get(b.externalId);
+      if (!billId) continue;
+      if (b.policyArea) subjectRows.push({ billId, source: 'crs_policy_area', subject: b.policyArea });
+      for (const s of b.subjects) subjectRows.push({ billId, source: 'crs_subject', subject: s });
+    }
+    await syncSourceSubjects(client, [...idOf.values()], ['crs_policy_area', 'crs_subject'], subjectRows);
+    await queueBills(client, up.rows.filter((r) => r.inserted).map((r) => r.id as string), 'new');
   }, rollback);
 }
 

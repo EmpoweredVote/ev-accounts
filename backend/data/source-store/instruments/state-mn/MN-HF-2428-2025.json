@@ -1,0 +1,39 @@
+{
+  "id": "MN-HF-2428-2025",
+  "scope": "state:mn",
+  "title": "HF2428 (2025-2026 Regular): Various laws related to election administration modified, absentee voting requirements and procedures modified, timelines modified, notice with absentee ballot applications and sample ballots required, and filing period for certain local offices modified.",
+  "urls": [
+    "https://www.revisor.mn.gov/bills/94/2025/0/HF/2428?body=House",
+    "https://www.revisor.mn.gov/bills/94/2025/0/HF/2428/versions/0/"
+  ],
+  "version": "other",
+  "sponsors": [
+    {
+      "name": "Bianca Virnig",
+      "role": "prime",
+      "version": "Open States sponsor list",
+      "politician_id": "01a09876-9713-4c34-b4a4-03b57c8b1535"
+    }
+  ],
+  "single_subject": [
+    {
+      "season": 3,
+      "codebook": "0.6",
+      "topic_list_hash": "a7b0076a3fe79708c0448b1fdb287b35a568aa42e14f13935bccc91b2b05231b",
+      "verdict": "single",
+      "other_topics": []
+    }
+  ],
+  "votes": [],
+  "provenance": {
+    "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 0), 2025-03-14; official copy, https://www.revisor.mn.gov/bills/94/2025/0/HF/2428/versions/0/ (Open States text id 90380466))",
+    "fetched_at": "2026-12-03T22:39:35.181474Z",
+    "method": "api",
+    "saved_copy": {
+      "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-HF-2428-2025.v0.html",
+      "sha256": "139ada8084b7aefb9fe5d183baf79c2aa01b1a628a07a9f1381c72d92afb6d03"
+    },
+    "note": "Revisor version 0 (as introduced), 2025-03-14; no floor vote on record; amendments after the introduced version are not in it. The paragraph (b) change is the same as in HF 2474 (2025): the online absentee application asks for the license/ID number AND the last four Social Security digits, with a certification when the applicant has only one kind. Paragraph (d), the paper application, is unchanged. Broad: election administration, absentee deadlines (seven days), ballot board, emergency-responder ballots, notice with absentee applications and sample ballots from nongovernment senders, local filing periods; ID is Section 2 of 19."
+  },
+  "operative_text": "Section 2 (Minn. Stat. 203B.04, subd. 1, para. (b)): Notwithstanding paragraph (d), the secretary of state must require applicants using the website to submit the applicant's email address and the applicant's: (1) verifiable Minnesota driver's license number or Minnesota state identification card number; and (2) the last four digits of the applicant's Social Security number. If an applicant does not possess both types of documents, the applicant must include the number for one type of document and must affirmatively certify that the applicant does not possess the other type of documentation."
+}

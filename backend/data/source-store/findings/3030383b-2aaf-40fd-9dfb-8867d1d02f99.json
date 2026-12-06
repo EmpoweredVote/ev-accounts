@@ -547,7 +547,51 @@
           "sha256": "4635abba51a3eccdcabcc6c5c5391b1b76e152755d02e61584f24d1c2495ebef"
         }
       }
+    },
+    {
+      "id": "159aa3e8dc292d6c589c718a4fa66c995c29ac15ee5c94ab25dd65e8f3360403",
+      "kind": "own-words",
+      "url": "https://homeland.house.gov/2022/02/15/gimenez-opening-statement-in-concealed-carry-ons-hearing/",
+      "date": "2022-02-15",
+      "date_precision": "day",
+      "passage": "There has been a concerning rise in the number of firearms that TSA Officers have found at airport security checkpoints Nationwide.",
+      "note": "Opening statement at a House Homeland Security subcommittee hearing on guns found at airport checkpoints; he calls for better TSA screening technology to find firearms in carry-on bags.",
+      "subjects": [
+        "guns at airport checkpoints",
+        "places where carry is allowed"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:45:48.900Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "guns at airport checkpoints",
+        "check every gun buyer",
+        "Second Amendment",
+        "firearm limits"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "official site https://gimenez.house.gov/ (issues menu lists no gun page; site search returned nothing on the subject)",
+        "blocked: https://gimenez.house.gov/2021/3/gimenez-statement-background-check-legislation (404 when fetched; a 2021 statement on background-check bills seen only in a search lead, not saved)",
+        "House Homeland Security committee site (one hearing statement)",
+        "one web search on name plus Second Amendment; Ballotpedia, congress.gov and further searches not reviewed",
+        "not reviewed: https://www.ballotpedia.org/Carlos_A._Gimenez",
+        "not reviewed: https://www.congress.gov/"
+      ],
+      "found": 1,
+      "at": "2026-12-03T00:45:48.900Z",
+      "by": "source-collector"
+    }
+  ]
 }

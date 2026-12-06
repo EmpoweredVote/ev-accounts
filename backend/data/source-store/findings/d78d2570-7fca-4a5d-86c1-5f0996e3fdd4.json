@@ -154,6 +154,38 @@
           "sha256": "8bed7150fe7bd3749a11193d241eba1091f6fade0e9fd5f2dc38e016c80a9d4b"
         }
       }
+    },
+    {
+      "id": "6dd23835e34e4d0ed1dc3fc2e37e3ee58b26093220daa46d4aee14620b9262be",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF0173&ssn=0&y=2021",
+      "date": "2021-05-03",
+      "date_precision": "day",
+      "instrument_id": "MN-SF-173-2021",
+      "act": "yea",
+      "motion": "Senate Third reading Passed",
+      "gate_by_topic": {
+        "voting-rights": "none"
+      },
+      "note": "MN Senate, Senate Third reading Passed, 2021-05-03: yea (tally 34–32); census gate: none.",
+      "subjects": [
+        "photo ID required to vote in person and to register on election day",
+        "proof of identity and residence with absentee ballots",
+        "free voter identification card",
+        "provisional ballot with seven-day cure or sworn affidavit"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 3), 2021-05-03; official copy, https://www.revisor.mn.gov/bills/92/2021/0/SF/173/versions/3/ (Open States text id 90357275))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-SF-173-2021.v3.html",
+          "sha256": "02e3dc440c28c7b2a2e545052844344f035695cf98363081e9b2f70462839239"
+        }
+      }
     }
   ],
   "searches": [
@@ -208,6 +240,32 @@
       ],
       "found": 0,
       "at": "2026-11-19T22:33:01.166Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID constitutional amendment",
+        "mail-ballot ID",
+        "proof of citizenship to register",
+        "election integrity",
+        "same-day registration"
+      ],
+      "places": [
+        "On the Record (0 appearances)",
+        "the Senate member page https://www.mnsenate.gov/members/member_bio.html?mem_id=1067 (loaded, no text on the subject found)",
+        "campaign site: not found; member announced in Sept 2025 he will not seek reelection, https://www.kttc.com/2025/09/08/sen-jeremy-miller-announces-he-will-not-seek-reelection/ (sitting official through January 2027)",
+        "blocked: https://ballotpedia.org/Jeremy_Miller_(Minnesota)",
+        "blocked: https://www.winonajournal.com/miller-on-the-case-for-a-voter-id-law/",
+        "not reviewed: https://minnlawyer.com/2012/09/21/miller-defends-winona-area-swing-seat/ (no readable text returned)",
+        "not reviewed: https://minnlawyer.com/2012/03/23/senate-passes-photo-id-constitutional-amendment/ (no readable text returned)",
+        "news search on name plus subject words (2 searches; leads only, no fetched source)",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 0,
+      "at": "2026-12-03T23:56:39.548Z",
       "by": "source-collector"
     }
   ]

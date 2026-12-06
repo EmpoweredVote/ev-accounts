@@ -1,7 +1,8 @@
 # Stage 5 coder — {{TOPIC_KEY}} — {{BATCH}} — {{DATE}}
 
 <!-- Do not fill this by hand. `backend/scripts/stage5/coder-inputs.ts` fills every {{…}} slot from the run's
-     coder config and rulings digest, writes the batch's compact findings file, and refuses to leave a slot
+     coder config and rulings digest ({{RULINGS_PARTS}}: the RULINGS.md line ranges a coder reads, from
+     backend/scripts/lib/stage5RulingsParts.ts), writes the batch's compact findings file, and refuses to leave a slot
      unfilled. Run it on the most capable model, one subagent per batch of about 20 people. The coder writes ONE
      file; `backend/scripts/stage5/split-codes.ts` checks every code in it and writes `codes/<politician_id>.json`. -->
 
@@ -20,8 +21,9 @@ stance from silence: an absence is not evidence.
 {{LADDER_TEXT}}
 
 3. The topic's annex: `{{REPO}}/docs/codebook/annex/season3/{{TOPIC_KEY}}.md`.
-4. `{{REPO}}/.claude/skills/season-topic-prep/RULINGS.md` (rulings are applied, not re-argued), and the rulings
-   and notes at the end of this brief.
+4. `{{REPO}}/.claude/skills/season-topic-prep/RULINGS.md` (rulings are applied, not re-argued), these parts only
+   (Read each range with offset and limit; the rest of the file governs other stages): {{RULINGS_PARTS}} And the
+   rulings and notes at the end of this brief.
 5. Your batch's findings, all in one file: `{{FINDINGS_FILE}}`. Its `about` line says how it is laid out. It
    holds this topic's findings only, word for word from the source store, without the source-tracking fields.
 6. For a record finding with an `instrument_id`, that instrument's file: the `bills` table in the findings file
@@ -41,7 +43,7 @@ evidence, but never seats anyone alone.
 
 Work through the codebook in its fixed order (V1 attribution → V2 relevance → V3 evidence class → V4 shape →
 V5 time → V6 chair) for each finding, then decide the row. Apply the furthest-act rule, "an escape open to
-everyone", "a fallback does not erase a stated requirement" and every gate in RULINGS.md. A pre-filled vote's
+everyone", "a fallback does not erase a stated requirement" and every gate in the RULINGS.md parts above. A pre-filled vote's
 `gate` says which census gate it met on this topic (`none` = no gate); a gated vote cannot seat. A vote
 marked `against_bill: true` is a vote to accept a committee's report that the bill ought not to pass, which
 kills it: its Yea is a vote AGAINST the bill and its Nay a vote for it. Read it that way, and in the reasoning
@@ -74,7 +76,9 @@ Give exactly one outcome:
 - **Only this person's bills.** Name only bills that are in this person's findings. A ruling's example bill is
   not their record: state the rule in words instead.
 - **Name a bill as voters would.** Write "SB 1176 (2026)" or "HB 2057 (2016)": chamber letters, number, year in
-  brackets. Never write a store id (`MO-SB-1176-2026`): the gate cannot read it as a bill.
+  brackets. A federal bill is written as Congress prints it: "H.R. 1674 (2025)", "S. 65 (2025)", "H.J.Res. 44
+  (2023)", "S.J.Res. 20 (2023)". Never write a store id (`MO-SB-1176-2026`, `US-HJRES-44-2023`): the gate cannot
+  read it as a bill.
 - **Quote marks are a promise.** Put them only round words copied exactly from a cited finding's `passage` or a
   cited bill's `operative_text` or title (or the rung text). Otherwise write without quote marks.
 - **End a quote where the source ends it.** Do not add a full stop the source does not have, and do not drop

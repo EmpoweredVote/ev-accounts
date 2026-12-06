@@ -7,7 +7,7 @@ file. Only a trusted city feeds Stages 0–5 for a local topic. The design and i
 "Local rulings" (LR1–LR9). The tagging rules: `docs/codebook/local-inventory-tagging.md` (the tagging codebook).
 
 City folder: `<research root>/local-inventory/<city-slug>/`. It is local and never pushed. Every command takes
-absolute paths (SKILL.md "Running the CLIs"); a relative path exits 2 with "give an absolute path".
+absolute paths ([reference/settings-and-commands.md](reference/settings-and-commands.md) "Running the CLIs"); a relative path exits 2 with "give an absolute path".
 
 **Store root.** Every saved text for a city lives under one folder, `<abs city>/store-staging` (the staging
 store). Every `store_path` and `text_store_path` in every file is relative to it, never absolute and never
@@ -634,12 +634,12 @@ cast). `--duties` is the file described under "The shared files".
 ## Monday step (end of Stage L for a city)
 
 One **Story per city**, named `S3 local inventory — <city>`, on the same board and in the same group as topic prep
-(ids in [config.json](config.json)), with the same Epic, Pillar and Owner as SKILL.md's Monday step. Find it with a
+(ids in [config.json](config.json)), with the same Epic, Pillar and Owner as the Monday step ([reference/monday-and-tracker.md](reference/monday-and-tracker.md)). Find it with a
 `name contains_text "<city>"` filter; create it if it is missing.
 
 The update helper (`formatUpdate`) is built for topic stages and has no Stage L value, so write the update by hand
 in the same plain shape: the city, each gate with its count and result, whether the city is trusted, what it is
 blocked on (`ruling`, `sources` or `nothing`), the next step, what is owed, and the city folder. Set Status to
-`In Progress`, `Blocked` or `Done` (trusted). The rules in SKILL.md's Monday step 4 and 5 apply unchanged: no
+`In Progress`, `Blocked` or `Done` (trusted). The rules in the Monday step's points 4 and 5 apply unchanged: no
 subitems, never the private sprints board, no board-relation columns, and print the update if Monday is not
 reachable.

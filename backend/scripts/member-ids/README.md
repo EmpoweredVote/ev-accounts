@@ -8,7 +8,7 @@ Every sitting state legislator should carry ids that name them without a name ma
 | `openstates` | Open States person id (`ocd-person/…`). Follows a person across sessions and chambers. The common key for every state. | `sync-member-ids.ts` (seat match) |
 | `ga-member`, `id-member`, `pa-member`, `sc-member` | The legislature's own member id, where it is one per person. Read from the Open States record's links. | `sync-member-ids.ts` (id crosswalk) |
 | `mn-lrl`, `mn-senate-mem` | Minnesota LRL id (what Revisor author links carry) and the Senate's own number. | `mn-member-ids.ts` |
-| `legiscan` | LegiScan person id. Mostly matched **by name** (`match_method = 'name'`). | LegiScan importer |
+| `legiscan` | LegiScan person id. Made by name until 2026-12; CA_0474 raised the 3,841 that a seat or bill check confirms to `id_crosswalk`. New ones are paired by seat. | LegiScan importer |
 | `bioguide` | Congress. | federal loaders |
 
 `match_method` says how a row was made: `seat`, `id_crosswalk`, `manual` are trusted; `name` is not proof.
@@ -34,6 +34,44 @@ stored. A person may hold several ids of a type (an old and a new one); nothing 
 3. Stage 5: `link_check.py --from-db --add` uses these ids before any name rule.
 
 The sync never deletes and never moves an id from one person to another; a conflict is listed for a person to fix.
+
+## The weekly health check
+
+After each sync the `member-ids` job measures the map (`src/lib/memberIdHealth.ts`, ADR 0009 § 7) and logs the
+counts to `ops.job_run_log`: ids held by two people, people with two ids of one type (AZ SD WI VA KS MA MD id
+types exempt), sitting state legislators with no trusted Open States id, members of Congress with no bioguide id,
+`name` rows per id type, and `politicians.bioguide_id` values that differ from the map. job-health emails when any
+count is higher than the week before; a standing count never alerts.
+
+`npx tsx scripts/member-ids/id-health-control.ts` prints today's report and proves every count can move: it tampers
+temp copies of the map and of politicians, one change at a time, inside a transaction it always rolls back.
+
+## LegiScan ids: paired by seat, and the 2026-12 re-check
+
+Since 2026-12 the LegiScan importer (`src/lib/legiscan/importer.ts`) never links a NEW LegiScan person by name alone.
+`pairLegiscanPerson` (`src/lib/legiscanSeatCheck.ts`) pairs the person only when their LegiScan chamber + district
+equals a seat the politician holds or held, the family names agree, exactly one politician qualifies, and that
+politician already holds a seat-matched Open States id. Anything else is logged as `unmatched LegiScan person …`
+and gets no votes; the weekly `member-ids` sync usually supplies the missing Open States id by the next run.
+
+`rematch-legiscan-by-seat.ts` (read-only) gives every name-made row a verdict without using the name:
+
+```bash
+npx tsx scripts/member-ids/rematch-legiscan-by-seat.ts \
+  --ds ../../.planning/research/legiscan-cache/datasets \
+  --os ../../.planning/research/legiscan-cache/openstates/extracts/2026-11 --out /tmp/rematch.tsv
+# controls: --all-methods (rows repaired by hand must come out confirmed),
+#           --plant <legiscan id>=<other politician uuid> (must come out "conflicts", never "confirmed")
+```
+
+- **seat** (states with real LegiScan people files on disk): the id's LegiScan seat equals one of ours.
+- **bills** (states with only an Open States extract): the Open States person whose sponsored bills overlap most
+  with the politician's LegiScan-credited bills is the politician's own seat-matched Open States id. It cannot
+  split two LegiScan ids on one person, so it gives no verdict there.
+
+Run of 2026-12-05: 3,841 confirmed (raised by CA_0474), 5 conflicts (California, below), 247 cannot tell. Every row
+left as `name` is listed with its reason in `data/member-ids/legiscan-name-rows-2026-12-05.tsv` (mostly Idaho and
+Colorado, where neither method has evidence on disk; re-run when the `legiscan-datasets` bucket holds their ZIPs).
 
 ## Fixing a LegiScan id on the wrong person
 

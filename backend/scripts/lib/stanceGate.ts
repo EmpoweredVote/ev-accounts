@@ -163,12 +163,18 @@ const INSTRUMENT_IDENTIFIER_PATTERNS: RegExp[] = [
   /\bH\.?\s?R\.?\s?\d+\b/,
   /\bH\.?\s?(?:J\.?\s?|Con\.?\s?)?Res\.?\s?\d+\b/i,
   /\bS\.?J\.?\s?Res\.?\s?\d+\b/,
+  // Congress.gov's own id spelling, undotted: "SJRES 20" (2026-12-02, gun-policy federal-06-finish). "HJRES 44" is
+  // read by the case-insensitive H pattern above. Both fold to "sjres20" / "hjres44", as storeIdToken does.
+  /\bSJRES\s?\d+\b/,
   // Asymmetric on purpose: unlike HB/SB/HR above, the hyphen sits AFTER the optional periods ("A.B.-123"
   // as well as "AB-123"), because NAMES_INSTRUMENT's own AB form pairs the hyphen with the digits, not
   // with a period a reasoning-writer might also add — canonicalization strips both, so the extra
   // leniency here cannot admit anything canonicalizeInstrumentId would not already collapse to "ab123".
   /\bA\.?B\.?-?\s?\d+\b/,
   /\bLD\s?\d+\b/,
+  // Maine's bill texts head the bill "Legislative Document No. 1103" (me-01, 2026-12-01: a sponsorship cited on the
+  // bill as printed, the only page that names its sponsors). Folds to "ld1103" through SPELLED_OUT.
+  /\bLegislative Document No\.\s?\d{1,4}\b/,
   /\bSJR\s?\d+\b/,
   // Ohio (oh-01, 2026-11-06): the official texts head a bill "Sub. S. J. R. No. 10", "H. C. R. No. 18" and, on enrolled
   // copies, "(Substitute House Bill Number 458)" / "(Substitute Senate Joint Resolution Number 10)"; coders write the
@@ -180,12 +186,20 @@ const INSTRUMENT_IDENTIFIER_PATTERNS: RegExp[] = [
   /\b(?:House|Senate) (?:Joint|Concurrent) Resolution \d{1,4}\b/,
   // Michigan names joint resolutions by letter: "HJR B" (reasoning), "HJRB" (LegiScan), "House Joint
   // Resolution B" (the official heading); canonicalizeInstrumentId folds all three to "hjrb" (2026-10-30).
-  /\b[HS]JR\s?[A-Z]{1,2}\b/,
+  // Never the "ES" of a federal "HJRES 44" / "SJRES 20": that read a bare "HJRES" as a bill nobody holds (2026-12-02).
+  /\b[HS]JR(?!ES\b)\s?[A-Z]{1,2}\b/,
   /\b(?:House|Senate) Joint Resolution [A-Z]{1,2}\b/,
   // Georgia Senate Resolutions (2026-10-31): "SR 838" (reasoning), "SR838" (LegiScan), "Senate Resolution 838"
   // (official heading); canonicalizeInstrumentId folds all three to "sr838". Case-sensitive: "Sr." never matches.
   /\bSR\s?\d+\b/,
   /\bSenate Resolution \d{1,4}\b/,
+  // Indianapolis numbers its council legislation by PROPOSAL (2026-12-03, Indianapolis municipal slice).
+  // The council's public API keys everything on proposal_number + year, and the filed PDF heads itself
+  // "PROPOSAL NO. 30, 2026" in capitals while a coder writes "Proposal No. 30, 2026" — canonicalizeInstrumentId
+  // folds both to "proposalno302026". An ordinance or resolution number is assigned only on passage, so a
+  // sponsorship cited on a FAILED proposal (what C37 calls the bill as filed) has no other identifier.
+  // The year is required: a bare "Proposal No. 30" is an agenda line or an RFP response as often as an instrument.
+  /\bProposal No\.\s?\d{1,4}[,\s(]+20\d{2}\b/i,
   /\bChapter\s?\d+\b/,
   /\bResolution No\.?\s?\d+\b/,
   /\bOrdinance No\.?\s?\d+\b/,
@@ -250,6 +264,7 @@ export function extractInstrumentIdentifiers(text: string): string[] {
 const SPELLED_OUT: [RegExp, string][] = [
   [/^housejointresolution/, 'hjr'], [/^senatejointresolution/, 'sjr'], [/^houseconcurrentresolution/, 'hcr'], [/^senateconcurrentresolution/, 'scr'],
   [/^senateresolution/, 'sr'], [/^housebill/, 'hb'], [/^senatebill/, 'sb'], [/^assemblybill/, 'ab'],
+  [/^legislativedocumentno/, 'ld'],
 ];
 
 /**

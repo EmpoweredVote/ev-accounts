@@ -8,22 +8,44 @@
  * which the Census Geocoder cannot handle.
  */
 
+import { NOT_FULL_BODY_SQL } from './committeeFilters.js';
 import { pool } from './db.js';
 import { cache } from './cache.js';
 import type { PoliticianFlatRecord, FinanceSummary } from './essentialsService.js';
+import { mapTransitionFields } from './transitionDisplay.js';
 import {
   MTFCC_DISTRICT_TYPE_GUARD,
   UNRESOLVABLE_PAIR_MTFCC_SQL_LIST,
   type GeoPair,
 } from './geoIdGuard.js';
+import {
+  fingerprintOf,
+  seedKey,
+  readGeofenceVersion,
+  readStoredPairs,
+  writeStoredPairs,
+  filterSeedsPresent,
+  OVERLAP_STORE_ENABLED,
+  type Queryable,
+} from './geoOverlapStore.js';
 import { PHOTO_RESTRICTION_SELECT_SQL, type PhotoRestriction } from './photoRestriction.js';
 import { IS_INCUMBENT_SELECT_SQL } from './incumbency.js';
 
 // Overlap resolution is pure geometry — it only changes when geofence boundaries
 // are (re)loaded, which happens during seeding, not at request time. Caching the
 // result keyed by the seed set makes repeat browses of the same area near-instant.
-// TTL is kept modest (1h) so a freshly-seeded city surfaces its new overlaps
-// within the hour without a manual cache bust.
+//
+// 🔴 SINCE CC_0511 THIS TTL IS A MEMORY BOUND AND NOTHING MORE. It used to be
+// the correctness mechanism: one hour was how long a stale overlap could be
+// served after a seed, so the number was a guess at how late an answer was
+// allowed to be. Correctness has moved into the KEY — `overlap:v3:` carries the
+// geofence version and the resolver's fingerprint, so a changed boundary or a
+// changed constant makes every older entry unreachable the instant it happens,
+// at any TTL. The value stays at 3600 only to stop Redis filling with seed sets
+// nobody browses twice.
+//
+// ⚠ Do not re-derive the old reasoning from the old number. Shortening this no
+// longer makes anything fresher, and lengthening it no longer risks staleness.
 const OVERLAP_CACHE_TTL_SECONDS = 3600;
 
 // Minimum interior-overlap fraction for a Branch-3 district (county / school /
@@ -139,49 +161,47 @@ export async function getAreasForState(stateAbbrev: string): Promise<BrowseArea[
 const AREA_SEED_MTFCCS = ['G4020', 'G4040', 'G4110', 'G4120', 'X0001'];
 
 /**
- * Resolve every geofence boundary that overlaps a set of seed area geofences,
- * using the bidirectional PostGIS logic that mirrors the address path's
- * ST_Covers stack — but for an AREA (all overlapping districts) rather than a
- * single point:
- *   1. Sub-districts whose representative point falls WITHIN a seed
- *   2. Larger non-city districts that CONTAIN a seed's center point
- *   3. County / school / legislative districts whose interiors GENUINELY overlap
- *      a seed (ST_Intersects but NOT a zero-area boundary touch)
+ * A Census "balance" place whose seats belong to a CONSOLIDATED city-county government.
  *
- * Branch 3 is the key to completeness: county (G4020) and school (G54xx) used to
- * be captured by center-containment only (branches 1–2), so an area straddling
- * two counties or two school districts missed the ones not centered on it. They
- * are now matched by real interior overlap, exactly like legislative districts.
+ * 🔴 A SEAT BELONGS TO A GOVERNMENT, NOT TO A POLYGON. Indianapolis's City-County Council has 25
+ * districts, and district 10 lies almost entirely inside the separate city of Lawrence — 0.16% of
+ * it is within the Indianapolis balance polygon, so NO area test can reach it. Browsing the city
+ * returned 24 of 25, and a body short of its chambers.official_count reads as a vacancy that is
+ * not there.
  *
- * Returns the matched (geo_id, mtfcc) pairs (seeds excluded — callers prepend
- * their own seeds). Each pair carries the MTFCC of the geofence it came from so
- * downstream district matching can apply MTFCC_DISTRICT_TYPE_GUARD and avoid the
- * 5-digit GEOID collision (e.g. State House 35 vs Salt Lake County, both 49035).
+ * Mapping the place to the government that owns its seats keeps BOTH halves of the rule:
+ *   - every seat of the place's OWN government        -> district 10 comes back
+ *   - another government only when it CONTAINS the place -> Beech Grove's council stays out
+ *
+ * ⚠ KEYED ON geo_id, NEVER ON A NAME. The place's name is Census text we rewrite for display;
+ * the geo_id is the only stable key.
+ *
+ * ⚠ ONLY PLACES WE ACTUALLY HOLD ARE LISTED. Louisville (21111), Athens-Clarke (13059),
+ * Augusta-Richmond (13245) and Greeley County (20071) are consolidated too, and none of their
+ * governments is seeded — measured 2026-12-03. Add the entry when the government arrives, or the
+ * map points at nothing and the extra query is wasted work.
+ *
+ * ⚠ Columbus, Georgia needs no entry: its government already sits on the place geo_id 1319000,
+ * so geometry alone reaches every seat.
  */
-export async function resolveOverlappingGeoPairs(seeds: GeoPair[]): Promise<GeoPair[]> {
-  if (seeds.length === 0) return [];
-  const seedGeoIds = seeds.map((s) => s.geo_id);
-  const seedMtfccs = seeds.map((s) => s.mtfcc);
+export const OWN_GOVERNMENT_FOR_PLACE: Readonly<Record<string, string>> = {
+  '1836003': '18097', // Indianapolis city (balance)       -> Consolidated City of Indianapolis and Marion County
+  '4752006': '47037', // Nashville-Davidson (balance)       -> Metropolitan Government of Nashville and Davidson County
+};
 
-  // Cache keyed by the canonical (order-independent) seed set.
-  const cacheKey = `overlap:v2:${seeds
-    .map((s) => `${s.geo_id}::${s.mtfcc}`)
-    .sort()
-    .join(',')}`;
-  const cached = await cache.get<GeoPair[]>(cacheKey);
-  if (cached !== null) return cached;
 
-  // Split what used to be a single OR of three spatial predicates into a UNION
-  // ALL of three branches, each with an explicit bounding-box pre-filter
-  // (`&&`). Postgres cannot drive a GIST index through an OR of mixed-direction
-  // spatial predicates, so the old query did a full sequential scan of every
-  // geofence polygon (~4s for a single area). With one predicate structure per
-  // branch and a `&&` pre-filter, the planner uses the GIST index on
-  // geofence_boundaries.geometry to reduce each branch to an index-driven
-  // nested-loop join. Result semantics are identical — `&&` is a necessary
-  // condition for every branch's exact predicate, and the outer DISTINCT
-  // reproduces the original SELECT DISTINCT over the OR.
-  const intersectionQuery = `
+
+// Split what used to be a single OR of three spatial predicates into a UNION
+// ALL of three branches, each with an explicit bounding-box pre-filter
+// (`&&`). Postgres cannot drive a GIST index through an OR of mixed-direction
+// spatial predicates, so the old query did a full sequential scan of every
+// geofence polygon (~4s for a single area). With one predicate structure per
+// branch and a `&&` pre-filter, the planner uses the GIST index on
+// geofence_boundaries.geometry to reduce each branch to an index-driven
+// nested-loop join. Result semantics are identical — `&&` is a necessary
+// condition for every branch's exact predicate, and the outer DISTINCT
+// reproduces the original SELECT DISTINCT over the OR.
+export const OVERLAP_QUERY_SQL = `
     SELECT DISTINCT t.geo_id, t.mtfcc
     FROM (
       -- Branch 1: sub-districts whose representative point falls WITHIN the area
@@ -237,7 +257,22 @@ export async function resolveOverlappingGeoPairs(seeds: GeoPair[]): Promise<GeoP
       JOIN essentials.geofence_boundaries gb2
         ON NOT (gb2.geo_id = gb1.geo_id AND gb2.mtfcc = gb1.mtfcc)
        AND gb1.geometry && gb2.geometry
-      WHERE gb2.mtfcc IN ('G5200', 'G5210', 'G5220', 'G4020', 'G5400', 'G5410', 'G5420')
+      -- 🔴 CUSTOM X LAYERS BELONG HERE TOO, AND THEIR ABSENCE WAS A REAL DEFECT. Local council
+      -- and commission districts live on ~97 X layers (~2,000 polygons). Listed only in branch 1,
+      -- an X district is matched by whether its REPRESENTATIVE POINT falls inside the seed — so a
+      -- district can be most of the way inside an area and still be dropped, because one point
+      -- landed outside. Measured 2026-12-03 on Indianapolis: 4 of 25 City-County Council
+      -- districts missing, one 87.9% inside the city; districts 2 and 4 have IDENTICAL overlap
+      -- and differed only on that point. By area, 24 of 25 resolve — district 10 is excluded
+      -- correctly, being 0.16% inside and effectively the city of Lawrence.
+      --
+      -- ⚠ THE SLIVER GUARD IS WHAT MAKES THIS SAFE, and it is what keeps an enclave's own council
+      -- out of its neighbour: Beech Grove's 11 council districts (X0091) are 0% inside
+      -- Indianapolis and match only the COUNTY seed, which is correct in both directions.
+      --
+      -- ⚠ The unresolvable list still applies — X0004 is on it.
+      WHERE (gb2.mtfcc IN ('G5200', 'G5210', 'G5220', 'G4020', 'G5400', 'G5410', 'G5420')
+             OR (gb2.mtfcc LIKE 'X%' AND gb2.mtfcc NOT IN (${UNRESOLVABLE_PAIR_MTFCC_SQL_LIST})))
         AND ST_Intersects(gb1.geometry, gb2.geometry)
         AND NOT ST_Touches(gb1.geometry, gb2.geometry)
         -- Drop boundary-imprecision slivers: require a real interior overlap of at
@@ -247,10 +282,184 @@ export async function resolveOverlappingGeoPairs(seeds: GeoPair[]): Promise<GeoP
     ) t
   `;
 
-  const { rows } = await pool.query(intersectionQuery, [seedGeoIds, seedMtfccs]);
-  const result = rows.map((r) => ({ geo_id: r.geo_id as string, mtfcc: r.mtfcc as string }));
+/**
+ * The identity of this resolver's answer, as stored rows and cache keys see it.
+ *
+ * 🔴 It is a hash of OVERLAP_QUERY_SQL itself, so every TypeScript constant that
+ * changes the answer is covered the moment it is interpolated into that string:
+ * UNRESOLVABLE_PAIR_MTFCC_SQL_LIST (branches 1 and 2), branch 2's
+ * ('G4110','G4120') exclusion, branch 3's seven-MTFCC list and
+ * MIN_OVERLAP_FRACTION. Change any of them and every stored row and cache entry
+ * computed under the old rule becomes unreadable rather than wrong.
+ */
+export const OVERLAP_QUERY_FINGERPRINT = fingerprintOf(OVERLAP_QUERY_SQL);
+
+/**
+ * The raw overlap computation: run OVERLAP_QUERY_SQL for these seeds and return
+ * the pairs. No cache, no store, no version — just the geometry.
+ *
+ * 🔴 EXPORTED SO THERE IS EXACTLY ONE COMPUTE IN THE CODEBASE. The warming job
+ * needs to compute a seed WITHOUT the read path's own store write (it batches
+ * its writes, and its dry run must not write at all). If it re-implemented this
+ * query instead, the store and the live answer would be two mechanisms kept in
+ * sync by hand — the thing the design exists to avoid.
+ */
+export async function computeOverlapPairs(
+  seeds: GeoPair[],
+  db: Queryable = pool
+): Promise<GeoPair[]> {
+  if (seeds.length === 0) return [];
+  const { rows } = await db.query(OVERLAP_QUERY_SQL, [
+    seeds.map((s) => s.geo_id),
+    seeds.map((s) => s.mtfcc),
+  ]);
+  return rows.map((r) => ({ geo_id: r.geo_id as string, mtfcc: r.mtfcc as string }));
+}
+
+/**
+ * Resolve every geofence boundary that overlaps a set of seed area geofences,
+ * using the bidirectional PostGIS logic that mirrors the address path's
+ * ST_Covers stack — but for an AREA (all overlapping districts) rather than a
+ * single point:
+ *   1. Sub-districts whose representative point falls WITHIN a seed
+ *   2. Larger non-city districts that CONTAIN a seed's center point
+ *   3. County / school / legislative districts whose interiors GENUINELY overlap
+ *      a seed (ST_Intersects but NOT a zero-area boundary touch)
+ *
+ * Branch 3 is the key to completeness: county (G4020) and school (G54xx) used to
+ * be captured by center-containment only (branches 1–2), so an area straddling
+ * two counties or two school districts missed the ones not centered on it. They
+ * are now matched by real interior overlap, exactly like legislative districts.
+ *
+ * Returns the matched (geo_id, mtfcc) pairs (seeds excluded — callers prepend
+ * their own seeds). Each pair carries the MTFCC of the geofence it came from so
+ * downstream district matching can apply MTFCC_DISTRICT_TYPE_GUARD and avoid the
+ * 5-digit GEOID collision (e.g. State House 35 vs Salt Lake County, both 49035).
+ */
+export async function resolveOverlappingGeoPairs(seeds: GeoPair[]): Promise<GeoPair[]> {
+  if (seeds.length === 0) return [];
+
+  // 1. THE VERSION IS READ FIRST, AND THE ORDER IS LOAD-BEARING. Everything
+  //    below is tagged with this value: the Redis key, the store lookup, and the
+  //    row that gets written. Reading it later would let an ingest land between
+  //    the compute and the write.
+  const version = await readGeofenceVersion();
+
+  // 2. Redis, in front of everything, keyed on BOTH halves of the answer's
+  //    identity. The v2 keys are deliberately abandoned: when the version or the
+  //    fingerprint moves the answer genuinely is different, which is the
+  //    opposite of step 1's case, where the result was provably identical and
+  //    bumping would have thrown warm entries away for nothing.
+  const cacheKey = `overlap:v3:${version ?? 'none'}:${OVERLAP_QUERY_FINGERPRINT}:${seeds
+    .map(seedKey)
+    .sort()
+    .join(',')}`;
+  // 🔴 cache.get is typed <T> and validates NOTHING. A v2-era entry, a truncated
+  //    value or anything else of the wrong shape must read as a miss rather than
+  //    reach a caller as pairs. An empty ARRAY is a real answer and is honoured.
+  const cached = await cache.get<unknown>(cacheKey);
+  if (isGeoPairArray(cached)) return cached;
+
+  // 3. No version, or the store switched off: compute and return, exactly as
+  //    this function did before CC_0511. A deploy that lands ahead of the
+  //    migration degrades in latency, never in correctness, and never 500s.
+  if (version === null || !OVERLAP_STORE_ENABLED) {
+    const computed = await computeOverlapPairs(seeds);
+    await cache.set(cacheKey, computed, OVERLAP_CACHE_TTL_SECONDS);
+    return computed;
+  }
+
+  // 4. What is already stored at this exact version and this exact fingerprint.
+  //
+  // 🔴 THE STORE IS AN OPTIMISATION, AND NOTHING IN IT MAY FAIL A REQUEST. The
+  //    version read degrades by design; these three must too, or a half-applied
+  //    migration — geofence_version present, geo_overlap_pairs absent — 500s
+  //    /by-area, which is the precise case the design says must not.
+  const stored = await readStoredPairs(seeds, version, OVERLAP_QUERY_FINGERPRINT).catch((err) => {
+    warnStoreDegraded('read', err);
+    return new Map<string, GeoPair[]>();
+  });
+
+  // 5. ONE COMPUTE PER MISSING SEED, so each stored row holds that seed's OWN
+  //    pairs. The design's measurement is that single-seed results compose by
+  //    union — it is NOT that a multi-seed result can be split apart afterwards.
+  const missing = seeds.filter((s) => !stored.has(seedKey(s)));
+  const computedBySeed = new Map<string, GeoPair[]>();
+  for (const s of missing) {
+    computedBySeed.set(seedKey(s), await computeOverlapPairs([s]));
+  }
+
+  // 6. Store only seeds that really exist, and store them at the version read in
+  //    STEP 1 — never a freshly read one. If an ingest landed mid-compute the
+  //    version has already moved, so this row is born superseded, which is
+  //    unreadable: the safe direction. Writing the CURRENT version would publish
+  //    an answer computed against half-ingested geometry at a version readers
+  //    trust, which is the anti-goal of the whole design.
+  //
+  // ⚠ The write is the worst place of all to throw: the caller is ALREADY
+  //   holding the right answer by the time it runs, and a 500 here would throw
+  //   that answer away to report a failure of the cache behind it.
+  if (missing.length > 0) {
+    try {
+      const present = await filterSeedsPresent(missing);
+      const entries = present.map((s) => ({ seed: s, pairs: computedBySeed.get(seedKey(s)) ?? [] }));
+      if (entries.length > 0) {
+        await writeStoredPairs(entries, version, OVERLAP_QUERY_FINGERPRINT);
+      }
+    } catch (err) {
+      warnStoreDegraded('write', err);
+    }
+  }
+
+  // 7. The deduplicated union of what was stored and what was just computed.
+  const union = new Map<string, GeoPair>();
+  for (const pairs of stored.values()) for (const p of pairs) union.set(seedKey(p), p);
+  for (const pairs of computedBySeed.values()) for (const p of pairs) union.set(seedKey(p), p);
+  const result = [...union.values()];
+
   await cache.set(cacheKey, result, OVERLAP_CACHE_TTL_SECONDS);
   return result;
+}
+
+/**
+ * Say so once per process when the store stops working, and then be quiet.
+ *
+ * The degrade itself is correct — the answer is still computed and still right.
+ * What is not correct is doing it silently: a store that has quietly stopped
+ * working looks exactly like a store that was never helping, and the only
+ * symptom is that every browse is slow again.
+ */
+const warnedStore = { read: false, write: false };
+function warnStoreDegraded(which: 'read' | 'write', err: unknown): void {
+  if (warnedStore[which]) return;
+  warnedStore[which] = true;
+  console.warn(
+    `[overlap] the durable store's ${which} failed — answering from a fresh compute instead. ` +
+      `Correctness is unaffected; latency is not. This warns once per process:`,
+    err instanceof Error ? err.message : err
+  );
+}
+
+/**
+ * Is this value really an array of (geo_id, mtfcc) pairs?
+ *
+ * The cache is an untyped store behind a typed accessor: `cache.get<GeoPair[]>`
+ * asserts a shape it never checks. An entry written under an older answer shape,
+ * or a value truncated in transit, would otherwise be handed to callers as pairs
+ * and reach the browse page as districts. An EMPTY array passes, because "this
+ * area overlaps nothing" is a real answer.
+ */
+function isGeoPairArray(v: unknown): v is GeoPair[] {
+  return (
+    Array.isArray(v) &&
+    v.every(
+      (x) =>
+        typeof x === 'object' &&
+        x !== null &&
+        typeof (x as GeoPair).geo_id === 'string' &&
+        typeof (x as GeoPair).mtfcc === 'string'
+    )
+  );
 }
 
 /**
@@ -448,6 +657,51 @@ export async function getPoliticiansByArea(
   // Step 1: Compute all overlapping district geo_ids + resolved state via shared helper
   const { geoPairs, stateAbbrev } = await getOverlappingGeoIdsForArea(geoId, mtfcc);
 
+  // Step 1b: a consolidated city-county owns seats whose districts fall OUTSIDE its balance
+  // polygon. Append that government's own district pairs so the query below reaches them, rather
+  // than widening the geometry — widening would pull in the enclave cities this seed exists to
+  // exclude. Runs only for the two places in OWN_GOVERNMENT_FOR_PLACE; every other browse is
+  // untouched, including its cost.
+  let ownGovernmentLabel: { from: string; to: string } | null = null;
+  const ownGovernment = OWN_GOVERNMENT_FOR_PLACE[geoId];
+  if (ownGovernment) {
+    const { rows: ownRows } = await pool.query<{ geo_id: string; mtfcc: string }>(
+      `SELECT DISTINCT d.geo_id, d.mtfcc
+         FROM essentials.districts d
+         JOIN essentials.offices o ON o.district_id = d.id
+         JOIN essentials.chambers c ON c.id = o.chamber_id
+         JOIN essentials.governments g ON g.id = c.government_id
+        WHERE g.geo_id = ANY($1)
+          AND COALESCE(d.geo_id, '') <> ''`,
+      [[ownGovernment]]
+    );
+    // 🔴 AND IT IS LABELLED BY ITS CITY, NOT BY THE COUNTY IT ALSO IS. The browse read returns
+    // g.name as government_name, and CC_0585 renamed 18097 to "Marion County, Indiana, US" so
+    // that Marion County could be its own search entry. Without this, Indianapolis's OWN mayor
+    // and council appear on the Indianapolis page under "Marion County" — the same government,
+    // labelled as the half the reader did not ask for.
+    //
+    // ⚠ RENAMING THE ROW BACK IS NOT THE FIX: it would re-merge the two search entries and put
+    // Beech Grove's and Lawrence's councils back on the Indianapolis page.
+    //
+    // Only the leading segment is swapped, so ", Indiana, US" is carried over verbatim rather
+    // than reconstructed from a state name this function does not hold.
+    const { rows: govRows } = await pool.query<{ name: string; city: string | null }>(
+      'SELECT name, city FROM essentials.governments WHERE geo_id = $1 LIMIT 1',
+      [ownGovernment]
+    );
+    const gov = govRows[0];
+    if (gov && gov.city && gov.name && !gov.name.startsWith(gov.city + ',')) {
+      ownGovernmentLabel = { from: gov.name, to: gov.name.replace(/^[^,]+/, gov.city) };
+    }
+
+    const already = new Set(geoPairs.map((p) => `${p.geo_id}|${p.mtfcc}`));
+    for (const r of ownRows) {
+      const k = `${r.geo_id}|${r.mtfcc}`;
+      if (!already.has(k)) { already.add(k); geoPairs.push({ geo_id: r.geo_id, mtfcc: r.mtfcc }); }
+    }
+  }
+
   if (geoPairs.length === 0) return [];
   const pairGeoIds = geoPairs.map((p) => p.geo_id);
   const pairMtfccs = geoPairs.map((p) => p.mtfcc);
@@ -470,6 +724,14 @@ export async function getPoliticiansByArea(
            COALESCE(CASE WHEN och.term_start IS NOT NULL THEN och.start_precision END, '') AS term_date_precision,
            COALESCE(p.appointment_date::text, '') AS appointment_date,
            o.id AS office_id,
+           -- CC_0458: the election result, for seats with no dated term. Person-rooted read, so the
+           -- per-person fields only: NO district_seat_group here. A seat group is a fact about a BODY
+           -- and this query is DISTINCT ON (p.id), so a group attached to one of a person's offices
+           -- would be reported for all of them.
+           to_char(opw.election_date, 'YYYY-MM-DD') AS pending_election_date,
+           opw.certainty AS pending_certainty,
+           opw.seats AS pending_seats,
+           opw.winners AS pending_winners,
            o.title AS office_title, o.representing_state, o.representing_city,
            o.voting_powers, o.representation_note,
            o.is_appointed_position, o.is_vacant, o.vacant_since,
@@ -489,6 +751,9 @@ export async function getPoliticiansByArea(
     JOIN essentials.offices o ON o.district_id = d.id
     JOIN essentials.office_current_holder och ON och.office_id = o.id
     JOIN essentials.politicians p ON p.id = och.politician_id
+    -- CC_0458. LEFT, and it must stay LEFT: 1,334 offices of 11,155 have a pending winner.
+    -- One row per office, so it cannot fan out a read that is already DISTINCT ON (p.id).
+    LEFT JOIN essentials.office_pending_winner opw ON opw.office_id = o.id
     LEFT JOIN essentials.chambers ch ON ch.id = o.chamber_id
     LEFT JOIN essentials.governments g ON g.id = ch.government_id
     LEFT JOIN essentials.government_bodies gvb
@@ -504,6 +769,11 @@ export async function getPoliticiansByArea(
   `;
 
   const { rows: polRows } = await pool.query(politicianQuery, [pairGeoIds, pairMtfccs]);
+  if (ownGovernmentLabel) {
+    for (const r of polRows) {
+      if (r.government_name === ownGovernmentLabel.from) r.government_name = ownGovernmentLabel.to;
+    }
+  }
 
   // Step 3: Use stateAbbrev (resolved by getOverlappingGeoIdsForArea) to add statewide officials
   let statewideRows: typeof polRows = [];
@@ -525,6 +795,14 @@ export async function getPoliticiansByArea(
            COALESCE(CASE WHEN och.term_start IS NOT NULL THEN och.start_precision END, '') AS term_date_precision,
            COALESCE(p.appointment_date::text, '') AS appointment_date,
              o.id AS office_id,
+             -- CC_0458: the election result, for seats with no dated term. Person-rooted read, so the
+             -- per-person fields only: NO district_seat_group here. A seat group is a fact about a BODY
+             -- and this query is DISTINCT ON (p.id), so a group attached to one of a person's offices
+             -- would be reported for all of them.
+             to_char(opw.election_date, 'YYYY-MM-DD') AS pending_election_date,
+             opw.certainty AS pending_certainty,
+             opw.seats AS pending_seats,
+             opw.winners AS pending_winners,
              o.title AS office_title, o.representing_state, o.representing_city,
              o.voting_powers, o.representation_note,
              o.is_appointed_position, o.is_vacant, o.vacant_since,
@@ -542,6 +820,9 @@ export async function getPoliticiansByArea(
       JOIN essentials.offices o ON o.district_id = d.id
       JOIN essentials.office_current_holder och ON och.office_id = o.id
     JOIN essentials.politicians p ON p.id = och.politician_id
+    -- CC_0458. LEFT, and it must stay LEFT: 1,334 offices of 11,155 have a pending winner.
+    -- One row per office, so it cannot fan out a read that is already DISTINCT ON (p.id).
+    LEFT JOIN essentials.office_pending_winner opw ON opw.office_id = o.id
       LEFT JOIN essentials.chambers ch ON ch.id = o.chamber_id
       LEFT JOIN essentials.governments g ON g.id = ch.government_id
       LEFT JOIN essentials.government_bodies gvb
@@ -575,13 +856,15 @@ export async function getPoliticiansByArea(
     id: (row.id as string | null) ?? null,
     office_id: (row.office_id as string | null) ?? '',
     seat_status: row.id ? 'held' : 'vacant',
-    // 🔴 NOT SOURCED ON THIS PATH YET (CC_0341). These are null here because the browse
-    // queries do not join essentials.office_next_term, NOT because the seat has no successor:
-    // the two are indistinguishable to a caller, so do not render a transition from this path
-    // until the join is added and measured. getPoliticiansFlatList does source them.
-    incoming_holder_id: null,
-    incoming_holder_name: null,
-    incoming_on: null,
+    // CC_0458 sourced the election result on this path, so these are no longer blanked. The
+    // three incoming_* fields stay null here on purpose: these queries INNER JOIN
+    // office_current_holder, so a row only exists when somebody sits in the seat, and
+    // office_next_term is joined only by the office-rooted address paths.
+    // 🔴 seat_group IS DELIBERATELY NULL ON EVERY PERSON-ROOTED READ. A seat group is a fact
+    // about a BODY and this query is DISTINCT ON (p.id); a group belonging to one of a person's
+    // offices would be reported for all of them. The browse pages therefore show the per-person
+    // result only, never the group-to-group arrow.
+    ...mapTransitionFields(row),
 
     external_id: row.external_id != null ? Number(row.external_id) : null,
     first_name: row.first_name ?? '',
@@ -649,7 +932,7 @@ export async function getPoliticiansByArea(
                 COALESCE(c.name, '') AS name,
                 COALESCE(m.role, 'Member') AS position
          FROM essentials.legislative_committee_memberships m
-         JOIN essentials.legislative_committees c ON c.id = m.committee_id
+         JOIN essentials.legislative_committees c ON c.id = m.committee_id AND ${NOT_FULL_BODY_SQL}
          WHERE m.politician_id = ANY($1)
          ORDER BY m.is_current DESC, c.name ASC`,
         [ids]
@@ -706,6 +989,14 @@ const DISTRICT_POLITICIAN_SELECT = `
   COALESCE(CASE WHEN och.term_start IS NOT NULL THEN och.start_precision END, '') AS term_date_precision,
   COALESCE(p.appointment_date::text, '') AS appointment_date,
   o.id AS office_id,
+  -- CC_0458: the election result, for seats with no dated term. Person-rooted read, so the
+  -- per-person fields only: NO district_seat_group here. A seat group is a fact about a BODY
+  -- and this query is DISTINCT ON (p.id), so a group attached to one of a person's offices
+  -- would be reported for all of them.
+  to_char(opw.election_date, 'YYYY-MM-DD') AS pending_election_date,
+  opw.certainty AS pending_certainty,
+  opw.seats AS pending_seats,
+  opw.winners AS pending_winners,
   o.title AS office_title, o.representing_state, o.representing_city,
   o.voting_powers, o.representation_note,
   o.is_appointed_position, o.is_vacant, o.vacant_since,
@@ -735,6 +1026,9 @@ async function fetchDistrictPoliticianRows(geoPairs: GeoPair[]): Promise<Record<
       JOIN essentials.offices o ON o.district_id = d.id
       JOIN essentials.office_current_holder och ON och.office_id = o.id
     JOIN essentials.politicians p ON p.id = och.politician_id
+    -- CC_0458. LEFT, and it must stay LEFT: 1,334 offices of 11,155 have a pending winner.
+    -- One row per office, so it cannot fan out a read that is already DISTINCT ON (p.id).
+    LEFT JOIN essentials.office_pending_winner opw ON opw.office_id = o.id
       LEFT JOIN essentials.chambers ch ON ch.id = o.chamber_id
       LEFT JOIN essentials.governments g ON g.id = ch.government_id
       LEFT JOIN essentials.government_bodies gvb
@@ -786,6 +1080,14 @@ export async function getPoliticiansByGovernmentList(
            COALESCE(CASE WHEN och.term_start IS NOT NULL THEN och.start_precision END, '') AS term_date_precision,
            COALESCE(p.appointment_date::text, '') AS appointment_date,
            o.id AS office_id,
+           -- CC_0458: the election result, for seats with no dated term. Person-rooted read, so the
+           -- per-person fields only: NO district_seat_group here. A seat group is a fact about a BODY
+           -- and this query is DISTINCT ON (p.id), so a group attached to one of a person's offices
+           -- would be reported for all of them.
+           to_char(opw.election_date, 'YYYY-MM-DD') AS pending_election_date,
+           opw.certainty AS pending_certainty,
+           opw.seats AS pending_seats,
+           opw.winners AS pending_winners,
            o.title AS office_title, o.representing_state, o.representing_city,
            o.voting_powers, o.representation_note,
            o.is_appointed_position, o.is_vacant, o.vacant_since,
@@ -819,6 +1121,9 @@ export async function getPoliticiansByGovernmentList(
     JOIN essentials.offices o ON o.chamber_id = ch.id
     JOIN essentials.office_current_holder och ON och.office_id = o.id
     JOIN essentials.politicians p ON p.id = och.politician_id
+    -- CC_0458. LEFT, and it must stay LEFT: 1,334 offices of 11,155 have a pending winner.
+    -- One row per office, so it cannot fan out a read that is already DISTINCT ON (p.id).
+    LEFT JOIN essentials.office_pending_winner opw ON opw.office_id = o.id
     LEFT JOIN essentials.districts d ON d.id = o.district_id
     WHERE g.geo_id = ANY($1)
       AND p.is_active = true
@@ -848,6 +1153,14 @@ export async function getPoliticiansByGovernmentList(
              COALESCE(CASE WHEN och.term_start IS NOT NULL THEN och.start_precision END, '') AS term_date_precision,
              COALESCE(p.appointment_date::text, '') AS appointment_date,
              o.id AS office_id,
+             -- CC_0458: the election result, for seats with no dated term. Person-rooted read, so the
+             -- per-person fields only: NO district_seat_group here. A seat group is a fact about a BODY
+             -- and this query is DISTINCT ON (p.id), so a group attached to one of a person's offices
+             -- would be reported for all of them.
+             to_char(opw.election_date, 'YYYY-MM-DD') AS pending_election_date,
+             opw.certainty AS pending_certainty,
+             opw.seats AS pending_seats,
+             opw.winners AS pending_winners,
              o.title AS office_title, o.representing_state, o.representing_city,
              o.voting_powers, o.representation_note,
              o.is_appointed_position, o.is_vacant, o.vacant_since,
@@ -863,6 +1176,9 @@ export async function getPoliticiansByGovernmentList(
       JOIN essentials.offices o ON o.district_id = d.id
       JOIN essentials.office_current_holder och ON och.office_id = o.id
     JOIN essentials.politicians p ON p.id = och.politician_id
+    -- CC_0458. LEFT, and it must stay LEFT: 1,334 offices of 11,155 have a pending winner.
+    -- One row per office, so it cannot fan out a read that is already DISTINCT ON (p.id).
+    LEFT JOIN essentials.office_pending_winner opw ON opw.office_id = o.id
       LEFT JOIN essentials.chambers ch ON ch.id = o.chamber_id
       LEFT JOIN essentials.governments g ON g.id = ch.government_id
       LEFT JOIN essentials.government_bodies gvb
@@ -911,13 +1227,15 @@ export async function getPoliticiansByGovernmentList(
     id: (row.id as string | null) ?? null,
     office_id: (row.office_id as string | null) ?? '',
     seat_status: row.id ? 'held' : 'vacant',
-    // 🔴 NOT SOURCED ON THIS PATH YET (CC_0341). These are null here because the browse
-    // queries do not join essentials.office_next_term, NOT because the seat has no successor:
-    // the two are indistinguishable to a caller, so do not render a transition from this path
-    // until the join is added and measured. getPoliticiansFlatList does source them.
-    incoming_holder_id: null,
-    incoming_holder_name: null,
-    incoming_on: null,
+    // CC_0458 sourced the election result on this path, so these are no longer blanked. The
+    // three incoming_* fields stay null here on purpose: these queries INNER JOIN
+    // office_current_holder, so a row only exists when somebody sits in the seat, and
+    // office_next_term is joined only by the office-rooted address paths.
+    // 🔴 seat_group IS DELIBERATELY NULL ON EVERY PERSON-ROOTED READ. A seat group is a fact
+    // about a BODY and this query is DISTINCT ON (p.id); a group belonging to one of a person's
+    // offices would be reported for all of them. The browse pages therefore show the per-person
+    // result only, never the group-to-group arrow.
+    ...mapTransitionFields(row),
 
     external_id: row.external_id != null ? Number(row.external_id) : null,
     first_name: row.first_name as string ?? '',
@@ -1006,13 +1324,15 @@ function mapBrowseRow(row: Record<string, unknown>): PoliticianFlatRecord {
     id: (row.id as string | null) ?? null,
     office_id: (row.office_id as string | null) ?? '',
     seat_status: row.id ? 'held' : 'vacant',
-    // 🔴 NOT SOURCED ON THIS PATH YET (CC_0341). These are null here because the browse
-    // queries do not join essentials.office_next_term, NOT because the seat has no successor:
-    // the two are indistinguishable to a caller, so do not render a transition from this path
-    // until the join is added and measured. getPoliticiansFlatList does source them.
-    incoming_holder_id: null,
-    incoming_holder_name: null,
-    incoming_on: null,
+    // CC_0458 sourced the election result on this path, so these are no longer blanked. The
+    // three incoming_* fields stay null here on purpose: these queries INNER JOIN
+    // office_current_holder, so a row only exists when somebody sits in the seat, and
+    // office_next_term is joined only by the office-rooted address paths.
+    // 🔴 seat_group IS DELIBERATELY NULL ON EVERY PERSON-ROOTED READ. A seat group is a fact
+    // about a BODY and this query is DISTINCT ON (p.id); a group belonging to one of a person's
+    // offices would be reported for all of them. The browse pages therefore show the per-person
+    // result only, never the group-to-group arrow.
+    ...mapTransitionFields(row),
 
     external_id: row.external_id != null ? Number(row.external_id) : null,
     first_name: (row.first_name as string) ?? '',
@@ -1105,6 +1425,14 @@ export async function getStatewideOfficials(stateAbbrev: string): Promise<Politi
            COALESCE(CASE WHEN och.term_start IS NOT NULL THEN och.start_precision END, '') AS term_date_precision,
            COALESCE(p.appointment_date::text, '') AS appointment_date,
            o.id AS office_id,
+           -- CC_0458: the election result, for seats with no dated term. Person-rooted read, so the
+           -- per-person fields only: NO district_seat_group here. A seat group is a fact about a BODY
+           -- and this query is DISTINCT ON (p.id), so a group attached to one of a person's offices
+           -- would be reported for all of them.
+           to_char(opw.election_date, 'YYYY-MM-DD') AS pending_election_date,
+           opw.certainty AS pending_certainty,
+           opw.seats AS pending_seats,
+           opw.winners AS pending_winners,
            o.title AS office_title, o.representing_state, o.representing_city,
            o.voting_powers, o.representation_note,
            o.is_appointed_position, o.is_vacant, o.vacant_since,
@@ -1120,6 +1448,9 @@ export async function getStatewideOfficials(stateAbbrev: string): Promise<Politi
     JOIN essentials.offices o ON o.district_id = d.id
     JOIN essentials.office_current_holder och ON och.office_id = o.id
     JOIN essentials.politicians p ON p.id = och.politician_id
+    -- CC_0458. LEFT, and it must stay LEFT: 1,334 offices of 11,155 have a pending winner.
+    -- One row per office, so it cannot fan out a read that is already DISTINCT ON (p.id).
+    LEFT JOIN essentials.office_pending_winner opw ON opw.office_id = o.id
     LEFT JOIN essentials.chambers ch ON ch.id = o.chamber_id
     LEFT JOIN essentials.governments g ON g.id = ch.government_id
     LEFT JOIN essentials.government_bodies gvb
@@ -1181,6 +1512,14 @@ export async function getFederalOfficials(): Promise<PoliticianFlatRecord[]> {
            COALESCE(CASE WHEN och.term_start IS NOT NULL THEN och.start_precision END, '') AS term_date_precision,
            COALESCE(p.appointment_date::text, '') AS appointment_date,
            o.id AS office_id,
+           -- CC_0458: the election result, for seats with no dated term. Person-rooted read, so the
+           -- per-person fields only: NO district_seat_group here. A seat group is a fact about a BODY
+           -- and this query is DISTINCT ON (p.id), so a group attached to one of a person's offices
+           -- would be reported for all of them.
+           to_char(opw.election_date, 'YYYY-MM-DD') AS pending_election_date,
+           opw.certainty AS pending_certainty,
+           opw.seats AS pending_seats,
+           opw.winners AS pending_winners,
            o.title AS office_title, o.representing_state, o.representing_city,
            o.voting_powers, o.representation_note,
            o.is_appointed_position, o.is_vacant, o.vacant_since,
@@ -1196,6 +1535,9 @@ export async function getFederalOfficials(): Promise<PoliticianFlatRecord[]> {
     JOIN essentials.offices o ON o.district_id = d.id
     JOIN essentials.office_current_holder och ON och.office_id = o.id
     JOIN essentials.politicians p ON p.id = och.politician_id
+    -- CC_0458. LEFT, and it must stay LEFT: 1,334 offices of 11,155 have a pending winner.
+    -- One row per office, so it cannot fan out a read that is already DISTINCT ON (p.id).
+    LEFT JOIN essentials.office_pending_winner opw ON opw.office_id = o.id
     LEFT JOIN essentials.chambers ch ON ch.id = o.chamber_id
     LEFT JOIN essentials.governments g ON g.id = ch.government_id
     LEFT JOIN essentials.government_bodies gvb

@@ -1,0 +1,168 @@
+{
+  "fips": "18027",
+  "county": "Daviess",
+  "read": "2026-11-28",
+  "website": "https://www.daviess.org",
+  "sources": {
+    "commissioners": "daviess.org/m/directory/department?did=14 (County Commissioners): \"Nathan Gabhart County Commissioner District 2\", \"T.C. Cook County Commissioner, District 1\", \"Mike Keith County Commissioner, District 3, President\"",
+    "council": "daviess.org/1189/County-Council: \"Members Tony Duncheon President / Darin Holder Council Member / Marilyn McCullough Council Member / Matt Meredith Vice President / Mike Myers Council Member / Tom Schaffer Council Member / Mike Sprinkle Council Member\" (the same seven in the directory, did=16). The page gives no districts; Mike Myers's profile (/m/directory/employee?eid=16) reads \"Mike was first elected to represent District 3 on the Daviess County Council in 2010.\"",
+    "office": "the office's staff directory page, daviess.org/m/directory/department?did=N, which names the officeholder with the office title",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"49th Judicial Circuit ( Daviess County) / Prosecutor: Abby Brown\"; the county directory agrees: daviess.org/m/directory/department?did=31: \"Abby Brown County Prosecutor\""
+  },
+  "seats": [
+    {
+      "kind": "commissioner",
+      "district": "1",
+      "holder": "T.C. Cook",
+      "alt": [
+        "Tracy (TC) Cook",
+        "Tracy Cook"
+      ],
+      "src": "commissioners"
+    },
+    {
+      "kind": "commissioner",
+      "district": "2",
+      "holder": "Nathan Gabhart",
+      "src": "commissioners"
+    },
+    {
+      "kind": "commissioner",
+      "district": "3",
+      "holder": "Mike Keith",
+      "alt": [
+        "Michael M Keith"
+      ],
+      "src": "commissioners"
+    },
+    {
+      "kind": "council",
+      "district": "3",
+      "holder": "Mike Myers",
+      "alt": [
+        "Michael R. Myers"
+      ],
+      "src": "council",
+      "quote": "real district 3: his county profile reads \"Mike was first elected to represent District 3 on the Daviess County Council in 2010.\""
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Marilyn McCullough",
+      "alt": [
+        "Marilyn J Mccullough"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Tom Schaffer",
+      "alt": [
+        "Thomas E Schaffer",
+        "Thomas Schaffer"
+      ],
+      "src": "council"
+    },
+    {
+      "kind": "council",
+      "district": "At Large",
+      "holder": "Mike Sprinkle",
+      "src": "council"
+    },
+    {
+      "kind": "assessor",
+      "holder": "Crystal Ostby",
+      "alt": [
+        "Crystal N. Ostby"
+      ],
+      "src": "office",
+      "quote": "did=17: \"Crystal Ostby County Assessor\""
+    },
+    {
+      "kind": "auditor",
+      "holder": "Jennifer Welsh",
+      "alt": [
+        "Jennifer (Jen) A. Welsh",
+        "Jen Welsh"
+      ],
+      "src": "office",
+      "quote": "did=18: \"Jennifer Welsh Auditor\""
+    },
+    {
+      "kind": "clerk",
+      "holder": "Lauren Milton",
+      "src": "office",
+      "quote": "did=21: \"Lauren Milton County Clerk\""
+    },
+    {
+      "kind": "coroner",
+      "holder": "Dr. Tyler Counsil",
+      "alt": [
+        "Tyler Counsil"
+      ],
+      "src": "office",
+      "quote": "the coroner's page, daviess.org/1220/County-Coroner, lists under Directory \"Dr. Tyler Counsil Coroner\". (The did=22 directory also lists \"Stephen Cullen County Coroner\" beside \"Dr. Tyler Counsil Coroner\"; the office page names only Counsil)"
+    },
+    {
+      "kind": "recorder",
+      "holder": "Rosetta Newton",
+      "src": "office",
+      "quote": "did=32: \"Rosetta Newton Recorder\""
+    },
+    {
+      "kind": "sheriff",
+      "holder": "Gary Allison",
+      "alt": [
+        "Gary W Allison"
+      ],
+      "src": "office",
+      "quote": "did=33: \"Gary Allison Sheriff\""
+    },
+    {
+      "kind": "surveyor",
+      "holder": "Phillip S. Gabhart",
+      "alt": [
+        "Phillip Shawn Gabhart"
+      ],
+      "src": "office",
+      "quote": "did=45: \"Phillip S. Gabhart Surveyor\""
+    },
+    {
+      "kind": "treasurer",
+      "holder": "Jamie Chapman",
+      "alt": [
+        "Jamie K Chapman"
+      ],
+      "src": "office",
+      "quote": "did=19: \"Jamie Chapman Treasurer\""
+    },
+    {
+      "kind": "prosecutor",
+      "holder": "Abby Brown",
+      "alt": [
+        "Abby Jo McKee-Brown"
+      ],
+      "how": "appointed",
+      "src": "prosecutor",
+      "quote": "IPAC and the county directory (did=31: \"Abby Brown County Prosecutor\") name Abby Brown; the 2022 winner, Dan Murrie, is now listed as \"Dan Murrie Judge Superior Court\" (did=26). Abby Jo McKee-Brown won the office on 2026-11-03"
+    }
+  ],
+  "omit": [
+    {
+      "kind": "council",
+      "district": "unknown-a",
+      "why": "the state results title this race \"County Council Member\" with no district and no county page states which district Darin Holder represents (the county page lists him without one); not created until the district is known"
+    },
+    {
+      "kind": "council",
+      "district": "unknown-b",
+      "why": "the state results title this race \"County Council Member\" with no district and no county page states which district Tony Duncheon represents (the county page lists him without one); not created until the district is known"
+    },
+    {
+      "kind": "council",
+      "district": "unknown-c",
+      "why": "the state results title this race \"County Council Member\" with no district and no county page states which district Matt Meredith represents (the county page lists him without one); not created until the district is known"
+    }
+  ]
+}

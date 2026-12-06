@@ -1,0 +1,578 @@
+{
+ "read_at": "2026-12-04",
+ "feed": "https://interactives.apelections.org/election-results/data-live/2026-11-03/results/national/{metadata,progress}.json",
+ "races": {
+  "AK-AL": {
+   "apRaceID": "20261103AK2015",
+   "officeID": "H",
+   "officeName": "U.S. House",
+   "seatNum": "1",
+   "raceCallStatus": "Called",
+   "isCertified": true,
+   "tabulationStatus": "Vote Certified",
+   "rankedChoice": true,
+   "eevp": 100,
+   "contestTotal": 287018,
+   "incumbents": [
+    {
+     "first": "Nick",
+     "last": "Begich",
+     "party": "GOP",
+     "candidateID": "70724"
+    }
+   ],
+   "candidates": [
+    {
+     "candidateID": "70724",
+     "first": "Nick",
+     "middle": null,
+     "last": "Begich",
+     "party": "GOP",
+     "voteCount": 136402,
+     "votePct": 47.52,
+     "winner": true,
+     "calledAt": "2026-11-19T02:27:11.774Z"
+    },
+    {
+     "candidateID": "177719",
+     "first": "Bill",
+     "middle": null,
+     "last": "Hill",
+     "party": "NP",
+     "voteCount": 119899,
+     "votePct": 41.77,
+     "winner": false,
+     "calledAt": null
+    },
+    {
+     "candidateID": "167001",
+     "first": "Eric",
+     "middle": null,
+     "last": "Hafner",
+     "party": "Dem",
+     "voteCount": 22734,
+     "votePct": 7.92,
+     "winner": false,
+     "calledAt": null
+    },
+    {
+     "candidateID": "62643",
+     "first": "James",
+     "middle": "C.",
+     "last": "McDermott",
+     "party": "Lib",
+     "voteCount": 7544,
+     "votePct": 2.63,
+     "winner": false,
+     "calledAt": null
+    },
+    {
+     "candidateID": "100008",
+     "first": null,
+     "middle": null,
+     "last": "Total Write-ins",
+     "party": "Oth",
+     "voteCount": 439,
+     "votePct": 0.15,
+     "winner": false,
+     "calledAt": null
+    }
+   ]
+  },
+  "NC-10": {
+   "apRaceID": "20261103NC35391",
+   "officeID": "H",
+   "officeName": "U.S. House",
+   "seatNum": "10",
+   "raceCallStatus": "Called",
+   "isCertified": false,
+   "tabulationStatus": "Gathering Certified Results",
+   "rankedChoice": false,
+   "eevp": 99,
+   "contestTotal": 295373,
+   "incumbents": [
+    {
+     "first": "Pat",
+     "last": "Harrigan",
+     "party": "GOP",
+     "candidateID": "70312"
+    }
+   ],
+   "candidates": [
+    {
+     "candidateID": "70312",
+     "first": "Pat",
+     "middle": null,
+     "last": "Harrigan",
+     "party": "GOP",
+     "voteCount": 146589,
+     "votePct": 49.63,
+     "winner": true,
+     "calledAt": "2026-11-20T21:37:25.276Z"
+    },
+    {
+     "candidateID": "169338",
+     "first": "Ashley",
+     "middle": null,
+     "last": "Bell",
+     "party": "Dem",
+     "voteCount": 144073,
+     "votePct": 48.78,
+     "winner": false,
+     "calledAt": null
+    },
+    {
+     "candidateID": "166373",
+     "first": "Steven",
+     "middle": null,
+     "last": "Feldman",
+     "party": "Lib",
+     "voteCount": 4711,
+     "votePct": 1.59,
+     "winner": false,
+     "calledAt": null
+    }
+   ]
+  },
+  "NC-05": {
+   "apRaceID": "20261103NC35388",
+   "officeID": "H",
+   "officeName": "U.S. House",
+   "seatNum": "5",
+   "raceCallStatus": "Called",
+   "isCertified": false,
+   "tabulationStatus": "Gathering Certified Results",
+   "rankedChoice": false,
+   "eevp": 99,
+   "contestTotal": 286786,
+   "incumbents": [
+    {
+     "first": "Virginia",
+     "last": "Foxx",
+     "party": "GOP",
+     "candidateID": "1877"
+    }
+   ],
+   "candidates": [
+    {
+     "candidateID": "136990",
+     "first": "Chuck",
+     "middle": null,
+     "last": "Hubbard",
+     "party": "Dem",
+     "voteCount": 139769,
+     "votePct": 48.74,
+     "winner": true,
+     "calledAt": "2026-11-22T17:44:07.768Z"
+    },
+    {
+     "candidateID": "1877",
+     "first": "Virginia",
+     "middle": null,
+     "last": "Foxx",
+     "party": "GOP",
+     "voteCount": 139439,
+     "votePct": 48.62,
+     "winner": false,
+     "calledAt": null
+    },
+    {
+     "candidateID": "175082",
+     "first": "Robert",
+     "middle": "B.",
+     "last": "Luffman",
+     "party": "Lib",
+     "voteCount": 7578,
+     "votePct": 2.64,
+     "winner": false,
+     "calledAt": null
+    }
+   ]
+  },
+  "TN-04": {
+   "apRaceID": "20261103TN43011",
+   "officeID": "H",
+   "officeName": "U.S. House",
+   "seatNum": "4",
+   "raceCallStatus": "Called",
+   "isCertified": true,
+   "tabulationStatus": "Vote Certified",
+   "rankedChoice": false,
+   "eevp": 100,
+   "contestTotal": 195790,
+   "incumbents": [
+    {
+     "first": "Scott",
+     "last": "DesJarlais",
+     "party": "GOP",
+     "candidateID": "61091"
+    }
+   ],
+   "candidates": [
+    {
+     "candidateID": "164959",
+     "first": "Victoria",
+     "middle": null,
+     "last": "Broderick",
+     "party": "Dem",
+     "voteCount": 95722,
+     "votePct": 48.89,
+     "winner": true,
+     "calledAt": "2026-11-24T17:12:29.993Z"
+    },
+    {
+     "candidateID": "61091",
+     "first": "Scott",
+     "middle": null,
+     "last": "DesJarlais",
+     "party": "GOP",
+     "voteCount": 95363,
+     "votePct": 48.71,
+     "winner": false,
+     "calledAt": null
+    },
+    {
+     "candidateID": "178784",
+     "first": "Jacob",
+     "middle": "Kristopher",
+     "last": "Anders",
+     "party": "Ind",
+     "voteCount": 2836,
+     "votePct": 1.45,
+     "winner": false,
+     "calledAt": null
+    },
+    {
+     "candidateID": "70868",
+     "first": "Clay",
+     "middle": null,
+     "last": "Faircloth",
+     "party": "Ind",
+     "voteCount": 1855,
+     "votePct": 0.95,
+     "winner": false,
+     "calledAt": null
+    },
+    {
+     "candidateID": "100008",
+     "first": null,
+     "middle": null,
+     "last": "Total Write-ins",
+     "party": "Oth",
+     "voteCount": 14,
+     "votePct": 0.01,
+     "winner": false,
+     "calledAt": null
+    }
+   ]
+  },
+  "MN-01": {
+   "apRaceID": "20261103MN24007",
+   "officeID": "H",
+   "officeName": "U.S. House",
+   "seatNum": "1",
+   "raceCallStatus": "Called",
+   "isCertified": false,
+   "tabulationStatus": "Gathering Certified Results",
+   "rankedChoice": false,
+   "eevp": 98.73,
+   "contestTotal": 325991,
+   "incumbents": [
+    {
+     "first": "Brad",
+     "last": "Finstad",
+     "party": "GOP",
+     "candidateID": "55192"
+    }
+   ],
+   "candidates": [
+    {
+     "candidateID": "177170",
+     "first": "Jake",
+     "middle": null,
+     "last": "Johnson",
+     "party": "Dem",
+     "voteCount": 163154,
+     "votePct": 50.05,
+     "winner": true,
+     "calledAt": "2026-12-04T00:54:52.133Z"
+    },
+    {
+     "candidateID": "55192",
+     "first": "Brad",
+     "middle": null,
+     "last": "Finstad",
+     "party": "GOP",
+     "voteCount": 162837,
+     "votePct": 49.95,
+     "winner": false,
+     "calledAt": null
+    },
+    {
+     "candidateID": "100008",
+     "first": null,
+     "middle": null,
+     "last": "Total Write-ins",
+     "party": "Oth",
+     "voteCount": 0,
+     "votePct": 0,
+     "winner": false,
+     "calledAt": null
+    }
+   ]
+  },
+  "LA-05": {
+   "apRaceID": "20261103LA20560",
+   "officeID": "H",
+   "officeName": "U.S. House",
+   "seatNum": "5",
+   "raceCallStatus": "Runoff",
+   "isCertified": true,
+   "tabulationStatus": "Vote Certified",
+   "rankedChoice": false,
+   "eevp": 100,
+   "contestTotal": 227923,
+   "incumbents": [
+    {
+     "first": "Julia",
+     "last": "Letlow",
+     "party": "GOP",
+     "candidateID": "69687"
+    }
+   ],
+   "candidates": [
+    {
+     "candidateID": "72453",
+     "first": "Patricia",
+     "middle": null,
+     "last": "Moore",
+     "party": "Dem",
+     "voteCount": 40786,
+     "votePct": 17.89,
+     "winner": false,
+     "calledAt": "2026-11-04T05:46:10.665Z"
+    },
+    {
+     "candidateID": "72460",
+     "first": "Gabe",
+     "middle": null,
+     "last": "Firment",
+     "party": "GOP",
+     "voteCount": 39126,
+     "votePct": 17.17,
+     "winner": false,
+     "calledAt": "2026-11-04T05:46:26.772Z"
+    },
+    {
+     "candidateID": "172911",
+     "first": "Misti",
+     "middle": null,
+     "last": "Cordell",
+     "party": "GOP",
+     "voteCount": 33371,
+     "votePct": 14.64,
+     "winner": false,
+     "calledAt": null
+    },
+    {
+     "candidateID": "178736",
+     "first": "Michael",
+     "middle": null,
+     "last": "Echols",
+     "party": "GOP",
+     "voteCount": 32905,
+     "votePct": 14.44,
+     "winner": false,
+     "calledAt": null
+    },
+    {
+     "candidateID": "72421",
+     "first": "Stewart",
+     "middle": null,
+     "last": "Cathey",
+     "party": "GOP",
+     "voteCount": 28168,
+     "votePct": 12.36,
+     "winner": false,
+     "calledAt": null
+    },
+    {
+     "candidateID": "178737",
+     "first": "Antonio",
+     "middle": null,
+     "last": "Wilson",
+     "party": "Dem",
+     "voteCount": 27373,
+     "votePct": 12.01,
+     "winner": false,
+     "calledAt": null
+    },
+    {
+     "candidateID": "172909",
+     "first": "Dan",
+     "middle": null,
+     "last": "McKay",
+     "party": "Dem",
+     "voteCount": 16051,
+     "votePct": 7.04,
+     "winner": false,
+     "calledAt": null
+    },
+    {
+     "candidateID": "172912",
+     "first": "Austin",
+     "middle": null,
+     "last": "Magee",
+     "party": "GOP",
+     "voteCount": 7910,
+     "votePct": 3.47,
+     "winner": false,
+     "calledAt": null
+    },
+    {
+     "candidateID": "67930",
+     "first": "Oscar",
+     "middle": null,
+     "last": "Dantzler",
+     "party": "GOP",
+     "voteCount": 2233,
+     "votePct": 0.98,
+     "winner": false,
+     "calledAt": null
+    }
+   ]
+  },
+  "LA-06": {
+   "apRaceID": "20261103LA20561",
+   "officeID": "H",
+   "officeName": "U.S. House",
+   "seatNum": "6",
+   "raceCallStatus": "Runoff",
+   "isCertified": true,
+   "tabulationStatus": "Vote Certified",
+   "rankedChoice": false,
+   "eevp": 100,
+   "contestTotal": 262712,
+   "incumbents": [
+    {
+     "first": "Cleo",
+     "last": "Fields",
+     "party": "Dem",
+     "candidateID": "54406"
+    }
+   ],
+   "candidates": [
+    {
+     "candidateID": "72526",
+     "first": "Chauna",
+     "middle": null,
+     "last": "Banks",
+     "party": "Dem",
+     "voteCount": 51004,
+     "votePct": 19.41,
+     "winner": false,
+     "calledAt": "2026-11-09T19:07:12.152Z"
+    },
+    {
+     "candidateID": "72403",
+     "first": "Blake",
+     "middle": null,
+     "last": "Miguez",
+     "party": "GOP",
+     "voteCount": 50376,
+     "votePct": 19.18,
+     "winner": false,
+     "calledAt": "2026-11-09T19:07:32.705Z"
+    },
+    {
+     "candidateID": "72378",
+     "first": "Rick",
+     "middle": null,
+     "last": "Edmonds",
+     "party": "GOP",
+     "voteCount": 49420,
+     "votePct": 18.81,
+     "winner": false,
+     "calledAt": null
+    },
+    {
+     "candidateID": "172908",
+     "first": "Lindsay",
+     "middle": null,
+     "last": "Garcia",
+     "party": "Dem",
+     "voteCount": 33632,
+     "votePct": 12.8,
+     "winner": false,
+     "calledAt": null
+    },
+    {
+     "candidateID": "178739",
+     "first": "Stephen",
+     "middle": null,
+     "last": "Wagley",
+     "party": "GOP",
+     "voteCount": 28239,
+     "votePct": 10.75,
+     "winner": false,
+     "calledAt": null
+    },
+    {
+     "candidateID": "178738",
+     "first": "Patrick",
+     "middle": null,
+     "last": "Forbes",
+     "party": "Dem",
+     "voteCount": 23869,
+     "votePct": 9.09,
+     "winner": false,
+     "calledAt": null
+    },
+    {
+     "candidateID": "172915",
+     "first": "Larry",
+     "middle": null,
+     "last": "Davis",
+     "party": "GOP",
+     "voteCount": 11388,
+     "votePct": 4.33,
+     "winner": false,
+     "calledAt": null
+    },
+    {
+     "candidateID": "72537",
+     "first": "Monique",
+     "middle": null,
+     "last": "Appeaning",
+     "party": "GOP",
+     "voteCount": 8139,
+     "votePct": 3.1,
+     "winner": false,
+     "calledAt": null
+    },
+    {
+     "candidateID": "50640",
+     "first": "Rufus",
+     "middle": null,
+     "last": "Craig",
+     "party": "Lib",
+     "voteCount": 3478,
+     "votePct": 1.32,
+     "winner": false,
+     "calledAt": null
+    },
+    {
+     "candidateID": "172913",
+     "first": "Michael",
+     "middle": null,
+     "last": "Mebruer",
+     "party": "GOP",
+     "voteCount": 3167,
+     "votePct": 1.21,
+     "winner": false,
+     "calledAt": null
+    }
+   ]
+  }
+ }
+}

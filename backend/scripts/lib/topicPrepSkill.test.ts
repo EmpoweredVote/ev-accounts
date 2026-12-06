@@ -75,7 +75,9 @@ describe('season-topic-prep Stage 5', () => {
 describe('season-topic-prep companion files', () => {
   const files = ['SKILL.md', 'STAGE4-RECIPE.md', 'SOURCE-STORE.md', 'ADVERSARIAL-CHECK.md', 'RULINGS.md',
     'templates/drafter-prompt.md', 'templates/BRIEF-census-local.md', 'templates/BRIEF-census-state.md', 'templates/BRIEF-stage1.md',
-    'STAGE5.md', 'templates/BRIEF-stage5-find.md', 'templates/stage5-coder-prompt.md', 'templates/stage5-theme-prompt.md'];
+    'STAGE5.md', 'templates/BRIEF-stage5-find.md', 'templates/stage5-coder-prompt.md', 'templates/stage5-theme-prompt.md',
+    'reference/settings-and-commands.md', 'reference/stage0a-audit.md', 'reference/source-path.md', 'reference/stage0-census.md',
+    'reference/stage1-2-test-set-and-drafts.md', 'reference/stage3-seatability.md', 'reference/monday-and-tracker.md'];
 
   it('every npm script any of them names exists, and every link resolves', () => {
     const scripts = JSON.parse(readFileSync(join(backendDir, 'package.json'), 'utf8')).scripts as Record<string, string>;
@@ -163,7 +165,7 @@ describe('season-topic-prep local commands match the CLIs they call', () => {
   // Every `npm run local:<name>` line in the Stage L documents is checked against the flag list the CLI's own
   // parser uses (local-inventory/cliFlags.ts): no flag the CLI does not accept, none it requires left out
   // (a required flag shown only inside [optional] brackets counts as left out).
-  const docs = ['LOCAL.md', 'SKILL.md', 'templates/BRIEF-inventory-local.md', 'templates/BRIEF-second-reader-local.md', 'templates/BRIEF-census-local.md'];
+  const docs = ['LOCAL.md', 'SKILL.md', 'reference/settings-and-commands.md', 'templates/BRIEF-inventory-local.md', 'templates/BRIEF-second-reader-local.md', 'templates/BRIEF-census-local.md'];
   const commands = docs.flatMap((f) => {
     const md = read(f).replace(/\\\n\s*/g, ' ');
     return [...md.matchAll(/npm run (local:[a-z0-9-]+) --prefix backend -- ([^`\n]*)/g)].map((m) => ({ f, cli: m[1], tail: m[2].replace(/\s*\|.*$/, '') }));

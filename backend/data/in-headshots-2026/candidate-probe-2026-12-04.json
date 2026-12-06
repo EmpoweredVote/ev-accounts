@@ -1,0 +1,400 @@
+{
+ "Hammond": [
+  {
+   "url": "https://www.gohammond.com/city-council/",
+   "final": "https://www.gohammond.com/departments/city-council/",
+   "status": 200,
+   "bytes": 299202,
+   "imgs": 25,
+   "named": 10
+  },
+  {
+   "url": "https://www.gohammond.com/mayors-office/",
+   "final": "https://www.gohammond.com/departments/mayors-office/",
+   "status": 200,
+   "bytes": 283892,
+   "imgs": 17,
+   "named": 1
+  }
+ ],
+ "Kokomo": [
+  {
+   "url": "https://www.cityofkokomo.org/departments/common_council/index.php",
+   "final": "https://www.cityofkokomo.org/departments/common_council/index.php",
+   "status": 200,
+   "bytes": 37712,
+   "imgs": 16,
+   "named": 10
+  },
+  {
+   "url": "https://www.cityofkokomo.org/departments/common_council/council_members.php",
+   "final": "https://www.cityofkokomo.org/departments/common_council/council_members.php",
+   "status": 200,
+   "bytes": 39896,
+   "imgs": 27,
+   "named": 9
+  }
+ ],
+ "Lafayette": [
+  {
+   "url": "https://www.lafayette.in.gov/178/City-Council",
+   "final": "https://www.lafayette.in.gov/178/City-Council",
+   "status": 404,
+   "bytes": 89898,
+   "imgs": 9,
+   "named": 0
+  },
+  {
+   "url": "https://www.lafayette.in.gov/160/City-Council",
+   "final": "https://www.lafayette.in.gov/160/City-Council",
+   "status": 404,
+   "bytes": 89898,
+   "imgs": 9,
+   "named": 0
+  }
+ ],
+ "Elkhart": [
+  {
+   "url": "https://www.elkhartindiana.org/government/city-council",
+   "final": "https://www.cityofelkhartin.gov/government/city-council",
+   "status": 404,
+   "bytes": 33252,
+   "imgs": 1,
+   "named": 0
+  },
+  {
+   "url": "https://www.coei.org/government/city-council",
+   "final": "https://www.coei.org/government/city-council",
+   "status": 403,
+   "bytes": 5869,
+   "imgs": 0,
+   "named": 0
+  }
+ ],
+ "Greenwood": [
+  {
+   "url": "https://www.greenwood.in.gov/department/index.php?structureid=22",
+   "final": "https://www.greenwood.in.gov/department/index.php?structureid=22",
+   "status": 200,
+   "bytes": 48242,
+   "imgs": 62,
+   "named": 0
+  },
+  {
+   "url": "https://www.greenwood.in.gov/egov/apps/document/center.egov",
+   "final": "https://www.greenwood.in.gov/egov/apps/document/center.egov",
+   "status": 200,
+   "bytes": 88030,
+   "imgs": 54,
+   "named": 0
+  }
+ ],
+ "Jeffersonville": [
+  {
+   "url": "https://www.cityofjeff.net/city-council/",
+   "error": "fetch failed"
+  },
+  {
+   "url": "https://www.cityofjeff.net/government/city-council/",
+   "error": "fetch failed"
+  }
+ ],
+ "South Bend": [
+  {
+   "url": "https://southbendin.gov/common-council/",
+   "final": "https://southbendin.gov/department/common-council/",
+   "status": 200,
+   "bytes": 225680,
+   "imgs": 1,
+   "named": 1
+  },
+  {
+   "url": "https://southbendin.gov/government/common-council/",
+   "final": "https://southbendin.gov/department/common-council/",
+   "status": 200,
+   "bytes": 225680,
+   "imgs": 1,
+   "named": 1
+  }
+ ],
+ "Terre Haute": [
+  {
+   "url": "https://www.terrehaute.in.gov/city-council",
+   "final": "https://www.terrehaute.in.gov/city-council",
+   "status": 404,
+   "bytes": 117131,
+   "imgs": 20,
+   "named": 1
+  },
+  {
+   "url": "https://www.terrehaute.in.gov/government/city-council",
+   "final": "https://www.terrehaute.in.gov/government/city-council",
+   "status": 404,
+   "bytes": 117175,
+   "imgs": 20,
+   "named": 1
+  }
+ ],
+ "Muncie": [
+  {
+   "url": "https://www.cityofmuncie.com/departments/city-council/",
+   "final": "https://www.muncie.in.gov/departments/city-council/",
+   "status": 404,
+   "bytes": 4148,
+   "imgs": 0,
+   "named": 0
+  },
+  {
+   "url": "https://www.cityofmuncie.com/city-council/",
+   "final": "https://www.muncie.in.gov/city-council/",
+   "status": 404,
+   "bytes": 4148,
+   "imgs": 0,
+   "named": 0
+  }
+ ],
+ "Evansville": [
+  {
+   "url": "https://www.evansvillegov.org/city/topic/index.php?topicid=96&structureid=15",
+   "final": "https://www.evansvillegov.org/city/topic/index.php?topicid=96&structureid=15",
+   "status": 200,
+   "bytes": 12372,
+   "imgs": 7,
+   "named": 0
+  },
+  {
+   "url": "https://www.evansvillegov.org/city/department/index.php?structureid=15",
+   "final": "https://www.evansvillegov.org/city/department/index.php?structureid=15",
+   "status": 200,
+   "bytes": 26348,
+   "imgs": 8,
+   "named": 1
+  }
+ ],
+ "Mishawaka": [
+  {
+   "url": "https://mishawaka.in.gov/common-council/",
+   "final": "https://mishawaka.in.gov/common-council/",
+   "status": 404,
+   "bytes": 183981,
+   "imgs": 5,
+   "named": 0
+  },
+  {
+   "url": "https://mishawaka.in.gov/government/common-council/",
+   "final": "https://mishawaka.in.gov/government/common-council/",
+   "status": 404,
+   "bytes": 184030,
+   "imgs": 5,
+   "named": 0
+  }
+ ],
+ "Michigan City": [
+  {
+   "url": "https://emichigancity.com/departments/common-council/",
+   "final": "https://michigancityin.gov/city-event/common-council-executive-session/",
+   "status": 200,
+   "bytes": 364988,
+   "imgs": 6,
+   "named": 0
+  },
+  {
+   "url": "https://emichigancity.com/common-council/",
+   "final": "https://michigancityin.gov/city-event/common-council-executive-session/",
+   "status": 200,
+   "bytes": 364988,
+   "imgs": 6,
+   "named": 0
+  }
+ ],
+ "New Albany": [
+  {
+   "url": "https://www.cityofnewalbany.com/city-council",
+   "final": "https://cityofnewalbany.com/city-council/",
+   "status": 200,
+   "bytes": 129420,
+   "imgs": 2,
+   "named": 9
+  },
+  {
+   "url": "https://www.cityofnewalbany.com/government/city-council",
+   "final": "https://cityofnewalbany.com/city-council/",
+   "status": 200,
+   "bytes": 129420,
+   "imgs": 2,
+   "named": 9
+  }
+ ],
+ "Lawrence": [
+  {
+   "url": "https://www.cityoflawrence.org/common-council",
+   "final": "https://www.cityoflawrence.org/common-council",
+   "status": 200,
+   "bytes": 85717,
+   "imgs": 10,
+   "named": 11
+  },
+  {
+   "url": "https://www.cityoflawrence.org/government/common-council",
+   "final": "https://www.cityoflawrence.org/government/common-council",
+   "status": 404,
+   "bytes": 79444,
+   "imgs": 9,
+   "named": 10
+  }
+ ],
+ "Westfield": [
+  {
+   "url": "https://www.westfield.in.gov/government/city-council",
+   "final": "https://www.westfieldin.gov/government/city-council",
+   "status": 404,
+   "bytes": 81860,
+   "imgs": 8,
+   "named": 0
+  },
+  {
+   "url": "https://www.westfield.in.gov/departments/city_council/index.php",
+   "final": "https://www.westfieldin.gov/departments/city_council/index.php",
+   "status": 404,
+   "bytes": 81871,
+   "imgs": 8,
+   "named": 0
+  }
+ ],
+ "Goshen": [
+  {
+   "url": "https://goshenindiana.org/city-council",
+   "final": "https://goshen.in.gov/government/city-council/",
+   "status": 200,
+   "bytes": 231394,
+   "imgs": 4,
+   "named": 7
+  },
+  {
+   "url": "https://goshenindiana.org/departments/city-council",
+   "final": "https://goshen.in.gov/government/city-council/",
+   "status": 200,
+   "bytes": 231394,
+   "imgs": 4,
+   "named": 7
+  }
+ ],
+ "Warsaw": [
+  {
+   "url": "https://www.warsaw.in.gov/160/Common-Council",
+   "final": "https://www.warsaw.in.gov/m/directory/department?did=14",
+   "status": 200,
+   "bytes": 100067,
+   "imgs": 9,
+   "named": 0
+  },
+  {
+   "url": "https://www.warsaw.in.gov/government/common-council",
+   "final": "https://www.warsaw.in.gov/government/common-council",
+   "status": 404,
+   "bytes": 94947,
+   "imgs": 10,
+   "named": 0
+  }
+ ],
+ "Jasper": [
+  {
+   "url": "https://www.jasperindiana.gov/common-council",
+   "final": "https://www.jasperindiana.gov/common-council",
+   "status": 404,
+   "bytes": 4148,
+   "imgs": 0,
+   "named": 0
+  },
+  {
+   "url": "https://www.jasperindiana.gov/government/common-council",
+   "final": "https://www.jasperindiana.gov/government/common-council",
+   "status": 404,
+   "bytes": 4148,
+   "imgs": 0,
+   "named": 0
+  }
+ ],
+ "Greensburg": [
+  {
+   "url": "https://www.greensburgcity.com/city-council",
+   "error": "fetch failed"
+  },
+  {
+   "url": "https://www.greensburgcity.com/government/city-council",
+   "error": "fetch failed"
+  }
+ ],
+ "Bluffton": [
+  {
+   "url": "https://www.blufftonindiana.net/city-council",
+   "final": "https://www.blufftonindiana.net/city-council",
+   "status": 404,
+   "bytes": 72841,
+   "imgs": 4,
+   "named": 0
+  },
+  {
+   "url": "https://www.blufftonindiana.net/government/city-council",
+   "final": "https://www.blufftonindiana.net/government/city-council",
+   "status": 404,
+   "bytes": 72852,
+   "imgs": 4,
+   "named": 0
+  }
+ ],
+ "Beech Grove": [
+  {
+   "url": "https://www.beechgrove.com/city-council",
+   "final": "https://www.beechgrove.com/city-council",
+   "status": 404,
+   "bytes": 102077,
+   "imgs": 5,
+   "named": 0
+  },
+  {
+   "url": "https://www.beechgrove.com/government/city-council",
+   "final": "https://www.beechgrove.com/government/city-council",
+   "status": 404,
+   "bytes": 102077,
+   "imgs": 5,
+   "named": 0
+  }
+ ],
+ "New Haven": [
+  {
+   "url": "https://www.newhaven.in.gov/city-council",
+   "final": "https://www.newhaven.in.gov/city-council",
+   "status": 404,
+   "bytes": 103804,
+   "imgs": 12,
+   "named": 0
+  },
+  {
+   "url": "https://www.newhaven.in.gov/government/city-council",
+   "final": "https://www.newhaven.in.gov/government/city-council",
+   "status": 404,
+   "bytes": 103815,
+   "imgs": 12,
+   "named": 0
+  }
+ ],
+ "Gary": [
+  {
+   "url": "https://gary.gov/common-council/",
+   "final": "https://www.gary.gov/common-council",
+   "status": 404,
+   "bytes": 15514,
+   "imgs": 3,
+   "named": 0
+  },
+  {
+   "url": "https://www.garycommoncouncil.org/",
+   "final": "https://garycommoncouncil.org/",
+   "status": 200,
+   "bytes": 146520,
+   "imgs": 23,
+   "named": 0
+  }
+ ]
+}

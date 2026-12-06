@@ -1,25 +1,19 @@
 import { useState, useMemo, useEffect, useRef } from 'react';
 import { useNavigate, Link } from 'react-router';
 import { apiFetch } from '../lib/api';
-import { getValidRedirect, validateRedirectUrl } from '../lib/redirect';
-import {
-  workosEnabled,
-  authkitOnly,
-  embeddedAuthEnabled,
-  startWorkosSignIn,
-  completeWorkosLogin,
-  consumeWorkosRedirectState,
-} from '../lib/workosAuth';
+import { getValidRedirect } from '../lib/redirect';
+import { workosEnabled, authkitOnly } from '../lib/workosAuth';
 import { useAuthStore, type User } from '../store/authStore';
 import { AuthPageLayout } from '../components/AuthPageLayout';
 import { AuthCard } from '../components/AuthCard';
 import { AuthInput } from '../components/AuthInput';
 import { PrimaryButton } from '../components/PrimaryButton';
 
-// Under VITE_EMBEDDED_AUTH the headless form lives on the central login app,
-// not here — sign-in (and the auto-forward below) navigate there instead of
-// calling the hosted AuthKit SDK path. The shared `.empowered.vote` cookie
-// plus the existing `?redirect=` handoff bring the user back here logged in.
+// WorkOS sign-in lives on the central login app, not here — sign-in (and the
+// auto-forward below) navigate there. The hub sets the shared `.empowered.vote`
+// cookie and sends the visitor back to `?redirect=`, signed in. The hosted
+// AuthKit redirect this page used to offer when VITE_EMBEDDED_AUTH was off was
+// removed on 2026-11-30 (audit F6-05): it set no API cookie.
 // Defaults to the prod login hub; VITE_LOGIN_ORIGIN overrides it (build-time)
 // so a staging app can point at a staging login hub for cross-app SSO testing.
 const LOGIN_ORIGIN = import.meta.env.VITE_LOGIN_ORIGIN || 'https://login.empowered.vote';
@@ -51,93 +45,21 @@ export default function LoginPage({ allowClassic = false }: { allowClassic?: boo
   // Parse redirect URL once on mount — do NOT re-parse on every render
   const redirectUrl = useMemo(() => getValidRedirect(), []);
 
-  // WorkOS AuthKit return leg (decision 0002): the hosted page redirects back
-  // here with ?code=. The redirect target round-trips through OAuth state and
-  // is UNTRUSTED, so it goes through the same allowlist as ?redirect=. Note:
-  // the WorkOS path never appends the #access_token fragment — that handoff
-  // belongs to the classic flow only.
-  const [workosCompleting, setWorkosCompleting] = useState(
-    () => workosEnabled && new URLSearchParams(window.location.search).has('code')
-  );
-  const workosCallbackStarted = useRef(false);
-
-  useEffect(() => {
-    if (!workosCompleting || workosCallbackStarted.current) return;
-    workosCallbackStarted.current = true; // StrictMode re-runs effects — exchange once
-    (async () => {
-      try {
-        const state = await consumeWorkosRedirectState();
-        const token = await completeWorkosLogin();
-        useAuthStore.setState({ accessToken: token });
-        const me = await apiFetch<MeResponse>('/account/me');
-        const user: User = {
-          id: me.id,
-          email: me.email,
-          tier: me.tier,
-          displayName: me.display_name,
-          completedOnboarding: me.completed_onboarding,
-          locationConsent: me.location_consent,
-        };
-        setAuth(useAuthStore.getState().accessToken ?? token, user);
-        const target = validateRedirectUrl(
-          typeof state?.redirect === 'string' ? state.redirect : null
-        );
-        if (target) {
-          window.location.href = target;
-        } else {
-          navigate('/');
-        }
-      } catch (err) {
-        setError(err instanceof Error ? err.message : 'Sign-in failed');
-        setWorkosCompleting(false);
-      }
-    })();
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []);
-
-  async function handleWorkosSignIn() {
-    if (embeddedAuthEnabled) {
-      const back = redirectUrl ?? window.location.origin;
-      window.location.href = `${LOGIN_ORIGIN}/login?redirect=${encodeURIComponent(back)}`;
-      return;
-    }
-    setError('');
-    try {
-      await startWorkosSignIn(redirectUrl ? { redirect: redirectUrl } : undefined);
-    } catch (err) {
-      setError(err instanceof Error ? err.message : 'Could not start sign-in');
-    }
+  function goToHub() {
+    const back = redirectUrl ?? window.location.origin;
+    window.location.href = `${LOGIN_ORIGIN}/login?redirect=${encodeURIComponent(back)}`;
   }
 
   // Auto-forward (decision 0002): under AuthKit-only the classic form is hidden
-  // and AuthKit's hosted page offers sign-in AND sign-up, so this landing is a
-  // redundant click. Skip straight to AuthKit — except on /login/classic
-  // (allowClassic) and except while completing a ?code= callback.
-  const [autoForwarding, setAutoForwarding] = useState(
-    () =>
-      authkitOnly &&
-      !allowClassic &&
-      !(workosEnabled && new URLSearchParams(window.location.search).has('code'))
-  );
+  // and the hub offers sign-in AND sign-up, so this landing is a redundant
+  // click. Skip straight to the hub — except on /login/classic (allowClassic).
+  const autoForwarding = authkitOnly && !allowClassic;
   const autoForwardStarted = useRef(false);
 
   useEffect(() => {
     if (!autoForwarding || autoForwardStarted.current) return;
     autoForwardStarted.current = true;
-    if (embeddedAuthEnabled) {
-      const back = redirectUrl ?? window.location.origin;
-      window.location.href = `${LOGIN_ORIGIN}/login?redirect=${encodeURIComponent(back)}`;
-      return;
-    }
-    (async () => {
-      try {
-        await startWorkosSignIn(redirectUrl ? { redirect: redirectUrl } : undefined);
-      } catch (err) {
-        // AuthKit unreachable — fall back to the full landing.
-        setError(err instanceof Error ? err.message : 'Could not start sign-in');
-        setAutoForwarding(false);
-      }
-    })();
+    goToHub();
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
@@ -162,8 +84,10 @@ export default function LoginPage({ allowClassic = false }: { allowClassic?: boo
       };
       setAuth(access_token, user);
       if (redirectUrl) {
-        // Redirect to calling app with token in hash fragment
-        window.location.href = `${redirectUrl}#access_token=${access_token}`;
+        // The plain target, never `#access_token=`: the calling app restores
+        // sign-in from the cookie /auth/login just set, and page analytics
+        // recorded the address with the token in it (audit F6-05).
+        window.location.href = redirectUrl;
       } else {
         navigate('/');
       }
@@ -234,15 +158,14 @@ export default function LoginPage({ allowClassic = false }: { allowClassic?: boo
               {!showClassic && error && <p className="text-ev-red text-sm">{error}</p>}
               <button
                 type="button"
-                onClick={handleWorkosSignIn}
-                disabled={workosCompleting}
+                onClick={goToHub}
                 className={
                   showClassic
                     ? 'w-full py-3 px-4 bg-transparent border border-ev-teal-light text-ev-teal-light hover:bg-ev-teal-light/10 disabled:opacity-60 font-semibold rounded-lg text-sm transition-colors'
                     : 'w-full py-3 px-4 bg-ev-teal-light text-ev-black hover:bg-ev-teal-light/90 disabled:opacity-60 font-semibold rounded-lg text-sm transition-colors'
                 }
               >
-                {workosCompleting ? 'Completing sign-in…' : showClassic ? 'Sign in with the new login (beta)' : 'Sign in'}
+                {showClassic ? 'Sign in with the new login (beta)' : 'Sign in'}
               </button>
             </div>
           )}

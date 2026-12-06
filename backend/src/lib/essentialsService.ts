@@ -35,6 +35,7 @@
  *   - experiences: politician_id FK, title, organization, type, start, end
  */
 
+import { NOT_FULL_BODY_SQL } from './committeeFilters.js';
 import { pool } from './db.js';
 import { cache } from './cache.js';
 import { geocodeAddress, GeocodingError } from './geocodingService.js';
@@ -66,6 +67,12 @@ import {
   buildDistrictQuery,
   buildStatewideQuery,
 } from './districtQueries.js';
+import {
+  mapTransitionFields,
+  BLANK_TRANSITION_FIELDS,
+  type PendingWinner,
+  type SeatGroup,
+} from './transitionDisplay.js';
 import { PHOTO_RESTRICTION_SELECT_SQL, type PhotoRestriction } from './photoRestriction.js';
 import { PHOTO_CREDIT_SELECT_SQL, type PhotoCredit } from './photoCredit.js';
 import { IS_INCUMBENT_SELECT_SQL } from './incumbency.js';
@@ -158,6 +165,26 @@ export interface PoliticianFlatRecord {
   incoming_holder_id: string | null;
   incoming_holder_name: string | null;
   incoming_on: string | null;
+  /**
+   * Who WON this seat's last election, for the 1,334 seats that have no dated term at all
+   * (CC_0458). Null whenever `incoming_on` is set: the two views are disjoint, a dated term is
+   * the stronger fact, and an office never offers both.
+   *
+   * 🔴 A RESULT IS NOT A TERM. `incoming_on` says when someone takes office; this says only that
+   * they won a count. The renderer must label it as an election result and must never render it
+   * as a term or imply a date we do not have. `certainty` carries how settled the count is —
+   * 'called' is a projection that a canvass can still reverse.
+   */
+  pending_winner: PendingWinner | null;
+  /**
+   * The three counts for this seat's (district, chamber), so a multi-seat body can be shown as a
+   * group rather than as siblings that each know part of the story (CC_0458).
+   *
+   * ⚠ Null on every PERSON-rooted read — the `?q=` list, the browse paths, `/politicians`. Those
+   * fan out one row per office a person holds, which is the wrong direction to carry a fact about
+   * a body. Only the office-rooted address and coordinate paths populate it.
+   */
+  seat_group: SeatGroup | null;
   external_id: number | null;
   first_name: string;
   middle_initial: string;
@@ -349,7 +376,7 @@ async function batchFetchCommittees(
             COALESCE(c.name, '') AS name,
             COALESCE(m.role, 'Member') AS position
      FROM essentials.legislative_committee_memberships m
-     JOIN essentials.legislative_committees c ON c.id = m.committee_id
+     JOIN essentials.legislative_committees c ON c.id = m.committee_id AND ${NOT_FULL_BODY_SQL}
      WHERE m.politician_id = ANY($1)
      ORDER BY m.is_current DESC, c.name ASC`,
     [ids]
@@ -467,6 +494,19 @@ export async function getPoliticiansFlatList(
            ont.politician_id AS incoming_holder_id,
            inc.full_name AS incoming_holder_name,
            to_char(ont.term_start, 'YYYY-MM-DD') AS incoming_on,
+           -- CC_0458: the election result, for the 1,334 seats with no dated term. Different
+           -- claim, different fields: incoming_on is when somebody TAKES OFFICE, these say only
+           -- that they won a count, and 1,943 of the 1,945 November winners are merely 'called'.
+           -- This endpoint and the address paths must agree -- that is the whole lesson of the
+           -- CC_0341 incident above, where /politicians carried the successor and an address
+           -- returned null for the same seat.
+           -- ⚠ NO district_seat_group join here. This query is DISTINCT ON (p.id), and a seat
+           -- group is a fact about a BODY; attaching one to a row de-duplicated by PERSON would
+           -- give one of that person's offices' groups to all of them.
+           to_char(opw.election_date, 'YYYY-MM-DD') AS pending_election_date,
+           opw.certainty AS pending_certainty,
+           opw.seats AS pending_seats,
+           opw.winners AS pending_winners,
            o.title AS office_title, o.representing_state, o.representing_city,
            o.voting_powers, o.representation_note,
            o.is_appointed_position, o.is_vacant, o.vacant_since,
@@ -504,6 +544,9 @@ export async function getPoliticiansFlatList(
     -- list to the offices in transition. The view is one row per office, so this cannot fan out.
     LEFT JOIN essentials.office_next_term ont ON ont.office_id = o.id
     LEFT JOIN essentials.politicians inc ON inc.id = ont.politician_id
+    -- LEFT, and it must stay LEFT: 1,334 offices of 11,155 have a pending winner, so an
+    -- inner join would empty the list. One row per office, so it cannot fan out.
+    LEFT JOIN essentials.office_pending_winner opw ON opw.office_id = o.id
     LEFT JOIN essentials.districts d ON d.id = o.district_id
     LEFT JOIN essentials.chambers ch ON ch.id = o.chamber_id
     LEFT JOIN essentials.governments g ON g.id = ch.government_id
@@ -543,9 +586,7 @@ export async function getPoliticiansFlatList(
     id: (row.id as string | null) ?? null,
     office_id: (row.office_id as string | null) ?? '',
     seat_status: row.id ? 'held' : 'vacant',
-    incoming_holder_id: (row.incoming_holder_id as string | null) ?? null,
-    incoming_holder_name: (row.incoming_holder_name as string | null) ?? null,
-    incoming_on: row.incoming_on ? String(row.incoming_on).slice(0, 10) : null,
+    ...mapTransitionFields(row),
     external_id: row.external_id != null ? Number(row.external_id) : null,
     first_name: row.first_name ?? '',
     middle_initial: row.middle_initial ?? '',
@@ -686,6 +727,87 @@ export const PLACE_LOADED_STATES = new Set([
 ]);
 
 /**
+ * PLACE_DISPLAY_NAMES — the voter-facing name for a TIGER place whose own name is
+ * an administrative term of art.
+ *
+ * `essentials.geofence_boundaries.name` holds the Census Bureau's name for the polygon.
+ * For a consolidated city-county that name describes a legal entity, not a place a
+ * person lives in: "Indianapolis city (balance)" means the consolidated government
+ * MINUS the separately incorporated towns inside it (Speedway, Lawrence, Beech Grove,
+ * Southport). Exact, and not what a resident calls where they live. Reported by the
+ * operator 2026-12-02: *"Indianapolis doesn't even pull up properly on Essentials."*
+ *
+ * 🔴 KEYED ON geo_id, NEVER ON A NAME PATTERN. A regex that strips "(balance)",
+ * "unified government" or "city and borough" is a predicate over the SHAPE of a
+ * string, and it will eventually mangle a place legitimately named that way.
+ * Fifteen rows is a lookup table, and a lookup table cannot have a false positive.
+ *
+ * ▶ THE RAW TIGER NAME IS NOT OVERWRITTEN. `geofence_boundaries.name` stays as the
+ * Census wrote it — it is the evidence, and other things key on it. The display name
+ * is a separate claim, made here, at the single point every consumer reads
+ * `place_name` from.
+ *
+ * 🔴 THIS TABLE IS ONLY WHAT `CC_0582` COULD NOT FIX. That migration moved this column
+ * to TIGER's own `NAME` field, so "Tucson city" became "Tucson" for 13,030 rows without
+ * anything here. What survives is the handful of places whose NAME is itself the
+ * administrative string.
+ *
+ * BOUNDED BY THE CENSUS'S OWN STRUCTURE, NOT BY A WORD LIST. The class is TIGER
+ * `LSAD = '00'` — its marker for a consolidated/balance place, where NAME === NAMELSAD —
+ * which is exactly 9 rows across the 32 loaded states, plus four `UG`/`CG`/`UC`/`MG`
+ * rows whose NAME is still a compound nobody says out loud. ⚠ The first version of this
+ * table was built from a word list (`balance|government|unified|…`) and that list missed
+ * Macon-Bibb and Hartsville/Trousdale, which contain none of those words, while matching
+ * **Government Camp, Oregon**, which is a real place. Read the LSAD, not the string.
+ *
+ * ⚠ CARSON CITY IS DELIBERATELY ABSENT. 3209700 is LSAD 00 like Indianapolis, but
+ * "Carson City" is the city's name. A suffix-stripping regex would have made it "Carson",
+ * and Nevada is place-loaded, so that would have shipped. It is the reason this is a
+ * lookup table and not a predicate.
+ *
+ * ⚠ FIVE ROWS THAT USED TO BE HERE ARE GONE, because TIGER NAME already answers them:
+ * Juneau, Sitka and Wrangell (were "… city and borough") and Echols County and Webster
+ * County (were "… consolidated/unified government"). Those last two read as their COUNTY
+ * because no city exists to name — Statenville (Echols GA) is the unincorporated county
+ * seat and never was a city, and Preston and Weston (Webster GA) gave up their charters
+ * in 2009 — and TIGER says so itself. Greeley KS is the same shape but still needs a row,
+ * because its NAME carries the "(balance)": Tribune dissolved into the unified government
+ * in 2009 and Horace stayed out, which is what that word excludes. For those three,
+ * place_name legitimately equals county_name.
+ */
+export const PLACE_DISPLAY_NAMES: ReadonlyMap<string, string> = new Map([
+  ['1303440', 'Athens'], // LSAD 00 — Athens-Clarke County unified government (balance)
+  ['1304204', 'Augusta'], // LSAD 00 — Augusta-Richmond County consolidated government (balance)
+  ['1321017', 'Cusseta'], // LSAD UG — TIGER NAME "Cusseta-Chattahoochee County"
+  ['1332528', 'Georgetown'], // LSAD UG — TIGER NAME "Georgetown-Quitman County"
+  ['1349008', 'Macon'], // LSAD 00 — Macon-Bibb County
+  ['1836003', 'Indianapolis'], // LSAD 00 — Indianapolis city (balance)
+  ['2028412', 'Greeley County'], // LSAD 00 — Greeley County unified government (balance)
+  ['2146027', 'Lexington'], // LSAD UC — TIGER NAME "Lexington-Fayette"
+  ['2148006', 'Louisville'], // LSAD 00 — Louisville/Jefferson County metro government (balance)
+  ['4732742', 'Hartsville'], // LSAD 00 — Hartsville/Trousdale County
+  ['4744382', 'Lynchburg'], // LSAD MG — TIGER NAME "Lynchburg, Moore County"
+  ['4752006', 'Nashville'], // LSAD 00 — Nashville-Davidson metropolitan government (balance)
+]);
+
+/**
+ * displayPlaceName — the name a voter should read for a place polygon.
+ *
+ * Returns the curated name when this geo_id has one, and otherwise the TIGER name
+ * unchanged. A row with no geo_id can only fall through to its raw name.
+ */
+export function displayPlaceName(
+  geoId: string | null | undefined,
+  rawName: string | null | undefined,
+): string | null {
+  if (geoId) {
+    const curated = PLACE_DISPLAY_NAMES.get(geoId);
+    if (curated) return curated;
+  }
+  return rawName ?? null;
+}
+
+/**
  * buildLocality — pure gate/shape helper for the Phase 216 `locality` field
  * (LOC-01/02). Mirrors the `tribal_land` precedent's default-then-flip
  * shape, but with a three-state `incorporated` (true/false/null) instead of
@@ -706,7 +828,7 @@ export const PLACE_LOADED_STATES = new Set([
  */
 export function buildLocality(
   state: string | null | undefined,
-  placeRows: Array<{ name?: string | null }>,
+  placeRows: Array<{ geo_id?: string | null; name?: string | null }>,
   countyRow: { name?: string | null; geo_id?: string | null } | null | undefined,
 ): {
   incorporated: boolean | null;
@@ -722,7 +844,13 @@ export function buildLocality(
   }
 
   if (placeRows.length > 0) {
-    return { incorporated: true, place_name: placeRows[0].name ?? null, county_name, county_geoid };
+    const place = placeRows[0];
+    return {
+      incorporated: true,
+      place_name: displayPlaceName(place.geo_id, place.name),
+      county_name,
+      county_geoid,
+    };
   }
 
   return { incorporated: false, place_name: null, county_name, county_geoid };
@@ -742,9 +870,7 @@ function mapPoliticianRow(row: Record<string, any>): PoliticianFlatRecord {
     id: (row.id as string | null) ?? null,
     office_id: (row.office_id as string | null) ?? '',
     seat_status: row.id ? 'held' : 'vacant',
-    incoming_holder_id: (row.incoming_holder_id as string | null) ?? null,
-    incoming_holder_name: (row.incoming_holder_name as string | null) ?? null,
-    incoming_on: row.incoming_on ? String(row.incoming_on).slice(0, 10) : null,
+    ...mapTransitionFields(row),
     external_id: row.external_id != null ? Number(row.external_id) : null,
     first_name: row.first_name ?? '',
     middle_initial: row.middle_initial ?? '',
@@ -1432,6 +1558,18 @@ export interface PoliticianDetail {
   next_primary_date: string;
   next_general_date: string;
   finance_summary: FinanceSummary | null;
+  /**
+   * The seat this person is ARRIVING into, and when (CC_0458). Both null for almost everyone.
+   *
+   * 🔴 THIS IS THE OPPOSITE QUESTION TO EVERY OTHER OFFICE FIELD ON THIS RECORD. The rest answer
+   * "what does this person hold now"; these answer "what are they about to hold". 136 people
+   * carry a future term and no current seat, so without these their profile is a page with no
+   * office on it at all -- and it is the page a voter lands on from the incoming name on an
+   * address result. A renderer must not present them as a current office.
+   */
+  arriving_office_title: string | null;
+  /** 'YYYY-MM-DD'. Formatted in SQL; see the query. */
+  arriving_on: string | null;
 }
 
 // ---------------------------------------------------------------------------
@@ -1505,7 +1643,14 @@ export async function getPoliticianById(id: string): Promise<PoliticianDetail | 
            COALESCE(gvb.display_name, '') AS government_body_name,
            COALESCE(gvb.website_url, '') AS government_body_url,
            COALESCE(ch.website_url, '') AS chamber_url,
-           upcoming.next_primary_date, upcoming.next_general_date
+           upcoming.next_primary_date, upcoming.next_general_date,
+           -- 🔴 CC_0458: THE SEAT THIS PERSON IS ARRIVING INTO, WHICH IS THE OPPOSITE QUESTION
+           -- TO THE ONE EVERY OTHER OFFICE FIELD HERE ANSWERS. 136 people in office_next_term
+           -- hold no current seat, so och resolves NOTHING for them and every office column
+           -- above comes back NULL -- their profile renders as though they are nobody. That is
+           -- exactly the page a voter reaches by clicking the incoming name on an address result.
+           arriving.title AS arriving_office_title,
+           arriving.arriving_on
     FROM essentials.politicians p
     -- ADR 0002 phase 3: which office this person holds NOW, via
     -- essentials.office_current_holder (office_terms + dual-read fallback), so a future-dated
@@ -1533,6 +1678,20 @@ export async function getPoliticianById(id: string): Promise<PoliticianDetail | 
       AND gvb.geo_id = d.geo_id
       AND gvb.body_key = COALESCE(NULLIF(ch.name_formal, ''), ch.name, '')
     ${UPCOMING_ELECTIONS_LATERAL}
+    -- 🔴 A LATERAL WITH ITS OWN LIMIT 1, BECAUSE THIS JOIN DIRECTION FANS OUT.
+    -- office_next_term is one row per OFFICE, so joining FROM offices cannot duplicate; joining
+    -- FROM a politician returns one row per FUTURE TERM that person holds, and a person can hold
+    -- two. The outer LIMIT 1 below would HIDE that duplication rather than prevent it, and would
+    -- then let a multiplied row decide which office the profile reports -- the same shape as the
+    -- two Aaron Freemans. The nearest future term is the one a voter is being told about.
+    LEFT JOIN LATERAL (
+      SELECT ao.title, to_char(ont.term_start, 'YYYY-MM-DD') AS arriving_on
+        FROM essentials.office_next_term ont
+        JOIN essentials.offices ao ON ao.id = ont.office_id
+       WHERE ont.politician_id = p.id
+       ORDER BY ont.term_start ASC, ao.id
+       LIMIT 1
+    ) arriving ON true
     WHERE p.id = $1
     -- 🔴 DETERMINISTIC PICK. A person may hold more than one office, so this can return several
     -- rows and the caller reads rows[0]. Without an ORDER BY that was whichever row Postgres
@@ -1607,7 +1766,7 @@ export async function getPoliticianById(id: string): Promise<PoliticianDetail | 
         `SELECT COALESCE(c.name, '') AS name,
                 COALESCE(m.role, 'Member') AS position
          FROM essentials.legislative_committee_memberships m
-         JOIN essentials.legislative_committees c ON c.id = m.committee_id
+         JOIN essentials.legislative_committees c ON c.id = m.committee_id AND ${NOT_FULL_BODY_SQL}
          WHERE m.politician_id = $1
          ORDER BY m.is_current DESC, c.name ASC`,
         [id]
@@ -1745,6 +1904,8 @@ export async function getPoliticianById(id: string): Promise<PoliticianDetail | 
     next_primary_date: row.next_primary_date ?? '',
     next_general_date: row.next_general_date ?? '',
     finance_summary: row.finance_summary ?? null,
+    arriving_office_title: row.arriving_office_title ?? null,
+    arriving_on: row.arriving_on ?? null,
   };
 }
 
@@ -2113,9 +2274,7 @@ export async function getRepresentativesByJurisdiction(
     id: (row.id as string | null) ?? null,
     office_id: (row.office_id as string | null) ?? '',
     seat_status: row.id ? 'held' : 'vacant',
-    incoming_holder_id: (row.incoming_holder_id as string | null) ?? null,
-    incoming_holder_name: (row.incoming_holder_name as string | null) ?? null,
-    incoming_on: row.incoming_on ? String(row.incoming_on).slice(0, 10) : null,
+    ...mapTransitionFields(row),
     external_id: row.external_id != null ? Number(row.external_id) : null,
     first_name: (row.first_name as string) ?? '',
     middle_initial: (row.middle_initial as string) ?? '',
@@ -2176,9 +2335,13 @@ export async function getRepresentativesByJurisdiction(
 // ---------------------------------------------------------------------------
 // getLocalOfficialsByUserId
 //
-// Returns politicians for LOCAL and LOCAL_EXEC district types by calling
-// the connect.resolve_user_local_officials RPC, which decrypts the user's
-// stored coordinates and performs a live PostGIS ST_Covers lookup.
+// Returns the politicians for the districts the connect.resolve_user_local_officials RPC finds at
+// the user's stored point (it decrypts the coordinates and runs a live PostGIS ST_Covers lookup):
+// city and ward seats (LOCAL, LOCAL_EXEC) and, since CA_0530 and CA_0532, every district drawn on
+// an X layer that address search shows: county and judicial districts (supervisors, county council
+// districts, appellate districts), school trustee areas and state boards. The RPC decides which (geo_id, district_type) pairs apply; this function asks for
+// exactly those pairs and adds no type filter of its own -- one used to drop every COUNTY and
+// JUDICIAL row.
 //
 // Called from GET /api/essentials/representatives/me (Path 1) to supplement
 // the pre-computed geo_id lookup, which does not cover LOCAL/LOCAL_EXEC
@@ -2186,7 +2349,7 @@ export async function getRepresentativesByJurisdiction(
 // ---------------------------------------------------------------------------
 
 export async function getLocalOfficialsByUserId(userId: string): Promise<PoliticianFlatRecord[]> {
-  // Step 1: resolve LOCAL/LOCAL_EXEC geo_ids for this user via PostGIS RPC
+  // Step 1: resolve the (geo_id, district_type) pairs at this user's point via the PostGIS RPC
   const rpcResult = await pool.query<{ geo_id: string; district_type: string }>(
     `SELECT * FROM connect.resolve_user_local_officials($1)`,
     [userId]
@@ -2195,6 +2358,7 @@ export async function getLocalOfficialsByUserId(userId: string): Promise<Politic
   if (rpcResult.rows.length === 0) return [];
 
   const geoIds = rpcResult.rows.map((r) => r.geo_id);
+  const districtTypes = rpcResult.rows.map((r) => r.district_type);
 
   // Step 2: fetch politicians for those geo_ids. The COLUMN LIST and JOIN CHAIN are
   // now shared with every other district lookup (districtQueries.ts) — they were
@@ -2212,22 +2376,19 @@ export async function getLocalOfficialsByUserId(userId: string): Promise<Politic
     SELECT ${SELECT_FIELDS}
     FROM essentials.districts d
     ${JOINS}
-    WHERE d.district_type IN ('LOCAL', 'LOCAL_EXEC')
-      AND d.geo_id = ANY($1::text[])
+    WHERE (d.geo_id, d.district_type) IN (SELECT * FROM unnest($1::text[], $2::text[]))
       AND (p.is_active = true OR o.is_vacant = true)
       AND COALESCE(o.title, '') NOT ILIKE 'Candidate for%'
     ORDER BY ${OFFICE_DEDUP_KEY}
   `;
 
-  const result = await pool.query(queryText, [geoIds]);
+  const result = await pool.query(queryText, [geoIds, districtTypes]);
 
   const politicians: PoliticianFlatRecord[] = (result.rows as Record<string, unknown>[]).map((row) => ({
     id: (row.id as string | null) ?? null,
     office_id: (row.office_id as string | null) ?? '',
     seat_status: row.id ? 'held' : 'vacant',
-    incoming_holder_id: (row.incoming_holder_id as string | null) ?? null,
-    incoming_holder_name: (row.incoming_holder_name as string | null) ?? null,
-    incoming_on: row.incoming_on ? String(row.incoming_on).slice(0, 10) : null,
+    ...mapTransitionFields(row),
     external_id: row.external_id != null ? Number(row.external_id) : null,
     first_name: (row.first_name as string) ?? '',
     middle_initial: (row.middle_initial as string) ?? '',

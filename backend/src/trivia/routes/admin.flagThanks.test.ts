@@ -23,6 +23,8 @@ const ADMIN_ID = 'aaaaaaaa-0000-4000-8000-00000000000a';
 const REPORTER_ID = '4f3a9c1e-0000-4000-8000-000000000001';
 
 // requireAuth normally resolves a Supabase JWT; stand in for an authenticated admin.
+// The email helper loads env.js; admin code now uses it for real addresses (R4).
+vi.mock('../../lib/accountEmail.js', () => ({ resolveShownEmail: async () => '', findAccountIdByEmail: async () => null }));
 vi.mock('../middleware/auth.js', () => ({
   requireAuth: (req: any, _res: unknown, next: () => void) => {
     req.userId = ADMIN_ID;

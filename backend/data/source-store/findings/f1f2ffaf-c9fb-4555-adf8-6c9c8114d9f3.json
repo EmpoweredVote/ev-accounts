@@ -579,7 +579,132 @@
           "sha256": "bda79f8ca46dedd6830d4cec11d3dff4d39bffc54150d0d1b6bf46c34ffaad40"
         }
       }
+    },
+    {
+      "id": "03d6a8e172ef71b978b9d61e926952a0997afd1b8c2700206ec5bfe6aaafee0c",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF1487&ssn=0&y=2019",
+      "date": "2019-05-02",
+      "date_precision": "day",
+      "instrument_id": "MN-HF-1487-2019",
+      "act": "yea",
+      "motion": "House Bill was passed",
+      "gate_by_topic": {
+        "voting-rights": "near-unanimous"
+      },
+      "note": "MN House, House Bill was passed, 2019-05-02: yea (tally 121–6); census gate: near-unanimous.",
+      "subjects": [
+        "driver's license, ID or last-four-SSN number on registration application",
+        "what makes a registration application deficient"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 1); official copy, https://www.revisor.mn.gov/bills/91/2019/0/HF/1487/versions/sce/1/ (Open States text id 90346728))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-HF-1487-2019.v1.html",
+          "sha256": "9c3c36d634a560746fe1ba9d2499e9316ab22f26768888f1284c3ff61634c169"
+        }
+      }
+    },
+    {
+      "id": "829ce34f730a29a10882d3c8b0740aef71ce2536a3616885bd7514c8c0b8d9c6",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=House&f=HF1500&ssn=0&y=2019",
+      "date": "2019-04-05",
+      "date_precision": "day",
+      "instrument_id": "MN-HF-1500-2019",
+      "act": "yea",
+      "motion": "House Bill was passed as amended",
+      "gate_by_topic": {
+        "voting-rights": "none"
+      },
+      "note": "MN House, House Bill was passed as amended, 2019-04-05: yea (tally 74–52); census gate: none.",
+      "subjects": [
+        "noncompliant driver's license not accepted as proof of residence to register on election day"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 2); official copy, https://www.revisor.mn.gov/bills/91/2019/0/HF/1500/versions/div/2/ (Open States text id 90346536))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-HF-1500-2019.v2.html",
+          "sha256": "683adbf1016c8eb279e11f26cff6edf8de2d154204fd461ba4c70999320c56fc"
+        }
+      }
+    },
+    {
+      "id": "fd223bd0bc66838ed73b555ac825deca83ef0ac6b58ac6226cd531423ac057bf",
+      "kind": "record",
+      "url": "https://www.house.mn.gov/members/profile/news/15398/41208",
+      "date": "2026-02-11",
+      "date_precision": "day",
+      "act": "other",
+      "motion": "Joint letter from House and Senate elections committee members to Minnesota's congressional delegation opposing S. 1383 (H.R. 7296)",
+      "note": "A caucus release lists her among the House elections committee members who sent a joint letter urging the state's congressional delegation to vote against the federal bill S. 1383 / H.R. 7296. The letter objects to its documentary proof of citizenship to register and its voter ID requirement. The passage is a letter excerpt quoted in the release; it is a group letter, not her individual statement.",
+      "subjects": [
+        "proof of citizenship to register",
+        "voter ID at the polls",
+        "federal SAVE Act"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:49:27.207Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "aad498076630b28a143d49d877c66a53c213bf657feaf8c69d3ad3b6028309fe",
+      "kind": "own-words",
+      "url": "https://www.pattyacomb.com",
+      "date": "2026",
+      "date_precision": "year",
+      "passage": "Public education, reproductive freedom, safe communities, and even election integrity are constantly under attack.",
+      "note": "Campaign site statement that election integrity is under attack; no ID or citizenship-proof detail given. Page date not shown; year is approximate.",
+      "subjects": [
+        "election integrity"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:49:27.207Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "proof of citizenship to register (SAVE Act, S. 1383)",
+        "mail-ballot ID",
+        "election integrity"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "campaign site https://www.pattyacomb.com (read; one election-integrity line)",
+        "House member news page: joint elections-committee letter release, Feb 11 2026 (names her as a House Elections Finance and Government Operations Committee member)",
+        "blocked: https://ballotpedia.org/Patty_Acomb",
+        "news search on her name plus voter ID / proof of citizenship (nothing by her own words)",
+        "sponsor list: covered by bulk bill data",
+        "Revisor bill pages and journals skipped per brief"
+      ],
+      "found": 2,
+      "at": "2026-12-03T23:49:27.207Z",
+      "by": "source-collector"
+    }
+  ]
 }

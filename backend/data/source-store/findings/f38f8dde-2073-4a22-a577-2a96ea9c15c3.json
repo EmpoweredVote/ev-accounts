@@ -429,7 +429,51 @@
           "sha256": "1f42e6e5f01a0732fbeebe8720c0185c496b2252d387bb7618d35ce849fdfce3"
         }
       }
+    },
+    {
+      "id": "2144a137ddae963fe646628748a5177cc65051e2ed35ceef50c077a807372c79",
+      "kind": "own-words",
+      "url": "https://dondavis.house.gov/media/press-releases/congressman-don-davis-calls-secretary-kristi-noem-resign",
+      "date": "2026-02-02",
+      "date_precision": "day",
+      "passage": "We must uphold the rights of Americans to exercise their First and Second Amendment freedoms, and we also expect our federal immigration officers to adhere to reasonable standards of conduct.",
+      "note": "From a release on his official site calling for the Homeland Security secretary to resign. A general statement that Second Amendment rights must be upheld; it names no gun law.",
+      "subjects": [
+        "general statement on Second Amendment rights"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:28:50.607Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "gun rights and the Second Amendment",
+        "check every gun buyer",
+        "ban on assault-style guns",
+        "red-flag orders",
+        "carry a gun without a permit",
+        "ghost guns and agency gun rules"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "official site https://dondavis.house.gov (press-release search for gun; one release on the subject found; no issue page on guns found)",
+        "blocked: https://www.congress.gov/member/don-davis/D000230",
+        "not reviewed: https://ballotpedia.org/Don_Davis_(North_Carolina) (page returned empty to fetch)",
+        "news search on name plus gun words: only a statement on his own site; other hits were a state legislator or other members with the same surname",
+        "confirmed still in scope: won the 2026 general election in NC-1 per https://ncnewsline.com/2026/11/04/us-rep-don-davis-defeats-republican-laurie-buckhout-in-rematch-for-ncs-1st-congressional-district/"
+      ],
+      "found": 1,
+      "at": "2026-12-03T00:28:50.607Z",
+      "by": "source-collector"
+    }
+  ]
 }

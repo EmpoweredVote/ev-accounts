@@ -11,6 +11,13 @@
  * late, so a senator seated in mid-term is listed too. Each copy must name the Legislature it is filed under, and list 30
  * to 35 senators with no name twice.
  *
+ * 127th, both chambers: the Legislative Record of the day the Legislature convened (lldc.mainelegislature.org, no
+ * robots.txt), which prints the Secretary of State's certified list of the members-elect, "District 81 Hickman, Craig V.,
+ * Winthrop". The Record of that day is a scan with text recognition, so each name is read by a strict shape: a word the
+ * scan broke ("ChristopherW") is split, a bare initial gets its period, and anything else that is not a name is refused
+ * unless RECORD_READS says how it is read (an unreadable initial is left out, never guessed). Every member is seated from
+ * that day (to: null); a member who left or came later is not on it, and the reader leaves such a label unnamed.
+ *
  * House (128th to 130th, whose PDFs print surnames only): our Open States extract's House memberships, each with its
  * dates, kept for every person whose membership overlaps the Legislature. Open States holds some members twice ("Will
  * Tuell" and "William R. Tuell"): two people of one family name whose given names agree (the same first given name, a
@@ -18,7 +25,8 @@
  * the vote's day, and refuses a surname two of them share.
  *
  * 1 second between requests; bodies are kept under --cache, so a second run asks for nothing it already has. Writes
- * nothing else, and nothing to the database.
+ * nothing else, and nothing to the database. --senate-from-saved takes the 128th to 132nd Senate lists from the file
+ * already written instead of the Internet Archive (for a run while the Archive is down); everything else is read again.
  */
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
@@ -27,6 +35,7 @@ import { gunzipSync } from 'node:zlib';
 import { fileURLToPath } from 'node:url';
 import { getNameVariants } from '../../../src/lib/legiscan/helpers.js';
 import { EMPOWERED_VOTE_UA } from '../../../src/lib/verificationFetch.js';
+import { extractPdfItems, type PdfTextItem } from '../../../src/lib/pdfText.js';
 
 const OUT = fileURLToPath(new URL('../../../src/lib/maineLegislatureMembers.ts', import.meta.url));
 const LIVE = 'https://legislature.maine.gov/senate/senators/9536';
@@ -51,6 +60,24 @@ const HOUSE_LEGISLATURES: Record<number, [string, string]> = {
   129: ['2018-12-05', '2020-12-01'],
   130: ['2020-12-02', '2022-12-06'],
 };
+
+/** Legislatures whose members are read from the Legislative Record of the day they convened (both chambers). */
+const RECORD_ROSTERS: { legislature: number; convened: string; house: string; senate: string }[] = [
+  {
+    legislature: 127,
+    convened: '2014-12-03',
+    house: 'https://lldc.mainelegislature.org/Open/LegRec/127/House/LegRec_2014-12-03_HD_pH0001-0022.pdf',
+    senate: 'https://lldc.mainelegislature.org/Open/LegRec/127/Senate/LegRec_2014-12-03_SD_pS0001-0019.pdf',
+  },
+];
+
+/**
+ * An entry of a scanned certified list that the name shape refuses, and how it is read instead. Only what the scan shows is
+ * kept: an unreadable initial is dropped, never guessed.
+ */
+export const RECORD_READS: { legislature: number; chamber: 'House' | 'Senate'; district: number; printed: string; read: string; why: string }[] = [
+  { legislature: 127, chamber: 'House', district: 121, printed: 'Duchesne, Robert 8., Hudson', read: 'Duchesne, Robert, Hudson', why: 'the scan prints "8." where the middle initial stands; it is left out, not guessed' },
+];
 
 /**
  * Names the House's roll-call PDFs print that our Open States extract does not hold, each from the House's own member
@@ -79,6 +106,21 @@ const bare = (s: string): string => squash(s.replace(/,?\s+(?:Jr|Sr|II|III|IV)\.
 const ordinal = (n: number): string => `${n}${n % 100 >= 11 && n % 100 <= 13 ? 'th' : ['th', 'st', 'nd', 'rd'][n % 10] ?? 'th'}`;
 
 let last = 0;
+/** A PDF, kept under the cache as it came. */
+async function getPdf(url: string, cache: string): Promise<Uint8Array> {
+  const file = path.join(cache, createHash('sha1').update(url).digest('hex').slice(0, 24));
+  if (existsSync(file)) return new Uint8Array(readFileSync(file));
+  const wait = last + 1_000 - Date.now();
+  if (wait > 0) await new Promise((r) => setTimeout(r, wait));
+  last = Date.now();
+  const res = await fetch(url, { headers: { 'User-Agent': EMPOWERED_VOTE_UA } });
+  if (res.status !== 200) throw new Error(`${url}: HTTP ${res.status}`);
+  const bytes = Buffer.from(await res.arrayBuffer());
+  if (bytes.subarray(0, 5).toString() !== '%PDF-') throw new Error(`${url}: not a PDF`);
+  writeFileSync(file, bytes);
+  return new Uint8Array(bytes);
+}
+
 async function get(url: string, cache: string): Promise<string> {
   const file = path.join(cache, createHash('sha1').update(url).digest('hex').slice(0, 24));
   if (existsSync(file)) return readFileSync(file, 'utf8');
@@ -120,6 +162,65 @@ export function senatePage(html: string, legislature: number, layout: 'alpha' | 
   if (names.length < 30 || names.length > 35) throw new Error(`the ${nth} page lists ${names.length} senators`);
   if (new Set(names.map(fold)).size !== names.length) throw new Error(`the ${nth} page lists a name twice`);
   return names;
+}
+
+const SUFFIX = /^(?:Jr|Sr)\.?$|^(?:II|III|IV)$/;
+/** One given-name word of a scanned list, as the scan shows it: "ChristopherW" is two words, a bare initial gets its period. */
+function givenWords(w: string): string[] {
+  const run = /^(\p{Lu}\p{Ll}+)(\p{Lu})\.?$/u.exec(w);
+  if (run && !/^\p{Lu}\p{Ll}+\p{Lu}\p{Ll}+$/u.test(w)) return [run[1], `${run[2]}.`];
+  if (/^\p{Lu}$/u.test(w)) return [`${w}.`];
+  return [w];
+}
+const GIVEN_WORD = /^(?:\p{Lu}\.|\p{Lu}\p{Ll}+(?:-\p{Lu}\p{Ll}+)?|\p{Lu}\p{Ll}+\p{Lu}\p{Ll}+)$/u;
+const FAMILY = /^\p{Lu}[\p{L}']*(?:[ -]\p{Lu}[\p{L}']*)*$/u;
+
+/**
+ * One entry of a certified list, "Hickman, Craig V., Winthrop" or "Davis, Paul T., Sr., Sangerville": the member's name
+ * ("Craig V. Hickman", "Paul T. Davis, Sr.") and family name. Throws on anything not in that shape.
+ */
+export function readCertifiedEntry(entry: string): { name: string; family: string } {
+  const parts = entry.replace(/\*$/, '').replace(/ \.$/, '').split(',').map(squash);
+  if (parts.length < 3 || parts.length > 4) throw new Error(`a certified entry not in its shape: ${entry}`);
+  const [family, given] = parts;
+  const suffix = parts.length === 4 ? parts[2] : null;
+  if (!FAMILY.test(family)) throw new Error(`a family name the reader cannot read: ${entry}`);
+  if (suffix !== null && !SUFFIX.test(suffix)) throw new Error(`a suffix the reader cannot read: ${entry}`);
+  const words = given.split(' ').flatMap(givenWords);
+  if (!words.length || !words.every((w) => GIVEN_WORD.test(w))) throw new Error(`a given name the reader cannot read: ${entry}`);
+  return { name: `${words.join(' ')} ${family}${suffix ? `, ${suffix.replace(/^(Jr|Sr)$/, '$1.')}` : ''}`, family };
+}
+
+/**
+ * The certified list of members-elect a chamber's Record of the day prints, read by position: each page's two columns
+ * (x 300 divides them), runs on one baseline joined, top to bottom; an entry the scan breaks after a comma runs on into the
+ * next line. The first list of District 1 to `seats`, each once and in order, is kept; RECORD_READS replaces an entry.
+ */
+export function certifiedList(items: PdfTextItem[], seats: number, legislature: number, chamber: 'House' | 'Senate'): { district: number; name: string; family: string }[] {
+  // a run belongs to the row whose first run is within 2.5 units of its baseline (a scan's runs on one line differ by a few tenths)
+  const rows: { p: number; c: number; y: number; runs: PdfTextItem[] }[] = [];
+  const col = (i: PdfTextItem): number => (i.x < 300 ? 0 : 1);
+  for (const i of [...items].sort((a, b) => a.page - b.page || col(a) - col(b) || b.y - a.y)) {
+    const last = rows[rows.length - 1];
+    if (last && last.p === i.page && last.c === col(i) && Math.abs(last.y - i.y) <= 2.5) last.runs.push(i);
+    else rows.push({ p: i.page, c: col(i), y: i.y, runs: [i] });
+  }
+  const lines = rows.map((r) => squash(r.runs.sort((a, b) => a.x - b.x).map((x) => x.str).join(' ')));
+  const entries: [number, string][] = [];
+  for (const l of lines) {
+    const m = /^District ([\d,]+) (.+)$/.exec(l);
+    if (m) { entries.push([Number(m[1].replace(/,/g, '')), m[2]]); continue; }
+    const last = entries[entries.length - 1];
+    if (last && last[1].endsWith(',') && /^\p{Lu}[\p{L}. '-]*$/u.test(l)) last[1] = `${last[1]} ${l}`;
+  }
+  const start = entries.findIndex(([d]) => d === 1);
+  const list = start < 0 ? [] : entries.slice(start, start + seats);
+  if (list.length !== seats || list.some(([d], k) => d !== k + 1)) throw new Error(`the ${chamber}'s Record does not print District 1 to ${seats} in order`);
+  return list.map(([district, printed]) => {
+    const fix = RECORD_READS.find((r) => r.legislature === legislature && r.chamber === chamber && r.district === district);
+    if (fix && fix.printed !== printed) throw new Error(`${chamber} District ${district}: RECORD_READS expects "${fix.printed}", the Record prints "${printed}"`);
+    return { district, ...readCertifiedEntry(fix ? fix.read : printed) };
+  });
 }
 
 /** Two names of one person: the same family name and the same first given name, a nickname of it, or its initial. */
@@ -201,8 +302,23 @@ async function main(): Promise<void> {
   const cache = arg('--cache');
   mkdirSync(cache, { recursive: true });
   const senate: Record<number, { sources: string[]; names: string[] }> = {};
+  const recordHouse: Record<number, Member[]> = {};
+  for (const r of RECORD_ROSTERS) {
+    const h = certifiedList(await extractPdfItems(await getPdf(r.house, cache)), 151, r.legislature, 'House');
+    const s = certifiedList(await extractPdfItems(await getPdf(r.senate, cache)), 35, r.legislature, 'Senate');
+    recordHouse[r.legislature] = h.map((m) => ({ name: m.name, family: m.family, also: [], from: r.convened, to: null }))
+      .sort((p, q) => p.family.localeCompare(q.family) || p.name.localeCompare(q.name));
+    senate[r.legislature] = { sources: [r.senate], names: s.map((m) => m.name).sort((a, b) => a.localeCompare(b)) };
+    if (new Set(senate[r.legislature].names.map(fold)).size !== 35) throw new Error(`the ${ordinal(r.legislature)} Senate's list names someone twice`);
+    console.log(`${ordinal(r.legislature)}: House ${h.length}, Senate ${s.length} from the Record of ${r.convened}`);
+  }
+  const saved = process.argv.includes('--senate-from-saved') ? (await import(OUT)).ME_SENATE_LISTS as Record<number, { sources: string[]; names: string[] }> : null;
   const byLeg = new Map<number, { sources: string[]; lists: string[][] }>();
   for (const p of SENATE_PAGES) {
+    if (saved) {
+      if (!saved[p.legislature]?.sources.includes(p.url)) throw new Error(`the saved ${ordinal(p.legislature)} Senate list was not read from ${p.url}`);
+      continue;
+    }
     const names = senatePage(await get(p.url, cache), p.legislature, p.layout);
     const e = byLeg.get(p.legislature) ?? { sources: [], lists: [] };
     e.sources.push(p.url);
@@ -214,7 +330,8 @@ async function main(): Promise<void> {
     senate[leg] = { sources: e.sources, names: unionNames(e.lists) };
     console.log(`Senate ${ordinal(leg)}: ${senate[leg].names.length} senators kept from ${e.sources.length} copies`);
   }
-  const house = houseRosters(extract);
+  if (saved) for (const p of SENATE_PAGES) senate[p.legislature] = saved[p.legislature];
+  const house = { ...recordHouse, ...houseRosters(extract) };
   const meta = JSON.parse(readFileSync(path.join(extract, 'extract.json'), 'utf8')) as { dump?: string };
   for (const [leg, ms] of Object.entries(house)) {
     const merged = ms.filter((m) => m.also.length).length;
@@ -227,6 +344,10 @@ async function main(): Promise<void> {
     '// Senate: each Legislature\'s senators in full, from the Senate\'s own member page (legislature.maine.gov/senate/senators/9536,',
     '// and for the 128th /senate/128th-senators/9332), read live for the current Legislature and from the Internet Archive\'s',
     '// copies of the same page for earlier ones; each copy names the Legislature it is filed under.',
+    '// 127th, both chambers: the certified list of members-elect in the Legislative Record of the day it convened (a scan with',
+    '// text recognition; each name read by a strict shape, the entries below read as stated, an unreadable initial left out):',
+    ...RECORD_ROSTERS.flatMap((r) => [`//   ${r.house}`, `//   ${r.senate}`]),
+    ...RECORD_READS.map((r) => `//   ${r.chamber} District ${r.district}: "${r.printed}" read "${r.read}" (${r.why})`),
     `// House (128th to 130th): our Open States extract's House memberships (dump ${meta.dump ?? 'unknown'}), each with its dates`,
     '// (null: not given); one person Open States holds twice is kept once, with the other name under also. A name the House\'s',
     '// PDFs print that the extract does not hold is added under also from the House\'s own member profile:',

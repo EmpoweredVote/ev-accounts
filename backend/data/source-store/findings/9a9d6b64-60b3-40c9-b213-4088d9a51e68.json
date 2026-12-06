@@ -303,6 +303,47 @@
           "sha256": "dc2e63136aaa75fcc392af14f19bb2aae027e280992db65f70d454213a650e4e"
         }
       }
+    },
+    {
+      "id": "161fdf5d4e4aad224aac36cc1badfb078570265b9ea79ee52756f003bbeb7083",
+      "kind": "own-words",
+      "url": "https://vindman.house.gov/2026/02/12/vindman-votes-to-provide-non-lethal-options-to-law-enforcement-prevent-gun-violence/",
+      "date": "2026-02-12",
+      "date_precision": "day",
+      "passage": "In addition to this legislation, I support commonsense policies to help our officers do their jobs by getting illegal guns off our streets and out of the hands of criminals.",
+      "note": "Statement issued in his name after voting for the Law-Enforcement Innovate to De-Escalate Act; says he supports policies to remove illegal guns from streets and keep guns from criminals, without naming a specific policy.",
+      "subjects": [
+        "keep guns from criminals",
+        "get illegal guns off the street"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:27:32.995Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "4b4dcebcdd51ca1af917c3be9cc6d2acd3b7f3a2fe39b1b4a317a9c05a735f3a",
+      "kind": "own-words",
+      "url": "https://vindman.house.gov/2025/12/16/vindman-statement-on-death-of-virginia-student-in-shooting-at-brown-university/",
+      "date": "2025-12-16",
+      "date_precision": "day",
+      "passage": "We owe it to his memory, and to every family shattered by gun violence, to do better. Our communities should not have to live in fear. Congress must act.",
+      "note": "Statement issued in his name after a Virginia student was killed in a campus shooting; calls for Congress to act on gun violence, with no specific measure named.",
+      "subjects": [
+        "general call to act on gun violence"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:27:32.995Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -353,6 +394,31 @@
       "found": 0,
       "at": "2026-10-27T21:46:37.398Z",
       "by": "source-collector-rerun"
+    },
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "illegal guns and keeping guns from criminals",
+        "response to a school shooting",
+        "gun violence legislation",
+        "background checks",
+        "assault-style weapons",
+        "red flag orders"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "official House site: gun safety category page, site search for gun, two statements read",
+        "https://vindman.house.gov/issues/gun-violence-prevention (404, no such page)",
+        "https://vindmanforcongress.com/issues (fetched, nothing on the subject)",
+        "a gun-safety group's endorsement page for his 2024 race (text written by the group, not him, so not saved)",
+        "one news search on name plus gun safety words (nothing beyond the official site)",
+        "not reviewed: https://www.congress.gov (sponsorships; votes already on file)",
+        "not reviewed: https://ballotpedia.org/Eugene_Vindman"
+      ],
+      "found": 2,
+      "at": "2026-12-03T00:27:32.995Z",
+      "by": "source-collector"
     }
   ]
 }

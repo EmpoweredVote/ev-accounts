@@ -1,0 +1,36 @@
+{
+  "fips": "18085", "county": "Kosciusko", "read": "2026-11-28", "website": "https://www.kosciusko.in.gov",
+  "sources": {
+    "commissioners": "kosciusko.in.gov/commissioners: \"Sue Ann Mitchell / Term ends 12-31-2028 / Northern District- Vice President\", \"Cary P. Groninger / Term ends 12-31-2028 / Middle District- Member\", \"Robert Conley / Term ends 12-31-2026 / Southern District- President\"",
+    "council": "kosciusko.in.gov/council: \"Kim Cates / District 1 / Term 2022-2026\", \"Joe Irwin / District 2 / Term 2025-2026\", \"Tony Ciriello / District 3 & President / Term 2022-2026\", \"Dave Wolkins / District 4 / Term 2022-2026\", \"Rachael Rhoades / At Large / Term 2025-2029\", \"William Stockdale / At Large / Term 2026-2029\", \"Kathy Groninger / At Large & Vice President / Term 2025-2029\"",
+    "directory": "kosciusko.in.gov/egov/apps/staff/directory.egov, filtered by department (name / title): \"Chapman, Gail / Assessor\", \"Bencze, Heather / Auditor\", \"Boggs, Melissa / County Clerk\", \"Wright, Deborah / Recorder\", \"Puckett, Michelle / Treasurer\", \"Moyer, Jim / County Surveyor\"",
+    "surveyor": "kosciusko.in.gov/department/index.php?structureid=24 (Drainage Board / Surveyor): \"James Moyer, KOSCIUSKO COUNTY SURVEYOR\"",
+    "sheriff": "in.gov/sheriffs/kosciusko/ (the sheriff's own site, linked from the county's Sheriff's Office page structureid=22): \"Meet Sheriff Jim Smith\"",
+    "ctb": "NOT NAMED on any county page read 2026-11-28 (the county site has no coroner department page, and the staff directory lists no coroner). Indiana State Coroners Training Board, in.gov/ctb/coroners-directory/: \"Kosciusko / Tyler / Huffer / 221 W. Main Street\" — a state directory, not a county page; he is also the 2024 winner",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"54th Judicial Circuit ( Kosciusko County) / Prosecutor: J. Brad Voelz\""
+  },
+  "seats": [
+    { "kind": "commissioner", "district": "Northern", "holder": "Sue Ann Mitchell", "src": "commissioners" },
+    { "kind": "commissioner", "district": "Middle", "holder": "Cary P. Groninger", "alt": ["Cary P Groninger"], "src": "commissioners" },
+    { "kind": "commissioner", "district": "Southern", "holder": "Robert Conley", "alt": ["Robert M (Bob) Conley", "Bob Conley"], "src": "commissioners" },
+    { "kind": "council", "district": "1", "holder": "Kim Cates", "alt": ["Kimberly Cates"], "src": "council" },
+    { "kind": "council", "district": "2", "holder": "Joe Irwin", "alt": ["Joseph G. Irwin"], "how": "appointed", "src": "council",
+      "quote": "council page: \"Joe Irwin / District 2 / Term 2025-2026\"; the 2022 winner, Michael Long, is not listed. The page does not say why he left. Irwin also won the seat on 2026-11-03" },
+    { "kind": "council", "district": "3", "holder": "Tony Ciriello", "alt": ["Anthony W (Tony) Ciriello"], "src": "council" },
+    { "kind": "council", "district": "4", "holder": "Dave Wolkins", "alt": ["David A Wolkins"], "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Rachael Rhoades", "alt": ["Rachael V Rhoades"], "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "William Stockdale", "how": "appointed", "src": "council",
+      "quote": "council page: \"William Stockdale / At Large / Term 2026-2029\"; the 2024 at-large winner Delynn Geiger is not listed. The page does not say why she left" },
+    { "kind": "council", "district": "At Large", "holder": "Kathy Groninger", "alt": ["Kathleen D Groninger"], "src": "council" },
+    { "kind": "assessor", "holder": "Gail Chapman", "alt": ["Gail A Chapman"], "src": "directory", "quote": "\"Chapman, Gail / Assessor\"" },
+    { "kind": "auditor", "holder": "Heather Bencze", "how": "appointed", "src": "directory",
+      "quote": "staff directory, Auditor department: \"Bencze, Heather / Auditor\"; the 2022 winner, Rhonda J Helser, is not listed. The page does not say why she left. (Alyssa Jo Schmucker won the seat on 2026-11-03 for 2027)" },
+    { "kind": "clerk", "holder": "Melissa Boggs", "src": "directory", "quote": "\"Boggs, Melissa / County Clerk\"" },
+    { "kind": "coroner", "holder": "Tyler Huffer", "src": "ctb" },
+    { "kind": "recorder", "holder": "Deborah Wright", "alt": ["Deborah A (Deb) Wright"], "src": "directory", "quote": "\"Wright, Deborah / Recorder\"" },
+    { "kind": "sheriff", "holder": "Jim Smith", "alt": ["James M (Jim) Smith"], "src": "sheriff" },
+    { "kind": "surveyor", "holder": "James Moyer", "alt": ["James R Moyer", "Jim Moyer"], "src": "surveyor" },
+    { "kind": "treasurer", "holder": "Michelle Puckett", "alt": ["Michelle L Puckett"], "src": "directory", "quote": "\"Puckett, Michelle / Treasurer\"" },
+    { "kind": "prosecutor", "holder": "J. Brad Voelz", "src": "prosecutor" }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "fips": "18113", "county": "Noble", "read": "2026-11-28", "website": "https://www.in.gov/counties/noble/",
+  "sources": {
+    "commissioners": "in.gov/counties/noble/boards/board-of-commissioners: \"Gary Leatherman / President / 2nd District\", \"Gary Timmerman / Commissioner / 1st District\", \"Anita Hess / Vice-President / 3rd District\"",
+    "council": "in.gov/counties/noble/boards/county-council, \"Current Noble County Council Members:\": \"Tom Janes / 1st District\", \"Trey Forbes / 2nd District\", \"Brandon Chordas / 3rd District\", \"Max Franklin / 4th District\", \"Mary Wysong / At-Large\", \"Doug Harp (President) / At-Large\", \"Casey Myers / At-Large\"",
+    "office": "the office's own page under in.gov/counties/noble/, which names the officeholder",
+    "sheriff": "noblecountysheriff.org (linked from the county home page as \"County Sheriff\"): \"Max C. Weber / Noble County Sheriff\"",
+    "ctb": "NOT NAMED on any county page read 2026-11-28 (the county home page's \"County Coroner\" link goes to a Facebook page; there is no coroner office page). Indiana State Coroners Training Board, in.gov/ctb/coroners-directory/: \"Noble / Lisa / Strebig\" — a state directory, not a county page; she is also the 2024 winner",
+    "prosecutor": "in.gov/ipac/find-your-prosecutor: \"33rd Judicial Circuit ( Noble County) / Prosecutor: James B. Mowery\""
+  },
+  "seats": [
+    { "kind": "commissioner", "district": "1", "holder": "Gary Timmerman", "how": "appointed", "src": "commissioners",
+      "quote": "board-of-commissioners: \"Gary Timmerman / Commissioner / 1st District\"; the 2022 winner, Dave Dolezal, is not listed. The page does not say why he left" },
+    { "kind": "commissioner", "district": "2", "holder": "Gary Leatherman", "alt": ["Gary D Leatherman"], "src": "commissioners" },
+    { "kind": "commissioner", "district": "3", "holder": "Anita Hess", "alt": ["Anita F Hess"], "src": "commissioners" },
+    { "kind": "council", "district": "1", "holder": "Tom Janes", "alt": ["Thomas E Janes"], "src": "council" },
+    { "kind": "council", "district": "2", "holder": "Trey Forbes", "alt": ["Trey A Forbes"], "src": "council" },
+    { "kind": "council", "district": "3", "holder": "Brandon Chordas", "alt": ["Brandon Joshua Chordas"], "src": "council" },
+    { "kind": "council", "district": "4", "holder": "Max Franklin", "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Doug Harp", "alt": ["Doug A Harp"], "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Mary Wysong", "alt": ["Mary M Wysong"], "src": "council" },
+    { "kind": "council", "district": "At Large", "holder": "Casey Myers", "alt": ["Casey R Myers"], "src": "council" },
+    { "kind": "assessor", "holder": "Ben Castle", "src": "office", "quote": "offices/assessor: \"Assessor - Ben Castle\"" },
+    { "kind": "auditor", "holder": "Michelle L. \"Shelley\" Mawhorter", "alt": ["Shelley Mawhorter", "Michelle L. Mawhorter"], "src": "office", "quote": "auditor: \"Michelle L. \\\"Shelley\\\" Mawhorter / Noble County Auditor\"" },
+    { "kind": "clerk", "holder": "Tammy Bremer", "src": "office", "quote": "offices/clerk: \"Tammy Bremer / Clerk of the Noble County Courts\"" },
+    { "kind": "coroner", "holder": "Lisa Strebig", "alt": ["Lisa S Strebig"], "src": "ctb" },
+    { "kind": "recorder", "holder": "Tonya Jones", "alt": ["Tonya L Jones"], "src": "office", "quote": "recorder/: \"Tonya Jones - Noble County Recorder\"" },
+    { "kind": "sheriff", "holder": "Max C. Weber", "alt": ["Max Weber"], "src": "sheriff" },
+    { "kind": "surveyor", "holder": "Randolph A. Sexton", "alt": ["Randolph (Randy) Sexton", "Randy Sexton"], "src": "office", "quote": "offices/surveyor: \"Randolph A. Sexton, PLS, CFM\"; contact: \"Randy Sexton (Surveyor) - x4501\"" },
+    { "kind": "treasurer", "holder": "Rob Tomlinson", "src": "office", "quote": "offices/treasurer: \"Rob Tomlinson / Treasurer 109 N York St Albion\"" },
+    { "kind": "prosecutor", "holder": "James B. Mowery", "alt": ["James B. (Jim) Mowery"], "src": "prosecutor" }
+  ]
+}

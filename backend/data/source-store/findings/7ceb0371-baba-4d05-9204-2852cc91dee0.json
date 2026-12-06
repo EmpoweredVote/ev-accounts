@@ -254,7 +254,75 @@
           "sha256": "d35362313d852ff9cc41c95f1bfcebc775eed59c7d0a3977d15ff07c13559e45"
         }
       }
+    },
+    {
+      "id": "532d796295b52e7611efd0624608a467493ee9e965138397a8d1f96529295392",
+      "kind": "own-words",
+      "url": "https://liccardo.house.gov/media/press-releases/second-anniversary-mass-shooting-half-moon-bay-rep-liccardo-calls-action",
+      "date": "2025-01-23",
+      "date_precision": "day",
+      "passage": "We can also honor their loss with action to reduce gun violence. We can find common ground in common sense — to keep guns out of the wrong hands, to provide law enforcement with the tools they need, and to regulate ammunition sales.",
+      "note": "Statement from his House office on the second anniversary of the Half Moon Bay shooting, calling for action to reduce gun violence, including ammunition regulation.",
+      "subjects": [
+        "keep guns from the wrong hands",
+        "regulate ammunition sales",
+        "general gun safety statement"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:27:06.801Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "8843360c2e101051e13dc98d81f672aea243abb7c27a132418e23a1d6f28cbfd",
+      "kind": "own-words",
+      "url": "https://www.cbsnews.com/sanfrancisco/news/san-jose-mayor-sam-liccardo-takes-tougher-gun-control-plea-to-the-white-house/",
+      "date": "2021-07-12",
+      "date_precision": "day",
+      "passage": "Being able to have federal tracking and monitoring would help enormously. So we can crack down on those organizations that are moving guns in and out of cities.",
+      "note": "Quoted by CBS San Francisco while he was San Jose mayor, ahead of a White House meeting; he backs federal tracking of guns and tougher rules on straw purchases and trafficking.",
+      "subjects": [
+        "gun trafficking and straw purchases",
+        "federal tracking of guns"
+      ],
+      "topic_keys": [
+        "gun-policy"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T00:27:06.801Z",
+        "method": "webfetch"
+      }
     }
   ],
-  "searches": []
+  "searches": [
+    {
+      "topic_key": "gun-policy",
+      "season": 3,
+      "subjects": [
+        "keep guns from the wrong hands",
+        "regulate ammunition sales",
+        "gun trafficking and straw purchases",
+        "federal tracking of guns",
+        "local gun ordinances as mayor"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "official House site: home page and a 2025 release read; issue-page guesses returned 404",
+        "blocked: https://liccardo.house.gov/search?keys=gun",
+        "blocked: https://ballotpedia.org/Sam_Liccardo",
+        "blocked: https://www.congress.gov/member/samuel-liccardo/L000590",
+        "web search: two searches on name plus gun words",
+        "a joint caucus statement of Jan 2026 was read but the quoted words are not clearly his, so not saved",
+        "not reviewed: ontheissues.org, vote411, campaign site (not fetched)"
+      ],
+      "found": 2,
+      "at": "2026-12-03T00:27:06.801Z",
+      "by": "source-collector"
+    }
+  ]
 }

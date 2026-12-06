@@ -154,6 +154,103 @@
           "sha256": "8bed7150fe7bd3749a11193d241eba1091f6fade0e9fd5f2dc38e016c80a9d4b"
         }
       }
+    },
+    {
+      "id": "6dd23835e34e4d0ed1dc3fc2e37e3ee58b26093220daa46d4aee14620b9262be",
+      "kind": "record",
+      "url": "https://www.revisor.mn.gov/bills/bill.php?b=Senate&f=SF0173&ssn=0&y=2021",
+      "date": "2021-05-03",
+      "date_precision": "day",
+      "instrument_id": "MN-SF-173-2021",
+      "act": "yea",
+      "motion": "Senate Third reading Passed",
+      "gate_by_topic": {
+        "voting-rights": "none"
+      },
+      "note": "MN Senate, Senate Third reading Passed, 2021-05-03: yea (tally 34–32); census gate: none.",
+      "subjects": [
+        "photo ID required to vote in person and to register on election day",
+        "proof of identity and residence with absentee ballots",
+        "free voter identification card",
+        "provisional ballot with seven-day cure or sworn affidavit"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Minnesota) (voting-rights Stage 5, Minnesota); operative text read by a Sonnet fill agent from the official Minnesota text (Introduced (Revisor version 3), 2021-05-03; official copy, https://www.revisor.mn.gov/bills/92/2021/0/SF/173/versions/3/ (Open States text id 90357275))",
+        "fetched_at": "2026-12-03T22:39:35.181474Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/MN-SF-173-2021.v3.html",
+          "sha256": "02e3dc440c28c7b2a2e545052844344f035695cf98363081e9b2f70462839239"
+        }
+      }
+    },
+    {
+      "id": "1af4089bb5b64c0c194362cdd655b7330fe3abb0158aa65c74319899374b6159",
+      "kind": "own-words",
+      "url": "https://www.mnsenaterepublicans.com/?p=31204",
+      "date": "2021-05-04",
+      "date_precision": "day",
+      "passage": "There is a reason that voter ID is so overwhelmingly popular: it is a common-sense, easy way to restore credibility, integrity, and security in the elections process. Millions of Americans are now lacking trust in our system. This is one of the fastest and easiest ways we can restore their faith and protect the rights of all legal voters.",
+      "note": "Statement in a Senate caucus release after the Senate passed SF 173, a bill requiring photo ID for in-person, absentee and mail voting, with a free voter ID card.",
+      "subjects": [
+        "voter ID at the polls",
+        "mail-ballot ID",
+        "election integrity"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:55:46.990Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "fb13e6fdaf138346ac04fc832c2037f89adf5b0efe395eead8cb910e6b536ee6",
+      "kind": "own-words",
+      "url": "https://www.marshallindependent.com/news/local-news/2021/05/voter-id-bill-approved-by-mn-senate-faces-uphill-battle-in-house/",
+      "date": "2021-05",
+      "date_precision": "month",
+      "passage": "There is a reason that voter ID is so overwhelmingly popular: it is a common-sense, easy way to restore credibility, integrity, and security in the elections process, Dahms said.",
+      "note": "News story quoting him on the Senate voter ID bill (SF 173); the same words as his release. The story also describes the bill's contents: photo ID for in-person, absentee and mail voting, and a free voter ID card for those without one.",
+      "subjects": [
+        "voter ID at the polls",
+        "free state ID"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:55:46.990Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "fd8055bb5aee5e01acacb9faf9ac327a31dc187b773cb75ec1ebd64cd95401e7",
+      "kind": "own-words",
+      "url": "https://www.marshallindependent.com/opinion/local-columns/2023/02/democrats-drivers-licenses-for-all-proposal-lacks-critical-safeguards",
+      "date": "2023-02",
+      "date_precision": "month",
+      "passage": "The driver's licenses for all proposal also significantly compromises Minnesota's elections.",
+      "note": "His own newspaper column on the 2023 driver's licenses for all proposal. He says that combined with automatic voter registration of driver's license applicants, elections would be at risk, and that state-issued IDs for non-citizens could be misused.",
+      "subjects": [
+        "non-citizen ID and elections",
+        "automatic voter registration",
+        "election integrity"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-12-03T23:55:46.990Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -181,6 +278,32 @@
       ],
       "found": 0,
       "at": "2026-11-19T22:26:22.085Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "photo ID with absentee and mail ballots",
+        "free state ID for voters without ID",
+        "proof of citizenship to register or vote",
+        "non-citizen ID and elections",
+        "election integrity"
+      ],
+      "places": [
+        "sitting state senator, not on the 2026 ballot: announced 2026-01-22 he will not seek re-election, term ends January 2027 (https://www.mnsenaterepublicans.com/?p=47543)",
+        "On the Record (0 meetings)",
+        "the Senate caucus site: 2021 release read; site search page fetched but no other relevant item found",
+        "https://www.senate.mn/members/member_bio.html?mem_id=1026 (empty page, not usable)",
+        "https://ballotpedia.org/Gary_Dahms (not reviewed in detail; used only to confirm term end via search)",
+        "news search on name plus voter ID, proof of citizenship, election integrity",
+        "a 2023 newspaper column written by him (read)",
+        "no campaign site (not a candidate in 2026)",
+        "sponsor list: covered by bulk bill data"
+      ],
+      "found": 3,
+      "at": "2026-12-03T23:55:46.990Z",
       "by": "source-collector"
     }
   ]
