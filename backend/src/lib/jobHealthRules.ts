@@ -120,7 +120,6 @@ export const MEMBER_ID_HEALTH_LABELS: Record<string, string> = {
   people_two_ids_one_type: 'people holding two ids of one type',
   state_legislators_no_openstates: 'sitting state legislators with no trusted Open States id',
   congress_no_bioguide: 'sitting members of Congress with no bioguide id',
-  bioguide_column_differs: 'politicians whose bioguide_id column differs from the id map',
 };
 
 export function memberIdHealthLabel(key: string): string {
