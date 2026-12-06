@@ -263,6 +263,14 @@ export const GEOFENCE_DISTRICT_JOIN = `
         -- Keep in step with MTFCC_DISTRICT_TYPE_GUARD in src/lib/geoIdGuard.ts.
         OR (gb.mtfcc = 'G4020' AND lower(d.state) = 'pr' AND d.district_type = 'LOCAL_EXEC')
         OR (gb.mtfcc = 'G4040' AND d.district_type IN ('LOCAL', 'LOCAL_EXEC'))
+        -- MS ONLY: Mississippi's county subdivisions ARE the county's supervisor districts (Miss. Const.
+        -- art. 6 s 170; all 82 counties have exactly five, CC_0322), so the supervisor, constable, election
+        -- commissioner and justice court judge elected on one are COUNTY seats (CA_0548, Hinds County).
+        -- SCOPED TO MS deliberately, as DC and PR are above: elsewhere a county subdivision is a town or
+        -- township, and no other state's G4040 should match a COUNTY row by accident.
+        -- Keep in step with MTFCC_DISTRICT_TYPE_GUARD in src/lib/geoIdGuard.ts and with
+        -- connect.local_districts_at_point (CA_0547).
+        OR (gb.mtfcc = 'G4040' AND lower(d.state) = 'ms' AND d.district_type = 'COUNTY')
         OR (gb.mtfcc IN ('G4110', 'G4120') AND d.district_type IN ('LOCAL', 'LOCAL_EXEC'))
         OR (gb.mtfcc IN ('G5400', 'G5410', 'G5420') AND d.district_type = 'SCHOOL')
         OR (gb.mtfcc = 'X0001' AND d.district_type IN ('LOCAL', 'COUNTY'))

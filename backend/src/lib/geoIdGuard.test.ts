@@ -148,6 +148,33 @@ describe('X0029 — appellate districts derived as unions of counties', () => {
   });
 });
 
+describe('G4040 COUNTY — Mississippi supervisor districts (CA_0547, CA_0548)', () => {
+  const clause = "(gp.mtfcc = 'G4040' AND lower(d.state) = 'ms' AND d.district_type = 'COUNTY')";
+
+  it('admits COUNTY on G4040 for Mississippi, scoped to the state', () => {
+    // Mississippi's county subdivisions ARE its supervisor districts; Hinds County's supervisors,
+    // constables, election commissioners and justice court judges sit on them. Typed COUNTY without
+    // this clause, all twenty would be unreachable by address.
+    expect(MTFCC_DISTRICT_TYPE_GUARD).toContain(clause);
+  });
+
+  it('admits COUNTY on G4040 nowhere else', () => {
+    // Elsewhere a county subdivision is a town or township (Indiana, Wisconsin). Only the
+    // Mississippi-scoped line may name COUNTY on G4040.
+    const g4040 = MTFCC_DISTRICT_TYPE_GUARD.split('\n').filter((l) => l.includes("'G4040'") && l.trim().startsWith('OR'));
+    const withCounty = g4040.filter((l) => l.includes("'COUNTY'"));
+    expect(withCounty).toHaveLength(1);
+    expect(withCounty[0]).toContain("lower(d.state) = 'ms'");
+  });
+
+  it('admits the same in the geofence district join and in the member-page function', () => {
+    const queries = read('./districtQueries.ts');
+    expect(queries).toContain("(gb.mtfcc = 'G4040' AND lower(d.state) = 'ms' AND d.district_type = 'COUNTY')");
+    const fn = read('../../migrations/CA_0547_member_page_ms_supervisor_districts_county.sql');
+    expect(fn).toContain("(gb.mtfcc = 'G4040' AND lower(d.state) = 'ms' AND d.district_type = 'COUNTY')");
+  });
+});
+
 describe('X-CA-SBOE — California Board of Equalization districts', () => {
   it('admits X-CA-SBOE for STATE_BOARD explicitly, not via the X catch-all', () => {
     // The four BOE districts are the 2021 Citizens Redistricting Commission map, which has no
