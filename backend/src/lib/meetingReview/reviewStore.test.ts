@@ -57,6 +57,35 @@ describe('proposeChange', () => {
   });
 });
 
+describe('proposeChange seed', () => {
+  it('first insert writes seed values for columns the patch does not set; patch wins', async () => {
+    query.mockResolvedValue({ rows: [row()] });
+    await proposeChange('m1', 'S', { learnVoice: true, displayName: 'New' }, 'a', {
+      displayName: 'Old', politicianId: 'p1', politicianSlug: 'pol', localSlug: null, speakerStatus: null,
+    });
+    const [sql, params] = query.mock.calls[0];
+    const insertPart = sql.split('ON CONFLICT')[0];
+    expect(insertPart).toContain('politician_id');
+    expect(insertPart).toContain('speaker_status');
+    expect(params).toEqual(['m1', 'S', 'a', null, 'New', 'p1', 'pol', null, true]);
+  });
+
+  it('ON CONFLICT update does not touch seed-only columns', async () => {
+    query.mockResolvedValue({ rows: [row()] });
+    await proposeChange('m1', 'S', { learnVoice: true }, 'a', { politicianId: 'p1', displayName: 'Old' });
+    const updatePart = query.mock.calls[0][0].split('DO UPDATE SET')[1].split('RETURNING')[0];
+    expect(updatePart).toContain('learn_voice = EXCLUDED.learn_voice');
+    expect(updatePart).not.toContain('politician_id');
+    expect(updatePart).not.toContain('display_name');
+  });
+
+  it('a patch identity still excludes the other identity in the seeded insert', async () => {
+    query.mockResolvedValue({ rows: [row()] });
+    await proposeChange('m1', 'S', { localSlug: 'bob' }, 'a', { politicianId: 'p1', politicianSlug: 'pol' });
+    expect(query.mock.calls[0][1]).toEqual(['m1', 'S', 'a', null, null, 'bob']);
+  });
+});
+
 describe('pending merges', () => {
   it('listPendingMerges excludes applied', async () => {
     query.mockResolvedValue({ rows: [{ id: 'x', meeting_id: 'm1', source_label: 'A', target_label: 'B', similarity: 0.9, verdict: 'same', proposed_by: 'a', applied_at: null }] });

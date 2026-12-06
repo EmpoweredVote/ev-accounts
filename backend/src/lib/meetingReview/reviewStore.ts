@@ -129,7 +129,8 @@ export async function proposeChange(
   meetingId: string,
   label: string,
   patch: ReviewPatch,
-  actor: string
+  actor: string,
+  seed?: ReviewPatch
 ): Promise<SpeakerReview> {
   // One identity at a time: a politician link and a local person exclude each other.
   const effective: ReviewPatch = { ...patch };
@@ -141,13 +142,17 @@ export async function proposeChange(
     effective.politicianSlug = null;
   }
 
-  const keys = (Object.keys(PATCH_COLUMNS) as (keyof ReviewPatch)[]).filter(
-    (k) => effective[k] !== undefined
-  );
-  const cols = keys.map((k) => PATCH_COLUMNS[k]);
-  const params: unknown[] = [meetingId, label, actor, ...keys.map((k) => effective[k])];
-  const insertCols = ['meeting_id', 'label', 'status', 'proposed_by', 'proposed_at', 'updated_at', ...cols];
-  const insertVals = ['$1', '$2', `'proposed'`, '$3', 'now()', 'now()', ...cols.map((_, i) => `$${i + 4}`)];
+  // The first proposal seeds the row with the speaker's current identity (patch wins), so a
+  // later null means "cleared", not "untouched". ON CONFLICT only writes the patch columns.
+  const allKeys = Object.keys(PATCH_COLUMNS) as (keyof ReviewPatch)[];
+  const inserted: ReviewPatch = { ...seed, ...effective };
+  const patchKeys = allKeys.filter((k) => effective[k] !== undefined);
+  const insertKeys = allKeys.filter((k) => inserted[k] !== undefined);
+  const cols = patchKeys.map((k) => PATCH_COLUMNS[k]);
+  const insertColNames = insertKeys.map((k) => PATCH_COLUMNS[k]);
+  const params: unknown[] = [meetingId, label, actor, ...insertKeys.map((k) => inserted[k])];
+  const insertCols = ['meeting_id', 'label', 'status', 'proposed_by', 'proposed_at', 'updated_at', ...insertColNames];
+  const insertVals = ['$1', '$2', `'proposed'`, '$3', 'now()', 'now()', ...insertColNames.map((_, i) => `$${i + 4}`)];
   const updates = [
     `status = 'proposed'`,
     'proposed_by = EXCLUDED.proposed_by',

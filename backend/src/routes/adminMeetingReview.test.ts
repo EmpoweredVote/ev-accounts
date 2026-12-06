@@ -69,7 +69,7 @@ function sqlRouter(sql: string, params: unknown[] = []) {
     return { rows: localPeople.filter((p) => list.includes(p.slug)) };
   }
   if (/FROM meetings\.speakers/.test(sql)) {
-    if (/label = \$2/.test(sql)) return { rows: speakers.filter((s) => s.label === params[1]).map(() => ({ one: 1 })) };
+    if (/label = \$2/.test(sql)) return { rows: speakers.filter((s) => s.label === params[1]) };
     return { rows: speakers };
   }
   return { rows: [] };
@@ -167,6 +167,21 @@ describe('GET /:id/review', () => {
     expect(by).toEqual({ POL: true, PUB: false, STAFF: true, FREE: false, NON: false });
   });
 
+  it('canLearnVoice is false once a review row clears the politician or local person', async () => {
+    speakers = [
+      spk('UNL', { politician_id: POL, politician_slug: 'p', display_name: 'P' }),
+      spk('CLR', { local_slug: 'clerk', display_name: 'Clerk' }),
+    ];
+    localPeople = [{ slug: 'clerk', name: 'Clerk', role: 'staff' }];
+    mockListReviews.mockResolvedValue([
+      fakeReview('UNL', { politicianId: null, politicianSlug: null }),
+      fakeReview('CLR', { localSlug: null }),
+    ]);
+    const res = await request(app).get(`/api/admin/meetings/${MID}/review`);
+    const by = Object.fromEntries(res.body.speakers.map((s: any) => [s.label, s.canLearnVoice]));
+    expect(by).toEqual({ UNL: false, CLR: false });
+  });
+
   it('bad uuid -> 422, unknown meeting -> 404', async () => {
     expect((await request(app).get('/api/admin/meetings/nope/review')).status).toBe(422);
     meeting = null;
@@ -202,12 +217,20 @@ describe('mutations', () => {
     expect(mockPropose).not.toHaveBeenCalled();
   });
 
+  it('passes the current speaker as seed', async () => {
+    speakers = [spk('SPEAKER_00', { display_name: 'Jane', politician_id: POL, politician_slug: 'jd' })];
+    await request(app).post(`${base}/speakers/SPEAKER_00/unlink`);
+    expect(mockPropose.mock.calls[0][4]).toEqual({
+      displayName: 'Jane', politicianId: POL, politicianSlug: 'jd', localSlug: null, speakerStatus: null,
+    });
+  });
+
   it('name clears politician and local', async () => {
     const res = await request(app).post(`${base}/speakers/SPEAKER_00/name`).send({ name: 'Jane' });
     expect(res.status).toBe(200);
     expect(mockPropose).toHaveBeenCalledWith(MID, 'SPEAKER_00', {
       displayName: 'Jane', politicianId: null, politicianSlug: null, localSlug: null, speakerStatus: null,
-    }, 'rev-1');
+    }, 'rev-1', expect.any(Object));
   });
 
   it('link requires politicianId and politicianSlug together', async () => {

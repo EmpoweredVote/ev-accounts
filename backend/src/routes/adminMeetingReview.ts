@@ -80,13 +80,13 @@ interface SpeakerRow {
  * Whether the "learn this voice" switch is shown. Shared rule (a Python twin mirrors it):
  * learn only when speaker_status is null and (politician_id is set, or
  * (local_slug is set and that local person's role is not 'public_comment')).
- * The review row wins over the current speaker when the reviewer renamed it to free text.
+ * Where a review row exists its identity fields are authoritative (no fallback to the speaker).
  */
 function canLearnVoice(sp: SpeakerRow, review: SpeakerReview | null, roles: Map<string, string>): boolean {
   if ((review?.speakerStatus ?? null) !== null) return false;
-  const reviewOwnsIdentity = review != null && review.displayName != null;
-  const politicianId = reviewOwnsIdentity ? review.politicianId : (review?.politicianId ?? sp.politician_id);
-  const localSlug = reviewOwnsIdentity ? review.localSlug : (review?.localSlug ?? sp.local_slug);
+  // A review row is seeded from the speaker on first proposal, so its identity is authoritative.
+  const politicianId = review ? review.politicianId : sp.politician_id;
+  const localSlug = review ? review.localSlug : sp.local_slug;
   if (politicianId) return true;
   if (localSlug) return roles.get(localSlug) !== 'public_comment';
   return false;
@@ -199,22 +199,34 @@ router.get('/:id/review', ...guard, async (req: Request, res: Response): Promise
   }
 });
 
+/** The speaker's current identity, used to seed a review row on its first proposal. */
+function seedOf(r: Partial<SpeakerRow>): ReviewPatch {
+  return {
+    displayName: r.display_name ?? null,
+    politicianId: r.politician_id ?? null,
+    politicianSlug: r.politician_slug ?? null,
+    localSlug: r.local_slug ?? null,
+    speakerStatus: null,
+  };
+}
+
 /** Validates the meeting id and label; sends 422/404 itself and returns null on failure. */
-async function resolveLabel(req: Request, res: Response): Promise<{ id: string; label: string } | null> {
+async function resolveLabel(req: Request, res: Response): Promise<{ id: string; label: string; seed: ReviewPatch } | null> {
   const id = req.params.id as string;
   const label = req.params.label as string;
   if (!UUID_REGEX.test(id)) { fail(res, 422, 'INVALID_ID', 'Invalid UUID format'); return null; }
   const { rows } = await pool.query(
-    `SELECT 1 FROM meetings.speakers WHERE meeting_id = $1 AND label = $2 LIMIT 1`,
+    `SELECT display_name, politician_id, politician_slug, local_slug
+       FROM meetings.speakers WHERE meeting_id = $1 AND label = $2 LIMIT 1`,
     [id, label]
   );
   if (rows.length === 0) { fail(res, 404, 'NOT_FOUND', 'Unknown speaker label'); return null; }
-  return { id, label };
+  return { id, label, seed: seedOf(rows[0] as Partial<SpeakerRow>) };
 }
 
 type PatchBuilder = (
   req: Request,
-  ctx: { id: string; label: string }
+  ctx: { id: string; label: string; seed: ReviewPatch }
 ) => Promise<ReviewPatch | { error: string }> | ReviewPatch | { error: string };
 
 /** One reviewer mutation: validate, propose, log, return the updated SpeakerReview. */
@@ -225,7 +237,7 @@ function speakerRoute(path: string, verb: string, build: PatchBuilder) {
       if (!target) return;
       const patch = await build(req, target);
       if ('error' in patch && typeof patch.error === 'string') return fail(res, 422, 'VALIDATION_ERROR', patch.error);
-      const review = await proposeChange(target.id, target.label, patch as ReviewPatch, actorId(req));
+      const review = await proposeChange(target.id, target.label, patch as ReviewPatch, actorId(req), target.seed);
       await logAdminAction(actorId(req), `meeting_review_${verb}`, null, {
         meetingId: target.id,
         label: target.label,
@@ -311,13 +323,14 @@ router.post('/:id/review/accept-suggestions', ...guard, async (req: Request, res
   try {
     const [suggestions, { rows }] = await Promise.all([
       loadSuggestions(id),
-      pool.query<{ label: string }>(`SELECT label FROM meetings.speakers WHERE meeting_id = $1 ORDER BY label`, [id]),
+      pool.query<SpeakerRow>(`SELECT label, display_name, politician_id, politician_slug, local_slug FROM meetings.speakers WHERE meeting_id = $1 ORDER BY label`, [id]),
     ]);
     const accepted: string[] = [];
-    for (const { label } of rows) {
+    for (const row of rows) {
+      const label = row.label;
       const s = suggestions.get(label);
       if (!s) continue;
-      await proposeChange(id, label, suggestionPatch(s), actorId(req));
+      await proposeChange(id, label, suggestionPatch(s), actorId(req), seedOf(row));
       accepted.push(label);
     }
     await logAdminAction(actorId(req), 'meeting_review_accept_suggestions', null, { meetingId: id, accepted });
