@@ -80,6 +80,9 @@
 -- ROLLBACK: on the 3 terms whose source contains '| vacated: CA_0551:' set term_end NULL, how_ended NULL and strip the
 --   ' | vacated: CA_0551: ...' suffix; on their 3 offices set is_vacant false, vacant_since NULL.
 --
+-- STATUS: APPLIED to prod 2026-12-06 (scripts/apply-migration-file.mjs): drift unchanged at 268 / 33 / 235. Re-compare the
+--   same day (fresh fetch of both lists): 181/181 seats agree (174 by name, 3 written differently, 4 vacant on both sides).
+--
 -- CONTROLS
 --   * Seat counts: before, Senate 30 of 31 held (22 vacant) and House 150 of 150; after, Senate 30 and House 147; 177 distinct
 --     people after (nobody in two seats).
