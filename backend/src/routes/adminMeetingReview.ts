@@ -442,6 +442,7 @@ router.post('/:id/review/approve', ...guard, requireAdmin, async (req: Request, 
         approvedLabels: result.approvedLabels,
         mergesApplied: result.mergesApplied,
         skippedMerges: result.skippedMerges,
+        unappliedLabels: result.unappliedLabels,
         publish,
         forcedGate: result.forcedGate,
       });

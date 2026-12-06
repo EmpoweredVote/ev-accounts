@@ -463,7 +463,7 @@ describe('merge', () => {
 
 describe('approve', () => {
   const url = `/api/admin/meetings/${MID}/review/approve`;
-  const okResult = { ok: true, approvedLabels: ['A'], mergesApplied: 1, status: 'published', forcedGate: false, skippedMerges: [] };
+  const okResult = { ok: true, approvedLabels: ['A'], mergesApplied: 1, status: 'published', forcedGate: false, skippedMerges: [], unappliedLabels: ['G'] };
 
   it('reviewer (non-admin) -> 403 and nothing runs', async () => {
     adminImpl = (_req, res) => void res.status(403).json({ error: 'Admin access required' });
@@ -479,7 +479,7 @@ describe('approve', () => {
     expect(res.body).toMatchObject({ ok: true, approvedLabels: ['A'], status: 'published' });
     expect(mockApprove).toHaveBeenCalledWith(MID, { publish: true, forceGate: false, actor: 'rev-1' });
     expect(mockLog).toHaveBeenCalledWith('rev-1', 'meeting_review_approve', null, expect.objectContaining({
-      meetingId: MID, approvedLabels: ['A'], mergesApplied: 1, publish: true, forcedGate: false,
+      meetingId: MID, approvedLabels: ['A'], mergesApplied: 1, publish: true, forcedGate: false, unappliedLabels: ['G'],
     }));
   });
 

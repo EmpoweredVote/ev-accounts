@@ -50,6 +50,9 @@ const client = {
     if (/UPDATE meetings\.pending_merges/.test(q)) {
       const m = merges.find((x) => x.id === p[0]); if (m) m.applied_at = 'now'; return { rows: [] };
     }
+    if (/FROM meetings\.speaker_reviews/.test(q) && /speaker_status IS NOT NULL/.test(q)) {
+      return { rows: reviews.filter((r) => r.speaker_status).map((r) => ({ label: r.label })) };
+    }
     if (/FROM meetings\.speaker_reviews/.test(q) && q.startsWith('SELECT')) {
       return { rows: reviews.filter((r) => r.status === 'proposed') };
     }
@@ -59,6 +62,7 @@ const client = {
     if (/FROM essentials\.politicians/.test(q)) {
       const slug = politicianSlugs[p[0] as string]; return { rows: slug ? [{ slug }] : [] };
     }
+    if (/FROM meetings\.speakers/.test(q) && /ANY\(\$2\)/.test(q)) return { rows: speakers.filter((s) => (p[1] as string[]).includes(s.label)) };
     if (/FROM meetings\.speakers/.test(q) && /label = \$2/.test(q)) return { rows: speakers.filter((s) => s.label === p[1]) };
     if (/FROM meetings\.speakers/.test(q)) return { rows: speakers.map((s) => ({ ...s })) };
     if (/UPDATE meetings\.speakers/.test(q)) {
@@ -140,6 +144,59 @@ describe('approveMeeting', () => {
     const firstWrite = calls.findIndex((c) => c === 'UPDATE meetings.speakers');
     expect(firstMerge).toBeGreaterThan(-1);
     expect(firstWrite).toBeGreaterThan(firstMerge);
+  });
+
+  it('chain: B->C then A->B resolves A into C, both applied, approval succeeds', async () => {
+    speakers = [spk('A'), spk('B'), spk('C')];
+    merges = [
+      { id: 'm1', source_label: 'B', target_label: 'C', applied_at: null },
+      { id: 'm2', source_label: 'A', target_label: 'B', applied_at: null },
+    ];
+    mockApplyMerge.mockImplementation(async (_c: unknown, _m: string, src: string) => {
+      speakers = speakers.filter((s) => s.label !== src);
+      return { movedSegments: 1 };
+    });
+    const r = await approveMeeting(MID, opts);
+    expect(mockApplyMerge.mock.calls.map((c) => [c[2], c[3]])).toEqual([['B', 'C'], ['A', 'C']]);
+    expect(r).toMatchObject({ ok: true, mergesApplied: 2, skippedMerges: [] });
+  });
+
+  it('opposite pair: A->B applied, B->A skipped and marked applied, approval succeeds', async () => {
+    speakers = [spk('A'), spk('B')];
+    merges = [
+      { id: 'm1', source_label: 'A', target_label: 'B', applied_at: null },
+      { id: 'm2', source_label: 'B', target_label: 'A', applied_at: null },
+    ];
+    mockApplyMerge.mockImplementation(async (_c: unknown, _m: string, src: string) => {
+      speakers = speakers.filter((s) => s.label !== src);
+      return { movedSegments: 1 };
+    });
+    const r = await approveMeeting(MID, opts);
+    expect(mockApplyMerge).toHaveBeenCalledTimes(1);
+    expect(r).toMatchObject({ ok: true, mergesApplied: 1, skippedMerges: ['B'] });
+    expect(merges[1].applied_at).toBe('now');
+  });
+
+  it('a merge whose target is missing is skipped, not fatal', async () => {
+    merges = [{ id: 'm1', source_label: 'A', target_label: 'ZZ', applied_at: null }];
+    const r = await approveMeeting(MID, opts);
+    expect(mockApplyMerge).not.toHaveBeenCalled();
+    expect(r).toMatchObject({ ok: true, skippedMerges: ['A'] });
+  });
+
+  it('placeholder names and reviewed non-speakers are not duplicates', async () => {
+    speakers = [spk('A', { display_name: 'Unidentified Speaker' }), spk('B', { display_name: 'unidentified speaker' }),
+      spk('C', { display_name: 'Non-speaker' }), spk('D', { display_name: 'Non-speaker' }),
+      spk('E', { display_name: 'Chair' }), spk('F', { display_name: 'Chair' })];
+    reviews = [rev('E', { status: 'approved', speaker_status: 'non_speaker' }), rev('F', { status: 'approved', speaker_status: 'unidentified' })];
+    expect((await approveMeeting(MID, opts)).ok).toBe(true);
+  });
+
+  it('reports proposed reviews whose speaker is missing as unappliedLabels', async () => {
+    reviews = [rev('A', { display_name: 'Jane Doe' }), rev('GHOST', { display_name: 'Nobody' })];
+    const r = await approveMeeting(MID, opts);
+    expect(r).toMatchObject({ ok: true, approvedLabels: ['A'], unappliedLabels: ['GHOST'] });
+    expect(reviews.find((x) => x.label === 'GHOST')!.status).toBe('proposed');
   });
 
   it('duplicate non-CREC names -> DUPLICATE_NAMES and nothing written', async () => {

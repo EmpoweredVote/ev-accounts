@@ -12,7 +12,7 @@ import { applyMerge } from './merge.js';
 
 export interface ApproveOptions { publish: boolean; forceGate: boolean; actor: string }
 export type ApproveResult =
-  | { ok: true; approvedLabels: string[]; mergesApplied: number; status: string; forcedGate: boolean; skippedMerges: string[] }
+  | { ok: true; approvedLabels: string[]; mergesApplied: number; status: string; forcedGate: boolean; skippedMerges: string[]; unappliedLabels: string[] }
   | { ok: false; code: 'GATE_BLOCKED'; verdict: string | null }
   | { ok: false; code: 'DUPLICATE_NAMES'; groups: Record<string, string[]> };
 
@@ -24,6 +24,9 @@ interface ReviewRow {
   politician_slug: string | null;
   local_slug: string | null;
 }
+
+// Names the pipeline gives unreviewed placeholder speakers (review.py); not identities, so never duplicates.
+const PLACEHOLDER_NAMES = new Set(['unidentified speaker', 'non-speaker']);
 
 export async function approveMeeting(meetingId: string, opts: ApproveOptions): Promise<ApproveResult> {
   const client = await pool.connect();
@@ -45,17 +48,31 @@ export async function approveMeeting(meetingId: string, opts: ApproveOptions): P
     );
     let mergesApplied = 0;
     const skippedMerges: string[] = [];
+    // Merges applied in this run (source -> target), so later merges follow a label that was folded away.
+    const folded = new Map<string, string>();
+    const resolve = (label: string): string => {
+      let cur = label;
+      for (let i = 0; i <= folded.size && folded.has(cur); i++) cur = folded.get(cur)!;
+      return cur;
+    };
     for (const m of merges) {
-      const { rows: src } = await client.query(
-        `SELECT id FROM meetings.speakers WHERE meeting_id = $1 AND label = $2 LIMIT 1`,
-        [meetingId, m.source_label]
-      );
-      if (src.length === 0) {
+      const source = resolve(m.source_label);
+      const target = resolve(m.target_label);
+      let usable = source !== target;
+      if (usable) {
+        const { rows } = await client.query<{ label: string }>(
+          `SELECT label FROM meetings.speakers WHERE meeting_id = $1 AND label = ANY($2)`,
+          [meetingId, [source, target]]
+        );
+        usable = rows.length === 2;
+      }
+      if (!usable) {
         skippedMerges.push(m.source_label);
         await client.query(`UPDATE meetings.pending_merges SET applied_at = now() WHERE id = $1`, [m.id]);
         continue;
       }
-      await applyMerge(client, meetingId, m.source_label, m.target_label);
+      await applyMerge(client, meetingId, source, target);
+      folded.set(source, target);
       mergesApplied++;
     }
 
@@ -66,12 +83,16 @@ export async function approveMeeting(meetingId: string, opts: ApproveOptions): P
       [meetingId]
     );
     const approvedLabels: string[] = [];
+    const unappliedLabels: string[] = [];
     for (const r of reviews) {
       const { rows: sp } = await client.query<{ id: string }>(
         `SELECT id FROM meetings.speakers WHERE meeting_id = $1 AND label = $2 LIMIT 1`,
         [meetingId, r.label]
       );
-      if (sp.length === 0) continue;
+      if (sp.length === 0) {
+        unappliedLabels.push(r.label);
+        continue;
+      }
       const name = r.speaker_status ? null : r.display_name;
       let slug = r.politician_slug;
       if (r.politician_id && !slug) {
@@ -106,10 +127,15 @@ export async function approveMeeting(meetingId: string, opts: ApproveOptions): P
       `SELECT label, display_name, id_method FROM meetings.speakers WHERE meeting_id = $1`,
       [meetingId]
     );
+    const { rows: marked } = await client.query<{ label: string }>(
+      `SELECT label FROM meetings.speaker_reviews WHERE meeting_id = $1 AND speaker_status IS NOT NULL`,
+      [meetingId]
+    );
+    const markedLabels = new Set(marked.map((m) => m.label));
     const byName = new Map<string, typeof all>();
     for (const s of all) {
       const key = s.display_name?.trim().toLowerCase();
-      if (!key) continue;
+      if (!key || PLACEHOLDER_NAMES.has(key) || markedLabels.has(s.label)) continue;
       byName.set(key, [...(byName.get(key) ?? []), s]);
     }
     const groups: Record<string, string[]> = {};
@@ -132,12 +158,12 @@ export async function approveMeeting(meetingId: string, opts: ApproveOptions): P
         return { ok: false, code: 'GATE_BLOCKED', verdict };
       }
       forcedGate = !gatePassed;
-      await client.query(`UPDATE meetings.meetings SET status = 'published' WHERE id = $1`, [meetingId]);
+      await client.query(`UPDATE meetings.meetings SET status = 'published', updated_at = now() WHERE id = $1`, [meetingId]);
       status = 'published';
     }
 
     await client.query('COMMIT');
-    return { ok: true, approvedLabels, mergesApplied, status, forcedGate, skippedMerges };
+    return { ok: true, approvedLabels, mergesApplied, status, forcedGate, skippedMerges, unappliedLabels };
   } catch (err) {
     await client.query('ROLLBACK').catch(() => undefined);
     throw err;
