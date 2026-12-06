@@ -30,7 +30,11 @@ Leads. The old name rules still run, but they only FIND people; they write to `i
     then come back under the member's own Open States person, which the map already links by seat.
   The lead finders: a unique name match (first three letters of the first name or nickname + the whole last name), a
   whole name equal to one member's, a name-only record of a linked member, a "Family, I." record label (Maine), and
-  another record of a linked member (Nevada 2026-11-21: 18 members' 2019 sponsorships sat on a second record).
+  another record of a linked member (Nevada 2026-11-21: 18 members' 2019 sponsorships sat on a second record), a
+  name-only label that fits one member of its chamber by family name and the start of the given name ("Jensen (Kevin)",
+  "Michael Weissman" for Mike; a bare "Otten" on the family name alone), and a line the old idmap.tsv held that the map
+  does not take over (South Dakota 2026-12-06: 24 such lines, 4,169 votes, had fallen out of the file and every lead).
+  A lead leaves the file only when its record is linked: one no rule finds on a later run keeps its row.
   The leads file keeps a `decision` column across runs (keyed by people_id). Write what you did or why not
   ("map row CA_0490", "override added", "refused: a namesake in the other chamber", "dropped: 2 votes").
   A lead about a linked member's record with no decision fails the check: its votes are not on file until it is
@@ -122,6 +126,14 @@ for ls in sorted(people):
 SECTION = f'{HEADER} --write for {ST} '
 mine = lambda line: line.split('\t')[0].strip().isdigit() and int(line.split('\t')[0]) in people
 text = open(IDMAP).read().splitlines() if os.path.exists(IDMAP) else []
+# The lines the file held before this run (a hand line, or a name match from before task ID-5). One the map does not
+# take over becomes a lead below: South Dakota 2026-12-06, 24 such lines ("Jensen (Kevin)", "Otten", "Tad Perry") fell
+# out of the file and out of every lead, with 4,169 votes on them, because no name rule finds those labels.
+held = {}
+for line in text:
+    f = line.split('\t')
+    if mine(line) and len(f) > 1 and f[1].strip() not in ('', '-'):
+        held[int(f[0])] = (f[1].strip(), (f[2].strip().lstrip('# ') if len(f) > 2 else ''))
 bad = []
 if WRITE:
     keep = [l for l in text if not l.startswith(SECTION) and not mine(l)]
@@ -228,6 +240,46 @@ for ls in sorted(people):
     if pid in linked:
         lead(ls, pid, 'other record of a linked member' + ('' if own_chamber(ls, pid) else ' (another chamber: the same person, or a namesake?)'))
 
+# South Dakota, Colorado, Minnesota, Ohio 2026-12-06: a name-only voter printed as "Jensen (Kevin)", a bare "Otten", or
+# a formal given name the roster shortens ("Michael Weissman" for Mike, "Patricia Anderson" for Patti, "Robert McColley"
+# for Rob, "A. Hartsook"). Such a label points at the one roster member of its chamber whose family name is the label's
+# and whose first given name starts like the label's: the same first letter for an initial ("A."), the same first two
+# letters for a whole given name (Mike/Michael, Patti/Patricia; Mississippi's former senator "Robert L. Jackson" is not
+# Reginald Jackson, nor "Barbara Blackmon" Bradford). A label with no given name ("Otten", Hawaii's "NAKAMURA") fits on
+# the family name alone. A label of more than three words is a misread line ("Absent or those Cockerham"), not a name.
+# Two members, or none: no lead. Every such lead names its rule, for the person who checks it.
+PAREN = re.compile(r'^\s*([^()]+?)\s*\(([^()]+)\)\s*$')
+def family_given(label):
+    """(family name, start of the given name or '') of a name-only label, or None if it is not a name."""
+    label = (label or '').strip()
+    pm = PAREN.match(label)
+    if pm:
+        g = norm(pm.group(2)); return norm(pm.group(1)), g[:1] if len(g) == 1 else g[:2]
+    if LABEL.match(label): return None                    # "Family, I." has its own rule above
+    w = [x for x in re.sub(r'["“][^"”]*["”]', ' ', label).replace(',', ' ').split() if norm(x) not in SUFFIX and norm(x) not in TITLE]
+    if not w or len(w) > 3: return None
+    if len(w) == 1: return norm(w[0]), ''
+    g = norm(w[0]); return norm(w[-1]), g[:1] if len(g) == 1 else g[:2]
+def member_family(full):
+    w = [x for x in re.sub(r'["“][^"”]*["”]', ' ', full or '').replace(',', ' ').split() if norm(x) not in SUFFIX and not re.fullmatch(r'[A-Za-z]\.?', x)]
+    return (norm(w[-1]), norm(w[0])) if w else ('', '')
+for ls in sorted(people):
+    pr = people[ls]
+    if ls in idmap or not name_only(ls): continue
+    fg = family_given(pr.get('name'))
+    if not fg or not fg[0]: continue
+    office = CHAMBER.get(pr.get('role'))
+    fits = [pid for pid, r in legs.items() if (not office or office in norm(r.get('office')))
+            and member_family(r['full_name'])[0] == fg[0] and member_family(r['full_name'])[1].startswith(fg[1])]
+    if len(fits) == 1 and fits[0] in linked:
+        rule = {0: 'family name only', 1: 'family name and first initial', 2: 'family name and first two letters'}[len(fg[1])]
+        lead(ls, fits[0], f'name-only record: {rule} of one member of its chamber (check the roll call: a former namesake?)')
+
+# A line the old file held, for a record the map does not link and no rule above found (see `held`).
+for ls, (pid, note) in sorted(held.items()):
+    if ls in people and pid in legs:
+        lead(ls, pid, f'a line the old idmap.tsv held, not from the map ({note[:80]})' if note else 'a line the old idmap.tsv held, not from the map')
+
 
 def fix_for(ls, pid):
     if osid(ls):
@@ -248,10 +300,14 @@ def who(ls):
 
 # The leads file: rewritten each run, keeping each people_id's decision.
 COLS = ['people_id', 'record_name', 'record_seat', 'politician_id', 'member', 'kind', 'fix', 'decision']
+# A lead leaves the file only when its record is linked: one no rule finds this run (a line of the old idmap.tsv, found
+# once, before --write replaced it) is kept with the kind it had, so its votes cannot drop out of sight on a re-run.
 decided = {}
 if os.path.exists(LEADS):
     for r in csv.DictReader(open(LEADS), delimiter='\t'):
         if (r.get('decision') or '').strip(): decided[r['people_id']] = r['decision'].strip()
+        ls = int(r['people_id']) if (r.get('people_id') or '').strip().isdigit() else None
+        if ls in people and r.get('politician_id') in legs: lead(ls, r['politician_id'], r.get('kind') or 'a lead of an earlier run')
 with open(LEADS, 'w', newline='') as fh:
     w = csv.writer(fh, delimiter='\t', lineterminator='\n'); w.writerow(COLS)
     for ls, (pid, kind) in sorted(leads.items()):
