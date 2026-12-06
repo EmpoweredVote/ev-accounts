@@ -1,4 +1,4 @@
--- CC_0599: web meeting review (phase 1) — review tables, meeting_reviewer role, private bucket.
+-- CA_0538: web meeting review (phase 1) — review tables, meeting_reviewer role, private bucket.
 -- Adds meetings.speaker_reviews and meetings.pending_merges (server-only: RLS on, no policies,
 -- anon/authenticated revoked), the public.roles row 'meeting_reviewer' (same tier as
 -- staging_reviewer = 'connected'), and the private storage bucket 'meeting-review'.
@@ -60,13 +60,13 @@ BEGIN
    WHERE s.nspname = 'meetings' AND c.relname IN ('speaker_reviews','pending_merges')
      AND c.relkind = 'r' AND c.relrowsecurity;
   IF n <> 2 THEN
-    RAISE EXCEPTION 'CC_0599: expected 2 review tables with RLS on, found %', n;
+    RAISE EXCEPTION 'CA_0538: expected 2 review tables with RLS on, found %', n;
   END IF;
   IF (SELECT count(*) FROM public.roles WHERE slug = 'meeting_reviewer') <> 1 THEN
-    RAISE EXCEPTION 'CC_0599: meeting_reviewer role missing';
+    RAISE EXCEPTION 'CA_0538: meeting_reviewer role missing';
   END IF;
   IF (SELECT count(*) FROM storage.buckets WHERE id = 'meeting-review' AND public = false) <> 1 THEN
-    RAISE EXCEPTION 'CC_0599: meeting-review bucket missing or public';
+    RAISE EXCEPTION 'CA_0538: meeting-review bucket missing or public';
   END IF;
 END $$;
 
