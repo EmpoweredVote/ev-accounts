@@ -1,0 +1,301 @@
+import { beforeEach, describe, expect, it, vi } from 'vitest';
+import express from 'express';
+import request from 'supertest';
+
+const MID = '11111111-1111-1111-1111-111111111111';
+const POL = '22222222-2222-2222-2222-222222222222';
+
+const { mockQuery, mockReadJson, mockSignedUrl, mockListReviews, mockPropose, mockListMerges, mockLog, mockIsAdmin } =
+  vi.hoisted(() => ({
+    mockQuery: vi.fn(),
+    mockReadJson: vi.fn(),
+    mockSignedUrl: vi.fn(),
+    mockListReviews: vi.fn(),
+    mockPropose: vi.fn(),
+    mockListMerges: vi.fn(),
+    mockLog: vi.fn(),
+    mockIsAdmin: vi.fn(),
+  }));
+
+vi.mock('../lib/db.js', () => ({ pool: { query: mockQuery } }));
+vi.mock('../lib/meetingReview/reviewFiles.js', () => ({
+  readReviewJson: mockReadJson,
+  signedAudioUrl: mockSignedUrl,
+}));
+vi.mock('../lib/meetingReview/reviewStore.js', () => ({
+  listReviews: mockListReviews,
+  proposeChange: mockPropose,
+  listPendingMerges: mockListMerges,
+}));
+vi.mock('../lib/adminService.js', () => ({ logAdminAction: mockLog }));
+
+let authImpl = (req: any, _res: any, next: any) => { req.userId = 'rev-1'; next(); };
+let reviewerImpl = (_req: any, _res: any, next: any) => next();
+vi.mock('../middleware/auth.js', () => ({
+  requireAuth: (req: any, res: any, next: any) => authImpl(req, res, next),
+}));
+vi.mock('../middleware/requireMeetingReviewer.js', () => ({
+  requireMeetingReviewer: (req: any, res: any, next: any) => reviewerImpl(req, res, next),
+  isAdminUser: mockIsAdmin,
+}));
+
+import router from './adminMeetingReview.js';
+
+const app = express();
+app.use(express.json());
+app.use('/api/admin/meetings', router);
+
+interface SpeakerRow {
+  label: string; display_name: string | null; politician_id: string | null; politician_slug: string | null;
+  local_slug: string | null; id_method: string | null; confidence: number | null;
+}
+const spk = (label: string, o: Partial<SpeakerRow> = {}): SpeakerRow => ({
+  label, display_name: null, politician_id: null, politician_slug: null, local_slug: null,
+  id_method: null, confidence: null, ...o,
+});
+
+let speakers: SpeakerRow[];
+let segments: Array<{ label: string; start_time: number; end_time: number }>;
+let localPeople: Array<{ slug: string; name: string; role: string }>;
+let meeting: any;
+
+function sqlRouter(sql: string, params: unknown[] = []) {
+  if (/FROM meetings\.meetings/.test(sql)) return { rows: meeting ? [meeting] : [] };
+  if (/FROM meetings\.segments/.test(sql)) return { rows: segments };
+  if (/FROM meetings\.local_people/.test(sql) && /ILIKE/i.test(sql)) return { rows: localPeople };
+  if (/FROM meetings\.local_people/.test(sql)) {
+    const wanted = (params[0] as string[] | string);
+    const list = Array.isArray(wanted) ? wanted : [wanted];
+    return { rows: localPeople.filter((p) => list.includes(p.slug)) };
+  }
+  if (/FROM meetings\.speakers/.test(sql)) {
+    if (/label = \$2/.test(sql)) return { rows: speakers.filter((s) => s.label === params[1]).map(() => ({ one: 1 })) };
+    return { rows: speakers };
+  }
+  return { rows: [] };
+}
+
+const fakeReview = (label: string, o: any = {}) => ({
+  meetingId: MID, label, status: 'proposed', speakerStatus: null, displayName: null, politicianId: null,
+  politicianSlug: null, localSlug: null, learnVoice: false, acceptedSuggestion: false, proposedBy: 'rev-1',
+  proposedAt: null, approvedBy: null, approvedAt: null, ...o,
+});
+
+beforeEach(() => {
+  vi.resetAllMocks();
+  authImpl = (req: any, _res: any, next: any) => { req.userId = 'rev-1'; next(); };
+  reviewerImpl = (_req: any, _res: any, next: any) => next();
+  speakers = [spk('SPEAKER_00', { display_name: 'Jane Doe' })];
+  segments = [];
+  localPeople = [];
+  meeting = {
+    status: 'draft', event_kind: 'council', playback_kind: 'audio', audio_source: '/data/m.wav',
+    processing_metadata: { gate_verdict: 'pass', gate_coverage: 0.93 },
+  };
+  mockQuery.mockImplementation(async (sql: string, params: unknown[]) => sqlRouter(sql, params));
+  mockReadJson.mockResolvedValue(null);
+  mockSignedUrl.mockResolvedValue('https://signed/audio');
+  mockListReviews.mockResolvedValue([]);
+  mockListMerges.mockResolvedValue([]);
+  mockIsAdmin.mockResolvedValue(false);
+  mockPropose.mockImplementation(async (_m: string, label: string, patch: any) => fakeReview(label, patch));
+});
+
+describe('GET /:id/review', () => {
+  it('merges current speakers, reviews and suggestions', async () => {
+    speakers = [spk('SPEAKER_00', { display_name: 'Jane Doe', politician_id: POL, politician_slug: 'jane-doe', id_method: 'roster', confidence: 0.9 })];
+    mockListReviews.mockResolvedValue([fakeReview('SPEAKER_00', { displayName: 'Jane Q Doe' })]);
+    mockReadJson.mockImplementation(async (_id: string, name: string) =>
+      name === 'name_suggestions.json'
+        ? { suggestions: [{ label: 'SPEAKER_00', prefill_name: 'Jane Doe', lookup: { source: 'roster', politician_id: POL, local_slug: null } }] }
+        : { speakers: {} });
+    mockIsAdmin.mockResolvedValue(true);
+    const res = await request(app).get(`/api/admin/meetings/${MID}/review`);
+    expect(res.status).toBe(200);
+    expect(res.body).toMatchObject({
+      meetingId: MID, status: 'draft', eventKind: 'council', playbackKind: 'audio',
+      gate: { verdict: 'pass', coverage: 0.93 }, audioUrl: 'https://signed/audio', filesPresent: true, viewerIsAdmin: true,
+    });
+    const s = res.body.speakers[0];
+    expect(s.current).toEqual({ displayName: 'Jane Doe', politicianId: POL, politicianSlug: 'jane-doe', localSlug: null, idMethod: 'roster', confidence: 0.9 });
+    expect(s.review.displayName).toBe('Jane Q Doe');
+    expect(s.suggestion).toEqual({ name: 'Jane Doe', source: 'roster', politicianId: POL, localSlug: null });
+    expect(res.body.pendingMerges).toEqual([]);
+  });
+
+  it('with no bucket files returns 200, filesPresent false, suggestion null, names present', async () => {
+    const res = await request(app).get(`/api/admin/meetings/${MID}/review`);
+    expect(res.status).toBe(200);
+    expect(res.body.filesPresent).toBe(false);
+    expect(res.body.speakers[0].suggestion).toBeNull();
+    expect(res.body.speakers[0].current.displayName).toBe('Jane Doe');
+  });
+
+  it('clips are the 3 longest segments', async () => {
+    segments = [
+      { label: 'SPEAKER_00', start_time: 0, end_time: 2 },
+      { label: 'SPEAKER_00', start_time: 10, end_time: 40 },
+      { label: 'SPEAKER_00', start_time: 50, end_time: 55 },
+      { label: 'SPEAKER_00', start_time: 60, end_time: 80 },
+    ];
+    const res = await request(app).get(`/api/admin/meetings/${MID}/review`);
+    expect(res.body.speakers[0].segmentCount).toBe(4);
+    expect(res.body.speakers[0].clips).toEqual([
+      { start: 10, end: 40 }, { start: 60, end: 80 }, { start: 50, end: 55 },
+    ]);
+  });
+
+  it('audioUrl is null when audio_source is not a local path', async () => {
+    meeting.audio_source = 'https://youtube.com/x';
+    const res = await request(app).get(`/api/admin/meetings/${MID}/review`);
+    expect(res.body.audioUrl).toBeNull();
+    expect(mockSignedUrl).not.toHaveBeenCalled();
+  });
+
+  it('canLearnVoice rule', async () => {
+    speakers = [
+      spk('POL', { politician_id: POL, politician_slug: 'p' }),
+      spk('PUB', { local_slug: 'pub', display_name: 'Pat' }),
+      spk('STAFF', { local_slug: 'clerk', display_name: 'Clerk' }),
+      spk('FREE', { display_name: 'Someone' }),
+      spk('NON', { politician_id: POL, politician_slug: 'p' }),
+    ];
+    localPeople = [{ slug: 'pub', name: 'Pat', role: 'public_comment' }, { slug: 'clerk', name: 'Clerk', role: 'staff' }];
+    mockListReviews.mockResolvedValue([fakeReview('NON', { speakerStatus: 'non_speaker' })]);
+    const res = await request(app).get(`/api/admin/meetings/${MID}/review`);
+    const by = Object.fromEntries(res.body.speakers.map((s: any) => [s.label, s.canLearnVoice]));
+    expect(by).toEqual({ POL: true, PUB: false, STAFF: true, FREE: false, NON: false });
+  });
+
+  it('bad uuid -> 422, unknown meeting -> 404', async () => {
+    expect((await request(app).get('/api/admin/meetings/nope/review')).status).toBe(422);
+    meeting = null;
+    const res = await request(app).get(`/api/admin/meetings/${MID}/review`);
+    expect(res.status).toBe(404);
+    expect(res.body.code).toBe('NOT_FOUND');
+  });
+
+  it('non-reviewer -> 403', async () => {
+    reviewerImpl = (_req, res) => res.status(403).json({ error: 'no' });
+    expect((await request(app).get(`/api/admin/meetings/${MID}/review`)).status).toBe(403);
+  });
+});
+
+describe('GET /review/local-people', () => {
+  it('returns up to 20 matches', async () => {
+    localPeople = [{ slug: 'a', name: 'Alice', role: 'staff' }];
+    const res = await request(app).get('/api/admin/meetings/review/local-people?q=ali');
+    expect(res.status).toBe(200);
+    expect(res.body).toEqual([{ slug: 'a', name: 'Alice', role: 'staff' }]);
+    const call = mockQuery.mock.calls.find((c) => /ILIKE/i.test(c[0]))!;
+    expect(call[0]).toMatch(/LIMIT 20/);
+    expect(call[1]).toEqual(['%ali%']);
+  });
+});
+
+const base = `/api/admin/meetings/${MID}/review`;
+
+describe('mutations', () => {
+  it('name route rejects empty and over-long names with 422', async () => {
+    expect((await request(app).post(`${base}/speakers/SPEAKER_00/name`).send({ name: '  ' })).status).toBe(422);
+    expect((await request(app).post(`${base}/speakers/SPEAKER_00/name`).send({ name: 'x'.repeat(201) })).status).toBe(422);
+    expect(mockPropose).not.toHaveBeenCalled();
+  });
+
+  it('name clears politician and local', async () => {
+    const res = await request(app).post(`${base}/speakers/SPEAKER_00/name`).send({ name: 'Jane' });
+    expect(res.status).toBe(200);
+    expect(mockPropose).toHaveBeenCalledWith(MID, 'SPEAKER_00', {
+      displayName: 'Jane', politicianId: null, politicianSlug: null, localSlug: null, speakerStatus: null,
+    }, 'rev-1');
+  });
+
+  it('link requires politicianId and politicianSlug together', async () => {
+    const r1 = await request(app).post(`${base}/speakers/SPEAKER_00/link`).send({ politicianId: POL, name: 'J' });
+    expect(r1.status).toBe(422);
+    const r2 = await request(app).post(`${base}/speakers/SPEAKER_00/link`).send({ politicianId: 'bad', politicianSlug: 's', name: 'J' });
+    expect(r2.status).toBe(422);
+    const ok = await request(app).post(`${base}/speakers/SPEAKER_00/link`).send({ politicianId: POL, politicianSlug: 's', name: 'J' });
+    expect(ok.status).toBe(200);
+    const patch = mockPropose.mock.calls[0][2];
+    expect(patch).toMatchObject({ politicianId: POL, politicianSlug: 's', displayName: 'J' });
+    expect(patch.localSlug).toBeUndefined();
+  });
+
+  it('local-person with unknown slug -> 422', async () => {
+    const res = await request(app).post(`${base}/speakers/SPEAKER_00/local-person`).send({ localSlug: 'ghost', name: 'G' });
+    expect(res.status).toBe(422);
+    expect(mockPropose).not.toHaveBeenCalled();
+  });
+
+  it('local-person with known slug proposes without politician fields', async () => {
+    localPeople = [{ slug: 'clerk', name: 'Clerk', role: 'staff' }];
+    const res = await request(app).post(`${base}/speakers/SPEAKER_00/local-person`).send({ localSlug: 'clerk', name: 'Clerk' });
+    expect(res.status).toBe(200);
+    const patch = mockPropose.mock.calls[0][2];
+    expect(patch).toMatchObject({ localSlug: 'clerk', displayName: 'Clerk' });
+    expect(patch.politicianId).toBeUndefined();
+    expect(patch.politicianSlug).toBeUndefined();
+  });
+
+  it('mark validates status', async () => {
+    expect((await request(app).post(`${base}/speakers/SPEAKER_00/mark`).send({ status: 'weird' })).status).toBe(422);
+    expect((await request(app).post(`${base}/speakers/SPEAKER_00/mark`).send({ status: null })).status).toBe(200);
+  });
+
+  it('learn requires a boolean', async () => {
+    expect((await request(app).post(`${base}/speakers/SPEAKER_00/learn`).send({ learn: 'yes' })).status).toBe(422);
+  });
+
+  it('unknown label -> 404', async () => {
+    const res = await request(app).post(`${base}/speakers/NOPE/unlink`);
+    expect(res.status).toBe(404);
+    expect(res.body.code).toBe('NOT_FOUND');
+  });
+
+  it('non-reviewer -> 403', async () => {
+    reviewerImpl = (_req, res) => res.status(403).json({ error: 'no' });
+    expect((await request(app).post(`${base}/speakers/SPEAKER_00/unlink`)).status).toBe(403);
+  });
+
+  it('accept-suggestion 422 when none, accepts when present', async () => {
+    expect((await request(app).post(`${base}/speakers/SPEAKER_00/accept-suggestion`)).status).toBe(422);
+    mockReadJson.mockResolvedValue({ suggestions: [{ label: 'SPEAKER_00', prefill_name: 'Jane Doe', lookup: { source: 'web', politician_id: null, local_slug: null } }] });
+    const res = await request(app).post(`${base}/speakers/SPEAKER_00/accept-suggestion`);
+    expect(res.status).toBe(200);
+    expect(mockPropose.mock.calls[0][2]).toMatchObject({ displayName: 'Jane Doe', acceptedSuggestion: true });
+  });
+
+  it('accept-suggestions accepts every suggestion', async () => {
+    speakers = [spk('A'), spk('B')];
+    mockReadJson.mockResolvedValue({ suggestions: [
+      { label: 'A', prefill_name: 'Ann', lookup: { source: 'web' } },
+      { label: 'B', prefill_name: null, lookup: { source: 'transcript' } },
+    ] });
+    const res = await request(app).post(`${base}/accept-suggestions`);
+    expect(res.status).toBe(200);
+    expect(res.body).toEqual({ accepted: ['A'] });
+    expect(mockLog).toHaveBeenCalledWith('rev-1', 'meeting_review_accept_suggestions', null, expect.objectContaining({ meetingId: MID }));
+  });
+
+  it('each mutation calls logAdminAction with meeting_review_*', async () => {
+    localPeople = [{ slug: 'clerk', name: 'Clerk', role: 'staff' }];
+    mockReadJson.mockResolvedValue({ suggestions: [{ label: 'SPEAKER_00', prefill_name: 'J', lookup: { source: 'web' } }] });
+    const calls: Array<[string, any, string]> = [
+      ['name', { name: 'J' }, 'meeting_review_name'],
+      ['link', { politicianId: POL, politicianSlug: 's', name: 'J' }, 'meeting_review_link'],
+      ['unlink', {}, 'meeting_review_unlink'],
+      ['local-person', { localSlug: 'clerk', name: 'Clerk' }, 'meeting_review_local_person'],
+      ['clear-local-person', {}, 'meeting_review_clear_local_person'],
+      ['mark', { status: 'non_speaker' }, 'meeting_review_mark'],
+      ['learn', { learn: true }, 'meeting_review_learn'],
+      ['accept-suggestion', {}, 'meeting_review_accept_suggestion'],
+    ];
+    for (const [path, body, action] of calls) {
+      mockLog.mockClear();
+      const res = await request(app).post(`${base}/speakers/SPEAKER_00/${path}`).send(body);
+      expect(res.status, path).toBe(200);
+      expect(mockLog).toHaveBeenCalledWith('rev-1', action, null, expect.objectContaining({ meetingId: MID, label: 'SPEAKER_00' }));
+    }
+  });
+});
