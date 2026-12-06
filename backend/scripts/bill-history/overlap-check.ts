@@ -31,6 +31,7 @@ import path from 'node:path';
 import { pool } from '../../src/lib/db.js';
 import { loadCrosswalk } from '../../src/lib/openstates/crosswalk.js';
 import { jurisdictionFor } from '../../src/lib/legiscan/helpers.js';
+import { billKey as sharedBillKey } from '../../src/lib/legiscanSeatCheck.js';
 import type { BillPlan, VotePlan } from '../../src/lib/openstates/billHistory.js';
 
 const argv = process.argv.slice(2);
@@ -80,7 +81,9 @@ try {
 }
 
 // --- Roll calls on each side.
-const billKey = (n: string) => n.replace(/\s+/g, '').toUpperCase();
+// Shared key: drops spaces and punctuation and a number's leading zeros (LegiScan writes IN Senate bills "SB0465",
+// Open States "SB 465"; measured on IN 2025, where the old space-only key left 781 bills unpaired).
+const billKey = sharedBillKey;
 type Chamber = 'lower' | 'upper' | null;
 const lsDataset = arg('--legiscan-dataset');
 function lsChamber(externalVoteId: string, question: string): { chamber: Chamber; from: 'dataset' | 'question' | 'none' } {
