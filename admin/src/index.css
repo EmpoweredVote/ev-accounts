@@ -13,6 +13,13 @@
   --color-ev-black: #1c1c1c;
   /* v2.0 Civic Account Experience */
   --color-ev-blue: #3B82F6;       /* v2.0 primary CTA / focus ring */
+
+  /* 🔴 A SOLID BUTTON WEIGHT FOR ev-blue, NOT A SECOND BRAND COLOUR. White on #3B82F6 is
+     3.68:1 and fails AA; on this it is 5.25:1. It exists as a separate token because
+     REDEFINING --color-ev-blue WOULD TRADE ONE FAILURE FOR ANOTHER: `text-ev-blue` on a
+     dark page is 5.47:1 today and would drop to 3.84:1 at this value. Use this ONLY as a
+     background behind white text — never as a text colour. */
+  --color-ev-blue-strong: #155dfc;
 }
 
 /* 🔴🔴 THE DEFAULT TEXT COLOUR. THIS APP HAD NONE, AND DARK IS THE DEFAULT THEME.

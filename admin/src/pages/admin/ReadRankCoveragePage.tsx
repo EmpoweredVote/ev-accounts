@@ -77,7 +77,7 @@ export function ReadRankCoveragePage() {
           placeholder="Search races (e.g. Senate Texas)"
           className="border rounded px-3 py-2 flex-1 dark:bg-gray-800 dark:border-gray-600"
         />
-        <button type="submit" className="px-4 py-2 rounded bg-ev-blue text-white">Search</button>
+        <button type="submit" className="px-4 py-2 rounded bg-ev-blue-strong text-white">Search</button>
       </form>
 
       {races.length > 0 && !grid && (
