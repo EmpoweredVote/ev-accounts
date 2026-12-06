@@ -151,21 +151,55 @@ exists to produce.
 
 ## What this step is NOT
 
-- **Do not import.** `npm run banners:import --prefix backend -- NE` writes
-  `county_banner_review` rows and is the next step, not this one.
+- ✅ **DONE 2026-12-05 — the import has now run.** 93 counties, 416 candidates, 416 frames.
+  🔴 **THE COMMAND NEEDS THE DIRECTORY TOO**, or it prints usage and exits 2:
+  `npm run banners:import --prefix backend -- NE data/county-banners/NE`.
+  ⚠ It also could not run at all until `0f72275d9`: the CLI never loaded `.env` and died on
+  `SUPABASE_URL is not set` with the variable present the whole time.
 - **Do not write a migration**, crop, upload, or touch the essentials repo yet.
 - **Do not re-decide anything on the operator's behalf.** Bucket 3 counties need the operator to
   choose again, in a review surface, looking at the rendered band.
+
+## 🔴 THE REVIEW SURFACE IS A REAL ADMIN PAGE, NOT AN ARTIFACT
+
+**https://accounts.empowered.vote/admin/county-banners** — `admin/src/pages/admin/CountyBannerReviewPage.tsx`,
+route at `App.tsx:110`. It picks the photograph, carries both crop sliders (`verticalAnchor` for
+mobile, `focus` for desktop) with a live preview, and **writes every decision to
+`essentials.county_banner_review` as you make it.** No submit step and no export.
+
+🔴 **A STATE IS INVISIBLE THERE UNTIL IT IS IMPORTED.** That, and nothing else, is why the
+operator's 73 artifact decisions of 2026-11-19 never reached production: the page had no Nebraska
+rows to show. Decisions made anywhere other than this page do not exist as far as the banner
+generator is concerned.
+
+## ⚠ The orbital filter leaked, and it will leak again in the next state
+
+`CC_0600` deleted **17 NASA frames** that reached 12 Nebraska shortlists — five at option 0, the
+ONLY option in Arthur and Logan, and all five options in Pierce. `isPlacePhotograph` matched
+`ISS` only; Shuttle (`STS`), Skylab (`SL`) and Apollo frames went straight through. Fixed in
+`bbec72021`, with the caption lane's missing kind-screen fixed in `4c992e559`.
+
+▶ **Before reviewing any new state, ask the database first:**
+`SELECT geoid, commons_title FROM essentials.county_banner_candidates
+  WHERE commons_title ~* '^File:(ISS|STS|SL|AS)[0-9]+-(E-)?[0-9]+';`
+🔴 **The importer NEVER deletes a candidate**, so a corrected re-sweep cannot clean one up — it
+takes a migration, applied as `postgres` through the Supabase MCP, because `CC_0457` deliberately
+revoked DELETE from `ev_api` on these tables.
 
 ## Scope, so nobody reports this as finished when it is not
 
 - Nebraska has **93** counties. The operator decided **73**. The ceiling today is **68 keep**;
   5 are `round2` (Custer, Frontier, Greeley, Harlan, Saunders) and want another look.
 - The **20 counties with no row at all** are the ones the geometry lane found no candidate for.
-  They are the caption lane's and plan 4's map tier's case, and 🔴 **the caption lane's promotion
-  path has never run live** — Nebraska is what would first exercise it. Nebraska also has **no
+  They are the caption lane's and plan 4's map tier's case. Nebraska also has **no
   `G4110` place polygons** (only 32 states do), so its rows carry `place_list_available = false`
   and the provenance is weaker than Indiana's. Expect that; do not treat it as a defect.
+  - ❌ **CORRECTED 2026-12-05 — THIS FILE USED TO SAY "the caption lane's promotion path has
+    never run live" AND THAT IS FALSE.** Measured on prod: **8 caption-located candidates — 6 in
+    Indiana, 2 in Nebraska — and ONE OF THE INDIANA SIX IS A LIVE COUNTY BANNER TODAY.** The lane
+    has a track record. 🔴 The wrong line was read as fact by a whole session's reasoning before
+    anyone asked the database, and it made every caption-lane option look like a first flight.
+    ▶ Ask prod: `SELECT located_by, count(*) FROM essentials.county_banner_candidates GROUP BY 1`.
 
 ## After the diff, the rest of the path
 

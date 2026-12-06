@@ -191,7 +191,7 @@ function CountyCard({ row, onSaved }: { row: CountyReviewRow; onSaved: (r: Count
               </label>
               <p className="text-xs text-gray-500">
                 {creditLine(chosen.author)} · {chosen.licence} ·{' '}
-                <a href={chosen.sourcePageUrl} target="_blank" rel="noreferrer" className="underline">
+                <a href={chosen.sourcePageUrl} target="_blank" rel="noreferrer" className="text-ev-teal dark:text-ev-teal-light underline">
                   file page
                 </a>
               </p>
@@ -199,9 +199,9 @@ function CountyCard({ row, onSaved }: { row: CountyReviewRow; onSaved: (r: Count
                 <div className="text-xs border border-amber-300 bg-amber-50 dark:bg-amber-900/20 p-2 space-y-1">
                   <p>Placed by its caption, not by coordinates: “{chosen.captionText}”</p>
                   <p>
-                    <a href={chosen.captionSourceUrl ?? '#'} target="_blank" rel="noreferrer" className="underline">caption source</a>
+                    <a href={chosen.captionSourceUrl ?? '#'} target="_blank" rel="noreferrer" className="text-ev-teal dark:text-ev-teal-light underline">caption source</a>
                     {' · '}
-                    <a href={chosen.confirmingSourceUrl ?? '#'} target="_blank" rel="noreferrer" className="underline">confirming source</a>
+                    <a href={chosen.confirmingSourceUrl ?? '#'} target="_blank" rel="noreferrer" className="text-ev-teal dark:text-ev-teal-light underline">confirming source</a>
                   </p>
                   {chosen.placeListAvailable === false && (
                     <p>We hold no place polygons for {row.stateUsps}, so this caption could not be checked against our own place list.</p>
@@ -228,7 +228,7 @@ function CountyCard({ row, onSaved }: { row: CountyReviewRow; onSaved: (r: Count
         <button
           onClick={() => { setSelected(null); decide('needs_another_look'); }}
           disabled={save.kind === 'saving'}
-          className="px-3 py-1 text-sm rounded border"
+          className="px-3 py-1 text-sm rounded border border-gray-300 text-gray-700 hover:bg-gray-50 disabled:opacity-50 dark:border-gray-600 dark:text-gray-300 dark:hover:bg-gray-800"
         >
           Needs another look (ships blank)
         </button>
@@ -293,7 +293,7 @@ export function CountyBannerReviewPage() {
             <button
               key={s.stateUsps}
               onClick={() => load(s.stateUsps)}
-              className={`px-3 py-1 text-sm rounded border ${state === s.stateUsps ? 'border-ev-red' : ''}`}
+              className={`px-3 py-1 text-sm rounded border text-gray-700 hover:bg-gray-50 dark:text-gray-200 dark:hover:bg-gray-800 ${state === s.stateUsps ? 'border-ev-red' : 'border-gray-300 dark:border-gray-600'}`}
             >
               {s.stateUsps}
               <span className="text-xs text-gray-500">
