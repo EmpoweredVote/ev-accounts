@@ -72,6 +72,9 @@
 --   (flagged), so this file lowers total and flagged by one and leaves unflagged unchanged: 264 / 29 / 235. V6 compares
 --   with the values read inside this transaction before any write, not with these numbers.
 --
+-- STATUS: APPLIED to production 2026-12-06 (apply-migration-file.mjs, after merging master; the apply read 265 / 30 / 235
+--   -> 264 / 29 / 235). Re-read of the Legislature after: 140/140 seats match.
+--
 -- ROLLBACK: delete the 1 term and the 1 politician whose source ends 'CA_0563'; on office 43387a09-... set
 --   is_vacant true, vacant_since 2026-05-31.
 --
