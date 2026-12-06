@@ -11,8 +11,8 @@ one copy. It writes nothing outside --out (default `<stage5>/legiscan/inst-<xx>`
 Reads, under `<stage5>/legiscan`: `bills-<xx>.json` (scan_bills.py), `core-bills-<xx>.json`, `idmap.tsv`, the datasets
 `ds/<XX>-<sid>/<XX>/<session>/`, and `<stage5>/<xx>/scope.tsv` (politician_id, name). The state's name and its
 roll-call host come from the legislature profile (`data/legislatures/<xx>.json`).
-- Floor votes: only the roll calls convert.py placed from the legislature's own record (`_openstates.from_legislature`),
-  in chamber H or S. Every other dump vote is a committee vote or not placed. Two roll calls with one date, body and
+- Floor votes: the roll calls convert.py placed from the legislature's own record (`_openstates.from_legislature`), and
+  the dump rows it classed as floor votes (`committee` false, not marked not placed), in chamber H or S. Two roll calls with one date, body and
   tally are one vote (the later roll call is kept).
 - Sponsors: the dump's list, committee sponsors left out. --sponsor-version says where the list is from when the state's
   reader proved it against the text ("introduced text (By:)"); the default is "Open States sponsor list".
@@ -57,6 +57,17 @@ def pid_for(lsid, first, last, nick=''):
 
 
 VOTE = {1: 'yea', 2: 'nay', 3: 'absent', 4: 'absent'}
+
+
+def floor_vote(rc):
+    """A chamber floor roll call: read from the legislature's own record, or a dump row convert.py classed as a floor
+    vote (committee false, and not one of the rows it keeps as not placed, South Dakota and Mississippi). Utah,
+    2026-11-23: every dump floor vote outside 2025 was dropped here, so 2020 HB 36, 2022 HB 313 and 2026 HB 209,
+    HB 479 and SB 194 reached the pre-fill with no vote at all."""
+    if rc.get('chamber') not in ('H', 'S'): return False
+    o = rc.get('_openstates') or {}
+    if o.get('from_legislature'): return True
+    return o.get('committee') is False and not any(k.endswith('not_placed') for k in o)
 now = datetime.datetime.now(datetime.timezone.utc).isoformat().replace('+00:00', 'Z')
 os.makedirs(OUT, exist_ok=True)
 made, existing, unnamed = [], [], collections.Counter()
@@ -80,7 +91,7 @@ for bid in core:
         f = f"{sess}/vote/{v['roll_call_id']}.json"
         if not os.path.exists(f): continue
         rc = json.load(open(f))['roll_call']
-        if not (rc.get('_openstates') or {}).get('from_legislature') or rc['chamber'] not in ('H', 'S'): continue
+        if not floor_vote(rc): continue
         mem = []
         for mv in rc['votes']:
             p = people.get(mv['people_id'], {}); e = {'name': p.get('name', str(mv['people_id'])), 'vote': VOTE.get(mv['vote_id'], 'absent')}

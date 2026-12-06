@@ -1,8 +1,8 @@
 {
   "state": "ut",
   "name": "Utah",
-  "verified": "2026-11-15",
-  "source": "Open States pilot (Stage 5 tools), 2026-11-15: the November 2026 Open States dump converted with scripts/stage5/openstates/, and le.utah.gov roll-call pages read with the verifier's own fetch. Texts were not read in the pilot. Texts read 2026-11-15 in the gun-policy Stage 5 set-up session (102 bills, 2017-2026).",
+  "verified": "2026-11-23",
+  "source": "Open States pilot (Stage 5 tools), 2026-11-15: the November 2026 Open States dump converted with scripts/stage5/openstates/, and le.utah.gov roll-call pages read with the verifier's own fetch. Texts were not read in the pilot. Texts read 2026-11-15 in the gun-policy Stage 5 set-up session (102 bills, 2017-2026). Rechecked 2026-11-23 in the voting-rights Stage 5 set-up (2025 General Session roll calls read from le.utah.gov for 62 more bills; 143 bill texts read).",
   "chambers": {
     "lower": "House",
     "upper": "Senate"
@@ -12,7 +12,8 @@
     "No LegiScan dataset is on disk for Utah. Bills, sponsors and roll calls come from Open States data, converted to the same folder layout (UT-900018 to UT-900046, sessions 2017 to 2026; scripts/stage5/openstates/README.md). Each folder carries a .openstates.json; its ids are ours and no legiscan.com page exists for them.",
     "Open States holds NO roll call for the 2025 General Session or the 2025 First Special Session (the bills and sponsors are there). scripts/stage5/openstates/fetch-legislature-rollcalls.ts reads the missing floor roll calls from le.utah.gov, for the bills it is given, and convert.py merges them (the session's .openstates.json lists them under rollcalls_from_legislature). Done 2026-11-15 for the 17 gun-policy bills of the 2025 General Session: 30 floor roll calls. 🔴 Any other bill of those two sessions still has no roll call on disk: after the bill scan, run the fetch for every 2025 bill the scan found that the marker does not list, then convert the whole state again.",
     "Open States holds nothing for Utah before 2017.",
-    "In the 2017 to 2020 rows no voter is linked to a person; the converter links a printed label (\"Snider, C.\") to the person who carries the same label in the same chamber in later sessions, and lists each such link in .openstates.json."
+    "In the 2017 to 2020 rows no voter is linked to a person; the converter links a printed label (\"Snider, C.\") to the person who carries the same label in the same chamber in later sessions, and lists each such link in .openstates.json.",
+    "2026-11-23: 62 more 2025 General Session bills fetched (the supplement now holds 107 roll calls for 50 bills); a bill not in its rollcalls_from_legislature list still has none."
   ],
   "votes": {
     "mode": "legiscan-plan",
@@ -54,6 +55,13 @@
     "Old text links in the bulk data are http:// and fail; use https://.",
     "Enrolled PDFs from 2024 run to 150 MB (allow a long download). Some 2024 enrolled PDFs are \"Microsoft: Print To PDF\" files with no fonts (the words are drawn as outlines), so no text can be read from them; read the last earlier version and say so.",
     "Roll-call motions read \"House passed 2nd/3rd reading\", \"Senate passed 2nd & 3rd readings/suspension\", \"<Chamber> failed\", \"<Chamber> concurs with Senate amendment\" and \"... Conference Committee - Final Passage\"; committee votes say \"Committee:\".",
-    "A special-session bill's store id puts the session before the year (UT-SR-902-S1-2021); the store refuses UT-SR-902-2021-S1."
+    "A special-session bill's store id puts the session before the year (UT-SR-902-S1-2021); the store refuses UT-SR-902-2021-S1.",
+    "The 2025 General Session bill data file of a joint resolution is not at le.utah.gov/data/2025GS/SJR0007.json (404): the roll-call fetch stops on it, so name bills only, or look up the resolution's file name first (2026-11-23).",
+    "Open States floor votes outside 2025 are dump rows with committee false and a DynaBill/svotes.jsp address; they are floor votes (bill_skeletons.py keeps them since 2026-11-23).",
+    "A text list can name a one-page transmittal sheet (/Session/2025/transmit/SB341S10.pdf) beside the introduced PDF; read the introduced or substitute PDF instead."
+  ],
+  "seats": [
+    75,
+    29
   ]
 }

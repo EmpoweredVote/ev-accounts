@@ -151,6 +151,188 @@
           "sha256": "e5baf9a490c26d3b84c0a434a9a0f159776d2cb828b7837e0af757c448758103"
         }
       }
+    },
+    {
+      "id": "ce9a5a887b6c32bfe48491f3785fb07262673484bedd81468ae1a9041119a938",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2020/bills/static/HB0036.html",
+      "date": "2020-02-10",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-36-2020",
+      "act": "yea",
+      "motion": "Senate passed 3rd reading",
+      "gate_by_topic": {
+        "voting-rights": "near-unanimous"
+      },
+      "note": "UT Senate, Senate passed 3rd reading, 2020-02-10: yea (tally 29–0); census gate: near-unanimous.",
+      "subjects": [
+        "list of accepted voter IDs (photo, tribal, or two non-photo documents)",
+        "show ID at the polling place, else provisional ballot cured by the Monday after",
+        "copy of ID with a returned mail ballot for a voter required to show ID"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Utah) (voting-rights Stage 5, Utah); operative text read by a Sonnet fill agent from the official Utah text (Enrolled; official copy, https://le.utah.gov/~2020/bills/hbillenr/HB0036.pdf (Open States text id 90095660))",
+        "fetched_at": "2026-11-23T21:02:13.284147Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/UT-HB-36-2020.enrolled.pdf",
+          "sha256": "4418f5785add34d0b166c6a44572e59b9ad1a1cec31529e1a5bad1ee34df17bd"
+        }
+      }
+    },
+    {
+      "id": "926f6b8229f92a34dab32be9c50b0616ee59f741bbcbffdce1de77059108925f",
+      "kind": "own-words",
+      "url": "https://www.yahoo.com/news/articles/utah-lieutenant-governor-says-save-230036731.html",
+      "date": "2026-03-18",
+      "date_precision": "day",
+      "passage": "Utah law already requires both voter ID and American citizenship to vote. The SAVE America Act would hurt Utah voters and preempt state laws in ways that don't make sense.",
+      "note": "Social media post quoted by Utah News Dispatch (via Yahoo) about the federal SAVE America Act; says Utah already requires voter ID and citizenship.",
+      "subjects": [
+        "voter ID at the polls",
+        "proof of citizenship to vote",
+        "SAVE America Act"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-11-24T16:18:58.719Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "8d45ee5b3bb80b36f15bbb1b0e5e810954cc794540e07c9bd32dcbe44194ac55",
+      "kind": "own-words",
+      "url": "https://www.yahoo.com/news/articles/utah-lieutenant-governor-says-save-230036731.html",
+      "date": "2026-03-18",
+      "date_precision": "day",
+      "passage": "If we want a federal law mandating voter ID or Documentary Proof of Citizenship, and it's really not about disenfranchising a bunch of voters, then states and voters need an onramp with time to prepare — get the documents, obtain the right ID, set up the system,",
+      "note": "Social media post quoted by Utah News Dispatch; she says a federal ID or documentary-proof mandate needs lead time for voters and states, and that the SAVE America Act would take effect immediately.",
+      "subjects": [
+        "voter ID",
+        "documentary proof of citizenship",
+        "SAVE America Act"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-11-24T16:18:58.719Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "41ca9f81c3617b010e18f667cefcd14476557dbdd915eb5b3e79149369ae0b01",
+      "kind": "own-words",
+      "url": "https://www.yahoo.com/news/articles/utah-lieutenant-governor-says-save-230036731.html",
+      "date": "2026-03-18",
+      "date_precision": "day",
+      "passage": "violating our Constitutional right to a secret ballot.",
+      "note": "Quoted fragment from her post: she says the bill's requirement of ID photocopies in the mail-ballot return envelope would violate the Utah secret-ballot right. The story also reports she said Utah will require the last four digits of a driver licence or Social Security number with the signature in 2029 'in a way that preserves ballot secrecy'.",
+      "subjects": [
+        "mail-ballot ID",
+        "photocopy of ID with mail ballot",
+        "SAVE America Act"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-11-24T16:18:58.719Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "785cd3ab241f89a006829478c72f100ec1d2562104c6400931b887932f6ed441",
+      "kind": "own-words",
+      "url": "https://www.yahoo.com/news/articles/utah-lieutenant-governor-says-save-230036731.html",
+      "date": "2026-03-18",
+      "date_precision": "day",
+      "passage": "Remember when you had to dig up all your documents and show them to the DLD when we switched to REAL ID? For the SAA, you'll have to do that all over again to register to vote.",
+      "note": "Post quoted in a news story: she says documentary proof of citizenship under the federal bill would mean voters re-gathering documents to register.",
+      "subjects": [
+        "proof of citizenship to register",
+        "SAVE America Act"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-11-24T16:18:58.719Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "3cfda0d1fe81e15a5362c1df1aca214af38bb98907038677e017c904282da77a",
+      "kind": "own-words",
+      "url": "https://www.ksl.com/article/51297098/utah-lieutenant-governor-announces-audit-of-citizenship-on-voter-rolls",
+      "date": "2025-04-17",
+      "date_precision": "day",
+      "passage": "My office is conducting a full citizenship audit of Utah's voter rolls, similar to those recently conducted by other states. The audit will give us insight into the scope of any current problems and vulnerabilities and help us identify what changes may be needed to ensure that only eligible citizens are voting.",
+      "note": "Her post on X announcing a citizenship audit of the voter rolls, quoted by KSL.",
+      "subjects": [
+        "voter-roll citizenship check",
+        "non-citizen voting"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-11-24T16:18:58.719Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "42db5a1c889d082a505c8e135a541e38bbb4c68a8160f3f1bf6a5dca2d30e10c",
+      "kind": "own-words",
+      "url": "https://www.ksl.com/article/51297098/utah-lieutenant-governor-announces-audit-of-citizenship-on-voter-rolls",
+      "date": "2025-04-17",
+      "date_precision": "day",
+      "passage": "For example, rather than threaten election officials with jail time for something they have no control over, let's give them better access to the tools they need to properly identify citizenship,",
+      "note": "Statement to KSL about the federal proof-of-citizenship bill's penalties on election officials; she calls instead for better tools to identify citizenship.",
+      "subjects": [
+        "proof of citizenship to register",
+        "SAVE Act"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-11-24T16:18:58.719Z",
+        "method": "webfetch"
+      }
+    },
+    {
+      "id": "f4c71198b1f98d1e1e1df97e231f9ca6d4dbd201613de2a5778e9ceef5bfb833",
+      "kind": "own-words",
+      "url": "https://www.ksl.com/article/fear-sells-facts-are-boring-utah-lt-gov-henderson-defends-election-security/51494778",
+      "date": "2026-05-08",
+      "date_precision": "day",
+      "passage": "I think that vote by mail in general makes states have much cleaner voting lists than if you have only in-person,\" she said. \"If you have only in-person, there's really no incentive to clean off people who moved or died because people show up with their ID and they vote in-person and that's that.",
+      "note": "KSL interview: she says vote by mail keeps voter lists cleaner than in-person voting where voters show ID.",
+      "subjects": [
+        "voter ID at the polls",
+        "voter-roll maintenance",
+        "vote by mail"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-11-24T16:18:58.719Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -180,6 +362,36 @@
       ],
       "found": 0,
       "at": "2026-11-15T21:14:26.546Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "mail-ballot ID",
+        "proof of citizenship to register or vote",
+        "SAVE America Act",
+        "voter-roll citizenship audit",
+        "non-citizen voting"
+      ],
+      "places": [
+        "On the Record (0 appearances, no meeting files)",
+        "blocked: https://ltgovernor.utah.gov/?p=5120 (403 to curl; fetch tool showed only a May 2026 citizenship-review page title with a PDF link, no quotable words)",
+        "blocked: https://ltgovernor.utah.gov/?s=voter+ID",
+        "blocked: https://ballotpedia.org/Deidre_Henderson",
+        "blocked: https://townlift.com/2026/03/utah-lieutenant-governor-says-save-act-would-hurt-utah-voters-as-sen-lee-leads-its-charge/",
+        "blocked: https://www.newsfromthestates.com/article/about-6k-utah-voters-needing-prove-citizenship-under-new-law-fewer-2k-have-responded",
+        "not reviewed: https://www.kuer.org/politics-government/2026-10-05/trump-admin-voting-gamesmanship-keeps-her-up-at-night-says-lt-gov-henderson",
+        "not reviewed: legislature bill pages (votes and sponsors already on file)",
+        "web search: Henderson voter ID, mail ballot, proof of citizenship (1 search)",
+        "news story in KSL, May 2026 interview",
+        "news story from Utah News Dispatch via Yahoo, March 2026",
+        "news story in KSL, April 2025",
+        "status: Lieutenant Governor, statewide office holder, appointed/elected in 2024; not on a 2026 ballot (not confirmed by a fetched page)"
+      ],
+      "found": 7,
+      "at": "2026-11-24T16:18:58.719Z",
       "by": "source-collector"
     }
   ]

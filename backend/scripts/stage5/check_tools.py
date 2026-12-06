@@ -3256,22 +3256,28 @@ def shared_set_up_scripts_build_skeletons_a_fill_wave_and_the_staged_store(t):
     open(f'{L}/idmap.tsv', 'w').write('7\tp-cy\tCy Cole\n')
     for pid, fn, ln in ((5, 'Ann', 'Able'), (6, 'Bo', 'Baker'), (7, 'Cyrus', 'Cole')):
         J(f'{sess}/people/{pid}.json', {'person': {'people_id': pid, 'name': f'{fn} {ln}', 'first_name': fn, 'last_name': ln, 'nickname': ''}})
-    def rc(n, chamber, desc, yea, nay, record=True):
+    def rc(n, chamber, desc, yea, nay, record=True, os_=None):
         J(f'{sess}/vote/{n}.json', {'roll_call': {'roll_call_id': n, 'date': '2025-03-01', 'desc': desc, 'chamber': chamber, 'yea': yea, 'nay': nay, 'absent': 1, 'nv': 0,
-            'state_link': f'https://x/{n}', **({'_openstates': {'from_legislature': True}} if record else {}),
+            'state_link': f'https://x/{n}', **({'_openstates': {'from_legislature': True}} if record else {'_openstates': os_} if os_ else {}),
             'votes': [{'people_id': 5, 'vote_id': 1}, {'people_id': 6, 'vote_id': 2}, {'people_id': 7, 'vote_id': 4}]}})
     rc(1, 'H', 'Final  Action', 80, 40); rc(2, 'H', 'Final Action', 80, 40); rc(3, 'S', 'Conference Committee Report', 38, 2); rc(4, 'S', 'Committee vote', 5, 4, record=False)
+    # Utah 2026-11-23: a dump row convert.py classed as a floor vote is a floor vote; a committee row, or one kept as not placed, is not
+    rc(5, 'H', 'House passed 3rd reading', 62, 13, record=False, os_={'committee': False}); rc(6, 'H', 'Committee: x', 6, 3, record=False, os_={'committee': True})
+    rc(7, 'S', 'not placed', 20, 9, record=False, os_={'committee': False, 'sd_not_placed': 'the bill\'s record was not read'})
     def bill(num, votes, title='An act'):
         J(f'{sess}/bill/{num}.json', {'bill': {'title': title, 'description': 'd', 'state_link': f'https://x/{num}', 'session': {'year_start': 2025},
             'texts': [{'type': 'Introduced', 'state_link': f'https://x/{num}.pdf', 'doc_id': 1, 'mime': 'application/pdf'}],
             'sponsors': [{'people_id': 5, 'name': 'Ann Able', 'first_name': 'Ann', 'last_name': 'Able', 'sponsor_type_id': 1}, {'people_id': 0, 'name': 'Committee', 'first_name': '', 'last_name': '', 'sponsor_type_id': 1, 'committee_sponsor': 1}],
             'votes': [{'roll_call_id': n} for n in votes]}})
-    bill('HB2001', [1, 2, 3, 4]); bill('SB0007', [])
+    bill('HB2001', [1, 2, 3, 4]); bill('SB0007', []); bill('HB2003', [5, 6, 7])
     J(f'{L}/bills-ks.json', [{'bill_id': 11, 'sid': 1, 'num': 'HB2001', 'y': 2025, 'special': 0, 'sess': '2025-2026 Regular Session', 'status': 4},
-                             {'bill_id': 12, 'sid': 1, 'num': 'SB0007', 'y': 2025, 'special': 0, 'sess': '2025-2026 Regular Session', 'status': 1}])
-    J(f'{L}/core-bills-ks.json', [11, 12])
+                             {'bill_id': 12, 'sid': 1, 'num': 'SB0007', 'y': 2025, 'special': 0, 'sess': '2025-2026 Regular Session', 'status': 1},
+                             {'bill_id': 13, 'sid': 1, 'num': 'HB2003', 'y': 2025, 'special': 0, 'sess': '2025-2026 Regular Session', 'status': 4}])
+    J(f'{L}/core-bills-ks.json', [11, 12, 13])
     sk = lambda *a, ok=True: run('bill_skeletons.py', '--stage5', t, '--state', 'ks', '--topic', 'made-up-topic', '--store', f'{t}/store', *a, ok=ok)
-    p = sk(); assert 'made 2' in p.stdout and 'floor-vote bills 1' in p.stdout, p.stdout + p.stderr
+    p = sk(); assert 'made 3' in p.stdout and 'floor-vote bills 2' in p.stdout, p.stdout + p.stderr
+    assert [(v['body'], v['yes']) for v in json.load(open(f'{L}/inst-ks/KS-HB-2003-2025.json'))['votes']] == [('KS House', 62)], 'a dump floor vote is kept; a committee or not-placed row is not'
+    os.remove(f'{L}/inst-ks/KS-HB-2003-2025.json'); J(f'{L}/core-bills-ks.json', [11, 12])   # the rest of this check uses two bills
     h = json.load(open(f'{L}/inst-ks/KS-HB-2001-2025.json')); s7 = json.load(open(f'{L}/inst-ks/KS-SB-7-2025.json'))
     assert [(v['body'], v['yes'], v['motion']) for v in h['votes']] == [('KS House', 80, 'Final Action'), ('KS Senate', 38, 'Conference Committee Report')], 'two roll calls of one tally are one vote; a vote not from the record is left out'
     assert [m.get('politician_id') for m in h['votes'][0]['members']] == ['p-ann', 'p-bo', 'p-cy'] and h['votes'][0]['members'][2]['vote'] == 'absent', 'idmap first, then one exact name'

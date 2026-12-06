@@ -147,6 +147,29 @@
         "fetched_at": "2026-11-15T21:13:11.466Z",
         "method": "webfetch"
       }
+    },
+    {
+      "id": "facb6b16824087ffd5a65bca42f11798ca52f9e6733945176af95703d4e6b350",
+      "kind": "record",
+      "url": "https://clerk.house.gov/evs/2006/roll459.xml",
+      "date": "2006-09-20",
+      "date_precision": "day",
+      "instrument_id": "US-HR-4844-2006",
+      "act": "yea",
+      "motion": "On Passage",
+      "note": "US House vote on the Federal Election Integrity Act of 2006 (H.R. 4844), which would require a government-issued photo ID to vote in federal elections and proof of citizenship to register. Passed 228-196. He voted yea. He did not vote on the earlier motion to recommit (roll 458).",
+      "subjects": [
+        "voter ID at the polls",
+        "proof of citizenship to register"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "source-collector",
+        "fetched_at": "2026-11-23T21:55:14.654Z",
+        "method": "webfetch"
+      }
     }
   ],
   "searches": [
@@ -176,6 +199,33 @@
       ],
       "found": 4,
       "at": "2026-11-15T21:13:11.466Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "proof of citizenship to register",
+        "mail-ballot ID",
+        "election integrity",
+        "non-citizen voting"
+      ],
+      "places": [
+        "On the Record (0 appearances)",
+        "Salt Lake Tribune 2026 voter guide for House District 6 (confirms he is on the November 2026 ballot; he did not answer the questionnaire, nothing on the subject)",
+        "KSL news stories on his 2025-26 return to the Legislature (nothing on the subject)",
+        "House caucus member page https://house.utleg.gov/rob-bishop/ (read, nothing on the subject)",
+        "blocked: https://ballotpedia.org/Rob_Bishop",
+        "blocked: https://le.utah.gov/house2/detail.jsp?i=BISHOPR (page returned almost no content)",
+        "campaign site: none found; https://robbishop.com did not load",
+        "web searches on his name plus voter ID, mail ballot, proof of citizenship, election integrity: no statement of his own found",
+        "ontheissues.org government reform page (lead only; original located on the House clerk site)",
+        "House clerk roll call records for 2006 (H.R. 4844)",
+        "not reviewed: Utah floor debate on H.B. 300, H.B. 209, H.B. 479 (audio only; votes already on file)"
+      ],
+      "found": 1,
+      "at": "2026-11-23T21:55:14.654Z",
       "by": "source-collector"
     }
   ]

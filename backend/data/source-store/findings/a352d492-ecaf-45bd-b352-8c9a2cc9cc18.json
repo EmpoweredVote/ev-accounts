@@ -628,6 +628,98 @@
           "sha256": "bfa22c6da1b64f4da5e61fbe84d7eaa5df9caa24c39f98535162f56a6285db91"
         }
       }
+    },
+    {
+      "id": "c38a72901b31a8d96a43ce7b30060d4afcd477059fee1939848b44db5c60f9ae",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2025/bills/static/HB0300.html",
+      "date": "2025-03-06",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-300-2025",
+      "act": "yea",
+      "motion": "Senate Senate/ passed 2nd & 3rd readings/ suspension",
+      "gate_by_topic": {
+        "voting-rights": "none"
+      },
+      "note": "UT Senate, Senate Senate/ passed 2nd & 3rd readings/ suspension, 2025-03-06: yea (tally 19–10); census gate: none.",
+      "subjects": [
+        "mail-ballot ID"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Utah) (voting-rights Stage 5, Utah); operative text read by a Sonnet fill agent from the official Utah text (Enrolled; official copy, https://le.utah.gov/Session/2025/bills/enrolled/HB0300.pdf (Open States text id 90105548))",
+        "fetched_at": "2026-11-23T21:02:13.284147Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/UT-HB-300-2025.enrolled.pdf",
+          "sha256": "0aef45527c0079d75da25b6aae142919a56f0d8c59e99c0dac050d665ec9aa52"
+        }
+      }
+    },
+    {
+      "id": "0ab5dfe34bdc38aba4315be15b6c815bbefc3c2af09e046703253bcbd2e7f8fe",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2026/bills/static/HB0209.html",
+      "date": "2026-03-04",
+      "date_precision": "day",
+      "instrument_id": "UT-HB-209-2026",
+      "act": "yea",
+      "motion": "Senate Senate/ passed 2nd & 3rd readings/ suspension",
+      "gate_by_topic": {
+        "voting-rights": "none"
+      },
+      "note": "UT Senate, Senate Senate/ passed 2nd & 3rd readings/ suspension, 2026-03-04: yea (tally 17–8); census gate: none.",
+      "subjects": [
+        "document proving U.S. citizenship needed to vote a full ballot",
+        "federal-only ballot for voters without citizenship proof",
+        "provisional ballot cured by citizenship proof before canvass",
+        "list of accepted citizenship documents"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Utah) (voting-rights Stage 5, Utah); operative text read by a Sonnet fill agent from the official Utah text (Enrolled; official copy, https://le.utah.gov/Session/2026/bills/enrolled/HB0209.pdf (Open States text id 90116550))",
+        "fetched_at": "2026-11-23T21:02:13.284147Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/UT-HB-209-2026.enrolled.pdf",
+          "sha256": "82b43e99b504cb6ba0c80ba56a1087925a3a183c65652cf41701652170592603"
+        }
+      }
+    },
+    {
+      "id": "a90914eb70339dc2f64a30e10c3745e04514d8e9531aa9c3d0442dc1a97865b3",
+      "kind": "record",
+      "url": "https://le.utah.gov/~2026/bills/static/SB0194.html",
+      "date": "2026-03-06",
+      "date_precision": "day",
+      "instrument_id": "UT-SB-194-2026",
+      "act": "yea",
+      "motion": "Senate Senate/ concurs with House amendment",
+      "gate_by_topic": {
+        "voting-rights": "multi-subject"
+      },
+      "note": "UT Senate, Senate Senate/ concurs with House amendment, 2026-03-06: yea (tally 20–7); census gate: multi-subject.",
+      "subjects": [
+        "utility and bank statements struck from the two-document ID list",
+        "last four digits of an ID number on the mail-ballot envelope, plus signature check",
+        "copy of ID in the return envelope for voters not yet identified"
+      ],
+      "topic_keys": [
+        "voting-rights"
+      ],
+      "provenance": {
+        "fetched_by": "Open States bulk data (Utah) (voting-rights Stage 5, Utah); operative text read by a Sonnet fill agent from the official Utah text (Enrolled; official copy, https://le.utah.gov/Session/2026/bills/enrolled/SB0194.pdf (Open States text id 90116285))",
+        "fetched_at": "2026-11-23T21:02:13.284147Z",
+        "method": "api",
+        "saved_copy": {
+          "path": ".planning/research/s3-prep-voting-rights/stage5/legiscan/texts/UT-SB-194-2026.enrolled.pdf",
+          "sha256": "315e29e1198c6e579e9a45c2a40fb5128b3bd8457dec9e2cb79432b9c6a1e156"
+        }
+      }
     }
   ],
   "searches": [
@@ -658,6 +750,62 @@
       ],
       "found": 0,
       "at": "2026-11-15T21:16:23.686Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "mail-ballot ID",
+        "proof of citizenship to register or vote",
+        "SAVE Act",
+        "voter-roll checks",
+        "non-citizen voting",
+        "election integrity laws"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "https://senate.utah.gov/ (home page names Sen. Heidi Balderree as Caucus Manager; confirms sitting state senator)",
+        "not reviewed: https://senate.utah.gov/senators/heidi-balderree (404, no member bio page found at guessed addresses)",
+        "no campaign site found (guessed addresses did not load)",
+        "blocked: https://ballotpedia.org/Heidi_Balderree (403)",
+        "web search x3: no result quoting her on the subject",
+        "news stories on 2026 Utah ID and citizenship bills (Deseret News, Utah News Dispatch via Yahoo, Ballotpedia News): fetched, none names her",
+        "not reviewed: le.utah.gov floor debate (audio only)",
+        "nothing on the subject: Senate site search for her name"
+      ],
+      "found": 0,
+      "at": "2026-11-23T21:57:47.331Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "mail-ballot ID",
+        "proof of citizenship to register or vote",
+        "SAVE Act",
+        "election integrity laws",
+        "voter-roll checks"
+      ],
+      "places": [
+        "On the Record (0 appearances found, also searched by name)",
+        "blocked: https://www.heidibalderree.com/ (campaign site, no connection from curl; bare domain also not reachable)",
+        "https://senate.utah.gov/sen/BALDEH/ (official member page read; page is script-driven and shows no issue statements, nothing on the subject)",
+        "https://en.wikipedia.org/wiki/Heidi_Balderree (confirms she holds Senate District 22, won a first full term in 2024 and was unopposed in that general election; so a sitting senator, not on the 2026 ballot; nothing on the subject)",
+        "https://utahpolicy.com/news-release/69408-heidi-balderree-announces-reelection-bid-for-utah-senate-district-22 (her 2024 reelection announcement: transportation, education, taxes, crony capitalism; nothing on the subject)",
+        "https://www.heraldextra.com/news/local/2023/oct/30/new-state-senator-for-district-22-plans-to-address-transportation-education-and-taxes (2023 profile; nothing on the subject)",
+        "https://www.heraldextra.com/news/2026/feb/28/utah-lawmakers-again-weigh-whether-to-require-in-person-id-for-by-mail-ballots/ (news story on H.B. 479; does not quote her)",
+        "https://kslnewsradio.com/2049834/heidi-balderree-discusses-plans-as-utahs-newest-senator/ (fetched, no text on the subject)",
+        "not reviewed: https://ballotpedia.org/Heidi_Balderree (server error on both tries)",
+        "not reviewed: https://libertasutah.org/legislator/BALDEH/ and https://justfacts.votesmart.org/candidate/212860 (no readable text returned)",
+        "web searches on her name plus voter ID, proof of citizenship, mail ballot, election integrity, and the bill numbers: no result quoting her",
+        "the House caucus page house.utleg.gov/?p=15436 was not re-read, as instructed"
+      ],
+      "found": 0,
+      "at": "2026-11-24T16:23:03.177Z",
       "by": "source-collector"
     }
   ]

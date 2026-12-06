@@ -196,6 +196,56 @@
       "found": 8,
       "at": "2026-11-15T21:12:15.018Z",
       "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "voters with no ID",
+        "mail-ballot ID",
+        "proof of citizenship to register or vote",
+        "SAVE Act",
+        "election integrity",
+        "voter-roll checks",
+        "non-citizen voting"
+      ],
+      "places": [
+        "On the Record (0 meetings)",
+        "Salt Lake Tribune 2026 voter guide Q&A for House District 39 (https://www.sltrib.com/news/politics/2026/10/12/ken-ivory-faces-drew-howells-2026/): Howells' answers cover corruption, affordability, water, surveillance, Amendment A and B; nothing on the subject",
+        "Ballotpedia https://ballotpedia.org/Drew_Howells: blocked (server error on fetch); search summary only, not used as a source",
+        "https://ivoterguide.com/candidate/95037/race/33771/election/1486: fetched, no text on the subject",
+        "https://secure.actblue.com/donate/drewhowells (campaign fundraising page): nothing on the subject",
+        "no separate campaign site URL found in search results",
+        "two web searches on name plus subject words: nothing on the subject",
+        "not reviewed: https://bluevoterguide.org/fr/UT/candidate_Drew_Howells/721840",
+        "status note: on the Nov 3, 2026 general-election ballot for Utah House District 39; one search summary reports he won (not confirmed from a page I read)"
+      ],
+      "found": 0,
+      "at": "2026-11-23T21:48:30.644Z",
+      "by": "source-collector"
+    },
+    {
+      "topic_key": "voting-rights",
+      "season": 3,
+      "subjects": [
+        "voter ID at the polls",
+        "mail-ballot ID",
+        "proof of citizenship to register or vote",
+        "election integrity",
+        "non-citizen voting"
+      ],
+      "places": [
+        "On the Record (0 appearances, 0 name matches)",
+        "the campaign site https://www.howells4utah.com/ (home page, issues page, blog list): nothing on the subject; only ballot-measure posts on Amendments A and B",
+        "https://www.sltrib.com/news/politics/2026/10/12/ken-ivory-faces-drew-howells-2026/ (candidate Q&A, confirms he is in the 2026 House District 39 general-election race): nothing on the subject",
+        "https://ivoterguide.com/candidate/95037/race/33771/election/1486: questionnaire item on voting without photo ID left unanswered by him",
+        "not reviewed: https://ballotpedia.org/Drew_Howells (page returned an error to fetch)",
+        "web search for the campaign site and his name: no official legislature member page (not a sitting legislator); no op-eds or newsletters found"
+      ],
+      "found": 0,
+      "at": "2026-11-24T16:21:12.417Z",
+      "by": "source-collector"
     }
   ]
 }
