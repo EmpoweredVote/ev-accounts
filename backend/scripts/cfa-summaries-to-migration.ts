@@ -9,6 +9,7 @@
  * needs_review is not "no". Dry-run the output on prod (BEGIN … ROLLBACK) before applying it.
  */
 
+import { fileURLToPath } from 'node:url';
 import * as fs from 'fs';
 import * as path from 'path';
 import { parseCsv, buildMigrationSql } from './lib/cfaSummaryMigration.js';
@@ -33,6 +34,6 @@ const sql = buildMigrationSql(parseCsv(fs.readFileSync(csv, 'utf8')), {
   sourceSystem,
   date: new Date().toISOString().slice(0, 10),
 });
-const out = path.join(path.dirname(new URL(import.meta.url).pathname), '..', 'migrations', `${slot}_filed_report_summaries_${suffix}.sql`);
+const out = path.join(path.dirname(fileURLToPath(new URL(import.meta.url))), '..', 'migrations', `${slot}_filed_report_summaries_${suffix}.sql`);
 fs.writeFileSync(out, sql, 'utf8');
 console.log(`wrote ${out}`);

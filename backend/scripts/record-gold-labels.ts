@@ -11,6 +11,7 @@
  *
  * The gold file must live OUTSIDE the repo (it may never reach a coder prompt).
  */
+import { fileURLToPath } from 'node:url';
 import 'dotenv/config';
 import { existsSync, readFileSync } from 'node:fs';
 import { join, resolve } from 'node:path';
@@ -19,7 +20,7 @@ import { parseGoldFile } from './lib/goldLabels.js';
 const arg = (n: string) => { const i = process.argv.indexOf(n); return i > 0 ? process.argv[i + 1] : undefined; };
 const file = arg('--file'); const seasonId = arg('--season-id'); const APPLY = process.argv.includes('--apply');
 if (!file || !seasonId) { console.error('usage: --file <gold.json> --season-id <uuid> [--apply]'); process.exit(2); }
-const repoRoot = resolve(new URL('../..', import.meta.url).pathname);
+const repoRoot = resolve(fileURLToPath(new URL('../..', import.meta.url)));
 if (resolve(file).startsWith(repoRoot + '/')) { console.error(`refusing: ${file} is inside the repo — gold must never be where a coder input could read it`); process.exit(2); }
 
 const parsed = parseGoldFile(JSON.parse(readFileSync(file, 'utf8')));

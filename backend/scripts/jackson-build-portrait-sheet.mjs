@@ -1,7 +1,8 @@
+import { fileURLToPath } from 'node:url';
 import * as fs from 'fs';
 import * as path from 'path';
 
-const SP = path.dirname(new URL(import.meta.url).pathname.replace(/^\//, ''));
+const SP = path.dirname(fileURLToPath(new URL(import.meta.url)));
 const rows = JSON.parse(fs.readFileSync(path.join(SP, 'jx-processed.json'), 'utf8'));
 
 // 🔴 PER-IMAGE ALT IS THE LOAD-BEARING PART. A contact sheet is blind when the wrong person is

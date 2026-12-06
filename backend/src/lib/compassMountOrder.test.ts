@@ -1,7 +1,8 @@
+import { fileURLToPath } from 'node:url';
 import { describe, it, expect } from 'vitest';
 import { readFileSync } from 'node:fs';
 
-const INDEX = new URL('../index.ts', import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1');
+const INDEX = fileURLToPath(new URL('../index.ts', import.meta.url));
 
 /**
  * 🔴 THE BUG THIS EXISTS TO PREVENT, BECAUSE IT SHIPPED ONCE.
@@ -49,7 +50,7 @@ describe('public /api/compass routers mount before the admin auth gate', () => {
   // rather than left passing for the wrong reason.
   it('compassAdmin still gates path-lessly, which is why order matters', () => {
     const admin = readFileSync(
-      new URL('../routes/compassAdmin.ts', import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1'),
+      fileURLToPath(new URL('../routes/compassAdmin.ts', import.meta.url)),
       'utf8',
     );
     expect(admin).toMatch(/router\.use\(\s*requireAuth/);

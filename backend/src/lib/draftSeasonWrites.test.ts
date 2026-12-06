@@ -1,3 +1,4 @@
+import { fileURLToPath } from 'node:url';
 import { describe, it, expect, vi, beforeEach } from 'vitest';
 import { readFileSync, readdirSync } from 'node:fs';
 import { join, relative, sep } from 'node:path';
@@ -21,7 +22,7 @@ import { writeVerifiedStance, accumulateEvidence } from './researchEvidenceServi
 // ANY politician_answers row, and getCompassPoliticians listed anyone holding one — so a draft-only
 // answer would have put a person on the voter compass. Every reader of the three tables is checked.
 
-const SRC = new URL('..', import.meta.url).pathname.replace(/^\/([A-Za-z]:)/, '$1');
+const SRC = fileURLToPath(new URL('..', import.meta.url));
 
 const blankComments = (text: string) =>
   text.replace(/\/\*[\s\S]*?\*\//g, (m) => m.replace(/[^\n]/g, ' ')).replace(/\/\/[^\n]*/g, (m) => m.replace(/[^\n]/g, ' '));
