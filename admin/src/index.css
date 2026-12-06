@@ -4,7 +4,23 @@
 
 @theme {
   /* Empowered Vote brand colors */
-  --color-ev-red: #FF5740;        /* Empower features */
+  /* 🔴 A DARK-MODE TEXT COLOUR AND A BACKGROUND. NOT LIGHT-MODE TEXT. #FF5740 as text is
+     2.79–3.14:1 on this app's light surfaces and 4.67–6.41:1 on its dark ones. The rule
+     for text on a surface that FLIPS with the theme is `text-red-700 dark:text-ev-red`.
+
+     🔴 THE RULE IS ABOUT THE SURFACE, NOT THE TOKEN, AND THREE PLACES NEED THE OPPOSITE
+     ANSWER. ProfilePage's posts panel and its invitee chips are `bg-gray-900`/`bg-gray-800`
+     with NO `dark:` counterpart — dark in BOTH themes. There ev-red already passes
+     (5.11–5.65:1) and adding `text-red-700` for light mode would drop it to 2.50:1. They
+     are listed by name in the guard so they cannot be "fixed" by a sweep. ▶ Read the
+     element's background before you pair a colour; a token cannot tell you what it sits on.
+
+     ⚠ The same trap runs the other way in ConnectedExplainerModal's tier cards, whose
+     headers are fixed LIGHT pastels. ev-red was 2.26:1 there in both themes, so no pair
+     helps; that one subtitle takes a hand-picked dark coral, as the Inform card beside it
+     already did. As a BACKGROUND (`bg-ev-red`) the coral is kept exactly — see
+     --color-ev-black, the label weight that made that possible. */
+  --color-ev-red: #FF5740;        /* Empower features; dark-mode text, or a background */
   --color-ev-teal: #00657C;       /* Connect (dark / primary) */
   --color-ev-teal-light: #59B0C4; /* Connect (light mode / resonant votes) */
   --color-ev-yellow: #FED12E;     /* Inform features and Gems */
