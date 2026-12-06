@@ -9,6 +9,11 @@
  * 'id_crosswalk' or 'manual'; written by a reviewed migration). Each session must be a LegiScan session we hold
  * (legislative_sessions.source = 'legiscan') that the session crosswalk has not handed to Open States.
  *
+ * --from-disk <datasets root> (task 4.IN-b): read each session from its LegiScan dataset FOLDER on disk
+ * (.planning/research/legiscan-cache/datasets/<ST>-<id>/) instead of a ZIP. No LegiScan query, no archive upload. The
+ * folder's LegiScan hash must equal the hash the weekly job loaded (legiscan_dataset_state), so the rows are those of
+ * the dataset the session holds; --cache is then not needed.
+ *
  * LegiScan: through the counted gate only (client.ts, research share). The dataset list and each dataset ZIP are
  * saved in --cache and read from there on the next run, so a dry run then --apply costs 1 + one per session queries
  * once. With --apply the ZIP is also archived to the legiscan-datasets bucket, as the weekly job does.
@@ -26,6 +31,7 @@ import { archiveDataset } from '../../src/lib/legiscan/archive.js';
 import { jurisdictionFor, type DatasetListEntry } from '../../src/lib/legiscan/helpers.js';
 import { legiscanSessionsHandedToOpenStates, loadCrosswalk } from '../../src/lib/openstates/crosswalk.js';
 import { planMemberFill, type DbBill } from '../lib/legiscanMemberFill.js';
+import { diskDatasetReader, openDiskDataset } from '../../src/lib/legiscan/diskHistory.js';
 
 const args = process.argv.slice(2);
 const opt = (k: string) => (args.includes(k) ? args[args.indexOf(k) + 1] : undefined);
@@ -34,12 +40,13 @@ const SESSIONS = (opt('--sessions') ?? '').split(',').filter(Boolean).map(Number
 const PEOPLE = (opt('--people') ?? '').split(',').filter(Boolean).map(Number);
 const CACHE = opt('--cache');
 const APPLY = args.includes('--apply');
-if (!STATE || !SESSIONS.length || !PEOPLE.length || !CACHE || !path.isAbsolute(CACHE)) {
-  console.error('usage: legiscan-member-fill.ts --state XX --sessions 2037,2166 --people 1,2 --cache <abs dir> [--apply]');
+const FROM_DISK = opt('--from-disk');
+if (!STATE || !SESSIONS.length || !PEOPLE.length || (!FROM_DISK && (!CACHE || !path.isAbsolute(CACHE)))) {
+  console.error('usage: legiscan-member-fill.ts --state XX --sessions 2037,2166 --people 1,2 (--cache <abs dir> | --from-disk <datasets root>) [--apply]');
   process.exit(2);
 }
 const apiKey = process.env.LEGISCAN_API_KEY ?? '';
-fs.mkdirSync(CACHE, { recursive: true });
+if (CACHE) fs.mkdirSync(CACHE, { recursive: true });
 const jurisdiction = jurisdictionFor(STATE);
 const BATCH = 5000;
 
@@ -77,7 +84,7 @@ async function main(): Promise<number> {
     if (missing.length) { console.error(`refused: no trusted id-map row for LegiScan people ${missing.join(', ')}`); return 1; }
 
     const handed = legiscanSessionsHandedToOpenStates(loadCrosswalk());
-    const list = await datasetList();
+    const list = FROM_DISK ? [] : await datasetList();
     let failed = false;
     for (const sid of SESSIONS) {
       if (handed.has(sid)) { console.error(`refused: session ${sid} is handed to Open States (crosswalk)`); return 1; }
@@ -86,10 +93,24 @@ async function main(): Promise<number> {
         [jurisdiction, String(sid)]);
       if (s.rows.length !== 1) { console.error(`refused: no LegiScan session ${sid} for ${jurisdiction}`); return 1; }
       const sessionId: string = s.rows[0].id;
-      const ds = list.find((d) => d.session_id === sid);
-      if (!ds) { console.error(`refused: session ${sid} not in LegiScan's dataset list`); return 1; }
-      const zip = await datasetZip(ds);
-      const reader = await readDatasetZip(zip);
+      let ds: DatasetListEntry | undefined;
+      let zip: Buffer | null = null;
+      let reader: Pick<Awaited<ReturnType<typeof readDatasetZip>>, 'billIds' | 'readBills' | 'readRollCall'>;
+      if (FROM_DISK) {
+        const disk = openDiskDataset(FROM_DISK, STATE!, sid);
+        const st = await client.query('SELECT dataset_hash FROM essentials.legiscan_dataset_state WHERE legiscan_session_id = $1', [sid]);
+        if (st.rows[0]?.dataset_hash !== disk.hash) {
+          console.error(`refused: folder hash ${disk.hash} is not the hash the weekly job loaded for ${sid} (${st.rows[0]?.dataset_hash ?? 'none'})`);
+          return 1;
+        }
+        ds = { session_id: sid, year_start: 0, dataset_hash: disk.hash, access_key: '' };
+        reader = diskDatasetReader(disk);
+      } else {
+        ds = list.find((d) => d.session_id === sid);
+        if (!ds) { console.error(`refused: session ${sid} not in LegiScan's dataset list`); return 1; }
+        zip = await datasetZip(ds);
+        reader = await readDatasetZip(zip);
+      }
 
       const b = await client.query(
         `SELECT external_id, id::text AS id, sponsor_id::text AS sponsor_id FROM essentials.legislative_bills WHERE session_id = $1`, [sessionId]);
@@ -158,7 +179,7 @@ async function main(): Promise<number> {
         await client.query('COMMIT');
         const total = [...got.values()].reduce((a, n) => a + n, 0);
         console.log(`  APPLIED: votes ${before.rows[0].n} -> ${total}; cosponsor rows offered ${plan.cosponsors.length}; sponsors filled ${filled}`);
-        await archiveDataset(STATE!, ds, zip, { dryRun: false });
+        if (zip) await archiveDataset(STATE!, ds, zip, { dryRun: false });
       } catch (e) {
         await client.query('ROLLBACK');
         console.error(`  session ${sid} ROLLED BACK: ${(e as Error).message}`);

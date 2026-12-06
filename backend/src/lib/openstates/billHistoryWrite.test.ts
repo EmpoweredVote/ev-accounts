@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { SessionPlan } from './billHistory.js';
-import { BILL_BATCH, QUEUE_REASON, VOTE_BATCH, writeSessionPlan, writeSubjectsAndQueue } from './billHistoryWrite.js';
+import { BILL_BATCH, LEGISCAN_DISK_QUEUE_REASON, QUEUE_REASON, VOTE_BATCH, writeSessionPlan, writeSubjectsAndQueue } from './billHistoryWrite.js';
 
 function plan(votes = 2): SessionPlan {
   const bill = (id: string, sponsorId: string | null, cosponsorIds: string[], subjects: string[] = []) => ({
@@ -94,5 +94,47 @@ describe('writeSessionPlan (ADR 0010 § 3)', () => {
     expect(batches.map((b) => b.params.length)).toEqual([VOTE_BATCH * 10, 30]);
     expect(Math.max(...db.calls.map((c) => c.params.length))).toBeLessThan(65_535);
     expect(w.votes).toBe(VOTE_BATCH + 3);
+  });
+});
+
+describe('writeSessionPlan with a LegiScan disk plan (task 4.IN-b)', () => {
+  const lsPlan = (): SessionPlan => {
+    const p = plan();
+    p.identifier = '1408';
+    p.session = { ...p.session!, externalId: '1408', name: '2017 Indiana Regular Session', jurisdiction: 'indiana', source: 'legiscan' };
+    p.bills = p.bills.map((b, i) => ({ ...b, externalId: `legiscan-${100 + i}` }));
+    p.votes = p.votes.map((v) => ({ ...v, billExternalId: 'legiscan-100', externalVoteId: 'legiscan-500' }));
+    return p;
+  };
+
+  it("writes every row with source 'legiscan' and guards every DO UPDATE with it, never 'openstates'", async () => {
+    const db = fakeDb();
+    await writeSessionPlan(db.query, lsPlan());
+    const writes = db.calls.filter((c) => /INTO essentials\.legislative_(sessions|bills|votes)/.test(c.sql));
+    expect(writes.length).toBe(3);
+    for (const c of writes) {
+      expect(c.sql).toContain("'legiscan'");
+      expect(c.sql).not.toContain("'openstates'");
+      expect(c.sql).toMatch(/WHERE essentials\.legislative_\w+\.source = 'legiscan'/);
+    }
+  });
+
+  it("stores subjects as source legiscan and queues with reason 'legiscan-backfill'", async () => {
+    const db = fakeDb();
+    await writeSessionPlan(db.query, lsPlan());
+    const sync = db.calls.find((c) => c.sql.includes('essentials.bill_source_subjects'))!;
+    expect(JSON.parse(sync.params[0] as string).map((r: { source: string }) => r.source)).toEqual(['legiscan', 'legiscan']);
+    const q = db.calls.find((c) => /INSERT INTO essentials\.bill_topic_queue/.test(c.sql) && !c.sql.includes('bill_source_subjects'))!;
+    expect(q.params[1]).toBe(LEGISCAN_DISK_QUEUE_REASON);
+    expect(LEGISCAN_DISK_QUEUE_REASON).not.toBe(QUEUE_REASON);
+  });
+
+  it('refuses a session id that is not its source\'s shape (an Open States id under legiscan, a made-up LegiScan id)', async () => {
+    const a = lsPlan(); a.session!.externalId = 'openstates:2017';
+    await expect(writeSessionPlan(fakeDb().query, a)).rejects.toThrow(/not a legiscan session row/);
+    const b = lsPlan(); b.session!.externalId = '900104';
+    await expect(writeSessionPlan(fakeDb().query, b)).rejects.toThrow(/not a legiscan session row/);
+    const c = plan(); c.session!.externalId = '2017';
+    await expect(writeSessionPlan(fakeDb().query, c)).rejects.toThrow(/not a openstates session row/);
   });
 });

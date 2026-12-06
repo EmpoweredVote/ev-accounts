@@ -16,6 +16,11 @@ status: accepted
 > still holds an elected office we track, at any level, gets their legislative votes and sponsorships
 > loaded, through a trusted id like anyone else (§ 5). "Former members we do not hold" below now means
 > people with no politician row we track in office.
+>
+> **Amended 2026-12-05 (Chris Andrews, task 4.IN-b): LegiScan from disk where it holds more.** Where a LegiScan
+> dataset already saved on disk holds clearly more than Open States for a closed session (Indiana 2017–2023: 2–15
+> times the roll calls), that session is loaded from the dataset folder, not from Open States. See § 3,
+> "Sessions loaded from LegiScan datasets on disk".
 
 # Bill history from Open States: where it lives and how it meets LegiScan
 
@@ -126,6 +131,34 @@ reader never has to choose between two copies of one bill or one vote.
     States. Until then the session stays LegiScan, even when Open States also holds rows LegiScan lacks.
     WA 2023-24 is the first case: Open States lacks 3,463 committee votes and has no person id for 4
     members' votes; it holds 87 floor votes and 7 members' votes LegiScan lacks (Task 3.2).
+- **Sessions loaded from LegiScan datasets on disk** (amendment 2026-12-05, task 4.IN-b). Research saved real
+  LegiScan dataset ZIPs, unzipped, under `.planning/research/legiscan-cache/datasets/<ST>-<session_id>/`. Where
+  one holds clearly more than Open States for a closed session, the session is LegiScan's, from that folder:
+  - `scripts/bill-history/legiscan-disk-import.ts` loads it. **No LegiScan API call and no counted query.** It
+    refuses a folder whose LegiScan `hash.md5` differs from the saved dataset list, a made-up session id, a
+    session with no crosswalk row held by `legiscan`, and a session the weekly job owns (it has a
+    `legiscan_dataset_state` row). It never writes that table, so the weekly job never sees these sessions; the
+    weekly job only ever picks a state's two newest regular sessions anyway.
+  - Rows are the weekly importer's rows (`source = 'legiscan'`, `legiscan-<bill_id>`, `legiscan-<roll_call_id>`,
+    bare session id), written by the same writer as Open States (one transaction per session, read back before
+    COMMIT). No committees: the weekly importer's committee upsert would move current committees onto the old
+    session.
+  - People attach only through a trusted `legiscan` row already in the id map. The loader never pairs or writes
+    ids; it lists the people it skipped and whether our seat history could pair them. That list is a lead for a
+    reviewed migration, never a link: in Indiana it offered two namesakes (a father matched to the son, and to
+    the daughter, who hold his old seat now), refused in `CA_0524`.
+  - Before a load, the session is compared with Open States (`overlap-check.ts --legiscan-emit`), and every
+    disagreement is settled on the official roll call (Chris, 2026-12-05: check them all before loading). Indiana
+    2017–2023: 2,639 roll calls in both, 71,978 member votes compared, 20 disagree; comparing every member on the
+    34 roll calls where the sources differ found 40. All 34 official House roll calls, read as page images,
+    agree with Open States in all 40, not LegiScan (as 4 of 4 did on Indiana 2025).
+  - A value the official roll call contradicts is corrected from it, never from the other source:
+    `backend/data/bill-history/legiscan-corrections.tsv` lists each one (roll call, member, LegiScan's value, the
+    official value and tally, the official PDF). The loader applies it with `--corrections` and refuses a row
+    that no longer matches its dataset or matches nothing. The rows keep `source = 'legiscan'`.
+  - ⚠ The check reaches only roll calls both sources hold. In Indiana 2017–2023, 1.3% of paired roll calls
+    (34 of 2,639) carried a LegiScan error, all in the House; most LegiScan roll calls have no Open States
+    twin and are unchecked.
 - **The current session stays on LegiScan's weekly feed for now.** The Open States dump is monthly, so
   it lags the live session by up to a month. Whether to replace the weekly LegiScan job with an Open
   States feed is a separate decision; until it is made, the current session is LegiScan's and moves to

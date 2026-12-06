@@ -119,7 +119,8 @@ export interface SessionRow {
   startDate: string | null;
   endDate: string | null;
   isCurrent: boolean;
-  source: 'openstates';
+  /** `legiscan` only for a session planned from a LegiScan dataset folder on disk (legiscan/diskHistory.ts). */
+  source: 'openstates' | 'legiscan';
 }
 
 export interface UnmatchedPerson {

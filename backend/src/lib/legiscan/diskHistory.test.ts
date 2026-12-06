@@ -1,0 +1,159 @@
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import { afterEach, describe, expect, it } from 'vitest';
+import { diskDatasetReader, diskSessionName, openDiskDataset, parseCorrections, planDiskSession, type Correction } from './diskHistory.js';
+
+const HASH = '0123456789abcdef0123456789abcdef';
+let root: string;
+
+/** A LegiScan dataset folder as research saved it: .legiscan.json, IN/<session>/{bill,vote,people}, hash.md5. */
+function makeDataset(opts: { sessionId?: number; hash?: string; noteHash?: string } = {}): string {
+  root = fs.mkdtempSync(path.join(os.tmpdir(), 'ls-disk-'));
+  const sid = opts.sessionId ?? 1408;
+  const dir = path.join(root, `IN-${sid}`);
+  const ses = path.join(dir, 'IN', '2017-2017_Regular_Session');
+  for (const d of ['bill', 'vote', 'people']) fs.mkdirSync(path.join(ses, d), { recursive: true });
+  fs.writeFileSync(path.join(dir, '.legiscan.json'), JSON.stringify({ session_id: sid, state: 'IN', dataset_hash: opts.noteHash ?? HASH }));
+  fs.writeFileSync(path.join(ses, 'hash.md5'), opts.hash ?? HASH);
+  const person = (id: number, name: string, extra: object = {}) =>
+    fs.writeFileSync(path.join(ses, 'people', `${id}.json`), JSON.stringify({ person: { people_id: id, name, role: 'Rep', district: 'HD-001', committee_id: 0, ...extra } }));
+  person(1, 'Held One'); person(2, 'Held Two'); person(3, 'Not Held'); person(4, 'Twice Linked');
+  person(90, 'Ways and Means', { committee_sponsor: 1, committee_id: 77 });
+  const bill = (id: number, num: string, body: object) =>
+    fs.writeFileSync(path.join(ses, 'bill', `${num}.json`), JSON.stringify({ bill: { bill_id: id, bill_number: num, title: `t${id}`, ...body } }));
+  bill(100, 'HB1001', {
+    description: ' Taxes. ', status: 4, status_desc: 'Passed', url: 'https://x/HB1001',
+    history: [{ date: '2017-01-05' }], subjects: [{ subject_name: 'Taxation' }, { subject_name: 'Taxation' }],
+    sponsors: [
+      { people_id: 2, sponsor_order: 1 }, { people_id: 1, sponsor_order: 2 }, { people_id: 3, sponsor_order: 3 },
+      { people_id: 90, sponsor_order: 4, committee_sponsor: 1, committee_id: 77 }, { people_id: 4, sponsor_order: 5 },
+    ],
+    votes: [{ roll_call_id: 500 }, { roll_call_id: 500 }, { roll_call_id: 501 }, { roll_call_id: 999 }],
+  });
+  bill(101, 'HB1002', { sponsors: [{ people_id: 3, sponsor_order: 1 }], votes: [{ roll_call_id: 502 }] });
+  const rc = (id: number, billId: number, body: object) =>
+    fs.writeFileSync(path.join(ses, 'vote', `${id}.json`), JSON.stringify({ roll_call: { roll_call_id: id, bill_id: billId, ...body } }));
+  rc(500, 100, {
+    date: '2017-02-27', desc: 'House - Third reading', yea: 68, nay: 29, passed: 1, chamber: 'H',
+    votes: [{ people_id: 1, vote_text: 'Yea' }, { people_id: 2, vote_text: 'Nay' }, { people_id: 3, vote_text: 'Yea' }, { people_id: 4, vote_text: 'Yea' }],
+  });
+  rc(501, 100, { date: '', desc: 'Senate - Third reading', yea: 40, nay: 9, passed: 0, chamber: 'S', votes: [{ people_id: 3, vote_text: 'Yea' }] });
+  rc(502, 999, { date: '2017-03-01', votes: [{ people_id: 1, vote_text: 'Yea' }] }); // names another bill
+  rc(503, 100, { date: '2017-03-02', votes: [{ people_id: 1, vote_text: 'Yea' }] }); // no bill points at it
+  return root;
+}
+
+afterEach(() => { if (root) fs.rmSync(root, { recursive: true, force: true }); });
+
+const entry = { session_id: 1408, year_start: 2017, year_end: 2017, special: 0, dataset_hash: HASH, access_key: 'k' };
+const bridge = new Map([[1, 'pol-1'], [2, 'pol-2'], [4, 'pol-4']]);
+
+describe('openDiskDataset', () => {
+  it('opens a real dataset folder', () => {
+    const ds = openDiskDataset(makeDataset(), 'IN', 1408);
+    expect([ds.billFiles.length, ds.voteFiles.length, ds.peopleFiles.length, ds.hash]).toEqual([2, 4, 5, HASH]);
+  });
+  it("refuses a folder whose hash.md5 is not our note's hash", () => {
+    expect(() => openDiskDataset(makeDataset({ hash: 'ffff' }), 'IN', 1408)).toThrow(/hash\.md5 ffff differs/);
+  });
+  it('refuses a made-up session id (convert.py range, ADR 0009 § 5)', () => {
+    expect(() => openDiskDataset(makeDataset({ sessionId: 900104 }), 'IN', 900104)).toThrow(/made-up range/);
+  });
+  it('refuses a folder that is another session', () => {
+    makeDataset();
+    fs.renameSync(path.join(root, 'IN-1408'), path.join(root, 'IN-1526'));
+    expect(() => openDiskDataset(root, 'IN', 1526)).toThrow(/names IN-1408/);
+  });
+});
+
+describe('planDiskSession', () => {
+  const plan = () => planDiskSession({ state: 'IN', dataset: openDiskDataset(makeDataset(), 'IN', 1408), entry, bridge, ambiguous: new Set([4]) });
+
+  it("writes the weekly importer's ids and fields, with a legiscan session row", () => {
+    const p = plan();
+    expect(p.session).toEqual({ externalId: '1408', jurisdiction: 'indiana', name: '2017 Indiana Regular Session', startDate: null, endDate: null, isCurrent: false, source: 'legiscan' });
+    const b = p.bills.find((x) => x.externalId === 'legiscan-100')!;
+    expect(b).toMatchObject({ number: 'HB1001', summary: 'Taxes.', rawStatus: '4', introducedAt: '2017-01-05', url: 'https://x/HB1001', subjects: ['Taxation'] });
+  });
+
+  it('attaches people only through the bridge: sponsor_order 1 is the sponsor, other held people cosponsors', () => {
+    const b = plan().bills.find((x) => x.externalId === 'legiscan-100')!;
+    expect(b.sponsorId).toBe('pol-2');
+    expect(b.cosponsorIds).toEqual(['pol-1']);
+    expect(plan().bills.find((x) => x.externalId === 'legiscan-101')!.sponsorId).toBeNull();
+  });
+
+  it('counts what it skips, by reason; a committee sponsor is an organization, an id on two people is two_people', () => {
+    const c = plan().counts;
+    expect(c.sponsorshipsSkipped).toEqual({ not_held: 2, name_only: 0, two_people: 1, no_person_id: 0, organization: 1 });
+    expect(c.votesSkipped.not_held).toBe(2);
+    expect(c.votesSkipped.two_people).toBe(1);
+    const u = plan().unmatched.map((x) => [x.personId, x.reason, x.votes, x.sponsorships]);
+    expect(u).toEqual(expect.arrayContaining([['3', 'not_held', 2, 2], ['4', 'two_people', 1, 1]]));
+  });
+
+  it('plans one row per held member per roll call: a repeated stub is not doubled, a missing date stays null', () => {
+    const p = plan();
+    expect(p.votes.map((v) => [v.politicianId, v.externalVoteId, v.position, v.voteDate, v.chamber])).toEqual([
+      ['pol-1', 'legiscan-500', 'yea', '2017-02-27', 'lower'],
+      ['pol-2', 'legiscan-500', 'nay', '2017-02-27', 'lower'],
+    ]);
+    expect(p.counts).toMatchObject({ memberVotes: 2, rollCalls: 1, rollCallsNoHeldVoter: 1, rollCallsOtherSession: 1, rollCallsNoBill: 1 });
+  });
+
+  it("refuses a list entry whose hash is not the folder's", () => {
+    expect(() => planDiskSession({ state: 'IN', dataset: openDiskDataset(makeDataset(), 'IN', 1408), entry: { ...entry, dataset_hash: 'x' }, bridge }))
+      .toThrow(/not the listed hash/);
+  });
+
+  it('names a special session by its LegiScan tag', () => {
+    expect(diskSessionName('IN', { year_start: 2018, year_end: 2018, special: 1, session_tag: '1st Special Session' })).toBe('2018 Indiana 1st Special Session');
+  });
+});
+
+describe('corrections from the official roll call', () => {
+  const fix = (o: Partial<Correction>): Correction => ({
+    kind: 'member', sessionId: 1408, rollCallId: 500, peopleId: 2, legiscanVote: 'Nay', officialVote: 'Yea',
+    officialYea: null, officialNay: null, url: 'https://iga.in.gov/x.pdf', ...o,
+  });
+  const run = (corrections: Correction[]) =>
+    planDiskSession({ state: 'IN', dataset: openDiskDataset(makeDataset(), 'IN', 1408), entry, bridge, ambiguous: new Set([4]), corrections });
+
+  it("sets a held member's position and the roll call's tally to the official values", () => {
+    const p = run([fix({}), fix({ kind: 'tally', peopleId: null, legiscanVote: '', officialVote: '', officialYea: 69, officialNay: 28 })]);
+    expect(p.votes.map((v) => [v.politicianId, v.position, v.yeaCount, v.nayCount])).toEqual([['pol-1', 'yea', 69, 28], ['pol-2', 'yea', 69, 28]]);
+    expect(p.corrected).toEqual({ membersApplied: 1, membersNotHeld: 0, talliesApplied: 1, rowsRetallied: 2 });
+  });
+
+  it('checks a correction for a member we do not hold against the dataset, and writes no row', () => {
+    const p = run([fix({ peopleId: 3, legiscanVote: 'Yea', officialVote: 'Nay' })]);
+    expect(p.corrected).toMatchObject({ membersApplied: 0, membersNotHeld: 1 });
+    expect(p.votes.some((v) => v.position === 'nay' && v.politicianId === 'pol-1')).toBe(false);
+  });
+
+  it('refuses a correction the dataset no longer matches (stale file), one that matches nothing, and one for another session', () => {
+    expect(() => run([fix({ legiscanVote: 'Yea' })])).toThrow(/dataset says Nay.*stale/);
+    expect(() => run([fix({ rollCallId: 777 })])).toThrow(/match nothing/);
+    expect(() => run([fix({ sessionId: 1526 })])).toThrow(/another session/);
+  });
+
+  it('parses the corrections file strictly', () => {
+    const head = 'kind\tlegiscan_session_id\troll_call_id\tbill\tdate\tpeople_id\tmember\tlegiscan_vote\tofficial_vote\tofficial_label\tofficial_yea\tofficial_nay\tofficial_url';
+    const ok = `# note\n${head}\nmember\t1408\t500\tHB1001\t2017-02-27\t2\tHeld Two\tNay\tYea\tYea\t\t\thttps://iga.in.gov/a.pdf\ntally\t1408\t500\tHB1001\t2017-02-27\t\t\t\t\t\t69\t28\thttps://iga.in.gov/a.pdf\n`;
+    expect(parseCorrections(ok).map((c) => [c.kind, c.peopleId, c.officialVote, c.officialYea])).toEqual([['member', 2, 'Yea', null], ['tally', null, '', 69]]);
+    expect(() => parseCorrections(ok.replace('\tYea\tYea\t', '\tMaybe\tYea\t'))).toThrow(/official_vote/);
+    expect(() => parseCorrections(ok.replace('https://iga.in.gov/a.pdf\ntally', 'none\ntally'))).toThrow(/https url/);
+  });
+});
+
+describe('diskDatasetReader (legiscan-member-fill.ts --from-disk)', () => {
+  it("reads bills and roll calls by id, the importer's DatasetReader shape", () => {
+    const r = diskDatasetReader(openDiskDataset(makeDataset(), 'IN', 1408));
+    expect(r.billIds.sort()).toEqual([100, 101]);
+    expect(r.rollCallCount).toBe(4);
+    expect([...r.readBills([101, 555]).keys()]).toEqual([101]);
+    expect(r.readRollCall(500)?.desc).toBe('House - Third reading');
+    expect(r.readRollCall(999)).toBeUndefined();
+  });
+});
