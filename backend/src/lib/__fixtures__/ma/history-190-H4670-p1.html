@@ -1,0 +1,160 @@
+
+
+<div class="active tab-pane fnAmendmentList customFade in" role="tabpanel">
+        <h3 class="fnSingleTab">Bill History</h3>
+        <div id="searchResults">
+            <div class="row">
+                <div class="col-xs-12 col-md-6">
+                    <div class="searchResultSummary">Displaying  13 actions for Bill H.4670</div>
+                </div>
+                <div class="col-xs-12 col-md-6 paginationContainer">
+</div>
+            </div>
+
+            <div class="table-responsive">
+
+                <table class="table table-dark table-borderless table-striped">
+                    <caption class="sr-only">Bill History</caption>
+                    <thead>
+                    <tr>
+
+                            
+<th scope="col" aria-sort="" class="sortCol " data-managedproperty="BillHistoryDateTime" data-sortdirection = "">
+    <button>
+        Date
+        <!--
+        Changed structure to achieve stacking
+        JS will need to be edited for it to work correctly - MD
+         -->
+        <span class="fa-stack">
+            <span class="fa fa-sort fa-stack-1x"></span>
+            <span class="fa directionArrow
+                
+            fa-stack-1x">
+            </span>
+        </span>
+    </button>
+</th>
+
+
+                        <th scope="col">Branch</th>
+                        <th scope="col">Action</th>
+                    </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>6/28/2018</td>
+                            <td>House</td>
+                            <td>
+Committee of conference report accepted -132 YEAS to 15 NAYS (See YEA and NAY in Supplement, No. 389)                            </td>
+                        </tr>
+                        <tr>
+                            <td>6/28/2018</td>
+                            <td>Senate</td>
+                            <td>
+Rules suspended                            </td>
+                        </tr>
+                        <tr>
+                            <td>6/28/2018</td>
+                            <td>Senate</td>
+                            <td>
+Committee of conference report accepted, in concurrence -see  <a href='/RollCall/190/SenateRollCall435.pdf'><span class="fa fa-file-pdf-o"></span> Roll Call #435</a> (Yeas 36 to Nays 1)                             </td>
+                        </tr>
+                        <tr>
+                            <td>6/28/2018</td>
+                            <td>House</td>
+                            <td>
+Rules suspended                            </td>
+                        </tr>
+                        <tr>
+                            <td>6/28/2018</td>
+                            <td>Senate</td>
+                            <td>
+Emergency preamble adopted                            </td>
+                        </tr>
+                        <tr>
+                            <td>6/28/2018</td>
+                            <td>House</td>
+                            <td>
+Emergency preamble adopted                             </td>
+                        </tr>
+                        <tr>
+                            <td>6/28/2018</td>
+                            <td>House</td>
+                            <td>
+Enacted -
+133 YEAS to 15 NAYS (See YEA and NAY in Supplement, No. 390)
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>6/28/2018</td>
+                            <td>Senate</td>
+                            <td>
+Enacted and laid before the Governor                            </td>
+                        </tr>
+                        <tr>
+                            <td>6/28/2018</td>
+                            <td>House</td>
+                            <td>
+Reported from the committee of conference
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>6/28/2018</td>
+                            <td>House</td>
+                            <td>
+Reported on <a href='/Bills/190/H4539'>H4539</a>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>6/28/2018</td>
+                            <td>House</td>
+                            <td>
+Referred to the committee on House Steering, Policy and 
+Scheduling
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>6/28/2018</td>
+                            <td>House</td>
+                            <td>
+Committee reported that the matter be placed in the Orders
+of the Day for the next sitting, the question being on acceptance
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>7/3/2018</td>
+                            <td>Executive</td>
+                            <td>
+Signed by the Governor, <a href='/Laws/SessionLaws/Acts/2018/Chapter123'>Chapter 123 of the Acts of 2018</a>                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="col-xs-12 col-md-6 col-md-offset-6 paginationContainer clearfix">
+                
+
+            </div>
+        </div>
+</div>
+<script src="/Scripts/search.min.js?v=U30Ycjq9Ejgd9ntIEPeRCvCkWvDxfRK2pnGlqCZOCy4"></script>
+<script>
+    function reloadAjaxContent(page, $this) {
+        var elementsToReplace = '.fnAmendmentList';
+        var elementsTofade = 'tbody';
+        if (page === null) {
+            page = 1;
+        }
+            var url = '/Bills/190/H4670/BillHistory';
+        var dir = $this === undefined || $this === null ? '' : $this.attr('data-sortdirection');
+        var col = $this === undefined || $this === null ? '' : $this.attr('data-managedproperty');
+        url += "?pageNumber=" + page;
+        if (dir != null && col !== "")
+            url += '&direction=' + dir;
+        if (col != null && col !== "" && col != undefined)
+            url += '&sortColumn=' + col;
+        history.pushState(true, null, url);
+        ExecuteAction(this, elementsToReplace, url, null, false, function () { fadeInContent(elementsTofade); });
+        return false;
+    }
+</script>

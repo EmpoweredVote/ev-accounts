@@ -100,7 +100,7 @@ the bills under `rollcalls_from_legislature`.
 - 🔴 **Run `convert.py` for the whole state**, not `--sessions`: a session with no linked voter of its own gets its
   links from the sessions either side.
 - Committee and voice votes are counted in the supplement's `checked` block and not read.
-- Every request waits the site's crawl delay (Utah: 10 seconds; Ohio, South Dakota, Mississippi, Maryland, Kansas, Colorado, North Dakota, Minnesota, Nevada, Oregon and Maine state none, and the tool waits 1 second; California reads files on this machine and does not wait),
+- Every request waits the site's crawl delay (Utah: 10 seconds; Ohio, South Dakota, Mississippi, Maryland, Kansas, Colorado, North Dakota, Minnesota, Nevada, Oregon, Maine and Massachusetts state none, and the tool waits 1 second; California reads files on this machine and does not wait),
   and bodies are kept in `supplements/<ST>/raw/`.
 - Ohio: once a bill's record is read, the record IS the bill's floor votes. `convert.py` adds the votes the dump
   misses and drops a dump floor vote of that bill that is not on the record (counted in `.openstates.json` as
@@ -264,6 +264,26 @@ the bills under `rollcalls_from_legislature`.
   counted and skipped, and committee votes are counted. PUBINFO prints AYE, NOE and ABS: the line words ABS "had no vote
   recorded", never Yes or No. Each member row prints a label (the member list's `author_name`, "Gabriel", "Jeff
   Gonzalez"); the member list gives the full name. A label the list does not hold once is kept as printed and gives no line.
+- Massachusetts (2026-12-05): the 2026-11 dump holds **no roll call for the 190th to 193rd General Courts** (2017-2024);
+  the 194th's are kept as they are (no `SRC_RULES` entry: nothing replaces a dump vote). The fetch reads the bill's
+  history (`/Bills/<GC>/<H|S><n>/BillHistory?pageNumber=<p>`, 25 actions a page; page 2 on is served only with the
+  page script's `X-Requested-With: XMLHttpRequest` header, the `xhr` rule) and every roll call it lists, from its PDF:
+  `/RollCall/<GC>/HouseRollCall<n>.pdf` (a grid of marks and surnames, read by the verifier's own House reader,
+  `readMaRollCall`) or `SenateRollCall<n>.pdf` (full names under YEAS., NAYS., ABSENT OR NOT VOTING., each group
+  closed by its printed count; `readMaSenateRollCall`; an empty group prints "NAYS − 0."). A House history row before
+  2021 prints no link ("(See YEA and NAY in Supplement, No. 389)"). The PDFs are kept as positioned text with widths
+  (`maItemsBody`). 🔴 **The history's typed tally is not always the PDF's**: it may count, or leave out, members the
+  House PDF marks "*" (recorded after the vote) — 389: history 132 yeas, PDF 133 with 2 marked; 355: history 118 nays,
+  PDF 117. Each of yeas and nays may differ by no more than the "*" members of that group (kept as `after_vote`, the
+  history's numbers as `history_tally`); the Senate marks none, so its tally must be the history's. The Senate PDF
+  prints no date: the history's day is used. These readers are NOT registered in `stateRollCallEvidence.ts`: the
+  verifier's House lane (`maRollCallEvidence.ts`, `maLegislatureAdapter.ts`) owns those addresses, and no verifier line
+  exists yet for a Senate PDF. Names: "Mr. Speaker" is no one by name — hand-checked override per General Court in
+  `name_overrides.json` (190th: DeLeo, House Journal 2017-01-04); the Senate prints "O'Connor Ives, Kathleen" where Open
+  States stores family name "Ives" (override). `convert.py` reads a "Surname, Given M." label (MA Senate; also Utah's
+  sponsors) before the TN form, which had taken "Barrett, Michael" for a surname. First run: gun-policy 190th H 4517,
+  H 4539, H 4670 (12 roll calls, 1,491 member votes, all linked); 10 of the 12 agree member for member with LegiScan's
+  copy (1,185 votes), and 389 and 390, which LegiScan lacks, agree with a `pdftotext` read of the PDF.
 - A later dump that does hold the session is safe: a roll call whose page the dump already has is not added twice.
 - A new state is one entry in `INDEX` in that file (where a bill's vote list is, and how to read it) on top of the
   page reader below.
