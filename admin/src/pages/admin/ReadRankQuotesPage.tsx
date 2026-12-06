@@ -331,7 +331,7 @@ export function ReadRankQuotesPage() {
                                 </div>
                                 <div className="flex gap-2 pt-1">
                                   <button
-                                    className="text-xs px-3 py-1 rounded bg-ev-blue text-white hover:bg-ev-blue/90 disabled:opacity-50"
+                                    className="text-xs px-3 py-1 rounded bg-ev-blue-strong text-white hover:bg-ev-blue-strong/90 disabled:opacity-50"
                                     disabled={savingId === q.id || editForm.quoteText.trim() === ''}
                                     onClick={() => saveEdit(q.id)}
                                   >

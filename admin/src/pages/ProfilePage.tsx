@@ -797,7 +797,7 @@ export default function ProfilePage() {
                   )}
                   {cp && xp ? (
                     <div className="flex items-center justify-between">
-                      <span className="bg-ev-blue text-white text-xs font-bold px-2.5 py-1 rounded-full">Level {xp.level}</span>
+                      <span className="bg-ev-blue-strong text-white text-xs font-bold px-2.5 py-1 rounded-full">Level {xp.level}</span>
                       {(cp.gems.yellow > 0 || cp.gems.blue > 0 || cp.gems.red > 0) && (
                         <div className="flex items-center gap-3">
                           {cp.gems.yellow > 0 && <GemPip count={cp.gems.yellow} tooltip="Yellow Gems validate facts." gemStyle={{ borderRadius: '4px', background: 'linear-gradient(145deg, #FFE566 0%, #FFB800 55%, #E07000 100%)', boxShadow: '0 0 8px rgba(255,184,0,0.4)' }} />}

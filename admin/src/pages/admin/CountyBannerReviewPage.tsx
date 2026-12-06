@@ -221,7 +221,7 @@ function CountyCard({ row, onSaved }: { row: CountyReviewRow; onSaved: (r: Count
         <button
           onClick={() => decide('keep')}
           disabled={blocker !== null || save.kind === 'saving'}
-          className="px-3 py-1 text-sm rounded bg-ev-red text-white disabled:opacity-40"
+          className="px-3 py-1 text-sm rounded bg-ev-red text-ev-black disabled:opacity-40"
         >
           Keep
         </button>
