@@ -471,6 +471,16 @@
       "split": false,
       "verdict": "different_people",
       "note": "Different people, checked 2026-10-21. FEC H6CO06165 is CLARK, JASON, Republican, Colorado District 06, first filed 2026-06-13 (api.open.fec.gov/v1/candidate/H6CO06165). Jason Clark (d71c4160) is on the CO 2026 general ballot for U.S. Representative District 6 and holds the confirmed link. Lawrence Kyle Clark (ce8aef29, created by CC_0276) is on the same ballot for District 7; FEC has no Clark filing for CO-07. His fec_house link is a needs_research surname guess (score 0.6, written 2026-10-21 06:03) and is wrong: do not confirm it."
+    },
+    "8b253307-7d21-5a64-8660-ebf104ed0d95|9e65a60c-4016-44f5-a830-c8562f08a7ac": {
+      "names": "James Burns ~ James Mikell \"Mike\" Burns",
+      "state": "sc",
+      "why": [
+        "NAME_STATE"
+      ],
+      "split": false,
+      "verdict": "different_people",
+      "note": "DIFFERENT PEOPLE, checked 2026-12-06 against both SC Legislature member pages (fetched directly, not summarised). James Burns (8b253307, seated by CA_0546) is Senator, District 15 - York County: born March 29, 1983, car dealer, Rock Hill, Rock Hill School Board trustee, married Jennifer Wallace Burns, no prior House service (scstatehouse.gov/member.php?code=0230113610, sha256 5c8fea4b7bfc...). James Mikell \"Mike\" Burns (9e65a60c) is Representative, District 17 - Greenville County: born June 9, 1952 in Columbia, businessman, Tigerville, married Anne Marie Park, \"House of Representatives, March 12, 2013 - Present\" (scstatehouse.gov/member.php?code=0257954515, sha256 adc8f76518fc...). The House list for the 2027-2028 session still shows him in District 17. Nobody moved House -> Senate: no merge, and House 17 is not vacant."
     }
   }
 }
