@@ -103,15 +103,15 @@ BEGIN
     JOIN essentials.districts dd ON dd.id = o.district_id AND dd.district_type = pl.district_type AND dd.label = pl.label;
   IF n <> 1 THEN RAISE EXCEPTION 'CA_0558 P1: only % of 1 offices are the unflagged MA seat the plan names', n; END IF;
 
-  -- P2: the outgoing term is held by Elliott, current today, ending 2027-01-05 'term_expired' with no start (as the
-  -- header records); and the office's only other term is Betts' from 2027-01-06 (nobody re-seated or vacated it since).
+  -- P2: the outgoing term is held by Elliott, ending 2027-01-05 'term_expired' with no start (as the header records),
+  -- and Betts' 2027 term is on the office as recorded. No third term can exist: Elliott's NULL-start term and Betts'
+  -- open-ended one cover every day, and office_terms_no_overlap refuses any other row on the office.
   SELECT count(*) INTO n FROM _ca_0558_plan pl JOIN essentials.office_terms ot ON ot.id = pl.old_term_id
    WHERE ot.office_id = pl.office_id AND ot.politician_id = pl.old_pid AND ot.term_start IS NULL
      AND ot.term_end = pl.old_end AND ot.how_ended = 'term_expired'
-     AND (SELECT count(*) FROM essentials.office_terms o2t WHERE o2t.office_id = pl.office_id) = 2
      AND EXISTS (SELECT 1 FROM essentials.office_terms nt WHERE nt.id = pl.next_term_id AND nt.office_id = pl.office_id
                    AND nt.politician_id = pl.next_pid AND nt.term_start = pl.next_start AND nt.term_end IS NULL);
-  IF n <> 1 THEN RAISE EXCEPTION 'CA_0558 P2: only % of 1 outgoing terms match the header (member, no start, ends 2027-01-05 term_expired; the office holds exactly it and Betts'' 2027 term)', n; END IF;
+  IF n <> 1 THEN RAISE EXCEPTION 'CA_0558 P2: only % of 1 outgoing terms match the header (member, no start, ends 2027-01-05 term_expired; Betts'' 2027 term present)', n; END IF;
 
   -- P3: the outgoing member holds no other term anywhere (the header's "other offices: none").
   SELECT count(*) INTO n FROM essentials.office_terms ot JOIN _ca_0558_plan pl ON pl.old_pid = ot.politician_id
@@ -274,12 +274,11 @@ BEGIN
     RAISE EXCEPTION 'CA_0558 V5: drift % / % / % -> % / % / % (expected unchanged)', b.total, b.flagged, b.unflagged, dr.total, dr.flagged, dr.unflagged;
   END IF;
 
-  -- V6: the 2027 winner's term is untouched (Betts from 2027-01-06, open), and the office still holds exactly 2 terms.
+  -- V6: the 2027 winner's term is untouched (Betts from 2027-01-06, open).
   SELECT count(*) INTO n FROM _ca_0558_plan pl JOIN essentials.office_terms nt ON nt.id = pl.next_term_id
    WHERE nt.office_id = pl.office_id AND nt.politician_id = pl.next_pid AND nt.term_start = pl.next_start
-     AND nt.term_end IS NULL AND nt.how_ended IS NULL
-     AND (SELECT count(*) FROM essentials.office_terms o2t WHERE o2t.office_id = pl.office_id) = 2;
-  IF n <> 1 THEN RAISE EXCEPTION 'CA_0558 V6: the 2027 winner''s term on the seat changed (or a term was added)'; END IF;
+     AND nt.term_end IS NULL AND nt.how_ended IS NULL;
+  IF n <> 1 THEN RAISE EXCEPTION 'CA_0558 V6: the 2027 winner''s term on the seat changed'; END IF;
 
   RAISE NOTICE 'CA_0558: MA House 16th Middlesex vacated from 2026-08-01; Senate 40/40 + House 157/160 held; drift unchanged at % / % / %', dr.total, dr.flagged, dr.unflagged;
 END $$;
