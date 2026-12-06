@@ -122,7 +122,7 @@ async function main(): Promise<number> {
         peopleId: Number(u.personId), name: String(p.name ?? '?'), role: String(p.role ?? ''), district: String(p.district ?? ''),
         votes: 0, sponsorships: 0,
         seatPair: (() => {
-          const r = pairLegiscanPerson({ role: String(p.role ?? ''), district: String(p.district ?? ''), name: String(p.name ?? '') }, candidates, familyAgrees);
+          const r = pairLegiscanPerson({ role: String(p.role ?? ''), district: String(p.district ?? ''), name: String(p.name ?? ''), first_name: String(p.first_name ?? ''), nickname: String(p.nickname ?? '') }, candidates, familyAgrees);
           return r.ok ? `pairs by seat with ${r.politicianId} (${r.rule})` : `no seat pair: ${r.reason}`;
         })(),
       };

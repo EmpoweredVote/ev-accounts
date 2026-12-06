@@ -836,6 +836,26 @@ describe('fix wave 2: every saved text a verdict rests on is checked by its real
     expect(r.trusted).toBe(false);
     expect(r.problems.join(' ')).toMatch(/confirmations\.json .*no-such-minutes\.pdf.*missing/);
   });
+  it('--check: an attendance-closure row needs its attendance lines in the saved minutes (ruling Q1)', () => {
+    const { full } = buildCity();
+    put('topics.json', TOPICS);
+    edit<InventoryFile>('full.json', (f) => { f.items[0].members[0].derived = true; });
+    writeTrust(dir, run(), { ...meta2, topics_sha256: createHash('sha256').update(readFileSync(join(dir, 'topics.json'))).digest('hex') });
+    const it0 = full.items[0];
+    const row = {
+      item_id: it0.id, minutes_url: 'u', date: it0.date, store_path: MINUTES, quote: rollCall(it0),
+      basis: 'attendance-closure', tally: { yes: 1, no: 1, abstain: 0 },
+      members: [{ name: 'Ann Alpha', vote: 'yes' }, { name: 'Bob Beta', vote: 'no' }],
+    };
+    put('confirmations.json', { confirmations: [{ ...row, attendance: { quote: 'Present: Ann Alpha, Bob Beta.', present: ['Ann Alpha', 'Bob Beta'], absent: [] } }] });
+    expect(checkTrust(dir, join(dir, 'topics.json'), CODEBOOK).problems).toEqual([]);
+    put('confirmations.json', { confirmations: [{ ...row, attendance: { quote: 'Present: Ann Alpha, Bob Beta, Cy Gamma.', present: ['Ann Alpha', 'Bob Beta'], absent: [] } }] });
+    const r = checkTrust(dir, join(dir, 'topics.json'), CODEBOOK);
+    expect(r.trusted).toBe(false);
+    expect(r.problems.join(' ')).toMatch(/confirmations\.json .*attendance.*quote/);
+    put('confirmations.json', { confirmations: [{ ...row, attendance: { quote: 'Present: Ann Alpha, Bob Beta.', present: ['Ann Alpha', 'Bob Beta'], absent: [] }, left_room: [{ name: 'Bob Beta', store_path: 'no-such-ordinance.txt', quote: 'Beta out of the room' }] }] });
+    expect(checkTrust(dir, join(dir, 'topics.json'), CODEBOOK).problems.join(' ')).toMatch(/left_room.*no-such-ordinance\.txt.*missing/);
+  });
   it('G1: a deep record with another id reusing a full record\'s file and quote fails', () => {
     const { full } = buildCity();
     const deep = structuredClone(full);

@@ -332,7 +332,6 @@ describe('rule (j): member-id health counts that rose (ops.job_run_log job=membe
     'name_rows:legiscan': 247,
     'name_rows:legistar': 5,
     'name_rows:onboard': 9,
-    bioguide_column_differs: 0,
   };
   const examples = { people_two_ids_one_type: ['Mike Thompson (legiscan 21512, 24862)'] };
   const run = (finishedAt: Date, counts: Record<string, number> | null, ex: Record<string, string[]> = examples) =>
@@ -356,7 +355,6 @@ describe('rule (j): member-id health counts that rose (ops.job_run_log job=membe
     ['congress_no_bioguide', /sitting members of Congress with no bioguide id rose from 0 to 1/],
     ['name_rows:legiscan', /'legiscan' id rows made by name rose from 247 to 248/],
     ['name_rows:bioguide', /'bioguide' id rows made by name rose from 60 to 61/],
-    ['bioguide_column_differs', /bioguide_id column differs from the id map rose from 0 to 1/],
   ])('flags a rise in %s', (key, what) => {
     const problems = evaluate({ ...base, memberIdHealthRuns: [run(dec13, { ...standing, [key]: standing[key] + 1 }), last] });
     expect(problems).toHaveLength(1);
@@ -380,8 +378,7 @@ describe('rule (j): member-id health counts that rose (ops.job_run_log job=membe
   });
 
   it('waits a week for the baseline of a count the earlier run did not have', () => {
-    const { bioguide_column_differs: _dropped, ...before } = standing;
-    expect(evaluate({ ...base, memberIdHealthRuns: [run(dec13, { ...standing, bioguide_column_differs: 5 }), run(dec6, before)] })).toEqual([]);
+    expect(evaluate({ ...base, memberIdHealthRuns: [run(dec13, { ...standing, a_count_added_later: 5 }), run(dec6, standing)] })).toEqual([]);
   });
 
   it('is silent with one run, no runs, or a run that logged no health', () => {

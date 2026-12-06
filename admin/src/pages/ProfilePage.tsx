@@ -401,7 +401,7 @@ function CivicSpacesTile({
               </button>
             </div>
             {locationSuccess && <p className="text-[11px] text-green-400">Updated!</p>}
-            {locationError && <p className="text-[11px] text-ev-red">{locationError}</p>}
+            {locationError && <p className="text-[11px] text-red-700 dark:text-ev-red">{locationError}</p>}
           </form>
         )}
       </div>
@@ -766,8 +766,8 @@ export default function ProfilePage() {
                 onClick={() => setExplainerOpen(true)}
                 className={`border text-xs font-semibold px-3 py-1 rounded-full flex-shrink-0 mb-px cursor-pointer transition-colors ${
                   profile.tier === 'empowered'
-                    ? 'border-ev-red/40 text-ev-red hover:bg-ev-red/10'
-                    : 'border-ev-blue/40 text-ev-blue dark:border-ev-blue/30 dark:text-ev-blue/80 hover:bg-ev-blue/10'
+                    ? 'border-ev-red/40 text-red-700 dark:text-ev-red hover:bg-ev-red/10'
+                    : 'border-ev-blue/40 text-blue-700 dark:border-ev-blue/30 dark:text-blue-400 hover:bg-ev-blue/10'
                 }`}
                 aria-label="Learn about account tiers"
               >
@@ -797,7 +797,7 @@ export default function ProfilePage() {
                   )}
                   {cp && xp ? (
                     <div className="flex items-center justify-between">
-                      <span className="bg-ev-blue text-white text-xs font-bold px-2.5 py-1 rounded-full">Level {xp.level}</span>
+                      <span className="bg-ev-blue-strong text-white text-xs font-bold px-2.5 py-1 rounded-full">Level {xp.level}</span>
                       {(cp.gems.yellow > 0 || cp.gems.blue > 0 || cp.gems.red > 0) && (
                         <div className="flex items-center gap-3">
                           {cp.gems.yellow > 0 && <GemPip count={cp.gems.yellow} tooltip="Yellow Gems validate facts." gemStyle={{ borderRadius: '4px', background: 'linear-gradient(145deg, #FFE566 0%, #FFB800 55%, #E07000 100%)', boxShadow: '0 0 8px rgba(255,184,0,0.4)' }} />}
@@ -1021,7 +1021,7 @@ export default function ProfilePage() {
                       </button>
                     </div>
                     {locationSuccess && <p className="text-xs text-green-400 mt-1.5">Updated!</p>}
-                    {locationError && <p className="text-xs text-ev-red mt-1.5">{locationError}</p>}
+                    {locationError && <p className="text-xs text-red-700 dark:text-ev-red mt-1.5">{locationError}</p>}
                   </form>
                 </div>
               )}

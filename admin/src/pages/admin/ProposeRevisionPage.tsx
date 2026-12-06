@@ -242,7 +242,7 @@ export function ProposeRevisionPage() {
           <button
             onClick={() => void submit()}
             disabled={busy}
-            className="rounded bg-ev-red px-4 py-2 font-semibold text-white transition-colors hover:opacity-90 disabled:opacity-50"
+            className="rounded bg-ev-red px-4 py-2 font-semibold text-ev-black transition-colors hover:opacity-90 disabled:opacity-50"
           >
             {busy ? 'Filing…' : 'File for review'}
           </button>

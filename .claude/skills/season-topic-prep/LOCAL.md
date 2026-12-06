@@ -603,6 +603,16 @@ worked-out vote as confirmed only when a confirmation row exists and its people 
 a G1-class fault: `local:trust --check` reports it as a `PROBLEM` and the census refuses the whole city, naming the
 item, until it is explained.
 
+**Minutes that print only the tally (LR17).** Some minutes list who attended and print the tally with only the
+minority's names ("Ayes: 6, Nays: 2 (Stosberg, Zulich)"). Write such a row with `basis: "attendance-closure"`,
+`attendance` (`quote`: the minutes' attendance lines verbatim; `present` and `absent`: the names as listed),
+`tally` (`yes`, `no`, `abstain` as printed), optional `left_room` (`name`, `store_path`, `quote`: an official record
+naming a member out of the room for this vote) and `members` (every member on the attendance list, the Yes votes
+being those the closure leaves). `local:trust --check` refuses the row unless present minus the named minority
+(and minus anyone out of the room) equals the printed Ayes, every No or abstention is named by `quote`, and the
+attendance lines and each `left_room` record sit in the store under the real-text rule. Take the minority names
+from the minutes, never from the inventory you are confirming.
+
 ## How Stage L feeds Stages 0–5 (local topics)
 
 The other steps of Stages 0–5 run as written. The census for a local topic:
