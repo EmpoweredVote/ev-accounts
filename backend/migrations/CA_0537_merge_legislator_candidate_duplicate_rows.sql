@@ -6,6 +6,8 @@
 --
 -- Slot CA_0537 reserved via `npm run steward --prefix backend -- slot CA` (author: Chris Andrews).
 -- No migration runner exists; this file records SQL applied by hand (pure DML).
+-- ✅ APPLIED to prod 2026-12-05 (approval: Chris Andrews) with scripts/apply-migration-file.mjs; every guard passed and
+--   check:duplicate-people was re-run after it (pairs only dropped, none added).
 --
 -- 🔴 THIS FILE EDITS A CLOSED SEASON, WITH THE OVERRIDE THE TRIGGER ASKS FOR. Ruling 2026-12-05 (Chris Andrews), for
 -- this file only: merge with the CA_0184 override, legislator row survives. Why not the CA_0270 route (keep the row

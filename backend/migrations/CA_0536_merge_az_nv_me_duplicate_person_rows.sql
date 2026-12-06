@@ -6,6 +6,8 @@
 --
 -- Slot CA_0536 reserved via `npm run steward --prefix backend -- slot CA` (author: Chris Andrews).
 -- No migration runner exists; this file records SQL applied by hand (pure DML).
+-- ✅ APPLIED to prod 2026-12-05 (approval: Chris Andrews) with scripts/apply-migration-file.mjs; every guard passed and
+--   check:duplicate-people was re-run after it (pairs only dropped, none added).
 --
 -- THE PAIRS (duplicate -> twin) AND THE EVIDENCE (official sources, read 2026-12-05):
 --  1. 344e7d4a "Warren Petersen" (2026 AZ Attorney General race row 8e18026b; 1 meetings.speakers row 097cc94a)

@@ -6,6 +6,8 @@
 --
 -- Slot CA_0535 reserved via `npm run steward --prefix backend -- slot CA` (author: Chris Andrews).
 -- No migration runner exists; this file records SQL applied by hand (pure DML).
+-- ✅ APPLIED to prod 2026-12-05 (approval: Chris Andrews) with scripts/apply-migration-file.mjs; every guard passed and
+--   check:duplicate-people was re-run after it (pairs only dropped, none added).
 --
 -- THE PAIRS (duplicate -> twin) AND THE EVIDENCE (official sources, read 2026-12-05):
 --  1. 408224f0 "Dan Cayem" -> 05e42e3c "Daniel Cayem", Glendora USD Trustee Area 4.

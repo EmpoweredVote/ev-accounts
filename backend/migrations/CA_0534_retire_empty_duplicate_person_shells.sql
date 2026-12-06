@@ -5,6 +5,8 @@
 --
 -- Slot CA_0534 reserved via `npm run steward --prefix backend -- slot CA` (author: Chris Andrews).
 -- No migration runner exists; this file records SQL applied by hand (pure DML).
+-- ✅ APPLIED to prod 2026-12-05 (approval: Chris Andrews) with scripts/apply-migration-file.mjs; every guard passed and
+--   check:duplicate-people was re-run after it (pairs only dropped, none added).
 --
 -- WHAT A SHELL IS. Eleven of the 13 come from one bulk insert: 411 rows with created_at exactly
 -- 2026-05-22 17:10:27.439+00, source NULL, external_id NULL, data_source NULL. The other two are a sos_filing row
