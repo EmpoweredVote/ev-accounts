@@ -6,12 +6,19 @@
  *     --include-held --emit <emit dir>
  *   npx tsx scripts/bill-history/overlap-check.ts --state WA --identifier 2023-2024 --emit <emit dir> \
  *     [--legiscan-dataset <LegiScan dataset folder>] [--votes <file.votes.jsonl>] [--out <report.json>]
+ *     [--legiscan-emit <dir>]
  *
  *   --emit              the folder openstates-import.ts --emit wrote (<identifier>.bills.jsonl, .votes.jsonl).
  *   --votes             read the Open States votes from this file instead (the positive control's tampered copy).
  *   --legiscan-dataset  a LegiScan dataset folder on disk (…/vote/<roll_call_id>.json): the chamber of each LegiScan
  *                       roll call. Without it, or for a roll call not in it, the chamber is read from the question's
  *                       first word (House / Senate).
+ *   --legiscan-emit     read the LegiScan side from the folder legiscan-disk-import.ts --emit wrote
+ *                       (<legiscan session id>.bills.jsonl, .votes.jsonl) instead of the database: for a session not yet
+ *                       loaded (task 4.IN-b). Then the database is not read at all.
+ *   --no-chamber        pair without the chamber (bill, date and totals only), for sessions where Open States records
+ *                       no chamber on its roll calls (IN 2017 and 2018). Measured, not assumed: the run prints how many
+ *                       Open States roll calls lack a chamber, and key collisions are reported as usual.
  *
  * Roll calls are paired by bill number + date + chamber + yea and nay totals, never by order. A key shared by several
  * roll calls on one side (two amendments on one day with the same tally) is paired by fewest member disagreements and
@@ -60,7 +67,19 @@ interface LsBill { external_id: string; number: string; sponsor_id: string | nul
 let sessionUuid: string;
 let lsVotes: LsVote[];
 let lsBills: LsBill[];
-try {
+const lsEmit = arg('--legiscan-emit');
+if (lsEmit) {
+  // The planned LegiScan rows (same shapes as the Open States emit), mapped to the rows this check reads from the database.
+  sessionUuid = `planned ${cw.legiscanSessionId}`;
+  const lb = readJsonl<BillPlan>(path.join(lsEmit, `${cw.legiscanSessionId}.bills.jsonl`));
+  const numberOf = new Map(lb.map((b) => [b.externalId, b.number]));
+  lsBills = lb.map((b) => ({ external_id: b.externalId, number: b.number, sponsor_id: b.sponsorId, cosponsors: b.cosponsorIds }));
+  lsVotes = readJsonl<VotePlan>(path.join(lsEmit, `${cw.legiscanSessionId}.votes.jsonl`)).map((v) => ({
+    politician_id: v.politicianId, external_vote_id: v.externalVoteId, position: v.position, vote_date: v.voteDate,
+    yea_count: String(v.yeaCount), nay_count: String(v.nayCount), vote_question: v.voteQuestion, number: numberOf.get(v.billExternalId) ?? v.billNumber,
+  }));
+  await pool.end();
+} else try {
   const s = await pool.query(
     "SELECT id FROM essentials.legislative_sessions WHERE jurisdiction = $1 AND external_id = $2 AND source = 'legiscan'",
     [jurisdictionFor(state), String(cw.legiscanSessionId)],
@@ -117,9 +136,14 @@ const lsRc = group(lsVotes, (r) => r.external_vote_id, (r) => {
   return { id: r.external_vote_id, bill: billKey(r.number), date: r.vote_date, chamber: c.chamber, yea: Number(r.yea_count), nay: Number(r.nay_count), question: r.vote_question };
 }, (r) => r.politician_id, (r) => r.position);
 for (const rc of lsRc.values()) chamberFrom[lsChamber(rc.id, rc.question).from]++;
+const noChamber = argv.includes('--no-chamber');
 const osRc = group(osVotes, (r) => r.externalVoteId, (r) => ({
   id: r.externalVoteId, bill: billKey(r.billNumber), date: r.voteDate, chamber: r.chamber as Chamber, yea: r.yeaCount, nay: r.nayCount, question: r.voteQuestion,
 }), (r) => r.politicianId, (r) => r.position);
+
+const osNoChamber = [...osRc.values()].filter((r) => r.chamber === null).length;
+console.log(`Open States roll calls with no chamber: ${osNoChamber} of ${osRc.size}${noChamber ? ' (--no-chamber: pairing ignores the chamber)' : ''}`);
+const ch = (r: RollCall) => (noChamber ? '*' : r.chamber);
 
 // --- Pairing.
 const coarse = (p: string) => (p === 'yea' || p === 'nay' ? p : 'did_not_vote');
@@ -157,9 +181,9 @@ function pairPass(pass: Pair['pass'], key: (r: RollCall) => string | null, near?
   }
 }
 const days = (a: string | null, b: string | null) => (a && b ? Math.abs(Date.parse(a) - Date.parse(b)) / 86_400_000 : Infinity);
-pairPass('exact', (r) => (r.date && r.chamber ? `${r.bill}|${r.date}|${r.chamber}|${r.yea}|${r.nay}` : null));
-pairPass('date_differs', (r) => (r.chamber ? `${r.bill}|${r.chamber}|${r.yea}|${r.nay}` : null), (o, l) => days(o.date, l.date) <= 3);
-pairPass('totals_differ', (r) => (r.date && r.chamber ? `${r.bill}|${r.date}|${r.chamber}` : null));
+pairPass('exact', (r) => (r.date && ch(r) ? `${r.bill}|${r.date}|${ch(r)}|${r.yea}|${r.nay}` : null));
+pairPass('date_differs', (r) => (ch(r) ? `${r.bill}|${ch(r)}|${r.yea}|${r.nay}` : null), (o, l) => days(o.date, l.date) <= 3);
+pairPass('totals_differ', (r) => (r.date && ch(r) ? `${r.bill}|${r.date}|${ch(r)}` : null));
 
 // --- Member votes on paired roll calls.
 interface Disagreement { politicianId: string; bill: string; date: string | null; chamber: Chamber; osVote: string; lsVote: string; osRollCall: string; lsRollCall: string; pass: Pair['pass'] }

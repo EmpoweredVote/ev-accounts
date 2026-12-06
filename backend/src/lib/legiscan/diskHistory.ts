@@ -1,0 +1,333 @@
+/**
+ * diskHistory.ts — plan a LegiScan session from a dataset FOLDER on disk, for the bill history backfill
+ * (task 4.IN-b, ADR 0010 amendment "LegiScan from disk where it holds more"). No LegiScan API call, no counted query.
+ *
+ * The folders are LegiScan's own dataset ZIPs, unzipped: `<root>/<ST>-<session_id>/` holding `.legiscan.json`
+ * (our note: session id, state, the hash LegiScan listed) and `<ST>/<session folder>/{bill,vote,people}/*.json`
+ * plus LegiScan's `hash.md5`. Research saved them (`.planning/research/legiscan-cache/datasets`).
+ *
+ * The plan has the same shape as the Open States plan (openstates/billHistory.ts), so one writer
+ * (openstates/billHistoryWrite.ts) loads both, in one transaction per session, and the overlap check reads both
+ * sides' emitted rows. The rows are the weekly importer's rows (importer.ts): bill `legiscan-<bill_id>`, vote
+ * `legiscan-<roll_call_id>`, position normalizeVoteCast, sponsor = sponsor_order 1, subjects legiscanSubjectRows.
+ * Differences from the weekly importer, on purpose:
+ *   - No committees. The importer's committee upsert repoints a committee's session_id to the session being loaded,
+ *     so loading an old session would move current committees onto it.
+ *   - No new id-map rows. People attach ONLY through a trusted `legiscan` row already in the map (ADR 0009); the
+ *     weekly importer pairs new people by seat and writes the row itself. Here a person with no trusted row is
+ *     skipped and reported, and a reviewed migration adds the row.
+ *   - A roll call with no date keeps a null date (the importer writes today's date).
+ *
+ * Antipartisan rule: party fields in LegiScan's people records are never read.
+ */
+import fs from 'node:fs';
+import path from 'node:path';
+import {
+  STATE_NAMES, isCommitteeRecord, jurisdictionFor, normalizeBillStatus, normalizeVoteCast, parseIsoDate, sessionName,
+  type DatasetListEntry,
+} from './helpers.js';
+import { legiscanSubjectRows } from '../recordTopics/sourceSubjects.js';
+import type { BillPlan, SessionCounts, SessionPlan, UnmatchedPerson, VotePlan } from '../openstates/billHistory.js';
+
+/* eslint-disable @typescript-eslint/no-explicit-any */
+type Json = any;
+
+/** LegiScan session ids at or above this are made up by convert.py (ADR 0009 § 5); the database CHECK agrees. */
+export const MADE_UP_SESSION_FROM = 900001;
+
+export interface DiskDataset {
+  /** `<root>/<ST>-<session_id>` */
+  dir: string;
+  /** `<dir>/<ST>/<session folder>` */
+  sessionDir: string;
+  sessionId: number;
+  state: string;
+  /** LegiScan's own hash.md5 from the ZIP. */
+  hash: string;
+  billFiles: string[];
+  voteFiles: string[];
+  peopleFiles: string[];
+}
+
+/**
+ * Open one dataset folder and check it is a real LegiScan dataset for this state and session: our note and
+ * LegiScan's hash.md5 agree, the session id is not a made-up one, and the folder holds exactly one session.
+ * Throws on any mismatch; never guesses.
+ */
+export function openDiskDataset(root: string, state: string, sessionId: number): DiskDataset {
+  const dir = path.join(root, `${state}-${sessionId}`);
+  if (sessionId >= MADE_UP_SESSION_FROM) throw new Error(`${state}-${sessionId}: session id is in the made-up range (convert.py), not LegiScan's`);
+  const notePath = path.join(dir, '.legiscan.json');
+  if (!fs.existsSync(notePath)) throw new Error(`${dir}: no .legiscan.json (not a LegiScan dataset folder)`);
+  const note = JSON.parse(fs.readFileSync(notePath, 'utf8'));
+  if (note.session_id !== sessionId || String(note.state).toUpperCase() !== state) {
+    throw new Error(`${dir}: .legiscan.json names ${note.state}-${note.session_id}`);
+  }
+  const stDir = path.join(dir, state);
+  const sessions = fs.existsSync(stDir) ? fs.readdirSync(stDir).filter((d) => fs.statSync(path.join(stDir, d)).isDirectory()) : [];
+  if (sessions.length !== 1) throw new Error(`${dir}: expected one session folder under ${state}/, found ${sessions.length}`);
+  const sessionDir = path.join(stDir, sessions[0]);
+  const hashPath = path.join(sessionDir, 'hash.md5');
+  if (!fs.existsSync(hashPath)) throw new Error(`${sessionDir}: no hash.md5 (not LegiScan's own ZIP contents)`);
+  const hash = fs.readFileSync(hashPath, 'utf8').trim();
+  if (hash !== note.dataset_hash) throw new Error(`${sessionDir}: hash.md5 ${hash} differs from .legiscan.json ${note.dataset_hash}`);
+  const list = (sub: string) => {
+    const d = path.join(sessionDir, sub);
+    return fs.existsSync(d) ? fs.readdirSync(d).filter((f) => f.endsWith('.json')).sort().map((f) => path.join(d, f)) : [];
+  };
+  return { dir, sessionDir, sessionId, state, hash, billFiles: list('bill'), voteFiles: list('vote'), peopleFiles: list('people') };
+}
+
+const readJson = (f: string): Json => JSON.parse(fs.readFileSync(f, 'utf8'));
+
+/** Every LegiScan person in the dataset (people/*.json), committees included. */
+export function readPeople(ds: DiskDataset): Json[] {
+  return ds.peopleFiles.map((f) => readJson(f).person ?? readJson(f));
+}
+
+/** The session row's name: the weekly importer's form for a regular session; a special keeps LegiScan's tag. */
+export function diskSessionName(state: string, entry: Pick<DatasetListEntry, 'year_start' | 'year_end' | 'special'> & { session_tag?: string }): string {
+  const stateName = STATE_NAMES[state] ?? state;
+  if (!entry.special) return sessionName(stateName, entry);
+  const end = entry.year_end ?? entry.year_start;
+  const years = end !== entry.year_start ? `${entry.year_start}-${end}` : `${entry.year_start}`;
+  return `${years} ${stateName} ${entry.session_tag || 'Special Session'}`;
+}
+
+/**
+ * A value in a LegiScan dataset that the official roll call contradicts (backend/data/bill-history/legiscan-corrections.tsv).
+ * `member`: one member's position; `tally`: the roll call's official yea and nay counts.
+ */
+export interface Correction {
+  kind: 'member' | 'tally';
+  sessionId: number;
+  rollCallId: number;
+  peopleId: number | null;
+  /** What the dataset says (vote_text), checked before the correction is applied. */
+  legiscanVote: string;
+  /** The official value in LegiScan's own labels (Yea, Nay, Absent, NV). */
+  officialVote: string;
+  officialYea: number | null;
+  officialNay: number | null;
+  url: string;
+}
+
+const CORRECTION_HEADER = ['kind', 'legiscan_session_id', 'roll_call_id', 'bill', 'date', 'people_id', 'member', 'legiscan_vote',
+  'official_vote', 'official_label', 'official_yea', 'official_nay', 'official_url'];
+
+/** Parse the corrections file strictly: a malformed row throws, because a dropped row would load a known-wrong vote. */
+export function parseCorrections(text: string): Correction[] {
+  const lines = text.split('\n').map((l) => l.replace(/\r$/, '')).filter((l) => l.trim() && !l.startsWith('#'));
+  if (lines[0]?.split('\t').join('|') !== CORRECTION_HEADER.join('|')) throw new Error(`corrections: header must be ${CORRECTION_HEADER.join(' | ')}`);
+  const seen = new Set<string>();
+  return lines.slice(1).map((line, i) => {
+    const f = line.split('\t');
+    const where = `corrections row ${i + 2}`;
+    if (f.length !== CORRECTION_HEADER.length) throw new Error(`${where}: ${f.length} fields`);
+    const [kind, sid, rc, , , pid, , lsVote, offVote, , yea, nay, url] = f.map((x) => x.trim());
+    if (kind !== 'member' && kind !== 'tally') throw new Error(`${where}: kind ${kind}`);
+    if (!/^\d+$/.test(sid) || !/^\d+$/.test(rc)) throw new Error(`${where}: session or roll call id`);
+    if (!/^https:\/\//.test(url)) throw new Error(`${where}: an official https url is required`);
+    if (kind === 'member' && (!/^\d+$/.test(pid) || !lsVote || !['Yea', 'Nay', 'Absent', 'NV'].includes(offVote))) throw new Error(`${where}: member row needs people_id, legiscan_vote and official_vote (Yea|Nay|Absent|NV)`);
+    if (kind === 'tally' && (!/^\d+$/.test(yea) || !/^\d+$/.test(nay))) throw new Error(`${where}: tally row needs official_yea and official_nay`);
+    const key = `${kind}|${rc}|${pid}`;
+    if (seen.has(key)) throw new Error(`${where}: listed twice`);
+    seen.add(key);
+    return {
+      kind, sessionId: Number(sid), rollCallId: Number(rc), peopleId: kind === 'member' ? Number(pid) : null, legiscanVote: lsVote,
+      officialVote: offVote, officialYea: kind === 'tally' ? Number(yea) : null, officialNay: kind === 'tally' ? Number(nay) : null, url,
+    } as Correction;
+  });
+}
+
+export interface DiskPlanInput {
+  state: string;
+  dataset: DiskDataset;
+  /** The dataset list entry for this session (from the saved `_lists/<ST>.json`); its hash must equal the folder's. */
+  entry: DatasetListEntry & { session_tag?: string };
+  /** LegiScan people_id → politician id, from TRUSTED `legiscan` rows of the id map only. */
+  bridge: Map<number, string>;
+  /** LegiScan people ids that a trusted row puts on two politicians: skipped as `two_people`. */
+  ambiguous?: Set<number>;
+  /** Corrections for THIS session. Each must match the dataset and be used, or planning throws. */
+  corrections?: Correction[];
+}
+
+export interface CorrectionCounts {
+  /** Member corrections applied to a planned row (the member is someone we hold). */
+  membersApplied: number;
+  /** Member corrections checked against the dataset, for a member we do not hold (no row to correct). */
+  membersNotHeld: number;
+  talliesApplied: number;
+  /** Planned vote rows whose yea and nay counts were set from a tally correction. */
+  rowsRetallied: number;
+}
+
+const emptyCounts = (): SessionCounts => ({
+  bills: 0, sponsors: 0, cosponsors: 0, rollCalls: 0, rollCallsNoHeldVoter: 0, memberVotes: 0, rollCallsNoBill: 0, rollCallsOtherSession: 0,
+  votesSkipped: { not_held: 0, name_only: 0, two_people: 0, no_person_id: 0 },
+  sponsorshipsSkipped: { not_held: 0, name_only: 0, two_people: 0, no_person_id: 0, organization: 0 },
+  billsSeveralPrimaries: 0, billsWithSubjects: 0, subjectRows: 0, matchedPeople: 0, unmatchedPeople: 0,
+});
+
+const chamberOf = (c: unknown): string | null => (c === 'H' || c === 'A' ? 'lower' : c === 'S' ? 'upper' : null);
+
+/** Plan one LegiScan session from its folder. Reads files only. */
+export function planDiskSession(input: DiskPlanInput): SessionPlan & { corrected: CorrectionCounts } {
+  const { state, dataset: ds, entry, bridge } = input;
+  const ambiguous = input.ambiguous ?? new Set<number>();
+  const corrections = input.corrections ?? [];
+  const wrongSession = corrections.filter((c) => c.sessionId !== ds.sessionId);
+  if (wrongSession.length) throw new Error(`${wrongSession.length} correction(s) belong to another session`);
+  const memberFix = new Map(corrections.filter((c) => c.kind === 'member').map((c) => [`${c.rollCallId}|${c.peopleId}`, c]));
+  const tallyFix = new Map(corrections.filter((c) => c.kind === 'tally').map((c) => [c.rollCallId, c]));
+  const usedFix = new Set<Correction>();
+  const corrected: CorrectionCounts = { membersApplied: 0, membersNotHeld: 0, talliesApplied: 0, rowsRetallied: 0 };
+  if (entry.session_id !== ds.sessionId) throw new Error(`list entry is session ${entry.session_id}, folder is ${ds.sessionId}`);
+  if (entry.dataset_hash !== ds.hash) throw new Error(`${state}-${ds.sessionId}: folder hash ${ds.hash} is not the listed hash ${entry.dataset_hash}`);
+
+  const counts = emptyCounts();
+  const people = new Map<number, Json>(readPeople(ds).map((p) => [Number(p.people_id), p]));
+  const skipped = new Map<number, UnmatchedPerson>();
+  const skip = (pid: number, kind: 'votes' | 'sponsorships') => {
+    const p = people.get(pid);
+    const reason = ambiguous.has(pid) ? 'two_people' : 'not_held';
+    const u = skipped.get(pid) ?? { personId: String(pid), name: p?.name ?? '?', reason, votes: 0, sponsorships: 0 };
+    u[kind]++;
+    skipped.set(pid, u);
+    return reason;
+  };
+  const held = (pid: number) => (ambiguous.has(pid) ? undefined : bridge.get(pid));
+
+  // Roll calls by id. LegiScan writes vote/<roll_call_id>.json.
+  const rollCalls = new Map<number, Json>();
+  for (const f of ds.voteFiles) {
+    const rc = readJson(f).roll_call ?? readJson(f);
+    if (rc?.roll_call_id) rollCalls.set(Number(rc.roll_call_id), rc);
+  }
+
+  const bills: BillPlan[] = [];
+  const votes: VotePlan[] = [];
+  const voteKeys = new Set<string>();
+  const usedRollCalls = new Set<number>();
+  const rollCallsWithRows = new Set<number>();
+  const matched = new Set<string>();
+
+  for (const f of ds.billFiles) {
+    const bill = readJson(f).bill ?? readJson(f);
+    if (!bill?.bill_id) continue;
+    const externalId = `legiscan-${bill.bill_id}`;
+    const status = bill.status ?? 1;
+
+    let sponsorId: string | null = null;
+    const cosponsors = new Set<string>();
+    for (const sp of bill.sponsors ?? []) {
+      const pid = Number(sp.people_id);
+      const person = people.get(pid) ?? sp;
+      if (isCommitteeRecord(person) || isCommitteeRecord(sp)) { counts.sponsorshipsSkipped.organization++; continue; }
+      const pol = held(pid);
+      if (!pol) { counts.sponsorshipsSkipped[skip(pid, 'sponsorships')]++; continue; }
+      matched.add(pol);
+      if ((sp.sponsor_order ?? 99) === 1) sponsorId = pol;
+      else cosponsors.add(pol);
+    }
+    if (sponsorId) cosponsors.delete(sponsorId);
+
+    const subjects = [...new Set(legiscanSubjectRows(externalId, bill).map((r) => r.subject))];
+    bills.push({
+      externalId, number: bill.bill_number ?? bill.number ?? '', title: bill.title ?? '',
+      summary: typeof bill.description === 'string' && bill.description.trim() ? bill.description.trim() : null,
+      rawStatus: String(status), statusLabel: normalizeBillStatus(status, bill.status_desc ?? ''),
+      introducedAt: parseIsoDate(bill.history?.[0]?.date), passedAt: null, signedAt: null, url: bill.url || null,
+      sponsorId, cosponsorIds: [...cosponsors], subjects,
+    });
+    counts.bills++;
+    if (sponsorId) counts.sponsors++;
+    counts.cosponsors += cosponsors.size;
+    if (subjects.length) { counts.billsWithSubjects++; counts.subjectRows += subjects.length; }
+
+    const seenStubs = new Set<number>();
+    for (const stub of bill.votes ?? []) {
+      const rcId = Number(stub.roll_call_id);
+      const rc = rollCalls.get(rcId);
+      if (!rc || seenStubs.has(rcId)) continue; // LegiScan can list one roll call twice on a bill
+      seenStubs.add(rcId);
+      usedRollCalls.add(rcId);
+      if (Number(rc.bill_id) !== Number(bill.bill_id)) { counts.rollCallsOtherSession++; continue; }
+      let rows = 0;
+      const tally = tallyFix.get(rcId);
+      if (tally) { usedFix.add(tally); corrected.talliesApplied++; }
+      for (const mv of rc.votes ?? []) {
+        const pid = Number(mv.people_id);
+        const fix = memberFix.get(`${rcId}|${pid}`);
+        if (fix) {
+          if (String(mv.vote_text) !== fix.legiscanVote) {
+            throw new Error(`correction ${rcId}/${pid}: the dataset says ${mv.vote_text}, the corrections file says ${fix.legiscanVote}; the file is stale`);
+          }
+          usedFix.add(fix);
+        }
+        const pol = held(pid);
+        if (!pol) { if (fix) corrected.membersNotHeld++; counts.votesSkipped[skip(pid, 'votes')]++; continue; }
+        const key = `${pol}|${externalId}|${rcId}`;
+        if (voteKeys.has(key)) continue;
+        voteKeys.add(key);
+        matched.add(pol);
+        votes.push({
+          politicianId: pol, billExternalId: externalId, billNumber: bill.bill_number ?? '', chamber: chamberOf(rc.chamber),
+          externalVoteId: `legiscan-${rcId}`, voteQuestion: rc.desc ?? 'Vote',
+          position: normalizeVoteCast(fix ? fix.officialVote : mv.vote_text),
+          voteDate: parseIsoDate(rc.date), result: rc.passed === 1 ? 'passed' : 'failed',
+          yeaCount: tally ? tally.officialYea! : Number(rc.yea ?? 0), nayCount: tally ? tally.officialNay! : Number(rc.nay ?? 0),
+        });
+        if (fix) corrected.membersApplied++;
+        if (tally) corrected.rowsRetallied++;
+        rows++;
+      }
+      if (rows) rollCallsWithRows.add(rcId); else counts.rollCallsNoHeldVoter++;
+    }
+  }
+  const unused = corrections.filter((c) => !usedFix.has(c));
+  if (unused.length) {
+    throw new Error(`${unused.length} correction(s) match nothing in the dataset (first: ${unused[0].kind} ${unused[0].rollCallId}/${unused[0].peopleId ?? '-'})`);
+  }
+  counts.rollCallsNoBill = [...rollCalls.keys()].filter((id) => !usedRollCalls.has(id)).length;
+  counts.rollCalls = rollCallsWithRows.size;
+  counts.memberVotes = votes.length;
+  counts.matchedPeople = matched.size;
+  counts.unmatchedPeople = skipped.size;
+
+  return {
+    identifier: String(ds.sessionId),
+    status: 'load',
+    session: {
+      externalId: String(ds.sessionId), jurisdiction: jurisdictionFor(state), name: diskSessionName(state, entry),
+      startDate: null, endDate: null, isCurrent: false, source: 'legiscan',
+    },
+    bills, votes, counts,
+    unmatched: [...skipped.values()].sort((a, b) => b.votes + b.sponsorships - (a.votes + a.sponsorships)),
+    corrected,
+  };
+}
+
+/**
+ * The weekly importer's DatasetReader (importer.ts) over a folder on disk, for tools written against a ZIP
+ * (legiscan-member-fill.ts --from-disk). Bills and roll calls are indexed by id from the files themselves.
+ */
+export function diskDatasetReader(ds: DiskDataset): {
+  billIds: number[]; rollCallCount: number; readBills(ids: number[]): Map<number, Json>; readRollCall(id: number): Json | undefined;
+} {
+  const bills = new Map<number, string>();
+  for (const f of ds.billFiles) { const b = readJson(f).bill ?? readJson(f); if (b?.bill_id) bills.set(Number(b.bill_id), f); }
+  const rcs = new Map<number, string>();
+  for (const f of ds.voteFiles) { const r = readJson(f).roll_call ?? readJson(f); if (r?.roll_call_id) rcs.set(Number(r.roll_call_id), f); }
+  return {
+    billIds: [...bills.keys()],
+    rollCallCount: rcs.size,
+    readBills(ids) {
+      const out = new Map<number, Json>();
+      for (const id of ids) { const f = bills.get(id); if (f) out.set(id, readJson(f).bill ?? readJson(f)); }
+      return out;
+    },
+    readRollCall(id) { const f = rcs.get(id); return f ? (readJson(f).roll_call ?? readJson(f)) : undefined; },
+  };
+}

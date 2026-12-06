@@ -1,14 +1,16 @@
 /**
- * billHistoryWrite.ts — write one planned Open States session to the bill tables (ADR 0010, Task 3.3).
+ * billHistoryWrite.ts — write one planned history session to the bill tables (ADR 0010, Task 3.3).
  *
- * The plan comes from billHistory.ts. This file only writes it. The caller runs it inside one transaction per
+ * The plan comes from billHistory.ts (Open States dump) or legiscan/diskHistory.ts (a LegiScan dataset folder on
+ * disk, task 4.IN-b). This file only writes it. The plan's session row names its source (`openstates` or
+ * `legiscan`), and every row is written with that source. The caller runs it inside one transaction per
  * session, so a session is either loaded whole or not at all.
  *
  * Rules carried out here (ADR 0010 § 3 "Each importer changes only its own rows"):
- *   - Every upsert conflicts only on the Open States ids, and every DO UPDATE carries
- *     `WHERE <table>.source = 'openstates'`. A conflict with another source's row updates nothing and
- *     returns nothing, and the writer then throws, so the transaction rolls back. It never overwrites a
- *     LegiScan row.
+ *   - Every upsert conflicts only on the source's own ids, and every DO UPDATE carries
+ *     `WHERE <table>.source = '<the plan's source>'`. A conflict with another source's row updates nothing and
+ *     returns nothing, and the writer then throws, so the transaction rolls back. It never overwrites another
+ *     source's row.
  *   - Writes go in batches (BILL_BATCH, VOTE_BATCH). One statement carries at most 65,535 values.
  *   - Every bill written goes on essentials.bill_topic_queue (reason 'openstates-backfill'), in the same
  *     transaction, and its subjects are stored in essentials.bill_source_subjects with source 'openstates'
@@ -39,9 +41,19 @@ export interface WriteResult {
 
 /** The reason every Open States bill goes on the topic queue with (task 1.4). */
 export const QUEUE_REASON = 'openstates-backfill';
+/** The reason every bill loaded from a LegiScan dataset folder on disk goes on the topic queue with (task 4.IN-b). */
+export const LEGISCAN_DISK_QUEUE_REASON = 'legiscan-backfill';
+
+type HistorySource = 'openstates' | 'legiscan';
+const sourceOf = (plan: SessionPlan): HistorySource => (plan.session?.source === 'legiscan' ? 'legiscan' : 'openstates');
+
+/** The session external_id each source writes (ADR 0010 § 2); the database CHECK legislative_sessions_external_id_shape agrees. */
+export function sessionIdShapeOk(source: HistorySource, externalId: string): boolean {
+  return source === 'openstates' ? externalId.startsWith('openstates:') : /^[1-9][0-9]{0,5}$/.test(externalId) && Number(externalId) < 900001;
+}
 
 /**
- * Store the plan's subjects for its bills (source 'openstates' only) and put every bill on the topic queue.
+ * Store the plan's subjects for its bills (the plan's source only) and put every bill on the topic queue.
  * `billIds` maps each bill's Open States id to its row id; every plan bill must be in it. Batched by BILL_BATCH.
  * Also used alone (openstates-import.ts --subjects-only) for sessions loaded before task 1.4.
  */
@@ -49,6 +61,8 @@ export async function writeSubjectsAndQueue(
   query: Query, plan: SessionPlan, billIds: Map<string, string>,
 ): Promise<{ subjectsAdded: number; subjectsRemoved: number; queued: number }> {
   const db = { query: (text: string, params?: unknown[]) => query(text, params ?? []) };
+  const source = sourceOf(plan);
+  const reason = source === 'legiscan' ? LEGISCAN_DISK_QUEUE_REASON : QUEUE_REASON;
   let subjectsAdded = 0, subjectsRemoved = 0, queued = 0;
   for (let i = 0; i < plan.bills.length; i += BILL_BATCH) {
     const part = plan.bills.slice(i, i + BILL_BATCH);
@@ -58,12 +72,12 @@ export async function writeSubjectsAndQueue(
       const id = billIds.get(b.externalId);
       if (!id) throw new Error(`${plan.identifier}: bill ${b.externalId} has no row id; nothing written`);
       ids.push(id);
-      for (const subject of b.subjects) rows.push({ billId: id, source: 'openstates', subject });
+      for (const subject of b.subjects) rows.push({ billId: id, source, subject });
     }
-    const sync = await syncSourceSubjects(db, ids, ['openstates'], rows);
+    const sync = await syncSourceSubjects(db, ids, [source], rows);
     subjectsAdded += sync.added;
     subjectsRemoved += sync.removed;
-    queued += sync.queued + await queueBills(db, ids, QUEUE_REASON);
+    queued += sync.queued + await queueBills(db, ids, reason);
   }
   return { subjectsAdded, subjectsRemoved, queued };
 }
@@ -73,15 +87,19 @@ const ph = (row: number, casts: string[]) => `(${casts.map((c, k) => `$${row * c
 export async function writeSessionPlan(query: Query, plan: SessionPlan): Promise<WriteResult> {
   if (plan.status !== 'load' || !plan.session) throw new Error(`${plan.identifier}: not a session to load`);
   const s = plan.session;
-  if (s.source !== 'openstates' || !s.externalId.startsWith('openstates:')) throw new Error(`${plan.identifier}: not an Open States session row`);
+  // SRC is one of two literals, never input text, so it is safe to place in the SQL below.
+  const SRC: HistorySource = s.source === 'legiscan' ? 'legiscan' : 'openstates';
+  if (s.source !== SRC || !sessionIdShapeOk(SRC, s.externalId)) {
+    throw new Error(`${plan.identifier}: session ${s.externalId} is not a ${s.source} session row this writer knows`);
+  }
 
   // --- Session.
   const ses = await query(
     `INSERT INTO essentials.legislative_sessions (id, jurisdiction, name, external_id, start_date, end_date, is_current, source)
-     VALUES (gen_random_uuid(), $1, $2, $3, $4::timestamptz, $5::timestamptz, $6, 'openstates')
+     VALUES (gen_random_uuid(), $1, $2, $3, $4::timestamptz, $5::timestamptz, $6, '${SRC}')
      ON CONFLICT (external_id, jurisdiction) DO UPDATE SET
        name = EXCLUDED.name, start_date = EXCLUDED.start_date, end_date = EXCLUDED.end_date, is_current = EXCLUDED.is_current
-     WHERE essentials.legislative_sessions.source = 'openstates'
+     WHERE essentials.legislative_sessions.source = '${SRC}'
      RETURNING id`,
     [s.jurisdiction, s.name, s.externalId, s.startDate, s.endDate, s.isCurrent],
   );
@@ -102,14 +120,14 @@ export async function writeSessionPlan(query: Query, plan: SessionPlan): Promise
       `INSERT INTO essentials.legislative_bills
          (session_id, external_id, jurisdiction, number, title, summary, raw_status, status_label,
           sponsor_id, introduced_at, passed_at, signed_at, url, source)
-       SELECT v.*, 'openstates' FROM (VALUES ${part.map((_, r) => ph(r, BILL_CASTS)).join(', ')})
+       SELECT v.*, '${SRC}' FROM (VALUES ${part.map((_, r) => ph(r, BILL_CASTS)).join(', ')})
          AS v(session_id, external_id, jurisdiction, number, title, summary, raw_status, status_label,
               sponsor_id, introduced_at, passed_at, signed_at, url)
        ON CONFLICT (external_id, jurisdiction) DO UPDATE SET
          session_id = EXCLUDED.session_id, number = EXCLUDED.number, title = EXCLUDED.title, summary = EXCLUDED.summary,
          raw_status = EXCLUDED.raw_status, status_label = EXCLUDED.status_label, sponsor_id = EXCLUDED.sponsor_id,
          introduced_at = EXCLUDED.introduced_at, passed_at = EXCLUDED.passed_at, signed_at = EXCLUDED.signed_at, url = EXCLUDED.url
-       WHERE essentials.legislative_bills.source = 'openstates'
+       WHERE essentials.legislative_bills.source = '${SRC}'
        RETURNING external_id, id`,
       params,
     );
@@ -119,7 +137,7 @@ export async function writeSessionPlan(query: Query, plan: SessionPlan): Promise
     }
   }
 
-  // --- Cosponsors. The unique key is (bill_id, politician_id), on Open States bills only.
+  // --- Cosponsors. The unique key is (bill_id, politician_id), on this source's bills only.
   const coRows: Array<[string, string]> = [];
   for (const b of plan.bills) for (const pid of b.cosponsorIds) coRows.push([billIds.get(b.externalId)!, pid]);
   let cosponsorsInserted = 0;
@@ -148,12 +166,12 @@ export async function writeSessionPlan(query: Query, plan: SessionPlan): Promise
     const res = await query(
       `INSERT INTO essentials.legislative_votes
          (politician_id, bill_id, session_id, external_vote_id, vote_question, position, vote_date, result, yea_count, nay_count, source)
-       SELECT v.*, 'openstates' FROM (VALUES ${part.map((_, r) => ph(r, VOTE_CASTS)).join(', ')})
+       SELECT v.*, '${SRC}' FROM (VALUES ${part.map((_, r) => ph(r, VOTE_CASTS)).join(', ')})
          AS v(politician_id, bill_id, session_id, external_vote_id, vote_question, position, vote_date, result, yea_count, nay_count)
        ON CONFLICT (politician_id, bill_id, session_id, external_vote_id) DO UPDATE SET
          vote_question = EXCLUDED.vote_question, position = EXCLUDED.position, vote_date = EXCLUDED.vote_date,
          result = EXCLUDED.result, yea_count = EXCLUDED.yea_count, nay_count = EXCLUDED.nay_count
-       WHERE essentials.legislative_votes.source = 'openstates'`,
+       WHERE essentials.legislative_votes.source = '${SRC}'`,
       params,
     );
     if ((res.rowCount ?? 0) !== part.length) {
