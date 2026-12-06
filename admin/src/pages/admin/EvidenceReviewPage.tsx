@@ -515,7 +515,7 @@ function EvidenceCard({
             href={item.deepLink!}
             target="_blank"
             rel="noopener noreferrer"
-            className="text-xs text-ev-blue hover:underline"
+            className="text-xs text-blue-700 dark:text-blue-400 hover:underline"
           >
             View source ↗
           </a>

@@ -84,7 +84,7 @@ export function ReadRankCoveragePage() {
         <ul className="mb-6 space-y-1">
           {races.map((r) => (
             <li key={r.raceId}>
-              <button onClick={() => loadRace(r)} className="text-blue-700 dark:text-ev-blue hover:underline">
+              <button onClick={() => loadRace(r)} className="text-blue-700 dark:text-blue-400 hover:underline">
                 {r.positionName}
               </button>
             </li>
@@ -99,7 +99,7 @@ export function ReadRankCoveragePage() {
         <>
           <div className="flex items-center gap-4 mb-3">
             <h2 className="text-lg font-medium">{raceName}</h2>
-            <button onClick={() => { setGrid(null); }} className="text-sm text-blue-700 dark:text-ev-blue hover:underline">
+            <button onClick={() => { setGrid(null); }} className="text-sm text-blue-700 dark:text-blue-400 hover:underline">
               ← pick another race
             </button>
           </div>

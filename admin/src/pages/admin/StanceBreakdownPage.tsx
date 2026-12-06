@@ -387,7 +387,7 @@ export function StanceBreakdownPage() {
             <button
               type="button"
               onClick={toggleAll}
-              className="text-sm text-ev-blue hover:underline"
+              className="text-sm text-blue-700 dark:text-blue-400 hover:underline"
             >
               {allVisibleExpanded ? 'Collapse all' : 'Expand all'}
             </button>
