@@ -72,6 +72,9 @@ interface SpeakerRow {
   display_name: string | null;
   confidence: number | null;
   id_method: string | null;
+  politician_id: string | null;
+  politician_slug: string | null;
+  local_slug: string | null;
 }
 
 /**
@@ -86,7 +89,7 @@ export async function applyMerge(
 ): Promise<{ movedSegments: number }> {
   if (source === target) throw new Error('Cannot merge a speaker into itself.');
   const { rows } = await client.query<SpeakerRow>(
-    `SELECT id, label, display_name, confidence, id_method
+    `SELECT id, label, display_name, confidence, id_method, politician_id, politician_slug, local_slug
        FROM meetings.speakers WHERE meeting_id = $1 AND label = ANY($2) FOR UPDATE`,
     [meetingId, [source, target]]
   );
@@ -109,20 +112,34 @@ export async function applyMerge(
   );
 
   // (meetings.speakers has no needs_review column, so merge_speakers' needs_review reset is omitted.)
-  // The target adopts the source's name when it has none (as merge_speakers does).
+  // The target adopts the source's name when it has none (as merge_speakers does), and with it the
+  // source's politician / local-person link, so the adopted name never loses its identity.
   let name = tgt.display_name;
+  let slug = tgt.politician_slug;
   if (!name && src.display_name) {
     name = src.display_name;
+    slug = src.politician_slug;
     await client.query(
-      `UPDATE meetings.speakers SET display_name = $1, confidence = $2, id_method = $3 WHERE id = $4`,
-      [name, Math.max(tgt.confidence ?? 0, src.confidence ?? 0), src.id_method, tgt.id]
+      `UPDATE meetings.speakers
+          SET display_name = $1, confidence = $2, id_method = $3,
+              politician_id = $4, politician_slug = $5, local_slug = $6
+        WHERE id = $7`,
+      [
+        name,
+        Math.max(tgt.confidence ?? 0, src.confidence ?? 0),
+        src.id_method,
+        src.politician_id,
+        src.politician_slug,
+        src.local_slug,
+        tgt.id,
+      ]
     );
   }
-  await client.query(`UPDATE meetings.segments SET speaker_name = $1 WHERE meeting_id = $2 AND speaker_id = $3`, [
-    name,
-    meetingId,
-    tgt.id,
-  ]);
+  // Every target segment (its own and the moved ones) carries the target's final name and slug.
+  await client.query(
+    `UPDATE meetings.segments SET speaker_name = $1, politician_slug = $2 WHERE meeting_id = $3 AND speaker_id = $4`,
+    [name, slug, meetingId, tgt.id]
+  );
 
   await client.query(`DELETE FROM meetings.speaker_reviews WHERE meeting_id = $1 AND label = $2`, [meetingId, source]);
   await client.query(`DELETE FROM meetings.speakers WHERE id = $1`, [src.id]);

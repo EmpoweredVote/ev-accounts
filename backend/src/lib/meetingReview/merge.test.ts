@@ -85,8 +85,8 @@ describe('applyMerge', () => {
     mockRead.mockReset();
     mockWrite.mockReset();
     speakerRows = [
-      { id: 'tid', label: 'T', display_name: null, confidence: 0.2, id_method: null },
-      { id: 'sid', label: 'S', display_name: 'Jane', confidence: 0.9, id_method: 'roster' },
+      { id: 'tid', label: 'T', display_name: null, confidence: 0.2, id_method: null, politician_id: null, politician_slug: null, local_slug: null },
+      { id: 'sid', label: 'S', display_name: 'Jane', confidence: 0.9, id_method: 'roster', politician_id: 'pol-1', politician_slug: 'jane-doe', local_slug: null },
     ];
     mockRead.mockImplementation(async (_m: string, name: string) =>
       name === 'embeddings.json' ? { T: [1, 0], S: [0, 1] } : [{ speaker_label: 'S' }, { speaker_label: 'T' }]);
@@ -96,7 +96,7 @@ describe('applyMerge', () => {
     const r = await applyMerge(client, 'm1', 'S', 'T');
     expect(r).toEqual({ movedSegments: 4 });
     const sqls = calls.map((c) => c.sql).join('\n');
-    expect(sqls).toMatch(/UPDATE meetings\.speakers SET display_name/);
+    expect(sqls).toMatch(/UPDATE meetings\.speakers\s+SET display_name/);
     expect(sqls).toMatch(/DELETE FROM meetings\.speaker_reviews/);
     expect(sqls).toMatch(/DELETE FROM meetings\.speakers/);
     expect(sqls).toMatch(/UPDATE meetings\.pending_merges SET applied_at/);
@@ -109,6 +109,24 @@ describe('applyMerge', () => {
     expect(mockWrite.mock.calls.find((c) => c[1] === 'diarization.json')![2]).toEqual([
       { speaker_label: 'T' }, { speaker_label: 'T' },
     ]);
+  });
+
+  it('an unnamed target adopts the source name together with its politician and local links', async () => {
+    speakerRows[1].local_slug = 'jane-local';
+    await applyMerge(client, 'm1', 'S', 'T');
+    const spUpdate = calls.find((c) => /UPDATE meetings\.speakers/.test(c.sql))!;
+    expect(spUpdate.sql).toMatch(/politician_id = \$4, politician_slug = \$5, local_slug = \$6/);
+    expect(spUpdate.params).toEqual(['Jane', 0.9, 'roster', 'pol-1', 'jane-doe', 'jane-local', 'tid']);
+    const segUpdate = calls.find((c) => /SET speaker_name/.test(c.sql))!;
+    expect(segUpdate.sql).toMatch(/politician_slug = \$2/);
+    expect(segUpdate.params).toEqual(['Jane', 'jane-doe', 'm1', 'tid']);
+  });
+
+  it('a named target keeps its own name and links', async () => {
+    speakerRows[0] = { ...speakerRows[0], display_name: 'Tom', politician_slug: 'tom-x', politician_id: 'pol-2' };
+    await applyMerge(client, 'm1', 'S', 'T');
+    expect(calls.some((c) => /UPDATE meetings\.speakers/.test(c.sql))).toBe(false);
+    expect(calls.find((c) => /SET speaker_name/.test(c.sql))!.params).toEqual(['Tom', 'tom-x', 'm1', 'tid']);
   });
 
   it('skips storage writes when the files are absent', async () => {
