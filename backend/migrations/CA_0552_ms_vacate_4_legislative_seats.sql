@@ -6,6 +6,7 @@
 -- The 2.2 service-history check (CA_0478, backend/data/legislative-service/2026-12-05-MS-check.json) found these four
 -- members OFF-ROSTER: the Legislature's 2026 member gallery shows no member for any of the four seats.
 -- Slot CA_0552 reserved via `npm run steward --prefix backend -- slot CA` (author: Chris Andrews). Pure DML.
+-- ✅ APPLIED to prod 2026-12-06 (approval: Chris Andrews, all dates as proposed) with scripts/apply-migration-file.mjs; every gate passed; drift 268 / 33 / 235.
 --
 -- ─── WHO SITS: THE LEGISLATURE'S OWN ROSTER, RE-READ 2026-12-06 ──────────────────────────────────────────────────
 --   www.legislature.ms.gov/member/?fiscalyear=26&chamber=H and &chamber=S (the 2026 session gallery; the reader
