@@ -74,6 +74,8 @@ export async function approveMeeting(meetingId: string, opts: ApproveOptions): P
         continue;
       }
       await applyMerge(client, meetingId, source, target);
+      // applyMerge marks rows by label pair; a chained row (A->B run as A->C) needs marking by id.
+      await client.query(`UPDATE meetings.pending_merges SET applied_at = now() WHERE id = $1`, [m.id]);
       folded.set(source, target);
       mergesApplied++;
     }

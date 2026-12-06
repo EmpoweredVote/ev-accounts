@@ -209,6 +209,8 @@ describe('approveMeeting', () => {
     const r = await approveMeeting(MID, opts);
     expect(mockApplyMerge.mock.calls.map((c) => [c[2], c[3]])).toEqual([['B', 'C'], ['A', 'C']]);
     expect(r).toMatchObject({ ok: true, mergesApplied: 2, skippedMerges: [] });
+    // Every applied row is marked by id, including A->B that ran as A->C, so a re-publish replays it.
+    expect(merges.map((m) => [m.id, m.applied_at])).toEqual([['m1', 'now'], ['m2', 'now']]);
   });
 
   it('opposite pair: A->B applied, B->A skipped and removed, approval succeeds', async () => {
