@@ -188,6 +188,34 @@ describe('the caption lane', () => {
     fs.rmSync(dir, { recursive: true, force: true });
   });
 
+  it('refuses a county FLAG or a locator MAP, however perfectly its caption names the county', async () => {
+    // 🔴 These are the EASIEST files for this lane to admit, not the hardest: an SVG flag passes
+    // size, licence and author, and its caption names the county better than any photograph does.
+    // Both are real, measured on Nebraska 2026-12-05 before the screen was wired in.
+    // ⚠ ONLY THE TITLE VARIES. The caption, category and credit URL stay exactly as the file
+    // that this suite already proves IS promoted, so the screen is the only thing that can
+    // reject these. An earlier version of this test also changed the caption, which made the
+    // caption lane refuse them on leg 1 and the test passed with the screen removed.
+    for (const title of [
+      'File:Flag of Cherry.svg',
+      'File:Map of Nebraska highlighting the Scottsbluff Micropolitan Statistical Area.svg',
+      'File:ISS047-E-26819 - View of Earth.jpg',
+      'File:STS122-E-9476 - View of Earth.jpg',
+    ]) {
+      const bad = { title };
+      const file = { ...unlocated, title };
+      const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'cb-lane-'));
+      const rows = await buildStateCandidates('DE', dir, deps({
+        sweep: async () => [file],
+        assign: async () => ({ located: new Map(), unlocated: [file], outside: [] }),
+      }) as never);
+      expect(rows[0].candidates, bad.title).toHaveLength(0);
+      // It is still KEPT in the unplaced pool — screened out of the options, not erased.
+      expect(rows[0].unlocatedFiles, bad.title).toHaveLength(1);
+      fs.rmSync(dir, { recursive: true, force: true });
+    }
+  });
+
   it('promotes a confirmed caption file into the options, marked located by caption', async () => {
     const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'cb-lane-'));
     const rows = await buildStateCandidates('DE', dir, deps() as never);
