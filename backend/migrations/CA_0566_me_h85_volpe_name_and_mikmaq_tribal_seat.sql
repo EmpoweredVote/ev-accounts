@@ -2,8 +2,9 @@
 -- Mi'kmaq Nation's tribal House seat, which exists from the 133rd Legislature, seating Anthony Bouchard from 2026-12-02.
 --
 -- Task 2.9 follow-ups, items A1 and A2 (.planning/todos/2026-12-06-bill-history-2-9-followups.md). Both were left out
--- of CA_0553 (PR #1879) on purpose and named in its header. Item A3 (Attorney General) is NOT in this file: see
--- "LEFT OUT" below.
+-- of CA_0553 (PR #1879) on purpose and named in its header. Item A3 (Attorney General) is NOT in this file: Anne Carney
+-- is Attorney General-elect and is not yet sworn, so it waits for the January 2027 list. Senate 29 was re-checked and
+-- left as it is. Both are explained under "LEFT OUT" below.
 --
 -- ─── 1. HOUSE DISTRICT 85: ONE PERSON, TWO SURNAMES ─────────────────────────────────────────────────────────────────
 -- We show "Adrienne Paul" (politician 3182dde3-dcd7-41be-a120-be3301e17359, created by CC_0474, seated from 2026-12-01 by
@@ -82,8 +83,21 @@
 --     sworn in on Jan. 6"; Bangor Daily News (2026-12-03) Carney "will succeed outgoing Attorney General Aaron Frey next
 --     month"; WABI (2026-12-02) "Carney will replace Attorney General Aaron Frey, who will reach his term limit at the
 --     end of 2026"; the Attorney General's own site (maine.gov/ag, read 2026-12-06) still names "Maine Attorney General
---     Aaron M. Frey" and posts a 12/02/2026 statement as Attorney General. The only source for the 2027-01-06 oath is
---     news; no official record of it was found. Left for the desk.
+--     Aaron M. Frey" and posts a 12/02/2026 statement as Attorney General. The Senate's own Advance Journal and Calendar
+--     for 2026-12-02 (legislature.maine.gov/uploads/visual_edit/s-20261202.pdf, S.O. 5) calls the convention to elect
+--     "an Attorney General for the political years 2027 and 2028", so her term is a 2027 one; but the only source for
+--     the day, 2027-01-06, is news, and no official record of an oath was found. Left for the January 2027 list (desk
+--     ruling, 2026-12-06): write Frey's end and Carney's start when an official oath record exists.
+--   * Senate 29 (office 3750b707-2d42-4c26-b9e0-1b1e64c06867), re-checked here and left as CA_0553 wrote it (Carney's
+--     133rd term 2026-12-01..2026-12-02 'resigned'; vacant from 2026-12-03). CA_0553's stated reason ("sworn as Attorney
+--     General 2026-12-02") does not hold (above). Maine Newsroom (2026-12-01) reports Carney "told me that she would
+--     decline the oath" as senator "to speed up the process of replacing her"; if so she never took the 133rd seat and
+--     the honest shape is no 133rd term and the seat vacant from 2026-12-01. But that is one reporter's account of an
+--     intention, given the day before. The official record does not settle it: the Senate's Advance Journal for
+--     2026-12-02 lists her among the 35 certified Senators-elect who "take and subscribe to the oaths of office" (a
+--     plan, not a record); the Senate's index ("1 Vacant Seat") and District29 page ("Vacant Senate District 29") show
+--     the seat empty without saying since when or why; no 133rd Senate Record is posted (legislature.maine.gov/senate/
+--     senate-record/9413 lists the 132nd and earlier), and no Governor's special-election order was found. Not changed.
 --   * No open PR and no migration on master after CA_0553 names any office or person in this file (grep of migrations/
 --     for the H85 office and person ids, Mi'kmaq, Bouchard and Volpe; gh pr list, 2026-12-06).
 --
@@ -124,7 +138,7 @@ CREATE TEMP TABLE _ca_0566_drift ON COMMIT DROP AS
 SELECT count(*) total, count(*) FILTER (WHERE o.is_vacant) flagged, count(*) FILTER (WHERE NOT o.is_vacant) unflagged
   FROM essentials.offices_missing_terms m JOIN essentials.offices o ON o.id = m.office_id;
 
--- P1-P4: the world is what the header says, before anything is written.
+-- P1-P5: the world is what the header says, before anything is written.
 DO $$
 DECLARE n int; k record;
 BEGIN
@@ -170,6 +184,24 @@ BEGIN
   -- P4: the new person's uuid is unused.
   SELECT count(*) INTO n FROM essentials.politicians p WHERE p.id = k.mk_pid;
   IF n <> 0 THEN RAISE EXCEPTION 'CA_0566 P4: politician id % is already used', k.mk_pid; END IF;
+
+  -- P5: the two offices this file deliberately leaves alone are as the header says. Senate 29: vacant from 2026-12-03,
+  -- Carney's 133rd term 2026-12-01..2026-12-02 'resigned' (CA_0553). Attorney General: one open term, Aaron M. Frey.
+  SELECT count(*) INTO n
+    FROM essentials.offices o JOIN essentials.office_terms ot ON ot.office_id = o.id
+   WHERE o.id = '3750b707-2d42-4c26-b9e0-1b1e64c06867'::uuid AND o.is_vacant AND o.vacant_since::date = DATE '2026-12-03'
+     AND ot.id = '5edef9b7-f515-45ac-8148-db1937fb957c'::uuid AND ot.politician_id = '0b0e2f33-d54b-486b-abe8-70c30b7c33eb'::uuid
+     AND ot.term_start = DATE '2026-12-01' AND ot.term_end = DATE '2026-12-02' AND ot.how_ended = 'resigned'
+     AND NOT EXISTS (SELECT 1 FROM essentials.office_current_holder och WHERE och.office_id = o.id AND och.politician_id IS NOT NULL);
+  IF n <> 1 THEN RAISE EXCEPTION 'CA_0566 P5: Senate 29 is not as CA_0553 left it (vacant from 2026-12-03, Carney 2026-12-01..2026-12-02 resigned)'; END IF;
+  SELECT count(*) INTO n
+    FROM essentials.office_terms ot
+   WHERE ot.office_id = '9c73cf3a-4186-404b-9f34-eae9c0b32308'::uuid;
+  IF n <> 1 THEN RAISE EXCEPTION 'CA_0566 P5: the Attorney General office holds % terms, expected 1 (Frey)', n; END IF;
+  SELECT count(*) INTO n
+    FROM essentials.office_current_holder och
+   WHERE och.office_id = '9c73cf3a-4186-404b-9f34-eae9c0b32308'::uuid AND och.politician_id = 'ab5f50b9-ba9d-4a6a-9f3e-1ff966395fe0'::uuid;
+  IF n <> 1 THEN RAISE EXCEPTION 'CA_0566 P5: the Attorney General office is not held by Aaron M. Frey'; END IF;
 END $$;
 
 -- @incumbency-decision: gated — opens 1 term from 2026-12-02 for a new person (Anthony Bouchard) on a new office, and renames 1 person without touching any term; the guard checks no race row in scope changes
