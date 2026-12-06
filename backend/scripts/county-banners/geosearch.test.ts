@@ -24,6 +24,31 @@ describe('isPlacePhotograph', () => {
     expect(isPlacePhotograph('File:ISS023-E-48671 - View of Earth.jpg')).toBe(false);
   });
 
+  it('rejects SHUTTLE and SKYLAB frames too — ISS was never the only programme', () => {
+    // 🔴 Every one of these was ADMITTED by the ISS-only pattern and reached a real shortlist.
+    // Measured on Nebraska 2026-12-05: 12 frames, 11 counties, 5 at option 0, and the only
+    // option at all in Arthur (31005) and Logan (31113).
+    for (const t of [
+      'File:STS122-E-9476 - View of Earth.jpg',   // Arthur 31005, option 0 of 1
+      'File:STS131-E-13828 - View of Earth.jpg',  // Logan 31113, option 0 of 1
+      'File:STS131-E-13834 - View of Earth.jpg',  // Nuckolls 31129 — outranked the operator's pick
+      'File:STS126-E-21318 - View of Earth.jpg',  // Gosper 31073, option 0 of 2
+      'File:STS133-E-13713 - View of Earth.jpg',
+      'File:SL2-13-220 - View of Earth.jpg',      // Skylab: no `E-` segment at all
+      'File:SL2-10-128 - View of Earth.jpg',
+      'File:SL2-11-123 - View of Earth.jpg',
+      'File:AS16-113-18339.jpg',                  // Apollo, the same numbering
+    ]) {
+      expect(isPlacePhotograph(t), t).toBe(false);
+    }
+  });
+
+  it('catches a NASA frame from a programme this list has never met', () => {
+    // The programme list names what we have SEEN. The title convention catches the next one.
+    expect(isPlacePhotograph('File:ARTEMIS99-E-12345 - View of Earth.jpg')).toBe(false);
+    expect(isPlacePhotograph('File:Some Future Mission - View of Earth.jpg')).toBe(false);
+  });
+
   it('keeps the ordinary civic photographs this lane exists to find', () => {
     for (const t of ['File:Francesville Carnegie Library.jpg', 'File:Busch Bldg 6326.jpg',
       'File:Bridge 246 at Patoka, northern portal.jpg', 'File:Robert M. Feustel House.jpg']) {
