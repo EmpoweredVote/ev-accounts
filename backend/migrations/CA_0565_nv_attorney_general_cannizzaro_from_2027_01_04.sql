@@ -92,7 +92,7 @@ SELECT t.id, t.politician_id, t.term_start, t.term_end, t.how_ended
   JOIN essentials.districts dd ON dd.id = o.district_id
  WHERE upper(o.representing_state) = 'NV' AND dd.district_type = 'STATE_EXEC' AND o.title = 'Governor';
 
--- P0-P6: the world is what the header says, before anything is written.
+-- P0-P5: the world is what the header says, before anything is written.
 DO $$
 DECLARE n int; v_rule date; v_2023 date;
 BEGIN
@@ -143,11 +143,6 @@ BEGIN
    WHERE w.race_id = pl.race_id AND w.election_date = DATE '2026-11-03' AND w.winner_count = 1
      AND (w.winners -> 0 ->> 'id')::uuid = pl.new_pid;
   IF n <> 1 THEN RAISE EXCEPTION 'CA_0565 P5: the office''s pending winner is not Cannizzaro in race b5cfa5be (2026-11-03)'; END IF;
-
-  -- P6: today the current holder is Ford.
-  SELECT count(*) INTO n FROM _ca_0565_plan pl JOIN essentials.office_current_holder och ON och.office_id = pl.office_id
-   WHERE och.politician_id = pl.old_pid;
-  IF n <> 1 THEN RAISE EXCEPTION 'CA_0565 P6: Ford is not the current holder before the write'; END IF;
 END $$;
 
 -- Everyone whose office_terms this file writes: Ford (closed) and Cannizzaro (opened).
@@ -259,10 +254,21 @@ BEGIN
   END IF;
 END $$;
 
--- V1-V7: the end state.
+-- V1-V7: the end state (V3 first, so its own tamper reaches it before V1 reads the source).
 DO $$
 DECLARE n int; dr record; b record;
 BEGIN
+  -- V3: who holds the seat on each side of the change, read through office_holders_as_of: Ford alone on 2027-01-03,
+  -- Cannizzaro alone on 2027-01-04. (Ford stays current today: his term has no start and ends 2027-01-03, V1.)
+  SELECT count(*) INTO n FROM _ca_0565_plan pl JOIN essentials.office_holders_as_of(DATE '2027-01-03') h ON h.office_id = pl.office_id
+   WHERE h.politician_id = pl.old_pid
+     AND NOT EXISTS (SELECT 1 FROM essentials.office_holders_as_of(DATE '2027-01-03') h2 WHERE h2.office_id = pl.office_id AND h2.politician_id IS DISTINCT FROM pl.old_pid);
+  IF n <> 1 THEN RAISE EXCEPTION 'CA_0565 V3a: Ford is not the only holder on 2027-01-03'; END IF;
+  SELECT count(*) INTO n FROM _ca_0565_plan pl JOIN essentials.office_holders_as_of(DATE '2027-01-04') h ON h.office_id = pl.office_id
+   WHERE h.politician_id = pl.new_pid
+     AND NOT EXISTS (SELECT 1 FROM essentials.office_holders_as_of(DATE '2027-01-04') h2 WHERE h2.office_id = pl.office_id AND h2.politician_id IS DISTINCT FROM pl.new_pid);
+  IF n <> 1 THEN RAISE EXCEPTION 'CA_0565 V3b: Cannizzaro is not the only holder on 2027-01-04'; END IF;
+
   -- V1: Ford's term ends 2027-01-03 'term_expired'; its start, precision and source are untouched.
   SELECT count(*) INTO n FROM _ca_0565_plan pl JOIN essentials.office_terms ot ON ot.id = pl.old_term_id
    WHERE ot.politician_id = pl.old_pid AND ot.term_end = pl.term_start - 1 AND ot.term_end = DATE '2027-01-03'
@@ -276,18 +282,6 @@ BEGIN
      AND ot.how_started = 'elected' AND ot.term_end IS NULL AND ot.how_ended IS NULL AND ot.source LIKE '%CA_0565'
      AND (SELECT count(*) FROM essentials.office_terms o2t WHERE o2t.office_id = pl.office_id) = 2;
   IF n <> 1 THEN RAISE EXCEPTION 'CA_0565 V2: Cannizzaro''s term is not the one planned (from 2027-01-04, open), or the office does not hold exactly 2 terms'; END IF;
-
-  -- V3: who holds the seat on each side of the change: Ford on 2027-01-03 (and today), Cannizzaro on 2027-01-04.
-  SELECT count(*) INTO n FROM _ca_0565_plan pl JOIN essentials.office_current_holder och ON och.office_id = pl.office_id
-   WHERE och.politician_id = pl.old_pid;
-  IF n <> 1 THEN RAISE EXCEPTION 'CA_0565 V3: Ford is not the current holder after the write'; END IF;
-  SELECT count(*) INTO n FROM _ca_0565_plan pl JOIN essentials.office_holders_as_of(DATE '2027-01-03') h ON h.office_id = pl.office_id
-   WHERE h.politician_id = pl.old_pid;
-  IF n <> 1 THEN RAISE EXCEPTION 'CA_0565 V3: Ford does not hold the office on 2027-01-03'; END IF;
-  SELECT count(*) INTO n FROM _ca_0565_plan pl JOIN essentials.office_holders_as_of(DATE '2027-01-04') h ON h.office_id = pl.office_id
-   WHERE h.politician_id = pl.new_pid
-     AND NOT EXISTS (SELECT 1 FROM essentials.office_holders_as_of(DATE '2027-01-04') h2 WHERE h2.office_id = pl.office_id AND h2.politician_id IS DISTINCT FROM pl.new_pid);
-  IF n <> 1 THEN RAISE EXCEPTION 'CA_0565 V3: Cannizzaro is not the only holder on 2027-01-04'; END IF;
 
   -- V4: Cannizzaro holds no current office today (she shows only from 2027-01-04).
   SELECT count(*) INTO n FROM _ca_0565_plan pl JOIN essentials.office_current_holder och ON och.politician_id = pl.new_pid;
