@@ -254,9 +254,19 @@ describe('mutations', () => {
     }, 'rev-1', expect.any(Object));
   });
 
-  it('link requires politicianId and politicianSlug together', async () => {
-    const r1 = await request(app).post(`${base}/speakers/SPEAKER_00/link`).send({ politicianId: POL, name: 'J' });
+  it('link requires politicianId and name; politicianSlug is optional', async () => {
+    const r1 = await request(app).post(`${base}/speakers/SPEAKER_00/link`).send({ politicianSlug: 's', name: 'J' });
     expect(r1.status).toBe(422);
+    const r3 = await request(app).post(`${base}/speakers/SPEAKER_00/link`).send({ politicianId: POL, politicianSlug: 5, name: 'J' });
+    expect(r3.status).toBe(422);
+    expect(mockPropose).not.toHaveBeenCalled();
+    for (const body of [{ politicianId: POL, politicianSlug: null, name: 'J' }, { politicianId: POL, name: 'J' }]) {
+      mockPropose.mockClear();
+      const r = await request(app).post(`${base}/speakers/SPEAKER_00/link`).send(body);
+      expect(r.status).toBe(200);
+      expect(mockPropose.mock.calls[0][2]).toMatchObject({ politicianId: POL, politicianSlug: null, displayName: 'J' });
+    }
+    mockPropose.mockClear();
     const r2 = await request(app).post(`${base}/speakers/SPEAKER_00/link`).send({ politicianId: 'bad', politicianSlug: 's', name: 'J' });
     expect(r2.status).toBe(422);
     const ok = await request(app).post(`${base}/speakers/SPEAKER_00/link`).send({ politicianId: POL, politicianSlug: 's', name: 'J' });

@@ -271,9 +271,10 @@ speakerRoute('link', 'link', (req) => {
   const { politicianId, politicianSlug } = req.body ?? {};
   const name = cleanName(req.body?.name);
   if (typeof politicianId !== 'string' || !UUID_REGEX.test(politicianId)) return { error: 'politicianId must be a UUID' };
-  if (typeof politicianSlug !== 'string' || politicianSlug.trim() === '') return { error: 'politicianSlug is required with politicianId' };
+  // Slug is optional: most politicians have none (approve fills it from essentials when one exists).
+  if (politicianSlug != null && typeof politicianSlug !== 'string') return { error: 'politicianSlug must be a string or null' };
   if (!name) return { error: NAME_ERR };
-  return { politicianId, politicianSlug: politicianSlug.trim(), displayName: name, speakerStatus: null };
+  return { politicianId, politicianSlug: typeof politicianSlug === 'string' && politicianSlug.trim() ? politicianSlug.trim() : null, displayName: name, speakerStatus: null };
 });
 
 speakerRoute('unlink', 'unlink', () => ({ politicianId: null, politicianSlug: null }));
