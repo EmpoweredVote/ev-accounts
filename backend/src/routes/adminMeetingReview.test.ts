@@ -5,7 +5,7 @@ import request from 'supertest';
 const MID = '11111111-1111-1111-1111-111111111111';
 const POL = '22222222-2222-2222-2222-222222222222';
 
-const { mockQuery, mockReadJson, mockSignedUrl, mockListReviews, mockPropose, mockListMerges, mockLog, mockIsAdmin, mockAddMerge, mockApplyMerge, mockConnect, mockClient } =
+const { mockQuery, mockReadJson, mockSignedUrl, mockListReviews, mockPropose, mockListMerges, mockLog, mockIsAdmin, mockAddMerge, mockApplyMerge, mockConnect, mockClient, mockApprove } =
   vi.hoisted(() => ({
     mockQuery: vi.fn(),
     mockReadJson: vi.fn(),
@@ -19,6 +19,7 @@ const { mockQuery, mockReadJson, mockSignedUrl, mockListReviews, mockPropose, mo
     mockApplyMerge: vi.fn(),
     mockConnect: vi.fn(),
     mockClient: { query: vi.fn(), release: vi.fn() },
+    mockApprove: vi.fn(),
   }));
 
 vi.mock('../lib/db.js', () => ({ pool: { query: mockQuery, connect: mockConnect } }));
@@ -36,12 +37,17 @@ vi.mock('../lib/meetingReview/merge.js', async (orig) => ({
   ...(await orig<typeof import('../lib/meetingReview/merge.js')>()),
   applyMerge: mockApplyMerge,
 }));
+vi.mock('../lib/meetingReview/approve.js', () => ({ approveMeeting: mockApprove }));
 vi.mock('../lib/adminService.js', () => ({ logAdminAction: mockLog }));
 
 let authImpl = (req: any, _res: any, next: any) => { req.userId = 'rev-1'; next(); };
 let reviewerImpl = (_req: any, _res: any, next: any) => next();
 vi.mock('../middleware/auth.js', () => ({
   requireAuth: (req: any, res: any, next: any) => authImpl(req, res, next),
+}));
+let adminImpl = (_req: any, _res: any, next: any) => next();
+vi.mock('../middleware/requireAdmin.js', () => ({
+  requireAdmin: (req: any, res: any, next: any) => adminImpl(req, res, next),
 }));
 vi.mock('../middleware/requireMeetingReviewer.js', () => ({
   requireMeetingReviewer: (req: any, res: any, next: any) => reviewerImpl(req, res, next),
@@ -95,6 +101,7 @@ beforeEach(() => {
   vi.resetAllMocks();
   authImpl = (req: any, _res: any, next: any) => { req.userId = 'rev-1'; next(); };
   reviewerImpl = (_req: any, _res: any, next: any) => next();
+  adminImpl = (_req: any, _res: any, next: any) => next();
   speakers = [spk('SPEAKER_00', { display_name: 'Jane Doe' })];
   segments = [];
   localPeople = [];
@@ -451,5 +458,75 @@ describe('merge', () => {
     reviewerImpl = (_r: any, res: any) => res.status(403).json({});
     expect((await request(app).post(`${base}/merge`).send({ source: 'A', target: 'B' })).status).toBe(403);
     expect((await request(app).get(`${base}/merge-check?source=A&target=B`)).status).toBe(403);
+  });
+});
+
+describe('approve', () => {
+  const url = `/api/admin/meetings/${MID}/review/approve`;
+  const okResult = { ok: true, approvedLabels: ['A'], mergesApplied: 1, status: 'published', forcedGate: false, skippedMerges: [] };
+
+  it('reviewer (non-admin) -> 403 and nothing runs', async () => {
+    adminImpl = (_req, res) => void res.status(403).json({ error: 'Admin access required' });
+    const res = await request(app).post(url).send({ publish: false });
+    expect(res.status).toBe(403);
+    expect(mockApprove).not.toHaveBeenCalled();
+  });
+
+  it('admin approves: 200 with result, logs meeting_review_approve', async () => {
+    mockApprove.mockResolvedValue(okResult);
+    const res = await request(app).post(url).send({ publish: true });
+    expect(res.status).toBe(200);
+    expect(res.body).toMatchObject({ ok: true, approvedLabels: ['A'], status: 'published' });
+    expect(mockApprove).toHaveBeenCalledWith(MID, { publish: true, forceGate: false, actor: 'rev-1' });
+    expect(mockLog).toHaveBeenCalledWith('rev-1', 'meeting_review_approve', null, expect.objectContaining({
+      meetingId: MID, approvedLabels: ['A'], mergesApplied: 1, publish: true, forcedGate: false,
+    }));
+  });
+
+  it('forceGate is passed through and logged as forcedGate true', async () => {
+    mockApprove.mockResolvedValue({ ...okResult, forcedGate: true });
+    const res = await request(app).post(url).send({ publish: true, forceGate: true });
+    expect(res.status).toBe(200);
+    expect(mockApprove).toHaveBeenCalledWith(MID, { publish: true, forceGate: true, actor: 'rev-1' });
+    expect(mockLog).toHaveBeenCalledWith('rev-1', 'meeting_review_approve', null, expect.objectContaining({ forcedGate: true }));
+  });
+
+  it('GATE_BLOCKED and DUPLICATE_NAMES -> 409 with the result body, no log', async () => {
+    mockApprove.mockResolvedValueOnce({ ok: false, code: 'GATE_BLOCKED', verdict: 'review' });
+    const a = await request(app).post(url).send({ publish: true });
+    expect(a.status).toBe(409);
+    expect(a.body).toEqual({ ok: false, code: 'GATE_BLOCKED', verdict: 'review' });
+    mockApprove.mockResolvedValueOnce({ ok: false, code: 'DUPLICATE_NAMES', groups: { x: ['A', 'B'] } });
+    const b = await request(app).post(url).send({ publish: false });
+    expect(b.status).toBe(409);
+    expect(b.body.groups).toEqual({ x: ['A', 'B'] });
+    expect(mockLog).not.toHaveBeenCalled();
+  });
+
+  it('a logging failure still returns 200', async () => {
+    mockApprove.mockResolvedValue(okResult);
+    mockLog.mockRejectedValue(new Error('log down'));
+    const errSpy = vi.spyOn(console, 'error').mockImplementation(() => {});
+    const res = await request(app).post(url).send({ publish: false });
+    expect(errSpy).toHaveBeenCalled();
+    errSpy.mockRestore();
+    expect(res.status).toBe(200);
+  });
+
+  it('validates id, publish flag and meeting existence', async () => {
+    expect((await request(app).post('/api/admin/meetings/nope/review/approve').send({ publish: true })).status).toBe(422);
+    expect((await request(app).post(url).send({})).status).toBe(422);
+    expect((await request(app).post(url).send({ publish: true, forceGate: 'yes' })).status).toBe(422);
+    meeting = null;
+    expect((await request(app).post(url).send({ publish: true })).status).toBe(404);
+    expect(mockApprove).not.toHaveBeenCalled();
+  });
+
+  it('an unexpected failure returns 500', async () => {
+    mockApprove.mockRejectedValue(new Error('boom'));
+    const errSpy = vi.spyOn(console, 'error').mockImplementation(() => {});
+    const res = await request(app).post(url).send({ publish: false });
+    errSpy.mockRestore();
+    expect(res.status).toBe(500);
   });
 });

@@ -1,0 +1,147 @@
+/**
+ * approve.ts — admin approval of a meeting's reviewed speaker identities, in one transaction:
+ * pending merges -> proposed identities -> duplicate-name check -> optional publish.
+ * Any refusal rolls back everything, including merges.
+ *
+ * The duplicate-name rule mirrors on-the-record `duplicate_named_speakers` (src/review.py: names
+ * normalized lower/strip; non_speaker/unidentified are placeholders, here already NULL names) plus
+ * the publish_meeting exemption for groups that were all resolved via the Congressional Record.
+ */
+import { pool } from '../db.js';
+import { applyMerge } from './merge.js';
+
+export interface ApproveOptions { publish: boolean; forceGate: boolean; actor: string }
+export type ApproveResult =
+  | { ok: true; approvedLabels: string[]; mergesApplied: number; status: string; forcedGate: boolean; skippedMerges: string[] }
+  | { ok: false; code: 'GATE_BLOCKED'; verdict: string | null }
+  | { ok: false; code: 'DUPLICATE_NAMES'; groups: Record<string, string[]> };
+
+interface ReviewRow {
+  label: string;
+  speaker_status: 'unidentified' | 'non_speaker' | null;
+  display_name: string | null;
+  politician_id: string | null;
+  politician_slug: string | null;
+  local_slug: string | null;
+}
+
+export async function approveMeeting(meetingId: string, opts: ApproveOptions): Promise<ApproveResult> {
+  const client = await pool.connect();
+  try {
+    await client.query('BEGIN');
+    const { rows: meetingRows } = await client.query<{ status: string; processing_metadata: { gate_verdict?: string | null } | null }>(
+      `SELECT status, processing_metadata FROM meetings.meetings WHERE id = $1 FOR UPDATE`,
+      [meetingId]
+    );
+    if (meetingRows.length === 0) throw new Error('Meeting not found');
+    let status = meetingRows[0].status;
+    const verdict = meetingRows[0].processing_metadata?.gate_verdict ?? null;
+
+    // 1. Pending merges, oldest first. A source label that no longer exists is marked applied and skipped.
+    const { rows: merges } = await client.query<{ id: string; source_label: string; target_label: string }>(
+      `SELECT id, source_label, target_label FROM meetings.pending_merges
+        WHERE meeting_id = $1 AND applied_at IS NULL ORDER BY proposed_at FOR UPDATE`,
+      [meetingId]
+    );
+    let mergesApplied = 0;
+    const skippedMerges: string[] = [];
+    for (const m of merges) {
+      const { rows: src } = await client.query(
+        `SELECT id FROM meetings.speakers WHERE meeting_id = $1 AND label = $2 LIMIT 1`,
+        [meetingId, m.source_label]
+      );
+      if (src.length === 0) {
+        skippedMerges.push(m.source_label);
+        await client.query(`UPDATE meetings.pending_merges SET applied_at = now() WHERE id = $1`, [m.id]);
+        continue;
+      }
+      await applyMerge(client, meetingId, m.source_label, m.target_label);
+      mergesApplied++;
+    }
+
+    // 2. Proposed reviews are complete identity snapshots; write them as-is.
+    const { rows: reviews } = await client.query<ReviewRow>(
+      `SELECT label, speaker_status, display_name, politician_id, politician_slug, local_slug
+         FROM meetings.speaker_reviews WHERE meeting_id = $1 AND status = 'proposed' ORDER BY label FOR UPDATE`,
+      [meetingId]
+    );
+    const approvedLabels: string[] = [];
+    for (const r of reviews) {
+      const { rows: sp } = await client.query<{ id: string }>(
+        `SELECT id FROM meetings.speakers WHERE meeting_id = $1 AND label = $2 LIMIT 1`,
+        [meetingId, r.label]
+      );
+      if (sp.length === 0) continue;
+      const name = r.speaker_status ? null : r.display_name;
+      let slug = r.politician_slug;
+      if (r.politician_id && !slug) {
+        const { rows } = await client.query<{ slug: string | null }>(
+          `SELECT slug FROM essentials.politicians WHERE id = $1 LIMIT 1`,
+          [r.politician_id]
+        );
+        slug = rows[0]?.slug ?? null;
+      }
+      await client.query(
+        `UPDATE meetings.speakers
+            SET display_name = $1, politician_id = $2, politician_slug = $3, local_slug = $4,
+                id_method = 'human_review', confidence = 1.0
+          WHERE id = $5`,
+        [name, r.politician_id, slug, r.local_slug, sp[0].id]
+      );
+      await client.query(
+        `UPDATE meetings.segments SET speaker_name = $1, politician_slug = $2 WHERE meeting_id = $3 AND speaker_id = $4`,
+        [name, slug, meetingId, sp[0].id]
+      );
+      await client.query(
+        `UPDATE meetings.speaker_reviews
+            SET status = 'approved', approved_by = $1, approved_at = now(), updated_at = now()
+          WHERE meeting_id = $2 AND label = $3`,
+        [opts.actor, meetingId, r.label]
+      );
+      approvedLabels.push(r.label);
+    }
+
+    // 3. Duplicate-name check over the resulting speakers.
+    const { rows: all } = await client.query<{ label: string; display_name: string | null; id_method: string | null }>(
+      `SELECT label, display_name, id_method FROM meetings.speakers WHERE meeting_id = $1`,
+      [meetingId]
+    );
+    const byName = new Map<string, typeof all>();
+    for (const s of all) {
+      const key = s.display_name?.trim().toLowerCase();
+      if (!key) continue;
+      byName.set(key, [...(byName.get(key) ?? []), s]);
+    }
+    const groups: Record<string, string[]> = {};
+    for (const [key, list] of byName) {
+      if (list.length > 1 && list.some((s) => s.id_method !== 'congressional_record')) {
+        groups[key] = list.map((s) => s.label).sort();
+      }
+    }
+    if (Object.keys(groups).length > 0) {
+      await client.query('ROLLBACK');
+      return { ok: false, code: 'DUPLICATE_NAMES', groups };
+    }
+
+    // 4. Publish. A meeting with no gate_verdict at all (older, non-floor) counts as pass.
+    let forcedGate = false;
+    if (opts.publish) {
+      const gatePassed = verdict === null || verdict === 'pass';
+      if (!gatePassed && !opts.forceGate) {
+        await client.query('ROLLBACK');
+        return { ok: false, code: 'GATE_BLOCKED', verdict };
+      }
+      forcedGate = !gatePassed;
+      await client.query(`UPDATE meetings.meetings SET status = 'published' WHERE id = $1`, [meetingId]);
+      status = 'published';
+    }
+
+    await client.query('COMMIT');
+    return { ok: true, approvedLabels, mergesApplied, status, forcedGate, skippedMerges };
+  } catch (err) {
+    await client.query('ROLLBACK').catch(() => undefined);
+    throw err;
+  } finally {
+    client.release();
+  }
+}

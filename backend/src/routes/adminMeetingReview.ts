@@ -7,10 +7,12 @@
  */
 import { Router, type Request, type Response } from 'express';
 import { requireAuth, type AuthenticatedRequest } from '../middleware/auth.js';
+import { requireAdmin } from '../middleware/requireAdmin.js';
 import { requireMeetingReviewer, isAdminUser } from '../middleware/requireMeetingReviewer.js';
 import { pool } from '../lib/db.js';
 import { logAdminAction } from '../lib/adminService.js';
 import { readReviewJson, signedAudioUrl } from '../lib/meetingReview/reviewFiles.js';
+import { approveMeeting } from '../lib/meetingReview/approve.js';
 import { applyMerge, mergeVerdict, voiceSimilarity } from '../lib/meetingReview/merge.js';
 import {
   listReviews,
@@ -415,6 +417,41 @@ router.post('/:id/review/merge', ...guard, async (req: Request, res: Response): 
     res.status(200).json(result);
   } catch (err) {
     serverError(res, 'POST /admin/meetings/:id/review/merge', err);
+  }
+});
+
+// Admin only (on top of the reviewer gate): apply pending merges and proposed identities, optionally publish.
+router.post('/:id/review/approve', ...guard, requireAdmin, async (req: Request, res: Response): Promise<void> => {
+  const id = req.params.id as string;
+  if (!UUID_REGEX.test(id)) return fail(res, 422, 'INVALID_ID', 'Invalid UUID format');
+  const { publish, forceGate = false } = req.body ?? {};
+  if (typeof publish !== 'boolean') return fail(res, 422, 'VALIDATION_ERROR', 'publish must be a boolean');
+  if (typeof forceGate !== 'boolean') return fail(res, 422, 'VALIDATION_ERROR', 'forceGate must be a boolean');
+  try {
+    const { rows } = await pool.query(`SELECT status FROM meetings.meetings WHERE id = $1`, [id]);
+    if (rows.length === 0) return fail(res, 404, 'NOT_FOUND', 'Meeting not found');
+    const actor = actorId(req);
+    const result = await approveMeeting(id, { publish, forceGate, actor });
+    if (!result.ok) {
+      res.status(409).json(result);
+      return;
+    }
+    try {
+      await logAdminAction(actor, 'meeting_review_approve', null, {
+        meetingId: id,
+        approvedLabels: result.approvedLabels,
+        mergesApplied: result.mergesApplied,
+        skippedMerges: result.skippedMerges,
+        publish,
+        forcedGate: result.forcedGate,
+      });
+    } catch (logErr) {
+      // The approval is already committed; a failed audit write must not turn it into an error.
+      console.error('[POST /admin/meetings/:id/review/approve] audit log failed:', logErr);
+    }
+    res.status(200).json(result);
+  } catch (err) {
+    serverError(res, 'POST /admin/meetings/:id/review/approve', err);
   }
 });
 
