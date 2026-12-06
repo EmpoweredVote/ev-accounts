@@ -293,3 +293,114 @@ export function maRollCallLinesFor(url: string, text: string, lastName: string, 
   }
   return out;
 }
+
+// ── both chambers, for the bill-history fetch (fetch-legislature-rollcalls.ts) ─────────────────────────
+//
+// The verifier's lane above reads House PDFs only, and its address test (parseMaRollCallUrl) stays House-only so that
+// nothing there changes. The fetch reads both chambers' PDFs to fill the roll calls the Open States dump lacks (it holds
+// none for the 190th to 193rd General Courts). It keeps each PDF's positioned text, widths included, as one text body.
+
+/** https://malegislature.gov/RollCall/<General Court>/(House|Senate)RollCall<n>.pdf */
+const VOTE_PDF = /^https:\/\/malegislature\.gov\/RollCall\/(\d{3})\/(House|Senate)RollCall(\d+)\.pdf$/;
+
+export function parseMaVoteUrl(url: string): { court: string; chamber: 'House' | 'Senate'; rollNum: number } | null {
+  const m = VOTE_PDF.exec(url.trim());
+  return m ? { court: m[1], chamber: m[2] as 'House' | 'Senate', rollNum: Number(m[3]) } : null;
+}
+
+export const MA_ITEMS_MARK = '%PDF-MA-ITEMS';
+
+/** A PDF's positioned text as one body: a mark line, then page, x, y, width and text per run, tab-separated. */
+export function maItemsBody(items: PdfTextItem[]): string {
+  return [MA_ITEMS_MARK, ...items.filter((i) => i.str.trim()).map((i) => `${i.page}\t${i.x}\t${i.y}\t${i.w}\t${i.str.replace(/[\t\r\n]+/g, ' ')}`)].join('\n');
+}
+
+/** maItemsBody read back; null when the body is not one. */
+export function maItemsOf(body: string): PdfTextItem[] | null {
+  if (!body.startsWith(MA_ITEMS_MARK + '\n')) return null;
+  const out: PdfTextItem[] = [];
+  for (const l of body.split('\n').slice(1)) {
+    const m = /^(\d+)\t(-?[\d.e+-]+)\t(-?[\d.e+-]+)\t(-?[\d.e+-]+)\t(.*)$/.exec(l);
+    if (!m) return null;
+    out.push({ page: Number(m[1]), x: Number(m[2]), y: Number(m[3]), w: Number(m[4]), str: m[5] });
+  }
+  return out;
+}
+
+export interface MaSenateRollCall {
+  rollNum: number;
+  court: string;
+  /** "H.4670" */
+  bill: string;
+  /** "Question on acceptance of conference committee report" */
+  question: string;
+  /** Each member as "Surname, Given names", a "Jr."-type suffix dropped ("Humason, Donald F., Jr." -> "Humason, Donald F."). */
+  groups: { Yea: string[]; Nay: string[]; 'Absent or not voting': string[] };
+}
+
+const SENATE_HEAD = /^Senate\s*-+\s*Roll Call\s*#\s*(\d+)$/i;
+const SENATE_Q = /^([HS])\.\s*(\d+)\s*-+\s*(.+)$/;
+const SENATE_GROUP: Record<string, keyof MaSenateRollCall['groups']> = { 'YEAS.': 'Yea', 'NAYS.': 'Nay', 'ABSENT OR NOT VOTING.': 'Absent or not voting' };
+/** The count the clerk prints after a group's last member: "− 36." (a minus sign, an en dash or a hyphen). */
+const SENATE_COUNT = /^(.*?)\s*[−–-]\s*(\d+)\.$/;
+const SENATE_GROUP_COUNTED = /^(YEAS|NAYS|ABSENT OR NOT VOTING)\s*[−–-]\s*(\d+)\.$/i;
+const SENATE_NAME = /^[A-Za-z'’ .-]+,\s*[A-Za-z][A-Za-z'’ .-]*(?:,\s*(?:Jr|Sr|II|III|IV)\.?)?$/;
+
+/**
+ * Read a Senate roll-call PDF's positioned text: "Senate -- Roll Call #435", the bill and question ("H.4670 -- Question on
+ * acceptance of conference committee report"), then the groups (YEAS., NAYS., ABSENT OR NOT VOTING.), each member one run
+ * in two columns and the group closed by its printed count ("− 36."). A group with no member is not printed.
+ * Null when it is not one: a heading or a run it does not know, a group with no count, or a count that is not the number of
+ * members listed under it. The PDF prints no date and no party.
+ */
+export function readMaSenateRollCall(items: PdfTextItem[], court: string): MaSenateRollCall | null {
+  const runs = items.filter((i) => i.str.trim())
+    .sort((a, b) => a.page - b.page || b.y - a.y || a.x - b.x)
+    .map((i) => i.str.replace(/\s+/g, ' ').trim());
+  let rollNum = 0, bill = '', question = '';
+  const groups: MaSenateRollCall['groups'] = { Yea: [], Nay: [], 'Absent or not voting': [] };
+  let group: keyof MaSenateRollCall['groups'] | null = null;
+  // The count prints beside the last member of the right-hand column, which can be a row above the left-hand column's
+  // last member (2021 roll call 19: "Velis, John C. − 39." above "Gomez, Adam"). It is checked when the group ends.
+  let count: number | null = null;
+  const closes = (): boolean => !group || (count !== null && count === groups[group].length);
+  const seen = new Set<string>();
+  for (const s of runs) {
+    if (!rollNum) {
+      const h = SENATE_HEAD.exec(s);
+      if (!h) return null;
+      rollNum = Number(h[1]);
+      continue;
+    }
+    if (!bill) {
+      const q = SENATE_Q.exec(s);
+      if (!q) return null;
+      bill = `${q[1]}.${q[2]}`;
+      question = q[3].trim();
+      continue;
+    }
+    // A group with its count on the heading's line: "NAYS − 0." (2018 roll call 413), where no member follows
+    const inline = SENATE_GROUP_COUNTED.exec(s);
+    const g = SENATE_GROUP[s.toUpperCase()] ?? (inline ? SENATE_GROUP[`${inline[1].toUpperCase()}.`] : undefined);
+    if (g) {
+      if (!closes() || seen.has(g)) return null; // the group before does not add up, or a group printed twice
+      group = g;
+      seen.add(g);
+      count = inline ? Number(inline[2]) : null;
+      continue;
+    }
+    if (!group) { question = `${question} ${s}`; continue; } // a question that runs onto a second line
+    const c = SENATE_COUNT.exec(s);
+    const name = c ? c[1].trim() : s;
+    if (name) {
+      if (!SENATE_NAME.test(name)) return null;
+      groups[group].push(name.replace(/,\s*(?:Jr|Sr|II|III|IV)\.?$/i, '').trim());
+    }
+    if (c) {
+      if (count !== null) return null; // two counts in one group
+      count = Number(c[2]);
+    }
+  }
+  if (!rollNum || !bill || !seen.size || !closes()) return null;
+  return { rollNum, court, bill, question, groups };
+}
