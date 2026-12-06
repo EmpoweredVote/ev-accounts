@@ -20,6 +20,7 @@ let status: string;
 let segmentWrites: unknown[][];
 let calls: string[];
 let politicianSlugs: Record<string, string>;
+let localPeople: Record<string, { name: string; role: string | null }>;
 
 const spk = (label: string, o: Partial<Spk> = {}): Spk => ({
   id: `id-${label}`, label, display_name: null, politician_id: null, politician_slug: null, local_slug: null,
@@ -57,7 +58,20 @@ const client = {
       return { rows: reviews.filter((r) => r.status === 'proposed') };
     }
     if (/UPDATE meetings\.speaker_reviews/.test(q)) {
-      const r = reviews.find((x) => x.label === p[p.length - 1]); if (r) r.status = 'approved'; return { rows: [] };
+      const r = reviews.find((x) => x.label === p[p.length - 1]);
+      if (r) {
+        r.status = 'approved';
+        [, r.display_name, r.politician_id, r.politician_slug, r.local_slug] = p as Array<string | null>;
+      }
+      return { rows: [] };
+    }
+    if (/INSERT INTO meetings\.local_people/.test(q)) {
+      const [slug, name] = p as string[];
+      if (!/ON CONFLICT \(slug\) DO UPDATE SET name = COALESCE\(meetings\.local_people\.name, EXCLUDED\.name\)$/.test(q)) {
+        throw new Error('unexpected local_people upsert: ' + q);
+      }
+      localPeople[slug] = localPeople[slug] ? { ...localPeople[slug], name: localPeople[slug].name ?? name } : { name, role: null };
+      return { rows: [] };
     }
     if (/FROM essentials\.politicians/.test(q)) {
       const slug = politicianSlugs[p[0] as string]; return { rows: slug ? [{ slug }] : [] };
@@ -86,6 +100,7 @@ beforeEach(() => {
   segmentWrites = [];
   calls = [];
   politicianSlugs = {};
+  localPeople = {};
   snapshot = null;
   mockConnect.mockResolvedValue(client);
   mockApplyMerge.mockResolvedValue({ movedSegments: 1 });
@@ -110,6 +125,37 @@ describe('approveMeeting', () => {
     reviews = [rev('A', { display_name: 'Jane Doe', politician_id: POL })];
     await approveMeeting(MID, opts);
     expect(speakers[0].politician_slug).toBe('jane-from-db');
+  });
+
+  it('writes the filled politician_slug back to the review row', async () => {
+    politicianSlugs[POL] = 'jane-from-db';
+    reviews = [rev('A', { display_name: 'Jane Doe', politician_id: POL })];
+    await approveMeeting(MID, opts);
+    expect(reviews[0]).toMatchObject({ status: 'approved', politician_id: POL, politician_slug: 'jane-from-db' });
+  });
+
+  it('creates a missing local_people row for a proposed local_slug (no role)', async () => {
+    reviews = [rev('A', { display_name: 'Pat Smith', local_slug: 'pat-smith' })];
+    const r = await approveMeeting(MID, opts);
+    expect(r).toMatchObject({ ok: true, approvedLabels: ['A'] });
+    expect(localPeople['pat-smith']).toEqual({ name: 'Pat Smith', role: null });
+    expect(speakers[0].local_slug).toBe('pat-smith');
+  });
+
+  it('keeps an existing local_people name and role', async () => {
+    localPeople['pat-smith'] = { name: 'Patricia Smith', role: 'candidate' };
+    reviews = [rev('A', { display_name: 'Pat Smith', local_slug: 'pat-smith' })];
+    await approveMeeting(MID, opts);
+    expect(localPeople['pat-smith']).toEqual({ name: 'Patricia Smith', role: 'candidate' });
+  });
+
+  it('a marked speaker loses every identity link, on the speaker and the review row', async () => {
+    reviews = [rev('A', { speaker_status: 'unidentified', display_name: 'Jane', politician_id: POL, politician_slug: 'jane', local_slug: 'jane-l' })];
+    await approveMeeting(MID, opts);
+    expect(speakers[0]).toMatchObject({ display_name: null, politician_id: null, politician_slug: null, local_slug: null });
+    expect(reviews[0]).toMatchObject({ display_name: null, politician_id: null, politician_slug: null, local_slug: null });
+    expect(segmentWrites).toEqual([[null, null, MID, 'id-A']]);
+    expect(localPeople).toEqual({});
   });
 
   it('non_speaker and unidentified clear display_name but keep the row', async () => {

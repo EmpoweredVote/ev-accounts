@@ -93,31 +93,46 @@ export async function approveMeeting(meetingId: string, opts: ApproveOptions): P
         unappliedLabels.push(r.label);
         continue;
       }
-      const name = r.speaker_status ? null : r.display_name;
-      let slug = r.politician_slug;
-      if (r.politician_id && !slug) {
+      // A marked speaker (unidentified / non_speaker) carries no identity at all: name and links are NULL.
+      const marked = r.speaker_status !== null;
+      const name = marked ? null : r.display_name;
+      const politicianId = marked ? null : r.politician_id;
+      const localSlug = marked ? null : r.local_slug;
+      let slug = marked ? null : r.politician_slug;
+      if (politicianId && !slug) {
         const { rows } = await client.query<{ slug: string | null }>(
           `SELECT slug FROM essentials.politicians WHERE id = $1 LIMIT 1`,
-          [r.politician_id]
+          [politicianId]
         );
         slug = rows[0]?.slug ?? null;
+      }
+      if (localSlug) {
+        // speakers.local_slug references local_people.slug; make sure the row exists. Never touch role.
+        await client.query(
+          `INSERT INTO meetings.local_people (slug, name) VALUES ($1, $2)
+           ON CONFLICT (slug) DO UPDATE SET name = COALESCE(meetings.local_people.name, EXCLUDED.name)`,
+          [localSlug, name ?? localSlug]
+        );
       }
       await client.query(
         `UPDATE meetings.speakers
             SET display_name = $1, politician_id = $2, politician_slug = $3, local_slug = $4,
                 id_method = 'human_review', confidence = 1.0
           WHERE id = $5`,
-        [name, r.politician_id, slug, r.local_slug, sp[0].id]
+        [name, politicianId, slug, localSlug, sp[0].id]
       );
       await client.query(
         `UPDATE meetings.segments SET speaker_name = $1, politician_slug = $2 WHERE meeting_id = $3 AND speaker_id = $4`,
         [name, slug, meetingId, sp[0].id]
       );
+      // The review row keeps exactly what was written (filled slug, cleared links when marked), so a
+      // later pipeline re-publish from speaker_reviews does not blank or resurrect anything.
       await client.query(
         `UPDATE meetings.speaker_reviews
-            SET status = 'approved', approved_by = $1, approved_at = now(), updated_at = now()
-          WHERE meeting_id = $2 AND label = $3`,
-        [opts.actor, meetingId, r.label]
+            SET status = 'approved', approved_by = $1, approved_at = now(), updated_at = now(),
+                display_name = $2, politician_id = $3, politician_slug = $4, local_slug = $5
+          WHERE meeting_id = $6 AND label = $7`,
+        [opts.actor, name, politicianId, slug, localSlug, meetingId, r.label]
       );
       approvedLabels.push(r.label);
     }
