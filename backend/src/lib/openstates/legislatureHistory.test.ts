@@ -3,7 +3,7 @@ import os from 'node:os';
 import path from 'node:path';
 import { describe, expect, it } from 'vitest';
 import {
-  acceptLabel, parseSettled, planLegislatureSession, readSupplementAndLabels, sha256File,
+  acceptLabel, committeeNotFloor, parseSettled, planLegislatureSession, readSupplementAndLabels, sha256File,
   type HolderVote, type LabelRow, type LabelsFile, type LegislaturePlanInput, type Supplement,
 } from './legislatureHistory.js';
 import { writeLegislatureVotes } from './billHistoryWrite.js';
@@ -150,6 +150,24 @@ describe('planLegislatureSession: pairing, gate and fill', () => {
     i.holderVotes = i.holderVotes.map((v) => ({ ...v, chamber: null, voteQuestion: 'Committee: Do Pass', yeaCount: 5, nayCount: 0 }));
     const p = planLegislatureSession(i);
     expect(p.gate.findings).toEqual([]);
+  });
+
+  describe('a committee vote by size is not a copy of a floor vote (SD consent calendars, 2026-12-07)', () => {
+    // SD Vote/68609: a Senate consent calendar, 31-0, passing 11 bills; Open States has no consent-calendar roll
+    // call, only the bill's committee vote (5-0) a day earlier, which the size rule labels "Senate Committee: …".
+    it('SD: a committee roll call by size, against a floor-sized record vote, is a different vote', () => {
+      expect(committeeNotFloor('SD', 'Senate Committee: Do Pass', 31)).toBe(true);
+      expect(committeeNotFloor('SD', 'Committee: Do Pass', 69)).toBe(true);
+    });
+    it('CONTROL: a state with no size rule never says so', () => {
+      expect(committeeNotFloor('MA', 'Senate Committee: Do Pass', 31)).toBe(false);
+    });
+    it('CONTROL: SD never says so of a floor roll call, or of a committee-sized record vote', () => {
+      expect(committeeNotFloor('SD', 'Senate: Do Pass', 31)).toBe(false);
+      expect(committeeNotFloor('SD', 'Do Pass', 31)).toBe(false);
+      expect(committeeNotFloor('SD', 'Senate Committee: Do Pass', 20)).toBe(false);
+      expect(committeeNotFloor('SD', 'Committee of the Whole: Do Pass', 31)).toBe(false);
+    });
   });
 
   it('CONTROL: a label with no accepted link is skipped and counted, never loaded by name', () => {
