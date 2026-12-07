@@ -37,6 +37,11 @@ import {
   isLensKeyConflictError,
   isUnacknowledgedLensDeletionError,
 } from '../lib/compassUserLensService.js';
+import {
+  getSpokeOrientation,
+  putSpokeOrientation,
+  clearSpokeOrientation,
+} from '../lib/compassSpokeOrientationService.js';
 import { requireAdmin } from '../middleware/requireAdmin.js';
 import type { Request, Response } from 'express';
 
@@ -78,6 +83,17 @@ const postAnswerSchema = z.object({
   value: z.number().multipleOf(0.5).min(0.5).max(5.5),
   write_in_text: z.string().max(500).optional(),
   inverted: z.boolean().optional().default(false),
+});
+
+// The cap is 100 and must stay at or above the season's question count. Full
+// calibration's Stance Max writes every picked topic, Season 2 asks 60, and the
+// client write path is deliberately silent — so a cap below the season's question
+// count would discard the whole batch invisibly.
+const putOrientationSchema = z.object({
+  items: z.array(z.object({
+    topic_id: z.string().uuid(),
+    inverted: z.boolean(),
+  })).max(100),
 });
 
 const putSelectedTopicsSchema = z.object({
@@ -431,6 +447,9 @@ router.delete(
 
     try {
       await resetCompassAnswers(authReq.userId, fullReset);
+      // Orientation is cleared here, on the server, so every reset path (ordinary
+      // and admin ?full=true alike) clears it and no future caller has to remember.
+      await clearSpokeOrientation(authReq.userId);
       res.status(200).json({ reset: true });
     } catch (err) {
       console.error('[DELETE /compass/answers/me] error:', err);
@@ -1117,6 +1136,65 @@ router.post('/answers', optionalAuth, async (req: Request, res: Response): Promi
     res.status(200).json(data);
   } catch (err) {
     console.error('[POST /compass/answers] error:', err);
+    res.status(500).json({ code: 'INTERNAL_ERROR', message: 'An unexpected error occurred' });
+  }
+});
+
+// ---------------------------------------------------------------------------
+// GET /api/compass/orientation
+// PUT /api/compass/orientation
+// Auth: optional — unauthenticated returns 200 null
+// Which spokes the user has flipped by hand, as a standing setting (CC_0601).
+// Wire shape is snake_case { topic_id, inverted }; the service speaks camelCase.
+// PUT names only the topics it touches and returns the rows actually written
+// (unknown / non-promoted topic ids are skipped by the service, not an error).
+// 503 when no season is open, as PUT /selected-topics does.
+// Nothing here touches compass_responses.inverted or compass_change_history.
+// ---------------------------------------------------------------------------
+
+router.get('/orientation', optionalAuth, async (req: Request, res: Response): Promise<void> => {
+  const authReq = req as AuthenticatedRequest;
+  if (!authReq.userId) { res.status(200).json(null); return; }
+
+  try {
+    const rows = await getSpokeOrientation(authReq.userId);
+    res.status(200).json(rows.map((r) => ({ topic_id: r.topicId, inverted: r.inverted })));
+  } catch (err) {
+    console.error('[GET /compass/orientation] error:', err);
+    res.status(500).json({ code: 'INTERNAL_ERROR', message: 'An unexpected error occurred' });
+  }
+});
+
+router.put('/orientation', optionalAuth, async (req: Request, res: Response): Promise<void> => {
+  const authReq = req as AuthenticatedRequest;
+  if (!authReq.userId) { res.status(200).json(null); return; }
+
+  const parsed = putOrientationSchema.safeParse(req.body);
+  if (!parsed.success) {
+    const firstIssue = parsed.error.issues[0];
+    res.status(422).json({
+      code: 'VALIDATION_ERROR',
+      message: firstIssue?.message ?? 'Invalid request body',
+    });
+    return;
+  }
+
+  try {
+    const written = await putSpokeOrientation(
+      authReq.userId,
+      parsed.data.items.map((i) => ({ topicId: i.topic_id, inverted: i.inverted })),
+    );
+    res.status(200).json(written.map((r) => ({ topic_id: r.topicId, inverted: r.inverted })));
+  } catch (err) {
+    if (isNoPromotedTopicsError(err)) {
+      console.error('[PUT /compass/orientation] no promoted topics:', err.message);
+      res.status(503).json({
+        code: err.code,
+        message: 'Compass topics are unavailable right now — no season is open.',
+      });
+      return;
+    }
+    console.error('[PUT /compass/orientation] error:', err);
     res.status(500).json({ code: 'INTERNAL_ERROR', message: 'An unexpected error occurred' });
   }
 });
