@@ -7,6 +7,7 @@ import { localDay, pgArray, planOpenStatesImport, STATE_ZONES, sessionsBeforeLeg
 import { STATE_NAMES } from '../legiscan/helpers.js';
 import { legiscanSessionsHandedToOpenStates, loadCrosswalk, parseCrosswalk } from './crosswalk.js';
 import { unescapeCopy } from './copyTsv.js';
+import { parseCopies } from './rollCallCopies.js';
 
 const FIXTURE = path.join(path.dirname(fileURLToPath(import.meta.url)), '__fixtures__', 'mini');
 
@@ -291,5 +292,79 @@ describe('localDay (Open States timestamps → the state\'s own date)', () => {
     const [p] = await planOpenStatesImport({ state: 'WA', extractDir: dir, sessions: ['2019-2020'], crosswalk: parseCrosswalk(CROSSWALK), query: fakeQuery().query });
     expect(p.votes.length).toBeGreaterThan(0);
     expect(new Set(p.votes.map((v) => v.voteDate))).toEqual(new Set(['2019-03-01'])); // 18:50 PST on the 1st
+  });
+});
+
+/**
+ * One roll call listed three times by three scrapes (Ohio 135th: HB 100, 2023-06-14, 65-28 "Pass", ocd-vote ids created
+ * 2024-03-04, 2024-11-01 and 2024-11-02; legislature.ohio.gov lists one). And two real roll calls that agree on every
+ * field, from one scrape (Ohio 133rd: SB 163, 2020-01-29, two committee votes 10-0 created 16 s apart; the legislature
+ * lists two). Task 35 item 2, double-count check.
+ */
+describe('planOpenStatesImport: one roll call listed several times (roll-call-copies.tsv)', () => {
+  function copiesExtract() {
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'os-copies-'));
+    for (const f of fs.readdirSync(FIXTURE)) fs.copyFileSync(path.join(FIXTURE, f), path.join(dir, f));
+    const ve = fs.readFileSync(path.join(FIXTURE, 'voteevent.tsv'), 'utf8').trimEnd().split('\n');
+    const ev = (created: string, id: string, motion: string) => `${created}\t${id}\t\t${motion}\t{passage}\t2019-03-01\tpass\tocd-bill/b1\t\\N\tsess-1\tocd-organization/house`;
+    fs.writeFileSync(path.join(dir, 'voteevent.tsv'), [ve[0], ...ve.slice(1).filter((l) => !l.includes('ocd-vote/v1\t')),
+      ev('2024-03-04 16:43:59.1+00', 'ocd-vote/c1', 'Pass'), ev('2024-11-01 12:58:23.2+00', 'ocd-vote/c2', 'Pass'), ev('2024-11-02 17:59:06.3+00', 'ocd-vote/c3', 'Pass'),
+      ev('2020-12-30 08:39:29.1+00', 'ocd-vote/r1', 'Reported'), ev('2020-12-30 08:39:45.1+00', 'ocd-vote/r2', 'Reported'),
+    ].join('\n') + '\n');
+    const counts = ['id\toption\tvalue\tvote_event_id'];
+    const people = ['id\toption\tvoter_name\tnote\tvote_event_id\tvoter_id'];
+    for (const v of ['c1', 'c2', 'c3', 'r1', 'r2']) {
+      counts.push(`${v}y\tyes\t2\tocd-vote/${v}`, `${v}n\tno\t0\tocd-vote/${v}`);
+      people.push(`${v}a\tyes\tAlpha\t\tocd-vote/${v}\tocd-person/A`, `${v}b\tyes\tBeta\t\tocd-vote/${v}\tocd-person/B`);
+    }
+    // the third scrape prints Beta's name with a middle initial and no person id (Ohio 135th: "Veronica R. Sims")
+    people[people.length - 5] = 'c3b\tyes\tBeta Q.\t\tocd-vote/c3\t\\N';
+    fs.writeFileSync(path.join(dir, 'votecount.tsv'), counts.join('\n') + '\n');
+    fs.writeFileSync(path.join(dir, 'personvote.tsv'), people.join('\n') + '\n');
+    return dir;
+  }
+  const run = (dir: string, copies?: string) => planOpenStatesImport({
+    state: 'WA', extractDir: dir, sessions: ['2019-2020'], crosswalk: parseCrosswalk(CROSSWALK), query: fakeQuery().query,
+    copies: copies === undefined ? undefined : parseCopies(copies),
+  });
+  const FILE = (rows: string[]) => ['state\tsource\tsession\tcopy_id\tkept_id\tdecision\tevidence\tchecked\tnote', ...rows].join('\n');
+  const row = (copy: string, kept: string, decision = 'copy') => `WA\topenstates\t2019-2020\t${copy}\t${kept}\t${decision}\thttps://example.org/votes\t2026-12-07\t`;
+
+  it('lists the three scrapes of one roll call as a candidate, and the same-scrape pair separately', async () => {
+    const [p] = await run(copiesExtract());
+    expect(p.copies?.candidates).toEqual([
+      { ids: ['ocd-vote/c1', 'ocd-vote/c2', 'ocd-vote/c3'], severalScrapes: true, undecided: ['ocd-vote/c1|ocd-vote/c2', 'ocd-vote/c1|ocd-vote/c3', 'ocd-vote/c2|ocd-vote/c3'] },
+      { ids: ['ocd-vote/r1', 'ocd-vote/r2'], severalScrapes: false, undecided: ['ocd-vote/r1|ocd-vote/r2'] },
+    ]);
+    expect(p.copies?.dropped).toBe(0);
+  });
+
+  it('writes a listed copy nowhere, and keeps the roll call it copies', async () => {
+    const [p] = await run(copiesExtract(), FILE([row('ocd-vote/c2', 'ocd-vote/c1'), row('ocd-vote/c3', 'ocd-vote/c1')]));
+    const rcs = [...new Set(p.votes.map((v) => v.externalVoteId))].sort();
+    expect(rcs).toEqual(['ocd-vote/c1', 'ocd-vote/r1', 'ocd-vote/r2']);
+    expect(p.copies).toMatchObject({ dropped: 2, votesDropped: 3 }); // c2 A,B; c3 A (Beta Q. has no person id)
+    expect(p.counts.rollCalls).toBe(3);
+    expect(p.copies?.candidates.find((c) => c.ids.includes('ocd-vote/c1'))?.undecided).toEqual([]);
+  });
+
+  it('positive control: the same-scrape pair stays two roll calls, and a decision "real" settles it', async () => {
+    const [p] = await run(copiesExtract(), FILE([row('ocd-vote/r2', 'ocd-vote/r1', 'real')]));
+    expect(p.votes.filter((v) => v.externalVoteId.startsWith('ocd-vote/r'))).toHaveLength(4);
+    expect(p.copies?.candidates.find((c) => c.ids.includes('ocd-vote/r1'))?.undecided).toEqual([]);
+  });
+
+  it('refuses a listed copy whose voters differ from the roll call it names', async () => {
+    const dir = copiesExtract();
+    const pv = path.join(dir, 'personvote.tsv');
+    const before = fs.readFileSync(pv, 'utf8');
+    const after = before.replace('c2a\tyes\tAlpha', 'c2a\tno\tAlpha');
+    expect(after).not.toBe(before); // the tamper applied
+    fs.writeFileSync(pv, after);
+    await expect(run(dir, FILE([row('ocd-vote/c2', 'ocd-vote/c1')]))).rejects.toThrow(/not the same roll call/);
+  });
+
+  it('refuses a listed copy this extract does not hold', async () => {
+    await expect(run(copiesExtract(), FILE([row('ocd-vote/zz', 'ocd-vote/c1')]))).rejects.toThrow(/does not hold/);
   });
 });

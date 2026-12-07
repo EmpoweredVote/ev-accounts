@@ -239,6 +239,25 @@ construction; Chris can overrule it. Carried out by `scripts/bill-history/openst
    votes lost, asserted), rollback file, one transaction, read back by `session_id` before and after COMMIT, crosswalk
    row `openstates+legiscan`. No migration file: the rollback file and the index log carry the record.
 
+### One roll call listed twice by one source (2026-12-07, task 35 item 2 double-count check)
+
+Readers (member pages, Stage 5) count every row, so a roll call a source lists twice counts twice. Found after the 7
+merges: LegiScan re-added 267 Nevada 2023 roll calls under new ids (and 9 in North Dakota 2023, 8 in Maine); Open States
+kept three scrapes of most Ohio 135th roll calls. The merge paired one LegiScan copy and kept its twin whole, and wrote
+every Open States copy.
+
+- **A copy is decided from the legislature's record, never from the data.** Two real roll calls can agree on bill,
+  date, chamber, motion, totals and every member's vote (Nevada AB 525 on 2023-06-05, the 1st and the 2nd reprint; Ohio
+  SB 163 and HB 308 in the 133rd; Utah HB 115 on 2026-02-24). A copy needs the legislature to list fewer roll calls than
+  the source holds, or both rows to cite one roll call of the legislature.
+- Each decision (`copy` or `real`) is a row of `backend/data/bill-history/roll-call-copies.tsv` with the page it was
+  read from (`src/lib/openstates/rollCallCopies.ts`). The Open States planner never plans a listed copy; the merge takes
+  a listed LegiScan copy out before pairing and deletes its rows, and deletes the stored rows of a listed Open States
+  copy, each replaced by the same member's row on the roll call it copies (asserted, saved in the rollback file).
+- An undecided group stops a write where it would double-count: the importer and the merge refuse `--apply` while
+  Open States rows from several scrapes, or a LegiScan twin kept whole beside a paired one, are undecided.
+- **No database rule.** A unique index cannot tell a copy from the real pairs above, so it would refuse real roll calls.
+
 ### Dry run under this rule: the 8 sessions of task 35 item 2 (2026-12-07)
 
 `openstates-merge.ts` dry runs. Member votes for people we hold. Work files: `.planning/research/bill-history/35-os/merge/`.

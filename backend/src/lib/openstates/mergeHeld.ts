@@ -18,11 +18,17 @@
  *   - An Open States roll call with no partner, not held back, is written whole.
  *   - Nothing is lost: every deleted LegiScan row is replaced by the same member's Open States row on its paired roll
  *     call. planMerge asserts it.
+ *   - One roll call listed twice by one source (rollCallCopies.ts, backend/data/bill-history/roll-call-copies.tsv): a
+ *     listed LegiScan copy is taken out BEFORE pairing and its rows deleted, so a twin of a paired roll call is never
+ *     kept whole (Nevada 2023: 267 roll calls); the stored rows of a listed Open States copy are deleted (Ohio 135th).
+ *     Each deleted copy row is replaced by the same member's row on the roll call it copies; planMerge asserts it. An
+ *     undecided group whose twin would be kept whole beside a paired one is listed (`copyCandidates`, doubleCounts).
  */
 import { billKey } from '../legiscanSeatCheck.js';
 import type { BillPlan, SessionPlan, VotePlan } from './billHistory.js';
 import { writeSubjectsAndQueue } from './billHistoryWrite.js';
 import { coarse, groupRollCalls, pairRollCalls, type Chamber, type RollCall } from './rollCallPairing.js';
+import { copyCandidates, sameVoters } from './rollCallCopies.js';
 
 export interface LsBillRow { id: string; externalId: string; number: string; sponsorId: string | null; cosponsorIds: string[] }
 export interface LsVoteRow {
@@ -46,6 +52,9 @@ export function aliasNumber(state: string, number: string): string {
 }
 export const mergeBillKey = (state: string, number: string) => billKey(aliasNumber(state, number));
 
+/** A LegiScan question without the legislature's roll call number, which LegiScan can print wrong on a copy (Maine). */
+export const questionSansRc = (q: string) => q.replace(/\s*\bRC\s*#\s*\d*\s*$/i, '').trim();
+
 /** LegiScan writes the chamber only as the question's first word. */
 export function lsChamber(question: string): Chamber {
   if (/^House\b/.test(question)) return 'lower';
@@ -61,6 +70,14 @@ export interface MergeInput {
   lsVotes: LsVoteRow[];
   /** Pair without the chamber (NV, ME: LegiScan questions name none). Without it, a LegiScan roll call with no chamber is refused. */
   ignoreChamber: boolean;
+  /** LegiScan roll calls roll-call-copies.tsv lists as a copy: copy id → the id it copies. */
+  lsCopies?: Map<string, string>;
+  /** LegiScan pairs the file decides are two real roll calls (`a|b`, both orders). */
+  lsReal?: Set<string>;
+  /** Open States roll calls the file lists as a copy (the planner already left them out of osVotes): copy → kept. */
+  osCopies?: Map<string, string>;
+  /** Open States vote rows already stored in the session (an earlier merge), for deleting listed copies. */
+  osStored?: Array<{ id: string; politicianId: string; externalVoteId: string }>;
 }
 
 export interface OsVoteWrite { vote: VotePlan; billRef: { lsBillId: string } | { osExternalId: string } }
@@ -79,6 +96,13 @@ export interface MergePlan {
   disagreements: Disagreement[];
   flagged: Flagged[];
   heldBackOsRollCalls: string[];
+  /** LegiScan vote row ids of listed copies, and stored Open States row ids of listed copies: deleted. */
+  lsCopyDeletes: string[];
+  osCopyDeletes: string[];
+  /** Stored Open States rows (osStored) the plan neither writes nor deletes: they would stay beside the plan. */
+  osStrays: Array<{ id: string; politicianId: string; externalVoteId: string }>;
+  /** LegiScan roll calls that agree on bill, date, chamber, totals, question (its "RC #" aside) and every member's vote. */
+  copyCandidates: Array<{ ids: string[]; undecided: string[]; doubleCounts: boolean }>;
   counts: {
     lsVotes: number; lsRollCalls: number; osVotes: number; osRollCalls: number;
     pairedExact: number; collisionGroups: number; lsUnpairedRollCalls: number; lsKeptOnPaired: number;
@@ -127,7 +151,24 @@ export function planMerge(inp: MergeInput): MergePlan {
   for (const v of inp.osVotes) if (!osBillNumber.has(v.billExternalId)) throw new Error(`${state}: vote ${v.externalVoteId} names bill ${v.billExternalId}, which is not in the plan`);
   const lsNumber = new Map(inp.lsBills.map((b) => [b.id, b.number]));
   for (const v of inp.lsVotes) if (!lsNumber.has(v.billId)) throw new Error(`${state}: LegiScan vote row ${v.id} names bill ${v.billId}, which is not in the session`);
-  const lsRc = groupRollCalls(inp.lsVotes, (r) => r.externalVoteId, (r) => ({
+  const lsCopies = inp.lsCopies ?? new Map<string, string>();
+  const lsAll = groupRollCalls(inp.lsVotes, (r) => r.externalVoteId, (r) => ({
+    id: r.externalVoteId, bill: mergeBillKey(state, lsNumber.get(r.billId)!), date: r.voteDate, chamber: lsChamber(r.voteQuestion),
+    yea: r.yeaCount, nay: r.nayCount, question: r.voteQuestion,
+  }), (r) => r.politicianId, (r) => r.position);
+  const lsCopyKey = (r: RollCall) => [r.bill, r.date, inp.ignoreChamber ? '*' : r.chamber, r.yea, r.nay, questionSansRc(r.question)].join('|');
+  for (const [copy, kept] of lsCopies) {
+    const c = lsAll.get(copy), k = lsAll.get(kept);
+    if (!c || !k) throw new Error(`${state}: roll-call-copies lists ${copy} (a copy of ${kept}); the session does not hold ${!c ? copy : kept}`);
+    if (lsCopyKey(c) !== lsCopyKey(k) || !sameVoters(c.votes, k.votes, 0)) throw new Error(`${state}: ${copy} is not the same roll call as ${kept} (bill, date, chamber, totals, question or a member's vote differ)`);
+  }
+  const lsCopyRows = inp.lsVotes.filter((r) => lsCopies.has(r.externalVoteId));
+  for (const r of lsCopyRows) {
+    if (r.rollCallId || r.confirmedFrom || r.workedOut) throw new Error(`${state}: LegiScan vote row ${r.id} carries roll_call_id/confirmed_from/worked_out; refusing to delete it`);
+    if (!lsAll.get(lsCopies.get(r.externalVoteId)!)!.votes.has(r.politicianId)) throw new Error(`${state}: copy row ${r.id}: no row of ${r.politicianId} on ${lsCopies.get(r.externalVoteId)}`);
+  }
+  const lsLive = inp.lsVotes.filter((r) => !lsCopies.has(r.externalVoteId));
+  const lsRc = groupRollCalls(lsLive, (r) => r.externalVoteId, (r) => ({
     id: r.externalVoteId, bill: mergeBillKey(state, lsNumber.get(r.billId)!), date: r.voteDate, chamber: lsChamber(r.voteQuestion),
     yea: r.yeaCount, nay: r.nayCount, question: r.voteQuestion,
   }), (r) => r.politicianId, (r) => r.position);
@@ -164,7 +205,7 @@ export function planMerge(inp: MergeInput): MergePlan {
 
   // --- Votes.
   const lsRow = new Map<string, LsVoteRow>(); // `${externalVoteId}|${politicianId}` -> row
-  for (const r of inp.lsVotes) lsRow.set(`${r.externalVoteId}|${r.politicianId}`, r);
+  for (const r of lsLive) lsRow.set(`${r.externalVoteId}|${r.politicianId}`, r);
   const billRef = (v: VotePlan): OsVoteWrite['billRef'] => {
     const lid = billMatch.get(v.billExternalId);
     return lid ? { lsBillId: lid } : { osExternalId: v.billExternalId };
@@ -191,18 +232,42 @@ export function planMerge(inp: MergeInput): MergePlan {
   const written = new Set(osWrites.map((w) => `${w.vote.externalVoteId}|${w.vote.politicianId}`));
   const lsToOs = new Map(exact.map((p) => [p.b.id, p.a.id]));
   const deleted = new Set(lsDeletes);
-  for (const r of inp.lsVotes) {
+  for (const r of lsLive) {
     if (!deleted.has(r.id)) continue;
     const os = lsToOs.get(r.externalVoteId);
     if (!os || !written.has(`${os}|${r.politicianId}`)) throw new Error(`${state}: LegiScan row ${r.id} would be deleted with no Open States replacement`);
   }
   if (deleted.size !== lsDeletes.length) throw new Error(`${state}: a LegiScan row is listed for deletion twice`);
 
-  const lsKeptOnPaired = inp.lsVotes.filter((r) => pairedLs.has(r.externalVoteId) && !deleted.has(r.id)).length;
-  const lsKept = inp.lsVotes.length - lsDeletes.length;
+  // --- Stored rows of listed Open States copies: deleted, each replaced by the same member's row on the kept roll call.
+  const osCopies = inp.osCopies ?? new Map<string, string>();
+  const osCopyDeletes: string[] = [];
+  for (const r of inp.osStored ?? []) {
+    const kept = osCopies.get(r.externalVoteId);
+    if (!kept) continue;
+    if (!written.has(`${kept}|${r.politicianId}`)) throw new Error(`${state}: stored copy row ${r.id}: no row of ${r.politicianId} on ${kept} in the plan`);
+    osCopyDeletes.push(r.id);
+  }
+  const osCopySet = new Set(osCopyDeletes);
+  const osStrays = (inp.osStored ?? []).filter((r) => !osCopySet.has(r.id) && !written.has(`${r.externalVoteId}|${r.politicianId}`));
+
+  // --- Copy candidates: LegiScan roll calls that agree on everything. doubleCounts: one was paired and another is kept
+  // whole beside it (what happened in Nevada 2023).
+  const lsReal = inp.lsReal ?? new Set<string>();
+  const copyCands = copyCandidates([...lsAll.values()].map((r) => ({ id: r.id, key: lsCopyKey(r), voters: r.votes }))).map((g) => {
+    const live = g.ids.filter((id) => !lsCopies.has(id));
+    const undecidedPairs: string[] = [];
+    for (let i = 0; i < live.length; i++) for (let j = i + 1; j < live.length; j++) if (!lsReal.has(`${live[i]}|${live[j]}`)) undecidedPairs.push(`${live[i]}|${live[j]}`);
+    const paired = live.filter((id) => pairedLs.has(id)).length;
+    return { ids: g.ids, undecided: undecidedPairs, doubleCounts: undecidedPairs.length > 0 && paired > 0 && paired < live.length };
+  });
+
+  const lsKeptOnPaired = lsLive.filter((r) => pairedLs.has(r.externalVoteId) && !deleted.has(r.id)).length;
+  const lsCopyDeletes = lsCopyRows.map((r) => r.id);
+  const lsKept = inp.lsVotes.length - lsDeletes.length - lsCopyDeletes.length;
   return {
     billMatch, newBills, lsOnlyBills, sponsorFills, sponsorDiffers, cosponsorAdds, osWrites, lsDeletes, disagreements, flagged,
-    heldBackOsRollCalls: [...heldBack],
+    heldBackOsRollCalls: [...heldBack], lsCopyDeletes, osCopyDeletes, osStrays, copyCandidates: copyCands,
     counts: {
       lsVotes: inp.lsVotes.length, lsRollCalls: lsRc.size, osVotes: inp.osVotes.length, osRollCalls: osRc.size,
       pairedExact: exact.length, collisionGroups: pairing.collisionGroups, lsUnpairedRollCalls: unpairedLs.length, lsKeptOnPaired,
@@ -219,15 +284,19 @@ export function planMerge(inp: MergeInput): MergePlan {
  * and refuse if a row the earlier run deleted would now be kept (the merge never restores; that is a manual repair).
  */
 export function rebaseOnPriorDeletes(plan: MergePlan, priorDeleted: Set<string>): MergePlan & { priorDeleted: number } {
-  const planned = new Set(plan.lsDeletes);
+  const planned = new Set([...plan.lsDeletes, ...plan.lsCopyDeletes, ...plan.osCopyDeletes]);
   const notPlanned = [...priorDeleted].filter((id) => !planned.has(id));
   if (notPlanned.length) {
     throw new Error(`${notPlanned.length} LegiScan row(s) an earlier run deleted would now be kept; they would need restoring from its rollback file (e.g. ${notPlanned.slice(0, 3).join(', ')})`);
   }
   const lsDeletes = plan.lsDeletes.filter((id) => !priorDeleted.has(id));
-  const lsKept = plan.counts.lsVotes - priorDeleted.size - lsDeletes.length;
+  const lsCopyDeletes = plan.lsCopyDeletes.filter((id) => !priorDeleted.has(id));
+  const osCopyDeletes = plan.osCopyDeletes.filter((id) => !priorDeleted.has(id));
+  const osCopy = new Set(plan.osCopyDeletes);
+  const priorLs = [...priorDeleted].filter((id) => !osCopy.has(id)).length;
+  const lsKept = plan.counts.lsVotes - priorLs - lsDeletes.length - lsCopyDeletes.length;
   return {
-    ...plan, lsDeletes, disagreements: plan.disagreements.filter((d) => !priorDeleted.has(d.lsRowId)), priorDeleted: priorDeleted.size,
+    ...plan, lsDeletes, lsCopyDeletes, osCopyDeletes, disagreements: plan.disagreements.filter((d) => !priorDeleted.has(d.lsRowId)), priorDeleted: priorDeleted.size,
     counts: { ...plan.counts, lsKept, after: lsKept + plan.counts.osWritten },
   };
 }
@@ -302,6 +371,18 @@ export async function writeMerge(query: Query, sessionId: string, jurisdiction: 
          AND roll_call_id IS NULL AND confirmed_from IS NULL AND worked_out IS NOT TRUE`, [part, sessionId]);
     if ((res.rowCount ?? 0) !== part.length) throw new Error(`${identifier}: deleted ${res.rowCount} of ${part.length} LegiScan rows`);
     deleted += part.length;
+  }
+
+  // Listed copies (rollCallCopies.ts): the LegiScan copy rows, and stored Open States rows of a copy.
+  for (const [ids, source] of [[plan.lsCopyDeletes, 'legiscan'], [plan.osCopyDeletes, 'openstates']] as const) {
+    for (let i = 0; i < ids.length; i += DELETE_BATCH) {
+      const part = ids.slice(i, i + DELETE_BATCH);
+      const res = await query(
+        `DELETE FROM essentials.legislative_votes WHERE id = ANY($1::uuid[]) AND session_id = $2::uuid AND source = $3
+           AND roll_call_id IS NULL AND confirmed_from IS NULL AND worked_out IS NOT TRUE`, [part, sessionId, source]);
+      if ((res.rowCount ?? 0) !== part.length) throw new Error(`${identifier}: deleted ${res.rowCount} of ${part.length} ${source} copy rows`);
+      deleted += part.length;
+    }
   }
 
   // Open States member votes, in politician order (fewer index pages touched, ADR 0010 § 7).

@@ -148,3 +148,80 @@ describe('rebaseOnPriorDeletes (a re-run planned against the original LegiScan r
     expect(ls).toBeTruthy();
   });
 });
+
+/**
+ * One roll call listed twice by one source (task 35 item 2, double-count check, 2026-12-07; rollCallCopies.ts).
+ * LegiScan: Nevada AB 107, Assembly 2023-03-23, 41-0 = legiscan-1282810 and legiscan-1340013; NELIS lists one. The first
+ * merge paired one copy with Open States and kept the other whole, so 27 members held the vote twice.
+ * Open States: Ohio 135th, one roll call under three ocd-vote ids; the first merge wrote all three.
+ */
+describe('planMerge: a roll call one source lists twice', () => {
+  const NV = { state: 'NV', ignoreChamber: true, osBills: [osBill('ocd-1', 'AB 107')], lsBills: [lsBill('b1', 'AB107')] };
+  const q = { voteQuestion: 'Assembly Final Passage' };
+  const twins = () => [lsVote('legiscan-1', 'b1', 'A', 'yea', q), lsVote('legiscan-1', 'b1', 'B', 'yea', q), lsVote('legiscan-1', 'b1', 'C', 'yea', q),
+    lsVote('legiscan-2', 'b1', 'A', 'yea', q), lsVote('legiscan-2', 'b1', 'B', 'yea', q), lsVote('legiscan-2', 'b1', 'C', 'yea', q)];
+  const osOne = [osVote('ocd-v1', 'ocd-1', 'AB 107', 'A', 'yea', { chamber: null }), osVote('ocd-v1', 'ocd-1', 'AB 107', 'B', 'yea', { chamber: null })];
+
+  it('without a decision, lists the twin whose partner paired: it would double-count', () => {
+    const plan = planMerge({ ...NV, osVotes: osOne, lsVotes: twins() });
+    expect(plan.copyCandidates).toEqual([{ ids: ['legiscan-1', 'legiscan-2'], undecided: ['legiscan-1|legiscan-2'], doubleCounts: true }]);
+    expect(plan.lsCopyDeletes).toEqual([]);
+    expect(plan.counts.after).toBe(2 + 1 + 3); // Open States A, B; LegiScan C on the paired copy; the twin whole: the double count
+  });
+
+  it('deletes a listed LegiScan copy before pairing, so no twin is kept whole', () => {
+    const ls = twins();
+    const plan = planMerge({ ...NV, osVotes: osOne, lsVotes: ls, lsCopies: new Map([['legiscan-2', 'legiscan-1']]) });
+    expect(plan.lsCopyDeletes.sort()).toEqual(ls.filter((r) => r.externalVoteId === 'legiscan-2').map((r) => r.id).sort());
+    expect(plan.counts.pairedExact).toBe(1);
+    expect(plan.counts.lsUnpairedRollCalls).toBe(0);
+    expect(plan.counts.after).toBe(3); // A, B from Open States; C from LegiScan
+    expect(plan.copyCandidates[0].undecided).toEqual([]);
+  });
+
+  it('positive control: two real roll calls that agree on every field and both pair stay two (Nevada AB 525, 1st and 2nd reprint)', () => {
+    const plan = planMerge({
+      ...NV, lsVotes: twins(),
+      osVotes: [...osOne, osVote('ocd-v2', 'ocd-1', 'AB 107', 'A', 'yea', { chamber: null }), osVote('ocd-v2', 'ocd-1', 'AB 107', 'B', 'yea', { chamber: null })],
+    });
+    expect(plan.counts.pairedExact).toBe(2);
+    expect(plan.copyCandidates).toEqual([{ ids: ['legiscan-1', 'legiscan-2'], undecided: ['legiscan-1|legiscan-2'], doubleCounts: false }]);
+  });
+
+  it('reads two copies as one when only the "RC #" of the question differs (Maine 131st LD 521: RC #89 and RC #90; the legislature lists #89)', () => {
+    const ls = [lsVote('legiscan-1', 'b1', 'A', 'yea', { voteQuestion: 'Accept Report RC #89' }), lsVote('legiscan-2', 'b1', 'A', 'yea', { voteQuestion: 'Accept Report RC #90' })];
+    const plan = planMerge({ ...NV, osVotes: osOne.slice(0, 1), lsVotes: ls, lsCopies: new Map([['legiscan-2', 'legiscan-1']]) });
+    expect(plan.lsCopyDeletes).toEqual([ls[1].id]);
+  });
+
+  it('refuses a listed copy that is not the same roll call as the one it names', () => {
+    const ls = twins();
+    ls[5].position = 'nay';
+    expect(() => planMerge({ ...NV, osVotes: osOne, lsVotes: ls, lsCopies: new Map([['legiscan-2', 'legiscan-1']]) })).toThrow(/not the same roll call/);
+    expect(() => planMerge({ ...NV, osVotes: osOne, lsVotes: twins(), lsCopies: new Map([['legiscan-9', 'legiscan-1']]) })).toThrow(/does not hold/);
+  });
+
+  it('deletes the stored rows of a listed Open States copy, only when the kept roll call is written for the same member', () => {
+    const stored = [{ id: 'os-row-1', politicianId: 'A', externalVoteId: 'ocd-v9' }, { id: 'os-row-2', politicianId: 'B', externalVoteId: 'ocd-v9' }, { id: 'os-row-3', politicianId: 'A', externalVoteId: 'ocd-v1' }];
+    const plan = planMerge({ ...NV, osVotes: osOne, lsVotes: [], osStored: stored, osCopies: new Map([['ocd-v9', 'ocd-v1']]) });
+    expect(plan.osCopyDeletes).toEqual(['os-row-1', 'os-row-2']);
+    expect(() => planMerge({ ...NV, osVotes: osOne.slice(0, 1), lsVotes: [], osStored: stored, osCopies: new Map([['ocd-v9', 'ocd-v1']]) }))
+      .toThrow(/no row of B on/);
+  });
+
+  it('lists a stored Open States row the plan neither writes nor deletes (it would stay beside the plan)', () => {
+    const stored = [{ id: 'os-row-1', politicianId: 'A', externalVoteId: 'ocd-v1' }, { id: 'os-row-7', politicianId: 'A', externalVoteId: 'ocd-gone' }];
+    const plan = planMerge({ ...NV, osVotes: osOne, lsVotes: [], osStored: stored });
+    expect(plan.osStrays.map((r) => r.id)).toEqual(['os-row-7']);
+  });
+
+  it('a re-run counts copy rows an earlier run deleted as done', () => {
+    const ls = twins();
+    const plan = planMerge({ ...NV, osVotes: osOne, lsVotes: ls, lsCopies: new Map([['legiscan-2', 'legiscan-1']]) });
+    const prior = new Set([ls[0].id, ls[1].id, ls[3].id]); // A, B replaced on legiscan-1; A of the copy
+    const r = rebaseOnPriorDeletes(plan, prior);
+    expect(r.lsCopyDeletes.sort()).toEqual([ls[4].id, ls[5].id].sort());
+    expect(r.lsDeletes).toEqual([]);
+    expect(r.counts.after).toBe(3);
+  });
+});
