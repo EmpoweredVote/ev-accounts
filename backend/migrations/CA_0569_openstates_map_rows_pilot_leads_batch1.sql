@@ -149,7 +149,7 @@
 -- Dry run on prod 2026-12-06: INSERT 35 (list), INSERT 35 (map), gate OK (46 manual openstates rows after), rolled
 --   back. Gate controls on tampered copies, each watched failing: Hardy's id swapped for Backus's seat-matched id ->
 --   PRE "id already held"; the INSERT made to skip Stone's row -> POST "listed row missing: NV Jeff Stone".
--- APPLIED: not yet.
+-- APPLIED: 2026-12-06 on production (apply-migration-file.mjs), on a yes from Chris Andrews. INSERT 35, gate OK.
 -- =============================================================================
 
 BEGIN;
