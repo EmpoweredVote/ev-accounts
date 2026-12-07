@@ -28,7 +28,7 @@ import { VoteBuffer, isUnchanged, markImported } from '../legiscan/importer.js';
 import { currentCongress, ordinal } from './billStatus.js';
 import { ensureSession, loadBioguideMap } from './federalBillsRefresh.js';
 import { LightZip } from './lightZip.js';
-import { archiveDataset } from '../legiscan/archive.js';
+import { archiveDataset, type ArchiveOutcome } from '../legiscan/archive.js';
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
 const log = (msg: string) => console.info(`[federal-votes] ${msg}`);
@@ -70,6 +70,8 @@ export interface FederalVotesResult {
   alreadyStored: number;
   newVotes: number;
   noBill: number;
+  /** Whether the dataset was kept in the legiscan-datasets bucket; absent when the dataset was not downloaded. */
+  archive?: ArchiveOutcome;
 }
 
 /** LegiScan people_id -> politician id: bioguide id first, then a LegiScan id we already hold. */
@@ -113,7 +115,7 @@ export async function refreshFederalVotes(apiKey: string, opts: FederalVotesOpti
   // objects cost ~200 MiB for this archive's 21k files and crashed a 512 MiB job.
   const zipBytes = await legiscanDatasetZip(apiKey, ds.session_id, ds.access_key);
   // Keep a copy so research reads ours instead of downloading it again (legiscan/archive.ts says why).
-  await archiveDataset('US', ds, zipBytes, { dryRun });
+  res.archive = await archiveDataset('US', ds, zipBytes, { dryRun });
   const zip = new LightZip(zipBytes);
   const billFiles = zip.names.filter((n) => /\/bill\/[^/]+\.json$/.test(n));
   const voteFiles = zip.names.filter((n) => /\/vote\/[^/]+\.json$/.test(n));

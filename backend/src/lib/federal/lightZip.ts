@@ -10,7 +10,7 @@
  */
 import { inflateRawSync } from 'node:zlib';
 
-interface Entry { offset: number; compressedSize: number; method: number }
+interface Entry { offset: number; compressedSize: number; method: number; crc32: number; size: number }
 
 export class LightZip {
   private readonly entries = new Map<string, Entry>();
@@ -30,13 +30,15 @@ export class LightZip {
     for (let n = 0; n < count; n++) {
       if (buf.readUInt32LE(p) !== 0x02014b50) throw new Error('corrupt ZIP central directory');
       const method = buf.readUInt16LE(p + 10);
+      const crc32 = buf.readUInt32LE(p + 16);
       const compressedSize = buf.readUInt32LE(p + 20);
+      const size = buf.readUInt32LE(p + 24);
       const nameLen = buf.readUInt16LE(p + 28);
       const extraLen = buf.readUInt16LE(p + 30);
       const commentLen = buf.readUInt16LE(p + 32);
       const offset = buf.readUInt32LE(p + 42);
       const name = buf.toString('utf8', p + 46, p + 46 + nameLen);
-      if (!name.endsWith('/')) this.entries.set(name, { offset, compressedSize, method });
+      if (!name.endsWith('/')) this.entries.set(name, { offset, compressedSize, method, crc32, size });
       p += 46 + nameLen + extraLen + commentLen;
     }
   }
@@ -45,6 +47,12 @@ export class LightZip {
   get names(): string[] { return [...this.entries.keys()]; }
 
   get size(): number { return this.entries.size; }
+
+  /** One file's CRC-32 and uncompressed size, as the ZIP's central directory records them. */
+  info(name: string): { crc32: number; size: number } | undefined {
+    const e = this.entries.get(name);
+    return e ? { crc32: e.crc32, size: e.size } : undefined;
+  }
 
   /** The bytes of one file, or undefined when it is not in the archive. */
   read(name: string): Buffer | undefined {
