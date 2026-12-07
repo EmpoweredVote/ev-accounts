@@ -157,12 +157,18 @@ export interface HeldDataset {
 
 export { HOLD_CAP_BYTES };
 
-/** Copies were first saved on 2026-11-13 (CA_0382). A dataset imported before then never had one: backlog. */
-export const ARCHIVE_SINCE = new Date('2026-11-13T00:00:00Z');
+/**
+ * When ops.legiscan_archive_hold went live (CA_0576 applied 2026-12-07 ~03:20 UTC; no LegiScan run between then and
+ * this instant). From then on a refused copy is held, so a lost one means the hold itself failed (full, or the write
+ * errored): something a person can fix. A copy lost before then (US 2199 on 2026-12-06, and every dataset imported
+ * before saving began on 2026-11-13) has nothing to fix: LegiScan's next version fills it. That is backlog, counted in
+ * the job-health log line and never emailed (alerts are for things a person can act on).
+ */
+export const HOLD_SINCE = new Date('2026-12-07T03:30:00Z');
 
 /**
- * A lost copy (not held) is alerted on for this long after its import, then counted as backlog. Nothing can fill it
- * without a repeat download, which we never make; LegiScan's next version of the dataset fills it on its own.
+ * A lost copy is alerted on for this long after its import, then counted as backlog: the action (fix the hold) is
+ * the same for every loss, so a week of emails is enough to reach a person.
  */
 export const LOST_COPY_ALERT_DAYS = 8;
 
@@ -170,9 +176,9 @@ export const LOST_COPY_ALERT_DAYS = 8;
 export const HOLD_ALERT_SHARE = 0.75;
 
 const lostCopyIsRecent = (g: ArchiveGap, now: Date) =>
-  g.importedAt >= ARCHIVE_SINCE && now.getTime() - g.importedAt.getTime() <= LOST_COPY_ALERT_DAYS * 24 * 3_600_000;
+  g.importedAt >= HOLD_SINCE && now.getTime() - g.importedAt.getTime() <= LOST_COPY_ALERT_DAYS * 24 * 3_600_000;
 
-/** Gaps rule (k) does not alert on because they are old or predate saving (not held). Logged, so they stay visible. */
+/** Lost copies rule (k) does not email (old, or lost before the hold existed). Logged, so they stay visible. */
 export function archiveBacklog(gaps: ArchiveGap[], now: Date): number {
   return gaps.filter((g) => !g.held && !lostCopyIsRecent(g, now)).length;
 }
@@ -424,7 +430,8 @@ export function evaluate(input: {
 
   // (k) LegiScan dataset copies (CA_0576). A refused save is held in our database and saved by the next legiscan run,
   // never downloaded again (that got our key paused on 2026-11-13). Alert only when a person has something to learn:
-  // a copy lost recently (not held), a held one refused again on retry, a hold near its cap, or a check that failed.
+  // a copy lost since the hold existed (the hold failed), a held one refused again on retry, a hold near its cap, or a
+  // check that failed. Losses from before the hold have nothing to fix: backlog, logged only.
   const copies = 'ev-jobs-legiscan (dataset copies)';
   if (input.archiveCheckError) {
     problems.push({ job: copies, what: `could not check the legiscan-datasets bucket for missing copies: ${input.archiveCheckError.slice(0, 200)}`, since: null });
@@ -434,10 +441,11 @@ export function evaluate(input: {
     problems.push({
       job: copies,
       what:
-        `LegiScan dataset ${g.jurisdiction} session ${g.sessionId} (hash ${g.hash.slice(0, 10)}) was imported but its copy ` +
-        `is not in the legiscan-datasets bucket and not held for a retry. No action can fill it without a repeat download, ` +
-        `which the jobs never make; LegiScan's next version fills it. Research cannot read this version from our copy ` +
-        `(the Render log line "[legiscan-archive] … NOT held" says why). Alerted for ${LOST_COPY_ALERT_DAYS} days`,
+        `LegiScan dataset ${g.jurisdiction} session ${g.sessionId} (hash ${g.hash.slice(0, 10)}) was imported, the ` +
+        `legiscan-datasets bucket refused its copy, and the hold did not keep it either. Action: read the Render log ` +
+        `line "[legiscan-archive] … NOT held" for why (the hold full, or its write failed) and fix that, so the next ` +
+        `refused copy is kept. This copy cannot be recovered without a repeat download, which the jobs never make; ` +
+        `LegiScan's next version fills it. Alerted for ${LOST_COPY_ALERT_DAYS} days`,
       since: g.importedAt,
     });
   }
