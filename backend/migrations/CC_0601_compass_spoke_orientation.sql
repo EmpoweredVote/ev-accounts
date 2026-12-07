@@ -43,11 +43,28 @@
 --   the bottom re-measures at apply time and warns if a PostgREST role holds anything here —
 --   read what it prints rather than trusting this paragraph's date.
 --
--- 🔴 NO GRANT IS WRITTEN HERE, DELIBERATELY. ev_api reaches this table through
--- ALTER DEFAULT PRIVILEGES IN SCHEMA inform, the same way it reaches every other
--- inform.compass_* table. A hand-written GRANT would work AND would hide a broken default,
--- so the next table created in this schema would come out unreadable and nobody would know
--- why (CC_0468 §5, CC_0511 §3). The verification block checks the default actually fired.
+-- 🔴 NO GRANT IS WRITTEN HERE, DELIBERATELY. `ev_api` gets arwd on this table WITHOUT ANY
+-- GRANT STATEMENT, because ALTER DEFAULT PRIVILEGES IN SCHEMA inform already grants it on new
+-- tables CREATED BY `postgres` — the same way it reaches every other inform.compass_* table
+-- (CC_0468 §5). A hand-written GRANT would work AND would hide a broken default, so the next
+-- table created in this schema would come out unreadable and nobody would know why
+-- (CC_0468 §5, CC_0511 §3). The verification block checks the default actually fired.
+--
+-- 🔴 "CREATED BY `postgres`" IS A CONDITION, NOT A FOOTNOTE, AND IT IS THE ONE MOST LIKELY TO
+-- BE UNMET ON THIS VERY APPLY. Measured on prod 2026-12-07:
+--
+--     pg_default_acl, defaclnamespace = 'inform', defaclobjtype = 'r'
+--       → defaclrole = postgres, defaclacl = {ev_api=arwd/postgres}
+--
+-- That is the ONLY default-ACL entry for tables in this schema — there is none for `anon` or
+-- `authenticated` at all, which is why they end up with nothing (see the measurement above).
+-- It is keyed on the CREATING role: apply this file as anyone but `postgres` and the default
+-- does not fire, the new table comes out with no grant for ev_api, check (e) below WARNS
+-- rather than aborting, and the migration "succeeds" leaving GET and PUT
+-- /api/compass/orientation to 500 on every call. ⚠ The one DATABASE_URL on the author's
+-- machine could not even dry-run this file ("permission denied for schema inform"), so the
+-- role question is live, not theoretical. If check (e) warns, THIS is what it means: re-apply
+-- as postgres. Do not answer it with a GRANT.
 --
 -- 🔴 NO POLICIES, which is the house precedent — RLS on, default deny, matching
 -- inform.compass_user_lenses, compass_lenses, compass_lens_topics and CC_0468. A policy

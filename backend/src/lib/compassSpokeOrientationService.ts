@@ -18,12 +18,22 @@
  *     along with; re-posting an unchanged answer would forge an audit entry with
  *     old_value = new_value. NOTHING IN THIS FILE MAY WRITE TO compass_change_history.
  *
- * HOW THIS TABLE IS PROTECTED. RLS is on with no policies, and `ev_api` bypasses
- * it, so RLS protects nothing on the real path. What protects it is that the
- * PostgREST roles hold no grant, and that EVERY statement in this file is scoped by
- * the owner (`WHERE owner_id = $1`, or the owner value written into the row on the
- * upsert). Remove that predicate from a query and nothing else stops it touching
- * another user's rows.
+ * HOW THIS TABLE IS PROTECTED — TWO DIFFERENT THINGS AGAINST TWO DIFFERENT CALLERS,
+ * AND NEITHER COVERS FOR THE OTHER.
+ *
+ *   Against this file: EVERY statement here is scoped by the owner (`WHERE owner_id = $1`,
+ *   or the owner value written into the row on the upsert). `ev_api` carries rolbypassrls,
+ *   so RLS is not in the path at all here. Remove that predicate from a query and nothing
+ *   else stops it touching another user's rows.
+ *
+ *   Against PostgREST (anon / authenticated): RLS, on with no policies — default deny.
+ *   🔴 DO NOT READ "ev_api bypasses RLS" AS LICENCE TO DROP IT. An earlier draft of
+ *   CC_0601's header read that way and it is wrong: in the `essentials` schema the default
+ *   privileges hand anon SELECT on every new table, so there RLS is the only belt. `inform`
+ *   measured differently — but that is a measurement of schema-wide state anyone can change,
+ *   not a guarantee. Keep both. 🔴 The measurement, its date and the condition it depends on
+ *   are in CC_0601_compass_spoke_orientation.sql's header; read it there rather than
+ *   assuming, and do not restate it here where it would drift.
  *
  * WRITES NAME THE TOPICS THEY TOUCH AND NO OTHERS. putSpokeOrientation never
  * replaces the whole map, so a flip in one tab cannot revert a flip in another.
