@@ -12,6 +12,8 @@ ROSTER = [  # politician_id, full_name, office
     ('p-rjackson', 'Reginald Jackson', 'State Senator'),
     ('p-cperry', 'Carl Perry', 'State Representative'),
     ('p-weiss', 'Mike Weissman', 'State Representative'),
+    ('p-fisher', 'Mark N. Fisher', 'Delegate'),             # Maryland's House office says "Delegate"
+    ('p-speterson', 'Sue Peterson', 'State Senator'),       # a representative until 2024, a senator now
 ]
 OCD = {pid: f'ocd-person/{pid}' for pid, _, _ in ROSTER}
 PEOPLE = [  # people_id, name, first, last, role, Open States part
@@ -20,6 +22,8 @@ PEOPLE = [  # people_id, name, first, last, role, Open States part
     (9000103, 'Reginald Jackson', 'Reginald', 'Jackson', 'Sen', {'person_id': OCD['p-rjackson']}),
     (9000104, 'Carl Perry', 'Carl', 'Perry', 'Rep', {'person_id': OCD['p-cperry']}),
     (9000105, 'Mike Weissman', 'Mike', 'Weissman', 'Rep', {'person_id': OCD['p-weiss']}),
+    (9000106, 'Mark N. Fisher', 'Mark', 'Fisher', 'Rep', {'person_id': OCD['p-fisher']}),
+    (9000107, 'Sue Peterson', 'Sue', 'Peterson', 'Sen', {'person_id': OCD['p-speterson']}),
     # records the map does not link
     (9000201, 'Jensen (Kevin)', '', 'Jensen', 'Rep', {'person_id': None, 'name_only': True}),   # SD label
     (9000202, 'Otten', '', 'Otten', 'Sen', {'person_id': None, 'name_only': True}),            # bare family name
@@ -27,6 +31,11 @@ PEOPLE = [  # people_id, name, first, last, role, Open States part
     (9000204, 'Michael Weissman', '', 'Weissman', 'Rep', {'person_id': None, 'name_only': True}),  # formal given name
     (9000205, 'Absent or those Otten', '', 'Otten', 'Sen', {'person_id': None, 'name_only': True}),  # a misread line
     (9000206, 'Tad Perry', 'Tad', 'Perry', 'Rep', {'person_id': 'ocd-person/tad'}),           # only a hand line knew it
+    # task ID-8 step 3: records the chamber-bound finders missed
+    (9000207, 'Fisher', '', 'Fisher', 'Rep', {'person_id': None, 'name_only': True, 'override_key': 'SD:2018:H:Fisher'}),
+    (9000208, 'Peterson (Sue)', '', 'Peterson', 'Rep', {'person_id': None, 'name_only': True, 'override_key': 'SD:2019:H:Peterson (Sue)'}),
+    (9000209, 'Peterson (Sue)', '', 'Peterson', 'Rep', {'person_id': None, 'name_only': True, 'override_key': 'SD:2018:L:Peterson (Sue)'}),
+    (9000210, 'Jackson', '', 'Jackson', 'Rep', {'person_id': None, 'name_only': True, 'override_key': 'SD:2018:H:Jackson'}),
 ]
 
 
@@ -86,3 +95,14 @@ def test_a_lead_survives_the_run_that_dropped_its_line(tmp_path):
     second, _ = run(str(tmp_path), *args)
     assert set(second) == set(first)
     assert second[9000206]['kind'] == first[9000206]['kind']
+
+
+def test_a_member_in_another_chamber_or_a_roll_call_with_no_chamber_is_a_lead(tmp_path):
+    # task ID-8 step 3: Maryland's "Delegate" office, a member who moved to the Senate, a roll call placed in no chamber
+    leads, _ = run(str(tmp_path), *setup(str(tmp_path)))
+    assert leads[9000207]['politician_id'] == 'p-fisher' and 'of its chamber' in leads[9000207]['kind']
+    assert leads[9000208]['politician_id'] == 'p-speterson' and 'the other chamber' in leads[9000208]['kind']
+    assert leads[9000209]['politician_id'] == 'p-speterson' and 'no chamber placed' in leads[9000209]['kind']
+    # the other chamber is searched only when the record's own has no one, and still needs one member alone
+    assert 9000210 in leads and leads[9000210]['politician_id'] == 'p-rjackson' and 'the other chamber' in leads[9000210]['kind']
+    assert leads[9000201]['kind'].endswith('of one member of its chamber (check the roll call: a former namesake?)')  # same text as before
