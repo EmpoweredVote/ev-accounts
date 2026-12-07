@@ -1,0 +1,280 @@
+#!/usr/bin/env python3
+"""
+fetch.py — the ONLY way research scripts should download LegiScan datasets.
+
+Why this exists: on 2026-11-13 LegiScan paused our API key for repeat downloads of
+datasets that had not changed. Research scripts (gun-policy fetch_ds.sh, voting-rights
+legiscan_datasets.py) were re-downloading datasets the production weekly job
+(Render cron ev-jobs-legiscan) had already downloaded with the same key, and pulling
+whole states in bulk. Same key = LegiScan sees one customer.
+
+Rules this tool enforces:
+  1. One shared cache for every research topic: <cache>/<ST>-<session_id>/, with a
+     .legiscan.json marker holding the dataset_hash it was downloaded at.
+  2. A cached session is never downloaded again. If LegiScan's hash changed, it is still
+     skipped unless --refresh-changed is given.
+  3. Production's saved copy (bucket legiscan-datasets) is used first, with no LegiScan call.
+     If production holds the SAME version but saved no copy (anything it loaded before
+     2026-11-13), the download is refused unless
+     --allow-prod-repeat is given (consider reading production's essentials.legislative_*
+     tables instead).
+  4. getDatasetList is reused for 24 h per state (cached in <cache>/_lists/).
+  5. At most --max (default 3) dataset downloads per run, at most 10 per UTC day across
+     all runs (logged in <cache>/_downloads.log), 20 s apart.
+  6. Every API call first reserves a RESEARCH query through essentials.legiscan_take_query
+     (ev-accounts CA_0459, 2026-12-04): research stops at 1,500 a month, everyone at 9,900.
+  7. Nothing downloads without --go. Without it the tool prints what it WOULD do.
+
+usage: fetch.py <ST> [--from YEAR] [--to YEAR] [--sessions ID,ID] [--go]
+                [--max N] [--refresh-changed] [--allow-prod-repeat] [--relist]
+Prints one line per session: "<ST>-<id> <status> <path>". Never prints the key.
+
+Where it lives (2026-12-07): here in the repo, so every machine (Mac and Windows) runs the same copy. It used to
+live in the local-only workspace folder .planning/research/legiscan-cache/; the file there now forwards to this one.
+  - Keys come from backend/.env next to this script (override: LEGISCAN_ENV_FILE).
+  - The cache is LEGISCAN_CACHE if set, else <workspace>/.planning/research/legiscan-cache/datasets, where
+    <workspace> is the nearest folder above this script that has one. If neither exists, it stops and says so.
+  - Needs Python 3.12+, and psql on PATH. The bucket's tar.zst copies need zstd: Python 3.14+ has it built in;
+    otherwise `pip install zstandard` or the zstd command-line tool.
+"""
+import argparse, base64, io, json, os, subprocess, sys, tarfile, time, urllib.parse, urllib.request, zipfile
+from datetime import datetime, timezone
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent  # backend/scripts/legiscan
+ENV = os.environ.get('LEGISCAN_ENV_FILE') or str(HERE.parents[1] / '.env')
+# The first folder above this script that holds .planning/research/legiscan-cache (works from a worktree too).
+_CACHE_HOME = next((p / '.planning' / 'research' / 'legiscan-cache' for p in HERE.parents
+                    if (p / '.planning' / 'research' / 'legiscan-cache').is_dir()),
+                   HERE.parents[3] / '.planning' / 'research' / 'legiscan-cache')
+WORKSPACE_CACHE = _CACHE_HOME / 'datasets'
+CACHE = (os.environ.get('LEGISCAN_CACHE') or str(WORKSPACE_CACHE)).replace('\\', '/')
+MONTHLY_CAP, MARGIN = 10_000, 100
+DAILY_DOWNLOAD_CAP = 10
+GAP_S = 20
+LIST_TTL_S = 24 * 3600
+
+
+def env_value(name):
+    if not os.path.isfile(ENV):
+        sys.exit(f'no env file at {ENV} (set LEGISCAN_ENV_FILE)')
+    for ln in open(ENV, encoding='utf-8'):
+        if ln.startswith(name + '='):
+            return ln.split('=', 1)[1].strip().strip('"').strip("'")
+    return None
+
+
+def pg_env():
+    """libpq env vars parsed from DATABASE_URL, so the password never appears in argv."""
+    u = urllib.parse.urlparse(env_value('DATABASE_URL') or '')
+    if not u.hostname:
+        sys.exit('DATABASE_URL missing in ' + ENV)
+    e = dict(os.environ, PGHOST=u.hostname, PGPORT=str(u.port or 5432),
+             PGUSER=urllib.parse.unquote(u.username or ''), PGPASSWORD=urllib.parse.unquote(u.password or ''),
+             PGDATABASE=(u.path or '/postgres').lstrip('/') or 'postgres', PGSSLMODE='require')
+    return e
+
+
+def sql(q):
+    try:
+        r = subprocess.run(['psql', '-X', '-A', '-t', '-q', '-v', 'ON_ERROR_STOP=1', '-c', q],
+                           env=pg_env(), capture_output=True, text=True, encoding='utf-8', timeout=60)
+    except FileNotFoundError:
+        sys.exit('psql not found on PATH (install the PostgreSQL client tools)')
+    if r.returncode:
+        sys.exit('database error: ' + r.stderr.strip()[:300])
+    return [ln for ln in r.stdout.splitlines() if ln]
+
+
+def month():
+    return datetime.now(timezone.utc).strftime('%Y-%m')
+
+
+def queries_this_month():
+    rows = sql(f"select queries from essentials.legiscan_query_counter where month = '{month()}'")
+    return int(rows[0]) if rows else 0
+
+
+def take_query():
+    """Reserve one RESEARCH query before the call (ev-accounts CA_0459): research stops at 1,500 a month,
+    everyone at 9,900. The same gate as backend/src/lib/legiscan/client.ts and scripts/lib/legiscan_counted.py."""
+    rows = sql('select queries from essentials.legiscan_take_query(true)')
+    if not rows:
+        sys.exit(f'LegiScan research share (1,500 a month) or overall budget used: '
+                 f'{queries_this_month()}/{MONTHLY_CAP} overall. Stopping; no call made.')
+
+
+def api(key, **q):
+    take_query()
+    url = 'https://api.legiscan.com/?' + urllib.parse.urlencode(dict(q, key=key))
+    with urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'EmpoweredVoteBot/1.0'}),
+                                timeout=600) as r:
+        d = json.load(r)
+    if d.get('status') != 'OK':
+        # Never echo the URL: it carries the key.
+        sys.exit(f"LegiScan {q.get('op')} refused: {json.dumps(d.get('alert') or d.get('status'))[:300]}")
+    return d
+
+
+def from_production_archive(st, sid, h):
+    """Production's copy (bucket legiscan-datasets, written by ev-accounts src/lib/legiscan/archive.ts).
+    Returns the ZIP bytes, or None if production never saved this exact version. No LegiScan call."""
+    base, key = env_value('SUPABASE_URL'), env_value('SUPABASE_SERVICE_ROLE_KEY')
+    if not base or not key:
+        return None
+    # A ZIP over 45 MiB is kept as <hash>.tar.zst instead (the same files, repacked: Storage's 50 MB upload limit
+    # refused the US Congress ZIP; ev-accounts src/lib/legiscan/compactArchive.ts). Try the ZIP first.
+    for ext, magic in (('zip', b'PK'), ('tar.zst', ZSTD_MAGIC)):
+        url = f"{base.rstrip('/')}/storage/v1/object/legiscan-datasets/{st}/{sid}/{h}.{ext}"
+        # Storage needs BOTH headers for an sb_secret_ key (ev-accounts backend/src/CLAUDE.md).
+        req = urllib.request.Request(url, headers={'apikey': key, 'Authorization': f'Bearer {key}'})
+        try:
+            with urllib.request.urlopen(req, timeout=600) as r:
+                data = r.read()
+        except Exception:
+            continue
+        if data[:len(magic)] == magic:  # a 200 can still be an error page
+            return data
+    return None
+
+
+ZSTD_MAGIC = b'\x28\xb5\x2f\xfd'
+
+
+def unzstd(data):
+    try:
+        from compression import zstd  # Python 3.14+
+        return zstd.decompress(data)
+    except ImportError:
+        pass
+    try:
+        import zstandard  # pip install zstandard
+        return zstandard.ZstdDecompressor().stream_reader(io.BytesIO(data)).read()
+    except ImportError:
+        pass
+    try:
+        return subprocess.run(['zstd', '-d', '-c'], input=data, capture_output=True, check=True).stdout
+    except FileNotFoundError:
+        sys.exit('this copy is tar.zst and no zstd reader was found: use Python 3.14+, '
+                 '`pip install zstandard`, or install the zstd command-line tool')
+
+
+def read_marker(path):
+    try:
+        with open(os.path.join(path, '.legiscan.json'), encoding='utf-8') as f:
+            return json.load(f)
+    except (OSError, ValueError):
+        return None
+
+
+def downloads_today():
+    today = datetime.now(timezone.utc).strftime('%Y-%m-%d')
+    try:
+        with open(f'{CACHE}/_downloads.log', encoding='utf-8') as f:
+            return sum(1 for ln in f if ln.startswith(today))
+    except OSError:
+        return 0
+
+
+def dataset_list(key, st, relist, go):
+    os.makedirs(f'{CACHE}/_lists', exist_ok=True)
+    f = f'{CACHE}/_lists/{st}.json'
+    if os.path.exists(f) and not relist and (not go or time.time() - os.path.getmtime(f) < LIST_TTL_S):
+        with open(f, encoding='utf-8') as fh:
+            return json.load(fh), False  # a plan run never calls the API, so an old list is fine
+    if not go:
+        sys.exit(f'{st}: no cached dataset list. Re-run with --go to fetch it (1 query).')
+    lst = api(key, op='getDatasetList', state=st)['datasetlist']
+    with open(f, 'w', encoding='utf-8') as fh:
+        json.dump(lst, fh, indent=1)
+    return lst, True
+
+
+def save(path, st, d, zip_bytes, source):
+    tmp = path + '.partial'
+    if zip_bytes[:4] == ZSTD_MAGIC:  # the bucket's tar.zst form of a big dataset
+        with tarfile.open(fileobj=io.BytesIO(unzstd(zip_bytes)), mode='r:') as t:
+            t.extractall(tmp, filter='data')
+    else:
+        zipfile.ZipFile(io.BytesIO(zip_bytes)).extractall(tmp)
+    with open(f'{tmp}/.legiscan.json', 'w', encoding='utf-8') as f:
+        json.dump({'session_id': d['session_id'], 'state': st, 'dataset_hash': d['dataset_hash'],
+                   'year_start': d['year_start'], 'year_end': d['year_end'], 'source': source,
+                   'downloaded_at': datetime.now(timezone.utc).isoformat()}, f, indent=1)
+    if os.path.isdir(path):
+        os.rename(path, f'{path}.old-{int(time.time())}')
+    os.rename(tmp, path)
+
+
+def main():
+    p = argparse.ArgumentParser()
+    p.add_argument('state')
+    p.add_argument('--from', dest='yfrom', type=int, default=0, help='keep sessions ending in or after this year')
+    p.add_argument('--to', dest='yto', type=int, default=9999, help='keep sessions starting in or before this year')
+    p.add_argument('--sessions', default='', help='comma-separated session_ids (overrides years)')
+    p.add_argument('--go', action='store_true', help='actually download (default: plan only)')
+    p.add_argument('--max', type=int, default=3)
+    p.add_argument('--refresh-changed', action='store_true')
+    p.add_argument('--allow-prod-repeat', action='store_true')
+    p.add_argument('--relist', action='store_true', help='refetch getDatasetList even if <24 h old')
+    a = p.parse_args()
+    st = a.state.upper()
+    key = env_value('LEGISCAN_API_KEY')
+    if not key:
+        sys.exit('LEGISCAN_API_KEY missing in ' + ENV)
+    if not os.environ.get('LEGISCAN_CACHE') and not WORKSPACE_CACHE.parent.is_dir():
+        sys.exit(f'no cache folder: {WORKSPACE_CACHE.parent} does not exist. Set LEGISCAN_CACHE to the folder '
+                 'that holds (or should hold) the <ST>-<session_id> dataset folders.')
+    os.makedirs(CACHE, exist_ok=True)
+
+    lst, fresh = dataset_list(key, st, a.relist, a.go)
+    print(f"{st}: dataset list {'fetched (1 query)' if fresh else 'reused from cache'}, {len(lst)} sessions", file=sys.stderr)
+    ids = {int(s) for s in a.sessions.split(',') if s.strip()}
+    want = [d for d in lst if d['session_id'] in ids] if ids else \
+           [d for d in lst if d['year_end'] >= a.yfrom and d['year_start'] <= a.yto]
+
+    prod = {}
+    if want:
+        rows = sql('select legiscan_session_id, dataset_hash from essentials.legiscan_dataset_state '
+                   f"where legiscan_session_id in ({','.join(str(d['session_id']) for d in want)})")
+        prod = {int(r.split('|')[0]): r.split('|')[1] for r in rows}
+
+    budget = min(a.max, DAILY_DOWNLOAD_CAP - downloads_today())
+    done = 0
+    for d in sorted(want, key=lambda x: -x['year_start']):
+        sid, h = d['session_id'], d['dataset_hash']
+        path = f'{CACHE}/{st}-{sid}'
+        m = read_marker(path) if os.path.isdir(path) else None
+        if os.path.isdir(path) and (m is None or m.get('dataset_hash') == h or not a.refresh_changed):
+            status = 'cached' if (m is None or m.get('dataset_hash') == h) else 'cached-but-changed-upstream(skip; --refresh-changed to update)'
+            print(f'{st}-{sid} {status} {path}')
+            continue
+        if not a.go:
+            print(f'{st}-{sid} would-{"copy-from-production-or-refuse" if prod.get(sid) == h else "download"}'
+                  f'({d["year_start"]}-{d["year_end"]}) {path}')
+            continue
+        archived = from_production_archive(st, sid, h)
+        if archived is not None:
+            save(path, st, d, archived, 'production-archive')
+            print(f'{st}-{sid} copied-from-production {path}')
+            continue
+        if prod.get(sid) == h and not a.allow_prod_repeat:
+            print(f'{st}-{sid} refused-production-already-has-this-version(--allow-prod-repeat to override) -')
+            continue
+        if done >= budget:
+            print(f'{st}-{sid} deferred(run/day download cap reached) -')
+            continue
+        if done:
+            time.sleep(GAP_S)
+        save(path, st, d, base64.b64decode(
+            api(key, op='getDataset', id=sid, access_key=d['access_key'])['dataset']['zip']), 'legiscan-api')
+        with open(f'{CACHE}/_downloads.log', 'a', encoding='utf-8') as log:
+            log.write(f"{datetime.now(timezone.utc).isoformat()} {st}-{sid} {h}\n")
+        done += 1
+        print(f'{st}-{sid} downloaded {path}')
+    print(f'{st}: {done} downloaded this run; {downloads_today()}/{DAILY_DOWNLOAD_CAP} today; '
+          f'queries this month {queries_this_month()}/{MONTHLY_CAP}', file=sys.stderr)
+
+
+if __name__ == '__main__':
+    main()

@@ -44,6 +44,24 @@ roster grows), `LEGISCAN_SESSIONS=current`.
   candidates is skipped and logged, never guessed.
 - LegiScan has no Puerto Rico dataset.
 
+## Research downloads: `fetch.py`
+
+`fetch.py` is the only way research should get a LegiScan dataset. Its header lists the rules.
+It reads production's saved copy in `legiscan-datasets` first (`.zip`, or `.tar.zst` for a
+dataset over 45 MiB), and it refuses repeat downloads. Every API call is counted
+(CA_0459). With no `--go` it only prints what it would do.
+
+    python3 scripts/legiscan/fetch.py US --sessions 2199          # plan only, no LegiScan call
+    python3 scripts/legiscan/fetch.py WA --from 2023 --go --max 1
+
+- Works on Mac and Windows: Python 3.12+ and `psql` on PATH. A `.tar.zst` copy needs zstd:
+  built into Python 3.14+, else `pip install zstandard` or the `zstd` command-line tool.
+- Keys: `backend/.env` (override `LEGISCAN_ENV_FILE`). Cache: `LEGISCAN_CACHE`, else the nearest
+  `.planning/research/legiscan-cache/datasets` above the repo; it stops if it finds neither.
+- Moved here from the local-only `.planning/research/legiscan-cache/` on 2026-12-07 so every
+  machine runs the same copy; the file there forwards to this one.
+- Tests (no network, no key): `python3 -I scripts/legiscan/test_fetch.py`.
+
 ## Known limits
 - New legislators get old votes only after a `LEGISCAN_FORCE=1` run.
 - Sponsors and committees are written for new bills only; existing bills get status and
