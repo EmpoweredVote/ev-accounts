@@ -3,12 +3,17 @@
  * amendment 2026-12-07). Dry run by default. Never calls LegiScan.
  *
  *   npx tsx scripts/bill-history/openstates-merge.ts --state NV --extract <extract dir> --identifier 83 \
- *     [--no-chamber] [--out <report.json>] [--apply --rollback <file.jsonl>]
+ *     [--no-chamber] [--prior-rollback <file.jsonl>[,<file.jsonl>]] [--out <report.json>] [--apply --rollback <file.jsonl>]
  *
  *   --extract     one state's extract of the monthly Open States dump (as openstates-import.ts).
  *   --identifier  the Open States session; its crosswalk row names the LegiScan session.
  *   --no-chamber  pair roll calls without the chamber (NV, ME: LegiScan questions name none). Without it the planner
  *                 refuses a LegiScan roll call that names no chamber.
+ *   --prior-rollback  a RE-RUN on a session an earlier run merged: the earlier run(s)' rollback file(s). The plan is
+ *                 made against the original LegiScan rows (the database's plus these), so an Open States roll call paired
+ *                 last time stays paired; then only rows still in the database are deleted, and the run refuses if a row
+ *                 an earlier run deleted would now be kept (src/lib/openstates/mergeHeld.ts rebaseOnPriorDeletes).
+ *                 Without it a re-run plans against what is left and can hold back roll calls it already wrote.
  *   --out         write the full report (counts, disagreements, flagged and held-back roll calls, sponsor differences).
  *   --apply       write the plan in one transaction (src/lib/openstates/mergeHeld.ts writeMerge), read the session back
  *                 by session_id before COMMIT and after. Needs the crosswalk row held_by `openstates+legiscan`, and
@@ -24,7 +29,7 @@ import { pool } from '../../src/lib/db.js';
 import { loadCrosswalk } from '../../src/lib/openstates/crosswalk.js';
 import { jurisdictionFor } from '../../src/lib/legiscan/helpers.js';
 import { planOpenStatesImport } from '../../src/lib/openstates/billHistory.js';
-import { planMerge, writeMerge, type LsBillRow, type LsVoteRow } from '../../src/lib/openstates/mergeHeld.js';
+import { planMerge, rebaseOnPriorDeletes, writeMerge, type LsBillRow, type LsVoteRow } from '../../src/lib/openstates/mergeHeld.js';
 
 const argv = process.argv.slice(2);
 const arg = (n: string) => { const i = argv.indexOf(n); return i >= 0 ? argv[i + 1] : undefined; };
@@ -33,6 +38,7 @@ const extract = arg('--extract');
 const identifier = arg('--identifier');
 const out = arg('--out');
 const rollback = arg('--rollback');
+const priorRollback = arg('--prior-rollback')?.split(',').filter(Boolean) ?? [];
 const apply = argv.includes('--apply');
 const ignoreChamber = argv.includes('--no-chamber');
 if (!state || !extract || !identifier) {
@@ -77,17 +83,41 @@ async function main(): Promise<number> {
   const lsBills: LsBillRow[] = (await explained(q, BILLS_SQL, [sessionId])).rows.map((r) => ({
     id: String(r.id), externalId: String(r.external_id), number: String(r.number), sponsorId: (r.sponsor_id as string) ?? null, cosponsorIds: (r.cosponsors as string[]) ?? [],
   }));
-  const lsVotes: LsVoteRow[] = (await explained(q, VOTES_SQL, [sessionId])).rows.map((r) => ({
+  const toLsRow = (r: Record<string, unknown>): LsVoteRow => ({
     id: String(r.id), politicianId: String(r.politician_id), billId: String(r.bill_id), externalVoteId: String(r.external_vote_id),
-    position: String(r.position), voteDate: (r.vote_date as string) ?? null, yeaCount: Number(r.yea_count), nayCount: Number(r.nay_count),
+    position: String(r.position), voteDate: r.vote_date ? String(r.vote_date).slice(0, 10) : null, yeaCount: Number(r.yea_count), nayCount: Number(r.nay_count),
     voteQuestion: String(r.vote_question ?? ''), rollCallId: (r.roll_call_id as string) ?? null, confirmedFrom: (r.confirmed_from as string) ?? null, workedOut: (r.worked_out as boolean) ?? null,
-  }));
+  });
+  const lsNow: LsVoteRow[] = (await explained(q, VOTES_SQL, [sessionId])).rows.map(toLsRow);
+  // A re-run: add back the rows earlier runs deleted (saved whole in their rollback files), so the plan sees the original.
+  const prior: LsVoteRow[] = [];
+  for (const f of priorRollback) {
+    for (const line of fs.readFileSync(f, 'utf8').split('\n')) {
+      if (!line.trim()) continue;
+      const r = JSON.parse(line) as Record<string, unknown>;
+      if (r.session_id !== sessionId || r.source !== 'legiscan') { console.error(`refused: ${f} holds a row of another session or source (${String(r.id)})`); return 1; }
+      prior.push(toLsRow(r));
+    }
+  }
+  const nowIds = new Set(lsNow.map((r) => r.id));
+  const priorIds = new Set(prior.map((r) => r.id));
+  if (priorIds.size !== prior.length) { console.error('refused: a row appears twice in the prior rollback files'); return 1; }
+  const backAlready = prior.filter((r) => nowIds.has(r.id)).length;
+  if (backAlready) { console.error(`refused: ${backAlready} row(s) in the prior rollback files are in the database again`); return 1; }
+  const lsVotes = [...lsNow, ...prior];
+  if (prior.length) console.log(`  re-run: planned against the original LegiScan rows: ${lsNow.length} in the database + ${prior.length} from ${priorRollback.join(', ')}`);
   const before = bySource((await explained(q, COUNT_SQL, [sessionId])).rows);
   const billsBefore = bySource((await explained(q, BILL_COUNT_SQL, [sessionId])).rows);
 
+  if ((before.openstates ?? 0) > 0 && !prior.length) {
+    console.error(`refused: the session already holds ${before.openstates} Open States votes (an earlier merge). A re-run must plan ` +
+      'against the original LegiScan rows: pass the earlier run(s) rollback file(s) with --prior-rollback.');
+    return 1;
+  }
   const totalBefore = Object.values(before).reduce((a, n) => a + n, 0);
   const signed = (n: number) => `${n >= 0 ? '+' : ''}${n}`;
-  const plan = planMerge({ state: state!, osBills: osPlan.bills, osVotes: osPlan.votes, lsBills, lsVotes, ignoreChamber });
+  const fullPlan = planMerge({ state: state!, osBills: osPlan.bills, osVotes: osPlan.votes, lsBills, lsVotes, ignoreChamber });
+  const plan = prior.length ? rebaseOnPriorDeletes(fullPlan, priorIds) : fullPlan;
   const c = plan.counts;
   const flaggedBy = plan.flagged.reduce<Record<string, number>>((a, f) => ({ ...a, [f.kind]: (a[f.kind] ?? 0) + 1 }), {});
   console.log(`${state} ${identifier} (LegiScan ${cw.legiscanSessionId}, ${sessionId}) — ${apply ? 'APPLY' : 'DRY RUN (nothing written)'}${ignoreChamber ? ', no chamber' : ''}`);
@@ -96,13 +126,16 @@ async function main(): Promise<number> {
   console.log(`  sponsors filled ${plan.sponsorFills.length} · sponsor differs (LegiScan kept) ${plan.sponsorDiffers.length} · cosponsor links added ${plan.cosponsorAdds.length} (+ new bills' own)`);
   console.log(`  roll calls: LegiScan ${c.lsRollCalls} · Open States ${c.osRollCalls} · paired exact ${c.pairedExact} (collision groups ${c.collisionGroups}) · LegiScan unpaired (kept whole) ${c.lsUnpairedRollCalls}`);
   console.log(`  flagged, not paired: ${JSON.stringify(flaggedBy)} · Open States roll calls held back ${plan.heldBackOsRollCalls.length} (${c.heldBackVotes} votes)`);
-  console.log(`  member votes: LegiScan ${c.lsVotes} → deleted (Open States replaces) ${plan.lsDeletes.length} · kept ${c.lsKept} (on paired roll calls ${c.lsKeptOnPaired})`);
+  console.log(`  member votes: LegiScan ${lsNow.length}${prior.length ? ` now (+${prior.length} deleted by the earlier run)` : ''} → deleted (Open States replaces) ${plan.lsDeletes.length} · kept ${c.lsKept} (on paired roll calls ${c.lsKeptOnPaired})`);
   console.log(`                Open States written ${c.osWritten} · after ${c.after} (change ${signed(c.after - totalBefore)} on ${totalBefore} now)`);
   console.log(`  disagreements (Open States wins, LegiScan value listed): ${plan.disagreements.length} · LegiScan votes lost: 0 (asserted)`);
   if (out) {
     fs.writeFileSync(out, JSON.stringify({ state, identifier, legiscanSession: cw.legiscanSessionId, sessionId, ignoreChamber, before, billsBefore, counts: c,
       newBills: plan.newBills.map((b) => ({ id: b.externalId, number: b.number })), sponsorFills: plan.sponsorFills.length, sponsorDiffers: plan.sponsorDiffers,
       cosponsorAdds: plan.cosponsorAdds.length, disagreements: plan.disagreements, flagged: plan.flagged, heldBack: plan.heldBackOsRollCalls,
+      priorRollback, priorDeleted: prior.length,
+      lsNowByPid: lsNow.reduce<Record<string, number>>((m, r) => ({ ...m, [r.politicianId]: (m[r.politicianId] ?? 0) + 1 }), {}),
+      lsKeptByPid: (() => { const del = new Set(plan.lsDeletes); return lsNow.filter((r) => !del.has(r.id)).reduce<Record<string, number>>((m, r) => ({ ...m, [r.politicianId]: (m[r.politicianId] ?? 0) + 1 }), {}); })(),
       osWrittenByPid: plan.osWrites.reduce<Record<string, number>>((a, w) => ({ ...a, [w.vote.politicianId]: (a[w.vote.politicianId] ?? 0) + 1 }), {}),
     }, null, 1));
     console.log(`  wrote ${out}`);

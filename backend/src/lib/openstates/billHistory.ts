@@ -178,7 +178,46 @@ export function sessionsBeforeLegiscan(rows: CrosswalkRow[], state: string): str
 }
 
 const year = (d: string | null): number | null => (d && /^\d{4}/.test(d) ? Number(d.slice(0, 4)) : null);
-const day = (d: string | null): string | null => (d ? parseIsoDate(d.slice(0, 10)) : null);
+
+/**
+ * Each state's IANA time zone. A state split across two zones takes its capital's (ND America/Chicago for Bismarck,
+ * ID America/Boise, FL/KY/MI eastern, KS/NE/SD/TN/TX central, OR pacific, AK America/Juneau).
+ */
+export const STATE_ZONES: Record<string, string> = {
+  AL: 'America/Chicago', AK: 'America/Juneau', AZ: 'America/Phoenix', AR: 'America/Chicago', CA: 'America/Los_Angeles',
+  CO: 'America/Denver', CT: 'America/New_York', DE: 'America/New_York', DC: 'America/New_York', FL: 'America/New_York',
+  GA: 'America/New_York', HI: 'Pacific/Honolulu', ID: 'America/Boise', IL: 'America/Chicago',
+  IN: 'America/Indiana/Indianapolis', IA: 'America/Chicago', KS: 'America/Chicago', KY: 'America/New_York',
+  LA: 'America/Chicago', ME: 'America/New_York', MD: 'America/New_York', MA: 'America/New_York', MI: 'America/Detroit',
+  MN: 'America/Chicago', MS: 'America/Chicago', MO: 'America/Chicago', MT: 'America/Denver', NE: 'America/Chicago',
+  NV: 'America/Los_Angeles', NH: 'America/New_York', NJ: 'America/New_York', NM: 'America/Denver', NY: 'America/New_York',
+  NC: 'America/New_York', ND: 'America/Chicago', OH: 'America/New_York', OK: 'America/Chicago', OR: 'America/Los_Angeles',
+  PA: 'America/New_York', RI: 'America/New_York', SC: 'America/New_York', SD: 'America/Chicago', TN: 'America/Chicago',
+  TX: 'America/Chicago', UT: 'America/Denver', VT: 'America/New_York', VA: 'America/New_York', WA: 'America/Los_Angeles',
+  WV: 'America/New_York', WI: 'America/Chicago', WY: 'America/Denver', PR: 'America/Puerto_Rico', US: 'America/New_York',
+};
+
+const UTC_STAMP = /^\d{4}-\d{2}-\d{2}T(\d{2}):(\d{2})(?::(\d{2})(?:\.\d+)?)?(?:[Zz]|[+-]00:?00)$/;
+
+/**
+ * An Open States date or timestamp → the date it was in the state. Some states (UT, ND, OH, NV) store a vote's time in
+ * UTC (`2026-03-06T02:50:26+00:00`), so its first 10 characters put an evening vote on the next day. A UTC timestamp is
+ * converted to the state's own zone; a bare date, a UTC midnight-in-a-US-zone stamp, or a timestamp already written
+ * with a local offset (`2024-02-01T23:30:00-05:00`, IN), keeps the date it was written with.
+ */
+export function localDay(d: string | null, state: string): string | null {
+  if (!d) return null;
+  const m = UTC_STAMP.exec(d);
+  // A UTC time exactly on the hour from 04:00 to 10:00 is midnight in a US zone: a plain date written as a timestamp
+  // (WA/ME/OH bills at 04:00/05:00 = midnight Eastern, NV at 07:00/08:00 = midnight Pacific). Its written date is the date.
+  const midnightSomewhere = m && Number(m[1]) >= 4 && Number(m[1]) <= 10 && m[2] === '00' && (m[3] ?? '00') === '00';
+  if (!m || midnightSomewhere) return parseIsoDate(d.slice(0, 10));
+  const zone = STATE_ZONES[state];
+  if (!zone) throw new Error(`no time zone for state ${state}`);
+  const t = new Date(d);
+  if (Number.isNaN(t.getTime())) return null;
+  return parseIsoDate(new Intl.DateTimeFormat('en-CA', { timeZone: zone, year: 'numeric', month: '2-digit', day: '2-digit' }).format(t));
+}
 
 /** A bill's status from its action classifications (Open States' own vocabulary), newest meaning first. */
 export function statusFromActions(classes: Set<string>, passed: boolean): string {
@@ -227,6 +266,7 @@ export async function planOpenStatesImport(opts: PlanOptions): Promise<SessionPl
   const { state, extractDir, crosswalk, query } = opts;
   if (!STATE_NAMES[state]) throw new Error(`unknown state ${state}`);
   const jurisdiction = jurisdictionFor(state);
+  const day = (d: string | null): string | null => localDay(d, state);
   const file = (t: keyof typeof TABLES) => path.join(extractDir, `${t}.tsv`);
   const rows = (t: keyof typeof TABLES) => readCopyTsv(file(t), TABLES[t]);
 

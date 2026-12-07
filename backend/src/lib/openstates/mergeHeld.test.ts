@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import type { BillPlan, VotePlan } from './billHistory.js';
-import { aliasNumber, mergeBillKey, planMerge, type LsBillRow, type LsVoteRow } from './mergeHeld.js';
+import { aliasNumber, mergeBillKey, planMerge, rebaseOnPriorDeletes, type LsBillRow, type LsVoteRow } from './mergeHeld.js';
 
 const osBill = (id: string, number: string, extra: Partial<BillPlan> = {}): BillPlan => ({
   externalId: id, number, title: number, summary: null, rawStatus: null, statusLabel: 'x', introducedAt: null, passedAt: null,
@@ -103,5 +103,48 @@ describe('planMerge', () => {
       osVotes: [osVote('ocd-v1', 'ocd-1', 'HB 1', 'A', 'yea', { yeaCount: 1 })],
       lsVotes: [lsVote('legiscan-1', 'b1', 'A', 'yea', { yeaCount: 1, rollCallId: 'rc' })],
     })).toThrow(/refusing to delete/);
+  });
+});
+
+describe('rebaseOnPriorDeletes (a re-run planned against the original LegiScan rows)', () => {
+  // A re-run must plan against what LegiScan held before the first merge (the rows still in the database plus the
+  // first run's rollback file). Planned against the rows left over, an Open States roll call paired last time looks
+  // unpaired, can be held back, and its rows would no longer match the plan (measured 2026-12-07: UT 2026, 130 roll calls).
+  const base = () => {
+    const ls = [lsVote('legiscan-1', 'b1', 'A', 'yea'), lsVote('legiscan-1', 'b1', 'B', 'yea'), lsVote('legiscan-1', 'b1', 'C', 'yea'),
+      lsVote('legiscan-2', 'b1', 'A', 'yea', { voteDate: '2025-03-05' }), lsVote('legiscan-2', 'b1', 'B', 'yea', { voteDate: '2025-03-05' })];
+    const plan = planMerge({
+      state: 'OH', ignoreChamber: false, osBills: [osBill('ocd-1', 'HB 1')], lsBills: [lsBill('b1', 'HB 1')],
+      osVotes: [osVote('ocd-v1', 'ocd-1', 'HB 1', 'A', 'yea'), osVote('ocd-v1', 'ocd-1', 'HB 1', 'B', 'yea'),
+        osVote('ocd-v2', 'ocd-1', 'HB 1', 'A', 'yea', { voteDate: '2025-03-05' }), osVote('ocd-v2', 'ocd-1', 'HB 1', 'B', 'yea', { voteDate: '2025-03-05' })],
+      lsVotes: ls,
+    });
+    return { ls, plan };
+  };
+  it('deletes only rows still in the database, and counts what is left', () => {
+    const { ls, plan } = base();
+    expect(plan.lsDeletes).toHaveLength(4); // A, B on both roll calls; C stays
+    const prior = new Set([ls[0].id, ls[1].id]); // the first run deleted A and B on legiscan-1
+    const r = rebaseOnPriorDeletes(plan, prior);
+    expect(r.lsDeletes.sort()).toEqual([ls[3].id, ls[4].id].sort());
+    expect(r.counts.lsKept).toBe(1); // C
+    expect(r.counts.after).toBe(1 + 4);
+    expect(r.priorDeleted).toBe(2);
+  });
+  it('refuses when a row the first run deleted would now be kept (it would need restoring)', () => {
+    const { ls, plan } = base();
+    expect(() => rebaseOnPriorDeletes(plan, new Set([ls[2].id]))).toThrow(/restor/);
+  });
+  it('lists only disagreements on rows still in the database', () => {
+    const { ls } = base();
+    const plan = planMerge({
+      state: 'OH', ignoreChamber: false, osBills: [osBill('ocd-1', 'HB 1')], lsBills: [lsBill('b1', 'HB 1')],
+      osVotes: [osVote('ocd-v1', 'ocd-1', 'HB 1', 'A', 'nay', { yeaCount: 1, nayCount: 1 }), osVote('ocd-v1', 'ocd-1', 'HB 1', 'B', 'yea', { yeaCount: 1, nayCount: 1 })],
+      lsVotes: [lsVote('legiscan-9', 'b1', 'A', 'yea', { yeaCount: 1, nayCount: 1 }), lsVote('legiscan-9', 'b1', 'B', 'nay', { yeaCount: 1, nayCount: 1 })],
+    });
+    expect(plan.disagreements).toHaveLength(2);
+    const r = rebaseOnPriorDeletes(plan, new Set([plan.disagreements[0].lsRowId]));
+    expect(r.disagreements.map((d) => d.politicianId)).toEqual([plan.disagreements[1].politicianId]);
+    expect(ls).toBeTruthy();
   });
 });
