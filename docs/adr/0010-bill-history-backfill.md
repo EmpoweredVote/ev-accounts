@@ -27,6 +27,12 @@ status: accepted
 > holder lacks. Every load is gated by a second source, chosen in a ruled order, and any disagreement stops that
 > session until the legislature's own page settles it. See § 4, "Loading a legislature's roll calls".
 
+> **Amended 2026-12-07 (Chris Andrews, task 35 item 2): Open States is the base of every session; LegiScan
+> supplements it.** LegiScan adds only what Open States lacks: committee roll calls, and members' votes missing
+> from an Open States roll call. This replaces "a session belongs to exactly one source" (§ 3). The ruling "a swap
+> never loses data we hold" (2026-12-05) still stands. See § 3a. Details decided the same day (Chris: keep the LegiScan
+> bill rows and their tags; the proposals otherwise as written).
+
 # Bill history from Open States: where it lives and how it meets LegiScan
 
 Season 3 research needs each sitting state legislator's record for as long as they have served. The
@@ -38,7 +44,7 @@ and they sometimes disagree. This record says where the history goes, how a bill
 recognised in the other, which source wins, and how votes reach the right person.
 
 We decided: **the history goes into the existing tables with `source = 'openstates'`; a session belongs
-to exactly one source; Open States is the preferred source and LegiScan fills only what it lacks;
+to exactly one source** (superseded 2026-12-07: Open States is every session's base and LegiScan supplements it, § 3a)**; Open States is the preferred source and LegiScan fills only what it lacks;
 the two never mix inside one session; votes and sponsors attach only through a trusted
 Open States person id; former members we do not hold are not stored; party is never read.**
 
@@ -178,6 +184,77 @@ reader never has to choose between two copies of one bill or one vote.
   (§ 7).
 - Cosponsor rows have no `source` column. They take their source from their bill. Each importer writes
   cosponsors only on its own bills, so the bill is a reliable record of where a cosponsor row came from.
+
+## 3a. Open States base, LegiScan supplement (amendment 2026-12-07)
+
+**Rule (decided, Chris Andrews, 2026-12-07).** For state bill history, Open States is the base of every session.
+LegiScan adds only what Open States lacks:
+
+- **committee roll calls** (and any other roll call Open States does not hold), and
+- **members' votes missing from an Open States roll call** (a member Open States prints with no person id, or
+  leaves out).
+
+This replaces "a session belongs to exactly one source" and "the two never mix inside one session" (§ 3). It does
+not replace "a swap never loses data we hold": every LegiScan roll call and member vote of a session must still be
+in the database after it moves to this rule. Open States still never reads party (§ 6), and every person still
+attaches through a trusted id (§ 5).
+
+Why: the overlap checks show neither source is complete. In WA 2023-24 (Task 3.2) LegiScan holds 3,463 committee
+votes Open States lacks; Open States holds 87 floor votes and 7 members' votes LegiScan lacks. In the 8 sessions of
+task 35 item 2 (dry run, 2026-12-07, table below), only one session could move to Open States alone without losing a
+vote; under this rule all 8 can, and 7 of them gain votes.
+
+### Details (decided 2026-12-07)
+
+Chris Andrews, 2026-12-07: keep the LegiScan bill rows and their tags; otherwise the proposals as written. Where a
+proposal left a question open, the answer below is the conservative one, chosen so the no-loss rule holds by
+construction; Chris can overrule it. Carried out by `scripts/bill-history/openstates-merge.ts`
+(`src/lib/openstates/mergeHeld.ts`).
+
+1. **Matching roll calls.** Only the exact pass of `rollCallPairing.ts` pairs (bill key + date + chamber + yea and nay
+   totals; a collision is paired by fewest member disagreements and reported). A looser candidate (same totals within
+   3 days, or same date with other totals) is **listed, not paired**: the Open States roll call is held back and the
+   LegiScan copy stays whole. So does any unpaired Open States roll call within 3 days of an unpaired LegiScan roll
+   call of the same bill (a possible second copy). A wrong pair could delete a real roll call; a held-back one only
+   delays a gain. Where LegiScan names no chamber (NV, ME), pairing runs without it (`--no-chamber`).
+2. **Disagreements.** Open States wins. The LegiScan row is deleted (saved whole in the run's rollback file) and the
+   value is listed in the run's report. Not settled one by one before a load.
+3. **Bills.** The cross-source key of § 2, with a per-state alias that must pair one to one (the merge refuses
+   otherwise). Nevada: Open States `AB 160-82` = LegiScan `AB160A` (a bill carried over from the previous session).
+   **The LegiScan bill row stays the one row** (Chris): its subject tags, record class, question links and queue rows
+   hang off its id, `ON DELETE CASCADE`, so it is never deleted. Open States votes point at it. An Open States bill
+   with no LegiScan twin is inserted with `source = 'openstates'` into the same session. Primary sponsor: a null
+   LegiScan `sponsor_id` is filled from Open States; a different one is kept and listed. Missing cosponsor links are
+   added.
+4. **Person ids.** Unchanged (§ 5). Open States rows through trusted `openstates` ids; LegiScan rows through trusted
+   `legiscan` ids. A LegiScan member vote on a paired roll call is deleted only when the same politician has an Open
+   States vote on it; otherwise it stays as the supplement.
+5. **The weekly LegiScan job.** Add only what is missing, never overwrite. **Not built yet:** until it is, the
+   crosswalk value `openstates+legiscan` makes the weekly refresh and `legiscan-member-fill` skip the session (as for
+   `openstates`), because a plain reload would re-create the LegiScan rows the merge deleted. The disk loader and the
+   legislature loader refuse such a session too.
+6. **The current session.** LegiScan leads while a session is live (§ 3). After it closes and a monthly dump holds
+   it, it moves to this rule.
+7. **The 2023–26 sessions we hold from LegiScan.** One session at a time, each on Chris's yes: dry run (0 LegiScan
+   votes lost, asserted), rollback file, one transaction, read back by `session_id` before and after COMMIT, crosswalk
+   row `openstates+legiscan`. No migration file: the rollback file and the index log carry the record.
+
+### Dry run under this rule: the 8 sessions of task 35 item 2 (2026-12-07)
+
+`openstates-merge.ts` dry runs. Member votes for people we hold. Work files: `.planning/research/bill-history/35-os/merge/`.
+
+| LegiScan session | Today | LegiScan rows replaced | LegiScan rows kept | Open States written | After | Change | Held back (Open States votes) | Disagree |
+|---|---|---|---|---|---|---|---|---|
+| UT 2137 (2025) | 57,438 | 0 | 57,438 | 0 | 57,438 | 0 | 0 | 0 |
+| UT 2214 (2026) | 59,339 | 39,421 | 19,918 | 75,287 | 95,205 | +35,866 | 316 roll calls (14,750) | 0 |
+| NV 1981 (2023) | 21,598 | 17,937 | 3,661 | 29,945 | 33,606 | +12,008 | 1 (16) | 0 |
+| NV 2144 (2025) | 22,621 | 22,620 | 1 | 38,574 | 38,575 | +15,954 | 1 (20) | 0 |
+| OH 2033 | 30,292 | 27,834 | 2,458 | 79,831 | 82,289 | +51,997 | 51 (2,408) | 0 |
+| ND 1848 | 118,684 | 102,636 | 16,048 | 107,414 | 123,462 | +4,778 | 82 (5,206) | 10 |
+| ME 2013 | 73,503 | 69,957 | 3,546 | 74,519 | 78,065 | +4,562 | 18 (1,963) | 0 |
+| ME 2181 | 140,129 | 121,281 | 18,848 | 128,385 | 147,233 | +7,104 | 0 | 0 |
+
+UT 2137 stays `legiscan`: Open States holds no roll call for it, and the le.utah.gov loader (task 33) needs it.
 
 ## 4. The `source` values
 
