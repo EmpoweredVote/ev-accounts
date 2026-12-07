@@ -1,7 +1,10 @@
+import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { describe, expect, it } from 'vitest';
-import { pgArray, planOpenStatesImport, sessionsBeforeLegiscan, statusFromActions, TABLES, type SessionPlan } from './billHistory.js';
+import { localDay, pgArray, planOpenStatesImport, STATE_ZONES, sessionsBeforeLegiscan, statusFromActions, TABLES, type SessionPlan } from './billHistory.js';
+import { STATE_NAMES } from '../legiscan/helpers.js';
 import { legiscanSessionsHandedToOpenStates, loadCrosswalk, parseCrosswalk } from './crosswalk.js';
 import { unescapeCopy } from './copyTsv.js';
 
@@ -236,5 +239,56 @@ describe('unescapeCopy', () => {
     expect(unescapeCopy('\\N')).toBeNull();
     expect(unescapeCopy('a\\tb\\nc\\\\d')).toBe('a\tb\nc\\d');
     expect(unescapeCopy('plain')).toBe('plain');
+  });
+});
+
+describe('localDay (Open States timestamps → the state\'s own date)', () => {
+  // UT, ND and OH store a vote's time in UTC, so an evening vote read as its first 10 characters lands a day late
+  // (measured 2026-12-07: UT 2026 313 roll calls, ND 68th 63, OH 135th 1, all Open States = LegiScan + 1 day).
+  it('turns a UTC evening timestamp into the local date', () => {
+    expect(localDay('2026-03-06T02:50:26+00:00', 'UT')).toBe('2026-03-05'); // 19:50 MST on the 5th
+    expect(localDay('2023-04-28T04:10:00+00:00', 'ND')).toBe('2023-04-27'); // 23:10 CDT on the 27th (Bismarck)
+    expect(localDay('2024-06-27T03:30:00Z', 'OH')).toBe('2024-06-26');       // 23:30 EDT on the 26th
+  });
+  it('leaves a daytime UTC timestamp on the same date', () => {
+    expect(localDay('2026-03-05T18:00:00+00:00', 'UT')).toBe('2026-03-05');
+  });
+  it('leaves a date written as midnight in a US zone (in UTC) on its written date', () => {
+    // Measured 2026-12-07 in the 2026-11 extracts: WA and ME bill dates at exactly 04:00/05:00 UTC (midnight Eastern),
+    // NV at 07:00/08:00 (midnight Pacific), OH at 04:00/05:00. Converting them would move every WA bill a day back.
+    expect(localDay('2019-01-20T05:00:00+00:00', 'WA')).toBe('2019-01-20');
+    expect(localDay('2019-06-20T04:00:00+00:00', 'WA')).toBe('2019-06-20');
+    expect(localDay('2025-03-10T07:00:00+00:00', 'NV')).toBe('2025-03-10');
+    expect(localDay('2024-01-10T05:00:00+00:00', 'OH')).toBe('2024-01-10');
+  });
+  it('leaves a date with no time unchanged', () => {
+    expect(localDay('2026-03-06', 'UT')).toBe('2026-03-06');
+  });
+  it('leaves a timestamp that already carries a local offset unchanged', () => {
+    expect(localDay('2024-02-01T23:30:00-05:00', 'IN')).toBe('2024-02-01');
+    expect(localDay('2023-04-27T23:10:00-05:00', 'ND')).toBe('2023-04-27');
+  });
+  it('rejects what is not a date, as before', () => {
+    expect(localDay(null, 'UT')).toBeNull();
+    expect(localDay('2026-02-30', 'UT')).toBeNull();
+    expect(localDay('soon', 'UT')).toBeNull();
+  });
+  it('has a time zone for every state the importer knows, and each is a real IANA zone', () => {
+    for (const st of Object.keys(STATE_NAMES)) {
+      expect(STATE_ZONES[st], st).toBeTruthy();
+      expect(() => new Intl.DateTimeFormat('en-CA', { timeZone: STATE_ZONES[st] })).not.toThrow();
+    }
+  });
+  it('the planner gives a roll call its local date', async () => {
+    const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'os-localday-'));
+    for (const f of fs.readdirSync(FIXTURE)) fs.copyFileSync(path.join(FIXTURE, f), path.join(dir, f));
+    const ve = path.join(dir, 'voteevent.tsv');
+    const before = fs.readFileSync(ve, 'utf8');
+    const after = before.replace('\t2019-03-01\tpass\tocd-bill/b1', '\t2019-03-02T02:50:26+00:00\tpass\tocd-bill/b1');
+    expect(after).not.toBe(before); // the tamper applied
+    fs.writeFileSync(ve, after);
+    const [p] = await planOpenStatesImport({ state: 'WA', extractDir: dir, sessions: ['2019-2020'], crosswalk: parseCrosswalk(CROSSWALK), query: fakeQuery().query });
+    expect(p.votes.length).toBeGreaterThan(0);
+    expect(new Set(p.votes.map((v) => v.voteDate))).toEqual(new Set(['2019-03-01'])); // 18:50 PST on the 1st
   });
 });

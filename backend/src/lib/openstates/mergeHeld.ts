@@ -211,6 +211,27 @@ export function planMerge(inp: MergeInput): MergePlan {
   };
 }
 
+/**
+ * A re-run on a session an earlier run already merged. The plan must be made against the ORIGINAL LegiScan rows (those
+ * in the database now plus the earlier run's rollback file), never against what is left: with its LegiScan partner
+ * deleted, an Open States roll call paired last time looks unpaired, may be held back, and the rows it wrote would no
+ * longer match the plan. This turns such a plan into the writes still to do: delete only rows still in the database,
+ * and refuse if a row the earlier run deleted would now be kept (the merge never restores; that is a manual repair).
+ */
+export function rebaseOnPriorDeletes(plan: MergePlan, priorDeleted: Set<string>): MergePlan & { priorDeleted: number } {
+  const planned = new Set(plan.lsDeletes);
+  const notPlanned = [...priorDeleted].filter((id) => !planned.has(id));
+  if (notPlanned.length) {
+    throw new Error(`${notPlanned.length} LegiScan row(s) an earlier run deleted would now be kept; they would need restoring from its rollback file (e.g. ${notPlanned.slice(0, 3).join(', ')})`);
+  }
+  const lsDeletes = plan.lsDeletes.filter((id) => !priorDeleted.has(id));
+  const lsKept = plan.counts.lsVotes - priorDeleted.size - lsDeletes.length;
+  return {
+    ...plan, lsDeletes, disagreements: plan.disagreements.filter((d) => !priorDeleted.has(d.lsRowId)), priorDeleted: priorDeleted.size,
+    counts: { ...plan.counts, lsKept, after: lsKept + plan.counts.osWritten },
+  };
+}
+
 // ---------------------------------------------------------------------------------------------------------------
 // Writer. Runs inside the caller's transaction. Changes only: new Open States bills (and their cosponsors, subjects,
 // queue rows), null LegiScan sponsor_ids it fills, missing cosponsor links, Open States vote rows, and the deletion of
