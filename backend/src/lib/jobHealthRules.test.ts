@@ -398,7 +398,7 @@ describe('rule (j): member-id health counts that rose (ops.job_run_log job=membe
 });
 
 describe('rule (k): dataset copies missing from the legiscan-datasets bucket (ops.legiscan_archive_gaps, CA_0576)', () => {
-  // now = 2026-10-26T13:00Z in this file; ARCHIVE_SINCE is 2026-11-13, so these tests use their own clock.
+  // now = 2026-10-26T13:00Z in this file, before the hold existed (HOLD_SINCE), so these tests use their own clock.
   const now2 = new Date('2026-12-08T12:00:00Z');
   const base2 = { ...base, now: now2 };
   const gap = (over: Partial<ArchiveGap> = {}): ArchiveGap => ({
@@ -409,13 +409,22 @@ describe('rule (k): dataset copies missing from the legiscan-datasets bucket (op
     lastError: '413: Payload too large', bytes: 66_000_000, ...over,
   });
 
-  it('a recent copy that was lost (not held) raises exactly one problem naming the dataset', () => {
-    const problems = evaluate({ ...base2, archiveGaps: [gap()] });
+  // A copy lost after the hold went live means the hold itself failed: that is the action.
+  const afterHold = new Date('2026-12-13T14:27:41Z');
+  const now3 = new Date('2026-12-14T13:00:00Z');
+
+  it('a copy lost after the hold went live raises exactly one problem, naming the dataset and the action', () => {
+    const problems = evaluate({ ...base2, now: now3, archiveGaps: [gap({ importedAt: afterHold })] });
     expect(problems).toHaveLength(1);
     expect(problems[0].job).toBe('ev-jobs-legiscan (dataset copies)');
     expect(problems[0].what).toMatch(/federal session 2199/);
-    expect(problems[0].what).toMatch(/not held/);
-    expect(problems[0].since).toEqual(new Date('2026-12-06T14:27:41Z'));
+    expect(problems[0].what).toMatch(/hold did not keep it/);
+    expect(problems[0].since).toEqual(afterHold);
+  });
+
+  it('a copy lost before the hold existed (US 2199 on 2026-12-06) is backlog: nothing to do, so no email', () => {
+    expect(evaluate({ ...base2, archiveGaps: [gap()] })).toEqual([]);
+    expect(archiveBacklog([gap()], now2)).toBe(1);
   });
 
   it('no gaps and an empty hold raise none', () => {
@@ -435,10 +444,11 @@ describe('rule (k): dataset copies missing from the legiscan-datasets bucket (op
   });
 
   it('a lost copy older than the alert window, or imported before saving began, is backlog: no problem, but counted', () => {
-    const old = gap({ importedAt: new Date('2026-11-20T14:00:00Z') });
+    const old = gap({ importedAt: new Date('2026-12-13T14:00:00Z') }); // after the hold, but past the window below
     const pre = gap({ sessionId: 2008, importedAt: new Date('2026-10-08T00:00:00Z') });
-    expect(evaluate({ ...base2, archiveGaps: [old, pre] })).toEqual([]);
-    expect(archiveBacklog([old, pre, gap(), gap({ held: true })], now2)).toBe(2);
+    const later = new Date('2026-12-25T00:00:00Z');
+    expect(evaluate({ ...base2, now: later, archiveGaps: [old, pre] })).toEqual([]);
+    expect(archiveBacklog([old, pre, gap(), gap({ held: true })], later)).toBe(3);
   });
 
   it('a hold near its cap raises one problem', () => {
