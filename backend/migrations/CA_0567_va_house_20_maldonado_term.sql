@@ -79,7 +79,9 @@
 -- DRIFT (offices_missing_terms, total / flagged / unflagged): 264 / 29 / 235 read 2026-12-06. Unchanged by this file.
 --   V5 compares with the values read inside this transaction before any write, not with these numbers.
 --
--- STATUS: written 2026-12-06, not applied.
+-- STATUS: APPLIED to prod 2026-12-07 00:39Z (scripts/apply-migration-file.mjs, after merging master). Read back the same
+--   minute: House 20 holds Maldonado 2024-01-10..2026-05-31 (elected, resigned) and Vásquez Luna from 2026-11-05;
+--   office_holders_as_of(2025-06-01) = Maldonado, 2026-08-01 = nobody; drift 264 / 29 / 235.
 --
 -- ROLLBACK: delete the office_terms row and then the politician row whose source ends 'CA_0567'.
 --
