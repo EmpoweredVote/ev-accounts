@@ -38,6 +38,14 @@ roster grows), `LEGISCAN_SESSIONS=current`.
   (`src/lib/legiscan/compactArchive.ts`, migration CA_0573): Storage's project-wide 50 MB upload
   limit refused the US Congress ZIP (≥ 63.5 MiB), which repacks to about 6 MiB. Unpack with
   `zstd -d -c <file> | tar -x`; research's `fetch.py` reads both forms.
+- 🔴 **A refused save is never retried by downloading again** (that is the repeat download that got
+  the key paused). Instead (migration CA_0576, `src/lib/legiscan/archive.ts`): the upload is tried up
+  to 3 times for a brief failure (network, 5xx, 429); a ZIP still refused is kept in
+  `ops.legiscan_archive_hold` (capped at 256 MiB); every `legiscan` run first saves each held ZIP to the
+  bucket and deletes it from the hold. Nobody has to do anything; fix the cause of a lasting refusal and
+  the next run saves it. job-health rule (k) reads `ops.legiscan_archive_gaps()` (every imported dataset
+  with no copy in the bucket) daily. `fetch.py` also saves a dataset research downloads from LegiScan to
+  the bucket (up to 45 MiB), so that version is never downloaded again by anyone.
 - Data is CC BY 4.0. Pages showing it must credit LegiScan (`essentials`
   `LegiScanAttribution.jsx`). Never read or store a legislator's party.
 - Legislators are matched by name inside their own state only. A name with 2 or more

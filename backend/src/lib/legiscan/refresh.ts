@@ -24,12 +24,13 @@
  * On 2026-11-22 and 2026-11-29 every state failed and only Render's failure email said so.
  * The row also counts the dataset copies saved to the legiscan-datasets bucket (archive.ts): `archive_saved`,
  * `archive_failed` and `archive_failed_datasets` (`<ST> <session_id>`). job-health rule (k) names each failed one.
- * A refused save never fails the run.
+ * A refused save never fails the run: the ZIP is held in our database, and the next run saves it first (`held_saved`,
+ * `held_still`). It is never downloaded from LegiScan again.
  */
 import { pool } from '../db.js';
 import { MONTHLY_QUERY_CAP, readQueriesThisMonth, useProductionShare } from './client.js';
 import { STATE_NAMES, type SessionLabel } from './helpers.js';
-import { archiveMetrics, newArchiveTally } from './archive.js';
+import { archiveMetrics, drainHeld, newArchiveTally } from './archive.js';
 import { emptyResult, importState, statesWithLegislators } from './importer.js';
 import { legiscanSessionsHandedToOpenStates, loadCrosswalk } from '../openstates/crosswalk.js';
 
@@ -61,6 +62,9 @@ export async function runLegiscanRefresh(): Promise<ReturnType<typeof emptyResul
   let loaded = 0;
   // Shared by every state, so a state that throws after its save failed still has the failure counted.
   const archiveTally = newArchiveTally();
+  // First, save any dataset a past run downloaded but the bucket refused (held in ops.legiscan_archive_hold, CA_0576).
+  // From our database, never from LegiScan.
+  const held = dryRun ? { saved: [], stillHeld: [] } : await drainHeld();
 
   for (const state of states) {
     try {
@@ -90,6 +94,7 @@ export async function runLegiscanRefresh(): Promise<ReturnType<typeof emptyResul
       states: states.length, loaded, failed_states: failed,
       sessions_unchanged: total.sessionsSkipped, bills: total.bills, votes: total.votes,
       queries_this_month: used, ...archiveMetrics(archiveTally),
+      held_saved: held.saved, held_still: held.stillHeld,
     });
   }
   console.info(

@@ -38,8 +38,9 @@ import {
   evaluate,
   LEGISCAN_EMPTY_RUNS,
   formatProblemLine,
-  archiveRunFrom,
-  type ArchiveRun,
+  archiveBacklog,
+  type ArchiveGap,
+  type HeldDataset,
   type FecCoverageRow,
   type HttpRow,
   type LegiscanRunRow,
@@ -262,29 +263,42 @@ export async function runJobHealthCheck(): Promise<JobHealthResult> {
     examples: r.metrics.health?.examples ?? {},
   }));
 
-  // Rule (k): the newest run of each step that saves LegiScan datasets. Two index reads (job, finished_at DESC).
-  const archiveRuns: ArchiveRun[] = [];
-  for (const job of ['legiscan', 'federal-votes']) {
-    const row = (
-      await pool.query<{ finished_at: Date; metrics: Record<string, unknown> }>(
-        `SELECT finished_at, metrics FROM ops.job_run_log WHERE job = $1 ORDER BY finished_at DESC LIMIT 1`,
-        [job],
+  // Rule (k): imported LegiScan datasets with no copy in the bucket, and the hold (CA_0576). Both small. A failed read
+  // is reported as a problem, never skipped.
+  let archiveGaps: ArchiveGap[] = [];
+  let archiveHeld: HeldDataset[] = [];
+  let archiveCheckError: string | undefined;
+  try {
+    archiveGaps = (
+      await pool.query<{ jurisdiction: string; session_id: number; dataset_hash: string; imported_at: Date; held: boolean }>(
+        `SELECT jurisdiction, session_id, dataset_hash, imported_at, held FROM ops.legiscan_archive_gaps()`,
       )
-    ).rows[0];
-    if (row) archiveRuns.push(archiveRunFrom(job, row.finished_at, row.metrics));
+    ).rows.map((r) => ({ jurisdiction: r.jurisdiction, sessionId: r.session_id, hash: r.dataset_hash, importedAt: r.imported_at, held: r.held }));
+    archiveHeld = (
+      await pool.query<{ state: string; session_id: number; dataset_hash: string; held_at: Date; attempts: number; last_error: string | null; zip_bytes: number }>(
+        `SELECT state, session_id, dataset_hash, held_at, attempts, last_error, zip_bytes FROM ops.legiscan_archive_hold ORDER BY held_at`,
+      )
+    ).rows.map((r) => ({
+      state: r.state, sessionId: r.session_id, hash: r.dataset_hash, heldAt: r.held_at, attempts: r.attempts, lastError: r.last_error, bytes: r.zip_bytes,
+    }));
+  } catch (err) {
+    archiveCheckError = (err as Error).message;
   }
 
   const resendKey = await probeResendKey();
   if (resendKey.state === 'unknown') console.warn(`[job-health] could not tell whether Resend accepts the key: ${resendKey.detail}`);
 
-  const problems = evaluate({ now, pgCron, proofs, http, stranded, fecCoverage, plausibility, queue, resendKey, legiscanRuns, memberIdHealthRuns, archiveRuns, staleOverrideMinutes });
+  const problems = evaluate({ now, pgCron, proofs, http, stranded, fecCoverage, plausibility, queue, resendKey, legiscanRuns, memberIdHealthRuns, archiveGaps, archiveHeld, archiveCheckError, staleOverrideMinutes });
   const lines = problems.map((p) => formatProblemLine(p, now));
   console.info(
     `[job-health] checked ${pgCron.length} pg_cron jobs, ${proofs.length} Render proofs` +
       (fecCoverage ? `, FEC coverage ${fecCoverage.covered}/${fecCoverage.sources}` : '') +
       `${staleOverrideMinutes !== undefined ? ` (TEST: stale after ${staleOverrideMinutes}m)` : ''}` +
       `, Resend key ${resendKey.state}` +
-      `, dataset saves ${archiveRuns.map((a) => `${a.job}: ${a.saved} saved / ${a.failedCount} failed`).join('; ') || 'no run logged'}` +
+      (archiveCheckError
+        ? ', dataset copies NOT checked'
+        : `, dataset copies: ${archiveGaps.length} missing (${archiveGaps.filter((g) => g.held).length} held, ` +
+          `${archiveBacklog(archiveGaps, now)} backlog), ${archiveHeld.length} in the hold`) +
       ` — ${problems.length} problem(s)`,
   );
   for (const line of lines) console.warn(`[job-health] ${line}`);

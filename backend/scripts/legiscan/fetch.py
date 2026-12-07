@@ -24,6 +24,9 @@ Rules this tool enforces:
   6. Every API call goes through scripts/lib/legiscan_counted.py, which first reserves a RESEARCH query through
      essentials.legiscan_take_query (CA_0459, 2026-12-04): research stops at 1,500 a month, everyone at 9,900.
   7. Nothing downloads without --go. Without it the tool prints what it WOULD do.
+  8. A dataset downloaded from LegiScan is saved to the bucket legiscan-datasets too (to_production_archive), at the
+     path the weekly job uses, so neither research nor production ever downloads that version again. A ZIP over
+     45 MiB is not sent (only the job repacks it); a failed save is printed and never stops the run.
 
 usage: fetch.py <ST> [--from YEAR] [--to YEAR] [--sessions ID,ID] [--go]
                 [--max N] [--refresh-changed] [--allow-prod-repeat] [--relist]
@@ -37,7 +40,7 @@ live in the local-only workspace folder .planning/research/legiscan-cache/; the 
   - Needs Python 3.12+, and psql on PATH. The bucket's tar.zst copies need zstd: Python 3.14+ has it built in;
     otherwise `pip install zstandard` or the zstd command-line tool.
 """
-import argparse, base64, io, json, os, subprocess, sys, tarfile, time, urllib.parse, urllib.request, zipfile
+import argparse, base64, io, json, os, subprocess, sys, tarfile, time, urllib.error, urllib.parse, urllib.request, zipfile
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -135,6 +138,36 @@ def from_production_archive(st, sid, h):
 
 
 ZSTD_MAGIC = b'\x28\xb5\x2f\xfd'
+# Same as ev-accounts src/lib/legiscan/compactArchive.ts: a bigger ZIP must be repacked as tar.zst before Storage's
+# 50 MB limit accepts it, and only the weekly job does that.
+COMPACT_ABOVE_BYTES = 45 * 1_048_576
+
+
+def to_production_archive(st, sid, h, zip_bytes):
+    """Save a dataset research downloaded from LegiScan to the bucket legiscan-datasets, at the path the weekly job
+    uses, so nobody (research or production) downloads this version again. Returns 'saved', 'already-saved',
+    'too-big' (over 45 MiB: only the job repacks), 'no-key' or 'failed'. Never raises: the download already
+    succeeded."""
+    base, key = env_value('SUPABASE_URL'), env_value('SUPABASE_SERVICE_ROLE_KEY')
+    if not base or not key:
+        return 'no-key'
+    if len(zip_bytes) > COMPACT_ABOVE_BYTES:
+        return 'too-big'
+    url = f"{base.rstrip('/')}/storage/v1/object/legiscan-datasets/{st}/{sid}/{h}.zip"
+    req = urllib.request.Request(url, data=zip_bytes, method='POST', headers={
+        'apikey': key, 'Authorization': f'Bearer {key}', 'Content-Type': 'application/zip', 'x-upsert': 'false'})
+    try:
+        with urllib.request.urlopen(req, timeout=600) as r:
+            r.read()
+        return 'saved'
+    except urllib.error.HTTPError as e:
+        body = e.read()[:500].decode('utf-8', 'replace')
+        # Same session and hash = same bytes, so an existing object is the copy we wanted.
+        if e.code == 409 or 'already exists' in body.lower() or 'duplicate' in body.lower():
+            return 'already-saved'
+        return 'failed'
+    except Exception:
+        return 'failed'
 
 
 def unzstd(data):
@@ -262,8 +295,10 @@ def main():
             continue
         if done:
             time.sleep(GAP_S)
-        save(path, st, d, base64.b64decode(
-            api(key, op='getDataset', id=sid, access_key=d['access_key'])['dataset']['zip']), 'legiscan-api')
+        zip_bytes = base64.b64decode(api(key, op='getDataset', id=sid, access_key=d['access_key'])['dataset']['zip'])
+        save(path, st, d, zip_bytes, 'legiscan-api')
+        # Keep a copy in the bucket, so this version is never downloaded again by anyone (rule 8).
+        print(f'{st}-{sid} bucket-copy:{to_production_archive(st, sid, h, zip_bytes)}', file=sys.stderr)
         with open(f'{CACHE}/_downloads.log', 'a', encoding='utf-8') as log:
             log.write(f"{datetime.now(timezone.utc).isoformat()} {st}-{sid} {h}\n")
         done += 1
