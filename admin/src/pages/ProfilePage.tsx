@@ -388,7 +388,7 @@ function CivicSpacesTile({
               <button
                 type="submit"
                 disabled={address.trim().length === 0 || locationLoading}
-                className="bg-ev-teal-light text-white text-xs font-medium px-2.5 py-1 rounded-lg disabled:opacity-50 transition-colors"
+                className="bg-ev-teal-light text-ev-black text-xs font-medium px-2.5 py-1 rounded-lg disabled:opacity-50 transition-colors"
               >
                 {locationLoading ? 'Setting…' : 'Set'}
               </button>
@@ -1015,7 +1015,7 @@ export default function ProfilePage() {
                       <button
                         type="submit"
                         disabled={address.trim().length === 0 || locationLoading}
-                        className="bg-ev-teal-light text-white text-sm font-medium px-4 py-2 rounded-lg disabled:opacity-50 hover:bg-ev-teal transition-colors"
+                        className="bg-ev-teal-light text-ev-black text-sm font-medium px-4 py-2 rounded-lg disabled:opacity-50 hover:bg-ev-teal hover:text-white transition-colors"
                       >
                         {locationLoading ? 'Setting…' : 'Set'}
                       </button>
@@ -1090,7 +1090,7 @@ export default function ProfilePage() {
                                 <div className="flex items-center justify-between gap-2">
                                   <p className={`text-sm font-medium truncate ${invitee.graduated ? 'text-gray-400' : 'text-white'}`}>{invitee.display_name ?? invitee.label ?? '—'}</p>
                                   <div className="flex items-center gap-2 flex-shrink-0">
-                                    {invitee.graduated ? <span className="text-xs font-medium text-ev-teal bg-ev-teal/10 px-2 py-0.5 rounded-full">Graduated ✓</span>
+                                    {invitee.graduated ? <span className="text-xs font-medium text-ev-teal-light bg-ev-teal/10 px-2 py-0.5 rounded-full">Graduated ✓</span>
                                       : invitee.account_standing === 'suspended' ? <span className="text-xs font-medium text-ev-red bg-ev-red/10 px-2 py-0.5 rounded-full">Suspended</span>
                                       : <span className="flex items-center gap-1 text-xs text-gray-500"><span className="w-1.5 h-1.5 rounded-full bg-green-400" />Active</span>}
                                     {isLocked && <span className="text-xs font-medium text-ev-red bg-ev-red/10 px-2 py-0.5 rounded-full">Slot locked</span>}

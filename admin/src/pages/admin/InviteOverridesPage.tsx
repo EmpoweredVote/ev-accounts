@@ -76,7 +76,7 @@ export function InviteOverridesPage() {
                   <td className="px-4 py-3 text-sm text-gray-900 dark:text-white">
                     <Link
                       to={`/admin/accounts/${row.user_id}`}
-                      className="text-ev-teal hover:underline font-medium"
+                      className="text-ev-teal dark:text-ev-teal-light hover:underline font-medium"
                     >
                       {row.display_name}
                     </Link>

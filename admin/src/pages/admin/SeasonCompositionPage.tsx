@@ -969,7 +969,7 @@ export function SeasonCompositionPage() {
                       <button
                         onClick={() => addTopic(c.topic.topic_id)}
                         disabled={busy}
-                        className="shrink-0 rounded px-1.5 py-0.5 text-[10px] font-bold uppercase text-ev-teal hover:bg-cyan-50 dark:hover:bg-cyan-950/40"
+                        className="shrink-0 rounded px-1.5 py-0.5 text-[10px] font-bold uppercase text-ev-teal dark:text-ev-teal-light hover:bg-cyan-50 dark:hover:bg-cyan-950/40"
                       >
                         Re-add
                       </button>
@@ -995,7 +995,7 @@ export function SeasonCompositionPage() {
                       <button
                         onClick={() => addTopic(c.topic.topic_id)}
                         disabled={busy}
-                        className="shrink-0 rounded px-1.5 py-0.5 text-[10px] font-bold uppercase text-ev-teal hover:bg-cyan-50 dark:hover:bg-cyan-950/40"
+                        className="shrink-0 rounded px-1.5 py-0.5 text-[10px] font-bold uppercase text-ev-teal dark:text-ev-teal-light hover:bg-cyan-50 dark:hover:bg-cyan-950/40"
                       >
                         Add
                       </button>
